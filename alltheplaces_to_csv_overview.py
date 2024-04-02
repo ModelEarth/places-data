@@ -9,6 +9,12 @@ overview_data = {}
 country_overview_data = {}
 state_overview_data = {}
 
+
+def print_countries_not_found(self):
+    print("Countries not found:")
+    for country in self.countries_not_found:
+        print(country)
+
 def update_overview_data(country, state, place_name, city, prop):
     # Update global overview
     key = (country.upper(), state.upper(), place_name.replace(' ', '').lower())
@@ -38,14 +44,21 @@ def write_country_state_overviews():
             for (state, place_name, city), count in country_overview_data[country].items():
                 country_writer.writerow([state, place_name, city, count])
         
-        for state, cities in states.items():
+        for state0, cities in states.items():
+            state = sanitize_string(state0)
             state_path = join(country_path, state)
             # Write state overview
-            with open(join(state_path, f'{state}_overview.csv'), 'w', newline='', encoding='utf-8') as state_file:
-                state_writer = csv.writer(state_file)
-                state_writer.writerow(['City', 'Place Name', 'Address', 'Name'])
-                for (city, place_name, address), prop in cities.items():
-                    state_writer.writerow([city, place_name, address, prop["name"]])
+            try:
+                with open(join(state_path, f'{state}_overview.csv'), 'w', newline='', encoding='utf-8') as state_file:
+                    state_writer = csv.writer(state_file)
+                    state_writer.writerow(['City', 'Place Name', 'Address', 'Name'])
+                    for (city, place_name, address), prop in cities.items():
+                        name = prop.get("name", "unknown")
+                        state_writer.writerow([city, place_name, address, name])
+            except Exception as e:
+                print(e)
+                pass
+
 
 def write_overview_csv():
     for year in ['2023']:
@@ -56,6 +69,70 @@ def write_overview_csv():
             writer.writerow(['Country', 'State', 'Place', 'Establishments'])
             for (country, state, place), count in overview_data.items():
                 writer.writerow([country, state, place, count])
+
+def sanitize_string(s):
+    s = ''.join(s)
+    s = s.replace(' ', '').replace('?', 'unknown').replace('|', '').replace('<', '').replace('>', '').replace('\t', '').replace('Ήπειρος','EPIRUS').replace('BAKIRKÖY','BAKIRKOY').replace('KADIKÖY','KADIKOY')
+
+    s = s.replace('GÖLBAŞI', 'GOLBASI')\
+     .replace('ALTIEYLÜL', 'ALTIEYLUL')\
+     .replace('ÇAYIROVA', 'CAYIROVA')\
+     .replace('DÖŞEMEALTI', 'DOSEMEALTI')\
+     .replace('ᲐᲭᲐᲠᲐ', 'ADJARA')\
+     .replace('ᲗᲑᲘᲚᲘᲡᲘ', 'TBILISI')\
+     .replace('ᲥᲣᲗᲐᲘᲡᲘ', 'KUTAISI')\
+     .replace('ᲒᲝᲠᲘ', 'GORI')\
+     .replace('ᲡᲔᲜᲐᲙᲘ', 'SENAKI')\
+     .replace('ᲥᲕᲔᲛᲝᲥᲐᲠᲗᲚᲘ', 'KVEMO KARTLI')\
+     .replace('ᲚᲐᲜᲩᲮᲣᲗᲘ', 'LANCHKHUTI')\
+     .replace('ᲡᲐᲛᲪᲮᲔᲯᲐᲕᲐᲮᲔᲗᲘ', 'SAMTSKHE-JAVAKHETI')\
+     .replace('ᲘᲛᲔᲠᲔᲗᲘ', 'IMERETI')\
+     .replace('ᲑᲐᲗᲣᲛᲘ', 'BATUMI')\
+     .replace('ᲥᲝᲑᲣᲚᲔᲗᲘ', 'KOBULETI')\
+     .replace('ᲗᲔᲚᲐᲕᲘ', 'TELAVI')\
+     .replace('ᲐᲛᲑᲠᲝᲚᲐᲣᲠᲘ', 'AMBROLAURI')\
+     .replace('ᲖᲣᲒᲓᲘᲓᲘ', 'ZUGDIDI')\
+     .replace('ᲝᲖᲣᲠᲒᲔᲗᲘ', 'OZURGETI')\
+     .replace('ᲤᲝᲗᲘ', 'POTI')\
+     .replace('ᲙᲐᲭᲠᲔᲗᲘ', 'KACHRETI')\
+     .replace('ᲛᲐᲠᲜᲔᲣᲚᲘ', 'MARNEULI')\
+     .replace('ᲑᲝᲠᲯᲝᲛᲘ', 'BORJOMI')
+
+    s = re.sub(r'[^\w\s]', '', s)
+    return s  # Remove non-alphanumeric characters
+
+
+def replace_country_name_with_code(s):
+    country_codes = {
+        'ÍSLAND': 'IS',
+        'DANMARK': 'DK',
+        "CÔTE D'IVOIRE": 'CI', 
+        'CONGO': 'CD',
+        'BRASIL': 'BR',
+        'MAROC': 'MA',
+        'BÉNIN': 'BJ',
+        'CZECH REPUBLIC': 'CZ',
+        'SÉNÉGAL': 'SN',
+        'DEUTSCHLAND': 'DE',
+        'CAMEROUN': 'CM',
+        'PRC': 'CN',
+        'TUNISIE': 'TN',
+        'CHINA': 'CN',
+        'HONDURAS': 'HN',
+        'SVERIGE': 'SE',
+        'REPÚBLICA DOMINICANA': 'DO',
+        'REPUBLIC OF SERBIA': 'RS',
+        'PRINCIPAUTÉ DE MONACO': 'MC',
+        'NICARAGUA': 'NI',
+        'GABON': 'GA',
+        'TOGO': 'TG'
+    }
+    # Convert input string to uppercase for case-insensitive match
+    s_upper = s.upper()
+    for country, code in country_codes.items():
+        if country in s_upper:
+            return code
+    return s  # This should be outside the loop
 
 def main():
     alltheplaces_dir = 'output_2023'
@@ -76,10 +153,20 @@ def main():
 
             for feature in data['features']:
                 prop = feature['properties']
+                # get country information
                 country = prop.get('addr:country', 'unknown')
-                state = prop.get('addr:state', 'unknown').
-                state = ''.join(state)
-                state = state.replace(' ', '').replace('?', 'unknown').replace('|', '').replace('<', '').replace('>', '')
+                # if country contains the states
+                country_original = country.split(", ")
+                state = None
+                if len(country_original) > 1:
+                    country = country_original[1]
+                    state = country_original[0]
+                    state = sanitize_string(state)
+                # clean all countries to two digit codes
+                country = replace_country_name_with_code(country)
+                if not state:
+                    state = prop.get('addr:state', 'unknown')
+                    state = sanitize_string(state)
                 place_name = prop.get('@spider', 'unknown')
                 city = prop.get('addr:city', 'unknown')
 
@@ -112,10 +199,12 @@ def main():
 
                 csv_filename = f"{zipcode}.csv"
                 csv_path = join(csv_dir, csv_filename)
-                print(csv_dir)
+                
+                try:
+                    os.makedirs(csv_dir, exist_ok=True)
+                except OSError as e:
+                    print(f"OS error with file {csv_dir}: {e}")
 
-                os.makedirs(csv_dir, exist_ok=True)
-                    
                 csv_data = {
                     "Ref": prop.get("ref", ""),
                     "Spider": prop.get("@spider", ""),
@@ -136,7 +225,6 @@ def main():
                     if not os.path.isfile(csv_path) or os.stat(csv_path).st_size == 0:
                         writer.writeheader()
                     writer.writerow(csv_data)
-
     
     # After processing all files:
     write_overview_csv()  # Global overview
@@ -145,5 +233,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
