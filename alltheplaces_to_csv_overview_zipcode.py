@@ -78,6 +78,7 @@ def sanitize_string(s):
     s = ''.join(s)
     s = s.replace(' ', '').replace('?', 'unknown').replace('|', '').replace('<', '').replace('>', '').replace('\t', '').replace('Ήπειρος','EPIRUS').replace('BAKIRKÖY','BAKIRKOY').replace('KADIKÖY','KADIKOY')
 
+    # clean GA language
     s = s.replace('GÖLBAŞI', 'GOLBASI')\
      .replace('ALTIEYLÜL', 'ALTIEYLUL')\
      .replace('ÇAYIROVA', 'CAYIROVA')\
@@ -101,10 +102,59 @@ def sanitize_string(s):
      .replace('ᲙᲐᲭᲠᲔᲗᲘ', 'KACHRETI')\
      .replace('ᲛᲐᲠᲜᲔᲣᲚᲘ', 'MARNEULI')\
      .replace('ᲑᲝᲠᲯᲝᲛᲘ', 'BORJOMI')
-
+    
     s = re.sub(r'[^\w\s]', '', s)
     return s  # Remove non-alphanumeric characters
 
+def cn_state(s):
+    if s.endswith("Sheng"):
+        s = s[:-5]  # Remove 'Sheng' from the end
+    if s.endswith("Province"):
+        s = s[:-8]  # Remove 'Sheng' from the end
+    if s.endswith("Shi"):
+        s = s[:-3]  # Remove 'Sheng' from the end
+    # Mapping of Chinese province names to their English equivalents
+    province_translations = {
+    "北京": "Beijing",
+    "天津": "Tianjin",
+    "上海": "Shanghai",
+    "重庆": "Chongqing",
+    "河北": "Hebei",
+    "山西": "Shanxi",
+    "辽宁": "Liaoning",
+    "吉林": "Jilin",
+    "黑龙江": "Heilongjiang",
+    "江苏": "Jiangsu",
+    "浙江": "Zhejiang",
+    "安徽": "Anhui",
+    "福建": "Fujian",
+    "江西": "Jiangxi",
+    "山东": "Shandong",
+    "河南": "Henan",
+    "湖北": "Hubei",
+    "湖南": "Hunan",
+    "广东": "Guangdong",
+    "海南": "Hainan",
+    "四川": "Sichuan",
+    "贵州": "Guizhou",
+    "云南": "Yunnan",
+    "陕西": "Shaanxi",
+    "甘肃": "Gansu",
+    "青海": "Qinghai",
+    "台湾": "Taiwan",
+    "内蒙古": "Inner Mongolia",
+    "广西": "GuangxiZhuangzuZizhiqu",
+    "西藏": "Tibet",
+    "宁夏": "Ningxia",
+    "新疆": "Xinjiang",
+    "香港": "Hong Kong",
+    "澳门": "Macau"}
+
+    # Convert input string to uppercase for case-insensitive match
+    for chinese, english in province_translations.items():
+        if chinese in s:
+            return english
+    return s  # This should be outside the loop
 
 def replace_country_name_with_code(s):
     country_codes = {
@@ -174,8 +224,6 @@ def main():
                 place_name = prop.get('@spider', 'unknown')
                 city = prop.get('addr:city', 'unknown')
 
-                update_overview_data(country, state, place_name, city, prop)
-
                 # The existing logic to write detailed CSV files for each place remains unchanged...
 
                 if country != 'unknown':
@@ -194,22 +242,30 @@ def main():
                 # Remove any empty or invalid zipcodes
                 if zipcode == "NULL":
                     zipcode = "unknown"
-                
-                # # Determine the directory and filename based on the zipcode for US state only
+
+                # Determine the directory and filename based on the modified structure for US only
                 if country == 'US' and zipcode != "unknown":
-                    zipcode = ''.join(filter(str.isdigit, zipcode))[:5]
-                    if len(zipcode) == 5:
-                        csv_dir = os.path.join(country_folder, *zipcode)
-                    else:
-                        csv_dir = os.path.join(country_folder, state)
-                # else:
-                #     csv_dir = os.path.join(country_folder, state)
+                    zipcode_digits = ''.join(filter(str.isdigit, zipcode))[:5]
+                    # Split the zipcode into individual folders
+                    folders = [zipcode_digits[i:i+2] for i in range(0, len(zipcode_digits)-1, 2)]
+                    csv_dir = os.path.join(country_folder, state, *folders)
+                elif country == 'CN' and zipcode != "unknown":
+                    state = cn_state(state)
+                    zipcode_digits = ''.join(filter(str.isdigit, zipcode))
+                    # Split the zipcode into individual folders
+                    folders = [zipcode_digits[i:i+2] for i in range(0, len(zipcode_digits)-1, 2)]
+                    csv_dir = os.path.join(country_folder, state, *folders)
 
                 elif zipcode != "unknown":
-                    zipcode = ''.join(filter(str.isdigit, zipcode))
-                    csv_dir = os.path.join(country_folder, *zipcode)
+                    zipcode_digits = ''.join(filter(str.isdigit, zipcode))
+                    # Assuming non-US zipcodes use a different structure or are just placed under the state/country
+                    folders = [zipcode_digits[i:i+2] for i in range(0, len(zipcode_digits)-1, 2)]
+                    csv_dir = os.path.join(country_folder, state, *folders)
                 else:
                     csv_dir = os.path.join(country_folder, state)
+
+                
+                update_overview_data(country, state, place_name, city, prop)
 
 
                 csv_filename = f"{zipcode}.csv"
@@ -248,3 +304,4 @@ def main():
  # Generate overview CSV after processing all files
 
 if __name__ == "__main__":
+    main()

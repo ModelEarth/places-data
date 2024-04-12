@@ -1,4 +1,7 @@
-location/postalcode/*
 env/
 output_2023/
+<<<<<<< Updated upstream
 output/
+=======
+output/
+>>>>>>> Stashed changes
