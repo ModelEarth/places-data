@@ -1,7 +1,4 @@
 location/postalcode/*
 env/
-output_2023/moneygram.geojson
-output_2023/usps_collection_boxes.geojson
-output_2023/western_union.geojson
-output_2023/visa.geojson
-output_2023/mkrf_ru.geojson
+output_2023/
+output/
