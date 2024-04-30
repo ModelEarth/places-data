@@ -1,3 +1,44 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+R559,apple,Apple Schildergasse,,Köln,Nordrhein-Westfalen,,DE,+49 221 65013700,https://www.apple.com/de/retail/schildergasse,Mo-Sa 10:00-20:00,Apple,Q421253
+29453,burgerking,Burger King,,Köln,Nrth Rhine Westfalia,,DE,+49 221 13990038,https://www.burgerking.de/store-locator/store/restaurant_241631,Mo-Su 11:00-20:00,Burger King,Q177054
+6505596,dunkin_de,"Dunkin Köln, Hauptbahnhof","Trankgasse 11, 50667 Köln, Duitsland",Köln,Nordrhein-Westfalen,,DE,,,Mo-Su 07:00-22:00,Dunkin',Q847743
+6505813,dunkin_de,"Dunkin Köln, Hohe Straße","Hohe Str. 134B, 50667 Köln, Duitsland",Köln,Nordrhein-Westfalen,,DE,,,Mo-Sa 09:00-21:00; Su 10:00-20:00,Dunkin',Q847743
+6505815,dunkin_de,"Dunkin Köln, Schildergasse","Schildergasse 8-12, 50667 Köln, Duitsland",Köln,Nordrhein-Westfalen,,DE,,,Mo-Sa 09:30-21:00; Su 10:00-20:00,Dunkin',Q847743
 1747,gamestop_de,Köln Hohe Straße,,Köln,NW,,DE,+49 221 25879680,,Mo-Sa 09:30-20:00,GameStop,Q202210
+0860,hema,HEMA,,Köln,North Rhine-Westphalia,,DE,+49 221 27067314,,,HEMA,Q903805
+DE0731,hm,Hohe Straße 113-115,,Köln,Nordrhein-Westfalen,,DE,+49 800 6655900,,Mo-Sa 10:00-20:00,H&M,Q188326
+608,hypovereinsbank_de,HypoVereinsbank Köln,,Köln,Nordrhein-Westfalen,,DE,+49 89 37848000,https://www.hypovereinsbank.de/hvb/kontaktwege/filiale#!/l/köln/unter-sachsenhausen-37/608,"Mo-Tu 10:00-12:00; Th 10:00-12:00,15:00-17:00",HypoVereinsbank,Q220189
+001162,karstadt_de,GALERIA Köln Breite Straße,,Köln,Nordrhein-Westfalen,,DE,+49 221 20390,,Mo-Sa 10:00-20:00,Karstadt,Q182910
+001309,karstadt_de,GALERIA Köln Hohe Straße,,Köln,Nordrhein-Westfalen,,DE,+49 221 2230,,Mo-Sa 10:00-20:00,Karstadt,Q182910
+2575,netto_de,Netto City,,Köln,Nordrhein-Westfalen,,DE,,https://www.netto-online.de/filialen/köln/breite-str-80-90-/-quincy-pas/2575,Mo-Sa 08:00-20:00,Netto City,Q879858
+160,nordsee,NORDSEE Köln Schildergasse,,Köln,North Rhine-Westphalia,,DE,+49 221 2576550,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20K%C3%B6ln%20Schildergasse-160,Mo-Sa 10:30-20:30,Nordsee,Q74866
+222,reformhaus_bacher_de,F26 - Reformhaus Bacher Köln Hauptbahnhof,Trankgasse 11,Köln,Nordrhein-Westfalen,,DE,+49 221 1394439,https://reformhaus.de/?utm_store_id=40fd5c357c23eef9eebd2b3996047a08,,Reformhaus Bacher,Q19816424
+3094,santander_de,Santander,,Köln,Nordrhein-Westfalen,,DE,+49 221 916500,,"Mo-Tu 09:00-13:00,14:00-18:00; We 09:00-13:00,14:00-16:00; Th 09:00-13:00,14:00-18:00; Fr 09:00-14:00",Santander,Q875292
+1023751,starbucks_eu,"Koeln, Guerzenichstr","Guerzenichstr 21 a c, 50667 Koeln",Koeln,North Rhine-Westphalia,,DE,,,,Starbucks,Q37158
+1018864,starbucks_eu,Koeln Hauptbahnhof Colonaden,"Trankgasse 11, 50667 Koeln",Koeln,North Rhine-Westphalia,,DE,,,,Starbucks,Q37158
+1018863,starbucks_eu,"Cologne, Neumarkt New","Neumarkt 1a, 50667 Cologne",Cologne,North Rhine-Westphalia,,DE,,,,Starbucks,Q37158
 https://restaurants.subway.com/#14924002,subway,Subway Neumarktgalerie Ug,,Köln,NW,,DE,+49 221 29007678,https://restaurants.subway.com/de/deutschland/nw/koln/neumarkt-2-4,Mo-Sa 10:00-20:00,Subway,Q244457
+S069,vans,VANS Store Cologne,,Köln,Nordrhein-Westfalen,,DE,+49 221 27069232,https://www.vans.com/en-us/stores/nordrhein-westfalen/k-ln/s069,Mo-Sa 10:00-20:00,Vans,Q1135366
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOLN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOLN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,
+,visa,,,KOELN,NORDRHEIN-WESTFALEN,,DE,,,,,

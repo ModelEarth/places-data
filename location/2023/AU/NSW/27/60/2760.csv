@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25408431,aldi_sud_au,ALDI St Marys,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/st-marys/410-422-great-western-highway,Mo-We 08:30-20:00; Th 08:30-21:00; Fr-Su 08:30-20:00,ALDI,Q41171672
 AU-1329,anytime_fitness,Anytime Fitness,,St Marys,NSW,,AU,+61 2 9623 3300,https://anytimefitness.com.au/gyms/au-1329/st-marys-nsw-2760/,,Anytime Fitness,Q4778364
 AU-1501,anytime_fitness,Anytime Fitness,,Ropes Crossing,NSW,,AU,+61 466 409 735,https://anytimefitness.com.au/gyms/au-1501/ropes-crossing-nsw-2760/,,Anytime Fitness,Q4778364
 RED0005761,australia_post_au,,,ROPES CROSSING,NSW,,AU,,,,Australia Post,Q1142936
@@ -22,6 +23,7 @@ RED0005751,australia_post_au,,,COLYTON,NSW,,AU,,,,Australia Post,Q1142936
 2195,bp,BP ST MARYS (GLOSSOP ST NSW),,ST MARYS,NSW,,AU,+61 2 9623 0558,,24/7,BP,Q152057
 2265,bp,BP ST MARYS SOUTH,,ST MARYS,NSW,,AU,+61 2 9623 1019,,24/7,BP,Q152057
 7771,bp,BP ST MARYS (FORRESTER ROAD),,ST MARYS,NSW,,AU,+61 2 9623 0581,,Mo-Su 05:30-21:30,BP,Q152057
+1086,carpet_court_au,St Marys Carpet Court,,St Marys,New South Wales,,AU,+61 2 9833 8955,https://www.carpetcourt.com.au/stores/sydney/st-marys,Mo-Fr 09:00-16:00,Carpet Court,Q117156437
 259704,commonwealth_bank_au,St Marys,,St Marys,NSW,,AU,,,,Commonwealth Bank,Q285328
 259701,commonwealth_bank_au,St Marys,,St Marys,NSW,,AU,,,,Commonwealth Bank,Q285328
 259702,commonwealth_bank_au,St Marys,,St Marys,NSW,,AU,,,,Commonwealth Bank,Q285328
@@ -38,6 +40,7 @@ https://www.kss.com.au:443/locations/nsw/western-sydney/st-marys-storage,kennard
 9500563,mcdonalds_qstore,ST MARYS NORTH NSW,,St Marys,NSW,,AU,+61 2 9833 7380,,24/7,McDonald's,Q38076
 9500631,mcdonalds_qstore,WERRINGTON NSW,,Werrington,NSW,,AU,+61 2 9833 4310,,24/7,McDonald's,Q38076
 9500782,mcdonalds_qstore,ST MARYS VILLAGE NSW,,St Marys,NSW,,AU,+61 2 9833 4992,,Mo-We 07:00-18:00; Th 07:00-21:00; Fr 07:00-18:00; Sa-Su 08:00-18:00,McDonald's,Q38076
+3273,ray_white_au_nz,Ray White Diamantidis Group,,St Marys,New South Wales,,AU,+61 2 9623 4033,https://raywhitedg.com.au/,,Ray White,Q81077729
 2208,seven_eleven_au,Colyton,,Colyton,NSW,,AU,+61 2 9673 6821,,24/7,7-Eleven,Q259340
 2280,seven_eleven_au,St Marys South,,St Marys,NSW,,AU,+61 2 9833 4818,,24/7,7-Eleven,Q259340
 2279,seven_eleven_au,St Marys North,,St Marys,NSW,,AU,+61 2 9623 4742,,24/7,7-Eleven,Q259340
@@ -51,6 +54,7 @@ NSMY,spendless_au,St Marys,,St Marys,NSW,,AU,+61 2 8728 2401,,Mo-We 09:00-17:30;
 ,visa,,,ST MARYS,NSW,,AU,,,,,
 ,visa,,,ST MARYS,NSW,,AU,,,,,
 ,visa,,,ST MARYS,NSW,,AU,,,,,
+,visa,,,ST MARYS,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,ST MARYS,NSW,,AU,,,,,
 ,visa,,,ST MARYS,NSW,,AU,,,,,
 ,visa,,,COLYTON,NSW,,AU,,,,,

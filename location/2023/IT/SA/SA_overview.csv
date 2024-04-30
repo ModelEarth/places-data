@@ -1,5 +1,7 @@
 City,Place Name,Zipcode,Name
 Fisciano,arcaplanet_it,,unknown,Arcaplanet
+Saronno,avis,,unknown,Avis Italy Saronno
+Salerno,avis,,unknown,Avis Italy Salerno
 BATTIPAGLIA,bmw_group,,unknown,GRUPPO EMME SRL
 SALERNO,bmw_group,,unknown,TORTORA MOTO SRL
 SALA CONSILINA,bmw_group,,unknown,PERITO GROUP SRL
@@ -57,6 +59,7 @@ unknown,conad_it,CORSO SAN VINCENZO FERRERI 4 84084 FISCIANO,unknown,Conad City
 unknown,conad_it,VIA MUNICIPIO 30 84085 MERCATO SAN SEVERINO,unknown,Conad City
 unknown,conad_it,VIA F.D'AMATO 1 84082 BRACIGLIANO,unknown,Conad City
 unknown,conad_it,Via Provinciale Nuova 5 84020 SAN GREGORIO MAGNO,unknown,Conad City
+Salerno,deichmann,,unknown,DEICHMANN negozio Salerno Via Dei Greci 5
 Pontecagnano  Faiano,gamestop_it,,unknown,PONTECAGNANO
 Pagani,gamestop_it,,unknown,PAGANI
 Salerno,gamestop_it,,unknown,SALERNO
@@ -110,6 +113,15 @@ CASELLE IN PITTARI,q8_italia,,unknown,Q8
 unknown,remax_it,Corso Garibaldi 185 84122 Salerno SA Italia,unknown,RE/MAX Incentro
 unknown,remax_it,Via Giacomo Canale 17 84014 Nocera Inferiore SA Italia,unknown,RE/MAX Infinity
 unknown,skoda,,unknown,G. DEL PRIORE S.R.L.
+Saronno,tigota_it,,unknown,Tigotà
+Bussolengo,tigota_it,,unknown,Tigotà
+Fasano,tigota_it,,unknown,Tigotà
+Leno,tigota_it,,unknown,Tigotà
+Casalpusterlengo,tigota_it,,unknown,Tigotà
+Seregno,tigota_it,,unknown,Tigotà
+San Pietro In Casale,tigota_it,,unknown,Tigotà
+Casalgrande,tigota_it,,unknown,Tigotà
+Pontecagnano (Salerno),vans,,unknown,Vans Store Salerno
 SALERNO,visa,,unknown,unknown
 PONTECAGNANO FAIANO,visa,,unknown,unknown
 SARNO,visa,,unknown,unknown
@@ -236,5 +248,58 @@ BUCCINO,visa,,unknown,unknown
 SAN GREGORIO MAGNO,visa,,unknown,unknown
 COLLIANO,visa,,unknown,unknown
 VALVA,visa,,unknown,unknown
+Battipaglia,western_union,,unknown,CARBONE MARGHERITA
+Castelnuovo Cilento,western_union,,unknown,SANSONE ANTONIO
+Capaccio Paestum,western_union,,unknown,MANDETTA DOMENICO PIO
+Omignano,western_union,,unknown,BAR NAZIONALE DEI F LLI CAPORALE AND C S
+Giungano,western_union,,unknown,ASTONE TONINO
+Eboli,western_union,,unknown,LIAN SRLS
+Bellizzi,western_union,,unknown,MISSANO MANUEL
+Capaccio,western_union,,unknown,CARUSO DAMIANO
+Casal Velino,western_union,,unknown,TABACCHERIA SAN MATTEO
+Torchiara,western_union,,unknown,TABACCHI DI ALFIERI MARIA
+Torchiara S Antuono Di Torchia,western_union,,unknown,DEL VERME MANLIO
+Agropoli,western_union,,unknown,FLY DI FARACCHIO ENRICO MARIA AND BOTTI
+Ogliastro Cilento,western_union,,unknown,SODANO GUIDO
+Pontecagnano Faiano,western_union,,unknown,NADDEO GIUSEPPINA
+Santa Marina,western_union,,unknown,CAVALIERI DARIO
+Baronissi,western_union,,unknown,TOBACCOS AND CO DI FRANCA FIORE
+Mercato San Severino,western_union,,unknown,SARDONE CARLO
+Fisciano,western_union,,unknown,SICA VINCENZO
+Salerno,western_union,,unknown,ROMANO GIANLUCA
+Perdifumo,western_union,,unknown,TABACCHI EDICOLA DI D AGOSTO F
+Castel San Giorgio,western_union,,unknown,GERARDO FERRARA
+Roccapiemonte,western_union,,unknown,DI STANO ANTONIO
+Castellabate,western_union,,unknown,HOWLEDAR ABUCHAID
+Nocera Superiore,western_union,,unknown,BAR AVINO DI AVINO DONATELLA
+Cava De Tirreni,western_union,,unknown,RGM STORE SRL
+Vietri Sul Mare,western_union,,unknown,APICELLA ROBERTA
+Nocera Inferiore,western_union,,unknown,MAIORINO LUCIA
+San Valentino Torio,western_union,,unknown,ZAMBRANO VALENTINO
+Sarno,western_union,,unknown,MAIL EXPRESS POSTE PRIVATE
+San Marzano Sul Sarno,western_union,,unknown,POINT SERVICE DI PIGNATARO ANGELA
+Pagani,western_union,,unknown,PEPE ALFONSO
+Maiori,western_union,,unknown,DE VITA ANDREA
+Scafati,western_union,,unknown,DONNARUMMA MARIA ROSARIA
+Amalfi,western_union,,unknown,EUROSERVICE S R L
+Positano,western_union,,unknown,MAIL BOXES ETC
+Roccadaspide,western_union,,unknown,AMORUSO DONATO
+Oliveto Citra,western_union,,unknown,IDEAL BAR DI SANTILLO SALVATORE
+Aquara,western_union,,unknown,AMENDOLA GIOVANNI
+Felitto,western_union,,unknown,TRICINELLA ANIELLO
+Bellosguardo,western_union,,unknown,O CAFE MESSINA
+Futani,western_union,,unknown,CARIELLO SILVANA
+Vallo Della Lucania,western_union,,unknown,DI SEVO STEFANO
+Auletta,western_union,,unknown,TORRICELLI GIOCONDO LUIGI
+San Gregorio Magno,western_union,,unknown,PADULA GIUSEPPE
+San Rufo,western_union,,unknown,PAGANO ROSA
+Roccagloriosa,western_union,,unknown,CAVALIERI DARIO
+Sant Arsenio,western_union,,unknown,CARIMANDO ANTHONY
+Polla,western_union,,unknown,SARRA NICOLINA
+Teggiano,western_union,,unknown,TREZZA CONO
+Atena Lucana,western_union,,unknown,FEMMINELLA MARIANNA
+Sala Consilina,western_union,,unknown,PROFUMI E BALOCCHI DI ANTONIO
+Sassano,western_union,,unknown,RUSSO ANTONIETTA
+Sapri,western_union,,unknown,G E MULTISERVIZI DI GIOVANNI ESPOSITO
 Salerno,yves_rocher_it,,unknown,Yves Rocher Italia
 Pontecagnano,yves_rocher_it,,unknown,Yves Rocher Italia

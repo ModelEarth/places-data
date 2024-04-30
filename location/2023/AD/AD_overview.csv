@@ -1,6 +1,6 @@
 State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,2
-ESCALDESENGORDANY,audi,PRINCIPAUTÉ D'ANDORRE,1
+08,audi,PRINCIPAUTÉ D'ANDORRE,1
 EDIFICIBECIER,avis,Andorra La Vella,1
 UNKNOWN,church_of_england_gb,unknown,1
 UNKNOWN,deloitte,unknown,1
@@ -10,11 +10,11 @@ AD,hugo_boss,Andorre,1
 UNKNOWN,lhw,Soldeu,1
 UNKNOWN,longchamp,ANDORRA LA VELLA,1
 UNKNOWN,man_truck_and_bus,Andorra la Vella,1
-ANDORRA,ovs,Andorra,1
-ANDORRA,ovs,Andorra La Vella,1
+07,ovs,Andorra,1
+07,ovs,Andorra La Vella,1
 UNKNOWN,spar_fr,Encamp,1
-ESCALDESENGORDANY,starbucks_eu,AD500 Andorra la vella,1
-ESCALDESENGORDANY,starbucks_eu,AD700 Escaldes-Engordany,1
+08,starbucks_eu,AD500 Andorra la vella,1
+08,starbucks_eu,AD700 Escaldes-Engordany,1
 UNKNOWN,superdry,Andorra,1
 UNKNOWN,thebodyshop,ANDORRA LA,1
 UNKNOWN,the_north_face_eu,ESCALDES ENGORDANY,1

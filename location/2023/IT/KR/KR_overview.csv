@@ -1,4 +1,5 @@
 City,Place Name,Zipcode,Name
+Crotone,avis,,unknown,Avis Italy Crotone
 unknown,conad_it,Via Ilice 28 88841 ISOLA DI CAPO RIZZUTO,unknown,Conad
 unknown,conad_it,VIA REAZIO 35 88838 MESORACA,unknown,Conad City
 unknown,conad_it,Via Barcellona 3 88842 CUTRO,unknown,Conad City
@@ -31,6 +32,8 @@ CRUCOLI,q8_italia,,unknown,Q8 Easy
 CIRO' MARINA,q8_italia,,unknown,Q8
 CACCURI,q8_italia,,unknown,Q8
 CROTONE,q8_italia,,unknown,Q8
+San Giovanni Rotondo,tigota_it,,unknown,Tigotà
+Savignano sul Rubicone,tigota_it,,unknown,Tigotà
 LE CASTELLA,visa,,unknown,unknown
 ISOLA DI CAPO RIZZUTO,visa,,unknown,unknown
 MESORACA,visa,,unknown,unknown
@@ -57,3 +60,14 @@ TORRE MELISSA,visa,,unknown,unknown
 CRUCOLI TORRETTA,visa,,unknown,unknown
 CIRO',visa,,unknown,unknown
 CIRO' MARINA,visa,,unknown,unknown
+Cotronei,western_union,,unknown,PULERA LEONARDO
+Isola Di Capo Rizzuto,western_union,,unknown,THIAM FATIM
+Petilia Policastro,western_union,,unknown,PICIARO S A S DI MILETTA ROBERTA
+Mesoraca,western_union,,unknown,CURCIO PATRIZIA
+Cutro,western_union,,unknown,ARCURI GIUSEPPE
+San Mauro Marchesato,western_union,,unknown,TABACCHI DI BARCA SALVATORE
+Savelli,western_union,,unknown,EDICOLA AND NON SOLO DI PONTIERI SAN
+Belvedere Di Spinello,western_union,,unknown,IAPELLA FRANCESCO
+Crotone,western_union,,unknown,CRD SRL
+Strongoli,western_union,,unknown,CRD SRL II PV
+Ciro Marina,western_union,,unknown,JONICA TRAVEL DI PERISSINOTTO ANGELO C S

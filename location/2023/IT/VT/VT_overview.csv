@@ -1,5 +1,7 @@
 City,Place Name,Zipcode,Name
 Viterbo,arcaplanet_it,,unknown,Arcaplanet
+Orte Viterbo,avis,,unknown,Avis Italy Orte Viterbo
+Viterbo,avis,,unknown,Avis Italy Viterbo
 VITERBO,bmw_group,,unknown,AMBROSI AUTO SPA
 Viterbo,bmw_group,,unknown,QUINZI MOTORRAD
 MONTE ROMANO,carrefour_it,,unknown,Carrefour Express SS Aurelia bis angolo via del Pascolaro - MONTE ROMANO (VT)
@@ -56,6 +58,7 @@ ORIOLO ROMANO,q8_italia,,unknown,Q8
 unknown,remax_it,Via Aurelia Tarquinia 45 01014 Montalto di Castro VT Italia,unknown,RE/MAX Etica
 unknown,remax_it,Via Igino Garbini 33 01100 Viterbo VT Italia,unknown,RE/MAX Key House 3
 unknown,skoda,,unknown,F.LLI CATASCA S.N.C.
+Viterbo,tigota_it,,unknown,Tigotà
 VITERBO,visa,,unknown,unknown
 CIVITA CASTELLANA,visa,,unknown,unknown
 NEPI,visa,,unknown,unknown
@@ -108,3 +111,18 @@ CIVITELLA D'AGLIANO,visa,,unknown,unknown
 SAN LORENZO NUOVO,visa,,unknown,unknown
 CASTIGLIONE IN TEVERINA,visa,,unknown,unknown
 CARMAGNOLA,visa,,unknown,unknown
+Viterbo,western_union,,unknown,PELIZZARI ANDREINA
+Canepina,western_union,,unknown,FOGLIETTA LEONILDE
+Vallerano,western_union,,unknown,GIGLIOTTI ANDREA
+Orte,western_union,,unknown,PIERI CARLA
+Castiglione In Teverina,western_union,,unknown,BARGIACCHI PIETRO
+Tuscania,western_union,,unknown,SARDER MUNA
+Fabrica Di Roma,western_union,,unknown,BELLONI MAURO
+Civita Castellana,western_union,,unknown,BAR SAN GALLO 2010 SAS DI DI BASILIO DOM
+Ronciglione,western_union,,unknown,PERONE GIOVANNA
+Vetralla,western_union,,unknown,LUZIATELLI MAURIZIO
+Montalto Di Castro,western_union,,unknown,AQUILA MIRIAM
+Nepi,western_union,,unknown,ITALIANA SERVIZI POSTALI
+Capranica,western_union,,unknown,MUSETTI GIUSEPPE
+Sutri,western_union,,unknown,TABACCHI RIV N 3 DI BOMARSI
+Tarquinia,western_union,,unknown,BELLUCCI MONICA

@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406736,aldi_sud_au,ALDI Raymond Terrace,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/raymond-terrace/22-32-port-stephens-road,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-20:00; Sa-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
 AU-1067,anytime_fitness,Anytime Fitness,,Raymond Terrace,NSW,,AU,+61 2 4983 2060,https://anytimefitness.com.au/gyms/au-1067/raymond-terrace-nsw-2324/,,Anytime Fitness,Q4778364
 RED0004152,australia_post_au,,,KARUAH,NSW,,AU,,,,Australia Post,Q1142936
 247441_PO,australia_post_au,KARUAH LPO,,KARUAH,NSW,,AU,+61 2 4997 5204,,,Australia Post,Q1142936
@@ -25,6 +26,7 @@ RED0004153,australia_post_au,,,RAYMOND TERRACE,NSW,,AU,,,,Australia Post,Q114293
 2143,bp,BP HEATHERBRAE,,HEATHERBRAE,NSW,,AU,+61 2 4987 4495,,24/7,BP,Q152057
 653,burson_auto_parts_au,RAYMOND TERRACE,"25 PORT STEPHENS STREET, RAYMOND TERRACE NSW 2324, Australia",RAYMOND TERRACE,NSW,,AU,+61 2 4987 1100,,Mo-Fr 08:00-17:00; Sa 08:00-12:00,Burson Auto Parts,Q117075930
 70719,caltex,Caltex Tea Gardens,,Tea Gardens,NSW,,AU,+61 2 4045 4002,,,Caltex,Q277470
+1047,carpet_court_au,Raymond Terrace Carpet Court,,Raymond Terrace,New South Wales,,AU,+61 2 4987 1123,https://www.carpetcourt.com.au/stores/nsw/raymond-terrace,Mo-Fr 09:00-17:00; Sa 09:00-14:00; Su 10:00-15:00,Carpet Court,Q117156437
 86556,cellarbrations_au,CELLARBRATIONS AT TEA GARDENS,,TEA GARDENS,NSW,,AU,+61 2 4997 1998,,Mo-Sa 09:00-19:00; Su 10:00-18:00,Cellarbrations,Q109807592
 1623,coles_au,Coles Express Raymond Terrace,,Raymond Terrace,NSW,,AU,+61 2 7909 0988,,,Coles Express,Q5144653
 5692,coles_au,Coles Tea Gardens,,Tea Gardens,NSW,,AU,+61 2 4997 2603,,,Coles Supermarkets,Q1108172
@@ -45,6 +47,8 @@ https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/stewa
 https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/little-mountain-campground,nsw_national_parks_and_wildlife_service_au,Little Mountain campground,,Limeburners Creek,NSW,,AU,+61 2 4984 8200,https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/little-mountain-campground,24/7,,
 https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/broughton-island-campground,nsw_national_parks_and_wildlife_service_au,Broughton Island campground,,Broughton Island,NSW,,AU,+61 2 4984 8200,https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/broughton-island-campground,24/7,,
 2070,petstock_au,Petstock Heatherbrae,,Heatherbrae,NSW,,AU,+61 2 4983 2992,https://www.petstock.com.au/pages/store/petstock-heatherbrae,Mo-We 09:00-18:00; Th 09:00-19:00; Fr 09:00-18:00; Sa 08:30-17:00; Su 09:00-17:00,Petstock,Q106540728
+2701,ray_white_au_nz,Ray White Raymond Terrace I Medowie,,Raymond Terrace,New South Wales,,AU,+61 2 4038 6000,raywhitemrt.com.au,,Ray White,Q81077729
+2137,ray_white_au_nz,Ray White Tea Gardens Hawks Nest,,Tea Gardens,New South Wales,,AU,+61 2 4997 1300,http://raywhiteteagardenshawksnest.com.au/,,Ray White,Q81077729
 2084,seven_eleven_au,Heatherbrae,,Heatherbrae,NSW,,AU,+61 2 4987 5300,,24/7,7-Eleven,Q259340
 10110864,shell,SHELL COLES EXPRESS MOTTO FARM,,HEATHERBRAE,NSW,,AU,+61 2 9883 0780,https://find.shell.com/au/fuel/10110864-shell-coles-express-motto-farm,24/7,Shell,Q110716465
 10110941,shell,SHELL COLES EXPRESS RAYMOND TERRACE,,RAYMOND TERRACE,NSW,,AU,+61 2 7909 0988,https://find.shell.com/au/fuel/10110941-shell-coles-express-raymond-terrace,,Shell,Q110716465
@@ -58,6 +62,7 @@ SKNM,telstra_au,Raymond Terrace,,Raymond Terrace,NSW,,AU,+61 1800 565 914,,Mo-We
 ,visa,,,HEATHERBRAE,NSW,,AU,,,,,
 ,visa,,,RAYMOND TERRACE,NSW,,AU,,,,,
 ,visa,,,RAYMOND TERRACE,NSW,,AU,,,,,
+,visa,,,RAYMOND TERRACE,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,RAYMOND TERRACE,NSW,,AU,,,,,
 ,visa,,,RAYMOND TERRACE,NSW,,AU,,,,,
 ,visa,,,RAYMOND TERRACE,NSW,,AU,,,,,

@@ -2,6 +2,7 @@ Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,Wik
 30,99_bikes_au,Mile End,,Mile End,SA,,AU,+61 8 8450 9875,,Mo-We 09:00-06:00; Th 09:00-08:00; Fr 09:00-06:00; Sa 09:00-05:00; Su 10:00-05:00,99 Bikes,Q110288298
 13729738,ally_fashion_au,Brickworks,,Torrensville ,SA,,AU,+61 8 8450 4311,,,Ally Fashion,Q19870623
 AU-1225,anytime_fitness,Anytime Fitness,,Mile End,SA,,AU,+61 8 8351 9069,https://anytimefitness.com.au/gyms/au-1225/mile-end-sa-5031/,,Anytime Fitness,Q4778364
+AUSA05062-1,audi,Audi Solitaire Service,"58 Scotland Road, Mile End 5031",Mile End,South Australia,,AU,+61 8 8272 8155,,,Audi,Q23317
 RED0016222,australia_post_au,,,TORRENSVILLE,SA,,AU,,,,Australia Post,Q1142936
 RED0016218,australia_post_au,,,TORRENSVILLE,SA,,AU,,,,Australia Post,Q1142936
 RED0016216,australia_post_au,,,TORRENSVILLE,SA,,AU,,,,Australia Post,Q1142936
@@ -34,23 +35,34 @@ RED0016215,australia_post_au,,,MILE END SOUTH,SA,,AU,,,,Australia Post,Q1142936
 675,drakes_au,Drakes Torrensville,,Mile End,SA,,AU,+61 8 8152 6100,,,Drakes,Q48988077
 35,drummond_golf_au,Mile End Drummond Golf,,Mile End,SA,,AU,+61 8 8352 2040,https://www.drummondgolf.com.au/storelocator/storedetail?id=35,,Drummond Golf,Q124065894
 6100098,exxonmobil,Mobil Henley Beach,,Torrensville,SA,,AU,+61 8 8234 1840,https://www.mobil.com.au/en-au/find-station/mobil-torrensville-sa-henleybeach-6100098,Mo-Su 05:00-24:00,Mobil,Q109676002
+515,fantastic_furniture_au,Mile End,"Mile End Home Shopping Centre, 121-150 Railway Terrace, Mile End, South Australia, 5031",Mile End,South Australia,,AU,+61 8 8253 8082,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Fantastic Furniture,Q18164803
 58,focus_on_furniture_au,Mile End,,Mile End South,SA,,AU,+61 8 8234 0044,,Mo-Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Focus on Furniture,Q117746060
+51ME,forty_winks_au,Forty Winks Mile End,,Mile End,South Australia,,AU,+61 8 8443 3553,https://www.fortywinks.com.au/store-finder/sa/mile-end,Mo-We 10:00-18:00; Th 10:00-19:30; Fr 10:00-18:00; Sa 09:30-17:30; Su 11:30-17:30,Forty Winks,Q106283438
+401,freedom_furniture,Freedom - Mile End,,Mile End,South Australia,,AU,+61 8 8351 8900,https://www.freedom.com.au/store-finder/stores/401,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Freedom Furniture,Q5500546
 222,greencross_au,Mile End,,Mile End,SA,,AU,+61 8 8351 8130,https://www.petbarn.com.au/store-finder/mile-end,Mo-We 08:30-18:00; Th 08:30-20:00; Fr 08:30-18:00; Sa 08:30-17:00; Su 10:00-17:00,Petbarn,Q104746468
 715,jbhifi,Mile End HOME,,Mile End,SA,,AU,+61 8 8219 5100,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa-Su 09:00-17:00,JB Hi-Fi,Q3310113
 https://www.kss.com.au:443/locations/sa/adelaide/mile-end-storage,kennards_self_storage_au,Kennards Self Storage Mile End,,MILE END,SA,,AU,+61 8 8450 2858,https://www.kss.com.au:443/locations/sa/adelaide/mile-end-storage,Mo-Fr 08:30-18:00; Sa 09:00-17:00; Su 10:00-16:00,Kennards Self Storage,Q115565997
 https://www.kss.com.au:443/locations/sa/adelaide/thebarton-storage,kennards_self_storage_au,Kennards Self Storage Thebarton,,THEBARTON,SA,,AU,+61 8 8443 8022,https://www.kss.com.au:443/locations/sa/adelaide/thebarton-storage,Mo-Fr 08:30-18:00; Sa 09:00-17:00; Su 10:00-16:00,Kennards Self Storage,Q115565997
 projectsadelaide,lj_hooker_au_nz,LJ Hooker Projects Adelaide,,TORRENSVILLE,SA,,AU,+61 8 8352 7111,https://projectsadelaide.ljhooker.com.au,,LJ Hooker,Q6456509
 mileendwoodville,lj_hooker_au_nz,LJ Hooker Mile End | Woodville,,TORRENSVILLE,SA,,AU,+61 8 8352 7111,https://mileendwoodville.ljhooker.com.au,Mo-Fr 09:00-17:30,LJ Hooker,Q6456509
+GS0004123,mercedes_benz,B.E.A. Motors Pty. Ltd.,,Mile End,South Australia,,AU,+61 8 8152 5000,http://www.mbadelaide.com.au,Mo-Fr 08:30-17:30; Sa 08:30-17:00,Mercedes-Benz,Q36008
+25,national_tiles_au,Mile End,,Mile End,South Australia,,AU,+61 8 8164 2530,https://www.nationaltiles.com.au/locations/mileend,Mo-Sa 09:00-17:00; Su 11:00-16:00,National Tiles,Q117157007
 61,nutrition_warehouse_au,Mile End,,Mile End,SA,,AU,+61 8 8443 8170,https://www.nutritionwarehouse.com.au/pages/mile-end-vitamins-and-supplements,Mo-We 09:00-17:30; Th 09:00-18:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 11:00-17:00,Nutrition Warehouse,Q117747424
+13,otr_au,OTR Mile End Drive Thru,,Mile End ,South Australia,,AU,,https://www.otr.com.au/locations/mile-end--195-south-road/otr-mile-end-drive-thru/,,OTR,Q116394019
 5067,pillow_talk_au,Mile End,,Mile End South,SA,,AU,+61 8 8355 0987,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Pillow Talk,Q120648495
+2125,ray_white_au_nz,Ray White West Torrens,,Mile End,South Australia,,AU,+61 8 7070 0595,http://www.raywhitewesttorrens.com.au/,,Ray White,Q81077729
+GS0004123,smart,B.E.A. Motors Pty. Ltd.,,Mile End,South Australia,,AU,+61 8 8152 5000,http://www.mbadelaide.com.au,,smart,Q156490
 3569,specsavers,Brickworks Marketplace,,Torrensville,SA,,AU,+61 8 8352 3822,https://www.specsavers.com.au/stores/thebarton,,Specsavers,Q2000610
 7569,specsavers,Brickworks Marketplace,,Torrensville,SA,,AU,+61 8 8352 3822,https://www.specsavers.com.au/stores/thebarton,,Specsavers,Q2000610
 3596,terry_white_chemmart_au,TerryWhite Chemmart Mile End,,Mile End,SA,,AU,+61 8 8443 5466,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-mile-end,Mo-Fr 09:00-18:00; Sa 09:00-17:00,Terry White Chemmart,Q24089773
 2331,terry_white_chemmart_au,TerryWhite Chemmart Torrensville,,Torrensville,SA,,AU,+61 8 8443 5155,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-torrensville,Mo-Sa 08:30-21:00; Su 09:00-18:00,Terry White Chemmart,Q24089773
 187,the_cheesecake_shop,Torrensville,"164 Henley Beach Road, Torrensville, SA, 5031",,SA,,AU,+61 8 8234 0077,https://www.cheesecake.com.au/find-bakery/torrensville/,Mo-Sa 08:30-20:00; Su 10:00-19:00,The Cheesecake Shop,Q117717103
 https://www.thegoodguys.com.au/mile-end,the_good_guys_au,The Good Guys Mile End,,Mile End,SA,,AU,+61 8 8354 8000,https://www.thegoodguys.com.au/mile-end,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,The Good Guys,Q7737217
+643,total_tools_au,Total Tools Thebarton,,Thebarton,South Australia,,AU,+61 8 8152 8100,https://www.totaltools.com.au/storelocator/thebarton,Mo-Fr 07:30-17:30; Sa 08:00-16:00; Su 10:00-15:00,Total Tools,Q116779059
 ,tyrepower_au,Adelaide Tyrepower,,Mile End,SA,,AU,+61 8 8354 4580,https://adelaidetyrepower.com.au/,,Tyrepower,Q108855867
 ,visa,,,TORRENSVILLE,SA,,AU,,,,,
+,visa,,,TORRENSVILLE,SOUTH AUSTRALIA,,AU,,,,,
+,visa,,,TORRENSVILLE,SOUTH AUSTRALIA,,AU,,,,,
 ,visa,,,MILE END,SA,,AU,,,,,
 ,visa,,,MILE END,SA,,AU,,,,,
 ,visa,,,MILE END,SA,,AU,,,,,

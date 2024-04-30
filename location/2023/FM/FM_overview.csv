@@ -5,10 +5,10 @@ UNKNOWN,moneygram,WENO CHUUK,1
 UNKNOWN,moneygram,KOSRAE,1
 UNKNOWN,moneygram,YAP,1
 UNKNOWN,moneygram,CHUUK,2
-CHUUK,western_union,Weno,1
-POHNPEI,western_union,Nett,2
-POHNPEI,western_union,Kolonia,2
-POHNPEI,western_union,Sokesh,1
-POHNPEI,western_union,Madolenihmw,1
+TRK,western_union,Weno,1
+PNI,western_union,Nett,2
+PNI,western_union,Kolonia,2
+PNI,western_union,Sokesh,1
+PNI,western_union,Madolenihmw,1
 YAP,western_union,Colonia,1
-KOSRAE,western_union,Lelu,1
+KSA,western_union,Lelu,1

@@ -1,11 +1,56 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 1051714,alamo,Stuttgart Train Station,,Stuttgart,BW,,DE,+49 711 1203076,,,ALAMO,Q1429287
 1051885,alamo,Stuttgart Downtown,,Stuttgart,BW,,DE,+49 711 1202680,,,ALAMO,Q1429287
+60514,botteg_aveneta,Stuttgart - Breuninger,,Stuttgart,Baden-Württemberg,,DE,+49 711 70730470,https://www.bottegaveneta.com/de-de/storelocator/stuttgart-breuninger,Mo-Sa 10:00-20:00,BottegAveneta,Q894874
+29454,burgerking,Burger King,,Stuttgart,Baden-Wuerttemberg,,DE,+49 711 90745870,https://www.burgerking.de/store-locator/store/restaurant_241632,Mo-Su 09:00-00:00,Burger King,Q177054
+55186872,deichmann,DEICHMANN Filiale Stuttgart Mailänder Platz 7,,Stuttgart,Baden-Württemberg,,DE,+49 711 88784486,https://stores.deichmann.com/de-de/de/baden-wuerttemberg/stuttgart/mailaender-platz-7,Mo-Th 10:00-20:00; Fr 10:00-21:30; Sa 09:30-20:00,Deichmann,Q664543
+1021905141,deichmann,DEICHMANN Filiale Stuttgart Königstr. 38,,Stuttgart,Baden-Württemberg,,DE,+49 711 99773962,https://stores.deichmann.com/de-de/de/baden-wuerttemberg/stuttgart/koenigstr-38,Mo-Fr 10:00-20:00; Sa 09:30-20:00,Deichmann,Q664543
+6505848,dunkin_de,"Dunkin Stuttgart, Klett-Passage/ Hauptbahnhof","Arnulf-Klett-Passage, 70173 Stuttgart, Duitsland",Stuttgart,Baden-Württemberg,,DE,,,Mo-Th 06:30-21:00; Fr 06:30-21:30; Sa 09:00-21:30; Su 09:00-19:00,Dunkin',Q847743
+6505849,dunkin_de,"Dunkin Stuttgart, Milaneo","Mailänder Platz 7, 70173 Stuttgart, Duitsland",Stuttgart,Baden-Württemberg,,DE,,,Mo-Th 10:00-20:00; Fr 10:00-21:30; Sa 09:30-20:00,Dunkin',Q847743
+0863,hema,HEMA,,Stuttgart,Baden-Wuerttemberg,,DE,+49 221 27067314,,,HEMA,Q903805
+stuttgart,hit_de,Stuttgart,,Stuttgart,Baden-Württemberg,,DE,,https://www.hit.de/maerkte/stuttgart,Mo-Sa 07:00-21:00,HIT,Q1548713
+DE0694,hm,Königstraße 14 Stuttgart,,Stuttgart,Baden-Württemberg,,DE,+49 800 6655900,,Mo-Sa 10:00-20:00,H&M,Q188326
+128,hypovereinsbank_de,HypoVereinsbank Stuttgart,,Stuttgart,Baden-Württemberg,,DE,+49 89 37848000,https://www.hypovereinsbank.de/hvb/kontaktwege/filiale#!/l/stuttgart/kronprinzstraße-20/128,"Mo-Tu 09:00-12:00,14:00-16:00; We 09:00-13:00; Th 09:00-12:00,14:00-17:00; Fr 09:00-13:00",HypoVereinsbank,Q220189
+4127,ikks,IKKS Women STUTTGART,,STUTTGART,Baden-Wuerttemberg,,DE,+49 711 55328430,,Mo-Fr 10:00-20:00; Sa 09:30-20:00,IKKS,Q3146711
+001410,karstadt_de,GALERIA Stuttgart Königstraße,,Stuttgart,Baden-Württemberg,,DE,+49 711 20360,,Mo-Sa 09:30-20:00,Karstadt,Q182910
+42135,lovisa,Lovisa,,Stuttgart,Baden-Württemberg,,DE,+49 221 65085897,,,Lovisa,Q106298409
 https://www.mediamarkt.de/de/store/stuttgart-milaneo-1350,media_markt_de,MediaMarkt Stuttgart Milaneo,,Stuttgart,BW,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/stuttgart-milaneo-1350,Mo-Fr 10:00-20:00; Sa 09:30-20:00,MediaMarkt,Q2381223
 1051713,national,Stuttgart Train Station,,Stuttgart,BW,,DE,+49 711 1203076,,,NATIONAL,Q1424142
 1051884,national,Stuttgart Downtown,,Stuttgart,BW,,DE,+49 711 1202680,,,NATIONAL,Q1424142
+268,nordsee,NORDSEE Stuttgart Schulstraße,,Stuttgart,Baden-Wuerttemberg,,DE,+49 711 292261,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Stuttgart%20Schulstr%20Meeresbuffet-268,Mo-Sa 11:00-19:30,Nordsee,Q74866
+418,nordsee,NORDSEE Stuttgart Klett-Passage Laden 28,,Stuttgart,Baden-Wuerttemberg,,DE,+49 711 87031250,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Stuttgart%20Klettpassage%20Snack-Shop-418,Mo-Sa 11:00-20:00; Su 12:00-18:00,Nordsee,Q74866
+0015,santander_de,Santander,,Stuttgart,Baden-Württemberg,,DE,+49 711 187450,,"Mo-Tu 09:00-13:00,14:00-18:00; We 09:00-13:00,14:00-16:00; Th 09:00-13:00,14:00-18:00; Fr 09:00-14:00",Santander,Q875292
 https://www.saturn.de/de/store/stuttgart-214,saturn_de,Saturn Stuttgart am Schlossplatz,,Stuttgart,BW,,DE,0221;+49 2224 3333,https://www.saturn.de/de/store/stuttgart-214,Mo-Sa 10:00-20:00,Saturn,Q2543504
+1019213,starbucks_eu,"Stuttgart, Milaneo Kiosk","Mailander Platz 7, 70173 Stuttgart",Stuttgart,Baden-Wuerttemberg,,DE,+49 711 99790840,,,Starbucks,Q37158
+1018800,starbucks_eu,"Stuttgart, Milaneo","Mailaender Platz, 70173 Stuttgart",Stuttgart,Baden-Wuerttemberg,,DE,+49 711 28482429,,,Starbucks,Q37158
+1025946,starbucks_eu,Stuttgart HB Kiosk,"Hauptbahnhof Stuttgart, 70173 Stuttgart",Stuttgart,Baden-Wuerttemberg,,DE,,,,Starbucks,Q37158
+1018803,starbucks_eu,"Stuttgart, Koenigsbau Passagen","Koenigstrasse 28, 70173 Stuttgart",Stuttgart,Baden-Wuerttemberg,,DE,,,,Starbucks,Q37158
+1018806,starbucks_eu,"Stuttgart, Koenigstrasse 44","Koenigstrasse 44, 70173 Stuttgart",Stuttgart,Baden-Wuerttemberg,,DE,,,,Starbucks,Q37158
 https://restaurants.subway.com/#15354408,subway,Subway Stuttgart Stadmitte Station,,Stuttgart,BW,,DE,+49 711 28464377,https://restaurants.subway.com/germany/bw/stuttgart/theodor-heuss-passage-4,Mo-Th 10:00-20:00; Fr 10:00-05:00; Sa 11:00-05:00; Su 11:00-20:00,Subway,Q244457
 https://restaurants.subway.com/#14927307,subway,Subway,,Stuttgart,BW,,DE,+49 711 12193140,https://restaurants.subway.com/germany/bw/stuttgart/eberhardstraße-49,Mo-Th 10:00-23:00; Fr 10:00-06:00; Sa 11:00-06:00; Su 12:00-23:00,Subway,Q244457
 https://restaurants.subway.com/#14924065,subway,Subway Königsbau Passagen,,Stuttgart,BW,,DE,+49 711 21573888,https://restaurants.subway.com/germany/bw/stuttgart/konigstraße-26,Mo-Sa 10:00-20:00,Subway,Q244457
 https://restaurants.subway.com/#14927241,subway,Subway,,Stuttgart,BW,,DE,+49 711 28483587,https://restaurants.subway.com/germany/bw/stuttgart/mailander-platz-7,Mo-Th 10:00-20:00; Fr 10:00-21:30; Sa 09:30-20:00,Subway,Q244457
+6367,tedi,TEDi GmbH & Co. KG,,Stuttgart,BADEN-WÜRTTEMBERG,,DE,+49 231 555770,https://www.tedi.com/stores/6367/de/BADEN-WÜRTTEMBERG/Stuttgart/Mailaender-Platz-7,Mo-Sa 00:00-24:00,TEDi,Q1364603
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
+dc50e207344452dd38a1ed64858d494a,western_union,MT HANDYLAND,,Stuttgart,BADEN WURTTEMBERG,,DE,(+49) 00800-20010001,https://location.westernunion.com/de/baden-wurttemberg/stuttgart/dc50e207344452dd38a1ed64858d494a,Mo-Sa 10:00-20:00,Western Union,Q861042
+9add0d6d5310f3f7ffc028e6245c12d9,western_union,PHONE SHOP,,Stuttgart,BADEN WUERTTEMBERG,,DE,+49 711 2848898,https://location.westernunion.com/de/baden-wuerttemberg/stuttgart/9add0d6d5310f3f7ffc028e6245c12d9,Mo-Fr 09:00-20:00; Sa 10:00-20:00,Western Union,Q861042
+ce93c1e25aa5102e3b6a54b63ceac4e6,western_union,PREMIUM STORE STUTTGART HBF,,Stuttgart,BADEN WUERTTEMBERG,,DE,+49 711 88787500,https://location.westernunion.com/de/baden-wuerttemberg/stuttgart/ce93c1e25aa5102e3b6a54b63ceac4e6,Mo-Sa 10:00-20:00,Western Union,Q861042
+046f2db6b1dde9d6ddbc2dd7872df2ba,western_union,ORIENTSHOP,,Stuttgart,BADEN WUERTTEMBERG,,DE,+49 711 297692,https://location.westernunion.com/de/baden-wuerttemberg/stuttgart/046f2db6b1dde9d6ddbc2dd7872df2ba,Mo-Sa 09:00-20:00,Western Union,Q861042

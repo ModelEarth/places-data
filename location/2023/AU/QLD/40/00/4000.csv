@@ -1,7 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 25,99_bikes_au,Brisbane CBD,,Brisbane,QLD,,AU,+61 7 3051 0614,,Mo-Fr 09:00-06:00; Sa 10:00-04:00,99 Bikes,Q110288298
 13622382,ally_fashion_au,Uptown Queens Street,,Brisbane,QLD,,AU,+61 7 3532 3893,,,Ally Fashion,Q19870623
+300,angus_and_coote_au,Brisbane Uptown,SH 149B Uptown Centre 91 Queen Street Brisbane City QLD 4000,Brisbane City,Queensland,,AU,+61 7 3210 6238,https://www.anguscoote.com.au/stores/brisbane-uptown,Mo-Th 09:00-17:30; Fr 09:00-20:00; Sa 09:00-17:00; Su 10:00-16:00,Angus & Coote,Q18162112
 AU-1166,anytime_fitness,Anytime Fitness,,Brisbane,QLD,,AU,+61 421 666 711,https://anytimefitness.com.au/gyms/au-1166/brisbane-qld-4000/,,Anytime Fitness,Q4778364
+R466,apple,Apple Brisbane,,Brisbane City,Queensland,,AU,+61 7 3182 9000,https://www.apple.com/au/retail/brisbane,Mo-Th 09:00-18:00; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-16:00,Apple,Q421253
 5171,aquila_au,Wintergarden,,Brisbane City,QLD,,AU,+61 7 3211 2506,,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-16:00,Aquila,Q17985574
 RED0010713,australia_post_au,,,PETRIE TERRACE,QLD,,AU,,,,Australia Post,Q1142936
 RED0010688,australia_post_au,,,BRISBANE,QLD,,AU,,,,Australia Post,Q1142936
@@ -46,6 +48,9 @@ RED0010712,australia_post_au,,,BRISBANE,QLD,,AU,,,,Australia Post,Q1142936
 RED0010694,australia_post_au,,,BRISBANE,QLD,,AU,,,,Australia Post,Q1142936
 RED0010709,australia_post_au,,,BRISBANE,QLD,,AU,,,,Australia Post,Q1142936
 RED0010719,australia_post_au,,,SPRING HILL,QLD,,AU,,,,Australia Post,Q1142936
+https://www.avis.com/en/locations/au/ql/fortitude-valley/vt9,avis,Avis Australia Brisbane,,Brisbane,Queensland,,AU,+61 7 3406 5188,https://www.avis.com/en/locations/au/ql/fortitude-valley/vt9,Mo-Fr 08:00-17:00; Sa-Su 08:00-14:00,Avis,Q791136
+https://www.avis.com/en/locations/au/ql/brisbane/bn0,avis,Avis Australia Brisbane,,Brisbane,Queensland,,AU,+61 2 9353 9000,https://www.avis.com/en/locations/au/ql/brisbane/bn0,Mo-Fr 08:00-17:00; Sa-Su 08:00-14:00,Avis,Q791136
+https://www.avis.com/en/locations/au/ql/brisbane/vt9,avis,Avis Australia Brisbane,,Brisbane,Queensland,,AU,+61 7 3406 5188,https://www.avis.com/en/locations/au/ql/brisbane/vt9,Mo-Fr 08:00-17:00; Sa-Su 08:00-14:00,Avis,Q791136
 127,betts_au,AIRFLEX QUEEN ST,,Brisbane,QLD,,AU,+61 409 333 037,,Mo-Th 09:00-18:00; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-17:00,Betts,Q118555401
 249009,cellarbrations_au,CELLARBRATIONS AT SPRING HILL,,SPRING HILL,QLD,,AU,+61 7 3893 2344,,Mo 11:00-20:00; Tu-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 11:00-20:00,Cellarbrations,Q109807592
 020,city_beach_au,Queen Street,"City Beach Queen Street Mall, 120 Queen St.",Brisbane,QLD,,AU,+61 7 3405 8820,,Mo-Th 09:00-19:00; Fr 09:00-21:00; Sa 08:30-19:00; Su 10:00-17:00,City Beach,Q16958619
@@ -71,6 +76,7 @@ australia#ey-parthenon-brisbane,ernst_young,EY-Parthenon Brisbane,"Level 51, 111
 40,grilld_au,Grill'd Eagle St,,BRISBANE CITY,QLD,,AU,+61 7 3221 2907,,,Grill'd,Q18165852
 56,grilld_au,Grill'd Wintergarden,,BRISBANE CITY,QLD,,AU,+61 7 3003 1500,,Mo-Th 10:30-22:00; Fr-Sa 10:30-23:00; Su 10:30-22:00,Grill'd,Q18165852
 858,guzmany_gomez,Post Office Square,,Brisbane,QLD,,AU,+61 7 3188 1721,https://www.guzmanygomez.com.au/locations/Post-Office-Square/,Mo-Fr 07:00-21:55,Guzman y Gomez,Q23019759
+AU0009,hm,Queen Street Mall,,Brisbane,Queensland,,AU,+61 1300 401 300,,Mo-Th 09:00-19:00; Fr 09:00-21:00; Sa 09:00-18:00; Su 10:00-17:00,H&M,Q188326
 9924022,hugo_boss,BOSS Menswear Shop,,Brisbane,QLD,,AU,+61 7 3243 9000,https://www.hugoboss.com/us/storedetail?storeid=9924022,Mo-Th 09:30-19:00; Fr 09:30-21:00; Sa 09:00-17:30; Su 10:00-17:30,Hugo Boss,Q491627
 9924046,hugo_boss,BOSS Womenswear Shop,,Brisbane,QLD,,AU,+61 7 3012 9607,https://www.hugoboss.com/us/storedetail?storeid=9924046,Mo-Th 09:30-19:00; Fr 09:30-21:00; Sa 09:00-17:30; Su 10:00-17:30,Hugo Boss,Q491627
 9924026,hugo_boss,BOSS Store,,Brisbane,QLD,,AU,+61 7 3012 7433,https://www.hugoboss.com/us/storedetail?storeid=9924026,Mo-We 10:00-17:00; Th-Fr 10:00-18:00; Sa 10:00-17:00; Su 11:00-16:00,Hugo Boss,Q491627
@@ -97,10 +103,17 @@ BNEDT,marriott,Brisbane Marriott Hotel,,Brisbane,QLD,,AU,+61 7 3303 8000,https:/
 https://www.nandos.com.au/restaurants/qld/brisbane-cbd-festival-towers,nandos,BRISBANE CBD FESTIVAL TOWERS,,Brisbane,QLD,,AU,+61 1300 626 367,https://www.nandos.com.au/restaurants/qld/brisbane-cbd-festival-towers,,Nando's,Q3472954
 9896785,night_owl_au,NightOwl Albert Street,"132 Albert Street, Brisbane, QLD, 4000, AU",Brisbane,QLD,,AU,+61 7 3210 6870,https://nightowl.com.au/store-locator/?location=nightowl-albert-street-brisbane-qld,Mo-Th 06:00-01:00; Fr-Sa 06:00-03:00; Su 07:00-01:00,NightOwl,Q7033183
 9896787,night_owl_au,NightOwl Mary Street,"73 Mary Street, Brisbane, QLD, 4000, AU",Brisbane,QLD,,AU,+61 7 3012 7073,https://nightowl.com.au/store-locator/?location=nightowl-mary-street-brisbane-qld,Mo-Fr 06:00-24:00; Sa-Su 07:00-24:00,NightOwl,Q7033183
+75,novo_au,Novo Uptown,,Brisbane,Queensland,,AU,+61 7 3211 0488,,,NOVO,Q120669012
 10,nutrition_warehouse_au,Brisbane City,,Brisbane,QLD,,AU,+61 7 3221 2100,https://www.nutritionwarehouse.com.au/pages/brisbane-city-vitamins-and-supplements,Mo-Fr 08:00-18:00; Sa 09:00-16:00; Su 10:00-16:00,Nutrition Warehouse,Q117747424
 W411,officeworks_au,"Adelaide St, Officeworks",,Brisbane,QLD,,AU,+61 7 3020 2500,https://www.officeworks.com.au/shop/officeworks/storepage/W411/QLD/Brisbane,Mo-Fr 07:00-19:00; Sa 08:00-17:00; Su 09:00-17:00,Officeworks,Q7079486
 OF4244,oporto_au,The Barracks,,Petrie Terrace,QLD,,AU,+61 7 3876 5376,https://www.oporto.com.au/locations/the-barracks,Mo-Fr 10:30-20:30; Sa-Su 11:00-20:30,Oporto,Q4412342
 https://www.qbd.com.au/locations/brisbane-city/,qbd_books_au,QBD Books - Brisbane City,,Brisbane,QLD,,AU,+61 7 3229 4567,https://www.qbd.com.au/locations/brisbane-city/,Mo-Th 08:00-18:00; Fr 08:00-21:00; Sa 08:30-17:00; Su 09:00-17:00,QBD Books,Q7270909
+270,ray_white_au_nz,Ray White Brisbane City,,Brisbane,Queensland,,AU,+61 7 3231 1000,raywhitebrisbanecity.com.au,,Ray White,Q81077729
+1635,ray_white_au_nz,Ray White Rural Queensland,,Brisbane,Queensland,,AU,+61 7 3231 2222,http://www.raywhiteruralqld.com.au/,,Ray White,Q81077729
+489,ray_white_au_nz,Ray White Rural Corporate,,Brisbane,Queensland,,AU,+61 7 3231 2200,www.raywhiterurallivestock.com.au,,Ray White,Q81077729
+3355,ray_white_au_nz,Ray White Rural Brisbane,,Brisbane,Queensland,,AU,+61 7 3231 2222,https://raywhiteruralbrisbane.com.au,,Ray White,Q81077729
+3164,ray_white_au_nz,Ray White Inner Brisbane Apartments,,Brisbane,Queensland,,AU,+61 7 3638 4660,https://raywhiteinnerbrisbaneapts.com.au,,Ray White,Q81077729
+YD-404,retail_apparel_group,yd. Brisbane CBD,"Shop 146, The Myer Centre, 91 Queen Street",Brisbane City,Queensland,,AU,+61 7 2105 1521,https://www.yd.com.au/au/store/brisbane_cbd,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-17:00,yd.,Q113469019
 3,scooter_hut_au,Scooter Hut Brisbane City,,Brisbane City,QLD,,AU,+61 7 3832 6570,,Mo-Sa 09:00-17:30; Su 10:00-16:00,Scooter Hut,Q117747623
 4134,seven_eleven_au,Aurora,,Brisbane,QLD,,AU,+61 7 3832 3213,,24/7,7-Eleven,Q259340
 4126,seven_eleven_au,Spring Hill,,Spring Hill,QLD,,AU,+61 7 3839 7263,,24/7,7-Eleven,Q259340
@@ -114,6 +127,8 @@ https://www.qbd.com.au/locations/brisbane-city/,qbd_books_au,QBD Books - Brisban
 4346,seven_eleven_au,Lower Creek Street,,Brisbane City,QLD,,AU,+61 497 093 681,,24/7,7-Eleven,Q259340
 Brisbane,shaver_shop,Brisbane,,Brisbane,QLD,,AU,+61 7 3012 7722,https://www.shavershop.com.au/stores/QLD/Brisbane,Mo-Th 09:00-17:30; Fr 09:00-19:00; Sa 09:00-17:00; Su 22:00-16:00,Shaver Shop,Q119443589
 2494360,sheike_au,Wintergarden,,Brisbane,QLD,,AU,+61 7 3211 9069,,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-16:00,SHEIKE,Q117747877
+2778,snap_fitness,Brisbane City,15 Adelaide Street,Brisbane,Queensland,,AU,+61 447 135 119,https://www.snapfitness.com/au/gyms/brisbane-city,24/7,Snap Fitness,Q7547254
+2643,snap_fitness,Spring Hill,375 Turbot Street,Spring Hill,Queensland,,AU,+61 467 592 617,https://www.snapfitness.com/au/gyms/spring-hill,24/7,Snap Fitness,Q7547254
 QBRS,spendless_au,Brisbane,,Brisbane City,QLD,,AU,+61 7 3210 0364,,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-16:00,Spendless,Q120668938
 14103,sportscraft,David Jones Brisbane,,Brisbane,QLD,,AU,+61 7 3243 9000,https://www.sportscraft.com.au/store-locator/store-details?id=14103,Mo-We 09:30-19:00; Th-Fr 09:30-20:00; Sa 09:00-17:30; Su 09:30-18:00,Sportscraft,Q7579966
 14102,sportscraft,David Jones Brisbane,,Brisbane,QLD,,AU,+61 7 3243 9000,https://www.sportscraft.com.au/store-locator/store-details?id=14102,Mo-We 09:30-19:00; Th-Fr 09:30-20:00; Sa 09:00-17:30; Su 09:30-18:00,Sportscraft,Q7579966
@@ -123,6 +138,7 @@ https://stores.sunglasshut.com/au/qld/brisbane/91-queen-street-the-myer-centre,s
 16,t2,T2 - Queens Plaza,,Brisbane,QLD,,AU,+61 7 3220 2238,,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:30-16:00,T2,Q48802134
 ZTRM,telstra_au,Brisbane,,Brisbane,QLD,,AU,+61 1800 725 914,,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-16:00,Telstra,Q721162
 1402,terry_white_chemmart_au,TerryWhite Chemmart Brisbane City,,Brisbane,QLD,,AU,+61 7 3221 3416,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-brisbane-city,Mo-Fr 07:00-18:00; Sa 09:30-15:30; Su 10:00-15:00,Terry White Chemmart,Q24089773
+11631260827671,thebodyshop,Brisbane Mall,,Brisbane,Queensland,,AU,,https://www.thebodyshop.com/en-au/store-details/brisbane-mall/8893,,The Body Shop,Q837851
 TCCAUS0274,the_coffee_club_au,TCC - Supreme Courts,"G.A 35 Brisbane Supreme Courts, 415 George Street, Brisbane, QLD, Australia, 4000",Brisbane,QLD,,AU,+61 7 3867 5401,https://coffeeclub.com.au/pages/store-details?country=Australia&name=brisbane-supreme-courts,Mo-Th 06:30-15:00; Fr 06:30-20:00; Sa 07:00-12:00,The Coffee Club,Q7726599
 TCCAUS0403,the_coffee_club_au,TCC - Charlotte St,"128 Charlotte St, Brisbane, QLD, Australia, 4000",Brisbane,QLD,,AU,+61 7 3027 8101,https://coffeeclub.com.au/pages/store-details?country=Australia&name=charlotte-st,Mo-Su 06:00-21:00,The Coffee Club,Q7726599
 4360,toyworld_au,Toyworld Brisbane,,Brisbane,QLD,,AU,+61 7 3221 4289,https://www.toyworld.com.au/pages/toyworld-brisbane,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 08:30-17:00; Su 09:30-16:30,Toyworld,Q95923071
@@ -149,6 +165,7 @@ dd7f1ef0-2962-4a17-ac7b-f0208c0419d9,travelex,Adelaide Street Brisbane,"Shop 3, 
 ,visa,,,BRISBANE,QLD,,AU,,,,,
 ,visa,,,BRISBANE 189G,QLD,,AU,,,,,
 ,visa,,,BRISBANE (231 G),QLD,,AU,,,,,
+,visa,,,BRISBANE,QUEENSLAND,,AU,,,,,
 ,visa,,,BRISBANE (333G),QLD,,AU,,,,,
 ,visa,,,BRISBANE,QLD,,AU,,,,,
 ,visa,,,BRISBANE,QLD,,AU,,,,,
@@ -159,6 +176,7 @@ dd7f1ef0-2962-4a17-ac7b-f0208c0419d9,travelex,Adelaide Street Brisbane,"Shop 3, 
 ,visa,,,BRISBANE,QLD,,AU,,,,,
 ,visa,,,BRISBANE,QLD,,AU,,,,,
 ,visa,,,BRISBANE,QLD,,AU,,,,,
+,visa,,,BRISBANE,QUEENSLAND,,AU,,,,,
 ,visa,,,BRISBANE,QLD,,AU,,,,,
 ,visa,,,BRISBANE,QLD,,AU,,,,,
 ,visa,,,BRISBANE,QLD,,AU,,,,,
@@ -179,6 +197,7 @@ dd7f1ef0-2962-4a17-ac7b-f0208c0419d9,travelex,Adelaide Street Brisbane,"Shop 3, 
 ,visa,,,BRISBANE (174A),QLD,,AU,,,,,
 ,visa,,,BRISBANE CITY,QLD,,AU,,,,,
 ,visa,,,BRISBANE CITY,QLD,,AU,,,,,
+,visa,,,BRISBANE,QUEENSLAND,,AU,,,,,
 ,visa,,,BRISBANE,QLD,,AU,,,,,
 ,visa,,,BRISBANE,QLD,,AU,,,,,
 ,visa,,,BRISBANE,QLD,,AU,,,,,
@@ -188,8 +207,10 @@ dd7f1ef0-2962-4a17-ac7b-f0208c0419d9,travelex,Adelaide Street Brisbane,"Shop 3, 
 ,visa,,,BRISBANE,QLD,,AU,,,,,
 ,visa,,,SPRING HILL,QLD,,AU,,,,,
 ,visa,,,SPRING HILL,QLD,,AU,,,,,
+,visa,,,BRISBANE,QUEENSLAND,,AU,,,,,
 ,visa,,,BRISBANE (99C),QLD,,AU,,,,,
 ,visa,,,BRISBANE,QLD,,AU,,,,,
+,visa,,,BRISBANE,QUEENSLAND,,AU,,,,,
 ,visa,,,BRISBANE,QLD,,AU,,,,,
 ,visa,,,SPRING HILL,QLD,,AU,,,,,
 ,visa,,,BRISBANE,QLD,,AU,,,,,

@@ -1,8 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 1040229,alamo,Adelaide Airport,,Adelaide,SA,,AU,+61 8 8166 3208,,,ALAMO,Q1429287
+https://store.aldi.com.au/#25897168,aldi_sud_au,ALDI Adelaide,,,South Australia,,AU,+61 132534,https://store.aldi.com.au/sa/adelaide/2-butler-boulevard,Mo-We 08:30-20:00; Th 08:30-21:00; Fr 08:30-20:00; Sa 08:00-17:00; Su 09:00-17:00,ALDI,Q41171672
 531020_PO,australia_post_au,ADELAIDE AIRPORT LPO,,ADELAIDE AIRPORT,SA,,AU,+61 8 8234 4022,,,Australia Post,Q1142936
 RED0017526,australia_post_au,,,ADELAIDE AIRPORT,SA,,AU,,,,Australia Post,Q1142936
 RED0017528,australia_post_au,,,ADELAIDE AIRPORT,SA,,AU,,,,Australia Post,Q1142936
+https://www.avis.com/en/locations/au/sa/adelaide/al9,avis,Avis Australia Adelaide Airport,,Adelaide,South Australia,,AU,+61 2 9353 9000,https://www.avis.com/en/locations/au/sa/adelaide/al9,Mo-Fr 06:00-23:00; Sa 06:00-22:00; Su 06:00-23:00,Avis,Q791136
+https://www.avis.com/en/locations/au/sa/adelaide/adl,avis,Avis Australia Adelaide Airport,,Adelaide,South Australia,,AU,+61 2 9353 9000,https://www.avis.com/en/locations/au/sa/adelaide/adl,Mo-Fr 06:00-23:00; Sa 06:00-22:00; Su 06:00-23:00,Avis,Q791136
 16,betts_au,BRAND DIRECT SA - Selected Betts Kids School Shoes,,Adelaide Airport,SA,,AU,+61 419 555 823,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Betts,Q118555401
 9924098,hugo_boss,BOSS Outlet,,Adelaide Airport,SA,,AU,,https://www.hugoboss.com/us/storedetail?storeid=9924098,Mo-Fr 09:00-17:30; Sa 09:00-17:00; Su 12:00-17:00,Hugo Boss,Q491627
 742,jbhifi,Adelaide Domestic Airport,,ADELAIDE AIRPORT,SA,,AU,+61 460 435 154,,Mo-Fr 05:00-20:00; Sa 06:00-19:00; Su 06:00-20:00,JB Hi-Fi,Q3310113
@@ -18,7 +21,11 @@ https://www.kss.com.au:443/locations/sa/adelaide/adelaide-airport-storage,kennar
 9501168,mcdonalds_qstore,WEST BEACH SA,,West Beach,SA,,AU,+61 8 8235 1812,,Mo-Su 06:00-23:00,McDonald's,Q38076
 9502060,mcdonalds_qstore,Adelaide Airport,,Adelaide ,SA,,AU,+61 8 8424 9000,,Mo-Su 04:30-22:00,McDonald's,Q38076
 1040004,national,Adelaide Airport,,Adelaide,SA,,AU,+61 8 8166 3208,,,NATIONAL,Q1424142
+65,novo_au,Novo Adelaide Harbour Town,,Adelaide Airport,South Australia,,AU,+61 8 8356 9181,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,NOVO,Q120669012
 174,oxford_au,Adelaide Airport,,Adelaide Airport,SA,,AU,+61 8 7200 5603,,Mo-Fr 05:00-20:00; Sa-Su 06:00-21:00,Oxford,Q117747475
+YD-307,retail_apparel_group,"yd. Harbour Town Outlet, SA","Shop T21Y, Harbourtown Shopping Centre, 727 Tapleys Hill Road",Adelaide Airport,South Australia,,AU,+61 8 8257 3469,https://www.yd.com.au/au/store/harbour_town_outlet_sa,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,yd.,Q113469019
+TC-507,retail_apparel_group,Tarocash Harbour Town Adelaide,"Shop T21Y, Harbour Town, 727 Tapleys Hill Road",Adelaide Airport,South Australia,,AU,+61 8 8257 3470,https://www.tarocash.com.au/au/store/adelaide-airport,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Tarocash,Q7686519
+RW-501,retail_apparel_group,Rockwear DFO Harbourtown (SA),"Shop T39 Harbour Town Adelaide, 727 Tapleys Hill Road",Adelaide Airport,South Australia,,AU,+61 8 8257 3482,https://www.rockwear.com.au/store/harbour-town-adelaide,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa-Su 09:00-17:00,Rockwear,Q113469029
 Harbour-Town-Adelaide,shaver_shop,Harbour Town Adelaide,,Adelaide Airport,SA,,AU,+61 8 7200 3569,https://www.shavershop.com.au/stores/SA/Harbour-Town-Adelaide,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Shaver Shop,Q119443589
 SHBT,spendless_au,Harbour Town ,,Adelaide Airport,SA,,AU,+61 8 8356 2496,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Spendless,Q120668938
 https://stores.sunglasshut.com/au/sa/west-beach/shop-t11-harbourtown-shopping-centre,sunglass_hut_1,Sunglass Hut Adelaide Harbourtown DFO,,West Beach,SA,,AU,+61 8 8353 5565,https://stores.sunglasshut.com/au/sa/west-beach/shop-t11-harbourtown-shopping-centre,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Sunglass Hut,Q136311

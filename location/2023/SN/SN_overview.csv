@@ -1,15 +1,15 @@
 State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,4
-DELACOMMUNEDEDAKARBP2631,avis,Dakar,1
-DIASS,avis,Diass,1
-DAKAR,deloitte,unknown,1
+DK,avis,Dakar,1
+SL,avis,Diass,1
+DK,deloitte,unknown,1
 UNKNOWN,ernst_young,Dakar,1
 UNKNOWN,ford,Dakar,5
 01,hugo_boss,Dakar,1
 UNKNOWN,leonidas,Dakar,2
 UNKNOWN,man_truck_and_bus,Dakar,1
 UNKNOWN,marriott,Dakar,1
-DAKARREGION,mercedes_benz,Dakar,1
+DK,mercedes_benz,Dakar,1
 UNKNOWN,moneygram,GUEDIAWAYE,121
 UNKNOWN,moneygram,DAKAR,4082
 UNKNOWN,moneygram,DIAMALAYE,1
@@ -380,188 +380,185 @@ UNKNOWN,visa,LOUGA,1
 UNKNOWN,visa,DAKAR,57
 UNKNOWN,visa,DAKR,1
 UNKNOWN,visa,SAINT LOUIS,2
-SAINTLOUIS,western_union,Podor,6
-LOUGA,western_union,Louga,76
-LOUGA,western_union,Kebemer,11
-DAKAR,western_union,Dakar,1848
-THIES,western_union,Thies,187
-DAKAR,western_union,Pikine,60
+SL,western_union,Podor,6
+LG,western_union,Louga,76
+LG,western_union,Kebemer,11
+DK,western_union,Dakar,1849
+TH,western_union,Thies,187
+DK,western_union,Pikine,60
 RUFISQUE,western_union,Rufisque,2
-THIES,western_union,Mbour,103
-KAOLACK,western_union,Kaolack,142
-KAOLACK,western_union,Koalack,1
-DIOURBEL,western_union,Diourbel,105
-TAMBACOUNDA,western_union,Tambacounda,130
-SAINTLOUIS,western_union,Saint-louis,14
-KOLDA,western_union,Medina Gounas,1
-DIOURBEL,western_union,Mbacke,9
+TH,western_union,Mbour,103
+KL,western_union,Kaolack,143
+KL,western_union,Koalack,1
+DB,western_union,Diourbel,105
+TC,western_union,Tambacounda,130
+SL,western_union,Saint-louis,14
+KD,western_union,Medina Gounas,1
+DB,western_union,Mbacke,9
 SENEGAL,western_union,Dakar,200
-TOUBA,western_union,Touba,61
-DIOURBEL,western_union,Touba,106
+LG,western_union,Touba,61
+DB,western_union,Touba,106
 SENE,western_union,Touba,1
-TAMBACOUNDA,western_union,Bakel,14
-TOUBA,western_union,Bakel,1
-ZIGUINCHOR,western_union,Ziguinchor,110
-SEDHIOU,western_union,Diaroume,1
-TAMBACOUNDA,western_union,Goudiry,3
-TAMBACOUNDA,western_union,Tambcounda,1
-MATAM,western_union,Ouaounde,1
-MATAM,western_union,Matam,41
-TAMBACOUNDA,western_union,Gabou,1
-KOLDA,western_union,Kolda,40
-MATAM,western_union,Kanel,10
-MATAM,western_union,Dakar,1
-MATAM,western_union,Waounde,3
+TC,western_union,Bakel,14
+LG,western_union,Bakel,1
+ZG,western_union,Ziguinchor,110
+SE,western_union,Diaroume,1
+TC,western_union,Goudiry,3
+TC,western_union,Tambcounda,1
+MT,western_union,Ouaounde,1
+MT,western_union,Matam,41
+TC,western_union,Gabou,1
+KD,western_union,Kolda,40
+MT,western_union,Kanel,10
+MT,western_union,Dakar,1
+MT,western_union,Waounde,3
 PODOR,western_union,Podor,10
-DAKAR,western_union,Matam,1
+DK,western_union,Matam,1
 UNKNOWN,western_union,Ziguinchor,3
 SENEGAL,western_union,Ziguinchor,3
 SENEGAL,western_union,Kolda,6
-TAMBACOUNDA,western_union,Ziguinchor,1
-MATAM,western_union,Wodobere,1
-SINTHIOUGARBA,western_union,Matam,1
-DAKAR,western_union,Guediawaye,51
-MATAM,western_union,Fouta,2
+TC,western_union,Ziguinchor,1
+MT,western_union,Wodobere,1
+LG,western_union,Matam,1
+DK,western_union,Guediawaye,51
+MT,western_union,Fouta,2
 OUROSSOGUI,western_union,Ourossogui,2
-TAMBACOUNDA,western_union,Goudiri,1
+TC,western_union,Goudiri,1
 PODOR,western_union,Matam,2
-KOBILODIADIABE,western_union,Matam,1
-SEDHIOU,western_union,Satioum,1
-SAINTLOUIS,western_union,Saint Louis,51
-SEDHIOU,western_union,Goudomp,1
-MATAM,western_union,Thilogne,1
-KOLDA,western_union,Velingara,3
-ZIGUINCHOR,western_union,Bignona,3
-ZIGUINCHOR,western_union,Casamance,1
+KD,western_union,Matam,1
+SE,western_union,Satioum,1
+SL,western_union,Saint Louis,51
+SE,western_union,Goudomp,1
+MT,western_union,Thilogne,1
+KD,western_union,Velingara,3
+ZG,western_union,Bignona,3
+ZG,western_union,Casamance,1
 UNKNOWN,western_union,Velingara,1
-TAMBACOUNDA,western_union,Koumpetoum,1
+TC,western_union,Koumpetoum,1
 SENEGAL,western_union,Tambacounda,7
-MATAM,western_union,Ourossogui,2
-MATAM,western_union,Podor,1
-THIAM,western_union,Boinadji,1
+MT,western_union,Ourossogui,2
+MT,western_union,Podor,1
+MT,western_union,Boinadji,1
 UNKNOWN,western_union,Tambacounda,1
-TAMBACOUNDA,western_union,Tamba,1
-TAMBA,western_union,Tamba,1
+TC,western_union,Tamba,2
 CASAMANCE,western_union,Sedhiou,1
 SENEGAL,western_union,Kaolack,22
-FATICKSN,western_union,Baouth,1
-CAMARA,western_union,Podor,1
+FK,western_union,Baouth,1
+DK,western_union,Podor,1
 PODOR,western_union,Saint-louis,1
-SEDHIOU,western_union,Sedhiou,9
-MBOUR,western_union,Mbour,12
-SEDHIOU,western_union,Kolda,1
-ZIGUINCHOR,western_union,Sedhiou,1
-KOLDA,western_union,Sedhiou,1
-TAMBACOUNDA,western_union,Kidira,7
+SE,western_union,Sedhiou,9
+DB,western_union,Mbour,12
+SE,western_union,Kolda,1
+ZG,western_union,Sedhiou,1
+KD,western_union,Sedhiou,1
+TC,western_union,Kidira,7
 UNKNOWN,western_union,Kolda,7
 UNKNOWN,western_union,Dakar,35
-NDIAYE,western_union,Kolda,1
-DAKAR,western_union,Ngor,2
-KAOLACK,western_union,Nioro Du Rip,4
+TC,western_union,Kolda,1
+DK,western_union,Ngor,2
+KL,western_union,Nioro Du Rip,4
 UNKNOWN,western_union,Sedhiou,2
-DAKAR,western_union,Yoff,1
-THIES,western_union,Dakar,3
-THIES,western_union,Mboro,5
-DIOURBEL,western_union,Bambey,6
+DK,western_union,Yoff,1
+TH,western_union,Dakar,3
+TH,western_union,Mboro,5
+DB,western_union,Bambey,6
 SENEGAL,western_union,Sedhiou,1
-DAKAR,western_union,Keur Massar,3
-DAKAR,western_union,Grand Yoff,3
-DAKAR,western_union,Rufisque,76
-DAKAR,western_union,Fass,1
-DAKAR,western_union,Gueule Tapee,1
-DAKAR,western_union,Medina,2
+DK,western_union,Keur Massar,3
+DK,western_union,Grand Yoff,3
+DK,western_union,Rufisque,76
+DK,western_union,Fass,1
+DK,western_union,Gueule Tapee,1
+DK,western_union,Medina,2
 NIANG,western_union,Dakar,1
-DAKAR,western_union,Bopp,1
+DK,western_union,Bopp,1
 UNKNOWN,western_union,Mbacke,3
-DAKAR,western_union,Colobane,1
-DAKAR,western_union,Castor,1
-DAKAR,western_union,Parcelles Assainies,1
+DK,western_union,Colobane,1
+DK,western_union,Castor,1
+DK,western_union,Parcelles Assainies,1
 UNKNOWN,western_union,Diourbel,3
-DAKAR,western_union,Hann Mariste,2
-DAKAR,western_union,00687925,1
+DK,western_union,Hann Mariste,2
+DK,western_union,00687925,1
 UNKNOWN,western_union,Touba,6
-DAKR,western_union,Dakar,1
 FALL,western_union,Dakar,1
 SENEGAL,western_union,Pikine,4
 UNKNOWN,western_union,Pikine,1
 BARGNY,western_union,Dakar,1
-SAINTLOUIS,western_union,Saintlouis,5
-DAKAR,western_union,Thiaroye,1
-SAINTLOUIS,western_union,Dagana,5
-DAKAR,western_union,Malika,2
-DAKAR,western_union,Yeumbeul,3
-SEDHIOU,western_union,Bounkiling,1
+SL,western_union,Saintlouis,5
+DK,western_union,Thiaroye,1
+SL,western_union,Dagana,5
+DK,western_union,Malika,2
+DK,western_union,Yeumbeul,3
+SE,western_union,Bounkiling,1
 LO,western_union,Rosso,1
-DAKAR,western_union,Fadia,1
-MBAR,western_union,Mbar,1
-SAINTLOUIS,western_union,Richard Toll,2
-FATICK,western_union,Karang Poste,1
-DAKAR,western_union,Tivaoune Peulh,1
-DAKAR,western_union,Mbao,3
-DAKAR,western_union,Akar,1
-THIESS,western_union,Thiess,1
-SAINTLOUIS,western_union,Sanar,1
+DK,western_union,Fadia,1
+TC,western_union,Mbar,1
+SL,western_union,Richard Toll,2
+FK,western_union,Karang Poste,1
+DK,western_union,Tivaoune Peulh,1
+DK,western_union,Mbao,3
+DK,western_union,Akar,1
+TH,western_union,Thiess,1
+SL,western_union,Sanar,1
 SENEGAL,western_union,Saint -louis,1
-THIES,western_union,Popenguine,1
+TH,western_union,Popenguine,1
 UNKNOWN,western_union,Thies,2
-THIES,western_union,Nguaparou,1
-FATICK,western_union,Fatick,39
+TH,western_union,Nguaparou,1
+FK,western_union,Fatick,39
 SENEGAL,western_union,Thies,11
-THIES,western_union,Diass,1
-THIES,western_union,Saly,1
+TH,western_union,Diass,1
+TH,western_union,Saly,1
 SENEGAL,western_union,Mbour,4
-THIES,western_union,Ngaparou,1
+TH,western_union,Ngaparou,1
 UNKNOWN,western_union,Tivaouane,2
-THIES,western_union,Pout,1
-THIES,western_union,Ngaparrou,1
+TH,western_union,Pout,1
+TH,western_union,Ngaparrou,1
 SENEGAL,western_union,Diourbel,19
-FATICK,western_union,Foundiougne,1
-THIES,western_union,Tivaouane,18
+FK,western_union,Foundiougne,1
+TH,western_union,Tivaouane,18
 UNKNOWN,western_union,Mbour,1
-THIES,western_union,Joal,2
-DAKAR,western_union,Mbour,1
-MBOUR,western_union,Mbour Sn,1
+TH,western_union,Joal,2
+DK,western_union,Mbour,1
+DB,western_union,Mbour Sn,1
 RAO,western_union,Saint-louis,1
-THIES,western_union,Nianing,1
-FATICK,western_union,Toubacouta,1
+TH,western_union,Nianing,1
+FK,western_union,Toubacouta,1
 SENEGAL,western_union,Tivaouane,3
-TAMBACOUNDA,western_union,Koumpentoum,2
-SAINTLOUIS,western_union,Thies,1
-FATICK,western_union,Diofior,2
+TC,western_union,Koumpentoum,2
+SL,western_union,Thies,1
+FK,western_union,Diofior,2
 SENEGAL,western_union,Diofior,1
 LO,western_union,Makka Baragueye,1
 UNKNOWN,western_union,Kaolack,3
 MEKHE,western_union,Thies,1
-LOUGA,western_union,Gueoul,1
+LG,western_union,Gueoul,1
 SENEGAL,western_union,Louga,11
 SENEGAL,western_union,Kaffrine,2
-LOUGA,western_union,Niomre,1
-FATICK,western_union,Sokone,1
-DIOURBEL,western_union,Ndondol,1
-LOUGA,western_union,Ndande,1
-KAOLACK,western_union,Q,1
-LEONA,western_union,Kaolack,1
-LOUGA,western_union,Sakal Louga,1
-KAFFRINE,western_union,Kaffrine,7
+LG,western_union,Niomre,1
+FK,western_union,Sokone,1
+DB,western_union,Ndondol,1
+LG,western_union,Ndande,1
+KL,western_union,Q,1
+LG,western_union,Kaolack,1
+LG,western_union,Sakal Louga,1
+KA,western_union,Kaffrine,7
 BAMBEY,western_union,Diourbel,1
-KAOLACK,western_union,Koungheul,1
-KAOLACKSN,western_union,Kaolack,1
-LOUGA,western_union,Dahra,2
-KAOLACK,western_union,Kaffrine,2
-DIOURBEL,western_union,Dioubel,1
+KL,western_union,Koungheul,1
+LG,western_union,Dahra,2
+KL,western_union,Kaffrine,2
+DB,western_union,Dioubel,1
 NGOM,western_union,Diourbel,1
 SENEGAL,western_union,Touba,5
-KAFFRINE,western_union,Mbamba,1
+KA,western_union,Mbamba,1
 SENEGAL,western_union,Fatick,1
 SENEGAL,western_union,Matam,3
 SENEGAL,western_union,Saint Louis,1
 SENEGAL,western_union,Bambey,1
-BAKELKOUNGHANY,western_union,Bakel Kounghany,1
-BAKEL,western_union,Tambacounda,1
-TAMBACOUNDA,western_union,Commune De Gabou,1
-BAKEL,western_union,Bakel,1
+LG,western_union,Bakel Kounghany,1
+DB,western_union,Tambacounda,1
+TC,western_union,Commune De Gabou,1
+DB,western_union,Bakel,1
 SENEGAL,western_union,Kedougou,6
-KEDOUGOU,western_union,Kedougou,11
+KE,western_union,Kedougou,11
 SALL,western_union,Dakar,1
 UNKNOWN,western_union,Louga,1
 UNKNOWN,western_union,Kedougou,1

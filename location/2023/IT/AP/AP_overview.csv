@@ -1,6 +1,7 @@
 City,Place Name,Zipcode,Name
 Ascoli Piceno,arcaplanet_it,,unknown,Arcaplanet
 S.Benedetto del Tronto,arcaplanet_it,,unknown,Arcaplanet
+Ascoli Piceno,avis,,unknown,Avis Italy Ascoli Piceno
 S.BENEDETTO DEL TRONTO,bmw_group,,unknown,CASCIOLI SPA
 ASCOLI PICENO,bmw_group,,unknown,M C MOTORS di R.Mari e C.Clementi snc
 Grottammare,brico_io_it,,unknown,GROTTAMMARE
@@ -22,6 +23,7 @@ unknown,conad_it,CORSO MAZZINI 264 63074 SAN BENEDETTO DEL TRONTO,unknown,Conad
 unknown,conad_it,Via Carlo Alberto dalla Chiesa 2 63066 GROTTAMMARE,unknown,Spazio Conad
 unknown,conad_it,VIA XX SETTEMBRE 31/37 63063 CARASSAI,unknown,unknown
 unknown,conad_it,VIA TRIESTE 33-37 63062 MONTEFIORE DELL'ASO,unknown,Conad City
+San Bendetto del Tronto,deichmann,,unknown,DEICHMANN negozio San Bendetto del Tronto Via Pasubio 144
 San Benedetto del Tronto,gamestop_it,,unknown,SAN BENEDETTO DEL TRONTO
 Campiglione di Fermo,gamestop_it,,unknown,CAMPIGLIONE DI FERMO
 Ascoli Piceno,gamestop_it,,unknown,ASCOLI PICENO
@@ -39,6 +41,10 @@ Ascoli Piceno,shell,,unknown,Ascoli Piceno
 Monteurano,shell,,unknown,Monteurano
 Porto S. Elpidio,shell,,unknown,Porto S. Elpidio
 unknown,skoda,,unknown,FRENTAUTO S.P.A.
+Scorzè,tigota_it,,unknown,Tigotà
+Ascoli Piceno,tigota_it,,unknown,Tigotà
+Collegno,tigota_it,,unknown,Tigotà
+Cento,tigota_it,,unknown,Tigotà
 SAN BENEDETTO DEL TRONTO,visa,,unknown,unknown
 ASCOLI PICENO,visa,,unknown,unknown
 ARQUATA DEL TRONTO,visa,,unknown,unknown
@@ -72,3 +78,13 @@ ISCHIA-GROTTAMMARE,visa,,unknown,unknown
 RIPATRANSONE,visa,,unknown,unknown
 CUPRA MARITTIMA,visa,,unknown,unknown
 MASSIGNANO,visa,,unknown,unknown
+Ascoli Piceno,western_union,,unknown,CORDONI MARCO
+Comunanza,western_union,,unknown,GESUE PACIFICO
+Castignano,western_union,,unknown,ARMANDI FRANCESCA RIV. GENERI MONOPOLIO
+Spinetoli,western_union,,unknown,LUCIANETTI MICHELA
+Monsampolo Del Tronto,western_union,,unknown,TABACCHERIA FORTUNELLA DI COSENZA VALENT
+Colli Del Tronto,western_union,,unknown,LO SPACCIO DI RIGO
+Monteprandone,western_union,,unknown,MENZIETTI CRISTIANO
+Grottammare,western_union,,unknown,PATRAGNONI VERONICA
+San Benedetto Del Tronto,western_union,,unknown,TABACCHI RIV N 18 DI D ANGELO
+Cupra Marittima,western_union,,unknown,MARINUCCI PAOLO

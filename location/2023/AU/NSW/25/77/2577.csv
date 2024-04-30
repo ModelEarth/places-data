@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25897128,aldi_sud_au,ALDI Moss Vale,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/moss-vale/cnr-argyle-street-roberston-road,"Mo-Fr 08:30-20:00; Sa-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
 RED0005144,australia_post_au,,,KANGAROO VALLEY,NSW,,AU,,,,Australia Post,Q1142936
 236355_PO,australia_post_au,KANGAROO VALLEY LPO,,KANGAROO VALLEY,NSW,,AU,+61 2 4465 1199,,,Australia Post,Q1142936
 RED0005143,australia_post_au,,,BURRAWANG,NSW,,AU,,,,Australia Post,Q1142936
@@ -33,6 +34,7 @@ NMA30381,nissan_europe,Moss Vale Nissan,,MOSS VALE,NSW,,AU,+61 2 4868 1055,http:
 https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/griffins-farm-campground,nsw_national_parks_and_wildlife_service_au,Griffins Farm campground,,Morton National Park,NSW,,AU,+61 2 4887 8270,https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/griffins-farm-campground,,,
 https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/gales-flat-campground,nsw_national_parks_and_wildlife_service_au,Gales Flat campground,,Meryla,NSW,,AU,+61 2 4887 8270,https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/gales-flat-campground,,,
 https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/carrington-falls-campground,nsw_national_parks_and_wildlife_service_au,Carrington Falls campground,,Robertson,NSW,,AU,+61 2 4887 8270,https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/carrington-falls-campground,24/7,,
+3612,ray_white_au_nz,Ray White Moss Vale,,Moss Vale,New South Wales,,AU,+61 2 4868 3344,https://raywhitemossvale.com.au/,,Ray White,Q81077729
 10110966,shell,SHELL COLES EXPRESS SUTTON FOREST WEST,,SUTTON FOREST,NSW,,AU,+61 2 7904 9332,https://find.shell.com/au/fuel/10110966-shell-coles-express-sutton-forest-west,24/7,Shell,Q110716465
 10110965,shell,SHELL COLES EXPRESS SUTTON FOREST EAST,,SUTTON FOREST,NSW,,AU,+61 2 7904 9334,https://find.shell.com/au/fuel/10110965-shell-coles-express-sutton-forest-east,24/7,Shell,Q110716465
 10110632,shell,SHELL COLES EXPRESS MOSS VALE,,MOSS VALE,NSW,,AU,+61 2 7909 0978,https://find.shell.com/au/fuel/10110632-shell-coles-express-moss-vale,,Shell,Q110716465
@@ -43,6 +45,7 @@ https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/carri
 ,visa,,,SUTTON FOREST,NSW,,AU,,,,,
 ,visa,,,MOSS VALE,NSW,,AU,,,,,
 ,visa,,,MOSS VALE,NSW,,AU,,,,,
+,visa,,,MOSS VALE,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,MOSS VALE,NSW,,AU,,,,,
 ,visa,,,BERRIMA,NSW,,AU,,,,,
 ,visa,,,BURRAWANG,NSW,,AU,,,,,

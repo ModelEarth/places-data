@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25897134,aldi_sud_au,ALDI Murray Bridge,,,South Australia,,AU,+61 132534,https://store.aldi.com.au/sa/murray-bridge/105-109-adelaide-road,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-20:00; Sa 08:00-17:00,08:00-19:00; Su 08:30-19:00,09:00-17:00",ALDI,Q41171672
 2401,amcal_au,Amcal+ Pharmacy Murray Bridge,"Shop 42, 8-10 Riverview Rd, Murray Bridge SA 5253",Murray Bridge,SA,,AU,+61 8 8531 2555,https://amcal.com.au/store/2401/SA/murray-bridge-amcal-pharmacy/,Mo-Fr 08:30-18:00; Sa 08:30-17:00; Su 00:00-00:00,Amcal,Q63367373
 AU-1264,anytime_fitness,Anytime Fitness,,Murray Bridge,SA,,AU,+61 409 779 879,https://anytimefitness.com.au/gyms/au-1264/murray-bridge-sa-5253/,,Anytime Fitness,Q4778364
 515741_PO,australia_post_au,KALPARRIN CPA,,BURDETT,SA,,AU,+61 8 8532 4940,,,Australia Post,Q1142936
@@ -23,6 +24,7 @@ RED0017017,australia_post_au,,,MURRAY BRIDGE,SA,,AU,,,,Australia Post,Q1142936
 7711,bp,BP OTR MURRAY BRIDGE ADELAIDE ROAD,,MURRAY BRIDGE,SA,,AU,+61 8 8200 5840,,24/7,BP,Q152057
 https://www.bridgestone.com.au/stores/sa/bridgestone-select-murray-bridge,bridgestone_select,Bridgestone Select Murray Bridge,,Murray Bridge,SA,,AU,+61 8 8532 3127,https://www.bridgestone.com.au/stores/sa/bridgestone-select-murray-bridge/,Mo-Fr 08:00-17:00,Bridgestone Select Tyre & Auto,Q122420123
 767,burson_auto_parts_au,MURRAY BRIDGE,"103 ADELAIDE ROAD, MURRAY BRIDGE SA 5253, Australia",MURRAY BRIDGE,SA,,AU,+61 8 8532 5689,,Mo-Fr 08:00-17:00; Sa 08:00-12:00,Burson Auto Parts,Q117075930
+966,carpet_court_au,Bridge Carpet Court,,Murray Bridge,South Australia,,AU,+61 8 8532 3155,https://www.carpetcourt.com.au/stores/adelaide/murray-bridge,Mo-Fr 08:30-17:00; Sa 09:00-12:00,Carpet Court,Q117156437
 1912,coles_au,Coles Express Murray Bridge,,Murray Bridge,SA,,AU,+61 8 8286 2204,,,Coles Express,Q5144653
 2883,coles_au,Murray Bridge,,Murray Bridge,SA,,AU,+61 8 8532 8380,,,Liquorland,Q2283837
 4970,coles_au,Coles Murray Bridge,,Murray Bridge,SA,,AU,+61 8 8532 8300,,,Coles Supermarkets,Q1108172
@@ -32,9 +34,14 @@ https://www.bridgestone.com.au/stores/sa/bridgestone-select-murray-bridge,bridge
 8213,hungry_jacks,Murray Bridge,,Murray Bridge,SA,,AU,,,,Hungry Jack's,Q3036373
 9500728,mcdonalds_qstore,MURRAY BRIDGE SA,,Murray Bridge,SA,,AU,+61 8 8532 4000,,24/7,McDonald's,Q38076
 NMA49010,nissan_europe,Duttons Nissan,,MURRAY BRIDGE,SA,,AU,+61 8 8531 5600,http://www.duttons.com.au,,Nissan,Q20165
+577,otr_au,OTR Murray Bridge Adelaide Road,,Murray Bridge,South Australia,,AU,,https://www.otr.com.au/locations/murray-bridge-177-181-adelaide-road/otr-murray-bridge-adelaide-road/,,OTR,Q116394019
+731,otr_au,OTR Murray Bridge Eastside,,Murray Bridge East,South Australia,,AU,,https://www.otr.com.au/locations/murray-bridge-east-61-65-old-princes-highway/otr-murray-bridge-eastside/,,OTR,Q116394019
+1003,otr_au,OTR Murray Bridge Swanport Road,,Murray Bridge,South Australia,,AU,,https://www.otr.com.au/locations/murray-bridge-159-swanport-road/otr-murray-bridge-swanport-road/,,OTR,Q116394019
 5088,petstock_au,Petstock Country Murray Bridge,,Murray Bridge,SA,,AU,+61 8 8531 1362,https://www.petstock.com.au/pages/store/petstock-country-murray-bridge,Mo-Fr 09:00-18:00; Sa-Su 09:00-17:00,Petstock,Q106540728
+1507,ray_white_au_nz,Ray White Murray Bridge,,Murray Bridge,South Australia,,AU,+61 8 8532 6833,http://www.raywhitemurraybridge.com.au/,,Ray White,Q81077729
 10111368,shell,SHELL COLES EXPRESS MURRAY BRIDGE,,MURRAY BRIDGE,SA,,AU,+61 8 8286 2204,https://find.shell.com/au/fuel/10111368-shell-coles-express-murray-bridge,24/7,Shell,Q110716465
 959-53110,skoda,Duttons Automotive (Service),,,SA,,AU,,,,Skoda,Q29637
+2637,snap_fitness,Murray Bridge,Murray Bridge Shopping Centre,Murray Bridge,South Australia,,AU,+61 432 393 182,https://www.snapfitness.com/au/gyms/murray-bridge,24/7,Snap Fitness,Q7547254
 3594,specsavers,Murray Bridge,,Murray Bridge,SA,,AU,+61 8 7077 0324,https://www.specsavers.com.au/stores/murraybridge,,Specsavers,Q2000610
 7594,specsavers,Murray Bridge,,Murray Bridge,SA,,AU,+61 8 7077 0324,https://www.specsavers.com.au/stores/murraybridge,,Specsavers,Q2000610
 SMBG,spendless_au,Murray Bridge,,Murray Bridge,SA,,AU,+61 8 8531 0717,,Mo-We 09:00-17:30; Th 09:00-18:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-14:30,Spendless,Q120668938
@@ -55,6 +62,7 @@ KFIL,telstra_au,Murray Bridge,,Murray Bridge,SA,,AU,+61 1800 517 340,,Mo-We 09:0
 ,visa,,,MURRAY BRIDGE,SA,,AU,,,,,
 ,visa,,,MURRAY BRIDGE,SA,,AU,,,,,
 ,visa,,,MURRAY BRIDGE,SA,,AU,,,,,
+,visa,,,MURRAY BRIDGE,SOUTH AUSTRALIA,,AU,,,,,
 ,visa,,,MURRAY BRIDGE,SA,,AU,,,,,
 ,visa,,,MURRAY BRIDGE,SA,,AU,,,,,
 3016a7e53af320f70f9f0376f91ff9ed,western_union,AUSTRALIA POST,,Murray Bridge,SA,,AU,+61 1800 501 500,https://location.westernunion.com/au/sa/murray-bridge/3016a7e53af320f70f9f0376f91ff9ed,Mo-Fr 08:00-17:00; Sa 09:00-13:00,Western Union,Q861042

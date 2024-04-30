@@ -1,6 +1,12 @@
 City,Place Name,Zipcode,Name
 Caucaia,adidas,,unknown,"FO - BR, Caucaia, Premium Fortaleza"
+Fortaleza,audi,Av. Heráclito Graça 1265 60.140-035 Fortaleza,unknown,AC Fortaleza
+Fortaleza,bmw_group,,unknown,Haus Fortaleza
+Fortaleza,ernst_young,Centro Empresarial Iguatemi Av. Washington Soares 55 5º andar - Salas 506 a 509 Edson Queiroz,unknown,EY
 Fortaleza,hugo_boss,,unknown,BOSS Store
+FORTALEZA,mercedes_benz,,unknown,SEDAN COMÉRCIO E IMPORTAÇÃO DE VEÍCULOS LTDA.
+Fortaleza,nissan_europe,,unknown,FORT AV. ROGACIANO LEITE
+Juazeiro do Norte,nissan_europe,,unknown,FORT JUAZEIRO
 Fortaleza,pague_menos_br,,unknown,Pague Menos
 Paracuru,pague_menos_br,,unknown,Pague Menos
 Iguatu,pague_menos_br,,unknown,Pague Menos
@@ -39,9 +45,90 @@ Cascavel,pague_menos_br,,unknown,Pague Menos
 Canindé,pague_menos_br,,unknown,Pague Menos
 Boa Viagem,pague_menos_br,,unknown,Pague Menos
 Amontada,pague_menos_br,,unknown,Pague Menos
+Fortaleza,petland_us,4.294 Av Washington Soares - Galpao 1,unknown,Washington Soares &#8211; Fortaleza
+Fortaleza,petland_us,2916 Av. Antonio Sales Loja E 2920,unknown,100% PET / Dionisio Torres / Fortaleza
+MARACANAU,shell,,unknown,STENIO DIAS BRAGA COM DE COMB
+FORTALEZA,shell,,unknown,SOBRAL PALACIO PETRO LTDA
+PACATUBA,shell,,unknown,CHAVES E CHAVES COM DE DER PET LTDA
+MARANGUAPE,shell,,unknown,RM COMBUSTIVEIS LTDA ME
+CAUCAIA,shell,,unknown,POSTO PRIMAVERA COMBUSTIVEIS LTDA
+SAO BENEDITO,shell,,unknown,AUTO P. SAO JOSE DA IBIAPABA LTDA
+TIANGUA,shell,,unknown,CATATAU COMERCIO COMBUSTIVEIS LTDA
+IBIAPINA,shell,,unknown,AUTO POSTO SAO JOAO LTDA
+UBAJARA,shell,,unknown,AUTO POSTO STO EXPEDITO DA IBIAPABA
+PORANGA,shell,,unknown,IRMAOS GONDIM COM DERIV PET LTDA ME
+VICOSA DO CEARA,shell,,unknown,ANTONIO MANOEL F VERAS FILHO
+IPU,shell,,unknown,AUTO POSTO SAO CRISTOVAO LTDA EPP
+RERIUTABA,shell,,unknown,FRANCISCO WELLINGTON CARDOSO CASTRO
+GRANJA,shell,,unknown,ANTONIO MANOEL F VERAS FILHO
+NOVA RUSSAS,shell,,unknown,IRMAOS G COM DE COMB E DER LTDA  ME
+VARJOTA,shell,,unknown,LOURA DIST DE COMB CONSTRUTORA LTDA
+JAGUARIBARA,shell,,unknown,R L D P COMERCIAL DE COMB EIRELI
+ALTO SANTO,shell,,unknown,A DANTAS COMERCIAL DE PETROL LTDA
+SOLONOPOLE,shell,,unknown,POSTO SANTO ANTONIO LTDA
+SAO JOAO DO JAGUARIBE,shell,,unknown,POSTO CONFIANCA LTDA
+MILHA,shell,,unknown,M M COM DE COMB LTDA ME
+MORADA NOVA,shell,,unknown,POSTO ARUARU LTDA ME
+IBICUITINGA,shell,,unknown,COM COMBUSTIVEL CABRAL E OLIVEIRA L
+QUIXERAMOBIM,shell,,unknown,JOAO AIRTON PINHEIRO BARROS JUNIOR
+QUIXADA,shell,,unknown,CIRO GOMES MAGALHAES
+RUSSAS,shell,,unknown,POSTOS PR JUSTO COM DE COMB SA
+MOMBACA,shell,,unknown,L SILVA PEIXOTO
+ACOPIARA,shell,,unknown,ACOPIARA COMB LTDA
+PEDRA BRANCA,shell,,unknown,AUTO POSTO LT EIRELI
+LAVRAS DA MANGABEIRA,shell,,unknown,NPM COMERCIAL DE COMBS LTDA ME
+OCARA,shell,,unknown,POSTO DE COMBUSTIVEL SAO MARCOS LTD
+BOA VIAGEM,shell,,unknown,CARNEIRO AUTO POSTO E SERVICOS LTDA
+JUCAS,shell,,unknown,JUCASDIESEL JUCAS DIESEL LTDA
+MADALENA,shell,,unknown,CA COM PETRLEO LTDA ME
+ARACOIABA,shell,,unknown,ISAAC FURTADO DE F VASCONCELOS ME
+BATURITE,shell,,unknown,SEBASTIAO COM DERIV PETROLEO LTDA
+CHOROZINHO,shell,,unknown,SANTA TERESINHA COM PETROLEO LTDA
+BARREIRA,shell,,unknown,CANA COMERCIO DE COMB LTDA
+ARACATI,shell,,unknown,GONCALVES E SCHERRER COMB LTDA
+ACARAPE,shell,,unknown,POSTO SABRINA LTDA
+REDENCAO,shell,,unknown,SEBASTIAO COM DERIV PETROLEO LTDA
+FORTIM,shell,,unknown,MONTEIRO & SENA C DE COM IVEIS LTDA
+ITATIRA,shell,,unknown,CA COM PETRLEO LTDA ME
+CRATO,shell,,unknown,POSTO NSA SRA APARECIDA DER PET LT
+JUAZEIRO DO NORTE,shell,,unknown,AZUL ENTULHOS COLETA DE RESIDUOS LT
+BARBALHA,shell,,unknown,JUACO PETROLEO LTDA
+NOVA OLINDA,shell,,unknown,REDE EXPRESS DE POSTOS CARIRI LTDA
+MILAGRES,shell,,unknown,REDE EXPRESS DE POSTOS CARIRI LTDA
+JATI,shell,,unknown,AUTO POSTO JATIENSE LTDA
+BARRO,shell,,unknown,FEITOSA E GONC COM VAR DE COMB LUB
+CAMPOS SALES,shell,,unknown,REDE EXPRESS DE POSTOS CARIRI LTDA
+CAMOCIM,shell,,unknown,JOSE MARIA VERAS E CIA LTDA
+MARTINOPOLE,shell,,unknown,LINHARES COMERCIO DE COMB EIRELI
+URUOCA,shell,,unknown,FF COM DE DERIV DE PETROLEO LTDA
+CRUZ,shell,,unknown,FERNANDO LEONEL MORAIS EIRELI ME
+ACARAU,shell,,unknown,BAILARINA COM DE COMBUSTIVEIS LTDA
+SOBRAL,shell,,unknown,SINHA SA COM DE COMBUSTIVEIS LTDA
+ITAREMA,shell,,unknown,2 J COMERCIO DE COMBUSTIVEIS LTDA
+IRAUCUBA,shell,,unknown,POSTO SHELL - POSTO DE COMBUSTIVEIS IRAUCUBA LTDA
+ITAPIPOCA,shell,,unknown,SAO PEDRO COM VAREJISTA DE COMB LTD
+ITAPAGE,shell,,unknown,POSTO SHELL - POSTO ITAJAVE LTDA
+URUBURETAMA,shell,,unknown,ALANNA DA SILVA VIEIRA ME
+AQUIRAZ,shell,,unknown,LH COM DE DERIV DE PETROL LTDA EPP
+EUSEBIO,shell,,unknown,QS COMERCIO DE COMBUSTIVEIS LTDA
+PINDORETAMA,shell,,unknown,PINDORETAMA COM DE COMB LTDA
+CASCAVEL,shell,,unknown,G7 PETROLEO CASCAVEL LTDA
+HORIZONTE,shell,,unknown,Y BATISTA C COMERCIO DE COMB LTDA
+PACAJUS,shell,,unknown,P BANGUE COM COMB SERV AUT LTDA EPP
+ITAITINGA,shell,,unknown,JQN COM VAR DE DERV DE PETR LTDA
+BEBERIBE,shell,,unknown,J. I. M. COMERCIO DE PETROLEO LTDA
+CRATEUS,shell,,unknown,F A LIMA GLP
+CANINDE,shell,,unknown,POSTO ESTRELA COMERCIO DE COMB LTDA
+SAO GONCALO DO AMARANTE,shell,,unknown,POSTO TAVARES E ASSUNCAO LTDA
+PENTECOSTE,shell,,unknown,POSTO PENTECOSTE LTDA
+FORTALEZA,smart,,unknown,SEDAN COMÉRCIO E IMPORTAÇÃO DE VEÍCULOS LTDA.
+SAO PAULO,the_north_face,,unknown,THE NORTH FACE - SHOPPING MORUMBI
+CURITIBA,the_north_face,,unknown,THE NORTH FACE - PARKSHOPPING BARIGUI
+RIO DE JANEIRO,the_north_face,,unknown,THE NORTH FACE - SHOPPING LEBLON
 ICAPUI,visa,,unknown,unknown
 ARACATI,visa,,unknown,unknown
 FORTIM,visa,,unknown,unknown
+JAGUARUANA,visa,,unknown,unknown
 ITAICABA,visa,,unknown,unknown
 PALHANO,visa,,unknown,unknown
 RUSSAS,visa,,unknown,unknown
@@ -52,9 +139,11 @@ CASCAVEL,visa,,unknown,unknown
 TABULEIRO DO NORTE,visa,,unknown,unknown
 PINDORETAMA,visa,,unknown,unknown
 AQUIRAZ,visa,,unknown,unknown
+POTIRETAMA,visa,,unknown,unknown
 SAO JOAO DO JAGUARIBE,visa,,unknown,unknown
 EUSEBIO,visa,,unknown,unknown
 FORTALEZA,visa,,unknown,unknown
+ALTO SANTO,visa,,unknown,unknown
 PACAJUS,visa,,unknown,unknown
 MORADA NOVA,visa,,unknown,unknown
 HORIZONTE,visa,,unknown,unknown
@@ -62,92 +151,159 @@ ITAITINGA,visa,,unknown,unknown
 IRACEMA,visa,,unknown,unknown
 CHOROZINHO,visa,,unknown,unknown
 MARACANAU,visa,,unknown,unknown
+ERERE,visa,,unknown,unknown
 CAUCAIA,visa,,unknown,unknown
 PACATUBA,visa,,unknown,unknown
 GUAIUBA,visa,,unknown,unknown
 OCARA,visa,,unknown,unknown
 MARANGUAPE,visa,,unknown,unknown
 BARREIRA,visa,,unknown,unknown
+PEREIRO,visa,,unknown,unknown
 ACARAPE,visa,,unknown,unknown
+IBICUITINGA,visa,,unknown,unknown
 REDENCAO,visa,,unknown,unknown
 SAO GONCALO DO AMARANTE,visa,,unknown,unknown
+JAGUARIBE,visa,,unknown,unknown
 ARACOIABA,visa,,unknown,unknown
 PALMACIA,visa,,unknown,unknown
+IBARETAMA,visa,,unknown,unknown
 BATURITE,visa,,unknown,unknown
+JAGUARETAMA,visa,,unknown,unknown
+CAPISTRANO,visa,,unknown,unknown
+PACOTI,visa,,unknown,unknown
+GUARAMIRANGA,visa,,unknown,unknown
 ITAPIUNA,visa,,unknown,unknown
 PARACURU,visa,,unknown,unknown
+MULUNGU,visa,,unknown,unknown
+BAIXIO,visa,,unknown,unknown
+IPAUMIRIM,visa,,unknown,unknown
 BANABUIU,visa,,unknown,unknown
+ARATUBA,visa,,unknown,unknown
 QUIXADA,visa,,unknown,unknown
 PARAIPABA,visa,,unknown,unknown
 ICO,visa,,unknown,unknown
+OROS,visa,,unknown,unknown
 BARRO,visa,,unknown,unknown
 SOLONOPOLE,visa,,unknown,unknown
 MAURITI,visa,,unknown,unknown
 TRAIRI,visa,,unknown,unknown
 SAO LUIS DO CURU,visa,,unknown,unknown
+CARIDADE,visa,,unknown,unknown
+CHORO,visa,,unknown,unknown
 PARAMOTI,visa,,unknown,unknown
 PENTECOSTE,visa,,unknown,unknown
+LAVRAS DA MANGABEIRA,visa,,unknown,unknown
 AURORA,visa,,unknown,unknown
 UMIRIM,visa,,unknown,unknown
 CANINDE,visa,,unknown,unknown
 MILAGRES,visa,,unknown,unknown
 CEDRO,visa,,unknown,unknown
+MILHA,visa,,unknown,unknown
 QUIXERAMOBIM,visa,,unknown,unknown
+TURURU,visa,,unknown,unknown
 BREJO SANTO,visa,,unknown,unknown
 APUIARES,visa,,unknown,unknown
 QUIXELO,visa,,unknown,unknown
+GENERAL SAMPAIO,visa,,unknown,unknown
 ABAIARA,visa,,unknown,unknown
+JATI,visa,,unknown,unknown
 URUBURETAMA,visa,,unknown,unknown
+DEPUTADO IRAPUAN PINHEIRO,visa,,unknown,unknown
 JUCAS,visa,,unknown,unknown
 ITAPIPOCA,visa,,unknown,unknown
 MISSAO VELHA,visa,,unknown,unknown
+SENADOR POMPEU,visa,,unknown,unknown
+GRANJEIRO,visa,,unknown,unknown
 ITAPAJE,visa,,unknown,unknown
-IGUATU,visa,,unknown,unknown
+PORTEIRAS,visa,,unknown,unknown
 PENAFORTE,visa,,unknown,unknown
+IGUATU,visa,,unknown,unknown
+CATARINA,visa,,unknown,unknown
 TEJUCUOCA,visa,,unknown,unknown
+PIQUET CARNEIRO,visa,,unknown,unknown
 VARZEA ALEGRE,visa,,unknown,unknown
 CARIRIACU,visa,,unknown,unknown
 JUAZEIRO DO NORTE,visa,,unknown,unknown
+MADALENA,visa,,unknown,unknown
 ACOPIARA,visa,,unknown,unknown
 BARBALHA,visa,,unknown,unknown
-OROS,visa,,unknown,unknown
 JARDIM,visa,,unknown,unknown
+ITATIRA,visa,,unknown,unknown
 IRAUCUBA,visa,,unknown,unknown
-CRATO,visa,,unknown,unknown
 AMONTADA,visa,,unknown,unknown
+CRATO,visa,,unknown,unknown
+CARIUS,visa,,unknown,unknown
+MOMBACA,visa,,unknown,unknown
 ITAREMA,visa,,unknown,unknown
 BOA VIAGEM,visa,,unknown,unknown
+PEDRA BRANCA,visa,,unknown,unknown
+FARIAS BRITO,visa,,unknown,unknown
+MIRAIMA,visa,,unknown,unknown
 ACARAU,visa,,unknown,unknown
+NOVA OLINDA,visa,,unknown,unknown
+TARRAFAS,visa,,unknown,unknown
 MORRINHOS,visa,,unknown,unknown
 MARCO,visa,,unknown,unknown
+ALTANEIRA,visa,,unknown,unknown
+CRUZ,visa,,unknown,unknown
 BELA CRUZ,visa,,unknown,unknown
 MONSENHOR TABOSA,visa,,unknown,unknown
 SANTANA DO ACARAU,visa,,unknown,unknown
 SANTA QUITERIA,visa,,unknown,unknown
+SABOEIRO,visa,,unknown,unknown
 ASSARE,visa,,unknown,unknown
-CRUZ,visa,,unknown,unknown
+FORQUILHA,visa,,unknown,unknown
+CATUNDA,visa,,unknown,unknown
+ANTONINA DO NORTE,visa,,unknown,unknown
+SANTANA DO CARIRI,visa,,unknown,unknown
 SOBRAL,visa,,unknown,unknown
 MASSAPE,visa,,unknown,unknown
 JIJOCA DE JERICOACOARA,visa,,unknown,unknown
 GROAIRAS,visa,,unknown,unknown
+TAMBORIL,visa,,unknown,unknown
+AIUABA,visa,,unknown,unknown
 MERUOCA,visa,,unknown,unknown
+SENADOR SA,visa,,unknown,unknown
+HIDROLANDIA,visa,,unknown,unknown
 INDEPENDENCIA,visa,,unknown,unknown
+ARARIPE,visa,,unknown,unknown
 CARIRE,visa,,unknown,unknown
+VARJOTA,visa,,unknown,unknown
 TAUA,visa,,unknown,unknown
+ARNEIROZ,visa,,unknown,unknown
+URUOCA,visa,,unknown,unknown
 ALCANTARAS,visa,,unknown,unknown
 RERIUTABA,visa,,unknown,unknown
+PIRES FERREIRA,visa,,unknown,unknown
 COREAU,visa,,unknown,unknown
 NOVA RUSSAS,visa,,unknown,unknown
+MARTINOPOLE,visa,,unknown,unknown
+MORAUJO,visa,,unknown,unknown
 CAMPOS SALES,visa,,unknown,unknown
 MUCAMBO,visa,,unknown,unknown
+IPU,visa,,unknown,unknown
 GRACA,visa,,unknown,unknown
+GUARACIABA DO NORTE,visa,,unknown,unknown
 GRANJA,visa,,unknown,unknown
 CAMOCIM,visa,,unknown,unknown
+IPUEIRAS,visa,,unknown,unknown
 CRATEUS,visa,,unknown,unknown
 FRECHEIRINHA,visa,,unknown,unknown
+SALITRE,visa,,unknown,unknown
+IPAPORANGA,visa,,unknown,unknown
 SAO BENEDITO,visa,,unknown,unknown
+IBIAPINA,visa,,unknown,unknown
+QUITERIANOPOLIS,visa,,unknown,unknown
+ARARENDA,visa,,unknown,unknown
 UBAJARA,visa,,unknown,unknown
 NOVO ORIENTE,visa,,unknown,unknown
+PARAMBU,visa,,unknown,unknown
 CROATA,visa,,unknown,unknown
+CARNAUBAL,visa,,unknown,unknown
 TIANGUA,visa,,unknown,unknown
-Fortaleza,western_union,,unknown,CONFIDENCE CE FORTALEZA SH DEL PASSEO
+PORANGA,visa,,unknown,unknown
+VICOSA DO CEARA,visa,,unknown,unknown
+BARROQUINHA,visa,,unknown,unknown
+CHAVAL,visa,,unknown,unknown
+Juazeiro Do Norte,western_union,,unknown,LOJA JUAZEIRO DO NORTE
+Fortaleza,western_union,,unknown,FORTUR CAMBIO

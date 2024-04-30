@@ -17,24 +17,24 @@ UNKNOWN,adidas,Meknes,1
 01,adidas,Tanger,1
 UNKNOWN,alamo,Casablanca,1
 UNKNOWN,alamo,Marrakech,1
-CASABLANCASETTAT,anytime_fitness,Zerktouni,1
-CASABLANCASETTAT,anytime_fitness,Sela Plaza Dar Bouazza,1
-RABATSALÉKÉNITRA,anytime_fitness,Salé,1
-CASABLANCASETTAT,anytime_fitness,Anfa,1
-TANGER,avis,Tanger,2
-RABAT,avis,Rabat,2
-OUJDA,avis,Oujda,1
-OUARZAZATE,avis,Ouarzazate,1
-NADOR,avis,Nador,1
-MARRAKECH,avis,Marrakech,2
-KENITRA,avis,Kenitra,1
+06,anytime_fitness,Zerktouni,1
+06,anytime_fitness,Sela Plaza Dar Bouazza,1
+04,anytime_fitness,Salé,1
+06,anytime_fitness,Anfa,1
+TNG,avis,Tanger,2
+RAB,avis,Rabat,2
+OUJ,avis,Oujda,1
+OUA,avis,Ouarzazate,1
+NAD,avis,Nador,1
+MAR,avis,Marrakech,2
+KEN,avis,Kenitra,1
 FEZ,avis,Fez,2
-CASABLANCA,avis,Casablanca,2
-AGADIR,avis,Agadir,1
-BUNGALOWMARHABA,avis,Agadir,1
+CAS,avis,Casablanca,2
+AGD,avis,Agadir,1
+RAB,avis,Agadir,1
 MEETGREET,avis,Essaouira,1
-ESSAOUIRA,avis,Essaouira,1
-PLACEDU3MARS,avis,Ouarzazate,1
+ESI,avis,Essaouira,1
+LAR,avis,Ouarzazate,1
 UNKNOWN,bmw_group,Tangier,1
 UNKNOWN,bmw_group,Rabat,1
 UNKNOWN,bmw_group,Casablanca,1
@@ -42,10 +42,10 @@ UNKNOWN,bmw_group,Fès,1
 UNKNOWN,bmw_group,Oujda,1
 UNKNOWN,bmw_group,Marrakech,1
 UNKNOWN,bmw_group,Agadir,1
-CASABLANCA,botteg_aveneta,Casablanca,1
-MARRAKECHTENSIFTALHAOUZ,chicken_street,Marrakech,1
+CAS,botteg_aveneta,Casablanca,1
+MAR,chicken_street,Marrakech,1
 UNKNOWN,church_of_england_gb,unknown,3
-CASABLANCA,deloitte,unknown,1
+CAS,deloitte,unknown,1
 UNKNOWN,enterprise,Casablanca,2
 UNKNOWN,enterprise,Marrakech,2
 UNKNOWN,ernst_young,Casablanca,1
@@ -59,7 +59,7 @@ UNKNOWN,hm,Rabat,1
 05,hugo_boss,"Casablanca,",1
 UNKNOWN,ikea,المحمدية,1
 UNKNOWN,ikea,تطوان,1
-AFRICA,jll,Morocco,1
+SAF,jll,Morocco,1
 UNKNOWN,leonidas,Rabat,3
 UNKNOWN,leonidas,Oujda,1
 UNKNOWN,leonidas,Kenitra,1
@@ -101,14 +101,14 @@ UNKNOWN,mcdonalds_ma,Tétouan,1
 UNKNOWN,mcdonalds_ma,Tanger,2
 ,mercedes_benz,Casablanca,1
 ,mercedes_benz,Kenitra,1
-FEZMEKNÈS,mercedes_benz,Meknes,1
-SOUSSMASSA,mercedes_benz,Agadir,1
-TANGERTÉTOUANALHOCEÏMA,mercedes_benz,Tanger,1
-CASABLANCASETTAT,mercedes_benz,Casablanca,2
-RABATSALÉKÉNITRA,mercedes_benz,Rabat,1
-MARRAKESHSAFI,mercedes_benz,Marrakech,1
-TANGER,mercedes_benz,Tanger,1
-TANGERTÉTOUANALHOCEÏMA,mercedes_benz,Oujda,1
+MEK,mercedes_benz,Meknes,1
+09,mercedes_benz,Agadir,1
+01,mercedes_benz,Tanger,1
+06,mercedes_benz,Casablanca,2
+04,mercedes_benz,Rabat,1
+07,mercedes_benz,Marrakech,1
+TNG,mercedes_benz,Tanger,1
+01,mercedes_benz,Oujda,1
 UNKNOWN,moneygram,INZEGANE,22
 UNKNOWN,moneygram,OUJDA,340
 UNKNOWN,moneygram,AL AROUI,6
@@ -1329,13 +1329,13 @@ UNKNOWN,sixt,Nador,1
 UNKNOWN,sixt,Rabat (Morocco),2
 UNKNOWN,sixt,Marrakech,2
 UNKNOWN,sixt,Agadir Maroc,1
-SOUSSMASSA,skoda,unknown,1
-CASABLANCASETTAT,skoda,unknown,3
-FÈSMEKNÈS,skoda,unknown,2
-RABATSALÉKÉNITRA,skoda,unknown,2
-MARRAKECHSAFI,skoda,unknown,2
-LORIENTAL,skoda,unknown,2
-TANGERTÉTOUANALHOCEÏMA,skoda,unknown,1
+09,skoda,unknown,1
+06,skoda,unknown,3
+03,skoda,unknown,2
+04,skoda,unknown,2
+SAF,skoda,unknown,2
+02,skoda,unknown,2
+01,skoda,unknown,1
 UNKNOWN,timberland,Casablanca,3
 UNKNOWN,timberland,Rabat,1
 UNKNOWN,timberland,Marrakech,1
@@ -1560,254 +1560,254 @@ UNKNOWN,totalenergies,Agouim,1
 UNKNOWN,totalenergies,El Aioun,1
 UNKNOWN,united_colors_of_benetton,CASABLANCA,1
 UNKNOWN,visa,DAKHLA,7
-BIRGANDOUZ,visa,BIR GANDOUZ,1
+IFR,visa,BIR GANDOUZ,1
 UNKNOWN,visa,MCI TAROUDANT,1
-DAKHLA,visa,DAKHLA,7
+12,visa,DAKHLA,7
 UNKNOWN,visa,AGADIR,151
-ESSEMARA,visa,ES SEMARA,1
-BOUJDOUR,visa,BOUJDOUR,1
+ESM,visa,ES SEMARA,1
+BOD,visa,BOUJDOUR,1
 UNKNOWN,visa,DCHEIRA,4
-DCHEIRA,visa,DCHEIRA,2
+KHN,visa,DCHEIRA,2
 UNKNOWN,visa,EL HOCEIMA,13
 UNKNOWN,visa,LAAYOUNE,24
-LAAYOUNE,visa,LAAYOUNE,15
-LAAYOUNEPLACE,visa,LAAYOUNE PLACE,1
-SIDIKACEM,visa,SIDI KACEM,7
-RASELAIN,visa,RAS EL AIN,1
-ASSA,visa,ASSA,1
-TANTAN,visa,TAN TAN,1
+11,visa,LAAYOUNE,15
+LAA,visa,LAAYOUNE PLACE,1
+SIK,visa,SIDI KACEM,7
+SAL,visa,RAS EL AIN,1
+ASZ,visa,ASSA,1
+TAT,visa,TAN TAN,1
 UNKNOWN,visa,TAN TAN,2
-TANTANPLAGE,visa,TAN TAN PLAGE,1
+TAT,visa,TAN TAN PLAGE,1
 UNKNOWN,visa,ANG AKKA ET ZIRAOU,1
 UNKNOWN,visa,EL ATTAOUIA,2
 UNKNOWN,visa,EL OUATIA,1
 UNKNOWN,visa,GUELMIM,6
-GUELMIN,visa,GUELMIN,3
-GOULMIMA,visa,GOULMIMA,1
-TARFAYA,visa,TARFAYA,2
+GUE,visa,GUELMIN,3
+GUE,visa,GOULMIMA,1
+TAF,visa,TARFAYA,2
 UNKNOWN,visa,BOUIZAKARANE,1
-BOUIZAKARNE,visa,BOUIZAKARNE,2
-TATA,visa,TATA,1
+OUZ,visa,BOUIZAKARNE,2
+TAT,visa,TATA,1
 UNKNOWN,visa,LAKHSASS,1
-ZAGORA,visa,ZAGORA,2
+ZAG,visa,ZAGORA,2
 UNKNOWN,visa,OUARZAZATE,13
 UNKNOWN,visa,ZAGORA,1
-SIDIIFNI,visa,SIDI IFNI,1
+SIF,visa,SIDI IFNI,1
 UNKNOWN,visa,BENI MELLAL,27
-TAFRAOUTE,visa,TAFRAOUTE,1
+TAO,visa,TAFRAOUTE,1
 UNKNOWN,visa,MIRLEFT,1
 UNKNOWN,visa,ASA -MOROCCO,6
 UNKNOWN,visa,TIZNIT,13
-TIZNIT,visa,TIZNIT,4
+TIZ,visa,TIZNIT,4
 UNKNOWN,visa,D 2,1
-IRHERM,visa,IRHERM,1
-MEKNES,visa,MEKNES,50
-TAZZARINE,visa,TAZZARINE,1
-TAZNAKHT,visa,TAZNAKHT,1
+IFR,visa,IRHERM,1
+MEK,visa,MEKNES,50
+TAZ,visa,TAZZARINE,1
+TAZ,visa,TAZNAKHT,1
 UNKNOWN,visa,HAD BELFAA,1
-MASSA,visa,MASSA,1
+09,visa,MASSA,1
 UNKNOWN,visa,AIT OURIR,1
-INCHADEN,visa,INCHADEN,1
-TALIOUINE,visa,TALIOUINE,1
-ALNIF,visa,ALNIF,1
+NAD,visa,INCHADEN,1
+TAO,visa,TALIOUINE,1
+FES,visa,ALNIF,1
 UNKNOWN,visa,BIOUGRA,5
-BIOUGRA,visa,BIOUGRA,4
+MED,visa,BIOUGRA,4
 UNKNOWN,visa,CASABLANCA,615
 UNKNOWN,visa,RISSANI,1
 UNKNOWN,visa,TAROUDANT,4
-LQLIAA,visa,LQLIAA,1
-OUARZAZATE,visa,OUARZAZATE,4
+BEM,visa,LQLIAA,1
+OUA,visa,OUARZAZATE,4
 UNKNOWN,visa,TAROUDANTE,7
 UNKNOWN,visa,OULED TEIMA,1
 UNKNOWN,visa,OULED TAIMA,3
-OULADTEIMA,visa,OULAD TEIMA,3
+BOM,visa,OULAD TEIMA,3
 UNKNOWN,visa,AOULOUZ,1
 UNKNOWN,visa,AIT MELLOUL,10
-AOULOUZ,visa,AOULOUZ,1
-AITMELLOUL,visa,AIT MELLOUL,7
+HAO,visa,AOULOUZ,1
+INE,visa,AIT MELLOUL,7
 UNKNOWN,visa,OUTE DE TIZNIT,1
-TEMSIA,visa,TEMSIA,1
+SAL,visa,TEMSIA,1
 UNKNOWN,visa,INEZGANE,2
 UNKNOWN,visa,OULED BERHIL,1
-INEZGANE,visa,INEZGANE,8
+INE,visa,INEZGANE,8
 UNKNOWN,visa,INZGANE,7
-OULADBERREHIL,visa,OULAD BERREHIL,1
+BRR,visa,OULAD BERREHIL,1
 UNKNOWN,visa,INZEGANE,1
-DRARGUA,visa,DRARGUA,1
+08,visa,DRARGUA,1
 UNKNOWN,visa,ERFOUD,2
-ERFOUD,visa,ERFOUD,1
-AGADIR,visa,AGADIR,37
+SEF,visa,ERFOUD,1
+AGD,visa,AGADIR,37
 UNKNOWN,visa,D KETTANI,1
 UNKNOWN,visa,GADIR MOROCCO,1
-JORFALMELHA,visa,JORF AL MELHA,2
-JORF,visa,JORF,1
+SAL,visa,JORF AL MELHA,2
+FES,visa,JORF,1
 FES,visa,FES,70
 UNKNOWN,visa,KALAAT MGOUNA,3
 UNKNOWN,visa,FES,129
-AOURIR,visa,AOURIR,1
-TINEJDAD,visa,TINEJDAD,2
+TAI,visa,AOURIR,1
+INE,visa,TINEJDAD,2
 UNKNOWN,visa,TINJDAD,1
 UNKNOWN,visa,BOUMALEN DADES,1
-BOUMALNEDADES,visa,BOUMALNE DADES,1
+BOM,visa,BOUMALNE DADES,1
 UNKNOWN,visa,TINGHIR,3
-TINEGHIR,visa,TINEGHIR,2
+TIN,visa,TINEGHIR,2
 UNKNOWN,visa,TINEGHIR,1
 UNKNOWN,visa,ALLA YACOUT,1
-AOUFOUSS,visa,AOUFOUSS,1
-TAMRI,visa,TAMRI,1
+AOU,visa,AOUFOUSS,1
+TAI,visa,TAMRI,1
 UNKNOWN,visa,MARRAKECH,170
-FIGUIG,visa,FIGUIG,2
-BOUDNIB,visa,BOUDNIB,1
+FIG,visa,FIGUIG,2
+BOD,visa,BOUDNIB,1
 UNKNOWN,visa,ERRACHIDIA,6
 AMIZMIZ,visa,AMIZMIZ,1
-ERRACHIDIA,visa,ERRACHIDIA,3
-TAHANNAOUTE,visa,TAHANNAOUTE,3
+ERR,visa,ERRACHIDIA,3
+TAT,visa,TAHANNAOUTE,3
 UNKNOWN,visa,NG BD MED ABDOU,1
-IMINTANOUTE,visa,IMIN TANOUTE,2
+TAO,visa,IMIN TANOUTE,2
 UNKNOWN,visa,TAMANAR,1
-TAMANAR,visa,TAMANAR,1
+TAT,visa,TAMANAR,1
 UNKNOWN,visa,KALAAT SRAGHNA,6
-AITOURIR,visa,AIT OURIR,1
-DEMNATE,visa,DEMNATE,3
+TAI,visa,AIT OURIR,1
+REH,visa,DEMNATE,3
 UNKNOWN,visa,DEMNATE,1
-SIDIRAHHAL,visa,SIDI RAHHAL,1
-MARRAKECH,visa,MARRAKECH,72
-BENITAJJIT,visa,BENI TAJJIT,1
+SAL,visa,SIDI RAHHAL,1
+MAR,visa,MARRAKECH,72
+KEN,visa,BENI TAJJIT,1
 UNKNOWN,visa,ARRA -MOROCCO,2
 UNKNOWN,visa,ARRAKECH,2
 UNKNOWN,visa,MOHAMMEDIA,32
-SMIMOU,visa,SMIMOU,1
+10,visa,SMIMOU,1
 UNKNOWN,visa,MARCHOUCH,1
 UNKNOWN,visa,AZILAL,1
-AZILAL,visa,AZILAL,2
+AZI,visa,AZILAL,2
 UNKNOWN,visa,BOUARFA,1
 UNKNOWN,visa,BERKANE,24
-BOUARFA,visa,BOUARFA,2
+OUA,visa,BOUARFA,2
 UNKNOWN,visa,6 PLACE N U CASA,1
 UNKNOWN,visa,NGLE BA HMAD CASA,1
 UNKNOWN,visa,22 AV 2 MARS CASA,2
 UNKNOWN,visa,67 BD MED V CASA,1
 UNKNOWN,visa,2 BD MY ISMAIL CASA,1
-CHICHAOUA,visa,CHICHAOUA,3
+CHI,visa,CHICHAOUA,3
 UNKNOWN,visa,ESSAOUIRA,8
-AFOURER,visa,AFOURER,1
-ELKELAADESSRAGHNA,visa,EL KELAA DES SRAGHNA,5
+TAI,visa,AFOURER,1
+KES,visa,EL KELAA DES SRAGHNA,5
 UNKNOWN,visa,KELAA SERAGHNA,1
-ESSAOUIRA,visa,ESSAOUIRA,3
-OULADMBAREK,visa,OULAD M'BAREK,2
-BENIMELLAL,visa,BENI MELLAL,17
+ESI,visa,ESSAOUIRA,3
+BOM,visa,OULAD M'BAREK,2
+BEM,visa,BENI MELLAL,17
 UNKNOWN,visa,SOUKSEBT,3
 UNKNOWN,visa,SEBT OULED NEMMA,1
-AGHBALA,visa,AGHBALA,1
-TAGHZIRT,visa,TAGHZIRT,2
-DAROULDZIDOUH,visa,DAR OULD ZIDOUH,1
+KES,visa,AGHBALA,1
+TIN,visa,TAGHZIRT,2
+DRI,visa,DAR OULD ZIDOUH,1
 UNKNOWN,visa,MIDELT,4
-MIDELT,visa,MIDELT,2
-OULADYAICHE,visa,OULAD YAICHE,2
-BRADIA,visa,BRADIA,1
+MID,visa,MIDELT,2
+LAR,visa,OULAD YAICHE,2
+JRA,visa,BRADIA,1
 UNKNOWN,visa,KASBAT TADLA,3
 UNKNOWN,visa,EL KSIBA,1
-ELKSIBA,visa,EL KSIBA,1
+KES,visa,EL KSIBA,1
 UNKNOWN,visa,KHENIFRA,10
-BOUMIA,visa,BOUMIA,1
-BENGUERIR,visa,BEN GUERIR,4
+BOM,visa,BOUMIA,1
+GUF,visa,BEN GUERIR,4
 UNKNOWN,visa,BEN GUERIR,1
 UNKNOWN,visa,FKIH BEN SALAH,2
 UNKNOWN,visa,FQUIH BEN SALAH,6
-FKIHBENSALAH,visa,FKIH BEN SALAH,6
-TENDRARA,visa,TENDRARA,1
+SAL,visa,FKIH BEN SALAH,6
+RAB,visa,TENDRARA,1
 UNKNOWN,visa,BENGUERIR,1
 UNKNOWN,visa,ZAOUIAT CHEIKH,1
-ZAOUIACHEIKH,visa,ZAOUIA CHEIKH,1
+ZAG,visa,ZAOUIA CHEIKH,1
 UNKNOWN,visa,MEKNES,84
-KASBATADLA,visa,KASBA TADLA,3
+RAB,visa,KASBA TADLA,3
 UNKNOWN,visa,KASBA TADLA,2
 UNKNOWN,visa,EL JADIDA,53
-ZAIDA,visa,ZAIDA,1
-AITISHAK,visa,AIT ISHAK,1
-ELBOROUJ,visa,EL BOROUJ,1
+JDI,visa,ZAIDA,1
+SAL,visa,AIT ISHAK,1
+SEF,visa,EL BOROUJ,1
 UNKNOWN,visa,EL BROUJ,1
 UNKNOWN,visa,YOUSSOUFIA,5
-YOUSSOUFIA,visa,YOUSSOUFIA,2
-MISSOUR,visa,MISSOUR,1
-KHENIFRA,visa,KHENIFRA,4
-OULADAAMRANE,visa,OULAD AAMRANE,1
-SAFI,visa,SAFI,15
-OUEDZEM,visa,OUED ZEM,4
+YUS,visa,YOUSSOUFIA,2
+ESI,visa,MISSOUR,1
+KHN,visa,KHENIFRA,4
+BOM,visa,OULAD AAMRANE,1
+SAF,visa,SAFI,15
+OUZ,visa,OUED ZEM,4
 UNKNOWN,visa,SAFI,24
 UNKNOWN,visa,OUED ZEM,3
 UNKNOWN,visa,KHOURIBGA,21
-BOUJNIBA,visa,BOUJNIBA,1
-OUTATELHAJ,visa,OUTAT EL HAJ,1
-KHOURIBGA,visa,KHOURIBGA,11
+KHO,visa,BOUJNIBA,1
+TAT,visa,OUTAT EL HAJ,1
+KHO,visa,KHOURIBGA,11
 UNKNOWN,visa,OUTAT EL HAJ,1
-MRIRT,visa,MRIRT,1
+TAI,visa,MRIRT,1
 UNKNOWN,visa,SIDI BENNOUR,5
-SIDIBENNOUR,visa,SIDI BENNOUR,3
-AGUELMOUS,visa,AGUELMOUS,1
+SIB,visa,SIDI BENNOUR,3
+GUE,visa,AGUELMOUS,1
 UNKNOWN,visa,KHEMISS ZEMAMRA,1
-KHEMISZEMAMRA,visa,KHEMIS ZEMAMRA,1
-BOULEMANE,visa,BOULEMANE,2
-TLATLOULAD,visa,TLAT LOULAD,1
-SIDIHAJJAJ,visa,SIDI HAJJAJ,1
+KHE,visa,KHEMIS ZEMAMRA,1
+BOM,visa,BOULEMANE,2
+TAT,visa,TLAT LOULAD,1
+SIK,visa,SIDI HAJJAJ,1
 UNKNOWN,visa,BEN AHMED,2
-SETTAT,visa,SETTAT,9
+SET,visa,SETTAT,9
 UNKNOWN,visa,SETTAT,13
-BENAHMED,visa,BEN AHMED,2
-OULADSAIDELOUAD,visa,OULAD SAID EL OUAD,1
-OULADSAID,visa,OULAD SAID,1
-SIDISMAIL,visa,SIDI SMAIL,1
-AZROU,visa,AZROU,4
+BES,visa,BEN AHMED,2
+SAF,visa,OULAD SAID EL OUAD,1
+SAF,visa,OULAD SAID,1
+SAF,visa,SIDI SMAIL,1
+TAR,visa,AZROU,4
 UNKNOWN,visa,AZROU,6
-OULEDFREJ,visa,OULED FREJ,1
+BOM,visa,OULED FREJ,1
 UNKNOWN,visa,IFRAN,1
-IFRANE,visa,IFRANE,1
+IFR,visa,IFRANE,1
 UNKNOWN,visa,KHEMISSET,9
-OULMES,visa,OULMES,1
-OULADABBOU,visa,OULAD ABBOU,1
+BOM,visa,OULMES,1
+MOU,visa,OULAD ABBOU,1
 UNKNOWN,visa,EL GARA,1
-ELGARA,visa,EL GARA,1
+LAR,visa,EL GARA,1
 UNKNOWN,visa,SIDI YAHIA,1
 UNKNOWN,visa,BERRECHID,18
-BERRECHID,visa,BERRECHID,10
+BRR,visa,BERRECHID,10
 UNKNOWN,visa,D MED V BERRECHIDE,1
-AGOURAI,visa,AGOURAI,1
-IMOUZZERKANDAR,visa,IMOUZZER KANDAR,1
+ZAG,visa,AGOURAI,1
+BER,visa,IMOUZZER KANDAR,1
 UNKNOWN,visa,EL HAJEB,3
-ELHAJEB,visa,EL HAJEB,4
-RIBATELKHEIR,visa,RIBAT EL KHEIR,1
-AINBNIMATHAR,visa,AIN BNI MATHAR,1
-ROMMANI,visa,ROMMANI,2
-DEBDOU,visa,DEBDOU,1
+HAJ,visa,EL HAJEB,4
+RAB,visa,RIBAT EL KHEIR,1
+TAT,visa,AIN BNI MATHAR,1
+MOH,visa,ROMMANI,2
+SEF,visa,DEBDOU,1
 UNKNOWN,visa,CASA,11
-NOUACEUR,visa,NOUACEUR,4
-SEFROU,visa,SEFROU,4
+NOU,visa,NOUACEUR,4
+SEF,visa,SEFROU,4
 UNKNOWN,visa,SEFROU,7
 UNKNOWN,visa,DEROUA,1
 UNKNOWN,visa,NOUASSEUR,1
-BOUFEKRANE,visa,BOUFEKRANE,1
-BHALIL,visa,BHALIL,1
-MOULAYABDELLAH,visa,MOULAY ABDELLAH,1
-ELJADIDA,visa,EL JADIDA,20
-CHTOUKA,visa,CHTOUKA,1
-SIDIBETTACHE,visa,SIDI BETTACHE,1
+BOM,visa,BOUFEKRANE,1
+SAL,visa,BHALIL,1
+MOU,visa,MOULAY ABDELLAH,1
+JDI,visa,EL JADIDA,20
+CHT,visa,CHTOUKA,1
+SIK,visa,SIDI BETTACHE,1
 UNKNOWN,visa,MEDIOUNA,2
-MEDIOUNA,visa,MEDIOUNA,3
-HADSOUALEM,visa,HAD SOUALEM,2
-AZEMMOUR,visa,AZEMMOUR,2
+MED,visa,MEDIOUNA,3
+SAL,visa,HAD SOUALEM,2
+10,visa,AZEMMOUR,2
 UNKNOWN,visa,AZEMMOUR,4
 UNKNOWN,visa,0 AV EL JAMIAA 0,1
-BOUSKOURA,visa,BOUSKOURA,3
+YUS,visa,BOUSKOURA,3
 UNKNOWN,visa,6 PCE MED V CASA,1
-AINCHEGGAG,visa,AIN CHEGGAG,1
+INE,visa,AIN CHEGGAG,1
 UNKNOWN,visa,HAD SOUALEM,2
 UNKNOWN,visa,SOUALEM,3
 UNKNOWN,visa,BEN SLIMANE,3
-BENSLIMANE,visa,BEN SLIMANE,5
-KHEMISSET,visa,KHEMISSET,9
-TITMELLIL,visa,TIT MELLIL,2
-CASABLANCA,visa,CASABLANCA,216
-AINTAOUJDATE,visa,AIN TAOUJDATE,3
+BES,visa,BEN SLIMANE,5
+KHE,visa,KHEMISSET,9
+BEM,visa,TIT MELLIL,2
+CAS,visa,CASABLANCA,216
+TAO,visa,AIN TAOUJDATE,3
 UNKNOWN,visa,EKNES VN,1
 UNKNOWN,visa,CASABLABCA,1
 UNKNOWN,visa,CASABLNACA,1
@@ -1815,53 +1815,53 @@ UNKNOWN,visa,MONT ARRUIT,5
 UNKNOWN,visa,3 BD RAHAL ELMESKIN,1
 UNKNOWN,visa,KENITRA,45
 UNKNOWN,visa,M.TOUR RUE ASEL FES,1
-DARBOUAZZA,visa,DAR BOUAZZA,2
+TAZ,visa,DAR BOUAZZA,2
 UNKNOWN,visa,5,1
 UNKNOWN,visa,ASABLANCA,6
 UNKNOWN,visa,OUTE DE RABAT CASA,1
 UNKNOWN,visa,6 PLACE MED V CASA,2
 UNKNOWN,visa,AARIF MOSQUEE,1
 UNKNOWN,visa,GL BD LIBYE&AL ATIK,1
-AINHARROUDA,visa,AIN HARROUDA,3
+OUJ,visa,AIN HARROUDA,3
 UNKNOWN,visa,CASABLANACA,1
-JERADA,visa,JERADA,1
+JRA,visa,JERADA,1
 UNKNOWN,visa,GUERCIF,6
-GUERCIF,visa,GUERCIF,4
+GUF,visa,GUERCIF,4
 UNKNOWN,visa,UE HOUSSEIN JORDAN,1
-BNIYAKHLAF,visa,BNI YAKHLAF,2
+FES,visa,BNI YAKHLAF,2
 UNKNOWN,visa,TIFLET,4
-TIFLET,visa,TIFLET,4
-MOHAMMEDIA,visa,MOHAMMEDIA,12
+08,visa,TIFLET,4
+MOH,visa,MOHAMMEDIA,12
 UNKNOWN,visa,LACE MASSIRA,1
 UNKNOWN,visa,5 BD MED V,1
-AINELAOUDA,visa,AIN EL AOUDA,2
+OUJ,visa,AIN EL AOUDA,2
 UNKNOWN,visa,BOUZNIKA,8
 UNKNOWN,visa,TAZA,25
-TAZA,visa,TAZA,13
-OUEDAMLIL,visa,OUED AMLIL,2
-MOULAYYACOUB,visa,MOULAY YACOUB,1
+TAZ,visa,TAZA,13
+SAL,visa,OUED AMLIL,2
+MOU,visa,MOULAY YACOUB,1
 UNKNOWN,visa,OUED AMLIL,1
-TAMESNA,visa,TAMESNA,1
+SAL,visa,TAMESNA,1
 UNKNOWN,visa,RABAT,132
-BOUZNIKA,visa,BOUZNIKA,4
-MOULAYDRISSZERHOUN,visa,MOULAY DRISS ZERHOUN,1
+CHT,visa,BOUZNIKA,4
+SEF,visa,MOULAY DRISS ZERHOUN,1
 UNKNOWN,visa,SKHIRAT,1
-SKHIRATE,visa,SKHIRATE,4
+SKH,visa,SKHIRATE,4
 UNKNOWN,visa,BIR JDID,1
 UNKNOWN,visa,TAOURIRTE,5
-TAOURIRT,visa,TAOURIRT,4
+TAI,visa,TAOURIRT,4
 UNKNOWN,visa,TEMARA,22
 UNKNOWN,visa,TAOURIRT,1
-TEMARA,visa,TEMARA,33
+ESM,visa,TEMARA,33
 UNKNOWN,visa,EMARA,1
 UNKNOWN,visa,TEMERA,1
-RABAT,visa,RABAT,53
-HARHOURA,visa,HARHOURA,1
+RAB,visa,RABAT,53
+CHI,visa,HARHOURA,1
 UNKNOWN,visa,SALE,47
-SALE,visa,SALE,53
+SAL,visa,SALE,53
 UNKNOWN,visa,SIDI ALLAL EL BAHRAOUI,1
-TISSA,visa,TISSA,1
-SEBTOULADNEMMA,visa,SEBT OULAD NEMMA,6
+SAL,visa,TISSA,1
+BOM,visa,SEBT OULAD NEMMA,6
 UNKNOWN,visa,RUE 16 NOVE RABAT,1
 UNKNOWN,visa,1 SIDI TURKI SALE,1
 UNKNOWN,visa,VENUE HASSAN II AGA,1
@@ -1873,50 +1873,50 @@ UNKNOWN,visa,ABAT -MOROCCO,2
 UNKNOWN,visa,6 AV HASSAN II,1
 UNKNOWN,visa,87 AV HASSAN II,1
 UNKNOWN,visa,4 AV FRANCE RABAT,1
-SOUKELARBAAELRHARB,visa,SOUK EL ARBAA EL RHARB,2
-MONTEARUITTIZTOUTINE,visa,MONTE ARUIT / TIZTOUTINE,5
-HADAITBELFAA,visa,HAD AIT BELFAA,2
-TLETAAKHSSASS,visa,TLETA AKHSSASS,1
-ZHILIGA,visa,ZHILIGA,1
-IAAZANAN,visa,IAAZANAN,1
-BOUKNADEL,visa,BOUKNADEL,1
-AITAATAB,visa,AIT AATAB,1
-TNINERHARBIA,visa,TNINE RHARBIA,1
-SEBAAAYOUNE,visa,SEBAA AYOUNE,1
-BOUJAD,visa,BOUJAD,2
-TAMALLELTE,visa,TAMALLELTE,1
-BIRJDID,visa,BIR JDID,1
-AGDEZ,visa,AGDEZ,1
-FNIDEK,visa,FNIDEK,3
-TAHARSOUK,visa,TAHAR SOUK,1
-SIDIALLALBAHRAOUI,visa,SIDI ALLAL BAHRAOUI,2
-MEDIEK,visa,MEDIEK,2
-GZOULA,visa,GZOULA,1
-SEBTGUERDANE,visa,SEBT GUERDANE,1
-CHEMAIA,visa,CHEMAIA,1
-DARKEBDANI,visa,DAR KEBDANI,1
-OUDAYA,visa,OUDAYA,1
-ATTAOUIAECHCHAIBIYA,visa,ATTAOUIA ECH CHAIBIYA,2
-DARELGUEDDARI,visa,DAR EL GUEDDARI,1
-RHIATE,visa,RHIATE,1
-MHAYA,visa,MHAYA,1
-SKOURA,visa,SKOURA,1
-ELAIOUN,visa,EL AIOUN,2
-TAHALA,visa,TAHALA,2
-TLETAJBELELHABIB,visa,TLETA JBEL EL HABIB,1
-OUAOUIZARHT,visa,OUAOUIZARHT,1
-ELKELAAMGOUNA,visa,EL KELAA M GOUNA,1
-OUALIDIYA,visa,OUALIDIYA,1
-RICH,visa,RICH,1
-JEMAASHIM,visa,JEMAA SHIM,1
-TIZIOUZLI,visa,TIZI OUZLI,1
-MLYBOUSSELHAM,visa,MLY BOUSSELHAM,1
-BNIHAFIDA,visa,BNI HAFIDA,1
-ALAAOUAMRA,visa,AL AAOUAMRA,1
-SIDIBOUAFIF,visa,SIDI BOUAFIF,1
-FAHS,visa,FAHS,1
-RISSANI,visa,RISSANI,1
-KSIBIADARBELAMRI,visa,KSIBIA DAR BEL AMRI,1
+LAR,visa,SOUK EL ARBAA EL RHARB,2
+TET,visa,MONTE ARUIT / TIZTOUTINE,5
+CHT,visa,HAD AIT BELFAA,2
+TAT,visa,TLETA AKHSSASS,1
+AZI,visa,ZHILIGA,1
+TAZ,visa,IAAZANAN,1
+TAO,visa,BOUKNADEL,1
+TAT,visa,AIT AATAB,1
+TNT,visa,TNINE RHARBIA,1
+LAA,visa,SEBAA AYOUNE,1
+BOD,visa,BOUJAD,2
+TAT,visa,TAMALLELTE,1
+AGD,visa,BIR JDID,1
+AGD,visa,AGDEZ,1
+MDF,visa,FNIDEK,3
+TAT,visa,TAHAR SOUK,1
+AZI,visa,SIDI ALLAL BAHRAOUI,2
+MEK,visa,MEDIEK,2
+BOM,visa,GZOULA,1
+BER,visa,SEBT GUERDANE,1
+01,visa,CHEMAIA,1
+07,visa,DAR KEBDANI,1
+OUJ,visa,OUDAYA,1
+TAO,visa,ATTAOUIA ECH CHAIBIYA,2
+GUF,visa,DAR EL GUEDDARI,1
+SKH,visa,RHIATE,1
+SKH,visa,MHAYA,1
+ESI,visa,SKOURA,1
+LAA,visa,EL AIOUN,2
+TAT,visa,TAHALA,2
+HAJ,visa,TLETA JBEL EL HABIB,1
+TAI,visa,OUAOUIZARHT,1
+MED,visa,EL KELAA M GOUNA,1
+SAL,visa,OUALIDIYA,1
+DRI,visa,RICH,1
+JRA,visa,JEMAA SHIM,1
+TIZ,visa,TIZI OUZLI,1
+REH,visa,MLY BOUSSELHAM,1
+SAF,visa,BNI HAFIDA,1
+SAL,visa,AL AAOUAMRA,1
+SAF,visa,SIDI BOUAFIF,1
+FAH,visa,FAHS,1
+SAF,visa,RISSANI,1
+GUE,visa,KSIBIA DAR BEL AMRI,1
 UNKNOWN,visa,ASACBLANCA,1
 UNKNOWN,visa,94 BD BRAHIM ROUDAN,1
 UNKNOWN,visa,N FAR ET DAOUD,1
@@ -1928,2101 +1928,2023 @@ UNKNOWN,visa,SIDI KACEM,5
 UNKNOWN,visa,ALE,1
 UNKNOWN,visa,OUJDA,62
 UNKNOWN,visa,SIDI SLIMANE,5
-OUJDA,visa,OUJDA,59
-SIDISLIMANE,visa,SIDI SLIMANE,8
-KARIABAMOHAMED,visa,KARIA BA MOHAMED,1
+OUJ,visa,OUJDA,59
+SIL,visa,SIDI SLIMANE,8
+RAB,visa,KARIA BA MOHAMED,1
 UNKNOWN,visa,UJDA -MOROCCO,1
-AINAICHA,visa,AIN AICHA,1
-AINMEDIOUNA,visa,AIN MEDIOUNA,1
-SAKA,visa,SAKA,1
-TAINESTE,visa,TAINESTE,1
-KENITRA,visa,KENITRA,42
+CHT,visa,AIN AICHA,1
+MED,visa,AIN MEDIOUNA,1
+FQH,visa,SAKA,1
+TAO,visa,TAINESTE,1
+KEN,visa,KENITRA,42
 UNKNOWN,visa,TAOUNATE,3
-TAOUNATE,visa,TAOUNATE,3
+TAO,visa,TAOUNATE,3
 UNKNOWN,visa,V MED V ET ANGLE 9,1
 UNKNOWN,visa,ENITRA,2
 UNKNOWN,visa,SIDI YAHIA EL GHARB,1
-SIDIYAHIAELGHARB,visa,SIDI YAHIA EL GHARB,2
-AINZORA,visa,AIN ZORA,1
+HAJ,visa,SIDI YAHIA EL GHARB,2
+ZAG,visa,AIN ZORA,1
 UNKNOWN,visa,AIN ZOHRA,1
 UNKNOWN,visa,AKNOUL,1
-AKNOUL,visa,AKNOUL,1
-BOHOUDA,visa,BOHOUDA,1
-KHNICHET,visa,KHNICHET,1
+CHI,visa,AKNOUL,1
+12,visa,BOHOUDA,1
+KHE,visa,KHNICHET,1
 UNKNOWN,visa,IN SEBAA,1
-JORFELMELHA,visa,JORF EL MELHA,1
-BNIDRAR,visa,BNI DRAR,1
+REH,visa,JORF EL MELHA,1
+KEN,visa,BNI DRAR,1
 UNKNOWN,visa,OULAD HARRIZ GHARBIA,1
 UNKNOWN,visa,AJDIR,1
 UNKNOWN,visa,AIN DORIJ,1
-AKLIM,visa,AKLIM,2
-BERKANE,visa,BERKANE,17
-AINDEFALI,visa,AIN DEFALI,1
+SAL,visa,AKLIM,2
+BER,visa,BERKANE,17
+SAL,visa,AIN DEFALI,1
 UNKNOWN,visa,6 BD MED V BERKANE,1
-AHFIR,visa,AHFIR,2
+SAF,visa,AHFIR,2
 UNKNOWN,visa,AHFIR,2
 UNKNOWN,visa,MECHRA BELKSIRI,2
-HADKOURT,visa,HAD KOURT,1
-MECHRABELKSIRI,visa,MECHRA BEL KSIRI,3
-SIDIALLALTAZI,visa,SIDI ALLAL TAZI,2
-BNIAMMART,visa,BNI AMMART,1
+NAD,visa,HAD KOURT,1
+MEK,visa,MECHRA BEL KSIRI,3
+TAZ,visa,SIDI ALLAL TAZI,2
+BES,visa,BNI AMMART,1
 UNKNOWN,visa,ZAIO,3
-ZAIO,visa,ZAIO,3
+ZAG,visa,ZAIO,3
 UNKNOWN,visa,DRIOUCH,3
 UNKNOWN,visa,MADAGH,1
-KASSITA,visa,KASSITA,2
-AZLAF,visa,AZLAF,1
-MADAGH,visa,MADAGH,1
+TNG,visa,KASSITA,2
+AZI,visa,AZLAF,1
+MOH,visa,MADAGH,1
 UNKNOWN,visa,MIDAR,3
 UNKNOWN,visa,NADOR,35
-MIDAR,visa,MIDAR,2
-DRIOUCH,visa,DRIOUCH,2
+JDI,visa,MIDAR,2
+DRI,visa,DRIOUCH,2
 UNKNOWN,visa,MONT AOUIT,1
 UNKNOWN,visa,SOUK EL ARBAA,2
 UNKNOWN,visa,SAIDIA,5
-SAIDIA,visa,SAIDIA,2
-ZOUMI,visa,ZOUMI,1
-BENIAHMED,visa,BENI AHMED,1
-TAFARSIT,visa,TAFARSIT,1
+SAF,visa,SAIDIA,2
+ESI,visa,ZOUMI,1
+BES,visa,BENI AHMED,1
+TAT,visa,TAFARSIT,1
 UNKNOWN,visa,SELOUANE,1
-TARGUIST,visa,TARGUIST,2
-SELOUANE,visa,SELOUANE,3
+TAI,visa,TARGUIST,2
+LAA,visa,SELOUANE,3
 UNKNOWN,visa,TARGUIST,2
-KETAMA,visa,KETAMA,1
-BENTIB,visa,BEN TIB,3
+TAT,visa,KETAMA,1
+BES,visa,BEN TIB,3
 UNKNOWN,visa,OUEZZANE,3
-OUAZZANE,visa,OUAZZANE,4
+OUZ,visa,OUAZZANE,4
 UNKNOWN,visa,OUAZZANE,1
 UNKNOWN,visa,BEN TAYEB,2
 UNKNOWN,visa,KARYAT AREKMANE,1
-KARIATAREKMANE,visa,KARIAT AREKMANE,1
-RASELMA,visa,RAS EL MA,1
-NADOR,visa,NADOR,32
+TAT,visa,KARIAT AREKMANE,1
+SAL,visa,RAS EL MA,1
+NAD,visa,NADOR,32
 UNKNOWN,visa,ZEGHANGHAN,1
 UNKNOWN,visa,ZGHENGHEN,2
-BNIBOUIFROUR,visa,BNI BOU IFROUR,2
-ZEGANGANE,visa,ZEGANGANE,2
+SEF,visa,BNI BOU IFROUR,2
+AGD,visa,ZEGANGANE,2
 UNKNOWN,visa,BOUJAAD,1
-TEMSAMANE,visa,TEMSAMANE,2
+BES,visa,TEMSAMANE,2
 UNKNOWN,visa,BENI BOUAYACH,1
-BNIBOUAYACH,visa,BNI BOUAYACH,3
+DRI,visa,BNI BOUAYACH,3
 UNKNOWN,visa,TAFARSIT,1
 UNKNOWN,visa,ADOR,1
-BABBERRET,visa,BAB BERRET,1
+BRR,visa,BAB BERRET,1
 UNKNOWN,visa,IMZOURAN,2
-IMZOUREN,visa,IMZOUREN,3
-BNIBOUFRAH,visa,BNI BOUFRAH,1
-TAZAGHINE,visa,TAZAGHINE,1
+10,visa,IMZOUREN,3
+KHN,visa,BNI BOUFRAH,1
+TAZ,visa,TAZAGHINE,1
 UNKNOWN,visa,BENI ANSAR,4
-BENIANSAR,visa,BENI ANSAR,3
-ALHOCEIMA,visa,AL HOCEIMA,9
-AJDIR,visa,AJDIR,1
-HADBNICHIKER,visa,HAD BNI CHIKER,1
+BES,visa,BENI ANSAR,3
+HOC,visa,AL HOCEIMA,9
+AGD,visa,AJDIR,1
+DRI,visa,HAD BNI CHIKER,1
 UNKNOWN,visa,BENI CHIKER,1
-BABTAZA,visa,BAB TAZA,1
-FARKHANA,visa,FARKHANA,1
-BOUDINAR,visa,BOUDINAR,1
+TAZ,visa,BAB TAZA,1
+FAH,visa,FARKHANA,1
+NAD,visa,BOUDINAR,1
 UNKNOWN,visa,L HOCEIMA,2
-KSARELKEBIR,visa,KSAR EL KEBIR,6
+SAL,visa,KSAR EL KEBIR,6
 UNKNOWN,visa,AL HOCEIMA,1
 UNKNOWN,visa,KSAR EL KABIR,5
 UNKNOWN,visa,TANGER,135
 UNKNOWN,visa,CHEFCHAOUN,1
 UNKNOWN,visa,CHAOUEN,2
 UNKNOWN,visa,CHEFCHAOUEN,1
-CHEFCHAOUN,visa,CHEFCHAOUN,2
+CHE,visa,CHEFCHAOUN,2
 UNKNOWN,visa,LARACHE,11
 UNKNOWN,visa,N MED V PAS LOUMOU,1
-LARACHE,visa,LARACHE,6
+LAR,visa,LARACHE,6
 UNKNOWN,visa,ASILAH,2
-ASILAH,visa,ASILAH,2
+TNG,visa,ASILAH,2
 UNKNOWN,visa,TETOUAN,46
-TETOUAN,visa,TETOUAN,18
+TET,visa,TETOUAN,18
 UNKNOWN,visa,ETOUA -MOROCCO,1
 UNKNOWN,visa,MARTIL,6
-MARTIL,visa,MARTIL,2
+ASZ,visa,MARTIL,2
 UNKNOWN,visa,MEDIEQ,1
-TANGER,visa,TANGER,62
+TNG,visa,TANGER,62
 UNKNOWN,visa,FNIDEQ,3
 UNKNOWN,visa,D MES V TANGER,1
 UNKNOWN,visa,ANGER -MOROCCO,2
 UNKNOWN,visa,LD IBN TACHFINE,1
 UNKNOWN,visa,FNIDEK,1
 UNKNOWN,visa,FNIDQ,1
-TAROUDANT,visa,TAROUDANT,2
-GUELMIM,western_union,Guelmim,53
-TANTAN,western_union,Tantan,16
-TANGER,western_union,Tanger,53
+TAR,visa,TAROUDANT,2
+GUE,western_union,Guelmim,54
+TAT,western_union,Tantan,17
+TNG,western_union,Tanger,347
 GUZENAYA,western_union,Guzenaya,1
-TIZNIT,western_union,Tiznit,53
-OUEZZANE,western_union,Brichka,1
-RABATSALEKENITRA,western_union,Tamesna,1
-FQUIHBENSALAH,western_union,Fkih Ben Salah,27
-BENIMELLALKHENIFRA,western_union,Souk Sebt Ouled Nemma,1
-CASABLANCA,western_union,Casablanca,1106
-CASA,western_union,Casa,1
-ERRAHMA,western_union,Errahma,3
-RABATSALEKENITRA,western_union,Kenitra,4
-MELLOUSSA,western_union,Melloussa,1
-MEKNES,western_union,Meknes,266
-TETOUAN,western_union,Tetouan,149
-MDIQ,western_union,Mdiq,3
-CHEFCHAOUEN,western_union,Chefchaouen,45
-MARRAKECH,western_union,Marrakech,454
-KHMISSSAHEL,western_union,Khmiss Sahel,1
-ELKELAADESSRAGHNA,western_union,El Kelaa Des Sraghna,4
-ELHAOUZ,western_union,El Haouz,3
-SOUKSEBTOULEDNAMA,western_union,Souk Sebt Ouled Nama,1
+TIZ,western_union,Tiznit,53
+OUZ,western_union,Brichka,1
+RAB,western_union,Tamesna,7
+FQH,western_union,Fkih Ben Salah,27
+05,western_union,Souk Sebt Ouled Nemma,1
+CAS,western_union,Casablanca,1125
+CAS,western_union,Casa,14
+ERR,western_union,Errahma,3
+RAB,western_union,Kenitra,17
+SAL,western_union,Melloussa,1
+MEK,western_union,Meknes,266
+TET,western_union,Tetouan,149
+MDF,western_union,Mdiq,5
+CHE,western_union,Chefchaouen,45
+MAR,western_union,Marrakech,454
+KHE,western_union,Khmiss Sahel,1
+KES,western_union,El Kelaa Des Sraghna,31
+HAO,western_union,El Haouz,4
+BOM,western_union,Souk Sebt Ouled Nama,1
 FES,western_union,Fes,376
-FESMEKNES,western_union,Boulmane,1
-SEFROU,western_union,Sefrou,43
-ERRACHIDIA,western_union,Errachidia,42
-FESMEKNES,western_union,Taza,5
-DEMNATE,western_union,Demnate,2
-ORIENTAL,western_union,Oujda,19
-RABAT,western_union,Rabat,184
-MSEMRIR,western_union,M'semrir,1
-OUEDEDDAHAB,western_union,Dakhla,2
-DAKHLA,western_union,Dakhla,46
-RABATSALEKENITRA,western_union,Sidi Kacem,3
-DAKHLA,western_union,Dakhal,1
-DAKHLAOUEDEDDAHAB,western_union,Dakhla,1
-DAKHLA,western_union,Laayoune,1
-FESMEKNES,western_union,Tissa,2
-NADOR,western_union,Nador,181
-MASSA,western_union,Massa,1
-CHTOUKAAITBAHA,western_union,Massa,4
-CHTOUKAAITBAHA,western_union,Chtouka Ait Baha,6
-AGADIR,western_union,Massa,1
-CHTOUKAAITBAHA,western_union,Ait Baha,6
-ELJADIDA,western_union,Chtouka,1
-BELFAA,western_union,Belfaa,2
-CHTOUKAAITBAHA,western_union,Belfaa,2
-CHTOUKAAITBAHA,western_union,Biougra,21
-CHTOUKAAITBAHA,western_union,Had Ait Belfaa,1
-CHTOUKAAITBAHA,western_union,Had Belfaa,1
-BIRGANDOUZ,western_union,Bir Gandouz,1
-KENITRA,western_union,Kenitra,190
-KENITRA,western_union,Souq Larb'a,3
-KENITRA,western_union,Moulay Bouselham,4
-KENITRA,western_union,Souk El Arbaa,9
-RABAT,western_union,Kenitra,13
-MOULAYBOUSELHAM,western_union,Moulay Bouselham,1
-KENITRA,western_union,Moulay Bousselham,2
-KENITRA,western_union,Ouled Mesbah,1
-MNASRA,western_union,Mnasra,1
-LAANABSA,western_union,Laanabsa,1
-KENITRA,western_union,Souk Lhad Allal Tazi,1
-LAGNAFDA,western_union,Lagnafda,1
-BERRECHID,western_union,El Gara,6
-CASABLANCA,western_union,Rissani,2
-ERRACHIDIA,western_union,Merzouga,2
-ERRACHIDIA,western_union,Rissani,8
-ERRACHIDIA,western_union,Hassi Labied,1
-ERRACHIDIA,western_union,Er-rissani,2
-TANGERTETOUANALHOCEIMA,western_union,Tetouane,4
-TANGERLOUKKOS,western_union,Martil,1
-TANGERLOUKKOS,western_union,M Diq,1
-OUJDA,western_union,Oujda,30
-BOUJDOUR,western_union,Boujdour,19
-LAAYOUNE,western_union,Boujdour,1
-MARRAKECH,western_union,Sidi El Hattab,1
-ZAGORA,western_union,Tinzouline,2
-ZAGORA,western_union,Zagora,47
-DRAATAFILALET,western_union,Tinzouline,1
-KELAADESSRAGHNA,western_union,El Kelaa Des Sraghna,27
-KELAADESSRAGHNA,western_union,Kelaa Des Sraghna,5
-SETTAT,western_union,Settat,90
-SIDIMOUSSA,western_union,Sidi Moussa,1
-MARRAKECH,western_union,Ouled Said Sidi Moussa,1
-MARRAKECHSAFI,western_union,El Kelaa Des Sraghna,1
-LAAYOUNE,western_union,Laayoune,139
-ELKELAADESSRARHNA,western_union,El Kelaa Des Srarhna,4
-AZILAL,western_union,Ouaoula,1
-DRIOUCH,western_union,Elkelaa Sraghna,1
-AZILAL,western_union,Foum Jomaa,1
-BENIMELLAL,western_union,Bzou,1
-AZILAL,western_union,Azilal,33
-MARRAKECH,western_union,Kelaat Sraghna,3
-KASBATADLA,western_union,Kasba Tadla,2
-BENIMELLAL,western_union,Azilal,1
-DRIOUCH,western_union,Driouch,19
-SAFI,western_union,Sidi Aissa,1
-BERKAN,western_union,Berkane,69
-SAFI,western_union,Safi,108
-DRIOUCH,western_union,Ain Zorah,1
-AGHBALOU,western_union,Aghbalou,2
-KHENIFRA,western_union,Aghbalou Nsredane,1
-MIDELTE,western_union,Midelte,1
-MIDELT,western_union,Aghbalou,2
-MIDELT,western_union,Itzer,1
-KHENIFRA,western_union,Khenifra,50
-MEKNES,western_union,Itzer,1
-OUARZAZATE,western_union,Ighil N Oumgoun,1
-BENIMELLAL,western_union,Beni Mellal,143
-BENIMELLAL,western_union,Aghbala,5
-MIDELT,western_union,Boumia,2
-OUAZZANE,western_union,Ouazzan,1
-BOUMIA,western_union,Boumia,1
-MIDELT,western_union,Midelt,19
-TINGHIR,western_union,Boutghrar,1
-KHOURIBGA,western_union,Oued Zem,33
-BENIMELLAL,western_union,Zaouiat Cheikh,3
-TINGHIR,western_union,Ait Sedrate Sahl Gharbia,1
-TINGHIR,western_union,Tinghir,46
-BOULEMANE,western_union,Missour,4
-CASABLANCA,western_union,Trougout,1
-KASSITA,western_union,Kassita,1
-CASABLANCA,western_union,Sidi Ali Bourakba,1
-GUERCIF,western_union,Mezguitem,1
-MEZGUITEM,western_union,Mezguitem,1
-TAZA,western_union,Lamrija,1
-MIDELT,western_union,Gourrama,1
-DRIOUCH,western_union,Tlet Azlaf,1
-DRIOUCH,western_union,Tsaft,1
-GUERCIF,western_union,Guercif,20
-DRIOUCH,western_union,Boudinar,3
-ALHOCEIMA,western_union,El Houceima,1
-OUJDA,western_union,Khemis Temsamane,1
-TAMSAMANE,western_union,Tamsamane,1
-TAZA,western_union,Guercif,5
-OUJDA,western_union,Guercif,3
-NADOR,western_union,Guercif,2
-ERRACHIDIA,western_union,Guercif,1
-OUJDAANGAD,western_union,Guercif,1
+03,western_union,Boulmane,1
+SEF,western_union,Sefrou,43
+ERR,western_union,Errachidia,42
+03,western_union,Taza,5
+REH,western_union,Demnate,2
+02,western_union,Oujda,19
+RAB,western_union,Rabat,190
+ESM,western_union,M'semrir,1
+OUD,western_union,Dakhla,2
+12,western_union,Dakhla,47
+RAB,western_union,Sidi Kacem,5
+12,western_union,Dakhal,1
+12,western_union,Laayoune,1
+03,western_union,Tissa,2
+NAD,western_union,Nador,181
+09,western_union,Massa,1
+CHT,western_union,Massa,4
+CHT,western_union,Chtouka Ait Baha,6
+AGD,western_union,Massa,1
+CHT,western_union,Ait Baha,6
+JDI,western_union,Chtouka,1
+CAS,western_union,Belfaa,2
+CHT,western_union,Belfaa,2
+CHT,western_union,Biougra,21
+CHT,western_union,Had Ait Belfaa,1
+CHT,western_union,Had Belfaa,1
+IFR,western_union,Bir Gandouz,1
+KEN,western_union,Kenitra,190
+KEN,western_union,Souq Larb'a,3
+KEN,western_union,Moulay Bouselham,4
+KEN,western_union,Souk El Arbaa,9
+REH,western_union,Moulay Bouselham,1
+KEN,western_union,Moulay Bousselham,2
+KEN,western_union,Ouled Mesbah,1
+ESM,western_union,Mnasra,1
+SAL,western_union,Laanabsa,1
+KEN,western_union,Souk Lhad Allal Tazi,1
+KES,western_union,Lagnafda,1
+BRR,western_union,El Gara,6
+CAS,western_union,Rissani,2
+ERR,western_union,Merzouga,2
+ERR,western_union,Rissani,8
+ERR,western_union,Hassi Labied,1
+ERR,western_union,Er-rissani,2
+01,western_union,Tetouane,4
+SEF,western_union,Martil,1
+SEF,western_union,M Diq,1
+OUJ,western_union,Oujda,262
+BOD,western_union,Boujdour,19
+11,western_union,Boujdour,1
+MAR,western_union,Sidi El Hattab,1
+ZAG,western_union,Tinzouline,2
+ZAG,western_union,Zagora,47
+08,western_union,Tinzouline,1
+KES,western_union,Kelaa Des Sraghna,5
+SET,western_union,Settat,90
+SAL,western_union,Sidi Moussa,1
+MAR,western_union,Ouled Said Sidi Moussa,1
+SAF,western_union,El Kelaa Des Sraghna,2
+11,western_union,Laayoune,140
+KES,western_union,El Kelaa Des Srarhna,14
+AZI,western_union,Ouaoula,1
+DRI,western_union,Elkelaa Sraghna,1
+AZI,western_union,Foum Jomaa,1
+BEM,western_union,Bzou,1
+AZI,western_union,Azilal,33
+MAR,western_union,Kelaat Sraghna,3
+RAB,western_union,Kasba Tadla,2
+BEM,western_union,Azilal,1
+DRI,western_union,Driouch,19
+SAF,western_union,Sidi Aissa,1
+BER,western_union,Berkane,83
+SAF,western_union,Safi,115
+DRI,western_union,Ain Zorah,1
+SAL,western_union,Aghbalou,2
+KHN,western_union,Aghbalou Nsredane,1
+MID,western_union,Midelte,1
+MID,western_union,Aghbalou,2
+MID,western_union,Itzer,1
+KHN,western_union,Khenifra,50
+MEK,western_union,Itzer,1
+OUA,western_union,Ighil N Oumgoun,1
+BEM,western_union,Beni Mellal,143
+BEM,western_union,Aghbala,5
+MID,western_union,Boumia,2
+OUZ,western_union,Ouazzan,1
+BOM,western_union,Boumia,1
+MID,western_union,Midelt,19
+TIN,western_union,Boutghrar,1
+KHO,western_union,Oued Zem,33
+BEM,western_union,Zaouiat Cheikh,3
+TIN,western_union,Ait Sedrate Sahl Gharbia,1
+TIN,western_union,Tinghir,46
+BOM,western_union,Missour,4
+CAS,western_union,Trougout,1
+TNG,western_union,Kassita,1
+CAS,western_union,Sidi Ali Bourakba,1
+GUF,western_union,Mezguitem,1
+GUE,western_union,Mezguitem,1
+TAZ,western_union,Lamrija,1
+MID,western_union,Gourrama,1
+DRI,western_union,Tlet Azlaf,1
+DRI,western_union,Tsaft,1
+GUF,western_union,Guercif,20
+DRI,western_union,Boudinar,3
+HOC,western_union,El Houceima,1
+OUJ,western_union,Khemis Temsamane,1
+AGD,western_union,Tamsamane,1
+TAZ,western_union,Guercif,5
+OUJ,western_union,Guercif,4
+NAD,western_union,Guercif,2
+ERR,western_union,Guercif,1
 FES,western_union,Meknes,19
-NADOR,western_union,Bni Ansar,6
-DRIOUCH,western_union,Yawmzir,1
+NAD,western_union,Bni Ansar,6
+DRI,western_union,Yawmzir,1
 FES,western_union,Guercif,1
-GUERCIF,western_union,Houara Oulad Raho,1
-NADOR,western_union,Midar,2
-MIDAR,western_union,Midar,1
-ORIENTAL,western_union,Midar,1
-DRIOUCH,western_union,Midar,8
-CASABLANCA,western_union,Midar,1
-NADOR,western_union,Figuig,1
-DRIOUCH,western_union,Tafersit,2
-BOUDINAR,western_union,Boudinar,1
-TAOURIRT,western_union,Debdou,1
-DRIOUCH,western_union,Tazaghine,1
-TAZA,western_union,Saka,1
-DRIOUCH,western_union,Ouardana,1
-ORIENTAL,western_union,Ben Taieb,1
-OUJDAANGAD,western_union,Bentaib,1
-DRIOUCH,western_union,Ben Taib,2
-FIGUIG,western_union,Figuig,6
-DRIOUCH,western_union,Ben Taieb,4
-DRIOUCH,western_union,Bentayeb,3
-REHAMNA,western_union,Sidi Ali Belquacem,1
-OUJDAANGAD,western_union,Oujda,232
-DRIOUCH,western_union,Ben Tayeb,2
-FIGUIG,western_union,Tendrara,3
-DRIOUCH,western_union,Dar El Kebdani,4
-DRIOUCH,western_union,Driouche,1
-DRIOUCH,western_union,Driouech,2
-OUJDA,western_union,Driouch,1
-TAOURIRT,western_union,Taourirt,45
-TAOURIRT,western_union,Ouled Ghziyel,1
-TAZA,western_union,Taourirt,2
-NADOR,western_union,Tiztoutine,2
-TAOURIRT,western_union,Melg El Ouidane,1
-NADOR,western_union,Beni Sidel Louta,1
-OUJDA,western_union,Taourirt,1
-NADOR,western_union,Al Aaroui,4
-ALAAROUI,western_union,Al Aaroui,2
-NADOR,western_union,Mont Aruit,1
-NADOR,western_union,Al Arouit,1
-NADOR,western_union,Al Aroui,8
-ORIENTAL,western_union,Al Aroui,2
-NADOR,western_union,Aruit,1
-NADOR,western_union,Beni Sidal Jbel,1
-NADOR,western_union,Alaroui,1
-NADOR,western_union,Mont Arruit,2
-CASABLANCA,western_union,Iaazzanene,1
-TINGHIR,western_union,Ben Boughafer,1
-CASABLANCA,western_union,Iazzanen,1
-NADOR,western_union,El Arouit,1
-CASABLANCA,western_union,Monte Arrui,1
-NADOR,western_union,Arouit,1
-NADOR,western_union,Zeghanghane,8
-CASABLANCA,western_union,Zeranran,1
-OUJDA,western_union,Monte Arui,1
-NADOR,western_union,El Aroui,1
-CASABLANCA,western_union,Zeghanghane,1
-NADOR,western_union,Farkhana,2
-NADOR,western_union,Mariouari,1
-NADOR,western_union,Ihddaden,1
-CASABLANCA,western_union,Farkhana,1
-FARKHANA,western_union,Farkhana,1
-ORIENTAL,western_union,Nador,8
-ORIENTAL,western_union,Zeghanghane,2
-NADOR,western_union,Beni Chiker,1
-ZEGANGANE,western_union,Zegangane,1
-NADOR,western_union,Selouane,11
-SELOANE,western_union,Seloane,1
-NADOR,western_union,Hassi Berkane,1
-NADOR,western_union,Beni Ansar,4
-JERADA,western_union,Ain Beni Mather,1
-NADOR,western_union,Selounae,1
-NADOR,western_union,Oujda,6
-NADOR,western_union,Barrio Chino,1
-OUJDAANGAD,western_union,Nador,1
-NADOR,western_union,Beni Nsar,3
-NADOR,western_union,Oulad Mimoun,1
-NADOR,western_union,Berkane,2
-BNIANSAR,western_union,Bni Ansar,1
-NADOR,western_union,Boaarg,1
-JERADA,western_union,Merija,2
-NADOR,western_union,Beni Anssar,1
-NADOR,western_union,Beni Ensar,5
-NADOR,western_union,Zaio,14
-NADOR,western_union,Bni Nsar,1
-ORIENTAL,western_union,Zaio,2
-NADOR,western_union,Ras Al Ma,1
-MEDIOUNA,western_union,Mediouna,8
-SIDIBOUHRIA,western_union,Sidi Bouhria,1
-BERKAN,western_union,Cherraa,1
-JERADA,western_union,Jerada,8
-LARACHE,western_union,Larache,44
-JERADA,western_union,Jerrada,2
-OUJDAANGAD,western_union,Jerada,1
-NADOR,western_union,Jerada,2
-OUJDA,western_union,Jerrada,1
-BERKAN,western_union,Rislane,1
-BERKAN,western_union,Aklim,5
-NADOR,western_union,Aklim,1
-BERKANE,western_union,Berkane,14
-AKLIM,western_union,Aklim,1
-JERADA,western_union,Ain Bni Mathar,2
-NADOR,western_union,Zaiou,2
-ZAIO,western_union,Zaio,1
-JERADA,western_union,Ain Beni Mathar,2
-OUJDAANGAD,western_union,Ain Beni Mathar,1
-LAAYOUNE,western_union,Laayoune Nord,2
-LAAYOUNE,western_union,El Aioune,2
-TAOURIRT,western_union,El Aioun Charqiya,1
-TAOURIRT,western_union,Elaioun Sidi Mellouk,1
-TAOURIRT,western_union,El Aioun Sidi Mellouk,1
-ELAIOUNSIDIMELLOUK,western_union,El Aioun Sidi Mellouk,1
-TAOURIRT,western_union,Sidi Mellouk,1
-FNIDEQ,western_union,Fnideq,3
-BERKAN,western_union,Berkan,1
-BERKAN,western_union,Sidi Slimane Echcharaa,1
-ORIENTAL,western_union,Berkane,7
-TAOUNATE,western_union,Taounate,26
-BERKAN,western_union,Ahfir,10
-OUJDAANGAD,western_union,Sidi Slimane Berkane,1
-RASELMA,western_union,Ras El Ma,2
-NADOR,western_union,Ras El Ma,3
-RASLMA,western_union,Ras Lma,1
-BERKAN,western_union,Saidia,11
-OUJDAANGAD,western_union,Guenfouda,1
-OUJDAANGAD,western_union,Madagh,1
-OUARZAZATE,western_union,Midelt,1
-CASABLANCA,western_union,Madagh,1
-SAIDIA,western_union,Saidia,1
-OUJDAANGAD,western_union,Saidia,1
-OUJDAANGAD,western_union,Berkine,1
-BERKAN,western_union,Laatamna,1
-BERKAN,western_union,Ain Reggada,1
-FIGUIG,western_union,Bouarfa,10
-KHOURIBGA,western_union,Boujaad,4
-AHFIR,western_union,Ahfir,2
-BERKANE,western_union,Ahfir,1
-JERADA,western_union,Oued El Heimer,1
-CHOUIHIYA,western_union,Chouihiya,1
-NADOR,western_union,Kariat Arekmane,3
-OUJDAANGAD,western_union,Kariat Arekmane,1
-ORIENTAL,western_union,Jerada,1
-OUJDA,western_union,Ouda,1
-OUJDAANGAD,western_union,Beni Drar,1
-OUJDAANGAD,western_union,Oujdaa,1
-ELJADIDA,western_union,El Jadida,120
-OUJDAANGAD,western_union,Bni Drar,3
-BENIMELLAL,western_union,Ouezzane,1
-BOULEMANE,western_union,Outat El Haj,4
-BOULEMANE,western_union,Outat Lhaj,1
-TINGHIR,western_union,Kelaat-m'gouna,2
-TINGHIR,western_union,Kelaat M Gouna,1
-TINGHIR,western_union,El Kelaat Magoouna,1
-OUARZAZATE,western_union,Ouarzazate,53
-TINGHIR,western_union,Kalaat Mgouna,1
-TINGHIR,western_union,Kelaa Mgouna,1
-MIDELT,western_union,Zaida,2
-KHENIFRA,western_union,Boumia,1
-KHENIFRA,western_union,Zaida,1
-OUARZAZATE,western_union,Boumalne A   Dades,1
-TINGHIR,western_union,Guelmim,1
-TINGHIR,western_union,Boumalen Dades,4
-LAAYOUNE,western_union,Tarfaya,1
-AGADIR,western_union,Taghzoute,1
-OUARZAZATE,western_union,Boumalne Dades,1
-TINGHIR,western_union,Boumalne Dades,4
-TINGHIR,western_union,Tarmouchte,1
-MIDELT,western_union,Bou Azmou,1
-MIDELT,western_union,Ait Oumghar,1
-BENIMELLAL,western_union,El Ksiba,5
-TOUNFITE,western_union,Tounfite,1
-MIDELT,western_union,Tounfite,1
-MISSOUR,western_union,Missour,3
-FESMEKNES,western_union,Missour,1
-KHENIFRA,western_union,Midelt,5
-BOULEMANE,western_union,Boulmane,3
-OUJDAANGAD,western_union,Casablanca,1
-FQUIHBENSALAH,western_union,Fqih Ben Saleh,2
-SIDIKACEM,western_union,Sidi Kacem,43
-ZAGORA,western_union,Zagaora,1
-ZAGORA,western_union,Nkob,1
-AGADIR,western_union,Nkoub,1
-ZAGORA,western_union,Nkoub,1
-MARRAKECH,western_union,Zagora,1
-AITHANI,western_union,Ait Hani,1
+GUF,western_union,Houara Oulad Raho,1
+NAD,western_union,Midar,2
+JDI,western_union,Midar,1
+02,western_union,Midar,1
+DRI,western_union,Midar,8
+CAS,western_union,Midar,1
+NAD,western_union,Figuig,1
+DRI,western_union,Tafersit,2
+NAD,western_union,Boudinar,1
+TAI,western_union,Debdou,1
+DRI,western_union,Tazaghine,1
+TAZ,western_union,Saka,1
+DRI,western_union,Ouardana,1
+02,western_union,Ben Taieb,1
+OUJ,western_union,Bentaib,1
+DRI,western_union,Ben Taib,2
+FIG,western_union,Figuig,6
+DRI,western_union,Ben Taieb,4
+DRI,western_union,Bentayeb,3
+REH,western_union,Sidi Ali Belquacem,1
+DRI,western_union,Ben Tayeb,2
+FIG,western_union,Tendrara,3
+DRI,western_union,Dar El Kebdani,4
+DRI,western_union,Driouche,1
+DRI,western_union,Driouech,2
+OUJ,western_union,Driouch,1
+TAI,western_union,Taourirt,45
+TAI,western_union,Ouled Ghziyel,1
+TAZ,western_union,Taourirt,2
+NAD,western_union,Tiztoutine,2
+TAI,western_union,Melg El Ouidane,1
+NAD,western_union,Beni Sidel Louta,1
+OUJ,western_union,Taourirt,1
+NAD,western_union,Al Aaroui,4
+HAO,western_union,Al Aaroui,2
+NAD,western_union,Mont Aruit,1
+NAD,western_union,Al Arouit,1
+NAD,western_union,Al Aroui,8
+02,western_union,Al Aroui,2
+NAD,western_union,Aruit,1
+NAD,western_union,Beni Sidal Jbel,1
+NAD,western_union,Alaroui,1
+NAD,western_union,Mont Arruit,2
+CAS,western_union,Iaazzanene,1
+TIN,western_union,Ben Boughafer,1
+CAS,western_union,Iazzanen,1
+NAD,western_union,El Arouit,1
+CAS,western_union,Monte Arrui,1
+NAD,western_union,Arouit,1
+NAD,western_union,Zeghanghane,8
+CAS,western_union,Zeranran,1
+OUJ,western_union,Monte Arui,1
+NAD,western_union,El Aroui,1
+CAS,western_union,Zeghanghane,1
+NAD,western_union,Farkhana,2
+NAD,western_union,Mariouari,1
+NAD,western_union,Ihddaden,1
+CAS,western_union,Farkhana,1
+FAH,western_union,Farkhana,1
+02,western_union,Nador,8
+02,western_union,Zeghanghane,2
+NAD,western_union,Beni Chiker,1
+AGD,western_union,Zegangane,1
+NAD,western_union,Selouane,11
+SIL,western_union,Seloane,1
+NAD,western_union,Hassi Berkane,1
+NAD,western_union,Beni Ansar,4
+JRA,western_union,Ain Beni Mather,1
+NAD,western_union,Selounae,1
+NAD,western_union,Oujda,6
+NAD,western_union,Barrio Chino,1
+OUJ,western_union,Nador,1
+NAD,western_union,Beni Nsar,3
+NAD,western_union,Oulad Mimoun,1
+NAD,western_union,Berkane,2
+SAL,western_union,Bni Ansar,1
+NAD,western_union,Boaarg,1
+JRA,western_union,Merija,2
+NAD,western_union,Beni Anssar,1
+NAD,western_union,Beni Ensar,5
+NAD,western_union,Zaio,14
+NAD,western_union,Bni Nsar,1
+02,western_union,Zaio,2
+NAD,western_union,Ras Al Ma,1
+MED,western_union,Mediouna,8
+SIB,western_union,Sidi Bouhria,1
+BER,western_union,Cherraa,1
+JRA,western_union,Jerada,8
+LAR,western_union,Larache,44
+JRA,western_union,Jerrada,2
+OUJ,western_union,Jerada,1
+NAD,western_union,Jerada,2
+OUJ,western_union,Jerrada,1
+BER,western_union,Rislane,1
+BER,western_union,Aklim,5
+NAD,western_union,Aklim,1
+SAL,western_union,Aklim,1
+JRA,western_union,Ain Bni Mathar,2
+NAD,western_union,Zaiou,2
+ZAG,western_union,Zaio,1
+JRA,western_union,Ain Beni Mathar,2
+OUJ,western_union,Ain Beni Mathar,1
+11,western_union,Laayoune Nord,2
+11,western_union,El Aioune,2
+TAI,western_union,El Aioun Charqiya,1
+TAI,western_union,Elaioun Sidi Mellouk,1
+TAI,western_union,El Aioun Sidi Mellouk,1
+SIF,western_union,El Aioun Sidi Mellouk,1
+TAI,western_union,Sidi Mellouk,1
+MDF,western_union,Fnideq,16
+BER,western_union,Berkan,1
+BER,western_union,Sidi Slimane Echcharaa,1
+02,western_union,Berkane,7
+TAO,western_union,Taounate,26
+BER,western_union,Ahfir,11
+OUJ,western_union,Sidi Slimane Berkane,1
+SAL,western_union,Ras El Ma,2
+NAD,western_union,Ras El Ma,3
+REH,western_union,Ras Lma,1
+BER,western_union,Saidia,11
+OUJ,western_union,Guenfouda,1
+OUJ,western_union,Madagh,1
+OUA,western_union,Midelt,1
+CAS,western_union,Madagh,1
+SAF,western_union,Saidia,1
+OUJ,western_union,Saidia,1
+OUJ,western_union,Berkine,1
+BER,western_union,Laatamna,1
+BER,western_union,Ain Reggada,1
+FIG,western_union,Bouarfa,10
+KHO,western_union,Boujaad,4
+SAF,western_union,Ahfir,2
+JRA,western_union,Oued El Heimer,1
+CHI,western_union,Chouihiya,1
+NAD,western_union,Kariat Arekmane,3
+OUJ,western_union,Kariat Arekmane,1
+02,western_union,Jerada,1
+OUJ,western_union,Ouda,1
+OUJ,western_union,Beni Drar,1
+OUJ,western_union,Oujdaa,1
+JDI,western_union,El Jadida,120
+OUJ,western_union,Bni Drar,3
+BEM,western_union,Ouezzane,1
+BOM,western_union,Outat El Haj,4
+BOM,western_union,Outat Lhaj,1
+TIN,western_union,Kelaat-m'gouna,2
+TIN,western_union,Kelaat M Gouna,1
+TIN,western_union,El Kelaat Magoouna,1
+OUA,western_union,Ouarzazate,53
+TIN,western_union,Kalaat Mgouna,1
+TIN,western_union,Kelaa Mgouna,1
+MID,western_union,Zaida,2
+KHN,western_union,Boumia,1
+KHN,western_union,Zaida,1
+OUA,western_union,Boumalne A   Dades,1
+TIN,western_union,Guelmim,1
+TIN,western_union,Boumalen Dades,4
+11,western_union,Tarfaya,1
+AGD,western_union,Taghzoute,1
+OUA,western_union,Boumalne Dades,1
+TIN,western_union,Boumalne Dades,4
+TIN,western_union,Tarmouchte,1
+MID,western_union,Bou Azmou,1
+MID,western_union,Ait Oumghar,1
+BEM,western_union,El Ksiba,5
+TAO,western_union,Tounfite,1
+MID,western_union,Tounfite,1
+ESI,western_union,Missour,3
+03,western_union,Missour,1
+KHN,western_union,Midelt,5
+BOM,western_union,Boulmane,3
+OUJ,western_union,Casablanca,1
+FQH,western_union,Fqih Ben Saleh,2
+SIK,western_union,Sidi Kacem,43
+ZAG,western_union,Zagaora,1
+ZAG,western_union,Nkob,1
+AGD,western_union,Nkoub,1
+ZAG,western_union,Nkoub,1
+MAR,western_union,Zagora,1
+TAT,western_union,Ait Hani,1
 FES,western_union,Ksabi Moulouya,1
-MHAMIDELGHIZLANE,western_union,Mhamid El Ghizlane,1
-ERRACHIDIA,western_union,Ait Hani,1
-ZAGORA,western_union,Mhamid Lghizlane,1
-AGADIR,western_union,M Hamid El Ghizlane,1
-ZAGORA,western_union,Mhamid Lrozlan,1
-ZAGORA,western_union,Ksar Amezrou,1
-ERRACHIDIA,western_union,Tamtatouchte,1
-ZAGORA,western_union,Bni Zoli,2
-ZAGORA,western_union,Beni Zoli,1
-MEKNES,western_union,Ait Ouallal,1
-BOULEMANE,western_union,Boulemane,5
+MID,western_union,Mhamid El Ghizlane,1
+ERR,western_union,Ait Hani,1
+ZAG,western_union,Mhamid Lghizlane,1
+AGD,western_union,M Hamid El Ghizlane,1
+ZAG,western_union,Mhamid Lrozlan,1
+ZAG,western_union,Ksar Amezrou,1
+ERR,western_union,Tamtatouchte,1
+ZAG,western_union,Bni Zoli,2
+ZAG,western_union,Beni Zoli,1
+MEK,western_union,Ait Ouallal,1
+BOM,western_union,Boulemane,5
 FES,western_union,Taza,11
-DRAATAFILALET,western_union,Tinghir,2
-MARRAKECH,western_union,Khemiss Dades,1
-TINGHIR,western_union,Khmiss Dades,1
-MARRAKECH,western_union,Marrakeh,1
-MIDELT,western_union,Imilchil,1
+08,western_union,Tinghir,2
+MAR,western_union,Khemiss Dades,1
+TIN,western_union,Khmiss Dades,1
+MAR,western_union,Marrakeh,1
+MID,western_union,Imilchil,1
 FES,western_union,Outat Lhaj,1
-MARRAKECH,western_union,Marakech,1
-ALHOCEIMA,western_union,Al Hoceima,25
-KELAAMAGOUNAS,western_union,Kelaa Magouna S,1
-OUARZAZATE,western_union,Tinghir,2
-MEKNES,western_union,Tinghir,1
-TINGHIR,western_union,Tineghir,2
-ERRACHIDIA,western_union,Assoul,1
-TANTAN,western_union,Tan-tan,2
-DRIOUCH,western_union,Tinghir,1
-MIDELT,western_union,Er Rich,2
-MIDELT,western_union,Er-rich,2
-MIDELT,western_union,Erriche,1
-CASABLANCA,western_union,Er Rich,1
-ERRACHIDIA,western_union,Errich,2
-ERRICH,western_union,Errich,2
-MIDELT,western_union,Errich,1
-MIDELT,western_union,Rich,1
-DRAATAFILALET,western_union,Centre Rich,1
-TAZA,western_union,Tazarine,3
-TAROUDANNT,western_union,Taroudant,36
-ZAGORA,western_union,Tazarine,3
-MARRAKECH,western_union,Ktaoua,1
-DRAATAFILALET,western_union,Zagora,1
-TATA,western_union,Timkite,1
-TAGHZOUTENAITATTA,western_union,Taghzoute N Ait Atta,2
-AGADIR,western_union,Taghezoute,1
-MEKNES,western_union,Ait Issa Ou Brahim,1
-ERRACHIDIA,western_union,Tinjdad,7
-ERRACHIDIA,western_union,Tinejdad,6
-TAROUDANNT,western_union,Ait Aissa,1
-ZAGORA,western_union,Tagounite,2
-TINGHIR,western_union,Igoudmane,1
-ZAGORA,western_union,Temgroute,1
-ZAGORA,western_union,Tamegroute,1
-TINGHIR,western_union,Assoul,1
-DRIOUCH,western_union,Tizgaghine,1
-ALNIF,western_union,Alnif,1
-BOUARFA,western_union,Bouarfa,2
-CASABLANCA,western_union,Bouarfa,1
-BENIMELLAL,western_union,Fnideq,1
-ERRACHIDIA,western_union,Goulmima,8
-ERRACHIDIA,western_union,Tamardoult,1
-MEKNES,western_union,Goulmima,1
-GUELMIM,western_union,Guelmima,1
-ZAGORA,western_union,Taghbalte,2
-MARRAKECH,western_union,Taghbalt,1
-ERRACHIDIA,western_union,Timahrachte,1
-MEKNES,western_union,Kssar Ait Yahya,1
-MEKNES,western_union,Tadighoust,1
-ERRACHIDIA,western_union,Tadighoust,2
-FIGUIG,western_union,Talsinnt,3
-NADOR,western_union,Talsint,1
-TINGHIR,western_union,Alanif,1
-TINGHIR,western_union,Alnif,2
-ERRACHIDIA,western_union,Tinghir,1
-ERRACHIDIA,western_union,Gourrama,1
-GOURAMA,western_union,Gourama,1
-OUARZAZATE,western_union,Errachidia,1
-ERRACHIDIA,western_union,Ksar Melleb,2
-ERRACHIDIA,western_union,Ksar Mellab,1
-TINEJDAD,western_union,Tinejdad,1
-ERRACHIDIA,western_union,Azekour,1
-TAROUDANNT,western_union,Tiliouine,1
-MEKNES,western_union,Tilouine,1
-ERRACHIDIA,western_union,Er Rachidia,1
-ERRACHIDIA,western_union,Oumjrane,1
-ELJORF,western_union,El Jorf,2
-ERRACHIDIA,western_union,Fezna Ouled Jellal,1
-TANGERASSILAH,western_union,Asilah,2
-NADOR,western_union,Bni Tajjite,1
-FIGUIG,western_union,Bni Tadjite,1
-SIDIIFNI,western_union,Sidi Ifni,14
-CHORFAMDAGHRA,western_union,Chorfa M'daghra,1
-MEKNES,western_union,Kssar Tourougue,1
-ERRACHIDIA,western_union,Ferkla El Oulia,1
-FIGUIG,western_union,Talsint,1
-ERRACHIDIA,western_union,Ammar,1
-DRAATAFILALET,western_union,Goulmima,1
-ERRACHIDIA,western_union,Boudnib,2
-ERRACHIDIA,western_union,Boudenib,1
-ERRACHIDIA,western_union,Betateha,1
-ERRACHIDIA,western_union,Zrigat,1
-ERRACHIDIA,western_union,Zrigate,1
-ERRACHIDIA,western_union,Aoufous,2
-ERRACHIDIA,western_union,Aoufouss,1
-ERRACHIDIA,western_union,Erfoud,5
-ERRACHIDIA,western_union,El Jorf,2
-SIDIKACEM,western_union,Jorf El Melha,7
-ERRACHIDIA,western_union,Jorf,1
-ERFOUD,western_union,Erfoud,2
-ERRACHIDIA,western_union,Arfoud,7
-BOUANAN,western_union,Bouanan,1
-ORIENTAL,western_union,Bouanane,1
-OUJDAANGAD,western_union,Bouanane,1
-FIGUIG,western_union,Bouanan,1
-ERRACHIDIA,western_union,Aarab Sebbah Ziz,1
-ARFOUD,western_union,Arfoud,5
-MARRAKECH,western_union,Fraita,1
-MARRAKECH,western_union,El Kelaa Des Sraghna,13
-KELAADESSRAGHNA,western_union,Kelaat Sraghna,24
-KELAADESSRAGHNA,western_union,El Kelaa Des Srarhna,10
-KELAADESSRAGHNA,western_union,Oulad Zarrad,1
-KELAADESSRAGHNA,western_union,Mzem Sendhaja,1
-SAFI,western_union,Hrara,1
-BENIMELLAL,western_union,Oulad Ayad,1
-AZILAL,western_union,Taounza,1
-BENIMELLAL,western_union,Ait Aatab,1
-YOUSSOUFIA,western_union,Youssoufia,30
-CENTRELKHOUALKA,western_union,Centre Lkhoualka,1
-SAFI,western_union,Bouguedra,1
-SAFI,western_union,Tlat Boyguerda,1
-SAFI,western_union,Tlat Bouguedra,1
-GUERCIF,western_union,Ras Laksar,1
-KELAADESSRAGHNA,western_union,Laatama,1
-KELAADESSRAGHNA,western_union,El Kelaa Des Sra,1
-CENTREELBEDDOUZA,western_union,Centre El Beddouza,1
-MARRAKECH,western_union,El Kelaa Des Srarhna,6
-MZEMSANHAJA,western_union,Mzem Sanhaja,1
-KENITRA,western_union,Sidi Taibi,3
-AZILAL,western_union,Fom Jemaa,2
-AZILAL,western_union,Ouaouizeghte,1
-MARRAKECHSAFI,western_union,Safi,7
-KELAADESSRAGHNA,western_union,Kalaat Des Sraghna,1
-SAFI,western_union,Jamaat Shaim,3
-MARRAKECHSAFI,western_union,El Kelaa Des Srarhna,4
-OUARZAZATE,western_union,Nzalet El Adam,1
-AZILAL,western_union,Supervision  Azilal,1
-ELKELAADESSRAGHNA,western_union,Kelaat Sraghna,6
-BENIMELLAL,western_union,Ouaouizarth,1
-AZILAL,western_union,Ouaouizeght,1
-MARRAKECH,western_union,Jemaa-shaim,1
-KELAADESSRAGHNA,western_union,Kelaat Des Sraghna,3
-MARRAKECH,western_union,Kelaa Des Sraghna,3
-KELAADESSRAGHNA,western_union,Kelaa Sraghna,2
-KELAADESSRAGHNA,western_union,Elkelaa Des Sraghna,2
-KELAADESSRAGHNA,western_union,Kalaa De Sraghnas,1
-SAFI,western_union,Jemaa Shaim,1
-MARRAKECH,western_union,El Kelaa-des Srghna,1
-KELAADESSRAGHNA,western_union,Sahrij,2
-KELAADESSRAGHNA,western_union,El-kelaa-des-sraghna,1
-YOUSSOUFIA,western_union,Youssofia,1
-SAFI,western_union,El Kelaa Des Sraghna,1
-MARRAKECH,western_union,Kelaa Seraghna,1
-JAMAATSHAIM,western_union,Jamaat Shaim,1
-SAFI,western_union,Youssoufia,1
-MARRAKECH,western_union,Jamaat Shaim,1
-KELAADESSRAGHNA,western_union,El Marbouh,1
-CASABLANCA,western_union,El Had Lamharra,1
-MARRAKECH,western_union,Bzou,1
-MARRAKECHSAFI,western_union,Youssoufia,2
-KELAADESSRAGHNA,western_union,El Kelaa Sraghna,1
-SIDIBENNOUR,western_union,Sidi Bennour,25
-AZILAL,western_union,Ait Attab,2
-AZILAL,western_union,Taglafte,1
-AZILAL,western_union,Tagleft,1
-ELJADIDA,western_union,Eljadida,12
-BENIMELLAL,western_union,Ouled Yaich,2
-AZILAL,western_union,Ouaouizarht,1
-MARRAKECH,western_union,Ouled Alilich,1
-BOULEMANE,western_union,Imouzzer Marmoucha,1
-KELAADESSRAGHNA,western_union,El Kelaa Des Seraghna,2
-KELAADESSRAGHNA,western_union,Kelaa Sragna,1
-MARRAKECH,western_union,Kalaa Sraghna,1
-KELAADESSRAGHNA,western_union,Kalaa Seraghna,1
-KELAADESSRAGHNA,western_union,Kelaat Seghna,1
-YOUSSOUFIA,western_union,El Youssoufia,1
-KELAADESSRAGHNA,western_union,El Kalaa Sraghna,1
-BENIMELLALKHENIFRA,western_union,Azilal,1
-AZILAL,western_union,Beni Ayat,1
-KELAADESSRAGHNA,western_union,Ouled Klibe,1
-SAFI,western_union,Moul El Berghi,1
-MARRAKECH,western_union,Tassaoute,1
-ALHAOUZ,western_union,Moul Lbergui,1
-FQUIHBENSALAH,western_union,Ouled Ayad,4
+MAR,western_union,Marakech,1
+HOC,western_union,Al Hoceima,25
+MED,western_union,Kelaa Magouna S,1
+OUA,western_union,Tinghir,2
+MEK,western_union,Tinghir,1
+TIN,western_union,Tineghir,2
+ERR,western_union,Assoul,1
+TAT,western_union,Tan-tan,2
+DRI,western_union,Tinghir,1
+MID,western_union,Er Rich,2
+MID,western_union,Er-rich,2
+MID,western_union,Erriche,1
+CAS,western_union,Er Rich,1
+ERR,western_union,Errich,2
+BRR,western_union,Errich,2
+MID,western_union,Errich,1
+MID,western_union,Rich,1
+08,western_union,Centre Rich,1
+TAZ,western_union,Tazarine,3
+TAR,western_union,Taroudant,46
+ZAG,western_union,Tazarine,3
+MAR,western_union,Ktaoua,1
+08,western_union,Zagora,1
+TAT,western_union,Timkite,1
+TAT,western_union,Taghzoute N Ait Atta,2
+AGD,western_union,Taghezoute,1
+MEK,western_union,Ait Issa Ou Brahim,1
+ERR,western_union,Tinjdad,7
+ERR,western_union,Tinejdad,6
+TAR,western_union,Ait Aissa,1
+ZAG,western_union,Tagounite,2
+TIN,western_union,Igoudmane,1
+ZAG,western_union,Temgroute,1
+ZAG,western_union,Tamegroute,1
+TIN,western_union,Assoul,1
+DRI,western_union,Tizgaghine,1
+FES,western_union,Alnif,1
+OUA,western_union,Bouarfa,2
+CAS,western_union,Bouarfa,1
+BEM,western_union,Fnideq,1
+ERR,western_union,Goulmima,8
+ERR,western_union,Tamardoult,1
+MEK,western_union,Goulmima,1
+GUE,western_union,Guelmima,1
+ZAG,western_union,Taghbalte,2
+MAR,western_union,Taghbalt,1
+ERR,western_union,Timahrachte,1
+MEK,western_union,Kssar Ait Yahya,1
+MEK,western_union,Tadighoust,1
+ERR,western_union,Tadighoust,2
+FIG,western_union,Talsinnt,3
+NAD,western_union,Talsint,1
+TIN,western_union,Alanif,1
+TIN,western_union,Alnif,2
+ERR,western_union,Tinghir,1
+ERR,western_union,Gourrama,1
+ZAG,western_union,Gourama,1
+OUA,western_union,Errachidia,1
+ERR,western_union,Ksar Melleb,2
+ERR,western_union,Ksar Mellab,1
+INE,western_union,Tinejdad,1
+ERR,western_union,Azekour,1
+TAR,western_union,Tiliouine,1
+MEK,western_union,Tilouine,1
+ERR,western_union,Er Rachidia,1
+ERR,western_union,Oumjrane,1
+FES,western_union,El Jorf,2
+ERR,western_union,Fezna Ouled Jellal,1
+TNG,western_union,Asilah,2
+NAD,western_union,Bni Tajjite,1
+FIG,western_union,Bni Tadjite,1
+SIF,western_union,Sidi Ifni,14
+ZAG,western_union,Chorfa M'daghra,1
+MEK,western_union,Kssar Tourougue,1
+ERR,western_union,Ferkla El Oulia,1
+FIG,western_union,Talsint,1
+ERR,western_union,Ammar,1
+08,western_union,Goulmima,1
+ERR,western_union,Boudnib,2
+ERR,western_union,Boudenib,1
+ERR,western_union,Betateha,1
+ERR,western_union,Zrigat,1
+ERR,western_union,Zrigate,1
+ERR,western_union,Aoufous,2
+ERR,western_union,Aoufouss,1
+ERR,western_union,Erfoud,5
+ERR,western_union,El Jorf,2
+SIK,western_union,Jorf El Melha,7
+ERR,western_union,Jorf,1
+SEF,western_union,Erfoud,2
+ERR,western_union,Arfoud,7
+AGD,western_union,Bouanan,1
+02,western_union,Bouanane,1
+OUJ,western_union,Bouanane,1
+FIG,western_union,Bouanan,1
+ERR,western_union,Aarab Sebbah Ziz,1
+TAR,western_union,Arfoud,5
+MAR,western_union,Fraita,1
+MAR,western_union,El Kelaa Des Sraghna,13
+KES,western_union,Kelaat Sraghna,32
+KES,western_union,Oulad Zarrad,1
+KES,western_union,Mzem Sendhaja,1
+SAF,western_union,Hrara,1
+BEM,western_union,Oulad Ayad,1
+AZI,western_union,Taounza,1
+BEM,western_union,Ait Aatab,1
+YUS,western_union,Youssoufia,30
+SAL,western_union,Centre Lkhoualka,1
+SAF,western_union,Bouguedra,1
+SAF,western_union,Tlat Boyguerda,1
+SAF,western_union,Tlat Bouguedra,1
+GUF,western_union,Ras Laksar,1
+KES,western_union,Laatama,1
+KES,western_union,El Kelaa Des Sra,1
+OUZ,western_union,Centre El Beddouza,1
+MAR,western_union,El Kelaa Des Srarhna,6
+SAL,western_union,Mzem Sanhaja,1
+KEN,western_union,Sidi Taibi,3
+AZI,western_union,Fom Jemaa,2
+AZI,western_union,Ouaouizeghte,1
+KES,western_union,Kalaat Des Sraghna,1
+SAF,western_union,Jamaat Shaim,4
+SAF,western_union,El Kelaa Des Srarhna,4
+OUA,western_union,Nzalet El Adam,1
+AZI,western_union,Supervision  Azilal,1
+BEM,western_union,Ouaouizarth,1
+AZI,western_union,Ouaouizeght,1
+MAR,western_union,Jemaa-shaim,1
+KES,western_union,Kelaat Des Sraghna,3
+MAR,western_union,Kelaa Des Sraghna,3
+KES,western_union,Kelaa Sraghna,2
+KES,western_union,Elkelaa Des Sraghna,2
+KES,western_union,Kalaa De Sraghnas,1
+SAF,western_union,Jemaa Shaim,1
+MAR,western_union,El Kelaa-des Srghna,1
+KES,western_union,Sahrij,2
+KES,western_union,El-kelaa-des-sraghna,1
+YUS,western_union,Youssofia,1
+MAR,western_union,Kelaa Seraghna,1
+SAF,western_union,Youssoufia,3
+MAR,western_union,Jamaat Shaim,1
+KES,western_union,El Marbouh,1
+CAS,western_union,El Had Lamharra,1
+MAR,western_union,Bzou,1
+KES,western_union,El Kelaa Sraghna,1
+SIB,western_union,Sidi Bennour,25
+AZI,western_union,Ait Attab,2
+AZI,western_union,Taglafte,1
+AZI,western_union,Tagleft,1
+JDI,western_union,Eljadida,12
+BEM,western_union,Ouled Yaich,2
+AZI,western_union,Ouaouizarht,1
+MAR,western_union,Ouled Alilich,1
+BOM,western_union,Imouzzer Marmoucha,1
+KES,western_union,El Kelaa Des Seraghna,2
+KES,western_union,Kelaa Sragna,1
+MAR,western_union,Kalaa Sraghna,1
+KES,western_union,Kalaa Seraghna,1
+KES,western_union,Kelaat Seghna,1
+YUS,western_union,El Youssoufia,1
+KES,western_union,El Kalaa Sraghna,1
+05,western_union,Azilal,1
+AZI,western_union,Beni Ayat,1
+KES,western_union,Ouled Klibe,1
+SAF,western_union,Moul El Berghi,1
+MAR,western_union,Tassaoute,1
+HAO,western_union,Moul Lbergui,1
+FQH,western_union,Ouled Ayad,4
 FES,western_union,Dr Boukallal,1
-BENIMELLAL,western_union,Souk Sebt,4
-BENIMELLAL,western_union,Souk Sebt Old Nemma,1
-ELJADIDA,western_union,Timoulilte,1
-TAZA,western_union,Ajdir,1
-TAZA,western_union,Taza,70
-BENIMELLAL,western_union,Benimellal,10
-AZILAL,western_union,Afourar,1
-AFOURAR,western_union,Afourar,1
-AZILAL,western_union,Afourer,1
-MARRAKECH,western_union,Lounassda,1
-AZILAL,western_union,Afourar (afourer),1
-CASABLANCA,western_union,Lounassda,1
-BENIMELLAL,western_union,Tizi Nisly,1
-REHAMNA,western_union,Bouchan,1
-KELAADESSRAGHNA,western_union,Tassaout,1
-BENIMELLAL,western_union,Larbaa Noukebli,1
-TAZA,western_union,Tizi Ouasli,1
-KELAADESSRAGHNA,western_union,Lounassda,1
-MARRAKECH,western_union,Ben Guerir,4
-MARRAKECHSAFI,western_union,Ben Guerir,1
-REHAMNA,western_union,Ben Guerir,8
-BENGUERIR,western_union,Ben Guerir,5
-REHAMNA,western_union,Benguerir,12
-ELJADIDA,western_union,Bni Ayat,1
-BENIMELLAL,western_union,Ouled Mbarek,2
-ALHOCEIMA,western_union,Beni Ouriaghel,1
-ALHOCEIMA,western_union,Mnoud Nekkour,1
-FQUIHBENSALAH,western_union,Oulad Ayad,3
-OULEDAYAD,western_union,Ouled Ayad,2
-BENIMELLAL,western_union,Tizi Nisli,1
-FQUIHBENSALAH,western_union,Ouled Ayaad,1
-ELJADIDA,western_union,Tizi Nisli,1
-SIDIHAMMADI,western_union,Sidi Hammadi,1
-TAZA,western_union,Aknoul,1
-LARACHE,western_union,Laararcha,1
-KELAADESSRAGHNA,western_union,Ben Guerir,1
-REHAMNA,western_union,Bengurir,1
-MARRAKECH,western_union,Benguerir,5
-MARRAKECH,western_union,Nzalate Laadim,1
-TANGERASSILAH,western_union,Tanger,294
-BENIMELLAL,western_union,Ouled Kichou,1
-ALHOCEIMA,western_union,Bni Bouayach,3
-ALHOCEIMA,western_union,Beni Bouayach,4
-TANGERTETOUANALHOCEIMA,western_union,Bni Bouayach,2
-ALHOCEIMA,western_union,Imzouren,9
-IFRANE,western_union,Imzouren,1
-CASABLANCA,western_union,Imzouren,1
-TANGERASSILAH,western_union,Imzouren,1
-TANGERTETOUANALHOCEIMA,western_union,Al Hoceima,4
-BENIMELLAL,western_union,Imzouren,1
-BENIMELLAL,western_union,Ouled M Barek,1
-BENIMELLALKHENIFRA,western_union,Beni Mellal,7
+BEM,western_union,Souk Sebt,4
+BEM,western_union,Souk Sebt Old Nemma,1
+JDI,western_union,Timoulilte,1
+TAZ,western_union,Ajdir,1
+TAZ,western_union,Taza,70
+BEM,western_union,Benimellal,10
+AZI,western_union,Afourar,1
+TAI,western_union,Afourar,1
+AZI,western_union,Afourer,1
+MAR,western_union,Lounassda,1
+AZI,western_union,Afourar (afourer),1
+CAS,western_union,Lounassda,1
+BEM,western_union,Tizi Nisly,1
+REH,western_union,Bouchan,1
+KES,western_union,Tassaout,1
+BEM,western_union,Larbaa Noukebli,1
+TAZ,western_union,Tizi Ouasli,1
+KES,western_union,Lounassda,1
+MAR,western_union,Ben Guerir,4
+SAF,western_union,Ben Guerir,1
+REH,western_union,Ben Guerir,8
+GUF,western_union,Ben Guerir,5
+REH,western_union,Benguerir,12
+JDI,western_union,Bni Ayat,1
+BEM,western_union,Ouled Mbarek,2
+HOC,western_union,Beni Ouriaghel,1
+HOC,western_union,Mnoud Nekkour,1
+FQH,western_union,Oulad Ayad,3
+OUJ,western_union,Ouled Ayad,2
+BEM,western_union,Tizi Nisli,1
+FQH,western_union,Ouled Ayaad,1
+JDI,western_union,Tizi Nisli,1
+MOH,western_union,Sidi Hammadi,1
+TAZ,western_union,Aknoul,1
+LAR,western_union,Laararcha,1
+KES,western_union,Ben Guerir,1
+REH,western_union,Bengurir,1
+MAR,western_union,Benguerir,5
+MAR,western_union,Nzalate Laadim,1
+BEM,western_union,Ouled Kichou,1
+HOC,western_union,Bni Bouayach,3
+HOC,western_union,Beni Bouayach,4
+01,western_union,Bni Bouayach,2
+HOC,western_union,Imzouren,9
+IFR,western_union,Imzouren,1
+CAS,western_union,Imzouren,1
+TNG,western_union,Imzouren,1
+01,western_union,Al Hoceima,4
+BEM,western_union,Imzouren,1
+BEM,western_union,Ouled M Barek,1
+05,western_union,Beni Mellal,7
 FES,western_union,Moulay Driss Zarhoun,1
-TINGHIR,western_union,Bouyzakaren,1
-SETTAT,western_union,Dechra,1
-BENIMELLAL,western_union,Foum Oudi,3
-BENGUERIR,western_union,Benguerir,1
-NADOR,western_union,Taza,1
-ALHOCEIMA,western_union,Al Hoceim,1
-ALHOCEIMA,western_union,Beni Bouayache,1
-TANGERTETOUANALHOCEIMA,western_union,Bni Bouayache,1
-ALHOCEIMA,western_union,Al Hoceima.,1
-BERKAN,western_union,Beni Aamer,1
-IMZOUREN,western_union,Imzouren,1
-TETOUAN,western_union,Imzouren,1
-TANGERTETOUANALHOCEIMA,western_union,Imzouren,1
-ELJADIDA,western_union,Ouled Amran,1
-ELJADIDA,western_union,Ouled Amrane,1
-ALHOCEIMA,western_union,Imzouran,2
-SIDIBENNOUR,western_union,Oulad Amrane,1
-ALHOCEIMA,western_union,Targuist,7
-BENIMELLAL,western_union,Bni Mellal,1
-BENIMELLAL,western_union,Oulad Nacer,1
-FQUIHBENSALAH,western_union,Sebt Oulad Nemma,4
-BENIMELLAL,western_union,Laayayta,1
-KENITRA,western_union,Sidi Amer El Hadi,1
-TAZA,western_union,Ouled Balghite,1
-ALHOCEIMA,western_union,Ait Youssef Ou Ali,1
-ELJADIDA,western_union,Beni Melllal,1
-BENIMELAL,western_union,Beni Melal,1
-HADBOUMOUSSA,western_union,Had Bou Moussa,1
-ELJADIDA,western_union,Beni Mellal,2
-DRIOUCH,western_union,Beni Mellal,1
-ELJADIDA,western_union,Ouled Mbarek,1
-SAFI,western_union,Laakarta,1
-BENIMELLAL,western_union,Had Boumoussa,1
-FQUIHBENSALAH,western_union,Oulad Nemma,1
-SIDIBENNOUR,western_union,Tnine Gharbia,1
-FQUIHBENSALAH,western_union,Souk Sebt,17
-BENIMELLAL,western_union,Sebt Ouled Nemma,1
-SIDIBENNOUR,western_union,Tnine Al Gharbia,1
-SIDIBENNOUR,western_union,Centre El Gharbia,1
-SALE,western_union,Laayayta,1
-CASABLANCA,western_union,Souk Sebt,2
-ALHOCEIMA,western_union,Ajdir,3
-OULEDBOURAHMOUNE,western_union,Ouled Bourahmoune,1
-SEBTOULADNEMMA,western_union,Sebt Oulad Nemma,6
-BENIMELLAL,western_union,Fkih Ben Salah,13
-BENIMELLAL,western_union,Sebt Oulad Nemma,3
-ALHAOUZ,western_union,Adouz,1
-BENIMELLAL,western_union,Foum El Anser,2
-ELJADIDA,western_union,Foum Al Ansar,1
-BENIMELLAL,western_union,Ait Thaich,1
-FQUIHBENSALAH,western_union,Souq Asabte,3
-CASABLANCA,western_union,Tnin Lgharbia,1
-BENIMELLAL,western_union,Had Bou Moussa,1
-TAZA,western_union,Ain Al Hamra,1
-BENIMELLAL,western_union,Sidi Jaber,2
-OULEDNAMMA,western_union,Souk Sebt,1
-FQUIHBENSALAH,western_union,Ouled Illoul,1
-BENIMELLAL,western_union,Hoceima,1
-OULEDGHANEM,western_union,Ouled Ghanem,1
-TETOUAN,western_union,Al Hoceima,1
-IGERAZEGOUAGH,western_union,Iger Azegouagh,1
-OUJDAANGAD,western_union,Al Hoceima,1
-FARYATA,western_union,Faryata,1
-OUJDAANGAD,western_union,El Houceima,1
-ALHOCEIMA,western_union,Al Hociema,1
-ALHOCIEMA,western_union,Al Hociema,1
-ELJADIDA,western_union,Sebt El Maarif,1
-BENIMELLAL,western_union,Taghzirt,2
-ZEMAMRA,western_union,Zemamra,1
-FQUIHBENSALAH,western_union,Lahlaf,1
-TANGERASSILAH,western_union,Al Hoceima,1
-SIDIBENNOUR,western_union,Khemis Des Zemamra,1
-OUALIDIA,western_union,Oualidia,1
-GRANDCASABLANCASETTAT,western_union,Lahgagcha,1
-DAROULEDZIDOUH,western_union,Dar Ouled Zidouh,1
-BENIMELLAL,western_union,Dar Ould Zidouh,2
-FQUIHBENSALAH,western_union,Dar Ouled Zidouh,1
-BENIMELLAL,western_union,Tagzirt,1
-BENIMELLAL,western_union,Tagziret,1
-BENIMELLALKHENIFRA,western_union,Sebt Lmaarif,1
-MEKNES,western_union,El Kebab Khenifra,1
-BENIMELLAL,western_union,Ouled Yaiche,2
-BENIMELLAL,western_union,Tanougha,1
-CASABLANCA,western_union,Imrabten,1
-ALHOCEIMA,western_union,Tala Youssef,1
-ELJADIDA,western_union,Oualidia,2
-FQUIHBENSALAH,western_union,Lambrabta,1
-BENIMELLAL,western_union,Oulad Yaich,2
-BENIMELLAL,western_union,Lahlalma,1
-ALHOCEIMA,western_union,Alhoceima,1
-BENIMELLAL,western_union,Ksar Draoua,1
-FQUIHBENSALAH,western_union,Ouled Zmam,3
-KHOURIBGA,western_union,Khouribga,85
-CASABLANCA,western_union,Oualidiya,2
-TETOUAN,western_union,Izemmouren,1
-SIDIBENNOUR,western_union,El Oualidia,1
-ELJADIDA,western_union,Ouled Zmam,1
-FQUIHBENSALAH,western_union,Ouled Mrah,1
-FQUIHBENSALAH,western_union,Ouled Zidouh,4
-BENIMELLAL,western_union,Ouled Mrah,1
-SETTAT,western_union,Oulad Mrah,1
-BENIMELLAL,western_union,Ouled Zidouh,1
-FQUIHBENSALAH,western_union,Dar Ould Zidouh,1
-FQUIHBENSALAH,western_union,Oulad Zmam,2
-BENIMELLALKHENIFRA,western_union,Souk Sebt,1
-ELJADIDA,western_union,Zouair,1
+TIN,western_union,Bouyzakaren,1
+SET,western_union,Dechra,1
+BEM,western_union,Foum Oudi,3
+GUF,western_union,Benguerir,1
+NAD,western_union,Taza,1
+HOC,western_union,Al Hoceim,1
+HOC,western_union,Beni Bouayache,1
+01,western_union,Bni Bouayache,1
+HOC,western_union,Al Hoceima.,1
+BER,western_union,Beni Aamer,1
+10,western_union,Imzouren,1
+TET,western_union,Imzouren,1
+01,western_union,Imzouren,1
+JDI,western_union,Ouled Amran,1
+JDI,western_union,Ouled Amrane,1
+HOC,western_union,Imzouran,2
+SIB,western_union,Oulad Amrane,1
+HOC,western_union,Targuist,7
+BEM,western_union,Bni Mellal,1
+BEM,western_union,Oulad Nacer,1
+FQH,western_union,Sebt Oulad Nemma,4
+BEM,western_union,Laayayta,1
+KEN,western_union,Sidi Amer El Hadi,1
+TAZ,western_union,Ouled Balghite,1
+HOC,western_union,Ait Youssef Ou Ali,1
+JDI,western_union,Beni Melllal,1
+BEM,western_union,Beni Melal,1
+SAL,western_union,Had Bou Moussa,1
+JDI,western_union,Beni Mellal,2
+DRI,western_union,Beni Mellal,1
+JDI,western_union,Ouled Mbarek,1
+SAF,western_union,Laakarta,1
+BEM,western_union,Had Boumoussa,1
+FQH,western_union,Oulad Nemma,1
+SIB,western_union,Tnine Gharbia,1
+FQH,western_union,Souk Sebt,17
+BEM,western_union,Sebt Ouled Nemma,1
+SIB,western_union,Tnine Al Gharbia,1
+SIB,western_union,Centre El Gharbia,1
+SAL,western_union,Laayayta,1
+CAS,western_union,Souk Sebt,2
+HOC,western_union,Ajdir,3
+MED,western_union,Ouled Bourahmoune,1
+BOM,western_union,Sebt Oulad Nemma,6
+BEM,western_union,Fkih Ben Salah,13
+BEM,western_union,Sebt Oulad Nemma,3
+HAO,western_union,Adouz,1
+BEM,western_union,Foum El Anser,2
+JDI,western_union,Foum Al Ansar,1
+BEM,western_union,Ait Thaich,1
+FQH,western_union,Souq Asabte,3
+CAS,western_union,Tnin Lgharbia,1
+BEM,western_union,Had Bou Moussa,1
+TAZ,western_union,Ain Al Hamra,1
+BEM,western_union,Sidi Jaber,2
+BOM,western_union,Souk Sebt,1
+FQH,western_union,Ouled Illoul,1
+BEM,western_union,Hoceima,1
+BOM,western_union,Ouled Ghanem,1
+TET,western_union,Al Hoceima,1
+ZAG,western_union,Iger Azegouagh,1
+OUJ,western_union,Al Hoceima,1
+TAT,western_union,Faryata,1
+OUJ,western_union,El Houceima,1
+HOC,western_union,Al Hociema,2
+JDI,western_union,Sebt El Maarif,1
+BEM,western_union,Taghzirt,2
+ESM,western_union,Zemamra,1
+FQH,western_union,Lahlaf,1
+TNG,western_union,Al Hoceima,1
+SIB,western_union,Khemis Des Zemamra,1
+SAL,western_union,Oualidia,1
+CAS,western_union,Lahgagcha,1
+DRI,western_union,Dar Ouled Zidouh,1
+BEM,western_union,Dar Ould Zidouh,2
+FQH,western_union,Dar Ouled Zidouh,1
+BEM,western_union,Tagzirt,1
+BEM,western_union,Tagziret,1
+05,western_union,Sebt Lmaarif,1
+MEK,western_union,El Kebab Khenifra,1
+BEM,western_union,Ouled Yaiche,2
+BEM,western_union,Tanougha,1
+CAS,western_union,Imrabten,1
+HOC,western_union,Tala Youssef,1
+JDI,western_union,Oualidia,2
+FQH,western_union,Lambrabta,1
+BEM,western_union,Oulad Yaich,2
+BEM,western_union,Lahlalma,1
+HOC,western_union,Alhoceima,1
+BEM,western_union,Ksar Draoua,1
+FQH,western_union,Ouled Zmam,3
+KHO,western_union,Khouribga,85
+CAS,western_union,Oualidiya,2
+TET,western_union,Izemmouren,1
+SIB,western_union,El Oualidia,1
+JDI,western_union,Ouled Zmam,1
+FQH,western_union,Ouled Mrah,1
+FQH,western_union,Ouled Zidouh,4
+BEM,western_union,Ouled Mrah,1
+SET,western_union,Oulad Mrah,1
+BEM,western_union,Ouled Zidouh,1
+FQH,western_union,Dar Ould Zidouh,1
+FQH,western_union,Oulad Zmam,2
+05,western_union,Souk Sebt,1
+JDI,western_union,Zouair,1
 OULEDDRISS,western_union,Ouled Driss,1
-ESSAOUIRA,western_union,Dr Ouled Driss,1
-ALHOCEIMA,western_union,Ait Kamara,1
-ALHOCEIMA,western_union,Tamassinte,1
-FQUIHBENSALAH,western_union,Sidi Aissa,1
-FQUIHBENSALAH,western_union,Fquih Ben Salah,18
-BENIMELLAL,western_union,Ksiba,3
-MARRAKECH,western_union,Khmiss Zmamra,1
+ESI,western_union,Dr Ouled Driss,1
+HOC,western_union,Ait Kamara,1
+HOC,western_union,Tamassinte,1
+FQH,western_union,Sidi Aissa,1
+FQH,western_union,Fquih Ben Salah,18
+BEM,western_union,Ksiba,3
+MAR,western_union,Khmiss Zmamra,1
 FES,western_union,Sefrou,6
-CASABLANCA,western_union,Ksiba,1
-BENIMELLAL,western_union,Elksiba,1
-BENIMELLAL,western_union,El Kesiba,1
-SEFROU,western_union,Ribat El Kheir,1
-ELJADIDA,western_union,Zemamra,1
-SIDIBENNOUR,western_union,Khemis Zemmamra,1
-IGHRAM,western_union,Ighram,1
-TIZNIT,western_union,Ighrem,1
-BENIMELLAL,western_union,Kasba Tadla,25
-TETOUAN,western_union,Martil,24
-BENIMELLAL,western_union,Oulad Ali Loued,3
-SETTAT,western_union,Khemis Zemamra,1
-BENIMELLAL,western_union,Ahl Souss,1
-CENTRECOMMUNEMTAL,western_union,Centre Commune M'tal,1
-BENIMELLAL,western_union,El Bezzaza,1
-BENIMELLAL,western_union,Had El Bradia,1
-BRADIA,western_union,Bradia,2
-BENIMELLAL,western_union,Bradia,1
-FQUIHBENSALAH,western_union,Had El Bradia,2
-FQUIHBENSALAH,western_union,Had Bradia,2
-OULEDYOUSSEF,western_union,Ouled Youssef,1
-ELJADIDA,western_union,Khemis Des Zemamra,1
-ELJADIDA,western_union,Khemis Zemamra,1
-SIDIBENNOUR,western_union,Khemiss Zmamra,2
-OULEDZMAM,western_union,Ouled Zmam,1
-ELJADIDA,western_union,Ighrem Laalam,1
-ELJADIDA,western_union,Sidi Benour,1
-TAZA,western_union,Tainaste,1
-BENIMELLAL,western_union,Zaouia Ech Cheikh,3
-ALHOCEIMA,western_union,Beni Abdellah,1
-BNIKHLOUG,western_union,Bni Khloug,1
-BENIMELLAL,western_union,Zaouiat Echikh,1
-BENIMELLAL,western_union,Zaouiyat Cheikh,1
-TAZA,western_union,Bouchfaa,1
+CAS,western_union,Ksiba,1
+BEM,western_union,Elksiba,1
+BEM,western_union,El Kesiba,1
+SEF,western_union,Ribat El Kheir,1
+JDI,western_union,Zemamra,1
+SIB,western_union,Khemis Zemmamra,1
+TIN,western_union,Ighram,1
+TIZ,western_union,Ighrem,1
+BEM,western_union,Kasba Tadla,25
+TET,western_union,Martil,24
+BEM,western_union,Oulad Ali Loued,3
+SET,western_union,Khemis Zemamra,1
+BEM,western_union,Ahl Souss,1
+SAL,western_union,Centre Commune M'tal,1
+BEM,western_union,El Bezzaza,1
+BEM,western_union,Had El Bradia,1
+JRA,western_union,Bradia,2
+BEM,western_union,Bradia,1
+FQH,western_union,Had El Bradia,2
+FQH,western_union,Had Bradia,2
+FES,western_union,Ouled Youssef,1
+JDI,western_union,Khemis Des Zemamra,1
+JDI,western_union,Khemis Zemamra,1
+SIB,western_union,Khemiss Zmamra,2
+BOM,western_union,Ouled Zmam,1
+JDI,western_union,Ighrem Laalam,1
+JDI,western_union,Sidi Benour,1
+TAZ,western_union,Tainaste,1
+BEM,western_union,Zaouia Ech Cheikh,3
+HOC,western_union,Beni Abdellah,1
+KHO,western_union,Bni Khloug,1
+BEM,western_union,Zaouiat Echikh,1
+BEM,western_union,Zaouiyat Cheikh,1
+TAZ,western_union,Bouchfaa,1
 FES,western_union,Ouled Rahhou,1
-CASABLANCA,western_union,Had Labradia,1
-ELJADIDA,western_union,Fquih Ben Salah,1
-CASABLANCA,western_union,Ouaoumana,2
-BENIMELLAL,western_union,Fkih Ben Saleh,12
-BENIMELLAL,western_union,Ahl Marbaa,1
-KHENIFRA,western_union,Fquih Ben Salah,1
-BENIMELLAL,western_union,Ouledabdellah,1
-OUAOUMANA,western_union,Ouaoumana,1
-KHENIFRA,western_union,Zayane,1
-KHENIFRA,western_union,Ouaoumana,1
-SIDIKACEM,western_union,Ouled Youssef,1
-BENIMELLAL,western_union,Ouled Youssef,2
-ELJADIDA,western_union,Youssef,1
-SIDIBENNOUR,western_union,Khemis Zemamra,3
-CASABLANCA,western_union,Zmamra,1
-KHMISZEMAMRA,western_union,Khmis Zemamra,1
-SEFROU,western_union,Ribate El Kheir,1
-FQUIHBENSALAH,western_union,El Krifate,1
-BENIMELLAL,western_union,Zaouit Ait Ishak,1
-KHENIFRA,western_union,Ait Ishak,2
+CAS,western_union,Had Labradia,1
+JDI,western_union,Fquih Ben Salah,1
+CAS,western_union,Ouaoumana,2
+BEM,western_union,Fkih Ben Saleh,12
+BEM,western_union,Ahl Marbaa,1
+KHN,western_union,Fquih Ben Salah,1
+BEM,western_union,Ouledabdellah,1
+OUJ,western_union,Ouaoumana,1
+KHN,western_union,Zayane,1
+KHN,western_union,Ouaoumana,1
+SIK,western_union,Ouled Youssef,1
+BEM,western_union,Ouled Youssef,2
+JDI,western_union,Youssef,1
+SIB,western_union,Khemis Zemamra,3
+CAS,western_union,Zmamra,1
+KHE,western_union,Khmis Zemamra,1
+SEF,western_union,Ribate El Kheir,1
+FQH,western_union,El Krifate,1
+BEM,western_union,Zaouit Ait Ishak,1
+KHN,western_union,Ait Ishak,2
 FES,western_union,Boulemane,1
-BOULEMANE,western_union,Guigou,1
+BOM,western_union,Guigou,1
 FES,western_union,Oued Amlil,2
-TAOUNATE,western_union,Oued Amlil,2
-TAZA,western_union,Ouled Amlil,1
-TAZA,western_union,Had M Sila,1
-TAZA,western_union,Oued Amlil,3
-KHENIFRA,western_union,Tighassaline,1
-TAZA,western_union,Zerarda,1
-SETTAT,western_union,Ouled Said,1
-BNICHEGDALE,western_union,Bni Chegdale,1
-ELJADIDA,western_union,Ouled Youssef Kasba Tadla,1
-BENIMELLAL,western_union,Kasbat Tadla,5
-MARRAKECH,western_union,Skhour Rhamna,1
-KELAADESSRAGHNA,western_union,Skhour Rehamna,1
-REHAMNA,western_union,Skhour Rhmana,1
-FKIHBENSALAH,western_union,Fkih Ben Salah,7
-FQUIHBENSALAH,western_union,Fkih Ben Saleh,9
-BENIMELLAL,western_union,Khalfia,1
-TAROUDANNT,western_union,Ouled Aissa,1
-ALHOCEIMA,western_union,Rouadi,1
-BENIMELLAL,western_union,Ouled Said El Oued,1
-FQUIHBENSALAH,western_union,Fqih Ben Salah,1
-IFRANE,western_union,Timahdite,1
-TANGERASSILAH,western_union,Bni Hadifa,1
-ALHOCEIMA,western_union,Bni Ammarte,1
-BENIMELLALKHENIFRA,western_union,Fquih Ben Salah,1
-BENIMELLALKHENIFRA,western_union,Fkih Ben Salah,2
-IFRANE,western_union,Ifrane,14
-BENIMELLAL,western_union,Oulad Hassoun Al Khalfia,1
-ALHOCEIMA,western_union,Bni Hadifa,1
-BENIMELLAL,western_union,Fquih Ben Salah,3
-FQUIHBENSALAH,western_union,Fekih Ben Salah,1
-SKHIRATETEMARA,western_union,Fkih Ben Saleh,1
-TAZA,western_union,Tahla,6
-SEFROU,western_union,Al Manzal,1
-MARRAKECH,western_union,Kasba,1
-HEDOULADZBAYER,western_union,Hed Oulad Zbayer,1
-GRANDCASABLANCASETTAT,western_union,Sidi Bennour,4
-ELJADIDA,western_union,Sidi Bennour,4
+TAO,western_union,Oued Amlil,2
+TAZ,western_union,Ouled Amlil,1
+TAZ,western_union,Had M Sila,1
+TAZ,western_union,Oued Amlil,3
+KHN,western_union,Tighassaline,1
+TAZ,western_union,Zerarda,1
+SET,western_union,Ouled Said,1
+SAL,western_union,Bni Chegdale,1
+JDI,western_union,Ouled Youssef Kasba Tadla,1
+BEM,western_union,Kasbat Tadla,5
+MAR,western_union,Skhour Rhamna,1
+KES,western_union,Skhour Rehamna,1
+REH,western_union,Skhour Rhmana,1
+SAL,western_union,Fkih Ben Salah,7
+FQH,western_union,Fkih Ben Saleh,9
+BEM,western_union,Khalfia,1
+TAR,western_union,Ouled Aissa,1
+HOC,western_union,Rouadi,1
+BEM,western_union,Ouled Said El Oued,1
+FQH,western_union,Fqih Ben Salah,1
+IFR,western_union,Timahdite,1
+TNG,western_union,Bni Hadifa,1
+HOC,western_union,Bni Ammarte,1
+05,western_union,Fquih Ben Salah,1
+05,western_union,Fkih Ben Salah,2
+IFR,western_union,Ifrane,14
+BEM,western_union,Oulad Hassoun Al Khalfia,1
+HOC,western_union,Bni Hadifa,1
+BEM,western_union,Fquih Ben Salah,3
+FQH,western_union,Fekih Ben Salah,1
+SKH,western_union,Fkih Ben Saleh,1
+TAZ,western_union,Tahla,6
+SEF,western_union,Al Manzal,1
+MAR,western_union,Kasba,1
+MED,western_union,Hed Oulad Zbayer,1
+CAS,western_union,Sidi Bennour,4
+JDI,western_union,Sidi Bennour,4
 FES,western_union,Had Oulad Zbair,1
-BENIMELLALKHENIFRA,western_union,Kasba Tadla,1
+05,western_union,Kasba Tadla,1
 FES,western_union,Tahla,1
-ELJADIDA,western_union,Kasba Tadla,1
-FESMEKNES,western_union,Tahla,1
-SETTAT,western_union,El Borouj (el Brouj),1
-SALE,western_union,Sale,207
-BENIMELLAL,western_union,Ouled Boukhaddou,1
-TAZA,western_union,Bouhlou,1
+JDI,western_union,Kasba Tadla,1
+03,western_union,Tahla,1
+SET,western_union,El Borouj (el Brouj),1
+SAL,western_union,Sale,207
+BEM,western_union,Ouled Boukhaddou,1
+TAZ,western_union,Bouhlou,1
 FES,western_union,Taher Souk,1
-TAZA,western_union,Thar Es Souk,1
-TAOUNATE,western_union,Taounat,7
-SETTAT,western_union,El Brouj,8
-SETTAT,western_union,El Borouj,2
-ALHOCEIMA,western_union,Snada,1
-ELJADIDA,western_union,El Brouj,1
-TAOUNATE,western_union,Outabouabane,1
-FESMEKNES,western_union,Taounate,4
-BENIMELLAL,western_union,Khenifra,4
-BNIOUKIL,western_union,Bni Oukil,1
-DRIOUCH,western_union,Beni Oukil,1
-ELJADIDA,western_union,Dar Chaffai,1
-MEKNES,western_union,Khenifra,2
-BNIFRASEN,western_union,Bni Frasen,1
-ELJADIDA,western_union,Sidi Smail,2
-CASABLANCA,western_union,Sidi Ismail,1
-TAZA,western_union,Sebt Bni Frassen,2
-KHENIFRA,western_union,Aguelmous,2
-ALHOCEIMA,western_union,Al Houceima,1
-TANGERTETOUANALHOCEIMA,western_union,Targuist,1
-ALHOCEIMA,western_union,Elhoceima,1
-ALHOCEIMA,western_union,Khmiss Beni Boufrah,1
-ALHOCEIMA,western_union,Targuiste,1
-TAHLA,western_union,Tahla,1
+TAZ,western_union,Thar Es Souk,1
+TAO,western_union,Taounat,9
+SET,western_union,El Brouj,8
+SET,western_union,El Borouj,2
+HOC,western_union,Snada,1
+JDI,western_union,El Brouj,1
+TAO,western_union,Outabouabane,1
+03,western_union,Taounate,4
+BEM,western_union,Khenifra,4
+05,western_union,Bni Oukil,1
+DRI,western_union,Beni Oukil,1
+JDI,western_union,Dar Chaffai,1
+MEK,western_union,Khenifra,2
+IFR,western_union,Bni Frasen,1
+JDI,western_union,Sidi Smail,2
+CAS,western_union,Sidi Ismail,1
+TAZ,western_union,Sebt Bni Frassen,2
+KHN,western_union,Aguelmous,2
+HOC,western_union,Al Houceima,1
+01,western_union,Targuist,1
+HOC,western_union,Elhoceima,1
+HOC,western_union,Khmiss Beni Boufrah,1
+HOC,western_union,Targuiste,1
+12,western_union,Tahla,1
 FES,western_union,Ouled Tayeb,1
-ELJADIDA,western_union,Bejaad,2
-BOUJAD,western_union,Boujad,3
-MEKNES,western_union,Ain Leuh,1
-IFRANE,western_union,Ain Leuh Azrou,1
-TAOUNATE,western_union,Bni Oulid,1
-KHOURIBGA,western_union,Bejaad,11
+JDI,western_union,Bejaad,3
+BOD,western_union,Boujad,3
+MEK,western_union,Ain Leuh,1
+IFR,western_union,Ain Leuh Azrou,1
+TAO,western_union,Bni Oulid,1
+KHO,western_union,Bejaad,11
 FES,western_union,Ain Leuh,2
-SIDIBENNOUR,western_union,Beni Hlal,1
-LARABAATLAAOUNAT,western_union,Larabaat Laaounat,1
-MARRAKECH,western_union,Sidi Smail,1
-TAOUNAT,western_union,Taounat,2
-IFRANE,western_union,Ain Leuh,1
-SEFROU,western_union,Ras Tabouda,1
-LARACHE,western_union,Laaouamra,1
-FESMEKNES,western_union,Sefrou,3
-KHOURIBGA,western_union,Ain Kaicher,1
-TAOUNATE,western_union,Ain Maatouf,1
-ELJADIDA,western_union,Bni Khloug,1
-KHNIFRA,western_union,Kh�nifra,1
-ELJADIDA,western_union,Centre Ouled Issa,1
-BEJAAD,western_union,Bejaad,1
-BENIMELLAL,western_union,Bejaad,2
-BENIMELLAL,western_union,Bejjad,1
+SIB,western_union,Beni Hlal,1
+RAB,western_union,Larabaat Laaounat,1
+MAR,western_union,Sidi Smail,1
+IFR,western_union,Ain Leuh,1
+SEF,western_union,Ras Tabouda,1
+LAR,western_union,Laaouamra,1
+03,western_union,Sefrou,3
+KHO,western_union,Ain Kaicher,1
+TAO,western_union,Ain Maatouf,1
+JDI,western_union,Bni Khloug,1
+KHN,western_union,Kh�nifra,1
+JDI,western_union,Centre Ouled Issa,1
+BEM,western_union,Bejaad,2
+BEM,western_union,Bejjad,1
 FES,western_union,Ifrane,2
-KHENIFRA,western_union,M Rirt,8
-BENIMELLAL,western_union,Mrirt,1
-MRIRT,western_union,Mrirt,2
-KHENIFRA,western_union,Mrirt,8
-SEFROU,western_union,Imouzzer Kandar,3
-KHENIFRA,western_union,M'rirt,1
-IFRANE,western_union,Azrou,17
-SEFROU,western_union,Sefro,1
-AZROU,western_union,Azrou,3
+KHN,western_union,M Rirt,8
+BEM,western_union,Mrirt,1
+TAI,western_union,Mrirt,2
+KHN,western_union,Mrirt,8
+SEF,western_union,Imouzzer Kandar,3
+KHN,western_union,M'rirt,1
+IFR,western_union,Azrou,17
+SEF,western_union,Sefro,1
+TAR,western_union,Azrou,3
 FES,western_union,Kasbah Ait Yahya Ou Aalla,1
 FES,western_union,Azrou,2
-FESMEKNES,western_union,Ifrane,1
-TAOUNATE,western_union,Bouhouda,1
-MEKNES,western_union,Sidi Addi,1
-BENIYAGRINE,western_union,Beni Yagrine,1
-MEDIOUNA,western_union,Ain Mediouna,1
-SEFROU,western_union,Bhalil,1
+03,western_union,Ifrane,1
+TAO,western_union,Bouhouda,1
+MEK,western_union,Sidi Addi,1
+BES,western_union,Beni Yagrine,1
+MED,western_union,Ain Mediouna,1
+SEF,western_union,Bhalil,1
 FES,western_union,Taounate,6
-FESMEKNES,western_union,Azrou,1
-AGADIR,western_union,Immouzzar,1
-ELJADIDA,western_union,Sidi El Abed,1
-DRIOUCH,western_union,Imouzzer Kandar,1
-TAOUNATE,western_union,Tissa,3
-SIDIABED,western_union,Sidi Abed,1
-SEFROU,western_union,Immouzer Kandar,1
+03,western_union,Azrou,1
+AGD,western_union,Immouzzar,1
+JDI,western_union,Sidi El Abed,1
+DRI,western_union,Imouzzer Kandar,1
+TAO,western_union,Tissa,3
+SIB,western_union,Sidi Abed,1
+SEF,western_union,Immouzer Kandar,1
 FES,western_union,Imouzzer A   Kandar,1
 FES,western_union,Tissa,1
-BENIMELLALKHENIFRA,western_union,Oued Zem,1
-KHOURIBGA,western_union,Ouedzem,3
-CASABLANCA,western_union,Oued Zem,2
-OUEDEDDAHAB,western_union,Oued Eddahab,1
-OUEDZEM,western_union,Oued Zem,6
-CENTREBOULAOUANE,western_union,Centre Boulaouane,1
-TAOUNATE,western_union,Zrizer,1
-SETTAT,western_union,Guisser,1
-ELJADIDA,western_union,Oualidiya,1
-CASABLANCA,western_union,Khemiss Sidi Mohamed Ben Rahal,1
-TAOUNATE,western_union,Oued Zem,3
-ELJADIDA,western_union,Oued Zem,1
-BENIMELLAL,western_union,Oued Zem,6
-BOUJAAD,western_union,Boujaad,1
-GUISSER,western_union,Guisser,1
-KHEMISSET,western_union,Khemiss Mettouh,1
-CASABLANCA,western_union,Sidi Rahal Chatii,1
-ALHOCEIMA,western_union,Issaguen,3
+05,western_union,Oued Zem,1
+KHO,western_union,Ouedzem,3
+CAS,western_union,Oued Zem,2
+OUD,western_union,Oued Eddahab,1
+OUZ,western_union,Oued Zem,6
+TAO,western_union,Centre Boulaouane,1
+TAO,western_union,Zrizer,1
+SET,western_union,Guisser,1
+JDI,western_union,Oualidiya,1
+CAS,western_union,Khemiss Sidi Mohamed Ben Rahal,1
+TAO,western_union,Oued Zem,3
+JDI,western_union,Oued Zem,1
+BEM,western_union,Oued Zem,6
+OUJ,western_union,Boujaad,1
+AOU,western_union,Guisser,1
+KHE,western_union,Khemiss Mettouh,1
+CAS,western_union,Sidi Rahal Chatii,1
+HOC,western_union,Issaguen,3
 FES,western_union,Lebghal,1
-ALHOCEIMA,western_union,Khmiss Issaguen,1
-KHENIFRA,western_union,Aguelmouss,1
-KHENIFRA,western_union,Aguelmouse,1
-ISSAGUEN,western_union,Issaguen,1
-ELJADIDA,western_union,Ben Ahmed,1
-TAOUNATE,western_union,Ouled Daoud,1
-ALHOCEIMA,western_union,Ktema,1
+HOC,western_union,Khmiss Issaguen,1
+KHN,western_union,Aguelmouss,1
+KHN,western_union,Aguelmouse,1
+SAL,western_union,Issaguen,1
+JDI,western_union,Ben Ahmed,1
+TAO,western_union,Ouled Daoud,1
+HOC,western_union,Ktema,1
 FES,western_union,Oued Ifrane,1
-SEFROU,western_union,Imouzzer Kender,1
-IMOUZZERKANDAR,western_union,Imouzzer Kandar,1
-IMMOUZERKANDER,western_union,Immouzer Kander,1
-TAOUNATE,western_union,Douar Lakchour,1
-TAOUNATE,western_union,Khlalfa,1
-FESMEKNES,western_union,Fes,12
-ELJADIDA,western_union,Had Oulad Frej,2
-ELJADIDA,western_union,Oulad Frej,3
-ELJADIDA,western_union,Ouled Frej,1
-ELJADIDA,western_union,Had Ouled Frej,2
-OULEDFREJ,western_union,Ouled Frej,1
-ALHOCEIMA,western_union,Ketama,1
-OULADAISSA,western_union,Oulad Aissa,1
-ELJADIDA,western_union,Commune Ouled Hcine,1
-CASABLANCA,western_union,Oulad Frej,1
-KHOURIBGA,western_union,Braksa,1
-KHOURIBGA,western_union,Bir Mezoui,1
-SEFROU,western_union,Ain Cheggag,1
-KHOURIBGA,western_union,Boulanoir,1
-KETAMA,western_union,Ketama,1
+SEF,western_union,Imouzzer Kender,1
+BER,western_union,Imouzzer Kandar,1
+BER,western_union,Immouzer Kander,1
+TAO,western_union,Douar Lakchour,1
+TAO,western_union,Khlalfa,1
+03,western_union,Fes,12
+JDI,western_union,Had Oulad Frej,2
+JDI,western_union,Oulad Frej,3
+JDI,western_union,Ouled Frej,1
+JDI,western_union,Had Ouled Frej,2
+BOM,western_union,Ouled Frej,1
+HOC,western_union,Ketama,1
+SAL,western_union,Oulad Aissa,1
+JDI,western_union,Commune Ouled Hcine,1
+CAS,western_union,Oulad Frej,1
+KHO,western_union,Braksa,1
+KHO,western_union,Bir Mezoui,1
+SEF,western_union,Ain Cheggag,1
+KHO,western_union,Boulanoir,1
+TAT,western_union,Ketama,1
 FES,western_union,Ikaouen,1
 FES,western_union,Bab Jbah,1
-ALHOCEIMA,western_union,Al Houceaima,1
+HOC,western_union,Al Houceaima,1
 UNKNOWN,western_union,Khouribga,1
-SETTAT,western_union,Ouled Taib,1
-BIRMEZOUI,western_union,Bir Mezoui,1
-KHOURIBGA,western_union,Boujniba,4
-BOUJNIBA,western_union,Boujniba,1
-BENIMELLAL,western_union,Khouribga,4
-KHOURIBGA,western_union,Khouribgua,2
-KHOURIBGA,western_union,Hattane,1
-CASABLANCA,western_union,El Jorf Dour Krakcha,1
-ELJORFDOURKRAKCHA,western_union,El Jorf Dour Krakcha,1
-BENIMELLALKHENIFRA,western_union,Khouribga,2
+SET,western_union,Ouled Taib,1
+INE,western_union,Bir Mezoui,1
+KHO,western_union,Boujniba,5
+BEM,western_union,Khouribga,4
+KHO,western_union,Khouribgua,2
+KHO,western_union,Hattane,1
+CAS,western_union,El Jorf Dour Krakcha,1
+ERR,western_union,El Jorf Dour Krakcha,1
+05,western_union,Khouribga,2
 FES,western_union,F�s,2
-SIDIKACEM,western_union,Skhirat,1
-ALHOCEIMA,western_union,Ighajdaren,1
-ALHOCEIMA,western_union,Jebha,1
-KHOURIBGA,western_union,Commune Lagfaf,1
-MEKNES,western_union,Fes,3
-CHEFCHAOUEN,western_union,Jebha,2
+SIK,western_union,Skhirat,1
+HOC,western_union,Ighajdaren,1
+HOC,western_union,Jebha,1
+KHO,western_union,Commune Lagfaf,1
+MEK,western_union,Fes,3
+CHE,western_union,Jebha,2
 FES,western_union,Ain Chkef,1
 FES,western_union,Bouarouss,1
-KHOURIBGA,western_union,Khouribgha,1
+KHO,western_union,Khouribgha,1
 FES,western_union,Fericha,1
-KHOURIBGA,western_union,Ouled Abdoune,1
-MARRAKECH,western_union,Ouled El Ghadbane,1
-MEKNES,western_union,Bouhsossen,1
-BENIMELLALKHENIFRA,western_union,Khenifra,1
-AITOUALLAL,western_union,Ait Ouallal,2
-KHOURIBGA,western_union,Ouled Fennane,1
-SEBTAINHNOCH,western_union,Sebt Ain Hnoch,1
-IFRANE,western_union,Sebt Ain Hnoch,1
+KHO,western_union,Ouled Abdoune,1
+MAR,western_union,Ouled El Ghadbane,1
+MEK,western_union,Bouhsossen,1
+05,western_union,Khenifra,1
+AZI,western_union,Ait Ouallal,2
+KHO,western_union,Ouled Fennane,1
+SET,western_union,Sebt Ain Hnoch,1
+IFR,western_union,Sebt Ain Hnoch,1
 FES,western_union,My Yacoub,1
-SETTAT,western_union,Sidi Hajjaj,2
-TAOUNATE,western_union,Galaz,2
+SET,western_union,Sidi Hajjaj,2
+TAO,western_union,Galaz,2
 FES,western_union,Fes Sais,1
-ELJADIDA,western_union,Moulay Abdellah Amghar,1
-SETTAT,western_union,Ben Ahmed,15
-SEBTDESBENIKHLEF,western_union,Sebt Des Beni Khlef,1
-SIDIHAJJAJ,western_union,Sidi Hajjaj,1
+JDI,western_union,Moulay Abdellah Amghar,1
+SET,western_union,Ben Ahmed,15
+FES,western_union,Sebt Des Beni Khlef,1
+SIK,western_union,Sidi Hajjaj,1
 FES,western_union,Zouagha,1
-CASABLANCA,western_union,Moulay Abellah Amghar,1
+CAS,western_union,Moulay Abellah Amghar,1
 FES,western_union,Galaz Taounate,1
-ELHAJEB,western_union,El Hajeb,24
-DOUARTIKNI,western_union,Douar Tikni,1
-FESMEKNES,western_union,El Hajeb,1
-ELJADIDA,western_union,Douar Laatamna,1
-OULADSAID,western_union,Oulad Said,1
-TANGERASSILAH,western_union,Bni Rzin,1
-CHEFCHAOUEN,western_union,Bni Rzine,1
+HAJ,western_union,El Hajeb,24
+TIZ,western_union,Douar Tikni,1
+03,western_union,El Hajeb,1
+JDI,western_union,Douar Laatamna,1
+SAF,western_union,Oulad Said,1
+TNG,western_union,Bni Rzin,1
+CHE,western_union,Bni Rzine,1
 FES,western_union,Merja,2
-TAOUNATE,western_union,Tnin Lwalja,1
-VILLEELJADIDA,western_union,Ville El Jadida,1
-ELJADIDA,western_union,Azemmour,17
-ELJADIDA,western_union,Al Aounat,1
-ELJADIDA,western_union,Azmour,5
-OUARZAZATE,western_union,Ouahchiate,1
-TAMSOUTE,western_union,Tamsoute.,1
-MOULAYYACOUB,western_union,Ras El Ma,1
-BOUDERBALA,western_union,Bouderbala,1
-AITBOUBIDMANE,western_union,Ait Boubidmane,1
-TANGER,western_union,Tamorote,1
-CHEFCHAOUEN,western_union,Sebt Tamorot,1
-CASABLANCA,western_union,Settat,5
-CHEFCHAOUEN,western_union,Amtar,1
-ELHAJEB,western_union,Ain Taoujdate,18
-CASABLANCA,western_union,El Jadida,6
-TAOUNATE,western_union,Douar Mchaa,1
+TAO,western_union,Tnin Lwalja,1
+JDI,western_union,Ville El Jadida,1
+JDI,western_union,Azemmour,17
+JDI,western_union,Al Aounat,1
+JDI,western_union,Azmour,5
+OUA,western_union,Ouahchiate,1
+TAO,western_union,Tamsoute.,1
+MOU,western_union,Ras El Ma,1
+AZI,western_union,Bouderbala,1
+BOM,western_union,Ait Boubidmane,1
+TNG,western_union,Tamorote,1
+CHE,western_union,Sebt Tamorot,1
+CAS,western_union,Settat,7
+CHE,western_union,Amtar,1
+HAJ,western_union,Ain Taoujdate,18
+CAS,western_union,El Jadida,8
+TAO,western_union,Douar Mchaa,1
 FES,western_union,Arbaa Imaten,1
 FES,western_union,El Hajeb,1
-ELJADIDA,western_union,Tlat Oulad Hamdane,1
-SETTAT,western_union,Ras L Ain,1
-GRANDCASABLANCASETTAT,western_union,El Jadida,2
-GRANDCASABLANCASETTAT,western_union,Settat,2
-DRIOUCH,western_union,El Jadida,1
-ELJADIDA,western_union,El-jadida,1
-SIDIKACEM,western_union,Temara,1
-DRIOUCH,western_union,Ben Ahmed,1
-AINTAOUJDATE,western_union,Ain Taoujdate,2
-ELJADIDA,western_union,Settat,1
-CHEFCHAOUEN,western_union,Talamuksa,1
+JDI,western_union,Tlat Oulad Hamdane,1
+SET,western_union,Ras L Ain,1
+DRI,western_union,El Jadida,1
+JDI,western_union,El-jadida,1
+SIK,western_union,Temara,1
+DRI,western_union,Ben Ahmed,1
+TAO,western_union,Ain Taoujdate,2
+JDI,western_union,Settat,1
+CHE,western_union,Talamuksa,1
 FES,western_union,Ain Taoujdate,1
-MEKNES,western_union,Ain Taoujdate,1
-SETTAT,western_union,Ouardigha,2
-TAOUNATE,western_union,Laaounat,1
-SETTAT,western_union,Tlat Loulat,1
-KHENIFRA,western_union,Moulay Bouazza,2
-BERRECHID,western_union,Oulad Abbou,2
-CASABLANCA,western_union,Oulad Abbou,1
-TAOUNATE,western_union,Rhafsai,2
+MEK,western_union,Ain Taoujdate,1
+SET,western_union,Ouardigha,2
+TAO,western_union,Laaounat,1
+SET,western_union,Tlat Loulat,1
+KHN,western_union,Moulay Bouazza,2
+BRR,western_union,Oulad Abbou,2
+CAS,western_union,Oulad Abbou,1
+TAO,western_union,Rhafsai,2
 FES,western_union,Rhafsai,2
-ELHAJEB,western_union,M Haya,1
-CASABLANCA,western_union,Ben Ahmed,2
-TAOUNATE,western_union,Ghafsai,2
-DOUARELHARCHA,western_union,Douar El Harcha,1
-KHENIFRA,western_union,Sebt Ait Rahhou,1
-MEKNES,western_union,699124457,1
-CASABLANCA,western_union,Oulad Bour Hadi,1
-SIDIKACEM,western_union,Khenifra,1
-CHEFCHAOUEN,western_union,Bab Berred,2
-ELHAJEB,western_union,Agourai,2
+HAJ,western_union,M Haya,1
+CAS,western_union,Ben Ahmed,2
+TAO,western_union,Ghafsai,2
+LAR,western_union,Douar El Harcha,1
+KHN,western_union,Sebt Ait Rahhou,1
+MEK,western_union,699124457,1
+CAS,western_union,Oulad Bour Hadi,1
+SIK,western_union,Khenifra,1
+CHE,western_union,Bab Berred,2
+HAJ,western_union,Agourai,2
 FES,western_union,Ourtzagh,1
 FES,western_union,Agourai,2
-OULEDABBOU,western_union,Ouled Abbou,1
-BERRECHID,western_union,Ouled Abbou,1
-ELHAJEB,western_union,Boufkrane,1
-MEKNES,western_union,Boufekrane,2
-FESMEKNES,western_union,Boufakrane,1
-ELHAJEB,western_union,Sbaa Ayoune,1
-ELHAJEB,western_union,Sabaa Aiyoun,3
-BENIMELLAL,western_union,Beni Ouatka,1
-ELHAJEB,western_union,Sebaa Ayoune,1
-CASABLANCA,western_union,Azemmour,1
-AZEMMOUR,western_union,Azemmour,3
+10,western_union,Ouled Abbou,1
+BRR,western_union,Ouled Abbou,1
+HAJ,western_union,Boufkrane,1
+MEK,western_union,Boufekrane,2
+03,western_union,Boufakrane,1
+HAJ,western_union,Sbaa Ayoune,1
+HAJ,western_union,Sabaa Aiyoun,3
+BEM,western_union,Beni Ouatka,1
+HAJ,western_union,Sebaa Ayoune,1
+CAS,western_union,Azemmour,1
+10,western_union,Azemmour,3
 FES,western_union,Sabaa Aiyoun,1
-TANGERASSILAH,western_union,Ain Hjar Beni Mansour,1
+TNG,western_union,Ain Hjar Beni Mansour,1
 FES,western_union,El Haj Kaddour,1
-CASASUD,western_union,Azemour,1
-CASABLANCA,western_union,El Haj Kaddour,1
-ELHAJEB,western_union,Boufekrane,1
-BENAHMED,western_union,Ben Ahmed,1
-MEKNES,western_union,Boufakrane,2
-KHEMISSET,western_union,Oulmes,3
-CASABLANCA,western_union,Stihat,1
-ELJADIDA,western_union,Sidi Ali Benhamdouch,1
+SAL,western_union,Azemour,1
+CAS,western_union,El Haj Kaddour,1
+HAJ,western_union,Boufekrane,1
+BES,western_union,Ben Ahmed,1
+MEK,western_union,Boufakrane,2
+KHE,western_union,Oulmes,3
+CAS,western_union,Stihat,1
+JDI,western_union,Sidi Ali Benhamdouch,1
 FES,western_union,Oued Jdida,1
-CHEFCHAOUEN,western_union,Douar Mansoura,1
-SOUKTNIN,western_union,Souk Tnin,1
-MANSOURA,western_union,Mansoura,1
-ELJADIDA,western_union,Bou Ahhmed,1
-ELHAJEB,western_union,Ait Yaazem,1
-KHEMISSET,western_union,Khemisset,44
-MEKNES,western_union,Oulmes,1
-SETTAT,western_union,Laghnimyene,1
-TAOUNATE,western_union,Kissane,1
-MEKNS,western_union,Mekn�s,7
-FESMEKNES,western_union,Meknes,6
-MEKNES,western_union,Sebt Jahjouh,1
-DRIOUCH,western_union,Meknes,4
-MEKNES,western_union,Mekn�s,6
-MEKNES,western_union,Mekness,10
-DKHISSA,western_union,Dkhissa,1
-MEKNES,western_union,Dkhissa,1
-BERRECHID,western_union,Berrechid,52
-MEKNES,western_union,Kerrandou-rich,1
+CHE,western_union,Douar Mansoura,1
+AGD,western_union,Souk Tnin,1
+SKH,western_union,Mansoura,1
+JDI,western_union,Bou Ahhmed,1
+HAJ,western_union,Ait Yaazem,1
+KHE,western_union,Khemisset,44
+MEK,western_union,Oulmes,1
+SET,western_union,Laghnimyene,1
+TAO,western_union,Kissane,1
+MEK,western_union,Mekn�s,13
+03,western_union,Meknes,6
+MEK,western_union,Sebt Jahjouh,1
+DRI,western_union,Meknes,4
+MEK,western_union,Mekness,10
+SAL,western_union,Dkhissa,1
+MEK,western_union,Dkhissa,1
+BRR,western_union,Berrechid,52
+MEK,western_union,Kerrandou-rich,1
 FES,western_union,Mekn�s,3
-ELJADIDA,western_union,Tnin Chtouka,1
-BABTRIOUAN,western_union,Bab Triouan,1
-CHEFCHAOUEN,western_union,Qua� Asserasse,1
-MEKNES,western_union,Rissani,1
-MDIQFNIDEQ,western_union,M'diq,2
-KHEMISSET,western_union,Zhailiga,1
-TETOUAN,western_union,Oued Laou,4
-MEKNE,western_union,Mekne,1
-TETOUAN,western_union,Khamis M'diq,1
-TAOUNATE,western_union,Karia Ba Mohamed,5
-TAOUNATE,western_union,Kariat Ba Mohamed,3
-TAOUNATE,western_union,Kariat Ba Mhamad,2
-CASABLANCA,western_union,Sebt Malha,1
-KHEMISSET,western_union,Ezhiligua,1
-MEKNES,western_union,Ouislane,1
-MEKNES,western_union,Rich,1
-CHEFCHAOUEN,western_union,Chechaouen,1
+JDI,western_union,Tnin Chtouka,1
+TET,western_union,Bab Triouan,1
+CHE,western_union,Qua� Asserasse,1
+MEK,western_union,Rissani,1
+MDF,western_union,M'diq,3
+KHE,western_union,Zhailiga,1
+TET,western_union,Oued Laou,4
+MEK,western_union,Mekne,1
+TET,western_union,Khamis M'diq,1
+TAO,western_union,Karia Ba Mohamed,5
+TAO,western_union,Kariat Ba Mohamed,3
+TAO,western_union,Kariat Ba Mhamad,2
+CAS,western_union,Sebt Malha,1
+KHE,western_union,Ezhiligua,1
+MEK,western_union,Ouislane,1
+MEK,western_union,Rich,1
+CHE,western_union,Chechaouen,1
 FES,western_union,Mekness,1
-ELHAJEB,western_union,Rass Jerry,1
-MEKNES,western_union,Mekns,1
-MEKNES,western_union,Mek,1
+HAJ,western_union,Rass Jerry,1
+MEK,western_union,Mekns,1
+MEK,western_union,Mek,1
 UNKNOWN,western_union,Meknes,2
-ELJADIDA,western_union,Berrechid,1
-GRANDCASABLANCASETTAT,western_union,Berrechid,2
-BERRECHID,western_union,Berrchid,3
-ELHAJEB,western_union,Kariat Ba Mohamed,1
-TAOUNATE,western_union,Kariat Ba Med,1
-SETTAT,western_union,Berrechid,3
-MDIQFNIDEQ,western_union,Fnideq,13
-CASABLANCA,western_union,Berrechid,5
-LARACHE,western_union,Ksar El Kebir,27
-FNIDEK,western_union,Fnidek,2
-CASABLANCA,western_union,Bouskoura,22
-TETOUAN,western_union,Cherafate,1
-ELJADIDA,western_union,Bir Jdid,10
-MEKNES,western_union,Sidi Ali Benhamdouche,1
-TANGERASSILAH,western_union,Fnideq,3
-SIDIKACEM,western_union,Sidi Slimane,1
-FQUIHBENSALAH,western_union,Fnideq,1
-TAOUNATE,western_union,Lamjaara,1
+JDI,western_union,Berrechid,1
+CAS,western_union,Berrechid,7
+BRR,western_union,Berrchid,3
+HAJ,western_union,Kariat Ba Mohamed,1
+TAO,western_union,Kariat Ba Med,1
+SET,western_union,Berrechid,3
+LAR,western_union,Ksar El Kebir,27
+MDF,western_union,Fnidek,3
+CAS,western_union,Bouskoura,22
+TET,western_union,Cherafate,1
+JDI,western_union,Bir Jdid,10
+MEK,western_union,Sidi Ali Benhamdouche,1
+TNG,western_union,Fnideq,4
+SIK,western_union,Sidi Slimane,1
+FQH,western_union,Fnideq,1
+TAO,western_union,Lamjaara,1
 FES,western_union,Moulay Dris Zarhoun,1
-GRANDCASABLANCASETTAT,western_union,Lbir Jdid,1
-SIDIKACEM,western_union,Khenichat,1
-CASABLANCA,western_union,Fnideq,2
-MDIQFNIDEQ,western_union,Fnidek,1
-TANGER,western_union,Fnideq,1
-TETOUAN,western_union,Fnidek,1
-TETOUAN,western_union,Fnideq,2
-BERRECHID,western_union,Elgara,1
-MDIQFNIDEQ,western_union,Martil,9
-MARTIL,western_union,Martil,3
-ALHOCEIMA,western_union,Martil,1
-SIDIKACEM,western_union,Beni Rebiaa,1
-TETOUAN,western_union,Tanger,5
-TANGERASSILAH,western_union,Martil,4
-TANGER,western_union,Martil,1
-TANGERASSILAH,western_union,Kelaat Bouqorra,1
-MDIQFNIDEQ,western_union,Mediek,1
-MDIQ,western_union,M'diq,1
-BERRECHID,western_union,Gara,1
-SETTAT,western_union,El Gara,1
-CASABLANCA,western_union,El Gara,1
-TETOUAN,western_union,Al Alyiyene,1
-TANGERASSILAH,western_union,Bouzaghlal,1
-CHEFCHAOUEN,western_union,Bab Taza,1
-AINKARMA,western_union,Ain Karma,1
-CASABLANCA,western_union,Dar Bouazza,8
-TETOUAN,western_union,M Dik,1
-MDIQFNIDEQ,western_union,M Diq,4
-SIDIKACEM,western_union,Zegota,1
-OUAZZANE,western_union,Ain Dorij,2
-OUAZZANE,western_union,Ain Dorrij,1
-OUAZZANE,western_union,Ouezzane,4
-SIDIKACEM,western_union,Teroual,1
-TETOUAN,western_union,Mellalyene,1
-CASABLANCA,western_union,Had Soualem,8
-TANGERASSILAH,western_union,Al Alyiyene,1
-TETOUAN,western_union,Eddalya,1
-TANGERASSILAH,western_union,Tetouan,2
-TETOUANE,western_union,Tetouane,1
-DRIOUCH,western_union,Tetouan,1
-MEKNES,western_union,Zeggota,1
-KHEMISSET,western_union,Tiddas,2
-MDIQFNIDEQ,western_union,Mdiaq,1
-TETOUAN,western_union,Mdiaq,1
-TANGERASSILAH,western_union,Mdiq,2
-ELJADIDA,western_union,Douar Lamharza Essahel,1
-TETOUAN,western_union,Mediq,1
-MDIQFNIDEQ,western_union,M Dieq,1
-MDIQFNIDEQ,western_union,Mdiq,2
-MEDIOUNA,western_union,Deroua,4
-CHEFCHAOUEN,western_union,Centre Fifi,1
-CASABLANCA,western_union,Deroua,10
-HADSOUALEM,western_union,Had Soualem,1
-BERRECHID,western_union,Had Soualem,7
-NOUACEUR,western_union,Zaouat Nouacer,1
-SETTAT,western_union,Had Soualem,4
-BERRECHID,western_union,Deroua,12
-BERRECHID,western_union,Soualem,1
-CASABLANCA,western_union,Had Swalem,1
-CASABLANCA,western_union,Nouaceur,1
-TTOUAN,western_union,T�touan,2
-BERRECHID,western_union,Had Swalem,1
-CHEFCHAOUEN,western_union,Chefchaoun,2
-TETOUAN,western_union,Chefchaouen,1
-DEROUA,western_union,Deroua,6
-MOHAMMADIA,western_union,Mohammedia,74
-TETOUAN,western_union,Tetouane,6
-TAOUNATE,western_union,Khemiss Hjaoua,1
-TANGERLOUKKOS,western_union,Tetouan,1
-GRANDCASABLANCASETTAT,western_union,Deroua,2
-KHENIFRA,western_union,Zayda,1
-NOUACEUR,western_union,Nouacer,2
-TANGERTETOUANALHOCEIMA,western_union,Tetouan,2
-TETOUAN,western_union,T�touan,1
-CASABLANCA,western_union,Sidi Rahal,3
-BERRECHID,western_union,Sidi Rahal Chatai,2
-BENIMELLAL,western_union,Tetouane,1
-CASABLANCA,western_union,Sidi Rahhal,1
-LAAYOUNE,western_union,Souk Lmekhakh,1
-NOUACEUR,western_union,Nouaceur,3
-CASABLANCA,western_union,Daroua,1
-OUAZZANE,western_union,Sidi Bousbar,1
-CASABLANCA,western_union,Mellila,1
-BERRECHID,western_union,Sidi Rahal,2
+CAS,western_union,Lbir Jdid,1
+SIK,western_union,Khenichat,1
+CAS,western_union,Fnideq,2
+TET,western_union,Fnidek,1
+TET,western_union,Fnideq,2
+BRR,western_union,Elgara,1
+MDF,western_union,Martil,9
+ASZ,western_union,Martil,3
+HOC,western_union,Martil,1
+SIK,western_union,Beni Rebiaa,1
+TET,western_union,Tanger,5
+TNG,western_union,Martil,5
+TNG,western_union,Kelaat Bouqorra,1
+MDF,western_union,Mediek,1
+BRR,western_union,Gara,1
+SET,western_union,El Gara,1
+CAS,western_union,El Gara,1
+TET,western_union,Al Alyiyene,1
+TNG,western_union,Bouzaghlal,1
+CHE,western_union,Bab Taza,1
+NAD,western_union,Ain Karma,1
+CAS,western_union,Dar Bouazza,8
+TET,western_union,M Dik,1
+MDF,western_union,M Diq,4
+SIK,western_union,Zegota,1
+OUZ,western_union,Ain Dorij,2
+OUZ,western_union,Ain Dorrij,1
+OUZ,western_union,Ouezzane,4
+SIK,western_union,Teroual,1
+TET,western_union,Mellalyene,1
+CAS,western_union,Had Soualem,8
+TNG,western_union,Al Alyiyene,1
+TET,western_union,Eddalya,1
+TNG,western_union,Tetouan,2
+TET,western_union,Tetouane,7
+DRI,western_union,Tetouan,1
+MEK,western_union,Zeggota,1
+KHE,western_union,Tiddas,2
+MDF,western_union,Mdiaq,1
+TET,western_union,Mdiaq,1
+TNG,western_union,Mdiq,2
+JDI,western_union,Douar Lamharza Essahel,1
+TET,western_union,Mediq,1
+MDF,western_union,M Dieq,1
+MED,western_union,Deroua,4
+CHE,western_union,Centre Fifi,1
+CAS,western_union,Deroua,12
+SAL,western_union,Had Soualem,1
+BRR,western_union,Had Soualem,7
+NOU,western_union,Zaouat Nouacer,1
+SET,western_union,Had Soualem,4
+BRR,western_union,Deroua,12
+BRR,western_union,Soualem,1
+CAS,western_union,Had Swalem,1
+CAS,western_union,Nouaceur,1
+TET,western_union,T�touan,3
+BRR,western_union,Had Swalem,1
+CHE,western_union,Chefchaoun,2
+TET,western_union,Chefchaouen,1
+SEF,western_union,Deroua,6
+MOH,western_union,Mohammedia,89
+TAO,western_union,Khemiss Hjaoua,1
+SEF,western_union,Tetouan,1
+KHN,western_union,Zayda,1
+NOU,western_union,Nouacer,2
+01,western_union,Tetouan,2
+CAS,western_union,Sidi Rahal,3
+BRR,western_union,Sidi Rahal Chatai,2
+BEM,western_union,Tetouane,1
+CAS,western_union,Sidi Rahhal,1
+11,western_union,Souk Lmekhakh,1
+NOU,western_union,Nouaceur,3
+CAS,western_union,Daroua,1
+OUZ,western_union,Sidi Bousbar,1
+CAS,western_union,Mellila,1
+BRR,western_union,Sidi Rahal,2
 FES,western_union,Douar El Hamria,1
-BOUSKOURA,western_union,Bouskoura,6
-OUAZZANE,western_union,Ouannana,1
-TANGERASSILAH,western_union,Ksar Seghir,1
-TANGERASSILAH,western_union,Ksar Sghir,1
-CASABLANCA,western_union,Lakhyayeta,1
-SETTAT,western_union,Deroua,1
-SIDISLIMANE,western_union,Brahma,1
-BENIMELLAL,western_union,Tetouan,1
-KHEMISSET,western_union,Rommani,3
-KHEMISSET,western_union,Ain Sbit,1
-LARBAABENIHASSEN,western_union,Larbaa Beni Hassen,1
-NOUACEUR,western_union,Bouskoura,8
-SKHIRATETEMARA,western_union,Temara,99
-FAHSANJRA,western_union,Farsioua,1
-TANGERTETOUANALHOCEIMA,western_union,Zoumi,1
-OUAZZANE,western_union,Zoumi,1
-TANGERTETOUANALHOCEIMA,western_union,Ksar Sghir,1
-CASABLANCA,western_union,Sidi Rhal,1
-CHEFCHAOUEN,western_union,Derdara,1
-CASABLANCA,western_union,Ben Abid,1
-NOUACEUR,western_union,Dar Bouazza,5
-KHEMISSET,western_union,Romani,1
-RABAT,western_union,Rommani,1
-OUAZZANE,western_union,Ouazzane,13
-OUAZZANE,western_union,Moqrisset,1
-DRIOUCH,western_union,Casablanca,6
-KHEMISSET,western_union,Majmaa Tolba,1
-MEKNES,western_union,Ain Jemaa,1
-TAOUNATE,western_union,Tetouan,1
-DARBOUAZZA,western_union,Dar Bouazza,5
-MEDIOUNA,western_union,Mejjatia,1
-KHEMISSET,western_union,Maaziz,2
-KHEMISSET,western_union,Khemissat,3
-CASABLANCA,western_union,Mediouna,4
-CASASUD,western_union,Bouskoura,2
-SIDIKACEM,western_union,Khemisset,1
-CASABLANCA,western_union,Casa,13
-SIDIKACEM,western_union,Jorf Al Melha,1
-NOUACEUR,western_union,Casa,1
-NOUACEUR,western_union,Dar Bouaaza,1
-CASABLANCA,western_union,Khemissat,1
-CASABLANCA,western_union,Dar 16,1
-KHEMISSET,western_union,El Bahraouine,1
-KHEMISSET,western_union,Beni Chegdal,1
-RABATSALEKENITRA,western_union,Khemisset,1
-RABATSALEKENITRA,western_union,Jorf El Melha,1
-SIDIKACEM,western_union,Jorf El Malha,1
-JORFELMELHA,western_union,Jorf El Melha,1
-CASABLANCASETTAT,western_union,Casablanca,5
-SIDIKACEM,western_union,Sidi Azzouz,1
-MEKNES,western_union,Jorf El Melha,1
-RABAT,western_union,Sidi Kacem,2
-TANGERASSILAH,western_union,Had Gharbia,2
-OUAZZANE,western_union,Sidi Redouane,1
-RABAT,western_union,Merchouch,1
-CASASUD,western_union,Casablanca,2
-SIDIKACEM,western_union,Sidi Redouan,1
-SIDIKACEM,western_union,Khenichet,2
-KHEMISSET,western_union,Khmissat,1
-BENSLIMANE,western_union,Ben Slimane,7
-JORFMELHA,western_union,Jorf Melha,1
-LAAYOUNE,western_union,Lahraouyine,1
-SAFI,western_union,Errahma,2
-MEKNES,western_union,Sidi Kacem,2
-GRANDCASABLANCASETTAT,western_union,Casablanca,19
-CASABLANCA,western_union,Errahma,1
-RABAT,western_union,Sidi Kasem,1
-CASABLANCA,western_union,Casablance,2
-INEZGANEAITMELLOUL,western_union,Inzegane,16
-CASABLANCA,western_union,Casablanaca,4
-CASABLANCA,western_union,Casablnaca,1
-KHEMISSET,western_union,Khemis Sidi Yahya,1
-SIDIKACEM,western_union,Ain Dfali,1
-KHEMISSET,western_union,Kehmiss Ait Yadine,1
-SIDIBENNOUR,western_union,Tit Mellil,1
-OUEDEDDAHAB,western_union,Oued Law,1
-MEDIOUNA,western_union,Tit Mellil,5
-CASABLANCA,western_union,Tit Mellil,4
-BERRECHID,western_union,Hay Hassani Oulfa,1
-CASABLANCA,western_union,Casablanc,1
-CASABLANCA,western_union,Casablancaa,1
-MEDIOUNA,western_union,Titi Mellil,1
-INEZGANEAITMELLOUL,western_union,Ait Melloul,51
-CASABLANCA,western_union,Mohamedia,3
-MEDIOUNA,western_union,Tit Melil,1
-INEZGANEAITMELLOUL,western_union,Dcheira,12
-OUAZZANE,western_union,Bab Joughmar,1
-CASABLANCA,western_union,Guisser,1
-TETOUAN,western_union,Nouinouiche,1
-CASABLANCA,western_union,Casabclanca,1
-CASANORD,western_union,Casablanca,2
-AGADIR,western_union,Agadir,295
-CASABLANCA,western_union,Sidi Moussa Ben Ali,1
-BENSLIMANE,western_union,Bouznika,19
-BENSLIMANE,western_union,Fdalate,2
-CASABLANCA,western_union,Benslimane,1
-BENSLIMANE,western_union,Benslimane,16
-CASABLANCA,western_union,Hay Mohammadi,1
-SETTAT,western_union,Casablanca,2
-TAROUDANNT,western_union,Oulad Taema,2
+YUS,western_union,Bouskoura,6
+OUZ,western_union,Ouannana,1
+TNG,western_union,Ksar Seghir,1
+TNG,western_union,Ksar Sghir,1
+CAS,western_union,Lakhyayeta,1
+SET,western_union,Deroua,1
+SIL,western_union,Brahma,1
+BEM,western_union,Tetouan,1
+KHE,western_union,Rommani,3
+KHE,western_union,Ain Sbit,1
+RAB,western_union,Larbaa Beni Hassen,1
+NOU,western_union,Bouskoura,8
+SKH,western_union,Temara,99
+FAH,western_union,Farsioua,1
+01,western_union,Zoumi,1
+OUZ,western_union,Zoumi,1
+01,western_union,Ksar Sghir,1
+CAS,western_union,Sidi Rhal,1
+CHE,western_union,Derdara,1
+CAS,western_union,Ben Abid,1
+NOU,western_union,Dar Bouazza,5
+KHE,western_union,Romani,1
+RAB,western_union,Rommani,1
+OUZ,western_union,Ouazzane,13
+OUZ,western_union,Moqrisset,1
+DRI,western_union,Casablanca,6
+KHE,western_union,Majmaa Tolba,1
+MEK,western_union,Ain Jemaa,1
+TAO,western_union,Tetouan,1
+TAZ,western_union,Dar Bouazza,5
+MED,western_union,Mejjatia,1
+KHE,western_union,Maaziz,2
+KHE,western_union,Khemissat,3
+CAS,western_union,Mediouna,4
+SAL,western_union,Bouskoura,2
+SIK,western_union,Khemisset,1
+SIK,western_union,Jorf Al Melha,1
+NOU,western_union,Casa,1
+NOU,western_union,Dar Bouaaza,1
+CAS,western_union,Khemissat,1
+CAS,western_union,Dar 16,1
+KHE,western_union,El Bahraouine,1
+KHE,western_union,Beni Chegdal,1
+RAB,western_union,Khemisset,1
+RAB,western_union,Jorf El Melha,1
+SIK,western_union,Jorf El Malha,1
+REH,western_union,Jorf El Melha,1
+06,western_union,Casablanca,5
+SIK,western_union,Sidi Azzouz,1
+MEK,western_union,Jorf El Melha,1
+TNG,western_union,Had Gharbia,2
+OUZ,western_union,Sidi Redouane,1
+RAB,western_union,Merchouch,1
+SAL,western_union,Casablanca,2
+SIK,western_union,Sidi Redouan,1
+SIK,western_union,Khenichet,2
+KHE,western_union,Khmissat,1
+BES,western_union,Ben Slimane,7
+MID,western_union,Jorf Melha,1
+11,western_union,Lahraouyine,1
+SAF,western_union,Errahma,2
+MEK,western_union,Sidi Kacem,2
+CAS,western_union,Errahma,1
+RAB,western_union,Sidi Kasem,1
+CAS,western_union,Casablance,2
+INE,western_union,Inzegane,17
+CAS,western_union,Casablanaca,4
+CAS,western_union,Casablnaca,1
+KHE,western_union,Khemis Sidi Yahya,1
+SIK,western_union,Ain Dfali,1
+KHE,western_union,Kehmiss Ait Yadine,1
+SIB,western_union,Tit Mellil,1
+OUD,western_union,Oued Law,1
+MED,western_union,Tit Mellil,5
+CAS,western_union,Tit Mellil,4
+BRR,western_union,Hay Hassani Oulfa,1
+CAS,western_union,Casablanc,1
+CAS,western_union,Casablancaa,1
+MED,western_union,Titi Mellil,1
+INE,western_union,Ait Melloul,57
+CAS,western_union,Mohamedia,3
+MED,western_union,Tit Melil,1
+INE,western_union,Dcheira,13
+OUZ,western_union,Bab Joughmar,1
+CAS,western_union,Guisser,1
+TET,western_union,Nouinouiche,1
+CAS,western_union,Casabclanca,1
+NAD,western_union,Casablanca,2
+AGD,western_union,Agadir,295
+CAS,western_union,Sidi Moussa Ben Ali,1
+BES,western_union,Bouznika,19
+BES,western_union,Fdalate,2
+CAS,western_union,Benslimane,1
+BES,western_union,Benslimane,16
+CAS,western_union,Hay Mohammadi,1
+SET,western_union,Casablanca,2
+TAR,western_union,Oulad Taema,2
 UNKNOWN,western_union,Casablanca,2
-TANGERASSILAH,western_union,Beni Makada,1
-KENITRA,western_union,Sidi Abdelaziz,1
-CASABLANCA,western_union,Casblanca,1
-KHEMISSET,western_union,Brachoua,1
-TANGERASSILAH,western_union,Hakkama,1
-CASABLANCA,western_union,Casabalanca,1
-SIDIKACEM,western_union,Khenihate,1
-SEFROU,western_union,Ain Beida,1
-SIDIKACEM,western_union,Khnichet,2
-KHNICHET,western_union,Khnichet,1
-CASABLANCA,western_union,Ain Sebaa,1
-CASABLANCA,western_union,Casa Al Ottour,1
-FAHSANJRA,western_union,Tanger,27
-SIDIKACEM,western_union,Ouezzane,1
-MOHAMMADIA,western_union,Mohamedia,3
-KHEMISSET,western_union,Tiflet,18
-KHEMISSET,western_union,Sidi Abderrazzak,1
-TETOUAN,western_union,Ouazzane,1
-SIDIKACEM,western_union,Ouazzane,1
-TANGERTETOUANALHOCEIMA,western_union,Ouezzane,1
-TANGERLOUKKOS,western_union,Tanger,1
-TANGERTETOUANALHOCEIMA,western_union,Tanger,10
-TANGERASSILAH,western_union,Ouezzane,1
-CASABLANCA,western_union,Ben Slimane,1
-SIDISLIMANE,western_union,Sidi Slimane,37
-TANGER,western_union,Ouezzane,1
-DRIOUCH,western_union,Mohammedia,2
-DRIOUCH,western_union,Tanger,2
-CASABLANCA,western_union,Mohammedia,26
-MOHAMMADIA,western_union,Ain Harouda,2
-BRICHKA,western_union,Brichka,1
-CASABLANCA,western_union,Ain Harrouda,4
-MOHAMMADIA,western_union,Ain Harrouda,3
-RABAT,western_union,Tiflet,6
-MOHAMEDIA,western_union,Mohamedia,1
-MOHAMMEDIA,western_union,Mohammedia,15
-RABAT,western_union,Tifelt,6
-AINHARROUDA,western_union,Ain Harrouda,1
-BENIMELLAL,western_union,Tanger,3
-TIFLET,western_union,Tiflet,3
-RABATSALEKENITRA,western_union,Tifelt,1
-KHEMISSET,western_union,Tifelt,5
-ALHOCEIMA,western_union,Tanger,1
-CHELLALATE,western_union,Chellalate,1
-GRANDCASABLANCASETTAT,western_union,Mohammedia,2
-TANGER,western_union,Beni Arouss,1
-OUAZZANE,western_union,Asjen,1
-RABAT,western_union,Sidi Slimane,3
-TANGERASSILAH,western_union,Telate Bni Youssef,1
-MOHAMMADIA,western_union,Mohamadia,2
-CASABLANCA,western_union,Ben Yakhlef,2
-RABAT,western_union,Tifelet,1
-CASABLANCA,western_union,Sidi Slimane,1
-KENITRA,western_union,Sidi Slimane,3
-KENITRA,western_union,Dar Bel Amri,1
-RABATSALEKENITRA,western_union,Sidi Slimane,1
-SIDIKACEM,western_union,Beggara,1
-BENSLIMANE,western_union,Ben Yakhlef,1
-NADOR,western_union,Temsamane,1
-TANGERASSILAH,western_union,Gouaret Meharza,1
-MOHAMMADIA,western_union,Mohammadia,4
-HADKOURT,western_union,Had Kourt,1
-BENSLIMANE,western_union,Mohammedia Benslimane,1
-SIDIKACEM,western_union,Laabyate,1
-BNIYAKHLEF,western_union,Bni Yakhlef,1
-SIDIKACEM,western_union,Had Kourt,2
-MOHAMMADIA,western_union,Bni Yakhlef,1
-MOHAMMADIA,western_union,Mohemmadia,1
-KNITRA,western_union,K�nitra,4
-MECHRAABELKSIRI,western_union,Mechraa Belksiri,2
-RABATSALEKENITRA,western_union,Temara,4
-CASABLANCA,western_union,El Mansouria,1
-GRANDCASABLANCASETTAT,western_union,Sidi Slimane,2
-RABAT,western_union,Ain Aouda,8
-BENSLIMANE,western_union,El Mansouria,1
-SIDIKACEM,western_union,Al Houafate,1
-CASABLANCA,western_union,Bouznika,5
-GRANDCASABLANCASETTAT,western_union,Bouznika,1
-RABAT,western_union,Bouznika,1
-MECHRABELKSIRI,western_union,Mechra Belksiri,4
-AINAOUDA,western_union,Ain Aouda,2
-AINELAOUDA,western_union,Ain El Aouda,3
-CASABLANCA,western_union,Beni Yakhlef,1
-RABATSALEKENITRA,western_union,Had Kourt,1
-SKHIRATETEMARA,western_union,Ain Aouda,2
-RABAT,western_union,Ain El Aouda,2
-SKHIRATETEMARA,western_union,Ain El Aouda,2
-MOHAMMADIA,western_union,Ben Yakhlef,1
-ESSEMARA,western_union,Smara,4
-LARACHE,western_union,Tattoft,1
-BOUZNIKA,western_union,Bouznika,2
-SKHIRATETEMARA,western_union,Skhirat,11
-KHEMISSET,western_union,Sidi Allal El Bahraoui,3
-KENITRA,western_union,Skhirate,1
-RABAT,western_union,Skhirat,1
-RABAT,western_union,Temara,20
-SIDIALLALELBAHRAOUI,western_union,Sidi Allal El Bahraoui,1
-KHEMISSET,western_union,Sidi Allal Elbahraoui,1
-KHEMISSET,western_union,Sidi Allal Bahraoui,2
-RABAT,western_union,Temera,2
-RABAT,western_union,Tamesna,5
-SKHIRATETEMARA,western_union,El Menzeh,1
-MEKNES,western_union,El Menzeh,1
-RABATELGHARB,western_union,Tamesna,1
-TAMESNA,western_union,Tamesna,1
-SKHIRATETEMARA,western_union,Tamesna,7
-MECHRABELKSIRI,western_union,Mechra Bel Ksiri,2
-SIDIKACEM,western_union,Dar Laaslouji,1
-RABAT,western_union,Tamsena,1
-SIDIKACEM,western_union,Bni Malek,1
-SIDIYAHYAZAER,western_union,Sidi Yahya Zaer,1
-RABAT,western_union,Mechra Bel Ksiri,2
-SIDIKACEM,western_union,Mechra Bel Ksiri,10
-ELHAJEB,western_union,Ain Attig,1
-SKHIRATETEMARA,western_union,Ain Attiq,1
-RABATSALEKENITRA,western_union,Mechra Belksiri,2
-SIDIKACEM,western_union,Machraa Belksiri,1
-SIDIKACEM,western_union,Dar Gueddari,1
-TEMARA,western_union,Temara,6
-SKHIRAT,western_union,Skhirat,1
-SKHIRATETEMARA,western_union,Mers El Khier Temara,1
-SKHIRATETEMARA,western_union,Skhirate,4
-TANGERASSILAH,western_union,Assilah,6
-TANGERASSILAH,western_union,Ksar Bjir,1
-SIDIKACEM,western_union,Mechraa Bel Ksiri,2
-RABATSALEKENITRA,western_union,Skhirate,1
-RABAT,western_union,Mechra Belksiri,1
-SKHIRATETEMARA,western_union,Ain Atiq,2
-RABAT,western_union,Ain Atig,1
-NOUIRATE,western_union,Nouirate,1
-SKHIRATETEMARA,western_union,Temera,2
-SIDIKACEM,western_union,Nouirate,1
-AINATTIG,western_union,Ain Attig,1
-SIDIKACEM,western_union,Mechraa Beleksiri,1
-SIDIKACEM,western_union,Mechra Belksiri,1
-SIDIKACEM,western_union,Macraa Belksiri,1
-KENITRA,western_union,Temara,2
-RABAT,western_union,Rabat Temara,2
-RABAT,western_union,Ain Atiq,2
-DRIOUCH,western_union,Temara,1
-SIDISLIMANE,western_union,Sidi Yahya El Gharb,6
-RABAT,western_union,Dar Gueddari,1
-SAFSAF,western_union,Safsaf,1
-SIDIKACEM,western_union,Dar El  Gueddari,1
-LARACHE,western_union,Ksar El Kbir,4
-RABAT,western_union,Oulad Mtaa,1
-TANGERASSILAH,western_union,Ksar Kebir,1
-LARACHE,western_union,El Kasr Lakbir,5
-OUARZAZATE,western_union,Tafetchna,1
-KSARELKEBIR,western_union,Ksar El Kebir,1
-TANGERASSILAH,western_union,Ksar El Kebir,4
-CASABLANCA,western_union,Ksar Elkebir,1
-ELKASRLAKBIR,western_union,El Kasr Lakbir,1
-SKHIRATETEMARA,western_union,Sidi Yahya Zaer,1
-LARACHE,western_union,Lksar Lkbir,1
-RABAT,western_union,Sale El Jadida,1
-SALE,western_union,Sala Al Jadia,1
-TANGERTETOUANALHOCEIMA,western_union,Ksar El Kbir,1
-TANGERASSILAH,western_union,El Kasr Lakbir,2
+TNG,western_union,Beni Makada,1
+KEN,western_union,Sidi Abdelaziz,1
+CAS,western_union,Casblanca,1
+KHE,western_union,Brachoua,1
+TNG,western_union,Hakkama,1
+CAS,western_union,Casabalanca,1
+SIK,western_union,Khenihate,1
+SEF,western_union,Ain Beida,1
+SIK,western_union,Khnichet,2
+KHE,western_union,Khnichet,1
+CAS,western_union,Ain Sebaa,1
+CAS,western_union,Casa Al Ottour,1
+FAH,western_union,Tanger,27
+SIK,western_union,Ouezzane,1
+MOH,western_union,Mohamedia,4
+KHE,western_union,Tiflet,18
+KHE,western_union,Sidi Abderrazzak,1
+TET,western_union,Ouazzane,1
+SIK,western_union,Ouazzane,1
+01,western_union,Ouezzane,1
+SEF,western_union,Tanger,1
+01,western_union,Tanger,10
+TNG,western_union,Ouezzane,2
+CAS,western_union,Ben Slimane,1
+SIL,western_union,Sidi Slimane,37
+DRI,western_union,Mohammedia,2
+DRI,western_union,Tanger,2
+CAS,western_union,Mohammedia,28
+MOH,western_union,Ain Harouda,2
+BER,western_union,Brichka,1
+CAS,western_union,Ain Harrouda,4
+MOH,western_union,Ain Harrouda,3
+RAB,western_union,Tiflet,6
+RAB,western_union,Tifelt,7
+OUJ,western_union,Ain Harrouda,1
+BEM,western_union,Tanger,3
+08,western_union,Tiflet,3
+KHE,western_union,Tifelt,5
+HOC,western_union,Tanger,1
+SAL,western_union,Chellalate,1
+TNG,western_union,Beni Arouss,1
+OUZ,western_union,Asjen,1
+RAB,western_union,Sidi Slimane,4
+TNG,western_union,Telate Bni Youssef,1
+MOH,western_union,Mohamadia,2
+CAS,western_union,Ben Yakhlef,2
+RAB,western_union,Tifelet,1
+CAS,western_union,Sidi Slimane,3
+KEN,western_union,Sidi Slimane,3
+KEN,western_union,Dar Bel Amri,1
+SIK,western_union,Beggara,1
+BES,western_union,Ben Yakhlef,1
+NAD,western_union,Temsamane,1
+TNG,western_union,Gouaret Meharza,1
+MOH,western_union,Mohammadia,4
+NAD,western_union,Had Kourt,1
+BES,western_union,Mohammedia Benslimane,1
+SIK,western_union,Laabyate,1
+FES,western_union,Bni Yakhlef,1
+SIK,western_union,Had Kourt,2
+MOH,western_union,Bni Yakhlef,1
+MOH,western_union,Mohemmadia,1
+KEN,western_union,K�nitra,7
+JRA,western_union,Mechraa Belksiri,2
+RAB,western_union,Temara,24
+CAS,western_union,El Mansouria,1
+RAB,western_union,Ain Aouda,8
+BES,western_union,El Mansouria,1
+SIK,western_union,Al Houafate,1
+CAS,western_union,Bouznika,6
+RAB,western_union,Bouznika,1
+MEK,western_union,Mechra Belksiri,4
+OUJ,western_union,Ain Aouda,2
+OUJ,western_union,Ain El Aouda,3
+CAS,western_union,Beni Yakhlef,1
+RAB,western_union,Had Kourt,1
+SKH,western_union,Ain Aouda,2
+RAB,western_union,Ain El Aouda,2
+SKH,western_union,Ain El Aouda,2
+MOH,western_union,Ben Yakhlef,1
+ESM,western_union,Smara,4
+LAR,western_union,Tattoft,1
+CHT,western_union,Bouznika,2
+SKH,western_union,Skhirat,12
+KHE,western_union,Sidi Allal El Bahraoui,3
+KEN,western_union,Skhirate,1
+RAB,western_union,Skhirat,1
+AZI,western_union,Sidi Allal El Bahraoui,1
+KHE,western_union,Sidi Allal Elbahraoui,1
+KHE,western_union,Sidi Allal Bahraoui,2
+RAB,western_union,Temera,2
+SKH,western_union,El Menzeh,1
+MEK,western_union,El Menzeh,1
+SAL,western_union,Tamesna,1
+SKH,western_union,Tamesna,7
+MEK,western_union,Mechra Bel Ksiri,2
+SIK,western_union,Dar Laaslouji,1
+RAB,western_union,Tamsena,1
+SIK,western_union,Bni Malek,1
+TAZ,western_union,Sidi Yahya Zaer,1
+RAB,western_union,Mechra Bel Ksiri,2
+SIK,western_union,Mechra Bel Ksiri,10
+HAJ,western_union,Ain Attig,1
+SKH,western_union,Ain Attiq,1
+RAB,western_union,Mechra Belksiri,3
+SIK,western_union,Machraa Belksiri,1
+SIK,western_union,Dar Gueddari,1
+ESM,western_union,Temara,6
+SKH,western_union,Mers El Khier Temara,1
+SKH,western_union,Skhirate,4
+TNG,western_union,Assilah,7
+TNG,western_union,Ksar Bjir,1
+SIK,western_union,Mechraa Bel Ksiri,2
+RAB,western_union,Skhirate,1
+SKH,western_union,Ain Atiq,2
+RAB,western_union,Ain Atig,1
+OUA,western_union,Nouirate,1
+SKH,western_union,Temera,2
+SIK,western_union,Nouirate,1
+RAB,western_union,Ain Attig,1
+SIK,western_union,Mechraa Beleksiri,1
+SIK,western_union,Mechra Belksiri,1
+SIK,western_union,Macraa Belksiri,1
+KEN,western_union,Temara,2
+RAB,western_union,Rabat Temara,2
+RAB,western_union,Ain Atiq,2
+DRI,western_union,Temara,1
+SIL,western_union,Sidi Yahya El Gharb,6
+RAB,western_union,Dar Gueddari,1
+FES,western_union,Safsaf,1
+SIK,western_union,Dar El  Gueddari,1
+LAR,western_union,Ksar El Kbir,4
+RAB,western_union,Oulad Mtaa,1
+TNG,western_union,Ksar Kebir,1
+LAR,western_union,El Kasr Lakbir,5
+OUA,western_union,Tafetchna,1
+SAL,western_union,Ksar El Kebir,1
+TNG,western_union,Ksar El Kebir,4
+CAS,western_union,Ksar Elkebir,1
+SAL,western_union,El Kasr Lakbir,1
+SKH,western_union,Sidi Yahya Zaer,1
+LAR,western_union,Lksar Lkbir,1
+RAB,western_union,Sale El Jadida,1
+SAL,western_union,Sala Al Jadia,1
+01,western_union,Ksar El Kbir,1
+TNG,western_union,El Kasr Lakbir,2
 FES,western_union,Imouzzer,1
-SALE,western_union,Sala El Jadida,2
-CASABLANCA,western_union,Harhoura,1
-KENITRA,western_union,Souk Larbaa Du Gharb,1
-LARACHE,western_union,Kser El Kebir,1
-KENITRA,western_union,Arbaoua,1
-ELJADIDA,western_union,Sale El Jadida,1
-ARBAOUA,western_union,Arbaoua,1
-KENITRA,western_union,Souk Larbaa,3
-TETOUAN,western_union,Ksar El Kebir,2
-RABAT,western_union,Sala Al Jadida,1
-RABATSALEKENITRA,western_union,Rabat,6
-RABAT,western_union,Souk Larbaa Du Gharb,1
-RABAT,western_union,Souk Arbaa El Rharb,1
-KENITRA,western_union,Souk Larbaa Lghrb,1
-DRIOUCH,western_union,Rissana,1
-KSARELKBIR,western_union,Ksar El Kbir,1
-TANGERASSILAH,western_union,El Ksar Lakbir,1
-SKHIRATETEMARA,western_union,Harhoura,1
-SALE,western_union,Sala Al Jadida,1
-LARACHE,western_union,Ksar El Kabir,3
-KSARELKEBIR,western_union,Ksar El   Kebir,1
-LARACHE,western_union,Ksar-el-kebir,1
-TANGERASSILAH,western_union,Assila,1
-LALLAYETTO,western_union,Lalla Yetto,1
-RABAT,western_union,Sale,12
-BENIMELLAL,western_union,Oulad Youssef,1
-KENITRA,western_union,Souk Arbaa El Gharb,1
-KENITRA,western_union,Souk Larbaa Lgharb,1
-LARACHE,western_union,Rissana Chamalia,1
-TANGERASSILAH,western_union,Souk Larbaa,1
-SOUKARBAAELRHARB,western_union,Souk Arbaa El Rharb,2
-TETOUAN,western_union,Ksar El K�bir,1
-SALE,western_union,Sale Al Jadida,2
-TANGERASSILAH,western_union,Sidi El Yamani,1
-LARACHE,western_union,Ksarr Kbir,1
-ALHOCEIMA,western_union,Ksar El Kbir,1
-TANGERTETOUANALHOCEIMA,western_union,Ksar El Kebir,1
-ASSILAH,western_union,Assilah,1
-SOUKLARBAAGHARB,western_union,Souk Larbaa Gharb,2
-TANGERTETOUANALHOCEIMA,western_union,Assilah,1
-TANGERTETOUANALHOCEIMA,western_union,Larache,2
-CASABLANCA,western_union,Souk El Arbaa Du Gharb,1
-KENITRA,western_union,Souk El Arba Dugharb,1
-KENITRA,western_union,Souk Larbaa El Gharb,1
-RABAT,western_union,Sale Eljadida,1
-SALE,western_union,Sala Aljadida,1
-SALE,western_union,Sala,1
-DRIOUCH,western_union,Rabat,2
-KENITRA,western_union,Souq Larbaa,1
-SIDISLIMANE,western_union,Sidi Yahya Elgharb,1
-SIDIYAHIAELRHARB,western_union,Sidi Yahia El Rharb,1
-RABAT,western_union,Sidi Yahya El Gharb,2
-KENITRA,western_union,Sidi Yahya El Gharb,1
-DRIOUCH,western_union,Sale,3
-RABAT,western_union,Agdal,1
-RABATSALEKENITRA,western_union,Sidi Yahya El Gharb,1
-SIDISLIMANE,western_union,Sidi Yahia El Gharb,1
-KENITRA,western_union,Ouled Slimane,1
-SALE,western_union,Sale Qaria,1
-RABAT,western_union,Rabat Dar Hadith,1
-DRIOUCH,western_union,Lakhssas,1
-SIDIKACEM,western_union,Sale,1
-RABATSALEKENITRA,western_union,Sale,3
-RABATELGHARB,western_union,Sale,1
-MARRAKECHSAFI,western_union,Sale,1
-KENITRA,western_union,Oulad Chetouane,1
-ZAGORA,western_union,Afra,1
-LALLAMIMOUNA,western_union,Lalla Mimouna,1
-KENITRA,western_union,Lalla Mimouna,5
-SALE,western_union,Salet,1
-KENITRA,western_union,Souk Tlat Gharb,1
-SAFI,western_union,Laaoumra,1
-RABATSALEKENITRA,western_union,Sidi Taibi,1
-LARACHE,western_union,Larach,4
-SIDITAIBI,western_union,Sidi Taibi,1
-SALE,western_union,Laayyada,1
-KENITRA,western_union,Sidi Boubker El Haj,1
-RABAT,western_union,Douar Lahemassiss,1
-LARACHE,western_union,Khemis Sahel,1
-LARACHE,western_union,Ezzouda,1
-RABAT,western_union,Sidi Bouknadel,1
-KENITRA,western_union,Bouknadel,1
-RABAT,western_union,Lalla Mimouna,1
-SALE,western_union,Bouknadel,1
-KENITRA,western_union,Ouled Oujih,1
-KHENIFRA,western_union,K�nitra,1
-KENITRA,western_union,Rabat,1
-KENITRA,western_union,Sidi Ayach,1
-RABAT,western_union,Sidi Taibi,1
-KENITRA,western_union,K�nitra,3
-TANGERASSILAH,western_union,Al Aouamra,1
-TANGERASSILAH,western_union,Al Aaouamra,1
-LARACHE,western_union,Laarache,1
-KENITRA,western_union,Sidi Allal Tazi,5
+SAL,western_union,Sala El Jadida,2
+CAS,western_union,Harhoura,1
+KEN,western_union,Souk Larbaa Du Gharb,1
+LAR,western_union,Kser El Kebir,1
+KEN,western_union,Arbaoua,1
+JDI,western_union,Sale El Jadida,1
+TAR,western_union,Arbaoua,1
+KEN,western_union,Souk Larbaa,3
+TET,western_union,Ksar El Kebir,2
+RAB,western_union,Sala Al Jadida,1
+RAB,western_union,Souk Larbaa Du Gharb,1
+RAB,western_union,Souk Arbaa El Rharb,1
+KEN,western_union,Souk Larbaa Lghrb,1
+DRI,western_union,Rissana,1
+SAL,western_union,Ksar El Kbir,1
+TNG,western_union,El Ksar Lakbir,1
+SKH,western_union,Harhoura,1
+SAL,western_union,Sala Al Jadida,1
+LAR,western_union,Ksar El Kabir,3
+SAL,western_union,Ksar El   Kebir,1
+LAR,western_union,Ksar-el-kebir,1
+TNG,western_union,Assila,1
+SAL,western_union,Lalla Yetto,1
+RAB,western_union,Sale,16
+BEM,western_union,Oulad Youssef,1
+KEN,western_union,Souk Arbaa El Gharb,1
+KEN,western_union,Souk Larbaa Lgharb,1
+LAR,western_union,Rissana Chamalia,1
+TNG,western_union,Souk Larbaa,1
+OUA,western_union,Souk Arbaa El Rharb,2
+TET,western_union,Ksar El K�bir,1
+SAL,western_union,Sale Al Jadida,2
+TNG,western_union,Sidi El Yamani,1
+LAR,western_union,Ksarr Kbir,1
+HOC,western_union,Ksar El Kbir,1
+01,western_union,Ksar El Kebir,1
+OUA,western_union,Souk Larbaa Gharb,2
+01,western_union,Assilah,1
+01,western_union,Larache,2
+CAS,western_union,Souk El Arbaa Du Gharb,1
+KEN,western_union,Souk El Arba Dugharb,1
+KEN,western_union,Souk Larbaa El Gharb,1
+RAB,western_union,Sale Eljadida,1
+SAL,western_union,Sala Aljadida,1
+SAL,western_union,Sala,1
+DRI,western_union,Rabat,2
+KEN,western_union,Souq Larbaa,1
+SIL,western_union,Sidi Yahya Elgharb,1
+HAJ,western_union,Sidi Yahia El Rharb,1
+RAB,western_union,Sidi Yahya El Gharb,3
+KEN,western_union,Sidi Yahya El Gharb,1
+DRI,western_union,Sale,3
+RAB,western_union,Agdal,1
+SIL,western_union,Sidi Yahia El Gharb,1
+KEN,western_union,Ouled Slimane,1
+SAL,western_union,Sale Qaria,1
+RAB,western_union,Rabat Dar Hadith,1
+DRI,western_union,Lakhssas,1
+SIK,western_union,Sale,1
+SAF,western_union,Sale,1
+KEN,western_union,Oulad Chetouane,1
+ZAG,western_union,Afra,1
+MED,western_union,Lalla Mimouna,1
+KEN,western_union,Lalla Mimouna,5
+SAL,western_union,Salet,1
+KEN,western_union,Souk Tlat Gharb,1
+SAF,western_union,Laaoumra,1
+RAB,western_union,Sidi Taibi,2
+LAR,western_union,Larach,4
+SIF,western_union,Sidi Taibi,1
+SAL,western_union,Laayyada,1
+KEN,western_union,Sidi Boubker El Haj,1
+RAB,western_union,Douar Lahemassiss,1
+LAR,western_union,Khemis Sahel,1
+LAR,western_union,Ezzouda,1
+RAB,western_union,Sidi Bouknadel,1
+KEN,western_union,Bouknadel,1
+RAB,western_union,Lalla Mimouna,1
+SAL,western_union,Bouknadel,1
+KEN,western_union,Ouled Oujih,1
+KHN,western_union,K�nitra,1
+KEN,western_union,Rabat,1
+KEN,western_union,Sidi Ayach,1
+TNG,western_union,Al Aouamra,1
+TNG,western_union,Al Aaouamra,1
+LAR,western_union,Laarache,1
+KEN,western_union,Sidi Allal Tazi,5
 UNKNOWN,western_union,Sidi Allal Tazi,1
-TANGERASSILAH,western_union,Larache,2
-TANGER,western_union,Larache,2
-AZILAL,western_union,Ait Blal,1
+TNG,western_union,Larache,4
+AZI,western_union,Ait Blal,1
 FES,western_union,El Menzeh,1
-TETOUAN,western_union,Larache,1
-SIDIIFNI,western_union,Tighirt,2
-AZILAL,western_union,Ait Majdan,1
-AZILAL,western_union,Tanant,1
-AGADIR,western_union,Toundout,1
-ZAGORA,western_union,Agdz (agdez),1
-AZILAL,western_union,Demnate,6
-MARRAKECH,western_union,Demnate,1
-BENIMELLAL,western_union,Demnate,1
-AZILAL,western_union,Demnat,2
-TARFAYA,western_union,Akhfenir,1
-LAAYOUNE,western_union,Akhfenir,2
-MEHDIA,western_union,Mehdia,2
-RABAT,western_union,Mehdia,1
-LAAYOUNE,western_union,Akhefnir Centre,1
-KENITRA,western_union,Dlalha,1
-RABAT,western_union,Moulay Bousselham,1
-TANGERASSILAH,western_union,Moulay Bouselham,1
-BENMANSOUR,western_union,Benmansour,1
-KENITRA,western_union,Ouled Ameur,1
-OUARZAZATE,western_union,Skoura,4
-SIDIKACEM,western_union,Skoura,1
-MARRAKECH,western_union,Bourouta,1
-KELATSRAGHNA,western_union,Kela�t Sraghna,1
-DCHEIRAELJIHADIA,western_union,Dcheira El Jihadia,1
-MARRAKECH,western_union,Assahrij,1
-ASSAHRIJ,western_union,Assahrij,1
-KELAADESSRAGHNA,western_union,El Attaouia,4
-KELAADESSRAGHNA,western_union,Al Attawia,2
-KELAATSRAGHNA,western_union,El Attaouia,1
-MARRAKECH,western_union,El Attaouia,2
-KELAA,western_union,Kelaa,1
-KELAADESSRAGHNA,western_union,El Aataouia,1
-MARRAKECH,western_union,El Kelaa Sraghna,1
-KELAADESSRAGHNA,western_union,Khemis Attaouia,1
-KELAADESSRAGHNA,western_union,Laataouia,1
-MARRAKECHSAFI,western_union,Attaouia,1
-MARRAKECH,western_union,Attaouia,2
-MARRAKECH,western_union,Laattaouia (khemis Attaouia),1
-AZILAL,western_union,Ait Tamlil,1
-MARRAKECH,western_union,Dr Ait Elhabous,1
-AZILAL,western_union,Sidi Yaacoub Fetouaka,1
-MARRAKECH,western_union,Idelsane,1
-CASABLANCASETTAT,western_union,Sidi Bennour,1
-SOUKARBAAGHOUJDAM,western_union,Souk Arbaa Ghoujdam,1
-KELAADESSRAGHNA,western_union,Tamallalt,1
-MARRAKECH,western_union,El Karia Sayedia,1
-KELAADESSRAGHNA,western_union,Laattaouia-zemrane Charqia,1
-AGADIR,western_union,Agadir Bouachiba,1
-DRAATAFILALET,western_union,Ouarzazate,1
-OUARZAZATE,western_union,Ouarzazat,3
-REHAMNA,western_union,Ras Ain Rhamna,1
-SAFI,western_union,Sidi Rahale,1
-AGADIR,western_union,Ouarzazate,1
-OUARZAZATE,western_union,Ourzazate,1
-KELAATSRAGHNA,western_union,Tamellalt,1
-TAMALALT,western_union,Tamalalt,1
-KELAADESSRAGHNA,western_union,Tamellalt,1
-MARRAKECH,western_union,Tamelelt,2
-AGADIR,western_union,Telouet,1
-SETTAT,western_union,Rais El Ain,2
-REHAMNA,western_union,Marrakech,1
-ALHAOUZ,western_union,Souk El Had Zerkten,1
-ALHAOUZ,western_union,Touama,1
-TATA,western_union,Tata,12
-TATA,western_union,Foum Zguid,1
-CASABLANCA,western_union,Ras El Ain,1
-TIGHADOUINE,western_union,Tighadouine,1
-ERRACHIDIA,western_union,Tighadouine,1
-SAFI,western_union,Ras L Ain,1
-ALHAOUZ,western_union,Ait Ourir,9
-ELJADIDA,western_union,Safi,1
-ALHAOUZ,western_union,Telouet,1
-MARRAKECH,western_union,Safi,2
-MARRAKECH,western_union,Ait Ourir,6
-MARRAKECH,western_union,Ait Ourir El Haouz,2
-BOUKHABZA,western_union,Boukhabza,1
-OUARZAZATE,western_union,Amerzgane,1
-REHAMNA,western_union,Sidi Bou Othmane,2
-INEZGANEAITMELLOUL,western_union,Inezgane,10
-TAROUDANNT,western_union,Ouled Berhil,6
-FIGUIG,western_union,Beni Tadjit,1
-ALHAOUZ,western_union,El Haouz,1
-ESSAOUIRA,western_union,Essaouira,48
-TAROUDANNT,western_union,Taroudannt,5
-AITOURIR,western_union,Ait Ourir,1
-MARRAKECH,western_union,Tidili,1
-ALHAOUZ,western_union,Tidili Mesfioua,2
-AGADIR,western_union,Ait Ourir,1
+TET,western_union,Larache,1
+SIF,western_union,Tighirt,2
+AZI,western_union,Ait Majdan,1
+AZI,western_union,Tanant,1
+AGD,western_union,Toundout,1
+ZAG,western_union,Agdz (agdez),1
+AZI,western_union,Demnate,6
+MAR,western_union,Demnate,1
+BEM,western_union,Demnate,1
+AZI,western_union,Demnat,2
+TAF,western_union,Akhfenir,1
+11,western_union,Akhfenir,2
+ERR,western_union,Mehdia,2
+RAB,western_union,Mehdia,1
+11,western_union,Akhefnir Centre,1
+KEN,western_union,Dlalha,1
+RAB,western_union,Moulay Bousselham,1
+TNG,western_union,Moulay Bouselham,1
+SIB,western_union,Benmansour,1
+KEN,western_union,Ouled Ameur,1
+OUA,western_union,Skoura,4
+SIK,western_union,Skoura,1
+MAR,western_union,Bourouta,1
+KES,western_union,Kela�t Sraghna,1
+JDI,western_union,Dcheira El Jihadia,2
+MAR,western_union,Assahrij,1
+SAL,western_union,Assahrij,1
+KES,western_union,El Attaouia,5
+KES,western_union,Al Attawia,2
+MAR,western_union,El Attaouia,2
+KES,western_union,Kelaa,1
+KES,western_union,El Aataouia,1
+MAR,western_union,El Kelaa Sraghna,1
+KES,western_union,Khemis Attaouia,1
+KES,western_union,Laataouia,1
+SAF,western_union,Attaouia,1
+MAR,western_union,Attaouia,2
+MAR,western_union,Laattaouia (khemis Attaouia),1
+AZI,western_union,Ait Tamlil,1
+MAR,western_union,Dr Ait Elhabous,1
+AZI,western_union,Sidi Yaacoub Fetouaka,1
+MAR,western_union,Idelsane,1
+06,western_union,Sidi Bennour,1
+OUJ,western_union,Souk Arbaa Ghoujdam,1
+KES,western_union,Tamallalt,1
+MAR,western_union,El Karia Sayedia,1
+KES,western_union,Laattaouia-zemrane Charqia,1
+AGD,western_union,Agadir Bouachiba,1
+08,western_union,Ouarzazate,1
+OUA,western_union,Ouarzazat,3
+REH,western_union,Ras Ain Rhamna,1
+SAF,western_union,Sidi Rahale,1
+AGD,western_union,Ouarzazate,1
+OUA,western_union,Ourzazate,1
+KES,western_union,Tamellalt,2
+TAT,western_union,Tamalalt,1
+MAR,western_union,Tamelelt,2
+AGD,western_union,Telouet,1
+SET,western_union,Rais El Ain,2
+REH,western_union,Marrakech,1
+HAO,western_union,Souk El Had Zerkten,1
+HAO,western_union,Touama,1
+TAT,western_union,Tata,12
+TAT,western_union,Foum Zguid,1
+CAS,western_union,Ras El Ain,1
+TAO,western_union,Tighadouine,1
+ERR,western_union,Tighadouine,1
+SAF,western_union,Ras L Ain,1
+HAO,western_union,Ait Ourir,9
+JDI,western_union,Safi,1
+HAO,western_union,Telouet,1
+MAR,western_union,Safi,2
+MAR,western_union,Ait Ourir,6
+MAR,western_union,Ait Ourir El Haouz,2
+TAZ,western_union,Boukhabza,1
+OUA,western_union,Amerzgane,1
+REH,western_union,Sidi Bou Othmane,2
+INE,western_union,Inezgane,14
+TAR,western_union,Ouled Berhil,6
+FIG,western_union,Beni Tadjit,1
+ESI,western_union,Essaouira,48
+TAR,western_union,Taroudannt,5
+TAI,western_union,Ait Ourir,1
+MAR,western_union,Tidili,1
+HAO,western_union,Tidili Mesfioua,2
+AGD,western_union,Ait Ourir,1
 UNKNOWN,western_union,Chemaia,1
-MARRAKECH,western_union,Chemaia,1
-YOUSSOUFIA,western_union,Chemaia,4
-MARRAKECH,western_union,Echemmaia,1
-YOUSSOUFIA,western_union,Chemaiya,1
-MARRAKECH,western_union,Oulad Hassoune,1
-OULADHASSOUNE,western_union,Oulad Hassoune,1
-MARRAKECH,western_union,Ouled Hassoune,1
-ALHAOUZ,western_union,Elhaouz,1
-MARRAKECH,western_union,Tamansourt,6
-MARRAKECH,western_union,Tamensourte,1
-MARRAKECH,western_union,Tamansourte,1
-TAMANSOURT,western_union,Tamansourt,1
-AGADIR,western_union,Aguouim,1
-MIDELT,western_union,Agouim,1
-MARRAKECHSAFI,western_union,Harbil,1
-MARRAKECHSAFI,western_union,Marrakech,10
-MARRAKECHSAFI,western_union,Tamansourt,1
-TAZNAKHT,western_union,Taznakht,1
-OUARZAZATE,western_union,Taznakht,3
-MARRAKECH,western_union,Tamnsour,1
-OUARZAZATE,western_union,Taznakhte,1
-MARRAKECH,western_union,Chwiter,1
-MARRAKECH,western_union,Jdour,1
-MARRAKECH,western_union,Ouahat Sidi Brahim,1
-MARRAKECH,western_union,Kettara,2
-YOUSSOUFIA,western_union,Echemmaia,1
-MARRAKECH,western_union,Ras El Aine,1
-RASLAIN,western_union,Ras L'ain,1
-MARRAKECH,western_union,El Aamria,1
-DRIOUCH,western_union,Marrakech,2
-SAFI,western_union,Sebt Gzoula,7
-MARRAKECH,western_union,Marraklech,2
-TANTAN,western_union,Tan Tan,7
-MARRAKECH,western_union,Azzouzia,1
-MARRAKECH,western_union,Marrackech,3
-SAFI,western_union,Sidi Abdellah Ghiat,1
-MARRAKECH,western_union,Marrakech Sud,1
-MARRAKECH,western_union,Marrrakech,1
-SEBTGZOULA,western_union,Sebt Gzoula,1
-MARRAKECH,western_union,Marrkech,1
-MARRAKECH,western_union,Ighir Tirsal,1
-MARRAKECH,western_union,Tassoltante,1
-ALHAOUZ,western_union,Ourika,3
-MARRAKECHSAFI,western_union,Sebt Gzoula,1
-TAROUDANNT,western_union,Oulad Teima,11
-ALHAOUZ,western_union,Tnine Ourika,1
-CASABLANCA,western_union,Ourika,1
-CASABLANCA,western_union,Douar Bouaaza,1
-MARRAKECH,western_union,Mhamid,1
-MARRAKECH,western_union,Tassoultant,1
-MARRAKECH,western_union,Douar Zemrane,1
-MARRAKECH,western_union,00736127h,1
-MARRAKECH,western_union,Dr Oulad Yahya,1
-TASALTANT,western_union,Tasaltant,1
-MARRAKECH,western_union,Tahannaout,1
-MARRAKECH,western_union,Tahanaout,3
-GUELMIM,western_union,Tantan,2
-MARRAKECH,western_union,Tnine Loudaya,1
-MARRAKECH,western_union,Oulad Ben Sbai,1
-MARRAKECH,western_union,Loudaya,2
-TATA,western_union,Tissint,2
-ALHAOUZ,western_union,Tameslohte,1
-MARRAKECH,western_union,Tameslouhte,1
-AGADIR,western_union,Tantan,1
-MARRAKECH,western_union,Tahanaoute El Haouz,1
-MARRAKECH,western_union,Lalla Takerkoust,1
-ALHAOUZ,western_union,Lalla Takerkoust,1
-MARRAKECH,western_union,Immintaniute,1
-ALHAOUZ,western_union,Asni,2
-MARRAKECH,western_union,El Haouz,2
-MARRAKECH,western_union,Asni,1
-ESSAOUIRIAELQADIMA,western_union,Essaouiria El Qadima,1
-MARRAKECH,western_union,Moulay Brahim,1
-ALHAOUZ,western_union,Moulay Brahim,1
-MARRAKECH,western_union,Sidi Chiker,1
-MARRAKECH,western_union,Agafay,1
-CENTREIGHOUD,western_union,Centre Ighoud,1
-YOUSSOUFIA,western_union,Centre Ighoud,1
-ASSAZAG,western_union,Assa   Zag,1
-ALHAOUZ,western_union,Tahannaout,1
-TATA,western_union,Tantan,1
-MARRAKECH,western_union,Lamaachat,1
-MARRAKECH,western_union,Tameslohte,1
-MARRAKECH,western_union,Sid Zouine,1
-TANTAN,western_union,El Ouatia,1
-MARRAKECH,western_union,Stti Fadma,1
-MARRAKECH,western_union,Setti Fadma,1
-ALHAOUZ,western_union,Ouirgane,1
-ESSAOUIRA,western_union,Talmest,1
-AKKAIGHANE,western_union,Akka Ighane,1
-TAROUDANNT,western_union,Aoulouz,8
-CHICHAOUA,western_union,Chichaoua,20
-MARRAKECH,western_union,Jamaat Ishak,1
-ESSAOUIRA,western_union,Sidi Ishak,1
-ESSAOUIRA,western_union,Zaouiat Ben Hmida,1
-ESSAOUIRA,western_union,Akermoud,1
-MARRAKECH,western_union,Essaouira,2
-MARRAKECH,western_union,Birkouate,1
-CHICHAOUA,western_union,Guemassa,1
-MARRAKECH,western_union,Mejjat,2
-ALHAOUZ,western_union,Amizmiz,2
+MAR,western_union,Chemaia,1
+YUS,western_union,Chemaia,4
+MAR,western_union,Echemmaia,1
+YUS,western_union,Chemaiya,1
+MAR,western_union,Oulad Hassoune,1
+HAO,western_union,Oulad Hassoune,1
+MAR,western_union,Ouled Hassoune,1
+HAO,western_union,Elhaouz,1
+MAR,western_union,Tamansourt,6
+MAR,western_union,Tamensourte,1
+MAR,western_union,Tamansourte,1
+TAT,western_union,Tamansourt,1
+AGD,western_union,Aguouim,1
+MID,western_union,Agouim,1
+SAF,western_union,Harbil,1
+SAF,western_union,Marrakech,10
+SAF,western_union,Tamansourt,1
+TAZ,western_union,Taznakht,1
+OUA,western_union,Taznakht,3
+MAR,western_union,Tamnsour,1
+OUA,western_union,Taznakhte,1
+MAR,western_union,Chwiter,1
+MAR,western_union,Jdour,1
+MAR,western_union,Ouahat Sidi Brahim,1
+MAR,western_union,Kettara,2
+YUS,western_union,Echemmaia,1
+MAR,western_union,Ras El Aine,1
+SAF,western_union,Ras L'ain,1
+MAR,western_union,El Aamria,1
+DRI,western_union,Marrakech,2
+SAF,western_union,Sebt Gzoula,8
+MAR,western_union,Marraklech,2
+TAT,western_union,Tan Tan,7
+MAR,western_union,Azzouzia,1
+MAR,western_union,Marrackech,3
+SAF,western_union,Sidi Abdellah Ghiat,1
+MAR,western_union,Marrakech Sud,1
+MAR,western_union,Marrrakech,1
+BOM,western_union,Sebt Gzoula,1
+MAR,western_union,Marrkech,1
+MAR,western_union,Ighir Tirsal,1
+MAR,western_union,Tassoltante,1
+HAO,western_union,Ourika,3
+TAR,western_union,Oulad Teima,11
+HAO,western_union,Tnine Ourika,1
+CAS,western_union,Ourika,1
+CAS,western_union,Douar Bouaaza,1
+MAR,western_union,Mhamid,1
+MAR,western_union,Tassoultant,1
+MAR,western_union,Douar Zemrane,1
+MAR,western_union,00736127h,1
+MAR,western_union,Dr Oulad Yahya,1
+SAL,western_union,Tasaltant,1
+MAR,western_union,Tahannaout,1
+MAR,western_union,Tahanaout,3
+GUE,western_union,Tantan,2
+MAR,western_union,Tnine Loudaya,1
+MAR,western_union,Oulad Ben Sbai,1
+MAR,western_union,Loudaya,2
+TAT,western_union,Tissint,2
+HAO,western_union,Tameslohte,1
+MAR,western_union,Tameslouhte,1
+AGD,western_union,Tantan,1
+MAR,western_union,Tahanaoute El Haouz,1
+MAR,western_union,Lalla Takerkoust,1
+HAO,western_union,Lalla Takerkoust,1
+MAR,western_union,Immintaniute,1
+HAO,western_union,Asni,2
+MAR,western_union,El Haouz,2
+MAR,western_union,Asni,1
+ESI,western_union,Essaouiria El Qadima,1
+MAR,western_union,Moulay Brahim,1
+HAO,western_union,Moulay Brahim,1
+MAR,western_union,Sidi Chiker,1
+MAR,western_union,Agafay,1
+DRI,western_union,Centre Ighoud,1
+YUS,western_union,Centre Ighoud,1
+ASZ,western_union,Assa   Zag,1
+HAO,western_union,Tahannaout,1
+MAR,western_union,Lamaachat,1
+MAR,western_union,Tameslohte,1
+MAR,western_union,Sid Zouine,1
+TAT,western_union,El Ouatia,1
+MAR,western_union,Stti Fadma,1
+MAR,western_union,Setti Fadma,1
+HAO,western_union,Ouirgane,1
+ESI,western_union,Talmest,1
+IFR,western_union,Akka Ighane,1
+TAR,western_union,Aoulouz,8
+CHI,western_union,Chichaoua,20
+MAR,western_union,Jamaat Ishak,1
+ESI,western_union,Sidi Ishak,1
+ESI,western_union,Zaouiat Ben Hmida,1
+ESI,western_union,Akermoud,1
+MAR,western_union,Essaouira,2
+MAR,western_union,Birkouate,1
+CHI,western_union,Guemassa,1
+MAR,western_union,Mejjat,2
+HAO,western_union,Amizmiz,2
 AMIZMIZ,western_union,Amizmiz,1
-MARRAKECH,western_union,Amzmiz,1
-MARRAKECH,western_union,Amizmiz,1
-ALHAOUZ,western_union,Amezmiz,1
-AMEZMIZE,western_union,Amezmize,1
-AGADIR,western_union,Igli,1
-MARRAKECH,western_union,Ouled Mtaa,1
-TAROUDANNT,western_union,Taliouine,3
-ESSAOUIRA,western_union,Taftechet,1
-MARRAKECH,western_union,Tafetachte,1
-AGADIR,western_union,Agadir Melloul,1
-CHICHAOUA,western_union,Sidi El Mokhtar,2
-MARRAKECHSAFI,western_union,Chichaoua,1
-CASABLANCA,western_union,Sidi Mokhtar,1
-CHICHAOUA,western_union,Sidi Mokhtar,1
-TIZGUINE,western_union,Tizguine,1
-OULADBRAHIM,western_union,Oulad Brahim,2
-ADASSIL,western_union,Adassil,1
-ALHAOUZ,western_union,Tahanaout,1
-GUELMIM,western_union,Assa,2
-SAFI,western_union,Meskala,1
-TINGHIR,western_union,Assazag,1
-ASSAZAG,western_union,Assa,1
-CHICHAOUA,western_union,Idouirane,1
-ESSAOUIRA,western_union,Tlate El Henchane,1
-MARRAKECH,western_union,Ounagha,1
-MARRAKECH,western_union,Tlata Hanchane,2
-CASABLANCA,western_union,Ouled Berhil,1
-CHICHAOUA,western_union,Imintanoute,10
-CHICHAOUA,western_union,Imi N Tanoute,1
-MARRAKECH,western_union,Imi-n-tanoute,1
-TAROUDANNT,western_union,Oneine,1
+MAR,western_union,Amzmiz,1
+MAR,western_union,Amizmiz,1
+HAO,western_union,Amezmiz,1
+OUZ,western_union,Amezmize,1
+AGD,western_union,Igli,1
+MAR,western_union,Ouled Mtaa,1
+TAR,western_union,Taliouine,3
+ESI,western_union,Taftechet,1
+MAR,western_union,Tafetachte,1
+AGD,western_union,Agadir Melloul,1
+CHI,western_union,Sidi El Mokhtar,2
+SAF,western_union,Chichaoua,1
+CAS,western_union,Sidi Mokhtar,1
+CHI,western_union,Sidi Mokhtar,1
+FIG,western_union,Tizguine,1
+LAR,western_union,Oulad Brahim,2
+TNG,western_union,Adassil,1
+HAO,western_union,Tahanaout,1
+GUE,western_union,Assa,2
+SAF,western_union,Meskala,1
+TIN,western_union,Assazag,1
+ASZ,western_union,Assa,1
+CHI,western_union,Idouirane,1
+ESI,western_union,Tlate El Henchane,1
+MAR,western_union,Ounagha,1
+MAR,western_union,Tlata Hanchane,2
+CAS,western_union,Ouled Berhil,1
+CHI,western_union,Imintanoute,10
+CHI,western_union,Imi N Tanoute,1
+MAR,western_union,Imi-n-tanoute,1
+TAR,western_union,Oneine,1
 MEJJI,western_union,Mejji,1
-MARRAKECH,western_union,Mzouda,1
-CHICHAOUA,western_union,Mzouda,1
-MARRAKECH,western_union,Chichaoua,1
-TAROUDANNT,western_union,Taliouin,1
-KORIMATE,western_union,Korimate,1
-CENTRECOMKORIMATE,western_union,Centre Com Korimate,1
-TIZNIT,western_union,Tata,1
-TAROUDANNT,western_union,Loulija,1
-OULEDBERHIL,western_union,Ouled Berhil,1
-TAROUDANNT,western_union,Oulad Berhil,6
-TAROUDANNT,western_union,Old Berhil,1
-ESSAOUIRA,western_union,Smimou,2
-TAROUDANNT,western_union,Tlat Lmnabha,1
-AGADIR,western_union,Oulad Berhil,1
-TATA,western_union,Ait Ouabelli,1
-IMINTANOUTE,western_union,Taouloukoult,1
-IMINTANOUTE,western_union,Imintanoute,1
-TAROUDANNT,western_union,Igherm,2
-TAROUDANT,western_union,Taroudant,10
+MAR,western_union,Mzouda,1
+CHI,western_union,Mzouda,1
+MAR,western_union,Chichaoua,1
+TAR,western_union,Taliouin,1
+KHO,western_union,Korimate,1
+RAB,western_union,Centre Com Korimate,1
+TIZ,western_union,Tata,1
+TAR,western_union,Loulija,1
+BRR,western_union,Ouled Berhil,1
+TAR,western_union,Oulad Berhil,6
+TAR,western_union,Old Berhil,1
+ESI,western_union,Smimou,2
+TAR,western_union,Tlat Lmnabha,1
+AGD,western_union,Oulad Berhil,1
+TAT,western_union,Ait Ouabelli,1
+TAO,western_union,Taouloukoult,1
+TAO,western_union,Imintanoute,1
+TAR,western_union,Igherm,2
 UNKNOWN,western_union,Guelmim,1
-TAROUDANNT,western_union,Imoulass,1
-TAROUDANNT,western_union,Arazane,1
-ESSEMARA,western_union,Es-semara,1
-TAROUDANNT,western_union,Souk Larbaa Magnoun,1
-TATA,western_union,Fam El Hisn,1
-AGADIR,western_union,Tarhjijt,1
-GUELMIM,western_union,Taghjijte,1
-SOUSSMASSA,western_union,Taroudant,1
-TATA,western_union,Issafen,1
-TIZNIT,western_union,Tfraoute,1
-MARRAKECHSAFI,western_union,Essaouira,1
-ESSAOUIRA,western_union,Tamanar,2
-TATA,western_union,Tamanart,1
-TAMANART,western_union,Tamanart,1
-AGADIR,western_union,Arazane,1
-TAROUDANNT,western_union,Ait Iaaza,1
-AGADIR,western_union,Imsouane,1
-IMSOUANE,western_union,Imsouane,1
-TAROUDANNT,western_union,Freija,2
-TAROUDANNT,western_union,Ait Aiaaza,1
-AITIAAZA,western_union,Ait Iaaza,1
-TAROUDANNT,western_union,Taroudante,6
-TAROUDANNT,western_union,Tioute,1
-AGADIR,western_union,Guelmim,1
-GUELMIMOUEDNOUN,western_union,Guelmim,1
-CHICHAOUA,western_union,Imintanout,1
-CHICHAOUA,western_union,Immintanoute,1
-TATA,western_union,Akka,2
-MARRAKECHSAFI,western_union,Imintanoute,1
-GUELMIM,western_union,Bouizakarn,1
-TAROUDANNT,western_union,Ouled Tarna,1
-GUELMIM,western_union,Bouizakarne,4
-TAROUDANNT,western_union,Tazmourte,1
-TAROUDANNT,western_union,Sebt El Guerdane,1
-TAROUDANTE,western_union,Taroudante,1
-TIZNIT,western_union,Tafraout,4
-TAROUDANNT,western_union,Oulad Teima-lamhadi,1
-TAROUDANT,western_union,Old Teima,1
-TAROUDANNT,western_union,Sebt El Gordane,2
-TAROUDANNT,western_union,Sebt Elgoradn,1
-SIDIIFNI,western_union,Mirleft,2
-SIDIIFNI,western_union,Tioughza,1
-AGADIR,western_union,Sidi Moussa El Hamri,1
-TAROUDANNT,western_union,Sidi Moussa Lhamri,1
-AGADIR,western_union,Ait Erkha,1
-TIZNIT,western_union,Ait Erkha,1
-TAROUDANNT,western_union,Eddir,1
-SIDIIFNI,western_union,Lakhssas,2
-TIZNIT,western_union,Ibder,1
-SIDIIFNI,western_union,Lakhsas,1
-TAROUDANNT,western_union,Ouled Teima,16
-AGADIR,western_union,Issen,1
-TAROUDANT,western_union,Ouled Teima,1
-CHTOUKAAITBAHA,western_union,Ida Ougnidif,1
-AGADIR,western_union,Immiouddar,1
-TIZNIT,western_union,Amskroud,1
-AGADIR,western_union,Sidi Ifni,1
-TAROUDANNT,western_union,Machraa Al Ain,1
-GUELMIM,western_union,Ifrane Atlas Saghir,1
-OULEDTAIMA,western_union,Ouled Taima,2
-AGADIR,western_union,Ouled Teima,1
-OULADTEIMA,western_union,Oulad Teima,1
-SOUSSMASSA,western_union,Oulad Teima,1
-TAROUDANNT,western_union,Ouled Taima,3
-AGADIR,western_union,Taghazout,1
-TAROUDANNT,western_union,Old Teima,1
-AGADIR,western_union,Aourir,1
+TAR,western_union,Imoulass,1
+TAR,western_union,Arazane,1
+ESM,western_union,Es-semara,1
+TAR,western_union,Souk Larbaa Magnoun,1
+TAT,western_union,Fam El Hisn,1
+AGD,western_union,Tarhjijt,1
+GUE,western_union,Taghjijte,1
+09,western_union,Taroudant,1
+TAT,western_union,Issafen,1
+TIZ,western_union,Tfraoute,1
+SAF,western_union,Essaouira,1
+ESI,western_union,Tamanar,2
+TAT,western_union,Tamanart,2
+AGD,western_union,Arazane,1
+TAR,western_union,Ait Iaaza,1
+AGD,western_union,Imsouane,1
+SIL,western_union,Imsouane,1
+TAR,western_union,Freija,2
+TAR,western_union,Ait Aiaaza,1
+TAT,western_union,Ait Iaaza,1
+TAR,western_union,Taroudante,7
+TAR,western_union,Tioute,1
+AGD,western_union,Guelmim,1
+CHI,western_union,Imintanout,1
+CHI,western_union,Immintanoute,1
+TAT,western_union,Akka,2
+SAF,western_union,Imintanoute,1
+GUE,western_union,Bouizakarn,1
+TAR,western_union,Ouled Tarna,1
+GUE,western_union,Bouizakarne,4
+TAR,western_union,Tazmourte,1
+TAR,western_union,Sebt El Guerdane,1
+TIZ,western_union,Tafraout,4
+TAR,western_union,Oulad Teima-lamhadi,1
+TAR,western_union,Old Teima,2
+TAR,western_union,Sebt El Gordane,2
+TAR,western_union,Sebt Elgoradn,1
+SIF,western_union,Mirleft,2
+SIF,western_union,Tioughza,1
+AGD,western_union,Sidi Moussa El Hamri,1
+TAR,western_union,Sidi Moussa Lhamri,1
+AGD,western_union,Ait Erkha,1
+TIZ,western_union,Ait Erkha,1
+TAR,western_union,Eddir,1
+SIF,western_union,Lakhssas,2
+TIZ,western_union,Ibder,1
+SIF,western_union,Lakhsas,1
+TAR,western_union,Ouled Teima,17
+AGD,western_union,Issen,1
+CHT,western_union,Ida Ougnidif,1
+AGD,western_union,Immiouddar,1
+TIZ,western_union,Amskroud,1
+AGD,western_union,Sidi Ifni,1
+TAR,western_union,Machraa Al Ain,1
+GUE,western_union,Ifrane Atlas Saghir,1
+BOM,western_union,Ouled Taima,2
+AGD,western_union,Ouled Teima,1
+BOM,western_union,Oulad Teima,1
+09,western_union,Oulad Teima,1
+TAR,western_union,Ouled Taima,3
+AGD,western_union,Taghazout,1
+AGD,western_union,Aourir,1
 AINSEDDAQ,western_union,Ain Seddaq,1
-TAROUDANNT,western_union,Ain Seddaq,1
-LARACHE,western_union,Lakssiba Ahl Rmel,1
-TADOUARTE,western_union,Tadouarte,1
-AGADIR,western_union,Ait Baha,2
-TINGHIR,western_union,Ait Moussa,1
-CASABLANCA,western_union,Ouled Jerrar,1
-DRIOUCH,western_union,Ouled Dahou,1
-TIZNIT,western_union,Tighmi,1
-AGADIR,western_union,Lagfifat,1
-AGADIR,western_union,Gfifat,1
-TIZNIT,western_union,Bounaamane,1
-AOURIR,western_union,Aourir,1
-CHTOUKAAITBAHA,western_union,Chetouka Ait Baha,1
-TAROUDANNT,western_union,Tagadirt,1
-AGADIR,western_union,Anzi,1
-SOUSSMASSA,western_union,Agadir,1
-AGADIR,western_union,Bouargane,1
-AGADIR,western_union,Drarga,3
-AGADIR,western_union,Sebt El Guerdane,1
-CHTOUKAAITBAHA,western_union,Agadir,1
-SOUSSMASSA,western_union,Tiznit,2
-INEZGANEAITMELLOUL,western_union,Temssia,1
-AGADIR,western_union,Inezgane,2
-AGADIR,western_union,Temsia,1
-AGADIR,western_union,Ighrem,1
-TIZNIT,western_union,Anzi,1
-BIOUGRA,western_union,Biougra,3
-AGADIR,western_union,Dragra,1
-AGADIR,western_union,Tikiouine,4
-AITMELLOUL,western_union,Ait Melloul,4
-DRIOUCH,western_union,Agadir,1
-AGADIR,western_union,Tikiouin,1
-AGADIR,western_union,Ait Melloul,10
-AGADIR,western_union,Dcheira,1
-INEZGANEAITMELLOUL,western_union,Dcheira El-jihadia,1
-INEZGANE,western_union,Inezgane,3
-INEZGANEAITMELLOUL,western_union,Aitmelloul,1
-INZGANE,western_union,Inzgane,1
-DCHEIRA,western_union,Dcheira,1
-ELJADIDA,western_union,Dcheira El Jihadia,1
-ELJADIDA,western_union,Dechira,1
-INEZGANEAITMELLOUL,western_union,Dcheira El Jihadia,1
-INEZGANEAITMELLOU,western_union,Dcheira El Jihadia,1
-INEZGANEAITMELLOUL,western_union,Inzgane,5
-TIZNIT,western_union,Inezgane,1
-INZEGANE,western_union,Inzegane,1
-TIZNIT,western_union,Ait Melloul,1
-CASABLANCA,western_union,Inzgane,1
-INEZGANEAITMELLOUL,western_union,Inezegane,1
-KELAADESSRAGHNA,western_union,El Kliaa,1
-TAROUDANNT,western_union,Inezgane,1
-AGADIR,western_union,Lqliaa,2
-QLIAA,western_union,Qliaa,1
-INEZGANEAITMELLOUL,western_union,Qliaa,1
-LQLIAA,western_union,Lqliaa,1
-INEZGANE,western_union,Ait Melloul,1
-INEZGANEAITMELLOUL,western_union,Lqliaa,1
-AGADIR,western_union,Qliaa,1
-AITMELLOUL,western_union,Inezgane,1
-DRIOUCH,western_union,El Kliaa,1
-CASABLANCA,western_union,Talainte,1
-INEZGANEAITMELLOU,western_union,Ait Melloul,1
-ELKHERBAESSAFA,western_union,El Kherba Essafa,1
-AGADIR,western_union,Taroudant,1
-INEZGANEAITMELLOUL,western_union,Leqliaa,1
-INEZGANEAITMELLOUL,western_union,El Kliaa,1
-SOUSSMASSA,western_union,Ait Melloul,1
-AGADIR,western_union,Leqliaa,1
-TIZNIT,western_union,Tafraant,1
-SIDIBIBI,western_union,Sidi Bibi,1
-CHTOUKAAITBAHA,western_union,Sidi Bibi,5
-AGADIR,western_union,Taddart,1
-SOUSSMASSA,western_union,Taddart,1
-TIZNIT,western_union,Route De Tiznit,1
-AGADIR,western_union,Arbaa Ait Boutayeb,1
+TAR,western_union,Ain Seddaq,1
+LAR,western_union,Lakssiba Ahl Rmel,1
+TAO,western_union,Tadouarte,1
+AGD,western_union,Ait Baha,2
+TIN,western_union,Ait Moussa,1
+CAS,western_union,Ouled Jerrar,1
+DRI,western_union,Ouled Dahou,1
+TIZ,western_union,Tighmi,1
+AGD,western_union,Lagfifat,1
+AGD,western_union,Gfifat,1
+TIZ,western_union,Bounaamane,1
+TAI,western_union,Aourir,1
+CHT,western_union,Chetouka Ait Baha,1
+TAR,western_union,Tagadirt,1
+AGD,western_union,Anzi,1
+09,western_union,Agadir,1
+AGD,western_union,Bouargane,1
+AGD,western_union,Drarga,3
+AGD,western_union,Sebt El Guerdane,1
+CHT,western_union,Agadir,1
+09,western_union,Tiznit,2
+INE,western_union,Temssia,1
+AGD,western_union,Inezgane,2
+AGD,western_union,Temsia,1
+AGD,western_union,Ighrem,1
+TIZ,western_union,Anzi,1
+MED,western_union,Biougra,3
+AGD,western_union,Dragra,1
+AGD,western_union,Tikiouine,4
+DRI,western_union,Agadir,1
+AGD,western_union,Tikiouin,1
+AGD,western_union,Ait Melloul,10
+AGD,western_union,Dcheira,1
+INE,western_union,Dcheira El-jihadia,1
+INE,western_union,Aitmelloul,1
+INE,western_union,Inzgane,6
+KHN,western_union,Dcheira,1
+JDI,western_union,Dechira,1
+INE,western_union,Dcheira El Jihadia,2
+TIZ,western_union,Inezgane,1
+TIZ,western_union,Ait Melloul,1
+CAS,western_union,Inzgane,1
+INE,western_union,Inezegane,1
+KES,western_union,El Kliaa,1
+TAR,western_union,Inezgane,1
+AGD,western_union,Lqliaa,2
+BES,western_union,Qliaa,1
+INE,western_union,Qliaa,1
+BEM,western_union,Lqliaa,1
+INE,western_union,Lqliaa,1
+AGD,western_union,Qliaa,1
+DRI,western_union,El Kliaa,1
+CAS,western_union,Talainte,1
+SAF,western_union,El Kherba Essafa,1
+AGD,western_union,Taroudant,1
+INE,western_union,Leqliaa,1
+INE,western_union,El Kliaa,1
+09,western_union,Ait Melloul,1
+AGD,western_union,Leqliaa,1
+TIZ,western_union,Tafraant,1
+SIF,western_union,Sidi Bibi,1
+CHT,western_union,Sidi Bibi,5
+AGD,western_union,Taddart,1
+09,western_union,Taddart,1
+TIZ,western_union,Route De Tiznit,1
+AGD,western_union,Arbaa Ait Boutayeb,1
 FES,western_union,Ait Boutayeb,1
-CHTOUKAAITBAHA,western_union,Tin Mansour,2
-CHTOUKAAITBAHA,western_union,Tifnit,1
-CHTOUKAAITBAHA,western_union,Ait Amira,10
-CHTOUKAAITBAHA,western_union,Khemiss Ait Amira,1
-FQUIHBENSALAH,western_union,Ait Baha,1
-AGADIR,western_union,Biougra,1
-AGADIR,western_union,Ait Milk,1
-CHTOUKAAITBAHA,western_union,Chtoukaait Baha,1
-AGADIR,western_union,Drayd,1
-INEZGANEAITMELLOU,western_union,Sidi Bibi,1
-LAAYOUNE,western_union,Laayoune Port,1
-LAAYOUNE,western_union,Laayoune El Marsa,1
-LAAYOUNE,western_union,El Marsa,1
-DRIOUCH,western_union,Laayoune,1
-LAAYOUNESAKIAELHAMRA,western_union,Laayoune,1
-LAAYOUNE,western_union,Laayoun,1
-LAAYOUNE,western_union,El Ayoun,1
-ESSEMARA,western_union,Es Semara,3
-ESSEMARA,western_union,Es Smara,1
-ESSEMARA,western_union,Semara,2
-CHEFCHAOUEN,western_union,Essmara,2
-ESSEMARA,western_union,Essmara,2
-CHEFCHAOUEN,western_union,Es-semara,1
-CASABLANCA,western_union,Es-semara,1
-TINGHIR,western_union,Kalaat M Gouna,1
-TAROUDANNT,western_union,Argana,1
-TAROUDANNT,western_union,Issen,1
-ALHAOUZ,western_union,Tamesloht,1
-CHICHAOUA,western_union,Arbaa Douirane,1
-ALHAOUZ,western_union,Lalla Takerkouste,1
-TAROUDANNT,western_union,Assaki,1
-ALHAOUZ,western_union,Aghmat,1
-ALHAOUZ,western_union,Imlil,1
-TINGHIR,western_union,Nait Atta,1
-KELAATSRAGHNA,western_union,Kelaat Sraghna,2
-TANGERTETOUANALHOCEIMA,western_union,Chefchaouen,1
-INEZGANE,western_union,Dcheira,1
-MARRAKECH,western_union,Talmest,1
+CHT,western_union,Tin Mansour,2
+CHT,western_union,Tifnit,1
+CHT,western_union,Ait Amira,10
+CHT,western_union,Khemiss Ait Amira,1
+FQH,western_union,Ait Baha,1
+AGD,western_union,Biougra,1
+AGD,western_union,Ait Milk,1
+CHT,western_union,Chtoukaait Baha,1
+AGD,western_union,Drayd,1
+INE,western_union,Sidi Bibi,1
+11,western_union,Laayoune Port,1
+11,western_union,Laayoune El Marsa,1
+11,western_union,El Marsa,1
+DRI,western_union,Laayoune,1
+11,western_union,Laayoun,1
+11,western_union,El Ayoun,1
+ESM,western_union,Es Semara,3
+ESM,western_union,Es Smara,1
+ESM,western_union,Semara,2
+CHE,western_union,Essmara,2
+ESM,western_union,Essmara,2
+CHE,western_union,Es-semara,1
+CAS,western_union,Es-semara,1
+TIN,western_union,Kalaat M Gouna,1
+TAR,western_union,Argana,1
+TAR,western_union,Issen,1
+HAO,western_union,Tamesloht,1
+CHI,western_union,Arbaa Douirane,1
+HAO,western_union,Lalla Takerkouste,1
+TAR,western_union,Assaki,1
+HAO,western_union,Aghmat,1
+HAO,western_union,Imlil,1
+TIN,western_union,Nait Atta,1
+01,western_union,Chefchaouen,1
+MAR,western_union,Talmest,1

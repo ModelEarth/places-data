@@ -418,121 +418,121 @@ UNKNOWN,alamo,Sendai Shi,1
 14,ashley_furniture,Yokohama,1
 23,ashley_furniture,Miyoshi,1
 28,ashley_furniture,Kobe,1
-HOKKAIDO,audi,Sapporo,5
-HOKKAIDO,audi,Hokuto,1
-HOKKAIDO,audi,Asahikawa,1
-HOKKAIDO,audi,Kushiro,1
-HOKKAIDO,audi,Obihiro,1
-HOKKAIDO,audi,Kitami,1
-AOMORI,audi,Aomori,2
-AOMORI,audi,Hachinohe,1
-IWATE,audi,Morioka,1
-MIYAGI,audi,Sendai,3
-AKITA,audi,Akita,2
-YAMAGATA,audi,Yamagata,2
-FUKUSHIMA,audi,Koriyama,1
-IBARAKI,audi,Mito,2
-IBARAKI,audi,Tsukuba,2
-TOCHIGI,audi,Utsunomiya,2
-GUNMA,audi,Ohta,1
-GUNMA,audi,Takasaki,2
-SAITAMA,audi,Saitama,4
-SAITAMA,audi,Saitama City,2
-SAITAMA,audi,Tokorozawa,1
-SAITAMA,audi,Kawagoe,1
-TOKYO,audi,Urayasu,1
-CHIBA,audi,Ichikawa,1
-CHIBA,audi,Nagareyama,1
-CHIBA,audi,Chiba,3
-CHIBA,audi,Kashiwa,2
-TOKYO,audi,Setagaya,2
-TOKYO,audi,Suginami,1
-TOKYO,audi,Minato,1
-TOKYO,audi,Meguro,1
-TOKYO,audi,Koto,3
-TOKYO,audi,Edogawa,1
-TOKYO,audi,Toshima,1
-TOKYO,audi,Chofu,2
-TOKYO,audi,Hino,1
-TOKYO,audi,Kodaira,1
-SAITAMA,audi,Adachi,1
-SAITAMA,audi,Adachi-ku,1
-KANAGAWA,audi,Shinagawa,1
-SAITAMA,audi,Nrima,1
-SAITAMA,audi,Nerima,1
-TOKYO,audi,Tachikawa,1
-TOKYO,audi,Chiyoda,1
-KANAGAWA,audi,Yokohama,6
-TOKYO,audi,Yokohama,2
-TOKYO,audi,Yamato,1
-KANAGAWA,audi,Hiratsuka,1
-TOKYO,audi,Sagamihara,2
-TOKYO,audi,Kawasaki,1
-NIIGATA,audi,Niigata,1
-NIIGATA,audi,Nagaoka,1
-TOYAMA,audi,Toyama,2
-ISHIKAWA,audi,Kanazawa,2
-FUKUI,audi,Fukui,1
-YAMANASHI,audi,Kai,1
-NAGANO,audi,Nagano,2
-NAGANO,audi,Tomi,1
-NAGANO,audi,Shiojiri,1
-NAGANO,audi,Shioziri,1
-GIFU,audi,Gifu,2
-GIFU,audi,Takayama,1
-GIFU,audi,Ogaki,1
-GIFU,audi,Tajimi,2
-SHIZUOKA,audi,Shizuoka,3
-SHIZUOKA,audi,Hamamatsu,2
-SHIZUOKA,audi,Numazu,1
-AICHI,audi,Nagoya,6
-AICHI,audi,Okazaki,1
-AICHI,audi,Toyohashi,2
-AICHI,audi,Nagakute,1
-AICHI,audi,Ichinomiya,1
-AICHI,audi,Kariya,2
+01,audi,Sapporo,5
+01,audi,Hokuto,1
+01,audi,Asahikawa,1
+01,audi,Kushiro,1
+01,audi,Obihiro,1
+01,audi,Kitami,1
+02,audi,Aomori,2
+02,audi,Hachinohe,1
+03,audi,Morioka,1
+04,audi,Sendai,3
+05,audi,Akita,2
+06,audi,Yamagata,2
+07,audi,Koriyama,1
+08,audi,Mito,2
+08,audi,Tsukuba,2
+09,audi,Utsunomiya,2
+10,audi,Ohta,1
+10,audi,Takasaki,2
+11,audi,Saitama,4
+11,audi,Saitama City,2
+11,audi,Tokorozawa,1
+11,audi,Kawagoe,1
+13,audi,Urayasu,1
+12,audi,Ichikawa,1
+12,audi,Nagareyama,1
+12,audi,Chiba,3
+12,audi,Kashiwa,2
+13,audi,Setagaya,2
+13,audi,Suginami,1
+13,audi,Minato,1
+13,audi,Meguro,1
+13,audi,Koto,3
+13,audi,Edogawa,1
+13,audi,Toshima,1
+13,audi,Chofu,2
+13,audi,Hino,1
+13,audi,Kodaira,1
+11,audi,Adachi,1
+11,audi,Adachi-ku,1
+14,audi,Shinagawa,1
+11,audi,Nrima,1
+11,audi,Nerima,1
+13,audi,Tachikawa,1
+13,audi,Chiyoda,1
+14,audi,Yokohama,6
+13,audi,Yokohama,2
+13,audi,Yamato,1
+14,audi,Hiratsuka,1
+13,audi,Sagamihara,2
+13,audi,Kawasaki,1
+15,audi,Niigata,1
+15,audi,Nagaoka,1
+16,audi,Toyama,2
+17,audi,Kanazawa,2
+18,audi,Fukui,1
+19,audi,Kai,1
+20,audi,Nagano,2
+20,audi,Tomi,1
+20,audi,Shiojiri,1
+20,audi,Shioziri,1
+21,audi,Gifu,2
+21,audi,Takayama,1
+21,audi,Ogaki,1
+21,audi,Tajimi,2
+22,audi,Shizuoka,3
+22,audi,Hamamatsu,2
+22,audi,Numazu,1
+23,audi,Nagoya,6
+23,audi,Okazaki,1
+23,audi,Toyohashi,2
+23,audi,Nagakute,1
+23,audi,Ichinomiya,1
+23,audi,Kariya,2
 MIE,audi,Yokkaichi,1
 MIE,audi,Tsu,1
-SHIGAPREFECTURE,audi,Otsu,1
-SHIGAPREFECTURE,audi,Hikone,1
-SHIGAPREFECTURE,audi,Ritto,1
-KYOTO,audi,Kyoto,3
-OSAKA,audi,Osaka,3
-OSAKA,audi,Hirakata,1
-OSAKA,audi,Minoh,2
-OSAKA,audi,Sakai,2
-OSAKA,audi,Ibaraki,2
-OSAKA,audi,Higashi Osaka,2
-OSAKA,audi,Izumisano,2
-HYOGO,audi,Kobe,3
-HYOGO,audi,Nishinomiya,2
-HYOGO,audi,Himeji,2
-HYOGO,audi,Takarazuka,1
-NARA,audi,Nara,2
-WAKAYAMA,audi,Wakayama,1
-SHIMANE,audi,Matsue,1
-TOTTORI,audi,Tottori,1
-TOTTORI,audi,Yonago,1
-OKAYAMA,audi,Okayama,2
-OKAYAMA,audi,Kurashiki,1
-HIROSHIMA,audi,Hiroshima,3
-HIROSHIMA,audi,Fukuyama,1
-TOKUSHIMA,audi,Tokushima,2
-KAGAWA,audi,Takamatsu,1
-KAGAWA,audi,Taktamatsu,1
-EHIME,audi,Matsuyama,1
-FUKUOKA,audi,Fukuoka,4
-FUKUOKA,audi,Fukuoka-shi,1
-FUKUOKA,audi,Kurume,1
-FUKUOKA,audi,Kitakyushu,2
-SAGAPREFECTURE,audi,Saga,1
-NAGASAKI,audi,Isahaya,2
-NAGASAKI,audi,Sasebo-shi,1
-KUMAMOTO,audi,Kumamoto,1
-OITA,audi,Oita,2
-MIYAZAKI,audi,Miyazaki,1
-KAGOSHIMA,audi,Kagoshima,1
-YAMAGUCHI,audi,Yamaguchi,1
+25,audi,Otsu,1
+25,audi,Hikone,1
+25,audi,Ritto,1
+26,audi,Kyoto,3
+27,audi,Osaka,3
+27,audi,Hirakata,1
+27,audi,Minoh,2
+27,audi,Sakai,2
+27,audi,Ibaraki,2
+27,audi,Higashi Osaka,2
+27,audi,Izumisano,2
+28,audi,Kobe,3
+28,audi,Nishinomiya,2
+28,audi,Himeji,2
+28,audi,Takarazuka,1
+29,audi,Nara,2
+30,audi,Wakayama,1
+32,audi,Matsue,1
+31,audi,Tottori,1
+31,audi,Yonago,1
+33,audi,Okayama,2
+33,audi,Kurashiki,1
+34,audi,Hiroshima,3
+34,audi,Fukuyama,1
+36,audi,Tokushima,2
+37,audi,Takamatsu,1
+37,audi,Taktamatsu,1
+38,audi,Matsuyama,1
+40,audi,Fukuoka,4
+40,audi,Fukuoka-shi,1
+40,audi,Kurume,1
+40,audi,Kitakyushu,2
+41,audi,Saga,1
+42,audi,Isahaya,2
+42,audi,Sasebo-shi,1
+43,audi,Kumamoto,1
+05,audi,Oita,2
+45,audi,Miyazaki,1
+46,audi,Kagoshima,1
+35,audi,Yamaguchi,1
 11,aveda,埼玉県さいたま市,1
 14,aveda,神奈川県横浜市,1
 13,aveda,東京都武蔵村山市,1
@@ -541,28 +541,28 @@ YAMAGUCHI,audi,Yamaguchi,1
 27,aveda,大阪府堺市,1
 22,aveda,静岡県沼津市,1
 13,aveda,武蔵野市,1
-TOKYO,avis,Tokyo,1
-AICHI,avis,Tokoname City,1
-SHIMONOGOU,avis,Iwanuma City,1
+13,avis,Tokyo,1
+23,avis,Tokoname City,1
+32,avis,Iwanuma City,1
 JYONISHIKITAKUSAPPOROCITY,avis,Sapporo,1
-FUKUOKA,avis,Fukuoka,5
-NAGASAKI,avis,Nagasaki,1
-OITA,avis,Oita,2
-TOKYONARITA,avis,Tokyo Narita,1
-OMURA,avis,Omura,1
-MIYAZAKI,avis,Miyazaki,1
-MIYAZAKICITY,avis,Miyazaki City,1
+40,avis,Fukuoka,5
+42,avis,Nagasaki,1
+05,avis,Oita,2
+13,avis,Tokyo Narita,1
+02,avis,Omura,1
+45,avis,Miyazaki,1
+45,avis,Miyazaki City,1
 HAKATAKU,avis,Fukuoka,3
 KIKUCHIGUN,avis,Kikuchi-Gun,1
 KOKURAMINAMIKU,avis,Kitakyushu,1
-KITAKYUSHU,avis,Kitakyushu,1
-KAGOSHIMA,avis,Kagoshima,1
-KIRISHIMACITY,avis,Kirishima City,1
-KUMAMOTO,avis,Kumamoto,1
-SAGACITY,avis,Saga City,2
+13,avis,Kitakyushu,1
+46,avis,Kagoshima,1
+34,avis,Kirishima City,1
+43,avis,Kumamoto,1
+41,avis,Saga City,2
 CHITOSECITYHOKKAIDO,avis,Chitose City,1
-IZUMISANOCITY,avis,Izumisano city,1
-TOYONAKACITY,avis,Osaka,1
+13,avis,Izumisano city,1
+13,avis,Osaka,1
 TOMIGUSUKUCITY,avis,Okinawa,1
 HIGASHIYODOGAWAKU,avis,Osaka,1
 UNKNOWN,birkenstock,博多区 福岡市 福岡市,1
@@ -576,285 +576,284 @@ UNKNOWN,birkenstock,玉川 世田谷区 世田谷区,1
 東京都,birkenstock,渋谷区,1
 UNKNOWN,birkenstock,辻堂神台 藤沢市 藤沢市,1
 UNKNOWN,bmw_group,"Suminoe-Ku, Osaka City",1
-KANAGAWA,bmw_group,"Yokohama-city,",9
-SAITAMA,bmw_group,"Koshigaya-city,",2
-OKINAWA,bmw_group,"Urasoe-city,",1
-TOKYO,bmw_group,Hachioji-city,1
-AICHI,bmw_group,"Okazaki-city,",4
-OSAKA,bmw_group,"Sakai-city,",2
-AOMORI,bmw_group,"Hachinohe-city,",2
-NAGASAKI,bmw_group,"Isahaya-city,",1
-NAGASAKI,bmw_group,"Sasebo-city,",1
-HOKKAIDO,bmw_group,"Sapporo-city,",8
-KANAGAWA,bmw_group,"Atsugi-city,",2
-KANAGAWA,bmw_group,Odawara-city,1
-TOYAMA,bmw_group,Toyama-City,1
-KAGAWA,bmw_group,Takamatsu-city,1
-AICHI,bmw_group,"Ichinomiya-city,",3
-TOKYO,bmw_group,"Toshima-ku,",1
-TOKYO,bmw_group,"Suginami-ku,",3
-AICHI,bmw_group,"Nagoya-city,",13
-AICHI,bmw_group,"Komaki-city,",2
-AICHI,bmw_group,"Kasugai-city,",2
-KYOTO,bmw_group,"Joyo-city,",1
-KYOTO,bmw_group,"Kyoto-city,",4
-OSAKA,bmw_group,Hirakata-city,2
-HIROSHIMA,bmw_group,"Hiroshima-city,",4
-AKITA,bmw_group,"Akita-City,",1
-SAITAMA,bmw_group,"Kawagoe-city,",2
-SAITAMA,bmw_group,Saitama-city,2
-KOCHI,bmw_group,"Kochi-city,",2
-IBARAKI,bmw_group,Moriya-city,2
-CHIBA,bmw_group,Chiba-shi,1
-CHIBA,bmw_group,Chiba-city,3
-IBARAKI,bmw_group,Mito-city,2
-KANAGAWA,bmw_group,"Sagamihara-city,",4
-YAMANASHI,bmw_group,"Kofu-city,",2
-TOTTORI,bmw_group,"Yonago-city,",1
-TOTTORI,bmw_group,"Tottori-city,",1
-TOKYO,bmw_group,Adachi-ku,1
-MIYAGI,bmw_group,Sendai-shi,1
-MIYAGI,bmw_group,"Sendai-city,",5
-SHIZUOKA,bmw_group,"Hamamatsu-city,",7
-OKAYAMA,bmw_group,"Okayama-city,",2
-CHIBA,bmw_group,Matsudo-city,1
-TOKYO,bmw_group,Koto-ku,4
-TOKYO,bmw_group,Minato-ku,3
-TOKYO,bmw_group,Meguro-ku,1
-AKITA,bmw_group,Akita City,1
-TOKYO,bmw_group,"Machida-city,",3
-TOCHIGI,bmw_group,"Nasu-Shiobaha-city,",1
-HYOGO,bmw_group,"Kakogawa-city,",1
-AOMORI,bmw_group,Aomori-city,1
-OSAKA,bmw_group,"Osaka-city,",8
-FUKUOKA,bmw_group,"Kitakyusyu-city,",1
-SHIGA,bmw_group,Otsu-city,1
-KYOTO,bmw_group,Kyoto-city,2
-HOKKAIDO,bmw_group,Hakodate-city,1
-OSAKA,bmw_group,Sakai-city,2
-KANAGAWA,bmw_group,"Kawasaki-city,",3
-AICHI,bmw_group,Toyohashi-city,1
-TOKYO,bmw_group,"Higashiyamato-city,",1
-EHIME,bmw_group,"Matsuyama-city,",3
-HOKKAIDO,bmw_group,"Kushiro-city,",1
-HOKKAIDO,bmw_group,"Obihiro-city,",1
-AICHI,bmw_group,"Nagakute-city,",2
-GIFU,bmw_group,"Ogaki-city,",1
-KANAGAWA,bmw_group,"Fujisawa-city,",3
-SHIZUOKA,bmw_group,Shizuoka-shi,1
-NIIGATA,bmw_group,Nagaoka City,1
-AICHI,bmw_group,"Kariya-city,",2
-AOMORI,bmw_group,"Aomori-city,",1
-NIIGATA,bmw_group,"Niigata-city,",3
-HOKKAIDO,bmw_group,"Kitami-city,",1
-KANAGAWA,bmw_group,"Hiratsuka-city,",2
-CHIBA,bmw_group,Ichikawa-city,2
-CHIBA,bmw_group,Yachiyo-City,1
-KAGOSHIMA,bmw_group,Kagoshima-city,2
-GUNMA,bmw_group,Ora-gun,1
-SHIZUOKA,bmw_group,"Numazu-city,",1
-HIROSHIMA,bmw_group,"Fukuyama-city,",1
-ISHIKAWA,bmw_group,"Nonoichi-city,",3
-AKITA,bmw_group,"Akita-city,",2
-SAITAMA,bmw_group,"Warabi-city,",1
+14,bmw_group,"Yokohama-city,",9
+11,bmw_group,"Koshigaya-city,",2
+47,bmw_group,"Urasoe-city,",1
+13,bmw_group,Hachioji-city,1
+23,bmw_group,"Okazaki-city,",4
+27,bmw_group,"Sakai-city,",2
+02,bmw_group,"Hachinohe-city,",2
+42,bmw_group,"Isahaya-city,",1
+42,bmw_group,"Sasebo-city,",1
+01,bmw_group,"Sapporo-city,",8
+14,bmw_group,"Atsugi-city,",2
+14,bmw_group,Odawara-city,1
+16,bmw_group,Toyama-City,1
+37,bmw_group,Takamatsu-city,1
+23,bmw_group,"Ichinomiya-city,",3
+13,bmw_group,"Toshima-ku,",1
+13,bmw_group,"Suginami-ku,",3
+23,bmw_group,"Nagoya-city,",13
+23,bmw_group,"Komaki-city,",2
+23,bmw_group,"Kasugai-city,",2
+26,bmw_group,"Joyo-city,",1
+26,bmw_group,"Kyoto-city,",4
+27,bmw_group,Hirakata-city,2
+34,bmw_group,"Hiroshima-city,",4
+05,bmw_group,"Akita-City,",1
+11,bmw_group,"Kawagoe-city,",2
+11,bmw_group,Saitama-city,2
+39,bmw_group,"Kochi-city,",2
+08,bmw_group,Moriya-city,2
+12,bmw_group,Chiba-shi,1
+12,bmw_group,Chiba-city,3
+08,bmw_group,Mito-city,2
+14,bmw_group,"Sagamihara-city,",4
+19,bmw_group,"Kofu-city,",2
+31,bmw_group,"Yonago-city,",1
+31,bmw_group,"Tottori-city,",1
+13,bmw_group,Adachi-ku,1
+04,bmw_group,Sendai-shi,1
+04,bmw_group,"Sendai-city,",5
+22,bmw_group,"Hamamatsu-city,",7
+33,bmw_group,"Okayama-city,",2
+12,bmw_group,Matsudo-city,1
+13,bmw_group,Koto-ku,4
+13,bmw_group,Minato-ku,3
+13,bmw_group,Meguro-ku,1
+05,bmw_group,Akita City,1
+13,bmw_group,"Machida-city,",3
+09,bmw_group,"Nasu-Shiobaha-city,",1
+28,bmw_group,"Kakogawa-city,",1
+02,bmw_group,Aomori-city,1
+27,bmw_group,"Osaka-city,",8
+40,bmw_group,"Kitakyusyu-city,",1
+25,bmw_group,Otsu-city,1
+26,bmw_group,Kyoto-city,2
+01,bmw_group,Hakodate-city,1
+27,bmw_group,Sakai-city,2
+14,bmw_group,"Kawasaki-city,",3
+23,bmw_group,Toyohashi-city,1
+13,bmw_group,"Higashiyamato-city,",1
+38,bmw_group,"Matsuyama-city,",3
+01,bmw_group,"Kushiro-city,",1
+01,bmw_group,"Obihiro-city,",1
+23,bmw_group,"Nagakute-city,",2
+21,bmw_group,"Ogaki-city,",1
+14,bmw_group,"Fujisawa-city,",3
+22,bmw_group,Shizuoka-shi,1
+15,bmw_group,Nagaoka City,1
+23,bmw_group,"Kariya-city,",2
+02,bmw_group,"Aomori-city,",1
+15,bmw_group,"Niigata-city,",3
+01,bmw_group,"Kitami-city,",1
+14,bmw_group,"Hiratsuka-city,",2
+12,bmw_group,Ichikawa-city,2
+12,bmw_group,Yachiyo-City,1
+46,bmw_group,Kagoshima-city,2
+10,bmw_group,Ora-gun,1
+22,bmw_group,"Numazu-city,",1
+34,bmw_group,"Fukuyama-city,",1
+17,bmw_group,"Nonoichi-city,",3
+05,bmw_group,"Akita-city,",2
+11,bmw_group,"Warabi-city,",1
 MIE,bmw_group,"Suzuka-city,",1
 MIE,bmw_group,"Tsu-city,",2
-YAMAGATA,bmw_group,Tsuruoka-city,1
-NAGANO,bmw_group,"Nagano-city,",2
-IBARAKI,bmw_group,"Tsukuba-city,",1
-IWATE,bmw_group,"Mizusawa-ku, Ousyu-city,",1
-TOKYO,bmw_group,"Fuchu-city,",2
-KUMAMOTO,bmw_group,"Kumamoto-city,",4
-SHIGA,bmw_group,"Otsu-city,",2
-SHIMANE,bmw_group,"Matsue-city,",1
-TOKYO,bmw_group,"Edogawa-ku,",1
-SAGA,bmw_group,"Tosu-city,",1
-NARA,bmw_group,"Nara-city,",2
-GUNMA,bmw_group,Maebashi-city,1
-CHIBA,bmw_group,Funabashi-city,1
-GIFU,bmw_group,"Gifu-city,",2
-TOKYO,bmw_group,Chuo-ku,1
+06,bmw_group,Tsuruoka-city,1
+20,bmw_group,"Nagano-city,",2
+08,bmw_group,"Tsukuba-city,",1
+03,bmw_group,"Mizusawa-ku, Ousyu-city,",1
+13,bmw_group,"Fuchu-city,",2
+43,bmw_group,"Kumamoto-city,",4
+25,bmw_group,"Otsu-city,",2
+32,bmw_group,"Matsue-city,",1
+13,bmw_group,"Edogawa-ku,",1
+41,bmw_group,"Tosu-city,",1
+29,bmw_group,"Nara-city,",2
+10,bmw_group,Maebashi-city,1
+12,bmw_group,Funabashi-city,1
+21,bmw_group,"Gifu-city,",2
+13,bmw_group,Chuo-ku,1
 MIE,bmw_group,"Yokkaichi-city,",2
-FUKUOKA,bmw_group,"Fukuoka-city,",7
-GUNMA,bmw_group,"Takasaki-city,",3
-HOKKAIDO,bmw_group,Sapporo-city,2
-TOCHIGI,bmw_group,"Oyama-city,",2
-TOCHIGI,bmw_group,"Kanuma-city,",1
-HYOGO,bmw_group,"Kobe-city,",8
-HYOGO,bmw_group,"Himeji-city,",3
-OSAKA,bmw_group,"Suita-city,",2
-OSAKA,bmw_group,"Osaka city,",1
-FUKUOKA,bmw_group,"Kokurakita-ku, Kitakyushu-city,",1
-FUKUOKA,bmw_group,"Kitakyushu-city,",1
+40,bmw_group,"Fukuoka-city,",7
+10,bmw_group,"Takasaki-city,",3
+01,bmw_group,Sapporo-city,2
+09,bmw_group,"Oyama-city,",2
+09,bmw_group,"Kanuma-city,",1
+28,bmw_group,"Kobe-city,",8
+28,bmw_group,"Himeji-city,",3
+27,bmw_group,"Suita-city,",2
+27,bmw_group,"Osaka city,",1
+40,bmw_group,"Kokurakita-ku, Kitakyushu-city,",1
+40,bmw_group,"Kitakyushu-city,",1
 MIE,bmw_group,Suzuka-shi,1
-WAKAYAMA,bmw_group,"Wakayama-city,",1
-SHIGA,bmw_group,"Ritto-city,",2
-KAGOSHIMA,bmw_group,"Kagoshima-city,",2
-CHIBA,bmw_group,"Ichikawa-city,",1
-TOKYO,bmw_group,"Minato-ku,",1
-TOKYO,bmw_group,Shinagawa-ku,1
-TOCHIGI,bmw_group,"Utsunomiya-city,",3
-OSAKA,bmw_group,"Kadoma-city,",1
-OSAKA,bmw_group,"Minoo-city,",3
-HYOGO,bmw_group,"Takarazuka-city,",2
-YAMAGUCHI,bmw_group,"Shunan-city,",1
-YAMAGUCHI,bmw_group,Yamaguchi-city,1
-KANAGAWA,bmw_group,Yokohama-shi,1
-CHIBA,bmw_group,Nagareyama-city,1
-HOKKAIDO,bmw_group,"Asahikawa-city,",1
-AICHI,bmw_group,Toyota-city,1
-IWATE,bmw_group,Morioka-city,1
-IBARAKI,bmw_group,Tsuchiura-city,1
-NAGANO,bmw_group,Nagano-shi,1
-GIFU,bmw_group,Gifu-city,1
+30,bmw_group,"Wakayama-city,",1
+25,bmw_group,"Ritto-city,",2
+46,bmw_group,"Kagoshima-city,",2
+12,bmw_group,"Ichikawa-city,",1
+13,bmw_group,"Minato-ku,",1
+13,bmw_group,Shinagawa-ku,1
+09,bmw_group,"Utsunomiya-city,",3
+27,bmw_group,"Kadoma-city,",1
+27,bmw_group,"Minoo-city,",3
+28,bmw_group,"Takarazuka-city,",2
+35,bmw_group,"Shunan-city,",1
+35,bmw_group,Yamaguchi-city,1
+14,bmw_group,Yokohama-shi,1
+12,bmw_group,Nagareyama-city,1
+01,bmw_group,"Asahikawa-city,",1
+23,bmw_group,Toyota-city,1
+03,bmw_group,Morioka-city,1
+08,bmw_group,Tsuchiura-city,1
+20,bmw_group,Nagano-shi,1
+21,bmw_group,Gifu-city,1
 UNKNOWN,bmw_group,Tokyo,1
-OSAKA,bmw_group,Senboku-gun,1
-KANAGAWA,bmw_group,Fujisawa city,1
-TOKUSHIMA,bmw_group,Tokushima-city,1
-OKAYAMA,bmw_group,"Kurashiki-city,",1
-YAMAGUCHI,bmw_group,"Shimonoseki-city,",1
-SAITAMA,bmw_group,"Saitama-city,",2
-SAITAMA,bmw_group,"Tsurugashima-city,",1
-SAITAMA,bmw_group,"Kumagaya-city,",2
-IWATE,bmw_group,"Morioka-city,",2
-TOKYO,bmw_group,"Hachioji-city,",1
-OKAYAMA,bmw_group,Okayama-city,1
-AICHIKEN,bmw_group,Nagoya-shi,1
-SHIZUOKA,bmw_group,"Fuji-city,",2
-SHIZUOKA,bmw_group,"Shizuoka-city,",3
-YAMAGUCHI,bmw_group,"Yamaguchi-city,",1
-HIROSHIMA,bmw_group,Hiroshima-city,2
-OKAYAMA,bmw_group,"Okayama-shi,",1
-SAITAMA,bmw_group,"Tokorozawa-city,",1
-SAITAMA,bmw_group,"Toda-city,",1
-SAITAMA,bmw_group,Kawaguchi-city,2
-NAGANO,bmw_group,"Matsumoto-city,",2
-CHIBA,bmw_group,Narita-city,1
-TOKYO,bmw_group,"Kunitachi-city,",2
-MIYAGI,bmw_group,"Taihaku-ku, Sendai-city",1
-OSAKA,bmw_group,"Higashi-Osaka-city,",1
-OSAKA,bmw_group,"Higashiosaka-city,",1
-TOKUSHIMA,bmw_group,"Tokushima-city,",2
-CHIBA,bmw_group,"Funabashi-city,",1
-TOKYO,bmw_group,Ota-ku,3
-OITA,bmw_group,"Oita-city,",2
-OSAKA,bmw_group,"Takatsuki-city,",1
-OSAKA,bmw_group,Osaka-city,1
-FUKUOKA,bmw_group,"Kurume-city,",3
-TOKYO,bmw_group,Shinagwa-ku,1
-TOKYO,bmw_group,Setagaya-ku,2
-TOKYO,bmw_group,"Setagaya-ku,",4
-OITA,bmw_group,Oita-city,1
-FUKUOKA,bmw_group,Fukuoka-shi,1
-TOKYO,bmw_group,Kita-ku,1
+27,bmw_group,Senboku-gun,1
+14,bmw_group,Fujisawa city,1
+36,bmw_group,Tokushima-city,1
+33,bmw_group,"Kurashiki-city,",1
+35,bmw_group,"Shimonoseki-city,",1
+11,bmw_group,"Saitama-city,",2
+11,bmw_group,"Tsurugashima-city,",1
+11,bmw_group,"Kumagaya-city,",2
+03,bmw_group,"Morioka-city,",2
+13,bmw_group,"Hachioji-city,",1
+33,bmw_group,Okayama-city,1
+23,bmw_group,Nagoya-shi,2
+22,bmw_group,"Fuji-city,",2
+22,bmw_group,"Shizuoka-city,",3
+35,bmw_group,"Yamaguchi-city,",1
+34,bmw_group,Hiroshima-city,2
+33,bmw_group,"Okayama-shi,",1
+11,bmw_group,"Tokorozawa-city,",1
+11,bmw_group,"Toda-city,",1
+11,bmw_group,Kawaguchi-city,2
+20,bmw_group,"Matsumoto-city,",2
+12,bmw_group,Narita-city,1
+13,bmw_group,"Kunitachi-city,",2
+04,bmw_group,"Taihaku-ku, Sendai-city",1
+27,bmw_group,"Higashi-Osaka-city,",1
+27,bmw_group,"Higashiosaka-city,",1
+36,bmw_group,"Tokushima-city,",2
+12,bmw_group,"Funabashi-city,",1
+13,bmw_group,Ota-ku,3
+05,bmw_group,"Oita-city,",2
+27,bmw_group,"Takatsuki-city,",1
+27,bmw_group,Osaka-city,1
+40,bmw_group,"Kurume-city,",3
+13,bmw_group,Shinagwa-ku,1
+13,bmw_group,Setagaya-ku,2
+13,bmw_group,"Setagaya-ku,",4
+05,bmw_group,Oita-city,1
+40,bmw_group,Fukuoka-shi,1
+13,bmw_group,Kita-ku,1
 MIE,bmw_group,"Ise-city,",1
-CHIBA,bmw_group,"Chiba-city,",1
-TOKYO,bmw_group,"Komae-city,",1
-SHIGA,bmw_group,"Higashi-Omi-city,",1
-ISHIKAWA,bmw_group,Nonoichi-shi,1
-KANAGAWA,bmw_group,Yokohama-city,2
-TOKYO,bmw_group,"Higashikurume-city,",1
-TOKYO,bmw_group,"Kodaira-city,",1
-AOMORI,bmw_group,"Hirosaki-city,",1
-NIIGATA,bmw_group,"Nagaoka-city,",1
-TOKYO,bmw_group,"Nerima-ku,",2
-KANAGAWA,bmw_group,Hiratsuka-city,1
-KANAGAWA,bmw_group,"Yamato-city,",1
-KANAGAWA,bmw_group,"Yakohama-city,",1
-HYOGO,bmw_group,"Nishinomiya-city,",3
-MIYAZAKI,bmw_group,"Miyazaki-city,",2
-GIFU,bmw_group,Ogaki-city,1
-SHIZUOKA,bmw_group,"Yaizu-city,",1
-OKAYAMA,bmw_group,"Okayama-City,",1
-YAMAGUCHI,bmw_group,"Kudamatsu-city,",1
-FUKUOKA,bmw_group,Kita-kyushu-city,1
-SAITAMA,bmw_group,"Kawaguchi-city,",1
-YAMAGATA,bmw_group,"Yamagata-city,",1
-CHIBA,bmw_group,"Narita-city,",1
-EHIME,bmw_group,Matsuyama-city,1
-HYOGO,bmw_group,"Amagasaki-city,",2
-FUKUSIMA,bmw_group,"Iwaki-city,",1
-TOKYO,bmw_group,Shibuya-ku,1
-TOYAMA,bmw_group,Toyama-city,1
-GUNMA,bmw_group,"Maebashi-city,",1
-HOKKAIDO,bmw_group,Asahikawa-city,1
-AICHI,bmw_group,Nagoya-shi,1
-GUNMA,bmw_group,"Ota-city,",1
-TOKYO,bmw_group,"Chofu-city,",1
-HYOGO,bmw_group,Amagasaki-city,1
-FUKUSHIMA,bmw_group,"Koriyama-city,",1
-JAPAN,bmw_group,"Nishi-ku, Osaka City",1
-SHIZUOKA,bmw_group,Hamamatsu-city,1
-JAPAN,bmw_group,Tokyo,1
-SAITAMA,bmw_group,"Ageo-city,",1
-FUKUOKA,bmw_group,Fukuoka-city,2
-TOKYO,bmw_group,"Higashi-Kurume-city,",1
-NIIGATA,bmw_group,"Jyoetsu-city,",1
-TOKYO,bmw_group,Toshima-Ku,1
-GIFU,bmw_group,"Tajimi-city,",2
-GIFU,bmw_group,"Hashima-gun,",1
-OKINAWA,bmw_group,Naha-city,1
-TOYAMA,bmw_group,"Toyama-city,",2
-FUKUI,bmw_group,"Fukui-city,",1
-KUMAMOTO,bmw_group,"Kikuchi-gun,",1
-SAITAMA,bmw_group,Koshigaya-city,1
-SAGA,bmw_group,"Saga-city,",1
-SHIZUOKA,bmw_group,"Sunto-gun,",1
-CHIBA,bmw_group,Urayasu-city,1
-TOKYO,bmw_group,"Ota-ku,",1
-HYOGO,bmw_group,Kobe-city,1
-HYOGO,bmw_group,"Ashiya-city,",1
-NAGASAKI,bmw_group,Nishi-Sonogi-gun,1
-AICHI,bmw_group,Nagoya-City,1
-NAGANO,bmw_group,Shiojiri-city,1
-AICHI,bmw_group,"Owariasahi-city,",1
-TOKYO,bmw_group,Suginami-ku,1
-IBARAKI,bmw_group,"Tsuchiura-city,",1
-KAGAWA,bmw_group,"Takamatsu-city,",2
-TOKYO,bmw_group,"Adachi-ku,",1
-AICHI,bmw_group,Nagoya-city,1
-AICHI,bmw_group,"Toyohashi-city,",1
-CHIBA,bmw_group,Kashiwa-city,1
-KANAGAWA,bmw_group,"Kanagawa-ku, Yokohama-City,",1
-SAITAMA,bmw_group,"Kasukabe-city,",1
-GUNMA,bmw_group,Takasaki-city,1
-NIIGATA,bmw_group,Niigata-city,1
-NIIGATA,bmw_group,Jyoetsu-city,1
-OSAKA,bmw_group,"Kaizuka-city,",1
-HYOGO,bmw_group,Himeji-city,1
-FUKUSHIMA,bmw_group,Fukushima-city,1
-TOKYO,bmw_group,"Shinjuku-ku,",1
-OSAKA,bmw_group,Ibaraki-shi,1
-KANAGAWA,bmw_group,"Yokosuka-city,",1
-TOKYO,bmw_group,"Nakano-ku,",1
-FUKUOKA,bmw_group,Kasuya-gun,1
-SAITAMA,bmw_group,Kawagoe-shi,1
-TOKYO,bmw_group,Fuchu-city,1
-SAITAMA,bmw_group,"Soka-city,",1
-NAGANO,bmw_group,"Ueda-city,",1
-TOCHIGI,bmw_group,Utsunomiya-shi,1
-AICHI,bmw_group,"Naka-ku, Nagoya-city,",1
-KANAGAWA,bmw_group,Sagamihara-shi,1
+12,bmw_group,"Chiba-city,",1
+13,bmw_group,"Komae-city,",1
+25,bmw_group,"Higashi-Omi-city,",1
+17,bmw_group,Nonoichi-shi,1
+14,bmw_group,Yokohama-city,2
+13,bmw_group,"Higashikurume-city,",1
+13,bmw_group,"Kodaira-city,",1
+02,bmw_group,"Hirosaki-city,",1
+15,bmw_group,"Nagaoka-city,",1
+13,bmw_group,"Nerima-ku,",2
+14,bmw_group,Hiratsuka-city,1
+14,bmw_group,"Yamato-city,",1
+14,bmw_group,"Yakohama-city,",1
+28,bmw_group,"Nishinomiya-city,",3
+45,bmw_group,"Miyazaki-city,",2
+21,bmw_group,Ogaki-city,1
+22,bmw_group,"Yaizu-city,",1
+33,bmw_group,"Okayama-City,",1
+35,bmw_group,"Kudamatsu-city,",1
+40,bmw_group,Kita-kyushu-city,1
+11,bmw_group,"Kawaguchi-city,",1
+06,bmw_group,"Yamagata-city,",1
+12,bmw_group,"Narita-city,",1
+38,bmw_group,Matsuyama-city,1
+28,bmw_group,"Amagasaki-city,",2
+07,bmw_group,"Iwaki-city,",1
+13,bmw_group,Shibuya-ku,1
+16,bmw_group,Toyama-city,1
+10,bmw_group,"Maebashi-city,",1
+01,bmw_group,Asahikawa-city,1
+10,bmw_group,"Ota-city,",1
+13,bmw_group,"Chofu-city,",1
+28,bmw_group,Amagasaki-city,1
+07,bmw_group,"Koriyama-city,",1
+20,bmw_group,"Nishi-ku, Osaka City",1
+22,bmw_group,Hamamatsu-city,1
+20,bmw_group,Tokyo,1
+11,bmw_group,"Ageo-city,",1
+40,bmw_group,Fukuoka-city,2
+13,bmw_group,"Higashi-Kurume-city,",1
+15,bmw_group,"Jyoetsu-city,",1
+13,bmw_group,Toshima-Ku,1
+21,bmw_group,"Tajimi-city,",2
+21,bmw_group,"Hashima-gun,",1
+47,bmw_group,Naha-city,1
+16,bmw_group,"Toyama-city,",2
+18,bmw_group,"Fukui-city,",1
+43,bmw_group,"Kikuchi-gun,",1
+11,bmw_group,Koshigaya-city,1
+41,bmw_group,"Saga-city,",1
+22,bmw_group,"Sunto-gun,",1
+12,bmw_group,Urayasu-city,1
+13,bmw_group,"Ota-ku,",1
+28,bmw_group,Kobe-city,1
+28,bmw_group,"Ashiya-city,",1
+42,bmw_group,Nishi-Sonogi-gun,1
+23,bmw_group,Nagoya-City,1
+20,bmw_group,Shiojiri-city,1
+23,bmw_group,"Owariasahi-city,",1
+13,bmw_group,Suginami-ku,1
+08,bmw_group,"Tsuchiura-city,",1
+37,bmw_group,"Takamatsu-city,",2
+13,bmw_group,"Adachi-ku,",1
+23,bmw_group,Nagoya-city,1
+23,bmw_group,"Toyohashi-city,",1
+12,bmw_group,Kashiwa-city,1
+14,bmw_group,"Kanagawa-ku, Yokohama-City,",1
+11,bmw_group,"Kasukabe-city,",1
+10,bmw_group,Takasaki-city,1
+15,bmw_group,Niigata-city,1
+15,bmw_group,Jyoetsu-city,1
+27,bmw_group,"Kaizuka-city,",1
+28,bmw_group,Himeji-city,1
+07,bmw_group,Fukushima-city,1
+13,bmw_group,"Shinjuku-ku,",1
+27,bmw_group,Ibaraki-shi,1
+14,bmw_group,"Yokosuka-city,",1
+13,bmw_group,"Nakano-ku,",1
+40,bmw_group,Kasuya-gun,1
+11,bmw_group,Kawagoe-shi,1
+13,bmw_group,Fuchu-city,1
+11,bmw_group,"Soka-city,",1
+20,bmw_group,"Ueda-city,",1
+09,bmw_group,Utsunomiya-shi,1
+23,bmw_group,"Naka-ku, Nagoya-city,",1
+14,bmw_group,Sagamihara-shi,1
 UNKNOWN,bmw_group,Fukuoka,1
-TOKYO,bmw_group,"Siginami-ku,",1
-TOKYO,botteg_aveneta,Tokyo,15
-EHIME,botteg_aveneta,Matsuyama,1
-OSAKA,botteg_aveneta,Osaka,8
-NIIGATA,botteg_aveneta,Niigata,1
-KUMAMOTO,botteg_aveneta,Kumamoto,1
-AICHI,botteg_aveneta,Nagoya,4
-HIROSHIMA,botteg_aveneta,Hiroshima,1
-KANAGAWA,botteg_aveneta,Yokohama,3
-KYOTO,botteg_aveneta,Kyoto,3
-HOKKAIDO,botteg_aveneta,Sapporo,1
-CHIBA,botteg_aveneta,Chiba,1
-FUKUOKA,botteg_aveneta,Fukuoka,1
-FUKUOKA,botteg_aveneta,Kitakyushu,1
-ISHIKAWA,botteg_aveneta,Kanazawa,1
-KAGAWA,botteg_aveneta,Takamatsu,1
-HYOGO,botteg_aveneta,Kobe,2
-MIYAGI,botteg_aveneta,Sendai,1
-TOKYO,brewdog,unknown,1
+13,bmw_group,"Siginami-ku,",1
+13,botteg_aveneta,Tokyo,15
+38,botteg_aveneta,Matsuyama,1
+27,botteg_aveneta,Osaka,8
+15,botteg_aveneta,Niigata,1
+43,botteg_aveneta,Kumamoto,1
+23,botteg_aveneta,Nagoya,4
+34,botteg_aveneta,Hiroshima,1
+14,botteg_aveneta,Yokohama,3
+26,botteg_aveneta,Kyoto,3
+01,botteg_aveneta,Sapporo,1
+12,botteg_aveneta,Chiba,1
+40,botteg_aveneta,Fukuoka,1
+40,botteg_aveneta,Kitakyushu,1
+17,botteg_aveneta,Kanazawa,1
+37,botteg_aveneta,Takamatsu,1
+28,botteg_aveneta,Kobe,2
+04,botteg_aveneta,Sendai,1
+13,brewdog,unknown,1
 UNKNOWN,carhartt_wip,Fukuoka,1
 UNKNOWN,carhartt_wip,Hiroshima,1
 UNKNOWN,carhartt_wip,Kyoto,1
@@ -1033,13 +1032,13 @@ UNKNOWN,goldsgym,"Kobe-city, Hyogo",1
 UNKNOWN,goldsgym,"Toshima-ku, Tokyo",1
 UNKNOWN,goldsgym,"Koto-ku, Tokyo",1
 UNKNOWN,goldsgym,"Ichikawa-city, Chiba",1
-TOKYO,google_offices,unknown,2
-TÔKYÔTOKYO,g_star_raw,TOKYO,4
-ÔSAKAOSAKA,g_star_raw,OSAKA,3
-SAITAMA,g_star_raw,MISATO,1
-AITIAICHI,g_star_raw,NAGOYA,2
-KANAGAWA,g_star_raw,YOKOHAMA,1
-HYÔGOHYOGO,g_star_raw,KOBE,1
+13,google_offices,unknown,2
+13,g_star_raw,TOKYO,4
+27,g_star_raw,OSAKA,3
+11,g_star_raw,MISATO,1
+23,g_star_raw,NAGOYA,2
+14,g_star_raw,YOKOHAMA,1
+13,g_star_raw,KOBE,1
 UNKNOWN,g_star_raw,SAPPORO,1
 HUKUOKAFUKUOKA,g_star_raw,FUKUOKA,1
 UNKNOWN,g_star_raw,KYOTO,1
@@ -1125,10 +1124,10 @@ UNKNOWN,hm,Aichi,2
 UNKNOWN,hm,Uki,1
 UNKNOWN,hm,Ikebukuro,1
 UNKNOWN,hm,Takamatsu,1
-MIYAGI,hm,Ishinomaki,1
-OSAKA,hooters,unknown,1
-AICHI,hooters,unknown,1
-TOKYO,hooters,unknown,1
+04,hm,Ishinomaki,1
+27,hooters,unknown,1
+23,hooters,unknown,1
+13,hooters,unknown,1
 01,hugo_boss,Hokkaido,2
 45,hugo_boss,Miyagi,1
 17,hugo_boss,Ishikawa,1
@@ -1169,11 +1168,11 @@ UNKNOWN,ikea,愛知県長久手市,1
 UNKNOWN,ikea,大阪府大阪市,1
 UNKNOWN,ikea,兵庫県神戸市,1
 UNKNOWN,ikea,福岡県,1
-JAPAN,jll,Fukuoka,1
-TOKYO,jll,unknown,1
+20,jll,Fukuoka,1
+13,jll,unknown,1
 ASIAPACIFIC,jll,Japan,1
-JAPAN,jll,Tokyo,5
-JAPAN,jll,Osaka,1
+20,jll,Tokyo,5
+20,jll,Osaka,1
 京都府,kfc_jp,京都市北区,2
 滋賀県,kfc_jp,守山市,1
 愛知県,kfc_jp,豊明市,1
@@ -1877,34 +1876,34 @@ UNKNOWN,lhw,Kyoto,2
 UNKNOWN,lhw,Tokyo,3
 UNKNOWN,lhw,Okinawa,1
 UNKNOWN,lhw,Yokohama,1
-KANAGAWA,little_free_library,Yokosuka,1
-KANAGAWA,little_free_library,Zushi,1
-KANAGAWA,little_free_library,Kamakura,1
+14,little_free_library,Yokosuka,1
+14,little_free_library,Zushi,1
+14,little_free_library,Kamakura,1
 UNKNOWN,little_free_library,Tokyo,5
 ,little_free_library,Kawasaki,1
 SETAGAYAKU,little_free_library,Tokyo,1
 TSUZUKIKUKAWAWADAI,little_free_library,Kanagawa,1
-KANAGAWA,little_free_library,Sagamihara,1
-MACHIDASI,little_free_library,Tokyo,1
+14,little_free_library,Sagamihara,1
+35,little_free_library,Tokyo,1
 ,little_free_library,Kumagaya,1
-YAMAGATAPREFECTURE,little_free_library,Yamagata City,1
+06,little_free_library,Yamagata City,1
 UNKNOWN,little_free_library,Chino City,1
-NIIGATA,little_free_library,Nagaoka,1
+15,little_free_library,Nagaoka,1
 UNKNOWN,little_free_library,Yamatotakada-city,1
 UNKNOWN,little_free_library,Maibara-city,1
-OSAKA,little_free_library,Minamikawachi-gun,1
-OSAKA,little_free_library,Tondabayashi,1
-WAKAYAMA,little_free_library,Wakayama,1
+27,little_free_library,Minamikawachi-gun,1
+27,little_free_library,Tondabayashi,1
+30,little_free_library,Wakayama,1
 ,little_free_library,Osaka,1
 UNKNOWN,little_free_library,Kobeshi Tyuouku,1
-KAGAWA,little_free_library,Takamatsu,1
+37,little_free_library,Takamatsu,1
 UNKNOWN,little_free_library,sapporo hokkaido,1
-OKINAWASHI,little_free_library,Kitanakagusuku-son,1
-OKINAWA,little_free_library,unknown,1
+47,little_free_library,Kitanakagusuku-son,1
+47,little_free_library,unknown,1
 UNKNOWN,little_free_library,"Naha-shi, Okinawa",1
 CHATAN,little_free_library,Okinawa,1
-FUKUOKAKEN,little_free_library,"Kawara-machi, Tagawa-gun",1
-KYUSHU,little_free_library,Nagasaki,1
+40,little_free_library,"Kawara-machi, Tagawa-gun",1
+07,little_free_library,Nagasaki,1
 UNKNOWN,man_truck_and_bus,Kokurakita-Ku; Kita-Kyusyu-City; Fukuoka,2
 UNKNOWN,man_truck_and_bus,Tomakomai-City; Hokkaido,1
 UNKNOWN,man_truck_and_bus,Niigata-City; Niigata,1
@@ -2206,7 +2205,7 @@ UNKNOWN,mercedes_benz,Kisarazu-shi,1
 UNKNOWN,mercedes_benz,Sumida-ku,1
 UNKNOWN,mercedes_benz,Kawaguchi-shi,1
 UNKNOWN,mercedes_benz,"Minami-ku, Kumamoto-shi",1
-TOKYO,meta,unknown,1
+13,meta,unknown,1
 UNKNOWN,moneygram,TOKYO-TO,3
 UNKNOWN,moneygram,FUKUOKA,2
 UNKNOWN,moneygram,TOKYO TO,5
@@ -2843,20 +2842,20 @@ UNKNOWN,national,Iwakuni Shi,1
 1346,nissan_europe,unknown,24
 1348,nissan_europe,unknown,18
 1347,nissan_europe,unknown,6
-KANAGAWA,orangetheory_fitness,Yokohama city,1
-TOKYO,orangetheory_fitness,Azabujuban,1
-TOKYO,orangetheory_fitness,Higashikurume,1
-CHIBA,orangetheory_fitness,Ichikawa,1
-TOKYO,orangetheory_fitness,Hachioji,1
-SHIZUOKA,orangetheory_fitness,Shizuoka,1
-SAITAMA,orangetheory_fitness,Urawa,1
-AICHI,orangetheory_fitness,Nagoya,1
-MITAKA,orangetheory_fitness,Shimorenjaku,1
-AICHI,orangetheory_fitness,Hirojicho,1
-TŌKYŌ,orangetheory_fitness,Koganei,1
-TŌKYŌ,orangetheory_fitness,Machida,1
-TŌKYŌ,orangetheory_fitness,Kanagawa,1
-TŌKYŌ,orangetheory_fitness,Saitama City,1
+14,orangetheory_fitness,Yokohama city,1
+13,orangetheory_fitness,Azabujuban,1
+13,orangetheory_fitness,Higashikurume,1
+12,orangetheory_fitness,Ichikawa,1
+13,orangetheory_fitness,Hachioji,1
+22,orangetheory_fitness,Shizuoka,1
+11,orangetheory_fitness,Urawa,1
+23,orangetheory_fitness,Nagoya,1
+45,orangetheory_fitness,Shimorenjaku,1
+23,orangetheory_fitness,Hirojicho,1
+13,orangetheory_fitness,Koganei,1
+13,orangetheory_fitness,Machida,1
+13,orangetheory_fitness,Kanagawa,1
+13,orangetheory_fitness,Saitama City,1
 JPN,orangetheory_fitness,Tokyo,1
 UNKNOWN,pandora,Kitakyushu-shi,1
 UNKNOWN,pandora,Fukuoka-shi,1
@@ -2868,33 +2867,33 @@ UNKNOWN,pandora,Machida,1
 UNKNOWN,pandora,Koto-ku,1
 UNKNOWN,pandora,Chuo-ku,1
 UNKNOWN,pandora,Sendai-shi,1
-KANAGAWA,petit_bateau,Yokohama Aoba Ward,1
-KANAGAWA,petit_bateau,Yokohama Nishi Ward,1
-OSAKA,petit_bateau,Toyonaka,1
-TOKYO,petit_bateau,Toshima City,1
-SHIZUOKA,petit_bateau,Shizuoka Aoi Ward,1
-TOKYO,petit_bateau,Shinjuku City,1
-TOKYO,petit_bateau,Shibuya City,1
-TOKYO,petit_bateau,Setagaya City,1
-HOKKAIDO,petit_bateau,Sapporo Chuo Ward,1
-OSAKA,petit_bateau,Osaka Kita Ward,2
-OSAKA,petit_bateau,Osaka Chuo Ward,1
-OSAKA,petit_bateau,Osaka Abeno Ward,1
-HYŌGO,petit_bateau,Nishinomiya,1
-AICHI,petit_bateau,Nagoya Naka Ward,1
-AICHI,petit_bateau,Nagoya Chikusa Ward,1
-TOKYO,petit_bateau,Musashino,1
-TOKYO,petit_bateau,Meguro City,1
-KYOTO,petit_bateau,Kyoto Shimogyo Ward,2
-KUMAMOTO,petit_bateau,Kumamoto Chuo Ward,1
-HYOGO,petit_bateau,Kobe Chuo Ward,1
-KAGOSHIMA,petit_bateau,Kagoshima,1
-SHIZUOKA,petit_bateau,Gotemba,1
-FUKUOKA,petit_bateau,Fukuoka Chuo Ward,1
-FUKUOKA,petit_bateau,Fukuoka Hakata Ward,1
-TOKYO,petit_bateau,Chuo City,2
-TOKYO,petit_bateau,Chiyoda City,1
-TOKYO,rains,unknown,1
+14,petit_bateau,Yokohama Aoba Ward,1
+14,petit_bateau,Yokohama Nishi Ward,1
+27,petit_bateau,Toyonaka,1
+13,petit_bateau,Toshima City,1
+22,petit_bateau,Shizuoka Aoi Ward,1
+13,petit_bateau,Shinjuku City,1
+13,petit_bateau,Shibuya City,1
+13,petit_bateau,Setagaya City,1
+01,petit_bateau,Sapporo Chuo Ward,1
+27,petit_bateau,Osaka Kita Ward,2
+27,petit_bateau,Osaka Chuo Ward,1
+27,petit_bateau,Osaka Abeno Ward,1
+28,petit_bateau,Nishinomiya,1
+23,petit_bateau,Nagoya Naka Ward,1
+23,petit_bateau,Nagoya Chikusa Ward,1
+13,petit_bateau,Musashino,1
+13,petit_bateau,Meguro City,1
+26,petit_bateau,Kyoto Shimogyo Ward,2
+43,petit_bateau,Kumamoto Chuo Ward,1
+28,petit_bateau,Kobe Chuo Ward,1
+46,petit_bateau,Kagoshima,1
+22,petit_bateau,Gotemba,1
+40,petit_bateau,Fukuoka Chuo Ward,1
+40,petit_bateau,Fukuoka Hakata Ward,1
+13,petit_bateau,Chuo City,2
+13,petit_bateau,Chiyoda City,1
+13,rains,unknown,1
 UNKNOWN,scania,Aichi,2
 UNKNOWN,scania,Aomori,1
 UNKNOWN,scania,Chiba,1
@@ -2930,10 +2929,10 @@ UNKNOWN,scania,"Itano-gun, Tokushima-ken",1
 UNKNOWN,scania,Tokyo,4
 UNKNOWN,scania,Toyama,1
 UNKNOWN,scania,Yamanashi,1
-TOKYO,shake_shack,unknown,7
-OSAKA,shake_shack,unknown,2
-KYOTO,shake_shack,unknown,1
-SHIZUOKA,shake_shack,unknown,1
+13,shake_shack,unknown,7
+27,shake_shack,unknown,2
+26,shake_shack,unknown,1
+22,shake_shack,unknown,1
 UNKNOWN,sixt,Miyazaki,1
 UNKNOWN,sixt,Mihara,1
 UNKNOWN,sixt,Nobeoka,1
@@ -3004,57 +3003,57 @@ UNKNOWN,timberland,Shizuoka-ken,1
 UNKNOWN,timberland,Tochigi-ken,2
 UNKNOWN,timberland,Tokyo,7
 UNKNOWN,timberland,Wakayama-ken,1
-FUKUOKA,travelex,"Hakata-ku, Fukuoka-shi,",1
-FUKUOKA,travelex,"Fukuoka-shi,",2
-OKINAWA,travelex,Naha-shi,1
-HIROSHIMA,travelex,"Naka-ku, Hiroshima-shi",1
-HIROSHIMA,travelex,"Mihara-shi,",1
-OKAYAMA,travelex,"Okayama-shi,",1
-HOKKAIDO,travelex,"Sapporo-shi,",1
-HOKKAIDO,travelex,"Chitose-shi,",6
-HOKKAIDO,travelex,Chitose-shi,1
-HYOGO,travelex,"Kobe-shi,",1
-ISHIKAWA,travelex,"Kanazawa-shi,",1
-OSAKA,travelex,"Toyonaka-shi,",1
-OSAKA,travelex,Izumisano-shi,1
-OSAKA,travelex,"Sennan-gun,",1
-OSAKA,travelex,"Sennan-gun,Tajiricho",1
-OSAKA,travelex,"Osaka-shi,",1
-OSAKA,travelex,Osaka-shi,1
-OSAKA,travelex,"Tennoji-ku, Osaka-shi",1
-KYOTO,travelex,Kyoto-shi,1
-AICHI,travelex,"Nagoya-shi,",2
-AICHI,travelex,"Tokoname-shi,",3
-AICHI,travelex,Tokoname-shi,1
-SHIZUOKA,travelex,"Hamamatsu-shi,",1
-MIYAGI,travelex,"Sendai-shi, Aoba-ku",1
-MIYAGI,travelex,Sendai-shi,1
-MIYAGI,travelex,Natori-shi,1
-SHIZUOKA,travelex,Makinohara-shi,1
-SHIZUOKA,travelex,Shizuoka-shi,1
-SAITAMA,travelex,"Saitama-shi, Saitama",1
-SAITAMA,travelex,Saitama-shi,1
-TOKYO,travelex,"Toshima-ku,",1
-TOKYO,travelex,Toshima-ku,1
-TOKYO,travelex,Shinjuku-ku,1
-TOKYO,travelex,Shibuya-ku,1
-TOKYO,travelex,"Shibuya-ku,",2
-TOKYO,travelex,Taito-Ku,1
-TOKYO,travelex,Chiyoda-Ku,1
-TOKYO,travelex,"Chiyoda-ku,",1
-TOKYO,travelex,"Minato-ku,",2
-TOKYO,travelex,"Taito-ku,",1
-TOKYO,travelex,"Yaesu, Chuo-ku",1
-KANAGAWA,travelex,Fujisawa-shi,1
-TOKYO,travelex,Chuo-ku,1
-KANAGAWA,travelex,"Yokohama-shi,",2
-KANAGAWA,travelex,"Nishi-kuYokohama-shi,",1
-KANAGAWA,travelex,Kawasaki-shi,1
-TOKYO,travelex,Tokyo,1
-TOKYO,travelex,Ota-ku,4
-TOKYO,travelex,Otaku,1
-CHIBA,travelex,"Funabashi-shi,",1
-CHIBA,travelex,Narita-shi,2
+40,travelex,"Hakata-ku, Fukuoka-shi,",1
+40,travelex,"Fukuoka-shi,",2
+47,travelex,Naha-shi,1
+34,travelex,"Naka-ku, Hiroshima-shi",1
+34,travelex,"Mihara-shi,",1
+33,travelex,"Okayama-shi,",1
+01,travelex,"Sapporo-shi,",1
+01,travelex,"Chitose-shi,",6
+01,travelex,Chitose-shi,1
+28,travelex,"Kobe-shi,",1
+17,travelex,"Kanazawa-shi,",1
+27,travelex,"Toyonaka-shi,",1
+27,travelex,Izumisano-shi,1
+27,travelex,"Sennan-gun,",1
+27,travelex,"Sennan-gun,Tajiricho",1
+27,travelex,"Osaka-shi,",1
+27,travelex,Osaka-shi,1
+27,travelex,"Tennoji-ku, Osaka-shi",1
+26,travelex,Kyoto-shi,1
+23,travelex,"Nagoya-shi,",2
+23,travelex,"Tokoname-shi,",3
+23,travelex,Tokoname-shi,1
+22,travelex,"Hamamatsu-shi,",1
+04,travelex,"Sendai-shi, Aoba-ku",1
+04,travelex,Sendai-shi,1
+04,travelex,Natori-shi,1
+22,travelex,Makinohara-shi,1
+22,travelex,Shizuoka-shi,1
+11,travelex,"Saitama-shi, Saitama",1
+11,travelex,Saitama-shi,1
+13,travelex,"Toshima-ku,",1
+13,travelex,Toshima-ku,1
+13,travelex,Shinjuku-ku,1
+13,travelex,Shibuya-ku,1
+13,travelex,"Shibuya-ku,",2
+13,travelex,Taito-Ku,1
+13,travelex,Chiyoda-Ku,1
+13,travelex,"Chiyoda-ku,",1
+13,travelex,"Minato-ku,",2
+13,travelex,"Taito-ku,",1
+13,travelex,"Yaesu, Chuo-ku",1
+14,travelex,Fujisawa-shi,1
+13,travelex,Chuo-ku,1
+14,travelex,"Yokohama-shi,",2
+14,travelex,"Nishi-kuYokohama-shi,",1
+14,travelex,Kawasaki-shi,1
+13,travelex,Tokyo,1
+13,travelex,Ota-ku,4
+13,travelex,Otaku,1
+12,travelex,"Funabashi-shi,",1
+12,travelex,Narita-shi,2
 UNKNOWN,trekbikes,仙台市泉区,1
 UNKNOWN,trekbikes,名古屋市,1
 UNKNOWN,trekbikes,千代田区,1
@@ -3086,8 +3085,8 @@ UNKNOWN,trekbikes,神戸市,1
 UNKNOWN,trekbikes,福岡県北九州市,1
 UNKNOWN,trekbikes,松山市,1
 UNKNOWN,united_colors_of_benetton,OSAKA,1
-TOKYO,verve_coffee_roasters,unknown,3
-KANAGAWA,verve_coffee_roasters,unknown,1
+13,verve_coffee_roasters,unknown,3
+14,verve_coffee_roasters,unknown,1
 UNKNOWN,visa,OKINAWA,225
 UNKNOWN,visa,ISHIGAKI-SHI OKINAWA,2
 UNKNOWN,visa,NAGASAKI,326
@@ -3098,7 +3097,7 @@ UNKNOWN,visa,MATSUURA-SHI NAGASAKI,3
 UNKNOWN,visa,KITAMATSUURA-GUN NAGASAKI,2
 UNKNOWN,visa,KARATSU-SHI SAGA,26
 UNKNOWN,visa,SAIKAI-SHI NAGASAKI,6
-JAPAN,visa,SASEBO,3
+20,visa,SASEBO,3
 UNKNOWN,visa,IMARI-SHI SAGA,12
 UNKNOWN,visa,NISHIMATSUURA-GUN SAGA,6
 UNKNOWN,visa,FUKUOKA,828
@@ -3114,7 +3113,7 @@ UNKNOWN,visa,OMURA-SHI NAGASAKI,20
 UNKNOWN,visa,HIGASHI-KU FUKUOKA-SHI FUKUOKA,57
 UNKNOWN,visa,KISHIMA-GUN SAGA,9
 UNKNOWN,visa,SAWARA-KU FUKUOKA-SHI FUKUOKA,36
-NAGASAKI,visa,NAGASAKI-SHI,1
+42,visa,NAGASAKI-SHI,1
 UNKNOWN,visa,KASHIMA-SHI SAGA,7
 UNKNOWN,visa,OGI-SHI SAGA,9
 UNKNOWN,visa,FUKUTSU-SHI FUKUOKA,12
@@ -3124,13 +3123,13 @@ UNKNOWN,visa,JONAN-KU FUKUOKA-SHI FUKUOKA,23
 UNKNOWN,visa,SAGA-SHI SAGA,59
 UNKNOWN,visa,KOGA-SHI FUKUOKA,16
 UNKNOWN,visa,HAKATA-KU FUKUOKA-SHI FUKUOKA,78
-FUKUOKASHI,visa,CHUO-KU,2
+40,visa,CHUO-KU,2
 UNKNOWN,visa,ISAHAYA-SHI NAGASAKI,24
 UNKNOWN,visa,MINAMI-KU FUKUOKA-SHI FUKUOKA,44
 UNKNOWN,visa,MUNAKATA-SHI FUKUOKA,14
 UNKNOWN,visa,YAMAGUCHI,381
-FUKUOKA,visa,FUKUOKA-SHI,1
-FUKUOKASHI,visa,HAKATA-KU,2
+40,visa,FUKUOKA-SHI,1
+40,visa,HAKATA-KU,2
 UNKNOWN,visa,ONGA-GUN FUKUOKA,16
 UNKNOWN,visa,KASUGA-SHI FUKUOKA,20
 UNKNOWN,visa,NAKAGAWA-SHI FUKUOKA,1
@@ -3163,13 +3162,13 @@ UNKNOWN,visa,TOBATA-KU KITAKYUSHU-SHI FUKUOKA,10
 UNKNOWN,visa,MIZUMA-GUN FUKUOKA,3
 UNKNOWN,visa,KAHO-GUN FUKUOKA,4
 UNKNOWN,visa,KOKURAKITA-KU KITAKYUSHU-SHI FUKUOKA,50
-FUKUOKA,visa,KURUME-SHI,1
+40,visa,KURUME-SHI,1
 UNKNOWN,visa,CHIKUGO-SHI FUKUOKA,13
 UNKNOWN,visa,KAMA-SHI FUKUOKA,7
 UNKNOWN,visa,MII-GUN FUKUOKA,3
 UNKNOWN,visa,TAGAWA-GUN FUKUOKA,8
 UNKNOWN,visa,YAME-GUN FUKUOKA,3
-KITAKYUSHUSHI,visa,KOKURAKITA-KU,1
+13,visa,KOKURAKITA-KU,1
 UNKNOWN,visa,MIYAMA-SHI FUKUOKA,6
 UNKNOWN,visa,KOKURAMINAMI-KU KITAKYUSHU-SHI FUKUOKA,37
 UNKNOWN,visa,KAGOSHIMA,450
@@ -3207,20 +3206,20 @@ UNKNOWN,visa,KIKUCHI-SHI KUMAMOTO,9
 UNKNOWN,visa,MINAMI-KU KUMAMOTO-SHI KUMAMOTO,26
 UNKNOWN,visa,KOSHI-SHI KUMAMOTO,7
 UNKNOWN,visa,CHUO-KU KUMAMOTO-SHI KUMAMOTO,61
-OKINAWA,visa,NAHA,7
+47,visa,NAHA,7
 UNKNOWN,visa,NAHA-SHI OKINAWA,53
 UNKNOWN,visa,NAKAGAMI-GUN OKINAWA,11
-JAPAN,visa,OKINAWA,7
-KUMAMOTOSHI,visa,CHUO-KU,1
+20,visa,OKINAWA,7
+43,visa,CHUO-KU,1
 UNKNOWN,visa,IZUMI-SHI KAGOSHIMA,5
 UNKNOWN,visa,URASOE-SHI OKINAWA,14
 UNKNOWN,visa,TOMIGUSUKU-SHI OKINAWA,9
 UNKNOWN,visa,MASUDA-SHI SHIMANE,5
 UNKNOWN,visa,KIKUCHI-GUN KUMAMOTO,11
 UNKNOWN,visa,NAKATSU-SHI OITA,16
-OKINAWA,visa,TOMIGUSUKU,1
-OKINAWA,visa,URASOE,4
-OKINAWA,visa,ITOMAN,1
+47,visa,TOMIGUSUKU,1
+47,visa,URASOE,4
+47,visa,ITOMAN,1
 UNKNOWN,visa,HIGASHI-KU KUMAMOTO-SHI KUMAMOTO,45
 UNKNOWN,visa,HOFU-SHI YAMAGUCHI,28
 UNKNOWN,visa,YATSUSHIRO-SHI KUMAMOTO,32
@@ -3232,27 +3231,27 @@ UNKNOWN,visa,KUNIGAMI-GUN OKINAWA,8
 UNKNOWN,visa,GINOWAN-SHI OKINAWA,8
 UNKNOWN,visa,KAMIMASHIKI-GUN KUMAMOTO,15
 UNKNOWN,visa,SHIMAJIRI-GUN OKINAWA,6
-OKINAWA,visa,GINOWAN,2
-JAPAN,visa,FUTENMA,1
-OKINAWA,visa,SHIMAJIRI-GUN,2
+47,visa,GINOWAN,2
+20,visa,FUTENMA,1
+47,visa,SHIMAJIRI-GUN,2
 UNKNOWN,visa,YATSUSHIRO-GUN KUMAMOTO,4
 UNKNOWN,visa,SATSUMASENDAI-SHI KAGOSHIMA,14
-OKINAWA,visa,OKINAWA,4
+47,visa,OKINAWA,4
 UNKNOWN,visa,HAMADA-SHI SHIMANE,10
 UNKNOWN,visa,URUMA-SHI OKINAWA,15
 UNKNOWN,visa,OKINAWA-SHI OKINAWA,13
-JAPAN,visa,"CHATAN TOWN, OKINAWA",1
+20,visa,"CHATAN TOWN, OKINAWA",1
 UNKNOWN,visa,JAPAN,4
-JAPAN,visa,"URUMA CITY, OKINAWA",2
+20,visa,"URUMA CITY, OKINAWA",2
 JP,visa,OKINAWA,2
 UNKNOWN,visa,NANJO-SHI OKINAWA,3
-OKINAWA,visa,NANJO,1
-OKINAWA,visa,URUMA,1
+47,visa,NANJO,1
+47,visa,URUMA,1
 UNKNOWN,visa,KUSU-GUN OITA,5
 UNKNOWN,visa,NAGO-SHI OKINAWA,12
 UNKNOWN,visa,ASO-GUN KUMAMOTO,3
 UNKNOWN,visa,ICHIKIKUSHIKINO-SHI KAGOSHIMA,4
-OKINAWA,visa,NAGO,2
+47,visa,NAGO,2
 UNKNOWN,visa,USA-SHI OITA,11
 UNKNOWN,visa,GOTSU-SHI SHIMANE,3
 UNKNOWN,visa,ASO-SHI KUMAMOTO,5
@@ -3285,7 +3284,7 @@ UNKNOWN,visa,HATSUKAICHI-SHI HIROSHIMA,21
 UNKNOWN,visa,KUNISAKI-SHI OITA,4
 UNKNOWN,visa,MATSUE-SHI SHIMANE,19
 UNKNOWN,visa,OITA-SHI OITA,81
-JAPAN,visa,IWAKUNI,2
+20,visa,IWAKUNI,2
 UNKNOWN,visa,OTAKE-SHI HIROSHIMA,6
 UNKNOWN,visa,KUMAGE-GUN YAMAGUCHI,5
 UNKNOWN,visa,YANAI-SHI YAMAGUCHI,10
@@ -3302,7 +3301,7 @@ UNKNOWN,visa,NAKA-KU HIROSHIMA-SHI HIROSHIMA,50
 UNKNOWN,visa,HIGASHI-KU HIROSHIMA-SHI HIROSHIMA,17
 UNKNOWN,visa,NISHIMOROKATA-GUN MIYAZAKI,1
 UNKNOWN,visa,AKITAKATA-SHI HIROSHIMA,6
-HIROSHIMASHI,visa,NAKA-KU,2
+34,visa,NAKA-KU,2
 UNKNOWN,visa,TOTTORI,155
 UNKNOWN,visa,MINAMI-KU HIROSHIMA-SHI HIROSHIMA,33
 UNKNOWN,visa,MIYOSHI-SHI HIROSHIMA,15
@@ -3370,13 +3369,13 @@ UNKNOWN,visa,IBARA-SHI OKAYAMA,7
 UNKNOWN,visa,TAKAHASHI-SHI OKAYAMA,5
 UNKNOWN,visa,TOTTORI-SHI TOTTORI,13
 UNKNOWN,visa,KASAOKA-SHI OKAYAMA,6
-HOKKAIDO,visa,OTARU,1
+01,visa,OTARU,1
 UNKNOWN,visa,SAIJO-SHI EHIME,8
 UNKNOWN,visa,NAYORO-SHI HOKKAIDO,6
 UNKNOWN,visa,ODA-GUN OKAYAMA,3
 UNKNOWN,visa,SOJA-SHI OKAYAMA,9
 UNKNOWN,visa,ABUTA-GUN HOKKAIDO,14
-HOKKAIDO,visa,KUTCHAN,1
+01,visa,KUTCHAN,1
 UNKNOWN,visa,ASAKUCHI-SHI OKAYAMA,5
 UNKNOWN,visa,ASAKUCHI-GUN OKAYAMA,2
 UNKNOWN,visa,TOMATA-GUN OKAYAMA,3
@@ -3408,11 +3407,11 @@ UNKNOWN,visa,SHIKOKUCHUO-SHI EHIME,4
 UNKNOWN,visa,CHUO-KU SAPPORO-SHI HOKKAIDO,94
 UNKNOWN,visa,OKAYAMA-SHI OKAYAMA,1
 UNKNOWN,visa,MIMASAKA-SHI OKAYAMA,2
-HOKKAIDO,visa,SAPPORO,1
+01,visa,SAPPORO,1
 UNKNOWN,visa,AKAIWA-SHI OKAYAMA,8
 UNKNOWN,visa,KABATO-GUN HOKKAIDO,1
 UNKNOWN,visa,HOKAIDO,1
-OKAYAMASHI,visa,KITA-KU,2
+33,visa,KITA-KU,2
 SAPPOROSHI,visa,CHUO-KU,2
 UNKNOWN,visa,SUNAGAWA-SHI HOKKAIDO,5
 UNKNOWN,visa,NAKA-KU OKAYAMA-SHI OKAYAMA,22
@@ -3476,10 +3475,10 @@ UNKNOWN,visa,KAMI-SHI KOCHI,3
 UNKNOWN,visa,HIMEJI-SHI HYOGO,91
 UNKNOWN,visa,TATSUNO-SHI HYOGO,9
 UNKNOWN,visa,KITA-GUN KAGAWA,1
-HOKKAIDO,visa,HOKUTO,1
+01,visa,HOKUTO,1
 UNKNOWN,visa,SANUKI-SHI KAGAWA,4
 UNKNOWN,visa,HOKUTO-SHI HOKKAIDO,10
-HOKKAIDO,visa,CHITOSE,1
+01,visa,CHITOSE,1
 UNKNOWN,visa,KAMIISO-GUN HOKKAIDO,2
 UNKNOWN,visa,KONAN-SHI KOCHI,2
 UNKNOWN,visa,TOMAKOMAI-SHI HOKKAIDO,37
@@ -3490,9 +3489,9 @@ UNKNOWN,visa,HAKODATE-SHI HOKKAIDO,54
 UNKNOWN,visa,MOMBETSU-GUN HOKKAIDO,4
 UNKNOWN,visa,KANZAKI-GUN HYOGO,3
 UNKNOWN,visa,YUFUTSU-GUN HOKKAIDO,4
-KYOTO,visa,MIYAZU,1
+26,visa,MIYAZU,1
 UNKNOWN,visa,YUBARI-SHI HOKKAIDO,1
-HYOGO,visa,HIMEJI-SHI,2
+28,visa,HIMEJI-SHI,2
 UNKNOWN,visa,HIGASHIKAGAWA-SHI KAGAWA,2
 UNKNOWN,visa,YOSHINOGAWA-SHI TOKUSHIMA,5
 UNKNOWN,visa,KASAI-SHI HYOGO,7
@@ -3524,7 +3523,7 @@ UNKNOWN,visa,KITAMI-SHI HOKKAIDO,31
 UNKNOWN,visa,SARU-GUN HOKKAIDO,2
 UNKNOWN,visa,SANDA-SHI HYOGO,12
 UNKNOWN,visa,KOMATSUSHIMA-SHI TOKUSHIMA,6
-HYOGO,visa,AKASHI-SHI,1
+28,visa,AKASHI-SHI,1
 UNKNOWN,visa,KITA-KU KOBE-SHI HYOGO,22
 UNKNOWN,visa,SAKAI-SHI FUKUI,14
 UNKNOWN,visa,MINAMIAWAJI-SHI HYOGO,2
@@ -3549,40 +3548,40 @@ UNKNOWN,visa,ANAN-SHI TOKUSHIMA,4
 UNKNOWN,visa,HYOGO-KU KOBE-SHI HYOGO,20
 UNKNOWN,visa,TSUGARU-SHI AOMORI,2
 UNKNOWN,visa,OBAMA-SHI FUKUI,2
-KOBESHI,visa,NAGATA-KU,1
+46,visa,NAGATA-KU,1
 UNKNOWN,visa,NANTAN-SHI KYOTO,5
 UNKNOWN,visa,FUKUI-SHI FUKUI,55
 UNKNOWN,visa,KAHOKU-SHI ISHIKAWA,2
 UNKNOWN,visa,KASHIMA-GUN ISHIKAWA,2
 UNKNOWN,visa,CHUO-KU KOBE-SHI HYOGO,57
 UNKNOWN,visa,KANAZAWA-SHI ISHIKAWA,64
-KOBESHI,visa,HYOGO-KU,1
+46,visa,HYOGO-KU,1
 UNKNOWN,visa,NOMI-GUN ISHIKAWA,2
 UNKNOWN,visa,KAHOKU-GUN ISHIKAWA,5
 UNKNOWN,visa,KAWABE-GUN HYOGO,4
-KOBESHI,visa,CHUO-KU,7
+46,visa,CHUO-KU,32
 UNKNOWN,visa,OSAKA,1255
 UNKNOWN,visa,NADA-KU KOBE-SHI HYOGO,24
 UNKNOWN,visa,ABASHIRI-SHI HOKKAIDO,8
 UNKNOWN,visa,GOSHOGAWARA-SHI AOMORI,4
-KOBESHI,visa,NADA-KU,2
+46,visa,NADA-KU,2
 UNKNOWN,visa,NONOICHI-SHI ISHIKAWA,13
 UNKNOWN,visa,HIGASHINADA-KU KOBE-SHI HYOGO,26
 UNKNOWN,visa,SABAE-SHI FUKUI,13
-KOBESHI,visa,HIGASHINADA-KU,2
+46,visa,HIGASHINADA-KU,2
 UNKNOWN,visa,YOSHIDA-GUN FUKUI,3
 UNKNOWN,visa,KAWANISHI-SHI HYOGO,10
 UNKNOWN,visa,TAKARAZUKA-SHI HYOGO,22
 UNKNOWN,visa,KITATSUGARU-GUN AOMORI,2
 UNKNOWN,visa,ECHIZEN-SHI FUKUI,11
 UNKNOWN,visa,ABASHIRI-GUN HOKKAIDO,8
-ISHIKAWA,visa,KANAZAWA-SHI,2
+17,visa,KANAZAWA-SHI,2
 UNKNOWN,visa,ASHIYA-SHI HYOGO,10
-HYOGO,visa,ASHIYA-SHI,2
+28,visa,ASHIYA-SHI,2
 UNKNOWN,visa,TOYAMA,233
 UNKNOWN,visa,KAMEOKA-SHI KYOTO,12
 UNKNOWN,visa,TOYONO-GUN OSAKA,1
-HYOGO,visa,NISHINOMIYA-SHI,2
+28,visa,NISHINOMIYA-SHI,2
 UNKNOWN,visa,ITAMI-SHI HYOGO,22
 UNKNOWN,visa,MIKATAKAMINAKA-GUN FUKUI,1
 UNKNOWN,visa,MINO-SHI OSAKA,11
@@ -3590,14 +3589,14 @@ UNKNOWN,visa,IKEDA-SHI OSAKA,12
 UNKNOWN,visa,AMAGASAKI-SHI HYOGO,60
 UNKNOWN,visa,HIMI-SHI TOYAMA,4
 UNKNOWN,visa,NIIKAPPU-GUN HOKKAIDO,1
-OSAKA,visa,IKEDA-SHI,2
+27,visa,IKEDA-SHI,2
 UNKNOWN,visa,NANJO-GUN FUKUI,2
 UNKNOWN,visa,TSURUGA-SHI FUKUI,14
 UNKNOWN,visa,WAKAYAMA,280
 UNKNOWN,visa,KASAI-GUN HOKKAIDO,6
 UNKNOWN,visa,TOYONAKA-SHI OSAKA,45
-OSAKA,visa,TOYONAKA-SHI,8
-OSAKA,visa,MINO-SHI,1
+27,visa,TOYONAKA-SHI,8
+27,visa,MINO-SHI,1
 UNKNOWN,visa,AOMORI-SHI AOMORI,29
 UNKNOWN,visa,HIDAKA-GUN HOKKAIDO,5
 UNKNOWN,visa,OYABE-SHI TOYAMA,4
@@ -3613,63 +3612,62 @@ UNKNOWN,visa,NOSHIRO-SHI AKITA,1
 UNKNOWN,visa,SHIGA,261
 UNKNOWN,visa,TAKAOKA-SHI TOYAMA,19
 UNKNOWN,visa,ASHORO-GUN HOKKAIDO,1
-OSAKA,visa,IZUMISANO-SHI,3
+27,visa,IZUMISANO-SHI,3
 UNKNOWN,visa,OBIHIRO-SHI HOKKAIDO,49
 UNKNOWN,visa,YODOGAWA-KU OSAKA-SHI OSAKA,32
 UNKNOWN,visa,NISHIYODOGAWA-KU OSAKA-SHI OSAKA,9
-OSAKA,visa,SUITA-SHI,8
-OSAKASHI,visa,NISHIYODOGAWA-KU,1
+27,visa,SUITA-SHI,8
+46,visa,NISHIYODOGAWA-KU,1
 UNKNOWN,visa,UKYO-KU KYOTO-SHI KYOTO,27
 UNKNOWN,visa,SUMINOE-KU OSAKA-SHI OSAKA,28
 UNKNOWN,visa,TAKATSUKI-SHI OSAKA,48
-OSAKASHI,visa,SUMINOE-KU,3
+46,visa,SUMINOE-KU,3
 UNKNOWN,visa,MINATO-KU OSAKA-SHI OSAKA,17
 UNKNOWN,visa,HANNAN-SHI OSAKA,5
-OSAKASHI,visa,YODOGAWA-KU,11
+46,visa,YODOGAWA-KU,11
 UNKNOWN,visa,FUKUSHIMA-KU OSAKA-SHI OSAKA,17
-OSAKASHI,visa,MINATO-KU,2
-OSAKASHI,visa,KONOHANA-KU,1
+46,visa,MINATO-KU,2
+46,visa,KONOHANA-KU,1
 UNKNOWN,visa,NISHIKYO-KU KYOTO-SHI KYOTO,19
 UNKNOWN,visa,HIGASHIYODOGAWA-KU OSAKA-SHI OSAKA,22
 UNKNOWN,visa,KUROISHI-SHI AOMORI,3
 UNKNOWN,visa,SETTSU-SHI OSAKA,16
 UNKNOWN,visa,KITA-KU OSAKA-SHI OSAKA,58
-OSAKASHI,visa,FUKUSHIMA-KU,3
+46,visa,FUKUSHIMA-KU,3
 UNKNOWN,visa,KATSUYAMA-SHI FUKUI,4
 UNKNOWN,visa,KITA-KU KYOTO-SHI KYOTO,20
 UNKNOWN,visa,NISHI-KU OSAKA-SHI OSAKA,33
 UNKNOWN,visa,MINAMIAKITA-GUN AKITA,4
 UNKNOWN,visa,TONAMI-SHI TOYAMA,6
 UNKNOWN,visa,NANTO-SHI TOYAMA,4
-KYOTO,visa,KITA-KU,1
-OSAKASHI,visa,KITA-KU,17
-OSAKASHI,visa,HIGASHIYODOGAWA-KU,5
+26,visa,KITA-KU,1
+46,visa,KITA-KU,17
+46,visa,HIGASHIYODOGAWA-KU,5
 UNKNOWN,visa,TAISHO-KU OSAKA-SHI OSAKA,14
-KYOTOSHI,visa,NISHIKYO-KU,1
-OSAKA,visa,OSAKA,4
+46,visa,NISHIKYO-KU,1
+27,visa,OSAKA,4
 UNKNOWN,visa,SENNAN-SHI OSAKA,4
 UNKNOWN,visa,NAKAGYO-KU KYOTO-SHI KYOTO,40
-OSAKA,visa,IBARAKI-SHI,2
-OSAKA,visa,KITA-KU,3
-UMEDA,visa,3,1
+27,visa,IBARAKI-SHI,2
+27,visa,KITA-KU,5
+10,visa,3,1
 UNKNOWN,visa,KAMIGYO-KU KYOTO-SHI KYOTO,15
-KITAKU,visa,KAKUDACHO,1
+05,visa,KAKUDACHO,1
 UNKNOWN,visa,CHUO-KU OSAKA-SHI OSAKA,84
-WAKAYAMA,visa,WAKAYAMA-SHI,1
+30,visa,WAKAYAMA-SHI,1
 UNKNOWN,visa,TAKASHIMA-SHI SHIGA,10
 UNKNOWN,visa,NANIWA-KU OSAKA-SHI OSAKA,21
 UNKNOWN,visa,MIYAKOJIMA-KU OSAKA-SHI OSAKA,22
-OSAKASHI,visa,TAISHO-KU,1
-OSAKASHI,visa,NISHI-KU,3
-KYOTOSHI,visa,UKYO-KU,3
+46,visa,TAISHO-KU,1
+46,visa,NISHI-KU,3
+46,visa,UKYO-KU,3
 UNKNOWN,visa,OGA-SHI AKITA,2
-OSAKASHI,visa,CHUO-KU,25
 UNKNOWN,visa,NAGAOKAKYO-SHI KYOTO,8
 SENBONDORI,visa,IMADEGAWA-SAGARU,1
 UNKNOWN,visa,IMIZU-SHI TOYAMA,12
 UNKNOWN,visa,SAKYO-KU KYOTO-SHI KYOTO,21
 UNKNOWN,visa,SAKAI-KU SAKAI-SHI OSAKA,28
-OSAKA,visa,TAKATSUKI-SHI,2
+27,visa,TAKATSUKI-SHI,2
 UNKNOWN,visa,NISHI-KU SAKAI-SHI OSAKA,24
 UNKNOWN,visa,MUKO-SHI KYOTO,8
 UNKNOWN,visa,KAIZUKA-SHI OSAKA,9
@@ -3677,32 +3675,32 @@ UNKNOWN,visa,MINAMI-KU KYOTO-SHI KYOTO,29
 UNKNOWN,visa,ASAHI-KU OSAKA-SHI OSAKA,12
 MINAMISENBA,visa,4,1
 UNKNOWN,visa,SHIMOGYO-KU KYOTO-SHI KYOTO,37
-OSAKASHI,visa,NANIWA-KU,4
-OSAKASHI,visa,MIYAKOJIMA-KU,6
-MUKOSHI,visa,TERADOCHO,1
+46,visa,NANIWA-KU,4
+46,visa,MIYAKOJIMA-KU,6
+07,visa,TERADOCHO,1
 UNKNOWN,visa,NISHINARI-KU OSAKA-SHI OSAKA,14
 SHIMOGYOKU,visa,NISHISHICHIJO,1
 UNKNOWN,visa,JOTO-KU OSAKA-SHI OSAKA,27
-SENNICHIMAE,visa,1,1
+32,visa,1,1
 UNKNOWN,visa,MORIGUCHI-SHI OSAKA,22
 UNKNOWN,visa,TOKYO,1999
 UNKNOWN,visa,KISHIWADA-SHI OSAKA,25
 UNKNOWN,visa,ARIDA-SHI WAKAYAMA,1
 UNKNOWN,visa,MISHIMA-GUN OSAKA,3
-OMIYADORI,visa,SHIJO-SAGARU,1
+02,visa,SHIJO-SAGARU,1
 UNKNOWN,visa,IZUMIOTSU-SHI OSAKA,9
 UNKNOWN,visa,TENNOJI-KU OSAKA-SHI OSAKA,23
-DEMACHIDORI,visa,IMADEGAWA-AGARU,1
-OSAKASHI,visa,ASAHI-KU,1
-OSAKASHI,visa,NISHINARI-KU,3
+35,visa,IMADEGAWA-AGARU,1
+46,visa,ASAHI-KU,1
+46,visa,NISHINARI-KU,3
 UNKNOWN,visa,SEMBOKU-GUN OSAKA,1
 UNKNOWN,visa,HIRAKAWA-SHI AOMORI,1
 UNKNOWN,visa,ONO-SHI FUKUI,3
 UNKNOWN,visa,SHARI-GUN HOKKAIDO,5
 UNKNOWN,visa,OTOKUNI-GUN KYOTO,1
-KYOTO,visa,KYOTO,1
+26,visa,KYOTO,1
 UNKNOWN,visa,NEYAGAWA-SHI OSAKA,32
-OSAKA,visa,MORIGUCHI-SHI,1
+27,visa,MORIGUCHI-SHI,1
 UNKNOWN,visa,ABENO-KU OSAKA-SHI OSAKA,19
 KARASUMADORI,visa,GOJO-SAGARU,1
 SHIJODORI,visa,KARASUMA-HIGASHIIRU,2
@@ -3712,16 +3710,16 @@ UNKNOWN,visa,KADOMA-SHI OSAKA,17
 UNKNOWN,visa,HIGASHIYAMA-KU KYOTO-SHI KYOTO,12
 UNKNOWN,visa,HIGASHINARI-KU OSAKA-SHI OSAKA,13
 UNKNOWN,visa,TAKAISHI-SHI OSAKA,7
-OSAKASHI,visa,TENNOJI-KU,3
-KYOTO,visa,SHIMOGYO-KU,1
+46,visa,TENNOJI-KU,3
+26,visa,SHIMOGYO-KU,1
 UNKNOWN,visa,IKUNO-KU OSAKA-SHI OSAKA,20
-OSAKASHI,visa,ABENO-KU,5
+46,visa,ABENO-KU,5
 UNKNOWN,visa,TSURUMI-KU OSAKA-SHI OSAKA,16
 MINAMIKU,visa,NISHIKUJO,1
-SHIOKOJIDORI,visa,KARASUMA-NISHIIRU,1
-SAKAISHI,visa,SAKAI-KU,5
+13,visa,KARASUMA-NISHIIRU,1
+27,visa,SAKAI-KU,5
 SHIJODORI,visa,KAWARAMACHI-NISHIIRU,1
-KYOTOSHI,visa,SAKYO-KU,1
+46,visa,SAKYO-KU,1
 HIGASHIYAMAKU,visa,SANJODORIOHASHI-HIGASHIIRU,1
 SHIMOGYOKU,visa,SHIJODORI,1
 KARASUMADORI,visa,SHIOKOJI-SAGARU,1
@@ -3729,60 +3727,59 @@ KARASUMADORI,visa,SHICHIJO-SAGARU,1
 SHIMOGYOKU,visa,HIGASHISHIOKOJI,1
 UNKNOWN,visa,FUSHIMI-KU KYOTO-SHI KYOTO,48
 SHIMOGYOKU,visa,KARASUMADORI,1
-OSAKASHI,visa,HIGASHINARI-KU,3
+46,visa,HIGASHINARI-KU,3
 UNKNOWN,visa,KAINAN-SHI WAKAYAMA,7
-KYOTO,visa,HIGASHIYAMA-KU,1
-OSAKA,visa,KISHIWADA-SHI,1
+26,visa,HIGASHIYAMA-KU,1
+27,visa,KISHIWADA-SHI,1
 UNKNOWN,visa,NAGAHAMA-SHI SHIGA,20
-OSAKA,visa,HIRAKATA-SHI,2
+27,visa,HIRAKATA-SHI,2
 UNKNOWN,visa,OTSU-SHI SHIGA,43
-OSAKASHI,visa,SUMIYOSHI-KU,3
+46,visa,SUMIYOSHI-KU,3
 UNKNOWN,visa,IZUMI-SHI OSAKA,22
 UNKNOWN,visa,NIIGATA,575
 UNKNOWN,visa,HIGASHISUMIYOSHI-KU OSAKA-SHI OSAKA,13
 UNKNOWN,visa,YAWATA-SHI KYOTO,9
-OSAKASHI,visa,TSURUMI-KU,1
-OSAKASHI,visa,IKUNO-KU,2
+46,visa,TSURUMI-KU,1
+46,visa,IKUNO-KU,2
 UNKNOWN,visa,HIGASHIOSAKA-SHI OSAKA,82
-KYOTO,visa,FUSHIMI-KU,1
+26,visa,FUSHIMI-KU,1
 UNKNOWN,visa,IWADE-SHI WAKAYAMA,6
 UNKNOWN,visa,YAMASHINA-KU KYOTO-SHI KYOTO,30
 UNKNOWN,visa,KITA-KU SAKAI-SHI OSAKA,21
-SAKAISHI,visa,NISHI-KU,2
+27,visa,NISHI-KU,2
 UNKNOWN,visa,DAITO-SHI OSAKA,23
-OSAKASHI,visa,HIGASHISUMIYOSHI-KU,2
-OSAKA,visa,HIGASHIOSAKA-SHI,3
-OSAKA,visa,HIGASHI-OSAKA,1
+46,visa,HIGASHISUMIYOSHI-KU,2
+27,visa,HIGASHIOSAKA-SHI,3
+27,visa,HIGASHI-OSAKA,1
 UNKNOWN,visa,HIRANO-KU OSAKA-SHI OSAKA,30
-KYOTOSHI,visa,FUSHIMI-KU,2
-SAKAISHI,visa,KITA-KU,2
+46,visa,FUSHIMI-KU,2
 UNKNOWN,visa,KUSE-GUN KYOTO,4
 UNKNOWN,visa,NAKA-KU SAKAI-SHI OSAKA,16
-OSAKASHI,visa,HIRANO-KU,5
+46,visa,HIRANO-KU,5
 UNKNOWN,visa,SHIJONAWATE-SHI OSAKA,5
 UNKNOWN,visa,KATANO-SHI OSAKA,12
 UNKNOWN,visa,MATSUBARA-SHI OSAKA,18
-KYOTO,visa,KYOTO-SHI,1
+26,visa,KYOTO-SHI,1
 UNKNOWN,visa,MINAMI-KU SAKAI-SHI OSAKA,17
 UNKNOWN,visa,TOYAMA-SHI TOYAMA,62
-OSAKA,visa,DAITO,1
-OSAKA,visa,MATSUBARA,1
-SAKAISHI,visa,NAKA-KU,1
+27,visa,DAITO,1
+27,visa,MATSUBARA,1
+27,visa,NAKA-KU,1
 UNKNOWN,visa,UJI-SHI KYOTO,14
 UNKNOWN,visa,HIGASHI-KU SAKAI-SHI OSAKA,9
 UNKNOWN,visa,YAO-SHI OSAKA,41
 UNKNOWN,visa,KATAGAMI-SHI AKITA,3
 UNKNOWN,visa,KINOKAWA-SHI WAKAYAMA,9
-SAKAISHI,visa,MINAMI-KU,3
+27,visa,MINAMI-KU,3
 UNKNOWN,visa,MORIYAMA-SHI SHIGA,12
 UNKNOWN,visa,ARIDA-GUN WAKAYAMA,4
 UNKNOWN,visa,KYOTANABE-SHI KYOTO,8
 UNKNOWN,visa,JOYO-SHI KYOTO,4
 UNKNOWN,visa,MIHARA-KU SAKAI-SHI OSAKA,6
-UJISHI,visa,HIRONOCHO,1
+07,visa,HIRONOCHO,1
 UNKNOWN,visa,KITAAKITA-SHI AKITA,1
 UNKNOWN,visa,HABIKINO-SHI OSAKA,12
-SAKAISHI,visa,HIGASHI-KU,1
+27,visa,HIGASHI-KU,1
 UNKNOWN,visa,HIDAKA-GUN WAKAYAMA,1
 UNKNOWN,visa,KUSHIRO-SHI HOKKAIDO,45
 UNKNOWN,visa,OSAKASAYAMA-SHI OSAKA,4
@@ -3798,14 +3795,14 @@ UNKNOWN,visa,GIFU,384
 UNKNOWN,visa,SORAKU-GUN KYOTO,5
 UNKNOWN,visa,RITTO-SHI SHIGA,10
 UNKNOWN,visa,NARA-SHI NARA,42
-NARA,visa,IKOMA-SHI,1
-SHIGA,visa,KUSATSU-SHI,1
+29,visa,IKOMA-SHI,1
+25,visa,KUSATSU-SHI,1
 UNKNOWN,visa,KAMIKITA-GUN AOMORI,6
 UNKNOWN,visa,TSUZUKI-GUN KYOTO,1
 UNKNOWN,visa,HIGASHIOMI-SHI SHIGA,16
 UNKNOWN,visa,MINAMIKAWACHI-GUN OSAKA,3
 UNKNOWN,visa,KIZUGAWA-SHI KYOTO,8
-NARA,visa,NARA-SHI,4
+29,visa,NARA-SHI,4
 UNKNOWN,visa,OMIHACHIMAN-SHI SHIGA,12
 UNKNOWN,visa,IKOMA-GUN NARA,5
 UNKNOWN,visa,KUROBE-SHI TOYAMA,7
@@ -3825,7 +3822,7 @@ KITAKATSURAGIGUN,visa,KAWAICHO,1
 UNKNOWN,visa,HIKONE-SHI SHIGA,17
 UNKNOWN,visa,KATSURAGI-SHI NARA,6
 UNKNOWN,visa,HASHIMOTO-SHI WAKAYAMA,7
-NARA,visa,YAMATOKORIYAMA-SHI,1
+29,visa,YAMATOKORIYAMA-SHI,1
 UNKNOWN,visa,KONAN-SHI SHIGA,10
 UNKNOWN,visa,MAIBARA-SHI SHIGA,10
 UNKNOWN,visa,YAMAGATA,304
@@ -3855,14 +3852,14 @@ UNKNOWN,visa,TOWADA-SHI AOMORI,6
 UNKNOWN,visa,HIDA-SHI GIFU,2
 UNKNOWN,visa,SAMANI-GUN HOKKAIDO,1
 UNKNOWN,visa,GUJO-SHI GIFU,2
-WAKAYAMA,visa,TANABE-SHI,1
+30,visa,TANABE-SHI,1
 UNKNOWN,visa,TANABE-SHI WAKAYAMA,1
 UNKNOWN,visa,OGAKI-SHI GIFU,21
 UNKNOWN,visa,TAKAYAMA-SHI GIFU,16
 UNKNOWN,visa,UDA-SHI NARA,1
 UNKNOWN,visa,IGA-SHI MIE,9
 UNKNOWN,visa,AMPACHI-GUN GIFU,5
-JAPAN,visa,AOMORI-KEN,1
+20,visa,AOMORI-KEN,1
 UNKNOWN,visa,YORO-GUN GIFU,4
 UNKNOWN,visa,MOTOSU-SHI GIFU,5
 UNKNOWN,visa,MISAWA-SHI AOMORI,6
@@ -3884,7 +3881,7 @@ UNKNOWN,visa,KAIZU-SHI GIFU,3
 UNKNOWN,visa,HASHIMA-SHI GIFU,4
 UNKNOWN,visa,AKUMI-GUN YAMAGATA,1
 UNKNOWN,visa,MIE-GUN MIE,7
-GIFU,visa,GIFU-SHI,1
+21,visa,GIFU-SHI,1
 UNKNOWN,visa,NAGANO,490
 UNKNOWN,visa,HASHIMA-GUN GIFU,6
 UNKNOWN,visa,HACHINOHE-SHI AOMORI,27
@@ -3894,7 +3891,7 @@ UNKNOWN,visa,ICHINOMIYA-SHI AICHI,41
 UNKNOWN,visa,AICHI,955
 UNKNOWN,visa,SAKATA-SHI YAMAGATA,18
 UNKNOWN,visa,SEKI-SHI GIFU,9
-NAGANO,visa,HAKUBA,1
+20,visa,HAKUBA,1
 UNKNOWN,visa,KAKAMIGAHARA-SHI GIFU,9
 UNKNOWN,visa,HOROIZUMI-GUN HOKKAIDO,1
 UNKNOWN,visa,INAZAWA-SHI AICHI,20
@@ -3905,7 +3902,7 @@ UNKNOWN,visa,KITAAZUMI-GUN NAGANO,5
 UNKNOWN,visa,KUSHIRO-GUN HOKKAIDO,6
 UNKNOWN,visa,KAMEYAMA-SHI MIE,4
 UNKNOWN,visa,HACHIMANTAI-SHI IWATE,4
-AICHI,visa,ICHINOMIYA-SHI,1
+23,visa,ICHINOMIYA-SHI,1
 UNKNOWN,visa,KONAN-SHI AICHI,14
 UNKNOWN,visa,TSUSHIMA-SHI AICHI,9
 UNKNOWN,visa,AISAI-SHI AICHI,6
@@ -3915,7 +3912,7 @@ UNKNOWN,visa,NISHIKAN-KU NIIGATA-SHI NIIGATA,6
 UNKNOWN,visa,TSU-SHI MIE,28
 UNKNOWN,visa,TSURUOKA-SHI YAMAGATA,17
 MIE,visa,KUWANA-SHI,1
-AICHI,visa,INAZAWA-SHI,3
+23,visa,INAZAWA-SHI,3
 UNKNOWN,visa,MURAKAMI-SHI NIIGATA,15
 UNKNOWN,visa,HIGASHITAGAWA-GUN YAMAGATA,4
 UNKNOWN,visa,NINOHE-SHI IWATE,2
@@ -3934,7 +3931,7 @@ MIE,visa,YOKKAICHI-SHI,2
 UNKNOWN,visa,NISHIKAMBARA-GUN NIIGATA,2
 UNKNOWN,visa,INUYAMA-SHI AICHI,8
 UNKNOWN,visa,KOMAKI-SHI AICHI,28
-INUYAMASHI,visa,OAZA-INUYAMA,1
+19,visa,OAZA-INUYAMA,1
 UNKNOWN,visa,OMACHI-SHI NAGANO,2
 UNKNOWN,visa,HIGASHI-KU NIIGATA-SHI NIIGATA,31
 IWAKURASHI,visa,SHIMOHONMACHI,1
@@ -3943,15 +3940,15 @@ UNKNOWN,visa,SANNOHE-GUN AOMORI,2
 UNKNOWN,visa,SANTO-GUN NIIGATA,1
 UNKNOWN,visa,AMA-GUN AICHI,7
 UNKNOWN,visa,NAKAGAWA-KU NAGOYA-SHI AICHI,31
-AICHI,visa,KITANAGOYA-SHI,2
+23,visa,KITANAGOYA-SHI,2
 UNKNOWN,visa,NISHI-KU NAGOYA-SHI AICHI,23
 UNKNOWN,visa,TSUBAME-SHI NIIGATA,18
 UNKNOWN,visa,KONAN-KU NIIGATA-SHI NIIGATA,12
 UNKNOWN,visa,NAGAOKA-SHI NIIGATA,62
 UNKNOWN,visa,KANI-SHI GIFU,10
 UNKNOWN,visa,NISHIKASUGAI-GUN AICHI,2
-AICHI,visa,KOMAKI-SHI,1
-NAGOYASHI,visa,NISHI-KU,9
+23,visa,KOMAKI-SHI,1
+19,visa,NISHI-KU,17
 UNKNOWN,visa,MINAMI-KU NIIGATA-SHI NIIGATA,9
 UNKNOWN,visa,NAKAMURA-KU NAGOYA-SHI AICHI,46
 UNKNOWN,visa,KITA-KU NIIGATA-SHI NIIGATA,12
@@ -3959,63 +3956,63 @@ MIE,visa,TSU-SHI,1
 UNKNOWN,visa,SEMBOKU-GUN AKITA,2
 UNKNOWN,visa,MINATO-KU NAGOYA-SHI AICHI,22
 UNKNOWN,visa,KITA-KU NAGOYA-SHI AICHI,22
-NAGOYASHI,visa,NAKAMURA-KU,13
+19,visa,NAKAMURA-KU,13
 UNKNOWN,visa,YOKOTE-SHI AKITA,14
 UNKNOWN,visa,KASUGAI-SHI AICHI,48
 UNKNOWN,visa,KANI-GUN GIFU,1
-NAGOYASHI,visa,KITA-KU,5
-NAGOYASHI,visa,NAKAGAWA-KU,2
+19,visa,KITA-KU,5
+19,visa,NAKAGAWA-KU,2
 UNKNOWN,visa,KAMIMINOCHI-GUN NAGANO,4
 UNKNOWN,visa,NAGANO-SHI NAGANO,82
 UNKNOWN,visa,AKKESHI-GUN HOKKAIDO,3
 UNKNOWN,visa,NAKA-KU NAGOYA-SHI AICHI,36
-NAGOYASHI,visa,NAKA-KU,18
+19,visa,NAKA-KU,26
 UNKNOWN,visa,MATSUSAKA-SHI MIE,20
 UNKNOWN,visa,NIIGATA-SHI NIIGATA,1
 UNKNOWN,visa,HIGASHI-KU NAGOYA-SHI AICHI,13
 UNKNOWN,visa,MORIYAMA-KU NAGOYA-SHI AICHI,16
-NAGOYASHI,visa,HIGASHI-KU,7
+19,visa,HIGASHI-KU,7
 UNKNOWN,visa,SANJO-SHI NIIGATA,21
 UNKNOWN,visa,AKIHA-KU NIIGATA-SHI NIIGATA,10
 UNKNOWN,visa,ATSUTA-KU NAGOYA-SHI AICHI,13
 UNKNOWN,visa,KITAKAMBARA-GUN NIIGATA,5
-NAGOYASHI,visa,ATSUTA-KU,4
+19,visa,ATSUTA-KU,4
 UNKNOWN,visa,SHIBATA-SHI NIIGATA,23
 UNKNOWN,visa,AZUMINO-SHI NAGANO,14
 UNKNOWN,visa,SHOWA-KU NAGOYA-SHI AICHI,15
 UNKNOWN,visa,CHIKUSA-KU NAGOYA-SHI AICHI,21
-NAGOYASHI,visa,MINATO-KU,2
-NAGOYASHI,visa,SHOWA-KU,7
+19,visa,MINATO-KU,2
+19,visa,SHOWA-KU,7
 UNKNOWN,visa,OGACHI-GUN AKITA,1
-AICHI,visa,KASUGAI-SHI,2
+23,visa,KASUGAI-SHI,2
 UNKNOWN,visa,TAJIMI-SHI GIFU,10
-NAGOYASHI,visa,CHIKUSA-KU,10
+19,visa,CHIKUSA-KU,10
 UNKNOWN,visa,MITSUKE-SHI NIIGATA,7
-NAGOYASHI,visa,MORIYAMA-KU,2
-GIFU,visa,TAJIMI-SHI,2
+19,visa,MORIYAMA-KU,2
+21,visa,TAJIMI-SHI,2
 UNKNOWN,visa,MIZUHO-KU NAGOYA-SHI AICHI,15
-NAGOYASHI,visa,MINAMI-KU,2
+19,visa,MINAMI-KU,7
 UNKNOWN,visa,MINAMI-KU NAGOYA-SHI AICHI,23
 UNKNOWN,visa,KAMO-SHI NIIGATA,4
-NAGOYASHI,visa,MIZUHO-KU,2
+19,visa,MIZUHO-KU,2
 UNKNOWN,visa,TAINAI-SHI NIIGATA,7
-AICHI,visa,NAGOYA,2
+23,visa,NAGOYA,2
 UNKNOWN,visa,MEITO-KU NAGOYA-SHI AICHI,26
 MIE,visa,MATSUSAKA-SHI,1
-NAGOYASHI,visa,MEITO-KU,5
+19,visa,MEITO-KU,5
 UNKNOWN,visa,IWATE-GUN IWATE,1
 UNKNOWN,visa,OWARIASAHI-SHI AICHI,15
 UNKNOWN,visa,AGANO-SHI NIIGATA,4
 UNKNOWN,visa,MINAMIKAMBARA-GUN NIIGATA,2
 UNKNOWN,visa,TEMPAKU-KU NAGOYA-SHI AICHI,25
-NAGOYASHI,visa,TENPAKU-KU,8
+19,visa,TENPAKU-KU,8
 UNKNOWN,visa,TOKAI-SHI AICHI,12
 UNKNOWN,visa,CHITA-SHI AICHI,8
 UNKNOWN,visa,YUZAWA-SHI AKITA,6
 UNKNOWN,visa,MIDORI-KU NAGOYA-SHI AICHI,24
 UNKNOWN,visa,NAGAKUTE-SHI AICHI,13
 UNKNOWN,visa,IIYAMA-SHI NAGANO,5
-NAGANO,visa,NAGANO,1
+20,visa,NAGANO,1
 MIDORIKU,visa,ODAKACHO,1
 UNKNOWN,visa,CHIKUMA-SHI NAGANO,11
 MIDORIKU,visa,NARUMICHO,2
@@ -4027,13 +4024,13 @@ UNKNOWN,visa,TOKI-SHI GIFU,6
 UNKNOWN,visa,TAKIZAWA-SHI IWATE,5
 UNKNOWN,visa,GOSEN-SHI NIIGATA,14
 UNKNOWN,visa,NISSHIN-SHI AICHI,13
-NAGANO,visa,NOZAWAONSEN,1
+20,visa,NOZAWAONSEN,1
 UNKNOWN,visa,MATSUMOTO-SHI NAGANO,49
 UNKNOWN,visa,OJIYA-SHI NIIGATA,6
 UNKNOWN,visa,NAKANO-SHI NAGANO,10
-AICHI,visa,TOKONAME-SHI,3
+23,visa,TOKONAME-SHI,3
 UNKNOWN,visa,OBU-SHI AICHI,13
-NAGOYASHI,visa,MIDORI-KU,1
+19,visa,MIDORI-KU,7
 UNKNOWN,visa,TOYOAKE-SHI AICHI,6
 UNKNOWN,visa,CHITA-GUN AICHI,18
 UNKNOWN,visa,MORIOKA-SHI IWATE,38
@@ -4043,8 +4040,8 @@ UNKNOWN,visa,IWAFUNE-GUN NIIGATA,1
 UNKNOWN,visa,NEMURO-SHI HOKKAIDO,7
 UNKNOWN,visa,AICHI-GUN AICHI,5
 UNKNOWN,visa,MOGAMI-GUN YAMAGATA,5
-TOYOAKESHI,visa,ZENGOCHO,1
-AICHI,visa,NISSHIN-SHI,1
+13,visa,ZENGOCHO,1
+23,visa,NISSHIN-SHI,1
 UNKNOWN,visa,SUZAKA-SHI NAGANO,11
 UNKNOWN,visa,TOYOTA-SHI AICHI,70
 UNKNOWN,visa,HANDA-SHI AICHI,18
@@ -4052,10 +4049,10 @@ UNKNOWN,visa,KAMITAKAI-GUN NAGANO,2
 UNKNOWN,visa,KARIYA-SHI AICHI,21
 UNKNOWN,visa,WATARAI-GUN MIE,2
 UNKNOWN,visa,MIYOSHI-SHI AICHI,8
-NAGANO,visa,MATSUMOTO,1
-AICHI,visa,KARIYA-SHI,2
+20,visa,MATSUMOTO,1
+23,visa,KARIYA-SHI,2
 UNKNOWN,visa,SHIMOTAKAI-GUN NAGANO,3
-AICHI,visa,HANDA-SHI,1
+23,visa,HANDA-SHI,1
 UNKNOWN,visa,ISE-SHI MIE,8
 UNKNOWN,visa,HANISHINA-GUN NAGANO,5
 UNKNOWN,visa,TAKAHAMA-SHI AICHI,9
@@ -4072,13 +4069,13 @@ UNKNOWN,visa,HEKINAN-SHI AICHI,16
 UNKNOWN,visa,ANJO-SHI AICHI,30
 UNKNOWN,visa,UEDA-SHI NAGANO,35
 UNKNOWN,visa,UONUMA-SHI NIIGATA,9
-AICHI,visa,TOYOTA-SHI,1
+23,visa,TOYOTA-SHI,1
 UNKNOWN,visa,NISHIO-SHI AICHI,21
-AICHI,visa,ANJO-SHI,1
+23,visa,ANJO-SHI,1
 UNKNOWN,visa,OKAZAKI-SHI AICHI,38
-AICHI,visa,NISHIO-SHI,2
+23,visa,NISHIO-SHI,2
 UNKNOWN,visa,MINAMIUONUMA-SHI NIIGATA,16
-AICHI,visa,OKAZAKI-SHI,2
+23,visa,OKAZAKI-SHI,2
 UNKNOWN,visa,HANAMAKI-SHI IWATE,18
 UNKNOWN,visa,OKAYA-SHI NAGANO,12
 UNKNOWN,visa,TOBA-SHI MIE,2
@@ -4126,9 +4123,9 @@ UNKNOWN,visa,NAN-YO-SHI YAMAGATA,7
 UNKNOWN,visa,TONE-GUN GUNMA,8
 UNKNOWN,visa,SHINSHIRO-SHI AICHI,5
 UNKNOWN,visa,MINAMISAKU-GUN NAGANO,6
-AICHI,visa,TOYOHASHI-SHI,1
+23,visa,TOYOHASHI-SHI,1
 UNKNOWN,visa,KAMINOYAMA-SHI YAMAGATA,7
-TOYOHASHISHI,visa,MUKOKUSAMACHO,1
+13,visa,MUKOKUSAMACHO,1
 UNKNOWN,visa,KITAKATA-SHI FUKUSHIMA,11
 UNKNOWN,visa,ICHINOSEKI-SHI IWATE,16
 UNKNOWN,visa,YONEZAWA-SHI YAMAGATA,19
@@ -4175,7 +4172,6 @@ UNKNOWN,visa,MINAMIAIZU-GUN FUKUSHIMA,3
 UNKNOWN,visa,MINAMI-ALPS-SHI YAMANASHI,15
 UNKNOWN,visa,TODA-GUN MIYAGI,8
 UNKNOWN,visa,TOCHIGI,338
-HAMAMATSUSHI,visa,NAKA-KU,1
 UNKNOWN,visa,IWATA-SHI SHIZUOKA,29
 UNKNOWN,visa,KAMAISHI-SHI IWATE,5
 UNKNOWN,visa,KAMIHEI-GUN IWATE,2
@@ -4188,12 +4184,12 @@ UNKNOWN,visa,SHIROISHI-SHI MIYAGI,8
 UNKNOWN,visa,CHUO-SHI YAMANASHI,7
 UNKNOWN,visa,OFUNATO-SHI IWATE,5
 UNKNOWN,visa,NAKAKOMA-GUN YAMANASHI,4
-MIYAGI,visa,SENDAI,2
+04,visa,SENDAI,2
 UNKNOWN,visa,SHUCHI-GUN SHIZUOKA,3
 UNKNOWN,visa,NISHIYATSUSHIRO-GUN YAMANASHI,3
 UNKNOWN,visa,SAWA-GUN GUNMA,8
 UNKNOWN,visa,MIYAGINO-KU SENDAI-SHI MIYAGI,43
-SENDAISHI,visa,AOBA-KU,2
+19,visa,AOBA-KU,11
 UNKNOWN,visa,MIYAGI-GUN MIYAGI,8
 UNKNOWN,visa,WAKABAYASHI-KU SENDAI-SHI MIYAGI,29
 UNKNOWN,visa,NATORI-SHI MIYAGI,15
@@ -4221,11 +4217,11 @@ UNKNOWN,visa,HONJO-SHI SAITAMA,22
 UNKNOWN,visa,NIKKO-SHI TOCHIGI,16
 UNKNOWN,visa,OTA-SHI GUNMA,52
 UNKNOWN,visa,MOTOYOSHI-GUN MIYAGI,2
-TOCHIGI,visa,NIKKO,1
+09,visa,NIKKO,1
 UNKNOWN,visa,ADACHI-GUN FUKUSHIMA,1
 UNKNOWN,visa,KAKUDA-SHI MIYAGI,4
 UNKNOWN,visa,CHICHIBU-GUN SAITAMA,6
-MIYAGI,visa,NATORI,1
+04,visa,NATORI,1
 UNKNOWN,visa,CHICHIBU-SHI SAITAMA,14
 UNKNOWN,visa,WATARI-GUN MIYAGI,9
 UNKNOWN,visa,HIGASHIMATSUSHIMA-SHI MIYAGI,4
@@ -4262,7 +4258,7 @@ UNKNOWN,visa,SOMA-GUN FUKUSHIMA,2
 UNKNOWN,visa,HAIBARA-GUN SHIZUOKA,3
 UNKNOWN,visa,OTSUKI-SHI YAMANASHI,4
 UNKNOWN,visa,SHIMIZU-KU SHIZUOKA-SHI SHIZUOKA,44
-SHIZUOKASHI,visa,AOI-KU,2
+22,visa,AOI-KU,2
 UNKNOWN,visa,OMAEZAKI-SHI SHIZUOKA,5
 UNKNOWN,visa,KANUMA-SHI TOCHIGI,25
 UNKNOWN,visa,SANO-SHI TOCHIGI,25
@@ -4282,7 +4278,7 @@ UNKNOWN,visa,GYODA-SHI SAITAMA,17
 UNKNOWN,visa,KONOSU-SHI SAITAMA,20
 UNKNOWN,visa,HANNO-SHI SAITAMA,15
 UNKNOWN,visa,UENOHARA-SHI YAMANASHI,4
-SAITAMA,visa,HIGASHIMATSUYAMA-SHI,1
+11,visa,HIGASHIMATSUYAMA-SHI,1
 UNKNOWN,visa,HANYU-SHI SAITAMA,16
 UNKNOWN,visa,OME-SHI TOKYO,26
 UNKNOWN,visa,SAKADO-SHI SAITAMA,21
@@ -4315,9 +4311,9 @@ UNKNOWN,visa,IBARAKI,496
 UNKNOWN,visa,FUSSA-SHI TOKYO,9
 UNKNOWN,visa,OKEGAWA-SHI SAITAMA,12
 UNKNOWN,visa,HAGA-GUN TOCHIGI,12
-TOKYO,visa,FUSSA-SHI,1
-SAITAMA,visa,KAWAGOE-SHI,3
-JAPAN,visa,TOKYO-TO,1
+13,visa,FUSSA-SHI,1
+11,visa,KAWAGOE-SHI,3
+20,visa,TOKYO-TO,1
 UNKNOWN,visa,MOKA-SHI TOCHIGI,18
 UNKNOWN,visa,TOKOROZAWA-SHI SAITAMA,43
 UNKNOWN,visa,MUSASHIMURAYAMA-SHI TOKYO,13
@@ -4328,16 +4324,16 @@ UNKNOWN,visa,YUKI-SHI IBARAKI,9
 UNKNOWN,visa,TACHIKAWA-SHI TOKYO,34
 UNKNOWN,visa,SHIRAOKA-SHI SAITAMA,10
 UNKNOWN,visa,HASUDA-SHI SAITAMA,13
-TOKYO,visa,AKISHIMA-SHI,1
+13,visa,AKISHIMA-SHI,1
 UNKNOWN,visa,ASHIGARASHIMO-GUN KANAGAWA,12
 UNKNOWN,visa,FUJIMINO-SHI SAITAMA,18
-SAITAMA,visa,AGEO-SHI,1
+11,visa,AGEO-SHI,1
 UNKNOWN,visa,MISHIMA-SHI SHIZUOKA,20
 UNKNOWN,visa,NISHI-KU SAITAMA-SHI SAITAMA,11
 UNKNOWN,visa,MACHIDA-SHI TOKYO,55
 UNKNOWN,visa,SATTE-SHI SAITAMA,12
 UNKNOWN,visa,HIGASHIYAMATO-SHI TOKYO,18
-TOKYO,visa,HACHIOJI-SHI,1
+13,visa,HACHIOJI-SHI,1
 UNKNOWN,visa,KITA-KU SAITAMA-SHI SAITAMA,18
 UNKNOWN,visa,FUJIMI-SHI SAITAMA,16
 UNKNOWN,visa,MINAMIASHIGARA-SHI KANAGAWA,6
@@ -4347,27 +4343,26 @@ UNKNOWN,visa,HINO-SHI TOKYO,27
 UNKNOWN,visa,SASHIMA-GUN IBARAKI,7
 UNKNOWN,visa,KITAKATSUSHIKA-GUN SAITAMA,12
 UNKNOWN,visa,HIGASHIMURAYAMA-SHI TOKYO,20
-SAITAMA,visa,TOKOROZAWA-SHI,2
+11,visa,TOKOROZAWA-SHI,2
 UNKNOWN,visa,AIKO-GUN KANAGAWA,3
 UNKNOWN,visa,MINAMISAITAMA-GUN SAITAMA,5
 UNKNOWN,visa,KODAIRA-SHI TOKYO,26
 UNKNOWN,visa,OMIYA-KU SAITAMA-SHI SAITAMA,32
-TOKYO,visa,TACHIKAWA-SHI,3
-TOKYO,visa,HINO-SHI,1
+13,visa,TACHIKAWA-SHI,3
+13,visa,HINO-SHI,1
 UNKNOWN,visa,ASHIGARAKAMI-GUN KANAGAWA,9
 UNKNOWN,visa,MINUMA-KU SAITAMA-SHI SAITAMA,23
 UNKNOWN,visa,KUJI-GUN IBARAKI,1
-TOKYO,visa,HIGASHIMURAYAMA-SHI,1
+13,visa,HIGASHIMURAYAMA-SHI,1
 UNKNOWN,visa,KOKUBUNJI-SHI TOKYO,23
 UNKNOWN,visa,KUNITACHI-SHI TOKYO,12
-SAGAMIHARASHI,visa,MIDORI-KU,2
 UNKNOWN,visa,HADANO-SHI KANAGAWA,28
 UNKNOWN,visa,KIYOSE-SHI TOKYO,11
 UNKNOWN,visa,YUKI-GUN IBARAKI,5
 UNKNOWN,visa,IZU-SHI SHIZUOKA,9
 UNKNOWN,visa,CHUO-KU SAITAMA-SHI SAITAMA,20
 UNKNOWN,visa,TAGATA-GUN SHIZUOKA,4
-TOKYO,visa,KODAIRA-SHI,3
+13,visa,KODAIRA-SHI,3
 UNKNOWN,visa,SAKURA-KU SAITAMA-SHI SAITAMA,17
 UNKNOWN,visa,IWATSUKI-KU SAITAMA-SHI SAITAMA,30
 UNKNOWN,visa,CHUO-KU SAGAMIHARA-SHI KANAGAWA,43
@@ -4375,8 +4370,8 @@ UNKNOWN,visa,NIIZA-SHI SAITAMA,25
 UNKNOWN,visa,SHIKI-SHI SAITAMA,12
 UNKNOWN,visa,HITACHIOMIYA-SHI IBARAKI,10
 UNKNOWN,visa,HIGASHIKURUME-SHI TOKYO,12
-TOKYO,visa,KUNITACHI-SHI,2
-SAITAMASHI,visa,OMIYA-KU,3
+13,visa,KUNITACHI-SHI,2
+11,visa,OMIYA-KU,3
 UNKNOWN,visa,SAGAMIHARA-SHI KANAGAWA,10
 UNKNOWN,visa,KASUKABE-SHI SAITAMA,41
 UNKNOWN,visa,NODA-SHI CHIBA,27
@@ -4387,40 +4382,40 @@ UNKNOWN,visa,TAMA-SHI TOKYO,24
 UNKNOWN,visa,ATSUGI-SHI KANAGAWA,49
 UNKNOWN,visa,ODAWARA-SHI KANAGAWA,31
 UNKNOWN,visa,IZUNOKUNI-SHI SHIZUOKA,8
-TOKYO,visa,KOKUBUNJI-SHI,4
+13,visa,KOKUBUNJI-SHI,4
 UNKNOWN,visa,KAMO-GUN SHIZUOKA,8
 UNKNOWN,visa,URAWA-KU SAITAMA-SHI SAITAMA,22
-SAGAMIHARASHI,visa,CHUO-KU,4
+19,visa,CHUO-KU,4
 UNKNOWN,visa,BANDO-SHI IBARAKI,11
-SAITAMA,visa,NIIZA-SHI,2
-SAITAMASHI,visa,CHUO-KU,1
+11,visa,NIIZA-SHI,2
+11,visa,CHUO-KU,1
 UNKNOWN,visa,ASAKA-SHI SAITAMA,22
 UNKNOWN,visa,SHIMOTSUMA-SHI IBARAKI,11
-TOKYO,visa,TAMA-SHI,3
+13,visa,TAMA-SHI,3
 UNKNOWN,visa,KOGANEI-SHI TOKYO,17
 UNKNOWN,visa,NISHITOKYO-SHI TOKYO,37
-SAITAMA,visa,ASAKA-SHI,1
-TOKYO,visa,FUCHU-SHI,3
-TOKYO,visa,KOGANEI-SHI,2
+11,visa,ASAKA-SHI,1
+13,visa,FUCHU-SHI,3
+13,visa,KOGANEI-SHI,2
 UNKNOWN,visa,MINAMI-KU SAITAMA-SHI SAITAMA,27
 UNKNOWN,visa,SAKURAGAWA-SHI IBARAKI,7
 UNKNOWN,visa,MIDORI-KU SAITAMA-SHI SAITAMA,22
 UNKNOWN,visa,MINAMI-KU SAGAMIHARA-SHI KANAGAWA,40
 UNKNOWN,visa,NERIMA-KU TOKYO,98
-TOKYO,visa,NISHITOKYO-SHI,4
+13,visa,NISHITOKYO-SHI,4
 UNKNOWN,visa,TODA-SHI SAITAMA,21
-SAITAMASHI,visa,URAWA-KU,1
+11,visa,URAWA-KU,1
 UNKNOWN,visa,MUSASHINO-SHI TOKYO,23
 UNKNOWN,visa,WAKO-SHI SAITAMA,10
 UNKNOWN,visa,INAGI-SHI TOKYO,10
-TOKYO,visa,NERIMA-KU,14
+13,visa,NERIMA-KU,14
 UNKNOWN,visa,ISEHARA-SHI KANAGAWA,20
 UNKNOWN,visa,IWAKI-SHI FUKUSHIMA,77
 UNKNOWN,visa,ASAO-KU KAWASAKI-SHI KANAGAWA,14
-SAITAMA,visa,WAKO-SHI,3
+11,visa,WAKO-SHI,3
 UNKNOWN,visa,MITAKA-SHI TOKYO,26
-TOKYO,visa,MUSASHINO-SHI,8
-SAITAMASHI,visa,MINAMI-KU,1
+13,visa,MUSASHINO-SHI,8
+11,visa,MINAMI-KU,1
 UNKNOWN,visa,HIRATSUKA-SHI KANAGAWA,50
 UNKNOWN,visa,CHOFU-SHI TOKYO,43
 UNKNOWN,visa,KAWAGUCHI-SHI SAITAMA,94
@@ -4428,82 +4423,79 @@ UNKNOWN,visa,KOSHIGAYA-SHI SAITAMA,63
 UNKNOWN,visa,ATAMI-SHI SHIZUOKA,9
 UNKNOWN,visa,ITABASHI-KU TOKYO,82
 UNKNOWN,visa,WARABI-SHI SAITAMA,12
-TOKYO,visa,MITAKA-SHI,2
+13,visa,MITAKA-SHI,2
 UNKNOWN,visa,NAKA-GUN KANAGAWA,5
 UNKNOWN,visa,JOSO-SHI IBARAKI,17
 UNKNOWN,visa,ZAMA-SHI KANAGAWA,18
 UNKNOWN,visa,TAMA-KU KAWASAKI-SHI KANAGAWA,32
-SAGAMIHARASHI,visa,MINAMI-KU,5
-TOKYO,visa,MACHIDA-SHI,3
+13,visa,MACHIDA-SHI,3
 UNKNOWN,visa,EBINA-SHI KANAGAWA,20
-KANAGAWA,visa,ATSUGI-SHI,3
+14,visa,ATSUGI-SHI,3
 UNKNOWN,visa,SUGINAMI-KU TOKYO,72
-SAITAMA,visa,WARABI-SHI,1
-SAITAMA,visa,KAWAGUCHI-SHI,4
-TOKYO,visa,CHOFU-SHI,3
-TOKYO,visa,ITABASHI-KU,14
+11,visa,WARABI-SHI,1
+11,visa,KAWAGUCHI-SHI,4
+13,visa,CHOFU-SHI,3
+13,visa,ITABASHI-KU,14
 UNKNOWN,visa,AOBA-KU YOKOHAMA-SHI KANAGAWA,25
-SAITAMA,visa,TODA-SHI,1
-KAWASAKISHI,visa,ASAO-KU,2
+11,visa,TODA-SHI,1
+19,visa,ASAO-KU,2
 UNKNOWN,visa,HITACHIOTA-SHI IBARAKI,9
 UNKNOWN,visa,YAMATO-SHI KANAGAWA,40
-TOKYO,visa,SUGINAMI-KU,16
+13,visa,SUGINAMI-KU,16
 UNKNOWN,visa,NAKANO-KU TOKYO,48
-KANAGAWA,visa,EBINA-SHI,1
-KAWASAKISHI,visa,TAMA-KU,3
+14,visa,EBINA-SHI,1
+19,visa,TAMA-KU,3
 UNKNOWN,visa,SETAGAYA-KU TOKYO,116
-KANAGAWA,visa,YAMATO-SHI,2
+14,visa,YAMATO-SHI,2
 UNKNOWN,visa,KOMAE-SHI TOKYO,9
 UNKNOWN,visa,TSUKUBA-SHI IBARAKI,65
 UNKNOWN,visa,KITA-KU TOKYO,50
 UNKNOWN,visa,AYASE-SHI KANAGAWA,16
 UNKNOWN,visa,KASAMA-SHI IBARAKI,16
-SAITAMA,visa,KOSHIGAYA-SHI,2
+11,visa,KOSHIGAYA-SHI,2
 UNKNOWN,visa,MIDORI-KU YOKOHAMA-SHI KANAGAWA,15
-TOKYO,visa,SETAGAYA-KU,23
+13,visa,SETAGAYA-KU,23
 UNKNOWN,visa,MIYAMAE-KU KAWASAKI-SHI KANAGAWA,30
 UNKNOWN,visa,SOKA-SHI SAITAMA,46
 UNKNOWN,visa,KOZA-GUN KANAGAWA,6
-TOKYO,visa,NAKANO-KU,11
-YOKOHAMASHI,visa,MIDORI-KU,4
+13,visa,NAKANO-KU,11
 UNKNOWN,visa,SEYA-KU YOKOHAMA-SHI KANAGAWA,14
 UNKNOWN,visa,HIGASHIIBARAKI-GUN IBARAKI,15
 UNKNOWN,visa,TOSHIMA-KU TOKYO,60
 UNKNOWN,visa,ITO-SHI SHIZUOKA,17
-YOKOHAMASHI,visa,AOBA-KU,9
-JAPAN,visa,KANAGAWA,1
-TOKYO,visa,KITA-KU,11
+20,visa,KANAGAWA,1
+13,visa,KITA-KU,11
 UNKNOWN,visa,FUJISAWA-SHI KANAGAWA,61
 UNKNOWN,visa,YOSHIKAWA-SHI SAITAMA,14
 UNKNOWN,visa,ASAHI-KU YOKOHAMA-SHI KANAGAWA,20
-TOKYO,visa,TOSHIMA-KU,20
+13,visa,TOSHIMA-KU,20
 UNKNOWN,visa,ADACHI-KU TOKYO,134
 UNKNOWN,visa,SHINJUKU-KU TOKYO,88
-KANAGAWA,visa,HIRATSUKA-SHI,2
+14,visa,HIRATSUKA-SHI,2
 UNKNOWN,visa,TAKATSU-KU KAWASAKI-SHI KANAGAWA,29
 UNKNOWN,visa,CHIGASAKI-SHI KANAGAWA,27
-TOKYO,visa,SHINJUKU-KU,40
-TOKYO,visa,TOSHIMA,1
+13,visa,SHINJUKU-KU,40
+13,visa,TOSHIMA,1
 UNKNOWN,visa,SHIBUYA-KU TOKYO,63
-KAWASAKISHI,visa,MIYAMAE-KU,1
+19,visa,MIYAMAE-KU,1
 UNKNOWN,visa,TSUZUKI-KU YOKOHAMA-SHI KANAGAWA,24
-TOKYO,visa,SHIBUYA-KU,30
+13,visa,SHIBUYA-KU,30
 UNKNOWN,visa,IZUMI-KU YOKOHAMA-SHI KANAGAWA,15
-KAWASAKISHI,visa,TAKATSU-KU,2
-YOKOHAMASHI,visa,TSUZUKI-KU,4
+19,visa,TAKATSU-KU,2
+19,visa,TSUZUKI-KU,4
 UNKNOWN,visa,BUNKYO-KU TOKYO,38
-TOKYO,visa,SHINJUKU,2
+13,visa,SHINJUKU,2
 UNKNOWN,visa,ARAKAWA-KU TOKYO,33
 UNKNOWN,visa,NAGAREYAMA-SHI CHIBA,40
-TOKYO,visa,BUNKYO-KU,14
+13,visa,BUNKYO-KU,14
 UNKNOWN,visa,YASHIO-SHI SAITAMA,18
-TOKYO,visa,ADACHI-KU,5
+13,visa,ADACHI-KU,5
 UNKNOWN,visa,MEGURO-KU TOKYO,44
 UNKNOWN,visa,MISATO-SHI SAITAMA,31
 UNKNOWN,visa,NAKAHARA-KU KAWASAKI-SHI KANAGAWA,37
-KANAGAWA,visa,CHIGASAKI-SHI,1
-TOKYO,visa,MEGURO-KU,14
-KAWASAKISHI,visa,NAKAHARA-KU,5
+14,visa,CHIGASAKI-SHI,1
+13,visa,MEGURO-KU,14
+19,visa,NAKAHARA-KU,5
 UNKNOWN,visa,MORIYA-SHI IBARAKI,15
 UNKNOWN,visa,TSUKUBAMIRAI-SHI IBARAKI,11
 UNKNOWN,visa,TAITO-KU TOKYO,57
@@ -4512,133 +4504,131 @@ UNKNOWN,visa,KOHOKU-KU YOKOHAMA-SHI KANAGAWA,45
 UNKNOWN,visa,MINATO-KU TOKYO,98
 UNKNOWN,visa,ISHIOKA-SHI IBARAKI,17
 UNKNOWN,visa,CHIYODA-KU TOKYO,79
-TOKYO,visa,MINATO-KU,47
-TOKYO,visa,ARAKAWA-KU,5
+13,visa,MINATO-KU,47
+13,visa,ARAKAWA-KU,5
 UNKNOWN,visa,KANAGAWA-KU YOKOHAMA-SHI KANAGAWA,31
-TOKYO,visa,CHIYODA-KU,47
+13,visa,CHIYODA-KU,47
 UNKNOWN,visa,KASHIWA-SHI CHIBA,73
 UNKNOWN,visa,KITAIBARAKI-SHI IBARAKI,11
 UNKNOWN,visa,OTA-KU TOKYO,108
-TOKYO,visa,OTA-KU,20
+13,visa,OTA-KU,20
 UNKNOWN,visa,SHIMODA-SHI SHIZUOKA,6
 UNKNOWN,visa,NAKA-SHI IBARAKI,12
 UNKNOWN,visa,TOTSUKA-KU YOKOHAMA-SHI KANAGAWA,21
-TOKYO,visa,TAITO-KU,14
-TOKYO,visa,TAITO,1
+13,visa,TAITO-KU,14
+13,visa,TAITO,1
 UNKNOWN,visa,KATSUSHIKA-KU TOKYO,83
 UNKNOWN,visa,MITO-SHI IBARAKI,56
-KAWASAKI,visa,NAKAHARA-KU,1
+42,visa,NAKAHARA-KU,1
 UNKNOWN,visa,SHINAGAWA-KU TOKYO,64
-TOKYO,visa,CHIYODA,2
-YOKOHAMASHI,visa,KOHOKU-KU,7
-TOKYO,visa,SHINAGAWA-KU,18
+13,visa,CHIYODA,2
+19,visa,KOHOKU-KU,7
+13,visa,SHINAGAWA-KU,18
 UNKNOWN,visa,TAKAHAGI-SHI IBARAKI,6
-TOKYO,visa,KATSUSHIKA-KU,11
+13,visa,KATSUSHIKA-KU,11
 UNKNOWN,visa,CHUO-KU TOKYO,68
 UNKNOWN,visa,SAIWAI-KU KAWASAKI-SHI KANAGAWA,25
-YOKOHAMASHI,visa,TOTSUKA-KU,5
-IBARAKI,visa,TSUKUBA-SHI,2
-TOKYO,visa,CHUO-KU,32
+19,visa,TOTSUKA-KU,5
+08,visa,TSUKUBA-SHI,2
+13,visa,CHUO-KU,32
 UNKNOWN,visa,SUMIDA-KU TOKYO,67
 UNKNOWN,visa,TSURUMI-KU YOKOHAMA-SHI KANAGAWA,41
-KANAGAWA,visa,FUJISAWA-SHI,3
-TOKYO,visa,MINATO,2
+14,visa,FUJISAWA-SHI,3
+13,visa,MINATO,2
 UNKNOWN,visa,MATSUDO-SHI CHIBA,72
 UNKNOWN,visa,KAMAKURA-SHI KANAGAWA,15
-TOKYO,visa,SUMIDA-KU,12
+13,visa,SUMIDA-KU,12
 UNKNOWN,visa,NISHI-KU YOKOHAMA-SHI KANAGAWA,27
 UNKNOWN,visa,SAKAE-KU YOKOHAMA-SHI KANAGAWA,10
 UNKNOWN,visa,KOTO-KU TOKYO,88
 UNKNOWN,visa,MINAMI-KU YOKOHAMA-SHI KANAGAWA,24
 UNKNOWN,visa,KONAN-KU YOKOHAMA-SHI KANAGAWA,27
-KAWASAKISHI,visa,SAIWAI-KU,2
-YOKOHAMASHI,visa,KANAGAWA-KU,4
+19,visa,SAIWAI-KU,2
+19,visa,KANAGAWA-KU,4
 UNKNOWN,visa,OMITAMA-SHI IBARAKI,12
-CHIBA,visa,MATSUDO-SHI,6
+12,visa,MATSUDO-SHI,6
 UNKNOWN,visa,TORIDE-SHI IBARAKI,22
 UNKNOWN,visa,KASUMIGAURA-SHI IBARAKI,6
-YOKOHAMASHI,visa,NISHI-KU,8
 UNKNOWN,visa,TSUCHIURA-SHI IBARAKI,40
-YOKOHAMASHI,visa,TSURUMI-KU,5
+19,visa,TSURUMI-KU,5
 UNKNOWN,visa,EDOGAWA-KU TOKYO,96
-TOKYO,visa,KOTO-KU,16
+13,visa,KOTO-KU,16
 UNKNOWN,visa,HITACHI-SHI IBARAKI,37
-YOKOHAMASHI,visa,KONAN-KU,3
-KANAGAWA,visa,KAMAKURA-SHI,5
-CHIBA,visa,KASHIWA-SHI,3
+19,visa,KONAN-KU,3
+14,visa,KAMAKURA-SHI,5
+12,visa,KASHIWA-SHI,3
 UNKNOWN,visa,NAKA-KU YOKOHAMA-SHI KANAGAWA,40
 UNKNOWN,visa,KAWASAKI-KU KAWASAKI-SHI KANAGAWA,55
-TOKYO,visa,EDOGAWA-KU,10
+13,visa,EDOGAWA-KU,10
 UNKNOWN,visa,ABIKO-SHI CHIBA,23
-YOKOHAMASHI,visa,NAKA-KU,7
-KAWASAKISHI,visa,KAWASAKI-KU,3
+19,visa,KAWASAKI-KU,3
 UNKNOWN,visa,ISOGO-KU YOKOHAMA-SHI KANAGAWA,19
-KANAGAWA,visa,YOKOHAMA,1
+14,visa,YOKOHAMA,1
 UNKNOWN,visa,ICHIKAWA-SHI CHIBA,59
 UNKNOWN,visa,HITACHINAKA-SHI IBARAKI,31
 UNKNOWN,visa,NAKA-GUN IBARAKI,7
-IBARAKI,visa,TSUCHIURA-SHI,1
-CHIBA,visa,MATSUDO,2
+08,visa,TSUCHIURA-SHI,1
+12,visa,MATSUDO,2
 UNKNOWN,visa,USHIKU-SHI IBARAKI,15
-CHIBA,visa,ICHIKAWA-SHI,6
+12,visa,ICHIKAWA-SHI,6
 UNKNOWN,visa,ZUSHI-SHI KANAGAWA,8
 UNKNOWN,visa,KANAZAWA-KU YOKOHAMA-SHI KANAGAWA,27
 UNKNOWN,visa,INASHIKI-GUN IBARAKI,14
 UNKNOWN,visa,KAMAGAYA-SHI CHIBA,23
 UNKNOWN,visa,URAYASU-SHI CHIBA,30
-JAPAN,visa,ZUSHI,1
+20,visa,ZUSHI,1
 UNKNOWN,visa,MIURA-GUN KANAGAWA,4
-CHIBA,visa,URAYASU-SHI,5
-YOKOHAMASHI,visa,KANAZAWA-KU,2
+12,visa,URAYASU-SHI,5
+19,visa,KANAZAWA-KU,2
 UNKNOWN,visa,FUNABASHI-SHI CHIBA,92
 UNKNOWN,visa,RYUGASAKI-SHI IBARAKI,19
-CHIBA,visa,URAYASU,1
+12,visa,URAYASU,1
 UNKNOWN,visa,YOKOSUKA-SHI KANAGAWA,60
 UNKNOWN,visa,SHIROI-SHI CHIBA,10
-CHIBA,visa,FUNABASHI-SHI,9
+12,visa,FUNABASHI-SHI,9
 UNKNOWN,visa,INZAI-SHI CHIBA,28
 UNKNOWN,visa,KITASOMA-GUN IBARAKI,2
 UNKNOWN,visa,NARASHINO-SHI CHIBA,26
 UNKNOWN,visa,HOKOTA-SHI IBARAKI,11
-KANAGAWA,visa,YOKOSUKA-SHI,2
+14,visa,YOKOSUKA-SHI,2
 UNKNOWN,visa,YACHIYO-SHI CHIBA,29
-JAPAN,visa,YOKOSUKA,4
-CHIBA,visa,NARASHINO-SHI,4
+20,visa,YOKOSUKA,4
+12,visa,NARASHINO-SHI,4
 UNKNOWN,visa,NAMEGATA-SHI IBARAKI,7
 UNKNOWN,visa,INASHIKI-SHI IBARAKI,9
 UNKNOWN,visa,MIURA-SHI KANAGAWA,6
 UNKNOWN,visa,HANAMIGAWA-KU CHIBA-SHI CHIBA,24
 UNKNOWN,visa,MIHAMA-KU CHIBA-SHI CHIBA,17
-CHIBASHI,visa,HANAMIGAWA-KU,1
+12,visa,HANAMIGAWA-KU,1
 UNKNOWN,visa,KISARAZU-SHI CHIBA,36
-CHIBASHI,visa,MIHAMA-KU,2
+12,visa,MIHAMA-KU,2
 UNKNOWN,visa,IMBA-GUN CHIBA,10
 UNKNOWN,visa,INAGE-KU CHIBA-SHI CHIBA,21
 UNKNOWN,visa,SAKURA-SHI CHIBA,24
-CHIBASHI,visa,INAGE-KU,2
+12,visa,INAGE-KU,2
 UNKNOWN,visa,FUTTSU-SHI CHIBA,10
-CHIBA,visa,KISARAZU,1
+12,visa,KISARAZU,1
 UNKNOWN,visa,YOTSUKAIDO-SHI CHIBA,13
 UNKNOWN,visa,CHUO-KU CHIBA-SHI CHIBA,52
 UNKNOWN,visa,WAKABA-KU CHIBA-SHI CHIBA,24
 UNKNOWN,visa,SODEGAURA-SHI CHIBA,17
-CHIBA,visa,CHIBA,3
+12,visa,CHIBA,3
 UNKNOWN,visa,KIMITSU-SHI CHIBA,20
 UNKNOWN,visa,NARITA-SHI CHIBA,39
-CHIBASHI,visa,CHUO-KU,2
+12,visa,CHUO-KU,2
 UNKNOWN,visa,ICHIHARA-SHI CHIBA,58
 UNKNOWN,visa,KATORI-GUN CHIBA,7
-CHIBA,visa,NARITA,5
+12,visa,NARITA,5
 UNKNOWN,visa,TOMISATO-SHI CHIBA,8
 UNKNOWN,visa,ITAKO-SHI IBARAKI,9
 UNKNOWN,visa,MIDORI-KU CHIBA-SHI CHIBA,18
-CHIBA,visa,SHISUI,1
+12,visa,SHISUI,1
 UNKNOWN,visa,KATORI-SHI CHIBA,18
 UNKNOWN,visa,KASHIMA-SHI IBARAKI,14
 UNKNOWN,visa,YACHIMATA-SHI CHIBA,16
 UNKNOWN,visa,AWA-GUN CHIBA,2
-NARITASHI,visa,FURUGOME,1
-NARITASHI,visa,SANRIZUKA,2
+19,visa,FURUGOME,1
+19,visa,SANRIZUKA,2
 UNKNOWN,visa,SAMBU-GUN CHIBA,13
 UNKNOWN,visa,MINAMIBOSO-SHI CHIBA,8
 UNKNOWN,visa,SAMMU-SHI CHIBA,10
@@ -4655,138 +4645,138 @@ UNKNOWN,visa,ISUMI-GUN CHIBA,5
 UNKNOWN,visa,CHOSHI-SHI CHIBA,14
 UNKNOWN,visa,ISUMI-SHI CHIBA,6
 UNKNOWN,visa,KATSUURA-SHI CHIBA,5
-FUKUOKA,western_union,Higashi Ku,1
-AICHI,western_union,Nagoya,9
-SHIZUOKA,western_union,Shizuoka Shi,4
-TOKYO,western_union,Kita Ku,1
-CHIBA,western_union,Yachiyo,1
-TOKYO,western_union,Ota,1
-KANAGAWA,western_union,Yokohama,2
-OKINAWA,western_union,Okinawa Shi,1
-OKINAWA,western_union,Nakagami Gun,1
-OKINAWA,western_union,Chatan,1
-NAGASAKI,western_union,Nagasaki,1
-FUKUOKA,western_union,Fukuoka Shi,3
-FUKUOKA,western_union,Fukuoka,2
-KAGOSHIMA,western_union,Kagoshima Shi,1
-KYOTO,western_union,Kyoto,1
-OSAKA,western_union,Ikeda,1
-HYOGO,western_union,Kakogawa,1
-SHIGA,western_union,Kusatsu Shi,1
-HYOGO,western_union,Kakogawa Shi,1
-HYOGO,western_union,Kobe,2
-OSAKA,western_union,Osaka,6
-OSAKA,western_union,Osaka Shi,3
-OSAKA,western_union,Shijonawate,1
-SHIZUOKA,western_union,Yaizu Shi,1
-SHIZUOKA,western_union,Numazu Shi,1
-KANAGAWA,western_union,Yokosuka Shi,1
-SHIZUOKA,western_union,Shizuoka,2
-SHIZUOKA,western_union,Kakegawa,1
-SHIZUOKA,western_union,Iwata Shi,1
-KANAGAWA,western_union,Hiratsuka,2
-SHIZUOKA,western_union,Fuji,1
-KANAGAWA,western_union,Hiratsuka Shi,1
-SHIZUOKA,western_union,Fuji Shi,1
-HOKKAIDO,western_union,Abuta Gun Kutchan Cho,1
-AKITA,western_union,Yokote Shi,1
-YAMAGATA,western_union,Sakata Shi,1
-YAMAGATA,western_union,Yamagata,1
-MIYAGI,western_union,Natori,1
-AKITA,western_union,Akita,1
-AKITA,western_union,Akita Shi,1
-IWATE,western_union,Morioka Shi,1
-FUKUSHIMA,western_union,Fukushima,2
-FUKUSHIMA,western_union,Nihonmatsu,1
-FUKUSHIMA,western_union,Aizuwakamatsu,1
-AKITA,western_union,Odate Shi,1
-FUKUSHIMA,western_union,Koriyama Shi,1
-FUKUSHIMA,western_union,Koriyama,1
-FUKUSHIMA,western_union,Sukagawa,1
-SHIZUOKA,western_union,Kosai,1
-SHIZUOKA,western_union,Hamamatsu,3
-HIROSHIMA,western_union,Hiroshima,1
-HIROSHIMA,western_union,Hiroshima Shi,1
-EHIME,western_union,Matsuyama Shi,2
-YAMANASHI,western_union,Nakakoma Gun,1
-AICHI,western_union,Kasugai,1
-KAGAWA,western_union,Marugame Shi,2
-AICHI,western_union,Miyoshi,1
-AICHI,western_union,Kariya,1
-HIROSHIMA,western_union,Fukuyama Shi,1
-AICHI,western_union,Toyota Shi,1
-AICHI,western_union,Nishio,2
-AICHI,western_union,Okazaki Shi,1
-HIROSHIMA,western_union,Mihara Shi,1
-AICHI,western_union,Toyokawa Shi,1
-AICHI,western_union,Toyohashi Shi,1
-AICHI,western_union,Toyohashi,1
-SHIGA,western_union,Koka,1
-ISHIKAWA,western_union,Kanazawa,1
-OSAKA,western_union,Sakai,1
-NARA,western_union,Nara,1
-GIFU,western_union,Gifu,1
-OKAYAMA,western_union,Okayama Shi,3
-GIFU,western_union,Kagamigahara Shi,1
-AICHI,western_union,Ichinomiya,1
-OKAYAMA,western_union,Kurashiki Shi,1
-AICHI,western_union,Iwakura,1
+40,western_union,Higashi Ku,1
+23,western_union,Nagoya,9
+22,western_union,Shizuoka Shi,4
+13,western_union,Kita Ku,1
+12,western_union,Yachiyo,1
+13,western_union,Ota,1
+14,western_union,Yokohama,2
+47,western_union,Okinawa Shi,1
+47,western_union,Nakagami Gun,1
+47,western_union,Chatan,1
+42,western_union,Nagasaki,1
+40,western_union,Fukuoka Shi,3
+40,western_union,Fukuoka,2
+46,western_union,Kagoshima Shi,1
+26,western_union,Kyoto,1
+27,western_union,Ikeda,1
+28,western_union,Kakogawa,1
+25,western_union,Kusatsu Shi,1
+28,western_union,Kakogawa Shi,1
+28,western_union,Kobe,2
+27,western_union,Osaka,6
+27,western_union,Osaka Shi,3
+27,western_union,Shijonawate,1
+22,western_union,Yaizu Shi,1
+22,western_union,Numazu Shi,1
+14,western_union,Yokosuka Shi,1
+22,western_union,Shizuoka,2
+22,western_union,Kakegawa,1
+22,western_union,Iwata Shi,1
+14,western_union,Hiratsuka,2
+22,western_union,Fuji,1
+14,western_union,Hiratsuka Shi,1
+22,western_union,Fuji Shi,1
+01,western_union,Abuta Gun Kutchan Cho,1
+05,western_union,Yokote Shi,1
+06,western_union,Sakata Shi,1
+06,western_union,Yamagata,1
+04,western_union,Natori,1
+05,western_union,Akita,1
+05,western_union,Akita Shi,1
+03,western_union,Morioka Shi,1
+07,western_union,Fukushima,2
+07,western_union,Nihonmatsu,1
+07,western_union,Aizuwakamatsu,1
+05,western_union,Odate Shi,1
+07,western_union,Koriyama Shi,1
+07,western_union,Koriyama,1
+07,western_union,Sukagawa,1
+22,western_union,Kosai,1
+22,western_union,Hamamatsu,3
+34,western_union,Hiroshima,1
+34,western_union,Hiroshima Shi,1
+38,western_union,Matsuyama Shi,2
+19,western_union,Nakakoma Gun,1
+23,western_union,Kasugai,1
+37,western_union,Marugame Shi,2
+23,western_union,Miyoshi,1
+23,western_union,Kariya,1
+34,western_union,Fukuyama Shi,1
+23,western_union,Toyota Shi,1
+23,western_union,Nishio,2
+23,western_union,Okazaki Shi,1
+34,western_union,Mihara Shi,1
+23,western_union,Toyokawa Shi,1
+23,western_union,Toyohashi Shi,1
+23,western_union,Toyohashi,1
+25,western_union,Koka,1
+17,western_union,Kanazawa,1
+27,western_union,Sakai,1
+29,western_union,Nara,1
+21,western_union,Gifu,1
+33,western_union,Okayama Shi,3
+21,western_union,Kagamigahara Shi,1
+23,western_union,Ichinomiya,1
+33,western_union,Kurashiki Shi,1
+23,western_union,Iwakura,1
 MIE,western_union,Suzuka,1
-AICHI,western_union,Inuyama Shi,1
-AICHI,western_union,Komaki,1
-AICHI,western_union,Nagoya Shi,5
-GIFU,western_union,Kani,1
-TOKYO,western_union,Hachioji Shi,1
-TOKYO,western_union,Shinjuku Ku,3
-TOKYO,western_union,Hachioji,1
-CHIBA,western_union,Funabashi-city,1
-TOKYO,western_union,Shinjuku,1
-TOKYO,western_union,Shiunjuku,2
-TOKYO,western_union,Nakano,1
-CHIBA,western_union,Ichikawa,1
-TOKYO,western_union,Tachikawa Shi,1
-TOKYO,western_union,Edogawa-ku,1
-TOKYO,western_union,Toshima Ku,1
-CHIBA,western_union,Kisarazu,1
-CHIBA,western_union,Mobara Shi,1
-KANAGAWA,western_union,Yokohama Shi,3
-CHIBA,western_union,Ichihara Shi,1
-KANAGAWA,western_union,Kawasaki Shi,2
-KANAGAWA,western_union,Sagamihara Shi,1
-TOKYO,western_union,Ota-ku,1
-SAITAMA,western_union,Kasukabe,1
-SAITAMA,western_union,Higashi Matsuyama,1
-IBARAKI,western_union,Kamisu,1
-SAITAMA,western_union,Koshigaya,1
-SAITAMA,western_union,Sakado,1
-CHIBA,western_union,Abiko,1
-SAITAMA,western_union,Saitama Shi,2
-SAITAMA,western_union,Saitama,1
-SAITAMA,western_union,Kawagoe,1
-CHIBA,western_union,Matsudo,1
-SAITAMA,western_union,Kawaguchi,2
-SAITAMA,western_union,Soka,1
-TOKYO,western_union,Adachi Ku,1
-AOMORI,western_union,Hirosaki Shi,1
-FUKUSHIMA,western_union,Iwaki,2
-AOMORI,western_union,Hachinohe Shi,1
-IBARAKI,western_union,Hitachi,1
-TOCHIGI,western_union,Utsunomiya,1
-TOCHIGI,western_union,Utsunomiya Shi,1
-TOCHIGI,western_union,Moka Shi,1
-IBARAKI,western_union,Mito Shi,1
-TOCHIGI,western_union,Sano,1
-GUNMA,western_union,Isezaki,1
-GUNMA,western_union,Oura,1
-IBARAKI,western_union,Tsuchiura,1
-IBARAKI,western_union,Joso,1
-IBARAKI,western_union,Tsukuba,1
-KANAGAWA,western_union,Aikou,1
-TOKYO,western_union,Ota Ku,1
-TOKYO,western_union,Machida Shi,2
-CHIBA,western_union,Chiba,1
-TOKYO,western_union,Minato Ku,3
-TOKYO,western_union,Setagaya,1
-TOKYO,western_union,Minato,1
-TOKYO,western_union,Chuo Ku,2
-TOKYO,western_union,Sumida,1
+23,western_union,Inuyama Shi,1
+23,western_union,Komaki,1
+23,western_union,Nagoya Shi,5
+21,western_union,Kani,1
+13,western_union,Hachioji Shi,1
+13,western_union,Shinjuku Ku,3
+13,western_union,Hachioji,1
+12,western_union,Funabashi-city,1
+13,western_union,Shinjuku,1
+13,western_union,Shiunjuku,2
+13,western_union,Nakano,1
+12,western_union,Ichikawa,1
+13,western_union,Tachikawa Shi,1
+13,western_union,Edogawa-ku,1
+13,western_union,Toshima Ku,1
+12,western_union,Kisarazu,1
+12,western_union,Mobara Shi,1
+14,western_union,Yokohama Shi,3
+12,western_union,Ichihara Shi,1
+14,western_union,Kawasaki Shi,2
+14,western_union,Sagamihara Shi,1
+13,western_union,Ota-ku,1
+11,western_union,Kasukabe,1
+11,western_union,Higashi Matsuyama,1
+08,western_union,Kamisu,1
+11,western_union,Koshigaya,1
+11,western_union,Sakado,1
+12,western_union,Abiko,1
+11,western_union,Saitama Shi,2
+11,western_union,Saitama,1
+11,western_union,Kawagoe,1
+12,western_union,Matsudo,1
+11,western_union,Kawaguchi,2
+11,western_union,Soka,1
+13,western_union,Adachi Ku,1
+02,western_union,Hirosaki Shi,1
+07,western_union,Iwaki,2
+02,western_union,Hachinohe Shi,1
+08,western_union,Hitachi,1
+09,western_union,Utsunomiya,1
+09,western_union,Utsunomiya Shi,1
+09,western_union,Moka Shi,1
+08,western_union,Mito Shi,1
+09,western_union,Sano,1
+10,western_union,Isezaki,1
+10,western_union,Oura,1
+08,western_union,Tsuchiura,1
+08,western_union,Joso,1
+08,western_union,Tsukuba,1
+14,western_union,Aikou,1
+13,western_union,Ota Ku,1
+13,western_union,Machida Shi,2
+12,western_union,Chiba,1
+13,western_union,Minato Ku,3
+13,western_union,Setagaya,1
+13,western_union,Minato,1
+13,western_union,Chuo Ku,2
+13,western_union,Sumida,1

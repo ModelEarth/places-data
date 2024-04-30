@@ -6,7 +6,7 @@ UNKNOWN,american_eagle_outfitters,Salmiya,1
 UNKNOWN,american_eagle_outfitters,Kuwait City Al Rai,2
 UNKNOWN,american_eagle_outfitters,Al Fahaheel,1
 KU,ashley_furniture,Kuwait City,1
-FAHADALSALEMSTALQUBLATOW,avis,Kuwait,1
+AH,avis,Kuwait,1
 KUWAIT,avis,Kuwait,1
 UNKNOWN,bmw_group,Kuwait,2
 UNKNOWN,bmw_group,Safat,1
@@ -54,10 +54,10 @@ UNKNOWN,hm,Fahaheel,1
 06,hugo_boss,Zahra,2
 06,hugo_boss,Khiran,1
 UNKNOWN,ikea,الكويت,2
-ALFARWANIYAH,ikks,KUWAIT,1
-JAHRA,lovisa,unknown,1
+FA,ikks,KUWAIT,1
+JA,lovisa,unknown,1
 KUWAIT,lovisa,Kuwait City,1
-ALAHMADI,lovisa,Kuwait,1
+AH,lovisa,Kuwait,1
 UNKNOWN,man_truck_and_bus,Kuwait,1
 UNKNOWN,marriott,Kuwait City,5
 UNKNOWN,maserati,SAFAT,1
@@ -157,18 +157,17 @@ UNKNOWN,next,Al Sabah,1
 UNKNOWN,next,Abdullah Mubarak,1
 UNKNOWN,nike,Kuwait City,4
 UNKNOWN,nissan_europe,unknown,16
-HAWALLI,orangetheory_fitness,Salmiya,1
-ALAHMADI,orangetheory_fitness,EGAILA,1
-ALAHMADI,orangetheory_fitness,Kuwait City,1
-HAWALLI,orangetheory_fitness,Al Farwaniyah,1
+HA,orangetheory_fitness,Salmiya,1
+AH,orangetheory_fitness,EGAILA,1
+AH,orangetheory_fitness,Kuwait City,1
+HA,orangetheory_fitness,Al Farwaniyah,1
 UNKNOWN,ovs,Salmiya,1
 UNKNOWN,petit_bateau,Kuwait City,1
-MUHAFAZATHAWALLI,shake_shack,unknown,3
-ALFARWANIYAH,shake_shack,unknown,2
-ALASIMAH,shake_shack,unknown,3
+HA,shake_shack,unknown,3
+FA,shake_shack,unknown,2
+AH,shake_shack,unknown,4
 UNKNOWN,shake_shack,unknown,1
-ALAHMADI,shake_shack,unknown,1
-MUBARAKALKABIR,shake_shack,unknown,1
+MU,shake_shack,unknown,1
 UNKNOWN,sixt,Salmiya,1
 UNKNOWN,sixt,Kuwait City,1
 UNKNOWN,sixt,Farwaniyah,1
@@ -423,109 +422,108 @@ UNKNOWN,visa,SHUWAIKH INDUSTRIAL AREA,1
 UNKNOWN,visa,AL SALAM,1
 UNKNOWN,visa,CINEMA AL SALMIYA,3
 UNKNOWN,visa,FAILAKA ISLAND,1
-AHMADIGOVERNORATE,western_union,Kabd,1
-JAHRAGOVERNORATE,western_union,Al Kabd,1
-AHMADIGOVERNORATE,western_union,Wafra,4
-JAHRAGOVERNORATE,western_union,Abdali,2
-HAWALLIGOVERNORATE,western_union,Salmiya,61
-HAWALLIGOVERNORATE,western_union,Rumaithiya,1
-HAWALLIGOVERNORATE,western_union,Salwa,11
+AH,western_union,Kabd,1
+JA,western_union,Al Kabd,1
+AH,western_union,Wafra,4
+JA,western_union,Abdali,2
+HA,western_union,Salmiya,61
+HA,western_union,Rumaithiya,1
+HA,western_union,Salwa,11
 KUWAIT,western_union,Kuwait,10
-MUBARAKALKABEERGOVERNORATE,western_union,Sabah Al Salem,7
-AHMADIGOVERNORATE,western_union,Al Khiran,4
-CAPITALGOVERNORATE,western_union,Kuwait City,62
-CAPITALGOVERNORATE,western_union,Al Daiya,2
-HAWALLIGOVERNORATE,western_union,Hawally,46
-CAPITALGOVERNORATE,western_union,Bneid Algar,2
-HAWALLIGOVERNORATE,western_union,Shaab,2
-HAWALLIGOVERNORATE,western_union,Mishref,4
-HAWALLIGOVERNORATE,western_union,Jabriya,8
-HAWALLIGOVERNORATE,western_union,Bayan,1
-CAPITALGOVERNORATE,western_union,Dasma,1
-AHMADIGOVERNORATE,western_union,Al Masayel,1
-HAWALLIGOVERNORATE,western_union,Sharq,1
-AHMADIGOVERNORATE,western_union,Al Adan,2
-AHMADIGOVERNORATE,western_union,Fintas,8
-AHMADIGOVERNORATE,western_union,Sabah Al Ahmed Marine Area,1
-AHMADIGOVERNORATE,western_union,Sabah Ahmed,1
-CAPITALGOVERNORATE,western_union,Qadsiya,1
-CAPITALGOVERNORATE,western_union,Mansouriya,1
-CAPITALGOVERNORATE,western_union,Sharq,1
-AHMADIGOVERNORATE,western_union,Mahboula,39
-CAPITALGOVERNORATE,western_union,Al Nuzha,1
-AHMADIGOVERNORATE,western_union,Abu Halifa,10
-CAPITALGOVERNORATE,western_union,Surra,2
+MU,western_union,Sabah Al Salem,7
+AH,western_union,Al Khiran,4
+KU,western_union,Kuwait City,62
+KU,western_union,Al Daiya,2
+HA,western_union,Hawally,46
+KU,western_union,Bneid Algar,2
+HA,western_union,Shaab,2
+HA,western_union,Mishref,4
+HA,western_union,Jabriya,8
+HA,western_union,Bayan,1
+KU,western_union,Dasma,1
+AH,western_union,Al Masayel,1
+HA,western_union,Sharq,1
+AH,western_union,Al Adan,2
+AH,western_union,Fintas,8
+AH,western_union,Sabah Al Ahmed Marine Area,1
+AH,western_union,Sabah Ahmed,1
+KU,western_union,Qadsiya,1
+KU,western_union,Mansouriya,1
+KU,western_union,Sharq,1
+AH,western_union,Mahboula,39
+KU,western_union,Al Nuzha,1
+AH,western_union,Abu Halifa,10
+KU,western_union,Surra,2
 KUWAIT,western_union,Surra,2
-CAPITALGOVERNORATE,western_union,Qibla,1
-CAPITALGOVERNORATE,western_union,Nuzha,2
-AHMADIGOVERNORATE,western_union,Eqaila,9
-AHMADIGOVERNORATE,western_union,Egaila,2
-MUBARAKALKABEERGOVERNORATE,western_union,Al Qurain,11
-CAPITALGOVERNORATE,western_union,Shamiya,1
-CAPITALGOVERNORATE,western_union,Shuwaikh,11
-HAWALLIGOVERNORATE,western_union,Hateen,1
-AHMADIGOVERNORATE,western_union,Mangaf,21
-CAPITALGOVERNORATE,western_union,Al Faiha,1
-HAWALLIGOVERNORATE,western_union,Al Surra,1
-CAPITALGOVERNORATE,western_union,Abdullah Al Salem,1
-FARWANIYAGOVERNORATE,western_union,Jleeb Al Shuyoukh,44
-CAPITALGOVERNORATE,western_union,Rawda,1
+KU,western_union,Qibla,1
+KU,western_union,Nuzha,2
+AH,western_union,Eqaila,9
+AH,western_union,Egaila,2
+MU,western_union,Al Qurain,11
+KU,western_union,Shamiya,1
+KU,western_union,Shuwaikh,11
+HA,western_union,Hateen,1
+AH,western_union,Mangaf,21
+KU,western_union,Al Faiha,1
+HA,western_union,Al Surra,1
+KU,western_union,Abdullah Al Salem,1
+FA,western_union,Jleeb Al Shuyoukh,44
+KU,western_union,Rawda,1
 KUWAIT,western_union,Kuwait City,1
-AHMADIGOVERNORATE,western_union,Al Riqqa,1
-AHMADIGOVERNORATE,western_union,Fahaheel,29
-AHMADIGOVERNORATE,western_union,Fahad Al Ahmad,1
-CAPITALGOVERNORATE,western_union,Mahboula,1
-MUBARAKALKABEERGOVERNORATE,western_union,Mubarak Alkabeer,1
-FARWANIYAGOVERNORATE,western_union,Farwaniya,67
-CAPITALGOVERNORATE,western_union,Kaifan,1
-CAPITALGOVERNORATE,western_union,Qurtoba,3
-AHMADIGOVERNORATE,western_union,Hadiya,1
-AHMADIGOVERNORATE,western_union,Sabahiya,2
-CAPITALGOVERNORATE,western_union,Khaldiya,1
-HAWALLIGOVERNORATE,western_union,Al Siddiq,1
-FARWANIYAGOVERNORATE,western_union,Al Zahra,1
-FARWANIYAGOVERNORATE,western_union,Khaitan,27
-CAPITALGOVERNORATE,western_union,Al Rai,1
-CAPITALGOVERNORATE,western_union,Yarmouk,1
-AHMADIGOVERNORATE,western_union,Dahar,1
-ALAHMADI,western_union,Sabahiya,2
-AHMADIGOVERNORATE,western_union,South Sabahiya,1
-FARWANIYAGOVERNORATE,western_union,Omariya,1
-MUBARAKALKABEERGOVERNORATE,western_union,Subhan,1
-AHMADIGOVERNORATE,western_union,Jaber Ali,2
-FARWANIYAGOVERNORATE,western_union,Al Rai,3
-FARWANIYAGOVERNORATE,western_union,Riggae,11
-AHMADIGOVERNORATE,western_union,Ahmadi,3
-FARWANIYAGOVERNORATE,western_union,Rehab,1
-FARWANIYAGOVERNORATE,western_union,Ardiya,3
-CAPITALGOVERNORATE,western_union,Al Doha,1
-AHMADIGOVERNORATE,western_union,Sulaibikhat,1
-CAPITALGOVERNORATE,western_union,Sulaibikhat,3
-MUBARAKALKABEERGOVERNORATE,western_union,Sabah Al Nasser,1
-FARWANIYAGOVERNORATE,western_union,Sabah Al Nasser,2
-FARWANIYAGOVERNORATE,western_union,Abdullah Mubarak,1
-JAHRA,western_union,Nahda,2
-HAWALLI,western_union,Mubarak Al-abdullah Block 3,1
-FARWANIYAGOVERNORATE,western_union,Andalus,6
-FARWANIYAGOVERNORATE,western_union,Hassawi,1
-AHMADIGOVERNORATE,western_union,Sabah Al Ahmed,3
-MUBARAKALKABEERGOVERNORATE,western_union,Sabah Al Ahmed,1
-CAPITALGOVERNORATE,western_union,Jaber Al Ahmad City,1
-AHMADIGOVERNORATE,western_union,Jaber Al Ahmed,1
-CAPITALGOVERNORATE,western_union,Al Qirawan,1
-JAHRAGOVERNORATE,western_union,Sulaibiya,5
-CAPITALGOVERNORATE,western_union,Sulaibiya,1
-AHMADIGOVERNORATE,western_union,Sulaibiya,2
-JAHRAGOVERNORATE,western_union,Jaber Al Ahmad City,1
-FARWANIYAGOVERNORATE,western_union,Andalous,1
-JAHRAGOVERNORATE,western_union,Al Jahra,21
-JAHRAGOVERNORATE,western_union,Jahra,1
-CAPITALGOVERNORATE,western_union,Al Jahra,3
-AHMADIGOVERNORATE,western_union,Al Jahra,1
-JAHRAGOVERNORATE,western_union,Saad Al Abdullah,3
-JAHRAGOVERNORATE,western_union,Al Naeem,2
-ALAHMADI,western_union,Sabah Al Ahmad City,2
-MUBARAKALKABEERGOVERNORATE,western_union,Al Qusor,1
-CAPITALGOVERNORATE,western_union,Al Naeem,1
-JAHRAGOVERNORATE,western_union,Al Oyoun,1
-JAHRAGOVERNORATE,western_union,Al Nasseem,1
+AH,western_union,Al Riqqa,1
+AH,western_union,Fahaheel,29
+AH,western_union,Fahad Al Ahmad,1
+KU,western_union,Mahboula,1
+MU,western_union,Mubarak Alkabeer,1
+FA,western_union,Farwaniya,67
+KU,western_union,Kaifan,1
+KU,western_union,Qurtoba,3
+AH,western_union,Hadiya,1
+AH,western_union,Sabahiya,4
+KU,western_union,Khaldiya,1
+HA,western_union,Al Siddiq,1
+FA,western_union,Al Zahra,1
+FA,western_union,Khaitan,27
+KU,western_union,Al Rai,1
+KU,western_union,Yarmouk,1
+AH,western_union,Dahar,1
+AH,western_union,South Sabahiya,1
+FA,western_union,Omariya,1
+MU,western_union,Subhan,1
+AH,western_union,Jaber Ali,2
+FA,western_union,Al Rai,3
+FA,western_union,Riggae,11
+AH,western_union,Ahmadi,3
+FA,western_union,Rehab,1
+FA,western_union,Ardiya,3
+KU,western_union,Al Doha,1
+AH,western_union,Sulaibikhat,1
+KU,western_union,Sulaibikhat,3
+MU,western_union,Sabah Al Nasser,1
+FA,western_union,Sabah Al Nasser,2
+FA,western_union,Abdullah Mubarak,1
+JA,western_union,Nahda,2
+HA,western_union,Mubarak Al-abdullah Block 3,1
+FA,western_union,Andalus,6
+FA,western_union,Hassawi,1
+AH,western_union,Sabah Al Ahmed,3
+MU,western_union,Sabah Al Ahmed,1
+KU,western_union,Jaber Al Ahmad City,1
+AH,western_union,Jaber Al Ahmed,1
+KU,western_union,Al Qirawan,1
+JA,western_union,Sulaibiya,5
+KU,western_union,Sulaibiya,1
+AH,western_union,Sulaibiya,2
+JA,western_union,Jaber Al Ahmad City,1
+FA,western_union,Andalous,1
+JA,western_union,Al Jahra,21
+JA,western_union,Jahra,1
+KU,western_union,Al Jahra,3
+AH,western_union,Al Jahra,1
+JA,western_union,Saad Al Abdullah,3
+JA,western_union,Al Naeem,2
+AH,western_union,Sabah Al Ahmad City,2
+MU,western_union,Al Qusor,1
+KU,western_union,Al Naeem,1
+JA,western_union,Al Oyoun,1
+JA,western_union,Al Nasseem,1

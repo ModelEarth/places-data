@@ -1,4 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406400,aldi_sud_au,ALDI Wallsend,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/wallsend/32-kokera-street,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-20:00; Sa-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
+https://store.aldi.com.au/#25406739,aldi_sud_au,ALDI Fletcher,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/fletcher/cnr-minmi-road-britannia-street,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-20:00; Sa-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
 AU-1086,anytime_fitness,Anytime Fitness,,Wallsend,NSW,,AU,+61 480 120 968,https://anytimefitness.com.au/gyms/au-1086/wallsend-nsw-2287/,,Anytime Fitness,Q4778364
 RED0003912,australia_post_au,,,MINMI,NSW,,AU,,,,Australia Post,Q1142936
 RED0003920,australia_post_au,,,FLETCHER,NSW,,AU,,,,Australia Post,Q1142936
@@ -38,6 +40,7 @@ RED0003919,australia_post_au,,,ELERMORE VALE,NSW,,AU,,,,Australia Post,Q1142936
 ,visa,,,ELERMORE VALE,NSW,,AU,,,,,
 ,visa,,,WALLSEND,NSW,,AU,,,,,
 ,visa,,,WALLSEND,NSW,,AU,,,,,
+,visa,,,WALLSEND,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,WALLSEND,NSW,,AU,,,,,
 ,visa,,,MARYLAND,NSW,,AU,,,,,
 ,visa,,,WALLSEND,NSW,,AU,,,,,

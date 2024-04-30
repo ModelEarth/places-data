@@ -3,341 +3,340 @@ UNKNOWN,accor,unknown,28
 UNKNOWN,adidas,Kuala Lumpur,1
 06,adidas,Pahang,2
 01,adidas,Indahpura,2
-WILAYAHPERSEKUTUANKUALALUMPUR,adidas,Kuala Lumpur,1
+14,adidas,Kuala Lumpur,8
 07,adidas,Penang,1
-14,adidas,Kuala Lumpur,7
 10,adidas,Selangor,1
 10,adidas,Petaling Jaya,2
 UNKNOWN,alstom,unknown,1
-SELANGOR,anytime_fitness,Seri Kembangan,1
-KUALALUMPUR,anytime_fitness,Kuala Lumpur,3
-SELANGOR,anytime_fitness,Petaling Jaya,3
-KUALALUMPUR,anytime_fitness,Jalan Sultan Ismail,1
-KUALALUMPUR,anytime_fitness,Sunway Putra Mall,1
-KUALALUMPUR,anytime_fitness,Bangsar South,1
-KUALALUMPUR,anytime_fitness,Eco Sky Jalan Kuching,1
-KUALALUMPUR,anytime_fitness,Bukit Jalil,1
-SELANGOR,anytime_fitness,Tamarind Square,1
-KUALALUMPUR,anytime_fitness,Wilayah Persekutuan,2
-SELANGOR,anytime_fitness,TBD,1
-KUALALUMPUR,anytime_fitness,Sri Petaling,1
-KUALALUMPUR,anytime_fitness,Kepong Baru,1
-JOHOR,anytime_fitness,Sunway Big Box,1
-SELANGOR,anytime_fitness,Shah Alam,4
-JOHOR,anytime_fitness,Bukit Indah,1
-PENANG,anytime_fitness,Pulau Pinang,1
-SELANGOR,anytime_fitness,Bandar Setia Alam Shah Alam,1
-KUALALUMPUR,anytime_fitness,Petaling Jaya,1
-SELANGOR,anytime_fitness,Highpark Kelana Jaya,1
-KUALALUMPUR,anytime_fitness,Damansara Heights,1
-JOHOR,anytime_fitness,Johor Bahru,3
-SELANGOR,anytime_fitness,Plaza Shah Alam,1
-KUALALUMPUR,anytime_fitness,Sentul Point,1
-KUALALUMPUR,anytime_fitness,Taman Bukit Cheras,1
-SELANGOR,anytime_fitness,"Bukit Tinggi, Klang",1
-SELANGOR,anytime_fitness,Bandar Sunway,1
-SELANGOR,anytime_fitness,Kuala Lumpur,1
-SELANGOR,anytime_fitness,Bandar Puteri Puchong,1
-KUALALUMPUR,anytime_fitness,UOA Bangsar,1
-SELANGOR,anytime_fitness,Jalan Bukit,1
-KUALALUMPUR,anytime_fitness,Maluri,1
-SELANGOR,anytime_fitness,Putrajaya,1
-KUALALUMPUR,anytime_fitness,Setapak,1
-KUALALUMPUR,anytime_fitness,Taman Tun Dr. Ismail 60000,1
-KUALALUMPUR,anytime_fitness,Taman Desa,1
-SELANGOR,anytime_fitness,Puchong,1
-SELANGOR,anytime_fitness,Bandar 16 Sierra Puchong,1
-KUALALUMPUR,anytime_fitness,Jalan Dutamas,1
-SELANGOR,anytime_fitness,Subang Jaya,1
-SELANGOR,anytime_fitness,"Petaling Jaya,",1
-KUALALUMPUR,anytime_fitness,Pearl Point,1
-SELANGOR,anytime_fitness,Bandar Utama,1
-KUALALUMPUR,anytime_fitness,Sri Damansara,1
-JOHOR,anytime_fitness,Setia Tropika,1
-KUALALUMPUR,anytime_fitness,Jalan Taman,1
+10,anytime_fitness,Seri Kembangan,1
+14,anytime_fitness,Kuala Lumpur,3
+10,anytime_fitness,Petaling Jaya,3
+14,anytime_fitness,Jalan Sultan Ismail,1
+14,anytime_fitness,Sunway Putra Mall,1
+14,anytime_fitness,Bangsar South,1
+14,anytime_fitness,Eco Sky Jalan Kuching,1
+14,anytime_fitness,Bukit Jalil,1
+10,anytime_fitness,Tamarind Square,1
+14,anytime_fitness,Wilayah Persekutuan,2
+10,anytime_fitness,TBD,1
+14,anytime_fitness,Sri Petaling,1
+14,anytime_fitness,Kepong Baru,1
+01,anytime_fitness,Sunway Big Box,1
+10,anytime_fitness,Shah Alam,4
+01,anytime_fitness,Bukit Indah,1
+07,anytime_fitness,Pulau Pinang,1
+10,anytime_fitness,Bandar Setia Alam Shah Alam,1
+14,anytime_fitness,Petaling Jaya,1
+10,anytime_fitness,Highpark Kelana Jaya,1
+14,anytime_fitness,Damansara Heights,1
+01,anytime_fitness,Johor Bahru,3
+10,anytime_fitness,Plaza Shah Alam,1
+14,anytime_fitness,Sentul Point,1
+14,anytime_fitness,Taman Bukit Cheras,1
+10,anytime_fitness,"Bukit Tinggi, Klang",1
+10,anytime_fitness,Bandar Sunway,1
+10,anytime_fitness,Kuala Lumpur,1
+10,anytime_fitness,Bandar Puteri Puchong,1
+14,anytime_fitness,UOA Bangsar,1
+10,anytime_fitness,Jalan Bukit,1
+14,anytime_fitness,Maluri,1
+10,anytime_fitness,Putrajaya,1
+14,anytime_fitness,Setapak,1
+14,anytime_fitness,Taman Tun Dr. Ismail 60000,1
+14,anytime_fitness,Taman Desa,1
+10,anytime_fitness,Puchong,1
+10,anytime_fitness,Bandar 16 Sierra Puchong,1
+14,anytime_fitness,Jalan Dutamas,1
+10,anytime_fitness,Subang Jaya,1
+10,anytime_fitness,"Petaling Jaya,",1
+14,anytime_fitness,Pearl Point,1
+10,anytime_fitness,Bandar Utama,1
+14,anytime_fitness,Sri Damansara,1
+01,anytime_fitness,Setia Tropika,1
+14,anytime_fitness,Jalan Taman,1
 14,ashley_furniture,Kuala Lumpur,1
 UNKNOWN,ashley_furniture,Penang,1
 10,ashley_furniture,Petaling Jaya,1
 10,ashley_furniture,Bandar Baru Bangi,1
-SELANGOR,audi,Shah Alam,1
-JOHOR,audi,Johor Bahru,1
-PERAK,audi,Ipoh,1
-PENANG,audi,Prai,1
-SELANGOR,audi,"Shah Alam, Selangor",1
-JOHOR,aurecongroup,"Taman Molek, Johor",1
-SELANGOR,aurecongroup,"Petaling Jaya, Kuala Lumpur",1
+10,audi,Shah Alam,1
+01,audi,Johor Bahru,1
+08,audi,Ipoh,1
+07,audi,Prai,1
+10,audi,"Shah Alam, Selangor",1
+01,aurecongroup,"Taman Molek, Johor",1
+10,aurecongroup,"Petaling Jaya, Kuala Lumpur",1
 KUL,aveda,KUALA LUMPUR,1
-JOHORBAHRU,avis,Johor Bahru,1
-MEZZANINEFLRMETROPOLISTOW,avis,Abdullah Tahir,1
-TAWAU,avis,Tawau,1
-KOTAKINABALUAIRPORT,avis,"Kota Kinabalu, Sabah",1
-JLNSULTANISMAIL,avis,Kuala Lumpur,1
-GRDFLRBLKDCARPARKKLIA,avis,Sepang,1
-SARAWAK,avis,Sarawak,1
-LANDSLIDEBT7JLUTARA,avis,Sandakan,1
+01,avis,Johor Bahru,1
+09,avis,Abdullah Tahir,1
+16,avis,Tawau,1
+12,avis,"Kota Kinabalu, Sabah",1
+03,avis,Kuala Lumpur,1
+02,avis,Sepang,1
+13,avis,Sarawak,1
+16,avis,Sandakan,1
 GRDFLRARRIVALHALL,avis,Penang,1
-TAMANMELAKARAYA,avis,Melaka,1
-JALANLAPANGANTERBANG,avis,"Kuching, Sarawak",1
-LAPTERBANGSULTANAHMADSHAH,avis,Kuantan,1
+13,avis,Melaka,1
+15,avis,"Kuching, Sarawak",1
+07,avis,Kuantan,1
 TERMINALKLIA2KLINTLAPO,avis,Kuala Lumpur,1
-PERSIARANKERJAYAGLENMARIE,avis,Shah Alam,1
-SULTANISMAILPETRAAIRPORT,avis,Kota Bharu,1
-KOMALBUKHARYJLNLANGGAR,avis,Alor Setar,1
+13,avis,Shah Alam,1
+08,avis,Kota Bharu,1
+07,avis,Alor Setar,1
 PUBLICCONCOURSE,avis,"Kuching, Sarawak",1
-MELAKA,bmw_group,Melaka,2
-KUALALUMPUR,bmw_group,Bangsar,1
-SELANGOR,bmw_group,Puchong,2
-SELANGOR,bmw_group,Petaling Jaya,3
+04,bmw_group,Melaka,2
+14,bmw_group,Bangsar,1
+10,bmw_group,Puchong,2
+10,bmw_group,Petaling Jaya,3
 UNKNOWN,bmw_group,Kuala Lumpur,2
-PULAUPINANG,bmw_group,Georgetown,1
-WILAYAHPERSEKUTUAN,bmw_group,Kuala Lumpur,1
-SARAWAK,bmw_group,Kuching,1
-SARAWAK,bmw_group,Sibu,1
-NEGERISEMBILAN,bmw_group,Seremban,1
-KEDAH,bmw_group,Langkawi,1
-SARAWAK,bmw_group,Miri,1
-SELANGOR,bmw_group,Klang,1
-PULAUPINANG,bmw_group,Sungai Jawi,1
-SABAHMALAYSIA,bmw_group,Kota Kinabalu,1
-JOHOR,bmw_group,Johor Bahru,1
-SELANGOR,bmw_group,Shah Alam,1
-PULAUPINANG,bmw_group,Prai,1
-SELANGOR,bmw_group,Balakong,1
-PERAK,bmw_group,Ipoh,2
-JOHOR,bmw_group,Tebrau,1
-PAHANG,bmw_group,Kuantan,1
+07,bmw_group,Georgetown,1
+09,bmw_group,Kuala Lumpur,1
+13,bmw_group,Kuching,1
+13,bmw_group,Sibu,1
+05,bmw_group,Seremban,1
+02,bmw_group,Langkawi,1
+13,bmw_group,Miri,1
+10,bmw_group,Klang,1
+07,bmw_group,Sungai Jawi,1
+12,bmw_group,Kota Kinabalu,1
+01,bmw_group,Johor Bahru,1
+10,bmw_group,Shah Alam,1
+07,bmw_group,Prai,1
+10,bmw_group,Balakong,1
+08,bmw_group,Ipoh,2
+01,bmw_group,Tebrau,1
+06,bmw_group,Kuantan,1
 UNKNOWN,bmw_group,Shah Alam,1
-JOHOR,bmw_group,Batu Pahat,1
-KEDAH,bmw_group,Alor Setar,2
-PULAUPINANG,bmw_group,Pulau Pinang,1
-KUALALUMPUR,bmw_group,Kuala Lumpur,1
-KELANTAN,bmw_group,Kota Bharu,1
-KUALALUMPUR,botteg_aveneta,Kuala Lumpur,3
-MELAKA,caltex,Alor Gajah,3
-JOHOR,caltex,Daerah Kluang,1
-PULAUPINANG,caltex,Pusat Bandar Seberang Jaya,1
-KEDAH,caltex,Pendang,5
-KELANTAN,caltex,Pasir Mas,5
-SELANGOR,caltex,Petaling Jaya,11
-JOHOR,caltex,Johor Bahru,17
-PULAUPINANG,caltex,Bandar Baru Air Hitam,1
-KEDAH,caltex,Kulim,5
-JOHOR,caltex,Jemaluang,1
-MELAKA,caltex,unknown,5
-SELANGOR,caltex,Kajang,2
-KELANTAN,caltex,Ketereh,1
-PERAK,caltex,Kuala Kangsar,1
-SELANGOR,caltex,Puchong,4
-KELANTAN,caltex,Machang,4
-KELANTAN,caltex,Kota Bharu,11
-JOHOR,caltex,Kulai,3
-PAHANG,caltex,Kuantan,5
-JOHOR,caltex,Segamat,4
-JOHOR,caltex,Kluang,7
-TERENGGANU,caltex,Kemaman,1
-JOHOR,caltex,Cha'ah,1
-PERAK,caltex,Bidor,1
-KUALALUMPUR,caltex,Kepong,1
-JOHOR,caltex,Skudai,5
-PERAK,caltex,Parit Buntar,2
-SELANGOR,caltex,Klang,5
-KELANTAN,caltex,Pasir Puteh,3
-PERAK,caltex,Semanggol,1
-KELANTAN,caltex,Tanah Merah,6
-KELANTAN,caltex,Daerah Jeli,1
-PERAK,caltex,Changkat Jering,2
-PERAK,caltex,Ipoh,14
-PERAK,caltex,Kampung Gajah,1
-KELANTAN,caltex,Rantau Panjang,1
-TERENGGANU,caltex,Kuala Terengganu,9
-SELANGOR,caltex,Sekinchan,1
-PULAUPINANG,caltex,unknown,4
-PERAK,caltex,Kuala Kurau,2
-PULAUPINANG,caltex,Seberang Prai Utara,3
-KEDAH,caltex,Kodiang,1
-KEDAH,caltex,Sg. Petani,1
-SELANGOR,caltex,Shah Alam,6
-SELANGOR,caltex,Damansara,1
-PERLIS,caltex,Kangar,5
-PULAUPINANG,caltex,Seberang Prai Selatan,1
-PERAK,caltex,Falim,1
-KUALALUMPUR,caltex,Mukim Petaling,1
-KELANTAN,caltex,Jajahan Tanah Merah,1
-NEGERISEMBILAN,caltex,Seremban,7
-PULAUPINANG,caltex,Daerah Seberang Perai Tengah,1
-JOHOR,caltex,Batu Pahat,3
-PERAK,caltex,Seri Manjung,2
-KEDAH,caltex,Alor Setar,12
-PERAK,caltex,Teluk Intan,2
-JOHOR,caltex,Muar,8
-NEGERISEMBILAN,caltex,Bahau,1
-PERAK,caltex,Taiping,3
-KEDAH,caltex,Padang Serai,1
-KUALALUMPUR,caltex,unknown,7
-TERENGGANU,caltex,Marang,3
-KELANTAN,caltex,Kuala Krai,4
-PULAUPINANG,caltex,Bukit Mertajam,7
-KEDAH,caltex,Pokok Sena,2
-NEGERISEMBILAN,caltex,Tampin,1
-KELANTAN,caltex,Gua Musang,3
-KEDAH,caltex,Bedong,4
-KEDAH,caltex,Baling,1
-PULAUPINANG,caltex,Butterworth,7
-PERAK,caltex,Sungai Siput,1
-KEDAH,caltex,Sungai Petani,17
-PERLIS,caltex,Simpang Empat,1
-PULAUPINANG,caltex,Bayan Lepas,2
-KEDAH,caltex,Poko Sena,1
-KEDAH,caltex,Yan,1
-MELAKA,caltex,Jasin,1
-JOHOR,caltex,Tangkak,1
-PERAK,caltex,Langkap,1
-PULAUPINANG,caltex,Ayer Hitam,1
-JOHOR,caltex,Simpang Renggam,1
-PERAK,caltex,Ayer Tawar,2
-PAHANG,caltex,Jerantut,5
-JOHOR,caltex,Pasir Gudang,2
-KEDAH,caltex,Changloon,2
-TERENGGANU,caltex,Paka,1
-TERENGGANU,caltex,Dungun,2
-TERENGGANU,caltex,Besut,2
-SELANGOR,caltex,Rawang,2
-NEGERISEMBILAN,caltex,Mantin,1
-PULAUPINANG,caltex,Kepala Batas,2
-JOHOR,caltex,KLUANG,1
-PERAK,caltex,Lenggong,1
-PERAK,caltex,Batu Gajah,1
-PERAK,caltex,Tapah,1
-PAHANG,caltex,Pekan,2
-PERAK,caltex,Bagan Serai,3
-SELANGOR,caltex,Kuala Langat,3
-MELAKA,caltex,Batu Berendam,1
-WILAYAHPERSEKUTUAN,caltex,Kuala Lumpur,1
-KEDAH,caltex,Bandar Baharu,1
-PULAUPINANG,caltex,"Seberang Prai Tengah, Bukit Mertajam",1
-PERAK,caltex,Sitiawan,1
-KEDAH,caltex,Jitra,5
-PERAK,caltex,Setiawan,1
-PERLIS,caltex,Padang Besar,2
-NEGERISEMBILAN,caltex,Gemas,2
-KEDAH,caltex,Serdang,2
-PAHANG,caltex,Kuala Lipis,2
-TERENGGANU,caltex,Setiu,3
-PULAUPINANG,caltex,Barat Daya,1
-KUALALUMPUR,caltex,Setapak,1
-PERAK,caltex,Kampar,1
-PULAUPINANG,caltex,Prai,1
-SELANGOR,caltex,Batu Caves,1
-SELANGOR,caltex,Sungai Buloh,3
-MELAKA,caltex,DAERAH MELAKA TENGAH,1
-SELANGOR,caltex,Seri Kembangan,1
-KEDAH,caltex,Gurun,4
-KEDAH,caltex,Kuala Nerang,2
-SELANGOR,caltex,Bukit Rotan,1
-JOHOR,caltex,Ayer Hitam,1
-JOHOR,caltex,Mersing,3
-KELANTAN,caltex,Jeli,1
-SELANGOR,caltex,Ampang,3
-SELANGOR,caltex,Mukim Petaling,1
-PULAUPINANG,caltex,Nibong Tebal,3
-KEDAH,caltex,Kota Setar,2
-SELANGOR,caltex,Sabak Bernam,2
-JOHOR,caltex,Masai,2
-KUALALUMPUR,caltex,Shah Alam Expressway,1
-SELANGOR,caltex,Subang,1
-PAHANG,caltex,Triang,1
-SELANGOR,caltex,Sg Buloh,1
-PERAK,caltex,Chemor,1
-PERAK,caltex,Tanjong Piandang,1
-PAHANG,caltex,Teriang,1
-JOHOR,caltex,Ulu Tiram,1
-PERAK,caltex,Simpang Pulai,1
-SELANGOR,caltex,Sepang,2
-PERAK,caltex,Selama,1
-SELANGOR,caltex,Serdang Raya,1
-PAHANG,caltex,Gambang,1
-SELANGOR,caltex,Pelabuhan Kelang,1
-PERAK,caltex,Simpang,1
-MELAKA,caltex,Melaka Tengah,1
-TERENGGANU,caltex,Kuala Besut,1
-PULAUPINANG,caltex,Georgetown,1
-KELANTAN,caltex,Pengkalan Kubur,1
-KELANTAN,caltex,Tumpat,1
-JOHOR,caltex,Pontian,1
-PULAUPINANG,caltex,Bandar Jelutong,1
-KELANTAN,caltex,Wakaf  Bharu,1
-PULAUPINANG,caltex,Simpang Ampat,3
-JOHOR,caltex,Yong Peng,2
-PERAK,caltex,Parit,1
-PULAUPINANG,caltex,Seberang Perai Selatan,1
-KUALALUMPUR,caltex,Kuala Lumpur,1
-TERENGGANU,caltex,Ajil,1
-PULAUPINANG,caltex,Seberang Perai Utara,1
-KELANTAN,caltex,Bachok,4
-PULAUPINANG,caltex,Tanjung Bungah,1
-PERAK,caltex,Hutan Melintang,1
-SELANGOR,caltex,Tanjong Karang,1
-PERLIS,caltex,Beseri,1
-NEGERISEMBILAN,caltex,Nilai,1
-PERLIS,caltex,Mukim Beseri,1
-JOHOR,caltex,Labis,1
-PAHANG,caltex,Kuala Rompin,1
-PAHANG,caltex,Benta,1
-PERAK,caltex,Selinsing,1
-PAHANG,caltex,Raub,1
+01,bmw_group,Batu Pahat,1
+02,bmw_group,Alor Setar,2
+07,bmw_group,Pulau Pinang,1
+14,bmw_group,Kuala Lumpur,1
+03,bmw_group,Kota Bharu,1
+14,botteg_aveneta,Kuala Lumpur,3
+04,caltex,Alor Gajah,3
+01,caltex,Daerah Kluang,1
+07,caltex,Pusat Bandar Seberang Jaya,1
+02,caltex,Pendang,5
+03,caltex,Pasir Mas,5
+10,caltex,Petaling Jaya,11
+01,caltex,Johor Bahru,17
+07,caltex,Bandar Baru Air Hitam,1
+02,caltex,Kulim,5
+01,caltex,Jemaluang,1
+04,caltex,unknown,5
+10,caltex,Kajang,2
+03,caltex,Ketereh,1
+08,caltex,Kuala Kangsar,1
+10,caltex,Puchong,4
+03,caltex,Machang,4
+03,caltex,Kota Bharu,11
+01,caltex,Kulai,3
+06,caltex,Kuantan,5
+01,caltex,Segamat,4
+01,caltex,Kluang,7
+11,caltex,Kemaman,1
+01,caltex,Cha'ah,1
+08,caltex,Bidor,1
+14,caltex,Kepong,1
+01,caltex,Skudai,5
+08,caltex,Parit Buntar,2
+10,caltex,Klang,5
+03,caltex,Pasir Puteh,3
+08,caltex,Semanggol,1
+03,caltex,Tanah Merah,6
+03,caltex,Daerah Jeli,1
+08,caltex,Changkat Jering,2
+08,caltex,Ipoh,14
+08,caltex,Kampung Gajah,1
+03,caltex,Rantau Panjang,1
+11,caltex,Kuala Terengganu,9
+10,caltex,Sekinchan,1
+07,caltex,unknown,4
+08,caltex,Kuala Kurau,2
+07,caltex,Seberang Prai Utara,3
+02,caltex,Kodiang,1
+02,caltex,Sg. Petani,1
+10,caltex,Shah Alam,6
+10,caltex,Damansara,1
+09,caltex,Kangar,5
+07,caltex,Seberang Prai Selatan,1
+08,caltex,Falim,1
+14,caltex,Mukim Petaling,1
+03,caltex,Jajahan Tanah Merah,1
+05,caltex,Seremban,7
+07,caltex,Daerah Seberang Perai Tengah,1
+01,caltex,Batu Pahat,3
+08,caltex,Seri Manjung,2
+02,caltex,Alor Setar,12
+08,caltex,Teluk Intan,2
+01,caltex,Muar,8
+05,caltex,Bahau,1
+08,caltex,Taiping,3
+02,caltex,Padang Serai,1
+14,caltex,unknown,7
+11,caltex,Marang,3
+03,caltex,Kuala Krai,4
+07,caltex,Bukit Mertajam,7
+02,caltex,Pokok Sena,2
+05,caltex,Tampin,1
+03,caltex,Gua Musang,3
+02,caltex,Bedong,4
+02,caltex,Baling,1
+07,caltex,Butterworth,7
+08,caltex,Sungai Siput,1
+02,caltex,Sungai Petani,17
+09,caltex,Simpang Empat,1
+07,caltex,Bayan Lepas,2
+02,caltex,Poko Sena,1
+02,caltex,Yan,1
+04,caltex,Jasin,1
+01,caltex,Tangkak,1
+08,caltex,Langkap,1
+07,caltex,Ayer Hitam,1
+01,caltex,Simpang Renggam,1
+08,caltex,Ayer Tawar,2
+06,caltex,Jerantut,5
+01,caltex,Pasir Gudang,2
+02,caltex,Changloon,2
+11,caltex,Paka,1
+11,caltex,Dungun,2
+11,caltex,Besut,2
+10,caltex,Rawang,2
+05,caltex,Mantin,1
+07,caltex,Kepala Batas,2
+01,caltex,KLUANG,1
+08,caltex,Lenggong,1
+08,caltex,Batu Gajah,1
+08,caltex,Tapah,1
+06,caltex,Pekan,2
+08,caltex,Bagan Serai,3
+10,caltex,Kuala Langat,3
+04,caltex,Batu Berendam,1
+09,caltex,Kuala Lumpur,1
+02,caltex,Bandar Baharu,1
+07,caltex,"Seberang Prai Tengah, Bukit Mertajam",1
+08,caltex,Sitiawan,1
+02,caltex,Jitra,5
+08,caltex,Setiawan,1
+09,caltex,Padang Besar,2
+05,caltex,Gemas,2
+02,caltex,Serdang,2
+06,caltex,Kuala Lipis,2
+11,caltex,Setiu,3
+07,caltex,Barat Daya,1
+14,caltex,Setapak,1
+08,caltex,Kampar,1
+07,caltex,Prai,1
+10,caltex,Batu Caves,1
+10,caltex,Sungai Buloh,3
+04,caltex,DAERAH MELAKA TENGAH,1
+10,caltex,Seri Kembangan,1
+02,caltex,Gurun,4
+02,caltex,Kuala Nerang,2
+10,caltex,Bukit Rotan,1
+01,caltex,Ayer Hitam,1
+01,caltex,Mersing,3
+03,caltex,Jeli,1
+10,caltex,Ampang,3
+10,caltex,Mukim Petaling,1
+07,caltex,Nibong Tebal,3
+02,caltex,Kota Setar,2
+10,caltex,Sabak Bernam,2
+01,caltex,Masai,2
+14,caltex,Shah Alam Expressway,1
+10,caltex,Subang,1
+06,caltex,Triang,1
+10,caltex,Sg Buloh,1
+08,caltex,Chemor,1
+08,caltex,Tanjong Piandang,1
+06,caltex,Teriang,1
+01,caltex,Ulu Tiram,1
+08,caltex,Simpang Pulai,1
+10,caltex,Sepang,2
+08,caltex,Selama,1
+10,caltex,Serdang Raya,1
+06,caltex,Gambang,1
+10,caltex,Pelabuhan Kelang,1
+08,caltex,Simpang,1
+04,caltex,Melaka Tengah,1
+11,caltex,Kuala Besut,1
+07,caltex,Georgetown,1
+03,caltex,Pengkalan Kubur,1
+03,caltex,Tumpat,1
+01,caltex,Pontian,1
+07,caltex,Bandar Jelutong,1
+03,caltex,Wakaf  Bharu,1
+07,caltex,Simpang Ampat,3
+01,caltex,Yong Peng,2
+08,caltex,Parit,1
+07,caltex,Seberang Perai Selatan,1
+14,caltex,Kuala Lumpur,1
+11,caltex,Ajil,1
+07,caltex,Seberang Perai Utara,1
+03,caltex,Bachok,4
+07,caltex,Tanjung Bungah,1
+08,caltex,Hutan Melintang,1
+10,caltex,Tanjong Karang,1
+09,caltex,Beseri,1
+05,caltex,Nilai,1
+09,caltex,Mukim Beseri,1
+01,caltex,Labis,1
+06,caltex,Kuala Rompin,1
+06,caltex,Benta,1
+08,caltex,Selinsing,1
+06,caltex,Raub,1
 UNKNOWN,caltex,unknown,1
-PERAK,caltex,Siputeh,1
-PERAK,caltex,Sungai Siput (U),1
-SELANGOR,caltex,Serendah,1
-JOHOR,caltex,Senai,1
-TERENGGANU,caltex,Jerteh,2
-KEDAH,caltex,Merbok,1
-SELANGOR,caltex,Kuala Selangor,2
-SELANGOR,caltex,Port Klang,1
-SELANGOR,caltex,Sungai Choh,1
-SELANGOR,caltex,Serdang,1
-PULAUPINANG,caltex,Penaga,1
-JOHOR,caltex,Iskandar Puteri,2
-SELANGOR,caltex,Telok Panglima Garang,1
-PULAUPINANG,caltex,Perai,1
-SELANGOR,caltex,Cheras,1
-NEGERISEMBILAN,caltex,Port Dickson,1
-PULAUPINANG,caltex,Pulau Pinang,1
-PAHANG,caltex,Sungai Ular,1
-KEDAH,caltex,Daerah Kulim,1
-KEDAH,caltex,Bandar Kulim,1
-PAHANG,caltex,Mentakab,1
-MELAKA,caltex,Tanjong Minyak,1
-KEDAH,caltex,Kuala Ketil,1
+08,caltex,Siputeh,1
+08,caltex,Sungai Siput (U),1
+10,caltex,Serendah,1
+01,caltex,Senai,1
+11,caltex,Jerteh,2
+02,caltex,Merbok,1
+10,caltex,Kuala Selangor,2
+10,caltex,Port Klang,1
+10,caltex,Sungai Choh,1
+10,caltex,Serdang,1
+07,caltex,Penaga,1
+01,caltex,Iskandar Puteri,2
+10,caltex,Telok Panglima Garang,1
+07,caltex,Perai,1
+10,caltex,Cheras,1
+05,caltex,Port Dickson,1
+07,caltex,Pulau Pinang,1
+06,caltex,Sungai Ular,1
+02,caltex,Daerah Kulim,1
+02,caltex,Bandar Kulim,1
+06,caltex,Mentakab,1
+04,caltex,Tanjong Minyak,1
+02,caltex,Kuala Ketil,1
 BAYANLEPAS,caltex,Pulau Pinang,1
-PULAUPINANG,caltex,Permatang Pauh,1
-JOHOR,caltex,Batu Anam,1
-SELANGOR,caltex,Banting Baru,1
-PULAUPINANG,caltex,Seberang Perai,1
-JOHOR,caltex,"Senai,",1
-NEGERISEMBILAN,caltex,"Bahau,",1
-SELANGOR,caltex,"Sabak Bernam,",1
-SELANGOR,caltex,Batang Kali,2
-PUTRAJAYA,caltex,Putrajaya,1
-SELANGOR,caltex,Sungai Besar,1
-MELAKA,caltex,Melaka,3
-KEDAH,caltex,Changlun,1
-SELANGOR,caltex,Bandar Puncak Alam,1
-SELANGOR,caltex,Kapar,1
-SELANGOR,caltex,Dengkil,1
-SELANGOR,caltex,"Lot PT 29780, Kg Bukit Cerakah, Persiaran Mokhtar Dahari, Seksyen U15, Shah Alam",1
-SELANGOR,caltex,Gombak,1
-SELANGOR,caltex,Subang Jaya,1
+07,caltex,Permatang Pauh,1
+01,caltex,Batu Anam,1
+10,caltex,Banting Baru,1
+07,caltex,Seberang Perai,1
+01,caltex,"Senai,",1
+05,caltex,"Bahau,",1
+10,caltex,"Sabak Bernam,",1
+10,caltex,Batang Kali,2
+16,caltex,Putrajaya,1
+10,caltex,Sungai Besar,1
+04,caltex,Melaka,3
+02,caltex,Changlun,1
+10,caltex,Bandar Puncak Alam,1
+10,caltex,Kapar,1
+10,caltex,Dengkil,1
+10,caltex,"Lot PT 29780, Kg Bukit Cerakah, Persiaran Mokhtar Dahari, Seksyen U15, Shah Alam",1
+10,caltex,Gombak,1
+10,caltex,Subang Jaya,1
 UNKNOWN,carhartt_wip,Kuala Lumpur,1
 UNKNOWN,delifrance,Kuala Lumpur,1
 UNKNOWN,deloitte,Kuala Lumpur,1
 UNKNOWN,deloitte,Penang,2
-LABUAN,deloitte,Labuan F.T,1
-SARAWAK,deloitte,Kuching,1
-JOHOR,deloitte,Johor Bahru,1
+15,deloitte,Labuan F.T,1
+13,deloitte,Kuching,1
+01,deloitte,Johor Bahru,1
 UNKNOWN,deloitte,Melaka,1
-KUALALUMPUR,deloitte,Taman Tun Dr. Ismail,1
-PERAK,deloitte,Ipoh,1
+14,deloitte,Taman Tun Dr. Ismail,1
+08,deloitte,Ipoh,1
 UNKNOWN,digi_telecommunications_my,unknown,502
 UNKNOWN,ecco,Johor Bahru,2
 UNKNOWN,ecco,Kuala Lumpur ,6
@@ -345,115 +344,99 @@ UNKNOWN,ecco,Penang,2
 UNKNOWN,ecco,Kota Kinabalu,2
 UNKNOWN,ecco,Selangor,1
 UNKNOWN,ecco,Kuala Lumpur,2
-PULAUPINANG,econsave_my,Bukit Mertajam,2
-PERAK,econsave_my,Taiping,2
-JOHOR,econsave_my,Muar,2
-PERAK,econsave_my,Ipoh,6
-MELAKA,econsave_my,Batu Brendam,1
-JOHORDARULTAKZIM,econsave_my,Bukit Gambir,1
-JOHOR,econsave_my,Kota Tinggi,2
-NEGERISEMBILAN,econsave_my,Seremban,2
-SELANGOR,econsave_my,Kapar,1
-SELANGOR,econsave_my,Shah Alam,7
-SELANGOR,econsave_my,Klang,12
-PERAK,econsave_my,Chemor,3
-NEGERISEMBILAN,econsave_my,Port Dickson,3
-KELANTAN,econsave_my,Pasir Puteh,2
-JOHOR,econsave_my,Pekan Nanas,1
-JOHOR,econsave_my,Masai,1
-SELANGOR,econsave_my,Semenyih,3
-KUALALUMPUR,econsave_my,Kuala Lumpur,3
-PERAK,econsave_my,Seri Iskandar,2
-JOHOR,econsave_my,Simpang Rengam,2
-MELAKA,econsave_my,Sungai Udang,2
-JOHOR,econsave_my,Skudai,2
-PULAUPINANG,econsave_my,Ayer Hitam,1
-PERAK,econsave_my,Bagan Serai,1
-NEGERISEMBILAN,econsave_my,Bahau,1
-SELANGORDARULEHSAN,econsave_my,Cheras,3
-KEDAH,econsave_my,Baling,1
-KEDAHDARULAMAN,econsave_my,Sungai Petani,2
-SELANGORDARULEHSAN,econsave_my,Kajang,1
-SELANGORDARULEHSAN,econsave_my,Banting,1
-SELANGORDARULEHSAN,econsave_my,Batang Kali,1
-MELAKA,econsave_my,Batu Berendam,1
-SARAWAK,econsave_my,Bintangor,1
-SARAWAK,econsave_my,Bintulu,1
-JOHOR,econsave_my,Bukit Gambir,1
-SELANGORDARULEHSAN,econsave_my,Shah Alam,4
-PULAUPINANG,econsave_my,Butterworth,2
-SELANGORDARULEHSAN,econsave_my,Petaling Jaya,1
-JOHORDARULTAKZIM,econsave_my,Ulu Tiram,1
-SELANGORDARULEHSAN,econsave_my,Kapar,3
-PULAUPINANG,econsave_my,Seberang Perai Selatan,1
-PAHANG,econsave_my,Jengka,1
-SELANGORDARULEHSAN,econsave_my,Sungai Jarum,1
-SELANGORDARULEHSAN,econsave_my,Jeram,1
-PAHANG,econsave_my,Jerantut,1
-PERAK,econsave_my,Kampar,1
-PERAK,econsave_my,Kamunting,1
-SELANGORDARULEHSAN,econsave_my,Sepang,1
-SELANGOR,econsave_my,Sungai Buloh,1
-SELANGORDARULEHSAN,econsave_my,Klang,8
-JOHORDARULTAKZIM,econsave_my,Kluang,1
-NEGERISEMBILAN,econsave_my,Kuala Pilah,1
-TERENGGANU,econsave_my,Kuala Terengganu,1
-KELANTAN,econsave_my,Kota Bharu,1
-SARAWAK,econsave_my,Kuching,1
-SABAH,econsave_my,Lahad Datu,2
-PERAK,econsave_my,Langkap,1
-PERAK,econsave_my,Lenggong,1
-MELAKA,econsave_my,Balai Panjang,1
-PERAK,econsave_my,Sitiawan,1
-JOHORDARULTAKZIM,econsave_my,Muar,1
-PERAK,econsave_my,Parit Buntar,1
-JOHORDARULTAKZIM,econsave_my,Pasir Gudang,1
-JOHORDARULTAKZIM,econsave_my,Pekan Nanas,1
-JOHORDARULTAKZIM,econsave_my,Masai,1
-KEDAHDARULAMAN,econsave_my,Pokok Sena,1
-JOHORDARULTAKZIM,econsave_my,Pontian Kechil,1
-SELANGORDARULEHSAN,econsave_my,Bandar Puncak Alam,1
-SELANGORDARULEHSAN,econsave_my,Semenyih,2
-JOHORDARULTAKZIM,econsave_my,Segamat,1
-JOHORDARULTAKZIM,econsave_my,Senai,1
-KUALALUMPUR,econsave_my,Setapak,1
-PERAK,econsave_my,Slim River,1
-SELANGOR,econsave_my,Seri Kembangan,3
-SELANGORDARULEHSAN,econsave_my,Sungai Buloh,1
-JOHORDARULTAKZIM,econsave_my,Johor Bahru,1
-JOHORDARULTAKZIM,econsave_my,Kulai,1
-NEGERISEMBILAN,econsave_my,Tampin,1
-JOHORDARULTAKZIM,econsave_my,Sungai Rengit,1
-PAHANG,econsave_my,Triang,1
-JOHORDARULTAKZIM,econsave_my,Yong Peng,1
-SARAWAK,econsave_my,Miri,1
-SELANGOR,econsave_my,Puchong,2
-SELANGOR,econsave_my,Bukit Rotan,1
-SELANGOR,econsave_my,Ampang,5
-SELANGOR,econsave_my,Klang ,1
-SELANGOR,econsave_my,Banting,4
-SELANGOR,econsave_my,Jenjarom,1
-SELANGOR,econsave_my,Bangi,1
-SELANGOR,econsave_my,Kajang,7
-SELANGOR,econsave_my,Beranang,1
-SELANGOR,econsave_my,Cheras,2
-SELANGOR,econsave_my,Bangi ,1
-SELENGOR,econsave_my,Banting,1
-SELANGORDARULEHSAN,econsave_my,Port Klang,4
-KUALALUMPUR,econsave_my,Brickfields,1
-SELANGOR,econsave_my,Petaling Jaya,2
-KUALALUMPUR,econsave_my,Desa Pandan,1
-SELANGOR,econsave_my,Cyberjaya,2
-SELANGOR,econsave_my,Kuala Selangor,3
-SELANGOR,econsave_my,Pelabuhan Klang,1
-SELANGOR,econsave_my,Semenyih ,1
-SELANGOR,econsave_my,Shah Alam ,2
-WILAYAHPERSEKUTUANKUALALUMPUR,econsave_my,Kuala Lumpur,1
-SELANGOR,econsave_my,Sepang,1
-SELANGOR,econsave_my,Batu 11 Cheras,1
-WILAYAHPERSEKUTUANKUALALUMPUR,econsave_my,Taman Sungai Besi,1
-SELANGOR,econsave_my,Tanjong Karang,1
-SELANGOR,econsave_my,Tanjung Sepat,1
+07,econsave_my,Bukit Mertajam,2
+08,econsave_my,Taiping,2
+01,econsave_my,Muar,3
+08,econsave_my,Ipoh,6
+04,econsave_my,Batu Brendam,1
+01,econsave_my,Bukit Gambir,2
+01,econsave_my,Kota Tinggi,2
+05,econsave_my,Seremban,2
+10,econsave_my,Kapar,4
+10,econsave_my,Shah Alam,11
+10,econsave_my,Klang,20
+08,econsave_my,Chemor,3
+05,econsave_my,Port Dickson,3
+03,econsave_my,Pasir Puteh,2
+01,econsave_my,Pekan Nanas,2
+01,econsave_my,Masai,2
+10,econsave_my,Semenyih,5
+14,econsave_my,Kuala Lumpur,4
+08,econsave_my,Seri Iskandar,2
+01,econsave_my,Simpang Rengam,2
+04,econsave_my,Sungai Udang,2
+01,econsave_my,Skudai,2
+07,econsave_my,Ayer Hitam,1
+08,econsave_my,Bagan Serai,1
+05,econsave_my,Bahau,1
+10,econsave_my,Cheras,5
+02,econsave_my,Baling,1
+02,econsave_my,Sungai Petani,2
+10,econsave_my,Kajang,8
+10,econsave_my,Banting,6
+10,econsave_my,Batang Kali,1
+04,econsave_my,Batu Berendam,1
+13,econsave_my,Bintangor,1
+13,econsave_my,Bintulu,1
+07,econsave_my,Butterworth,2
+10,econsave_my,Petaling Jaya,3
+01,econsave_my,Ulu Tiram,1
+07,econsave_my,Seberang Perai Selatan,1
+06,econsave_my,Jengka,1
+10,econsave_my,Sungai Jarum,1
+10,econsave_my,Jeram,1
+06,econsave_my,Jerantut,1
+08,econsave_my,Kampar,1
+08,econsave_my,Kamunting,1
+10,econsave_my,Sepang,2
+10,econsave_my,Sungai Buloh,2
+01,econsave_my,Kluang,1
+05,econsave_my,Kuala Pilah,1
+11,econsave_my,Kuala Terengganu,1
+03,econsave_my,Kota Bharu,1
+13,econsave_my,Kuching,1
+12,econsave_my,Lahad Datu,2
+08,econsave_my,Langkap,1
+08,econsave_my,Lenggong,1
+04,econsave_my,Balai Panjang,1
+08,econsave_my,Sitiawan,1
+08,econsave_my,Parit Buntar,1
+01,econsave_my,Pasir Gudang,1
+02,econsave_my,Pokok Sena,1
+01,econsave_my,Pontian Kechil,1
+10,econsave_my,Bandar Puncak Alam,1
+01,econsave_my,Segamat,1
+01,econsave_my,Senai,1
+14,econsave_my,Setapak,1
+08,econsave_my,Slim River,1
+10,econsave_my,Seri Kembangan,3
+01,econsave_my,Johor Bahru,1
+01,econsave_my,Kulai,1
+05,econsave_my,Tampin,1
+01,econsave_my,Sungai Rengit,1
+06,econsave_my,Triang,1
+01,econsave_my,Yong Peng,1
+13,econsave_my,Miri,1
+10,econsave_my,Puchong,2
+10,econsave_my,Bukit Rotan,1
+10,econsave_my,Ampang,5
+10,econsave_my,Klang ,1
+10,econsave_my,Jenjarom,1
+10,econsave_my,Bangi,1
+10,econsave_my,Beranang,1
+10,econsave_my,Bangi ,1
+10,econsave_my,Port Klang,4
+14,econsave_my,Brickfields,1
+14,econsave_my,Desa Pandan,1
+10,econsave_my,Cyberjaya,2
+10,econsave_my,Kuala Selangor,3
+10,econsave_my,Pelabuhan Klang,1
+10,econsave_my,Semenyih ,1
+10,econsave_my,Shah Alam ,2
+10,econsave_my,Batu 11 Cheras,1
+14,econsave_my,Taman Sungai Besi,1
+10,econsave_my,Tanjong Karang,1
+10,econsave_my,Tanjung Sepat,1
 UNKNOWN,ernst_young,Ipoh,1
 UNKNOWN,ernst_young,Iskandar Puteri,1
 UNKNOWN,ernst_young,Kota Kinabalu,1
@@ -464,7 +447,7 @@ UNKNOWN,ernst_young,Kuching,1
 UNKNOWN,ernst_young,Labuan,1
 UNKNOWN,ernst_young,Melaka,1
 UNKNOWN,ernst_young,Penang,1
-PAHANG,five_guys_my,Genting Highlands,1
+06,five_guys_my,Genting Highlands,1
 UNKNOWN,five_guys_my,Kuala Lumpur,1
 UNKNOWN,ford,Selangor,2
 UNKNOWN,ford,Malaisie,57
@@ -472,23 +455,23 @@ UNKNOWN,ford,Malaysia,52
 UNKNOWN,ford,Perak,1
 UNKNOWN,ford,Pulau Pinang,1
 UNKNOWN,ford,Johor,2
-JOHORDARULTAKZIM,fossil,Johor Darul Takzim,1
-PAHANG,fossil,Kuantan,1
-JOHORBAHRU,fossil,Johor Bahru,2
+01,fossil,Johor Darul Takzim,1
+06,fossil,Kuantan,1
+01,fossil,Johor Bahru,2
 UNKNOWN,fossil,Shah Alam,2
 UNKNOWN,fossil,Ipoh,1
 UNKNOWN,fossil,Kuala Lumpur,4
 UNKNOWN,fossil,Penang,1
 UNKNOWN,fossil,Petaling Jaya,2
-PERAK,fossil,Klebang,1
-SABAH,fossil,Kota Kinabalu,1
+08,fossil,Klebang,1
+12,fossil,Kota Kinabalu,1
 UNKNOWN,fossil,Putrajaya,1
-PAHANG,fossil,Genting Highland,1
+06,fossil,Genting Highland,1
 UNKNOWN,geox,JOHOR OUTLET,1
 UNKNOWN,geox,KUALA LUMPUR,6
 UNKNOWN,geox,KUALA LUMPUR OUTLET,1
 UNKNOWN,geox,PAHANG OUTLET,1
-KUALALUMPUR,google_offices,unknown,1
+14,google_offices,unknown,1
 UNKNOWN,hardrock,Bandar Penawar,1
 UNKNOWN,hardrock,Melaka,1
 UNKNOWN,hardrock,Penang,2
@@ -508,7 +491,7 @@ UNKNOWN,hm,Pahang,1
 UNKNOWN,hm,Miri,1
 UNKNOWN,hm,Bintulu,1
 UNKNOWN,hm,"Nilai, Negeri Sembilan",1
-PENANG,hm,Penang,1
+07,hm,Penang,1
 PIN,hugo_boss,George Town,1
 PAH,hugo_boss,Genting Highlands,1
 KUL,hugo_boss,Pahang,1
@@ -520,7 +503,7 @@ UNKNOWN,ikea,Penang,1
 UNKNOWN,ikea,Kuala Lumpur,1
 UNKNOWN,ikea,Petaling Jaya Selangor Darul Ehsan,1
 UNKNOWN,ikea,"Taman Desa Tebrau, Johor Bahru,",1
-ASIAPACIFIC,jll,Malaysia,3
+12,jll,Malaysia,3
 NA,just_group,Kuala Lumpur,3
 NA,just_group,Wilayah Persekutuan,3
 NA,just_group,Selangor,3
@@ -533,69 +516,69 @@ NA,just_group,Lot No G-01/1-01/2-01,2
 NA,just_group,40170 Shah Alam Selangor,1
 NA,just_group,Selangor Darul,1
 NA,just_group,Kuala Lumpur City Centre,1
-MELAKA,kfc_my,unknown,25
-JOHOR,kfc_my,unknown,103
-PAHANG,kfc_my,unknown,35
-KUALALUMPUR,kfc_my,unknown,71
-PERAK,kfc_my,unknown,59
-NEGERISEMBILAN,kfc_my,unknown,29
-SELANGOR,kfc_my,unknown,159
-PENANG,kfc_my,unknown,44
-KEDAH,kfc_my,unknown,45
-SABAH,kfc_my,unknown,65
-LABUAN,kfc_my,unknown,3
-SARAWAK,kfc_my,unknown,62
-KELANTAN,kfc_my,unknown,23
-TERENGGANU,kfc_my,unknown,21
-PERLIS,kfc_my,unknown,6
-PUTRAJAYA,kfc_my,unknown,2
-SELANGOR,kfc_my,Klang,1
-PENANG,kfc_my,SEBERANG PERAI SELATAN,1
-SABAH,kfc_my,Tambunan,1
-SABAH,kfc_my,Beluran,1
-KELANTAN,kfc_my,MACHANG,1
-SABAH,kfc_my,Tawau,1
-KELANTAN,kfc_my,Bachok,1
-PENANG,kfc_my,Simpang Ampat,1
-KUALALUMPUR,kfc_my,Cheras,1
-JOHOR,kfc_my,Nusajaya,1
-SELANGOR,kfc_my,Hulu Selangor,1
-JOHOR,kfc_my,Gelang Patah,1
+04,kfc_my,unknown,25
+01,kfc_my,unknown,103
+06,kfc_my,unknown,35
+14,kfc_my,unknown,71
+08,kfc_my,unknown,59
+05,kfc_my,unknown,29
+10,kfc_my,unknown,159
+07,kfc_my,unknown,44
+02,kfc_my,unknown,45
+12,kfc_my,unknown,65
+15,kfc_my,unknown,3
+13,kfc_my,unknown,62
+03,kfc_my,unknown,23
+11,kfc_my,unknown,21
+09,kfc_my,unknown,6
+16,kfc_my,unknown,2
+10,kfc_my,Klang,1
+07,kfc_my,SEBERANG PERAI SELATAN,1
+12,kfc_my,Tambunan,1
+12,kfc_my,Beluran,1
+03,kfc_my,MACHANG,1
+12,kfc_my,Tawau,1
+03,kfc_my,Bachok,1
+07,kfc_my,Simpang Ampat,1
+14,kfc_my,Cheras,1
+01,kfc_my,Nusajaya,1
+10,kfc_my,Hulu Selangor,1
+01,kfc_my,Gelang Patah,1
 UNKNOWN,leonidas,Kuala Lumpur,1
 UNKNOWN,lhw,Langkawi,1
 UNKNOWN,lhw,Kuala Lumpur,1
-SARAWAK,little_free_library,Bintulu,1
+13,little_free_library,Bintulu,1
 UNKNOWN,little_free_library,Bintulu,2
 UNKNOWN,little_free_library,BINTULU,1
 ,little_free_library,MIRI,1
-KAMPUNGSUNGAILADA,little_free_library,LABUAN,1
-SABAH,little_free_library,Lahad Datu,1
-PENAMPANG,little_free_library,Kota Kinabalu,1
-SARAWAK,little_free_library,SIBU,2
-MALAYSIA,little_free_library,Butterworth,1
+04,little_free_library,LABUAN,1
+12,little_free_library,Lahad Datu,1
+07,little_free_library,Kota Kinabalu,1
+13,little_free_library,SIBU,2
+04,little_free_library,Butterworth,1
 UNKNOWN,little_free_library,Balik Pulau,1
-PENANG,little_free_library,Balik Pulau,1
+07,little_free_library,Balik Pulau,1
 ,little_free_library,Balik Pulau,1
 UNKNOWN,little_free_library,Shah Alam,1
 UNKNOWN,little_free_library,Tanjong Malim,1
 UNKNOWN,little_free_library,Bachok,1
-MELAKA,little_free_library,Melaka,1
+04,little_free_library,Melaka,1
 ,little_free_library,Negeri Sembilan,2
 MS,little_free_library,NEGERI SEMBILAN,1
-SENAWANG,little_free_library,Seremban,1
+07,little_free_library,Seremban,1
 UNKNOWN,little_free_library,Nilai Negeri Sembilan,1
 BANDARBARUNILAI,little_free_library,"Nilai, Negeri Sembilan",1
 UNKNOWN,little_free_library,Kajang,1
 UNKNOWN,little_free_library,Nilai,1
-SELANGOR,little_free_library,Bandar Baru Bangi,1
+10,little_free_library,Bandar Baru Bangi,1
 UNKNOWN,little_free_library,Selangor,1
 UNKNOWN,little_free_library,Negeri Sembilan,1
-SELANGOR,little_free_library,Ampang,1
-SELANGOR,little_free_library,Serdang,1
+10,little_free_library,Ampang,1
+10,little_free_library,Serdang,1
 UNKNOWN,little_free_library,Kuala Lumpur,1
 ,little_free_library,W.P.Putrajaya,1
 UNKNOWN,little_free_library,Putrajaya,2
-WPKUALALUMPUR,little_free_library,Kuala Lumpur,1
+14,little_free_library,Kuala Lumpur,1
 PEN,lovisa,George Town,1
 SEL,lovisa,Petaling Jaya,2
 PUT,lovisa,Putrajaya,1
@@ -623,13 +606,13 @@ MAL,lovisa,Pulau Pinang,2
 MAL,lovisa,Selangor,1
 MAL,lovisa,Kuala Lumpur,1
 SEL,lovisa, Shah Alam,1
-JOHOR,lovisa,Skudai Lbh,1
-SELANGOR,lovisa,Tropicana Indah,1
-JOHOR,lovisa,Taman Desa Tebrau,1
-SELANGOR,lovisa,Puchong ,1
-SELANGOR,lovisa,Klang Klang,1
-TERENGGANU,lovisa,Kuala Terengganu,1
-PERAK,lovisa,Ipoh,1
+01,lovisa,Skudai Lbh,1
+10,lovisa,Tropicana Indah,1
+01,lovisa,Taman Desa Tebrau,1
+10,lovisa,Puchong ,1
+10,lovisa,Klang Klang,1
+11,lovisa,Kuala Terengganu,1
+08,lovisa,Ipoh,1
 UNKNOWN,man_truck_and_bus,Alor Setar,2
 UNKNOWN,man_truck_and_bus,Selangor Darul Ehsan,1
 UNKNOWN,man_truck_and_bus,Kuching/Sarawak,1
@@ -669,41 +652,41 @@ SOUTHMY,mercedes_benz,"Batu Pahat, Johor Darul Ta'zim",1
 NORTHMY,mercedes_benz,"Sungai Petani, Kedah Darul Aman",1
 NORTHMY,mercedes_benz,"Ipoh, Perak Darul Ridzuan",1
 EASTCOASTMY,mercedes_benz,Gong Kapas Kuala Terengganu,1
-MELAKA,mercedes_benz,Melaka,2
+04,mercedes_benz,Melaka,2
 CENTRALMY,mercedes_benz,Klang,1
-PULAUPINANG,mercedes_benz,"Georgetown, Penang",1
+07,mercedes_benz,"Georgetown, Penang",1
 CENTRALMY,mercedes_benz,Setapak,1
-KEDAH,mercedes_benz,Langkawi,1
+02,mercedes_benz,Langkawi,1
 CENTRALMY,mercedes_benz,Shah Alam,1
 NORTHMY,mercedes_benz,"Perai, Penang",1
-JOHOR,mercedes_benz,"Tampoi, Johor Bahru",1
-SARAWAK,mercedes_benz,"Kuching, Sarawak",1
-EASTMALAYSIAMY,mercedes_benz,"Kota Kinabalu, Sabah",2
+01,mercedes_benz,"Tampoi, Johor Bahru",1
+13,mercedes_benz,"Kuching, Sarawak",1
+04,mercedes_benz,"Kota Kinabalu, Sabah",2
 CENTRALMY,mercedes_benz,"Petaling Jaya, Selangor Darul Ehsan",2
-SELANGOR,mercedes_benz,Kuala Lumpur,1
+10,mercedes_benz,Kuala Lumpur,1
 CENTRALMY,mercedes_benz,Kuala Lumpur,4
 EASTCOASTMY,mercedes_benz,"Kota Bharu, Kelantan Darul Naim",1
-KEDAH,mercedes_benz,"Alor Setar, Kedah Darul Aman",1
+02,mercedes_benz,"Alor Setar, Kedah Darul Aman",1
 CENTRALMY,mercedes_benz,"Shah Alam, Selangor Darul Ehsan",1
-SELANGOR,mercedes_benz,"Seri Kembangan, ",1
+10,mercedes_benz,"Seri Kembangan, ",1
 CENTRALMY,mercedes_benz,Klang Bandar Diraja,1
-WILAYAHPERSEKUTUANKUALALUMPUR,mercedes_benz,Kuala Lumpur,1
+14,mercedes_benz,Kuala Lumpur,1
 NORTHMY,mercedes_benz,"Bukit Mertajam, Penang",1
-SELANGOR,mercedes_benz,Klang,1
+10,mercedes_benz,Klang,1
 CENTRALMY,mercedes_benz,"Shah Alam, Selangor",1
 EASTCOASTMY,mercedes_benz,Kuantan,1
-NEGERISEMBILAN,mercedes_benz,"Seremban, Negeri Sembilan",1
-JOHOR,mercedes_benz,Johor Bahru,1
-KUALALUMPUR,meta,unknown,1
-WILAYAHPERSEKUTUAN,michaelkors,Kuala Lumpur,6
-SELANGOR,michaelkors,Sepang,4
-SELANGOR,michaelkors,Petaling Jaya,4
-PUTRAJAYA,michaelkors,Putrajaya,2
-PENANG,michaelkors,Penang,2
-PENANG,michaelkors,Bayan Lepas,2
-KOTAKINABALU,michaelkors,Kota Kinabalu,2
-JOHOR,michaelkors,Johor,2
-JOHOR,michaelkors,Johor Bahru,2
+05,mercedes_benz,"Seremban, Negeri Sembilan",1
+01,mercedes_benz,Johor Bahru,1
+14,meta,unknown,1
+09,michaelkors,Kuala Lumpur,6
+10,michaelkors,Sepang,4
+10,michaelkors,Petaling Jaya,4
+16,michaelkors,Putrajaya,2
+07,michaelkors,Penang,2
+07,michaelkors,Bayan Lepas,2
+12,michaelkors,Kota Kinabalu,2
+01,michaelkors,Johor,2
+01,michaelkors,Johor Bahru,2
 UNKNOWN,moneygram,KOTA KINABATANGAN,5
 UNKNOWN,moneygram,PUTRAJAYA,1
 UNKNOWN,moneygram,SENAI,4
@@ -855,15 +838,15 @@ UNKNOWN,next,"55100 KUALA LUMPAR,",1
 UNKNOWN,next,PERSEKULUAN KUALA LUMPUR,1
 UNKNOWN,next,KUALA LUMPUR,1
 UNKNOWN,next,Kuala Lumpur,2
-40000SHAHALAM,next,Seksyen 7,1
-SELANGORDARULEHSANMALAYSIA,next,47400 PETALING JAYA,1
-KULAIJAYA,nike,Indahpura,1
-SELANGOR,nike,Petaling Jaya,2
-SELANGOR,nike,Sepang,1
-KUALALUMPUR,nike,Kuala Lumpur,2
-PAHANG,nike,Genting Highlands Resort,1
-JOHOR,nike,Johor Bahru,1
-PAHANGDARULMAKMUR,reebok,Genting Highlands,1
+12,next,Seksyen 7,1
+10,next,47400 PETALING JAYA,1
+16,nike,Indahpura,1
+10,nike,Petaling Jaya,2
+10,nike,Sepang,1
+14,nike,Kuala Lumpur,2
+06,nike,Genting Highlands Resort,1
+01,nike,Johor Bahru,1
+06,reebok,Genting Highlands,1
 UNKNOWN,reebok,Penang,1
 UNKNOWN,scania,"Bintulu, Sarawak",1
 UNKNOWN,scania,"Ipoh, Perak Darul Ridzuan",1
@@ -877,336 +860,336 @@ UNKNOWN,scania,"Pelabuhan Klang, Selangor Darul Ehsan",1
 UNKNOWN,scania,"Sandakan, Sabah",1
 UNKNOWN,scania,"Seberang Perai, Pulau Pinang",1
 UNKNOWN,scania,"Shah Alam, Selangor Darul Ehsan",1
-LABUAN,shell,LABUAN,2
-SABAH,shell,SIPITANG,1
-SABAH,shell,LAWAS (EX SEPANGAR BAY),1
-SABAH,shell,KUALA PENYU,1
-SABAH,shell,BEAUFORT,1
-SARAWAK,shell,LIMBANG,1
-SABAH,shell,TENOM,1
-SABAH,shell,PAPAR,1
-SABAH,shell,KENINGAU,3
-SABAH,shell,KOTA KINABALU,26
-SABAH,shell,INANAM,1
-SABAH,shell,TAMBUNAN,1
-SABAH,shell,TUARAN,2
-SABAH,shell,TAMPARULI,1
-SARAWAK,shell,"PUYUT LAND DISTRICT, MARUDI,",1
-SARAWAK,shell,KUALA BARAM,1
-SARAWAK,shell,MIRI,11
-SABAH,shell,RANAU,2
-KEDAH,shell,SUNGAI PETANI,10
-KEDAH,shell,"SUNGAI LALANG, SUNGAI PETANI",1
-KEDAH,shell,GURUN,5
-KEDAH,shell,KUALA KETIL,1
-KEDAH,shell,PADANG SERAI,2
-PULAUPINANG,shell,KEPALA BATAS,1
-PULAUPINANG,shell,PENAGA,1
-PULAUPINANG,shell,BUTTERWORTH,10
-PULAUPINANG,shell,BUKIT MERTAJAM,6
-KEDAH,shell,LUNAS,1
-PULAUPINANG,shell,SEBERANG PERAI TENGAH,6
-KEDAH,shell,KULIM,5
-PULAUPINANG,shell,SEBERANG JAYA,1
-PULAUPINANG,shell,GEORGETOWN,11
-PULAUPINANG,shell,PRAI,2
-PULAUPINANG,shell,SEBERANG PERAI,3
-SABAH,shell,SANDAKAN,10
-SABAH,shell,LAHAD DATU,6
-SABAH,shell,BELURAN,2
-SABAH,shell,KOTA MARUDU,2
-SABAH,shell,SEMPORNA,2
-SABAH,shell,KUDAT,1
-SABAH,shell,TAWAU,10
-SABAH,shell,KOTA BELUD,1
-KUALALUMPUR,shell,KUALA LUMPUR,90
-SELANGOR,shell,AMPANG,5
-SELANGOR,shell,GOMBAK,3
-KUALALUMPUR,shell,BANGSAR,1
-SELANGOR,shell,SELAYANG,1
-SELANGOR,shell,BATU CAVES,6
-KUALALUMPUR,shell,MUKIM BATU,1
-SELANGOR,shell,RAWANG,6
-SELANGOR,shell,KUALA LUMPUR,2
-KUALALUMPUR,shell,WILAYAH PERSEKUTUAN,1
-SELANGOR,shell,PETALING,2
-KUALALUMPUR,shell,BATU CAVES,1
-SELANGOR,shell,SHAH ALAM,29
-SELANGOR,shell,SUNGAI BULOH,3
-SELANGOR,shell,SERI KEMBANGAN,3
-SELANGOR,shell,SUNGAI BESI,1
-KUALALUMPUR,shell,PETALING,1
-SELANGOR,shell,SERDANG,1
-KUALALUMPUR,shell,SRI PETALING,1
-SELANGOR,shell,KAJANG,16
-SELANGOR,shell,PUCHONG,13
-SELANGOR,shell,CHERAS,3
-SELANGOR,shell,PETALING JAYA,29
-SELANGOR,shell,HULU LANGAT,2
-JOHOR,shell,PONTIAN,3
-JOHOR,shell,GELANG PATAH,2
-JOHOR,shell,JOHOR BAHRU,46
-JOHOR,shell,KULAI,11
-JOHOR,shell,ISKANDAR PUTERI,1
-JOHOR,shell,BENUT,2
-JOHOR,shell,"SKUDAI, JOHOR BAHRU",1
-JOHOR,shell,SKUDAI,2
-JOHOR,shell,SENAI,1
-JOHOR,shell,PULAI,1
-JOHOR,shell,TEBRAU,1
-JOHOR,shell,TAMPOI,1
-SARAWAK,shell,SERIAN,2
-SARAWAK,shell,KUCHING,37
-SARAWAK,shell,SIMUNJAN,1
-SARAWAK,shell,BAU,2
-SARAWAK,shell,LUNDU,1
-SARAWAK,shell,SRI AMAN,2
-SARAWAK,shell,SARATOK,2
-SARAWAK,shell,BETONG,1
-SARAWAK,shell,SARIKEI,4
-PERAK,shell,IPOH,27
-PERAK,shell,MENGLEMBU,1
-PERAK,shell,LAHAT,1
-PERAK,shell,KINTA,1
-PERAK,shell,BATU GAJAH,2
-PERAK,shell,GOPENG,2
-PERAK,shell,SIMPANG PULAI,1
-PERAK,shell,KLEBANG,1
-PERAK,shell,CHEMOR,1
-PERAK,shell,TRONOH,1
-PERAK,shell,PARIT,1
-PERAK,shell,SG SIPUT,1
-PERAK,shell,KUALA KANGSAR,3
-PERAK,shell,SUNGAI SIPUT,1
-PERAK,shell,KAMPAR,2
-PERAK,shell,BERUAS,1
-PERAK,shell,BOTA,1
-PAHANG,shell,CAMERON HIGHLANDS,2
-PERAK,shell,LARUT MATANG,2
-KEDAH,shell,JITRA,3
-KEDAH,shell,KEPALA BATAS,1
-KEDAH,shell,ALOR SETAR,10
-KEDAH,shell,KOTA SETAR,1
-KEDAH,shell,ALOR STAR,2
-KEDAH,shell,CHANGLOON,1
-KEDAH,shell,KUALA NERANG,1
-KEDAH,shell,AYER HITAM,1
-PERLIS,shell,ARAU,1
-KEDAH,shell,KANGKONG,1
-PERLIS,shell,SIMPANG AMPAT,1
-KEDAH,shell,PENDANG,1
-KEDAH,shell,KOTA SARANG SEMUT,1
-PERAK,shell,KANGAR,1
-PERLIS,shell,KANGAR,2
-PERLIS,shell,KUALA PERLIS,1
-PERLIS,shell,PADANG BESAR,1
-KEDAH,shell,LANGKAWI,1
-JOHOR,shell,MASAI,8
-JOHOR,shell,PASIR GUDANG,3
-JOHOR,shell,"BANDAR SERI ALAM, MASAI",1
-JOHOR,shell,ULU TIRAM,5
-SELANGOR,shell,SUBANG JAYA,18
-SELANGOR,shell,SUBANG,1
-SELANGOR,shell,SELANGOR,2
-KELANTAN,shell,MACHANG,3
-KELANTAN,shell,TANAH MERAH,2
-KELANTAN,shell,KUALA KRAI,2
-KELANTAN,shell,KOTA BHARU,12
-KELANTAN,shell,PASIR PUTIH,1
-TRENGGANU,shell,JERTEH,1
-KELANTAN,shell,PASIR PUTEH,1
-KELANTAN,shell,PASIR MAS,2
-TRENGGANU,shell,BESUT,1
-KELANTAN,shell,WAKAF BHARU,1
-KELANTAN,shell,JAJAHAN TUMPAT,1
-TRENGGANU,shell,SETIU,3
-KELANTAN,shell,GUA MUSANG,3
-TRENGGANU,shell,K TERENGGANU,1
-TRENGGANU,shell,KUALA TERENGGANU,10
-TRENGGANU,shell,KUALA NERUS,1
-TRENGGANU,shell,MARANG,3
-PERAK,shell,GERIK,2
-MELAKA,shell,MELAKA,18
-MELAKA,shell,MELAKA TENGAH,1
-MELAKA,shell,AYER KEROH,2
-MELAKA,shell,BATU BERENDAM,1
-MELAKA,shell,CHENG,1
-MELAKA,shell,DURIAN TUNGGAL,1
-MELAKA,shell,MASJID TANAH,4
-MELAKA,shell,ALOR GAJAH,3
-MELAKA,shell,JASIN,2
-MELAKA,shell,DAERAH JASIN,1
-NEGERISEMBILAN,shell,TAMPIN,1
-JOHOR,shell,LEDANG,2
-JOHOR,shell,TANGKAK,3
-JOHOR,shell,MUAR,10
-NEGERISEMBILAN,shell,GEMENCHEH,1
-SARAWAK,shell,SIBU,13
-SARAWAK,shell,PEKAN SIBU,1
-SARAWAK,shell,BINTANGOR,1
-SARAWAK,shell,KANOWIT,1
-SARAWAK,shell,SELANGAU SIBU,1
-SARAWAK,shell,MUKAH,1
-SARAWAK,shell,BINTULU,11
-SARAWAK,shell,TATAU,1
-PERAK,shell,MANJUNG,2
-PERAK,shell,SERI MANJUNG,1
-PERAK,shell,SITIAWAN,5
-PERAK,shell,LUMUT,1
-PERAK,shell,AYER TAWAR,3
-PERAK,shell,KAMPONG GAJAH,2
-PERAK,shell,PANTAI REMIS,1
-PERAK,shell,HILIR PERAK,1
-PERAK,shell,TELUK INTAN,6
-PERAK,shell,SELEKOH,1
-PERAK,shell,BAGAN DATUK,1
-PERAK,shell,LANGKAP,1
-PERAK,shell,BATANG PADANG,1
-PERAK,shell,TEMOH,1
-SELANGOR,shell,SABAK BERNAM,2
-SELANGOR,shell,SEPANG,9
-SELANGOR,shell,CYBERJAYA,3
-SELANGOR,shell,PUTRAJAYA,2
-SELANGOR,shell,TELOK PANGLIMA GARANG,1
-SELANGOR,shell,KOTA KEMUNING,2
-PUTRAJAYA,shell,WP PUTRAJAYA,1
-PUTRAJAYA,shell,PUTRAJAYA,2
-SELANGOR,shell,BANGI,4
-SELANGOR,shell,"JENDERAM HILIR, DENGKIL",1
-NEGERISEMBILAN,shell,NILAI,7
-SELANGOR,shell,DENGKIL,3
-JOHOR,shell,BANDAR DATO ONN,1
-SELANGOR,shell,PUNCAK ALAM,1
-SELANGOR,shell,KLANG BANDAR DIRAJA,1
-SELANGOR,shell,KUALA SELANGOR,3
-SELANGOR,shell,KLANG,20
-SELANGOR,shell,KAPAR,1
-SELANGOR,shell,JERAM,1
-SELANGOR,shell,KELANG,1
-JOHOR,shell,KOTA TINGGI,3
-NEGERISEMBILAN,shell,SEREMBAN,24
-NEGERISEMBILAN,shell,LABU,1
-NEGERISEMBILAN,shell,MANTIN,1
-NEGERISEMBILAN,shell,PORT DICKSON,6
-SELANGOR,shell,MUKIM KLANG,1
-KUALALUMPUR,shell,KLANG,1
-PERAK,shell,LARUT,1
-PERAK,shell,TAIPING,3
-PERAK,shell,SIMPANG TAIPING,1
-PERAK,shell,SIMPANG,1
-PERAK,shell,KAMUNTING,1
-PERAK,shell,ASSAM KUMBANG,1
-PERAK,shell,BATU KURAU,1
-PERAK,shell,BAGAN SERAI,1
-PERAK,shell,PARIT BUNTAR,1
-PERAK,shell,SELAMA,1
-KEDAH,shell,SERDANG,1
-PULAUPINANG,shell,NIBONG TEBAL,3
-PULAUPINANG,shell,AYER ITAM,4
-PULAUPINANG,shell,GELUGOR,1
-PULAUPINANG,shell,BAYAN LEPAS,4
-PULAUPINANG,shell,BAYAN BARU,1
-PULAUPINANG,shell,BALIK PULAU,1
-PULAUPINANG,shell,SIMPANG AMPAT,2
-TRENGGANU,shell,PAKA,2
-TRENGGANU,shell,DUNGUN,2
-TRENGGANU,shell,KEMAMAN,5
-TRENGGANU,shell,TERENGGANU,1
-TRENGGANU,shell,CUKAI,2
-PAHANG,shell,KUANTAN,22
-TRENGGANU,shell,CHUKAI,1
-PAHANG,shell,"MUKIM KUALA KUANTAN,",1
-NEGERISEMBILAN,shell,RANTAU,1
-NEGERISEMBILAN,shell,REMBAU,1
-NEGERISEMBILAN,shell,MUKIM JIMAH,1
-NEGERISEMBILAN,shell,KUALA PILAH,2
-NEGERISEMBILAN,shell,KUALA KLAWANG,1
-SELANGOR,shell,SUNGAI PELEK,1
-SELANGOR,shell,SUNGAI BESAR,1
-SELANGOR,shell,SEKINCHAN,1
-SELANGOR,shell,TANJONG KARANG,1
-PERAK,shell,BEHRANG,1
-SELANGOR,shell,MUKIM ULU BERNAM,1
-PERAK,shell,HULU BERNAM,1
-PERAK,shell,BIDOR,1
-PERAK,shell,TANJONG MALIM,1
-PERAK,shell,MUALLIM,1
-SELANGOR,shell,KERLING,1
-PERAK,shell,TAPAH,2
-SELANGOR,shell,KUALA KUBU BARU,1
-JOHOR,shell,KLUANG,8
-JOHOR,shell,AYER HITAM,1
-JOHOR,shell,SIMPANG RENGGAM,1
-JOHOR,shell,KAHANG,1
-JOHOR,shell,YONG PENG,1
-JOHOR,shell,BATU PAHAT,12
-JOHOR,shell,CHAAH,1
-JOHOR,shell,RENGIT,1
-JOHOR,shell,SENGGARANG,1
-JOHOR,shell,MUKIM SIMPANG KANAN,1
-JOHOR,shell,PARIT SULONG,1
-JOHOR,shell,SEGAMAT,7
-JOHOR,shell,"PAGOH, MUAR",1
-JOHOR,shell,PENGERANG,2
-PAHANG,shell,BENTONG,4
-SELANGOR,shell,BATANG KALI,1
-SELANGOR,shell,RASA,1
-SELANGOR,shell,HULU SELANGOR,1
-PAHANG,shell,MENTAKAB,3
-SARAWAK,shell,BINTULU/MIRI,1
-SARAWAK,shell,NIAH LAND MIRI,1
-SELANGOR,shell,PELABUHAN KLANG,3
-SELANGOR,shell,KUALA LANGAT,4
-PAHANG,shell,PEKAN,2
-PAHANG,shell,MUADZAM SHAH,1
-PAHANG,shell,SRI JAYA,1
-PAHANG,shell,MARAN,1
-PAHANG,shell,KUALA ROMPIN,1
-PAHANG,shell,TEMERLOH,6
-PAHANG,shell,JENGKA,1
-PAHANG,shell,TRIANG,1
-PAHANG,shell,BERA,1
-PAHANG,shell,JERANTUT,1
-JOHOR,shell,JEMENTAH,1
-NEGERISEMBILAN,shell,GEMAS,2
-JOHOR,shell,BUKIT GAMBIR,1
-JOHOR,shell,PAGOH,1
-NEGERISEMBILAN,shell,BAHAU,1
-NEGERISEMBILAN,shell,SIMPANG PERTANG,1
-JOHOR,shell,PARIT JAWA,1
-SELANGOR,shell,BANTING,2
-SELANGOR,shell,TANJONG SEPAT,1
-PULAUPINANG,shell,SEBERANG PERAI SELATAN,1
-PULAUPINANG,shell,SUNGAI JAWI,1
-PERAK,shell,LENGGONG,1
-KEDAH,shell,BALING,2
-PAHANG,shell,PADANG TENGKU,1
-JOHOR,shell,MERSING,1
+15,shell,LABUAN,2
+12,shell,SIPITANG,1
+12,shell,LAWAS (EX SEPANGAR BAY),1
+12,shell,KUALA PENYU,1
+12,shell,BEAUFORT,1
+13,shell,LIMBANG,1
+12,shell,TENOM,1
+12,shell,PAPAR,1
+12,shell,KENINGAU,3
+12,shell,KOTA KINABALU,26
+12,shell,INANAM,1
+12,shell,TAMBUNAN,1
+12,shell,TUARAN,2
+12,shell,TAMPARULI,1
+13,shell,"PUYUT LAND DISTRICT, MARUDI,",1
+13,shell,KUALA BARAM,1
+13,shell,MIRI,11
+12,shell,RANAU,2
+02,shell,SUNGAI PETANI,10
+02,shell,"SUNGAI LALANG, SUNGAI PETANI",1
+02,shell,GURUN,5
+02,shell,KUALA KETIL,1
+02,shell,PADANG SERAI,2
+07,shell,KEPALA BATAS,1
+07,shell,PENAGA,1
+07,shell,BUTTERWORTH,10
+07,shell,BUKIT MERTAJAM,6
+02,shell,LUNAS,1
+07,shell,SEBERANG PERAI TENGAH,6
+02,shell,KULIM,5
+07,shell,SEBERANG JAYA,1
+07,shell,GEORGETOWN,11
+07,shell,PRAI,2
+07,shell,SEBERANG PERAI,3
+12,shell,SANDAKAN,10
+12,shell,LAHAD DATU,6
+12,shell,BELURAN,2
+12,shell,KOTA MARUDU,2
+12,shell,SEMPORNA,2
+12,shell,KUDAT,1
+12,shell,TAWAU,10
+12,shell,KOTA BELUD,1
+14,shell,KUALA LUMPUR,90
+10,shell,AMPANG,5
+10,shell,GOMBAK,3
+14,shell,BANGSAR,1
+10,shell,SELAYANG,1
+10,shell,BATU CAVES,6
+14,shell,MUKIM BATU,1
+10,shell,RAWANG,6
+10,shell,KUALA LUMPUR,2
+14,shell,WILAYAH PERSEKUTUAN,1
+10,shell,PETALING,2
+14,shell,BATU CAVES,1
+10,shell,SHAH ALAM,29
+10,shell,SUNGAI BULOH,3
+10,shell,SERI KEMBANGAN,3
+10,shell,SUNGAI BESI,1
+14,shell,PETALING,1
+10,shell,SERDANG,1
+14,shell,SRI PETALING,1
+10,shell,KAJANG,16
+10,shell,PUCHONG,13
+10,shell,CHERAS,3
+10,shell,PETALING JAYA,29
+10,shell,HULU LANGAT,2
+01,shell,PONTIAN,3
+01,shell,GELANG PATAH,2
+01,shell,JOHOR BAHRU,46
+01,shell,KULAI,11
+01,shell,ISKANDAR PUTERI,1
+01,shell,BENUT,2
+01,shell,"SKUDAI, JOHOR BAHRU",1
+01,shell,SKUDAI,2
+01,shell,SENAI,1
+01,shell,PULAI,1
+01,shell,TEBRAU,1
+01,shell,TAMPOI,1
+13,shell,SERIAN,2
+13,shell,KUCHING,37
+13,shell,SIMUNJAN,1
+13,shell,BAU,2
+13,shell,LUNDU,1
+13,shell,SRI AMAN,2
+13,shell,SARATOK,2
+13,shell,BETONG,1
+13,shell,SARIKEI,4
+08,shell,IPOH,27
+08,shell,MENGLEMBU,1
+08,shell,LAHAT,1
+08,shell,KINTA,1
+08,shell,BATU GAJAH,2
+08,shell,GOPENG,2
+08,shell,SIMPANG PULAI,1
+08,shell,KLEBANG,1
+08,shell,CHEMOR,1
+08,shell,TRONOH,1
+08,shell,PARIT,1
+08,shell,SG SIPUT,1
+08,shell,KUALA KANGSAR,3
+08,shell,SUNGAI SIPUT,1
+08,shell,KAMPAR,2
+08,shell,BERUAS,1
+08,shell,BOTA,1
+06,shell,CAMERON HIGHLANDS,2
+08,shell,LARUT MATANG,2
+02,shell,JITRA,3
+02,shell,KEPALA BATAS,1
+02,shell,ALOR SETAR,10
+02,shell,KOTA SETAR,1
+02,shell,ALOR STAR,2
+02,shell,CHANGLOON,1
+02,shell,KUALA NERANG,1
+02,shell,AYER HITAM,1
+09,shell,ARAU,1
+02,shell,KANGKONG,1
+09,shell,SIMPANG AMPAT,1
+02,shell,PENDANG,1
+02,shell,KOTA SARANG SEMUT,1
+08,shell,KANGAR,1
+09,shell,KANGAR,2
+09,shell,KUALA PERLIS,1
+09,shell,PADANG BESAR,1
+02,shell,LANGKAWI,1
+01,shell,MASAI,8
+01,shell,PASIR GUDANG,3
+01,shell,"BANDAR SERI ALAM, MASAI",1
+01,shell,ULU TIRAM,5
+10,shell,SUBANG JAYA,18
+10,shell,SUBANG,1
+10,shell,SELANGOR,2
+03,shell,MACHANG,3
+03,shell,TANAH MERAH,2
+03,shell,KUALA KRAI,2
+03,shell,KOTA BHARU,12
+03,shell,PASIR PUTIH,1
+11,shell,JERTEH,1
+03,shell,PASIR PUTEH,1
+03,shell,PASIR MAS,2
+11,shell,BESUT,1
+03,shell,WAKAF BHARU,1
+03,shell,JAJAHAN TUMPAT,1
+11,shell,SETIU,3
+03,shell,GUA MUSANG,3
+11,shell,K TERENGGANU,1
+11,shell,KUALA TERENGGANU,10
+11,shell,KUALA NERUS,1
+11,shell,MARANG,3
+08,shell,GERIK,2
+04,shell,MELAKA,18
+04,shell,MELAKA TENGAH,1
+04,shell,AYER KEROH,2
+04,shell,BATU BERENDAM,1
+04,shell,CHENG,1
+04,shell,DURIAN TUNGGAL,1
+04,shell,MASJID TANAH,4
+04,shell,ALOR GAJAH,3
+04,shell,JASIN,2
+04,shell,DAERAH JASIN,1
+05,shell,TAMPIN,1
+01,shell,LEDANG,2
+01,shell,TANGKAK,3
+01,shell,MUAR,10
+05,shell,GEMENCHEH,1
+13,shell,SIBU,13
+13,shell,PEKAN SIBU,1
+13,shell,BINTANGOR,1
+13,shell,KANOWIT,1
+13,shell,SELANGAU SIBU,1
+13,shell,MUKAH,1
+13,shell,BINTULU,11
+13,shell,TATAU,1
+08,shell,MANJUNG,2
+08,shell,SERI MANJUNG,1
+08,shell,SITIAWAN,5
+08,shell,LUMUT,1
+08,shell,AYER TAWAR,3
+08,shell,KAMPONG GAJAH,2
+08,shell,PANTAI REMIS,1
+08,shell,HILIR PERAK,1
+08,shell,TELUK INTAN,6
+08,shell,SELEKOH,1
+08,shell,BAGAN DATUK,1
+08,shell,LANGKAP,1
+08,shell,BATANG PADANG,1
+08,shell,TEMOH,1
+10,shell,SABAK BERNAM,2
+10,shell,SEPANG,9
+10,shell,CYBERJAYA,3
+10,shell,PUTRAJAYA,2
+10,shell,TELOK PANGLIMA GARANG,1
+10,shell,KOTA KEMUNING,2
+16,shell,WP PUTRAJAYA,1
+16,shell,PUTRAJAYA,2
+10,shell,BANGI,4
+10,shell,"JENDERAM HILIR, DENGKIL",1
+05,shell,NILAI,7
+10,shell,DENGKIL,3
+01,shell,BANDAR DATO ONN,1
+10,shell,PUNCAK ALAM,1
+10,shell,KLANG BANDAR DIRAJA,1
+10,shell,KUALA SELANGOR,3
+10,shell,KLANG,20
+10,shell,KAPAR,1
+10,shell,JERAM,1
+10,shell,KELANG,1
+01,shell,KOTA TINGGI,3
+05,shell,SEREMBAN,24
+05,shell,LABU,1
+05,shell,MANTIN,1
+05,shell,PORT DICKSON,6
+10,shell,MUKIM KLANG,1
+14,shell,KLANG,1
+08,shell,LARUT,1
+08,shell,TAIPING,3
+08,shell,SIMPANG TAIPING,1
+08,shell,SIMPANG,1
+08,shell,KAMUNTING,1
+08,shell,ASSAM KUMBANG,1
+08,shell,BATU KURAU,1
+08,shell,BAGAN SERAI,1
+08,shell,PARIT BUNTAR,1
+08,shell,SELAMA,1
+02,shell,SERDANG,1
+07,shell,NIBONG TEBAL,3
+07,shell,AYER ITAM,4
+07,shell,GELUGOR,1
+07,shell,BAYAN LEPAS,4
+07,shell,BAYAN BARU,1
+07,shell,BALIK PULAU,1
+07,shell,SIMPANG AMPAT,2
+11,shell,PAKA,2
+11,shell,DUNGUN,2
+11,shell,KEMAMAN,5
+11,shell,TERENGGANU,1
+11,shell,CUKAI,2
+06,shell,KUANTAN,22
+11,shell,CHUKAI,1
+06,shell,"MUKIM KUALA KUANTAN,",1
+05,shell,RANTAU,1
+05,shell,REMBAU,1
+05,shell,MUKIM JIMAH,1
+05,shell,KUALA PILAH,2
+05,shell,KUALA KLAWANG,1
+10,shell,SUNGAI PELEK,1
+10,shell,SUNGAI BESAR,1
+10,shell,SEKINCHAN,1
+10,shell,TANJONG KARANG,1
+08,shell,BEHRANG,1
+10,shell,MUKIM ULU BERNAM,1
+08,shell,HULU BERNAM,1
+08,shell,BIDOR,1
+08,shell,TANJONG MALIM,1
+08,shell,MUALLIM,1
+10,shell,KERLING,1
+08,shell,TAPAH,2
+10,shell,KUALA KUBU BARU,1
+01,shell,KLUANG,8
+01,shell,AYER HITAM,1
+01,shell,SIMPANG RENGGAM,1
+01,shell,KAHANG,1
+01,shell,YONG PENG,1
+01,shell,BATU PAHAT,12
+01,shell,CHAAH,1
+01,shell,RENGIT,1
+01,shell,SENGGARANG,1
+01,shell,MUKIM SIMPANG KANAN,1
+01,shell,PARIT SULONG,1
+01,shell,SEGAMAT,7
+01,shell,"PAGOH, MUAR",1
+01,shell,PENGERANG,2
+06,shell,BENTONG,4
+10,shell,BATANG KALI,1
+10,shell,RASA,1
+10,shell,HULU SELANGOR,1
+06,shell,MENTAKAB,3
+13,shell,BINTULU/MIRI,1
+13,shell,NIAH LAND MIRI,1
+10,shell,PELABUHAN KLANG,3
+10,shell,KUALA LANGAT,4
+06,shell,PEKAN,2
+06,shell,MUADZAM SHAH,1
+06,shell,SRI JAYA,1
+06,shell,MARAN,1
+06,shell,KUALA ROMPIN,1
+06,shell,TEMERLOH,6
+06,shell,JENGKA,1
+06,shell,TRIANG,1
+06,shell,BERA,1
+06,shell,JERANTUT,1
+01,shell,JEMENTAH,1
+05,shell,GEMAS,2
+01,shell,BUKIT GAMBIR,1
+01,shell,PAGOH,1
+05,shell,BAHAU,1
+05,shell,SIMPANG PERTANG,1
+01,shell,PARIT JAWA,1
+10,shell,BANTING,2
+10,shell,TANJONG SEPAT,1
+07,shell,SEBERANG PERAI SELATAN,1
+07,shell,SUNGAI JAWI,1
+08,shell,LENGGONG,1
+02,shell,BALING,2
+06,shell,PADANG TENGKU,1
+01,shell,MERSING,1
 UNKNOWN,sixt,Subang Jaya,1
 UNKNOWN,sixt,Kuantan,1
 UNKNOWN,sixt,Bayan Lepas,1
 UNKNOWN,sixt,"Petaling Jaya, Selangor",1
 UNKNOWN,sixt,Johor Bahru,2
 UNKNOWN,sixt,Selangor,1
-JOHOR,smart,"Tampoi, Johor Bahru",1
-EASTMALAYSIAMY,smart,"Kota Kinabalu, Sabah",2
+01,smart,"Tampoi, Johor Bahru",1
+04,smart,"Kota Kinabalu, Sabah",2
 CENTRALMY,smart,"Petaling Jaya, Selangor Darul Ehsan",2
 CENTRALMY,smart,Kuala Lumpur,1
 EASTCOASTMY,smart,"Kota Bharu, Kelantan Darul Naim",1
-SARAWAK,smart,"Kuching, Sarawak",1
+13,smart,"Kuching, Sarawak",1
 NORTHMY,smart,"Ipoh, Perak Darul Ridzuan",1
 NORTHMY,smart,"Sungai Petani, Kedah Darul Aman",1
-PUTRAJAYA,spotlight,unknown,1
-KUALALUMPUR,spotlight,unknown,1
-SELANGOR,spotlight,Petaling,1
-PULAUPINANG,superdry,Simpang Ampat,1
-PETALINGJAYA,superdry,Selangor,1
-PULAUPINANG,superdry,Seberang Perai,1
-SELANGOR,superdry,Kuala Lumpur,3
+16,spotlight,unknown,1
+14,spotlight,unknown,1
+10,spotlight,Petaling,1
+07,superdry,Simpang Ampat,1
+16,superdry,Selangor,1
+07,superdry,Seberang Perai,1
+10,superdry,Kuala Lumpur,3
 UNKNOWN,superdry,Kuala Lumpur,1
-SABAH,superdry,Kota Kunabalu,1
-JOHOR,superdry,Johor Bahru,2
-PAHANG,superdry,Genting Highlands,1
+12,superdry,Kota Kunabalu,1
+01,superdry,Johor Bahru,2
+06,superdry,Genting Highlands,1
 UNKNOWN,timberland,Klang,1
 UNKNOWN,timberland,Kuala Lumpur,6
 UNKNOWN,timberland,Melaka,1
@@ -1323,1290 +1306,1169 @@ UNKNOWN,totalenergies,BRINCHANG,1
 UNKNOWN,travelex,Sepang,4
 UNKNOWN,travelex,"Sepang, Selangor",1
 UNKNOWN,united_colors_of_benetton,KUALA LUMPUR,1
-SELANGOR,visa,SHAH ALAM,157
+10,visa,SHAH ALAM,168
 UNKNOWN,visa,JOHORE,161
 UNKNOWN,visa,SARAWAK,84
 UNKNOWN,visa,PAHANG,83
 UNKNOWN,visa,SELANGOR,465
 UNKNOWN,visa,KEDAH,83
 UNKNOWN,visa,NEGRI SEMBILAN,55
-KEDAH,visa,LANGKAWI,9
-KEDAH,visa,ALOR SETAR,59
-KEDAH,visa,KUAH LANGKAWI,4
-KEDAHDARULAMAN,visa,LANGKAWI,1
-KEDAH,visa,CPI LANGKAWI,1
-KEDAH,visa,PULAU LANGKAWI,1
+02,visa,LANGKAWI,10
+02,visa,ALOR SETAR,64
+02,visa,KUAH LANGKAWI,4
+02,visa,CPI LANGKAWI,1
+02,visa,PULAU LANGKAWI,1
 UNKNOWN,visa,PERLIS,12
-PERLIS,visa,KUALA PERLIS,1
-PERAK,visa,SITIAWAN,14
-PERAK,visa,AYER TAWAR,2
-PERLIS,visa,ARAU,8
-PERLIS,visa,KANGAR,13
-KEDAH,visa,KANGAR 2,1
+09,visa,KUALA PERLIS,1
+08,visa,SITIAWAN,15
+08,visa,AYER TAWAR,3
+09,visa,ARAU,8
+09,visa,KANGAR,13
+02,visa,KANGAR 2,1
 UNKNOWN,visa,SABAH,75
 UNKNOWN,visa,TERENGGANU,38
 UNKNOWN,visa,NEGERI SEMBILAN,9
-PULAUPINANG,visa,BALIK PULAU,2
-KEDAH,visa,AYER HITAM,2
-PULAUPINANG,visa,BAYAN LEPAS,14
+07,visa,BALIK PULAU,3
+02,visa,AYER HITAM,2
+07,visa,BAYAN LEPAS,29
 UNKNOWN,visa,PENANG,134
-PPINANG,visa,GEORGETOWN,6
-PENANG,visa,PENANG,40
-PENANG,visa,BALIK PULAU,1
-PENANG,visa,BATU FERINGGI,1
-PERLIS,visa,CHUPING,1
-PULAUPINANG,visa,PULAU PINANG,24
+07,visa,GEORGETOWN,19
+07,visa,PENANG,44
+07,visa,BATU FERINGGI,1
+09,visa,CHUPING,1
+07,visa,PULAU PINANG,35
 UNKNOWN,visa,BAYAN LEPAS,3
-PENANG,visa,BAYAN LEPAS,15
-PULAUPINANG,visa,BAYAN BARU,3
-PULAUPINANG,visa,PAYA TERUBANG,1
-KEDAH,visa,KUALA KEDAH,4
-PULAUPINANG,visa,AYER ITAM,2
-PPINANG,visa,PULAU PINANG,11
-PENANG,visa,AYER ITAM,4
-PULAUPINANG,visa,AIR ITAM,1
+07,visa,BAYAN BARU,4
+07,visa,PAYA TERUBANG,1
+02,visa,KUALA KEDAH,4
+07,visa,AYER ITAM,6
+07,visa,AIR ITAM,1
 UNKNOWN,visa,PULAU PINANG,3
-PULAUPINANG,visa,PENANG,4
-PENANG,visa,BAYAN BARU,1
-PERLIS,visa,PADANG BESAR,2
-PULAUPINANG,visa,GELUGOR,3
-PULAUPINANG,visa,SUNGAI DUA,1
-PENANG,visa,BUKIT MERTAJAM,12
-PULAUPINANG,visa,"TANJUNG TOKONG,",1
-PULAUPINANG,visa,GEORGETOWN,10
-PULAUPINANG,visa,TANJUNG TOKONG,1
-PENANG,visa,MINDEN,1
-PULAUPINANG,visa,JELUTONG,1
-PENANG,visa,TANJUNG TOKONG,1
-PENANG,visa,GEORGETOWN,3
-PULAUPINANG,visa,GEORGE TOWN,4
-PPINANG,visa,JELUTONG,1
-PPINANG,visa,P. PINANG (3),1
+09,visa,PADANG BESAR,2
+07,visa,GELUGOR,3
+07,visa,SUNGAI DUA,1
+07,visa,BUKIT MERTAJAM,30
+07,visa,"TANJUNG TOKONG,",1
+07,visa,TANJUNG TOKONG,2
+07,visa,MINDEN,1
+07,visa,JELUTONG,2
+07,visa,GEORGE TOWN,4
+07,visa,P. PINANG (3),1
 UNKNOWN,visa,GEORGE TOWN,1
 UNKNOWN,visa,KUALA LUMPUR,272
 UNKNOWN,visa,PERAK,124
 UNKNOWN,visa,KELANTAN,33
-PULAUPINANG,visa,PENAGA,1
-KEDAH,visa,MERGONG 2,1
-KEDAHDARULAMAN,visa,ALOR SETAR,5
-KEDAH,visa,ALOR SETAR 3,1
-KEDAH,visa,MUKIM ANAK BUKIT,1
-PULAUPINANG,visa,BUTTERWORTH,16
+07,visa,PENAGA,1
+02,visa,MERGONG 2,1
+02,visa,ALOR SETAR 3,1
+02,visa,MUKIM ANAK BUKIT,1
+07,visa,BUTTERWORTH,28
 UNKNOWN,visa,BUTTERWORTH,1
-PENANG,visa,BUTTERWORTH,7
-PPINANG,visa,BUTTERWORTH,5
-KEDAH,visa,SIMP. EMPAT 2,1
-PPINANG,visa,BAGAN AJAM,1
-PULAUPINANG,visa,PERAI,12
-PULAUPINANG,visa, BUTTERWORTH,1
-PULAUPINANG,visa,PRAI,8
-KEDAH,visa,JITRA,14
-PENANG,visa,PRAI,9
-PERAK,visa,TANJONG PIANDANG,1
-KEDAH,visa,BUKIT KAYU ITAM,2
-KEDAH,visa,BUKIT TINGGI,1
-PENANG,visa,SEBERANG JAYA,5
-KEDAH,visa,BUKIT KAYU HITAM,1
-PERAK,visa,IPOH,113
-PENANG,visa,PERAI,1
-PPINANG,visa,SEB. JAYA 2,1
-PULAUPINANG,visa,SEBERANG PERAI TENGAH,2
+02,visa,SIMP. EMPAT 2,1
+07,visa,BAGAN AJAM,1
+07,visa,PERAI,14
+07,visa, BUTTERWORTH,1
+07,visa,PRAI,17
+02,visa,JITRA,15
+08,visa,TANJONG PIANDANG,1
+02,visa,BUKIT KAYU ITAM,2
+02,visa,BUKIT TINGGI,1
+07,visa,SEBERANG JAYA,5
+02,visa,BUKIT KAYU HITAM,1
+08,visa,IPOH,131
+07,visa,SEB. JAYA 2,1
+07,visa,SEBERANG PERAI TENGAH,2
 UNKNOWN,visa,PERAI,1
-KEDAH,visa,CPI JITRA 2,1
-KEDAH,visa,YAN,1
-KEDAHDARULAMAN,visa,JITRA,1
-KEDAH,visa,MERBOK,2
-PENANG,visa,SEBERANG PRAI TENGAH,1
-PENANG,visa,SEBERANG PRAI,2
-PULAUPINANG,visa,PERMATANG PAUH,1
-PULAUPINANG,visa,BUKIT MERTAJAM,15
-PULAUPINANG,visa,SEBERANG PERAI UTARA,1
-PULAUPINANG,visa,KEPALA BATAS,4
-PENANG,visa,KEPALA BATAS,4
-PULAUPINANG,visa,NIBONG TEBAL,5
-PULAUPINANG,visa,BANDAR CASSIA,1
-PULAUPINANG,visa,SIMPANG AMPAT,5
-PPINANG,visa,BUKIT MERTAJAM,3
-KEDAH,visa,BEDONG,4
-KEDAH,visa,TIKAM BATU,2
-PULAUPINANG,visa,BATU KAWAN,3
-KEDAH,visa,PENDANG,4
-KEDAH,visa,GUAR CHEMPEDAK,2
-KEDAH,visa,CHANGLUN,2
-PPINANG,visa,PERAI,1
+02,visa,CPI JITRA 2,1
+02,visa,YAN,1
+02,visa,MERBOK,2
+07,visa,SEBERANG PRAI TENGAH,1
+07,visa,SEBERANG PRAI,2
+07,visa,PERMATANG PAUH,1
+07,visa,SEBERANG PERAI UTARA,1
+07,visa,KEPALA BATAS,8
+07,visa,NIBONG TEBAL,7
+07,visa,BANDAR CASSIA,1
+07,visa,SIMPANG AMPAT,6
+02,visa,BEDONG,4
+02,visa,TIKAM BATU,2
+07,visa,BATU KAWAN,3
+02,visa,PENDANG,4
+02,visa,GUAR CHEMPEDAK,2
+02,visa,CHANGLUN,2
 UNKNOWN,visa,SEBERANG PRAI,1
-KEDAH,visa,SUNGAI PETANI,40
-PULAUPINANG,visa,BKT MERTAJAM,1
-SARAWAK,visa,KOTA SAMARAHAN,12
-KEDAH,visa,GURUN,11
-KEDAH,visa,J D.KUMBAR 2,1
-KEDAHDARULAMAN,visa,GURUN,1
+02,visa,SUNGAI PETANI,43
+07,visa,BKT MERTAJAM,1
+13,visa,KOTA SAMARAHAN,12
+02,visa,GURUN,12
+02,visa,J D.KUMBAR 2,1
 UNKNOWN,visa,GURUN,1
-PULAUPINANG,visa,SUNGAI JAWI,2
-PULAUPINANG,visa,SEBERANG PERAI,2
-PERAK,visa,SEMANGGUL,2
-KEDAHDARULAMAN,visa,SUNGAI PETANI,3
-KEDAH,visa,KUALA MUDA,1
-KEDAHDARULAMAN,visa,SUNGEI PETANI,1
+07,visa,SUNGAI JAWI,2
+07,visa,SEBERANG PERAI,2
+08,visa,SEMANGGUL,2
+02,visa,KUALA MUDA,1
+02,visa,SUNGEI PETANI,1
 UNKNOWN,visa,SUNGAI PETANI,1
-KEDAH,visa,BIDONG,2
-PERAK,visa,PARIT BUNTAR,7
-PENANG,visa,NIBONG TEBAL,2
-PERAK,visa,PARIT BUNTAR 2,1
-PENANG,visa,SIMPANG AMPAT,1
-PENANG,visa,JURU,1
-PERAKDARULRIDZUAN,visa,PARIT BUNTAR,2
-KEDAH,visa,POKOK SENA,4
-PPINANG,visa,SUNGAI BAKAP,1
-PULAUPINANG,visa,SUNGAI BAKAP,1
-KEDAH,visa,SG PETANI,3
-KEDAH,visa,AMAN JAYA 2,1
-KEDAH,visa,KULIM,33
-KEDAH,visa,SG. PETANI,3
-PERAK,visa,BAGAN SERAI,3
-KEDAH,visa,PADANG SERAI,5
-KEDAH,visa,LUNAS,2
-KEDAH,visa,PDG SERAI 2,1
-KEDAHDARULAMAN,visa,KULIM,2
-KEDAH,visa,KUALA NERANG,1
-KEDAHDARULAMAN,visa,SERDANG,1
-SELANGOR,visa,SERDANG,15
-PERAK,visa,LUMUT,5
-KEDAH,visa,KUALA KETIL,3
-PERAK,visa,TAIPING,22
-PERAK,visa,PANTAI REMIS,1
-PERAK,visa,SIMPANG AMPAT SEMANGGOL,1
-PERAK,visa,"BAGAN SERAI,",1
-PERAK,visa,MANJUNG,3
-PERAK,visa,SRI MANJUNG,1
-PERAK,visa,SERI MANJONG,1
-PERAK,visa,SELAMA,2
-PERAKDARULRIDZUAN,visa,SITIAWAN,1
-PERAK,visa,KUALA KURAU,1
-PERAK,visa,SIMPANG,3
-PERAK,visa,SETIAWAN2,1
-PERAK,visa,KAMUNTING,6
+02,visa,BIDONG,2
+08,visa,PARIT BUNTAR,9
+08,visa,PARIT BUNTAR 2,1
+07,visa,JURU,1
+02,visa,POKOK SENA,4
+07,visa,SUNGAI BAKAP,2
+02,visa,SG PETANI,3
+02,visa,AMAN JAYA 2,1
+02,visa,KULIM,35
+02,visa,SG. PETANI,3
+08,visa,BAGAN SERAI,3
+02,visa,PADANG SERAI,5
+02,visa,LUNAS,2
+02,visa,PDG SERAI 2,1
+02,visa,KUALA NERANG,1
+02,visa,SERDANG,1
+10,visa,SERDANG,15
+08,visa,LUMUT,5
+02,visa,KUALA KETIL,3
+08,visa,TAIPING,26
+08,visa,PANTAI REMIS,1
+08,visa,SIMPANG AMPAT SEMANGGOL,1
+08,visa,"BAGAN SERAI,",1
+08,visa,MANJUNG,3
+08,visa,SRI MANJUNG,1
+08,visa,SERI MANJONG,1
+08,visa,SELAMA,2
+08,visa,KUALA KURAU,1
+08,visa,SIMPANG,3
+08,visa,SETIAWAN2,1
+08,visa,KAMUNTING,6
 UNKNOWN,visa,TAIPING,2
-PERAK,visa,CPI KEMUNTING,1
-KEDAH,visa,SIK,1
-PERAKDARULRIDZUAN,visa,TAIPING,4
-PERAK,visa,SIPUTEH,1
-PERAKDARULRIDZUAN,visa,AYER TAWAR,1
-PERAK,visa,BRUAS,1
-PERAK,visa,BATU KURAU,2
-PERAK,visa,BATU KURAU 2,1
-KEDAH,visa,KUPANG,1
-PERAK,visa,KUALA KANGSAR,5
-PERAK,visa,BOTA,2
-PERAK,visa,TELUK INTAN,12
-PERAK,visa,HUTAN MELINTANG 2,1
-PERAK,visa,CHANGKAT JERING,1
-PERAK,visa,K.KANGSAR 2,1
-PERAK,visa,HUTAN MELINTANG,3
-PERAK,visa,KAMPUNG GAJAH,1
-SELANGOR,visa,SBK BERNAM 2,1
-PERAK,visa,LENGGONG,1
-PERAK,visa,SERI ISKANDAR,2
-PERAK,visa,BANDAR SERI ISKANDAR,1
-PERAK,visa,TRONOH,3
-PERAK,visa,KINTA,1
-SELANGOR,visa,SABAK BERNAM,3
-SELANGOR,visa,SG. BESAR 2,1
-PERAK,visa,PUSING,2
-PERAK,visa,BATU GAJAH,4
-PERAKDARULRIDZUAN,visa,TELUK INTAN,1
+08,visa,CPI KEMUNTING,1
+02,visa,SIK,1
+08,visa,SIPUTEH,1
+08,visa,BRUAS,1
+08,visa,BATU KURAU,2
+08,visa,BATU KURAU 2,1
+02,visa,KUPANG,1
+08,visa,KUALA KANGSAR,5
+08,visa,BOTA,2
+08,visa,TELUK INTAN,13
+08,visa,HUTAN MELINTANG 2,1
+08,visa,CHANGKAT JERING,1
+08,visa,K.KANGSAR 2,1
+08,visa,HUTAN MELINTANG,3
+08,visa,KAMPUNG GAJAH,1
+10,visa,SBK BERNAM 2,1
+08,visa,LENGGONG,1
+08,visa,SERI ISKANDAR,2
+08,visa,BANDAR SERI ISKANDAR,1
+08,visa,TRONOH,3
+08,visa,KINTA,1
+10,visa,SABAK BERNAM,3
+10,visa,SG. BESAR 2,1
+08,visa,PUSING,2
+08,visa,BATU GAJAH,5
 UNKNOWN,visa,TELUK INTAN,1
-PERAKDARULRIDZUAN,visa,BATU GAJAH,1
-PERAK,visa,MENGLEMBU,2
-PERAK,visa,CPI BATU GAJAH,1
-PERAK,visa,HULU PERAK,1
-PERAKDARULRIDZUAN,visa,IPOH,18
-PERAK,visa,MERU RAYA 2,1
-PERAK,visa,SUNGAI SIPUT,3
-PERAK,visa,IPOH 4,1
-PERAK,visa,IPOH 3,1
-PERAK,visa,SG SIPUT,1
-PERAK,visa,JELAPANG,1
+08,visa,MENGLEMBU,2
+08,visa,CPI BATU GAJAH,1
+08,visa,HULU PERAK,1
+08,visa,MERU RAYA 2,1
+08,visa,SUNGAI SIPUT,3
+08,visa,IPOH 4,1
+08,visa,IPOH 3,1
+08,visa,SG SIPUT,1
+08,visa,JELAPANG,1
 UNKNOWN,visa,IPOH,2
-PERAK,visa,CHEMOR,3
-SELANGOR,visa,SEMENYIH 2,1
-JOHOR,visa,JOHOR BAHRU,179
-PERAK,visa,CPI MEDAN GOPENG (G. RAPAT) 2,1
-PERAK,visa,GRIK,3
-SELANGOR,visa,SEKINCHAN,1
-SELANGORDARULEHSAN,visa,SEKINCHAN,1
+08,visa,CHEMOR,3
+10,visa,SEMENYIH 2,1
+01,visa,JOHOR BAHRU,184
+08,visa,CPI MEDAN GOPENG (G. RAPAT) 2,1
+08,visa,GRIK,3
+10,visa,SEKINCHAN,2
 UNKNOWN,visa,CHEMOR,1
-SELANGOR,visa,KUALA SELANGOR,13
-PERAK,visa,MALIM NAWAR,1
-PERAK,visa,ULU KINTA,1
-PERAK,visa,KAMPAR,8
-PERAK,visa,SIMPANG PULAA,1
-PERAKDARULRIDZUAN,visa,KAMPAR,1
-PERAK,visa,GOPENG,2
-PERAK,visa,LANGKAP,1
-PERAK,visa,TANJUNG RAMBUTAN,2
-PERAK,visa,T. RAMBUTAN 2,1
-PERAKDARULRIDZUAN,visa,LANGKAP,3
-SELANGOR,visa,SUNGAI BULOH,19
-NEGERISEMBILAN,visa,SEREMBAN,54
-PAHANG,visa,BALOK,4
-SELANGOR,visa,TANJONG KARANG,1
-PERAK,visa,TAPAH,5
-SELANGORDARULEHSAN,visa,KUALA SELANGOR,2
-PERAK,visa,ULU BERNAM,3
-PERAK,visa,BIDOR,4
-SELANGOR,visa,J.STESEN KS 2,1
-PERAKDARULRIDZUAN,visa,BIDOR,2
-PERAK,visa,SUNGKAI,3
-SELANGOR,visa,KLANG,102
-SELANGOR,visa,JERAM,1
-SELANGOR,visa,PULAU INDAH,1
-PERAK,visa,TROLAK,1
-PAHANGDARULMAKMUR,visa,CAMERON HIGHLANDS,1
-PAHANG,visa,CAMERON HIGHLANDS,2
-PAHANG,visa,CAMERON HIGHLAND,1
-SELANGOR,visa,KAPAR,6
-SELANGOR,visa,BDR KAPAR,1
-SELANGORDARULEHSAN,visa,KAPAR,1
-WILAYAHPERSEKETUAN,visa,KEPONG,4
-PERAK,visa,SLIM RIVER,2
-SELANGORDARULEHSAN,visa,SHAH ALAM,11
-SELANGOR,visa,PORT KLANG,10
-PETALINGJAYA,visa,PETALING JAYA,1
-SELANGOR,visa,BATANG BERJUNTAI,3
-SELANGORDARULEHSAN,visa,PELABUHAN KLANG,1
-SELANGOR,visa,P KLANG(A2),1
-WILAYAHPERSEKETUAN,visa,KUALA LUMPUR,217
-SELANGOR,visa,BDR PUNCAK ALAM,1
-SELANGOR,visa,PUNCAK ALAM,6
-SELANGORDARULEHSAN,visa,KLANG,14
-SELANGOR,visa,BANDAR PUNCAK ALAM,1
-SELANGOR,visa,PELABUHAN KLANG,1
-SELANGOR,visa,BKT TINGGI 2,1
-SELANGOR,visa,BANDAR BUKIT TINGGI,1
-SELANGOR,visa,MERU 2,1
+10,visa,KUALA SELANGOR,15
+08,visa,MALIM NAWAR,1
+08,visa,ULU KINTA,1
+08,visa,KAMPAR,9
+08,visa,SIMPANG PULAA,1
+08,visa,GOPENG,2
+08,visa,LANGKAP,4
+08,visa,TANJUNG RAMBUTAN,2
+08,visa,T. RAMBUTAN 2,1
+10,visa,SUNGAI BULOH,23
+05,visa,SEREMBAN,89
+06,visa,BALOK,4
+10,visa,TANJONG KARANG,1
+08,visa,TAPAH,5
+08,visa,ULU BERNAM,3
+08,visa,BIDOR,6
+10,visa,J.STESEN KS 2,1
+08,visa,SUNGKAI,3
+10,visa,KLANG,116
+10,visa,JERAM,1
+10,visa,PULAU INDAH,1
+08,visa,TROLAK,1
+06,visa,CAMERON HIGHLANDS,3
+06,visa,CAMERON HIGHLAND,1
+10,visa,KAPAR,7
+10,visa,BDR KAPAR,1
+09,visa,KEPONG,6
+08,visa,SLIM RIVER,2
+10,visa,PORT KLANG,10
+16,visa,PETALING JAYA,1
+10,visa,BATANG BERJUNTAI,3
+10,visa,PELABUHAN KLANG,2
+10,visa,P KLANG(A2),1
+09,visa,KUALA LUMPUR,328
+10,visa,BDR PUNCAK ALAM,1
+10,visa,PUNCAK ALAM,6
+10,visa,BANDAR PUNCAK ALAM,1
+10,visa,BKT TINGGI 2,1
+10,visa,BANDAR BUKIT TINGGI,1
+10,visa,MERU 2,1
 UNKNOWN,visa,KLANG,4
-SELANGOR,visa,PETALING JAYA,191
-SELANGOR,visa,BANTING,14
-JOHOR,visa,SEGAMAT,16
-SELANGOR,visa,"CPI JLN. POS BARU 2, KLANG",1
+10,visa,PETALING JAYA,215
+10,visa,BANTING,16
+01,visa,SEGAMAT,17
+10,visa,"CPI JLN. POS BARU 2, KLANG",1
 UNKNOWN,visa,SHAH ALAM,3
-SELANGOR,visa,KUALA LANGAT,8
-PERAK,visa,TANJUNG MALIM,4
-SELANGOR,visa,TELUK PANGLIMA GARANG,3
-SELANGOR,visa,RAWANG,35
-SELANGOR,visa,TELOK PANGLIMA GARANG,1
-PAHANG,visa,RINGLET,1
-SELANGOR,visa,SG BULOH,2
-SELANGOR,visa,KAMPUNG JAWA,1
-SELANGOR,visa,"CPI SEKSYEN 7, SHAH ALAM",1
-PERAK,visa,TANJONG MALIM,4
-SELANGOR,visa,DAERAH PETALING,4
-NEGERISEMBILAN,visa,NILAI,24
-SELANGOR,visa,JENJAROM,5
+10,visa,KUALA LANGAT,9
+08,visa,TANJUNG MALIM,5
+10,visa,TELUK PANGLIMA GARANG,3
+10,visa,RAWANG,36
+10,visa,TELOK PANGLIMA GARANG,1
+06,visa,RINGLET,1
+10,visa,SG BULOH,2
+10,visa,KAMPUNG JAWA,1
+10,visa,"CPI SEKSYEN 7, SHAH ALAM",1
+08,visa,TANJONG MALIM,4
+10,visa,DAERAH PETALING,4
+05,visa,NILAI,27
+10,visa,JENJAROM,5
 UNKNOWN,visa,AMPANG,3
-SELANGOR,visa,BANTING 2,1
-SELANGOR,visa,SHAH ALAM 2,1
-SELANGORDARULEHSAN,visa,BANTING,2
-PERAKDARULRIDZUAN,visa,TANJUNG MALIM,1
-SELANGOR,visa,ULU BERNAM,2
-PAHANG,visa,PAHANG,1
-SELANGOR,visa,BUKIT JELUTONG,1
+10,visa,BANTING 2,1
+10,visa,SHAH ALAM 2,1
+10,visa,ULU BERNAM,2
+06,visa,PAHANG,1
+10,visa,BUKIT JELUTONG,1
 UNKNOWN,visa,PETALING JAYA,15
-SELANGOR,visa,SG. BULOH,1
-SELANGOR,visa,SUNGAI JAROM,1
-SELANGOR,visa,BKT BERUNTUNG,1
-SELANGOR,visa,SUBANG,3
-SELANGOR,visa,BANGI,16
-SELANGOR,visa,IJOK,1
+10,visa,SG. BULOH,1
+10,visa,SUNGAI JAROM,1
+10,visa,BKT BERUNTUNG,1
+10,visa,SUBANG,3
+10,visa,BANGI,16
+10,visa,IJOK,1
 UNKNOWN,visa,SUBANG JAYA,4
-SELANGORDARULEHSAN,visa,SUNGAI BULOH,4
-SELANGORDARULEHSAN,visa,KUALA LANGAT,1
-SELANGOR,visa,SUBANG JAYA,30
-SELANGOR,visa,CPI BDR. BARU SG. BULOH,1
-SELANGORDARULEHSAN,visa,PETALING JAYA,24
-SELANGORDARULEHSAN,visa,RAWANG,1
-SELANGOR,visa,DAMANSARA,2
-SELANGOR,visa,BUKIT BERUNTUNG,1
-SELANGORDARULEHSAN,visa,PUTRA HEIGHTS,1
-SELANGOR,visa,PUTRA HEIGHTS,1
-SELANGOR,visa,KELANA JAYA,3
-SELANGOR,visa,SERENDAH,4
-SELANGOR,visa,KOTA DAMANSARA,1
-SELANGOR,visa,SEPANG,45
-SELANGORDARULEHSAN,visa,SUBANG JAYA,3
-SELANGOR,visa,UEP SUBANG JAYA,1
-SELANGOR,visa,SUNGAI PELEK,3
-SELANGOR,visa,PUCHONG,52
-SELANGOR,visa,RAWANG 2,1
-SELANGORDARULEHSAN,visa,PUCHONG,9
-SELANGOR,visa,OLAK LEMPIT,1
+10,visa,SUBANG JAYA,33
+10,visa,CPI BDR. BARU SG. BULOH,1
+10,visa,DAMANSARA,3
+10,visa,BUKIT BERUNTUNG,1
+10,visa,PUTRA HEIGHTS,2
+10,visa,KELANA JAYA,3
+10,visa,SERENDAH,5
+10,visa,KOTA DAMANSARA,1
+10,visa,SEPANG,45
+10,visa,UEP SUBANG JAYA,1
+10,visa,SUNGAI PELEK,3
+10,visa,PUCHONG,61
+10,visa,RAWANG 2,1
+10,visa,OLAK LEMPIT,1
 UNKNOWN,visa,KELANA JAYA,1
-SELANGOR,visa,MUTIARA DAMANSARA,1
-SELANGOR,visa,PUCHONG JAYA,1
-WILAYAHPERSEKUTUAN,visa,KUALA LUMPUR,110
-KUALALUMPUR,visa,BATU CAVES,6
-SELANGORDARULEHSAN,visa,SERENDAH,1
-KUALALUMPUR,visa,KEPONG,2
-SELANGORDARULEHSAN,visa,DAMANSARA,1
-KUALALUMPUR,visa,KUALA LUMPUR,215
-SELANGOR,visa,BANDAR SUNWAY,1
-SELANGORDARULEHSAN,visa,BANDAR UTAMA,1
-SELANGOR,visa,SG PENCALA,1
-SELANGOR,visa,DAMANSARA JAYA,1
+10,visa,MUTIARA DAMANSARA,1
+10,visa,PUCHONG JAYA,1
+14,visa,BATU CAVES,6
+14,visa,KEPONG,2
+14,visa,KUALA LUMPUR,215
+10,visa,BANDAR SUNWAY,1
+10,visa,BANDAR UTAMA,1
+10,visa,SG PENCALA,1
+10,visa,DAMANSARA JAYA,1
 UNKNOWN,visa,PUCHONG,3
-SELANGOR,visa,KEPONG,3
-SELANGOR,visa,SERI KEMBANGAN,27
-SELANGOR,visa,CYBERJAYA,15
-PAHANG,visa,KUANTAN,88
-WILAYAHPERSEKUTUAN,visa,KEPONG,2
-WILAYAHPERSEKUTUAN,visa,BANDAR MANJALARA,1
-SELANGOR,visa,ULU SELANGOR,1
-SELANGOR,visa,RASA,1
-SELANGOR,visa,BATANG KALI,5
-SELANGOR,visa,KUALA KUBU BARU,4
+10,visa,KEPONG,3
+10,visa,SERI KEMBANGAN,32
+10,visa,CYBERJAYA,16
+06,visa,KUANTAN,91
+09,visa,BANDAR MANJALARA,1
+10,visa,ULU SELANGOR,1
+10,visa,RASA,1
+10,visa,BATANG KALI,5
+10,visa,KUALA KUBU BARU,4
 UNKNOWN,visa,KEPONG,1
-SELANGOR,visa,BATU CAVES,26
+10,visa,BATU CAVES,31
 UNKNOWN,visa,CYBERJAYA,1
-SELANGOR,visa,DENGKIL,12
-SELANGOR,visa,JLN OTHMAN,1
-SELANGORDARULEHSAN,visa,BATU CAVES,5
-KUALALUMPUR,visa,SRI HATAMAS,1
-WILAYAHPERSEKUTUAN,visa,SEGAMBUT,1
-SELANGORDARULEHSAN,visa,CYBERJAYA,1
+10,visa,DENGKIL,12
+10,visa,JLN OTHMAN,1
+14,visa,SRI HATAMAS,1
+09,visa,SEGAMBUT,1
 UNKNOWN,visa,MONT KIARA,1
-WILAYAHPERSEKUTUAN,visa,CPI BDR. BARU SELAYANG,1
-KUALALUMPUR,visa,CYBERJAYA,1
+09,visa,CPI BDR. BARU SELAYANG,1
+14,visa,CYBERJAYA,1
 UNKNOWN,visa,FEDERAL TERRITORY,26
-SELANGOR,visa,GOMBAK,13
-WILAYAHPERSEKETUAN,visa,BANGSAR,4
-KUALALUMPUR,visa,CHERAS,9
-WILAYAHPERSEKUTUAN,visa,BATU CAVES,1
-KUALALUMPUR,visa,SRI PETALING,2
-KUALALUMPUR,visa,BATU,1
-WILAYAHPERSEKETUAN,visa,PUTRAJAYA,16
-KUALALUMPUR,visa,SEGAMBUT,1
-WILAYAHPERSEKUTUAN,visa,JALAN DUTA,1
-KUALALUMPUR,visa,PUTRAJAYA,6
-SELANGOR,visa,SELAYANG,1
-SELANGORDARULEHSAN,visa,SERI KEMBANGAN,5
-WILAYAHPERSEKETUAN,visa,SUNGAI BESI,1
+10,visa,GOMBAK,13
+09,visa,BANGSAR,4
+14,visa,CHERAS,9
+09,visa,BATU CAVES,1
+14,visa,SRI PETALING,2
+14,visa,BATU,1
+09,visa,PUTRAJAYA,16
+14,visa,SEGAMBUT,1
+09,visa,JALAN DUTA,1
+14,visa,PUTRAJAYA,6
+10,visa,SELAYANG,1
+09,visa,SUNGAI BESI,2
 UNKNOWN,visa,SERI KEMBANGAN,1
-SELANGOR,visa,PUTRAJAYA,5
-SELANGOR,visa,KLIA 2 (2),1
-WILAYAHPERSEKETUAN,visa,SENTUL,1
-PUTRAJAYA,visa,PUTRAJAYA,11
-PUTRAJAYAWP,visa,PUTRAJAYA,2
-SELANGOR,visa,PUTRA JAYA,1
-KUALALUMPUR,visa,KUCHAI LAMA,1
-KUALALUMPUR,visa,BUKIT KIARA,1
+10,visa,PUTRAJAYA,5
+10,visa,KLIA 2 (2),1
+09,visa,SENTUL,1
+16,visa,PUTRAJAYA,14
+10,visa,PUTRA JAYA,1
+14,visa,KUCHAI LAMA,1
+14,visa,BUKIT KIARA,1
 UNKNOWN,visa,JALAN KELANG LAMA,1
-KUALALUMPUR,visa,DANAU KOTA,1
+14,visa,DANAU KOTA,1
 UNKNOWN,visa,PUTRAJAYA,1
-KELANTAN,visa,JELI,4
-KUALALUMPUR,visa,MUKIM PETALING,1
-KUALALUMPUR,visa,BUKIT BINTANG,7
-WILAYAHPERSEKETUAN,visa,KAMPUNG BARU,1
-WILAYAHPERSEKUTUAN,visa,WISMA BSN2,1
-KUALALUMPUR,visa,IMBI,1
-SABAH,visa,BUKIT BINTANG,1
-WILAYAHPERSEKUTUAN,visa,SUNGAI BESI,1
-WILAYAHPERSEKUTUAN,visa,CPI SG. BESI 2,1
-SELANGOR,visa,SRI PETALING,1
-SELANGOR,visa,SALAK SELATAN,1
-SELANGOR,visa,SRI SERDANG,1
-KUALALUMPUR,visa,BRICKFIELD,1
-SELANGOR,visa,SETAPAK,1
-KUALALUMPUR,visa,KERINCHI,1
-WILAYAHPERSEKETUAN,visa,CHERAS,10
-SELANGOR,visa,CHERAS,14
-WILAYAHPERSEKETUAN,visa,SETAPAK,1
-KUALALUMPUR,visa,SETAPAK,2
-KUALALUMPUR,visa,KERAMAT,1
+03,visa,JELI,4
+14,visa,MUKIM PETALING,1
+14,visa,BUKIT BINTANG,7
+09,visa,KAMPUNG BARU,1
+09,visa,WISMA BSN2,1
+14,visa,IMBI,1
+12,visa,BUKIT BINTANG,1
+09,visa,CPI SG. BESI 2,1
+10,visa,SRI PETALING,1
+10,visa,SALAK SELATAN,1
+10,visa,SRI SERDANG,1
+14,visa,BRICKFIELD,1
+10,visa,SETAPAK,1
+14,visa,KERINCHI,1
+09,visa,CHERAS,15
+10,visa,CHERAS,17
+09,visa,SETAPAK,1
+14,visa,SETAPAK,2
+14,visa,KERAMAT,1
 WP,visa,KUALA LUMPUR,1
-KUALALUMPUR,visa,BANDAR TUN RAZAK,1
-KUALALUMPUR,visa,WANGSA MAJU,3
-WILAYAHPERSEKUTUANPUTRAJAYA,visa,PUTRAJAYA,1
+14,visa,BANDAR TUN RAZAK,1
+14,visa,WANGSA MAJU,3
 UNKNOWN,visa,WILAYAH PERSEKUTUAN,1
-KUALALUMPUR,visa,PANTAI DALAM,1
-WILAYAHPERSEKUTUAN,visa,TMN MALURI2,1
-WILAYAHPERSEKUTUAN,visa,CHERAS,5
+14,visa,PANTAI DALAM,1
+09,visa,TMN MALURI2,1
 UNKNOWN,visa,SEPANG,2
 UNKNOWN,visa,CHERAS,2
-SELANGOR,visa,BALAKONG,6
-SELANGOR,visa,KAJANG,59
-KUALALUMPUR,visa,PANDAN JAYA,1
-SELANGOR,visa,ULU KELANG,1
-WPERSEKUTUAN,visa,KUALA LUMPUR,1
-JOHOR,visa,SENAI,18
-SELANGORDARULEHSAN,visa,BALAKONG,5
-WILAYAHPERSEKUTUAN,visa,SETIAWANGSA,1
-SELANGOR,visa,AMPANG,38
-KUALALUMPUR,visa,AMPANG,5
-WILAYAHPERSEKUTUAN,visa,MELAWATI,1
-SELANGORDARULEHSAN,visa,AMPANG,4
-WILAYAHPERSEKETUAN,visa,PANDAN INDAH,1
-SELANGORDARULEHSAN,visa,CHERAS,3
-SELANGOR,visa,AMPANG JAYA,1
-SELANGOR,visa,BANDAR BARU BANGI,13
-SELANGOR,visa,PANDAN INDAH,2
-SELANGOR,visa,CPI BDR. BARU BANGI,1
-NEGERISEMBILAN,visa,BANDAR ENSTEK,1
+10,visa,BALAKONG,11
+10,visa,KAJANG,64
+14,visa,PANDAN JAYA,1
+10,visa,ULU KELANG,1
+01,visa,SENAI,19
+09,visa,SETIAWANGSA,1
+10,visa,AMPANG,42
+14,visa,AMPANG,5
+09,visa,MELAWATI,1
+09,visa,PANDAN INDAH,1
+10,visa,AMPANG JAYA,1
+10,visa,BANDAR BARU BANGI,13
+10,visa,PANDAN INDAH,2
+10,visa,CPI BDR. BARU BANGI,1
+05,visa,BANDAR ENSTEK,1
 UNKNOWN,visa,BANDAR BARU BANGI,1
-SELANGOR,visa,HULU LANGAT,8
-SELANGORDARULEHSAN,visa,KAJANG,5
-PAHANG,visa,BENTONG,9
-NEGERISEMBILAN,visa,MUKIM LABU,2
-PAHANG,visa,GENTING HIGHLANDS,17
-PAHANGDARULMAKMUR,visa,GENTING HIGHLAND,2
+10,visa,HULU LANGAT,8
+06,visa,BENTONG,10
+05,visa,MUKIM LABU,2
+06,visa,GENTING HIGHLANDS,17
+06,visa,GENTING HIGHLAND,2
 UNKNOWN,visa,KAJANG,3
-SELANGOR,visa,KAJANG 2,1
-SELANGOR,visa,BDR. SERI PUTRA 2,1
-NSEMBILAN,visa,SEREMBAN,28
-NEGERISEMBILAN,visa,PORT DICKSON,16
-KELANTAN,visa,KOTA BHARU,64
-NEGERISEMBILAN,visa,BUKIT PELANDOK,1
-NEGERISEMBILANDARULKHUSUS,visa,NILAI,1
-NSEMBILAN,visa,NILAI (2),1
-NSEMBILAN,visa,NILAI,2
-NEGERISEMBILANDARULKHUSUS,visa,PORT DICKSON,2
-NEGERISEMBILAN,visa,SEREMBAN 2,6
-SELANGOR,visa,SEMENYIH,12
-SELANGORDARULEHSAN,visa,SEMENYIH,1
-PAHANGDARULMAKMUR,visa,RAUB,2
-PAHANG,visa,RAUB,6
-KELANTAN,visa,TANAH MERAH,7
-PAHANG,visa,RAUB (2),1
-NEGERISEMBILAN,visa,SENDAYAN,1
-JOHOR,visa,MASAI,26
-SELANGOR,visa,BERANANG,1
-MELAKA,visa,BUKIT BERUANG,2
-NEGERISEMBILAN,visa,MANTIN,1
-NEGERISEMBILANDARULKHUSUS,visa,SILIAU,1
-PAHANG,visa,BENTONG 2,1
-PAHANGDARULMAKMUR,visa,BENTONG,1
-NSEMBILAN,visa,SEREMBAN 3,1
-NEGERISEMBILANDARULKHUSUS,visa,SEREMBAN,7
-SELANGOR,visa,TANJUNG SEPAT,1
-KELANTAN,visa,RANTAU PANJANG,3
-KELANTAN,visa,GUA MUSANG,2
+10,visa,KAJANG 2,1
+10,visa,BDR. SERI PUTRA 2,1
+05,visa,PORT DICKSON,18
+03,visa,KOTA BHARU,64
+05,visa,BUKIT PELANDOK,1
+05,visa,NILAI (2),1
+05,visa,SEREMBAN 2,6
+10,visa,SEMENYIH,13
+06,visa,RAUB,8
+03,visa,TANAH MERAH,7
+06,visa,RAUB (2),1
+05,visa,SENDAYAN,1
+01,visa,MASAI,29
+10,visa,BERANANG,1
+04,visa,BUKIT BERUANG,2
+05,visa,MANTIN,1
+05,visa,SILIAU,1
+06,visa,BENTONG 2,1
+05,visa,SEREMBAN 3,1
+10,visa,TANJUNG SEPAT,1
+03,visa,RANTAU PANJANG,3
+03,visa,GUA MUSANG,2
 UNKNOWN,visa,SEREMBAN,2
-KELANTAN,visa,PASIR MAS,7
-PAHANG,visa,BENTA,1
-KUALALUMPUR,visa,SUNGAI BESI,1
-NSEMBILAN,visa,CPI AMPANGAN,1
-NEGERISEMBILAN,visa,RANTAU,1
-NSEMBILAN,visa,RANTAU,1
-NEGERISEMBILAN,visa,SIKAMAT,1
-NEGERISEMBILAN,visa,SENAWANG,7
-NEGERISEMBILANDARULKHUSUS,visa,SENAWANG,1
-NSEMBILAN,visa,T. SENAWANG 2,1
-NEGERISEMBILAN,visa,SUNGEI GADUT,4
-NEGERISEMBILAN,visa,LINGGI,1
-PAHANG,visa,KUALA LIPIS,2
-KELANTAN,visa,PENGKALAN KUBUR,1
-KELANTAN,visa,TUMPAT,4
-MELAKA,visa,MELAKA,80
-MELAKA,visa,MASJID TANAH,11
-NEGERISEMBILAN,visa,KUALA KLAWANG,1
-NEGERISEMBILAN,visa,REMBAU,4
-NEGERISEMBILAN,visa,JELEBU,3
-MELAKA,visa,LUBOK CHINA,1
-NEGERISEMBILAN,visa,TITI,1
-KELANTAN,visa,KUALA KRAI,5
-MELAKA,visa,ALOR GAJAH,15
-PAHANG,visa,KARAK,3
-MELAKA,visa,DURIAN TUNGGAL,5
-MELAKA,visa,AIR KEROH,7
-NSEMBILAN,visa,REMBAU (2),1
-NEGERISEMBILAN,visa,CHEMBONG,1
+03,visa,PASIR MAS,7
+06,visa,BENTA,1
+14,visa,SUNGAI BESI,1
+05,visa,CPI AMPANGAN,1
+05,visa,RANTAU,2
+05,visa,SIKAMAT,1
+05,visa,SENAWANG,8
+05,visa,T. SENAWANG 2,1
+05,visa,SUNGEI GADUT,4
+05,visa,LINGGI,1
+06,visa,KUALA LIPIS,2
+03,visa,PENGKALAN KUBUR,1
+03,visa,TUMPAT,4
+04,visa,MELAKA,80
+04,visa,MASJID TANAH,11
+05,visa,KUALA KLAWANG,1
+05,visa,REMBAU,4
+05,visa,JELEBU,3
+04,visa,LUBOK CHINA,1
+05,visa,TITI,1
+03,visa,KUALA KRAI,5
+04,visa,ALOR GAJAH,15
+06,visa,KARAK,3
+04,visa,DURIAN TUNGGAL,5
+04,visa,AIR KEROH,7
+05,visa,REMBAU (2),1
+05,visa,CHEMBONG,1
 UNKNOWN,visa,MALACCA,37
-MELAKA,visa,CPI MASJID TANAH 2,1
-KELANTAN,visa,CHETOK,1
-MELAKA,visa,SG UDANG,1
-MELAKA,visa,SUNGAI UDANG,1
-KELANTAN,visa,MACHANG,7
-KELANTAN,visa,WAKAF BARU,2
-MELAKA,visa,TANJUNG KLING,1
-PAHANG,visa,TEMERLOH,7
-MELAKA,visa,TG. KELING,1
-KELANTAN,visa,KOTA BAHRU,7
-PAHANG,visa,LANCHANG,1
-KELANTAN,visa,CPI KIOSK TEMAN 2,1
+04,visa,CPI MASJID TANAH 2,1
+03,visa,CHETOK,1
+04,visa,SG UDANG,1
+04,visa,SUNGAI UDANG,1
+03,visa,MACHANG,7
+03,visa,WAKAF BARU,2
+04,visa,TANJUNG KLING,1
+06,visa,TEMERLOH,8
+04,visa,TG. KELING,1
+03,visa,KOTA BAHRU,7
+06,visa,LANCHANG,1
+03,visa,CPI KIOSK TEMAN 2,1
 UNKNOWN,visa,KOTA BHARU,3
-KELANTAN,visa,CPI KOTA BHARU 4,1
-KELANTAN,visa,KUBANG KERIAN,2
-KELANTAN,visa,CPI JLN K. KRAI 2,1
-MELAKA,visa,BUKIT RAMBAI 2,1
-PAHANG,visa,MENTAKAB,9
-KELANTAN,visa,KETEREH,2
-SABAH,visa,KOTA KINABALU,100
-MELAKA,visa,KLEBANG,1
-KELANTAN,visa,CPI LUNDANG,1
-MELAKA,visa,ALOR GAJAH2,1
-NEGERISEMBILAN,visa,KUALA PILAH,7
-MELAKA,visa,BATU BERENDAM 2,1
+03,visa,CPI KOTA BHARU 4,1
+03,visa,KUBANG KERIAN,2
+03,visa,CPI JLN K. KRAI 2,1
+04,visa,BUKIT RAMBAI 2,1
+06,visa,MENTAKAB,10
+03,visa,KETEREH,2
+12,visa,KOTA KINABALU,100
+04,visa,KLEBANG,1
+03,visa,CPI LUNDANG,1
+04,visa,ALOR GAJAH2,1
+05,visa,KUALA PILAH,9
+04,visa,BATU BERENDAM 2,1
 UNKNOWN,visa,MELAKA,10
-MELAKA,visa,BERTAM MALIM,1
-MELAKA,visa,MALIM JAYA,2
-MELAKA,visa,TANJUNG MINYAK,1
-PAHANG,visa,TERMELOH,1
-NEGERISEMBILAN,visa,TAMPIN,4
-NSEMBILAN,visa,M.D TAMPIN 2,1
-NSEMBILAN,visa,TAMPIN,1
-MELAKA,visa,DAERAH MELAKA TENGAH,1
-MELAKA,visa,KRUBONG,1
-NEGERISEMBILANDARULKHUSUS,visa,KUALA PILAH,1
+04,visa,BERTAM MALIM,1
+04,visa,MALIM JAYA,2
+04,visa,TANJUNG MINYAK,1
+06,visa,TERMELOH,1
+05,visa,TAMPIN,5
+05,visa,M.D TAMPIN 2,1
+04,visa,DAERAH MELAKA TENGAH,1
+04,visa,KRUBONG,1
 UNKNOWN,visa,SEMENYIH,1
-MELAKA,visa,BATU BERENDAM,9
-MELAKA,visa,PERINGGIT,1
-MELAKA,visa,MELAKA TENGAH,3
-MELAKA,visa,PAYA RUMPUT,1
-NEGERISEMBILAN,visa,SIMPANG PERTANG,1
-MELAKA,visa,BANDAR HILIR,1
+04,visa,BATU BERENDAM,9
+04,visa,PERINGGIT,1
+04,visa,MELAKA TENGAH,3
+04,visa,PAYA RUMPUT,1
+05,visa,SIMPANG PERTANG,1
+04,visa,BANDAR HILIR,1
 UNKNOWN,visa,BANDAR HILIR MELAKA,1
-NEGERISEMBILAN,visa,JOHOL,1
-MELAKA,visa,BUKIT BARU,3
-MELAKA,visa,BUKIT KATIL,2
-KELANTAN,visa,PASIR PUTEH,6
-MELAKA,visa,UJONG PASIR,1
-MELAKA,visa,SEMABOK,2
-MELAKA,visa,AYER KEROH,5
-MELAKA,visa,DUYUNG,1
-MELAKA,visa,MITC,1
-KELANTAN,visa,BACHOK,4
-KELANTAN,visa,JELAWAT,1
-NSEMBILAN,visa,KUALA PILAH,1
-MELAKA,visa,AYER MOLEK,2
-KELANTAN,visa,CPI JELAWAT 2,1
-KELANTAN,visa,PASER PUTEH,1
-MELAKA,visa,TELOK MAS,1
-MELAKA,visa,TELOK EMAS,1
-PAHANGDARULMAKMUR,visa,MENTAKAB,1
-MELAKA,visa,HANG TUAH JAYA,1
+05,visa,JOHOL,1
+04,visa,BUKIT BARU,3
+04,visa,BUKIT KATIL,2
+03,visa,PASIR PUTEH,6
+04,visa,UJONG PASIR,1
+04,visa,SEMABOK,2
+04,visa,AYER KEROH,5
+04,visa,DUYUNG,1
+04,visa,MITC,1
+03,visa,BACHOK,4
+03,visa,JELAWAT,1
+04,visa,AYER MOLEK,2
+03,visa,CPI JELAWAT 2,1
+03,visa,PASER PUTEH,1
+04,visa,TELOK MAS,1
+04,visa,TELOK EMAS,1
+04,visa,HANG TUAH JAYA,1
 UNKNOWN,visa,MENTAKAB,1
-PAHANG,visa,JERANTUT,7
-PAHANGDARULMAKMUR,visa,JERANTUT,1
-PAHANG,visa,KUALA KRAU,1
-PAHANG,visa,JERANTUT(2),1
-KELANTAN,visa,CPI P. PUTEH(2),1
-MELAKA,visa,JASIN,4
-MELAKA,visa,MERLIMAU,2
-NEGERISEMBILAN,visa,BAHAU,6
-MELAKA,visa,SELANDAR,2
-TERENGGANU,visa,JERTEH,6
-NSEMBILAN,visa,BAHAU(2),1
-NEGERISEMBILANDARULKHUSUS,visa,BAHAU,1
-NSEMBILAN,visa,GEMENCHEH,1
-PAHANG,visa,KEMAYAN,1
-PAHANGDARULMAKMUR,visa,TEMERLOH,1
-PAHANG,visa,TRIANG,4
+06,visa,JERANTUT,8
+06,visa,KUALA KRAU,1
+06,visa,JERANTUT(2),1
+03,visa,CPI P. PUTEH(2),1
+04,visa,JASIN,4
+04,visa,MERLIMAU,2
+05,visa,BAHAU,7
+04,visa,SELANDAR,2
+11,visa,JERTEH,6
+05,visa,BAHAU(2),1
+05,visa,GEMENCHEH,1
+06,visa,KEMAYAN,1
+06,visa,TRIANG,4
 UNKNOWN,visa,TRIANG,1
-TERENGGANU,visa,JERTIH,2
-MELAKA,visa,CPI MERLIMAU,1
-MELAKA,visa,ATM2 JASIN,1
+11,visa,JERTIH,2
+04,visa,CPI MERLIMAU,1
+04,visa,ATM2 JASIN,1
 UNKNOWN,visa,TRENGGANU,4
-TERENGGANU,visa,BESUT,7
-PAHANG,visa,BERA,2
-TERENGGANU,visa,CPI JERTEH (2),1
-PAHANG,visa,JENGKA,3
-PAHANG,visa,BANDAR PUSAT JENGKA,1
-TERENGGANU,visa,KUALA BESUT,1
-NEGERISEMBILAN,visa,ROMPIN,1
-TERENGGANU,visa,KG. RAJA,1
-NEGERISEMBILAN,visa,GEMAS,3
-JOHOR,visa,LEDANG,1
-PAHANG,visa,CPI JENGKA 2,1
-JOHOR,visa,TANGKAK,7
+11,visa,BESUT,7
+06,visa,BERA,2
+11,visa,CPI JERTEH (2),1
+06,visa,JENGKA,3
+06,visa,BANDAR PUSAT JENGKA,1
+11,visa,KUALA BESUT,1
+05,visa,ROMPIN,1
+11,visa,KG. RAJA,1
+05,visa,GEMAS,4
+01,visa,LEDANG,1
+06,visa,CPI JENGKA 2,1
+01,visa,TANGKAK,8
 UNKNOWN,visa,JOHOR,29
-JOHORDARULTAKZIM,visa,TANGKAK,1
-PAHANG,visa,BANDAR TUN RAZAK,1
-JOHOR,visa,MUAR,26
-JOHOR,visa,KESANG,1
-JOHOR,visa,INDAHPURA,1
+06,visa,BANDAR TUN RAZAK,1
+01,visa,MUAR,27
+01,visa,KESANG,1
+01,visa,INDAHPURA,1
 UNKNOWN,visa,MUAR,2
-JOHORDARULTAKZIM,visa,MUAR,1
-JOHOR,visa,SEROM,1
-NSEMBILAN,visa,GEMAS,1
-JOHOR,visa,BUKIT PASIR,1
-JOHOR,visa,BUKIT GAMBIR,1
-JOHOR,visa,JEMENTAH,1
-TERENGGANU,visa,SETIU,9
-JOHOR,visa,GRISEK MUAR,1
-TERENGGANU,visa,PERMAISURI,1
-JOHOR,visa,PANCHOR,1
-PAHANG,visa,MARAN,1
-JOHOR,visa,PAGOH,3
+01,visa,SEROM,1
+01,visa,BUKIT PASIR,1
+01,visa,BUKIT GAMBIR,1
+01,visa,JEMENTAH,1
+11,visa,SETIU,9
+01,visa,GRISEK MUAR,1
+11,visa,PERMAISURI,1
+01,visa,PANCHOR,1
+06,visa,MARAN,1
+01,visa,PAGOH,3
 UNKNOWN,visa,SEGAMAT,1
-JOHORDARULTAKZIM,visa,SEGAMAT,1
-TERENGGANU,visa,KUALA TERENGGANU,59
-JOHOR,visa,BATU PAHAT,34
-JOHOR,visa,PARIT SULONG,1
-JOHORDARULTAKZIM,visa,BATU PAHAT,1
+11,visa,KUALA TERENGGANU,61
+01,visa,BATU PAHAT,35
+01,visa,PARIT SULONG,1
 UNKNOWN,visa,BATU PAHAT,1
-PAHANG,visa,PEKAN,10
-SABAH,visa,SANDAKAN,28
-JOHOR,visa,LABIS,1
-TERENGGANU,visa,KUALA BERANG,3
-JOHOR,visa,CHAAH,1
-TERENGGANU,visa,BATU RAKIT 2,1
-JOHORDARULTAKZIM,visa,LABIS,1
-TERENGGANU,visa,KUALA NERUS,4
+06,visa,PEKAN,10
+12,visa,SANDAKAN,28
+01,visa,LABIS,2
+11,visa,KUALA BERANG,3
+01,visa,CHAAH,1
+11,visa,BATU RAKIT 2,1
+11,visa,KUALA NERUS,4
 UNKNOWN,visa,SENGGARANG,1
-TERENGGANU,visa,CPI K. NERUS 2,1
-TERENGGANU,visa,MARANG,8
-PAHANG,visa,GAMBANG,4
-TERENGGANU,visa,HULU TERENGGANU,1
-TERENGGANU,visa,BUKIT PAYONG,1
-JOHORDARULTAKZIM,visa,YONG PENG,1
-JOHOR,visa,YONG PENG,1
-PAHANG,visa,BANDAR MUADZAM SHAH,2
-TERENGGANUDARULIMAN,visa,KUALA TERENGGANU,2
-TERENGGANU,visa,K. TERENGGANU 3,1
-TERENGGANU,visa,K.TRENGGANU,1
-JOHOR,visa,PARIT RAJA,3
-JOHOR,visa,AIR HITAM,3
-JOHOR,visa,CPI PARIT RAJA,1
-JOHOR,visa,BEKOK,1
-TERENGGANU,visa,BUKIT BESI,1
-TERENGGANU,visa,DUNGUN,7
-JOHOR,visa,AYER HITAM,3
-PAHANG,visa,LG.J.GADING 2,1
-JOHOR,visa,KLUANG,19
-PAHANG,visa,PORT KUANTAN,2
-TERENGGANU,visa,KERTEH,4
-TERENGGANU,visa,CUKAI,3
+11,visa,CPI K. NERUS 2,1
+11,visa,MARANG,8
+06,visa,GAMBANG,4
+11,visa,HULU TERENGGANU,1
+11,visa,BUKIT PAYONG,1
+01,visa,YONG PENG,2
+06,visa,BANDAR MUADZAM SHAH,2
+11,visa,K. TERENGGANU 3,1
+11,visa,K.TRENGGANU,1
+01,visa,PARIT RAJA,3
+01,visa,AIR HITAM,3
+01,visa,CPI PARIT RAJA,1
+01,visa,BEKOK,1
+11,visa,BUKIT BESI,1
+11,visa,DUNGUN,8
+01,visa,AYER HITAM,3
+06,visa,LG.J.GADING 2,1
+01,visa,KLUANG,20
+06,visa,PORT KUANTAN,2
+11,visa,KERTEH,4
+11,visa,CUKAI,3
 UNKNOWN,visa,KUANTAN,2
-JOHOR,visa,PONTIAN,11
-JOHOR,visa,BENUT,1
-TERENGGANU,visa,KEMAMAN,19
-PAHANGDARULMAKMUR,visa,KUANTAN,3
-JOHOR,visa,SIMPANG RENGAM,2
-JOHOR,visa,MACHAP,1
+01,visa,PONTIAN,12
+01,visa,BENUT,1
+11,visa,KEMAMAN,23
+01,visa,SIMPANG RENGAM,2
+01,visa,MACHAP,1
 UNKNOWN,visa,KLUANG,1
-JOHOR,visa,SIMPANG RENGGAM,1
-JOHOR,visa,KULAI JAYA,1
-TRENGGANU,visa,KEMAMAN,1
-JOHOR,visa,KULAI,19
-TERENGGANUDARULIMAN,visa,DUNGUN,1
-TERENGGANU,visa,PAKA,3
-TERENGGANU,visa,KUALA DUNGUN,2
-TERENGGANU,visa,CPI DUNGUN(2),1
-JOHOR,visa,RAMBAH,1
-TERENGGANUDARULIMAN,visa,KEMAMAN,3
-JOHORDARULTAKZIM,visa,PONTIAN,1
-JOHOR,visa,PONTIAN KECHIL,2
-TERENGGANU,visa,K.BESUT 2,1
-TERENGGANU,visa,KIJAL,1
-JOHORDARULTAKZIM,visa,KLUANG,1
-JOHOR,visa,PEKAN NENAS,1
-JOHOR,visa,K. SAWIT,1
-JOHOR,visa,KAHANG,1
-JOHOR,visa,GELANG PATAH,4
+01,visa,SIMPANG RENGGAM,1
+01,visa,KULAI JAYA,1
+01,visa,KULAI,23
+11,visa,PAKA,3
+11,visa,KUALA DUNGUN,2
+11,visa,CPI DUNGUN(2),1
+01,visa,RAMBAH,1
+01,visa,PONTIAN KECHIL,2
+11,visa,K.BESUT 2,1
+11,visa,KIJAL,1
+01,visa,PEKAN NENAS,1
+01,visa,K. SAWIT,1
+01,visa,KAHANG,1
+01,visa,GELANG PATAH,8
 UNKNOWN,visa,KULAI,1
-JOHOR,visa,DAERAH KULAI JAYA,1
-JOHORDARULTAKZIM,visa,GELANG PATAH,4
-JOHORDARULTAKZIM,visa,KULAI,4
-JOHOR,visa,PULAI,2
+01,visa,DAERAH KULAI JAYA,1
+01,visa,PULAI,2
 UNKNOWN,visa,JOHOR BAHRU,9
-JOHOR,visa,SKUDAI,16
-JOHOR,visa,KULAIJAYA,1
-JOHOR,visa,NUSAJAYA,1
-JOHOR,visa,BANDAR TENGGARA,1
-JOHOR,visa,KULAI BESAR,1
-JOHORDARULTAKZIM,visa,"SKUDAI,",1
+01,visa,SKUDAI,18
+01,visa,KULAIJAYA,1
+01,visa,NUSAJAYA,1
+01,visa,BANDAR TENGGARA,1
+01,visa,KULAI BESAR,1
+01,visa,"SKUDAI,",1
 UNKNOWN,visa,SKUDAI,1
-JOHORDARULTAKZIM,visa,SENAI,1
-JOHOR,visa,SENAI (2),1
-JOHOR,visa,TAMAN SRI SKUDAI,1
-JOHORDARULTAKZIM,visa,"NUSAJAYA,",1
-JOHORDARULTAKZIM,visa,SKUDAI,2
-JOHOR,visa,TAMPOI,4
-JOHOR,visa,BUKIT INDAH 2,1
-JOHOR,visa,T.T. AMINAH,1
-JOHOR,visa,PADANG ENDAU,1
-JOHORDARULTAKZIM,visa,TAMPOI,1
-KUALALUMPUR,visa,MALURI,1
-JOHOR,visa,PASIR GUDANG,14
-JOHOR,visa,BUKIT KEMPAS,1
-JOHORDARULTAKZIM,visa,JOHOR BAHRU,5
-JOHORDARULTAKZIM,visa,JOHOR BAHARU,7
-JOHOR,visa,CPI BDR. BARU UDA,1
-JOHOR,visa,BANDAR BARU UDA 2,1
-JOHOR,visa,KEMPAS BARU,1
-JOHOR,visa,BANDAR SERI ALAMA,2
-JOHOR,visa,CPI LARKIN JAYA,1
-JOHOR,visa,JOHOR,1
-JOHOR,visa,H. U.AMINAH,1
-JOHOR,visa,TMN. DAYA 2,1
+01,visa,SENAI (2),1
+01,visa,TAMAN SRI SKUDAI,1
+01,visa,"NUSAJAYA,",1
+01,visa,TAMPOI,5
+01,visa,BUKIT INDAH 2,1
+01,visa,T.T. AMINAH,1
+01,visa,PADANG ENDAU,1
+14,visa,MALURI,1
+01,visa,PASIR GUDANG,15
+01,visa,BUKIT KEMPAS,1
+01,visa,JOHOR BAHARU,7
+01,visa,CPI BDR. BARU UDA,1
+01,visa,BANDAR BARU UDA 2,1
+01,visa,KEMPAS BARU,1
+01,visa,BANDAR SERI ALAMA,2
+01,visa,CPI LARKIN JAYA,1
+01,visa,JOHOR,1
+01,visa,H. U.AMINAH,1
+01,visa,TMN. DAYA 2,1
 UNKNOWN,visa,JOHOR BHARU,1
-JOHOR,visa,ULU TIRAM,11
-JOHORDARULTAKZIM,visa,ULU TIRAM,1
-JOHORDARULTAKZIM,visa,MASAI,3
-JOHOR,visa,MERSING,4
-JOHORDARULTAKZIM,visa,MERSING,1
-JOHOR,visa,BANDAR SERI ALAM,1
-JOHOR,visa,KOTA TINGGI,15
-JOHORDARULTAKZIM,visa,KOTA TINGGI,1
-JOHORDARULTAKZIM,visa,PASIR GUDANG,1
-JOHORDARULTAKZIM,visa, PASIR GUDANG,1
-JOHOR,visa,K.TINGGI(2),1
-JOHOR,visa,PENGERANG,3
-JOHOR,visa,BDR PENAWAR,1
-JOHOR,visa,CPI BDR. PENAWAR,1
-JOHOR,visa,DESARU,1
-SARAWAK,visa,LUNDU,1
-SARAWAK,visa,BAU,1
-SARAWAK,visa,KUCHING,132
-SARAWAK,visa,"BT 7,J PSEN",1
-SARAWAK,visa,BINTULU,31
-SARAWAK,visa,SIBU,30
+01,visa,ULU TIRAM,12
+01,visa,MERSING,5
+01,visa,BANDAR SERI ALAM,1
+01,visa,KOTA TINGGI,16
+01,visa, PASIR GUDANG,1
+01,visa,K.TINGGI(2),1
+01,visa,PENGERANG,3
+01,visa,BDR PENAWAR,1
+01,visa,CPI BDR. PENAWAR,1
+01,visa,DESARU,1
+13,visa,LUNDU,1
+13,visa,BAU,1
+13,visa,KUCHING,132
+13,visa,"BT 7,J PSEN",1
+13,visa,BINTULU,31
+13,visa,SIBU,30
 UNKNOWN,visa,KUCHING,2
-SARAWAK,visa,SIBURAN,2
-SARAWAK,visa,SAMARAHAN,1
-SARAWAK,visa,SERIAN,6
-SARAWAK,visa,LACHAU,1
-SARAWAK,visa,MUKAH,5
-SARAWAK,visa,SARATOK,2
-SARAWAK,visa,BANDAR SRI AMAN,2
-SARAWAK,visa,SRI AMAN(2),1
-SARAWAK,visa,SRI AMAN,1
-SARAWAK,visa,SARIKEI,5
-SARAWAK,visa,SARIKEI 2,1
-SARAWAK,visa,BETONG,1
-SARAWAK,visa,BINTANGOR,2
+13,visa,SIBURAN,2
+13,visa,SAMARAHAN,1
+13,visa,SERIAN,6
+13,visa,LACHAU,1
+13,visa,MUKAH,5
+13,visa,SARATOK,2
+13,visa,BANDAR SRI AMAN,2
+13,visa,SRI AMAN(2),1
+13,visa,SRI AMAN,1
+13,visa,SARIKEI,5
+13,visa,SARIKEI 2,1
+13,visa,BETONG,1
+13,visa,BINTANGOR,2
 UNKNOWN,visa,SIBU,1
-SARAWAK,visa,DALAT,1
-SARAWAK,visa,KANOWIT,1
-SARAWAK,visa,KAPIT,2
-SABAH,visa,KUCHING,1
-SARAWAK,visa,MIRI,41
-SARAWAK,visa,BATU NIAH,1
-SARAWAK,visa,LUTONG,3
+13,visa,DALAT,1
+13,visa,KANOWIT,1
+13,visa,KAPIT,2
+12,visa,KUCHING,1
+13,visa,MIRI,41
+13,visa,BATU NIAH,1
+13,visa,LUTONG,3
 UNKNOWN,visa,MIRI,1
-SARAWAK,visa,MARUDI,1
-SARAWAK,visa,LIMBANG,4
-WILAYAHPERSEKETUAN,visa,LABUAN,4
-SABAH,visa,LABUAN,6
+13,visa,MARUDI,1
+13,visa,LIMBANG,4
+09,visa,LABUAN,4
+12,visa,LABUAN,6
 UNKNOWN,visa,LABUAN,5
-LABUANWP,visa,LABUAN,2
-LABUAN,visa,LABUAN,1
+15,visa,LABUAN,4
 UNKNOWN,visa,F.T. LABUAN,1
-WILAYAHPERSEKUTUANLABUAN,visa,LABUAN,1
-SARAWAK,visa,LAWAS,1
-SABAH,visa,SIPITANG,1
-SABAH,visa,SIPITANG 2,1
-SABAH,visa,BEAUFORT,1
-SABAH,visa,MEMBAKUT,2
-SABAH,visa,TANJUNG ARU,1
-SABAH,visa,PAPAR,7
-SABAH,visa,TENOM,1
-SABAH,visa,PUTATAN,3
-SABAH,visa,PENAMPANG,7
-SABAH,visa,KINABATANGAN,1
-SABAH,visa,LINTAS JAYA 2,1
+13,visa,LAWAS,1
+12,visa,SIPITANG,1
+12,visa,SIPITANG 2,1
+12,visa,BEAUFORT,1
+12,visa,MEMBAKUT,2
+12,visa,TANJUNG ARU,1
+12,visa,PAPAR,7
+12,visa,TENOM,1
+12,visa,PUTATAN,3
+12,visa,PENAMPANG,7
+12,visa,KINABATANGAN,1
+12,visa,LINTAS JAYA 2,1
 UNKNOWN,visa,KOTA KINABALU,2
-SABAH,visa,INANAM,1
-SABAH,visa,KENINGAU,6
-SABAH,visa,KOTA BELUD,3
-SABAH,visa,JLN TUARAN,1
-SABAH,visa,TAMPARULI,2
-SABAH,visa,TUARAN,1
-SABAH,visa,TAMBUNAN,1
-SABAH,visa,RANAU2,1
-SABAH,visa,RANAU,2
-SABAH,visa,KOTA MARUDU,2
-SABAH,visa,KUDAT 2,1
-SABAH,visa,KUDAT,1
-SABAH,visa,TELUPID,1
-SABAH,visa,BELURAN,2
-SABAH,visa,TAWAU,23
+12,visa,INANAM,1
+12,visa,KENINGAU,6
+12,visa,KOTA BELUD,3
+12,visa,JLN TUARAN,1
+12,visa,TAMPARULI,2
+12,visa,TUARAN,1
+12,visa,TAMBUNAN,1
+12,visa,RANAU2,1
+12,visa,RANAU,2
+12,visa,KOTA MARUDU,2
+12,visa,KUDAT 2,1
+12,visa,KUDAT,1
+12,visa,TELUPID,1
+12,visa,BELURAN,2
+12,visa,TAWAU,23
 UNKNOWN,visa,TAWAU,1
-SABAH,visa,KARAMUNTING,1
+12,visa,KARAMUNTING,1
 UNKNOWN,visa,SANDAKAN,1
-SABAH,visa,KUNAK,1
-SABAH,visa,LAHAT DATU,2
-SABAH,visa,LAHAD DATU,8
-SABAH,visa,SEMPORNA,2
-SARAWAK,western_union,Tanjung Manis,1
-KEDAH,western_union,Alor Setar,19
-KEDAH,western_union,Gurun,4
-SARAWAK,western_union,Kuching,50
-SABAH,western_union,Sandakan,11
-PERAK,western_union,Gerik,2
-PERAK,western_union,Pengkalan Hulu,2
-PERAK,western_union,Lenggong,2
-PAHANG,western_union,Rompin,1
-JOHOR,western_union,Skudai,10
-JOHOR,western_union,Kulaijaya,1
-JOHOR,western_union,Kulai,11
-JOHOR,western_union,Johor Bahru,57
-JOHOR,western_union,Taman Bukit Indah Johor Bahru,1
-JOHOR,western_union,Senai,5
-JOHOR,western_union,Johor Bharu,6
-PAHANG,western_union,Kuala Rompin,3
-JOHOR,western_union,Tampoi,2
-JOHOR,western_union,Kahang,3
-JOHOR,western_union,Kluang,10
-JOHOR,western_union,Sekudai,3
-JOHOR,western_union,Batu Pahat,21
-JOHOR,western_union,Masai,15
-JOHOR,western_union,Ulu Tiram,8
-JOHOR,western_union,Pasir Gudang,6
-JOHOR,western_union,Endau,3
-JOHOR,western_union,Mersing,4
-JOHOR,western_union,Kota Tinggi,8
-JOHOR,western_union,Bandar Penawar,2
-JOHOR,western_union,Sungai Rengit,1
-JOHOR,western_union,Pengerang,3
-SELANGOR,western_union,Petaling Jaya,42
-KUALALUMPUR,western_union,Bangsar,1
-SELANGOR,western_union,Shah Alam,40
-SELANGOR,western_union,Damansara Utama,1
-KUALALUMPUR,western_union,Kuala Lumpur,155
-KUALALUMPUR,western_union,Bangsar Baru,1
-WILAYAHPERSEKUTUAN,western_union,Kuala Lumpur,3
-KUALALUMPUR,western_union,Cheras,8
+12,visa,KUNAK,1
+12,visa,LAHAT DATU,2
+12,visa,LAHAD DATU,8
+12,visa,SEMPORNA,2
+13,western_union,Tanjung Manis,1
+02,western_union,Alor Setar,19
+02,western_union,Gurun,4
+13,western_union,Kuching,50
+12,western_union,Sandakan,11
+08,western_union,Gerik,2
+08,western_union,Pengkalan Hulu,2
+08,western_union,Lenggong,2
+06,western_union,Rompin,1
+01,western_union,Skudai,10
+01,western_union,Kulaijaya,1
+01,western_union,Kulai,11
+01,western_union,Johor Bahru,57
+01,western_union,Taman Bukit Indah Johor Bahru,1
+01,western_union,Senai,5
+01,western_union,Johor Bharu,6
+06,western_union,Kuala Rompin,3
+01,western_union,Tampoi,2
+01,western_union,Kahang,3
+01,western_union,Kluang,10
+01,western_union,Sekudai,3
+01,western_union,Batu Pahat,21
+01,western_union,Masai,15
+01,western_union,Ulu Tiram,8
+01,western_union,Pasir Gudang,6
+01,western_union,Endau,3
+01,western_union,Mersing,4
+01,western_union,Kota Tinggi,8
+01,western_union,Bandar Penawar,2
+01,western_union,Sungai Rengit,1
+01,western_union,Pengerang,3
+10,western_union,Petaling Jaya,42
+14,western_union,Bangsar,1
+10,western_union,Shah Alam,40
+10,western_union,Damansara Utama,1
+14,western_union,Kuala Lumpur,156
+14,western_union,Bangsar Baru,1
+09,western_union,Kuala Lumpur,3
+14,western_union,Cheras,8
 UNKNOWN,western_union,Kuala Lumpur,1
-SELANGOR,western_union,Subang,1
-SELANGOR,western_union,Klang,36
-SELANGOR,western_union,Kapar,1
-NEGERISEMBILAN,western_union,Seremban,21
-NEGERISEMBILAN,western_union,Simpang Pertang,1
-SELANGOR,western_union,Kelana Jaya,1
-NEGERISEMBILAN,western_union,Bandar Sri Jempol,1
-SELANGOR,western_union,Pj New Town,1
-KUALALUMPUR,western_union,Salak South,1
-SELANGOR,western_union,Ulu Langat,1
-SELANGOR,western_union,Cheras,1
-SELANGOR,western_union,Subang Jaya,14
-SELANGOR,western_union,Selangor,5
-NEGERISEMBILAN,western_union,Palong,1
-SELANGOR,western_union,Kajang,16
-KUALALUMPUR,western_union,Bukit Jalil,1
-SELANGOR,western_union,Bt 9 Cheras,1
-SELANGOR,western_union,Puchong,13
-SELANGOR,western_union,Uep Subang Jaya,2
-SELANGOR,western_union,Seri Kembangan,11
-NEGERISEMBILAN,western_union,Jelebu,1
-NEGERISEMBILAN,western_union,Kuala Klawang,3
-PERAK,western_union,Tanjong Tualang,1
-NEGERISEMBILAN,western_union,Titi,1
-SELANGOR,western_union,Balakong,3
-SELANGOR,western_union,Kelang,1
-SELANGOR,western_union,Serdang,1
-NEGERISEMBILAN,western_union,Bahau,6
-SELANGOR,western_union,Pelabuhan Klang,5
-SELANGOR,western_union,Bandar Baru Bangi,2
-SELANGOR,western_union,Semenyih,5
-SELANGOR,western_union,Port Klang,2
-SELANGOR,western_union,Pelabuhan Kelang,2
-NEGERISEMBILAN,western_union,Batu Kikir,2
-NEGERISEMBILAN,western_union,Kuala Pilah,6
-SELANGOR,western_union,Bangi,1
-SELANGOR,western_union,Putrajaya,2
-KUALALUMPUR,western_union,Putrajaya,3
-JOHOR,western_union,Bekok,1
-JOHOR,western_union,Segamat,8
-JOHOR,western_union,Batu Enam,1
-SELANGOR,western_union,Cyberjaya,3
-JOHOR,western_union,Labis,2
-SELANGOR,western_union,Telok Panglima Garang,3
-SELANGOR,western_union,Sepang,14
-PUTRAJAYA,western_union,Putrajaya,1
-NEGERISEMBILAN,western_union,Gemas,3
-JOHOR,western_union,Paloh,1
-SELANGOR,western_union,Beranang,1
-NEGERISEMBILAN,western_union,Mantin,1
-SELANGOR,western_union,Dengkil,3
-NEGERISEMBILAN,western_union,Nilai,11
-JOHOR,western_union,Chaah,3
-JOHOR,western_union,Layang Layang,2
-SELANGOR,western_union,Jenjarom,1
-JOHOR,western_union,Nusajaya,3
-NEGERISEMBILAN,western_union,Bandar Baru Nilai,1
-SELANGOR,western_union,Banting,6
-JOHOR,western_union,Jementah,3
-NEGERISEMBILAN,western_union,Tampin,3
-NEGERISEMBILAN,western_union,Rantau,2
-SELANGOR,western_union,Tanjung Sepat,1
-SELANGOR,western_union,Tanjong Sepat,1
-SELANGOR,western_union,Sungai Pelek,2
-JOHOR,western_union,Gelang Patah,4
-NEGERISEMBILAN,western_union,Port Dickson,10
-JOHOR,western_union,Pagoh,1
-JOHOR,western_union,Muar,24
-NEGERISEMBILAN,western_union,Lukut,1
-JOHOR,western_union,Parit Raja,1
-MALACCA,western_union,Selandar,1
-JOHOR,western_union,Yong Peng,5
-JOHOR,western_union,Gerisek,1
-JOHOR,western_union,Tangkak,7
-JOHOR,western_union,Benut,1
-JOHOR,western_union,Pontian,6
-JOHOR,western_union,Sri Medan,1
-JOHOR,western_union,Bukit Gambir,1
-SELANGOR,western_union,Klia Sepang,1
-NEGERISEMBILAN,western_union,Seremban 2,2
-MALACCA,western_union,Jasin,4
-NEGERISEMBILAN,western_union,Linggi,1
-MALACCA,western_union,Merlimau,3
-NEGERISEMBILAN,western_union,Gemencheh,1
-NEGERISEMBILAN,western_union,Johol,1
-JOHOR,western_union,Simpang Renggam,1
-JOHOR,western_union,Simpang Rengam,2
-JOHOR,western_union,Rengit,2
-MALACCA,western_union,Alor Gajah,6
-NEGERISEMBILAN,western_union,Si Rusa,1
-JOHOR,western_union,Pekan Nenas,4
-NEGERISEMBILAN,western_union,Tanjung Ipoh,1
-MALACCA,western_union,Masjid Tanah,2
-JOHOR,western_union,Senggarang,1
-JOHOR,western_union,Sungai Mati,1
-JOHOR,western_union,Parit Sulong,2
-MALACCA,western_union,Melaka,26
-JOHOR,western_union,Sri Gading,1
-MELAKA,western_union,Merlimau,1
-MALACCA,western_union,Malim,1
-MELAKA,western_union,Melaka,3
-MALACCA,western_union,Batu Berndam,1
-MALACCA,western_union,Sungai Rambai,1
-MALACCA,western_union,Batu Berendam,2
-MALACCA,western_union,Bukit Beruang,1
-JOHOR,western_union,Bakri,1
-MELAKA,western_union,Air Keroh,1
-MALACCA,western_union,Air Keroh Heights,1
-MALACCA,western_union,Kuala Sungai Baru,1
-JOHOR,western_union,Bukit Pasir,1
-JOHOR,western_union,Johor Baharu,1
-MALACCA,western_union,Durian Tunggal,2
-SELANGOR,western_union,Tanjong Karang,2
-NEGERISEMBILAN,western_union,Rembau,2
-NEGERISEMBILAN,western_union,Pekan Rembau,1
-JOHOR,western_union,Ayer Hitam,1
-JOHOR,western_union,Semerah,1
-MALACCA,western_union,Peringgit,1
-JOHOR,western_union,Parit Jawa,1
-MALACCA,western_union,Tengkera,1
-MELAKA,western_union,Batu Berendam,2
-MALACCA,western_union,Tanjung Minyak,1
-MALACCA,western_union,Sungai Udang,1
-MALACCA,western_union,Telok Mas,1
-MALACCA,western_union,Tanjong Kling,1
-PAHANG,western_union,Muadzam Shah,2
-PAHANG,western_union,Bandar Tun Razak,2
-PAHANG,western_union,Pekan,2
-PAHANG,western_union,Kuantan,14
-PAHANG,western_union,Balok,1
-PAHANG,western_union,Kemayan,3
-PAHANG,western_union,Jaya Gading,1
-PAHANG,western_union,Gambang,1
-PAHANG,western_union,Beserah,1
-PAHANG,western_union,Chini,1
-NEGERISEMBILAN,western_union,Simpang Durian,1
-PAHANG,western_union,Triang,4
-PAHANG,western_union,Bera,1
-TERENGGANU,western_union,Chukai,2
-TERENGGANU,western_union,Kemaman,7
-TERENGGANU,western_union,Kijal,1
-PAHANG,western_union,Bentong,6
-TERENGGANU,western_union,Kemasek,1
-PAHANG,western_union,Maran,3
-TERENGGANU,western_union,Kerteh,2
-KUALALUMPUR,western_union,Cheras Kuala Lumpur,1
-KUALALUMPUR,western_union,Pudu,1
-KUALALUMPUR,western_union,Ampang,5
-SELANGOR,western_union,Ampang,7
-TERENGGANU,western_union,Paka,2
-KUALALUMPUR,western_union,Pandan Jaya,1
-KUALALUMPUR,western_union,Wilayah Persekutuan,2
-KUALALUMPUR,western_union,Bukit Damansara,1
+10,western_union,Subang,1
+10,western_union,Klang,36
+10,western_union,Kapar,1
+05,western_union,Seremban,21
+05,western_union,Simpang Pertang,1
+10,western_union,Kelana Jaya,1
+05,western_union,Bandar Sri Jempol,1
+10,western_union,Pj New Town,1
+14,western_union,Salak South,1
+10,western_union,Ulu Langat,1
+10,western_union,Cheras,1
+10,western_union,Subang Jaya,14
+10,western_union,Selangor,5
+05,western_union,Palong,1
+10,western_union,Kajang,16
+14,western_union,Bukit Jalil,1
+10,western_union,Bt 9 Cheras,1
+10,western_union,Puchong,13
+10,western_union,Uep Subang Jaya,2
+10,western_union,Seri Kembangan,11
+05,western_union,Jelebu,1
+05,western_union,Kuala Klawang,3
+08,western_union,Tanjong Tualang,1
+05,western_union,Titi,1
+10,western_union,Balakong,3
+10,western_union,Kelang,1
+10,western_union,Serdang,1
+05,western_union,Bahau,6
+10,western_union,Pelabuhan Klang,5
+10,western_union,Bandar Baru Bangi,2
+10,western_union,Semenyih,5
+10,western_union,Port Klang,2
+10,western_union,Pelabuhan Kelang,2
+05,western_union,Batu Kikir,2
+05,western_union,Kuala Pilah,6
+10,western_union,Bangi,1
+10,western_union,Putrajaya,2
+14,western_union,Putrajaya,3
+01,western_union,Bekok,1
+01,western_union,Segamat,8
+01,western_union,Batu Enam,1
+10,western_union,Cyberjaya,3
+01,western_union,Labis,2
+10,western_union,Telok Panglima Garang,3
+10,western_union,Sepang,14
+16,western_union,Putrajaya,1
+05,western_union,Gemas,3
+01,western_union,Paloh,1
+10,western_union,Beranang,1
+05,western_union,Mantin,1
+10,western_union,Dengkil,3
+05,western_union,Nilai,11
+01,western_union,Chaah,3
+01,western_union,Layang Layang,2
+10,western_union,Jenjarom,1
+01,western_union,Nusajaya,3
+05,western_union,Bandar Baru Nilai,1
+10,western_union,Banting,6
+01,western_union,Jementah,3
+05,western_union,Tampin,3
+05,western_union,Rantau,2
+10,western_union,Tanjung Sepat,1
+10,western_union,Tanjong Sepat,1
+10,western_union,Sungai Pelek,2
+01,western_union,Gelang Patah,4
+05,western_union,Port Dickson,10
+01,western_union,Pagoh,1
+01,western_union,Muar,24
+05,western_union,Lukut,1
+01,western_union,Parit Raja,1
+04,western_union,Selandar,1
+01,western_union,Yong Peng,5
+01,western_union,Gerisek,1
+01,western_union,Tangkak,7
+01,western_union,Benut,1
+01,western_union,Pontian,6
+01,western_union,Sri Medan,1
+01,western_union,Bukit Gambir,1
+10,western_union,Klia Sepang,1
+05,western_union,Seremban 2,2
+04,western_union,Jasin,4
+05,western_union,Linggi,1
+04,western_union,Merlimau,4
+05,western_union,Gemencheh,1
+05,western_union,Johol,1
+01,western_union,Simpang Renggam,1
+01,western_union,Simpang Rengam,2
+01,western_union,Rengit,2
+04,western_union,Alor Gajah,6
+05,western_union,Si Rusa,1
+01,western_union,Pekan Nenas,4
+05,western_union,Tanjung Ipoh,1
+04,western_union,Masjid Tanah,2
+01,western_union,Senggarang,1
+01,western_union,Sungai Mati,1
+01,western_union,Parit Sulong,2
+04,western_union,Melaka,29
+01,western_union,Sri Gading,1
+04,western_union,Malim,1
+04,western_union,Batu Berndam,1
+04,western_union,Sungai Rambai,1
+04,western_union,Batu Berendam,4
+04,western_union,Bukit Beruang,1
+01,western_union,Bakri,1
+04,western_union,Air Keroh,1
+04,western_union,Air Keroh Heights,1
+04,western_union,Kuala Sungai Baru,1
+01,western_union,Bukit Pasir,1
+01,western_union,Johor Baharu,1
+04,western_union,Durian Tunggal,2
+10,western_union,Tanjong Karang,2
+05,western_union,Rembau,2
+05,western_union,Pekan Rembau,1
+01,western_union,Ayer Hitam,1
+01,western_union,Semerah,1
+04,western_union,Peringgit,1
+01,western_union,Parit Jawa,1
+04,western_union,Tengkera,1
+04,western_union,Tanjung Minyak,1
+04,western_union,Sungai Udang,1
+04,western_union,Telok Mas,1
+04,western_union,Tanjong Kling,1
+06,western_union,Muadzam Shah,2
+06,western_union,Bandar Tun Razak,2
+06,western_union,Pekan,2
+06,western_union,Kuantan,14
+06,western_union,Balok,1
+06,western_union,Kemayan,3
+06,western_union,Jaya Gading,1
+06,western_union,Gambang,1
+06,western_union,Beserah,1
+06,western_union,Chini,1
+05,western_union,Simpang Durian,1
+06,western_union,Triang,4
+06,western_union,Bera,1
+11,western_union,Chukai,2
+11,western_union,Kemaman,7
+11,western_union,Kijal,1
+06,western_union,Bentong,6
+11,western_union,Kemasek,1
+06,western_union,Maran,3
+11,western_union,Kerteh,2
+14,western_union,Cheras Kuala Lumpur,1
+14,western_union,Pudu,1
+14,western_union,Ampang,5
+10,western_union,Ampang,7
+11,western_union,Paka,2
+14,western_union,Pandan Jaya,1
+14,western_union,Wilayah Persekutuan,2
+14,western_union,Bukit Damansara,1
 UNKNOWN,western_union,Bayan Lepas,1
-KUALALUMPUR,western_union,Medan Pasar,1
-SELANGOR,western_union,Kuala Lumpur,1
-PAHANG,western_union,Temerloh,5
-KUALALUMPUR,western_union,Kampung Baru,1
-KUALALUMPUR,western_union,Chow Kit,1
-KUALALUMPUR,western_union,Setapak,3
-TERENGGANU,western_union,Dungun,5
-WPKUALALUMPUR,western_union,Kuala Lumpur,1
-SELANGOR,western_union,Sungai Buloh,4
-TERENGGANU,western_union,Kuala Dungun,1
-KUALALUMPUR,western_union,Wangsa Maju,2
-KUALALUMPUR,western_union,Mont Kiara,2
-SELANGOR,western_union,Kota Damansara,1
-KUALALUMPUR,western_union,Kepong,4
-KUALALUMPUR,western_union,Sri Damansara,1
-KUALALUMPUR,western_union,Sentul,1
-SELANGOR,western_union,Sungai Buluh,1
-KUALALUMPUR,western_union,Batu Caves,5
-SELANGOR,western_union,Batu Caves,6
-PAHANG,western_union,Mentakab,4
-SELANGOR,western_union,Selayang,1
-KUALALUMPUR,western_union,Taman Melawati,1
-SELANGOR,western_union,Rawang,15
-PAHANG,western_union,Lanchang,1
-TERENGGANU,western_union,Ketengah Jaya,1
-PAHANG,western_union,Karak,2
-SELANGOR,western_union,Jeram,2
-SELANGOR,western_union,Kuala Selangor,4
-SELANGOR,western_union,Sungai Jarum,1
-PAHANG,western_union,Bandar Jengka,3
-PAHANG,western_union,Jengka,1
-PAHANG,western_union,Bandar Pusat Jengka,1
-SELANGOR,western_union,Batu Arang,1
-SELANGOR,western_union,Batang Berjuntai,2
-PAHANG,western_union,Genting Highlands,2
-SELANGOR,western_union,Serendah,2
-SELANGOR,western_union,Rasa,1
-TERENGGANU,western_union,Marang,4
-SELANGOR,western_union,Batang Kali,4
-SELANGOR,western_union,Tanjung Karang,1
-PAHANG,western_union,Kuala Krau,2
-SELANGOR,western_union,Sekinchan,3
-TERENGGANU,western_union,Kuala Terengganu,18
-SELANGOR,western_union,Kuala Kubu Bharu,2
-PAHANG,western_union,Jerantut,6
-TERENGGANU,western_union,Bukit Payong,1
-TERENGGANU,western_union,Seberang Takir,1
-PAHANG,western_union,Lurah Bilut,1
-TERENGGANU,western_union,Ajil,1
-KEDAH,western_union,Langkawi,10
-TERENGGANU,western_union,Kuala Berang,2
-TERENGGANU,western_union,Hulu Terengganu,1
-KEDAH,western_union,Padang Matsirat Langkawi,1
-KEDAH,western_union,Pulau Langkawi,3
-PERAK,western_union,Tanjong Malim,2
-PERAK,western_union,Tanjung Malim,4
-SELANGOR,western_union,Sungai Besar,3
-SELANGOR,western_union,Sabak Bernam,6
-SELANGOR,western_union,Sg Besar,1
-PERAK,western_union,Teluk Intan,6
-TERENGGANU,western_union,Setiu,1
-TERENGGANU,western_union,Permaisuri,1
-PERLIS,western_union,Padang Besar,2
-PERAK,western_union,Hutan Melintang,4
-PAHANG,western_union,Benta,2
-PERLIS,western_union,Kangar,4
-PAHANG,western_union,Kuala Lipis,4
-PAHANG,western_union,Raub,7
-PAHANG,western_union,Sungai Ruan,2
-PERAK,western_union,Bagan Datoh,1
-PERAK,western_union,Slim River,2
-PERLIS,western_union,Kuala Perlis,2
-PERLIS,western_union,Beseri,1
-PERAK,western_union,Pangkor,1
-PERLIS,western_union,Arau,1
-PERLIS,western_union,Simpang Empat,1
-KEDAH,western_union,Changlun,5
-PERAK,western_union,Sitiawan,10
-PAHANG,western_union,Sungai Koyan,1
-KELANTAN,western_union,Bachok,2
-KELANTAN,western_union,Cherang Ruku,1
-PERAK,western_union,Ayer Tawar,4
-PERAK,western_union,Sri Manjung,2
-PERAK,western_union,Sungkai,2
-PERAK,western_union,Langkap,2
-PERAK,western_union,Seri Manjung,2
-PERAK,western_union,Lumut,3
-KEDAH,western_union,Kodiang,1
-TERENGGANU,western_union,Kuala Besut,2
-TERENGGANU,western_union,Kampung Raja,1
-KEDAH,western_union,Bukit Kayu Hitam,1
-KELANTAN,western_union,Kota Bahru,3
-KELANTAN,western_union,Kota Bharu,18
-PERAK,western_union,Tapah,3
-KELANTAN,western_union,Pasir Puteh,3
-KELANTAN,western_union,Wakaf Baru,2
-KEDAH,western_union,Jitra,4
-KELANTAN,western_union,Selising,1
-KELANTAN,western_union,Tumpat,3
-KELANTAN,western_union,Pengkalan Chepa,1
-PERAK,western_union,Kampung Gajah,3
-TERENGGANU,western_union,Jerteh,4
-KEDAH,western_union,Ayer Hitam,1
-PERAK,western_union,Bidor,3
-PERAK,western_union,Gopeng,3
-PERAK,western_union,Bruas,1
-PERAK,western_union,Pantai Remis,5
-KEDAH,western_union,Kepala Batas,1
-PERAK,western_union,Mambang Di Awan,1
-KELANTAN,western_union,Pengkalan Kubor,1
-KEDAH,western_union,Kuala Kedah,1
-KELANTAN,western_union,Melor,1
-KELANTAN,western_union,Ketereh,2
-KEDAH,western_union,Changloon,1
-KELANTAN,western_union,Pasir Mas,3
-PERAK,western_union,Bota,2
-KEDAH,western_union,Langgar,1
-KELANTAN,western_union,Pulai Chondong,1
-PERAK,western_union,Kampar,6
-PENANG,western_union,Batu Ferringhi,1
-PAHANG,western_union,Cameron Highlands,4
-PENANG,western_union,Balik Pulau,3
-KEDAH,western_union,Kota Sarang Semut,1
-KELANTAN,western_union,Machang,3
-PENANG,western_union,Pulau Pinang,20
-KEDAH,western_union,Pokok Sena,4
-PERAK,western_union,Cameron Highlands,1
-PERAK,western_union,Pusing,2
-PENANG,western_union,Bayan Lepas,11
-KEDAH,western_union,Yan,1
-KELANTAN,western_union,Kuala Krai,4
-KEDAH,western_union,Pendang,4
-PENANG,western_union,Brayan Lepas,1
-PENANG,western_union,Padang Tembak,1
-KELANTAN,western_union,Gua Musang,4
-KEDAH,western_union,Simpang Empat,1
-KEDAH,western_union,Kuala Nerang,2
-KEDAH,western_union,Kota Setar,1
-KEDAH,western_union,Sungai Petani,19
-PENANG,western_union,Air Itam,2
-PENANG,western_union,Ayer Itam,3
-KELANTAN,western_union,Tanah Merah,4
-PERAK,western_union,Batu Gajah,3
-KELANTAN,western_union,Rantau Panjang,3
-PENANG,western_union,Tanjung Bungah,2
-PULAUPINANG,western_union,Georgetown,2
-PERAK,western_union,Tanjong Piandang,2
-PAHANG,western_union,Brinchang,1
-PENANG,western_union,Jelutong,3
-PENANG,western_union,Dato Keramat,1
-PENANG,western_union,Pulau Tikus,1
-PENANG,western_union,Bayan Baru,1
-KELANTAN,western_union,Ayer Lanas,1
-PENANG,western_union,Batu Maung,1
-PERAK,western_union,Parit,1
-PERAK,western_union,Malim Nawar,1
-PENANG,western_union,Bandar Cassia,1
-PENANG,western_union,Georgetown,5
-PENANG,western_union,Tanjung Tokong,1
-PERAK,western_union,Chenderong Balai,1
-PENANG,western_union,Sg Nibong,1
-PERAK,western_union,Tanah Rata,1
-PENANG,western_union,Penang,2
-PENANG,western_union,Seberang Perai Tengah,1
-PERAK,western_union,Kuala Kurau,1
-PULAUPINANG,western_union,Seberang Jaya,1
-PERAK,western_union,Ipoh,49
-PERAK,western_union,Pasir Puteh,1
-PENANG,western_union,Butterworth,10
-PENANG,western_union,Perai,4
-PERAK,western_union,Menglembu,3
-PENANG,western_union,Prai,3
-PERAK,western_union,Selama,3
-KEDAH,western_union,Guar Chempedak,2
-PENANG,western_union,Penaga,1
-PERAK,western_union,Chamberlain,1
-PENANG,western_union,Seberang Jaya,4
-PULAUPINANG,western_union,Butterworth,1
-PERAK,western_union,Taiping,8
-KEDAH,western_union,Kota Kuala Muda,1
-PERAK,western_union,Parit Buntar,4
-PERAK,western_union,Batu Kurau,1
-PERAK,western_union,Bagan Serai,4
-PERAK,western_union,Changkat Jering,1
-PENANG,western_union,Simpang Ampat,5
-PENANG,western_union,Bukit Mertajam,12
-KEDAH,western_union,Sg Petani,1
-PERAK,western_union,Bercham,1
-PENANG,western_union,Nibong Tebal,4
-PENANG,western_union,Permatang Pauh,1
-KEDAH,western_union,Bedong,1
-KEDAH,western_union,Bakar Arang,1
-PERAK,western_union,Simpang,1
-PENANG,western_union,Seberang Perai Selatan,2
-PULAUPINANG,western_union,Bukit Mertajam,1
-PENANG,western_union,Kepala Batas,3
-PENANG,western_union,Batu Kawan,1
-KEDAH,western_union,Tikam Batu,1
-PERAK,western_union,Lpoh,1
-PERAK,western_union,Perak,1
-PENANG,western_union,Kubang Semang,1
-PENANG,western_union,Seberang Perai,1
-PERAK,western_union,Chemor,3
-KEDAH,western_union,Kulim,6
-PERAK,western_union,Kuala Kangsar,5
-KEDAH,western_union,Lunas,3
-KELANTAN,western_union,Jeli,1
-KEDAH,western_union,Jeniang,1
-PENANG,western_union,Tasek Gelugor,1
-PERAK,western_union,Kamunting,3
-PERAK,western_union,Tanjong Rambutan,1
-PENANG,western_union,Gelugor,1
-KEDAH,western_union,Baling,2
-KEDAH,western_union,Kupang,1
-KEDAH,western_union,Karangan,1
-PERAK,western_union,Sungai Siput U,1
-PERAK,western_union,Sungai Siput,3
-KEDAH,western_union,Kuala Ketil,3
-PERAK,western_union,Simpang Semanggol,1
-PENANG,western_union,Sungai Jejawi,1
-PENANG,western_union,Sungai Jawi,1
-PULAUPINANG,western_union,Sungai Bakap,1
-KEDAH,western_union,Bandar Amanjaya,1
-KEDAH,western_union,Sik,2
-KELANTAN,western_union,Bandar Baru Jeli,1
-KEDAH,western_union,Serdang,1
-KEDAH,western_union,Padang Serai,1
-SARAWAK,western_union,Lutong,1
-SARAWAK,western_union,Miri,13
-SARAWAK,western_union,Bintulu,13
-SARAWAK,western_union,Mukah,4
-SARAWAK,western_union,Niah,3
-SARAWAK,western_union,Batu Niah,2
-SARAWAK,western_union,Dalat,2
-SARAWAK,western_union,Tatau,1
-SARAWAK,western_union,Baram,2
-SARAWAK,western_union,Marudi,1
-SARAWAK,western_union,Selangau,1
-SARAWAK,western_union,Daro,1
-SARAWAK,western_union,Lundu,1
-SARAWAK,western_union,Sarawak,3
-SARAWAK,western_union,Sibu,15
-SARAWAK,western_union,Sarikei,5
-SARAWAK,western_union,Kanowit,1
-SARAWAK,western_union,Bintangor,3
-SARAWAK,western_union,Kapit,4
-SARAWAK,western_union,Bau,3
-SARAWAK,western_union,Kota Samarahan,2
-SARAWAK,western_union,Asajaya,1
-SARAWAK,western_union,Kota Sentosa,1
-SARAWAK,western_union,Serian,4
-SARAWAK,western_union,Samarahan,1
-SARAWAK,western_union,Sri Aman,4
-SARAWAK,western_union,Betong,5
-SARAWAK,western_union,Saratok,5
-SARAWAK,western_union,Siburan,1
-SABAH,western_union,Keningau,7
-SABAH,western_union,Tambunan,1
-SABAH,western_union,Lahad Datu,9
-SABAH,western_union,Membakut,1
-SABAH,western_union,Kota Kinabalu,38
-SABAH,western_union,Putatan,1
-SABAH,western_union,Papar,4
-SABAH,western_union,Tuaran,2
-SABAH,western_union,Telupid,1
-SABAH,western_union,Kota Kinabatangan,1
-SABAH,western_union,Tanjung Aru,1
-SABAH,western_union,Penampang,3
-SABAH,western_union,Tamparuli,1
-SABAH,western_union,Ranau,3
-SABAH,western_union,Kota Marudu,2
-SABAH,western_union,Beluran,2
-SABAH,western_union,Kudat,6
-SABAH,western_union,Kota Belud,1
-SABAH,western_union,Wilayah Persekutuan,1
-LABUAN,western_union,Labuan,2
-LABUAN,western_union,Wilayah Persekutuan Labuan,1
-LABUAN,western_union,W P  Labuan,1
-SABAH,western_union,Wilayah Persekutuan Labuan,1
-SARAWAK,western_union,Limbang,5
-SABAH,western_union,Beaufort,4
-SABAH,western_union,Lawas,1
-SARAWAK,western_union,Lawas,2
-SABAH,western_union,Sipitang,3
-SABAH,western_union,Tenom,2
-SABAH,western_union,Tawau,11
-SABAH,western_union,Kunak,2
-SABAH,western_union,Semporna,2
+14,western_union,Medan Pasar,1
+10,western_union,Kuala Lumpur,1
+06,western_union,Temerloh,5
+14,western_union,Kampung Baru,1
+14,western_union,Chow Kit,1
+14,western_union,Setapak,3
+11,western_union,Dungun,5
+10,western_union,Sungai Buloh,4
+11,western_union,Kuala Dungun,1
+14,western_union,Wangsa Maju,2
+14,western_union,Mont Kiara,2
+10,western_union,Kota Damansara,1
+14,western_union,Kepong,4
+14,western_union,Sri Damansara,1
+14,western_union,Sentul,1
+10,western_union,Sungai Buluh,1
+14,western_union,Batu Caves,5
+10,western_union,Batu Caves,6
+06,western_union,Mentakab,4
+10,western_union,Selayang,1
+14,western_union,Taman Melawati,1
+10,western_union,Rawang,15
+06,western_union,Lanchang,1
+11,western_union,Ketengah Jaya,1
+06,western_union,Karak,2
+10,western_union,Jeram,2
+10,western_union,Kuala Selangor,4
+10,western_union,Sungai Jarum,1
+06,western_union,Bandar Jengka,3
+06,western_union,Jengka,1
+06,western_union,Bandar Pusat Jengka,1
+10,western_union,Batu Arang,1
+10,western_union,Batang Berjuntai,2
+06,western_union,Genting Highlands,2
+10,western_union,Serendah,2
+10,western_union,Rasa,1
+11,western_union,Marang,4
+10,western_union,Batang Kali,4
+10,western_union,Tanjung Karang,1
+06,western_union,Kuala Krau,2
+10,western_union,Sekinchan,3
+11,western_union,Kuala Terengganu,18
+10,western_union,Kuala Kubu Bharu,2
+06,western_union,Jerantut,6
+11,western_union,Bukit Payong,1
+11,western_union,Seberang Takir,1
+06,western_union,Lurah Bilut,1
+11,western_union,Ajil,1
+02,western_union,Langkawi,10
+11,western_union,Kuala Berang,2
+11,western_union,Hulu Terengganu,1
+02,western_union,Padang Matsirat Langkawi,1
+02,western_union,Pulau Langkawi,3
+08,western_union,Tanjong Malim,2
+08,western_union,Tanjung Malim,4
+10,western_union,Sungai Besar,3
+10,western_union,Sabak Bernam,6
+10,western_union,Sg Besar,1
+08,western_union,Teluk Intan,6
+11,western_union,Setiu,1
+11,western_union,Permaisuri,1
+09,western_union,Padang Besar,2
+08,western_union,Hutan Melintang,4
+06,western_union,Benta,2
+09,western_union,Kangar,4
+06,western_union,Kuala Lipis,4
+06,western_union,Raub,7
+06,western_union,Sungai Ruan,2
+08,western_union,Bagan Datoh,1
+08,western_union,Slim River,2
+09,western_union,Kuala Perlis,2
+09,western_union,Beseri,1
+08,western_union,Pangkor,1
+09,western_union,Arau,1
+09,western_union,Simpang Empat,1
+02,western_union,Changlun,5
+08,western_union,Sitiawan,10
+06,western_union,Sungai Koyan,1
+03,western_union,Bachok,2
+03,western_union,Cherang Ruku,1
+08,western_union,Ayer Tawar,4
+08,western_union,Sri Manjung,2
+08,western_union,Sungkai,2
+08,western_union,Langkap,2
+08,western_union,Seri Manjung,2
+08,western_union,Lumut,3
+02,western_union,Kodiang,1
+11,western_union,Kuala Besut,2
+11,western_union,Kampung Raja,1
+02,western_union,Bukit Kayu Hitam,1
+03,western_union,Kota Bahru,3
+03,western_union,Kota Bharu,18
+08,western_union,Tapah,3
+03,western_union,Pasir Puteh,3
+03,western_union,Wakaf Baru,2
+02,western_union,Jitra,4
+03,western_union,Selising,1
+03,western_union,Tumpat,3
+03,western_union,Pengkalan Chepa,1
+08,western_union,Kampung Gajah,3
+11,western_union,Jerteh,4
+02,western_union,Ayer Hitam,1
+08,western_union,Bidor,3
+08,western_union,Gopeng,3
+08,western_union,Bruas,1
+08,western_union,Pantai Remis,5
+02,western_union,Kepala Batas,1
+08,western_union,Mambang Di Awan,1
+03,western_union,Pengkalan Kubor,1
+02,western_union,Kuala Kedah,1
+03,western_union,Melor,1
+03,western_union,Ketereh,2
+02,western_union,Changloon,1
+03,western_union,Pasir Mas,3
+08,western_union,Bota,2
+02,western_union,Langgar,1
+03,western_union,Pulai Chondong,1
+08,western_union,Kampar,6
+07,western_union,Batu Ferringhi,1
+06,western_union,Cameron Highlands,4
+07,western_union,Balik Pulau,3
+02,western_union,Kota Sarang Semut,1
+03,western_union,Machang,3
+07,western_union,Pulau Pinang,20
+02,western_union,Pokok Sena,4
+08,western_union,Cameron Highlands,1
+08,western_union,Pusing,2
+07,western_union,Bayan Lepas,11
+02,western_union,Yan,1
+03,western_union,Kuala Krai,4
+02,western_union,Pendang,4
+07,western_union,Brayan Lepas,1
+07,western_union,Padang Tembak,1
+03,western_union,Gua Musang,4
+02,western_union,Simpang Empat,1
+02,western_union,Kuala Nerang,2
+02,western_union,Kota Setar,1
+02,western_union,Sungai Petani,19
+07,western_union,Air Itam,2
+07,western_union,Ayer Itam,3
+03,western_union,Tanah Merah,4
+08,western_union,Batu Gajah,3
+03,western_union,Rantau Panjang,3
+07,western_union,Tanjung Bungah,2
+07,western_union,Georgetown,7
+08,western_union,Tanjong Piandang,2
+06,western_union,Brinchang,1
+07,western_union,Jelutong,3
+07,western_union,Dato Keramat,1
+07,western_union,Pulau Tikus,1
+07,western_union,Bayan Baru,1
+03,western_union,Ayer Lanas,1
+07,western_union,Batu Maung,1
+08,western_union,Parit,1
+08,western_union,Malim Nawar,1
+07,western_union,Bandar Cassia,1
+07,western_union,Tanjung Tokong,1
+08,western_union,Chenderong Balai,1
+07,western_union,Sg Nibong,1
+08,western_union,Tanah Rata,1
+07,western_union,Penang,2
+07,western_union,Seberang Perai Tengah,1
+08,western_union,Kuala Kurau,1
+07,western_union,Seberang Jaya,5
+08,western_union,Ipoh,49
+08,western_union,Pasir Puteh,1
+07,western_union,Butterworth,11
+07,western_union,Perai,4
+08,western_union,Menglembu,3
+07,western_union,Prai,3
+08,western_union,Selama,3
+02,western_union,Guar Chempedak,2
+07,western_union,Penaga,1
+08,western_union,Chamberlain,1
+08,western_union,Taiping,8
+02,western_union,Kota Kuala Muda,1
+08,western_union,Parit Buntar,4
+08,western_union,Batu Kurau,1
+08,western_union,Bagan Serai,4
+08,western_union,Changkat Jering,1
+07,western_union,Simpang Ampat,5
+07,western_union,Bukit Mertajam,13
+02,western_union,Sg Petani,1
+08,western_union,Bercham,1
+07,western_union,Nibong Tebal,4
+07,western_union,Permatang Pauh,1
+02,western_union,Bedong,1
+02,western_union,Bakar Arang,1
+08,western_union,Simpang,1
+07,western_union,Seberang Perai Selatan,2
+07,western_union,Kepala Batas,3
+07,western_union,Batu Kawan,1
+02,western_union,Tikam Batu,1
+08,western_union,Lpoh,1
+08,western_union,Perak,1
+07,western_union,Kubang Semang,1
+07,western_union,Seberang Perai,1
+08,western_union,Chemor,3
+02,western_union,Kulim,6
+08,western_union,Kuala Kangsar,5
+02,western_union,Lunas,3
+03,western_union,Jeli,1
+02,western_union,Jeniang,1
+07,western_union,Tasek Gelugor,1
+08,western_union,Kamunting,3
+08,western_union,Tanjong Rambutan,1
+07,western_union,Gelugor,1
+02,western_union,Baling,2
+02,western_union,Kupang,1
+02,western_union,Karangan,1
+08,western_union,Sungai Siput U,1
+08,western_union,Sungai Siput,3
+02,western_union,Kuala Ketil,3
+08,western_union,Simpang Semanggol,1
+07,western_union,Sungai Jejawi,1
+07,western_union,Sungai Jawi,1
+07,western_union,Sungai Bakap,1
+02,western_union,Bandar Amanjaya,1
+02,western_union,Sik,2
+03,western_union,Bandar Baru Jeli,1
+02,western_union,Serdang,1
+02,western_union,Padang Serai,1
+13,western_union,Lutong,1
+13,western_union,Miri,13
+13,western_union,Bintulu,13
+13,western_union,Mukah,4
+13,western_union,Niah,3
+13,western_union,Batu Niah,2
+13,western_union,Dalat,2
+13,western_union,Tatau,1
+13,western_union,Baram,2
+13,western_union,Marudi,1
+13,western_union,Selangau,1
+13,western_union,Daro,1
+13,western_union,Lundu,1
+13,western_union,Sarawak,3
+13,western_union,Sibu,15
+13,western_union,Sarikei,5
+13,western_union,Kanowit,1
+13,western_union,Bintangor,3
+13,western_union,Kapit,4
+13,western_union,Bau,3
+13,western_union,Kota Samarahan,2
+13,western_union,Asajaya,1
+13,western_union,Kota Sentosa,1
+13,western_union,Serian,4
+13,western_union,Samarahan,1
+13,western_union,Sri Aman,4
+13,western_union,Betong,5
+13,western_union,Saratok,5
+13,western_union,Siburan,1
+12,western_union,Keningau,7
+12,western_union,Tambunan,1
+12,western_union,Lahad Datu,9
+12,western_union,Membakut,1
+12,western_union,Kota Kinabalu,38
+12,western_union,Putatan,1
+12,western_union,Papar,4
+12,western_union,Tuaran,2
+12,western_union,Telupid,1
+12,western_union,Kota Kinabatangan,1
+12,western_union,Tanjung Aru,1
+12,western_union,Penampang,3
+12,western_union,Tamparuli,1
+12,western_union,Ranau,3
+12,western_union,Kota Marudu,2
+12,western_union,Beluran,2
+12,western_union,Kudat,6
+12,western_union,Kota Belud,1
+12,western_union,Wilayah Persekutuan,1
+15,western_union,Labuan,2
+15,western_union,Wilayah Persekutuan Labuan,1
+15,western_union,W P  Labuan,1
+12,western_union,Wilayah Persekutuan Labuan,1
+13,western_union,Limbang,5
+12,western_union,Beaufort,4
+12,western_union,Lawas,1
+13,western_union,Lawas,2
+12,western_union,Sipitang,3
+12,western_union,Tenom,2
+12,western_union,Tawau,11
+12,western_union,Kunak,2
+12,western_union,Semporna,2

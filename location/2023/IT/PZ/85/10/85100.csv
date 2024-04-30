@@ -1,6 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://www.avis.com/en/locations/it/potenza/c8n,avis,Avis Italy Potenza,,Potenza,Potenza,,IT,+39 0971 471040,https://www.avis.com/en/locations/it/potenza/c8n,Mo-Sa 08:30-13:00,Avis,Q791136
 143799,conad_it,Conad,"Via della Meccanica 3, 85100 POTENZA",,PZ,,IT,+39 0971 57348,https://www.conad.it/ricerca-negozi/conad-via-della-meccanica-3-85100-potenza--010556,"Mo-Sa 09:00-21:00; Su 09:30-13:30,17:00-20:00",Conad,Q639075
 144069,conad_it,Conad,"Via Giovanni XXIII snc, 85100 POTENZA",,PZ,,IT,+39 0971 441957,https://www.conad.it/ricerca-negozi/conad-via-giovanni-xxiii-snc-85100-potenza--010555,"Mo-Sa 09:00-21:00; Su 09:30-13:30,17:00-20:00",Conad,Q639075
+89,dan_john,Dan John Potenza,,Potenza,Potenza,,IT,+39 0971 282300,https://stores.danjohn.com/it/italia/potenza/dan-john-potenza,,Dan John,Q116304215
 70366,giunti_al_punto_it,Libreria Giunti al Punto Potenza,"Via Pretoria 67/69, c/o Centro Storico, 85100 Potenza PZ",Potenza,PZ,,IT,+39 0971 21876,,"Mo-Fr 10:00-13:00,17:30-20:00; Sa 10:00-13:00,17:30-20:30; Su 10:00-13:30,17:30-20:30",Giunti al Punto,Q76505309
 72482614,moneygram,TABACCHI CATALANO,,POTENZA,PZ,,IT,+39 0971 52108,,Mo-Su 08:00-23:00,MoneyGram,Q1944412
 00PV008751,q8_italia,Q8 Easy,,POTENZA,PZ,,IT,,,,Q8 Easy,Q1806948
@@ -8,6 +10,7 @@ Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,Wik
 00PV008757,q8_italia,Q8,,POTENZA,PZ,,IT,,,,Q8,Q1634762
 00PV008813,q8_italia,Q8,,POTENZA,PZ,,IT,,,,Q8,Q1634762
 00PV008768,q8_italia,Q8 Easy,,POTENZA,PZ,,IT,,,,Q8 Easy,Q1806948
+https://negozi.tigota.it/6163-potenza,tigota_it,Tigotà,,Potenza,Potenza,,IT,+39 0971 441573,https://negozi.tigota.it/6163-potenza,"Mo-Sa 08:30-20:30; Su 09:00-13:00,16:30-20:30",Tigotà,Q107464330
 ,visa,,,POTENZA,PZ,,IT,,,,,
 ,visa,,,POTENZA,PZ,,IT,,,,,
 ,visa,,,POTENZA,PZ,,IT,,,,,
@@ -26,3 +29,9 @@ Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,Wik
 ,visa,,,POTENZA,PZ,,IT,,,,,
 ,visa,,,POTENZA,PZ,,IT,,,,,
 ,visa,,,POTENZA,PZ,,IT,,,,,
+2fa0e202ff82f0a4ec0c2ad64d98effd,western_union,BOCHICCHIO DONATA MARIA,,Potenza,POTENZA,,IT,+39 0971 46715,https://location.westernunion.com/it/potenza/potenza/2fa0e202ff82f0a4ec0c2ad64d98effd,Mo-Sa 07:00-21:30; Su 08:30-21:30,Western Union,Q861042
+49cd662f92db1ced05527b89e81cd5d9,western_union,ESPOSITO FRANCO CARMELO,,Potenza,POTENZA,,IT,+39 0971 25583,https://location.westernunion.com/it/potenza/potenza/49cd662f92db1ced05527b89e81cd5d9,Mo-Sa 07:00-21:00,Western Union,Q861042
+cb54b99c95106ba4ac8d7ce904e3bda7,western_union,CATALANO ALESSANDRO,,Potenza,POTENZA,,IT,+39 0971 52108,https://location.westernunion.com/it/potenza/potenza/cb54b99c95106ba4ac8d7ce904e3bda7,Mo-Sa 07:30-20:30,Western Union,Q861042
+a90745bdf7b19972edecde4f1cb20fd3,western_union,RIZZO FRANCESCA,,Potenza,POTENZA,,IT,+39 345 710 9074,https://location.westernunion.com/it/potenza/potenza/a90745bdf7b19972edecde4f1cb20fd3,Mo-Sa 08:00-20:00,Western Union,Q861042
+c262dbcc4839e0ece8981bbe1fc08584,western_union,TABACCHI CUCCARO,,Potenza,POTENZA,,IT,+39 0971 273084,https://location.westernunion.com/it/potenza/potenza/c262dbcc4839e0ece8981bbe1fc08584,Mo-Su 07:00-23:00,Western Union,Q861042
+9b7a40d5ae2e1c002552f78419ae0419,western_union,LO SASSO FAUSTINO,,Potenza,POTENZA,,IT,+39 0971 194 0442,https://location.westernunion.com/it/potenza/potenza/9b7a40d5ae2e1c002552f78419ae0419,Mo-Sa 08:00-20:00,Western Union,Q861042

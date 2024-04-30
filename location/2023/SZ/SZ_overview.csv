@@ -9,19 +9,19 @@ UNKNOWN,moneygram,PIGGS PEAK,1
 UNKNOWN,moneygram,BIG BEND,1
 UNKNOWN,moneygram,TSHANENI,1
 UNKNOWN,moneygram,SIMUNYE,1
-HHOHHOREGION,nandos_za,Ezulwini,1
-MANZINIREGION,nandos_za,Manzini,1
-MANZINIREGION,nandos_za,Matsapha,1
-HHOHHOREGION,nandos_za,Mbabane,1
-SWAZILAND,nissan_europe,Manzini,1
-HHOHHO,the_courier_guy,unknown,2
+HH,nandos_za,Ezulwini,1
+MA,nandos_za,Manzini,1
+MA,nandos_za,Matsapha,1
+HH,nandos_za,Mbabane,1
+MA,nissan_europe,Manzini,1
+HH,the_courier_guy,unknown,2
 UNKNOWN,the_courier_guy,unknown,3
-MANZINI,the_courier_guy,unknown,1
+MA,the_courier_guy,unknown,1
 UNKNOWN,tops_at_spar,Nongoma,1
 UNKNOWN,tops_at_spar,Jozini,1
 UNKNOWN,tops_at_spar,Kosi Bay,1
-HHOHHO,tops_at_spar,Malelane,1
-HHOHHO,tops_at_spar,Swaziland,1
+HH,tops_at_spar,Malelane,1
+HH,tops_at_spar,Swaziland,1
 UNKNOWN,tops_at_spar,Mbazwane,1
 UNKNOWN,totalenergies,Manzini,10
 UNKNOWN,totalenergies,Piggs Peak,3
@@ -35,6 +35,6 @@ UNKNOWN,totalenergies,MANZINI,4
 UNKNOWN,totalenergies,EZULWINI,2
 UNKNOWN,totalenergies,unknown,1
 UNKNOWN,totalenergies,Piggspeak,1
-HHOHHO,truworths,Malelene,2
+HH,truworths,Malelene,2
 UNKNOWN,truworths,Elukwatini,1
-MANZINI,truworths,Manzini,1
+MA,truworths,Manzini,1

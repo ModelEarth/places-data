@@ -1,5 +1,5 @@
 State,Place Name,City,Establishments
-ERBIL,avis,Erbil,2
+AR,avis,Erbil,2
 UNKNOWN,bmw_group,Erbil,1
 UNKNOWN,deloitte,Baghdad,1
 UNKNOWN,deloitte,Erbil,1
@@ -9,19 +9,19 @@ UNKNOWN,ecco,Erbil,2
 UNKNOWN,ecco,Baghdad,1
 UNKNOWN,ernst_young,Baghdad,1
 UNKNOWN,ernst_young,Erbil,1
-SALAHADDINGOVERNORATE,fedex,Tikrit Airbase,1
-DHIQAR,fedex,"Tallil Ab,Lsa Adder",1
-BASRAGOVERNORATE,fedex,Safwan,1
-ANBAR,fedex,"Q-West Ab,Fob Endurance",1
-NINAWA,fedex,"Mosul Ab,Lsa Diamondback",1
-MUHAFAZATKIRKUK,fedex,Kirkuk Airbase,1
-ARBIL,fedex,Erbil,1
-ANBAR,fedex,Camp Junction,1
-ANBAR,fedex,Camp Cook,1
-BASRAGOVERNORATE,fedex,Basrah,1
-BASRAGOVERNORATE,fedex,Baghdad,1
-MAYORALITYOFBAGHDAD,fedex,Baghdad City,2
-ANBAR,fedex,Al Asad Airbase,1
+SD,fedex,Tikrit Airbase,1
+DQ,fedex,"Tallil Ab,Lsa Adder",1
+BA,fedex,Safwan,1
+AN,fedex,"Q-West Ab,Fob Endurance",1
+MU,fedex,"Mosul Ab,Lsa Diamondback",1
+KI,fedex,Kirkuk Airbase,1
+AR,fedex,Erbil,1
+AN,fedex,Camp Junction,1
+AN,fedex,Camp Cook,1
+BA,fedex,Basrah,1
+BA,fedex,Baghdad,1
+BG,fedex,Baghdad City,2
+AN,fedex,Al Asad Airbase,1
 UNKNOWN,ford,أربيل,1
 UNKNOWN,ford,Erbil,2
 UNKNOWN,ford,السليمانية,1
@@ -84,49 +84,48 @@ UNKNOWN,visa,SULAYMANIA,10
 KRG,visa,SULAYMANIAYAH,1
 KRG,visa,SULAYMNIAYAH,1
 KRG,visa,SULAYMANIAH,2
-BAGHDAD,western_union,Baghdad,46
-BAGHDAD,western_union,Hay Aljameaa,1
-BAGHDAD,western_union,Al Mansour,3
-BAGHDAD,western_union,Al Karkh,2
-BAGHDAD,western_union,Al Qadisiyyah,2
-BASRA,western_union,Basra,10
-BASRA,western_union,Um Qasr,1
-BASRA,western_union,Um Qaser,1
-MAYSAN,western_union,Maysan,2
-MAYSAN,western_union,Amara,1
-ERBIL,western_union,Erbil,2
-ERBIL,western_union,Kurdistan,1
-ARBIL,western_union,Arbil,4
+BG,western_union,Baghdad,46
+BG,western_union,Hay Aljameaa,1
+BG,western_union,Al Mansour,3
+BG,western_union,Al Karkh,2
+BG,western_union,Al Qadisiyyah,2
+BA,western_union,Basra,10
+BA,western_union,Um Qasr,1
+BA,western_union,Um Qaser,1
+MA,western_union,Maysan,2
+MA,western_union,Amara,1
+AR,western_union,Erbil,2
+AR,western_union,Kurdistan,1
+AR,western_union,Arbil,4
 UNKNOWN,western_union,Arbil,1
-NINEVEH,western_union,Mosul,1
-DAHOUK,western_union,Dahouk,2
-KIRKUK,western_union,Kirkuk,4
-SULAYMANIYAH,western_union,Sulaymaniyah,6
-DHIQAR,western_union,Nasriya,2
-NAJAF,western_union,Najaf,8
-NAJAF,western_union,Al Ameer,1
-ALQADISIYYAH,western_union,Diwaniyah,2
-WASIT,western_union,Kut,3
-MUTHANNA,western_union,Samawa,1
-BABIL,western_union,Hilla,5
-BABIL,western_union,Babil,1
-BABIL,western_union,Hilah,1
-SALAHALDIN,western_union,Samarra,1
-WASIT,western_union,Al Aziziya,1
-BAGHDAD,western_union,Karada,4
-BAGHDAD,western_union,Zayona,1
-BAGHDAD,western_union,Jamela,1
-BABIL,western_union,Al Mussyab,1
-ALKARBALA,western_union,Karbalaa,1
-KARBALA,western_union,Al Abasia,1
-ALKARBALA,western_union,Karbala,1
-KARBALA,western_union,Hay Alnaqeeb,1
+NI,western_union,Mosul,1
+DA,western_union,Dahouk,2
+KI,western_union,Kirkuk,4
+SU,western_union,Sulaymaniyah,6
+DQ,western_union,Nasriya,2
+NA,western_union,Najaf,8
+NA,western_union,Al Ameer,1
+QA,western_union,Diwaniyah,2
+WA,western_union,Kut,3
+MU,western_union,Samawa,1
+BB,western_union,Hilla,5
+BB,western_union,Babil,1
+BB,western_union,Hilah,1
+SD,western_union,Samarra,1
+WA,western_union,Al Aziziya,1
+BG,western_union,Karada,4
+BG,western_union,Zayona,1
+BG,western_union,Jamela,1
+BB,western_union,Al Mussyab,1
+KA,western_union,Karbalaa,1
+KA,western_union,Al Abasia,1
+KA,western_union,Karbala,4
+KA,western_union,Hay Alnaqeeb,1
 UNKNOWN,western_union,Karbala,2
-KARBALA,western_union,Karbala,3
-KARBALA,western_union,Hay Alhussain,1
-WASIT,western_union,Al Suwair,1
-DIYALA,western_union,Baquba,1
-BABIL,western_union,Hay Shuber,1
-BAGHDAD,western_union,Shorja,1
-BAGHDAD,western_union,Al Harthiya,1
-BAGHDAD,western_union,Al Kadhimiya,1
+KA,western_union,Hay Alhussain,1
+WA,western_union,Al Suwair,1
+DI,western_union,Baquba,1
+BB,western_union,Hay Shuber,1
+BG,western_union,Shorja,1
+BG,western_union,Al Harthiya,1
+BG,western_union,Al Kadhimiya,1

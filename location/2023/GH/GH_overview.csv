@@ -1,26 +1,26 @@
 State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,2
 GL350284596,avis,Accra,1
-WESTERN,beer_store,unknown,1
+WP,beer_store,unknown,1
 UNKNOWN,bmw_group,Kumasi,1
 UNKNOWN,bmw_group,Takoradi,1
 UNKNOWN,ernst_young,Accra,1
-WESTERN,e_leclerc,CREVECOEUR LE GRAND,1
-GREATERACCRA,fedex,Accra,1
+WP,e_leclerc,CREVECOEUR LE GRAND,1
+AA,fedex,Accra,1
 UNKNOWN,ford,Accra,4
-GREATERACCRA,google_offices,unknown,1
-UNITEDSTATES,jll,New Jersey,1
-FLORIDA,jll,West Palm Beach,1
+AA,google_offices,unknown,1
+EP,jll,New Jersey,1
+OT,jll,West Palm Beach,1
 UNITEDKINGDOM,jll,London,3
 ASIAPACIFIC,jll,Singapore,2
 ASIAPACIFIC,jll,Korea,1
-UNITEDSTATES,jll,California,1
-WESTERN,jll,unknown,1
+EP,jll,California,1
+WP,jll,unknown,1
 WR,little_free_library,TAKORADLH,1
-WESTERN,louisa_coffee,unknown,8
+WP,louisa_coffee,unknown,8
 UNKNOWN,man_truck_and_bus,Accra Community 25,1
 UNKNOWN,marriott,Accra,1
-GREATERACCRAREGION,mercedes_benz,Accra,1
+AA,mercedes_benz,Accra,1
 UNKNOWN,moneygram,ACCRA,668
 UNKNOWN,moneygram,KUMASI,200
 UNKNOWN,moneygram,YEJI,1
@@ -205,91 +205,91 @@ UNKNOWN,moneygram,BOGOSO,1
 UNKNOWN,moneygram,BOLGA,1
 UNKNOWN,moneygram,DANSOMAN,1
 UNKNOWN,moneygram,KENYASE,1
-WESTERN,pepco,unknown,25
+WP,pepco,unknown,25
 BE,q8_italia,CHARLEROI,1
 MI,q8_italia,MILANO,1
 25,q8_italia,GOLMES,1
 VI,q8_italia,COLCERESA,2
 BA,q8_italia,BARI,1
 NA,q8_italia,NAPOLI,1
-WESTERN,sbarro,ISTANBUL ,1
-ASUNCIÓN,sbarro,ASUNCIÓN,1
-WESTERN,sbarro,TAMUNING 96911,1
-WESTERN,sbarro,Mexico City,1
+WP,sbarro,ISTANBUL ,1
+AH,sbarro,ASUNCIÓN,1
+WP,sbarro,TAMUNING 96911,1
+WP,sbarro,Mexico City,1
 UNKNOWN,scania,Tema,1
-GHANA,shell,Konongo,1
-GHANA,shell,Bomfa,1
-GHANA,shell,Kumasi,46
-GHANA,shell,Unknown,7
-GHANA,shell,Fumesua,1
-GHANA,shell,Akim Akoase,1
-GHANA,shell,Nkawkaw,2
-GHANA,shell,Tema,18
-GHANA,shell,Anwiankwanta,1
-GHANA,shell,Ashanti,1
-GHANA,shell,Accra,59
-GHANA,shell,Madina,1
-GHANA,shell,Kwabenya,1
-GHANA,shell,Teshie,1
-GHANA,shell,Dormaa Ahenkro,1
-GHANA,shell,Goaso,1
-GHANA,shell,Kukuom,1
-GHANA,shell,Sefwi Wiawso,1
-GHANA,shell,Bibiani,1
-GHANA,shell,Sunyani,3
-GHANA,shell,Kpandu,1
-GHANA,shell,Nkonya,1
-GHANA,shell,Hohoe,2
-GHANA,shell,Ho,1
-GHANA,shell,Asikuma,1
-GHANA,shell,Atimpoku,1
-GHANA,shell,Akatsi,2
-GHANA,shell,Koforidua,6
-GHANA,shell,Suhum,1
-GHANA,shell,Denu,1
-GHANA,shell,Aflao,1
-GHANA,shell,Afienya Mataheko,1
-GHANA,shell,Keta,1
-GHANA,shell,Nsawam,2
-GHANA,shell,Nsawam Agoagyiri,1
-GHANA,shell,Bolgatanga,2
-GHANA,shell,Pusu Namongo,1
-GHANA,shell,Yendi,1
-GHANA,shell,Tamale,8
-GHANA,shell,Savelugu,1
-GHANA,shell,Kintampo,1
-GHANA,shell,Wa,1
-GHANA,shell,Nadowli,1
-GHANA,shell,Techiman,3
-GHANA,shell,Akomadan,1
-GHANA,shell,Hamile,1
-GHANA,shell,unknown,2
-GHANA,shell,Brofuyedur,1
-GHANA,shell,Wassa Akropong,1
-GHANA,shell,Finaso,1
-GHANA,shell,Obuasi,1
-GHANA,shell,Bogoso,1
-GHANA,shell,Prestea,1
-GHANA,shell,Abuakwa-Kumasi,1
-GHANA,shell,Ntensere,1
-GHANA,shell,Tarkwa,1
-GHANA,shell,Tarkwah,1
-GHANA,shell,Takoradi,12
-GHANA,shell,Komenda,1
-GHANA,shell,Cape Coast,2
-GHANA,shell,Elmina,1
-GHANA,shell,Central Region,1
-GHANA,shell,Mankessim,1
-GHANA,shell,Assin Manso,1
-GHANA,shell,Assin Fosu,1
-GHANA,shell,Elubo,1
-GHANA,shell,Swedru,1
-GHANA,shell,Akim Oda,2
-GHANA,shell,Gomoa Okyereko,1
-GHANA,shell,Kasoa,4
-GHANA,shell,Nungua-Tema Beach Road,1
-WESTERN,swarco_e_connect,unknown,4
-WESTERN,tier,unknown,1
+SV,shell,Konongo,1
+SV,shell,Bomfa,1
+SV,shell,Kumasi,46
+SV,shell,Unknown,7
+SV,shell,Fumesua,1
+SV,shell,Akim Akoase,1
+SV,shell,Nkawkaw,2
+SV,shell,Tema,18
+SV,shell,Anwiankwanta,1
+SV,shell,Ashanti,1
+SV,shell,Accra,59
+SV,shell,Madina,1
+SV,shell,Kwabenya,1
+SV,shell,Teshie,1
+SV,shell,Dormaa Ahenkro,1
+SV,shell,Goaso,1
+SV,shell,Kukuom,1
+SV,shell,Sefwi Wiawso,1
+SV,shell,Bibiani,1
+SV,shell,Sunyani,3
+SV,shell,Kpandu,1
+SV,shell,Nkonya,1
+SV,shell,Hohoe,2
+SV,shell,Ho,1
+SV,shell,Asikuma,1
+SV,shell,Atimpoku,1
+SV,shell,Akatsi,2
+SV,shell,Koforidua,6
+SV,shell,Suhum,1
+SV,shell,Denu,1
+SV,shell,Aflao,1
+SV,shell,Afienya Mataheko,1
+SV,shell,Keta,1
+SV,shell,Nsawam,2
+SV,shell,Nsawam Agoagyiri,1
+SV,shell,Bolgatanga,2
+SV,shell,Pusu Namongo,1
+SV,shell,Yendi,1
+SV,shell,Tamale,8
+SV,shell,Savelugu,1
+SV,shell,Kintampo,1
+SV,shell,Wa,1
+SV,shell,Nadowli,1
+SV,shell,Techiman,3
+SV,shell,Akomadan,1
+SV,shell,Hamile,1
+SV,shell,unknown,2
+SV,shell,Brofuyedur,1
+SV,shell,Wassa Akropong,1
+SV,shell,Finaso,1
+SV,shell,Obuasi,1
+SV,shell,Bogoso,1
+SV,shell,Prestea,1
+SV,shell,Abuakwa-Kumasi,1
+SV,shell,Ntensere,1
+SV,shell,Tarkwa,1
+SV,shell,Tarkwah,1
+SV,shell,Takoradi,12
+SV,shell,Komenda,1
+SV,shell,Cape Coast,2
+SV,shell,Elmina,1
+SV,shell,Central Region,1
+SV,shell,Mankessim,1
+SV,shell,Assin Manso,1
+SV,shell,Assin Fosu,1
+SV,shell,Elubo,1
+SV,shell,Swedru,1
+SV,shell,Akim Oda,2
+SV,shell,Gomoa Okyereko,1
+SV,shell,Kasoa,4
+SV,shell,Nungua-Tema Beach Road,1
+WP,swarco_e_connect,unknown,4
+WP,tier,unknown,1
 UNKNOWN,totalenergies,Accra,38
 UNKNOWN,totalenergies,ACCRA,82
 UNKNOWN,totalenergies,WA,14
@@ -408,12 +408,11 @@ UNKNOWN,totalenergies,Cantoments Rd,1
 UNKNOWN,totalenergies,Dansoman,1
 UNKNOWN,totalenergies,Darkuman,1
 UNKNOWN,totalenergies,DAWHENYA,1
-GREATERACCRA,visa,TEMA,2
+AA,visa,TEMA,9
 NA,visa,TAKORADI,2
 UNKNOWN,visa,TAKORADI,11
-WESTERN,visa,TAKORADI,2
+WP,visa,TAKORADI,3
 UNKNOWN,visa,"TAMAKLOE HOUSE, 45 RING ROAD INDUSTRIAL ESTATES,SOUTH EXTENSION,ACCRA",1
-WESTERNREGION,visa,TAKORADI,1
 UNKNOWN,visa,ABOADZE,1
 UNKNOWN,visa,CAPE COAST,9
 UNKNOWN,visa,C. COAST,1
@@ -422,63 +421,54 @@ UNKNOWN,visa,UNIVERSITY OF CAPE COAST OLD SITE,1
 UNKNOWN,visa,WINNEBA,1
 UNKNOWN,visa,AIRPORT CITY,2
 UNKNOWN,visa,ACCRA,121
-GREATERACCRA,visa,ACCRA,10
+AA,visa,ACCRA,49
 UNKNOWN,visa,KASOA,1
 NA,visa,ACCRA,28
-GTACCRA,visa,ACCRA,20
 UNKNOWN,visa,EASTERN REGION,1
-GTACCRA,visa,SPINTEX,1
-GREATERACCRAREGION,visa,ACCRA,19
-GTACCRA,visa,"ACCRA,",1
+AA,visa,SPINTEX,1
+AA,visa,"ACCRA,",1
 UNKNOWN,visa,GREATER ACCRA,6
-GTACCRA,visa,ADABRAKA,1
-GTACCRA,visa,DANSOMAN,1
+AA,visa,ADABRAKA,1
+AA,visa,DANSOMAN,1
 UNKNOWN,visa,GREATER ACCRA - LABONE,1
 UNKNOWN,visa,GREATER ACCRA - TETTEH QUASHI,1
-GTACCRA,visa,KANESHIE,1
-BRONGAHAFA,visa,AIRPORT CITY,1
-GTACCRA,visa,AIRPORT CITY,1
-ASHANTI,visa,AIRPORT CITY,1
-GHANA,visa,ACCRA,1
-ASHANTI,visa,ACCRA,1
-GREATERACCRA,visa,AIRPORT CITY,2
-GREATERACCRA,visa,AIRPORT CITY ACCRA,1
-GTACCRA,visa,ABEKA,1
-GREATERACCRAREGION,visa,TEMA,3
-WESTERNREGION,visa,TARKWA,4
+AA,visa,KANESHIE,1
+AF,visa,AIRPORT CITY,1
+AA,visa,AIRPORT CITY,3
+AH,visa,AIRPORT CITY,1
+SV,visa,ACCRA,1
+AH,visa,ACCRA,1
+AA,visa,AIRPORT CITY ACCRA,1
+AA,visa,ABEKA,1
+WP,visa,TARKWA,6
 UNKNOWN,visa,TEMA,17
 UNKNOWN,visa,GREATER ACCRA- EAST LEGON,1
-EASTLEGON,visa,A&C MALL SHOPPING MALL,1
+EP,visa,A&C MALL SHOPPING MALL,1
 UNKNOWN,visa,UNIVERSITY OF GHANA LEGON VOLTA HALL,1
-GTACCRA,visa,TEMA,4
 UNKNOWN,visa,TEMA COMMUNITY 1,1
 UNKNOWN,visa,TARKWA,5
-WESTERN,visa,TARKWA,1
-GTACCRA,visa,PRAMPRAM,1
-WESTERNREGION,visa,WASSA,1
-WESTERREGION,visa,TARKWA,1
-WESTERNREGION,visa,BIBIANI,1
-GTACCRA,visa,DODOWA,1
+AA,visa,PRAMPRAM,1
+WP,visa,WASSA,1
+WP,visa,BIBIANI,1
+AA,visa,DODOWA,1
 UNKNOWN,visa,"TETTEH QUARSHIE,ACCRA MALL",1
-EASTERNREGION,visa,KOFORIDUA,2
-EASTERN,visa,KOFORIDUA,1
+EP,visa,KOFORIDUA,3
 UNKNOWN,visa,KOFORIDUA,1
-EASTERNREGION,visa,SOMANYA,1
-ASHANTIREGION,visa,KUMASI,8
+EP,visa,SOMANYA,1
+AH,visa,KUMASI,11
 UNKNOWN,visa,HO,2
-VOLTAREGION,visa,HO,1
-CENTRALREGION,visa,KASOA,1
+TV,visa,HO,1
+CP,visa,KASOA,1
 NA,visa,KUMASI,8
-ASHANTI,visa,BIBIANI,1
+AH,visa,BIBIANI,1
 UNKNOWN,visa,BRONG AHAFO,4
 UNKNOWN,visa,KUMASI ASHANTI REGION,1
 UNKNOWN,visa,KUMASI,22
 UNKNOWN,visa,"GOLDEN TULIP HOTEL,ACCRA",1
 UNKNOWN,visa,"PLOT NO.IND/A23/1,HEAVY INDUSTRIAL AREA,TEMA",1
-ASHANTI,visa,KUMASI,3
 UNKNOWN,visa,"TARKWA, WESTERN REGION",1
-GREATERACCRA,visa,WEIJA,1
-GREATERACCRA,visa,ADENTAN,1
+AA,visa,WEIJA,1
+AA,visa,ADENTAN,1
 UNKNOWN,visa,SUNYANI,1
 UNKNOWN,visa,TECHIMAN,2
 UNKNOWN,visa,KIA AIRPORT ARIVAL,1
@@ -493,253 +483,250 @@ UNKNOWN,visa,NEAR AHOJO ROUNDABOUT,1
 UNKNOWN,visa,PRAMPRAM,1
 UNKNOWN,visa,"PLOT 53A, TARKWA MARKO,SUAME",1
 UNKNOWN,visa,OBUASI,2
-BRONGAHAFOREGION,visa,SUNYANI,1
-NORTHERNREGION,visa,TAMALE,3
+AF,visa,SUNYANI,1
+NP,visa,TAMALE,3
 UNKNOWN,visa,"32 KAKATSOFA STREET,KANESHIE-ACCRA",1
 UNKNOWN,visa,"18 AYIKU LANE,SPINTEX ROAD",1
 UNKNOWN,visa,TAMALE HOSPITAL,1
 UNKNOWN,visa,TAMALE,8
 UNKNOWN,visa,FREE ZONE,1
-GREATERACCRA,western_union,Accra,427
-UPPEREAST,western_union,Tumu,1
-UPPERWEST,western_union,Wa,10
-NORTHERN,western_union,Wa,1
-UPPERWEST,western_union,Upper West,1
-NORTHERN,western_union,Lawra,1
-UPPERWEST,western_union,Nandom,2
-WESTERN,western_union,Prestea,1
-WESTERN,western_union,Samreboi,1
-WESTERN,western_union,Tarkwa,8
-WESTERN,western_union,Kumasi,1
-ASHANTI,western_union,Tarkwa,1
-WESTERN,western_union,Takoradi,35
-WESTERN,western_union,Bogoso,1
-CENTRAL,western_union,Agona Nkwanta,1
-VOLTA,western_union,Ho,13
+AA,western_union,Accra,428
+UE,western_union,Tumu,1
+UW,western_union,Wa,10
+NP,western_union,Wa,1
+UW,western_union,Upper West,1
+NP,western_union,Lawra,1
+UW,western_union,Nandom,2
+WP,western_union,Prestea,1
+WP,western_union,Samreboi,1
+WP,western_union,Tarkwa,8
+WP,western_union,Kumasi,1
+AH,western_union,Tarkwa,1
+WP,western_union,Takoradi,35
+WP,western_union,Bogoso,1
+CP,western_union,Agona Nkwanta,1
+TV,western_union,Ho,13
 UNKNOWN,western_union,Dabala,1
-GREATERACCRA,western_union,Ashaiman,3
-GREATERACCRA,western_union,Ashiaman,3
-GREATERACCRA,western_union,Tema,49
-GREATERACCRA,western_union,Nungua,2
-CENTRAL,western_union,Asikuma,1
-GREATERACCRA,western_union,Miotso,1
-VOLTA,western_union,Juapong,2
-EASTERN,western_union,Akuse,1
-VOLTA,western_union,Kpeve,1
-GREATERACCRA,western_union,Kpone Katamanso,1
-VOLTA,western_union,Sogakope,4
-VOLTA,western_union,Akatsi,2
-VOLTA,western_union,Abor,1
-GREATERACCRA,western_union,Ada,1
-VOLTA,western_union,Aflao,5
-VOLTA,western_union,Dzodze,2
-VOLTA,western_union,Keta,1
-VOLTA,western_union,Denu,2
+AA,western_union,Ashaiman,3
+AA,western_union,Ashiaman,3
+AA,western_union,Tema,49
+AA,western_union,Nungua,2
+CP,western_union,Asikuma,1
+AA,western_union,Miotso,1
+TV,western_union,Juapong,2
+EP,western_union,Akuse,1
+TV,western_union,Kpeve,1
+AA,western_union,Kpone Katamanso,1
+TV,western_union,Sogakope,4
+TV,western_union,Akatsi,2
+TV,western_union,Abor,1
+AA,western_union,Ada,1
+TV,western_union,Aflao,5
+TV,western_union,Dzodze,2
+TV,western_union,Keta,1
+TV,western_union,Denu,2
 SERBIA,western_union,Kragujevac,1
 SERBIA,western_union,Beograd,1
-BRONGAHAFO,western_union,Sunyani,17
-EASTERN,western_union,Donkorkrom,1
-BRONGAHAFO,western_union,Jema,1
-BRONGAHAFO,western_union,Sampa,2
-BRONGAHAFO,western_union,Atebubu,1
-BONOEAST,western_union,Atebubu,2
-BONOEAST,western_union,Amantin Atebubu,1
-BONOEAST,western_union,Kintampo,1
-BRONGAHAFO,western_union,Kintampo,1
-BRONGAHAFO,western_union,Wenchi,2
-EASTERN,western_union,Somanya,2
-EASTERN,western_union,Akosombo,2
-EASTERN,western_union,Akropong Akwapim,1
-GREATERACCRA,western_union,Teshie Nungua,2
-EASTERN,western_union,Mampong Akuapem,1
-EASTERN,western_union,Mampong Akwapim,1
-BRONGAHAFO,western_union,Brong Ahafo,5
-BONOEAST,western_union,Techiman,8
-BRONGAHAFO,western_union,Nkoranza,3
-BRONGAHAFO,western_union,Techiman,8
-BRONGAHAFO,western_union,Drobo,2
-BONOEAST,western_union,Tarkwa,1
-EASTERN,western_union,Koforidua,21
-EASTERN,western_union,Begoro,2
-ASHANTI,western_union,Ejura,2
-GREATERACCRA,western_union,Teshie,1
-GREATERACCRA,western_union,Oyarifa,1
-GREATERACCRA,western_union,Madina,1
-BONOEAST,western_union,Koforidua,1
-EASTERN,western_union,New Tafo,1
-EASTERN,western_union,New Tafo Akyem,1
-GREATERACCRA,western_union,Accra North,1
-BRONGAHAFO,western_union,Akumadan,1
+AF,western_union,Sunyani,17
+EP,western_union,Donkorkrom,1
+AF,western_union,Jema,1
+AF,western_union,Sampa,2
+AF,western_union,Atebubu,1
+BE,western_union,Atebubu,2
+BE,western_union,Amantin Atebubu,1
+BE,western_union,Kintampo,1
+AF,western_union,Kintampo,1
+AF,western_union,Wenchi,2
+EP,western_union,Somanya,2
+EP,western_union,Akosombo,2
+EP,western_union,Akropong Akwapim,1
+AA,western_union,Teshie Nungua,2
+EP,western_union,Mampong Akuapem,1
+EP,western_union,Mampong Akwapim,1
+AF,western_union,Brong Ahafo,5
+BE,western_union,Techiman,8
+AF,western_union,Nkoranza,3
+AF,western_union,Techiman,8
+AF,western_union,Drobo,2
+BE,western_union,Tarkwa,1
+EP,western_union,Koforidua,21
+EP,western_union,Begoro,2
+AH,western_union,Ejura,2
+AA,western_union,Teshie,1
+AA,western_union,Oyarifa,1
+AA,western_union,Madina,1
+BE,western_union,Koforidua,1
+EP,western_union,New Tafo,1
+EP,western_union,New Tafo Akyem,1
+AA,western_union,Accra North,1
+AF,western_union,Akumadan,1
 UNKNOWN,western_union,Accra,2
-GREATERACCRA,western_union,Lapaz,1
-EASTERN,western_union,Old Tafo,1
-EASTERN,western_union,Kukurantumi,1
-GREATERACCRA,western_union,Kwabenya,1
-BONOEAST,western_union,Berekum,1
-BRONGAHAFO,western_union,Berekum,3
-AHAFO,western_union,Berekum,1
+AA,western_union,Lapaz,1
+EP,western_union,Old Tafo,1
+EP,western_union,Kukurantumi,1
+AA,western_union,Kwabenya,1
+BE,western_union,Berekum,1
+AF,western_union,Berekum,4
 UNKNOWN,western_union,Berekum,1
-BONOEAST,western_union,Brekum,1
-ACCRA,western_union,Accra,1
-GHANA,western_union,Accra,1
-GREATERACCRA,western_union,Achimota,1
-EASTERN,western_union,Anyinam,1
-EASTERN,western_union,Abetifi,1
-ASHANTI,western_union,Akumadan,1
-GREATERACCRA,western_union,Dansoman,1
-EASTERN,western_union,Nsawam,3
-EASTERN,western_union,Asiakwa,2
+BE,western_union,Brekum,1
+SV,western_union,Accra,1
+AA,western_union,Achimota,1
+EP,western_union,Anyinam,1
+EP,western_union,Abetifi,1
+AH,western_union,Akumadan,1
+AA,western_union,Dansoman,1
+EP,western_union,Nsawam,3
+EP,western_union,Asiakwa,2
 UNKNOWN,western_union,Sege,1
-EASTERN,western_union,Mpraeso,1
-GREATERACCRA,western_union,Ablekuma,1
-BRONGAHAFO,western_union,Dormaa Ahenkro,1
-EASTERN,western_union,Kwabeng,1
-EASTERN,western_union,Suhum,2
-CENTRAL,western_union,Kasoa Nyanyano,1
-CENTRAL,western_union,Kasoa,13
-ASHANTI,western_union,Mampong,2
-EASTERN,western_union,Nkawkaw,5
-EASTERN,western_union,Kibi,2
-BONOEAST,western_union,Sunyani,9
-BONOEAST,western_union,Sunyani B/a,1
-BONOEAST,western_union,Dormaa Ahenkro,1
-GREATERACCRA,western_union,Kasoa,1
-CENTRAL,western_union,Cape Coast,27
-CENTRAL,western_union,Accra,1
-WESTERN,western_union,Kasoa,1
-CENTRAL,western_union,Senya Beraku,1
-EASTERN,western_union,Abomosu,1
-ASHANTI,western_union,Agogo,1
-CENTRAL,western_union,Awutu - Ofaakor,1
-ASHANTI,western_union,Ashanti,1
-BRONGAHAFO,western_union,Odumase,1
-GREATERACCRA,western_union,Adjen Kotoku,1
-EASTERN,western_union,Adjen Kotoku,1
-ASHANTI,western_union,Agona Ashanti,1
-ASHANTI,western_union,Juansa,1
-ASHANTI,western_union,Juaben,2
-BRONGAHAFO,western_union,Duayaw Nkwanta,1
-EASTERN,western_union,New Abirem,2
-ASHANTI,western_union,Kumasi,148
-ASHANTI,western_union,Effiduase,1
-CENTRAL,western_union,Senya Breku,1
-EASTERN,western_union,Asamankese,2
-EASTERN,western_union,Asamankesse,1
-BRONGAHAFO,western_union,Bechem,1
-CENTRAL,western_union,Winneba,4
-ASHANTI,western_union,Juaso,1
-CENTRAL,western_union,Kojo Beedu,1
-ASHANTI,western_union,New Offinso,1
-CENTRAL,western_union,Pomadze,1
-ASHANTI,western_union,Konongo,4
-WESTERN,western_union,Kade,1
-EASTERN,western_union,Kade,1
-CENTRAL,western_union,Agona Swedru,4
-CENTRAL,western_union,Swedru,1
-ASHANTI,western_union,Tepa,2
-ASHANTI,western_union,Tafo,1
-ASHANTI,western_union,Ejisu,4
-BRONGAHAFO,western_union,Hwidiem,1
-BRONGAHAFO,western_union,Kenyasi,1
-ASHANTI,western_union,Kenyasi,1
-ASHANTI,western_union,Panrono Kumasi,1
-ASHANTI,western_union,"Magazine,kumasi",1
-ASHANTI,western_union,Old Tafo Ashanti,1
-ASHANTI,western_union,Kronum,1
-BRONGAHAFO,western_union,Mim,1
-BRONGAHAFO,western_union,Goaso,1
-ASHANTI,western_union,Suame,2
-ASHANTI,western_union,Kunsu,1
-ASHANTI,western_union,Kumasi Aboabo,1
-ASHANTI,western_union,Asawasi,1
-ASHANTI,western_union,Ayeduase,1
-ASHANTI,western_union,Abrepo Bohyen,1
-ASHANTI,western_union,Bohyen,1
-ASHANTI,western_union,Offinso,1
-ASHANTI,western_union,Nhyiaeso,1
-ASHANTI,western_union,Bantama,1
-ASHANTI,western_union,Sofoline,1
-ASHANTI,western_union,Ofoase,1
-ASHANTI,western_union,Abuakwa,1
-ASHANTI,western_union,"Ahinsan,kumasi",1
-AHAFO,western_union,Goaso,1
-BRONGAHAFO,western_union,Gawso,1
-AHAFO,western_union,Gaoso,1
-EASTERN,western_union,Akim Oda,2
-CENTRAL,western_union,Agona Nyakrom,1
-ASHANTI,western_union,Kejetia,1
-CENTRAL,western_union,Mankessim,2
-CENTRAL,western_union,Breman Asikuma,1
-CENTRAL,western_union,Ajumako,1
-BRONGAHAFO,western_union,Sankore,1
-CENTRAL,western_union,Abura Dunkwa,2
-ASHANTI,western_union,New Edubiase,2
-CENTRAL,western_union,New Kotokuraba Market,1
-BRONGAHAFO,western_union,Kwapong,1
-CENTRAL,western_union,Assin Fosu,2
-CENTRAL,western_union,Assin Foso,1
-WESTERNNORTH,western_union,Sefwi Asawinso,1
-ASHANTI,western_union,Obuasi,4
-WESTERN,western_union,Bibiani,1
-WESTERN,western_union,Juaboso,1
-CENTRAL,western_union,Saltpond,1
-CENTRAL,western_union,Ankaful,1
-BRONGAHAFO,western_union,Elluokrom,1
-ASHANTI,western_union,Bekwai,2
-WESTERN,western_union,Sefwi Bekwai,2
-WESTERN,western_union,Dadieso,1
-CENTRAL,western_union,Elmina,3
-WESTERN,western_union,Sekondi,2
-NORTHERN,western_union,Takoradi,1
-EASTERN,western_union,Dunkwa,1
-CENTRAL,western_union,Dunkwa On Offin,1
-WESTERN,western_union,Enchi,2
-WESTERN,western_union,Sefwi Wiawso,2
-WESTERN,western_union,Amanful,1
-CENTRAL,western_union,Dunkwan-on-offin,1
-CENTRAL,western_union,Twifo Praso,1
-ASHANTI,western_union,Sefwi Bekwai,1
-WESTERN,western_union,Sefwi Dwenase,1
-CENTRAL,western_union,Komenda,1
-WESTERNNORTH,western_union,Sefwi Dweanease,1
-WESTERNNORTH,western_union,Sefwi Bodi,1
-VOLTA,western_union,Kete Krachi,1
-WESTERN,western_union,Eikwe,1
-GREATERACCRA,western_union,Esiama,1
-WESTERN,western_union,Esiama,1
-WESTERN,western_union,"Elubo, W/r",1
-WESTERN,western_union,Elubo,1
-WESTERN,western_union,Asankragua,1
-WESTERN,western_union,Asankragua High Street,1
-WESTERN,western_union,Axim,1
-WESTERN,western_union,Agona Amenfi,1
-WESTERN,western_union,Agona Nkwanta,1
-WESTERN,western_union,Half Assini,1
-NORTHERN,western_union,Buipe,2
-VOLTA,western_union,Volta Region,1
-NORTHERN,western_union,Damango,1
-BRONGAHAFO,western_union,Damango,1
-SAVANNAH,western_union,Damongo,1
-BRONGAHAFO,western_union,Yeji,1
-VOLTA,western_union,Nkwanta,2
-NORTHERN,western_union,Salaga,2
+EP,western_union,Mpraeso,1
+AA,western_union,Ablekuma,1
+AF,western_union,Dormaa Ahenkro,1
+EP,western_union,Kwabeng,1
+EP,western_union,Suhum,2
+CP,western_union,Kasoa Nyanyano,1
+CP,western_union,Kasoa,13
+AH,western_union,Mampong,2
+EP,western_union,Nkawkaw,5
+EP,western_union,Kibi,2
+BE,western_union,Sunyani,9
+BE,western_union,Sunyani B/a,1
+BE,western_union,Dormaa Ahenkro,1
+AA,western_union,Kasoa,1
+CP,western_union,Cape Coast,27
+CP,western_union,Accra,1
+WP,western_union,Kasoa,1
+CP,western_union,Senya Beraku,1
+EP,western_union,Abomosu,1
+AH,western_union,Agogo,1
+CP,western_union,Awutu - Ofaakor,1
+AH,western_union,Ashanti,1
+AF,western_union,Odumase,1
+AA,western_union,Adjen Kotoku,1
+EP,western_union,Adjen Kotoku,1
+AH,western_union,Agona Ashanti,1
+AH,western_union,Juansa,1
+AH,western_union,Juaben,2
+AF,western_union,Duayaw Nkwanta,1
+EP,western_union,New Abirem,2
+AH,western_union,Kumasi,148
+AH,western_union,Effiduase,1
+CP,western_union,Senya Breku,1
+EP,western_union,Asamankese,2
+EP,western_union,Asamankesse,1
+AF,western_union,Bechem,1
+CP,western_union,Winneba,4
+AH,western_union,Juaso,1
+CP,western_union,Kojo Beedu,1
+AH,western_union,New Offinso,1
+CP,western_union,Pomadze,1
+AH,western_union,Konongo,4
+WP,western_union,Kade,1
+EP,western_union,Kade,1
+CP,western_union,Agona Swedru,4
+CP,western_union,Swedru,1
+AH,western_union,Tepa,2
+AH,western_union,Tafo,1
+AH,western_union,Ejisu,4
+AF,western_union,Hwidiem,1
+AF,western_union,Kenyasi,1
+AH,western_union,Kenyasi,1
+AH,western_union,Panrono Kumasi,1
+AH,western_union,"Magazine,kumasi",1
+AH,western_union,Old Tafo Ashanti,1
+AH,western_union,Kronum,1
+AF,western_union,Mim,1
+AF,western_union,Goaso,2
+AH,western_union,Suame,2
+AH,western_union,Kunsu,1
+AH,western_union,Kumasi Aboabo,1
+AH,western_union,Asawasi,1
+AH,western_union,Ayeduase,1
+AH,western_union,Abrepo Bohyen,1
+AH,western_union,Bohyen,1
+AH,western_union,Offinso,1
+AH,western_union,Nhyiaeso,1
+AH,western_union,Bantama,1
+AH,western_union,Sofoline,1
+AH,western_union,Ofoase,1
+AH,western_union,Abuakwa,1
+AH,western_union,"Ahinsan,kumasi",1
+AF,western_union,Gawso,1
+AF,western_union,Gaoso,1
+EP,western_union,Akim Oda,2
+CP,western_union,Agona Nyakrom,1
+AH,western_union,Kejetia,1
+CP,western_union,Mankessim,2
+CP,western_union,Breman Asikuma,1
+CP,western_union,Ajumako,1
+AF,western_union,Sankore,1
+CP,western_union,Abura Dunkwa,2
+AH,western_union,New Edubiase,2
+CP,western_union,New Kotokuraba Market,1
+AF,western_union,Kwapong,1
+CP,western_union,Assin Fosu,2
+CP,western_union,Assin Foso,1
+WN,western_union,Sefwi Asawinso,1
+AH,western_union,Obuasi,4
+WP,western_union,Bibiani,1
+WP,western_union,Juaboso,1
+CP,western_union,Saltpond,1
+CP,western_union,Ankaful,1
+AF,western_union,Elluokrom,1
+AH,western_union,Bekwai,2
+WP,western_union,Sefwi Bekwai,2
+WP,western_union,Dadieso,1
+CP,western_union,Elmina,3
+WP,western_union,Sekondi,2
+NP,western_union,Takoradi,1
+EP,western_union,Dunkwa,1
+CP,western_union,Dunkwa On Offin,1
+WP,western_union,Enchi,2
+WP,western_union,Sefwi Wiawso,2
+WP,western_union,Amanful,1
+CP,western_union,Dunkwan-on-offin,1
+CP,western_union,Twifo Praso,1
+AH,western_union,Sefwi Bekwai,1
+WP,western_union,Sefwi Dwenase,1
+CP,western_union,Komenda,1
+WN,western_union,Sefwi Dweanease,1
+WN,western_union,Sefwi Bodi,1
+TV,western_union,Kete Krachi,1
+WP,western_union,Eikwe,1
+AA,western_union,Esiama,1
+WP,western_union,Esiama,1
+WP,western_union,"Elubo, W/r",1
+WP,western_union,Elubo,1
+WP,western_union,Asankragua,1
+WP,western_union,Asankragua High Street,1
+WP,western_union,Axim,1
+WP,western_union,Agona Amenfi,1
+WP,western_union,Agona Nkwanta,1
+WP,western_union,Half Assini,1
+NP,western_union,Buipe,2
+TV,western_union,Volta Region,1
+NP,western_union,Damango,1
+AF,western_union,Damango,1
+SV,western_union,Damongo,1
+AF,western_union,Yeji,1
+TV,western_union,Nkwanta,2
+NP,western_union,Salaga,2
 OTI,western_union,Kpassa,1
-NORTHERN,western_union,Tamale,31
-NORTHERN,western_union,Bimbilla,1
-NORTHEAST,western_union,Walewale,1
-NORTHERN,western_union,"Kaladan, Tamale",1
-UPPEREAST,western_union,Adjacent Health Ser Premises,1
-NORTHERN,western_union,Navrongo,1
-UPPEREAST,western_union,Navrongo,2
+NP,western_union,Tamale,31
+NP,western_union,Bimbilla,1
+NE,western_union,Walewale,1
+NP,western_union,"Kaladan, Tamale",1
+UE,western_union,Adjacent Health Ser Premises,1
+NP,western_union,Navrongo,1
+UE,western_union,Navrongo,2
 UNKNOWN,western_union,Navrongo,1
-NORTHERN,western_union,Saboba,1
-UPPEREAST,western_union,Bolgatanga,10
-NORTHERN,western_union,Bolgatanga,1
-UPPEREAST,western_union,Bolga,2
-UPPEREAST,western_union,Ghana,1
-NORTHERN,western_union,Yendi,2
-UPPEREAST,western_union,Nalerigu,1
-NORTHEAST,western_union,Nalerigu,1
-UPPEREAST,western_union,Zebilla,2
-UPPEREAST,western_union,Bawku,2
-NORTHERN,western_union,Bawku,1
+NP,western_union,Saboba,1
+UE,western_union,Bolgatanga,10
+NP,western_union,Bolgatanga,1
+UE,western_union,Bolga,2
+UE,western_union,Ghana,1
+NP,western_union,Yendi,2
+UE,western_union,Nalerigu,1
+NE,western_union,Nalerigu,1
+UE,western_union,Zebilla,2
+UE,western_union,Bawku,2
+NP,western_union,Bawku,1

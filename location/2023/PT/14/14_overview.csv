@@ -1,2 +1,80 @@
 City,Place Name,Zipcode,Name
+Entroncamento,aldi_nord_pt,,unknown,ALDI Entroncamento
+Almeirim,aldi_nord_pt,,unknown,ALDI Almeirim
+Santarém,aldi_nord_pt,,unknown,ALDI Santarém
+Fátima,aldi_nord_pt,,unknown,ALDI Fátima
+Torres Novas,aldi_nord_pt,,unknown,ALDI Torres Novas
+Samora Correia,aldi_nord_pt,,unknown,ALDI Porto Alto
+Ourém,aldi_nord_pt,,unknown,ALDI Ourém
+Abrantes,aldi_nord_pt,,unknown,ALDI Abrantes
+Tomar,aldi_nord_pt,,unknown,ALDI Tomar
+Santo Tirso,auchan_pt,Rua das Rãs Santo Tirso Santo Tirso 4780-219 Portugal,unknown,Gasolineira S Tirso
+Santo Tirso,auchan_pt,Rua das Rãs Santo Tirso Santo Tirso 4780-536 Portugal,unknown,Auchan Santo Tirso
+Queluz,auchan_pt,Rua Penha de França nº 118C Queluz Sintra 1170-307 Portugal,unknown,My Auchan Penha de França
+Queluz,auchan_pt,Rua Dom Pedro IV nº 35 Queluz Sintra 2745-201 Portugal,unknown,My Auchan D.Pedro IV - Queluz
+Mem Martins,auchan_pt,Rua Francisco Lyon de Castro Mem Martins Sintra 2725-397 Portugal,unknown,Auchan Sintra
+Torres Novas,audi,Zona Industrial de Torres Novas Zona Industrial de Torres Novas 2350-483 Torres Novas,unknown,Litocar ARAL
+Santarém,audi,E.N.114 Km 738 2005-002 Santarém,unknown,Sportejo
+Santarem,avis,,unknown,Avis Portugal Santarem
+Torres Novas,continente_pt,,unknown,Continente Torres Novas
+Rio Maior,continente_pt,,unknown,Continente Modelo Rio Maior
+Santarém,continente_pt,,unknown,Continente Santarém
+Almeirim,continente_pt,,unknown,Continente Modelo Almeirim
+Ourém,continente_pt,,unknown,Continente Modelo Ourém
+Samora Correia,continente_pt,,unknown,Continente Modelo Porto Alto
+Fátima,continente_pt,,unknown,Continente Bom Dia Fátima
+Entroncamento,continente_pt,,unknown,Continente Bom Dia Entroncamento
+Tomar,continente_pt,,unknown,Continente Modelo Tomar
+Cartaxo,continente_pt,,unknown,Continente Modelo Cartaxo
+Golegã,continente_pt,,unknown,Continente Bom Dia Golegã
+Abrantes,continente_pt,,unknown,Continente Modelo Abrantes
+Salvaterra de Magos,continente_pt,,unknown,Continente Modelo Salvaterra de Magos
+Alpiarça,continente_pt,,unknown,Continente Bom dia Alpiarça
+Sintra,hm,,unknown,C.C. Alegro Sintra
+P&#243;voa de Santa Iria,mcdonalds_pt,,unknown,McDonald&#39;s P&#243;voa de Santa Iria
+Santar&#233;m,mcdonalds_pt,,unknown,McDonald&#39;s Santar&#233;m
+Sacav&#233;m,mcdonalds_pt,,unknown,McDonald&#39;s Sacav&#233;m
+St. Maria da Feira,mcdonalds_pt,,unknown,McDonald&#39;s Feira Drive
+Tomar,mercedes_benz,,unknown,"Marques, Lda."
+Santarém,mercedes_benz,,unknown,"Marques, Lda."
+Ourém,mercedes_benz,,unknown,"A. M. Oureense - Rep. Automóveis, Lda."
+Santa Marta da Montanha,shell,,unknown,Alvão Norte
+Nazaré,shell,,unknown,Nazaré
 unknown,skoda,,unknown,LITOCAR
+Ferreira Do Zezere,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Constancia,western_union,,unknown,CONSTANCIA
+Abrantes,western_union,,unknown,CAIXA AGRICOLA
+Vila Nova Da Barquinha,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Tomar Sao Joao Batista,western_union,,unknown,LIVRARIA E PAPELARIA O CLIPNETO
+Tomar,western_union,,unknown,CAIXA DE CREDITO AGRICOLA
+Golega,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Torres Novas,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Chamusca,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Entroncamento,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Freixianda,western_union,,unknown,FREGUESIA DE FREIXIANDA RIBEIRA DO FARRI
+Coruche,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Almeirim,western_union,,unknown,CAIXA DE CREDITO AGRICOLA
+Gloria Do Ribatejo,western_union,,unknown,CAIXA DE CREDITO AGRICOLA
+Ourem,western_union,,unknown,KHUSHI TELEMOVEIS
+Alpiarca,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Cartaxo,western_union,,unknown,CAIXA AGRICOLA
+Benavente,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Salvaterra De Magos,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Benfica Do Ribatejo,western_union,,unknown,CAIXA DE CREDITO AGRICOLA
+Alcanhoes,western_union,,unknown,CAIXA DE CREDITO AGRICOLA
+Marinhais,western_union,,unknown,CAIXA DE CREDITO AGRICOLA
+Pontevel,western_union,,unknown,CAIXA AGRICOLA
+Samora Correia,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Fatima,western_union,,unknown,DONA CASA
+Fatima Ourem,western_union,,unknown,BAAZ TELEMOVEIS
+Alcanena,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Obidos,western_union,,unknown,CTT CORREIOS DE PORTUGAL SA
+Santarem,western_union,,unknown,UNICAMBIO SA
+Pernes,western_union,,unknown,CAIXA DE CREDITO AGRICOLA
+Alcanede,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Rio Maior,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Tramagal,western_union,,unknown,CAIXA DE CREDITO AGRICOLA
+Sardoal,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Cardigos,western_union,,unknown,CAIXA AGRICOLA
+Macao,western_union,,unknown,CTT CORREIOS DE PORTUGAL
+Pego,western_union,,unknown,CAIXA AGRICOLA

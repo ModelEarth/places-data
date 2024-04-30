@@ -1,10 +1,15 @@
 City,Place Name,Zipcode,Name
+Campi Bisenzio,apple,,unknown,Apple I Gigli
+Firenze,apple,,unknown,Apple Firenze
 Cornedo Vicentino,arcaplanet_it,,unknown,Arcaplanet
 Vicenza,arcaplanet_it,,unknown,Arcaplanet
 Schio,arcaplanet_it,,unknown,Arcaplanet
 Montecchio Maggiore,arcaplanet_it,,unknown,Arcaplanet
 Cassola,arcaplanet_it,,unknown,Arcaplanet
 Thiene,arcaplanet_it,,unknown,Arcaplanet
+Venezia Mestre,avis,,unknown,Avis Italy Venezia Mestre
+Vicenza,avis,,unknown,Avis Italy Vicenza
+Firenze,avis,,unknown,Avis Italy Firenze Airport
 ZANE',bmw_group,,unknown,FIMAUTO SPA AUTOGEMELLI
 VICENZA,bmw_group,,unknown,FIMAUTO SPA AUTOGEMELLI
 GAMBELLARA,bmw_group,,unknown,MONACO SERVICE SRL
@@ -25,6 +30,8 @@ unknown,conad_it,VIA MONTELLO S.N. SNC 36063 MAROSTICA,unknown,Conad
 unknown,conad_it,VIA PECORI GIRALDI 71 36061 BASSANO DEL GRAPPA,unknown,Conad
 unknown,conad_it,VIA IV ARMATA SNC 36061 BASSANO DEL GRAPPA,unknown,Conad City
 unknown,conad_it,VIA CERATI 23/B 23/b 36040 VALDASTICO,unknown,Conad City
+Cassola (VI),deichmann,,unknown,DEICHMANN negozio Cassola (VI) Via San Francesco 21A
+Calenzano,deichmann,,unknown,"DEICHMANN negozio Calenzano Via Di Prato, 145"
 Vicenza,gamestop_it,,unknown,VICENZA
 Thiene,gamestop_it,,unknown,THIENE
 Vicenza,giunti_al_punto_it,Ss Padana Super. Verso Pd 60 Int.14 c/o Centro Commerciale Palladio 36100 Vicenza VI,unknown,Libreria Giunti al Punto Vicenza
@@ -43,6 +50,7 @@ MONTECCHIO MAGGIORE,moneygram,,unknown,BISMILLAH DESHI-AFRICAN MARKET & AGENCY
 CHIAMPO,moneygram,,unknown,MSG SNC
 BASSANO DEL GRAPPA,moneygram,,unknown,TOP TELEFONIA
 THIENE,moneygram,,unknown,RISHA PHONE CENTER
+Campi Bisenzo,nike,,unknown,Nike Store Gigli Firenze (Partnered)
 ASIAGO,petit_bateau,,unknown,ORSO DINO
 BARBARANO VICENTINO,q8_italia,,unknown,Q8
 VALDAGNO,q8_italia,,unknown,Q8 Easy
@@ -65,6 +73,12 @@ MALO,q8_italia,,unknown,Q8
 unknown,remax_it,Viale della Pace 250 36100 Vicenza VI Italia,unknown,RE/MAX Premium
 unknown,skoda,,unknown,PIETRO PENNA
 Vicenza,subway,,unknown,Subway AAFES Food Court
+Cornedo Vicentino,tigota_it,,unknown,Tigotà
+Vicenza,tigota_it,,unknown,Tigotà
+Firenze,tigota_it,,unknown,Tigotà
+Monte Valenza,tigota_it,,unknown,Tigotà
+Fidenza,tigota_it,,unknown,Tigotà
+Barberino di Mugello,vans,,unknown,VANS Outlet Barberino
 COSTABISSARA,visa,,unknown,unknown
 CAMPEDELLO - VICENZA,visa,,unknown,unknown
 VICENZA,visa,,unknown,unknown
@@ -164,5 +178,57 @@ VALBRENTA,visa,,unknown,unknown
 VALSTAGNA,visa,,unknown,unknown
 GALLIO,visa,,unknown,unknown
 ENEGO,visa,,unknown,unknown
+Caldogno,western_union,,unknown,FIN IOLE
+Schio,western_union,,unknown,AMC AMINA SUPERSTORE SRLS
+Barberino Di Mugello,western_union,,unknown,PUGLIESE TIZIANA
+Piovene Rocchette,western_union,,unknown,COCCO ANNA
+Arzignano,western_union,,unknown,KUMAR MUNISH VERMA
+Trissino,western_union,,unknown,MEHMI ALIMENTARI SAS DI ANU RADHA AND C
+Marano Vicentino,western_union,,unknown,GAMBA TIZIANO
+Malo,western_union,,unknown,M MART DI KAUR MANJIT
+Zane,western_union,,unknown,FONTANA MARIA STELLA
+Thiene,western_union,,unknown,TONY SHOP SOCIETA A RESPONSABILITA
+Villaverla,western_union,,unknown,ORIENT EXPRESS SAS DI GIRARDIN MARIA AND
+Zermeghedo,western_union,,unknown,SNACK BAR TABACCHERIA FANTASY DI
+Montebello Vicentino,western_union,,unknown,INDIAN STORE DI JASSAL CHARANJIT
+Figline E Incisa Valdarno,western_union,,unknown,GONNELLI DINO
+Pontassieve,western_union,,unknown,SAMY DI FIBBI SAMUELE
+Figline Valdarno,western_union,,unknown,BIGIARINI EMILIANO
+Lonigo,western_union,,unknown,HOSSAIN DELWAR
+Montecchio Maggiore,western_union,,unknown,SHARIAR GROUP DI MIAH RASEL
+Sovizzo,western_union,,unknown,TABACCHERIA TRENTIN DI TRENTIN SONIA
+Borgo San Lorenzo,western_union,,unknown,THE PHONE DI BEATRICE RONTINI E ANTONIO
+Firenzuola,western_union,,unknown,CALAMINI ELEONORA
+Vicenza,western_union,,unknown,TABACCHERIA MALARA  DI MALARA PAOLO
+Altavilla Vicentina,western_union,,unknown,ONE STOP SRL
+Pelago,western_union,,unknown,CARTOLERIA LARA
+Dueville,western_union,,unknown,TABACCHERIA AMBASSADOR DI TODESCO
+Molvena,western_union,,unknown,BASSETTO FABIO
+Sandrigo,western_union,,unknown,BASSO MANUELA
+Marostica,western_union,,unknown,BOTTER MARCO EMANUELE
+Creazzo,western_union,,unknown,TABACCHERIA NOUR DI CHERIF FAKER
+Torri Di Quartesolo,western_union,,unknown,DE ROIT GIANNI
+Bassano Del Grappa,western_union,,unknown,PHONE CENTER ALRAHMAN DI MODOU AMAR
+Cartigliano,western_union,,unknown,BORSATO MICHELE
+Barbarano Vicentino,western_union,,unknown,FRANCESCHETTO DARIO
+Noventa Vicentina,western_union,,unknown,ROMAGNA ABBIGLIAMENTO
+Rossano Veneto,western_union,,unknown,B AND G SNC DI BIZZOTTO EGIDIO AND G L
+Thieneo,western_union,,unknown,SRS AMICI POINT DI ABEDIN NASIR
+Valdagno,western_union,,unknown,TOFFANETTI MARCO
+Arsiero,western_union,,unknown,BLUE JACKPOT
+Valdastico,western_union,,unknown,TOLDO ALBERTO
+Sesto Fiorentino,western_union,,unknown,TATTINI FRANCESCO
+Firenze,western_union,,unknown,BACCI GUIDO
+Scandicci,western_union,,unknown,BARZAGLI MARCO
+Montespertoli,western_union,,unknown,GALLONI DAVID
+Certaldo,western_union,,unknown,IDEAL CALL CENTER & MONEY TRA DI ALI A
+Campi Bisenzio,western_union,,unknown,ELOHIM DI OMAMUYOVWI OGHENETEJIRI FAITH
+Signa,western_union,,unknown,TABACCHI E D INTORNI DI CALAMAI CRISTINA
+Lastra A Signa,western_union,,unknown,NESTI MARCO
+Capraia E Limite,western_union,,unknown,PISTOLESI MARCO
+Montelupo Fiorentino,western_union,,unknown,EDICOLA TABACCHI IL PONTE DI TOFANI ANGE
+Castelfiorentino,western_union,,unknown,SAPIA MARIA SILVANA
+Empoli,western_union,,unknown,WORLD NET CAFE DI UR REHMAN ATTA
+Fucecchio,western_union,,unknown,LAURINO ULISSE
 Thiene,yves_rocher_it,,unknown,Yves Rocher Italia
 Vicenza,yves_rocher_it,,unknown,Yves Rocher Italia

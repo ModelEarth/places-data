@@ -6,917 +6,916 @@ M,alamo,Clare,1
 D,alamo,Dublin,1
 KY,alamo,Kerry,1
 L,alamo,Dublin,1
-CARLOW,aldi_sud_ie,unknown,4
-CORK,aldi_sud_ie,unknown,26
-WICKLOW,aldi_sud_ie,unknown,5
-WEXFORD,aldi_sud_ie,unknown,7
-WESTMEATH,aldi_sud_ie,unknown,4
-WATERFORD,aldi_sud_ie,unknown,5
-TIPPERARY,aldi_sud_ie,unknown,8
-SLIGO,aldi_sud_ie,unknown,1
-ROSCOMMON,aldi_sud_ie,unknown,1
-OFFALY,aldi_sud_ie,unknown,2
-MONAGHAN,aldi_sud_ie,unknown,1
-MEATH,aldi_sud_ie,unknown,7
-MAYO,aldi_sud_ie,unknown,6
-LOUTH,aldi_sud_ie,unknown,5
-LONGFORD,aldi_sud_ie,unknown,1
-LIMERICK,aldi_sud_ie,unknown,3
-LEITRIM,aldi_sud_ie,unknown,1
-LAOIS,aldi_sud_ie,unknown,2
-KILKENNY,aldi_sud_ie,unknown,5
-KILDARE,aldi_sud_ie,unknown,9
-KERRY,aldi_sud_ie,unknown,8
-GALWAY,aldi_sud_ie,unknown,11
-DUBLIN,aldi_sud_ie,unknown,26
-DONEGAL,aldi_sud_ie,unknown,6
-CLARE,aldi_sud_ie,unknown,4
-CAVAN,aldi_sud_ie,unknown,1
-DONEGAL,allied_irish_banks_ie,unknown,8
-CORK,allied_irish_banks_ie,unknown,26
-WICKLOW,allied_irish_banks_ie,unknown,5
-WEXFORD,allied_irish_banks_ie,unknown,4
-WESTMEATH,allied_irish_banks_ie,unknown,2
-WATERFORD,allied_irish_banks_ie,unknown,6
-TIPPERARY,allied_irish_banks_ie,unknown,9
-SLIGO,allied_irish_banks_ie,unknown,2
-ROSCOMMON,allied_irish_banks_ie,unknown,2
-OFFALY,allied_irish_banks_ie,unknown,3
-MONAGHAN,allied_irish_banks_ie,unknown,3
-MEATH,allied_irish_banks_ie,unknown,4
-MAYO,allied_irish_banks_ie,unknown,6
-LOUTH,allied_irish_banks_ie,unknown,4
-LONGFORD,allied_irish_banks_ie,unknown,1
-LIMERICK,allied_irish_banks_ie,unknown,8
-LEITRIM,allied_irish_banks_ie,unknown,3
-LAOIS,allied_irish_banks_ie,unknown,2
-KILKENNY,allied_irish_banks_ie,unknown,2
-KILDARE,allied_irish_banks_ie,unknown,7
-KERRY,allied_irish_banks_ie,unknown,8
-GALWAY,allied_irish_banks_ie,unknown,11
-DUBLIN,allied_irish_banks_ie,unknown,23
-DUBLIN,allied_irish_banks_ie,Tallaght Dublin 24,1
-DUBLIN,allied_irish_banks_ie,Santry Dublin 9,1
-DUBLIN,allied_irish_banks_ie,Rathgar Dublin 6,1
-DUBLIN,allied_irish_banks_ie,Ranelagh Dublin 6,1
-DUBLIN,allied_irish_banks_ie,Finglas Dublin 11,1
-DUBLIN,allied_irish_banks_ie,Dun Laoghaire Dún Laoghaire,1
-DUBLIN,allied_irish_banks_ie,Dublin City Dublin 1,3
-DUBLIN,allied_irish_banks_ie,Dublin City Dublin 2,6
-DUBLIN,allied_irish_banks_ie,Drumcondra Dublin 9,1
-DUBLIN,allied_irish_banks_ie,Cornelscourt Dublin 18,1
-DUBLIN,allied_irish_banks_ie,Ballymount Dublin 22,1
-CLARE,allied_irish_banks_ie,unknown,5
-CAVAN,allied_irish_banks_ie,unknown,1
-CARLOW,allied_irish_banks_ie,unknown,2
+CW,aldi_sud_ie,unknown,4
+CO,aldi_sud_ie,unknown,26
+WW,aldi_sud_ie,unknown,5
+WX,aldi_sud_ie,unknown,7
+WH,aldi_sud_ie,unknown,4
+WD,aldi_sud_ie,unknown,5
+TA,aldi_sud_ie,unknown,8
+SO,aldi_sud_ie,unknown,1
+RN,aldi_sud_ie,unknown,1
+OY,aldi_sud_ie,unknown,2
+MN,aldi_sud_ie,unknown,1
+MH,aldi_sud_ie,unknown,7
+MO,aldi_sud_ie,unknown,6
+LH,aldi_sud_ie,unknown,5
+LD,aldi_sud_ie,unknown,1
+LK,aldi_sud_ie,unknown,3
+L,aldi_sud_ie,unknown,1
+LS,aldi_sud_ie,unknown,2
+KK,aldi_sud_ie,unknown,5
+KE,aldi_sud_ie,unknown,9
+KY,aldi_sud_ie,unknown,8
+G,aldi_sud_ie,unknown,11
+D,aldi_sud_ie,unknown,26
+DL,aldi_sud_ie,unknown,6
+CE,aldi_sud_ie,unknown,4
+CN,aldi_sud_ie,unknown,1
+DL,allied_irish_banks_ie,unknown,8
+CO,allied_irish_banks_ie,unknown,26
+WW,allied_irish_banks_ie,unknown,5
+WX,allied_irish_banks_ie,unknown,4
+WH,allied_irish_banks_ie,unknown,2
+WD,allied_irish_banks_ie,unknown,6
+TA,allied_irish_banks_ie,unknown,9
+SO,allied_irish_banks_ie,unknown,2
+RN,allied_irish_banks_ie,unknown,2
+OY,allied_irish_banks_ie,unknown,3
+MN,allied_irish_banks_ie,unknown,3
+MH,allied_irish_banks_ie,unknown,4
+MO,allied_irish_banks_ie,unknown,6
+LH,allied_irish_banks_ie,unknown,4
+LD,allied_irish_banks_ie,unknown,1
+LK,allied_irish_banks_ie,unknown,8
+L,allied_irish_banks_ie,unknown,3
+LS,allied_irish_banks_ie,unknown,2
+KK,allied_irish_banks_ie,unknown,2
+KE,allied_irish_banks_ie,unknown,7
+KY,allied_irish_banks_ie,unknown,8
+G,allied_irish_banks_ie,unknown,11
+D,allied_irish_banks_ie,unknown,23
+D,allied_irish_banks_ie,Tallaght Dublin 24,1
+D,allied_irish_banks_ie,Santry Dublin 9,1
+D,allied_irish_banks_ie,Rathgar Dublin 6,1
+D,allied_irish_banks_ie,Ranelagh Dublin 6,1
+D,allied_irish_banks_ie,Finglas Dublin 11,1
+D,allied_irish_banks_ie,Dun Laoghaire Dún Laoghaire,1
+D,allied_irish_banks_ie,Dublin City Dublin 1,3
+D,allied_irish_banks_ie,Dublin City Dublin 2,6
+D,allied_irish_banks_ie,Drumcondra Dublin 9,1
+D,allied_irish_banks_ie,Cornelscourt Dublin 18,1
+D,allied_irish_banks_ie,Ballymount Dublin 22,1
+CE,allied_irish_banks_ie,unknown,5
+CN,allied_irish_banks_ie,unknown,1
+CW,allied_irish_banks_ie,unknown,2
 UNKNOWN,alstom,unknown,2
-DUBLIN,anytime_fitness,Clondalkin,1
-DUBLIN,anytime_fitness,Kilmainham,1
-DUBLIN,anytime_fitness,Co. Dublin,1
-KILDARE,anytime_fitness,Maynooth,1
-CORK,anytime_fitness,Ballincollig (Cork),1
-COOFFALY,an_post_ie,Banagher,1
-COOFFALY,an_post_ie,Cloghan,1
-COGALWAY,an_post_ie,Ballinasloe,8
-COOFFALY,an_post_ie,Shannonbridge,1
-COOFFALY,an_post_ie,Birr,2
-COOFFALY,an_post_ie,Crinkle,1
-COOFFALY,an_post_ie,Ferbane,1
-COOFFALY,an_post_ie,Kilcormac,1
-COGALWAY,an_post_ie,Portumna,1
-COWESTMEATH,an_post_ie,Ballinahowen,1
-COGALWAY,an_post_ie,Creagh,1
-COOFFALY,an_post_ie,Shinrone,1
-COTIPPERARY,an_post_ie,Borriskane,1
-COOFFALY,an_post_ie,Ballycumber,1
-COOFFALY,an_post_ie,Tullamore,6
-COWESTMEATH,an_post_ie,Athlone,4
-COROSCOMMON,an_post_ie,Athlone,1
-COTIPPERARY,an_post_ie,Cloughjordan,1
-COTIPPERARY,an_post_ie,Roscrea,1
-COWESTMEATH,an_post_ie,Moate,2
-COGALWAY,an_post_ie,Loughrea,4
-COOFFALY,an_post_ie,Clara,1
-COOFFALY,an_post_ie,Dunkerrin,1
-COLAOIS,an_post_ie,Clonaslee,1
-COGALWAY,an_post_ie,Woodford,2
-COWESTMEATH,an_post_ie,Glasson,1
-COGALWAY,an_post_ie,Ahascragh,1
-COROSCOMMON,an_post_ie,Curraghboy,1
-COLAOIS,an_post_ie,Borris-In-Ossory,1
-COROSCOMMON,an_post_ie,Ballinasloe,1
-COWESTMEATH,an_post_ie,Kilbeggan,2
-COTIPPERARY,an_post_ie,Nenagh,4
-COWESTMEATH,an_post_ie,Ballymore,1
-COWESTMEATH,an_post_ie,Streamstown,1
-COLAOIS,an_post_ie,Mountrath,1
-COTIPPERARY,an_post_ie,Newtown,1
-COLAOIS,an_post_ie,Errill,1
-COLAOIS,an_post_ie,Rathdowney,2
-COWESTMEATH,an_post_ie,Castletown Geoghegan,1
-COGALWAY,an_post_ie,Ballygar,1
-COLAOIS,an_post_ie,Portlaoise,8
-COROSCOMMON,an_post_ie,Knockcroghery,1
-COLONGFORD,an_post_ie,Ballymahon,1
-COTIPPERARY,an_post_ie,Templemore,1
-COLAOIS,an_post_ie,Mountmellick,1
-COWESTMEATH,an_post_ie,Tyrrellspass,1
-COGALWAY,an_post_ie,Newbridge,1
-COGALWAY,an_post_ie,Mountbellew,1
-COOFFALY,an_post_ie,Daingean,1
-COTIPPERARY,an_post_ie,Thurles,5
-COCLARE,an_post_ie,Scarriff,1
-COTIPPERARY,an_post_ie,Borrisoleigh,1
-COLAOIS,an_post_ie,Abbeyleix,3
-COLAOIS,an_post_ie,Ballacolla,1
-COLONGFORD,an_post_ie,Keenagh,1
-COGALWAY,an_post_ie,Craughwell,1
-COROSCOMMON,an_post_ie,Roscommon,1
-COROSCOMMON,an_post_ie,Castlecoote,1
-COGALWAY,an_post_ie,Creggs,1
-COWESTMEATH,an_post_ie,Mullingar,6
-COWESTMEATH,an_post_ie,Rochfortbridge,1
-COGALWAY,an_post_ie,Athenry,3
-COGALWAY,an_post_ie,Monivea,1
-COCLARE,an_post_ie,Feakle,1
-COCLARE,an_post_ie,Killaloe,1
-COLAOIS,an_post_ie,Portarlington,2
-COWESTMEATH,an_post_ie,Ballynacargy,1
-COLAOIS,an_post_ie,Cullahill,1
-COLONGFORD,an_post_ie,Lenamore,1
-COLONGFORD,an_post_ie,Lanesborough,1
-COCLARE,an_post_ie,Caher,1
-COLAOIS,an_post_ie,Durrow,1
-COOFFALY,an_post_ie,Rhode,1
-COGALWAY,an_post_ie,Labane,1
-COKILKENNY,an_post_ie,Johnstown,1
-COGALWAY,an_post_ie,Kilkerrin,1
-COLONGFORD,an_post_ie,Ardagh Village,1
-COGALWAY,an_post_ie,Gort,1
-COLAOIS,an_post_ie,Attanagh,1
-COGALWAY,an_post_ie,Abbeyknockmoy,1
-COKILKENNY,an_post_ie,Urlingford,1
-COLAOIS,an_post_ie,Stradbally,1
-COGALWAY,an_post_ie,Tuam,7
-COOFFALY,an_post_ie,Rathangan,1
-COGALWAY,an_post_ie,Kilcolgan,1
-COWESTMEATH,an_post_ie,Ballinalack,1
-COGALWAY,an_post_ie,Clarinbridge,1
-COOFFALY,an_post_ie,Clonbullogue,1
-COTIPPERARY,an_post_ie,Newport,1
-COGALWAY,an_post_ie,Glenamaddy,1
-COCLARE,an_post_ie,Broadford,1
-COLONGFORD,an_post_ie,Longford,2
-COLONGFORD,an_post_ie,Edgeworthstown,1
-COKILDARE,an_post_ie,Monasterevin,1
-COTIPPERARY,an_post_ie,Hollyford,1
-COCLARE,an_post_ie,Tulla,1
-COLIMERICK,an_post_ie,Castleconnell,2
-COTIPPERARY,an_post_ie,Rossmore,1
-COGALWAY,an_post_ie,Oran More,1
-COGALWAY,an_post_ie,Turloughmore,1
-COOFFALY,an_post_ie,Edenderry,2
-COKILKENNY,an_post_ie,Freshford,1
-COTIPPERARY,an_post_ie,Clonoulty,1
-COLONGFORD,an_post_ie,Newtownforbes,1
-COROSCOMMON,an_post_ie,Ballintubber,1
-COWESTMEATH,an_post_ie,Kinnegad,1
-COLIMERICK,an_post_ie,Murroe,1
-COKILDARE,an_post_ie,Rathangan,1
-COWESTMEATH,an_post_ie,Killucan,1
-COROSCOMMON,an_post_ie,Strokestown,1
-COGALWAY,an_post_ie,Claregalway,1
-COCLARE,an_post_ie,Kilkishen,1
-COKILKENNY,an_post_ie,Castlecomer,2
-COLIMERICK,an_post_ie,Doon,1
-COGALWAY,an_post_ie,Williamstown,1
-COCLARE,an_post_ie,Ardnacrusha,1
-COGALWAY,an_post_ie,Briarhill,1
-COLIMERICK,an_post_ie,Cappamore,1
-COLAOIS,an_post_ie,Ballylinan,1
-COTIPPERARY,an_post_ie,Cappawhite,1
-COCARLOW,an_post_ie,Crettyard,2
-COLONGFORD,an_post_ie,Ballinalee,1
-COGALWAY,an_post_ie,Galway,13
-COLIMERICK,an_post_ie,Limerick,11
-COGALWAY,an_post_ie,Dunmore,1
-COWESTMEATH,an_post_ie,Raharney,1
-COWESTMEATH,an_post_ie,Coole,1
-COROSCOMMON,an_post_ie,Castlerea,2
-COKILDARE,an_post_ie,Athy,2
-COTIPPERARY,an_post_ie,Dundrum,1
-COWESTMEATH,an_post_ie,Castlepollard,1
-COKILDARE,an_post_ie,Kildare,2
-COKILDARE,an_post_ie,Carbury,1
-COGALWAY,an_post_ie,Corrandulla,1
-COLIMERICK,an_post_ie,Kileely Road,1
-COLONGFORD,an_post_ie,Drumlish,1
-COMEATH,an_post_ie,Hill Of Down,1
-COTIPPERARY,an_post_ie,Killenaule,1
-COCLARE,an_post_ie,Quin,1
-COROSCOMMON,an_post_ie,Roosky,1
-COCLARE,an_post_ie,Sixmilebridge,1
-COLONGFORD,an_post_ie,Granard,1
-COLIMERICK,an_post_ie,Pallasgreen,2
-COLIMERICK,an_post_ie,Ennis Road,1
-COKILKENNY,an_post_ie,Kilmanagh,1
-COLIMERICK,an_post_ie,Caherconlish,1
-COGALWAY,an_post_ie,Newcastle,1
-COROSCOMMON,an_post_ie,Elphin,2
-COTIPPERARY,an_post_ie,Cashel,1
-COROSCOMMON,an_post_ie,Ballyhaunis,1
-COWESTMEATH,an_post_ie,Delvin,1
-COKILDARE,an_post_ie,Allenwood,1
-COCLARE,an_post_ie,Cratloe,1
-COLIMERICK,an_post_ie,Oola,1
-COROSCOMMON,an_post_ie,Ballinlough,1
-COLIMERICK,an_post_ie,Ballyneety,1
-COMEATH,an_post_ie,Longwood,1
-COLAOIS,an_post_ie,Carlow,1
-COKILKENNY,an_post_ie,Kilkenny,6
-COTIPPERARY,an_post_ie,Golden,1
-COGALWAY,an_post_ie,Milltown,1
-COKILDARE,an_post_ie,Curragh,1
-COCLARE,an_post_ie,Ennis,6
-COCLARE,an_post_ie,Corofin,1
-COCLARE,an_post_ie,Newmarket-On-Fergus,1
-COMEATH,an_post_ie,Ballivor,1
-COCLARE,an_post_ie,Clarecastle,1
-COKILDARE,an_post_ie,Newbridge,4
-COGALWAY,an_post_ie,Barna,1
-COKILDARE,an_post_ie,Robertstown,1
-COCLARE,an_post_ie,Ballyvaughan,1
-COKILDARE,an_post_ie,Coill Dubh,1
-COMEATH,an_post_ie,Johnstownbridge,1
-COTIPPERARY,an_post_ie,Drangan,1
-COLAOIS,an_post_ie,Carlow Town,1
-COROSCOMMON,an_post_ie,Frenchpark,2
-COMAYO,an_post_ie,Claremorris,2
-COCLARE,an_post_ie,Shannon,1
-COTIPPERARY,an_post_ie,Tipperary,1
-COKILDARE,an_post_ie,Ballitore,1
-COCARLOW,an_post_ie,Carlow,4
-COMEATH,an_post_ie,Enfield,1
-COGALWAY,an_post_ie,Headford,1
-COGALWAY,an_post_ie,Moycullen,1
-COCARLOW,an_post_ie,Old Leighlin,1
-COTIPPERARY,an_post_ie,Mullinahone,1
-COCAVAN,an_post_ie,Loch Gowna,1
-COLEITRIM,an_post_ie,Mohill,1
-COLIMERICK,an_post_ie,Patrickswell,1
-COKILKENNY,an_post_ie,Callan,1
-COGALWAY,an_post_ie,Furbo,1
-COMAYO,an_post_ie,Shrule,1
-COLIMERICK,an_post_ie,Crecora,1
-COKILDARE,an_post_ie,Castledermot,1
-COMAYO,an_post_ie,Ballyhaunis,2
-COKILDARE,an_post_ie,Prosperous,1
-COTIPPERARY,an_post_ie,Fethard,2
-COMEATH,an_post_ie,Kells,5
-COKILDARE,an_post_ie,Kilcullen,1
-COWESTMEATH,an_post_ie,Clonmellon,1
-COCARLOW,an_post_ie,Leighlinbridge,1
-COCAVAN,an_post_ie,Loughduff,1
-COMAYO,an_post_ie,Ballindine,2
-COLONGFORD,an_post_ie,Moyne,1
-COTIPPERARY,an_post_ie,Emly,1
-COMEATH,an_post_ie,Oldcastle,1
-COLEITRIM,an_post_ie,Carrick-On-Shannon,4
-COLIMERICK,an_post_ie,Pallaskenry,1
-COCAVAN,an_post_ie,Mountnugent,1
-COLIMERICK,an_post_ie,Hospital,1
-COMEATH,an_post_ie,Rathmolyon,1
-COKILKENNY,an_post_ie,Bennettsbridge,1
-COMEATH,an_post_ie,Athboy,1
-COCAVAN,an_post_ie,Arva,1
-COWICKLOW,an_post_ie,Dunlavin,1
-COKILDARE,an_post_ie,Clane,1
-COCLARE,an_post_ie,Inagh,1
-COCARLOW,an_post_ie,Muine Bheag,1
-COKILKENNY,an_post_ie,Gowran,1
-COLIMERICK,an_post_ie,Bruff,1
-COKILDARE,an_post_ie,Naas,3
-COLIMERICK,an_post_ie,Adare,1
-COKILDARE,an_post_ie,Sallins,1
-COGALWAY,an_post_ie,Spiddal,1
-COMEATH,an_post_ie,Trim,1
-COROSCOMMON,an_post_ie,Ballaghadereen,1
-COCLARE,an_post_ie,Lisdoonvarna,1
-COMEATH,an_post_ie,Summerhill,1
-COLIMERICK,an_post_ie,Croom,1
-COMEATH,an_post_ie,Fordstown,1
-COLEITRIM,an_post_ie,Leitrim Village,1
-COWICKLOW,an_post_ie,Baltinglass,1
-COROSCOMMON,an_post_ie,Boyle,2
-COLIMERICK,an_post_ie,Galbally,1
-COKILKENNY,an_post_ie,Windgap,1
-COTIPPERARY,an_post_ie,Cahir,2
-COKILDARE,an_post_ie,Kilcock,1
-COLEITRIM,an_post_ie,Carrigallen,1
-COCAVAN,an_post_ie,Ballinagh,1
-COKILKENNY,an_post_ie,Goresbridge,1
-COCAVAN,an_post_ie,Ballyjamesduff,1
-COMAYO,an_post_ie,Cross,1
-COKILDARE,an_post_ie,Ballymore Eustace,1
-COTIPPERARY,an_post_ie,Clonmel,4
-COMAYO,an_post_ie,Knock,1
-COCLARE,an_post_ie,Ennistymon,1
-COKILKENNY,an_post_ie,Kilmoganny,1
-COMEATH,an_post_ie,Carnaross,1
-COKILDARE,an_post_ie,Straffan,1
-COKILKENNY,an_post_ie,Thomastown,1
-COKILDARE,an_post_ie,Kill,2
-COCAVAN,an_post_ie,Lisduff,1
-COCARLOW,an_post_ie,Rathvilly,1
-COCARLOW,an_post_ie,Fenagh,1
-COMEATH,an_post_ie,Dunderry,1
-COGALWAY,an_post_ie,Oughterard,1
-COLIMERICK,an_post_ie,Askeaton,1
-COCAVAN,an_post_ie,Virginia,1
-COKILKENNY,an_post_ie,Knocktopher,1
-COCARLOW,an_post_ie,Tullow,1
-COCLARE,an_post_ie,Lissacassey,1
-COLIMERICK,an_post_ie,Ballylanders,1
-COKILKENNY,an_post_ie,Ballyhale,1
-COCLARE,an_post_ie,Kildysart,1
-COMAYO,an_post_ie,Cong,1
-COMAYO,an_post_ie,Kilkelly,1
-COMAYO,an_post_ie,Ballinrobe,1
-COKILDARE,an_post_ie,Maynooth,1
-COCLARE,an_post_ie,Lehinch,1
-COCARLOW,an_post_ie,Ballon,1
-COLEITRIM,an_post_ie,Drumshanbo,1
-COMEATH,an_post_ie,Kilcloon,1
-COLIMERICK,an_post_ie,Kilmallock,2
-COCARLOW,an_post_ie,Borris,1
-COSLIGO,an_post_ie,Gurteen,1
-COWICKLOW,an_post_ie,Blessington,1
-COLEITRIM,an_post_ie,Ballinamore,2
-COMEATH,an_post_ie,Kilmessan,1
-COKILDARE,an_post_ie,Celbridge,3
-COCAVAN,an_post_ie,Mullagh,1
-COLIMERICK,an_post_ie,Rathkeale,1
-COTIPPERARY,an_post_ie,Ardfinnan,1
-COLIMERICK,an_post_ie,Kilfinane,1
-COCARLOW,an_post_ie,Myshall,1
-COCAVAN,an_post_ie,Cavan,1
-COMEATH,an_post_ie,Navan,9
-COMEATH,an_post_ie,Moynalty,1
-COLIMERICK,an_post_ie,Foynes,1
-COLIMERICK,an_post_ie,Ballingarry,1
-COKILKENNY,an_post_ie,Inistioge,1
-COROSCOMMON,an_post_ie,Carrick-On-Shannon,1
-COMAYO,an_post_ie,Kiltamagh,1
-COKILKENNY,an_post_ie,Graiguenamanagh,1
-CODUBLIN,an_post_ie,Newcastle,1
-COGALWAY,an_post_ie,Clonbur,1
-COTIPPERARY,an_post_ie,Carrick-On-Suir,1
-COKILDARE,an_post_ie,Leixlip,1
-COMEATH,an_post_ie,Johnstown,1
-COGALWAY,an_post_ie,Ballynahown,1
-CODUBLIN,an_post_ie,Rathcoole,1
-COLIMERICK,an_post_ie,Shanagolden,1
-COCAVAN,an_post_ie,Stradone,1
-COCARLOW,an_post_ie,Hacketstown,1
-COMAYO,an_post_ie,Charlestown,1
-COCLARE,an_post_ie,Miltown Malbay,1
-COMEATH,an_post_ie,Dunshaughlin,1
-COTIPPERARY,an_post_ie,Ballyporeen,1
-COTIPPERARY,an_post_ie,Newcastle,1
-COMAYO,an_post_ie,Balla,1
-COKILKENNY,an_post_ie,Piltown,2
-CODUBLIN,an_post_ie,Saggart,1
-CODUBLIN,an_post_ie,Lucan,3
-COMEATH,an_post_ie,Dunboyne,1
-COCLARE,an_post_ie,Kilmihil,1
-COGALWAY,an_post_ie,Inis Oirr,1
-COMAYO,an_post_ie,Cornamona,1
-COWATERFORD,an_post_ie,Ballymacarbry,1
-COCORK,an_post_ie,Charleville,1
-CODUBLIN,an_post_ie,Dublin 24,12
-COCORK,an_post_ie,Mitchelstown,1
-COCAVAN,an_post_ie,Bailieborough,2
-COGALWAY,an_post_ie,Costelloe,1
-COCAVAN,an_post_ie,Ballyhaise,1
-COMEATH,an_post_ie,Clonee,1
-COMAYO,an_post_ie,Toormakeady,1
-COMAYO,an_post_ie,Swinford,1
-CODUBLIN,an_post_ie,Dublin 22,7
-COKILKENNY,an_post_ie,Listerlin,1
-COCLARE,an_post_ie,Kilrush,4
-COSLIGO,an_post_ie,Ballymote,1
-CODUBLIN,an_post_ie,Dublin 15,9
-COMAYO,an_post_ie,Bohola,1
-COCAVAN,an_post_ie,Ballyconnell,1
-COCLARE,an_post_ie,Kilmurry Mcmahon,1
-COKILKENNY,an_post_ie,The Rower,1
-COMEATH,an_post_ie,Ratoath,1
-COCLARE,an_post_ie,Quilty,1
-COWEXFORD,an_post_ie,Bunclody,1
-COCAVAN,an_post_ie,Drung,1
-COCAVAN,an_post_ie,Belturbet,2
-COCAVAN,an_post_ie,Canningstown,1
-COMEATH,an_post_ie,Nobber,1
-COGALWAY,an_post_ie,Carraroe,1
-CODUBLIN,an_post_ie,Dublin 20,2
-COWICKLOW,an_post_ie,Shillelagh,1
-COSLIGO,an_post_ie,Tubbercurry,1
-COSLIGO,an_post_ie,Riverstown,1
-COMEATH,an_post_ie,Rathkenny,1
-CODUBLIN,an_post_ie,Dublin 10,4
-COCORK,an_post_ie,Kildorrery,1
-COWEXFORD,an_post_ie,Enniscorthy,7
-COLIMERICK,an_post_ie,Newcastle West,1
-COWATERFORD,an_post_ie,Portlaw,1
-COLEITRIM,an_post_ie,Drumkeeran,1
-COGALWAY,an_post_ie,Bealdangan,1
-COLIMERICK,an_post_ie,Carrigkerry,1
-COMAYO,an_post_ie,Breaghwy,1
-COMAYO,an_post_ie,Ballyvary,1
-COWICKLOW,an_post_ie,Tinahely,1
-COMEATH,an_post_ie,Lobinstown,1
-COKILKENNY,an_post_ie,Mooncoin,1
-COGALWAY,an_post_ie,Rosmuck,1
-CODUBLIN,an_post_ie,Dublin 12,9
-COWATERFORD,an_post_ie,Ballinamult,1
-COMEATH,an_post_ie,Ashbourne,1
-COLIMERICK,an_post_ie,Glin,1
-CODUBLIN,an_post_ie,Dublin 16,4
-COCAVAN,an_post_ie,Kingscourt,2
-CODUBLIN8,an_post_ie,Inchicore,1
-COCAVAN,an_post_ie,Dowra,1
-COKILKENNY,an_post_ie,Upper Kilmacow,1
-COMEATH,an_post_ie,Slane,1
-COCORK,an_post_ie,Dromina,1
-CODUBLIN,an_post_ie,Dublin 8,8
-COSLIGO,an_post_ie,Aclare,1
-COWEXFORD,an_post_ie,New Ross,3
-CODUBLIN,an_post_ie,Dublin 14,6
-COGALWAY,an_post_ie,Lettermore,1
-COWEXFORD,an_post_ie,Irishtown,1
-COGALWAY,an_post_ie,Inishmore,1
-CODUBLIN,an_post_ie,Dublin 6w,4
-COKILKENNY,an_post_ie,Glenmore,1
-CODUBLIN,an_post_ie,Dublin 7,8
-COWICKLOW,an_post_ie,Carnew,1
-COLIMERICK,an_post_ie,Dromcollogher,1
-CODUBLIN,an_post_ie,Dublin 11,8
-COCLARE,an_post_ie,Doonbeg,1
-COMAYO,an_post_ie,Castlebar,3
-CODUBLIN,an_post_ie,Dublin 6W,1
-CODUBLIN,an_post_ie,Finglas,1
-COWICKLOW,an_post_ie,Glendalough,1
-COCORK,an_post_ie,Kilworth,1
-CODUBLIN,an_post_ie,Garristown,1
-COCORK,an_post_ie,Glanworth,1
-COWEXFORD,an_post_ie,Caim,1
-COMEATH,an_post_ie,Drumconrath,1
-COCAVAN,an_post_ie,Shercock,1
-COCAVAN,an_post_ie,Cootehill,1
-COLIMERICK,an_post_ie,Broadford,1
-CODUBLIN,an_post_ie,Dublin 6,2
-COWATERFORD,an_post_ie,Kilmacthomas,1
-COCORK,an_post_ie,Doneraile,1
-CODUBLIN,an_post_ie,Dublin 9,10
-COMONAGHAN,an_post_ie,Carrickmacross,3
-COMAYO,an_post_ie,Foxford,1
-COSLIGO,an_post_ie,Ballygawley,1
-CODUBLIN,an_post_ie,Dublin 2,6
-CODUBLIN,an_post_ie,Dublin 1,3
-COSLIGO,an_post_ie,Collooney,1
-COKERRY,an_post_ie,Tarbert,1
-COKILKENNY,an_post_ie,Newrath,1
-COCORK,an_post_ie,Buttevant,1
-COWATERFORD,an_post_ie,Cappoquin,2
-COMEATH,an_post_ie,Duleek,1
-COWICKLOW,an_post_ie,Aughrim,1
-CODUBLIN,an_post_ie,Dublin 4,3
-COWATERFORD,an_post_ie,Lismore,1
-COCORK,an_post_ie,Liscarroll,1
-CODUBLIN,an_post_ie,Dublin 3,5
-COMAYO,an_post_ie,Westport,5
-COWATERFORD,an_post_ie,Kilmeaden,1
-COCORK,an_post_ie,Castletownroche,1
-COCORK,an_post_ie,Fermoy,3
-COLEITRIM,an_post_ie,Dromahair,1
-CODUBLIN,an_post_ie,Sandyford,1
-CODUBLIN,an_post_ie,Dublin 18,4
-COWICKLOW,an_post_ie,Roundwood,1
-COWEXFORD,an_post_ie,Clonroche,1
-COWATERFORD,an_post_ie,Waterford,8
-COLOUTH,an_post_ie,Collon,1
-CODUBLIN,an_post_ie,Blackrock,4
-COSLIGO,an_post_ie,Ballisodare,1
-COLIMERICK,an_post_ie,Templeglantine,1
-CODUBLIN,an_post_ie,Swords,6
-COLIMERICK,an_post_ie,Athea,1
-CODUBLIN,an_post_ie,Dublin 5,7
-COMONAGHAN,an_post_ie,Latton,1
-COWATERFORD,an_post_ie,Ballybeg,1
-CODUBLIN,an_post_ie,Ballyboughal,1
-CODUBLIN,an_post_ie,Dublin 17,3
-COWEXFORD,an_post_ie,Ferns,1
-COWICKLOW,an_post_ie,Enniskerry,1
-COLOUTH,an_post_ie,Drogheda,6
-CODUBLIN,an_post_ie,Clonshaugh,1
-COWICKLOW,an_post_ie,Rathdrum,1
-COMONAGHAN,an_post_ie,Shantonagh,1
-COKERRY,an_post_ie,Listowel,2
-CODUBLIN,an_post_ie,Naul,1
-COWATERFORD,an_post_ie,Kilcohan,1
-COGALWAY,an_post_ie,Recess,1
-COLOUTH,an_post_ie,Ardee,1
-COMONAGHAN,an_post_ie,Clones,1
-COMONAGHAN,an_post_ie,Newbliss,1
-COWATERFORD,an_post_ie,Tallow,1
-COWATERFORD,an_post_ie,Cheekpoint,1
-COLEITRIM,an_post_ie,Glenfarne,1
-COWEXFORD,an_post_ie,Tomsallagh,1
-COCORK,an_post_ie,Conna,1
-COWEXFORD,an_post_ie,Campile,1
-COGALWAY,an_post_ie,Leenane,1
-COSLIGO,an_post_ie,Beltra,1
-COWEXFORD,an_post_ie,Adamstown,1
-CODUBLIN,an_post_ie,Glenageary,9
-COGALWAY,an_post_ie,Carna,1
-CODUBLIN,an_post_ie,Dublin 13,5
-COKERRY,an_post_ie,Ballylongford,1
-CODUBLIN,an_post_ie,Dublin,1
-COMAYO,an_post_ie,Ballina,9
-COWEXFORD,an_post_ie,Newbawn,1
-COWICKLOW,an_post_ie,Bray,6
-COWICKLOW,an_post_ie,Avoca,1
-COWEXFORD,an_post_ie,Ballyfad,1
-COLOUTH,an_post_ie,Bryanstown,1
-COMEATH,an_post_ie,Stamullin,1
-COCORK,an_post_ie,Castlelyons,1
-COWATERFORD,an_post_ie,Dungarvan,3
-COWEXFORD,an_post_ie,Kilanerin,1
-COWEXFORD,an_post_ie,Bree,1
-COSLIGO,an_post_ie,Sligo,2
-COLEITRIM,an_post_ie,Manorhamilton,1
-COSLIGO,an_post_ie,Church Hill,1
-COLOUTH,an_post_ie,Dundalk,10
-CODUBLIN,an_post_ie,Malahide,1
-COMONAGHAN,an_post_ie,Smithborough,1
-COSLIGO,an_post_ie,Ballinode,1
-COCORK,an_post_ie,Mallow,2
-COCORK,an_post_ie,Rathcormac,1
-COWICKLOW,an_post_ie,Newtownmountkennedy,1
-CODUBLIN,an_post_ie,Portmarnock,2
-COCLARE,an_post_ie,Kilkee,1
-COWEXFORD,an_post_ie,Coolgreany,1
-COLIMERICK,an_post_ie,Abbeyfeale,1
-COWEXFORD,an_post_ie,Boolavogue,1
-CODUBLIN,an_post_ie,Donabate,1
-CODUBLIN,an_post_ie,Lusk,1
-COWEXFORD,an_post_ie,GOREY,1
-COMONAGHAN,an_post_ie,Ballybay,1
-COWEXFORD,an_post_ie,Gorey,1
-COWICKLOW,an_post_ie,Ashford,1
-COSLIGO,an_post_ie,Strandhill,1
-COWEXFORD,an_post_ie,Ramsgrange,1
-COLOUTH,an_post_ie,Dunleer,1
-COWATERFORD,an_post_ie,Tramore,1
-COWEXFORD,an_post_ie,Ballycullane,1
-COLOUTH,an_post_ie,Louth Village,1
-COMEATH,an_post_ie,Laytown,1
-COWEXFORD,an_post_ie,Foulksmills,2
-COMAYO,an_post_ie,Kilmeena,1
-COWICKLOW,an_post_ie,Greystones,1
-CODUBLIN,an_post_ie,Balbriggan,3
-COCORK,an_post_ie,Newmarket,1
-COWICKLOW,an_post_ie,Kilcoole,1
-COMEATH,an_post_ie,Bettystown,1
-COWICKLOW,an_post_ie,Kilbride,1
-COCORK,an_post_ie,Kanturk,1
-COMEATH,an_post_ie,Mornington,1
-COMAYO,an_post_ie,Newport,1
-COWICKLOW,an_post_ie,Rathnew,1
-COWATERFORD,an_post_ie,Dunmore East,2
-COWICKLOW,an_post_ie,Arklow,2
-COWEXFORD,an_post_ie,Oylegate,1
-COMONAGHAN,an_post_ie,Inniskeen,1
-COWEXFORD,an_post_ie,Ballycanew,1
-COSLIGO,an_post_ie,Rosses Point,1
-COLEITRIM,an_post_ie,Kiltyclogher,1
-COMONAGHAN,an_post_ie,Three Mile House,1
-COLOUTH,an_post_ie,Termonfeckin,1
-COKERRY,an_post_ie,Brosna,1
-COGALWAY,an_post_ie,Roundstone,1
-CODUBLIN,an_post_ie,Rush,1
-COWEXFORD,an_post_ie,The Ballagh,1
-COWEXFORD,an_post_ie,Taghmon,1
-COWEXFORD,an_post_ie,Wells,1
-COWEXFORD,an_post_ie,Oulart,1
-COWICKLOW,an_post_ie,Wicklow,1
-COLOUTH,an_post_ie,Castlebellingham,1
-COWICKLOW,an_post_ie,Ballyguile,1
-CODUBLIN,an_post_ie,Skerries,1
-COSLIGO,an_post_ie,Dromore West,1
-COWEXFORD,an_post_ie,Wellingtonbridge,1
-COMONAGHAN,an_post_ie,Castleblayney,1
-COWEXFORD,an_post_ie,Courtown,1
-COKERRY,an_post_ie,Lisselton,1
-COLOUTH,an_post_ie,Dromiskin,1
-COCLARE,an_post_ie,Carrigaholt,1
-COMONAGHAN,an_post_ie,Monaghan,3
-COCORK,an_post_ie,Watergrasshill,1
-COLOUTH,an_post_ie,Clogherhead,1
-COMAYO,an_post_ie,Crossmolina,1
-COWATERFORD,an_post_ie,Youghal,1
-COWEXFORD,an_post_ie,Fethard-On-Sea,1
-COWEXFORD,an_post_ie,Bannow,1
-COMONAGHAN,an_post_ie,Scotstown,1
-COSLIGO,an_post_ie,Inniscrone,1
-COWEXFORD,an_post_ie,Cleariestown,1
-COMONAGHAN,an_post_ie,Clontibret,1
-COCORK,an_post_ie,Dungourney,1
-COCORK,an_post_ie,Boherbue,1
-COWEXFORD,an_post_ie,Ballygarrett,1
-COKERRY,an_post_ie,Ballybunnion,1
-COWEXFORD,an_post_ie,Castlebridge,1
-COWEXFORD,an_post_ie,Kilmuckridge,1
-COGALWAY,an_post_ie,Letterfrack,1
-COMAYO,an_post_ie,Louisburgh,1
-COLOUTH,an_post_ie,Blackrock,1
-COWEXFORD,an_post_ie,Blackwater,1
-COCORK,an_post_ie,Youghal,1
-COCORK,an_post_ie,Grenagh,1
-COCORK,an_post_ie,Carrignavar,1
-COCORK,an_post_ie,Kiskeam,1
-COKERRY,an_post_ie,Lyracrompane,1
-COWEXFORD,an_post_ie,Crosstown,1
-COSLIGO,an_post_ie,Easkey,1
-COSLIGO,an_post_ie,Grange,1
-COCORK,an_post_ie,Killeagh,1
-COWATERFORD,an_post_ie,Ardmore,1
-COWEXFORD,an_post_ie,Curracloe,1
-COWEXFORD,an_post_ie,Wexford,2
-COKERRY,an_post_ie,Ballyduff,1
-COGALWAY,an_post_ie,Clifden,1
-COGALWAY,an_post_ie,Tully More,1
-COMAYO,an_post_ie,Killala,1
-COWEXFORD,an_post_ie,Murrinstown,1
-COCORK,an_post_ie,Ballydesmond,1
-COKERRY,an_post_ie,Lixnaw,1
-COLEITRIM,an_post_ie,Kinlough,1
-COCORK,an_post_ie,Castlemartyr,1
-COCORK,an_post_ie,Midleton,2
-COCORK,an_post_ie,Glanmire,1
-COCORK,an_post_ie,Donoughmore,1
-COCORK,an_post_ie,Ladysbridge,1
-COKERRY,an_post_ie,Castleisland,2
-COCORK,an_post_ie,Carrigtohill,1
-COLOUTH,an_post_ie,Jenkinstown,1
-COCORK,an_post_ie,Glounthaune,1
-COWEXFORD,an_post_ie,Bridgetown,1
-COCORK,an_post_ie,Ballymacoda,1
-CODONEGAL,an_post_ie,Bundoran,1
-COMONAGHAN,an_post_ie,Emyvale,2
-COCORK,an_post_ie,Cork,22
-COCORK,an_post_ie,Blarney,2
-COCORK,an_post_ie,Millstreet,1
-COCORK,an_post_ie,Little Island,1
-COCORK,an_post_ie,Blackpool,1
-COKERRY,an_post_ie,Causeway,1
-COWEXFORD,an_post_ie,Killinick,1
-COWEXFORD,an_post_ie,Kilmore,1
-COCORK,an_post_ie,Rylane,1
-COCORK,an_post_ie,Churchfield,1
-COLOUTH,an_post_ie,Riverstown,1
-CODONEGAL,an_post_ie,Ballyshannon,1
-COCORK,an_post_ie,Mahon,1
-COKERRY,an_post_ie,Scartaglen,1
-COWEXFORD,an_post_ie,Rosslare,1
-COKERRY,an_post_ie,Abbeydorney,1
-COCORK,an_post_ie,Passage West,1
-COKERRY,an_post_ie,Rathmore,1
-COCORK,an_post_ie,Shanagarry,1
-COCORK,an_post_ie,Douglas,1
-COMAYO,an_post_ie,Clare Island,1
-COGALWAY,an_post_ie,Cleggan,1
-COCORK,an_post_ie,Macroom,7
-COLOUTH,an_post_ie,Carlingford,2
-COCORK,an_post_ie,Cobh,3
-COCORK,an_post_ie,Ballincollig,2
-COKERRY,an_post_ie,Ardfert,2
-COCORK,an_post_ie,Upper Aghada,1
-COLOUTH,an_post_ie,Omeath,1
-CODONEGAL,an_post_ie,Rossnowlagh,1
-COCORK,an_post_ie,Cloyne,1
-CODONEGAL,an_post_ie,Pettigo,1
-COWEXFORD,an_post_ie,Rosslare Harbour,1
-COMAYO,an_post_ie,Ballycastle,1
-COCORK,an_post_ie,Ovens,1
-COCORK,an_post_ie,Coachford,1
-COMAYO,an_post_ie,Achill Sound,1
-COKERRY,an_post_ie,Ballyheige,1
-COKERRY,an_post_ie,Tralee,2
-COKERRY,an_post_ie,Farranfore,1
-CODONEGAL,an_post_ie,Ballintra,1
-COCORK,an_post_ie,Carrigaline,1
-COCORK,an_post_ie,Crosshaven,1
-COGALWAY,an_post_ie,Inishbofin,1
-COMAYO,an_post_ie,Bangor Erris,1
-COKERRY,an_post_ie,Killarney,4
-COCORK,an_post_ie,Ballinhassig,1
-CODONEGAL,an_post_ie,Donegal,2
-COCORK,an_post_ie,Ballymakeera,1
-COCORK,an_post_ie,Crookstown,1
-COCORK,an_post_ie,Innishannon,2
-COCORK,an_post_ie,Minane Bridge,1
-COMAYO,an_post_ie,Glenamoy,1
-COCORK,an_post_ie,Kilbarry,1
-COKERRY,an_post_ie,Castlemaine,1
-CODONEGAL,an_post_ie,Mountcharles,1
-CODONEGAL,an_post_ie,Drumlonagher,1
-CODONEGAL,an_post_ie,Bruckless,1
-CODONEGAL,an_post_ie,Inver,1
-CODONEGAL,an_post_ie,Killybegs,2
-COKERRY,an_post_ie,Milltown,1
-COCORK,an_post_ie,Belgooly,1
-CODONEGAL,an_post_ie,Kilcar,1
-COKERRY,an_post_ie,Beaufort,1
-COCORK,an_post_ie,Bandon,2
-COCORK,an_post_ie,Inchigeelagh,1
-COCORK,an_post_ie,Kinsale,1
-CODONEGAL,an_post_ie,Carrick,1
-COCORK,an_post_ie,Enniskeane,2
-COKERRY,an_post_ie,Killorglin,1
-COKERRY,an_post_ie,Castlegregory,1
-COMAYO,an_post_ie,Belmullet,2
-COKERRY,an_post_ie,Kilgarvan,1
-COCORK,an_post_ie,Ballinspittle,1
-COCORK,an_post_ie,Kilbrittain,1
-CODONEGAL,an_post_ie,Glencolmcille,1
-CODONEGAL,an_post_ie,Ardara,1
-CODONEGAL,an_post_ie,Killygordan,1
-CODONEGAL,an_post_ie,Ballybofey,2
-CODONEGAL,an_post_ie,Glenties,1
-COCORK,an_post_ie,Dunmanway,1
-COKERRY,an_post_ie,Annascaul,1
-COKERRY,an_post_ie,Kenmare,1
-CODONEGAL,an_post_ie,Castlefin,1
-COKERRY,an_post_ie,Glenbeigh,1
-COKERRY,an_post_ie,Glencar,1
-CODONEGAL,an_post_ie,Cloghan,1
-COCORK,an_post_ie,Clonakilty,2
-CODONEGAL,an_post_ie,Lifford,1
-COCORK,an_post_ie,Kealkill,1
-CODONEGAL,an_post_ie,Portnoo,1
-CODONEGAL,an_post_ie,Lettermacaward,1
-CODONEGAL,an_post_ie,Convoy,1
-COKERRY,an_post_ie,Blackwater Bridge,1
-CODONEGAL,an_post_ie,Raphoe,1
-COCORK,an_post_ie,Drimoleague,1
-COCORK,an_post_ie,Glengarrif,1
-COCORK,an_post_ie,Rosscarbery,1
-COKERRY,an_post_ie,Dingle,1
-COCORK,an_post_ie,Bantry,4
-CODONEGAL,an_post_ie,Letterkenny,6
-COCORK,an_post_ie,Leap,1
-CODONEGAL,an_post_ie,Saint Johnston,1
-CODONEGAL,an_post_ie,Dunglow,1
-CODONEGAL,an_post_ie,Manorcunningham,1
-COKERRY,an_post_ie,Sneem,1
-COKERRY,an_post_ie,Ventry,1
-CODONEGAL,an_post_ie,Carrigans,1
-CODONEGAL,an_post_ie,Church Hill,1
-COKERRY,an_post_ie,Caherciveen,1
-CODONEGAL,an_post_ie,Burtonport,1
-COCORK,an_post_ie,Skibbereen,1
-CODONEGAL,an_post_ie,Arranmore,1
-CODONEGAL,an_post_ie,Loughanure,1
-CODONEGAL,an_post_ie,Killea,1
-COCORK,an_post_ie,Durrus,1
-CODONEGAL,an_post_ie,Newtowncunningham,1
-COKERRY,an_post_ie,Cahersiveen,1
-CODONEGAL,an_post_ie,Annagry,1
-CODONEGAL,an_post_ie,Dunlewey,1
-CODONEGAL,an_post_ie,Kilmacrennan,1
-CODONEGAL,an_post_ie,Kincasslagh,1
-CODONEGAL,an_post_ie,Ramelton,1
-COCORK,an_post_ie,Ballydehob,1
-CODONEGAL,an_post_ie,Burt,2
-COKERRY,an_post_ie,Castlecove,1
-CODONEGAL,an_post_ie,Bridgend,1
-CODONEGAL,an_post_ie,Derrybeg,2
-COKERRY,an_post_ie,Waterville,1
-CODONEGAL,an_post_ie,Milford,1
-CODONEGAL,an_post_ie,Fahan,1
-COCORK,an_post_ie,Bere Island,1
-COCORK,an_post_ie,Schull,1
-COCORK,an_post_ie,Eyeries,1
-COCORK,an_post_ie,Kilcrohane,1
-CODONEGAL,an_post_ie,Rathmullan,1
-CODONEGAL,an_post_ie,Muff,1
-CODONEGAL,an_post_ie,Gortahork,1
-CODONEGAL,an_post_ie,Creeslough,1
-COKERRY,an_post_ie,Ballinskelligs,1
-COCORK,an_post_ie,Castletownbere,1
-COKERRY,an_post_ie,Portmagee,1
-CODONEGAL,an_post_ie,Falcarragh,1
-CODONEGAL,an_post_ie,Kerrykeel,1
-CODONEGAL,an_post_ie,Buncrana,1
-CODONEGAL,an_post_ie,Cockhill,1
-CODONEGAL,an_post_ie,Carrigart,1
-CODONEGAL,an_post_ie,Crocknamurleog,1
-CODONEGAL,an_post_ie,Redcastle,1
-CODONEGAL,an_post_ie,Ballylar,1
-CODONEGAL,an_post_ie,Moville,1
-CODONEGAL,an_post_ie,Tory Island,1
-CODONEGAL,an_post_ie,Greencastle,1
-CODONEGAL,an_post_ie,Clonmany,1
-CODONEGAL,an_post_ie,Carndonagh,1
-CODONEGAL,an_post_ie,Gleneely,1
-CODONEGAL,an_post_ie,Ballyliffin,2
-CODONEGAL,an_post_ie,Malin,2
-CODONEGAL,an_post_ie,Culdaff,1
-CODONEGAL,an_post_ie,Malin Head,1
-LEINSTER,applegreen,Kilkenny,2
-MUNSTER,applegreen,unknown,6
-LEINSTER,applegreen,Loch Garman,8
-MUNSTER,applegreen,Ciarrai,7
-MUNSTER,applegreen,County Cork,16
-MUNSTER,applegreen,South Tipperary,2
-ULSTER,applegreen,County Donegal,10
-CONNAUGHT,applegreen,Sligo,1
-CONNAUGHT,applegreen,Maigh Eo,6
-ULSTER,applegreen,County Monaghan,5
-ULSTER,applegreen,An Cabhan,5
-CONNAUGHT,applegreen,Roscommon,3
-LEINSTER,applegreen,Lu,9
-LEINSTER,applegreen,An Longfort,3
-CONNAUGHT,applegreen,County Galway,8
-LEINSTER,applegreen,An Mhi,11
-LEINSTER,applegreen,An Iarmhi,3
-LEINSTER,applegreen,unknown,23
-LEINSTER,applegreen,Kildare,10
-LEINSTER,applegreen,Fingal County,1
-LEINSTER,applegreen,Dublin City,1
+D,anytime_fitness,Clondalkin,1
+D,anytime_fitness,Kilmainham,1
+D,anytime_fitness,Co. Dublin,1
+KE,anytime_fitness,Maynooth,1
+CO,anytime_fitness,Ballincollig (Cork),1
+OY,an_post_ie,Banagher,1
+OY,an_post_ie,Cloghan,1
+G,an_post_ie,Ballinasloe,8
+OY,an_post_ie,Shannonbridge,1
+OY,an_post_ie,Birr,2
+OY,an_post_ie,Crinkle,1
+OY,an_post_ie,Ferbane,1
+OY,an_post_ie,Kilcormac,1
+G,an_post_ie,Portumna,1
+MH,an_post_ie,Ballinahowen,1
+G,an_post_ie,Creagh,1
+OY,an_post_ie,Shinrone,1
+TA,an_post_ie,Borriskane,1
+OY,an_post_ie,Ballycumber,1
+OY,an_post_ie,Tullamore,6
+MH,an_post_ie,Athlone,4
+RN,an_post_ie,Athlone,1
+TA,an_post_ie,Cloughjordan,1
+TA,an_post_ie,Roscrea,1
+MH,an_post_ie,Moate,2
+G,an_post_ie,Loughrea,4
+OY,an_post_ie,Clara,1
+OY,an_post_ie,Dunkerrin,1
+LS,an_post_ie,Clonaslee,1
+G,an_post_ie,Woodford,2
+MH,an_post_ie,Glasson,1
+G,an_post_ie,Ahascragh,1
+RN,an_post_ie,Curraghboy,1
+LS,an_post_ie,Borris-In-Ossory,1
+RN,an_post_ie,Ballinasloe,1
+MH,an_post_ie,Kilbeggan,2
+TA,an_post_ie,Nenagh,4
+MH,an_post_ie,Ballymore,1
+MH,an_post_ie,Streamstown,1
+LS,an_post_ie,Mountrath,1
+TA,an_post_ie,Newtown,1
+LS,an_post_ie,Errill,1
+LS,an_post_ie,Rathdowney,2
+MH,an_post_ie,Castletown Geoghegan,1
+G,an_post_ie,Ballygar,1
+LS,an_post_ie,Portlaoise,8
+RN,an_post_ie,Knockcroghery,1
+LD,an_post_ie,Ballymahon,1
+TA,an_post_ie,Templemore,1
+LS,an_post_ie,Mountmellick,1
+MH,an_post_ie,Tyrrellspass,1
+G,an_post_ie,Newbridge,1
+G,an_post_ie,Mountbellew,1
+OY,an_post_ie,Daingean,1
+TA,an_post_ie,Thurles,5
+CE,an_post_ie,Scarriff,1
+TA,an_post_ie,Borrisoleigh,1
+LS,an_post_ie,Abbeyleix,3
+LS,an_post_ie,Ballacolla,1
+LD,an_post_ie,Keenagh,1
+G,an_post_ie,Craughwell,1
+RN,an_post_ie,Roscommon,1
+RN,an_post_ie,Castlecoote,1
+G,an_post_ie,Creggs,1
+MH,an_post_ie,Mullingar,6
+MH,an_post_ie,Rochfortbridge,1
+G,an_post_ie,Athenry,3
+G,an_post_ie,Monivea,1
+CE,an_post_ie,Feakle,1
+CE,an_post_ie,Killaloe,1
+LS,an_post_ie,Portarlington,2
+MH,an_post_ie,Ballynacargy,1
+LS,an_post_ie,Cullahill,1
+LD,an_post_ie,Lenamore,1
+LD,an_post_ie,Lanesborough,1
+CE,an_post_ie,Caher,1
+LS,an_post_ie,Durrow,1
+OY,an_post_ie,Rhode,1
+G,an_post_ie,Labane,1
+KK,an_post_ie,Johnstown,1
+G,an_post_ie,Kilkerrin,1
+LD,an_post_ie,Ardagh Village,1
+G,an_post_ie,Gort,1
+LS,an_post_ie,Attanagh,1
+G,an_post_ie,Abbeyknockmoy,1
+KK,an_post_ie,Urlingford,1
+LS,an_post_ie,Stradbally,1
+G,an_post_ie,Tuam,7
+OY,an_post_ie,Rathangan,1
+G,an_post_ie,Kilcolgan,1
+MH,an_post_ie,Ballinalack,1
+G,an_post_ie,Clarinbridge,1
+OY,an_post_ie,Clonbullogue,1
+TA,an_post_ie,Newport,1
+G,an_post_ie,Glenamaddy,1
+CE,an_post_ie,Broadford,1
+LD,an_post_ie,Longford,2
+LD,an_post_ie,Edgeworthstown,1
+KE,an_post_ie,Monasterevin,1
+TA,an_post_ie,Hollyford,1
+CE,an_post_ie,Tulla,1
+LK,an_post_ie,Castleconnell,2
+TA,an_post_ie,Rossmore,1
+G,an_post_ie,Oran More,1
+G,an_post_ie,Turloughmore,1
+OY,an_post_ie,Edenderry,2
+KK,an_post_ie,Freshford,1
+TA,an_post_ie,Clonoulty,1
+LD,an_post_ie,Newtownforbes,1
+RN,an_post_ie,Ballintubber,1
+MH,an_post_ie,Kinnegad,1
+LK,an_post_ie,Murroe,1
+KE,an_post_ie,Rathangan,1
+MH,an_post_ie,Killucan,1
+RN,an_post_ie,Strokestown,1
+G,an_post_ie,Claregalway,1
+CE,an_post_ie,Kilkishen,1
+KK,an_post_ie,Castlecomer,2
+LK,an_post_ie,Doon,1
+G,an_post_ie,Williamstown,1
+CE,an_post_ie,Ardnacrusha,1
+G,an_post_ie,Briarhill,1
+LK,an_post_ie,Cappamore,1
+LS,an_post_ie,Ballylinan,1
+TA,an_post_ie,Cappawhite,1
+CW,an_post_ie,Crettyard,2
+LD,an_post_ie,Ballinalee,1
+G,an_post_ie,Galway,13
+LK,an_post_ie,Limerick,11
+G,an_post_ie,Dunmore,1
+MH,an_post_ie,Raharney,1
+MH,an_post_ie,Coole,1
+RN,an_post_ie,Castlerea,2
+KE,an_post_ie,Athy,2
+TA,an_post_ie,Dundrum,1
+MH,an_post_ie,Castlepollard,1
+KE,an_post_ie,Kildare,2
+KE,an_post_ie,Carbury,1
+G,an_post_ie,Corrandulla,1
+LK,an_post_ie,Kileely Road,1
+LD,an_post_ie,Drumlish,1
+MH,an_post_ie,Hill Of Down,1
+TA,an_post_ie,Killenaule,1
+CE,an_post_ie,Quin,1
+RN,an_post_ie,Roosky,1
+CE,an_post_ie,Sixmilebridge,1
+LD,an_post_ie,Granard,1
+LK,an_post_ie,Pallasgreen,2
+LK,an_post_ie,Ennis Road,1
+KK,an_post_ie,Kilmanagh,1
+LK,an_post_ie,Caherconlish,1
+G,an_post_ie,Newcastle,1
+RN,an_post_ie,Elphin,2
+TA,an_post_ie,Cashel,1
+RN,an_post_ie,Ballyhaunis,1
+MH,an_post_ie,Delvin,1
+KE,an_post_ie,Allenwood,1
+CE,an_post_ie,Cratloe,1
+LK,an_post_ie,Oola,1
+RN,an_post_ie,Ballinlough,1
+LK,an_post_ie,Ballyneety,1
+MH,an_post_ie,Longwood,1
+LS,an_post_ie,Carlow,1
+KK,an_post_ie,Kilkenny,6
+TA,an_post_ie,Golden,1
+G,an_post_ie,Milltown,1
+KE,an_post_ie,Curragh,1
+CE,an_post_ie,Ennis,6
+CE,an_post_ie,Corofin,1
+CE,an_post_ie,Newmarket-On-Fergus,1
+MH,an_post_ie,Ballivor,1
+CE,an_post_ie,Clarecastle,1
+KE,an_post_ie,Newbridge,4
+G,an_post_ie,Barna,1
+KE,an_post_ie,Robertstown,1
+CE,an_post_ie,Ballyvaughan,1
+KE,an_post_ie,Coill Dubh,1
+MH,an_post_ie,Johnstownbridge,1
+TA,an_post_ie,Drangan,1
+LS,an_post_ie,Carlow Town,1
+RN,an_post_ie,Frenchpark,2
+MO,an_post_ie,Claremorris,2
+CE,an_post_ie,Shannon,1
+TA,an_post_ie,Tipperary,1
+KE,an_post_ie,Ballitore,1
+CW,an_post_ie,Carlow,4
+MH,an_post_ie,Enfield,1
+G,an_post_ie,Headford,1
+G,an_post_ie,Moycullen,1
+CW,an_post_ie,Old Leighlin,1
+TA,an_post_ie,Mullinahone,1
+CN,an_post_ie,Loch Gowna,1
+L,an_post_ie,Mohill,1
+LK,an_post_ie,Patrickswell,1
+KK,an_post_ie,Callan,1
+G,an_post_ie,Furbo,1
+MO,an_post_ie,Shrule,1
+LK,an_post_ie,Crecora,1
+KE,an_post_ie,Castledermot,1
+MO,an_post_ie,Ballyhaunis,2
+KE,an_post_ie,Prosperous,1
+TA,an_post_ie,Fethard,2
+MH,an_post_ie,Kells,5
+KE,an_post_ie,Kilcullen,1
+MH,an_post_ie,Clonmellon,1
+CW,an_post_ie,Leighlinbridge,1
+CN,an_post_ie,Loughduff,1
+MO,an_post_ie,Ballindine,2
+LD,an_post_ie,Moyne,1
+TA,an_post_ie,Emly,1
+MH,an_post_ie,Oldcastle,1
+L,an_post_ie,Carrick-On-Shannon,4
+LK,an_post_ie,Pallaskenry,1
+CN,an_post_ie,Mountnugent,1
+LK,an_post_ie,Hospital,1
+MH,an_post_ie,Rathmolyon,1
+KK,an_post_ie,Bennettsbridge,1
+MH,an_post_ie,Athboy,1
+CN,an_post_ie,Arva,1
+WW,an_post_ie,Dunlavin,1
+KE,an_post_ie,Clane,1
+CE,an_post_ie,Inagh,1
+CW,an_post_ie,Muine Bheag,1
+KK,an_post_ie,Gowran,1
+LK,an_post_ie,Bruff,1
+KE,an_post_ie,Naas,3
+LK,an_post_ie,Adare,1
+KE,an_post_ie,Sallins,1
+G,an_post_ie,Spiddal,1
+MH,an_post_ie,Trim,1
+RN,an_post_ie,Ballaghadereen,1
+CE,an_post_ie,Lisdoonvarna,1
+MH,an_post_ie,Summerhill,1
+LK,an_post_ie,Croom,1
+MH,an_post_ie,Fordstown,1
+L,an_post_ie,Leitrim Village,1
+WW,an_post_ie,Baltinglass,1
+RN,an_post_ie,Boyle,2
+LK,an_post_ie,Galbally,1
+KK,an_post_ie,Windgap,1
+TA,an_post_ie,Cahir,2
+KE,an_post_ie,Kilcock,1
+L,an_post_ie,Carrigallen,1
+CN,an_post_ie,Ballinagh,1
+KK,an_post_ie,Goresbridge,1
+CN,an_post_ie,Ballyjamesduff,1
+MO,an_post_ie,Cross,1
+KE,an_post_ie,Ballymore Eustace,1
+TA,an_post_ie,Clonmel,4
+MO,an_post_ie,Knock,1
+CE,an_post_ie,Ennistymon,1
+KK,an_post_ie,Kilmoganny,1
+MH,an_post_ie,Carnaross,1
+KE,an_post_ie,Straffan,1
+KK,an_post_ie,Thomastown,1
+KE,an_post_ie,Kill,2
+CN,an_post_ie,Lisduff,1
+CW,an_post_ie,Rathvilly,1
+CW,an_post_ie,Fenagh,1
+MH,an_post_ie,Dunderry,1
+G,an_post_ie,Oughterard,1
+LK,an_post_ie,Askeaton,1
+CN,an_post_ie,Virginia,1
+KK,an_post_ie,Knocktopher,1
+CW,an_post_ie,Tullow,1
+CE,an_post_ie,Lissacassey,1
+LK,an_post_ie,Ballylanders,1
+KK,an_post_ie,Ballyhale,1
+CE,an_post_ie,Kildysart,1
+MO,an_post_ie,Cong,1
+MO,an_post_ie,Kilkelly,1
+MO,an_post_ie,Ballinrobe,1
+KE,an_post_ie,Maynooth,1
+CE,an_post_ie,Lehinch,1
+CW,an_post_ie,Ballon,1
+L,an_post_ie,Drumshanbo,1
+MH,an_post_ie,Kilcloon,1
+LK,an_post_ie,Kilmallock,2
+CW,an_post_ie,Borris,1
+SO,an_post_ie,Gurteen,1
+WW,an_post_ie,Blessington,1
+L,an_post_ie,Ballinamore,2
+MH,an_post_ie,Kilmessan,1
+KE,an_post_ie,Celbridge,3
+CN,an_post_ie,Mullagh,1
+LK,an_post_ie,Rathkeale,1
+TA,an_post_ie,Ardfinnan,1
+LK,an_post_ie,Kilfinane,1
+CW,an_post_ie,Myshall,1
+CN,an_post_ie,Cavan,1
+MH,an_post_ie,Navan,9
+MH,an_post_ie,Moynalty,1
+LK,an_post_ie,Foynes,1
+LK,an_post_ie,Ballingarry,1
+KK,an_post_ie,Inistioge,1
+RN,an_post_ie,Carrick-On-Shannon,1
+MO,an_post_ie,Kiltamagh,1
+KK,an_post_ie,Graiguenamanagh,1
+D,an_post_ie,Newcastle,1
+G,an_post_ie,Clonbur,1
+TA,an_post_ie,Carrick-On-Suir,1
+KE,an_post_ie,Leixlip,1
+MH,an_post_ie,Johnstown,1
+G,an_post_ie,Ballynahown,1
+D,an_post_ie,Rathcoole,1
+LK,an_post_ie,Shanagolden,1
+CN,an_post_ie,Stradone,1
+CW,an_post_ie,Hacketstown,1
+MO,an_post_ie,Charlestown,1
+CE,an_post_ie,Miltown Malbay,1
+MH,an_post_ie,Dunshaughlin,1
+TA,an_post_ie,Ballyporeen,1
+TA,an_post_ie,Newcastle,1
+MO,an_post_ie,Balla,1
+KK,an_post_ie,Piltown,2
+D,an_post_ie,Saggart,1
+D,an_post_ie,Lucan,3
+MH,an_post_ie,Dunboyne,1
+CE,an_post_ie,Kilmihil,1
+G,an_post_ie,Inis Oirr,1
+MO,an_post_ie,Cornamona,1
+WD,an_post_ie,Ballymacarbry,1
+CO,an_post_ie,Charleville,1
+D,an_post_ie,Dublin 24,12
+CO,an_post_ie,Mitchelstown,1
+CN,an_post_ie,Bailieborough,2
+G,an_post_ie,Costelloe,1
+CN,an_post_ie,Ballyhaise,1
+MH,an_post_ie,Clonee,1
+MO,an_post_ie,Toormakeady,1
+MO,an_post_ie,Swinford,1
+D,an_post_ie,Dublin 22,7
+KK,an_post_ie,Listerlin,1
+CE,an_post_ie,Kilrush,4
+SO,an_post_ie,Ballymote,1
+D,an_post_ie,Dublin 15,9
+MO,an_post_ie,Bohola,1
+CN,an_post_ie,Ballyconnell,1
+CE,an_post_ie,Kilmurry Mcmahon,1
+KK,an_post_ie,The Rower,1
+MH,an_post_ie,Ratoath,1
+CE,an_post_ie,Quilty,1
+WX,an_post_ie,Bunclody,1
+CN,an_post_ie,Drung,1
+CN,an_post_ie,Belturbet,2
+CN,an_post_ie,Canningstown,1
+MH,an_post_ie,Nobber,1
+G,an_post_ie,Carraroe,1
+D,an_post_ie,Dublin 20,2
+WW,an_post_ie,Shillelagh,1
+SO,an_post_ie,Tubbercurry,1
+SO,an_post_ie,Riverstown,1
+MH,an_post_ie,Rathkenny,1
+D,an_post_ie,Dublin 10,4
+CO,an_post_ie,Kildorrery,1
+WX,an_post_ie,Enniscorthy,7
+LK,an_post_ie,Newcastle West,1
+WD,an_post_ie,Portlaw,1
+L,an_post_ie,Drumkeeran,1
+G,an_post_ie,Bealdangan,1
+LK,an_post_ie,Carrigkerry,1
+MO,an_post_ie,Breaghwy,1
+MO,an_post_ie,Ballyvary,1
+WW,an_post_ie,Tinahely,1
+MH,an_post_ie,Lobinstown,1
+KK,an_post_ie,Mooncoin,1
+G,an_post_ie,Rosmuck,1
+D,an_post_ie,Dublin 12,9
+WD,an_post_ie,Ballinamult,1
+MH,an_post_ie,Ashbourne,1
+LK,an_post_ie,Glin,1
+D,an_post_ie,Dublin 16,4
+CN,an_post_ie,Kingscourt,2
+D,an_post_ie,Inchicore,1
+CN,an_post_ie,Dowra,1
+KK,an_post_ie,Upper Kilmacow,1
+MH,an_post_ie,Slane,1
+CO,an_post_ie,Dromina,1
+D,an_post_ie,Dublin 8,8
+SO,an_post_ie,Aclare,1
+WX,an_post_ie,New Ross,3
+D,an_post_ie,Dublin 14,6
+G,an_post_ie,Lettermore,1
+WX,an_post_ie,Irishtown,1
+G,an_post_ie,Inishmore,1
+D,an_post_ie,Dublin 6w,4
+KK,an_post_ie,Glenmore,1
+D,an_post_ie,Dublin 7,8
+WW,an_post_ie,Carnew,1
+LK,an_post_ie,Dromcollogher,1
+D,an_post_ie,Dublin 11,8
+CE,an_post_ie,Doonbeg,1
+MO,an_post_ie,Castlebar,3
+D,an_post_ie,Dublin 6W,1
+D,an_post_ie,Finglas,1
+WW,an_post_ie,Glendalough,1
+CO,an_post_ie,Kilworth,1
+D,an_post_ie,Garristown,1
+CO,an_post_ie,Glanworth,1
+WX,an_post_ie,Caim,1
+MH,an_post_ie,Drumconrath,1
+CN,an_post_ie,Shercock,1
+CN,an_post_ie,Cootehill,1
+LK,an_post_ie,Broadford,1
+D,an_post_ie,Dublin 6,2
+WD,an_post_ie,Kilmacthomas,1
+CO,an_post_ie,Doneraile,1
+D,an_post_ie,Dublin 9,10
+MN,an_post_ie,Carrickmacross,3
+MO,an_post_ie,Foxford,1
+SO,an_post_ie,Ballygawley,1
+D,an_post_ie,Dublin 2,6
+D,an_post_ie,Dublin 1,3
+SO,an_post_ie,Collooney,1
+KY,an_post_ie,Tarbert,1
+KK,an_post_ie,Newrath,1
+CO,an_post_ie,Buttevant,1
+WD,an_post_ie,Cappoquin,2
+MH,an_post_ie,Duleek,1
+WW,an_post_ie,Aughrim,1
+D,an_post_ie,Dublin 4,3
+WD,an_post_ie,Lismore,1
+CO,an_post_ie,Liscarroll,1
+D,an_post_ie,Dublin 3,5
+MO,an_post_ie,Westport,5
+WD,an_post_ie,Kilmeaden,1
+CO,an_post_ie,Castletownroche,1
+CO,an_post_ie,Fermoy,3
+L,an_post_ie,Dromahair,1
+D,an_post_ie,Sandyford,1
+D,an_post_ie,Dublin 18,4
+WW,an_post_ie,Roundwood,1
+WX,an_post_ie,Clonroche,1
+WD,an_post_ie,Waterford,8
+LH,an_post_ie,Collon,1
+D,an_post_ie,Blackrock,4
+SO,an_post_ie,Ballisodare,1
+LK,an_post_ie,Templeglantine,1
+D,an_post_ie,Swords,6
+LK,an_post_ie,Athea,1
+D,an_post_ie,Dublin 5,7
+MN,an_post_ie,Latton,1
+WD,an_post_ie,Ballybeg,1
+D,an_post_ie,Ballyboughal,1
+D,an_post_ie,Dublin 17,3
+WX,an_post_ie,Ferns,1
+WW,an_post_ie,Enniskerry,1
+LH,an_post_ie,Drogheda,6
+D,an_post_ie,Clonshaugh,1
+WW,an_post_ie,Rathdrum,1
+MN,an_post_ie,Shantonagh,1
+KY,an_post_ie,Listowel,2
+D,an_post_ie,Naul,1
+WD,an_post_ie,Kilcohan,1
+G,an_post_ie,Recess,1
+LH,an_post_ie,Ardee,1
+MN,an_post_ie,Clones,1
+MN,an_post_ie,Newbliss,1
+WD,an_post_ie,Tallow,1
+WD,an_post_ie,Cheekpoint,1
+L,an_post_ie,Glenfarne,1
+WX,an_post_ie,Tomsallagh,1
+CO,an_post_ie,Conna,1
+WX,an_post_ie,Campile,1
+G,an_post_ie,Leenane,1
+SO,an_post_ie,Beltra,1
+WX,an_post_ie,Adamstown,1
+D,an_post_ie,Glenageary,9
+G,an_post_ie,Carna,1
+D,an_post_ie,Dublin 13,5
+KY,an_post_ie,Ballylongford,1
+D,an_post_ie,Dublin,1
+MO,an_post_ie,Ballina,9
+WX,an_post_ie,Newbawn,1
+WW,an_post_ie,Bray,6
+WW,an_post_ie,Avoca,1
+WX,an_post_ie,Ballyfad,1
+LH,an_post_ie,Bryanstown,1
+MH,an_post_ie,Stamullin,1
+CO,an_post_ie,Castlelyons,1
+WD,an_post_ie,Dungarvan,3
+WX,an_post_ie,Kilanerin,1
+WX,an_post_ie,Bree,1
+SO,an_post_ie,Sligo,2
+L,an_post_ie,Manorhamilton,1
+SO,an_post_ie,Church Hill,1
+LH,an_post_ie,Dundalk,10
+D,an_post_ie,Malahide,1
+MN,an_post_ie,Smithborough,1
+SO,an_post_ie,Ballinode,1
+CO,an_post_ie,Mallow,2
+CO,an_post_ie,Rathcormac,1
+WW,an_post_ie,Newtownmountkennedy,1
+D,an_post_ie,Portmarnock,2
+CE,an_post_ie,Kilkee,1
+WX,an_post_ie,Coolgreany,1
+LK,an_post_ie,Abbeyfeale,1
+WX,an_post_ie,Boolavogue,1
+D,an_post_ie,Donabate,1
+D,an_post_ie,Lusk,1
+WX,an_post_ie,GOREY,1
+MN,an_post_ie,Ballybay,1
+WX,an_post_ie,Gorey,1
+WW,an_post_ie,Ashford,1
+SO,an_post_ie,Strandhill,1
+WX,an_post_ie,Ramsgrange,1
+LH,an_post_ie,Dunleer,1
+WD,an_post_ie,Tramore,1
+WX,an_post_ie,Ballycullane,1
+LH,an_post_ie,Louth Village,1
+MH,an_post_ie,Laytown,1
+WX,an_post_ie,Foulksmills,2
+MO,an_post_ie,Kilmeena,1
+WW,an_post_ie,Greystones,1
+D,an_post_ie,Balbriggan,3
+CO,an_post_ie,Newmarket,1
+WW,an_post_ie,Kilcoole,1
+MH,an_post_ie,Bettystown,1
+WW,an_post_ie,Kilbride,1
+CO,an_post_ie,Kanturk,1
+MH,an_post_ie,Mornington,1
+MO,an_post_ie,Newport,1
+WW,an_post_ie,Rathnew,1
+WD,an_post_ie,Dunmore East,2
+WW,an_post_ie,Arklow,2
+WX,an_post_ie,Oylegate,1
+MN,an_post_ie,Inniskeen,1
+WX,an_post_ie,Ballycanew,1
+SO,an_post_ie,Rosses Point,1
+L,an_post_ie,Kiltyclogher,1
+MN,an_post_ie,Three Mile House,1
+LH,an_post_ie,Termonfeckin,1
+KY,an_post_ie,Brosna,1
+G,an_post_ie,Roundstone,1
+D,an_post_ie,Rush,1
+WX,an_post_ie,The Ballagh,1
+WX,an_post_ie,Taghmon,1
+WX,an_post_ie,Wells,1
+WX,an_post_ie,Oulart,1
+WW,an_post_ie,Wicklow,1
+LH,an_post_ie,Castlebellingham,1
+WW,an_post_ie,Ballyguile,1
+D,an_post_ie,Skerries,1
+SO,an_post_ie,Dromore West,1
+WX,an_post_ie,Wellingtonbridge,1
+MN,an_post_ie,Castleblayney,1
+WX,an_post_ie,Courtown,1
+KY,an_post_ie,Lisselton,1
+LH,an_post_ie,Dromiskin,1
+CE,an_post_ie,Carrigaholt,1
+MN,an_post_ie,Monaghan,3
+CO,an_post_ie,Watergrasshill,1
+LH,an_post_ie,Clogherhead,1
+MO,an_post_ie,Crossmolina,1
+WD,an_post_ie,Youghal,1
+WX,an_post_ie,Fethard-On-Sea,1
+WX,an_post_ie,Bannow,1
+MN,an_post_ie,Scotstown,1
+SO,an_post_ie,Inniscrone,1
+WX,an_post_ie,Cleariestown,1
+MN,an_post_ie,Clontibret,1
+CO,an_post_ie,Dungourney,1
+CO,an_post_ie,Boherbue,1
+WX,an_post_ie,Ballygarrett,1
+KY,an_post_ie,Ballybunnion,1
+WX,an_post_ie,Castlebridge,1
+WX,an_post_ie,Kilmuckridge,1
+G,an_post_ie,Letterfrack,1
+MO,an_post_ie,Louisburgh,1
+LH,an_post_ie,Blackrock,1
+WX,an_post_ie,Blackwater,1
+CO,an_post_ie,Youghal,1
+CO,an_post_ie,Grenagh,1
+CO,an_post_ie,Carrignavar,1
+CO,an_post_ie,Kiskeam,1
+KY,an_post_ie,Lyracrompane,1
+WX,an_post_ie,Crosstown,1
+SO,an_post_ie,Easkey,1
+SO,an_post_ie,Grange,1
+CO,an_post_ie,Killeagh,1
+WD,an_post_ie,Ardmore,1
+WX,an_post_ie,Curracloe,1
+WX,an_post_ie,Wexford,2
+KY,an_post_ie,Ballyduff,1
+G,an_post_ie,Clifden,1
+G,an_post_ie,Tully More,1
+MO,an_post_ie,Killala,1
+WX,an_post_ie,Murrinstown,1
+CO,an_post_ie,Ballydesmond,1
+KY,an_post_ie,Lixnaw,1
+L,an_post_ie,Kinlough,1
+CO,an_post_ie,Castlemartyr,1
+CO,an_post_ie,Midleton,2
+CO,an_post_ie,Glanmire,1
+CO,an_post_ie,Donoughmore,1
+CO,an_post_ie,Ladysbridge,1
+KY,an_post_ie,Castleisland,2
+CO,an_post_ie,Carrigtohill,1
+LH,an_post_ie,Jenkinstown,1
+CO,an_post_ie,Glounthaune,1
+WX,an_post_ie,Bridgetown,1
+CO,an_post_ie,Ballymacoda,1
+DL,an_post_ie,Bundoran,1
+MN,an_post_ie,Emyvale,2
+CO,an_post_ie,Cork,22
+CO,an_post_ie,Blarney,2
+CO,an_post_ie,Millstreet,1
+CO,an_post_ie,Little Island,1
+CO,an_post_ie,Blackpool,1
+KY,an_post_ie,Causeway,1
+WX,an_post_ie,Killinick,1
+WX,an_post_ie,Kilmore,1
+CO,an_post_ie,Rylane,1
+CO,an_post_ie,Churchfield,1
+LH,an_post_ie,Riverstown,1
+DL,an_post_ie,Ballyshannon,1
+CO,an_post_ie,Mahon,1
+KY,an_post_ie,Scartaglen,1
+WX,an_post_ie,Rosslare,1
+KY,an_post_ie,Abbeydorney,1
+CO,an_post_ie,Passage West,1
+KY,an_post_ie,Rathmore,1
+CO,an_post_ie,Shanagarry,1
+CO,an_post_ie,Douglas,1
+MO,an_post_ie,Clare Island,1
+G,an_post_ie,Cleggan,1
+CO,an_post_ie,Macroom,7
+LH,an_post_ie,Carlingford,2
+CO,an_post_ie,Cobh,3
+CO,an_post_ie,Ballincollig,2
+KY,an_post_ie,Ardfert,2
+CO,an_post_ie,Upper Aghada,1
+LH,an_post_ie,Omeath,1
+DL,an_post_ie,Rossnowlagh,1
+CO,an_post_ie,Cloyne,1
+DL,an_post_ie,Pettigo,1
+WX,an_post_ie,Rosslare Harbour,1
+MO,an_post_ie,Ballycastle,1
+CO,an_post_ie,Ovens,1
+CO,an_post_ie,Coachford,1
+MO,an_post_ie,Achill Sound,1
+KY,an_post_ie,Ballyheige,1
+KY,an_post_ie,Tralee,2
+KY,an_post_ie,Farranfore,1
+DL,an_post_ie,Ballintra,1
+CO,an_post_ie,Carrigaline,1
+CO,an_post_ie,Crosshaven,1
+G,an_post_ie,Inishbofin,1
+MO,an_post_ie,Bangor Erris,1
+KY,an_post_ie,Killarney,4
+CO,an_post_ie,Ballinhassig,1
+DL,an_post_ie,Donegal,2
+CO,an_post_ie,Ballymakeera,1
+CO,an_post_ie,Crookstown,1
+CO,an_post_ie,Innishannon,2
+CO,an_post_ie,Minane Bridge,1
+MO,an_post_ie,Glenamoy,1
+CO,an_post_ie,Kilbarry,1
+KY,an_post_ie,Castlemaine,1
+DL,an_post_ie,Mountcharles,1
+DL,an_post_ie,Drumlonagher,1
+DL,an_post_ie,Bruckless,1
+DL,an_post_ie,Inver,1
+DL,an_post_ie,Killybegs,2
+KY,an_post_ie,Milltown,1
+CO,an_post_ie,Belgooly,1
+DL,an_post_ie,Kilcar,1
+KY,an_post_ie,Beaufort,1
+CO,an_post_ie,Bandon,2
+CO,an_post_ie,Inchigeelagh,1
+CO,an_post_ie,Kinsale,1
+DL,an_post_ie,Carrick,1
+CO,an_post_ie,Enniskeane,2
+KY,an_post_ie,Killorglin,1
+KY,an_post_ie,Castlegregory,1
+MO,an_post_ie,Belmullet,2
+KY,an_post_ie,Kilgarvan,1
+CO,an_post_ie,Ballinspittle,1
+CO,an_post_ie,Kilbrittain,1
+DL,an_post_ie,Glencolmcille,1
+DL,an_post_ie,Ardara,1
+DL,an_post_ie,Killygordan,1
+DL,an_post_ie,Ballybofey,2
+DL,an_post_ie,Glenties,1
+CO,an_post_ie,Dunmanway,1
+KY,an_post_ie,Annascaul,1
+KY,an_post_ie,Kenmare,1
+DL,an_post_ie,Castlefin,1
+KY,an_post_ie,Glenbeigh,1
+KY,an_post_ie,Glencar,1
+DL,an_post_ie,Cloghan,1
+CO,an_post_ie,Clonakilty,2
+DL,an_post_ie,Lifford,1
+CO,an_post_ie,Kealkill,1
+DL,an_post_ie,Portnoo,1
+DL,an_post_ie,Lettermacaward,1
+DL,an_post_ie,Convoy,1
+KY,an_post_ie,Blackwater Bridge,1
+DL,an_post_ie,Raphoe,1
+CO,an_post_ie,Drimoleague,1
+CO,an_post_ie,Glengarrif,1
+CO,an_post_ie,Rosscarbery,1
+KY,an_post_ie,Dingle,1
+CO,an_post_ie,Bantry,4
+DL,an_post_ie,Letterkenny,6
+CO,an_post_ie,Leap,1
+DL,an_post_ie,Saint Johnston,1
+DL,an_post_ie,Dunglow,1
+DL,an_post_ie,Manorcunningham,1
+KY,an_post_ie,Sneem,1
+KY,an_post_ie,Ventry,1
+DL,an_post_ie,Carrigans,1
+DL,an_post_ie,Church Hill,1
+KY,an_post_ie,Caherciveen,1
+DL,an_post_ie,Burtonport,1
+CO,an_post_ie,Skibbereen,1
+DL,an_post_ie,Arranmore,1
+DL,an_post_ie,Loughanure,1
+DL,an_post_ie,Killea,1
+CO,an_post_ie,Durrus,1
+DL,an_post_ie,Newtowncunningham,1
+KY,an_post_ie,Cahersiveen,1
+DL,an_post_ie,Annagry,1
+DL,an_post_ie,Dunlewey,1
+DL,an_post_ie,Kilmacrennan,1
+DL,an_post_ie,Kincasslagh,1
+DL,an_post_ie,Ramelton,1
+CO,an_post_ie,Ballydehob,1
+DL,an_post_ie,Burt,2
+KY,an_post_ie,Castlecove,1
+DL,an_post_ie,Bridgend,1
+DL,an_post_ie,Derrybeg,2
+KY,an_post_ie,Waterville,1
+DL,an_post_ie,Milford,1
+DL,an_post_ie,Fahan,1
+CO,an_post_ie,Bere Island,1
+CO,an_post_ie,Schull,1
+CO,an_post_ie,Eyeries,1
+CO,an_post_ie,Kilcrohane,1
+DL,an_post_ie,Rathmullan,1
+DL,an_post_ie,Muff,1
+DL,an_post_ie,Gortahork,1
+DL,an_post_ie,Creeslough,1
+KY,an_post_ie,Ballinskelligs,1
+CO,an_post_ie,Castletownbere,1
+KY,an_post_ie,Portmagee,1
+DL,an_post_ie,Falcarragh,1
+DL,an_post_ie,Kerrykeel,1
+DL,an_post_ie,Buncrana,1
+DL,an_post_ie,Cockhill,1
+DL,an_post_ie,Carrigart,1
+DL,an_post_ie,Crocknamurleog,1
+DL,an_post_ie,Redcastle,1
+DL,an_post_ie,Ballylar,1
+DL,an_post_ie,Moville,1
+DL,an_post_ie,Tory Island,1
+DL,an_post_ie,Greencastle,1
+DL,an_post_ie,Clonmany,1
+DL,an_post_ie,Carndonagh,1
+DL,an_post_ie,Gleneely,1
+DL,an_post_ie,Ballyliffin,2
+DL,an_post_ie,Malin,2
+DL,an_post_ie,Culdaff,1
+DL,an_post_ie,Malin Head,1
+L,applegreen,Kilkenny,2
+M,applegreen,unknown,6
+L,applegreen,Loch Garman,8
+M,applegreen,Ciarrai,7
+M,applegreen,County Cork,16
+M,applegreen,South Tipperary,2
+U,applegreen,County Donegal,10
+C,applegreen,Sligo,1
+C,applegreen,Maigh Eo,6
+U,applegreen,County Monaghan,5
+U,applegreen,An Cabhan,5
+C,applegreen,Roscommon,3
+L,applegreen,Lu,9
+L,applegreen,An Longfort,3
+C,applegreen,County Galway,8
+L,applegreen,An Mhi,11
+L,applegreen,An Iarmhi,3
+L,applegreen,unknown,23
+L,applegreen,Kildare,10
+L,applegreen,Fingal County,1
+L,applegreen,Dublin City,1
 UNKNOWN,applegreen,unknown,9
-LEINSTER,applegreen,Uibh Fhaili,5
-LEINSTER,applegreen,South Dublin,1
-LEINSTER,applegreen,Laois,5
-MUNSTER,applegreen,An Clar,4
-MUNSTER,applegreen,North Tipperary,2
-LEINSTER,applegreen,Wicklow,4
-MUNSTER,applegreen,County Limerick,5
-LEINSTER,applegreen,County Carlow,4
-MUNSTER,applegreen,Waterford,5
-LEINSTER,asics_eu,Dublin,1
-LEINSTER,asics_eu,Kildare,1
-LEINSTER,audi,Dublin,2
-MUNSTER,audi,Limerick,1
-MUNSTER,audi,Cork,1
-ULSTER,audi,Letterkenny,1
-MUNSTER,audi,Fermoy,1
-CONNAUGHT,audi,Ballina,1
+L,applegreen,Uibh Fhaili,5
+L,applegreen,South Dublin,1
+L,applegreen,Laois,5
+M,applegreen,An Clar,4
+M,applegreen,North Tipperary,2
+L,applegreen,Wicklow,4
+M,applegreen,County Limerick,5
+L,applegreen,County Carlow,4
+M,applegreen,Waterford,5
+L,asics_eu,Dublin,1
+L,asics_eu,Kildare,1
+L,audi,Dublin,2
+M,audi,Limerick,1
+M,audi,Cork,1
+U,audi,Letterkenny,1
+M,audi,Fermoy,1
+C,audi,Ballina,1
 UNKNOWN,audi,Sligo,1
-CONNAUGHT,audi,Galway,1
-LEINSTER,audi,"Drogheda, Co. Louth",1
-LEINSTER,audi,Kilkenny,1
-MUNSTER,audi,Waterford,1
-LEINSTER,audi,Wexford,1
-LEINSTER,audi,Athlone,1
-LEINSTER,audi,Naas,1
-SHANNONCOCLARE,avis,Shannon Co Clare,1
-IRELANDWESTAIRPORTKNOCK,avis,Mayo,1
-KILLARNEY,avis,Killarney,1
-KERRY,avis,Kerry,1
+C,audi,Galway,1
+L,audi,"Drogheda, Co. Louth",1
+L,audi,Kilkenny,1
+M,audi,Waterford,1
+L,audi,Wexford,1
+L,audi,Athlone,1
+L,audi,Naas,1
+CE,avis,Shannon Co Clare,1
+CO,avis,Mayo,1
+KE,avis,Killarney,1
+KY,avis,Kerry,1
 ARRIVALSHALL,avis,Dublin,1
-CORK,avis,Cork,1
-KILMAINHAM,avis,Dublin,2
-DUBLIN9,avis,Dublin,1
-COWEXFORD,bmw_group,Enniscorthy,1
-COKILDARE,bmw_group,Naas,1
-COCORK,bmw_group,Cork,1
-COWESTMEATH,bmw_group,Athlone,1
-DUBLIN11,bmw_group,Dublin,1
-COTIPPERARY,bmw_group,Cahir,1
-DUBLIN12,bmw_group,Dublin,1
-COLOUTH,bmw_group,Drogheda,1
-COLIMERICK,bmw_group,Limerick,1
-COWATERFORD,bmw_group,Waterford,1
-COSLIGO,bmw_group,Sligo,1
-CODUBLIN,bmw_group,Blackrock,1
-COKERRY,bmw_group,Castleisland,1
-COGALWAY,bmw_group,Galway City,1
+CO,avis,Cork,1
+LS,avis,Dublin,2
+D,avis,Dublin,1
+WX,bmw_group,Enniscorthy,1
+KE,bmw_group,Naas,1
+CO,bmw_group,Cork,1
+MH,bmw_group,Athlone,1
+D,bmw_group,Dublin,2
+TA,bmw_group,Cahir,1
+LH,bmw_group,Drogheda,1
+LK,bmw_group,Limerick,1
+WD,bmw_group,Waterford,1
+SO,bmw_group,Sligo,1
+D,bmw_group,Blackrock,1
+KY,bmw_group,Castleisland,1
+G,bmw_group,Galway City,1
 UNKNOWN,boots,unknown,78
-DUBLIN,botteg_aveneta,Dublin,1
+D,botteg_aveneta,Dublin,1
 UNKNOWN,bq,unknown,8
-LEINSTER,brewdog,unknown,1
+L,brewdog,unknown,1
 UNKNOWN,calvin_klein,Dublin Central,1
 UNKNOWN,calvin_klein,Clondalkin,1
 UNKNOWN,calvin_klein,Kildare,1
 UNKNOWN,calvin_klein,Blanchardstown,1
-KILDARE,carpetright_gb,Naas,1
-KILKENNY,carpetright_gb,Kilkenny,1
-DUBLIN,carpetright_gb,Dublin,2
-DUBLIN,carpetright_gb,Swords,1
-WEXFORD,carpetright_gb,Wexford,1
-DUBLIN,carpetright_gb,Tallaght,1
+KE,carpetright_gb,Naas,1
+KK,carpetright_gb,Kilkenny,1
+D,carpetright_gb,Dublin,2
+D,carpetright_gb,Swords,1
+WX,carpetright_gb,Wexford,1
+D,carpetright_gb,Tallaght,1
 UNKNOWN,centra_ie,unknown,477
 UNKNOWN,circle_k_ireland,Kilbeggan,1
 UNKNOWN,circle_k_ireland,Castlemaine,2
@@ -1255,17 +1254,17 @@ UNKNOWN,ernst_young,Waterford,1
 UNKNOWN,fatface,Wexford,1
 UNKNOWN,fatface,Co. Cork,1
 UNKNOWN,fatface,Co. Kerry,1
-CODUBLIN,fatface,Dundrum,1
+D,fatface,Dundrum,1
 UNKNOWN,fatface,Cork,1
-KILKENNY,fedex,Kilkenny City,1
-DUBLIN,fedex,Santry,1
-DUBLIN,fedex,Dublin,1
-CORK,fedex,Blarney,1
-CLARE,fedex,Shannon,2
-DUBLIN,five_guys_ie,Dublin,2
-DUBLIN,five_guys_ie,Dublin Clondalkin,1
-DUBLIN,five_guys_ie,Dublin Dundrum,1
-IELK,footlocker,Limerick,1
+KK,fedex,Kilkenny City,1
+D,fedex,Santry,1
+D,fedex,Dublin,1
+CO,fedex,Blarney,1
+CE,fedex,Shannon,2
+D,five_guys_ie,Dublin,2
+D,five_guys_ie,Dublin Clondalkin,1
+D,five_guys_ie,Dublin Dundrum,1
+KK,footlocker,Limerick,1
 IED,footlocker,SWORDS,1
 IED,footlocker,Dublin,5
 NY,footlocker,New York,5
@@ -1319,7 +1318,7 @@ UNKNOWN,ford,unknown,1
 UNKNOWN,ford,Dublin,1
 UNKNOWN,fossil,Kildare,2
 UNKNOWN,gbfs,unknown,85
-LEINSTER,google_offices,unknown,1
+L,google_offices,unknown,1
 UNKNOWN,hardrock,Dublin,2
 DUB,hilton,unknown,1
 UNKNOWN,hm,Dublin,7
@@ -1380,43 +1379,43 @@ UNKNOWN,holland_and_barrett,New Ross,1
 UNKNOWN,holland_and_barrett,Ardkeen,1
 UNKNOWN,holland_and_barrett,Longford,1
 UNKNOWN,holland_and_barrett,Dublin 22,1
-MUNSTER,homebase_gb_ie,Waterford,1
-CONNAUGHT,homebase_gb_ie,Sligo,1
-LEINSTER,homebase_gb_ie,Laois,1
-LEINSTER,homebase_gb_ie,An Mhi,1
-ULSTER,homebase_gb_ie,County Donegal,1
-LEINSTER,homebase_gb_ie,unknown,1
-LEINSTER,homebase_gb_ie,Lu,1
+M,homebase_gb_ie,Waterford,1
+C,homebase_gb_ie,Sligo,1
+L,homebase_gb_ie,Laois,1
+L,homebase_gb_ie,An Mhi,1
+U,homebase_gb_ie,County Donegal,1
+L,homebase_gb_ie,unknown,1
+L,homebase_gb_ie,Lu,1
 DB,hugo_boss,Dublin 1,1
 DB,hugo_boss,Dublin,2
 KD,hugo_boss,Kildare,1
 KD,hugo_boss,Kildare Village,1
 UNKNOWN,ikea,Dublin,1
-CORK,inver,unknown,16
-KILDARE,inver,unknown,5
-KILKENNY,inver,unknown,9
-MEATH,inver,unknown,1
-MONAGHAN,inver,unknown,1
-TIPPERARY,inver,unknown,11
-CARLOW,inver,unknown,3
-LIMERICK,inver,unknown,14
-CLARE,inver,unknown,10
-WATERFORD,inver,unknown,2
-KERRY,inver,unknown,10
-ROSCOMMON,inver,unknown,2
-WEXFORD,inver,unknown,2
-LAOIS,inver,unknown,3
-WICKLOW,inver,unknown,1
-GALWAY,inver,unknown,2
-OFFALY,inver,unknown,3
-LONGFORD,inver,unknown,1
-WESTMEATH,inver,unknown,1
-MAYO,inver,unknown,2
-LEINSTER,ionity,Kildare,2
-LEINSTER,ionity,An Iarmhi,1
-LEINSTER,ionity,An Mhi,1
-LEINSTER,ionity,Loch Garman,1
-MUNSTER,ionity,unknown,1
+CO,inver,unknown,16
+KE,inver,unknown,5
+KK,inver,unknown,9
+MH,inver,unknown,1
+MN,inver,unknown,1
+TA,inver,unknown,11
+CW,inver,unknown,3
+LK,inver,unknown,14
+CE,inver,unknown,10
+WD,inver,unknown,2
+KY,inver,unknown,10
+RN,inver,unknown,2
+WX,inver,unknown,2
+LS,inver,unknown,3
+WW,inver,unknown,1
+G,inver,unknown,2
+OY,inver,unknown,3
+LD,inver,unknown,1
+WH,inver,unknown,1
+MO,inver,unknown,2
+L,ionity,Kildare,2
+L,ionity,An Iarmhi,1
+L,ionity,An Mhi,1
+L,ionity,Loch Garman,1
+M,ionity,unknown,1
 UNKNOWN,jack_and_jones,Navan,1
 UNKNOWN,jack_and_jones,Dublin 9,1
 UNKNOWN,jack_and_jones,Limerick,2
@@ -1464,12 +1463,12 @@ UNKNOWN,jysk,Drogheda,1
 UNKNOWN,jysk,Port Laoise,1
 UNKNOWN,jysk,Navan,1
 UNKNOWN,jysk,Naas,1
-COUNTYCARLOW,j_d_wetherspoon,Carlow,1
-COUNTYCORK,j_d_wetherspoon,Cork,1
-COUNTYDUBLIN,j_d_wetherspoon,Dublin,4
-COUNTYDUBLIN,j_d_wetherspoon,Swords,1
-COUNTYDUBLIN,j_d_wetherspoon,Dún Laoghaire,1
-COUNTYWATERFORD,j_d_wetherspoon,Waterford,1
+CW,j_d_wetherspoon,Carlow,1
+CO,j_d_wetherspoon,Cork,1
+D,j_d_wetherspoon,Dublin,4
+D,j_d_wetherspoon,Swords,1
+D,j_d_wetherspoon,Dún Laoghaire,1
+WD,j_d_wetherspoon,Waterford,1
 UNKNOWN,leonidas,Cork,3
 UNKNOWN,leonidas,Dublin 2,1
 UNKNOWN,leonidas,Waterford,1
@@ -1482,150 +1481,144 @@ UNKNOWN,leonidas,KILKENNY,1
 UNKNOWN,lhw,Dublin,3
 UNKNOWN,lhw,Adare,1
 UNKNOWN,lhw,Killarney,1
-KILDARE,lidl_ie,Clane,1
-WATERFORD,lidl_ie,Waterford,2
-DUBLIN,lidl_ie,Dublin,24
-CORK,lidl_ie,Cobh,1
-WEXFORD,lidl_ie,Wexford,1
-CORK,lidl_ie,Cork,4
-WATERFORD,lidl_ie,Tramore,1
-TIPPERARY,lidl_ie,Templemore,1
-KILDARE,lidl_ie,Sallins,1
-DONEGAL,lidl_ie,Dungloe,1
-LIMERICK,lidl_ie,Limerick,3
-GALWAY,lidl_ie,Clifden,1
-CORK,lidl_ie,Kinsale,1
-GALWAY,lidl_ie,Oranmore,1
-CARLOW,lidl_ie,Tullow,1
-DONEGAL,lidl_ie,Millford,1
-MAYO,lidl_ie,Westport,1
-KILKENNY,lidl_ie,Kilkenny,1
-DUBLIN,lidl_ie,Swords,2
-DONEGAL,lidl_ie,Ballybofey,1
-WICKLOW,lidl_ie,Bray,1
-KILDARE,lidl_ie,Celbridge,1
-DUBLIN,lidl_ie,Dublin 14,1
-TIPPERARY,lidl_ie,Carrick-on-Suir,1
-KERRY,lidl_ie,Kenmare,1
-CORK,lidl_ie,Clonakilty,1
-GALWAY,lidl_ie,Galway,2
-DUBLIN,lidl_ie,Terenure,1
-DUBLIN,lidl_ie,Ballycullen,1
-KILDARE,lidl_ie,Kilcock,1
-DONEGAL,lidl_ie,Letterkenny,2
-DUBLIN,lidl_ie,East Wall,1
-DUBLIN,lidl_ie,Tallaght,2
-WESTMEATH,lidl_ie,Mullingar,2
-MAYO,lidl_ie,Ballina,2
-CORK,lidl_ie,Castleknock,1
-KILDARE,lidl_ie,Athy,1
-DUBLIN2,lidl_ie,unknown,1
-WEXFORD,lidl_ie,Gorey,1
-DUBLIN,lidl_ie,Portmarnock,1
-TIPPERARY,lidl_ie,Clonmel,1
-CORK,lidl_ie,Wilton,1
-KERRY,lidl_ie,Tralee,2
-CAVAN,lidl_ie,Virginia,1
-CORK,lidl_ie,Macroom,1
-SLIGO,lidl_ie,Sligo,1
-CORK,lidl_ie,Bantry,1
-TIPPERARY,lidl_ie,Nenagh,1
-DUBLIN,lidl_ie,Drumcondra,1
-CORK,lidl_ie,Cork - Churchfield,1
-DUBLIN,lidl_ie,Dublin 7,1
+KE,lidl_ie,Clane,1
+WD,lidl_ie,Waterford,2
+D,lidl_ie,Dublin,24
+CO,lidl_ie,Cobh,1
+WX,lidl_ie,Wexford,1
+CO,lidl_ie,Cork,4
+WD,lidl_ie,Tramore,1
+TA,lidl_ie,Templemore,1
+KE,lidl_ie,Sallins,1
+DL,lidl_ie,Dungloe,1
+LK,lidl_ie,Limerick,3
+G,lidl_ie,Clifden,1
+CO,lidl_ie,Kinsale,1
+G,lidl_ie,Oranmore,1
+CW,lidl_ie,Tullow,1
+DL,lidl_ie,Millford,1
+MO,lidl_ie,Westport,1
+KK,lidl_ie,Kilkenny,1
+D,lidl_ie,Swords,2
+DL,lidl_ie,Ballybofey,1
+WW,lidl_ie,Bray,1
+KE,lidl_ie,Celbridge,1
+D,lidl_ie,Dublin 14,1
+TA,lidl_ie,Carrick-on-Suir,1
+KY,lidl_ie,Kenmare,1
+CO,lidl_ie,Clonakilty,1
+G,lidl_ie,Galway,2
+D,lidl_ie,Terenure,1
+D,lidl_ie,Ballycullen,1
+KE,lidl_ie,Kilcock,1
+DL,lidl_ie,Letterkenny,2
+D,lidl_ie,East Wall,1
+D,lidl_ie,Tallaght,2
+WH,lidl_ie,Mullingar,2
+MO,lidl_ie,Ballina,2
+CO,lidl_ie,Castleknock,1
+KE,lidl_ie,Athy,1
+D,lidl_ie,unknown,5
+WX,lidl_ie,Gorey,1
+D,lidl_ie,Portmarnock,1
+TA,lidl_ie,Clonmel,1
+CO,lidl_ie,Wilton,1
+KY,lidl_ie,Tralee,2
+CN,lidl_ie,Virginia,1
+CO,lidl_ie,Macroom,1
+SO,lidl_ie,Sligo,1
+CO,lidl_ie,Bantry,1
+TA,lidl_ie,Nenagh,1
+D,lidl_ie,Drumcondra,1
+CO,lidl_ie,Cork - Churchfield,1
+D,lidl_ie,Dublin 7,1
 KANTURK,lidl_ie,unknown,1
-OFFALY,lidl_ie,Edenderry,1
-SLIGO,lidl_ie,unknown,1
-MITCHELSTOWN,lidl_ie,unknown,1
-LOUTH,lidl_ie,Drogheda,2
-OFFALY,lidl_ie,Birr,1
-MEATH,lidl_ie,Dunshaughlin,1
-DONEGAL,lidl_ie,unknown,1
-DUBLIN9,lidl_ie,Ballymun,1
-OFFALY,lidl_ie,Tullamore,2
-GALWAY,lidl_ie,Tuam,1
-ROSCOMMON,lidl_ie,Castlerea,1
-CORK,lidl_ie,Youghal,1
-KILDARE,lidl_ie,Kildare,1
-CORK,lidl_ie,Fermoy,1
-GALWAY,lidl_ie,unknown,2
-CLAREMORRIS,lidl_ie,unknown,1
-COTIPPERARY,lidl_ie,Thurles,1
-CLONSILLA,lidl_ie,Dublin 15,1
-BAGENALSTOWN,lidl_ie,Carlow,1
-LIMERICK,lidl_ie,unknown,2
-DUBLIN,lidl_ie,unknown,4
-LUCAN,lidl_ie,unknown,1
-CHARLEVILLE,lidl_ie,unknown,1
+OY,lidl_ie,Edenderry,1
+SO,lidl_ie,unknown,1
+MH,lidl_ie,unknown,1
+LH,lidl_ie,Drogheda,2
+OY,lidl_ie,Birr,1
+MH,lidl_ie,Dunshaughlin,1
+DL,lidl_ie,unknown,2
+D,lidl_ie,Ballymun,1
+OY,lidl_ie,Tullamore,2
+G,lidl_ie,Tuam,1
+RN,lidl_ie,Castlerea,1
+CO,lidl_ie,Youghal,1
+KE,lidl_ie,Kildare,1
+CO,lidl_ie,Fermoy,1
+G,lidl_ie,unknown,2
+CE,lidl_ie,unknown,2
+TA,lidl_ie,Thurles,1
+LS,lidl_ie,Dublin 15,1
+CW,lidl_ie,Carlow,2
+LK,lidl_ie,unknown,2
+CN,lidl_ie,unknown,1
+CW,lidl_ie,unknown,2
 LUSK,lidl_ie,unknown,1
-ENNISCORTHY,lidl_ie,Wexford,1
-BRAY,lidl_ie,unknown,1
-MALLOW,lidl_ie,unknown,1
-TIPPERARY,lidl_ie,unknown,1
-ARDEE,lidl_ie,unknown,1
-WICKLOW,lidl_ie,unknown,1
-CLONMEL,lidl_ie,unknown,1
-PORTLAOISE,lidl_ie,unknown,1
-CORK,lidl_ie,unknown,1
+CO,lidl_ie,Wexford,1
+TA,lidl_ie,unknown,2
+WW,lidl_ie,unknown,1
+LS,lidl_ie,unknown,1
+CO,lidl_ie,unknown,1
 GREYSTONES,lidl_ie,unknown,1
 BETTYSTOWN,lidl_ie,unknown,1
-KILKENNY,lidl_ie,unknown,1
-KERRY,lidl_ie,Listowel,1
-MEATH,lidl_ie,Ashbourne,1
-KILDARE,lidl_ie,Leixlip,1
-ROSCOMMON,lidl_ie,Carrick on Shannon,1
-LAOIS,lidl_ie,Portarlington,1
-MONAGHAN,lidl_ie,Castleblayney,1
-CARLOW,lidl_ie,Carlow,1
-KERRY,lidl_ie,Dingle,1
-MEATH,lidl_ie,Clonee,1
-KILDARE,lidl_ie,Newbridge,1
-KILKENNY,lidl_ie,Thomastown,1
-MONAGHAN,lidl_ie,Carrickmacross,1
-LOUTH,lidl_ie,Dundalk,2
-WATERFORD,lidl_ie,Dungarvan,1
-MAYO,lidl_ie,Castlebar,1
-CORK,lidl_ie,Bandon,1
-GALWAY,lidl_ie,Gort,1
-DUBLIN,lidl_ie,Dun Laoghaire,1
-KILDARE,lidl_ie,Naas,1
-ROSCOMMON,lidl_ie,Roscommon,1
-DONEGAL,lidl_ie,Bundoran,1
-MEATH,lidl_ie,Navan,1
-WESTMEATH,lidl_ie,Athlone,1
-KERRY,lidl_ie,Killarney,1
-WICKLOW,lidl_ie,Arklow,1
-CAVAN,lidl_ie,Cavan,1
-GALWAY,lidl_ie,Ballinasloe,1
-TIPPERARY,lidl_ie,Roscrea,1
-CLARE,lidl_ie,Shannon,1
-WEXFORD,lidl_ie,New Ross,1
-CORK,lidl_ie,Midleton,1
-DONEGAL,lidl_ie,Buncrana,1
-DUBLIN,lidl_ie,Baldoyle,1
-CLARE,lidl_ie,Ennis,1
-DUBLIN,lidl_ie,Dublin 1,1
-DUBLIN,lidl_ie,Ballyowen,1
-KERRY,lidl_ie,Castleisland,1
-MONAGHAN,lidl_ie,Monaghan,1
-LIMERICK,lidl_ie,Newcastlewest,1
-DUBLIN,lidl_ie,Deansgrange,1
-KILDARE,lidl_ie,Maynooth,1
-CORK,lidl_ie,Skibbereen,1
-TIPPERARY,lidl_ie,Cashel,1
-CORK,lidl_ie,Carrigaline,1
-MEATH,lidl_ie,Trim,1
-DUBLIN,lidl_ie,Balbriggan,1
+KK,lidl_ie,unknown,1
+KY,lidl_ie,Listowel,1
+MH,lidl_ie,Ashbourne,1
+KE,lidl_ie,Leixlip,1
+RN,lidl_ie,Carrick on Shannon,1
+LS,lidl_ie,Portarlington,1
+MN,lidl_ie,Castleblayney,1
+KY,lidl_ie,Dingle,1
+MH,lidl_ie,Clonee,1
+KE,lidl_ie,Newbridge,1
+KK,lidl_ie,Thomastown,1
+MN,lidl_ie,Carrickmacross,1
+LH,lidl_ie,Dundalk,2
+WD,lidl_ie,Dungarvan,1
+MO,lidl_ie,Castlebar,1
+CO,lidl_ie,Bandon,1
+G,lidl_ie,Gort,1
+D,lidl_ie,Dun Laoghaire,1
+KE,lidl_ie,Naas,1
+RN,lidl_ie,Roscommon,1
+DL,lidl_ie,Bundoran,1
+MH,lidl_ie,Navan,1
+WH,lidl_ie,Athlone,1
+KY,lidl_ie,Killarney,1
+WW,lidl_ie,Arklow,1
+CN,lidl_ie,Cavan,1
+G,lidl_ie,Ballinasloe,1
+TA,lidl_ie,Roscrea,1
+CE,lidl_ie,Shannon,1
+WX,lidl_ie,New Ross,1
+CO,lidl_ie,Midleton,1
+DL,lidl_ie,Buncrana,1
+D,lidl_ie,Baldoyle,1
+CE,lidl_ie,Ennis,1
+D,lidl_ie,Dublin 1,1
+D,lidl_ie,Ballyowen,1
+KY,lidl_ie,Castleisland,1
+MN,lidl_ie,Monaghan,1
+LK,lidl_ie,Newcastlewest,1
+D,lidl_ie,Deansgrange,1
+KE,lidl_ie,Maynooth,1
+CO,lidl_ie,Skibbereen,1
+TA,lidl_ie,Cashel,1
+CO,lidl_ie,Carrigaline,1
+MH,lidl_ie,Trim,1
+D,lidl_ie,Balbriggan,1
 UNKNOWN,longchamp,KILDARE,1
 UNKNOWN,longchamp,GALWAY,1
 UNKNOWN,longchamp,LIMERICK,1
 UNKNOWN,longchamp,CORK,1
 UNKNOWN,longchamp,DUBLIN,3
-DUBLIN,lovisa,Dublin,1
-LEINSTER,mail_boxes_etc_gb_ie,Dublin City,1
-LEINSTER,mail_boxes_etc_gb_ie,unknown,1
-MUNSTER,mail_boxes_etc_gb_ie,County Cork,1
-MUNSTER,mail_boxes_etc_gb_ie,Ciarrai,1
+D,lovisa,Dublin,1
+L,mail_boxes_etc_gb_ie,Dublin City,1
+L,mail_boxes_etc_gb_ie,unknown,1
+M,mail_boxes_etc_gb_ie,County Cork,1
+M,mail_boxes_etc_gb_ie,Ciarrai,1
 UNKNOWN,man_truck_and_bus,"Mullingar, Co. West Meath",1
 UNKNOWN,man_truck_and_bus,"New Ross,",1
 UNKNOWN,man_truck_and_bus,Donegal,1
@@ -1661,60 +1654,60 @@ UNKNOWN,marks_and_spencer,Dublin 1,1
 UNKNOWN,marks_and_spencer,Dublin 2,1
 UNKNOWN,marriott,Dublin,2
 UNKNOWN,marriott,Athlone,1
-DUBLIN,maxol_ie,Dublin,27
-CORK,maxol_ie,Cork,21
-KILKENNY,maxol_ie,Kilkenny,2
-WEXFORD,maxol_ie,Wexford,7
-CARLOW,maxol_ie,Carlow,3
-TIPPERARY,maxol_ie,Tipperary,2
-WATERFORD,maxol_ie,Waterford,5
-GALWAY,maxol_ie,Galway,6
-KERRY,maxol_ie,Kerry,4
-LIMERICK,maxol_ie,Limerick,12
-OFFALY,maxol_ie,Offaly,1
-MEATH,maxol_ie,Meath,6
-LOUTH,maxol_ie,Louth,7
-SLIGO,maxol_ie,Sligo,1
-LAOIS,maxol_ie,Laois,3
-KILDARE,maxol_ie,Kildare,10
-DONEGAL,maxol_ie,Donegal,5
-LEITRIM,maxol_ie,Leitrim,1
-CLARE,maxol_ie,Clare,3
-MONAGHAN,maxol_ie,Monaghan,2
-WICKLOW,maxol_ie,Wicklow,3
-WESTMEATH,maxol_ie,Westmeath,1
-MAYO,maxol_ie,Mayo,3
-LONGFORD,maxol_ie,Longford,1
-CAVAN,maxol_ie,Cavan,1
-DERRY,maxol_ie,Derry,1
-WEXFORD,mercedes_benz,WEXFORD,1
-LEINSTER,mercedes_benz,Dublin,6
-COUNTYWATERFORD,mercedes_benz,WATERFORD,1
-WESTMEATH,mercedes_benz,Moate,1
-CONNACHT,mercedes_benz,GALWAY,1
-COUNTYTIPPERARY,mercedes_benz,Clonmel,1
-COUNTYDUBLIN,mercedes_benz,Dublin,4
-COUNTYKERRY,mercedes_benz,Tralee ,1
-COUNTYLIMERICK,mercedes_benz,Limerick,2
-CORK,mercedes_benz,Cork,1
-CONNAUGHT,mercedes_benz,SLIGO,1
-MUNSTER,mercedes_benz,Cork,3
-MEATH,mercedes_benz,Navan,1
-DONEGAL,mercedes_benz,Lifford,1
-OFFALY,mercedes_benz,PORTARLINGTON,1
-COUNTYDUBLIN,mercedes_benz,DUBLIN,1
-COUNTYMONAGHAN,mercedes_benz,Kingscourt,1
-COUNTYCARLOW,mercedes_benz,Carlow,1
-COUNTYWESTMEATH,mercedes_benz,Athlone,1
-SLIGO,mercedes_benz,Sligo,1
-LEINSTER,mercedes_benz,Kildare,1
-CONNAUGHT,mercedes_benz,Galway,1
-LEINSTER,mercedes_benz,Wexford,1
-LEINSTER,mercedes_benz,"Oldcastle, County Meath",1
-LEINSTER,meta,unknown,2
-MUNSTER,meta,County Cork,1
-KILDARE,michaelkors,Kildare,2
-DUBLIN,michaelkors,Dublin,2
+D,maxol_ie,Dublin,27
+CO,maxol_ie,Cork,21
+KK,maxol_ie,Kilkenny,2
+WX,maxol_ie,Wexford,7
+CW,maxol_ie,Carlow,3
+TA,maxol_ie,Tipperary,2
+WD,maxol_ie,Waterford,5
+G,maxol_ie,Galway,6
+KY,maxol_ie,Kerry,4
+LK,maxol_ie,Limerick,12
+OY,maxol_ie,Offaly,1
+MH,maxol_ie,Meath,6
+LH,maxol_ie,Louth,7
+SO,maxol_ie,Sligo,1
+LS,maxol_ie,Laois,3
+KE,maxol_ie,Kildare,10
+DL,maxol_ie,Donegal,5
+L,maxol_ie,Leitrim,1
+CE,maxol_ie,Clare,3
+MN,maxol_ie,Monaghan,2
+WW,maxol_ie,Wicklow,3
+WH,maxol_ie,Westmeath,1
+MO,maxol_ie,Mayo,3
+LD,maxol_ie,Longford,1
+CN,maxol_ie,Cavan,1
+KY,maxol_ie,Derry,1
+WX,mercedes_benz,WEXFORD,1
+L,mercedes_benz,Dublin,6
+WD,mercedes_benz,WATERFORD,1
+WH,mercedes_benz,Moate,1
+C,mercedes_benz,GALWAY,1
+TA,mercedes_benz,Clonmel,1
+D,mercedes_benz,Dublin,4
+KY,mercedes_benz,Tralee ,1
+LK,mercedes_benz,Limerick,2
+CO,mercedes_benz,Cork,1
+C,mercedes_benz,SLIGO,1
+M,mercedes_benz,Cork,3
+MH,mercedes_benz,Navan,1
+DL,mercedes_benz,Lifford,1
+OY,mercedes_benz,PORTARLINGTON,1
+D,mercedes_benz,DUBLIN,1
+MN,mercedes_benz,Kingscourt,1
+CW,mercedes_benz,Carlow,1
+MH,mercedes_benz,Athlone,1
+SO,mercedes_benz,Sligo,1
+L,mercedes_benz,Kildare,1
+C,mercedes_benz,Galway,1
+L,mercedes_benz,Wexford,1
+L,mercedes_benz,"Oldcastle, County Meath",1
+L,meta,unknown,2
+M,meta,County Cork,1
+KE,michaelkors,Kildare,2
+D,michaelkors,Dublin,2
 UNKNOWN,moneygram,RATOATH,1
 UNKNOWN,moneygram,FERMOY,1
 UNKNOWN,moneygram,CONDOKIN,1
@@ -1763,12 +1756,12 @@ UNKNOWN,mr_price_ie,Ashbourne,1
 UNKNOWN,mr_price_ie,Naas,1
 UNKNOWN,mr_price_ie,Bettystown,1
 UNKNOWN,mr_price_ie,Drogheda,2
-COKILDARE,mr_price_ie,Newbridge,1
+KE,mr_price_ie,Newbridge,1
 UNKNOWN,mr_price_ie,Athy,1
 UNKNOWN,mr_price_ie,Arklow,1
 UNKNOWN,mr_price_ie,Carlow,2
 UNKNOWN,mr_price_ie,Dundalk,1
-LOUTH,mr_price_ie,Louth,1
+LH,mr_price_ie,Louth,1
 UNKNOWN,mr_price_ie,Mullingar,1
 UNKNOWN,mr_price_ie,PORTLAOISE,1
 UNKNOWN,mr_price_ie,Bunclody,1
@@ -1792,7 +1785,7 @@ UNKNOWN,mr_price_ie,Sligo,1
 UNKNOWN,mr_price_ie,Milltown,1
 UNKNOWN,mr_price_ie,Galway,2
 UNKNOWN,mr_price_ie,Swinford,1
-DONEGAL,mr_price_ie,Donegal,1
+DL,mr_price_ie,Donegal,1
 UNKNOWN,mr_price_ie,Midleton,1
 UNKNOWN,mr_price_ie,Castlebar,1
 UNKNOWN,mr_price_ie,Ballina,1
@@ -1800,10 +1793,9 @@ UNKNOWN,mr_price_ie,"LIMERICK,",1
 UNKNOWN,mr_price_ie,Cork City,1
 UNKNOWN,mr_price_ie,Ballincollig,1
 UNKNOWN,mr_price_ie,Bandon,1
-COKERRY,mr_price_ie,KERRY,1
-KERRY,mr_price_ie,KERRY,1
+KY,mr_price_ie,KERRY,2
 UNKNOWN,mr_price_ie,KERRY,1
-KERRY,mr_price_ie,Kerry,1
+KY,mr_price_ie,Kerry,1
 IRELAND,nandos,Dublin 24,1
 IRELAND,nandos,County Dublin,1
 IRELAND,nandos,"Quarryvale, Dublin 22",1
@@ -1822,29 +1814,29 @@ M,national,Clare,1
 KY,national,Kerry,1
 D,national,Dublin,1
 L,national,Dublin,1
-COWATERFORD,next,unknown,1
-WATERFORD,next,CO. WATERFORD,1
-COKERRY,next,TRALEE,1
-COSLIGO,next,SLIGO,1
-COMONAGHAN,next,MONAGHAN,1
-COUNTYKILDARE,next,COUNTY KILDARE,1
+WD,next,unknown,1
+WD,next,CO. WATERFORD,1
+KY,next,TRALEE,1
+SO,next,SLIGO,1
+MN,next,MONAGHAN,1
+KE,next,COUNTY KILDARE,1
 UNKNOWN,next,LIMERICK,2
-LETTERKENNY,next,CO. DONEGAL,1
-RAHOON,next,CO.GALWAY,1
+KK,next,CO. DONEGAL,1
+RN,next,CO.GALWAY,1
 UNKNOWN,next,DUBLIN,2
 UNKNOWN,next,DUBLIN 32,1
 UNKNOWN,next,Dublin,1
 UNKNOWN,next,DUBLIN 16,1
 UNKNOWN,next,CARRICKMINES,1
-DUBLIN,next,BLACKROCK,1
+D,next,BLACKROCK,1
 UNKNOWN,next,COUNTY LOUTH,1
-EIRE,next, CORK,1
+M,next, CORK,1
 UNKNOWN,next,CO. MAYO,1
-CARLOW,next,CO. CARLOW,1
+CW,next,CO. CARLOW,1
 UNKNOWN,next,COUNTY WESTMEATH,1
 UNKNOWN,next,CORK,1
 UNKNOWN,nike,Dublin,1
-ULSTER,nissan_europe,Aughnacloy,1
+U,nissan_europe,Aughnacloy,1
 UNKNOWN,nissan_europe,Cork,2
 UNKNOWN,nissan_europe,Co Dublin,2
 UNKNOWN,nissan_europe,Dublin 24,1
@@ -1878,7 +1870,7 @@ UNKNOWN,nissan_europe,Dublin 5,1
 UNKNOWN,obriens_ie,unknown,35
 UNKNOWN,pod_point,Co. Dublin,1
 UNKNOWN,pod_point,Ballymahon,1
-LEINSTER,quest_diagnostics,unknown,1
+L,quest_diagnostics,unknown,1
 UNKNOWN,renault,Limerick,4
 UNKNOWN,renault,Cork,4
 UNKNOWN,renault,"Waterford Rd, Kilkenny.R95 NH32",2
@@ -1931,9 +1923,9 @@ UNKNOWN,riverisland_ie_gb,Dublin 1,1
 UNKNOWN,riverisland_ie_gb,Dublin 2,1
 UNKNOWN,riverisland_ie_gb,Cork,2
 UNKNOWN,riverisland_ie_gb,Carlow,1
-COUNTYDUBLIN,sbarro,DUBLIN,1
-LEINSTER,sbarro,DUBLIN,1
-COUNTYDUBLIN,sbarro,unknown,1
+D,sbarro,DUBLIN,1
+L,sbarro,DUBLIN,1
+D,sbarro,unknown,1
 UNKNOWN,sbarro,Clondalkin,1
 UNKNOWN,scania,Carrigtwohill  Co Cork ,1
 UNKNOWN,scania,"North Road, Finglas,Co Dublin",1
@@ -1972,20 +1964,20 @@ TN,skoda,unknown,1
 KE,skoda,unknown,1
 WW,skoda,unknown,1
 LH,skoda,unknown,1
-COUNTYDUBLIN,smart,Dublin,2
-COUNTYLIMERICK,smart,Limerick,1
-COUNTYWESTMEATH,smart,Athlone,1
-MUNSTER,smart,Cork,1
-COUNTYCARLOW,smart,Carlow,1
-LEINSTER,smart,Kildare,1
-LEINSTER,smart,Wexford,1
-CONNAUGHT,smart,Galway,1
-SLIGO,smart,Sligo,1
-SLIGO,snap_fitness,Sligo,1
-MEATH,snap_fitness,Drogheda,1
-WATERFORD,snap_fitness,Waterford,1
-MEATH,snap_fitness,Navan,1
-GALWAY,snap_fitness,Galway,1
+D,smart,Dublin,2
+LK,smart,Limerick,1
+MH,smart,Athlone,1
+M,smart,Cork,1
+CW,smart,Carlow,1
+L,smart,Kildare,1
+L,smart,Wexford,1
+C,smart,Galway,1
+SO,smart,Sligo,1
+SO,snap_fitness,Sligo,1
+MH,snap_fitness,Drogheda,1
+WD,snap_fitness,Waterford,1
+MH,snap_fitness,Navan,1
+G,snap_fitness,Galway,1
 UNKNOWN,speed_queen,Dublin,6
 UNKNOWN,speed_queen,Ballinasloe,1
 UNKNOWN,speed_queen,Balieborough,1
@@ -2008,360 +2000,359 @@ UNKNOWN,speed_queen,Newross,1
 UNKNOWN,speed_queen,Athlone,1
 UNKNOWN,speed_queen,Galway,1
 UNKNOWN,speed_queen,Claremorris,1
-MUNSTER,starbucks_eu,Tralee,1
-CONNAUGHT,starbucks_eu,Galway,3
-MUNSTER,starbucks_eu,Shannon   Airport,1
-MUNSTER,starbucks_eu,Limerick,4
-MUNSTER,starbucks_eu,Cork,7
-MUNSTER,starbucks_eu,Douglas,1
-MUNSTER,starbucks_eu,Waterford,2
-MUNSTER,starbucks_eu,Co   Tipperary,1
-LEINSTER,starbucks_eu,Kilkenny,1
-LEINSTER,starbucks_eu,Co   Wicklow,1
-LEINSTER,starbucks_eu,Athlone,1
-LEINSTER,starbucks_eu,Kildare,1
-LEINSTER,starbucks_eu,Newbridge,1
-LEINSTER,starbucks_eu,Jigginstown,1
-LEINSTER,starbucks_eu,Howth,1
-LEINSTER,starbucks_eu,Dublin,41
-LEINSTER,starbucks_eu,Malahide,1
-LEINSTER,starbucks_eu,Swords,1
-LEINSTER,starbucks_eu,Bray,1
-LEINSTER,starbucks_eu,Cabinteely   Dublin,1
-LEINSTER,starbucks_eu,Co   Dublin,1
+M,starbucks_eu,Tralee,1
+C,starbucks_eu,Galway,3
+M,starbucks_eu,Shannon   Airport,1
+M,starbucks_eu,Limerick,4
+M,starbucks_eu,Cork,7
+M,starbucks_eu,Douglas,1
+M,starbucks_eu,Waterford,2
+M,starbucks_eu,Co   Tipperary,1
+L,starbucks_eu,Kilkenny,1
+L,starbucks_eu,Co   Wicklow,1
+L,starbucks_eu,Athlone,1
+L,starbucks_eu,Kildare,1
+L,starbucks_eu,Newbridge,1
+L,starbucks_eu,Jigginstown,1
+L,starbucks_eu,Howth,1
+L,starbucks_eu,Dublin,41
+L,starbucks_eu,Malahide,1
+L,starbucks_eu,Swords,1
+L,starbucks_eu,Bray,1
+L,starbucks_eu,Cabinteely   Dublin,1
+L,starbucks_eu,Co   Dublin,1
 UNKNOWN,starbucks_eu,Dublin,3
-LEINSTER,starbucks_eu,Drogheda,2
-LEINSTER,starbucks_eu,Dublin 1,2
+L,starbucks_eu,Drogheda,2
+L,starbucks_eu,Dublin 1,2
 UNKNOWN,starbucks_eu,Dublin 1,1
-LEINSTER,starbucks_eu,Dublin 7,1
-LEINSTER,starbucks_eu,Dublin 2,3
-LEINSTER,starbucks_eu,Lucan,1
-LEINSTER,starbucks_eu,Dundalk,1
-LOUTH,subway,West Street,1
-WICKLOW,subway,Bray Co. Wicklow,1
-WEXFORD,subway,Wexford Wexford,1
-WEXFORD,subway,Kilmore Meath,1
-WICKLOW,subway,Cullenmore Co. Wicklow,1
-WEXFORD,subway,Ferns Co. Wexford,1
-WEXFORD,subway,Gorey,1
-WEXFORD,subway,Drinagh Co. Wexford,1
-WESTMEATH,subway,Athlone Westmeath,1
-WATERFORD,subway,Waterford,2
-WESTMEATH,subway,Mullingar,2
-WATERFORD,subway,Waterford Co. Waterford,1
-TIPPERARY,subway,Tipperary,1
-WATERFORD,subway,Tramore Waterford,1
-TIPPERARY,subway,"Nenagh, Tipperary Co Tipperary",1
-WATERFORD,subway,Lemybrien Co. Waterford,1
-SLIGO,subway,Sligo,1
-TIPPERARY,subway,Birdhill Co. Tipperary,1
-TIPPERARY,subway,Cashel,1
-SLIGO,subway,Holyhill,1
-OFFALY,subway,Tullamore Co.Offaly,1
-MONAGHAN,subway,Monaghan,1
-MONAGHAN,subway,Clones Co. Monaghan,1
-MEATH,subway,Trim Meath,1
-MEATH,subway,Navan,2
-MEATH,subway,Ashbourne Co. Meath,1
-MAYO,subway,Swinford,1
-LOUTH,subway,Dundalk Louth,2
-LOUTH,subway,Dromikin Co. Louth,1
-LOUTH,subway,Drogheda County Louth,1
-LIMERICK,subway,Seefin Co. Offaly,1
-LIMERICK,subway,Newcastle West Co. Limerick,1
-LOUTH,subway,Ardee,1
-LIMERICK,subway,Limerick Co Limerick,1
-LIMERICK,subway,Limerick,4
-LIMERICK,subway,Newcastle West,1
-LIMERICK,subway,Limerick Co.Limerick,1
-LIMERICK,subway,Limerick County Limerick,1
-LIMERICK,subway,Castletroy,1
-LAOIS,subway,Midway,1
-LAOIS,subway,Portlaoise,1
-KILDARE,subway,Newbridge,1
-KILKENNY,subway,Kilkenny,2
-KILKENNY,subway,Paulstown Co. Kilkenny,1
-KILDARE,subway,Naas County Kildare,1
-KILDARE,subway,Monasterevin,1
-KILDARE,subway,Naas Co. Kildare,1
-KERRY,subway,Killarney,1
-KERRY,subway,Listowel,1
-KILDARE,subway,Celbridge,1
-KERRY,subway,Tralee Co. Kerry,1
-GALWAY,subway,Galway,3
-GALWAY,subway,Galway Co. Galway,1
-DUBLIN,subway,Tallaght Tallaght,1
-DUBLIN,subway,Santry D9,1
-DUBLIN,subway,Swords,1
-DUBLIN,subway,Swords County Dublin,1
-DUBLIN,subway,Swords Co. Dublin,1
-DUBLIN,subway,Sandyford Industrial Est,1
-DUBLIN,subway,Santry,1
-DUBLIN,subway,Rathfarnham,1
-DUBLIN,subway,Lucan Co. Dublin,1
-DUBLIN,subway,Inchicore Dublin 8,1
-DUBLIN,subway,Rathcoole Co Dublin,1
-DUBLIN,subway,Glasnevin,1
-DUBLIN,subway,Dublin,24
-DUBLIN,subway,Dublin Co. Dublin,1
-DUBLIN,subway,Dublin Dublin,2
-DUBLIN,subway,Dublin Dublin 16,1
-DUBLIN,subway,Dublin Dublin 15,1
-DUBLIN,subway,Dublin co dublin,1
-DUBLIN,subway,Dublin Co.Dublin,2
-DUBLIN,subway,Clondalkin,1
-DUBLIN,subway,Coolock,1
-DUBLIN,subway,Cherrywood Co.Dublin,1
-DUBLIN,subway,Ballyfermot,1
-DUBLIN,subway,Ballymount Cross,1
-DUBLIN,subway,Baldoyle Dublin,1
-DUBLIN,subway,Balbriggin,1
-DONEGAL,subway,Letterkenny,1
-DONEGAL,subway,Letterkenny Donegal,1
-DUBLIN,subway,Artane,1
-DONEGAL,subway,Buncrana Co. Donegal,1
-CORK,subway,Wilton,1
-CORK,subway,Fermoy,1
-CORK,subway,Midleton Cork,1
-CORK,subway,Glanmire Co. Cork,1
-CORK,subway,Cork Cork,2
-CORK,subway,Cork,3
-CORK,subway,Ballincollig Cork,1
-CLARE,subway,Shannon Co.Clare,1
-CORK,subway,Ballincollig Co. Cork,1
-CORK,subway,Corbally Co. Limerick,1
-CAVAN,subway,Poles Co. Cavan,1
-CLARE,subway,Ennis Co. Clare,1
-CLARE,subway,Ennis CO CLARE,1
-CARLOW,subway,Carlow,1
-DUBLIN,sunglass_hut_1,Dublin,6
-DUBLIN,superdry,Swords,1
-LIMERICK,superdry,Limerick,1
-KILDARE,superdry,Kildare,1
-DUBLIN,superdry,Dublin,1
-DERRY,superdry,Derry,1
-CORK,superdry,Cork,1
-DUBLIN,superdry,Blanchardstown,1
-COLIMERICK,supervalu_ie,Abbeyfeale,1
-COLAOIS,supervalu_ie,Abbeyleix,1
-COMAYO,supervalu_ie,Achill Sound,1
-COLOUTH,supervalu_ie,Ardee,1
-COWICKLOW,supervalu_ie,Arklow,1
-COMEATH,supervalu_ie,Ashbourne,1
-COLIMERICK,supervalu_ie,Askeaton,1
-CODUBLIN,supervalu_ie,City Centre,1
-COWESTMEATH,supervalu_ie,unknown,1
-COKILDARE,supervalu_ie,Athy,1
-CODUBLIN,supervalu_ie,Tallaght,2
-COCARLOW,supervalu_ie,Bagenalstown,1
-COCAVAN,supervalu_ie,Bailieborough,1
-CODUBLIN,supervalu_ie,Sandyford,1
-CODUBLIN,supervalu_ie,Balbriggan,1
-COROSCOMMON,supervalu_ie,Ballaghaderreen,1
-COMAYO,supervalu_ie,Ballina,1
-COLEITRIM,supervalu_ie,Ballinamore,1
-COGALWAY,supervalu_ie,Ballinasloe,1
-COCORK,supervalu_ie,Ballincollig,2
-COMAYO,supervalu_ie,Ballinrobe,1
-DUBLIN16,supervalu_ie,"Ballinteer,",1
-COSLIGO,supervalu_ie,Ballisodare,1
-CODONEGAL,supervalu_ie,Ballybofey,1
-COKERRY,supervalu_ie,Ballybunion,1
-COCAVAN,supervalu_ie,Ballyconnell,1
-COMAYO,supervalu_ie,Ballyhaunis,1
-COLONGFORD,supervalu_ie,Ballymahon,1
-COKILKENNY,supervalu_ie,Ballyragget,1
-CODUBLIN,supervalu_ie,Rathfarnham,1
-COWICKLOW,supervalu_ie,Baltinglass,1
-COOFFALY,supervalu_ie,Banagher,1
-COCORK,supervalu_ie,Bandon,1
-COCORK,supervalu_ie,Bantry,1
-COGALWAY,supervalu_ie,Barna,1
-COTIPPERARY,supervalu_ie,Roscrea,1
-COOFFALY,supervalu_ie,Birr,1
-COCORK,supervalu_ie,Blackrock,1
-CODUBLIN,supervalu_ie,"Blackrock,",1
-DUBLIN15,supervalu_ie,"Blanchardstown,",1
-COCORK,supervalu_ie,Blarney,1
-COWICKLOW,supervalu_ie,Blessington,1
-COCORK,supervalu_ie,Boherbue,1
-COROSCOMMON,supervalu_ie,Boyle,1
-WICKLOW,supervalu_ie,Bray,1
-COWICKLOW,supervalu_ie,"Bray,",1
-COWEXFORD,supervalu_ie,Bunclody,1
-CODONEGAL,supervalu_ie,Buncrana,1
-COKERRY,supervalu_ie,Caherciveen,1
-COTIPPERARY,supervalu_ie,Cahir,1
-COKILKENNY,supervalu_ie,Callan,1
-CODONEGAL,supervalu_ie,Carndonagh,1
-COWATERFORD,supervalu_ie,Cappoquin,1
-COCARLOW,supervalu_ie,Carlow,1
-COMONAGHAN,supervalu_ie,Carrickmacross,1
-COLEITRIM,supervalu_ie,Carrick-on-Shannon,1
-COTIPPERARY,supervalu_ie,Carrick-on-Suir,1
-COCORK,supervalu_ie,Carrigaline,1
-COTIPPERARY,supervalu_ie,Cashel,1
-COMAYO,supervalu_ie,Castlebar,1
-COMONAGHAN,supervalu_ie,Castleblayney,1
-COLIMERICK,supervalu_ie,Castleconnell,1
-COKERRY,supervalu_ie,Castleisland,1
-COROSCOMMON,supervalu_ie,Castlerea,1
-COCORK,supervalu_ie,Castletownbere,1
-COLIMERICK,supervalu_ie,"Castletroy,",1
-COCAVAN,supervalu_ie,Cavan Town,1
-COKILDARE,supervalu_ie,Celbridge,1
-COWICKLOW,supervalu_ie,"Greystones,",1
-COCORK,supervalu_ie,Charleville,1
-COKILDARE,supervalu_ie,Clane,1
-COGALWAY,supervalu_ie,Claregalway,1
-COMAYO,supervalu_ie,Claremorris,1
-COGALWAY,supervalu_ie,Clifden,1
-COCORK,supervalu_ie,Clonakilty,1
-COMONAGHAN,supervalu_ie,Clones,1
-COCORK,supervalu_ie,Cobh,1
-COCAVAN,supervalu_ie,Cootehill,1
-COLIMERICK,supervalu_ie,Corbally,1
-CODUBLIN,supervalu_ie,"Dalkey,",1
-CODUBLIN,supervalu_ie,Deansgrange,1
-COKERRY,supervalu_ie,Dingle,1
-CODUBLIN,supervalu_ie,Donabate,1
-CODONEGAL,supervalu_ie,Donegal Town,1
-COMEATH,supervalu_ie,Dunboyne,1
-COWATERFORD,supervalu_ie,Dungarvan,1
-CODONEGAL,supervalu_ie,Dungloe,1
-CODUBLIN,supervalu_ie,Dun Laoghaire,1
-COCORK,supervalu_ie,Dunmanway,1
-COMEATH,supervalu_ie,Dunshaughlin,1
-COLONGFORD,supervalu_ie,Edgeworthstown,1
-COMEATH,supervalu_ie,"Enfield,",1
-COWEXFORD,supervalu_ie,Enniscorthy,1
-COCLARE,supervalu_ie,Ennistymon,1
-GALWAY,supervalu_ie,unknown,1
-COCORK,supervalu_ie,Fermoy,1
-DUBLIN11,supervalu_ie,"Finglas,",1
-CODUBLIN,supervalu_ie,Firhouse,1
-COCORK,supervalu_ie,Glanmire,1
-COGALWAY,supervalu_ie,Glenamaddy,1
-COWEXFORD,supervalu_ie,Gorey,1
-COGALWAY,supervalu_ie,Gort,1
-COKILKENNY,supervalu_ie,Graiguenamagh,1
-COLONGFORD,supervalu_ie,Granard,1
-COCORK,supervalu_ie,Grange/Douglas,1
-COSLIGO,supervalu_ie,Grange,1
-COWICKLOW,supervalu_ie,Greystones,1
-COCARLOW,supervalu_ie,Hacketstown,1
-COCORK,supervalu_ie,Hollyhill,1
-COSLIGO,supervalu_ie,Ballymote,1
-COCORK,supervalu_ie,Kanturk,1
-COMEATH,supervalu_ie,Kells,1
-COKERRY,supervalu_ie,Kenmare,1
-WATERFORD,supervalu_ie,"Tramore Road,",1
-COKILDARE,supervalu_ie,unknown,2
-COCLARE,supervalu_ie,Killaloe,1
-COKERRY,supervalu_ie,Killarney,1
-CODUBLIN,supervalu_ie,Killester,1
-CODUBLIN,supervalu_ie,"Dunlaoire,",1
-COKERRY,supervalu_ie,Killorglin,1
-CODONEGAL,supervalu_ie,Killybegs,1
-COLIMERICK,supervalu_ie,Kilmallock,1
-COCLARE,supervalu_ie,Kilrush,1
-COMAYO,supervalu_ie,Kitimagh,1
-COCAVAN,supervalu_ie,Cavan,1
-COCORK,supervalu_ie,"Kinsale,",1
-DUBLIN16,supervalu_ie,"Templeogue,",1
-COGALWAY,supervalu_ie,Turloughmore,1
-COLONGFORD,supervalu_ie,Co Longford,1
-COKILDARE,supervalu_ie,Leixlip,1
-COKERRY,supervalu_ie,Listowel,1
-COLONGFORD,supervalu_ie,Longford,1
-COKILKENNY,supervalu_ie,Loughboy,1
-COGALWAY,supervalu_ie,Loughrea,1
-CODUBLIN,supervalu_ie,"Lucan,",1
-COCORK,supervalu_ie,Macroom,1
-CODUBLIN,supervalu_ie,Malahide,1
-COCORK,supervalu_ie,Mallow,1
-COLEITRIM,supervalu_ie,Manorhamilton,1
-COTIPPERARY,supervalu_ie,Clonmel,1
-COCORK,supervalu_ie,Mayfield,1
-COKILDARE,supervalu_ie,Maynooth,1
-COCORK,supervalu_ie,Midleton,1
-COCORK,supervalu_ie,Millstreet,1
-COCLARE,supervalu_ie,Miltown Malbay,1
-COCORK,supervalu_ie,Mitchelstown,1
-COWESTMEATH,supervalu_ie,Moate,1
-COMONAGHAN,supervalu_ie,Monaghan,1
-COKILDARE,supervalu_ie,Monasterevin,1
-COROSCOMMON,supervalu_ie,Athlone,1
-COGALWAY,supervalu_ie,unknown,1
-COLAOIS,supervalu_ie,Mountmellick,1
-CODUBLIN,supervalu_ie,Mount Merrion,1
-COGALWAY,supervalu_ie,Moycullen,1
-COWESTMEATH,supervalu_ie,Mullingar,1
-COKILDARE,supervalu_ie,"Naas,",1
-COMEATH,supervalu_ie,Navan,2
-COLIMERICK,supervalu_ie,Newcastle West,1
-COCORK,supervalu_ie,Newmarket,1
-COWEXFORD,supervalu_ie,New Ross,1
-DUBLIN17,supervalu_ie,"Coolock,",1
-COMEATH,supervalu_ie,Oldcastle,1
-DUBLIN20,supervalu_ie,Palmerstown,1
-COLAOIS,supervalu_ie,"Portlaoise,",1
-CODUBLIN,supervalu_ie,"Swords,",1
-COWEXFORD,supervalu_ie,Wexford Town,2
-COLAOIS,supervalu_ie,Portarlington,1
-COLAOIS,supervalu_ie,Portlaoise,1
-COGALWAY,supervalu_ie,Portumna,1
-CODUBLIN,supervalu_ie,Raheny,1
-DUBLIN6,supervalu_ie,"Ranelagh,",1
-DUBLIN15,supervalu_ie,"Rathborne,",1
-COLAOIS,supervalu_ie,Rathdowney,1
-DUBLIN6,supervalu_ie,"Rathgar,",1
-COMEATH,supervalu_ie,Ratoath,1
-COROSCOMMON,supervalu_ie,Roscommon,1
-COWEXFORD,supervalu_ie,Rosslare,1
-CODUBLIN,supervalu_ie,Clondalkin,1
-CODUBLIN,supervalu_ie,unknown,1
-COKILDARE,supervalu_ie,Sallins,1
-CODUBLIN,supervalu_ie,Santry,1
-CODUBLIN,supervalu_ie,Skerries,1
-COCORK,supervalu_ie,Skibbereen,1
-COLAOIS,supervalu_ie,Stradbally,1
-COROSCOMMON,supervalu_ie,Strokestown,1
-DUBLIN12,supervalu_ie,"Kimmage,",1
-CODUBLIN,supervalu_ie,Churchtown,1
-COLOUTH,supervalu_ie,Dundalk,1
-DUBLIN8,supervalu_ie,"Kilmainham,",1
-CODUBLIN,supervalu_ie,Lusk,1
-DUBLIN13,supervalu_ie,"Sutton,",1
-CODONEGAL,supervalu_ie,Bundoran,1
-CODUBLIN,supervalu_ie,Swords,1
-CODUBLIN,supervalu_ie,Talbot Street,1
-CODUBLIN,supervalu_ie,Templeogue,1
+L,starbucks_eu,Dublin 7,1
+L,starbucks_eu,Dublin 2,3
+L,starbucks_eu,Lucan,1
+L,starbucks_eu,Dundalk,1
+LH,subway,West Street,1
+WW,subway,Bray Co. Wicklow,1
+WX,subway,Wexford Wexford,1
+WX,subway,Kilmore Meath,1
+WW,subway,Cullenmore Co. Wicklow,1
+WX,subway,Ferns Co. Wexford,1
+WX,subway,Gorey,1
+WX,subway,Drinagh Co. Wexford,1
+WH,subway,Athlone Westmeath,1
+WD,subway,Waterford,2
+WH,subway,Mullingar,2
+WD,subway,Waterford Co. Waterford,1
+TA,subway,Tipperary,1
+WD,subway,Tramore Waterford,1
+TA,subway,"Nenagh, Tipperary Co Tipperary",1
+WD,subway,Lemybrien Co. Waterford,1
+SO,subway,Sligo,1
+TA,subway,Birdhill Co. Tipperary,1
+TA,subway,Cashel,1
+SO,subway,Holyhill,1
+OY,subway,Tullamore Co.Offaly,1
+MN,subway,Monaghan,1
+MN,subway,Clones Co. Monaghan,1
+MH,subway,Trim Meath,1
+MH,subway,Navan,2
+MH,subway,Ashbourne Co. Meath,1
+MO,subway,Swinford,1
+LH,subway,Dundalk Louth,2
+LH,subway,Dromikin Co. Louth,1
+LH,subway,Drogheda County Louth,1
+LK,subway,Seefin Co. Offaly,1
+LK,subway,Newcastle West Co. Limerick,1
+LH,subway,Ardee,1
+LK,subway,Limerick Co Limerick,1
+LK,subway,Limerick,4
+LK,subway,Newcastle West,1
+LK,subway,Limerick Co.Limerick,1
+LK,subway,Limerick County Limerick,1
+LK,subway,Castletroy,1
+LS,subway,Midway,1
+LS,subway,Portlaoise,1
+KE,subway,Newbridge,1
+KK,subway,Kilkenny,2
+KK,subway,Paulstown Co. Kilkenny,1
+KE,subway,Naas County Kildare,1
+KE,subway,Monasterevin,1
+KE,subway,Naas Co. Kildare,1
+KY,subway,Killarney,1
+KY,subway,Listowel,1
+KE,subway,Celbridge,1
+KY,subway,Tralee Co. Kerry,1
+G,subway,Galway,3
+G,subway,Galway Co. Galway,1
+D,subway,Tallaght Tallaght,1
+D,subway,Santry D9,1
+D,subway,Swords,1
+D,subway,Swords County Dublin,1
+D,subway,Swords Co. Dublin,1
+D,subway,Sandyford Industrial Est,1
+D,subway,Santry,1
+D,subway,Rathfarnham,1
+D,subway,Lucan Co. Dublin,1
+D,subway,Inchicore Dublin 8,1
+D,subway,Rathcoole Co Dublin,1
+D,subway,Glasnevin,1
+D,subway,Dublin,24
+D,subway,Dublin Co. Dublin,1
+D,subway,Dublin Dublin,2
+D,subway,Dublin Dublin 16,1
+D,subway,Dublin Dublin 15,1
+D,subway,Dublin co dublin,1
+D,subway,Dublin Co.Dublin,2
+D,subway,Clondalkin,1
+D,subway,Coolock,1
+D,subway,Cherrywood Co.Dublin,1
+D,subway,Ballyfermot,1
+D,subway,Ballymount Cross,1
+D,subway,Baldoyle Dublin,1
+D,subway,Balbriggin,1
+DL,subway,Letterkenny,1
+DL,subway,Letterkenny Donegal,1
+D,subway,Artane,1
+DL,subway,Buncrana Co. Donegal,1
+CO,subway,Wilton,1
+CO,subway,Fermoy,1
+CO,subway,Midleton Cork,1
+CO,subway,Glanmire Co. Cork,1
+CO,subway,Cork Cork,2
+CO,subway,Cork,3
+CO,subway,Ballincollig Cork,1
+CE,subway,Shannon Co.Clare,1
+CO,subway,Ballincollig Co. Cork,1
+CO,subway,Corbally Co. Limerick,1
+CN,subway,Poles Co. Cavan,1
+CE,subway,Ennis Co. Clare,1
+CE,subway,Ennis CO CLARE,1
+CW,subway,Carlow,1
+D,sunglass_hut_1,Dublin,6
+D,superdry,Swords,1
+LK,superdry,Limerick,1
+KE,superdry,Kildare,1
+D,superdry,Dublin,1
+KY,superdry,Derry,1
+CO,superdry,Cork,1
+D,superdry,Blanchardstown,1
+LK,supervalu_ie,Abbeyfeale,1
+LS,supervalu_ie,Abbeyleix,1
+MO,supervalu_ie,Achill Sound,1
+LH,supervalu_ie,Ardee,1
+WW,supervalu_ie,Arklow,1
+MH,supervalu_ie,Ashbourne,1
+LK,supervalu_ie,Askeaton,1
+D,supervalu_ie,City Centre,1
+MH,supervalu_ie,unknown,1
+KE,supervalu_ie,Athy,1
+D,supervalu_ie,Tallaght,2
+CW,supervalu_ie,Bagenalstown,1
+CN,supervalu_ie,Bailieborough,1
+D,supervalu_ie,Sandyford,1
+D,supervalu_ie,Balbriggan,1
+RN,supervalu_ie,Ballaghaderreen,1
+MO,supervalu_ie,Ballina,1
+L,supervalu_ie,Ballinamore,1
+G,supervalu_ie,Ballinasloe,1
+CO,supervalu_ie,Ballincollig,2
+MO,supervalu_ie,Ballinrobe,1
+D,supervalu_ie,"Ballinteer,",1
+SO,supervalu_ie,Ballisodare,1
+DL,supervalu_ie,Ballybofey,1
+KY,supervalu_ie,Ballybunion,1
+CN,supervalu_ie,Ballyconnell,1
+MO,supervalu_ie,Ballyhaunis,1
+LD,supervalu_ie,Ballymahon,1
+KK,supervalu_ie,Ballyragget,1
+D,supervalu_ie,Rathfarnham,1
+WW,supervalu_ie,Baltinglass,1
+OY,supervalu_ie,Banagher,1
+CO,supervalu_ie,Bandon,1
+CO,supervalu_ie,Bantry,1
+G,supervalu_ie,Barna,1
+TA,supervalu_ie,Roscrea,1
+OY,supervalu_ie,Birr,1
+CO,supervalu_ie,Blackrock,1
+D,supervalu_ie,"Blackrock,",1
+D,supervalu_ie,"Blanchardstown,",1
+CO,supervalu_ie,Blarney,1
+WW,supervalu_ie,Blessington,1
+CO,supervalu_ie,Boherbue,1
+RN,supervalu_ie,Boyle,1
+WW,supervalu_ie,Bray,1
+WW,supervalu_ie,"Bray,",1
+WX,supervalu_ie,Bunclody,1
+DL,supervalu_ie,Buncrana,1
+KY,supervalu_ie,Caherciveen,1
+TA,supervalu_ie,Cahir,1
+KK,supervalu_ie,Callan,1
+DL,supervalu_ie,Carndonagh,1
+WD,supervalu_ie,Cappoquin,1
+CW,supervalu_ie,Carlow,1
+MN,supervalu_ie,Carrickmacross,1
+L,supervalu_ie,Carrick-on-Shannon,1
+TA,supervalu_ie,Carrick-on-Suir,1
+CO,supervalu_ie,Carrigaline,1
+TA,supervalu_ie,Cashel,1
+MO,supervalu_ie,Castlebar,1
+MN,supervalu_ie,Castleblayney,1
+LK,supervalu_ie,Castleconnell,1
+KY,supervalu_ie,Castleisland,1
+RN,supervalu_ie,Castlerea,1
+CO,supervalu_ie,Castletownbere,1
+LK,supervalu_ie,"Castletroy,",1
+CN,supervalu_ie,Cavan Town,1
+KE,supervalu_ie,Celbridge,1
+WW,supervalu_ie,"Greystones,",1
+CO,supervalu_ie,Charleville,1
+KE,supervalu_ie,Clane,1
+G,supervalu_ie,Claregalway,1
+MO,supervalu_ie,Claremorris,1
+G,supervalu_ie,Clifden,1
+CO,supervalu_ie,Clonakilty,1
+MN,supervalu_ie,Clones,1
+CO,supervalu_ie,Cobh,1
+CN,supervalu_ie,Cootehill,1
+LK,supervalu_ie,Corbally,1
+D,supervalu_ie,"Dalkey,",1
+D,supervalu_ie,Deansgrange,1
+KY,supervalu_ie,Dingle,1
+D,supervalu_ie,Donabate,1
+DL,supervalu_ie,Donegal Town,1
+MH,supervalu_ie,Dunboyne,1
+WD,supervalu_ie,Dungarvan,1
+DL,supervalu_ie,Dungloe,1
+D,supervalu_ie,Dun Laoghaire,1
+CO,supervalu_ie,Dunmanway,1
+MH,supervalu_ie,Dunshaughlin,1
+LD,supervalu_ie,Edgeworthstown,1
+MH,supervalu_ie,"Enfield,",1
+WX,supervalu_ie,Enniscorthy,1
+CE,supervalu_ie,Ennistymon,1
+G,supervalu_ie,unknown,2
+CO,supervalu_ie,Fermoy,1
+D,supervalu_ie,"Finglas,",1
+D,supervalu_ie,Firhouse,1
+CO,supervalu_ie,Glanmire,1
+G,supervalu_ie,Glenamaddy,1
+WX,supervalu_ie,Gorey,1
+G,supervalu_ie,Gort,1
+KK,supervalu_ie,Graiguenamagh,1
+LD,supervalu_ie,Granard,1
+CO,supervalu_ie,Grange/Douglas,1
+SO,supervalu_ie,Grange,1
+WW,supervalu_ie,Greystones,1
+CW,supervalu_ie,Hacketstown,1
+CO,supervalu_ie,Hollyhill,1
+SO,supervalu_ie,Ballymote,1
+CO,supervalu_ie,Kanturk,1
+MH,supervalu_ie,Kells,1
+KY,supervalu_ie,Kenmare,1
+WD,supervalu_ie,"Tramore Road,",1
+KE,supervalu_ie,unknown,2
+CE,supervalu_ie,Killaloe,1
+KY,supervalu_ie,Killarney,1
+D,supervalu_ie,Killester,1
+D,supervalu_ie,"Dunlaoire,",1
+KY,supervalu_ie,Killorglin,1
+DL,supervalu_ie,Killybegs,1
+LK,supervalu_ie,Kilmallock,1
+CE,supervalu_ie,Kilrush,1
+MO,supervalu_ie,Kitimagh,1
+CN,supervalu_ie,Cavan,1
+CO,supervalu_ie,"Kinsale,",1
+D,supervalu_ie,"Templeogue,",1
+G,supervalu_ie,Turloughmore,1
+LD,supervalu_ie,Co Longford,1
+KE,supervalu_ie,Leixlip,1
+KY,supervalu_ie,Listowel,1
+LD,supervalu_ie,Longford,1
+KK,supervalu_ie,Loughboy,1
+G,supervalu_ie,Loughrea,1
+D,supervalu_ie,"Lucan,",1
+CO,supervalu_ie,Macroom,1
+D,supervalu_ie,Malahide,1
+CO,supervalu_ie,Mallow,1
+L,supervalu_ie,Manorhamilton,1
+TA,supervalu_ie,Clonmel,1
+CO,supervalu_ie,Mayfield,1
+KE,supervalu_ie,Maynooth,1
+CO,supervalu_ie,Midleton,1
+CO,supervalu_ie,Millstreet,1
+CE,supervalu_ie,Miltown Malbay,1
+CO,supervalu_ie,Mitchelstown,1
+MH,supervalu_ie,Moate,1
+MN,supervalu_ie,Monaghan,1
+KE,supervalu_ie,Monasterevin,1
+RN,supervalu_ie,Athlone,1
+LS,supervalu_ie,Mountmellick,1
+D,supervalu_ie,Mount Merrion,1
+G,supervalu_ie,Moycullen,1
+MH,supervalu_ie,Mullingar,1
+KE,supervalu_ie,"Naas,",1
+MH,supervalu_ie,Navan,2
+LK,supervalu_ie,Newcastle West,1
+CO,supervalu_ie,Newmarket,1
+WX,supervalu_ie,New Ross,1
+D,supervalu_ie,"Coolock,",1
+MH,supervalu_ie,Oldcastle,1
+D,supervalu_ie,Palmerstown,1
+LS,supervalu_ie,"Portlaoise,",1
+D,supervalu_ie,"Swords,",1
+WX,supervalu_ie,Wexford Town,2
+LS,supervalu_ie,Portarlington,1
+LS,supervalu_ie,Portlaoise,1
+G,supervalu_ie,Portumna,1
+D,supervalu_ie,Raheny,1
+D,supervalu_ie,"Ranelagh,",1
+D,supervalu_ie,"Rathborne,",1
+LS,supervalu_ie,Rathdowney,1
+D,supervalu_ie,"Rathgar,",1
+MH,supervalu_ie,Ratoath,1
+RN,supervalu_ie,Roscommon,1
+WX,supervalu_ie,Rosslare,1
+D,supervalu_ie,Clondalkin,1
+D,supervalu_ie,unknown,1
+KE,supervalu_ie,Sallins,1
+D,supervalu_ie,Santry,1
+D,supervalu_ie,Skerries,1
+CO,supervalu_ie,Skibbereen,1
+LS,supervalu_ie,Stradbally,1
+RN,supervalu_ie,Strokestown,1
+D,supervalu_ie,"Kimmage,",1
+D,supervalu_ie,Churchtown,1
+LH,supervalu_ie,Dundalk,1
+D,supervalu_ie,"Kilmainham,",1
+D,supervalu_ie,Lusk,1
+D,supervalu_ie,"Sutton,",1
+DL,supervalu_ie,Bundoran,1
+D,supervalu_ie,Swords,1
+D,supervalu_ie,Talbot Street,1
+D,supervalu_ie,Templeogue,1
 UNKNOWN,supervalu_ie,unknown,1
-COKILKENNY,supervalu_ie,Thomastown,1
-COTIPPERARY,supervalu_ie,unknown,1
-COTIPPERARY,supervalu_ie,Tipperary Town,1
-COCORK,supervalu_ie,Togher,1
-COCORK,supervalu_ie,unknown,1
-COKERRY,supervalu_ie,Tralee,1
-COWATERFORD,supervalu_ie,Tramore,1
-COMEATH,supervalu_ie,Trim,1
-COGALWAY,supervalu_ie,Tuam,1
-COSLIGO,supervalu_ie,Tubbercurry,1
-COCLARE,supervalu_ie,Tulla,1
-COCARLOW,supervalu_ie,Tullow,1
-DUBLIN15,supervalu_ie,"Tyrrelstown,",1
-COCAVAN,supervalu_ie,Virginia,1
-DUBLIN12,supervalu_ie,"Walkinstown,",1
-COWATERFORD,supervalu_ie,Waterford,1
-COWEXFORD,supervalu_ie,Wellingtonbridge,1
-COMAYO,supervalu_ie,Westport,1
-COWICKLOW,supervalu_ie,Wicklow Town,1
-COCORK,supervalu_ie,Youghal,1
-CODUBLIN,tanning_shop_ie,Dublin,2
-CODUBLIN,tanning_shop_ie,Dundrum,1
-CODUBLIN,tanning_shop_ie,Finglas Village,1
-COWICKLOW,tanning_shop_ie,Greystones,1
+KK,supervalu_ie,Thomastown,1
+TA,supervalu_ie,unknown,1
+TA,supervalu_ie,Tipperary Town,1
+CO,supervalu_ie,Togher,1
+CO,supervalu_ie,unknown,1
+KY,supervalu_ie,Tralee,1
+WD,supervalu_ie,Tramore,1
+MH,supervalu_ie,Trim,1
+G,supervalu_ie,Tuam,1
+SO,supervalu_ie,Tubbercurry,1
+CE,supervalu_ie,Tulla,1
+CW,supervalu_ie,Tullow,1
+D,supervalu_ie,"Tyrrelstown,",1
+CN,supervalu_ie,Virginia,1
+D,supervalu_ie,"Walkinstown,",1
+WD,supervalu_ie,Waterford,1
+WX,supervalu_ie,Wellingtonbridge,1
+MO,supervalu_ie,Westport,1
+WW,supervalu_ie,Wicklow Town,1
+CO,supervalu_ie,Youghal,1
+D,tanning_shop_ie,Dublin,2
+D,tanning_shop_ie,Dundrum,1
+D,tanning_shop_ie,Finglas Village,1
+WW,tanning_shop_ie,Greystones,1
 UNKNOWN,thebodyshop,COUNTY DUBLIN,1
 UNKNOWN,thebodyshop,DUBLIN,1
 UNKNOWN,thebodyshop,DUBLIN 2,1
@@ -2380,16 +2371,16 @@ UNKNOWN,therapie_clinic,Sligo,1
 UNKNOWN,therapie_clinic,Waterford,1
 UNKNOWN,therapie_clinic,Wexford,1
 UNKNOWN,the_north_face_eu,Kildare,1
-DUBLIN,the_north_face_eu,Dundrum,1
+D,the_north_face_eu,Dundrum,1
 UNKNOWN,the_north_face_eu,Cork,1
 UNKNOWN,the_north_face_eu,Dublin,1
-MUNSTER,the_range,Waterford,1
-COUNTYKERRY,the_range,Tralee,1
-DUBLIN,the_range,Northside,1
-KILDARE,the_range,Maynooth,1
-LIMERICK,the_range,Childers Road,1
-DUBLIN,the_range,Quarryvale,1
-CORK,the_range,unknown,1
+M,the_range,Waterford,1
+KY,the_range,Tralee,1
+D,the_range,Northside,1
+KE,the_range,Maynooth,1
+LK,the_range,Childers Road,1
+D,the_range,Quarryvale,1
+CO,the_range,unknown,1
 IRELAND,the_range,Carlow,1
 UNKNOWN,the_works,Killarney,1
 UNKNOWN,the_works,Dublin,3
@@ -2399,11 +2390,11 @@ UNKNOWN,the_works,Blackpool,1
 UNKNOWN,the_works,Kilkenny,1
 UNKNOWN,the_works,Swords,1
 UNKNOWN,the_works,Gorey,1
-LEINSTER,tier,unknown,94
-LEINSTER,tier,Fingal County,87
-MUNSTER,tier,County Limerick,1
+L,tier,unknown,94
+L,tier,Fingal County,87
+M,tier,County Limerick,1
 UNKNOWN,timberland,Dublin,5
-DUBLIN,timberland,Dublin,1
+D,timberland,Dublin,1
 UNKNOWN,timberland,Limerick,2
 UNKNOWN,timberland,Cork,2
 UNKNOWN,timberland,Kildare,1
@@ -2444,8 +2435,8 @@ UNKNOWN,united_colors_of_benetton,NAAS,1
 UNKNOWN,united_colors_of_benetton,KILKENNY,2
 UNKNOWN,united_colors_of_benetton,WATERFORD,1
 UNKNOWN,united_colors_of_benetton,CORK,1
-DUBLIN,vans,Dublin,3
-KILDARE,vans,Kildare,1
+D,vans,Dublin,3
+KE,vans,Kildare,1
 UNKNOWN,visa,TUAM,4
 UNKNOWN,visa,BLARNEY,3
 UNKNOWN,visa,INNISCRONE,1
@@ -2695,1459 +2686,1268 @@ UNKNOWN,visa,TIMOLEAGUE,1
 UNKNOWN,visa,RATHNEW,3
 UNKNOWN,visa,GLENBEIGH,1
 UNKNOWN,visa,MILTON MOWBRAY,1
-COCORK,visa,SKIBBEREEN,2
+CO,visa,SKIBBEREEN,4
 UNKNOWN,visa,CO. CORK,35
-CORK,visa,SKIBBEREEN,2
-COUNTYCORK,visa,CLONAKILTY,1
-COCORK,visa,CLONAKILTY,2
-CORK,visa,CLONAKILTY,2
-CORK,visa,TIMOLEAGUE,1
+CO,visa,CLONAKILTY,5
+CO,visa,TIMOLEAGUE,1
 UNKNOWN,visa,HARBOURVIEW,1
-CORK,visa,KINSALE,1
+CO,visa,KINSALE,1
 UNKNOWN,visa,DRINAGH,1
-CORK,visa,UNION HALL,1
-COCORK,visa,DRIMOLEAGUE,1
-CORK,visa,DONERAILE,1
-COCORK,visa,CASTLETOWNBERE,1
-COCORK,visa,BANDON,3
-COCORK,visa,MIDLETON,2
-COUNTYCORK,visa,BANDON,1
-CORK,visa,BANDON,1
-CORK,visa,INNISHANNON,1
-COCORK,visa,CROSSHAVEN,1
-CORK,visa,DUNMANWAY,1
-CORK,visa,BANTRY,1
-CORK,visa,CARRIGALINE,1
-COUNTYCORK,visa,CARRIGALINE,1
-COCORK,visa,DUNMANWAY,1
+CO,visa,UNION HALL,1
+CO,visa,DRIMOLEAGUE,1
+CO,visa,DONERAILE,1
+CO,visa,CASTLETOWNBERE,1
+CO,visa,BANDON,5
+CO,visa,MIDLETON,4
+CO,visa,INNISHANNON,1
+CO,visa,CROSSHAVEN,1
+CO,visa,DUNMANWAY,2
+CO,visa,BANTRY,1
+CO,visa,CARRIGALINE,2
 UNKNOWN,visa,CARRIGALINE,1
 UNKNOWN,visa,"NEWTOWN, BANTRY CORK",1
 UNKNOWN,visa,POWERTOWN,1
-COCORK,visa,CLOYNE,1
-CORK,visa,COBH,1
+CO,visa,CLOYNE,1
+CO,visa,COBH,3
 UNKNOWN,visa,LOUTH,4
-CORK,visa,CASTLETOWN BEREHAVEN,1
-COUNTYCORK,visa,CORK,3
-COCORK,visa,COBH,2
+CO,visa,CASTLETOWN BEREHAVEN,1
+CO,visa,CORK,21
 UNKNOWN,visa,CORK,34
-COCORK,visa,CORK,16
 UNKNOWN,visa,CASTLEMARTYR,1
 UNKNOWN,visa,DONNYBROOK,3
-COCORK,visa,YOUGHAL,2
-COCORK,visa,DOUGLAS,1
+CO,visa,YOUGHAL,3
+CO,visa,DOUGLAS,2
 UNKNOWN,visa,DOUGLAS,3
-COUNTYCORK,visa,DOUGLAS,1
 UNKNOWN,visa,DOUGLAS CORK,1
 UNKNOWN,visa,CURRAGHCONWAY,1
-CORK,visa,CORK,1
-COUNTYCORK,visa,MIDLETON,1
-COUNTYCORK,visa,BISHOPSTOWN,1
+CO,visa,BISHOPSTOWN,5
 UNKNOWN,visa,WILTON,5
-CORK,visa,TOGHER,1
-CORK,visa,MIDLETON,1
-COCORK,visa,MALLOW,6
+CO,visa,TOGHER,2
+CO,visa,MALLOW,7
 UNKNOWN,visa,"MIDLETON, CO. CORK",1
 UNKNOWN,visa,BEAUMONT,1
-COCORK,visa,BLACKROCK,1
+CO,visa,BLACKROCK,2
 UNKNOWN,visa,CO.CORK,1
-CORK,visa,BISHOPSTOWN,1
-COCORK,visa,BISHOPSTOWN,3
 UNKNOWN,visa,LITTLE ISLAND,1
-COCORK,visa,CO. CORK,1
-CORK,visa,YOUGHAL,1
+CO,visa,CO. CORK,1
 UNKNOWN,visa,CARRIGTWOHILL,1
-COCORK,visa,MAHON POINT,1
+CO,visa,MAHON POINT,1
 UNKNOWN,visa,MAHON,1
 UNKNOWN,visa,MAYFIELD,1
 UNKNOWN,visa,CO. DUBLIN,21
-CORK,visa,BLACKROCK,1
 UNKNOWN,visa,BALLINTEMPLE,1
 UNKNOWN,visa,BISHOPSTOWN CORK,1
-COCORK,visa,BALLINEEN,1
+CO,visa,BALLINEEN,1
 UNKNOWN,visa,DENNEHYS CROSS,1
-COCORK,visa,GLOUNTHAUNE,1
-CORKC,visa,CORK,1
-CARLOW,visa,CORK,1
+CO,visa,GLOUNTHAUNE,1
+CW,visa,CORK,1
 UNKNOWN,visa,"GLANMIRE, CORK",1
 UNKNOWN,visa,TIVOLI,1
-CORK,visa,LOWER GLANMORE,1
-COCORK,visa,BALLINCOLLIG,3
+CO,visa,LOWER GLANMORE,1
+CO,visa,BALLINCOLLIG,6
 UNKNOWN,visa,NEW STREET,1
-COUNTYCORK,visa,BALLINCOLLIG,1
-CORK,visa,BALLINCOLLIG,2
-CORK,visa,MAYFIELD,1
-COCORK,visa,BLACKPOOL,5
+CO,visa,MAYFIELD,1
+CO,visa,BLACKPOOL,5
 UNKNOWN,visa,GLANMIRE,1
-COCORK,visa,GRAND PARADE,1
+CO,visa,GRAND PARADE,1
 UNKNOWN,visa,"CARRIGROHANE, C CORK",1
-COCORK,visa,BLARNEY,2
-COCORK,visa,COACHFORD,1
-COCORK,visa,MACROOM,2
-COUNTYCORK,visa,MACROOM,1
-CORK,visa,MACROOM,1
-COWATERFORD,visa,DUNMORE EAST,1
+CO,visa,BLARNEY,2
+CO,visa,COACHFORD,1
+CO,visa,MACROOM,4
+WD,visa,DUNMORE EAST,1
 UNKNOWN,visa,CO. WATERFORD,15
-COCORK,visa,WATERGRASSHILL,1
-COWATERFORD,visa,DUNGARVAN,2
-COUNTYWATERFORD,visa,DUNGARVAN,1
-WATERFORD,visa,DUNGARVAN,1
+CO,visa,WATERGRASSHILL,1
+WD,visa,DUNGARVAN,4
 UNKNOWN,visa,KINGSCOURT,2
 UNKNOWN,visa,CO. KERRY,11
-KERRY,visa,KENMARE,1
-WATERFORD,visa,TRAMORE,2
-COWATERFORD,visa,TRAMORE,2
-COKERRY,visa,KENMARE,1
+KY,visa,KENMARE,2
+WD,visa,TRAMORE,4
 UNKNOWN,visa,TRAMORE WATERFORD,2
-COKERRY,visa,SNEEM,1
-COCORK,visa,GRENAGH,1
+KY,visa,SNEEM,1
+CO,visa,GRENAGH,1
 UNKNOWN,visa,WATERFORD,11
 UNKNOWN,visa,ROSSLARE HARBOUR,1
-COWEXFORD,visa,WEXFORD,5
-COKERRY,visa,WATERVILLE,1
+WX,visa,WEXFORD,9
+KY,visa,WATERVILLE,1
 UNKNOWN,visa,KILLANICK,1
-COCORK,visa,RATHCORMAC,1
+CO,visa,RATHCORMAC,1
 UNKNOWN,visa,GEASHILL,1
-COWEXFORD,visa,ROSSLARE,1
+WX,visa,ROSSLARE,1
 UNKNOWN,visa,KILMACTHOMAS,3
 UNKNOWN,visa,LISMORE,1
 UNKNOWN,visa,CO WEXFORD,1
-COWATERFORD,visa,WATERFORD,7
-WATERFORD,visa,DUNMORE ROAD,2
+WD,visa,WATERFORD,11
+WD,visa,DUNMORE ROAD,2
 UNKNOWN,visa,ARDKEEN VILLAGE,2
-WATERFORD,visa,ARDKEEN,1
+WD,visa,ARDKEEN,1
 UNKNOWN,visa,KINGSMEADOW,1
-COCORK,visa,FERMOY,3
-WATERFORD,visa,LISDUGGAN,1
-WATERFORD,visa,WATERFORD,3
+CO,visa,FERMOY,5
+WD,visa,LISDUGGAN,1
 UNKNOWN,visa,KILMEADEN,1
 UNKNOWN,visa,CO. WEXFORD,10
-CORK,visa,FERMOY,2
-COWATERFORD,visa,TALLOW,1
-WEXFORD,visa,WEXFORD TOWN,1
-CORK,visa,MILLSTREET,1
-COCORK,visa,MILLSTREET,1
+WD,visa,TALLOW,1
+WX,visa,WEXFORD TOWN,1
+CO,visa,MILLSTREET,2
 UNKNOWN,visa,TAGHMON,1
-WEXFORD,visa,NEW ROSS,3
-WEXFORD,visa,WEXFORD,3
-COUNTYWEXFORD,visa,WEXFORD,1
+WX,visa,NEW ROSS,7
 UNKNOWN,visa,DUNCANNON,1
-WEXFORD,visa,"1798 STREET, REDMOND ROAD",1
+WX,visa,"1798 STREET, REDMOND ROAD",1
 UNKNOWN,visa,CO CORK,1
 UNKNOWN,visa,BLACKROCK,8
-COUNTYCORK,visa,MALLOW,1
-COWEXFORD,visa,NEW ROSS,3
 UNKNOWN,visa,MOONCOIN,1
-COKERRY,visa,CAHERCIVEEN,1
+KY,visa,CAHERCIVEEN,1
 UNKNOWN,visa,PORTLAW,1
-COKERRY,visa,RATHMORE,2
-CORK,visa,CAHIRCIVEEN,1
-COKERRY,visa,CAHIRCIVEEN,1
-DUBLIN12,visa,OAK CLOSE,1
-COWEXFORD,visa,CASTLEBRIDGE,1
-COKERRY,visa,KILLARNEY,5
-KERRY,visa,KILLARNEY,1
+KY,visa,RATHMORE,2
+CO,visa,CAHIRCIVEEN,1
+KY,visa,CAHIRCIVEEN,1
+D,visa,OAK CLOSE,1
+WX,visa,CASTLEBRIDGE,1
+KY,visa,KILLARNEY,7
 UNKNOWN,visa,SNEEM,1
 UNKNOWN,visa,MILLTOWN,3
 UNKNOWN,visa,CROMANE,1
-COUNTYKERRY,visa,KILLARNEY,1
 UNKNOWN,visa,CO. TIPPERARY,11
-CORK,visa,KANTURK,1
-TIPPERARY,visa,CARRICKBEG,1
-COCORK,visa,KANTURK,1
-COUNTYWATERFORD,visa,WATERFORD,1
-WEXFORD,visa,MULLINAVAT,1
-COCORK,visa,BOHERBUE,1
-TIPPERARY,visa,CARRICK-ON-SUIR,1
-COTIPPERARY,visa,CARRICK-ON-SUIR,1
-COUNTYWEXFORD,visa,NEW ROSS,1
-COCORK,visa,KILDORRERY,1
+CO,visa,KANTURK,2
+TA,visa,CARRICKBEG,1
+WX,visa,MULLINAVAT,1
+CO,visa,BOHERBUE,1
+TA,visa,CARRICK-ON-SUIR,2
+CO,visa,KILDORRERY,1
 UNKNOWN,visa,CLONEE,1
 UNKNOWN,visa,MITCHELSTOWN,1
-COKERRY,visa,GLENBEIGH,1
-CORK,visa,MITCHELSTOWN,1
-COUNTYCORK,visa,MITCHELSTOWN,1
-CORK,visa,BUTTEVANT,1
-COTIPPERARY,visa,CLONMEL,3
-TIPPERARY,visa,CLONMEL,2
-TIPPERARYSOUTHRIDING,visa,CLONMEL,1
-COTIPPERARY,visa,"WATERFORD ROAD, CLONMEL",1
-KERRY,visa,KILLORGLIN,1
-COKERRY,visa,KILLORGLIN,1
-COCORK,visa,BALLYDESMOND,1
-COWEXFORD,visa,KILMUCKRIDGE,1
-COWEXFORD,visa,ENNISCORTHY,3
-WEXFORD,visa,ENNISCORTHY,1
-TIPPERARY,visa,CAHIR,1
-COTIPPERARY,visa,CAHIR,1
+KY,visa,GLENBEIGH,1
+CO,visa,MITCHELSTOWN,2
+CO,visa,BUTTEVANT,1
+TA,visa,CLONMEL,6
+TA,visa,"WATERFORD ROAD, CLONMEL",1
+KY,visa,KILLORGLIN,2
+CO,visa,BALLYDESMOND,1
+WX,visa,KILMUCKRIDGE,1
+WX,visa,ENNISCORTHY,4
+TA,visa,CAHIR,2
 UNKNOWN,visa,ROXBORO,1
-COKERRY,visa,CASTLEISLAND,2
-KERRY,visa,CASTLEISLAND,1
-COKERRY,visa,DINGLE,1
-KERRY,visa,DINGLE,1
-COCORK,visa,CHARLEVILLE,1
-CORK,visa,CHARLEVILLE,1
+KY,visa,CASTLEISLAND,3
+KY,visa,DINGLE,2
+CO,visa,CHARLEVILLE,2
 UNKNOWN,visa,FETHARD,1
 UNKNOWN,visa,FETHARD-ON-SEA,1
-COUNTYKILKENNY,visa,KILKENNY,2
+KK,visa,KILKENNY,9
 UNKNOWN,visa,CO. KILKENNY,9
-COLIMERICK,visa,DROMCOLLOGHER,1
-DUBLIN18,visa,BLACK GLEN,1
-LIMERICK,visa,KILMALLOCK,1
+LK,visa,DROMCOLLOGHER,1
+D,visa,BLACK GLEN,1
+LK,visa,KILMALLOCK,2
 UNKNOWN,visa,"COURTOWN, CO. WEXFORD",1
-COWEXFORD,visa,COURTOWN,1
-COWEXFORD,visa,CAMOLIN,1
-COKERRY,visa,TRALEE,7
+WX,visa,COURTOWN,1
+WX,visa,CAMOLIN,1
+KY,visa,TRALEE,9
 UNKNOWN,visa,BRUFF,2
-COUNTYKERRY,visa,TRALEE,1
-KERRY,visa,TRALEE,1
 UNKNOWN,visa,RATHCOOLE,5
-COKERRY,visa,CO KERRY,1
-COKERRY,visa,"CLONALOUR, TRALEE",1
+KY,visa,CO KERRY,1
+KY,visa,"CLONALOUR, TRALEE",1
 UNKNOWN,visa,"DINGLE,KERRY",1
-COCARLOW,visa,BORRIS,1
-COTIPPERARY,visa,TIPPERARY,2
-TIPPERARY,visa,TIPPERARY,1
+CW,visa,BORRIS,1
+TA,visa,TIPPERARY,3
 UNKNOWN,visa,CO. CARLOW,5
 UNKNOWN,visa,TIPPERARY TOWN,1
-LAOIS,visa,BORRIS,1
-COKERRY,visa,CASTLEGREGORY,1
-COTIPPERARY,visa,CASHEL,2
-TIPPERARY,visa,CASHEL,1
-COKILKENNY,visa,BENNETTSBRIDGE,1
-WEXFORD,visa,GOREY,2
-COWEXFORD,visa,GOREY,2
-COUNTYWEXFORD,visa,GOREY,1
-COWEXFORD,visa,BUNCLODY,2
+LS,visa,BORRIS,1
+KY,visa,CASTLEGREGORY,1
+TA,visa,CASHEL,3
+KK,visa,BENNETTSBRIDGE,1
+WX,visa,GOREY,5
+WX,visa,BUNCLODY,2
 UNKNOWN,visa,CO. LIMERICK,15
 UNKNOWN,visa,BUNCLODY,1
-COLIMERICK,visa,ABBEYFEALE,1
-LIMERICK,visa,ABBEYFEALE,1
+LK,visa,ABBEYFEALE,2
 UNKNOWN,visa,BALLYCONNELL,7
 UNKNOWN,visa,CO. WICKLOW,7
 UNKNOWN,visa,RATHBOURNE,1
 UNKNOWN,visa,DUNDRUM,1
-COKILKENNY,visa,KILKENNY,6
-COKILKENNY,visa,JOHNSTOWN,1
-COLIMERICK,visa,NEWCASTLE WEST,1
-LIMERICK,visa,NEWCASTLEWEST,1
-COUNTYLIMERICK,visa,NEWCASTLE,1
-COUNTYLIMERICK,visa,NEWCASTLEWEST,1
-KILKENNY,visa,KILKENNY,1
-KILKENNY,visa,KILENNY,1
+KK,visa,JOHNSTOWN,1
+LK,visa,NEWCASTLE WEST,1
+LK,visa,NEWCASTLEWEST,5
+LK,visa,NEWCASTLE,1
+KK,visa,KILENNY,1
 UNKNOWN,visa,KILKENNY TOWN,1
-COLIMERICK,visa,OOLA,1
-COLIMERICK,visa,NEWCASTLEWEST,3
-COCARLOW,visa,BAGENALSTOWN,2
+LK,visa,OOLA,1
+CW,visa,BAGENALSTOWN,2
 UNKNOWN,visa,CROOM,1
 UNKNOWN,visa,BOHERMORE,1
-COWICKLOW,visa,ARKLOW,2
-KERRY,visa,LISTOWEL,1
-COKERRY,visa,LISTOWEL,1
-WICKLOW,visa,ARKLOW,1
-COLIMERICK,visa,RATHKEALE,1
+WW,visa,ARKLOW,3
+KY,visa,LISTOWEL,2
+LK,visa,RATHKEALE,2
 UNKNOWN,visa,RATHKEALE,1
-LIMERICK,visa,RATHKEALE,1
 UNKNOWN,visa,LEIGHLINBRIDGE,1
 UNKNOWN,visa,CABRA,2
-COLIMERICK,visa,CAHERCONLISH,1
-COTIPPERARY,visa,THURLES,2
-COWICKLOW,visa,TINAHELY,1
-LIMERICK,visa,KILDIMO,1
-LIMERICK,visa,ADARE,1
-COLIMERICK,visa,ADARE,1
-TIPPERARY,visa,THURLES,1
+LK,visa,CAHERCONLISH,1
+TA,visa,THURLES,3
+WW,visa,TINAHELY,1
+LK,visa,KILDIMO,1
+LK,visa,ADARE,2
 UNKNOWN,visa,THURLES CO. TIPPERARY,1
 UNKNOWN,visa,URLINGFORD,2
-COLIMERICK,visa,PATRICKSWELL,1
-CARLOW,visa,TULLOW,1
-COCARLOW,visa,TULLOW,1
+LK,visa,PATRICKSWELL,1
+CW,visa,TULLOW,2
 UNKNOWN,visa,MILFORD,2
-COLIMERICK,visa,MURROE,1
-COLIMERICK,visa,DOORADOYLE,1
-LIMERICK,visa,RAHEEN,1
+LK,visa,MURROE,1
+LK,visa,DOORADOYLE,3
+LK,visa,RAHEEN,1
 UNKNOWN,visa,DOORADOYLE,4
-COKERRY,visa,BALLYBUNION,1
-COLIMERICK,visa,ASKEATON,1
-LIMERICK,visa,DOORADOYLE,1
-COUNTYLIMERICK,visa,DOORADOYLE,1
-COLIMERICK,visa,BALLYBROWN,1
+KY,visa,BALLYBUNION,1
+LK,visa,ASKEATON,1
+LK,visa,BALLYBROWN,1
 UNKNOWN,visa,BALLINACURRA,1
 UNKNOWN,visa,BALLYRAGGET,1
 UNKNOWN,visa,LIMERICK CITY,2
-COLIMERICK,visa,LIMERICK,11
-COKERRY,visa,BALLYLONGFORD,1
-LIMERICK,visa,LIMERICK,6
+LK,visa,LIMERICK,19
+KY,visa,BALLYLONGFORD,1
 UNKNOWN,visa,NEWCASTLEWEST,1
-COLIMERICK,visa,ANNACOTTY,1
-COCARLOW,visa,CARLOW,7
-COLIMERICK,visa,CASTLETROY PARK COMPLEX,1
-COGALWAY,visa,LIMERICK ROAD,1
+LK,visa,ANNACOTTY,1
+CW,visa,CARLOW,9
+LK,visa,CASTLETROY PARK COMPLEX,1
+G,visa,LIMERICK ROAD,1
 UNKNOWN,visa,CASTLETROY,3
-LIMERICK,visa,CASTLETROY,1
-CARLOW,visa,CARLOW,1
+LK,visa,CASTLETROY,1
 UNKNOWN,visa,CASTLETROY LIMERICK,1
-COUNTYCARLOW,visa,CARLOW,1
 UNKNOWN,visa,CARLOW TOWN,2
 UNKNOWN,visa,NEWCASTLE ROAD,1
 UNKNOWN,visa,GRAIGUECULLEN,1
-COCARLOW,visa,HACKETSTOWN RD,1
-COUNTYLIMERICK,visa,LIMERICK,2
-COKERRY,visa,TARBERT,1
-COLIMERICK,visa,KILMALLOCK,1
-COLIMERICK,visa,CORBALLY,1
+CW,visa,HACKETSTOWN RD,1
+KY,visa,TARBERT,1
+LK,visa,CORBALLY,2
 UNKNOWN,visa,PLASSEY,1
-COLIMERICK,visa,UNIVERSITY OF LIMERICK,1
-LIMERICK,visa,CORBALLY,1
-COLIMERICK,visa,CAHERDAVIN,1
-COLIMERICK,visa,KILEELY,1
+LK,visa,UNIVERSITY OF LIMERICK,1
+LK,visa,CAHERDAVIN,1
+LK,visa,KILEELY,1
 UNKNOWN,visa,CROSSMOLINA,2
 UNKNOWN,visa,CORBALLY,2
-COTIPPERARY,visa,NEWPORT,1
-MAYO,visa,NEWPORT,1
+TA,visa,NEWPORT,1
+MO,visa,NEWPORT,3
 UNKNOWN,visa,CASTLECONNELL,1
-COLIMERICK,visa,CASTLECONNELL,1
-COTIPPERARY,visa,TEMPLEMORE,1
+LK,visa,CASTLECONNELL,1
+TA,visa,TEMPLEMORE,1
 UNKNOWN,visa,DURROW,1
-COLAOIS,visa,MOUNTMELLICK,3
-COCLARE,visa,BUNRATTY,2
+LS,visa,MOUNTMELLICK,3
+CE,visa,BUNRATTY,2
 UNKNOWN,visa,CRATLOE,3
 UNKNOWN,visa,CO WICKLOW,2
-COWICKLOW,visa,SHILLELAGH,1
+WW,visa,SHILLELAGH,1
 UNKNOWN,visa,WICKLOW TOWN,1
-WICKLOW,visa,WICKLOW,1
-COCLARE,visa,DROMGEELY SHANNON,1
+WW,visa,WICKLOW,1
+CE,visa,DROMGEELY SHANNON,1
 UNKNOWN,visa,CO. LAOIS,8
-COCLARE,visa,SHANNON,1
+CE,visa,SHANNON,1
 UNKNOWN,visa,CO. CLARE,8
-COCLARE,visa,TULLYVARAGH,1
-COCLARE,visa,KILRUSH,1
-CLARE,visa,KILRUSH,1
+CE,visa,TULLYVARAGH,1
+CE,visa,KILRUSH,2
 UNKNOWN,visa,BALLACOLLA CO. LAOIS,1
-COWICKLOW,visa,BALTINGLASS,1
+WW,visa,BALTINGLASS,1
 UNKNOWN,visa,"ENNIS, CO. CLARE",1
-COCLARE,visa,SIXMILEBRIDGE,1
-WICKLOW,visa,ASHFORD,1
+CE,visa,SIXMILEBRIDGE,1
+WW,visa,ASHFORD,1
 UNKNOWN,visa,ABBEYLEIX CO. LAOIS,1
-COLAOIS,visa,ABBEYLEIX,1
-COWICKLOW,visa,N 11,1
-CLARE,visa,KILLALOE,1
-COTIPPERARY,visa,BALLINA,1
+LS,visa,ABBEYLEIX,1
+WW,visa,N 11,1
+CE,visa,KILLALOE,1
+TA,visa,BALLINA,1
 UNKNOWN,visa,NEWMARKET ON FERGUS,1
-COCLARE,visa,NEWMARKET-ON-FERGUS,1
+CE,visa,NEWMARKET-ON-FERGUS,1
 UNKNOWN,visa,KILKEE,1
-CLARE,visa,KILMIHIL,1
-TIPPERARY,visa,NENAGH,2
-COKILDARE,visa,ATHY,3
-COLAOIS,visa,BALLYROAN,1
-COTIPPERARY,visa,NENAGH,2
-TIPPERARYNORTHRIDING,visa,NENAGH,1
+CE,visa,KILMIHIL,1
+TA,visa,NENAGH,5
+KE,visa,ATHY,4
+LS,visa,BALLYROAN,1
 UNKNOWN,visa,BIRR,4
-KILDARE,visa,ATHY,1
 UNKNOWN,visa,ROUNDWOOD,2
 UNKNOWN,visa,CO. KILDARE,14
 UNKNOWN,visa,DOONBEG,1
-COWICKLOW,visa,NEWTOWNMOUNTKENNEDY,1
-TIPPERARY,visa,ROSCREA,2
-COCLARE,visa,CLARECASTLE,1
+WW,visa,NEWTOWNMOUNTKENNEDY,1
+TA,visa,ROSCREA,4
+CE,visa,CLARECASTLE,1
 UNKNOWN,visa,CLARECASTLE,1
-COWICKLOW,visa,HOLLYWOOD,1
-COWICKLOW,visa,DUNLAVIN,1
-COLAOIS,visa,STRADBALLY,1
-COTIPPERARY,visa,ROSCREA,2
+WW,visa,HOLLYWOOD,1
+WW,visa,DUNLAVIN,1
+LS,visa,STRADBALLY,1
 UNKNOWN,visa,ENNISKERRY,2
-COCLARE,visa,CLIFFS OF MOHER,1
-COCLARE,visa,LISSEYCASEY,1
-COLAOIS,visa,MOUNTRATH,3
-OFFALY,visa,CLOUGHJORDAN,1
-COCLARE,visa,ENNIS,6
+CE,visa,CLIFFS OF MOHER,1
+CE,visa,LISSEYCASEY,1
+LS,visa,MOUNTRATH,3
+OY,visa,CLOUGHJORDAN,1
+CE,visa,ENNIS,9
 UNKNOWN,visa,CO CLARE,1
-COCLARE,visa,TULLA,1
-CLARE,visa,ENNIS,2
-COUNTYCLARE,visa,ENNIS,1
+CE,visa,TULLA,1
 UNKNOWN,visa,DELGANY,1
-COLAOIS,visa,PORTLAOISE,5
+LS,visa,PORTLAOISE,7
 UNKNOWN,visa,PORTLAOISE CO. LAOIS,1
-MAYO,visa,CLOREMORRIS,1
-LIMERICK,visa,DOCK ROAD,1
-LAOIS,visa,PORTLAOISE,2
-COUNTYLAOIS,visa,PORT LAOISE,1
+MO,visa,CLOREMORRIS,1
+LK,visa,DOCK ROAD,1
+LS,visa,PORT LAOISE,1
 UNKNOWN,visa,PORT LAOISE,2
-WICKLOW,visa,GREYSTONES,1
-COCLARE,visa,SCARRIFF,1
-COWICKLOW,visa,GREYSTONES,2
-COUNTYWICKLOW,visa,GREYSTONES,1
-COOFFALY,visa,SHINRONE,1
+WW,visa,GREYSTONES,4
+CE,visa,SCARRIFF,1
+OY,visa,SHINRONE,1
 UNKNOWN,visa,BALLINAMORE,2
 UNKNOWN,visa,CASTLEBELLINGHAM,3
-COWICKLOW,visa,BRAY,3
+WW,visa,BRAY,5
 UNKNOWN,visa,BALLINGARRY,1
-COWICKLOW,visa,BLESSINGTON,1
-COUNTYWICKLOW,visa,BRAY,1
+WW,visa,BLESSINGTON,2
 UNKNOWN,visa,GEORGES QUAY,1
-WICKLOW,visa,BRAY,1
-WICKLOW,visa,BLESSINGTON,1
-DUBLIN22,visa,CLONDALKIN,13
-COKILDARE,visa,NAAS,12
-COCLARE,visa,CRUSHEEN,1
-KILDARE,visa,KILDAR,1
-COKILDARE,visa,LEIXLIP,4
-COKILDARE,visa,CELBRIDGE,2
-COKILDARE,visa,"KILMOREBRANNAGH, CADAMSTOWN",2
-COKILDARE,visa,KILDARE TOWN,1
-COKILDARE,visa,KILDARE,1
-COKILDARE,visa,NEWBRIDGE,5
-KILDARE,visa,NEWBRIDGE,2
-COKILDARE,visa,MONASTEREVIN,1
-COKILDARE,visa,NEWBRIDGE (2),1
-CODUBLIN,visa,SHANKILL,1
+D,visa,CLONDALKIN,15
+KE,visa,NAAS,16
+CE,visa,CRUSHEEN,1
+KE,visa,KILDAR,1
+KE,visa,LEIXLIP,5
+KE,visa,CELBRIDGE,3
+KE,visa,"KILMOREBRANNAGH, CADAMSTOWN",2
+KE,visa,KILDARE TOWN,1
+KE,visa,KILDARE,1
+KE,visa,NEWBRIDGE,9
+KE,visa,MONASTEREVIN,1
+KE,visa,NEWBRIDGE (2),1
+D,visa,SHANKILL,1
 UNKNOWN,visa,KILTERNAN,1
-COLEITRIM,visa,BRIDGE STREET,1
-COUNTYKILDARE,visa,NEWBRIDGE,2
-COLAOIS,visa,PORTARLINGTON,3
-DUBLIN18,visa,CHERRYWOOD,1
+L,visa,BRIDGE STREET,1
+LS,visa,PORTARLINGTON,3
+D,visa,CHERRYWOOD,1
 UNKNOWN,visa,CARIICKMINES,1
 UNKNOWN,visa,LEAP,1
-DUBLIN18,visa,CABINTEELY,3
-COCLARE,visa,LAHINCH,1
-OFFALY,visa,BIRR,1
-KILDARE,visa,NAAS,2
+D,visa,CABINTEELY,3
+CE,visa,LAHINCH,1
+OY,visa,BIRR,1
 UNKNOWN,visa,LISCANNOR,2
-COCLARE,visa,ENNISTYMON,1
+CE,visa,ENNISTYMON,1
 UNKNOWN,visa,LEOPARDSTOWN,1
-COUNTYKILDARE,visa,NAAS,2
-DUBLIN18,visa,LEOPARDSTOWN,1
+D,visa,LEOPARDSTOWN,1
 UNKNOWN,visa,DUBLIN 18,3
 UNKNOWN,visa,CO DUBLIN,2
 UNKNOWN,visa,"DUBLIN,CABINTEELY",1
 UNKNOWN,visa,SALTHOUSE LANE,1
-DUBLIN,visa,CORNELSCOURT,1
-CODUBLIN,visa,FOXROCK,2
+D,visa,CORNELSCOURT,1
+D,visa,FOXROCK,2
 UNKNOWN,visa,FOXROCK,1
 UNKNOWN,visa,DALKEY,2
 UNKNOWN,visa,ROCHESTOWN,1
 UNKNOWN,visa,JOHNSTOWN,2
-CODUBLIN,visa,DÚN LAOGHAIRE,1
-DUBLIN18,visa,SANDYFORD IND EST BRANCH,1
+D,visa,DÚN LAOGHAIRE,1
+D,visa,SANDYFORD IND EST BRANCH,1
 UNKNOWN,visa,KILL,3
-DUBLIN18,visa,SANDYFORD INDUSTRIAL ESTATE,1
+D,visa,SANDYFORD INDUSTRIAL ESTATE,1
 UNKNOWN,visa,SANDYCOVE,1
 UNKNOWN,visa,GLENAGEARY,1
-DUBLIN,visa,SANDYFORD,1
-DUBLIN16,visa,SANDYFORD,2
-DUBLIN18,visa,SANDYFORD,2
-DUBLIN18,visa,SANDYFORD (SEE NOTES),1
+D,visa,SANDYFORD,5
+D,visa,SANDYFORD (SEE NOTES),1
 UNKNOWN,visa,SANDYFORD,2
-DUBLIN,visa,DUBLIN,16
+D,visa,DUBLIN,31
 UNKNOWN,visa,KILLENAULE,1
 UNKNOWN,visa,RATHANGAN,1
 UNKNOWN,visa,DUBLIN 4,8
-DUBLIN4,visa,STILLORGAN,1
+D,visa,STILLORGAN,3
 UNKNOWN,visa,STILLORGAN,3
-DUBLIN16,visa,BALLINTEER,1
-DUBLIN24,visa,FIRHOUSE,1
+D,visa,BALLINTEER,1
+D,visa,FIRHOUSE,1
 UNKNOWN,visa,DUBLIN 8,8
 UNKNOWN,visa,BALLINTEER,1
 UNKNOWN,visa,DOON,1
-DUBLIN24,visa,TALLAGHT,16
+D,visa,TALLAGHT,20
 UNKNOWN,visa,CO. GALWAY,26
-COUNTYDUBLIN,visa,DUN LAOGHAIRE,1
-DUBLIN24,visa,KILTIPPER WAY,1
-DUBLIN,visa,DUN LAOGHAIRE,3
+D,visa,DUN LAOGHAIRE,5
+D,visa,KILTIPPER WAY,1
 UNKNOWN,visa,DUBLN 20,1
 UNKNOWN,visa,LEIXIP,1
 UNKNOWN,visa,DUN LAOIGHRE,1
 UNKNOWN,visa,DUBLIN 1,28
-CODUBLIN,visa,DUN LAOGHAIRE,1
-COUNTYDUBLIN,visa,STILLORGAN,1
-DUBLIN,visa,STILLORGAN,1
 UNKNOWN,visa,CO. OFFALY,6
-DUBLIN16,visa,RATHFARNHAM,3
-DUBLIN16,visa,DUBLIN 16,1
+D,visa,RATHFARNHAM,5
+D,visa,DUBLIN 16,1
 UNKNOWN,visa,DUBLIN 14,7
 UNKNOWN,visa,DUBLN 14,2
 UNKNOWN,visa,MONKSTOWN,2
-DUBLIN,visa,DUNDRUM,2
-DUBLIN24,visa,BALLYCULLEN,1
+D,visa,DUNDRUM,4
+D,visa,BALLYCULLEN,1
 UNKNOWN,visa,DUBLIN 16.,1
 UNKNOWN,visa,KNOCKLYON,1
-COUNTYDUBLIN,visa,DUNDRUM,1
 UNKNOWN,visa,DUBLIN 9,2
-COUNTYDUBLIN,visa,TALLAGHT,1
 UNKNOWN,visa,TEMPLEOGUE,1
-CODUBLIN,visa,STILLORGAN RD,1
-DUBLIN14,visa,GOATSTOWN,1
+D,visa,STILLORGAN RD,1
+D,visa,GOATSTOWN,1
 UNKNOWN,visa,TALLAGHT,6
-COUNTYDUBLIN,visa,BLACKROCK,1
-CODUBLIN,visa,SAGGART,2
-DUBLIN,visa,TALLAGHT,3
+D,visa,BLACKROCK,1
+D,visa,SAGGART,2
 UNKNOWN,visa,RATHFARNHAM,2
 UNKNOWN,visa,CITYWEST,1
 UNKNOWN,visa,DUBLIN 2,30
 UNKNOWN,visa,DUBLIN 24,3
-COUNTYDUBLIN,visa,RATHFARNHAM,1
 UNKNOWN,visa,MOUNT MERRION,1
-CODUBLIN,visa,RATHCOOLE,2
-DUBLIN,visa,RATHFARNHAM,1
-DUBLIN14,visa,CLONSKEAGH,1
-DUBLIN4,visa,DONNYBROOK,2
-DUBLIN,visa,CLONSKEAGH,1
-COOFFALY,visa,KILCORMAC,1
+D,visa,RATHCOOLE,2
+D,visa,CLONSKEAGH,2
+D,visa,DONNYBROOK,2
+OY,visa,KILCORMAC,1
 UNKNOWN,visa,DUBLIN 6,6
 UNKNOWN,visa,DUBLN 4,1
-DUBLIN,visa,RATHGAR,1
-DUBLIN16,visa,DUNDRUM,1
+D,visa,RATHGAR,1
 UNKNOWN,visa,DUBLN 6,1
-COGALWAY,visa,GORT,1
-GALWAY,visa,GORT,1
+G,visa,GORT,2
 UNKNOWN,visa,BALLYMOUNT,1
 UNKNOWN,visa,RATHMINES,1
 UNKNOWN,visa,KIMMAGE,1
 UNKNOWN,visa,272 LR RATHMINES ROAD,1
-COUNTYDUBLIN,visa,WALKINSTOWN,1
+D,visa,WALKINSTOWN,1
 UNKNOWN,visa,RANELAGH,2
 UNKNOWN,visa,DUBLN 12,1
-DUBLIN12,visa,CRUMLIN,2
-DUBLIN6,visa,HAROLD'S CROSS,1
-DUBLIN,visa,RANELAGH,1
-COUNTYDUBLIN,visa,RATHMINES,1
+D,visa,CRUMLIN,3
+D,visa,HAROLD'S CROSS,1
+D,visa,RANELAGH,1
+D,visa,RATHMINES,1
 UNKNOWN,visa,CRUMLIN,3
 UNKNOWN,visa,DUBLIN 12,5
 UNKNOWN,visa,RATHMINES DUBLIN,1
 UNKNOWN,visa,BALLSBRIDGE,1
 UNKNOWN,visa,GALWAY,17
-KILDARE,visa,CLANE,1
+KE,visa,CLANE,3
 UNKNOWN,visa,CLANE VILLAGE,1
-CLARE,visa,DOOLIN,1
-DUBLIN4,visa,BALLSBRIDGE,2
+CE,visa,DOOLIN,1
+D,visa,BALLSBRIDGE,2
 UNKNOWN,visa,PROSPEROUS,2
-DUBLIN,visa,SANDYMOUNT,1
-COKILDARE,visa,CLANE,2
+D,visa,SANDYMOUNT,1
 UNKNOWN,visa,KILLESHANDRA,2
 UNKNOWN,visa,DRIMNAGH,1
-DUBLIN12,visa,DRIMNAGH,2
-DUBLIN,visa,CRUMLIN,1
-DUBLIN,visa,CLONDALKIN,2
+D,visa,DRIMNAGH,2
 UNKNOWN,visa,GRAND CANAL HARBOUR,1
 UNKNOWN,visa,BELFAST,1
 UNKNOWN,visa,BANBRIDGE,1
-COUNTYDUBLIN,visa,DUBLIN,11
 UNKNOWN,visa,DUBLN 2,1
 UNKNOWN,visa,"CLONDALKIN,DUBLIN",1
 UNKNOWN,visa,BLUEBELL,1
 UNKNOWN,visa,LISDOONVARNA,1
 UNKNOWN,visa,RINGSEND,1
-DUBLIN4,visa,RINGSEND,1
-DUBLIN8,visa,RIALTO,1
-DUBLIN8,visa,CORK STREET,1
-DUBLIN2,visa,(SEE NOTES),3
-CODUBLIN,visa,LUCAN,6
-DUBLIN2,visa,ANNE'S LANE,1
+D,visa,RINGSEND,1
+D,visa,RIALTO,1
+D,visa,CORK STREET,1
+D,visa,(SEE NOTES),3
+D,visa,LUCAN,7
+D,visa,ANNE'S LANE,1
 UNKNOWN,visa,DUBLIN 22,2
 UNKNOWN,visa,"KILMAINHAM,DUBLIN",1
-DUBLIN,visa,DUBLIN 2,1
-DUBLIN11,visa,FINGLAS,1
-DUBLIN2,visa,DAME STREET,1
-DUBLIN8,visa,JAMES STREET,1
-DUBLIN10,visa,BALLYFERMOT,3
-CODUBLIN,visa,GLASNEVIN,1
+D,visa,DUBLIN 2,1
+D,visa,FINGLAS,5
+D,visa,DAME STREET,1
+D,visa,JAMES STREET,1
+D,visa,BALLYFERMOT,4
+D,visa,GLASNEVIN,1
 UNKNOWN,visa,DUBLN 1,3
 UNKNOWN,visa,TEMPLE BAR,2
 UNKNOWN,visa,THE COOMBE,1
 UNKNOWN,visa,DUBLIN 7,10
-COUNTYDUBLIN,visa,BALLYFERMOT,1
 UNKNOWN,visa,INCHICORE,2
-DUBLIN1,visa,IFSC,2
-DUBLIN1,visa,THE CONCOURSE (SEE NOTES),1
+D,visa,IFSC,2
+D,visa,THE CONCOURSE (SEE NOTES),1
 UNKNOWN,visa,DUBLIN 10,2
-COOFFALY,visa,BANAGHER,1
-DUBLIN1,visa,DUBLIN,1
+OY,visa,BANAGHER,1
 UNKNOWN,visa,ARVA,3
-DUBLIN7,visa,STONEYBATTER,1
-DUBLIN10,visa,BALLYFERMOT ROAD,1
+D,visa,STONEYBATTER,1
+D,visa,BALLYFERMOT ROAD,1
 UNKNOWN,visa,BALLYFERMOT,2
-DUBLIN,visa,BALGADY LUCAN,1
+D,visa,BALGADY LUCAN,1
 UNKNOWN,visa,MOUNTMELLICK,2
-DUBLIN24,visa,PRIORS GATE,2
-DUBLIN7,visa,FOUR COURTS,1
-DUBLIN5,visa,SWANS NEST ROAD,1
+D,visa,PRIORS GATE,2
+D,visa,FOUR COURTS,1
+D,visa,SWANS NEST ROAD,1
 UNKNOWN,visa,LOUGHLINSTOWN,1
-DUBLIN20,visa,PALMERSTOWN,2
+D,visa,PALMERSTOWN,2
 UNKNOWN,visa,DRUMSHANBO,1
-DUBLIN7,visa,PHIBSBOROUGH,1
+D,visa,PHIBSBOROUGH,1
 UNKNOWN,visa,DUBLIN 3,3
-KILDARE,visa,CELBRIDGE,1
-DUBLIN5,visa,RAHENY,3
+D,visa,RAHENY,4
 UNKNOWN,visa,DUBLN 3,1
-DUBLIN,visa,CABRA,1
-CODUBLIN,visa,CO DUBLIN,1
-DUBLIN5,visa,KILLESTER,1
-COUNTYDUBLIN,visa,DRUMCONDRA,1
-DUBLIN,visa,DRUMCONDRA,1
-DUBLIN9,visa,DRUMCONDRA,1
+D,visa,CABRA,1
+D,visa,CO DUBLIN,1
+D,visa,KILLESTER,1
+D,visa,DRUMCONDRA,3
 UNKNOWN,visa,UNION HALL,1
 UNKNOWN,visa,DUBLIN 5,4
 UNKNOWN,visa,HOWTH ROAD,1
-DUBLIN,visa,LUCAN,1
-COUNTYDUBLIN,visa,RAHENY,1
 UNKNOWN,visa,DUBLIN 13,1
-DUBLIN5,visa,CLONTARF EAST,1
+D,visa,CLONTARF EAST,1
 UNKNOWN,visa,CLONSKEAGH,1
 UNKNOWN,visa,THORNHILL,1
-CODUBLIN,visa,DUBLIN 11,2
-DUBLIN,visa,ARTANE,1
+D,visa,DUBLIN 11,2
+D,visa,ARTANE,2
 UNKNOWN,visa,ASHTOWN,1
 UNKNOWN,visa,SUTTON,1
-COUNTYDUBLIN,visa,ARTANE,1
 UNKNOWN,visa,WHITEHALL DUBLIN,1
-COOFFALY,visa,TULLAMORE,4
-DUBLIN15,visa,ROYAL CANAL PARK,1
-KILDARE,visa,LEIXLIP,1
-COUNTYDUBLIN,visa,COOLOCK,1
+OY,visa,TULLAMORE,6
+D,visa,ROYAL CANAL PARK,1
+D,visa,COOLOCK,1
 UNKNOWN,visa,COOLOCK,4
 UNKNOWN,visa,EDENMORE,1
 UNKNOWN,visa,DUBLN 5,1
-COUNTYOFFALY,visa,TULLAMORE,1
 UNKNOWN,visa,DUBLIN 17,2
-DUBLIN13,visa,DONAGHMEDE,2
+D,visa,DONAGHMEDE,2
 UNKNOWN,visa,DUBLN 13,3
-DUBLIN7,visa,DUBLIN,1
-DUBLIN9,visa,GLASNEVIN NORTH,1
-OFFALY,visa,TULLAMORE,1
+D,visa,GLASNEVIN NORTH,1
 UNKNOWN,visa,CASTLEKNOCK,1
 UNKNOWN,visa,OMEATH,1
-CODUBLIN,visa,CASTLEKNOCK,1
+D,visa,CASTLEKNOCK,1
 UNKNOWN,visa,BALDOYLE,1
-DUBLIN9,visa,SANTRY,2
+D,visa,SANTRY,3
 UNKNOWN,visa,"SANTY, DUBLIN",1
 UNKNOWN,visa,DUBLIN 11,2
 UNKNOWN,visa,DUBLIN 15,4
-CODUBLIN,visa,SWORDS,6
+D,visa,SWORDS,9
 UNKNOWN,visa,FINGLAS EAST,1
 UNKNOWN,visa,FINGLAS,6
-DUBLIN,visa,WHITEHALL,1
-DUBLIN,visa,FINGLAS,2
+D,visa,WHITEHALL,1
 UNKNOWN,visa,DUBLN 15,2
-COUNTYDUBLIN,visa,FINGLAS,1
-DUBLIN,visa,SANTRY,1
 UNKNOWN,visa,CLAREHALL,1
 UNKNOWN,visa,BLANCHARDSTOWN,3
 UNKNOWN,visa,SCOTSTOWN,1
-DUBLIN15,visa,BLANCHARDSTOWN,4
+D,visa,BLANCHARDSTOWN,7
 UNKNOWN,visa,CLONSILLA ROAD,1
 UNKNOWN,visa,OFFALY,1
-DUBLIN,visa,BLANCHARDSTOWN,1
 UNKNOWN,visa,SANTRY,1
-COUNTYDUBLIN,visa,BLANCHARDSTOWN,2
 UNKNOWN,visa,CLONSILLA,1
-DUBLIN15,visa,CLONEE,1
+D,visa,CLONEE,1
 UNKNOWN,visa,KINVARA,1
-DUBLIN9,visa,FINGLAS,1
-COKILDARE,visa,MAYNOOTH,2
-KILDARE,visa,MAYNOOTH,1
-COKILDARE,visa,JOHNSTOWN,1
-COKILDARE,visa,CASTLEDERMOT,1
-COUNTYKILDARE,visa,MAYNOOTH,1
-DUBLIN,visa,CORDUFF,1
-COOFFALY,visa,EDENDERRY,1
-OFFALY,visa,EDENDERRY,1
-COUNTYDUBLIN,visa,MULHUDDART,1
+KE,visa,MAYNOOTH,4
+KE,visa,JOHNSTOWN,1
+KE,visa,CASTLEDERMOT,1
+D,visa,CORDUFF,1
+OY,visa,EDENDERRY,2
+D,visa,MULHUDDART,1
 UNKNOWN,visa,CARBURY,3
-COOFFALY,visa,FERBANE,1
+OY,visa,FERBANE,1
 UNKNOWN,visa,"SANTRY, DUBLIN",1
-CODUBLIN,visa,PORTMARNOCK,1
+D,visa,PORTMARNOCK,1
 UNKNOWN,visa,RUSH,1
-DUBLIN15,visa,BALLYCOOLIN,1
-GALWAY,visa,LOUGHREA,1
-GALWAY,visa,CO GALWAY,1
-COGALWAY,visa,LOUGHREA,2
-CODUBLIN,visa,ARRIVALS,1
-COMEATH,visa,CLONEE,1
+D,visa,BALLYCOOLIN,1
+G,visa,LOUGHREA,3
+G,visa,CO GALWAY,1
+D,visa,ARRIVALS,1
+MH,visa,CLONEE,1
 UNKNOWN,visa,KINSEALY,1
 UNKNOWN,visa,CLOGHRAN,1
 UNKNOWN,visa,SWORDS DUBLIN,1
 UNKNOWN,visa,CO. MEATH,11
-COKILDARE,visa,KILCOCK,1
+KE,visa,KILCOCK,1
 UNKNOWN,visa,KILCOCK,1
-DUBLIN,visa,MALAHIDE,1
-COUNTYDUBLIN,visa,MALAHIDE,1
+D,visa,MALAHIDE,2
 UNKNOWN,visa,MALAHIDE,2
 UNKNOWN,visa,MEATH,2
-DUBLIN,visa,SWORDS,2
-COUNTYDUBLIN,visa,SWORDS,1
 UNKNOWN,visa,RIVER VALLEY SWORDS,1
 UNKNOWN,visa,KILBRIDE,1
-COMEATH,visa,ENFIELD,1
-COKILDARE,visa,"MARTINSTOWN, CADAMSTOWN",2
-COOFFALY,visa,CLARA,2
+MH,visa,ENFIELD,1
+KE,visa,"MARTINSTOWN, CADAMSTOWN",2
+OY,visa,CLARA,2
 UNKNOWN,visa,KILCOLGAN,1
-CODUBLIN,visa,DONABATE,1
-COWESTMEATH,visa,KILBEGGAN,1
-COWESTMEATH,visa,TYRELLSPASS,1
+D,visa,DONABATE,1
+MH,visa,KILBEGGAN,1
+MH,visa,TYRELLSPASS,1
 UNKNOWN,visa,CO MEATH,4
-CODUBLIN,visa,DUBLIN,2
 UNKNOWN,visa,RUSH DUBLIN,1
-GALWAY,visa,BALLINASLOE,1
+G,visa,BALLINASLOE,3
 UNKNOWN,visa,PELLETSTOWN,1
-CODUBLIN,visa,LUSK,2
+D,visa,LUSK,2
 UNKNOWN,visa,GRANGE,1
-COMEATH,visa,SUMMERHILL,2
+MH,visa,SUMMERHILL,2
 UNKNOWN,visa,ASHBOURNE MEATH,1
-COMEATH,visa,ASHBOURNE,2
-COGALWAY,visa,BALLINASLOE,2
+MH,visa,ASHBOURNE,4
 UNKNOWN,visa,PALMERSTOWN,2
-MEATH,visa,ASHBOURNE,1
-COUNTYMEATH,visa,ASHBOURNE,1
 UNKNOWN,visa,CO. WESTMEATH,8
-WESTMEATH,visa,ATHLONE,2
+WH,visa,ATHLONE,2
 UNKNOWN,visa,MOATE,1
 UNKNOWN,visa,WESTMEATH,2
 UNKNOWN,visa,SKERRIES,2
-GALWAY,visa,ORANMOR,1
-COMEATH,visa,DUNSHAUGHLIN,1
-COGALWAY,visa,ORANMORE,2
-COMEATH,visa,NAVAN,5
+G,visa,ORANMOR,1
+MH,visa,DUNSHAUGHLIN,1
+G,visa,ORANMORE,3
+MH,visa,NAVAN,10
 UNKNOWN,visa,DUNSHAUGHLIN,1
-COGALWAY,visa,BARNA,2
-COGALWAY,visa,"PROSPECT, ATHENRY",1
-GALWAY,visa,SALTHILL,2
-GALWAY,visa,ATHENRY,1
-COGALWAY,visa,SALTHILL,1
-COGALWAY,visa,ATHENRY,2
-COGALWAY,visa,GALWAY,14
-GALWAY,visa,GALWAY CITY,2
+G,visa,BARNA,2
+G,visa,"PROSPECT, ATHENRY",1
+G,visa,SALTHILL,3
+G,visa,ATHENRY,3
+G,visa,GALWAY,20
+G,visa,GALWAY CITY,2
 UNKNOWN,visa,PATRICKSWELL,1
-GALWAY,visa,ORANMORE,1
-GALWAY,visa,KNOCKNACARRA,1
-GALWAY,visa,DUBLIN ROAD RENMORE,1
-GALWAY,visa,GALWAY,4
-GALWAY,visa,CONNEMARA,1
-COUNTYGALWAY,visa,GALWAY,2
-GALWAY,visa,RENMORE,1
-COGALWAY,visa,COSTELLO,1
-GALWAY,visa,MERVUE,1
-GALWAY,visa,TUAM,2
-CODUBLIN,visa,"BALLYSTRANE, LUSK",2
-CODUBLIN,visa,"BALDRUMMAN, LUSK",2
-GALWAY,visa,BALLYBRIT,2
-COMEATH,visa,BATTERSTOWN,1
-COGALWAY,visa,INVERIN,1
+G,visa,KNOCKNACARRA,1
+G,visa,DUBLIN ROAD RENMORE,1
+G,visa,CONNEMARA,2
+G,visa,RENMORE,1
+G,visa,COSTELLO,1
+G,visa,MERVUE,1
+G,visa,TUAM,3
+D,visa,"BALLYSTRANE, LUSK",2
+D,visa,"BALDRUMMAN, LUSK",2
+G,visa,BALLYBRIT,2
+MH,visa,BATTERSTOWN,1
+G,visa,INVERIN,1
 UNKNOWN,visa,CLAIRNBRIDGE,1
 UNKNOWN,visa,PARKMORE,1
-COWESTMEATH,visa,ATHLONE,6
-COUNTYWESTMEATH,visa,ATHLONE,1
-COWESTMEATH,visa,KILLUCAN,1
-COGALWAY,visa,EDWARD SQUARE,1
-COGALWAY,visa,ARAN ISLANDS,1
-COGALWAY,visa,CONNEMARA,1
-CODUBLIN,visa,HOWTH,1
-COMEATH,visa,BALLIVOR,1
-GALWAY,visa,AHASCRAGH,1
+MH,visa,ATHLONE,7
+MH,visa,KILLUCAN,1
+G,visa,EDWARD SQUARE,1
+G,visa,ARAN ISLANDS,1
+D,visa,HOWTH,1
+MH,visa,BALLIVOR,1
+G,visa,AHASCRAGH,1
 UNKNOWN,visa,KILMESSAN,1
-DUBLIN,visa,BALBRIGGAN,1
-MEATH,visa,TRIM,1
-COMEATH,visa,TRIM,2
-COUNTYDUBLIN,visa,BALBRIGGAN,1
-CODUBLIN,visa,BALBRIGGAN,3
-WESTMEATH,visa,MULLINGAR,2
+D,visa,BALBRIGGAN,5
+MH,visa,TRIM,3
+WH,visa,MULLINGAR,2
 UNKNOWN,visa,EASTWALL,1
-COWESTMEATH,visa,MULLINGAR,5
-COUNTYWESTMEATH,visa,MULLINGAR,1
+MH,visa,MULLINGAR,6
 UNKNOWN,visa,GORMANSTOWN,1
-COGALWAY,visa,MOYCULLEN,1
-COWESTMEATH,visa,CO. WESTMEATH,1
+G,visa,MOYCULLEN,1
+MH,visa,CO. WESTMEATH,1
 UNKNOWN,visa,STAMULLEN,1
-COGALWAY,visa,TURLOUGHMORE,1
-COGALWAY,visa,LETTERMORE,1
+G,visa,TURLOUGHMORE,1
+G,visa,LETTERMORE,1
 UNKNOWN,visa,CLOONBOO,1
 UNKNOWN,visa,CRAUGHWELL,1
 UNKNOWN,visa,FURBOGH,1
 UNKNOWN,visa,BALLYVAUGHAN,2
 UNKNOWN,visa,DULEEK,3
 UNKNOWN,visa,JULIANSTOWN,1
-COMEATH,visa,LAYTOWN,1
-COMEATH,visa,ATHBOY,1
-MEATH,visa,NAVAN,4
+MH,visa,LAYTOWN,1
+MH,visa,ATHBOY,1
 UNKNOWN,visa,MITCHELLSTOWN,1
-COGALWAY,visa,ROSMUCK,1
-COUNTYMEATH,visa,NAVAN,1
-COMEATH,visa,BETTYSTOWN,2
+G,visa,ROSMUCK,1
+MH,visa,BETTYSTOWN,2
 UNKNOWN,visa,LAYTOWN,1
-COLOUTH,visa,DROGHEDA,9
-COLOUTH,visa,"DONORE, DROGHEDA",1
+LH,visa,DROGHEDA,11
+LH,visa,"DONORE, DROGHEDA",1
 UNKNOWN,visa,CO. LOUTH,6
-COUNTYROSCOMMON,visa,ROSCOMMON,1
-COMEATH,visa,MORNINGTON,1
-COGALWAY,visa,BALLYGAR,1
-LOUTH,visa,DROGHEDA,1
-COUNTYLOUTH,visa,DROGHEDA,1
+RN,visa,ROSCOMMON,6
+MH,visa,MORNINGTON,1
+G,visa,BALLYGAR,1
 UNKNOWN,visa,SLANE,2
-COMEATH,visa,SLANE,1
-COGALWAY,visa,OUGHTERARD,1
-COGALWAY,visa,HEADFORD,3
-GALWAY,visa,HEADFORD ROAD,1
+MH,visa,SLANE,1
+G,visa,OUGHTERARD,1
+G,visa,HEADFORD,3
+G,visa,HEADFORD ROAD,1
 UNKNOWN,visa,ATHLEAGUE,1
-COGALWAY,visa,TUAM,1
 UNKNOWN,visa,TERMONFECKIN,1
-COMEATH,visa,KELLS,3
-MEATH,visa,KELLS,1
+MH,visa,KELLS,4
 UNKNOWN,visa,CRAIGCULLEN,1
 UNKNOWN,visa,DROGHEDA CO. LOUTH,1
 UNKNOWN,visa,ARDEE,5
 UNKNOWN,visa,DONORE,1
 UNKNOWN,visa,CLIFDEN,1
-ROSCOMMON,visa,ROSCOMMON,2
-COMAYO,visa,SHRULE,1
-COROSCOMMON,visa,ROSCOMMON,3
+MO,visa,SHRULE,1
 UNKNOWN,visa,CO. ROSCOMMON,5
-COROSCOMMON,visa,BALLAGHADERREEN,2
-COLONGFORD,visa,EDGEWORTHSTOWN,1
+RN,visa,BALLAGHADERREEN,3
+LD,visa,EDGEWORTHSTOWN,1
 UNKNOWN,visa,CO. LONGFORD,4
-COGALWAY,visa,CARRAROE,1
+G,visa,CARRAROE,1
 UNKNOWN,visa,LANESBOROUGH,1
 UNKNOWN,visa,DUNLEER,2
-COLOUTH,visa,DUNLEER,1
-COCORK,visa,TOGHER,1
-COMEATH,visa,OLDCASTLE,1
-COGALWAY,visa,SPIDDAL,1
-LONGFORD,visa,LONGFORD,2
-COLONGFORD,visa,LONGFORD,2
+LH,visa,DUNLEER,1
+MH,visa,OLDCASTLE,1
+G,visa,SPIDDAL,1
+LD,visa,LONGFORD,5
 UNKNOWN,visa,DUNMORE,2
 UNKNOWN,visa,CO. MAYO,14
-COMEATH,visa,NOBBER,1
-COLONGFORD,visa,BALLYMAHON,1
-COUNTYLONGFORD,visa,LONGFORD,1
-COCAVAN,visa,MULLAGH,1
-COLOUTH,visa,ARDEE,2
-COGALWAY,visa,CLIFDEN,1
-GALWAY,visa,CLIFDEN,1
+MH,visa,NOBBER,1
+LD,visa,BALLYMAHON,1
+CN,visa,MULLAGH,1
+LH,visa,ARDEE,2
+G,visa,CLIFDEN,2
 UNKNOWN,visa,GRANARD,2
 UNKNOWN,visa,TARMONBARRY,1
 UNKNOWN,visa,IRISHTOWN,1
 UNKNOWN,visa,WILLIAMSTOWN,1
-COMAYO,visa,BALLINROBE,2
+MO,visa,BALLINROBE,2
 UNKNOWN,visa,BALLINAROBE,1
 UNKNOWN,visa,STRANDHILL,4
-COCAVAN,visa,BALLYJAMESDUFF,1
-COROSCOMMON,visa,STROKESTOWN,2
+CN,visa,BALLYJAMESDUFF,1
+RN,visa,STROKESTOWN,2
 UNKNOWN,visa,CO. CAVAN,5
-COLONGFORD,visa,DRUMLISH,1
-LOUTH,visa,"WHITERATH, DROMISKIN",1
-COLOUTH,visa,"COMMONS, DROMISKIN",2
-COLOUTH,visa,"WHITERATH, DROMISKIN",1
-COROSCOMMON,visa,CASTLEREA,1
-COMAYO,visa,BALLINDINE,1
-ROSCOMMON,visa,CASTLEREA,1
-MAYO,visa,CLAREMORRIS,1
-CLARE,visa,CLARE,1
-COLOUTH,visa,DUNDALK,6
+LD,visa,DRUMLISH,1
+LH,visa,"WHITERATH, DROMISKIN",2
+LH,visa,"COMMONS, DROMISKIN",2
+RN,visa,CASTLEREA,2
+MO,visa,BALLINDINE,1
+MO,visa,CLAREMORRIS,2
+CE,visa,CLARE,1
+LH,visa,DUNDALK,8
 UNKNOWN,visa,BALLYHAUNIS,3
 UNKNOWN,visa,MAGHERACLOONE,1
-MONAGHAN,visa,CARRICKMACROSS,1
+MN,visa,CARRICKMACROSS,2
 UNKNOWN,visa,CARRICKMACROSS MONOGHAN,1
-COMONAGHAN,visa,CARRICKMACROSS,1
-COUNTYLOUTH,visa,DUNDALK,1
-LOUTH,visa,DUNDALK,1
 UNKNOWN,visa,CO. MONAGHAN,4
 UNKNOWN,visa,DUNDALK LOUTH,2
-COROSCOMMON,visa,ELPHIN,1
+RN,visa,ELPHIN,1
 UNKNOWN,visa,CO CAVAN,1
 UNKNOWN,visa,CARLINGFORD,1
-CAVAN,visa,CAVAN,2
+CN,visa,CAVAN,6
 UNKNOWN,visa,JENKINSTOWN,1
-COMAYO,visa,KNOCK,1
-COMAYO,visa,CLAREMORRIS,1
-COWEXFORD,visa,KILLEEN,1
-COCAVAN,visa,LAVEY,1
+MO,visa,KNOCK,1
+WX,visa,KILLEEN,1
+CN,visa,LAVEY,1
 UNKNOWN,visa,CO. LEITRIM,5
-COCAVAN,visa,CAVAN,3
-COCAVAN,visa,BALLINAGH,1
-COMAYO,visa,BALLA,1
-COUNTYCAVAN,visa,CAVAN,1
+CN,visa,BALLINAGH,1
+MO,visa,BALLA,1
 UNKNOWN,visa,OMEATH LOUTH,1
-COCAVAN,visa,VIRGINIA,1
+CN,visa,VIRGINIA,1
 UNKNOWN,visa,CAVAN TOWN,1
-COCAVAN,visa,COOTEHILL RD,1
+CN,visa,COOTEHILL RD,1
 UNKNOWN,visa,DRUMSNA,1
-COLEITRIM,visa,CARRICK ON SHANNON,1
-LEITRIM,visa,CARRICK-ON-SHANNON,1
+L,visa,CARRICK ON SHANNON,1
+L,visa,CARRICK-ON-SHANNON,1
 UNKNOWN,visa,KILTIMAGH,1
-COMAYO,visa,KILKELLY,1
-ROSCOMMON,visa,BALLAGHADERREEN,1
-MAYO,visa,WESTPORT,1
+MO,visa,KILKELLY,1
+MO,visa,WESTPORT,3
 UNKNOWN,visa,KILKELLY,1
-COMAYO,visa,WESTPORT,2
 UNKNOWN,visa,COOTEHILL,3
 UNKNOWN,visa,MONASTEREVAN,1
-COMAYO,visa,CASTLEBAR,4
-MAYO,visa,CASTLEBAR,2
-COUNTYMAYO,visa,CASTLEBAR,1
-COROSCOMMON,visa,BOYLE,2
-MONAGHAN,visa,CASTLEBLANEY,1
-COMONAGHAN,visa,CASTLEBLAYNEY,1
+MO,visa,CASTLEBAR,7
+RN,visa,BOYLE,2
+MN,visa,CASTLEBLANEY,1
+MN,visa,CASTLEBLAYNEY,1
 UNKNOWN,visa,BALLYHEIGUE,1
-LEITRIM,visa,BALLINMORE,1
-DUBLIN14,visa,MILTOWN,1
-COMAYO,visa,SWINFORD,1
+L,visa,BALLINMORE,1
+D,visa,MILTOWN,1
+MO,visa,SWINFORD,1
 UNKNOWN,visa,BELTURBET,3
-COCAVAN,visa,BELTURBET,1
-COMAYO,visa,CHARLESTOWN,1
+CN,visa,BELTURBET,1
+MO,visa,CHARLESTOWN,1
 UNKNOWN,visa,BALLYFARNON,1
-COMAYO,visa,NEWPORT,2
-MONAGHAN,visa,NEWPORT,1
+MN,visa,NEWPORT,1
 UNKNOWN,visa,FOXFORD,1
 UNKNOWN,visa,CLONES,4
-LONGFORD,visa,CLONES,1
-COMONAGHAN,visa,CLONES,1
+LD,visa,CLONES,1
+MN,visa,CLONES,1
 UNKNOWN,visa,CLONES CO. MONAGHAN,1
 UNKNOWN,visa,BALLYMOTE,2
-SLIGO,visa,TUBBERCURRY,1
+SO,visa,TUBBERCURRY,2
 UNKNOWN,visa,SLIGO,6
 UNKNOWN,visa,CO. SLIGO,4
-COUNTYMONAGHAN,visa,MONAGHAN,1
-COMONAGHAN,visa,MONAGHAN,1
-MONAGHAN,visa,MONAGHAN,1
+MN,visa,MONAGHAN,3
 UNKNOWN,visa,MONOGHAN,1
 UNKNOWN,visa,DROMINA,1
 UNKNOWN,visa,SWANLINBAR,1
 UNKNOWN,visa,DRUMKEERAN,1
 UNKNOWN,visa,ACHILL SOUND,1
-COMAYO,visa,BALLINA,4
-COSLIGO,visa,COLLOONEY,1
+MO,visa,BALLINA,7
+SO,visa,COLLOONEY,1
 UNKNOWN,visa,COLLOONEY,1
 UNKNOWN,visa,DRUMCONDRA,2
-MAYO,visa,BALLINA,2
 UNKNOWN,visa,EMYVALE,3
 UNKNOWN,visa,BALLINAGH,1
-COMAYO,visa,CROSSMOLINA,1
-COLEITRIM,visa,DROMAHAIR,1
+MO,visa,CROSSMOLINA,1
+L,visa,DROMAHAIR,1
 UNKNOWN,visa,TUBBERCURRY,1
 UNKNOWN,visa,BALLYSADARE,1
 UNKNOWN,visa,KINLOUGH,2
 UNKNOWN,visa,BLACKLION,1
 UNKNOWN,visa,BELMULLET,3
-COSLIGO,visa,SLIGO,6
+SO,visa,SLIGO,9
 UNKNOWN,visa,ENNISCRONE,1
-SLIGO,visa,25 CASTLE STREET,1
-COSLIGO,visa,TUBBERCURRY,1
-SLIGO,visa,ENNISCRONE,1
-COUNTYSLIGO,visa,SLIGO,1
-SLIGO,visa,SLIGO,2
+SO,visa,25 CASTLE STREET,1
+SO,visa,ENNISCRONE,2
 UNKNOWN,visa,CLIFFONEY,1
-COSLIGO,visa,ENNISCRONE,1
-COSLIGO,visa,DROMORE WEST,1
-COMAYO,visa,KILLALA,2
+SO,visa,DROMORE WEST,1
+MO,visa,KILLALA,2
 UNKNOWN,visa,EASKY,1
 UNKNOWN,visa,BALLYCASTLE,1
-COUNTYMAYO,visa,BALLINA,1
-COMAYO,visa,BELMULLET,1
-CODONEGAL,visa,BUNDORAN,2
-CODONEGAL,visa,DONEGAL,2
-DONEGAL,visa,BALLYSHANNON,1
-DONEGAL,visa,ANNAGRY,1
+MO,visa,BELMULLET,1
+DL,visa,BUNDORAN,2
+DL,visa,DONEGAL,3
+DL,visa,BALLYSHANNON,1
+DL,visa,ANNAGRY,1
 UNKNOWN,visa,CO. DONEGAL,16
-DONEGAL,visa,DONEGAL,1
-CODONEGAL,visa,CO. DONEGAL,1
+DL,visa,CO. DONEGAL,1
 UNKNOWN,visa,PETTIGO,1
 UNKNOWN,visa,KILLYBEGS,2
 UNKNOWN,visa,KILLEBEGS,1
 UNKNOWN,visa,CARRICK,1
 UNKNOWN,visa,CASTLEFINN,1
 UNKNOWN,visa,BALLYBOFEY,1
-DONEGAL,visa,BALLYBOFEY,1
-DONEGAL,visa,BALLYLIFFIN,1
-CODONEGAL,visa,BALLYBOFEY,1
-CODONEGAL,visa,STRANORLAR,1
-CODONEGAL,visa,LIFFORD,1
+DL,visa,BALLYBOFEY,2
+DL,visa,BALLYLIFFIN,1
+DL,visa,STRANORLAR,1
+DL,visa,LIFFORD,1
 UNKNOWN,visa,ARDARA,3
-DONEGAL,visa,ARDARA,1
+DL,visa,ARDARA,1
 UNKNOWN,visa,DUNGLOE,3
 UNKNOWN,visa,CONVOY,1
 UNKNOWN,visa,RAPHOE,2
-CODONEGAL,visa,DRUMKEEN,1
-CODONEGAL,visa,LETTERKENNY,3
+DL,visa,DRUMKEEN,1
+DL,visa,LETTERKENNY,5
 UNKNOWN,visa,KILMACRENNAN,4
 UNKNOWN,visa,FALCARRAGH,2
 UNKNOWN,visa,GORTAHORK,2
-DONEGAL,visa,LETTERKENNY,1
-COUNTYDONEGAL,visa,LETTERKENNY,1
 UNKNOWN,visa,NEWTOWNCUNNINGHAM,1
-CODONEGAL,visa,NEWTOWNCUNNINGHAM,1
-CODONEGAL,visa,BRIDGE END,1
-CODONEGAL,visa,DUNGLOE,1
-CODONEGAL,visa,BRIDGEND,1
+DL,visa,NEWTOWNCUNNINGHAM,1
+DL,visa,BRIDGE END,1
+DL,visa,DUNGLOE,1
+DL,visa,BRIDGEND,1
 UNKNOWN,visa,CASTLEFIN,2
-CODONEGAL,visa,RAMELTON,1
+DL,visa,RAMELTON,1
 UNKNOWN,visa,RATHMULLAN,1
-CODONEGAL,visa,KINCASSLAGH,1
-CODONEGAL,visa,BUNCRANA,1
-DONEGAL,visa,BUNCRANA,1
+DL,visa,KINCASSLAGH,1
+DL,visa,BUNCRANA,2
 UNKNOWN,visa,MOVILLE,4
-DONEGAL,visa,GWEEDORE,1
-CODONEGAL,visa,CREESLOUGH,1
-DUBLIN14,visa,CRANFORD,1
+DL,visa,GWEEDORE,1
+DL,visa,CREESLOUGH,1
+D,visa,CRANFORD,1
 UNKNOWN,visa,GREENCASTLE,1
-CODONEGAL,visa,GORTAHORK,1
-DONEGAL,visa,FALCARRAGH,1
-CODONEGAL,visa,CARRIGART,1
+DL,visa,GORTAHORK,1
+DL,visa,FALCARRAGH,1
+DL,visa,CARRIGART,1
 UNKNOWN,visa,LAGHEY,1
-CODONEGAL,visa,CARNDONAGH,2
-CODONEGAL,visa,DUNFANAGHY,1
-DONEGAL,visa,CARNDONAGH,1
-CODONEGAL,visa,CLONMANY,1
+DL,visa,CARNDONAGH,3
+DL,visa,DUNFANAGHY,1
+DL,visa,CLONMANY,2
 UNKNOWN,visa,CULDAFF,1
-DONEGAL,visa,CLONMANY,1
 UNKNOWN,visa,BALLYLIFFIN,1
-LEINSTER,waterstones,Dublin,1
-LEINSTER,waterstones,Drogheda,1
-MUNSTER,waterstones,Cork,1
-COMAYO,western_union,Belmullet,1
-COMAYO,western_union,Ballina,9
-COMAYO,western_union,Achill Island,1
-COMAYO,western_union,Balina,1
-COMAYO,western_union,Westport,5
-COUNTYMAYO,western_union,Louisburgh,1
-COGALWAY,western_union,Clifden,1
-COGALWAY,western_union,Galway,11
-COGALWAY,western_union,Connemarae,1
-COGALWAY,western_union,Loughrea,2
-COGALWAY,western_union,Ballygar,1
-COCLARE,western_union,Ennis,5
-COKERRY,western_union,Tralee,10
-COLEITRIM,western_union,Carrick On Shannon,6
-COLEITRIM,western_union,Sligo,1
-COROSCOMMON,western_union,Roscommon,3
-COGALWAY,western_union,Ballinasloe,5
-COLIMERICK,western_union,Foynes,1
-CODONEGAL,western_union,Letterkenny,14
-COLONGFORD,western_union,Townparks,1
-COCARLOW,western_union,Carlow,4
-COOFFALY,western_union,Tullamore,3
-COCLARE,western_union,Kilrush,3
-COKERRY,western_union,Listowel,2
-COROSCOMMON,western_union,Elphin,1
-COLIMERICK,western_union,Glin,1
-COCLARE,western_union,Clarecastle,1
-COLIMERICK,western_union,Kildimo,1
-COCORK,western_union,Youghal,1
-COLIMERICK,western_union,Croom,1
-COCORK,western_union,Mallow,6
-COLIMERICK,western_union,Limerick,15
-COLIMERICK,western_union,Kilmallock,1
+L,waterstones,Dublin,1
+L,waterstones,Drogheda,1
+M,waterstones,Cork,1
+MO,western_union,Belmullet,1
+MO,western_union,Ballina,9
+MO,western_union,Achill Island,1
+MO,western_union,Balina,1
+MO,western_union,Westport,5
+MO,western_union,Louisburgh,1
+G,western_union,Clifden,1
+G,western_union,Galway,12
+G,western_union,Connemarae,1
+G,western_union,Loughrea,2
+G,western_union,Ballygar,1
+CE,western_union,Ennis,5
+KY,western_union,Tralee,10
+L,western_union,Carrick On Shannon,6
+L,western_union,Sligo,1
+RN,western_union,Roscommon,3
+G,western_union,Ballinasloe,5
+LK,western_union,Foynes,1
+DL,western_union,Letterkenny,14
+LD,western_union,Townparks,1
+CW,western_union,Carlow,4
+OY,western_union,Tullamore,3
+CE,western_union,Kilrush,3
+KY,western_union,Listowel,2
+RN,western_union,Elphin,1
+LK,western_union,Glin,1
+CE,western_union,Clarecastle,1
+LK,western_union,Kildimo,1
+CO,western_union,Youghal,1
+LK,western_union,Croom,1
+CO,western_union,Mallow,6
+LK,western_union,Limerick,15
+LK,western_union,Kilmallock,1
 P67K376,western_union,Mallow,1
-COCLARE,western_union,Lisdoonvarna,1
-COCORK,western_union,Fermoy,3
-COCLARE,western_union,Shannon,1
-COCLARE,western_union,Corofin,1
-COWATERFORD,western_union,Tallow,1
-COLIMERICK,western_union,Killmallock,1
-COLIMERICK,western_union,Adare,1
-COGALWAY,western_union,Spiddal,1
-COCORK,western_union,Mitchelstown,1
-COLIMERICK,western_union,Patrickswell,1
-COLIMERICK,western_union,Bruff,1
-COTIPPERARY,western_union,Cashel,2
-COLIMERICK,western_union,Pallas Green,1
-COLIMERICK,western_union,Abbeyfeale,1
-COKILKENNY,western_union,Kilkenny,5
-COLIMERICK,western_union,Newcastle West,1
-COTIPPERARY,western_union,Tipperary,5
-COWEXFORD,western_union,Gorey,3
-COLIMERICK,western_union,Templeglantine,1
-COLIMERICK,western_union,Ballingarry,1
-COCARLOW,western_union,Borris,1
-COKILKENNY,western_union,Inistioge,1
-COCORK,western_union,Charleville,3
-COKERRY,western_union,Killarney,9
-COTIPPERARY,western_union,Thurles,3
-COTIPPERARY,western_union,Killenaule,1
-COTIPPERARY,western_union,Oola,1
-COWEXFORD,western_union,Wexford,7
-COTIPPERARY,western_union,Fethard,1
-COWEXFORD,western_union,Enniscorthy,10
-COKERRY,western_union,Caherciveen,1
-COKILKENNY,western_union,Callan,1
-COKILKENNY,western_union,Graiguenamanagh,1
-COTIPPERARY,western_union,Clonmel,5
-COKERRY,western_union,Co Kerry,1
-COKERRY,western_union,Rathmore,1
-COWEXFORD,western_union,Murntown,1
-COCORK,western_union,Kanturk,1
-COWEXFORD,western_union,Rosslare,1
-COTIPPERARY,western_union,Carrick On Suir,1
-COTIPPERARY,western_union,Cahir,2
+CE,western_union,Lisdoonvarna,1
+CO,western_union,Fermoy,3
+CE,western_union,Shannon,1
+CE,western_union,Corofin,1
+WD,western_union,Tallow,1
+LK,western_union,Killmallock,1
+LK,western_union,Adare,1
+G,western_union,Spiddal,1
+CO,western_union,Mitchelstown,1
+LK,western_union,Patrickswell,1
+LK,western_union,Bruff,1
+TA,western_union,Cashel,2
+LK,western_union,Pallas Green,1
+LK,western_union,Abbeyfeale,1
+KK,western_union,Kilkenny,5
+LK,western_union,Newcastle West,1
+TA,western_union,Tipperary,5
+WX,western_union,Gorey,3
+LK,western_union,Templeglantine,1
+LK,western_union,Ballingarry,1
+CW,western_union,Borris,1
+KK,western_union,Inistioge,1
+CO,western_union,Charleville,3
+KY,western_union,Killarney,9
+TA,western_union,Thurles,3
+TA,western_union,Killenaule,1
+TA,western_union,Oola,1
+WX,western_union,Wexford,7
+TA,western_union,Fethard,1
+WX,western_union,Enniscorthy,10
+KY,western_union,Caherciveen,1
+KK,western_union,Callan,1
+KK,western_union,Graiguenamanagh,1
+TA,western_union,Clonmel,5
+KY,western_union,Co Kerry,1
+KY,western_union,Rathmore,1
+WX,western_union,Murntown,1
+CO,western_union,Kanturk,1
+WX,western_union,Rosslare,1
+TA,western_union,Carrick On Suir,1
+TA,western_union,Cahir,2
 V35DC04,western_union,Kilmallock,1
-COCORK,western_union,Newmarket,1
-COCORK,western_union,Liscarroll,1
-COWEXFORD,western_union,New Ross,3
-COCORK,western_union,Ballydesmond,1
-COLIMERICK,western_union,Ballylanders,1
-COCORK,western_union,Milstreet,1
-COWATERFORD,western_union,Rockshire,1
-COWEXFORD,western_union,Bridgetown,1
-COWATERFORD,western_union,Portlaw,1
-COKERRY,western_union,Killorglin,1
-COTIPPERARY,western_union,Golden,1
-COKERRY,western_union,Glenbeigh,1
-COKILKENNY,western_union,Thomastown,1
-COKILKENNY,western_union,Mooncoin,1
-COKILKENNY,western_union,Waterford,1
-COWEXFORD,western_union,Killinick,1
-COCORK,western_union,Doneraile,1
-COWATERFORD,western_union,Waterford,6
-COWATERFORD,western_union,Lisduggan Big,1
-COWEXFORD,western_union,Co Wexford,2
-COKERRY,western_union,Kenmare,1
-COWATERFORD,western_union,Clashrea,1
-COWATERFORD,western_union,Kilmacthomas,1
-COKERRY,western_union,Kerry,1
-COCORK,western_union,Bantry,2
-COKILKENNY,western_union,Piltown,1
-COCORK,western_union,Boherbue,1
-COCORK,western_union,Rylane,1
-COWATERFORD,western_union,Dunmore East,1
-COWATERFORD,western_union,Lismore,1
-COWATERFORD,western_union,Cappoquin,2
-COCORK,western_union,Macroom,4
-COCORK,western_union,Castletownbere,1
-COCORK,western_union,Cork,21
-COCORK,western_union,St Lukes,1
-COCORK,western_union,North Ring Road,1
-COCORK,western_union,Ballincollig,1
-COCORK,western_union,Knocknaheeny,1
-COCORK,western_union,Fair Hill,1
-COCORK,western_union,Blackpool,1
+CO,western_union,Newmarket,1
+CO,western_union,Liscarroll,1
+WX,western_union,New Ross,3
+CO,western_union,Ballydesmond,1
+LK,western_union,Ballylanders,1
+CO,western_union,Milstreet,1
+WD,western_union,Rockshire,1
+WX,western_union,Bridgetown,1
+WD,western_union,Portlaw,1
+KY,western_union,Killorglin,1
+TA,western_union,Golden,1
+KY,western_union,Glenbeigh,1
+KK,western_union,Thomastown,1
+KK,western_union,Mooncoin,1
+KK,western_union,Waterford,1
+WX,western_union,Killinick,1
+CO,western_union,Doneraile,1
+WD,western_union,Waterford,6
+WD,western_union,Lisduggan Big,1
+WX,western_union,Co Wexford,2
+KY,western_union,Kenmare,1
+WD,western_union,Clashrea,1
+WD,western_union,Kilmacthomas,1
+KY,western_union,Kerry,1
+CO,western_union,Bantry,2
+KK,western_union,Piltown,1
+CO,western_union,Boherbue,1
+CO,western_union,Rylane,1
+WD,western_union,Dunmore East,1
+WD,western_union,Lismore,1
+WD,western_union,Cappoquin,2
+CO,western_union,Macroom,4
+CO,western_union,Castletownbere,1
+CO,western_union,Cork,21
+CO,western_union,St Lukes,1
+CO,western_union,North Ring Road,1
+CO,western_union,Ballincollig,1
+CO,western_union,Knocknaheeny,1
+CO,western_union,Fair Hill,1
+CO,western_union,Blackpool,1
 T23EF29,western_union,Farranree,1
-COCORK,western_union,Glanmire,1
-COWATERFORD,western_union,Dungarvan,3
-COCORK,western_union,Donoughmore,1
-COCORK,western_union,Glengarriff,1
-COCORK,western_union,Cloghroe,1
-COCORK,western_union,Watergrasshill,1
-COCORK,western_union,Kealkill Bantry,1
-COCORK,western_union,Castlemartyr,1
-COCORK,western_union,Ballydehob,1
-COCORK,western_union,Schull Skibbereen,1
-COCORK,western_union,Midleton,2
-COCORK,western_union,Drimoleague,1
-COCORK,western_union,Douglas,1
-COCORK,western_union,Killeagh,1
-COCORK,western_union,Carrigtwohill Cork,1
-COCORK,western_union,Blackrock,1
-COCORK,western_union,Togher,1
-COCORK,western_union,Dunmanway,1
-COCORK,western_union,Little Island,1
-COCORK,western_union,Wilton,1
-COCORK,western_union,Turners Cross,1
+CO,western_union,Glanmire,1
+WD,western_union,Dungarvan,3
+CO,western_union,Donoughmore,1
+CO,western_union,Glengarriff,1
+CO,western_union,Cloghroe,1
+CO,western_union,Watergrasshill,1
+CO,western_union,Kealkill Bantry,1
+CO,western_union,Castlemartyr,1
+CO,western_union,Ballydehob,1
+CO,western_union,Schull Skibbereen,1
+CO,western_union,Midleton,2
+CO,western_union,Drimoleague,1
+CO,western_union,Douglas,1
+CO,western_union,Killeagh,1
+CO,western_union,Carrigtwohill Cork,1
+CO,western_union,Blackrock,1
+CO,western_union,Togher,1
+CO,western_union,Dunmanway,1
+CO,western_union,Little Island,1
+CO,western_union,Wilton,1
+CO,western_union,Turners Cross,1
 T45X434,western_union,Cork,1
-COCORK,western_union,Ballintemple,1
-COCORK,western_union,Bandon,4
-COCORK,western_union,Carrigaline,1
-COCORK,western_union,Cobh,2
-COCORK,western_union,Ballinhassig,1
-COCORK,western_union,Crossbarry,1
-COCORK,western_union,Enniskeane,1
-COCORK,western_union,Passage West,1
-COCORK,western_union,Kinsale,2
-COCORK,western_union,Rosscarbery,1
-COCORK,western_union,Clonakilty,1
-COCORK,western_union,Leap,1
-COCORK,western_union,Skibbereen,1
-COCORK,western_union,Crosshaven,1
-COCORK,western_union,Middleton,1
-COCLARE,western_union,Ballyvaughan,1
-COLIMERICK,western_union,Caherdavin,1
-COGALWAY,western_union,Main Street,1
-COGALWAY,western_union,Moycullen,1
-COMAYO,western_union,Tourmakeady,1
-COLIMERICK,western_union,Moyross,1
-COLIMERICK,western_union,Thomondgate,1
-COGALWAY,western_union,Barna,1
+CO,western_union,Ballintemple,1
+CO,western_union,Bandon,4
+CO,western_union,Carrigaline,1
+CO,western_union,Cobh,2
+CO,western_union,Ballinhassig,1
+CO,western_union,Crossbarry,1
+CO,western_union,Enniskeane,1
+CO,western_union,Passage West,1
+CO,western_union,Kinsale,2
+CO,western_union,Rosscarbery,1
+CO,western_union,Clonakilty,1
+CO,western_union,Leap,1
+CO,western_union,Skibbereen,1
+CO,western_union,Crosshaven,1
+CO,western_union,Middleton,1
+CE,western_union,Ballyvaughan,1
+LK,western_union,Caherdavin,1
+G,western_union,Main Street,1
+G,western_union,Moycullen,1
+MO,western_union,Tourmakeady,1
+LK,western_union,Moyross,1
+LK,western_union,Thomondgate,1
+G,western_union,Barna,1
 V94Y8N8,western_union,Limerick,1
-COLIMERICK,western_union,Dooradoyle,1
-COMAYO,western_union,Claremorris,7
-COMAYO,western_union,Castlebar,3
-COMAYO,western_union,Ballinrobe,1
-COGALWAY,western_union,Seamus Quirke Road,1
+LK,western_union,Dooradoyle,1
+MO,western_union,Claremorris,7
+MO,western_union,Castlebar,3
+MO,western_union,Ballinrobe,1
+G,western_union,Seamus Quirke Road,1
 H91TK5R,western_union,Galway,1
-COCLARE,western_union,Tulla,1
-COGALWAY,western_union,Newcastle,1
-COGALWAY,western_union,Gort,1
-COGALWAY,western_union,Headford,1
-COGALWAY,western_union,Bohermone,1
-COLIMERICK,western_union,Cappamore,1
-COLIMERICK,western_union,Castleconnell,1
-COGALWAY,western_union,Mervue,1
-COGALWAY,western_union,Corrandulla,1
-COGALWAY,western_union,Kilcolgan,1
-COLIMERICK,western_union,Newport,1
-COCLARE,western_union,Co Clare,1
-COGALWAY,western_union,Oranmore,1
-COGALWAY,western_union,Co Galway,1
-COGALWAY,western_union,Lackagh Turloughmore,1
-COCLARE,western_union,Scarriff,1
-COCLARE,western_union,Killaloe,1
-COMAYO,western_union,Balla,1
-COGALWAY,western_union,Craughwell,1
-COMAYO,western_union,Foxford,1
-COGALWAY,western_union,Tuam,5
-COGALWAY,western_union,Athenry,2
-COGALWAY,western_union,Milltown Tuam,1
-COTIPPERARY,western_union,Nenagh,3
-COMAYO,western_union,Swinford,1
-COMAYO,western_union,Ballyhaunis,3
-COGALWAY,western_union,Dunmore,1
-COSLIGO,western_union,Dromore,1
-COROSCOMMON,western_union,Castlerea,3
-COTIPPERARY,western_union,Co Tipperary,1
-COSLIGO,western_union,Tubbercurry,1
-CODONEGAL,western_union,Glencolmkille,1
-COTIPPERARY,western_union,Templemore,1
-COGALWAY,western_union,Castlerea,1
-COGALWAY,western_union,Portumna,1
-COTIPPERARY,western_union,Borrisokane,1
-COOFFALY,western_union,Birr,3
-CODONEGAL,western_union,Donegal,5
-COSLIGO,western_union,Sligo,6
-COROSCOMMON,western_union,Ballaghadereen,1
-COKILKENNY,western_union,Urlingford,1
-COOFFALY,western_union,Shinrone,1
-COTIPPERARY,western_union,Roscrea,1
+CE,western_union,Tulla,1
+G,western_union,Newcastle,1
+G,western_union,Gort,1
+G,western_union,Headford,1
+G,western_union,Bohermone,1
+LK,western_union,Cappamore,1
+LK,western_union,Castleconnell,1
+G,western_union,Mervue,1
+G,western_union,Corrandulla,1
+G,western_union,Kilcolgan,1
+LK,western_union,Newport,1
+CE,western_union,Co Clare,1
+G,western_union,Oranmore,1
+G,western_union,Co Galway,1
+G,western_union,Lackagh Turloughmore,1
+CE,western_union,Scarriff,1
+CE,western_union,Killaloe,1
+MO,western_union,Balla,1
+G,western_union,Craughwell,1
+MO,western_union,Foxford,1
+G,western_union,Tuam,5
+G,western_union,Athenry,2
+G,western_union,Milltown Tuam,1
+TA,western_union,Nenagh,3
+MO,western_union,Swinford,1
+MO,western_union,Ballyhaunis,3
+G,western_union,Dunmore,1
+SO,western_union,Dromore,1
+RN,western_union,Castlerea,3
+TA,western_union,Co Tipperary,1
+SO,western_union,Tubbercurry,1
+DL,western_union,Glencolmkille,1
+TA,western_union,Templemore,1
+G,western_union,Castlerea,1
+G,western_union,Portumna,1
+TA,western_union,Borrisokane,1
+OY,western_union,Birr,3
+DL,western_union,Donegal,5
+SO,western_union,Sligo,6
+RN,western_union,Ballaghadereen,1
+KK,western_union,Urlingford,1
+OY,western_union,Shinrone,1
+TA,western_union,Roscrea,1
 F56XN60,western_union,Ballymote,1
-COSLIGO,western_union,Grange,1
-COSLIGO,western_union,Strandhills,1
-COSLIGO,western_union,Ballisodare,1
-CODONEGAL,western_union,Portnoo,1
-COSLIGO,western_union,Collooney,2
-COOFFALY,western_union,Banagher,1
-CODONEGAL,western_union,Annagry,1
-CODONEGAL,western_union,Derrybeg,1
-CODONEGAL,western_union,Ardara,1
-COLAOIS,western_union,Rathdowney,1
-CODONEGAL,western_union,Killybegs,1
-COKILKENNY,western_union,Loughboy,1
-COLAOIS,western_union,Portlaoise,5
-CODONEGAL,western_union,Glenties,1
-CODONEGAL,western_union,Inver,1
-COROSCOMMON,western_union,Boyle,2
-COOFFALY,western_union,Cloghan,1
-COLEITRIM,western_union,Dromahair Co Leitrim,1
-COLEITRIM,western_union,Kinlough,1
-CODONEGAL,western_union,Bundoran,1
-COOFFALY,western_union,Kilcormac,1
-COWESTMEATH,western_union,Athlone,4
-COOFFALY,western_union,Ferbane,1
-COKILKENNY,western_union,Goresbridge,1
-WESTMEATH,western_union,Athlone,1
-COLAOIS,western_union,Castlecomer,1
-COROSCOMMON,western_union,Strokestown,1
-CODONEGAL,western_union,Rossnowlagh,1
-CODONEGAL,western_union,Ballyshannon,1
-COLAOIS,western_union,Abbeyleix,1
-COWESTMEATH,western_union,Moate,1
-CODONEGAL,western_union,Co Donegal,2
-COLEITRIM,western_union,Manorhamilton,1
-COCARLOW,western_union,Mhuine Bheag,1
-CODONEGAL,western_union,Ballintra,1
-COLONGFORD,western_union,Kenagh,1
-COLAOIS,western_union,Mountmellick,1
-COLONGFORD,western_union,Ballymahon,1
-COWEXFORD,western_union,Fern,1
-COWESTMEATH,western_union,Mullingar,7
-CODONEGAL,western_union,Ballybofey,1
-COWEXFORD,western_union,Ballycanew,1
-COLONGFORD,western_union,Longford,3
-COCARLOW,western_union,Tullow,1
-COLEITRIM,western_union,Mohill,1
-COKILDARE,western_union,Athy,3
-COLAOIS,western_union,Stradbally,1
-CODONEGAL,western_union,Pettigo,1
-CODONEGAL,western_union,Clonmany,1
-COKILDARE,western_union,Kildare,5
-COKILDARE,western_union,Castledermot,1
-COLAOIS,western_union,Portarlinton,1
-COOFFALY,western_union,Daingean,1
-COLONGFORD,western_union,Edgeworthstown,1
-COLONGFORD,western_union,Ballinalee,1
-COWICKLOW,western_union,Carnew,1
-CODONEGAL,western_union,Lifford,10
-CODONEGAL,western_union,Convoy Lifford,1
-COWICKLOW,western_union,Arklow,4
-COCARLOW,western_union,Rathvilly,1
-COWESTMEATH,western_union,Tyrellspass,1
-CODONEGAL,western_union,Cardonagh,1
-COCAVAN,western_union,Carrigallen,1
-COKILDARE,western_union,Monasterevin,1
-COWICKLOW,western_union,Tinahely,1
-COCARLOW,western_union,Hacketstown,1
-COWESTMEATH,western_union,Dublin Road Rochfortbridge,1
-COCAVAN,western_union,Arva,1
-COWESTMEATH,western_union,Co Westmeath,1
-CODONEGAL,western_union,St Johnston,1
-COWICKLOW,western_union,Baltinglass,1
-COWEXFORD,western_union,Killinierin,1
-COLONGFORD,western_union,Granard,1
-COOFFALY,western_union,Clonbullogue,1
-COCAVAN,western_union,Cavan,3
-COKILDARE,western_union,Rathangan,1
-COCAVAN,western_union,Belturbet,2
-COWICKLOW,western_union,Dunlavin,1
-COKILDARE,western_union,Curragh Camp,1
-COOFFALY,western_union,Edenderry,1
-COWESTMEATH,western_union,Castlepollard,1
-CODONEGAL,western_union,Moville,1
-COKILDARE,western_union,Naas,9
-COWESTMEATH,western_union,Kinnegad,1
-KILDARE,western_union,Newbridge,1
-COKILDARE,western_union,Newbridge,1
-COKILDARE,western_union,Co Kildare,1
-COMEATH,western_union,Kells,5
-COKILDARE,western_union,Ballymore Eustace,1
-COCAVAN,western_union,Co Cavan,2
-COWICKLOW,western_union,Rathdrum,1
-COMEATH,western_union,Meath,1
-COCAVAN,western_union,Ballyjamesduff,1
-COMEATH,western_union,Ballivor,1
-COCAVAN,western_union,Stradone,1
-COWICKLOW,western_union,Blessington,1
-COMONAGHAN,western_union,Fermanagh,1
-COMEATH,western_union,Johnstwn,1
-COKILDARE,western_union,Clane,1
-COMEATH,western_union,Enfield,1
-COWICKLOW,western_union,Rathnew,1
-COCAVAN,western_union,Virginia,1
-COWICKLOW,western_union,Ashford,1
-COWICKLOW,western_union,Wicklow,1
-COMEATH,western_union,Athboy,1
-COMONAGHAN,western_union,Newbliss,1
-COMEATH,western_union,Navan,4
-CODUBLIN,western_union,Newcastle,1
-COCAVAN,western_union,Cootehill,2
-COMEATH,western_union,Trim,2
-COMEATH,western_union,Summerhill Enfield,1
-CODUBLIN,western_union,Saggart,2
-COKILDARE,western_union,Maynooth,1
-COKILDARE,western_union,Celbridge,1
-CODUBLIN,western_union,Rathcoole,1
-COWICKLOW,western_union,Greystones,3
-CODUBLIN,western_union,Montpellier,1
-CODUBLIN,western_union,Maplewood Road,1
-CODUBLIN,western_union,Tallaght,3
-COMONAGHAN,western_union,Monaghan,2
-COMONAGHAN,western_union,Scotstown,1
-CODUBLIN,western_union,Church Grove,1
-CODUBLIN,western_union,Lucan,2
-CODUBLIN,western_union,Bawnogue,1
-CODUBLIN,western_union,Dublin,65
-CODUBLIN,western_union,Neilstown,1
-COWICKLOW,western_union,Enniskerry,1
-CODUBLIN,western_union,Knocklyon,1
-CODUBLIN,western_union,West Perrystown,1
-COWICKLOW,western_union,Bray,4
-COMEATH,western_union,Dunboyne,1
-CODUBLIN,western_union,Marian Road,1
-CODUBLIN,western_union,Ballyboden,1
-CODUBLIN,western_union,Clonsilla Village,1
-CODUBLIN,western_union,Drimnagh,1
-CODUBLIN,western_union,Rathfarnham,1
-COMEATH,western_union,Clonee,1
-CODUBLIN,western_union,Hartstown S C,1
-CODUBLIN,western_union,Stepaside,1
-CODUBLIN,western_union,Ballinteer,1
-CODUBLIN,western_union,Walkinstown,1
-COMONAGHAN,western_union,Emyvale,1
-CODUBLIN,western_union,Palmerstown,1
-CODUBLIN,western_union,Dundrum,1
-CODUBLIN,western_union,Inchicore,1
-CODUBLIN,western_union,Tramyard Inchicore,1
-COMEATH,western_union,Dunshaughlin,1
-CODUBLIN,western_union,Churchtown,1
-COMONAGHAN,western_union,Co Monaghan,1
-CODUBLIN,western_union,Rialto,1
+SO,western_union,Grange,1
+SO,western_union,Strandhills,1
+SO,western_union,Ballisodare,1
+DL,western_union,Portnoo,1
+SO,western_union,Collooney,2
+OY,western_union,Banagher,1
+DL,western_union,Annagry,1
+DL,western_union,Derrybeg,1
+DL,western_union,Ardara,1
+LS,western_union,Rathdowney,1
+DL,western_union,Killybegs,1
+KK,western_union,Loughboy,1
+LS,western_union,Portlaoise,5
+DL,western_union,Glenties,1
+DL,western_union,Inver,1
+RN,western_union,Boyle,2
+OY,western_union,Cloghan,1
+L,western_union,Dromahair Co Leitrim,1
+L,western_union,Kinlough,1
+DL,western_union,Bundoran,1
+OY,western_union,Kilcormac,1
+MH,western_union,Athlone,4
+OY,western_union,Ferbane,1
+KK,western_union,Goresbridge,1
+WH,western_union,Athlone,1
+LS,western_union,Castlecomer,1
+RN,western_union,Strokestown,1
+DL,western_union,Rossnowlagh,1
+DL,western_union,Ballyshannon,1
+LS,western_union,Abbeyleix,1
+MH,western_union,Moate,1
+DL,western_union,Co Donegal,2
+L,western_union,Manorhamilton,1
+CW,western_union,Mhuine Bheag,1
+DL,western_union,Ballintra,1
+LD,western_union,Kenagh,1
+LS,western_union,Mountmellick,1
+LD,western_union,Ballymahon,1
+WX,western_union,Fern,1
+MH,western_union,Mullingar,7
+DL,western_union,Ballybofey,1
+WX,western_union,Ballycanew,1
+LD,western_union,Longford,3
+CW,western_union,Tullow,1
+L,western_union,Mohill,1
+KE,western_union,Athy,3
+LS,western_union,Stradbally,1
+DL,western_union,Pettigo,1
+DL,western_union,Clonmany,1
+KE,western_union,Kildare,5
+KE,western_union,Castledermot,1
+LS,western_union,Portarlinton,1
+OY,western_union,Daingean,1
+LD,western_union,Edgeworthstown,1
+LD,western_union,Ballinalee,1
+WW,western_union,Carnew,1
+DL,western_union,Lifford,10
+DL,western_union,Convoy Lifford,1
+WW,western_union,Arklow,4
+CW,western_union,Rathvilly,1
+MH,western_union,Tyrellspass,1
+DL,western_union,Cardonagh,1
+CN,western_union,Carrigallen,1
+KE,western_union,Monasterevin,1
+WW,western_union,Tinahely,1
+CW,western_union,Hacketstown,1
+MH,western_union,Dublin Road Rochfortbridge,1
+CN,western_union,Arva,1
+MH,western_union,Co Westmeath,1
+DL,western_union,St Johnston,1
+WW,western_union,Baltinglass,1
+WX,western_union,Killinierin,1
+LD,western_union,Granard,1
+OY,western_union,Clonbullogue,1
+CN,western_union,Cavan,3
+KE,western_union,Rathangan,1
+CN,western_union,Belturbet,2
+WW,western_union,Dunlavin,1
+KE,western_union,Curragh Camp,1
+OY,western_union,Edenderry,1
+MH,western_union,Castlepollard,1
+DL,western_union,Moville,1
+KE,western_union,Naas,9
+MH,western_union,Kinnegad,1
+KE,western_union,Newbridge,2
+KE,western_union,Co Kildare,1
+MH,western_union,Kells,5
+KE,western_union,Ballymore Eustace,1
+CN,western_union,Co Cavan,2
+WW,western_union,Rathdrum,1
+MH,western_union,Meath,1
+CN,western_union,Ballyjamesduff,1
+MH,western_union,Ballivor,1
+CN,western_union,Stradone,1
+WW,western_union,Blessington,1
+MN,western_union,Fermanagh,1
+MH,western_union,Johnstwn,1
+KE,western_union,Clane,1
+MH,western_union,Enfield,1
+WW,western_union,Rathnew,1
+CN,western_union,Virginia,1
+WW,western_union,Ashford,1
+WW,western_union,Wicklow,1
+MH,western_union,Athboy,1
+MN,western_union,Newbliss,1
+MH,western_union,Navan,4
+D,western_union,Newcastle,1
+CN,western_union,Cootehill,2
+MH,western_union,Trim,2
+MH,western_union,Summerhill Enfield,1
+D,western_union,Saggart,2
+KE,western_union,Maynooth,1
+KE,western_union,Celbridge,1
+D,western_union,Rathcoole,1
+WW,western_union,Greystones,3
+D,western_union,Montpellier,1
+D,western_union,Maplewood Road,1
+D,western_union,Tallaght,3
+MN,western_union,Monaghan,2
+MN,western_union,Scotstown,1
+D,western_union,Church Grove,1
+D,western_union,Lucan,2
+D,western_union,Bawnogue,1
+D,western_union,Dublin,65
+D,western_union,Neilstown,1
+WW,western_union,Enniskerry,1
+D,western_union,Knocklyon,1
+D,western_union,West Perrystown,1
+WW,western_union,Bray,4
+MH,western_union,Dunboyne,1
+D,western_union,Marian Road,1
+D,western_union,Ballyboden,1
+D,western_union,Clonsilla Village,1
+D,western_union,Drimnagh,1
+D,western_union,Rathfarnham,1
+MH,western_union,Clonee,1
+D,western_union,Hartstown S C,1
+D,western_union,Stepaside,1
+D,western_union,Ballinteer,1
+D,western_union,Walkinstown,1
+MN,western_union,Emyvale,1
+D,western_union,Palmerstown,1
+D,western_union,Dundrum,1
+D,western_union,Inchicore,1
+D,western_union,Tramyard Inchicore,1
+MH,western_union,Dunshaughlin,1
+D,western_union,Churchtown,1
+MN,western_union,Co Monaghan,1
+D,western_union,Rialto,1
 A94TD30,western_union,Blackrock,1
-COCAVAN,western_union,Kingscourt,1
-CODUBLIN,western_union,Cabra,2
-CODUBLIN,western_union,Blackrock,1
-CODUBLIN,western_union,Dun Laoighre,1
-COMEATH,western_union,Nobber,1
-CODUBLIN,western_union,Cabinteely,1
-CODUBLIN,western_union,Ranelagh Village,1
-CODUBLIN,western_union,Rochestown Domain,1
-CODUBLIN,western_union,Leinster,1
-COMEATH,western_union,Ratoath,1
-CODUBLIN,western_union,Cardiffsbridge Road,1
-CODUBLIN,western_union,Kilmainham,1
-COMONAGHAN,western_union,Co  Monaghan,1
-CODUBLIN,western_union,Castleknock,1
-CODUBLIN,western_union,Blanchardstown,1
-COMEATH,western_union,Johnstown Via Thurles,1
-COMEATH,western_union,Balrath,1
-COMEATH,western_union,Blackcastle Navan,1
-CODUBLIN,western_union,Dun Laoghaire,3
-CODUBLIN,western_union,Drumcondra,1
-CODUBLIN,western_union,North Strand,1
-CODUBLIN,western_union,Summerhill,1
-CODUBLIN,western_union,Finglas,2
-CODUBLIN,western_union,Barrow Street,1
-CODUBLIN,western_union,Marino,1
-CODUBLIN,western_union,Glasthule,1
-CODUBLIN,western_union,Finglas East,1
-CODUBLIN,western_union,Ballymun,1
-COMEATH,western_union,Ashbourne,1
-CODUBLIN,western_union,Lorcan Ave,1
-CODUBLIN,western_union,Santry,1
-COMONAGHAN,western_union,Castleblaney,1
-CODUBLIN,western_union,Edenmore,1
-COMEATH,western_union,Slane,1
-CODUBLIN,western_union,Swords,3
-CODUBLIN,western_union,Donaghmede,1
-CODUBLIN,western_union,Garristown,1
-COLOUTH,western_union,Duleek,1
-CODUBLIN,western_union,Portmarnock,1
-CODUBLIN,western_union,Ballyboughal,1
-CODUBLIN,western_union,Sutton,1
-CODUBLIN,western_union,Baldoyle,1
-CODUBLIN,western_union,Coolock Across Courtyard,1
-COMEATH,western_union,Drumconrath,1
-COMONAGHAN,western_union,Carrickmacross,1
-CODUBLIN,western_union,Malahide,1
-CODUBLIN,western_union,Howth,1
-COLOUTH,western_union,Drogheda,10
-COLOUTH,western_union,Ash Walk,1
-CODUBLIN,western_union,Bayside,1
-CODUBLIN,western_union,Donabate,1
-COLOUTH,western_union,Iniskeen,1
-CODUBLIN,western_union,Lusk,1
-COLOUTH,western_union,Dundalk,9
-COLOUTH,western_union,Dromisken,1
-CODUBLIN,western_union,Skerries,1
-COLOUTH,western_union,Castlebellingham,1
-COFINGAL,western_union,Balbriggan,1
-CODUBLIN,western_union,Rush,1
-COMEATH,western_union,Stamullen,1
-LOUTH,western_union,Drogheda,1
-COLOUTH,western_union,Carlingford,1
-COLOUTH,western_union,Clogherhead Drogheda,1
-COLOUTH,western_union,Blackrock,1
-COKERRY,western_union,Dingle,1
+CN,western_union,Kingscourt,1
+D,western_union,Cabra,2
+D,western_union,Blackrock,1
+D,western_union,Dun Laoighre,1
+MH,western_union,Nobber,1
+D,western_union,Cabinteely,1
+D,western_union,Ranelagh Village,1
+D,western_union,Rochestown Domain,1
+D,western_union,Leinster,1
+MH,western_union,Ratoath,1
+D,western_union,Cardiffsbridge Road,1
+D,western_union,Kilmainham,1
+MN,western_union,Co  Monaghan,1
+D,western_union,Castleknock,1
+D,western_union,Blanchardstown,1
+MH,western_union,Johnstown Via Thurles,1
+MH,western_union,Balrath,1
+MH,western_union,Blackcastle Navan,1
+D,western_union,Dun Laoghaire,3
+D,western_union,Drumcondra,1
+D,western_union,North Strand,1
+D,western_union,Summerhill,1
+D,western_union,Finglas,2
+D,western_union,Barrow Street,1
+D,western_union,Marino,1
+D,western_union,Glasthule,1
+D,western_union,Finglas East,1
+D,western_union,Ballymun,1
+MH,western_union,Ashbourne,1
+D,western_union,Lorcan Ave,1
+D,western_union,Santry,1
+MN,western_union,Castleblaney,1
+D,western_union,Edenmore,1
+MH,western_union,Slane,1
+D,western_union,Swords,3
+D,western_union,Donaghmede,1
+D,western_union,Garristown,1
+LH,western_union,Duleek,1
+D,western_union,Portmarnock,1
+D,western_union,Ballyboughal,1
+D,western_union,Sutton,1
+D,western_union,Baldoyle,1
+D,western_union,Coolock Across Courtyard,1
+MH,western_union,Drumconrath,1
+MN,western_union,Carrickmacross,1
+D,western_union,Malahide,1
+D,western_union,Howth,1
+LH,western_union,Drogheda,11
+LH,western_union,Ash Walk,1
+D,western_union,Bayside,1
+D,western_union,Donabate,1
+LH,western_union,Iniskeen,1
+D,western_union,Lusk,1
+LH,western_union,Dundalk,9
+LH,western_union,Dromisken,1
+D,western_union,Skerries,1
+LH,western_union,Castlebellingham,1
+DL,western_union,Balbriggan,1
+D,western_union,Rush,1
+MH,western_union,Stamullen,1
+LH,western_union,Carlingford,1
+LH,western_union,Clogherhead Drogheda,1
+LH,western_union,Blackrock,1
+KY,western_union,Dingle,1
 V92XT66,western_union,Tralee,1
-COKERRY,western_union,Lisselton,1
-COCLARE,western_union,Cooraclare,1
-COKERRY,western_union,Ballybunion,1
-COKERRY,western_union,Ballyheigue,1
-COCLARE,western_union,Kilmihill,1
-COCLARE,western_union,Lahinch,1
-COGALWAY,western_union,Carraroe,1
-COGALWAY,western_union,Gaillimhe,1
-COGALWAY,western_union,Leenane,1
-COGALWAY,western_union,Recess,1
-COGALWAY,western_union,Carna,1
-COGALWAY,western_union,Rosmuck,1
-COGALWAY,western_union,Lettermore,1
-COCLARE,western_union,Quilty Ennis,1
-COCLARE,western_union,Miltown Malbay,1
-COCLARE,western_union,Ennistymon,1
-COCARLOW,western_union,Mhuinebheag,1
-COLONGFORD,western_union,Lanesborough,1
-GALWAY,western_union,Galway,1
+KY,western_union,Lisselton,1
+CE,western_union,Cooraclare,1
+KY,western_union,Ballybunion,1
+KY,western_union,Ballyheigue,1
+CE,western_union,Kilmihill,1
+CE,western_union,Lahinch,1
+G,western_union,Carraroe,1
+G,western_union,Gaillimhe,1
+G,western_union,Leenane,1
+G,western_union,Recess,1
+G,western_union,Carna,1
+G,western_union,Rosmuck,1
+G,western_union,Lettermore,1
+CE,western_union,Quilty Ennis,1
+CE,western_union,Miltown Malbay,1
+CE,western_union,Ennistymon,1
+CW,western_union,Mhuinebheag,1
+LD,western_union,Lanesborough,1
 UNKNOWN,zambrero,unknown,21
 UNKNOWN,zizzi_gb,unknown,3

@@ -1,6 +1,7 @@
 City,Place Name,Zipcode,Name
 Muggia,arcaplanet_it,,unknown,Arcaplanet
 Trieste,arcaplanet_it,,unknown,Arcaplanet
+Caselle Torinese,avis,,unknown,Avis Italy Caselle Torinese Airport
 TRIESTE,bmw_group,,unknown,AUTOTORINO SPA
 unknown,conad_it,VIA EDGARDO MORPURGO 7 34147 TRIESTE,unknown,Conad
 unknown,conad_it,VIA VITTORIO LOCCHI 26/3 34123 TRIESTE,unknown,Conad City
@@ -10,6 +11,7 @@ unknown,conad_it,VIA MONTORSINO 4/c 34135 TRIESTE,unknown,Conad City
 unknown,conad_it,STRADA PER VIENNA 61 34151 TRIESTE,unknown,Conad
 unknown,conad_it,FRAZIONE DUINO 5F 34011 DUINO AURISINA,unknown,Conad Superstore
 unknown,conad_it,LOCALITÀ SISTIANA 24/H 34011 DUINO AURISINA,unknown,unknown
+Trieste,deichmann,,unknown,"DEICHMANN negozio Trieste Via Italo Svevo, 14"
 Trieste,gamestop_it,,unknown,TRIESTE
 Muggia,gamestop_it,,unknown,MUGGIA
 Trieste,giunti_al_punto_it,Corso Italia 29 34122 Trieste TS,unknown,Libreria Giunti al Punto Trieste
@@ -21,6 +23,14 @@ MONRUPINO,q8_italia,,unknown,Q8
 unknown,remax_it,Via San Nicolò 11 34121 Trieste TS Italia,unknown,RE/MAX Enterprise
 unknown,remax_it,Via Gallina 1 34122 Trieste TS Italia,unknown,RE/MAX Enterprise 2
 unknown,skoda,,unknown,EUROCAR ITALIA - TRIESTE
+Thiene,tigota_it,,unknown,Tigotà
+Trieste,tigota_it,,unknown,Tigotà
+Trebaseleghe,tigota_it,,unknown,Tigotà
+Este,tigota_it,,unknown,Tigotà
+Trecate,tigota_it,,unknown,Tigotà
+Caselle Torinese,tigota_it,,unknown,Tigotà
+Borgaro Torinese,tigota_it,,unknown,Tigotà
+Aosta,tigota_it,,unknown,Tigotà
 TRIESTE,visa,,unknown,unknown
 SAN DORLIGO DELLA VALLE D,visa,,unknown,unknown
 MUGGIA,visa,,unknown,unknown
@@ -29,4 +39,5 @@ SAN DORLIGO DELLA VALLE,visa,,unknown,unknown
 VILLA OPICINA - TRIESTE,visa,,unknown,unknown
 VILLA OPICINA,visa,,unknown,unknown
 DUINO-AURISINA,visa,,unknown,unknown
+Trieste,western_union,,unknown,PHONE CENTER INDIANO DI MASUM MOHAMED
 Trieste,yves_rocher_it,,unknown,Yves Rocher Italia

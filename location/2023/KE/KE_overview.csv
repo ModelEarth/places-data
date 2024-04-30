@@ -3,56 +3,56 @@ UNKNOWN,accor,unknown,8
 30,ashley_furniture,Nairobi,2
 POBOX48296,avis,Nairobi,2
 206CHIROMOROAD,avis,Nairobi,1
-MOMBASA,avis,Mombasa,1
-NAIROBI,bmw_group,Westlands,2
+28,avis,Mombasa,1
+30,bmw_group,Westlands,2
 UNKNOWN,bmw_group,Nairobi,1
 UNKNOWN,ernst_young,Nairobi,1
 UNKNOWN,ford,Nairobi,3
-NAIROBI,goodlife_pharmacy_ke,Nairobi,65
-MOMBASA,goodlife_pharmacy_ke,Mombasa ,1
-KIAMBU,goodlife_pharmacy_ke,Thika,1
-KILIFI,goodlife_pharmacy_ke,Kilifi,4
-LAIKIPIA,goodlife_pharmacy_ke,Nanyuki,2
-MOMBASA,goodlife_pharmacy_ke,Mombasa,5
-NYALI,goodlife_pharmacy_ke,Nyali,1
-KIAMBU,goodlife_pharmacy_ke,Kiambu,8
-KWALE,goodlife_pharmacy_ke,Kwale,2
-UASINGISHU,goodlife_pharmacy_ke,Eldoret,2
-NAIROBI,goodlife_pharmacy_ke,Kiambu,1
-KAKAMEGA,goodlife_pharmacy_ke,Kakamega,1
+30,goodlife_pharmacy_ke,Nairobi,65
+28,goodlife_pharmacy_ke,Mombasa ,1
+13,goodlife_pharmacy_ke,Thika,1
+14,goodlife_pharmacy_ke,Kilifi,4
+20,goodlife_pharmacy_ke,Nanyuki,2
+28,goodlife_pharmacy_ke,Mombasa,5
+34,goodlife_pharmacy_ke,Nyali,1
+13,goodlife_pharmacy_ke,Kiambu,8
+19,goodlife_pharmacy_ke,Kwale,2
+44,goodlife_pharmacy_ke,Eldoret,2
+30,goodlife_pharmacy_ke,Kiambu,1
+11,goodlife_pharmacy_ke,Kakamega,1
 UNKNOWN,goodlife_pharmacy_ke,Machakos,1
-MERU,goodlife_pharmacy_ke,Meru,1
-KISUMU,goodlife_pharmacy_ke,Kisumu,6
-KAKAMEGA,goodlife_pharmacy_ke,Western,1
-GARISSA,goodlife_pharmacy_ke,Garissa,1
-KERICHO,goodlife_pharmacy_ke,Kericho,1
-KISII,goodlife_pharmacy_ke,Nyanza,1
-MERU,goodlife_pharmacy_ke,Timau,1
-TRANSNZOIA,goodlife_pharmacy_ke,Kitale,1
-KITALE,goodlife_pharmacy_ke,Eldoret,1
+26,goodlife_pharmacy_ke,Meru,1
+17,goodlife_pharmacy_ke,Kisumu,6
+11,goodlife_pharmacy_ke,Western,1
+07,goodlife_pharmacy_ke,Garissa,1
+12,goodlife_pharmacy_ke,Kericho,1
+16,goodlife_pharmacy_ke,Nyanza,1
+26,goodlife_pharmacy_ke,Timau,1
+42,goodlife_pharmacy_ke,Kitale,1
+19,goodlife_pharmacy_ke,Eldoret,1
 MTWAPA,goodlife_pharmacy_ke,Mtwapa,1
-MURANGA,goodlife_pharmacy_ke,Muranga,1
-NAKURU,goodlife_pharmacy_ke,Naivasha,1
-NAKURU,goodlife_pharmacy_ke,Nakuru,1
-KAJIADO,goodlife_pharmacy_ke,Kajiado,2
-NAROK,goodlife_pharmacy_ke,Narok,1
-WATAMU,goodlife_pharmacy_ke,Watamu,1
-NANYUKI,goodlife_pharmacy_ke,Nanyuki,1
-ELDORET,goodlife_pharmacy_ke,Eldoret,1
-EMBU,goodlife_pharmacy_ke,Embu,1
-EMBU,goodlife_pharmacy_ke,Embu ,1
+29,goodlife_pharmacy_ke,Muranga,1
+31,goodlife_pharmacy_ke,Naivasha,1
+31,goodlife_pharmacy_ke,Nakuru,1
+10,goodlife_pharmacy_ke,Kajiado,2
+33,goodlife_pharmacy_ke,Narok,1
+21,goodlife_pharmacy_ke,Watamu,1
+32,goodlife_pharmacy_ke,Nanyuki,1
+05,goodlife_pharmacy_ke,Eldoret,1
+06,goodlife_pharmacy_ke,Embu,1
+06,goodlife_pharmacy_ke,Embu ,1
 UNKNOWN,goodlife_pharmacy_ke,Karen,1
-MACHAKOS,goodlife_pharmacy_ke,Machakos,2
-NAIROBI,goodlife_pharmacy_ke,Machakos,1
+22,goodlife_pharmacy_ke,Machakos,2
+30,goodlife_pharmacy_ke,Machakos,1
 01,hugo_boss,Nairobi,1
-AFRICA,jll,Sub-Saharan Africa,1
+07,jll,Sub-Saharan Africa,1
 UNKNOWN,man_truck_and_bus,Nairobi,1
 UNKNOWN,marriott,Nairobi,4
 UNKNOWN,mercedes_benz,Nairobi,1
 UNKNOWN,mercedes_benz,Mombasa,1
 UNKNOWN,mercedes_benz,Nakuru,1
 UNKNOWN,mercedes_benz,Kisumu,1
-NAIROBICOUNTY,mercedes_benz,Nairobi,1
+30,mercedes_benz,Nairobi,1
 UNKNOWN,moneygram,EMBU,16
 UNKNOWN,moneygram,NAIROBI,648
 UNKNOWN,moneygram,KARUNGU,1
@@ -288,65 +288,65 @@ UNKNOWN,moneygram,TAITA TAVETA,1
 UNKNOWN,moneygram,EWASO NYIRO,1
 UNKNOWN,moneygram,KAREN,1
 UNKNOWN,nike,Nairobi,2
-KISIICOUNTY,shell,Nyanza,3
-NYAMIRACOUNTY,shell,Nyanza,1
-MIGORICOUNTY,shell,Nyanza,2
-HOMABAYCOUNTY,shell,Nyanza,1
-NAROKCOUNTY,shell,Nyanza,3
-KERICHOCOUNTY,shell,Nyanza,4
-KISUMUCOUNTY,shell,Nyanza,4
-BOMETCOUNTY,shell,Nyanza,1
-VIHIGACOUNTY,shell,Western,2
-SIAYACOUNTY,shell,Nyanza,1
-UASINGISHUCOUNTY,shell,Western,6
-SIAYACOUNTY,shell,Western,2
-NANDICOUNTY,shell,Western,1
-KAKAMEGACOUNTY,shell,Western,1
-NAKURU,shell,Central Rift,16
-BUNGOMACOUNTY,shell,Western,2
-BUSIACOUNTY,shell,Western,2
-TRANSZOIACOUNTY,shell,Western,3
-NAIROBI,shell,Nairobi North,24
-NAIROBI,shell,Nairobi Outer,15
-NAIROBI,shell,Nairobi outer,1
-KIAMBU,shell,Nairobi Outer,8
-NAIROBI,shell,Nairobi East,23
-NAIROBI,shell,Narobi West,1
-NAIROBI,shell,Nairobi South,12
-NAIROBI,shell,Nairobi West,17
-KIAMBU,shell,Nairobi West,5
-KAJIADO,shell,Nairobi South,5
-MACHAKOS,shell,Lower Mt. Kenya,2
-MACHAKOS,shell,Eastern,11
-KIAMBU,shell,Lower Mt. Kenya,13
-MURANGA,shell,Lower Mt. Kenya,7
-NAIROBI,shell,Eastern,2
-KIRINYAGACOUNTY,shell,Mt.Kenya,4
-MACHAKOS,shell,Nairobi South,4
-KWALE,shell,Coast,3
-MOMBASA,shell,Coast,16
-KILIFI,shell,Coast,2
+16,shell,Nyanza,3
+34,shell,Nyanza,1
+27,shell,Nyanza,2
+08,shell,Nyanza,1
+33,shell,Nyanza,3
+12,shell,Nyanza,4
+17,shell,Nyanza,4
+02,shell,Nyanza,1
+45,shell,Western,2
+38,shell,Nyanza,1
+44,shell,Western,6
+38,shell,Western,2
+32,shell,Western,1
+11,shell,Western,1
+31,shell,Central Rift,16
+03,shell,Western,2
+04,shell,Western,2
+42,shell,Western,3
+30,shell,Nairobi North,24
+30,shell,Nairobi Outer,15
+30,shell,Nairobi outer,1
+13,shell,Nairobi Outer,8
+30,shell,Nairobi East,23
+30,shell,Narobi West,1
+30,shell,Nairobi South,12
+30,shell,Nairobi West,17
+13,shell,Nairobi West,5
+10,shell,Nairobi South,5
+22,shell,Lower Mt. Kenya,2
+22,shell,Eastern,11
+13,shell,Lower Mt. Kenya,13
+29,shell,Lower Mt. Kenya,7
+30,shell,Eastern,2
+15,shell,Mt.Kenya,4
+22,shell,Nairobi South,4
+19,shell,Coast,3
+28,shell,Coast,16
+14,shell,Coast,2
 VOI,shell,Coast,3
-MAKUENI,shell,Eastern,4
-KAJIADO,shell,Eastern,5
-KITUI,shell,Eastern,1
-KITUI,shell,Lower Mt. Kenya,1
-GARISSA,shell,Lower Mt. Kenya,1
-NYERICOUNTY,shell,Mt.Kenya,5
-LAIKIPIACOUNTY,shell,Mt.Kenya,3
-EMBUCOUNTY,shell,Mt.Kenya,4
-MERUCOUNTY,shell,Mt.Kenya,7
-NYANDARUA,shell,Central Rift,1
-THARAKANITHICOUNTY,shell,Mt.Kenya,1
-LAIKIPIA,shell,Nairobi West,1
-LAIKIPIA,shell,Central Rift,2
-WESTPOKOTCOUNTY,shell,Western,1
-BARINGO,shell,Central Rift,1
-MARSABITCOUNTY,shell,Mt.Kenya,1
-NAIROBI,shell,Lower Mt. Kenya,1
-ISIOLOCOUNTY,shell,Mt.Kenya,2
-TURKANACOUNTY,shell,Western,1
-NAROKCOUNTY,shell,Central Rift,1
+23,shell,Eastern,4
+10,shell,Eastern,5
+18,shell,Eastern,1
+18,shell,Lower Mt. Kenya,1
+07,shell,Lower Mt. Kenya,1
+36,shell,Mt.Kenya,5
+20,shell,Mt.Kenya,3
+06,shell,Mt.Kenya,4
+26,shell,Mt.Kenya,7
+35,shell,Central Rift,1
+41,shell,Mt.Kenya,1
+20,shell,Nairobi West,1
+20,shell,Central Rift,2
+47,shell,Western,1
+01,shell,Central Rift,1
+25,shell,Mt.Kenya,1
+30,shell,Lower Mt. Kenya,1
+09,shell,Mt.Kenya,2
+43,shell,Western,1
+33,shell,Central Rift,1
 UNKNOWN,totalenergies,AHERO TOWN,1
 UNKNOWN,totalenergies,NAKURU,11
 UNKNOWN,totalenergies,BUNGOMA,2
@@ -555,7 +555,7 @@ UNKNOWN,visa,0 NAIROBI,1
 UNKNOWN,visa,KIAMBU,4
 UNKNOWN,visa,NAROBI,1
 UNKNOWN,visa,0 KIAMBU,1
-NAIROBIAREA,visa,MERU,1
+33,visa,MERU,1
 UNKNOWN,visa,THIKA,13
 UNKNOWN,visa,RUIRU,4
 UNKNOWN,visa,KARIOBANGI - NBI,3
@@ -621,321 +621,321 @@ UNKNOWN,visa,WATAMU,1
 UNKNOWN,visa,MALINDI - MSA,1
 UNKNOWN,visa,0 MALINDI,1
 UNKNOWN,visa,0 LAMU,1
-MOMBASA,western_union,Mombasa,80
-NAIROBI,western_union,Nairobi,490
-BARINGO,western_union,Kabarnet,4
-ELGEYOMARAKWET,western_union,Iten,4
-BARINGO,western_union,Baringo,3
-RIFTVALLEY,western_union,Rift Valley,3
-NAKURU,western_union,Molo,7
-WESTPOKOT,western_union,Kapenguria,4
-BOMET,western_union,Bomet,4
-KERICHO,western_union,Kericho,15
+28,western_union,Mombasa,80
+30,western_union,Nairobi,490
+01,western_union,Kabarnet,4
+05,western_union,Iten,4
+01,western_union,Baringo,3
+19,western_union,Rift Valley,3
+31,western_union,Molo,7
+47,western_union,Kapenguria,4
+02,western_union,Bomet,4
+12,western_union,Kericho,15
 UNKNOWN,western_union,Bomet,1
-BARINGO,western_union,Eldama Ravine,3
-ELGEYOMARAKWET,western_union,Kapsowar,1
-WESTPOKOT,western_union,West Pokot,1
-KISUMU,western_union,Kapenguria,1
+01,western_union,Eldama Ravine,3
+05,western_union,Kapsowar,1
+47,western_union,West Pokot,1
+17,western_union,Kapenguria,1
 UNKNOWN,western_union,Kapenguria,1
-ELGEYOMARAKWET,western_union,Elgeyo Marakwet,2
-NAROK,western_union,Maasai Mara,1
-KERICHO,western_union,Londiani,1
-UASINGISHU,western_union,Eldoret,32
-UASINGISHU,western_union,Rift Valley,1
-NANDI,western_union,Nandi,3
-RIFTVALLEY,western_union,Kapsoya,1
-UASINGISHU,western_union,Kesses,1
-KERICHO,western_union,Litein,3
-ELDORET,western_union,Eldoret,1
-RIFTVALLEY,western_union,Eldoret,1
-UASINGISHU,western_union,Uasin Gishu,3
-KERICHO,western_union,Sotik,2
-UASINGISHU,western_union,Moi S Bridge,1
+05,western_union,Elgeyo Marakwet,2
+33,western_union,Maasai Mara,1
+12,western_union,Londiani,1
+44,western_union,Eldoret,32
+44,western_union,Rift Valley,1
+32,western_union,Nandi,3
+19,western_union,Kapsoya,1
+44,western_union,Kesses,1
+12,western_union,Litein,3
+05,western_union,Eldoret,1
+19,western_union,Eldoret,1
+44,western_union,Uasin Gishu,3
+12,western_union,Sotik,2
+44,western_union,Moi S Bridge,1
 UNKNOWN,western_union,Moi's Bridge,1
-TRANSNZOIA,western_union,Kitale,12
-UASINGISHU,western_union,Moi  Bridge,1
-KISUMU,western_union,Rift Valley,1
-UASINGISHU,western_union,Kitale,2
-TRANSNZOIA,western_union,Trans Nzoia,1
-NAROK,western_union,Kilgoris,3
-NANDI,western_union,Kapsabet,8
+42,western_union,Kitale,12
+44,western_union,Moi  Bridge,1
+17,western_union,Rift Valley,1
+44,western_union,Kitale,2
+42,western_union,Trans Nzoia,1
+33,western_union,Kilgoris,3
+32,western_union,Kapsabet,8
 UNKNOWN,western_union,Kasabet,1
 UNKNOWN,western_union,Kapsabet,1
 UNKNOWN,western_union,Sondu,1
-KISUMU,western_union,Sondu,1
-NYAMIRA,western_union,Keroka,5
-KISII,western_union,Kilgoris,1
-KISII,western_union,Kisii,22
-KISII,western_union,Ogembo,4
-KISII,western_union,Nairobi,1
-NYAMIRA,western_union,Nyamira,4
-NANDI,western_union,Serem,1
-BUNGOMA,western_union,Webuye,3
-MIGORI,western_union,Kuria West,1
-MIGORI,western_union,Isibania,1
-MIGORI,western_union,Migori,11
-BUNGOMA,western_union,Kimilili,2
+17,western_union,Sondu,1
+34,western_union,Keroka,5
+16,western_union,Kilgoris,1
+16,western_union,Kisii,22
+16,western_union,Ogembo,4
+16,western_union,Nairobi,1
+34,western_union,Nyamira,4
+32,western_union,Serem,1
+03,western_union,Webuye,3
+27,western_union,Kuria West,1
+27,western_union,Isibania,1
+27,western_union,Migori,11
+03,western_union,Kimilili,2
 UNKNOWN,western_union,Kisii,1
-NYANZA,western_union,Oyugis,1
-HOMABAY,western_union,Oyugis,4
-NYANZA,western_union,Nyanza,1
-BOMET,western_union,Sotik,1
-MIGORI,western_union,Kehancha,2
-KISUMU,western_union,Kisumu,32
+35,western_union,Oyugis,1
+08,western_union,Oyugis,4
+35,western_union,Nyanza,1
+02,western_union,Sotik,1
+27,western_union,Kehancha,2
+17,western_union,Kisumu,32
 UNKNOWN,western_union,Nandi Hills,1
-NANDI,western_union,Nandi Hills,2
-NAIROBI,western_union,Kisumu,1
-KISII,western_union,Nyansakia,1
-KAKAMEGA,western_union,Kakamega,13
-MIGORI,western_union,Sunamigori,1
-BUNGOMA,western_union,Bungoma,10
-MIGORI,western_union,Rongo,2
-NYERI,western_union,Nyeri,21
-KISUMU,western_union,Western,1
-BUNGOMA,western_union,Chwele,1
+32,western_union,Nandi Hills,2
+30,western_union,Kisumu,1
+16,western_union,Nyansakia,1
+11,western_union,Kakamega,13
+27,western_union,Sunamigori,1
+03,western_union,Bungoma,10
+27,western_union,Rongo,2
+36,western_union,Nyeri,21
+17,western_union,Western,1
+03,western_union,Chwele,1
 UNKNOWN,western_union,Chwele,1
-VIHIGA,western_union,Mbale,4
-VIHIGA,western_union,Majengo,1
-MIGORI,western_union,Awendo,2
-MIGORI,western_union,Sare Awendo,1
-VIHIGA,western_union,Vihiga,1
-HOMABAY,western_union,Homabay,3
-HOMABAY,western_union,Homa Bay,3
-SIAYA,western_union,Yala,1
-VIHIGA,western_union,Luanda,3
-SIAYA,western_union,Ugunja,3
-KISUMU,western_union,Ugunja,1
-MIGORI,western_union,Sori,1
-BUSIA,western_union,Busia,8
-BUSIA,western_union,Malaba,3
-KAKAMEGA,western_union,Butere,1
-HOMABAY,western_union,Ndhiwa,1
-KAKAMEGA,western_union,Mumias,6
+45,western_union,Mbale,4
+45,western_union,Majengo,1
+27,western_union,Awendo,2
+27,western_union,Sare Awendo,1
+45,western_union,Vihiga,1
+08,western_union,Homabay,3
+08,western_union,Homa Bay,3
+38,western_union,Yala,1
+45,western_union,Luanda,3
+38,western_union,Ugunja,3
+17,western_union,Ugunja,1
+27,western_union,Sori,1
+04,western_union,Busia,8
+04,western_union,Malaba,3
+11,western_union,Butere,1
+08,western_union,Ndhiwa,1
+11,western_union,Mumias,6
 UNKNOWN,western_union,Bumala,1
-HOMABAY,western_union,Mbita Point,1
-HOMABAY,western_union,Mbita,1
-SIAYA,western_union,Bondo,4
-SIAYA,western_union,Siaya,4
-BUNGOMA,western_union,Busia,1
-BUSIA,western_union,Kakamega,1
-BUSIA,western_union,Matayos,1
+08,western_union,Mbita Point,1
+08,western_union,Mbita,1
+38,western_union,Bondo,4
+38,western_union,Siaya,4
+03,western_union,Busia,1
+04,western_union,Kakamega,1
+04,western_union,Matayos,1
 UNKNOWN,western_union,Mandera,1
-MANDERA,western_union,Mandera,1
-MANDERA,western_union,Takaba Near Takaba Police Stat,1
+24,western_union,Mandera,1
+24,western_union,Takaba Near Takaba Police Stat,1
 UNKNOWN,western_union,Mikinduri,1
 UNKNOWN,western_union,Mitunguu,1
-MERU,western_union,Nkubu,4
-LAIKIPIA,western_union,Nkubu,2
-MERU,western_union,Meru,17
-GARISSA,western_union,Dadaab,1
-LAMU,western_union,Hindi,1
-LAMU,western_union,Lamu Island,1
-LAMU,western_union,Lamu,3
+26,western_union,Nkubu,4
+20,western_union,Nkubu,2
+26,western_union,Meru,17
+07,western_union,Dadaab,1
+21,western_union,Hindi,1
+21,western_union,Lamu Island,1
+21,western_union,Lamu,3
 UNKNOWN,western_union,Mokowe,1
 UNKNOWN,western_union,Moyale,1
-MARSABIT,western_union,Moyale,1
-KAJIADO,western_union,Oloitoktok,1
-KAJIADO,western_union,Loitoktok,1
-KAJIADO,western_union,Loitokitok,1
-WAJIR,western_union,Wajir,2
-RIFTVALLEY,western_union,Kimana,1
-RIFTVALLEY,western_union,Loitokitok,1
-NAIROBI,western_union,Kajiado,1
-MAKUENI,western_union,Mtito Andei,1
-KAJIADO,western_union,Namanga,2
-TANARIVER,western_union,Hola,2
-MARSABIT,western_union,Marsabit,3
-NORTHEAST,western_union,North Eastern,1
-MAKUENI,western_union,Kibwezi,4
-MAKUENI,western_union,Makindu,1
-NAROK,western_union,Narok,12
-RIFTVALLEY,western_union,Kiserian,1
-KAJIADO,western_union,Kiserian,3
-KAJIADO,western_union,Kajiado,10
+25,western_union,Moyale,1
+10,western_union,Oloitoktok,1
+10,western_union,Loitoktok,1
+10,western_union,Loitokitok,1
+46,western_union,Wajir,2
+19,western_union,Kimana,1
+19,western_union,Loitokitok,1
+30,western_union,Kajiado,1
+23,western_union,Mtito Andei,1
+10,western_union,Namanga,2
+40,western_union,Hola,2
+25,western_union,Marsabit,3
+47,western_union,North Eastern,1
+23,western_union,Kibwezi,4
+23,western_union,Makindu,1
+33,western_union,Narok,12
+19,western_union,Kiserian,1
+10,western_union,Kiserian,3
+10,western_union,Kajiado,10
 EASTERN,western_union,Mutomo,1
-NAKURU,western_union,Nakuru,47
-KITUI,western_union,Kitui,10
-BARINGO,western_union,Mogotio,1
-NAROK,western_union,Suswa,1
-BARINGO,western_union,Marigat,1
-NAKURU,western_union,Njoro,1
-BARINGO,western_union,Kabartonjo,1
-MAKUENI,western_union,Makueni,3
-MAKUENI,western_union,Wote,3
-KAJIADO,western_union,Ongata Rongai,12
-KAJIADO,western_union,Rongai,5
-NAIROBI,western_union,Ongata Rongai,3
-KAJIADO,western_union,Isinya,1
-NAIROBI,western_union,Enkare,1
-MAKUENI,western_union,Emali,6
-KIAMBU,western_union,Kikuyu,7
-KAJIADO,western_union,Kitengela,12
-NAIROBI,western_union,Kitengela,1
-MAKUENI,western_union,Kikima,1
-RIFTVALLEY,western_union,Epz Athi River,1
-RIFTVALLEY,western_union,Kitengela,1
-GARISSA,western_union,Garissa,5
-GARISSA,western_union,North Eastern,1
-KAJIADO,western_union,Ngong,4
-NAIROBI,western_union,Ngong,1
-KAJIADO,western_union,Nogng,1
-KAJIADO,western_union,Ngong Town,1
-NAIROBI,western_union,Kawangware,2
-MACHAKOS,western_union,Machakos,17
-MACHAKOS,western_union,Athi River,2
-CENTRAL,western_union,Uthiru,1
-RIFTVALLEY,western_union,Nakuru,2
-NAIROBI,western_union,Kenya,8
-NAIROBI,western_union,Kangemi,1
-MACHAKOS,western_union,Mlolongo,2
-NAIROBI,western_union,Kilimani,3
-NAIROBI,western_union,Wangige,3
-MACHAKOS,western_union,Syokimau,1
-KIAMBU,western_union,Kabuku,1
-MACHAKOS,western_union,Nairobi,1
-MOMBASA,western_union,Nyali,8
-NAIROBI,western_union,Westlands,3
-KIAMBU,western_union,Limuru,8
-NAIROBI,western_union,Koinange Street,1
-NAIROBI,western_union,Industrial Area,1
-KIRINYAGA,western_union,Kirinyaga,3
-NAIROBI,western_union,Lower Kabete,1
-KIAMBU,western_union,Kiambaa,1
-NAIROBI,western_union,Ngara,1
-KIAMBU,western_union,Thika,29
-KIAMBU,western_union,Banana Hill,2
+31,western_union,Nakuru,47
+18,western_union,Kitui,10
+01,western_union,Mogotio,1
+33,western_union,Suswa,1
+01,western_union,Marigat,1
+31,western_union,Njoro,1
+01,western_union,Kabartonjo,1
+23,western_union,Makueni,3
+23,western_union,Wote,3
+10,western_union,Ongata Rongai,12
+10,western_union,Rongai,5
+30,western_union,Ongata Rongai,3
+10,western_union,Isinya,1
+30,western_union,Enkare,1
+23,western_union,Emali,6
+13,western_union,Kikuyu,7
+10,western_union,Kitengela,12
+30,western_union,Kitengela,1
+23,western_union,Kikima,1
+19,western_union,Epz Athi River,1
+19,western_union,Kitengela,1
+07,western_union,Garissa,5
+07,western_union,North Eastern,1
+10,western_union,Ngong,4
+30,western_union,Ngong,1
+10,western_union,Nogng,1
+10,western_union,Ngong Town,1
+30,western_union,Kawangware,2
+22,western_union,Machakos,17
+22,western_union,Athi River,2
+39,western_union,Uthiru,1
+19,western_union,Nakuru,2
+30,western_union,Kenya,8
+30,western_union,Kangemi,1
+22,western_union,Mlolongo,2
+30,western_union,Kilimani,3
+30,western_union,Wangige,3
+22,western_union,Syokimau,1
+13,western_union,Kabuku,1
+22,western_union,Nairobi,1
+28,western_union,Nyali,8
+30,western_union,Westlands,3
+13,western_union,Limuru,8
+30,western_union,Koinange Street,1
+30,western_union,Industrial Area,1
+15,western_union,Kirinyaga,3
+30,western_union,Lower Kabete,1
+13,western_union,Kiambaa,1
+30,western_union,Ngara,1
+13,western_union,Thika,29
+13,western_union,Banana Hill,2
 UNKNOWN,western_union,Nairobi,3
-NAIROBI,western_union,Parklands,1
-NAKURU,western_union,Gilgil,4
-NAKURU,western_union,Maai Mahiu,1
+30,western_union,Parklands,1
+31,western_union,Gilgil,4
+31,western_union,Maai Mahiu,1
 UNKNOWN,western_union,Mai Mahiu,1
-NAIROBI,western_union,Buruburu,2
-KIAMBU,western_union,Ruaka,3
-NAKURU,western_union,Naivasha,9
-NAKURU,western_union,Naivhasa,1
+30,western_union,Buruburu,2
+13,western_union,Ruaka,3
+31,western_union,Naivasha,9
+31,western_union,Naivhasa,1
 EASTERN,western_union,Machakos,2
-SAMBURU,western_union,Maralal,4
-KIAMBU,western_union,Kimende,2
-NAIROBI,western_union,Kayole,3
-KIAMBU,western_union,Nairobi,3
-KIAMBU,western_union,Kiambu,13
-NAIROBI,western_union,Utawala,2
-NYANDARUA,western_union,Wakimbo,1
-NAIROBI,western_union,Kiambu,1
-NAIROBI,western_union,Ruai,1
-NAIROBI,western_union,Kasarani,1
-KIAMBU,western_union,Githunguri,9
-NYANDARUA,western_union,Ol' Kaluo,1
-NYANDARUA,western_union,Ol Kalou,2
-NYANDARUA,western_union,Olkalau,1
-NYANDARUA,western_union,Olkalou,1
-KIAMBU,western_union,Githurai,1
-KIAMBU,western_union,Ruiru,7
-MURANGA,western_union,Kigumo,1
-NAIROBI,western_union,Kamakis,1
-KIAMBU,western_union,Kagwe,2
-LAIKIPIA,western_union,Nyahururu,5
-NYANDARUA,western_union,Nyandarua,2
-NYANDARUA,western_union,Nyahururu,2
-LAIKIPIA,western_union,Nakuru,1
+37,western_union,Maralal,4
+13,western_union,Kimende,2
+30,western_union,Kayole,3
+13,western_union,Nairobi,3
+13,western_union,Kiambu,13
+30,western_union,Utawala,2
+35,western_union,Wakimbo,1
+30,western_union,Kiambu,1
+30,western_union,Ruai,1
+30,western_union,Kasarani,1
+13,western_union,Githunguri,9
+35,western_union,Ol' Kaluo,1
+35,western_union,Ol Kalou,2
+35,western_union,Olkalau,1
+35,western_union,Olkalou,1
+13,western_union,Githurai,1
+13,western_union,Ruiru,7
+29,western_union,Kigumo,1
+30,western_union,Kamakis,1
+13,western_union,Kagwe,2
+20,western_union,Nyahururu,5
+35,western_union,Nyandarua,2
+35,western_union,Nyahururu,2
+20,western_union,Nakuru,1
 UNKNOWN,western_union,Masii,1
 UNKNOWN,western_union,Nyahururu,1
-MACHAKOS,western_union,Masii,1
-MACHAKOS,western_union,Kangundo,1
-GATUNDU,western_union,Gatundu,1
-KIAMBU,western_union,Gatundu,3
-NYANDARUA,western_union,North Kinangop,1
-NAIROBI,western_union,Ruiru,1
-KIAMBU,western_union,Kamwangi,1
-LAIKIPIA,western_union,Rumuruti,2
-MACHAKOS,western_union,Tala,4
-KIAMBU,western_union,Juja,2
-NAIROBI,western_union,Thika,1
-MURANGA,western_union,Muranga,9
-MURANGA,western_union,Kangari,3
-NYANDARUA,western_union,Njambini,1
-CENTRAL,western_union,Thika,2
-MURANGA,western_union,Kangema,4
-MURANGA,western_union,Kahuro,2
-MACHAKOS,western_union,Matuu,4
-KISII,western_union,Machakos,1
-MURANGA,western_union,Murarandia,1
-MURANGA,western_union,Kenol,2
-KITUI,western_union,Kwa Vonza,1
-KIRINYAGA,western_union,Kagio,2
-NYERI,western_union,Karatina,8
+22,western_union,Masii,1
+22,western_union,Kangundo,1
+32,western_union,Gatundu,1
+13,western_union,Gatundu,3
+35,western_union,North Kinangop,1
+30,western_union,Ruiru,1
+13,western_union,Kamwangi,1
+20,western_union,Rumuruti,2
+22,western_union,Tala,4
+13,western_union,Juja,2
+30,western_union,Thika,1
+29,western_union,Muranga,9
+29,western_union,Kangari,3
+35,western_union,Njambini,1
+39,western_union,Thika,2
+29,western_union,Kangema,4
+29,western_union,Kahuro,2
+22,western_union,Matuu,4
+16,western_union,Machakos,1
+29,western_union,Murarandia,1
+29,western_union,Kenol,2
+18,western_union,Kwa Vonza,1
+15,western_union,Kagio,2
+36,western_union,Karatina,8
 UNKNOWN,western_union,Karatina,1
-KIRINYAGA,western_union,Kerugoya,7
-KITUI,western_union,Mwingi,5
-NYERI,western_union,Chaka,1
-KWALE,western_union,Diani,3
-NYERI,western_union,Mukurweini,3
-KITUI,western_union,Mutomo,1
-LAIKIPIA,western_union,Nanyuki,11
+15,western_union,Kerugoya,7
+18,western_union,Mwingi,5
+36,western_union,Chaka,1
+19,western_union,Diani,3
+36,western_union,Mukurweini,3
+18,western_union,Mutomo,1
+20,western_union,Nanyuki,11
 UNKNOWN,western_union,Nanyuki,1
-CENTRAL,western_union,Nanyuki,1
-KIRINYAGA,western_union,Wanguru,1
-KIRINYAGA,western_union,Mwea,5
-NYERI,western_union,Naromoru,1
-NYERI,western_union,Othaya,3
-KIAMBU,western_union,Karuri,1
-NYERI,western_union,Kiriani,2
-MURANGA,western_union,Makuyu,1
-NAIROBI,western_union,Isiolo,1
-ISIOLO,western_union,Isiolo,8
-EMBU,western_union,Runyejes,1
-EMBU,western_union,Embu,15
+39,western_union,Nanyuki,1
+15,western_union,Wanguru,1
+15,western_union,Mwea,5
+36,western_union,Naromoru,1
+36,western_union,Othaya,3
+13,western_union,Karuri,1
+36,western_union,Kiriani,2
+29,western_union,Makuyu,1
+30,western_union,Isiolo,1
+09,western_union,Isiolo,8
+06,western_union,Runyejes,1
+06,western_union,Embu,15
 EASTERN,western_union,Meru,1
-EMBU,western_union,Siakago,1
+06,western_union,Siakago,1
 EASTERN,western_union,Eastern,3
 UNKNOWN,western_union,Timau,1
-SAMBURU,western_union,Samburu,1
-CENTRAL,western_union,Taveta,1
-KIRINYAGA,western_union,Kutus,3
-MOMBASA,western_union,Chaani,1
+37,western_union,Samburu,1
+39,western_union,Taveta,1
+15,western_union,Kutus,3
+28,western_union,Chaani,1
 UNKNOWN,western_union,Kiritiri,1
-MERU,western_union,Kianjai,1
-MERU,western_union,Makutano,2
+26,western_union,Kianjai,1
+26,western_union,Makutano,2
 UNKNOWN,western_union,Laare,1
-THARAKANITHI,western_union,Chogoria,2
-THARAKANITHI,western_union,Chuka,6
-KILIFI,western_union,Kilifi,9
-CENTRAL,western_union,Meru,1
-MERU,western_union,Maua,4
-KIRINYAGA,western_union,Makutano,1
-TURKANA,western_union,Lodwar,4
-TURKANA,western_union,Turkana,1
-TURKANA,western_union,Kakuma,2
-TURKANA,western_union,Lokichoggio,1
-TANARIVER,western_union,Garsen,1
-LAMU,western_union,Mpeketoni,3
-MOMBASA,western_union,Changamwe,4
-KILIFI,western_union,Coast,2
-KILIFI,western_union,Malindi,13
-KWALE,western_union,Ukunda,8
-COAST,western_union,Ukunda,3
-UKUNDA,western_union,Ukunda,1
-COAST,western_union,Mombasa,7
-KILIFI,western_union,Mariakani,4
-COAST,western_union,Vanga,1
-KWALE,western_union,Kwale,3
-MOMBASA,western_union,Bamburi,1
-MOMBASA,western_union,Shimanzi,1
-MOMBASA,western_union,Tudor,1
-KILIFI,western_union,Watamu,5
-LAMU,western_union,Malindi,1
-COAST,western_union,Malindi,1
-MOMBASA,western_union,Nkrumah,1
-MOMBASA,western_union,Likoni,2
-MOMBASA,western_union,Kengeleni,3
-COAST,western_union,Likoni,1
-KISUMU,western_union,Mombasa City,1
-MOMBASA,western_union,Mwembe Tayari,1
-MOMBASA,western_union,Kisauni,1
-MOMBASA,western_union,Mvita,1
-MOMBASA,western_union,Mtwapa,3
-COAST,western_union,Mtwapa,2
-KILIFI,western_union,Mtwapa,8
-MOMBASA,western_union,Nairobi,1
-BUSIA,western_union,Nyali,1
-NYALI,western_union,Nyali,1
+41,western_union,Chogoria,2
+41,western_union,Chuka,6
+14,western_union,Kilifi,9
+39,western_union,Meru,1
+26,western_union,Maua,4
+15,western_union,Makutano,1
+43,western_union,Lodwar,4
+43,western_union,Turkana,1
+43,western_union,Kakuma,2
+43,western_union,Lokichoggio,1
+40,western_union,Garsen,1
+21,western_union,Mpeketoni,3
+28,western_union,Changamwe,4
+14,western_union,Coast,2
+14,western_union,Malindi,13
+19,western_union,Ukunda,8
+42,western_union,Ukunda,3
+43,western_union,Ukunda,1
+42,western_union,Mombasa,7
+14,western_union,Mariakani,4
+42,western_union,Vanga,1
+19,western_union,Kwale,3
+28,western_union,Bamburi,1
+28,western_union,Shimanzi,1
+28,western_union,Tudor,1
+14,western_union,Watamu,5
+21,western_union,Malindi,1
+42,western_union,Malindi,1
+28,western_union,Nkrumah,1
+28,western_union,Likoni,2
+28,western_union,Kengeleni,3
+42,western_union,Likoni,1
+17,western_union,Mombasa City,1
+28,western_union,Mwembe Tayari,1
+28,western_union,Kisauni,1
+28,western_union,Mvita,1
+28,western_union,Mtwapa,3
+42,western_union,Mtwapa,2
+14,western_union,Mtwapa,8
+28,western_union,Nairobi,1
+04,western_union,Nyali,1
+34,western_union,Nyali,1

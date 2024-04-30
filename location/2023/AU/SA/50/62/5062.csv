@@ -1,4 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406653,aldi_sud_au,ALDI Hawthorn,,,South Australia,,AU,+61 132534,https://store.aldi.com.au/sa/hawthorn/198-belair-road,Mo-We 08:30-20:00; Th 08:30-21:00; Fr 08:30-20:00; Sa 08:00-17:00; Su 09:00-17:00,ALDI,Q41171672
+AUSA50620,audi,Audi Solitaire,"26 Belair Road, Hawthorn 5062",Hawthorn,South Australia,,AU,+61 8 8272 8155,,,Audi,Q23317
 RED0016424,australia_post_au,,,NETHERBY,SA,,AU,,,,Australia Post,Q1142936
 RED0016422,australia_post_au,,,NETHERBY,SA,,AU,,,,Australia Post,Q1142936
 RED0016416,australia_post_au,,,KINGSWOOD,SA,,AU,,,,Australia Post,Q1142936
@@ -25,6 +27,9 @@ RED0016420,australia_post_au,,,CLAPHAM,SA,,AU,,,,Australia Post,Q1142936
 7213,bp,BP OTR KINGSWOOD,,Kingswood,SA,,AU,+61 8 8373 0708,,24/7,BP,Q152057
 71112,caltex,Caltex Hawthorn,,Hawthorn,SA,,AU,+61 499 476 909,,,Caltex,Q277470
 4fa2b797-0012-4160-b9e1-5eff74a603c7,goodstart,Goodstart Clapham,"89 Springbank Road, CLAPHAM, 5062, SA",CLAPHAM,SA,,AU,+61 8 8374 2800,https://www.goodstart.org.au/find-a-centre/all-centres/sa/clapham,Mo-Fr 07:00-18:30,GoodStart Early Learning,Q24185325
+GS0069217,mercedes_benz,B.E.A. Motors Pty. Ltd.,,Unley Park,South Australia,,AU,+61 8 8408 4388,https://www.mbunley.com.au/,Mo-Fr 08:30-17:30; Sa 08:30-17:00,Mercedes-Benz,Q36008
+2778,orangetheory_fitness,Mitcham,,Hawthorn,South Australia,,AU,+61 8 8490 0910,,,Orangetheory Fitness,Q25005163
+287,otr_au,OTR Kingswood,,Kingswood,South Australia,,AU,,https://www.otr.com.au/locations/kingswood-1-belair-rd-cross-rd/otr-kingswood/,,OTR,Q116394019
 3627,specsavers,Mitcham,,Torrens Park,SA,,AU,+61 8 8423 1360,https://www.specsavers.com.au/stores/mitcham,,Specsavers,Q2000610
 7627,specsavers,Mitcham,,Torrens Park,SA,,AU,+61 8 8423 1360,https://www.specsavers.com.au/stores/mitcham,,Specsavers,Q2000610
 3623,sportspower_au,Mitcham,,Torrens Park,SA,,AU,+61 8 8272 5111,https://www.sportspower.com.au/pages/sportspower-mitcham,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-16:00,SportsPower,Q117747652

@@ -1,7 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+18,agnvet_au,Wagga Wagga,"31-33 Bomen Road, Bomen Wagga Wagga, NSW, Australia",Bomen,New South Wales,,AU,+61 2 6931 0777,,,AGnVET,Q119263284
+63,agnvet_au,Wagga Wagga,"31-33 Bomen Road, Bomen Wagga Wagga, NSW 2650, Australia",Bomen,New South Wales,,AU,+61 2 6931 8552,,,AGnVET,Q119263284
+https://store.aldi.com.au/#25406254,aldi_sud_au,ALDI Wagga Wagga,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/wagga-wagga/11-berry-street,Mo-Su 08:30-20:00,ALDI,Q41171672
+https://store.aldi.com.au/#25406333,aldi_sud_au,ALDI Glenfield Park,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/glenfield-park/cnr-tanda-place-pinaroo-drive,Mo-Su 08:30-20:00,ALDI,Q41171672
 13751237,ally_fashion_au,Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 6936 0365,,,Ally Fashion,Q19870623
+960,angus_and_coote_au,Wagga Wagga,"SH 7 Wagga Wagga Marketplace, 87 Bayliss St, Wagga Wagga NSW 2650",Wagga Wagga,New South Wales,,AU,+61 2 6925 9279,https://www.anguscoote.com.au/stores/wagga-wagga,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Angus & Coote,Q18162112
 AU-1070,anytime_fitness,Anytime Fitness,,Wagga Wagga,NSW,,AU,+61 2 6921 9827,https://anytimefitness.com.au/gyms/au-1070/wagga-wagga-nsw-2650/,,Anytime Fitness,Q4778364
 AU-1118,anytime_fitness,Anytime Fitness,,Glenfield Park,NSW,,AU,+61 2 6971 2573,https://anytimefitness.com.au/gyms/au-1118/glenfield-park-nsw-2650/,,Anytime Fitness,Q4778364
+AUSA26520,audi,Audi Centre Wagga,"52 Dobney Avenue, Wagga Wagga 2650",Wagga Wagga,New South Wales,,AU,+61 2 6932 6655,,,Audi,Q23317
 RED0005535,australia_post_au,,,COLLINGULLIE,NSW,,AU,,,,Australia Post,Q1142936
 RED0018008,australia_post_au,,,SAN ISIDORE,NSW,,AU,,,,Australia Post,Q1142936
 RED0005537,australia_post_au,,,WAGGA WAGGA,NSW,,AU,,,,Australia Post,Q1142936
@@ -50,6 +56,10 @@ RED0005515,australia_post_au,,,WAGGA WAGGA,NSW,,AU,,,,Australia Post,Q1142936
 RED0005524,australia_post_au,,,EAST WAGGA WAGGA,NSW,,AU,,,,Australia Post,Q1142936
 RED0005533,australia_post_au,,,LAKE ALBERT,NSW,,AU,,,,Australia Post,Q1142936
 RED0005516,australia_post_au,,,WAGGA WAGGA,NSW,,AU,,,,Australia Post,Q1142936
+https://www.avis.com/en/locations/au/ns/wagga-wagga/wg4,avis,Avis Australia Wagga Wagga,,Wagga Wagga,New South Wales,,AU,+61 2 6921 9977,https://www.avis.com/en/locations/au/ns/wagga-wagga/wg4,Mo-Fr 08:00-17:30; Sa-Su 08:00-12:00,Avis,Q791136
+https://www.avis.com/en/locations/au/ns/wagga-wagga/ww6,avis,Avis Australia Wagga Wagga,,Wagga Wagga,New South Wales,,AU,+61 2 6921 9977,https://www.avis.com/en/locations/au/ns/wagga-wagga/ww6,Mo-Fr 08:00-17:30; Sa-Su 08:00-12:00,Avis,Q791136
+https://www.avis.com/en/locations/au/ns/wagga-wagga/wg3,avis,Avis Australia Wagga Wagga Airport,,Wagga Wagga,New South Wales,,AU,+61 2 6921 9977,https://www.avis.com/en/locations/au/ns/wagga-wagga/wg3,Mo-Fr 08:00-20:15; Sa 10:00-10:30; Su 11:00-11:30,Avis,Q791136
+https://www.avis.com/en/locations/au/ns/wagga-wagga/wga,avis,Avis Australia Wagga Wagga Airport,,Wagga Wagga,New South Wales,,AU,+61 2 6921 9977,https://www.avis.com/en/locations/au/ns/wagga-wagga/wga,Mo-Fr 08:00-20:15; Sa 10:00-10:30; Su 11:00-11:30,Avis,Q791136
 163,baby_bunting,Wagga Wagga,"204-208 Baylis St, Wagga Wagga, NSW",Wagga Wagga,NSW,,AU,+61 2 6933 9600,https://www.babybunting.com.au/find-a-store/wagga-wagga,Mo-Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Baby Bunting,Q109626935
 2482,bakers_delight,Bakers Delight Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 6921 4859,https://www.bakersdelight.com.au/bakery-locator/wagga-wagga/,Mo-We 08:00-18:30; Th 08:00-19:30; Fr 08:00-18:30; Sa-Su 08:00-17:00,Bakers Delight,Q4849261
 2441,bakers_delight,Bakers Delight Sturt Mall,,Wagga Wagga,NSW,,AU,+61 2 6921 7644,https://www.bakersdelight.com.au/bakery-locator/sturt-mall/,Mo-We 08:00-18:30; Th 08:00-19:30; Fr 08:00-18:30; Sa-Su 08:00-17:30,Bakers Delight,Q4849261
@@ -65,6 +75,7 @@ L-WAGG,barbeques_galore_au,Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 6925 1186,http
 3716,bp,BP WAGGA WAGGA,,WAGGA WAGGA,NSW,,AU,+61 2 6921 1323,,24/7,BP,Q152057
 https://www.bridgestone.com.au/stores/nsw/bridgestone-service-centre-wagga-wagga,bridgestone_select,Bridgestone Service Centre Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 6921 5253,https://www.bridgestone.com.au/stores/nsw/bridgestone-service-centre-wagga-wagga/,Mo-Fr 08:00-17:00; Sa 08:00-11:00,Bridgestone Select Tyre & Auto,Q122420123
 793,burson_auto_parts_au,WAGGA WAGGA,"10 DOBNEY AVENUE, WAGGA WAGGA NSW 2650, Australia",WAGGA WAGGA,NSW,,AU,+61 2 6921 1766,,Mo-Fr 08:00-17:00; Sa 08:00-12:00,Burson Auto Parts,Q117075930
+1128,carpet_court_au,Payne's Carpet Court,,Wagga Wagga,New South Wales,,AU,+61 2 6921 4449,https://www.carpetcourt.com.au/stores/nsw/wagga-wagga,Mo-Fr 09:00-17:00; Sa 09:00-12:00,Carpet Court,Q117156437
 1611,coles_au,Coles Express Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 7909 0922,,,Coles Express,Q5144653
 725,coles_au,Coles Glenfield Park,,Glenfield Park,NSW,,AU,+61 2 6971 4000,,,Coles Supermarkets,Q1108172
 3665,coles_au,Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 5976 1280,,,Liquorland,Q2283837
@@ -75,12 +86,16 @@ https://www.bridgestone.com.au/stores/nsw/bridgestone-service-centre-wagga-wagga
 260002,commonwealth_bank_au,Wagga Wagga,,Wagga Wagga,NSW,,AU,,,,Commonwealth Bank,Q285328
 260001,commonwealth_bank_au,Wagga Wagga,,Wagga Wagga,NSW,,AU,,,,Commonwealth Bank,Q285328
 4f1cab4f4dfd9b0001000cf5,crust_au,Wagga Wagga,59 Baylis St  Wagga Wagga NSW 2650,Wagga Wagga,NSW,,AU,+61 2 6931 9911,https://www.crust.com.au/stores/nsw/wagga-wagga,Mo-Th 16:00-22:00; Fr-Sa 12:00-22:00; Su 12:00-21:30,Crust,Q100792715
+https://www.dollarcurtainsandblinds.com.au/store/dollar-curtains-blinds-wagga-wagga/,dollar_curtains_and_blinds_au,dollar curtains + blinds Wagga Wagga,"54 Hammond Avenue, Wagga Wagga, 2650, NSW
+",Wagga Wagga,New South Wales,,AU,+61 484 616 342,https://www.dollarcurtainsandblinds.com.au/store/dollar-curtains-blinds-wagga-wagga/,Mo-Fr 09:00-17:00; Sa 09:00-14:00,dollar curtains+blinds,Q122430680
 389,dusk_au,dusk Wagga Wagga,,Wagga Wagga,NSW,,AU,,https://www.dusk.com.au/store-locator/dusk-wagga-wagga/,,dusk,Q120669167
 63,early_settler,Wagga Wagga,,East Wagga Wagga,NSW,,AU,+61 2 6921 6569,https://earlysettler.com.au/pages/early-settler-wagga-wagga,Mo-Sa 09:00-17:00; Su 10:00-16:00,Early Settler,Q111080173
 6100251,exxonmobil,Mobil Wagga Wagga,,Wagga Wagga,NSW,,AU,,https://www.mobil.com.au/en-au/find-station/mobil-waggawagga-nsw-waggawagga-6100251,Mo-Su 05:00-22:00,Mobil,Q109676002
 6100096,exxonmobil,Mobil Lake Albert,,Lake Albert,NSW,,AU,+61 2 6926 6842,https://www.mobil.com.au/en-au/find-station/mobil-lakealbert-nsw-lakealbert-6100096,Mo-Su 06:00-21:00,Mobil,Q109676002
+294,fantastic_furniture_au,Wagga Wagga,"Homebase, 7-23 Hammond Avenue, Wagga Wagga, New South Wales, 2650",Wagga Wagga,New South Wales,,AU,+61 2 6921 8199,,Mo-Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Fantastic Furniture,Q18164803
 33,focus_on_furniture_au,Wagga Wagga,,East Wagga Wagga,NSW,,AU,+61 2 6921 8488,,Mo-Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Focus on Furniture,Q117746060
 014-2043,forever_new,Forever New - Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 6925 9365,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Forever New,Q119221929
+22WA,forty_winks_au,Forty Winks Wagga Wagga,,Wagga Wagga  ,New South Wales,,AU,+61 2 6921 2051,https://www.fortywinks.com.au/store-finder/nsw/wagga-wagga,Mo-We 09:00-17:00; Th 09:00-18:00; Fr 09:00-17:00; Sa 09:00-16:00; Su 10:00-15:00,Forty Winks,Q106283438
 1133,gloria_jeans_coffees_au,Gloria Jean’s Coffees  Wagga Wagga,Shop T2,WAGGA WAGGA,NSW,,AU,+61 2 6925 7306,,,Gloria Jean's Coffees,Q2666365
 39,greencross_au,Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 6925 8904,https://www.petbarn.com.au/store-finder/wagga-wagga,Mo-We 09:00-18:00; Th 09:00-19:00; Fr 09:00-18:00; Sa-Su 09:00-17:00,Petbarn,Q104746468
 173,grilld_au,Grill'd Wagga Wagga,,WAGGA WAGGA,NSW,,AU,+61 2 6971 8338,,Mo-We 10:30-21:30; Th-Sa 10:30-22:00; Su 10:30-21:30,Grill'd,Q18165852
@@ -100,18 +115,27 @@ https://www.bridgestone.com.au/stores/nsw/bridgestone-service-centre-wagga-wagga
 9501236,mcdonalds_qstore,WAGGA GLENFIELD NSW,,Wagga Wagga,NSW,,AU,+61 2 6971 3523,,24/7,McDonald's,Q38076
 9501691,mcdonalds_qstore,WAGGA EAST,,Wagga Wagga,NSW,,AU,+61 2 6931 9275,,Mo-Su 05:00-22:00,McDonald's,Q38076
 https://www.mcgrath.com.au/offices/404-wagga-wagga,mcgrath_au,McGrath Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 6921 1166,https://www.mcgrath.com.au/offices/404-wagga-wagga,Mo-Fr 08:30-17:00,McGrath,Q105290661
+GS0004098,mercedes_benz,Wagga Motors Pty Limited as trustee for Wagga Motors Unit Trust,,Wagga Wagga,New South Wales,,AU,+61 2 6933 0100,http://www.mbwaggawagga.com.au,,Mercedes-Benz,Q36008
+GS00110320,mercedes_benz,Wagga Motors Pty Limited as trustee for Wagga Motors Unit Trust,,Wagga Wagga,New South Wales,,AU,+61 2 6933 0100,http://www.mbwaggawagga.com.au,,Mercedes-Benz,Q36008
 768,myhouse_au,MYHOUSE - Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 6925 9333,https://myhouse.com.au/stores/myhouse-wagga-wagga,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-15:00,MyHouse,Q28854270
+1,national_tiles_au,Wagga Wagga,,Wagga Wagga,New South Wales,,AU,+61 2 6939 7988,https://www.nationaltiles.com.au/locations/waggawagga,Mo-Fr 08:00-17:00; Sa 09:00-12:30,National Tiles,Q117157007
 NMA30597,nissan_europe,Riverina Nissan,,WAGGA WAGGA,NSW,,AU,+61 2 6932 6611,http://www.riverinanissan.com.au,,Nissan,Q20165
 W238,officeworks_au,Wagga Wagga Officeworks,,Wagga Wagga,NSW,,AU,+61 2 6923 7600,https://www.officeworks.com.au/shop/officeworks/storepage/W238/NSW/Wagga Wagga,Mo-Fr 08:00-19:00; Sa-Su 09:00-17:00,Officeworks,Q7079486
 2014,petstock_au,Petstock Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 6971 0665,https://www.petstock.com.au/pages/store/petstock-wagga-wagga,Mo-We 09:00-18:00; Th 09:00-19:00; Fr 09:00-18:00; Sa-Su 09:00-17:00,Petstock,Q106540728
 2048,pillow_talk_au,Wagga Wagga,,East Wagga Wagga,NSW,,AU,+61 2 6921 4500,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Pillow Talk,Q120648495
 116,price_attack_au,Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 6921 6874,,Mo-We 09:00-17:30; Th 09:00-20:30; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Price Attack,Q117747512
 https://www.qbd.com.au/locations/wagga-wagga/,qbd_books_au,QBD Books - Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 6936 0254,https://www.qbd.com.au/locations/wagga-wagga/,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-15:00,QBD Books,Q7270909
+2274,ray_white_au_nz,Ray White Rural Wagga Wagga,,Wagga Wagga,New South Wales,,AU,+61 2 6927 0900,http://raywhiteruralwagga.com,,Ray White,Q81077729
+1831,ray_white_au_nz,Ray White Wagga Wagga,,Wagga Wagga,New South Wales,,AU,+61 2 6927 0900,http://raywhitewagga.com/,,Ray White,Q81077729
+TC-159,retail_apparel_group,Tarocash Wagga Wagga,Shop 30A/87 Baylis St,Wagga Wagga,New South Wales,,AU,+61 2 7923 5688,https://www.tarocash.com.au/au/store/wagga-wagga,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Tarocash,Q7686519
+CN-150,retail_apparel_group,Connor Wagga Wagga,"Shop 36 Wagga Wagga Marketplace, 87 Baylis Street",Wagga Wagga,New South Wales,,AU,+61 2 7923 5689,https://www.connor.com.au/au/store/wagga-wagga,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Connor,Q113468988
 218,rsea_safety_au,RSEA Safety Wagga Wagga,,East Wagga Wagga,NSW,,AU,+61 2 9717 5069,https://www.rsea.com.au/store-locator/nsw/east-wagga-wagga,Mo-We 08:00-17:30; Th 08:00-18:30; Fr 08:00-17:30; Sa 09:00-17:00; Su 09:00-16:00,RSEA Safety,Q122418895
 Wagga-Wagga,shaver_shop,Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 5908 1305,https://www.shavershop.com.au/stores/NSW/Wagga-Wagga,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-16:00,Shaver Shop,Q119443589
 10111078,shell,SHELL WAGGA WAGGA UNMANNED,,BOMEN,NSW,,AU,+61 131618,https://find.shell.com/au/fuel/10111078-shell-wagga-wagga-unmanned,24/7,Shell,Q110716465
 10110959,shell,SHELL COLES EXPRESS WAGGA WAGGA,,WAGGA WAGGA,NSW,,AU,+61 2 7909 0922,https://find.shell.com/au/fuel/10110959-shell-coles-express-wagga-wagga,24/7,Shell,Q110716465
 10111077,shell,SHELL WAGGA TOLLAND,,TOLLAND,NSW,,AU,+61 2 5908 3435,https://find.shell.com/au/fuel/10111077-shell-wagga-tolland,24/7,Shell,Q110716465
+3190,snap_fitness,Estella,"Shop 7, Estella Shopping Centre, 2-12 Rainbow Drive",Estella,New South Wales,,AU,+61 431 132 501,https://www.snapfitness.com/au/gyms/estella,24/7,Snap Fitness,Q7547254
+2699,snap_fitness,Wagga Wagga,49 Gregory Cres,Lake Albert,New South Wales,,AU,+61 427 051 113,https://www.snapfitness.com/au/gyms/wagga-wagga,24/7,Snap Fitness,Q7547254
 3254,specsavers,Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 6921 2111,https://www.specsavers.com.au/stores/waggawagga,,Specsavers,Q2000610
 7254,specsavers,Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 6921 2111,https://www.specsavers.com.au/stores/waggawagga,,Specsavers,Q2000610
 NWWG,spendless_au,Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 6921 7862,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:15-15:00,Spendless,Q120668938
@@ -123,15 +147,18 @@ https://stores.sunglasshut.com/au/nsw/wagga-wagga/kiosk-9-wagga-wagga-marketplac
 U3RvcmU6MTA3,sydney_tools_au,Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 6936 0349,https://sydneytools.com.au/stores/nsw/wagga-wagga,Mo-We 07:00-17:30; Th 07:00-20:00; Fr 07:00-17:30; Sa-Su 08:00-16:00,Sydney Tools,Q116779309
 WS69,telstra_au,Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 1800 566 028,,Mo-Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Telstra,Q721162
 3290,terry_white_chemmart_au,TerryWhite Chemmart Tolland,,Tolland,NSW,,AU,+61 2 6931 1120,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-tolland,Mo-Fr 08:30-18:00; Sa 09:00-13:00,Terry White Chemmart,Q24089773
+8796390490135,thebodyshop,Wagga Wagga,,Nsw,New South Wales,,AU,,https://www.thebodyshop.com/en-au/store-details/wagga-wagga/6865,,The Body Shop,Q837851
 60,the_cheesecake_shop,Wagga Wagga,"Shop 5, 61 Morgan Street, Wagga Wagga, NSW, 2650",,NSW,,AU,+61 2 5908 3179,https://www.cheesecake.com.au/find-bakery/wagga-wagga/,Mo-Sa 09:00-20:00; Su 10:00-19:00,The Cheesecake Shop,Q117717103
 TCCAUS0247,the_coffee_club_au,TCC - South City Wagga,"T02 Southcity Shopping Centre, 1-7 Tanda Place, Glenfield Park, NSW, Australia, 2650",Glenfield Park,NSW,,AU,+61 2 5958 6201,https://coffeeclub.com.au/pages/store-details?country=Australia&name=south-city-wagga-wagga,Mo-Su 08:00-16:00,The Coffee Club,Q7726599
 TCCAUS0024,the_coffee_club_au,TCC - Wagga Wagga,"Shop 51, 87 Baylis St, Wagga Wagga, NSW, Australia, 2650",Wagga Wagga,NSW,,AU,+61 2 6921 5111,https://coffeeclub.com.au/pages/store-details?country=Australia&name=wagga-wagga,Mo-Fr 07:00-17:00; Sa-Su 07:00-16:00,The Coffee Club,Q7726599
 https://www.thegoodguys.com.au/wagga-wagga,the_good_guys_au,The Good Guys Wagga Wagga,,Wagga Wagga,NSW,,AU,+61 2 6923 9300,https://www.thegoodguys.com.au/wagga-wagga,Mo-We 09:00-17:30; Th 09:00-18:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,The Good Guys,Q7737217
+649,total_tools_au,Total Tools Wagga,,Wagga Wagga,New South Wales,,AU,+61 2 6925 4511,https://www.totaltools.com.au/storelocator/wagga,Mo-Fr 07:00-17:30; Sa 08:00-16:00; Su 10:00-15:00,Total Tools,Q116779059
 2296,tradelink_au,Wagga Wagga,"2 Chaston Street, Wagga Wagga NSW 2650",Wagga Wagga,NSW,,AU,+61 2 6092 2520,,Mo-Fr 07:00-17:00; Sa 08:00-12:00,Tradelink,Q120648432
 240,ultra_tune_au,Ultra Tune Wagga Wagga,,WAGGA WAGGA,NSW,,AU,+61 2 6925 0655,https://www.ultratune.com.au/store/ultra-tune-wagga-wagga,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Ultra Tune,Q29025649
 ,visa,,,WAGGA WAGGA,NSW,,AU,,,,,
 ,visa,,,ASHMONT,NSW,,AU,,,,,
 ,visa,,,TOLLAND,NSW,,AU,,,,,
+,visa,,,LAKE ALBERT,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,MOUNT AUSTIN,NSW,,AU,,,,,
 ,visa,,,WAGGA WAGGA,NSW,,AU,,,,,
 ,visa,,,KOORINGAL,NSW,,AU,,,,,
@@ -148,6 +175,7 @@ https://www.thegoodguys.com.au/wagga-wagga,the_good_guys_au,The Good Guys Wagga 
 ,visa,,,WAGGA WAGGA,NSW,,AU,,,,,
 ,visa,,,WAGGA WAGGA,NSW,,AU,,,,,
 ,visa,,,WAGGA WAGGA,NSW,,AU,,,,,
+,visa,,,WAGGA WAGGA,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,WAGGA WAGGA,NSW,,AU,,,,,
 ,visa,,,WAGGA WAGGA,NSW,,AU,,,,,
 ,visa,,,WAGGA WAGGA,NSW,,AU,,,,,

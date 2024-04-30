@@ -4,22 +4,22 @@ UNKNOWN,adidas,Ho Chi Minh City,3
 UNKNOWN,adidas,Ho Chi Minh,2
 UNKNOWN,adidas,HCM,2
 UNKNOWN,alstom,unknown,1
-HOCHIMINHCITYSAIGON,anytime_fitness,Saigon,3
-HOCHIMINHCITYSAIGON,anytime_fitness,The Leaf (Phu My Hung),1
+SG,anytime_fitness,Saigon,3
+SG,anytime_fitness,The Leaf (Phu My Hung),1
 DN,ashley_furniture,Hai Chau,1
 SG,ashley_furniture,Ho Chi Minh,1
 HN,ashley_furniture,Nam Tu Liem Dist,1
-DANANG,audi,Danang,1
-HANOI,audi,Hanoi,1
-HOCHIMINHCITY,audi,Ho Chi Minh City,1
-HOCHIMINHCITY,aurecongroup,Ho Chi Minh City,1
-HAMLETDUONGTOCOMMUNE,avis,Phu Quoc,1
+44,audi,Danang,1
+HN,audi,Hanoi,1
+SG,audi,Ho Chi Minh City,1
+SG,aurecongroup,Ho Chi Minh City,1
+59,avis,Phu Quoc,1
 MEETANDGREETSERVICE,avis,Ho Chi Minh City,1
 MEETANDGREETSERVICE,avis,Hanoi,1
 MEETGREET,avis,Danang,1
-HAICHAUDISTDANAN,avis,Danang,1
-11PHAMHUNGSTTULIEMDIST,avis,Hanoi,1
-HIEPBINHCHANHWARDTHUDUC,avis,Ho Chi Minh City,1
+01,avis,Danang,1
+63,avis,Hanoi,1
+14,avis,Ho Chi Minh City,1
 UNKNOWN,bmw_group,"District 2, Ho Chi Minh City",1
 UNKNOWN,bmw_group,"Phu Nhuan, Ho Chi Minh",1
 UNKNOWN,bmw_group,Ha Noi,2
@@ -35,7 +35,7 @@ UNKNOWN,bmw_group,"Bac Ninh City, Bac Ninh Province",1
 UNKNOWN,bmw_group,Dong Nai,1
 UNKNOWN,bmw_group,"Thuan An City, Binh Duong",1
 DISTRICT1,bmw_group,Ho Chi Minh city,1
-HANOI,botteg_aveneta,Hanoi,1
+HN,botteg_aveneta,Hanoi,1
 UNKNOWN,circle_k_vn,unknown,447
 UNKNOWN,deloitte,Ho Chi Minh City,1
 UNKNOWN,deloitte,Hanoi,1
@@ -48,19 +48,19 @@ UNKNOWN,enterprise,Da Nang,1
 UNKNOWN,enterprise,Hanoi,1
 UNKNOWN,ernst_young,Hanoi,1
 UNKNOWN,ernst_young,Ho Chi Minh City,1
-THUATHIENHUE,fedex,unknown,1
-THANHHOA,fedex,unknown,1
-TAYNINH,fedex,unknown,1
-KHANHHOA,fedex,unknown,1
-NAMDINH,fedex,unknown,1
-HOCHIMINHCITY,fedex,unknown,1
-HAIPHONG,fedex,unknown,1
-HAIDUONG,fedex,unknown,1
-HANOI,fedex,unknown,1
-DONGNAI,fedex,unknown,1
-DANANG,fedex,unknown,1
-CANTHO,fedex,unknown,1
-BINHDUONG,fedex,unknown,1
+26,fedex,unknown,1
+21,fedex,unknown,1
+37,fedex,unknown,1
+34,fedex,unknown,1
+67,fedex,unknown,1
+SG,fedex,unknown,1
+HP,fedex,unknown,1
+61,fedex,unknown,1
+HN,fedex,unknown,1
+39,fedex,unknown,1
+44,fedex,unknown,1
+CT,fedex,unknown,1
+57,fedex,unknown,1
 UNKNOWN,ford,Thanh Xuân,2
 UNKNOWN,ford,Đống Đa,1
 UNKNOWN,ford,Nam Từ Liêm,3
@@ -96,11 +96,11 @@ UNKNOWN,hm,Ha Long,1
 02,hugo_boss,Hanoi,3
 07,hugo_boss,Hanoi,1
 07,hugo_boss,Ho Chi Minh City,6
-VIETNAM,jll,Ho Chi Minh City,1
-VIETNAM,jll,Hanoi,1
+63,jll,Ho Chi Minh City,1
+63,jll,Hanoi,1
 UNKNOWN,lhw,Ho Chi Minh City,1
 UNKNOWN,little_free_library,Hanoi,2
-HOCHIMINHCITY,lovisa,Thành phố Hồ Chí Minh,1
+SG,lovisa,Thành phố Hồ Chí Minh,1
 UNKNOWN,man_truck_and_bus,Ho Chi Minh City,2
 UNKNOWN,man_truck_and_bus,Hanoi,1
 UNKNOWN,man_truck_and_bus,Singapore,1
@@ -119,16 +119,16 @@ UNKNOWN,marriott,Nha Trang City,1
 UNKNOWN,marriott,Phu Quoc,1
 UNKNOWN,maserati,HO CHI MINH CITY,1
 UNKNOWN,mcdonalds_vn,unknown,33
-CẦNTHƠ,mercedes_benz,Can Tho,1
-HAIPHONG,mercedes_benz,Hai Phong,1
-THÀNHPHỐHỒCHÍMINH,mercedes_benz,Ho Chi Minh,5
-NGHỆAN,mercedes_benz,Nghe An,1
-HÀNỘI,mercedes_benz,Ha Noi,4
-NORTHVIETNAM,mercedes_benz,"Ha Long, Quang Ninh",1
-KHÁNHHÒA,mercedes_benz,Nha Trang,1
-ĐÀNẴNG,mercedes_benz,Da Nang,1
-NORTHVIETNAM,mercedes_benz,Ha Noi,1
-BÌNHDƯƠNG,mercedes_benz,Binh Duong Province,1
+CT,mercedes_benz,Can Tho,1
+HP,mercedes_benz,Hai Phong,1
+SG,mercedes_benz,Ho Chi Minh,5
+22,mercedes_benz,Nghe An,1
+HN,mercedes_benz,Ha Noi,4
+63,mercedes_benz,"Ha Long, Quang Ninh",1
+34,mercedes_benz,Nha Trang,1
+DN,mercedes_benz,Da Nang,1
+63,mercedes_benz,Ha Noi,1
+57,mercedes_benz,Binh Duong Province,1
 UNKNOWN,moneygram,DONG NAI,101
 UNKNOWN,moneygram,HA NOI,318
 UNKNOWN,moneygram,NAM CAN,1
@@ -418,19 +418,19 @@ UNKNOWN,pizza_hut_vn,unknown,132
 UNKNOWN,techcombank_vn,unknown,297
 UNKNOWN,united_colors_of_benetton,HANOI,1
 UNKNOWN,united_colors_of_benetton,HO CHI MINH CITY,1
-KONTUM,visa,KON TUM,9
+28,visa,KON TUM,9
 UNKNOWN,visa,DIEN BIEN,8
 UNKNOWN,visa,LAI CHAU,6
-BINHDUONG,visa,THUAN AN,4
+57,visa,THUAN AN,4
 UNKNOWN,visa,GIA LAI,66
 UNKNOWN,visa,GIA LAI PROVINCE,1
-HAIPHONG,visa,HAI PHONG,75
+HP,visa,HAI PHONG,75
 UNKNOWN,visa,TAN UYEN,15
 UNKNOWN,visa,LAO CAI,40
-TRAVINH,visa,TRA VINH,7
-LAOCAI,visa,LAO CAI,17
+51,visa,TRA VINH,7
+02,visa,LAO CAI,17
 UNKNOWN,visa,CHAU DOC,22
-SONLA,visa,SON LA,2
+05,visa,SON LA,2
 UNKNOWN,visa,SON LA,11
 UNKNOWN,visa,QUANG BINH,30
 UNKNOWN,visa,YEN BAI,15
@@ -443,56 +443,56 @@ UNKNOWN,visa,TUYEN QUANG,14
 UNKNOWN,visa,LAM DONG,78
 UNKNOWN,visa,PHU QUOC,4
 UNKNOWN,visa,HUE,69
-HAIDUONG,visa,HAI DUONG,48
+61,visa,HAI DUONG,48
 UNKNOWN,visa,HAI DUONG,81
 UNKNOWN,visa,DONG HOI,12
-KIENGIANG,visa,PHU QUOC,1
+47,visa,PHU QUOC,1
 UNKNOWN,visa,CAO LANH,16
 UNKNOWN,visa,DA NANG,189
 UNKNOWN,visa,THANH PHO HO CHI MINH,232
-KIENGIANG,visa,KIEN GIANG,22
-HANOI,visa,HA NOI,205
-DIENCHAU,visa,DIEN CHAU,1
-LAMDONG,visa,LAM DONG,27
-HATINH,visa,HA TINH,25
+47,visa,KIEN GIANG,22
+HN,visa,HA NOI,205
+59,visa,DIEN CHAU,1
+35,visa,LAM DONG,27
+23,visa,HA TINH,25
 UNKNOWN,visa,HA TINH,40
-YENBAI,visa,YEN BAI,7
+06,visa,YEN BAI,7
 UNKNOWN,visa,TRA VINH,41
 UNKNOWN,visa,VĨNH LONG,12
-BACGIANG,visa,BAC GIANG,25
+54,visa,BAC GIANG,25
 UNKNOWN,visa,QUANG NINH,153
 UNKNOWN,visa,PHU THO,53
-PHANTHIET,visa,PHAN THIET,9
-TUYENQUANG,visa,TUYEN QUANG,2
+14,visa,PHAN THIET,9
+07,visa,TUYEN QUANG,2
 UNKNOWN,visa,PHAN THIET,29
 UNKNOWN,visa,BAC GIANG,42
 UNKNOWN,visa,QUANG NAM,74
-QUANGNAM,visa,QUANG NAM,12
+27,visa,QUANG NAM,12
 UNKNOWN,visa,TAY NINH,52
 UNKNOWN,visa,HAI PHONG,121
-PHUTHO,visa,PHU THO,6
-TAYNINH,visa,TAY NINH,19
+68,visa,PHU THO,6
+37,visa,TAY NINH,19
 UNKNOWN,visa,CAN THO,115
 UNKNOWN,visa,SON DUONG,1
-THAIBINH,visa,THAI BINH,24
+20,visa,THAI BINH,24
 UNKNOWN,visa,KHANH HOA,103
 UNKNOWN,visa,PLAY KU,6
-BADONG,visa,BA DONG,1
+41,visa,BA DONG,1
 UNKNOWN,visa,DA LAT,4
 UNKNOWN,visa,HA NOI,844
 UNKNOWN,visa,HOA BINH,15
 UNKNOWN,visa,DONG THAP,50
 UNKNOWN,visa,NGHE AN,47
-PHUTHO,visa,VIET TRI,1
-HOABINH,visa,HOA BINH,3
-QUANGNINH,visa,QUANG NINH,34
-QUANGNGAI,visa,QUANG NGAI,21
+68,visa,VIET TRI,1
+14,visa,HOA BINH,3
+13,visa,QUANG NINH,34
+29,visa,QUANG NGAI,21
 UNKNOWN,visa,THAI BINH,41
 UNKNOWN,visa,AN GIANG,38
 UNKNOWN,visa,HUNG YEN,62
 UNKNOWN,visa,HO CHI MINH,630
 UNKNOWN,visa,BINH DUONG,135
-KHANHHOA,visa,KHANH HOA,32
+34,visa,KHANH HOA,32
 UNKNOWN,visa,DAC LAC,3
 UNKNOWN,visa,BAC KAN,6
 UNKNOWN,visa,VINH PHUC,59
@@ -501,99 +501,98 @@ GOVAP,visa,HO CHI MINH,4
 UNKNOWN,visa,HA NỘI,71
 UNKNOWN,visa,LANG SON,22
 UNKNOWN,visa,HO CHI MINH CITY,310
-HOCHIMINH,visa,HO CHI MINH,421
+SG,visa,HO CHI MINH,426
 UNKNOWN,visa,LONG XUYEN,19
-SOCTRANG,visa,SOC TRANG,14
-NGHEAN,visa,DO LUONG,3
+52,visa,SOC TRANG,14
+22,visa,DO LUONG,3
 UNKNOWN,visa,HẢI PHONG,12
-NGHEAN,visa,THANH CHUONG,1
-VINHPHUC,visa,VINH PHUC,20
-VINHPHUC,visa,VINH YEN,1
+22,visa,THANH CHUONG,1
+70,visa,VINH PHUC,20
+70,visa,VINH YEN,1
 UNKNOWN,visa,VINH YEN,2
 UNKNOWN,visa,VINH,28
 UNKNOWN,visa,DONG THAP PROVINCE,2
 UNKNOWN,visa,BIEN HOA,24
-CHOMOI,visa,CHO MOI,1
-VINHPHUC,visa,PHUC YEN,1
+SG,visa,CHO MOI,1
+70,visa,PHUC YEN,1
 UNKNOWN,visa,PHUC YEN,1
-PHUYEN,visa,PHU YEN,13
+32,visa,PHU YEN,13
 UNKNOWN,visa,HA NOI CITY,11
-THAINGUYEN,visa,THAI NGUYEN,16
+69,visa,THAI NGUYEN,16
 UNKNOWN,visa,CA MAU,36
 UNKNOWN,visa,HANOI,156
 UNKNOWN,visa,VINH LONG,47
 UNKNOWN,visa,BEN TRE,36
 UNKNOWN,visa,TAM KY,19
 UNKNOWN,visa,KON TUM,20
-DONGTHAP,visa,DONG THAP,15
+45,visa,DONG THAP,15
 UNKNOWN,visa,DIEN CHAU,4
 UNKNOWN,visa,THAINGUYEN,2
 UNKNOWN,visa,QUANG TRI,33
 UNKNOWN,visa,YEN DINH,1
 UNKNOWN,visa,HA NOI CAPITAL,1
 UNKNOWN,visa,DONG NAI,122
-NGHEAN,visa,DIEN CHAU,1
-CAUGIAY,visa,HA NOI,2
+22,visa,DIEN CHAU,1
+44,visa,HA NOI,4
 UNKNOWN,visa,QUANG NGAI,62
 UNKNOWN,visa,TIEN LANG,1
 UNKNOWN,visa,BINH DINH,64
-BADINH,visa,HA NOI,3
+24,visa,HA NOI,3
 UNKNOWN,visa,NAM DINH,43
-TANUYEN,visa,TAN UYEN,5
-VUNGTAU,visa,HA NOI,1
-LANGSON,visa,LANG SON,10
+69,visa,TAN UYEN,5
+43,visa,HA NOI,1
+09,visa,LANG SON,10
 UNKNOWN,visa,VŨNG TAU,23
 UNKNOWN,visa,AN GIANG PROVINCE,1
 UNKNOWN,visa,NINH BINH,42
-HANAM,visa,HA NAM,7
+63,visa,HA NAM,7
 UNKNOWN,visa,NGHI LOC,3
-THAINGUYEN,visa,PHO YEN,1
+69,visa,PHO YEN,1
 UNKNOWN,visa,BAC NINH,67
 UNKNOWN,visa,LONG AN,70
-CUADONG,visa,HA NOI,1
-GIALAI,visa,GIA LAI,24
-HAIBATRUNG,visa,HA NOI,2
-BINHDINH,visa,BINH DINH,23
-NAMDINH,visa,NAM DINH,14
+04,visa,HA NOI,1
+30,visa,GIA LAI,24
+31,visa,BINH DINH,23
+67,visa,NAM DINH,14
 HOANKIEM,visa,HA NOI,1
-CHAUTHANH,visa,CHAU THANH,5
-DONGHOI,visa,DONG HOI,7
+21,visa,CHAU THANH,5
+61,visa,DONG HOI,7
 UNKNOWN,visa,HƯNG YEN,11
 MYTHO,visa,MY THO,6
 UNKNOWN,visa,MY THO,23
-NGHEAN,visa,NGHI LOC,1
-DONGNAI,visa,DONG NAI,63
-LONGBIEN,visa,HA NOI,1
-THANHHOA,visa,THANH HOA,26
+22,visa,NGHI LOC,1
+39,visa,DONG NAI,63
+41,visa,HA NOI,1
+21,visa,THANH HOA,26
 UNKNOWN,visa,TIEN GIANG,45
 UNKNOWN,visa,QUYNH LUU,1
 UNKNOWN,visa,DI AN,25
 UNKNOWN,visa,VINH LONG PROVINCE,5
-NGHEAN,visa,HOANG MAI,1
-CAMAU,visa,NAM CAN,1
+22,visa,HOANG MAI,1
+59,visa,NAM CAN,1
 UNKNOWN,visa,HA NAM,25
 UNKNOWN,visa,VỊ THANH,8
 UNKNOWN,visa,BINH PHUOC,49
-QUANGTRI,visa,QUANG TRI,8
-DIAN,visa,DI AN,14
+25,visa,QUANG TRI,8
+44,visa,DI AN,14
 HUE,visa,HUE,16
-NGHEAN,visa,VINH,8
-VINH,visa,VINH,15
-VINH,visa,NGHE AN,2
+22,visa,VINH,8
+51,visa,VINH,15
+51,visa,NGHE AN,2
 UNKNOWN,visa,TU SON,2
-BACNINH,visa,BAC NINH,18
-VINHLONG,visa,VINH LONG,22
+56,visa,BAC NINH,18
+49,visa,VINH LONG,22
 UNKNOWN,visa,TP.VINH,1
-RACHGIA,visa,KIEN GIANG,2
-ANGIANG,visa,CHAU DOC,2
-HUNGYEN,visa,HUNG YEN,27
-CUALO,visa,CUA LO,1
-CHAUDOC,visa,AN GIANG,1
-BACLIEU,visa,BAC LIEU,13
-TUSON,visa,BAC NINH,1
-DANANG,visa,DA NANG,50
-KIENGIANG,visa,RACH GIA,1
-CHAUDOC,visa,CHAU DOC,2
+03,visa,KIEN GIANG,2
+44,visa,CHAU DOC,2
+66,visa,HUNG YEN,27
+02,visa,CUA LO,1
+59,visa,AN GIANG,1
+55,visa,BAC LIEU,13
+07,visa,BAC NINH,1
+44,visa,DA NANG,50
+47,visa,RACH GIA,1
+59,visa,CHAU DOC,2
 UNKNOWN,visa,DAKYONG,7
 UNKNOWN,visa,CAO BANG,7
 UNKNOWN,visa,SOC TRĂNG,12
@@ -601,203 +600,199 @@ UNKNOWN,visa,HANAM,6
 UNKNOWN,visa,PHAN RANG,11
 UNKNOWN,visa,RACH GIA,1
 UNKNOWN,visa,TIEN AN,16
-NINHBINH,visa,NINH BINH,13
-CAMAU,visa,CA MAU,21
+18,visa,NINH BINH,13
+59,visa,CA MAU,21
 UNKNOWN,visa,NHA TRANG CITY,2
-ANGIANG,visa,TAN CHAU,1
-THANHHOA,visa,SAM SON,1
+44,visa,TAN CHAU,1
+21,visa,SAM SON,1
 UNKNOWN,visa,TAN CHAU,1
 UNKNOWN,visa,BACNINH,16
 UNKNOWN,visa,BAC NINH PROVINCE,2
-CAOBANG,visa,CAO BANG,1
+04,visa,CAO BANG,1
 UNKNOWN,visa,DA NANG CITY,5
 UNKNOWN,visa,BINH THUAN,22
 UNKNOWN,visa,BINH DINH PROVINCE,2
 THUDAUMOT,visa,THU DAU MOT,12
-THUANAN,visa,THUAN AN,16
-BINHPHUOC,visa,BINH PHUOC,13
+21,visa,THUAN AN,16
+58,visa,BINH PHUOC,13
 UNKNOWN,visa,BAC GIANG CITY,3
 UNKNOWN,visa,BAC LIEU,38
 UNKNOWN,visa,HA TĨNH,1
-ANGIANG,visa,PHU TAN,1
+44,visa,PHU TAN,1
 UNKNOWN,visa,CHAU THANH,3
 UNKNOWN,visa,HUNG YEN PROVINCE,1
-CANTHO,visa,CAN THO,63
-XUANLOC,visa,XUAN LOC,1
-ANGIANG,visa,THOAI SON,1
-CANTHO,visa,VINH THANH,1
+CT,visa,CAN THO,63
+41,visa,XUAN LOC,1
+44,visa,THOAI SON,1
+CT,visa,VINH THANH,1
 UNKNOWN,visa,BINH DUONG PROVINCE,9
 UNKNOWN,visa,HUNG NGHIA,2
-LONGAN,visa,LONG AN,19
-DUCLINH,visa,DUC LINH,1
-ANGIANG,visa,LONG XUYEN,3
-LONGXUYEN,visa,LONG XUYEN,10
-VITHANH,visa,VI THANH,1
-LONGXUYEN,visa,AN GIANG,1
-THAIBINH,visa,VU THU,1
-PHANRANG,visa,PHAN RANG,6
+41,visa,LONG AN,19
+56,visa,DUC LINH,1
+44,visa,LONG XUYEN,3
+41,visa,LONG XUYEN,10
+21,visa,VI THANH,1
+41,visa,AN GIANG,1
+20,visa,VU THU,1
+44,visa,PHAN RANG,6
 UNKNOWN,visa,VUNG TAU,59
-LAMDONG,visa,DUC TRONG,1
+35,visa,DUC TRONG,1
 UNKNOWN,visa,HAIDUONG,8
-BACLIEU,visa,GIA RAI,1
-HAUGIANG,visa,VI THANH,1
+55,visa,GIA RAI,1
+73,visa,VI THANH,1
 UNKNOWN,visa,VI THANH,1
 UNKNOWN,visa,HAU GIANG,7
-BENCAT,visa,BEN CAT,13
-THAIBINH,visa,QUYNH PHU,1
-VUNGTAU,visa,VUNG TAU,27
+04,visa,BEN CAT,13
+20,visa,QUYNH PHU,1
+43,visa,VUNG TAU,27
 DAKLAK,visa,DAK LAK,20
 UNKNOWN,visa,NINH THUAN,18
 UNKNOWN,visa,NINH THUAN PROVINCE,2
-CANTHO,visa,THOT NOT,1
-DONGTHAP,visa,CAO LANH,2
-TANPHUOC,visa,TAN PHUOC,1
+CT,visa,THOT NOT,1
+45,visa,CAO LANH,2
+21,visa,TAN PHUOC,1
 UNKNOWN,visa,DONG TRIEU,2
-CAOLANH,visa,DONG THAP,1
-NINHKIEU,visa,CAN THO,4
+04,visa,DONG THAP,1
+36,visa,CAN THO,4
 THOTNOT,visa,CAN THO,1
-LAMDONG,visa,DA LAT,2
-BACLIEU,visa,MINH DIEU,1
+35,visa,DA LAT,2
+55,visa,MINH DIEU,1
 UNKNOWN,visa,TIEN GIANG PROVINCE,2
 UNKNOWN,visa,NHA THO CAI TAC,1
-CANTHO,visa,BINH THUY,1
-DONGTHAP,visa,SA DEC,2
+CT,visa,BINH THUY,1
+45,visa,SA DEC,2
 SADEC,visa,DONG THAP,1
-PHONGNAM,visa,PHONG NAM,2
+63,visa,PHONG NAM,2
 UNKNOWN,visa,KIEN GIANG PROVINCE,4
 UNKNOWN,visa,DĨ AN,28
 UNKNOWN,visa,QUI NHON,14
 UNKNOWN,visa,DIEN BAN,1
 UNKNOWN,visa,CANTHO,1
-07,visa,HO CHI MINH,4
-HONGBANG,visa,HAI PHONG,2
+07,visa,HO CHI MINH,9
+03,visa,HAI PHONG,2
 UNKNOWN,visa,CAM PHA,16
-LECHAN,visa,HAI PHONG,3
+14,visa,HAI PHONG,3
 UNKNOWN,visa,HAIPHONG,12
 UNKNOWN,visa,HAI PHONG PROVINCE,1
-NGOQUYEN,visa,HAI PHONG,2
+69,visa,HAI PHONG,2
 UNKNOWN,visa,UONG BI,2
-NGHEAN,visa,YEN THANH,1
+22,visa,YEN THANH,1
 UNKNOWN,visa,DAK LAK,50
-TUYPHONG,visa,TUY PHONG,1
-UONGBI,visa,QUANG NINH,1
-DOLUONG,visa,DO LUONG,1
-QUANGTRACH,visa,QUANG TRACH,1
-QUANGNINH,visa,UONG BI,1
+07,visa,TUY PHONG,1
+24,visa,QUANG NINH,1
+41,visa,DO LUONG,1
+25,visa,QUANG TRACH,1
+13,visa,UONG BI,1
 UNKNOWN,visa,DONG NAI PROVINCE,2
-TRAON,visa,VINH LONG,1
-VINHLONG,visa,LONG HỒ,1
+52,visa,VINH LONG,1
+49,visa,LONG HỒ,1
 UNKNOWN,visa,CAI BE,2
-CAIBE,visa,TIEN GIANG,2
+02,visa,TIEN GIANG,2
 UNKNOWN,visa,SOC TRANG,25
 UNKNOWN,visa,BO TRACH,1
-QUANGBINH,visa,BO TRACH,1
-NINHSON,visa,NINH SON,1
-HALONG,visa,QUANG NINH,2
-QUANGBINH,visa,DONG HOI,1
+24,visa,BO TRACH,1
+18,visa,NINH SON,1
+49,visa,QUANG NINH,2
+24,visa,DONG HOI,1
 UNKNOWN,visa,CAI LAY,3
-TANCHAU,visa,TAN CHAU,1
-TAYNINH,visa,TAN CHAU,2
-THAIHOA,visa,THAI HOA,1
-TIENGIANG,visa,CAI LAY,3
-BACTULIEM,visa,HA NOI,1
-QUANGNINH,visa,HA LONG,5
+21,visa,TAN CHAU,1
+37,visa,TAN CHAU,2
+21,visa,THAI HOA,1
+46,visa,CAI LAY,3
+55,visa,HA NOI,1
+13,visa,HA LONG,5
 UNKNOWN,visa,QUANG NINH PROVINCE,4
 UNKNOWN,visa,HA TAY PROVINCE,4
 UNKNOWN,visa,HA LONG,8
 UNKNOWN,visa,HA TAY,1
 VUNGLIEM,visa,VINH LONG,1
-BENTRE,visa,BEN TRE,10
-TAYNINH,visa,TRANG BANG,1
+50,visa,BEN TRE,10
+37,visa,TRANG BANG,1
 UNKNOWN,visa,HUNG HOA,3
 UNKNOWN,visa,HOANH BO,1
-LETHUY,visa,LE THUY,1
-QUANGBINH,visa,LE THUY,1
+69,visa,LE THUY,1
+24,visa,LE THUY,1
 UNKNOWN,visa,DAU TIENG,1
 UNKNOWN,visa,TRA VINH PROVINCE,2
-TIENGIANG,visa,MY THO,4
-QUANGNINH,visa,CAM PHA,1
+46,visa,MY THO,4
+13,visa,CAM PHA,1
 DUCHOA,visa,LONG AN,2
 UNKNOWN,visa,TAN AN,1
-TANAN,visa,LONG AN,1
+44,visa,LONG AN,1
 MYTHO,visa,TIEN GIANG,1
 UNKNOWN,visa,DUC HOA,1
 UNKNOWN,visa,LONG AN PROVINCE,1
 UNKNOWN,visa,BEN LUC,1
-CUCHI,visa,HO CHI MINH,2
 UNKNOWN,visa,QUẢNG NGAI,5
 CHOGAO,visa,CHO GAO,1
-LONGAN,visa,DUC HOA,1
+41,visa,DUC HOA,1
 BENLUC,visa,LONG AN,1
-LONGAN,visa,BEN LUC,1
-CAILAY,visa,CAI LAY,2
+41,visa,BEN LUC,1
+02,visa,CAI LAY,2
 UNKNOWN,visa,MY PHUOC,1
-BINHDUONG,visa,BEN CAT,5
-HOCMON,visa,HO CHI MINH,3
+57,visa,BEN CAT,5
 UNKNOWN,visa,TAN HIEP,1
 UNKNOWN,visa,VINH LOC,1
 UNKNOWN,visa,TP.HO CHI MINH,1
 UNKNOWN,visa,BEN CAT,5
-BINHDUONG,visa,BAU BANG,1
+57,visa,BAU BANG,1
 06,visa,HO CHI MINH,4
 12,visa,HO CHI MINH,1
-TANBINH,visa,HO CHI MINH,5
+37,visa,HO CHI MINH,5
 UNKNOWN,visa,THU DAU MOT,10
-TANPHU,visa,HO CHI MINH,3
+21,visa,HO CHI MINH,3
 05,visa,HO CHI MINH,5
 UNKNOWN,visa,HCM,93
-HUNGHOA,visa,HUNG HOA,1
+34,visa,HUNG HOA,1
 11,visa,HO CHI MINH,3
 UNKNOWN,visa,BINH PHUOC PROVINCE,2
-DANANG,visa,HO CHI MINH,1
-BINHDUONG,visa,THU DAU MOT,3
+44,visa,HO CHI MINH,1
+57,visa,THU DAU MOT,3
 UNKNOWN,visa,HOCHIMINH,145
-HOCHIMINH,visa,TAN UYEN,1
-BENCAT,visa,BINH DUONG,1
-BINHCHANH,visa,HO CHI MINH,1
+SG,visa,TAN UYEN,1
+04,visa,BINH DUONG,1
+14,visa,HO CHI MINH,5
 08,visa,HO CHI MINH,2
-BINHTHANH,visa,HO CHI MINH,4
 01,visa,HO CHI MINH,5
-THUANAN,visa,BINH DUONG,1
+21,visa,BINH DUONG,1
 10,visa,HO CHI MINH,3
-PHUNHUAN,visa,HO CHI MINH,5
 UNKNOWN,visa,HCM CITY,16
 UNKNOWN,visa,QUANG TRACH,1
-CANGIUOC,visa,LONG AN,1
-LONGAN,visa,CAN GIUOC,1
-LONGAN,visa,TAN AN,1
+02,visa,LONG AN,1
+41,visa,CAN GIUOC,1
+41,visa,TAN AN,1
 03,visa,HO CHI MINH,1
 UNKNOWN,visa,THUAN AN,9
-GOCONG,visa,GO CONG,4
+54,visa,GO CONG,4
 UNKNOWN,visa,TP HO CHI MINH,1
-GOCONG,visa,TIEN GIANG,1
-TIENGIANG,visa,GO CONG,1
+54,visa,TIEN GIANG,1
+46,visa,GO CONG,1
 UNKNOWN,visa,GO CONG,1
-BINHLONG,visa,BINH LONG,1
-BINHDUONG,visa,HO CHI MINH,1
-HOCHIMINH,visa,THU DUC,5
+49,visa,BINH LONG,1
+57,visa,HO CHI MINH,1
+SG,visa,THU DUC,5
 02,visa,HO CHI MINH,2
-DAUTIENG,visa,DAU TIENG,1
+44,visa,DAU TIENG,1
 THUDAUMOT,visa,BINH DUONG,1
-BINHDUONG,visa,BINH DUONG,2
-THUDUC,visa,HO CHI MINH,4
-BINHDUONG,visa,DI AN,3
-DIAN,visa,BINH DUONG,1
-DONGNAI,visa,BIEN HOA,17
-BIENHOA,visa,DONG NAI,3
+57,visa,BINH DUONG,2
+40,visa,HO CHI MINH,6
+57,visa,DI AN,3
+44,visa,BINH DUONG,1
+39,visa,BIEN HOA,17
+14,visa,DONG NAI,3
 UNKNOWN,visa,VINH CUU,2
-BINHPHUOC,visa,DONG XOAI,2
+58,visa,DONG XOAI,2
 UNKNOWN,visa,DONG XOAI,2
-THUATHIENHUE,visa,HUE,3
-DONGNAI,visa,LONG THANH,1
+26,visa,HUE,3
+39,visa,LONG THANH,1
 UNKNOWN,visa,MONG CAI,1
 UNKNOWN,visa,XUAN HOA,1
 UNKNOWN,visa,THUA THIEN HUE,19
 UNKNOWN,visa,BA RIA - VUNG TAU,47
-BARIAVUNGTAU,visa,BA RIA,5
-PHUMY,visa,BA RIA VUNG TAU,1
-BARIAVUNGTAU,visa,VUNG TAU,6
-VUNGTAU,visa,BA RIA VUNG TAU,2
+44,visa,BA RIA,5
+32,visa,BA RIA VUNG TAU,1
+44,visa,VUNG TAU,6
+43,visa,BA RIA VUNG TAU,2
 UNKNOWN,visa,VUNG TAU PROVINCE,2
 UNKNOWN,visa,VUNG TAU DISTRICT,2
 UNKNOWN,visa,BAC SON,1
@@ -805,217 +800,216 @@ UNKNOWN,visa,BA RIA,2
 BARIA,visa,BA RIA VUNG TAU,1
 UNKNOWN,visa,LONG DIEN,1
 UNKNOWN,visa,KHANH HOA PROVINCE,2
-BARIAVUNGTAU,visa,LONG DIEN,1
-BARIAVUNGTAU,visa,CHAU DUC,1
+44,visa,LONG DIEN,1
+44,visa,CHAU DUC,1
 UNKNOWN,visa,DAKLAK,24
-DAKNONG,visa,TUY DUC,1
-DONGNAI,visa,TAN PHU,1
-KONTUM,visa,NGOC HOI,1
-DAKNONG,visa,DAK R'LAP,1
+41,visa,TUY DUC,1
+39,visa,TAN PHU,1
+28,visa,NGOC HOI,1
+41,visa,DAK R'LAP,1
 UNKNOWN,visa,DAK NONG,8
-BINHTHUAN,visa,DUC LINH,1
+40,visa,DUC LINH,1
 UNKNOWN,visa,DUC LINH,2
-DAKNONG,visa,DAK MIL,1
+41,visa,DAK MIL,1
 UNKNOWN,visa,XUYEN MOC,1
-LAMDONG,visa,BAO LOC,4
-GIANGHIA,visa,GIA NGHIA,1
-DAKNONG,visa,GIA NGHIA,1
-KONTUM,visa,DAK BLA,1
+35,visa,BAO LOC,4
+03,visa,GIA NGHIA,1
+41,visa,GIA NGHIA,1
+28,visa,DAK BLA,1
 UNKNOWN,visa,PLEIKU,1
 PLEIKU,visa,GIA LAI,1
-QUANGNAM,visa,TAM KY,2
+27,visa,TAM KY,2
 UNKNOWN,visa,LAGI,1
-LAGI,visa,LAGI,1
+30,visa,LAGI,1
 UNKNOWN,visa,DANANG,9
-THANHKHE,visa,DA NANG,2
-HAICHAU,visa,DA NANG,4
-SONTRA,visa,DA NANG,1
+21,visa,DA NANG,2
+01,visa,DA NANG,4
+05,visa,DA NANG,1
 UNKNOWN,visa,DAKLAK PROVINCE,2
 DAKLAK,visa,EA H'LEO,1
-BINHTHUAN,visa,HAM THUAN NAM,1
-QUANGNAM,visa,DUY XUYEN,1
+40,visa,HAM THUAN NAM,1
+27,visa,DUY XUYEN,1
 DAKLAK,visa,BUON MA THUOT,7
-BUONMATHUOT,visa,DAK LAK,1
+59,visa,DAK LAK,1
 UNKNOWN,visa,BUON ME THUOT,5
-QUANGNAM,visa,HOI AN,2
+27,visa,HOI AN,2
 UNKNOWN,visa,HOI AN,2
-BINHTHUAN,visa,PHAN THIET,3
-PHANTHIET,visa,BINH THUAN,2
+40,visa,PHAN THIET,3
+14,visa,BINH THUAN,2
 UNKNOWN,visa,QUANG NAM PROVINCE,6
-BINHTAN,visa,HO CHI MINH,2
 UNKNOWN,visa,DALAT CITY,1
-GIALAI,visa,AN KHE,1
+30,visa,AN KHE,1
 UNKNOWN,visa,QUANG NGAI PROVINCE,1
-BINHTHUAN,visa,TUY PHONG,1
+40,visa,TUY PHONG,1
 UNKNOWN,visa,HOAI NHON,3
 UNKNOWN,visa,LAM ĐONG,1
-ANNHON,visa,BINH DINH,1
-BINHDINH,visa,QUY NHON,4
-NINHTHUAN,visa,PHAN RANG THAP CHAM,1
+49,visa,BINH DINH,1
+31,visa,QUY NHON,4
+36,visa,PHAN RANG THAP CHAM,1
 UNKNOWN,visa,QUY NHON,6
-NINHHAI,visa,NINH HAI,1
-KHANHHOA,visa,NHA TRANG,7
-QUYNHON,visa,BINH DINH,2
+18,visa,NINH HAI,1
+34,visa,NHA TRANG,7
+24,visa,BINH DINH,2
 UNKNOWN,visa,QUY NHON PROVINCE,1
-KHANHHOA,visa,CAM RANH,1
+34,visa,CAM RANH,1
 UNKNOWN,visa,NHA TRANG,10
-NHATRANG,visa,KHANH HOA,2
+03,visa,KHANH HOA,2
 UNKNOWN,visa,PHUOC LONG,1
-PHUYEN,visa,TUY HOA,1
-THANHHOA,western_union,Thanh Hoa,106
-BACLIEU,western_union,Dong Hai,2
+32,visa,TUY HOA,1
+21,western_union,Thanh Hoa,106
+55,western_union,Dong Hai,2
 UNKNOWN,western_union,Ninh Thuan,1
-BARIAVUNGTAU,western_union,Ba Ria Vung Tau,128
-SOCTRANG,western_union,Soc Trang,66
-BACLIEU,western_union,Bac Lieu,58
-HATINH,western_union,Ha Tinh,65
-HATINH,western_union,Ky Anh,1
-QUANGBINH,western_union,Quang Binh,48
-BINHTHUAN,western_union,Binh Thuan,46
-TAYNINH,western_union,Tay Ninh,82
-NINHBINH,western_union,Ninh Binh,38
-NGHEAN,western_union,Nghe An,156
-NAMDINH,western_union,Nam Dinh,64
-HOCHIMINH,western_union,Ho Chi Minh,871
-QUANGNAM,western_union,Quang Nam,64
-TIENGIANG,western_union,Tien Giang,46
-THUATHIENHUE,western_union,Hue,12
-DONGTHAP,western_union,Dong Thap,78
-DONGTHAP,western_union,Thap Muoi,1
-BARIAVUNGTAU,western_union,Vung Tau,8
-THUATHIENHUE,western_union,Thua Thien Hue,64
-LONGAN,western_union,Long An,74
-ANGIANG,western_union,An Giang,107
-TIENGIANG,western_union,Chau Thanh,1
-QUANGTRI,western_union,Quang Tri,34
-TINHANGIANG,western_union,Thi Xa Tan Chau,1
-DONGTHAP,western_union,Hong Ngu,1
-THUATHIENHUE,western_union,Thanh Pho Hue,2
-DANANG,western_union,Da Nang,153
-CAMAU,western_union,Ca Mau,47
-BARIAVUNGTAU,western_union,Ba Ria - Vung Tau,3
-LONGAN,western_union,Tan An,2
-NINHTHUAN,western_union,Ninh Phuoc,1
-NINHTHUAN,western_union,Ninh Thuan,23
-NINHTHUAN,western_union,Phan Rang - Thap Cham,1
-BARIAVUNGTAU,western_union,Ba Ria   Vung Tau,1
-KHANHHOA,western_union,Khanh Hoa,98
-BINHTHUAN,western_union,Phan Thiet,3
-HANOI,western_union,Ha Noi,789
-BINHDUONG,western_union,Binh Duong,95
-LONGAN,western_union,Ben Luc,2
-QUANGNAM,western_union,Da Nang,1
-DONGNAI,western_union,Dong Nai,134
-KHANHHOA,western_union,Cam Ranh,3
-QUANGNAM,western_union,Hoi An,2
-HOCHIMINH,western_union,Tp Ho Chi Minh,5
-QUANGNAM,western_union,Tam Ky,1
-HOCHIMINH,western_union,Thanh Pho Ho Chi Minh,1
-HOCHIMINH,western_union,Hcm,1
-GIALAI,western_union,Gia Lai,61
-HOCHIMINH,western_union,Ha Tinh,2
-HAIPHONG,western_union,Hai Phong,160
-HOCHIMINH,western_union,Thu Duc,3
-QUANGNAM,western_union,Duy Xuyen,1
-HOCHIMINH,western_union,An Phu,1
-HOCHIMINH,western_union,Nghe An,2
-KHANHHOA,western_union,Nha Trang,4
-QUANGNGAI,western_union,Quang Ngai,49
-BINHDUONG,western_union,Di An,1
-DONGNAI,western_union,Long Khanh,1
-QUANGNGAI,western_union,Binh Son,1
-BINHDUONG,western_union,Thuan An,2
-PHUYEN,western_union,Phu Yen,32
-BACNINH,western_union,Bac Ninh,80
-DONGNAI,western_union,Bien Hoa,4
-CANTHO,western_union,Can Tho,156
-BINHDUONG,western_union,Thu Dau Mot,3
-PHUYEN,western_union,Tuy Hoa,3
-LAMDONG,western_union,Lam Dong,70
-PHUYEN,western_union,Tay Hoa,1
-TAYNINH,western_union,Go Dau,1
-BINHDINH,western_union,Binh Dinh,71
-BINHDUONG,western_union,Ben Cat,1
-BINHDINH,western_union,Quy Nhon,2
-BINHDINH,western_union,Qui Nhon,1
-TAYNINH,western_union,Hoa Thanh,2
-BINHDINH,western_union,An Nhon,1
-LAMDONG,western_union,Bao Loc,1
-BINHPHUOC,western_union,Binh Phuoc,45
+44,western_union,Ba Ria Vung Tau,128
+52,western_union,Soc Trang,66
+55,western_union,Bac Lieu,58
+23,western_union,Ha Tinh,65
+23,western_union,Ky Anh,1
+24,western_union,Quang Binh,48
+40,western_union,Binh Thuan,46
+37,western_union,Tay Ninh,82
+18,western_union,Ninh Binh,38
+22,western_union,Nghe An,156
+67,western_union,Nam Dinh,64
+SG,western_union,Ho Chi Minh,871
+27,western_union,Quang Nam,64
+46,western_union,Tien Giang,46
+26,western_union,Hue,12
+45,western_union,Dong Thap,78
+45,western_union,Thap Muoi,1
+44,western_union,Vung Tau,8
+26,western_union,Thua Thien Hue,64
+41,western_union,Long An,74
+44,western_union,An Giang,107
+46,western_union,Chau Thanh,1
+25,western_union,Quang Tri,34
+46,western_union,Thi Xa Tan Chau,1
+45,western_union,Hong Ngu,1
+26,western_union,Thanh Pho Hue,2
+44,western_union,Da Nang,153
+59,western_union,Ca Mau,47
+44,western_union,Ba Ria - Vung Tau,3
+41,western_union,Tan An,2
+36,western_union,Ninh Phuoc,1
+36,western_union,Ninh Thuan,23
+36,western_union,Phan Rang - Thap Cham,1
+44,western_union,Ba Ria   Vung Tau,1
+34,western_union,Khanh Hoa,98
+40,western_union,Phan Thiet,3
+HN,western_union,Ha Noi,789
+57,western_union,Binh Duong,95
+41,western_union,Ben Luc,2
+27,western_union,Da Nang,1
+39,western_union,Dong Nai,134
+34,western_union,Cam Ranh,3
+27,western_union,Hoi An,2
+SG,western_union,Tp Ho Chi Minh,5
+27,western_union,Tam Ky,1
+SG,western_union,Thanh Pho Ho Chi Minh,1
+SG,western_union,Hcm,1
+30,western_union,Gia Lai,61
+SG,western_union,Ha Tinh,2
+HP,western_union,Hai Phong,160
+SG,western_union,Thu Duc,3
+27,western_union,Duy Xuyen,1
+SG,western_union,An Phu,1
+SG,western_union,Nghe An,2
+34,western_union,Nha Trang,4
+29,western_union,Quang Ngai,49
+57,western_union,Di An,1
+39,western_union,Long Khanh,1
+29,western_union,Binh Son,1
+57,western_union,Thuan An,2
+32,western_union,Phu Yen,32
+56,western_union,Bac Ninh,80
+39,western_union,Bien Hoa,4
+CT,western_union,Can Tho,156
+57,western_union,Thu Dau Mot,3
+32,western_union,Tuy Hoa,3
+35,western_union,Lam Dong,70
+32,western_union,Tay Hoa,1
+37,western_union,Go Dau,1
+31,western_union,Binh Dinh,71
+57,western_union,Ben Cat,1
+31,western_union,Quy Nhon,2
+31,western_union,Qui Nhon,1
+37,western_union,Hoa Thanh,2
+31,western_union,An Nhon,1
+35,western_union,Bao Loc,1
+58,western_union,Binh Phuoc,45
 UNKNOWN,western_union,Binh Phuoc,1
 DAKLAK,western_union,Dak Lak,58
-TAYNINH,western_union,Tan Chau,1
-BINHPHUOC,western_union,Dong Xoai,1
-DAKNONG,western_union,Dak Nong,24
-KONTUM,western_union,Kon Plong,1
-KONTUM,western_union,Kon Tum,27
+37,western_union,Tan Chau,1
+58,western_union,Dong Xoai,1
+41,western_union,Dak Nong,24
+28,western_union,Kon Plong,1
+28,western_union,Kon Tum,27
 DAKLAK,western_union,Daklak,16
 DAKLAK,western_union,Lak,1
 DAKLAK,western_union,Krong Buk,1
 DAKLAK,western_union,Buon Ma Thuot,2
 DAKLAK,western_union,Buon Me Thuot,1
-KONTUM,western_union,Dak Ha,1
-DAKNONG,western_union,Daknong,1
-KONTUM,western_union,Kontum,1
-KONTUM,western_union,Sa Thay,1
-GIALAI,western_union,Pleiku,1
-PHUTHO,western_union,Phu Tho,85
-LANGSON,western_union,Lang Son,23
-SONLA,western_union,Son La,24
-THAINGUYEN,western_union,Thai Nguyen,63
-LANGSON,western_union,Tt Loc Binh,1
-VINHPHUC,western_union,Vinh Phuc,37
-PHUTHO,western_union,Viet Tri,1
-QUANGNINH,western_union,Quang Ninh,120
-THAINGUYEN,western_union,Phu Binh,1
-VINHPHUC,western_union,Vinh Yen,1
-BACGIANG,western_union,Bac Giang,62
-VINHPHUC,western_union,Yen Lac,1
-HOABINH,western_union,Hoa Binh,27
-HANOI,western_union,Tp Ha Noi,1
-QUANGNINH,western_union,Mong Cai,1
-HANOI,western_union,Hanoi,13
-KIENGIANG,western_union,Kien Giang,114
-HAIDUONG,western_union,Hai Duong,120
-HUNGYEN,western_union,Hung Yen,52
-QUANGNINH,western_union,Cam Pha,1
-HANAM,western_union,Ha Nam,34
-QUANGNINH,western_union,Ha Long,3
-HANAM,western_union,Duy Tien,1
-THAIBINH,western_union,Thai Binh,58
-QUANGTRI,western_union,Dong Ha,1
+28,western_union,Dak Ha,1
+41,western_union,Daknong,1
+28,western_union,Kontum,1
+28,western_union,Sa Thay,1
+30,western_union,Pleiku,1
+68,western_union,Phu Tho,85
+09,western_union,Lang Son,23
+05,western_union,Son La,24
+69,western_union,Thai Nguyen,63
+09,western_union,Tt Loc Binh,1
+70,western_union,Vinh Phuc,37
+68,western_union,Viet Tri,1
+13,western_union,Quang Ninh,120
+69,western_union,Phu Binh,1
+70,western_union,Vinh Yen,1
+54,western_union,Bac Giang,62
+70,western_union,Yen Lac,1
+14,western_union,Hoa Binh,27
+HN,western_union,Tp Ha Noi,1
+13,western_union,Mong Cai,1
+HN,western_union,Hanoi,13
+47,western_union,Kien Giang,114
+61,western_union,Hai Duong,120
+66,western_union,Hung Yen,52
+13,western_union,Cam Pha,1
+63,western_union,Ha Nam,34
+13,western_union,Ha Long,3
+63,western_union,Duy Tien,1
+20,western_union,Thai Binh,58
+25,western_union,Dong Ha,1
 UNKNOWN,western_union,Nam Dinh,1
-NAMDINH,western_union,Hai Hau,1
-QUANGBINH,western_union,Dong Hoi,2
-NGHEAN,western_union,Vinh,5
-HATINH,western_union,Xa Thach Trung,1
-ANGIANG,western_union,Chau Doc,2
-ANGIANG,western_union,Chu Phu,1
-ANGIANG,western_union,Cho Moi,2
-KIENGIANG,western_union,Rach Gia,9
-DONGTHAP,western_union,Cao Lanh,2
-DONGTHAP,western_union,Tp Cao Lanh,1
-ANGIANG,western_union,Long Xuyen,1
-DONGTHAP,western_union,Sa Dec,2
-TIENGIANG,western_union,Cai Lay,1
-VINHLONG,western_union,Vinh Long,51
-KIENGIANG,western_union,Tien Giang,1
-TIENGIANG,western_union,My Tho,6
-BENTRE,western_union,Ben Tre,63
-TIENGIANG,western_union,Go Cong,2
-HAUGIANG,western_union,Hau Giang,60
-BENTRE,western_union,Giong Trom,1
-HAUGIANG,western_union,Vi Thanh,1
-TRAVINH,western_union,Tra Vinh,42
-BACLIEU,western_union,Phuoc Long,1
-SOCTRANG,western_union,Chau Thanh,1
-LAOCAI,western_union,Lao Cai,33
-YENBAI,western_union,Yen Bai,24
-LAICHAU,western_union,Lai Chau,14
-DIENBIEN,western_union,Dien Bien,20
-KIENGIANG,western_union,Phu Quoc,1
-TUYENQUANG,western_union,Tuyen Quang,21
-HAGIANG,western_union,Ha Giang,22
-THAINGUYEN,western_union,Dai Tu Thai Nguyen,1
-BACKAN,western_union,Bac Kan,15
-CAOBANG,western_union,Cao Bang,14
+67,western_union,Hai Hau,1
+24,western_union,Dong Hoi,2
+22,western_union,Vinh,5
+23,western_union,Xa Thach Trung,1
+44,western_union,Chau Doc,2
+44,western_union,Chu Phu,1
+44,western_union,Cho Moi,2
+47,western_union,Rach Gia,9
+45,western_union,Cao Lanh,2
+45,western_union,Tp Cao Lanh,1
+44,western_union,Long Xuyen,1
+45,western_union,Sa Dec,2
+46,western_union,Cai Lay,1
+49,western_union,Vinh Long,51
+47,western_union,Tien Giang,1
+46,western_union,My Tho,6
+50,western_union,Ben Tre,63
+46,western_union,Go Cong,2
+73,western_union,Hau Giang,60
+50,western_union,Giong Trom,1
+73,western_union,Vi Thanh,1
+51,western_union,Tra Vinh,42
+55,western_union,Phuoc Long,1
+52,western_union,Chau Thanh,1
+02,western_union,Lao Cai,33
+06,western_union,Yen Bai,24
+01,western_union,Lai Chau,14
+71,western_union,Dien Bien,20
+47,western_union,Phu Quoc,1
+07,western_union,Tuyen Quang,21
+03,western_union,Ha Giang,22
+69,western_union,Dai Tu Thai Nguyen,1
+53,western_union,Bac Kan,15
+04,western_union,Cao Bang,14

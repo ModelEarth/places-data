@@ -1,7 +1,7 @@
 State,Place Name,City,Establishments
 13,ashley_furniture,Panthapath,1
 C,ashley_furniture,Dhaka,1
-DHAKA,audi,Dhaka,1
+13,audi,Dhaka,1
 UNKNOWN,bmw_group,Dhaka,2
 UNKNOWN,delifrance,Dhaka,1
 UNKNOWN,ernst_young,Dhaka,2
@@ -840,646 +840,577 @@ UNKNOWN,moneygram,NORAIL,2
 UNKNOWN,moneygram,DIGHIRPAR,1
 UNKNOWN,moneygram,PANCHAGARG,1
 UNKNOWN,moneygram,GALIBANDHA,1
-DHANMONDI,visa,DHAKA,5
-MOTIJHEEL,visa,DHAKA,2
-GULSHAN,visa,DHAKA,1
+33,visa,DHAKA,23
+56,visa,DHAKA,2
+30,visa,DHAKA,2
 UNKNOWN,visa,CHITTAGONG,149
 UNKNOWN,visa,RAJSHAHI,26
-RAJSHAHI,visa,RAJSHAHI,2
+54,visa,RAJSHAHI,2
 UNKNOWN,visa,KHULNA,52
-JESSORE,visa,KHULNA,1
-RANGPUR,visa,RAJSHAHI,2
+22,visa,KHULNA,1
+55,visa,RAJSHAHI,2
 UNKNOWN,visa,RANGPUR,8
-BOGRA,visa,RAJSHAHI,2
+03,visa,RAJSHAHI,2
 UNKNOWN,visa,BARISAL,19
-SONADANGA,visa,KHULNA,1
-FULBARIGATE,visa,KHULNA,1
-KHULNA,visa,KHULNA,1
+12,visa,KHULNA,1
+04,visa,KHULNA,1
+27,visa,KHULNA,1
 ROYALCHOTTOR,visa,KHULNA,1
 UNKNOWN,visa,DHAKA,387
-FARIDPUR,visa,DHAKA,2
-TANGAIL,visa,DHAKA,2
-DOHAR,visa,DHAKA,1
-NAWABGONJ,visa,DHAKA,1
-SAVAR,visa,DHAKA,3
+15,visa,DHAKA,2
+63,visa,DHAKA,2
+19,visa,DHAKA,4
+45,visa,DHAKA,1
+01,visa,DHAKA,3
 DEPZ,visa,DHAKA,1
-MIRPUR1,visa,DHAKA,2
-MIRPUR,visa,DHAKA,3
-MOHAMMADPUR,visa,DHAKA,4
-MIRPUR2,visa,DHAKA,1
-TAJMAHALROAD,visa,DHAKA,1
+31,visa,DHAKA,8
+09,visa,DHAKA,5
+04,visa,DHAKA,3
 SHYAMOLY,visa,DHAKA,1
 MIRPURORGINAL10,visa,DHAKA,1
-MIRPUR10,visa,DHAKA,1
-KAZIPARA,visa,DHAKA,1
+18,visa,DHAKA,3
 DHANMONDI27,visa,DHAKA,1
-ASADGATE,visa,DHAKA,1
-BARISAL,visa,BARISAL,2
-AGARGAON,visa,DHAKA,1
-DHANMONDI4A,visa,DHAKA,1
-ROKEYASHARANI,visa,DHAKA,1
-BOARDBAZAR,visa,DHAKA,1
+06,visa,BARISAL,2
+64,visa,DHAKA,1
+11,visa,DHAKA,2
 NEWMARKET,visa,DHAKA,2
-AZIMPUR,visa,DHAKA,1
 DHANMONDI6,visa,DHAKA,1
-MONIPURI,visa,DHAKA,1
 ELEPHANTROAD,visa,DHAKA,1
 KACHOKET,visa,DHAKA,1
-LALBAGH,visa,DHAKA,1
-TEJGAON,visa,DHAKA,1
+05,visa,DHAKA,2
+26,visa,DHAKA,1
 FIRMGATE,visa,DHAKA,1
 UTTARA11,visa,DHAKA,1
-PANTHOPATH,visa,DHAKA,2
-HATIRPOOL,visa,DHAKA,1
+52,visa,DHAKA,2
 KAZINAZRULISLMAVE,visa,DHAKA,1
-KARWANBAZAR,visa,DHAKA,1
 SONARGAONROAD,visa,DHAKA,1
 UTTARA7,visa,DHAKA,1
 DHAKACANTONMENT,visa,DHAKA,1
 ECBCHATTAR,visa,DHAKA,1
 CHWAKMUGHULTULLY,visa,DHAKA,1
-KERANIGONJ,visa,DHAKA,1
+40,visa,DHAKA,4
 UTTARA3,visa,DHAKA,2
 BONGSHAL,visa,DHAKA,1
 UTTARASEC7,visa,DHAKA,1
-UTTARA,visa,DHAKA,1
-MOHAKHALIAIRPORTROAD,visa,DHAKA,1
-TONGI,visa,DHAKA,1
+43,visa,DHAKA,1
+10,visa,DHAKA,2
 NAZIMUDDINROAD,visa,DHAKA,1
-MOHAKHALI,visa,DHAKA,2
+47,visa,DHAKA,2
 UTTARA4,visa,DHAKA,1
-MOHAKHALIAMTOLI,visa,DHAKA,1
 NOYATOLA,visa,DHAKA,1
-BANANI,visa,DHAKA,1
-KERANIGANJ,visa,DHAKA,1
-MYMENSINGH,visa,DHAKA,1
-MOGHBAZAR,visa,DHAKA,1
-SHEGUNBAGICHA,visa,DHAKA,1
-BANANIROAD11,visa,DHAKA,1
-SHANTINAGAR,visa,DHAKA,3
-BAILYROAD,visa,DHAKA,1
+34,visa,DHAKA,1
 BIJOYNAGAR,visa,DHAKA,1
-GAZIPUR,visa,DHAKA,1
 GULSHANTEJLINK,visa,DHAKA,1
 NORTHGULSHAN,visa,DHAKA,2
 GULSHANNORTH,visa,DHAKA,1
 JOHNSONROAD,visa,DHAKA,1
-NIKETAN,visa,DHAKA,1
 INNERCIRUCULARROAD,visa,DHAKA,1
-MALIBAG,visa,DHAKA,1
 GULSHAN2,visa,DHAKA,4
 PURANAPALTAN,visa,DHAKA,1
-DAKSHINKHAN,visa,DHAKA,1
-DILKUSHA,visa,DHAKA,1
-FAKIRAPOOL,visa,DHAKA,1
+D,visa,DHAKA,1
+58,visa,DHAKA,1
 GULSHAN1,visa,DHAKA,3
-WARI,visa,DHAKA,1
+06,visa,DHAKA,1
 NIKUNJA,visa,DHAKA,3
-KHILGAON,visa,DHAKA,1
+35,visa,DHAKA,1
 RKMISSIONROAD,visa,DHAKA,1
-BARIDHARA,visa,DHAKA,3
-RAMPURA,visa,DHAKA,2
-BARIDHARAJBLOCK,visa,DHAKA,1
-SHAHJADPUR,visa,DHAKA,1
-SHAJADPUR,visa,DHAKA,1
-PROGATISHARANI,visa,DHAKA,1
-BASHUNDHARA,visa,DHAKA,2
-BASHABO,visa,DHAKA,1
+55,visa,DHAKA,2
+62,visa,DHAKA,1
+03,visa,DHAKA,1
 KHILKETLAKECITY,visa,DHAKA,1
-FATULLAH,visa,NARAYANGANJ,1
-NARAYANGANJ,visa,NARAYANGANJ,2
-NARAYANGANJ,visa,DHAKA,2
-MADHABDI,visa,DHAKA,1
-BHAIRAB,visa,DHAKA,1
-MAIJDEE,visa,CHITTAGONG,1
-BRAHMANBARIA,visa,SYLHET,1
-NOAKHALI,visa,CHITTAGONG,1
-COMILLA,visa,CHITTAGONG,1
+51,visa,NARAYANGANJ,1
+40,visa,NARAYANGANJ,2
+46,visa,CHITTAGONG,2
+04,visa,SYLHET,1
+47,visa,CHITTAGONG,2
+08,visa,CHITTAGONG,1
 BISHWANATH,visa,SYLHET,1
-MOULVOIBAZAR,visa,SYLHET,1
-BHATIARI,visa,CHITTAGONG,1
+38,visa,SYLHET,4
+33,visa,CHITTAGONG,1
 CEPZ,visa,CHITTAGONG,1
-FENI,visa,CHITTAGONG,1
-HALISHAHAR,visa,CHITTAGONG,1
-PAHARTOLI,visa,CHITTAGONG,1
-NAZIRHAT,visa,CHITTAGONG,1
-KHULSHI,visa,CHITTAGONG,2
-HATHAZARI,visa,CHITTAGONG,1
+16,visa,CHITTAGONG,1
+29,visa,CHITTAGONG,5
+32,visa,CHITTAGONG,1
+30,visa,CHITTAGONG,2
 BONDORGATE,visa,CHITTAGONG,1
-CHITTAGONG,visa,CHITTAGONG,4
-AGRABAD,visa,CHITTAGONG,2
+10,visa,CHITTAGONG,5
 ALONKARMOOR,visa,CHITTAGONG,1
-LALKHANBAZAR,visa,CHITTAGONG,1
+04,visa,CHITTAGONG,3
 ORNIZAMROAD,visa,CHITTAGONG,1
-SUBIDBAZAR,visa,SYLHET,1
 MEHEDIBAGH,visa,CHITTAGONG,1
 JUBILEEROAD,visa,CHITTAGONG,1
-KOTOWALI,visa,CHITTAGONG,1
-PANCHLAISH,visa,CHITTAGONG,1
-MURADPUR,visa,CHITTAGONG,2
-ZINDABAZAR,visa,SYLHET,1
-SYLHETDARGAHGATE,visa,SYLHET,1
-CHOUHATTA,visa,SYLHET,1
-JAMALKHAN,visa,CHITTAGONG,2
+52,visa,CHITTAGONG,2
+21,visa,CHITTAGONG,4
+60,visa,SYLHET,1
+10,visa,SYLHET,1
 TILAGORPOINT,visa,SYLHET,1
 UNKNOWN,visa,SYLHET,30
-CHWAKBAZAR,visa,CHITTAGONG,1
-MEHDIBAG,visa,SYLHET,1
-KHATUNGONJ,visa,CHITTAGONG,1
-CHANDGAON,visa,CHITTAGONG,1
-MIRABAZAR,visa,SYLHET,1
-RAOZAN,visa,CHITTAGONG,1
+33,visa,SYLHET,1
+64,visa,CHITTAGONG,1
 FENCHUGONJ,visa,SYLHET,1
-COXSBAZAR,visa,CHITTAGONG,3
-DOHAZARI,visa,CHITTAGONG,1
-LOHAGORA,visa,CHITTAGONG,1
-BANGLADESH,western_union,Dhaka,2
-DHAKA,western_union,Narsingdi,160
-DHAKA,western_union,Narayanganj,116
-CHATTOGRAM,western_union,Chattogram,252
-DHAKA,western_union,Dhaka,2303
-SYLHET,western_union,Sylhet,266
-DHAKA,western_union,Narayangonj,237
-CHATTOGRAM,western_union,Noakhali,328
-DHAKA,western_union,Narshingdi,27
-CHATTOGRAM,western_union,Cumilla,236
-CHATTOGRAM,western_union,Cox's Bazar,34
-BARISAL,western_union,Bhola,1
-KHULNA,western_union,Bagerhat,98
-KHULNA,western_union,Khulna,265
-CHATTOGRAM,western_union,Fatikchari,5
-CHATTAGRAM,western_union,Brahmanbaria,3
-DHAKA,western_union,Shariatpur,92
-CHATTOGRAM,western_union,Rangunia,4
-CHATTOGRAM,western_union,Boalkhali,1
-BANGLADESH,western_union,Khulna,1
-KHULNA,western_union,Kushtia,46
-BARISHAL,western_union,Barguna,22
-BARISHAL,western_union,Borguna,49
-BARISHAL,western_union,Pirojpur,88
-RANGPUR,western_union,Thakurgaon,86
-MYMENSINGH,western_union,Mymensingh,125
-RAJSHAHI,western_union,Thakurgaon,7
-MYMENSINGH,western_union,Jamalpur,66
-DHAKA,western_union,Jamalpur,85
-RAJSHAHI,western_union,Joypurhat,71
-SYLHET,western_union,Sunamgonj,49
-RAJSHAHI,western_union,Naogaon,151
-MYMENSINGH,western_union,Netrokona,40
-RAJSHAHI,western_union,Bogra,228
-DHAKA,western_union,Netrokona,48
-CHATTOGRAM,western_union,Chandpur,248
-CHATTOGRAM,western_union,Chittagong,881
-KHULNA,western_union,Magura,80
-DHAKA,western_union,Munshigonj,151
-DHAKA,western_union,Munshiganj,42
-DHAKA,western_union,Sherpur,37
-MYMENSINGH,western_union,Sherpur,26
-DHAKA,western_union,Netrakona,9
-SYLHET,western_union,Moulovibazar,104
-DHAKA,western_union,Mymensingh,126
-RAJSHAHI,western_union,Chapai Nawabgonj,35
-SYLHET,western_union,Moulvibazar,86
-SYLHET,western_union,Sunamganj,11
-SYLHET,western_union,Moulvibazar.,1
-SYLHET,western_union,Moulavibazar,7
-SYLHET,western_union,Moulvi Bazar,4
-RANGPUR,western_union,Gaibandha,94
-RAJSHAHI,western_union,Rajshahi,211
-RAJSHAHI,western_union,Chapai Nawabganj,21
-SYLHET,western_union,Habiganj,48
-RAJSHAHI,western_union,Noagaon,2
-DHAKA,western_union,Kishoregonj,129
-RANGPUR,western_union,Gaibandah,2
-SYLHET,western_union,Hobigonj,109
-MYMENSINGH,western_union,Pagla,1
-SYLHET,western_union,Sunamgoanj,1
-RANGPUR,western_union,Joypurhat,1
-RANGPUR,western_union,Bogura,2
-RAJSHAHI,western_union,Chapinawabganj,1
-SYLHET,western_union,Moulvibaz,1
-RANGPUR,western_union,Nilphamari,82
-RANGPUR,western_union,Bogra,3
-RAJSHAHI,western_union,Bogura,55
-RAJSHAHI,western_union,Gaibandha,14
-RAJSHAHI,western_union,Chapainawabganj,8
-RANGPUR,western_union,Kurigram,68
-SUNAMGANJ,western_union,Sunamganj,1
-RAJSHAHI,western_union,Chapainawabgonj,7
-DHAKA,western_union,Tangail,308
-SYLHET,western_union,Habigonj,14
-MYMENSINGH,western_union,Netrakona,1
-SYLHET,western_union,Moulovi Bazar,1
-RAJSHAHI,western_union,Chapainwabganj,1
-MEMENSING,western_union,Netrokona,1
-RANGPUR,western_union,Rangpur,146
-RAJSHAHI,western_union,Naoggaon,1
-CHAPAINAWABGANJ,western_union,Chapai Nawabganj,1
-RAJSHAHI,western_union,Natore,133
-BOGURA,western_union,Bogura,2
-MYMENSINGH,western_union,Mymensing,3
-RAJSHAHI,western_union,Naogoan,1
-BARISHAL,western_union,Barishal,75
-NOAKHALI,western_union,Noakhali,1
-RAJSHAHI,western_union,Bagura,1
-MOULVIBAZAR,western_union,Sreemangal,1
-MYMENSINGH,western_union,Madarganj,1
-RANGPUR,western_union,Dinajpur,178
-BOGRA,western_union,Sariakandi,1
-RAJSHAHI,western_union,Dinajpur,24
-SYLHET,western_union,Derai,1
-NAOGAON,western_union,Naogaon,2
-RAJSHAHI,western_union,Pabna,199
-SYLHET,western_union,Moulobibazar,2
-SYLHET,western_union,Sreemangal,1
-DHAKA,western_union,Koyrabazar,1
-CHATTOGRAM,western_union,Brahmanbaria,269
-SYLHET,western_union,Shylet,1
-DHAKA,western_union,Mymensing,3
-MYMENSINGH,western_union,Mymansing,1
-MYMENSINGH,western_union,Mymanshigh,2
-CHATTOGRAM,western_union,Coxs Bazar,32
-MYMENSINGH,western_union,Mymenshingh,3
-DHAKA,western_union,Kishoreganj,81
-RAJSHAHI,western_union,Sirajgonj,136
-CHATTOGRAM,western_union,Laxmipur,130
-DHAKA,western_union,Mymenshing,3
-MYMENSINGH,western_union,Ishwarganj,1
-SYLHET,western_union,Hobiganj,4
-DHAKA,western_union,Faridpur,198
-CHATTOGRAM,western_union,Cox S Bazar,75
-MYMENSINGH,western_union,Kishorgonj,1
-MYMENSINGH,western_union,Dhanbari,1
-RAJSHAHI,western_union,Sirajganj,32
-MYMENSINGH,western_union,Tangail,5
-RAJSHAHI,western_union,Serajgonj,1
-MYMENSINGH,western_union,Nandail,1
-MYMENSINGH,western_union,Trishal,1
-DHAKA,western_union,Manikgonj,93
-HOBIGONJ,western_union,Industrial Park,1
-DHAKA,western_union,Kishorganj,3
-SYLHET,western_union,Habigang,2
-DHAKA,western_union,Kishorgonj,3
-MYMENSINGH,western_union,Kishoregonj,3
-MYMENSINGH,western_union,Kishorganj,2
-MYMENSINGH,western_union,Kishoreganj,10
-KHULNA,western_union,Kustia,104
-DHAKA,western_union,Gazipur,324
-KISHOREGANJ,western_union,Kishoreganj,2
-DHAKA,western_union,Madaripur,135
-CHATTOGRAM,western_union,Kishoreganj,1
-CHATTOGRAM,western_union,Cox`s Bazar,6
-BARISHAL,western_union,Barisal,180
-MYMENSINGH,western_union,Mymenshing,1
-RAJSHAHI,western_union,Sirajgong,2
-RAJSHAHI,western_union,Sirazgonj,1
-MYMENSINGH,western_union,Bhaluka,2
-SYLHET,western_union,Industrial Park,1
-RAJSHAHI,western_union,"Doyarampar, Lalpur",1
-DHAKA,western_union,Kishoreganj D,1
-RAJSHAHI,western_union,Natore Sadar,1
-DHAKA,western_union,Kishoregong,1
-KISHOREGANJ,western_union,Bhairab Bazar,1
-CHATTOGRAM,western_union,Rangamati,43
-MYMENSINGH,western_union,1st Floor Seed Shore Bazar,1
-DHAKA,western_union,"Alanga , Kalihati, Tangail",1
-DHAKA,western_union,"Shakipur Paurashava, Tangail",1
+11,visa,CHITTAGONG,3
+12,western_union,Dhaka,2
+13,western_union,Narsingdi,160
+13,western_union,Narayanganj,116
+10,western_union,Chattogram,253
+13,western_union,Dhaka,2303
+60,western_union,Sylhet,266
+13,western_union,Narayangonj,237
+10,western_union,Noakhali,331
+13,western_union,Narshingdi,27
+10,western_union,Cumilla,245
+10,western_union,Cox's Bazar,35
+06,western_union,Bhola,102
+27,western_union,Bagerhat,98
+27,western_union,Khulna,265
+10,western_union,Fatikchari,5
+10,western_union,Brahmanbaria,272
+13,western_union,Shariatpur,92
+10,western_union,Rangunia,4
+10,western_union,Boalkhali,1
+12,western_union,Khulna,1
+27,western_union,Kushtia,46
+06,western_union,Barguna,23
+06,western_union,Borguna,49
+06,western_union,Pirojpur,88
+55,western_union,Thakurgaon,86
+34,western_union,Mymensingh,125
+54,western_union,Thakurgaon,7
+34,western_union,Jamalpur,66
+13,western_union,Jamalpur,85
+54,western_union,Joypurhat,71
+60,western_union,Sunamgonj,49
+54,western_union,Naogaon,151
+34,western_union,Netrokona,41
+54,western_union,Bogra,228
+13,western_union,Netrokona,48
+10,western_union,Chandpur,249
+10,western_union,Chittagong,884
+27,western_union,Magura,80
+13,western_union,Munshigonj,151
+13,western_union,Munshiganj,42
+13,western_union,Sherpur,37
+34,western_union,Sherpur,26
+13,western_union,Netrakona,9
+60,western_union,Moulovibazar,104
+13,western_union,Mymensingh,126
+54,western_union,Chapai Nawabgonj,35
+60,western_union,Moulvibazar,86
+60,western_union,Sunamganj,11
+60,western_union,Moulvibazar.,1
+60,western_union,Moulavibazar,7
+60,western_union,Moulvi Bazar,4
+55,western_union,Gaibandha,94
+54,western_union,Rajshahi,211
+54,western_union,Chapai Nawabganj,21
+60,western_union,Habiganj,48
+54,western_union,Noagaon,2
+13,western_union,Kishoregonj,129
+55,western_union,Gaibandah,2
+60,western_union,Hobigonj,109
+34,western_union,Pagla,1
+60,western_union,Sunamgoanj,1
+55,western_union,Joypurhat,1
+55,western_union,Bogura,2
+54,western_union,Chapinawabganj,1
+60,western_union,Moulvibaz,1
+55,western_union,Nilphamari,82
+55,western_union,Bogra,3
+54,western_union,Bogura,55
+54,western_union,Gaibandha,14
+54,western_union,Chapainawabganj,8
+55,western_union,Kurigram,68
+61,western_union,Sunamganj,1
+54,western_union,Chapainawabgonj,7
+13,western_union,Tangail,308
+60,western_union,Habigonj,14
+34,western_union,Netrakona,1
+60,western_union,Moulovi Bazar,1
+54,western_union,Chapainwabganj,1
+55,western_union,Rangpur,146
+54,western_union,Naoggaon,1
+45,western_union,Chapai Nawabganj,1
+54,western_union,Natore,133
+03,western_union,Bogura,2
+34,western_union,Mymensing,3
+54,western_union,Naogoan,1
+06,western_union,Barishal,75
+47,western_union,Noakhali,1
+54,western_union,Bagura,1
+38,western_union,Sreemangal,1
+34,western_union,Madarganj,1
+55,western_union,Dinajpur,178
+03,western_union,Sariakandi,1
+54,western_union,Dinajpur,24
+60,western_union,Derai,1
+48,western_union,Naogaon,2
+54,western_union,Pabna,199
+60,western_union,Moulobibazar,2
+60,western_union,Sreemangal,1
+13,western_union,Koyrabazar,1
+60,western_union,Shylet,1
+13,western_union,Mymensing,3
+34,western_union,Mymansing,1
+34,western_union,Mymanshigh,2
+10,western_union,Coxs Bazar,33
+34,western_union,Mymenshingh,3
+13,western_union,Kishoreganj,81
+54,western_union,Sirajgonj,136
+10,western_union,Laxmipur,132
+13,western_union,Mymenshing,3
+34,western_union,Ishwarganj,1
+60,western_union,Hobiganj,4
+13,western_union,Faridpur,198
+10,western_union,Cox S Bazar,76
+34,western_union,Kishorgonj,1
+34,western_union,Dhanbari,1
+54,western_union,Sirajganj,32
+34,western_union,Tangail,5
+54,western_union,Serajgonj,1
+34,western_union,Nandail,1
+34,western_union,Trishal,1
+13,western_union,Manikgonj,93
+20,western_union,Industrial Park,1
+13,western_union,Kishorganj,3
+60,western_union,Habigang,2
+13,western_union,Kishorgonj,3
+34,western_union,Kishoregonj,3
+34,western_union,Kishorganj,2
+34,western_union,Kishoreganj,10
+27,western_union,Kustia,104
+13,western_union,Gazipur,324
+26,western_union,Kishoreganj,2
+13,western_union,Madaripur,135
+10,western_union,Kishoreganj,1
+10,western_union,Cox`s Bazar,6
+06,western_union,Barisal,181
+34,western_union,Mymenshing,1
+54,western_union,Sirajgong,2
+54,western_union,Sirazgonj,1
+34,western_union,Bhaluka,2
+60,western_union,Industrial Park,1
+54,western_union,"Doyarampar, Lalpur",1
+13,western_union,Kishoreganj D,1
+54,western_union,Natore Sadar,1
+13,western_union,Kishoregong,1
+26,western_union,Bhairab Bazar,1
+10,western_union,Rangamati,43
+34,western_union,1st Floor Seed Shore Bazar,1
+13,western_union,"Alanga , Kalihati, Tangail",1
+13,western_union,"Shakipur Paurashava, Tangail",1
 UNKNOWN,western_union,Kishoreganj,1
-DHAKA,western_union,Norsingdi,48
-BARISHAL,western_union,Mymensingh,1
-CHATTOGRAM,western_union,Khagrachari,38
-RAJSHAHI,western_union,Chatmohor,1
-CHATTOGRAM,western_union,Khagrachhari,2
-CHATTOGRAM,western_union,Bandarban,31
-CHATTOGRAM,western_union,"Sarail, Brahmanbaria",1
-DHAKA,western_union,Bangladesh,1
-CHATTOGRAM,western_union,Khagrachori,5
-CHATTOGRAM,western_union,Comilla,407
-KHULNA,western_union,Meherpur,62
-DHAKA,western_union,Gajipur,9
-DHAKA,western_union,Bhairab,1
-CHATTOGRAM,western_union,Feni,229
-KHULNA,western_union,Narail,58
-DHAKA,western_union,Sreepur,1
-CHATTOGRAM,western_union,Brahmonbaria,2
-KHULNA,western_union,Jashore,36
-DHAKA,western_union,Brahmanbaria,2
-CHATTOGRAM,western_union,Cox Sbazar,3
-RAJSHAHI,western_union,Iswardi,1
-DHAKA,western_union,Hatirdia,1
-KHULNA,western_union,Bheramara,1
-CHITTAGONJ,western_union,Khagrachari,1
-DHAKA,western_union,Gopalgonj,85
-CHATTOGRAM,western_union,Chuadanga,1
-DHAKA,western_union,Narsinghdi,3
-DHAKA,western_union,Norshingdi,2
-KHULNA,western_union,Chuadanga,98
-CHATTOGRAM,western_union,Ashugonj,1
-CHATTOGRAM,western_union,Ukhiya,1
-CHATTOGRAM,western_union,Bandorban,4
-RAJSHAHI,western_union,"1345/1, Abdul Hamid Road",1
-CHITTAGONJ,western_union,Bandarban,1
-RANGPUR,western_union,Pabna,1
-DHAKA,western_union,Narsingdhi,2
-DHAKA,western_union,Narshindi,2
-DHAKA,western_union,Kaliakoir,2
-CHATTOGRAM,western_union,Coxsbazar,1
-NARSINGDI,western_union,Narsingdi,5
-DHAKA,western_union,Norshindi,3
-DHAKA,western_union,Gazipur City Corp,1
-NARSINGDE,western_union,Panchdona,1
-DHAKA,western_union,Joydebpur,1
-RANGPUR,western_union,Thakurgoan,2
-DHAKA,western_union,Narsingd,1
-KUSTIA,western_union,Kustia,1
-DHAKA,western_union,"Kouchakuri, Mouchak",1
-DHAKA,western_union,Narsingdi Paurashava,1
-DHAKA,western_union,Konabari,1
-KHULNA,western_union,Khustia,1
-KHULNA,western_union,Kusthia,1
-KHULNA,western_union,Jhenaidah,109
-CHATTOGRAM,western_union,Noahkhali,3
-CHATTOGRAM,western_union,Chattagram,5
-CHITTAGONG,western_union,Coxs Bazar,1
-DHAKA,western_union,Ashulia,2
-DHAKA,western_union,Vatara,1
-DHAKA,western_union,Kaliganj,1
-CHATTOGRAM,western_union,Cox Bazar,1
-CHATTOGRAM,western_union,Chakaria,1
+13,western_union,Norsingdi,48
+06,western_union,Mymensingh,1
+10,western_union,Khagrachari,40
+54,western_union,Chatmohor,1
+10,western_union,Khagrachhari,2
+10,western_union,Bandarban,32
+10,western_union,"Sarail, Brahmanbaria",1
+13,western_union,Bangladesh,1
+10,western_union,Khagrachori,5
+10,western_union,Comilla,407
+27,western_union,Meherpur,62
+13,western_union,Gajipur,9
+13,western_union,Bhairab,1
+10,western_union,Feni,230
+27,western_union,Narail,58
+13,western_union,Sreepur,1
+10,western_union,Brahmonbaria,2
+27,western_union,Jashore,36
+13,western_union,Brahmanbaria,2
+10,western_union,Cox Sbazar,3
+54,western_union,Iswardi,1
+13,western_union,Hatirdia,1
+27,western_union,Bheramara,1
+13,western_union,Gopalgonj,85
+10,western_union,Chuadanga,1
+13,western_union,Narsinghdi,3
+13,western_union,Norshingdi,2
+27,western_union,Chuadanga,98
+10,western_union,Ashugonj,1
+10,western_union,Ukhiya,1
+10,western_union,Bandorban,4
+54,western_union,"1345/1, Abdul Hamid Road",1
+55,western_union,Pabna,1
+13,western_union,Narsingdhi,2
+13,western_union,Narshindi,2
+13,western_union,Kaliakoir,2
+10,western_union,Coxsbazar,1
+34,western_union,Narsingdi,5
+13,western_union,Norshindi,3
+13,western_union,Gazipur City Corp,1
+34,western_union,Panchdona,1
+13,western_union,Joydebpur,1
+55,western_union,Thakurgoan,2
+13,western_union,Narsingd,1
+30,western_union,Kustia,1
+13,western_union,"Kouchakuri, Mouchak",1
+13,western_union,Narsingdi Paurashava,1
+13,western_union,Konabari,1
+27,western_union,Khustia,1
+27,western_union,Kusthia,1
+27,western_union,Jhenaidah,109
+10,western_union,Noahkhali,3
+10,western_union,Chattagram,6
+13,western_union,Ashulia,2
+13,western_union,Vatara,1
+13,western_union,Kaliganj,1
+10,western_union,Cox Bazar,1
+10,western_union,Chakaria,1
 UNKNOWN,western_union,Gazippur,1
-CHATTAGRAM,western_union,Cox S Bazar,1
-BARISHAL,western_union,Potuakhali,2
-DHAKA,western_union,Manikganj,43
-DHAKA,western_union,Saturia,1
-CHATTOGRAM,western_union,Chittangong,2
-DHAKA,western_union,Galimpur College Rd,1
-CHATTOGRAM,western_union,Coxbazar,3
-DHAKA,western_union,Jamgora,1
-KHULNA,western_union,Jessore,191
-DHAKA,western_union,Savar,10
-DHAKA,western_union,Madhabdi,1
-COXBAZAR,western_union,Coxbazar,2
-DHAKA,western_union,Tongi,3
-CHATTOGRAM,western_union,Main Road,1
-CHATTOGRAM,western_union,Cox's Bazaar,1
-DHAKA,western_union,Narsingdi Sadar,1
-CHITTAGONG,western_union,Chittagong,3
-DHAKA,western_union,Sharitpur,1
-RAJSHAHI,western_union,Chuadanga,1
-CHATTOGRAM,western_union,Satkania,1
-DHAKA,western_union,Rajbari,96
-CHATTAGRAM,western_union,Khagrachari,1
-CHATTOGRAM,western_union,"Chandanaish,",1
-BARISHAL,western_union,Jhalokhati,1
-CHATTAGRAM,western_union,Cox's Bazar,1
-CHATTOGRAM,western_union,Patiya,2
-DHAKA,western_union,Rupganj,1
-DHAKA,western_union,Uttara,4
-CHATTOGRAM,western_union,Thanar Moor,2
-CHATTOGRAM,western_union,Chandanaish,1
-DHAKA,western_union,Dokkhin Khan,1
-CHATTOGRAM,western_union,Natunhat,2
-DHAKA,western_union,Araihazar,1
-CHATTAGRAM,western_union,Cumilla,6
-KHULNA,western_union,Jhinaidah,3
-RANGPUR,western_union,Chuadanga,2
-CHATTOGRAM,western_union,"Burichang, Comilla",1
-DHAKA,western_union,Dhaha,1
-BARISHAL,western_union,Cox's Bazar,1
-DHAKA,western_union,Boalkhali,1
-KHULNA,western_union,Jhenaidha,1
-KHULNA,western_union,Satkhira,122
-CHATTOGRAM,western_union,Pekua,1
-NATORE,western_union,Natore,2
-CHATTOGRAM,western_union,Chittagang,1
-DHAKA,western_union,Patuatuli,1
-DHAKA,western_union,Pangsha,1
-DHAKA,western_union,Shibaloy,1
-RAJSHAHI,western_union,Rangpur,28
-DHAKA,western_union,Gulshan,1
-CHITTAGANG,western_union,Cumilla,1
-CUMILLA,western_union,Dhorkora,1
-CHITTAGONG,western_union,Cumilla,2
-DHAKA,western_union,Kafrul,1
-CHATTOGRAM,western_union,Chattogram C,1
-CUMILLA,western_union,College Road,1
-DHAKA,western_union,Mirpur,2
-CHATTOGRAM,western_union,Ctg,1
-CHATTOGRAM,western_union,Porsuram,1
-DHAKA,western_union,Dhake,1
-BARISHAL,western_union,Jhenaidah,4
-DHAKA,western_union,"Banasree, Dhaka",1
-DHAKA,western_union,Savar Dhaka,1
-DHAKA,western_union,Mohammadpur,1
+06,western_union,Potuakhali,2
+13,western_union,Manikganj,43
+13,western_union,Saturia,1
+10,western_union,Chittangong,2
+13,western_union,Galimpur College Rd,1
+10,western_union,Coxbazar,3
+13,western_union,Jamgora,1
+27,western_union,Jessore,191
+13,western_union,Savar,10
+13,western_union,Madhabdi,1
+11,western_union,Coxbazar,2
+13,western_union,Tongi,3
+10,western_union,Main Road,1
+10,western_union,Cox's Bazaar,1
+13,western_union,Narsingdi Sadar,1
+13,western_union,Sharitpur,1
+54,western_union,Chuadanga,1
+10,western_union,Satkania,1
+13,western_union,Rajbari,96
+10,western_union,"Chandanaish,",1
+06,western_union,Jhalokhati,1
+10,western_union,Patiya,2
+13,western_union,Rupganj,1
+13,western_union,Uttara,4
+10,western_union,Thanar Moor,2
+10,western_union,Chandanaish,1
+13,western_union,Dokkhin Khan,1
+10,western_union,Natunhat,2
+13,western_union,Araihazar,1
+27,western_union,Jhinaidah,3
+55,western_union,Chuadanga,2
+10,western_union,"Burichang, Comilla",1
+13,western_union,Dhaha,1
+06,western_union,Cox's Bazar,1
+13,western_union,Boalkhali,1
+27,western_union,Jhenaidha,1
+27,western_union,Satkhira,122
+10,western_union,Pekua,1
+44,western_union,Natore,2
+10,western_union,Chittagang,1
+13,western_union,Patuatuli,1
+13,western_union,Pangsha,1
+13,western_union,Shibaloy,1
+54,western_union,Rangpur,28
+13,western_union,Gulshan,1
+08,western_union,Dhorkora,1
+13,western_union,Kafrul,1
+10,western_union,Chattogram C,1
+08,western_union,College Road,1
+13,western_union,Mirpur,2
+10,western_union,Ctg,1
+10,western_union,Porsuram,1
+13,western_union,Dhake,1
+06,western_union,Jhenaidah,4
+13,western_union,"Banasree, Dhaka",1
+13,western_union,Savar Dhaka,1
+13,western_union,Mohammadpur,1
 UNKNOWN,western_union,Dhaka,1
-DHAKA,western_union,Hazipara,1
-DHAKA,western_union,"Word 33, Dhaka North City",1
-CHATTOGRAM,western_union,Chittagonj,2
-DHAKA,western_union,Dhanmondi,1
-CHATTOGRAM,western_union,Chandgaon,1
-CHATTOGRAM,western_union,Chittogong,1
-CHATTOGRAM,western_union,Karnaphuli,1
-CHATTOGRAM,western_union,Hathazari,1
-CHATTOGRAM,western_union,Anowara,2
-CHATTOGRAM,western_union,Bayzid Bostami,2
-BARISHAL,western_union,Bhola,101
-DHAKA,western_union,Nawabpur,1
-SYLHET,western_union,Pouro Point 2 Nd Floor,1
-DHAKA,western_union,Hazaribagh,1
-CHATTOGRAM,western_union,Kotwali,1
-CHATTOGRAM,western_union,Joragonj Bazar,1
-CHATTOGRAM,western_union,Chawkbazar,1
-DHAKA,western_union,Demra,1
-CHATTAGRAM,western_union,Chattagram,1
-DHAKA,western_union,Narayengonj,1
-DHAKA,western_union,Zigatola,1
-DHAKA,western_union,Keranigonj,7
-KHULNA,western_union,Jhenidah,3
-CHATTOGRAM,western_union,Panchlaish,1
-CHATTOGRAM,western_union,Banskhali,1
-RAJBARI,western_union,Rajbari,2
-DHAKA,western_union,Chawkbazar,1
-CHATTOGRAM,western_union,Raipur,1
-DHAKA,western_union,Chattogram,1
-DHAKA,western_union,Comilla,1
-DHAKA,western_union,Keraniganj,2
-CHATTOGRAM,western_union,Chottagram,1
-DHAKA,western_union,"Keranigonj,dhaka",1
-CHATTOGRAM,western_union,"6, Agrabad C/a",1
-DHAKA,western_union,Narayangong,1
-CHATTOGRAM,western_union,"Halishahar Housing Estate, Ctg",1
-CHITTAGONG,western_union,Chattogram,1
-CHATTOGRAM,western_union,Bagmara Bazar,1
-CHATTOGRAM,western_union,Chottogram,1
-CHATTOGRAM,western_union,Chittatong,1
-CUMILLA,western_union,Cumilla,4
-CHATTOGRAM,western_union,Sitakunda,2
-CHATTOGRAM,western_union,Bagmara,1
-DHAKA,western_union,Sreenagar,1
-DHAKA,western_union,Sholla,1
-CHATTOGRAM,western_union,Baraiyarhat,1
-DHAKA,western_union,Nawabgonj,3
-CHATTOGRAM,western_union,Laskarhat,1
-KHULNA,western_union,Jhikargasa Sadar,1
-NARAYANGONJ,western_union,Narayangonj,1
-DHAKA,western_union,Tangi,1
-PIROJPUR,western_union,Pirojpur,2
-CHATTOGRAM,western_union,Mirsarai,1
-DHAKA,western_union,Gopalganj,25
+13,western_union,Hazipara,1
+13,western_union,"Word 33, Dhaka North City",1
+10,western_union,Chittagonj,2
+13,western_union,Dhanmondi,1
+10,western_union,Chandgaon,1
+10,western_union,Chittogong,1
+10,western_union,Karnaphuli,1
+10,western_union,Hathazari,1
+10,western_union,Anowara,2
+10,western_union,Bayzid Bostami,2
+13,western_union,Nawabpur,1
+60,western_union,Pouro Point 2 Nd Floor,1
+13,western_union,Hazaribagh,1
+10,western_union,Kotwali,1
+10,western_union,Joragonj Bazar,1
+10,western_union,Chawkbazar,1
+13,western_union,Demra,1
+13,western_union,Narayengonj,1
+13,western_union,Zigatola,1
+13,western_union,Keranigonj,7
+27,western_union,Jhenidah,3
+10,western_union,Panchlaish,1
+10,western_union,Banskhali,1
+53,western_union,Rajbari,2
+13,western_union,Chawkbazar,1
+10,western_union,Raipur,1
+13,western_union,Chattogram,1
+13,western_union,Comilla,1
+13,western_union,Keraniganj,2
+10,western_union,Chottagram,1
+13,western_union,"Keranigonj,dhaka",1
+10,western_union,"6, Agrabad C/a",1
+13,western_union,Narayangong,1
+10,western_union,"Halishahar Housing Estate, Ctg",1
+10,western_union,Bagmara Bazar,1
+10,western_union,Chottogram,1
+10,western_union,Chittatong,1
+08,western_union,Cumilla,4
+10,western_union,Sitakunda,2
+10,western_union,Bagmara,1
+13,western_union,Sreenagar,1
+13,western_union,Sholla,1
+10,western_union,Baraiyarhat,1
+13,western_union,Nawabgonj,3
+10,western_union,Laskarhat,1
+27,western_union,Jhikargasa Sadar,1
+40,western_union,Narayangonj,1
+13,western_union,Tangi,1
+50,western_union,Pirojpur,2
+10,western_union,Mirsarai,1
+13,western_union,Gopalganj,25
 UNKNOWN,western_union,Narayanganj,1
-NARAYANGAN,western_union,Narayangan,1
-CHATTOGRAM,western_union,Mirsharai,2
-DHAKA,western_union,Naraynganj,1
-KHULNA,western_union,Jhenaidaha,3
-CHATTOGRAM,western_union,Laksham,2
-DHAKA,western_union,Sirajdikhan,1
-DHAKA,western_union,Munsiganj,3
-FENI,western_union,Feni,2
-BARISHAL,western_union,Rajbari,1
-CHATTOGRAM,western_union,Boro Darogar Hat,1
-DHAKA,western_union,Fatulla,1
-DHAKA,western_union,Nababganj,1
-DHAKA,western_union,Nawabganj,1
-CHITTAGONG,western_union,Mirsharai,1
-DHAKA,western_union,Bandura,1
-CHATTOGRAM,western_union,Laksam,1
-DHAKA,western_union,Cumilla,1
-DHAKA,western_union,"1st Floor, Sadar Road, Munshi",1
-CHITTAGANG,western_union,Laksam Road,1
-DHAKA,western_union,Dohar,1
-KHULNA,western_union,Kaliganj,1
-CHATTAGRAM,western_union,Feni,1
-CHATTOGRAM,western_union,Chadpur,1
-BARISHAL,western_union,Faridpur,3
-DHAKA,western_union,Meghula,1
-KHULNA,western_union,Faridpur,1
-CHATTOGRAM,western_union,Sonagazi,1
-DHAKA,western_union,Mushigonj,1
-CHATTOGRAM,western_union,Shahrasti,1
-DHAKA,western_union,Senbagh,1
-NOAKHALI,western_union,Chatarpaiya,1
-BARISHAL,western_union,Noakhali,2
-DHAKA,western_union,Louhajang,1
-CHATTOGRAM,western_union,Matlab,1
-CHANDPUR,western_union,Nayergaon,1
-CHATTOGRAM,western_union,Lakshmipur,28
-CHATTOGRAM,western_union,Hajiganj,1
-JASHORE,western_union,Chowgacha,1
-BARISHAL,western_union,Magura,1
-KHULNA,western_union,Mohammadpur,1
-CHATTOGRAM,western_union,Lokkhipur,1
-KHULNA,western_union,Benapole,1
-CHATTOGRAM,western_union,Chandraganj,1
-JASHORE,western_union,Jashore,1
-CHATTOGRAM,western_union,Noahkahli,1
-CHATTOGRAM,western_union,Noyakhali,1
-CHATTOGRAM,western_union,Chndpur,1
-CHATTAGRAM,western_union,Laxmipur,2
-CHATTOGRAM,western_union,Sonaimuri,1
-BARISHAL,western_union,Madaripur,4
-DHAKA,western_union,Farodpur,1
-DHAKA,western_union,"Bhanga Pourashava, Faridpur",1
-CHATTOGRAM,western_union,Choumuhony,1
-DHAKA,western_union,Shoriotpur,16
-CHITTAGANG,western_union,Maijdee,1
-CHATTOGRAM,western_union,Laxipur,1
-CHITTAGONJ,western_union,Noakhali,1
-DHAKA,western_union,Shariyatpur,1
-DHAKA,western_union,Chandpur,1
-CHATTOGRAM,western_union,Ramganj Pourashava,1
-CHATTOGRAM,western_union,Maijdee Court,1
-KHULNA,western_union,Jeshore,1
-CHATTAGRAM,western_union,Noakhali,2
-NOAKHALI,western_union,Maizdee,1
-DHAKA,western_union,Faridpur D,1
-DHAKA,western_union,Bhedergonj,1
-CHATTOGRAM,western_union,Chayani,1
-LAXMIPUR,western_union,Chayani Bazar,1
-LAXMIPUR,western_union,Laxmipur,1
-DHAKA,western_union,Shariotpur,2
-DHAKA,western_union,Gopalgoanj,1
-BARISHAL,western_union,Jhalakati,3
-BARISHAL,western_union,Gopalgonj,1
-CHATTOGRAM,western_union,Lakshipur,1
-CHATTOGRAM,western_union,Raipura Lakshmipur,1
-DHAKA,western_union,"Bhedergonj, Shariatpur",1
-KHULNA,western_union,Norail,8
-BARISHAL,western_union,Shariatpur,4
-DHAKA,western_union,Gopajlgan,1
-DHAKA,western_union,Shoriyatpur,1
-KHULNA,western_union,Gopalganj,1
-DHAKA,western_union,Sariatpur,1
-CHATTOGRAM,western_union,Luxmipur,1
-KHULNA,western_union,Jassore,1
-DHAKA,western_union,Madarpur,1
-LAKSHMIPUR,western_union,Lakshmipur,1
-KHULNA,western_union,"Kalaroa, Satkhira",1
-KHULNA,western_union,Lohagara,1
-BAGERHAT,western_union,Bagerhat,6
-SATKHIRA,western_union,Satkhira,2
-CHATTAGRAM,western_union,Chandpur,1
-CHATTOGRAM,western_union,Subarnachar,1
-BARISHAL,western_union,Patuakhali,133
-KHULNA,western_union,Fultala,1
-KHULNA,western_union,Noapara,1
-KHULNA,western_union,Satkhria,1
-BARISAL,western_union,Barisal,1
-KHULNA,western_union,Daulatpur,1
-DHAKA,western_union,Bhola,1
-RAJSHAHI,western_union,Khulna,1
-KHULNA,western_union,Kapilmuni,1
-KHULNA,western_union,Bagherhat,3
-KHUILNA,western_union,Kapilmuni,1
-BARISHAL,western_union,Parishad Bhaban Lashkarpur,1
-KHULNA,western_union,Barisal,1
-BARISHAL,western_union,Jhalokati,34
-BARISHAL,western_union,Jhalokathi,17
-BARISHAL,western_union,Jhalakathi,5
-BARISHAL,western_union,Jhalakhathi,1
-CHATTOGRAM,western_union,Chittagaong,1
-BARISHAL,western_union,Jhalokathi Sadar,1
-KHULNA,western_union,Jhalakati,1
-PATUAKHALI,western_union,Patuakhali,1
-KHULNA,western_union,Morelgonj,1
-BARISHAL,western_union,Pirozpur,1
-BARISAL,western_union,Jhalakathi,1
-BARISHAL,western_union,Kalapara,1
-BARISAL,western_union,Barguna,1
-MYMENSINGH,western_union,Nterokona,1
-DHAKA,western_union,Sunamgonj,1
+40,western_union,Narayangan,1
+10,western_union,Mirsharai,3
+13,western_union,Naraynganj,1
+27,western_union,Jhenaidaha,3
+10,western_union,Laksham,2
+13,western_union,Sirajdikhan,1
+13,western_union,Munsiganj,3
+16,western_union,Feni,2
+06,western_union,Rajbari,1
+10,western_union,Boro Darogar Hat,1
+13,western_union,Fatulla,1
+13,western_union,Nababganj,1
+13,western_union,Nawabganj,1
+13,western_union,Bandura,1
+10,western_union,Laksam,1
+13,western_union,Cumilla,1
+13,western_union,"1st Floor, Sadar Road, Munshi",1
+10,western_union,Laksam Road,1
+13,western_union,Dohar,1
+27,western_union,Kaliganj,1
+10,western_union,Chadpur,1
+06,western_union,Faridpur,3
+13,western_union,Meghula,1
+27,western_union,Faridpur,1
+10,western_union,Sonagazi,1
+13,western_union,Mushigonj,1
+10,western_union,Shahrasti,1
+13,western_union,Senbagh,1
+47,western_union,Chatarpaiya,1
+06,western_union,Noakhali,2
+13,western_union,Louhajang,1
+10,western_union,Matlab,1
+09,western_union,Nayergaon,1
+10,western_union,Lakshmipur,28
+10,western_union,Hajiganj,1
+22,western_union,Chowgacha,1
+06,western_union,Magura,1
+27,western_union,Mohammadpur,1
+10,western_union,Lokkhipur,1
+27,western_union,Benapole,1
+10,western_union,Chandraganj,1
+22,western_union,Jashore,1
+10,western_union,Noahkahli,1
+10,western_union,Noyakhali,1
+10,western_union,Chndpur,1
+10,western_union,Sonaimuri,1
+06,western_union,Madaripur,4
+13,western_union,Farodpur,1
+13,western_union,"Bhanga Pourashava, Faridpur",1
+10,western_union,Choumuhony,1
+13,western_union,Shoriotpur,16
+10,western_union,Maijdee,1
+10,western_union,Laxipur,1
+13,western_union,Shariyatpur,1
+13,western_union,Chandpur,1
+10,western_union,Ramganj Pourashava,1
+10,western_union,Maijdee Court,1
+27,western_union,Jeshore,1
+47,western_union,Maizdee,1
+13,western_union,Faridpur D,1
+13,western_union,Bhedergonj,1
+10,western_union,Chayani,1
+18,western_union,Chayani Bazar,1
+18,western_union,Laxmipur,1
+13,western_union,Shariotpur,2
+13,western_union,Gopalgoanj,1
+06,western_union,Jhalakati,3
+06,western_union,Gopalgonj,1
+10,western_union,Lakshipur,1
+10,western_union,Raipura Lakshmipur,1
+13,western_union,"Bhedergonj, Shariatpur",1
+27,western_union,Norail,8
+06,western_union,Shariatpur,4
+13,western_union,Gopajlgan,1
+13,western_union,Shoriyatpur,1
+27,western_union,Gopalganj,1
+13,western_union,Sariatpur,1
+10,western_union,Luxmipur,1
+27,western_union,Jassore,1
+13,western_union,Madarpur,1
+31,western_union,Lakshmipur,1
+27,western_union,"Kalaroa, Satkhira",1
+27,western_union,Lohagara,1
+05,western_union,Bagerhat,6
+58,western_union,Satkhira,2
+10,western_union,Subarnachar,1
+06,western_union,Patuakhali,133
+27,western_union,Fultala,1
+27,western_union,Noapara,1
+27,western_union,Satkhria,1
+27,western_union,Daulatpur,1
+13,western_union,Bhola,1
+54,western_union,Khulna,1
+27,western_union,Kapilmuni,2
+27,western_union,Bagherhat,3
+06,western_union,Parishad Bhaban Lashkarpur,1
+27,western_union,Barisal,1
+06,western_union,Jhalokati,34
+06,western_union,Jhalokathi,17
+06,western_union,Jhalakathi,6
+06,western_union,Jhalakhathi,1
+10,western_union,Chittagaong,1
+06,western_union,Jhalokathi Sadar,1
+27,western_union,Jhalakati,1
+51,western_union,Patuakhali,1
+27,western_union,Morelgonj,1
+06,western_union,Pirozpur,1
+06,western_union,Kalapara,1
+34,western_union,Nterokona,1
+13,western_union,Sunamgonj,1
 UNKNOWN,western_union,Jamalpur,1
-GAIBANDHA,western_union,Gaibandha,2
-RANGPUR,western_union,Birampur,1
-RANGPUR,western_union,"Birampur Pourasova, Dinajpur",1
-RANGPUR,western_union,Sayedpur,1
-RANGPUR,western_union,Rangpur  Mithapukur,2
-RANGPUR,western_union,Gaibanda,1
-RANGPUR,western_union,Panchagar,33
-RANGPUR,western_union,Dinazpur,1
-THAKURGAON,western_union,Thakurgaon,1
-DINAJPUR,western_union,Chirirbandar,2
-RAJSHAHI,western_union,Panchagarh,10
-RANGPUR,western_union,Lalmonirhat,59
-RANGPUR,western_union,Birganj,1
-CHATTOGRAM,western_union,Dinajpur,1
-RAJSHAHI,western_union,Nilphamari,24
+19,western_union,Gaibandha,2
+55,western_union,Birampur,1
+55,western_union,"Birampur Pourasova, Dinajpur",1
+55,western_union,Sayedpur,1
+55,western_union,Rangpur  Mithapukur,2
+55,western_union,Gaibanda,1
+55,western_union,Panchagar,33
+55,western_union,Dinazpur,1
+64,western_union,Thakurgaon,1
+14,western_union,Chirirbandar,2
+54,western_union,Panchagarh,10
+55,western_union,Lalmonirhat,59
+55,western_union,Birganj,1
+10,western_union,Dinajpur,1
+54,western_union,Nilphamari,24
 UNKNOWN,western_union,Takurgaon,1
-RANGPUR,western_union,Thakurgaoun,1
-RANGPUR,western_union,Nilphamari Sadar,1
-DINAJPUR,western_union,Dinajpur,1
-RAJSHAHI,western_union,Panchagar,3
-RANGPUR,western_union,Rangpur Sadar,1
-RAJSHAHI,western_union,Kurigram,10
-RANGPUR,western_union,Panchagarh,12
-RANGPUR,western_union,Panchogar,1
-RAJSHAHI,western_union,Lalmonirhat,10
-KURIGRAM,western_union,Kurigram,1
-CUMILLA,western_union,Elliotganj,1
-SYLHET,western_union,Kotwali,1
-SYLHET,western_union,Sylet,2
-SYLHET,western_union,Gotatikor,1
-SYLHET,western_union,Guainghat,1
-CHATTOGRAM,western_union,Alanker Moor,1
-SYLHET,western_union,Fenchugonj,2
-SYLHET,western_union,Golapgonj,1
-SYLHET,western_union,Beanibazar,1
+55,western_union,Thakurgaoun,1
+55,western_union,Nilphamari Sadar,1
+14,western_union,Dinajpur,1
+54,western_union,Panchagar,3
+55,western_union,Rangpur Sadar,1
+54,western_union,Kurigram,10
+55,western_union,Panchagarh,12
+55,western_union,Panchogar,1
+54,western_union,Lalmonirhat,10
+28,western_union,Kurigram,1
+08,western_union,Elliotganj,1
+60,western_union,Kotwali,1
+60,western_union,Sylet,2
+60,western_union,Gotatikor,1
+60,western_union,Guainghat,1
+10,western_union,Alanker Moor,1
+60,western_union,Fenchugonj,2
+60,western_union,Golapgonj,1
+60,western_union,Beanibazar,1

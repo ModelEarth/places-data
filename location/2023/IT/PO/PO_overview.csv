@@ -1,5 +1,11 @@
 City,Place Name,Zipcode,Name
 Montemurlo,arcaplanet_it,,unknown,Arcaplanet
+Ori Al Serio,avis,,unknown,Avis Italy Ori Al Serio Airport
+Caselle Torinese,avis,,unknown,Avis Italy Caselle Torinese Airport
+Verona,avis,,unknown,Avis Italy Verona Airport
+Prato,avis,,unknown,Avis Italy Prato
+Reggio Calbria,avis,,unknown,Avis Italy Reggio Calbria Airport
+"Catania, Sicily",avis,,unknown,"Avis Italy Catania, Sicily Airport"
 PRATO,bmw_group,,unknown,BIRINDELLI AUTO SRL
 unknown,conad_it,VIA ROMA SNC 59100 PRATO,unknown,Conad
 unknown,conad_it,VIA GIUSEPPE CATANI 28/B 59100 PRATO,unknown,Conad Superstore
@@ -21,6 +27,20 @@ PRATO,q8_italia,,unknown,Q8
 POGGIO A CAIANO,q8_italia,,unknown,Q8
 Prato,shell,,unknown,Prato
 unknown,skoda,,unknown,LUPI AUTO S.P.A.
+Ca' Tiepolo,tigota_it,,unknown,Tigotà
+Prato,tigota_it,,unknown,Tigotà
+Portogruaro,tigota_it,,unknown,Tigotà
+San Giovanni Lupatoto,tigota_it,,unknown,Tigotà
+Porto San Giorgio,tigota_it,,unknown,Tigotà
+Casale Monferrato,tigota_it,,unknown,Tigotà
+Castelletto sopra Ticino,tigota_it,,unknown,Tigotà
+Rovato,tigota_it,,unknown,Tigotà
+Paratico,tigota_it,,unknown,Tigotà
+Mantova,tigota_it,,unknown,Tigotà
+Grado,tigota_it,,unknown,Tigotà
+Portomaggiore,tigota_it,,unknown,Tigotà
+Villa Raspa,tigota_it,,unknown,Tigotà
+Pratola Peligna,tigota_it,,unknown,Tigotà
 MONTEMURLO,visa,,unknown,unknown
 SALERNO,visa,,unknown,unknown
 COMEANA,visa,,unknown,unknown
@@ -40,4 +60,9 @@ VERNIO,visa,,unknown,unknown
 OZZANO DELL'EMILIA,visa,,unknown,unknown
 BOLOGNA,visa,,unknown,unknown
 MAPPANO,visa,,unknown,unknown
+Prato,western_union,,unknown,AL FATH CENTER DI ISLAM MUHAMMAD
+Vernio,western_union,,unknown,BONFA DANIELE
+Poggio A Caiano,western_union,,unknown,MANNELLI NON SOLO TABACCO DI M
+Carmignano,western_union,,unknown,BERTI GIANNA
+Montemurlo,western_union,,unknown,SPAMPANI ALESSIO
 Prato,yves_rocher_it,,unknown,Yves Rocher Italia

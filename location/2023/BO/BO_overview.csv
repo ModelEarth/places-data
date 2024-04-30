@@ -1,17 +1,17 @@
 State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,4
 S,ashley_furniture,Av. Busch,1
-LAPAZ,audi,La Paz,1
-SANTACRUZ,audi,Santa Cruz,1
-COCHABAMBA,audi,Cochabamba,1
+L,audi,La Paz,1
+S,audi,Santa Cruz,1
+C,audi,Cochabamba,1
 BOLIVIA,bmw_group,La Paz,1
 UNKNOWN,bmw_group,Santa Cruz de la Sierra,1
 BOLIVIA,bmw_group,Cochabamba,1
 UNKNOWN,deloitte,unknown,1
 UNKNOWN,ernst_young,La Paz,1
 UNKNOWN,ernst_young,Santa Cruz,1
-LAPAZ,fedex,La Paz,1
-COCHABAMBA,fedex,Cochabamba,1
+L,fedex,La Paz,1
+C,fedex,Cochabamba,1
 UNKNOWN,ford,Santa Cruz Cruz,1
 UNKNOWN,ford,La Paz,1
 UNKNOWN,ford,Santa Cruz de La Sierra,1
@@ -27,12 +27,12 @@ UNKNOWN,hipermaxi_bo,Cochabamba,12
 UNKNOWN,man_truck_and_bus,Santa Cruz del la Sierra,1
 UNKNOWN,man_truck_and_bus,La Paz,1
 UNKNOWN,marriott,Santa Cruz de la Sierra,1
-DEPARTAMENTODELAPAZ,mercedes_benz,La Paz,4
-DEPARTAMENTODECHUQUISACA,mercedes_benz,Sucre,1
-DEPARTAMENTODECOCHABAMBA,mercedes_benz,Cochabamba,1
-DEPARTAMENTODETARIJA,mercedes_benz,Tarija,1
-DEPARTAMENTODESANTACRUZ,mercedes_benz,Santa Cruz,1
-DEPARTAMENTODESANTACRUZ,mercedes_benz,Santa Cruz de la Sierra,1
+L,mercedes_benz,La Paz,4
+B,mercedes_benz,Sucre,1
+O,mercedes_benz,Cochabamba,1
+T,mercedes_benz,Tarija,1
+S,mercedes_benz,Santa Cruz,1
+S,mercedes_benz,Santa Cruz de la Sierra,1
 UNKNOWN,moneygram,BENI,10
 UNKNOWN,moneygram,PANDO,4
 UNKNOWN,moneygram,POTOSI,26
@@ -201,375 +201,371 @@ UNKNOWN,moneygram,SICA SICA,1
 UNKNOWN,moneygram,MACHACAMARCA,1
 UNKNOWN,moneygram,SAN PEDRO,1
 BOLIVIA,sbarro,unknown,1
-DEPARTAMENTODESANTACRUZ,sbarro,SANTA CRUZ DE LA SIERRA,1
-SANTACRUZ,sbarro,SANTA CRUZ,1
-SANTACRUZ,sbarro,Warnes,1
-COCHABAMBA,sbarro,Cochabamba,1
-DEPARTAMENTODECOCHABAMBA,sbarro,COCHABAMBA,1
-LAPAZ,sbarro,La Paz,1
+S,sbarro,SANTA CRUZ DE LA SIERRA,1
+S,sbarro,SANTA CRUZ,1
+S,sbarro,Warnes,1
+C,sbarro,Cochabamba,1
+O,sbarro,COCHABAMBA,1
+L,sbarro,La Paz,1
 UNKNOWN,united_colors_of_benetton,COCHABAMBA,1
 UNKNOWN,united_colors_of_benetton,LA PAZ,1
 UNKNOWN,united_colors_of_benetton,SANTA CRUZ,3
-SANTACRUZ,visa,ARROYO CONCEPCION,1
+S,visa,ARROYO CONCEPCION,1
 ARROYOCONCEPCION,visa,SANTA CRUZ,1
-PUERTOSUAREZ,visa,SANTA CRUZ,1
-SANTACRUZ,visa,PUERTO SUAREZ,1
-SANTACRUZ,visa,SAN MATIAS,1
-SANTACRUZ,visa,ROBORE,1
+P,visa,SANTA CRUZ,1
+S,visa,PUERTO SUAREZ,1
+S,visa,SAN MATIAS,1
+S,visa,ROBORE,1
 UNKNOWN,visa,COCHABAMBA,257
-SANTACRUZ,visa,SAN IGNACIO DE VELASCO,1
+S,visa,SAN IGNACIO DE VELASCO,1
 SANIGNACIODEVELAS,visa,SANTA CRUZ,1
-SANTACRUZ,visa,SAN JOSE DE CHIQUITOS,1
+S,visa,SAN JOSE DE CHIQUITOS,1
 SANMIGUEL,visa,SANTA CRUZ,1
-SANTACRUZ,visa,CONCEPCION,1
-SANTACRUZ,visa,SAN JAVIER,1
+S,visa,CONCEPCION,1
+S,visa,SAN JAVIER,1
 UNKNOWN,visa,SANTA CRUZ,158
 CUATROCAÑADAS,visa,SANTA CRUZ,1
 SANJULIAN,visa,SANTA CRUZ,1
-SANTACRUZDELASIERRA,visa,SANTA CRUZ DE LA SIERRA,7
-SANTACRUZ,visa,SANTA CRUZ,262
+S,visa,SANTA CRUZ DE LA SIERRA,7
+S,visa,SANTA CRUZ,265
 OKINAWAI,visa,SANTA CRUZ,1
-SANTACRUZ,visa,SAN JULIAN,1
-SANTACRUZ,visa,ASCENCION DE GUARAYOS,1
-SANTACRUZ,visa,COTOCA,1
+S,visa,SAN JULIAN,1
+S,visa,ASCENCION DE GUARAYOS,1
+S,visa,COTOCA,1
 UNKNOWN,visa,SANTA CRUZ DE LA SIERRA,333
 PUESTOFERNANDEZALO,visa,SANTA CRUZ,1
 WARNES,visa,SANTA CRUZ,3
 UNKNOWN,visa,WARNES,1
-SANTACRUZ,visa,WARNES,1
+S,visa,WARNES,1
 GENERALSAAVEDRA,visa,SANTA CRUZ,1
-SANTACRUZ,visa,MINEROS,1
+S,visa,MINEROS,1
 MINERO,visa,SANTA CRUZ,1
-SANTACRUZ,visa,VILLA 1RO DE MAYO,1
-SANTACRUZ,visa,PLAN 3000,1
-MONTERO,visa,SANTA CRUZ,8
-SANTACRUZ,visa,MONTERO,3
+S,visa,VILLA 1RO DE MAYO,1
+S,visa,PLAN 3000,1
+B,visa,SANTA CRUZ,8
+S,visa,MONTERO,3
 UNKNOWN,visa,TRINIDAD,22
-SANTACRUZ,visa,PORTACHUELO,1
+S,visa,PORTACHUELO,1
 PORTACHUELO,visa,SANTA CRUZ,1
-SANPEDRO,visa,SANTA CRUZ,1
+N,visa,SANTA CRUZ,1
 LAGUARDIA,visa,SANTA CRUZ,2
-SANTARITA,visa,SANTA CRUZ,1
-SANTACRUZ,visa,EL TORNO,1
+S,visa,EL TORNO,1
 ELTORNO,visa,SANTA CRUZ,2
-SANTAROSADELSARA,visa,SANTA CRUZ,1
-SANTACRUZ,visa,CHARAGUA,1
+S,visa,CHARAGUA,1
 BUENAVISTA,visa,SANTA CRUZ,1
-SANTAFEDEYAPACANI,visa,SANTA CRUZ,1
 YAPACANI,visa,SANTA CRUZ,2
-SANTACRUZ,visa,YAPACANI,1
+S,visa,YAPACANI,1
 UNKNOWN,visa,YAPACANI,1
 CAMIRI,visa,SANTA CRUZ,4
-SANTACRUZ,visa,CAMIRI,2
-SANTACRUZ,visa,SAMAIPATA,1
+S,visa,CAMIRI,2
+S,visa,SAMAIPATA,1
 MAIRANA,visa,SANTA CRUZ,1
-TARIJA,visa,VILLAMONTES,2
+T,visa,VILLAMONTES,2
 VILLAMONTES,visa,TARIJA,3
-TARIJA,visa,TARIJA,36
+T,visa,TARIJA,36
 VALLEGRANDE,visa,SANTA CRUZ,1
-SANTACRUZ,visa,VALLEGRANDE,1
-MONTEAGUDO,visa,CHUQUISACA,1
-CHUQUISACA,visa,MONTEAGUDO,1
+S,visa,VALLEGRANDE,1
+N,visa,CHUQUISACA,1
+H,visa,MONTEAGUDO,1
 TRINIDAD,visa,BENI,6
 UNKNOWN,visa,YACUIBA,1
-TARIJA,visa,YACUIBA,2
+T,visa,YACUIBA,2
 YACUIBA,visa,TARIJA,3
 UNKNOWN,visa,TARIJA,67
-COCHABAMBA,visa,ENTRE RIOS,2
-TARIJA,visa,CARAPARI,1
-BENI,visa,BENI,11
+C,visa,ENTRE RIOS,2
+T,visa,CARAPARI,1
+B,visa,BENI,11
 UNKNOWN,visa,BENI,6
 RIBERALTA,visa,BENI,1
-BENI,visa,GUAYARAMERIN,1
-CHUQUISACA,visa,VILLA SERRANO,1
-SANTACRUZ,visa,COMARAPA,1
+B,visa,GUAYARAMERIN,1
+H,visa,VILLA SERRANO,1
+S,visa,COMARAPA,1
 PUERTOVILLARROEL,visa,COCHABAMBA,1
-COCHABAMBA,visa,IVIRGARZAMA,2
-TARIJA,visa,ENTRE RIOS,1
-BENI,visa,SANTA ANA DEL YACUMA,1
+C,visa,IVIRGARZAMA,2
+T,visa,ENTRE RIOS,1
+B,visa,SANTA ANA DEL YACUMA,1
 CHIMORE,visa,COCHABAMBA,1
-COCHABAMBA,visa,CHIMORE,1
-COCHABAMBA,visa,SHINAHOTA,1
+C,visa,CHIMORE,1
+C,visa,SHINAHOTA,1
 BERMEJO,visa,TARIJA,2
-TARIJA,visa,BERMEJO,2
-COCHABAMBA,visa,AIQUILE,1
-BENI,visa,SAN IGNACIO DE MOXOS,1
-BENI,visa,RIBERALTA,3
-COCHABAMBA,visa,VILLA TUNARI,1
+T,visa,BERMEJO,2
+C,visa,AIQUILE,1
+B,visa,SAN IGNACIO DE MOXOS,1
+B,visa,RIBERALTA,3
+C,visa,VILLA TUNARI,1
 SUCRE,visa,CHUQUISACA,27
-COCHABAMBA,visa,MIZQUE,1
-CHUQUISACA,visa,SUCRE,20
+C,visa,MIZQUE,1
+H,visa,SUCRE,20
 UNKNOWN,visa,SUCRE,46
 UNKNOWN,visa,CHUQUISACA,9
-CHUQUISACA,visa,PADILLA,1
-CHUQUISACA,visa,SAN LUCAS,1
-CHUQUISACA,visa,CAMARGO,1
-COCHABAMBA,visa,PUNATA,1
+H,visa,PADILLA,1
+H,visa,SAN LUCAS,1
+H,visa,CAMARGO,1
+C,visa,PUNATA,1
 PUNATA,visa,COCHABAMBA,1
-COCHABAMBA,visa,CLIZA,1
+C,visa,CLIZA,1
 CLIZA,visa,COCHABAMBA,1
-COCHABAMBA,visa,SACABA,3
-COCHABAMBA,visa,COCHABAMBA,129
-SACABA,visa,COCHABAMBA,3
+C,visa,SACABA,3
+C,visa,COCHABAMBA,129
+H,visa,COCHABAMBA,4
 UNKNOWN,visa,SACABA,1
-POTOSI,visa,POTOSI,27
+P,visa,POTOSI,27
 UNKNOWN,visa,POTOSI,37
 UNKNOWN,visa,VILLAZON,2
 UNKNOWN,visa,TIQUIPAYA,1
-TIQUIPAYA,visa,COCHABAMBA,1
-COCHABAMBA,visa,TIQUIPAYA,1
+C,visa,TIQUIPAYA,1
 QUILLACOLLO,visa,COCHABAMBA,6
-COCHABAMBA,visa,COLCAPIRHUA,1
+C,visa,COLCAPIRHUA,1
 UNKNOWN,visa,QUILLACOLLO,1
-COCHABAMBA,visa,QUILLACOLLO,5
-COCHABAMBA,visa,CAPINOTA,1
-VINTO,visa,COCHABAMBA,2
-COCHABAMBA,visa,VINTO,1
-POTOSI,visa,VILLAZON,1
+C,visa,QUILLACOLLO,5
+C,visa,CAPINOTA,1
+O,visa,COCHABAMBA,2
+C,visa,VINTO,1
+P,visa,VILLAZON,1
 VILLAZON,visa,POTOSI,1
-POTOSI,visa,TUPIZA,1
+P,visa,TUPIZA,1
 TUPIZA,visa,POTOSI,1
-BENI,visa,SAN BORJA,1
-POTOSI,visa,UNCIA,1
-POTOSI,visa,LLALLAGUA,2
-LAPAZ,visa,LA PAZ,196
-LAPAZ,visa,EL ALTO,26
-ORURO,visa,HUANUNI,1
-ORURO,visa,CHALLAPATA,1
+B,visa,SAN BORJA,1
+P,visa,UNCIA,1
+P,visa,LLALLAGUA,2
+L,visa,LA PAZ,196
+L,visa,EL ALTO,26
+O,visa,HUANUNI,1
+O,visa,CHALLAPATA,1
 UNKNOWN,visa,ORURO,51
-ORURO,visa,ORURO,34
+O,visa,ORURO,34
 RURRENABAQUE,visa,BENI,1
-BENI,visa,RURRENABAQUE,2
+B,visa,RURRENABAQUE,2
 CERCADO,visa,ORURO,1
-ORURO,visa,CARACOLLO,1
-UYUNI,visa,POTOSI,2
-POTOSI,visa,UYUNI,1
-LAPAZ,visa,CARANAVI,1
+O,visa,CARACOLLO,1
+H,visa,POTOSI,2
+P,visa,UYUNI,1
+L,visa,CARANAVI,1
 CARANAVI,visa,LA PAZ,1
 COROICO,visa,LA PAZ,1
-LAPAZ,visa,COROICO,1
+L,visa,COROICO,1
 PATACAMAYA,visa,LA PAZ,1
-LAPAZ,visa,PATACAMAYA,1
+L,visa,PATACAMAYA,1
 UNKNOWN,visa,LA PAZ,360
 ELALTO,visa,LA PAZ,28
 UNKNOWN,visa,EL ALTO,99
 UNKNOWN,visa,COBIJA,5
 UNKNOWN,visa,PANDO,1
-PANDO,visa,COBIJA,6
+N,visa,COBIJA,6
 COBIJA,visa,PANDO,8
-LAPAZ,visa,VIACHA,1
-VIACHA,visa,LA PAZ,2
-LAPAZ,visa,ACHACACHI,1
-LAPAZ,visa,DESAGUADERO,1
-COPACABANA,visa,LA PAZ,2
-LAPAZ,visa,COPACABANA,1
-PANDO,western_union,Puerto Rico,1
-BENI,western_union,Yucumo,1
-LAPAZ,western_union,La Paz,178
-LAPAZ,western_union,Caranavi,4
-LAPAZ,western_union,Palos Blancos,2
-TARIJA,western_union,Palos Blancos,1
-LAPAZ,western_union,Sud Yungas,1
-BENI,western_union,Baures,1
-BENI,western_union,Magdalena,1
-SANTACRUZ,western_union,Ascencion De Guarayos,3
-SANTACRUZ,western_union,Guarayos,2
-SANTACRUZ,western_union,Ascension De Guarayos,2
-SANTACRUZ,western_union,Santa Ruz,2
-BENI,western_union,Riberalta,11
-BENI,western_union,Beni,7
-BENI,western_union,Guayaramerin,2
-LAPAZ,western_union,Ixiamas,1
-TARIJA,western_union,Tarija,44
-PANDO,western_union,Cobija,7
+L,visa,VIACHA,1
+H,visa,LA PAZ,2
+L,visa,ACHACACHI,1
+L,visa,DESAGUADERO,1
+C,visa,LA PAZ,2
+L,visa,COPACABANA,1
+N,western_union,Puerto Rico,1
+B,western_union,Yucumo,1
+L,western_union,La Paz,178
+L,western_union,Caranavi,4
+L,western_union,Palos Blancos,2
+T,western_union,Palos Blancos,1
+L,western_union,Sud Yungas,1
+B,western_union,Baures,1
+B,western_union,Magdalena,1
+S,western_union,Ascencion De Guarayos,3
+S,western_union,Guarayos,2
+S,western_union,Ascension De Guarayos,2
+S,western_union,Santa Ruz,2
+B,western_union,Riberalta,11
+B,western_union,Beni,7
+B,western_union,Guayaramerin,2
+L,western_union,Ixiamas,1
+T,western_union,Tarija,44
+N,western_union,Cobija,7
 NICOLASSUAREZ,western_union,Pando,1
 PORVENIR,western_union,Pando,1
-SANTACRUZ,western_union,San Ramon,3
-SANTACRUZ,western_union,Santa Cruz,264
-SANTACRUZ,western_union,San Ignacio De Velasco,4
-SANTACRUZ,western_union,Velasco,1
-BENI,western_union,Trinidad,12
-COCHABAMBA,western_union,Mizque,3
-BENI,western_union,Santa Ana,1
-COCHABAMBA,western_union,Entre Rios,1
-TARIJA,western_union,Entre Rios,3
-POTOSI,western_union,Pocoata,1
-COCHABAMBA,western_union,Cochabamba,147
-BENI,western_union,San Joaquin,1
-BENI,western_union,Cercado,1
-POTOSI,western_union,Uncia,1
-POTOSI,western_union,Potosi,33
-ORURO,western_union,Pazna,1
-POTOSI,western_union,Llallagua,4
-POTOSI,western_union,Rafael Bustillo,1
-COCHABAMBA,western_union,Ivirgarzama,3
-COCHABAMBA,western_union,Carrasco,1
-SANTACRUZ,western_union,�uflo De Chavez,3
-SANTACRUZ,western_union,Concepcion,1
-BENI,western_union,San Ramon,1
-SANTACRUZ,western_union,San Javier,3
-COCHABAMBA,western_union,Tacachi,1
-ORURO,western_union,Machacamarca,1
-COCHABAMBA,western_union,Chimore,3
-COCHABAMBA,western_union,Sacabamba,1
-ORURO,western_union,Huanuni,1
-ORURO,western_union,Pantalon Dalence,1
-COCHABAMBA,western_union,German Jordan,1
-COCHABAMBA,western_union,Cliza,2
-COCHABAMBA,western_union,Punata,4
-COCHABAMBA,western_union,Tolata,1
-COCHABAMBA,western_union,Toco,1
-ORURO,western_union,Oruro,32
-COCHABAMBA,western_union,Sacaba,9
-COCHABAMBA,western_union,Chapare,2
-COCHABAMBA,western_union,Colomi,1
-ORURO,western_union,Cercado,4
+S,western_union,San Ramon,3
+S,western_union,Santa Cruz,264
+S,western_union,San Ignacio De Velasco,4
+S,western_union,Velasco,1
+B,western_union,Trinidad,12
+C,western_union,Mizque,3
+B,western_union,Santa Ana,1
+C,western_union,Entre Rios,1
+T,western_union,Entre Rios,3
+P,western_union,Pocoata,1
+C,western_union,Cochabamba,147
+B,western_union,San Joaquin,1
+B,western_union,Cercado,1
+P,western_union,Uncia,1
+P,western_union,Potosi,33
+O,western_union,Pazna,1
+P,western_union,Llallagua,4
+P,western_union,Rafael Bustillo,1
+C,western_union,Ivirgarzama,3
+C,western_union,Carrasco,1
+S,western_union,�uflo De Chavez,3
+S,western_union,Concepcion,1
+B,western_union,San Ramon,1
+S,western_union,San Javier,3
+C,western_union,Tacachi,1
+O,western_union,Machacamarca,1
+C,western_union,Chimore,3
+C,western_union,Sacabamba,1
+O,western_union,Huanuni,1
+O,western_union,Pantalon Dalence,1
+C,western_union,German Jordan,1
+C,western_union,Cliza,2
+C,western_union,Punata,4
+C,western_union,Tolata,1
+C,western_union,Toco,1
+O,western_union,Oruro,32
+C,western_union,Sacaba,9
+C,western_union,Chapare,2
+C,western_union,Colomi,1
+O,western_union,Cercado,4
 CERCADO,western_union,Oruro,1
-COCHABAMBA,western_union,Tarata,1
+C,western_union,Tarata,1
 VILLATUNARI,western_union,Cochabamba,1
-COCHABAMBA,western_union,Villa Tunari,1
-COCHABAMBA,western_union,Totora,1
-BENI,western_union,Santa Rosa Del Yacuma,1
-COCHABAMBA,western_union,Capinota,3
-COCHABAMBA,western_union,Cercado,5
-COCHABAMBA,western_union,Muyurina,1
-COCHABAMBA,western_union,Quillacollo,20
-COCHABAMBA,western_union,Colcapirhua,2
-BENI,western_union,San Ignacio De Moxos,1
-LAPAZ,western_union,Desaguadero,2
+C,western_union,Villa Tunari,1
+C,western_union,Totora,1
+B,western_union,Santa Rosa Del Yacuma,1
+C,western_union,Capinota,3
+C,western_union,Cercado,5
+C,western_union,Muyurina,1
+C,western_union,Quillacollo,20
+C,western_union,Colcapirhua,2
+B,western_union,San Ignacio De Moxos,1
+L,western_union,Desaguadero,2
 QUILLACOLLO,western_union,Cochabamba,2
-LAPAZ,western_union,Copacabana,3
-ORURO,western_union,Caracollo,1
+L,western_union,Copacabana,3
+O,western_union,Caracollo,1
 CERCADO,western_union,Cochabamba,1
-COCHABAMBA,western_union,Vinto,1
-LAPAZ,western_union,El Alto,89
-ORURO,western_union,Vinto,1
-COCHABAMBA,western_union,Tiquipaya,4
+C,western_union,Vinto,1
+L,western_union,El Alto,89
+O,western_union,Vinto,1
+C,western_union,Tiquipaya,4
 INGAVI,western_union,La Paz,1
-LAPAZ,western_union,Tiahuanacu,1
-LAPAZ,western_union,Sica Sica,1
-BENI,western_union,Reyes,1
-LAPAZ,western_union,Guaqui,1
-LAPAZ,western_union,Jesus De Machaca,1
-COCHABAMBA,western_union,Oruro,1
-LAPAZ,western_union,Puerto Carabuco,1
-BENI,western_union,San Borja,3
-CHUQUISACA,western_union,Chuquisaca,16
-LAPAZ,western_union,Achacachi,2
-AROMA,western_union,Colquencha,1
-LAPAZ,western_union,Chua Cocani,1
-LAPAZ,western_union,Patacamaya,3
-BENI,western_union,Rurrenabaque,3
-LAPAZ,western_union,San Buenaventura,1
-LAPAZ,western_union,Viacha,3
-LAPAZ,western_union,Pucarani,1
-LAPAZ,western_union,Batallas,2
-LAPAZ,western_union,Huarina,1
-LAPAZ,western_union,Sorata,1
+L,western_union,Tiahuanacu,1
+L,western_union,Sica Sica,1
+B,western_union,Reyes,1
+L,western_union,Guaqui,1
+L,western_union,Jesus De Machaca,1
+C,western_union,Oruro,1
+L,western_union,Puerto Carabuco,1
+B,western_union,San Borja,3
+H,western_union,Chuquisaca,16
+L,western_union,Achacachi,2
+B,western_union,Colquencha,1
+L,western_union,Chua Cocani,1
+L,western_union,Patacamaya,3
+B,western_union,Rurrenabaque,3
+L,western_union,San Buenaventura,1
+L,western_union,Viacha,3
+L,western_union,Pucarani,1
+L,western_union,Batallas,2
+L,western_union,Huarina,1
+L,western_union,Sorata,1
 OMASUYOSLAPAZ,western_union,Achacachi,1
-LAPAZ,western_union,Achocalla,1
-LAPAZ,western_union,Larecaja,2
-LAPAZ,western_union,Huajchilla,1
-LAPAZ,western_union,Murillo,4
-LAPAZ,western_union,Coroico,2
-LAPAZ,western_union,Coripata,1
-LAPAZ,western_union,Chulumani,2
+L,western_union,Achocalla,1
+L,western_union,Larecaja,2
+L,western_union,Huajchilla,1
+L,western_union,Murillo,4
+L,western_union,Coroico,2
+L,western_union,Coripata,1
+L,western_union,Chulumani,2
 GUANAY,western_union,La Paz,2
-LAPAZ,western_union,Guanay,1
-PANDO,western_union,Sena,1
-PANDO,western_union,Pando,2
-COCHABAMBA,western_union,Pando,1
-SANTACRUZ,western_union,Charagua,1
-SANTACRUZ,western_union,Cordillera,1
-SANTACRUZ,western_union,Boyuibe,1
-SANTACRUZ,western_union,Camiri,3
-CHUQUISACA,western_union,Machareti,2
-CABEZAS,western_union,Santa Cruz,1
-CHUQUISACA,western_union,Monteagudo,3
-CHUQUISACA,western_union,Hernando Siles,1
-CHUQUISACA,western_union,Sucre,35
-SANTACRUZ,western_union,El Carmen Rivero Torrez,1
-SANTACRUZ,western_union,Puerto Suarez,3
-SANTACRUZ,western_union,Puerto Quijarro,2
-CHUQUISACA,western_union,Oropeza,2
-SANTACRUZ,western_union,Minero,1
-SANTACRUZ,western_union,Robore,2
-POTOSI,western_union,Betanzos,2
-SANTACRUZ,western_union,San Julian,3
+L,western_union,Guanay,1
+N,western_union,Sena,1
+N,western_union,Pando,2
+C,western_union,Pando,1
+S,western_union,Charagua,1
+S,western_union,Cordillera,1
+S,western_union,Boyuibe,1
+S,western_union,Camiri,3
+H,western_union,Machareti,2
+H,western_union,Santa Cruz,1
+H,western_union,Monteagudo,3
+H,western_union,Hernando Siles,1
+H,western_union,Sucre,35
+S,western_union,El Carmen Rivero Torrez,1
+S,western_union,Puerto Suarez,3
+S,western_union,Puerto Quijarro,2
+H,western_union,Oropeza,2
+S,western_union,Minero,1
+S,western_union,Robore,2
+P,western_union,Betanzos,2
+S,western_union,San Julian,3
 PADCAYA,western_union,Tarija,1
-POTOSI,western_union,Puna,1
-POTOSI,western_union,Nor Chichas,1
-COCHABAMBA,western_union,Omereque,1
-SANTACRUZ,western_union,Santa Rosa Del Sara,2
-SANTACRUZ,western_union,San Matias,1
-SANTACRUZ,western_union,German Busch,1
-SANTACRUZ,western_union,Quijarro,1
-CHUQUISACA,western_union,Camargo,2
-SANTACRUZ,western_union,Santa Cruz De La Sierra,103
-TARIJA,western_union,Valle De Concepcion,1
-SANTACRUZ,western_union,Santa Fe De Yapacani,1
-SANTACRUZ,western_union,Comarapa,1
-SANTACRUZ,western_union,Ichilo,1
-SANTACRUZ,western_union,Yapacani,6
+P,western_union,Puna,1
+P,western_union,Nor Chichas,1
+C,western_union,Omereque,1
+S,western_union,Santa Rosa Del Sara,2
+S,western_union,San Matias,1
+S,western_union,German Busch,1
+S,western_union,Quijarro,1
+H,western_union,Camargo,2
+S,western_union,Santa Cruz De La Sierra,103
+T,western_union,Valle De Concepcion,1
+S,western_union,Santa Fe De Yapacani,1
+S,western_union,Comarapa,1
+S,western_union,Ichilo,1
+S,western_union,Yapacani,6
 SUCRE,western_union,Sucre,3
-CHUQUISACA,western_union,Serrano,1
+H,western_union,Serrano,1
 SUCRE,western_union,Chuquisaca,1
-CHUQUISACA,western_union,Villa Abecia,1
-SANTACRUZ,western_union,San Juan De Yapacani,1
-TARIJA,western_union,Cercado,3
-MONTERO,western_union,Santa Cruz,1
-SANTACRUZ,western_union,Mineros,1
-COCHABAMBA,western_union,Tarija,2
-SANTACRUZ,western_union,Montero,9
-SANTACRUZ,western_union,Okinawa,2
-SANTACRUZ,western_union,Cuatro Canadas,3
-SANTACRUZ,western_union,Portachuelo,2
-SANTACRUZ,western_union,Buena Vista,3
-TARIJA,western_union,San Lorenzo,1
-SANTACRUZ,western_union,San Carlos,1
-TARIJA,western_union,Yacuiba,7
-TARIJA,western_union,Gran Chaco,1
-SANTACRUZ,western_union,La Belgica,1
-SANTACRUZ,western_union,Warnes,6
-CHUQUISACA,western_union,Zudanez,1
-TARIJA,western_union,Burnet O Oconnor,1
-SANTACRUZ,western_union,Satelite Norte,1
+H,western_union,Villa Abecia,1
+S,western_union,San Juan De Yapacani,1
+T,western_union,Cercado,3
+B,western_union,Santa Cruz,1
+S,western_union,Mineros,1
+C,western_union,Tarija,2
+S,western_union,Montero,9
+S,western_union,Okinawa,2
+S,western_union,Cuatro Canadas,3
+S,western_union,Portachuelo,2
+S,western_union,Buena Vista,3
+T,western_union,San Lorenzo,1
+S,western_union,San Carlos,1
+T,western_union,Yacuiba,7
+T,western_union,Gran Chaco,1
+S,western_union,La Belgica,1
+S,western_union,Warnes,6
+H,western_union,Zudanez,1
+T,western_union,Burnet O Oconnor,1
+S,western_union,Satelite Norte,1
 WARNES,western_union,Santa Cruz,1
 YACUIBA,western_union,Tarija,1
-TARIJA,western_union,Carapari,3
-SANTACRUZ,western_union,Mairana,4
-SANTACRUZ,western_union,Tres Cruces,1
-SANTACRUZ,western_union,San Jose De Chiquitos,2
-SANTACRUZ,western_union,Chiquitos,1
-CHUQUISACA,western_union,Tarabuco,1
-SANTACRUZ,western_union,Cuatro Ca�adas,1
-CHUQUISACA,western_union,Culpina,2
-CHUQUISACA,western_union,Presto,1
-CHUQUISACA,western_union,San Lucas,1
-SANTACRUZ,western_union,Obispo Santiestevan,1
-SANTACRUZ,western_union,Andres Iba�ez,8
-SANTACRUZ,western_union,Puerto Pailas,1
-SANTACRUZ,western_union,Pailon,2
+T,western_union,Carapari,3
+S,western_union,Mairana,4
+S,western_union,Tres Cruces,1
+S,western_union,San Jose De Chiquitos,2
+S,western_union,Chiquitos,1
+H,western_union,Tarabuco,1
+S,western_union,Cuatro Ca�adas,1
+H,western_union,Culpina,2
+H,western_union,Presto,1
+H,western_union,San Lucas,1
+S,western_union,Obispo Santiestevan,1
+S,western_union,Andres Iba�ez,8
+S,western_union,Puerto Pailas,1
+S,western_union,Pailon,2
 ANDRESIBANEZ,western_union,Santa Cruz,2
-SANTACRUZ,western_union,Samaipata,1
-SANTACRUZ,western_union,Mora,1
-SANTACRUZ,western_union,La Guardia,3
-SANTACRUZ,western_union,Vallegrande,2
-SANTACRUZ,western_union,El Torno,5
-SANTACRUZ,western_union,Cotoca,1
-SANTACRUZ,western_union,Jorochito,1
-TARIJA,western_union,Villamontes,3
-TARIJA,western_union,Villa Montes,1
-CHUQUISACA,western_union,Padilla,2
-CHUQUISACA,western_union,Sopachuy,1
-POTOSI,western_union,Tomas Frias,2
-TARIJA,western_union,Bermejo,5
-POTOSI,western_union,Potosi              00716437,1
-POTOSI,western_union,Cotagaita,2
-POTOSI,western_union,Tupiza,2
-POTOSI,western_union,Villazon,4
-UYUNI,western_union,Potosi,2
-POTOSI,western_union,Uyuni,4
-POTOSI,western_union,Antonio Quijarro,1
-POTOSI,western_union,Sur Chichas,1
+S,western_union,Samaipata,1
+S,western_union,Mora,1
+S,western_union,La Guardia,3
+S,western_union,Vallegrande,2
+S,western_union,El Torno,5
+S,western_union,Cotoca,1
+S,western_union,Jorochito,1
+T,western_union,Villamontes,3
+T,western_union,Villa Montes,1
+H,western_union,Padilla,2
+H,western_union,Sopachuy,1
+P,western_union,Tomas Frias,2
+T,western_union,Bermejo,5
+P,western_union,Potosi              00716437,1
+P,western_union,Cotagaita,2
+P,western_union,Tupiza,2
+P,western_union,Villazon,4
+H,western_union,Potosi,2
+P,western_union,Uyuni,4
+P,western_union,Antonio Quijarro,1
+P,western_union,Sur Chichas,1
 ELALTO,western_union,La Paz,2

@@ -1,4 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25897169,aldi_sud_au,ALDI Roselands,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/roselands/24-roselands-avenue,"Mo-We 08:30-20:00,08:30-21:00; Th 08:30-21:00; Fr 08:30-20:00,08:30-21:00; Sa-Su 08:30-20:00",ALDI,Q41171672
+5397,angus_and_coote_au,Roselands,SH 1-026 Roselands SC Roselands Drive Roselands NSW 2196,Roselands,New South Wales,,AU,+61 2 9740 8561,https://www.anguscoote.com.au/stores/roselands,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Angus & Coote,Q18162112
 AU-1312,anytime_fitness,Anytime Fitness,,Punchbowl,NSW,,AU,+61 2 8599 2047,https://anytimefitness.com.au/gyms/au-1312/punchbowl-nsw-2196/,,Anytime Fitness,Q4778364
 RED0003157,australia_post_au,,,PUNCHBOWL,NSW,,AU,,,,Australia Post,Q1142936
 RED0003326,australia_post_au,,,ROSELANDS,NSW,,AU,,,,Australia Post,Q1142936
@@ -44,6 +46,11 @@ RED0003152,australia_post_au,,,PUNCHBOWL,NSW,,AU,,,,Australia Post,Q1142936
 W240,officeworks_au,Punchbowl Officeworks,,Punchbowl,NSW,,AU,+61 2 8713 0200,https://www.officeworks.com.au/shop/officeworks/storepage/W240/NSW/Punchbowl,Mo-Fr 07:00-21:00; Sa 08:00-18:00; Su 09:00-18:00,Officeworks,Q7079486
 OF2383,oporto_au,Roselands DT,,Roselands,NSW,,AU,+61 2 9750 0944,https://www.oporto.com.au/locations/roselands-d/t,Mo-Sa 08:00-01:00; Su 08:00-00:00,Oporto,Q4412342
 OF2376,oporto_au,Roselands Centro,,Roselands,NSW,,AU,+61 2 9759 5353,https://www.oporto.com.au/locations/roselands-centro,Mo-We 10:00-17:00; Th 10:00-20:00; Fr-Sa 10:00-17:00; Su 10:00-16:00,Oporto,Q4412342
+1034,ray_white_au_nz,Ray White Punchbowl,,Punchbowl,New South Wales,,AU,+61 2 9750 7011,http://www.raywhitepunchbowl.com.au/,,Ray White,Q81077729
+YD-639,retail_apparel_group,yd. Roselands,"Shop G028, Centro Roselands, Roselands Drive",Roselands,New South Wales,,AU,+61 2 9758 0209,https://www.yd.com.au/au/store/roselands,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,yd.,Q113469019
+TC-132,retail_apparel_group,Tarocash Roselands,"Shop G014, Centro Roselands, Roselands Drive",Roselands,New South Wales,,AU,+61 2 7203 5226,https://www.tarocash.com.au/au/store/roselands,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Tarocash,Q7686519
+CN-151,retail_apparel_group,Connor Roselands,"Shop G017/G018 Centro Roselands, Roselands Drive",Roselands,New South Wales,,AU,+61 2 7203 5225,https://www.connor.com.au/au/store/roselands,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Connor,Q113468988
+2524,snap_fitness,Roselands,1/1206 Canterbury Road,Roselands,New South Wales,,AU,+61 412 767 900,https://www.snapfitness.com/au/gyms/roselands,24/7,Snap Fitness,Q7547254
 NROS,spendless_au,Roselands,,Roselands,NSW,,AU,+61 2 9740 5068,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Spendless,Q120668938
 2254,sportsgirl_au,ROSELANDS,,Roselands,NSW,,AU,+61 2 9758 1703,/store-locator/nsw/roselands-2254,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Sportsgirl,Q7579970
 https://stores.sunglasshut.com/au/nsw/roselands/myer-level-1-centro-roselands,sunglass_hut_1,Sunglass Hut Myer Roselands,,Roselands,NSW,,AU,+61 2 9759 2462,https://stores.sunglasshut.com/au/nsw/roselands/myer-level-1-centro-roselands,Mo-We 09:30-17:30; Th 09:30-21:00; Fr 09:30-17:30; Sa 09:00-18:00; Su 10:00-17:00,Sunglass Hut,Q136311
@@ -56,9 +63,11 @@ https://stores.sunglasshut.com/au/nsw/roselands/myer-level-1-centro-roselands,su
 ,visa,,,PUNCHBOWL,NSW,,AU,,,,,
 ,visa,,,PUNCHBOWL,NSW,,AU,,,,,
 ,visa,,,PUNCHBOWL,NSW,,AU,,,,,
+,visa,,,PUNCHBOWL,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,PUNCHBOWL,NSW,,AU,,,,,
 ,visa,,,ROSELANDS,NSW,,AU,,,,,
 ,visa,,,ROSELANDS,NSW,,AU,,,,,
+,visa,,,ROSELANDS,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,PUNCHBOWL,NSW,,AU,,,,,
 1db65de902c5ae8dcc279bb3de0da95f,western_union,PUNCHBOWL NEWSAGENCY,,Punchbowl,NSW,,AU,+61 1800 501 500,https://location.westernunion.com/au/nsw/punchbowl/1db65de902c5ae8dcc279bb3de0da95f,Mo-Fr 06:00-18:30; Sa 06:00-16:30; Su 06:00-13:00,Western Union,Q861042
 d41962b016f07ab5b39bbe68bb377e81,western_union,PHARMACY 4LESS ROSELANDS,,Roselands,NSW,,AU,+61 1800 501 500,https://location.westernunion.com/au/nsw/roselands/d41962b016f07ab5b39bbe68bb377e81,Mo-Fr 08:30-17:00; Sa 08:30-16:00,Western Union,Q861042

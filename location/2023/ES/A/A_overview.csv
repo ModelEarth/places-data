@@ -2,6 +2,411 @@ City,Place Name,Zipcode,Name
 Elche-Elx,alamo,,unknown,Alicante-Elche Airport
 Orihuela,alamo,,unknown,Orihuela Miguel Hernandez Estacion
 Elch-Elx,alamo,,unknown,Elche Train Station
+Alacant,aldi_nord_es,,unknown,ALDI
+Alicante,aldi_nord_es,,unknown,ALDI
+Alfaz del Pí,aldi_nord_es,,unknown,ALDI
+Torrevieja,aldi_nord_es,,unknown,ALDI
+Benidorm,aldi_nord_es,,unknown,ALDI
+Orihuela,aldi_nord_es,,unknown,ALDI
+Alicante (Alacant),aldi_nord_es,,unknown,ALDI
+Callosa de Segura,aldi_nord_es,,unknown,ALDI
+La Nucia,aldi_nord_es,,unknown,ALDI
+Vergel,aldi_nord_es,,unknown,ALDI
+Santa Pola,aldi_nord_es,,unknown,ALDI
+Denia,aldi_nord_es,,unknown,ALDI
+Petrer,aldi_nord_es,,unknown,ALDI
+Teulada,aldi_nord_es,,unknown,ALDI
+Castalla,aldi_nord_es,,unknown,ALDI
+Pilar de la Horadada,aldi_nord_es,,unknown,ALDI
+Ciudad Quesada,aldi_nord_es,,unknown,ALDI
+Calpe,aldi_nord_es,,unknown,ALDI
+Sant Joan d'Alacant,aldi_nord_es,,unknown,ALDI
+San Fulgencio,aldi_nord_es,,unknown,ALDI
+Ibi,aldi_nord_es,,unknown,ALDI
+Elche,aldi_nord_es,,unknown,ALDI
+Ondara,aldi_nord_es,,unknown,ALDI
+Aspe,aldi_nord_es,,unknown,ALDI
+San Vicente del Raspeig,aldi_nord_es,,unknown,ALDI
+Xàbia,aldi_nord_es,,unknown,ALDI
+Novelda,aldi_nord_es,,unknown,ALDI
+Elx,aldi_nord_es,,unknown,ALDI
+El Gran Alacant,aldi_nord_es,,unknown,ALDI
+Alcoi,aldi_nord_es,,unknown,ALDI
+El Campello,aldi_nord_es,,unknown,ALDI
+Perillo – Oleiros,audi,Avda. das Mariñas 285 15172 Perillo – Oleiros,unknown,ARROJO
+El Ferrol,audi,Avda. Nicasio Pérez 17 15407 El Ferrol,unknown,AUTOGÁNDARA
+Porriño,audi,C/ Sequeiras 162 36400 Porriño,unknown,TALLERES GUMERJO
+Lugo,audi,Rúa do Vidrio Polígono Ceao parcela 10 27003 Lugo,unknown,ROYSAN AUTO
+Santiago de Compostela,audi,Carretera de la Coruna Km. 59200 15705 Santiago de Compostela,unknown,BONAVAL PREMIUM
+Orense,audi,Ctra. Madrid km 231 32911 Orense,unknown,APERSA
+Pontevedra,audi,Casas Novas 26 36164 Pontevedra,unknown,VEPERSA
+Villagarcía de A.,audi,Pol. Comercial Trabanca - Badiña parcela 1 36600 Villagarcía de A.,unknown,VEPERSA
+Lugo,audi,Calle A esquina F parcela K 1.11 27003 Lugo,unknown,AUDI CENTER LUGO
+Orense,audi,Av. de Zamora 135 32005 Orense,unknown,APERSA
+SANTIAGO DE COMPOSTELA,audi,Ciudad del Transporte Calle B - 15890 SANTIAGO DE COMPOSTELA,unknown,BONAVAL
+Vigo,audi,Avda. Madrid 193-195 36214 Vigo,unknown,PEREZ RUMBAO CAR
+El Ferrol,audi,Avda. Nicasio Pérez 22 15407 El Ferrol,unknown,GANDARA MOTOR 
+Alicante,avis,,unknown,Avis Spain Alicante Airport
+Torrevieja,bmw_group,,unknown,Hispamóvil
+El Verger,bmw_group,,unknown,Fersán
+Cocentaina,bmw_group,,unknown,Móvil Begar
+Elche,bmw_group,,unknown,Hispamóvil
+San Carlos-Redován,bmw_group,,unknown,Hispamóvil
+San Juan,bmw_group,,unknown,Fersán
+Alicante,bmw_group,,unknown,Móvil Begar
+Finestrat,bmw_group,,unknown,Fersán
+Petrer,bmw_group,,unknown,Móvil Begar
+Linares,burgerking,,unknown,Burger King
+Alfafar,burgerking,,unknown,Burger King
+Torrelavega,burgerking,,unknown,Burger King
+Petrer,burgerking,,unknown,Burger King
+Ibi,burgerking,,unknown,Burger King
+Alcoy,burgerking,,unknown,Burger King
+Novelda,burgerking,,unknown,Burger King
+Crevillente,burgerking,,unknown,Burger King
+Alicante,burgerking,,unknown,Burger King
+Orihuela,burgerking,,unknown,Burger King
+Elche,burgerking,,unknown,Burger King
+San Vicente del Raspeig,burgerking,,unknown,Burger King
+El Altet,burgerking,,unknown,Burger King
+San Juan  ,burgerking,,unknown,Burger King
+Irun,burgerking,,unknown,Burger King
+Santa Pola,burgerking,,unknown,Burger King
+Ondara,burgerking,,unknown,Burger King
+San Fulgencio,burgerking,,unknown,Burger King
+Finestrat,burgerking,,unknown,Burger King
+Denia,burgerking,,unknown,Burger King
+La Nucia,burgerking,,unknown,Burger King
+Benidorm,burgerking,,unknown,Burger King
+Alfaz del Pi,burgerking,,unknown,Burger King
+Torrevieja,burgerking,,unknown,Burger King
+Calpe,burgerking,,unknown,Burger King
+Pilar de la Horadada,burgerking,,unknown,Burger King
+Orense,burgerking,,unknown,Burger King
+Lugo,burgerking,,unknown,Burger King
+Pontevedra,burgerking,,unknown,Burger King
+Sanxenxo,burgerking,,unknown,Burger King
+Villanueva de Arosa,burgerking,,unknown,Burger King
+Sabadell,burgerking,,unknown,Burger King
+La Coru�a ,burgerking,,unknown,Burger King
+Finestrat,carrefour_es,,unknown,Carrefour Express EESS Finestrat
+Elche,carrefour_es,,unknown,Viajes Carrefour Elche 3
+Alicante,carrefour_es,,unknown,Carrefour Express Avenida Alcoy - Alicante
+Cocentaina,carrefour_es,,unknown,EESS L´Altet - Cocentaina
+Petrer,carrefour_es,,unknown,Carrefour Express EESS El Cid
+Orihuela Costa,carrefour_es,,unknown,Carrefour Playas de Orihuela
+San Juan,carrefour_es,,unknown,Viajes Carrefour San Juan 2
+Torrevieja,carrefour_es,,unknown,Carrefour Express EESS Las Salinas
+San Vicente de Raspeig,carrefour_es,,unknown,EESS San Vicente de Raspeig
+Benidorm,carrefour_es,,unknown,Viajes Carrefour Benidorm
+Teulada,carrefour_es,,unknown,Carrefour Market Moraira
+Orihuela,carrefour_es,,unknown,Carrefour Express EESS Campoamor II
+Villajoyosa,carrefour_es,,unknown,Carrefour Express EESS La Marina II - Villajoyosa
+Almoradí,carrefour_es,,unknown,Carrefour Express EESS San Rafael
+Elda,carrefour_es,,unknown,Viajes Carrefour Elda 4
+Alcoy,carrefour_es,,unknown,Viajes Carrefour Alcoy 1
+Albufereta,carrefour_es,,unknown,Carrefour Express EESS Rutazar - Alicante
+Santa Pola,carrefour_es,,unknown,EESS Santa Pola
+Villena,carrefour_es,,unknown,Carrefour Express EESS La Morenica - Alicante
+Pilar de la Horadada,carrefour_es,,unknown,Carrefour Express EESS Pilar de la Horadada II
+El Alabastro,carrefour_es,,unknown,Carrefour Express EESS Ibi
+Denia,carrefour_es,,unknown,Carrefour Denia
+Ondara,carrefour_es,,unknown,Viajes Carrefour Ondara 1
+Aspe,carrefour_es,,unknown,Carrefour Express EESS Lavalle
+Jávea,carrefour_es,,unknown,Carrefour Express Jávea - Alicante
+Muro de Alcoy,carrefour_es,,unknown,Carrefour Express EESS Muro de Alcoy
+Santa Faz,carrefour_es,,unknown,Carrefour Express EESS Feroyl
+San Vicente del Raspeig,carrefour_es,,unknown,Viajes Carrefour San Vicente del Raspeig 1
+Xixona,carrefour_es,,unknown,Carrefour Express EESS Xixona
+Jalón,carrefour_es,,unknown,Carrefour Express EESS Fernández Murube - Sevilla
+Teluada,carrefour_es,,unknown,Carrefour Express CEPSA Moraira
+Dehesa Campoamor - Orihuela ,carrefour_es,,unknown,Carrefour Express Gustavo Adolfo Becquer
+Guardamar del Segura,carrefour_es,,unknown,"Carrefour Express Guardamar - Calle Mayor, 4"
+Sax,carrefour_es,,unknown,Carrefour Express EESS Santa Eulalia
+Guardamar,carrefour_es,,unknown,"Carrefour Express Avenida del Puerto, 3 - Guardamar"
+Sant Vicent del Raspeig,crocs_eu,,unknown,Crocs Outlet Alicante
+Santiago de Compostela,deichmann,,unknown,"DEICHMANN tienda Santiago de Compostela Avenida Do Camiño Francés, 3"
+Lugo,deichmann,,unknown,"DEICHMANN tienda Lugo Avenida Infanta Elena Duque De Lugo, 213"
+A Coruña,deichmann,,unknown,DEICHMANN tienda A Coruña Estrada De Baños De Arteixo 43
+Tomino,fedex,,unknown,unknown
+Silleda,fedex,,unknown,unknown
+Sanxenxo,fedex,,unknown,unknown
+Redondela,fedex,,unknown,unknown
+Randufe,fedex,,unknown,unknown
+Pontevedra,fedex,,unknown,unknown
+Ponteareas,fedex,,unknown,unknown
+Poio,fedex,,unknown,unknown
+Pereiras,fedex,,unknown,FedEx Station
+O Porrino,fedex,,unknown,unknown
+O Grove,fedex,,unknown,unknown
+Nigran,fedex,,unknown,unknown
+Moana,fedex,,unknown,unknown
+Meira,fedex,,unknown,unknown
+Marin,fedex,,unknown,unknown
+Lalin,fedex,,unknown,unknown
+Gondomar,fedex,,unknown,unknown
+Gijon,fedex,,unknown,unknown
+Chapela,fedex,,unknown,unknown
+Cangas,fedex,,unknown,unknown
+Cambados,fedex,,unknown,unknown
+Caldas De Reis,fedex,,unknown,unknown
+Bueu,fedex,,unknown,unknown
+Baiona,fedex,,unknown,unknown
+Arealonga,fedex,,unknown,unknown
+Arcade,fedex,,unknown,unknown
+A Illa De Arousa,fedex,,unknown,unknown
+A Guarda,fedex,,unknown,unknown
+Lugo,hm,,unknown,C.C. As Termas
+Vigo,hm,,unknown,C.C. Vialia Vigo
+A Coruña,hm,,unknown,C.C. Marineda City
+Orense,hm,,unknown,"Rua Do paseo, 1"
+Pontevedra,hm,,unknown,"Calle Benito Corbal, 15"
+Santiago de Compostela,hm,,unknown,C.C. As Cancelas
+El ferrol (La Coruña),hm,,unknown,Polígono de la Gandara s/n
+Provincia de Lugo,ionity,,unknown,O Corgo Norte
+Pilar de la Horadada,mcdonalds_es,calle mayor 148,unknown,Pilar de la Horadada
+Orihuela Costa,mcdonalds_es,C/ Malaquita S/N,unknown,La Zenia
+Orihuela Costa,mcdonalds_es,Centro Comercial Punta Marina | Ctra. N.332 Km. 54,unknown,Torrevieja Punta Marina
+Torrevieja,mcdonalds_es,Carretera Comarcal Crevillente nº 3321 | s/n frente a C.C. Habaneras,unknown,Torrevieja
+Benijofar,mcdonalds_es,Calle Ramón y Cajal  12 ,unknown,Beníjofar
+Elche,mcdonalds_es,Centro Comercial Aljub | C/ Jacarilla s/n - Locales 10-11,unknown,EROSKI
+Elche,mcdonalds_es,C/ Almansa nº68 | esq. C/ Monovar,unknown,CARRUS
+Novelda,mcdonalds_es,Av. Jesus Navarro Jover,unknown,Novelda
+Elche,mcdonalds_es,Ctra. N-340 Alicante a Murcia | Sector E-25 | Pol. Ind. Altabix,unknown,McDONALDS ELCHE NORTE
+Petrer,mcdonalds_es,Avenida del Guirney nº 8,unknown,Petrer
+Santa Pola,mcdonalds_es,Carretera de Elche nº 9,unknown,SANTA POLA
+Alicante,mcdonalds_es,Avda Alcalde Lorenzo Carbonell 75-77  ,unknown,Mc Donald's Lorenzo Carbonell
+Alicante,mcdonalds_es,C/ Ciudad Real nº 28,unknown,Doctor Rico
+Alicante,mcdonalds_es,Avda. Universidad s/n | Polígono Industrial Rabasa,unknown,Alicante Universidad
+San Vicente del Raspeig,mcdonalds_es,Calle Perú,unknown,Mc Donald´s San Vicente del Raspeig
+Alicante,mcdonalds_es,Explanada de España nº 8,unknown,Alicante Explanada
+Alicante,mcdonalds_es,Centro Comercial Plaza Mar II | Avda. de Denia s/n | Locales R1/R2,unknown,Centro Comercial Plaza Mar 2
+Alicante,mcdonalds_es,Avda. Antonio Ramos Carratalá nº 26,unknown,Alicante Vistahermosa
+Alicante,mcdonalds_es,Avda. de Denia nº 175,unknown,Santa Faz
+Ibi,mcdonalds_es,Avenida de la industria 39,unknown,Ibi 
+Playa de San Juan,mcdonalds_es,Avda. Niza nº 12,unknown,SAN JUAN PLAYA
+Campello,mcdonalds_es,C/ San Ramón 10,unknown,El Campello
+Alcoy,mcdonalds_es,C/ Valencia nº 15-A,unknown,Alcoy
+Finestrat,mcdonalds_es,Avenida de Picasso s/n | Esquina Rey Jaime I,unknown,Finestrat Avda Picasso
+Benidorm,mcdonalds_es,Plaza de la Hispanidad nº3,unknown,Benidorm
+Benidorm,mcdonalds_es,Avenida Alfonso Puchades nº 49,unknown,Benidorm Alfonso Puchades
+Benidorm,mcdonalds_es,Avda. Madrid nº 33 | Edificio Almadraba Local 1 | Rincón de Loix,unknown,Benidorm Playa
+Beniform,mcdonalds_es,Doctor Severo Ochoa 48,unknown,Severo Ochoa
+Alfaz del Pí,mcdonalds_es,Ctra. N-332 con Avd. Albir,unknown,Alfaz del Pí
+Calpe,mcdonalds_es,Avda. de los Ejercitos Españoles | esq. C/ Malta nº 2,unknown,McDonald's  Calpe
+Ondara,mcdonalds_es,Centro Comercial Portal de la Marina | C/ Costa Blanca s/n,unknown,Ondara
+Denia,mcdonalds_es,Avda. Negreals nº 13 | Ctra. Denia a Ondara,unknown,Denia
+Jávea,mcdonalds_es,José Espronceda 2,unknown,Javea
+San Salvador de Muxa,mercedes_benz,,unknown,"DITRAM AUTOMOCION, S.L.U."
+Betanzos,mercedes_benz,,unknown,"LOUZAO VEHICULOS INDUSTRIALES, S.L.U."
+Porriño,mercedes_benz,,unknown,"AUTOMOCIÓN GALICIA SUR, S.L."
+Villagarcía de Arosa,mercedes_benz,,unknown,"TALLERES FERNANDEZ GARCIA, S.L."
+Vilaboa,mercedes_benz,,unknown,"AUTOMÓVILES LOUZAO, S.L.U."
+El Ferrol,mercedes_benz,,unknown,"AUTOMÓVILES LOUZAO, S.L.U."
+Santiago de Compostela,mercedes_benz,,unknown,"AUTOMÓVILES LOUZAO, S.L.U."
+Carballo,mercedes_benz,,unknown,"TALLERES FELIPE E HIJOS, S.L."
+Perillo-Oleiros,mercedes_benz,,unknown,"AUTOMÓVILES LOUZAO, S.L.U."
+Vigo,mercedes_benz,,unknown,"AUTOMÓVILES LOUZAO, S.L.U."
+San Ciprián de Viñas,mercedes_benz,,unknown,"AUTOMÓVILES LOUZAO, S.L.U."
+San Cibrao das Viñas,mercedes_benz,,unknown,"LOUZAO VEHICULOS INDUSTRIALES, S.L.U."
 Elche Elx,national,,unknown,Alicante-Elche Airport
 Orihuela,national,,unknown,Orihuela Miguel Hernandez Estacion de Tren
 Elche-Elx,national,,unknown,Elche Ave Estacion
+Alicante,ovs,,unknown,OVS Kids Alicante
+La Coruña,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+A Coruña,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Albatera,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Calpe,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Elche,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Orihuela,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Rojales,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+San Gabriel,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Benidorm,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Alcoy,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Alfaz del Pi,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Alicante,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Almoradí,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Callosa de Segura,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Calp,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Campello,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Crevillente,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Denia,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Elda,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Guardamar del Segura,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Ibi,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Jávea,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Novelda,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Petrer,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+San Vicente del Raspeig,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
+Provincia da Coruna,pepco,,unknown,Pepco
+Provincia de Pontevedra,pepco,,unknown,Pepco
+ELX/ELCHE,shell,,unknown,ELCHE
+ELCHE (PARQUE INDUSTRIAL),shell,,unknown,PARQUE EMPRESARIAL ELCHE
+ALICANTE,shell,,unknown,RABASSA
+SAN VICENTE DE RASPEIG,shell,,unknown,LA ALMAZARA
+REDOVAN,shell,,unknown,REDOVAN
+ELDA,shell,,unknown,ELDA
+PETREL,shell,,unknown,PETRER
+ORIHUELA,shell,,unknown,DESAMPARADOS
+EL CAMPELLO,shell,,unknown,EL CAMPELLO
+ALCOY,shell,,unknown,ALCOY
+PEDREGUER,shell,,unknown,PEDREGUER D
+DENIA,shell,,unknown,DENIA
+LUGO,shell,,unknown,LUGO
+Pontevedra,starbucks_eu,C.C. Vialia Estación de Vigo Praza Estación 136201   Vigo Pontevedra           Spain 36201 Pontevedra,unknown,Sbux C.C Vialia Vigo
+36204  PONTEVEDRA,starbucks_eu,Av. da Gran Vía 25 36204  PONTEVEDRA,unknown,ECI Vigo
+15006 A CORUÑA,starbucks_eu,Rúa Ramón y Cajal 57 15006 A Coruña 15006 A CORUÑA,unknown,ECI Ramon y Cajal
+15008  A CORUÑA,starbucks_eu,Avenida de Arteixo 43 15008 A Coruña 15008  A CORUÑA,unknown,ECI Marineda
+Vigo,tedi,,unknown,TEDi Comercio S.L.U.
+Boiro,tedi,,unknown,TEDi Comercio S.L.U.
+Vilagarcía de Arousa,tedi,,unknown,TEDi Comercio S.L.U.
+Carballo Coruña,tedi,,unknown,TEDi Comercio S.L.U.
+Arteixo,tedi,,unknown,TEDi Comercio S.L.U.
+A Coruña,tedi,,unknown,TEDi Comercio S.L.U.
+Lugo,tedi,,unknown,TEDi Comercio S.L.U.
+Narón,tedi,,unknown,TEDi Comercio S.L.U.
+Ferrol,tedi,,unknown,TEDi Comercio S.L.U.
+Ondara,vans,,unknown,Vans Store Ondara Cc Portal De La Marina
+Orihuela,vans,,unknown,Vans Store Cc Zenia Boulevard
+PILAR DE LA HORADADA,visa,,unknown,unknown
+ORIHUELA,visa,,unknown,unknown
+TORREVIEJA,visa,,unknown,unknown
+SAN MIGUEL DE SALINAS,visa,,unknown,unknown
+ROJALES,visa,,unknown,unknown
+GUARDAMAR DEL SEGURA,visa,,unknown,unknown
+ALMORADI,visa,,unknown,unknown
+CALLOSA DE SEGURA,visa,,unknown,unknown
+SAN FULGENCIO,visa,,unknown,unknown
+DOLORES,visa,,unknown,unknown
+COX,visa,,unknown,unknown
+ALBATERA,visa,,unknown,unknown
+SANTA POLA,visa,,unknown,unknown
+CREVILLENT,visa,,unknown,unknown
+ELCHE/ELX,visa,,unknown,unknown
+ELCHE,visa,,unknown,unknown
+ASPE,visa,,unknown,unknown
+ALICANTE,visa,,unknown,unknown
+ALICANTE/ALACANT,visa,,unknown,unknown
+ROMANA (LA),visa,,unknown,unknown
+NOVELDA,visa,,unknown,unknown
+MONFORTE DEL CID,visa,,unknown,unknown
+SAN VICENTE DEL RASPEIG,visa,,unknown,unknown
+SANT VICENT DEL RASPEIG,visa,,unknown,unknown
+SAN JUAN,visa,,unknown,unknown
+DENIA,visa,,unknown,unknown
+PINOS (EL),visa,,unknown,unknown
+MUTXAMEL,visa,,unknown,unknown
+CAMPELLO (EL),visa,,unknown,unknown
+AGOST,visa,,unknown,unknown
+MONOVAR,visa,,unknown,unknown
+ELDA,visa,,unknown,unknown
+PETRER,visa,,unknown,unknown
+VILLAJOYOSA,visa,,unknown,unknown
+BENIDORM,visa,,unknown,unknown
+JIJONA,visa,,unknown,unknown
+SAX,visa,,unknown,unknown
+LA VILA JOIOSA,visa,,unknown,unknown
+FINESTRAT,visa,,unknown,unknown
+L´ALFAS DEL PI,visa,,unknown,unknown
+ALFAZ DEL PI,visa,,unknown,unknown
+ALFAS DEL PI (L´),visa,,unknown,unknown
+ALTEA,visa,,unknown,unknown
+CASTALLA,visa,,unknown,unknown
+TORREMANZANAS/TORRE DE LES MACANES,visa,,unknown,unknown
+SELLA,visa,,unknown,unknown
+POLOP,visa,,unknown,unknown
+IBI,visa,,unknown,unknown
+BIAR,visa,,unknown,unknown
+NUCIA (LA),visa,,unknown,unknown
+VILLENA,visa,,unknown,unknown
+CALPE,visa,,unknown,unknown
+CALLOSA D´EN SARRIA,visa,,unknown,unknown
+TABERNA,visa,,unknown,unknown
+BOLULLA,visa,,unknown,unknown
+MORAIRA,visa,,unknown,unknown
+ALCOY,visa,,unknown,unknown
+BENEIXAMA,visa,,unknown,unknown
+BENISSA,visa,,unknown,unknown
+BANYERES DE MARIOLA,visa,,unknown,unknown
+TEULADA,visa,,unknown,unknown
+JALON,visa,,unknown,unknown
+COCENTAINA,visa,,unknown,unknown
+GATA DE GORGOS,visa,,unknown,unknown
+ALFAFARA,visa,,unknown,unknown
+JAVEA,visa,,unknown,unknown
+MURO DE ALCOY,visa,,unknown,unknown
+PEDREGUER,visa,,unknown,unknown
+BENIARRES,visa,,unknown,unknown
+ONDARA,visa,,unknown,unknown
+PEGO,visa,,unknown,unknown
+EL VERGER,visa,,unknown,unknown
+Orihuela,vodafone_es,,unknown,Vodafone La Zenia Boulevard
+Aspe,vodafone_es,,unknown,Vodafone Aspe
+San Juan,vodafone_es,,unknown,Vodafone San Juan - Jaime I
+Javea,vodafone_es,,unknown,Vodafone Javea
+Villajoyosa,vodafone_es,,unknown,Vodafone Villajoyosa - Pais Valencià
+Elche,vodafone_es,,unknown,Vodafone Reina Victoria
+Santa Pola,vodafone_es,,unknown,Vodafone Santa Pola - Pza de la Glorieta
+Elda,vodafone_es,,unknown,Vodafone Elda - Mayor
+Cabo Huertas,vodafone_es,,unknown,Vodafone Cabo Huertas
+Alcoy,vodafone_es,,unknown,Vodafone Alzamora
+San Vicente De Raspeig,vodafone_es,,unknown,Vodafone San Vicente de Raspeig
+Alicante,vodafone_es,,unknown,Vodafone Media Markt Finestrat
+Petrer,vodafone_es,,unknown,Vodafone Carrefour Petrer
+Finestrat,vodafone_es,,unknown,Vodafone Carrefour Finestrat
+Calpe,vodafone_es,,unknown,Vodafone Calpe– CC Plaza Central
+Guardamar del Segura,vodafone_es,,unknown,Punto Vodafone Guardamar del Segura
+Campello,vodafone_es,,unknown,Vodafone Campello
+Novelda,vodafone_es,,unknown,Punto Vodafone Novelda
+Ibi,vodafone_es,,unknown,Vodafone Ibi
+Denia,vodafone_es,,unknown,Vodafone Marqués de Campo
+Torrevieja,vodafone_es,,unknown,Vodafone Carrefour Torrevieja
+Ondara,vodafone_es,,unknown,Vodafone CC Portal de la Marina
+Altea,vodafone_es,,unknown,Vodafone Altea
+Benidorm,vodafone_es,,unknown,Vodafone Benidorm - Ortuño
+Villena,vodafone_es,,unknown,Vodafone Villena
+Agost,western_union,,unknown,CORREOS Y TELEGRAFOS
+Alicante,western_union,,unknown,CORREOS Y TELEGRAFOS
+Villajoyosa,western_union,,unknown,CORREOS Y TELEGRAFOS
+El Pinos,western_union,,unknown,CORREOS Y TELEGRAFOS
+El Campello,western_union,,unknown,LOCUTORIO EL CAMPELLO
+Novelda,western_union,,unknown,CORREOS Y TELEGRAFOS
+Aspe,western_union,,unknown,CORREOS Y TELEGRAFOS
+Sant Joan D Alacant,western_union,,unknown,CORREOS Y TELEGRAFOS
+San Vicente Del Raspeig,western_union,,unknown,LOCUTORIO LATINOS
+Mutxamel,western_union,,unknown,PAPELERIA XOCOLATE
+Monforte Del Cid,western_union,,unknown,CORREOS Y TELEGRAFOS
+Alacant Alicante,western_union,,unknown,SUPERMERCADO ESPANA
+Elche,western_union,,unknown,CORREOS Y TELEGRAFOS
+Torrellano,western_union,,unknown,CORREOS Y TELEGRAFOS
+Albatera,western_union,,unknown,TABACOS EXP N 2
+Elx Elche,western_union,,unknown,LOCUTORIO AREA 503
+Crevillent,western_union,,unknown,CORREOS Y TELEGRAFOS
+Callosa De Segura,western_union,,unknown,CORREOS Y TELEGRAFOS
+Santa Pola,western_union,,unknown,LOCUTORIO GEM AT
+Catral,western_union,,unknown,TELEMOVIL
+Benejuzar,western_union,,unknown,CORREOS Y TELEGRAFOS
+Almoradi,western_union,,unknown,CORREOS Y TELEGRAFOS
+Orihuela,western_union,,unknown,CORREOS Y TELEGRAFOS
+San Isidro,western_union,,unknown,MINI MARKET SAN ISIDRO
+Rojales,western_union,,unknown,CORREOS Y TELEGRAFOS
+Dolores,western_union,,unknown,CIBER PHONE VEGABAJA
+Ciudad Quesada,western_union,,unknown,EUROCHANGE
+Guardamar Del Segura,western_union,,unknown,CORREOS Y TELEGRAFOS
+San Miguel De Salinas,western_union,,unknown,ESTANCO MERCEDES
+Torrevieja,western_union,,unknown,LOCUTORIO CENTRAL GAMES
+Pilar De La Horadada,western_union,,unknown,LOCUTORIO DAYANA
+Benidorm,western_union,,unknown,SUPERMAXI
+La Nucia,western_union,,unknown,URBANGRAF
+Callosa D En Sarria,western_union,,unknown,CORREOS Y TELEGRAFOS
+Altea,western_union,,unknown,CORREOS Y TELEGRAFOS
+Pego,western_union,,unknown,CORREOS Y TELEGRAFOS
+Gata De Gorgos,western_union,,unknown,CA DOLORETES
+Teulada,western_union,,unknown,CORREOS Y TELEGRAFOS
+El Verger,western_union,,unknown,CORREOS Y TELEGRAFOS
+Ondara,western_union,,unknown,CORREOS Y TELEGRAFOS
+Javea,western_union,,unknown,CORREOS Y TELEGRAFOS
+Denia,western_union,,unknown,KIARA CYBER LOCUTORIO
+Pedreguer,western_union,,unknown,CORREOS Y TELEGRAFOS
+Benissa,western_union,,unknown,CORREOS Y TELEGRAFOS
+Calp,western_union,,unknown,TECNOCELLPHONE

@@ -1,4 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+6,agnvet_au,Rochester,"89 Lowry Street, Rochester VIC 3561, Australia",Rochester,Victoria,,AU,+61 3 5484 3844,,,AGnVET,Q119263284
+57,agnvet_au,Rochester,"2-4 Malloy Street, Rochester VIC 3561, Australia",Rochester,Victoria,,AU,+61 3 5484 1321,,,AGnVET,Q119263284
+64,agnvet_au,Rochester,"Campaspe Irrigation - Rochester, 81 Lowry Street, Rochester VIC 3561, Australia",Rochester,Victoria,,AU,+61 3 5484 1619,,,AGnVET,Q119263284
+69,agnvet_au,Rochester,"68 Francis Street, Rochester VIC 3561, Australia",Rochester,Victoria,,AU,+61 3 5437 3174,,,AGnVET,Q119263284
+235,ag_warehouse_au,Rochester,,Rochester,Victoria,,AU,+61 3 5484 1005,,Mo-Fr 08:00-17:00; Sa 09:00-12:00,AG Warehouse,Q119261591
 RED0009835,australia_post_au,,,NANNEELLA,VIC,,AU,,,,Australia Post,Q1142936
 361674_PO,australia_post_au,NANNEELLA LPO,,NANNEELLA,VIC,,AU,+61 3 5484 5370,,,Australia Post,Q1142936
 RED0009833,australia_post_au,,,ROCHESTER,VIC,,AU,,,,Australia Post,Q1142936
@@ -7,6 +12,8 @@ RED0009831,australia_post_au,,,ROCHESTER,VIC,,AU,,,,Australia Post,Q1142936
 RED0009834,australia_post_au,,,ROCHESTER,VIC,,AU,,,,Australia Post,Q1142936
 RED0009832,australia_post_au,,,ROCHESTER,VIC,,AU,,,,Australia Post,Q1142936
 0337,bp,BP ROCHESTER,,ROCHESTER,VIC,,AU,+61 3 5484 1499,,Mo-Su 06:00-21:00,BP,Q152057
+1043,ray_white_au_nz,Ray White Rochester,,Rochester,Victoria,,AU,+61 3 5484 2400,http://www.raywhiterochester.com.au/,,Ray White,Q81077729
+1093,ray_white_au_nz,Ray White Rural Rochester,,Rochester,Victoria,,AU,+61 3 5484 2400,http://www.raywhiterochester.com.au/,,Ray White,Q81077729
 4459,sportspower_au,Rochester,,Rochester,VIC,,AU,+61 3 5484 1494,https://www.sportspower.com.au/pages/sportspower-rochester,Mo-Fr 09:00-17:30; Sa 09:00-12:00,SportsPower,Q117747652
 2299,terry_white_chemmart_au,TerryWhite Chemmart Rochester,,Rochester,VIC,,AU,+61 3 5484 1025,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-rochester,Mo-Fr 09:00-17:30; Sa 09:00-12:00,Terry White Chemmart,Q24089773
 ,visa,,,ROCHESTER,VIC,,AU,,,,,

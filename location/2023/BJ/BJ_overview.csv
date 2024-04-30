@@ -3,7 +3,7 @@ UNKNOWN,accor,unknown,3
 VEDOKOROUTEDELOME,avis,Cotonou,1
 AEROPORTCADJEHOUN,avis,Cotonou,1
 BENIN,bmw_group,Cotonou,1
-COTONOU,deloitte,unknown,1
+MO,deloitte,unknown,1
 UNKNOWN,ford,Cotonou,1
 UNKNOWN,moneygram,COTONOU,501
 UNKNOWN,moneygram,MALANVILLE,3
@@ -96,136 +96,136 @@ UNKNOWN,visa,PORTO NOVO,1
 UNKNOWN,visa,SEME,1
 UNKNOWN,visa,BOHICON,1
 UNKNOWN,visa,PARAKOU,2
-OUEME,western_union,Porto Novo,58
-COLLINES,western_union,Glazoue,2
-COLLINES,western_union,Savalou,1
-COLLINES,western_union,Dassa-zoume,3
-ATLANTIQUE,western_union,Dassa Zoume,1
+OU,western_union,Porto Novo,58
+CO,western_union,Glazoue,2
+CO,western_union,Savalou,1
+CO,western_union,Dassa-zoume,3
+AQ,western_union,Dassa Zoume,1
 ZOU,western_union,Djidja,1
-COLLINES,western_union,Save,1
-COLLINES,western_union,Paouignan,1
+CO,western_union,Save,1
+CO,western_union,Paouignan,1
 ZOU,western_union,Bohicon,6
 ZOU,western_union,Abomey,8
 BOHICON,western_union,Bohicon,3
-COUFFO,western_union,Couffo,1
-KOUFFO,western_union,Aplahoue,1
-LITTORAL,western_union,Cotonou,217
+KO,western_union,Couffo,1
+KO,western_union,Aplahoue,1
+LI,western_union,Cotonou,217
 UNKNOWN,western_union,Abomey,1
-COUFFO,western_union,Klouekanme,1
+KO,western_union,Klouekanme,1
 UNKNOWN,western_union,Bohicon,2
-PLATEAU,western_union,Ketou,1
+PL,western_union,Ketou,1
 ZOU,western_union,Zagnanado,1
 ZOU,western_union,Cove,2
 ZOU,western_union,Zogbodomey,1
-MONO,western_union,Djakotome,1
-MONO,western_union,Athieme,1
-MONO,western_union,Lokossa,5
+MO,western_union,Djakotome,1
+MO,western_union,Athieme,1
+MO,western_union,Lokossa,5
 UNKNOWN,western_union,Lokossa,2
-ATLANTIQUE,western_union,Lokossa,1
+AQ,western_union,Lokossa,1
 ZOU,western_union,Ouinhi,1
-PLATEAU,western_union,Pobe,1
-MONO,western_union,Se,1
-MONO,western_union,Lobogo,1
-ATLANTIQUE,western_union,Toffo,1
-PLATEAU,western_union,Adja Ouere,1
+PL,western_union,Pobe,1
+MO,western_union,Se,1
+MO,western_union,Lobogo,1
+AQ,western_union,Toffo,1
+PL,western_union,Adja Ouere,1
 UNKNOWN,western_union,Allada,5
-ATLANTIQUE,western_union,Cocotomey,4
-ATLANTIQUE,western_union,Allada,4
-MONO,western_union,Bopa,1
+AQ,western_union,Cocotomey,4
+AQ,western_union,Allada,4
+MO,western_union,Bopa,1
 UNKNOWN,western_union,Porto Novo,16
-OUEME,western_union,Bonou,1
+OU,western_union,Bonou,1
 UNKNOWN,western_union,Pobe,1
 ABOMEYCALAVI,western_union,Abomey Calavi,5
 UNKNOWN,western_union,Ouidah,4
-ATLANTIQUE,western_union,Ouidah,4
-OUIDAH2,western_union,Ouidah,1
-ATLANTIQUE,western_union,Calavi,18
+AQ,western_union,Ouidah,4
+BO,western_union,Ouidah,1
+AQ,western_union,Calavi,18
 COME,western_union,Come,1
-MONO,western_union,Grand  Popo,1
-MONO,western_union,Come,1
-ATLANTIQUE,western_union,Hilla-condji,1
-MONO,western_union,Hilacondji,1
-OUEME,western_union,Adjohoun,2
-ATLANTIQUE,western_union,Abomey Calavi,38
-OUEME,western_union,Sakete,1
-ATLANTIQUE,western_union,Tori,1
-ATLANTIQUE,western_union,Kpomasse,1
-OUEME,western_union,Dangbo,1
-OUEME,western_union,Akpro Misserete,5
+MO,western_union,Grand  Popo,1
+MO,western_union,Come,1
+AQ,western_union,Hilla-condji,1
+MO,western_union,Hilacondji,1
+OU,western_union,Adjohoun,2
+AQ,western_union,Abomey Calavi,38
+OU,western_union,Sakete,1
+AQ,western_union,Tori,1
+AQ,western_union,Kpomasse,1
+OU,western_union,Dangbo,1
+OU,western_union,Akpro Misserete,5
 UNKNOWN,western_union,Cotonou,45
-ATLANTIQUE,western_union,Calavi Ouedo,1
-ATLANTIQUE,western_union,Hevie,2
+AQ,western_union,Calavi Ouedo,1
+AQ,western_union,Hevie,2
 UNKNOWN,western_union,Abomey Calavi,17
-ATLANTIQUE,western_union,Pahou,2
-ATLANTIQUE,western_union,Abomey-calavi,4
-ATLANTIQUE,western_union,Abomey  Calavi,2
+AQ,western_union,Pahou,2
+AQ,western_union,Abomey-calavi,4
+AQ,western_union,Abomey  Calavi,2
 UNKNOWN,western_union,Calavi,3
 CALAVI,western_union,Abomey Calavi,2
 CALAVI,western_union,Calavi,1
 UNKNOWN,western_union,Godomey,1
-ATLANTIQUE,western_union,Godomey,3
-OUEME,western_union,Misserete,1
-OUEME,western_union,Avrankou,2
-ATLANTIQUE,western_union,Cocotomeu,1
-OUEME,western_union,Adjarra,2
-ATLANTIQUE,western_union,Dekounbe,1
-COTONOU,western_union,Cotonou,9
-OUEME,western_union,Porto-novo,7
-ATLANTIQUE,western_union,Porto Novo,2
-OUEME,western_union,Porto,1
-COTONOU,western_union,Kouhounou,1
+AQ,western_union,Godomey,3
+OU,western_union,Misserete,1
+OU,western_union,Avrankou,2
+AQ,western_union,Cocotomeu,1
+OU,western_union,Adjarra,2
+AQ,western_union,Dekounbe,1
+MO,western_union,Cotonou,9
+OU,western_union,Porto-novo,7
+AQ,western_union,Porto Novo,2
+OU,western_union,Porto,1
+MO,western_union,Kouhounou,1
 PORTONOVO,western_union,Porto Novo,4
 229,western_union,Cotonou,1
 LIMITSBYLINTLBYAGENT,western_union,Cotonou,1
 BENIN,western_union,Cotonou,3
-OUEME,western_union,Oueme,1
+OU,western_union,Oueme,1
 UNKNOWN,western_union,A,1
-LITTORAL,western_union,Akpakpa,1
-LITTORAL,western_union,00871031,1
-ATLANTIQUE,western_union,Pobe,1
-ATLANTIQUE,western_union,Savalou,1
-OUEME,western_union,Seme Kpodji,11
-OUEME,western_union,Seme Podji,4
-ATLANTIQUE,western_union,Malanville,1
-ATAKORA,western_union,Natitingou,6
-ALIBORI,western_union,Kandi,3
-ATLANTIQUE,western_union,Igolo,1
-ATLANTIQUE,western_union,Bohicon,1
+LI,western_union,Akpakpa,1
+LI,western_union,00871031,1
+AQ,western_union,Pobe,1
+AQ,western_union,Savalou,1
+OU,western_union,Seme Kpodji,11
+OU,western_union,Seme Podji,4
+AQ,western_union,Malanville,1
+AK,western_union,Natitingou,6
+AL,western_union,Kandi,3
+AQ,western_union,Igolo,1
+AQ,western_union,Bohicon,1
 ZOU,western_union,Save,1
-DONGA,western_union,Djougou,5
+DO,western_union,Djougou,5
 UNKNOWN,western_union,Seme Kpodji,3
 UNKNOWN,western_union,Seme Kpodi,1
-ALIBORI,western_union,Bembereke,1
-BORGOU,western_union,Ndali,2
-ALIBORI,western_union,Gogounou,1
-BORGOU,western_union,Bembereke,1
-ALIBORI,western_union,Malanville,2
-BORGOU,western_union,Kandi,1
-ATLANTIQUE,western_union,Kandi,1
-BORGOU,western_union,Nikki,1
-BORGOU,western_union,Cotonou,1
-ALIBORI,western_union,Segbana,1
-COLLINES,western_union,Bante,1
-BORGOU,western_union,Tchaourou,2
-COLLINES,western_union,Ouesse,1
-ATACORA,western_union,Parakou,1
-ATLANTIQUE,western_union,Parakou,3
-BORGOU,western_union,Parakou,13
+AL,western_union,Bembereke,1
+BO,western_union,Ndali,2
+AL,western_union,Gogounou,1
+BO,western_union,Bembereke,1
+AL,western_union,Malanville,2
+BO,western_union,Kandi,1
+AQ,western_union,Kandi,1
+BO,western_union,Nikki,1
+BO,western_union,Cotonou,1
+AL,western_union,Segbana,1
+CO,western_union,Bante,1
+BO,western_union,Tchaourou,2
+CO,western_union,Ouesse,1
+AK,western_union,Parakou,1
+AQ,western_union,Parakou,3
+BO,western_union,Parakou,13
 PARAKOU,western_union,Parakou,1
-COLLINES,western_union,Pira,1
-ALIBORI,western_union,Parakou,1
-COLLINES,western_union,Parakou,1
+CO,western_union,Pira,1
+AL,western_union,Parakou,1
+CO,western_union,Parakou,1
 UNKNOWN,western_union,Akpakpa,1
-ALIBORI,western_union,Cotonou,1
-DONGA,western_union,Bassila,3
-ALIBORI,western_union,Banikoara,2
-DONGA,western_union,Banikoara,1
-ATAKORA,western_union,Kerou,1
-BORGOU,western_union,Djougou,1
-ATAKORA,western_union,Pehunco,1
-ATAKORA,western_union,Kouande,1
-ALIBORI,western_union,Ouake,1
-DONGA,western_union,Copargo,1
-ALIBORI,western_union,Natitingou,1
-ATAKORA,western_union,Boukoumbe,1
-ATAKORA,western_union,Tanguieta,2
+AL,western_union,Cotonou,1
+DO,western_union,Bassila,3
+AL,western_union,Banikoara,2
+DO,western_union,Banikoara,1
+AK,western_union,Kerou,1
+BO,western_union,Djougou,1
+AK,western_union,Pehunco,1
+AK,western_union,Kouande,1
+AL,western_union,Ouake,1
+DO,western_union,Copargo,1
+AL,western_union,Natitingou,1
+AK,western_union,Boukoumbe,1
+AK,western_union,Tanguieta,2

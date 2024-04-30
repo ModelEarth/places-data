@@ -1,9 +1,9 @@
 State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,4
-SUVA,avis,Suva,2
-NADI,avis,Nadi,1
-DENARAURETAILCOMPLEX,avis,Port Denarau,1
-LABASA,avis,Labasa,1
+13,avis,Suva,2
+E,avis,Nadi,1
+12,avis,Port Denarau,1
+01,avis,Labasa,1
 KOROTOGO,avis,Korotogo,1
 UNKNOWN,ernst_young,Suva,1
 UNKNOWN,ford,Nadi,2
@@ -40,8 +40,8 @@ UNKNOWN,moneygram,MAKOI,1
 UNKNOWN,moneygram,NANDI,1
 UNKNOWN,moneygram,WAIYEVO,1
 UNKNOWN,moneygram,LEVUKA,1
-NORTHERN,tops_at_spar,Umzimkhulu,1
-NORTHERN,tops_at_spar,Centurion,1
+N,tops_at_spar,Umzimkhulu,1
+N,tops_at_spar,Centurion,1
 UNKNOWN,totalenergies,NASINU,1
 UNKNOWN,totalenergies,NADI,2
 UNKNOWN,totalenergies,MAUFANGA,1
@@ -138,9 +138,9 @@ UNKNOWN,western_union,Korovou,1
 UNKNOWN,western_union,Labasa,6
 UNKNOWN,western_union,Vanua Levu,1
 UNKNOWN,western_union,Lomaivuna,1
-SAVUSAVU,western_union,Savusavu,1
+02,western_union,Savusavu,1
 UNKNOWN,western_union,Savusavu,2
-VANUALEVU,western_union,Savusavu,1
+14,western_union,Savusavu,1
 UNKNOWN,western_union,Levuka,1
 UNKNOWN,western_union,Tavua,3
 UNKNOWN,western_union,Vatukoula,1
@@ -153,4 +153,4 @@ UNKNOWN,western_union,Vunidaya,1
 UNKNOWN,western_union,Korolevu,1
 UNKNOWN,western_union,Qarani,1
 UNKNOWN,western_union,Kabara,1
-CENTRAL,western_union,Suva,1
+C,western_union,Suva,1

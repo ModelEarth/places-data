@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25897213,aldi_sud_au,ALDI Darlinghurst,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/darlinghurst/cnr-oxford-street-pelican-street,"Mo-Fr 08:30-20:00,08:30-21:00; Sa-Su 08:30-20:00",ALDI,Q41171672
 AU-1099,anytime_fitness,Anytime Fitness,,Surry Hills,NSW,,AU,+61 466 409 760,https://anytimefitness.com.au/gyms/au-1099/surry-hills-nsw-2010/,,Anytime Fitness,Q4778364
 RED0001407,australia_post_au,,,DARLINGHURST,NSW,,AU,,,,Australia Post,Q1142936
 RED0001409,australia_post_au,,,DARLINGHURST,NSW,,AU,,,,Australia Post,Q1142936
@@ -42,6 +43,8 @@ RED0001416,australia_post_au,,,SURRY HILLS,NSW,,AU,,,,Australia Post,Q1142936
 https://www.mcgrath.com.au/offices/422-surry-hills,mcgrath_au,McGrath Surry Hills,,Surry Hills,NSW,,AU,+61 2 8093 2200,https://www.mcgrath.com.au/offices/422-surry-hills,Mo-Fr 08:30-17:30; Sa 09:00-13:00,McGrath,Q105290661
 OF2803,oporto_au,Surry Hills,,Surry Hills,NSW,,AU,+61 2 9281 3969,https://www.oporto.com.au/locations/surry-hills,Mo-Fr 09:30-21:00; Sa 10:00-20:00; Su 11:00-20:00,Oporto,Q4412342
 OF2422,oporto_au,Oxford street,,Darlinghurst,NSW,,AU,+61 2 9264 6202,https://www.oporto.com.au/locations/oxford-street,Mo-Su 10:00-02:00,Oporto,Q4412342
+1808,ray_white_au_nz,Ray White Surry Hills,,Surry Hills,New South Wales,,AU,+61 2 9004 8800,raywhitesurryhills.com.au,,Ray White,Q81077729
+2091,ray_white_au_nz,Ray White Taylor and Partners,,Darlinghurst,New South Wales,,AU,+61 2 9043 8777,http://raywhitetaylorandpartners.com.au,,Ray White,Q81077729
 2127,seven_eleven_au,Elizabeth Street,,Surry Hills,NSW,,AU,+61 2 9212 7922,,24/7,7-Eleven,Q259340
 2072,seven_eleven_au,Surry Hills,,Surry Hills,NSW,,AU,+61 2 9212 0768,,24/7,7-Eleven,Q259340
 ,visa,,,STRAWBERRY HILLS,NSW,,AU,,,,,
@@ -52,6 +55,7 @@ OF2422,oporto_au,Oxford street,,Darlinghurst,NSW,,AU,+61 2 9264 6202,https://www
 ,visa,,,SURRY HILLS,NSW,,AU,,,,,
 ,visa,,,SURRY HILLS,NSW,,AU,,,,,
 ,visa,,,SURREY HILLS,NSW,,AU,,,,,
+,visa,,,SURRY HILLS,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,SURRY HILLS,NSW,,AU,,,,,
 ,visa,,,SURRY HILLS,NSW,,AU,,,,,
 ,visa,,,SURRY HILLS,NSW,,AU,,,,,

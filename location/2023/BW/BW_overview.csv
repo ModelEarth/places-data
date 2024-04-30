@@ -1,5 +1,5 @@
 State,Place Name,City,Establishments
-SOUTHEAST,audi,Gaborone,1
+SE,audi,Gaborone,1
 MAUN,avis,Maun,1
 KASANE,avis,Kasane,1
 GABORONE,avis,Gaborone,1
@@ -43,7 +43,7 @@ UNKNOWN,ford,Gaborone,1
 FRANCISTOWN,lovisa,Francistown,1
 FRANCISTOWN,lovisa,Farm Forest Hill,1
 GABORONE,lovisa,South East,1
-SOUTHEASTERN,lovisa,Garborone,1
+SE,lovisa,Garborone,1
 UNKNOWN,man_truck_and_bus,"Gaborone, Botswana",1
 UNKNOWN,man_truck_and_bus,Francistown,1
 UNKNOWN,marriott,Gaborone,1
@@ -101,17 +101,17 @@ BOTSWANA,shell,Mabutsane,1
 BOTSWANA,shell,Kang,1
 BOTSWANA,shell,Kasane,1
 BOTSWANA,shell,Tsabong,1
-CENTRAL,the_courier_guy,unknown,3
-KGATLENG,the_courier_guy,unknown,1
+CE,the_courier_guy,unknown,3
+KL,the_courier_guy,unknown,1
 UNKNOWN,the_courier_guy,unknown,1
-SOUTHEAST,the_courier_guy,unknown,1
-KGALAGADI,the_courier_guy,unknown,1
-SOUTHEAST,tops_at_spar,Botswana,4
-CENTRAL,tops_at_spar,Botswana,1
-NORTHWEST,tops_at_spar,Botswana,2
-NORTHEAST,tops_at_spar,Botswana,1
-KGATLENG,tops_at_spar,"PHAKALANE, BOTSWANA",1
-SOUTHEAST,tops_at_spar,"Gabarone, Botswana",1
+SE,the_courier_guy,unknown,1
+KG,the_courier_guy,unknown,1
+SE,tops_at_spar,Botswana,4
+CE,tops_at_spar,Botswana,1
+NW,tops_at_spar,Botswana,2
+NE,tops_at_spar,Botswana,1
+KL,tops_at_spar,"PHAKALANE, BOTSWANA",1
+SE,tops_at_spar,"Gabarone, Botswana",1
 UNKNOWN,totalenergies,Molepolole,2
 UNKNOWN,totalenergies,Palapye,2
 UNKNOWN,totalenergies,Selebi-Phikwe,1
@@ -124,8 +124,8 @@ UNKNOWN,totalenergies,Letlhakeng,1
 UNKNOWN,totalenergies,DIBETE,1
 UNKNOWN,totalenergies,Sefhare,1
 UNKNOWN,totalenergies,OODI,1
-SOUTHEAST,truworths,Rustenburg,2
-NORTHEAST,truworths,Eastern Cape,1
+SE,truworths,Rustenburg,2
+NE,truworths,Eastern Cape,1
 UNKNOWN,visa,GUMARE,1
 UNKNOWN,visa,GHANZI,2
 UNKNOWN,visa,GANTSI,1
@@ -178,68 +178,68 @@ UNKNOWN,visa,OTSE,1
 UNKNOWN,visa,LOBATSE,3
 UNKNOWN,visa,LOBATSE TOWN,1
 UNKNOWN,visa,PHITSHANE VILLAGE,1
-NORTHEASTDISTRICT,western_union,Nata,1
-NORTHEASTDISTRICT,western_union,Tsabong,1
-KGALAGADI,western_union,Hukuntsi,1
-NORTHEASTDISTRICT,western_union,Mabutsane,1
-NORTHEASTDISTRICT,western_union,Kang,1
-NORTHEASTDISTRICT,western_union,Maun,4
+NE,western_union,Nata,1
+NE,western_union,Tsabong,1
+KG,western_union,Hukuntsi,1
+NE,western_union,Mabutsane,1
+NE,western_union,Kang,1
+NE,western_union,Maun,4
 GABORONE,western_union,Maun,1
-NGAMILAND,western_union,Maun,1
-CENTRAL,western_union,Gweta,1
-NORTHEASTDISTRICT,western_union,Orapa,1
-NORTHEASTDISTRICT,western_union,Tonota,2
-GHANZI,western_union,Ghanzi,1
-NGAMILAND,western_union,Etsha,1
-NORTHEASTDISTRICT,western_union,Sowa,1
-CENTRAL,western_union,Nata,1
-NORTHEASTDISTRICT,western_union,Gaborone,2
+NG,western_union,Maun,1
+CE,western_union,Gweta,1
+NE,western_union,Orapa,1
+NE,western_union,Tonota,2
+GH,western_union,Ghanzi,1
+NG,western_union,Etsha,1
+NE,western_union,Sowa,1
+CE,western_union,Nata,1
+NE,western_union,Gaborone,2
 SOWA,western_union,Dukwi,1
 CHOBE,western_union,Kazungula,2
-NORTHEASTDISTRICT,western_union,Kasane,3
+NE,western_union,Kasane,3
 CHOBE,western_union,Kasane,1
-NORTHEASTDISTRICT,western_union,Molepolole,4
-KWENENG,western_union,Molepolole,1
-NORTHEASTDISTRICT,western_union,Pijsane,1
-NORTHEASTDISTRICT,western_union,Sefhare,1
-NORTHEASTDISTRICT,western_union,Mahalapye,1
-CENTRAL,western_union,Mahalapye,1
-NORTHEASTDISTRICT,western_union,Madiba,1
-CENTRAL,western_union,Lerala,1
-NORTHEASTDISTRICT,western_union,Shoshong,1
-CENTRAL,western_union,Serule,1
-NORTHEASTDISTRICT,western_union,Maunatlala,1
-CENTRAL,western_union,Lecheng,1
-NORTHEASTDISTRICT,western_union,Jwaneng,1
-JWANENG,western_union,Maokane,1
-NORTHEASTDISTRICT,western_union,Tutume,1
-NORTHEASTDISTRICT,western_union,Masunga,1
-NORTHEASTDISTRICT,western_union,Francistown,2
+NE,western_union,Molepolole,4
+KW,western_union,Molepolole,1
+NE,western_union,Pijsane,1
+NE,western_union,Sefhare,1
+NE,western_union,Mahalapye,1
+CE,western_union,Mahalapye,1
+NE,western_union,Madiba,1
+CE,western_union,Lerala,1
+NE,western_union,Shoshong,1
+CE,western_union,Serule,1
+NE,western_union,Maunatlala,1
+CE,western_union,Lecheng,1
+NE,western_union,Jwaneng,1
+KW,western_union,Maokane,1
+NE,western_union,Tutume,1
+NE,western_union,Masunga,1
+NE,western_union,Francistown,2
 FRANCISTOWN,western_union,Francistown,5
-NORTHEASTDISTRICT,western_union,Tatitown,1
+NE,western_union,Tatitown,1
 FRANCISTOWN,western_union,Tatisiding,1
-NORTHEASTDISTRICT,western_union,Selibe Pikwe,1
-NORTHEASTDISTRICT,western_union,Selebi Phikwe,1
-NORTHEASTDISTRICT,western_union,Sebina,1
-CENTRAL,western_union,Maitengwe,1
-CENTRAL,western_union,Bobonong,1
-NORTHEASTDISTRICT,western_union,Ramokgwebana,1
-KWENENG,western_union,Lentsweletau,1
-NORTHEASTDISTRICT,western_union,Thamaga,1
-NORTHEASTDISTRICT,western_union,Moshupa,1
-SOUTHERNDISTRICT,western_union,Kanye,1
-NORTHEASTDISTRICT,western_union,Mmasekou,1
-NORTHEASTDISTRICT,western_union,Kanye,1
-SOUTH,western_union,Mmathethe,1
+NE,western_union,Selibe Pikwe,1
+NE,western_union,Selebi Phikwe,1
+NE,western_union,Sebina,1
+CE,western_union,Maitengwe,1
+CE,western_union,Bobonong,1
+NE,western_union,Ramokgwebana,1
+KW,western_union,Lentsweletau,1
+NE,western_union,Thamaga,1
+NE,western_union,Moshupa,1
+SO,western_union,Kanye,1
+NE,western_union,Mmasekou,1
+NE,western_union,Kanye,1
+SE,western_union,Mmathethe,1
 GABORONE,western_union,Gaborone,21
-SOUTHEASTDISTRICT,western_union,Gaborone,1
-NORTHEASTDISTRICT,western_union,Lobatse,2
-NORTHEASTDISTRICT,western_union,Mogoditshana,1
-KWENENG,western_union,Gaborone,1
-NORTHEASTDISTRICT,western_union,Metsimotlhabe,1
-NORTHEASTDISTRICT,western_union,Goodhope,1
-NORTHEASTDISTRICT,western_union,Mochudi,4
-NORTHEASTDISTRICT,western_union,Ramotswa,1
-KGATLENG,western_union,Mochudi,1
-SOUTHEASTDISTRICT,western_union,Ramotswa,1
-NORTHEASTDISTRICT,western_union,Taung,1
+SE,western_union,Gaborone,1
+NE,western_union,Lobatse,2
+NE,western_union,Mogoditshana,1
+KW,western_union,Gaborone,1
+NE,western_union,Metsimotlhabe,1
+NE,western_union,Goodhope,1
+NE,western_union,Mochudi,4
+NE,western_union,Ramotswa,1
+KL,western_union,Mochudi,1
+SE,western_union,Ramotswa,1
+NE,western_union,Taung,1

@@ -1,5 +1,5 @@
 State,Place Name,City,Establishments
-VADUZ,audi,Vaduz,1
+11,audi,Vaduz,1
 UNKNOWN,deloitte,9490 Vaduz,1
 UNKNOWN,denner_ch,Schaan,1
 UNKNOWN,denner_ch,Triesen,1
@@ -7,13 +7,13 @@ UNKNOWN,denner_ch,Eschen,1
 UNKNOWN,denner_ch,Triesenberg,1
 UNKNOWN,ernst_young,Vaduz,1
 UNKNOWN,gbfs,unknown,7
-BALZERS,ich_tanke_strom,unknown,1
-SCHAAN,ich_tanke_strom,unknown,9
-VADUZ,ich_tanke_strom,unknown,3
-RUGGELL,ich_tanke_strom,unknown,3
-ESCHEN,ich_tanke_strom,unknown,1
-TRIESEN,ich_tanke_strom,unknown,7
-GAMPRIN,ich_tanke_strom,unknown,2
+01,ich_tanke_strom,unknown,1
+07,ich_tanke_strom,unknown,9
+11,ich_tanke_strom,unknown,3
+06,ich_tanke_strom,unknown,3
+02,ich_tanke_strom,unknown,1
+09,ich_tanke_strom,unknown,7
+03,ich_tanke_strom,unknown,2
 UNKNOWN,longchamp,VADUZ,1
 UNKNOWN,migros_ch,Eschen,1
 UNKNOWN,migros_ch,Ruggell,1
@@ -45,7 +45,7 @@ VS,visa,SIERRE,1
 ZH,visa,GLATTBRUGG,1
 ZH,visa,ZUERICH ENGE,1
 AG,visa,OFTRINGEN,1
-BALZERS,western_union,Balzers,1
-VADUZ,western_union,Vaduz,1
-SCHAAN,western_union,Schaan,1
-ESCHEN,western_union,Eschen,1
+01,western_union,Balzers,1
+11,western_union,Vaduz,1
+07,western_union,Schaan,1
+02,western_union,Eschen,1

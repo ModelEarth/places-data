@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406284,aldi_sud_au,ALDI Kallangur,,,Queensland,,AU,+61 132534,https://store.aldi.com.au/qld/kallangur/15-27-goodfellows-road,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-20:00; Sa 08:00-19:00; Su 09:00-18:00",ALDI,Q41171672
 AU-1567,anytime_fitness,Anytime Fitness,,Griffin,QLD,,AU,+61 7 3487 1905,https://anytimefitness.com.au/gyms/au-1567/griffin-qld-4503/,,Anytime Fitness,Q4778364
 AU-1353,anytime_fitness,Anytime Fitness,,Kallangur,QLD,,AU,+61 7 3448 0110,https://anytimefitness.com.au/gyms/au-1353/kallangur-qld-4503/,,Anytime Fitness,Q4778364
 RED0012463,australia_post_au,,,KALLANGUR,QLD,,AU,,,,Australia Post,Q1142936
@@ -32,6 +33,7 @@ northlakes,lj_hooker_au_nz,LJ Hooker Property Connections,,KALLANGUR,QLD,,AU,+61
 9500396,mcdonalds_qstore,KALLANGUR QLD,,Kallangur,QLD,,AU,+61 7 3886 0900,,24/7,McDonald's,Q38076
 9501531,mcdonalds_qstore,MURRUMBA DOWNS QLD,,Murrumba Downs,QLD,,AU,+61 7 3491 7508,,24/7,McDonald's,Q38076
 9502230,mcdonalds_qstore,Dakabin QLD,,Dakabin,QLD,,AU,+61 7 3384 1800,,24/7,McDonald's,Q38076
+1508,ray_white_au_nz,Ray White Murrumba Downs,,Murrumba Downs,Queensland,,AU,+61 7 3491 8850,http://www.raywhitemurrumbadowns.com.au/,,Ray White,Q81077729
 4266,seven_eleven_au,Griffin,,Griffin,QLD,,AU,+61 7 3204 4215,,24/7,7-Eleven,Q259340
 4228,seven_eleven_au,Kallangur,,Kallangur,QLD,,AU,+61 7 3482 2190,,24/7,7-Eleven,Q259340
 4208,seven_eleven_au,Dakabin,,Dakabin,QLD,,AU,+61 7 3886 3997,,24/7,7-Eleven,Q259340
@@ -46,6 +48,7 @@ northlakes,lj_hooker_au_nz,LJ Hooker Property Connections,,KALLANGUR,QLD,,AU,+61
 ,visa,,,"KALANGUR,",QLD,,AU,,,,,
 ,visa,,,MURRUMBA,QLD,,AU,,,,,
 ,visa,,,KALLANGUR,QLD,,AU,,,,,
+,visa,,,KALLANGUR,QUEENSLAND,,AU,,,,,
 ,visa,,,MURRUMBA DOWNS,QLD,,AU,,,,,
 ,visa,,,KALLANGUR,QLD,,AU,,,,,
 ,visa,,,KALLANGUR,QLD,,AU,,,,,

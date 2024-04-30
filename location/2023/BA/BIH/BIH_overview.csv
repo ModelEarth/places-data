@@ -1,4 +1,52 @@
 City,Place Name,Zipcode,Name
+Sarajevo,audi,Bulevar Mese Selimovica 16 71000 Sarajevo,unknown,Porsche Sarajevo
+Tuzla,audi,Turalibegova bb 75000 Tuzla,unknown,INTER AUTO
+Mostar,audi,Rodoc bb 88000 Mostar,unknown,MRM MOSTAR
+Bihac,audi,Zagrebacka 57 77000 Bihac,unknown,BERLINA
+unknown,ich_tanke_strom,QJ9X+FFP  Sanski Most,unknown,unknown
+Nova Bila,mercedes_benz,,unknown,"""LAŠVA-KOMERC"" d.o.o. Nova Bila, Travnik"
+Mostar,mercedes_benz,,unknown,AUTO LIJANOVIĆI d.o.o. Mostar
+Ilidža,mercedes_benz,,unknown,"STARLINE Društvo za trgovinu, promet i usluge d.o.o. Sarajevo"
+Živinice,mercedes_benz,,unknown,STAR-CENTAR d.o.o. Živinice
+unknown,pepco,,unknown,Pepco
+Kanton Sarajevo,pepco,,unknown,Pepco
+Hercegovacko-Bosanski Kanton,pepco,,unknown,Pepco
+CAPLJINA,visa,,unknown,unknown
+LJUBUŠKI,visa,,unknown,unknown
+CITLUK,visa,,unknown,unknown
+MOSTAR,visa,,unknown,unknown
+BLAGAJ,visa,,unknown,unknown
+SIROKI BRIJEG,visa,,unknown,unknown
+TOMISLAVGRAD,visa,,unknown,unknown
+DRVAR,visa,,unknown,unknown
+SARAJEVO,visa,,unknown,unknown
+ILIDZA,visa,,unknown,unknown
+DONJI VAKUF,visa,,unknown,unknown
+ILIDŽA,visa,,unknown,unknown
+KISELJAK,visa,,unknown,unknown
+VOGOSCA,visa,,unknown,unknown
+STARI GRAD,visa,,unknown,unknown
+VOGOŠCA,visa,,unknown,unknown
+VISOKO,visa,,unknown,unknown
+VITEZ,visa,,unknown,unknown
+TRAVNIK,visa,,unknown,unknown
+BIHAC,visa,,unknown,unknown
+KAKANJ,visa,,unknown,unknown
+ZENICA,visa,,unknown,unknown
+CAZIN,visa,,unknown,unknown
+SANSKI MOST,visa,,unknown,unknown
+ŽEPCE,visa,,unknown,unknown
+BANOVICI,visa,,unknown,unknown
+TEŠANJ,visa,,unknown,unknown
+TESANJ,visa,,unknown,unknown
+ZIVINICE,visa,,unknown,unknown
+LUKAVAC,visa,,unknown,unknown
+TUZLA,visa,,unknown,unknown
+GRACANICA,visa,,unknown,unknown
+GRADACAC,visa,,unknown,unknown
+GRADAČAC,visa,,unknown,unknown
+BRCKO,visa,,unknown,unknown
+ORASJE,visa,,unknown,unknown
 Trebinje,western_union,,unknown,ATOS BANK AD BANJA LUKA
 Bijeljina,western_union,,unknown,ATOS BANK AD BANJA LUKA
 Gacko,western_union,,unknown,ATOS BANK AD BANJA LUKA
@@ -6,7 +54,7 @@ Ljubinje,western_union,,unknown,ATOS BANK AD BANJA LUKA
 Brcko,western_union,,unknown,ASA BANKA DD SARAJEVO
 Pale,western_union,,unknown,ATOS BANK AD BANJA LUKA
 Orasje,western_union,,unknown,ASA BANKA DD SARAJEVO
-Zivinice,western_union,,unknown,ASA BANKA DD SARAJEVO
+Zivinice,western_union,,unknown,NOVA BANKA FIL ZIVINICE
 Tuzla,western_union,,unknown,ASA BANKA DD SARAJEVO
 Sarajevo,western_union,,unknown,ASA BANKA DD SARAJEVO
 Istocno Sarajevo,western_union,,unknown,ATOS BANK AD BANJA LUKA

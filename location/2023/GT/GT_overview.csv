@@ -7,11 +7,11 @@ ZONA11,american_eagle_outfitters,Guatemala City,1
 ZONA10,american_eagle_outfitters,Guatemala City,1
 GU,ashley_furniture,Las Majadas,1
 GU,ashley_furniture,Quezaltenango,1
-GUATEMALA,audi,Guatemala,1
-GUATEMALA,avis,Guatemala,1
-GUATEMALACITY,avis,Guatemala City,1
+GU,audi,Guatemala,1
+GU,avis,Guatemala,1
+GU,avis,Guatemala City,1
 UNKNOWN,bmw_group,Ciudad de Guatemala,2
-GUATEMALA,bmw_group,Guatemala,2
+GU,bmw_group,Guatemala,2
 UNKNOWN,enterprise,Guatemala City,5
 UNKNOWN,enterprise,Guatemala,1
 UNKNOWN,enterprise,La Aurora,1
@@ -19,42 +19,42 @@ UNKNOWN,enterprise,Santa Elena,1
 UNKNOWN,enterprise,Antigua,1
 UNKNOWN,ernst_young,Ciudad de Guatemala,3
 UNKNOWN,express,Condado Concepcion,1
-GUATEMALA,fedex,Guatemala,3
-GUATEMALACITY,fedex,Guatemala City,1
-GUATEMALA,first_cash,"Santa Elena, Flores",1
-GUATEMALA,first_cash,Huehuetenango,1
-GUATEMALA,first_cash,Petén,1
-GUATEMALA,first_cash,Malacatan,1
-GUATEMALA,first_cash,Coban,1
-GUATEMALA,first_cash,Coatepeque,1
-GUATEMALA,first_cash,Quetzaltenango,2
-GUATEMALA,first_cash,Retalhuleu,1
-GUATEMALA,first_cash,Guatemala,19
-GUATEMALA,first_cash,Mazatenango,2
-GUATEMALA,first_cash,Salama,1
-GUATEMALA,first_cash,San Juan De Scatepéquez,1
-GUATEMALA,first_cash,San Juan Sacatepéquez,1
-GUATEMALA,first_cash,San Jose Pinula,1
-GUATEMALA,first_cash,Sanarate,1
-GUATEMALA,first_cash,Guastatoya,1
-GUATEMALA,first_cash,Santa Lucia Cotzumalguapa,1
-GUATEMALA,first_cash,Villa Nueva,3
-GUATEMALA,first_cash,Villa Canales,3
-GUATEMALA,first_cash,San Miguel Petapa,3
-GUATEMALA,first_cash,Amatitlán,2
-GUATEMALA,first_cash,Zazapa,1
-GUATEMALA,first_cash,Escuintla,1
-GUATEMALA,first_cash,La Gomera,1
-GUATEMALA,first_cash,Jalapa,2
-GUATEMALA,first_cash,Chiquimula,1
-GUATEMALA,first_cash,S/D,1
-GUATEMALA,first_cash,El Progreso Jutiapa,1
-GUATEMALA,first_cash,Jutiapa,1
+GU,fedex,Guatemala,3
+GU,fedex,Guatemala City,1
+GU,first_cash,"Santa Elena, Flores",1
+GU,first_cash,Huehuetenango,1
+GU,first_cash,Petén,1
+GU,first_cash,Malacatan,1
+GU,first_cash,Coban,1
+GU,first_cash,Coatepeque,1
+GU,first_cash,Quetzaltenango,2
+GU,first_cash,Retalhuleu,1
+GU,first_cash,Guatemala,19
+GU,first_cash,Mazatenango,2
+GU,first_cash,Salama,1
+GU,first_cash,San Juan De Scatepéquez,1
+GU,first_cash,San Juan Sacatepéquez,1
+GU,first_cash,San Jose Pinula,1
+GU,first_cash,Sanarate,1
+GU,first_cash,Guastatoya,1
+GU,first_cash,Santa Lucia Cotzumalguapa,1
+GU,first_cash,Villa Nueva,3
+GU,first_cash,Villa Canales,3
+GU,first_cash,San Miguel Petapa,3
+GU,first_cash,Amatitlán,2
+GU,first_cash,Zazapa,1
+GU,first_cash,Escuintla,1
+GU,first_cash,La Gomera,1
+GU,first_cash,Jalapa,2
+GU,first_cash,Chiquimula,1
+GU,first_cash,S/D,1
+GU,first_cash,El Progreso Jutiapa,1
+GU,first_cash,Jutiapa,1
 UNKNOWN,ford,Guatemala,9
 UNKNOWN,ford,Ciudad de Guatemala,7
 UNKNOWN,hilton,unknown,2
-GUATEMALA,hm,Guatemala City,1
-GUATEMALA,hooters,unknown,1
+GU,hm,Guatemala City,1
+GU,hooters,unknown,1
 15,hugo_boss,Ciudad de Guatemala,1
 UNKNOWN,man_truck_and_bus,Guatemala,1
 UNKNOWN,marriott,Ciudad de Guatemala,1
@@ -582,940 +582,911 @@ UNKNOWN,national,Antigua,1
 UNKNOWN,national,Guatemala,2
 UNKNOWN,national,Guatemala City,3
 UNKNOWN,national,Santa Elena,1
-GUATEMALA,orangetheory_fitness,Guatemala City,2
-GUATEMALA,ovs,Città Del Guatemala,1
+GU,orangetheory_fitness,Guatemala City,2
+GU,ovs,Città Del Guatemala,1
 UNKNOWN,ovs,Città Del Guatemala,2
 UNKNOWN,pandora,Guatemala City,3
-HUEHUETENANGO,shell,HUEHUETENANGO,8
-HUEHUETENANGO,shell,MALACATANCITO,1
-SANMARCOS,shell,TEJUTLA,2
-TOTONICAPAN,shell,SAN FRANCISCO EL ALTO,1
-QUICHE,shell,NEBAJ,2
-TOTONICAPAN,shell,TOTONICAPAN,4
-TOTONICAPAN,shell,SAN CRISTOBAL,2
-QUETZALTENANGO,shell,OLINTEPEQUE,1
-QUICHE,shell,SACAPULAS,1
-SANMARCOS,shell,SAN ANTONIO SACATEQUEZ,1
-QUETZALTENANGO,shell,SALCAJA,3
-SANMARCOS,shell,SAN PEDRO SACATEPEQUEZ,1
-SACATEPEQUEZ,shell,SAN PEDRO,1
-QUICHE,shell,QUICHE,2
-QUETZALTENANGO,shell,Salcaja,2
-QUETZALTENANGO,shell,SAN JUAN OSTUNCALCO,1
-QUETZALTENANGO,shell,QUETZALTENANGO,11
-QUETZALTENANGO,shell,LA ESPERANZA,1
-QUETZALTENANGO,shell,Quetzaltenango,1
-QUICHE,shell,CUNEN,1
-SANMARCOS,shell,SAN MARCOS,1
-QUETZALTENANGO,shell,CANTEL,1
-SOLOLA,shell,NAHUALA,1
-PETEN,shell,POPTUN,1
-PETEN,shell,DOLORES,1
-PETEN,shell,EL CHAL,1
-PETEN,shell,SAN BENITO,1
-PETEN,shell,FLORES,1
-PETEN,shell,SANTA ELENA,2
-PETEN,shell,LA LIBERTAD,2
-PETÉN,shell,MELCHOR DE MENCOS,1
-PETEN,shell,LAS CRUCES,1
-ALTAVERAPAZ,shell,PANZOS,2
-IZABAL,shell,GUATEMALA,1
-IZABAL,shell,MORALES,2
-IZABAL,shell,PUERTO BARRIOS,4
-ALTAVERAPAZ,shell,SANTA CATALINA LA TINTA,3
-IZABAL,shell,LOS AMATES,2
-ALTAVERAPAZ,shell,SAN PEDRO CARCHA,2
-ZACAPA,shell,RIO HONDO,2
-ALTAVERAPAZ,shell,SAN JUAN CHAMELCO,1
-ALTAVERAPAZ,shell,COBAN,1
-ALTAVERAPAZ,shell,Tactic,1
-BAJAVERAPAZ,shell,PURUHLA,1
-ZACAPA,shell,ZACAPA,3
-ZACAPA,shell,TECULUTAN,1
-BAJAVERAPAZ,shell,SALAMA,1
-BAJAVERAPAZ,shell,SAMALA,1
-BAJAVERAPAZ,shell,SAN JERONIMO,1
-ELPROGRESO,shell,SAN AGUSTIN ACASAGUASTLAN,1
-CHIQUIMULA,shell,Chiquimula,1
-CHIQUIMULA,shell,CHIQUIMULA,4
-PETÉN,shell,LA LIBERTAD,1
-ELPROGRESO,shell,MORAZAN,1
-CHIQUIMULA,shell,IPALA,2
-CHIQUIMULA,shell,SAN JACINTO,1
-CHIQUIMULA,shell,QUETZALTEPEQUE,1
-CHIQUIMULA,shell,ESQUIPULAS,1
-CHIQUIMULA,shell,Esquipulas,1
-JALAPA,shell,JALAPA,2
-JUTIAPA,shell,ASUNCION MITA,1
-JALAPA,shell,MONJAS,1
-JUTIAPA,shell,EL PROGRESO,1
-GUATEMALA,shell,GUATEMALA,85
-JUTIAPA,shell,JUTIAPA,1
-JUTIAPA,shell,QUESADA,1
-ELPROGRESO,shell,SANARATE,1
-SANARATE,shell,EL PROGRESO,2
-ELPROGRESO,shell,EL PROGRESO,1
-JUTIAPA,shell,JALPATAGUA,1
-SANTAROSA,shell,NUEVA SANTA ROSA,1
-ELPROGRESO,shell,AGUA CALIENTE,1
-SANTAROSA,shell,CUILAPA,2
-GUATEMALA,shell,PALENCIA,1
-GUATEMALA,shell,SAN JOSE PINULA,2
+HU,shell,HUEHUETENANGO,8
+HU,shell,MALACATANCITO,1
+SM,shell,TEJUTLA,2
+TO,shell,SAN FRANCISCO EL ALTO,1
+QC,shell,NEBAJ,2
+TO,shell,TOTONICAPAN,4
+TO,shell,SAN CRISTOBAL,2
+QZ,shell,OLINTEPEQUE,1
+QC,shell,SACAPULAS,1
+SM,shell,SAN ANTONIO SACATEQUEZ,1
+QZ,shell,SALCAJA,3
+SM,shell,SAN PEDRO SACATEPEQUEZ,1
+SA,shell,SAN PEDRO,1
+QC,shell,QUICHE,2
+QZ,shell,Salcaja,2
+QZ,shell,SAN JUAN OSTUNCALCO,1
+QZ,shell,QUETZALTENANGO,11
+QZ,shell,LA ESPERANZA,1
+QZ,shell,Quetzaltenango,1
+QC,shell,CUNEN,1
+SM,shell,SAN MARCOS,1
+QZ,shell,CANTEL,1
+SO,shell,NAHUALA,1
+PE,shell,POPTUN,1
+PE,shell,DOLORES,1
+PE,shell,EL CHAL,1
+PE,shell,SAN BENITO,1
+PE,shell,FLORES,1
+PE,shell,SANTA ELENA,2
+PE,shell,LA LIBERTAD,3
+PE,shell,MELCHOR DE MENCOS,1
+PE,shell,LAS CRUCES,1
+AV,shell,PANZOS,2
+IZ,shell,GUATEMALA,1
+IZ,shell,MORALES,2
+IZ,shell,PUERTO BARRIOS,4
+AV,shell,SANTA CATALINA LA TINTA,3
+IZ,shell,LOS AMATES,2
+AV,shell,SAN PEDRO CARCHA,2
+JA,shell,RIO HONDO,2
+AV,shell,SAN JUAN CHAMELCO,1
+AV,shell,COBAN,1
+AV,shell,Tactic,1
+BV,shell,PURUHLA,1
+JA,shell,ZACAPA,3
+JA,shell,TECULUTAN,1
+BV,shell,SALAMA,1
+BV,shell,SAMALA,1
+BV,shell,SAN JERONIMO,1
+PR,shell,SAN AGUSTIN ACASAGUASTLAN,1
+CQ,shell,Chiquimula,1
+CQ,shell,CHIQUIMULA,4
+PR,shell,MORAZAN,1
+CQ,shell,IPALA,2
+CQ,shell,SAN JACINTO,1
+CQ,shell,QUETZALTEPEQUE,1
+CQ,shell,ESQUIPULAS,1
+CQ,shell,Esquipulas,1
+JA,shell,JALAPA,2
+JU,shell,ASUNCION MITA,1
+JA,shell,MONJAS,1
+JU,shell,EL PROGRESO,1
+GU,shell,GUATEMALA,85
+JU,shell,JUTIAPA,1
+JU,shell,QUESADA,1
+PR,shell,SANARATE,1
+SA,shell,EL PROGRESO,2
+PR,shell,EL PROGRESO,1
+JU,shell,JALPATAGUA,1
+SR,shell,NUEVA SANTA ROSA,1
+PR,shell,AGUA CALIENTE,1
+SR,shell,CUILAPA,2
+GU,shell,PALENCIA,1
+GU,shell,SAN JOSE PINULA,2
 SANJOSEPINULA,shell,SAN JOSE PINULA,1
-SANTAROSA,shell,BARBERENA,2
-COATEPEQUE,shell,COATEPEQUE,1
-GUATEMALA,shell,MIXCO,12
-MAZATENANGO,shell,MAZATENANGO,3
-SUCHITEPEQUEZ,shell,MAZATENANGO,1
-SUCHITEPEQUEZ,shell,SAN BERNARDINO,1
-SUCHITEPEQUEZ,shell,SAN ANTONIO,2
-RETALHULEU,shell,RETALHULEU,4
-RETALHULEU,shell,SANTA CRUZ MULUA,1
-SUCHITEPEQUEZ,shell,CHICACAO,1
-RETALHULEU,shell,SAN SEBASTIAN,1
-GUATEMALA,shell,RETALHULEU,2
-SUCHITEPEQUEZ,shell,RIO BRAVO,1
-ESCUINTLA,shell,ESCUINTLA,9
-SUCHITEPEQUEZ,shell,PATULUL,3
-QUETZALTENANGO,shell,COATEPEQUE,4
-ESCUINTLA,shell,LA DEMOCRACIA,1
-ESCUINTLA,shell,LA GOMERA,1
-ESCUINTLA,shell,SANTA LUCIA COTZUMALGUAPA,1
-GUATEMALA,shell,AMATITLAN,2
-ESCUINTLA,shell,PUERTO SAN JOSE,3
-SACATEPEQUEZ,shell,PASTORES,1
-ESCUINTLA,shell,IZTAPA,1
-GUATEMALA,shell,VILLA NUEVA,5
-GUATEMALA,shell,SAN MIGUEL PETAPA,2
-SACATEPEQUEZ,shell,SACATEPEQUEZ,1
-GUATEMALA,shell,ANTIGUA,1
-CHIMALTENANGO,shell,PATZICIA,1
-SACATEPEQUEZ,shell,SAN LUCAS,2
-CHIMALTENANGO,shell,El Tejar,1
-CHIMALTENANGO,shell,EL TEJAR,1
-CHIMALTENANGO,shell,CHIMALTENANGO,1
-SACATEPEQUEZ,shell,SUMPANGO,1
-GUATEMALA,shell,FRAIJANES,3
-SANTAROSA,shell,CHIQUIMULILLA,2
-SANMARCOS,shell,PAJAPITA,1
-SANMARCOS,shell,CATARINA,1
-SANMARCOS,shell,TECUN UMAN,1
-SANMARCOS,shell,MALACATAN,3
-SANMARCOS,shell,SAN PABLO,1
-GUATEMALA,shell,SAN JUAN SACATEPEQUEZ,1
-SOLOLA,shell,SOLOLA,3
-CHIMALTENAGO,shell,TECPAN,1
-ESCUINTLA,shell,SIPACATE,1
+SR,shell,BARBERENA,2
+SA,shell,COATEPEQUE,1
+GU,shell,MIXCO,12
+CM,shell,MAZATENANGO,3
+SU,shell,MAZATENANGO,1
+SU,shell,SAN BERNARDINO,1
+SU,shell,SAN ANTONIO,2
+RE,shell,RETALHULEU,4
+RE,shell,SANTA CRUZ MULUA,1
+SU,shell,CHICACAO,1
+RE,shell,SAN SEBASTIAN,1
+GU,shell,RETALHULEU,2
+SU,shell,RIO BRAVO,1
+ES,shell,ESCUINTLA,9
+SU,shell,PATULUL,3
+QZ,shell,COATEPEQUE,4
+ES,shell,LA DEMOCRACIA,1
+ES,shell,LA GOMERA,1
+ES,shell,SANTA LUCIA COTZUMALGUAPA,1
+GU,shell,AMATITLAN,2
+ES,shell,PUERTO SAN JOSE,3
+SA,shell,PASTORES,1
+ES,shell,IZTAPA,1
+GU,shell,VILLA NUEVA,5
+GU,shell,SAN MIGUEL PETAPA,2
+SA,shell,SACATEPEQUEZ,1
+GU,shell,ANTIGUA,1
+CM,shell,PATZICIA,1
+SA,shell,SAN LUCAS,2
+CM,shell,El Tejar,1
+CM,shell,EL TEJAR,1
+CM,shell,CHIMALTENANGO,1
+SA,shell,SUMPANGO,1
+GU,shell,FRAIJANES,3
+SR,shell,CHIQUIMULILLA,2
+SM,shell,PAJAPITA,1
+SM,shell,CATARINA,1
+SM,shell,TECUN UMAN,1
+SM,shell,MALACATAN,3
+SM,shell,SAN PABLO,1
+GU,shell,SAN JUAN SACATEPEQUEZ,1
+SO,shell,SOLOLA,3
+CM,shell,TECPAN,1
+ES,shell,SIPACATE,1
 CENTRALAMERICA,the_north_face,GUATEMALA,2
 CENTRALAMERICA,the_north_face,TEGUCIGALPA,1
 UNKNOWN,united_colors_of_benetton,GUATEMALA CITY,3
 UNKNOWN,united_colors_of_benetton,QUETZALTENANGO,2
-IZABAL,visa,PUERTO BARRIOS,25
+IZ,visa,PUERTO BARRIOS,25
 UNKNOWN,visa,GUATEMALA,201
 UNKNOWN,visa,IZABAL,1
-IZABAL,visa,MORALES,15
-IZABAL,visa,LIVINSGTON,10
+IZ,visa,MORALES,15
+IZ,visa,LIVINSGTON,10
 UNKNOWN,visa,IZABA,3
-IZABAL,visa,LOS AMATES,5
-ELPETEN,visa,MELCHOR DE MENCOS,3
-CHIQUIMULA,visa,CAMOTAN,2
-ZACAPA,visa,LA UNION,1
-IZABAL,visa,EL ESTOR,1
-CHIQUIMULA,visa,OLOPA,1
-ZACAPA,visa,GUALAN,5
-CHIQUIMULA,visa,ESQUIPULAS,11
+IZ,visa,LOS AMATES,5
+HU,visa,MELCHOR DE MENCOS,3
+CQ,visa,CAMOTAN,2
+JA,visa,LA UNION,1
+IZ,visa,EL ESTOR,1
+CQ,visa,OLOPA,1
+JA,visa,GUALAN,5
+CQ,visa,ESQUIPULAS,11
 UNKNOWN,visa,ZACAPA,4
-CHIQUIMULA,visa,JOCOTAN,3
-ELPETEN,visa,POPTUN,7
-ELPETEN,visa,DOLORES,1
-CHIQUIMULA,visa,SAN JUAN LA ERMITA,1
-ELPETEN,visa,SAN LUIS,4
-CHIQUIMULA,visa,QUETZALTEPEQUE,1
-CHIQUIMULA,visa,CONCEPCION LAS MINAS,1
-ZACAPA,visa,RIO HONDO,6
-CHIQUIMULA,visa,CHIQUIMULA,19
-ZACAPA,visa,ZACAPA,22
+CQ,visa,JOCOTAN,3
+HU,visa,POPTUN,7
+HU,visa,DOLORES,1
+CQ,visa,SAN JUAN LA ERMITA,1
+HU,visa,SAN LUIS,4
+CQ,visa,QUETZALTEPEQUE,1
+CQ,visa,CONCEPCION LAS MINAS,1
+JA,visa,RIO HONDO,6
+CQ,visa,CHIQUIMULA,19
+JA,visa,ZACAPA,22
 UNKNOWN,visa,CHIQUIMULA,1
-ZACAPA,visa,ESTANZUELA,5
-ALTAVERAPAZ,visa,CHAHAL,1
-CHIQUIMULA,visa,IPALA,2
-ALTAVERAPAZ,visa,PANZOS,4
-JUTIAPA,visa,JUTIAPA,29
-JUTIAPA,visa,AGUA BLANCA,1
-ELPETEN,visa,EL CHAL,1
-JUTIAPA,visa,ATESCATEMPA,4
-ELPETEN,visa,FLORES,7
-JUTIAPA,visa,ASUNCION MITA,6
-ZACAPA,visa,SAN JOSE TECULUTAN,9
-JALAPA,visa,SAN LUIS JILOTEPEQUE,1
-JUTIAPA,visa,SANTA CATARINA MITA,2
-JALAPA,visa,JALAPA,21
-ZACAPA,visa,SAN DIEGO,1
-ZACAPA,visa,USUMATLAN,1
-JUTIAPA,visa,YUPILTEPEQUE,1
-ALTAVERAPAZ,visa,CAHABON,1
-ALTAVERAPAZ,visa,SENAHU,1
-JALAPA,visa,SAN PEDRO PINULA,2
-JUTIAPA,visa,EL PROGRESO,3
-ALTAVERAPAZ,visa,FRAY BARTOLOME DE LAS CASAS02,5
-JALAPA,visa,MONJAS,3
-ALTAVERAPAZ,visa,SANTA CATALINA LA TINTA,1
-ALTAVERAPAZ,visa,COBAN,31
-ELPROGRESO,visa,SAN CRISTOBAL ACASAGUASTLAN,1
-ELPETEN,visa,SANTA ELENA,13
+JA,visa,ESTANZUELA,5
+AV,visa,CHAHAL,1
+CQ,visa,IPALA,2
+AV,visa,PANZOS,4
+JU,visa,JUTIAPA,29
+JU,visa,AGUA BLANCA,1
+HU,visa,EL CHAL,1
+JU,visa,ATESCATEMPA,4
+HU,visa,FLORES,7
+JU,visa,ASUNCION MITA,6
+JA,visa,SAN JOSE TECULUTAN,9
+JA,visa,SAN LUIS JILOTEPEQUE,1
+JU,visa,SANTA CATARINA MITA,2
+JA,visa,JALAPA,21
+JA,visa,SAN DIEGO,1
+JA,visa,USUMATLAN,1
+JU,visa,YUPILTEPEQUE,1
+AV,visa,CAHABON,1
+AV,visa,SENAHU,1
+JA,visa,SAN PEDRO PINULA,2
+JU,visa,EL PROGRESO,3
+AV,visa,FRAY BARTOLOME DE LAS CASAS02,5
+JA,visa,MONJAS,3
+AV,visa,SANTA CATALINA LA TINTA,1
+AV,visa,COBAN,31
+PR,visa,SAN CRISTOBAL ACASAGUASTLAN,1
+HU,visa,SANTA ELENA,13
 UNKNOWN,visa,QUETZALTENANGO,7
-ELPROGRESO,visa,EL JICARO,1
-ELPETEN,visa,SAN BENITO,8
-ELPETEN,visa,SAYAXCHE,10
-ELPETEN,visa,SAN ANDRES,1
-JUTIAPA,visa,COMAPA,1
-ELPETEN,visa,SAN FRANCISCO,1
-ELPROGRESO,visa,SAN AGUSTIN ACASAGUASTLAN,4
-ALTAVERAPAZ,visa,LANQUIN,1
-JUTIAPA,visa,JALPATAGUA,4
-JUTIAPA,visa,QUEZADA,2
-JUTIAPA,visa,CONGUACO,1
-ALTAVERAPAZ,visa,RAXRUHA,1
-SANTAROSA,visa,CASILLAS,1
-ELPROGRESO,visa,GUASTATOYA,7
-JUTIAPA,visa,MOYUTA,4
-ELPETEN,visa,LA LIBERTAD,6
-ELPETEN,visa,SANTA ANA,1
-ELPROGRESO,visa,SANSARE,1
-ALTAVERAPAZ,visa,TUCURU,1
-JUTIAPA,visa,SAN JOSE ACATEMPA,1
-ELPROGRESO,visa,MORAZAN,1
-ELPROGRESO,visa,SANARATE,8
-SANTAROSA,visa,SAN RAFAEL LAS FLORES,1
-SANTAROSA,visa,ORATORIO,3
-JALAPA,visa,MATAQUESCUINTLA,2
-SANTAROSA,visa,SANTA CRUZ CHIQUIMULILLA,7
-BAJAVERAPAZ,visa,PURULHA,1
-BAJAVERAPAZ,visa,SAN JERONIMO,2
-BAJAVERAPAZ,visa,SALAMA,16
-SANTAROSA,visa,SAN JUAN TECUACO,1
-SANTAROSA,visa,SANTA MARIA IXHUATAN,1
-SANTAROSA,visa,NUEVA SANTA ROSA,3
-SANTAROSA,visa,CUILAPA,7
-ELPROGRESO,visa,SAN ANTONIO LA PAZ,3
+PR,visa,EL JICARO,1
+HU,visa,SAN BENITO,8
+HU,visa,SAYAXCHE,10
+HU,visa,SAN ANDRES,1
+JU,visa,COMAPA,1
+HU,visa,SAN FRANCISCO,1
+PR,visa,SAN AGUSTIN ACASAGUASTLAN,4
+AV,visa,LANQUIN,1
+JU,visa,JALPATAGUA,4
+JU,visa,QUEZADA,2
+JU,visa,CONGUACO,1
+AV,visa,RAXRUHA,1
+SR,visa,CASILLAS,1
+PR,visa,GUASTATOYA,7
+JU,visa,MOYUTA,4
+HU,visa,LA LIBERTAD,7
+HU,visa,SANTA ANA,1
+PR,visa,SANSARE,1
+AV,visa,TUCURU,1
+JU,visa,SAN JOSE ACATEMPA,1
+PR,visa,MORAZAN,1
+PR,visa,SANARATE,8
+SR,visa,SAN RAFAEL LAS FLORES,1
+SR,visa,ORATORIO,3
+JA,visa,MATAQUESCUINTLA,2
+SR,visa,SANTA CRUZ CHIQUIMULILLA,7
+BV,visa,PURULHA,1
+BV,visa,SAN JERONIMO,2
+BV,visa,SALAMA,16
+SR,visa,SAN JUAN TECUACO,1
+SR,visa,SANTA MARIA IXHUATAN,1
+SR,visa,NUEVA SANTA ROSA,3
+SR,visa,CUILAPA,7
+PR,visa,SAN ANTONIO LA PAZ,3
 UNKNOWN,visa,SANTA ROSA,3
-SANTAROSA,visa,SANTA ROSA DE LIMA,4
-ALTAVERAPAZ,visa,CHISEC,2
-ALTAVERAPAZ,visa,SAN PEDRO CARCHA,10
+SR,visa,SANTA ROSA DE LIMA,4
+AV,visa,CHISEC,2
+AV,visa,SAN PEDRO CARCHA,10
 UNKNOWN,visa,ALTA VERAPAZ,2
-GUATEMALA,visa,GUATEMALA,732
-ALTAVERAPAZ,visa,SAN JUAN CHAMELCO,2
-ALTAVERAPAZ,visa,TACTIC,6
-SANTAROSA,visa,BARBERENA,14
-GUATEMALA,visa,PALENCIA,5
-GUATEMALA,visa,SAN JOSE DEL GOLFO,2
-SANTAROSA,visa,CHIQUIMULILLA,2
-BAJAVERAPAZ,visa,SAN MIGUEL CHICAJ,1
-GUATEMALA,visa,SAN JOSE PINULA,25
-SANTAROSA,visa,GUAZACAPAN,1
-ALTAVERAPAZ,visa,SANTA CRUZ VERAPAZ,2
-GUATEMALA,visa,FRAIJANES,18
-GUATEMALA,visa,SAN PEDRO AYAMPUC,5
-GUATEMALA,visa,SANTA CATARINA PINULA,31
-SANTAROSA,visa,TAXISCO,3
-SANTAROSA,visa,PUEBLO NUEVOS VINAS,1
-ALTAVERAPAZ,visa,SAN CRISTOBAL VERAPAZ,3
-SANTAROSA,visa,MONTERRICO,1
-GUATEMALA,visa,CHINAUTLA,9
-BAJAVERAPAZ,visa,EL CHOL,1
+GU,visa,GUATEMALA,732
+AV,visa,SAN JUAN CHAMELCO,2
+AV,visa,TACTIC,6
+SR,visa,BARBERENA,14
+GU,visa,PALENCIA,5
+GU,visa,SAN JOSE DEL GOLFO,2
+SR,visa,CHIQUIMULILLA,2
+BV,visa,SAN MIGUEL CHICAJ,1
+GU,visa,SAN JOSE PINULA,25
+SR,visa,GUAZACAPAN,1
+AV,visa,SANTA CRUZ VERAPAZ,2
+GU,visa,FRAIJANES,18
+GU,visa,SAN PEDRO AYAMPUC,5
+GU,visa,SANTA CATARINA PINULA,31
+SR,visa,TAXISCO,3
+SR,visa,PUEBLO NUEVOS VINAS,1
+AV,visa,SAN CRISTOBAL VERAPAZ,3
+SR,visa,MONTERRICO,1
+GU,visa,CHINAUTLA,9
+BV,visa,EL CHOL,1
 UNKNOWN,visa,BAJA VERAPAZ,1
-BAJAVERAPAZ,visa,RABINAL,4
-GUATEMALA,visa,VILLA CANALES,28
-GUATEMALA,visa,CHUARANCHO,1
-BAJAVERAPAZ,visa,GRANADOS,1
-GUATEMALA,visa,BOCA DEL MONTE,6
-GUATEMALA,visa,SAN PEDRO SACATEPEQUEZ,5
-GUATEMALA,visa,SAN MIGUEL PETAPA,32
-GUATEMALA,visa,MIXCO,167
-GUATEMALA,visa,VILLA NUEVA,114
-GUATEMALA,visa,SAN JUAN SACATEPEQUEZ,29
-SUCHITEPEQUEZ,visa,CUYOTENANGO,9
-GUATEMALA,visa,SAN RAYMUNDO,3
-GUATEMALA,visa,AMATITLAN,33
-BAJAVERAPAZ,visa,CUBULCO,2
-ESCUINTLA,visa,SAN VICENTE PACAYA,3
-ESCUINTLA,visa,GUANAGAZAPA,1
-ESCUINTLA,visa,IZTAPA,4
-SACATEPEQUEZ,visa,SAN LUCAS SACATEPEQUEZ,21
-ELQUICHE,visa,PACHALUM,1
-ESCUINTLA,visa,PALIN,19
-SACATEPEQUEZ,visa,SANTIAGO SACATEPEQUEZ,3
-ESCUINTLA,visa,ESCUINTLA,44
-SACATEPEQUEZ,visa,SANTA LUCIA MILPAS ALTAS,6
-SACATEPEQUEZ,visa,MAGDALENA MILPAS ALTAS,1
-SACATEPEQUEZ,visa,SAN BARTOLOME MILPAS ALTAS,1
-SACATEPEQUEZ,visa,SANTO DOMINGO XENACOJ,2
-SACATEPEQUEZ,visa,SANTA MARIA DE JESUS,1
-SACATEPEQUEZ,visa,ANTIGUA GUATEMALA,18
+BV,visa,RABINAL,4
+GU,visa,VILLA CANALES,28
+GU,visa,CHUARANCHO,1
+BV,visa,GRANADOS,1
+GU,visa,BOCA DEL MONTE,6
+GU,visa,SAN PEDRO SACATEPEQUEZ,5
+GU,visa,SAN MIGUEL PETAPA,32
+GU,visa,MIXCO,167
+GU,visa,VILLA NUEVA,114
+GU,visa,SAN JUAN SACATEPEQUEZ,29
+SU,visa,CUYOTENANGO,9
+GU,visa,SAN RAYMUNDO,3
+GU,visa,AMATITLAN,33
+BV,visa,CUBULCO,2
+ES,visa,SAN VICENTE PACAYA,3
+ES,visa,GUANAGAZAPA,1
+ES,visa,IZTAPA,4
+SA,visa,SAN LUCAS SACATEPEQUEZ,21
+QC,visa,PACHALUM,1
+ES,visa,PALIN,19
+SA,visa,SANTIAGO SACATEPEQUEZ,3
+ES,visa,ESCUINTLA,44
+SA,visa,SANTA LUCIA MILPAS ALTAS,6
+SA,visa,MAGDALENA MILPAS ALTAS,1
+SA,visa,SAN BARTOLOME MILPAS ALTAS,1
+SA,visa,SANTO DOMINGO XENACOJ,2
+SA,visa,SANTA MARIA DE JESUS,1
+SA,visa,ANTIGUA GUATEMALA,18
 UNKNOWN,visa,SACATEPEQUEZ,3
-SACATEPEQUEZ,visa,SUMPANGO,4
-SACATEPEQUEZ,visa,JOCOTENANGO,8
-SACATEPEQUEZ,visa,CIUDAD VIEJA,7
-ESCUINTLA,visa,MASAGUA,2
-CHIMALTENANGO,visa,EL TEJAR,4
-ELQUICHE,visa,IXCAN,1
-ELQUICHE,visa,PLAYA GRANDE,2
-ESCUINTLA,visa,PUERTO DE SAN JOSE,19
-SACATEPEQUEZ,visa,SAN ANTONIO AGUAS CALIENTES,2
-CHIMALTENANGO,visa,SAN MARTIN JILOTEPEQUE,3
-SACATEPEQUEZ,visa,SAN MIGUEL DUEÑAS,2
-ELQUICHE,visa,JOYABAJ,2
-ELQUICHE,visa,CHICAMAN,1
-CHIMALTENANGO,visa,CHIMALTENANGO,26
-CHIMALTENANGO,visa,PARRAMOS,4
-SACATEPEQUEZ,visa,ALOTENANGO,2
-CHIMALTENANGO,visa,SAN ANDRES ITZAPA,2
+SA,visa,SUMPANGO,4
+SA,visa,JOCOTENANGO,8
+SA,visa,CIUDAD VIEJA,7
+ES,visa,MASAGUA,2
+CM,visa,EL TEJAR,4
+QC,visa,IXCAN,1
+QC,visa,PLAYA GRANDE,2
+ES,visa,PUERTO DE SAN JOSE,19
+SA,visa,SAN ANTONIO AGUAS CALIENTES,2
+CM,visa,SAN MARTIN JILOTEPEQUE,3
+SA,visa,SAN MIGUEL DUEÑAS,2
+QC,visa,JOYABAJ,2
+QC,visa,CHICAMAN,1
+CM,visa,CHIMALTENANGO,26
+CM,visa,PARRAMOS,4
+SA,visa,ALOTENANGO,2
+CM,visa,SAN ANDRES ITZAPA,2
 UNKNOWN,visa,ESCUINTLA,7
-ELQUICHE,visa,CANILLA,1
-ELQUICHE,visa,SAN MIGUIEL USPANTAN,2
-ELQUICHE,visa,ZACUALPA,1
-CHIMALTENANGO,visa,SAN JUAN COMALAPA,3
-CHIMALTENANGO,visa,SAN JUAN,1
-CHIMALTENANGO,visa,ZARAGOZA,2
-CHIMALTENANGO,visa,SAN JOSE POAQUIL,1
-CHIMALTENANGO,visa,SANTA CRUZ BALANYA,1
-CHIMALTENANGO,visa,PATZICIA,3
-ESCUINTLA,visa,"LA DEMOCRACIA, ESCUINTLA",10
-ELQUICHE,visa,SAN ANDRES SAJCABAJA,1
-CHIMALTENANGO,visa,ACATENANGO,1
-CHIMALTENANGO,visa,SAN PEDRO YEPOCAPA,2
-ESCUINTLA,visa,SIQUINALA,7
-CHIMALTENANGO,visa,SANTA APOLONIA,1
-CHIMALTENANGO,visa,TECPAN GUATEMALA,7
-CHIMALTENANGO,visa,PATZUN,3
-ESCUINTLA,visa,SANTA LUCIA COTZUMALGUAPA,22
-ELQUICHE,visa,SANTA CRUZ DEL QUICHE,15
-ELQUICHE,visa,CHINIQUE,1
-ELQUICHE,visa,CHAJUL,1
-ELQUICHE,visa,SAN JUAN COTZAL,1
-ESCUINTLA,visa,LA GOMERA,18
-ELQUICHE,visa,CHICHE,1
-ESCUINTLA,visa,SIPACATE,2
-ELQUICHE,visa,CHICHICASTENANGO,3
-SUCHITEPEQUEZ,visa,PATULUL,6
-SOLOLA,visa,SAN LUCAS TOLIMAN,3
-ELQUICHE,visa,NEBAJ,2
-SOLOLA,visa,SOLOLA,8
-ELQUICHE,visa,SAN PEDRO JOCOPILAS,1
-SOLOLA,visa,PANAJACHEL,9
-SOLOLA,visa,SANTA CRUZ LA LAGUNA,1
-SUCHITEPEQUEZ,visa,SANTA BARBARA,2
+QC,visa,CANILLA,1
+QC,visa,SAN MIGUIEL USPANTAN,2
+QC,visa,ZACUALPA,1
+CM,visa,SAN JUAN COMALAPA,3
+CM,visa,SAN JUAN,1
+CM,visa,ZARAGOZA,2
+CM,visa,SAN JOSE POAQUIL,1
+CM,visa,SANTA CRUZ BALANYA,1
+CM,visa,PATZICIA,3
+ES,visa,"LA DEMOCRACIA, ESCUINTLA",10
+QC,visa,SAN ANDRES SAJCABAJA,1
+CM,visa,ACATENANGO,1
+CM,visa,SAN PEDRO YEPOCAPA,2
+ES,visa,SIQUINALA,7
+CM,visa,SANTA APOLONIA,1
+CM,visa,TECPAN GUATEMALA,7
+CM,visa,PATZUN,3
+ES,visa,SANTA LUCIA COTZUMALGUAPA,22
+QC,visa,SANTA CRUZ DEL QUICHE,15
+QC,visa,CHINIQUE,1
+QC,visa,CHAJUL,1
+QC,visa,SAN JUAN COTZAL,1
+ES,visa,LA GOMERA,18
+QC,visa,CHICHE,1
+ES,visa,SIPACATE,2
+QC,visa,CHICHICASTENANGO,3
+SU,visa,PATULUL,6
+SO,visa,SAN LUCAS TOLIMAN,3
+QC,visa,NEBAJ,2
+SO,visa,SOLOLA,8
+QC,visa,SAN PEDRO JOCOPILAS,1
+SO,visa,PANAJACHEL,9
+SO,visa,SANTA CRUZ LA LAGUNA,1
+SU,visa,SANTA BARBARA,2
 UNKNOWN,visa,SUCHITEPEQUEZ,2
-SOLOLA,visa,SANTIAGO ATITLAN,3
-SOLOLA,visa,SAN MARCOS LA LAGUNA,1
-SOLOLA,visa,SAN PEDRO LA LAGUNA,4
-SOLOLA,visa,SAN JUAN LA LAGUNA,2
-ESCUINTLA,visa,NUEVA CONCEPCION,7
-SOLOLA,visa,SANTA CLARA LA LAGUNA,1
-HUEHUETENANGO,visa,BARRILLAS,3
-SUCHITEPEQUEZ,visa,RIO BRAVO,2
-HUEHUETENANGO,visa,AGUACATAN,1
-SUCHITEPEQUEZ,visa,CHICACAO,6
-SOLOLA,visa,NAHUALA,1
-TOTONICAPAN,visa,TOTONICAPAN,9
-ESCUINTLA,visa,TIQUISATE,15
-TOTONICAPAN,visa,MOMOSTENANGO,3
-SUCHITEPEQUEZ,visa,SANTO TOMAS LA UNION,2
-SUCHITEPEQUEZ,visa,SAN ANTONIO SUCHITEPEQUEZ,7
-SUCHITEPEQUEZ,visa,SAN JOSE EL IDOLO,1
-HUEHUETENANGO,visa,SAN PEDRO SOLOMA,2
-TOTONICAPAN,visa,SAN FRANCISCO EL ALTO,1
+SO,visa,SANTIAGO ATITLAN,3
+SO,visa,SAN MARCOS LA LAGUNA,1
+SO,visa,SAN PEDRO LA LAGUNA,4
+SO,visa,SAN JUAN LA LAGUNA,2
+ES,visa,NUEVA CONCEPCION,7
+SO,visa,SANTA CLARA LA LAGUNA,1
+HU,visa,BARRILLAS,3
+SU,visa,RIO BRAVO,2
+HU,visa,AGUACATAN,1
+SU,visa,CHICACAO,6
+SO,visa,NAHUALA,1
+TO,visa,TOTONICAPAN,9
+ES,visa,TIQUISATE,15
+TO,visa,MOMOSTENANGO,3
+SU,visa,SANTO TOMAS LA UNION,2
+SU,visa,SAN ANTONIO SUCHITEPEQUEZ,7
+SU,visa,SAN JOSE EL IDOLO,1
+HU,visa,SAN PEDRO SOLOMA,2
+TO,visa,SAN FRANCISCO EL ALTO,1
 UNKNOWN,visa,TOTONICAPAN,1
-HUEHUETENANGO,visa,HUEHUETENANGO,31
-HUEHUETENANGO,visa,CHIANTLA,2
-TOTONICAPAN,visa,SAN CRISTOBAL TOTONICAPAN,1
-SUCHITEPEQUEZ,visa,SAN BERNARDINO,2
-QUETZALTENANGO,visa,SALCAJA,5
-SUCHITEPEQUEZ,visa,SAMAYAC,2
+HU,visa,HUEHUETENANGO,31
+HU,visa,CHIANTLA,2
+TO,visa,SAN CRISTOBAL TOTONICAPAN,1
+SU,visa,SAN BERNARDINO,2
+QZ,visa,SALCAJA,5
+SU,visa,SAMAYAC,2
 UNKNOWN,visa,HUEHUETENANGO,1
-SUCHITEPEQUEZ,visa,SANTO DOMINGO SUCHITEPEQUEZ,2
-QUETZALTENANGO,visa,ALMOLONGA,1
-SUCHITEPEQUEZ,visa,MAZATENANGO,24
-HUEHUETENANGO,visa,MALACATANCITO,1
-QUETZALTENANGO,visa,QUETZALTENANGO,74
-SUCHITEPEQUEZ,visa,SAN FRANCISCO ZAPOTITLAN,3
-QUETZALTENANGO,visa,LA ESPERANZA,5
-RETALHULEU,visa,SAN ANDRES VILLA SECA,2
+SU,visa,SANTO DOMINGO SUCHITEPEQUEZ,2
+QZ,visa,ALMOLONGA,1
+SU,visa,MAZATENANGO,24
+HU,visa,MALACATANCITO,1
+QZ,visa,QUETZALTENANGO,74
+SU,visa,SAN FRANCISCO ZAPOTITLAN,3
+QZ,visa,LA ESPERANZA,5
+RE,visa,SAN ANDRES VILLA SECA,2
 UNKNOWN,visa,RETALHULEU,5
-RETALHULEU,visa,RETALHULEU,27
-RETALHULEU,visa,SAN FELIPE,2
-HUEHUETENANGO,visa,TODOS SANTOS CUCHUMATAN,1
-RETALHULEU,visa,SAN MARTIN ZAPOTITLAN,6
-HUEHUETENANGO,visa,SAN SEBASTIAN HUEHUETENANGO,1
-QUETZALTENANGO,visa,SAN JUAN OSTUNCALCO,2
-RETALHULEU,visa,SAN SEBASTIAN,4
-RETALHULEU,visa,NUEVO SAN CARLOS,1
-HUEHUETENANGO,visa,JACALTENANGO,1
-QUETZALTENANGO,visa,COLOMBA COSTA CUCA,3
-HUEHUETENANGO,visa,NENTON,1
-HUEHUETENANGO,visa,SAN PEDRO NECTA,1
-HUEHUETENANGO,visa,SAN ANTONIO HUISTA,1
-HUEHUETENANGO,visa,COLOTENANGO,1
-HUEHUETENANGO,visa,SAN IDELFONSO IXTAHUACAN,1
-SANMARCOS,visa,SAN MIGUEL IXTAHUACAN,1
-SANMARCOS,visa,SAN PEDRO SACATEPEQUEZ,10
-SANMARCOS,visa,SAN MARCOS,11
-SANMARCOS,visa,TEJUTLA,1
-HUEHUETENANGO,visa,SANTA ANA HUISTA,1
-QUETZALTENANGO,visa,GENOVA,1
-SANMARCOS,visa,CONCEPCION TUTUAPA,1
-QUETZALTENANGO,visa,COATEPEQUE,23
-HUEHUETENANGO,visa,LA LIBERTAD,1
-HUEHUETENANGO,visa,LA DEMOCRACIA,4
-RETALHULEU,visa,CHAMPERICO,3
-SANMARCOS,visa,SAN RAFAEL PIE DE LA CUESTA,1
-SANMARCOS,visa,NUEVO PROGRESO,1
-SANMARCOS,visa,EL TUMBADOR,1
-HUEHUETENANGO,visa,CUILCO,1
-SANMARCOS,visa,SAN PABLO,1
-SANMARCOS,visa,PAJAPITA,4
-SANMARCOS,visa,MALACATAN,9
-SANMARCOS,visa,TACANA,1
-SANMARCOS,visa,CATARINA,1
-SANMARCOS,visa,TECUN UMAN,6
-SANMARCOS,visa,LA BLANCA,1
-SANMARCOS,visa,OCOS,2
-HUEHUETENANGO,western_union,Huehuetenango,373
-ALTAVERAPAZ,western_union,Chisec,88
-ALTAVERAPAZ,western_union,Raxruha,24
-QUETZALTENANGO,western_union,Coatepeque,249
-SANMARCOS,western_union,El Rodeo,20
-SANMARCOS,western_union,San Pablo,53
-SANMARCOS,western_union,Nuevo Progreso,30
-SANMARCOS,western_union,Tajumulco,54
-RETALHULEU,western_union,Retalhuleu,243
-PETEN,western_union,La Libertad,171
-ALTAVERAPAZ,western_union,San Cristobal Verapaz,53
-ALTAVERAPAZ,western_union,Senahu,14
-ALTAVERAPAZ,western_union,Tactic,47
-SANTAROSA,western_union,Chiquimulilla,99
-JUTIAPA,western_union,Moyuta,68
-SANMARCOS,western_union,Concepcion Tutuapa,40
-IZABAL,western_union,Puerto Barrios,207
-CHIQUIMULA,western_union,Quezaltepeque,57
-SACATEPEQUEZ,western_union,Ciudad Vieja,51
-SANMARCOS,western_union,Ocos,28
-SANMARCOS,western_union,La Blanca,36
-GUATEMALA,western_union,Guatemala,1995
-RETALHULEU,western_union,Champerico,33
-SANMARCOS,western_union,San Marcos,145
-SUCHITEPEQUEZ,western_union,Chicacao,54
-QUETZALTENANGO,western_union,Cantel,53
-GUATEMALA,western_union,Mixco,503
-SOLOLA,western_union,Santa Lucia Utatlan,52
-QUETZALTENANGO,western_union,Genova,62
-JALAPA,western_union,Monjas,82
-SUCHITEPEQUEZ,western_union,Mazatenango,191
-RETALHULEU,western_union,San Andres Villa Seca,34
-SANMARCOS,western_union,Tecun Uman,17
-SANMARCOS,western_union,Ayutla Tecun Uman,51
-SANMARCOS,western_union,Malacatan,132
-ESCUINTLA,western_union,Tiquisate,99
+RE,visa,RETALHULEU,27
+RE,visa,SAN FELIPE,2
+HU,visa,TODOS SANTOS CUCHUMATAN,1
+RE,visa,SAN MARTIN ZAPOTITLAN,6
+HU,visa,SAN SEBASTIAN HUEHUETENANGO,1
+QZ,visa,SAN JUAN OSTUNCALCO,2
+RE,visa,SAN SEBASTIAN,4
+RE,visa,NUEVO SAN CARLOS,1
+HU,visa,JACALTENANGO,1
+QZ,visa,COLOMBA COSTA CUCA,3
+HU,visa,NENTON,1
+HU,visa,SAN PEDRO NECTA,1
+HU,visa,SAN ANTONIO HUISTA,1
+HU,visa,COLOTENANGO,1
+HU,visa,SAN IDELFONSO IXTAHUACAN,1
+SM,visa,SAN MIGUEL IXTAHUACAN,1
+SM,visa,SAN PEDRO SACATEPEQUEZ,10
+SM,visa,SAN MARCOS,11
+SM,visa,TEJUTLA,1
+HU,visa,SANTA ANA HUISTA,1
+QZ,visa,GENOVA,1
+SM,visa,CONCEPCION TUTUAPA,1
+QZ,visa,COATEPEQUE,23
+HU,visa,LA DEMOCRACIA,4
+RE,visa,CHAMPERICO,3
+SM,visa,SAN RAFAEL PIE DE LA CUESTA,1
+SM,visa,NUEVO PROGRESO,1
+SM,visa,EL TUMBADOR,1
+HU,visa,CUILCO,1
+SM,visa,SAN PABLO,1
+SM,visa,PAJAPITA,4
+SM,visa,MALACATAN,9
+SM,visa,TACANA,1
+SM,visa,CATARINA,1
+SM,visa,TECUN UMAN,6
+SM,visa,LA BLANCA,1
+SM,visa,OCOS,2
+HU,western_union,Huehuetenango,373
+AV,western_union,Chisec,88
+AV,western_union,Raxruha,24
+QZ,western_union,Coatepeque,249
+SM,western_union,El Rodeo,20
+SM,western_union,San Pablo,53
+SM,western_union,Nuevo Progreso,30
+SM,western_union,Tajumulco,54
+RE,western_union,Retalhuleu,243
+PE,western_union,La Libertad,171
+AV,western_union,San Cristobal Verapaz,53
+AV,western_union,Senahu,14
+AV,western_union,Tactic,47
+SR,western_union,Chiquimulilla,99
+JU,western_union,Moyuta,68
+SM,western_union,Concepcion Tutuapa,40
+IZ,western_union,Puerto Barrios,207
+CQ,western_union,Quezaltepeque,57
+SA,western_union,Ciudad Vieja,51
+SM,western_union,Ocos,28
+SM,western_union,La Blanca,36
+GU,western_union,Guatemala,1995
+RE,western_union,Champerico,33
+SM,western_union,San Marcos,145
+SU,western_union,Chicacao,54
+QZ,western_union,Cantel,53
+GU,western_union,Mixco,503
+SO,western_union,Santa Lucia Utatlan,52
+QZ,western_union,Genova,62
+JA,western_union,Monjas,82
+SU,western_union,Mazatenango,191
+RE,western_union,San Andres Villa Seca,34
+SM,western_union,Tecun Uman,17
+SM,western_union,Ayutla Tecun Uman,51
+SM,western_union,Malacatan,132
+ES,western_union,Tiquisate,99
 LABLANCA,western_union,San Marcos,1
-ALTAVERAPAZ,western_union,Coban,184
-SUCHITEPEQUEZ,western_union,Santo Domingo Suchitepequez,30
-ESCUINTLA,western_union,Nueva Concepcion,121
-SUCHITEPEQUEZ,western_union,San Jose La Maquina,27
-ESCUINTLA,western_union,La Gomera,61
-SACATEPEQUEZ,western_union,San Miguel Duenas,9
-ESCUINTLA,western_union,Sipacate,17
-QUETZALTENANGO,western_union,Quetzaltenango,455
-SACATEPEQUEZ,western_union,Antigua Guatemala,102
-JUTIAPA,western_union,Zapotitlan,4
-SUCHITEPEQUEZ,western_union,Zunilito,13
-QUETZALTENANGO,western_union,La Esperanza,46
-SANMARCOS,western_union,San Lorenzo,27
-COATEPEQUE,western_union,Quetzaltenango,2
-SANMARCOS,western_union,Pajapita,44
-RETALHULEU,western_union,Nuevo San Carlos,33
-MAZATENANGO,western_union,Suchitepequez,3
-ESCUINTLA,western_union,#n/a,1
-ESCUINTLA,western_union,Buena Vista Sipacate,1
-SANMARCOS,western_union,Catarina,44
-SANMARCOS,western_union,San Jose Ojetenam,10
-ELQUICHE,western_union,Chichicastenango,122
+AV,western_union,Coban,184
+SU,western_union,Santo Domingo Suchitepequez,30
+ES,western_union,Nueva Concepcion,121
+SU,western_union,San Jose La Maquina,27
+ES,western_union,La Gomera,61
+SA,western_union,San Miguel Duenas,9
+ES,western_union,Sipacate,17
+QZ,western_union,Quetzaltenango,455
+SA,western_union,Antigua Guatemala,102
+JU,western_union,Zapotitlan,4
+SU,western_union,Zunilito,13
+QZ,western_union,La Esperanza,46
+SM,western_union,San Lorenzo,27
+SA,western_union,Quetzaltenango,3
+SM,western_union,Pajapita,44
+RE,western_union,Nuevo San Carlos,33
+CM,western_union,Suchitepequez,3
+ES,western_union,#n/a,1
+ES,western_union,Buena Vista Sipacate,1
+SM,western_union,Catarina,44
+SM,western_union,San Jose Ojetenam,10
+QC,western_union,Chichicastenango,125
 CATARINA,western_union,San Marcos,2
-SUCHITEPEQUEZ,western_union,Santo Domingo Xenacoj,2
-SUCHITEPEQUEZ,western_union,Santos Domingo Suchitepequez,1
+SU,western_union,Santo Domingo Xenacoj,2
+SU,western_union,Santos Domingo Suchitepequez,1
 NUEVACONCEPCION,western_union,Escuintla,1
-JUTIAPA,western_union,Agua Blanca,37
-QUETZALTENANGO,western_union,Santa Maria De Jesus,1
-SUCHITEPEQUEZ,western_union,La Maquina,4
-ESCUINTLA,western_union,Puerto San Jose,61
-ESCUINTLA,western_union,Santa Lucia Cotzumalguapa,138
-SUCHITEPEQUEZ,western_union,Cuyotenango,49
-ESCUINTLA,western_union,San Jose,6
-SANMARCOS,western_union,El Tumbador,31
-HUEHUETENANGO,western_union,La Democracia,149
-IZABAL,western_union,Morales,199
-ELQUICHE,western_union,Chicaman,23
-JUTIAPA,western_union,Quesada,32
-ZACAPA,western_union,Gualan,109
-CHIMALTENANGO,western_union,Tecpan Guatemala,94
-SOLOLA,western_union,Santa Catarina Ixtahuacan,45
-ELPROGRESO,western_union,Guastatoya,91
-ESCUINTLA,western_union,Escuintla,163
-GUATEMALA,western_union,Chinautla,50
-QUETZALTENANGO,western_union,Flores Costa Cuca,22
-BAJAVERAPAZ,western_union,Granados,27
-SANMARCOS,western_union,San Pedro Sacatepequez,163
-SOLOLA,western_union,San Antonio Palopo,15
-HUEHUETENANGO,western_union,Todos Santos Cuchumatan,41
-RETALHULEU,western_union,El Asintal,46
-ESCUINTLA,western_union,Puerto Quetzal,1
-GUATEMALA,western_union,San Juan Sacatepequez,212
-RETALHULEU,western_union,Santa Cruz Mulua,6
-ESCUINTLA,western_union,Iztapa,15
-PETEN,western_union,Melchor De Mencos,59
-QUETZALTENANGO,western_union,San Juan Ostuncalco,107
+JU,western_union,Agua Blanca,37
+QZ,western_union,Santa Maria De Jesus,1
+SU,western_union,La Maquina,4
+ES,western_union,Puerto San Jose,61
+ES,western_union,Santa Lucia Cotzumalguapa,138
+SU,western_union,Cuyotenango,49
+ES,western_union,San Jose,6
+SM,western_union,El Tumbador,31
+HU,western_union,La Democracia,149
+IZ,western_union,Morales,199
+QC,western_union,Chicaman,24
+JU,western_union,Quesada,32
+JA,western_union,Gualan,109
+CM,western_union,Tecpan Guatemala,94
+SO,western_union,Santa Catarina Ixtahuacan,45
+PR,western_union,Guastatoya,91
+ES,western_union,Escuintla,163
+GU,western_union,Chinautla,50
+QZ,western_union,Flores Costa Cuca,22
+BV,western_union,Granados,27
+SM,western_union,San Pedro Sacatepequez,163
+SO,western_union,San Antonio Palopo,15
+HU,western_union,Todos Santos Cuchumatan,41
+RE,western_union,El Asintal,46
+ES,western_union,Puerto Quetzal,1
+GU,western_union,San Juan Sacatepequez,212
+RE,western_union,Santa Cruz Mulua,6
+ES,western_union,Iztapa,15
+PE,western_union,Melchor De Mencos,59
+QZ,western_union,San Juan Ostuncalco,107
 SANMARTINZAPOTITLAN,western_union,Retalhuleu,1
-SANTAROSA,western_union,Taxisco,41
-JUTIAPA,western_union,Pasaco,10
-SANMARCOS,western_union,La Reforma,17
-PETEN,western_union,Poptun,109
-SUCHITEPEQUEZ,western_union,San Francisco Zapotitlan,42
-QUETZALTENANGO,western_union,Cajola,20
-ELQUICHE,western_union,Nebaj,135
-SOLOLA,western_union,San Pedro La Laguna,28
-QUETZALTENANGO,western_union,Olintepeque,52
-QUETZALTENANGO,western_union,Colomba,50
-CHIMALTENANGO,western_union,Patzun,75
-SANMARCOS,western_union,El Quetzal,32
-SOLOLA,western_union,San Andres Semetabaj,46
-SANMARCOS,western_union,San Cristobal Cucho,51
-SUCHITEPEQUEZ,western_union,San Jose El Idolo,22
+SR,western_union,Taxisco,41
+JU,western_union,Pasaco,10
+SM,western_union,La Reforma,17
+PE,western_union,Poptun,109
+SU,western_union,San Francisco Zapotitlan,42
+QZ,western_union,Cajola,20
+QC,western_union,Nebaj,164
+SO,western_union,San Pedro La Laguna,28
+QZ,western_union,Olintepeque,52
+QZ,western_union,Colomba,50
+CM,western_union,Patzun,75
+SM,western_union,El Quetzal,32
+SO,western_union,San Andres Semetabaj,46
+SM,western_union,San Cristobal Cucho,51
+SU,western_union,San Jose El Idolo,22
 SANJOSEELIDOLO,western_union,Suchitepequez,1
-SACATEPEQUEZ,western_union,Santiago Sacatepequez,28
-SANMARCOS,western_union,San Rafael Pie De La Cuesta,32
-SANMARCOS,western_union,Esquipulas Palo Gordo,25
-SANMARCOS,western_union,Comitancillo,40
-QUETZALTENANGO,western_union,Almolonga,21
-QUETZALTENANGO,western_union,Cabrican,58
-CHIQUIMULA,western_union,Chiquimula,240
-BAJAVERAPAZ,western_union,Rabinal,46
+SA,western_union,Santiago Sacatepequez,28
+SM,western_union,San Rafael Pie De La Cuesta,32
+SM,western_union,Esquipulas Palo Gordo,25
+SM,western_union,Comitancillo,40
+QZ,western_union,Almolonga,21
+QZ,western_union,Cabrican,58
+CQ,western_union,Chiquimula,240
+BV,western_union,Rabinal,46
 LATRINIDAD,western_union,La Trinidad,2
-ESCUINTLA,western_union,Palin,99
-SOLOLA,western_union,Nahuala,77
-SOLOLA,western_union,Solola,197
-HUEHUETENANGO,western_union,San Rafael La Independencia,18
-CHIMALTENANGO,western_union,Chimaltenango,168
-RETALHULEU,western_union,San Felipe,52
-RETALHULEU,western_union,San Sebastian,34
-QUETZALTENANGO,western_union,Salcaja,85
-TOTONICAPAN,western_union,San Francisco El Alto,99
-TOTONICAPAN,western_union,San Andres Xecul,55
-JUTIAPA,western_union,Asuncion Mita,126
-GUATEMALA,western_union,Chuarrancho,14
-JUTIAPA,western_union,Jalpatagua,38
-HUEHUETENANGO,western_union,Santa Eulalia,57
-SANMARCOS,western_union,Tacana,76
-GUATEMALA,western_union,San Raymundo,34
-CHIMALTENANGO,western_union,Pochuta,6
-CHIQUIMULA,western_union,Esquipulas,170
-SANMARCOS,western_union,Sibinal,8
-SANMARCOS,western_union,Tejutla,49
-ESCUINTLA,western_union,La Democracia,33
-ALTAVERAPAZ,western_union,Tucuru,11
-JUTIAPA,western_union,Jutiapa,194
-PETEN,western_union,Sayaxche,122
-ESCUINTLA,western_union,Masagua,37
+ES,western_union,Palin,99
+SO,western_union,Nahuala,77
+SO,western_union,Solola,197
+HU,western_union,San Rafael La Independencia,18
+CM,western_union,Chimaltenango,168
+RE,western_union,San Felipe,52
+RE,western_union,San Sebastian,34
+QZ,western_union,Salcaja,85
+TO,western_union,San Francisco El Alto,99
+TO,western_union,San Andres Xecul,55
+JU,western_union,Asuncion Mita,126
+GU,western_union,Chuarrancho,14
+JU,western_union,Jalpatagua,38
+HU,western_union,Santa Eulalia,57
+SM,western_union,Tacana,76
+GU,western_union,San Raymundo,34
+CM,western_union,Pochuta,6
+CQ,western_union,Esquipulas,170
+SM,western_union,Sibinal,8
+SM,western_union,Tejutla,49
+ES,western_union,La Democracia,33
+AV,western_union,Tucuru,11
+JU,western_union,Jutiapa,194
+PE,western_union,Sayaxche,122
+ES,western_union,Masagua,37
 TACANA,western_union,San Marcos,1
-RETALHULEU,western_union,San Martin Zapotitlan,12
-QUETZALTENANGO,western_union,Colomba Costa Cuca,1
-CHIMALTENANGO,western_union,San Pedro Yepocapa,45
-SUCHITEPEQUEZ,western_union,San Lorenzo,6
-SUCHITEPEQUEZ,western_union,San Gabriel,7
-ELQUICHE,western_union,Cunen,38
-HUEHUETENANGO,western_union,Tectitan,6
-SUCHITEPEQUEZ,western_union,Santo Tomas La Union,40
-SOLOLA,western_union,Santa Clara La Laguna,14
-SACATEPEQUEZ,western_union,Magdalena Milpas Altas,22
-SUCHITEPEQUEZ,western_union,Suchitepequez,2
-HUEHUETENANGO,western_union,Chiantla,84
-SUCHITEPEQUEZ,western_union,Samayac,51
-PETEN,western_union,Flores,163
-QUETZALTENANGO,western_union,San Carlos Sija,70
-SUCHITEPEQUEZ,western_union,Patulul,54
-HUEHUETENANGO,western_union,Cuilco,74
-JUTIAPA,western_union,Comapa,26
-CHIMALTENANGO,western_union,San Juan Comalapa,72
-SANTAROSA,western_union,Barberena,89
+RE,western_union,San Martin Zapotitlan,12
+QZ,western_union,Colomba Costa Cuca,1
+CM,western_union,San Pedro Yepocapa,45
+SU,western_union,San Lorenzo,6
+SU,western_union,San Gabriel,7
+QC,western_union,Cunen,41
+HU,western_union,Tectitan,6
+SU,western_union,Santo Tomas La Union,40
+SO,western_union,Santa Clara La Laguna,14
+SA,western_union,Magdalena Milpas Altas,22
+SU,western_union,Suchitepequez,2
+HU,western_union,Chiantla,84
+SU,western_union,Samayac,51
+PE,western_union,Flores,163
+QZ,western_union,San Carlos Sija,70
+SU,western_union,Patulul,54
+HU,western_union,Cuilco,74
+JU,western_union,Comapa,26
+CM,western_union,San Juan Comalapa,72
+SR,western_union,Barberena,89
 TAJUMULCO,western_union,San Marcos,1
-SUCHITEPEQUEZ,western_union,San Antonio Suchitepequez,48
-PETEN,western_union,San Benito,77
-GUATEMALA,western_union,Palencia,84
-ELPROGRESO,western_union,San Agustin Acasaguastlan,66
+SU,western_union,San Antonio Suchitepequez,48
+PE,western_union,San Benito,77
+GU,western_union,Palencia,84
+PR,western_union,San Agustin Acasaguastlan,66
 SANTALUCIACOTZUMALGUAPA,western_union,Escuintla,3
-PETEN,western_union,San Andres,37
-SANTAROSA,western_union,San Rafael Las Flores,17
-HUEHUETENANGO,western_union,San Sebastian Coatan,33
-TOTONICAPAN,western_union,Momostenango,112
-JUTIAPA,western_union,Conguaco,12
-SUCHITEPEQUEZ,western_union,Rio Bravo,16
-JUTIAPA,western_union,Jerez,11
+PE,western_union,San Andres,37
+SR,western_union,San Rafael Las Flores,17
+HU,western_union,San Sebastian Coatan,33
+TO,western_union,Momostenango,112
+JU,western_union,Conguaco,12
+SU,western_union,Rio Bravo,16
+JU,western_union,Jerez,11
 ESQUIPULASPALOGORDO,western_union,San Marcos,1
 SANCRISTOBALCUCHO,western_union,San Marcos,1
-HUEHUETENANGO,western_union,Jacaltenango,113
-SANMARCOS,western_union,Ixchiguan,41
-QUETZALTENANGO,western_union,Sacatepequez,4
-SANTAROSA,western_union,Guazacapan,14
-IXCHIGUAN,western_union,San Marcos,1
-ELQUICHE,western_union,Chinique,21
-SACATEPEQUEZ,western_union,San Lucas Sacatepequez,57
-QUETZALTENANGO,western_union,El Palmar,28
-SUCHITEPEQUEZ,western_union,San Francisco Zopotitlan,1
-QUETZALTENANGO,western_union,San Martin Sacatepequez,54
-SANMARCOS,western_union,Ixchuguan,1
-SUCHITEPEQUEZ,western_union,San Bernardino,5
-ALTAVERAPAZ,western_union,Chahal,15
-CHIMALTENANGO,western_union,San Martin Jilotepeque,118
-GUATEMALA,western_union,Amatitlan,92
-TOTONICAPAN,western_union,Totonicapan,231
-ZACAPA,western_union,Zacapa,132
-SANMARCOS,western_union,San Miguel Ixtahuacan,40
-CHIQUIMULA,western_union,Ipala,65
-ESCUINTLA,western_union,Chiquimulilla,1
-CHIMALTENANGO,western_union,San Jose Poaquil,38
-SANTAROSA,western_union,San Juan Tecuaco,12
-SANPEDROSACATEPEQUEZ,western_union,San Pedro Sacatepequez,1
-ESCUINTLA,western_union,Guanagazapa,13
+HU,western_union,Jacaltenango,113
+SM,western_union,Ixchiguan,41
+QZ,western_union,Sacatepequez,4
+SR,western_union,Guazacapan,14
+CM,western_union,San Marcos,1
+QC,western_union,Chinique,22
+SA,western_union,San Lucas Sacatepequez,57
+QZ,western_union,El Palmar,28
+SU,western_union,San Francisco Zopotitlan,1
+QZ,western_union,San Martin Sacatepequez,54
+SM,western_union,Ixchuguan,1
+SU,western_union,San Bernardino,5
+AV,western_union,Chahal,15
+CM,western_union,San Martin Jilotepeque,118
+GU,western_union,Amatitlan,92
+TO,western_union,Totonicapan,231
+JA,western_union,Zacapa,132
+SM,western_union,San Miguel Ixtahuacan,40
+CQ,western_union,Ipala,65
+ES,western_union,Chiquimulilla,1
+CM,western_union,San Jose Poaquil,38
+SR,western_union,San Juan Tecuaco,12
+SA,western_union,San Pedro Sacatepequez,1
+ES,western_union,Guanagazapa,13
 SANJUANTECUACO,western_union,Santa Rosa,1
 SANMIGUELPANAN,western_union,Suchitepequez,1
-SUCHITEPEQUEZ,western_union,Pueblo Nuevo,10
-SANPEDROSACATEPEQUEZ,western_union,San Marcos,1
-JUTIAPA,western_union,Atescatempa,49
-SUCHITEPEQUEZ,western_union,San Antonio,1
-ELPROGRESO,western_union,El Jicaro,19
-SUCHITEPEQUEZ,western_union,San Miguel Panan,7
-SOLOLA,western_union,San Lucas Toliman,49
-GUATEMALA,western_union,San Pedro Sacatepequez,45
-PETEN,western_union,Las Cruces,63
-ELQUICHE,western_union,Ixcan,136
-SACATEPEQUEZ,western_union,San Marcos,1
-JUTIAPA,western_union,Yupiltepeque,21
-ELQUICHE,western_union,Chiche,31
-HUEHUETENANGO,western_union,San Pedro Necta,29
-SACATEPEQUEZ,western_union,San Antonio Suchitepequez,1
-SUCHITEPEQUEZ,western_union,San Pablo Jocopilas,17
-SOLOLA,western_union,Santa Cruz La Laguna,4
-BAJAVERAPAZ,western_union,San Miguel Chicaj,50
-SANMARTINSACATEPEQUEZ,western_union,Quetzaltenango,1
-PETEN,western_union,San Francisco,38
-ATESCATEMPA,western_union,Jutiapa,1
-SUCHITEPEQUEZ,western_union,Santa Barbara,17
-ELPROGRESO,western_union,Sanarate,98
-PETEN,western_union,El Chal,49
-SANMARCOS,western_union,San Pablo Jocopilas,1
-HUEHUETENANGO,western_union,La Libertad,49
-GUATEMALA,western_union,San Jose Pinula,94
-ALTAVERAPAZ,western_union,Panzos,30
-SANMARCOS,western_union,San Antonio Sacatepequez,28
-SANTAROSA,western_union,Casillas,38
-ESCUINTLA,western_union,Siquinala,25
-SANANTONIOSACATEPEQUEZ,western_union,San Marcos,2
-NEBAJ,western_union,El Quiche,3
-SUCHITEPEQUEZ,western_union,San Juan Bautista,6
-JUTIAPA,western_union,El Adelanto,6
-QUETZALTENANGO,western_union,Zunil,21
-HUEHUETENANGO,western_union,San Miguel Acatan,32
-ALTAVERAPAZ,western_union,La Tinta,3
-GUATEMALA,western_union,Santa Catarina Pinula,76
-GUATEMALA,western_union,Villa Nueva,417
-QUETZALTENANGO,western_union,Palestina De Los Altos,20
-QUETZALTENANGO,western_union,Sibilia,18
+SU,western_union,Pueblo Nuevo,10
+SA,western_union,San Marcos,4
+JU,western_union,Atescatempa,49
+SU,western_union,San Antonio,1
+PR,western_union,El Jicaro,19
+SU,western_union,San Miguel Panan,7
+SO,western_union,San Lucas Toliman,49
+GU,western_union,San Pedro Sacatepequez,45
+PE,western_union,Las Cruces,63
+QC,western_union,Ixcan,156
+JU,western_union,Yupiltepeque,21
+QC,western_union,Chiche,31
+HU,western_union,San Pedro Necta,30
+SA,western_union,San Antonio Suchitepequez,1
+SU,western_union,San Pablo Jocopilas,17
+SO,western_union,Santa Cruz La Laguna,4
+BV,western_union,San Miguel Chicaj,50
+PE,western_union,San Francisco,38
+AV,western_union,Jutiapa,1
+SU,western_union,Santa Barbara,17
+PR,western_union,Sanarate,99
+PE,western_union,El Chal,49
+SM,western_union,San Pablo Jocopilas,1
+HU,western_union,La Libertad,49
+GU,western_union,San Jose Pinula,94
+AV,western_union,Panzos,30
+SM,western_union,San Antonio Sacatepequez,28
+SR,western_union,Casillas,38
+ES,western_union,Siquinala,25
+BV,western_union,El Quiche,3
+SU,western_union,San Juan Bautista,6
+JU,western_union,El Adelanto,6
+QZ,western_union,Zunil,21
+HU,western_union,San Miguel Acatan,32
+AV,western_union,La Tinta,3
+GU,western_union,Santa Catarina Pinula,76
+GU,western_union,Villa Nueva,417
+QZ,western_union,Palestina De Los Altos,20
+QZ,western_union,Sibilia,18
 CHICACAO,western_union,Suchitepequez,1
 CHICACAO,western_union,Chicacao,1
-QUETZALTENANGO,western_union,Concepcion Chiquirichapa,42
-SANTAROSA,western_union,Pueblo Nuevo Vinas,15
+QZ,western_union,Concepcion Chiquirichapa,42
+SR,western_union,Pueblo Nuevo Vinas,15
 CONCEPCIONCHIQUIRICHAPA,western_union,Quetzaltenango,1
 SANJUANOSTUNCALCO,western_union,Quetzaltenango,1
 SANTACATARINAIXTAHUACAN,western_union,Solola,1
-NUEVASANTAROSA,western_union,Santa Rosa,1
-SACATEPEQUEZ,western_union,Jocotenango,31
-CHIQUIMULA,western_union,Concepcion Las Minas,37
-HUEHUETENANGO,western_union,Union Cantinil,42
-CHAJUL,western_union,El Quiche,2
-ELQUICHE,western_union,Chajul,28
+SR,western_union,Santa Rosa,6
+SA,western_union,Jocotenango,31
+CQ,western_union,Concepcion Las Minas,37
+HU,western_union,Union Cantinil,42
+CM,western_union,El Quiche,2
+QC,western_union,Chajul,37
 SANLORENZO,western_union,San Marcos,1
-SANTAROSA,western_union,Santa Maria Ixhuatan,16
-PETEN,western_union,San Luis,113
-SANTAROSA,western_union,Oratorio,35
-SACATEPEQUEZ,western_union,San Bartolome Milpas Altas,10
-QUETZALTENANGO,western_union,San Mateo,9
-QUETZALTENANGO,western_union,San Miguel Siguila,11
-JALAPA,western_union,Jalapa,230
-QUETZALTENANGO,western_union,Xejalu,2
-SANTAROSA,western_union,Pueblo Nuevo Vi�as,2
-SANMARCOS,western_union,Rio Blanco,10
-ZACAPA,western_union,Teculutan,59
-HUEHUETENANGO,western_union,San Antonio Huista,51
-SANMARCOS,western_union,Sipacapa,14
-QUETZALTENANGO,western_union,Huitan,14
-ELQUICHE,western_union,Santa Cruz Del Quiche,114
-JUTIAPA,western_union,San Jose Acatempa,10
-HUEHUETENANGO,western_union,San Ildefonso Ixtahuacan,6
-JUTIAPA,western_union,Asunci�n Mita,1
-QUETZALTENANGO,western_union,Xelaju,2
-QUETZALTENANGO,western_union,Quezaltepeque,6
+SR,western_union,Santa Maria Ixhuatan,16
+PE,western_union,San Luis,113
+SR,western_union,Oratorio,35
+SA,western_union,San Bartolome Milpas Altas,10
+QZ,western_union,San Mateo,9
+QZ,western_union,San Miguel Siguila,11
+JA,western_union,Jalapa,230
+QZ,western_union,Xejalu,2
+SR,western_union,Pueblo Nuevo Vi�as,2
+SM,western_union,Rio Blanco,10
+JA,western_union,Teculutan,59
+HU,western_union,San Antonio Huista,51
+SM,western_union,Sipacapa,14
+QZ,western_union,Huitan,14
+QC,western_union,Santa Cruz Del Quiche,119
+JU,western_union,San Jose Acatempa,10
+HU,western_union,San Ildefonso Ixtahuacan,6
+JU,western_union,Asunci�n Mita,1
+QZ,western_union,Xelaju,2
+QZ,western_union,Quezaltepeque,6
 LALIBERTAD,western_union,Huehuetenango,2
 PUERTOBARRIOS,western_union,Izabal,3
-HUEHUETENANGO,western_union,Nenton,53
-SANTAROSA,western_union,Cuilapa,54
-HUEHUETENANGO,western_union,Santa Ana Huista,26
-BAJAVERAPAZ,western_union,Santa Cruz El Chol,22
-SALCAJA,western_union,Quetzaltenango,2
-GUATEMALA,western_union,Villa Canales,133
-IZABAL,western_union,Livingston,93
-ELQUICHE,western_union,Sacapulas,38
-QUETZALTENANGO,western_union,Cabrian,1
-ELQUICHE,western_union,San Juan Cotzal,20
-QUICHE,western_union,Joyabaj,20
-ELPROGRESO,western_union,Jutiapa,13
-HUEHUETENANGO,western_union,San Pedro Soloma,77
-OLINTEPEQUE,western_union,Quetzaltenango,1
-QUETZALTENANGO,western_union,San Francisco La Union,13
-ELQUICHE,western_union,Joyabaj,114
-HUEHUETENANGO,western_union,San Idelfonso Ixtahuacan,27
-JUTIAPA,western_union,Santa Catarina Mita,56
-JUTIAPA,western_union,Quezada,1
-HUEHUETENANGO,western_union,Aguacatan,101
-SOLOLA,western_union,San Juan La Laguna,26
-CUILAPA,western_union,Santa Rosa,1
-JUTIAPA,western_union,El Progreso,83
-SOLOLA,western_union,Santiago Atitlan,44
-SANTIAGOATITLAN,western_union,Solola,1
+HU,western_union,Nenton,53
+SR,western_union,Cuilapa,54
+HU,western_union,Santa Ana Huista,26
+BV,western_union,Santa Cruz El Chol,22
+JA,western_union,Quetzaltenango,2
+GU,western_union,Villa Canales,133
+IZ,western_union,Livingston,93
+QC,western_union,Sacapulas,43
+QZ,western_union,Cabrian,1
+QC,western_union,San Juan Cotzal,23
+QC,western_union,Joyabaj,134
+PR,western_union,Jutiapa,13
+HU,western_union,San Pedro Soloma,77
+SU,western_union,Quetzaltenango,1
+QZ,western_union,San Francisco La Union,13
+HU,western_union,San Idelfonso Ixtahuacan,27
+JU,western_union,Santa Catarina Mita,56
+JU,western_union,Quezada,1
+HU,western_union,Aguacatan,101
+SO,western_union,San Juan La Laguna,26
+JU,western_union,Santa Rosa,1
+JU,western_union,El Progreso,83
+SO,western_union,Santiago Atitlan,44
+SR,western_union,Solola,1
 SANANDRESXECUL,western_union,Totonicapan,1
-TOTONICAPAN,western_union,San Cristobal Totonicapan,47
-HUEHUETANNGO,western_union,San Pedro Necta,1
-SOLOLA,western_union,San Marcos La Laguna,5
-JALAPA,western_union,Mataquescuintla,63
-SACATEPEQUEZ,western_union,Santa Catarina Barahona,6
-SOLOLA,western_union,Santa Maria Visitacion,6
-MOMOSTENANGO,western_union,Totonicapan,1
-HUEHUETENANGO,western_union,Ixtahuacan,1
-SOLOLA,western_union,San Jose Chacaya,6
-GUATEMALA,western_union,Fraijanes,34
-QUETZALTENANGO,western_union,#n/a,1
-ALTAVERAPAZ,western_union,San Pedro Carcha,92
-SANTAROSA,western_union,Nueva Santa Rosa,78
-BARBERENA,western_union,Santa Rosa,2
-GUATEMALA,western_union,San Miguel Petapa,149
-ALTAVERAPAZ,western_union,Santa Catalina La Tinta,28
-SOLOLA,western_union,San Pablo La Laguna,4
-HUEHUETENANGO,western_union,San Gaspar Ixchil,14
-PALIN,western_union,Escuintla,1
-ZACAPA,western_union,La Union,21
-BAJAVERAPAZ,western_union,Salama,153
+TO,western_union,San Cristobal Totonicapan,47
+SO,western_union,San Marcos La Laguna,5
+JA,western_union,Mataquescuintla,63
+SA,western_union,Santa Catarina Barahona,6
+SO,western_union,Santa Maria Visitacion,6
+CM,western_union,Totonicapan,1
+HU,western_union,Ixtahuacan,1
+SO,western_union,San Jose Chacaya,6
+GU,western_union,Fraijanes,34
+QZ,western_union,#n/a,1
+AV,western_union,San Pedro Carcha,92
+SR,western_union,Nueva Santa Rosa,78
+BV,western_union,Santa Rosa,2
+GU,western_union,San Miguel Petapa,149
+AV,western_union,Santa Catalina La Tinta,28
+SO,western_union,San Pablo La Laguna,4
+HU,western_union,San Gaspar Ixchil,14
+QZ,western_union,Escuintla,1
+JA,western_union,La Union,21
+BV,western_union,Salama,153
 SANFRANCISCOELALTO,western_union,Totonicapan,1
-GUATEMALA,western_union,Agua Blanca,1
-IZABAL,western_union,Los Amates,81
-HUEHUETENANGO,western_union,Santiago Chimaltenango,9
-SANCARLOSSIJA,western_union,Quetzaltenango,1
-HUEHUETENANGO,western_union,Colotenango,23
-ELQUICHE,western_union,San Andres Sajcabaja,30
-CHIMALTENANGO,western_union,Acatenango,26
-ESCUINTLA,western_union,San Vicente Pacaya,17
-HUEHUETENANGO,western_union,Santa Barbara,17
-HUEHUETENANGO,western_union,San Mateo Ixtatan,43
-ALTAVERAPAZ,western_union,Santa Cruz Verapaz,23
-SANTAROSA,western_union,Santa Cruz Naranjo,13
+GU,western_union,Agua Blanca,1
+IZ,western_union,Los Amates,81
+HU,western_union,Santiago Chimaltenango,9
+SR,western_union,Quetzaltenango,1
+HU,western_union,Colotenango,23
+QC,western_union,San Andres Sajcabaja,33
+CM,western_union,Acatenango,26
+ES,western_union,San Vicente Pacaya,17
+HU,western_union,Santa Barbara,17
+HU,western_union,San Mateo Ixtatan,43
+AV,western_union,Santa Cruz Verapaz,23
+SR,western_union,Santa Cruz Naranjo,13
 SANTALUCIAUTATLAN,western_union,Solola,1
-IZABAL,western_union,El Estor,39
+IZ,western_union,El Estor,39
 SANTOTOMASDECASTILLA,western_union,Santo Tomas De Castilla,1
-IZABAL,western_union,Santo Tomas De Castilla,3
-JALAPA,western_union,San Luis Jilotepeque,46
-SACATEPEQUEZ,western_union,Alotenango,29
-CHIQUIMULA,western_union,Camotan,24
-TOTONICAPAN,western_union,Santa Maria Chiquimula,22
-ALTAVERAPAZ,western_union,Alta Verapaz,3
-ZACAPA,western_union,San Jorge,18
-SOLOLA,western_union,Panajachel,57
-GUATEMALA,western_union,San Jose Del Golfo,21
-SANTAROSA,western_union,Santa Rosa De Lima,29
-SANTAROSADELIMA,western_union,Santa Rosa,1
-HUEHUETENANGO,western_union,Petatan,12
-HUEHUETENANGO,western_union,Concepcion Huista,25
-HUEHUETENANGO,western_union,Petapan,1
-HUEHUETENANGO,western_union,San Rafael Petzal,11
-HUEHUETENANGO,western_union,San Juan Ixcoy,38
+IZ,western_union,Santo Tomas De Castilla,3
+JA,western_union,San Luis Jilotepeque,46
+SA,western_union,Alotenango,29
+CQ,western_union,Camotan,24
+TO,western_union,Santa Maria Chiquimula,22
+AV,western_union,Alta Verapaz,3
+JA,western_union,San Jorge,18
+SO,western_union,Panajachel,57
+GU,western_union,San Jose Del Golfo,21
+SR,western_union,Santa Rosa De Lima,29
+HU,western_union,Petatan,12
+HU,western_union,Concepcion Huista,25
+HU,western_union,Petapan,1
+HU,western_union,San Rafael Petzal,11
+HU,western_union,San Juan Ixcoy,38
 ASUNCIONMITA,western_union,Jutiapa,1
-TOTONICAPAN,western_union,San Bartolo,11
-TOTONICAPAN,western_union,San Bartolo Aguas Calientes,1
-SACATEPEQUEZ,western_union,San Miguel Due�as,5
-JUTIAPA,western_union,San Andres Semetabaj,1
-SACATEPEQUEZ,western_union,Santa Maria De Jesus,14
-SACATEPEQUEZ,western_union,Santa Maria De Jes�s,2
-SOLOLA,western_union,Santa Catarina Palopo,4
-SOLOLA,western_union,Concepcion,12
+TO,western_union,San Bartolo,11
+TO,western_union,San Bartolo Aguas Calientes,1
+SA,western_union,San Miguel Due�as,5
+JU,western_union,San Andres Semetabaj,1
+SA,western_union,Santa Maria De Jesus,14
+SA,western_union,Santa Maria De Jes�s,2
+SO,western_union,Santa Catarina Palopo,4
+SO,western_union,Concepcion,12
 PANAJACHEL,western_union,Solola,1
-SACATEPEQUEZ,western_union,San Juan Alotenango,1
-HUEHUETENANGO,western_union,San Sebastian Huehuetenango,15
-HUEHUETENANGO,western_union,Malacatancito,36
-CHIQUIMULA,western_union,San Juan Ermita,7
-SANTAROSA,western_union,Santa Rosa,4
-AMATITLAN,western_union,Guatemala,1
-HUEHUETENANGO,western_union,San Juan Atitan,14
-TOTONICAPAN,western_union,Aldea La Esperanza,1
-SACATEPEQUEZ,western_union,San Antonio Aguas Calientes,13
-HUEHUETENANGO,western_union,San Sebastian,4
-SACATEPEQUEZ,western_union,Sacatepequez,2
-JALAPA,western_union,San Manuel Chaparron,18
+SA,western_union,San Juan Alotenango,1
+HU,western_union,San Sebastian Huehuetenango,15
+HU,western_union,Malacatancito,36
+CQ,western_union,San Juan Ermita,7
+CM,western_union,Guatemala,1
+HU,western_union,San Juan Atitan,14
+TO,western_union,Aldea La Esperanza,1
+SA,western_union,San Antonio Aguas Calientes,13
+HU,western_union,San Sebastian,4
+SA,western_union,Sacatepequez,2
+JA,western_union,San Manuel Chaparron,18
 SANJOSEPINULA,western_union,Guatemala,2
 SANANDRESSEMETABAJ,western_union,San Andres Semetabaj,1
-CHIQUIMULA,western_union,Quetzaltepeque,4
-QUEZALTEPEQUE,western_union,Chiquimula,1
-JALAPA,western_union,San Carlos Alzatate,16
-CHIQUIMULA,western_union,Olopa,21
-CHIMALTENANGO,western_union,Patzicia,39
-OLOPA,western_union,Chiquimula,1
-JUTIAPA,western_union,Ciudad Pedro De Alvarado,1
-CONCEPCION,western_union,Solola,1
-SOLOLA,western_union,Solol�,1
-GUATEMALA,western_union,Antigua Guatemala,2
+CQ,western_union,Quetzaltepeque,4
+QZ,western_union,Chiquimula,1
+JA,western_union,San Carlos Alzatate,16
+CQ,western_union,Olopa,21
+CM,western_union,Patzicia,39
+SO,western_union,Chiquimula,1
+JU,western_union,Ciudad Pedro De Alvarado,1
+TO,western_union,Solola,1
+SO,western_union,Solol�,1
+GU,western_union,Antigua Guatemala,2
 SANMIGUELPETAPA,western_union,Guatemala,2
-ANTIGUAGUATEMALA,western_union,Sacatepequez,1
+GU,western_union,Sacatepequez,1
 VILLANUEVA,western_union,Guatemala,4
-ALTAVERAPAZ,western_union,Cahabon,15
-CHIMALTENANGO,western_union,San Andres Itzapa,23
-JALAPA,western_union,Monjasa,1
-CHIMALTENANGO,western_union,Zaragoza,34
-ELQUICHE,western_union,Uspantan,59
-SANTAROSA,western_union,Las Flores,1
-GUATEMALA,western_union,Barcena,1
-CHIMALTENANGO,western_union,San Andres Iztapa,1
-CHIMALTENANGO,western_union,Parramos,21
-HUEHUETENANGO,western_union,Santa Cruz Barillas,86
-SACATEPEQUEZ,western_union,Pastores,17
-SACATEPEQUEZ,western_union,Santa Lucia Milpas Altas,15
-ALTAVERAPAZ,western_union,San Juan Chamelco,39
-ALTAVERAPAZ,western_union,Lanquin,9
-JALAPA,western_union,San Pedro Pinula,44
-CHIMALTENANGO,western_union,Santa Cruz Balanya,4
-QUICHE,western_union,Ixcan,20
-CHIQUIMULA,western_union,San Jacinto,16
-CHIANTLA,western_union,Huehuetenango,2
-CHIMALTENANGO,western_union,El Tejar,23
-GUATEMALA,western_union,#n/a,1
-MORALES,western_union,Izabal,1
-SACATEPEQUEZ,western_union,Santo Domingo Xenacoj,8
-CHIMALTENANGO,western_union,Tecpan,6
-ELQUICHE,western_union,San Pedro Jocopilas,15
+AV,western_union,Cahabon,15
+CM,western_union,San Andres Itzapa,23
+JA,western_union,Monjasa,1
+CM,western_union,Zaragoza,34
+QC,western_union,Uspantan,62
+SR,western_union,Las Flores,1
+GU,western_union,Barcena,1
+CM,western_union,San Andres Iztapa,1
+CM,western_union,Parramos,21
+HU,western_union,Santa Cruz Barillas,86
+SA,western_union,Pastores,17
+SA,western_union,Santa Lucia Milpas Altas,15
+AV,western_union,San Juan Chamelco,39
+AV,western_union,Lanquin,9
+JA,western_union,San Pedro Pinula,44
+CM,western_union,Santa Cruz Balanya,4
+CQ,western_union,San Jacinto,16
+ES,western_union,Huehuetenango,2
+CM,western_union,El Tejar,23
+GU,western_union,#n/a,1
+PR,western_union,Izabal,1
+SA,western_union,Santo Domingo Xenacoj,8
+CM,western_union,Tecpan,6
+QC,western_union,San Pedro Jocopilas,15
 SANPEDROJOCOPILAS,western_union,El Quiche,1
-ZACAPA,western_union,Rio Hondo,54
-ZACAPA,western_union,Usumatlan,13
-SANLUCAS,western_union,San Lucas,2
-QUICHE,western_union,San Tomas Chichicastenango,1
-ELQUICHE,western_union,Pachalum,36
-CHIQUIMULA,western_union,Jocotan,36
+JA,western_union,Rio Hondo,54
+JA,western_union,Usumatlan,13
+SR,western_union,San Lucas,2
+QC,western_union,San Tomas Chichicastenango,1
+QC,western_union,Pachalum,37
+CQ,western_union,Jocotan,36
 SANPEDROSOLOMA,western_union,Huehuetenango,2
-ELQUICHE,western_union,Canilla,23
+QC,western_union,Canilla,23
 SANTACATARINAPINULA,western_union,Guatemala,1
-SACATEPEQUEZ,western_union,Sumpango,20
-ELQUICHE,western_union,Patzite,5
-ELQUICHE,western_union,San Antonio Ilotenango,21
-ELQUICHE,western_union,Zacualpa,45
-CHIMALTENANGO,western_union,Santa Apolonia,17
-CHIQUIMULA,western_union,San Jose La Arada,13
-QUICHE,western_union,Chichicastenango,3
-ELPROGRESO,western_union,Morazan,25
-MIXCO,western_union,Guatemala,5
-QUICHE,western_union,San Antonio Ilotenango,1
-SACATEPEQUEZ,western_union,Santo Domingo Xenaco,1
-ALTAVERAPAZ,western_union,Tamahu,13
-TOTONICAPAN,western_union,Santa Lucia La Reforma,9
-QUICHE,western_union,Santo Tomas Chichicastenango,2
-GUATEMALA,western_union,Mixc0,1
-BAJAVERAPAZ,western_union,Cubulco,74
-PETEN,western_union,Dolores,40
+SA,western_union,Sumpango,20
+QC,western_union,Patzite,5
+QC,western_union,San Antonio Ilotenango,22
+QC,western_union,Zacualpa,49
+CM,western_union,Santa Apolonia,17
+CQ,western_union,San Jose La Arada,13
+PR,western_union,Morazan,25
+SM,western_union,Guatemala,5
+SA,western_union,Santo Domingo Xenaco,1
+AV,western_union,Tamahu,13
+TO,western_union,Santa Lucia La Reforma,9
+QC,western_union,Santo Tomas Chichicastenango,2
+GU,western_union,Mixc0,1
+BV,western_union,Cubulco,74
+PE,western_union,Dolores,40
 SANPEDROCARCHA,western_union,Alta Verapaz,3
-SANPEDROSACATEPEQUEZ,western_union,Guatemala,1
+SA,western_union,Guatemala,5
 SANPEDROPINULA,western_union,Jalapa,1
-QUICHE,western_union,Nebaj,29
-ELQUICHE,western_union,Quiche,2
-QUICHE,western_union,Santa Cruz Del Quiche,5
-TOTONICAPAN,western_union,La Reforma,2
+QC,western_union,Quiche,3
+TO,western_union,La Reforma,2
 SANTACRUZDELQUICHE,western_union,Santa Cruz Del Quiche,1
-HUEHUETENANGO,western_union,San Nicolas Chiantla,2
-HUEHUETENANGO,western_union,Soloma,9
-SANJUANSACATEPEQUEZ,western_union,Guatemala,4
-ZACAPA,western_union,Cabanas,26
-GUATEMALA,western_union,San Juan Sacatequez,2
-CHIMALTENANGO,western_union,Jilotepeque,1
-GUATEMALA,western_union,San Pedro Ayampuc,34
-IZABAL,western_union,Izabal,1
-GUATEMALA,western_union,Ciudad Quetzal,1
-SANTAEULALIA,western_union,Huehuetenango,2
-IZABAL,western_union,Estor,1
-AGUACATAN,western_union,Aguacatan,1
-ZACAPA,western_union,San Diego,17
-FLORES,western_union,Peten,4
-CHINIQUE,western_union,El Quiche,1
-QUICHE,western_union,Chinique,1
+HU,western_union,San Nicolas Chiantla,2
+HU,western_union,Soloma,9
+JA,western_union,Cabanas,26
+GU,western_union,San Juan Sacatequez,2
+CM,western_union,Jilotepeque,1
+GU,western_union,San Pedro Ayampuc,34
+IZ,western_union,Izabal,1
+GU,western_union,Ciudad Quetzal,1
+SR,western_union,Huehuetenango,2
+IZ,western_union,Estor,1
+GU,western_union,Aguacatan,1
+JA,western_union,San Diego,17
+PR,western_union,Peten,5
+CQ,western_union,El Quiche,1
 LIVINGSTON,western_union,Izabal,1
-IZABAL,western_union,Rio Dulce,1
-ELPROGRESO,western_union,Sansare,20
-ELPROGRESO,western_union,San Antonio La Paz,28
-SANARATE,western_union,El Progreso,2
-PETEN,western_union,San Jose,7
-ELQUICHE,western_union,San Bartolome Jocotenango,4
-QUICHE,western_union,"Nebaj, Quiche",1
-PETEN,western_union,Tikal,1
-PROGRESO,western_union,Sanarate,1
-QUICHE,western_union,Quiche,1
-SACAPULAS,western_union,Quiche,1
-ZACUALPA,western_union,Quiche,1
-QUICHE,western_union,Zacualpa,4
-HUEHUETENANGO,western_union,Barillas,8
+IZ,western_union,Rio Dulce,1
+PR,western_union,Sansare,20
+PR,western_union,San Antonio La Paz,28
+SA,western_union,El Progreso,2
+PE,western_union,San Jose,7
+QC,western_union,San Bartolome Jocotenango,4
+QC,western_union,"Nebaj, Quiche",1
+PE,western_union,Tikal,1
+SA,western_union,Quiche,1
+IZ,western_union,Quiche,1
+HU,western_union,Barillas,8
 SANTACRUZBARILLAS,western_union,Huehuetenango,1
-DOLORES,western_union,Peten,1
 SANTACRUZBARILLAS,western_union,Santa Cruz Barillas,1
-ZACAPA,western_union,Estanzuela,23
-PETEN,western_union,Santa Ana,37
+JA,western_union,Estanzuela,23
+PE,western_union,Santa Ana,37
 PACHALUM,western_union,El Quiche,1
-ZACAPA,western_union,Huite,13
-QUICHE,western_union,Pachalum,1
-PETEN,western_union,Santa Elena,4
-PETEN,western_union,Santa Elena Flores,1
-QUICHE,western_union,Sacapulas,5
+JA,western_union,Huite,13
+PE,western_union,Santa Elena,4
+PE,western_union,Santa Elena Flores,1
 LALIBERTAD,western_union,Peten,4
-GUASTATOYA,western_union,El Progreso,1
-ELPROGRESO,western_union,San Cristobal Acasaguastlan,13
-ZACAPA,western_union,Caba�as,1
-QUICHE,western_union,San Andres Sajcabaja,3
-QUICHE,western_union,Cunen,3
-GRANADOS,western_union,Baja Verapaz,1
+GU,western_union,El Progreso,1
+PR,western_union,San Cristobal Acasaguastlan,13
+JA,western_union,Caba�as,1
+SR,western_union,Baja Verapaz,1
 SANAGUSTINACASAGUASTLAN,western_union,El Progreso,2
-SANTAANA,western_union,Peten,1
-PETEN,western_union,Peten,4
-BAJAVERAPAZ,western_union,El Chol,2
-QUICHE,western_union,San Juan Cotzal,3
-QUICHE,western_union,Chajul,9
+SR,western_union,Peten,1
+PE,western_union,Peten,4
+BV,western_union,El Chol,2
 SANFRANCISCO,western_union,Peten,1
-ELCHAL,western_union,Peten,1
+CM,western_union,Peten,1
 CUBULCO,western_union,Baja Verapaz,4
-RABINAL,western_union,Baja Verapaz,1
-BAJAVERAPAZ,western_union,San Jeronimo,33
+IZ,western_union,Baja Verapaz,1
+BV,western_union,San Jeronimo,33
 POPTUN,western_union,Peten,3
-QUICHE,western_union,Uspantan,3
-BAJAVERAPAZ,western_union,Ixcan,1
-QUICHE,western_union,San Miguel Uspantan,1
-ELQUICHE,western_union,San Miguel Uspantan,1
-SALAMA,western_union,Baja Verapaz,1
-QUICHE,western_union,Chicaman,1
-BAJAVERAPAZ,western_union,Purulha,18
-ALTAVERAPAZ,western_union,Teleman,2
-ALTAVERAPAZ,western_union,Fray Bartolome De Las Casas,52
-ALTAVERAPAZ,western_union,San Miguel Tucuru,2
-IXCAN,western_union,El Quiche,1
+BV,western_union,Ixcan,1
+QC,western_union,San Miguel Uspantan,2
+JA,western_union,Baja Verapaz,1
+BV,western_union,Purulha,18
+AV,western_union,Teleman,2
+AV,western_union,Fray Bartolome De Las Casas,52
+AV,western_union,San Miguel Tucuru,2
+TO,western_union,El Quiche,1
 SANJUANCHAMELCO,western_union,San Juan Chamelco,2
-QUICHE,western_union,Playa Grande Ixcan,1
-ALTAVERAPAZ,western_union,Santa Maria Cahabon,2
-COBAN,western_union,Alta Verapaz,1
+QC,western_union,Playa Grande Ixcan,1
+AV,western_union,Santa Maria Cahabon,2
+TO,western_union,Alta Verapaz,1
 LANQUIN,western_union,Alta Verapaz,1
-CHISEC,western_union,Alta Verapaz,3
+SU,western_union,Alta Verapaz,3
 SAYAXCHE,western_union,Peten,1

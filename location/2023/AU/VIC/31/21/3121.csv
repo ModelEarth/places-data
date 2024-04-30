@@ -1,6 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 3733,amcal_au,Amcal+ Pharmacy Richmond - Burnley Street,"394 Burnley Street, Richmond VIC 3121",Richmond,VIC,,AU,+61 3 9428 2006,https://amcal.com.au/store/3733/VIC/amcal-plus-pharmacy-richmond-burnley-street/,Mo-Fr 09:00-18:00; Sa 09:00-13:00; Su 00:00-00:00,Amcal,Q63367373
 AU-1181,anytime_fitness,Anytime Fitness,,Richmond,VIC,,AU,+61 3 9429 7218,https://anytimefitness.com.au/gyms/au-1181/richmond-vic-3121/,,Anytime Fitness,Q4778364
+AUSA31230,audi,Audi Richmond,"408-410 Swan Street, Richmond 3121",Richmond,Victoria,,AU,+61 3 8415 8888,,,Audi,Q23317
 RED0018369,australia_post_au,,,BURNLEY,VIC,,AU,,,,Australia Post,Q1142936
 RED0007460,australia_post_au,,,BURNLEY,VIC,,AU,,,,Australia Post,Q1142936
 RED0007441,australia_post_au,,,RICHMOND,VIC,,AU,,,,Australia Post,Q1142936
@@ -35,8 +36,11 @@ RED0007459,australia_post_au,,,RICHMOND,VIC,,AU,,,,Australia Post,Q1142936
 348998_PO,australia_post_au,RICHMOND NORTH LPO,,RICHMOND,VIC,,AU,+61 3 9428 2568,,,Australia Post,Q1142936
 RED0007448,australia_post_au,,,RICHMOND,VIC,,AU,,,,Australia Post,Q1142936
 RED0007466,australia_post_au,,,RICHMOND,VIC,,AU,,,,Australia Post,Q1142936
+https://www.avis.com/en/locations/au/vi/richmond/n8a,avis,Avis Australia Richmond,,Richmond,Victoria,,AU,+61 3 9131 8838,https://www.avis.com/en/locations/au/vi/richmond/n8a,Mo-Th 07:30-17:00; Fr 07:30-18:00; Sa 07:30-12:00; Su 08:00-12:00,Avis,Q791136
+https://www.avis.com/en/locations/au/vi/melbourne/n8a,avis,Avis Australia Richmond,,Richmond,Victoria,,AU,+61 3 9131 8838,https://www.avis.com/en/locations/au/vi/melbourne/n8a,Mo-Th 07:30-17:00; Fr 07:30-18:00; Sa 07:30-12:00; Su 08:00-12:00,Avis,Q791136
 2674,bakers_delight,Bakers Delight Victoria Gardens,,Richmond,VIC,,AU,+61 3 9427 8544,https://www.bakersdelight.com.au/bakery-locator/victoria-gardens/,Mo-Su 07:00-18:00,Bakers Delight,Q4849261
 34,barbeques_galore_au,Richmond,,Richmond,VIC,,AU,+61 3 9429 4455,https://www.barbequesgalore.com.au/stores/richmond,Mo-Th 09:00-17:00; Fr 09:00-18:00; Sa 09:00-17:00; Su 10:00-17:00,Barbeques Galore,Q4859570
+43446_1,bmw_group,Zagame Automotive,,Melbourne,Victoria,,AU,+61 3 8866 3128,,,Rolls-Royce,Q243278
 21950264,bottlemart_au,THE BURNLEY,,,VIC,,AU,+61 3 9428 4567,,,Bottlemart,Q102863175
 3931,bp,AA SWAN STREET,,RICHMOND,VIC,,AU,+61 3 9427 7089,,24/7,BP,Q152057
 0274,bp,AA RICHMOND (CHURCH ST),,RICHMOND,VIC,,AU,+61 3 9428 7573,,24/7,BP,Q152057
@@ -48,9 +52,12 @@ RED0007466,australia_post_au,,,RICHMOND,VIC,,AU,,,,Australia Post,Q1142936
 /clubs/richmond/,fitness_first_au,Richmond,,Richmond,Vic,,AU,+61 3 8420 7100,https://www.fitnessfirst.com.au/clubs/richmond/,24/7,Fitness First,Q127120
 /clubs/richmond-platinum/,fitness_first_au,Richmond Platinum,,Cremorne,Vic,,AU,+61 3 8420 7100,https://www.fitnessfirst.com.au/clubs/richmond-platinum/,24/7,Fitness First,Q127120
 /clubs/victoria-gardens/,fitness_first_au,Victoria Gardens,,Richmond,Vic,,AU,+61 3 8415 9400,https://www.fitnessfirst.com.au/clubs/victoria-gardens/,24/7,Fitness First,Q127120
+014-3072,forever_new,Forever New - Victoria Gardens,,Richmond,Victoria,,AU,+61 3 8579 5336,,We 09:00-05:00,Forever New,Q119221929
+310,freedom_furniture,Freedom - Richmond,,Richmond,Victoria,,AU,+61 3 9429 4710,https://www.freedom.com.au/store-finder/stores/310,Mo-We 09:00-17:30; Th-Fr 09:00-21:00; Sa 09:00-17:30; Su 10:00-17:00,Freedom Furniture,Q5500546
 258,greencross_au,Richmond,,Richmond,VIC,,AU,+61 3 9908 5101,https://www.petbarn.com.au/store-finder/richmond,Mo-Th 08:30-18:00; Fr 08:30-19:00; Sa 08:30-17:00; Su 09:00-17:00,Petbarn,Q104746468
 76,grilld_au,..Dummy Location,,RICHMOND,VIC,,AU,,,Mo-Su 00:01-24:00,Grill'd,Q18165852
 125,grilld_au,Grill'd Richmond,,RICHMOND,VIC,,AU,+61 3 9421 1100,,Mo-Th 10:30-22:00; Fr-Sa 10:30-22:30; Su 10:30-22:00,Grill'd,Q18165852
+50,hairhouse_au,Hairhouse Victoria Gardens,,Richmond,Victoria,,AU,+61 3 9429 7878,https://www.hairhouse.com.au/stores/victoria-gardens,Mo-We 09:00-17:30; Th-Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-17:00,Hairhouse,Q118383855
 5355,hungry_jacks,Hoddle Street,,Richmond,VIC,,AU,+61 3 9046 2107,,,Hungry Jack's,Q3036373
 46,industrie_au,Richmond,,Richmond,VIC,,AU,+61 3 9112 6375,,Mo-Fr 10:00-18:00; Sa 09:30-18:00; Su 10:00-18:00,Industrie,Q117746099
 743,jbhifi,Victoria Gardens,,RICHMOND,VIC,,AU,+61 3 9427 2700,,Mo-We 09:00-17:30; Th-Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-17:00,JB Hi-Fi,Q3310113
@@ -62,6 +69,8 @@ MELEL,marriott,Element Melbourne Richmond,,Melbourne,VIC,,AU,+61 3 9112 8888,htt
 9500405,mcdonalds_qstore,BURNLEY VIC,,Richmond,VIC,,AU,+61 3 9428 2957,,24/7,McDonald's,Q38076
 9500640,mcdonalds_qstore,RICHMOND VIC,,Richmond,VIC,,AU,+61 3 8866 7300,,24/7,McDonald's,Q38076
 https://www.mcgrath.com.au/offices/235-mcgrath-projects-vic,mcgrath_au,McGrath McGrath Projects VIC,,Richmond,VIC,,AU,+61 2 9386 3333,https://www.mcgrath.com.au/offices/235-mcgrath-projects-vic,,McGrath,Q105290661
+GS00112472,mercedes_benz,EAGERS VIC PTY LTD ,,Richmond,Victoria,,AU,+61 3 8199 7100,http://www.mbtoorak.com.au/,Mo-Fr 08:30-17:30; Sa 09:00-16:00,Mercedes-Benz,Q36008
+58,national_tiles_au,Richmond,,Richmond,Victoria,,AU,+61 3 9526 3999,https://www.nationaltiles.com.au/locations/richmond,Mo-Th 09:00-17:00; Fr 09:00-14:00; Sa 10:00-17:00,National Tiles,Q117157007
 39,nutrition_warehouse_au,North Richmond,,North Richmond,VIC,,AU,+61 3 9417 3697,https://www.nutritionwarehouse.com.au/pages/north-richmond-vitamins-and-supplements,Mo-We 09:00-17:30; Th 09:00-18:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Nutrition Warehouse,Q117747424
 W301,officeworks_au,Richmond Officeworks,,Richmond,VIC,,AU,+61 3 9413 9500,https://www.officeworks.com.au/shop/officeworks/storepage/W301/VIC/Richmond,Mo-Fr 07:00-21:00; Sa 08:00-18:00; Su 09:00-18:00,Officeworks,Q7079486
 3312,petstock_au,Best Friends Richmond,,Richmond,VIC,,AU,+61 3 9957 7800,https://www.petstock.com.au/pages/store/best-friends-richmond,Mo-Fr 09:00-19:00; Sa-Su 09:00-17:00,Best Friends,Q106540728
@@ -77,6 +86,7 @@ W301,officeworks_au,Richmond Officeworks,,Richmond,VIC,,AU,+61 3 9413 9500,https
 https://stores.sunglasshut.com/au/vic/south-yarra/street-level-b904,sunglass_hut_1,Sunglass Hut Chapel Street,,South Yarra,VIC,,AU,+61 3 9824 1482,https://stores.sunglasshut.com/au/vic/south-yarra/street-level-b904,Mo-Fr 09:30-17:30; Sa 09:30-18:00; Su 10:00-17:00,Sunglass Hut,Q136311
 https://stores.sunglasshut.com/au/vic/richmond/620-victoria-st,sunglass_hut_1,Sunglass Hut,,Richmond,VIC,,AU,+61 3 8354 6293,https://stores.sunglasshut.com/au/vic/richmond/620-victoria-st,Mo-We 09:00-17:30; Th-Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-17:00,Sunglass Hut,Q136311
 PC4X,telstra_au,Victoria Gardens,,Richmond,VIC,,AU,+61 1800 566 026,,Mo-We 09:00-17:30; Th-Fr 09:00-18:00; Sa 09:00-17:00; Su 10:00-16:00,Telstra,Q721162
+703,total_tools_au,Total Tools Richmond,,Richmond,Victoria,,AU,+61 3 9122 7100,https://www.totaltools.com.au/storelocator/richmond,Mo-Fr 07:00-17:30; Sa 08:00-16:00; Su 10:00-16:00,Total Tools,Q116779059
 3301,tradelink_au,Richmond,"24-28 River Street, Richmond VIC 3121",Richmond,VIC,,AU,+61 3 8342 9260,,Mo-Fr 07:00-17:00; Sa 08:00-12:00,Tradelink,Q120648432
 ,tyrepower_au,Tyrepower Richmond,,Richmond,VIC,,AU,+61 3 9428 5547,https://tyrepowerrichmond.com.au/,,Tyrepower,Q108855867
 393,ultra_tune_au,Ultra Tune Bridge Road,,RICHMOND,VIC,,AU,+61 3 9958 2100,https://www.ultratune.com.au/store/ultra-tune-bridge-road,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Ultra Tune,Q29025649

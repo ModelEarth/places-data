@@ -13,29 +13,29 @@ UNKNOWN,alamo,Tel Aviv,2
 UNKNOWN,alamo,Jerusalem,1
 ISRAEL,allied_universal,Tel Aviv,1
 UNKNOWN,alstom,unknown,5
-TELAVIV,american_eagle_outfitters,Givataim,1
-TELAVIVDISTRICT,american_eagle_outfitters,Tel Aviv,3
-TELAVIVDISTRICT,american_eagle_outfitters,Kiryat Ono,1
-TELAVIVDISTRICT,american_eagle_outfitters,Herzliya,1
-SOUTHDISTRICT,american_eagle_outfitters,Eilat,1
-SOUTHDISTRICT,american_eagle_outfitters,Beer Sheva,4
-SOUTHDISTRICT,american_eagle_outfitters,Ashdod,1
-NORTHDISTRICT,american_eagle_outfitters,Tiberias,1
-NORTHDISTRICT,american_eagle_outfitters,Nazareth,1
-NORTHDISTRICT,american_eagle_outfitters,Karmiel,1
-NORTHDISTRICT,american_eagle_outfitters,Afula,1
-JERUSALEMDISTRICT,american_eagle_outfitters,Talpiyot,1
-JERUSALEMDISTRICT,american_eagle_outfitters,Jerusalem,2
-HAIFADISTRICT,american_eagle_outfitters,Pardes Hanna,1
-HAIFADISTRICT,american_eagle_outfitters,Kiryat Ata,1
-HAIFADISTRICT,american_eagle_outfitters,Haifa,3
-CENTERDISTRICT,american_eagle_outfitters,Rishon Lezion,1
-CENTERDISTRICT,american_eagle_outfitters,Rehovot,2
-CENTERDISTRICT,american_eagle_outfitters,Ra'Anana,1
-CENTERDISTRICT,american_eagle_outfitters,Petah Tikva,1
-CENTERDISTRICT,american_eagle_outfitters,Netanya,1
-CENTERDISTRICT,american_eagle_outfitters,Modiin,1
-CENTERDISTRICT,american_eagle_outfitters,Kfar Saba,1
+TA,american_eagle_outfitters,Givataim,1
+TA,american_eagle_outfitters,Tel Aviv,3
+TA,american_eagle_outfitters,Kiryat Ono,1
+TA,american_eagle_outfitters,Herzliya,1
+D,american_eagle_outfitters,Eilat,1
+D,american_eagle_outfitters,Beer Sheva,4
+D,american_eagle_outfitters,Ashdod,1
+Z,american_eagle_outfitters,Tiberias,1
+Z,american_eagle_outfitters,Nazareth,1
+Z,american_eagle_outfitters,Karmiel,1
+Z,american_eagle_outfitters,Afula,1
+JM,american_eagle_outfitters,Talpiyot,1
+JM,american_eagle_outfitters,Jerusalem,2
+HA,american_eagle_outfitters,Pardes Hanna,1
+HA,american_eagle_outfitters,Kiryat Ata,1
+HA,american_eagle_outfitters,Haifa,3
+M,american_eagle_outfitters,Rishon Lezion,1
+M,american_eagle_outfitters,Rehovot,2
+M,american_eagle_outfitters,Ra'Anana,1
+M,american_eagle_outfitters,Petah Tikva,1
+M,american_eagle_outfitters,Netanya,1
+M,american_eagle_outfitters,Modiin,1
+M,american_eagle_outfitters,Kfar Saba,1
 UNKNOWN,american_eagle_outfitters,Tel Aviv,2
 UNKNOWN,american_eagle_outfitters,Rishon LeTsiyon,1
 UNKNOWN,american_eagle_outfitters,Ramla,1
@@ -47,27 +47,27 @@ UNKNOWN,american_eagle_outfitters,Eylat,1
 UNKNOWN,american_eagle_outfitters,Beit Shemesh,1
 UNKNOWN,american_eagle_outfitters,Ashkelon,1
 UNKNOWN,american_eagle_outfitters,Ashdod,1
-TELAVIV,audi,Bnei Brak,1
-TELAVIV,audi,Herzliya,1
-TELAVIV,audi,Petach Tikva,2
-TELAVIV,audi,Tel Aviv,2
-HAIFA,audi,Haifa,3
-JERUSALEM,audi,Jerusalem,1
-SOUTHERNDISTRICT,audi,Beer Sheva,2
-NORTHERNDISTRICT,audi,Nazareth,1
-CENTRALDISTRICT,audi,Rechovot,1
+TA,audi,Bnei Brak,1
+TA,audi,Herzliya,1
+TA,audi,Petach Tikva,2
+TA,audi,Tel Aviv,2
+HA,audi,Haifa,3
+JM,audi,Jerusalem,1
+D,audi,Beer Sheva,2
+Z,audi,Nazareth,1
+M,audi,Rechovot,1
 NAHARIYA,avis,Nahariya,1
-HAIFA,avis,Haifa,1
-AFULA,avis,Afula,1
+HA,avis,Haifa,1
+HA,avis,Afula,1
 TIBERIAS,avis,Tiberias,1
 POB1250,avis,Eilat,1
 ASHDOD,avis,Ashdod,1
 NATANYA,avis,Natanya,1
-TELAVIV,avis,Tel Aviv,2
+TA,avis,Tel Aviv,2
 RISHONLETZION,avis,Rishon Letzion,1
 PETEHTIKVA,avis,Peteh-Tikva,1
 RAMATGAN,avis,Ramat-Gan,1
-JERUSALEM,avis,Jerusalem,1
+JM,avis,Jerusalem,1
 BEERSHEVA,avis,Beersheva,1
 UNKNOWN,bmw_group,נצרת עילית,1
 UNKNOWN,bmw_group,חיפה,2
@@ -94,11 +94,11 @@ UNKNOWN,enterprise,Tiberias,1
 UNKNOWN,ernst_young,Haifa,1
 UNKNOWN,ernst_young,Jerusalem,1
 UNKNOWN,ernst_young,Tel Aviv,3
-CENTRALDISTRICT,fedex,Nemal Tehufa Ben Gurion,1
-HAIFA,fedex,Kiryat Ata,1
+M,fedex,Nemal Tehufa Ben Gurion,1
+HA,fedex,Kiryat Ata,1
 UNKNOWN,gbfs,unknown,1
-HAIFA,google_offices,unknown,1
-TELAVIV,google_offices,unknown,1
+HA,google_offices,unknown,1
+TA,google_offices,unknown,1
 UNKNOWN,g_star_raw,NETANYA,1
 UNKNOWN,g_star_raw,TEL AVIV-YAFO,1
 UNKNOWN,hm,Tel Aviv,2
@@ -128,8 +128,8 @@ UNKNOWN,hm,Eilat,1
 06,hugo_boss,Lod,1
 03,hugo_boss,Jerusalem,2
 05,hugo_boss,Beer Sheva,1
-SOUTHERNDISTRICT,ich_tanke_strom,unknown,2
-HAIFA,ich_tanke_strom,unknown,1
+D,ich_tanke_strom,unknown,2
+HA,ich_tanke_strom,unknown,1
 UNKNOWN,ikea,"אזה""ת הר טוב",1
 UNKNOWN,ikea,באר שבע,1
 UNKNOWN,ikea,נתניה,1
@@ -165,8 +165,8 @@ UNKNOWN,man_truck_and_bus,Bethlehem,1
 UNKNOWN,marriott,Tel Aviv,2
 UNKNOWN,marriott,Herzliya,1
 UNKNOWN,maserati,HERZLIYA,1
-TELAVIV,meta,unknown,1
-TELAVIV,michaelkors,Tel Aviv,2
+TA,meta,unknown,1
+TA,michaelkors,Tel Aviv,2
 UNKNOWN,michaelkors,Tel Aviv,1
 UNKNOWN,michaelkors,Rishon LeTsiyon,1
 UNKNOWN,moneygram,TEL AVIV,42
@@ -365,7 +365,7 @@ UNKNOWN,optical_center,פתח תקווה,1
 UNKNOWN,optical_center,כפר סבא,1
 UNKNOWN,optical_center,נתניה,1
 UNKNOWN,optical_center,ARIEL,1
-TELAVIV,orangetheory_fitness,Kfar Saba,1
+TA,orangetheory_fitness,Kfar Saba,1
 UNKNOWN,pizza_hut_il,unknown,105
 UNKNOWN,sixt,Jerusalem,3
 UNKNOWN,sixt,Be'er Ora,1
@@ -395,7 +395,7 @@ UNKNOWN,the_north_face_eu,Jerusalem,1
 UNKNOWN,the_north_face_eu,Natanya,1
 UNKNOWN,the_north_face_eu,Ashdod,1
 UNKNOWN,the_north_face_eu,Gan Shmuel,1
-TELAVIV,tier,unknown,729
+TA,tier,unknown,729
 UNKNOWN,timberland,Tel Aviv,2
 UNKNOWN,timberland,Eilat,1
 UNKNOWN,timberland,Herziliya,1
@@ -452,41 +452,40 @@ UNKNOWN,visa,BETH SHEMESH,1
 UNKNOWN,visa,BEIT SHEMESH,2
 UNKNOWN,visa,BAT YAM,13
 UNKNOWN,visa,RISHON LEZION,1
-YERUSHALAYIM,visa,BET SHEMESH,1
+JM,visa,BET SHEMESH,1
 UNKNOWN,visa,RAMATA'IM,1
 MERKAZ,visa,RISHON LETSIYON,2
 UNKNOWN,visa,RISHON LETZION,1
-TELAVIV,visa,BAT YAM,2
+TA,visa,BAT YAM,2
 UNKNOWN,visa,RISHON LE ZION,7
 UNKNOWN,visa,HOLON,14
 UNKNOWN,visa,TEL AVIV,115
-JERUSALEM,visa,HAR’EL,1
+JM,visa,HAR’EL,1
 UNKNOWN,visa,YAFO,1
 UNKNOWN,visa,BEER YAKOV,1
-TELAVIV,visa,HOLON,4
-YERUSHALAYIM,visa,JERUSALEM,15
+TA,visa,HOLON,4
+JM,visa,JERUSALEM,18
 UNKNOWN,visa,RAMLA,1
-IERUSALIM,visa,JERUSALEM,2
 MERKAZ,visa,RAMLA,1
 UNKNOWN,visa,RAMLEH,1
-TELAVIV,visa,TEL AVIV,11
+TA,visa,TEL AVIV,11
 UNKNOWN,visa,JAFFO,1
 UNKNOWN,visa,AZUR,2
-TELAVIV,visa,TEL AVIV-YAFO,7
+TA,visa,TEL AVIV-YAFO,7
 UNKNOWN,visa,BET DAGON,1
 UNKNOWN,visa,LOD,9
 UNKNOWN,visa,TEL AVIVE,1
 MERKAZ,visa,LOD,1
-TELAVIV,visa,TEL' AVIV-YAFO,1
+TA,visa,TEL' AVIV-YAFO,1
 HAGADAHAMAARAVIT,visa,BEYTAR ILIT,1
 UNKNOWN,visa,GIVATAYIM,7
 UNKNOWN,visa,JERUSALEM,59
 UNKNOWN,visa,RAMAT GAN,26
 UNKNOWN,visa,GIVATAIM,2
-TELAVIV,visa,RAMAT GAN,6
-TELAVIV,visa,OR YEHUDA,1
+TA,visa,RAMAT GAN,6
+TA,visa,OR YEHUDA,1
 UNKNOWN,visa,OR YEHUDA,2
-TELAVIVDISTRICT,visa,QIRYAT ONO,1
+TA,visa,QIRYAT ONO,1
 UNKNOWN,visa,RAMAT AVIV G TAL AVIV,1
 UNKNOWN,visa,KIRYAT ONO,1
 UNKNOWN,visa,TIBERIAS,3
@@ -494,10 +493,10 @@ UNKNOWN,visa,BNEI BRAK,8
 MERKAZ,visa,GIV'AT SHMU'EL,1
 UNKNOWN,visa,BNEY BRAK,4
 UNKNOWN,visa,YAHUD,3
-TELAVIV,visa,BNEY BRAK,1
-TELAVIV,visa,BNE BRAK,1
+TA,visa,BNEY BRAK,1
+TA,visa,BNE BRAK,1
 UNKNOWN,visa,KIRIAT ONO,1
-CENTRALDISTRICT,visa,MODIIN,1
+M,visa,MODIIN,1
 UNKNOWN,visa,RAMAT HAGOLAN,1
 UNKNOWN,visa,PETACH TIKVA,4
 UNKNOWN,visa,PETAH TIKVA,5
@@ -506,18 +505,18 @@ MERKAZ,visa,PETAH TIKVA,1
 UNKNOWN,visa,RAMAT HASHARON,4
 UNKNOWN,visa,HERZLIYA,2
 UNKNOWN,visa,RAMAT HASHARO,1
-TELAVIV,visa,RAMAT HASHARON,1
+TA,visa,RAMAT HASHARON,1
 UNKNOWN,visa,HERZLIA,3
 UNKNOWN,visa,ZEFAT DAROM,1
 UNKNOWN,visa,RAMLE,1
-TELAVIV,visa,HERZLIYA,2
+TA,visa,HERZLIYA,2
 UNKNOWN,visa,KFAR SHMARYAHU,2
 UNKNOWN,visa,HERZLIAL,1
 UNKNOWN,visa,ZFAT,1
 UNKNOWN,visa,MAALOT,1
 UNKNOWN,visa,CARMIYEL,1
 UNKNOWN,visa,KFAR KADIMA,1
-JERUSALEM,visa,ZION,1
+JM,visa,ZION,1
 UNKNOWN,visa,RALE,1
 UNKNOWN,visa,YAFFO,1
 UNKNOWN,visa,TEL AVIV YAFO,1
@@ -525,7 +524,7 @@ UNKNOWN,visa,RA'ANANA,2
 UNKNOWN,visa,HOD HASHARON,3
 UNKNOWN,visa,RAANANA,2
 UNKNOWN,visa,HOD HASARON,1
-CENTRALDISTRICT,visa,ROSH HA‘AYIN,1
+M,visa,ROSH HA‘AYIN,1
 UNKNOWN,visa,ROSH HA'AYN,1
 UNKNOWN,visa,KFAR SABA,5
 MERKAZ,visa,KAFR KASEM,1
@@ -551,7 +550,7 @@ UNKNOWN,visa,TAYBE,1
 UNKNOWN,visa,NABLUS,1
 UNKNOWN,visa,BAKA EL GARGIE,1
 UNKNOWN,visa,LOWER GALILEE,1
-HAIFA,visa,HADERA,2
+HA,visa,HADERA,2
 UNKNOWN,visa,HEDERA,1
 UNKNOWN,visa,HADERA,1
 UNKNOWN,visa,OR AKIVA,1
@@ -562,7 +561,7 @@ UNKNOWN,visa,AFULA,5
 UNKNOWN,visa,BINYAMINA,1
 UNKNOWN,visa,BAKA EL GARBI,1
 UNKNOWN,visa,BAKA EL GARBIYA,1
-HAIFA,visa,ZIKHRON YA'AKOV,1
+HA,visa,ZIKHRON YA'AKOV,1
 UNKNOWN,visa,GIVAT OLGA,1
 UNKNOWN,visa,ZICRON YAKOV,1
 UNKNOWN,visa,BENJAMINA,1
@@ -572,13 +571,13 @@ UNKNOWN,visa,JUDEIDA,1
 UNKNOWN,visa,UM-EL-FAHEM,1
 UNKNOWN,visa,UM EL FAHEM,1
 UNKNOWN,visa,OUM EL FAHEM,1
-HAIFA,visa,TIRAT KARMEL,1
+HA,visa,TIRAT KARMEL,1
 UNKNOWN,visa,TIRAT HACARMEL,2
 UNKNOWN,visa,HAIFA,48
-HAIFA,visa,HAIFA,6
+HA,visa,HAIFA,6
 UNKNOWN,visa,DALYAT EL CAR,1
 UNKNOWN,visa,MITZPE RAMON,1
-HAIFA,visa,NESHER,1
+HA,visa,NESHER,1
 UNKNOWN,visa,KIRIAT TIV'ON,1
 UNKNOWN,visa,KIRYAT TIVONE,1
 UNKNOWN,visa,KIRYAT TIVON,3
@@ -589,8 +588,8 @@ UNKNOWN,visa,KIRYAT ATA,3
 UNKNOWN,visa,KIRYAT YAM,3
 UNKNOWN,visa,KIRYAT BIALIK,4
 UNKNOWN,visa,QIRYAT BIALIK,1
-HAIFA,visa,QIRYAT YAM,1
-HAIFA,visa,KIRYAT MOTZKIN,1
+HA,visa,QIRYAT YAM,1
+HA,visa,KIRYAT MOTZKIN,1
 UNKNOWN,visa,MIGDAL HAEMEK,1
 UNKNOWN,visa,MIGDAL HA'EMEK,1
 TSAFON,visa,ZARZIR,1
@@ -602,7 +601,6 @@ UNKNOWN,visa,SHFARAAM,1
 UNKNOWN,visa,AKKO,2
 UNKNOWN,visa,ACCO,1
 UNKNOWN,visa,AZA,1
-JERUSALEM,visa,JERUSALEM,1
 TSAFON,visa,RAMA,1
 TSAFON,visa,AKKO,2
 UNKNOWN,visa,NATCRAT,1
@@ -665,119 +663,119 @@ UNKNOWN,visa,NAZARETH,2
 IA,visa,LU VERNE,1
 NE,visa,SEWARD,1
 NM,visa,ELIDA,1
-CENTRAL,western_union,Petakh Tiqva,1
-JERUSALEM,western_union,Jerusalem,37
-CENTRAL,western_union,Petah Tikva,7
-CENTRAL,western_union,Petach Tikva,1
-TELAVIV,western_union,Ramat Gan,7
-TELAVIV,western_union,Tel Aviv,26
-TELAVIV,western_union,Bene Beraq,2
-CENTRAL,western_union,Modiin,1
-CENTRAL,western_union,Yehud,1
-CENTRAL,western_union,Givaat Shmuel,1
-CENTRAL,western_union,Givat Shmuel,1
-CENTRAL,western_union,Lod,3
-HAIFA,western_union,Ako,1
-TELAVIV,western_union,Or Yehuda,1
-TELAVIV,western_union,Or Yeuda,1
-CENTRAL,western_union,Ganey Tikva,1
-JERUSALEM,western_union,Abu Ghosh,1
-CENTRAL,western_union,Magshimim,1
-TELAVIV,western_union,Holon,7
-CENTRAL,western_union,Ramle,3
-CENTRAL,western_union,Ramla,2
-TELAVIV,western_union,Jaffa,1
-TELAVIV,western_union,Bat Yam,8
-CENTRAL,western_union,Rishon Leziyyon,5
-CENTRAL,western_union,Rishon Lezion,3
-CENTRAL,western_union,Nes Ziona,2
-JERUSALEM,western_union,Mazkeret Batia,1
-CENTRAL,western_union,Rehovot,6
-TELAVIV,western_union,Tel Aviv Yafo,1
-JERUSALEM,western_union,Beitar Ilit,1
-NORTHERN,western_union,Tveria,1
-CENTRAL,western_union,Kiryat Ekron,1
-TELAVIV,western_union,Azur,1
-CENTRAL,western_union,Beit Dagan,1
-SOUTHERN,western_union,Arad,1
-SOUTHERN,western_union,Beersheva,1
-SOUTHERN,western_union,Beer Sheva,3
-SOUTHERN,western_union,Negev,1
-SOUTHERN,western_union,Segev Shalom,1
-SOUTHERN,western_union,Omer,1
-SOUTHERN,western_union,Ashkelon,4
-SOUTHERN,western_union,Ashqkelon,2
-SOUTHERN,western_union,Dimona,1
-SOUTHERN,western_union,Kiryat Gat,2
-SOUTHERN,western_union,Ashdod,6
-SOUTHERN,western_union,Eilat,1
-SOUTHERN,western_union,Israel,1
-SOUTHERN,western_union,Mizpe Ramon,1
-SOUTHERN,western_union,Kiryat Malakhi,1
-SOUTHERN,western_union,Hatzor Ashdod,1
-CENTRAL,western_union,Bnei Ayish,2
-CENTRAL,western_union,Gedera,1
-SOUTHERN,western_union,Ofakim,1
-JERUSALEM,western_union,Mevaseret,1
-HAIFA,western_union,Kiryat Bialik,2
-JERUSALEM,western_union,Jeruslem,1
-CENTRAL,western_union,Rishon Letzion,1
-TELAVIV,western_union,Maale Edomim,1
+M,western_union,Petakh Tiqva,1
+JM,western_union,Jerusalem,37
+M,western_union,Petah Tikva,7
+M,western_union,Petach Tikva,1
+TA,western_union,Ramat Gan,7
+TA,western_union,Tel Aviv,26
+TA,western_union,Bene Beraq,2
+M,western_union,Modiin,1
+M,western_union,Yehud,1
+M,western_union,Givaat Shmuel,1
+M,western_union,Givat Shmuel,1
+M,western_union,Lod,3
+HA,western_union,Ako,1
+TA,western_union,Or Yehuda,1
+TA,western_union,Or Yeuda,1
+M,western_union,Ganey Tikva,1
+JM,western_union,Abu Ghosh,1
+M,western_union,Magshimim,1
+TA,western_union,Holon,7
+M,western_union,Ramle,3
+M,western_union,Ramla,2
+TA,western_union,Jaffa,1
+TA,western_union,Bat Yam,8
+M,western_union,Rishon Leziyyon,5
+M,western_union,Rishon Lezion,3
+M,western_union,Nes Ziona,2
+JM,western_union,Mazkeret Batia,1
+M,western_union,Rehovot,6
+TA,western_union,Tel Aviv Yafo,1
+JM,western_union,Beitar Ilit,1
+Z,western_union,Tveria,1
+M,western_union,Kiryat Ekron,1
+TA,western_union,Azur,1
+M,western_union,Beit Dagan,1
+D,western_union,Arad,1
+D,western_union,Beersheva,1
+D,western_union,Beer Sheva,3
+D,western_union,Negev,1
+D,western_union,Segev Shalom,1
+D,western_union,Omer,1
+D,western_union,Ashkelon,4
+D,western_union,Ashqkelon,2
+D,western_union,Dimona,1
+D,western_union,Kiryat Gat,2
+D,western_union,Ashdod,6
+D,western_union,Eilat,1
+D,western_union,Israel,1
+D,western_union,Mizpe Ramon,1
+D,western_union,Kiryat Malakhi,1
+D,western_union,Hatzor Ashdod,1
+M,western_union,Bnei Ayish,2
+M,western_union,Gedera,1
+D,western_union,Ofakim,1
+JM,western_union,Mevaseret,1
+HA,western_union,Kiryat Bialik,2
+JM,western_union,Jeruslem,1
+M,western_union,Rishon Letzion,1
+TA,western_union,Maale Edomim,1
 RAMALLAHANDALBIREH,western_union,Ramallah,1
-CENTRAL,western_union,Garnei Tikva,1
-TELAVIV,western_union,Herzliyya,1
-CENTRAL,western_union,Einat,1
-TELAVIV,western_union,Ramat Hasharon,1
-CENTRAL,western_union,Rosh Ha Ayin,1
-TELAVIV,western_union,Herzeliya,1
-TELAVIV,western_union,Herzliya,2
-SOUTHERN,western_union,Rahat,1
-CENTRAL,western_union,Hod Ha Sharon,1
-CENTRAL,western_union,Ra Anana,1
-NORTHERN,western_union,Ofra,1
-CENTRAL,western_union,Kfar Kassem,1
-CENTRAL,western_union,Kfar Qasem,1
-CENTRAL,western_union,Rishpon,1
-CENTRAL,western_union,Kfar Saba,1
-CENTRAL,western_union,Kefar Sava,1
-CENTRAL,western_union,Netanya,7
-NORTHERN,western_union,Eli,1
-JERUSALEM,western_union,Ariel,1
-CENTRAL,western_union,Qalansuwa,1
-CENTRAL,western_union,Tel Mond,1
-CENTRAL,western_union,Even Yehuda,1
-NORTHERN,western_union,Alfei Menashe,1
-CENTRAL,western_union,Maabarot,1
-CENTRAL,western_union,Taiybe,1
-JERUSALEM,western_union,Emanuel,1
-HAIFA,western_union,Hadera,4
-HAIFA,western_union,Harish,1
-HAIFA,western_union,Pardes Hana,1
-HAIFA,western_union,Zihron Yaakov,2
-HAIFA,western_union,Umm El Fahem,2
-HAIFA,western_union,Kiryat Haim,2
-NORTHERN,western_union,Afula,3
-HAIFA,western_union,Kiryat Tivon,1
-HAIFA,western_union,Haifa,11
-HAIFA,western_union,Kiryat Tiv On,1
-NORTHERN,western_union,Kfar Kana,2
-NORTHERN,western_union,Kafr Manda,1
-NORTHERN,western_union,Tamra,2
-HAIFA,western_union,Nesher,1
-NORTHERN,western_union,Nazrat Elit,1
-NORTHERN,western_union,Shfaram,1
-HAIFA,western_union,Kiryat Motzkin,1
-HAIFA,western_union,Kiryat Ata,2
-HAIFA,western_union,Kiryat Mozkin,1
-NORTHERN,western_union,Yarka,1
-NORTHERN,western_union,Nahariyya,1
-NORTHERN,western_union,Nahariya,1
-NORTHERN,western_union,Tur An,1
-NORTHERN,western_union,Kafr Kanna,1
-NORTHERN,western_union,Karmiel,3
-NORTHERN,western_union,Arabe,1
-NORTHERN,western_union,Tzfat,2
-NORTHERN,western_union,Hatzur Haglilit,1
-NORTHERN,western_union,Metula,1
-NORTHERN,western_union,Majdel Shams,1
-HAIFA,western_union,Arara,1
+M,western_union,Garnei Tikva,1
+TA,western_union,Herzliyya,1
+M,western_union,Einat,1
+TA,western_union,Ramat Hasharon,1
+M,western_union,Rosh Ha Ayin,1
+TA,western_union,Herzeliya,1
+TA,western_union,Herzliya,2
+D,western_union,Rahat,1
+M,western_union,Hod Ha Sharon,1
+M,western_union,Ra Anana,1
+Z,western_union,Ofra,1
+M,western_union,Kfar Kassem,1
+M,western_union,Kfar Qasem,1
+M,western_union,Rishpon,1
+M,western_union,Kfar Saba,1
+M,western_union,Kefar Sava,1
+M,western_union,Netanya,7
+Z,western_union,Eli,1
+JM,western_union,Ariel,1
+M,western_union,Qalansuwa,1
+M,western_union,Tel Mond,1
+M,western_union,Even Yehuda,1
+Z,western_union,Alfei Menashe,1
+M,western_union,Maabarot,1
+M,western_union,Taiybe,1
+JM,western_union,Emanuel,1
+HA,western_union,Hadera,4
+HA,western_union,Harish,1
+HA,western_union,Pardes Hana,1
+HA,western_union,Zihron Yaakov,2
+HA,western_union,Umm El Fahem,2
+HA,western_union,Kiryat Haim,2
+Z,western_union,Afula,3
+HA,western_union,Kiryat Tivon,1
+HA,western_union,Haifa,11
+HA,western_union,Kiryat Tiv On,1
+Z,western_union,Kfar Kana,2
+Z,western_union,Kafr Manda,1
+Z,western_union,Tamra,2
+HA,western_union,Nesher,1
+Z,western_union,Nazrat Elit,1
+Z,western_union,Shfaram,1
+HA,western_union,Kiryat Motzkin,1
+HA,western_union,Kiryat Ata,2
+HA,western_union,Kiryat Mozkin,1
+Z,western_union,Yarka,1
+Z,western_union,Nahariyya,1
+Z,western_union,Nahariya,1
+Z,western_union,Tur An,1
+Z,western_union,Kafr Kanna,1
+Z,western_union,Karmiel,3
+Z,western_union,Arabe,1
+Z,western_union,Tzfat,2
+Z,western_union,Hatzur Haglilit,1
+Z,western_union,Metula,1
+Z,western_union,Majdel Shams,1
+HA,western_union,Arara,1

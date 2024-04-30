@@ -6,6 +6,7 @@ AU-1573,anytime_fitness,Anytime Fitness,,Martin Place,NSW,,AU,+61 460 331 223,ht
 AU-1629,anytime_fitness,Anytime Fitness,,Haymarket,NSW,,AU,+61 423 741 895,https://anytimefitness.com.au/gyms/au-1629/haymarket-nsw-2000/,,Anytime Fitness,Q4778364
 AU-1476,anytime_fitness,Anytime Fitness,,Sydney Circular Quay,NSW,,AU,+61 484 926 351,https://anytimefitness.com.au/gyms/au-1476/sydney-circular-quay-nsw-2000/,,Anytime Fitness,Q4778364
 AU-1408,anytime_fitness,Anytime Fitness,,Sydney Hyde Park,NSW,,AU,+61 413 252 695,https://anytimefitness.com.au/gyms/au-1408/sydney-hyde-park-nsw-2000/,,Anytime Fitness,Q4778364
+R238,apple,Apple Sydney,,Sydney,New South Wales,,AU,+61 2 8083 9400,https://www.apple.com/au/retail/sydney,Mo-We 09:00-20:00; Th 09:00-21:00; Fr-Sa 09:00-20:00; Su 10:00-18:00,Apple,Q421253
 5169,aquila_au,Sydney City,,Sydney,NSW,,AU,+61 2 8080 7308,,Mo-We 09:30-19:00; Th 09:30-21:00; Fr-Sa 09:30-19:00; Su 10:00-19:00,Aquila,Q17985574
 RED0001380,australia_post_au,,,DAWES POINT,NSW,,AU,,,,Australia Post,Q1142936
 RED0001387,australia_post_au,,,DAWES POINT,NSW,,AU,,,,Australia Post,Q1142936
@@ -73,9 +74,14 @@ RED0001365,australia_post_au,,,HAYMARKET,NSW,,AU,,,,Australia Post,Q1142936
 RED0017819,australia_post_au,,,HAYMARKET,NSW,,AU,,,,Australia Post,Q1142936
 235387_PO,australia_post_au,HAYMARKET POST SHOP,,SYDNEY,NSW,,AU,+61 131318,,,Australia Post,Q1142936
 RED0001368,australia_post_au,,,HAYMARKET,NSW,,AU,,,,Australia Post,Q1142936
+https://www.avis.com/en/locations/au/ns/sydney/wq9,avis,Avis Australia Sydney,,Sydney,New South Wales,,AU,+61 2 8255 1616,https://www.avis.com/en/locations/au/ns/sydney/wq9,Mo-Fr 08:00-16:30; Sa 08:00-12:00,Avis,Q791136
+https://www.avis.com/en/locations/au/ns/sydney/sy5,avis,Avis Australia Sydney,,Sydney,New South Wales,,AU,+61 2 8255 1616,https://www.avis.com/en/locations/au/ns/sydney/sy5,Mo-Fr 08:00-16:30; Sa 08:00-12:00,Avis,Q791136
+https://www.avis.com/en/locations/au/ns/circular-quay/s66,avis,Avis Australia Circular Quay,,Circular Quay,New South Wales,,AU,+61 2 9353 9000,https://www.avis.com/en/locations/au/ns/circular-quay/s66,Mo-Fr 08:00-16:00; Sa-Su 08:00-12:00,Avis,Q791136
+https://www.avis.com/en/locations/au/ns/circular-quay/s6r,avis,Avis Australia Circular Quay,,Circular Quay,New South Wales,,AU,+61 2 9353 9000,https://www.avis.com/en/locations/au/ns/circular-quay/s6r,Mo-Fr 08:00-16:00; Sa-Su 08:00-12:00,Avis,Q791136
 2455,bakers_delight,Bakers Delight Wynyard,,Sydney,NSW,,AU,+61 2 9252 1422,https://www.bakersdelight.com.au/bakery-locator/wynyard/,Mo-Th 05:00-19:00; Fr 05:00-18:45,Bakers Delight,Q4849261
 129,betts_au,BETTS SCP,,Sydney,NSW,,AU,+61 424 188 476,,Mo-We 09:30-18:30; Th 09:30-21:00; Fr-Sa 09:30-18:30; Su 10:00-18:00,Betts,Q118555401
 3665980,billini_au,Billini Sydney (FLAGSHIP),,Sydney,NSW,,AU,+61 2 9221 0358,,,Billini,Q117747826
+66610,botteg_aveneta,Sydney - Westfield,,Sydney,New South Wales,,AU,+61 2 9239 0188,https://www.bottegaveneta.com/de-de/storelocator/sydney-westfield,Mo-We 09:30-18:30; Th 09:30-21:00; Fr-Su 09:30-18:30,BottegAveneta,Q894874
 54,calvin_klein_au,Underwear Sydney QVB,"Shop LG2, Shop 27 455 George Street, Sydney, NSW, 2000",Sydney,NSW,,AU,+61 2 8336 6312,https://www.calvinklein.com.au/store/calvin-klein-underwear-sydney-qvb,Mo-We 09:00-18:00; Th 09:00-21:00; Fr-Sa 09:00-18:00; Su 11:00-17:00,Calvin Klein,Q1068628
 57,calvin_klein_au,Underwear Westfield Sydney,"204/188 Pitt St, Sydney, NSW, 2000",Sydney,NSW,,AU,+61 2 8336 6314,https://www.calvinklein.com.au/store/calvin-klein-underwear-westfield-sydney-3,Mo-We 09:30-19:00; Th 09:30-21:00; Fr-Sa 09:30-19:00; Su 10:00-19:00,Calvin Klein,Q1068628
 4118,coach_au_nz,Queen Victoria Building,,Sydney,NSW,,AU,+61 2 8666 0600,,Mo-We 09:00-18:00; Th 09:00-20:30; Fr-Sa 09:00-18:00; Su 10:00-17:00,Coach,Q727697
@@ -120,6 +126,7 @@ RED0001368,australia_post_au,,,HAYMARKET,NSW,,AU,,,,Australia Post,Q1142936
 4043,compleat_angler_camping_world_au,Compleat Angler Sydney,,Sydney,NSW,,AU,+61 2 9241 2080,https://compleatangler.com.au/pages/Compleat-Angler-Sydney,Mo-Fr 09:30-17:30; Sa 10:00-16:00,Compleat Angler,Q124062620
 20,cue,QVB,"Shop G01,Ground Level 455 George Street, Market Street Entrance",Sydney,NSW,,AU,+61 2 9264 9822,,Mo-We 09:00-18:00; Th 09:00-21:00; Fr-Sa 09:00-18:00; Su 11:00-17:00,Cue,Q5192554
 19509567,dangerfield,DANGERFIELD NSW - GALERIES,,Sydney,NSW,,AU,+61 2 8288 9023,,Mo-We 09:30-18:00; Th 09:30-20:00; Fr 09:30-18:00; Sa 10:00-18:00; Su 10:00-17:00,Dangerfield,Q119220880
+12668655,decathlon_au,Decathlon Connect George Street,Ground Floor 309-315 George street,Sydney,New South Wales,,AU,+61 450 815 760,,Mo-We 09:00-18:00; Th 09:00-21:00; Fr-Sa 09:00-18:00; Su 09:00-17:00,Decathlon,Q509349
 australia#sydney,ernst_young,EY,"The EY Centre Level 34, 200 George Street",Sydney,NSW,,AU,+61 2 9248 5555,https://www.ey.com/locations/australia#sydney,,EY,Q489097
 australia#ey-parthenon-sydney,ernst_young,EY-Parthenon Sydney,"The EY Centre Level 34, 200 George Street",Sydney,NSW,,AU,+61 2 9248 5555,https://www.ey.com/locations/australia#ey-parthenon-sydney,,EY,Q489097
 /clubs/barangaroo-titanium/,fitness_first_au,Barangaroo Titanium,,Barangaroo,Nsw,,AU,+61 2 8362 8800,https://www.fitnessfirst.com.au/clubs/barangaroo-titanium/,24/7,Fitness First,Q127120
@@ -147,6 +154,7 @@ https://restaurants.fiveguys.com.au/#40878708,five_guys_au,Five Guys George Stre
 831,guzmany_gomez,Darling Park,,Sydney,NSW,,AU,+61 2 8014 8532,https://www.guzmanygomez.com.au/locations/Darling-Park/,Mo-Fr 07:30-14:55,Guzman y Gomez,Q23019759
 832,guzmany_gomez,ICC Darling Harbour,,Sydney,NSW,,AU,+61 2 8004 9258,https://www.guzmanygomez.com.au/locations/ICC-Darling-Harbour/,Mo-We 10:00-21:55; Th-Sa 10:00-22:55; Su 10:00-21:55,Guzman y Gomez,Q23019759
 935,guzmany_gomez,Kent St,,Sydney,NSW,,AU,+61 2 8002 1881,https://www.guzmanygomez.com.au/locations/Kent-St/,Mo-Fr 08:00-15:55,Guzman y Gomez,Q23019759
+AU0003,hm,Glasshouse Shopping Centre,,Sydney,New South Wales,,AU,+61 1300 401 300,,Mo-We 09:30-19:00; Th 09:30-21:00; Fr 09:30-20:00; Sa 09:30-19:00; Su 10:00-19:00,H&M,Q188326
 9924027,hugo_boss,BOSS Store,,Sydney,NSW,,AU,+61 2 9223 9211,https://www.hugoboss.com/us/storedetail?storeid=9924027,Mo-We 09:30-18:00; Th 09:30-20:00; Fr 09:30-18:00; Sa 10:00-18:00; Su 11:00-18:00,Hugo Boss,Q491627
 9925354,hugo_boss,BOSS Store,,Sydney,NSW,,AU,,https://www.hugoboss.com/us/storedetail?storeid=9925354,Mo-We 09:00-18:00; Th 09:00-21:00; Fr-Sa 09:00-18:00; Su 11:00-17:00,Hugo Boss,Q491627
 9924024,hugo_boss,BOSS Menswear Shop,,Sydney,NSW,,AU,+61 2 9266 5582,https://www.hugoboss.com/us/storedetail?storeid=9924024,Mo-We 09:30-19:00; Th 09:30-21:00; Fr 09:30-19:00; Sa 09:00-19:00; Su 10:00-19:00,Hugo Boss,Q491627
@@ -191,10 +199,15 @@ https://locations.michaelkors.com/fr/australia/nsw/sydney/westfield-sydney--188-
 https://locations.michaelkors.com/fr/australia/nsw/sydney/455-george-street.html,michaelkors,Michael Kors QVB,,Sydney,NSW,,AU,+61 2 9266 0998,https://locations.michaelkors.com/fr/australia/nsw/sydney/455-george-street.html,Mo-We 09:00-18:00; Th 09:00-21:00; Fr-Sa 09:00-18:00; Su 11:00-17:00,Michael Kors,Q19572998
 https://locations.michaelkors.com/australia/nsw/sydney/westfield-sydney--188-pitt-st.html,michaelkors,Michael Kors Westfield Sydney Sydney Westfield,,Sydney,NSW,,AU,+61 2 8115 9565,https://locations.michaelkors.com/australia/nsw/sydney/westfield-sydney--188-pitt-st.html,Mo-We 09:30-18:00; Th 09:30-19:00; Fr-Sa 09:30-18:00; Su 10:00-18:00,Michael Kors,Q19572998
 https://locations.michaelkors.com/australia/nsw/sydney/455-george-street.html,michaelkors,Michael Kors QVB,,Sydney,NSW,,AU,+61 2 9266 0998,https://locations.michaelkors.com/australia/nsw/sydney/455-george-street.html,Mo-We 09:00-18:00; Th 09:00-21:00; Fr-Sa 09:00-18:00; Su 11:00-17:00,Michael Kors,Q19572998
+147672,mr_liquor_au,Mr Liquor Circular Quay,Shop E7 Jetty Number 3 Circular Quay,Sydney,New South Wales,,AU,+61 2 9241 3526,,Mo-We 08:00-20:00; Th-Fr 08:00-21:00; Sa 09:00-21:00; Su 10:00-19:00,Mr Liquor,Q117822077
 103,m_j_bale_au,Westfield City Sydney NSW,,Sydney,NSW,,AU,+61 2 9137 4967,,Mo-We 10:00-19:00; Th 10:00-21:00; Fr-Sa 10:00-18:00; Su 10:00-17:00,M.J. Bale,Q97516243
 128,m_j_bale_au,Barangaroo NSW,,Millers Point,NSW,,AU,+61 2 9137 4974,,Mo-Fr 09:00-17:00,M.J. Bale,Q97516243
 212,m_j_bale_au,Martin Place NSW,,Sydney,NSW,,AU,+61 2 9137 4950,,Mo-We 09:00-18:00; Th 09:00-21:00; Fr 09:00-19:00; Sa 09:00-17:00; Su 10:00-17:00,M.J. Bale,Q97516243
 https://www.nandos.com.au/restaurants/nsw/clarence-st-155,nandos,CLARENCE ST 155,,Sydney,NSW,,AU,+61 1300 626 367,https://www.nandos.com.au/restaurants/nsw/clarence-st-155,,Nando's,Q3472954
+51010aa4-50ed-41f8-b60d-0fbb19eda355,nike,Nike George Street,,Sydney,New South Wales,,AU,+61 2 4077 3765,https://www.nike.com/retail/s/nike-george-street,Mo-We 09:30-18:30; Th 09:30-20:00; Fr 09:30-19:00; Sa 09:30-18:00; Su 10:00-17:00,Nike,Q483915
+6bf81197-bf19-4dc0-a278-f012254cca4a,nike,Nike Pitt Street,,Sydney,New South Wales,,AU,+61 2 8246 9166,https://www.nike.com/retail/s/nike-pitt-street,Mo-We 09:30-19:00; Th 09:30-21:00; Fr-Sa 09:30-19:00; Su 10:00-18:00,Nike,Q483915
+133,novo_au,Novo Market City,,Haymarket,New South Wales,,AU,+61 2 9136 1902,,,NOVO,Q120669012
+145,novo_au,Novo George St,,Sydney,New South Wales,,AU,+61 2 9477 5299,,,NOVO,Q120669012
 90,nutrition_warehouse_au,Sydney Town Hall (Previously The Galeries),,Sydney,NSW,,AU,+61 2 9264 1010,https://www.nutritionwarehouse.com.au/pages/sydney-city-vitamins-and-supplements,Mo-We 08:00-19:00; Th 08:00-21:00; Fr 08:00-19:00; Sa 10:00-18:00; Su 10:00-17:30,Nutrition Warehouse,Q117747424
 W253,officeworks_au,"Hunter St, Officeworks",,Sydney,NSW,,AU,+61 2 8223 1700,https://www.officeworks.com.au/shop/officeworks/storepage/W253/NSW/Sydney,Mo-Fr 07:00-20:00; Sa-Su 09:00-17:00,Officeworks,Q7079486
 W251,officeworks_au,"Pitt St, Officeworks",,Sydney,NSW,,AU,+61 2 8267 5300,https://www.officeworks.com.au/shop/officeworks/storepage/W251/NSW/Sydney,Mo-Fr 07:00-20:00; Sa-Su 09:00-17:00,Officeworks,Q7079486
@@ -203,9 +216,16 @@ OF2470,oporto_au,Gateway Plaza,,Circular Quay Sydney,NSW,,AU,+61 2 7203 5216,htt
 OF2477,oporto_au,Menai,,Menai,NSW,,AU,+61 2 7923 5794,https://www.oporto.com.au/locations/menai,Mo-Su 10:00-21:00,Oporto,Q4412342
 116,oxford_au,Metcentre,,Sydney,NSW,,AU,+61 2 8004 3452,,Mo-We 09:00-17:30; Th 09:00-18:00; Fr 09:00-17:30,Oxford,Q117747475
 109,oxford_au,World Square,,Sydney,NSW,,AU,+61 2 8599 8756,,Mo-We 10:00-19:00; Th 10:00-21:00; Fr-Sa 10:00-19:00; Su 11:00-17:00,Oxford,Q117747475
+2,paddy_pallin_au,Sydney CBD,"507 Kent St Sydney, Gadigal Country, NSW, 2000",Sydney,New South Wales,,AU,+61 2 8029 0125,https://www.paddypallin.com.au/store-locator/sydney/,Mo-We 09:00-17:30; Th 09:00-20:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Paddy Pallin,Q117949623
 10784714,pop_mart_au,POP MART Market City Robo Shop,,Haymarket,NSW,,AU,,,,POP MART,Q97180096
 14472913,pop_mart_au,POP MART Westfield Sydney Store,,Sydney,NSW,,AU,,,,POP MART,Q97180096
 10784713,pop_mart_au,POP MART World Square Robo Shop,,Sydney,NSW,,AU,,,,POP MART,Q97180096
+2666,ray_white_au_nz,Ray White Rural NSW,,Sydney,New South Wales,,AU,+61 428 363 060,http://raywhiteruralnsw.com.au,,Ray White,Q81077729
+271,ray_white_au_nz,Ray White Residential Sydney CBD,,Sydney,New South Wales,,AU,+61 2 9249 3738,http://www.raywhiteresidentialsydneycbd.com.au/,,Ray White,Q81077729
+2952,ray_white_au_nz,Ray White Central Coast NSW,,SYDNEY,New South Wales,,AU,,https://raywhitecentralcoast.com.au,,Ray White,Q81077729
+308,ray_white_au_nz,Ray White City South,,Sydney,New South Wales,,AU,+61 2 9289 8989,http://raywhitecitysouth.com.au/,,Ray White,Q81077729
+YD-628,retail_apparel_group,yd. Market City DFO,"Shop R2.08, Market City, 9-13 Hay Street",Sydney,New South Wales,,AU,+61 2 9121 3928,https://www.yd.com.au/au/store/market_city_dfo,Mo-Su 10:00-18:00,yd.,Q113469019
+CN-149,retail_apparel_group,Connor Market City,Shop R2.08 Market City 9-13 Hay Street,Haymarket,New South Wales,,AU,+61 2 9121 3927,https://www.connor.com.au/au/store/dfo-market-city,Mo-We 10:00-20:00; Th 10:00-21:00; Fr 10:00-20:00; Sa-Su 10:00-19:00,Connor,Q113468988
 2137,seven_eleven_au,414 Pitt Street,,Sydney,NSW,,AU,+61 2 9212 2328,,24/7,7-Eleven,Q259340
 2142,seven_eleven_au,287 Elizabeth Street,,Sydney,NSW,,AU,+61 2 9261 2008,,Mo-Su 05:30-22:30,7-Eleven,Q259340
 2061,seven_eleven_au,Sydney,,Sydney,NSW,,AU,+61 2 9264 5671,,24/7,7-Eleven,Q259340
@@ -218,6 +238,7 @@ Galeries,shaver_shop,Galeries,,Sydney CBD,NSW,,AU,+61 2 9283 6099,https://www.sh
 2494349,sheike_au,Met Centre - Sydney,,Sydney,NSW,,AU,+61 2 9241 1008,,Mo-Fr 08:00-18:00,SHEIKE,Q117747877
 2494351,sheike_au,Mid City,,Sydney,NSW,,AU,+61 2 9231 0698,,Mo-We 09:00-18:00; Th 09:00-21:00; Fr-Sa 09:00-18:00; Su 11:00-17:00,SHEIKE,Q117747877
 2474019,sheike_au,QVB,,Sydney,NSW,,AU,+61 2 9283 8111,,Mo-We 09:00-18:00; Th 09:00-21:00; Fr 09:00-18:00; Sa-Su 10:00-18:00,SHEIKE,Q117747877
+2935,snap_fitness,Sydney City,35 Clarence Street,Sydney,New South Wales,,AU,+61 451 433 436,https://www.snapfitness.com/au/gyms/sydney-city,24/7,Snap Fitness,Q7547254
 12107,sportscraft,David Jones Sydney,,Sydney,NSW,,AU,+61 2 9266 5544,https://www.sportscraft.com.au/store-locator/store-details?id=12107,Mo-Tu 10:00-19:00; We 10:00-17:00; Th 09:30-20:00; Fr 09:30-19:00; Sa 09:00-19:00; Su 10:00-18:00,Sportscraft,Q7579966
 12106,sportscraft,David Jones Sydney,,Sydney,NSW,,AU,+61 2 9266 5544,https://www.sportscraft.com.au/store-locator/store-details?id=12106,Mo-Tu 10:00-19:00; We 10:00-17:00; Th 09:30-20:00; Fr 09:30-19:00; Sa 09:00-19:00; Su 10:00-18:00,Sportscraft,Q7579966
 12301,sportscraft,Queen Victoria Building,,Sydney,NSW,,AU,+61 2 9283 9060,https://www.sportscraft.com.au/store-locator/store-details?id=12301,Mo-We 09:00-18:00; Th 09:00-21:00; Fr-Sa 09:00-18:00; Su 11:00-17:00,Sportscraft,Q7579966
@@ -235,7 +256,10 @@ AERR,telstra_au,Sydney World Square,,Sydney,NSW,,AU,+61 1800 724 945,,Mo-We 10:0
 ALUP,telstra_au,Sydney Discovery,,Sydney,NSW,,AU,+61 1800 721 425,,Mo-Fr 09:00-18:00; Sa 09:00-17:00; Su 10:00-17:00,Telstra,Q721162
 3874,terry_white_chemmart_au,TerryWhite Chemmart Macquarie Street,,Sydney,NSW,,AU,+61 2 9221 1622,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-macquarie-street,Mo-Fr 07:30-18:00,Terry White Chemmart,Q24089773
 4518,terry_white_chemmart_au,TerryWhite Chemmart Australia Square,,Sydney,NSW,,AU,+61 2 9299 2858,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-australia-square,Mo-Fr 07:30-18:00,Terry White Chemmart,Q24089773
+8796389343255,thebodyshop,The Galeries,,Sydney Nsw,New South Wales,,AU,,https://www.thebodyshop.com/en-au/store-details/the-galeries/5932,,The Body Shop,Q837851
+8796389179415,thebodyshop,Queen Victoria Building,,Sydney-Nsw,New South Wales,,AU,,https://www.thebodyshop.com/en-au/store-details/queen-victoria-building/5803,,The Body Shop,Q837851
 4109,the_north_face_au_nz,World Square,,Sydney,NSW,,AU,+61 2 8080 9658,,Mo-We 10:00-18:00; Th 10:00-21:00; Fr-Sa 10:00-18:00; Su 11:00-17:00,The North Face,Q152784
+19,tommy_hilfiger_au_nz,Sydney Westfield,"Shop 1/2042, Ground Floor, 188 Pitt St, Sydney Westfield, Sydney, NSW, 2000",City of Sydney,New South Wales,,AU,+61 2 8336 6321,https://au.tommy.com/store/sydney-westfield,Mo 10:00-19:00; Tu-Th 09:30-19:00; Fr 09:30-21:00; Sa-Su 09:30-19:00,Tommy Hilfiger,Q634881
 7091b65e-ad5d-4bbb-b6b9-5590280786da,travelex,Queen Victoria Building,"Shop 15C, Lower Ground 2, 455 George Street, Sydney NSW 2000",Sydney,NSW,,AU,+61 2 9264 1267,queen-victoria-building/0221,,Travelex,Q2337964
 ,visa,,,MT DRUITT,NSW,,AU,,,,,
 ,visa,,,THE ROCKS,NSW,,AU,,,,,
@@ -247,28 +271,33 @@ ALUP,telstra_au,Sydney Discovery,,Sydney,NSW,,AU,+61 1800 721 425,,Mo-Fr 09:00-1
 ,visa,,,HAYMARKET,NSW,,AU,,,,,
 ,visa,,,HAYMARKET,NSW,,AU,,,,,
 ,visa,,,HAYMARKET,NSW,,AU,,,,,
+,visa,,,HAYMARKET,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,HAYMARKET,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,HAYMARKET,NSW,,AU,,,,,
+,visa,,,HAYMARKET,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,HAYMARKET,NSW,,AU,,,,,
-,visa,,,SYDNEY,NSW,,AU,,,,,
-,visa,,,SYDNEY,NSW,,AU,,,,,
-,visa,,,SYDNEY,NSW,,AU,,,,,
-,visa,,,HAYMARKET,NSW,,AU,,,,,
-,visa,,,HAYMARKET,NSW,,AU,,,,,
+,visa,,,HAYMARKET,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,HAYMARKET,NSW,,AU,,,,,
 ,visa,,,HAYMARKET,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
+,visa,,,SYDNEY,NSW,,AU,,,,,
+,visa,,,SYDNEY,NSW,,AU,,,,,
+,visa,,,HAYMARKET,NSW,,AU,,,,,
+,visa,,,HAYMARKET,NSW,,AU,,,,,
+,visa,,,SYDNEY,NSW,,AU,,,,,
+,visa,,,SYDNEY,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,DARLING HARBOUR,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
+,visa,,,SYDNEY,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
@@ -276,7 +305,9 @@ ALUP,telstra_au,Sydney Discovery,,Sydney,NSW,,AU,+61 1800 721 425,,Mo-Fr 09:00-1
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
+,visa,,,SYDNEY,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
+,visa,,,SYDNEY,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
@@ -287,6 +318,8 @@ ALUP,telstra_au,Sydney Discovery,,Sydney,NSW,,AU,+61 1800 721 425,,Mo-Fr 09:00-1
 ,visa,,,DARLING HARBOUR,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
+,visa,,,TOWN HALL SYDNEY,NEW SOUTH WALES,,AU,,,,,
+,visa,,,SYDNEY,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
@@ -296,6 +329,7 @@ ALUP,telstra_au,Sydney Discovery,,Sydney,NSW,,AU,+61 1800 721 425,,Mo-Fr 09:00-1
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
+,visa,,,SYDNEY,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
@@ -309,6 +343,7 @@ ALUP,telstra_au,Sydney Discovery,,Sydney,NSW,,AU,+61 1800 721 425,,Mo-Fr 09:00-1
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
+,visa,,,BARANGAROO,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,BARANGAROO,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
@@ -325,7 +360,10 @@ ALUP,telstra_au,Sydney Discovery,,Sydney,NSW,,AU,+61 1800 721 425,,Mo-Fr 09:00-1
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
+,visa,,,SYDNEY,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
+,visa,,,SYDNEY,NEW SOUTH WALES,,AU,,,,,
+,visa,,,SYDNEY,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,
 ,visa,,,WYNYARD,NSW,,AU,,,,,
 ,visa,,,SYDNEY,NSW,,AU,,,,,

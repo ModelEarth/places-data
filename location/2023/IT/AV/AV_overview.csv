@@ -1,5 +1,7 @@
 City,Place Name,Zipcode,Name
 Mercogliano,anytime_fitness,,unknown,Anytime Fitness
+San Giorgio Bigarello,avis,,unknown,Avis Italy San Giorgio Bigarello
+Avezzano,avis,,unknown,Avis Italy Avezzano
 AVELLINO,bmw_group,,unknown,CASA DELLA MOTO di S.Losco
 unknown,conad_it,VIA FIUME 8 83025 MONTORO,unknown,Conad City
 unknown,conad_it,VIA MISERICORDIA SNC 83029 SOLOFRA,unknown,Conad
@@ -53,6 +55,16 @@ CONTRADA,q8_italia,,unknown,Q8
 CERVINARA,q8_italia,,unknown,Q8
 MIRABELLA ECLANO,q8_italia,,unknown,Q8
 unknown,skoda,,unknown,P. TULLIO D'AMELIO DI G. SAGLIOCCA
+Luino,tigota_it,,unknown,Tigotà
+Gaggiolo,tigota_it,,unknown,Tigotà
+Conegliano,tigota_it,,unknown,Tigotà
+Cavallino,tigota_it,,unknown,Tigotà
+Gravellona Toce,tigota_it,,unknown,Tigotà
+Canelli,tigota_it,,unknown,Tigotà
+Costa Volpino,tigota_it,,unknown,Tigotà
+Albino,tigota_it,,unknown,Tigotà
+Bagnacavallo,tigota_it,,unknown,Tigotà
+Avezzano,tigota_it,,unknown,Tigotà
 ATRIPALDA,visa,,unknown,unknown
 SAN PIETRO DI MONTORO SUPERIORE,visa,,unknown,unknown
 MONTORO INFERIORE,visa,,unknown,unknown
@@ -134,4 +146,15 @@ SCAMPITELLA,visa,,unknown,unknown
 MONTECALVO IRPINO,visa,,unknown,unknown
 CASALBORE,visa,,unknown,unknown
 SAVIGNANO IRPINO,visa,,unknown,unknown
+Avellino,western_union,,unknown,TABACCHI CUCCINIELLO DI ALVINO GAETANO
+Solofra,western_union,,unknown,SINGHMON STORE DI SINGH KARAMJEET
+Montoro Inferiore,western_union,,unknown,COLTUL ROMANESCU DI BODAC FLORENTINA
+Montoro Superiore,western_union,,unknown,GRIMALDI FELICE
+Forino,western_union,,unknown,BARBATO NICOLA
+Mugnano Del Cardinale,western_union,,unknown,LANZARA MASSIMO
+Lauro,western_union,,unknown,PICCOLE COSE DI LUCIA RUGGIERO
+Marzano Di Nola,western_union,,unknown,SANTELLA IMMACOLATA
+Lacedonia,western_union,,unknown,PROTANO CARMELA ANTONELLA
+Calitri,western_union,,unknown,LAMPARIELLO GIUSEPPE
+Bisaccia,western_union,,unknown,BAR PLANET
 Avellino,yves_rocher_it,,unknown,Yves Rocher Italia

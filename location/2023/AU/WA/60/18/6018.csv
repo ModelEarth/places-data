@@ -1,4 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25897189,aldi_sud_au,ALDI Karrinyup,,,Western Australia,,AU,+61 132534,https://store.aldi.com.au/wa/karrinyup/200-karrinyup-road,Mo 08:30-18:00; Tu-We 08:30-20:00; Th 08:30-21:00; Fr 08:30-20:00; Sa 08:30-17:00; Su 11:00-17:00,ALDI,Q41171672
+https://store.aldi.com.au/#88297357,aldi_sud_au,ALDI Innaloo,,,Western Australia,,AU,+61 132534,https://store.aldi.com.au/wa/innaloo/ellen-stirling-boulevard,Mo 08:30-18:00; Tu-We 08:30-20:00; Th 08:30-21:00; Fr 08:30-20:00; Sa 08:30-17:00; Su 11:00-17:00,ALDI,Q41171672
+26992280,ally_fashion_au,Innaloo,,Innaloo ,Western Australia,,AU,+61 8 6154 2679,,,Ally Fashion,Q19870623
+818,angus_and_coote_au,Karrinyup,"SH G29 Karrinyup S/C, 200 Karrinyup Road, Karrinyup WA 6018",Karrinyup,Western Australia,,AU,+61 8 9446 8030,https://www.anguscoote.com.au/stores/karrinyup,Mo-We 09:00-17:30; Th 09:00-20:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:15-15:45,Angus & Coote,Q18162112
 AU-1192,anytime_fitness,Anytime Fitness,,Innaloo,WA,,AU,+61 8 9204 1240,https://anytimefitness.com.au/gyms/au-1192/innaloo-wa-6018/,,Anytime Fitness,Q4778364
 70925500_UPL,australia_post_au,Gwelup Parcel Locker,,GWELUP,WA,,AU,,,24/7,Australia Post,Q1142936
 RED0000134,australia_post_au,,,GWELUP,WA,,AU,,,,Australia Post,Q1142936
@@ -26,6 +30,7 @@ RED0000292,australia_post_au,,,CHURCHLANDS,WA,,AU,,,,Australia Post,Q1142936
 189755,bakers_delight,Bakers Delight Karrinyup,,Karrinyup,WA,,AU,+61 8 6363 5598,https://www.bakersdelight.com.au/bakery-locator/karrinyup/,Mo-We 08:00-18:00; Th 08:00-19:30; Fr 08:00-18:00; Sa 08:00-17:00; Su 11:00-17:00,Bakers Delight,Q4849261
 3,betts_au,BETTS INNALOO - Selected Betts Kids School Shoes,,Innaloo,WA,,AU,+61 414 845 041,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Betts,Q118555401
 51,betts_au,BETTS KARRINYUP,,Karrinyup,WA,,AU,+61 415 447 013,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Betts,Q118555401
+7185074,billini_au,Billini Karrinyup,,Karrinyup,Western Australia,,AU,+61 8 9244 2089,,,Billini,Q117747826
 6196,bp,BP INNALOO,,INNALOO,WA,,AU,+61 8 9244 2322,,24/7,BP,Q152057
 70617,caltex,Caltex Gwelup,,Gwelup,WA,,AU,+61 8 6184 1807,,,Caltex,Q277470
 117,calvin_klein_au,Karrinyup Lifestyle,"Shop SP1203A, Karrinyup Shopping Centre, 200 Karrinyup Road, Karrinyup, WA, 6018",Karrinyup,WA,,AU,+61 8 6350 7910,https://www.calvinklein.com.au/store/calvin-klein-lifestyle-karrinyup,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Calvin Klein,Q1068628
@@ -48,15 +53,18 @@ AU814 Innaloo,colette_by_colette_hayman_au,Innaloo,,Innaloo,WA,,AU,+61 8 6161 32
 13,early_settler,Innaloo,,Innaloo,WA,,AU,+61 8 6149 5468,https://earlysettler.com.au/pages/early-settler-innaloo,Mo 11:00-16:00; Tu-Sa 09:00-17:00; Su 11:00-16:00,Early Settler,Q111080173
 464,first_national_real_estate_au,First National Real Estate Druitt Saunders,,Doubleview,WA,,AU,+61 8 9446 5222,https://www.firstnational.com.au/pages/real-estate/office/464/first-national-real-estate-druitt-saunders,,First National Real Estate,Q122888198
 014-6028,forever_new,Forever New- Karrinyup,,Karrinyup,WA,,AU,,,Mo-We 09:00-06:00; Th 09:00-07:00; Fr 09:00-09:00; Sa 09:00-06:00; Su 09:00-05:00,Forever New,Q119221929
+014-6032,forever_new,Forever New at David Jones Karrinyup,,Karrinyup,Western Australia ,,AU,,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Forever New,Q119221929
 1274,gloria_jeans_coffees_au,Gloria Jean’s Coffees Innaloo,"Shop 1098, Westfields Shopping Centre",WEST INNALOO,WA,,AU,+61 498 352 812,,,Gloria Jean's Coffees,Q2666365
 270,greencross_au,Innaloo,,Innaloo,WA,,AU,+61 8 6430 5401,https://www.petbarn.com.au/store-finder/innaloo,Mo-We 08:30-18:00; Th 08:30-19:00; Fr 08:30-18:00; Sa 08:30-17:00; Su 11:00-17:00,Petbarn,Q104746468
 206,grilld_au,Grill'd Innaloo,,INNALOO,WA,,AU,+61 8 6185 6638,,Mo 10:30-22:00; Tu 10:00-22:00; We-Th 10:30-22:00; Fr-Sa 10:30-22:30; Su 10:30-22:00,Grill'd,Q18165852
 164,grilld_au,Grill'd Karrinyup,,KARRINYUP,WA,,AU,+61 8 9445 8147,,Mo-Th 10:30-22:00; Fr-Sa 10:30-22:30; Su 10:30-22:00,Grill'd,Q18165852
+AU0044,hm,Karrinyup,,Perth,Western Australia,,AU,+61 1300 401 300,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,H&M,Q188326
 638,house_au,House Innaloo,,Innaloo,WA,,AU,+61 8 9446 8902,https://www.house.com.au/stores/house-innaloo,Mo-We 09:00-17:30; Th 09:00-20:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,House,Q117921987
 628,house_au,House Karrinyup,,Karrinyup,WA,,AU,+61 8 6244 8012,https://www.house.com.au/stores/house-karrinyup,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,House,Q117921987
 3138,hungry_jacks,Karrinyup,,Karrinyup,WA,,AU,+61 8 6184 5633,,,Hungry Jack's,Q3036373
 3100,hungry_jacks,Innaloo,,Innaloo,WA,,AU,+61 8 6184 5626,,,Hungry Jack's,Q3036373
 744,jbhifi,Karrinyup,,Karrinyup,WA,,AU,+61 8 9333 7400,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,JB Hi-Fi,Q3310113
+7722342,jo_mercer_au,Karrinyup,,Perth,Western Australia,,AU,+61 8 6184 1936,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Jo Mercer,Q117961451
 42308,just_group,Portmans Innaloo,"Shop 1104 Innaloo S/C, Ellen Stirling Blvd, Innaloo, WA, 6018, Australia",Innaloo,WA,,AU,+61 8 9446 8405,https://justjeans.jgl.com.au/shop/stores/portmans-innaloo,,Portmans,Q118383252
 42364,just_group,Dotti Innaloo,"Shop 1109 Innaloo S/C, Ellen Stirling Blvd, Innaloo, WA, 6018, Australia",Innaloo,WA,,AU,+61 8 9446 6347,https://justjeans.jgl.com.au/shop/stores/dotti-innaloo,,Dotti,Q5299495
 42648,just_group,Just Jeans Innaloo,"Shop 1017 Innaloo S/Twn, Scarborough Beach Road, Innaloo, WA, 6018, Australia",Innaloo,WA,,AU,+61 8 9445 2217,https://justjeans.jgl.com.au/shop/stores/justjeans-innaloo,,Just Jeans,Q6316068
@@ -74,10 +82,16 @@ AU814 Innaloo,colette_by_colette_hayman_au,Innaloo,,Innaloo,WA,,AU,+61 8 6161 32
 https://locations.michaelkors.com/fr/australia/wa/karrinyup/200-karrinyup-road.html,michaelkors,Michael Kors Karrinyup,,Karrinyup,WA,,AU,+61 8 9459 0153,https://locations.michaelkors.com/fr/australia/wa/karrinyup/200-karrinyup-road.html,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Michael Kors,Q19572998
 https://locations.michaelkors.com/australia/wa/karrinyup/200-karrinyup-road.html,michaelkors,Michael Kors Karrinyup,,Karrinyup,WA,,AU,+61 8 9459 0153,https://locations.michaelkors.com/australia/wa/karrinyup/200-karrinyup-road.html,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Michael Kors,Q19572998
 https://www.nandos.com.au/restaurants/wa/innaloo,nandos,INNALOO,,Innaloo,WA,,AU,+61 1300 626 367,https://www.nandos.com.au/restaurants/wa/innaloo,,Nando's,Q3472954
+34,novo_au,Novo Karrinyup,,Karrinyup,Western Australia,,AU,+61 8 9377 3259,,,NOVO,Q120669012
 22378471,pop_mart_au,POP MART Karrinyup Shopping Centre Robo Shop,,Karrinyup,WA ,,AU,+61 450 628 286,,,POP MART,Q97180096
 152,price_attack_au,Karrinyup,,Karrinyup,WA,,AU,+61 8 9242 8700,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Price Attack,Q117747512
 81,price_attack_au,Innaloo,,Innaloo,WA,,AU,+61 8 9244 8181,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-16:00,Price Attack,Q117747512
 https://www.qbd.com.au/locations/innaloo/,qbd_books_au,QBD Books - Innaloo,,Innaloo,WA,,AU,+61 8 6444 7641,https://www.qbd.com.au/locations/innaloo/,Mo 11:00-17:00; Tu-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,QBD Books,Q7270909
+TC-417,retail_apparel_group,Tarocash Karrinyup,Shop SP0327 Ground Level Karrinyup Shopping Centre,Karrinyup,Western Australia,,AU,+61 8 6157 5383,https://www.tarocash.com.au/au/store/karrinyup,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Tarocash,Q7686519
+YD-507,retail_apparel_group,yd. Karrinyup,"Shop 328, 200 Karrinyup Rd, Karrinyup, Wa 6018",Karrinyup,Western Australia,,AU,+61 8 6157 5384,https://www.yd.com.au/au/store/karrinyup,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,yd.,Q113469019
+CN-421,retail_apparel_group,Connor Karrinyup,"Shop SP0331 Ground Level, Karrinyup Shopping Centre 200 Karrinyup Road",Karrinyup,Western Australia,,AU,+61 8 6157 5382,https://www.connor.com.au/au/store/karrinyup,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Connor,Q113468988
+CN-405,retail_apparel_group,Connor Innaloo,"Shop 1067/8 Westfield Inaloo, Ellen Stirling Boulevard",Innaloo,Western Australia,,AU,+61 8 6112 8649,https://www.connor.com.au/au/store/innaloo,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Connor,Q113468988
+RW-405,retail_apparel_group,Rockwear Innaloo,"Shop 1106, Westfield Innaloo, Oswald St",Innaloo,Western Australia,,AU,+61 8 6157 5379,https://www.rockwear.com.au/store/innaloo,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Rockwear,Q113469029
 karrinyup,shaver_shop,Karrinyup,,Karrinyup,WA,,AU,+61 8 9446 5152,https://www.shavershop.com.au/stores/WA/karrinyup,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-16:00,Shaver Shop,Q119443589
 7960547,sheike_au,Karrinyup,,Karrinyup,WA,,AU,+61 8 6119 3933,https://www.sheike.com.au/pages/store-karrinyup,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,SHEIKE,Q117747877
 3436,specsavers,Karrinyup S/C,,Karrinyup,WA,,AU,+61 8 9446 6211,https://www.specsavers.com.au/stores/karrinyup,,Specsavers,Q2000610
@@ -98,13 +112,17 @@ EFTT,telstra_au,Karrinyup,,Karrinyup,WA,,AU,+61 1800 729 541,,Mo-We 09:00-17:00;
 LOWG,telstra_au,Innaloo,,Innaloo,WA,,AU,+61 1800 512 258,,Mo 11:00-16:00; Tu-We 09:00-17:00; Th 09:00-19:00; Fr-Sa 09:00-17:00; Su 11:00-16:00,Telstra,Q721162
 1362,terry_white_chemmart_au,TerryWhite Chemmart Karrinyup,,Karrinyup,WA,,AU,+61 8 9446 7748,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-karrinyup,Mo-We 09:00-17:30; Th 09:00-20:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Terry White Chemmart,Q24089773
 2162,terry_white_chemmart_au,TerryWhite Chemmart Doubleview,,Doubleview,WA,,AU,+61 8 9446 2050,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-doubleview,Mo-Su 07:00-20:00,Terry White Chemmart,Q24089773
+8796388917271,thebodyshop,Karrinyup,,Karrinyup,Western Australia,,AU,,https://www.thebodyshop.com/en-au/store-details/karrinyup/5070,,The Body Shop,Q837851
 21796298,the_afl_store_au,AFL Store Innaloo,,Innaloo,WA,,AU,+61 8 6365 5092,https://www.theaflstore.com.au/pages/the-afl-store-innaloo,,The AFL Store,Q117851311
 193,the_cheesecake_shop,Innaloo,"383 Scarborough Beach Road, Innaloo, WA, 6018",,WA,,AU,+61 8 9244 3585,https://www.cheesecake.com.au/find-bakery/innaloo/,Mo-Fr 08:00-20:00; Sa 09:00-20:00; Su 10:00-19:00,The Cheesecake Shop,Q117717103
 TCCAUS0113,the_coffee_club_au,TCC - Innaloo,"Shop 1005 Westfield Shopping Centre, Ellen Stirling Boulevard, Innaloo, WA, Australia, 6018",Innaloo,WA,,AU,+61 8 9318 6301,https://coffeeclub.com.au/pages/store-details?country=Australia&name=innaloo,Mo-We 08:00-17:00; Th 08:00-18:30; Fr-Sa 08:00-17:00; Su 11:00-17:00,The Coffee Club,Q7726599
 TCCAUS0131,the_coffee_club_au,TCC - Karrinyup,"Shop K11 Karrinyup Shopping Centre, 200 Karrinyup Road, Karrinyup, WA, Australia, 6018",Karrinyup,WA,,AU,+61 8 9223 9601,https://coffeeclub.com.au/pages/store-details?country=Australia&name=karrinyup,Mo-We 08:00-17:00; Th 08:00-20:30; Fr-Sa 08:00-17:00; Su 11:00-17:00,The Coffee Club,Q7726599
+114,tommy_hilfiger_au_nz,KARRINYUP,"Shop SP1204, Karrinyup Shopping Centre, 200 Karrinyup Road, Karrinyup, WA, 6018",Stirling,Western Australia,,AU,+61 8 6350 7911,https://au.tommy.com/store/karrinyup,Mo 11:00-17:00; Tu-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:30; Su 09:00-17:00,Tommy Hilfiger,Q634881
 478bf0f4-603e-451d-bb49-e01d0164f1c3,travelex,"Karrinyup Shopping Centre, Karrinyup","Kiosk 01 Karrinyup Shopping Centre, 200 Karrinyup Rd, Karrinyup WA 6018",Karrinyup,WA,,AU,+61 8 9244 3744,karrinyup/0677,,Travelex,Q2337964
 e76026ae-090f-45b2-94a1-8aaf4d0f00a9,travelex,"Westfield Shopping Centre, Innaloo","Kiosk 17 Westfield Innaloo  Ellen Sterling Boulevard, Innaloo, 6018",Innaloo,WA,,AU,+61 8 9445 1224,innaloo/0652,,Travelex,Q2337964
 ,visa,,,KARRINYUP,WA,,AU,,,,,
+,visa,,,KARRINYUP,WESTERN AUSTRALIA,,AU,,,,,
+,visa,,,KARRINYUP,WESTERN AUSTRALIA,,AU,,,,,
 ,visa,,,WOODLANDS,WA,,AU,,,,,
 ,visa,,,KARRINYUP,WA,,AU,,,,,
 ,visa,,,DOUBLEVIEW,WA,,AU,,,,,
@@ -112,6 +130,8 @@ e76026ae-090f-45b2-94a1-8aaf4d0f00a9,travelex,"Westfield Shopping Centre, Innalo
 ,visa,,,INNALOO,WA,,AU,,,,,
 ,visa,,,INNALOO,WA,,AU,,,,,
 ,visa,,,INNALOO,WA,,AU,,,,,
+,visa,,,INNALOO,WESTERN AUSTRALIA,,AU,,,,,
+,visa,,,INNALOO,WESTERN AUSTRALIA,,AU,,,,,
 ,visa,,,INNALOO,WA,,AU,,,,,
 ,visa,,,INNALOO,WA,,AU,,,,,
 ,visa,,,KARRINYUP,WA,,AU,,,,,

@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+14,agnvet_au,Ayr,"17 Mccathie St, Ayr QLD, Australia",Ayr,Queensland,,AU,+61 7 4783 3477,,,AGnVET,Q119263284
 2214,amcal_au,Amcal+ Pharmacy Ayr,"82 Queen Street, Ayr QLD 4807",Ayr,QLD,,AU,+61 7 4783 1203,https://amcal.com.au/store/2214/QLD/amcal-plus-pharmacy-ayr/,Mo-Fr 08:30-17:30; Sa 08:30-12:30; Su 00:00-00:00,Amcal,Q63367373
 434802_PO,australia_post_au,CLAREDALE LPO,,CLARE,QLD,,AU,+61 7 4782 7282,,,Australia Post,Q1142936
 RED0013073,australia_post_au,,,CLARE,QLD,,AU,,,,Australia Post,Q1142936
@@ -28,9 +29,11 @@ RED0013066,australia_post_au,,,AYR,QLD,,AU,,,,Australia Post,Q1142936
 NMA30283,nissan_europe,Burdekin Nissan,,AYR,QLD,,AU,+61 7 4783 7077,http://www.burdekinnissan.com.au,,Nissan,Q20165
 10110735,shell,SHELL COLES EXPRESS AYR,,AYR,QLD,,AU,+61 7 3734 0728,https://find.shell.com/au/fuel/10110735-shell-coles-express-ayr,,Shell,Q110716465
 10111103,shell,SHELL AYR,,AYR,QLD,,AU,+61 7 4413 6889,https://find.shell.com/au/fuel/10111103-shell-ayr,24/7,Shell,Q110716465
+2728,snap_fitness,Burdekin,136 Queen Street,Ayr,Queensland,,AU,+61 7 4783 4248,https://www.snapfitness.com/au/gyms/burdekin,24/7,Snap Fitness,Q7547254
 FLH3,telstra_au,Ayr,,Ayr,QLD,,AU,+61 1800 844 095,,Mo-Fr 09:00-17:00; Sa 09:00-13:00,Telstra,Q721162
 2192,terry_white_chemmart_au,TerryWhite Chemmart Ayr,,Ayr,QLD,,AU,+61 7 4783 1201,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-ayr,Mo-Fr 08:30-18:00; Sa 08:30-12:00,Terry White Chemmart,Q24089773
 ,visa,,,AYR,QLD,,AU,,,,,
+,visa,,,AYR,QUEENSLAND,,AU,,,,,
 ,visa,,,AYR,QLD,,AU,,,,,
 ,visa,,,AYR,QLD,,AU,,,,,
 7d8c79f17a8d9a351ac43795c256e963,western_union,AUSTRALIA POST,,Ayr,QLD,,AU,+61 1800 501 500,https://location.westernunion.com/au/qld/ayr/7d8c79f17a8d9a351ac43795c256e963,Mo-Fr 09:00-17:00; Sa 09:00-12:30,Western Union,Q861042

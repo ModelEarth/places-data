@@ -1,2 +1,290 @@
 City,Place Name,Zipcode,Name
 Budapest,adidas,,unknown,"adidas Outlet Store Budapest, Duna Haz"
+Budapest,audi,Prielle Kornélia utca 45. 1117 Budapest,unknown,Porsche Buda
+Budapest,audi,Fáy utca 27. 1139 Budapest,unknown,Porsche Pest
+Budapest,audi,Mozaik utca 1-3. 1033 Budapest,unknown,Audi Centrum Budapest
+Budapest,audi,Szentlőrinci út 1238 Budapest,unknown,Porsche M5
+Budapest,audi,Váci út 119/C. 1044 Budapest,unknown,Schiller Autó Család Zrt.
+Érd,audi,Fehérvári út 63-65. 2030 Érd,unknown,BARA Autóház Kft.
+Budapest,avis,,unknown,Avis Hungary Budapest
+Budapest,fedex,,unknown,FedEx Station
+unknown,hooters,Liszt Ferenc Ter 5 Budapest 1061 Hungary,unknown,Hooters
+unknown,ich_tanke_strom,Nagyenyed u.  1123 Budapest,unknown,unknown
+unknown,ionity,,unknown,Szigetszentmiklós
+Szentendre,kfc_amrest,,unknown,KFC Szentendre DT
+Budapest,kfc_amrest,,unknown,KFC Budapest Árkád
+Budaörs,kfc_amrest,,unknown,KFC Budaörs Tesco
+Vác,kfc_amrest,,unknown,KFC Vác DT
+Gödöllő,kfc_amrest,,unknown,KFC Gödöllő Stop Shop DT
+Cegléd,kfc_amrest,,unknown,KFC Cegléd DT
+Csömör,kfc_amrest,,unknown,KFC Csömör Auchan DT
+Dunakeszi,kfc_amrest,,unknown,KFC Dunakeszi Auchan
+Dunaharaszti,kfc_amrest,,unknown,KFC Dunaharaszti DT
+Szigetszentmiklós,kfc_amrest,,unknown,KFC Szigetszentmiklós M0 DT
+Budapest,lovisa,,unknown,Lovisa
+Solymár,mercedes_benz,,unknown,Jász-Plasztik Autócentrum Kft.
+Budaörs,mercedes_benz,,unknown,Hovány Prémium Automotive Kft.
+Budapest,mercedes_benz,,unknown,Pappas Auto Magyarország Kft.
+Fót,mercedes_benz,,unknown,Jász-Plasztik Autócentrum Kft.
+Budapest,penny,,unknown,PENNY
+Gödöllő,penny,,unknown,PENNY
+Abony,penny,,unknown,PENNY
+Bp. Füredi,penny,,unknown,PENNY
+Nagykőrös,penny,,unknown,PENNY
+Pilis,penny,,unknown,PENNY
+Dunakeszi,penny,,unknown,PENNY
+Pécel,penny,,unknown,PENNY
+Göd,penny,,unknown,PENNY
+Szigetszentmiklós,penny,,unknown,PENNY
+Albertirsa,penny,,unknown,PENNY
+Gyömrő,penny,,unknown,PENNY
+Isaszeg,penny,,unknown,PENNY
+Tura,penny,,unknown,PENNY
+Cegléd,penny,,unknown,PENNY
+Üllő,penny,,unknown,PENNY
+Alsónémedi,penny,,unknown,PENNY
+Kistarcsa,penny,,unknown,PENNY
+Nagykáta,penny,,unknown,PENNY
+Ráckeve,penny,,unknown,PENNY
+Monor,penny,,unknown,PENNY
+Biatorbágy,penny,,unknown,PENNY
+Aszód,penny,,unknown,PENNY
+Gyál,penny,,unknown,PENNY
+Vecsés,penny,,unknown,PENNY
+Szigethalom,penny,,unknown,PENNY
+Érd II.,penny,,unknown,PENNY
+Bp. Baross,penny,,unknown,PENNY
+Dabas,penny,,unknown,PENNY
+Bp. Rétköz,penny,,unknown,PENNY
+Érd I.,penny,,unknown,PENNY
+unknown,pepco,,unknown,Pepco
+Budapest,pizza_hut_amrest,,unknown,Pizza Hut DUNA PLAZA
+Budaörs,pizza_hut_amrest,,unknown,Pizza Hut BUDAÖRS AUCHAN
+Dunakeszi,pizza_hut_amrest,,unknown,Pizza Hut DUNAKESZI AUCHAN
+GÖDÖLLŐ,shell,,unknown,GÖDÖLLŐ
+SÜLYSÁP,shell,,unknown,SÜLYSÁP
+FÓT,shell,,unknown,FÓT
+BUDAPEST,shell,,unknown,HARASZTI ÚT
+DUNAKESZI,shell,,unknown,DUNAKESZI
+MONOR,shell,,unknown,MONOR
+VÁC,shell,,unknown,VÁC
+VECSÉS,shell,,unknown,FERIHEGY
+CEGLÉD,shell,,unknown,CEGLÉD I.
+DABAS,shell,,unknown,DABAS
+BUDAÖRS,shell,,unknown,BUDAÖRS II 546
+BUDAORS,shell,,unknown,BUDAORS TESCO SHELL CAFE
+BUDAKESZI,shell,,unknown,BUDAKESZI
+TÖRÖKBÁLINT,shell,,unknown,TÖRÖKBÁLINT
+SOLYMÁR,shell,,unknown,SOLYMÁR
+SZIGETSZENTMIKLÓS,shell,,unknown,SZIGETSZENTMIKLÓS II.
+NAGYKOROS,shell,,unknown,NAGYKŐRÖS
+ÉRD,shell,,unknown,ÉRD.
+TOKOL,shell,,unknown,EV TESCO TOKOL
+SZAZHALOMBATTA,shell,,unknown,SZÁZHALOMBAT 547
+DUNAHARASZTI,shell,,unknown,EV TESCO DUNAHARASZTI
+Budapest,smart,,unknown,Pappas Auto Magyarország Kft.
+Budaörs,smart,,unknown,Hovány Prémium Automotive Kft.
+Biatorbagy,starbucks_eu,Budaorsi 4 2051 Biatorbagy,unknown,Biatorbagy Premier Outlet Budapest
+Budaors,starbucks_eu,2 4 Sport str 2040 Budaors,unknown,Budaors Sport Street
+Budapest,starbucks_eu,12 Etele str 1115 Budapest,unknown,"Budapest, Etele Plaza"
+Budapest,starbucks_eu,Kolosy ter 2 1036 Budapest,unknown,Budapest Kolosy
+Budapest,starbucks_eu,Vaci 1138 Budapest,unknown,"Budapest, Duna Plaza"
+Budapest,starbucks_eu,Margit Krt 43 1024 Budapest,unknown,"Budapest, Mechwart"
+Budapest,starbucks_eu,Lovohaz utca 2 6 1024 Budapest,unknown,"Budapest, Mammut"
+Budapest,starbucks_eu,Margit krt 91 1024 Budapest,unknown,"Budapest, Szena"
+Budapest,starbucks_eu,Vaci str 1 3 1062 Budapest,unknown,Budapest Westend 2
+Budapest,starbucks_eu,Vaci ut 1 3 1062 Budapest,unknown,"Budapest, Westend"
+Budapest,starbucks_eu,Nyugati sqr 1 2 1062 Budapest,unknown,"Budapest, Nyugati"
+Budapest,starbucks_eu,1 3 Hess Andras str 1014 Budapest,unknown,"Budapest, Castle Hilton"
+Budapest,starbucks_eu,Podmaniczky 1054 Budapest,unknown,"Budapest, Podmaniczky"
+Budapest,starbucks_eu,4 Oktogon sqr H 1067 Budapest 1067 Budapest,unknown,Starbucks Oktogon
+Budapest,starbucks_eu,Hercegprímás utca 7 Szent Istvan Square 1054 Budapest,unknown,"Budapest, Bazilika"
+Budapest,starbucks_eu,Erzs bet krt 53 1073 Budapest,unknown,"Budapest, Kiraly"
+Budapest,starbucks_eu,22 Kirly str 1061 Budapest,unknown,Budapest Gozsdu 2
+Budapest,starbucks_eu,De k Ferenc utca 23 1052 Budapest,unknown,Budapest Fashion Street
+Budapest,starbucks_eu,Vigado sqr 1056 Budapest,unknown,Budapest Promenade
+Budapest,starbucks_eu,Pet fi S ndor u 17 19 1052 Budapest,unknown,Budapest Szervita
+Budapest,starbucks_eu,Ferenciek sqr 2 1053 Budapest,unknown,Budapest Ferenciek
+Budapest,starbucks_eu,1 3 Rakoczi str 1088 Budapest,unknown,Budapest Astoria
+Dunakeszi,starbucks_eu,Ndas u. 6 2120 Dunakeszi,unknown,Dunakeszi Retail Park
+Budapest,starbucks_eu,14 Baross square 1077 Budapest,unknown,Budapest Keleti
+Budapest,starbucks_eu,4 Egyetem sqr 1053 Budapest,unknown,"Budapest, Egyetem ter"
+Budapest,starbucks_eu,Fovam sqr 1056 Budapest,unknown,"Budapest, Fovam"
+Budapest,starbucks_eu,Gellert ter 3 1111 Budapest,unknown,"Budapest, Gellert ter"
+Budapest,starbucks_eu,Kerepesi t 9 1087 Budapest,unknown,"Budapest, Arena"
+Budapest,starbucks_eu,Futó u. 37-45 Corvin Mall 1083 Budapest,unknown,Starbucks Corvin
+Budapest,starbucks_eu,Szentmihlyi t 131 1152 Budapest,unknown,Budapest Polus
+Budapest,starbucks_eu,Október huszonharmadika u. 6-10 Allee Mall H-1117 Budapest,unknown,Starbucks Allee
+Budapest,starbucks_eu,Kerepesi ut 61 1106 Budapest,unknown,Starbucks Árkád
+Vecses,starbucks_eu,Vecses Fo ut 246 248 2220 Vecses,unknown,"Vecses, Market Central"
+Vác,tedi,,unknown,TEDi Árukereskedelmi Kft.
+Budapest,tedi,,unknown,TEDi Árukereskedelmi Kft.
+unknown,tier,,unknown,Tier
+Budapest,vans,,unknown,Budapest Hercegprímás
+LAJOSKOMÁROM,visa,,unknown,unknown
+DÖMSÖD,visa,,unknown,unknown
+RÁCKEVE,visa,,unknown,unknown
+KISKUNLACHAZA,visa,,unknown,unknown
+KISKUNLACHÁZA,visa,,unknown,unknown
+SZÁZHALOMBATTA,visa,,unknown,unknown
+SZAZHALOMBATTA,visa,,unknown,unknown
+NAGYKŐRÖS,visa,,unknown,unknown
+DABAS,visa,,unknown,unknown
+NAGYKOROS,visa,,unknown,unknown
+TÖKÖL,visa,,unknown,unknown
+ERD,visa,,unknown,unknown
+ÉRD,visa,,unknown,unknown
+SZIGETSZENTMIKLÓS,visa,,unknown,unknown
+TAKSONY,visa,,unknown,unknown
+HALÁSZTELEK,visa,,unknown,unknown
+SZIGETSZENTMIKLOS,visa,,unknown,unknown
+OCSA,visa,,unknown,unknown
+ÚJLENGYEL,visa,,unknown,unknown
+BICSKE,visa,,unknown,unknown
+DUNAHARASZTI,visa,,unknown,unknown
+DIÓSD,visa,,unknown,unknown
+BUDAPEST,visa,,unknown,unknown
+TOROKBALINT,visa,,unknown,unknown
+BIATORBÁGY,visa,,unknown,unknown
+CEGLED,visa,,unknown,unknown
+CEGLÉD,visa,,unknown,unknown
+BUDAORS,visa,,unknown,unknown
+BUDAÖRS,visa,,unknown,unknown
+ALBERTIRSA,visa,,unknown,unknown
+PÁTY,visa,,unknown,unknown
+MONOR,visa,,unknown,unknown
+VECSES,visa,,unknown,unknown
+BUDAKESZI,visa,,unknown,unknown
+VECSÉS,visa,,unknown,unknown
+ABONY,visa,,unknown,unknown
+NAGYKOVÁCSI,visa,,unknown,unknown
+GYÖMRŐ,visa,,unknown,unknown
+GYOMRO,visa,,unknown,unknown
+MAGLÓD,visa,,unknown,unknown
+MAGLOD,visa,,unknown,unknown
+SOLYMÁR,visa,,unknown,unknown
+PILISCSABA,visa,,unknown,unknown
+PILISVÖRÖSVÁR,visa,,unknown,unknown
+UROM,visa,,unknown,unknown
+PÉCEL,visa,,unknown,unknown
+SÜLYSÁP,visa,,unknown,unknown
+BUDAKALASZ,visa,,unknown,unknown
+DUNAKESZI,visa,,unknown,unknown
+POMÁZ,visa,,unknown,unknown
+POMAZ,visa,,unknown,unknown
+KEREPES,visa,,unknown,unknown
+NAGYKÁTA,visa,,unknown,unknown
+FÓT,visa,,unknown,unknown
+SZENTENDRE,visa,,unknown,unknown
+GODOLLO,visa,,unknown,unknown
+GÖDÖLLŐ,visa,,unknown,unknown
+GÖD,visa,,unknown,unknown
+VERESEGYHAZ,visa,,unknown,unknown
+VERESEGYHÁZ,visa,,unknown,unknown
+ERDŐKERTES,visa,,unknown,unknown
+HÉVÍZGYÖRK,visa,,unknown,unknown
+VAC,visa,,unknown,unknown
+VÁC,visa,,unknown,unknown
+TURA,visa,,unknown,unknown
+ASZÓD,visa,,unknown,unknown
+KARTAL,visa,,unknown,unknown
+Doemsoed,western_union,,unknown,MAGYAR POSTA ZRT
+Rackeve,western_union,,unknown,MAGYAR POSTA ZRT
+Kiskunlachaza,western_union,,unknown,MAGYAR POSTA ZRT
+Szigetujfalu,western_union,,unknown,MAGYAR POSTA ZRT
+Kocser,western_union,,unknown,MAGYAR POSTA ZRT
+Jaszkarajeno,western_union,,unknown,MAGYAR POSTA ZRT
+Dabas,western_union,,unknown,MAGYAR POSTA ZRT
+Bugyi,western_union,,unknown,MAGYAR POSTA ZRT
+Oerkeny,western_union,,unknown,MAGYAR POSTA ZRT
+Szazhalombatta,western_union,,unknown,MAGYAR POSTA ZRT
+Taborfalva,western_union,,unknown,MAGYAR POSTA ZRT
+Delegyhaza,western_union,,unknown,MAGYAR POSTA ZRT
+Szigethalom,western_union,,unknown,MAGYAR POSTA ZRT
+Erd,western_union,,unknown,MAGYAR POSTA ZRT
+Taksony,western_union,,unknown,MAGYAR POSTA ZRT
+Cegled,western_union,,unknown,MAGYAR POSTA ZRT
+Szigetszentmiklos,western_union,,unknown,E SPECIAL CHANGE KFT S302
+Ocsa,western_union,,unknown,MAGYAR POSTA ZRT
+Toekoel,western_union,,unknown,MAGYAR POSTA ZRT
+Alsonemedi,western_union,,unknown,MAGYAR POSTA ZRT
+Dunavarsany,western_union,,unknown,MAGYAR POSTA ZRT
+Cegledbercel,western_union,,unknown,MAGYAR POSTA ZRT
+Dunaharaszti,western_union,,unknown,E SPECIAL CHANGE KFT S309
+Tarnok,western_union,,unknown,MAGYAR POSTA ZRT
+Inarcs,western_union,,unknown,MAGYAR POSTA ZRT
+Tokol,western_union,,unknown,E SPECIAL CHANGE KFT S311
+Torokbalint,western_union,,unknown,MAGYAR POSTA ZRT
+Nyaregyhaza,western_union,,unknown,MAGYAR POSTA ZRT
+Diosd,western_union,,unknown,EXCLUSIVE CHANGE ZRT X926
+Budaors,western_union,,unknown,MAGYAR POSTA ZRT
+Budapest,western_union,,unknown,MAGYAR POSTA ZRT
+Budapest Xxii,western_union,,unknown,GOOD CHANGE KFT G013
+Biatorbagy,western_union,,unknown,EXCLUSIVE CHANGE ZRT E021
+Albertirsa,western_union,,unknown,MAGYAR POSTA ZRT
+Abony,western_union,,unknown,MAGYAR POSTA ZRT
+Budapest Xxi,western_union,,unknown,EXCLUSIVE CHANGE ZRT E008
+Gyal,western_union,,unknown,MAGYAR POSTA ZRT
+Paty,western_union,,unknown,MAGYAR POSTA ZRT
+Monor,western_union,,unknown,MAGYAR POSTA ZRT
+Budakeszi,western_union,,unknown,MAGYAR POSTA ZRT
+Budapest Xviii,western_union,,unknown,MAGYAR POSTA ZRT
+Budapest Xi,western_union,,unknown,EXCLUSIVE CHANGE ZRT E041
+Pilis,western_union,,unknown,MAGYAR POSTA ZRT
+Zsambek,western_union,,unknown,MAGYAR POSTA ZRT
+Vecses,western_union,,unknown,MAGYAR POSTA ZRT
+Budapest Xix,western_union,,unknown,EXCLUSIVE CHANGE ZRT E015
+Budapest Xii,western_union,,unknown,MAGYAR POSTA ZRT
+Uello,western_union,,unknown,MAGYAR POSTA ZRT
+Budapest V,western_union,,unknown,EXCLUSIVE CHANGE ZRT E034
+Tapioszentmarton,western_union,,unknown,MAGYAR POSTA ZRT
+Budapest Vii,western_union,,unknown,EXCLUSIVE CHANGE ZRT E046
+Budapest X,western_union,,unknown,MAGYAR POSTA ZRT
+Budapest Vi,western_union,,unknown,EXCLUSIVE CHANGE ZRT E007
+Budapest Ii,western_union,,unknown,BAV 05
+Gyoemro,western_union,,unknown,MAGYAR POSTA ZRT
+Tapioszele,western_union,,unknown,MAGYAR POSTA ZRT
+Nagykovacsi,western_union,,unknown,MAGYAR POSTA ZRT
+Tapiobicske,western_union,,unknown,MAGYAR POSTA ZRT
+Budapest Iii,western_union,,unknown,BAV 84
+Maglod,western_union,,unknown,MP MAGLOD
+Tapiogyoergye,western_union,,unknown,MAGYAR POSTA ZRT
+Budapest Xiv,western_union,,unknown,MAGYAR POSTA ZRT
+Budapest Xvii,western_union,,unknown,BAV 115
+Budapest Xiii,western_union,,unknown,EXCLUSIVE CHANGE ZRT E006
+Farmos,western_union,,unknown,MAGYAR POSTA ZRT
+Tapiosag,western_union,,unknown,MAGYAR POSTA ZRT
+Pilisvorosvar,western_union,,unknown,MAGYAR POSTA ZRT
+Solymar,western_union,,unknown,E SPECIAL CHANGE KFT S306
+Sulysap,western_union,,unknown,MAGYAR POSTA ZRT
+Nagykata,western_union,,unknown,MAGYAR POSTA ZRT
+Budapest Xvi,western_union,,unknown,MAGYAR POSTA ZRT
+Pecel,western_union,,unknown,MAGYAR POSTA ZRT
+Tapioszecso,western_union,,unknown,MAGYAR POSTA ZRT
+Szentmartonkata,western_union,,unknown,MAGYAR POSTA ZRT
+Fot,western_union,,unknown,MAGYAR POSTA ZRT
+Pomaz,western_union,,unknown,MAGYAR POSTA ZRT
+Csoemoer,western_union,,unknown,MAGYAR POSTA ZRT
+Csomor,western_union,,unknown,E SPECIAL CHANGE KFT S303
+Budakalasz,western_union,,unknown,INTERCHANGE
+Kistarcsa,western_union,,unknown,MAGYAR POSTA ZRT
+Isaszeg,western_union,,unknown,MAGYAR POSTA ZRT
+Koka,western_union,,unknown,MAGYAR POSTA ZRT
+Dunakeszi,western_union,,unknown,MAGYAR POSTA ZRT
+Szentendre,western_union,,unknown,MAGYAR POSTA ZRT
+Dany,western_union,,unknown,MAGYAR POSTA ZRT
+Godollo,western_union,,unknown,MAGYAR POSTA ZRT
+Goed,western_union,,unknown,MAGYAR POSTA ZRT
+Erdokertes,western_union,,unknown,MAGYAR POSTA ZRT
+Nagymaros,western_union,,unknown,MAGYAR POSTA ZRT
+Veresegyhaz,western_union,,unknown,MAGYAR POSTA ZRT
+Leanyfalu,western_union,,unknown,MAGYAR POSTA ZRT
+Bag,western_union,,unknown,MAGYAR POSTA ZRT
+Tura,western_union,,unknown,MAGYAR POSTA ZRT
+Dunabogdany,western_union,,unknown,MAGYAR POSTA ZRT
+Aszod,western_union,,unknown,MAGYAR POSTA ZRT
+Orbottyan,western_union,,unknown,MAGYAR POSTA ZRT
+Visegrad,western_union,,unknown,MAGYAR POSTA ZRT
+Kartal,western_union,,unknown,MAGYAR POSTA ZRT
+Vac,western_union,,unknown,GOOD CHANGE G012
+Hevizgyoerk,western_union,,unknown,MAGYAR POSTA ZRT

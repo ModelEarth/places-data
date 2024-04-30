@@ -1,5 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 10,99_bikes_au,South Melbourne,,South Melbourne,VIC,,AU,+61 3 9957 1847,,Mo-Fr 09:00-06:00; Sa 09:00-05:00; Su 10:00-04:00,99 Bikes,Q110288298
+https://store.aldi.com.au/#25406625,aldi_sud_au,ALDI South Melbourne,,,Victoria,,AU,+61 132534,https://store.aldi.com.au/vic/south-melbourne/100-market-street,Mo-Su 08:30-20:00,ALDI,Q41171672
 AU-1263,anytime_fitness,Anytime Fitness,,South Melbourne,VIC,,AU,+61 3 9682 1453,https://anytimefitness.com.au/gyms/au-1263/south-melbourne-vic-3205/,,Anytime Fitness,Q4778364
 RED0008961,australia_post_au,,,SOUTH MELBOURNE,VIC,,AU,,,,Australia Post,Q1142936
 RED0008965,australia_post_au,,,SOUTH MELBOURNE,VIC,,AU,,,,Australia Post,Q1142936
@@ -19,6 +20,7 @@ RED0008958,australia_post_au,,,SOUTH MELBOURNE,VIC,,AU,,,,Australia Post,Q114293
 46046_2,bmw_group,Melbourne BMW (MINI),,South Melbourne,VIC,,AU,+61 3 9268 2222,https://www.melbournebmw.com.au,,Mini,Q116232
 3759,bp,BP CLARENDON (VIC),,SOUTH MELBOURNE,VIC,,AU,+61 3 9699 8095,,24/7,BP,Q152057
 0065,bp,BP KINGSWAY,,SOUTH MELBOURNE,VIC,,AU,+61 3 9690 5250,,24/7,BP,Q152057
+606,carpet_court_au,South Melbourne Carpet Court,,South Melbourne,Victoria,,AU,+61 3 9699 1066,https://www.carpetcourt.com.au/stores/melbourne/southmelbourne,Mo-Fr 09:00-17:00; Sa 10:00-15:00,Carpet Court,Q117156437
 321502,commonwealth_bank_au,South Melbourne,,South Melbourne,VIC,,AU,,,,Commonwealth Bank,Q285328
 321501,commonwealth_bank_au,South Melbourne,,South Melbourne,VIC,,AU,,,,Commonwealth Bank,Q285328
 888,greencross_au,Greencross Vets South Melbourne,,South Melbourne,VIC,,AU,+61 3 9699 9137,https://www.petbarn.com.au/store-finder/greencross-vets-south-melbourne,,Greencross Vets,Q41179992
@@ -26,6 +28,8 @@ RED0008958,australia_post_au,,,SOUTH MELBOURNE,VIC,,AU,,,,Australia Post,Q114293
 5378,hungry_jacks,Altona North,,Altona North,VIC,,AU,+61 3 9101 7862,,,Hungry Jack's,Q3036373
 5338,hungry_jacks,Kingsway,,South Melbourne,VIC,,AU,+61 3 8637 0236,,,Hungry Jack's,Q3036373
 9500441,mcdonalds_qstore,SOUTH MELBOURNE VIC,,South Melbourne,VIC,,AU,+61 3 9690 5345,,24/7,McDonald's,Q38076
+GS0052668,mercedes_benz,LSH Auto (Melbourne) Pty Ltd,,Port Melbourne,Victoria,,AU,+61 3 9223 5900,,,Mercedes-Benz,Q36008
+GS0052663,mercedes_benz,LSH Auto (Melbourne) Pty Ltd,,South Melbourne,Victoria,,AU,+61 3 9690 8833,https://www.mbmelbourne.com.au,Mo-Fr 08:30-18:00; Sa 09:00-17:00,Mercedes-Benz,Q36008
 https://www.nandos.com.au/restaurants/vic/south-melbourne,nandos,SOUTH MELBOURNE,,South Melbourne,VIC,,AU,+61 1300 626 367,https://www.nandos.com.au/restaurants/vic/south-melbourne,,Nando's,Q3472954
 W302,officeworks_au,South Melbourne Officeworks,,South Melbourne,VIC,,AU,+61 3 9693 7300,https://www.officeworks.com.au/shop/officeworks/storepage/W302/VIC/South Melbourne,Mo-Fr 07:00-21:00; Sa 08:00-18:00; Su 09:00-18:00,Officeworks,Q7079486
 OF3255,oporto_au,South Melbourne,,South Melbourne,VIC,,AU,+61 3 9686 0293,https://www.oporto.com.au/locations/south-melbourne,Mo-Fr 10:00-22:00; Sa-Su 10:30-22:00,Oporto,Q4412342
@@ -38,6 +42,7 @@ OF3255,oporto_au,South Melbourne,,South Melbourne,VIC,,AU,+61 3 9686 0293,https:
 3631,specsavers,South Melbourne,,South Melbourne,VIC,,AU,+61 3 9639 9555,https://www.specsavers.com.au/stores/southmelbourne,,Specsavers,Q2000610
 7631,specsavers,South Melbourne,,South Melbourne,VIC,,AU,+61 3 9639 9555,https://www.specsavers.com.au/stores/southmelbourne,,Specsavers,Q2000610
 3241,terry_white_chemmart_au,TerryWhite Chemmart South Melbourne,,South Melbourne,VIC,,AU,+61 3 9699 1693,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-south-melbourne,Mo-Fr 08:00-20:00; Sa-Su 09:00-18:00,Terry White Chemmart,Q24089773
+595,total_tools_au,Total Tools South Melbourne,,South Melbourne,Victoria,,AU,+61 3 8645 1333,https://www.totaltools.com.au/storelocator/south-melbourne,Mo-Fr 07:00-17:30; Sa 08:00-16:00; Su 10:00-15:00,Total Tools,Q116779059
 356,ultra_tune_au,Ultra Tune Kingsway VIC,,SOUTH MELBOURNE,VIC,,AU,+61 3 9696 6060,https://www.ultratune.com.au/store/ultra-tune-kingsway-vic,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Ultra Tune,Q29025649
 ,visa,,,SOUTH MELBOURNE,VIC,,AU,,,,,
 ,visa,,,SOUTH MELBOURNE,VIC,,AU,,,,,
@@ -47,6 +52,7 @@ OF3255,oporto_au,South Melbourne,,South Melbourne,VIC,,AU,+61 3 9686 0293,https:
 ,visa,,,SOUTH MELBOURNE,VIC,,AU,,,,,
 ,visa,,,SOUTH MELBOURNE,VIC,,AU,,,,,
 ,visa,,,SOUTH MELBOURNE,VIC,,AU,,,,,
+,visa,,,SOUTH MELBOURNE,VICTORIA,,AU,,,,,
 ,visa,,,SOUTH MELBOURNE,VIC,,AU,,,,,
 ,visa,,,SOUTH MELBOURNE,VIC,,AU,,,,,
 ,visa,,,SOUTH MELBOURNE,VIC,,AU,,,,,

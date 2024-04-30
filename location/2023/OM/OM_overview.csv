@@ -3,23 +3,23 @@ UNKNOWN,accor,unknown,4
 UNKNOWN,alamo,Duqm,1
 UNKNOWN,alamo,Seeb,1
 UNKNOWN,alamo,Salalah,1
-MUSCAT,american_eagle_outfitters,Seeb,1
-MUSCAT,american_eagle_outfitters,Muscat,1
-MUSCAT,american_eagle_outfitters,Baushar,1
-DHOFAR,asian_paints_arabia,unknown,1
-ASHSHARQIYAH,asian_paints_arabia,unknown,3
-ADDAKHILIYAH,asian_paints_arabia,unknown,6
-ALBATINAH,asian_paints_arabia,unknown,18
-ADDHAHIRAH,asian_paints_arabia,unknown,3
-MUSCAT,asian_paints_arabia,unknown,3
-MUHAFAZATMASQAT,audi,Muscat,1
+MA,american_eagle_outfitters,Seeb,1
+MA,american_eagle_outfitters,Muscat,1
+MA,american_eagle_outfitters,Baushar,1
+ZU,asian_paints_arabia,unknown,1
+SS,asian_paints_arabia,unknown,3
+DA,asian_paints_arabia,unknown,6
+BS,asian_paints_arabia,unknown,18
+ZA,asian_paints_arabia,unknown,3
+MA,asian_paints_arabia,unknown,3
+MA,audi,Muscat,1
 SALALAH,avis,Salalah,2
 POBOX644,avis,Muscat,1
-MUSCAT,avis,Muscat,2
+MA,avis,Muscat,2
 UNKNOWN,bmw_group,Muscat,1
 UNKNOWN,crocs_eu,Muscat,4
 UNKNOWN,crocs_eu,Seeb Muscat,1
-MUHAFAZATMASQAT,deloitte,Muscat,1
+MA,deloitte,Muscat,1
 UNKNOWN,enterprise,Seeb,1
 UNKNOWN,enterprise,Duqm,1
 UNKNOWN,enterprise,Salalah,1
@@ -50,14 +50,14 @@ UNKNOWN,ford,عبري,1
 UNKNOWN,hilton,unknown,2
 UNKNOWN,hm,Muscat,4
 UNKNOWN,lhw,Muscat,1
-MUSCAT,lovisa,Muscat,2
-ASHSHARQIYAH,lukoil,Pori,1
+MA,lovisa,Muscat,2
+SS,lukoil,Pori,1
 UNKNOWN,man_truck_and_bus,Ruwi,1
 UNKNOWN,man_truck_and_bus,Nizwa,1
 UNKNOWN,man_truck_and_bus,Sohar,1
 UNKNOWN,marriott,Muscat,4
 UNKNOWN,maserati,MUSCAT,1
-MUSCAT,michaelkors,Seeb,2
+MA,michaelkors,Seeb,2
 UNKNOWN,moneygram,AL BURAIMI,5
 UNKNOWN,moneygram,LIWA,5
 UNKNOWN,moneygram,SOHAR,16
@@ -191,11 +191,11 @@ UNKNOWN,moneygram,MABELAH,1
 UNKNOWN,moneygram,SINHAS,1
 UNKNOWN,moneygram,LIZUGH,1
 UNKNOWN,moneygram,BIDIYA,1
-MUSCATGOVERNORATE,mooyah,Seeb,1
+MA,mooyah,Seeb,1
 UNKNOWN,mooyah,Muscat,1
-DHOFARGOVERNORATE,nandos_om,Salalah,1
-MUSCAT,nandos_om,Muscat,1
-MUSCAT,nandos_om,Seeb,2
+ZU,nandos_om,Salalah,1
+MA,nandos_om,Muscat,1
+MA,nandos_om,Seeb,2
 SEEB,nandos_om,Muscat,1
 UNKNOWN,national,Seeb,1
 UNKNOWN,national,Duqm,1
@@ -209,125 +209,125 @@ UNKNOWN,next,Muscat,2
 عمان,nissan_europe,unknown,9
 عمان,nissan_europe,الوسطى,1
 UNKNOWN,scania,Muscat,1
-MUHAFAZATMASQAT,shake_shack,unknown,1
-DHOFAR,shell,QITBIT,1
-ALWUSTA,shell,GHAFTAIN,1
-DHOFAR,shell,SHELIM,2
-ALWUSTA,shell,CENTRAL SALALAH,1
-DHOFAR,shell,Thumrait,1
-ALWUSTA,shell,HAIMA,5
-DHOFAR,shell,SALALAH,9
-DHOFAR,shell,Taqa,1
-DHOFAR,shell,DAHARIZ,1
-DHOFAR,shell,Mirbat,1
-DHOFAR,shell,Salalah,1
-ALWUSTA,shell,DUQUM,1
-SHARQIYA,shell,DUQM,1
-ALWUSTA,shell,AL HIQ,1
-ALWUSTA,shell,SUFAY,1
-DAKHLIYAH,shell,ADAM,1
-SHARQIYA,shell,MASIRAH,1
-DHAHIRA,shell,TANAM,1
-DAKHLIYAH,shell,BISIYA,1
-DAKHLIYAH,shell,IBRI,1
-DHAHIRA,shell,IBRI,6
-DAKHLIYAH,shell,BEHLA,1
-DAKHLIYAH,shell,MANAH,3
-SHARQIYA,shell,MUDHAIBI,5
-DHAHIRA,shell,DHANK,1
-DAKHLIYAH,shell,Behla,1
-DAKHLIYAH,shell,NIZWA,3
-DAKHLIYAH,shell,Nizwa,1
-DHAHIRA,shell,MISKIN,1
-BATINA,shell,SAHAM,3
-BATINA,shell,REDAH DEEL,1
-BATINA,shell,SOHAR,12
-BATINA,shell,KHABOURA,1
-BATINA,shell,CITY,1
-BATINA,shell,WAQAIBA,1
-BATINA,shell,KHABOURAH,1
-BATINA,shell,BIDAYA,1
-BATINA,shell,FALAJ QABAIL,1
-BATINA,shell,SUWAIQ,2
-BATINA,shell,LIWA,3
-BATINA,shell,SOWAIQ,1
-BATINA,shell,AL-SUWAIQ,1
-BATINA,shell,AL SUWAIQ,1
-DHAHIRA,shell,Yanqul,1
-BATINA,shell,SHINAS,7
-BATINA,shell,THARMAD,2
-DHAHIRA,shell,MUHADHA,1
-BATINA,shell,MUSANA,3
-BATINA,shell,MUSNA,1
-BATINA,shell,KHADHRAWAIN,2
-BATINA,shell,RUSTAQ,2
-SHARQIYA,shell,JALAN,3
-SHARQIYA,shell,JA'ALAN BANI BU ALI,1
-SHARQIYA,shell,JALAAN BANI BU HASSAN,2
-SHARQIYA,shell,AL WAFI,1
-SHARQIYA,shell,AL KAMIL AL WAFI,1
-SHARQIYA,shell,JAALAN B B ALI,1
-SHARQIYA,shell,KAMIL,1
-SHARQIYA,shell,SUR,4
-SHARQIYA,shell,BIDIYAH,1
-SHARQIYA,shell,BIDIYA,1
-SHARQIYA,shell,AL QABIL,2
-SHARQIYA,shell,IBRA,1
-SHARQIYA,shell,AL NIZARI,1
-SHARQIYA,shell,SHARIQ,1
-MUSCAT,shell,QURIYAT,2
-SHARQIYA,shell,SINAW,2
-MUSCAT,shell,QURAYAT,1
-SHARQIYA,shell,AL MUDHAIBI,1
-MUSCAT,shell,HAJAR,1
-DAKHLIYAH,shell,IZKI,3
-MUSCAT,shell,AL AMRAT,3
-MUSCAT,shell,AMERAT,1
-MUSCAT,shell,AMRAT,1
-MUSCAT,shell,WADI AL KABIR,1
-MUSCAT,shell,RUWI,2
-MUSCAT,shell,WADI ADAI,1
-MUSCAT,shell,BOWSHER,3
-MUSCAT,shell,DARSAIT,1
-MUSCAT,shell,MATRAH,2
-DHAHIRA,shell,AL BURAIMI,3
-DHAHIRA,shell,RAWDHA,1
-MUSCAT,shell,SEEB,3
-MUSCAT,shell,AL SEEB,20
-MUSCAT,shell,MUSCAT,2
-MUSCAT,shell,MABELLA,1
-BATINA,shell,BARKA,5
-MUSCAT,shell,BARKA,1
-MUSCAT,shell,GIFNAIN,1
-BATINA,shell,BARKA ROAD,1
-MUSCAT,shell,AZAIBA,2
-DAKHLIYAH,shell,FANJA,1
-MUSCAT,shell,GHALA,1
-MUSCAT,shell,AL GHUBRA,1
-DAKHLIYAH,shell,BID BID,1
-DAKHLIYAH,shell,BIDBID,1
-MUSCAT,shell,AL KHUWAIR,2
-MUSCAT,shell,SHATTI QURUM,1
-MUSCAT,shell,AL QURUM,1
-SHARQIYA,shell,SAMAIL,1
-BATINA,shell,MUSANNA,1
-BATINA,shell,WADI AL MAAWEL,1
-DAKHLIYAH,shell,SAMAIL,3
-DAKHLIYAH,shell, NIZWA,1
-DAKHLIYAH,shell,AL HAMRA,1
-MUSANDAM,shell,KHASAB,1
-MUSANDAM,shell,BUKHA,1
-MUSANDAM,shell,DIBA,1
+MA,shake_shack,unknown,1
+ZU,shell,QITBIT,1
+WU,shell,GHAFTAIN,1
+ZU,shell,SHELIM,2
+WU,shell,CENTRAL SALALAH,1
+ZU,shell,Thumrait,1
+WU,shell,HAIMA,5
+ZU,shell,SALALAH,9
+ZU,shell,Taqa,1
+ZU,shell,DAHARIZ,1
+ZU,shell,Mirbat,1
+ZU,shell,Salalah,1
+WU,shell,DUQUM,1
+SS,shell,DUQM,1
+WU,shell,AL HIQ,1
+WU,shell,SUFAY,1
+DA,shell,ADAM,1
+SS,shell,MASIRAH,1
+ZA,shell,TANAM,1
+DA,shell,BISIYA,1
+DA,shell,IBRI,1
+ZA,shell,IBRI,6
+DA,shell,BEHLA,1
+DA,shell,MANAH,3
+SS,shell,MUDHAIBI,5
+ZA,shell,DHANK,1
+DA,shell,Behla,1
+DA,shell,NIZWA,3
+DA,shell,Nizwa,1
+ZA,shell,MISKIN,1
+BS,shell,SAHAM,3
+BS,shell,REDAH DEEL,1
+BS,shell,SOHAR,12
+BS,shell,KHABOURA,1
+BS,shell,CITY,1
+BS,shell,WAQAIBA,1
+BS,shell,KHABOURAH,1
+BS,shell,BIDAYA,1
+BS,shell,FALAJ QABAIL,1
+BS,shell,SUWAIQ,2
+BS,shell,LIWA,3
+BS,shell,SOWAIQ,1
+BS,shell,AL-SUWAIQ,1
+BS,shell,AL SUWAIQ,1
+ZA,shell,Yanqul,1
+BS,shell,SHINAS,7
+BS,shell,THARMAD,2
+ZA,shell,MUHADHA,1
+BS,shell,MUSANA,3
+BS,shell,MUSNA,1
+BS,shell,KHADHRAWAIN,2
+BS,shell,RUSTAQ,2
+SS,shell,JALAN,3
+SS,shell,JA'ALAN BANI BU ALI,1
+SS,shell,JALAAN BANI BU HASSAN,2
+SS,shell,AL WAFI,1
+SS,shell,AL KAMIL AL WAFI,1
+SS,shell,JAALAN B B ALI,1
+SS,shell,KAMIL,1
+SS,shell,SUR,4
+SS,shell,BIDIYAH,1
+SS,shell,BIDIYA,1
+SS,shell,AL QABIL,2
+SS,shell,IBRA,1
+SS,shell,AL NIZARI,1
+SS,shell,SHARIQ,1
+MA,shell,QURIYAT,2
+SS,shell,SINAW,2
+MA,shell,QURAYAT,1
+SS,shell,AL MUDHAIBI,1
+MA,shell,HAJAR,1
+DA,shell,IZKI,3
+MA,shell,AL AMRAT,3
+MA,shell,AMERAT,1
+MA,shell,AMRAT,1
+MA,shell,WADI AL KABIR,1
+MA,shell,RUWI,2
+MA,shell,WADI ADAI,1
+MA,shell,BOWSHER,3
+MA,shell,DARSAIT,1
+MA,shell,MATRAH,2
+ZA,shell,AL BURAIMI,3
+ZA,shell,RAWDHA,1
+MA,shell,SEEB,3
+MA,shell,AL SEEB,20
+MA,shell,MUSCAT,2
+MA,shell,MABELLA,1
+BS,shell,BARKA,5
+MA,shell,BARKA,1
+MA,shell,GIFNAIN,1
+BS,shell,BARKA ROAD,1
+MA,shell,AZAIBA,2
+DA,shell,FANJA,1
+MA,shell,GHALA,1
+MA,shell,AL GHUBRA,1
+DA,shell,BID BID,1
+DA,shell,BIDBID,1
+MA,shell,AL KHUWAIR,2
+MA,shell,SHATTI QURUM,1
+MA,shell,AL QURUM,1
+SS,shell,SAMAIL,1
+BS,shell,MUSANNA,1
+BS,shell,WADI AL MAAWEL,1
+DA,shell,SAMAIL,3
+DA,shell, NIZWA,1
+DA,shell,AL HAMRA,1
+MU,shell,KHASAB,1
+MU,shell,BUKHA,1
+MU,shell,DIBA,1
 UNKNOWN,sixt,Salalah,1
 UNKNOWN,sixt,Al Ghubra,1
 UNKNOWN,sixt,Muscat,1
 UNKNOWN,sunglass_hut_2,Muscat,2
-ALWUSTA,tier,unknown,1
-MUHAFAZATMASQAT,travelex,Muscat,2
-MUHAFAZATMASQAT,travelex,Muscat International Airport,2
-MUHAFAZATMASQAT,travelex,Goubrah,1
+WU,tier,unknown,1
+MA,travelex,Muscat,2
+MA,travelex,Muscat International Airport,2
+MA,travelex,Goubrah,1
 UNKNOWN,united_colors_of_benetton,MUSCAT,1
-MUSCAT,vans,Muscat,1
+MA,vans,Muscat,1
 UNKNOWN,visa,RAYSUT,1
 UNKNOWN,visa,SALALAH,29
 UNKNOWN,visa,DHOFAR AREA,8
@@ -412,129 +412,128 @@ UNKNOWN,visa,SHARQIYA,10
 UNKNOWN,visa,JALAN BANI BU HASSAN,2
 UNKNOWN,visa,JALAN BANI BU ALI,2
 UNKNOWN,visa,SUR,13
-DHOFAR,western_union,Salalah,38
-DHOFAR,western_union,Taqah,1
-DHOFAR,western_union,Salalalah,1
-ALBATINAHNORTH,western_union,Salalah,1
-ADDHAHIRAH,western_union,Lekhwair,1
-ALWUSTA,western_union,Haima,2
-ALWUSTA,western_union,Al Amarat,1
-DHOFAR,western_union,Marmul,1
-DHOFAR,western_union,Salala,1
-DHOFAR,western_union,Sanaya,1
-MUSCAT,western_union,Dhofar,1
-ALWUSTA,western_union,Dhaher,1
-ALWUSTA,western_union,Duqm,8
-DHOFAR,western_union,Duqm,1
-MUSCAT,western_union,Duqm,1
-ALWUSTA,western_union,Al Wusta,1
-ASHSHARQIYAHSOUTH,western_union,Massirah,1
-ALWUSTA,western_union,Mukhaizna,1
-MUSCAT,western_union,Seeb,21
-MUSCAT,western_union,Muscat,74
-MUSCAT,western_union,Azaiba,1
-MUSCAT,western_union,Alkhuwair,1
-MUSCAT,western_union,Al Khuwair,5
-MUSCAT,western_union,Ghubra,6
-MUSANDAM,western_union,Khasab,3
-MUSCAT,western_union,Khasab,1
-MUSCAT,western_union,Misfah,4
-ALWUSTA,western_union,Saih Rawl,1
-ALBURAIMI,western_union,Buraimi,7
-ALBURAIMI,western_union,Mahout,1
-MUSANDAM,western_union,Dibba,1
-ADDAKHILIYAH,western_union,Qarn Al Alam,1
-IBRI,western_union,Wadi Latham,2
-ADDAKHILIYAH,western_union,Ibri,1
-ASHSHARQIYAHSOUTH,western_union,Bani Bu Hassan,1
-MUSCAT,western_union,Jalan Bani Buali,1
-ADDHAHIRAH,western_union,Dhank,1
-ASHSHARQIYAHSOUTH,western_union,Jalan Buali,1
-ASHSHARQIYAHSOUTH,western_union,Jalan Bani Bu Hassan,1
-ASHSHARQIYAHSOUTH,western_union,Jalan Bani Buali,2
-ALBATINAHNORTH,western_union,Shinas,2
-ASHSHARQIYAHSOUTH,western_union,Al Ashkharah,1
-ADDHAHIRAH,western_union,Sunainah,1
-ADDHAHIRAH,western_union,Fahud,1
-ALBATINAHNORTH,western_union,Gadfan,1
-ALBATINAHNORTH,western_union,Sohar,21
-ADDHAHIRAH,western_union,Ibri,9
-ALBATINAHNORTH,western_union,Liwa,3
-MUSCAT,western_union,Liwa,1
-ALBATINAHNORTH,western_union,Falaj Al Qubail,6
-ALBURAIMI,western_union,Mahadha,1
-ADDHAHIRAH,western_union,Yanqul,1
-ASHSHARQIYAHSOUTH,western_union,Al Kamil,2
-MUSCAT,western_union,Al Khoudh,7
-ASHSHARQIYAHSOUTH,western_union,Wadi Al Tayin,1
-ASHSHARQIYAHNORTH,western_union,Sinaw,4
-ASHSHARQIYAHNORTH,western_union,Al Ghabbi,1
-ASHSHARQIYAHNORTH,western_union,Bidiyah,1
-ALBATINAHNORTH,western_union,Saham,6
-ADDAKHILIYAH,western_union,Adam,2
-ASHSHARQIYAHSOUTH,western_union,Sur,7
-ASHSHARQIYAHNORTH,western_union,Ibra,4
-ADDAKHILIYAH,western_union,Nizwa,6
-ALBATINAHNORTH,western_union,Bidiyah,1
-ADDAKHILIYAH,western_union,Firq,1
-ADDAKHILIYAH,western_union,Fahud,1
-ALBATINAHNORTH,western_union,Khabourah,1
-ADDAKHILIYAH,western_union,Niswa,1
-ADDAKHIYAH,western_union,Karsha,1
-ALBATINAHNORTH,western_union,Al Khaboura,1
-ADDAKHILIYAH,western_union,Karsha,2
-ADDAKHILIYAH,western_union,Al Hamra,1
-ASHSHARQIYAHNORTH,western_union,Mudhaibi,1
-ADDAKHILIYAH,western_union,Bahla,2
-MUSCAT,western_union,Sur,1
-ASHSHARQIYAHNORTH,western_union,Sanaw,1
-ADDAKHILIYAH,western_union,Samail,4
-ALBATINAHNORTH,western_union,Nakhal,1
-ALBATINAHSOUTH,western_union,Musannah,1
-ALBATINAHNORTH,western_union,Musannah,3
-MUSCAT,western_union,Quriyat,2
-ALBATINAHNORTH,western_union,Muladha,1
-ALBATINAHSOUTH,western_union,Tharmath,1
-ALBATINAHNORTH,western_union,Tharmad,1
-ALBATINAHSOUTH,western_union,Tharmad,1
-ALBATINAHNORTH,western_union,Suwaiq,3
-ALBATINAHNORTH,western_union,Al Suwaiq,2
-ALBATINAHNORTH,western_union,Rustaq,2
-MUSCAT,western_union,Rustaq,3
-ASHSHARQIYAHNORTH,western_union,Al Mudaybi,1
-ALBATINAHNORTH,western_union,Khadra,2
-ADDAKHILIYAH,western_union,Izki,3
-ALBATINAHSOUTH,western_union,Rustaq,1
-MUSCAT,western_union,Ruwi,9
-MUSCAT,western_union,Al Maabilah,4
-MUSCAT,western_union,Rusayl,1
-MUSCAT,western_union,Muscat Wadikabeer,1
-MUSCAT,western_union,Al Amarat,6
-MUSCAT,western_union,Wadi Hatat,1
-MUSCAT,western_union,Yitti,1
-MUSCAT,western_union,Yiti,1
-MUSCAT,western_union,Fanja Dhakaliya,1
-MUSANDAM,western_union,Barka,1
-ALBATINAHSOUTH,western_union,Wadi Al Mavil,1
-ADDAKHILIYAH,western_union,Bidbid,1
-ALBATINAHSOUTH,western_union,Barka,4
-ALBATINAHNORTH,western_union,Barka,8
-MUSCAT,western_union,Barka,2
-MUSCAT,western_union,Samail,1
-MUSCAT,western_union,Darsait,1
-MUSCAT,western_union,Ghala,7
-MUSCAT,western_union,Alkhoud,1
-MUSCAT,western_union,Mabela Sanaya,1
-ADDAKHILIYAH,western_union,Jifnain,2
-MUSCAT,western_union,Al Jafnayn,1
-ADDAKHILIYAH,western_union,Misfah,1
-MUSCAT,western_union,Qurum,1
-MUSCAT,western_union,Al Qurum,2
-MUSCAT,western_union,Al Hail,4
-MUSCAT,western_union,Bawshar,2
-MUSCAT,western_union,Al Mawaleh,2
-MUSCAT,western_union,Mawela,1
-MUSCAT,western_union,Amrath V,1
-MUSCAT,western_union,Al Ghubra Bhousher,1
-MUSCAT,western_union,Muttrah,2
-MUSCAT,western_union,Hamriyah,1
+ZU,western_union,Salalah,38
+ZU,western_union,Taqah,1
+ZU,western_union,Salalalah,1
+BS,western_union,Salalah,1
+ZA,western_union,Lekhwair,1
+WU,western_union,Haima,2
+WU,western_union,Al Amarat,1
+ZU,western_union,Marmul,1
+ZU,western_union,Salala,1
+ZU,western_union,Sanaya,1
+MA,western_union,Dhofar,1
+WU,western_union,Dhaher,1
+WU,western_union,Duqm,8
+ZU,western_union,Duqm,1
+MA,western_union,Duqm,1
+WU,western_union,Al Wusta,1
+SJ,western_union,Massirah,1
+WU,western_union,Mukhaizna,1
+MA,western_union,Seeb,21
+MA,western_union,Muscat,74
+MA,western_union,Azaiba,1
+MA,western_union,Alkhuwair,1
+MA,western_union,Al Khuwair,5
+MA,western_union,Ghubra,6
+MU,western_union,Khasab,3
+MA,western_union,Khasab,1
+MA,western_union,Misfah,4
+WU,western_union,Saih Rawl,1
+BU,western_union,Buraimi,7
+BU,western_union,Mahout,1
+MU,western_union,Dibba,1
+DA,western_union,Qarn Al Alam,1
+BU,western_union,Wadi Latham,2
+DA,western_union,Ibri,1
+SJ,western_union,Bani Bu Hassan,1
+MA,western_union,Jalan Bani Buali,1
+ZA,western_union,Dhank,1
+SJ,western_union,Jalan Buali,1
+SJ,western_union,Jalan Bani Bu Hassan,1
+SJ,western_union,Jalan Bani Buali,2
+BS,western_union,Shinas,2
+SJ,western_union,Al Ashkharah,1
+ZA,western_union,Sunainah,1
+ZA,western_union,Fahud,1
+BS,western_union,Gadfan,1
+BS,western_union,Sohar,21
+ZA,western_union,Ibri,9
+BS,western_union,Liwa,3
+MA,western_union,Liwa,1
+BS,western_union,Falaj Al Qubail,6
+BU,western_union,Mahadha,1
+ZA,western_union,Yanqul,1
+SJ,western_union,Al Kamil,2
+MA,western_union,Al Khoudh,7
+SJ,western_union,Wadi Al Tayin,1
+SS,western_union,Sinaw,4
+SS,western_union,Al Ghabbi,1
+SS,western_union,Bidiyah,1
+BS,western_union,Saham,6
+DA,western_union,Adam,2
+SJ,western_union,Sur,7
+SS,western_union,Ibra,4
+DA,western_union,Nizwa,6
+BS,western_union,Bidiyah,1
+DA,western_union,Firq,1
+DA,western_union,Fahud,1
+BS,western_union,Khabourah,1
+DA,western_union,Niswa,1
+DA,western_union,Karsha,3
+BS,western_union,Al Khaboura,1
+DA,western_union,Al Hamra,1
+SS,western_union,Mudhaibi,1
+DA,western_union,Bahla,2
+MA,western_union,Sur,1
+SS,western_union,Sanaw,1
+DA,western_union,Samail,4
+BS,western_union,Nakhal,1
+BJ,western_union,Musannah,1
+BS,western_union,Musannah,3
+MA,western_union,Quriyat,2
+BS,western_union,Muladha,1
+BJ,western_union,Tharmath,1
+BS,western_union,Tharmad,1
+BJ,western_union,Tharmad,1
+BS,western_union,Suwaiq,3
+BS,western_union,Al Suwaiq,2
+BS,western_union,Rustaq,2
+MA,western_union,Rustaq,3
+SS,western_union,Al Mudaybi,1
+BS,western_union,Khadra,2
+DA,western_union,Izki,3
+BJ,western_union,Rustaq,1
+MA,western_union,Ruwi,9
+MA,western_union,Al Maabilah,4
+MA,western_union,Rusayl,1
+MA,western_union,Muscat Wadikabeer,1
+MA,western_union,Al Amarat,6
+MA,western_union,Wadi Hatat,1
+MA,western_union,Yitti,1
+MA,western_union,Yiti,1
+MA,western_union,Fanja Dhakaliya,1
+MU,western_union,Barka,1
+BJ,western_union,Wadi Al Mavil,1
+DA,western_union,Bidbid,1
+BJ,western_union,Barka,4
+BS,western_union,Barka,8
+MA,western_union,Barka,2
+MA,western_union,Samail,1
+MA,western_union,Darsait,1
+MA,western_union,Ghala,7
+MA,western_union,Alkhoud,1
+MA,western_union,Mabela Sanaya,1
+DA,western_union,Jifnain,2
+MA,western_union,Al Jafnayn,1
+DA,western_union,Misfah,1
+MA,western_union,Qurum,1
+MA,western_union,Al Qurum,2
+MA,western_union,Al Hail,4
+MA,western_union,Bawshar,2
+MA,western_union,Al Mawaleh,2
+MA,western_union,Mawela,1
+MA,western_union,Amrath V,1
+MA,western_union,Al Ghubra Bhousher,1
+MA,western_union,Muttrah,2
+MA,western_union,Hamriyah,1

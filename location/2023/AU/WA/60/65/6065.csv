@@ -1,4 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25897114,aldi_sud_au,ALDI Wanneroo,,,Western Australia,,AU,+61 132534,https://store.aldi.com.au/wa/wanneroo/cnr-conlan-avenue-wanneroo-road,Mo 08:30-18:00; Tu-We 08:30-20:00; Th 08:30-21:00; Fr 08:30-20:00; Sa 08:30-17:00; Su 11:00-17:00,ALDI,Q41171672
+https://store.aldi.com.au/#25897211,aldi_sud_au,ALDI Madeley,,,Western Australia,,AU,+61 132534,https://store.aldi.com.au/wa/madeley/168-wanneroo-road,Mo 08:30-18:00; Tu-We 08:30-20:00; Th 08:30-21:00; Fr 08:30-20:00; Sa 08:30-17:00; Su 11:00-17:00,ALDI,Q41171672
 13625960,ally_fashion_au,Wanneroo ,,Wanneroo ,WA,,AU,+61 8 6404 4494,,,Ally Fashion,Q19870623
 62677517_UPL,australia_post_au,Drovers Market Place Parcel Locker,,WANNEROO,WA,,AU,,,24/7,Australia Post,Q1142936
 RED0000036,australia_post_au,,,WANNEROO,WA,,AU,,,,Australia Post,Q1142936
@@ -16,6 +18,8 @@ RED0018241,australia_post_au,,,DARCH,WA,,AU,,,,Australia Post,Q1142936
 RED0000060,australia_post_au,,,WANGARA,WA,,AU,,,,Australia Post,Q1142936
 609385_PO,australia_post_au,KINGSWAY LPO,,MADELEY,WA,,AU,+61 131318,,,Australia Post,Q1142936
 RED0000076,australia_post_au,,,MADELEY,WA,,AU,,,,Australia Post,Q1142936
+https://www.avis.com/en/locations/au/wa/wangara/j1d,avis,Avis Australia Wangara,,Wangara,Western Australia,,AU,+61 8 9409 8811,https://www.avis.com/en/locations/au/wa/wangara/j1d,Mo-Fr 07:30-17:00; Sa 07:30-11:00,Avis,Q791136
+https://www.avis.com/en/locations/au/wa/wangara/j4n,avis,Avis Australia Wangara,,Wangara,Western Australia,,AU,+61 8 9409 8811,https://www.avis.com/en/locations/au/wa/wangara/j4n,Mo-Fr 07:30-17:00; Sa 07:30-11:00,Avis,Q791136
 2868,bakers_delight,Bakers Delight Wanneroo,,Wanneroo,WA,,AU,+61 8 9306 4897,https://www.bakersdelight.com.au/bakery-locator/wanneroo/,Mo-Fr 08:00-18:30; Sa 08:00-17:00; Su 11:00-17:00,Bakers Delight,Q4849261
 2858,bakers_delight,Bakers Delight Kingsway,,Madeley,WA,,AU,+61 8 9309 4297,https://www.bakersdelight.com.au/bakery-locator/kingsway/,Mo-Fr 08:00-19:00; Sa 08:00-17:00; Su 11:00-17:00,Bakers Delight,Q4849261
 8796099051543,best_and_less_au,Broome,"Broome,15-17 Carnarvon St, Broome, Western Australia, 6065",Broome,WA,,AU,+61 8 9192 8569,https://www.bestandless.com.au/store/Broome,Mo-We 08:30-17:30; Th 09:00-17:30; Fr 08:30-17:30; Sa 08:30-17:00; Su 09:00-15:00,Best & Less,Q4896542
@@ -49,6 +53,7 @@ CT6821,chicken_treat_au,Wanneroo,,Wanneroo,WA,,AU,+61 8 9306 1223,https://www.ch
 661,house_au,House Wanneroo,,Wanneroo,WA,,AU,+61 8 6187 3305,https://www.house.com.au/stores/house-wanneroo,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,House,Q117921987
 3144,hungry_jacks,Wanneroo,,Wanneroo,WA,,AU,+61 8 9206 3194,,,Hungry Jack's,Q3036373
 3164,hungry_jacks,Wangara,,Wangara,WA,,AU,+61 8 6404 3746,,,Hungry Jack's,Q3036373
+3215,liberty_au,,,Tapping,Western Australia,,AU,,,Mo-Fr 09:00-17:00,Liberty Oil,Q106687078
 2752,liberty_au,,,Landsdale,WA,,AU,+61 8 6500 0219,,Mo-Fr 09:00-17:00,Liberty Oil,Q106687078
 9500536,mcdonalds_qstore,WANNEROO WA,,Wanneroo,WA,,AU,+61 8 9405 7433,,24/7,McDonald's,Q38076
 9500803,mcdonalds_qstore,LANDSDALE WA,,Landsdale,WA,,AU,+61 8 9409 8097,,24/7,McDonald's,Q38076
@@ -81,8 +86,12 @@ TCCAUS0383,the_coffee_club_au,TCC - Wanneroo Central,"Shop 42, Wanneroo Central,
 ,visa,,,WANNEROO,WA,,AU,,,,,
 ,visa,,,WANNEROO,WA,,AU,,,,,
 ,visa,,,LANDSDALE,WA,,AU,,,,,
+,visa,,,MADELEY,WESTERN AUSTRALIA,,AU,,,,,
 ,visa,,,MADELEY,WA,,AU,,,,,
+,visa,,,WANNEROO,WESTERN AUSTRALIA,,AU,,,,,
 ,visa,,,WANNEROO,WA,,AU,,,,,
+,visa,,,WANNEROO,WESTERN AUSTRALIA,,AU,,,,,
+,visa,,,WANNEROO,WESTERN AUSTRALIA,,AU,,,,,
 ,visa,,,WANGARA,WA,,AU,,,,,
 ,visa,,,ASHBY,WA,,AU,,,,,
 ,visa,,,WANGARA,WA,,AU,,,,,

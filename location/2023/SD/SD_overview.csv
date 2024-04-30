@@ -1,10 +1,10 @@
 State,Place Name,City,Establishments
 UNKNOWN,mercedes_benz,Khartoum,4
-NORTHKURDUFAN,mercedes_benz,El obeid,1
+KN,mercedes_benz,El obeid,1
 UNKNOWN,mercedes_benz,Omdurman,1
 UNKNOWN,mercedes_benz,Medani,1
 UNKNOWN,mercedes_benz,Port Sudan,1
-KHARTOUM,mercedes_benz,Khartoum North,1
+KH,mercedes_benz,Khartoum North,1
 UNKNOWN,moneygram,KHARTOUM,30
 UNKNOWN,moneygram,AL FASHIR,1
 UNKNOWN,moneygram,AL-GADARIF,1
@@ -26,38 +26,37 @@ UNKNOWN,moneygram,ALABIDIYA,1
 UNKNOWN,moneygram,RABAK,1
 UNKNOWN,moneygram,PORTSUDAN,1
 UNKNOWN,moneygram,DONGOLA,1
-NORTHERNDARFUR,visa,MBANDAKA,1
+NO,visa,MBANDAKA,1
 UNKNOWN,visa,KHARTOUM,4
-ALJAZIRAH,western_union,Madani,3
-NORTHDARFUR,western_union,Al Fashir,1
-NORTHKORDOFAN,western_union,El Fashir,1
-WESTDARFUR,western_union,Geneina,1
-NORTHKORDOFAN,western_union,Nyala,1
-SOUTHDARFUR,western_union,Nyala,1
-NORTHERN,western_union,Abri,1
-NORTHERN,western_union,Al Burgaig,1
-NORTHERN,western_union,Dongola,3
-NORTHERN,western_union,Wadi Halfa,1
-NORTHERN,western_union,Al Goled,1
-NORTHERN,western_union,Al Dabbah,1
-NORTHERN,western_union,Marawi,1
-KHARTOUM,western_union,El Daein,1
-KHARTOUM,western_union,Omdurman,17
-KHARTOUM,western_union,Khartoum,33
-BLUENILE,western_union,Ad Damazin,1
-KHARTOUM,western_union,Bahri,4
-KHARTOUM,western_union,Ammarat,1
-KHARTOUM,western_union,Al Amarat,1
-KHARTOUM,western_union,Khartoum North,7
-ALJAZIRAH,western_union,Al Hasaheisa,2
-RIVERNILE,western_union,Shendi,2
-BLUENILE,western_union,Sinjah,1
-WHITENILE,western_union,Kosti,4
-BLUENILE,western_union,Sennar,1
-REDSEA,western_union,Port Sudan,4
-RIVERNILE,western_union,Abu Hamed,1
-RIVERNILE,western_union,Atbara,3
-ALQADARIF,western_union,Al Qadarif,1
-ALGADARIF,western_union,Al Qadarif,1
+GZ,western_union,Madani,3
+DN,western_union,Al Fashir,1
+KN,western_union,El Fashir,1
+DW,western_union,Geneina,1
+KN,western_union,Nyala,1
+DS,western_union,Nyala,1
+NO,western_union,Abri,1
+NO,western_union,Al Burgaig,1
+NO,western_union,Dongola,3
+NO,western_union,Wadi Halfa,1
+NO,western_union,Al Goled,1
+NO,western_union,Al Dabbah,1
+NO,western_union,Marawi,1
+KH,western_union,El Daein,1
+KH,western_union,Omdurman,17
+KH,western_union,Khartoum,33
+NB,western_union,Ad Damazin,1
+KH,western_union,Bahri,4
+KH,western_union,Ammarat,1
+KH,western_union,Al Amarat,1
+KH,western_union,Khartoum North,7
+GZ,western_union,Al Hasaheisa,2
+NR,western_union,Shendi,2
+NB,western_union,Sinjah,1
+NW,western_union,Kosti,4
+NB,western_union,Sennar,1
+RS,western_union,Port Sudan,4
+NR,western_union,Abu Hamed,1
+NR,western_union,Atbara,3
+GD,western_union,Al Qadarif,2
 UNKNOWN,western_union,Al Qadarif,1
-KASSALA,western_union,Kassala,4
+KA,western_union,Kassala,4

@@ -1,32 +1,32 @@
 State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,7
 UNKNOWN,alstom,unknown,1
-TUNIS,audi,Ariana,1
-ALMUNASTIR,audi,M'saken,1
-TUNIS,audi,Ksar Said,1
-QABIS,audi,Gabes,1
-ARIANA,audi,Ariana,1
-BINARUS,audi,Ben Arous,1
-SUSAH,audi,Sousse,1
-SAFAQIS,audi,Sfax,1
-ZARZIS,avis,Zarzis,1
-TUNIS,avis,Tunis,1
+11,audi,Ariana,1
+52,audi,M'saken,1
+11,audi,Ksar Said,1
+81,audi,Gabes,1
+12,audi,Ariana,1
+13,audi,Ben Arous,1
+51,audi,Sousse,1
+61,audi,Sfax,1
+12,avis,Zarzis,1
+11,avis,Tunis,1
 CHERGUIAI,avis,Tunis,1
-TOZEUR,avis,Tozeur,1
-SFAX,avis,Sfax,1
-MAHDIA,avis,Mahdia,1
+72,avis,Tozeur,1
+61,avis,Sfax,1
+53,avis,Mahdia,1
 ZINELABIDINE,avis,Enfidha,1
-JERBA,avis,Jerba,1
+31,avis,Jerba,1
 HAMMAMET,avis,Hammamet,1
-MONASTIR,avis,Monastir,1
-BIZERTE,avis,Bizerte,1
-SOUSSE,avis,Sousse,1
+52,avis,Monastir,1
+23,avis,Bizerte,1
+51,avis,Sousse,1
 UNKNOWN,bmw_group,Le Kram,1
 UNKNOWN,bmw_group,Ariana Tunis,1
 UNKNOWN,bmw_group,Tunis,1
 UNKNOWN,bmw_group,Sousse,1
-TUNISIA,dan_john,Tunisi,1
-TUNIS,deloitte,unknown,1
+11,dan_john,Tunisi,1
+11,deloitte,unknown,1
 UNKNOWN,ernst_young,Tunis,1
 UNKNOWN,geox,SFAX CARREFOUR,1
 UNKNOWN,geox,SOUSSE,1
@@ -46,13 +46,13 @@ UNKNOWN,man_truck_and_bus,"Cite Olympique, Tunis",1
 UNKNOWN,man_truck_and_bus,Djerba,1
 UNKNOWN,marriott,Sousse,1
 UNKNOWN,marriott,Tunis,2
-ARIANA,mercedes_benz,Sabelet Ben Ammar,1
-BENAROUS,mercedes_benz,Ez Zahra,1
+12,mercedes_benz,Sabelet Ben Ammar,1
+13,mercedes_benz,Ez Zahra,1
 ,mercedes_benz,Nabeul,1
-SFAX,mercedes_benz,Sfax,2
-MEDENINE,mercedes_benz,Djerba ,1
-GABÈS,mercedes_benz,Gabes,1
-TUNIS,mercedes_benz,La Charguia-Tunis,1
+61,mercedes_benz,Sfax,2
+82,mercedes_benz,Djerba ,1
+81,mercedes_benz,Gabes,1
+11,mercedes_benz,La Charguia-Tunis,1
 UNKNOWN,moneygram,JENDOUBA,12
 UNKNOWN,moneygram,KASSERINE,9
 UNKNOWN,moneygram,MEDENINE,10
@@ -1086,129 +1086,129 @@ UNKNOWN,moneygram,CITE ELKHADRA,1
 UNKNOWN,ovs,Tunisi,2
 UNKNOWN,ovs,Sfax,1
 UNKNOWN,petit_bateau,La Marsa,1
-MANOUBA,shell,Tebourba,1
-MANOUBA,shell,Bejaoua,1
-MANOUBA,shell,Oued Ellil,1
-MANOUBA,shell,Manouba,1
-TUNIS,shell,Tunis,9
-MANOUBA,shell,Denden,1
-MANOUBA,shell,Ksar Said,1
-ARIANA,shell,Monastir,1
-TUNIS,shell,Sejoumi,1
-TUNIS,shell,Sidi Hassine,1
-TUNIS,shell,Kabaria,1
-ARIANA,shell,Tunis,1
-TUNIS,shell,El Hadika,1
-TUNIS,shell,Ezzouhour,1
-ARIANA,shell,Ennasr,1
-BIZERTE,shell,Mateur Sud,1
-BIZERTE,shell,mateur,1
-BEJA,shell,mejez ek bab,1
-TUNIS,shell,El Omrane,1
-TUNIS,shell,Ariana,1
-ARIANA,shell,Ariana,3
-BENAROUS,shell,Mohamedia,1
-BENAROUS,shell,Fouchana,1
-ARIANA,shell,Raoued,1
-BENAROUS,shell,Mghira,1
-TUNIS,shell,Jbel Jelloud,1
-TUNIS,shell,JEBEL JELOUD,1
-BENAROUS,shell,Megrine,1
-ARIANA,shell,La Soukra,1
-BENAROUS,shell,SORTIE SUD,1
-BIZERTE,shell,Menzel Bourguiba,1
-BENAROUS,shell,Ezzahra,2
-BENAROUS,shell,Cite Sportive,1
-BIZERTE,shell,Tinja,1
-BIZERTE,shell,Ghezala,1
-TUNIS,shell,Marsa,1
-BIZERTE,shell,Menzel Jemil,2
-BIZERTE,shell,Bizerte,2
-ZAGHOUAN,shell,El Fahs,1
-KAIROUAN,shell,Sbikha,1
-KAIROUAN,shell,Kairouan,5
-KAIROUAN,shell,Chebika,1
-SOUSSE,shell,Enfidha,1
-SOUSSE,shell,Sidi Khelifa,1
-SOUSSE,shell,Akouda,2
-SOUSSE,shell,Sousse,7
-KAIROUAN,shell,El Ala,1
-ZAGHOUAN,shell,Zaghouan,2
-SOUSSE,shell,Nabeul,1
-SOUSSE,shell,Messaadine,1
-SOUSSE,shell,Beni Rabiaa,1
-SILIANA,shell,Bouarada,1
-KAIROUAN,shell,bouhajla,1
-SILIANA,shell,Siliana,1
-SILIANA,shell,Kesra,1
-NABEUL,shell,Korba,2
-MONASTIR,shell,Monastir,2
-NABEUL,shell,Bareket Essahel,1
-SILIANA,shell,Laaroussa,1
-MONASTIR,shell,Menzal Harb,1
-NABEUL,shell,Hammamet,1
-MONASTIR,shell,Menzel Nour,1
-MONASTIR,shell,Jemmal,1
-SILIANA,shell,Makthar,1
-MONASTIR,shell,Zeramdine,1
-SILIANA,shell,Lakhouet,1
-MAHDIA,shell,Chorbane,1
-NABEUL,shell,Grombalia,1
-BENAROUS,shell,Mornag,1
-SFAX,shell,Mahres,1
-SFAX,shell,Sfax,12
-SFAX,shell,Bir Ali,1
-SFAX,shell,sfax,1
-SFAX,shell,SAKIET EZZIT,1
-SFAX,shell,El Hencha,1
-GABES,shell,Ghannouch,1
-GABES,shell,Gabes Ville,1
-SFAX,shell,Bousmir,1
-MEDENINE,shell,Jerba Houmt Souk,1
-GABES,shell,Teboulbou,1
-JERBA,shell,Jerba,1
-MEDENINE,shell,Jerba Midoun,1
-GABES,shell,El Hamma,1
-MAHDIA,shell,Mahdia,2
-SIDIBOUZID,shell,Lessouda,1
-SIDIBOUZID,shell,Sidi Bouzid,1
-MEDENINE,shell,Zarzis,1
-MEDENINE,shell,Medenine,2
-MONASTIR,shell,Ksar Helal,1
-MONASTIR,shell,Teboulba,1
-MONASTIR,shell,Sayada,1
-MONASTIR,shell,Banene,1
-NABEUL,shell,Kelibia,1
-NABEUL,shell,Menzel Temime,1
-NABEUL,shell,Dar Allouche,1
-NABEUL,shell,Beni Khalled,1
-NABEUL,shell,Dar Chaabane,1
-NABEUL,shell,Nabeul,3
-NABEUL,shell,SOLIMAN,2
-BENAROUS,shell,Hammam Lif,1
-TUNIS,shell,Le Kram,1
-BENAROUS,shell,Boumhel,1
-LEKEF,shell,Le Kef,2
-LEKEF,shell,Dahmani,1
-LEKEF,shell,Lessouda,1
-JENDOUBA,shell,Jendouba,1
-JENDOUBA,shell,Ghardimaou,1
-JENDOUBA,shell,Bousalem,1
-BEJA,shell,Teboursouk,1
-BEJA,shell,Beja,3
-BEJA,shell,amdoun,1
-BEJA,shell,Testour,1
-KASSERINE,shell,Sbiba,1
-JENDOUBA,shell,Tabarka,1
-BEJA,shell,Nefza,1
-KASSERINE,shell,Sbeitla,1
-KASSERINE,shell,Kasserine,1
-SIDIBOUZID,shell,Jelma,1
-SIDIBOUZID,shell,Bir El Hfey,1
-TOZEUR,shell,Tozeur,1
-GAFSA,shell,Gafsa,2
-TATAOUINE,shell,Tataouine,1
-BIZERTE,shell,Ras Jebel,1
+14,shell,Tebourba,1
+14,shell,Bejaoua,1
+14,shell,Oued Ellil,1
+14,shell,Manouba,1
+11,shell,Tunis,9
+14,shell,Denden,1
+14,shell,Ksar Said,1
+12,shell,Monastir,1
+11,shell,Sejoumi,1
+11,shell,Sidi Hassine,1
+11,shell,Kabaria,1
+12,shell,Tunis,1
+11,shell,El Hadika,1
+11,shell,Ezzouhour,1
+12,shell,Ennasr,1
+23,shell,Mateur Sud,1
+23,shell,mateur,1
+31,shell,mejez ek bab,1
+11,shell,El Omrane,1
+11,shell,Ariana,1
+12,shell,Ariana,3
+13,shell,Mohamedia,1
+13,shell,Fouchana,1
+12,shell,Raoued,1
+13,shell,Mghira,1
+11,shell,Jbel Jelloud,1
+11,shell,JEBEL JELOUD,1
+13,shell,Megrine,1
+12,shell,La Soukra,1
+13,shell,SORTIE SUD,1
+23,shell,Menzel Bourguiba,1
+13,shell,Ezzahra,2
+13,shell,Cite Sportive,1
+23,shell,Tinja,1
+23,shell,Ghezala,1
+11,shell,Marsa,1
+23,shell,Menzel Jemil,2
+23,shell,Bizerte,2
+22,shell,El Fahs,1
+41,shell,Sbikha,1
+41,shell,Kairouan,5
+41,shell,Chebika,1
+51,shell,Enfidha,1
+51,shell,Sidi Khelifa,1
+51,shell,Akouda,2
+51,shell,Sousse,7
+41,shell,El Ala,1
+22,shell,Zaghouan,2
+51,shell,Nabeul,1
+51,shell,Messaadine,1
+51,shell,Beni Rabiaa,1
+34,shell,Bouarada,1
+41,shell,bouhajla,1
+34,shell,Siliana,1
+34,shell,Kesra,1
+21,shell,Korba,2
+52,shell,Monastir,2
+21,shell,Bareket Essahel,1
+34,shell,Laaroussa,1
+52,shell,Menzal Harb,1
+21,shell,Hammamet,1
+52,shell,Menzel Nour,1
+52,shell,Jemmal,1
+34,shell,Makthar,1
+52,shell,Zeramdine,1
+34,shell,Lakhouet,1
+53,shell,Chorbane,1
+21,shell,Grombalia,1
+13,shell,Mornag,1
+61,shell,Mahres,1
+61,shell,Sfax,12
+61,shell,Bir Ali,1
+61,shell,sfax,1
+61,shell,SAKIET EZZIT,1
+61,shell,El Hencha,1
+81,shell,Ghannouch,1
+81,shell,Gabes Ville,1
+61,shell,Bousmir,1
+82,shell,Jerba Houmt Souk,1
+81,shell,Teboulbou,1
+31,shell,Jerba,1
+82,shell,Jerba Midoun,1
+81,shell,El Hamma,1
+53,shell,Mahdia,2
+43,shell,Lessouda,1
+43,shell,Sidi Bouzid,1
+82,shell,Zarzis,1
+82,shell,Medenine,2
+52,shell,Ksar Helal,1
+52,shell,Teboulba,1
+52,shell,Sayada,1
+52,shell,Banene,1
+21,shell,Kelibia,1
+21,shell,Menzel Temime,1
+21,shell,Dar Allouche,1
+21,shell,Beni Khalled,1
+21,shell,Dar Chaabane,1
+21,shell,Nabeul,3
+21,shell,SOLIMAN,2
+13,shell,Hammam Lif,1
+11,shell,Le Kram,1
+13,shell,Boumhel,1
+33,shell,Le Kef,2
+33,shell,Dahmani,1
+33,shell,Lessouda,1
+32,shell,Jendouba,1
+32,shell,Ghardimaou,1
+32,shell,Bousalem,1
+31,shell,Teboursouk,1
+31,shell,Beja,3
+31,shell,amdoun,1
+31,shell,Testour,1
+42,shell,Sbiba,1
+32,shell,Tabarka,1
+31,shell,Nefza,1
+42,shell,Sbeitla,1
+42,shell,Kasserine,1
+43,shell,Jelma,1
+43,shell,Bir El Hfey,1
+72,shell,Tozeur,1
+71,shell,Gafsa,2
+83,shell,Tataouine,1
+23,shell,Ras Jebel,1
 1,skoda,unknown,1
 0,skoda,unknown,3
 UNKNOWN,tommy_hilfiger,Tunis,1
@@ -1344,19 +1344,19 @@ UNKNOWN,totalenergies,RAOUED,1
 UNKNOWN,totalenergies,KEF,1
 UNKNOWN,totalenergies,TARHOUNA,1
 UNKNOWN,totalenergies,Zarzouna,1
-SOUSSE,visa,SOUSSE KANTAOUI,1
+51,visa,SOUSSE KANTAOUI,1
 UNKNOWN,visa,TATAOUINE,5
-TATAOUINE,visa,TATAOUINE,1
+83,visa,TATAOUINE,1
 UNKNOWN,visa,GHOMRASSEN,1
 UNKNOWN,visa,KEBILI,3
 UNKNOWN,visa,DOUZ,1
 UNKNOWN,visa,TOZEUR,8
 UNKNOWN,visa,unknown,37
 UNKNOWN,visa,E MEDENINE,1
-MEDENINE,visa,MEDENINE,1
+82,visa,MEDENINE,1
 UNKNOWN,visa,NAFTA,1
 UNKNOWN,visa,NEFTA,1
-KEBILI,visa,MORNAG,1
+73,visa,MORNAG,1
 UNKNOWN,visa,K?BILI,1
 UNKNOWN,visa,BEN GUERDENE,1
 UNKNOWN,visa,BEN GUERDANE,1
@@ -1367,7 +1367,7 @@ UNKNOWN,visa,MEDNINI,1
 UNKNOWN,visa,JERBA HOUMTSOUK,22
 UNKNOWN,visa,MARETH,1
 UNKNOWN,visa,GABES,13
-GABES,visa,GABES,3
+81,visa,GABES,3
 UNKNOWN,visa,ZARZIS,8
 UNKNOWN,visa,JERBA EL KANTARA,1
 UNKNOWN,visa,EL HAMMA,1
@@ -1385,37 +1385,37 @@ UNKNOWN,visa,MIDOUN,8
 UNKNOWN,visa,JERBA,11
 UNKNOWN,visa,MIDOUNE CENTER,1
 UNKNOWN,visa,JERBA MIDOUN,1
-MEDNINE,visa,JERBA,1
+82,visa,JERBA,1
 UNKNOWN,visa,HOUMT SOUK,1
 UNKNOWN,visa,MOULARES,1
-MEDNINE,visa,DJERBA,1
+82,visa,DJERBA,1
 UNKNOWN,visa,DJERBA,1
 UNKNOWN,visa,JERBA HOUMET SOUK,1
-SIDIBOUZID,visa,REGUEB,1
+43,visa,REGUEB,1
 UNKNOWN,visa,MAHRES,3
 UNKNOWN,visa,SFAX,38
-SFAX,visa,SFAX,8
-SFAX,visa,unknown,1
+61,visa,SFAX,8
+61,visa,unknown,1
 UNKNOWN,visa,SFAX MEDINA,7
 UNKNOWN,visa,SFAX NORD 45,2
 UNKNOWN,visa,BIR ALI BEN KHLIFA,1
 UNKNOWN,visa,MERKEZ CHIHIYA,1
-SFAX,visa,SAKIET EDDAYER,1
+61,visa,SAKIET EDDAYER,1
 UNKNOWN,visa,SIDI ALI BEN AOUN,1
 UNKNOWN,visa,B.ALI B.KHALIFA,1
 UNKNOWN,visa,AGAREB,1
 UNKNOWN,visa,CIT? EZZOUHOUR 2,1
 UNKNOWN,visa,KASSERINE,6
-KASSERINE,visa,unknown,1
-SFAX,visa,SFAX MEDINA,1
+42,visa,unknown,1
+61,visa,SFAX MEDINA,1
 UNKNOWN,visa,SIDI BOUZID,5
 UNKNOWN,visa,SISI BOUZID,1
-SIDIBOUZID,visa,SIDI BOUZID,1
+43,visa,SIDI BOUZID,1
 UNKNOWN,visa,KERKENNAH,1
 UNKNOWN,visa,CIT? EL KHADHRA,1
 UNKNOWN,visa,SIDI BOU ZID,1
 UNKNOWN,visa,SFAX BAB BAHR,10
-SFAX,visa,SFAX BAB BAHR,1
+61,visa,SFAX BAB BAHR,1
 UNKNOWN,visa,SFAX EL MEDINA,2
 UNKNOWN,visa,SFAX HACHED,1
 UNKNOWN,visa,SFAX MENZEL CHAKER,1
@@ -1444,7 +1444,7 @@ UNKNOWN,visa,SFAX CHIHIA,1
 UNKNOWN,visa,SFAX TENIOUR,1
 UNKNOWN,visa,GREMDA,1
 UNKNOWN,visa,SFAX EL BOUSTEN,1
-SFAX,visa,SALTINA,1
+61,visa,SALTINA,1
 UNKNOWN,visa,SFAX PORT,1
 UNKNOWN,visa,TYNA EL JADIDA,1
 UNKNOWN,visa,RTE AFRANE SFAX,1
@@ -1452,52 +1452,52 @@ UNKNOWN,visa,SAKIET EDDAIER,3
 UNKNOWN,visa,SFAX SALTANIA,1
 UNKNOWN,visa,SAKIET EZZIT,2
 UNKNOWN,visa,MENZEL CHAKER,2
-MEHDIA,visa,EL JEM,1
+53,visa,EL JEM,1
 UNKNOWN,visa,JEBENIANA,1
 UNKNOWN,visa,EL HENCHA,1
 UNKNOWN,visa,BOUHAJLA,1
 UNKNOWN,visa,MAHDIA,11
 UNKNOWN,visa,EL JEM,1
-SOUSSE,visa,SOUASSI,1
+51,visa,SOUASSI,1
 UNKNOWN,visa,JAMMEL,1
 UNKNOWN,visa,TEBOULBA,5
 UNKNOWN,visa,DJERISSA,1
-SOUSSE,visa,OUERDANINE,1
-MAHDIA,visa,CHEBBA,1
+51,visa,OUERDANINE,1
+53,visa,CHEBBA,1
 UNKNOWN,visa,CITE EZZOUHOUR,1
-MONASTIR,visa,TEBOULBA,1
+52,visa,TEBOULBA,1
 UNKNOWN,visa,MSEKEN,1
 UNKNOWN,visa,KSIBET MEDIOUNI,2
-LEKEF,visa,TEJEROUINE,1
+33,visa,TEJEROUINE,1
 UNKNOWN,visa,MONASTIR,24
-MONASTIR,visa,MONASTIR,2
-SOUSSE,visa,SOUSSE MEDINA,1
-SOUSSE,visa,SOUSSE,5
-SOUSSE,visa,KALAAKEBIRA,1
-SOUSSE,visa,KANTAOUI(EL),1
+52,visa,MONASTIR,2
+51,visa,SOUSSE MEDINA,1
+51,visa,SOUSSE,5
+51,visa,KALAAKEBIRA,1
+51,visa,KANTAOUI(EL),1
 UNKNOWN,visa,KSOUR ESSAF,1
 UNKNOWN,visa,KSOUR ESSEF,1
-MAHDIA,visa,KSOUR ESSEF,1
+53,visa,KSOUR ESSEF,1
 UNKNOWN,visa,KAIROUAN,9
 UNKNOWN,visa,REJICHE,1
 UNKNOWN,visa,OUESLATIA,1
 UNKNOWN,visa,KEF,5
-MAHDIA,visa,MAHDIA,1
+53,visa,MAHDIA,1
 UNKNOWN,visa,DAHMANI,1
 UNKNOWN,visa,JEMMAL,2
 UNKNOWN,visa,JEMMEL,2
 UNKNOWN,visa,MOKNINE,2
-SOUSSE,visa,KSAR HELAL,1
+51,visa,KSAR HELAL,1
 UNKNOWN,visa,KSAR HELLAL,3
 UNKNOWN,visa,M'SAKEN,3
 UNKNOWN,visa,MSAKEN,2
 UNKNOWN,visa,BEKALTA,1
 UNKNOWN,visa,SOUSSE,39
-MONASTIR,visa,KSAR HELLAL,1
+52,visa,KSAR HELLAL,1
 UNKNOWN,visa,MSAKEN ELKEBLIA,1
 UNKNOWN,visa,LE KEF,3
 UNKNOWN,visa,KSAR HELAL,1
-MONASTIR,visa,SAYADA,1
+52,visa,SAYADA,1
 UNKNOWN,visa,MANAR,1
 UNKNOWN,visa,SAYADA,1
 UNKNOWN,visa,BEMBLA,1
@@ -1516,8 +1516,8 @@ UNKNOWN,visa,SOUSSE MAAROUF,1
 UNKNOWN,visa,SOUSSE 7 NOV,1
 UNKNOWN,visa,LA MARSA,9
 UNKNOWN,visa,SOUSSE KHEZAMA,3
-SOUSSE,visa,SOUSSE KHEZAMA,2
-SAHEL1,visa,MONASTIR,1
+51,visa,SOUSSE KHEZAMA,2
+21,visa,MONASTIR,1
 UNKNOWN,visa,SOUSSE BOUHSINA,1
 UNKNOWN,visa,SOUSSE MEDINA,3
 UNKNOWN,visa,SOUSSE BAB J?DID,1
@@ -1528,10 +1528,10 @@ UNKNOWN,visa,SOUSSE NEJMA,1
 UNKNOWN,visa,SOUSSE PERLE,1
 UNKNOWN,visa,KALAA EL KEBIRA,1
 UNKNOWN,visa,KALAA KEBIRA,1
-SOUSSE,visa,AKOUDA,1
+51,visa,AKOUDA,1
 UNKNOWN,visa,HAMMAM SOUSSE,2
 UNKNOWN,visa,AKOUDA,2
-SOUSSE,visa,KANTAOUI (EL),1
+51,visa,KANTAOUI (EL),1
 UNKNOWN,visa,SOUSSE RIADH,1
 UNKNOWN,visa,KANTAOUI (EL),1
 UNKNOWN,visa,SOUSSE KANTAOUI,1
@@ -1540,28 +1540,28 @@ UNKNOWN,visa,HERGLA,1
 UNKNOWN,visa,ENFIDHA,4
 UNKNOWN,visa,ENNIFIDHA,1
 UNKNOWN,visa,JENDOUBA,8
-SOUSSE,visa,ENFIDHA,1
+51,visa,ENFIDHA,1
 UNKNOWN,visa,BEJA,9
 UNKNOWN,visa,EL FAHS,3
 UNKNOWN,visa,HAMMAMET,24
 UNKNOWN,visa,ZAGHOUAN,5
 UNKNOWN,visa,BOUSALEM,2
-JENDOUBA,visa,BOUSSALEM,1
+32,visa,BOUSSALEM,1
 UNKNOWN,visa,BOUFICHA,1
-BEJA,visa,TESTOUR,1
-NABEUL,visa,GROMBALIA,1
-ZAGHOUAN,visa,ZAGHOUAN,1
+31,visa,TESTOUR,1
+21,visa,GROMBALIA,1
+22,visa,ZAGHOUAN,1
 UNKNOWN,visa,ZAGHOUANE,1
 UNKNOWN,visa,ZAGHOUEN,1
 UNKNOWN,visa,TESTOUR,1
 UNKNOWN,visa,BEN AROUS,24
-BENAROUS,visa,MEGRINE,1
-TUNIS,visa,TUNIS,32
+13,visa,MEGRINE,1
+11,visa,TUNIS,32
 UNKNOWN,visa,TUNIS,114
 UNKNOWN,visa,BIR MCHERGUA,1
 UNKNOWN,visa,CITE ELKHADHRA,1
 UNKNOWN,visa,BERGES DU LAC,3
-TUNIS,visa,EL BOUHAIRA,1
+11,visa,EL BOUHAIRA,1
 UNKNOWN,visa,BEJ?,1
 UNKNOWN,visa,YASMINE HAMMAMET,1
 UNKNOWN,visa,BAREKET ESSAHEL,1
@@ -1570,11 +1570,11 @@ UNKNOWN,visa,BARRAKET ESSAHEL,1
 UNKNOWN,visa,NABEUL,26
 UNKNOWN,visa,MEDJEZ EL BAB,1
 UNKNOWN,visa,MDJEZ EL BAB,1
-BEJA,visa,MEDJEZ EL BAB,1
+31,visa,MEDJEZ EL BAB,1
 UNKNOWN,visa,MARSA,1
-TUNIS,visa,MARSA,2
-MANNOUBA,visa,MANNOUBA,1
-NABEUL,visa,NABEUL,2
+11,visa,MARSA,2
+14,visa,MANNOUBA,1
+21,visa,NABEUL,2
 UNKNOWN,visa,DAR CHAABANE-F,1
 UNKNOWN,visa,DAR CHAABENE,2
 UNKNOWN,visa,DAR CHAABANE EL FEHRI,1
@@ -1583,39 +1583,39 @@ UNKNOWN,visa,BENI KHIAR,1
 UNKNOWN,visa,TABARKA,3
 UNKNOWN,visa,BOUARGOUB,1
 UNKNOWN,visa,YASMINETTE (EL),1
-TUNIS,visa,BARDO,2
+11,visa,BARDO,2
 UNKNOWN,visa,BARDO,9
 UNKNOWN,visa,GROMBALIA,6
-BENAROUS,visa,MHAMDIA,1
+13,visa,MHAMDIA,1
 UNKNOWN,visa,FOUCHANA,3
 UNKNOWN,visa,M'GHIRA,1
 UNKNOWN,visa,MORNAG,1
-TUNIS,visa,MORNAG,1
-MANOUBA,visa,MORNAGUIA,1
+11,visa,MORNAG,1
+14,visa,MORNAGUIA,1
 UNKNOWN,visa,EL MOUROUJ,2
 UNKNOWN,visa,EL MOUROUJ 1,2
 UNKNOWN,visa,SIDI HASSINE,1
 UNKNOWN,visa,KORBA,5
-BEJA,visa,TEBOURBA,1
+31,visa,TEBOURBA,1
 UNKNOWN,visa,TUNIS CARTHAGE,2
-NABEUL,visa,BENU KHALED,1
+21,visa,BENU KHALED,1
 UNKNOWN,visa,BENI KHALLED,2
 UNKNOWN,visa,BENI KHALED,1
 UNKNOWN,visa,BOUHHEL,1
 UNKNOWN,visa,BOU MHEL,1
-TUNIS,visa,unknown,1
+11,visa,unknown,1
 UNKNOWN,visa,EL HRAIRIA,1
 UNKNOWN,visa,HRAYRIA,1
-BENAROUS,visa,YASMINET,1
-BENAROUS,visa,BOUMHEL,1
-NABEUL,visa,BORJ CEDRIA,1
-BENAROUS,visa,NOUVELLE MEDINA,1
-BENAROUS,visa,BEN AROUS SUD,1
+13,visa,YASMINET,1
+13,visa,BOUMHEL,1
+21,visa,BORJ CEDRIA,1
+13,visa,NOUVELLE MEDINA,1
+13,visa,BEN AROUS SUD,1
 UNKNOWN,visa,NOUVELLE MEDINA,1
 UNKNOWN,visa,HAMMAM-LIF,5
 UNKNOWN,visa,HAMMAM LIF,2
-BENAROUS,visa,BEN AROUS,1
-BENAROUS,visa,HAMMAM LIF,1
+13,visa,BEN AROUS,1
+13,visa,HAMMAM LIF,1
 UNKNOWN,visa,DEN-DEN KHAZNDR,1
 UNKNOWN,visa,DEN DEN,2
 UNKNOWN,visa,SOLIMAN,2
@@ -1624,12 +1624,12 @@ UNKNOWN,visa,EZZAHRA,4
 UNKNOWN,visa,EZZAHROUNI,1
 UNKNOWN,visa,OUARDIA,2
 UNKNOWN,visa,MANNOUBA,2
-NABEUL,visa,MENZEL BOU ZELF,1
+21,visa,MENZEL BOU ZELF,1
 UNKNOWN,visa,MEGRINE,7
 UNKNOWN,visa,MANOUBA,8
 UNKNOWN,visa,MONTFLEURY,1
 UNKNOWN,visa,MENZEL BOUZELFA,2
-TUNIS,visa,DENDEN,1
+11,visa,DENDEN,1
 UNKNOWN,visa,MEGRINE CHAKER,1
 UNKNOWN,visa,RADES,2
 UNKNOWN,visa,BAB EL JAZIRA,1
@@ -1640,7 +1640,7 @@ UNKNOWN,visa,ESSADIKIA,1
 UNKNOWN,visa,AV DE LONDRES,1
 UNKNOWN,visa,LA RABTA,1
 UNKNOWN,visa,BAB SOUIKA,4
-ARIANA,visa,ARIANA,2
+12,visa,ARIANA,2
 UNKNOWN,visa,RAD?S,1
 UNKNOWN,visa,OUED ELLIL,3
 UNKNOWN,visa,TUNIS BELVEDERE,6
@@ -1665,30 +1665,30 @@ UNKNOWN,visa,BOURGUIBA,1
 UNKNOWN,visa,DOUAR HICHER,2
 UNKNOWN,visa,EL OMRANE,1
 UNKNOWN,visa,CITE ETTADHAMEN,2
-TUNIS,visa,IBN KHALDOUN,1
+11,visa,IBN KHALDOUN,1
 UNKNOWN,visa,MONTPLAISIR,1
 UNKNOWN,visa,CITE I.KHALDOUN,1
 UNKNOWN,visa,PASTEUR,1
 UNKNOWN,visa,ETTADHAMEN,1
 UNKNOWN,visa,MANAR (EL),1
-TUNIS,visa,EL MANAR,1
-BENAROUS,visa,EZZAHRA,1
+11,visa,EL MANAR,1
+13,visa,EZZAHRA,1
 UNKNOWN,visa,EL MENZAH,9
 UNKNOWN,visa,CITE EL KHADHRA,1
-ARIANA,visa,EL MANAR,1
-ARIANA,visa,MANAR (EL),1
+12,visa,EL MANAR,1
+12,visa,MANAR (EL),1
 UNKNOWN,visa,MNIHLA,2
 UNKNOWN,visa,EL MENZAH I,1
 UNKNOWN,visa,LES BERGES DU LAC,3
 UNKNOWN,visa,EL MANAR III,1
 UNKNOWN,visa,EL MENZAH IV,1
 UNKNOWN,visa,MENZAH 9,1
-TUNIS,visa,MENZAH 6,1
+11,visa,MENZAH 6,1
 UNKNOWN,visa,EL MENZAH 5,1
-TUNIS,visa,LA GOULETTE,1
+11,visa,LA GOULETTE,1
 UNKNOWN,visa,CIT? ENNASR II,1
 UNKNOWN,visa,ENNASR II,1
-TUNIS,visa,TUNIS R P,1
+11,visa,TUNIS R P,1
 UNKNOWN,visa,CENTRE URBAIN NORD,1
 UNKNOWN,visa,CITE ENNASER1,1
 UNKNOWN,visa,CITE ENNASR,1
@@ -1696,9 +1696,9 @@ UNKNOWN,visa,ENNASR I,2
 UNKNOWN,visa,MENZEH 8,1
 UNKNOWN,visa,ENNASR,3
 UNKNOWN,visa,CHARGUIA,2
-TUNIS,visa,CHARGUIA,1
+11,visa,CHARGUIA,1
 UNKNOWN,visa,NOUVELLE ARIANA,2
-TUNIS,visa,KRAM,1
+11,visa,KRAM,1
 UNKNOWN,visa,LA GOULETTE,1
 UNKNOWN,visa,LE KRAM,5
 UNKNOWN,visa,EL AOUINA,1
@@ -1707,7 +1707,7 @@ UNKNOWN,visa,SOUKRA,5
 UNKNOWN,visa,BORJ LOUZIR,1
 UNKNOWN,visa,KRAM,2
 UNKNOWN,visa,CITE MEHIRI,1
-TUNIS,visa,CARTHAGE VILLE,1
+11,visa,CARTHAGE VILLE,1
 UNKNOWN,visa,LA SOUKRA,1
 UNKNOWN,visa,DAR FADHAL,1
 UNKNOWN,visa,CITE LA GAZELLE,1
@@ -1719,383 +1719,374 @@ UNKNOWN,visa,CARTHAGE DERMECH,1
 UNKNOWN,visa,SIDI BOU SA?D,1
 UNKNOWN,visa,RAOUED,1
 UNKNOWN,visa,RAOUAD,1
-TUNIS,visa,LA MARSA,2
+11,visa,LA MARSA,2
 UNKNOWN,visa,MATEUR,3
 UNKNOWN,visa,BIZERTE,13
-BIZERTE,visa,MATEUR,2
+23,visa,MATEUR,2
 UNKNOWN,visa,MARSA PLAGE,1
-TUNIS,visa,GAMMARTH,1
+11,visa,GAMMARTH,1
 UNKNOWN,visa,MENZEL TEMIME,5
 UNKNOWN,visa,MZL TEMIME,1
-BIZERTE,visa,UTIQUE,1
+23,visa,UTIQUE,1
 UNKNOWN,visa,MENZEL BOURGUIB,1
 UNKNOWN,visa,MENZEL BOURGUIBA,5
 UNKNOWN,visa,KELIBIA,5
-KELIBIA,visa,KELIBIA,1
-BIZERTE,visa,ALIA,1
+73,visa,KELIBIA,1
+23,visa,ALIA,1
 UNKNOWN,visa,MENZEL JEMIL,2
 UNKNOWN,visa,BIZERTE ENNOURI,2
 UNKNOWN,visa,PONT DE BIZERTE,1
 UNKNOWN,visa,RAS DJEBEL,1
-BIZERTE,visa,BIZERTE,1
-BIZERTE,visa,RAS JEBEL,1
-BIZERTE,western_union,Bizerte,40
-KASSERINE,western_union,Kasserine,35
+23,visa,BIZERTE,1
+23,visa,RAS JEBEL,1
+23,western_union,Bizerte,40
+42,western_union,Kasserine,37
 KEF,western_union,Kalaat Senan,1
 KEF,western_union,Le Kef,11
 KEF,western_union,Kef,14
-KASSERINE,western_union,Bouchebka,1
-SOUSSE,western_union,Kantaoui,2
-BENAROUS,western_union,Ben Arous,33
-BENAROUS,western_union,Mohamadia,2
-SOUSSE,western_union,Sousse Erriadh,1
-SOUSSE,western_union,Sousse,38
-SOUSSE,western_union,Hammam Sousse,3
-SOUSSE,western_union,Hamman Sousse,1
-SOUSSE,western_union,Susah,30
-SOUSSE,western_union,Sousse Sahloul,1
-BEJA,western_union,Bajah,24
-ZAGHOUAN,western_union,Zaghouan,19
+42,western_union,Bouchebka,1
+51,western_union,Kantaoui,2
+13,western_union,Ben Arous,33
+13,western_union,Mohamadia,2
+51,western_union,Sousse Erriadh,1
+51,western_union,Sousse,38
+51,western_union,Hammam Sousse,4
+51,western_union,Hamman Sousse,1
+51,western_union,Susah,30
+51,western_union,Sousse Sahloul,1
+31,western_union,Bajah,24
+22,western_union,Zaghouan,19
 BJA,western_union,Testour,1
-BEJA,western_union,Testour,1
-BEJA,western_union,Beja,11
-TUNIS,western_union,Testour,1
-JENDOUBA,western_union,Tabarka,3
-ZAGHOUAN,western_union,Hammam Zriba,2
-JENDOUBA,western_union,Jendouba,34
+31,western_union,Testour,1
+31,western_union,Beja,11
+11,western_union,Testour,1
+32,western_union,Tabarka,3
+22,western_union,Hammam Zriba,2
+32,western_union,Jendouba,34
 BJA,western_union,B�ja,1
-TUNIS,western_union,Tunis,217
-BEJA,western_union,Oued Beja,1
-NABEUL,western_union,Hammamet,9
-ZAGHOUAN,western_union,Ain Asker,1
-ZAGHOUAN,western_union,Bir Mchergua,1
-BEJA,western_union,Toukaber,1
-BEJA,western_union,Medjez El Bab,1
-BEJA,western_union,Jendouba,1
-TUNIS,western_union,Medjez El Bab,1
-BEJA,western_union,Mjez El Beb,1
-GABES,western_union,Gabes,54
-ARIANA,western_union,Mnihla,3
-NABEUL,western_union,Nabeul,47
-NABEUL,western_union,Nabul,14
-NABEUL,western_union,Mrezga,1
-NABEUL,western_union,Dar Chaabene,1
-NABEUL,western_union,Nabeul 2,1
-BEJA,western_union,Nefza,1
-NABEUL,western_union,Diar Ben Salem,1
-MANOUBA,western_union,Manouba,31
-NABEUL,western_union,Kenget Hojjej,1
-NABEUL,western_union,Grombalia,4
-BENAROUS,western_union,Mhamdia,1
-NABEUL,western_union,Korba,2
-BENAROUS,western_union,Bin Arus,11
+11,western_union,Tunis,221
+31,western_union,Oued Beja,1
+21,western_union,Hammamet,9
+22,western_union,Ain Asker,1
+22,western_union,Bir Mchergua,1
+31,western_union,Toukaber,1
+31,western_union,Medjez El Bab,1
+31,western_union,Jendouba,1
+11,western_union,Medjez El Bab,1
+31,western_union,Mjez El Beb,1
+81,western_union,Gabes,54
+12,western_union,Mnihla,3
+21,western_union,Nabeul,47
+21,western_union,Nabul,14
+21,western_union,Mrezga,1
+21,western_union,Dar Chaabene,1
+21,western_union,Nabeul 2,1
+31,western_union,Nefza,1
+21,western_union,Diar Ben Salem,1
+14,western_union,Manouba,31
+21,western_union,Kenget Hojjej,1
+21,western_union,Grombalia,4
+13,western_union,Mhamdia,1
+21,western_union,Korba,2
+13,western_union,Bin Arus,11
 FOUCHENA,western_union,Fouchena,1
-NABEUL,western_union,Boujrida,1
-BENAROUS,western_union,Mornag,1
-MANOUBA,western_union,El Fejja,1
-BENAROUS,western_union,Fouchana,1
-TUNISIE,western_union,Mornag,1
-MONASTIR,western_union,Monastir,62
-BENAROUS,western_union,El Mghira,1
-BENAROUS,western_union,El Mourouj,2
+21,western_union,Boujrida,1
+13,western_union,Mornag,1
+14,western_union,El Fejja,1
+13,western_union,Fouchana,1
+11,western_union,Mornag,1
+52,western_union,Monastir,62
+13,western_union,El Mghira,1
+13,western_union,El Mourouj,2
 MOUROUJ,western_union,Mourouj,1
-TUNIS,western_union,Omrane,1
-TUNIS,western_union,Bir Kasaa,1
-TUNIS,western_union,Sijoumi,1
-BENAROUS,western_union,Mourouj,1
-MANOUBA,western_union,Tebourba,1
-TUNIS,western_union,Tebourba,1
-TUNISIE,western_union,El Mourouj Iv,1
-TUNIS,western_union,El Ouardia,1
-NABEUL,western_union,Zaouiet Jdidi,1
-TUNIS,western_union,Sidi Hassine,1
-NABEUL,western_union,Menzel Bouzelfa,2
-TUNIS,western_union,Borj Cedria,1
-BENAROUS,western_union,Medina Jadida,1
-BENAROUS,western_union,Hammam Lif,4
-NABEUL,western_union,Soliman,1
-TUNISIE,western_union,Nouvell Medina,1
-NABEUL,western_union,Chrifet,1
-NABEUL,western_union,Mraissa,1
-TUNIS,western_union,La Goulette,3
-BENAROUS,western_union,Ezzahra,3
-TUNIS,western_union,Ben Arous,2
-TUNIS,western_union,Hrairia,1
-TUNISIE,western_union,El Agba,1
-NABEUL,western_union,Menzel Bouzalfa,1
-BENAROUS,western_union,Boumhel,1
-TUNIS,western_union,Ezzouhour,1
-HRAIRIA,western_union,Tunis,1
-ARIANA,western_union,Cite Ettadhamen,1
-MANOUBA,western_union,Jedaida,1
-TUNIS,western_union,El Jazira,1
-TOZEUR,western_union,Tunis,1
-TUNIS,western_union,Carthage,3
-BENAROUS,western_union,Tunis,1
-TUNISIE,western_union,Ben Arous,1
-TUNIS,western_union,Tunisie,4
-BENAROUS,western_union,Rades,1
-TUNIS,western_union,El Hafsia,1
-TUNIS,western_union,Megrine,1
-BIZERTE,western_union,Essaada,3
-TUNISIE,western_union,Daouar Hicher,1
-TUNIS,western_union,Bab Souika,1
-TUNISIE,western_union,Lac Mall,1
-TUNISIE,western_union,Le Kef,1
-TUNIS,western_union,Jardins El Menzeh 2,1
-TUNIS,western_union,Bardo 2,1
-TUNIS,western_union,Bardo,1
-TUNIS,western_union,Le Bardo,3
-MANOUBA,western_union,Denden,1
-BENAROUS,western_union,Megrine,2
-MANOUBA,western_union,Danden,1
-TUNIS,western_union,El Khadra,1
+11,western_union,Omrane,1
+11,western_union,Bir Kasaa,1
+11,western_union,Sijoumi,1
+13,western_union,Mourouj,1
+14,western_union,Tebourba,1
+11,western_union,Tebourba,1
+11,western_union,El Mourouj Iv,1
+11,western_union,El Ouardia,1
+21,western_union,Zaouiet Jdidi,1
+11,western_union,Sidi Hassine,1
+21,western_union,Menzel Bouzelfa,2
+11,western_union,Borj Cedria,1
+13,western_union,Medina Jadida,1
+13,western_union,Hammam Lif,4
+21,western_union,Soliman,1
+11,western_union,Nouvell Medina,1
+21,western_union,Chrifet,1
+21,western_union,Mraissa,1
+11,western_union,La Goulette,3
+13,western_union,Ezzahra,3
+11,western_union,Ben Arous,3
+11,western_union,Hrairia,1
+11,western_union,El Agba,1
+21,western_union,Menzel Bouzalfa,1
+13,western_union,Boumhel,1
+11,western_union,Ezzouhour,1
+12,western_union,Tunis,1
+12,western_union,Cite Ettadhamen,1
+14,western_union,Jedaida,1
+11,western_union,El Jazira,1
+72,western_union,Tunis,1
+11,western_union,Carthage,3
+13,western_union,Tunis,1
+11,western_union,Tunisie,4
+13,western_union,Rades,1
+11,western_union,El Hafsia,1
+11,western_union,Megrine,1
+23,western_union,Essaada,3
+11,western_union,Daouar Hicher,1
+11,western_union,Bab Souika,1
+11,western_union,Lac Mall,1
+11,western_union,Le Kef,1
+11,western_union,Jardins El Menzeh 2,1
+11,western_union,Bardo 2,1
+11,western_union,Bardo,1
+11,western_union,Le Bardo,3
+14,western_union,Denden,1
+13,western_union,Megrine,2
+14,western_union,Danden,1
+11,western_union,El Khadra,1
 UNKNOWN,western_union,Tunis,2
-ARIANA,western_union,Ariana,32
-GRANDTUNIS,western_union,Tunis,4
-TUNIS,western_union,Al Djazira,1
-TUNIS,western_union,Bab Jedid,1
-TUNIS,western_union,Rades,1
-MANOUBA,western_union,Djedeida,1
-ARIANA,western_union,Manar 1,1
+12,western_union,Ariana,33
+11,western_union,Al Djazira,1
+11,western_union,Bab Jedid,1
+11,western_union,Rades,1
+14,western_union,Djedeida,1
+12,western_union,Manar 1,1
 ETTADHAMEN,western_union,Ariana,1
-TUNIS,western_union,Ettadhamen,2
-TUNIS,western_union,Cite El Khadra,1
-TUNIS,western_union,Cite El Khadhra,1
-TUNIS,western_union,El Menzah,1
-TUNISIE,western_union,Mnihla,1
-ARIANAVILLE,western_union,Ariana,1
-ARIANA,western_union,Ennacer,1
-ARIANA,western_union,Ennasr,1
-ARIANA,western_union,Menzah,1
-ARIANA,western_union,La Soukra,3
-LAMARSA,western_union,Tunis,2
-NABEUL,western_union,El Mida,1
-TUNIS,western_union,Charguia,1
+11,western_union,Ettadhamen,2
+11,western_union,Cite El Khadra,1
+11,western_union,Cite El Khadhra,1
+11,western_union,El Menzah,1
+11,western_union,Mnihla,1
+12,western_union,Ennacer,1
+12,western_union,Ennasr,1
+12,western_union,Menzah,1
+12,western_union,La Soukra,3
+61,western_union,Tunis,3
+21,western_union,El Mida,1
+11,western_union,Charguia,1
 UNKNOWN,western_union,Ariana,1
-ARIANA,western_union,Ariana Ville,1
-JENDOUBA,western_union,Tafelloun,1
-NABEUL,western_union,Fartouna,1
-TUNIS,western_union,Le Lac De Tunis,1
-TUNISIE,western_union,Borj Louzir,1
-TUNISIE,western_union,Les Berges Du Lac,1
-ARIANA,western_union,Aryanah,5
-BIZERTE,western_union,Mateur,3
-TUNIS,western_union,Ennasr,2
-TUNIS,western_union,Ain Zaghouan,1
-AINZAGHOUAN,western_union,Ain Zaghouan,1
-ARIANA,western_union,Nouvelle Ariana,1
-ARIANA,western_union,Ariana Soghra,1
-TUNIS,western_union,La Marsa,5
-TUNIS,western_union,Kram,1
-ARIANA,western_union,Soukra,3
-ARIANA,western_union,Borj Louzir,1
-TUNIS,western_union,Le Kram,2
-NABEUL,western_union,Menzel Temime,3
-TUNIS,western_union,Gammarth,1
-NABEUL,western_union,Kelibia,5
-KELIBIA,western_union,Kelibia,1
-TUNISIE,western_union,Jardins De Carthage,1
-TUNIS,western_union,Laouina,1
-TOTAOUNIE,western_union,Totaounie,27
-NABEUL,western_union,Skalba,1
-NABEUL,western_union,El Ouediane,1
-TUNIS,western_union,Marsa,1
-TUNIS,western_union,Sidi Bousaid,1
-BIZERTE,western_union,Menzel Jemil,2
-BIZERTE,western_union,Beni Nafaa,1
-BIZERTE,western_union,El Khetmine,1
-BIZERTE,western_union,El Alia,3
+12,western_union,Ariana Ville,1
+32,western_union,Tafelloun,1
+21,western_union,Fartouna,1
+11,western_union,Le Lac De Tunis,1
+11,western_union,Borj Louzir,1
+11,western_union,Les Berges Du Lac,1
+12,western_union,Aryanah,5
+23,western_union,Mateur,3
+11,western_union,Ennasr,2
+11,western_union,Ain Zaghouan,1
+22,western_union,Ain Zaghouan,1
+12,western_union,Nouvelle Ariana,1
+12,western_union,Ariana Soghra,1
+11,western_union,La Marsa,5
+11,western_union,Kram,1
+12,western_union,Soukra,3
+12,western_union,Borj Louzir,1
+11,western_union,Le Kram,2
+21,western_union,Menzel Temime,3
+11,western_union,Gammarth,1
+21,western_union,Kelibia,5
+73,western_union,Kelibia,1
+11,western_union,Jardins De Carthage,1
+11,western_union,Laouina,1
+83,western_union,Totaounie,27
+21,western_union,Skalba,1
+21,western_union,El Ouediane,1
+11,western_union,Marsa,1
+11,western_union,Sidi Bousaid,1
+23,western_union,Menzel Jemil,2
+23,western_union,Beni Nafaa,1
+23,western_union,El Khetmine,1
+23,western_union,El Alia,3
 DARALLOUCH,western_union,Dar Allouch,1
-BIZERTE,western_union,Bizerte Nord,1
-BIZERTE,western_union,Tunis,1
-BIZERTE,western_union,Menzel Bourguiba,2
-BIZERTE,western_union,Pont De Bizerte,1
-NABEUL,western_union,Hammam Jebli,1
-BIZERTE,western_union,Menzel,1
-NABEUL,western_union,Oued El Khatef,1
-BIZERTE,western_union,Utique,1
-MEDENINE,western_union,Medenine,13
-SFAX,western_union,Safaqis,59
-SFAX,western_union,Sfax,72
+23,western_union,Bizerte Nord,1
+23,western_union,Tunis,1
+23,western_union,Menzel Bourguiba,2
+23,western_union,Pont De Bizerte,1
+21,western_union,Hammam Jebli,1
+23,western_union,Menzel,1
+21,western_union,Oued El Khatef,1
+23,western_union,Utique,1
+82,western_union,Medenine,13
+61,western_union,Safaqis,59
+61,western_union,Sfax,74
 UNKNOWN,western_union,Medenine,1
-MEDENINE,western_union,Madanin,25
-MEDENINE,western_union,Jerba,1
-MEDNINE,western_union,Djerba,1
-MAHDIA,western_union,Chebba,1
-MAHDIA,western_union,Mahdia,43
-MEDENINE,western_union,Sidi Makhlouf,1
-NABEUL,western_union,Tazoghrane,1
-NABEUL,western_union,Boukrim,1
-BIZERTE,western_union,Ras Jebel,1
-MAHDIA,western_union,Chiba,1
-NABEUL,western_union,Dar Chaabane,1
-NABEUL,western_union,Dar Chaabane El Fehri,1
-MONASTIR,western_union,Teboulba,2
-TUNISIE,western_union,Ksour Essaf,1
-MAHDIA,western_union,Ksour Essaf,1
-MAHDIA,western_union,Sidi Assaker,1
-KSOURESSEF,western_union,Ksour Essef,1
-MEDENINE,western_union,Mednine,1
+82,western_union,Madanin,25
+82,western_union,Jerba,1
+82,western_union,Djerba,1
+53,western_union,Chebba,1
+53,western_union,Mahdia,43
+82,western_union,Sidi Makhlouf,1
+21,western_union,Tazoghrane,1
+21,western_union,Boukrim,1
+23,western_union,Ras Jebel,1
+53,western_union,Chiba,1
+21,western_union,Dar Chaabane,1
+21,western_union,Dar Chaabane El Fehri,1
+52,western_union,Teboulba,2
+11,western_union,Ksour Essaf,1
+53,western_union,Ksour Essaf,1
+53,western_union,Sidi Assaker,1
+51,western_union,Ksour Essef,1
+82,western_union,Mednine,1
 UNKNOWN,western_union,Gabes,1
-MONASTIR,western_union,Tunisie,1
-MONASTIR,western_union,Moknine,3
-MONASTIR,western_union,Menzel Fersi,1
-MONASTIR,western_union,Ksar Hellal,3
-MONASTIR,western_union,Ksar Hlal,1
-SFAX,western_union,Ellouza,1
-SFAX,western_union,Jebeniana,1
-MAHDIA,western_union,Sakiat El Khadem,1
-TUNIS,western_union,Zorba,1
-GABES,western_union,Mareth,4
-MONASTIR,western_union,Ksar Hlel,1
-MONASTIR,western_union,Sousse Centre,1
-MONASTIR,western_union,Ksinet El Mediouni,1
-MAHDIA,western_union,Zelba,1
-SFAX,western_union,Sfax Saltnia,1
-SFAX,western_union,Sakiet Eddaier,1
-TUNISIE,western_union,Sfax,2
-SFAX,western_union,Sfax El Jadida,1
-SFAX,western_union,Oued Chabouni,1
-SFAX,western_union,Sakiet Ezzit,2
-TUNISE,western_union,Sakiet Ezzit,1
-SFAXSUD,western_union,Sfax,2
-SFAX,western_union,Sfax Jedida,1
-MONASTIR,western_union,Jammel,1
-TUNIS,western_union,Tunis Belvedere,1
-MONASTIR,western_union,Jemmal,1
-SFAX,western_union,Sfax Ville,1
-SFAX,western_union,Tyna,1
-SFAX,western_union,Tunis,1
-SFAX,western_union,Sfax Sud,1
-MONASTIR,western_union,Bou Othman,1
-SFAX,western_union,Hencha,1
-TUNIS,western_union,Sahel,1
-SOUSSE,western_union,Tunis,2
-SOUSSE,western_union,Sousse Centre,1
-SOUSSE,western_union,Jawhara,1
-SOUSSE,western_union,Kantaoui Sousse,1
-SFAX,western_union,El Hancha,1
-SOUSSE,western_union,Khezama,1
-SOUSSE,western_union,Bouhssine,1
-TUNSIE,western_union,Sahline,1
-TUNISIE,western_union,Sousse,1
-TUNISIE,western_union,Sbeitla,1
-TUNISIE,western_union,El Mornaguia,1
-SOUSSE,western_union,Monastir,1
-SOUSSE,western_union,Zaouiet,1
-SOUSSE,western_union,Riadh,1
-TUNISIE,western_union,Sahloul,1
-HAMMAMSOUSSE,western_union,Hammam Sousse,1
-SOUSSE,western_union,Kalaa Sghira,1
-SOUSSE,western_union,Kalaa Essghira,1
-SOUSSE,western_union,Msaken,2
-TUNISIE,western_union,Kalaa Kebira,2
-SOUSSE,western_union,Kalaa El Kebira,1
-SOUSSE,western_union,Hammam El Ghezaz,1
-MAHDIA,western_union,El Jem,1
-SOUSSE,western_union,Ksibet,1
-MONASTIR,western_union,Ksibet Mediouni,1
-SOUSSE,western_union,Khezama Sousse,1
-TUNIS,western_union,Khezama Sousse,1
-GABES,western_union,Tunis,1
-GABES,western_union,Bab Bhar,1
-GABES,western_union,Gabes El Menzel,1
-SAHLOUL,western_union,Sousse,1
-SOUSSE,western_union,Kalaa Kbira,1
-SOUSSE,western_union,M Saken,1
-SFAX,western_union,Gargour,1
-SOUSSE,western_union,Sidi Bou Ali,1
-SOUSSE,western_union,Sidi Bouali,1
-SFAX,western_union,Mahares,1
-SOUSSE,western_union,Enfidha,2
-SFAX,western_union,Mahres,2
-SFAX,western_union,Bou Thadi,1
-SOUSSE,western_union,Ain Mdheker,1
-GABES,western_union,Metouia,1
-GABES,western_union,El Metouia,1
-SOUSSE,western_union,Kondar,1
-GABES,western_union,Ghannouche,1
-KAIROUAN,western_union,Bir Ahmed,1
-KAIROUAN,western_union,Kairouan,40
-GABES,western_union,El Hamma,1
-TUNIS,western_union,El Mharza,1
-KAIROUANSUD,western_union,Kairouan,1
-SFAX,western_union,Bir Ali Ben Khelifa,1
-SFAX,western_union,Bir Ali Ben Khalifa,1
-ZAGHOUAN,western_union,Bir Chaouech,1
-KEBILI,western_union,Douz,1
-KAIROUAN,western_union,El Moutbasta,1
-KAIROUAN,western_union,Elbaten,1
-ZAGHOUAN,western_union,El Fahs,1
-KEBILI,western_union,Zaafrane,1
-KAIROUAN,western_union,Ouled Farjallah,1
-KEBILI,western_union,Kebili,17
-SILIANA,western_union,Siliana,23
-KEBILI,western_union,El Faouar,1
-KEBILI,western_union,Al Qalah,1
-KEBILI,western_union,Kebelli,12
-SIDIBOUZID,western_union,Sidi Bou Zid,18
-SIDIBOUZID,western_union,Sidi Bouzid,16
-SIDIBOUZID,western_union,Mezzouna,1
-KEBILI,western_union,Telmine,1
-KEBILI,western_union,Limagues,1
-KEBILI,western_union,Fatnassa,1
-JENDOUBA,western_union,Jentoura,1
-SIDIBOUZID,western_union,Regueb,2
-KEBILI,western_union,Sfax Et Sud,1
-KAIROUAN,western_union,El Kabbara,1
-TUNIS,western_union,Sidi Saad,1
+52,western_union,Tunisie,1
+52,western_union,Moknine,3
+52,western_union,Menzel Fersi,1
+52,western_union,Ksar Hellal,3
+52,western_union,Ksar Hlal,1
+61,western_union,Ellouza,1
+61,western_union,Jebeniana,1
+53,western_union,Sakiat El Khadem,1
+11,western_union,Zorba,1
+81,western_union,Mareth,4
+52,western_union,Ksar Hlel,1
+52,western_union,Sousse Centre,1
+52,western_union,Ksinet El Mediouni,1
+53,western_union,Zelba,1
+61,western_union,Sfax Saltnia,1
+61,western_union,Sakiet Eddaier,1
+11,western_union,Sfax,2
+61,western_union,Sfax El Jadida,1
+61,western_union,Oued Chabouni,1
+61,western_union,Sakiet Ezzit,2
+11,western_union,Sakiet Ezzit,1
+61,western_union,Sfax Jedida,1
+52,western_union,Jammel,1
+11,western_union,Tunis Belvedere,1
+52,western_union,Jemmal,1
+61,western_union,Sfax Ville,1
+61,western_union,Tyna,1
+61,western_union,Sfax Sud,1
+52,western_union,Bou Othman,1
+61,western_union,Hencha,1
+11,western_union,Sahel,1
+51,western_union,Tunis,2
+51,western_union,Sousse Centre,1
+51,western_union,Jawhara,1
+51,western_union,Kantaoui Sousse,1
+61,western_union,El Hancha,1
+51,western_union,Khezama,1
+51,western_union,Bouhssine,1
+11,western_union,Sahline,1
+11,western_union,Sousse,1
+11,western_union,Sbeitla,1
+11,western_union,El Mornaguia,1
+51,western_union,Monastir,1
+51,western_union,Zaouiet,1
+51,western_union,Riadh,1
+11,western_union,Sahloul,1
+51,western_union,Kalaa Sghira,1
+51,western_union,Kalaa Essghira,1
+51,western_union,Msaken,2
+11,western_union,Kalaa Kebira,2
+51,western_union,Kalaa El Kebira,1
+51,western_union,Hammam El Ghezaz,1
+53,western_union,El Jem,1
+51,western_union,Ksibet,1
+52,western_union,Ksibet Mediouni,1
+51,western_union,Khezama Sousse,1
+11,western_union,Khezama Sousse,1
+81,western_union,Tunis,1
+81,western_union,Bab Bhar,1
+81,western_union,Gabes El Menzel,1
+22,western_union,Sousse,1
+51,western_union,Kalaa Kbira,1
+51,western_union,M Saken,1
+61,western_union,Gargour,1
+51,western_union,Sidi Bou Ali,1
+51,western_union,Sidi Bouali,1
+61,western_union,Mahares,1
+51,western_union,Enfidha,2
+61,western_union,Mahres,2
+61,western_union,Bou Thadi,1
+51,western_union,Ain Mdheker,1
+81,western_union,Metouia,1
+81,western_union,El Metouia,1
+51,western_union,Kondar,1
+81,western_union,Ghannouche,1
+41,western_union,Bir Ahmed,1
+41,western_union,Kairouan,41
+81,western_union,El Hamma,1
+11,western_union,El Mharza,1
+61,western_union,Bir Ali Ben Khelifa,1
+61,western_union,Bir Ali Ben Khalifa,1
+22,western_union,Bir Chaouech,1
+73,western_union,Douz,1
+41,western_union,El Moutbasta,1
+41,western_union,Elbaten,1
+22,western_union,El Fahs,1
+73,western_union,Zaafrane,1
+41,western_union,Ouled Farjallah,1
+73,western_union,Kebili,17
+34,western_union,Siliana,23
+73,western_union,El Faouar,1
+73,western_union,Al Qalah,1
+73,western_union,Kebelli,12
+43,western_union,Sidi Bou Zid,18
+43,western_union,Sidi Bouzid,16
+43,western_union,Mezzouna,1
+73,western_union,Telmine,1
+73,western_union,Limagues,1
+73,western_union,Fatnassa,1
+32,western_union,Jentoura,1
+43,western_union,Regueb,2
+73,western_union,Sfax Et Sud,1
+41,western_union,El Kabbara,1
+11,western_union,Sidi Saad,1
 UNKNOWN,western_union,Sidi Bouzid,1
-SILIANA,western_union,Krib Gare,1
+34,western_union,Krib Gare,1
 UNKNOWN,western_union,Bousalem,1
-JENDOUBA,western_union,Ain Drahem,1
-TUNIS,western_union,Bousalem,1
-JENDOUBA,western_union,Rommani,1
-TUNISIE,western_union,Siliana,1
-SILIANA,western_union,Tunisie,1
-KEBILI,western_union,Souk Lahad,1
-KEBILI,western_union,Souk El Ahad,1
-KEBILI,western_union,Zaouiet Anes,1
-GAFSA,western_union,Gafsa,36
-KAIROUAN,western_union,Oueslatia,1
-KAIROUAN,western_union,Ouslatia,1
-KAIROUAN,western_union,Haffouz,2
-KAIROUAN,western_union,Ksar Lamsa,1
-KAIROUAN,western_union,Khit El Oued,1
-HAJEBLAYOUN,western_union,Hajeb Layoun,1
-MAHDIA,western_union,Mansoura Essouani,1
+32,western_union,Ain Drahem,1
+11,western_union,Bousalem,1
+32,western_union,Rommani,1
+11,western_union,Siliana,1
+34,western_union,Tunisie,1
+73,western_union,Souk Lahad,1
+73,western_union,Souk El Ahad,1
+73,western_union,Zaouiet Anes,1
+71,western_union,Gafsa,36
+41,western_union,Oueslatia,1
+41,western_union,Ouslatia,1
+41,western_union,Haffouz,2
+41,western_union,Ksar Lamsa,1
+41,western_union,Khit El Oued,1
+31,western_union,Hajeb Layoun,1
+53,western_union,Mansoura Essouani,1
 UNKNOWN,western_union,Oued Mliz,1
-MAKTHER,western_union,Makther,1
-SIDIBOUZID,western_union,Jilma,1
-JENDOUBA,western_union,Souk Jemaa,1
-SIDIBOUZID,western_union,Bir El Haffey,1
-TOZEUR,western_union,Tozeur,15
-JENDOUBA,western_union,Ghardimaou,2
+52,western_union,Makther,1
+43,western_union,Jilma,1
+32,western_union,Souk Jemaa,1
+43,western_union,Bir El Haffey,1
+72,western_union,Tozeur,15
+32,western_union,Ghardimaou,2
 KEF,western_union,Barnoussa,1
 UNKNOWN,western_union,Kef,1
 KEF,western_union,Kef Ouest,1
-LEKEF,western_union,Le Kef,1
-TOZEUR,western_union,Dgueche,1
-TOZEUR,western_union,Sabaa Abar,1
-TOZEUR,western_union,Nefta,1
-GAFSA,western_union,Gafsa Erragouba,1
-KASSERINE,western_union,Boulahnech,1
-KASSERINE,western_union,Thala,1
-KASSERINENORD,western_union,Kasserine,1
-KASERINE,western_union,Kasserine,1
+33,western_union,Le Kef,1
+72,western_union,Dgueche,1
+72,western_union,Sabaa Abar,1
+72,western_union,Nefta,1
+71,western_union,Gafsa Erragouba,1
+42,western_union,Boulahnech,1
+42,western_union,Thala,1
 KEF,western_union,Tajernoune,1
 KEF,western_union,Tajerouine,1
-GAFSA,western_union,Metlaoui,2
-GAFSA,western_union,Metouia,1
+71,western_union,Metlaoui,2
+71,western_union,Metouia,1
 UNKNOWN,western_union,Gafsa,1
-KASSERINE,western_union,Feriana,1
-TOTAOUNIE,western_union,Nekrif,1
-TUNIS,western_union,Kambout,1
-MEDENINE,western_union,Ben Guerdane,1
-TATAOUINE,western_union,Gomrassen,1
-MEDENINE,western_union,Ghomrassen,1
-MEDENINE,western_union,Tatouine,1
-TOTAOUNIE,western_union,Beni Barka,1
-TOTAOUNIE,western_union,Chenini,1
-TOTAOUNIE,western_union,El Ksour,1
+42,western_union,Feriana,1
+83,western_union,Nekrif,1
+11,western_union,Kambout,1
+82,western_union,Ben Guerdane,1
+83,western_union,Gomrassen,1
+82,western_union,Ghomrassen,1
+82,western_union,Tatouine,1
+83,western_union,Beni Barka,1
+83,western_union,Chenini,1
+83,western_union,El Ksour,1

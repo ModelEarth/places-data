@@ -6,13 +6,13 @@ UNKNOWN,allied_universal,Christiansted,1
 UNKNOWN,ashley_furniture,Saint Croix,1
 VI,autozone_us,St Thomas,1
 CHRISTIANSTED,avis,Christiansted,1
-SAINTTHOMAS,avis,Saint Thomas,1
+ST,avis,Saint Thomas,1
 UNKNOWN,enterprise,St. John,1
 UNKNOWN,enterprise,St. Thomas,1
-STTHOMAS,fedex,St Thomas,1
-STCROIX,fedex,St Croix,1
+ST,fedex,St Thomas,1
+SC,fedex,St Croix,1
 UNKNOWN,ford,Christiansted,2
-SAINTTHOMASISLAND,hooters,unknown,1
+ST,hooters,unknown,1
 UNKNOWN,marriott,St. Croix,1
 UNKNOWN,marriott,St. Thomas,2
 UNKNOWN,moneygram,ST THOMAS,2
@@ -26,7 +26,7 @@ VI,sherwin_williams,Christiansted,1
 VI,sunglass_hut_1,Saint Thomas,2
 VIRGINISLANDSUS,visa,ST. THOMAS,8
 VI,visa,CHRISTIANSTED,11
-SAINTCROIXISLAND,visa,ST. CROIX,5
+SC,visa,ST. CROIX,5
 USVI,visa,ST CROIX,3
 VIRGINISLANDSUS,visa,ST. CROIX,4
 VI,visa,ST. CROIX,4
@@ -37,8 +37,8 @@ VI,visa,ST JOHN,1
 VI,visa,SAINT JOHN,3
 VIRGINISLANDSUS,visa,ST. JOHN,1
 VI,visa,ST.THOMAS,6
-SAINTTHOMASISLAND,visa,ST. THOMAS,7
-SAINTTHOMASISLAND,visa,ST. JOHN,1
+ST,visa,ST. THOMAS,7
+ST,visa,ST. JOHN,1
 VI,visa,SAINT THOMAS,27
 USVI,visa,ST THOMAS,7
 VI,visa,ST. THOMAS,1

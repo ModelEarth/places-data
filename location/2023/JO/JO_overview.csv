@@ -9,22 +9,20 @@ UNKNOWN,alamo,Amman,1
 UNKNOWN,alamo,Aqaba,1
 UNKNOWN,american_eagle_outfitters,Amman,1
 MN,ashley_furniture,Amman,1
-AMMAN,audi,Amman,2
+AM,audi,Amman,2
 RECEPTIONDESK,avis,Aqaba,1
-IRBID,avis,Irbid,1
-AQABA,avis,Aqaba,3
-ANNAHDA,avis,Aqaba,1
-TALABAY,avis,Tala Bay,1
+IR,avis,Irbid,1
+AQ,avis,Aqaba,4
+AQ,avis,Tala Bay,1
 STHSHOUNEHGHOUR,avis,Sth Shouneh Ghour,1
 SWAIMEH,avis,Swaimeh,3
-SWAIMEN,avis,Swaimen,1
-AMMAN,avis,Amman,4
-MARKA,avis,Marka,1
-AQABARD,avis,Amman,1
-PARKPLAZABUILDING24,avis,Amman,1
+AM,avis,Swaimen,1
+AM,avis,Amman,4
+MA,avis,Marka,1
+AQ,avis,Amman,2
 UNKNOWN,bmw_group,Amman,2
 ,dan_john,Amman,1
-AMMAN,deloitte,Ramallah,1
+AM,deloitte,Ramallah,1
 UNKNOWN,deloitte,Amman,2
 UNKNOWN,ecco,Amman,2
 UNKNOWN,enterprise,Amman,5
@@ -50,7 +48,7 @@ UNKNOWN,hilton,unknown,1
 UNKNOWN,hm,Amman,3
 06,hugo_boss,Amman,1
 UNKNOWN,ikea,عمّان,1
-MAAN,lukoil,ANTALYA,1
+MN,lukoil,ANTALYA,1
 UNKNOWN,man_truck_and_bus,Amman,1
 UNKNOWN,marriott,Amman,4
 UNKNOWN,marriott,Sweimeh,1
@@ -121,7 +119,7 @@ UNKNOWN,next,Amman 11181,1
 UNKNOWN,nike,Amman,1
 UNKNOWN,ovs,Irbid,1
 UNKNOWN,ovs,Irbid City,1
-GIORDANIA,ovs,Hay Al Sahl,1
+MN,ovs,Hay Al Sahl,1
 UNKNOWN,reebok,Amman,2
 UNKNOWN,sixt,Aqaba,2
 UNKNOWN,sixt,Amman,6
@@ -152,9 +150,9 @@ UNKNOWN,visa,AQABA,22
 UNKNOWN,visa,AMMAN,457
 UNKNOWN,visa,AQABA5,2
 SOUTH,visa,AQABA,4
-AQABA,visa,AQABA,3
+AQ,visa,AQABA,3
 UNKNOWN,visa,AL AQABA QASABAH,6
-ZARQA,visa,ZARQA,5
+AZ,visa,ZARQA,5
 CENTER,visa,BALQ'A,6
 UNKNOWN,visa,ZARQA,48
 UNKNOWN,visa,MA'AN,13
@@ -162,19 +160,19 @@ SOUTH,visa,WADI MUSA,1
 UNKNOWN,visa,WADI MOUSA,1
 SOUTH,visa,MA'AN,2
 UNKNOWN,visa,MAAN,1
-MAAN,visa,MA'AN,1
+MN,visa,MA'AN,1
 UNKNOWN,visa,TAFELAH,1
 UNKNOWN,visa,TAFILAH,5
 SOUTH,visa,AT TAFILAH,1
 UNKNOWN,visa,TAFILA,1
 UNKNOWN,visa,AL TAFILEH,1
-TAFILA,visa,TAFILA,1
+AT,visa,TAFILA,1
 UNKNOWN,visa,KARAK,21
 UNKNOWN,visa,AMMAN1,19
 UNKNOWN,visa,MUTAH,1
 UNKNOWN,visa,MU'TAH,1
 CENTER,visa,AMMAN,148
-KARAK,visa,KARAK,1
+KA,visa,KARAK,1
 UNKNOWN,visa,AL KARAK,2
 SOUTH,visa,KARAK,2
 UNKNOWN,visa,AMMAN-MARJ AL HAMAM,2
@@ -196,17 +194,17 @@ UNKNOWN,visa,AMMAN-SAQF AL SAIL,1
 UNKNOWN,visa,AMMAN-AL HASHMI AL SHAMALI,1
 UNKNOWN,visa,AMMAN-TABARBOUR,2
 UNKNOWN,visa,SWEMEH,5
-ALBALQA,visa,AL-BALQA,8
+BA,visa,AL-BALQA,8
 UNKNOWN,visa,BALQA'A,4
 UNKNOWN,visa,AMMAN-ABU NSEIR,1
 UNKNOWN,visa,MADABA,6
 UNKNOWN,visa,MA'DABA,2
-MADABA,visa,MADABA,2
+MD,visa,MADABA,2
 UNKNOWN,visa,BALQA,9
 SOUTH,visa,MADABA,3
 UNKNOWN,visa,ZARQA3,2
-AMMAN,visa,RAMALLAH-AL BIREH,1
-AMMAN,visa,AMMAN,61
+AM,visa,RAMALLAH-AL BIREH,1
+AM,visa,AMMAN,61
 UNKNOWN,visa,AMMAN - MARJ AL HAMAM,1
 UNKNOWN,visa,DEIR ALLA,1
 UNKNOWN,visa,AS SALŢ,11
@@ -228,7 +226,7 @@ UNKNOWN,visa,AMMAN-LEADERS CENTER,1
 UNKNOWN,visa,AMMAN - KHALDA,1
 UNKNOWN,visa,JABAL ALHUSSEIN,1
 UNKNOWN,visa,AMMAN -JABAL AMMAN,1
-EAST,visa,ZARQA,12
+JA,visa,ZARQA,12
 UNKNOWN,visa,AMMAN - ABU ALANDA,1
 UNKNOWN,visa,AMMAN-AL SHMESANI,1
 UNKNOWN,visa,AMMAN-SHMISANI-PROFESSIONAL ASSOCIATIONS COMPLEX,1
@@ -262,7 +260,7 @@ UNKNOWN,visa,AL ZARQA,2
 UNKNOWN,visa,AL-RUSEIFA JABAL SHAMAL,1
 UNKNOWN,visa,JERASH,4
 NORTH,visa,JARASH,2
-IRBID,visa,IRBID,7
+IR,visa,IRBID,7
 UNKNOWN,visa,ZARQA - AL SHUWAM AVENUE,1
 UNKNOWN,visa,ZARKA,1
 UNKNOWN,visa,ALZARQA,2
@@ -279,72 +277,72 @@ UNKNOWN,visa,IRBED,1
 UNKNOWN,visa,AL-MAFRAQ,2
 UNKNOWN,visa,AL RAMTHA,4
 UNKNOWN,visa,AL MAFRAQ,2
-MAFRAQ,visa,MAFRAQ,1
+MA,visa,MAFRAQ,1
 NORTH,visa,MAFRAQ,1
 UNKNOWN,visa,AL-ZARQA',1
-TAFILAH,western_union,Tafileh,3
-TAFILAH,western_union,Tafileh Downtown,1
-MAAN,western_union,Ma An,1
-MAAN,western_union,Maan,9
-MAAN,western_union,Shoubak,1
-IRBID,western_union,Al Ghour Al Shamali,1
-AQABA,western_union,Al Aqaba,10
-MAAN,western_union,Wadi Mousa,1
-AQABA,western_union,Aqaba,5
-ZARQA,western_union,Zarqa,14
-ZARQA,western_union,Al-azraq,1
-AMMAN,western_union,Amman,373
-MADABA,western_union,Dead Sea,1
-MADABA,western_union,Madaba,10
-BALQA,western_union,Al Salt,9
-BALQA,western_union,Al Shouneh Al Janoubieh,1
-AMMAN,western_union,Marj Alhamam,2
-AMMAN,western_union,Sahab,3
-BALQA,western_union,Al Balqaa,3
-BALQA,western_union,Mahes,1
-AMMAN,western_union,Dahyat Alamir Rashid,1
-AMMAN,western_union,Jabal Amman,1
-AMMAN,western_union,Udman,1
-AMMAN,western_union,Downtown,1
-BALQA,western_union,Al Fuhais,1
-AMMAN,western_union,Khalda,1
-BALQA,western_union,Balqa,3
-AMMAN,western_union,Alabdali,1
-BALQA,western_union,Alsalt,1
-BALQA,western_union,Fohais,1
-BALQA,western_union,Salt,3
-AMMAN,western_union,Marka,1
-ZARQA,western_union,Zarqa A,1
-ZARQA,western_union,Azraq,1
+AT,western_union,Tafileh,3
+AT,western_union,Tafileh Downtown,1
+MN,western_union,Ma An,1
+MN,western_union,Maan,9
+MN,western_union,Shoubak,1
+IR,western_union,Al Ghour Al Shamali,1
+AQ,western_union,Al Aqaba,10
+MN,western_union,Wadi Mousa,1
+AQ,western_union,Aqaba,5
+AZ,western_union,Zarqa,14
+AZ,western_union,Al-azraq,1
+AM,western_union,Amman,373
+MD,western_union,Dead Sea,1
+MD,western_union,Madaba,10
+BA,western_union,Al Salt,9
+BA,western_union,Al Shouneh Al Janoubieh,1
+AM,western_union,Marj Alhamam,2
+AM,western_union,Sahab,3
+BA,western_union,Al Balqaa,3
+BA,western_union,Mahes,1
+AM,western_union,Dahyat Alamir Rashid,1
+AM,western_union,Jabal Amman,1
+AM,western_union,Udman,1
+AM,western_union,Downtown,1
+BA,western_union,Al Fuhais,1
+AM,western_union,Khalda,1
+BA,western_union,Balqa,3
+AM,western_union,Alabdali,1
+BA,western_union,Alsalt,1
+BA,western_union,Fohais,1
+BA,western_union,Salt,3
+AM,western_union,Marka,1
+AZ,western_union,Zarqa A,1
+AZ,western_union,Azraq,1
 UNKNOWN,western_union,Amman,1
-BALQA,western_union,Amman,1
-BALQA,western_union,Baqaa,1
-ZARQA,western_union,Al Zarqaa,28
-AMMAN,western_union,Aljubaiha,1
-ZARQA,western_union,Alzarqa,1
-BALQA,western_union,Dair Alla,2
-ZARQA,western_union,Zarqaa,3
-ZARQA,western_union,Russeifa,1
-ZARQA,western_union,Al Russaifeh,3
-AMMAN,western_union,Abu Nseir,1
-ZARQA,western_union,Al Zarqa,1
-IRBID,western_union,Irbid,52
-BALQA,western_union,Kriemeh,1
-JERASH,western_union,Jerash,8
-ZARQA,western_union,New Zarqa,1
-AJLOUN,western_union,Ajloun,6
-AMMAN,western_union,Jerash,1
-AJLOUN,western_union,Ajlun,1
-MAFRAQ,western_union,Al Mafraq,8
-MAFRAQ,western_union,Mafraq,7
-JERASH,western_union,Jarash,1
-IRBID,western_union,Dair Abi Said,1
-IRBID,western_union,Al Huson,2
-IRBID,western_union,Al Hosson,1
-IRBID,western_union,Al Shouneh Al Shamalieh,1
-IRBID,western_union,Huson,1
-IRBID,western_union,Ramtha,3
-IRBID,western_union,Irbed,1
-IRBID,western_union,Al Ramtha,3
-IRBID,western_union,Alramtha,1
-IRBID,western_union,Sama Al Rousan,1
+BA,western_union,Amman,1
+BA,western_union,Baqaa,1
+AZ,western_union,Al Zarqaa,28
+AM,western_union,Aljubaiha,1
+AZ,western_union,Alzarqa,1
+BA,western_union,Dair Alla,2
+AZ,western_union,Zarqaa,3
+AZ,western_union,Russeifa,1
+AZ,western_union,Al Russaifeh,3
+AM,western_union,Abu Nseir,1
+AZ,western_union,Al Zarqa,1
+IR,western_union,Irbid,52
+BA,western_union,Kriemeh,1
+JA,western_union,Jerash,8
+AZ,western_union,New Zarqa,1
+AJ,western_union,Ajloun,6
+AM,western_union,Jerash,1
+AJ,western_union,Ajlun,1
+MA,western_union,Al Mafraq,8
+MA,western_union,Mafraq,7
+JA,western_union,Jarash,1
+IR,western_union,Dair Abi Said,1
+IR,western_union,Al Huson,2
+IR,western_union,Al Hosson,1
+IR,western_union,Al Shouneh Al Shamalieh,1
+IR,western_union,Huson,1
+IR,western_union,Ramtha,3
+IR,western_union,Irbed,1
+IR,western_union,Al Ramtha,3
+IR,western_union,Alramtha,1
+IR,western_union,Sama Al Rousan,1

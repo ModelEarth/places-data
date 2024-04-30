@@ -1,4 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+24,agnvet_au,Bribbaree,"1 Weedallion Street, Bribbaree NSW 2594",Bribbaree,New South Wales,,AU,+61 2 6383 2344,,,AGnVET,Q119263284
+https://store.aldi.com.au/#25406702,aldi_sud_au,ALDI Young,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/young/11-zouch-st,"Mo-Fr 08:30-20:00; Sa-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
 3765,amcal_au,Amcal+ Pharmacy Hamblins Young,"96 Boorowa Street, Young NSW 2594",Young,NSW,,AU,+61 2 6382 2455,https://amcal.com.au/store/3765/NSW/amcal-pharmacy-young-hamblins/,Mo-Fr 08:30-18:00; Sa 08:30-12:30; Su 11:30-12:30,Amcal,Q63367373
 AU-1399,anytime_fitness,Anytime Fitness,,Young,NSW,,AU,+61 2 6382 2332,https://anytimefitness.com.au/gyms/au-1399/young-nsw-2594/,,Anytime Fitness,Q4778364
 RED0005209,australia_post_au,,,YOUNG,NSW,,AU,,,,Australia Post,Q1142936
@@ -15,14 +17,19 @@ RED0005203,australia_post_au,,,YOUNG,NSW,,AU,,,,Australia Post,Q1142936
 1120,bp,BP YOUNG SOUTH,,Young,NSW,,AU,+61 2 6382 3889,,Mo-Su 06:00-21:00,BP,Q152057
 https://www.bridgestone.com.au/stores/nsw/bridgestone-service-centre-young,bridgestone_select,Bridgestone Service Centre Young,,Young,NSW,,AU,+61 2 6382 7479,https://www.bridgestone.com.au/stores/nsw/bridgestone-service-centre-young/,Mo-Fr 08:30-17:00; Sa 08:30-00:30,Bridgestone Select Tyre & Auto,Q122420123
 699,burson_auto_parts_au,YOUNG,"248 BOOROWA STREET, YOUNG NSW 2594, Australia",YOUNG,NSW,,AU,+61 2 6382 6488,,Mo-Fr 08:00-17:00; Sa 08:00-12:00,Burson Auto Parts,Q117075930
+1146,carpet_court_au,Terry Bros. Carpet Court (Young),,Young,New South Wales,,AU,+61 2 6382 3279,https://www.carpetcourt.com.au/stores/nsw/young,Mo-Fr 09:00-17:00; Sa 09:00-12:00,Carpet Court,Q117156437
 71976,cellarbrations_au,CELLARRBRATIONS AT YOUNG HOTEL,,YOUNG,NSW,,AU,+61 2 6382 1865,,Mo-Su 10:00-22:00,Cellarbrations,Q109807592
 3562,coles_au,Young,,Young,NSW,,AU,+61 2 9121 7809,,,Liquorland,Q2283837
 263001,commonwealth_bank_au,Young,,Young,NSW,,AU,,,,Commonwealth Bank,Q285328
 263002,commonwealth_bank_au,Young,,Young,NSW,,AU,,,,Commonwealth Bank,Q285328
+22YO,forty_winks_au,Forty Winks Young,,Young,New South Wales,,AU,+61 2 6382 2633,https://www.fortywinks.com.au/store-finder/nsw/young,Mo-Fr 09:00-17:00; Sa 09:00-15:00; Su 10:00-14:00,Forty Winks,Q106283438
 42680,just_group,Just Jeans Young,"., 118 Boorowa Street, Young, NSW, 2594, Australia",Young,NSW,,AU,+61 2 6382 5853,https://justjeans.jgl.com.au/shop/stores/justjeans-young,,Just Jeans,Q6316068
 young,lj_hooker_au_nz,LJ Hooker Young,,YOUNG,NSW,,AU,+61 2 6382 2991,https://young.ljhooker.com.au,Mo-Fr 09:00-17:00; Sa 09:00-12:00,LJ Hooker,Q6456509
 9501046,mcdonalds_qstore,YOUNG NSW,,Young,NSW,,AU,+61 2 6382 2488,,Mo-Su 05:00-23:00,McDonald's,Q38076
 NMA30569,nissan_europe,Young Nissan,,YOUNG,NSW,,AU,+61 2 6382 1155,http://www.youngnissan.com.au,,Nissan,Q20165
+3049,ray_white_au_nz,Ray White Rural Young,,Young,New South Wales,,AU,+61 2 6382 5800,http://raywhiteyoung.com.au,,Ray White,Q81077729
+1871,ray_white_au_nz,Ray White Young,,Young,New South Wales,,AU,+61 2 6382 5800,http://www.raywhiteyoung.com.au/,,Ray White,Q81077729
+3775,ray_white_au_nz,Ray White Rural Harden,,Harden,New South Wales,,AU,,http://raywhiteruralharden.com.au/,,Ray White,Q81077729
 10111069,shell,SHELL YOUNG,,YOUNG,NSW,,AU,+61 2 6382 1802,https://find.shell.com/au/fuel/10111069-shell-young,,Shell,Q110716465
 3819,sportspower_au,Young,,Young,NSW,,AU,+61 2 6382 7552,https://www.sportspower.com.au/pages/sportspower-young,Mo-Fr 09:00-17:30; Sa 09:00-12:00,SportsPower,Q117747652
 WZV8,telstra_au,Young,,Young,NSW,,AU,+61 1800 566 068,,Mo-Fr 09:00-17:30; Sa 09:00-13:00,Telstra,Q721162
@@ -34,5 +41,6 @@ WZV8,telstra_au,Young,,Young,NSW,,AU,+61 1800 566 068,,Mo-Fr 09:00-17:30; Sa 09:
 ,visa,,,YOUNG,NSW,,AU,,,,,
 ,visa,,,YOUNG,NSW,,AU,,,,,
 ,visa,,,YOUNG,NSW,,AU,,,,,
+,visa,,,YOUNG,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,YOUNG,NSW,,AU,,,,,
 b871bd7acfab08635a9c577941e4c3ce,western_union,AUSTRALIA POST,,Young,NSW,,AU,+61 1800 501 500,https://location.westernunion.com/au/nsw/young/b871bd7acfab08635a9c577941e4c3ce,Mo-Fr 09:00-17:00; Sa 09:00-12:30,Western Union,Q861042

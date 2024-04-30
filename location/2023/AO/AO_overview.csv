@@ -1,5 +1,5 @@
 State,Place Name,City,Establishments
-LUANDA,avis,Luanda,1
+LUA,avis,Luanda,1
 MACULUSSO,avis,Luanda,1
 UNKNOWN,deloitte,Luanda,1
 UNKNOWN,ernst_young,Luanda,1
@@ -7,7 +7,7 @@ UNKNOWN,ford,Luanda,4
 UNKNOWN,geox,LUANDA,1
 11,hugo_boss,LUANDA,1
 UNKNOWN,man_truck_and_bus,Luanda,2
-LUANDA,mercedes_benz,Luanda,1
+LUA,mercedes_benz,Luanda,1
 UNKNOWN,mercedes_benz,Lubango,1
 UNKNOWN,mercedes_benz,Lobito,1
 UNKNOWN,moneygram,LUANDA,69
@@ -91,21 +91,21 @@ UNKNOWN,visa,LUNDA NORTE,2
 UNKNOWN,visa,BEGUELA,1
 UNKNOWN,visa,SAURIMO,1
 UNKNOWN,visa,KUANDO KUBANGO,1
-LUANDA,western_union,Luanda,40
-LUANDA,western_union,Morro Bento,1
-LUANDA,western_union,Kilamba Kiaxi,1
-ZAIRE,western_union,Provincia Do Zaire,1
-LUANDA,western_union,Viana,1
-CUANZASUL,western_union,Sumbe,1
-LUANDA,western_union,Cacuao,1
-CABINDA,western_union,Cabinda,2
-ZAIRE,western_union,Soyo,1
-CUNENE,western_union,Ondjiva,1
+LUA,western_union,Luanda,40
+LUA,western_union,Morro Bento,1
+LUA,western_union,Kilamba Kiaxi,1
+ZAI,western_union,Provincia Do Zaire,1
+LUA,western_union,Viana,1
+CUS,western_union,Sumbe,1
+LUA,western_union,Cacuao,1
+CAB,western_union,Cabinda,2
+ZAI,western_union,Soyo,1
+CNN,western_union,Ondjiva,1
 NAMIBE,western_union,Namibe,1
-CUNENE,western_union,Ongiva,1
-HUILA,western_union,Lubango,1
-MALANJE,western_union,Malanje,1
-HUAMBO,western_union,Huambo,1
-LUNDANORTE,western_union,Dundu,1
-CUANZANORTE,western_union,Dondo,1
-MOXICO,western_union,Luena,1
+CNN,western_union,Ongiva,1
+HUI,western_union,Lubango,1
+MAL,western_union,Malanje,1
+HUA,western_union,Huambo,1
+LNO,western_union,Dundu,1
+CNO,western_union,Dondo,1
+MOX,western_union,Luena,1

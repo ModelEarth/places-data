@@ -1,7 +1,15 @@
 City,Place Name,Zipcode,Name
+Vitória,audi,Av. Nossa Senhora da Penha 1615 29056-245 Vitória,unknown,AC Vitória
+Vitória,bmw_group,,unknown,BM Vitória
+"Vitória, ES",deloitte,,unknown,Deloitte - Vitória
 Serra,indigo,,unknown,Shopping Montserrat
 Vitoria,marriott,,unknown,Sheraton Vitoria Hotel
+VITÓRIA,mercedes_benz,,unknown,VITORIA MOTORS LTDA.
 Vila Velha,nike,,unknown,Nike Factory Store - Vila Velha
+Vitória,nissan_europe,,unknown,KOBE VITORIA
+Vila Velha,nissan_europe,,unknown,KOBE VILA VELHA SHOPPING
+Linhares,nissan_europe,,unknown,KOBE LINHARES
+Cachoeiro de Itapemirim,nissan_europe,,unknown,KOBE CACHOEIRO DO ITAPEMIRIM
 Vitória,pague_menos_br,,unknown,Pague Menos
 Serra,pague_menos_br,,unknown,Pague Menos
 Linhares,pague_menos_br,,unknown,Pague Menos
@@ -12,6 +20,59 @@ Cariacica,pague_menos_br,,unknown,Pague Menos
 Colatina,pague_menos_br,,unknown,Pague Menos
 Aracruz,pague_menos_br,,unknown,Pague Menos
 Cachoeiro de Itapemirim,pague_menos_br,,unknown,Pague Menos
+Serra,petland_us,150 Rua Cora Coralina Pq Residencial Laranjeiras,unknown,Laranjeiras &#8211; Serra
+Vitoria,petland_us,1321 Fundos Rua Carlos Martins,unknown,Jd. Camburi / Vitoria
+Vitoria,petland_us,71 Elesbao Linhares Street,unknown,Praia do Canto
+Vila Velha,petland_us,Shopping Praia de Costa,unknown,Praia da Costa
+Vila Velha,petland_us,1008 Av. Estudante Jose Julio de Sousa,unknown,Itaparica &#8211; Vila Velha
+VILA VELHA,shell,,unknown,DIRCEU COM REPRESENTACOES LTDA
+CARIACICA,shell,,unknown,ARARA AZUL REDE DE POSTOS LTDA
+VITORIA,shell,,unknown,POSTO TRILHA LTDA
+VIANA,shell,,unknown,FLECHA SA TURISMO COM E IND
+SERRA,shell,,unknown,POSTO DE COMBUS OTAVIO EIRELI
+DOMINGOS MARTINS,shell,,unknown,AUTO POSTO PARAJU LTDA
+MARECHAL FLORIANO,shell,,unknown,R E HOFFMAM
+ALFREDO CHAVES,shell,,unknown,POSTO LEVY KAR LTDA
+GUARAPARI,shell,,unknown,POSTO VERANO LTDA
+VARGEM ALTA,shell,,unknown,POSTO VARGEM ALTA LTDA
+SANTA TERESA,shell,,unknown,POSTO FERRARI SANTA TERESA LTDA
+GUACUI,shell,,unknown,AUTO POSTO CANTAO LTDA
+ALEGRE,shell,,unknown,AUTO POSTO PEDRA DO POMBAL LTDA
+DORES DO RIO PRETO,shell,,unknown,AUTO POSTO FRONTEIRA LTDA
+SAO JOSE DO CALCADO,shell,,unknown,POSTO RESENDE LTDA
+JERONIMO MONTEIRO,shell,,unknown,POSTO SETE IRMAOS LTDA ME
+BOM JESUS DO NORTE,shell,,unknown,AUTO POSTO 2000 LTDA
+MUQUI,shell,,unknown,POSTO S E B DOS SANTOS LTDA
+IUNA,shell,,unknown,PETROLINA COM E REPRESENTACOES LTDA
+CASTELO,shell,,unknown,PEISINO & FREZZA LTDA
+CACHOEIRO DE ITAPEMIRIM,shell,,unknown,POSTO DUAS BARRAS LTDA
+VENDA NOVA DO IMIGRANTE,shell,,unknown,AUTO POSTO ESMIG LTDA
+RIO NOVO DO SUL,shell,,unknown,POSTO DIAMANTE NEGRO LTDA
+JAGUARE,shell,,unknown,POSTO JAGUAR LTDA
+SAO MATEUS,shell,,unknown,POSTO DE COMBUSTIVEL SAO MATEUS LTD
+SOORETAMA,shell,,unknown,AUTO POSTO RZ EIRELI
+VILA VALERIO,shell,,unknown,POSTO SAO CRISTOVAO LTDA
+BOA ESPERANCA,shell,,unknown,AUTO POSTO 4 RODAS LTDA
+RIO BANANAL,shell,,unknown,V C COMBUSTIVEIS E LUBRIFICANTES LT
+SAO GABRIEL DA PALHA,shell,,unknown,AUTO POSTO SHALOM LTDA
+CONCEICAO DA BARRA,shell,,unknown,POSTO COMB FERRARI BRACO DO RIO LTD
+LINHARES,shell,,unknown,AUTO POSTO TRES PONTOS LTDA
+GOVERNADOR LINDENBERG,shell,,unknown,POSTO BELA VISTA LTDA
+PINHEIROS,shell,,unknown,COOPERATIVA AGRO CENTRO SERRANA
+SAO DOMINGOS DO NORTE,shell,,unknown,POSTO GENTIL SAO DOMINGOS LTDA
+VILA PAVAO,shell,,unknown,POSTO SW LTDA
+BARRA DE SAO FRANCISCO,shell,,unknown,POSTO MILENIUM LTDA ME
+COLATINA,shell,,unknown,POSTO DE GASOLINA SAO MIGUEL LTDA
+PEDRO CANARIO,shell,,unknown,AUTO POSTO ZEZERE LTDA
+JOAO NEIVA,shell,,unknown,POSTO DE COMBUSTIVEIS JN 3 LTDA
+ARACRUZ,shell,,unknown,A P SER ARACRUZ COL BELA VISTA LTDA
+IBIRACU,shell,,unknown,POSTO DE COMB IBIRACU LTDA
+BAIXO GUANDU,shell,,unknown,POSTO E AUTO SERVICO PINHO LTDA
+ITAGUACU,shell,,unknown,SL POSTO BEIRA RIO LTDA
+MARATAIZES,shell,,unknown,POSTO ECLIPSE REV & SERV LTDA
+ICONHA,shell,,unknown,AUTO POSTO CENTRAL LTDA
+ITARANA,shell,,unknown,POSTO SANTA EDWIGES LTDA
+VITÓRIA,smart,,unknown,VITORIA MOTORS LTDA.
 CONCEICAO DA BARRA,visa,,unknown,unknown
 SAO MATEUS,visa,,unknown,unknown
 PEDRO CANARIO,visa,,unknown,unknown
@@ -20,6 +81,7 @@ MONTANHA,visa,,unknown,unknown
 JAGUARE,visa,,unknown,unknown
 BOA ESPERANCA,visa,,unknown,unknown
 SOORETAMA,visa,,unknown,unknown
+PONTO BELO,visa,,unknown,unknown
 LINHARES,visa,,unknown,unknown
 NOVA VENECIA,visa,,unknown,unknown
 ARACRUZ,visa,,unknown,unknown
@@ -29,9 +91,13 @@ SAO GABRIEL DA PALHA,visa,,unknown,unknown
 GOVERNADOR LINDENBERG,visa,,unknown,unknown
 FUNDAO,visa,,unknown,unknown
 SERRA,visa,,unknown,unknown
+JOAO NEIVA,visa,,unknown,unknown
 IBIRACU,visa,,unknown,unknown
+MARILANDIA,visa,,unknown,unknown
+AGUIA BRANCA,visa,,unknown,unknown
 VITORIA,visa,,unknown,unknown
 BARRA DE SAO FRANCISCO,visa,,unknown,unknown
+AGUA DOCE DO NORTE,visa,,unknown,unknown
 COLATINA,visa,,unknown,unknown
 VILA VELHA,visa,,unknown,unknown
 CARIACICA,visa,,unknown,unknown
@@ -39,14 +105,18 @@ PANCAS,visa,,unknown,unknown
 SAO ROQUE DO CANAA,visa,,unknown,unknown
 VIANA,visa,,unknown,unknown
 SANTA TERESA,visa,,unknown,unknown
+MANTENOPOLIS,visa,,unknown,unknown
 GUARAPARI,visa,,unknown,unknown
 SANTA MARIA DE JETIBA,visa,,unknown,unknown
+ITAGUACU,visa,,unknown,unknown
 BAIXO GUANDU,visa,,unknown,unknown
+DOMINGOS MARTINS,visa,,unknown,unknown
 MARECHAL FLORIANO,visa,,unknown,unknown
 ANCHIETA,visa,,unknown,unknown
 ALFREDO CHAVES,visa,,unknown,unknown
+LARANJA DA TERRA,visa,,unknown,unknown
 PIUMA,visa,,unknown,unknown
-DOMINGOS MARTINS,visa,,unknown,unknown
+ICONHA,visa,,unknown,unknown
 AFONSO CLAUDIO,visa,,unknown,unknown
 ITAPEMIRIM,visa,,unknown,unknown
 MARATAIZES,visa,,unknown,unknown
@@ -57,9 +127,19 @@ RIO NOVO DO SUL,visa,,unknown,unknown
 CONCEICAO DO CASTELO,visa,,unknown,unknown
 CASTELO,visa,,unknown,unknown
 C ITAPEMIRIM,visa,,unknown,unknown
+IBATIBA,visa,,unknown,unknown
+MUNIZ FREIRE,visa,,unknown,unknown
+IUNA,visa,,unknown,unknown
 JERONIMO MONTEIRO,visa,,unknown,unknown
 ALEGRE,visa,,unknown,unknown
 MUQUI,visa,,unknown,unknown
+IRUPI,visa,,unknown,unknown
 MIMOSO DO SUL,visa,,unknown,unknown
+GUACUI,visa,,unknown,unknown
 SAO JOSE DO CALCADO,visa,,unknown,unknown
+Guarapari,western_union,,unknown,BAVEL OPERADORA DE TURISMO LTDA
 Vilha Velha,western_union,,unknown,EUROPA CAMBIO
+Vila Velha,western_union,,unknown,MEDLEY VIAGENS TURISMO E CAMBIO LTDA
+Vitoria,western_union,,unknown,IFP DC VITORIA CAMBURI
+Serra,western_union,,unknown,DAYCAMBIO SHOPPING MESTRE ALVARO
+Colatina,western_union,,unknown,UNITOUR   UNIMUNDI VIAGENS E TURISMO LTD

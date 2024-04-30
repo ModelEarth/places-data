@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406321,aldi_sud_au,ALDI Warilla,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/warilla/43-57-shellharbour-road,"Mo-We 08:30-19:00,08:30-20:00; Th 08:30-20:00; Fr-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
 RED0004886,australia_post_au,,,BARRACK HEIGHTS,NSW,,AU,,,,Australia Post,Q1142936
 RED0004884,australia_post_au,,,BARRACK HEIGHTS,NSW,,AU,,,,Australia Post,Q1142936
 RED0004890,australia_post_au,,,MOUNT WARRIGAL,NSW,,AU,,,,Australia Post,Q1142936
@@ -14,6 +15,7 @@ RED0004897,australia_post_au,,,WINDANG,NSW,,AU,,,,Australia Post,Q1142936
 248663_PO,australia_post_au,WINDANG LPO,,WINDANG,NSW,,AU,+61 2 4295 1679,,,Australia Post,Q1142936
 2407,bakers_delight,Bakers Delight Warilla Grove,,Warilla,NSW,,AU,+61 2 4296 6744,https://www.bakersdelight.com.au/bakery-locator/warilla-grove/,Mo-Fr 07:00-18:00; Sa-Su 07:00-17:30,Bakers Delight,Q4849261
 21950305,bottlemart_au,Lake Illawarra Hotel,,,NSW,,AU,+61 2 4297 1565,,,Bottlemart,Q102863175
+1131,carpet_court_au,Warilla Carpet Court,,Warilla,New South Wales,,AU,+61 2 4296 8097,https://www.carpetcourt.com.au/stores/nsw/warilla,Mo-Fr 09:00-18:00; Sa 09:00-13:00,Carpet Court,Q117156437
 262368,cellarbrations_au,CELLARBRATIONS AT MOUNT WARRIGAL,,MOUNT WARRIGAL,NSW,,AU,+61 2 4297 0564,,Mo-Th 09:00-19:00; Fr-Sa 09:00-20:00; Su 10:00-19:00,Cellarbrations,Q109807592
 067,city_beach_au,Shell Harbour,"City Beach Stockland Shellharbour, Shop-2005 211 Lake Entrance Rd.",Shellharbour,NSW,,AU,+61 2 4251 8910,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,City Beach,Q16958619
 3369,coles_au,Shellharbour,,Shellharbour,NSW,,AU,+61 2 4295 8380,,,Liquorland,Q2283837
@@ -26,12 +28,14 @@ GRG2,compleat_angler_camping_world_au,Compleat Angler Shellharbour,,Windang,NSW,
 9500415,mcdonalds_qstore,WARILLA NSW,,Warilla,NSW,,AU,+61 2 4297 3641,,24/7,McDonald's,Q38076
 98,nutrition_warehouse_au,Shellharbour,,Warilla,NSW,,AU,+61 2 4296 0629,https://www.nutritionwarehouse.com.au/pages/shellharbour-vitamins-and-supplements,Mo-We 09:00-17:30; Th 09:00-18:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Nutrition Warehouse,Q117747424
 2331,seven_eleven_au,Lake Illawarra,,Lake Illawarra,NSW,,AU,+61 2 4295 5636,,24/7,7-Eleven,Q259340
+8796389244951,thebodyshop,Shellharbour,,Shellharbo,New South Wales,,AU,,https://www.thebodyshop.com/en-au/store-details/shellharbour/5903,,The Body Shop,Q837851
 ,visa,,,BARRACK HEIGHTS,NSW,,AU,,,,,
 ,visa,,,MOUNT WARRIGAL,NSW,,AU,,,,,
 ,visa,,,MT WARRIGAL,NSW,,AU,,,,,
 ,visa,,,BARRACK HEIGHTS,NSW,,AU,,,,,
 ,visa,,,WARILLA,NSW,,AU,,,,,
 ,visa,,,WARILLA,NSW,,AU,,,,,
+,visa,,,WARILLA,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,LAKE ILLAWARRA,NSW,,AU,,,,,
 ,visa,,,LAKE ILLAWARRA,NSW,,AU,,,,,
 ,visa,,,LAKE ILLAWARRA,NSW,,AU,,,,,

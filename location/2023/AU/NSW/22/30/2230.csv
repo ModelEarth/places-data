@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#1032500804,aldi_sud_au,ALDI Woolooware Bay,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/woolooware-bay/455-461-captain-cook-dr,"Mo-We 08:30-19:00,08:30-20:00; Th 08:30-21:00; Fr-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
 AU-1207,anytime_fitness,Anytime Fitness,,Cronulla,NSW,,AU,+61 2 4211 4225,https://anytimefitness.com.au/gyms/au-1207/cronulla-nsw-2230/,,Anytime Fitness,Q4778364
 RED0017928,australia_post_au,,,BUNDEENA,NSW,,AU,,,,Australia Post,Q1142936
 RED0017929,australia_post_au,,,BUNDEENA,NSW,,AU,,,,Australia Post,Q1142936
@@ -38,9 +39,14 @@ RED0017942,australia_post_au,,,CRONULLA,NSW,,AU,,,,Australia Post,Q1142936
 /clubs/wanda/,fitness_first_au,Wanda,,Cronulla,Nsw,,AU,+61 2 8556 0600,https://www.fitnessfirst.com.au/clubs/wanda/,24/7,Fitness First,Q127120
 9,kidstuff_au,Cronulla,,Cronulla,NSW,,AU,+61 2 9527 5588,,Mo-Sa 09:00-17:30; Su 09:00-17:00,Kidstuff,Q117746407
 https://www.mcgrath.com.au/offices/17-cronulla,mcgrath_au,McGrath Cronulla,,Cronulla,NSW,,AU,+61 2 8525 9999,https://www.mcgrath.com.au/offices/17-cronulla,Mo-Fr 09:00-17:30; Sa 09:00-16:00,McGrath,Q105290661
+115294,mr_liquor_au,Mr Liquor Cronulla,"17 The Kingsway, Cronulla",Sydney,New South Wales,,AU,+61 2 9527 3562,,Mo-Th 09:00-21:00; Fr-Sa 09:00-22:00; Su 10:00-20:00,Mr Liquor,Q117822077
 OF2399,oporto_au,Cronulla,,Cronulla,NSW,,AU,+61 2 9527 0889,https://www.oporto.com.au/locations/cronulla,Mo-Th 09:30-21:30; Fr-Sa 09:30-22:00; Su 09:30-21:30,Oporto,Q4412342
+3683,ray_white_au_nz,Ray White Cronulla - Alex Pitsis Division,,Cronulla,New South Wales,,AU,+61 2 9523 3383,https://raywhitesutherlandshire.com.au,,Ray White,Q81077729
+2368,ray_white_au_nz,Ray White Sutherland Shire - Cronulla,,Cronulla,New South Wales,,AU,+61 2 9523 3383,http://raywhitecronulla.com.au/,,Ray White,Q81077729
+233,ray_white_au_nz,Ray White Bundeena,,Bundeena,New South Wales,,AU,+61 2 9527 7733,https://raywhitebundeena.com.au/,,Ray White,Q81077729
 2004,seven_eleven_au,Cronulla,,Cronulla,NSW,,AU,+61 2 9527 1217,,24/7,7-Eleven,Q259340
 2209,seven_eleven_au,Woolooware,,Woolooware,NSW,,AU,+61 2 9523 0380,,24/7,7-Eleven,Q259340
+2877,snap_fitness,Cronulla,20 Gerrale St,"Cronulla, Sydney",New South Wales,,AU,+61 477 733 435,https://www.snapfitness.com/au/gyms/cronulla,24/7,Snap Fitness,Q7547254
 ,visa,,,BUNDEENA,NSW,,AU,,,,,
 ,visa,,,BUNDEENA,NSW,,AU,,,,,
 ,visa,,,WOOLOOWARE,NSW,,AU,,,,,
@@ -48,6 +54,7 @@ OF2399,oporto_au,Cronulla,,Cronulla,NSW,,AU,+61 2 9527 0889,https://www.oporto.c
 ,visa,,,CRONULLA,NSW,,AU,,,,,
 ,visa,,,WOOLOOWARE,NSW,,AU,,,,,
 ,visa,,,CRONULLA,NSW,,AU,,,,,
+,visa,,,CRONULLA,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,CRONULLA,NSW,,AU,,,,,
 ,visa,,,CRONULLA,NSW,,AU,,,,,
 ,visa,,,CRONULLA,NSW,,AU,,,,,

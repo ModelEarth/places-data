@@ -2,6 +2,7 @@ City,Place Name,Zipcode,Name
 San Giorgio di Mantova,arcaplanet_it,,unknown,Arcaplanet
 Curtatone,arcaplanet_it,,unknown,Arcaplanet
 Borgo Virgilio,arcaplanet_it,,unknown,Arcaplanet
+Ricadi VV,avis,,unknown,Avis Italy Ricadi VV
 PORTO MANTOVANO,bmw_group,,unknown,MOTOR SERVICE CASTELLI SNC di Castelli Andrea e Davide
 PEGOGNAGA,bmw_group,,unknown,MORETTI BRUNO SRL
 CASTIGLIONE DELLE STIVIERE,bmw_group,,unknown,TULLO PEZZO SRL
@@ -21,6 +22,8 @@ unknown,conad_it,PIAZZA VIRGILIO 3/4 46047 PORTO MANTOVANO,unknown,Conad
 unknown,conad_it,VIA GIUSEPPE PACCHIONI ANG. VIA UNIONE EUROPEA SNC 46045 MARMIROLO,unknown,Conad City
 unknown,conad_it,VIA GUERZONI 66 46042 CASTEL GOFFREDO,unknown,Conad
 unknown,conad_it,VIA CALLISTO PIAZZA 34 46043 CASTIGLIONE DELLE STIVIERE,unknown,Conad
+Mantova,deichmann,,unknown,DEICHMANN negozio Mantova Piazzale Cesare Beccaria 1
+Curtatone,deichmann,,unknown,DEICHMANN negozio Curtatone Via Generale De Laugier
 Mantova,gamestop_it,,unknown,MANTOVA
 Curtatone  Montanara,gamestop_it,,unknown,CURTATONE MONTANARA
 Borgo Virgilio,giunti_al_punto_it,Piazzale Commercio 1 c/o Centro Commerciale Virgilio 46034 Borgo Virgilio MN,unknown,Libreria Giunti al Punto Virgilio
@@ -71,6 +74,8 @@ unknown,remax_it,Via D'Azeglio 11 46019 Viadana MN Italia,unknown,RE/MAX Golden 
 Dosolo,shell,,unknown,Dosolo
 Castel Goffredo,shell,,unknown,Castel Goffredo
 unknown,skoda,,unknown,MUTTI AUTO SNC DI M.FRIGONI & C.
+Magenta,tigota_it,,unknown,Tigotà
+Mantova,tigota_it,,unknown,Tigotà
 SAN SILVESTRO - CURTATONE,visa,,unknown,unknown
 MANTOVA,visa,,unknown,unknown
 CASTIGLIONE DELLE STIVIER,visa,,unknown,unknown
@@ -131,3 +136,30 @@ CASTIGLIONE DELLE STIVIE,visa,,unknown,unknown
 CASTIGLIONE DELLE STIVIERE,visa,,unknown,unknown
 MONZAMBANO,visa,,unknown,unknown
 PONTI SUL MINCIO,visa,,unknown,unknown
+Sermide,western_union,,unknown,LA BAIA VIAGGI DI BAUTTA SIMONA S A S
+Borgo Mantovano,western_union,,unknown,TABACCHERIA CALCIOLARI DI CALCIOLARI ILA
+Ostiglia,western_union,,unknown,K H MULTISERVIZI SI WAQAS KHAN
+Castelbelforte,western_union,,unknown,SCACCO MATTO DI TURRA PAMELA
+Poggio Rusco,western_union,,unknown,PASADENA VIAGGI DI CHESI LARA
+Roncoferraro,western_union,,unknown,WEB CAFE DI BERTOLINI DAVIDE E C  SAS
+Quistello,western_union,,unknown,MONESI TAZIO
+Castel D Ario,western_union,,unknown,SUMAN ASIAN FOOD STORE DI S M
+San Giorgio Bigarello,western_union,,unknown,INTERNATIONAL FOOD MARKET DI MAZOUZ SAKI
+Pegognaga,western_union,,unknown,IL CENTRO CONTABILE DI CENNA GIULIANA
+Marmirolo,western_union,,unknown,VINCENZI MONICA
+Gonzaga,western_union,,unknown,CHAUDHARY DI QAYYUM MARWA
+Ponti Sul Mincio,western_union,,unknown,ANTONINI MARCO
+Mantova,western_union,,unknown,BISMILLAH SHOP S N C DI CHOWDHURY TAREK
+Porto Mantovano,western_union,,unknown,CUCUZZA GIAMBATTISTA
+Cavriana,western_union,,unknown,LORY DI NAKO LORANA
+Suzzara,western_union,,unknown,TABACCHERIA CENTRALE VOLPONI ELEONORA
+Goito,western_union,,unknown,BUGANZA ALESSANDRO
+Castiglione Delle Stiviere,western_union,,unknown,NODARI BEATRICE
+Marcaria,western_union,,unknown,BONI PATRIZIA
+Guidizzolo,western_union,,unknown,OASI 74 DI DE BERNARDO M AND ZICARO L SN
+Castel Goffredo,western_union,,unknown,MINIMARKET DI AKTHER RESMA
+Commessaggio,western_union,,unknown,ARCOBALENO DI VIGNOLI SERENELL
+Asola,western_union,,unknown,INDIAN ALIMENTARI DI KUMAR HARISH
+Viadana,western_union,,unknown,TABACCHERIA DI S PIETRO DI VERDI ANGELO
+Bozzolo,western_union,,unknown,MEDOLA SANDRA
+Sabbioneta,western_union,,unknown,GRAGLIA GIANCARLO

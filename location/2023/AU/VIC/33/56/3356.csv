@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406304,aldi_sud_au,ALDI Sebastopol,,,Victoria,,AU,+61 132534,https://store.aldi.com.au/vic/sebastopol/31-35-albert-street,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr-Su 08:30-20:00",ALDI,Q41171672
 RED0009464,australia_post_au,,,DELACOMBE,VIC,,AU,,,,Australia Post,Q1142936
 RED0009431,australia_post_au,,,SEBASTOPOL,VIC,,AU,,,,Australia Post,Q1142936
 RED0009388,australia_post_au,,,SEBASTOPOL,VIC,,AU,,,,Australia Post,Q1142936
@@ -21,6 +22,7 @@ RED0009467,australia_post_au,,,SEBASTOPOL,VIC,,AU,,,,Australia Post,Q1142936
 5394,hungry_jacks,Sebastopol,,Sebastopol,VIC,,AU,+61 3 8721 0304,,,Hungry Jack's,Q3036373
 9501193,mcdonalds_qstore,SEBASTOPOL VIC,,Sebastopol,VIC,,AU,+61 3 5332 0901,,Mo-Su 06:00-00:00,McDonald's,Q38076
 9502025,mcdonalds_qstore,DELACOMBE VIC,,Delacombe,VIC,,AU,+61 3 4333 4600,,24/7,McDonald's,Q38076
+37,national_tiles_au,Ballarat,,Ballarat,Victoria,,AU,+61 3 5335 7633,https://www.nationaltiles.com.au/locations/ballarat,Mo-Fr 07:30-17:00; Sa 09:00-15:00,National Tiles,Q117157007
 3172,petstock_au,Petstock VET Delacombe,,Delacombe,VIC,,AU,+61 3 5309 2323,https://www.petstock.com.au/pages/store/petstock-vet-delacombe,Tu-Th 09:00-18:00,Petstock,Q106540728
 1368,seven_eleven_au,Sebastopol,,Sebastopol,VIC,,AU,+61 3 5335 6307,,24/7,7-Eleven,Q259340
 1394,seven_eleven_au,Delacombe,,Delacomb,VIC,,AU,+61 3 5335 6728,,24/7,7-Eleven,Q259340
@@ -28,6 +30,7 @@ RED0009467,australia_post_au,,,SEBASTOPOL,VIC,,AU,,,,Australia Post,Q1142936
 U3RvcmU6MTE1,sydney_tools_au,Ballarat,,Delacombe,VIC,,AU,+61 3 7044 0813,https://sydneytools.com.au/stores/vic/ballarat,Mo-We 07:00-17:30; Th 07:00-20:00; Fr 07:00-17:30; Sa-Su 08:00-16:00,Sydney Tools,Q116779309
 030faa4a-d1b3-4799-b26d-881cd5e21eb1,thirsty_camel_au,Cattle Yards Inn - Ballarat,"1015 Latrobe Street, Ballarat",,VIC,,AU,+61 3 5335 8040,https://www.thirstycamel.com.au/stores/cattle-yards-inn,Mo-Sa 11:00-01:00; Su 11:00-23:00,Thirsty Camel,Q113503937
 3316,tradelink_au,Ballarat,"901a La Trobe Street, Delacombe VIC 3356",Delacombe,VIC,,AU,+61 3 5247 7120,,Mo-Fr 07:00-17:00; Sa 08:00-11:00,Tradelink,Q120648432
+,visa,,,DELACOMBE,VICTORIA,,AU,,,,,
 ,visa,,,DELACOMBE,VIC,,AU,,,,,
 ,visa,,,SEBASTOPOL,VIC,,AU,,,,,
 ,visa,,,DELACOMBE,VIC,,AU,,,,,
@@ -35,3 +38,4 @@ U3RvcmU6MTE1,sydney_tools_au,Ballarat,,Delacombe,VIC,,AU,+61 3 7044 0813,https:/
 ,visa,,,SEBASTOPOL,VIC,,AU,,,,,
 ,visa,,,SEBASTOPOL,VIC,,AU,,,,,
 ,visa,,,SEBASTOPOL,VIC,,AU,,,,,
+,visa,,,SEBASTOPOL,VICTORIA,,AU,,,,,

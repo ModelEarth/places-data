@@ -1,22 +1,22 @@
 State,Place Name,City,Establishments
-BJELOVARSKOBILOGORSKA,a1_hr,Bjelovar,1
-MEDIMURSKA,a1_hr,Čakovec,1
-DUBROVACKONERETVANSKA,a1_hr,Dubrovnik,1
-KARLOVACKA,a1_hr,Karlovac,1
-KOPRIVNICKOKRIZEVACKA,a1_hr,Koprivnica,1
-OSJECKOBARANJSKA,a1_hr,Osijek,2
-POZESKOSLAVONSKA,a1_hr,Požega,1
-ISTARSKA,a1_hr,Pula,1
-PRIMORSKOGORANSKA,a1_hr,Rijeka,1
-SISACKOMOSLAVACKA,a1_hr,Sisak,1
-BRODSKOPOSAVSKA,a1_hr,Slavonski Brod,1
-SPLITSKODALMATINSKA,a1_hr,Split,3
-SIBENSKOKNINISKA,a1_hr,Šibenik,1
-VARAZDINSKA,a1_hr,Varaždin,1
-ZAGREBACKA,a1_hr,Velika Gorica,1
-VUKOVARSKOSRIJEMSKA,a1_hr,Vukovar,1
-ZADARSKA,a1_hr,Zadar,1
-GRADZAGREB,a1_hr,Zagreb,7
+07,a1_hr,Bjelovar,1
+20,a1_hr,Čakovec,1
+19,a1_hr,Dubrovnik,1
+04,a1_hr,Karlovac,1
+06,a1_hr,Koprivnica,1
+14,a1_hr,Osijek,2
+11,a1_hr,Požega,1
+18,a1_hr,Pula,1
+08,a1_hr,Rijeka,1
+03,a1_hr,Sisak,1
+12,a1_hr,Slavonski Brod,1
+17,a1_hr,Split,3
+15,a1_hr,Šibenik,1
+05,a1_hr,Varaždin,1
+21,a1_hr,Velika Gorica,1
+16,a1_hr,Vukovar,1
+13,a1_hr,Zadar,1
+21,a1_hr,Zagreb,7
 UNKNOWN,accor,unknown,3
 UNKNOWN,adidas,Zagreb,1
 UNKNOWN,adidas,Sesvete-Kraljevac,2
@@ -29,26 +29,26 @@ UNKNOWN,alamo,Pula,1
 UNKNOWN,alamo,Rijeka,1
 UNKNOWN,alamo,Split,1
 UNKNOWN,alamo,Zadar,1
-ZADARSKA,audi,Zadar,1
-GRADZAGREB,audi,Zagreb,3
-SPLITSKODALMATINSKA,audi,Split,2
-OSJECKOBARANJSKA,audi,Osijek,2
-GRADZAGREB,audi,Sesvete,1
-MEDIMURSKA,audi,Cakovec,1
-ISTARSKA,audi,Pula,1
-DUBROVACKONERETVANSKA,audi,Mlini,1
-PRIMORSKOGORANSKA,audi,Rijeka,1
-SPLITSKODALMATINSKA,audi,Solin,1
-VARAZDINSKA,audi,Varazdin,1
+13,audi,Zadar,1
+21,audi,Zagreb,3
+17,audi,Split,2
+14,audi,Osijek,2
+21,audi,Sesvete,1
+20,audi,Cakovec,1
+18,audi,Pula,1
+19,audi,Mlini,1
+08,audi,Rijeka,1
+17,audi,Solin,1
+05,audi,Varazdin,1
 11,aveda,RIJEKA,1
-DUBROVNIK,avis,Dubrovnik,1
-ZAGREB,avis,Zagreb,1
-ZADAR,avis,Zadar,1
-SPLIT,avis,Split,1
+19,avis,Dubrovnik,1
+21,avis,Zagreb,1
+13,avis,Zadar,1
+17,avis,Split,1
 UNKNOWN,best_in_parking,unknown,19
 SREDIŠNJAHRVATSKA,bipa_hr,Zagreb,31
-ISTRAISJEVERNOPRIMORJE,bipa_hr,Poreč,2
-DALMACIJA,bipa_hr,Split,9
+18,bipa_hr,Poreč,2
+17,bipa_hr,Split,9
 SREDIŠNJAHRVATSKA,bipa_hr,Sesvete,1
 SREDIŠNJAHRVATSKA,bipa_hr,Zaprešić,2
 SREDIŠNJAHRVATSKA,bipa_hr,Samobor,1
@@ -61,79 +61,78 @@ SREDIŠNJAHRVATSKA,bipa_hr,Dugo Selo,1
 SREDIŠNJAHRVATSKA,bipa_hr,Prelog,1
 SREDIŠNJAHRVATSKA,bipa_hr,Sisak,2
 SREDIŠNJAHRVATSKA,bipa_hr,Bjelovar,2
-SLAVONIJAIBARANJA,bipa_hr,Virovitica,1
-SLAVONIJAIBARANJA,bipa_hr,Beli Manastir,1
-SLAVONIJAIBARANJA,bipa_hr,Slavonski Brod,3
+14,bipa_hr,Virovitica,1
+14,bipa_hr,Beli Manastir,1
+14,bipa_hr,Slavonski Brod,3
 SREDIŠNJAHRVATSKA,bipa_hr,Našice,1
-SLAVONIJAIBARANJA,bipa_hr,Osijek,3
-SLAVONIJAIBARANJA,bipa_hr,Đakovo,1
-SLAVONIJAIBARANJA,bipa_hr,Vinkovci,1
-SLAVONIJAIBARANJA,bipa_hr,Valpovo,1
-ISTRAISJEVERNOPRIMORJE,bipa_hr,Rijeka,4
-ISTRAISJEVERNOPRIMORJE,bipa_hr,Opatija,1
-ISTRAISJEVERNOPRIMORJE,bipa_hr,Crikvenica,1
-ISTRAISJEVERNOPRIMORJE,bipa_hr,Omišalj,1
-ISTRAISJEVERNOPRIMORJE,bipa_hr,Mali Lošinj,1
-ISTRAISJEVERNOPRIMORJE,bipa_hr,Senj,1
-DALMACIJA,bipa_hr,Zadar,4
-DALMACIJA,bipa_hr,Vodice,1
-DALMACIJA,bipa_hr,Solin,1
-DALMACIJA,bipa_hr,Sinj,1
-DALMACIJA,bipa_hr,Makarska,2
-DALMACIJA,bipa_hr,Metković,1
-DALMACIJA,bipa_hr,Imotski,1
-ISTRAISJEVERNOPRIMORJE,bipa_hr,Pazin,1
-DALMACIJA,bipa_hr,Šibenik,2
+14,bipa_hr,Osijek,3
+14,bipa_hr,Đakovo,1
+14,bipa_hr,Vinkovci,1
+14,bipa_hr,Valpovo,1
+18,bipa_hr,Rijeka,4
+18,bipa_hr,Opatija,1
+18,bipa_hr,Crikvenica,1
+18,bipa_hr,Omišalj,1
+18,bipa_hr,Mali Lošinj,1
+18,bipa_hr,Senj,1
+17,bipa_hr,Zadar,4
+17,bipa_hr,Vodice,1
+17,bipa_hr,Solin,1
+17,bipa_hr,Sinj,1
+17,bipa_hr,Makarska,2
+17,bipa_hr,Metković,1
+17,bipa_hr,Imotski,1
+18,bipa_hr,Pazin,1
+17,bipa_hr,Šibenik,2
 SREDIŠNJAHRVATSKA,bipa_hr,Koprivnica,1
-SLAVONIJAIBARANJA,bipa_hr,Donji Miholjac,1
-ISTRAISJEVERNOPRIMORJE,bipa_hr,Rab,1
-DALMACIJA,bipa_hr,Knin,1
-ISTRAISJEVERNOPRIMORJE,bipa_hr,Kastav,1
-SLAVONIJAIBARANJA,bipa_hr,Vukovar,1
-ISTRAISJEVERNOPRIMORJE,bipa_hr,Matulji,1
-SLAVONIJAIBARANJA,bipa_hr,Nova Gradiška,1
-ISTRAISJEVERNOPRIMORJE,bipa_hr,Rovinj,1
+14,bipa_hr,Donji Miholjac,1
+18,bipa_hr,Rab,1
+17,bipa_hr,Knin,1
+18,bipa_hr,Kastav,1
+14,bipa_hr,Vukovar,1
+18,bipa_hr,Matulji,1
+14,bipa_hr,Nova Gradiška,1
+18,bipa_hr,Rovinj,2
 SREDIŠNJAHRVATSKA,bipa_hr,Velika Gorica,2
-DALMACIJA,bipa_hr,Korčula,1
-ISTRAISJEVERNOPRIMORJE,bipa_hr,Viškovo,1
+17,bipa_hr,Korčula,1
+18,bipa_hr,Viškovo,1
 SREDIŠNJAHRVATSKA,bipa_hr,Zlatar,1
-ISTRAISJEVERNOPRIMORJE,bipa_hr,Pula,3
-DALMACIJA,bipa_hr,Novalja,1
-ISTRAISJEVERNOPRIMORJE,bipa_hr,Umag,1
-DALMACIJA,bipa_hr,Trogir,2
+18,bipa_hr,Pula,3
+17,bipa_hr,Novalja,1
+18,bipa_hr,Umag,1
+17,bipa_hr,Trogir,2
 SREDIŠNJAHRVATSKA,bipa_hr,Lepoglava,1
-DALMACIJA,bipa_hr,Benkovac,1
+17,bipa_hr,Benkovac,1
 SREDIŠNJAHRVATSKA,bipa_hr,Jastrebarsko,1
 UNKNOWN,bipa_hr,Garešnica,1
 UNKNOWN,bipa_hr,Bibinje,1
 SREDIŠNJAHRVATSKA,bipa_hr,Ludbreg,1
-SLAVONIJAIBARANJA,bipa_hr,Županja,1
+14,bipa_hr,Županja,1
 SREDIŠNJAHRVATSKA,bipa_hr,Daruvar,1
-SLAVONIJAIBARANJA,bipa_hr,Požega,1
+14,bipa_hr,Požega,1
 SREDIŠNJAHRVATSKA,bipa_hr,Križevci,1
 SREDIŠNJAHRVATSKA,bipa_hr,Kutina,1
 SREDIŠNJAHRVATSKA,bipa_hr,Vrbovec,1
 SREDIŠNJAHRVATSKA,bipa_hr,Ogulin,1
 SREDIŠNJAHRVATSKA,bipa_hr,Ivanec,1
-ISTRAISJEVERNOPRIMORJE,bipa_hr,Krk,1
+18,bipa_hr,Krk,1
 SREDIŠNJAHRVATSKA,bipa_hr,Zabok,1
-SLAVONIJAIBARANJA,bipa_hr,Slatina,1
+14,bipa_hr,Slatina,1
 SREDIŠNJAHRVATSKA,bipa_hr,Rakovica,1
-DALMACIJA,bipa_hr,Dubrovnik,1
-ISTRA,bipa_hr,Rovinj,1
-ZAGREB,bipa_hr,Grad Zagreb,1
-PRIMORSKOGORANSKAŽUPANIJA,bipa_hr,Kukuljanovo,1
-GRADZAGREB,bipa_hr,Zagreb,1
-LIKA,bipa_hr,Gospić,1
-VARAŽDINSKA,bipa_hr,Novi Marof,1
+17,bipa_hr,Dubrovnik,1
+21,bipa_hr,Grad Zagreb,1
+08,bipa_hr,Kukuljanovo,1
+21,bipa_hr,Zagreb,1
+09,bipa_hr,Gospić,1
+05,bipa_hr,Novi Marof,1
 UNKNOWN,bmw_group,Zadar,1
 UNKNOWN,bmw_group,Pula,1
-DALMATIEN,bmw_group,Split,1
+17,bmw_group,Split,1
 UNKNOWN,bmw_group,Slavonski Brod,1
-ZUPANIJAMEDIMURSKA,bmw_group,Cakovec,1
+20,bmw_group,Cakovec,1
 UNKNOWN,bmw_group,Rijeka,1
 UNKNOWN,bmw_group,Zagreb,2
-OSJECKOBARANJSKAZUPANIJA,bmw_group,Osijek,1
+14,bmw_group,Osijek,1
 UNKNOWN,box_now,unknown,468
 UNKNOWN,calvin_klein,Zagreb,1
 UNKNOWN,calvin_klein,Sv. Kriz Zacretje,1
@@ -157,43 +156,43 @@ UNKNOWN,c_and_a,Karlovac,1
 UNKNOWN,c_and_a,"Donji Kneginec, Turcin",1
 UNKNOWN,c_and_a,Cakovec,1
 UNKNOWN,c_and_a,Bjelovar,1
-ZAGREBAČKAŽUPANIJA,deichmann,Velika Gorica,1
-ZAGREBAČKAŽUPANIJA,deichmann,Samobor,1
-ZADARSKAŽUPANIJA,deichmann,Zadar,1
-VUKOVARSKOSRIJEMSKAŽUPANIJA,deichmann,Vukovar,1
-VUKOVARSKOSRIJEMSKAŽUPANIJA,deichmann,Vinkovci,1
-VIROVITIČKOPODRAVSKAŽUPANIJA,deichmann,Virovitica,1
-VARAŽDINSKAŽUPANIJA,deichmann,Varazdin,1
-VARAŽDINSKAŽUPANIJA,deichmann,Turčin,1
-SPLITSKODALMATINSKAŽUPANIJA,deichmann,Trogir,1
-SPLITSKODALMATINSKAŽUPANIJA,deichmann,Split,3
-SPLITSKODALMATINSKAŽUPANIJA,deichmann,Makarska,1
-SPLITSKODALMATINSKAŽUPANIJA,deichmann,Imotski,1
-SISAČKOMOSLAVAČKAŽUPANIJA,deichmann,Sisak,1
-SISAČKOMOSLAVAČKAŽUPANIJA,deichmann,Kutina,1
-ŠIBENSKOKNINSKAŽUPANIJA,deichmann,Šibenik,1
-PRIMORSKOGORANSKAŽUPANIJA,deichmann,Rijeka,2
-PRIMORSKOGORANSKAŽUPANIJA,deichmann,Kukuljanovo,1
-PRIMORSKOGORANSKAŽUPANIJA,deichmann,Krk,1
-PRIMORSKOGORANSKAŽUPANIJA,deichmann,Crikvenica,1
-POŽEŠKOSLAVONSKAŽUPANIJA,deichmann,Požega,1
-OSJEČKOBARANJSKAŽUPANIJA,deichmann,Đakovo,1
-OSJEČKOBARANJSKAŽUPANIJA,deichmann,Valpovo,1
-OSJEČKOBARANJSKAŽUPANIJA,deichmann,Osijek,2
-OSJEČKOBARANJSKAŽUPANIJA,deichmann,Nasice,1
-MEĐIMURSKAŽUPANIJA,deichmann,Čakovec,1
-KOPRIVNIČKOKRIŽEVAČKAŽUPANIJA,deichmann,Križevci,1
-KOPRIVNIČKOKRIŽEVAČKAŽUPANIJA,deichmann,Koprivinca,1
-KARLOVAČKAŽUPANIJA,deichmann,Karlovac,1
-ISTARSKAŽUPANIJA,deichmann,Pula,1
-ISTARSKAŽUPANIJA,deichmann,Poreč,1
-GRADZAGREB,deichmann,Zagreb,7
-GRADZAGREB,deichmann,Sesvete,1
-DUBROVAČKONERETVANSKAŽUPANIJA,deichmann,Dubrovnik,1
-BRODSKOPOSAVSKAŽUPANIJA,deichmann,Slavonski Brod,2
-BRODSKOPOSAVSKAŽUPANIJA,deichmann,Nova Gradiska,1
-BJELOVARSKOBILOGORSKAŽUPANIJA,deichmann,Daruvar,1
-BJELOVARSKOBILOGORSKAŽUPANIJA,deichmann,Bjelovar,1
+21,deichmann,Velika Gorica,1
+21,deichmann,Samobor,1
+13,deichmann,Zadar,1
+16,deichmann,Vukovar,1
+16,deichmann,Vinkovci,1
+10,deichmann,Virovitica,1
+05,deichmann,Varazdin,1
+05,deichmann,Turčin,1
+17,deichmann,Trogir,1
+17,deichmann,Split,3
+17,deichmann,Makarska,1
+17,deichmann,Imotski,1
+03,deichmann,Sisak,1
+03,deichmann,Kutina,1
+15,deichmann,Šibenik,1
+08,deichmann,Rijeka,2
+08,deichmann,Kukuljanovo,1
+08,deichmann,Krk,1
+08,deichmann,Crikvenica,1
+11,deichmann,Požega,1
+14,deichmann,Đakovo,1
+14,deichmann,Valpovo,1
+14,deichmann,Osijek,2
+14,deichmann,Nasice,1
+20,deichmann,Čakovec,1
+06,deichmann,Križevci,1
+06,deichmann,Koprivinca,1
+04,deichmann,Karlovac,1
+18,deichmann,Pula,1
+18,deichmann,Poreč,1
+21,deichmann,Zagreb,7
+21,deichmann,Sesvete,1
+19,deichmann,Dubrovnik,1
+12,deichmann,Slavonski Brod,2
+12,deichmann,Nova Gradiska,1
+07,deichmann,Daruvar,1
+07,deichmann,Bjelovar,1
 UNKNOWN,dm,VELIKA GORICA,3
 UNKNOWN,dm,SPLIT,12
 UNKNOWN,dm,ZAGREB,49
@@ -276,9 +275,9 @@ UNKNOWN,enterprise,Rovinj,1
 UNKNOWN,enterprise,Zagreb,4
 UNKNOWN,ernst_young,Zagreb,2
 UNKNOWN,extreme_intimo,unknown,7
-GRADZAGREB,fedex,Zagreb,1
-PRIMORSKOGORANSKA,fedex,Viskovo,1
-OSJECKOBARANJSKA,fedex,Osijek,1
+21,fedex,Zagreb,1
+08,fedex,Viskovo,1
+14,fedex,Osijek,1
 UNKNOWN,fjallraven,Rijeka,1
 UNKNOWN,gbfs,unknown,296
 UNKNOWN,geox,ZAGABRIA,3
@@ -297,12 +296,12 @@ UNKNOWN,hm,Pula,1
 21,hugo_boss,Zagreb,1
 16,hugo_boss,Split,2
 UNKNOWN,ikea,Sop,1
-GRADZAGREB,ikks,ZAGREB,2
-LICKOSENJSKA,ionity,unknown,1
-ZADARSKA,ionity,unknown,1
-GRADZAGREB,ionity,Sesvete,1
-KRAPINSKOZAGORSKA,ionity,unknown,1
-ISTARSKA,ionity,unknown,1
+21,ikks,ZAGREB,2
+09,ionity,unknown,1
+13,ionity,unknown,1
+21,ionity,Sesvete,1
+02,ionity,unknown,1
+18,ionity,unknown,1
 UNKNOWN,jysk,Split,2
 UNKNOWN,jysk,Vrbovec,1
 UNKNOWN,jysk,Zadar,2
@@ -401,7 +400,7 @@ UNKNOWN,kaufland,Zagreb St. Grad,1
 UNKNOWN,kaufland,Rijeka Škurinje,1
 UNKNOWN,kaufland,Čibača,1
 UNKNOWN,kaufland,Vodice,1
-GRADZAGREB,kfc_amrest,Zagreb,1
+21,kfc_amrest,Zagreb,1
 UNKNOWN,kik,Korcula,1
 UNKNOWN,kik,Dubrovnik,1
 UNKNOWN,kik,Mlini Dubrovnik,1
@@ -862,34 +861,33 @@ UNKNOWN,lidl_hr,Poreč,1
 UNKNOWN,lidl_hr,Dugopolje,1
 UNKNOWN,lidl_hr,Novi Marof,1
 UNKNOWN,longchamp,VELIKA GORICA,1
-KARLOVACKA,lukoil,LAPOVAC,1
-VUKOVARSKOSRIJEMSKA,lukoil,VUKOVAR,1
-BRODSKOPOSAVSKA,lukoil,unknown,1
-DUBROVACKONERETVANSKA,lukoil,DUBROVNIK,1
-OSJECKOBARANJSKA,lukoil,Belišće,1
-GRADZAGREB,lukoil,ZAGREB,2
-GRADZAGREB,lukoil,VELIKA GORICA,1
-SPLITSKODALMATINSKA,lukoil,SPLIT,2
-OSJECKOBARANJSKA,lukoil,Osijek,2
-ISTARSKA,lukoil,Pula,1
-GRADZAGREB,lukoil,Zagreb,6
-ZAGREBACKA,lukoil,Jakovlje,1
-SPLITSKODALMATINSKA,lukoil,Sinj,1
-SPLITSKODALMATINSKA,lukoil,Podgora,1
-SIBENSKOKNINISKA,lukoil,Sibenik,3
-PRIMORSKOGORANSKA,lukoil,Jadranovo,1
-ZAGREBACKA,lukoil,Zagreb,3
-SISACKOMOSLAVACKA,lukoil,Glina,1
-KARLOVACKA,lukoil,Karlovac,1
-OSJECKOBARANJSKA,lukoil,unknown,1
-SPLITSKODALMATINSKA,lukoil,Split,3
-VIROVITICKPODRAVSKA,lukoil,Pitomaca,1
-OSJECKOBARANJSKA,lukoil,Dakovo,1
-ZAGREBACKA,lukoil,Sv.Ivan Zelina,1
-SIBENSKOKNINISKA,lukoil,Knin,1
-SPLITSKODALMATINSKA,lukoil,Solin,1
-SPLITSKODALMATINSKA,lukoil,Dicmo,1
-GRADZAGREB,lukoil,Stupnik,1
+04,lukoil,LAPOVAC,1
+16,lukoil,VUKOVAR,1
+12,lukoil,unknown,1
+19,lukoil,DUBROVNIK,1
+14,lukoil,Belišće,1
+21,lukoil,ZAGREB,2
+21,lukoil,VELIKA GORICA,1
+17,lukoil,SPLIT,2
+14,lukoil,Osijek,2
+18,lukoil,Pula,1
+21,lukoil,Zagreb,9
+21,lukoil,Jakovlje,1
+17,lukoil,Sinj,1
+17,lukoil,Podgora,1
+15,lukoil,Sibenik,3
+08,lukoil,Jadranovo,1
+03,lukoil,Glina,1
+04,lukoil,Karlovac,1
+14,lukoil,unknown,1
+17,lukoil,Split,3
+10,lukoil,Pitomaca,1
+14,lukoil,Dakovo,1
+21,lukoil,Sv.Ivan Zelina,1
+15,lukoil,Knin,1
+17,lukoil,Solin,1
+17,lukoil,Dicmo,1
+21,lukoil,Stupnik,1
 UNKNOWN,man_truck_and_bus,Hrvatski Leskovac,1
 UNKNOWN,man_truck_and_bus,Lipovljani,1
 UNKNOWN,man_truck_and_bus,Osijek,1
@@ -933,16 +931,16 @@ UNKNOWN,mcdonalds_hr,Ježevo,1
 UNKNOWN,mcdonalds_hr,Nova Gradiška,1
 UNKNOWN,mcdonalds_hr,Jasterbarsko,1
 UNKNOWN,mcdonalds_hr,Bjelovar,1
-VARAŽDINSKA,mercedes_benz,Varaždin,1
-PRIMORSKOGORANSKAŽUPANIJA,mercedes_benz,Matulji,1
-GRADZAGREB,mercedes_benz,Sesvete,1
-PRIMORSKOGORANSKAŽUPANIJA,mercedes_benz,Rijeka,1
-ZAGREBAČKAŽUPANIJA,mercedes_benz,Vukovina,1
-OSJEČKOBARANJSKA,mercedes_benz,Osijek,1
-ISTARSKAŽUPANIJA,mercedes_benz,Pazin,1
-SPLITSKODALMATINSKA,mercedes_benz,Dugopolje,1
-ZADARSKA,mercedes_benz,Zadar,1
-GRADZAGREB,mercedes_benz,Zagreb,3
+05,mercedes_benz,Varaždin,1
+08,mercedes_benz,Matulji,1
+21,mercedes_benz,Sesvete,1
+08,mercedes_benz,Rijeka,1
+21,mercedes_benz,Vukovina,1
+14,mercedes_benz,Osijek,1
+18,mercedes_benz,Pazin,1
+17,mercedes_benz,Dugopolje,1
+13,mercedes_benz,Zadar,1
+21,mercedes_benz,Zagreb,3
 UNKNOWN,moneygram,LONDON,1
 UNKNOWN,mueller,Podstrana,1
 UNKNOWN,mueller,Bakar,1
@@ -1063,49 +1061,48 @@ UNKNOWN,ovs,Zagabria,1
 UNKNOWN,ovs,Spalato,1
 UNKNOWN,ovs,Zadar,1
 UNKNOWN,ovs,Sveti Kriz Zacretje,1
-VUKOVARSKOSRIJEMSKA,pepco,unknown,5
-GRADZAGREB,pepco,unknown,25
-VARAZDINSKA,pepco,unknown,6
-ISTARSKA,pepco,Grad Pula,4
-OSJECKOBARANJSKA,pepco,unknown,6
-GRADZAGREB,pepco,Sesvete,3
-ZAGREBACKA,pepco,unknown,7
-DUBROVACKONERETVANSKA,pepco,unknown,2
-BRODSKOPOSAVSKA,pepco,unknown,2
-ISTARSKA,pepco,unknown,1
-OSJECKOBARANJSKA,pepco,Grad Osijek,3
-ZADARSKA,pepco,unknown,6
-DUBROVACKONERETVANSKA,pepco,Grad Dubrovnik,2
-SPLITSKODALMATINSKA,pepco,unknown,9
-BJELOVARSKOBILOGORSKA,pepco,Grad Cazma,1
-SIBENSKOKNINISKA,pepco,unknown,1
-ISTARSKA,pepco,Grad Rovinj,1
-SPLITSKODALMATINSKA,pepco,Grad Trogir,2
-KOPRIVNICKOKRIZEVACKA,pepco,Grad Koprivnica,2
-KARLOVACKA,pepco,Grad Karlovac,2
-KOPRIVNICKOKRIZEVACKA,pepco,unknown,2
-BJELOVARSKOBILOGORSKA,pepco,unknown,3
-SPLITSKODALMATINSKA,pepco,Grad Omis,1
-PRIMORSKOGORANSKA,pepco,unknown,6
-VIROVITICKPODRAVSKA,pepco,unknown,1
-PRIMORSKOGORANSKA,pepco,Grad Krk,1
-MEDIMURSKA,pepco,unknown,2
-SISACKOMOSLAVACKA,pepco,unknown,2
-KRAPINSKOZAGORSKA,pepco,Grad Krapina,1
-POZESKOSLAVONSKA,pepco,unknown,3
-SPLITSKODALMATINSKA,pepco,Grad Makarska,1
-SISACKOMOSLAVACKA,pepco,Grad Sisak,2
-ZAGREBACKA,pepco,Grad Vrbovec,1
-SPLITSKODALMATINSKA,pepco,Grad Split,1
-ISTARSKA,pepco,Grad Porec,1
-KRAPINSKOZAGORSKA,pepco,unknown,1
-LICKOSENJSKA,pepco,unknown,2
-SIBENSKOKNINISKA,pepco,Grad Sibenik,1
-BJELOVARSKOBILOGORSKA,pepco,Grad Daruvar,1
-VIROVITICKPODRAVSKA,pepco,Grad Virovitica,1
-ZAGREBACKA,pepco,Grad Velika Gorica,1
-BRODSKOPOSAVSKA,pepco,Grad Slavonski Brod,1
-ZAGREB,petit_bateau,Zagreb,1
+16,pepco,unknown,5
+21,pepco,unknown,32
+05,pepco,unknown,6
+18,pepco,Grad Pula,4
+14,pepco,unknown,6
+21,pepco,Sesvete,3
+19,pepco,unknown,2
+12,pepco,unknown,2
+18,pepco,unknown,1
+14,pepco,Grad Osijek,3
+13,pepco,unknown,6
+19,pepco,Grad Dubrovnik,2
+17,pepco,unknown,9
+07,pepco,Grad Cazma,1
+15,pepco,unknown,1
+18,pepco,Grad Rovinj,1
+17,pepco,Grad Trogir,2
+06,pepco,Grad Koprivnica,2
+04,pepco,Grad Karlovac,2
+06,pepco,unknown,2
+07,pepco,unknown,3
+17,pepco,Grad Omis,1
+08,pepco,unknown,6
+10,pepco,unknown,1
+08,pepco,Grad Krk,1
+20,pepco,unknown,2
+03,pepco,unknown,2
+02,pepco,Grad Krapina,1
+11,pepco,unknown,3
+17,pepco,Grad Makarska,1
+03,pepco,Grad Sisak,2
+21,pepco,Grad Vrbovec,1
+17,pepco,Grad Split,1
+18,pepco,Grad Porec,1
+02,pepco,unknown,1
+09,pepco,unknown,2
+15,pepco,Grad Sibenik,1
+07,pepco,Grad Daruvar,1
+10,pepco,Grad Virovitica,1
+21,pepco,Grad Velika Gorica,1
+12,pepco,Grad Slavonski Brod,1
+21,petit_bateau,Zagreb,1
 UNKNOWN,petrol,VALPOVO,2
 UNKNOWN,petrol,NOVA GRADIŠKA,1
 UNKNOWN,petrol,ZAGREB,22
@@ -1420,88 +1417,88 @@ UNKNOWN,sixt,Zadar,1
 UNKNOWN,sixt,Kastel Stafilic,1
 UNKNOWN,sixt,Omisalj,1
 UNKNOWN,sixt,Opatija,1
-PRIMORSKOGORANSKA,skoda,unknown,3
-ISTARSKA,skoda,unknown,3
-ŠIBENSKOKNINSKA,skoda,unknown,2
-MEĐIMURSKA,skoda,unknown,1
-KARLOVAČKA,skoda,unknown,2
-ZADARSKA,skoda,unknown,3
-BJELOVARSKOBILOGORSKA,skoda,unknown,2
-BRODSKOPOSAVSKA,skoda,unknown,1
-ZAGREBAČKA,skoda,unknown,10
-VIROVITIČKOPODRAVSKA,skoda,unknown,1
-DUBROVAČKONERETVANSKA,skoda,unknown,2
-KRAPINSKOZAGORSKA,skoda,unknown,1
-SPLITSKODALMATINSKA,skoda,unknown,4
-OSJEČKOBARANJSKA,skoda,unknown,2
-VUKOVARSKOSRIJEMSKA,skoda,unknown,1
-POŽEŠKOSLAVONSKA,skoda,unknown,1
-SISAČKOMOSLAVAČKA,skoda,unknown,1
-VARAŽDINSKA,skoda,unknown,1
-GRADZAGREB,smart,Zagreb,1
-ZADARSKA,smart,Zadar,1
-SPLITSKODALMATINSKA,smart,Dugopolje,1
-ISTARSKAŽUPANIJA,smart,Pazin,1
-ZAGREBAČKAREGIJA,spar_hr,Zagreb,42
-ZAGREBAČKAREGIJA,spar_hr,Donji Stupnik,1
-ZAGREBAČKAREGIJA,spar_hr,ZAGREB,9
-SLAVONIJA,spar_hr,Vukovar,1
+08,skoda,unknown,3
+18,skoda,unknown,3
+15,skoda,unknown,2
+20,skoda,unknown,1
+04,skoda,unknown,2
+13,skoda,unknown,3
+07,skoda,unknown,2
+12,skoda,unknown,1
+21,skoda,unknown,10
+10,skoda,unknown,1
+19,skoda,unknown,2
+02,skoda,unknown,1
+17,skoda,unknown,4
+14,skoda,unknown,2
+16,skoda,unknown,1
+11,skoda,unknown,1
+03,skoda,unknown,1
+05,skoda,unknown,1
+21,smart,Zagreb,1
+13,smart,Zadar,1
+17,smart,Dugopolje,1
+18,smart,Pazin,1
+21,spar_hr,Zagreb,42
+21,spar_hr,Donji Stupnik,1
+21,spar_hr,ZAGREB,9
+11,spar_hr,Vukovar,1
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Marija Bistrica,1
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Ozalj,1
-DALMACIJA,spar_hr,Split,6
+17,spar_hr,Split,6
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Krapinske Toplice,1
-ISTRAPRIMORJELIKAIGORSKIKOTAR,spar_hr,Kukuljanovo,1
-ZAGREBAČKAREGIJA,spar_hr,Jastrebarsko,1
-SLAVONIJA,spar_hr,Čepin,1
-DALMACIJA,spar_hr,Gospić,1
+08,spar_hr,Kukuljanovo,1
+21,spar_hr,Jastrebarsko,1
+11,spar_hr,Čepin,1
+17,spar_hr,Gospić,1
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Pregrada,1
-ZAGREBAČKAREGIJA,spar_hr,Velika Gorica,2
-ISTRAPRIMORJELIKAIGORSKIKOTAR,spar_hr,Rijeka,7
-DALMACIJA,spar_hr,Kaštel Sućurac,2
+21,spar_hr,Velika Gorica,2
+08,spar_hr,Rijeka,7
+17,spar_hr,Kaštel Sućurac,2
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Donja Stubica,1
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Popovača,1
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Ivanec,1
-ZAGREBAČKAREGIJA,spar_hr,Samobor,1
-SLAVONIJA,spar_hr,Osijek,4
+21,spar_hr,Samobor,1
+11,spar_hr,Osijek,4
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Novi Marof,1
-ZAGREBAČKAREGIJA,spar_hr,Sv. Ivan Zelina,1
+21,spar_hr,Sv. Ivan Zelina,1
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Zlatar,1
-ZAGREBAČKAREGIJA,spar_hr,Ivanić Grad,1
+21,spar_hr,Ivanić Grad,1
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Čakovec,2
-ISTRAPRIMORJELIKAIGORSKIKOTAR,spar_hr,Buje,1
-ZAGREBAČKAREGIJA,spar_hr,Sesvetski Kraljevec,1
-DALMACIJA,spar_hr,Zadar,4
-SLAVONIJA,spar_hr,Požega,1
+08,spar_hr,Buje,1
+21,spar_hr,Sesvetski Kraljevec,1
+17,spar_hr,Zadar,4
+11,spar_hr,Požega,1
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Ludbreg,1
-DALMACIJA,spar_hr,Šibenik,1
-DALMACIJA,spar_hr,SPLIT,1
-DALMACIJA,spar_hr,Bibinje,1
-DALMACIJA,spar_hr,Knin,1
-ISTRAPRIMORJELIKAIGORSKIKOTAR,spar_hr,Pula,2
-ISTRAPRIMORJELIKAIGORSKIKOTAR,spar_hr,Kastav,1
-ISTRAPRIMORJELIKAIGORSKIKOTAR,spar_hr,Selce,1
-ISTRAPRIMORJELIKAIGORSKIKOTAR,spar_hr,Opatija,1
-ISTRAPRIMORJELIKAIGORSKIKOTAR,spar_hr,Poreč,1
-ISTRAPRIMORJELIKAIGORSKIKOTAR,spar_hr,Umag,1
-ISTRAPRIMORJELIKAIGORSKIKOTAR,spar_hr,Labin,1
-SLAVONIJA,spar_hr,Slavonski Brod,2
-SLAVONIJA,spar_hr,Valpovo,1
-SLAVONIJA,spar_hr,Vinkovci,1
-SLAVONIJA,spar_hr,Đakovo,1
-SLAVONIJA,spar_hr,Orahovica,1
-SLAVONIJA,spar_hr,Pakrac,1
-SLAVONIJA,spar_hr,Suhopolje,1
-SLAVONIJA,spar_hr,Daruvar,1
-SLAVONIJA,spar_hr,Pleternica,1
-SLAVONIJA,spar_hr,Našice,1
+17,spar_hr,Šibenik,1
+17,spar_hr,SPLIT,1
+17,spar_hr,Bibinje,1
+17,spar_hr,Knin,1
+08,spar_hr,Pula,2
+08,spar_hr,Kastav,1
+08,spar_hr,Selce,1
+08,spar_hr,Opatija,1
+08,spar_hr,Poreč,1
+08,spar_hr,Umag,1
+08,spar_hr,Labin,1
+11,spar_hr,Slavonski Brod,2
+11,spar_hr,Valpovo,1
+11,spar_hr,Vinkovci,1
+11,spar_hr,Đakovo,1
+11,spar_hr,Orahovica,1
+11,spar_hr,Pakrac,1
+11,spar_hr,Suhopolje,1
+11,spar_hr,Daruvar,1
+11,spar_hr,Pleternica,1
+11,spar_hr,Našice,1
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Sisak,1
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Koprivnica,2
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Karlovac,2
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Varaždin,4
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Bjelovar,1
 SREDIŠNJAISJEVERNAHRVATSKA,spar_hr,Križevci,1
-ZAGREBAČKAREGIJA,spar_hr,Zaprešić,1
-ZAGREBAČKAREGIJA,spar_hr,VELIKA GORICA,1
+21,spar_hr,Zaprešić,1
+21,spar_hr,VELIKA GORICA,1
 UNKNOWN,speed_queen,Pula,3
 UNKNOWN,speed_queen,Zagreb,5
 UNKNOWN,speed_queen,Split,1
@@ -1512,82 +1509,82 @@ UNKNOWN,speed_queen,Varaždin,1
 UNKNOWN,speed_queen,Labin,1
 UNKNOWN,speed_queen,Rovinj,1
 UNKNOWN,speed_queen,Osijek,1
-ISTARSKAŽUPANIJA,tedi,"Umag, STC",1
-ISTARSKAŽUPANIJA,tedi,"Poreč, Riva mall",1
-ISTARSKAŽUPANIJA,tedi,"Poreč, Galerija",1
-ISTARSKAŽUPANIJA,tedi,"Rovinj, Retail park Rovinj",1
-PRIMORSKOGORANSKAŽUPANIJA,tedi,"Kukuljanovo, Galerija Bakar",1
-PRIMORSKOGORANSKAŽUPANIJA,tedi,"Rijeka, Tower centar",1
-PRIMORSKOGORANSKAŽUPANIJA,tedi,"Rijeka, Korzo",1
-PRIMORSKOGORANSKAŽUPANIJA,tedi,"Rijeka, TC Plodine",1
-PRIMORSKOGORANSKAŽUPANIJA,tedi,"Rijeka, Marti Retail Park",1
-PRIMORSKOGORANSKAŽUPANIJA,tedi,"Krk, Park&Shop",1
-PRIMORSKOGORANSKAŽUPANIJA,tedi,"Gospić, Stop Shop",1
-ZADARSKAŽUPANIJA,tedi,"Zadar, HEY PARK",1
-ZADARSKAŽUPANIJA,tedi,"Zadar, Vox",1
-ZADARSKAŽUPANIJA,tedi,"Zadar, Shopping Capitol",1
-ZADARSKAŽUPANIJA,tedi,"Zadar, City Park",1
-KARLOVAČKAŽUPANIJA,tedi,"Karlovac, Karlovčanka",1
-ZAGREBAČKAŽUPANIJA,tedi,"Jastrebarsko, Jaska Park",1
-LIČKOSENJSKAŽUPANIJA,tedi,"Čatrnja, Plitvice Mall",1
-ŠIBENSKOKNINSKAŽUPANIJA,tedi,"Vodice, TC Tommy",1
-ŠIBENSKOKNINSKAŽUPANIJA,tedi,"Šibenik,Citylife",1
-ISTARSKAŽUPANIJA,tedi,"Štrmac, Stop Shop Labin",1
-ISTARSKAŽUPANIJA,tedi,"Pula, City Mall",1
-KRAPINSKOZAGORSKAŽUPANIJA,tedi,"Krapina, NTL",1
-KRAPINSKOZAGORSKAŽUPANIJA,tedi,"Zabok, Regeneracija",1
-ZAGREBAČKAŽUPANIJA,tedi,"Zaprešić, Westgate",1
-GRADZAGREB,tedi,"Zagreb, Z centar",1
-GRADZAGREB,tedi,"Zagreb, Gradišćanska",1
-GRADZAGREB,tedi,"Zagreb, Importanne Galleria",1
-GRADZAGREB,tedi,"Zagreb, SN Garden mall",1
-GRADZAGREB,tedi,"Zagreb, Dubrava",1
-GRADZAGREB,tedi,"Zagreb, RP Branimirova",1
-GRADZAGREB,tedi,"Zagreb, SN Buzin",1
-GRADZAGREB,tedi,"Zagreb, Retail park Radnička",1
-ISTARSKAŽUPANIJA,tedi,"Pazin, Stop Shop",1
-POŽEŠKOSLAVONSKAŽUPANIJA,tedi,"Požega, Supernova",1
-POŽEŠKOSLAVONSKAŽUPANIJA,tedi,"Požega, Shopping Capitol",1
-BRODSKOPOSAVSKAŽUPANIJA,tedi,"Slavonski Brod, SN Colosseum",1
-BRODSKOPOSAVSKAŽUPANIJA,tedi,"Slavonski Brod, SN",1
-VIROVITIČKOPODRAVSKAŽUPANIJA,tedi,"Slatina, TC Slatina",1
-VIROVITIČKOPODRAVSKAŽUPANIJA,tedi,"Virovitica, Park&Shop",1
-OSJEČKOBARANJSKAŽUPANIJA,tedi,"Valpovo, Stop Shop",1
-OSJEČKOBARANJSKAŽUPANIJA,tedi,"Osijek, Portanova",1
-OSJEČKOBARANJSKAŽUPANIJA,tedi,"Osijek, Interspar",1
-OSJEČKOBARANJSKAŽUPANIJA,tedi,"Osijek, Super",1
-OSJEČKOBARANJSKAŽUPANIJA,tedi,"Osijek, Retail park Gacka",1
-OSJEČKOBARANJSKAŽUPANIJA,tedi,"Đakovo, TC",1
-VUKOVARSKOSRIJEMSKAŽUPANIJA,tedi,"Vinkovci, VSC Capitol",1
-SISAČKOMOSLAVAČKAŽUPANIJA,tedi,"Sisak, SN West",1
-SISAČKOMOSLAVAČKAŽUPANIJA,tedi,"Sisak, SN East",1
-ZAGREBAČKAŽUPANIJA,tedi,"Sesvete, Park & Shop Sesvete",1
-ZAGREBAČKAŽUPANIJA,tedi,"Ivanić Grad, Capitol Park",1
-VARAŽDINSKAŽUPANIJA,tedi,"Ivanec, TC Mipcro",1
-SPLITSKODALMATINSKAŽUPANIJA,tedi,"Trogir, Spot",1
-SPLITSKODALMATINSKAŽUPANIJA,tedi,"Kaštel Sućurac, Stop Shop",1
-SPLITSKODALMATINSKAŽUPANIJA,tedi,"Split, Joker",1
-SPLITSKODALMATINSKAŽUPANIJA,tedi,"Kaštel Sućurac, Emmezeta",1
-SPLITSKODALMATINSKAŽUPANIJA,tedi,"Split, Mall of Split",1
-SPLITSKODALMATINSKAŽUPANIJA,tedi,"Split, TC Dujmovača",1
-SPLITSKODALMATINSKAŽUPANIJA,tedi,"Dugopolje, Top outlet",1
-VARAŽDINSKAŽUPANIJA,tedi,"Varaždin, Supernova",1
-VARAŽDINSKAŽUPANIJA,tedi,"Varaždin, Storeland",1
-ZAGREBAČKAŽUPANIJA,tedi,"Sveti Ivan Zelina, City park Zelina",1
-ZAGREBAČKAŽUPANIJA,tedi,"Vrbovec, TC Bravel",1
-SISAČKOMOSLAVAČKAŽUPANIJA,tedi,"Kutina, Capitol Park",1
-BJELOVARSKOBILOGORSKAŽUPANIJA,tedi,"Čazma, RP Čazma",1
-KOPRIVNIČKOKRIŽEVAČKAŽUPANIJA,tedi,"Križevci, Capitol Park",1
-VARAŽDINSKAŽUPANIJA,tedi,"Ludbreg, Stop Shop",1
-MEĐIMURSKAŽUPANIJA,tedi,"Čakovec, Galerija Sjever",1
-SPLITSKODALMATINSKAŽUPANIJA,tedi,"Makarska, Capitol Park",1
-SPLITSKODALMATINSKAŽUPANIJA,tedi,"Imotski, Park&Shop",1
-DUBROVAČKONERETVANSKAŽUPANIJA,tedi,"Ploče, Port Mall",1
-DUBROVAČKONERETVANSKAŽUPANIJA,tedi,"Metković, Retail park Metković",1
-DUBROVAČKONERETVANSKAŽUPANIJA,tedi,"Dubrovnik, Srđ",1
-BJELOVARSKOBILOGORSKAŽUPANIJA,tedi,"Daruvar, FMZ",1
-ISTARSKA,tier,Grad Pula,60
-ISTARSKA,tier,Grad Porec,4
+18,tedi,"Umag, STC",1
+18,tedi,"Poreč, Riva mall",1
+18,tedi,"Poreč, Galerija",1
+18,tedi,"Rovinj, Retail park Rovinj",1
+08,tedi,"Kukuljanovo, Galerija Bakar",1
+08,tedi,"Rijeka, Tower centar",1
+08,tedi,"Rijeka, Korzo",1
+08,tedi,"Rijeka, TC Plodine",1
+08,tedi,"Rijeka, Marti Retail Park",1
+08,tedi,"Krk, Park&Shop",1
+08,tedi,"Gospić, Stop Shop",1
+13,tedi,"Zadar, HEY PARK",1
+13,tedi,"Zadar, Vox",1
+13,tedi,"Zadar, Shopping Capitol",1
+13,tedi,"Zadar, City Park",1
+04,tedi,"Karlovac, Karlovčanka",1
+21,tedi,"Jastrebarsko, Jaska Park",1
+09,tedi,"Čatrnja, Plitvice Mall",1
+15,tedi,"Vodice, TC Tommy",1
+15,tedi,"Šibenik,Citylife",1
+18,tedi,"Štrmac, Stop Shop Labin",1
+18,tedi,"Pula, City Mall",1
+02,tedi,"Krapina, NTL",1
+02,tedi,"Zabok, Regeneracija",1
+21,tedi,"Zaprešić, Westgate",1
+21,tedi,"Zagreb, Z centar",1
+21,tedi,"Zagreb, Gradišćanska",1
+21,tedi,"Zagreb, Importanne Galleria",1
+21,tedi,"Zagreb, SN Garden mall",1
+21,tedi,"Zagreb, Dubrava",1
+21,tedi,"Zagreb, RP Branimirova",1
+21,tedi,"Zagreb, SN Buzin",1
+21,tedi,"Zagreb, Retail park Radnička",1
+18,tedi,"Pazin, Stop Shop",1
+11,tedi,"Požega, Supernova",1
+11,tedi,"Požega, Shopping Capitol",1
+12,tedi,"Slavonski Brod, SN Colosseum",1
+12,tedi,"Slavonski Brod, SN",1
+10,tedi,"Slatina, TC Slatina",1
+10,tedi,"Virovitica, Park&Shop",1
+14,tedi,"Valpovo, Stop Shop",1
+14,tedi,"Osijek, Portanova",1
+14,tedi,"Osijek, Interspar",1
+14,tedi,"Osijek, Super",1
+14,tedi,"Osijek, Retail park Gacka",1
+14,tedi,"Đakovo, TC",1
+16,tedi,"Vinkovci, VSC Capitol",1
+03,tedi,"Sisak, SN West",1
+03,tedi,"Sisak, SN East",1
+21,tedi,"Sesvete, Park & Shop Sesvete",1
+21,tedi,"Ivanić Grad, Capitol Park",1
+05,tedi,"Ivanec, TC Mipcro",1
+17,tedi,"Trogir, Spot",1
+17,tedi,"Kaštel Sućurac, Stop Shop",1
+17,tedi,"Split, Joker",1
+17,tedi,"Kaštel Sućurac, Emmezeta",1
+17,tedi,"Split, Mall of Split",1
+17,tedi,"Split, TC Dujmovača",1
+17,tedi,"Dugopolje, Top outlet",1
+05,tedi,"Varaždin, Supernova",1
+05,tedi,"Varaždin, Storeland",1
+21,tedi,"Sveti Ivan Zelina, City park Zelina",1
+21,tedi,"Vrbovec, TC Bravel",1
+03,tedi,"Kutina, Capitol Park",1
+07,tedi,"Čazma, RP Čazma",1
+06,tedi,"Križevci, Capitol Park",1
+05,tedi,"Ludbreg, Stop Shop",1
+20,tedi,"Čakovec, Galerija Sjever",1
+17,tedi,"Makarska, Capitol Park",1
+17,tedi,"Imotski, Park&Shop",1
+19,tedi,"Ploče, Port Mall",1
+19,tedi,"Metković, Retail park Metković",1
+19,tedi,"Dubrovnik, Srđ",1
+07,tedi,"Daruvar, FMZ",1
+18,tier,Grad Pula,60
+18,tier,Grad Porec,4
 UNKNOWN,timberland,Zagreb,5
 UNKNOWN,timberland,Split,2
 UNKNOWN,timberland,Sveti Kriz Zacretje,1
@@ -1624,18 +1621,18 @@ UNKNOWN,united_colors_of_benetton,DAKOVO,1
 UNKNOWN,united_colors_of_benetton,UMAG,1
 UNKNOWN,united_colors_of_benetton,MLINI,1
 UNKNOWN,united_colors_of_benetton,SOLIN,1
-POZESKOSLAVONSKA,visa,POZEGA,9
-KARLOVACKA,visa,KARLOVAC,29
-KARLOVACKA,visa,OZALJ,2
-ZADARSKA,visa,ZADAR,52
-KARLOVACKA,visa,DUGA RESA,4
-BRODSKOPOSAVSKA,visa,SLAVONSKI BROD,13
-BRODSKOPOSAVSKA,visa,NOVA GRADISKA,2
-ISTARSKA,visa,PULA,38
-SPLITSKODALMATINSKA,visa,SPLIT,74
-PRIMORSKOGORANSKA,visa,RIJEKA,67
-OSJECKOBARANJSKA,visa,OSIJEK,25
-VUKOVARSKOSRIJEMSKA,visa,VINKOVCI,11
+11,visa,POZEGA,11
+04,visa,KARLOVAC,31
+04,visa,OZALJ,2
+13,visa,ZADAR,57
+04,visa,DUGA RESA,4
+12,visa,SLAVONSKI BROD,18
+12,visa,NOVA GRADISKA,3
+18,visa,PULA,45
+17,visa,SPLIT,79
+08,visa,RIJEKA,69
+14,visa,OSIJEK,33
+16,visa,VINKOVCI,11
 UNKNOWN,visa,ZAPRESIC,18
 UNKNOWN,visa,LASTOVO,1
 UNKNOWN,visa,MAKARSKA,47
@@ -1653,109 +1650,100 @@ UNKNOWN,visa,STON,6
 UNKNOWN,visa,UBLI,1
 UNKNOWN,visa,KOMIZA (VIS),3
 UNKNOWN,visa,DELNICE,3
-DUBROVACKONERETVANSKA,visa,LASTOVO,1
+19,visa,LASTOVO,1
 UNKNOWN,visa,CAVTAT,15
 UNKNOWN,visa,DUBROVNIK,80
 UNKNOWN,visa,VIS,9
 UNKNOWN,visa,KOMIZA,4
-SPLITSKODALMATINSKA,visa,KOMIŽA,1
+17,visa,KOMIŽA,1
 UNKNOWN,visa,SUPETAR,15
-SPLITSKODALMATINSKA,visa,KOMIZA,4
-OSJECKOBARANJSKA,visa,NASICE,2
+17,visa,KOMIZA,4
+14,visa,NASICE,2
 UNKNOWN,visa,MLINI,8
-SPLITSKODALMATINSKA,visa,VIS,5
-SPLITSKODALMATINSKAZUPANIJA,visa,VIS,1
-SPLITSKODALMATINSKA,visa,SUMARTIN,1
+17,visa,VIS,6
+17,visa,SUMARTIN,1
 UNKNOWN,visa,NOVA GRADISKA,10
 UNKNOWN,visa,PRIZBA,1
-DUBROVACKONERETVANSKA,visa,KORCULA,4
+19,visa,KORCULA,4
 UNKNOWN,visa,BRNA,1
 UNKNOWN,visa,HVAR,26
 UNKNOWN,visa,VELA LUKA,5
-SPLITSKODALMATINSKA,visa,MAKARSKA,10
-DUBROVACKONERETVANSKA,visa,VELA LUKA,4
-DUBROVACKONERETVANSKAZUPANIJA,visa,VELA LUKA,1
-DUBROVACKONERETVANSKA,visa,BLATO,1
+17,visa,MAKARSKA,12
+19,visa,VELA LUKA,5
+19,visa,BLATO,1
 UNKNOWN,visa,BLATO,2
 UNKNOWN,visa,CARA,1
-DUBROVACKONERETVANSKA,visa,SMOKVICA,1
+19,visa,SMOKVICA,1
 UNKNOWN,visa,GOVEDARI,1
 UNKNOWN,visa,JELSA (HVAR),2
 UNKNOWN,visa,POMENA,1
-DUBROVACKONERETVANSKA,visa,POLAČE,1
+19,visa,POLAČE,1
 UNKNOWN,visa,GOVEDJARI,1
 UNKNOWN,visa,MLJET,1
 UNKNOWN,visa,MOLUNAT,1
 UNKNOWN,visa,SAPLUNARA,1
 UNKNOWN,visa,SV KLEMENT,1
 UNKNOWN,visa,MARINKOVAC (HVAR),1
-DUBROVAČKONERETVANSKA,visa,KORČULA,1
+19,visa,KORČULA,4
 UNKNOWN,visa,LUMBARDA,2
-DUBROVACKONERETVANSKA,visa,LUMBARDA,1
+19,visa,LUMBARDA,1
 UNKNOWN,visa,KONAVLE,1
-SPLITSKODALMATINSKA,visa,HVAR,7
+17,visa,HVAR,8
 UNKNOWN,visa,CILIPI,5
 UNKNOWN,visa,GRUDA,1
-DUBROVACKONERETVANSKA,visa,GRUDA,1
-DUBROVACKONERETVANSKA,visa,ČILIPI,2
-SPLITSKODALMATINSKAZUPANIJA,visa,HVAR,1
+19,visa,GRUDA,1
+19,visa,ČILIPI,2
 UNKNOWN,visa,"HVAR, ISLAND HVAR",1
-KRAPINSKOZAGORSKA,visa,DURMANEC,1
+02,visa,DURMANEC,1
 UNKNOWN,visa,MILNA,6
-DUBROVACKONERETVANSKA,visa,CAVTAT,1
-DUBROVACKONERETVANSKAZUPANIJA,visa,KONAVLE,1
-DUBROVACKONERETVANSKA,visa,KORČULA,3
+19,visa,CAVTAT,1
+19,visa,KONAVLE,1
 UNKNOWN,visa,LOPUD,6
 UNKNOWN,visa,KORČULA,2
-SIBENSKOKNINSKA,visa,VODICE,7
-DUBROVACKONERETVANSKA,visa,LOPUD,1
+15,visa,VODICE,8
+19,visa,LOPUD,1
 UNKNOWN,visa,IVAN DOLAC (HVAR),1
 UNKNOWN,visa,VIGANJ,1
-DUBROVACKONERETVANSKA,visa,DUBROVNIK,25
-DUBROVACKONERETVANSKA,visa,VIGANJ,1
+19,visa,DUBROVNIK,27
+19,visa,VIGANJ,1
 UNKNOWN,visa,KOLOCEP,1
 UNKNOWN,visa,SUDURAD,1
-SIBENSKOKNINSKA,visa,SIBENIK,12
-DUBROVACKONERETVANSKAZUPANIJA,visa,DUBROVNIK,1
+15,visa,SIBENIK,16
 UNKNOWN,visa,OREBIĆ,4
-DUBROVAČKONERETVANSKA,visa,DUBROVNIK,1
-SPLITSKODALMATINSKA,visa,SINJ,7
-ZAGREBACKA,visa,VELIKA GORICA,8
+17,visa,SINJ,9
+21,visa,VELIKA GORICA,13
 UNKNOWN,visa,JELSA,15
 UNKNOWN,visa,PLAT,1
-DUBROVACKONERETVANSKA,visa,OREBIC,2
-DUBROVACKONERETVANSKA,visa,ŽUPA DUBROVAČKA,1
+19,visa,OREBIC,3
+19,visa,ŽUPA DUBROVAČKA,1
 UNKNOWN,visa,KUPARI,1
 UNKNOWN,visa,SREBRENO,3
-DUBROVACKONERETVANSKA,visa,SREBRENO,1
+19,visa,SREBRENO,1
 UNKNOWN,visa,"SREBRENO,MLINI",2
-DUBROVACKONERETVANSKA,visa,OREBIĆ,2
+19,visa,OREBIĆ,2
 UNKNOWN,visa,LOVISTE,1
 UNKNOWN,visa,OREBIC (PELJESAC),1
-SPLITSKODALMATINSKA,visa,KASTEL KAMBELOVAC,1
+17,visa,KASTEL KAMBELOVAC,1
 UNKNOWN,visa,STARI GRAD,11
-SPLITSKODALMATINSKA,visa,STARI GRAD,5
+17,visa,STARI GRAD,6
 UNKNOWN,visa,STARI GRAD (HVAR),1
 UNKNOWN,visa,PRAPRATNO,1
 UNKNOWN,visa,ZATON VELIKI,2
-DUBROVACKONERETVANSKA,visa,ZATON VELIKI,1
-DUBROVACKONERETVANSKA,visa,MOKOŠICA,2
+19,visa,ZATON VELIKI,1
+19,visa,MOKOŠICA,2
 UNKNOWN,visa,TRSTENIK,1
-DUBROVACKONERETVANSKAZUPANIJA,visa,OREBIC,1
 UNKNOWN,visa,POTOMJE,1
 UNKNOWN,visa,NOVA MOKOŠICA,1
 UNKNOWN,visa,HVAR STARI GRAD,1
 UNKNOWN,visa,MOKOSICA,3
 UNKNOWN,visa,NOVA MOKOSICA,1
-SPLITSKODALMATINSKA,visa,KASTEL GOMILICA,1
+17,visa,KASTEL GOMILICA,1
 UNKNOWN,visa,ZATON DUBROVACKI,1
-SPLITSKODALMATINSKAZUPANIJA,visa,STARI GRAD,1
-SPLITSKODALMATINSKA,visa,JELSA,4
-SPLITSKODALMATINSKAZUPANIJA,visa,JELSA,1
+17,visa,JELSA,5
 UNKNOWN,visa,SPLIT,199
 UNKNOWN,visa,PROMAJNA,3
-DUBROVACKONERETVANSKA,visa,JANJINA,1
-DUBROVACKONERETVANSKA,visa,STON,1
+19,visa,JANJINA,1
+19,visa,STON,1
 UNKNOWN,visa,RAZANAC,2
 UNKNOWN,visa,BASKA VODA,17
 UNKNOWN,visa,VRBOSKA,3
@@ -1763,25 +1751,25 @@ UNKNOWN,visa,VRBOSKA (HVAR),1
 UNKNOWN,visa,BRELA,11
 UNKNOWN,visa,DRAČE / PELJEŠAC,1
 UNKNOWN,visa,SLANO,1
-DUBROVACKONERETVANSKA,visa,SLANO,1
-DUBROVACKONERETVANSKA,visa,TRPANJ,1
+19,visa,SLANO,1
+19,visa,TRPANJ,1
 UNKNOWN,visa,TRPANJ (PELJESAC),1
 UNKNOWN,visa,TRPANJ,2
-SPLITSKODALMATINSKA,visa,MILNA,3
+17,visa,MILNA,3
 UNKNOWN,visa,KLEK,1
 UNKNOWN,visa,BOL,16
 UNKNOWN,visa,SOLTA,1
 UNKNOWN,visa,MASLINICA,2
-SPLITSKODALMATINSKA,visa,BOL,5
-PRIMORSKOGORANSKA,visa,MALINSKA,2
+17,visa,BOL,5
+08,visa,MALINSKA,2
 UNKNOWN,visa,POSTIRA,4
 UNKNOWN,visa,MILNA (BRAC),1
 UNKNOWN,visa,PODGORA,8
-SPLITSKODALMATINSKA,visa,SOLTA,1
+17,visa,SOLTA,1
 UNKNOWN,visa,STOMORSKA (SOLTA),1
 UNKNOWN,visa,TUCEPI,13
 UNKNOWN,visa,GROHOTE,1
-SPLITSKODALMATINSKA,visa,ŠOLTA,1
+17,visa,ŠOLTA,1
 UNKNOWN,visa,DRVENIK VELI,1
 UNKNOWN,visa,MARINA,5
 UNKNOWN,visa,GORNJI HUMAC,1
@@ -1789,29 +1777,28 @@ UNKNOWN,visa,SUĆURAJ,1
 UNKNOWN,visa,SUCURAJ,1
 UNKNOWN,visa,RAZANJ,1
 UNKNOWN,visa,PLOCE,9
-PRIMORSKOGORANSKA,visa,PUNAT,4
-DUBROVACKONERETVANSKA,visa,PLOČE,2
-DUBROVACKONERETVANSKAZUPANIJA,visa,PLOCE,1
+08,visa,PUNAT,4
+19,visa,PLOČE,2
+19,visa,PLOCE,2
 UNKNOWN,visa,OPUZEN,3
-SISACKOMOSLAVACKA,visa,SISAK,12
-DUBROVACKONERETVANSKA,visa,OPUZEN,2
-SIBENSKOKNINSKA,visa,ROGOZNICA,2
+03,visa,SISAK,17
+19,visa,OPUZEN,2
+15,visa,ROGOZNICA,3
 UNKNOWN,visa,ROGOZNICA,8
 UNKNOWN,visa,VINISCE,2
-ŠIBENSKOKNINSKAZUPANIJA,visa,ROGOZNICA,1
 UNKNOWN,visa,NIN,10
-SPLITSKODALMATINSKA,visa,GRADAC,2
+17,visa,GRADAC,2
 UNKNOWN,visa,GRADAC,3
 UNKNOWN,visa,SUTIVAN,2
-SPLITSKODALMATINSKA,visa,SUTIVAN,2
+17,visa,SUTIVAN,2
 UNKNOWN,visa,GRADAC N/M,1
 UNKNOWN,visa,KOMIN,1
 UNKNOWN,visa,SUTIVAN (OTOK BRAC),1
 UNKNOWN,visa,PODACA,1
 UNKNOWN,visa,BRIST,1
-SPLITSKODALMATINSKA,visa,ZAOSTROG,1
+17,visa,ZAOSTROG,1
 UNKNOWN,visa,ZAOSTROG,1
-DUBROVAČKONERETVANSKA,visa,METKOVIC,1
+19,visa,METKOVIC,6
 UNKNOWN,visa,ŽIVOGOŠĆE,1
 UNKNOWN,visa,ZIVOGOSCE,2
 UNKNOWN,visa,TRIBANJ,1
@@ -1819,10 +1806,9 @@ UNKNOWN,visa,DRVENIK,3
 UNKNOWN,visa,PRIMOSTEN,13
 UNKNOWN,visa,IGRANE,2
 UNKNOWN,visa,TISNO,19
-SPLITSKODALMATINSKA,visa,ZIVOGOSCE,1
+17,visa,ZIVOGOSCE,1
 UNKNOWN,visa,OKRUG GORNJI,20
-SPLITSKODALMATINSKAZUPANIJA,visa,SUPETAR,1
-SPLITSKODALMATINSKA,visa,SUPETAR,6
+17,visa,SUPETAR,7
 UNKNOWN,visa,SUPETAR (BRAČ),1
 UNKNOWN,visa,SELCA (BRAC),1
 UNKNOWN,visa,SUPETAR -ISLAN BRAE,1
@@ -1831,11 +1817,11 @@ UNKNOWN,visa,SUMARTIN (BRAČ),1
 UNKNOWN,visa,SUMARTIN,1
 UNKNOWN,visa,POLJICA,1
 UNKNOWN,visa,ŽIRJE,1
-SPLITSKODALMATINSKA,visa,SELCA,1
+17,visa,SELCA,1
 UNKNOWN,visa,SELCA-BRAC,1
-BJELOVARSKOBILOGORSKA,visa,IVANSKA,1
+07,visa,IVANSKA,1
 UNKNOWN,visa,SPLITSKA (BRAC),1
-SIBENSKOKNINSKA,visa,PRIMOSTEN,4
+15,visa,PRIMOSTEN,4
 UNKNOWN,visa,PRIMOŠTEN,3
 UNKNOWN,visa,OKRUG DONJI,1
 UNKNOWN,visa,METKOVIC,8
@@ -1843,744 +1829,672 @@ UNKNOWN,visa,DRASNICE,1
 UNKNOWN,visa,SEGET VRANJICA,3
 UNKNOWN,visa,DRAŠNICE,1
 UNKNOWN,visa,SEGET VRANJIC,1
-SPLITSKODALMATINSKA,visa,POSTIRA,1
+17,visa,POSTIRA,1
 UNKNOWN,visa,OKRUG GORNJI (CIOVO),2
-SPLITSKODALMATINSKA,visa,PUČIŠĆA,1
-DUBROVACKONERETVANSKA,visa,METKOVIC,4
+17,visa,PUČIŠĆA,1
 UNKNOWN,visa,PUCISCA,3
-SPLITSKODALMATINSKA,visa,PODGORA,3
+17,visa,PODGORA,3
 UNKNOWN,visa,SEGET DONJI,5
-SPLITSKODALMATINSKA,visa,OKRUG GORNJI (OTOK ČIOVO),1
-ZAGREBACKA,visa,ZAPRESIC,7
-DUBROVACKONERETVANSKAZUPANIJA,visa,METKOVIC,1
-DUBROVACKONERETVANSKA,visa,METKOVIĆ,3
+17,visa,OKRUG GORNJI (OTOK ČIOVO),1
+21,visa,ZAPRESIC,9
+19,visa,METKOVIĆ,3
 UNKNOWN,visa,TROGIR,30
-SIBENSKOKNINSKA,visa,SKRADIN,1
-SPLITSKODALMATINSKA,visa,TROGIR,9
-SPLITSKODALMATINSKA,visa,SEGET DONJI,2
+15,visa,SKRADIN,2
+17,visa,TROGIR,10
+17,visa,SEGET DONJI,2
 UNKNOWN,visa,SEGET,1
 UNKNOWN,visa,TROGIR - CIOVO,1
 UNKNOWN,visa,POVLJA,1
-SPLITSKODALMATINSKA,visa,TUCEPI,2
+17,visa,TUCEPI,2
 UNKNOWN,visa,OMIŠ,1
-ISTARSKA,visa,SAVUDRIJA,1
+18,visa,SAVUDRIJA,1
 UNKNOWN,visa,MARCANA,1
-SPLITSKODALMATINSKAZUPANIJA,visa,TROGIR,1
 UNKNOWN,visa,POVLJA (BRAČ),1
-SIBENSKOKNINSKA,visa,KNIN,4
-SPLITSKODALMATINSKA,visa,SOLIN,10
+15,visa,KNIN,5
+17,visa,SOLIN,10
 UNKNOWN,visa,TRIBUNJ,5
-SPLITSKODALMATINSKA,visa,TUČEPI,1
-SPLITSKODALMATINSKA,visa,DUGOPOLJE,3
-SIBENSKOKNINSKA,visa,KAPRIJE,1
+17,visa,TUČEPI,1
+17,visa,DUGOPOLJE,3
+15,visa,KAPRIJE,1
 UNKNOWN,visa,OTOK KAPRIJE,1
 UNKNOWN,visa,SLATINE,2
 UNKNOWN,visa,ARBANIJA,3
 UNKNOWN,visa,SLATINE / CIOVO,1
-SPLITSKODALMATINSKAZUPANIJA,visa,MAKARSKA,2
 UNKNOWN,visa,OTOK OBONJAN (22232 ZLARIN),1
 UNKNOWN,visa,GREBAŠTICA,1
 UNKNOWN,visa,GREBASTICA,1
 UNKNOWN,visa,KASTEL STAFILIC,5
-SPLITSKODALMATINSKA,visa,KAŠTEL ŠTAFILIĆ,1
+17,visa,KAŠTEL ŠTAFILIĆ,1
 UNKNOWN,visa,KAŠTEL ŠTAFILIĆ,3
 UNKNOWN,visa,KAŠTEL ŠTAFALIĆ,1
-SPLITSKODALMATINSKA,visa,PROMAJNA,1
-SPLITSKODALMATINSKA,visa,VRGORAC,2
+17,visa,PROMAJNA,1
+17,visa,VRGORAC,2
 UNKNOWN,visa,VRGORAC,6
 UNKNOWN,visa,STANICI,1
-SPLITSKODALMATINSKA,visa,OMIS,4
+17,visa,OMIS,4
 UNKNOWN,visa,LOKVA ROGOZNICA,2
 UNKNOWN,visa,DUGI RAT,5
 UNKNOWN,visa,NEMIRA,1
-SPLITSKODALMATINSKA,visa,DUGI RAT,1
-SPLITSKODALMATINSKA,visa,DUCE,1
-SPLITSKODALMATINSKAZUPANIJA,visa,SPLIT,5
-SPLITSKODALMATINSKA,visa,HRVACE,1
+17,visa,DUGI RAT,2
+17,visa,DUCE,1
+17,visa,HRVACE,1
 UNKNOWN,visa,DUCE,3
-SPLITSKODALMATINSKAZUPANIJA,visa,DUGI RAT,1
-ZADARSKA,visa,MANDRE,2
-ZADARSKA,visa,PAG,3
-SPLITSKODALMATINSKA,visa,STOBREC,1
+13,visa,MANDRE,2
+13,visa,PAG,4
+17,visa,STOBREC,1
 UNKNOWN,visa,PODSTRANA,14
 UNKNOWN,visa,ZABORIC,1
-SPLITSKODALMATINSKA,visa,KAŠTEL NOVI,2
-SPLITSKODALMATINSKA,visa,BASKA VODA,4
-KRAPINSKOZAGORSKA,visa,PREGRADA,2
-VIROVITICKOPODRAVSKA,visa,PITOMACA,1
-SPLITSKODALMATINSKA,visa,KASTEL LUKSIC,2
-ZADARSKA,visa,BIOGRAD NA MORU,8
-SPLITSKODALMATINSKA,visa,OKRUG GORNJI,1
+17,visa,KAŠTEL NOVI,2
+17,visa,BASKA VODA,4
+02,visa,PREGRADA,3
+10,visa,PITOMACA,1
+17,visa,KASTEL LUKSIC,2
+13,visa,BIOGRAD NA MORU,9
+17,visa,OKRUG GORNJI,1
 UNKNOWN,visa,KRAPANJ,1
 UNKNOWN,visa,OMIS,21
 UNKNOWN,visa,ZLARIN,1
 UNKNOWN,visa,KASTEL NOVI,4
-KRAPINSKOZAGORSKA,visa,SVETI KRIZ ZACRETJE,2
-SPLITSKODALMATINSKA,visa,TRILJ,2
-SPLITSKODALMATINSKA,visa,OMIŠ,3
+02,visa,SVETI KRIZ ZACRETJE,3
+17,visa,TRILJ,3
+17,visa,OMIŠ,3
 UNKNOWN,visa,BAŠKA VODA,1
-ZADARSKA,visa,POVLJANA,2
+13,visa,POVLJANA,2
 UNKNOWN,visa,BRODARICA,2
 UNKNOWN,visa,KASTEL STARI,7
-SPLITSKODALMATINSKA,visa,KAŠTEL STARI,2
-SPLITSKODALMATINSKA,visa,MARINA,1
+17,visa,KAŠTEL STARI,2
+17,visa,MARINA,1
 UNKNOWN,visa,MIMICE,1
 UNKNOWN,visa,SIBENIK,37
-SPLITSKODALMATINSKA,visa,BRELA,2
-ZAGREBACKA,visa,PISAROVINA,2
-SPLITSKODALMATINSKAZUPANIJA,visa,BRELA,1
-OSJECKOBARANJSKA,visa,DAKOVO,4
+17,visa,BRELA,3
+21,visa,PISAROVINA,3
+14,visa,DAKOVO,4
 UNKNOWN,visa,STOBREC,5
 UNKNOWN,visa,KASTEL LUKSIC,1
 UNKNOWN,visa,SINJ,13
-SPLITSKODALMATINSKA,visa,STOBREČ,1
-SIBENSKOKNINSKA,visa,KISTANJE,1
-SPLITSKODALMATINSKAZUPANIJA,visa,KAŠTELA,1
-SIBENSKOKNINSKA,visa,BRODARICA,2
+17,visa,STOBREČ,1
+15,visa,KISTANJE,1
+17,visa,KAŠTELA,1
+15,visa,BRODARICA,2
 UNKNOWN,visa,KAŠTEL KAMBELOVAC,1
 UNKNOWN,visa,PRVIC LUKA,1
-SPLITSKODALMATINSKA,visa,PODSTRANA,3
+17,visa,PODSTRANA,3
 UNKNOWN,visa,KASTEL KAMBELOVAC,1
 UNKNOWN,visa,PISAK,1
-SPLITSKODALMATINSKA,visa,KAŠTEL KAMBELOVAC,1
+17,visa,KAŠTEL KAMBELOVAC,1
 UNKNOWN,visa,VODICE,24
 UNKNOWN,visa,ŠIBENIK ZABLAĆE,1
 UNKNOWN,visa,KASTEL GOMILICA,3
-SPLITSKODALMATINSKA,visa,KAŠTEL GOMILICA,1
+17,visa,KAŠTEL GOMILICA,1
 UNKNOWN,visa,KASTEL SUCURAC,9
-SPLITSKODALMATINSKA,visa,KAŠTEL SUĆURAC,3
-GRADZAGREB,visa,ZAGREB,335
+17,visa,KAŠTEL SUĆURAC,3
+21,visa,ZAGREB,335
 UNKNOWN,visa,ZAGREB,403
 UNKNOWN,visa,KASTELA,1
 UNKNOWN,visa,SOLIN,14
-SIBENSKOKNINSKA,visa,TRIBUNJ,1
-SIBENSKOKNINSKAZUPANIJA,visa,TRIBUNJ,1
+15,visa,TRIBUNJ,2
 UNKNOWN,visa,JEZERA,3
-SPLITSKODALMATINSKA,visa,IMOTSKI,5
+17,visa,IMOTSKI,5
 UNKNOWN,visa,JEZERA (MURTER),1
 UNKNOWN,visa,JEZERA - MURTER,1
-ISTARSKA,visa,POTPICAN,1
-SIBENSKOKNINSKA,visa,ŠIBENIK,6
-POZESKOSLAVONSKA,visa,LIPIK,1
-SIBENSKOKNINSKA,visa,DRNIS,1
+18,visa,POTPICAN,1
+15,visa,ŠIBENIK,6
+11,visa,LIPIK,1
+15,visa,DRNIS,1
 UNKNOWN,visa,ŠIBENIK,3
-PRIMORSKOGORANSKA,visa,VISKOVO,4
+08,visa,VISKOVO,5
 UNKNOWN,visa,BETINA,4
 UNKNOWN,visa,ZRNOVNICA,1
-ŠIBENSKOKNINSKAZUPANIJA,visa,VODICE,1
-ISTARSKA,visa,POREC,10
-SIBENSKOKNINSKA,visa,TISNO (OTOK MURTER),1
-SIBENSKOKNINSKA,visa,TISNO,4
+18,visa,POREC,11
+15,visa,TISNO (OTOK MURTER),1
+15,visa,TISNO,5
 UNKNOWN,visa,MURTER,11
-ZADARSKA,visa,VIR,3
-SIBENSKOKNINSKAZUPANIJA,visa,SIBENIK,3
-ZADARSKA,visa,SALI,2
-ZADARSKA,visa,PAKOSTANE,1
+13,visa,VIR,4
+13,visa,SALI,2
+13,visa,PAKOSTANE,1
 UNKNOWN,visa,SALI,2
-BJELOVARSKOBILOGORSKA,visa,BULINAC,1
-PRIMORSKOGORANSKA,visa,DELNICE,4
-ISTARSKA,visa,BUJE,3
+07,visa,BULINAC,1
+08,visa,DELNICE,4
+18,visa,BUJE,4
 UNKNOWN,visa,BRESTOVA,1
-ŠIBENSKOKNINSKAZUPANIJA,visa,SIBENIK,1
-SIBENSKOKNINSKA,visa,MURTER (OTOK MURTER),1
-SIBENSKOKNINSKA,visa,MURTER,1
-MEDIMURSKA,visa,CAKOVEC,7
+15,visa,MURTER (OTOK MURTER),1
+15,visa,MURTER,1
+20,visa,CAKOVEC,8
 UNKNOWN,visa,?IBENIK,1
 UNKNOWN,visa,ZADVARJE,1
-SHIBENSKOKNINSKA,visa,TISNO,1
 UNKNOWN,visa,PIROVAC,6
-ISTARSKA,visa,LABIN,10
-ISTARSKA,visa,NOVIGRAD,4
+18,visa,LABIN,10
+18,visa,NOVIGRAD,5
 UNKNOWN,visa,KLIS,1
-SPLITSKODALMATINSKA,visa,KLIS,1
+17,visa,KLIS,1
 UNKNOWN,visa,ZAGVOZD,1
-SPLITSKODALMATINSKA,visa,ZAGVOZD,1
+17,visa,ZAGVOZD,1
 UNKNOWN,visa,SESTANOVAC,1
-ŠIBENSKOKNINSKA,visa,PIROVAC,1
+15,visa,PIROVAC,2
 UNKNOWN,visa,ZATON,5
 UNKNOWN,visa,AC ZAGREB-DUBROVNIK,1
-SPLITSKODALMATINSKA,visa,ŠESTANOVAC,1
+17,visa,ŠESTANOVAC,1
 UNKNOWN,visa,DRAGE,3
 UNKNOWN,visa,TKON,1
 UNKNOWN,visa,TKON (OTOK PASMAN),1
-KOPRIVNICKOKRIZEVACKA,visa,KRIZEVCI,5
-ZADARSKA,visa,TKON,2
+06,visa,KRIZEVCI,5
+13,visa,TKON,2
 UNKNOWN,visa,PAKOSTANE,14
 UNKNOWN,visa,DUGOPOLJE,2
-ZADARSKA,visa,PAKOŠTANE,1
+13,visa,PAKOŠTANE,1
 UNKNOWN,visa,BIOGRAD NA MORU,17
 UNKNOWN,visa,LOZOVAC,3
-ISTARSKA,visa,PAZIN,6
-VUKOVARSKOSRIJEMSKA,visa,VUKOVAR,6
+18,visa,PAZIN,7
+16,visa,VUKOVAR,7
 UNKNOWN,visa,BIOGRAD N/M,1
 UNKNOWN,visa,BIOGRAD,2
-SISACKOMOSLAVACKA,visa,NOVSKA,2
-ZADARSKA,visa,PAŠMAN,1
+03,visa,NOVSKA,3
+13,visa,PAŠMAN,1
 UNKNOWN,visa,PASMAN,1
-BJELOVARSKOBILOGORSKA,visa,GARESNICA,3
-ZADARSKAZUPANIJA,visa,BIOGRAD NA MORU,1
-ZADARSKA,visa,BIOGRAD,1
-KRAPINSKOZAGORSKA,visa,ZABOK,6
+07,visa,GARESNICA,3
+13,visa,BIOGRAD,1
+02,visa,ZABOK,9
 UNKNOWN,visa,PREKO (UGLJAN),1
-SIBENSKOKNINSKA,visa,LOZOVAC,1
+15,visa,LOZOVAC,1
 UNKNOWN,visa,SVETI FILIP I JAKOV,4
 UNKNOWN,visa,VELI IZ,1
-ZADARSKA,visa,SVETI FILIP I JAKOV,2
-ZADARSKA,visa,VELI IZ,1
+13,visa,SVETI FILIP I JAKOV,2
+13,visa,VELI IZ,1
 UNKNOWN,visa,SKRADIN,10
-ISTARSKA,visa,UMAG,8
+18,visa,UMAG,11
 UNKNOWN,visa,CISTA PROVO,2
 UNKNOWN,visa,LOVREC,1
 UNKNOWN,visa,DICMO,1
-SPLITSKODALMATINSKA,visa,CISTA PROVO,1
+17,visa,CISTA PROVO,1
 UNKNOWN,visa,VELI RAT,1
 UNKNOWN,visa,VIR,13
-ZADARSKA,visa,KUKLJICA,1
-SPLITSKODALMATINSKA,visa,DICMO,1
-ZADARSKA,visa,STANKOVCI,1
+13,visa,KUKLJICA,1
+17,visa,DICMO,1
+13,visa,STANKOVCI,1
 UNKNOWN,visa,IMOTSKI,11
 UNKNOWN,visa,SVETI PETAR NA MORU,1
-ZADARSKA,visa,KALI,1
+13,visa,KALI,1
 UNKNOWN,visa,KALI - UGLJAN,1
 UNKNOWN,visa,TRILJ,3
 UNKNOWN,visa,SUKOŠAN,3
 UNKNOWN,visa,PREKO,5
-SPLITSKODALMATINSKAZUPANIJA,visa,TRILJ,1
 UNKNOWN,visa,SUKOSAN,5
-ZADARSKA,visa,PREKO,2
-ZADARSKA,visa,SUTOMISCICA,1
-ZADARSKAZUPANIJA,visa,PREKO,1
-ZADARSKA,visa,SUKOSAN,2
-ZADARSKA,visa,SUKOŠAN,2
-SHIBENSKOKNINSKA,visa,SKRADIN,1
-BJELOVARSKOBILOGORSKA,visa,KAPELA,1
-ZADARSKA,visa,BIBINJE,2
+13,visa,PREKO,3
+13,visa,SUTOMISCICA,1
+13,visa,SUKOSAN,2
+13,visa,SUKOŠAN,2
+07,visa,KAPELA,1
+13,visa,BIBINJE,2
 UNKNOWN,visa,BIBINJE,2
 UNKNOWN,visa,"BIBINJE, SUKOSAN",1
 UNKNOWN,visa,BRNAZE,2
-ISTARSKA,visa,LUPOGLAV,1
+18,visa,LUPOGLAV,1
 UNKNOWN,visa,UGLJAN,1
-ZADARSKA,visa,UGLJAN,2
-ZADARSKA,visa,POLAČA,1
-ZADARSKAZUPANIJA,visa,ZADAR,5
+13,visa,UGLJAN,2
+13,visa,POLAČA,1
 UNKNOWN,visa,CAKOVEC,24
 UNKNOWN,visa,OSIJEK,66
 UNKNOWN,visa,VUKOVAR,13
-ISTARSKA,visa,ROVINJSKO SELO,1
-KRAPINSKOZAGORSKA,visa,KRAPINSKE TOPLICE,2
-ISTARSKA,visa,ROVINJ,12
-VIROVITICKOPODRAVSKA,visa,VIROVITICA,5
-VIROVITICKOPODRAVSKA,visa,CACINCI,1
-BJELOVARSKOBILOGORSKA,visa,HERCEGOVAC,1
-BJELOVARSKOBILOGORSKA,visa,CAZMA,2
-BJELOVARSKOBILOGORSKA,visa,BJELOVAR,16
-SISACKOMOSLAVACKA,visa,POPOVACA,1
-VUKOVARSKOSRIJEMSKA,visa,ZUPANJA,2
-SISACKOMOSLAVACKA,visa,KUTINA,5
-SPLITSKODALMATINSKAZUPANIJA,visa,SINJ,2
-OSJECKOBARANJSKA,visa,BELI MANASTIR,2
+18,visa,ROVINJSKO SELO,1
+02,visa,KRAPINSKE TOPLICE,3
+18,visa,ROVINJ,17
+10,visa,VIROVITICA,7
+10,visa,CACINCI,2
+07,visa,HERCEGOVAC,1
+07,visa,CAZMA,2
+07,visa,BJELOVAR,17
+03,visa,POPOVACA,1
+16,visa,ZUPANJA,2
+03,visa,KUTINA,6
+14,visa,BELI MANASTIR,3
 UNKNOWN,visa,GALOVAC,1
 UNKNOWN,visa,NEREZINE,3
 UNKNOWN,visa,DRNIS,5
-ISTARSKA,visa,MEDULIN,4
-SIBENSKOKNINSKA,visa,DRNIŠ,2
+18,visa,MEDULIN,10
+15,visa,DRNIŠ,2
 UNKNOWN,visa,ZEMUNIK DONJI,2
-SPLITSKODALMATINSKA,visa,"OTOK, SINJ",1
+17,visa,"OTOK, SINJ",1
 UNKNOWN,visa,OTOK,4
 UNKNOWN,visa,BENKOVAC,3
-ZADARSKA,visa,BENKOVAC,3
+13,visa,BENKOVAC,3
 UNKNOWN,visa,PETRCANE,6
 UNKNOWN,visa,OPATIJA,6
 UNKNOWN,visa,PETRČANE,1
-ZADARSKA,visa,MURVICA DONJA,1
+13,visa,MURVICA DONJA,1
 UNKNOWN,visa,HRVACE,1
-ZADARSKA,visa,NIN,5
-ZADARSKA,visa,ZATON,1
+13,visa,NIN,6
+13,visa,ZATON,1
 UNKNOWN,visa,ZATON - NIN,1
 UNKNOWN,visa,SILBA,1
 UNKNOWN,visa,PRIVLAKA,5
-ZADARSKAZUPANIJA,visa,NIN,1
-ZADARSKA,visa,PRIVLAKA,1
+13,visa,PRIVLAKA,1
 UNKNOWN,visa,PRIDRAGA,1
 UNKNOWN,visa,KARIN GORNJI,1
 UNKNOWN,visa,POSEDARJE,1
 UNKNOWN,visa,ISLAM LATINSKI (POSEDARJE),1
-SPLITSKODALMATINSKA,visa,VRLIKA,1
+17,visa,VRLIKA,1
 UNKNOWN,visa,VRSI,2
-ZADARSKA,visa,VRSI,2
+13,visa,VRSI,2
 UNKNOWN,visa,VRLIKA,1
-ZADARSKAZUPANIJA,visa,VIR,1
-ZADARSKA,visa,POSEDARJE,3
+13,visa,POSEDARJE,3
 UNKNOWN,visa,STROZANAC,1
 UNKNOWN,visa,CRES,7
-ZADARSKA,visa,MASLENICA,1
+13,visa,MASLENICA,1
 UNKNOWN,visa,MALI LOSINJ,14
 UNKNOWN,visa,POVLJANA,2
-ZADARSKA,visa,RAŽANAC,1
+13,visa,RAŽANAC,1
 UNKNOWN,visa,RTINA,1
 UNKNOWN,visa,KNIN,7
-SIBENSKOKNINSKAZUPANIJA,visa,KNIN,1
 UNKNOWN,visa,VELI LOSINJ,4
-PRIMORSKOGORANSKA,visa,MALI LOŠINJ,2
-PRIMORSKOGORANSKA,visa,MALI LOSINJ,4
+08,visa,MALI LOŠINJ,2
+08,visa,MALI LOSINJ,4
 UNKNOWN,visa,MALI LOŠINJ,2
-ZADARSKA,visa,OBROVAC,1
+13,visa,OBROVAC,1
 UNKNOWN,visa,AUTOCESTA SPLIT-ZAGREB,1
 UNKNOWN,visa,AUTOCESTA ZAGREB-SPLIT,3
 UNKNOWN,visa,JASENICE,1
 UNKNOWN,visa,ROVANJSKA,1
 UNKNOWN,visa,SELINE,1
 UNKNOWN,visa,STARIGRAD PAKLENICA,8
-ZADARSKA,visa,STARIGRAD PAKLENICA,1
+13,visa,STARIGRAD PAKLENICA,1
 UNKNOWN,visa,STARIGRAD,4
-ZADARSKA,visa,STARIGRAD,2
+13,visa,STARIGRAD,3
 UNKNOWN,visa,STARIGRAD (PAKLENICA),1
-ZADARSKAZUPANIJA,visa,STARIGRAD,1
 UNKNOWN,visa,MANDRE KOLAN,2
 UNKNOWN,visa,MANDRE,3
 UNKNOWN,visa,PAG,12
-ISTARSKA,visa,SVETVINCENAT,1
-ZADARSKA,visa,SIMUNI,1
-KARLOVACKA,visa,OGULIN,6
-ZADARSKAZUPANIJA,visa,PAG,1
+18,visa,SVETVINCENAT,1
+13,visa,SIMUNI,1
+04,visa,OGULIN,6
 UNKNOWN,visa,PUNTA KRIZA,1
 UNKNOWN,visa,PULA,57
-PRIMORSKOGORANSKA,visa,MARTINSCICA,1
+08,visa,MARTINSCICA,1
 UNKNOWN,visa,GAJAC (PAG),2
 UNKNOWN,visa,KOLAN,2
-PRIMORSKOGORANSKA,visa,NOVI VINODOLSKI,4
-ZAGREBACKA,visa,BREGANA,1
+08,visa,NOVI VINODOLSKI,5
+21,visa,BREGANA,1
 UNKNOWN,visa,METAJNA (PAG),1
 UNKNOWN,visa,NOVALJA,56
 UNKNOWN,visa,METAJNA,1
-LICKOSENJSKA,visa,METAJNA,1
-ISTARSKAZUPANIJA,visa,MEDULIN,6
-LICKOSENJSKA,visa,NOVALJA,21
+09,visa,METAJNA,1
+09,visa,NOVALJA,21
 UNKNOWN,visa,PREMANTURA,5
-ISTARSKA,visa,PREMANTURA,1
-LICKOSENJSKA,visa,HOSTEL ZRCE,1
+18,visa,PREMANTURA,1
+09,visa,HOSTEL ZRCE,1
 UNKNOWN,visa,MEDULIN,18
 UNKNOWN,visa,BANJOLE,5
 UNKNOWN,visa,"OSOR, OTOK CRES",1
 UNKNOWN,visa,GRACAC,1
 UNKNOWN,visa,PULA - BANJOLE,1
-ISTARSKA,visa,BANJOLE,1
+18,visa,BANJOLE,1
 UNKNOWN,visa,ZRCE,1
 UNKNOWN,visa,KUČIŠTE,1
-SISACKOMOSLAVACKA,visa,PETRINJA,4
+03,visa,PETRINJA,4
 UNKNOWN,visa,STARA NOVALJA,1
 UNKNOWN,visa,KARLOBAG,3
-ISTARSKAZUPANIJA,visa,PULA,7
 UNKNOWN,visa,PULA - VERUDA,1
-GRADZAGREB,visa,SESVETE,8
+21,visa,SESVETE,8
 UNKNOWN,visa,LIZNJAN,3
-LICKOSENJSKA,visa,STARA NOVALJA,1
+09,visa,STARA NOVALJA,1
 UNKNOWN,visa,VERUDA,1
-ISTARSKA,visa,VRSAR,3
-VARAZDINSKA,visa,LUDBREG,2
-KOPRIVNICKOKRIZEVACKA,visa,KOPRIVNICA,16
+18,visa,VRSAR,4
+05,visa,LUDBREG,4
+06,visa,KOPRIVNICA,18
 UNKNOWN,visa,ZMINJ,1
-ISTARSKA,visa,VODNJAN,3
+18,visa,VODNJAN,4
 UNKNOWN,visa,SISAN,1
-PRIMORSKOGORANSKA,visa,NJIVICE,2
+08,visa,NJIVICE,2
 UNKNOWN,visa,LOVINAC,1
 UNKNOWN,visa,BANJOLE (PULA),1
-ISTARSKA,visa,ŠTINJAN,1
+18,visa,ŠTINJAN,1
 UNKNOWN,visa,VALBANDON,2
 UNKNOWN,visa,FAZANA,12
 UNKNOWN,visa,LUN,2
-ISTARSKA,visa,FAŽANA,2
-SISACKOMOSLAVACKA,visa,TOPUSKO,2
-ISTARSKA,visa,BRTONIGLA,2
+18,visa,FAŽANA,2
+03,visa,TOPUSKO,2
+18,visa,BRTONIGLA,2
 UNKNOWN,visa,VALTURA,1
 UNKNOWN,visa,FAŽANA,1
 UNKNOWN,visa,MOGORIC,1
 UNKNOWN,visa,PEROJ,1
 UNKNOWN,visa,"MARTINSCICA , OTOK CRES",2
-PRIMORSKOGORANSKA,visa,OPATIJA,8
+08,visa,OPATIJA,9
 UNKNOWN,visa,GOSPIC,6
-LICKOSENJSKA,visa,GOSPIC,4
-LICKOSENJSKA,visa,OTOCAC,4
+09,visa,GOSPIC,4
+09,visa,OTOCAC,4
 UNKNOWN,visa,VODNJAN,2
-ISTARSKAZUPANIJA,visa,VODNJAN,1
 UNKNOWN,visa,BARBARIGA,2
 UNKNOWN,visa,KRNICA,1
-ISTARSKA,visa,MARČANA,1
+18,visa,MARČANA,1
 UNKNOWN,visa,BALE,2
-ISTARSKA,visa,BALE,2
+18,visa,BALE,2
 UNKNOWN,visa,RAB,18
-PRIMORSKOGORANSKA,visa,RAB,7
+08,visa,RAB,7
 UNKNOWN,visa,STINICA,1
-PRIMORSKOGORANSKA,visa,VOLOSKO,1
+08,visa,VOLOSKO,1
 UNKNOWN,visa,RAB ,1
 UNKNOWN,visa,KAMPOR (RAB),1
 UNKNOWN,visa,ROVINJ,38
-ISTARSKAZUPANIJA,visa,ROVINJ,5
 UNKNOWN,visa,SUPETARSKA DRAGA,1
 UNKNOWN,visa,ROVINJ (ROVIGNO),3
-ISTARSKA,visa,BARBAN,2
+18,visa,BARBAN,2
 UNKNOWN,visa,UDBINA,1
-KRAPINSKOZAGORSKA,visa,KRAPINA,4
+02,visa,KRAPINA,5
 UNKNOWN,visa,LOPAR,4
 UNKNOWN,visa,PERUSIC,1
 UNKNOWN,visa,LOPAR (RAB),1
 UNKNOWN,visa,TRGET,1
-ISTARSKA,visa,SVETI PETAR U SUMI,1
+18,visa,SVETI PETAR U SUMI,1
 UNKNOWN,visa,ROVINJSKO SELO,1
 UNKNOWN,visa,VRSAR,10
 UNKNOWN,visa,LABIN,9
-ISTARSKAZUPANIJA,visa,VRSAR,1
 UNKNOWN,visa,RIJEKA,66
 UNKNOWN,visa,POREC,59
-ISTARSKA,visa,SVETVINČENAT,1
-PRIMORSKOGORANSKA,visa,CRES,5
+18,visa,SVETVINČENAT,1
+08,visa,CRES,5
 UNKNOWN,visa,FUNTANA,7
 UNKNOWN,visa,SANTA MARINA - LABIN,1
-ISTARSKA,visa,FUNTANA,1
+18,visa,FUNTANA,2
 UNKNOWN,visa,RABAC,13
 UNKNOWN,visa,KANFANAR,1
-ISTARSKAZUPANIJA,visa,FUNTANA,1
 UNKNOWN,visa,DONJI LAPAC,1
-ISTARSKA,visa,KANFANAR,2
+18,visa,KANFANAR,2
 UNKNOWN,visa,LOVISTE (PELJESAC),1
-ISTARSKA,visa,VISNJAN,1
-ISTARSKA,visa,SVETI LOVREC,1
-VARAZDINSKA,visa,IVANEC,1
-ISTARSKA,visa,ŽMINJ,1
-ISTARSKA,visa,LIZNJAN,1
-VARAZDINSKA,visa,NOVI MAROF,2
-ISTARSKAZUPANIJA,visa,POREC,1
-ISTARSKA,visa,POREČ,2
+18,visa,VISNJAN,1
+18,visa,SVETI LOVREC,1
+05,visa,IVANEC,3
+18,visa,ŽMINJ,1
+18,visa,LIZNJAN,1
+05,visa,NOVI MAROF,4
+18,visa,POREČ,2
 UNKNOWN,visa,POREČ,1
-ISTARSKA,visa,BUZET,5
+18,visa,BUZET,6
 UNKNOWN,visa,KRK,28
 UNKNOWN,visa,BASKA,10
 UNKNOWN,visa,BAŠKA,5
-PRIMORSKOGORANSKA,visa,SKRLJEVO,2
-PRIMORSKOGORANSKA,visa,BASKA,5
-PRIMORSKOGORANSKA,visa,VALBISKA,1
+08,visa,SKRLJEVO,2
+08,visa,BASKA,5
+08,visa,VALBISKA,1
 UNKNOWN,visa,SVETI JURAJ,1
-PRIMORSKOGORANSKA,visa,BAŠKA,1
+08,visa,BAŠKA,1
 UNKNOWN,visa,PINEZICI,1
-PRIMORSKOGORANSKA,visa,OMISALJ,4
+08,visa,OMISALJ,4
 UNKNOWN,visa,PUNAT,7
 UNKNOWN,visa,OTOK KRK,1
-PRIMORSKOGORANSKAZUPANIJA,visa,KRK,1
-PRIMORSKOGORANSKA,visa,MOSCENICKA DRAGA,1
+08,visa,KRK,5
+08,visa,MOSCENICKA DRAGA,1
 UNKNOWN,visa,CEVAR PORAT,1
 UNKNOWN,visa,CERVAT PORAT,1
-PRIMORSKOGORANSKA,visa,"KRK, OTOK KRK",1
-LICKOSENJSKA,visa,SENJ,4
-PRIMORSKOGORANSKA,visa,KRK,4
+08,visa,"KRK, OTOK KRK",1
+09,visa,SENJ,5
 UNKNOWN,visa,OTOCAC,3
-VARAZDINSKA,visa,VARAZDIN,11
-ZAGREBACKA,visa,DUGO SELO,6
+05,visa,VARAZDIN,17
+21,visa,DUGO SELO,9
 UNKNOWN,visa,KORENICA,1
-ISTARSKA,visa,VOZILICI,1
+18,visa,VOZILICI,1
 UNKNOWN,visa,TAR,2
 UNKNOWN,visa,NJIVICE-ISLAND KRK,1
-ISTARSKAZUPANIJA,visa,TAR-VABRIGA,1
-ISTARSKAZUPANIJA,visa,NOVIGRAD,1
+18,visa,TAR-VABRIGA,1
 UNKNOWN,visa,NOVIGRAD,12
-LICKOSENJSKA,visa,KORENICA,1
-LICKOSENJSKAZUPANIJA,visa,SENJ,1
+09,visa,KORENICA,1
 UNKNOWN,visa,SENJ,4
 UNKNOWN,visa,RUDANOVAC,1
-BJELOVARSKOBILOGORSKA,visa,DARUVAR,3
+07,visa,DARUVAR,4
 UNKNOWN,visa,PAZIN,3
-PRIMORSKOGORANSKA,visa,MATULJI,3
-LICKOSENJSKA,visa,SVETI JURAJ,1
-ISTARSKA,visa,RABAC,1
+08,visa,MATULJI,4
+09,visa,SVETI JURAJ,1
+18,visa,RABAC,1
 UNKNOWN,visa,"KATELIR, LABINCI",1
 UNKNOWN,visa,VRHOVINE,1
 UNKNOWN,visa,KASTELIR,1
-ISTARSKAZUPANIJA,visa,PAZIN,1
-KOPRIVNICKOKRIZEVACKA,visa,DURDEVAC,2
+06,visa,DURDEVAC,2
 UNKNOWN,visa,MALINSKA - DUBASNICA,1
 UNKNOWN,visa,VRBNIK,1
 UNKNOWN,visa,MALINSKA,13
 UNKNOWN,visa,"MALINSKA, ISLAND KRK",1
-PRIMORSKOGORANSKAZUPANIJA,visa,MALINSKA-DUBASNICA,1
+08,visa,MALINSKA-DUBASNICA,1
 UNKNOWN,visa,UMAG,23
-ISTARSKA,visa,CEROVLJE,1
+18,visa,CEROVLJE,1
 UNKNOWN,visa,MIHOLJICE,1
 UNKNOWN,visa,VIZINADA,1
 UNKNOWN,visa,SV. IVAN ZELINA,2
-ISTARSKA,visa,FAZANA,2
+18,visa,FAZANA,2
 UNKNOWN,visa,BRINJE,1
 UNKNOWN,visa,MOTOVUN,2
 UNKNOWN,visa,NJIVICE,3
-PRIMORSKOGORANSKA,visa,CAVLE,2
+08,visa,CAVLE,2
 UNKNOWN,visa,MOSCENICKA DRAGA,2
 UNKNOWN,visa,GRUBISNO POLJE,2
 UNKNOWN,visa,CIZICI,1
-ISTARSKAZUPANIJA,visa,UMAG,3
 UNKNOWN,visa,PLITVICKA JEZERA,6
 UNKNOWN,visa,SILO,2
 UNKNOWN,visa,GROZNJAN,1
 UNKNOWN,visa,KLIMNO,1
-PRIMORSKOGORANSKA,visa,SILO,2
+08,visa,SILO,2
 UNKNOWN,visa,UMAG (UMAGO),2
-ZAGREBACKA,visa,DUBRAVA,1
+21,visa,DUBRAVA,1
 UNKNOWN,visa,KLENOVICA,1
-BJELOVARSKOBILOGORSKA,visa,VELIKO TROJSTVO,1
-ISTARSKAZUPANIJA,visa,BUJE,1
+07,visa,VELIKO TROJSTVO,1
 UNKNOWN,visa,BUJE,1
-ISTARSKA,visa,MOTOVUN,1
+18,visa,MOTOVUN,1
 UNKNOWN,visa,NOVI VINODOLSKI,7
-PRIMORSKOGORANSKA,visa,N.VINODOLSKI,1
-PRIMORSKOGORANSKAZUPANIJA,visa,NOVI VINODOLSKI,1
-PRIMORSKOGORANSKA,visa,SELCE,4
+08,visa,N.VINODOLSKI,1
+08,visa,SELCE,4
 UNKNOWN,visa,SELCE,6
 UNKNOWN,visa,KATORO,2
 UNKNOWN,visa,CRIKVENICA,13
-PRIMORSKOGORANSKA,visa,CRIKVENICA,7
-PRIMORSKOGORANSKA,visa,KOSTRENA,2
-KARLOVACKA,visa,ZAKANJE,2
-PRIMORSKOGORANSKAZUPANIJA,visa,CRIKVENICA,1
+08,visa,CRIKVENICA,8
+08,visa,KOSTRENA,2
+04,visa,ZAKANJE,2
 UNKNOWN,visa,OMISALJ,2
-PRIMORSKOGORANSKA,visa,LOKVE,1
+08,visa,LOKVE,1
 UNKNOWN,visa,LOVRAN,5
 UNKNOWN,visa,DRAMALJ,1
 UNKNOWN,visa,OMIŠALJ,1
 UNKNOWN,visa,SAVUDRIJA,2
 UNKNOWN,visa,SELIŠTE DREŽNIČKO,1
 UNKNOWN,visa,IKA,1
-ISTARSKA,visa,ROC,1
-KARLOVACKAZUPANIJA,visa,RAKOVICA,1
+18,visa,ROC,1
+04,visa,RAKOVICA,2
 UNKNOWN,visa,JADRANOVO,1
 UNKNOWN,visa,DREZNIK GRAD,1
 UNKNOWN,visa,KRALJEVICA,5
 UNKNOWN,visa,BUZET,1
-ISTARSKAZUPANIJA,visa,BUZET,1
-PRIMORSKOGORANSKA,visa,BRIBIR,1
+08,visa,BRIBIR,1
 UNKNOWN,visa,GRABOVAC,1
-ZAGREBACKA,visa,GRADICI,1
+21,visa,GRADICI,1
 UNKNOWN,visa,RAKOVICA,3
-PRIMORSKOGORANSKA,visa,OPATIJA 3,1
-PRIMORSKOGORANSKAZUPANIJA,visa,OPATIJA,1
-PRIMORSKOGORANSKA,visa,RUPA,1
+08,visa,OPATIJA 3,1
+08,visa,RUPA,1
 UNKNOWN,visa,VOLOSKO,1
 UNKNOWN,visa,KOSTRENA,2
-ZADARSKA,visa,PRIDRAGA,1
-DUBROVACKONERETVANSKA,visa,BLACE,1
-PRIMORSKOGORANSKA,visa,NEREZINE,2
-PRIMORSKOGORANSKA,visa,BAKAR,1
-PRIMORSKOGORANSKA,visa,BRSEC,1
-PRIMORSKOGORANSKA,visa,VRBNIK,1
-PRIMORSKOGORANSKA,visa,TRSCE,1
-PRIMORSKOGORANSKA,visa,KASTAV,3
-ISTARSKA,visa,RASA,1
-PRIMORSKOGORANSKA,visa,KLANA,1
-PRIMORSKOGORANSKA,visa,LOPAR,1
-PRIMORSKOGORANSKA,visa,ICICI,1
+13,visa,PRIDRAGA,1
+19,visa,BLACE,1
+08,visa,NEREZINE,2
+08,visa,BAKAR,2
+08,visa,BRSEC,1
+08,visa,VRBNIK,1
+08,visa,TRSCE,1
+08,visa,KASTAV,4
+18,visa,RASA,1
+08,visa,KLANA,1
+08,visa,LOPAR,1
+08,visa,ICICI,1
 UNKNOWN,visa,MATULJI,3
-PRIMORSKOGORANSKAZUPANIJA,visa,MATULJI,1
-PRIMORSKOGORANSKAZUPANIJA,visa,RIJEKA,2
-PRIMORSKOGORANSKA,visa,DRAMALJ,1
-VUKOVARSKOSRIJEMSKA,visa,OTOK,1
+08,visa,DRAMALJ,1
+16,visa,OTOK,1
 UNKNOWN,visa,KRASIC,2
-ISTARSKA,visa,TAR,1
-ISTARSKA,visa,KRSAN,1
-KRAPINSKOZAGORSKA,visa,OROSLAVJE,2
-ISTARSKA,visa,ZMINJ,2
+18,visa,TAR,1
+18,visa,KRSAN,1
+02,visa,OROSLAVJE,2
+18,visa,ZMINJ,2
 UNKNOWN,visa,KUKULJANOVO,2
-PRIMORSKOGORANSKAZUPANIJA,visa,KASTAV,1
-PRIMORSKOGORANSKAZUPANIJA,visa,BAKAR,1
-PRIMORSKOGORANSKA,visa,LOVRAN,1
+08,visa,LOVRAN,1
 UNKNOWN,visa,VISKOVO,5
-PRIMORSKOGORANSKA,visa,MARINICI,1
+08,visa,MARINICI,1
 UNKNOWN,visa,KUKULJANOVO - RIJEKA,1
-PRIMORSKOGORANSKA,visa,BROD NA KUPI,1
-PRIMORSKOGORANSKA,visa,JURDANI,1
-PRIMORSKOGORANSKA,visa,VIŠKOVO,1
-PRIMORSKOGORANSKA,visa,GEROVO,1
-PRIMORSKOGORANSKAZUPANIJA,visa,VISKOVO,1
+08,visa,BROD NA KUPI,1
+08,visa,JURDANI,1
+08,visa,VIŠKOVO,1
+08,visa,GEROVO,1
 UNKNOWN,visa,KRIZEVCI,10
 UNKNOWN,visa,CAVLE,1
-PRIMORSKOGORANSKA,visa,FUZINE,1
+08,visa,FUZINE,1
 UNKNOWN,visa,FUZINE,1
 UNKNOWN,visa,DRAZICE,1
-PRIMORSKOGORANSKA,visa,DRAZICE,1
+08,visa,DRAZICE,1
 UNKNOWN,visa,JOSIPDOL,1
-KARLOVACKA,visa,JOSIPDOL,1
+04,visa,JOSIPDOL,1
 UNKNOWN,visa,SLUNJ,4
-KARLOVACHKA,visa,SLUNJ,1
-PRIMORSKOGORANSKA,visa,VALUN,1
+04,visa,SLUNJ,3
+08,visa,VALUN,1
 UNKNOWN,visa,OGULIN,8
-LICKOSENJSKA,visa,BRINJE,1
-PRIMORSKOGORANSKA,visa,VELI LOSINJ,1
-KRAPINSKOZAGORSKA,visa,DONJA STUBICA,1
+09,visa,BRINJE,1
+08,visa,VELI LOSINJ,1
+02,visa,DONJA STUBICA,3
 UNKNOWN,visa,RAVNA GORA,2
 UNKNOWN,visa,AUTOCESTA RIJEKA-ZAGREB,1
-PRIMORSKOGORANSKA,visa,MORAVICE,1
-POZESKOSLAVONSKA,visa,PAKRAC,3
-PRIMORSKOGORANSKA,visa,MRKOPALJ,1
-SISACKOMOSLAVACKA,visa,DVOR,1
+08,visa,MORAVICE,1
+11,visa,PAKRAC,4
+08,visa,MRKOPALJ,1
+03,visa,DVOR,1
 UNKNOWN,visa,DVOR,1
 UNKNOWN,visa,GORNJI STUPNIK,1
-PRIMORSKOGORANSKA,visa,HRELJIN,1
+08,visa,HRELJIN,1
 UNKNOWN,visa,BEDEKOVCINA,3
-PRIMORSKOGORANSKA,visa,KUKULJANOVO,2
+08,visa,KUKULJANOVO,2
 UNKNOWN,visa,VOJNIC,2
-KARLOVACKA,visa,VOJNIC,1
+04,visa,VOJNIC,1
 UNKNOWN,visa,TOPUSKO,1
 UNKNOWN,visa,DUGA RESA,5
-KRAPINSKOZAGORSKA,visa,HUM NA SUTLI,1
-PRIMORSKOGORANSKA,visa,KRASICA,1
+02,visa,HUM NA SUTLI,2
+08,visa,KRASICA,1
 UNKNOWN,visa,MACE,1
 UNKNOWN,visa,KARLOVAC,23
 UNKNOWN,visa,TURANJ,1
-PRIMORSKOGORANSKA,visa,SKRAD,1
-KARLOVACKAZUPANIJA,visa,KARLOVAC,2
+08,visa,SKRAD,1
 UNKNOWN,visa,GLINA,3
-SISACKOMOSLAVACKA,visa,GLINA,2
-ZAGREBACKA,visa,JASTREBARSKO,5
-KARLOVACKA,visa,RAKOVICA,1
+03,visa,GLINA,2
+21,visa,JASTREBARSKO,7
 UNKNOWN,visa,HRVAT.KOSTAJNICA,1
-SISACKOMOSLAVACKAZUPANIJA,visa,HRVATSKA KOSTAJNICA,1
-PRIMORSKOGORANSKA,visa,PREZID,1
+03,visa,HRVATSKA KOSTAJNICA,1
+08,visa,PREZID,1
 UNKNOWN,visa,HRVATSKA DUBICA,1
 UNKNOWN,visa,DRAGANIC,1
 UNKNOWN,visa,OZALJ,2
 UNKNOWN,visa,PETRINJA,7
-KARLOVACKA,visa,SLUNJ,2
 UNKNOWN,visa,SUNJA,3
-SISACKOMOSLAVACKA,visa,SUNJA,1
+03,visa,SUNJA,1
 UNKNOWN,visa,JASENOVAC,1
 UNKNOWN,visa,MOSCENICA,1
-ZAGREBACKAZUPANIJA,visa,PISAROVINA,1
-SISACKOMOSLAVACKAZUPANIJA,visa,SISAK,4
 UNKNOWN,visa,SISAK,19
-BRODSKOPOSAVSKAZUPANIJA,visa,DAVOR,1
-ZAGREBACKAZUPANIJA,visa,JASTREBARSKO,1
+12,visa,DAVOR,1
 UNKNOWN,visa,JASTREBARSKO,5
-ZAGREBAČKA,visa,JASTREBARSKO,1
-SISAČKOMOSLAVAČKA,visa,SISAK,1
 UNKNOWN,visa,ZABOK,9
 UNKNOWN,visa,VELIKA GORICA,16
-ZAGREBACKA,visa,SISAK,1
+21,visa,SISAK,1
 UNKNOWN,visa,BUDASEVO (TOPOLOVAC),1
 UNKNOWN,visa,OKUCANI,1
 UNKNOWN,visa,KLINCA SELA,1
-SISACKOMOSLAVACKAZUPANIJA,visa,NOVSKA,1
 UNKNOWN,visa,NOVSKA,3
 UNKNOWN,visa,SAMOBOR,17
-SISACKOMOSLAVACKA,visa,LEKENIK,1
-SISACKOMOSLAVACKAZUPANIJA,visa,LEKENIK,1
-BRODSKOPOSAVSKA,visa,OKUČANI,1
+03,visa,LEKENIK,2
+12,visa,OKUČANI,1
 UNKNOWN,visa,LIPOVLJANI,1
-BRODSKOPOSAVSKA,visa,NOVA GRADIŠKA,1
-BRODSKOPOSAVSKAZUPANIJA,visa,NOVA GRADISKA,1
+12,visa,NOVA GRADIŠKA,1
 UNKNOWN,visa,STARO PETROVO SELO,1
-ZAGREBACKAZUPANIJA,visa,SAMOBOR,5
+21,visa,SAMOBOR,16
 UNKNOWN,visa,RAKOV POTOK,1
-ZAGREBAČKA,visa,SAMOBOR,1
 UNKNOWN,visa,NOVA KAPELA,1
-BRODSKOPOSAVSKAZUPANIJA,visa,NOVA KAPELA,1
+12,visa,NOVA KAPELA,1
 UNKNOWN,visa,ORIOVAC,2
-SISACKOMOSLAVACKAZUPANIJA,visa,KUTINA,1
 UNKNOWN,visa,KUTINA,5
-PRIMORSKOGORANSKA,visa,KRALJEVICA,1
+08,visa,KRALJEVICA,1
 UNKNOWN,visa,REPUSNICA,1
 UNKNOWN,visa,BRODSKI STUPNIK,1
 UNKNOWN,visa,SPISIC BUKOVICA,1
 UNKNOWN,visa,DONJI STUPNIK,2
 UNKNOWN,visa,LUCKO,3
-ZAGREBACKAZUPANIJA,visa,STUPNIK,1
-GRADZAGREB,visa,SOBLINEC,1
-ZAGREBACKA,visa,SAMOBOR,10
-ZAGREBAČKA,visa,GORNJI STUPNIK,1
-LICKOSENJSKA,visa,PERUSIC,1
-ZAGREBACHKA,visa,VELIKA GORICA,1
+21,visa,STUPNIK,1
+21,visa,SOBLINEC,1
+21,visa,GORNJI STUPNIK,1
+09,visa,PERUSIC,1
 UNKNOWN,visa,ODRA,1
-ZAGREBACKAZUPANIJA,visa,VELIKA GORICA,4
-ZAGREBACKA,visa,SVETA NEDELJA,2
+21,visa,SVETA NEDELJA,5
 UNKNOWN,visa,SVETA NEDJELJA,3
-ZAGREBACKAZUPANIJA,visa,SVETA NEDELJA,3
-GRADZAGREB,visa,BOTINEC,1
+21,visa,BOTINEC,1
 UNKNOWN,visa,STRMEC SAMOBORSKI,1
 UNKNOWN,visa,SVETA NEDELJA,1
 UNKNOWN,visa,POPOVACA,3
-SISACKOMOSLAVACKA,visa,POPOVAČA,1
+03,visa,POPOVAČA,1
 UNKNOWN,visa,LIPIK,1
 GZ,visa,ZAGREB,1
-ZADARSKA,visa,GRACAC,1
-KOPRIVNICKOKRIZEVACKA,visa,MOLVE,1
+13,visa,GRACAC,1
+06,visa,MOLVE,1
 UNKNOWN,visa,SLAVONSKI BROD,33
 UNKNOWN,visa,SLAVONSKI SAMAC,1
-ZADARSKA,visa,KOLAN,1
+13,visa,KOLAN,1
 UNKNOWN,visa,SIBINJ,1
-ZADARSKA,visa,POLICNIK,1
+13,visa,POLICNIK,1
 UNKNOWN,visa,GUNJA,4
-ZAGREBACKA,visa,BESTOVJE,1
-BRODSKOPOSAVSKAZUPANIJA,visa,SLAVONSKI BROD,5
-PRIMORSKOGORANSKA,visa,RAVNA GORA,1
-ZAGREBACKA,visa,VELIKA MLAKA,1
-SIBENSKOKNINSKA,visa,PIROVAC,1
+21,visa,BESTOVJE,1
+08,visa,RAVNA GORA,1
+21,visa,VELIKA MLAKA,1
 UNKNOWN,visa,SOBLINEC,1
-BJELOVARSKOBILOGORSKA,visa,ROVISCE,1
-ZAGREBACKA,visa,BRDOVEC,1
+07,visa,ROVISCE,1
+21,visa,BRDOVEC,2
 UNKNOWN,visa,ZAPRUDJE,1
 UNKNOWN,visa,VELIKA LUDINA,1
 UNKNOWN,visa,PAKRAC,2
-POŽEŠKOSLAVONSKA,visa,PAKRAC,1
-VUKOVARSKOSRIJEMSKA,visa,ILOK,2
-DUBROVACKONERETVANSKA,visa,CILIPI,1
-ZAGREBACKA,visa,VRBOVEC,1
+16,visa,ILOK,2
+19,visa,CILIPI,1
+21,visa,VRBOVEC,3
 UNKNOWN,visa,SESVETE,12
-LICKOSENJSKA,visa,VRHOVINE,2
+09,visa,VRHOVINE,2
 UNKNOWN,visa,PODVINJE,2
-VUKOVARSKOSRIJEMSKA,visa,IVANKOVO,1
+16,visa,IVANKOVO,2
 UNKNOWN,visa,CAZMA,5
 UNKNOWN,visa,ZAPREŠIĆ,1
 UNKNOWN,visa,BRDOVEC,1
 UNKNOWN,visa,KRIZ,2
-OSJECKOBARANJSKA,visa,DONJI MIHOLJAC,1
-GRADZAGREB,visa,ZAPRESIC,2
-OSJECKOBARANJSKA,visa,VALPOVO,3
-ZAGREBACKAZUPANIJA,visa,BRDOVEC,1
-VIROVITICKOPODRAVSKA,visa,CADAVICA,1
+14,visa,DONJI MIHOLJAC,1
+14,visa,VALPOVO,4
+10,visa,CADAVICA,1
 UNKNOWN,visa,DONJA BISTRA,1
 UNKNOWN,visa,IVANIC GRAD,6
 UNKNOWN,visa,ZAPREŠIC,2
-DUBROVACKONERETVANSKA,visa,PLOCE,1
-ZAGREBACKAZUPANIJA,visa,IVANIC-GRAD,2
-ZAGREBACKA,visa,IVANIC-GRAD,1
-SPLITSKODALMATINSKA,visa,KASTEL SUCURAC,1
+21,visa,IVANIC-GRAD,3
+17,visa,KASTEL SUCURAC,1
 UNKNOWN,visa,PLETERNICA,5
-VIROVITICKOPODRAVSKA,visa,ORAHOVICA,2
-POZESKOSLAVONSKA,visa,PLETERNICA,3
+10,visa,ORAHOVICA,2
+11,visa,PLETERNICA,3
 UNKNOWN,visa,SVIBJE,1
 UNKNOWN,visa,POZEGA,13
-DUBROVACKONERETVANSKA,visa,MLINI,1
-POZEŠKOSLAVONSKAZUPANIJA,visa,POZEGA,1
-POZESKOSLAVONSKA,visa,POŽEGA,1
-VUKOVARSKOSRIJEMSKA,visa,BABINA GREDA,1
-ZAGREBACKA,visa,VUKOVINA,1
-POZESKOSLAVONSKAZUPANIJA,visa,POZEGA,1
+19,visa,MLINI,1
+11,visa,POŽEGA,1
+16,visa,BABINA GREDA,1
+21,visa,VUKOVINA,1
 UNKNOWN,visa,SESVETSKI KRALJEVEC,3
-ZAGREBACKAZUPANIJA,visa,RUGVICA,1
-DUBROVACKONERETVANSKA,visa,MOKOSICA,1
+21,visa,RUGVICA,1
+19,visa,MOKOSICA,1
 UNKNOWN,visa,GARCIN,1
 UNKNOWN,visa,ZAGREB - DUBRAVA,1
-GRADZAGREB,visa,ZAGREB-DUBRAVA,1
-BJELOVARSKOBILOGORSKA,visa,GAREŠNICA,1
-SPLITSKODALMATINSKA,visa,KASTEL STARI,1
+21,visa,ZAGREB-DUBRAVA,1
+07,visa,GAREŠNICA,1
+17,visa,KASTEL STARI,1
 UNKNOWN,visa,ZAGREB-DUBRAVA,1
 UNKNOWN,visa,GARESNICA,1
 UNKNOWN,visa,DONJA PUSCA,1
 UNKNOWN,visa,KLOSTAR IVANIC,2
-ZAGREBACKA,visa,JALSEVEC NARTSKI,1
+21,visa,JALSEVEC NARTSKI,1
 UNKNOWN,visa,SIKIREVCI,1
-ZAGREBACKAZUPANIJA,visa,BISTRA,2
+21,visa,BISTRA,2
 UNKNOWN,visa,SES. KRALJEVEC,1
-GRADZAGREB,visa,SESVETSKI KRALJEVEC,1
-GRADZAGREB,visa,SESVETE KRALJEVEC,1
-ZAGREBACKAZUPANIJA,visa,DUGO SELO,3
-GRADZAGREB,visa,LUCKO,1
+21,visa,SESVETSKI KRALJEVEC,1
+21,visa,SESVETE KRALJEVEC,1
+21,visa,LUCKO,1
 UNKNOWN,visa,DUGO SELO,7
-ZAGREBACKA,visa,MALA BUNA,1
+21,visa,MALA BUNA,1
 UNKNOWN,visa,POLJANICA BISTRANSKA,1
 UNKNOWN,visa,DONJI ANDRIJEVCI,2
 UNKNOWN,visa,VELIKA KOPANICA,1
@@ -2588,194 +2502,162 @@ UNKNOWN,visa,VRBANJA,1
 UNKNOWN,visa,BABINA GREDA,1
 UNKNOWN,visa,BOSNJACI,1
 UNKNOWN,visa,ZUPANJA,5
-VUKOVARSKOSRIJEMSKA,visa,ŽUPANJA,1
+16,visa,ŽUPANJA,1
 UNKNOWN,visa,BRCKOVLJANI,1
-DUBROVACKONERETVANSKA,visa,ORASAC,1
-ZAGREBACKAZUPANIJA,visa,BRCKOVLJANI,1
+19,visa,ORASAC,1
+21,visa,BRCKOVLJANI,1
 UNKNOWN,visa,KRALJEVEC NA SUTLI,1
 UNKNOWN,visa,VELIKA,1
-PRIMORSKOGORANSKA,visa,CABAR,1
+08,visa,CABAR,1
 UNKNOWN,visa,VRPOLJE,1
-ZAGREBACKA,visa,DONJI STUPNIK,1
+21,visa,DONJI STUPNIK,1
 UNKNOWN,visa,DARUVAR,3
-ISTARSKA,visa,GROZNJAN,1
-BJELOVARSKOBILOGORSKAZUPANIJA,visa,DARUVAR,1
+18,visa,GROZNJAN,1
 UNKNOWN,visa,STUBICKE TOPLICE,1
-KRAPINSKOZAGORSKAZUPANIJA,visa,STUBICKE TOPLICE,1
-KRAPINSKOZAGORSKAZUPANIJA,visa,VELIKO TRGOVISCE,1
+02,visa,STUBICKE TOPLICE,1
+02,visa,VELIKO TRGOVISCE,1
 UNKNOWN,visa,OROSLAVLJE,1
 UNKNOWN,visa,DONJA STUBICA,3
 UNKNOWN,visa,KUTJEVO,2
-KRAPINSKOZAGORSKAZUPANIJA,visa,DONJA STUBICA,2
 UNKNOWN,visa,OROSLAVJE,1
-ZAGREBACKAZUPANIJA,visa,SVETI IVAN ZELINA,3
-KRAPINSKOZAGORSKAZUPANIJA,visa,KLANJEC,1
+21,visa,SVETI IVAN ZELINA,5
+02,visa,KLANJEC,1
 UNKNOWN,visa,KLANJEC,1
-KRAPINSKOZAGORSKAZUPANIJA,visa,GORNJA STUBICA,1
+02,visa,GORNJA STUBICA,1
 UNKNOWN,visa,LUKA,1
-POZESKOSLAVONSKA,visa,KUTJEVO,1
+11,visa,KUTJEVO,1
 UNKNOWN,visa,DUBRAVA,1
 UNKNOWN,visa,VRBOVEC,6
 UNKNOWN,visa,KUMROVEC,1
 UNKNOWN,visa,VELIKI ZDENCI,1
-KRAPINSKOZAGORSKAZUPANIJA,visa,ZABOK,3
-KRAPINSKOZAGORSKAŽUPANIJA,visa,VELIKO TRGOVIŠĆE,1
-ZAGREBACKAZUPANIJA,visa,VRBOVEC,2
-KRAPINSKOZAGORSKAZUPANIJA,visa,TUHELJ,1
+02,visa,VELIKO TRGOVIŠĆE,1
+02,visa,TUHELJ,1
 UNKNOWN,visa,TUHELJSKE TOPLICE,1
 UNKNOWN,visa,CERNA,3
-ZAGREBACKA,visa,SVETI IVAN ZELINA,2
 UNKNOWN,visa,SVETI IVAN ZELINA,4
 UNKNOWN,visa,DJAKOVO,6
-OSJEČKOBARANJSKA,visa,ĐAKOVO,1
+14,visa,ĐAKOVO,2
 UNKNOWN,visa,DAKOVO,8
-KRAPINSKOZAGORSKAZUPANIJA,visa,MARIJA BISTRICA,2
-PRIMORSKOGORANSKA,visa,SEVERIN NA KUPI,1
+02,visa,MARIJA BISTRICA,2
+08,visa,SEVERIN NA KUPI,1
 UNKNOWN,visa,MARIJA BISTRICA,1
 UNKNOWN,visa,ĐAKOVO,1
-OSJECKOBARANJSKA,visa,ĐAKOVO,1
-BJELOVARSKOBILOGORSKA,visa,GRUBISNO POLJE,2
-KRAPINSKOZAGORSKAZUPANIJA,visa,KRAPINSKE TOPLICE,1
+07,visa,GRUBISNO POLJE,2
 UNKNOWN,visa,KRAPINSKE TOPLICE,1
 UNKNOWN,visa,SVETI KRIZ ZACRETJE,1
-KRAPINSKOZAGORSKAZUPANIJA,visa,SVETI KRIZ ZACRETJE,1
-BJELOVARSKOBILOGORSKA,visa,VELIKI GRDJEVAC,1
+07,visa,VELIKI GRDJEVAC,1
 UNKNOWN,visa,VELIKI GRDEVAC,1
 UNKNOWN,visa,POZNANOVEC,1
-KRAPINSKOZAGORSKAZUPANIJA,visa,DESINIC,1
+02,visa,DESINIC,1
 UNKNOWN,visa,STARI MIKANOVCI,1
 UNKNOWN,visa,ROKOVCI-ANDRIJASEVCI,1
-KRAPINSKOZAGORSKAZUPANIJA,visa,ZLATAR BISTRICA,1
+02,visa,ZLATAR BISTRICA,1
 UNKNOWN,visa,ZLATAR BISTRICA,1
 UNKNOWN,visa,NIJEMCI,1
-KRAPINSKOZAGORSKAZUPANIJA,visa,PREGRADA,1
 UNKNOWN,visa,ORAHOVICA,3
 UNKNOWN,visa,PREGRADA,2
 UNKNOWN,visa,KONJSCINA,2
 UNKNOWN,visa,IVANKOVO,3
-VUKOVARSKOSRIJEMSKAZUPANIJA,visa,IVANKOVO,1
 UNKNOWN,visa,FERICANCI,1
 UNKNOWN,visa,ZLATAR,3
 UNKNOWN,visa,NASICE,9
-OSJEČKOBARANJSKA,visa,NAŠICE,1
-OSJECKOBARANJSKA,visa,NAŠICE,1
+14,visa,NAŠICE,2
 UNKNOWN,visa,KRAPINA,6
 UNKNOWN,visa,SVETI IVAN ZABNO,1
-KRAPINSKOZAGORSKAZUPANIJA,visa,KRAPINA,1
-BJELOVARSKOBILOGORSKAZUPANIJA,visa,BJELOVAR,1
 UNKNOWN,visa,VINKOVCI,20
 UNKNOWN,visa,BJELOVAR,11
 UNKNOWN,visa,VINKOVCI (NOVO SELO),1
-KRAPINSKOZAGORSKAZUPANIJA,visa,HUM NA SUTLI,1
 UNKNOWN,visa,HUM NA SUTLI,1
 UNKNOWN,visa,TOVARNIK,1
-KRAPINSKOZAGORSKA,visa,ZLATAR,1
+02,visa,ZLATAR,1
 UNKNOWN,visa,RADOBOJ,1
-MEDIMURSKA,visa,MURSKO SREDISCE,1
-MEDIMURSKA,visa,PRELOG,1
+20,visa,MURSKO SREDISCE,2
+20,visa,PRELOG,3
 UNKNOWN,visa,DURDENOVAC,2
 UNKNOWN,visa,CACINCI,1
 UNKNOWN,visa,STARI JANKOVCI,1
-VIROVITICKOPODRAVSKAZUPANIJA,visa,CACINCI,1
-KOPRIVNIČKOKRIŽEVAČKA,visa,KRIŽEVCI,1
-KRAPINSKOZAGORSKAZUPANIJA,visa,LOBOR,1
+06,visa,KRIŽEVCI,2
+02,visa,LOBOR,1
 UNKNOWN,visa,NOVI GOLUBOVEC,1
-KOPRIVNICKOKRIZEVACKA,visa,KRIŽEVCI,1
 UNKNOWN,visa,DJURMANEC,1
-KARLOVACKA,visa,KRNJAK,1
-PRIMORSKOGORANSKA,visa,CRNI LUG,1
+04,visa,KRNJAK,1
+08,visa,CRNI LUG,1
 UNKNOWN,visa,BREZNICKI HUM,1
 UNKNOWN,visa,GORNJE JESENJE,1
-KRAPINSKOZAGORSKA,visa,BUDINŠCINA,1
-VIROVITICKOPODRAVSKAZUPANIJA,visa,SLATINA,2
+02,visa,BUDINŠCINA,1
+10,visa,SLATINA,5
 UNKNOWN,visa,SLATINA,5
-VIROVITICKOPODRAVSKA,visa,SLATINA,3
 UNKNOWN,visa,NUSTAR,1
-VIROVITICKOPODRAVSKAZUPANIJA,visa,SUHOPOLJE,1
+10,visa,SUHOPOLJE,1
 UNKNOWN,visa,LEPOGLAVA,4
 UNKNOWN,visa,BEDNJA,1
 UNKNOWN,visa,VIROVITICA,8
-VIROVITICKOPODRAVSKAZUPANIJA,visa,VIROVITICA,1
 UNKNOWN,visa,SUHOPOLJE,1
-VIROVITIČKOPODRAVSKA,visa,VIROVITICA,1
 UNKNOWN,visa,KOSKA,1
 UNKNOWN,visa,NOVI MAROF,5
-VARAŽDINSKAŽUPANIJA,visa,NOVI MAROF,1
 UNKNOWN,visa,IVANEC,5
-VARAZDINSKAZUPANIJA,visa,IVANEC,2
-ZAGREBACKA,visa,BUZIN,1
+21,visa,BUZIN,1
 UNKNOWN,visa,VUKOVAR-MITNICA,1
-VARAŽDINSKA,visa,NOVI MAROF,1
 UNKNOWN,visa,ILOK,3
-VARAŽDINSKA,visa,LJUBEŠCICA,1
+05,visa,LJUBEŠCICA,1
 UNKNOWN,visa,VUKOVAR - BOROVO NASELJE,1
-VUKOVARSKOSRIJEMSKAZUPANIJA,visa,VUKOVAR,1
 UNKNOWN,visa,CEPIN,5
 UNKNOWN,visa,BOROVO NASELJE,2
 UNKNOWN,visa,BOROVO,3
 UNKNOWN,visa,KLENOVNIK,1
 UNKNOWN,visa,ANTUNOVAC,2
-OSJECKOBARANJSKAZUPANIJA,visa,CEPIN,1
-OSJECKOBARANJSKA,visa,ČEPIN,1
-OSJECKOBARANJSKA,visa,CEPIN,1
+14,visa,CEPIN,2
+14,visa,ČEPIN,1
 UNKNOWN,visa,PITOMACA,3
-VIROVITIČKOPODRAVSKA,visa,PITOMAČA,1
-KARLOVACKA,visa,PLASKI,1
+10,visa,PITOMAČA,1
+04,visa,PLASKI,1
 UNKNOWN,visa,KLOSTAR PODRAVSKI,1
 UNKNOWN,visa,VARAZDINSKE TOPLICE,3
 UNKNOWN,visa,MARUSEVEC,3
 UNKNOWN,visa,VARAZDIN.TOPLICE,1
 UNKNOWN,visa,BIZOVAC,1
-VARAZDINSKAZUPANIJA,visa,BERETINEC,1
+05,visa,BERETINEC,1
 UNKNOWN,visa,TENJA,1
 UNKNOWN,visa,KOPRIVNICA,10
-KOPRIVNIČKOKRIŽEVAČKA,visa,ĐURĐEVAC,1
-KOPRIVNICKOKRIZEVACKAZUPANIJA,visa,KALINOVAC,1
-KOPRIVNICKOKRIZEVACKA,visa,DJURDJEVAC,1
+06,visa,ĐURĐEVAC,1
+06,visa,KALINOVAC,1
+06,visa,DJURDJEVAC,1
 UNKNOWN,visa,DURDEVAC,2
 UNKNOWN,visa,DJURDJEVAC,1
-KOPRIVNICKOKRIZEVACKA,visa,VIRJE,1
-KOPRIVNICKOKRIZEVACKAZUPANIJA,visa,VIRJE,1
+06,visa,VIRJE,2
 UNKNOWN,visa,PODRAVSKE SESVETE,1
 UNKNOWN,visa,TURCIN,2
-OSJECKOBARANJSKAZUPANIJA,visa,OSIJEK,4
 UNKNOWN,visa,VISNJEVAC,4
-VARAZDINSKAZUPANIJA,visa,VIDOVEC,1
+05,visa,VIDOVEC,1
 UNKNOWN,visa,GORNJI KNEGINEC,1
-PRIMORSKOGORANSKA,visa,VRBOVSKO,1
-OSJEČKOBARANJSKA,visa,OSIJEK,4
-VUKOVARSKOSRIJEMSKA,visa,DRENOVCI,1
+08,visa,VRBOVSKO,1
+16,visa,DRENOVCI,1
 UNKNOWN,visa,DONJI KNEGINEC,4
-VARAZDINSKAZUPANIJA,visa,GORNJI KNEGINEC,1
-VARAZDINSKAZUPANIJA,visa,VINICA,1
+05,visa,GORNJI KNEGINEC,1
+05,visa,VINICA,1
 UNKNOWN,visa,JELKOVEC,1
 UNKNOWN,visa,OSIJEK-KLISA,1
 UNKNOWN,visa,PETRIJEVCI,1
 UNKNOWN,visa,JALZABET,1
 UNKNOWN,visa,VALPOVO,6
-OSJECKOBARANJSKAZUPANIJA,visa,VALPOVO,1
-KOPRIVNICKOKRIZEVACKAZUPANIJA,visa,KOPRIVNICA,2
-VARAZDINSKA,visa,VARAŽDIN,3
+05,visa,VARAŽDIN,7
 UNKNOWN,visa,VARAZDIN,34
 UNKNOWN,visa,SRACINEC,2
-VARAZDINSKAZUPANIJA,visa,VARAZDIN,6
 UNKNOWN,visa,DALJ,2
-VARAŽDINSKA,visa,VARAŽDIN,4
 UNKNOWN,visa,CESTICA,1
 UNKNOWN,visa,KUCAN MAROF,1
 UNKNOWN,visa,VARAŽDIN,2
 UNKNOWN,visa,BELISCE,4
 UNKNOWN,visa,DONJI MIHOLJAC,5
 UNKNOWN,visa,FERDINANDOVAC,1
-KOPRIVNICKOKRIZEVACKA,visa,SVETI IVAN ZABNO,1
-VARAZDINSKAZUPANIJA,visa,TRNOVEC BARTOLOVECKI,1
+06,visa,SVETI IVAN ZABNO,1
+05,visa,TRNOVEC BARTOLOVECKI,1
 UNKNOWN,visa,TRNOVEC BARTOLOVECKI,2
-VARAZDINSKAZUPANIJA,visa,PETRIJANEC,1
+05,visa,PETRIJANEC,1
 UNKNOWN,visa,MARTIJANEC,1
-VARAZDINSKAZUPANIJA,visa,LUDBREG,2
 UNKNOWN,visa,LUDBREG,7
 UNKNOWN,visa,ALJMAS,1
-OSJECKOBARANJSKAZUPANIJA,visa,BILJE,1
+14,visa,BILJE,1
 UNKNOWN,visa,BILJE,3
 UNKNOWN,visa,DARDA,3
 UNKNOWN,visa,NEDELISCE,5
@@ -2784,18 +2666,15 @@ UNKNOWN,visa,MACINEC,1
 UNKNOWN,visa,VELIKI BUKOVEC,1
 UNKNOWN,visa,STRAHONINEC,1
 UNKNOWN,visa,SAVSKA VES,1
-KOPRIVNICKOKRIZEVACKA,visa,GOLA,1
+06,visa,GOLA,1
 UNKNOWN,visa,IVANOVEC,1
-BJELOVARSKOBILOGORSKA,visa,NOVA RACA,1
+07,visa,NOVA RACA,1
 UNKNOWN,visa,PRELOG,6
 UNKNOWN,visa,&#268;AKOVEC,1
-PRIMORSKOGORANSKA,visa,JADRANOVO,1
-MEĐIMURSKAZUPANIJA,visa,PRELOG,1
-BJELOVARSKOBILOGORSKA,visa,GARESNICKI BRESTOVAC,1
-MEDJIMURSKA,visa,PRELOG,1
-MEĐIMURSKAZUPANIJA,visa,CAKOVEC,1
+08,visa,JADRANOVO,1
+07,visa,GARESNICKI BRESTOVAC,1
 UNKNOWN,visa,CAKOVEK,1
-MEDJIMURSKA,visa,ČAKOVEC,2
+20,visa,ČAKOVEC,2
 UNKNOWN,visa,GORNJI MIHALJEVEC,1
 UNKNOWN,visa,SENKOVEC,1
 UNKNOWN,visa,CAKOVEC - SENKOVEC,1
@@ -2806,7 +2685,6 @@ UNKNOWN,visa,SVETA MARIJA,1
 UNKNOWN,visa,DONJA DUBRAVA,2
 UNKNOWN,visa,SVETI JURAJ NA BREGU,1
 UNKNOWN,visa,BELI MANASTIR,7
-OSJECKOBARANJSKAZUPANIJA,visa,BELI MANASTIR,1
 UNKNOWN,visa,BELICA,1
 UNKNOWN,visa,KNEZEVI VINOGRADI,2
 UNKNOWN,visa,GORICAN,1
@@ -2820,525 +2698,521 @@ UNKNOWN,visa,PODTUREN,1
 UNKNOWN,visa,ZABNIK,1
 UNKNOWN,visa,SVETI MARTIN NA MURI,1
 UNKNOWN,visa,MURSKO SREDISCE,4
-MEĐIMURSKAZUPANIJA,visa,SVETI MARTIN NA MURI,1
-MEĐIMURSKAZUPANIJA,visa,MURSKO SREDISCE,1
-LICKOSENJSKA,western_union,Gospic,2
-LICKOSENJSKA,western_union,Perusic,1
-LICKOSENJSKA,western_union,Udbina,1
-LICKOSENJSKA,western_union,Lovinac,1
-LICKOSENJSKA,western_union,Plitvichka Jezera,1
-LICKOSENJSKA,western_union,Korenica,1
-ZADARSKA,western_union,Starigrad Paklenica,1
-LICKOSENJSKA,western_union,Vrhovine,1
-LICKOSENJSKA,western_union,Donji Lapac,1
-ZADARSKA,western_union,Razanac,1
-LICKOSENJSKA,western_union,Plitvicka Jezera,1
-LICKOSENJSKA,western_union,Karlobag,1
-ZADARSKA,western_union,Jasenice,1
-LICKOSENJSKA,western_union,Licko Petrovo Selo,1
-DUBROVACKONERETVANSKA,western_union,Gruda,1
-DUBROVACKONERETVANSKA,western_union,Konavle,1
-DUBROVACKONERETVANSKA,western_union,Cavtat,1
-VUKOVARSKOSRIJEMSKA,western_union,Ilok,2
-DUBROVACKONERETVANSKA,western_union,Mlini,1
-DUBROVACKONERETVANSKA,western_union,Zhupa Dubrovachka,1
-VUKOVARSKOSRIJEMSKA,western_union,Bapska,1
-VUKOVARSKOSRIJEMSKA,western_union,Lovas,1
-DUBROVACKONERETVANSKA,western_union,Dubrovnik,9
-VUKOVARSKOSRIJEMSKA,western_union,Tovarnik,1
-OSJECKOBARANJSKA,western_union,Batina,1
-OSJECKOBARANJSKA,western_union,Draz,1
-VUKOVARSKOSRIJEMSKA,western_union,Bajakovo,1
-VUKOVARSKOSRIJEMSKA,western_union,Tompojevci,1
-OSJECKOBARANJSKA,western_union,Dubosevica,1
-DUBROVACKONERETVANSKA,western_union,Kolocep,1
-ZADARSKA,western_union,Zaton,2
-OSJECKOBARANJSKA,western_union,Erdut,2
-VUKOVARSKOSRIJEMSKA,western_union,Borovo,2
-VUKOVARSKOSRIJEMSKA,western_union,Vukovar,6
-OSJECKOBARANJSKA,western_union,Knezevo,1
-OSJECKOBARANJSKA,western_union,Knezhevi Vinogradi,1
-VUKOVARSKOSRIJEMSKA,western_union,Nijemci,2
-OSJECKOBARANJSKA,western_union,Bilje,1
-OSJECKOBARANJSKA,western_union,Popovac,1
-VUKOVARSKOSRIJEMSKA,western_union,Trpinja,1
-OSJECKOBARANJSKA,western_union,Beli Manastir,2
-DUBROVACKONERETVANSKA,western_union,Sipanjska Luka,1
-VUKOVARSKOSRIJEMSKA,western_union,Stari Jankovci,1
-VUKOVARSKOSRIJEMSKA,western_union,Komletinci,1
-DUBROVACKONERETVANSKA,western_union,Dubrovachko Primorje,1
-OSJECKOBARANJSKA,western_union,Osijek,13
-VUKOVARSKOSRIJEMSKA,western_union,Nustar,1
-OSJECKOBARANJSKA,western_union,Darda,1
-VUKOVARSKOSRIJEMSKA,western_union,Racinovci,1
-OSJECKOBARANJSKA,western_union,Cheminac,1
-VUKOVARSKOSRIJEMSKA,western_union,Vrbanja,2
-VUKOVARSKOSRIJEMSKA,western_union,Otok,2
-OSJECKOBARANJSKA,western_union,Jagodnjak,1
-OSJECKOBARANJSKA,western_union,Visnjevac,1
-OSJECKOBARANJSKA,western_union,Antunovac,1
-VUKOVARSKOSRIJEMSKA,western_union,Vinkovci,3
-ZADARSKA,western_union,Privlaka,2
-VUKOVARSKOSRIJEMSKA,western_union,Markushica,1
-VUKOVARSKOSRIJEMSKA,western_union,Jarmina,1
-VUKOVARSKOSRIJEMSKA,western_union,Ivankovo,1
-OSJECKOBARANJSKA,western_union,Chepin,1
-OSJECKOBARANJSKA,western_union,Ernestinovo,1
-VUKOVARSKOSRIJEMSKA,western_union,Gunja,1
-OSJECKOBARANJSKA,western_union,Petrijevci,1
-VUKOVARSKOSRIJEMSKA,western_union,Andrijashevci,1
-VUKOVARSKOSRIJEMSKA,western_union,Posavski Podgajci,1
-OSJECKOBARANJSKA,western_union,Bizovac,1
-VUKOVARSKOSRIJEMSKA,western_union,Zhupanja,1
-VUKOVARSKOSRIJEMSKA,western_union,Vodjinci,1
-OSJECKOBARANJSKA,western_union,Valpovo,2
-OSJECKOBARANJSKA,western_union,Belishce,1
-VUKOVARSKOSRIJEMSKA,western_union,Cerna,1
-VUKOVARSKOSRIJEMSKA,western_union,Gradishte,1
-DUBROVACKONERETVANSKA,western_union,Ston,1
-OSJECKOBARANJSKA,western_union,Vladislavci,1
-DUBROVACKONERETVANSKA,western_union,Babino Polje,1
-VUKOVARSKOSRIJEMSKA,western_union,Bosnjaci,1
-VUKOVARSKOSRIJEMSKA,western_union,Stari Mikanovci,1
-OSJECKOBARANJSKA,western_union,Gat,1
-OSJECKOBARANJSKA,western_union,Donji Miholjac,2
-OSJECKOBARANJSKA,western_union,Semeljci,1
-OSJECKOBARANJSKA,western_union,Vuka,1
-BRODSKOPOSAVSKA,western_union,Gundinci,1
-OSJECKOBARANJSKA,western_union,Koshka,1
-OSJECKOBARANJSKA,western_union,Djakovo,2
-OSJECKOBARANJSKA,western_union,Budimci,1
-DUBROVACKONERETVANSKA,western_union,Metkovic,1
-VUKOVARSKOSRIJEMSKA,western_union,Babina Greda,1
-DUBROVACKONERETVANSKA,western_union,Opuzen,1
-ZAGREBACKA,western_union,Komin,1
-OSJECKOBARANJSKA,western_union,Podgorach,1
-OSJECKOBARANJSKA,western_union,Podravska Moslavina,1
-OSJECKOBARANJSKA,western_union,Drenje,1
-OSJECKOBARANJSKA,western_union,Strizivojna,1
-BRODSKOPOSAVSKA,western_union,Velika Kopanica,1
-DUBROVACKONERETVANSKA,western_union,Janjina,1
-BRODSKOPOSAVSKA,western_union,Vrpolje,1
-BRODSKOPOSAVSKA,western_union,Sikirevci,1
-BRODSKOPOSAVSKA,western_union,Slavonski Shamac,1
+20,visa,SVETI MARTIN NA MURI,1
+09,western_union,Gospic,2
+09,western_union,Perusic,1
+09,western_union,Udbina,1
+09,western_union,Lovinac,1
+09,western_union,Plitvichka Jezera,1
+09,western_union,Korenica,1
+13,western_union,Starigrad Paklenica,1
+09,western_union,Vrhovine,1
+09,western_union,Donji Lapac,1
+13,western_union,Razanac,1
+09,western_union,Plitvicka Jezera,1
+09,western_union,Karlobag,1
+13,western_union,Jasenice,1
+09,western_union,Licko Petrovo Selo,1
+19,western_union,Gruda,1
+19,western_union,Konavle,1
+19,western_union,Cavtat,1
+16,western_union,Ilok,2
+19,western_union,Mlini,1
+19,western_union,Zhupa Dubrovachka,1
+16,western_union,Bapska,1
+16,western_union,Lovas,1
+19,western_union,Dubrovnik,9
+16,western_union,Tovarnik,1
+14,western_union,Batina,1
+14,western_union,Draz,1
+16,western_union,Bajakovo,1
+16,western_union,Tompojevci,1
+14,western_union,Dubosevica,1
+19,western_union,Kolocep,1
+13,western_union,Zaton,2
+14,western_union,Erdut,2
+16,western_union,Borovo,2
+16,western_union,Vukovar,6
+14,western_union,Knezevo,1
+14,western_union,Knezhevi Vinogradi,1
+16,western_union,Nijemci,2
+14,western_union,Bilje,1
+14,western_union,Popovac,1
+16,western_union,Trpinja,1
+14,western_union,Beli Manastir,2
+19,western_union,Sipanjska Luka,1
+16,western_union,Stari Jankovci,1
+16,western_union,Komletinci,1
+19,western_union,Dubrovachko Primorje,1
+14,western_union,Osijek,13
+16,western_union,Nustar,1
+14,western_union,Darda,1
+16,western_union,Racinovci,1
+14,western_union,Cheminac,1
+16,western_union,Vrbanja,2
+16,western_union,Otok,2
+14,western_union,Jagodnjak,1
+14,western_union,Visnjevac,1
+14,western_union,Antunovac,1
+16,western_union,Vinkovci,3
+13,western_union,Privlaka,2
+16,western_union,Markushica,1
+16,western_union,Jarmina,1
+16,western_union,Ivankovo,1
+14,western_union,Chepin,1
+14,western_union,Ernestinovo,1
+16,western_union,Gunja,1
+14,western_union,Petrijevci,1
+16,western_union,Andrijashevci,1
+16,western_union,Posavski Podgajci,1
+14,western_union,Bizovac,1
+16,western_union,Zhupanja,1
+16,western_union,Vodjinci,1
+14,western_union,Valpovo,2
+14,western_union,Belishce,1
+16,western_union,Cerna,1
+16,western_union,Gradishte,1
+19,western_union,Ston,1
+14,western_union,Vladislavci,1
+19,western_union,Babino Polje,1
+16,western_union,Bosnjaci,1
+16,western_union,Stari Mikanovci,1
+14,western_union,Gat,1
+14,western_union,Donji Miholjac,2
+14,western_union,Semeljci,1
+14,western_union,Vuka,1
+12,western_union,Gundinci,1
+14,western_union,Koshka,1
+14,western_union,Djakovo,2
+14,western_union,Budimci,1
+19,western_union,Metkovic,1
+16,western_union,Babina Greda,1
+19,western_union,Opuzen,1
+21,western_union,Komin,1
+14,western_union,Podgorach,1
+14,western_union,Podravska Moslavina,1
+14,western_union,Drenje,1
+14,western_union,Strizivojna,1
+12,western_union,Velika Kopanica,1
+19,western_union,Janjina,1
+12,western_union,Vrpolje,1
+12,western_union,Sikirevci,1
+12,western_union,Slavonski Shamac,1
 UNKNOWN,western_union,Nova Sela,2
-MEDIMURSKA,western_union,Sveti Martin Na Muri,1
-DUBROVACKONERETVANSKA,western_union,Ploche,1
-BRODSKOPOSAVSKA,western_union,Donji Andrijevci,1
-OSJECKOBARANJSKA,western_union,Nashice,1
-OSJECKOBARANJSKA,western_union,Nasice,2
-VIROVITICKOPODRAVSKA,western_union,Crnac,1
-DUBROVACKONERETVANSKA,western_union,Lastovo,1
-MEDIMURSKA,western_union,Mursko Sredishce,1
-DUBROVACKONERETVANSKA,western_union,Trpanj,1
-MEDIMURSKA,western_union,Kotoriba,1
-MEDIMURSKA,western_union,Dekanovec,1
-VIROVITICKOPODRAVSKA,western_union,Chadjavica,1
-OSJECKOBARANJSKA,western_union,Levanjska Varos,1
-DUBROVACKONERETVANSKA,western_union,Lumbarda,1
-OSJECKOBARANJSKA,western_union,Trnava,1
-MEDIMURSKA,western_union,Podturen,1
-OSJECKOBARANJSKA,western_union,Djurdjenovac,1
-MEDIMURSKA,western_union,Gorican,2
-VIROVITICKOPODRAVSKA,western_union,Zdenci,1
-BRODSKOPOSAVSKA,western_union,Oprisavci,1
-DUBROVACKONERETVANSKA,western_union,Orebic,1
-MEDIMURSKA,western_union,Sveta Marija,1
-MEDIMURSKA,western_union,Donji Kraljevec,1
-DUBROVACKONERETVANSKA,western_union,Korcula,1
-OSJECKOBARANJSKA,western_union,Ferichanci,1
-BRODSKOPOSAVSKA,western_union,Garchin,1
-DUBROVACKONERETVANSKA,western_union,Korchula,1
-MEDIMURSKA,western_union,Cakovec,2
-MEDIMURSKA,western_union,Mala Subotica,1
-SPLITSKODALMATINSKA,western_union,Podaca,1
-VIROVITICKOPODRAVSKA,western_union,Nova Bukovica,1
-MEDIMURSKA,western_union,Prelog,2
-KOPRIVNICKOKRIZEVACKA,western_union,Djelekovec,1
-MEDIMURSKA,western_union,Chakovec,1
-SPLITSKODALMATINSKA,western_union,Vrgorac,2
-BRODSKOPOSAVSKA,western_union,Ruscica,1
-SPLITSKODALMATINSKA,western_union,Zaostrog,1
-BRODSKOPOSAVSKA,western_union,Bukovlje,1
-KOPRIVNICKOKRIZEVACKA,western_union,Peteranec,1
-PRIMORSKOGORANSKA,western_union,Orehovica,1
-KOPRIVNICKOKRIZEVACKA,western_union,Ferdinandovac,1
-VIROVITICKOPODRAVSKA,western_union,Cacinci,1
-DUBROVACKONERETVANSKA,western_union,Blato,2
-BRODSKOPOSAVSKA,western_union,Slavonski Brod,9
-KOPRIVNICKOKRIZEVACKA,western_union,Molve,1
-SPLITSKODALMATINSK,western_union,Sucuraj,1
-VARAZDINSKA,western_union,Ludbreg,1
-VARAZDINSKA,western_union,Cestica,1
-VIROVITICKOPODRAVSKA,western_union,Suhopolje,1
-DUBROVACKONERETVANSKA,western_union,Vela Luka,2
-VIROVITICKOPODRAVSKA,western_union,Gradina,1
-MEDIMURSKA,western_union,Nedelisce,1
-KOPRIVNICKOKRIZEVACKA,western_union,Drnje,1
-VIROVITICKOPODRAVSKA,western_union,Slatina,3
-DUBROVACKONERETVANSKA,western_union,Smokvica,1
-POZESKOSLAVONSKA,western_union,Chaglin,1
-VIROVITICKOPODRAVSKA,western_union,Mikleus,1
-VIROVITICKOPODRAVSKA,western_union,Orahovica,2
-SPLITSKODALMATINSKA,western_union,Drvenik,2
-BRODSKOPOSAVSKA,western_union,Podvinje,1
-DUBROVACKONERETVANSKA,western_union,Loviste,1
-MEDIMURSKA,western_union,Belica,1
-KOPRIVNICKOKRIZEVACKA,western_union,Legrad,1
-MEDIMURSKA,western_union,Donja Dubrava,1
-KOPRIVNICKOKRIZEVACKA,western_union,Virje,1
-VIROVITICKOPODRAVSKA,western_union,Virovitica,4
-VARAZDINSKA,western_union,Vinica,1
-VARAZDINSKA,western_union,Varazdin,3
-KOPRIVNICKOKRIZEVACKA,western_union,Rasinja,1
-KOPRIVNICKOKRIZEVACKA,western_union,Klostar Podravski,1
-VARAZDINSKA,western_union,Kucan Marof,1
-VARAZDINSKA,western_union,Varazhdin,1
-KOPRIVNICKOKRIZEVACKA,western_union,Djurdjevac,1
-VIROVITICKOPODRAVSKA,western_union,Pitomacha,1
-VIROVITICKOPODRAVSKA,western_union,Pitomaca,1
-VARAZDINSKA,western_union,Gornji Kneginec,1
-BRODSKOPOSAVSKA,western_union,Sibinj,1
-VARAZDINSKA,western_union,Jalzabet,1
-VARAZDINSKA,western_union,Trnovec Bartolovecki,1
-KOPRIVNICKOKRIZEVACKA,western_union,Koprivnica,5
-VARAZDINSKA,western_union,Sracinec,1
-POZESKOSLAVONSKA,western_union,Pleternica,2
-POZESKOSLAVONSKA,western_union,Jaksic,1
-VIROVITICKOPODRAVSKA,western_union,Vocin,1
-POZESKOSLAVONSKA,western_union,Kaptol,1
-VARAZDINSKA,western_union,Donja Voca,1
-VARAZDINSKA,western_union,Marushevec,1
-POZESKOSLAVONSKA,western_union,Kutjevo,2
-VIROVITICKOPODRAVSKA,western_union,Cabuna,1
-VARAZDINSKA,western_union,Turcin,1
-VARAZDINSKA,western_union,Vidovec,1
-SPLITSKODALMATINSKA,western_union,Igrane,1
-BJELOVARSKOBILOGORSKA,western_union,Djulovac,1
-VARAZDINSKA,western_union,Petrijanec,1
-POZESKOSLAVONSKA,western_union,Velika,1
-KOPRIVNICKOKRIZEVACKA,western_union,Sokolovac,1
-POZESKOSLAVONSKA,western_union,Pozhega,4
-SPLITSKODALMATINSKA,western_union,Runovic,1
-BJELOVARSKOBILOGORSKA,western_union,Sandrovac,1
-VARAZDINSKA,western_union,Ivanec,2
-KOPRIVNICKOKRIZEVACKA,western_union,Gornja Rijeka,1
-SPLITSKODALMATINSKA,western_union,Makarska,2
-KRAPINSKOZAGORSK,western_union,Hum Na Sutli,1
-ZAGREBACKAULICA5,western_union,Varazdinske Toplice,1
-SPLITSKODALMATINSKA,western_union,Drasnice,1
-ISTARSKA,western_union,Umag,1
-ISTARSKAZUPANIJA,western_union,Umag   Umago,2
-SPLITSKODALMATINSKA,western_union,Zmijavci,1
-BRODSKOPOSAVSKA,western_union,Bebrina,1
-BRODSKOPOSAVSKA,western_union,Brodski Stupnik,1
-SPLITSKODALMATINSKA,western_union,Podgora,1
-KRAPINSKOZAGORSK,western_union,Djurmanec,1
-SPLITSKODALMATINSKA,western_union,Imotski,1
-BJELOVARSKOBILOGORSKA,western_union,Veliko Trojstvo,1
-BRODSKOPOSAVSKA,western_union,Oriovac,2
-BJELOVARSKOBILOGORSKA,western_union,Zrinski Topolovac,1
-VARAZDINSKA,western_union,Bednja,1
-VARAZDINSKA,western_union,Novi Marof,2
-POZESKOSLAVONSKA,western_union,Brestovac,1
-BJELOVARSKOBILOGORSKA,western_union,Kapela,1
-BJELOVARSKOBILOGORSKA,western_union,Bjelovar,3
-BJELOVARSKOBILOGORSKA,western_union,Grubishno Polje,2
-KOPRIVNICKOKRIZEVACKA,western_union,Krizevci,1
-VARAZDINSKA,western_union,Breznicki Hum,1
-BRODSKOPOSAVSKA,western_union,Nova Kapela,1
-KRAPINSKOZAGORSK,western_union,Lobor,1
-KRAPINSKOZAGORSK,western_union,Krapina,2
-BJELOVARSKOBILOGORSKA,western_union,Rovisce,1
-BJELOVARSKOBILOGORSKA,western_union,Severin,1
-KRAPINSKOZAGORSK,western_union,Radoboj,1
-KOPRIVNICKOKRIZEVACKA,western_union,Krizhevci,1
-VARAZDINSKA,western_union,Lepoglava,1
-SPLITSKODALMATINSKA,western_union,Sumartin,1
-KRAPINSKOZAGORSK,western_union,Pregrada,2
-BRODSKOPOSAVSKA,western_union,Staro Petrovo Selo,1
-SPLITSKODALMATINSKA,western_union,Brela,1
-SPLITSKODALMATINSKA,western_union,Komiza,1
-KRAPINSKOZAGORSK,western_union,Zlatar,3
-BJELOVARSKOBILOGORSKA,western_union,Vel Zdenci,1
-KRAPINSKOZAGORSK,western_union,Budinshchina,1
-SPLITSKODALMATINSKA,western_union,Jelsa,1
-ISTARSKA,western_union,Buje,2
-SPLITSKODALMATINSKA,western_union,Vis,2
-KOPRIVNICKOKRIZEVACKA,western_union,Sveti Ivan Zhabno,1
-BJELOVARSKOBILOGORSKA,western_union,Daruvar,2
-ISTARSKA,western_union,Brtonigla,1
-SPLITSKODALMATINSKA,western_union,Stari Grad,1
-SPLITSKODALMATINSKA,western_union,Bashka Voda,1
-BRODSKOPOSAVSKA,western_union,Reshetari,1
-ISTARSKA,western_union,Porec,2
-BJELOVARSKOBILOGORSKA,western_union,Ivanska,1
-ISTARSKA,western_union,Rovinj,5
-ISTARSKA,western_union,Porech,1
-SPLITSKODALMATINSKA,western_union,Bol,2
-KRAPINSKOZAGORSK,western_union,Sveti Krizh Zachretje,1
-ISTARSKA,western_union,Novigrad,2
-KARLOVACKA,western_union,Selce,1
-KRAPINSKOZAGORSK,western_union,Desinic,1
-BJELOVARSKOBILOGORSKA,western_union,Nova Raca,1
-BJELOVARSKOBILOGORSKA,western_union,Veliki Grdevac,1
-SPLITSKODALMATINSKA,western_union,Zagvozd,1
-BRODSKOPOSAVSKA,western_union,Cernik,1
-ISTARSKA,western_union,Nova Vas,1
-SPLITSKODALMATINSKA,western_union,Sestanovac,1
-KRAPINSKOZAGORSK,western_union,Marija Bistrica,2
-ISTARSKA,western_union,Funtana,1
+20,western_union,Sveti Martin Na Muri,1
+19,western_union,Ploche,1
+12,western_union,Donji Andrijevci,1
+14,western_union,Nashice,1
+14,western_union,Nasice,2
+10,western_union,Crnac,1
+19,western_union,Lastovo,1
+20,western_union,Mursko Sredishce,1
+19,western_union,Trpanj,1
+20,western_union,Kotoriba,1
+20,western_union,Dekanovec,1
+10,western_union,Chadjavica,1
+14,western_union,Levanjska Varos,1
+19,western_union,Lumbarda,1
+14,western_union,Trnava,1
+20,western_union,Podturen,1
+14,western_union,Djurdjenovac,1
+20,western_union,Gorican,2
+10,western_union,Zdenci,1
+12,western_union,Oprisavci,1
+19,western_union,Orebic,1
+20,western_union,Sveta Marija,1
+20,western_union,Donji Kraljevec,1
+19,western_union,Korcula,1
+14,western_union,Ferichanci,1
+12,western_union,Garchin,1
+19,western_union,Korchula,1
+20,western_union,Cakovec,2
+20,western_union,Mala Subotica,1
+17,western_union,Podaca,1
+10,western_union,Nova Bukovica,1
+20,western_union,Prelog,2
+06,western_union,Djelekovec,1
+20,western_union,Chakovec,1
+17,western_union,Vrgorac,2
+12,western_union,Ruscica,1
+17,western_union,Zaostrog,1
+12,western_union,Bukovlje,1
+06,western_union,Peteranec,1
+08,western_union,Orehovica,1
+06,western_union,Ferdinandovac,1
+10,western_union,Cacinci,1
+19,western_union,Blato,2
+12,western_union,Slavonski Brod,9
+06,western_union,Molve,1
+17,western_union,Sucuraj,1
+05,western_union,Ludbreg,1
+05,western_union,Cestica,1
+10,western_union,Suhopolje,1
+19,western_union,Vela Luka,2
+10,western_union,Gradina,1
+20,western_union,Nedelisce,1
+06,western_union,Drnje,1
+10,western_union,Slatina,3
+19,western_union,Smokvica,1
+11,western_union,Chaglin,1
+10,western_union,Mikleus,1
+10,western_union,Orahovica,2
+17,western_union,Drvenik,2
+12,western_union,Podvinje,1
+19,western_union,Loviste,1
+20,western_union,Belica,1
+06,western_union,Legrad,1
+20,western_union,Donja Dubrava,1
+06,western_union,Virje,1
+10,western_union,Virovitica,4
+05,western_union,Vinica,1
+05,western_union,Varazdin,3
+06,western_union,Rasinja,1
+06,western_union,Klostar Podravski,1
+05,western_union,Kucan Marof,1
+05,western_union,Varazhdin,1
+06,western_union,Djurdjevac,1
+10,western_union,Pitomacha,1
+10,western_union,Pitomaca,1
+05,western_union,Gornji Kneginec,1
+12,western_union,Sibinj,1
+05,western_union,Jalzabet,1
+05,western_union,Trnovec Bartolovecki,1
+06,western_union,Koprivnica,5
+05,western_union,Sracinec,1
+11,western_union,Pleternica,2
+11,western_union,Jaksic,1
+10,western_union,Vocin,1
+11,western_union,Kaptol,1
+05,western_union,Donja Voca,1
+05,western_union,Marushevec,1
+11,western_union,Kutjevo,2
+10,western_union,Cabuna,1
+05,western_union,Turcin,1
+05,western_union,Vidovec,1
+17,western_union,Igrane,1
+07,western_union,Djulovac,1
+05,western_union,Petrijanec,1
+11,western_union,Velika,1
+06,western_union,Sokolovac,1
+11,western_union,Pozhega,4
+17,western_union,Runovic,1
+07,western_union,Sandrovac,1
+05,western_union,Ivanec,2
+06,western_union,Gornja Rijeka,1
+17,western_union,Makarska,2
+02,western_union,Hum Na Sutli,1
+21,western_union,Varazdinske Toplice,1
+17,western_union,Drasnice,1
+18,western_union,Umag,1
+18,western_union,Umag   Umago,2
+17,western_union,Zmijavci,1
+12,western_union,Bebrina,1
+12,western_union,Brodski Stupnik,1
+17,western_union,Podgora,1
+02,western_union,Djurmanec,1
+17,western_union,Imotski,1
+07,western_union,Veliko Trojstvo,1
+12,western_union,Oriovac,2
+07,western_union,Zrinski Topolovac,1
+05,western_union,Bednja,1
+05,western_union,Novi Marof,2
+11,western_union,Brestovac,1
+07,western_union,Kapela,1
+07,western_union,Bjelovar,3
+07,western_union,Grubishno Polje,2
+06,western_union,Krizevci,1
+05,western_union,Breznicki Hum,1
+12,western_union,Nova Kapela,1
+02,western_union,Lobor,1
+02,western_union,Krapina,2
+07,western_union,Rovisce,1
+07,western_union,Severin,1
+02,western_union,Radoboj,1
+06,western_union,Krizhevci,1
+05,western_union,Lepoglava,1
+17,western_union,Sumartin,1
+02,western_union,Pregrada,2
+12,western_union,Staro Petrovo Selo,1
+17,western_union,Brela,1
+17,western_union,Komiza,1
+02,western_union,Zlatar,3
+07,western_union,Vel Zdenci,1
+02,western_union,Budinshchina,1
+17,western_union,Jelsa,1
+18,western_union,Buje,2
+17,western_union,Vis,2
+06,western_union,Sveti Ivan Zhabno,1
+07,western_union,Daruvar,2
+18,western_union,Brtonigla,1
+17,western_union,Stari Grad,1
+17,western_union,Bashka Voda,1
+12,western_union,Reshetari,1
+18,western_union,Porec,2
+07,western_union,Ivanska,1
+18,western_union,Rovinj,5
+18,western_union,Porech,1
+17,western_union,Bol,2
+02,western_union,Sveti Krizh Zachretje,1
+18,western_union,Novigrad,2
+04,western_union,Selce,1
+02,western_union,Desinic,1
+07,western_union,Nova Raca,1
+07,western_union,Veliki Grdevac,1
+17,western_union,Zagvozd,1
+12,western_union,Cernik,1
+18,western_union,Nova Vas,1
+17,western_union,Sestanovac,1
+02,western_union,Marija Bistrica,2
+18,western_union,Funtana,1
 UNKNOWN,western_union,Lovrec,1
-BJELOVARSKOBILOGORSKA,western_union,Hercegovac,1
-BRODSKOPOSAVSKA,western_union,Davor,1
-KRAPINSKOZAGORSK,western_union,Bedekovchina,1
-ISTARSKA,western_union,Tar,1
-SPLITSKODALMATINSKA,western_union,Hvar,2
-KRAPINSKOZAGORSK,western_union,Krapinske Toplice,1
-ISTARSKA,western_union,Cervar Porat,1
-SPLITSKODALMATINSKA,western_union,Povlja,1
-ZAGREBACKA,western_union,Bedenice,1
-KRAPINSKOZAGORSK,western_union,Konjshchina,1
-ZAGREBACKA,western_union,Sveti Ivan Zelina,3
-SPLITSKODALMATINSKA,western_union,Mimice,1
-KRAPINSKOZAGORSK,western_union,Zabok,2
-BRODSKOPOSAVSKA,western_union,Nova Gradiska,2
-ISTARSKA,western_union,Vrsar,1
-KRAPINSKOZAGORSK,western_union,Klanjec,1
-SPLITSKODALMATINSKA,western_union,Pucisca,1
-POZESKOSLAVONSKA,western_union,Pakrac,2
-ISTARSKA,western_union,Vishnjan,1
-SPLITSKODALMATINSKA,western_union,Cista Provo,1
-ISTARSKA,western_union,Vizinada,1
-BRODSKOPOSAVSKA,western_union,Vrbje,1
-BJELOVARSKOBILOGORSKA,western_union,Chazma,1
-GRADZAGREB,western_union,Zagreb,72
-BJELOVARSKOBILOGORSKA,western_union,Cazma,1
-ISTARSKA,western_union,Sveti Lovrec,1
-BJELOVARSKOBILOGORSKA,western_union,Garesnica,1
-BJELOVARSKOBILOGORSKA,western_union,Dezanovac,1
-BJELOVARSKOBILOGORSKA,western_union,Gareshnica,1
-BRODSKOPOSAVSKA,western_union,Dragalic,1
-SPLITSKODALMATINSKA,western_union,Postira,1
-KRAPINSKOZAGORSK,western_union,Kraljevec Na Sutli,1
-SPLITSKODALMATINSKA,western_union,Arzano,1
-ISTARSKA,western_union,Motovun,1
-ZAGREBACKA,western_union,Donja Zelina,1
-POZESKOSLAVONSKA,western_union,Lipik,1
-KRAPINSKOZAGORSK,western_union,Stubicke Toplice,1
-SPLITSKODALMATINSKA,western_union,Nerezisca,1
-SIBENSKOKNINSKA,western_union,Shibenik,3
-KRAPINSKOZAGORSK,western_union,Donja Stubica,2
-KRAPINSKOZAGORSK,western_union,Veliko Trgovisce,1
-ZAGREBACKA,western_union,Dubrava,1
-KRAPINSKOZAGORSK,western_union,Oroslavje,2
-ZAGREBACKA,western_union,Vrbovec,1
-ZAGREBACKA,western_union,Bistra,1
-POZESKOSLAVONSKA,western_union,Poljana,1
-BRODSKOPOSAVSKA,western_union,Okuchani,2
-SPLITSKODALMATINSKA,western_union,Dugi Rat,1
-SPLITSKODALMATINSKA,western_union,Supetar,2
-SPLITSKODALMATINSKA,western_union,Omis,2
-ISTARSKA,western_union,Buzet,2
-ZAGREBACKA,western_union,Jakovlje,1
-SISACKOMOSLAVACKA,western_union,Rajic,1
-BRODSKOPOSAVSKA,western_union,Stara Gradiska,1
-ISTARSKA,western_union,Svetvincenat,1
-ISTARSKA,western_union,Zminj,1
-ZAGREBACKA,western_union,Zapreshic,2
-SISACKOMOSLAVACKA,western_union,Banova Jaruga,1
-SPLITSKODALMATINSKA,western_union,Podstrana,1
-ISTARSKA,western_union,Pazin,2
-SPLITSKODALMATINSKA,western_union,Zrnovnica,1
-SPLITSKODALMATINSKA,western_union,Trilj,2
-ISTARSKA,western_union,Fazana,1
-SISACKOMOSLAVACKA,western_union,Novska,1
-SISACKOMOSLAVACKA,western_union,Velika Ludina,1
-SISACKOMOSLAVACKA,western_union,Voloder,1
-SISACKOMOSLAVACKA,western_union,Kutina,2
-SISACKOMOSLAVACKA,western_union,Lipovljani,1
-SPLITSKODALMATINSKA,western_union,Stobrec,1
-ZAGREBACKA,western_union,Brdovec,2
-GRADZAGREB,western_union,Sesvete,1
-ISTARSKA,western_union,Kanfanar,1
-ZAGREBACKA,western_union,Klostar Ivanic,1
-GRADZAGREB,western_union,Sesvete-kraljevec,1
-ISTARSKA,western_union,Bale,1
-ZAGREBACKA,western_union,Dugo Selo,1
-ISTARSKA,western_union,Cerovlje,1
-SPLITSKODALMATINSKA,western_union,Grohote,1
-ZAGREBACKA,western_union,Ivanic Grad,2
-ZAGREBACKA,western_union,Novoselec,1
-ZAGREBACKA,western_union,Kriz,1
-SISACKOMOSLAVACKA,western_union,Popovacha,1
-SPLITSKODALMATINSKA,western_union,Split,20
-ZAGREBACKA,western_union,Samobor,2
-ISTARSKA,western_union,Pula,11
-SPLITSKODALMATINSKA,western_union,Dugopolje,3
-SPLITSKODALMATINSKA,western_union,Spilt,1
-SPLITSKODALMATINSKA,western_union,Solin,2
+07,western_union,Hercegovac,1
+12,western_union,Davor,1
+02,western_union,Bedekovchina,1
+18,western_union,Tar,1
+17,western_union,Hvar,2
+02,western_union,Krapinske Toplice,1
+18,western_union,Cervar Porat,1
+17,western_union,Povlja,1
+21,western_union,Bedenice,1
+02,western_union,Konjshchina,1
+21,western_union,Sveti Ivan Zelina,3
+17,western_union,Mimice,1
+02,western_union,Zabok,2
+12,western_union,Nova Gradiska,2
+18,western_union,Vrsar,1
+02,western_union,Klanjec,1
+17,western_union,Pucisca,1
+11,western_union,Pakrac,2
+18,western_union,Vishnjan,1
+17,western_union,Cista Provo,1
+18,western_union,Vizinada,1
+12,western_union,Vrbje,1
+07,western_union,Chazma,1
+21,western_union,Zagreb,72
+07,western_union,Cazma,1
+18,western_union,Sveti Lovrec,1
+07,western_union,Garesnica,1
+07,western_union,Dezanovac,1
+07,western_union,Gareshnica,1
+12,western_union,Dragalic,1
+17,western_union,Postira,1
+02,western_union,Kraljevec Na Sutli,1
+17,western_union,Arzano,1
+18,western_union,Motovun,1
+21,western_union,Donja Zelina,1
+11,western_union,Lipik,1
+02,western_union,Stubicke Toplice,1
+17,western_union,Nerezisca,1
+15,western_union,Shibenik,3
+02,western_union,Donja Stubica,2
+02,western_union,Veliko Trgovisce,1
+21,western_union,Dubrava,1
+02,western_union,Oroslavje,2
+21,western_union,Vrbovec,1
+21,western_union,Bistra,1
+11,western_union,Poljana,1
+12,western_union,Okuchani,2
+17,western_union,Dugi Rat,1
+17,western_union,Supetar,2
+17,western_union,Omis,2
+18,western_union,Buzet,2
+21,western_union,Jakovlje,1
+03,western_union,Rajic,1
+12,western_union,Stara Gradiska,1
+18,western_union,Svetvincenat,1
+18,western_union,Zminj,1
+21,western_union,Zapreshic,2
+03,western_union,Banova Jaruga,1
+17,western_union,Podstrana,1
+18,western_union,Pazin,2
+17,western_union,Zrnovnica,1
+17,western_union,Trilj,2
+18,western_union,Fazana,1
+03,western_union,Novska,1
+03,western_union,Velika Ludina,1
+03,western_union,Voloder,1
+03,western_union,Kutina,2
+03,western_union,Lipovljani,1
+17,western_union,Stobrec,1
+21,western_union,Brdovec,2
+21,western_union,Sesvete,1
+18,western_union,Kanfanar,1
+21,western_union,Klostar Ivanic,1
+21,western_union,Sesvete-kraljevec,1
+18,western_union,Bale,1
+21,western_union,Dugo Selo,1
+18,western_union,Cerovlje,1
+17,western_union,Grohote,1
+21,western_union,Ivanic Grad,2
+21,western_union,Novoselec,1
+21,western_union,Kriz,1
+03,western_union,Popovacha,1
+17,western_union,Split,20
+21,western_union,Samobor,2
+18,western_union,Pula,14
+17,western_union,Dugopolje,3
+17,western_union,Spilt,1
+17,western_union,Solin,2
 UNKNOWN,western_union,Split,2
-ISTARSKA,western_union,Sveta Nedelja,1
-ZAGREBACKA,western_union,Bestovje,1
-ISTARSKAZUPANIJA,western_union,Pula,3
-ISTARSKA,western_union,Vodnjan,2
-ZAGREBACKA,western_union,Velika Gorica,6
-GRADZAGREB,western_union,Botinec,1
-SPLITSKODALMATINSKA,western_union,Klis,1
-ZAGREBACKAZUPANIJA,western_union,Velika Gorica,1
-ZAGREBACKA,western_union,Stupnik,1
-SPLITSKODALMATINSKA,western_union,Dicmo,1
-PRIMORSKOGORANSKA,western_union,Klana,1
-SPLITSKODALMATINSKA,western_union,Kastel Sucurac,1
-SISACKOMOSLAVACKA,western_union,Jasenovac,1
-PRIMORSKOGORANSKA,western_union,Chabar,2
-ISTARSKA,western_union,Rasa,1
-ISTARSKA,western_union,Liznjan,1
-SPLITSKODALMATINSKA,western_union,Vinisce,1
-ISTARSKA,western_union,Krnica,1
-PRIMORSKOGORANSKA,western_union,Icici,1
-SPLITSKODALMATINSKA,western_union,Seget Donji,1
-ISTARSKA,western_union,Nedescina,1
-PRIMORSKOGORANSKA,western_union,Opatija,2
-PRIMORSKOGORANSKA,western_union,Kastav,1
-SPLITSKODALMATINSKA,western_union,Trogir,2
-ISTARSKA,western_union,Medulin,2
-SPLITSKODALMATINSKA,western_union,Kastel Stafilic,1
-SPLITSKODALMATINSKA,western_union,Kastel Stari,1
-PRIMORSKOGORANSKA,western_union,Matulji,3
-SPLITSKODALMATINSKA,western_union,Sinj,1
-SPLITSKODALMATINSKA,western_union,Kastel Luksic,1
-SISACKOMOSLAVACKA,western_union,Martinska Ves,1
-SPLITSKODALMATINSKA,western_union,Kastel Kambelovac,1
-ISTARSKA,western_union,Barban,1
-SPLITSKODALMATINSKA,western_union,Kastel Gomilica,1
-SISACKOMOSLAVACKA,western_union,Sisak,5
-SPLITSKODALMATINSKA,western_union,Donji Muc,1
-ISTARSKA,western_union,Rabac,1
-PRIMORSKOGORANSKA,western_union,Rijeka,17
-ZAGREBACKA,western_union,Jastrebarsko,2
-PRIMORSKOGORANSKA,western_union,Drazice,1
-ISTARSKA,western_union,Labin,3
-PRIMORSKOGORANSKA,western_union,Moscenicka Draga,1
-SPLITSKODALMATINSKA,western_union,Marina,1
-PRIMORSKOGORANSKA,western_union,Crikvenica,4
-PRIMORSKOGORANSKA,western_union,Lovran,1
-PRIMORSKOGORANSKA,western_union,Vishkovo,1
-SISACKOMOSLAVACKA,western_union,Sunja,1
-ZAGREBACKA,western_union,Krasic,1
-SISACKOMOSLAVACKA,western_union,Hrvatska Dubica,1
-ISTARSKA,western_union,Marcana,1
-ISTARSKA,western_union,Podpican,1
-KARLOVACKA,western_union,Ozalj,2
-KARLOVACKA,western_union,Zakanje,2
-CROATIA,western_union,Rijeka,1
-SIBENSKOKNINSKA,western_union,Rogoznica,1
-PRIMORSKOGORANSKA,western_union,Cavle,2
-PRIMORSKOGORANSKAZUPANIJA,western_union,Rijeka,2
-KARLOVACKA,western_union,Netretic,1
-SIBENSKOKNINSKA,western_union,Unesic,1
-PRIMORSKOGORANSKA,western_union,Omisalj,1
-PRIMORSKOGORANSKA,western_union,Hreljin,1
-SISACKOMOSLAVACKA,western_union,Hrvatska Kostajnica,2
-PRIMORSKOGORANSKA,western_union,Delnice,2
-PRIMORSKOGORANSKA,western_union,Brod Moravice,1
-PRIMORSKOGORANSKA,western_union,Kraljevica,2
+18,western_union,Sveta Nedelja,1
+21,western_union,Bestovje,1
+18,western_union,Vodnjan,2
+21,western_union,Velika Gorica,7
+21,western_union,Botinec,1
+17,western_union,Klis,1
+21,western_union,Stupnik,1
+17,western_union,Dicmo,1
+08,western_union,Klana,1
+17,western_union,Kastel Sucurac,1
+03,western_union,Jasenovac,1
+08,western_union,Chabar,2
+18,western_union,Rasa,1
+18,western_union,Liznjan,1
+17,western_union,Vinisce,1
+18,western_union,Krnica,1
+08,western_union,Icici,1
+17,western_union,Seget Donji,1
+18,western_union,Nedescina,1
+08,western_union,Opatija,2
+08,western_union,Kastav,1
+17,western_union,Trogir,2
+18,western_union,Medulin,2
+17,western_union,Kastel Stafilic,1
+17,western_union,Kastel Stari,1
+08,western_union,Matulji,3
+17,western_union,Sinj,1
+17,western_union,Kastel Luksic,1
+03,western_union,Martinska Ves,1
+17,western_union,Kastel Kambelovac,1
+18,western_union,Barban,1
+17,western_union,Kastel Gomilica,1
+03,western_union,Sisak,5
+17,western_union,Donji Muc,1
+18,western_union,Rabac,1
+08,western_union,Rijeka,19
+21,western_union,Jastrebarsko,2
+08,western_union,Drazice,1
+18,western_union,Labin,3
+08,western_union,Moscenicka Draga,1
+17,western_union,Marina,1
+08,western_union,Crikvenica,4
+08,western_union,Lovran,1
+08,western_union,Vishkovo,1
+03,western_union,Sunja,1
+21,western_union,Krasic,1
+03,western_union,Hrvatska Dubica,1
+18,western_union,Marcana,1
+18,western_union,Podpican,1
+04,western_union,Ozalj,2
+04,western_union,Zakanje,2
+12,western_union,Rijeka,1
+15,western_union,Rogoznica,1
+08,western_union,Cavle,2
+04,western_union,Netretic,1
+15,western_union,Unesic,1
+08,western_union,Omisalj,1
+08,western_union,Hreljin,1
+03,western_union,Hrvatska Kostajnica,2
+08,western_union,Delnice,2
+08,western_union,Brod Moravice,1
+08,western_union,Kraljevica,2
 UNKNOWN,western_union,Lasinja,1
-PRIMORSKOGORANSKA,western_union,Cres,1
-PRIMORSKOGORANSKA,western_union,Vrbovsko,3
-SIBENSKOKNINSKA,western_union,Zlarin,1
-SPLITSKODALMATINSKA,western_union,Vrlika,1
-PRIMORSKOGORANSKA,western_union,Malinska,1
-PRIMORSKOGORANSKA,western_union,Ravna Gora,1
-KARLOVACKA,western_union,Karlovac,8
-PRIMORSKOGORANSKA,western_union,Moravice,1
-PRIMORSKOGORANSKA,western_union,Fuzine,1
-SIBENSKOKNINSKA,western_union,Brodarica,1
-SIBENSKOKNINSKA,western_union,Prvic Luka,1
-SIBENSKOKNINSKA,western_union,Sibenik,5
-KARLOVACKA,western_union,Bosiljevo,1
-PRIMORSKOGORANSKA,western_union,Krk,2
-SIBENSKOKNINSKA,western_union,Tribunj,1
-SIBENSKOKNINSKA,western_union,Vodice,2
-SISACKOMOSLAVACKA,western_union,Gvozd,1
-SIBENSKOKNINSKA,western_union,Drnish,2
-ZADARSKA,western_union,Pakostane,1
-SIBENSKOKNINSKA,western_union,Kistanje,1
-ZADARSKA,western_union,Stankovci,1
-SIBENSKOKNINSKA,western_union,Golubic,1
-ZADARSKA,western_union,Sali,1
-PRIMORSKOGORANSKA,western_union,Baska,1
-SIBENSKOKNINSKA,western_union,Knin,2
-SIBENSKOKNINSKA,western_union,Promina,1
-KARLOVACKA,western_union,Ogulin,1
-KARLOVACKA,western_union,Krnjak,1
-SISACKOMOSLAVACKA,western_union,Dvor,2
-KARLOVACKA,western_union,Generalski Stol,1
-PRIMORSKOGORANSKA,western_union,Punat,1
-SISACKOMOSLAVACKA,western_union,Topusko,2
-SIBENSKOKNINSKA,western_union,Drinovci,1
-SIBENSKOKNINSKA,western_union,Skradin,1
-PRIMORSKOGORANSKA,western_union,Vinodolska Opcina,1
-LICKOSENJSKA,western_union,Senj,2
-ZADARSKA,western_union,Silba,1
-PRIMORSKOGORANSKA,western_union,Lopar,1
-ZADARSKA,western_union,Biograd Na Moru,2
-ZADARSKA,western_union,Tkon,1
-KARLOVACKA,western_union,Josipdol,1
-SIBENSKOKNINSKA,western_union,Primosten,1
-SISACKOMOSLAVACKA,western_union,Petrinja,2
-PRIMORSKOGORANSKA,western_union,Bakar,2
-KARLOVACKA,western_union,Draganici,1
-PRIMORSKOGORANSKA,western_union,Skrljevo,1
-ZAGREBACKA,western_union,Pisarovina,1
-SISACKOMOSLAVACKA,western_union,Moscenica,1
-PRIMORSKOGORANSKA,western_union,Kostrena,1
-PRIMORSKOGORANSKA,western_union,Veli Losinj,1
-SIBENSKOKNINSKA,western_union,Murter,1
-SIBENSKOKNINSKA,western_union,Pirovac,1
-PRIMORSKOGORANSKA,western_union,Mali Loshinj,2
-PRIMORSKOGORANSKA,western_union,Novi Vinodolski,2
-KARLOVACKA,western_union,Vojnic,1
-SIBENSKOKNINSKA,western_union,Tisno,2
-KARLOVACKA,western_union,Plashki,1
-ZADARSKA,western_union,Ugljan,1
-ZADARSKA,western_union,Benkovac,2
-ZADARSKA,western_union,Sukosan,1
-ZADARSKA,western_union,Preko,1
-KARLOVACKA,western_union,Slunj,2
-ZADARSKA,western_union,Kali,1
-LICKOSENJSKA,western_union,Sveti Juraj,1
-ZADARSKA,western_union,Srb,1
-ZADARSKA,western_union,Zemunik,1
-LICKOSENJSKA,western_union,Jablanac,1
-ZADARSKA,western_union,Shkabrnja,1
-ZADARSKA,western_union,Zadar,8
-SISACKOMOSLAVACKA,western_union,Glina,2
-PRIMORSKOGORANSKA,western_union,Susak,1
-SIBENSKOKNINSKA,western_union,Razine,1
-KARLOVACKA,western_union,Duga Resa,1
-ZADARSKA,western_union,Olib,1
-PRIMORSKOGORANSKA,western_union,Rab,2
-KARLOVACKA,western_union,Cetingrad,1
-ZADARSKA,western_union,Pasman,1
-ZADARSKA,western_union,Bozava,1
-ZADARSKA,western_union,Policnik,1
-ZADARSKA,western_union,Nin,1
-ZADARSKA,western_union,Kolan,1
-ZADARSKA,western_union,Vir,1
-ZADARSKA,western_union,Pridraga,1
-LICKOSENJSKA,western_union,Krasno,1
-ZADARSKA,western_union,Gornji Karin,1
-KARLOVACKA,western_union,Rakovica,1
-ZADARSKA,western_union,Petrcane,1
-LICKOSENJSKA,western_union,Novalja,2
-LICKOSENJSKA,western_union,Brinje,2
-ZADARSKA,western_union,Bibinje,1
-ZADARSKA,western_union,Posedarje,1
-ZADARSKA,western_union,Pag,2
-LICKOSENJSKA,western_union,Otochac,2
-ZADARSKA,western_union,Povljana,1
-ZADARSKA,western_union,Vrsi,1
-ZADARSKA,western_union,Obrovac,1
-ZADARSKA,western_union,Gracac,1
-ZADARSKA,western_union,Grachac,1
+08,western_union,Cres,1
+08,western_union,Vrbovsko,3
+15,western_union,Zlarin,1
+17,western_union,Vrlika,1
+08,western_union,Malinska,1
+08,western_union,Ravna Gora,1
+04,western_union,Karlovac,8
+08,western_union,Moravice,1
+08,western_union,Fuzine,1
+15,western_union,Brodarica,1
+15,western_union,Prvic Luka,1
+15,western_union,Sibenik,5
+04,western_union,Bosiljevo,1
+08,western_union,Krk,2
+15,western_union,Tribunj,1
+15,western_union,Vodice,2
+03,western_union,Gvozd,1
+15,western_union,Drnish,2
+13,western_union,Pakostane,1
+15,western_union,Kistanje,1
+13,western_union,Stankovci,1
+15,western_union,Golubic,1
+13,western_union,Sali,1
+08,western_union,Baska,1
+15,western_union,Knin,2
+15,western_union,Promina,1
+04,western_union,Ogulin,1
+04,western_union,Krnjak,1
+03,western_union,Dvor,2
+04,western_union,Generalski Stol,1
+08,western_union,Punat,1
+03,western_union,Topusko,2
+15,western_union,Drinovci,1
+15,western_union,Skradin,1
+08,western_union,Vinodolska Opcina,1
+09,western_union,Senj,2
+13,western_union,Silba,1
+08,western_union,Lopar,1
+13,western_union,Biograd Na Moru,2
+13,western_union,Tkon,1
+04,western_union,Josipdol,1
+15,western_union,Primosten,1
+03,western_union,Petrinja,2
+08,western_union,Bakar,2
+04,western_union,Draganici,1
+08,western_union,Skrljevo,1
+21,western_union,Pisarovina,1
+03,western_union,Moscenica,1
+08,western_union,Kostrena,1
+08,western_union,Veli Losinj,1
+15,western_union,Murter,1
+15,western_union,Pirovac,1
+08,western_union,Mali Loshinj,2
+08,western_union,Novi Vinodolski,2
+04,western_union,Vojnic,1
+15,western_union,Tisno,2
+04,western_union,Plashki,1
+13,western_union,Ugljan,1
+13,western_union,Benkovac,2
+13,western_union,Sukosan,1
+13,western_union,Preko,1
+04,western_union,Slunj,2
+13,western_union,Kali,1
+09,western_union,Sveti Juraj,1
+13,western_union,Srb,1
+13,western_union,Zemunik,1
+09,western_union,Jablanac,1
+13,western_union,Shkabrnja,1
+13,western_union,Zadar,8
+03,western_union,Glina,2
+08,western_union,Susak,1
+15,western_union,Razine,1
+04,western_union,Duga Resa,1
+13,western_union,Olib,1
+08,western_union,Rab,2
+04,western_union,Cetingrad,1
+13,western_union,Pasman,1
+13,western_union,Bozava,1
+13,western_union,Policnik,1
+13,western_union,Nin,1
+13,western_union,Kolan,1
+13,western_union,Vir,1
+13,western_union,Pridraga,1
+09,western_union,Krasno,1
+13,western_union,Gornji Karin,1
+04,western_union,Rakovica,1
+13,western_union,Petrcane,1
+09,western_union,Novalja,2
+09,western_union,Brinje,2
+13,western_union,Bibinje,1
+13,western_union,Posedarje,1
+13,western_union,Pag,2
+09,western_union,Otochac,2
+13,western_union,Povljana,1
+13,western_union,Vrsi,1
+13,western_union,Obrovac,1
+13,western_union,Gracac,1
+13,western_union,Grachac,1

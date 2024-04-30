@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406253,aldi_sud_au,ALDI McGraths Hill,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/mcgraths-hill/5-curtis-road,Mo-We 08:30-20:00; Th 08:30-21:00; Fr-Su 08:30-20:00,ALDI,Q41171672
 AU-1343,anytime_fitness,Anytime Fitness,,Windsor,NSW,,AU,+61 452 577 002,https://anytimefitness.com.au/gyms/au-1343/windsor-nsw-2756/,,Anytime Fitness,Q4778364
 286985_PO,australia_post_au,COLO HEIGHTS CPA,,COLO HEIGHTS,NSW,,AU,+61 2 4565 0207,,,Australia Post,Q1142936
 RED0005729,australia_post_au,,,MAROOTA,NSW,,AU,,,,Australia Post,Q1142936
@@ -23,6 +24,7 @@ RED0005725,australia_post_au,,,BLIGH PARK,NSW,,AU,,,,Australia Post,Q1142936
 8469,bp,BP PITT TOWN,,PITT TOWN,NSW,,AU,+61 2 4572 3962,,Mo-Su 08:30-18:00,BP,Q152057
 7788,bp,BP CLARENDON,,CLARENDON,NSW,,AU,+61 2 4577 5127,,24/7,BP,Q152057
 691,burson_auto_parts_au,MCGRATHS HILL,"5 GROVES AVENUE, MULGRAVE NSW 2756, Australia",MULGRAVE,NSW,,AU,+61 2 4587 7448,,Mo-Fr 08:00-17:00; Sa 08:00-12:00,Burson Auto Parts,Q117075930
+933,carpet_court_au,McGraths Hill Carpet Court,,McGraths Hill,New South Wales,,AU,+61 2 4577 6955,https://www.carpetcourt.com.au/stores/sydney/mcgraths-hill,Mo-Fr 09:00-17:00; Sa 09:00-16:00; Su 10:00-14:00,Carpet Court,Q117156437
 844,coles_au,Coles Windsor,,Windsor,NSW,,AU,+61 2 4545 8000,,,Coles Supermarkets,Q1108172
 3643,coles_au,Windsor - Nsw,,Windsor,NSW,,AU,+61 2 4545 8020,,,Liquorland,Q2283837
 3119,coles_au,Windsor South,,South Windsor,NSW,,AU,+61 2 9121 7815,,,Liquorland,Q2283837
@@ -49,6 +51,7 @@ OF2481,oporto_au,Bligh Park,,Bligh Park,NSW,,AU,+61 2 7203 5219,https://www.opor
 2248,seven_eleven_au,McGraths Hill,,McGraths Hill,NSW,,AU,+61 2 4577 4638,,24/7,7-Eleven,Q259340
 10111043,shell,SHELL MAROOTA,,MAROOTA,NSW,,AU,+61 2 4575 0958,https://find.shell.com/au/fuel/10111043-shell-maroota,,Shell,Q110716465
 10120866,shell,SHELL MCGRATHS HILL,,MCGRATHS HILL,NSW,,AU,+61 2 4577 8300,https://find.shell.com/au/fuel/10120866-shell-mcgraths-hill,,Shell,Q110716465
+719,total_tools_au,Total Tools McGraths Hill,,McGraths Hill,New South Wales,,AU,+61 2 4502 6400,https://www.totaltools.com.au/storelocator/mcgraths-hill,Mo-Fr 07:30-17:30; Sa 08:00-16:00; Su 09:00-16:00,Total Tools,Q116779059
 2251,tradelink_au,Windsor,"Cnr Anderson & Mileham Streets, Windsor NSW 2756",Windsor,NSW,,AU,+61 2 4726 4860,,Mo-Fr 06:30-16:30,Tradelink,Q120648432
 252,ultra_tune_au,Ultra Tune Windsor,,WINDSOR,NSW,,AU,+61 2 4577 8833,https://www.ultratune.com.au/store/ultra-tune-windsor,Mo-Fr 07:00-17:30; Sa 08:00-12:00,Ultra Tune,Q29025649
 ,visa,,,SOUTH WINDSOR,NSW,,AU,,,,,
@@ -61,6 +64,7 @@ OF2481,oporto_au,Bligh Park,,Bligh Park,NSW,,AU,+61 2 7203 5219,https://www.opor
 ,visa,,,SOUTH WINDSOR,NSW,,AU,,,,,
 ,visa,,,SOUTH WINDSOR,NSW,,AU,,,,,
 ,visa,,,WINDSOR,NSW,,AU,,,,,
+,visa,,,WINDSOR,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,MCGRATHS HILL,NSW,,AU,,,,,
 ,visa,,,MCGRATHS HILL,NSW,,AU,,,,,
 ,visa,,,MCGRATHS HILL,NSW,,AU,,,,,

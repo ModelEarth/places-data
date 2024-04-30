@@ -5,6 +5,9 @@ Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,Wik
 610538_PO,australia_post_au,JIGALONG CPA,,JIGALONG,WA,,AU,+61 131318,,,Australia Post,Q1142936
 622184_PO,australia_post_au,NEWMAN LPO,,NEWMAN,WA,,AU,+61 131318,,,Australia Post,Q1142936
 RED0001297,australia_post_au,,,NEWMAN,WA,,AU,,,,Australia Post,Q1142936
+https://www.avis.com/en/locations/au/wa/south-newman/zne,avis,Avis Australia Newman Airport,,Newman,Western Australia,,AU,+61 8 9175 1221,https://www.avis.com/en/locations/au/wa/south-newman/zne,Mo-Fr 07:00-18:30; Sa 08:00-09:00,Avis,Q791136
+https://www.avis.com/en/locations/au/wa/newman/tn6,avis,Avis Australia Newman Airport,,Newman,Western Australia,,AU,+61 8 9175 1221,https://www.avis.com/en/locations/au/wa/newman/tn6,Mo-Fr 07:00-18:30; Sa 08:00-09:00,Avis,Q791136
+https://www.avis.com/en/locations/au/wa/newman/zne,avis,Avis Australia Newman Airport,,Newman,Western Australia,,AU,+61 8 9175 1221,https://www.avis.com/en/locations/au/wa/newman/zne,Mo-Fr 07:00-18:30; Sa 08:00-09:00,Avis,Q791136
 23836794,bottlemart_au,NEWMAN HOTEL,,Newman,WA,,AU,+61 8 9175 9300,,,Bottlemart,Q102863175
 21949799,bottlemart_au,Red Sands Tavern,,,WA,,AU,+61 8 9177 8866,,,Bottlemart,Q102863175
 7366,bp,BP OPT NEWMAN SOUTH,,NEWMAN,WA,,AU,+61 1300 130 027,,24/7,BP,Q152057
@@ -16,6 +19,7 @@ CT6469,chicken_treat_au,Newman,,Newman,WA,,AU,+61 8 6157 5321,https://www.chicke
 NMA30512,nissan_europe,Pilbara Nissan Newman,,NEWMAN,WA,,AU,+61 8 9154 3600,http://www.pilbaranissan.com.au,,Nissan,Q20165
 10111581,shell,SHELL SMART MART NEWMAN,,NEWMAN,WA,,AU,+61 8 9177 8023,https://find.shell.com/au/fuel/10111581-shell-smart-mart-newman,,Shell,Q110716465
 10111657,shell,SHELL NEWMAN,,NEWMAN,WA,,AU,+61 8 9175 0355,https://find.shell.com/au/fuel/10111657-shell-newman,,Shell,Q110716465
+2914,snap_fitness,Newman,"Shop 9, Parnawarri Retail",Newman,Western Australia,,AU,+61 8 9175 1430,https://www.snapfitness.com/au/gyms/newman,24/7,Snap Fitness,Q7547254
 4601,sportspower_au,Newman,,Newman,WA,,AU,+61 8 9175 1337,https://www.sportspower.com.au/pages/sportspower-newman,Mo-We 08:30-17:30; Th 08:30-18:30; Fr 08:30-17:30; Sa 08:30-14:00,SportsPower,Q117747652
 ,tyrepower_au,King Kira Tyrepower Newman,,Newman,WA,,AU,+61 476 001 392,https://www.tyrepower.com.au/king-kira-tyrepower-newman,,Tyrepower,Q108855867
 ,visa,,,EAST PILBARA,WA,,AU,,,,,
@@ -23,6 +27,7 @@ NMA30512,nissan_europe,Pilbara Nissan Newman,,NEWMAN,WA,,AU,+61 8 9154 3600,http
 ,visa,,,NEWMAN,WA,,AU,,,,,
 ,visa,,,NEWMAN,WA,,AU,,,,,
 ,visa,,,NEWMAN,WA,,AU,,,,,
+,visa,,,NEWMAN,WESTERN AUSTRALIA,,AU,,,,,
 ,visa,,,NEWMAN,WA,,AU,,,,,
 ,visa,,,NEWMAN,WA,,AU,,,,,
 ,visa,,,EAST PILBARA,WA,,AU,,,,,

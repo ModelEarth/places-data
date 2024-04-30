@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25897167,aldi_sud_au,ALDI Salisbury,,,South Australia,,AU,+61 132534,https://store.aldi.com.au/sa/salisbury/41-49-park-terrace,Mo-We 08:30-20:00; Th 08:30-21:00; Fr 08:30-20:00; Sa 08:00-17:00; Su 09:00-17:00,ALDI,Q41171672
 13729743,ally_fashion_au,Hollywood Plaza,,Salisubry Downs,SA,,AU,+61 8 8486 0114,,,Ally Fashion,Q19870623
 AU-1164,anytime_fitness,Anytime Fitness,,Salisbury Downs,SA,,AU,+61 416 524 138,https://anytimefitness.com.au/gyms/au-1164/salisbury-downs-sa-5108/,,Anytime Fitness,Q4778364
 RED0016732,australia_post_au,,,PARALOWIE,SA,,AU,,,,Australia Post,Q1142936
@@ -61,8 +62,16 @@ craigmoreelizabeth,lj_hooker_au_nz,LJ Hooker Salisbury,,SALISBURY,SA,,AU,,https:
 9500218,mcdonalds_qstore,SALISBURY SA,,Salisbury,SA,,AU,+61 8 8281 4696,,24/7,McDonald's,Q38076
 9500729,mcdonalds_qstore,HOLLYWOOD PLAZA SA,,Salisbury Downs,SA,,AU,+61 8 8281 9418,,Mo-We 08:00-18:00; Th 08:00-21:00; Fr 08:00-18:00; Sa 08:00-17:00; Su 00:00-00:00,McDonald's,Q38076
 9501160,mcdonalds_qstore,PARALOWIE SA,,Paralowie,SA,,AU,+61 8 8280 9700,,24/7,McDonald's,Q38076
+402,otr_au,OTR Paralowie,,Paralowie,South Australia,,AU,,https://www.otr.com.au/locations/paralowie-926-936-port-wakefield-road/otr-paralowie/,,OTR,Q116394019
+956,otr_au,OTR Salisbury North,,Salisbury North,South Australia,,AU,,https://www.otr.com.au/locations/salisbury-north-102-waterloo-corner-road/otr-salisbury-north/,,OTR,Q116394019
+202,otr_au,OTR Salisbury Parabanks,,Salisbury,South Australia,,AU,,https://www.otr.com.au/locations/salisbury-106-110-salisbury-highway/otr-salisbury-parabanks/,,OTR,Q116394019
+230,otr_au,OTR Salisbury Commercial Road,,Salisbury,South Australia,,AU,,https://www.otr.com.au/locations/salisbury-55-commercial-road/otr-salisbury-commercial-road/,,OTR,Q116394019
+10,otr_au,OTR Salisbury Drive Thru,,Salisbury,South Australia,,AU,,https://www.otr.com.au/locations/salisbury-138-salisbury-highway/otr-salisbury-drive-thru/,,OTR,Q116394019
+405,otr_au,OTR Salisbury Park Terrace,,Salisbury,South Australia,,AU,,https://www.otr.com.au/locations/salisbury-105-park-terrace/otr-salisbury-park-terrace/,,OTR,Q116394019
+281,otr_au,OTR Salisbury Downs,,Salisbury Downs,South Australia,,AU,,https://www.otr.com.au/locations/salisbury-downs-328-salisbury-highway/otr-salisbury-downs/,,OTR,Q116394019
 5084,petstock_au,Petstock Hollywood,,Salisbury Downs,SA,,AU,+61 8 8295 5990,https://www.petstock.com.au/pages/store/petstock-hollywood,Mo-We 09:00-18:00; Th 09:00-21:00; Fr 09:00-18:00; Sa 09:00-17:00; Su 10:00-17:00,Petstock,Q106540728
 99,price_attack_au,Parabanks,,Salisbury,SA,,AU,+61 8 8250 9887,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00,Price Attack,Q117747512
+3352,ray_white_au_nz,Ray White Salisbury,,Paralowie,South Australia,,AU,+61 8 8482 8204,raywhitesalisbury.com.au,,Ray White,Q81077729
 3213,specsavers,Hollywood S/C,,Salisbury Downs,SA,,AU,+61 8 8281 7244,https://www.specsavers.com.au/stores/hollywood,,Specsavers,Q2000610
 7213,specsavers,Hollywood S/C,,Salisbury Downs,SA,,AU,+61 8 8281 7244,https://www.specsavers.com.au/stores/hollywood,,Specsavers,Q2000610
 3214,specsavers,Parabanks Centre,,Salisbury,SA,,AU,+61 8 8281 9220,https://www.specsavers.com.au/stores/parabanks,,Specsavers,Q2000610
@@ -73,6 +82,8 @@ SHOL,spendless_au,Hollywood,,Salisbury Downs,SA,,AU,+61 8 8281 6833,,Mo-We 09:00
 177,the_cheesecake_shop,Salisbury,"Spaceland S/C, 73 John Street, Salisbury, SA, 5108",,SA,,AU,+61 8 8285 5166,https://www.cheesecake.com.au/find-bakery/salisbury/,Mo-Sa 09:00-20:00; Su 10:00-19:00,The Cheesecake Shop,Q117717103
 5502,tradelink_au,Salisbury,"198 Park Terrace, Salisbury SA 5108",Salisbury,SA,,AU,+61 8 8526 9140,,Mo-Fr 07:00-17:00; Sa 08:00-12:00,Tradelink,Q120648432
 505,ultra_tune_au,Ultra Tune Salisbury,,SALISBURY,SA,,AU,+61 8 8250 7322,https://www.ultratune.com.au/store/ultra-tune-salisbury,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Ultra Tune,Q29025649
+,visa,,,PARALOWIE,SOUTH AUSTRALIA,,AU,,,,,
+,visa,,,SALISBURY DOWNS,SOUTH AUSTRALIA,,AU,,,,,
 ,visa,,,SALISBURY DOWNS,SA,,AU,,,,,
 ,visa,,,SALISBURY,SA,,AU,,,,,
 ,visa,,,SALISBURY DOWNS,SA,,AU,,,,,
@@ -80,6 +91,7 @@ SHOL,spendless_au,Hollywood,,Salisbury Downs,SA,,AU,+61 8 8281 6833,,Mo-We 09:00
 ,visa,,,SALISBURY NORTH,SA,,AU,,,,,
 ,visa,,,SALISBURY NORTH,SA,,AU,,,,,
 ,visa,,,SALISBURY NORTH,SA,,AU,,,,,
+,visa,,,SALISBURY,SOUTH AUSTRALIA,,AU,,,,,
 ,visa,,,SALISBURY,SA,,AU,,,,,
 ,visa,,,SALISBURY,SA,,AU,,,,,
 ,visa,,,SALISBURY,SA,,AU,,,,,

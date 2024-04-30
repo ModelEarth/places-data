@@ -1,5 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 31,99_bikes_au,Everton Park,,Everton Park,QLD,,AU,+61 7 3506 1160,,Mo-Fr 09:00-06:00; Sa 09:00-05:00; Su 10:00-04:00,99 Bikes,Q110288298
+https://store.aldi.com.au/#25406300,aldi_sud_au,ALDI Stafford,,,Queensland,,AU,+61 132534,https://store.aldi.com.au/qld/stafford/400-stafford-road,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-20:00; Sa 08:00-19:00,08:00-20:00; Su 09:00-18:00",ALDI,Q41171672
 AU-1643,anytime_fitness,Anytime Fitness,,Stafford,QLD,,AU,+61 439 255 887,https://anytimefitness.com.au/gyms/au-1643/stafford-qld-4053/,,Anytime Fitness,Q4778364
 RED0011052,australia_post_au,,,MITCHELTON,QLD,,AU,,,,Australia Post,Q1142936
 RED0011035,australia_post_au,,,MITCHELTON,QLD,,AU,,,,Australia Post,Q1142936
@@ -55,6 +56,7 @@ RED0011064,australia_post_au,,,STAFFORD HEIGHTS,QLD,,AU,,,,Australia Post,Q11429
 106,grilld_au,Grill'd Everton Park,,EVERTON PARK,QLD,,AU,+61 7 3354 3200,,Mo-Th 10:30-22:00; Fr 10:30-23:00; Sa 10:30-22:30; Su 10:30-22:00,Grill'd,Q18165852
 944,guzmany_gomez,Stafford,,Stafford,QLD,,AU,+61 7 3088 2219,https://www.guzmanygomez.com.au/locations/Stafford/,Mo-We 06:00-22:55; Th-Sa 06:00-23:55; Su 06:00-22:55,Guzman y Gomez,Q23019759
 42785,just_group,Jacqui E Brookside,"Shop 18,Brookside S/Cntr, 159 Osbourne Street, Brookside, Mitchelton, QLD, 4053, Australia",Mitchelton,QLD,,AU,+61 7 3355 4347,https://justjeans.jgl.com.au/shop/stores/jacquie-brookside,,Jacqui E,Q118383260
+7205853,kaisercraft_au,Kaisercraft Stafford,400 Stafford Rd,Stafford,Queensland,,AU,+61 7 3856 3533,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa-Su 09:00-16:00,Kaisercraft,Q118342651
 stafford,lj_hooker_au_nz,LJ Hooker Stafford,,STAFFORD,QLD,,AU,+61 7 3357 1888,https://stafford.ljhooker.com.au,Mo-Fr 08:30-17:00; Sa 08:30-16:00,LJ Hooker,Q6456509
 11458,lovisa,Lovisa,,Mitchelton,QLD,,AU,+61 7 2111 9838,,,Lovisa,Q106298409
 9500368,mcdonalds_qstore,STAFFORD QLD,,Stafford,QLD,,AU,+61 7 3856 0377,,24/7,McDonald's,Q38076
@@ -63,9 +65,12 @@ stafford,lj_hooker_au_nz,LJ Hooker Stafford,,STAFFORD,QLD,,AU,+61 7 3357 1888,ht
 4092,petstock_au,My Pet Warehouse Stafford,,Stafford,QLD,,AU,+61 7 3073 3800,https://www.petstock.com.au/pages/store/my-pet-warehouse-stafford,Mo-Fr 08:30-17:30; Sa 09:00-17:00; Su 09:00-16:00,My Pet Warehouse,Q106540728
 4012,pillow_talk_au,Mitchelton,,Mitchelton,QLD,,AU,+61 7 3855 5122,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Pillow Talk,Q120648495
 50,price_attack_au,Brookside,,Mitchelton,QLD,,AU,+61 7 3215 6055,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-15:00,Price Attack,Q117747512
+3805,ray_white_au_nz,Ray White Mitchelton,,Mitchelton,Queensland,,AU,+61 452 421 265,http://raywhitemitchelton.com.au,,Ray White,Q81077729
 4767,red_rooster_au,Red Rooster Mitchelton,,Mitchelton,QLD,,AU,+61 7 2105 1538,https://redrooster.com.au/locations/mitchelton/,Mo-Su 10:00-22:00,Red Rooster,Q376466
+CN-336,retail_apparel_group,Connor Brookside,Shop 41 A Brookside Shopping Centre 159 Osbourne Road,Mitchelton,Queensland,,AU,+61 7 2105 1516,https://www.connor.com.au/au/store/brookside,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Connor,Q113468988
 4229,seven_eleven_au,Everton Hills,,Everton Hills,QLD,,AU,+61 7 3355 5204,,24/7,7-Eleven,Q259340
 10111431,shell,SHELL COLES EXPRESS STAFFORD HEIGHTS,,STAFFORD HEIGHTS,QLD,,AU,+61 7 3734 0772,https://find.shell.com/au/fuel/10111431-shell-coles-express-stafford-heights,,Shell,Q110716465
+2465,snap_fitness,Everton Park,97 Flockton St,"Everton Park, Brisbane",Queensland,,AU,+61 406 531 668,https://www.snapfitness.com/au/gyms/everton-park,24/7,Snap Fitness,Q7547254
 4403,sportsgirl_au,BROOKSIDE,,Mitchelton,QLD,,AU,+61 7 3855 3007,/store-locator/qld/brookside-4403,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Sportsgirl,Q7579970
 4410,sussan_au,Brookside,,Mitchelton,QLD,,AU,+61 7 3855 1120,/store-locator/qld/brookside-4410,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:30-15:00,Sussan,Q28184460
 4455,suzanne_grae_au,Brookside,,Brookside Centre,QLD,,AU,+61 7 3355 2815,/store-locator/qld/brookside-4455,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:15-14:30,Suzanne Grae,Q117747672
@@ -82,16 +87,19 @@ TCCAUS0176,the_coffee_club_au,TCC - Stafford City,"Shop 1/5 Stafford City Shoppi
 8c3122dd-b8d7-4ed1-9061-e3c2ef9fc589,travelex,Brookside,"Kiosk 19, 159 Osborne Rd, Mitchelton, Brisbane, 4053",Brisbane,QLD,,AU,+61 7 3355 1714,brookside/0494,,Travelex,Q2337964
 ,tyrepower_au,Tyrepower Everton Hills,,Everton Hills,QLD,,AU,+61 7 3353 1455,http://evertonhills.tyrepowerstores.com.au/,,Tyrepower,Q108855867
 401,ultra_tune_au,Ultra Tune Stafford,,STAFFORD,QLD,,AU,+61 7 3352 5099,https://www.ultratune.com.au/store/ultra-tune-stafford,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Ultra Tune,Q29025649
+,visa,,,MITCHELTON,QUEENSLAND,,AU,,,,,
 ,visa,,,MITCHELTON,QLD,,AU,,,,,
 ,visa,,,MITCHELTON,QLD,,AU,,,,,
 ,visa,,,MITCHELTON,QLD,,AU,,,,,
 ,visa,,,MITCHELTON,QLD,,AU,,,,,
 ,visa,,,MITCHELTON,QLD,,AU,,,,,
+,visa,,,MITCHELTON,QUEENSLAND,,AU,,,,,
 ,visa,,,EVERTON HILLS,QLD,,AU,,,,,
 ,visa,,,EVERTON HILLS,QLD,,AU,,,,,
 ,visa,,,EVERTON HILLS,QLD,,AU,,,,,
 ,visa,,,EVERTON PARK,QLD,,AU,,,,,
 ,visa,,,BRISBANE,QLD,,AU,,,,,
+,visa,,,STAFFORD,QUEENSLAND,,AU,,,,,
 ,visa,,,STAFFORD,QLD,,AU,,,,,
 ,visa,,,STAFFORD,QLD,,AU,,,,,
 ,visa,,,STAFFORD,QLD,,AU,,,,,

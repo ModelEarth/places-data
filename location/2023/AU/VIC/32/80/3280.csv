@@ -1,4 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406622,aldi_sud_au,ALDI Warrnambool,,,Victoria,,AU,+61 132534,https://store.aldi.com.au/vic/warrnambool/251-257-lava-street,"Mo-Fr 08:30-20:00; Sa-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
+https://store.aldi.com.au/#25897166,aldi_sud_au,ALDI Warrnambool,,,Victoria,,AU,+61 132534,https://store.aldi.com.au/vic/warrnambool/154-raglan-parade,"Mo-Fr 08:30-20:00; Sa-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
 AU-1204,anytime_fitness,Anytime Fitness,,Warrnambool,VIC,,AU,+61 434 623 580,https://anytimefitness.com.au/gyms/au-1204/warrnambool-vic-3280/,,Anytime Fitness,Q4778364
 RED0009241,australia_post_au,,,DENNINGTON,VIC,,AU,,,,Australia Post,Q1142936
 331133_PO,australia_post_au,DENNINGTON LPO,,DENNINGTON,VIC,,AU,+61 3 5562 5860,,,Australia Post,Q1142936
@@ -28,6 +30,8 @@ RED0017856,australia_post_au,,,WARRNAMBOOL,VIC,,AU,,,,Australia Post,Q1142936
 RED0009260,australia_post_au,,,WARRNAMBOOL,VIC,,AU,,,,Australia Post,Q1142936
 RED0009246,australia_post_au,,,WARRNAMBOOL,VIC,,AU,,,,Australia Post,Q1142936
 RED0009258,australia_post_au,,,WARRNAMBOOL,VIC,,AU,,,,Australia Post,Q1142936
+https://www.avis.com/en/locations/au/vi/warrnambool/l3w,avis,Avis Australia Warrnambool,,Warrnambool,Victoria,,AU,+61 499 011 578,https://www.avis.com/en/locations/au/vi/warrnambool/l3w,Mo-Fr 08:00-18:30; Sa-Su 09:00-11:30,Avis,Q791136
+https://www.avis.com/en/locations/au/vi/warrnambool/l6w,avis,Avis Australia Warrnambool,,Warrnambool,Victoria,,AU,+61 499 011 578,https://www.avis.com/en/locations/au/vi/warrnambool/l6w,Mo-Fr 08:00-18:30; Sa-Su 09:00-11:30,Avis,Q791136
 2706,bakers_delight,Bakers Delight Warrnambool East,,Warrnambool,VIC,,AU,+61 3 5561 1896,https://www.bakersdelight.com.au/bakery-locator/warrnambool-east/,Mo-Su 07:00-18:00,Bakers Delight,Q4849261
 2611,bakers_delight,Bakers Delight Warrnambool &#8211; Norfolk Plaza,,Warrnambool,VIC,,AU,+61 3 5560 5355,https://www.bakersdelight.com.au/bakery-locator/warrnambool-norfolk-plaza/,Mo-Su 06:00-19:00,Bakers Delight,Q4849261
 2562,bakers_delight,Bakers Delight Warrnambool &#8211; CBD,,Warrnambool,VIC,,AU,+61 3 5561 5037,https://www.bakersdelight.com.au/bakery-locator/warrnambool-cbd/,Mo-Fr 06:00-18:30; Sa-Su 06:00-17:30,Bakers Delight,Q4849261
@@ -46,6 +50,7 @@ L-WARR1,barbeques_galore_au,Warrnambool,,Warrnambool,VIC,,AU,+61 3 5561 3900,htt
 https://www.bridgestone.com.au/stores/vic/bridgestone-service-centre-warrnambool,bridgestone_select,Bridgestone Service Centre Warrnambool,,Warrnambool,VIC,,AU,+61 3 5562 4086,https://www.bridgestone.com.au/stores/vic/bridgestone-service-centre-warrnambool/,Mo-Fr 08:00-17:00; Sa 08:30-24:00,Bridgestone Select Tyre & Auto,Q122420123
 https://www.bridgestone.com.au/stores/vic/bridgestone-service-centre-warrnambool-truck-centre,bridgestone_select,Bridgestone Service Centre Warrnambool Truck Centre,,Warrnambool,VIC,,AU,+61 3 5561 0280,https://www.bridgestone.com.au/stores/vic/bridgestone-service-centre-warrnambool-truck-centre/,Mo-Fr 07:00-17:00; Sa 07:00-24:00,Bridgestone Select Tyre & Auto,Q122420123
 842,burson_auto_parts_au,WARRNAMBOOL,"109 HENNA STREET, WARRNAMBOOL VIC 3280, Australia",WARRNAMBOOL,VIC,,AU,+61 3 5562 0955,,Mo-Fr 08:00-17:00; Sa 08:00-12:00,Burson Auto Parts,Q117075930
+1134,carpet_court_au,Warrnambool Carpet Court,,Warrnambool,Victoria,,AU,+61 3 5562 9425,https://www.carpetcourt.com.au/stores/vic/warrnambool,Mo-Fr 09:00-17:00,Carpet Court,Q117156437
 6330,cellarbrations_au,CELLARBRATIONS AT MACS HOTEL WARRNAMBOOL,,WARRNAMBOOL,VIC,,AU,+61 3 5562 2270,,Mo-Sa 08:30-23:00; Su 09:30-23:00,Cellarbrations,Q109807592
 6723,coles_au,Coles Express Warrnambool,,Warrnambool,VIC,,AU,+61 3 9075 1046,,,Coles Express,Q5144653
 7730,coles_au,Coles Warrnambool (lava St),,Warrnambool,VIC,,AU,+61 3 5564 4900,,,Coles Supermarkets,Q1108172
@@ -60,19 +65,27 @@ https://www.bridgestone.com.au/stores/vic/bridgestone-service-centre-warrnambool
 353303,commonwealth_bank_au,Warrnambool,,Warrnambool,VIC,,AU,,,,Commonwealth Bank,Q285328
 782,dusk_au,dusk Warrnambool,,Warrnambool,VIC,,AU,,https://www.dusk.com.au/store-locator/dusk-warrnambool/,,dusk,Q120669167
 73,early_settler,Warrnambool,,Warrnambool,VIC,,AU,+61 3 5562 0950,https://earlysettler.com.au/pages/early-settler-warrnambool,Mo-Sa 10:00-17:00; Su 11:00-16:00,Early Settler,Q111080173
+397,fantastic_furniture_au,Warrnambool,"Warrnambool Homemaker Centre, 1-49 Raglan Parade, Warrnambool, Victoria, 3280",Warrnambool,Victoria,,AU,+61 3 5561 5844,,Mo-Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Fantastic Furniture,Q18164803
 714,first_national_real_estate_au,First National Real Estate Warrnambool,,Warrnambool,VIC,,AU,+61 3 5562 9014,https://www.firstnational.com.au/pages/real-estate/office/714/first-national-real-estate-warrnambool,,First National Real Estate,Q122888198
+32WB,forty_winks_au,Forty Winks Warrnambool,,Warrnambool,Victoria,,AU,+61 3 5562 9750,https://www.fortywinks.com.au/store-finder/south-states/warrnambool,Mo-Fr 09:00-17:30; Sa 10:00-16:00; Su 11:00-16:00,Forty Winks,Q106283438
+51,hairhouse_au,Hairhouse Warrnambool,,Warrnambool,Victoria,,AU,+61 3 5561 0578,https://www.hairhouse.com.au/stores/warrnambool,Mo-Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-15:00,Hairhouse,Q118383855
 313,house_au,House Warrnambool,,Warrnambool,VIC,,AU,+61 3 7038 2099,https://www.house.com.au/stores/house-warrnambool,Mo-Fr 09:00-17:30; Sa 10:00-17:00; Su 10:00-16:00,House,Q117921987
 5344,hungry_jacks,Warrnambool,,Warrnambool,VIC,,AU,+61 3 5500 1256,,,Hungry Jack's,Q3036373
 752,jbhifi,Warrnambool Home,,WARRNAMBOOL,VIC,,AU,+61 3 5563 2900,,Mo-We 09:00-17:30; Th-Fr 09:00-19:00; Sa 09:00-17:00; Su 10:00-17:00,JB Hi-Fi,Q3310113
 42544,just_group,Just Jeans Warrnambool,"Shop 4, 147 Liebig Street, Warrnambool, VIC, 3280, Australia",Warrnambool,VIC,,AU,+61 3 5562 7271,https://justjeans.jgl.com.au/shop/stores/justjeans-warrnambool,,Just Jeans,Q6316068
 9500798,mcdonalds_qstore,WARRNAMBOOL CENTRAL VIC,,Warrnambool,VIC,,AU,+61 3 5561 6244,,24/7,McDonald's,Q38076
 9501159,mcdonalds_qstore,WARRNAMBOOL EAST VIC,,Warrnambool,VIC,,AU,+61 3 5561 1986,,Mo-Su 05:00-23:00,McDonald's,Q38076
+GS0004153,mercedes_benz,Callaghan Motors Proprietary Limited atf The B.F.Callaghan Family Trust,,Warrnambool,Victoria,,AU,+61 3 5561 8700,http://www.mbcallaghanmotors.com.au,Mo-Fr 08:30-17:30; Sa 09:00-12:30,Mercedes-Benz,Q36008
+73,national_tiles_au,Warrnambool,,Warrnambool,Victoria,,AU,+61 3 5562 7711,https://www.nationaltiles.com.au/locations/warrnambool,Mo-Fr 08:30-17:30; Sa 09:00-12:00,National Tiles,Q117157007
 NMA30397,nissan_europe,Warrnambool Nissan,,WARRNAMBOOL,VIC,,AU,+61 3 5564 5999,http://www.warrnamboolnissan.com.au,,Nissan,Q20165
 W367,officeworks_au,Warrnambool Officeworks,,Warrnambool,VIC,,AU,+61 3 9020 4543,https://www.officeworks.com.au/shop/officeworks/storepage/W367/VIC/Warrnambool,Mo-Fr 07:00-19:00; Sa 08:00-18:00; Su 09:00-18:00,Officeworks,Q7079486
 3052,petstock_au,Petstock Warrnambool,,Warrnambool,VIC,,AU,+61 3 5561 3371,https://www.petstock.com.au/pages/store/petstock-warrnambool,Mo-We 09:00-17:30; Th-Fr 09:00-18:00; Sa 09:00-17:00; Su 10:00-17:00,Petstock,Q106540728
+1331,ray_white_au_nz,Ray White Warrnambool,,Warrnambool,Victoria,,AU,+61 3 5564 1500,http://www.raywhitewarrnambool.com.au/,,Ray White,Q81077729
 3515,red_rooster_au,Red Rooster Warrnambool,,Warrnambool,VIC,,AU,+61 3 5562 9949,https://redrooster.com.au/locations/warrnambool/,Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa-Su 10:30-21:00,Red Rooster,Q376466
+CN-248,retail_apparel_group,Connor Warrnambool,Shop T 1014 Armada Gateway Plaza 154 Raglan Parade,Warrnambool,Victoria,,AU,+61 3 7007 8109,https://www.connor.com.au/au/store/warrnambool,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Connor,Q113468988
 10110934,shell,SHELL COLES EXPRESS PONDEROSA,,WARRNAMBOOL,VIC,,AU,+61 3 9075 1094,https://find.shell.com/au/fuel/10110934-shell-coles-express-ponderosa,,Shell,Q110716465
 10110984,shell,SHELL COLES EXPRESS WARRNAMBOOL,,WARRNAMBOOL,VIC,,AU,+61 3 9075 1046,https://find.shell.com/au/fuel/10110984-shell-coles-express-warrnambool,,Shell,Q110716465
+2562,snap_fitness,Warrnambool,"Shop 13, Bayside Plaza",Warrnambool,Victoria,,AU,+61 478 202 144,https://www.snapfitness.com/au/gyms/warrnambool,24/7,Snap Fitness,Q7547254
 3297,specsavers,Warrnambool,,Warrnambool,VIC,,AU,+61 3 5561 3796,https://www.specsavers.com.au/stores/warrnambool,,Specsavers,Q2000610
 7297,specsavers,Warrnambool,,Warrnambool,VIC,,AU,+61 3 5561 3796,https://www.specsavers.com.au/stores/warrnambool,,Specsavers,Q2000610
 VWBL,spendless_au,Warrnambool,,Warrnambool,VIC,,AU,+61 3 5561 5811,,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-16:00,Spendless,Q120668938
@@ -86,6 +99,7 @@ LAO2,telstra_au,Warrnambool Gateway Plaza,,Warrnambool,VIC,,AU,+61 1800 566 043,
 https://www.thegoodguys.com.au/warrnambool,the_good_guys_au,The Good Guys Warrnambool,,Warrnambool,VIC,,AU,+61 3 5564 3900,https://www.thegoodguys.com.au/warrnambool,Mo-Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,The Good Guys,Q7737217
 c15fc3d2-b05b-47fa-b00d-4aa74e20640a,thirsty_camel_au,Flying Horse Bar & Brewery,"10699 Princes Hwy, Warrnambool",,VIC,,AU,+61 3 5562 2254,https://www.thirstycamel.com.au/stores/flying-horse-bar-and-brewery,Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 10:00-22:00,Thirsty Camel,Q113503937
 3de8e19b-5425-4a8e-9516-b1637aba0bd9,thirsty_camel_au,Rafferty's Tavern,"1145 Raglan Parade, WARRNAMBOOL",,VIC,,AU,+61 3 5561 1888,https://www.thirstycamel.com.au/stores/rafferty's-tavern,Mo-We 10:00-22:00; Th-Sa 10:00-23:00; Su 10:00-22:00,Thirsty Camel,Q113503937
+683,total_tools_au,Total Tools Warrnambool,,Warrnambool,Victoria,,AU,+61 3 4513 1555,https://www.totaltools.com.au/storelocator/warrnambool,Mo-Fr 07:30-17:30; Sa 08:00-16:00; Su 09:00-16:00,Total Tools,Q116779059
 3900,toyworld_au,Toyworld Warrnambool,,Warrnambool,VIC,,AU,+61 3 5562 7362,https://www.toyworld.com.au/pages/toyworld-warrnambool,Mo-Th 09:00-17:30; Fr 09:00-18:00; Sa 09:00-14:00,Toyworld,Q95923071
 3322,tradelink_au,Warrnambool,"27 Fairy Street, Warrnambool VIC 3280",Warrnambool,VIC,,AU,+61 3 5247 7160,,Mo-Fr 07:00-17:00; Sa 09:00-12:00,Tradelink,Q120648432
 ,tyrepower_au,Garden Tyrepower Warrnambool,,Warrnambool,VIC,,AU,+61 3 5562 2782,https://warrnambooltyrepower.com.au/,,Tyrepower,Q108855867
@@ -95,6 +109,7 @@ c15fc3d2-b05b-47fa-b00d-4aa74e20640a,thirsty_camel_au,Flying Horse Bar & Brewery
 ,visa,,,WARRNAMBOOL,VIC,,AU,,,,,
 ,visa,,,WARRNAMBOOL,VIC,,AU,,,,,
 ,visa,,,WARRNAMBOOL,VIC,,AU,,,,,
+,visa,,,WARRNAMBOOL,VICTORIA,,AU,,,,,
 ,visa,,,WARRNAMBOOL,VIC,,AU,,,,,
 ,visa,,,WARRNAMBOOL,VIC,,AU,,,,,
 ,visa,,,WARRNAMBOOL,VIC,,AU,,,,,

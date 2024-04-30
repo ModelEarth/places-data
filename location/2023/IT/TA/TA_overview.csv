@@ -1,5 +1,6 @@
 City,Place Name,Zipcode,Name
 Taranto,arcaplanet_it,,unknown,Arcaplanet
+Fabriano,avis,,unknown,Avis Italy Fabriano
 TARANTO,bmw_group,,unknown,MOTO SPORT MUSCIACCHIO SRL
 unknown,conad_it,VIALE DEI PINI SNC 74010 CASTELLANETA,unknown,unknown
 unknown,conad_it,VIA LAMA  109 74100 TARANTO,unknown,Conad City
@@ -24,8 +25,11 @@ unknown,conad_it,VIA ARCHITA 18 74020 SAN MARZANO DI SAN GIUSEPPE,unknown,Conad 
 unknown,conad_it,Via Alessandro Fighera 31 74015 MARTINA FRANCA,unknown,Conad
 unknown,conad_it,Via della Resistenza 15 74015 MARTINA FRANCA,unknown,Conad
 unknown,conad_it,Via Lorenzo Bernini angolo Corso Messapia snc 74015 MARTINA FRANCA,unknown,Conad
+Trento,deichmann,,unknown,DEICHMANN negozio Trento Via Giannantonio Manci 73
+Rovereto,deichmann,,unknown,DEICHMANN negozio Rovereto Corso Antonio Rosmini 31/9
 Taranto,gamestop_it,,unknown,TARANTO
 Taranto,giunti_al_punto_it,Via Per Montemesola Km 10 c/o Centro Commerciale Mongolfiera Torre Ros 74100 Taranto TA,unknown,Libreria Giunti al Punto Taranto
+Torre Rosse,lovisa,,unknown,Lovisa
 TARANTO,moneygram,,unknown,AFZAL MUHAMMAD - PRINCIPE AMEDEO
 MASSAFRA,moneygram,,unknown,SAHIL INTERNAZIONAL
 MARTINA FRANCA,moneygram,,unknown,MINARDI ROSARIA
@@ -50,6 +54,14 @@ MARINA DI GINOSA,q8_italia,,unknown,Q8
 SAVA,q8_italia,,unknown,Q8
 MARUGGIO,q8_italia,,unknown,Q8
 unknown,skoda,,unknown,VITO PIETRO BASILE
+Taranto,tigota_it,,unknown,Tigotà
+Tradate,tigota_it,,unknown,Tigotà
+Mattarello,tigota_it,,unknown,Tigotà
+Trento,tigota_it,,unknown,Tigotà
+Villa San Giuseppe,tigota_it,,unknown,Tigotà
+Fabriano,tigota_it,,unknown,Tigotà
+Villa di Tirano,tigota_it,,unknown,Tigotà
+Garlate,tigota_it,,unknown,Tigotà
 TARANTO,visa,,unknown,unknown
 MARTINA FRANCA,visa,,unknown,unknown
 TALSANO - TARANTO,visa,,unknown,unknown
@@ -89,4 +101,39 @@ MONTEMESOLA,visa,,unknown,unknown
 GROTTAGLIE,visa,,unknown,unknown
 CRISPIANO,visa,,unknown,unknown
 LANZO DI MARTINA FRANCA,visa,,unknown,unknown
+Imer,western_union,,unknown,OBBER PAOLO
+Storo,western_union,,unknown,ERIDIO S R L
+Riva Del Garda,western_union,,unknown,TABACCHERIA BERNARDIS
+Rovereto,western_union,,unknown,E T L I TN S C A R L SOCIETA COOPERATIVA
+Trento,western_union,,unknown,RIZZOLI SONIA
+Comano Terme,western_union,,unknown,TOTAL SELF DI MOHAMMAD SHAHAIB SAS
+Tione Di Trento,western_union,,unknown,GHEZZI ROBERTO E C SAS
+San Lorenzo Dorsino,western_union,,unknown,CALVETTI ROSANNA
+Pergine Valsugana,western_union,,unknown,CENTRO SERVIZI POSTALI PERGINE D D B L
+Borgo Valsugana,western_union,,unknown,MARTINELLI ALESSANDRO
+Lavis,western_union,,unknown,NARDELLI MATTIA
+Pinzolo,western_union,,unknown,PASOTTO CORRADO
+Andalo,western_union,,unknown,GHEZZI BENIAMINO
+Mezzolombardo,western_union,,unknown,TABACCHI RIV N 1 DI BOTTAMEDI
+Tuenno,western_union,,unknown,DICARO DAVIDE
+Ville D Anaunia,western_union,,unknown,BAR BERTI DI LUCHINI LUCIA
+Sanzeno,western_union,,unknown,BALDO ONESTINGHEL OLGA
+Moena,western_union,,unknown,WEBER STORE DI WEBER EDOARDO
+Cavareno,western_union,,unknown,GENETTI ANNA MARIA
+Fondo,western_union,,unknown,E T L I TN SOC COOPERATIVA
+Castellaneta,western_union,,unknown,PASCULLI DOMENICO NICOLO
+Laterza,western_union,,unknown,DOMENICO LIOTINO
+Ginosa,western_union,,unknown,GRAVINE TOURS
+Martina Franca,western_union,,unknown,SEMERARO PAOLO
+Taranto,western_union,,unknown,GLOBO TARANTO DI FEDERICO DE LUCA
+Mottola,western_union,,unknown,PALAGIANO VITO
+Fragagnano,western_union,,unknown,TABACCHERIA GALIERI
+Lizzano,western_union,,unknown,MASSARO ARISTODEMO
+Crispiano,western_union,,unknown,VIDEOCLUB CRISPIANO
+Grottaglie,western_union,,unknown,TABACCHI RIV 14 DI CASTELLANA
+Faggiano,western_union,,unknown,L ANTICA TABACCHERIA DI SANTESE MASSIMO
+Leporano,western_union,,unknown,CELLAMARE MARCO
+Manduria,western_union,,unknown,PICAL SRL
+Avetrana,western_union,,unknown,FRANZOSO ANTONIO FERNANDO
+Massafra,western_union,,unknown,DE RAHO ANTONIO
 Taranto,yves_rocher_it,,unknown,Yves Rocher Italia

@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+53,agnvet_au,West Wyalong,"2 Gelling Street, West Wyalong NSW 2671, Australia",West Wyalong,New South Wales,,AU,+61 2 6972 2455,,,AGnVET,Q119263284
 228662_PO,australia_post_au,BURCHER LPO,,BURCHER,NSW,,AU,+61 2 6972 5250,,,Australia Post,Q1142936
 RED0005573,australia_post_au,,,BURCHER,NSW,,AU,,,,Australia Post,Q1142936
 RED0005574,australia_post_au,,,WEST WYALONG,NSW,,AU,,,,Australia Post,Q1142936
@@ -6,6 +7,8 @@ RED0005574,australia_post_au,,,WEST WYALONG,NSW,,AU,,,,Australia Post,Q1142936
 RED0005575,australia_post_au,,,WEST WYALONG,NSW,,AU,,,,Australia Post,Q1142936
 RED0005576,australia_post_au,,,WYALONG,NSW,,AU,,,,Australia Post,Q1142936
 249295_PO,australia_post_au,WYALONG LPO,,WYALONG,NSW,,AU,+61 2 6972 2696,,,Australia Post,Q1142936
+https://www.avis.com/en/locations/au/ns/west-wyalong/ww3,avis,Avis Australia West Wyalong,,West Wyalong,New South Wales,,AU,+61 2 6921 9977,https://www.avis.com/en/locations/au/ns/west-wyalong/ww3,Mo-Su 08:00-20:00,Avis,Q791136
+https://www.avis.com/en/locations/au/ns/west-wyalong/ww4,avis,Avis Australia West Wyalong,,West Wyalong,New South Wales,,AU,+61 2 6921 9977,https://www.avis.com/en/locations/au/ns/west-wyalong/ww4,Mo-Su 08:00-20:00,Avis,Q791136
 21950235,bottlemart_au,Tattersalls Hotel West Wyalong,,,NSW,,AU,+61 2 6972 2030,,,Bottlemart,Q102863175
 1368,bp,BP WEST WYALONG,,WEST WYALONG,NSW,,AU,+61 406 070 605,,Mo-Fr 05:00-20:00; Sa-Su 06:00-20:00,BP,Q152057
 2108,bp,DPT WEST WYALONG (NSW),,WEST WYALONG,NSW,,AU,+61 7 4671 3780,,24/7,BP,Q152057
@@ -18,6 +21,7 @@ RED0005576,australia_post_au,,,WYALONG,NSW,,AU,,,,Australia Post,Q1142936
 ,visa,,,WEST WYALONG,NSW,,AU,,,,,
 ,visa,,,WEST WYALONG,NSW,,AU,,,,,
 ,visa,,,WEST WYALONG,NSW,,AU,,,,,
+,visa,,,WEST WYALONG,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,WEST WYALONG,NSW,,AU,,,,,
 ,visa,,,WYALONG,NSW,,AU,,,,,
 ,visa,,,WYALONG,NSW,,AU,,,,,

@@ -1,4 +1,6 @@
 City,Place Name,Zipcode,Name
+Ferno,avis,,unknown,Avis Italy Ferno Airport
+Colleferro,avis,,unknown,Avis Italy Colleferro
 Porto San Giorgio,brico_io_it,,unknown,PORTO SAN GIORGIO
 unknown,conad_it,PIAZZALE ANTONIO FRATINI 4 63857 AMANDOLA,unknown,Conad City
 unknown,conad_it,VIA UGOLINO 22 63833 MONTEGIORGIO,unknown,Conad City
@@ -43,7 +45,11 @@ LIDO DI FERMO,q8_italia,,unknown,Q8 Easy
 FALERONE,q8_italia,,unknown,Q8
 PEDASO,q8_italia,,unknown,Q8
 unknown,skoda,,unknown,AUTOSPA MECCANICA S.N.C.
+Martinetto,tigota_it,,unknown,Tigotà
+Sedico,tigota_it,,unknown,Tigotà
+Feltre,tigota_it,,unknown,Tigotà
 Montegranaro,tigota_it,,unknown,Tigotà
+Borgomanero,tigota_it,,unknown,Tigotà
 FERMO,visa,,unknown,unknown
 PORTO SANT'ELPIDIO,visa,,unknown,unknown
 MONTEFORTINO,visa,,unknown,unknown
@@ -72,3 +78,17 @@ LIDO DI FERMO,visa,,unknown,unknown
 SANT'ELPIDIO A MARE,visa,,unknown,unknown
 CASETTE D'ETE,visa,,unknown,unknown
 CASCINARE,visa,,unknown,unknown
+Amandola,western_union,,unknown,MORBIDELLI ANDREA
+Ortezzano,western_union,,unknown,NICO 31 DI MARINUCCI CORRADO
+Falerone,western_union,,unknown,TRONELLI LORENZO
+Petritoli,western_union,,unknown,LS TABACCHERIA DI SARDI LUCREZIA
+Montegiorgio,western_union,,unknown,ALESSANDRINI DANIELA
+Grottazzolina,western_union,,unknown,FABIANI MARA
+Monte Giberto,western_union,,unknown,PUNTO TABACCHI DI MIRCOLI PAOLA
+Magliano Di Tenna,western_union,,unknown,BELLEGGIA TAMARA
+Monte Urano,western_union,,unknown,F LLI AMICI DI BORRACCINI AGOSTINA AND F
+Sant Elpidio A Mare,western_union,,unknown,PIPA AND CICA DI EMILI MAURO
+Fermo,western_union,,unknown,ANJUM SHAKEEL
+Porto San Giorgio,western_union,,unknown,MASCITELLI COLOMBA
+Montegranaro,western_union,,unknown,MUNDUS DI RAFANELLI CINZIA
+Porto Sant Elpidio,western_union,,unknown,IUALE ALBERTO

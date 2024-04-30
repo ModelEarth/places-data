@@ -39,10 +39,10 @@ UNKNOWN,amigo_pr,Bayamón,1
 UNKNOWN,amigo_pr,Río Piedras,1
 UNKNOWN,amigo_pr,  Luquillo,1
 UNKNOWN,amigo_pr,Fajardo,1
-PUERTORICO,amigo_pr,Guaynabo,1
-PUERTORICO,amigo_pr,Bayamón,1
+117,amigo_pr,Guaynabo,1
+117,amigo_pr,Bayamón,1
 UNKNOWN,amigo_pr,San Lorenzo,1
-CATANO,audi,San Juan,1
+033,audi,San Juan,1
 UNKNOWN,autozone_us,Yauco,1
 UNKNOWN,autozone_us,Yabucoa,1
 UNKNOWN,autozone_us,Vega Baja,1
@@ -86,14 +86,14 @@ UNKNOWN,autozone_us,Aibonito,1
 UNKNOWN,autozone_us,Aguadilla,1
 UNKNOWN,autozone_us,Aguada,1
 PR,averitt,International Trade CenterState Road #165 km 2.4Guaynabo,1
-NEARROOSEVELTRDSNAVALBASE,avis,Ceiba,1
-BARRIOMONTESANTO,avis,Vieques,1
+015,avis,Ceiba,1
+015,avis,Vieques,1
 AVISEMI0291STLEVEL,avis,San Juan,1
-CAROLINA,avis,Carolina,1
-TERMINALBLDG,avis,Ponce,1
-RAFAELHERNANDEZAIRPORT,avis,Aguadilla,1
-ESQUINABARRANQUITA,avis,San Juan,1
-SANJUAN,avis,San Juan,1
+CL,avis,Carolina,1
+091,avis,Ponce,1
+119,avis,Aguadilla,1
+019,avis,San Juan,1
+SJ,avis,San Juan,1
 UNKNOWN,bassett_furniture,Carolina,1
 PR,batteriesplus,San Juan,1
 PR,batteriesplus,Ponce,1
@@ -102,8 +102,8 @@ PR,batteriesplus,Hatillo,1
 PR,batteriesplus,Carolina,1
 PR,batteriesplus,Caguas,1
 PR,batteriesplus,Bayamon,1
-CATANO,bestbuy,San Juan,1
-TOABAJA,bestbuy,Bayamon,1
+033,bestbuy,San Juan,1
+TB,bestbuy,Bayamon,1
 PR,chuckecheese,Caguas,1
 PR,citi,Vega Baja,1
 PR,citi,Dorado,2
@@ -125,8 +125,8 @@ PR,claires,AGUADILLA,1
 UNKNOWN,crocs_eu,Barceloneta,1
 UNKNOWN,crocs_eu,San Juan,1
 UNKNOWN,crocs_eu,Ponce,1
-BAYAMON,edible_arrangements,unknown,1
-GUAYNABO,edible_arrangements,unknown,1
+BY,edible_arrangements,unknown,1
+GN,edible_arrangements,unknown,1
 UNKNOWN,esprit,Hato Rey,1
 UNKNOWN,express,Carolina,1
 UNKNOWN,express,Ponce,1
@@ -310,31 +310,31 @@ PR,moneygram,DORADO,1
 PR,moneygram,COAMO,1
 PR,moneygram,SANTURCE,1
 PR,moneygram,SAN SEBASTIAN,1
-ADJUNTAS,orangetheory_fitness,Guaynabo,1
-PUERTORICO,orangetheory_fitness,Condado,1
+001,orangetheory_fitness,Guaynabo,1
+117,orangetheory_fitness,Condado,1
 UNKNOWN,ovs,WEISSENFELS,1
 UNKNOWN,ovs,BEIRUT,1
 UNKNOWN,ovs,SAALFELD,1
 UNKNOWN,ovs,BAD NEUENAHR-AHRWEILER,1
-LOMBARDIA,ovs,Tirano,1
+093,ovs,Tirano,1
 UNKNOWN,petco,San Juan,1
 UNKNOWN,petco,Guaynabo,1
 UNKNOWN,petco,Caguas,1
 UNKNOWN,petco,Aguadilla,1
 PR,premium_outlets,Barceloneta,1
 PR,qdoba,Guaynabo,1
-CAROLINA,quest_diagnostics,unknown,1
-PONCE,quest_diagnostics,unknown,1
-CAGUAS,quest_diagnostics,unknown,2
-BAYAMON,quest_diagnostics,unknown,2
-MANATI,quest_diagnostics,unknown,1
-FAJARDO,quest_diagnostics,unknown,2
-GURABO,quest_diagnostics,unknown,1
-BARCELONETA,quest_diagnostics,unknown,1
-VEGAALTA,quest_diagnostics,unknown,1
-CATANO,quest_diagnostics,unknown,2
-SANJUAN,quest_diagnostics,unknown,1
-MOCA,quest_diagnostics,unknown,1
+CL,quest_diagnostics,unknown,1
+PO,quest_diagnostics,unknown,1
+CG,quest_diagnostics,unknown,2
+BY,quest_diagnostics,unknown,2
+091,quest_diagnostics,unknown,1
+053,quest_diagnostics,unknown,2
+063,quest_diagnostics,unknown,1
+017,quest_diagnostics,unknown,1
+143,quest_diagnostics,unknown,1
+033,quest_diagnostics,unknown,2
+SJ,quest_diagnostics,unknown,1
+099,quest_diagnostics,unknown,1
 PR,quiznos,Rio Piedias,1
 PR,shell,Fajardo,1
 PR,shell,Ceiba,1
@@ -404,15 +404,15 @@ PR,simonmalls,Barceloneta,1
 UNKNOWN,sixt,San Juan,1
 UNKNOWN,sixt,Aguadilla,1
 UNKNOWN,sixt,Carolina,1
-LOÍZA,sizzler_us,Loíza,1
-BAYAMÓN,sizzler_us,Bayamón,2
+087,sizzler_us,Loíza,1
+021,sizzler_us,Bayamón,2
 UNKNOWN,sizzler_us,San Juan,1
-FAJARDO,sizzler_us,Fajardo,1
-PONCE,sizzler_us,Ponce,1
-MAYAGÜEZ,sizzler_us,Mayagüez,1
-ISLAGRANDE,sizzler_us,San Juan,1
-AGUADILLA,sizzler_us,Aguadilla Pueblo,1
-CAROLINA,sizzler_us,Carolina,1
+053,sizzler_us,Fajardo,1
+PO,sizzler_us,Ponce,1
+MG,sizzler_us,Mayagüez,1
+121,sizzler_us,San Juan,1
+005,sizzler_us,Aguadilla Pueblo,1
+CL,sizzler_us,Carolina,1
 UNKNOWN,subway,Yauco,1
 UNKNOWN,subway,Rio Piedras,1
 UNKNOWN,subway,San Juan,2
@@ -439,8 +439,8 @@ PR,supercuts,Cayey,1
 PR,supercuts,Carolina,1
 PR,supercuts,San Juan,1
 PR,supercuts,Ponce,1
-SANJUAN,the_cheesecake_factory,San Juan,1
-CATANO,the_good_feet_store,unknown,1
+SJ,the_cheesecake_factory,San Juan,1
+033,the_good_feet_store,unknown,1
 UNKNOWN,totalenergies,YAUCO,3
 UNKNOWN,totalenergies,SAN  JUAN,1
 UNKNOWN,totalenergies,CAROLINA,10
@@ -538,7 +538,7 @@ PR,visa,CIDRA,17
 PR,visa,GUAYNABO,77
 UNKNOWN,visa,VEGA BAJA,13
 PR,visa,FAJARDO,27
-PUERTORICO,visa,FAJARDO,3
+117,visa,FAJARDO,3
 UNKNOWN,visa,FAJARDO,2
 PR,visa,SALINAS,18
 PR,visa,GURABO,19
@@ -549,12 +549,12 @@ PR,visa,LUQUILLO,7
 PR,visa,HUMACAO,34
 PR,visa,RIO GRANDE,26
 UNKNOWN,visa,HUMACAO,3
-PUERTORICO,visa,HUMACAO,2
+117,visa,HUMACAO,2
 PR,visa,CAGUAS,112
 PR,visa,AGUADILLA,45
 PR,visa,LOIZA,9
 PR,visa,LAS PIEDRAS,17
-PUERTORICO,visa,RIO GRANDE,1
+117,visa,RIO GRANDE,1
 PR,visa,LAJAS,14
 UNKNOWN,visa,YABUCOA,1
 UNKNOWN,visa,LAS PIEDRAS,1
@@ -563,12 +563,12 @@ PR,visa,MAYAGUEZ,57
 PR,visa,MAUNABO,2
 PR,visa,JUNCOS,22
 UNKNOWN,visa,CANOVANAS,4
-PUERTORICO,visa,CANOVANAS,4
+117,visa,CANOVANAS,4
 UNKNOWN,visa,LOIZA,1
 UNKNOWN,visa,CARAVANAS,1
 PR,visa,CANAVANAS,1
 UNKNOWN,visa,CANOVANS,1
-PUERTORICO,visa,JUNCOS,1
+117,visa,JUNCOS,1
 UNKNOWN,visa,BARCELONETA,2
 UNKNOWN,visa,CAROLINA,24
 PR,visa,CAROLINA,147
@@ -577,8 +577,8 @@ UNKNOWN,visa,SAN LORENZO,3
 UNKNOWN,visa,SAN LORENZO MUNICIPIO,1
 PR,visa,SAN LORENZO,19
 PR,visa,JUNCO,1
-PUERTORICO,visa,CAROLINA,17
-PUERTORICO,visa,GURABO,2
+117,visa,CAROLINA,17
+117,visa,GURABO,2
 PR,visa,PATILLAS,5
 PR,visa,BAYAMON,138
 PR,visa,TRUJILLO ALTO,31
@@ -588,20 +588,20 @@ UNKNOWN,visa,TRUJILLO ALTO,6
 PR,visa,SANTA ISABEL,16
 PR,visa,ARROYO,12
 UNKNOWN,visa,SAN JUAN,53
-PUERTORICO,visa,CAGUAS,10
+117,visa,CAGUAS,10
 UNKNOWN,visa,SAINT JUST,1
-PUERTORICO,visa,TRUJILLO ALTO,3
+117,visa,TRUJILLO ALTO,3
 UNKNOWN,visa,CAGUAS,16
 UNKNOWN,visa,GUAYAMA,3
 PR,visa,GUAYAMA,25
-PUERTORICO,visa,SAN JUAN,40
+117,visa,SAN JUAN,40
 PR,visa,VEGA ALTA,20
 PR,visa,MANATI,35
 PR,visa,CAYEY,26
 UNKNOWN,visa,HATO REY,4
 PR,visa,RIO PIEDRAS,16
-PUERTORICO,visa,GUAYAMA,4
-PUERTORICO,visa,RIO PIEDRAS,5
+117,visa,GUAYAMA,4
+117,visa,RIO PIEDRAS,5
 UNKNOWN,visa,RIO PIEDRAS,6
 PR,visa,SANTURCE,8
 PR,visa,CATANO,15
@@ -618,9 +618,9 @@ UNKNOWN,visa,PUERTO NUEVO,2
 PR,visa,ISABELA,18
 PR,visa,VILLALBA,8
 UNKNOWN,visa,CONDADA,1
-PUERTORICO,visa,SANTURCE,1
+117,visa,SANTURCE,1
 UNKNOWN,visa,TOA BOJA,1
-PUERTORICO,visa,HATO REY,1
+117,visa,HATO REY,1
 UNKNOWN,visa,CAGUSO,1
 PR,visa,PEÃ‘UELAS,1
 PR,visa,CAYEY 2,1
@@ -649,123 +649,123 @@ PR,visa,TRUJILO ALTO,1
 PR,visa,HAFILLO,1
 PR,visa,BO SALTO ABAJO,1
 PR,visa,COAMO,11
-PUERTORICO,visa,CONDADO,1
+117,visa,CONDADO,1
 PR,visa,CONDADO,2
 PR,visa,HORMIGUEROS,7
 PR,visa,SAN SEBASTIAN,20
-PUERTORICO,visa,MIRAMAR,1
-PUERTORICO,visa,GUAYNABO,11
+117,visa,MIRAMAR,1
+117,visa,GUAYNABO,11
 UNKNOWN,visa,MIRAMAR,1
 UNKNOWN,visa,CAYEY,15
 UNKNOWN,visa,RIO PIEDRA,1
-PUERTORICO,visa,CAYEY,7
+117,visa,CAYEY,7
 PR,visa,DORADO,26
 UNKNOWN,visa,GUAYNADO,1
-PUERTORICO,visa,CIDRA,2
+117,visa,CIDRA,2
 PR,visa,PENUELAS,8
 UNKNOWN,visa,PUERTA DI TIERRA,1
 PR,visa,CATAÑO,1
 UNKNOWN,visa,CATANO,2
 PR,visa,FORT BUCHANAN,2
-PUERTORICO,visa,CATANO,1
-PUERTORICO,visa,BAYAMON,21
+117,visa,CATANO,1
+117,visa,BAYAMON,21
 PR,visa,CABO ROJO,20
 UNKNOWN,visa,REXVILLE BAYAMON,1
 UNKNOWN,visa,BAYOMON,3
 UNKNOWN,visa,HUMALBO,1
-PUERTORICO,visa,TOA BAJA,3
+117,visa,TOA BAJA,3
 UNKNOWN,visa,LEVITTOWN,1
 PR,visa,VIEJO SAN JUAN,1
-PUERTORICO,visa,HATO TEJAS,1
+117,visa,HATO TEJAS,1
 PR,visa,SABANA SECA,2
 UNKNOWN,visa,VILLA FONTANA,1
 PR,visa,VALENCIA BAY,1
-PUERTORICO,visa,TOA ALTA,3
+117,visa,TOA ALTA,3
 PR,visa,COMERIO,7
 UNKNOWN,visa,NARANJITO,2
 UNKNOWN,visa,AIBONITO,1
-PUERTORICO,visa,AIBONITO,1
-PUERTORICO,visa,NARANJITO,1
+117,visa,AIBONITO,1
+117,visa,NARANJITO,1
 PR,visa,NARANJITO,18
 PR,visa,COROZAL,16
 UNKNOWN,visa,TOA BAJA,1
-PUERTORICO,visa,BARRANQUITAS,1
-PUERTORICO,visa,DORADO,2
+117,visa,BARRANQUITAS,1
+117,visa,DORADO,2
 UNKNOWN,visa,COROZAL,7
 UNKNOWN,visa,BUYNABO,1
-PUERTORICO,visa,COROZAL,1
+117,visa,COROZAL,1
 UNKNOWN,visa,COAMO,2
 UNKNOWN,visa,VEGA ALTA,3
 UNKNOWN,visa,SANTA ISABEL,1
 UNKNOWN,visa,CUOMO,1
 PR,visa,VEJA BAJA,1
-PUERTORICO,visa,VEGA BAJA,2
+117,visa,VEGA BAJA,2
 PR,visa,VEGA BAJA,30
 UNKNOWN,visa,VILLALBA,1
 PR,visa,JUANA D?AZ,1
-PUERTORICO,visa,JUANA DIAZ,1
+117,visa,JUANA DIAZ,1
 UNKNOWN,visa,JUANA DIAZ,3
 UNKNOWN,visa,CIALES,1
 PR,visa,CIALES,8
 UNKNOWN,visa,MANATI,1
-PUERTORICO,visa,MANATI,4
+117,visa,MANATI,4
 UNKNOWN,visa,PONCE,18
-PUERTORICO,visa,PONCE,15
+117,visa,PONCE,15
 PR,visa,COTO LAUREL,1
 UNKNOWN,visa,COTO LAUREL,1
 PR,visa,ANASCO,11
 PR,visa,FLORIDA,4
 PR,visa,JAYUYA,6
-PUERTORICO,visa,JAYUYA,1
-PUERTORICO,visa,ARECIBO,5
+117,visa,JAYUYA,1
+117,visa,ARECIBO,5
 UNKNOWN,visa,UTUADO,3
 UNKNOWN,visa,PENUELAS,1
 UNKNOWN,visa,ARECIBO,9
-PUERTORICO,visa,UTUADO,2
+117,visa,UTUADO,2
 PR,visa,ADJUNTAS,4
 PR,visa,GARROCHALES,1
 UNKNOWN,visa,JUNCOS,2
 PR,visa,GUAYNILLA,1
 UNKNOWN,visa,HATILLO,6
 UNKNOWN,visa,YAUCO,5
-PUERTORICO,visa,YAUCO,2
+117,visa,YAUCO,2
 UNKNOWN,visa,CAMUY,1
 UNKNOWN,visa,LARES,1
-PUERTORICO,visa,LARES,1
-PUERTORICO,visa,CAMUY,1
+117,visa,LARES,1
+117,visa,CAMUY,1
 PR,visa,ENSENADA,1
-PUERTORICO,visa,GUANICA,1
-PUERTORICO,visa,SABANA GRANDE,2
+117,visa,GUANICA,1
+117,visa,SABANA GRANDE,2
 PR,visa,MARICAO,2
 UNKNOWN,visa,DUEBRADILLAS,1
 UNKNOWN,visa,QUEBRADILLA,1
 UNKNOWN,visa,QUEBRADILLAS,1
-PUERTORICO,visa,MARICAO,1
+117,visa,MARICAO,1
 PR,visa,LAS MARIAS,2
 UNKNOWN,visa,SAN GERMAN,3
 UNKNOWN,visa,SAN SEBASTIAN,1
-PUERTORICO,visa,SAN SEBASTIAN,2
+117,visa,SAN SEBASTIAN,2
 UNKNOWN,visa,GUAYABO,1
-PUERTORICO,visa,SAN GERMAN,3
+117,visa,SAN GERMAN,3
 PR,visa,CAIN ALTO,1
-PUERTORICO,visa,ISABELA,2
+117,visa,ISABELA,2
 UNKNOWN,visa,MOCA,4
 UNKNOWN,visa,ISABELA,3
-PUERTORICO,visa,AGUADILLA,3
-PUERTORICO,visa,MOCA,1
+117,visa,AGUADILLA,3
+117,visa,MOCA,1
 UNKNOWN,visa,MAYAGUEZ,5
-PUERTORICO,visa,CABO ROJO,3
-PUERTORICO,visa,MAYAGUEZ,7
-PUERTORICO,visa,HORMIGUEROS,2
+117,visa,CABO ROJO,3
+117,visa,MAYAGUEZ,7
+117,visa,HORMIGUEROS,2
 PR,visa,PUERTO REAL,1
-PUERTORICO,visa,MAYAGÜEZ,1
+117,visa,MAYAGÜEZ,1
 UNKNOWN,visa,CABO ROJO,3
 UNKNOWN,visa,AGUADILLA,8
-PUERTORICO,visa,ANASCO,3
+117,visa,ANASCO,3
 UNKNOWN,visa,HORMIGUERO,1
 UNKNOWN,visa,MAYAQUEZ,1
-PUERTORICO,visa,AÑASCO,1
-PUERTORICO,visa,AGUADA,3
+117,visa,AÑASCO,1
+117,visa,AGUADA,3
 UNKNOWN,visa,AGUADILL,1
 PR,visa,AQUADA,1
 UNKNOWN,visa,AGUADO,1

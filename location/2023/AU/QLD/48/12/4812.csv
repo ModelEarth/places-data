@@ -1,5 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 14858248,ally_fashion_au,Castletown,,Hyde Park,QLD,,AU,+61 7 3180 3622,,,Ally Fashion,Q19870623
+333,angus_and_coote_au,Castletown,"Tenancy 06/7 Castletown Townsville, 35-47 Kings Rd Hyde Park QLD 4812",Hyde Park,Queensland,,AU,+61 7 4772 6344,https://www.anguscoote.com.au/stores/castletown,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:30-15:00,Angus & Coote,Q18162112
+AUSA48120,audi,Audi Centre Townsville,"15-17 Bowen Road, Townsville 4812",Townsville,Queensland,,AU,+61 7 4729 5295,,,Audi,Q23317
 RED0013112,australia_post_au,,,GULLIVER,QLD,,AU,,,,Australia Post,Q1142936
 RED0013096,australia_post_au,,,CURRAJONG,QLD,,AU,,,,Australia Post,Q1142936
 RED0013098,australia_post_au,,,GULLIVER,QLD,,AU,,,,Australia Post,Q1142936
@@ -32,7 +34,12 @@ RED0013101,australia_post_au,,,HERMIT PARK,QLD,,AU,,,,Australia Post,Q1142936
 2715,liberty_au,,,Hyde Park,QLD,,AU,+61 7 3123 5439,,Mo-Fr 09:00-17:00,Liberty Oil,Q106687078
 11463,lovisa,Lovisa,,Townsville,QLD,,AU,+61 7 2111 9893,,,Lovisa,Q106298409
 9500243,mcdonalds_qstore,TOWNSVILLE LAKES QLD,,Townsville,QLD,,AU,+61 7 4725 2500,,24/7,McDonald's,Q38076
+GS0004171,mercedes_benz,Magnetic Motors PTY. LTD.,,Hermit Park,Queensland,,AU,+61 7 4750 0460,http://www.mbtownsville.com.au,Mo-Fr 07:30-17:30; Sa 08:30-13:00,Mercedes-Benz,Q36008
+10611986,night_owl_au,NightOwl PUMA Rosslea,"79 Bowen Road, Rosslea, Queensland, 4812, Australia",Rosslea,Queensland,,AU,+61 7 4779 1794,https://nightowl.com.au/store-locator/?location=nightowl-puma-rosslea-rosslea-queensland,24/7,NightOwl,Q7033183
+85,novo_au,Novo Castle Town,,Hyde Park,Queensland,,AU,+61 7 4448 3857,,,NOVO,Q120669012
 W407,officeworks_au,Hermit Park Officeworks,,Hermit Park,QLD,,AU,+61 7 4726 6700,https://www.officeworks.com.au/shop/officeworks/storepage/W407/QLD/Hermit Park,Mo-Fr 08:00-21:00; Sa 08:00-17:00; Su 09:00-17:00,Officeworks,Q7079486
+RW-303,retail_apparel_group,Rockwear Castletown,"Castletown Shoppingworld, Shop 003b, Woolcock St",Hyde Park,Queensland,,AU,+61 7 3478 9401,https://www.rockwear.com.au/store/castletown,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Rockwear,Q113469029
+TC-330,retail_apparel_group,Tarocash Castletown,"Shop 12, Castletown Shopping World, Cnr King and Woolcock Streets",Hyde Park,Queensland,,AU,+61 7 3515 0499,https://www.tarocash.com.au/au/store/castletown-hyde-park,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Tarocash,Q7686519
 4331,seven_eleven_au,Mundingburra (FNQ),,Mundingburra,QLD,,AU,+61 472 754 657,,24/7,7-Eleven,Q259340
 10111239,shell,SHELL COLES EXPRESS CURRAJONG,,CURRAJONG,QLD,,AU,+61 7 3734 0738,https://find.shell.com/au/fuel/10111239-shell-coles-express-currajong,,Shell,Q110716465
 14309,sportscraft,Townsville,,Hyde Park,QLD,,AU,+61 7 4766 3730,https://www.sportscraft.com.au/store-locator/store-details?id=14309,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-15:00,Sportscraft,Q7579966
@@ -46,6 +53,7 @@ fb7d6d47-6aa6-4532-a1ed-70bebb5a7b5f,travelex,"Castletown Shopping Center, Castl
 ,visa,,,HERMIT PARK,QLD,,AU,,,,,
 ,visa,,,HYDE PARK,QLD,,AU,,,,,
 ,visa,,,PIMLICO,QLD,,AU,,,,,
+,visa,,,HYDE PARK,QUEENSLAND,,AU,,,,,
 ,visa,,,HERMIT PARK,QLD,,AU,,,,,
 13191ad5a52bd7a27b8a8fea459e2f98,western_union,MAMITAS QLD PTY LTD,,Mysterton,QLD,,AU,+61 1800 501 500,https://location.westernunion.com/au/qld/mysterton/13191ad5a52bd7a27b8a8fea459e2f98,Mo-Sa 09:00-18:00; Su 12:30-16:00,Western Union,Q861042
 b0570b469ab2335f04175defcfc423e7,western_union,AUSTRALIA POST,,Hermit Park,QLD,,AU,+61 1800 501 500,https://location.westernunion.com/au/qld/hermit-park/b0570b469ab2335f04175defcfc423e7,Mo-Fr 08:00-17:00; Sa 09:00-12:00,Western Union,Q861042

@@ -1,4 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406698,aldi_sud_au,ALDI Marsden Park,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/marsden-park/10-hollinsworth-road,Mo-We 08:30-20:00; Th 08:30-21:00; Fr-Su 08:30-20:00,ALDI,Q41171672
+https://store.aldi.com.au/#94527215,aldi_sud_au,ALDI Box Hill,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/box-hill/cnr-windsor-rd-mount-carmel-dr,Mo-We 08:30-20:00; Th 08:30-21:00; Fr-Su 08:30-20:00,ALDI,Q41171672
 AU-1714,anytime_fitness,Anytime Fitness,,Box Hill,NSW,,AU,+61 406 795 990,https://anytimefitness.com.au/gyms/au-1714/box-hill-nsw-2765/,,Anytime Fitness,Q4778364
 AU-1557,anytime_fitness,Anytime Fitness,,Riverstone,NSW,,AU,+61 452 588 900,https://anytimefitness.com.au/gyms/au-1557/riverstone-nsw-2765/,,Anytime Fitness,Q4778364
 AU-1377,anytime_fitness,Anytime Fitness,,Marsden Park,NSW,,AU,+61 488 884 558,https://anytimefitness.com.au/gyms/au-1377/marsden-park-nsw-2765/,,Anytime Fitness,Q4778364
@@ -18,6 +20,7 @@ RED0004805,australia_post_au,,,MARSDEN PARK,NSW,,AU,,,,Australia Post,Q1142936
 2515,bp,SIMPS -DPT OAKVILLE,,OAKVILLE,NSW,,AU,+61 2 4572 3131,,Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 00:00-24:00,BP,Q152057
 5702,bp,BP MARAYLYA,,MARAYLYA,NSW,,AU,+61 2 4573 6206,,Mo-Fr 06:00-20:00; Sa-Su 07:00-19:00,BP,Q152057
 70655,caltex,Caltex Marsden Park,,Marsden Park,NSW,,AU,+61 2 8610 6608,,,Caltex,Q277470
+1438,carpet_court_au,Marsden Park Carpet Court,,Marsden Park,New South Wales,,AU,+61 2 7228 1690,https://www.carpetcourt.com.au/stores/sydney/marsden-park,Mo-Fr 09:00-17:00; Sa 09:00-16:00; Su 10:00-16:00,Carpet Court,Q117156437
 1684,coles_au,Coles Express Berkshire Park,,Berkshire Park,NSW,,AU,+61 2 9883 0742,,,Coles Express,Q5144653
 7549,coles_au,Coles Box Hill Carmel Village,,Box Hill,NSW,,AU,+61 2 8652 1200,,,Coles Supermarkets,Q1108172
 7710,coles_au,Coles Elara Marsden Park,,Elara,NSW,,AU,+61 2 8327 8600,,,Coles Supermarkets,Q1108172
@@ -37,15 +40,20 @@ RED0004805,australia_post_au,,,MARSDEN PARK,NSW,,AU,,,,Australia Post,Q1142936
 https://www.kss.com.au:443/locations/nsw/sydney-hills-district/Box-Hill-storage,kennards_self_storage_au,Kennards Self Storage Box Hill,,BOX HILL,NSW,,AU,+61 2 8610 3750,https://www.kss.com.au:443/locations/nsw/sydney-hills-district/Box-Hill-storage,Mo-Fr 08:30-18:00; Sa 09:00-17:00; Su 10:00-16:00,Kennards Self Storage,Q115565997
 9501480,mcdonalds_qstore,MARSDEN PARK,,Marsden Park,NSW,,AU,+61 2 9627 1258,,24/7,McDonald's,Q38076
 OF2441,oporto_au,Marsden Park DT,,Marsden Park,NSW,,AU,+61 422 238 204,https://www.oporto.com.au/locations/marsden-park-dt,Mo-Tu 08:00-21:30; We-Sa 08:00-22:00; Su 10:00-21:30,Oporto,Q4412342
+2158,ray_white_au_nz,Ray White Nolan & Iken,,Riverstone,New South Wales,,AU,+61 2 9627 1011,http://rwnolanandiken.com.au,,Ray White,Q81077729
+3614,ray_white_au_nz,Ray White Colebee,,Marsden Park,New South Wales,,AU,+61 2 8664 3900,www.raywhitecolebee.com.au,,Ray White,Q81077729
 209,rsea_safety_au,RSEA Safety Marsden Park,,Marsden Park,NSW,,AU,+61 2 9717 5009,https://www.rsea.com.au/store-locator/nsw/marsden-park,Mo-Fr 07:30-17:30; Sa-Su 09:00-16:00,RSEA Safety,Q122418895
 2336,seven_eleven_au,Marsden Park,,Marsden Park,NSW,,AU,+61 436 118 545,,24/7,7-Eleven,Q259340
 2098,seven_eleven_au,Riverstone,,Riverstone,NSW,,AU,+61 2 9627 5811,,24/7,7-Eleven,Q259340
 10110751,shell,SHELL COLES EXPRESS BERKSHIRE PARK,,BERKSHIRE PARK,NSW,,AU,+61 2 9883 0742,https://find.shell.com/au/fuel/10110751-shell-coles-express-berkshire-park,,Shell,Q110716465
 10110886,shell,SHELL COLES EXPRESS MARSDEN PARK NORTH,,MARSDEN PARK,NSW,,AU,+61 2 9883 0666,https://find.shell.com/au/fuel/10110886-shell-coles-express-marsden-park-north,24/7,Shell,Q110716465
+3189,snap_fitness,Box Hill,"Level 1, Shop 31, Carmel Village Shopping Centre, Corner of Windsor Road &, Mount Carmel Dr",Box Hill,New South Wales,,AU,+61 431 885 229,https://www.snapfitness.com/au/gyms/box-hill,24/7,Snap Fitness,Q7547254
+3105,snap_fitness,Elara,"T11 Building 1, 111 Elara Boulevard",Marsden Park,New South Wales,,AU,+61 459 954 941,https://www.snapfitness.com/au/gyms/elara,24/7,Snap Fitness,Q7547254
 /find-a-showroom/new-south-wales/seven-hills/,spa_world_au_nz,Spa World Marsden Park,,Marsden Park,NSW,,AU,+61 1300 414 187,https://www.spaworld.com.au/find-a-showroom/new-south-wales/seven-hills/,,Spa World,Q124003802
 U3RvcmU6OTg=,sydney_tools_au,Marsden Park,,Marsden Park,NSW,,AU,+61 2 8513 9797,https://sydneytools.com.au/stores/nsw/marsden-park,Mo-We 07:00-17:30; Th 07:00-20:00; Fr 07:00-17:30; Sa-Su 08:00-16:00,Sydney Tools,Q116779309
 303,the_cheesecake_shop,Box Hill (NSW),"Shop 16, Carmel Village Cnr Windsor & Mt. Carmel Road Box Hill, NSW,  2765",,NSW,,AU,+61 2 9836 1223,https://www.cheesecake.com.au/find-bakery/box-hill-nsw/,Mo-Sa 09:00-20:00; Su 10:00-19:00,The Cheesecake Shop,Q117717103
 https://www.thegoodguys.com.au/marsden-park,the_good_guys_au,The Good Guys Marsden Park,,Marsden Park,NSW,,AU,+61 2 8869 3000,https://www.thegoodguys.com.au/marsden-park,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,The Good Guys,Q7737217
+678,total_tools_au,Total Tools Marsden Park,,Marsden Park,New South Wales,,AU,+61 2 8610 8910,https://www.totaltools.com.au/storelocator/marsden-park,Mo-We 07:00-17:30; Th 07:00-19:00; Fr 07:00-17:30; Sa 08:00-16:00; Su 09:00-16:00,Total Tools,Q116779059
 105,ultra_tune_au,Ultra Tune Marsden Park,,MARSDEN PARK,NSW,,AU,+61 2 8856 1814,https://www.ultratune.com.au/store/ultra-tune-marsden-park,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Ultra Tune,Q29025649
 ,visa,,,MARSDEN PARK,NSW,,AU,,,,,
 ,visa,,,MARSDEN PARK,NSW,,AU,,,,,
@@ -54,6 +62,7 @@ https://www.thegoodguys.com.au/marsden-park,the_good_guys_au,The Good Guys Marsd
 ,visa,,,MARSDEN PARK,NSW,,AU,,,,,
 ,visa,,,MARSDEN PARK,NSW,,AU,,,,,
 ,visa,,,BERKSHIRE PARK,NSW,,AU,,,,,
+,visa,,,RIVERSTONE,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,RIVERSTONE,NSW,,AU,,,,,
 ,visa,,,RIVERSTONE,NSW,,AU,,,,,
 ,visa,,,RIVERSTONE,NSW,,AU,,,,,

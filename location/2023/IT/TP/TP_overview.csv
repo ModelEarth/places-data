@@ -1,6 +1,7 @@
 City,Place Name,Zipcode,Name
 Marsala,arcaplanet_it,,unknown,Arcaplanet
 Castelvetrano,arcaplanet_it,,unknown,Arcaplanet
+Bassano Del Grappa,avis,,unknown,Avis Italy Bassano Del Grappa
 unknown,conad_it,VIA CAVALLOTTI 35/37 91017 PANTELLERIA,unknown,Conad City
 unknown,conad_it,Via Val di Noto 58 91026 MAZARA DEL VALLO,unknown,Conad
 unknown,conad_it,VIA BESSARIONE 196 91026 MAZARA DEL VALLO,unknown,Conad Superstore
@@ -51,6 +52,8 @@ unknown,conad_it,VIA ORTIGIA 27 91015 CUSTONACI,unknown,Conad
 unknown,conad_it,Via Francesco Crispi 77D 91014 CASTELLAMMARE DEL GOLFO,unknown,Conad
 unknown,conad_it,Via Duchessa snc 91014 CASTELLAMMARE DEL GOLFO,unknown,Conad City
 unknown,conad_it,Strada Provinciale 16 snc 91010 SAN VITO LO CAPO,unknown,Conad
+Marsala,dan_john,,unknown,DAN JOHN MARSALA
+Trapani,deichmann,,unknown,DEICHMANN negozio Trapani Piazza Martiri D'Ungheria 22
 Marsala,gamestop_it,,unknown,MARSALA
 Trapani,gamestop_it,,unknown,TRAPANI
 Mazara Del Vallo,gamestop_it,,unknown,MAZARA DEL VALLO
@@ -85,6 +88,7 @@ PARTANNA,q8_italia,,unknown,Q8
 CAMP.DI MAZARA,q8_italia,,unknown,Q8
 MISILISCEMI,q8_italia,,unknown,Q8
 unknown,skoda,,unknown,AUTO SERVICE TRAPANI S.R.L.
+Bassano del Grappa,tigota_it,,unknown,Tigotà
 ALCAMO,visa,,unknown,unknown
 CASA SANTA - ERICE,visa,,unknown,unknown
 MAZARA DEL VALLO,visa,,unknown,unknown
@@ -134,5 +138,19 @@ CASTELLAMMARE DEL GOLFO,visa,,unknown,unknown
 CASTELLAMMARE GOLFO,visa,,unknown,unknown
 CASTELLUZZO,visa,,unknown,unknown
 SAN VITO LO CAPO,visa,,unknown,unknown
+Trapani,western_union,,unknown,GRIMON CAFE DI MONACO DOMENICO AND C SOC
+Pantelleria,western_union,,unknown,ZAGARIA NICOLA FRANCESCO MARIA
+Castelvetrano,western_union,,unknown,VIVONA MARIA SERENA
+Partanna,western_union,,unknown,DI STEFANO GIANCARLO
+Santa Ninfa,western_union,,unknown,BIANCO IVANA
+Alcamo,western_union,,unknown,GABELLONE TATIANA
+Salemi,western_union,,unknown,LA NUOVA POSTA DI CARADONNA FRANCESCO
+Mazara Del Vallo,western_union,,unknown,SOCIETA IMPRENDITORIALE MARKETING SOCIET
+Gibellina,western_union,,unknown,BONANNO VITO
+Marsala,western_union,,unknown,PELLEGRINO ANTONELLA
+Castellammare Del Golfo,western_union,,unknown,RIINA ADRIANA
+Erice,western_union,,unknown,CLEMENTE VITO SALVATORE
+Custonaci,western_union,,unknown,PACE SALVATORE
+Paceco,western_union,,unknown,MARANZANO GIUSEPPE
 Trapani,yves_rocher_it,,unknown,Yves Rocher Italia
 Marsala,yves_rocher_it,,unknown,Yves Rocher Italia

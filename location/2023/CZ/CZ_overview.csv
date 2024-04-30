@@ -47,232 +47,232 @@ UNKNOWN,adidas,Ostrava,1
 UNKNOWN,adidas,Prague,2
 UNKNOWN,adidas,Hate,1
 UNKNOWN,alamo,Prague,2
-PRAHA,alstom,Praha 1,1
-LIBERECKY,alstom,Okres Ceska Lipa,1
-PRAHA,asics_eu,Praha 8,1
-OLOMOUCKY,audi,"Olomouc, Holice",1
-PRAHA,audi,Praha 5,1
-KRALOVEHRADECKY,audi,Hradec Králové,2
+209,alstom,Praha 1,1
+513,alstom,Okres Ceska Lipa,1
+209,asics_eu,Praha 8,1
+712,audi,"Olomouc, Holice",1
+209,audi,Praha 5,1
+52,audi,Hradec Králové,2
 UNKNOWN,audi,Ostrava - Hrabová,1
-OLOMOUCKY,audi,Olomouc,2
-MORAVSKOSLEZSKY,audi,Ostrava - Poruba,1
-PRAHA,audi,Praha 8,1
-PLZENSKY,audi,Plzeň,2
-PRAHA,audi,Praha 6,1
-CENTRALBOHEMIA,audi,Praha - Čestlice,1
-SOUTHMORAVIAN,audi,Brno,2
-SOUTHMORAVIAN,audi,Kyjov,1
-SOUTHMORAVIAN,audi,Hodonín,1
-ZLIN,audi,Zlín-Želechovice nad Dřevnicí,1
-JIHOCESKY,audi,České Budějovice,1
-ZLIN,audi,Zlín - Příluky,1
-ZLIN,audi,Uherské Hradište,1
-CENTRALBOHEMIA,audi,Praha 6,1
-CENTRALBOHEMIA,audi,Poděbrady,1
-PARDUBICKY,audi,Pardubice,1
-LIBERECKY,audi,Liberec - Vratislavice nad Nisou,1
-USTECKY,audi,Teplice,1
-PRAHA,audi,Praha 9,2
-PRAHA,audi,Praha 10-Štěrboholy,1
-MORAVSKOSLEZSKY,audi,Ostrava-Moravská Ostrava,1
-SOUTHMORAVIAN,audi,Slavkov u Brna,1
-CENTRALBOHEMIA,audi,Kladno IV,1
-PRAHA,audi,Praha 3,1
-CENTRALBOHEMIA,audi,Praha 4 - Kunratice,1
-MORAVSKOSLEZSKY,audi,Opava - Jaktař,1
-KARLOVARSKY,audi,Karlovy Vary,1
-PRAGUE6,avis,Prague,1
-OSTRAVA,avis,Ostrava,2
-PRAHACITYCENTER,avis,Prague,1
-NHOLOMOUCCONGRESSHOTEL,avis,Olomouc,1
-BRNO,avis,Brno,1
-HLAVNÍMĚSTOPRAHA,billa,Praha 8 - Oc Krakov,1
-STŘEDOČESKÝKRAJ,billa,Dobřichovice Lety,1
-KRÁLOVEHRADECKÝKRAJ,billa,Hořice,1
-HLAVNÍMĚSTOPRAHA,billa,Praha Kunratice,1
-HLAVNÍMĚSTOPRAHA,billa,Praha Kbely,1
-STŘEDOČESKÝKRAJ,billa,Mladá Boleslav,3
-JIHOMORAVSKÝKRAJ,billa,Znojmo,2
-PARDUBICKÝKRAJ,billa,Pardubice,2
-PLZEŇSKÝKRAJ,billa,Nepomuk,1
-STŘEDOČESKÝKRAJ,billa,Stará Boleslav,1
-PLZEŇSKÝKRAJ,billa,Strašice,1
-STŘEDOČESKÝKRAJ,billa,Čestlice,1
-ZLÍNSKÝKRAJ,billa,Zlín,4
-ZLÍNSKÝKRAJ,billa,Otrokovice,2
-JIHOČESKÝKRAJ,billa,Týn Nad Vltavou,2
-PLZEŇSKÝKRAJ,billa,Zbiroh,1
-JIHOMORAVSKÝKRAJ,billa,Brno,15
-STŘEDOČESKÝKRAJ,billa,Velká Dobrá,1
-STŘEDOČESKÝKRAJ,billa,Stehelčeves,1
-PLZEŇSKÝKRAJ,billa,Stříbro,1
-ZLÍNSKÝKRAJ,billa,Bojkovice,1
-MORAVSKOSLEZSKÝKRAJ,billa,Město Albrechtice,1
-JIHOČESKÝKRAJ,billa,Hluboká Nad Vltavou,1
-ÚSTECKÝKRAJ,billa,Rumburk,1
-STŘEDOČESKÝKRAJ,billa,Dolní Břežany,1
-OLOMOUCKÝKRAJ,billa,Lipník Nad Bečvou,1
-STŘEDOČESKÝKRAJ,billa,Nové Strašecí,1
-MORAVSKOSLEZSKÝKRAJ,billa,Fulnek,1
-PARDUBICKÝKRAJ,billa,Polička,1
-MORAVSKOSLEZSKÝKRAJ,billa,Ostrava,3
-PLZEŇSKÝKRAJ,billa,Plzeň,5
-JIHOČESKÝKRAJ,billa,Jindřichův Hradec,1
-STŘEDOČESKÝKRAJ,billa,Dobřejovice,1
-MORAVSKOSLEZSKÝKRAJ,billa,Jablunkov,1
-STŘEDOČESKÝKRAJ,billa,Beroun,2
-ÚSTECKÝKRAJ,billa,Děčín,2
-LIBERECKÝKRAJ,billa,Tanvald,1
-JIHOČESKÝKRAJ,billa,Tábor,2
-JIHOČESKÝKRAJ,billa,České Budějovice,6
-KARLOVARSKÝKRAJ,billa,Karlovy Vary,2
-KRAJVYSOČINA,billa,Moravské Budějovice,1
-KRAJVYSOČINA,billa,Pelhřimov,1
-JIHOMORAVSKÝKRAJ,billa,Veselí Nad Moravou,1
-KRAJVYSOČINA,billa,Nové Město Na Moravě,1
-ZLÍNSKÝKRAJ,billa,Holešov,1
-HLAVNÍMĚSTOPRAHA,billa,Praha 8 Metro,1
-HLAVNÍMĚSTOPRAHA,billa,Praha 4,4
-ÚSTECKÝKRAJ,billa,Chomutov,1
-JIHOČESKÝKRAJ,billa,Strakonice,2
-HLAVNÍMĚSTOPRAHA,billa,Praha-Březiněves,1
-MORAVSKOSLEZSKÝKRAJ,billa,Frýdek Místek,2
-STŘEDOČESKÝKRAJ,billa,Kamenice,1
-KRÁLOVEHRADECKÝKRAJ,billa,Hradec Kralove,1
-OLOMOUCKÝKRAJ,billa,Olomouc,5
-ÚSTECKÝKRAJ,billa,Teplice Obi,1
-ÚSTECKÝKRAJ,billa,Děčín Pivovar,1
-OLOMOUCKÝKRAJ,billa,Přerov,2
-HLAVNÍMĚSTOPRAHA,billa,Praha Quadrio,1
-STŘEDOČESKÝKRAJ,billa,Mnisek Pod Brdy,1
-JIHOMORAVSKÝKRAJ,billa,Slavkov U Brna,1
-HLAVNÍMĚSTOPRAHA,billa,Dolní Chabry,1
-JIHOMORAVSKÝKRAJ,billa,Brno Minoritska,1
-KRÁLOVEHRADECKÝKRAJ,billa,Hradec Králové,1
-STŘEDOČESKÝKRAJ,billa,Jílové U Prahy,1
-STŘEDOČESKÝKRAJ,billa,Sestajovice,1
-HLAVNÍMĚSTOPRAHA,billa,Praha Komořany,1
-HLAVNÍMĚSTOPRAHA,billa,Praha Karlín,1
-LIBERECKÝKRAJ,billa,Česká Lípa,1
-STŘEDOČESKÝKRAJ,billa,Český Brod,1
-HLAVNÍMĚSTOPRAHA,billa,Uhříněves,1
-STŘEDOČESKÝKRAJ,billa,Kolin,1
-STŘEDOČESKÝKRAJ,billa,Mělník,1
-STŘEDOČESKÝKRAJ,billa,Úvaly,1
-HLAVNÍMĚSTOPRAHA,billa,Praha Blox,1
-HLAVNÍMĚSTOPRAHA,billa,Praha Vinoř,1
-ÚSTECKÝKRAJ,billa,Ústí Nad Labem,4
-JIHOMORAVSKÝKRAJ,billa,Brno Kavkaz,1
-JIHOMORAVSKÝKRAJ,billa,Kuřim,1
-STŘEDOČESKÝKRAJ,billa,Vestec,1
-JIHOČESKÝKRAJ,billa,Písek,1
-HLAVNÍMĚSTOPRAHA,billa,Praha Radlicka,1
-STŘEDOČESKÝKRAJ,billa,Poděbrady,1
-STŘEDOČESKÝKRAJ,billa,Stránčice,1
-STŘEDOČESKÝKRAJ,billa,Milovice,1
-KRAJVYSOČINA,billa,Světlá  Nad Sázavou,1
-HLAVNÍMĚSTOPRAHA,billa,Praha 9,4
-STŘEDOČESKÝKRAJ,billa,Jesenice,1
-ZLÍNSKÝKRAJ,billa,Valašské Meziříčí,1
-STŘEDOČESKÝKRAJ,billa,Chyne,1
-KARLOVARSKÝKRAJ,billa,Mariánské Lázně,1
-STŘEDOČESKÝKRAJ,billa,Dobříš,1
-JIHOČESKÝKRAJ,billa,Dacice,1
-KRAJVYSOČINA,billa,Velké Meziříčí,1
-KRÁLOVEHRADECKÝKRAJ,billa,Rychnov Nad Kněžnou,1
-PARDUBICKÝKRAJ,billa,Česká Třebová,1
-PARDUBICKÝKRAJ,billa,Litomyšl,1
-KRÁLOVEHRADECKÝKRAJ,billa,Dvůr Králové Nad Labem,1
-PARDUBICKÝKRAJ,billa,Chrudim,1
-JIHOMORAVSKÝKRAJ,billa,Břeclav,1
-ZLÍNSKÝKRAJ,billa,Uherské Hradiště,1
-JIHOMORAVSKÝKRAJ,billa,Rajhrad,1
-JIHOMORAVSKÝKRAJ,billa,Blansko,1
-OLOMOUCKÝKRAJ,billa,Prostějov,2
-JIHOMORAVSKÝKRAJ,billa,Mikulov,1
-PARDUBICKÝKRAJ,billa,Moravská Třebová,1
-MORAVSKOSLEZSKÝKRAJ,billa,Český Těšín,1
-MORAVSKOSLEZSKÝKRAJ,billa,Orlová,1
-OLOMOUCKÝKRAJ,billa,Jeseník,1
-OLOMOUCKÝKRAJ,billa,Hranice,1
-MORAVSKOSLEZSKÝKRAJ,billa,Havířov,1
-MORAVSKOSLEZSKÝKRAJ,billa,Bruntál,1
-MORAVSKOSLEZSKÝKRAJ,billa,Frýdlant Nad Ostravicí,1
-OLOMOUCKÝKRAJ,billa,Litovel,1
-OLOMOUCKÝKRAJ,billa,Šumperk,1
-ZLÍNSKÝKRAJ,billa,Rožnov Pod Radhoštěm,1
-MORAVSKOSLEZSKÝKRAJ,billa,Ostrava Dubina,1
-OLOMOUCKÝKRAJ,billa,Zábřeh Na Moravě,1
-MORAVSKOSLEZSKÝKRAJ,billa,Hlučín,1
-ÚSTECKÝKRAJ,billa,Vejprty,1
-STŘEDOČESKÝKRAJ,billa,Kolín,3
-HLAVNÍMĚSTOPRAHA,billa,Praha 6,5
-HLAVNÍMĚSTOPRAHA,billa,Praha 6 Sarka,1
-HLAVNÍMĚSTOPRAHA,billa,Praha 8,1
-HLAVNÍMĚSTOPRAHA,billa,Praha 7,3
-HLAVNÍMĚSTOPRAHA,billa,Praha 5,3
-HLAVNÍMĚSTOPRAHA,billa,Praha 10,3
-HLAVNÍMĚSTOPRAHA,billa,Praha 2,3
-HLAVNÍMĚSTOPRAHA,billa,Praha Dedina,1
-KARLOVARSKÝKRAJ,billa,Sokolov,1
-STŘEDOČESKÝKRAJ,billa,Říčany U Prahy,1
-HLAVNÍMĚSTOPRAHA,billa,Praha 15,1
-HLAVNÍMĚSTOPRAHA,billa,Praha 12,1
-HLAVNÍMĚSTOPRAHA,billa,Praha 1,2
-STŘEDOČESKÝKRAJ,billa,Hořovice,1
-STŘEDOČESKÝKRAJ,billa,Kladno,3
-STŘEDOČESKÝKRAJ,billa,Slaný,1
-LIBERECKÝKRAJ,billa,Jablonec Nad Nisou,1
-ÚSTECKÝKRAJ,billa,Teplice,1
-ÚSTECKÝKRAJ,billa,Varnsdorf,1
-LIBERECKÝKRAJ,billa,Liberec,3
-ÚSTECKÝKRAJ,billa,Litvinov,1
-STŘEDOČESKÝKRAJ,billa,Čelákovice,1
-ÚSTECKÝKRAJ,billa,Louny,1
-ÚSTECKÝKRAJ,billa,Roudnice Nad Labem,1
-PLZEŇSKÝKRAJ,billa,Nýřany,1
-PLZEŇSKÝKRAJ,billa,Rokycany,1
-STŘEDOČESKÝKRAJ,billa,Příbram,2
-JIHOČESKÝKRAJ,billa,Milevsko,1
-STŘEDOČESKÝKRAJ,billa,Benešov,1
-PLZEŇSKÝKRAJ,billa,Tachov,1
-KRAJVYSOČINA,billa,Havlíčkův Brod,1
-KRAJVYSOČINA,billa,Třebíč - Týn,1
-KRAJVYSOČINA,billa,Humpolec,1
-KRAJVYSOČINA,billa,Jihlava,1
-KRÁLOVEHRADECKÝKRAJ,billa,Trutnov,1
-LIBERECKÝKRAJ,billa,Turnov,1
-KRÁLOVEHRADECKÝKRAJ,billa,Vrchlabí,1
-HLAVNÍMĚSTOPRAHA,billa,Praha 3,1
-STŘEDOČESKÝKRAJ,billa,Kutná Hora,1
-STŘEDOČESKÝKRAJ,billa,Benátky Nad Jizerou,1
-ÚSTECKÝKRAJ,billa,Lovosice,1
-STŘEDOČESKÝKRAJ,billa,Sedlčany,1
-STŘEDOČESKÝKRAJ,billa,Rakovník,1
-KARLOVARSKÝKRAJ,billa,Aš,1
-KRÁLOVEHRADECKÝKRAJ,billa,Týniště Nad Orlicí,1
-STŘEDOČESKÝKRAJ,billa,Čáslav,1
-PARDUBICKÝKRAJ,billa,Přelouč,1
-ÚSTECKÝKRAJ,billa,Podbořany,1
-STŘEDOČESKÝKRAJ,billa,Neratovice,1
-PLZEŇSKÝKRAJ,billa,Klatovy,1
-PLZEŇSKÝKRAJ,billa,Přeštice,1
-STŘEDOČESKÝKRAJ,billa,Vlašim,1
-KARLOVARSKÝKRAJ,billa,Kraslice,1
-PARDUBICKÝKRAJ,billa,Žamberk,1
-PARDUBICKÝKRAJ,billa,Hlinsko,1
-KRÁLOVEHRADECKÝKRAJ,billa,Jičín,1
-HLAVNÍMĚSTOPRAHA,billa,Dolní Počernice,1
-KRAJVYSOČINA,billa,Ledeč Nad Sázavou,1
-MORAVSKOSLEZSKÝKRAJ,billa,Ostrava Vyskovice,1
-MORAVSKOSLEZSKÝKRAJ,billa,Opava,1
-HLAVNÍMĚSTOPRAHA,billa,Praha-Radotín,1
-JIHOČESKÝKRAJ,billa,České Budějovice - Bios,1
-ÚSTECKÝKRAJ,billa,Most,1
-STŘEDOČESKÝKRAJ,billa,Kostelec N.Č.Lesy,1
+712,audi,Olomouc,2
+80,audi,Ostrava - Poruba,1
+209,audi,Praha 8,1
+32,audi,Plzeň,2
+209,audi,Praha 6,1
+514,audi,Praha - Čestlice,1
+803,audi,Brno,2
+803,audi,Kyjov,1
+803,audi,Hodonín,1
+724,audi,Zlín-Želechovice nad Dřevnicí,1
+31,audi,České Budějovice,1
+724,audi,Zlín - Příluky,1
+724,audi,Uherské Hradište,1
+514,audi,Praha 6,1
+514,audi,Poděbrady,1
+532,audi,Pardubice,1
+513,audi,Liberec - Vratislavice nad Nisou,1
+802,audi,Teplice,1
+209,audi,Praha 9,2
+209,audi,Praha 10-Štěrboholy,1
+80,audi,Ostrava-Moravská Ostrava,1
+803,audi,Slavkov u Brna,1
+514,audi,Kladno IV,1
+209,audi,Praha 3,1
+514,audi,Praha 4 - Kunratice,1
+80,audi,Opava - Jaktař,1
+412,audi,Karlovy Vary,1
+532,avis,Prague,1
+806,avis,Ostrava,2
+315,avis,Prague,1
+712,avis,Olomouc,1
+642,avis,Brno,1
+10,billa,Praha 8 - Oc Krakov,1
+20,billa,Dobřichovice Lety,1
+52,billa,Hořice,1
+10,billa,Praha Kunratice,1
+10,billa,Praha Kbely,1
+20,billa,Mladá Boleslav,3
+64,billa,Znojmo,2
+53,billa,Pardubice,2
+32,billa,Nepomuk,1
+20,billa,Stará Boleslav,1
+32,billa,Strašice,1
+20,billa,Čestlice,1
+72,billa,Zlín,4
+72,billa,Otrokovice,2
+31,billa,Týn Nad Vltavou,2
+32,billa,Zbiroh,1
+64,billa,Brno,15
+20,billa,Velká Dobrá,1
+20,billa,Stehelčeves,1
+32,billa,Stříbro,1
+72,billa,Bojkovice,1
+80,billa,Město Albrechtice,1
+31,billa,Hluboká Nad Vltavou,1
+42,billa,Rumburk,1
+20,billa,Dolní Břežany,1
+71,billa,Lipník Nad Bečvou,1
+20,billa,Nové Strašecí,1
+80,billa,Fulnek,1
+53,billa,Polička,1
+80,billa,Ostrava,3
+32,billa,Plzeň,5
+31,billa,Jindřichův Hradec,1
+20,billa,Dobřejovice,1
+80,billa,Jablunkov,1
+20,billa,Beroun,2
+42,billa,Děčín,2
+51,billa,Tanvald,1
+31,billa,Tábor,2
+31,billa,České Budějovice,6
+41,billa,Karlovy Vary,2
+63,billa,Moravské Budějovice,1
+63,billa,Pelhřimov,1
+64,billa,Veselí Nad Moravou,1
+63,billa,Nové Město Na Moravě,1
+72,billa,Holešov,1
+10,billa,Praha 8 Metro,1
+10,billa,Praha 4,4
+42,billa,Chomutov,1
+31,billa,Strakonice,2
+10,billa,Praha-Březiněves,1
+80,billa,Frýdek Místek,2
+20,billa,Kamenice,1
+52,billa,Hradec Kralove,1
+71,billa,Olomouc,5
+42,billa,Teplice Obi,1
+42,billa,Děčín Pivovar,1
+71,billa,Přerov,2
+10,billa,Praha Quadrio,1
+20,billa,Mnisek Pod Brdy,1
+64,billa,Slavkov U Brna,1
+10,billa,Dolní Chabry,1
+64,billa,Brno Minoritska,1
+52,billa,Hradec Králové,1
+20,billa,Jílové U Prahy,1
+20,billa,Sestajovice,1
+10,billa,Praha Komořany,1
+10,billa,Praha Karlín,1
+51,billa,Česká Lípa,1
+20,billa,Český Brod,1
+10,billa,Uhříněves,1
+20,billa,Kolin,1
+20,billa,Mělník,1
+20,billa,Úvaly,1
+10,billa,Praha Blox,1
+10,billa,Praha Vinoř,1
+42,billa,Ústí Nad Labem,4
+64,billa,Brno Kavkaz,1
+64,billa,Kuřim,1
+20,billa,Vestec,1
+31,billa,Písek,1
+10,billa,Praha Radlicka,1
+20,billa,Poděbrady,1
+20,billa,Stránčice,1
+20,billa,Milovice,1
+63,billa,Světlá  Nad Sázavou,1
+10,billa,Praha 9,4
+20,billa,Jesenice,1
+72,billa,Valašské Meziříčí,1
+20,billa,Chyne,1
+41,billa,Mariánské Lázně,1
+20,billa,Dobříš,1
+31,billa,Dacice,1
+63,billa,Velké Meziříčí,1
+52,billa,Rychnov Nad Kněžnou,1
+53,billa,Česká Třebová,1
+53,billa,Litomyšl,1
+52,billa,Dvůr Králové Nad Labem,1
+53,billa,Chrudim,1
+64,billa,Břeclav,1
+72,billa,Uherské Hradiště,1
+64,billa,Rajhrad,1
+64,billa,Blansko,1
+71,billa,Prostějov,2
+64,billa,Mikulov,1
+53,billa,Moravská Třebová,1
+80,billa,Český Těšín,1
+80,billa,Orlová,1
+71,billa,Jeseník,1
+71,billa,Hranice,1
+80,billa,Havířov,1
+80,billa,Bruntál,1
+80,billa,Frýdlant Nad Ostravicí,1
+71,billa,Litovel,1
+71,billa,Šumperk,1
+72,billa,Rožnov Pod Radhoštěm,1
+80,billa,Ostrava Dubina,1
+71,billa,Zábřeh Na Moravě,1
+80,billa,Hlučín,1
+42,billa,Vejprty,1
+20,billa,Kolín,3
+10,billa,Praha 6,5
+10,billa,Praha 6 Sarka,1
+10,billa,Praha 8,1
+10,billa,Praha 7,3
+10,billa,Praha 5,3
+10,billa,Praha 10,3
+10,billa,Praha 2,3
+10,billa,Praha Dedina,1
+41,billa,Sokolov,1
+20,billa,Říčany U Prahy,1
+10,billa,Praha 15,1
+10,billa,Praha 12,1
+10,billa,Praha 1,2
+20,billa,Hořovice,1
+20,billa,Kladno,3
+20,billa,Slaný,1
+51,billa,Jablonec Nad Nisou,1
+42,billa,Teplice,1
+42,billa,Varnsdorf,1
+51,billa,Liberec,3
+42,billa,Litvinov,1
+20,billa,Čelákovice,1
+42,billa,Louny,1
+42,billa,Roudnice Nad Labem,1
+32,billa,Nýřany,1
+32,billa,Rokycany,1
+20,billa,Příbram,2
+31,billa,Milevsko,1
+20,billa,Benešov,1
+32,billa,Tachov,1
+63,billa,Havlíčkův Brod,1
+63,billa,Třebíč - Týn,1
+63,billa,Humpolec,1
+63,billa,Jihlava,1
+52,billa,Trutnov,1
+51,billa,Turnov,1
+52,billa,Vrchlabí,1
+10,billa,Praha 3,1
+20,billa,Kutná Hora,1
+20,billa,Benátky Nad Jizerou,1
+42,billa,Lovosice,1
+20,billa,Sedlčany,1
+20,billa,Rakovník,1
+41,billa,Aš,1
+52,billa,Týniště Nad Orlicí,1
+20,billa,Čáslav,1
+53,billa,Přelouč,1
+42,billa,Podbořany,1
+20,billa,Neratovice,1
+32,billa,Klatovy,1
+32,billa,Přeštice,1
+20,billa,Vlašim,1
+41,billa,Kraslice,1
+53,billa,Žamberk,1
+53,billa,Hlinsko,1
+52,billa,Jičín,1
+10,billa,Dolní Počernice,1
+63,billa,Ledeč Nad Sázavou,1
+80,billa,Ostrava Vyskovice,1
+80,billa,Opava,1
+10,billa,Praha-Radotín,1
+31,billa,České Budějovice - Bios,1
+42,billa,Most,1
+20,billa,Kostelec N.Č.Lesy,1
 UNKNOWN,bmw_group,Plzen,1
 UNKNOWN,bmw_group,Olomouc,1
-CZECHREPUBLIC,bmw_group,Pardubice,1
+411,bmw_group,Pardubice,1
 UNKNOWN,bmw_group,Pardubice,2
 UNKNOWN,bmw_group,Ceske Budejovice,1
 UNKNOWN,bmw_group,Brno-Slatina,1
@@ -294,41 +294,41 @@ UNKNOWN,bmw_group,Ostrava,1
 UNKNOWN,bmw_group,Usti nad Labem,1
 UNKNOWN,bmw_group,Brno,2
 UNKNOWN,bmw_group,Hradec Kralove-Brezhrad,1
-PRAGUE,botteg_aveneta,Prague,1
+532,botteg_aveneta,Prague,1
 UNKNOWN,burgerking,Prague,9
-PRAHA,burgerking,Prague,3
-KRALOVEHRADECKY,burgerking,Praha,1
+209,burgerking,Prague,3
+52,burgerking,Praha,1
 UNKNOWN,burgerking,150 00 Praha 5,1
-PRAHA,burgerking,Praha,2
+209,burgerking,Praha,2
 UNKNOWN,burgerking,Prague - Cakovice,1
 UNKNOWN,burgerking,Prague 6,1
-OLOMOUCKY,burgerking,Kladfalse,1
-MORAVSKOSLEZSKY,burgerking,Mlada Boleslav,1
-JIHOCESKY,burgerking,Příbram,1
+712,burgerking,Kladfalse,1
+80,burgerking,Mlada Boleslav,1
+31,burgerking,Příbram,1
 UNKNOWN,burgerking,Dobšice,1
-USTECKY,burgerking,Usti Nad Labem,1
-PRAHA,burgerking,Čechtice,1
-LIBERECKY,burgerking,Příšovice,1
-KARLOVARSKY,burgerking,Teplice,1
-PLZENSKY,burgerking,Plzeň,1
-PRAHA,burgerking,Plzen,1
-LIBERECKY,burgerking,Liberec,1
+802,burgerking,Usti Nad Labem,1
+209,burgerking,Čechtice,1
+513,burgerking,Příšovice,1
+412,burgerking,Teplice,1
+32,burgerking,Plzeň,1
+209,burgerking,Plzen,1
+513,burgerking,Liberec,1
 UNKNOWN,burgerking,Pilsen,1
-KRALOVEHRADECKY,burgerking,Liberec,1
-LIBERECKY,burgerking,Pardubice,1
-KRALOVEHRADECKY,burgerking,Hradec Králové,1
-VYSOCINA,burgerking,Jihlava,1
+52,burgerking,Liberec,1
+513,burgerking,Pardubice,1
+52,burgerking,Hradec Králové,1
+63,burgerking,Jihlava,1
 UNKNOWN,burgerking,Ceske Budejovice,1
-LIBERECKY,burgerking,Praha,1
-STREDOCESKY,burgerking,Brfalse,1
+513,burgerking,Praha,1
+20,burgerking,Brfalse,1
 UNKNOWN,burgerking,Brfalse,2
-MORAVSKOSLEZSKY,burgerking,Brfalse,1
-OLOMOUCKY,burgerking,Hate,1
-OLOMOUCKY,burgerking,Olomouc,1
-LIBERECKY,burgerking,Ostrava,2
+80,burgerking,Brfalse,1
+712,burgerking,Hate,1
+712,burgerking,Olomouc,1
+513,burgerking,Ostrava,2
 UNKNOWN,burgerking,Ostrava,1
-MORAVSKOSLEZSKY,burgerking,Frýdek-Místek,1
-MORAVSKOSLEZSKY,burgerking,Karviná,1
+80,burgerking,Frýdek-Místek,1
+80,burgerking,Karviná,1
 UNKNOWN,burger_king_cz,Karviná,1
 UNKNOWN,burger_king_cz,Ostrava,3
 UNKNOWN,burger_king_cz,Frýdek-Místek,1
@@ -566,11 +566,11 @@ UNKNOWN,deichmann,Jindřichův Hradec,1
 UNKNOWN,deichmann,Český Krumlov,1
 UNKNOWN,deichmann,České Budějovice,2
 UNKNOWN,deichmann,Praha,11
-KRALOVEHRADECKY,deloitte,Hradec Králové,1
-PLZENSKY,deloitte,Pilsen,1
-MORAVSKOSLEZSKY,deloitte,Ostrava,1
+52,deloitte,Hradec Králové,1
+32,deloitte,Pilsen,1
+80,deloitte,Ostrava,1
 UNKNOWN,deloitte,Prague 2,1
-SOUTHMORAVIAN,deloitte,Brno,1
+803,deloitte,Brno,1
 UNKNOWN,dm,České Budějovice,6
 UNKNOWN,dm,Plzeň,7
 UNKNOWN,dm,Kolín,1
@@ -699,66 +699,66 @@ UNKNOWN,dm,Nymburk,1
 UNKNOWN,dm,Litvínov,1
 UNKNOWN,dm,Pohořelice,1
 UNKNOWN,dm,Stehelčeves,1
-JIHOMORAVSKÝKRAJ,dr_max,Brno - Staré Brno,1
-STŘEDOČESKÝKRAJ,dr_max,Příbram VI,1
-MORAVSKOSLEZSKÝKRAJ,dr_max,Ostrava - Poruba,1
-ÚSTECKÝKRAJ,dr_max,Chomutov,1
-JIHOMORAVSKÝKRAJ,dr_max,Hodonín,1
-MORAVSKOSLEZSKÝKRAJ,dr_max,Kopřivnice,1
-OLOMOUCKÝKRAJ,dr_max,Šumperk,1
-ZLÍNSKÝKRAJ,dr_max,Valašské Meziříčí,1
-ZLÍNSKÝKRAJ,dr_max,Zlín,1
-ZLÍNSKÝKRAJ,dr_max,Uherské Hradiště,1
-JIHOČESKÝKRAJ,dr_max,Jindřichův Hradec,1
-STŘEDOČESKÝKRAJ,dr_max,Beroun,1
-VYSOČINA,dr_max,Žďár nad Sázavou,1
-KARLOVARSKÝKRAJ,dr_max,Karlovy Vary,1
-PARDUBICKÝKRAJ,dr_max,Pardubice,3
-MORAVSKOSLEZSKÝKRAJ,dr_max,Orlová,1
-HLAVNÍMĚSTOPRAHA,dr_max,Praha 2 - Vinohrady,1
-MORAVSKOSLEZSKÝKRAJ,dr_max,Frenštát pod Radhoštěm,1
-HLAVNÍMĚSTOPRAHA,dr_max,Praha 4 - Modřany,1
-PLZEŇSKÝKRAJ,dr_max,Klatovy,1
-JIHOČESKÝKRAJ,dr_max,Vimperk,1
-JIHOMORAVSKÝKRAJ,dr_max,Brno,1
-ZLÍNSKÝKRAJ,dr_max,Holešov,1
-HLAVNÍMĚSTOPRAHA,dr_max,Praha 8 - Libeň,1
-HLAVNÍMĚSTOPRAHA,dr_max,Praha 8 - Ládví,1
-LIBERECKÝKRAJ,dr_max,Turnov,1
-ÚSTECKÝKRAJ,dr_max,Ústí nad Labem,1
-ÚSTECKÝKRAJ,dr_max,Žatec,1
-MORAVSKOSLEZSKÝKRAJ,dr_max,Havířov,1
-HLAVNÍMĚSTOPRAHA,dr_max,Praha - Horní Počernice,1
-JIHOMORAVSKÝKRAJ,dr_max,Brno - Ivanovice,1
-LIBERECKÝKRAJ,dr_max,Jablonec nad Nisou,1
-PLZEŇSKÝKRAJ,dr_max,Chotíkov,1
-MORAVSKOSLEZSKÝKRAJ,dr_max,Ostrava - Zábřeh,1
-MORAVSKOSLEZSKÝKRAJ,dr_max,Bohumín,1
-JIHOMORAVSKÝKRAJ,dr_max,Brno - Zábrdovice,1
-JIHOMORAVSKÝKRAJ,dr_max,Znojmo,1
-HLAVNÍMĚSTOPRAHA,dr_max,Praha 5 - Hlubočepy,1
-MORAVSKOSLEZSKÝKRAJ,dr_max,Karviná,1
+64,dr_max,Brno - Staré Brno,1
+20,dr_max,Příbram VI,1
+80,dr_max,Ostrava - Poruba,1
+42,dr_max,Chomutov,1
+64,dr_max,Hodonín,1
+80,dr_max,Kopřivnice,1
+71,dr_max,Šumperk,1
+72,dr_max,Valašské Meziříčí,1
+72,dr_max,Zlín,1
+72,dr_max,Uherské Hradiště,1
+31,dr_max,Jindřichův Hradec,1
+20,dr_max,Beroun,1
+63,dr_max,Žďár nad Sázavou,1
+41,dr_max,Karlovy Vary,1
+53,dr_max,Pardubice,3
+80,dr_max,Orlová,1
+10,dr_max,Praha 2 - Vinohrady,1
+80,dr_max,Frenštát pod Radhoštěm,1
+10,dr_max,Praha 4 - Modřany,1
+32,dr_max,Klatovy,1
+31,dr_max,Vimperk,1
+64,dr_max,Brno,1
+72,dr_max,Holešov,1
+10,dr_max,Praha 8 - Libeň,1
+10,dr_max,Praha 8 - Ládví,1
+51,dr_max,Turnov,1
+42,dr_max,Ústí nad Labem,1
+42,dr_max,Žatec,1
+80,dr_max,Havířov,1
+10,dr_max,Praha - Horní Počernice,1
+64,dr_max,Brno - Ivanovice,1
+51,dr_max,Jablonec nad Nisou,1
+32,dr_max,Chotíkov,1
+80,dr_max,Ostrava - Zábřeh,1
+80,dr_max,Bohumín,1
+64,dr_max,Brno - Zábrdovice,1
+64,dr_max,Znojmo,1
+10,dr_max,Praha 5 - Hlubočepy,1
+80,dr_max,Karviná,1
 UNKNOWN,dr_max,unknown,18
-ÚSTECKÝKRAJ,dr_max,Lovosice,1
-KRÁLOVÉHRADECKÝKRAJ,dr_max,Nový Bydžov,1
-OLOMOUCKÝKRAJ,dr_max,Olomouc,1
-STŘEDOČESKÝKRAJ,dr_max,Mělník,1
-JIHOMORAVSKÝKRAJ,dr_max,unknown,1
+42,dr_max,Lovosice,1
+52,dr_max,Nový Bydžov,1
+71,dr_max,Olomouc,1
+20,dr_max,Mělník,1
+64,dr_max,unknown,1
 UNKNOWN,dr_max,Neratovice,1
-KARLOVARSKÝKRAJ,dr_max,Cheb,1
-HLAVNÍMĚSTOPRAHA,dr_max,Praha 12 - Modřany,1
-STŘEDOČESKÝKRAJ,dr_max,Sedlčany,1
-STŘEDOČESKÝKRAJ,dr_max,Brandýs nad Labem-Stará Boleslav,1
-OLOMOUCKÝKRAJ,dr_max,Prostějov,1
-ÚSTECKÝKRAJ,dr_max,Roudnice nad Labem,1
-ÚSTECKÝKRAJ,dr_max,Štětí,1
-HLAVNÍMĚSTOPRAHA,dr_max,Praha 6 - Vokovice,1
-JIHOMORAVSKÝKRAJ,dr_max,Brno - Brněnské Ivanovice,1
-JIHOČESKÝKRAJ,dr_max,Dačice II,1
-PARDUBICKÝKRAJ,dr_max,Žamberk,1
-HLAVNÍMĚSTOPRAHA,dr_max,Praha 4 - Krč,1
-MORAVSKOSLEZSKÝKRAJ,dr_max,Ostrava - Moravská Ostrava,1
-JIHOMORAVSKÝKRAJ,dr_max,Brno - Líšeň,1
+41,dr_max,Cheb,1
+10,dr_max,Praha 12 - Modřany,1
+20,dr_max,Sedlčany,1
+20,dr_max,Brandýs nad Labem-Stará Boleslav,1
+71,dr_max,Prostějov,1
+42,dr_max,Roudnice nad Labem,1
+42,dr_max,Štětí,1
+10,dr_max,Praha 6 - Vokovice,1
+64,dr_max,Brno - Brněnské Ivanovice,1
+31,dr_max,Dačice II,1
+53,dr_max,Žamberk,1
+10,dr_max,Praha 4 - Krč,1
+80,dr_max,Ostrava - Moravská Ostrava,1
+64,dr_max,Brno - Líšeň,1
 UNKNOWN,ecco,Ostrava,1
 UNKNOWN,ecco,Praha,10
 UNKNOWN,ecco,Ostrava-Moravská Ostrava,1
@@ -774,24 +774,24 @@ UNKNOWN,enterprise,Prague,3
 UNKNOWN,enterprise,Pilsen,1
 UNKNOWN,enterprise,Brno,1
 UNKNOWN,enterprise,Hradec Kralove,1
-SOUTHMORAVIAN,ernst_young,Brno,1
-MORAVSKOSLEZSKY,ernst_young,Ostrava,1
-PRAHA,ernst_young,Prague,1
+803,ernst_young,Brno,1
+80,ernst_young,Ostrava,1
+209,ernst_young,Prague,1
 UNKNOWN,esprit,Praha,6
 UNKNOWN,esprit,Tuchomerice,1
 UNKNOWN,esprit,Brno,1
-TSCHECHIEN,fielmann_cz,Liberec,1
-TSCHECHIEN,fielmann_cz,České Budějovice,1
-TSCHECHIEN,fielmann_cz,Brno,1
-TSCHECHIEN,fielmann_cz,Ostrava,2
-TSCHECHIEN,fielmann_cz,Praha 5,2
-TSCHECHIEN,fielmann_cz,Praha 4,2
-TSCHECHIEN,fielmann_cz,Pardubice,1
-TSCHECHIEN,fielmann_cz,Modřice,1
-TSCHECHIEN,fielmann_cz,Ústí nad Labem,1
-TSCHECHIEN,fielmann_cz,Olomouc,1
-TSCHECHIEN,fielmann_cz,Praha 1,1
-TSCHECHIEN,fielmann_cz,Praha 9,1
+411,fielmann_cz,Liberec,1
+411,fielmann_cz,České Budějovice,1
+411,fielmann_cz,Brno,1
+411,fielmann_cz,Ostrava,2
+411,fielmann_cz,Praha 5,2
+411,fielmann_cz,Praha 4,2
+411,fielmann_cz,Pardubice,1
+411,fielmann_cz,Modřice,1
+411,fielmann_cz,Ústí nad Labem,1
+411,fielmann_cz,Olomouc,1
+411,fielmann_cz,Praha 1,1
+411,fielmann_cz,Praha 9,1
 CZJC,footlocker,Brno,1
 CZ622,footlocker,Brno,1
 CZ611,footlocker,Praha,4
@@ -858,14 +858,14 @@ UNKNOWN,ford,Praha 10,1
 UNKNOWN,ford,Praha 10 - Malešice,1
 UNKNOWN,ford,Přerov,1
 UNKNOWN,gbfs,unknown,3064
-SOUTHMORAVIAN,geox,FREEPORT OUTLET,1
-KARLOVARSKY,geox,KARLOVY VARY,2
-PRAHA,geox,PRAHA,3
-PRAHA,geox,PRAHA STERBOHOLY OUTLET,1
-ZLIN,geox,ZLIN,1
+803,geox,FREEPORT OUTLET,1
+412,geox,KARLOVY VARY,2
+209,geox,PRAHA,3
+209,geox,PRAHA STERBOHOLY OUTLET,1
+724,geox,ZLIN,1
 UNKNOWN,goldsgym,Brno,1
-PRAHA,google_offices,Praha 2,1
-PRAHA,hardrock,Prague,1
+209,google_offices,Praha 2,1
+209,hardrock,Prague,1
 UNKNOWN,hilton,unknown,1
 UNKNOWN,hm,Prague,16
 UNKNOWN,hm,Brno,3
@@ -886,7 +886,7 @@ UNKNOWN,hm,Kladno,1
 UNKNOWN,hm,Prostejov,1
 UNKNOWN,hm,Přerov,1
 UNKNOWN,hm,Karlovy Vary,1
-PRAHA,hooters,Praha 1,1
+209,hooters,Praha 1,1
 05,hugo_boss,Karlovy Vary,1
 11,hugo_boss,Prague,1
 UNKNOWN,ich_tanke_strom,unknown,1
@@ -894,12 +894,12 @@ UNKNOWN,ikea,Brno-Dolní Herspice,1
 UNKNOWN,ikea,Praha 9-Cerný most,1
 UNKNOWN,ikea,Ostrava-Zábřeh,1
 UNKNOWN,ikea,Praha 5,1
-VYSOCINA,ionity,unknown,2
-CENTRALBOHEMIA,ionity,Okres Praha-Vychod,1
-SOUTHMORAVIAN,ionity,Okres Breclav,1
-CENTRALBOHEMIA,ionity,Okres Beroun,1
-USTECKY,ionity,unknown,1
-CZECHREPUBLIC,jll,Prague,1
+63,ionity,unknown,2
+514,ionity,Okres Praha-Vychod,1
+803,ionity,Okres Breclav,1
+514,ionity,Okres Beroun,1
+802,ionity,unknown,1
+411,jll,Prague,1
 UNKNOWN,jysk,Ostrov nad Ohří,1
 UNKNOWN,jysk,Brandýs nad Labem-Stará Boleslav,1
 UNKNOWN,jysk,Hradec Králové,2
@@ -996,64 +996,64 @@ UNKNOWN,jysk,Lanškroun,1
 UNKNOWN,jysk,Praha 15,1
 UNKNOWN,jysk,Liberec,1
 UNKNOWN,jysk,Bruntál,1
-SOUTHMORAVIAN,kfc_amrest,Znojmo,2
-SOUTHMORAVIAN,kfc_amrest,Ivanovice na Hané,1
-PARDUBICKY,kfc_amrest,Pardubice,2
-ZLIN,kfc_amrest,Uherské Hradiště,1
+803,kfc_amrest,Znojmo,2
+803,kfc_amrest,Ivanovice na Hané,1
+532,kfc_amrest,Pardubice,2
+724,kfc_amrest,Uherské Hradiště,1
 UNKNOWN,kfc_amrest,Příšovice,1
-PRAHA,kfc_amrest,Velká Chuchle,1
-CENTRALBOHEMIA,kfc_amrest,Příbram,1
-PRAHA,kfc_amrest,Praha,24
-CENTRALBOHEMIA,kfc_amrest,Mladá Boleslav,2
-PRAHA,kfc_amrest,Praha 5,1
-SOUTHMORAVIAN,kfc_amrest,Brno,7
-KARLOVARSKY,kfc_amrest,Karlovy Vary,1
-USTECKY,kfc_amrest,Ústí nad Labem,2
-CENTRALBOHEMIA,kfc_amrest,Velká Dobrá,1
-KRALOVEHRADECKY,kfc_amrest,Hradec Králové,3
-PLZENSKY,kfc_amrest,Plzeň,7
-JIHOCESKY,kfc_amrest,České Budějovice,3
-CENTRALBOHEMIA,kfc_amrest,Praha,9
-MORAVSKOSLEZSKY,kfc_amrest,Ostrava,6
-USTECKY,kfc_amrest,Most,1
-CENTRALBOHEMIA,kfc_amrest,Loket,1
-JIHOCESKY,kfc_amrest,Strakonice,1
-LIBERECKY,kfc_amrest,Liberec,2
-CENTRALBOHEMIA,kfc_amrest,Trhový Štěpánov,1
-CENTRALBOHEMIA,kfc_amrest,Kladno,1
-MORAVSKOSLEZSKY,kfc_amrest,Opava,2
-SOUTHMORAVIAN,kfc_amrest,Brno-Bystrc,1
-PRAHA,kfc_amrest,Praha 7,1
-CENTRALBOHEMIA,kfc_amrest,Praha 6,1
-JIHOCESKY,kfc_amrest,Tábor,1
-PRAHA,kfc_amrest,Praha 9,1
-ZLIN,kfc_amrest,Zlín,2
-OLOMOUCKY,kfc_amrest,Přerov 1 - Město,1
-VYSOCINA,kfc_amrest,Třebíč,1
-SOUTHMORAVIAN,kfc_amrest,Zálesná Zhoř,1
-CENTRALBOHEMIA,kfc_amrest,Králův Dvůr,1
-KRALOVEHRADECKY,kfc_amrest,Trutnov,1
-SOUTHMORAVIAN,kfc_amrest,Přibyslavice u Velké Bíteše,1
-USTECKY,kfc_amrest,Litoměřice,1
-OLOMOUCKY,kfc_amrest,Olomouc,3
-VYSOCINA,kfc_amrest,Jihlava,2
-USTECKY,kfc_amrest,Děčín,1
-PLZENSKY,kfc_amrest,Rokycany-Borek,1
-SOUTHMORAVIAN,kfc_amrest,Brno venkov,1
+209,kfc_amrest,Velká Chuchle,1
+514,kfc_amrest,Příbram,1
+209,kfc_amrest,Praha,24
+514,kfc_amrest,Mladá Boleslav,2
+209,kfc_amrest,Praha 5,1
+803,kfc_amrest,Brno,7
+412,kfc_amrest,Karlovy Vary,1
+802,kfc_amrest,Ústí nad Labem,2
+514,kfc_amrest,Velká Dobrá,1
+52,kfc_amrest,Hradec Králové,3
+32,kfc_amrest,Plzeň,7
+31,kfc_amrest,České Budějovice,3
+514,kfc_amrest,Praha,9
+80,kfc_amrest,Ostrava,6
+802,kfc_amrest,Most,1
+514,kfc_amrest,Loket,1
+31,kfc_amrest,Strakonice,1
+513,kfc_amrest,Liberec,2
+514,kfc_amrest,Trhový Štěpánov,1
+514,kfc_amrest,Kladno,1
+80,kfc_amrest,Opava,2
+803,kfc_amrest,Brno-Bystrc,1
+209,kfc_amrest,Praha 7,1
+514,kfc_amrest,Praha 6,1
+31,kfc_amrest,Tábor,1
+209,kfc_amrest,Praha 9,1
+724,kfc_amrest,Zlín,2
+712,kfc_amrest,Přerov 1 - Město,1
+63,kfc_amrest,Třebíč,1
+803,kfc_amrest,Zálesná Zhoř,1
+514,kfc_amrest,Králův Dvůr,1
+52,kfc_amrest,Trutnov,1
+803,kfc_amrest,Přibyslavice u Velké Bíteše,1
+802,kfc_amrest,Litoměřice,1
+712,kfc_amrest,Olomouc,3
+63,kfc_amrest,Jihlava,2
+802,kfc_amrest,Děčín,1
+32,kfc_amrest,Rokycany-Borek,1
+803,kfc_amrest,Brno venkov,1
 UNKNOWN,kfc_amrest,Liberec,1
-OLOMOUCKY,kfc_amrest,Prostějov,1
-CENTRALBOHEMIA,kfc_amrest,Kolín,1
-ZLIN,kfc_amrest,Valašské Meziříčí,1
-LIBERECKY,kfc_amrest,Jablonec nad Nisou,1
-USTECKY,kfc_amrest,Otvice,1
-USTECKY,kfc_amrest,Teplice,2
-MORAVSKOSLEZSKY,kfc_amrest,Havířov,1
+712,kfc_amrest,Prostějov,1
+514,kfc_amrest,Kolín,1
+724,kfc_amrest,Valašské Meziříčí,1
+513,kfc_amrest,Jablonec nad Nisou,1
+802,kfc_amrest,Otvice,1
+802,kfc_amrest,Teplice,2
+80,kfc_amrest,Havířov,1
 UNKNOWN,kfc_amrest,Ostrava,1
-CENTRALBOHEMIA,kfc_amrest,Benešov,1
-MORAVSKOSLEZSKY,kfc_amrest,Frýdek-Místek,1
-CENTRALBOHEMIA,kfc_amrest,"odpočívka D11, exit 50",1
-JIHOCESKY,kfc_amrest,Písek,1
-PLZENSKY,kfc_amrest,Klatovy,1
+514,kfc_amrest,Benešov,1
+80,kfc_amrest,Frýdek-Místek,1
+514,kfc_amrest,"odpočívka D11, exit 50",1
+31,kfc_amrest,Písek,1
+32,kfc_amrest,Klatovy,1
 UNKNOWN,kik,Český Krumlov,1
 UNKNOWN,kik,Trhové Sviny,1
 UNKNOWN,kik,České Budějovice,4
@@ -1237,7 +1237,7 @@ UNKNOWN,kik,Rumburk,1
 UNKNOWN,kik,Frýdlant,1
 UNKNOWN,leonidas,Prague 2,2
 UNKNOWN,leonidas,Prague,1
-PRAHA,lhw,Prague,1
+209,lhw,Prague,1
 UNKNOWN,lidl_cz,Písek,1
 UNKNOWN,lidl_cz,Sulice,1
 UNKNOWN,lidl_cz,Praha 8,2
@@ -1480,9 +1480,9 @@ UNKNOWN,man_truck_and_bus,Ostrava,1
 UNKNOWN,man_truck_and_bus,Postřižín,2
 UNKNOWN,man_truck_and_bus,Liberec,1
 UNKNOWN,man_truck_and_bus,Plzeň,1
-PRAHA,marks_and_spencer,Praha 1,1
-CENTRALBOHEMIA,marks_and_spencer,Praha 4,1
-PRAHA,marks_and_spencer,PRAGUE,1
+209,marks_and_spencer,Praha 1,1
+514,marks_and_spencer,Praha 4,1
+209,marks_and_spencer,PRAGUE,1
 UNKNOWN,marriott,Brno,1
 UNKNOWN,marriott,Plzen,1
 UNKNOWN,marriott,Prague,3
@@ -1556,29 +1556,29 @@ UNKNOWN,mcdonalds_cz,Teplice - Trnovany,1
 UNKNOWN,mcdonalds_cz,Ústí nad Labem,1
 UNKNOWN,mcdonalds_cz,Zlín,3
 UNKNOWN,mcdonalds_cz,Znojmo,1
-VYSOČINA,mercedes_benz,Jihlava,2
-ÚSTECKÝ,mercedes_benz,Ústí nad Labem,1
-MORAVSKOSLEZSKÝKRAJ,mercedes_benz,Opava,1
-MORAVSKOSLEZSKÝKRAJ,mercedes_benz,Moravská Ostrava a Přívoz,1
-STŘEDOČESKÝ,mercedes_benz,Rakovník,2
-ÚSTECKÝ,mercedes_benz,Bílina,1
-HLAVNÍMĚSTOPRAHA,mercedes_benz,Praha,3
-LIBERECKÝ,mercedes_benz,Liberec,1
-HLAVNÍMĚSTOPRAHA,mercedes_benz,Praha - Stodůlky,1
-HLAVNÍMĚSTOPRAHA,mercedes_benz,Praha - Chodov,1
-ČESKÁREPUBLIKA,mercedes_benz,Zlín - Prštné,1
-JIHOČESKÝKRAJ,mercedes_benz,České Budějovice - Litvínovice,1
-PARDUBICKÝKRAJ,mercedes_benz,Pardubice VII -Rosice,1
-KRÁLOVEHRADECKÝ,mercedes_benz,Hradec Králové,1
-JIHOMORAVSKÝKRAJ,mercedes_benz,Brno - Židenice,1
-MORAVSKOSLEZSKÝ,mercedes_benz,Ostrava - Vítkovice,1
-OLOMOUCKÝ,mercedes_benz,Olomouc,1
-JIHOMORAVSKÝKRAJ,mercedes_benz,Brno - Dolní Heršpice,1
-PARDUBICKÝ,mercedes_benz,Svitavy - Lačnov,1
-KARLOVARSKÝ,mercedes_benz,Jenišov,1
-STŘEDOČESKÝ,mercedes_benz,Zápy,1
-PLZEŇSKÝKRAJ,mercedes_benz,Plzeň,1
-PRAHA,meta,Praha 1,1
+63,mercedes_benz,Jihlava,2
+42,mercedes_benz,Ústí nad Labem,1
+80,mercedes_benz,Opava,1
+80,mercedes_benz,Moravská Ostrava a Přívoz,1
+20,mercedes_benz,Rakovník,2
+42,mercedes_benz,Bílina,1
+10,mercedes_benz,Praha,3
+513,mercedes_benz,Liberec,1
+10,mercedes_benz,Praha - Stodůlky,1
+10,mercedes_benz,Praha - Chodov,1
+511,mercedes_benz,Zlín - Prštné,1
+31,mercedes_benz,České Budějovice - Litvínovice,1
+53,mercedes_benz,Pardubice VII -Rosice,1
+52,mercedes_benz,Hradec Králové,1
+64,mercedes_benz,Brno - Židenice,1
+80,mercedes_benz,Ostrava - Vítkovice,1
+712,mercedes_benz,Olomouc,1
+64,mercedes_benz,Brno - Dolní Heršpice,1
+53,mercedes_benz,Svitavy - Lačnov,1
+41,mercedes_benz,Jenišov,1
+20,mercedes_benz,Zápy,1
+32,mercedes_benz,Plzeň,1
+209,meta,Praha 1,1
 UNKNOWN,michaelkors,Praha,2
 UNKNOWN,michaelkors,Prague,4
 UNKNOWN,mol,Dolní Bousov,1
@@ -1950,7 +1950,7 @@ UNKNOWN,newyorker,Otvice,1
 UNKNOWN,nike,Brno,1
 UNKNOWN,nike,Prague,1
 UNKNOWN,nike,Tuchomerice,1
-PRAGUE,nike,Zlicin,1
+532,nike,Zlicin,1
 UNKNOWN,obi_eu,Cheb,1
 UNKNOWN,obi_eu,Česká Lípa,1
 UNKNOWN,obi_eu,Brno,1
@@ -2079,748 +2079,748 @@ UNKNOWN,omv,Rozvadov,1
 UNKNOWN,omv,Praha 8-Prosek,1
 UNKNOWN,omv,Strakonice,1
 UNKNOWN,omv,Kopřivnice,1
-USTECKY,orlen,Plavy,1
+802,orlen,Plavy,1
 UNKNOWN,orlen,Kudowa-Zdrój,2
-PRAHA,orlen,Praha,3
-JIHOCESKY,orlen,Katovice,2
-PRAHA,orlen,Praha 4,1
-KRALOVEHRADECKY,orlen,Dvůr Králové nad Labem,1
-USTECKY,orlen,Kadaň,1
-PRAHA,orlen,Praha 9,4
-VYSOCINA,orlen,Habry,1
-SOUTHMORAVIAN,orlen,Čebín,1
-CENTRALBOHEMIA,orlen,Kolín,1
-PARDUBICKY,orlen,Lhota pod Libčany,1
-PRAHA,orlen,Praha  9 – Horní Počernice,1
+209,orlen,Praha,3
+31,orlen,Katovice,2
+209,orlen,Praha 4,1
+52,orlen,Dvůr Králové nad Labem,1
+802,orlen,Kadaň,1
+209,orlen,Praha 9,4
+63,orlen,Habry,1
+803,orlen,Čebín,1
+514,orlen,Kolín,1
+532,orlen,Lhota pod Libčany,1
+209,orlen,Praha  9 – Horní Počernice,1
 UNKNOWN,orlen,Kostelec nad Orlicí,1
-JIHOCESKY,orlen,Tábor,2
+31,orlen,Tábor,2
 UNKNOWN,orlen,Černožice nad Labem,1
-USTECKY,orlen,Česká Kamenice,1
-JIHOCESKY,orlen,Stožec,1
-PLZENSKY,orlen,Tachov,3
-JIHOCESKY,orlen,Písek,2
-PLZENSKY,orlen,Klatovy,4
-KRALOVEHRADECKY,orlen,Sadová,1
-CENTRALBOHEMIA,orlen,Mělník,1
-KRALOVEHRADECKY,orlen,Trutnov,3
-CENTRALBOHEMIA,orlen,Jesenice,1
-JIHOCESKY,orlen,České Budějovice,2
-VYSOCINA,orlen,Brtnice,1
-KRALOVEHRADECKY,orlen,Jičín,3
-VYSOCINA,orlen,Třešť,1
-JIHOCESKY,orlen,Soběslav,2
+802,orlen,Česká Kamenice,1
+31,orlen,Stožec,1
+32,orlen,Tachov,3
+31,orlen,Písek,2
+32,orlen,Klatovy,4
+52,orlen,Sadová,1
+514,orlen,Mělník,1
+52,orlen,Trutnov,3
+514,orlen,Jesenice,1
+31,orlen,České Budějovice,2
+63,orlen,Brtnice,1
+52,orlen,Jičín,3
+63,orlen,Třešť,1
+31,orlen,Soběslav,2
 UNKNOWN,orlen,Ostrava,4
-MORAVSKOSLEZSKY,orlen,Krnov,1
-USTECKY,orlen,Chomutov,4
-USTECKY,orlen,Litvínov,4
-MORAVSKOSLEZSKY,orlen,Ostrava,5
-USTECKY,orlen,Dubí,2
-ZLIN,orlen,Opava,2
-MORAVSKOSLEZSKY,orlen,Opava,4
-KARLOVARSKY,orlen,Cheb,4
-ZLIN,orlen,Holešov,3
-KARLOVARSKY,orlen,Staré Sedlo,1
-SOUTHMORAVIAN,orlen,Brno,11
-SOUTHMORAVIAN,orlen,Znojmo,2
-LIBERECKY,orlen,Liberec,2
-OLOMOUCKY,orlen,Holešov,2
+80,orlen,Krnov,1
+802,orlen,Chomutov,4
+802,orlen,Litvínov,4
+80,orlen,Ostrava,5
+802,orlen,Dubí,2
+724,orlen,Opava,2
+80,orlen,Opava,4
+412,orlen,Cheb,4
+724,orlen,Holešov,3
+412,orlen,Staré Sedlo,1
+803,orlen,Brno,11
+803,orlen,Znojmo,2
+513,orlen,Liberec,2
+712,orlen,Holešov,2
 UNKNOWN,orlen,Nový Bor,2
-SOUTHMORAVIAN,orlen,Rosice,1
-OLOMOUCKY,orlen,Mohelnice,3
-USTECKY,orlen,Teplice,2
-PARDUBICKY,orlen,Ústí nad Orlicí,1
-PARDUBICKY,orlen,Chrudim,2
-USTECKY,orlen,Ústí nad Labem,4
-USTECKY,orlen,Žatec,2
-USTECKY,orlen,Most,3
-USTECKY,orlen,Louny,1
-SOUTHMORAVIAN,orlen,Bantice,1
-OLOMOUCKY,orlen,Šumperk,2
-PARDUBICKY,orlen,Hlinsko,1
-USTECKY,orlen,Hora Svatého Šebestiána,1
-PARDUBICKY,orlen,Svitavy,1
-USTECKY,orlen,Nieprzypisane,1
-KRALOVEHRADECKY,orlen,Slaná,1
-PARDUBICKY,orlen,Polička,1
-CENTRALBOHEMIA,orlen,Čáslav,1
-OLOMOUCKY,orlen,Karviná,1
-CENTRALBOHEMIA,orlen,Miličín,2
-CENTRALBOHEMIA,orlen,Nieprzypisane,3
-JIHOCESKY,orlen,Hluboká nad Vltavou,1
+803,orlen,Rosice,1
+712,orlen,Mohelnice,3
+802,orlen,Teplice,2
+532,orlen,Ústí nad Orlicí,1
+532,orlen,Chrudim,2
+802,orlen,Ústí nad Labem,4
+802,orlen,Žatec,2
+802,orlen,Most,3
+802,orlen,Louny,1
+803,orlen,Bantice,1
+712,orlen,Šumperk,2
+532,orlen,Hlinsko,1
+802,orlen,Hora Svatého Šebestiána,1
+532,orlen,Svitavy,1
+802,orlen,Nieprzypisane,1
+52,orlen,Slaná,1
+532,orlen,Polička,1
+514,orlen,Čáslav,1
+712,orlen,Karviná,1
+514,orlen,Miličín,2
+514,orlen,Nieprzypisane,3
+31,orlen,Hluboká nad Vltavou,1
 UNKNOWN,orlen,Vsetín,1
-PLZENSKY,orlen,Kralovice,1
-KARLOVARSKY,orlen,Bochov,1
-JIHOCESKY,orlen,Milevsko,1
-CENTRALBOHEMIA,orlen,Dobřichovice,1
-KARLOVARSKY,orlen,Bečov nad Teplou,1
-LIBERECKY,orlen,Chrastava,1
-USTECKY,orlen,Bílina,2
-JIHOCESKY,orlen,Moravské Budějovice,1
-JIHOCESKY,orlen,Český Krumlov,1
-KRALOVEHRADECKY,orlen,Železný Brod,1
-MORAVSKOSLEZSKY,orlen,Rožnov pod Radhoštěm,2
-CENTRALBOHEMIA,orlen,Říčany,1
-VYSOCINA,orlen,Humpolec,2
-USTECKY,orlen,Praha 10,2
-KARLOVARSKY,orlen,Karlovy Vary,1
-CENTRALBOHEMIA,orlen,Mladá Boleslav,2
-SOUTHMORAVIAN,orlen,Telč,1
-USTECKY,orlen,Mimoň,1
-JIHOCESKY,orlen,Strakonice,2
-KARLOVARSKY,orlen,Kraslice,1
-SOUTHMORAVIAN,orlen,Stará Ves nad Ondřejnicí,1
-KRALOVEHRADECKY,orlen,Jaroměř,1
-ZLIN,orlen,Kroměříž,1
-VYSOCINA,orlen,Kostelec nad Orlicí,1
-ZLIN,orlen,Fulnek,1
-PLZENSKY,orlen,Nieprzypisane,2
-KRALOVEHRADECKY,orlen,Nieprzypisane,2
-PLZENSKY,orlen,Frýdlant nad Ostravicí,1
-VYSOCINA,orlen,Třebíč,1
+32,orlen,Kralovice,1
+412,orlen,Bochov,1
+31,orlen,Milevsko,1
+514,orlen,Dobřichovice,1
+412,orlen,Bečov nad Teplou,1
+513,orlen,Chrastava,1
+802,orlen,Bílina,2
+31,orlen,Moravské Budějovice,1
+31,orlen,Český Krumlov,1
+52,orlen,Železný Brod,1
+80,orlen,Rožnov pod Radhoštěm,2
+514,orlen,Říčany,1
+63,orlen,Humpolec,2
+802,orlen,Praha 10,2
+412,orlen,Karlovy Vary,1
+514,orlen,Mladá Boleslav,2
+803,orlen,Telč,1
+802,orlen,Mimoň,1
+31,orlen,Strakonice,2
+412,orlen,Kraslice,1
+803,orlen,Stará Ves nad Ondřejnicí,1
+52,orlen,Jaroměř,1
+724,orlen,Kroměříž,1
+63,orlen,Kostelec nad Orlicí,1
+724,orlen,Fulnek,1
+32,orlen,Nieprzypisane,2
+52,orlen,Nieprzypisane,2
+32,orlen,Frýdlant nad Ostravicí,1
+63,orlen,Třebíč,1
 UNKNOWN,orlen,Pardubice,1
-USTECKY,orlen,Neratovice,1
-CENTRALBOHEMIA,orlen,Nymburk,1
-JIHOCESKY,orlen,Nieprzypisane,1
-JIHOCESKY,orlen,Vodňany,1
-CENTRALBOHEMIA,orlen,Louny,1
-OLOMOUCKY,orlen,Prostějov,1
-USTECKY,orlen,Roudnice nad Labem,1
-CENTRALBOHEMIA,orlen,Praha 9,3
-PRAHA,orlen,Bystřice,1
-PLZENSKY,orlen,Plzeň,6
-VYSOCINA,orlen,Dačice,1
-CENTRALBOHEMIA,orlen,Velká Dobrá,2
-JIHOCESKY,orlen,Stříbro,1
-PARDUBICKY,orlen,Frýdlant,1
-ZLIN,orlen,Uničov,1
+802,orlen,Neratovice,1
+514,orlen,Nymburk,1
+31,orlen,Nieprzypisane,1
+31,orlen,Vodňany,1
+514,orlen,Louny,1
+712,orlen,Prostějov,1
+802,orlen,Roudnice nad Labem,1
+514,orlen,Praha 9,3
+209,orlen,Bystřice,1
+32,orlen,Plzeň,6
+63,orlen,Dačice,1
+514,orlen,Velká Dobrá,2
+31,orlen,Stříbro,1
+532,orlen,Frýdlant,1
+724,orlen,Uničov,1
 UNKNOWN,orlen,Doksy,1
-MORAVSKOSLEZSKY,orlen,Olomouc,1
+80,orlen,Olomouc,1
 UNKNOWN,orlen,Krásná Lípa,1
-CENTRALBOHEMIA,orlen,Slaný,1
-OLOMOUCKY,orlen,Zlín,2
-PLZENSKY,orlen,Lnáře,1
-MORAVSKOSLEZSKY,orlen,Valašské Meziříčí,1
-KRALOVEHRADECKY,orlen,Nové Město nad Metují,1
-PRAHA,orlen,Praha 6,1
-PARDUBICKY,orlen,Rychnov nad Kněžnou,1
-LIBERECKY,orlen,Česká Lípa,1
-CENTRALBOHEMIA,orlen,Velvary,1
-JIHOCESKY,orlen,Vyšší Brod,1
-OLOMOUCKY,orlen,Valašské Klobouky,1
-JIHOCESKY,orlen,Frymburk,1
-PARDUBICKY,orlen,Osice,1
-SOUTHMORAVIAN,orlen,Boskovice,1
-JIHOCESKY,orlen,Velká nad Veličkou,1
-CENTRALBOHEMIA,orlen,Praha 6,2
-PLZENSKY,orlen,Dobřany,1
-SOUTHMORAVIAN,orlen,Rousínov,1
-SOUTHMORAVIAN,orlen,Mikulov,1
-PRAHA,orlen,Nieprzypisane,2
-SOUTHMORAVIAN,orlen,Hrušovany nad Jevišovkou,1
-PRAHA,orlen,Panenský Týnec,1
-PRAHA,orlen,Drahelčice,1
-OLOMOUCKY,orlen,Ostrava,2
-USTECKY,orlen,Úštěk,1
-MORAVSKOSLEZSKY,orlen,Česká Ves,1
-PLZENSKY,orlen,Volary,1
-CENTRALBOHEMIA,orlen,Přerov,1
-USTECKY,orlen,Jablonné v Podještědí,1
-CENTRALBOHEMIA,orlen,Kralupy nad Vltavou,1
-ZLIN,orlen,Valtice,1
-PLZENSKY,orlen,Domažlice,1
-PLZENSKY,orlen,Blovice,1
-PLZENSKY,orlen,Horažďovice,1
-JIHOCESKY,orlen,Vimperk,1
-KRALOVEHRADECKY,orlen,Turnov,1
-CENTRALBOHEMIA,orlen,Zruč nad Sázavou,1
-SOUTHMORAVIAN,orlen,Břeclav,1
-CENTRALBOHEMIA,orlen,Čelákovice,1
-PLZENSKY,orlen,Klenčí pod Čerchovem,1
+514,orlen,Slaný,1
+712,orlen,Zlín,2
+32,orlen,Lnáře,1
+80,orlen,Valašské Meziříčí,1
+52,orlen,Nové Město nad Metují,1
+209,orlen,Praha 6,1
+532,orlen,Rychnov nad Kněžnou,1
+513,orlen,Česká Lípa,1
+514,orlen,Velvary,1
+31,orlen,Vyšší Brod,1
+712,orlen,Valašské Klobouky,1
+31,orlen,Frymburk,1
+532,orlen,Osice,1
+803,orlen,Boskovice,1
+31,orlen,Velká nad Veličkou,1
+514,orlen,Praha 6,2
+32,orlen,Dobřany,1
+803,orlen,Rousínov,1
+803,orlen,Mikulov,1
+209,orlen,Nieprzypisane,2
+803,orlen,Hrušovany nad Jevišovkou,1
+209,orlen,Panenský Týnec,1
+209,orlen,Drahelčice,1
+712,orlen,Ostrava,2
+802,orlen,Úštěk,1
+80,orlen,Česká Ves,1
+32,orlen,Volary,1
+514,orlen,Přerov,1
+802,orlen,Jablonné v Podještědí,1
+514,orlen,Kralupy nad Vltavou,1
+724,orlen,Valtice,1
+32,orlen,Domažlice,1
+32,orlen,Blovice,1
+32,orlen,Horažďovice,1
+31,orlen,Vimperk,1
+52,orlen,Turnov,1
+514,orlen,Zruč nad Sázavou,1
+803,orlen,Břeclav,1
+514,orlen,Čelákovice,1
+32,orlen,Klenčí pod Čerchovem,1
 UNKNOWN,orlen,Kojetín,1
-LIBERECKY,orlen,Chlumec nad Cidlinou,1
-PARDUBICKY,orlen,Velká Bíteš,1
-SOUTHMORAVIAN,orlen,Bavory,1
-PLZENSKY,orlen,Sušice,1
-CENTRALBOHEMIA,orlen,Benešov,1
-PLZENSKY,orlen,Přeštice,1
-LIBERECKY,orlen,Štětí,1
-SOUTHMORAVIAN,orlen,Tišnov,1
-PLZENSKY,orlen,Železná Ruda,1
-MORAVSKOSLEZSKY,orlen,Velké Losiny,1
-CENTRALBOHEMIA,orlen,Příbram,2
-PLZENSKY,orlen,Rokycany,1
-KRALOVEHRADECKY,orlen,Česká Skalice,1
-VYSOCINA,orlen,Týniště nad Orlicí,1
-ZLIN,orlen,Krnov,1
-LIBERECKY,orlen,Mělník,1
-PARDUBICKY,orlen,Náchod,1
-USTECKY,orlen,Kostelec nad Černými lesy,1
+513,orlen,Chlumec nad Cidlinou,1
+532,orlen,Velká Bíteš,1
+803,orlen,Bavory,1
+32,orlen,Sušice,1
+514,orlen,Benešov,1
+32,orlen,Přeštice,1
+513,orlen,Štětí,1
+803,orlen,Tišnov,1
+32,orlen,Železná Ruda,1
+80,orlen,Velké Losiny,1
+514,orlen,Příbram,2
+32,orlen,Rokycany,1
+52,orlen,Česká Skalice,1
+63,orlen,Týniště nad Orlicí,1
+724,orlen,Krnov,1
+513,orlen,Mělník,1
+532,orlen,Náchod,1
+802,orlen,Kostelec nad Černými lesy,1
 UNKNOWN,orlen,Studénka,1
-PLZENSKY,orlen,Třemošná,1
-JIHOCESKY,orlen,Suchdol nad Lužnicí,1
-CENTRALBOHEMIA,orlen,Smečno,1
-JIHOCESKY,orlen,Trhové Sviny,1
-KRALOVEHRADECKY,orlen,Nový Bydžov,1
-CENTRALBOHEMIA,orlen,Plzeň,1
-KRALOVEHRADECKY,orlen,Harrachov,1
-USTECKY,orlen,Rakovník,2
-VYSOCINA,orlen,Žamberk,1
-MORAVSKOSLEZSKY,orlen,Vrbno pod Pradědem,1
-CENTRALBOHEMIA,orlen,Český Brod,1
-ZLIN,orlen,Frýdlant nad Ostravicí,1
-CENTRALBOHEMIA,orlen,Nové Strašecí,1
+32,orlen,Třemošná,1
+31,orlen,Suchdol nad Lužnicí,1
+514,orlen,Smečno,1
+31,orlen,Trhové Sviny,1
+52,orlen,Nový Bydžov,1
+514,orlen,Plzeň,1
+52,orlen,Harrachov,1
+802,orlen,Rakovník,2
+63,orlen,Žamberk,1
+80,orlen,Vrbno pod Pradědem,1
+514,orlen,Český Brod,1
+724,orlen,Frýdlant nad Ostravicí,1
+514,orlen,Nové Strašecí,1
 UNKNOWN,orlen,Olomouc,1
-JIHOCESKY,orlen,Třeboň,1
-KARLOVARSKY,orlen,Toužim,1
-CENTRALBOHEMIA,orlen,Dobříš,1
-JIHOCESKY,orlen,Hradec nad Svitavou,1
-KRALOVEHRADECKY,orlen,Přelouč,1
-CENTRALBOHEMIA,orlen,Úvaly,1
-SOUTHMORAVIAN,orlen,Blansko,1
-SOUTHMORAVIAN,orlen,Starovičky,1
-VYSOCINA,orlen,Pardubice,1
-PARDUBICKY,orlen,Třebechovice pod Orebem,1
-JIHOCESKY,orlen,Nová Bystřice,1
-SOUTHMORAVIAN,orlen,Nieprzypisane,1
-USTECKY,orlen,Jirkov,1
-PLZENSKY,orlen,Orlík nad Vltavou,1
+31,orlen,Třeboň,1
+412,orlen,Toužim,1
+514,orlen,Dobříš,1
+31,orlen,Hradec nad Svitavou,1
+52,orlen,Přelouč,1
+514,orlen,Úvaly,1
+803,orlen,Blansko,1
+803,orlen,Starovičky,1
+63,orlen,Pardubice,1
+532,orlen,Třebechovice pod Orebem,1
+31,orlen,Nová Bystřice,1
+803,orlen,Nieprzypisane,1
+802,orlen,Jirkov,1
+32,orlen,Orlík nad Vltavou,1
 UNKNOWN,orlen,Šluknov,1
-KARLOVARSKY,orlen,Františkovy Lázně,1
-PARDUBICKY,orlen,Hradec Králové,1
+412,orlen,Františkovy Lázně,1
+532,orlen,Hradec Králové,1
 UNKNOWN,orlen,Nieprzypisane,1
-JIHOCESKY,orlen,Jindřichův Hradec,1
-PLZENSKY,orlen,Přimda,1
-LIBERECKY,orlen,Siřejovice,1
-PARDUBICKY,orlen,Králíky,1
-KRALOVEHRADECKY,orlen,Vrchlabí,1
-VYSOCINA,orlen,Znojmo,1
-ZLIN,orlen,Nieprzypisane,2
+31,orlen,Jindřichův Hradec,1
+32,orlen,Přimda,1
+513,orlen,Siřejovice,1
+532,orlen,Králíky,1
+52,orlen,Vrchlabí,1
+63,orlen,Znojmo,1
+724,orlen,Nieprzypisane,2
 UNKNOWN,orlen,Frýdlant nad Ostravicí,1
-SOUTHMORAVIAN,orlen,Přibyslavice,1
-ZLIN,orlen,Slušovice,1
-CENTRALBOHEMIA,orlen,Sedlčany,1
-PLZENSKY,orlen,Nezvěstice,1
-ZLIN,orlen,Kyjov,1
-VYSOCINA,orlen,Vysoké Mýto,1
-VYSOCINA,orlen,Havlíčkův Brod,1
-CENTRALBOHEMIA,orlen,Praha 4,1
-VYSOCINA,orlen,Žďár nad Sázavou,2
-PARDUBICKY,orlen,Ždírec nad Doubravou,1
-JIHOCESKY,orlen,Prachatice,2
-USTECKY,orlen,Liběchov,1
-KARLOVARSKY,orlen,Nieprzypisane,1
-CENTRALBOHEMIA,orlen,Praha 7,1
-PLZENSKY,orlen,Stod,1
-USTECKY,orlen,Jablonec nad Nisou,1
-LIBERECKY,orlen,Rumburk,1
-CENTRALBOHEMIA,orlen,Rudná,1
-OLOMOUCKY,orlen,Hulín,1
-CENTRALBOHEMIA,orlen,Litoměřice,1
-SOUTHMORAVIAN,orlen,Velké Meziříčí,1
+803,orlen,Přibyslavice,1
+724,orlen,Slušovice,1
+514,orlen,Sedlčany,1
+32,orlen,Nezvěstice,1
+724,orlen,Kyjov,1
+63,orlen,Vysoké Mýto,1
+63,orlen,Havlíčkův Brod,1
+514,orlen,Praha 4,1
+63,orlen,Žďár nad Sázavou,2
+532,orlen,Ždírec nad Doubravou,1
+31,orlen,Prachatice,2
+802,orlen,Liběchov,1
+412,orlen,Nieprzypisane,1
+514,orlen,Praha 7,1
+32,orlen,Stod,1
+802,orlen,Jablonec nad Nisou,1
+513,orlen,Rumburk,1
+514,orlen,Rudná,1
+712,orlen,Hulín,1
+514,orlen,Litoměřice,1
+803,orlen,Velké Meziříčí,1
 UNKNOWN,orlen,Odry,1
-MORAVSKOSLEZSKY,orlen,Kelč,1
-ZLIN,orlen,Napajedla,1
-USTECKY,orlen,Klášterec nad Ohří,1
-LIBERECKY,orlen,Svoboda nad Úpou,1
-SOUTHMORAVIAN,orlen,Jihlava,2
-PARDUBICKY,orlen,Nová Paka,1
-CENTRALBOHEMIA,orlen,Líšnice,1
-OLOMOUCKY,orlen,Zábřeh,1
-JIHOCESKY,orlen,Protivín,1
-ZLIN,orlen,Nový Jičín,1
+80,orlen,Kelč,1
+724,orlen,Napajedla,1
+802,orlen,Klášterec nad Ohří,1
+513,orlen,Svoboda nad Úpou,1
+803,orlen,Jihlava,2
+532,orlen,Nová Paka,1
+514,orlen,Líšnice,1
+712,orlen,Zábřeh,1
+31,orlen,Protivín,1
+724,orlen,Nový Jičín,1
 UNKNOWN,orlen,Český Těšín,1
-KARLOVARSKY,orlen,Nejdek,1
-PLZENSKY,orlen,Kaznějov,1
-PARDUBICKY,orlen,Hořice,1
-KARLOVARSKY,orlen,Ostrov,1
-PARDUBICKY,orlen,Dobruška,1
-PRAHA,orlen,Praha 3,2
-VYSOCINA,orlen,Telč,1
+412,orlen,Nejdek,1
+32,orlen,Kaznějov,1
+532,orlen,Hořice,1
+412,orlen,Ostrov,1
+532,orlen,Dobruška,1
+209,orlen,Praha 3,2
+63,orlen,Telč,1
 UNKNOWN,orlen,Nové Město na Moravě,1
 UNKNOWN,orlen,Hradec Králové,2
 UNKNOWN,orlen,Frýdek-Místek,1
-ZLIN,orlen,Mikulov,1
-SOUTHMORAVIAN,orlen,Náměšť nad Oslavou,1
-CENTRALBOHEMIA,orlen,Kutná Hora,1
-PLZENSKY,orlen,Kdyně,1
-USTECKY,orlen,Liberec,1
-KRALOVEHRADECKY,orlen,Nová Paka,1
-SOUTHMORAVIAN,orlen,Pohořelice,1
-ZLIN,orlen,Vyškov,1
-ZLIN,orlen,Olomouc,1
-JIHOCESKY,orlen,Velešín,1
-KRALOVEHRADECKY,orlen,Rynoltice,1
-JIHOCESKY,orlen,České Velenice,1
-ZLIN,orlen,Bzenec,1
-JIHOCESKY,orlen,Volyně,1
-ZLIN,orlen,Drslavice,1
+724,orlen,Mikulov,1
+803,orlen,Náměšť nad Oslavou,1
+514,orlen,Kutná Hora,1
+32,orlen,Kdyně,1
+802,orlen,Liberec,1
+52,orlen,Nová Paka,1
+803,orlen,Pohořelice,1
+724,orlen,Vyškov,1
+724,orlen,Olomouc,1
+31,orlen,Velešín,1
+52,orlen,Rynoltice,1
+31,orlen,České Velenice,1
+724,orlen,Bzenec,1
+31,orlen,Volyně,1
+724,orlen,Drslavice,1
 UNKNOWN,orlen,Bravantice,1
-LIBERECKY,orlen,Ústí nad Labem,1
+513,orlen,Ústí nad Labem,1
 UNKNOWN,orlen,Mnichovo Hradiště,1
-MORAVSKOSLEZSKY,orlen,Bravantice,1
-SOUTHMORAVIAN,orlen,Slavonice,1
-CENTRALBOHEMIA,orlen,Mníšek pod Brdy,1
-SOUTHMORAVIAN,orlen,Dačice,1
-SOUTHMORAVIAN,orlen,Hodějice,1
-PRAHA,orlen,Kolín,1
-CENTRALBOHEMIA,orlen,Česká Kamenice,1
-CENTRALBOHEMIA,orlen,Lovosice,1
-ZLIN,orlen,Bruntál,1
-OLOMOUCKY,orlen,Šternberk,1
+80,orlen,Bravantice,1
+803,orlen,Slavonice,1
+514,orlen,Mníšek pod Brdy,1
+803,orlen,Dačice,1
+803,orlen,Hodějice,1
+209,orlen,Kolín,1
+514,orlen,Česká Kamenice,1
+514,orlen,Lovosice,1
+724,orlen,Bruntál,1
+712,orlen,Šternberk,1
 UNKNOWN,orlen,Ústí nad Orlicí,1
-CENTRALBOHEMIA,orlen,Most,1
-VYSOCINA,orlen,Pelhřimov,1
-OLOMOUCKY,orlen,Otrokovice,1
-CENTRALBOHEMIA,orlen,Brandýs nad Labem-Stará Boleslav,1
-CENTRALBOHEMIA,orlen,Roudnice nad Labem,1
-CENTRALBOHEMIA,orlen,Kosmonosy,1
-CENTRALBOHEMIA,orlen,Beroun,1
-CENTRALBOHEMIA,orlen,Sadská,1
-CENTRALBOHEMIA,orlen,Vlašim,1
-PARDUBICKY,orlen,Býšť,1
-PLZENSKY,orlen,Nepomuk,1
-STŘEDOČESKÝKRAJ,penny,Kralupy nad Vltavou,2
-OLOMOUCKÝKRAJ,penny,Přerov,3
-MORAVSKOSLEZSKÝKRAJ,penny,Petřvald,1
-ÚSTECKÝKRAJ,penny,Lovosice,1
-PRAHA,penny,Praha 10 - Zahradní Město,1
-OLOMOUCKÝKRAJ,penny,Olomouc,3
-STŘEDOČESKÝKRAJ,penny,Beroun,2
-PRAHA,penny,Praha 8 - Bohnice,2
-JIHOMORAVSKÝKRAJ,penny,Hodonín,1
-STŘEDOČESKÝKRAJ,penny,Stará Boleslav,1
-STŘEDOČESKÝKRAJ,penny,Pečky,1
-JIHOČESKÝKRAJ,penny,Suchdol nad Lužnicí,1
-MORAVSKOSLEZSKÝKRAJ,penny,Dobrá,1
-ZLÍNSKÝKRAJ,penny,Valašské Meziříčí,1
-PLZEŇSKÝKRAJ,penny,Bor u Tachova,1
-MORAVSKOSLEZSKÝKRAJ,penny,Karviná,2
-STŘEDOČESKÝKRAJ,penny,Čáslav,1
-JIHOČESKÝKRAJ,penny,Třeboň ,1
-PRAHA,penny,Praha 9 - Prosek,2
-STŘEDOČESKÝKRAJ,penny,Nymburk,1
-KRAJVYSOČINA,penny,Jemnice,1
-PRAHA,penny,Praha 4 - Novodvorská,1
-PRAHA,penny,Praha 3 - Žižkov,1
-MORAVSKOSLEZSKÝKRAJ,penny,Frenštát pod Radhoštěm,1
-MORAVSKOSLEZSKÝKRAJ,penny,Hlučín,1
-ZLÍNSKÝKRAJ,penny,Holešov,1
-JIHOMORAVSKÝKRAJ,penny,Ivančice,1
-KRAJVYSOČINA,penny,Velké Meziříčí,2
-MORAVSKOSLEZSKÝKRAJ,penny,Kopřivnice,2
-ZLÍNSKÝKRAJ,penny,Kroměříž,2
-JIHOČESKÝKRAJ,penny,Týn nad Vltavou,1
-ZLÍNSKÝKRAJ,penny,Luhačovice,1
-OLOMOUCKÝKRAJ,penny,Mohelnice,2
-MORAVSKOSLEZSKÝKRAJ,penny,Odry,1
-MORAVSKOSLEZSKÝKRAJ,penny,Rychvald ,1
-PRAHA,penny,Praha 10 - H. Měcholupy,1
-MORAVSKOSLEZSKÝKRAJ,penny,Třinec,2
-OLOMOUCKÝKRAJ,penny,Uničov,1
-OLOMOUCKÝKRAJ,penny,Zábřeh na Moravě,1
-PLZEŇSKÝKRAJ,penny,Blovice,1
-STŘEDOČESKÝKRAJ,penny,Kladno,3
-PRAHA,penny,Praha 9 - Horní Počernice,1
-STŘEDOČESKÝKRAJ,penny,Kladno - Letná,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Vamberk,1
-PRAHA,penny,Praha - Arbesovo nám.,1
-PARDUBICKÝKRAJ,penny,Litomyšl,1
-MORAVSKOSLEZSKÝKRAJ,penny,Jablunkov,1
-PARDUBICKÝKRAJ,penny,Chrudim,2
-STŘEDOČESKÝKRAJ,penny,Lysá nad Labem,2
-PARDUBICKÝKRAJ,penny,Přelouč,1
-JIHOMORAVSKÝKRAJ,penny,Tišnov,1
-STŘEDOČESKÝKRAJ,penny,Vlašim,1
-ZLÍNSKÝKRAJ,penny,Uherský Brod,1
-MORAVSKOSLEZSKÝKRAJ,penny,Fulnek,1
-STŘEDOČESKÝKRAJ,penny,Sedlčany,1
-PRAHA,penny,Praha 4 - Háje ,1
-KRAJVYSOČINA,penny,Světlá nad Sázavou,1
-ZLÍNSKÝKRAJ,penny,Vsetín,1
-PARDUBICKÝKRAJ,penny,Vysoké Mýto,1
-PRAHA,penny,Praha 9 - Letňany,1
-JIHOMORAVSKÝKRAJ,penny,Znojmo,1
-PLZEŇSKÝKRAJ,penny,Holýšov,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Náchod,2
-KRÁLOVÉHRADECKÝKRAJ,penny,Chlumec nad Cidliou,1
-OLOMOUCKÝKRAJ,penny,Šternberk,1
-LIBERECKÝKRAJ,penny,Nový Bor,1
-PRAHA,penny,Praha 4 - Braník,1
-PARDUBICKÝKRAJ,penny,Žamberk,1
-LIBERECKÝKRAJ,penny,Železý Brod,1
-OLOMOUCKÝKRAJ,penny,Litovel,1
-MORAVSKOSLEZSKÝKRAJ,penny,Studénka,1
-MORAVSKOSLEZSKÝKRAJ,penny,Příbor,1
-STŘEDOČESKÝKRAJ,penny,Zásmuky,1
-PLZEŇSKÝKRAJ,penny,Nýřany  ,1
-MORAVSKOSLEZSKÝKRAJ,penny,Ostrava - Slezská,1
-JIHOMORAVSKÝKRAJ,penny,Blansko,1
-JIHOMORAVSKÝKRAJ,penny,Kuřim,1
-JIHOMORAVSKÝKRAJ,penny,Brno - Slatina,1
-JIHOČESKÝKRAJ,penny,České Budějovice,4
-MORAVSKOSLEZSKÝKRAJ,penny,Frýdlant nad Ostravicí,1
-LIBERECKÝKRAJ,penny,Liberec,2
-ÚSTECKÝKRAJ,penny,Kadaň,1
-ÚSTECKÝKRAJ,penny,Teplice,2
-KRAJVYSOČINA,penny,Ždírec nad Doubravou,1
-OLOMOUCKÝKRAJ,penny,Hranice,1
-PLZEŇSKÝKRAJ,penny,Plzeň Slovany,1
-ÚSTECKÝKRAJ,penny,Bílina,1
-ÚSTECKÝKRAJ,penny,Roudnice nad Labem,2
-STŘEDOČESKÝKRAJ,penny,Kolín,3
-JIHOMORAVSKÝKRAJ,penny,Slavkov,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Nové Město nad Metují,1
-ÚSTECKÝKRAJ,penny,Louny,2
-ÚSTECKÝKRAJ,penny,Most ,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Hradec Králové,2
-MORAVSKOSLEZSKÝKRAJ,penny,Ostrava - Poruba,1
-KRAJVYSOČINA,penny,Havlíčkův Brod,2
-STŘEDOČESKÝKRAJ,penny,Příbram,2
-ÚSTECKÝKRAJ,penny,Litvínov,2
-KARLOVARSKÝKRAJ,penny,Sokolov,2
-PLZEŇSKÝKRAJ,penny,Třemošná,1
-STŘEDOČESKÝKRAJ,penny,Slaný,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Jičín,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Jaroměř,2
-ÚSTECKÝKRAJ,penny,Varnsdorf,2
-ÚSTECKÝKRAJ,penny,Chomutov,2
-STŘEDOČESKÝKRAJ,penny,Hořovice,1
-KARLOVARSKÝKRAJ,penny,Ostrov,2
-KRAJVYSOČINA,penny,Pacov,1
-STŘEDOČESKÝKRAJ,penny,Úvaly,1
-KRAJVYSOČINA,penny,Žďár nad Sázavou,2
-KARLOVARSKÝKRAJ,penny,Kraslice,1
-PLZEŇSKÝKRAJ,penny,Plzeň,5
-PARDUBICKÝKRAJ,penny,Hlinsko,1
-PRAHA,penny,Praha 9 - Hloubětín,2
-STŘEDOČESKÝKRAJ,penny,Benátky ad Jizerou,1
-PRAHA,penny,Praha 7 - Holešovice,1
-STŘEDOČESKÝKRAJ,penny,Řevnice,1
-STŘEDOČESKÝKRAJ,penny,Týnec nad Labem,1
-PARDUBICKÝKRAJ,penny,Choceň,1
-JIHOČESKÝKRAJ,penny,Netolice,1
-JIHOMORAVSKÝKRAJ,penny,Brno,2
-JIHOMORAVSKÝKRAJ,penny,Ivanovice na Hané,1
-STŘEDOČESKÝKRAJ,penny,Rožmitál pod Třemšínem,1
-STŘEDOČESKÝKRAJ,penny,Dobrovice,1
-LIBERECKÝKRAJ,penny,Jilemnice,1
-ÚSTECKÝKRAJ,penny,Ústí nad Labem,5
-PRAHA,penny,Praha 4 - Zahradí Město,1
-ÚSTECKÝKRAJ,penny,Žatec,1
-JIHOMORAVSKÝKRAJ,penny,Letovice,1
-STŘEDOČESKÝKRAJ,penny,Mladá Boleslav,3
-LIBERECKÝKRAJ,penny,Jablonec nad Nisou,2
-KARLOVARSKÝKRAJ,penny,Cheb,2
-MORAVSKOSLEZSKÝKRAJ,penny,Ostrava,1
-PRAHA,penny,Praha 4 - Spořilov,1
-KARLOVARSKÝKRAJ,penny,Mariánské Lázně,2
-ZLÍNSKÝKRAJ,penny,Valašské Klobouky,1
-LIBERECKÝKRAJ,penny,Doksy,1
-PARDUBICKÝKRAJ,penny,Svitavy,1
-JIHOMORAVSKÝKRAJ,penny,Brno - Vinohrady,1
-PRAHA,penny,Praha 4 -  Chodov,1
-STŘEDOČESKÝKRAJ,penny,Bradýs nad Labem,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Dvůr Králové,2
-STŘEDOČESKÝKRAJ,penny,Poděbrady,1
-KARLOVARSKÝKRAJ,penny,Karlovy Vary,3
-ÚSTECKÝKRAJ,penny,Krupka,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Rychnov nad Kněžnou,1
-STŘEDOČESKÝKRAJ,penny,Český Brod,1
-LIBERECKÝKRAJ,penny,Chrastava,1
-PRAHA,penny,Praha - Luka,1
-ÚSTECKÝKRAJ,penny,Děčín - Boletice,1
-KRAJVYSOČINA,penny,Přibyslav,1
-ÚSTECKÝKRAJ,penny,Dubí,1
-JIHOMORAVSKÝKRAJ,penny,Újezd u Brna,1
-STŘEDOČESKÝKRAJ,penny,Unhošť,1
-PRAHA,penny,Praha 22 - Uhříněves,1
-STŘEDOČESKÝKRAJ,penny,Odolena Voda,1
-ÚSTECKÝKRAJ,penny,Litoměřice,2
-KRAJVYSOČINA,penny,Třebíč,2
-PRAHA,penny,Praha,2
-KRÁLOVÉHRADECKÝKRAJ,penny,Vrchlabí,2
-KRÁLOVÉHRADECKÝKRAJ,penny,Hradec Králo,1
-PARDUBICKÝKRAJ,penny,Polička,2
-ÚSTECKÝKRAJ,penny,Česká Kamenice,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Nový Bydžov,2
-PARDUBICKÝKRAJ,penny,Holice,1
-JIHOČESKÝKRAJ,penny,Tábor,1
-JIHOMORAVSKÝKRAJ,penny,Brněnská 1898,1
-JIHOČESKÝKRAJ,penny,Třeboň,1
-STŘEDOČESKÝKRAJ,penny,Dobříš,2
-PARDUBICKÝKRAJ,penny,Pardubice,4
-PLZEŇSKÝKRAJ,penny,Planá,1
-ÚSTECKÝKRAJ,penny,Jirkov,2
-LIBERECKÝKRAJ,penny,Hrádek nad Nisou,1
-ÚSTECKÝKRAJ,penny,Teplice - Prosetice,1
-PRAHA,penny,Praha 10,1
-JIHOČESKÝKRAJ,penny,Písek,2
-KRAJVYSOČINA,penny,Moravské Budějovice,1
-KRAJVYSOČINA,penny,Nové Město na Moravě,1
-PRAHA,penny,Praha 4 - Kunratice,1
-PLZEŇSKÝKRAJ,penny,Domažlice,2
-KRÁLOVÉHRADECKÝKRAJ,penny,Hronov,1
-LIBERECKÝKRAJ,penny,Semily,2
-STŘEDOČESKÝKRAJ,penny,Nové Strašecí,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Kostelec nad Orlicí,1
-JIHOČESKÝKRAJ,penny,Hluboká nad Vltavou,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Červený Kostelec,1
-KRAJVYSOČINA,penny,Náměšť nad Oslavou,1
-LIBERECKÝKRAJ,penny,Mimoň,1
-KRAJVYSOČINA,penny,Jihlava,1
-PRAHA,penny,Praha 4 - Modřany,1
-KRAJVYSOČINA,penny,Ledeč nad Sázavou,1
-MORAVSKOSLEZSKÝKRAJ,penny,Ostrava - Vítkovice,1
-KRAJVYSOČINA,penny,Pelhřimov,2
-MORAVSKOSLEZSKÝKRAJ,penny,Vratimov,1
-STŘEDOČESKÝKRAJ,penny,Černošice,1
-PLZEŇSKÝKRAJ,penny,Tachov,1
-MORAVSKOSLEZSKÝKRAJ,penny,Ostrava - Dubina,1
-MORAVSKOSLEZSKÝKRAJ,penny,Kravaře,1
-MORAVSKOSLEZSKÝKRAJ,penny,Opava,1
-JIHOČESKÝKRAJ,penny,Volary,1
-KRAJVYSOČINA,penny,Počátky,1
-JIHOČESKÝKRAJ,penny,Jindřichův Hradec,1
-PRAHA,penny,Praha 5 - Radotín,1
-ZLÍNSKÝKRAJ,penny,Zlín,3
-JIHOČESKÝKRAJ,penny,Strakonice,1
-MORAVSKOSLEZSKÝKRAJ,penny,Bruntál,1
-KARLOVARSKÝKRAJ,penny,Aš,1
-PRAHA,penny,Praha 9 - Újezd nad Lesy,1
-ÚSTECKÝKRAJ,penny,Štětí,1
-LIBERECKÝKRAJ,penny,Frýdlant v Čechách,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Hořice,1
-PLZEŇSKÝKRAJ,penny,Sušice,1
-PARDUBICKÝKRAJ,penny,Lanškroun,1
-JIHOČESKÝKRAJ,penny,Dačice,1
-STŘEDOČESKÝKRAJ,penny,Čelákovice,1
-STŘEDOČESKÝKRAJ,penny,Brandýs nad Labem,1
-ÚSTECKÝKRAJ,penny,Klášterec nad Ohří,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Nová Paka,1
-JIHOMORAVSKÝKRAJ,penny,Rosice,1
-KRAJVYSOČINA,penny,Humpolec,2
-PLZEŇSKÝKRAJ,penny,Rokycany,1
-STŘEDOČESKÝKRAJ,penny,Kutná Hora,1
-ÚSTECKÝKRAJ,penny,Rumburk,1
-LIBERECKÝKRAJ,penny,Česká Lípa,1
-STŘEDOČESKÝKRAJ,penny,Rakovník,1
-KARLOVARSKÝKRAJ,penny,Chodov,1
-JIHOČESKÝKRAJ,penny,Prachatice,1
-PARDUBICKÝKRAJ,penny,Ústí nad Orlicí,1
-JIHOČESKÝKRAJ,penny,Blatná,1
-LIBERECKÝKRAJ,penny,Tanvald,1
-ÚSTECKÝKRAJ,penny,Most,2
-PRAHA,penny,Praha 8 - Kobylisy,1
-JIHOČESKÝKRAJ,penny,Český Krumlov,2
-JIHOČESKÝKRAJ,penny,Vodňany,1
-MORAVSKOSLEZSKÝKRAJ,penny,Frýdek Místek,1
-PARDUBICKÝKRAJ,penny,Moravská Třebová,1
-ÚSTECKÝKRAJ,penny,Duchcov,1
-PLZEŇSKÝKRAJ,penny,Stříbro,1
-STŘEDOČESKÝKRAJ,penny,Mělník,1
-PARDUBICKÝKRAJ,penny,Skuteč,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Trutnov,2
-JIHOČESKÝKRAJ,penny,Milevsko,1
-PLZEŇSKÝKRAJ,penny,Přeštice,1
-PRAHA,penny,Praha 6 - Řepy,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Broumov,1
-JIHOČESKÝKRAJ,penny,Soběslav,1
-STŘEDOČESKÝKRAJ,penny,Benešov,1
-PLZEŇSKÝKRAJ,penny,Dobřany,1
-MORAVSKOSLEZSKÝKRAJ,penny,Vítkov,1
-PLZEŇSKÝKRAJ,penny,Klatovy,1
-KARLOVARSKÝKRAJ,penny,Toužim,1
-PARDUBICKÝKRAJ,penny,Třemošnice,1
-JIHOČESKÝKRAJ,penny,Velešín,1
-LIBERECKÝKRAJ,penny,Cvikov,1
-ZLÍNSKÝKRAJ,penny,Karolinka,1
-STŘEDOČESKÝKRAJ,penny,Zruč nad Sázavou,1
-STŘEDOČESKÝKRAJ,penny,Městec Králové,1
-OLOMOUCKÝKRAJ,penny,Velká Bystřice,1
-MORAVSKOSLEZSKÝKRAJ,penny,Vrbo pod Pradědem,1
-ZLÍNSKÝKRAJ,penny,Rožov pod Radhoštěm,1
-STŘEDOČESKÝKRAJ,penny,Neratovice,1
-JIHOČESKÝKRAJ,penny,Vimperk,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Rychov nad Kěžou,1
-KRAJVYSOČINA,penny,Chotěboř,1
-PRAHA,penny,Praha 12 - Kamýk,1
-PRAHA,penny,Praha - Štěrboholy,1
-KRAJVYSOČINA,penny,Bystřice nad Pernštejem,1
-PRAHA,penny,Praha 4,1
-MORAVSKOSLEZSKÝKRAJ,penny,Rýmařov,1
-ÚSTECKÝKRAJ,penny,Podbořany,1
-JIHOČESKÝKRAJ,penny,Veselí nad Lužnicí,1
-LIBERECKÝKRAJ,penny,Lomnice nad Popelkou,1
-KRAJVYSOČINA,penny,Kamenice nad Lipou,1
-ÚSTECKÝKRAJ,penny,Děčín,1
-STŘEDOČESKÝKRAJ,penny,Kostelec nad Čerými Lesy,1
-JIHOMORAVSKÝKRAJ,penny,Židlochovice,1
-JIHOMORAVSKÝKRAJ,penny,Kyjov,1
-JIHOMORAVSKÝKRAJ,penny,Brno Lesná,1
-STŘEDOČESKÝKRAJ,penny,Březice,1
-ZLÍNSKÝKRAJ,penny,Brumov - Bylnice,1
-OLOMOUCKÝKRAJ,penny,Hanušovice,1
-PARDUBICKÝKRAJ,penny,Jevíčko,1
-JIHOMORAVSKÝKRAJ,penny,Moravský Krumlov,1
-LIBERECKÝKRAJ,penny,Stráž pod Ralskem,1
-ÚSTECKÝKRAJ,penny,Libochovice,1
-JIHOMORAVSKÝKRAJ,penny,Strážnice,1
-JIHOMORAVSKÝKRAJ,penny,Rousínov,1
-KRAJVYSOČINA,penny,Třešť,1
-ÚSTECKÝKRAJ,penny,Teplice ,1
-JIHOMORAVSKÝKRAJ,penny,Břeclav - Charvátská Nová Ves,1
-MORAVSKOSLEZSKÝKRAJ,penny,Ostrava Radvanice,1
-MORAVSKOSLEZSKÝKRAJ,penny,Velké Albrechtice,1
-PLZEŇSKÝKRAJ,penny,Horšovský Týn,1
-ZLÍNSKÝKRAJ,penny,Vizovice,1
-PRAHA,penny,Praha 6 - Terronská,1
-PRAHA,penny,Praha 1 - Staré Město,1
-JIHOČESKÝKRAJ,penny,Borovany,1
-STŘEDOČESKÝKRAJ,penny,Bělá pod Bezdězem,1
-OLOMOUCKÝKRAJ,penny,Šumperk,2
-PLZEŇSKÝKRAJ,penny,Plzeň - Bory,1
-PLZEŇSKÝKRAJ,penny,Stod,1
-MORAVSKOSLEZSKÝKRAJ,penny,Bohumín,1
-STŘEDOČESKÝKRAJ,penny,Hostivice,1
-PRAHA,penny,Praha 10 - Vršovice,1
-STŘEDOČESKÝKRAJ,penny,Mukařov,1
-STŘEDOČESKÝKRAJ,penny,Mníšek pod Brdy,1
-PARDUBICKÝKRAJ,penny,Letohrad,1
-STŘEDOČESKÝKRAJ,penny,Milovice,1
-JIHOMORAVSKÝKRAJ,penny,Veselí nad Moravou,1
-OLOMOUCKÝKRAJ,penny,Lipník ad Bečvou,1
-JIHOČESKÝKRAJ,penny,Kaplice,1
-ZLÍNSKÝKRAJ,penny,Uherské Hradiště,1
-OLOMOUCKÝKRAJ,penny,Prostějov,1
-STŘEDOČESKÝKRAJ,penny,Mělník ,1
-MORAVSKOSLEZSKÝKRAJ,penny,Orlová,1
-STŘEDOČESKÝKRAJ,penny,Mnichovo Hradiště,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Třebechovice,1
-STŘEDOČESKÝKRAJ,penny,Votice,1
-STŘEDOČESKÝKRAJ,penny,Jesenice,1
-PRAHA,penny,Praha Nová Waltrovka,1
-JIHOMORAVSKÝKRAJ,penny,Krumvíř,1
-KRAJVYSOČINA,penny,Polná,1
-PRAHA,penny,Praha Vyšehrad,1
-STŘEDOČESKÝKRAJ,penny,Kostelec nad Labem,1
-LIBERECKÝKRAJ,penny,Turnov,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Hostinné,1
-KARLOVARSKÝKRAJ,penny,Nejdek,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Dobruška,1
-ÚSTECKÝKRAJ,penny,Šluknov,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Police nad Metují,1
-PLZEŇSKÝKRAJ,penny,Kralovice,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Úpice,1
-STŘEDOČESKÝKRAJ,penny,Říčany,1
-JIHOMORAVSKÝKRAJ,penny,Bzenec,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Česká Skalice,1
-JIHOMORAVSKÝKRAJ,penny,Bučovice,1
-PARDUBICKÝKRAJ,penny,Králíky,1
-KRÁLOVÉHRADECKÝKRAJ,penny,Týniště nad Orlicí,1
-PLZEŇSKÝKRAJ,penny,Horažďovice,1
-KARLOVARSKÝKRAJ,penny,Kynšperk,1
-JIHOMORAVSKÝKRAJ,penny,Hustopeče,1
-JIHOMORAVSKÝKRAJ,penny,Břeclav,1
-OLOMOUCKÝKRAJ,penny,Jeseník,1
+514,orlen,Most,1
+63,orlen,Pelhřimov,1
+712,orlen,Otrokovice,1
+514,orlen,Brandýs nad Labem-Stará Boleslav,1
+514,orlen,Roudnice nad Labem,1
+514,orlen,Kosmonosy,1
+514,orlen,Beroun,1
+514,orlen,Sadská,1
+514,orlen,Vlašim,1
+532,orlen,Býšť,1
+32,orlen,Nepomuk,1
+20,penny,Kralupy nad Vltavou,2
+71,penny,Přerov,3
+80,penny,Petřvald,1
+42,penny,Lovosice,1
+209,penny,Praha 10 - Zahradní Město,1
+71,penny,Olomouc,3
+20,penny,Beroun,2
+209,penny,Praha 8 - Bohnice,2
+64,penny,Hodonín,1
+20,penny,Stará Boleslav,1
+20,penny,Pečky,1
+31,penny,Suchdol nad Lužnicí,1
+80,penny,Dobrá,1
+72,penny,Valašské Meziříčí,1
+32,penny,Bor u Tachova,1
+80,penny,Karviná,2
+20,penny,Čáslav,1
+31,penny,Třeboň ,1
+209,penny,Praha 9 - Prosek,2
+20,penny,Nymburk,1
+63,penny,Jemnice,1
+209,penny,Praha 4 - Novodvorská,1
+209,penny,Praha 3 - Žižkov,1
+80,penny,Frenštát pod Radhoštěm,1
+80,penny,Hlučín,1
+72,penny,Holešov,1
+64,penny,Ivančice,1
+63,penny,Velké Meziříčí,2
+80,penny,Kopřivnice,2
+72,penny,Kroměříž,2
+31,penny,Týn nad Vltavou,1
+72,penny,Luhačovice,1
+71,penny,Mohelnice,2
+80,penny,Odry,1
+80,penny,Rychvald ,1
+209,penny,Praha 10 - H. Měcholupy,1
+80,penny,Třinec,2
+71,penny,Uničov,1
+71,penny,Zábřeh na Moravě,1
+32,penny,Blovice,1
+20,penny,Kladno,3
+209,penny,Praha 9 - Horní Počernice,1
+20,penny,Kladno - Letná,1
+52,penny,Vamberk,1
+209,penny,Praha - Arbesovo nám.,1
+53,penny,Litomyšl,1
+80,penny,Jablunkov,1
+53,penny,Chrudim,2
+20,penny,Lysá nad Labem,2
+53,penny,Přelouč,1
+64,penny,Tišnov,1
+20,penny,Vlašim,1
+72,penny,Uherský Brod,1
+80,penny,Fulnek,1
+20,penny,Sedlčany,1
+209,penny,Praha 4 - Háje ,1
+63,penny,Světlá nad Sázavou,1
+72,penny,Vsetín,1
+53,penny,Vysoké Mýto,1
+209,penny,Praha 9 - Letňany,1
+64,penny,Znojmo,1
+32,penny,Holýšov,1
+52,penny,Náchod,2
+52,penny,Chlumec nad Cidliou,1
+71,penny,Šternberk,1
+51,penny,Nový Bor,1
+209,penny,Praha 4 - Braník,1
+53,penny,Žamberk,1
+51,penny,Železý Brod,1
+71,penny,Litovel,1
+80,penny,Studénka,1
+80,penny,Příbor,1
+20,penny,Zásmuky,1
+32,penny,Nýřany  ,1
+80,penny,Ostrava - Slezská,1
+64,penny,Blansko,1
+64,penny,Kuřim,1
+64,penny,Brno - Slatina,1
+31,penny,České Budějovice,4
+80,penny,Frýdlant nad Ostravicí,1
+51,penny,Liberec,2
+42,penny,Kadaň,1
+42,penny,Teplice,2
+63,penny,Ždírec nad Doubravou,1
+71,penny,Hranice,1
+32,penny,Plzeň Slovany,1
+42,penny,Bílina,1
+42,penny,Roudnice nad Labem,2
+20,penny,Kolín,3
+64,penny,Slavkov,1
+52,penny,Nové Město nad Metují,1
+42,penny,Louny,2
+42,penny,Most ,1
+52,penny,Hradec Králové,2
+80,penny,Ostrava - Poruba,1
+63,penny,Havlíčkův Brod,2
+20,penny,Příbram,2
+42,penny,Litvínov,2
+41,penny,Sokolov,2
+32,penny,Třemošná,1
+20,penny,Slaný,1
+52,penny,Jičín,1
+52,penny,Jaroměř,2
+42,penny,Varnsdorf,2
+42,penny,Chomutov,2
+20,penny,Hořovice,1
+41,penny,Ostrov,2
+63,penny,Pacov,1
+20,penny,Úvaly,1
+63,penny,Žďár nad Sázavou,2
+41,penny,Kraslice,1
+32,penny,Plzeň,5
+53,penny,Hlinsko,1
+209,penny,Praha 9 - Hloubětín,2
+20,penny,Benátky ad Jizerou,1
+209,penny,Praha 7 - Holešovice,1
+20,penny,Řevnice,1
+20,penny,Týnec nad Labem,1
+53,penny,Choceň,1
+31,penny,Netolice,1
+64,penny,Brno,2
+64,penny,Ivanovice na Hané,1
+20,penny,Rožmitál pod Třemšínem,1
+20,penny,Dobrovice,1
+51,penny,Jilemnice,1
+42,penny,Ústí nad Labem,5
+209,penny,Praha 4 - Zahradí Město,1
+42,penny,Žatec,1
+64,penny,Letovice,1
+20,penny,Mladá Boleslav,3
+51,penny,Jablonec nad Nisou,2
+41,penny,Cheb,2
+80,penny,Ostrava,1
+209,penny,Praha 4 - Spořilov,1
+41,penny,Mariánské Lázně,2
+72,penny,Valašské Klobouky,1
+51,penny,Doksy,1
+53,penny,Svitavy,1
+64,penny,Brno - Vinohrady,1
+209,penny,Praha 4 -  Chodov,1
+20,penny,Bradýs nad Labem,1
+52,penny,Dvůr Králové,2
+20,penny,Poděbrady,1
+41,penny,Karlovy Vary,3
+42,penny,Krupka,1
+52,penny,Rychnov nad Kněžnou,1
+20,penny,Český Brod,1
+51,penny,Chrastava,1
+209,penny,Praha - Luka,1
+42,penny,Děčín - Boletice,1
+63,penny,Přibyslav,1
+42,penny,Dubí,1
+64,penny,Újezd u Brna,1
+20,penny,Unhošť,1
+209,penny,Praha 22 - Uhříněves,1
+20,penny,Odolena Voda,1
+42,penny,Litoměřice,2
+63,penny,Třebíč,2
+209,penny,Praha,2
+52,penny,Vrchlabí,2
+52,penny,Hradec Králo,1
+53,penny,Polička,2
+42,penny,Česká Kamenice,1
+52,penny,Nový Bydžov,2
+53,penny,Holice,1
+31,penny,Tábor,1
+64,penny,Brněnská 1898,1
+31,penny,Třeboň,1
+20,penny,Dobříš,2
+53,penny,Pardubice,4
+32,penny,Planá,1
+42,penny,Jirkov,2
+51,penny,Hrádek nad Nisou,1
+42,penny,Teplice - Prosetice,1
+209,penny,Praha 10,1
+31,penny,Písek,2
+63,penny,Moravské Budějovice,1
+63,penny,Nové Město na Moravě,1
+209,penny,Praha 4 - Kunratice,1
+32,penny,Domažlice,2
+52,penny,Hronov,1
+51,penny,Semily,2
+20,penny,Nové Strašecí,1
+52,penny,Kostelec nad Orlicí,1
+31,penny,Hluboká nad Vltavou,1
+52,penny,Červený Kostelec,1
+63,penny,Náměšť nad Oslavou,1
+51,penny,Mimoň,1
+63,penny,Jihlava,1
+209,penny,Praha 4 - Modřany,1
+63,penny,Ledeč nad Sázavou,1
+80,penny,Ostrava - Vítkovice,1
+63,penny,Pelhřimov,2
+80,penny,Vratimov,1
+20,penny,Černošice,1
+32,penny,Tachov,1
+80,penny,Ostrava - Dubina,1
+80,penny,Kravaře,1
+80,penny,Opava,1
+31,penny,Volary,1
+63,penny,Počátky,1
+31,penny,Jindřichův Hradec,1
+209,penny,Praha 5 - Radotín,1
+72,penny,Zlín,3
+31,penny,Strakonice,1
+80,penny,Bruntál,1
+41,penny,Aš,1
+209,penny,Praha 9 - Újezd nad Lesy,1
+42,penny,Štětí,1
+51,penny,Frýdlant v Čechách,1
+52,penny,Hořice,1
+32,penny,Sušice,1
+53,penny,Lanškroun,1
+31,penny,Dačice,1
+20,penny,Čelákovice,1
+20,penny,Brandýs nad Labem,1
+42,penny,Klášterec nad Ohří,1
+52,penny,Nová Paka,1
+64,penny,Rosice,1
+63,penny,Humpolec,2
+32,penny,Rokycany,1
+20,penny,Kutná Hora,1
+42,penny,Rumburk,1
+51,penny,Česká Lípa,1
+20,penny,Rakovník,1
+41,penny,Chodov,1
+31,penny,Prachatice,1
+53,penny,Ústí nad Orlicí,1
+31,penny,Blatná,1
+51,penny,Tanvald,1
+42,penny,Most,2
+209,penny,Praha 8 - Kobylisy,1
+31,penny,Český Krumlov,2
+31,penny,Vodňany,1
+80,penny,Frýdek Místek,1
+53,penny,Moravská Třebová,1
+42,penny,Duchcov,1
+32,penny,Stříbro,1
+20,penny,Mělník,1
+53,penny,Skuteč,1
+52,penny,Trutnov,2
+31,penny,Milevsko,1
+32,penny,Přeštice,1
+209,penny,Praha 6 - Řepy,1
+52,penny,Broumov,1
+31,penny,Soběslav,1
+20,penny,Benešov,1
+32,penny,Dobřany,1
+80,penny,Vítkov,1
+32,penny,Klatovy,1
+41,penny,Toužim,1
+53,penny,Třemošnice,1
+31,penny,Velešín,1
+51,penny,Cvikov,1
+72,penny,Karolinka,1
+20,penny,Zruč nad Sázavou,1
+20,penny,Městec Králové,1
+71,penny,Velká Bystřice,1
+80,penny,Vrbo pod Pradědem,1
+72,penny,Rožov pod Radhoštěm,1
+20,penny,Neratovice,1
+31,penny,Vimperk,1
+52,penny,Rychov nad Kěžou,1
+63,penny,Chotěboř,1
+209,penny,Praha 12 - Kamýk,1
+209,penny,Praha - Štěrboholy,1
+63,penny,Bystřice nad Pernštejem,1
+209,penny,Praha 4,1
+80,penny,Rýmařov,1
+42,penny,Podbořany,1
+31,penny,Veselí nad Lužnicí,1
+51,penny,Lomnice nad Popelkou,1
+63,penny,Kamenice nad Lipou,1
+42,penny,Děčín,1
+20,penny,Kostelec nad Čerými Lesy,1
+64,penny,Židlochovice,1
+64,penny,Kyjov,1
+64,penny,Brno Lesná,1
+20,penny,Březice,1
+72,penny,Brumov - Bylnice,1
+71,penny,Hanušovice,1
+53,penny,Jevíčko,1
+64,penny,Moravský Krumlov,1
+51,penny,Stráž pod Ralskem,1
+42,penny,Libochovice,1
+64,penny,Strážnice,1
+64,penny,Rousínov,1
+63,penny,Třešť,1
+42,penny,Teplice ,1
+64,penny,Břeclav - Charvátská Nová Ves,1
+80,penny,Ostrava Radvanice,1
+80,penny,Velké Albrechtice,1
+32,penny,Horšovský Týn,1
+72,penny,Vizovice,1
+209,penny,Praha 6 - Terronská,1
+209,penny,Praha 1 - Staré Město,1
+31,penny,Borovany,1
+20,penny,Bělá pod Bezdězem,1
+71,penny,Šumperk,2
+32,penny,Plzeň - Bory,1
+32,penny,Stod,1
+80,penny,Bohumín,1
+20,penny,Hostivice,1
+209,penny,Praha 10 - Vršovice,1
+20,penny,Mukařov,1
+20,penny,Mníšek pod Brdy,1
+53,penny,Letohrad,1
+20,penny,Milovice,1
+64,penny,Veselí nad Moravou,1
+71,penny,Lipník ad Bečvou,1
+31,penny,Kaplice,1
+72,penny,Uherské Hradiště,1
+71,penny,Prostějov,1
+20,penny,Mělník ,1
+80,penny,Orlová,1
+20,penny,Mnichovo Hradiště,1
+52,penny,Třebechovice,1
+20,penny,Votice,1
+20,penny,Jesenice,1
+209,penny,Praha Nová Waltrovka,1
+64,penny,Krumvíř,1
+63,penny,Polná,1
+209,penny,Praha Vyšehrad,1
+20,penny,Kostelec nad Labem,1
+51,penny,Turnov,1
+52,penny,Hostinné,1
+41,penny,Nejdek,1
+52,penny,Dobruška,1
+42,penny,Šluknov,1
+52,penny,Police nad Metují,1
+32,penny,Kralovice,1
+52,penny,Úpice,1
+20,penny,Říčany,1
+64,penny,Bzenec,1
+52,penny,Česká Skalice,1
+64,penny,Bučovice,1
+53,penny,Králíky,1
+52,penny,Týniště nad Orlicí,1
+32,penny,Horažďovice,1
+41,penny,Kynšperk,1
+64,penny,Hustopeče,1
+64,penny,Břeclav,1
+71,penny,Jeseník,1
 UNKNOWN,pepco,unknown,16
-ZLIN,pepco,unknown,6
-CENTRALBOHEMIA,pepco,Okres Praha-Zapad,5
-CENTRALBOHEMIA,pepco,unknown,31
-PARDUBICKY,pepco,Okres Svitavy,3
-MORAVSKOSLEZSKY,pepco,Okres Ostrava-Mesto,6
-OLOMOUCKY,pepco,Okres Prostejov,3
-SOUTHMORAVIAN,pepco,Mesto Brno,6
-SOUTHMORAVIAN,pepco,unknown,15
-SOUTHMORAVIAN,pepco,Okres Breclav,2
-PRAHA,pepco,Praha 8,4
-JIHOCESKY,pepco,Okres Prachatice,2
-PLZENSKY,pepco,Okres Plzen-Mesto,9
-OLOMOUCKY,pepco,Okres Olomouc,6
-PLZENSKY,pepco,Okres Plzen-Jih,1
-USTECKY,pepco,Okres Teplice,2
-JIHOCESKY,pepco,unknown,7
-CENTRALBOHEMIA,pepco,Okres Mlada Boleslav,3
-PARDUBICKY,pepco,Okres Pardubice,4
-SOUTHMORAVIAN,pepco,Okres Blansko,2
-USTECKY,pepco,unknown,6
-CENTRALBOHEMIA,pepco,Okres Nymburk,2
-PRAHA,pepco,Praha 9,5
-ZLIN,pepco,Okres Zlin,4
-SOUTHMORAVIAN,pepco,Okres Vyskov,1
-LIBERECKY,pepco,Okres Semily,1
-KRALOVEHRADECKY,pepco,Okres Rychnov nad Kneznou,1
-PRAHA,pepco,Praha 19,1
-KRALOVEHRADECKY,pepco,unknown,2
-MORAVSKOSLEZSKY,pepco,unknown,8
-CENTRALBOHEMIA,pepco,Okres Kutna Hora,2
-PRAHA,pepco,Praha 14,2
-KRALOVEHRADECKY,pepco,Okres Hradec Kralove,5
-KARLOVARSKY,pepco,Okres Cheb,3
-PLZENSKY,pepco,Okres Klatovy,1
-USTECKY,pepco,Okres Most,4
-LIBERECKY,pepco,Okres Liberec,3
-PRAHA,pepco,unknown,4
-JIHOCESKY,pepco,Okres Pisek,2
-JIHOCESKY,pepco,Okres Jindrichuv Hradec,3
-USTECKY,pepco,Okres Usti nad Labem,3
-CENTRALBOHEMIA,pepco,Okres Kolin,2
-LIBERECKY,pepco,Okres Jablonec nad Nisou,3
-MORAVSKOSLEZSKY,pepco,Okres Frydek-Mistek,5
-CENTRALBOHEMIA,pepco,Okres Pribram,3
-CENTRALBOHEMIA,pepco,Okres Melnik,2
-KRALOVEHRADECKY,pepco,Okres Nachod,2
-OLOMOUCKY,pepco,unknown,4
-VYSOCINA,pepco,Okres Jihlava,3
-USTECKY,pepco,Okres Decin,3
-JIHOCESKY,pepco,Okres Ceske Budejovice,6
-USTECKY,pepco,Okres Louny,1
-LIBERECKY,pepco,Okres Ceska Lipa,2
-KARLOVARSKY,pepco,unknown,3
-KRALOVEHRADECKY,pepco,Okres Trutnov,2
-PRAHA,pepco,Praha 12,1
-USTECKY,pepco,Okres Chomutov,1
-PARDUBICKY,pepco,Okres Usti nad Orlici,2
-OLOMOUCKY,pepco,Okres Sumperk,2
-OLOMOUCKY,pepco,Okres Jesenik,1
-MORAVSKOSLEZSKY,pepco,Okres Bruntal,1
-KARLOVARSKY,pepco,Okres Karlovy Vary,2
-CENTRALBOHEMIA,pepco,Okres Praha-Vychod,1
-PLZENSKY,pepco,Okres Tachov,2
-USTECKY,pepco,Okres Litomerice,1
-MORAVSKOSLEZSKY,pepco,Okres Opava,3
-PLZENSKY,pepco,unknown,4
-PRAHA,pepco,Praha 4,3
-MORAVSKOSLEZSKY,pepco,Okres Novy Jicin,1
-VYSOCINA,pepco,Okres Trebic,1
-VYSOCINA,pepco,unknown,2
-PARDUBICKY,pepco,unknown,4
-JIHOCESKY,pepco,Okres Tabor,3
-PRAHA,pepco,Praha 2,2
-VYSOCINA,pepco,Okres Pelhrimov,1
-MORAVSKOSLEZSKY,pepco,Okres Karvina,3
-PRAHA,pepco,Praha 1,2
-VYSOCINA,pepco,Okres Zd'ar nad Sazavou,2
-CENTRALBOHEMIA,pepco,Okres Kladno,1
-PARDUBICKY,pepco,Okres Chrudim,1
-PRAHA,pepco,Praha 18,1
-CENTRALBOHEMIA,pepco,Okres Beroun,1
-ZLIN,pepco,Okres Uherske Hradiste,2
-ZLIN,pepco,Okres Vsetin,2
-OLOMOUCKY,pepco,Okres Prerov,1
-JIHOCESKY,pepco,Okres Cesky Krumlov,1
-VYSOCINA,pepco,Okres Havlickuv Brod,1
-ZLIN,pepco,Okres Kromeriz,1
-SOUTHMORAVIAN,pepco,Okres Znojmo,1
-CENTRALBOHEMIA,pepco,Okres Benesov,1
-SOUTHMORAVIAN,pepco,Okres Hodonin,1
+724,pepco,unknown,6
+514,pepco,Okres Praha-Zapad,5
+514,pepco,unknown,31
+532,pepco,Okres Svitavy,3
+80,pepco,Okres Ostrava-Mesto,6
+712,pepco,Okres Prostejov,3
+803,pepco,Mesto Brno,6
+803,pepco,unknown,15
+803,pepco,Okres Breclav,2
+209,pepco,Praha 8,4
+31,pepco,Okres Prachatice,2
+32,pepco,Okres Plzen-Mesto,9
+712,pepco,Okres Olomouc,6
+32,pepco,Okres Plzen-Jih,1
+802,pepco,Okres Teplice,2
+31,pepco,unknown,7
+514,pepco,Okres Mlada Boleslav,3
+532,pepco,Okres Pardubice,4
+803,pepco,Okres Blansko,2
+802,pepco,unknown,6
+514,pepco,Okres Nymburk,2
+209,pepco,Praha 9,5
+724,pepco,Okres Zlin,4
+803,pepco,Okres Vyskov,1
+513,pepco,Okres Semily,1
+52,pepco,Okres Rychnov nad Kneznou,1
+209,pepco,Praha 19,1
+52,pepco,unknown,2
+80,pepco,unknown,8
+514,pepco,Okres Kutna Hora,2
+209,pepco,Praha 14,2
+52,pepco,Okres Hradec Kralove,5
+412,pepco,Okres Cheb,3
+32,pepco,Okres Klatovy,1
+802,pepco,Okres Most,4
+513,pepco,Okres Liberec,3
+209,pepco,unknown,4
+31,pepco,Okres Pisek,2
+31,pepco,Okres Jindrichuv Hradec,3
+802,pepco,Okres Usti nad Labem,3
+514,pepco,Okres Kolin,2
+513,pepco,Okres Jablonec nad Nisou,3
+80,pepco,Okres Frydek-Mistek,5
+514,pepco,Okres Pribram,3
+514,pepco,Okres Melnik,2
+52,pepco,Okres Nachod,2
+712,pepco,unknown,4
+63,pepco,Okres Jihlava,3
+802,pepco,Okres Decin,3
+31,pepco,Okres Ceske Budejovice,6
+802,pepco,Okres Louny,1
+513,pepco,Okres Ceska Lipa,2
+412,pepco,unknown,3
+52,pepco,Okres Trutnov,2
+209,pepco,Praha 12,1
+802,pepco,Okres Chomutov,1
+532,pepco,Okres Usti nad Orlici,2
+712,pepco,Okres Sumperk,2
+712,pepco,Okres Jesenik,1
+80,pepco,Okres Bruntal,1
+412,pepco,Okres Karlovy Vary,2
+514,pepco,Okres Praha-Vychod,1
+32,pepco,Okres Tachov,2
+802,pepco,Okres Litomerice,1
+80,pepco,Okres Opava,3
+32,pepco,unknown,4
+209,pepco,Praha 4,3
+80,pepco,Okres Novy Jicin,1
+63,pepco,Okres Trebic,1
+63,pepco,unknown,2
+532,pepco,unknown,4
+31,pepco,Okres Tabor,3
+209,pepco,Praha 2,2
+63,pepco,Okres Pelhrimov,1
+80,pepco,Okres Karvina,3
+209,pepco,Praha 1,2
+63,pepco,Okres Zd'ar nad Sazavou,2
+514,pepco,Okres Kladno,1
+532,pepco,Okres Chrudim,1
+209,pepco,Praha 18,1
+514,pepco,Okres Beroun,1
+724,pepco,Okres Uherske Hradiste,2
+724,pepco,Okres Vsetin,2
+712,pepco,Okres Prerov,1
+31,pepco,Okres Cesky Krumlov,1
+63,pepco,Okres Havlickuv Brod,1
+724,pepco,Okres Kromeriz,1
+803,pepco,Okres Znojmo,1
+514,pepco,Okres Benesov,1
+803,pepco,Okres Hodonin,1
 UNKNOWN,petit_bateau,Prague,1
-PRAHA,pizza_hut_amrest,Praha,7
-CENTRALBOHEMIA,pizza_hut_amrest,Praha,2
-MORAVSKOSLEZSKY,pizza_hut_amrest,Ostrava,1
-PLZENSKY,pizza_hut_amrest,Plzeň,1
-SOUTHMORAVIAN,pizza_hut_amrest,Brno,1
-USTECKY,pizza_hut_amrest,Ústí nad Labem,1
-LIBERECKY,pizza_hut_amrest,Liberec,1
+209,pizza_hut_amrest,Praha,7
+514,pizza_hut_amrest,Praha,2
+80,pizza_hut_amrest,Ostrava,1
+32,pizza_hut_amrest,Plzeň,1
+803,pizza_hut_amrest,Brno,1
+802,pizza_hut_amrest,Ústí nad Labem,1
+513,pizza_hut_amrest,Liberec,1
 UNKNOWN,reebok,Hatě,1
 UNKNOWN,reebok,Praha 10,1
 UNKNOWN,reebok,Brno,1
@@ -2886,8 +2886,8 @@ UNKNOWN,renault,PŘEROV,2
 UNKNOWN,renault,HAVLÍČKŮV BROD,2
 UNKNOWN,renault,OLOMOUC,2
 UNKNOWN,rsg_group,Praha,1
-CENTRALBOHEMIA,samsonite_eu,Praha 4,1
-PRAHA,samsonite_eu,Praha 10,1
+514,samsonite_eu,Praha 4,1
+209,samsonite_eu,Praha 10,1
 UNKNOWN,scania,Brno,1
 UNKNOWN,scania,České Budějovice,1
 UNKNOWN,scania,Cheb,1
@@ -2906,145 +2906,145 @@ UNKNOWN,scania,Strakonice,1
 UNKNOWN,scania,Hnojnik,1
 UNKNOWN,scania,Ústi nad Labem,1
 UNKNOWN,scania,Vizovice,1
-MORAVSKOSLEZSKÝKRAJ,shell,CESKY TESIN,1
-MORAVSKOSLEZSKÝKRAJ,shell,TŘÍNEC 9,1
-MORAVSKOSLEZSKÝKRAJ,shell,HAVÍŘOV,1
-MORAVSKOSLEZSKÝKRAJ,shell,NÁVSÍ,1
-MORAVSKOSLEZSKÝKRAJ,shell,FRÝDEK - MÍSTEK,1
-MORAVSKOSLEZSKÝKRAJ,shell,ORLOVÁ - LUTYNĚ,1
-MORAVSKOSLEZSKÝKRAJ,shell,STAŘÍČ,1
-MORAVSKOSLEZSKÝKRAJ,shell,OSTRAVA - VRATIMOV,1
-MORAVSKOSLEZSKÝKRAJ,shell,OSTRAVA - SLEZSKÁ,1
-MORAVSKOSLEZSKÝKRAJ,shell,OSTRAVA - HRABŮVKA,1
-MORAVSKOSLEZSKÝKRAJ,shell,OSTRAVA 1,1
-MORAVSKOSLEZSKÝKRAJ,shell,ČELADNÁ,1
-MORAVSKOSLEZSKÝKRAJ,shell,OSTRAVA - SVINOV,1
-MORAVSKOSLEZSKÝKRAJ,shell,HLUČÍN,1
-JIHOMORAVSKÝKRAJ,shell,HODONÍN,1
-JIHOMORAVSKÝKRAJ,shell,HODONIN,1
-JIHOMORAVSKÝKRAJ,shell,LADNA U BRECLAVI,2
-JIHOMORAVSKÝKRAJ,shell,BOŘETICE,1
-ZLÍNSKÝKRAJ,shell,OSTROŽSKÁ NOVÁ VES,1
-JIHOMORAVSKÝKRAJ,shell,HUSTOPEČE,1
-ZLÍNSKÝKRAJ,shell,STARÉ MĚSTO,1
-JIHOMORAVSKÝKRAJ,shell,MIKULOV,1
-JIHOMORAVSKÝKRAJ,shell,SLAVKOV,1
-JIHOMORAVSKÝKRAJ,shell,ŠLAPANICE,1
-JIHOMORAVSKÝKRAJ,shell,VYŠKOV,1
-JIHOMORAVSKÝKRAJ,shell,MODŘICE,1
-ZLÍNSKÝKRAJ,shell,NAPAJEDLA,1
-JIHOMORAVSKÝKRAJ,shell,IVANOVICE NA HANÉ,1
-JIHOMORAVSKÝKRAJ,shell,BRNO,9
-JIHOMORAVSKÝKRAJ,shell,BRNO - VINOHRADY,1
-JIHOMORAVSKÝKRAJ,shell,PUSTIMĚŘ,1
-ZLÍNSKÝKRAJ,shell,ZLÍN,2
-ZLÍNSKÝKRAJ,shell,HULÍN,1
-OLOMOUCKÝKRAJ,shell,PROSTĚJOV,1
-OLOMOUCKÝKRAJ,shell,KRČMAŇ,1
-KRÁLOVÉHRADECKÝKRAJ,shell,TRUTNOV,1
-LIBERECKÝKRAJ,shell,STUDENEC U HOREK,1
-KRÁLOVÉHRADECKÝKRAJ,shell,NACHOD,1
-KARLOVARSKÝKRAJ,shell,CHEB,1
-PLZENSKÝKRAJ,shell,SVATÁ KATEŘINA - ROZVADOV,2
-KARLOVARSKÝKRAJ,shell,KARLOVY VARY,1
-KARLOVARSKÝKRAJ,shell,TOUZIM,1
-PLZENSKÝKRAJ,shell,BOR U TACHOVA,2
-KARLOVARSKÝKRAJ,shell,OSTROV,1
-HLAVNÍMESTOPRAHA,shell,PRAHA 4,4
-HLAVNÍMESTOPRAHA,shell,PRAHA 10,6
-HLAVNÍMESTOPRAHA,shell,PRAHA 5,4
-HLAVNÍMESTOPRAHA,shell,PRAHA,1
-HLAVNÍMESTOPRAHA,shell,PRAHA 3,1
-HLAVNÍMESTOPRAHA,shell,PRAHA MALEŠICE,1
-STREDOCESKÝKRAJ,shell,DOLNÍ BŘEŽANY,1
-HLAVNÍMESTOPRAHA,shell,PRAHA 9,3
-HLAVNÍMESTOPRAHA,shell,PRAHA 14,1
-HLAVNÍMESTOPRAHA,shell,PRAHA 6,1
-STREDOCESKÝKRAJ,shell,NUPAKY,1
-STREDOCESKÝKRAJ,shell,ŘÍČANY,1
-HLAVNÍMESTOPRAHA,shell,HORNÍ POČERNICE,1
-HLAVNÍMESTOPRAHA,shell,PRAHA - RUZYNĚ,1
-STREDOCESKÝKRAJ,shell,KRALUPY NAD VLTAVOU,1
-STREDOCESKÝKRAJ,shell,POŘÍČÍ NAD SÁZAVOU,1
-STREDOCESKÝKRAJ,shell,KLADNO,2
-STREDOCESKÝKRAJ,shell,NELAHOZEVES,1
-STREDOCESKÝKRAJ,shell,DOBŘÍŠ,1
-STREDOCESKÝKRAJ,shell,SLANÝ,1
-STREDOCESKÝKRAJ,shell,MĚLNÍK,1
-STREDOCESKÝKRAJ,shell,STOCHOV,1
-STREDOCESKÝKRAJ,shell,VŠECHLAPY,1
-ÚSTECKÝKRAJ,shell,ROUDNICE NAD LABEM,1
-STREDOCESKÝKRAJ,shell,VOTICE,1
-STREDOCESKÝKRAJ,shell,PÍSKOVÁ LHOTA,1
-STREDOCESKÝKRAJ,shell,MLADÁ BOLESLAV,1
-STREDOCESKÝKRAJ,shell,KOLÍN,1
-STREDOCESKÝKRAJ,shell,KOLIN,1
-STREDOCESKÝKRAJ,shell,KALNA,1
-ÚSTECKÝKRAJ,shell,LOUNY,1
-STREDOCESKÝKRAJ,shell,MNICHOVO HRADIŠTĚ,1
-JIHOCESKÝKRAJ,shell,TÁBOR,1
-LIBERECKÝKRAJ,shell,ČESKÁ LÍPA,1
-JIHOCESKÝKRAJ,shell,SEZIMOVO ÚSTÍ,1
-ÚSTECKÝKRAJ,shell,DĚČÍN 5,1
-ÚSTECKÝKRAJ,shell,TEPLICE,2
-ÚSTECKÝKRAJ,shell,ÚSTÍ NAD LABEM,1
-ÚSTECKÝKRAJ,shell,HORA SVATÉHO ŠEBESTIÁNA,1
-ÚSTECKÝKRAJ,shell,MOST,2
-ÚSTECKÝKRAJ,shell,CHOMUTOV,2
-ÚSTECKÝKRAJ,shell,KADAŇ,1
-STREDOCESKÝKRAJ,shell,KUTNÁ HORA,1
-STREDOCESKÝKRAJ,shell,DOBŠICE,1
-PARDUBICKÝKRAJ,shell,PARDUBICE,2
-PARDUBICKÝKRAJ,shell,CHRUDIM,1
-KRÁLOVÉHRADECKÝKRAJ,shell,HRADEC KRÁLOVÉ,4
-VYSOCINA,shell,HAVLÍČKŮV BROD,1
-PARDUBICKÝKRAJ,shell,DOLNÍ ROVEŇ,2
-KRÁLOVÉHRADECKÝKRAJ,shell,OSTROMĚŘ,1
-VYSOCINA,shell,HUMPOLEC,1
-KRÁLOVÉHRADECKÝKRAJ,shell,JIČÍN,1
-VYSOCINA,shell,PELHŘIMOV,1
-VYSOCINA,shell,JIHLAVA,1
-LIBERECKÝKRAJ,shell,PŘÍŠOVICE,2
-LIBERECKÝKRAJ,shell,SEMILY,1
-LIBERECKÝKRAJ,shell,JABLONEC NAD NISOU,2
-LIBERECKÝKRAJ,shell,LIBEREC 1,1
-PLZENSKÝKRAJ,shell,SUŠICE,1
-PLZENSKÝKRAJ,shell,KLATOVY,1
-PLZENSKÝKRAJ,shell,HORŠOVSKÝ TÝN,1
-JIHOMORAVSKÝKRAJ,shell,ZNOJMO,1
-JIHOMORAVSKÝKRAJ,shell,KUCHAŘOVICE,1
-VYSOCINA,shell,TŘEBÍČ,1
-JIHOCESKÝKRAJ,shell,TŘEBOŇ,1
-VYSOCINA,shell,VELKÉ MEZIŘÍČÍ,1
-VYSOCINA,shell,MĚŘÍN,1
-OLOMOUCKÝKRAJ,shell,DASKABÁT,1
-OLOMOUCKÝKRAJ,shell,OLOMOUC,2
-ZLÍNSKÝKRAJ,shell,BYSTŘICE POD HOSTÝNEM,1
-OLOMOUCKÝKRAJ,shell,VRAZNE,2
-OLOMOUCKÝKRAJ,shell,LITOVEL,1
-ZLÍNSKÝKRAJ,shell,VALAŠSKÉ MEZIŘÍČÍ,1
-MORAVSKOSLEZSKÝKRAJ,shell,NOVÝ JIČÍN,1
-MORAVSKOSLEZSKÝKRAJ,shell,VELKÉ ALBRECHTICE,1
-ZLÍNSKÝKRAJ,shell,VSETÍN,1
-ZLÍNSKÝKRAJ,shell,VIZOVICE,1
-MORAVSKOSLEZSKÝKRAJ,shell,OPAVA,1
-OLOMOUCKÝKRAJ,shell,ZÁBŘEH,1
-MORAVSKOSLEZSKÝKRAJ,shell,OPAVA 5,1
-OLOMOUCKÝKRAJ,shell,ŠUMPERK,1
-JIHOMORAVSKÝKRAJ,shell,LETOVICE,1
-LIBERECKÝKRAJ,shell,LIBEREC 10,1
-PARDUBICKÝKRAJ,shell,SVITAVY - LAČNOV,1
-PARDUBICKÝKRAJ,shell,POLIČKA,1
-PARDUBICKÝKRAJ,shell,ÚSTÍ NAD ORLICÍ,1
-PARDUBICKÝKRAJ,shell,VYSOKÉ MÝTO,1
-JIHOMORAVSKÝKRAJ,shell,POPŮVKY,1
-JIHOMORAVSKÝKRAJ,shell,ROSICE,1
-JIHOCESKÝKRAJ,shell,PÍSEK,1
-JIHOCESKÝKRAJ,shell,TÝN NAD VLTAVOU,1
-JIHOCESKÝKRAJ,shell,ČESKÉ BUDĚJOVICE,2
-JIHOCESKÝKRAJ,shell,BORŠOV NAD VLTAVOU,1
-PLZENSKÝKRAJ,shell,ROKYCANY,2
-PLZENSKÝKRAJ,shell,PLZEŇ,4
+80,shell,CESKY TESIN,1
+80,shell,TŘÍNEC 9,1
+80,shell,HAVÍŘOV,1
+80,shell,NÁVSÍ,1
+80,shell,FRÝDEK - MÍSTEK,1
+80,shell,ORLOVÁ - LUTYNĚ,1
+80,shell,STAŘÍČ,1
+80,shell,OSTRAVA - VRATIMOV,1
+80,shell,OSTRAVA - SLEZSKÁ,1
+80,shell,OSTRAVA - HRABŮVKA,1
+80,shell,OSTRAVA 1,1
+80,shell,ČELADNÁ,1
+80,shell,OSTRAVA - SVINOV,1
+80,shell,HLUČÍN,1
+64,shell,HODONÍN,1
+64,shell,HODONIN,1
+64,shell,LADNA U BRECLAVI,2
+64,shell,BOŘETICE,1
+72,shell,OSTROŽSKÁ NOVÁ VES,1
+64,shell,HUSTOPEČE,1
+72,shell,STARÉ MĚSTO,1
+64,shell,MIKULOV,1
+64,shell,SLAVKOV,1
+64,shell,ŠLAPANICE,1
+64,shell,VYŠKOV,1
+64,shell,MODŘICE,1
+72,shell,NAPAJEDLA,1
+64,shell,IVANOVICE NA HANÉ,1
+64,shell,BRNO,9
+64,shell,BRNO - VINOHRADY,1
+64,shell,PUSTIMĚŘ,1
+72,shell,ZLÍN,2
+72,shell,HULÍN,1
+71,shell,PROSTĚJOV,1
+71,shell,KRČMAŇ,1
+52,shell,TRUTNOV,1
+51,shell,STUDENEC U HOREK,1
+52,shell,NACHOD,1
+41,shell,CHEB,1
+32,shell,SVATÁ KATEŘINA - ROZVADOV,2
+41,shell,KARLOVY VARY,1
+41,shell,TOUZIM,1
+32,shell,BOR U TACHOVA,2
+41,shell,OSTROV,1
+10,shell,PRAHA 4,4
+10,shell,PRAHA 10,6
+10,shell,PRAHA 5,4
+10,shell,PRAHA,1
+10,shell,PRAHA 3,1
+10,shell,PRAHA MALEŠICE,1
+20,shell,DOLNÍ BŘEŽANY,1
+10,shell,PRAHA 9,3
+10,shell,PRAHA 14,1
+10,shell,PRAHA 6,1
+20,shell,NUPAKY,1
+20,shell,ŘÍČANY,1
+10,shell,HORNÍ POČERNICE,1
+10,shell,PRAHA - RUZYNĚ,1
+20,shell,KRALUPY NAD VLTAVOU,1
+20,shell,POŘÍČÍ NAD SÁZAVOU,1
+20,shell,KLADNO,2
+20,shell,NELAHOZEVES,1
+20,shell,DOBŘÍŠ,1
+20,shell,SLANÝ,1
+20,shell,MĚLNÍK,1
+20,shell,STOCHOV,1
+20,shell,VŠECHLAPY,1
+42,shell,ROUDNICE NAD LABEM,1
+20,shell,VOTICE,1
+20,shell,PÍSKOVÁ LHOTA,1
+20,shell,MLADÁ BOLESLAV,1
+20,shell,KOLÍN,1
+20,shell,KOLIN,1
+20,shell,KALNA,1
+42,shell,LOUNY,1
+20,shell,MNICHOVO HRADIŠTĚ,1
+31,shell,TÁBOR,1
+51,shell,ČESKÁ LÍPA,1
+31,shell,SEZIMOVO ÚSTÍ,1
+42,shell,DĚČÍN 5,1
+42,shell,TEPLICE,2
+42,shell,ÚSTÍ NAD LABEM,1
+42,shell,HORA SVATÉHO ŠEBESTIÁNA,1
+42,shell,MOST,2
+42,shell,CHOMUTOV,2
+42,shell,KADAŇ,1
+20,shell,KUTNÁ HORA,1
+20,shell,DOBŠICE,1
+53,shell,PARDUBICE,2
+53,shell,CHRUDIM,1
+52,shell,HRADEC KRÁLOVÉ,4
+63,shell,HAVLÍČKŮV BROD,1
+53,shell,DOLNÍ ROVEŇ,2
+52,shell,OSTROMĚŘ,1
+63,shell,HUMPOLEC,1
+52,shell,JIČÍN,1
+63,shell,PELHŘIMOV,1
+63,shell,JIHLAVA,1
+51,shell,PŘÍŠOVICE,2
+51,shell,SEMILY,1
+51,shell,JABLONEC NAD NISOU,2
+51,shell,LIBEREC 1,1
+32,shell,SUŠICE,1
+32,shell,KLATOVY,1
+32,shell,HORŠOVSKÝ TÝN,1
+64,shell,ZNOJMO,1
+64,shell,KUCHAŘOVICE,1
+63,shell,TŘEBÍČ,1
+31,shell,TŘEBOŇ,1
+63,shell,VELKÉ MEZIŘÍČÍ,1
+63,shell,MĚŘÍN,1
+71,shell,DASKABÁT,1
+71,shell,OLOMOUC,2
+72,shell,BYSTŘICE POD HOSTÝNEM,1
+71,shell,VRAZNE,2
+71,shell,LITOVEL,1
+72,shell,VALAŠSKÉ MEZIŘÍČÍ,1
+80,shell,NOVÝ JIČÍN,1
+80,shell,VELKÉ ALBRECHTICE,1
+72,shell,VSETÍN,1
+72,shell,VIZOVICE,1
+80,shell,OPAVA,1
+71,shell,ZÁBŘEH,1
+80,shell,OPAVA 5,1
+71,shell,ŠUMPERK,1
+64,shell,LETOVICE,1
+51,shell,LIBEREC 10,1
+53,shell,SVITAVY - LAČNOV,1
+53,shell,POLIČKA,1
+53,shell,ÚSTÍ NAD ORLICÍ,1
+53,shell,VYSOKÉ MÝTO,1
+64,shell,POPŮVKY,1
+64,shell,ROSICE,1
+31,shell,PÍSEK,1
+31,shell,TÝN NAD VLTAVOU,1
+31,shell,ČESKÉ BUDĚJOVICE,2
+31,shell,BORŠOV NAD VLTAVOU,1
+32,shell,ROKYCANY,2
+32,shell,PLZEŇ,4
 UNKNOWN,sixt,Praha,4
 UNKNOWN,sixt,Mosnov,1
 UNKNOWN,sixt,Brno,2
@@ -3064,115 +3064,114 @@ K,skoda,unknown,9
 E,skoda,unknown,11
 L,skoda,unknown,10
 M,skoda,unknown,12
-JIHOMORAVSKÝKRAJ,smart,Brno - Dolní Heršpice,1
-OLOMOUCKÝ,smart,Olomouc,1
-MORAVSKOSLEZSKÝ,smart,Ostrava - Vítkovice,1
-JIHOMORAVSKÝKRAJ,smart,Brno - Židenice,1
-KRÁLOVEHRADECKÝ,smart,Hradec Králové,1
-HLAVNÍMĚSTOPRAHA,smart,Praha - Chodov,1
-HLAVNÍMĚSTOPRAHA,smart,Praha - Stodůlky,1
-ÚSTECKÝ,smart,Ústí nad Labem,1
-CENTRALBOHEMIA,speed_queen,Mlada Boleslav,1
-PRAHA,speed_queen,Praha,5
-KRALOVEHRADECKY,speed_queen,Hradec Králové,1
-CENTRALBOHEMIA,speed_queen,Praha,1
-OLOMOUCKY,speed_queen,Přerov,1
-PRAHA,speed_queen,Praha 8,1
-SOUTHMORAVIAN,speed_queen,Brno,4
-OLOMOUCKY,speed_queen,Olomouc,3
-PARDUBICKY,speed_queen,Pardubice Iii - Studánka,1
-CENTRALBOHEMIA,speed_queen,Kolín,1
-USTECKY,speed_queen,Teplice,1
-JIHOCESKY,speed_queen,Ceské Budejovice,1
-USTECKY,speed_queen,Usti Nad Labem,1
-LIBERECKY,speed_queen,Liberec,1
-PRAHA,speed_queen,Praha10,1
-PRAHA,speed_queen,Praha 4,1
-PLZENSKY,speed_queen,Plzen-Bolevec,1
-SOUTHMORAVIAN,speed_queen,Brno - Slatina,1
-PLZENSKY,speed_queen,Plzeh 3-Doudlevce,1
-CENTRALBOHEMIA,speed_queen,Praha 8,1
-ZLIN,speed_queen,Zlin,1
-PARDUBICKY,speed_queen,Pardubice,1
-OLOMOUCKY,speed_queen,Mohelnice,1
-OLOMOUC,speed_queen,Olomouc,1
-PLZENSKY,starbucks_eu,Plzen,1
-KARLOVARSKY,starbucks_eu,Karlovy   Vary,1
-PRAHA,starbucks_eu,Praha,15
-CENTRALBOHEMIA,starbucks_eu,Prague,3
-CENTRALBOHEMIA,starbucks_eu,Praha,5
-PRAHA,starbucks_eu,Prague,14
-PRAHA,starbucks_eu,Praha 5,1
-CENTRALBOHEMIA,starbucks_eu,Mlada   Boleslav,1
-LIBERECKY,starbucks_eu,Liberec,1
-PARDUBICKY,starbucks_eu,Pardubice,1
-VYSOCINA,starbucks_eu,Jihlava,1
-KRALOVEHRADECKY,starbucks_eu,Hradec   Kralove,1
-CENTRALBOHEMIA,starbucks_eu,Kladno,1
-USTECKY,starbucks_eu,Teplice,1
-SOUTHMORAVIAN,starbucks_eu,Chvalovice,1
-SOUTHMORAVIAN,starbucks_eu,Brno,4
-OLOMOUCKY,starbucks_eu,Olomouc,1
-MORAVSKOSLEZSKY,starbucks_eu,Ostrava,2
+64,smart,Brno - Dolní Heršpice,1
+712,smart,Olomouc,1
+80,smart,Ostrava - Vítkovice,1
+64,smart,Brno - Židenice,1
+52,smart,Hradec Králové,1
+10,smart,Praha - Chodov,1
+10,smart,Praha - Stodůlky,1
+42,smart,Ústí nad Labem,1
+514,speed_queen,Mlada Boleslav,1
+209,speed_queen,Praha,5
+52,speed_queen,Hradec Králové,1
+514,speed_queen,Praha,1
+712,speed_queen,Přerov,1
+209,speed_queen,Praha 8,1
+803,speed_queen,Brno,4
+712,speed_queen,Olomouc,4
+532,speed_queen,Pardubice Iii - Studánka,1
+514,speed_queen,Kolín,1
+802,speed_queen,Teplice,1
+31,speed_queen,Ceské Budejovice,1
+802,speed_queen,Usti Nad Labem,1
+513,speed_queen,Liberec,1
+209,speed_queen,Praha10,1
+209,speed_queen,Praha 4,1
+32,speed_queen,Plzen-Bolevec,1
+803,speed_queen,Brno - Slatina,1
+32,speed_queen,Plzeh 3-Doudlevce,1
+514,speed_queen,Praha 8,1
+724,speed_queen,Zlin,1
+532,speed_queen,Pardubice,1
+712,speed_queen,Mohelnice,1
+32,starbucks_eu,Plzen,1
+412,starbucks_eu,Karlovy   Vary,1
+209,starbucks_eu,Praha,15
+514,starbucks_eu,Prague,3
+514,starbucks_eu,Praha,5
+209,starbucks_eu,Prague,14
+209,starbucks_eu,Praha 5,1
+514,starbucks_eu,Mlada   Boleslav,1
+513,starbucks_eu,Liberec,1
+532,starbucks_eu,Pardubice,1
+63,starbucks_eu,Jihlava,1
+52,starbucks_eu,Hradec   Kralove,1
+514,starbucks_eu,Kladno,1
+802,starbucks_eu,Teplice,1
+803,starbucks_eu,Chvalovice,1
+803,starbucks_eu,Brno,4
+712,starbucks_eu,Olomouc,1
+80,starbucks_eu,Ostrava,2
 UNKNOWN,subway,Praha,1
 UNKNOWN,subway,Prague,3
 UNKNOWN,subway,Brno,4
 UNKNOWN,subway,Ostrava,2
 UNKNOWN,subway,Olomouc,1
-PLZEŇSKÝKRAJ,tedi,Plzeň,2
-STŘEDOČESKÝKRAJ,tedi,Rakovnik,1
-ÚSTECKÝKRAJ,tedi,Most,1
-OLOMOUCKÝKRAJ,tedi,Most,1
-ÚSTECKÝKRAJ,tedi,Litvínov,1
-KARLOVARSKÝKRAJ,tedi,Cheb,1
-ÚSTECKÝKRAJ,tedi,Teplice,1
-JIHOČESKÝKRAJ,tedi,České Budějovice,1
-JIHOČESKÝKRAJ,tedi,Tábor,1
-HLAVNÍMĚSTOPRAHA,tedi,Praha 10,1
-HLAVNÍMĚSTOPRAHA,tedi,Praha-Štěrboholy,1
-STŘEDOČESKÝKRAJ,tedi,Úvaly,1
-HLAVNÍMĚSTOPRAHA,tedi,Praha 1 - Nové Město,1
-HLAVNÍMĚSTOPRAHA,tedi,Praha 5,1
-STŘEDOČESKÝKRAJ,tedi,Kutna Hora,1
-KRAJVYSOČINA,tedi,Humpolec,1
-STŘEDOČESKÝKRAJ,tedi,Kladno,2
-STŘEDOČESKÝKRAJ,tedi,Mělník,1
-STŘEDOČESKÝKRAJ,tedi,Kosmonosy,1
-LIBERECKÝKRAJ,tedi,Liberec,1
-KRÁLOVÉHRADECKÝKRAJ,tedi,Hradec Králové,1
-LIBERECKÝKRAJ,tedi,Jablonec nad Nisou,1
-PARDUBICKÝKRAJ,tedi,Chrudim,1
-KRAJVYSOČINA,tedi,Jihlava,1
-KRAJVYSOČINA,tedi,Moravské Budějovice,1
-PARDUBICKÝKRAJ,tedi,Pardubice I,1
-JIHOMORAVSKÝKRAJ,tedi,Znojmo,1
-ZLÍNSKÝKRAJ,tedi,Uherské Hradiště,1
-JIHOMORAVSKÝKRAJ,tedi,Staré Mesto,1
-ZLÍNSKÝKRAJ,tedi,Kroměříž,1
-OLOMOUCKÝKRAJ,tedi,Přerov,1
-OLOMOUCKÝKRAJ,tedi,Velký Týnec 2,1
-OLOMOUCKÝKRAJ,tedi,Olomouc,1
-MORAVSKOSLEZSKÝKRAJ,tedi,Nový Jičín,1
-MORAVSKOSLEZSKÝKRAJ,tedi,Opava,2
-MORAVSKOSLEZSKÝKRAJ,tedi,Frýdlant nad Ostravicí,1
-MORAVSKOSLEZSKÝKRAJ,tedi,Frenštát pod Radhoštěm,1
-MORAVSKOSLEZSKÝKRAJ,tedi,Český Těšín,1
-MORAVSKOSLEZSKÝKRAJ,tedi,Karviná,2
-MORAVSKOSLEZSKÝKRAJ,tedi,Havířov,1
-MORAVSKOSLEZSKÝKRAJ,tedi,Ostrava - Dubina,1
-MORAVSKOSLEZSKÝKRAJ,tedi,Ostrava,1
-MORAVSKOSLEZSKÝKRAJ,tedi,Ostrava-Třebovice,1
-MORAVSKOSLEZSKÝKRAJ,tedi,Ostrava-Plesná,1
-JIHOMORAVSKÝKRAJ,tedi,Kuřim,1
-JIHOMORAVSKÝKRAJ,tedi,Blansko,1
-PARDUBICKÝKRAJ,tedi,Moravská Třebová,1
-OLOMOUCKÝKRAJ,tedi,Zábřeh,1
-OLOMOUCKÝKRAJ,tedi,Prostějov,1
+32,tedi,Plzeň,2
+20,tedi,Rakovnik,1
+42,tedi,Most,1
+71,tedi,Most,1
+42,tedi,Litvínov,1
+41,tedi,Cheb,1
+42,tedi,Teplice,1
+31,tedi,České Budějovice,1
+31,tedi,Tábor,1
+10,tedi,Praha 10,1
+10,tedi,Praha-Štěrboholy,1
+20,tedi,Úvaly,1
+10,tedi,Praha 1 - Nové Město,1
+10,tedi,Praha 5,1
+20,tedi,Kutna Hora,1
+63,tedi,Humpolec,1
+20,tedi,Kladno,2
+20,tedi,Mělník,1
+20,tedi,Kosmonosy,1
+51,tedi,Liberec,1
+52,tedi,Hradec Králové,1
+51,tedi,Jablonec nad Nisou,1
+53,tedi,Chrudim,1
+63,tedi,Jihlava,1
+63,tedi,Moravské Budějovice,1
+53,tedi,Pardubice I,1
+64,tedi,Znojmo,1
+72,tedi,Uherské Hradiště,1
+64,tedi,Staré Mesto,1
+72,tedi,Kroměříž,1
+71,tedi,Přerov,1
+71,tedi,Velký Týnec 2,1
+71,tedi,Olomouc,1
+80,tedi,Nový Jičín,1
+80,tedi,Opava,2
+80,tedi,Frýdlant nad Ostravicí,1
+80,tedi,Frenštát pod Radhoštěm,1
+80,tedi,Český Těšín,1
+80,tedi,Karviná,2
+80,tedi,Havířov,1
+80,tedi,Ostrava - Dubina,1
+80,tedi,Ostrava,1
+80,tedi,Ostrava-Třebovice,1
+80,tedi,Ostrava-Plesná,1
+64,tedi,Kuřim,1
+64,tedi,Blansko,1
+53,tedi,Moravská Třebová,1
+71,tedi,Zábřeh,1
+71,tedi,Prostějov,1
 UNKNOWN,the_north_face_eu,Prague,2
 UNKNOWN,the_north_face_eu,Liberec,1
 UNKNOWN,the_north_face_eu,Ostrava,1
-SOUTHMORAVIAN,tier,unknown,2
-SOUTHMORAVIAN,tier,Mesto Brno,3
+803,tier,unknown,2
+803,tier,Mesto Brno,3
 UNKNOWN,timberland,Brno - Modrice,1
 UNKNOWN,tommy_hilfiger,Prague,5
 UNKNOWN,tommy_hilfiger,Ostrava,2
@@ -3271,178 +3270,178 @@ UNKNOWN,totalenergies,VRCHLABI,1
 UNKNOWN,totalenergies,ZDIREC NAD DOUBRAVOU,1
 UNKNOWN,totalenergies,ZELEZNA RUDA,1
 UNKNOWN,totalenergies,ZLIN,1
-PLZENSKY,travelex,Rozvadov,1
-CENTRALBOHEMIA,travelex,Praha 6,2
-CENTRALBOHEMIA,travelex,Prague 6,4
-DOWOLNY,tui,Aš,1
-DOWOLNY,tui,Bast,1
-DOWOLNY,tui,Benesov,1
-DOWOLNY,tui,Beroun,1
-DOWOLNY,tui,Bilina,1
-DOWOLNY,tui,Bilovec,1
-DOWOLNY,tui,Bohumin,2
-DOWOLNY,tui,Brandys nad Labem,1
-DOWOLNY,tui,Breclav,1
-DOWOLNY,tui,Brno,11
-DOWOLNY,tui,Bystnce pod Hostynem,1
-DOWOLNY,tui,Cernosice,2
-DOWOLNY,tui,Cerveny Kostelec,1
-DOWOLNY,tui,Ceska Kamenice,1
-DOWOLNY,tui,Ceske Budejovice,2
-DOWOLNY,tui,Cheb,4
-DOWOLNY,tui,Chlumec nad Cidlinou,2
-DOWOLNY,tui,Chomutov,1
-DOWOLNY,tui,Czeski Cieszyn,1
-DOWOLNY,tui,Czeskie Budziejowice,2
-DOWOLNY,tui,Decin,2
-DOWOLNY,tui,Divci Hrad,1
-DOWOLNY,tui,Dobrin,1
-DOWOLNY,tui,Dolni Bela,1
-DOWOLNY,tui,Doubravice nad Svitavou,1
-DOWOLNY,tui,Frenstat pod Radhostem,1
-DOWOLNY,tui,Frydek Mistek,6
-DOWOLNY,tui,Fulnek,1
-DOWOLNY,tui,Hardec Kralove,1
-DOWOLNY,tui,Havirov,5
-DOWOLNY,tui,Havirov-Mesto,1
-DOWOLNY,tui,Havlickuv Brod,1
-DOWOLNY,tui,Hlinsko,1
-DOWOLNY,tui,Hlucin,2
-DOWOLNY,tui,Hodonin,1
-DOWOLNY,tui,Horní Beřkovice,1
-DOWOLNY,tui,Horomerice,1
-DOWOLNY,tui,Hostinne,1
-DOWOLNY,tui,Hostivice,1
-DOWOLNY,tui,Hostomice,1
-DOWOLNY,tui,Hradec Kralove,3
-DOWOLNY,tui,Hranice,2
-DOWOLNY,tui,Hronov,1
-DOWOLNY,tui,Humpolec,1
-DOWOLNY,tui,Jablonec nad Nisou,3
-DOWOLNY,tui,Jicin,2
-DOWOLNY,tui,Jihlava,4
-DOWOLNY,tui,Jilove,1
-DOWOLNY,tui,Jindrichuv Hradec,1
-DOWOLNY,tui,Jinočany,1
-DOWOLNY,tui,KLY-Melnik,1
-DOWOLNY,tui,Karlovy Vary,1
-DOWOLNY,tui,Karvina,4
-DOWOLNY,tui,Karvina-Hranice,1
-DOWOLNY,tui,Kladno,7
-DOWOLNY,tui,Klasterec nad Ohri,1
-DOWOLNY,tui,Klatovy,1
-DOWOLNY,tui,Klobouky u Brno,1
-DOWOLNY,tui,Kly,1
-DOWOLNY,tui,Koci,1
-DOWOLNY,tui,Kolin,1
-DOWOLNY,tui,Koprivnice,3
-DOWOLNY,tui,Kraliky,1
-DOWOLNY,tui,Kraslice,1
-DOWOLNY,tui,Kravare,1
-DOWOLNY,tui,Krnov,4
-DOWOLNY,tui,Lanskroun,1
-DOWOLNY,tui,Letohrad,1
-DOWOLNY,tui,Liberec,3
-DOWOLNY,tui,Litomerice,1
-DOWOLNY,tui,Litvinov,1
-DOWOLNY,tui,Lomnice - Tyn,1
-DOWOLNY,tui,Louny,1
-DOWOLNY,tui,Luhacovice,1
-DOWOLNY,tui,Lysa nad Labem,3
-DOWOLNY,tui,Melnik,2
-DOWOLNY,tui,Mikulov,1
-DOWOLNY,tui,Mlada Boleslav,1
-DOWOLNY,tui,Mnichovice - Myslin	,1
-DOWOLNY,tui,Mnichovo Hradiste,1
-DOWOLNY,tui,Mnisek pod Brdy,1
-DOWOLNY,tui,Most,4
-DOWOLNY,tui,Most - Vtelno,1
-DOWOLNY,tui,Napajedla,1
-DOWOLNY,tui,Nove Straseci,2
-DOWOLNY,tui,Novy Jicin,2
-DOWOLNY,tui,Nový Malin,1
-DOWOLNY,tui,Nupaky,1
-DOWOLNY,tui,Olomouc,1
-DOWOLNY,tui,Opava,4
-DOWOLNY,tui,Orlova-Lutyne,2
-DOWOLNY,tui,Ostrava,16
-DOWOLNY,tui,Ostrava-Poruba,1
-DOWOLNY,tui,Ostrava-Privoz,1
-DOWOLNY,tui,Otrokovice,1
-DOWOLNY,tui,Otvice,1
-DOWOLNY,tui,Pardubice,3
-DOWOLNY,tui,Petrovice,1
-DOWOLNY,tui,Petrovice u Karvine,1
-DOWOLNY,tui,Pilzno,3
-DOWOLNY,tui,Pisek,1
-DOWOLNY,tui,Plzen-Doubravka,1
-DOWOLNY,tui,Pohorelice,1
-DOWOLNY,tui,Policka-Mesto,1
-DOWOLNY,tui,Prachatice,1
-DOWOLNY,tui,Praga,56
-DOWOLNY,tui,Praga Mala Strana,1
-DOWOLNY,tui,Praha,2
-DOWOLNY,tui,Praha 6,1
-DOWOLNY,tui,Praha 8,1
-DOWOLNY,tui,Prelouc,2
-DOWOLNY,tui,Pribram,2
-DOWOLNY,tui,Prostejov,1
-DOWOLNY,tui,Radonice,1
-DOWOLNY,tui,Rakovnik,2
-DOWOLNY,tui,Revnice,2
-DOWOLNY,tui,Roudnice,1
-DOWOLNY,tui,Roznov pod Radhostem,1
-DOWOLNY,tui,Roztoky,1
-DOWOLNY,tui,Roztoky u Prahy,2
-DOWOLNY,tui,Sadska,1
-DOWOLNY,tui,Smecno,1
-DOWOLNY,tui,Sokolov,1
-DOWOLNY,tui,Stara Boleslav,1
-DOWOLNY,tui,Statenice,1
-DOWOLNY,tui,Strakonice,2
-DOWOLNY,tui,Sumvald,1
-DOWOLNY,tui,Sušice,1
-DOWOLNY,tui,Tanvald,1
-DOWOLNY,tui,Teplice,3
-DOWOLNY,tui,Trebechovice pod Orebem ,1
-DOWOLNY,tui,Trebic,2
-DOWOLNY,tui,Trhove Sviny,1
-DOWOLNY,tui,Trinec,4
-DOWOLNY,tui,Trutnov,1
-DOWOLNY,tui,Trzyniec,1
-DOWOLNY,tui,Tábor,1
-DOWOLNY,tui,Třebíč,1
-DOWOLNY,tui,Uherske Hradiste,1
-DOWOLNY,tui,Uhersky Brod,1
-DOWOLNY,tui,Usti nad Labem,3
-DOWOLNY,tui,Usti nad Orlici,1
-DOWOLNY,tui,Uvaly,1
-DOWOLNY,tui,Valasske Mezirici,1
-DOWOLNY,tui,Velesovice,1
-DOWOLNY,tui,Velke Bilovice,1
-DOWOLNY,tui,Velke Popovice,1
-DOWOLNY,tui,Velky Beranov,1
-DOWOLNY,tui,Vlkava,1
-DOWOLNY,tui,Vodňany,1
-DOWOLNY,tui,Vsetin,2
-DOWOLNY,tui,Vyskov,1
-DOWOLNY,tui,Zakrany,1
-DOWOLNY,tui,Zdar nad Sazavou,2
-DOWOLNY,tui,Zelesice,1
-DOWOLNY,tui,Zlin,4
-DOWOLNY,tui,Znojmo,2
-DOWOLNY,tui,Zverinek,1
-DOWOLNY,tui,Ústí nad Labem,1
-DOWOLNY,tui,Česká Kamenice,1
-DOWOLNY,tui,Český Krumlov,1
-DOWOLNY,tui,Šumperk,1
-DOWOLNY,tui,Jilemnice,1
-DOWOLNY,tui,Lipov,1
-DOWOLNY,tui,Nový Hradec Králové,1
-DOWOLNY,tui,Podbořany,1
-DOWOLNY,tui,Skuteč,1
-DOWOLNY,tui,Veselí nad Moravou,1
-DOWOLNY,tui,Říčany,1
+32,travelex,Rozvadov,1
+514,travelex,Praha 6,2
+514,travelex,Prague 6,4
+204,tui,Aš,1
+204,tui,Bast,1
+204,tui,Benesov,1
+204,tui,Beroun,1
+204,tui,Bilina,1
+204,tui,Bilovec,1
+204,tui,Bohumin,2
+204,tui,Brandys nad Labem,1
+204,tui,Breclav,1
+204,tui,Brno,11
+204,tui,Bystnce pod Hostynem,1
+204,tui,Cernosice,2
+204,tui,Cerveny Kostelec,1
+204,tui,Ceska Kamenice,1
+204,tui,Ceske Budejovice,2
+204,tui,Cheb,4
+204,tui,Chlumec nad Cidlinou,2
+204,tui,Chomutov,1
+204,tui,Czeski Cieszyn,1
+204,tui,Czeskie Budziejowice,2
+204,tui,Decin,2
+204,tui,Divci Hrad,1
+204,tui,Dobrin,1
+204,tui,Dolni Bela,1
+204,tui,Doubravice nad Svitavou,1
+204,tui,Frenstat pod Radhostem,1
+204,tui,Frydek Mistek,6
+204,tui,Fulnek,1
+204,tui,Hardec Kralove,1
+204,tui,Havirov,5
+204,tui,Havirov-Mesto,1
+204,tui,Havlickuv Brod,1
+204,tui,Hlinsko,1
+204,tui,Hlucin,2
+204,tui,Hodonin,1
+204,tui,Horní Beřkovice,1
+204,tui,Horomerice,1
+204,tui,Hostinne,1
+204,tui,Hostivice,1
+204,tui,Hostomice,1
+204,tui,Hradec Kralove,3
+204,tui,Hranice,2
+204,tui,Hronov,1
+204,tui,Humpolec,1
+204,tui,Jablonec nad Nisou,3
+204,tui,Jicin,2
+204,tui,Jihlava,4
+204,tui,Jilove,1
+204,tui,Jindrichuv Hradec,1
+204,tui,Jinočany,1
+204,tui,KLY-Melnik,1
+204,tui,Karlovy Vary,1
+204,tui,Karvina,4
+204,tui,Karvina-Hranice,1
+204,tui,Kladno,7
+204,tui,Klasterec nad Ohri,1
+204,tui,Klatovy,1
+204,tui,Klobouky u Brno,1
+204,tui,Kly,1
+204,tui,Koci,1
+204,tui,Kolin,1
+204,tui,Koprivnice,3
+204,tui,Kraliky,1
+204,tui,Kraslice,1
+204,tui,Kravare,1
+204,tui,Krnov,4
+204,tui,Lanskroun,1
+204,tui,Letohrad,1
+204,tui,Liberec,3
+204,tui,Litomerice,1
+204,tui,Litvinov,1
+204,tui,Lomnice - Tyn,1
+204,tui,Louny,1
+204,tui,Luhacovice,1
+204,tui,Lysa nad Labem,3
+204,tui,Melnik,2
+204,tui,Mikulov,1
+204,tui,Mlada Boleslav,1
+204,tui,Mnichovice - Myslin	,1
+204,tui,Mnichovo Hradiste,1
+204,tui,Mnisek pod Brdy,1
+204,tui,Most,4
+204,tui,Most - Vtelno,1
+204,tui,Napajedla,1
+204,tui,Nove Straseci,2
+204,tui,Novy Jicin,2
+204,tui,Nový Malin,1
+204,tui,Nupaky,1
+204,tui,Olomouc,1
+204,tui,Opava,4
+204,tui,Orlova-Lutyne,2
+204,tui,Ostrava,16
+204,tui,Ostrava-Poruba,1
+204,tui,Ostrava-Privoz,1
+204,tui,Otrokovice,1
+204,tui,Otvice,1
+204,tui,Pardubice,3
+204,tui,Petrovice,1
+204,tui,Petrovice u Karvine,1
+204,tui,Pilzno,3
+204,tui,Pisek,1
+204,tui,Plzen-Doubravka,1
+204,tui,Pohorelice,1
+204,tui,Policka-Mesto,1
+204,tui,Prachatice,1
+204,tui,Praga,56
+204,tui,Praga Mala Strana,1
+204,tui,Praha,2
+204,tui,Praha 6,1
+204,tui,Praha 8,1
+204,tui,Prelouc,2
+204,tui,Pribram,2
+204,tui,Prostejov,1
+204,tui,Radonice,1
+204,tui,Rakovnik,2
+204,tui,Revnice,2
+204,tui,Roudnice,1
+204,tui,Roznov pod Radhostem,1
+204,tui,Roztoky,1
+204,tui,Roztoky u Prahy,2
+204,tui,Sadska,1
+204,tui,Smecno,1
+204,tui,Sokolov,1
+204,tui,Stara Boleslav,1
+204,tui,Statenice,1
+204,tui,Strakonice,2
+204,tui,Sumvald,1
+204,tui,Sušice,1
+204,tui,Tanvald,1
+204,tui,Teplice,3
+204,tui,Trebechovice pod Orebem ,1
+204,tui,Trebic,2
+204,tui,Trhove Sviny,1
+204,tui,Trinec,4
+204,tui,Trutnov,1
+204,tui,Trzyniec,1
+204,tui,Tábor,1
+204,tui,Třebíč,1
+204,tui,Uherske Hradiste,1
+204,tui,Uhersky Brod,1
+204,tui,Usti nad Labem,3
+204,tui,Usti nad Orlici,1
+204,tui,Uvaly,1
+204,tui,Valasske Mezirici,1
+204,tui,Velesovice,1
+204,tui,Velke Bilovice,1
+204,tui,Velke Popovice,1
+204,tui,Velky Beranov,1
+204,tui,Vlkava,1
+204,tui,Vodňany,1
+204,tui,Vsetin,2
+204,tui,Vyskov,1
+204,tui,Zakrany,1
+204,tui,Zdar nad Sazavou,2
+204,tui,Zelesice,1
+204,tui,Zlin,4
+204,tui,Znojmo,2
+204,tui,Zverinek,1
+204,tui,Ústí nad Labem,1
+204,tui,Česká Kamenice,1
+204,tui,Český Krumlov,1
+204,tui,Šumperk,1
+204,tui,Jilemnice,1
+204,tui,Lipov,1
+204,tui,Nový Hradec Králové,1
+204,tui,Podbořany,1
+204,tui,Skuteč,1
+204,tui,Veselí nad Moravou,1
+204,tui,Říčany,1
 UNKNOWN,united_colors_of_benetton,PRAHA,4
 UNKNOWN,united_colors_of_benetton,ZLIN,3
 UNKNOWN,united_colors_of_benetton,CESKE BUDEJOVICE,1
@@ -3451,1379 +3450,1264 @@ UNKNOWN,united_colors_of_benetton,OLOMOUC,1
 UNKNOWN,united_colors_of_benetton,PRIBRAM,2
 UNKNOWN,united_colors_of_benetton,TEPLICE,1
 UNKNOWN,united_colors_of_benetton,PARDUBICE,2
-PRAHA,vans,Praha,2
-OSTRAVA,vans,Ostrava,1
-BRNO,vans,Brno,1
-JIHOCESKY,visa,VYŠŠÍ BROD,1
-JIHOCESKY,visa,VYSSI BROD,2
-JIHOČESKY,visa,LIPNO NAD VLTAVOU,1
-JIHOCESKY,visa,LIPNO NAD VLTAVOU,4
-JIHOCESKY,visa,FRYMBURK,3
-JIHOCESKY,visa,ROŽMBERK NAD VLTAVOU,1
-JIHOCESKY,visa,VYŠŠI BROD,1
-JIHOCESKY,visa,ČESKY KRUMLOV,12
-JIHOCESKY,visa,DOLNI DVOŘIŠTĚ,1
-JIHOCESKY,visa,ČERNA V POŠUMAVI,2
-JIHOCESKY,visa,CERNA V POSUMAVI,1
-JIHOCESKY,visa,HORNÍ PLANÁ,1
-JIHOČESKY,visa,VĚTŘNI,1
-JIHOCESKY,visa,KAPLICE,3
-JIHOČESKY,visa,KAPLICE,1
-JIHOCESKY,visa,KÁJOV,1
-JIHOCESKY,visa,CESKY KRUMLOV,7
-JIHOČESKYKRAJ,visa,ČESKY KRUMLOV,1
-JIHOCESKY,visa,ČESKÝ KRUMLOV,3
-JIHOČESKY,visa,ČESKY KRUMLOV,4
-JIHOCESKY,visa,VOLARY,2
-JIHOČESKÝKRAJ,visa,ČESKÝ KRUMLOV,1
-JIHOCESKY,visa,HORNI VLTAVICE,1
-PLZENSKY,visa,MODRAVA,1
-JIHOČESKY,visa,KVILDA,1
-JIHOCESKY,visa,VELESIN,1
-JIHOCESKY,visa,VELEŠÍN,1
-JIHOCESKY,visa,NOVE HRADY,2
-JIHOCESKY,visa,KREMZE,1
-PLZEŇSKY,visa,ŽELEZNA RUDA,1
-PLZENSKY,visa,SRNI,1
-PLZENSKY,visa,ZELEZNA RUDA,1
-PLZENSKY,visa,ŽELEZNA RUDA,2
-JIHOCESKY,visa,TRHOVE SVINY,2
-JIHOČESKY,visa,TRHOVE SVINY,1
-JIHOCESKY,visa,CESKE VELENICE,1
-JIHOČESKY,visa,VIMPERK,2
-JIHOCESKY,visa,VIMPERK,3
-JIHOCESKY,visa,PRACHATICE,5
-JIHOČESKY,visa,PRACHATICE,4
-JIHOČESKÝKRAJ,visa,PRACHATICE,1
-JIHOCESKY,visa,LHENICE,1
-JIHOCESKY,visa,STACHY,1
-JIHOCESKY,visa,BOROVANY,1
-PLZENSKY,visa,KASPERSKE HORY,1
-JIHOČESKY,visa,ČESKE BUDĚJOVICE,21
-JIHOCESKY,visa,CESKE BUDEJOVICE,26
-JIHOCESKY,visa,LEDENICE,1
-JIHOČESKY,visa,VLACHOVO BŘEZI,1
-JIHOČESKÝKRAJ,visa,ČESKÉ BUDĚJOVICE,7
-JIHOCESKY,visa,ČESKE BUDĚJOVICE,13
-JIHOČESKY,visa,VACOV,1
-JIHOCESKY,visa,ČESKÉ BUDĚJOVICE,5
-JIHOCESKY,visa,SUCHDOL NAD LUZNICI,1
-JIHOCESKY,visa,SUCHDOL NAD LUŽNICÍ,1
-JIHOCESKY,visa,NETOLICE,2
-PLZENSKY,visa,NYRSKO,3
-PLZENSKY,visa,SUŠICE,2
-PLZEŇSKÝKRAJ,visa,SUŠICE,1
-PLZEŇSKY,visa,SUŠICE,1
-PLZENSKY,visa,SUSICE,3
-JIHOCESKY,visa,VOLYNE,2
-JIHOCESKY,visa,ZLIV,1
-JIHOCESKY,visa,HLUBOKA NAD VLTAVOU,3
-JIHOČESKY,visa,HLUBOKA NAD VLTAVOU,2
-JIHOCESKY,visa,LIŠOV,1
-JIHOCESKY,visa,LISOV,1
-JIHOCESKY,visa,CHLUM U TREBONE,1
-JIHOCESKY,visa,TREBON,3
-JIHOČESKY,visa,TŘEBOŇ,3
-JIHOCESKY,visa,TŘEBOŇ,1
-JIHOČESKÝKRAJ,visa,TŘEBOŇ,1
-PLZEŇSKY,visa,JANOVICE NAD UHLAVOU,1
-JIHOČESKY,visa,VODŇANY,1
-JIHOCESKY,visa,VODNANY,2
-JIHOCESKY,visa,VODŇANY,1
-PLZEŇSKY,visa,KDYNĚ,1
-PLZENSKY,visa,KDYNE,2
-PLZENSKY,visa,DOMAZLICE,3
-PLZENSKY,visa,DOMAŽLICE,3
-PLZEŇSKY,visa,DOMAŽLICE,1
-PLZENSKY,visa,CESKA LIPA,1
-PLZEŇSKÝKRAJ,visa,DOMAŽLICE,1
-JIHOCESKY,visa,SEVETIN,1
-JIHOCESKY,visa,STRAKONICE,13
-JIHOČESKY,visa,STRAKONICE,7
-PLZENSKY,visa,KLATOVY,12
-JIHOCESKY,visa,LOMNICE NAD LUŽNICI,1
-JIHOCESKY,visa,LOMNICE NAD LUZNICI,1
-PLZEŇSKY,visa,KLATOVY,4
-SOUTHMORAVIAN,visa,ZNOJMO,22
-JIHOCESKY,visa,PROTIVIN,1
-JIHOCESKY,visa,PROTIVÍN,1
-SOUTHMORAVIAN,visa,HATE,1
-JIHOMORAVSKY,visa,CHVALOVICE,2
-PLZEŇSKÝKRAJ,visa,KLATOVY,1
-PLZENSKY,visa,HORAZDOVICE,2
-PLZEŇSKY,visa,HORAŽĎOVICE,1
-PLZENSKY,visa,HORAŽĎOVICE,1
-JIHOČESKY,visa,TEMELIN,1
-PLZENSKY,visa,POBEZOVICE,1
-JIHOCESKY,visa,NOVA BYSTRICE,1
-JIHOCESKY,visa,NOVÁ BYSTŘICE,1
-SOUTHMORAVIAN,visa,CHVALOVICE,2
-PLZENSKY,visa,PLANICE,1
-JIHOCESKY,visa,SLAVONICE,1
-JIHOCESKY,visa,TYN NAD VLTAVOU,3
-JIHOCESKY,visa,TÝN NAD VLTAVOU,1
-PLZEŇSKY,visa,HORŠOVSKY TYN,1
-PLZENSKY,visa,HORSOVSKY TYN,2
-SOUTHMORAVIAN,visa,HEVLIN,1
-JIHOČESKÝKRAJ,visa,TÝN NAD VLTAVOU,1
-JIHOČESKY,visa,TYN NAD VLTAVOU,1
-JIHOMORAVSKY,visa,ZNOJMO,4
-JIHOČESKÝKRAJ,visa,PÍSEK,1
-JIHOMORAVSKÝKRAJ,visa,ZNOJMO,2
-JIHOCESKY,visa,CELAKOVICE,1
-JIHOČESKY,visa,PISEK,4
-PLZEŇSKY,visa,BĚLA NAD RADBUZOU,1
-JIHOCESKY,visa,PISEK,10
-JIHOCESKY,visa,PÍSEK,3
-VYSOCINA,visa,BITOV,1
-JIHOČESKY,visa,VESELI NAD LUŽNICI,1
-JIHOCESKY,visa,VESELI NAD LUZNICI,2
-SOUTHMORAVIAN,visa,HODONICE,1
-PLZENSKY,visa,ROZVADOV,3
-PLZEŇSKY,visa,STAŇKOV,1
-PLZENSKY,visa,STANKOV,1
-JIHOČESKY,visa,PEC,1
-JIHOCESKY,visa,JINDŘICHŮV HRADEC,5
-JIHOČESKY,visa,JINDŘICHŮV HRADEC,5
-JIHOCESKY,visa,JINDRICHUV HRADEC,6
-JIHOČESKÝKRAJ,visa,JINDŘICHŮV HRADEC,1
-JIHOCESKY,visa,KARDASOVA RECICE,1
-VYSOCINA,visa,JEMNICE,2
-VYSOČINA,visa,JEMNICE,1
-PLZEŇSKY,visa,ROZVADOV,1
-SOUTHMORAVIAN,visa,HRUSOVANY NAD JEVISOVKOU,2
-JIHOCESKY,visa,BECHYNE,2
-SOUTHMORAVIAN,visa,VALTICE,2
-PLZENSKY,visa,NEPOMUK,2
-PLZEŇSKY,visa,NEPOMUK,1
-JIHOCESKY,visa,BLATNA,3
-JIHOČESKY,visa,BLATNA,1
-JIHOČESKY,visa,BECHYNĚ,2
-JIHOCESKY,visa,BLATNÁ,1
-JIHOCESKY,visa,DAČICE,1
-JIHOČESKY,visa,DAČICE,2
-JIHOCESKY,visa,DACICE,2
-PLZENSKY,visa,KASEJOVICE,1
-PLZENSKY,visa,HOLYSOV,2
-JIHOČESKY,visa,SOBĚSLAV,1
-JIHOCESKY,visa,SOBESLAV,3
-JIHOCESKY,visa,SOBĚSLAV,1
-JIHOMORAVSKY,visa,MIKULOV,1
-SOUTHMORAVIAN,visa,MIKULOV,5
-SOUTHMORAVIAN,visa,BRECLAV,9
-SOUTHMORAVIAN,visa,BŘECLAV,8
-PLZEŇSKY,visa,PŘEŠTICE,1
-PLZENSKY,visa,PRESTICE,2
-PLZENSKY,visa,BEROUN,1
-SOUTHMORAVIAN,visa,LANŽHOT,2
-JIHOMORAVSKY,visa,BŘECLAV,4
-JIHOMORAVSKÝKRAJ,visa,BŘECLAV,1
-PLZENSKY,visa,BOR,1
-PLZENSKY,visa,BOR U TACHOVA,1
-VYSOČINA,visa,MORAVSKE BUDĚJOVICE,1
-VYSOCINA,visa,MORAVSKE BUDEJOVICE,2
-PLZENSKY,visa,STOD,2
-SOUTHMORAVIAN,visa,DOLNI DUNAJOVICE,1
-JIHOMORAVSKY,visa,LEDNICE,1
-SOUTHMORAVIAN,visa,LEDNICE,3
-JIHOCESKY,visa,STUDENA,1
-PLZENSKY,visa,CHLUMCANY U PRESTIC,1
-JIHOČESKY,visa,NOVA VČELNICE,1
-JIHOCESKY,visa,CIMELICE,1
-PLZENSKY,visa,BLOVICE,2
-SOUTHMORAVIAN,visa,MIROSLAV,1
-PLZENSKY,visa,CHOTĚŠOV,1
-PLZEŇSKY,visa,KLADRUBY,1
-JIHOCESKY,visa,PLANA NAD LUZNICI,1
-SOUTHMORAVIAN,visa,PODIVIN,1
-SOUTHMORAVIAN,visa,PASOHLAVKY,2
-SOUTHMORAVIAN,visa,PAVLOV,1
-PLZENSKY,visa,DOBRANY,2
-VYSOČINA,visa,TELČ,1
-VYSOCINA,visa,TELČ,3
-VYSOCINA,visa,TELC,3
-VYSOCINA,visa,ZIROVNICE,2
-PLZENSKY,visa,TACHOV,5
-PLZEŇSKY,visa,TACHOV,2
-PLZENSKY,visa,ZBŮCH,1
-PLZEŇSKÝKRAJ,visa,TACHOV,1
-JIHOČESKY,visa,MILEVSKO,3
-JIHOCESKY,visa,MILEVSKO,4
-PLZENSKY,visa,HEŘMANOVA HUŤ,1
-JIHOMORAVSKY,visa,MORAVSKA NOVA VES,1
-SOUTHMORAVIAN,visa,RAKVICE,1
-VYSOCINA,visa,JAROMERICE NAD ROKYTNOU,1
-VYSOČINA,visa,JAROMĚŘICE NAD ROKYTNOU,1
-SOUTHMORAVIAN,visa,ZAJEČI,1
-JIHOCESKY,visa,SEZIMOVO USTI,2
-PLZENSKY,visa,SPALENE PORICI,1
-JIHOČESKY,visa,SEZIMOVO USTI,1
-VYSOCINA,visa,POČÁTKY,1
-VYSOCINA,visa,POCATKY,1
-JIHOCESKY,visa,TABOR,16
-SOUTHMORAVIAN,visa,VELKE BILOVICE,2
-VYSOCINA,visa,KAMENICE NAD LIPOU,2
-SOUTHMORAVIAN,visa,PRUŠÁNKY,1
-PLZENSKY,visa,LÍNĚ,1
-JIHOČESKY,visa,TABOR,6
-STŘEDOČESKY,visa,BŘEZNICE,1
-CENTRALBOHEMIA,visa,BŘEZNICE,1
-CENTRALBOHEMIA,visa,BREZNICE,1
-PLZEŇSKY,visa,NYŘANY,1
-PLZEŇSKY,visa,STŘIBRO,2
-PLZENSKY,visa,STRIBRO,2
-PLZENSKY,visa,NYRANY,2
-PLZENSKY,visa,STŘÍBRO,1
-PLZENSKY,visa,NÝŘANY,1
-SOUTHMORAVIAN,visa,MIKULČICE,1
-JIHOCESKY,visa,TÁBOR,1
-JIHOČESKÝKRAJ,visa,TÁBOR,1
-PLZENSKY,visa,PLZEŇ 6 LITICE,1
-PLZEŇSKYKRAJ,visa,TLUČNA,1
-SOUTHMORAVIAN,visa,VELKE PAVLOVICE,2
-SOUTHMORAVIAN,visa,POHORELICE,2
-PLZENSKY,visa,STAHLAVY,1
-CENTRALBOHEMIA,visa,ROZMITAL POD TREMSINEM,2
-SOUTHMORAVIAN,visa,POHOŘELICE,1
-CENTRALBOHEMIA,visa,ROŽMITÁL POD TREMŠÍNEM,1
-JIHOCESKY,visa,KOVAŘOV,1
-SOUTHMORAVIAN,visa,LUŽICE,1
-PLZENSKY,visa,PLZEN,46
-SOUTHMORAVIAN,visa,VRANOVICE,1
-PLZENSKY,visa,VEJPRNICE,1
-PLZEŇSKY,visa,PLZEŇ,26
-VYSOCINA,visa,DUKOVANY,1
-PLZEŇSKÝKRAJ,visa,PLZEŇ,11
-VYSOCINA,visa,HROTOVICE,1
-JIHOČESKY,visa,CHYNOV,1
-VYSOČINA,visa,ČERNOVICE,1
-SOUTHMORAVIAN,visa,DOLNI BOJANOVICE,1
-PLZENSKY,visa,PLZEŇ,35
-PLZENSKY,visa,MĚSTO TOUŠKOV,1
-PLZENSKY,visa,STARY PLZENEC,1
-SOUTHMORAVIAN,visa,MORAVSKY KRUMLOV,2
-JIHOMORAVSKY,visa,MORAVSKY KRUMLOV,1
-SOUTHMORAVIAN,visa,HUSTOPECE,3
-SOUTHMORAVIAN,visa,MORAVSKÝ KRUMLOV,1
-JIHOMORAVSKY,visa,HUSTOPEČE,1
-JIHOMORAVSKÝKRAJ,visa,HUSTOPEČE,1
-SOUTHMORAVIAN,visa,BOŘETICE,1
-JIHOČESKY,visa,JISTEBNICE,1
-SOUTHMORAVIAN,visa,HODONIN,11
-JIHOMORAVSKY,visa,HODONIN,3
-JIHOMORAVSKÝKRAJ,visa,HODONÍN,1
-SOUTHMORAVIAN,visa,HODONÍN,3
-SOUTHMORAVIAN,visa,CEJKOVICE,1
-PLZENSKY,visa,PLANA,1
-PLZENSKY,visa,PLANÁ,1
-PLZENSKY,visa,MIROŠOV,1
-SOUTHMORAVIAN,visa,KOBYLI,1
-PLZEŇSKY,visa,TOUŠKOV,1
-SOUTHMORAVIAN,visa,ŽABČICE,1
-VYSOCINA,visa,TREST,2
-VYSOCINA,visa,TREBIC,7
-SOUTHMORAVIAN,visa,MUTENICE,1
-VYSOCINA,visa,TŘEBIČ,5
-VYSOCINA,visa,STRITEZ,1
-SOUTHMORAVIAN,visa,HRUŠOVANY U BRNA,1
-KRAJVYSOČINA,visa,TŘEBÍČ,1
-PLZENSKY,visa,HRADEK,1
-PLZENSKY,visa,CHODOVA PLANA,1
-PLZENSKY,visa,PLZEŇ 1 - BOLEVEC,1
-PLZENSKY,visa,CHOTIKOV,1
-VYSOČINA,visa,TŘEBIČ,4
-VYSOCINA,visa,TŘEBÍČ,2
-SOUTHMORAVIAN,visa,ROHATEC,1
-SOUTHMORAVIAN,visa,DOLNI KOUNICE,1
-VYSOCINA,visa,OKRISKY,2
-SOUTHMORAVIAN,visa,ZIDLOCHOVICE,2
-PLZENSKY,visa,ROKYCANY,5
-SOUTHMORAVIAN,visa,BRUMOVICE,1
-SOUTHMORAVIAN,visa,CEJC,1
-JIHOMORAVSKÝKRAJ,visa,IVANČICE,1
-SOUTHMORAVIAN,visa,IVANCICE,3
-PLZEŇSKY,visa,ROKYCANY,4
-PLZEŇSKÝKRAJ,visa,ROKYCANY,2
-JIHOMORAVSKY,visa,IVANČICE,1
-SOUTHMORAVIAN,visa,DUBNANY,1
-JIHOMORAVSKY,visa,DUBŇANY,1
-SOUTHMORAVIAN,visa,OSLAVANY,2
-CENTRALBOHEMIA,visa,PRIBRAM,8
-CENTRALBOHEMIA,visa,PŘIBRAM,7
-STŘEDOČESKÝKRAJ,visa,PŘÍBRAM,2
-CENTRALBOHEMIA,visa,PŘÍBRAM,4
-SOUTHMORAVIAN,visa,ŠITBOŘICE,1
-PLZEŇSKY,visa,KONSTANTINOVY LAZNĚ,1
-SOUTHMORAVIAN,visa,KLOBOUKY U BRNA,1
-CENTRALBOHEMIA,visa,ŘÍČANY,3
-JIHOMORAVSKY,visa,RATIŠKOVICE,1
-PLZENSKY,visa,ZRUČ-SENEC,1
-PLZENSKY,visa,STRASICE,1
-VYSOCINA,visa,BRTNICE,1
-JIHOCESKY,visa,SEDLEC-PRCICE,1
-STŘEDOČESKY,visa,PŘIBRAM,4
-PLZENSKY,visa,TREMOSNA,1
-VYSOČINA,visa,PACOV,1
-VYSOCINA,visa,PACOV,2
-VYSOCINA,visa,PELHRIMOV,7
-VYSOČINA,visa,PELHŘIMOV,4
-KARLOVARSKY,visa,VELKA HLEĎSEBE,1
-STŘEDOČESKY,visa,KAMYK NAD VLTAVOU,1
-VYSOCINA,visa,PELHŘIMOV,5
-SOUTHMORAVIAN,visa,RAJHRAD,2
-KARLOVARSKY,visa,MARIÁNSKÉ LÁZNĚ,2
-SOUTHMORAVIAN,visa,STRAZNICE,2
-SOUTHMORAVIAN,visa,OŘECHOV,1
-KARLOVARSKY,visa,MARIANSKE LAZNE,5
-VYSOCINA,visa,NAMEST NAD OSLAVOU,3
-KRAJVYSOČINA,visa,PELHŘIMOV,1
-VYSOČINA,visa,NAMĚŠŤ NAD OSLAVOU,1
-SOUTHMORAVIAN,visa,ZBYSOV,1
-KARLOVARSKY,visa,MARIANSKE LAZNĚ,13
-JIHOCESKY,visa,MLADA VOZICE,1
-JIHOČESKY,visa,MLADA VOŽICE,1
-PLZENSKY,visa,HORNI BRIZA,1
-SOUTHMORAVIAN,visa,SVATOBOŘICE-MISTŘIN,1
-KARLOVARSKY,visa,CHEB,24
-SOUTHMORAVIAN,visa,STŘELICE,1
-PLZENSKY,visa,MYTO,1
-KARLOVARSKY,visa,LÁZNĚ KYNŽVART,1
-SOUTHMORAVIAN,visa,VELKA NAD VELICKOU,1
-SOUTHMORAVIAN,visa,ROSICE,3
-SOUTHMORAVIAN,visa,MODŘICE,2
-JIHOMORAVSKY,visa,ROSICE U BRNA,1
-VYSOCINA,visa,JIHLAVA,23
-SOUTHMORAVIAN,visa,KYJOV,6
-CENTRALBOHEMIA,visa,SEDLCANY,2
-STŘEDOČESKY,visa,SEDLČANY,1
-KARLOVARSKÝKRAJ,visa,CHEB,1
-CENTRALBOHEMIA,visa,SEDLČANY,1
-VYSOČINA,visa,JIHLAVA,7
-KRAJVYSOČINA,visa,JIHLAVA,2
-SOUTHMORAVIAN,visa,VRACOV,1
-SOUTHMORAVIAN,visa,BRNO,170
-KARLOVARSKY,visa,TEPLA U MARIANSKYCH LAZNI,1
-SOUTHMORAVIAN,visa,BRNO - MODŘICE,1
-SOUTHMORAVIAN,visa,UJEZD U BRNA,1
-SOUTHMORAVIAN,visa,SOKOLNICE,1
-JIHOMORAVSKY,visa,KYJOV,2
-SOUTHMORAVIAN,visa,MODRICE,1
-JIHOMORAVSKY,visa,BRNO,59
-JIHOMORAVSKÝKRAJ,visa,KYJOV,1
-SOUTHMORAVIAN,visa,BZENEC,2
-JIHOMORAVSKÝKRAJ,visa,BRNO - MODŘICE,1
-VYSOČINA,visa,LUKA NAD JIHLAVOU,1
-SOUTHMORAVIAN,visa,BRNO - CHRLICE,1
-JIHOMORAVSKÝKRAJ,visa,BRNO,23
-PLZENSKY,visa,KAZNEJOV,1
-ZLINSKY,visa,VESELI NAD MORAVOU,1
-SOUTHMORAVIAN,visa,VESELÍ NAD MORAVOU,1
-SOUTHMORAVIAN,visa,BRNO - STARY LISKOVEC,1
-SOUTHMORAVIAN,visa,VESELI NAD MORAVOU,5
-PLZENSKY,visa,RADNICE,1
-SOUTHMORAVIAN,visa,OSTROVAČICE,1
-CENTRALBOHEMIA,visa,KOMAROV,1
-CENTRALBOHEMIA,visa,VOTICE,2
-STŘEDOČESKY,visa,VOTICE,1
-CENTRALBOHEMIA,visa,JINCE,1
-SOUTHMORAVIAN,visa,ZDANICE,1
-KARLOVARSKY,visa,FRANTISKOVY LAZNE,2
-KARLOVARSKY,visa,FRANTIŠKOVY LAZNĚ,2
-SOUTHMORAVIAN,visa,ZALESNA ZHOŘ,1
-SOUTHMORAVIAN,visa,PŘIBYSLAVICE,1
-ZLIN,visa,UHERSKY OSTROH,3
-VYSOCINA,visa,VELKÁ BÍTEŠ,1
-VYSOCINA,visa,VELKA BITES,1
-SOUTHMORAVIAN,visa,BRNO - BYSTRC,1
-VYSOČINA,visa,VELKA BITEŠ,1
-SOUTHMORAVIAN,visa,SLAPANICE U BRNA,1
-PLZENSKY,visa,PLASY,1
-ZLIN,visa,STRANI,1
-CENTRALBOHEMIA,visa,OLBRAMOVICE,1
-VYSOCINA,visa,VELKE MEZIRICI,3
-SOUTHMORAVIAN,visa,SLAPANICE,1
-KRAJVYSOČINA,visa,VELKÉ MEZIŘÍČÍ,1
-PLZENSKY,visa,ZBIROH,2
-VYSOČINA,visa,VELKE MEZIŘIČI,2
-VYSOCINA,visa,VELKÉ MEZIŘÍČÍ,1
-VYSOCINA,visa,VELKE MEZIŘIČI,1
-STŘEDOČESKY,visa,HOŘOVICE,1
-SOUTHMORAVIAN,visa,BRNO - JULIANOV,1
-CENTRALBOHEMIA,visa,HOROVICE,4
-CENTRALBOHEMIA,visa,DOBRIS,3
-STŘEDOČESKY,visa,DOBŘIŠ,2
-CENTRALBOHEMIA,visa,DOBŘÍŠ,1
-SOUTHMORAVIAN,visa,BRNO - ŽIDENICE,1
-KARLOVARSKY,visa,KYNSPERK NAD OHRI,2
-VYSOCINA,visa,HERALEC,1
-SOUTHMORAVIAN,visa,SLAVKOV U BRNA,4
-SOUTHMORAVIAN,visa,TVAROZNA,1
-ZLIN,visa,OSTROŽSKÁ NOVÁ VES,1
-JIHOMORAVSKY,visa,SLAVKOV U BRNA,1
-SOUTHMORAVIAN,visa,ROZDROJOVICE,1
-CENTRALBOHEMIA,visa,HOSTOMICE,1
-KARLOVARSKY,visa,VOJTANOV,1
-PLZEŇSKY,visa,MANĚTIN,1
-VYSOCINA,visa,HUMPOLEC,6
-SOUTHMORAVIAN,visa,VEVERSKA BITYSKA,1
-ZLIN,visa,HLUK,2
-VYSOČINA,visa,HUMPOLEC,2
-SOUTHMORAVIAN,visa,TVAROŽNA,1
-KARLOVARSKY,visa,SKALNA,1
-KARLOVARSKY,visa,BEČOV NAD TEPLOU,1
-PRAHA,visa,PRAHA,795
-CENTRALBOHEMIA,visa,ZEBRAK,1
-KARLOVARSKY,visa,TOUZIM,1
-KARLOVARSKY,visa,TOUŽIM,2
-KARLOVARSKY,visa,AŠ,6
-SOUTHMORAVIAN,visa,BUCOVICE,3
-ZLIN,visa,KORYCANY,1
-ZLIN,visa,NIVNICE,1
-JIHOMORAVSKY,visa,BUČOVICE,1
-KARLOVARSKY,visa,AS,3
-SOUTHMORAVIAN,visa,POZOŘICE,1
-SOUTHMORAVIAN,visa,MOKRÁ HORÁKOV,1
-KARLOVARSKÝKRAJ,visa,AŠ,1
-CENTRALBOHEMIA,visa,NEVEKLOV,1
-VYSOCINA,visa,KRIZANOV,1
-SOUTHMORAVIAN,visa,BILOVICE NAD SVITAVOU,1
-VYSOCINA,visa,POLNA,2
-VYSOCINA,visa,POLNÁ,1
-PLZEŇSKY,visa,KRALOVICE,1
-PLZENSKY,visa,KRALOVICE,2
-CENTRALBOHEMIA,visa,BYSTRICE,1
-ZLIN,visa,VLČNOV,1
-KARLOVARSKY,visa,BREZOVA,1
-ZLIN,visa,KUNOVICE,2
-SOUTHMORAVIAN,visa,ROUSINOV,2
-JIHOMORAVSKY,visa,ROUSINOV,1
-ZLIN,visa,BUCHLOVICE,1
-JIHOMORAVSKÝKRAJ,visa,KUŘIM,1
-SOUTHMORAVIAN,visa,KURIM,3
-JIHOMORAVSKY,visa,KUŘIM,2
-SOUTHMORAVIAN,visa,KUŘIM,1
-STŘEDOČESKY,visa,VLAŠIM,3
-ZLINSKY,visa,UHERSKE HRADIŠTĚ,4
-KARLOVARSKY,visa,HORNI SLAVKOV,3
-ZLIN,visa,BÁNOV,1
-KARLOVARSKY,visa,HABARTOV,1
-ZLIN,visa,UHERSKE HRADIŠTĚ,7
-ZLIN,visa,UHERSKE HRADISTE,6
-ZLÍNSKÝKRAJ,visa,UHERSKÉ HRADIŠTĚ,1
-CENTRALBOHEMIA,visa,VLASIM,3
-ZLIN,visa,STARE MĚSTO U UHERSKEHO HRADIŠTĚ,1
-STŘEDOČESKÝKRAJ,visa,VLAŠIM,1
-CENTRALBOHEMIA,visa,VLAŠIM,1
-ZLIN,visa,UHERSKÉ HRADIŠTĚ,2
-ZLIN,visa,UHERSKY BROD,6
-ZLIN,visa,UHERSKÝ BROD,2
-ZLIN,visa,STARE MESTO,3
-SOUTHMORAVIAN,visa,TISNOV,4
-JIHOMORAVSKY,visa,TIŠNOV,2
-ZLINSKY,visa,STARE MĚSTO U UHERSKEHO HRADIŠTĚ,1
-KARLOVARSKY,visa,SOKOLOV,13
-ZLÍNSKÝKRAJ,visa,STARÉ MĚSTO,1
-SOUTHMORAVIAN,visa,TIŠNOV,1
-ZLINSKY,visa,UHERSKY BROD,3
-ZLÍNSKÝKRAJ,visa,UHERSKÝ BROD,1
-CENTRALBOHEMIA,visa,ZDICE,1
-KARLOVARSKÝKRAJ,visa,SOKOLOV,2
-SOUTHMORAVIAN,visa,ADAMOV,3
-ZLINSKYKRAJ,visa,VELEHRAD,1
-KARLOVARSKY,visa,ZLUTICE,1
-CENTRALBOHEMIA,visa,MNISEK POD BRDY,1
-VYSOCINA,visa,HARRACHOV,2
-KARLOVARSKY,visa,ŽLUTICE,1
-STŘEDOČESKY,visa,MNIŠEK POD BRDY,1
-CENTRALBOHEMIA,visa,BENESOV,4
-CENTRALBOHEMIA,visa,BENEŠOV,5
-STŘEDOČESKY,visa,BENEŠOV,4
-CENTRALBOHEMIA,visa,BENESOV U PRAHY,1
-STŘEDOČESKÝKRAJ,visa,BENEŠOV,2
-STREDOCESKY,visa,BENESOV,1
-STŘEDOČESKY,visa,KLADRUBY U VLAŠIMI,1
-KARLOVARSKY,visa,LOKET,1
-CENTRALBOHEMIA,visa,KRALŮV DVŮR,1
-CENTRALBOHEMIA,visa,STECHOVICE,1
-KARLOVARSKY,visa,LUBY U CHEBU,1
-CENTRALBOHEMIA,visa,KRALUV DVUR,2
-VYSOCINA,visa,HAVLÍČKŮV BROD,2
-VYSOČINA,visa,HAVLIČKŮV BROD,5
-VYSOCINA,visa,HAVLICKUV BROD,8
-KARLOVARSKY,visa,NOVE SEDLO,1
-STŘEDOČESKY,visa,TYNEC NAD SAZAVOU,1
-CENTRALBOHEMIA,visa,TYNEC NAD SAZAVOU,2
-CENTRALBOHEMIA,visa,BEROUN,8
-VYSOCINA,visa,HAVLIČKŮV BROD,1
-KRAJVYSOČINA,visa,HAVLÍČKŮV BROD,1
-CENTRALBOHEMIA,visa,REVNICE,1
-CENTRALBOHEMIA,visa,KARLSTEJN,2
-STŘEDOČESKY,visa,BEROUN,4
-STŘEDOČESKY,visa,ŘEVNICE,1
-CENTRALBOHEMIA,visa,TÝNEC NAD SÁZAVOU,1
-ZLIN,visa,BOJKOVICE,2
-CENTRALBOHEMIA,visa,KARLŠTEJN,3
-CENTRALBOHEMIA,visa,ZRUČ NAD SAZAVOU,1
-VYSOCINA,visa,PRIBYSLAV,2
-STŘEDOČESKÝKRAJ,visa,BEROUN,2
-VYSOCINA,visa,ZVOLE,1
-SOUTHMORAVIAN,visa,BLANSKO,11
-CENTRALBOHEMIA,visa,KRALŮV DVŮR (BEROUN),1
-STŘEDOČESKY,visa,KARLŠTEJN,1
-VYSOČINA,visa,LEDEČ NAD SAZAVOU,1
-JIHOMORAVSKY,visa,BLANSKO,2
-CENTRALBOHEMIA,visa,DAVLE,1
-VYSOCINA,visa,LEDEC NAD SAZAVOU,2
-SOUTHMORAVIAN,visa,VYŠKOV,6
-SOUTHMORAVIAN,visa,VYSKOV,7
-VYSOCINA,visa,SVETLA NAD SAZAVOU,2
-VYSOČINA,visa,SVĚTLA NAD SAZAVOU,1
-JIHOMORAVSKÝKRAJ,visa,VYŠKOV,2
-KARLOVARSKY,visa,JENIŠOV U KARLOVYCH VARŮ,3
-CENTRALBOHEMIA,visa,HRADEC KRALOVE,1
-KARLOVARSKY,visa,KARLOVY VARY,54
-KARLOVARSKÝKRAJ,visa,KARLOVY VARY,5
-STŘEDOČESKY,visa,ZRUČ NAD SAZAVOU,1
-KARLOVARSKY,visa,JENISOV,1
-JIHOMORAVSKY,visa,VYŠKOV,3
-CENTRALBOHEMIA,visa,LETY,1
-STŘEDOČESKY,visa,JESENICE U RAKOVNIKA,1
-STŘEDOČESKY,visa,DOBŘICHOVICE,1
-JIHOMORAVSKÝKRAJ,visa,BLANSKO,1
-CENTRALBOHEMIA,visa,ZRUC NAD SAZAVOU,1
-SOUTHMORAVIAN,visa,JEDOVNICE,1
-CENTRALBOHEMIA,visa,DOBRICHOVICE,2
-KARLOVARSKY,visa,CHODOV,4
-VYSOČINA,visa,ŽĎAR NAD SAZAVOU,5
-VYSOCINA,visa,ZDAR NAD SAZAVOU,6
-VYSOCINA,visa,ŽĎÁR NAD SÁZAVOU,2
-SOUTHMORAVIAN,visa,NEDVĚDICE,1
-KARLOVARSKY,visa,CHODOV U KARLOVYCH VARŮ,2
-VYSOCINA,visa,ŽĎAR NAD SAZAVOU,2
-VYSOCINA,visa,ŽDAR NAD SAZAVOU,1
-CENTRALBOHEMIA,visa,HÝSKOV,1
-CENTRALBOHEMIA,visa,JILOVE U PRAHY,1
-CENTRALBOHEMIA,visa,CERCANY,1
-PLZEŇSKYKRAJ,visa,KARLOVY VARY,1
-KRAJVYSOČINA,visa,ŽĎÁR NAD SÁZAVOU,1
-STŘEDOČESKY,visa,JILOVE U PRAHY,1
-CENTRALBOHEMIA,visa,KŘIVOKLAT,1
-ZLIN,visa,MORKOVICE - SLIŽANY,1
-VYSOCINA,visa,HAVLIČKUV BROD,1
-ZLIN,visa,LUHAČOVICE,2
-KARLOVARSKY,visa,KARLOVY VARY - STARA ROLE,1
-SOUTHMORAVIAN,visa,ČERNA HORA,1
-ZLIN,visa,LUHACOVICE,2
-ZLINSKY,visa,LUHAČOVICE,1
-CENTRALBOHEMIA,visa,VRANE NAD VLTAVOU,2
-ZLIN,visa,NAPAJEDLA,3
-CENTRALBOHEMIA,visa,ČERNOŠICE,1
-CENTRALBOHEMIA,visa,CERNOSICE,2
-KARLOVARSKY,visa,ROTAVA,1
-ZLIN,visa,ZDOUNKY,1
-JIHOMORAVSKY,visa,RAJEC - JESTŘEBI,1
-STŘEDOČESKY,visa,KAMENICE U PRAHY,1
-HLAVNIMĚSTOPRAHA,visa,PRAHA,42
-STŘEDOČESKÝKRAJ,visa,ČERNOŠICE,1
-KARLOVARSKY,visa,NOVA ROLE,1
-CENTRALBOHEMIA,visa,KAMENICE,1
-STŘEDOČESKYKRAJ,visa,LODĚNICE,1
-ZLINSKY,visa,SLAVIČIN,1
-VYSOCINA,visa,NOVE MESTO NA MORAVE,2
-ZLIN,visa,SLAVICIN,2
-KARLOVARSKY,visa,KRASLICE,3
-SOUTHMORAVIAN,visa,IVANOVICE NA HANÉ,1
-CENTRALBOHEMIA,visa,RAKOVNIK,9
-VYSOČINA,visa,NOVE MĚSTO NA MORAVĚ,1
-VYSOCINA,visa,NOVÉ MĚSTO NA MORAVĚ,1
-CENTRALBOHEMIA,visa,VYSOKY UJEZD,1
-SOUTHMORAVIAN,visa,LYSICE,1
-VYSOCINA,visa,BYSTRICE NAD PERNSTEJNEM,2
-VYSOČINA,visa,BYSTŘICE NAD PERNŠTEJNEM,2
-VYSOCINA,visa,BYSTŘICE NAD PERNŠTEJNEM,2
-CENTRALBOHEMIA,visa,PRAHA,36
-ZLIN,visa,ŠTÍTNÁ NAD VLÁŘÍ,1
-CENTRALBOHEMIA,visa,CHYŇAVA,1
-STŘEDOČESKY,visa,RAKOVNIK,4
-CENTRALBOHEMIA,visa,RAKOVNÍK,2
-CENTRALBOHEMIA,visa,SULICE,1
-ZLIN,visa,OTROKOVICE,9
-STŘEDOČESKÝKRAJ,visa,RAKOVNÍK,1
-ZLÍNSKÝKRAJ,visa,OTROKOVICE,1
-CENTRALBOHEMIA,visa,PRAHA 5 - ZBRASLAV,1
-CENTRALBOHEMIA,visa,DOLNI BŘEŽANY,1
-ZLINSKY,visa,OTROKOVICE,2
-PRAHA,visa,PRAHA 5,46
-PRAHA,visa,PRAHA 5 - ZBRASLAV,1
-CENTRALBOHEMIA,visa,VELKÉ POPOVICE,1
-CENTRALBOHEMIA,visa,PRAHA 5 - RADOTIN,1
-ZLINSKY,visa,ZLIN,11
-CENTRALBOHEMIA,visa,PRAHA 5,16
-ZLIN,visa,ZLÍN,3
-CENTRALBOHEMIA,visa,PRAHA 1,1
-CENTRALBOHEMIA,visa,DOLNI BREZANY,1
-ZLIN,visa,ZLIN,25
-STŘEDOČESKY,visa,DOLNI BŘEŽANY,1
-KARLOVARSKY,visa,NEJDEK,3
-CENTRALBOHEMIA,visa,SAZAVA,2
-ZLIN,visa,ZLIN - MALENOVICE,1
-ZLIN,visa,KVASICE,1
-ZLINSKY,visa,BRUMOV - BYLNICE,1
-ZLIN,visa,BRUMOV-BYLNICE,2
-CENTRALBOHEMIA,visa,JESENICE,3
-STŘEDOČESKY,visa,JESENICE,1
-STŘEDOČESKÝKRAJ,visa,JESENICE,1
-PRAHA,visa,PRAHA 4,67
-CENTRALBOHEMIA,visa,ZBRASLAVICE,1
-CENTRALBOHEMIA,visa,RUDNA,2
-KARLOVARSKY,visa,HROZNĚTIN,1
-SOUTHMORAVIAN,visa,KUNSTAT,1
-VYSOČINA,visa,CHOTĚBOŘ,1
-VYSOCINA,visa,CHOTĚBOŘ,2
-CENTRALBOHEMIA,visa,MNICHOVICE,2
-CENTRALBOHEMIA,visa,VESTEC U PRAHY,1
-CENTRALBOHEMIA,visa,VESTEC,2
-PRAHA,visa,PRAHA 4 - MODRANY,4
-VYSOCINA,visa,CHOTEBOR,2
-ZLÍNSKÝKRAJ,visa,KROMĚŘÍŽ,2
-ZLIN,visa,KROMERIZ,6
-KARLOVARSKY,visa,OSTROV,4
-STŘEDOČESKY,visa,STRANČICE,1
-KARLOVARSKY,visa,OSTROV NAD OHŘI,2
-PRAHA,visa,PRAHA 12,1
-KARLOVARSKY,visa,OSTROV NAD OHŘÍ,1
-PRAHA,visa,PRAHA 5 - MALA CHUCHLE,1
-OLOMOUCKY,visa,NEMCICE NAD HANOU,1
-KARLOVARSKÝKRAJ,visa,OSTROV,1
-ZLINSKY,visa,KROMĚŘIŽ,5
-VYSOCINA,visa,ŽDÍREC NAD DOUBRAVOU,1
-SOUTHMORAVIAN,visa,BOSKOVICE,8
-JIHOMORAVSKÝKRAJ,visa,BOSKOVICE,1
-JIHOMORAVSKY,visa,BOSKOVICE,3
-ZLIN,visa,KROMĚŘÍŽ,2
-VYSOCINA,visa,ZDIREC NAD DOUBRAVOU,1
-ZLINSKYKRAJ,visa,ZLIN,1
-ZLÍNSKÝKRAJ,visa,ZLÍN,6
-CENTRALBOHEMIA,visa,PRAHA 4,18
-STŘEDOČESKY,visa,CHRAŠŤANY,1
-HLAVNIMĚSTOPRAHA,visa,PRAGUE,49
-SOUTHMORAVIAN,visa,DOMAZLICE,1
-ZLIN,visa,KROMĚŘIŽ,2
-USTECKY,visa,PODBOŘANY,2
-USTECKY,visa,PODBORANY,2
-PRAHA,visa,PRAHA 13,6
-PRAHA,visa,PRAHA 5 - BARRANDOV,2
-CENTRALBOHEMIA,visa,UHLIRSKE JANOVICE,2
-CENTRALBOHEMIA,visa,PRAHA 13,1
-STŘEDOČESKY,visa,UHLIŘSKE JANOVICE,1
-CENTRALBOHEMIA,visa,UNHOŠŤ,1
-CENTRALBOHEMIA,visa,UNHOST,2
-PRAHA,visa,PRAHA 5 - HLUBOCEPY,1
-SOUTHMORAVIAN,visa,OLESNICE,1
-CENTRALBOHEMIA,visa,PRAHA 5 - TREBONICE,2
-STŘEDOČESKÝKRAJ,visa,HOSTIVICE,1
-CENTRALBOHEMIA,visa,PRAHA 4 - KUNRATICE,1
-ZLIN,visa,VALASSKE KLOBOUKY,2
-ZLIN,visa,VALAŠSKÉ KLOBOUKY,1
-CENTRALBOHEMIA,visa,PRŮHONICE,1
-CENTRALBOHEMIA,visa,PRUHONICE,1
-ZLINSKY,visa,VALAŠSKE KLOBOUKY,1
-CENTRALBOHEMIA,visa,VELKÁ DOBRÁ,1
-PRAHA,visa,PRAHA 5 - STODULKY,2
-CENTRALBOHEMIA,visa,CESTLICE,3
-STŘEDOČESKY,visa,PRŮHONICE,1
-PRAHA,visa,PRAHA 4 - BRANIK,1
-KARLOVARSKY,visa,PERNINK,1
-STŘEDOČESKY,visa,ČESTLICE,4
-PRAHA,visa,PRAHA 4 - KRC,1
-OLOMOUCKY,visa,KOJETIN,3
-STŘEDOČESKY,visa,JENEČ,1
-CENTRALBOHEMIA,visa,PRAHA 6 - REPY,3
-CENTRALBOHEMIA,visa,ČESTLICE,1
-CENTRALBOHEMIA,visa,PRAHA 6,14
-PRAHA,visa,PRAHA 6,38
-CENTRALBOHEMIA,visa,PRAHA 22,1
-STŘEDOČESKY,visa,HOSTIVICE,1
-CENTRALBOHEMIA,visa,ŘIČANY,2
-CENTRALBOHEMIA,visa,NOVÉ STRAŠECÍ,1
-STŘEDOČESKY,visa,ŘIČANY U PRAHY,3
-CENTRALBOHEMIA,visa,RICANY,3
-CENTRALBOHEMIA,visa,NOVE STRASECI,2
-STŘEDOČESKY,visa,ŘIČANY,1
-CENTRALBOHEMIA,visa,HOSTIVICE,2
-CENTRALBOHEMIA,visa,PRAHA 4 - CHODOV,3
-CENTRALBOHEMIA,visa,STOCHOV,3
-JIHOMORAVSKY,visa,LETOVICE,1
-PRAHA,visa,PRAHA 4 - PODOLI,2
-SOUTHMORAVIAN,visa,LETOVICE,3
-PRAHA,visa,PRAHA 4 - KAVCI HORY,1
-VYSOCINA,visa,SNĚŽNE,1
-ZLINSKY,visa,HULIN,1
-VYSOCINA,visa,GOLCUV JENIKOV,1
-STŘEDOČESKÝKRAJ,visa,ŘÍČANY,1
-ZLIN,visa,HULIN,2
-CENTRALBOHEMIA,visa,PRAHA 11 - HAJE,1
-STŘEDOČESKY,visa,ŘEVNIČOV,1
-PRAHA,visa,PRAHA 4 - MICHLE,1
-CENTRALBOHEMIA,visa,PRAHA - KOLOVRATY,1
-KARLOVARSKY,visa,JACHYMOV,4
-PRAHA,visa,PRAHA 5 - SMICHOV,4
-STŘEDOČESKY,visa,MUKAŘOV,1
-CENTRALBOHEMIA,visa,MUKAŘOV,1
-CENTRALBOHEMIA,visa,KLADNO,26
-CENTRALBOHEMIA,visa,DOBROVIZ,1
-JIHOMORAVSKY,visa,VIZOVICE,1
-PRAHA,visa,PRAHA 2,27
-ZLIN,visa,VIZOVICE,1
-STŘEDOČESKY,visa,KLADNO,12
-STŘEDOČESKÝKRAJ,visa,KLADNO,4
-PRAHA,visa,PRAHA 2 - ALBERTOV,1
-PRAHA,visa,PRAHA 10,46
-ZLIN,visa,CHROPYNE,1
-PRAHA,visa,PRAHA 2 - NOVE MESTO,1
-PRAHA,visa,PRAHA 4 - KAMYK,1
-PRAHA,visa,PRAGUE,9
-CENTRALBOHEMIA,visa,PRAHA 10 - UHRINEVES,1
-CENTRALBOHEMIA,visa,PRAHA 10 - HORNI MECHOLUPY,2
-PRAHA,visa,PRAHA 22,1
-MORAVSKOSLEZSKY,visa,FRYDLANT NAD OSTRAVICI,1
-CENTRALBOHEMIA,visa,PRAHA 15,1
-CENTRALBOHEMIA,visa,PRAHA 6 - RUZYNE,1
-PRAHA,visa,PRAHA 6 - BREVNOV,1
-PRAHA,visa,PRAHA 10 - VRSOVICE,3
-PRAHA,visa,PRAHA 22 - UHRINEVES,1
-PRAHA,visa,PRAHA 22 - UHŘINĚVES,1
-PRAHA,visa,PRAHA 10 - HORNI MECHOLUPY,1
-PRAHA,visa,PRAHA 15,1
-PARDUBICKY,visa,BYSTRE,1
-ZLIN,visa,SLUSOVICE,1
-PRAHA,visa,PRAHA 1,68
-PRAHA,visa,PRAHA 10 - HOSTIVAR,1
-PRAHA,visa,PRAHA 1 - NOVE MESTO,1
-PRAHA,visa,PRAHA 2 - VINOHRADY,2
-VYSOCINA,visa,SVRATKA,1
-ZLIN,visa,FRYSTAK,2
-PRAHA,visa,PRAHA 3,26
-OLOMOUCKY,visa,PLUMLOV,1
-PRAHA,visa,PRAHA 1 - MALA STRANA,2
-HLAVNIMĚSTOPRAHA,visa,PRAG,1
-PRAHA,visa,PRAHA 1 - STARE MESTO,4
-STŘEDOČESKY,visa,KOSTELEC NAD ČERNYMI LESY,1
-PRAHA,visa,PRAHA 1 - HRADCANY,1
-ZLIN,visa,HOLESOV,3
-PRAHA,visa,PRAGE,1
-PRAHA,visa,PRAHA 10 - STRASNICE,1
-CENTRALBOHEMIA,visa,KOSTELEC NAD CERNYMI LESY,2
-PRAHA,visa,PRAHA 3 - ZIZKOV,2
-PRAHA,visa,PRAHA 8,34
-CENTRALBOHEMIA,visa,ZASMUKY,1
-PRAHA,visa,PRAHA 6 - HRADCANY,1
-HLAVNIMESTOPRAHA,visa,PRAHA,1
-ZLINSKY,visa,HOLEŠOV,2
-ZLIN,visa,HOLEŠOV,1
-CENTRALBOHEMIA,visa,TUCHOMERICE,1
-CENTRALBOHEMIA,visa,TUCHOMĚŘICE,1
-PRAHA,visa,PRAHA 6 - DEJVICE,1
-PRAHA,visa,PRAHA 8 - KARLIN,1
-PRAHA,visa,PRAHA 10 - DUBEC,1
-PRAHA,visa,PRAHA 10 - MALESICE,1
-PRAHA,visa,PRAHA 10 - STERBOHOLY,2
-PARDUBICKY,visa,HLINSKO,4
-PRAHA,visa,PRAHA 7,27
-PARDUBICKÝKRAJ,visa,HLINSKO,1
-PARDUBICKY,visa,HLINSKO V CECHACH,1
-CENTRALBOHEMIA,visa,BUŠTĚHRAD,1
-PRAHA,visa,PRAHA 7 - HOLESOVICE,1
-OLOMOUCKY,visa,PROSTEJOV,13
-OLOMOUCKY,visa,PROSTĚJOV,14
-STŘEDOČESKY,visa,SMEČNO,1
-PRAHA,visa,PRAHA 9 - HRDLOREZY,1
-PRAHA,visa,PRAHA 9,48
-CENTRALBOHEMIA,visa,HOROMERICE,1
-OLOMOUCKÝKRAJ,visa,PROSTĚJOV,2
-USTECKYKRAJ,visa,HORNI JIŘETIN,1
-CENTRALBOHEMIA,visa,HOROMĚŘICE,1
-OLOMOUCKY,visa,TOVACOV,1
-PRAHA,visa,PRAHA 9 - LIBEN,1
-OLOMOUCKY,visa,TOVAČOV,1
-CENTRALBOHEMIA,visa,PRAHA 6 - SUCHDOL,1
-STŘEDOČESKY,visa,STEHELČEVES,1
-CENTRALBOHEMIA,visa,CASLAV,3
-CENTRALBOHEMIA,visa,ČÁSLAV,2
-STŘEDOČESKY,visa,ČASLAV,3
-CENTRALBOHEMIA,visa,KUTNA HORA,17
-CENTRALBOHEMIA,visa,KOURIM,1
-PARDUBICKY,visa,SEC,1
-CENTRALBOHEMIA,visa,PRAHA 8,4
-CENTRALBOHEMIA,visa,PRAHA 8 - TROJA,1
-CENTRALBOHEMIA,visa,PRAHA 9,2
-PRAHA,visa,PRAHA 9 - VYSOCANY,2
-PRAHA,visa,UJEZD NAD LESY,1
-CENTRALBOHEMIA,visa,PRAHA 9 - UJEZD NAD LESY,1
-CENTRALBOHEMIA,visa,PRAHA 8 - BOHNICE,1
-USTECKY,visa,KLASTEREC NAD OHRI,4
-CENTRALBOHEMIA,visa,SUCHDOL NAD ODROU,1
-PARDUBICKY,visa,TREMOSNICE,2
-OLOMOUCKY,visa,DRZOVICE,1
-PRAHA,visa,PRAHA 8 - KOBYLISY,3
-OLOMOUCKY,visa,PROSTĚJOV - DRŽOVICE,1
-USTECKY,visa,ZATEC,6
-USTECKY,visa,ŽATEC,6
-USTECKY,visa,KLÁŠTEREC NAD OHŘÍ,2
-PARDUBICKY,visa,BREZOVA NAD SVITAVOU,1
-CENTRALBOHEMIA,visa,ÚVALY,1
-STŘEDOČESKY,visa,UVALY,1
-STŘEDOČESKY,visa,KUTNA HORA,5
-STŘEDOČESKY,visa,VELKE PŘILEPY,1
-USTECKY,visa,KLAŠTEREC NAD OHŘI,2
-PRAHA,visa,PRAHA 8 - LADVI,1
-CENTRALBOHEMIA,visa,KUTNÁ HORA,2
-STŘEODČESKÝKRAJ,visa,KUTNÁ HORA,1
-PARDUBICKY,visa,POLICKA,2
-PRAHA,visa,PRAHA 9 - CERNY MOST,4
-PARDUBICKY,visa,POLIČKA,3
-USTECKY,visa,KADAN,5
-CENTRALBOHEMIA,visa,UVALY,1
-SOUTHMORAVIAN,visa,VELKE OPATOVICE,1
-USTECKY,visa,KADAŇ,4
-OLOMOUCKY,visa,KOSTELEC NA HANÉ,1
-ÚSTECKÝKRAJ,visa,ŽATEC,1
-PRAHA,visa,PRAHA 9 - LETNANY,7
-CENTRALBOHEMIA,visa,ROZTOKY,2
-STŘEDOČESKÝKRAJ,visa,KUTNÁ HORA,1
-PRAHA,visa,PRAHA 20,1
-PRAHA,visa,PRAHA 9 - HORNI POCERNICE,2
-CENTRALBOHEMIA,visa,ROZTOKY U PRAHY,1
-PARDUBICKY,visa,NASAVRKY,1
-CENTRALBOHEMIA,visa,SLANY,4
-STŘEDOČESKY,visa,SLANY,4
-CENTRALBOHEMIA,visa,SLANÝ,2
-CENTRALBOHEMIA,visa,KLIMKOVICE,1
-STŘEDOČESKÝKRAJ,visa,SLANÝ,1
-PRAHA,visa,PRAHA 9 - KBELY,1
-STŘEDOČESKY,visa,ČESKY BROD,1
-PARDUBICKY,visa,JEVICKO,2
-CENTRALBOHEMIA,visa,ČESKÝ BROD,1
-PRAHA,visa,PRAHA 9 - CAKOVICE,3
-CENTRALBOHEMIA,visa,CESKY BROD,3
-PARDUBICKY,visa,JEVIČKO,1
-STŘEDOČESKYKRAJ,visa,ŠESTAJOVICE,1
-CENTRALBOHEMIA,visa,SEDLEC,1
-OLOMOUCKY,visa,KONICE,2
-CENTRALBOHEMIA,visa,KLECANY,1
-CENTRALBOHEMIA,visa,HOLUBICE,1
-ZLIN,visa,CHVALČOV,1
-OLOMOUCKY,visa,PŘEROV,12
-OLOMOUCKY,visa,PREROV,12
-PRAHA,visa,PRAHA 9 - VINOR,1
-CENTRALBOHEMIA,visa,ZDIBSKO,1
-CENTRALBOHEMIA,visa,ZDIBY,1
-OLOMOUCKÝKRAJ,visa,PŘEROV,2
-CENTRALBOHEMIA,visa,ZELENEČ,1
-OLOMOUCKY,visa,BRODEK U PŘEROVA,1
-STŘEDOČESKY,visa,LIBČICE NAD VLTAVOU,1
-ZLIN,visa,BYSTRICE POD HOSTYNEM,4
-CENTRALBOHEMIA,visa,KOLÍN,2
-CENTRALBOHEMIA,visa,KOLIN,16
-STŘEDOČESKY,visa,KOLIN,7
-ZLINSKY,visa,BYSTŘICE POD HOSTYNEM,1
-OLOMOUCKY,visa,PŘEROV - PŘEDMOSTI,1
-PARDUBICKY,visa,PROSEC,1
-STŘEDOČESKY,visa,NEHVIZDY,1
-STŘEDOČESKÝKRAJ,visa,KOLÍN,2
-ZLIN,visa,HOŠŤÁLKOVÁ,1
-PARDUBICKY,visa,SKUTEČ,1
-ZLIN,visa,HOVĚZÍ,1
-CENTRALBOHEMIA,visa,LIBEREC,1
-PARDUBICKY,visa,SKUTEC,2
-USTECKY,visa,BITOZEVES,1
-OLOMOUCKY,visa,LUTIN,1
-ZLIN,visa,VSETÍN,2
-STŘEDOČESKY,visa,LIBEZNICE,1
-USTECKY,visa,POSTOLOPRTY,3
-USTECKY,visa,VEJPRTY,1
-ZLIN,visa,VSETIN,9
-ZLINSKY,visa,VSETIN,5
-STŘEDOČESKY,visa,KRALUPY NAD VLTAVOU,3
-STŘEDOČESKÝKRAJ,visa,KRALUPY NAD VLTAVOU,2
-CENTRALBOHEMIA,visa,KRALUPY NAD VLTAVOU,7
-CENTRALBOHEMIA,visa,KRALUPY N. VLTAVOU,2
-ZLÍNSKÝKRAJ,visa,VSETÍN,1
-CENTRALBOHEMIA,visa,PORICANY,1
-CENTRALBOHEMIA,visa,PECKY,1
-USTECKY,visa,LOUNY,13
-CENTRALBOHEMIA,visa,PEČKY,1
-CENTRALBOHEMIA,visa,PRESTICE,1
-CENTRALBOHEMIA,visa,CELAKOVICE,3
-PARDUBICKY,visa,SVITAVY,12
-PARDUBICKY,visa,HEŘMANŮV MĚSTEC,2
-ÚSTECKÝKRAJ,visa,LOUNY,2
-CENTRALBOHEMIA,visa,ODOLENA VODA,3
-PARDUBICKY,visa,HERMANUV MESTEC,2
-STŘEDOČESKÝKRAJ,visa,BRANDÝS NAD LABEM,2
-PARDUBICKÝKRAJ,visa,SVITAVY,1
-OLOMOUCKY,visa,NAMĚŠŤ NA HANE,1
-PARDUBICKY,visa,SVITAVY - LANY,1
-CENTRALBOHEMIA,visa,BRANDYS NAD LABEM-STARA BOLESLAV,3
-PARDUBICKY,visa,SLATINANY,1
-STŘEDOČESKY,visa,BRANDYS NAD LABEM,3
-CENTRALBOHEMIA,visa,ČELÁKOVICE,1
-STŘEDOČESKY,visa,ČELAKOVICE,2
-CENTRALBOHEMIA,visa,BRANDÝS NAD LABEM,2
-OLOMOUCKY,visa,OLOMOUC,69
-CENTRALBOHEMIA,visa,BRANDYS NAD LABEM,2
-STŘEDOČESKY,visa,BRANDYS NAD LABEM-STARA BOLESLAV,2
-ZLIN,visa,HALENKOV,1
-PARDUBICKY,visa,HLUBOKA,1
-CENTRALBOHEMIA,visa,VELVARY,1
-STŘEDOČESKY,visa,VELVARY,1
-OLOMOUCKÝKRAJ,visa,OLOMOUC,8
-PARDUBICKY,visa,CHRAST,2
-USTECKY,visa,CHOMUTOV,26
-ÚSTECKÝKRAJ,visa,CHOMUTOV,2
-ZLIN,visa,JABLŮNKA,1
-PARDUBICKY,visa,CHRUDIM,13
-STŘEDOČESKY,visa,TYNEC NAD LABEM,1
-OLOMOUCKY,visa,VELKY TYNEC,3
-OLOMOUCKÝKRAJ,visa,VELKÝ TÝNEC,1
-PARDUBICKY,visa,CHVALETICE,2
-CENTRALBOHEMIA,visa,KOSTELEC NAD LABEM,2
-PARDUBICKY,visa,CHVALETICE U PRELOUCE,1
-CENTRALBOHEMIA,visa,SADSKÁ,1
-CENTRALBOHEMIA,visa,SADSKA,1
-PARDUBICKY,visa,LUZE,1
-PARDUBICKÝKRAJ,visa,CHRUDIM,2
-STŘEDOČESKY,visa,VRBOVA LHOTA,1
-CENTRALBOHEMIA,visa,VELKY OSEK,1
+209,vans,Praha,2
+806,vans,Ostrava,1
+642,vans,Brno,1
+31,visa,VYŠŠÍ BROD,1
+31,visa,VYSSI BROD,2
+31,visa,LIPNO NAD VLTAVOU,5
+31,visa,FRYMBURK,3
+31,visa,ROŽMBERK NAD VLTAVOU,1
+31,visa,VYŠŠI BROD,1
+31,visa,ČESKY KRUMLOV,17
+31,visa,DOLNI DVOŘIŠTĚ,1
+31,visa,ČERNA V POŠUMAVI,2
+31,visa,CERNA V POSUMAVI,1
+31,visa,HORNÍ PLANÁ,1
+31,visa,VĚTŘNI,1
+31,visa,KAPLICE,4
+31,visa,KÁJOV,1
+31,visa,CESKY KRUMLOV,7
+31,visa,ČESKÝ KRUMLOV,4
+31,visa,VOLARY,2
+31,visa,HORNI VLTAVICE,1
+32,visa,MODRAVA,1
+31,visa,KVILDA,1
+31,visa,VELESIN,1
+31,visa,VELEŠÍN,1
+31,visa,NOVE HRADY,2
+31,visa,KREMZE,1
+32,visa,ŽELEZNA RUDA,3
+32,visa,SRNI,1
+32,visa,ZELEZNA RUDA,1
+31,visa,TRHOVE SVINY,3
+31,visa,CESKE VELENICE,1
+31,visa,VIMPERK,5
+31,visa,PRACHATICE,10
+31,visa,LHENICE,1
+31,visa,STACHY,1
+31,visa,BOROVANY,1
+32,visa,KASPERSKE HORY,1
+31,visa,ČESKE BUDĚJOVICE,34
+31,visa,CESKE BUDEJOVICE,26
+31,visa,LEDENICE,1
+31,visa,VLACHOVO BŘEZI,1
+31,visa,ČESKÉ BUDĚJOVICE,12
+31,visa,VACOV,1
+31,visa,SUCHDOL NAD LUZNICI,1
+31,visa,SUCHDOL NAD LUŽNICÍ,1
+31,visa,NETOLICE,2
+32,visa,NYRSKO,3
+32,visa,SUŠICE,4
+32,visa,SUSICE,3
+31,visa,VOLYNE,2
+31,visa,ZLIV,1
+31,visa,HLUBOKA NAD VLTAVOU,5
+31,visa,LIŠOV,1
+31,visa,LISOV,1
+31,visa,CHLUM U TREBONE,1
+31,visa,TREBON,3
+31,visa,TŘEBOŇ,5
+32,visa,JANOVICE NAD UHLAVOU,1
+31,visa,VODŇANY,2
+31,visa,VODNANY,2
+32,visa,KDYNĚ,1
+32,visa,KDYNE,2
+32,visa,DOMAZLICE,3
+32,visa,DOMAŽLICE,5
+32,visa,CESKA LIPA,1
+31,visa,SEVETIN,1
+31,visa,STRAKONICE,20
+32,visa,KLATOVY,17
+31,visa,LOMNICE NAD LUŽNICI,1
+31,visa,LOMNICE NAD LUZNICI,1
+803,visa,ZNOJMO,22
+31,visa,PROTIVIN,1
+31,visa,PROTIVÍN,1
+803,visa,HATE,1
+64,visa,CHVALOVICE,2
+32,visa,HORAZDOVICE,2
+32,visa,HORAŽĎOVICE,2
+31,visa,TEMELIN,1
+32,visa,POBEZOVICE,1
+31,visa,NOVA BYSTRICE,1
+31,visa,NOVÁ BYSTŘICE,1
+803,visa,CHVALOVICE,2
+32,visa,PLANICE,1
+31,visa,SLAVONICE,1
+31,visa,TYN NAD VLTAVOU,4
+31,visa,TÝN NAD VLTAVOU,2
+32,visa,HORŠOVSKY TYN,1
+32,visa,HORSOVSKY TYN,2
+803,visa,HEVLIN,1
+64,visa,ZNOJMO,6
+31,visa,PÍSEK,4
+31,visa,CELAKOVICE,1
+31,visa,PISEK,14
+32,visa,BĚLA NAD RADBUZOU,1
+63,visa,BITOV,1
+31,visa,VESELI NAD LUŽNICI,1
+31,visa,VESELI NAD LUZNICI,2
+803,visa,HODONICE,1
+32,visa,ROZVADOV,4
+32,visa,STAŇKOV,1
+32,visa,STANKOV,1
+31,visa,PEC,1
+31,visa,JINDŘICHŮV HRADEC,11
+31,visa,JINDRICHUV HRADEC,6
+31,visa,KARDASOVA RECICE,1
+63,visa,JEMNICE,3
+803,visa,HRUSOVANY NAD JEVISOVKOU,2
+31,visa,BECHYNE,2
+803,visa,VALTICE,2
+32,visa,NEPOMUK,3
+31,visa,BLATNA,4
+31,visa,BECHYNĚ,2
+31,visa,BLATNÁ,1
+31,visa,DAČICE,3
+31,visa,DACICE,2
+32,visa,KASEJOVICE,1
+32,visa,HOLYSOV,2
+31,visa,SOBĚSLAV,2
+31,visa,SOBESLAV,3
+64,visa,MIKULOV,1
+803,visa,MIKULOV,5
+803,visa,BRECLAV,9
+803,visa,BŘECLAV,8
+32,visa,PŘEŠTICE,1
+32,visa,PRESTICE,2
+32,visa,BEROUN,1
+803,visa,LANŽHOT,2
+64,visa,BŘECLAV,5
+32,visa,BOR,1
+32,visa,BOR U TACHOVA,1
+63,visa,MORAVSKE BUDĚJOVICE,1
+63,visa,MORAVSKE BUDEJOVICE,2
+32,visa,STOD,2
+803,visa,DOLNI DUNAJOVICE,1
+64,visa,LEDNICE,1
+803,visa,LEDNICE,3
+31,visa,STUDENA,1
+32,visa,CHLUMCANY U PRESTIC,1
+31,visa,NOVA VČELNICE,1
+31,visa,CIMELICE,1
+32,visa,BLOVICE,2
+803,visa,MIROSLAV,1
+32,visa,CHOTĚŠOV,1
+32,visa,KLADRUBY,1
+31,visa,PLANA NAD LUZNICI,1
+803,visa,PODIVIN,1
+803,visa,PASOHLAVKY,2
+803,visa,PAVLOV,1
+32,visa,DOBRANY,2
+63,visa,TELČ,4
+63,visa,TELC,3
+63,visa,ZIROVNICE,2
+32,visa,TACHOV,8
+32,visa,ZBŮCH,1
+31,visa,MILEVSKO,7
+32,visa,HEŘMANOVA HUŤ,1
+64,visa,MORAVSKA NOVA VES,1
+803,visa,RAKVICE,1
+63,visa,JAROMERICE NAD ROKYTNOU,1
+63,visa,JAROMĚŘICE NAD ROKYTNOU,1
+803,visa,ZAJEČI,1
+31,visa,SEZIMOVO USTI,3
+32,visa,SPALENE PORICI,1
+63,visa,POČÁTKY,1
+63,visa,POCATKY,1
+31,visa,TABOR,22
+803,visa,VELKE BILOVICE,2
+63,visa,KAMENICE NAD LIPOU,2
+803,visa,PRUŠÁNKY,1
+32,visa,LÍNĚ,1
+20,visa,BŘEZNICE,1
+514,visa,BŘEZNICE,1
+514,visa,BREZNICE,1
+32,visa,NYŘANY,1
+32,visa,STŘIBRO,2
+32,visa,STRIBRO,2
+32,visa,NYRANY,2
+32,visa,STŘÍBRO,1
+32,visa,NÝŘANY,1
+803,visa,MIKULČICE,1
+31,visa,TÁBOR,2
+32,visa,PLZEŇ 6 LITICE,1
+32,visa,TLUČNA,1
+803,visa,VELKE PAVLOVICE,2
+803,visa,POHORELICE,2
+32,visa,STAHLAVY,1
+514,visa,ROZMITAL POD TREMSINEM,2
+803,visa,POHOŘELICE,1
+514,visa,ROŽMITÁL POD TREMŠÍNEM,1
+31,visa,KOVAŘOV,1
+803,visa,LUŽICE,1
+32,visa,PLZEN,46
+803,visa,VRANOVICE,1
+32,visa,VEJPRNICE,1
+32,visa,PLZEŇ,72
+63,visa,DUKOVANY,1
+63,visa,HROTOVICE,1
+31,visa,CHYNOV,1
+63,visa,ČERNOVICE,1
+803,visa,DOLNI BOJANOVICE,1
+32,visa,MĚSTO TOUŠKOV,1
+32,visa,STARY PLZENEC,1
+803,visa,MORAVSKY KRUMLOV,2
+64,visa,MORAVSKY KRUMLOV,1
+803,visa,HUSTOPECE,3
+803,visa,MORAVSKÝ KRUMLOV,1
+64,visa,HUSTOPEČE,2
+803,visa,BOŘETICE,1
+31,visa,JISTEBNICE,1
+803,visa,HODONIN,11
+64,visa,HODONIN,3
+64,visa,HODONÍN,1
+803,visa,HODONÍN,3
+803,visa,CEJKOVICE,1
+32,visa,PLANA,1
+32,visa,PLANÁ,1
+32,visa,MIROŠOV,1
+803,visa,KOBYLI,1
+32,visa,TOUŠKOV,1
+803,visa,ŽABČICE,1
+63,visa,TREST,2
+63,visa,TREBIC,7
+803,visa,MUTENICE,1
+63,visa,TŘEBIČ,9
+63,visa,STRITEZ,1
+803,visa,HRUŠOVANY U BRNA,1
+63,visa,TŘEBÍČ,3
+32,visa,HRADEK,1
+32,visa,CHODOVA PLANA,1
+32,visa,PLZEŇ 1 - BOLEVEC,1
+32,visa,CHOTIKOV,1
+803,visa,ROHATEC,1
+803,visa,DOLNI KOUNICE,1
+63,visa,OKRISKY,2
+803,visa,ZIDLOCHOVICE,2
+32,visa,ROKYCANY,11
+803,visa,BRUMOVICE,1
+803,visa,CEJC,1
+64,visa,IVANČICE,2
+803,visa,IVANCICE,3
+803,visa,DUBNANY,1
+64,visa,DUBŇANY,1
+803,visa,OSLAVANY,2
+514,visa,PRIBRAM,8
+514,visa,PŘIBRAM,7
+20,visa,PŘÍBRAM,2
+514,visa,PŘÍBRAM,4
+803,visa,ŠITBOŘICE,1
+32,visa,KONSTANTINOVY LAZNĚ,1
+803,visa,KLOBOUKY U BRNA,1
+514,visa,ŘÍČANY,3
+64,visa,RATIŠKOVICE,1
+32,visa,ZRUČ-SENEC,1
+32,visa,STRASICE,1
+63,visa,BRTNICE,1
+31,visa,SEDLEC-PRCICE,1
+20,visa,PŘIBRAM,4
+32,visa,TREMOSNA,1
+63,visa,PACOV,3
+63,visa,PELHRIMOV,7
+63,visa,PELHŘIMOV,10
+412,visa,VELKA HLEĎSEBE,1
+20,visa,KAMYK NAD VLTAVOU,1
+803,visa,RAJHRAD,2
+412,visa,MARIÁNSKÉ LÁZNĚ,2
+803,visa,STRAZNICE,2
+803,visa,OŘECHOV,1
+412,visa,MARIANSKE LAZNE,5
+63,visa,NAMEST NAD OSLAVOU,3
+63,visa,NAMĚŠŤ NAD OSLAVOU,1
+803,visa,ZBYSOV,1
+412,visa,MARIANSKE LAZNĚ,13
+31,visa,MLADA VOZICE,1
+31,visa,MLADA VOŽICE,1
+32,visa,HORNI BRIZA,1
+803,visa,SVATOBOŘICE-MISTŘIN,1
+412,visa,CHEB,24
+803,visa,STŘELICE,1
+32,visa,MYTO,1
+412,visa,LÁZNĚ KYNŽVART,1
+803,visa,VELKA NAD VELICKOU,1
+803,visa,ROSICE,3
+803,visa,MODŘICE,2
+64,visa,ROSICE U BRNA,1
+63,visa,JIHLAVA,32
+803,visa,KYJOV,6
+514,visa,SEDLCANY,2
+20,visa,SEDLČANY,1
+41,visa,CHEB,1
+514,visa,SEDLČANY,1
+803,visa,VRACOV,1
+803,visa,BRNO,170
+412,visa,TEPLA U MARIANSKYCH LAZNI,1
+803,visa,BRNO - MODŘICE,1
+803,visa,UJEZD U BRNA,1
+803,visa,SOKOLNICE,1
+64,visa,KYJOV,3
+803,visa,MODRICE,1
+64,visa,BRNO,82
+803,visa,BZENEC,2
+64,visa,BRNO - MODŘICE,1
+63,visa,LUKA NAD JIHLAVOU,1
+803,visa,BRNO - CHRLICE,1
+32,visa,KAZNEJOV,1
+724,visa,VESELI NAD MORAVOU,1
+803,visa,VESELÍ NAD MORAVOU,1
+803,visa,BRNO - STARY LISKOVEC,1
+803,visa,VESELI NAD MORAVOU,5
+32,visa,RADNICE,1
+803,visa,OSTROVAČICE,1
+514,visa,KOMAROV,1
+514,visa,VOTICE,2
+20,visa,VOTICE,1
+514,visa,JINCE,1
+803,visa,ZDANICE,1
+412,visa,FRANTISKOVY LAZNE,2
+412,visa,FRANTIŠKOVY LAZNĚ,2
+803,visa,ZALESNA ZHOŘ,1
+803,visa,PŘIBYSLAVICE,1
+724,visa,UHERSKY OSTROH,3
+63,visa,VELKÁ BÍTEŠ,1
+63,visa,VELKA BITES,1
+803,visa,BRNO - BYSTRC,1
+63,visa,VELKA BITEŠ,1
+803,visa,SLAPANICE U BRNA,1
+32,visa,PLASY,1
+724,visa,STRANI,1
+514,visa,OLBRAMOVICE,1
+63,visa,VELKE MEZIRICI,3
+803,visa,SLAPANICE,1
+63,visa,VELKÉ MEZIŘÍČÍ,2
+32,visa,ZBIROH,2
+63,visa,VELKE MEZIŘIČI,3
+20,visa,HOŘOVICE,1
+803,visa,BRNO - JULIANOV,1
+514,visa,HOROVICE,4
+514,visa,DOBRIS,3
+20,visa,DOBŘIŠ,2
+514,visa,DOBŘÍŠ,1
+803,visa,BRNO - ŽIDENICE,1
+412,visa,KYNSPERK NAD OHRI,2
+63,visa,HERALEC,1
+803,visa,SLAVKOV U BRNA,4
+803,visa,TVAROZNA,1
+724,visa,OSTROŽSKÁ NOVÁ VES,1
+64,visa,SLAVKOV U BRNA,1
+803,visa,ROZDROJOVICE,1
+514,visa,HOSTOMICE,1
+412,visa,VOJTANOV,1
+32,visa,MANĚTIN,1
+63,visa,HUMPOLEC,8
+803,visa,VEVERSKA BITYSKA,1
+724,visa,HLUK,2
+803,visa,TVAROŽNA,1
+412,visa,SKALNA,1
+412,visa,BEČOV NAD TEPLOU,1
+209,visa,PRAHA,795
+514,visa,ZEBRAK,1
+412,visa,TOUZIM,1
+412,visa,TOUŽIM,2
+412,visa,AŠ,6
+803,visa,BUCOVICE,3
+724,visa,KORYCANY,1
+724,visa,NIVNICE,1
+64,visa,BUČOVICE,1
+412,visa,AS,3
+803,visa,POZOŘICE,1
+803,visa,MOKRÁ HORÁKOV,1
+41,visa,AŠ,1
+514,visa,NEVEKLOV,1
+63,visa,KRIZANOV,1
+803,visa,BILOVICE NAD SVITAVOU,1
+63,visa,POLNA,2
+63,visa,POLNÁ,1
+32,visa,KRALOVICE,3
+514,visa,BYSTRICE,1
+724,visa,VLČNOV,1
+412,visa,BREZOVA,1
+724,visa,KUNOVICE,2
+803,visa,ROUSINOV,2
+64,visa,ROUSINOV,1
+724,visa,BUCHLOVICE,1
+64,visa,KUŘIM,3
+803,visa,KURIM,3
+803,visa,KUŘIM,1
+20,visa,VLAŠIM,4
+724,visa,UHERSKE HRADIŠTĚ,11
+412,visa,HORNI SLAVKOV,3
+724,visa,BÁNOV,1
+412,visa,HABARTOV,1
+724,visa,UHERSKE HRADISTE,6
+72,visa,UHERSKÉ HRADIŠTĚ,1
+514,visa,VLASIM,3
+724,visa,STARE MĚSTO U UHERSKEHO HRADIŠTĚ,2
+514,visa,VLAŠIM,1
+724,visa,UHERSKÉ HRADIŠTĚ,2
+724,visa,UHERSKY BROD,9
+724,visa,UHERSKÝ BROD,2
+724,visa,STARE MESTO,3
+803,visa,TISNOV,4
+64,visa,TIŠNOV,2
+412,visa,SOKOLOV,13
+72,visa,STARÉ MĚSTO,1
+803,visa,TIŠNOV,1
+72,visa,UHERSKÝ BROD,1
+514,visa,ZDICE,1
+41,visa,SOKOLOV,2
+803,visa,ADAMOV,3
+72,visa,VELEHRAD,1
+412,visa,ZLUTICE,1
+514,visa,MNISEK POD BRDY,1
+63,visa,HARRACHOV,2
+412,visa,ŽLUTICE,1
+20,visa,MNIŠEK POD BRDY,1
+514,visa,BENESOV,4
+514,visa,BENEŠOV,5
+20,visa,BENEŠOV,6
+514,visa,BENESOV U PRAHY,1
+20,visa,BENESOV,1
+20,visa,KLADRUBY U VLAŠIMI,1
+412,visa,LOKET,1
+514,visa,KRALŮV DVŮR,1
+514,visa,STECHOVICE,1
+412,visa,LUBY U CHEBU,1
+514,visa,KRALUV DVUR,2
+63,visa,HAVLÍČKŮV BROD,3
+63,visa,HAVLIČKŮV BROD,6
+63,visa,HAVLICKUV BROD,8
+412,visa,NOVE SEDLO,1
+20,visa,TYNEC NAD SAZAVOU,1
+514,visa,TYNEC NAD SAZAVOU,2
+514,visa,BEROUN,8
+514,visa,REVNICE,1
+514,visa,KARLSTEJN,2
+20,visa,BEROUN,6
+20,visa,ŘEVNICE,1
+514,visa,TÝNEC NAD SÁZAVOU,1
+724,visa,BOJKOVICE,2
+514,visa,KARLŠTEJN,3
+514,visa,ZRUČ NAD SAZAVOU,1
+63,visa,PRIBYSLAV,2
+63,visa,ZVOLE,1
+803,visa,BLANSKO,11
+514,visa,KRALŮV DVŮR (BEROUN),1
+20,visa,KARLŠTEJN,1
+63,visa,LEDEČ NAD SAZAVOU,1
+64,visa,BLANSKO,3
+514,visa,DAVLE,1
+63,visa,LEDEC NAD SAZAVOU,2
+803,visa,VYŠKOV,6
+803,visa,VYSKOV,7
+63,visa,SVETLA NAD SAZAVOU,2
+63,visa,SVĚTLA NAD SAZAVOU,1
+64,visa,VYŠKOV,5
+412,visa,JENIŠOV U KARLOVYCH VARŮ,3
+514,visa,HRADEC KRALOVE,1
+412,visa,KARLOVY VARY,54
+41,visa,KARLOVY VARY,5
+20,visa,ZRUČ NAD SAZAVOU,1
+412,visa,JENISOV,1
+514,visa,LETY,1
+20,visa,JESENICE U RAKOVNIKA,1
+20,visa,DOBŘICHOVICE,1
+514,visa,ZRUC NAD SAZAVOU,1
+803,visa,JEDOVNICE,1
+514,visa,DOBRICHOVICE,2
+412,visa,CHODOV,4
+63,visa,ŽĎAR NAD SAZAVOU,7
+63,visa,ZDAR NAD SAZAVOU,6
+63,visa,ŽĎÁR NAD SÁZAVOU,3
+803,visa,NEDVĚDICE,1
+412,visa,CHODOV U KARLOVYCH VARŮ,2
+63,visa,ŽDAR NAD SAZAVOU,1
+514,visa,HÝSKOV,1
+514,visa,JILOVE U PRAHY,1
+514,visa,CERCANY,1
+32,visa,KARLOVY VARY,1
+20,visa,JILOVE U PRAHY,1
+514,visa,KŘIVOKLAT,1
+724,visa,MORKOVICE - SLIŽANY,1
+63,visa,HAVLIČKUV BROD,1
+724,visa,LUHAČOVICE,3
+412,visa,KARLOVY VARY - STARA ROLE,1
+803,visa,ČERNA HORA,1
+724,visa,LUHACOVICE,2
+514,visa,VRANE NAD VLTAVOU,2
+724,visa,NAPAJEDLA,3
+514,visa,ČERNOŠICE,1
+514,visa,CERNOSICE,2
+412,visa,ROTAVA,1
+724,visa,ZDOUNKY,1
+64,visa,RAJEC - JESTŘEBI,1
+20,visa,KAMENICE U PRAHY,1
+10,visa,PRAHA,43
+20,visa,ČERNOŠICE,1
+412,visa,NOVA ROLE,1
+514,visa,KAMENICE,1
+20,visa,LODĚNICE,1
+724,visa,SLAVIČIN,1
+63,visa,NOVE MESTO NA MORAVE,2
+724,visa,SLAVICIN,2
+412,visa,KRASLICE,3
+803,visa,IVANOVICE NA HANÉ,1
+514,visa,RAKOVNIK,9
+63,visa,NOVE MĚSTO NA MORAVĚ,1
+63,visa,NOVÉ MĚSTO NA MORAVĚ,1
+514,visa,VYSOKY UJEZD,1
+803,visa,LYSICE,1
+63,visa,BYSTRICE NAD PERNSTEJNEM,2
+63,visa,BYSTŘICE NAD PERNŠTEJNEM,4
+514,visa,PRAHA,36
+724,visa,ŠTÍTNÁ NAD VLÁŘÍ,1
+514,visa,CHYŇAVA,1
+20,visa,RAKOVNIK,4
+514,visa,RAKOVNÍK,2
+514,visa,SULICE,1
+724,visa,OTROKOVICE,11
+20,visa,RAKOVNÍK,1
+72,visa,OTROKOVICE,1
+514,visa,PRAHA 5 - ZBRASLAV,1
+514,visa,DOLNI BŘEŽANY,1
+209,visa,PRAHA 5,46
+209,visa,PRAHA 5 - ZBRASLAV,1
+514,visa,VELKÉ POPOVICE,1
+514,visa,PRAHA 5 - RADOTIN,1
+724,visa,ZLIN,36
+514,visa,PRAHA 5,16
+724,visa,ZLÍN,3
+514,visa,PRAHA 1,1
+514,visa,DOLNI BREZANY,1
+20,visa,DOLNI BŘEŽANY,1
+412,visa,NEJDEK,3
+514,visa,SAZAVA,2
+724,visa,ZLIN - MALENOVICE,1
+724,visa,KVASICE,1
+724,visa,BRUMOV - BYLNICE,1
+724,visa,BRUMOV-BYLNICE,2
+514,visa,JESENICE,3
+20,visa,JESENICE,2
+209,visa,PRAHA 4,67
+514,visa,ZBRASLAVICE,1
+514,visa,RUDNA,2
+412,visa,HROZNĚTIN,1
+803,visa,KUNSTAT,1
+63,visa,CHOTĚBOŘ,3
+514,visa,MNICHOVICE,2
+514,visa,VESTEC U PRAHY,1
+514,visa,VESTEC,2
+209,visa,PRAHA 4 - MODRANY,4
+63,visa,CHOTEBOR,2
+72,visa,KROMĚŘÍŽ,2
+724,visa,KROMERIZ,6
+412,visa,OSTROV,4
+20,visa,STRANČICE,1
+412,visa,OSTROV NAD OHŘI,2
+209,visa,PRAHA 12,1
+412,visa,OSTROV NAD OHŘÍ,1
+209,visa,PRAHA 5 - MALA CHUCHLE,1
+712,visa,NEMCICE NAD HANOU,1
+41,visa,OSTROV,1
+724,visa,KROMĚŘIŽ,7
+63,visa,ŽDÍREC NAD DOUBRAVOU,1
+803,visa,BOSKOVICE,8
+64,visa,BOSKOVICE,4
+724,visa,KROMĚŘÍŽ,2
+63,visa,ZDIREC NAD DOUBRAVOU,1
+72,visa,ZLIN,1
+72,visa,ZLÍN,6
+514,visa,PRAHA 4,18
+20,visa,CHRAŠŤANY,1
+10,visa,PRAGUE,49
+803,visa,DOMAZLICE,1
+802,visa,PODBOŘANY,2
+802,visa,PODBORANY,2
+209,visa,PRAHA 13,6
+209,visa,PRAHA 5 - BARRANDOV,2
+514,visa,UHLIRSKE JANOVICE,2
+514,visa,PRAHA 13,1
+20,visa,UHLIŘSKE JANOVICE,1
+514,visa,UNHOŠŤ,1
+514,visa,UNHOST,2
+209,visa,PRAHA 5 - HLUBOCEPY,1
+803,visa,OLESNICE,1
+514,visa,PRAHA 5 - TREBONICE,2
+20,visa,HOSTIVICE,2
+514,visa,PRAHA 4 - KUNRATICE,1
+724,visa,VALASSKE KLOBOUKY,2
+724,visa,VALAŠSKÉ KLOBOUKY,1
+514,visa,PRŮHONICE,1
+514,visa,PRUHONICE,1
+724,visa,VALAŠSKE KLOBOUKY,1
+514,visa,VELKÁ DOBRÁ,1
+209,visa,PRAHA 5 - STODULKY,2
+514,visa,CESTLICE,3
+20,visa,PRŮHONICE,1
+209,visa,PRAHA 4 - BRANIK,1
+412,visa,PERNINK,1
+20,visa,ČESTLICE,4
+209,visa,PRAHA 4 - KRC,1
+712,visa,KOJETIN,3
+20,visa,JENEČ,1
+514,visa,PRAHA 6 - REPY,3
+514,visa,ČESTLICE,1
+514,visa,PRAHA 6,14
+209,visa,PRAHA 6,38
+514,visa,PRAHA 22,1
+514,visa,ŘIČANY,2
+514,visa,NOVÉ STRAŠECÍ,1
+20,visa,ŘIČANY U PRAHY,3
+514,visa,RICANY,3
+514,visa,NOVE STRASECI,2
+20,visa,ŘIČANY,1
+514,visa,HOSTIVICE,2
+514,visa,PRAHA 4 - CHODOV,3
+514,visa,STOCHOV,3
+64,visa,LETOVICE,1
+209,visa,PRAHA 4 - PODOLI,2
+803,visa,LETOVICE,3
+209,visa,PRAHA 4 - KAVCI HORY,1
+63,visa,SNĚŽNE,1
+724,visa,HULIN,3
+63,visa,GOLCUV JENIKOV,1
+20,visa,ŘÍČANY,1
+514,visa,PRAHA 11 - HAJE,1
+20,visa,ŘEVNIČOV,1
+209,visa,PRAHA 4 - MICHLE,1
+514,visa,PRAHA - KOLOVRATY,1
+412,visa,JACHYMOV,4
+209,visa,PRAHA 5 - SMICHOV,4
+20,visa,MUKAŘOV,1
+514,visa,MUKAŘOV,1
+514,visa,KLADNO,26
+514,visa,DOBROVIZ,1
+64,visa,VIZOVICE,1
+209,visa,PRAHA 2,27
+724,visa,VIZOVICE,1
+20,visa,KLADNO,16
+209,visa,PRAHA 2 - ALBERTOV,1
+209,visa,PRAHA 10,46
+724,visa,CHROPYNE,1
+209,visa,PRAHA 2 - NOVE MESTO,1
+209,visa,PRAHA 4 - KAMYK,1
+209,visa,PRAGUE,9
+514,visa,PRAHA 10 - UHRINEVES,1
+514,visa,PRAHA 10 - HORNI MECHOLUPY,2
+209,visa,PRAHA 22,1
+80,visa,FRYDLANT NAD OSTRAVICI,1
+514,visa,PRAHA 15,1
+514,visa,PRAHA 6 - RUZYNE,1
+209,visa,PRAHA 6 - BREVNOV,1
+209,visa,PRAHA 10 - VRSOVICE,3
+209,visa,PRAHA 22 - UHRINEVES,1
+209,visa,PRAHA 22 - UHŘINĚVES,1
+209,visa,PRAHA 10 - HORNI MECHOLUPY,1
+209,visa,PRAHA 15,1
+532,visa,BYSTRE,1
+724,visa,SLUSOVICE,1
+209,visa,PRAHA 1,68
+209,visa,PRAHA 10 - HOSTIVAR,1
+209,visa,PRAHA 1 - NOVE MESTO,1
+209,visa,PRAHA 2 - VINOHRADY,2
+63,visa,SVRATKA,1
+724,visa,FRYSTAK,2
+209,visa,PRAHA 3,26
+712,visa,PLUMLOV,1
+209,visa,PRAHA 1 - MALA STRANA,2
+10,visa,PRAG,1
+209,visa,PRAHA 1 - STARE MESTO,4
+20,visa,KOSTELEC NAD ČERNYMI LESY,1
+209,visa,PRAHA 1 - HRADCANY,1
+724,visa,HOLESOV,3
+209,visa,PRAGE,1
+209,visa,PRAHA 10 - STRASNICE,1
+514,visa,KOSTELEC NAD CERNYMI LESY,2
+209,visa,PRAHA 3 - ZIZKOV,2
+209,visa,PRAHA 8,34
+514,visa,ZASMUKY,1
+209,visa,PRAHA 6 - HRADCANY,1
+724,visa,HOLEŠOV,3
+514,visa,TUCHOMERICE,1
+514,visa,TUCHOMĚŘICE,1
+209,visa,PRAHA 6 - DEJVICE,1
+209,visa,PRAHA 8 - KARLIN,1
+209,visa,PRAHA 10 - DUBEC,1
+209,visa,PRAHA 10 - MALESICE,1
+209,visa,PRAHA 10 - STERBOHOLY,2
+532,visa,HLINSKO,4
+209,visa,PRAHA 7,27
+53,visa,HLINSKO,1
+532,visa,HLINSKO V CECHACH,1
+514,visa,BUŠTĚHRAD,1
+209,visa,PRAHA 7 - HOLESOVICE,1
+712,visa,PROSTEJOV,13
+712,visa,PROSTĚJOV,14
+20,visa,SMEČNO,1
+209,visa,PRAHA 9 - HRDLOREZY,1
+209,visa,PRAHA 9,48
+514,visa,HOROMERICE,1
+71,visa,PROSTĚJOV,2
+42,visa,HORNI JIŘETIN,1
+514,visa,HOROMĚŘICE,1
+712,visa,TOVACOV,1
+209,visa,PRAHA 9 - LIBEN,1
+712,visa,TOVAČOV,1
+514,visa,PRAHA 6 - SUCHDOL,1
+20,visa,STEHELČEVES,1
+514,visa,CASLAV,3
+514,visa,ČÁSLAV,2
+20,visa,ČASLAV,3
+514,visa,KUTNA HORA,17
+514,visa,KOURIM,1
+532,visa,SEC,1
+514,visa,PRAHA 8,4
+514,visa,PRAHA 8 - TROJA,1
+514,visa,PRAHA 9,2
+209,visa,PRAHA 9 - VYSOCANY,2
+209,visa,UJEZD NAD LESY,1
+514,visa,PRAHA 9 - UJEZD NAD LESY,1
+514,visa,PRAHA 8 - BOHNICE,1
+802,visa,KLASTEREC NAD OHRI,4
+514,visa,SUCHDOL NAD ODROU,1
+532,visa,TREMOSNICE,2
+712,visa,DRZOVICE,1
+209,visa,PRAHA 8 - KOBYLISY,3
+712,visa,PROSTĚJOV - DRŽOVICE,1
+802,visa,ZATEC,6
+802,visa,ŽATEC,6
+802,visa,KLÁŠTEREC NAD OHŘÍ,2
+532,visa,BREZOVA NAD SVITAVOU,1
+514,visa,ÚVALY,1
+20,visa,UVALY,1
+20,visa,KUTNA HORA,5
+20,visa,VELKE PŘILEPY,1
+802,visa,KLAŠTEREC NAD OHŘI,2
+209,visa,PRAHA 8 - LADVI,1
+514,visa,KUTNÁ HORA,2
+20,visa,KUTNÁ HORA,2
+532,visa,POLICKA,2
+209,visa,PRAHA 9 - CERNY MOST,4
+532,visa,POLIČKA,3
+802,visa,KADAN,5
+514,visa,UVALY,1
+803,visa,VELKE OPATOVICE,1
+802,visa,KADAŇ,4
+712,visa,KOSTELEC NA HANÉ,1
+42,visa,ŽATEC,1
+209,visa,PRAHA 9 - LETNANY,7
+514,visa,ROZTOKY,2
+209,visa,PRAHA 20,1
+209,visa,PRAHA 9 - HORNI POCERNICE,2
+514,visa,ROZTOKY U PRAHY,1
+532,visa,NASAVRKY,1
+514,visa,SLANY,4
+20,visa,SLANY,4
+514,visa,SLANÝ,2
+514,visa,KLIMKOVICE,1
+20,visa,SLANÝ,1
+209,visa,PRAHA 9 - KBELY,1
+20,visa,ČESKY BROD,1
+532,visa,JEVICKO,2
+514,visa,ČESKÝ BROD,1
+209,visa,PRAHA 9 - CAKOVICE,3
+514,visa,CESKY BROD,3
+532,visa,JEVIČKO,1
+20,visa,ŠESTAJOVICE,1
+514,visa,SEDLEC,1
+712,visa,KONICE,2
+514,visa,KLECANY,1
+514,visa,HOLUBICE,1
+724,visa,CHVALČOV,1
+712,visa,PŘEROV,12
+712,visa,PREROV,12
+209,visa,PRAHA 9 - VINOR,1
+514,visa,ZDIBSKO,1
+514,visa,ZDIBY,1
+71,visa,PŘEROV,2
+514,visa,ZELENEČ,1
+712,visa,BRODEK U PŘEROVA,1
+20,visa,LIBČICE NAD VLTAVOU,1
+724,visa,BYSTRICE POD HOSTYNEM,4
+514,visa,KOLÍN,2
+514,visa,KOLIN,16
+20,visa,KOLIN,7
+724,visa,BYSTŘICE POD HOSTYNEM,1
+712,visa,PŘEROV - PŘEDMOSTI,1
+532,visa,PROSEC,1
+20,visa,NEHVIZDY,1
+20,visa,KOLÍN,2
+724,visa,HOŠŤÁLKOVÁ,1
+532,visa,SKUTEČ,1
+724,visa,HOVĚZÍ,1
+514,visa,LIBEREC,1
+532,visa,SKUTEC,2
+802,visa,BITOZEVES,1
+712,visa,LUTIN,1
+724,visa,VSETÍN,2
+20,visa,LIBEZNICE,1
+802,visa,POSTOLOPRTY,3
+802,visa,VEJPRTY,1
+724,visa,VSETIN,14
+20,visa,KRALUPY NAD VLTAVOU,5
+514,visa,KRALUPY NAD VLTAVOU,7
+514,visa,KRALUPY N. VLTAVOU,2
+72,visa,VSETÍN,1
+514,visa,PORICANY,1
+514,visa,PECKY,1
+802,visa,LOUNY,13
+514,visa,PEČKY,1
+514,visa,PRESTICE,1
+514,visa,CELAKOVICE,3
+532,visa,SVITAVY,12
+532,visa,HEŘMANŮV MĚSTEC,2
+42,visa,LOUNY,2
+514,visa,ODOLENA VODA,3
+532,visa,HERMANUV MESTEC,2
+20,visa,BRANDÝS NAD LABEM,2
+53,visa,SVITAVY,1
+712,visa,NAMĚŠŤ NA HANE,1
+532,visa,SVITAVY - LANY,1
+514,visa,BRANDYS NAD LABEM-STARA BOLESLAV,3
+532,visa,SLATINANY,1
+20,visa,BRANDYS NAD LABEM,3
+514,visa,ČELÁKOVICE,1
+20,visa,ČELAKOVICE,2
+514,visa,BRANDÝS NAD LABEM,2
+712,visa,OLOMOUC,69
+514,visa,BRANDYS NAD LABEM,2
+20,visa,BRANDYS NAD LABEM-STARA BOLESLAV,2
+724,visa,HALENKOV,1
+532,visa,HLUBOKA,1
+514,visa,VELVARY,1
+20,visa,VELVARY,1
+71,visa,OLOMOUC,8
+532,visa,CHRAST,2
+802,visa,CHOMUTOV,26
+42,visa,CHOMUTOV,2
+724,visa,JABLŮNKA,1
+532,visa,CHRUDIM,13
+20,visa,TYNEC NAD LABEM,1
+712,visa,VELKY TYNEC,3
+71,visa,VELKÝ TÝNEC,1
+532,visa,CHVALETICE,2
+514,visa,KOSTELEC NAD LABEM,2
+532,visa,CHVALETICE U PRELOUCE,1
+514,visa,SADSKÁ,1
+514,visa,SADSKA,1
+532,visa,LUZE,1
+53,visa,CHRUDIM,2
+20,visa,VRBOVA LHOTA,1
+514,visa,VELKY OSEK,1
 UNKNOWN,visa,HORA SVATEHO ŠEBESTIANA,1
-STŘEDOČESKÝKRAJ,visa,NERATOVICE,1
-CENTRALBOHEMIA,visa,NERATOVICE,6
-PARDUBICKÝKRAJ,visa,MORAVSKÁ TŘEBOVÁ,1
-STŘEDOČESKY,visa,NERATOVICE,2
-PARDUBICKY,visa,MORAVSKA TŘEBOVA,2
-PARDUBICKY,visa,MORAVSKA TREBOVA,2
-PARDUBICKY,visa,MORAVSKÁ TŘEBOVÁ,1
-STŘEDOČESKÝKRAJ,visa,PODĚBRADY,1
-CENTRALBOHEMIA,visa,PODEBRADY,6
-CENTRALBOHEMIA,visa,LYSA NAD LABEM,4
-OLOMOUCKY,visa,VELKA BYSTŘICE (OLOMOUC),1
-OLOMOUCKY,visa,LIPNIK NAD BECVOU,2
-CENTRALBOHEMIA,visa,LYSÁ NAD LABEM,2
-STŘEDOČESKY,visa,LYSA NAD LABEM,2
-PARDUBICKY,visa,PŘELOUČ,2
-PARDUBICKY,visa,PRELOUC,4
-OLOMOUCKY,visa,LIPNIK NAD BEČVOU,1
-ZLIN,visa,KAROLINKA,1
-CENTRALBOHEMIA,visa,PODĚBRADY,3
-STŘEDOČESKY,visa,PODĚBRADY,2
-OLOMOUCKY,visa,VELKA BYSTRICE,1
-CENTRALBOHEMIA,visa,LIBICE NAD CIDLINOU,1
-STŘEDOČESKY,visa,TIŠICE,1
-USTECKY,visa,JIRKOV,7
-ÚSTECKÝKRAJ,visa,JIRKOV,1
-OLOMOUCKY,visa,HORKA NAD MORAVOU,1
-PARDUBICKY,visa,LITOMYŠL,4
-USTECKY,visa,BEČOV,1
-CENTRALBOHEMIA,visa,KOSTOMLATY NAD LABEM,1
-PARDUBICKY,visa,LITOMYSL,3
-ZLIN,visa,KELC,1
-PARDUBICKÝKRAJ,visa,LITOMYŠL,1
-CENTRALBOHEMIA,visa,DOBŠICE,1
-PARDUBICKY,visa,CASLAV,1
-CENTRALBOHEMIA,visa,NYMBURK,9
-PARDUBICKY,visa,PARDUBICE,50
-CENTRALBOHEMIA,visa,VSETATY,1
-STŘEDOČESKY,visa,NYMBURK,3
-STŘEDOČESKÝKRAJ,visa,NYMBURK,1
-CENTRALBOHEMIA,visa,MILOVICE,5
-USTECKY,visa,LIBOCHOVICE,2
-OLOMOUCKY,visa,HLUBOČKY,1
-STŘEDOČESKY,visa,MILOVICE,1
-USTECKY,visa,MOST,33
-ÚSTECKÝKRAJ,visa,MOST,4
-OLOMOUCKY,visa,LITOVEL,6
-ZLIN,visa,VALAŠSKE MEZIŘIČI,5
-PARDUBICKÝKRAJ,visa,PARDUBICE,5
-OLOMOUCKY,visa,OLOMOUC - SVATY KOPEČEK,1
-PRAHA,visa,PARDUBICE,1
-OLOMOUCKY,visa,LOSTICE,1
-ZLIN,visa,VALAŠSKÉ MEZIŘÍČÍ,2
-ZLINSKY,visa,VALAŠSKE MEZIŘIČI,3
-ZLIN,visa,VALASSKE MEZIRICI,7
-OLOMOUCKY,visa,DOLANY U OLOMOUCE,1
-USTECKY,visa,BUDYNĚ NAD OHŘI,1
-PARDUBICKY,visa,VYSOKE MYTO,6
-ZLÍNSKÝKRAJ,visa,VALAŠSKÉ MEZIŘÍČÍ,1
-OLOMOUCKY,visa,BOHUNOVICE,1
-USTECKY,visa,KOMORANY,1
-OLOMOUCKY,visa,STEPANOV,1
-OLOMOUCKY,visa,HRANICE,7
-PARDUBICKY,visa,VYSOKÉ MÝTO,1
-ZLIN,visa,VELKE KARLOVICE,1
-OLOMOUCKÝKRAJ,visa,HRANICE NA MORAVĚ,1
-OLOMOUCKY,visa,HRANICE NA MORAVĚ,6
-CENTRALBOHEMIA,visa,LOUČNA NAD DESNOU,1
-PARDUBICKY,visa,LAZNE BOHDANEC,1
-CENTRALBOHEMIA,visa,MĚLNÍK,3
-CENTRALBOHEMIA,visa,MELNIK,6
-CENTRALBOHEMIA,visa,MĚLNIK,3
-STŘEDOČESKY,visa,MĚLNIK,3
-STŘEDOČESKÝKRAJ,visa,MĚLNÍK,2
-ZLIN,visa,ZAŠOVÁ,1
-OLOMOUCKY,visa,MOHELNICE,6
-PARDUBICKY,visa,CESKA TREBOVA,4
-ZLIN,visa,ZUBRI,1
-PARDUBICKY,visa,ČESKA TŘEBOVA,4
-PARDUBICKY,visa,ČESKÁ TŘEBOVÁ,2
-ZLÍNSKÝKRAJ,visa,ROŽNOV POD RADHOŠTĚM,1
-ZLIN,visa,ROZNOV POD RADHOSTEM,2
-ZLINSKY,visa,ZUBŘI,1
-ZLINSKY,visa,ROŽNOV POD RADHOŠTĚM,3
-ZLIN,visa,ROZNOV P. RADHOSTEM,1
-CENTRALBOHEMIA,visa,BENATKY NAD JIZEROU,3
-STŘEDOČESKY,visa,BENATKY NAD JIZEROU,1
-ZLIN,visa,ROŽNOV POD RADHOŠTĚM,2
-PARDUBICKÝKRAJ,visa,ČESKÁ TŘEBOVÁ,1
-KRALOVEHRADECKY,visa,CHLUMEC NAD CIDLINOU,3
-USTECKY,visa,ROUDNICE NAD LABEM,10
-ÚSTECKÝKRAJ,visa,ROUDNICE NAD LABEM,1
-ZLINSKY,visa,HORNI BEČVA,1
-USTECKY,visa,ROUDNICE N. L.,1
-PARDUBICKY,visa,SEZEMICE,1
-USTECKY,visa,ZALUZI U LITVINOVA,1
-OLOMOUCKY,visa,STERNBERK,4
-CENTRALBOHEMIA,visa,MĚSTEC KRÁLOVÉ,1
-CENTRALBOHEMIA,visa,MESTEC KRALOVE,1
-OLOMOUCKY,visa,ŠTERNBERK,4
-OLOMOUCKY,visa,UNICOV,4
-OLOMOUCKY,visa,UNIČOV,5
-PARDUBICKY,visa,CHOCEN,2
-PARDUBICKY,visa,CHOCEŇ,2
-OLOMOUCKÝKRAJ,visa,ŠTERNBERK,1
-USTECKY,visa,BILINA,4
-USTECKY,visa,BÍLINA,2
-PARDUBICKY,visa,LANSKROUN,4
-CENTRALBOHEMIA,visa,LOUČEŇ,1
-USTECKY,visa,LITVINOV,9
-PARDUBICKY,visa,LANŠKROUN,3
-PARDUBICKY,visa,HOLICE V CECHACH,1
-PARDUBICKY,visa,HOLICE,3
-PARDUBICKY,visa,USTI NAD ORLICI,9
-PARDUBICKY,visa,ÚSTÍ NAD ORLICÍ,2
-PARDUBICKÝKRAJ,visa,ÚSTÍ NAD ORLICÍ,1
-PARDUBICKY,visa,OPATOVICE,1
-USTECKY,visa,LITVÍNOV,3
-ÚSTECKÝKRAJ,visa,LITVÍNOV,2
-USTECKY,visa,LOVOSICE,7
-USTECKY,visa,BOHUSOVICE NAD OHRI,1
-USTECKY,visa,BOHUŠOVICE NAD OHŘI,1
-USTECKY,visa,ŠTĚTÍ,1
-USTECKY,visa,STETI,2
-USTECKY,visa,ŠTĚTI,1
-OLOMOUCKY,visa,ZABŘEH NA MORAVĚ,3
-OLOMOUCKY,visa,ZABREH,3
-OLOMOUCKÝKRAJ,visa,ZÁBŘEH NA MORAVĚ,1
-MORAVSKOSLEZSKY,visa,NOVY JIČIN,6
-USTECKY,visa,TEREZIN,2
-USTECKY,visa,MEZIBOŘI,1
-OLOMOUCKY,visa,ZÁBŘEH NA MORAVĚ,1
-OLOMOUCKY,visa,ZABREH NA MORAVE,1
-OLOMOUCKY,visa,ZABŘEH,1
-MORAVSKOSLEZSKY,visa,NOVY JICIN,6
-USTECKY,visa,DUCHCOV,5
-USTECKY,visa,LITOMĚŘICE,12
-USTECKY,visa,LITOMERICE,6
-STŘEDOČESKY,visa,ROŽĎALOVICE,1
-MORAVSKOSLEZSKY,visa,NOVÝ JIČÍN,2
-PARDUBICKY,visa,DOLNI DOBROUC,1
-USTECKY,visa,OSEK,1
-MORAVSKOSLEZSKÝKRAJ,visa,NOVÝ JIČÍN,1
-ÚSTECKÝKRAJ,visa,LITOMĚŘICE,1
-KRALOVEHRADECKY,visa,NOVY BYDŽOV,2
-MORAVSKOSLEZSKY,visa,SENOV U NOVEHO JICINA,2
+20,visa,NERATOVICE,3
+514,visa,NERATOVICE,6
+53,visa,MORAVSKÁ TŘEBOVÁ,1
+532,visa,MORAVSKA TŘEBOVA,2
+532,visa,MORAVSKA TREBOVA,2
+532,visa,MORAVSKÁ TŘEBOVÁ,1
+20,visa,PODĚBRADY,3
+514,visa,PODEBRADY,6
+514,visa,LYSA NAD LABEM,4
+712,visa,VELKA BYSTŘICE (OLOMOUC),1
+712,visa,LIPNIK NAD BECVOU,2
+514,visa,LYSÁ NAD LABEM,2
+20,visa,LYSA NAD LABEM,2
+532,visa,PŘELOUČ,2
+532,visa,PRELOUC,4
+712,visa,LIPNIK NAD BEČVOU,1
+724,visa,KAROLINKA,1
+514,visa,PODĚBRADY,3
+712,visa,VELKA BYSTRICE,1
+514,visa,LIBICE NAD CIDLINOU,1
+20,visa,TIŠICE,1
+802,visa,JIRKOV,7
+42,visa,JIRKOV,1
+712,visa,HORKA NAD MORAVOU,1
+532,visa,LITOMYŠL,4
+802,visa,BEČOV,1
+514,visa,KOSTOMLATY NAD LABEM,1
+532,visa,LITOMYSL,3
+724,visa,KELC,1
+53,visa,LITOMYŠL,1
+514,visa,DOBŠICE,1
+532,visa,CASLAV,1
+514,visa,NYMBURK,9
+532,visa,PARDUBICE,50
+514,visa,VSETATY,1
+20,visa,NYMBURK,4
+514,visa,MILOVICE,5
+802,visa,LIBOCHOVICE,2
+712,visa,HLUBOČKY,1
+20,visa,MILOVICE,1
+802,visa,MOST,33
+42,visa,MOST,4
+712,visa,LITOVEL,6
+724,visa,VALAŠSKE MEZIŘIČI,8
+53,visa,PARDUBICE,5
+712,visa,OLOMOUC - SVATY KOPEČEK,1
+209,visa,PARDUBICE,1
+712,visa,LOSTICE,1
+724,visa,VALAŠSKÉ MEZIŘÍČÍ,2
+724,visa,VALASSKE MEZIRICI,7
+712,visa,DOLANY U OLOMOUCE,1
+802,visa,BUDYNĚ NAD OHŘI,1
+532,visa,VYSOKE MYTO,6
+72,visa,VALAŠSKÉ MEZIŘÍČÍ,1
+712,visa,BOHUNOVICE,1
+802,visa,KOMORANY,1
+712,visa,STEPANOV,1
+712,visa,HRANICE,7
+532,visa,VYSOKÉ MÝTO,1
+724,visa,VELKE KARLOVICE,1
+71,visa,HRANICE NA MORAVĚ,1
+712,visa,HRANICE NA MORAVĚ,6
+514,visa,LOUČNA NAD DESNOU,1
+532,visa,LAZNE BOHDANEC,1
+514,visa,MĚLNÍK,3
+514,visa,MELNIK,6
+514,visa,MĚLNIK,3
+20,visa,MĚLNIK,3
+20,visa,MĚLNÍK,2
+724,visa,ZAŠOVÁ,1
+712,visa,MOHELNICE,6
+532,visa,CESKA TREBOVA,4
+724,visa,ZUBRI,1
+532,visa,ČESKA TŘEBOVA,4
+532,visa,ČESKÁ TŘEBOVÁ,2
+72,visa,ROŽNOV POD RADHOŠTĚM,1
+724,visa,ROZNOV POD RADHOSTEM,2
+724,visa,ZUBŘI,1
+724,visa,ROŽNOV POD RADHOŠTĚM,5
+724,visa,ROZNOV P. RADHOSTEM,1
+514,visa,BENATKY NAD JIZEROU,3
+20,visa,BENATKY NAD JIZEROU,1
+53,visa,ČESKÁ TŘEBOVÁ,1
+52,visa,CHLUMEC NAD CIDLINOU,3
+802,visa,ROUDNICE NAD LABEM,10
+42,visa,ROUDNICE NAD LABEM,1
+724,visa,HORNI BEČVA,1
+802,visa,ROUDNICE N. L.,1
+532,visa,SEZEMICE,1
+802,visa,ZALUZI U LITVINOVA,1
+712,visa,STERNBERK,4
+514,visa,MĚSTEC KRÁLOVÉ,1
+514,visa,MESTEC KRALOVE,1
+712,visa,ŠTERNBERK,4
+712,visa,UNICOV,4
+712,visa,UNIČOV,5
+532,visa,CHOCEN,2
+532,visa,CHOCEŇ,2
+71,visa,ŠTERNBERK,1
+802,visa,BILINA,4
+802,visa,BÍLINA,2
+532,visa,LANSKROUN,4
+514,visa,LOUČEŇ,1
+802,visa,LITVINOV,9
+532,visa,LANŠKROUN,3
+532,visa,HOLICE V CECHACH,1
+532,visa,HOLICE,3
+532,visa,USTI NAD ORLICI,9
+532,visa,ÚSTÍ NAD ORLICÍ,2
+53,visa,ÚSTÍ NAD ORLICÍ,1
+532,visa,OPATOVICE,1
+802,visa,LITVÍNOV,3
+42,visa,LITVÍNOV,2
+802,visa,LOVOSICE,7
+802,visa,BOHUSOVICE NAD OHRI,1
+802,visa,BOHUŠOVICE NAD OHŘI,1
+802,visa,ŠTĚTÍ,1
+802,visa,STETI,2
+802,visa,ŠTĚTI,1
+712,visa,ZABŘEH NA MORAVĚ,3
+712,visa,ZABREH,3
+71,visa,ZÁBŘEH NA MORAVĚ,1
+80,visa,NOVY JIČIN,6
+802,visa,TEREZIN,2
+802,visa,MEZIBOŘI,1
+712,visa,ZÁBŘEH NA MORAVĚ,1
+712,visa,ZABREH NA MORAVE,1
+712,visa,ZABŘEH,1
+80,visa,NOVY JICIN,6
+802,visa,DUCHCOV,5
+802,visa,LITOMĚŘICE,12
+802,visa,LITOMERICE,6
+20,visa,ROŽĎALOVICE,1
+80,visa,NOVÝ JIČÍN,3
+532,visa,DOLNI DOBROUC,1
+802,visa,OSEK,1
+42,visa,LITOMĚŘICE,1
+52,visa,NOVY BYDŽOV,2
+80,visa,SENOV U NOVEHO JICINA,2
 UNKNOWN,visa,BOROHRÁDEK,1
-MORAVSKOSLEZSKY,visa,FRENŠTÁT POD RADHOŠTĚM,1
-MORAVSKOSLEZSKY,visa,FRENSTAT POD RADHOSTEM,2
-MORAVSKOSLEZSKY,visa,FRENŠTAT POD RADHOŠTĚM,2
-KRALOVEHRADECKY,visa,NOVY BYDZOV,2
-MORAVSKOSLEZSKY,visa,FRENSTAT P. RADHOSTEM,1
-MORAVSKOSLEZSKÝKRAJ,visa,FRENŠTÁT POD RADHOŠTĚM,1
-USTECKY,visa,MŠENO U MĚLNIKA,1
-CENTRALBOHEMIA,visa,DOBROVICE,1
+80,visa,FRENŠTÁT POD RADHOŠTĚM,2
+80,visa,FRENSTAT POD RADHOSTEM,2
+80,visa,FRENŠTAT POD RADHOŠTĚM,2
+52,visa,NOVY BYDZOV,2
+80,visa,FRENSTAT P. RADHOSTEM,1
+802,visa,MŠENO U MĚLNIKA,1
+514,visa,DOBROVICE,1
 UNKNOWN,visa,ODRY,2
-KRALOVEHRADECKY,visa,HRADEC KRALOVE,49
-MORAVSKOSLEZSKY,visa,ODRY,1
-OLOMOUCKY,visa,POSTRELMOV,1
+52,visa,HRADEC KRALOVE,49
+80,visa,ODRY,1
+712,visa,POSTRELMOV,1
 UNKNOWN,visa,HRADEC KRALOVE,2
-PARDUBICKY,visa,HRADEC KRALOVE,1
+532,visa,HRADEC KRALOVE,1
 UNKNOWN,visa,STRAMBERK,1
 UNKNOWN,visa,PISEK,1
-OLOMOUCKY,visa,LIBINA,1
-KRÁLOVÉHRADECKÝKRAJ,visa,HRADEC KRÁLOVÉ,2
-OLOMOUCKY,visa,STITY,1
-KRALOVEHRADECKY,visa,NECHANICE,1
-MORAVSKOSLEZSKY,visa,KOPŘIVNICE,5
-MORAVSKOSLEZSKY,visa,KOPRIVNICE,6
-MORAVSKOSLEZSKÝKRAJ,visa,KOPŘIVNICE,1
-USTECKY,visa,TEPLICE,36
-KRALOVEHRADECKY,visa,HRADEC KRÁLOVÉ,6
+712,visa,LIBINA,1
+52,visa,HRADEC KRÁLOVÉ,14
+712,visa,STITY,1
+52,visa,NECHANICE,1
+80,visa,KOPŘIVNICE,6
+80,visa,KOPRIVNICE,6
+802,visa,TEPLICE,36
 UNKNOWN,visa,MORAVSKY BEROUN,1
-PARDUBICKY,visa,LETOHRAD,3
-USTECKY,visa,HROB,1
-MORAVSKOSLEZSKY,visa,ČELADNA,1
-CENTRALBOHEMIA,visa,MLADA BOLESLAV,22
-ÚSTECKÝKRAJ,visa,TEPLICE,3
-STŘEDOČESKY,visa,MLADA BOLESLAV,9
-KRALOVEHRADECKY,visa,KOPIDLNO,1
-KRÁLOVEHRADECKÝKRAJ,visa,HRADEC KRÁLOVÉ,6
-USTECKY,visa,KOŠŤANY,1
-USTECKY,visa,KOSTANY,1
-MORAVSKOSLEZSKY,visa,OSTRAVICE,2
-STŘEDOČESKÝKRAJ,visa,MLADÁ BOLESLAV,2
-CENTRALBOHEMIA,visa,MLADÁ BOLESLAV,4
+532,visa,LETOHRAD,3
+802,visa,HROB,1
+80,visa,ČELADNA,1
+514,visa,MLADA BOLESLAV,22
+42,visa,TEPLICE,3
+20,visa,MLADA BOLESLAV,9
+52,visa,KOPIDLNO,1
+802,visa,KOŠŤANY,1
+802,visa,KOSTANY,1
+80,visa,OSTRAVICE,2
+20,visa,MLADÁ BOLESLAV,2
+514,visa,MLADÁ BOLESLAV,4
 UNKNOWN,visa,TYNISTE N. ORLICI,1
 UNKNOWN,visa,TYNISTE NAD ORLICI,1
 UNKNOWN,visa,KOSTELEC NAD ORLICI,1
-KRALOVEHRADECKY,visa,KOSTELEC NAD ORLICI,1
+52,visa,KOSTELEC NAD ORLICI,1
 UNKNOWN,visa,KOSTELEC NAD ORLICÍ,1
 UNKNOWN,visa,KOSTELEC N. ORLICI,1
-PARDUBICKY,visa,JABLONNE NAD ORLICI,3
-PARDUBICKY,visa,JABLONNÉ NAD ORLICÍ,1
-KRALOVEHRADECKY,visa,VRDY,1
-USTECKY,visa,NOVOSEDLICE,1
-CENTRALBOHEMIA,visa,KOSMONOSY,3
+532,visa,JABLONNE NAD ORLICI,3
+532,visa,JABLONNÉ NAD ORLICÍ,1
+52,visa,VRDY,1
+802,visa,NOVOSEDLICE,1
+514,visa,KOSMONOSY,3
 UNKNOWN,visa,VAMBERK,2
-KRALOVEHRADECKY,visa,VAMBERK,1
-USTECKY,visa,DUBI,1
-KRALOVEHRADECKY,visa,LIBAN,1
-MORAVSKOSLEZSKY,visa,PŘIBOR,1
-MORAVSKOSLEZSKY,visa,PRIBOR,2
-OLOMOUCKY,visa,SUMPERK,7
-OLOMOUCKY,visa,ŠUMPERK,13
-OLOMOUCKY,visa,NOVÝ MALÍN,1
-PARDUBICKY,visa,ZAMBERK,2
-KRALOVEHRADECKY,visa,TREBECHOVICE POD OREBEM,2
-OLOMOUCKY,visa,RUDA NAD MORAVOU,1
-PARDUBICKY,visa,ŽAMBERK,3
-USTECKY,visa,USTI NAD LABEM,40
+52,visa,VAMBERK,1
+802,visa,DUBI,1
+52,visa,LIBAN,1
+80,visa,PŘIBOR,1
+80,visa,PRIBOR,2
+712,visa,SUMPERK,7
+712,visa,ŠUMPERK,13
+712,visa,NOVÝ MALÍN,1
+532,visa,ZAMBERK,2
+52,visa,TREBECHOVICE POD OREBEM,2
+712,visa,RUDA NAD MORAVOU,1
+532,visa,ŽAMBERK,3
+802,visa,USTI NAD LABEM,40
 UNKNOWN,visa,FULNEK,2
 UNKNOWN,visa,FRÝDLANT NAD OSTRAVICÍ,1
 UNKNOWN,visa,FRYDLANT NAD OSTRAVICI,2
-OLOMOUCKÝKRAJ,visa,ŠUMPERK,1
-USTECKY,visa,USTI NAD LABEM - TRMICE,1
-ÚSTECKÝKRAJ,visa,TRMICE,1
-MORAVSKOSLEZSKY,visa,BUDIŠOV NAD BUDIŠOVKOU,1
-USTECKY,visa,ÚSTÍ NAD LABEM,6
-USTECKY,visa,TRMICE,1
-LIBERECKY,visa,DUBA,1
-USTECKY,visa,USTEK,1
-USTECKY,visa,KRUPKA,5
-KRALOVEHRADECKY,visa,RYCHNOV NAD KNĚŽNOU,5
+71,visa,ŠUMPERK,1
+802,visa,USTI NAD LABEM - TRMICE,1
+42,visa,TRMICE,1
+80,visa,BUDIŠOV NAD BUDIŠOVKOU,1
+802,visa,ÚSTÍ NAD LABEM,6
+802,visa,TRMICE,1
+513,visa,DUBA,1
+802,visa,USTEK,1
+802,visa,KRUPKA,5
+52,visa,RYCHNOV NAD KNĚŽNOU,6
 UNKNOWN,visa,VITKOV,3
-PARDUBICKY,visa,CERVENA VODA,1
-MORAVSKOSLEZSKY,visa,VITKOV,1
-KRALOVEHRADECKY,visa,RYCHNOV NAD KNEZNOU,4
-ÚSTECKÝKRAJ,visa,ÚSTÍ NAD LABEM,4
-CENTRALBOHEMIA,visa,BELA POD BEZDEZEM,1
-STŘEDOČESKY,visa,BĚLA POD BEZDĚZEM,1
-KRÁLOVEHRADECKÝKRAJ,visa,RYCHNOV NAD KNĚŽNOU,1
+532,visa,CERVENA VODA,1
+80,visa,VITKOV,1
+52,visa,RYCHNOV NAD KNEZNOU,4
+42,visa,ÚSTÍ NAD LABEM,4
+514,visa,BELA POD BEZDEZEM,1
+20,visa,BĚLA POD BEZDĚZEM,1
 UNKNOWN,visa,STUDÉNKA,1
-CENTRALBOHEMIA,visa,BAKOV NAD JIZEROU,1
-STŘEDOČESKY,visa,DOLNI BOUSOV,1
+514,visa,BAKOV NAD JIZEROU,1
+20,visa,DOLNI BOUSOV,1
 UNKNOWN,visa,PALKOVICE,1
 UNKNOWN,visa,STUDENKA,3
-MORAVSKOSLEZSKY,visa,STUDENKA,1
+80,visa,STUDENKA,1
 UNKNOWN,visa,OSTRAVA,15
-USTECKY,visa,CHLUMEC,1
-KRALOVEHRADECKY,visa,CERNILOV,1
+802,visa,CHLUMEC,1
+52,visa,CERNILOV,1
 UNKNOWN,visa,RÝMAŘOV,1
-MORAVSKOSLEZSKY,visa,RYMAŘOV,1
+80,visa,RYMAŘOV,1
 UNKNOWN,visa,RYMAROV,2
-MORAVSKOSLEZSKY,visa,MOSTY U JABLUNKOVA,1
-OLOMOUCKY,visa,RAPOTIN,1
+80,visa,MOSTY U JABLUNKOVA,1
+712,visa,RAPOTIN,1
 UNKNOWN,visa,BRIDLICNA,1
 UNKNOWN,visa,DOKSY,5
 UNKNOWN,visa,SOLNICE,1
 UNKNOWN,visa,BAŠKA,1
-LIBERECKY,visa,DOKSY,1
-USTECKY,visa,POVRLY,1
-USTECKY,visa,VARVAŽOV,1
+513,visa,DOKSY,1
+802,visa,POVRLY,1
+802,visa,VARVAŽOV,1
 UNKNOWN,visa,KVASINY,1
-KRALOVEHRADECKY,visa,OSTROMĚŘ,1
-KRALOVEHRADECKY,visa,SMIRICE,1
-PARDUBICKY,visa,KRALIKY,2
-MORAVSKOSLEZSKY,visa,BILOVEC,1
+52,visa,OSTROMĚŘ,1
+52,visa,SMIRICE,1
+532,visa,KRALIKY,2
+80,visa,BILOVEC,1
 UNKNOWN,visa,BILOVEC,2
 UNKNOWN,visa,BRUSPERK,1
-MORAVSKOSLEZSKÝKRAJ,visa,FRÝDEK-MÍSTEK,3
+80,visa,FRÝDEK-MÍSTEK,8
 UNKNOWN,visa,FRÝDEK-MÍSTEK,1
-KRALOVEHRADECKY,visa,SOBOTKA,2
+52,visa,SOBOTKA,2
 UNKNOWN,visa,FRYDEK-MISTEK,1
 UNKNOWN,visa,ROKYTNICE V ORLICKYCH HORACH,1
-CENTRALBOHEMIA,visa,MNICHOVO HRADISTE,4
-MORAVSKOSLEZSKY,visa,FRÝDEK-MÍSTEK,5
-KRALOVEHRADECKY,visa,HOŘICE,2
-KRALOVEHRADECKY,visa,HORICE,1
-KRALOVEHRADECKY,visa,JIČIN,6
-KRÁLOVEHRADECKÝKRAJ,visa,JIČÍN,1
-KRALOVEHRADECKY,visa,JICIN,8
-KRALOVEHRADECKY,visa,HORICE V PODKRKONOSI,1
-MORAVSKOSLEZSKY,visa,FRYDEK-MISTEK,20
-MORAVSKOSLEZSKY,visa,FRYDEK MISTEK,3
-KRALOVEHRADECKY,visa,JIČÍN,1
-CENTRALBOHEMIA,visa,MNICHOVO HRADIŠTĚ,1
-STŘEDOČESKY,visa,MNICHOVO HRADIŠTĚ,1
-OLOMOUCKY,visa,VELKE LOSINY,1
+514,visa,MNICHOVO HRADISTE,4
+52,visa,HOŘICE,2
+52,visa,HORICE,1
+52,visa,JIČIN,6
+52,visa,JIČÍN,2
+52,visa,JICIN,8
+52,visa,HORICE V PODKRKONOSI,1
+80,visa,FRYDEK-MISTEK,20
+80,visa,FRYDEK MISTEK,3
+514,visa,MNICHOVO HRADIŠTĚ,1
+20,visa,MNICHOVO HRADIŠTĚ,1
+712,visa,VELKE LOSINY,1
 UNKNOWN,visa,NOSOVICE,1
-MORAVSKOSLEZSKYKRAJ,visa,FRYDEK MISTEK - SVIADNOV,1
-KRALOVEHRADECKY,visa,OPOCNO,1
+80,visa,FRYDEK MISTEK - SVIADNOV,1
+52,visa,OPOCNO,1
 UNKNOWN,visa,NIZNI LHOTY,1
-MORAVSKOSLEZSKY,visa,NOŠOVICE - NIŽNI LHOTY,1
-MORAVSKOSLEZSKY,visa,JABLUNKOV,4
-MORAVSKOSLEZSKY,visa,JISTEBNÍK,1
+80,visa,NOŠOVICE - NIŽNI LHOTY,1
+80,visa,JABLUNKOV,4
+80,visa,JISTEBNÍK,1
 UNKNOWN,visa,DOBRA,1
-OLOMOUCKY,visa,HANUSOVICE,1
-CENTRALBOHEMIA,visa,RALSKO,1
+712,visa,HANUSOVICE,1
+514,visa,RALSKO,1
 UNKNOWN,visa,NAVSI,1
-KRALOVEHRADECKY,visa,JAROMĚŘ,4
+52,visa,JAROMĚŘ,5
 UNKNOWN,visa,PASKOV,2
-KRALOVEHRADECKY,visa,JAROMER,5
-KRALOVEHRADECKY,visa,DOBRUŠKA,1
+52,visa,JAROMER,5
+52,visa,DOBRUŠKA,1
 UNKNOWN,visa,DOBRUSKA,2
 UNKNOWN,visa,DOBRUŠKA,1
-KRALOVEHRADECKY,visa,LAZNE BELOHRAD,2
-PARDUBICKY,visa,LAZNĚ BĚLOHRAD,1
+52,visa,LAZNE BELOHRAD,2
+532,visa,LAZNĚ BĚLOHRAD,1
 UNKNOWN,visa,BOSKOVICE,1
 UNKNOWN,visa,KLIMKOVICE,2
-KRÁLOVEHRADECKÝKRAJ,visa,JAROMĚŘ,1
-MORAVSKOSLEZSKY,visa,MALA MORAVKA,1
-USTECKY,visa,DECIN,13
-USTECKY,visa,PETROVICE,3
-USTECKY,visa,JILOVE,1
-MORAVSKOSLEZSKY,visa,BRUNTAL,8
-MORAVSKOSLEZSKY,visa,HRADEC NAD MORAVICI,2
-MORAVSKOSLEZSKÝKRAJ,visa,BRUNTÁL,1
-MORAVSKOSLEZSKÝKRAJ,visa,OSTRAVA,17
-MORAVSKOSLEZSKY,visa,OSTRAVA - DUBINA,3
-MORAVSKOSLEZSKY,visa,OSTRAVA,90
+80,visa,MALA MORAVKA,1
+802,visa,DECIN,13
+802,visa,PETROVICE,3
+802,visa,JILOVE,1
+80,visa,BRUNTAL,8
+80,visa,HRADEC NAD MORAVICI,2
+80,visa,BRUNTÁL,2
+80,visa,OSTRAVA,107
+80,visa,OSTRAVA - DUBINA,3
 UNKNOWN,visa,BYSTRICE,1
-MORAVSKOSLEZSKY,visa,OSTRAVA - VYSKOVICE,1
-PARDUBICKY,visa,DOLNI MORAVA,1
-USTECKY,visa,TISA,1
-LIBERECKY,visa,CESKA LIPA,8
-LIBERECKY,visa,ČESKÁ LÍPA,6
-LIBERECKY,visa,ČESKA LIPA,7
-MORAVSKOSLEZSKY,visa,BRUNTÁL,1
-USTECKY,visa,ŽANDOV,1
-MORAVSKOSLEZSKY,visa,LUČINA,1
-LIBERECKY,visa,CESKY KRUMLOV,1
+80,visa,OSTRAVA - VYSKOVICE,1
+532,visa,DOLNI MORAVA,1
+802,visa,TISA,1
+513,visa,CESKA LIPA,8
+513,visa,ČESKÁ LÍPA,6
+513,visa,ČESKA LIPA,7
+802,visa,ŽANDOV,1
+80,visa,LUČINA,1
+513,visa,CESKY KRUMLOV,1
 UNKNOWN,visa,OSTRAVA - HRABOVA,1
 UNKNOWN,visa,VENDRYNE,1
-MORAVSKOSLEZSKY,visa,OSTRAVA - ZABREH,5
-USTECKY,visa,BENESOV NAD PLOUCNICI,1
-LIBERECKY,visa,MIMOŇ,1
+80,visa,OSTRAVA - ZABREH,5
+802,visa,BENESOV NAD PLOUCNICI,1
+513,visa,MIMOŇ,1
 UNKNOWN,visa,MIMON,2
-USTECKY,visa,BENEŠOV NAD PLOUČNICI,1
+802,visa,BENEŠOV NAD PLOUČNICI,1
 UNKNOWN,visa,VRATIMOV,1
-MORAVSKOSLEZSKY,visa,TŘINEC,11
+80,visa,TŘINEC,12
 UNKNOWN,visa,MIMOŇ,1
-MORAVSKOSLEZSKY,visa,TRINEC,7
+80,visa,TRINEC,7
 UNKNOWN,visa,OSTRAVA - HRABUVKA,1
-MORAVSKOSLEZSKY,visa,OSTRAVA - HRABUVKA,1
-USTECKY,visa,DĚČIN,9
-MORAVSKOSLEZSKÝKRAJ,visa,TŘINEC,1
+80,visa,OSTRAVA - HRABUVKA,1
+802,visa,DĚČIN,9
 UNKNOWN,visa,HORNI BENEŠOV,1
-LIBERECKÝKRAJ,visa,ČESKÁ LÍPA,1
-USTECKY,visa,DĚČÍN,4
-LIBERECKY,visa,KARLOVICE,1
-ÚSTECKÝKRAJ,visa,DĚČÍN,2
-OLOMOUCKY,visa,LOUČNA NAD DESNOU,2
-USTECKY,visa,DEČIN,1
-KRALOVEHRADECKY,visa,KUKS,1
-KRALOVEHRADECKY,visa,NOVÁ PAKA,1
+51,visa,ČESKÁ LÍPA,1
+802,visa,DĚČÍN,4
+513,visa,KARLOVICE,1
+42,visa,DĚČÍN,2
+712,visa,LOUČNA NAD DESNOU,2
+802,visa,DEČIN,1
+52,visa,KUKS,1
+52,visa,NOVÁ PAKA,1
 UNKNOWN,visa,ZAKUPY,1
-KRALOVEHRADECKY,visa,DVUR KRALOVE NAD LABEM,2
-KRALOVEHRADECKY,visa,NOVA PAKA,4
-KRALOVEHRADECKY,visa,NOVE MĚSTO NAD METUJI,1
+52,visa,DVUR KRALOVE NAD LABEM,2
+52,visa,NOVA PAKA,4
+52,visa,NOVE MĚSTO NAD METUJI,1
 UNKNOWN,visa,OSTRAVA - PORUBA,10
-MORAVSKOSLEZSKY,visa,OPAVA,29
-KRALOVEHRADECKY,visa,DVUR KRALOVE N. LABEM,2
-KRALOVEHRADECKY,visa,DVŮR KRÁLOVÉ NAD LABEM,2
-LIBERECKY,visa,LOMNICE NAD POPELKOU,2
+80,visa,OPAVA,32
+52,visa,DVUR KRALOVE N. LABEM,2
+52,visa,DVŮR KRÁLOVÉ NAD LABEM,2
+513,visa,LOMNICE NAD POPELKOU,2
 UNKNOWN,visa,NOVE MESTO NAD METUJI,2
-LIBERECKÝKRAJ,visa,TURNOV,2
-KRALOVEHRADECKY,visa,DVŮR KRALOVE NAD LABEM,4
-LIBERECKY,visa,TURNOV,11
+51,visa,TURNOV,2
+52,visa,DVŮR KRALOVE NAD LABEM,4
+513,visa,TURNOV,11
 UNKNOWN,visa,DEŠTNE V ORLICKYCH HORACH,1
 UNKNOWN,visa,NOVÉ MĚSTO NAD METUJÍ,1
-MORAVSKOSLEZSKY,visa,OSTRAVA - SVINOV,1
+80,visa,OSTRAVA - SVINOV,1
 UNKNOWN,visa,DEŠTNE V ORLIC. HOR.,1
-MORAVSKOSLEZSKY,visa,OSTRAVA - VITKOVICE,3
-MORAVSKOSLEZSKY,visa,OSTRAVA - TREBOVICE,1
-MORAVSKOSLEZSKY,visa,STARE MĚSTO POD SNĚŽNIKEM,1
-MORAVSKOSLEZSKY,visa,HAVIŘOV,13
+80,visa,OSTRAVA - VITKOVICE,3
+80,visa,OSTRAVA - TREBOVICE,1
+80,visa,STARE MĚSTO POD SNĚŽNIKEM,1
+80,visa,HAVIŘOV,13
 UNKNOWN,visa,OSTRAVA - SVINOV,1
-MORAVSKOSLEZSKY,visa,HRABYNĚ,1
-MORAVSKOSLEZSKY,visa,KARLOVA STUDANKA,1
+80,visa,HRABYNĚ,1
+80,visa,KARLOVA STUDANKA,1
 UNKNOWN,visa,OSTRAVA - PLESNA,1
 UNKNOWN,visa,SENOV,1
 UNKNOWN,visa,OSTRAVA - PUSTKOVEC,1
-MORAVSKOSLEZSKÝKRAJ,visa,HAVÍŘOV,2
-KRALOVEHRADECKY,visa,CESKA SKALICE,2
-MORAVSKOSLEZSKY,visa,HAVIROV,14
+80,visa,HAVÍŘOV,6
+52,visa,CESKA SKALICE,2
+80,visa,HAVIROV,14
 UNKNOWN,visa,ČESKY TĚŠIN,1
-KRALOVEHRADECKY,visa,ČESKA SKALICE,1
-MORAVSKOSLEZSKY,visa,HAVÍŘOV,4
+52,visa,ČESKA SKALICE,1
 UNKNOWN,visa,HAVIŘOV,2
-MORAVSKOSLEZSKY,visa,OSTRAVA - MORAVSKA OSTRAVA,10
-MORAVSKOSLEZSKY,visa,ČESKÝ TĚŠÍN,3
+80,visa,OSTRAVA - MORAVSKA OSTRAVA,10
+80,visa,ČESKÝ TĚŠÍN,4
 UNKNOWN,visa,OSTRAVA - RADVANICE,1
 UNKNOWN,visa,HAVIROV,1
 UNKNOWN,visa,BRNIŠTĚ,1
-MORAVSKOSLEZSKY,visa,CESKY TESIN,6
-MORAVSKOSLEZSKÝKRAJ,visa,OPAVA,3
+80,visa,CESKY TESIN,6
 UNKNOWN,visa,OPAVA,2
-MORAVSKOSLEZSKY,visa,ČESKY TĚŠIN,5
-MORAVSKOSLEZSKÝKRAJ,visa,ČESKÝ TĚŠÍN,1
-LIBERECKY,visa,STRAŽ POD RALSKEM,1
-LIBERECKY,visa,STRÁŽ POD RALSKEM,1
-LIBERECKY,visa,KAMENICKY ŠENOV,1
-LIBERECKY,visa,STRAZ POD RALSKEM,1
+80,visa,ČESKY TĚŠIN,5
+513,visa,STRAŽ POD RALSKEM,1
+513,visa,STRÁŽ POD RALSKEM,1
+513,visa,KAMENICKY ŠENOV,1
+513,visa,STRAZ POD RALSKEM,1
 UNKNOWN,visa,CESKY DUB,1
 UNKNOWN,visa,KAMENICKY SENOV,1
 UNKNOWN,visa,ČESKÝ DUB,1
 UNKNOWN,visa,NOVY BOR,3
 UNKNOWN,visa,NOVÝ BOR,2
-LIBERECKY,visa,NOVY BOR,2
-MORAVSKOSLEZSKY,visa,OSTRAVA - PRIVOZ,1
+513,visa,NOVY BOR,2
+80,visa,OSTRAVA - PRIVOZ,1
 UNKNOWN,visa,HÁJ VE SLEZSKU,1
-MORAVSKOSLEZSKY,visa,ALBRECHTICE,1
-OLOMOUCKY,visa,OSTRUŽNA,1
+80,visa,ALBRECHTICE,1
+712,visa,OSTRUŽNA,1
 UNKNOWN,visa,HORNÍ SUCHÁ,1
-LIBERECKY,visa,SEMILY,5
+513,visa,SEMILY,5
 UNKNOWN,visa,KRAVARE,2
-USTECKY,visa,ČESKÁ KAMENICE,1
-MORAVSKOSLEZSKY,visa,KRAVAŘE,1
-USTECKY,visa,CESKA KAMENICE,2
-KRALOVEHRADECKY,visa,NACHOD,11
+802,visa,ČESKÁ KAMENICE,1
+80,visa,KRAVAŘE,1
+802,visa,CESKA KAMENICE,2
+52,visa,NACHOD,11
 UNKNOWN,visa,PETRVALD,1
-KRALOVEHRADECKY,visa,NÁCHOD,2
-KRÁLOVEHRADECKÝKRAJ,visa,NÁCHOD,1
-MORAVSKOSLEZSKY,visa,HLUCIN,3
-MORAVSKOSLEZSKY,visa,HLUČIN,3
-MORAVSKOSLEZSKÝKRAJ,visa,HLUČÍN,1
-LIBERECKY,visa,HODKOVICE NAD MOHELKOU,2
-MORAVSKOSLEZSKY,visa,HLUČÍN,1
-LIBERECKY,visa,MALA SKALA,1
+52,visa,NÁCHOD,3
+80,visa,HLUCIN,3
+80,visa,HLUČIN,3
+80,visa,HLUČÍN,2
+513,visa,HODKOVICE NAD MOHELKOU,2
+513,visa,MALA SKALA,1
 UNKNOWN,visa,DOLNI BENESOV,1
-MORAVSKOSLEZSKY,visa,VRBNO POD PRADĚDEM,1
+80,visa,VRBNO POD PRADĚDEM,1
 UNKNOWN,visa,VRBNO POD PRADEDEM,2
 UNKNOWN,visa,LUDGEROVICE,1
-LIBERECKY,visa,ŽELEZNÝ BROD,1
+513,visa,ŽELEZNÝ BROD,1
 UNKNOWN,visa,CVIKOV,2
-LIBERECKY,visa,ZELEZNY BROD,2
-KRALOVEHRADECKY,visa,HOSTINNÉ,1
-KRALOVEHRADECKY,visa,HOSTINNE,1
+513,visa,ZELEZNY BROD,2
+52,visa,HOSTINNÉ,1
+52,visa,HOSTINNE,1
 UNKNOWN,visa,ŠTĚPÁNKOVICE,1
 UNKNOWN,visa,STONAVA,1
 UNKNOWN,visa,RYCHVALD,2
@@ -4831,110 +4715,105 @@ UNKNOWN,visa,BOLATICE,1
 UNKNOWN,visa,KARVINA,2
 UNKNOWN,visa,JABLONNÉ V PODJEŠTĚDÍ,1
 UNKNOWN,visa,JABLONNE V PODJESTEDI,1
-LIBERECKY,visa,VELKÝ ŠENOV,1
-LIBERECKY,visa,RYCHNOV U JABLONCE NAD NISOU,1
-MORAVSKOSLEZSKY,visa,ORLOVA,8
-LIBERECKY,visa,JILEMNICE,5
-USTECKY,visa,JETŘICHOVICE,2
-KRALOVEHRADECKY,visa,CERVENY KOSTELEC,2
-KRALOVEHRADECKY,visa,ČERVENY KOSTELEC,1
-KRALOVEHRADECKY,visa,ČERVENÝ KOSTELEC,1
-MORAVSKOSLEZSKÝKRAJ,visa,ORLOVÁ,2
-MORAVSKOSLEZSKY,visa,ORLOVÁ,1
-MORAVSKOSLEZSKY,visa,BOHUMIN,9
-MORAVSKOSLEZSKÝKRAJ,visa,BOHUMÍN,2
+513,visa,VELKÝ ŠENOV,1
+513,visa,RYCHNOV U JABLONCE NAD NISOU,1
+80,visa,ORLOVA,8
+513,visa,JILEMNICE,5
+802,visa,JETŘICHOVICE,2
+52,visa,CERVENY KOSTELEC,2
+52,visa,ČERVENY KOSTELEC,1
+52,visa,ČERVENÝ KOSTELEC,1
+80,visa,ORLOVÁ,3
+80,visa,BOHUMIN,9
+80,visa,BOHUMÍN,3
 UNKNOWN,visa,ORLOVA,3
 UNKNOWN,visa,LIBEREC,6
 UNKNOWN,visa,KOBERICE,1
-MORAVSKOSLEZSKÝKRAJ,visa,KARVINÁ,2
-MORAVSKOSLEZSKY,visa,KARVINA,20
-OLOMOUCKY,visa,JESENIK,8
-MORAVSKOSLEZSKY,visa,BOHUMÍN,1
-MORAVSKOSLEZSKY,visa,KARVINA - FRYŠTAK,1
+80,visa,KARVINÁ,5
+80,visa,KARVINA,20
+712,visa,JESENIK,8
+80,visa,KARVINA - FRYŠTAK,1
 UNKNOWN,visa,ÚPICE,1
-MORAVSKOSLEZSKY,visa,KRNOV,14
-MORAVSKOSLEZSKÝKRAJ,visa,KRNOV,1
+80,visa,KRNOV,15
 UNKNOWN,visa,UPICE,1
-MORAVSKOSLEZSKY,visa,KARVINÁ,3
-LIBERECKY,visa,LIBEREC,57
+513,visa,LIBEREC,57
 UNKNOWN,visa,HAŤ,1
-USTECKY,visa,CHŘIBSKA,1
+802,visa,CHŘIBSKA,1
 UNKNOWN,visa,HRONOV,2
 UNKNOWN,visa,RTYNE V PODKRKONOSI,1
-LIBERECKY,visa,JABLONEC NAD NISOU,24
-KRALOVEHRADECKY,visa,HRONOV,1
-KRALOVEHRADECKY,visa,VRCHLABI,11
-LIBERECKÝKRAJ,visa,LIBEREC,6
+513,visa,JABLONEC NAD NISOU,24
+52,visa,HRONOV,1
+52,visa,VRCHLABI,11
+51,visa,LIBEREC,6
 UNKNOWN,visa,DOLNI LUTYNE,2
-OLOMOUCKY,visa,JESENÍK,1
-OLOMOUCKÝKRAJ,visa,JESENÍK,1
-MORAVSKOSLEZSKY,visa,DĚTMAROVICE,1
-KRALOVEHRADECKY,visa,VRCHLABÍ,2
-LIBERECKÝKRAJ,visa,JABLONEC NAD NISOU,1
+712,visa,JESENÍK,1
+71,visa,JESENÍK,1
+80,visa,DĚTMAROVICE,1
+52,visa,VRCHLABÍ,2
+51,visa,JABLONEC NAD NISOU,1
 UNKNOWN,visa,PÍŠŤ,1
-LIBERECKY,visa,LIBEREC-VRATISLAVICE NAD NISOU,1
-JIHOČESKÝKRAJ,visa,LIBEREC,1
-KRALOVEHRADECKY,visa,TRUTNOV,22
-KRÁLOVEHRADECKÝKRAJ,visa,TRUTNOV,1
-LIBERECKY,visa,VYSOKE NAD JIZEROU,1
-MORAVSKOSLEZSKY,visa,PETROVICE U KARVINE,1
+513,visa,LIBEREC-VRATISLAVICE NAD NISOU,1
+31,visa,LIBEREC,1
+52,visa,TRUTNOV,23
+513,visa,VYSOKE NAD JIZEROU,1
+80,visa,PETROVICE U KARVINE,1
 UNKNOWN,visa,PETROVICE U KARVINE,2
 UNKNOWN,visa,MESTO ALBRECHTICE,1
 UNKNOWN,visa,BENECKO,1
-LIBERECKY,visa,SMRŽOVKA,1
-KRALOVEHRADECKY,visa,MLADÉ BUKY,1
-LIBERECKY,visa,SMRZOVKA,1
-KRALOVEHRADECKY,visa,ČERNY DŮL,2
-LIBERECKY,visa,JABLONEC NAD JIZEROU,1
-KRALOVEHRADECKY,visa,JANSKE LAZNĚ,5
-KRALOVEHRADECKY,visa,JANSKE LAZNE,1
-USTECKY,visa,TANVALD,1
-OLOMOUCKY,visa,ŽULOVA,2
-LIBERECKY,visa,TANVALD,3
-USTECKY,visa,KRASNA LIPA,2
-LIBERECKY,visa,CHRASTAVA,1
-KRALOVEHRADECKY,visa,SVOBODA NAD UPOU,1
+513,visa,SMRŽOVKA,1
+52,visa,MLADÉ BUKY,1
+513,visa,SMRZOVKA,1
+52,visa,ČERNY DŮL,2
+513,visa,JABLONEC NAD JIZEROU,1
+52,visa,JANSKE LAZNĚ,5
+52,visa,JANSKE LAZNE,1
+802,visa,TANVALD,1
+712,visa,ŽULOVA,2
+513,visa,TANVALD,3
+802,visa,KRASNA LIPA,2
+513,visa,CHRASTAVA,1
+52,visa,SVOBODA NAD UPOU,1
 UNKNOWN,visa,CHRASTAVA,2
 UNKNOWN,visa,MNIŠEK,1
-LIBERECKY,visa,KOŘENOV,1
-KRALOVEHRADECKY,visa,POLICE NAD METUJI,2
-KRALOVEHRADECKY,visa,POLICE NAD METUJÍ,1
-KRALOVEHRADECKY,visa,ŠPINDLERŮV MLYN,15
-LIBERECKY,visa,JANOV NAD NISOU,1
+513,visa,KOŘENOV,1
+52,visa,POLICE NAD METUJI,2
+52,visa,POLICE NAD METUJÍ,1
+52,visa,ŠPINDLERŮV MLYN,15
+513,visa,JANOV NAD NISOU,1
 UNKNOWN,visa,HRADEK NAD NISOU,2
-LIBERECKY,visa,HRADEK NAD NISOU,1
-LIBERECKY,visa,ALBRECHTICE V JIZ HORACH,1
-USTECKY,visa,VARNSDORF,7
-LIBERECKY,visa,DESNA,1
-LIBERECKY,visa,BEDŘICHOV,1
-ÚSTECKÝKRAJ,visa,VARNSDORF,1
-LIBERECKY,visa,ROKYTNICE NAD JIZEROU,4
-USTECKY,visa,DOLNÍ POUSTEVNA,1
-LIBERECKY,visa,ROKYTNICE N. JIZEROU,1
-USTECKY,visa,MIKULÁŠOVICE,1
-OLOMOUCKY,visa,ZLATE HORY,2
-USTECKY,visa,RUMBURK,9
-KRALOVEHRADECKY,visa,PEC POD SNĚŽKOU,1
-KRALOVEHRADECKY,visa,HORNI MARŠOV,1
-KRALOVEHRADECKY,visa,VITKOVICE,1
-OLOMOUCKY,visa,MIKULOVICE,1
-KRALOVEHRADECKY,visa,ZACLER,1
+513,visa,HRADEK NAD NISOU,1
+513,visa,ALBRECHTICE V JIZ HORACH,1
+802,visa,VARNSDORF,7
+513,visa,DESNA,1
+513,visa,BEDŘICHOV,1
+42,visa,VARNSDORF,1
+513,visa,ROKYTNICE NAD JIZEROU,4
+802,visa,DOLNÍ POUSTEVNA,1
+513,visa,ROKYTNICE N. JIZEROU,1
+802,visa,MIKULÁŠOVICE,1
+712,visa,ZLATE HORY,2
+802,visa,RUMBURK,9
+52,visa,PEC POD SNĚŽKOU,1
+52,visa,HORNI MARŠOV,1
+52,visa,VITKOVICE,1
+712,visa,MIKULOVICE,1
+52,visa,ZACLER,1
 UNKNOWN,visa,TEPLICE NAD METUJI,2
-KRALOVEHRADECKY,visa,ŠPINDLERŮV MLÝN,1
-KRALOVEHRADECKY,visa,SPINDLERUV MLYN,2
-LIBERECKY,visa,HARRACHOV,15
-KRALOVEHRADECKY,visa,PEC POD SNEZKOU,1
-OLOMOUCKY,visa,JAVORNIK,1
+52,visa,ŠPINDLERŮV MLÝN,1
+52,visa,SPINDLERUV MLYN,2
+513,visa,HARRACHOV,15
+52,visa,PEC POD SNEZKOU,1
+712,visa,JAVORNIK,1
 UNKNOWN,visa,ADRŠPACH,1
-USTECKY,visa,SLUKNOV,1
-USTECKY,visa,ŠLUKNOV,1
-KRALOVEHRADECKY,visa,BROUMOV,4
-USTECKY,visa,JIRIKOV,1
+802,visa,SLUKNOV,1
+802,visa,ŠLUKNOV,1
+52,visa,BROUMOV,4
+802,visa,JIRIKOV,1
 UNKNOWN,visa,MEZIMĚSTÍ,1
 UNKNOWN,visa,MEZIMESTI,1
-LIBERECKY,visa,HEJNICE,1
-LIBERECKY,visa,FRÝDLANT,1
-LIBERECKY,visa,FRYDLANT V CECHACH,1
-LIBERECKY,visa,FRYDLANT,1
-LIBERECKY,visa,FRYDLANT V ČECHACH,1
-LIBERECKY,visa,NOVE MESTO POD SMRKEM,1
+513,visa,HEJNICE,1
+513,visa,FRÝDLANT,1
+513,visa,FRYDLANT V CECHACH,1
+513,visa,FRYDLANT,1
+513,visa,FRYDLANT V ČECHACH,1
+513,visa,NOVE MESTO POD SMRKEM,1

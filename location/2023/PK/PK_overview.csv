@@ -3,7 +3,7 @@ UNKNOWN,accor,unknown,1
 MAINBOULEVARDGULBERG,avis,Lahore,2
 13SERVICESMESS,avis,Karachi,3
 KHAYABAABPARA,avis,Islamabad,3
-JUTIALGILGIT15100,avis,Gilgit,1
+GB,avis,Gilgit,1
 UNKNOWN,bmw_group,Karachi,3
 UNKNOWN,bmw_group,Islamabad,2
 UNKNOWN,bmw_group,Faisalabad,1
@@ -18,11 +18,11 @@ UNKNOWN,ernst_young,Lahore,1
 04,hugo_boss,Karachi,1
 05,hugo_boss,Islamabad,1
 UNKNOWN,lhw,Islamabad,1
-SINDH,lukoil,Sirkka,1
-BALOCHISTAN,lukoil,Vaasa,1
-BALOCHISTAN,lukoil,Oulu,1
-BALOCHISTAN,lukoil,Lempaala,1
-BALOCHISTAN,lukoil,Seinajoki,1
+SD,lukoil,Sirkka,1
+BA,lukoil,Vaasa,1
+BA,lukoil,Oulu,1
+BA,lukoil,Lempaala,1
+BA,lukoil,Seinajoki,1
 UNKNOWN,man_truck_and_bus,Lahore,1
 UNKNOWN,man_truck_and_bus,Karachi,1
 UNKNOWN,marriott,Lahore,1
@@ -922,208 +922,208 @@ UNKNOWN,moneygram,UMER KOT,1
 UNKNOWN,moneygram,TIMARGARA,1
 UNKNOWN,moneygram,BOONI,1
 UNKNOWN,moneygram,PANJGOOR,1
-PUNJAB,nandos_pk,Lahore,4
-PUNJAB,nandos_pk,Rawalpindi,1
-SINDH,nandos_pk,Karachi,5
-PUNJAB,nandos_pk,Islamabad,1
-PUNJAB,nandos_pk,Faisalabad,1
+PB,nandos_pk,Lahore,4
+PB,nandos_pk,Rawalpindi,1
+SD,nandos_pk,Karachi,5
+PB,nandos_pk,Islamabad,1
+PB,nandos_pk,Faisalabad,1
 UNKNOWN,next,Lahore,2
 UNKNOWN,next,Sindh,1
-PUNJAB,nissan_europe,AMRITSAR,2
-PUNJAB,shell,SARGODHA,13
-PUNJAB,shell,PINDIBHATTIAN,1
-PUNJAB,shell,HAFIZABAD,3
-PUNJAB,shell,CHINIOT,3
-PUNJAB,shell,JHANG,8
-PUNJAB,shell,BHALWAL,1
-PUNJAB,shell,MANDI BAHAUDDIN,4
-PUNJAB,shell,DARULAHSAN,1
-PUNJAB,shell,FAISALABAD,18
-PUNJAB,shell,BHEREA,1
-PUNJAB,shell,SUKHEKI,1
-PUNJAB,shell,MALAKWAL,1
-PUNJAB,shell,KHUSHAB,2
-PUNJAB,shell,KHEWRA,1
-PUNJAB,shell,PHALIA,1
-PUNJAB,shell,ALIPUR,2
-PUNJAB,shell,UCH SHARIF,1
-PUNJAB,shell,MUZAFFARGARH,7
-PUNJAB,shell,T.M.PANNAH,1
-PUNJAB,shell,JALALPUR PIRWALA,2
-PUNJAB,shell,RAJANPUR,2
-PUNJAB,shell,LIAQUATPUR,3
-PUNJAB,shell,BAHAWALPUR,5
-PUNJAB,shell,RAHIM YAR KHAN,6
-PUNJAB,shell,MULTAN,22
-PUNJAB,shell,LODHRAN,2
-PUNJAB,shell,D.G KHAN,4
-PUNJAB,shell,LARH,1
-PUNJAB,shell,SHERSHAH,1
-PUNJAB,shell,SHUJA ABAD,1
-SINDH,shell,KARACHI,71
-PUNJAB,shell,GUJRANWALA,15
-PUNJAB,shell,DASKA,5
-PUNJAB,shell,WAZIRABAD,1
-PUNJAB,shell,SIALKOT,11
-AZADJAMMUKASHMIR,shell,PALANDRI,1
-PUNJAB,shell,SIRANWALI,1
-PUNJAB,shell,GUJRAT,6
-PUNJAB,shell,MURIDKE,1
-PUNJAB,shell,MUREEDKE,1
-PUNJAB,shell,KHARIAN,1
-PUNJAB,shell,JHELUM,4
-AZADJAMMUKASHMIR,shell,MIRPUR,4
-PUNJAB,shell,SHEIKHUPURA,8
-SINDH,shell,MORO,2
-SINDH,shell,DADU,1
-SINDH,shell,BHAN SAEEDABAD,2
-SINDH,shell,NAWABSHAH,2
-SINDH,shell,QAZI AHMED,1
-SINDH,shell,KANDARYO,1
-SINDH,shell,KHAIRPUR,1
-SINDH,shell,HALANI,2
-SINDH,shell,THATTA,1
-SINDH,shell,SHAHDADKOT,1
-SINDH,shell,GAMBAT,1
-SINDH,shell,LARKANA,4
-SINDH,shell,RANIPUR,1
-SINDH,shell,QAMBER,1
-SINDH,shell,HALA,2
-SINDH,shell,SHAHADPUR,1
-SINDH,shell,MANZOORABAD,1
-SINDH,shell,SINJHORO,1
-SINDH,shell,SANGHAR,1
-SINDH,shell,PIR JO GOTH,1
-SINDH,shell,MATIARI,2
-SINDH,shell,TANDO ADAM,1
-ISLAMABAD,shell,ISLAMABAD,15
-SINDH,shell,CHUNDKO,1
-SINDH,shell,SUKKUR,1
-SINDH,shell,HYDERABAD,11
-SINDH,shell,HATARI,1
-SINDH,shell,MIRPURKHAS,7
-SINDH,shell,KHAIRPUR NATHAN SHAH,2
-SINDH,shell,JAMSHORO,1
-SINDH,shell,TANDOJAM,1
-PUNJAB,shell,KHAN GARH,1
-SINDH,shell,KOTRI,1
-PUNJAB,shell,KHANEWAL,3
-PUNJAB,shell,KABIRWALA,2
-PUNJAB,shell,JAHANIA,1
-PUNJAB,shell,VEHARI,5
-PUNJAB,shell,MIAN CHANNU,1
-PUNJAB,shell,SHORKOT,2
-PUNJAB,shell,MAILSI,1
-PUNJAB,shell,BUREWALA,1
-PUNJAB,shell,CHICHAWATNI,2
-PUNJAB,shell,RAJANA -TOBA TEK SINGH,1
-PUNJAB,shell,TOBA TEK SINGH,3
-PUNJAB,shell,MIANWALI,7
-PUNJAB,shell,BHAKKAR,6
-KHYBERPAKHTUNKHWA,shell,D I KHAN,1
-KHYBERPAKHTUNKHWA,shell,HANGU,2
-KHYBERPAKHTUNKHWA,shell,KOHAT,4
-KHYBERPAKHTUNKHWA,shell,PARACHINAR,1
-PUNJAB,shell,CHAKWAL,4
-KHYBERPAKHTUNKHWA,shell,KURRAM AGENCY,1
-PUNJAB,shell,TALAGANG ROAD,1
-PUNJAB,shell,DISTRICT LAYYAH,1
-PUNJAB,shell,FATEH JANG,2
-KHYBERPAKHTUNKHWA,shell,PESHAWAR,15
-PUNJAB,shell,NAROWAL,3
-PUNJAB,shell,NARANG MANDI,1
-PUNJAB,shell,SHAKARGHAR,1
-PUNJAB,shell,LAHORE,49
-PUNJAB,shell,PATTOKI,1
-SINDH,shell,JACOBABAD,1
-PUNJAB,shell,OKARA,4
-PUNJAB,shell,KASUR,3
-PUNJAB,shell,RAIWIND,2
-PUNJAB,shell,NANKANA SAHIB,1
-PUNJAB,shell,JARANWALA,2
-BALOCHISTAN,shell,ZHOB,1
-PUNJAB,shell,SHAHDARA,1
-PUNJAB,shell,LAYYAH,2
-PUNJAB,shell,TAUNSA,2
-PUNJAB,shell,GOJRA,3
-PUNJAB,shell,PIR MAHAL,1
-PUNJAB,shell,TANDLIANWALA,2
-PUNJAB,shell,KAMALIA,1
-PUNJAB,shell,SAHIWAL,3
-SINDH,shell,KAMBER,1
-SINDH,shell,SHIKARPUR,3
-SINDH,shell,LAKHI GULAM SHAH,1
-SINDH,shell,KANDHKOT,1
-SINDH,shell,DHARKI,1
-SINDH,shell,KASHMORE,2
-SINDH,shell,UBARO,1
-SINDH,shell,GHOTKI,1
-SINDH,shell,KAMOO SHEED,1
-PUNJAB,shell,SADIQABAD,5
-PUNJAB,shell,SAWETRA,1
-BALOCHISTAN,shell,DHADAR,1
-PUNJAB,shell,RAWALPINDI,23
-ISLAMABAD,shell, ISLAMABAD,1
-ISLAMABAD,shell,SIHALA,1
-PUNJAB,shell,WAH CANTT,4
-PUNJAB,shell,HASSANABDAL,1
-PUNJAB,shell,HASSAN ABDAL,2
-KHYBERPAKHTUNKHWA,shell,HARIPUR,2
-AZADJAMMUKASHMIR,shell,KOTLI,3
-KHYBERPAKHTUNKHWA,shell,MARDAN,6
-KHYBERPAKHTUNKHWA,shell,NOWSHERA,4
-KHYBERPAKHTUNKHWA,shell,SWABI,1
-KHYBERPAKHTUNKHWA,shell,MALAKAND AGENCY,1
-KHYBERPAKHTUNKHWA,shell,UMERZAI,1
-KHYBERPAKHTUNKHWA,shell,CHARSADDA,1
-PUNJAB,shell,ATTOCK,3
-KHYBERPAKHTUNKHWA,shell,TOPI,1
-KHYBERPAKHTUNKHWA,shell,SHABQADAR,1
-KHYBERPAKHTUNKHWA,shell,SWAT,4
-KHYBERPAKHTUNKHWA,shell,DIR LOWER,1
-KHYBERPAKHTUNKHWA,shell,FIZA GATH,1
-KHYBERPAKHTUNKHWA,shell,MAMOON BANDA,1
-SINDH,shell,MATLI,2
-SINDH,shell,TANDO MOHAMMAD KHAN,3
-SINDH,shell,TANDO GHULAM ALI,1
-SINDH,shell,CHAMBER,1
-SINDH,shell,JHOWK SHARIF,1
-SINDH,shell,TANDO BAGO,1
-SINDH,shell,TANDOALLAHYAR,1
-SINDH,shell,GOLARCHI,2
-SINDH,shell,TANDO ALLAHYAR,1
-SINDH,shell,KOT GHULAM MOHAMMAD,1
-SINDH,shell,SAMARO,1
-KHYBERPAKHTUNKHWA,shell,SHANGALA,1
-SINDH,shell,SAJAWAL,1
-SINDH,shell,SUJAWAL,1
-SINDH,shell,SHAH BUNDER,1
-SINDH,shell,MITHI,1
-SINDH,shell,ISLAMKOT,2
-KHYBERPAKHTUNKHWA,shell,MANSEHRA,4
-KHYBERPAKHTUNKHWA,shell,ABBOTABAD,4
-KHYBERPAKHTUNKHWA,shell,BALAKOT,1
-KHYBERPAKHTUNKHWA,shell,BUTKHELA,1
-AZADJAMMUKASHMIR,shell,MUZZAFARABAD,1
-AZADJAMMUKASHMIR,shell,BAGH,1
-AZADJAMMUKASHMIR,shell,HAJIRA,1
-AZADJAMMUKASHMIR,shell,RAWALAKOT,1
-SINDH,shell,DIGRI,1
-BALOCHISTAN,shell,QUETTA,11
-BALOCHISTAN,shell,LORALAI,1
-AZADJAMMUKASHMIR,shell,KHOI RATTA,1
-PUNJAB,shell,GUJAR KHAN,1
-AZADJAMMUKASHMIR,shell,SAMAHNI,1
-KHYBERPAKHTUNKHWA,shell,KHYBER AGENCY,1
-PUNJAB,shell,BEHKRI,1
-PUNJAB,shell,HASILPUR,3
-PUNJAB,shell,DAHRANWALA,1
-PUNJAB,shell,CHISHTIAN,2
-PUNJAB,shell,BAHAWALNAGAR,2
-PUNJAB,shell,PAKPATTAN,1
-PUNJAB,shell,BAHADURPUR,1
-SINDH,shell,GHARO,1
-SINDH,shell,GUJJO,1
+PB,nissan_europe,AMRITSAR,2
+PB,shell,SARGODHA,13
+PB,shell,PINDIBHATTIAN,1
+PB,shell,HAFIZABAD,3
+PB,shell,CHINIOT,3
+PB,shell,JHANG,8
+PB,shell,BHALWAL,1
+PB,shell,MANDI BAHAUDDIN,4
+PB,shell,DARULAHSAN,1
+PB,shell,FAISALABAD,18
+PB,shell,BHEREA,1
+PB,shell,SUKHEKI,1
+PB,shell,MALAKWAL,1
+PB,shell,KHUSHAB,2
+PB,shell,KHEWRA,1
+PB,shell,PHALIA,1
+PB,shell,ALIPUR,2
+PB,shell,UCH SHARIF,1
+PB,shell,MUZAFFARGARH,7
+PB,shell,T.M.PANNAH,1
+PB,shell,JALALPUR PIRWALA,2
+PB,shell,RAJANPUR,2
+PB,shell,LIAQUATPUR,3
+PB,shell,BAHAWALPUR,5
+PB,shell,RAHIM YAR KHAN,6
+PB,shell,MULTAN,22
+PB,shell,LODHRAN,2
+PB,shell,D.G KHAN,4
+PB,shell,LARH,1
+PB,shell,SHERSHAH,1
+PB,shell,SHUJA ABAD,1
+SD,shell,KARACHI,71
+PB,shell,GUJRANWALA,15
+PB,shell,DASKA,5
+PB,shell,WAZIRABAD,1
+PB,shell,SIALKOT,11
+JK,shell,PALANDRI,1
+PB,shell,SIRANWALI,1
+PB,shell,GUJRAT,6
+PB,shell,MURIDKE,1
+PB,shell,MUREEDKE,1
+PB,shell,KHARIAN,1
+PB,shell,JHELUM,4
+JK,shell,MIRPUR,4
+PB,shell,SHEIKHUPURA,8
+SD,shell,MORO,2
+SD,shell,DADU,1
+SD,shell,BHAN SAEEDABAD,2
+SD,shell,NAWABSHAH,2
+SD,shell,QAZI AHMED,1
+SD,shell,KANDARYO,1
+SD,shell,KHAIRPUR,1
+SD,shell,HALANI,2
+SD,shell,THATTA,1
+SD,shell,SHAHDADKOT,1
+SD,shell,GAMBAT,1
+SD,shell,LARKANA,4
+SD,shell,RANIPUR,1
+SD,shell,QAMBER,1
+SD,shell,HALA,2
+SD,shell,SHAHADPUR,1
+SD,shell,MANZOORABAD,1
+SD,shell,SINJHORO,1
+SD,shell,SANGHAR,1
+SD,shell,PIR JO GOTH,1
+SD,shell,MATIARI,2
+SD,shell,TANDO ADAM,1
+IS,shell,ISLAMABAD,15
+SD,shell,CHUNDKO,1
+SD,shell,SUKKUR,1
+SD,shell,HYDERABAD,11
+SD,shell,HATARI,1
+SD,shell,MIRPURKHAS,7
+SD,shell,KHAIRPUR NATHAN SHAH,2
+SD,shell,JAMSHORO,1
+SD,shell,TANDOJAM,1
+PB,shell,KHAN GARH,1
+SD,shell,KOTRI,1
+PB,shell,KHANEWAL,3
+PB,shell,KABIRWALA,2
+PB,shell,JAHANIA,1
+PB,shell,VEHARI,5
+PB,shell,MIAN CHANNU,1
+PB,shell,SHORKOT,2
+PB,shell,MAILSI,1
+PB,shell,BUREWALA,1
+PB,shell,CHICHAWATNI,2
+PB,shell,RAJANA -TOBA TEK SINGH,1
+PB,shell,TOBA TEK SINGH,3
+PB,shell,MIANWALI,7
+PB,shell,BHAKKAR,6
+KP,shell,D I KHAN,1
+KP,shell,HANGU,2
+KP,shell,KOHAT,4
+KP,shell,PARACHINAR,1
+PB,shell,CHAKWAL,4
+KP,shell,KURRAM AGENCY,1
+PB,shell,TALAGANG ROAD,1
+PB,shell,DISTRICT LAYYAH,1
+PB,shell,FATEH JANG,2
+KP,shell,PESHAWAR,15
+PB,shell,NAROWAL,3
+PB,shell,NARANG MANDI,1
+PB,shell,SHAKARGHAR,1
+PB,shell,LAHORE,49
+PB,shell,PATTOKI,1
+SD,shell,JACOBABAD,1
+PB,shell,OKARA,4
+PB,shell,KASUR,3
+PB,shell,RAIWIND,2
+PB,shell,NANKANA SAHIB,1
+PB,shell,JARANWALA,2
+BA,shell,ZHOB,1
+PB,shell,SHAHDARA,1
+PB,shell,LAYYAH,2
+PB,shell,TAUNSA,2
+PB,shell,GOJRA,3
+PB,shell,PIR MAHAL,1
+PB,shell,TANDLIANWALA,2
+PB,shell,KAMALIA,1
+PB,shell,SAHIWAL,3
+SD,shell,KAMBER,1
+SD,shell,SHIKARPUR,3
+SD,shell,LAKHI GULAM SHAH,1
+SD,shell,KANDHKOT,1
+SD,shell,DHARKI,1
+SD,shell,KASHMORE,2
+SD,shell,UBARO,1
+SD,shell,GHOTKI,1
+SD,shell,KAMOO SHEED,1
+PB,shell,SADIQABAD,5
+PB,shell,SAWETRA,1
+BA,shell,DHADAR,1
+PB,shell,RAWALPINDI,23
+IS,shell, ISLAMABAD,1
+IS,shell,SIHALA,1
+PB,shell,WAH CANTT,4
+PB,shell,HASSANABDAL,1
+PB,shell,HASSAN ABDAL,2
+KP,shell,HARIPUR,2
+JK,shell,KOTLI,3
+KP,shell,MARDAN,6
+KP,shell,NOWSHERA,4
+KP,shell,SWABI,1
+KP,shell,MALAKAND AGENCY,1
+KP,shell,UMERZAI,1
+KP,shell,CHARSADDA,1
+PB,shell,ATTOCK,3
+KP,shell,TOPI,1
+KP,shell,SHABQADAR,1
+KP,shell,SWAT,4
+KP,shell,DIR LOWER,1
+KP,shell,FIZA GATH,1
+KP,shell,MAMOON BANDA,1
+SD,shell,MATLI,2
+SD,shell,TANDO MOHAMMAD KHAN,3
+SD,shell,TANDO GHULAM ALI,1
+SD,shell,CHAMBER,1
+SD,shell,JHOWK SHARIF,1
+SD,shell,TANDO BAGO,1
+SD,shell,TANDOALLAHYAR,1
+SD,shell,GOLARCHI,2
+SD,shell,TANDO ALLAHYAR,1
+SD,shell,KOT GHULAM MOHAMMAD,1
+SD,shell,SAMARO,1
+KP,shell,SHANGALA,1
+SD,shell,SAJAWAL,1
+SD,shell,SUJAWAL,1
+SD,shell,SHAH BUNDER,1
+SD,shell,MITHI,1
+SD,shell,ISLAMKOT,2
+KP,shell,MANSEHRA,4
+KP,shell,ABBOTABAD,4
+KP,shell,BALAKOT,1
+KP,shell,BUTKHELA,1
+JK,shell,MUZZAFARABAD,1
+JK,shell,BAGH,1
+JK,shell,HAJIRA,1
+JK,shell,RAWALAKOT,1
+SD,shell,DIGRI,1
+BA,shell,QUETTA,11
+BA,shell,LORALAI,1
+JK,shell,KHOI RATTA,1
+PB,shell,GUJAR KHAN,1
+JK,shell,SAMAHNI,1
+KP,shell,KHYBER AGENCY,1
+PB,shell,BEHKRI,1
+PB,shell,HASILPUR,3
+PB,shell,DAHRANWALA,1
+PB,shell,CHISHTIAN,2
+PB,shell,BAHAWALNAGAR,2
+PB,shell,PAKPATTAN,1
+PB,shell,BAHADURPUR,1
+SD,shell,GHARO,1
+SD,shell,GUJJO,1
 UNKNOWN,totalenergies,GAHAR MOOR,1
 UNKNOWN,totalenergies,KHUSHAB,2
 UNKNOWN,totalenergies,MIANWALI,2
@@ -1500,1385 +1500,1373 @@ UNKNOWN,visa,KAHUTA,1
 UNKNOWN,visa,SIALKOT,5
 UNKNOWN,visa,MUZAFFAR GARH,1
 UNKNOWN,visa,NAROWAL,1
-PUNJAB,western_union,Narowal,42
-PUNJAB,western_union,Sialkot,183
-SINDH,western_union,Karachi,1271
-PUNJAB,western_union,Lahore,967
-PUNJAB,western_union,Raiwind,4
-PUNJAB,western_union,Daska,25
-PUNJAB,western_union,Chishtian,13
-PUNJAB,western_union,Sahiwal,91
-PUNJAB,western_union,Okara,80
-PUNJAB,western_union,Pattoki,12
-PUNJAB,western_union,Sheikhupura,62
-PUNJAB,western_union,Mandibahauddin,2
-PUNJAB,western_union,Hafizabad,22
-PUNJAB,western_union,Jhelum,61
-PUNJAB,western_union,Lodhran,14
-PUNJAB,western_union,Ahmedpur,1
-PUNJAB,western_union,Kabirwala,8
-PUNJAB,western_union,Khanewal,40
-PUNJAB,western_union,Muzafargarh,2
-KHYBERPAKHTUNKHWA,western_union,Lower Dir,5
-KHYBERPAKHTUNKHWA,western_union,Landi Kotal,2
-KHYBERPAKHTUNKHWA,western_union,Malakand,11
-PUNJAB,western_union,Khanpur,24
-PUNJAB,western_union,Layyah,22
-SINDH,western_union,Larkana,41
-SINDH,western_union,Jacobabad,5
-PUNJAB,western_union,Gujar Khan,33
-ISLAMABADCAPITALTERRITORY,western_union,Islamabad,344
-PUNJAB,western_union,Dina,8
-PUNJAB,western_union,Hasillpur,1
-PUNJAB,western_union,Mailsi,4
-PUNJAB,western_union,Mianchannu,1
-PUNJAB,western_union,Chichawatni,17
-PUNJAB,western_union,Burewala,25
-PUNJAB,western_union,Chakwal,59
-PUNJAB,western_union,Sargodha,131
-KHYBERPAKHTUNKHWA,western_union,Swat,28
-PUNJAB,western_union,Multan,237
-BALOCHISTAN,western_union,Panjgoor,4
-BALOCHISTAN,western_union,Turbat,22
-BALOCHISTAN,western_union,Panjgur,1
-BALOCHISTAN,western_union,Pasni,4
-SINDH,western_union,Mirpur Khas,23
-SINDH,western_union,Badin,4
-SINDH,western_union,Matli,6
-SINDH,western_union,Shaheed Fazal Rahu,1
-BALOCHISTAN,western_union,Quetta,130
-BALOCHISTAN,western_union,Sanjawi,1
-BALOCHISTAN,western_union,Loralai,4
-GILGITBALTISTAN,western_union,Danyore,2
-BALOCHISTAN,western_union,Sibi,4
-BALOCHISTAN,western_union,Muslim Bagh,2
-BALOCHISTAN,western_union,Qilla Saifullah,2
-BALOCHISTAN,western_union,Gawadar,8
-BALOCHISTAN,western_union,Gwadar,4
-BALOCHISTAN,western_union,Dalbandin,2
-BALOCHISTAN,western_union,Qila Saifullah,2
-BALOCHISTAN,western_union,Khuzdar,10
-BALOCHISTAN,western_union,Soro Mand,2
-SINDH,western_union,Sukkur,74
-PUNJAB,western_union,Naushero Feroze,1
-SINDH,western_union,Bhiria,2
-KHYBERPAKHTUNKHWA,western_union,Parachinar,6
-KHYBERPAKHTUNKHWA,western_union,Kohat,49
-KHYBERPAKHTUNKHWA,western_union,Dera Ismail Khan,20
-KHYBERPAKHTUNKHWA,western_union,Paharpur,1
-PUNJAB,western_union,Garah More,1
-PUNJAB,western_union,Garhamore,1
-PUNJAB,western_union,Garha More,1
-PUNJAB,western_union,Garhmore,1
-PUNJAB,western_union,Jhang,52
-SINDH,western_union,Deh Noonari Saara Machhi,1
-PUNJAB,western_union,Khaniwal,4
-PUNJAB,western_union,Kot Sujan Singh,1
-PUNJAB,western_union,Pirowal,1
-SINDH,western_union,Phulji,1
-PUNJAB,western_union,Adda Mehmood Kot,1
-SINDH,western_union,Padidan,2
-PUNJAB,western_union,Hyderabad Thal,1
-PUNJAB,western_union,Faisalabad,308
-PUNJAB,western_union,Bahawalpur,81
-PUNJAB,western_union,Jalla Jeem,1
-PUNJAB,western_union,Vehari,50
-PUNJAB,western_union,Dhanote,2
-PUNJAB,western_union,Kehror Pacca,3
-PUNJAB,western_union,Khanawal,1
-PUNJAB,western_union,Moza Mulapur,1
-PUNJAB,western_union,Kabir Wala,2
-SINDH,western_union,Kahirpur Mirs,1
-SINDH,western_union,Pacca Chang,1
-PUNJAB,western_union,Garh More,1
-PUNJAB,western_union,Rahim Yar Khan,70
-PUNJAB,western_union,Dokota,1
-PUNJAB,western_union,Lal Sohanra,1
-PUNJAB,western_union,Sardarpur Jhandir,1
-SINDH,western_union,Nowsherofroze,1
-SINDH,western_union,Naushehro Feroze,2
-PUNJAB,western_union,Tibba Sultan Pur,2
-PUNJAB,western_union,Darya Khan,5
-PUNJAB,western_union,Dera Ismail Khan,10
-PUNJAB,western_union,Mansehra,1
-PUNJAB,western_union,Adda Zakheera,2
-PUNJAB,western_union,Mankeera,1
-PUNJAB,western_union,Yazman,7
-PUNJAB,western_union,Ahmad Pur Sial,1
-PUNJAB,western_union,Ahmed Pur Sial,2
-PUNJAB,western_union,Yazman Mandi,1
-PUNJAB,western_union,Mandi Yazman,2
-PUNJAB,western_union,Tibba Sultanpura,1
-PUNJAB,western_union,Bhakkar,14
-KHYBERPAKHTUNKHWA,western_union,D I Khan,5
-KHYBERPAKHTUNKHWA,western_union,Tank,4
-KHYBERPAKHTUNKHWA,western_union,Bannu,25
-SINDH,western_union,Kandiaro,2
-PUNJAB,western_union,Kot Abbas Shaheed,1
-PUNJAB,western_union,Kukkar Hatta,1
-PUNJAB,western_union,Jahanian,3
-PUNJAB,western_union,Chowk Maitla,2
-PUNJAB,western_union,Jehanian,3
-SINDH,western_union,Naushero Feroze,1
-KHYBERPAKHTUNKHWA,western_union,Dikhan,2
-KHYBERPAKHTUNKHWA,western_union,Dear Ismail Khan,1
-SINDH,western_union,Dadu,15
-PUNJAB,western_union,Maroot,1
-SINDH,western_union,Khairpur Nathan Shah,1
-PUNJAB,western_union,Jahania,1
-SINDH,western_union,Seeta Road,1
-PUNJAB,western_union,Chonawala Bangla,1
-PUNJAB,western_union,Dunyapur,4
-SINDH,western_union,Mirpurkhas,12
-PUNJAB,western_union,Chak 34 Tda,1
-PUNJAB,western_union,Bahawalnagar,33
-KHYBERPAKHTUNKHWA,western_union,D I  Khan,2
-PUNJAB,western_union,Haroon Abad,3
-PUNJAB,western_union,Behal,1
-PUNJAB,western_union,Kahror Pakka,1
-PUNJAB,western_union,Mouza Dunya Pur,1
-SINDH,western_union,Bozdar Wada,1
-PUNJAB,western_union,Sangla Hill,9
-PUNJAB,western_union,Khanqah Sharif,1
-PUNJAB,western_union,Head Rajkan,4
-PUNJAB,western_union,Gillewal,1
-PUNJAB,western_union,Lodhran (rua),1
-PUNJAB,western_union,Qadirpur Rawan,1
-SINDH,western_union,Mehar,3
-SINDH,western_union,Mehrabpur,2
-ISLAMABADCAPITALT,western_union,Mehrabpur,1
-PUNJAB,western_union,Rafiqabad,1
-PUNJAB,western_union,Gillewala,1
-PUNJAB,western_union,Addah Musafir Khana,1
-PUNJAB,western_union,Fateh Pur,1
-PUNJAB,western_union,Fatehpur,1
-PUNJAB,western_union,Chak No 249,1
-PUNJAB,western_union,Noorpur Nauranga,1
-PUNJAB,western_union,Ahmad Pur East,1
-PUNJAB,western_union,Basti Malook,1
-PUNJAB,western_union,Karor Lal Esan,1
-PUNJAB,western_union,Muzaffargarh,43
-PUNJAB,western_union,Fatehpur  Layyah,1
-PUNJAB,western_union,Samundari,7
-SINDH,western_union,Hingorja,1
-PUNJAB,western_union,Toba Tek Singh,43
-PUNJAB,western_union,Sinawan,1
-PUNJAB,western_union,Taatey Pur,1
-PUNJAB,western_union,Moza Himaiti,1
-PUNJAB,western_union,Chowkazam,1
-PUNJAB,western_union,Laar,1
-SINDH,western_union,Sobho Dero,1
-SINDH,western_union,Ranipur Reyasat,1
-SINDH,western_union,Ranipur,1
-PUNJAB,western_union,Gujranwala,205
-SINDH,western_union,Kumb,1
-PUNJAB,western_union,Chowk Azam,4
-PUNJAB,western_union,Mubarak Pur,1
-PUNJAB,western_union,Lahore West,1
-PUNJAB,western_union,Mubarikpur,1
-SINDH,western_union,Nasirabad,1
-SINDH,western_union,Darya Khan Mari,1
-PUNJAB,western_union,Kotla Arab Ali Khan,6
-PUNJAB,western_union,Ahmed Pur East,2
-PUNJAB,western_union,Karor Lal Essan,1
-PUNJAB,western_union,Zareef Shaheed,1
-PUNJAB,western_union,Rajanpur,10
-SINDH,western_union,Muhabat Wah,1
-PUNJAB,western_union,D G Khan,22
-PUNJAB,western_union,Bahadar Pur,1
-PUNJAB,western_union,Karampur,1
-PUNJAB,western_union,Chowk Sarwar Shaheed,1
-SINDH,western_union,Gambat,4
-PATA,western_union,Kalam,1
-PUNJAB,western_union,Ahmedpur East,2
-PUNJAB,western_union,Kahror Lalesal,1
-PUNJAB,western_union,Kror Lal Eason,1
-PUNJAB,western_union,Mouza Ahmedpur Kohna Kachari,1
-PUNJAB,western_union,Karor Lal Eason,1
-PUNJAB,western_union,Jalalpur Pirwala,4
-KHYBERPAKHTUNKHWA,western_union,Mansehra,35
+PB,western_union,Narowal,42
+PB,western_union,Sialkot,183
+SD,western_union,Karachi,1271
+PB,western_union,Lahore,967
+PB,western_union,Raiwind,4
+PB,western_union,Daska,25
+PB,western_union,Chishtian,13
+PB,western_union,Sahiwal,91
+PB,western_union,Okara,80
+PB,western_union,Pattoki,12
+PB,western_union,Sheikhupura,62
+PB,western_union,Mandibahauddin,2
+PB,western_union,Hafizabad,22
+PB,western_union,Jhelum,61
+PB,western_union,Lodhran,14
+PB,western_union,Ahmedpur,1
+PB,western_union,Kabirwala,8
+PB,western_union,Khanewal,40
+PB,western_union,Muzafargarh,2
+KP,western_union,Lower Dir,5
+KP,western_union,Landi Kotal,2
+KP,western_union,Malakand,11
+PB,western_union,Khanpur,24
+PB,western_union,Layyah,22
+SD,western_union,Larkana,41
+SD,western_union,Jacobabad,5
+PB,western_union,Gujar Khan,33
+IS,western_union,Islamabad,344
+PB,western_union,Dina,8
+PB,western_union,Hasillpur,1
+PB,western_union,Mailsi,4
+PB,western_union,Mianchannu,1
+PB,western_union,Chichawatni,17
+PB,western_union,Burewala,25
+PB,western_union,Chakwal,59
+PB,western_union,Sargodha,131
+KP,western_union,Swat,28
+PB,western_union,Multan,237
+BA,western_union,Panjgoor,4
+BA,western_union,Turbat,22
+BA,western_union,Panjgur,1
+BA,western_union,Pasni,4
+SD,western_union,Mirpur Khas,23
+SD,western_union,Badin,4
+SD,western_union,Matli,6
+SD,western_union,Shaheed Fazal Rahu,1
+BA,western_union,Quetta,131
+BA,western_union,Sanjawi,1
+BA,western_union,Loralai,4
+GB,western_union,Danyore,2
+BA,western_union,Sibi,4
+BA,western_union,Muslim Bagh,2
+BA,western_union,Qilla Saifullah,2
+BA,western_union,Gawadar,8
+BA,western_union,Gwadar,4
+BA,western_union,Dalbandin,2
+BA,western_union,Qila Saifullah,2
+BA,western_union,Khuzdar,10
+BA,western_union,Soro Mand,2
+SD,western_union,Sukkur,74
+PB,western_union,Naushero Feroze,1
+SD,western_union,Bhiria,2
+KP,western_union,Parachinar,6
+KP,western_union,Kohat,49
+KP,western_union,Dera Ismail Khan,20
+KP,western_union,Paharpur,1
+PB,western_union,Garah More,1
+PB,western_union,Garhamore,1
+PB,western_union,Garha More,1
+PB,western_union,Garhmore,1
+PB,western_union,Jhang,52
+SD,western_union,Deh Noonari Saara Machhi,1
+PB,western_union,Khaniwal,4
+PB,western_union,Kot Sujan Singh,1
+PB,western_union,Pirowal,1
+SD,western_union,Phulji,1
+PB,western_union,Adda Mehmood Kot,1
+SD,western_union,Padidan,2
+PB,western_union,Hyderabad Thal,1
+PB,western_union,Faisalabad,308
+PB,western_union,Bahawalpur,81
+PB,western_union,Jalla Jeem,1
+PB,western_union,Vehari,50
+PB,western_union,Dhanote,2
+PB,western_union,Kehror Pacca,3
+PB,western_union,Khanawal,1
+PB,western_union,Moza Mulapur,1
+PB,western_union,Kabir Wala,2
+SD,western_union,Kahirpur Mirs,1
+SD,western_union,Pacca Chang,1
+PB,western_union,Garh More,1
+PB,western_union,Rahim Yar Khan,70
+PB,western_union,Dokota,1
+PB,western_union,Lal Sohanra,1
+PB,western_union,Sardarpur Jhandir,1
+SD,western_union,Nowsherofroze,1
+SD,western_union,Naushehro Feroze,2
+PB,western_union,Tibba Sultan Pur,2
+PB,western_union,Darya Khan,5
+PB,western_union,Dera Ismail Khan,10
+PB,western_union,Mansehra,1
+PB,western_union,Adda Zakheera,2
+PB,western_union,Mankeera,1
+PB,western_union,Yazman,7
+PB,western_union,Ahmad Pur Sial,1
+PB,western_union,Ahmed Pur Sial,2
+PB,western_union,Yazman Mandi,1
+PB,western_union,Mandi Yazman,2
+PB,western_union,Tibba Sultanpura,1
+PB,western_union,Bhakkar,14
+KP,western_union,D I Khan,5
+KP,western_union,Tank,4
+KP,western_union,Bannu,25
+SD,western_union,Kandiaro,2
+PB,western_union,Kot Abbas Shaheed,1
+PB,western_union,Kukkar Hatta,1
+PB,western_union,Jahanian,3
+PB,western_union,Chowk Maitla,2
+PB,western_union,Jehanian,3
+SD,western_union,Naushero Feroze,1
+KP,western_union,Dikhan,2
+KP,western_union,Dear Ismail Khan,1
+SD,western_union,Dadu,15
+PB,western_union,Maroot,1
+SD,western_union,Khairpur Nathan Shah,1
+PB,western_union,Jahania,1
+SD,western_union,Seeta Road,1
+PB,western_union,Chonawala Bangla,1
+PB,western_union,Dunyapur,4
+SD,western_union,Mirpurkhas,12
+PB,western_union,Chak 34 Tda,1
+PB,western_union,Bahawalnagar,33
+KP,western_union,D I  Khan,2
+PB,western_union,Haroon Abad,3
+PB,western_union,Behal,1
+PB,western_union,Kahror Pakka,1
+PB,western_union,Mouza Dunya Pur,1
+SD,western_union,Bozdar Wada,1
+PB,western_union,Sangla Hill,9
+PB,western_union,Khanqah Sharif,1
+PB,western_union,Head Rajkan,4
+PB,western_union,Gillewal,1
+PB,western_union,Lodhran (rua),1
+PB,western_union,Qadirpur Rawan,1
+SD,western_union,Mehar,3
+SD,western_union,Mehrabpur,2
+IS,western_union,Mehrabpur,1
+PB,western_union,Rafiqabad,1
+PB,western_union,Gillewala,1
+PB,western_union,Addah Musafir Khana,1
+PB,western_union,Fateh Pur,1
+PB,western_union,Fatehpur,1
+PB,western_union,Chak No 249,1
+PB,western_union,Noorpur Nauranga,1
+PB,western_union,Ahmad Pur East,1
+PB,western_union,Basti Malook,1
+PB,western_union,Karor Lal Esan,1
+PB,western_union,Muzaffargarh,43
+PB,western_union,Fatehpur  Layyah,1
+PB,western_union,Samundari,7
+SD,western_union,Hingorja,1
+PB,western_union,Toba Tek Singh,43
+PB,western_union,Sinawan,1
+PB,western_union,Taatey Pur,1
+PB,western_union,Moza Himaiti,1
+PB,western_union,Chowkazam,1
+PB,western_union,Laar,1
+SD,western_union,Sobho Dero,1
+SD,western_union,Ranipur Reyasat,1
+SD,western_union,Ranipur,1
+PB,western_union,Gujranwala,205
+SD,western_union,Kumb,1
+PB,western_union,Chowk Azam,4
+PB,western_union,Mubarak Pur,1
+PB,western_union,Lahore West,1
+PB,western_union,Mubarikpur,1
+SD,western_union,Nasirabad,1
+SD,western_union,Darya Khan Mari,1
+PB,western_union,Kotla Arab Ali Khan,6
+PB,western_union,Ahmed Pur East,2
+PB,western_union,Karor Lal Essan,1
+PB,western_union,Zareef Shaheed,1
+PB,western_union,Rajanpur,10
+SD,western_union,Muhabat Wah,1
+PB,western_union,D G Khan,22
+PB,western_union,Bahadar Pur,1
+PB,western_union,Karampur,1
+PB,western_union,Chowk Sarwar Shaheed,1
+SD,western_union,Gambat,4
+IS,western_union,Kalam,1
+PB,western_union,Ahmedpur East,2
+PB,western_union,Kahror Lalesal,1
+PB,western_union,Kror Lal Eason,1
+PB,western_union,Mouza Ahmedpur Kohna Kachari,1
+PB,western_union,Karor Lal Eason,1
+PB,western_union,Jalalpur Pirwala,4
+KP,western_union,Mansehra,35
 UNKNOWN,western_union,Chitral,1
-KHYBERPAKHTUNKHWA,western_union,Abbottabad,56
-KHYBERPAKHTUNKHWA,western_union,Peshawar,244
-KHYBERPAKHTUNKHWA,western_union,Kpk,3
-KHYBERPAKHTUNKHWA,western_union,Haripur,47
-PUNJAB,western_union,Sheikupura,2
-KHYBERPAKHTUNKHWA,western_union,Dara Adam Khel,3
-SINDH,western_union,Tando Alla Hyar,2
-KHYBERPAKHTUNKHWA,western_union,Nowshera,38
-PUNJAB,western_union,Shujaabad,2
-PUNJAB,western_union,Shujabad,4
-SINDH,western_union,Pano Aqil,2
-SINDH,western_union,Waggan,2
-PUNJAB,western_union,Mankera,1
-PUNJAB,western_union,Jalal Pur Pirwala,2
-SINDH,western_union,Khairpur Mirs,1
-SINDH,western_union,Khairpurmirs,2
-SINDH,western_union,Khairpur,7
-PUNJAB,western_union,Gudpur,1
-PUNJAB,western_union,Liaqaut Pur,1
-SINDH,western_union,Shikarpur,23
-SINDH,western_union,Qamber Shahdadkot,1
-SINDH,western_union,Wagan Kambar,1
-PUNJAB,western_union,Liaqatpur,3
-PUNJAB,western_union,Liaquat Pur,1
-PUNJAB,western_union,Liaquatpur,5
-PUNJAB,western_union,Muzaffar Garh,6
-PUNJAB,western_union,Uch  Sharif,1
-PUNJAB,western_union,Sarishta Thall,1
-PUNJAB,western_union,Uch Sharif,8
-PUNJAB,western_union,Jaman Shah,1
-PUNJAB,western_union,Liaqat Pur,1
-PUNJAB,western_union,R.y.k,1
-PUNJAB,western_union,Kot Sultan,1
-SINDH,western_union,Pir Jo Goth,3
-PUNJAB,western_union,Feroza,3
-PUNJAB,western_union,Khangarh,1
-PUNJAB,western_union,Khanpur  R Y  Khan,3
-PUNJAB,western_union,Phar Pur,1
-PUNJAB,western_union,Bunglow Manthar,1
-PUNJAB,western_union,Allahabad,4
-PUNJAB,western_union,Khan Pur,2
-PUNJAB,western_union,Zahir Pir,3
-BALOCHISTAN,western_union,Noshki,1
-PUNJAB,western_union,Rohillanwali,3
-SINDH,western_union,Rohri,2
-PUNJAB,western_union,Kot Addu,6
-PUNJAB,western_union,Muzaffargah,1
-PUNJAB,western_union,Dera Din Pannah,1
-PUNJAB,western_union,Bhawalpur,1
-PUNJAB,western_union,Rahim Yar Khan-imd,1
-PUNJAB,western_union,Khan Bela,1
-PUNJAB,western_union,Ali Pur,2
-PUNJAB,western_union,Gujrat,181
-PUNJAB,western_union,Muzafar Garh,1
-PUNJAB,western_union,Mouza Sanawan,1
-PUNJAB,western_union,Sanawan,1
-PUNJAB,western_union,Tibbi,1
-PUNJAB,western_union,Tibbi Qaisrani,1
-PUNJAB,western_union,D.g.khan,2
-PUNJAB,western_union,Adda Janpur,1
-PUNJAB,western_union,Alipur,2
-SINDH,western_union,Mero Khan,1
-PUNJAB,western_union,Kot Samaba,1
-PUNJAB,western_union,Kotsamaba,1
-PUNJAB,western_union,Tranda Sawaye Khan,1
-SINDH,western_union,Sukkar,2
-PUNJAB,western_union,Kotaddu,1
-PUNJAB,western_union,Kot Addu Muzaffargarh,1
-PUNJAB,western_union,Tehsil Khanpur Distt  Rahimyar,1
-PUNJAB,western_union,Sadiqabad,30
-PUNJAB,western_union,Qasba Gujrat,3
-PUNJAB,western_union,Parco,1
-PUNJAB,western_union,Seetpur,1
-PUNJAB,western_union,Rahimabad,1
-PUNJAB,western_union,Vehova,1
-PUNJAB,western_union,Shah Jamal,1
-PUNJAB,western_union,Sadiq Abad,2
-SINDH,western_union,Shahdadkot,6
-SINDH,western_union,Shahdad Kot,3
-BALOCHISTAN,western_union,Chaman,6
-SINDH,western_union,Pano Akil,3
-SINDH,western_union,Pannu Aqil,1
-PUNJAB,western_union,Fateh Pur Kamal,1
-PUNJAB,western_union,Fatehpur Kamal,1
-SINDH,western_union,Daherki,1
-SINDH,western_union,Khanpur Mehar,1
-SINDH,western_union,Hallani,2
-SINDH,western_union,Mirpur Mathelo,4
-PUNJAB,western_union,Sanjar Pur,1
-PUNJAB,western_union,Sanjarpur,1
-SINDH,western_union,Rato Dero,1
-PUNJAB,western_union,Sardar Garh,1
-PUNJAB,western_union,Zahir Peer,1
-PUNJAB,western_union,Jatoi,3
-PUNJAB,western_union,Mirpur Mathelo,1
-PUNJAB,western_union,Moray,1
-PUNJAB,western_union,Tounsa Sharif,1
-PUNJAB,western_union,Dera Ghazi Khan,27
-PUNJAB,western_union,Taunsa Sharif,4
-PUNJAB,western_union,Adda Sheikh Wahan,1
-PUNJAB,western_union,Muzaffarabad,1
-SINDH,western_union,Ghotki,9
-SINDH,western_union,Deharki,1
-PUNJAB,western_union,Dg Khan,2
-PUNJAB,western_union,Chowk Savetra,1
-PUNJAB,western_union,Shadan Lund,1
-KHYBERPAKHTUNKHWA,western_union,Mingora,41
-SINDH,western_union,Rustam,1
-PUNJAB,western_union,Taunsa,1
-PUNJAB,western_union,Shah Saddar Din,1
-PUNJAB,western_union,Rawalpindi,366
-PUNJAB,western_union,Rukanpur,1
-SINDH,western_union,Garhi Yasin,2
-PUNJAB,western_union,Jhook Utra,1
-PUNJAB,western_union,D. G. Khan,1
-PUNJAB,western_union,Dgkhan,1
-PUNJAB,western_union,Kot Chutta,3
-PUNJAB,western_union,Kot Chutta No  3,1
-PUNJAB,western_union,Muhammad Pur,1
-PUNJAB,western_union,Kot Mithan,3
-SINDH,western_union,Karachi South,1
-PUNJAB,western_union,Paigah,1
-SINDH,western_union,Tangwani,1
-BALOCHISTAN,western_union,Gujranwala,1
-BALOCHISTAN,western_union,Zhob,6
-PUNJAB,western_union,Choti Zareen,1
-PUNJAB,western_union,Attock,42
-SINDH,western_union,Kashmore,4
-PUNJAB,western_union,Rojhan,1
-SINDH,western_union,Kandhkot,5
-PUNJAB,western_union,Barthi,1
-BALOCHISTAN,western_union,Jaffarabad,1
-PUNJAB,western_union,Mehry Wala,1
-BALOCHISTAN,western_union,Killi Karballa,1
-PUNJAB,western_union,Dajal,2
-PUNJAB,western_union,Daajal,1
-PUNJAB,western_union,Haji Pur,1
-BALOCHISTAN,western_union,Ustta Muhammad,1
-PUNJAB,western_union,Rajan Pur,1
-PUNJAB,western_union,Ditrict Mianwali,1
-PUNJAB,western_union,Muhammadpur,1
-PUNJAB,western_union,Fazil Pur,2
-PUNJAB,western_union,Fazilpur,3
-PUNJAB,western_union,Gojra,19
-PUNJAB,western_union,Jampur,5
-PUNJAB,western_union,Moza Jampur,1
-SINDH,western_union,Umer Daho,1
-PUNJAB,western_union,Mana Ahmedani,1
-BALOCHISTAN,western_union,Pishin,4
-BALOCHISTAN,western_union,Pashin,2
-BALOCHISTAN,western_union,Larkana,1
-BALOCHISTAN,western_union,Dera Murad Jamali,1
-BALOCHISTAN,western_union,Sukkur,1
-BALOCHISTAN,western_union,Nasirabad,1
-ISLAMABADCAPITALT,western_union,Quetta,1
-KHYBERPAKHTUNKHWA,western_union,Mardan,77
-SINDH,western_union,Sadiqabad,1
-PUNJAB,western_union,Kharr Dg Khan,1
-BALOCHISTAN,western_union,Khan Bela,1
-BALUCHISTAN,western_union,Quetta,1
-SINDH,western_union,Qasimabad,2
-SINDH,western_union,Moro,5
-SINDH,western_union,Deh Manharo,1
-BALOCHISTAN,western_union,Uthal,1
-SINDH,western_union,Bhan Saeedabad,1
-SINDH,western_union,Uthal,1
-SINDH,western_union,Sehwan,1
-SINDH,western_union,Sehwan Sharif,1
-SINDH,western_union,P O 68 Miles,2
-SINDH,western_union,Daur,2
-SINDH,western_union,Distt  Nawabshah,1
-SINDH,western_union,Nawabshah,32
-BALOCHISTAN,western_union,Winder,1
-GILGITBALTISTAN,western_union,Hunza,4
-PUNJAB,western_union,Taxila,15
-KHYBERPAKHTUNKHWA,western_union,Upper Dir,3
-KHYBERPAKHTUNKHWA,western_union,Rahimabad,1
-SINDH,western_union,Qazi Ahmed,1
-SINDH,western_union,Shaheed Benazirabad,2
-SINDH,western_union,Deh Kazi Ahmed,2
-PUNJAB,western_union,Mianwali,27
-SINDH,western_union,Jam Sahib,1
-SINDH,western_union,Hyderabad,140
-SINDH,western_union,Sakrand,1
-BALOCHISTAN,western_union,Hub,3
-SINDH,western_union,Matiari,7
-BALOCHISTAN,western_union,Lasbela,1
-SINDH,western_union,Shahdadpur,5
-BALOCHISTAN,western_union,Hub Chowki,1
-SINDH,western_union,Sanghar,10
-SINDH,western_union,Karachi Central,2
-SINDH,western_union,North Karachi,1
-SINDH,western_union,Sindh,1
-SINDH,western_union,Manglawar,1
-SINDH,western_union,Nazimabad,1
-SINDH,western_union,Block 1 F B Area Karachi,1
-PUNJAB,western_union,Karachi,5
-SINDH,western_union,Liaquatpur,1
-SINDH,western_union,Mianwali,1
-SINDH,western_union,Rahim Yar Khan,1
-SINDH,western_union,Karachi City,1
-SINDH,western_union,Shadadpur,1
-SINDH,western_union,Kurkalli,1
-SINDH,western_union,Hala,3
-SINDH,western_union,Balakot Mansehra,1
-SINDH,western_union,Khipro,2
-SINDH,western_union,Tando Adam,8
-SINDH,western_union,Tandu Allahyar,1
-SINDH,western_union,Sekhat,2
-SINDH,western_union,Thatta,5
-SINDH,western_union,Petaro,1
-SINDH,western_union,Phulladiyoon,2
-SINDH,western_union,Khi,1
-SINDH,western_union,Umerkot,5
-SINDH,western_union,Kotri,3
-AZADJAMMUANDKASH,western_union,Mirpur,29
-SINDH,western_union,Nagarparkar,1
-SINDH,western_union,Jamshoro,4
-SINDH,western_union,Nasarpur,1
-SINDH,western_union,Sialkot,1
-PUNJAB,western_union,Mouza Gaddai Shumal,2
-PUNJAB,western_union,Lahore South,2
-SINDH,western_union,Mohra Jabal,1
-SINDH,western_union,Mir Pur Khas,2
-SINDH,western_union,Usman Shah Huri,1
-SINDH,western_union,Tando Jam,3
-SINDH,western_union,Tando Allah,1
-SINDH,western_union,Tando Allah Yar,2
-SINDH,western_union,Tando Allahyar,3
-SINDH,western_union,Peshawar,1
-SINDH,western_union,Tando Allah Yaar,1
-SINDH,western_union,Digri,3
-SINDH,western_union,Tandu Muhammad,1
-SINDH,western_union,Tando Muhammad Khan,4
-SINDH,western_union,Kunri,4
-SINDH,western_union,Kunri  Hyderabad,1
-SINDH,western_union,Kot Ghulam Muhammad,1
-SINDH,western_union,Jhudo,1
-SINDH,western_union,Jhuddo,1
-SINDH,western_union,Mirpur Bathoro,1
-SINDH,western_union,Bulri Shah Kaarim,2
-SINDH,western_union,Tando Ghulam Ali,2
-SINDH,western_union,Umarkot,1
-SINDH,western_union,Talhar,1
-SINDH,western_union,Shaheed Fazil Rahu  Golarchi,1
-SINDH,western_union,Naukot,2
-SINDH,western_union,Tharparkar,1
-SINDH,western_union,Mithi,2
-PUNJAB,western_union,Khambi Khanpur,1
-PUNJAB,western_union,Sarai Alamgir,5
-PUNJAB,western_union,Kharian,37
-PUNJAB,western_union,Sarai Almgir,1
-PUNJAB,western_union,Sarai I Alamgir,1
-SINDH,western_union,Quaidabad,1
-GILGITBALTISTAN,western_union,Khaplu,2
-GILGITBALTISTAN,western_union,Skardu,11
-AZADJAMMUANDKASH,western_union,Skardu,2
-KHYBERPAKHTUNKHWA,western_union,Skardu,1
-PUNJAB,western_union,Bhahawal Nagar,1
-PUNJAB,western_union,Bhawalnagar,1
-PUNJAB,western_union,Distt  Bahawalnagar,1
-PUNJAB,western_union,Mandi Faizabad,3
-GILGITBALTISTAN,western_union,Shigar,1
-PUNJAB,western_union,Chishtian Bahawalnagar,1
-GILGITBALTISTAN,western_union,Gilgit,18
-PUNJAB,western_union,Mandi Bahauddin,47
-KHYBERPAKHTUNKHWA,western_union,Batkhela,9
-PUNJAB,western_union,Dunga Bunga,1
-PUNJAB,western_union,Chonawala,1
-PUNJAB,western_union,Dahrannwala,1
-PUNJAB,western_union,Dahranwala,1
-PUNJAB,western_union,Bahwalnagar,2
-PUNJAB,western_union,Dharanwala,1
-PUNJAB,western_union,Haroonabad,11
-PUNJAB,western_union,Fakirwali,1
-PUNJAB,western_union,Faqir Wali,3
-PUNJAB,western_union,Faqirwali,1
-PUNJAB,western_union,Fortabbas,2
-PUNJAB,western_union,Khichiwala,1
-PUNJAB,western_union,Fort Abbas,3
-KHYBERPAKHTUNKHWA,western_union,Booni,1
-GILGITBALTISTAN,western_union,Gahkuch,1
-KHYBERPAKHTUNKHWA,western_union,Warijoon,1
-KHYBERPAKHTUNKHWA,western_union,Gilgit,1
-GILGITBALTISTAN,western_union,Gilgit Jutial,1
-GILGITBALTISTAN,western_union,Abbottabad,2
-PUNJAB,western_union,Karianwala,3
-GILGITBALTISTAN,western_union,Hunza Valley,1
-GILGITBALTISTAN,western_union,Ali Abad,1
-KHYBERPAKHTUNKHWA,western_union,Hunza Ali Abad,1
-PUNJAB,western_union,Thingi,1
-PUNJAB,western_union,Adda Pipli,1
-PUNJAB,western_union,Police Chowki Chhab,1
-PUNJAB,western_union,Mian Channu,13
-PUNJAB,western_union,Adda Pakhi More,1
-KHYBERPAKHTUNKHWA,western_union,Sadda,2
-BALOCHISTAN,western_union,Naushki,2
-GILGITBALTISTAN,western_union,Jaglot,1
-PUNJAB,western_union,Vijhyyan Wala,1
-PUNJAB,western_union,Faiz Pur Khurad,1
-PUNJAB,western_union,Machianwal,1
-PUNJAB,western_union,Dallan Banglow,1
-PUNJAB,western_union,Chak No 533 Eb,1
-PUNJAB,western_union,Gagoo Mandi,1
-PUNJAB,western_union,Minchanabad,1
-PUNJAB,western_union,Bahawal Nagar,2
-KHYBERPAKHTUNKHWA,western_union,Bahawalpur,1
-KHYBERPAKHTUNKHWA,western_union,Buner,6
-KHYBERPAKHTUNKHWA,western_union,Dir,1
-PUNJAB,western_union,Chak No 331 Eb,1
-PUNJAB,western_union,Wah,31
-KHYBERPAKHTOONKHAWA,western_union,Nowshera,1
-PUNJAB,western_union,Kassowal,2
-PUNJAB,western_union,Abdul Hakim,4
-KHYBERPAKHTUNKHWA,western_union,Thall,2
-PUNJAB,western_union,Qaboola,3
-PUNJAB,western_union,Gaggoo,4
-PUNJAB,western_union,Gaggo Mandi,1
-GILGITBALTISTAN,western_union,Astore,1
-PUNJAB,western_union,Main Channu,1
-PUNJAB,western_union,Mandi Sadiq Ganj,1
-PUNJAB,western_union,Minchinabad,2
-PUNJAB,western_union,Pakpattan,12
-KHYBERPAKHTUNKHWA,western_union,Tajori,1
-PUNJAB,western_union,Mian Chnnu,1
-KHYBERPAKHTUNKHWA,western_union,Khar Bajour,1
-KHYBERPAKHTUNKHWA,western_union,Bajur,1
-KHYBERPAKHTUNKHWA,western_union,Inayat Killi,1
-KHYBERPAKHTUNKHWA,western_union,Bajaur,2
-PUNJAB,western_union,Kot Islam,1
-KHYBERPAKHTUNKHWA,western_union,Timergara,25
-PUNJAB,western_union,Adda Kameer,3
-PUNJAB,western_union,Bangla Okanwala,1
-PUNJAB,western_union,Tulamba,3
-SINDH,western_union,Ali Wahan,1
-PUNJAB,western_union,Mian Chunnu,1
-PUNJAB,western_union,Puran Thana,1
-PUNJAB,western_union,Arifwala,14
-PUNJAB,western_union,Khanapul,1
-PUNJAB,western_union,Rang Shah,1
-PUNJAB,western_union,Iqbal Nagar,1
-KHYBERPAKHTUNKHWA,western_union,D J  Kombar,1
-KHYBERPAKHTUNKHWA,western_union,Charsadda,15
-GILGITBALTISTAN,western_union,Chilas,1
-KHYBERPAKHTUNKHWA,western_union,Doaba,2
-GILGITBALTISTAN,western_union,Chillas,1
-KHYBERPAKHTUNKHWA,western_union,Temergara,1
-KHYBERPAKHTUNKHWA,western_union,Lakki Marwat,4
-PUNJAB,western_union,Toba Tik Singh,1
-KHYBERPAKHTUNKHWA,western_union,Warhi,1
-KHYBERPAKHTUNKHWA,western_union,Timergarah,1
-KHYBERPAKHTUNKHWA,western_union,Tomergara,1
-PUNJAB,western_union,Pak Pattan,5
-KHYBERPAKHTUNKHWA,western_union,Domail,1
-KHYBERPAKHTUNKHWA,western_union,Khal,1
-PUNJAB,western_union,Adda Farid Nagar,1
-PUNJAB,western_union,Harrappa,1
-KHYBERPAKHTUNKHWA,western_union,Dassu,2
-KHYBERPAKHTUNKHWA,western_union,Ghalanai,1
-KHYBERPAKHTUNKHWA,western_union,Talash,1
-KHYBERPAKHTUNKHWA,western_union,Gwalerai,1
-KHYBERPAKHTUNKHWA,western_union,Madyan,1
-PUNJAB,western_union,Checha Watni,1
-PUNJAB,western_union,Chak No 120 9 L,1
-PUNJAB,western_union,Pakpatan,2
-PUNJAB,western_union,Shorkot,7
-KHYBERPAKHTUNKHWA,western_union,Sarai Naurang,1
-KHYBERPAKHTUNKHWA,western_union,Serai Naurang,1
-PUNJAB,western_union,Kot Momin,3
-PUNJAB,western_union,Adda Khoi,1
-KHYBERPAKHTUNKHWA,western_union,Fatehpur  Swat,1
-PUNJAB,western_union,Shorkot City,2
-ISLAMABADCAPITALT,western_union,Dasu,2
-PUNJAB,western_union,Dad Fatiana,1
-PUNJAB,western_union,Haveli Lakha,2
-PUNJAB,western_union,Hujra Shah Muqeem,3
-PUNJAB,western_union,Kamalia,11
-PUNJAB,western_union,Adda Noorpur,1
-PUNJAB,western_union,Haveli Lakkha,1
-PUNJAB,western_union,Chak No 330 Gb Khikha,1
-KHYBERPAKHTUNKHWA,western_union,Matta,4
-PUNJAB,western_union,Kamoki,6
-PUNJAB,western_union,Haverli Lakha,1
-PUNJAB,western_union,Haveli,1
-PUNJAB,western_union,Phool Nagar,5
-KHYBERPAKHTUNKHWA,western_union,Khwaza Khela,1
-KHYBERPAKHTUNKHWA,western_union,Hangu,5
-KHYBERPAKHTUNKHWA,western_union,Chitral,2
-PUNJAB,western_union,Pir Mahal,6
-PUNJAB,western_union,Matta,1
-PUNJAB,western_union,Jhakkar,1
-PUNJAB,western_union,Adda Gondal,1
-PUNJAB,western_union,Harappa,2
-PUNJAB,western_union,Harrapa,1
-PUNJAB,western_union,Toba Take Singh,1
-KHYBERPAKHTUNKHWA,western_union,Khawaza Khela,1
-PUNJAB,western_union,Pirmahal,3
-PUNJAB,western_union,Toba Tek Sing,2
-KHYBERPAKHTUNKHWA,western_union,Zarakhela,1
-KHYBERPAKHTUNKHWA,western_union,Chakdara,2
-KHYBERPAKHTUNKHWA,western_union,Karak,5
-KHYBERPAKHTUNKHWA,western_union,Ningolai,1
-KHYBERPAKHTUNKHWA,western_union,Batkelha,1
-KHYBERPAKHTUNKHWA,western_union,Shangla,2
-KHYBERPAKHTUNKHWA,western_union,Shahkas Wazir Dand,2
-KHYBERPAKHTUNKHWA,western_union,Shabqadar,3
-KHYBERPAKHTUNKHWA,western_union,Shabaqadar,1
-PUNJAB,western_union,Alipur Chatha,2
-KHYBERPAKHTUNKHWA,western_union,Kanju,1
-PUNJAB,western_union,Ghotki,1
-KHYBERPAKHTUNKHWA,western_union,Kabal,2
-KHYBERPAKHTUNKHWA,western_union,Jamrud,1
-KHYBERPAKHTUNKHWA,western_union,Tangi,3
-KHYBERPAKHTUNKHWA,western_union,Charbagh,2
-KHYBERPAKHTUNKHWA,western_union,Khyber Agency (rua),1
-KHYBERPAKHTUNKHWA,western_union,Dargai,4
-KHYBERPAKHTUNKHWA,western_union,Chasadda,1
-PUNJAB,western_union,Baseer Pur,1
-PUNJAB,western_union,Basirpur Okara,1
-KHYBERPAKHTUNKHWA,western_union,Abbotabad,11
-KHYBERPAKHTUNKHWA,western_union,Alpurai,2
-KHYBERPAKHTUNKHWA,western_union,Alpuri,1
-PUNJAB,western_union,Moza Chokin Jampur,1
-KHYBERPAKHTUNKHWA,western_union,Mingora Swat,1
-KHYBERPAKHTUNKHWA,western_union,Mingora),1
-KHYBERPAKHTUNKHWA,western_union,Sawat,1
+KP,western_union,Abbottabad,56
+KP,western_union,Peshawar,244
+KP,western_union,Kpk,3
+KP,western_union,Haripur,47
+PB,western_union,Sheikupura,2
+KP,western_union,Dara Adam Khel,3
+SD,western_union,Tando Alla Hyar,2
+KP,western_union,Nowshera,39
+PB,western_union,Shujaabad,2
+PB,western_union,Shujabad,4
+SD,western_union,Pano Aqil,2
+SD,western_union,Waggan,2
+PB,western_union,Mankera,1
+PB,western_union,Jalal Pur Pirwala,2
+SD,western_union,Khairpur Mirs,1
+SD,western_union,Khairpurmirs,2
+SD,western_union,Khairpur,7
+PB,western_union,Gudpur,1
+PB,western_union,Liaqaut Pur,1
+SD,western_union,Shikarpur,23
+SD,western_union,Qamber Shahdadkot,1
+SD,western_union,Wagan Kambar,1
+PB,western_union,Liaqatpur,3
+PB,western_union,Liaquat Pur,1
+PB,western_union,Liaquatpur,5
+PB,western_union,Muzaffar Garh,6
+PB,western_union,Uch  Sharif,1
+PB,western_union,Sarishta Thall,1
+PB,western_union,Uch Sharif,8
+PB,western_union,Jaman Shah,1
+PB,western_union,Liaqat Pur,1
+PB,western_union,R.y.k,1
+PB,western_union,Kot Sultan,1
+SD,western_union,Pir Jo Goth,3
+PB,western_union,Feroza,3
+PB,western_union,Khangarh,1
+PB,western_union,Khanpur  R Y  Khan,3
+PB,western_union,Phar Pur,1
+PB,western_union,Bunglow Manthar,1
+PB,western_union,Allahabad,4
+PB,western_union,Khan Pur,2
+PB,western_union,Zahir Pir,3
+BA,western_union,Noshki,1
+PB,western_union,Rohillanwali,3
+SD,western_union,Rohri,2
+PB,western_union,Kot Addu,6
+PB,western_union,Muzaffargah,1
+PB,western_union,Dera Din Pannah,1
+PB,western_union,Bhawalpur,1
+PB,western_union,Rahim Yar Khan-imd,1
+PB,western_union,Khan Bela,1
+PB,western_union,Ali Pur,2
+PB,western_union,Gujrat,181
+PB,western_union,Muzafar Garh,1
+PB,western_union,Mouza Sanawan,1
+PB,western_union,Sanawan,1
+PB,western_union,Tibbi,1
+PB,western_union,Tibbi Qaisrani,1
+PB,western_union,D.g.khan,2
+PB,western_union,Adda Janpur,1
+PB,western_union,Alipur,2
+SD,western_union,Mero Khan,1
+PB,western_union,Kot Samaba,1
+PB,western_union,Kotsamaba,1
+PB,western_union,Tranda Sawaye Khan,1
+SD,western_union,Sukkar,2
+PB,western_union,Kotaddu,1
+PB,western_union,Kot Addu Muzaffargarh,1
+PB,western_union,Tehsil Khanpur Distt  Rahimyar,1
+PB,western_union,Sadiqabad,30
+PB,western_union,Qasba Gujrat,3
+PB,western_union,Parco,1
+PB,western_union,Seetpur,1
+PB,western_union,Rahimabad,1
+PB,western_union,Vehova,1
+PB,western_union,Shah Jamal,1
+PB,western_union,Sadiq Abad,2
+SD,western_union,Shahdadkot,6
+SD,western_union,Shahdad Kot,3
+BA,western_union,Chaman,6
+SD,western_union,Pano Akil,3
+SD,western_union,Pannu Aqil,1
+PB,western_union,Fateh Pur Kamal,1
+PB,western_union,Fatehpur Kamal,1
+SD,western_union,Daherki,1
+SD,western_union,Khanpur Mehar,1
+SD,western_union,Hallani,2
+SD,western_union,Mirpur Mathelo,4
+PB,western_union,Sanjar Pur,1
+PB,western_union,Sanjarpur,1
+SD,western_union,Rato Dero,1
+PB,western_union,Sardar Garh,1
+PB,western_union,Zahir Peer,1
+PB,western_union,Jatoi,3
+PB,western_union,Mirpur Mathelo,1
+PB,western_union,Moray,1
+PB,western_union,Tounsa Sharif,1
+PB,western_union,Dera Ghazi Khan,27
+PB,western_union,Taunsa Sharif,4
+PB,western_union,Adda Sheikh Wahan,1
+PB,western_union,Muzaffarabad,1
+SD,western_union,Ghotki,9
+SD,western_union,Deharki,1
+PB,western_union,Dg Khan,2
+PB,western_union,Chowk Savetra,1
+PB,western_union,Shadan Lund,1
+KP,western_union,Mingora,41
+SD,western_union,Rustam,1
+PB,western_union,Taunsa,1
+PB,western_union,Shah Saddar Din,1
+PB,western_union,Rawalpindi,366
+PB,western_union,Rukanpur,1
+SD,western_union,Garhi Yasin,2
+PB,western_union,Jhook Utra,1
+PB,western_union,D. G. Khan,1
+PB,western_union,Dgkhan,1
+PB,western_union,Kot Chutta,3
+PB,western_union,Kot Chutta No  3,1
+PB,western_union,Muhammad Pur,1
+PB,western_union,Kot Mithan,3
+SD,western_union,Karachi South,1
+PB,western_union,Paigah,1
+SD,western_union,Tangwani,1
+BA,western_union,Gujranwala,1
+BA,western_union,Zhob,6
+PB,western_union,Choti Zareen,1
+PB,western_union,Attock,42
+SD,western_union,Kashmore,4
+PB,western_union,Rojhan,1
+SD,western_union,Kandhkot,5
+PB,western_union,Barthi,1
+BA,western_union,Jaffarabad,1
+PB,western_union,Mehry Wala,1
+BA,western_union,Killi Karballa,1
+PB,western_union,Dajal,2
+PB,western_union,Daajal,1
+PB,western_union,Haji Pur,1
+BA,western_union,Ustta Muhammad,1
+PB,western_union,Rajan Pur,1
+PB,western_union,Ditrict Mianwali,1
+PB,western_union,Muhammadpur,1
+PB,western_union,Fazil Pur,2
+PB,western_union,Fazilpur,3
+PB,western_union,Gojra,19
+PB,western_union,Jampur,5
+PB,western_union,Moza Jampur,1
+SD,western_union,Umer Daho,1
+PB,western_union,Mana Ahmedani,1
+BA,western_union,Pishin,4
+BA,western_union,Pashin,2
+BA,western_union,Larkana,1
+BA,western_union,Dera Murad Jamali,1
+BA,western_union,Sukkur,1
+BA,western_union,Nasirabad,1
+IS,western_union,Quetta,1
+KP,western_union,Mardan,78
+SD,western_union,Sadiqabad,1
+PB,western_union,Kharr Dg Khan,1
+BA,western_union,Khan Bela,1
+SD,western_union,Qasimabad,2
+SD,western_union,Moro,5
+SD,western_union,Deh Manharo,1
+BA,western_union,Uthal,1
+SD,western_union,Bhan Saeedabad,1
+SD,western_union,Uthal,1
+SD,western_union,Sehwan,1
+SD,western_union,Sehwan Sharif,1
+SD,western_union,P O 68 Miles,2
+SD,western_union,Daur,2
+SD,western_union,Distt  Nawabshah,1
+SD,western_union,Nawabshah,32
+BA,western_union,Winder,1
+GB,western_union,Hunza,4
+PB,western_union,Taxila,15
+KP,western_union,Upper Dir,3
+KP,western_union,Rahimabad,1
+SD,western_union,Qazi Ahmed,1
+SD,western_union,Shaheed Benazirabad,2
+SD,western_union,Deh Kazi Ahmed,2
+PB,western_union,Mianwali,27
+SD,western_union,Jam Sahib,1
+SD,western_union,Hyderabad,140
+SD,western_union,Sakrand,1
+BA,western_union,Hub,3
+SD,western_union,Matiari,7
+BA,western_union,Lasbela,1
+SD,western_union,Shahdadpur,5
+BA,western_union,Hub Chowki,1
+SD,western_union,Sanghar,10
+SD,western_union,Karachi Central,2
+SD,western_union,North Karachi,1
+SD,western_union,Sindh,1
+SD,western_union,Manglawar,1
+SD,western_union,Nazimabad,1
+SD,western_union,Block 1 F B Area Karachi,1
+PB,western_union,Karachi,5
+SD,western_union,Liaquatpur,1
+SD,western_union,Mianwali,1
+SD,western_union,Rahim Yar Khan,1
+SD,western_union,Karachi City,1
+SD,western_union,Shadadpur,1
+SD,western_union,Kurkalli,1
+SD,western_union,Hala,3
+SD,western_union,Balakot Mansehra,1
+SD,western_union,Khipro,2
+SD,western_union,Tando Adam,8
+SD,western_union,Tandu Allahyar,1
+SD,western_union,Sekhat,2
+SD,western_union,Thatta,5
+SD,western_union,Petaro,1
+SD,western_union,Phulladiyoon,2
+SD,western_union,Khi,1
+SD,western_union,Umerkot,5
+SD,western_union,Kotri,3
+JK,western_union,Mirpur,41
+SD,western_union,Nagarparkar,1
+SD,western_union,Jamshoro,4
+SD,western_union,Nasarpur,1
+SD,western_union,Sialkot,1
+PB,western_union,Mouza Gaddai Shumal,2
+PB,western_union,Lahore South,2
+SD,western_union,Mohra Jabal,1
+SD,western_union,Mir Pur Khas,2
+SD,western_union,Usman Shah Huri,1
+SD,western_union,Tando Jam,3
+SD,western_union,Tando Allah,1
+SD,western_union,Tando Allah Yar,2
+SD,western_union,Tando Allahyar,3
+SD,western_union,Peshawar,1
+SD,western_union,Tando Allah Yaar,1
+SD,western_union,Digri,3
+SD,western_union,Tandu Muhammad,1
+SD,western_union,Tando Muhammad Khan,4
+SD,western_union,Kunri,4
+SD,western_union,Kunri  Hyderabad,1
+SD,western_union,Kot Ghulam Muhammad,1
+SD,western_union,Jhudo,1
+SD,western_union,Jhuddo,1
+SD,western_union,Mirpur Bathoro,1
+SD,western_union,Bulri Shah Kaarim,2
+SD,western_union,Tando Ghulam Ali,2
+SD,western_union,Umarkot,1
+SD,western_union,Talhar,1
+SD,western_union,Shaheed Fazil Rahu  Golarchi,1
+SD,western_union,Naukot,2
+SD,western_union,Tharparkar,1
+SD,western_union,Mithi,2
+PB,western_union,Khambi Khanpur,1
+PB,western_union,Sarai Alamgir,5
+PB,western_union,Kharian,37
+PB,western_union,Sarai Almgir,1
+PB,western_union,Sarai I Alamgir,1
+SD,western_union,Quaidabad,1
+GB,western_union,Khaplu,2
+GB,western_union,Skardu,11
+JK,western_union,Skardu,2
+KP,western_union,Skardu,1
+PB,western_union,Bhahawal Nagar,1
+PB,western_union,Bhawalnagar,1
+PB,western_union,Distt  Bahawalnagar,1
+PB,western_union,Mandi Faizabad,3
+GB,western_union,Shigar,1
+PB,western_union,Chishtian Bahawalnagar,1
+GB,western_union,Gilgit,18
+PB,western_union,Mandi Bahauddin,47
+KP,western_union,Batkhela,9
+PB,western_union,Dunga Bunga,1
+PB,western_union,Chonawala,1
+PB,western_union,Dahrannwala,1
+PB,western_union,Dahranwala,1
+PB,western_union,Bahwalnagar,2
+PB,western_union,Dharanwala,1
+PB,western_union,Haroonabad,11
+PB,western_union,Fakirwali,1
+PB,western_union,Faqir Wali,3
+PB,western_union,Faqirwali,1
+PB,western_union,Fortabbas,2
+PB,western_union,Khichiwala,1
+PB,western_union,Fort Abbas,3
+KP,western_union,Booni,1
+GB,western_union,Gahkuch,1
+KP,western_union,Warijoon,1
+KP,western_union,Gilgit,1
+GB,western_union,Gilgit Jutial,1
+GB,western_union,Abbottabad,2
+PB,western_union,Karianwala,3
+GB,western_union,Hunza Valley,1
+GB,western_union,Ali Abad,1
+KP,western_union,Hunza Ali Abad,1
+PB,western_union,Thingi,1
+PB,western_union,Adda Pipli,1
+PB,western_union,Police Chowki Chhab,1
+PB,western_union,Mian Channu,13
+PB,western_union,Adda Pakhi More,1
+KP,western_union,Sadda,2
+BA,western_union,Naushki,2
+GB,western_union,Jaglot,1
+PB,western_union,Vijhyyan Wala,1
+PB,western_union,Faiz Pur Khurad,1
+PB,western_union,Machianwal,1
+PB,western_union,Dallan Banglow,1
+PB,western_union,Chak No 533 Eb,1
+PB,western_union,Gagoo Mandi,1
+PB,western_union,Minchanabad,1
+PB,western_union,Bahawal Nagar,2
+KP,western_union,Bahawalpur,1
+KP,western_union,Buner,6
+KP,western_union,Dir,1
+PB,western_union,Chak No 331 Eb,1
+PB,western_union,Wah,31
+PB,western_union,Kassowal,2
+PB,western_union,Abdul Hakim,4
+KP,western_union,Thall,2
+PB,western_union,Qaboola,3
+PB,western_union,Gaggoo,4
+PB,western_union,Gaggo Mandi,1
+GB,western_union,Astore,1
+PB,western_union,Main Channu,1
+PB,western_union,Mandi Sadiq Ganj,1
+PB,western_union,Minchinabad,2
+PB,western_union,Pakpattan,12
+KP,western_union,Tajori,1
+PB,western_union,Mian Chnnu,1
+KP,western_union,Khar Bajour,1
+KP,western_union,Bajur,1
+KP,western_union,Inayat Killi,1
+KP,western_union,Bajaur,2
+PB,western_union,Kot Islam,1
+KP,western_union,Timergara,25
+PB,western_union,Adda Kameer,3
+PB,western_union,Bangla Okanwala,1
+PB,western_union,Tulamba,3
+SD,western_union,Ali Wahan,1
+PB,western_union,Mian Chunnu,1
+PB,western_union,Puran Thana,1
+PB,western_union,Arifwala,14
+PB,western_union,Khanapul,1
+PB,western_union,Rang Shah,1
+PB,western_union,Iqbal Nagar,1
+KP,western_union,D J  Kombar,1
+KP,western_union,Charsadda,15
+GB,western_union,Chilas,1
+KP,western_union,Doaba,2
+GB,western_union,Chillas,1
+KP,western_union,Temergara,1
+KP,western_union,Lakki Marwat,4
+PB,western_union,Toba Tik Singh,1
+KP,western_union,Warhi,1
+KP,western_union,Timergarah,1
+KP,western_union,Tomergara,1
+PB,western_union,Pak Pattan,5
+KP,western_union,Domail,1
+KP,western_union,Khal,1
+PB,western_union,Adda Farid Nagar,1
+PB,western_union,Harrappa,1
+KP,western_union,Dassu,2
+KP,western_union,Ghalanai,1
+KP,western_union,Talash,1
+KP,western_union,Gwalerai,1
+KP,western_union,Madyan,1
+PB,western_union,Checha Watni,1
+PB,western_union,Chak No 120 9 L,1
+PB,western_union,Pakpatan,2
+PB,western_union,Shorkot,7
+KP,western_union,Sarai Naurang,1
+KP,western_union,Serai Naurang,1
+PB,western_union,Kot Momin,3
+PB,western_union,Adda Khoi,1
+KP,western_union,Fatehpur  Swat,1
+PB,western_union,Shorkot City,2
+IS,western_union,Dasu,2
+PB,western_union,Dad Fatiana,1
+PB,western_union,Haveli Lakha,2
+PB,western_union,Hujra Shah Muqeem,3
+PB,western_union,Kamalia,11
+PB,western_union,Adda Noorpur,1
+PB,western_union,Haveli Lakkha,1
+PB,western_union,Chak No 330 Gb Khikha,1
+KP,western_union,Matta,4
+PB,western_union,Kamoki,6
+PB,western_union,Haverli Lakha,1
+PB,western_union,Haveli,1
+PB,western_union,Phool Nagar,5
+KP,western_union,Khwaza Khela,1
+KP,western_union,Hangu,5
+KP,western_union,Chitral,2
+PB,western_union,Pir Mahal,6
+PB,western_union,Matta,1
+PB,western_union,Jhakkar,1
+PB,western_union,Adda Gondal,1
+PB,western_union,Harappa,2
+PB,western_union,Harrapa,1
+PB,western_union,Toba Take Singh,1
+KP,western_union,Khawaza Khela,1
+PB,western_union,Pirmahal,3
+PB,western_union,Toba Tek Sing,2
+KP,western_union,Zarakhela,1
+KP,western_union,Chakdara,2
+KP,western_union,Karak,5
+KP,western_union,Ningolai,1
+KP,western_union,Batkelha,1
+KP,western_union,Shangla,2
+KP,western_union,Shahkas Wazir Dand,2
+KP,western_union,Shabqadar,3
+KP,western_union,Shabaqadar,1
+PB,western_union,Alipur Chatha,2
+KP,western_union,Kanju,1
+PB,western_union,Ghotki,1
+KP,western_union,Kabal,2
+KP,western_union,Jamrud,1
+KP,western_union,Tangi,3
+KP,western_union,Charbagh,2
+KP,western_union,Khyber Agency (rua),1
+KP,western_union,Dargai,4
+KP,western_union,Chasadda,1
+PB,western_union,Baseer Pur,1
+PB,western_union,Basirpur Okara,1
+KP,western_union,Abbotabad,11
+KP,western_union,Alpurai,2
+KP,western_union,Alpuri,1
+PB,western_union,Moza Chokin Jampur,1
+KP,western_union,Mingora Swat,1
+KP,western_union,Mingora),1
+KP,western_union,Sawat,1
 FATA,western_union,Mingora,1
-KHYBERPAKHTUNKHWA,western_union,Karak City,1
-KHYBERPAKHTUNKHWA,western_union,Hayatabad,1
-PUNJAB,western_union,Sahiwal-imd,1
-PUNJAB,western_union,Jauharabad,21
-PUNJAB,western_union,Rajana Chowk,2
-PUNJAB,western_union,Chak 89 6 R,2
-PUNJAB,western_union,Rajana,1
-KHYBERPAKHTUNKHWA,western_union,Saidu Sharif,3
-PUNJAB,western_union,Sahiwal.,1
-PUNJAB,western_union,Notak,1
-PUNJAB,western_union,Rajana Town,1
-KHYBERPAKHTUNKHWA,western_union,Barikot,3
-KHYBERPAKHTUNKHWA,western_union,Kabul River,1
-AZADKASHMIR,western_union,Muzaffarabad,2
-KHYBERPAKHTUNKHWA,western_union,Sakhakot,2
+KP,western_union,Karak City,1
+KP,western_union,Hayatabad,1
+PB,western_union,Sahiwal-imd,1
+PB,western_union,Jauharabad,21
+PB,western_union,Rajana Chowk,2
+PB,western_union,Chak 89 6 R,2
+PB,western_union,Rajana,1
+KP,western_union,Saidu Sharif,3
+PB,western_union,Sahiwal.,1
+PB,western_union,Notak,1
+PB,western_union,Rajana Town,1
+KP,western_union,Barikot,3
+KP,western_union,Kabul River,1
+JK,western_union,Muzaffarabad,43
+KP,western_union,Sakhakot,2
 KPK,western_union,Khyber Pakhtunkhwa,1
-PUNJAB,western_union,Kaloor Kot,1
-PUNJAB,western_union,Kallur Kot,1
-KHYBERPAKHTUNKHWA,western_union,Karora,2
-KHYBERPAKHTUNKHWA,western_union,Sahahkot,1
-PUNJAB,western_union,Besham Bazar,2
-PUNJAB,western_union,Kalur Kot,1
-PUNJAB,western_union,Kalurkot,1
-KHYBERPAKHTUNKHWA,western_union,Besham,1
-PUNJAB,western_union,Dullewala,1
-KHYBERPAKHTUNKHWA,western_union,Bisham,2
-KHYBERPAKHTUNKHWA,western_union,Peshawer,2
-KHYBERPAKHTUNKHWA,western_union,Banda Daud Shah,1
-KHYBERPAKHTUNKHWA,western_union,Khyber District,1
-KHYBERPAKHTUNKHWA,western_union,Bara,2
-KHYBERPAKHTUNKHWA,western_union,Shergarh,3
-PUNJAB,western_union,Mandi Ahmad Abad,1
-PUNJAB,western_union,Dulleywala,1
-PUNJAB,western_union,Gharah More,1
-KHYBERPAKHTUNKHWA,western_union,Khyber Pakhtunkhwa,1
-PUNJAB,western_union,Athara Hazari,1
-PUNJAB,western_union,Jhung,1
-PUNJAB,western_union,Rodu Sultan,1
-KHYBERPAKHTUNKHWA,western_union,Peshawar West,1
-PUNJAB,western_union,Depalpur,8
-PUNJAB,western_union,Qilla Harichand,2
-PUNJAB,western_union,Depalur,1
-KHYBERPAKHTUNKHWA,western_union,Peshawar East,3
-KHYBERPAKHTUNKHWA,western_union,Khar,1
-PUNJAB,western_union,Chak No  509 Gb,1
-KHYBERPAKHTUNKHWA,western_union,Peshawar Imd,1
-PUNJAB,western_union,Phalia,11
-PUNJAB,western_union,T T Singh,5
-KHYBERPAKHTUNKHWA,western_union,Pacha Killi,1
-PUNJAB,western_union,Malloana,1
-PUNJAB,western_union,Muridwala,2
-KHYBERPAKHTUNKHWA,western_union,Lund Khawar,1
-PUNJAB,western_union,Adda Gamber,1
-KHYBERPAKHTUNKHWA,western_union,Charsadah,1
-PUNJAB,western_union,Piplan,4
-KHYBERPAKHTUNKHWA,western_union,Alloch,2
-KHYBERPAKHTUNKHWA,western_union,Kurram,1
-KHYBERPAKHTUNKHWA,western_union,Takht Bhaye,1
-PUNJAB,western_union,Kanganpur,1
-PUNJAB,western_union,Depal Pur,1
-KHYBERPAKHTUNKHWA,western_union,Isakhel,1
-KHYBERPAKHTUNKHWA,western_union,Yaka Ghund,1
-KHYBERPAKHTUNKHWA,western_union,Katlong,1
-KHYBERPAKHTUNKHWA,western_union,Katlang,2
-PUNJAB,western_union,Mauroosipur Uggi,1
-KHYBERPAKHTUNKHWA,western_union,Nissatta,1
-KHYBERPAKHTUNKHWA,western_union,Shahbaz Khel,1
-KHYBERPAKHTUNKHWA,western_union,Katalang,1
-KHYBERPAKHTUNKHWA,western_union,Mattani,1
-AZADJAMMUANDKASH,western_union,Poonch,1
-KHYBERPAKHTUNKHWA,western_union,Sardar Killi,1
-KHYBERPAKHTUNKHWA,western_union,Lahore,3
-PUNJAB,western_union,Sham Kot,1
-PUNJAB,western_union,Khiddarwala,1
-PUNJAB,western_union,Kanjwani,2
-PUNJAB,western_union,Moza Bagh,1
-PUNJAB,western_union,Khiderwala,1
-PUNJAB,western_union,Janiwala,1
-PUNJAB,western_union,Karmanwala,1
-KHYBERPAKHTUNKHWA,western_union,D.i Khan,1
-PUNJAB,western_union,Kamar Mushani,1
-KHYBERPAKHTUNKHWA,western_union,Martung,1
-PUNJAB,western_union,Kamar Mashani,1
-KHYBERPAKHTUNKHWA,western_union,Nowshehra,4
-KHYBERPAKHTUNKHWA,western_union,Pabbi,3
-PUNJAB,western_union,Shergarh,1
-PUNJAB,western_union,Sawal Dher,1
-KHYBERPAKHTUNKHWA,western_union,Pabhi,1
-PUNJAB,western_union,Chashma,1
-PUNJAB,western_union,Chashma Barrage,1
-PUNJAB,western_union,Chak Rehmay Shah,1
-PUNJAB,western_union,Azanipur,1
-KHYBERPAKHTUNKHWA,western_union,Mardan-imd,1
-PUNJAB,western_union,Ellahabad,3
-PUNJAB,western_union,Gojra Road Jhang,1
-PUNJAB,western_union,Renala Khurd,5
-KHYBERPAKHTUNKHWA,western_union,Dagar Po,1
-KHYBERPAKHTUNKHWA,western_union,Daggar,2
-PUNJAB,western_union,Chak Jamal,2
-KHYBERPAKHTUNKHWA,western_union,Bagh Haram,1
-PUNJAB,western_union,Chiniot,14
-KHYBERPAKHTUNKHWA,western_union,Sawabi,1
-KHYBERPAKHTUNKHWA,western_union,Par Hoti,1
-PUNJAB,western_union,Wah Cantt,2
-KHYBERPAKHTUNKHWA,western_union,Rustam,1
-KHYBERPAKHTUNKHWA,western_union,Sowari,1
-KHYBERPAKHTUNKHWA,western_union,Bunner,1
-KHYBERPAKHTUNKHWA,western_union,Bala Garhi,1
-KHYBERPAKHTUNKHWA,western_union,Mayar,1
-PUNJAB,western_union,Adda Chak No 430 Jb,1
-KHYBERPAKHTUNKHWA,western_union,Battagram,5
-KHYBERPAKHTUNKHWA,western_union,Rashakai,1
-PUNJAB,western_union,Harnoli,1
-KHYBERPAKHTUNKHWA,western_union,Batagram,1
-KHYBERPAKHTUNKHWA,western_union,Sawari,1
-KHYBERPAKHTUNKHWA,western_union,Rega Sawari,1
-PUNJAB,western_union,Kundian,1
+PB,western_union,Kaloor Kot,1
+PB,western_union,Kallur Kot,1
+KP,western_union,Karora,2
+KP,western_union,Sahahkot,1
+PB,western_union,Besham Bazar,2
+PB,western_union,Kalur Kot,1
+PB,western_union,Kalurkot,1
+KP,western_union,Besham,1
+PB,western_union,Dullewala,1
+KP,western_union,Bisham,2
+KP,western_union,Peshawer,2
+KP,western_union,Banda Daud Shah,1
+KP,western_union,Khyber District,1
+KP,western_union,Bara,2
+KP,western_union,Shergarh,3
+PB,western_union,Mandi Ahmad Abad,1
+PB,western_union,Dulleywala,1
+PB,western_union,Gharah More,1
+KP,western_union,Khyber Pakhtunkhwa,1
+PB,western_union,Athara Hazari,1
+PB,western_union,Jhung,1
+PB,western_union,Rodu Sultan,1
+KP,western_union,Peshawar West,1
+PB,western_union,Depalpur,8
+PB,western_union,Qilla Harichand,2
+PB,western_union,Depalur,1
+KP,western_union,Peshawar East,3
+KP,western_union,Khar,1
+PB,western_union,Chak No  509 Gb,1
+KP,western_union,Peshawar Imd,1
+PB,western_union,Phalia,11
+PB,western_union,T T Singh,5
+KP,western_union,Pacha Killi,1
+PB,western_union,Malloana,1
+PB,western_union,Muridwala,2
+KP,western_union,Lund Khawar,1
+PB,western_union,Adda Gamber,1
+KP,western_union,Charsadah,1
+PB,western_union,Piplan,4
+KP,western_union,Alloch,2
+KP,western_union,Kurram,1
+KP,western_union,Takht Bhaye,1
+PB,western_union,Kanganpur,1
+PB,western_union,Depal Pur,1
+KP,western_union,Isakhel,1
+KP,western_union,Yaka Ghund,1
+KP,western_union,Katlong,1
+KP,western_union,Katlang,2
+PB,western_union,Mauroosipur Uggi,1
+KP,western_union,Nissatta,1
+KP,western_union,Shahbaz Khel,1
+KP,western_union,Katalang,1
+KP,western_union,Mattani,1
+JK,western_union,Poonch,1
+KP,western_union,Sardar Killi,1
+KP,western_union,Lahore,3
+PB,western_union,Sham Kot,1
+PB,western_union,Khiddarwala,1
+PB,western_union,Kanjwani,2
+PB,western_union,Moza Bagh,1
+PB,western_union,Khiderwala,1
+PB,western_union,Janiwala,1
+PB,western_union,Karmanwala,1
+KP,western_union,D.i Khan,1
+PB,western_union,Kamar Mushani,1
+KP,western_union,Martung,1
+PB,western_union,Kamar Mashani,1
+KP,western_union,Nowshehra,4
+KP,western_union,Pabbi,3
+PB,western_union,Shergarh,1
+PB,western_union,Sawal Dher,1
+KP,western_union,Pabhi,1
+PB,western_union,Chashma,1
+PB,western_union,Chashma Barrage,1
+PB,western_union,Chak Rehmay Shah,1
+PB,western_union,Azanipur,1
+KP,western_union,Mardan-imd,1
+PB,western_union,Ellahabad,3
+PB,western_union,Gojra Road Jhang,1
+PB,western_union,Renala Khurd,5
+KP,western_union,Dagar Po,1
+KP,western_union,Daggar,2
+PB,western_union,Chak Jamal,2
+KP,western_union,Bagh Haram,1
+PB,western_union,Chiniot,14
+KP,western_union,Sawabi,1
+KP,western_union,Par Hoti,1
+PB,western_union,Wah Cantt,2
+KP,western_union,Rustam,1
+KP,western_union,Sowari,1
+KP,western_union,Bunner,1
+KP,western_union,Bala Garhi,1
+KP,western_union,Mayar,1
+PB,western_union,Adda Chak No 430 Jb,1
+KP,western_union,Battagram,5
+KP,western_union,Rashakai,1
+PB,western_union,Harnoli,1
+KP,western_union,Batagram,1
+KP,western_union,Sawari,1
+KP,western_union,Rega Sawari,1
+PB,western_union,Kundian,1
 KPK,western_union,Peshawar,2
-PUNJAB,western_union,Sadar Gogera,1
-PUNJAB,western_union,Khudian Khas,1
-PUNJAB,western_union,Khuddian,1
-KHYBERPAKHTUNKHWA,western_union,Risalpur,1
-PUNJAB,western_union,Samundri,4
-PUNJAB,western_union,Faislabad,5
-KHYBERPAKHTUNKHWA,western_union,Dewana Baba,1
-PUNJAB,western_union,Tandlianwala,6
-PUNJAB,western_union,Chunian,6
-KHYBERPAKHTUNKHWA,western_union,Garhi Daulatzai,1
-PUNJAB,western_union,Chund Bharwana,1
-PUNJAB,western_union,Wan Radha Ram,2
-KHYBERPAKHTUNKHWA,western_union,Ismaila,1
-PUNJAB,western_union,Wan Bhachran,1
-PUNJAB,western_union,Mooch,1
-PUNJAB,western_union,Wandhi Islamabad,1
-KHYBERPAKHTUNKHWA,western_union,Kotli Saleh Khana,1
-PUNJAB,western_union,Kasur,34
-KHYBERPAKHTUNKHWA,western_union,Astore,1
-PUNJAB,western_union,Nol Plot,1
-PUNJAB,western_union,Mari Shah Sakhira,1
-PUNJAB,western_union,Distt  Mianwali,1
-PUNJAB,western_union,Noorpur Thal,1
-PUNJAB,western_union,Kot Usman Kasur,1
-KHYBERPAKHTUNKHWA,western_union,Swabi,34
-PUNJAB,western_union,Gullen Khel,1
-PUNJAB,western_union,Chunain,1
-PUNJAB,western_union,Hazro,12
-PUNJAB,western_union,Punjab,4
-PUNJAB,western_union,Peer Adil,1
-PUNJAB,western_union,Rangpur,1
-KHYBERPAKHTUNKHWA,western_union,Nawan Killi,1
-PUNJAB,western_union,Chak No  281 Jb  Dawakhari,2
-PUNJAB,western_union,Noorpur Thall,1
-PUNJAB,western_union,Dasuha,1
-KHYBERPAKHTUNKHWA,western_union,Balakot,4
-KHYBERPAKHTUNKHWA,western_union,Akora Khattak,1
-PUNJAB,western_union,Salooni Jhal,2
-AZADJAMMUANDKASH,western_union,Sudhnoti,1
+PB,western_union,Sadar Gogera,1
+PB,western_union,Khudian Khas,1
+PB,western_union,Khuddian,1
+KP,western_union,Risalpur,1
+PB,western_union,Samundri,4
+PB,western_union,Faislabad,5
+KP,western_union,Dewana Baba,1
+PB,western_union,Tandlianwala,6
+PB,western_union,Chunian,6
+KP,western_union,Garhi Daulatzai,1
+PB,western_union,Chund Bharwana,1
+PB,western_union,Wan Radha Ram,2
+KP,western_union,Ismaila,1
+PB,western_union,Wan Bhachran,1
+PB,western_union,Mooch,1
+PB,western_union,Wandhi Islamabad,1
+KP,western_union,Kotli Saleh Khana,1
+PB,western_union,Kasur,34
+KP,western_union,Astore,1
+PB,western_union,Nol Plot,1
+PB,western_union,Mari Shah Sakhira,1
+PB,western_union,Distt  Mianwali,1
+PB,western_union,Noorpur Thal,1
+PB,western_union,Kot Usman Kasur,1
+KP,western_union,Swabi,34
+PB,western_union,Gullen Khel,1
+PB,western_union,Chunain,1
+PB,western_union,Hazro,12
+PB,western_union,Punjab,4
+PB,western_union,Peer Adil,1
+PB,western_union,Rangpur,1
+KP,western_union,Nawan Killi,1
+PB,western_union,Chak No  281 Jb  Dawakhari,2
+PB,western_union,Noorpur Thall,1
+PB,western_union,Dasuha,1
+KP,western_union,Balakot,4
+KP,western_union,Akora Khattak,1
+PB,western_union,Salooni Jhal,2
+JK,western_union,Sudhnoti,1
 AJK,western_union,Athmuqam,1
-PUNJAB,western_union,Sheikhum,1
-PUNJAB,western_union,Shah Jewana,1
-PUNJAB,western_union,Khuddian Khas,1
-PUNJAB,western_union,Changa Manga,1
-KHYBERPAKHTUNKHWA,western_union,Oghi,4
-KHYBERPAKHTUNKHWA,western_union,Battal,1
-KHYBERPAKHTUNKHWA,western_union,Jahangira,1
-KHYBERPAKHTUNKHWA,western_union,Takht Bai,1
-PUNJAB,western_union,Shadia Janubi,1
-PUNJAB,western_union,Satiana,2
-PUNJAB,western_union,Mustafaabad,2
-PUNJAB,western_union,Kot Radha Kishan,4
-KHYBERPAKHTUNKHWA,western_union,Darband,1
-PUNJAB,western_union,Kotradha Kishan,1
-PUNJAB,western_union,Kalabagh,1
-KHYBERPAKHTUNKHWA,western_union,Tota Lai,1
-PUNJAB,western_union,Jehangira,1
-KHYBERPAKHTUNKHWA,western_union,Jehangira,1
-PUNJAB,western_union,Luliani,1
-PUNJAB,western_union,Adda Pansera,1
-PUNJAB,western_union,Safdarabad,5
-KHYBERPAKHTUNKHWA,western_union,Mankai,1
-KHYBERPAKHTUNKHWA,western_union,Shinkiari,3
-KHYBERPAKHTUNKHWA,western_union,Awabi,1
-PUNJAB,western_union,Syedwala,1
-PUNJAB,western_union,Painsra,1
-AZADJAMMUANDKASH,western_union,Muzaffarabad,36
-KHYBERPAKHTUNKHWA,western_union,Khairabad Kund,1
-KHYBERPAKHTUNKHWA,western_union,Yar Hussain,1
+PB,western_union,Sheikhum,1
+PB,western_union,Shah Jewana,1
+PB,western_union,Khuddian Khas,1
+PB,western_union,Changa Manga,1
+KP,western_union,Oghi,4
+KP,western_union,Battal,1
+KP,western_union,Jahangira,1
+KP,western_union,Takht Bai,1
+PB,western_union,Shadia Janubi,1
+PB,western_union,Satiana,2
+PB,western_union,Mustafaabad,2
+PB,western_union,Kot Radha Kishan,4
+KP,western_union,Darband,1
+PB,western_union,Kotradha Kishan,1
+PB,western_union,Kalabagh,1
+KP,western_union,Tota Lai,1
+PB,western_union,Jehangira,1
+KP,western_union,Jehangira,1
+PB,western_union,Luliani,1
+PB,western_union,Adda Pansera,1
+PB,western_union,Safdarabad,5
+KP,western_union,Mankai,1
+KP,western_union,Shinkiari,3
+KP,western_union,Awabi,1
+PB,western_union,Syedwala,1
+PB,western_union,Painsra,1
+KP,western_union,Khairabad Kund,1
+KP,western_union,Yar Hussain,1
 KPK,western_union,Baisan,1
-PUNJAB,western_union,Bedian,1
-PUNJAB,western_union,Quaidabad,4
-KHYBERPAKHTUNKHWA,western_union,Hazara,3
-PUNJAB,western_union,Khushab,16
-KHYBERPAKHTUNKHWA,western_union,Shah Mansoor,1
-PUNJAB,western_union,Wara Thatta,1
-KHYBERPAKHTUNKHWA,western_union,Khaki,1
-PUNJAB,western_union,Qaidabad,1
-PUNJAB,western_union,Mandi Quaidabad,1
-PUNJAB,western_union,Chak No 66 Jb,1
-PUNJAB,western_union,Ukhli Mohla,1
-PUNJAB,western_union,Awagat,1
-PUNJAB,western_union,Nankana Sahib,20
-PUNJAB,western_union,Adda Khanuana,1
-KHYBERPAKHTUNKHWA,western_union,Ghari Habibullah,1
-KHYBERPAKHTUNKHWA,western_union,Garhi Habib Ullah,1
-KHYBERPAKHTUNKHWA,western_union,Maini,1
-KHYBERPAKHTOONKHAWA,western_union,Marghuz,1
-PUNJAB,western_union,Mouza Gondal,2
-KHYBERPAKHTUNKHWA,western_union,Garhi Habibullah,2
-PUNJAB,western_union,Bhawana,1
-PUNJAB,western_union,Jand,3
-KHYBERPAKHTUNKHWA,western_union,Distt  Manshera,1
-PUNJAB,western_union,Kamalpur Alam Daman,1
-PUNJAB,western_union,Haidera,1
-PUNJAB,western_union,Narwala,1
-PUNJAB,western_union,Gondal  Attock,1
-KHYBERPAKHTUNKHWA,western_union,Village Dab,1
-KHYBERPAKHTUNKHWA,western_union,Mashera,1
-PUNJAB,western_union,Kahna Nau,2
-AZADJAMMUANDKASH,western_union,Bhimber,6
-AZADJAMMUANDKASH,western_union,Shensa,1
-AZADJAMMUANDKASH,western_union,Khuiratta,1
-KHYBERPAKHTUNKHWA,western_union,Gadoon Amazai,1
-PUNJAB,western_union,Jhand,1
-PUNJAB,western_union,Injra,1
-PUNJAB,western_union,Waisa,3
-KHYBERPAKHTUNKHWA,western_union,Topi,3
-AZADJAMMUANDKASH,western_union,Distt Muzaffarabad A K,1
-KHYBERPAKHTUNKHWA,western_union,Manshera,1
-AZADJAMMUANDKASH,western_union,Kashmir,2
-AZADJAMMUANDKASH,western_union,Azad Kashmir,4
-AZADJAMMUANDKASHMIR,western_union,Muzaffarabad,5
-PUNJAB,western_union,Rangoo,1
-KHYBERPAKHTUNKHWA,western_union,Ghazi Kot,1
-PUNJAB,western_union,Buchiana,1
-PUNJAB,western_union,Dera Chahal,1
-PUNJAB,western_union,Chak Jhumra,5
-PUNJAB,western_union,Nanakana Sahib,1
-PUNJAB,western_union,Jaranwala,9
-PUNJAB,western_union,Bucheki,2
-PUNJAB,western_union,Kallar Syedan,22
-PUNJAB,western_union,Qila Sheikhupura,1
-PUNJAB,western_union,Faisalbad,1
-PUNJAB,western_union,Painsara,1
-AZADJAMMUANDKASH,western_union,Chattar A K,1
-PUNJAB,western_union,Chak No 229 Rb,1
-AZADJAMMUANDKASH,western_union,Hattian Bala,1
-PUNJAB,western_union,More Khunda,2
-PUNJAB,western_union,Mor Khunda,1
-PUNJAB,western_union,Jamiabad,1
-KHYBERPAKHTUNKHWA,western_union,"Kamra Cantt., Peshawar",1
-PUNJAB,western_union,Mansoorabad,1
-PUNJAB,western_union,Kamra,3
-PUNJAB,western_union,Ghourghushti,2
-PUNJAB,western_union,Akalgarh Chak No 209 Rb,1
-PUNJAB,western_union,Shinka,1
-PUNJAB,western_union,Village Mirza,1
-PUNJAB,western_union,Qutba,1
-PUNJAB,western_union,Abdullahpur,1
-PUNJAB,western_union,Lahore Cantt,1
-PUNJAB,western_union,Attock City,2
-PUNJAB,western_union,Ghourqhushti,2
-PUNJAB,western_union,Sarai Alamagir,1
-PUNJAB,western_union,Miskinabad,1
-PUNJAB,western_union,Behboodi,1
-KHYBERPAKHTUNKHWA,western_union,Ghazi,2
-PUNJAB,western_union,Fateh Jang,8
-KHYBERPAKHTUNKHWA,western_union,Attock,2
-KHYBERPAKHTUNKHWA,western_union,Qalandarabad,1
-PUNJAB,western_union,Pindi Gheb,3
-PUNJAB,western_union,Mouza Nanakpur,1
-PUNJAB,western_union,Chung,1
-PUNJAB,western_union,Sahiwal Sgd,1
-PUNJAB,western_union,Rwind,1
-PUNJAB,western_union,Mouza Arrar,1
-PUNJAB,western_union,Jhang Road Sahiwal,1
-PUNJAB,western_union,Pauliani,1
-AZADJAMMUANDKASH,western_union,Muzaffarabad A K,2
-PUNJAB,western_union,Jabbi,1
-PUNJAB,western_union,Nalka Kohala,2
-PUNJAB,western_union,Lahroe,1
-PUNJAB,western_union,Gatwala,1
-PUNJAB,western_union,Chak 117 Jb Dhanola,1
-PUNJAB,western_union,Faizabad,1
-PUNJAB,western_union,Sillianwali,1
-PUNJAB,western_union,District Sargodha,1
-PUNJAB,western_union,Sillanwali,3
-PUNJAB,western_union,Silanwali,1
-KHYBERPAKHTUNKHWA,western_union,Mandian,1
-PUNJAB,western_union,Nowshera,1
-KHYBERPAKHTUNKHWA,western_union,Pind Kargoo Khan,1
-PUNJAB,western_union,Manawala,3
-PUNJAB,western_union,Haripur,3
-PUNJAB,western_union,Kashmir,1
-PUNJAB,western_union,Sharaqpur,3
-PUNJAB,western_union,Sharaqpur Sharif,2
-PUNJAB,western_union,Sheikhpura,7
-PUNJAB,western_union,Sharkpur,1
-PUNJAB,western_union,Khurrianwala,4
-AZADJAMMUANDKASHMIR,western_union,Abbotabad,1
-PUNJAB,western_union,Mirpur  Ajk,1
-KHYBERPAKHTUNKHWA,western_union,Alluli,1
-PUNJAB,western_union,Jehlum,19
-PUNJAB,western_union,Khurianwala,1
-PUNJAB,western_union,Khan Pur Nehar,1
-PUNJAB,western_union,Muridke,14
-PUNJAB,western_union,Danda Shah Bilawal,1
-PUNJAB,western_union,Kala Khatae Morr,1
-ISLAMABADCAPITALT,western_union,Abbottabad,1
-PUNJAB,western_union,Burhan,1
-PUNJAB,western_union,Shah Kot,1
-KHYBERPAKHTUNKHWA,western_union,Serai Niamat Khan,1
-PUNJAB,western_union,Ferozewala,2
-AZADJAMMUANDKASH,western_union,Mandi Bahauddin,1
-PUNJAB,western_union,Murree,5
-PUNJAB,western_union,Distt  Khushab,1
-PUNJAB,western_union,Naushera,1
-PUNJAB,western_union,Jauharbad,1
-PUNJAB,western_union,Jauhrabad,1
-PUNJAB,western_union,Mandi Bahaudin,8
-PUNJAB,western_union,Dhamke,1
-PUNJAB,western_union,Jouharabad,1
-PUNJAB,western_union,Shakargarh,8
-PUNJAB,western_union,Hasan Abdal,2
-PUNJAB,western_union,Village Noor Kot,1
-PUNJAB,western_union,Nawan Jandanwala,1
-AZADJAMMUANDKASHMIR,western_union,Hattian Bala,1
-PUNJAB,western_union,Noorkot,1
-PUNJAB,western_union,Easa Chowk,1
-PUNJAB,western_union,Shakar Garh,1
-KHYBERPAKHTUNKHWA,western_union,Faisalabad,1
-PUNJAB,western_union,Distt  Narowal,3
-KHYBERPAKHTUNKHWA,western_union,Distt  Haripur,1
-KHYBERPAKHTUNKHWA,western_union,Harripur,1
-AZADJAMMUANDKASH,western_union,Hattian,1
-PUNJAB,western_union,Bagh,1
-PUNJAB,western_union,Hassanabdal,3
-PUNJAB,western_union,Hassan Abdal,4
-KHYBERPAKHTUNKHWA,western_union,Mohmand,1
-KHYBERPAKHTUNKHWA,western_union,Bakote,1
-PUNJAB,western_union,Chenab Nagar  Rabwah,1
-PUNJAB,western_union,Lalian,3
-PUNJAB,western_union,Khunda,1
-PUNJAB,western_union,Chanab Nagar,2
-KHYBERPAKHTUNKHWA,western_union,Hattar,1
-PUNJAB,western_union,Warburton,2
-PUNJAB,western_union,Ahata,1
-KHYBERPAKHTUNKHWA,western_union,Havelian,5
-AZADJAMMUANDKASH,western_union,Komikot,1
-PUNJAB,western_union,Ferozewala Sheikhpura,1
-PUNJAB,western_union,Rabwah,2
-PUNJAB,western_union,Rabwa,2
-PUNJAB,western_union,Shahkot,7
-KHYBERPAKHTUNKHWA,western_union,Hawalian,1
-PUNJAB,western_union,Khanka Dogran,1
-PUNJAB,western_union,Mananwala,2
-PUNJAB,western_union,Pindigheb,2
-PUNJAB,western_union,Ferozwala,1
-PUNJAB,western_union,Cheshtian,1
-PUNJAB,western_union,Lathianwala,1
-SINDH,western_union,Lahore,1
-KHYBERPAKHTUNKHWA,western_union,Kalabagh,1
-AZADJAMMUANDKASH,western_union,Kohala,1
-ISLAMABADCAPITALT,western_union,Wah Cantt,1
-AZADJAMMUANDKASH,western_union,Chakothi,1
-PUNJAB,western_union,Bhikhi,1
-PUNJAB,western_union,Feroze Wattwan,1
-PUNJAB,western_union,Ikhlas,1
-PUNJAB,western_union,Kachari,1
-PUNJAB,western_union,Bedhar Wanhar,1
-PUNJAB,western_union,Khaplu,1
-PUNJAB,western_union,Kot Abdul Malik,1
-KHYBERPAKHTUNKHWA,western_union,Jabori,1
-AZADJAMMUANDKASH,western_union,Rawalakot,6
-PUNJAB,western_union,Shahpur Saddar,1
-PUNJAB,western_union,Salarwala,1
-AZADJAMMUANDKASH,western_union,Dhir Kot,1
-PUNJAB,western_union,Kot Fateh Khan,1
-PUNJAB,western_union,Gakhar,1
-PUNJAB,western_union,Shahpur,1
-AZADJAMMUANDKASH,western_union,Danna,1
-PUNJAB,western_union,Wahcantt,1
-ISLAMABADCAPITALT,western_union,Tarnol,1
-PUNJAB,western_union,Farooka,1
-PUNJAB,western_union,Sarghoda,2
-PUNJAB,western_union,Distt Khushab,1
-AZADJAMMUANDKASH,western_union,Rakhyal,15
-PUNJAB,western_union,Fatha Jhang,1
-AZADJAMMUANDKASH,western_union,Bagh,10
-PUNJAB,western_union,Ahmedal,1
-KHYBERPAKHTUNKHWA,western_union,South Waziristan,1
-PUNJAB,western_union,Shiekhupura,1
-PUNJAB,western_union,Khaur,1
-PUNJAB,western_union,Kot Sarang,1
-PUNJAB,western_union,Distt  Sargodha,1
-PUNJAB,western_union,Shekhupura,1
-PUNJAB,western_union,Zia Abad,1
-PUNJAB,western_union,Chinji,1
-PUNJAB,western_union,Nankana,1
-PUNJAB,western_union,Sadhoke,1
-AZADJAMMUANDKASH,western_union,Bagh Ajk,1
-AZADJAMMUANDKASH,western_union,Rawli,1
-PUNJAB,western_union,Talagang,10
-PUNJAB,western_union,Chora Rajpootan,1
-PUNJAB,western_union,Chowk Phularwan,1
-PUNJAB,western_union,Narang Mandi,1
-PUNJAB,western_union,Rafiqueabad,1
-PUNJAB,western_union,Farooqabad,4
-PUNJAB,western_union,Zafarwal,5
-AZADJAMMUANDKASH,western_union,Haveli,1
-KHYBERPAKHTUNKHWA,western_union,Murree,2
-PUNJAB,western_union,Kohala,1
-PUNJAB,western_union,Darman,1
-PUNJAB,western_union,Qutbal,1
-PUNJAB,western_union,Tamman,1
-ISLAMABADCAPITALT,western_union,Murree,3
-PUNJAB,western_union,Sakhum,1
-KHYBERPAKHTUNKHWA,western_union,Abottabad,1
-PUNJAB,western_union,Tarnol,2
-AZADJAMMUANDKASHMIR,western_union,Paniola Rawlakot,1
-AZADJAMMUANDKASHMIR,western_union,Azad Jammu Kashmir,1
-PUNJAB,western_union,Lak,1
-AZADJAMMUANDKASH,western_union,Dadyal,22
-PUNJAB,western_union,Mubarakpur,1
-PUNJAB,western_union,Bhagtanwala,1
-PUNJAB,western_union,Munara,1
-PUNJAB,western_union,Chowk Bhagat,1
-PUNJAB,western_union,Kamoke,8
-ISLAMABADCAPITALT,western_union,Jhangi Syedan,1
-PUNJAB,western_union,Distt  Sialkot,4
-AZADJAMMUANDKASH,western_union,Osia,1
-AZADJAMMUANDKASH,western_union,Rawlakot,1
-AZADJAMMUANDKASH,western_union,Azad Jammu And Kashmir,1
+PB,western_union,Bedian,1
+PB,western_union,Quaidabad,4
+KP,western_union,Hazara,3
+PB,western_union,Khushab,16
+KP,western_union,Shah Mansoor,1
+PB,western_union,Wara Thatta,1
+KP,western_union,Khaki,1
+PB,western_union,Qaidabad,1
+PB,western_union,Mandi Quaidabad,1
+PB,western_union,Chak No 66 Jb,1
+PB,western_union,Ukhli Mohla,1
+PB,western_union,Awagat,1
+PB,western_union,Nankana Sahib,20
+PB,western_union,Adda Khanuana,1
+KP,western_union,Ghari Habibullah,1
+KP,western_union,Garhi Habib Ullah,1
+KP,western_union,Maini,1
+KP,western_union,Marghuz,1
+PB,western_union,Mouza Gondal,2
+KP,western_union,Garhi Habibullah,2
+PB,western_union,Bhawana,1
+PB,western_union,Jand,3
+KP,western_union,Distt  Manshera,1
+PB,western_union,Kamalpur Alam Daman,1
+PB,western_union,Haidera,1
+PB,western_union,Narwala,1
+PB,western_union,Gondal  Attock,1
+KP,western_union,Village Dab,1
+KP,western_union,Mashera,1
+PB,western_union,Kahna Nau,2
+JK,western_union,Bhimber,7
+JK,western_union,Shensa,1
+JK,western_union,Khuiratta,1
+KP,western_union,Gadoon Amazai,1
+PB,western_union,Jhand,1
+PB,western_union,Injra,1
+PB,western_union,Waisa,3
+KP,western_union,Topi,3
+JK,western_union,Distt Muzaffarabad A K,1
+KP,western_union,Manshera,1
+JK,western_union,Kashmir,2
+JK,western_union,Azad Kashmir,4
+PB,western_union,Rangoo,1
+KP,western_union,Ghazi Kot,1
+PB,western_union,Buchiana,1
+PB,western_union,Dera Chahal,1
+PB,western_union,Chak Jhumra,5
+PB,western_union,Nanakana Sahib,1
+PB,western_union,Jaranwala,9
+PB,western_union,Bucheki,2
+PB,western_union,Kallar Syedan,22
+PB,western_union,Qila Sheikhupura,1
+PB,western_union,Faisalbad,1
+PB,western_union,Painsara,1
+JK,western_union,Chattar A K,1
+PB,western_union,Chak No 229 Rb,1
+JK,western_union,Hattian Bala,2
+PB,western_union,More Khunda,2
+PB,western_union,Mor Khunda,1
+PB,western_union,Jamiabad,1
+KP,western_union,"Kamra Cantt., Peshawar",1
+PB,western_union,Mansoorabad,1
+PB,western_union,Kamra,3
+PB,western_union,Ghourghushti,2
+PB,western_union,Akalgarh Chak No 209 Rb,1
+PB,western_union,Shinka,1
+PB,western_union,Village Mirza,1
+PB,western_union,Qutba,1
+PB,western_union,Abdullahpur,1
+PB,western_union,Lahore Cantt,1
+PB,western_union,Attock City,2
+PB,western_union,Ghourqhushti,2
+PB,western_union,Sarai Alamagir,1
+PB,western_union,Miskinabad,1
+PB,western_union,Behboodi,1
+KP,western_union,Ghazi,2
+PB,western_union,Fateh Jang,8
+KP,western_union,Attock,2
+KP,western_union,Qalandarabad,1
+PB,western_union,Pindi Gheb,3
+PB,western_union,Mouza Nanakpur,1
+PB,western_union,Chung,1
+PB,western_union,Sahiwal Sgd,1
+PB,western_union,Rwind,1
+PB,western_union,Mouza Arrar,1
+PB,western_union,Jhang Road Sahiwal,1
+PB,western_union,Pauliani,1
+JK,western_union,Muzaffarabad A K,2
+PB,western_union,Jabbi,1
+PB,western_union,Nalka Kohala,2
+PB,western_union,Lahroe,1
+PB,western_union,Gatwala,1
+PB,western_union,Chak 117 Jb Dhanola,1
+PB,western_union,Faizabad,1
+PB,western_union,Sillianwali,1
+PB,western_union,District Sargodha,1
+PB,western_union,Sillanwali,3
+PB,western_union,Silanwali,1
+KP,western_union,Mandian,1
+PB,western_union,Nowshera,1
+KP,western_union,Pind Kargoo Khan,1
+PB,western_union,Manawala,3
+PB,western_union,Haripur,3
+PB,western_union,Kashmir,1
+PB,western_union,Sharaqpur,3
+PB,western_union,Sharaqpur Sharif,2
+PB,western_union,Sheikhpura,7
+PB,western_union,Sharkpur,1
+PB,western_union,Khurrianwala,4
+JK,western_union,Abbotabad,1
+PB,western_union,Mirpur  Ajk,1
+KP,western_union,Alluli,1
+PB,western_union,Jehlum,19
+PB,western_union,Khurianwala,1
+PB,western_union,Khan Pur Nehar,1
+PB,western_union,Muridke,14
+PB,western_union,Danda Shah Bilawal,1
+PB,western_union,Kala Khatae Morr,1
+IS,western_union,Abbottabad,1
+PB,western_union,Burhan,1
+PB,western_union,Shah Kot,1
+KP,western_union,Serai Niamat Khan,1
+PB,western_union,Ferozewala,2
+JK,western_union,Mandi Bahauddin,1
+PB,western_union,Murree,5
+PB,western_union,Distt  Khushab,1
+PB,western_union,Naushera,1
+PB,western_union,Jauharbad,1
+PB,western_union,Jauhrabad,1
+PB,western_union,Mandi Bahaudin,8
+PB,western_union,Dhamke,1
+PB,western_union,Jouharabad,1
+PB,western_union,Shakargarh,8
+PB,western_union,Hasan Abdal,2
+PB,western_union,Village Noor Kot,1
+PB,western_union,Nawan Jandanwala,1
+PB,western_union,Noorkot,1
+PB,western_union,Easa Chowk,1
+PB,western_union,Shakar Garh,1
+KP,western_union,Faisalabad,1
+PB,western_union,Distt  Narowal,3
+KP,western_union,Distt  Haripur,1
+KP,western_union,Harripur,1
+JK,western_union,Hattian,1
+PB,western_union,Bagh,1
+PB,western_union,Hassanabdal,3
+PB,western_union,Hassan Abdal,4
+KP,western_union,Mohmand,1
+KP,western_union,Bakote,1
+PB,western_union,Chenab Nagar  Rabwah,1
+PB,western_union,Lalian,3
+PB,western_union,Khunda,1
+PB,western_union,Chanab Nagar,2
+KP,western_union,Hattar,1
+PB,western_union,Warburton,2
+PB,western_union,Ahata,1
+KP,western_union,Havelian,5
+JK,western_union,Komikot,1
+PB,western_union,Ferozewala Sheikhpura,1
+PB,western_union,Rabwah,2
+PB,western_union,Rabwa,2
+PB,western_union,Shahkot,7
+KP,western_union,Hawalian,1
+PB,western_union,Khanka Dogran,1
+PB,western_union,Mananwala,2
+PB,western_union,Pindigheb,2
+PB,western_union,Ferozwala,1
+PB,western_union,Cheshtian,1
+PB,western_union,Lathianwala,1
+SD,western_union,Lahore,1
+KP,western_union,Kalabagh,1
+JK,western_union,Kohala,1
+IS,western_union,Wah Cantt,1
+JK,western_union,Chakothi,1
+PB,western_union,Bhikhi,1
+PB,western_union,Feroze Wattwan,1
+PB,western_union,Ikhlas,1
+PB,western_union,Kachari,1
+PB,western_union,Bedhar Wanhar,1
+PB,western_union,Khaplu,1
+PB,western_union,Kot Abdul Malik,1
+KP,western_union,Jabori,1
+JK,western_union,Rawalakot,6
+PB,western_union,Shahpur Saddar,1
+PB,western_union,Salarwala,1
+JK,western_union,Dhir Kot,1
+PB,western_union,Kot Fateh Khan,1
+PB,western_union,Gakhar,1
+PB,western_union,Shahpur,1
+JK,western_union,Danna,1
+PB,western_union,Wahcantt,1
+IS,western_union,Tarnol,1
+PB,western_union,Farooka,1
+PB,western_union,Sarghoda,2
+PB,western_union,Distt Khushab,1
+JK,western_union,Rakhyal,15
+PB,western_union,Fatha Jhang,1
+JK,western_union,Bagh,10
+PB,western_union,Ahmedal,1
+KP,western_union,South Waziristan,1
+PB,western_union,Shiekhupura,1
+PB,western_union,Khaur,1
+PB,western_union,Kot Sarang,1
+PB,western_union,Distt  Sargodha,1
+PB,western_union,Shekhupura,1
+PB,western_union,Zia Abad,1
+PB,western_union,Chinji,1
+PB,western_union,Nankana,1
+PB,western_union,Sadhoke,1
+JK,western_union,Bagh Ajk,1
+JK,western_union,Rawli,1
+PB,western_union,Talagang,10
+PB,western_union,Chora Rajpootan,1
+PB,western_union,Chowk Phularwan,1
+PB,western_union,Narang Mandi,1
+PB,western_union,Rafiqueabad,1
+PB,western_union,Farooqabad,4
+PB,western_union,Zafarwal,5
+JK,western_union,Haveli,1
+KP,western_union,Murree,2
+PB,western_union,Kohala,1
+PB,western_union,Darman,1
+PB,western_union,Qutbal,1
+PB,western_union,Tamman,1
+IS,western_union,Murree,3
+PB,western_union,Sakhum,1
+KP,western_union,Abottabad,1
+PB,western_union,Tarnol,2
+JK,western_union,Paniola Rawlakot,1
+JK,western_union,Azad Jammu Kashmir,1
+PB,western_union,Lak,1
+JK,western_union,Dadyal,25
+PB,western_union,Mubarakpur,1
+PB,western_union,Bhagtanwala,1
+PB,western_union,Munara,1
+PB,western_union,Chowk Bhagat,1
+PB,western_union,Kamoke,8
+IS,western_union,Jhangi Syedan,1
+PB,western_union,Distt  Sialkot,4
+JK,western_union,Osia,1
+JK,western_union,Rawlakot,1
+JK,western_union,Azad Jammu And Kashmir,1
 AJK,western_union,Rawalakot,1
-PUNJAB,western_union,Pindi Bhattian,2
-PUNJAB,western_union,Gulyana,2
-PUNJAB,western_union,Sial More Jan Mohamad Wala,1
-AZADJAMMUANDKASH,western_union,Khaigala,1
-PUNJAB,western_union,Lallian,1
-PUNJAB,western_union,Khanqah Dogran,1
-PUNJAB,western_union,Bharakahu,1
-KHYBERPAKHTUNKHWA,western_union,Rawalakot,1
-PUNJAB,western_union,Sukheki,1
-AZADJAMMUANDKASH,western_union,Pounch,1
-AZADJAMMUANDKASH,western_union,Dhirkot A K,1
-ISLAMABADCAPITALT,western_union,Naseerabad,1
-KHYBERPAKHTUNKHWA,western_union,Aliot,1
-AZADJAMMUANDKASHMIR,western_union,Kotli,3
-PUNJAB,western_union,Jhabran,1
-PUNJAB,western_union,Rawalipindi,1
-PUNJAB,western_union,Wando,1
-PUNJAB,western_union,Kotli Sattian,2
-PUNJAB,western_union,Pasrur,9
-PUNJAB,western_union,Pasroor,1
-PUNJAB,western_union,Rawalpinid,2
-PUNJAB,western_union,Sialkot/chawinda,1
-PUNJAB,western_union,Tehsil Pasrur Distt  Sialkot,1
-PUNJAB,western_union,Dhamthal,1
-PUNJAB,western_union,Mandra,1
-PUNJAB,western_union,Kumbar,1
-PUNJAB,western_union,Kamonke,1
-PUNJAB,western_union,Fetah Jang,1
-ISLAMABADCAPITALT,western_union,Tarlai Kalan,2
-AZADJAMMUANDKASH,western_union,Khui Ratta,1
-PUNJAB,western_union,Tarlaikalan,1
-AZADJAMMUANDKASH,western_union,Hajira,2
-AZADJAMMUANDKASH,western_union,Hajira A K,1
-SINDH,western_union,Mirpur,1
-PUNJAB,western_union,Bhalwal,10
-PUNJAB,western_union,Ali Pur Chatha,2
-PUNJAB,western_union,Kamokey,1
-PUNJAB,western_union,Tatlay Aali,1
-PUNJAB,western_union,Siranwali,1
-PUNJAB,western_union,Noshehra Virkan,1
-PUNJAB,western_union,Lalliani,1
-ISLAMABADCAPITALT,western_union,Islambad,1
-PUNJAB,western_union,Sardarpur Noon,1
-PUNJAB,western_union,Miani Adda,1
-PUNJAB,western_union,Miani  Chakwal,1
-ISLAMABADCAPITALT,western_union,Lahore,1
-PUNJAB,western_union,Khour,1
-PUNJAB,western_union,Kotmomin,1
-PUNJAB,western_union,Nowshera Virkan,2
-PUNJAB,western_union,Sudhnoti,1
-PUNJAB,western_union,Bhaun,1
-PUNJAB,western_union,Pind Dadan Khan,4
-PUNJAB,western_union,Mahal Jando Key,1
-ISLAMABADCAPITALT,western_union,Lohi Bheer,1
-PUNJAB,western_union,Wadala Sandhuan,1
-ISLAMABADCAPITALTERRITORY,western_union,Rawalpindi,1
-PUNJAB,western_union,Kaleki Mandi,1
-PUNJAB,western_union,Mandiala Tega,1
-ISLAMABADCAPITALT,western_union,Humak,1
-PUNJAB,western_union,Satrah,1
-AZADJAMMUANDKASH,western_union,Tangi Gala,1
-AZADJAMMUANDKASH,western_union,Sehnsa,1
-PUNJAB,western_union,Balkassar,1
-AZADJAMMUANDKASH,western_union,Kala Dab,1
-ISLAMABADCAPITALT,western_union,Sihala,1
-PUNJAB,western_union,Mughal,1
-PUNJAB,western_union,Budha Goraya,1
-PUNJAB,western_union,Kalojo Mureed,1
-PUNJAB,western_union,Wapda Town Gujranwala City  Dt,1
-PUNJAB,western_union,Jalalpur Bhattain,1
-PUNJAB,western_union,Jalalpur Bhattian,2
-PUNJAB,western_union,Rawalpidi,1
-PUNJAB,western_union,Kahuta,6
-ISLAMABADCAPITALT,western_union,Rawat,1
-ISLAMABADCAPITALT,western_union,Rawalpindi,1
-PUNJAB,western_union,Badiana,1
-PUNJAB,western_union,Chak Beli Khan,2
-PUNJAB,western_union,Bhera,6
-PUNJAB,western_union,Qila Mian Singh,1
-PUNJAB,western_union,Kallar Kahar,2
-PUNJAB,western_union,Khairpur  Chakwal,1
-PUNJAB,western_union,Khair Pur,1
-PUNJAB,western_union,Chaprar,1
-PUNJAB,western_union,Salam,1
-PUNJAB,western_union,Dalowali,1
-PUNJAB,western_union,Jhai,1
-PUNJAB,western_union,Kotla,3
-PUNJAB,western_union,Eminabad,1
-PUNJAB,western_union,Quetta,1
-PUNJAB,western_union,Sabz Peer,1
-PUNJAB,western_union,Fatomand,1
-PUNJAB,western_union,Dist Sialkot,1
-PUNJAB,western_union,Thanil Fatuhi,1
-PUNJAB,western_union,Beor,1
-PUNJAB,western_union,Sailkot,1
-PUNJAB,western_union,Silakot,1
-PUNJAB,western_union,Adda Jang More,1
-PUNJAB,western_union,Bhabra,1
-PUNJAB,western_union,Sambrial,11
-PUNJAB,western_union,Nokhar,1
-PUNJAB,western_union,Gujranwala-imd,1
-PUNJAB,western_union,Uggoki Sialkot,1
-PUNJAB,western_union,Qila Didar Singh,2
-PUNJAB,western_union,Ghuinke,1
-PUNJAB,western_union,Qilla D Singh,1
-PUNJAB,western_union,Adalat Garah,1
-PUNJAB,western_union,Kharota Syedan,1
-PUNJAB,western_union,Kapoorwali,1
-PUNJAB,western_union,Roras,1
-PUNJAB,western_union,Shah Bagh,1
-PUNJAB,western_union,Qila Deedar Singh,1
-AZADJAMMUANDKASH,western_union,Kotli,28
-PUNJAB,western_union,Godhapur,1
-PUNJAB,western_union,Gohadpur,1
-PUNJAB,western_union,Wazirabad,32
-PUNJAB,western_union,Dalwal,1
-AZADJAMMUANDKASH,western_union,Kakra Town,1
-PUNJAB,western_union,Motra,1
-PUNJAB,western_union,Kotli Loharan,1
-PUNJAB,western_union,Rahwali,1
-PUNJAB,western_union,Gt Road Gujranwala,1
-AZADJUMUKASHMIR,western_union,Fateh Pur,1
-PUNJAB,western_union,Wahullah,1
-PUNJAB,western_union,Kotli Lohran,1
-PUNJAB,western_union,Dhudial,2
-AZADJAMMUANDKASH,western_union,Kotli Ak,1
-PUNJAB,western_union,Kotli Loharan  West,1
-AZADJAMMUANDKASH,western_union,Kotli A K,1
-AZADJAMMUANDKASH,western_union,Potha Sensa,1
-AZADJAMMUANDKASH,western_union,Sensa A K,2
-PUNJAB,western_union,Mb Din,1
-PUNJAB,western_union,Choa Saidan Shah,4
-PUNJAB,western_union,Jatli,1
-PUNJAB,western_union,Sambrial Sialkot,1
-PUNJAB,western_union,Vanike Tarar,1
-PUNJAB,western_union,Vaniki Tarar,1
-PUNJAB,western_union,Ghakhar Mandi,4
-PUNJAB,western_union,Miani,1
-PUNJAB,western_union,Pinanwal,2
-PUNJAB,western_union,Ghakhar,1
-AZADJUMUKASHMIR,western_union,Muneel,1
-PUNJAB,western_union,Ghakkar,1
-PUNJAB,western_union,Sohawa,2
-PUNJAB,western_union,Bhu Ahsan,1
-PUNJAB,western_union,Lalamusa,13
-PUNJAB,western_union,Sambhrial,1
-PUNJAB,western_union,Saigolabad,1
-PUNJAB,western_union,Sukho,1
-PUNJAB,western_union,Kallarsyedan,1
-PUNJAB,western_union,Mirpur A K,2
-PUNJAB,western_union,Jaura Sian,1
-PUNJAB,western_union,Barmusa,1
-AZADJAMMUANDKASH,western_union,Chungpur,1
-AZADJAMMUANDKASH,western_union,Sehar Mandi,1
-PUNJAB,western_union,Daultala,5
-PUNJAB,western_union,Kandan Sayan,1
-PUNJAB,western_union,Ahmad Nagar,1
-PUNJAB,western_union,Malakwal,10
-AZADJAMMUANDKASH,western_union,Khooirata,1
-PUNJAB,western_union,Sahowala,1
-PUNJAB,western_union,Mitranwali,1
-PUNJAB,western_union,Ali Pur Chattaha,1
-PUNJAB,western_union,Sui Chemian,1
-AZADJAMMUANDKASH,western_union,Nar A K,2
-AZADJAMMUANDKASHMIR,western_union,Mirpur,11
-PUNJAB,western_union,Verpal,1
-PUNJAB,western_union,Mandi Bahuddin,5
-PUNJAB,western_union,Rukkan,1
-PUNJAB,western_union,Alipurchatta,2
-PUNJAB,western_union,Ali Pur Chattha,1
-PUNJAB,western_union,Ali Pur Chatta,1
-PUNJAB,western_union,Chawinda,1
-PUNJAB,western_union,Gunnianwala More,1
-PUNJAB,western_union,Mulhal Mughlan,1
-AZADJAMMUANDKASH,western_union,Ratta,1
-PUNJAB,western_union,Pindi Gujran,1
-PUNJAB,western_union,Talwara,1
-PUNJAB,western_union,Gujjar Khan,3
-PUNJAB,western_union,Beval,1
-PUNJAB,western_union,Kallar Syedan Rawalpindi,1
-PUNJAB,western_union,Bewal,1
-PUNJAB,western_union,Mouza Gojra,1
-PUNJAB,western_union,Kanniyal,1
-PUNJAB,western_union,Chak Chakora,1
-PUNJAB,western_union,Allahabad  Wazirabad,1
-PUNJAB,western_union,Kunjah,2
-KHYBERPAKHTUNKHWA,western_union,Tanda,1
-PUNJAB,western_union,Qazian,1
-PUNJAB,western_union,Distt  Gujrat,2
-PUNJAB,western_union,Distt  Rawalpindi,1
-PUNJAB,western_union,Bhagowal Kalan,1
-AZADJAMMUANDKASH,western_union,Charohi,2
-AZADJAMMUANDKASH,western_union,Mirpur A K,7
-PUNJAB,western_union,Alipur Chattha,1
-AZADJAMMUANDKASH,western_union,Potha Sher,1
-PUNJAB,western_union,Harya Railway Station,1
-AZADJAMMUANDKASH,western_union,Chattro,2
-PUNJAB,western_union,Karianwala  Gujrat,1
-PUNJAB,western_union,Bhadana,1
-PUNJAB,western_union,Gojra  M B Din,1
-AZADJAMMUANDKASH,western_union,Hamidpur Colony,1
-AZADJAMMUANDKASH,western_union,Khanabad,2
-PUNJAB,western_union,Jalalpur Jatta,2
-PUNJAB,western_union,Jalalpur Jatan,1
-PUNJAB,western_union,Jalalpur Jattan,7
-PUNJAB,western_union,Jalal Pur Jattan,1
-PUNJAB,western_union,Distt Gujrat,1
-AZADJAMMUANDKASHMIR,western_union,Dadyal,3
-AZADJAMMUANDKASH,western_union,Chkwal,1
-AZADJAMMUANDKASH,western_union,Ratta Cross,1
-AZADJAMMUANDKASH,western_union,Bhimber Ak,1
-PUNJAB,western_union,"Sohawa, Dist Jhelum",1
-PUNJAB,western_union,Gumti,1
-PUNJAB,western_union,Jalalpur Sobtian,1
-AZADJAMMUANDKASH,western_union,Chaksawari A K,1
-AZADJAMMUANDKASH,western_union,Khadimabad,2
-PUNJAB,western_union,Mandi Bahauddin G T Area,1
-AZADJAMMUANDKASH,western_union,Kandor,1
-AZADJAMMUANDKASH,western_union,Charoi A K,1
-AZADJAMMUANDKASH,western_union,Bheli Bathar,2
-AZADJAMMUANDKASH,western_union,Chakswari,2
-AZADJAMMUANDKASH,western_union,Siakh,1
-AZADJAMMUANDKASH,western_union,Dhangri Bala,1
-AZADJAMMUANDKASH,western_union,Bindi,1
-AZADJAMMUANDKASH,western_union,Barnala A K,1
-PUNJAB,western_union,Pahrianwali,2
-PUNJAB,western_union,Distr Mandibahauddin,1
-PUNJAB,western_union,Pharianwali,1
-PUNJAB,western_union,"Phalia, Pharianwali",1
-PUNJAB,western_union,Domeli,1
-PUNJAB,western_union,Lehri,1
-AZADJAMMUANDKASH,western_union,Islam Garh,1
-PUNJAB,western_union,Mandi Baha Ud Din,1
-PUNJAB,western_union,Mandi Bahauiddin,1
-AZADJAMMUANDKASH,western_union,Akalgarh,2
-PUNJAB,western_union,Sohawa Bolani,1
+PB,western_union,Pindi Bhattian,2
+PB,western_union,Gulyana,2
+PB,western_union,Sial More Jan Mohamad Wala,1
+JK,western_union,Khaigala,1
+PB,western_union,Lallian,1
+PB,western_union,Khanqah Dogran,1
+PB,western_union,Bharakahu,1
+KP,western_union,Rawalakot,1
+PB,western_union,Sukheki,1
+JK,western_union,Pounch,1
+JK,western_union,Dhirkot A K,1
+IS,western_union,Naseerabad,1
+KP,western_union,Aliot,1
+JK,western_union,Kotli,31
+PB,western_union,Jhabran,1
+PB,western_union,Rawalipindi,1
+PB,western_union,Wando,1
+PB,western_union,Kotli Sattian,2
+PB,western_union,Pasrur,9
+PB,western_union,Pasroor,1
+PB,western_union,Rawalpinid,2
+PB,western_union,Sialkot/chawinda,1
+PB,western_union,Tehsil Pasrur Distt  Sialkot,1
+PB,western_union,Dhamthal,1
+PB,western_union,Mandra,1
+PB,western_union,Kumbar,1
+PB,western_union,Kamonke,1
+PB,western_union,Fetah Jang,1
+IS,western_union,Tarlai Kalan,2
+JK,western_union,Khui Ratta,1
+PB,western_union,Tarlaikalan,1
+JK,western_union,Hajira,2
+JK,western_union,Hajira A K,1
+SD,western_union,Mirpur,1
+PB,western_union,Bhalwal,10
+PB,western_union,Ali Pur Chatha,2
+PB,western_union,Kamokey,1
+PB,western_union,Tatlay Aali,1
+PB,western_union,Siranwali,1
+PB,western_union,Noshehra Virkan,1
+PB,western_union,Lalliani,1
+IS,western_union,Islambad,1
+PB,western_union,Sardarpur Noon,1
+PB,western_union,Miani Adda,1
+PB,western_union,Miani  Chakwal,1
+IS,western_union,Lahore,1
+PB,western_union,Khour,1
+PB,western_union,Kotmomin,1
+PB,western_union,Nowshera Virkan,2
+PB,western_union,Sudhnoti,1
+PB,western_union,Bhaun,1
+PB,western_union,Pind Dadan Khan,4
+PB,western_union,Mahal Jando Key,1
+IS,western_union,Lohi Bheer,1
+PB,western_union,Wadala Sandhuan,1
+IS,western_union,Rawalpindi,2
+PB,western_union,Kaleki Mandi,1
+PB,western_union,Mandiala Tega,1
+IS,western_union,Humak,1
+PB,western_union,Satrah,1
+JK,western_union,Tangi Gala,1
+JK,western_union,Sehnsa,1
+PB,western_union,Balkassar,1
+JK,western_union,Kala Dab,1
+IS,western_union,Sihala,1
+PB,western_union,Mughal,1
+PB,western_union,Budha Goraya,1
+PB,western_union,Kalojo Mureed,1
+PB,western_union,Wapda Town Gujranwala City  Dt,1
+PB,western_union,Jalalpur Bhattain,1
+PB,western_union,Jalalpur Bhattian,2
+PB,western_union,Rawalpidi,1
+PB,western_union,Kahuta,6
+IS,western_union,Rawat,1
+PB,western_union,Badiana,1
+PB,western_union,Chak Beli Khan,2
+PB,western_union,Bhera,6
+PB,western_union,Qila Mian Singh,1
+PB,western_union,Kallar Kahar,2
+PB,western_union,Khairpur  Chakwal,1
+PB,western_union,Khair Pur,1
+PB,western_union,Chaprar,1
+PB,western_union,Salam,1
+PB,western_union,Dalowali,1
+PB,western_union,Jhai,1
+PB,western_union,Kotla,3
+PB,western_union,Eminabad,1
+PB,western_union,Quetta,1
+PB,western_union,Sabz Peer,1
+PB,western_union,Fatomand,1
+PB,western_union,Dist Sialkot,1
+PB,western_union,Thanil Fatuhi,1
+PB,western_union,Beor,1
+PB,western_union,Sailkot,1
+PB,western_union,Silakot,1
+PB,western_union,Adda Jang More,1
+PB,western_union,Bhabra,1
+PB,western_union,Sambrial,11
+PB,western_union,Nokhar,1
+PB,western_union,Gujranwala-imd,1
+PB,western_union,Uggoki Sialkot,1
+PB,western_union,Qila Didar Singh,2
+PB,western_union,Ghuinke,1
+PB,western_union,Qilla D Singh,1
+PB,western_union,Adalat Garah,1
+PB,western_union,Kharota Syedan,1
+PB,western_union,Kapoorwali,1
+PB,western_union,Roras,1
+PB,western_union,Shah Bagh,1
+PB,western_union,Qila Deedar Singh,1
+PB,western_union,Godhapur,1
+PB,western_union,Gohadpur,1
+PB,western_union,Wazirabad,32
+PB,western_union,Dalwal,1
+JK,western_union,Kakra Town,1
+PB,western_union,Motra,1
+PB,western_union,Kotli Loharan,1
+PB,western_union,Rahwali,1
+PB,western_union,Gt Road Gujranwala,1
+JK,western_union,Fateh Pur,1
+PB,western_union,Wahullah,1
+PB,western_union,Kotli Lohran,1
+PB,western_union,Dhudial,2
+JK,western_union,Kotli Ak,1
+PB,western_union,Kotli Loharan  West,1
+JK,western_union,Kotli A K,1
+JK,western_union,Potha Sensa,1
+JK,western_union,Sensa A K,2
+PB,western_union,Mb Din,1
+PB,western_union,Choa Saidan Shah,4
+PB,western_union,Jatli,1
+PB,western_union,Sambrial Sialkot,1
+PB,western_union,Vanike Tarar,1
+PB,western_union,Vaniki Tarar,1
+PB,western_union,Ghakhar Mandi,4
+PB,western_union,Miani,1
+PB,western_union,Pinanwal,2
+PB,western_union,Ghakhar,1
+JK,western_union,Muneel,1
+PB,western_union,Ghakkar,1
+PB,western_union,Sohawa,2
+PB,western_union,Bhu Ahsan,1
+PB,western_union,Lalamusa,13
+PB,western_union,Sambhrial,1
+PB,western_union,Saigolabad,1
+PB,western_union,Sukho,1
+PB,western_union,Kallarsyedan,1
+PB,western_union,Mirpur A K,2
+PB,western_union,Jaura Sian,1
+PB,western_union,Barmusa,1
+JK,western_union,Chungpur,1
+JK,western_union,Sehar Mandi,1
+PB,western_union,Daultala,5
+PB,western_union,Kandan Sayan,1
+PB,western_union,Ahmad Nagar,1
+PB,western_union,Malakwal,10
+JK,western_union,Khooirata,1
+PB,western_union,Sahowala,1
+PB,western_union,Mitranwali,1
+PB,western_union,Ali Pur Chattaha,1
+PB,western_union,Sui Chemian,1
+JK,western_union,Nar A K,2
+PB,western_union,Verpal,1
+PB,western_union,Mandi Bahuddin,5
+PB,western_union,Rukkan,1
+PB,western_union,Alipurchatta,2
+PB,western_union,Ali Pur Chattha,1
+PB,western_union,Ali Pur Chatta,1
+PB,western_union,Chawinda,1
+PB,western_union,Gunnianwala More,1
+PB,western_union,Mulhal Mughlan,1
+JK,western_union,Ratta,1
+PB,western_union,Pindi Gujran,1
+PB,western_union,Talwara,1
+PB,western_union,Gujjar Khan,3
+PB,western_union,Beval,1
+PB,western_union,Kallar Syedan Rawalpindi,1
+PB,western_union,Bewal,1
+PB,western_union,Mouza Gojra,1
+PB,western_union,Kanniyal,1
+PB,western_union,Chak Chakora,1
+PB,western_union,Allahabad  Wazirabad,1
+PB,western_union,Kunjah,2
+KP,western_union,Tanda,1
+PB,western_union,Qazian,1
+PB,western_union,Distt  Gujrat,2
+PB,western_union,Distt  Rawalpindi,1
+PB,western_union,Bhagowal Kalan,1
+JK,western_union,Charohi,2
+JK,western_union,Mirpur A K,7
+PB,western_union,Alipur Chattha,1
+JK,western_union,Potha Sher,1
+PB,western_union,Harya Railway Station,1
+JK,western_union,Chattro,2
+PB,western_union,Karianwala  Gujrat,1
+PB,western_union,Bhadana,1
+PB,western_union,Gojra  M B Din,1
+JK,western_union,Hamidpur Colony,1
+JK,western_union,Khanabad,2
+PB,western_union,Jalalpur Jatta,2
+PB,western_union,Jalalpur Jatan,1
+PB,western_union,Jalalpur Jattan,7
+PB,western_union,Jalal Pur Jattan,1
+PB,western_union,Distt Gujrat,1
+JK,western_union,Chkwal,1
+JK,western_union,Ratta Cross,1
+JK,western_union,Bhimber Ak,1
+PB,western_union,"Sohawa, Dist Jhelum",1
+PB,western_union,Gumti,1
+PB,western_union,Jalalpur Sobtian,1
+JK,western_union,Chaksawari A K,1
+JK,western_union,Khadimabad,2
+PB,western_union,Mandi Bahauddin G T Area,1
+JK,western_union,Kandor,1
+JK,western_union,Charoi A K,1
+JK,western_union,Bheli Bathar,2
+JK,western_union,Chakswari,2
+JK,western_union,Siakh,1
+JK,western_union,Dhangri Bala,1
+JK,western_union,Bindi,1
+JK,western_union,Barnala A K,1
+PB,western_union,Pahrianwali,2
+PB,western_union,Distr Mandibahauddin,1
+PB,western_union,Pharianwali,1
+PB,western_union,"Phalia, Pharianwali",1
+PB,western_union,Domeli,1
+PB,western_union,Lehri,1
+JK,western_union,Islam Garh,1
+PB,western_union,Mandi Baha Ud Din,1
+PB,western_union,Mandi Bahauiddin,1
+JK,western_union,Akalgarh,2
+PB,western_union,Sohawa Bolani,1
 UNKNOWN,western_union,Mangowal,1
-PUNJAB,western_union,Mangowal Gharbi,2
-PUNJAB,western_union,Madina Syedan,1
-KHYBERPAKHTOONKHAWA,western_union,Mardan,1
-PUNJAB,western_union,Prince Chowk Gujrat,1
-PUNJAB,western_union,Deona Mandi,1
-BALOCHISTAN,western_union,Qillasaifullah,1
-AZADJAMMUANDKASH,western_union,Gujrat,1
-AZADJAMMUANDKASH,western_union,Mirpur  A K,4
-PUNJAB,western_union,Azad Jammu Kashir,1
-AZADJAMMUANDKASHMIR,western_union,New Mirpur,1
-PUNJAB,western_union,Mangla,1
-PUNJAB,western_union,Daulat Nagar,1
-PUNJAB,western_union,Mandi Bahau Din,1
-PUNJAB,western_union,Mandi Baahuddin,1
-PUNJAB,western_union,Mandi Bahawaldin,1
-PUNJAB,western_union,Jholana,1
-PUNJAB,western_union,Chaillianwala,1
-PUNJAB,western_union,Mandi Baha Uddin,1
-AZADKASHMIR,western_union,Mirpur,1
-AZADJAMMUANDKASH,western_union,Mirpur Ak,1
-AZADJAMMUANDKASH,western_union,Kakra Town A K,1
-AZADJAMMUANDKASHMIR,western_union,Bhimber,1
-AZADJAMMUANDKASH,western_union,Mangla Colony,2
-PUNJAB,western_union,Gujtat,1
-PUNJAB,western_union,Lala Moosa,1
-PUNJAB,western_union,Bhaddar,1
-AZADJAMMUANDKASH,western_union,Mangla,1
-PUNJAB,western_union,Lala Musa,4
-AZADJAMMUANDKASH,western_union,Khambal,2
-AZADJAMMUANDKASH,western_union,Blah Sangote,1
-AZADJAMMUANDKASH,western_union,Bhimber A K,2
-AZADJAMMUANDKASH,western_union,Sangot A K,1
-AZADJAMMUANDKASH,western_union,Chachian A K,1
-PUNJAB,western_union,Nakoodar,1
-AZADJAMMUANDKASH,western_union,Jatlan Branch Mirpur  Ak,1
-PUNJAB,western_union,Nakodar,1
-PUNJAB,western_union,Mangla Hamlet,1
-AZADJAMMUANDKASH,western_union,Jatlan,3
-PUNJAB,western_union,Tariq Abaad,1
-PUNJAB,western_union,Dinga,10
-PUNJAB,western_union,Distt  Rahim Yar Khan,1
-AZADJAMMUANDKASH,western_union,District  Courts   Mirpur  Ak,1
-AZADJAMMUANDKASH,western_union,Distt Bhimber,1
-PUNJAB,western_union,Chanan Ghakhar,1
-KHYBERPAKHTUNKHWA,western_union,Mandian Mirpur,1
-PUNJAB,western_union,Panjan Kissana,1
-PUNJAB,western_union,Jahangir,1
-AZADJAMMUANDKASH,western_union,Jhelum,2
-PUNJAB,western_union,Bhau Ghaseetpur,1
-PUNJAB,western_union,Kala Dev,1
-KHYBERPAKHTUNKHWA,western_union,Kharian,1
-PUNJAB,western_union,Jandanwal,1
-PUNJAB,western_union,Doga Tehal,1
-PUNJAB,western_union,Dak Chibban,1
-PUNJAB,western_union,Jhellum,1
-PUNJAB,western_union,Tehsil Kharian Distt  Gujrat,1
-PUNJAB,western_union,Chak Almas,1
-PUNJAB,western_union,Dhoria,1
-PUNJAB,western_union,Mandeer Kharian,1
-PUNJAB,western_union,Puran,1
-PUNJAB,western_union,Kotla Arab Ali Khan(gujrat),1
-PUNJAB,western_union,Khariyan,1
-PUNJAB,western_union,Kharain,1
-PUNJAB,western_union,Chak Sikandar,1
-PUNJAB,western_union,Jaddah,1
-PUNJAB,western_union,Islamabad,1
-PUNJAB,zellbury_pk,Arifwala,1
-SINDH,zellbury_pk,Karachi,5
-PUNJAB,zellbury_pk,Islamabad,1
-PUNJAB,zellbury_pk,Daska,1
-PUNJAB,zellbury_pk,Lahore,5
-PUNJAB,zellbury_pk,Gujranwala,2
-PUNJAB,zellbury_pk,Faisalabad,2
-BALOCHISTAN,zellbury_pk,Quetta,2
-PUNJAB,zellbury_pk,Multan,1
-PUNJAB,zellbury_pk,Khanewal,1
-PUNJAB,zellbury_pk,Sialkot,2
-KHYBERPAKHTUNKHWA,zellbury_pk,Mardan,1
-KHYBERPAKHTUNKHWA,zellbury_pk,Muzaffarabad,2
-KHYBERPAKHTUNKHWA,zellbury_pk,Swat,1
-SINDH,zellbury_pk,Sukkur,1
-PUNJAB,zellbury_pk,Rahim Yar Khan,1
-PUNJAB,zellbury_pk,Narowal,1
-PUNJAB,zellbury_pk,Okara,1
-PUNJAB,zellbury_pk,Sahiwal,1
-PUNJAB,zellbury_pk,Sargodha,1
-KHYBERPAKHTUNKHWA,zellbury_pk,Peshawar,1
+PB,western_union,Mangowal Gharbi,2
+PB,western_union,Madina Syedan,1
+PB,western_union,Prince Chowk Gujrat,1
+PB,western_union,Deona Mandi,1
+BA,western_union,Qillasaifullah,1
+JK,western_union,Gujrat,1
+JK,western_union,Mirpur  A K,4
+PB,western_union,Azad Jammu Kashir,1
+JK,western_union,New Mirpur,1
+PB,western_union,Mangla,1
+PB,western_union,Daulat Nagar,1
+PB,western_union,Mandi Bahau Din,1
+PB,western_union,Mandi Baahuddin,1
+PB,western_union,Mandi Bahawaldin,1
+PB,western_union,Jholana,1
+PB,western_union,Chaillianwala,1
+PB,western_union,Mandi Baha Uddin,1
+JK,western_union,Mirpur Ak,1
+JK,western_union,Kakra Town A K,1
+JK,western_union,Mangla Colony,2
+PB,western_union,Gujtat,1
+PB,western_union,Lala Moosa,1
+PB,western_union,Bhaddar,1
+JK,western_union,Mangla,1
+PB,western_union,Lala Musa,4
+JK,western_union,Khambal,2
+JK,western_union,Blah Sangote,1
+JK,western_union,Bhimber A K,2
+JK,western_union,Sangot A K,1
+JK,western_union,Chachian A K,1
+PB,western_union,Nakoodar,1
+JK,western_union,Jatlan Branch Mirpur  Ak,1
+PB,western_union,Nakodar,1
+PB,western_union,Mangla Hamlet,1
+JK,western_union,Jatlan,3
+PB,western_union,Tariq Abaad,1
+PB,western_union,Dinga,10
+PB,western_union,Distt  Rahim Yar Khan,1
+JK,western_union,District  Courts   Mirpur  Ak,1
+JK,western_union,Distt Bhimber,1
+PB,western_union,Chanan Ghakhar,1
+KP,western_union,Mandian Mirpur,1
+PB,western_union,Panjan Kissana,1
+PB,western_union,Jahangir,1
+JK,western_union,Jhelum,2
+PB,western_union,Bhau Ghaseetpur,1
+PB,western_union,Kala Dev,1
+KP,western_union,Kharian,1
+PB,western_union,Jandanwal,1
+PB,western_union,Doga Tehal,1
+PB,western_union,Dak Chibban,1
+PB,western_union,Jhellum,1
+PB,western_union,Tehsil Kharian Distt  Gujrat,1
+PB,western_union,Chak Almas,1
+PB,western_union,Dhoria,1
+PB,western_union,Mandeer Kharian,1
+PB,western_union,Puran,1
+PB,western_union,Kotla Arab Ali Khan(gujrat),1
+PB,western_union,Khariyan,1
+PB,western_union,Kharain,1
+PB,western_union,Chak Sikandar,1
+PB,western_union,Jaddah,1
+PB,western_union,Islamabad,1
+PB,zellbury_pk,Arifwala,1
+SD,zellbury_pk,Karachi,5
+PB,zellbury_pk,Islamabad,1
+PB,zellbury_pk,Daska,1
+PB,zellbury_pk,Lahore,5
+PB,zellbury_pk,Gujranwala,2
+PB,zellbury_pk,Faisalabad,2
+BA,zellbury_pk,Quetta,2
+PB,zellbury_pk,Multan,1
+PB,zellbury_pk,Khanewal,1
+PB,zellbury_pk,Sialkot,2
+KP,zellbury_pk,Mardan,1
+KP,zellbury_pk,Muzaffarabad,2
+KP,zellbury_pk,Swat,1
+SD,zellbury_pk,Sukkur,1
+PB,zellbury_pk,Rahim Yar Khan,1
+PB,zellbury_pk,Narowal,1
+PB,zellbury_pk,Okara,1
+PB,zellbury_pk,Sahiwal,1
+PB,zellbury_pk,Sargodha,1
+KP,zellbury_pk,Peshawar,1

@@ -5,6 +5,10 @@ Novara,arcaplanet_it,,unknown,Arcaplanet
 Oleggio,arcaplanet_it,,unknown,Arcaplanet
 Castelletto Sopra Ticino,arcaplanet_it,,unknown,Arcaplanet
 Romagnano Sesia,arcaplanet_it,,unknown,Arcaplanet
+Sesto San Giovanni,avis,,unknown,Avis Italy Sesto San Giovanni
+Bardolino VR,avis,,unknown,Avis Italy Bardolino VR
+Terranuova Braccio,avis,,unknown,Avis Italy Terranuova Braccio
+Genova,avis,,unknown,Avis Italy Genova Airport
 NOVARA,bmw_group,,unknown,AUTOTORINO SPA
 GALLIATE,bmw_group,,unknown,ACTIV MOTOR SRL
 NOVARA,carrefour_it,,unknown,Carrefour Market C.SO RISORGIMENTO 26/A - NOVARA (NO)
@@ -25,10 +29,13 @@ unknown,conad_it,VIA ROMA 145 28017 SAN MAURIZIO D'OPAGLIO,unknown,Conad City
 unknown,conad_it,VIA CIRCONVALLAZIONE 15 28010 MIASINO,unknown,unknown
 unknown,conad_it,CORSO ROMA 60 28028 PETTENASCO,unknown,Conad City
 unknown,conad_it,Piazza della Vittoria 8 28011 ARMENO,unknown,unknown
+Chiavari,dan_john,,unknown,Dan John Chiavari
 Romagnano Sesia (NO),deichmann,,unknown,DEICHMANN negozio Romagnano Sesia (NO) Via Maria Adriana Prolo
+Genova,deichmann,,unknown,DEICHMANN negozio Genova Via Sestri 184-186
 Novara,gamestop_it,,unknown,NOVARA
 Romagnano Sesia,gamestop_it,,unknown,ROMAGNANO SESIA
 Vicolungo,hugo_boss,,unknown,BOSS Outlet
+Novara,lovisa,,unknown,Lovisa
 PARUZZARO,moneygram,,unknown,POSTE ITALIANE
 PETTENASCO,moneygram,,unknown,POSTE ITALIANE
 TRECATE,moneygram,,unknown,BISMELLAH SAS
@@ -52,6 +59,15 @@ unknown,remax_it,Via Antonio Gramsci 5 28041 Arona NO Italia,unknown,RE/MAX Lake
 unknown,remax_it,Via Giotto 2 28100 Novara NO Italia,unknown,RE/MAX Supreme
 unknown,remax_it,Corso Cavour 66 28040 Dormelletto NO Italia,unknown,RE/MAX Wings
 unknown,skoda,,unknown,AUTOARONA S.P.A.
+Giulianova,tigota_it,,unknown,Tigotà
+Ovada,tigota_it,,unknown,Tigotà
+Novara,tigota_it,,unknown,Tigotà
+Genova,tigota_it,,unknown,Tigotà
+Novedrate,tigota_it,,unknown,Tigotà
+Nova Milanese,tigota_it,,unknown,Tigotà
+Santa Maria,tigota_it,,unknown,Tigotà
+Serravalle Scrivia,vans,,unknown,VANS Outlet Serravalle
+Vicolungo (NO),vans,,unknown,VANS Outlet Vicolungo
 ROMAGNANO SESIA,visa,,unknown,unknown
 TRECATE,visa,,unknown,unknown
 BORGOMANERO,visa,,unknown,unknown
@@ -98,4 +114,26 @@ PELLA,visa,,unknown,unknown
 MEINA,visa,,unknown,unknown
 NEBBIUNO,visa,,unknown,unknown
 LESA,visa,,unknown,unknown
+Moneglia,western_union,,unknown,CALABRO ALBERTO
+Sestri Levante,western_union,,unknown,COMUNICANDO DI GAMBETTA ALDO MAURIZIO
+Chiavari,western_union,,unknown,PERAZZO MARIO
+Lavagna,western_union,,unknown,AZZOLINAVALENTINA
+Arona,western_union,,unknown,BPS ARONA 482
+Santa Margherita Ligure,western_union,,unknown,TABACCHERIA CENTRALE DI LAVALLE ALBERT
+Rapallo,western_union,,unknown,MOREIRA PICO YESICA ALEXANDRA
+Ameno,western_union,,unknown,TONDINA EDOARDO DANIELE
+Romentino,western_union,,unknown,OCCHETTA MASSIMO
+Recco,western_union,,unknown,TRAVERSO GIORGIO
+Cerano,western_union,,unknown,KARAM MINI MARKET DI HUSSAIN IRFAN
+Grignasco,western_union,,unknown,QUIRICO ALESSANDRO
+Montoggio,western_union,,unknown,TABACCHERIA MONTOGGIO DI GHIGL ALESSA
+Genoa,western_union,,unknown,AL JOBIN
+Genova,western_union,,unknown,BONACCURSO ELISA
+Borgomanero,western_union,,unknown,DE LA CRUZ BEATO ERICK RAFAEL
+Oleggio,western_union,,unknown,ZOCCHI DEBORA
+Cameri,western_union,,unknown,TROMBELLA ANIELLO CIRO
+Trecate,western_union,,unknown,MINITECH DI MAHMOOD YASSER
+Novara,western_union,,unknown,EUROPE TRADING SRLS
+Borgolavezzaro,western_union,,unknown,GONELLA SILVIA
+Cogoleto,western_union,,unknown,BIAMONTI FRANCESCO
 Novara,yves_rocher_it,,unknown,Yves Rocher Italia

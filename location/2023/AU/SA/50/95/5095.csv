@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25897099,aldi_sud_au,ALDI Mawson Lakes,,,South Australia,,AU,+61 132534,https://store.aldi.com.au/sa/mawson-lakes/1-7-main-street,Mo-We 08:30-20:00; Th 08:30-21:00; Fr 08:30-20:00; Sa 08:00-17:00; Su 09:00-17:00,ALDI,Q41171672
 AU-1597,anytime_fitness,Anytime Fitness,,Mawson Lakes,SA,,AU,+61 8 8262 5594,https://anytimefitness.com.au/gyms/au-1597/mawson-lakes-sa-5095/,,Anytime Fitness,Q4778364
 RED0014312,australia_post_au,,,MAWSON LAKES,SA,,AU,,,,Australia Post,Q1142936
 RED0016682,australia_post_au,,,MAWSON LAKES,SA,,AU,,,,Australia Post,Q1142936
@@ -25,6 +26,9 @@ RED0016679,australia_post_au,,,POORAKA,SA,,AU,,,,Australia Post,Q1142936
 https://www.nandos.com.au/restaurants/sa/mawson-lakes,nandos,MAWSON LAKES,,Mawson Lakes,SA,,AU,+61 1300 626 367,https://www.nandos.com.au/restaurants/sa/mawson-lakes,,Nando's,Q3472954
 NMA30371,nissan_europe,Lakeside Nissan,,POORAKA,SA,,AU,+61 8 8200 6000,http://www.lakesidenissan.com.au,,Nissan,Q20165
 OF5216,oporto_au,Mawson Lakes,,Mawson Lake,SA,,AU,+61 8 8200 5631,https://www.oporto.com.au/locations/mawson-lakes,Mo-Su 10:00-00:00,Oporto,Q4412342
+339,otr_au,OTR Mawson Lakes,,Mawson Lakes,South Australia,,AU,,https://www.otr.com.au/locations/mawson-lakes-7-9-central-link/otr-mawson-lakes/,,OTR,Q116394019
+16,otr_au,OTR Pooraka,,Pooraka,South Australia,,AU,,https://www.otr.com.au/locations/pooraka-126-bridge-road/otr-pooraka/,,OTR,Q116394019
+1464,ray_white_au_nz,Ray White Mawson Lakes,,Mawson Lakes,South Australia,,AU,+61 8 8349 6688,http://www.raywhitemawsonlakes.com.au/,,Ray White,Q81077729
 2562,terry_white_chemmart_au,TerryWhite Chemmart Mawson Place,,Mawson Lakes,SA,,AU,+61 8 8262 2513,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-mawson-place,Mo-Fr 09:00-17:30; Sa 09:00-17:00,Terry White Chemmart,Q24089773
 1930,terry_white_chemmart_au,TerryWhite Chemmart Mawson Central,,Mawson Lakes,SA,,AU,+61 8 8262 9225,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-mawson-central,Mo-Fr 08:30-20:30; Sa-Su 09:00-17:00,Terry White Chemmart,Q24089773
 31ecf114-bc78-44fa-85a3-5e44adb10d13,thirsty_camel_au,Mawson Lakes Hotel,"10 Main Street, Mawson Lakes",,SA,,AU,+61 8 8360 3500,https://www.thirstycamel.com.au/stores/mawson-lakes-hotel,Mo-Th 09:00-22:00; Fr-Sa 09:00-23:00; Su 10:00-21:00,Thirsty Camel,Q113503937
@@ -34,6 +38,7 @@ OF5216,oporto_au,Mawson Lakes,,Mawson Lake,SA,,AU,+61 8 8200 5631,https://www.op
 ,visa,,,POORAKA,SA,,AU,,,,,
 ,visa,,,POORAKA,SA,,AU,,,,,
 ,visa,,,MAWSON LAKES,SA,,AU,,,,,
+,visa,,,MAWSON LAKES,SOUTH AUSTRALIA,,AU,,,,,
 ,visa,,,MAWSON LAKES,SA,,AU,,,,,
 ,visa,,,POORAKA,SA,,AU,,,,,
 ,visa,,,MODBURY,SA,,AU,,,,,

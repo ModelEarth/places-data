@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406641,aldi_sud_au,ALDI Gisborne,,,Victoria,,AU,+61 132534,https://store.aldi.com.au/vic/gisborne/45-aitken-street,Mo-Su 08:30-20:00,ALDI,Q41171672
 RED0009572,australia_post_au,,,GISBORNE,VIC,,AU,,,,Australia Post,Q1142936
 31887895_UPL,australia_post_au,Gisborne Parcel Locker,,GISBORNE,VIC,,AU,,,24/7,Australia Post,Q1142936
 333374_PO,australia_post_au,GISBORNE POST SHOP,,GISBORNE,VIC,,AU,+61 131318,,,Australia Post,Q1142936
@@ -10,12 +11,14 @@ RED0009573,australia_post_au,,,GISBORNE,VIC,,AU,,,,Australia Post,Q1142936
 3797,coles_au,Gisborne,,Gisborne,VIC,,AU,+61 3 9075 1305,,,Liquorland,Q2283837
 384001,commonwealth_bank_au,Gisborne,,Gisborne,VIC,,AU,,,,Commonwealth Bank,Q285328
 384002,commonwealth_bank_au,Gisborne,,Gisborne,VIC,,AU,,,,Commonwealth Bank,Q285328
+64,ferguson_plarres_bakehouse_au,Gisborne,"22 Brantome Street, Gisborne VIC 3437, Australia ",Gisborne,Victoria,,AU,+61 3 5420 7975,https://www.fergusonplarre.com.au/gisborne,Mo-Fr 07:30-16:00; Sa 08:00-14:30; Su 09:00-13:30,Ferguson Plarre's Bakehouse,Q5444249
 9501377,mcdonalds_qstore,GISBORNE,,Gisborne,VIC,,AU,+61 3 5420 7520,,24/7,McDonald's,Q38076
 3032,petstock_au,Petstock Gisborne,,Gisborne,VIC,,AU,+61 3 5428 2381,https://www.petstock.com.au/pages/store/petstock-gisborne,Mo-Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-15:00,Petstock,Q106540728
 XQZJ,telstra_au,Gisborne,,Gisborne,VIC,,AU,+61 1800 431 264,,Mo-Fr 09:00-17:30; Sa 09:00-17:00,Telstra,Q721162
 3b20c842-b087-4b41-b2b0-794213f133f2,thirsty_camel_au,Victorian Tavern,"22 Aitken Street, GISBORNE",,VIC,,AU,+61 3 5428 2410,https://www.thirstycamel.com.au/stores/victorian-tavern,Mo-Th 11:00-21:00; Fr-Sa 11:00-23:00; Su 11:00-21:00,Thirsty Camel,Q113503937
 ,visa,,,GISBORNE,VIC,,AU,,,,,
 ,visa,,,GISBORNE,VIC,,AU,,,,,
+,visa,,,GISBORNE,VICTORIA,,AU,,,,,
 ,visa,,,GISBORNE,VIC,,AU,,,,,
 ,visa,,,GISBORNE,VIC,,AU,,,,,
 e9d7f22da139a8f9fb6e5658b1541573,western_union,AUSTRALIA POST,,Gisborne,VIC,,AU,+61 1800 501 500,https://location.westernunion.com/au/vic/gisborne/e9d7f22da139a8f9fb6e5658b1541573,Mo-Fr 09:00-17:00; Sa 09:00-12:30,Western Union,Q861042

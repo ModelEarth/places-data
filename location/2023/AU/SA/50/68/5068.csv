@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25897092,aldi_sud_au,ALDI Kensington Park,,,South Australia,,AU,+61 132534,https://store.aldi.com.au/sa/kensington-park/398-magill-road,Mo-We 08:30-20:00; Th 08:30-21:00; Fr 08:30-20:00; Sa 08:00-17:00; Su 09:00-17:00,ALDI,Q41171672
 AU-1214,anytime_fitness,Anytime Fitness,,St Morris,SA,,AU,+61 8 8332 5011,https://anytimefitness.com.au/gyms/au-1214/st-morris-sa-5068/,,Anytime Fitness,Q4778364
 RED0016510,australia_post_au,,,KENSINGTON GARDENS,SA,,AU,,,,Australia Post,Q1142936
 RED0016506,australia_post_au,,,ST MORRIS,SA,,AU,,,,Australia Post,Q1142936
@@ -27,6 +28,9 @@ RED0017774,australia_post_au,,,MARRYATVILLE,SA,,AU,,,,Australia Post,Q1142936
 kensingtonunley,lj_hooker_au_nz,LJ Hooker Kensington | Unley,,KENSINGTON PARK,SA,,AU,+61 8 8431 6088,https://kensingtonunley.ljhooker.com.au,Mo-Fr 08:30-17:00,LJ Hooker,Q6456509
 9500402,mcdonalds_qstore,TRINITY GARDENS SA,,Trinity Gardens,SA,,AU,+61 8 8364 0434,,Mo-Th 06:00-23:00; Fr-Sa 06:00-00:00; Su 06:00-23:00,McDonald's,Q38076
 W502,officeworks_au,Trinity Gardens Officeworks,,Trinity Gardens,SA,,AU,+61 8 8131 2200,https://www.officeworks.com.au/shop/officeworks/storepage/W502/SA/Trinity Gardens,Mo-Fr 07:00-21:00; Sa 08:00-17:00; Su 09:00-17:00,Officeworks,Q7079486
+398,otr_au,OTR Trinity Gardens,,Trinity Gardens,South Australia,,AU,,https://www.otr.com.au/locations/trinity-gardens-257-magill-road/otr-trinity-gardens/,,OTR,Q116394019
+243,otr_au,OTR Kensington,,Kensington,South Australia,,AU,,https://www.otr.com.au/locations/kensington-294-the-parade/otr-kensington/,,OTR,Q116394019
+1053,otr_au,OTR Marryatville,,Kensington Park,South Australia,,AU,,https://www.otr.com.au/locations/kensington-park-287-kensington-road/otr-marryatville/,,OTR,Q116394019
 9a55e32e-d4cc-481d-8557-db091f18e43d,thirsty_camel_au,The Marryatville Hotel,"239 Kensington Rd, Kensington",,SA,,AU,+61 8 8333 2242,https://www.thirstycamel.com.au/stores/the-marryatville-hotel,Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 10:00-21:00,Thirsty Camel,Q113503937
 ,visa,,,LEABROOK,SA,,AU,,,,,
 ,visa,,,KENSINGTON GARDENS,SA,,AU,,,,,

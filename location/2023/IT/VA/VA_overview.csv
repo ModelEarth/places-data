@@ -18,6 +18,7 @@ Castronno,arcaplanet_it,,unknown,Arcaplanet
 Saronno,arcaplanet_it,,unknown,Arcaplanet
 Gavirate,arcaplanet_it,,unknown,Arcaplanet
 Vergiate,arcaplanet_it,,unknown,Arcaplanet
+Varese,avis,,unknown,Avis Italy Varese
 OLGIATE OLONA,bmw_group,,unknown,AUTOTORINO SPA
 SARONNO,bmw_group,,unknown,AUTOVANTI SARONNO S.R.L.
 VARESE,bmw_group,,unknown,AUTOTORINO SPA
@@ -48,6 +49,8 @@ unknown,conad_it,VIA ALBINO BONICALZA 81 21012 CASSANO MAGNAGO,unknown,Conad Cit
 unknown,conad_it,VIA G. DI VITTORIO 43 21029 VERGIATE,unknown,Conad
 unknown,conad_it,VIA F. FILZI 2 21020 TAINO,unknown,unknown
 unknown,conad_it,VIA VARESINA 62 21021 ANGERA,unknown,Conad
+Varese,dan_john,,unknown,Dan John Varese
+Tradate,deichmann,,unknown,DEICHMANN negozio Tradate Via Della Fornace Cortellezzi 14
 Varese,gamestop_it,,unknown,VARESE
 Solbiate Olona,gamestop_it,,unknown,SOLBIATE OLONA
 Gavirate,gamestop_it,,unknown,GAVIRATE
@@ -106,7 +109,12 @@ Varese,shell,,unknown,Varese
 Vergiate,shell,,unknown,Vergiate
 Comabbio,shell,,unknown,Comabbio
 unknown,skoda,,unknown,SALVIA AUTO UNO S.R.L.
+Saint Christophe,tedi,,unknown,TEDi Commercio S.r.l.
+Varese,tigota_it,,unknown,Tigotà
+Cavalese,tigota_it,,unknown,Tigotà
 Samarate,tigota_it,,unknown,Tigotà
+Cavarzere,tigota_it,,unknown,Tigotà
+Paese,tigota_it,,unknown,Tigotà
 OLGIATE OLONA,visa,,unknown,unknown
 LONATE POZZOLO,visa,,unknown,unknown
 SESTO CALENDE,visa,,unknown,unknown
@@ -205,4 +213,27 @@ LAVENA PONTE TRESA,visa,,unknown,unknown
 GERMIGNAGA,visa,,unknown,unknown
 LUINO,visa,,unknown,unknown
 MACCAGNO,visa,,unknown,unknown
+Marchirolo,western_union,,unknown,BANCA POPOLARE DI SONDRIO
+Luino,western_union,,unknown,PHONE CENTER DI BOUTIBA NADIA
+Bisuschio,western_union,,unknown,BANCA POPOLARE DI SONDRIO
+Varese,western_union,,unknown,MALITHA TEX DI MALITHA ABDUL MANNAN
+Malnate,western_union,,unknown,PIATTI ROBERTO
+Saronno,western_union,,unknown,SHAHBAZ ALI
+Cislago,western_union,,unknown,TABACCHI RIV N 3 DI MARIANI
+Barasso,western_union,,unknown,L EDICOLA DI BAVIERA ELENA
+Tradate,western_union,,unknown,POSTE VIS DI VISENTIN ILENIA
+Laveno Mombello,western_union,,unknown,BEBERICANTO DI PADOVANI MICHELE
+Leggiuno,western_union,,unknown,CERRITO MARIKA
+Sangiano,western_union,,unknown,REGGIORI ALEX
+Solbiate Olona,western_union,,unknown,NON SOLO VIAGGI VALLE OLONA DI BOTTINI E
+Fagnano Olona,western_union,,unknown,SCATTOLIN VALTER
+Gallarate,western_union,,unknown,GEM S N C DI VICECONTI MARCO AND C
+Busto Arsizio,western_union,,unknown,SOFFI CENTER DI SANTANA CABEZAS LEONOR
+Vergiate,western_union,,unknown,PASSAROTTI PATRIZIA ALESSANDRA
+Castellanza,western_union,,unknown,IL VELOCIFERO DI GUIDAZZI FULVIA
+Cardano Al Campo,western_union,,unknown,ALETTI MANUELA
+Taino,western_union,,unknown,CRUSCO ANNA MARIA
+Somma Lombardo,western_union,,unknown,ALEMAR SAS DI PIANTANIDA ALDO ANGELO AND
+Lonate Pozzolo,western_union,,unknown,BANCA POP DI SONDRIO AG LONATE POZZOLO
+Sesto Calende,western_union,,unknown,MDK DI CARDANI MATTEO AND C  SNC
 Varese,yves_rocher_it,,unknown,Yves Rocher Italia

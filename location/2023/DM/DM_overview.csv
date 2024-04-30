@@ -10,7 +10,7 @@ UNKNOWN,moneygram,MARIGOT,1
 UNKNOWN,visa,ROSEAU,3
 UNKNOWN,visa,GOODWILL,1
 UNKNOWN,visa,PORTSMOUTH,2
-SAINTGEORGE,western_union,Roseau,1
-SAINTGEORGE,western_union,Canefield,1
-SAINTJOHN,western_union,Portsmouth,1
-SAINTPATRICK,western_union,Grand Bay,1
+04,western_union,Roseau,1
+04,western_union,Canefield,1
+05,western_union,Portsmouth,1
+09,western_union,Grand Bay,1

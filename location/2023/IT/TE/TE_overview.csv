@@ -1,6 +1,7 @@
 City,Place Name,Zipcode,Name
 Martinsicuro,arcaplanet_it,,unknown,Arcaplanet
 Teramo,arcaplanet_it,,unknown,Arcaplanet
+Lamezia Terme,avis,,unknown,Avis Italy Lamezia Terme
 TERAMO,bmw_group,,unknown,CASCIOLI SPA
 Teramo,brico_io_it,,unknown,TERAMO
 unknown,conad_it,BORGO SAN LEONARDO 1 64045 ISOLA DEL GRAN SASSO D'ITALIA,unknown,Conad City
@@ -33,6 +34,8 @@ unknown,conad_it,VIA DUCA D'AOSTA 45 64011 ALBA ADRIATICA,unknown,Conad
 unknown,conad_it,VIA CESARE BATTISTI 254 64011 ALBA ADRIATICA,unknown,unknown
 unknown,conad_it,CONTRADA RIOMORO 10 64010 COLONNELLA,unknown,Spazio Conad
 unknown,conad_it,VIA ROMA 59 64014 MARTINSICURO,unknown,Conad
+Colonnella,dan_john,,unknown,DAN JOHN COLONNELLA – CC VAL VIBRATA
+Colonnella,deichmann,,unknown,DEICHMANN negozio Colonnella Via Riomoro 210
 Colonnella,gamestop_it,,unknown,COLONNELLA
 Teramo,gamestop_it,,unknown,TERAMO
 Teramo - Piano D'accio,giunti_al_punto_it,Strada Provinciale 18 Snc c/o Centro Commerciale Gran Sasso-gran Shopp 64100 Teramo - Piano D'accio TE,unknown,Libreria Giunti al Punto Teramo
@@ -63,6 +66,12 @@ SANT'EGIDIO ALLA VIBRATA,q8_italia,,unknown,Q8
 Teramo,shell,,unknown,Teramo
 Giulianova,shell,,unknown,Giulianova
 unknown,skoda,,unknown,PICCIONI AUTO E C. S.A.S.
+Teramo,tigota_it,,unknown,Tigotà
+Levico Terme,tigota_it,,unknown,Tigotà
+Termoli,tigota_it,,unknown,Tigotà
+Acqui Terme,tigota_it,,unknown,Tigotà
+Porretta Terme,tigota_it,,unknown,Tigotà
+Salsomaggiore Terme,tigota_it,,unknown,Tigotà
 GIULIANOVA,visa,,unknown,unknown
 ISOLA DEL GRAN SASSO D'ITALIA,visa,,unknown,unknown
 ISOLA DEL GRAN SASSO D'I,visa,,unknown,unknown
@@ -104,4 +113,23 @@ ALBA ADRIATICA,visa,,unknown,unknown
 VILLA ROSA DI MARTINSICURO,visa,,unknown,unknown
 MARTINSICURO,visa,,unknown,unknown
 COLONNELLA,visa,,unknown,unknown
+Isola Del Gran Sasso D Italia,western_union,,unknown,CHIAVONI MASSIMO
+Basciano,western_union,,unknown,LUSIM PHONE DI LUCIDI SIMONE
+Teramo,western_union,,unknown,MACRINI ALESSANDRA
+Campli,western_union,,unknown,CIPRIETTI GEREMIA
+Cellino Attanasio,western_union,,unknown,DI MICHELE ZOPITO
+Castellalto,western_union,,unknown,GIANDOMENICO FRANCO
+Silvi,western_union,,unknown,CASTELLANO AMBRA
+Civitella Del Tronto,western_union,,unknown,CINELLI RICCARDO
+Pineto,western_union,,unknown,TABACCHERIA AL SEMAFORO
+Roseto Degli Abruzzi,western_union,,unknown,TABACCHERIA BAR CAFFE ALLE VOLTE DI SARM
+Sant Egidio Alla Vibrata,western_union,,unknown,DI GIOVANNI LUCIANA
+Mosciano Sant Angelo,western_union,,unknown,TABACCHERIA
+Sant Omero,western_union,,unknown,DI LEONARDO NICO
+Giulianova,western_union,,unknown,DI PIETRO PACIFICO SERGIO
+Ancarano,western_union,,unknown,EMANUELA FRANCHI
+Alba Adriatica,western_union,,unknown,TRIVARELLI MARIA FRANCESCA
+Corropoli,western_union,,unknown,SPINELLI ENRICO
+Martinsicuro Frazione Villa Ro,western_union,,unknown,BAR LUCKY HORSE
+Martinsicuro,western_union,,unknown,DI EGIDIO ERNESTO DARIO
 Teramo,yves_rocher_it,,unknown,Yves Rocher Italia

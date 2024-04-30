@@ -1,4 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406276,aldi_sud_au,ALDI Broadway,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/broadway/1-bay-street,"Mo-Fr 08:00-20:00,08:30-20:00,08:30-21:00; Sa-Su 08:30-20:00",ALDI,Q41171672
+R523,apple,Apple Broadway,,Broadway,New South Wales,,AU,+61 2 8035 4000,https://www.apple.com/au/retail/broadway,Mo-We 10:00-19:00; Th 10:00-21:00; Fr 10:00-19:00; Sa 09:00-18:00; Su 10:00-18:00,Apple,Q421253
 RED0001393,australia_post_au,,,ULTIMO,NSW,,AU,,,,Australia Post,Q1142936
 RED0001391,australia_post_au,,,ULTIMO,NSW,,AU,,,,Australia Post,Q1142936
 RED0001394,australia_post_au,,,ULTIMO,NSW,,AU,,,,Australia Post,Q1142936
@@ -13,6 +15,7 @@ RED0001389,australia_post_au,,,BROADWAY,NSW,,AU,,,,Australia Post,Q1142936
 249801,commonwealth_bank_au,Broadway,,Ultimo,NSW,,AU,,,,Commonwealth Bank,Q285328
 145,grilld_au,Grill'd Broadway,,BROADWAY,NSW,,AU,+61 2 9211 1085,,Mo-Th 10:30-22:00; Fr-Sa 10:30-22:30; Su 10:30-22:00,Grill'd,Q18165852
 829,guzmany_gomez,Broadway,,Broadway,NSW,,AU,+61 2 8014 8536,https://www.guzmanygomez.com.au/locations/Broadway/,Mo-Su 10:00-21:55,Guzman y Gomez,Q23019759
+AU0011,hm,Broadway Shopping Centre,,Sydney,New South Wales,,AU,+61 1300 401 300,,Mo-We 10:00-20:00; Th 10:00-21:00; Fr 10:00-20:00; Sa 09:00-18:00; Su 10:00-18:00,H&M,Q188326
 279,house_au,House Broadway,,Ultimo,NSW,,AU,+61 2 9281 4724,https://www.house.com.au/stores/house-broadway,Mo-We 10:00-20:00; Th 10:00-21:00; Fr 10:00-20:00; Sa-Su 10:00-18:00,House,Q117921987
 178,jbhifi,Broadway,,Broadway,NSW,,AU,+61 2 9212 8500,,Mo-We 09:30-19:00; Th 09:30-21:00; Fr 09:30-19:00; Sa 09:00-18:30; Su 10:00-18:30,JB Hi-Fi,Q3310113
 676,just_cuts,Broadway,,Sydney,NSW,,AU,+61 2 9211 0968,https://www.justcuts.com.au/Australian-Salons/Broadway?sid=676,Mo-We 09:30-19:00; Th 09:30-20:30; Fr 09:30-19:00; Sa-Su 10:00-18:00,Just Cuts,Q116784479
@@ -27,13 +30,16 @@ https://www.nandos.com.au/restaurants/nsw/broadway-nsw,nandos,BROADWAY NSW,,Broa
 203,oxford_au,Broadway,,Sydney,NSW,,AU,+61 2 8599 8750,,Mo-We 10:00-19:00; Th 10:00-21:00; Fr 10:00-19:00; Sa 09:00-18:00; Su 10:00-18:00,Oxford,Q117747475
 2094,petstock_au,Petstock Broadway,,Broadway,NSW,,AU,+61 2 9211 4840,https://www.petstock.com.au/pages/store/petstock-broadway,Mo-Fr 09:00-19:00; Sa-Su 09:00-18:00,Petstock,Q106540728
 https://www.qbd.com.au/locations/broadway/,qbd_books_au,QBD Books - Broadway,,Ultimo,NSW,,AU,+61 2 9169 2665,https://www.qbd.com.au/locations/broadway/,Mo-We 09:30-18:00; Th 09:30-21:00; Fr 09:30-19:00; Sa 09:30-18:00; Su 10:00-18:00,QBD Books,Q7270909
+YD-607,retail_apparel_group,yd. Broadway,"Shop 111, Broadway Shopping Centre, 1 Bay Street",Broadway,New South Wales,,AU,+61 2 7923 5605,https://www.yd.com.au/au/store/broadway,Mo-We 10:00-18:00; Th 10:00-19:00; Fr 10:00-18:00; Sa 09:00-18:00; Su 10:00-18:00,yd.,Q113469019
 Broadway,shaver_shop,Broadway,,Ultimo,NSW,,AU,+61 2 8004 4582,https://www.shavershop.com.au/stores/NSW/Broadway,Mo-We 10:00-19:00; Th 10:00-21:00; Fr 10:00-19:00; Sa 09:00-18:00; Su 10:00-18:00,Shaver Shop,Q119443589
 2494348,sheike_au,Broadway,,Broadway,NSW,,AU,+61 2 9211 0364,,Mo-We 10:00-19:00; Th 10:00-21:00; Fr 10:00-19:00; Sa 09:00-18:00; Su 10:00-18:00,SHEIKE,Q117747877
 10110979,shell,SHELL COLES EXPRESS ULTIMO,,ULTIMO,NSW,,AU,+61 2 9883 0756,https://find.shell.com/au/fuel/10110979-shell-coles-express-ultimo,,Shell,Q110716465
 2235,sportsgirl_au,BROADWAY,,Broadway,NSW,,AU,+61 2 9211 9139,/store-locator/nsw/broadway-2235,Mo-We 10:00-19:00; Th 10:00-21:00; Fr 10:00-19:00; Sa 09:00-18:00; Su 10:00-18:00,Sportsgirl,Q7579970
 https://stores.sunglasshut.com/au/nsw/ultimo/shop-s205-level-2-broadway-shopping-centre,sunglass_hut_1,Sunglass Hut Broadway,,Ultimo,NSW,,AU,+61 2 9281 3203,https://stores.sunglasshut.com/au/nsw/ultimo/shop-s205-level-2-broadway-shopping-centre,Mo-We 10:00-19:00; Th 10:00-21:00; Fr 10:00-19:00; Sa 09:00-18:00; Su 10:00-18:00,Sunglass Hut,Q136311
 ELHL,telstra_au,Broadway,,Broadway,NSW,,AU,+61 436 433 710,,Mo 10:00-18:00; Tu-We 10:00-19:00; Th 10:00-21:00; Fr 10:00-19:00; Sa 10:00-18:00; Su 10:00-17:00,Telstra,Q721162
+10461745414167,thebodyshop,Broadway,,Sydney,New South Wales,,AU,,https://www.thebodyshop.com/en-au/store-details/broadway/8782,,The Body Shop,Q837851
 ,visa,,,ULTIMO,NSW,,AU,,,,,
+,visa,,,ULTIMO,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,BROADWAY,NSW,,AU,,,,,
 ,visa,,,ULTIMO,NSW,,AU,,,,,
 ,visa,,,BROADWAY,NSW,,AU,,,,,

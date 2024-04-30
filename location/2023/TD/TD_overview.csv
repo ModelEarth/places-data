@@ -28,14 +28,14 @@ UNKNOWN,visa,MONGO,1
 UNKNOWN,visa,SARH,1
 UNKNOWN,visa,AMTIMAN,1
 UNKNOWN,visa,ABECHE,1
-ENNEDIEST,visa,SANTA MARIA,1
+EE,visa,SANTA MARIA,1
 UNKNOWN,visa,PALA,1
-NDJAMENA,western_union,Ndjamena,10
-OUADDAI,western_union,Abeche,2
-MAYOKEBBIEST,western_union,Bongore,1
-LOGONEOREIENTAL,western_union,Doba,1
-MOYENCHARI,western_union,Sarh,1
-LOGONEOCCIDENTAL,western_union,Moundou,1
-NDJAMENA,western_union,N'djamena,4
-NDJAMENA,western_union,N Djamena,5
+ND,western_union,Ndjamena,10
+OD,western_union,Abeche,2
+ME,western_union,Bongore,1
+LR,western_union,Doba,1
+MC,western_union,Sarh,1
+LO,western_union,Moundou,1
+ND,western_union,N'djamena,4
+ND,western_union,N Djamena,5
 UNKNOWN,western_union,Moyen Chari,1

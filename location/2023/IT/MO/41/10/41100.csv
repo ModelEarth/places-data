@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://www.avis.com/en/locations/it/modena/mda,avis,Avis Italy Modena,,Modena,Modena,,IT,+39 059 230096,https://www.avis.com/en/locations/it/modena/mda,Mo-Fr 08:30-12:00,Avis,Q791136
 146920,conad_it,,"VIA GIARDINI 1370, 41100 MODENA",,MO,,IT,+39 059 511086,https://www.conad.it/ricerca-negozi/conad-self-24h-via-giardini-1370-41100-modena--050055,24/7,Conad,
 146873,conad_it,Spazio Conad,"STRADA MORANE 500, 41100 MODENA",,MO,,IT,+39 059 448111,https://www.conad.it/ricerca-negozi/spazio-conad-strada-morane-500-41100-modena--003417,Mo-Sa 08:30-21:00; Su 09:00-20:00,Spazio Conad,Q118130063
 142832,conad_it,Conad City,"VIALE SAGITTARIO 7, 41100 MODENA",,MO,,IT,+39 059 352142,https://www.conad.it/ricerca-negozi/conad-city-viale-sagittario-7-41100-modena--000394,Mo-Sa 07:30-20:00; Su 09:00-13:00,Conad City,Q57543102
@@ -17,6 +18,7 @@ Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,Wik
 00PV003190,q8_italia,Q8 Easy,,MODENA,MO,,IT,,,,Q8 Easy,Q1806948
 00PV003168,q8_italia,Q8,,MODENA,MO,,IT,,,,Q8,Q1634762
 00PV003184,q8_italia,Q8 Easy,,MODENA,MO,,IT,,,,Q8 Easy,Q1806948
+TNFM-VEO1480MM,the_north_face_eu,The North Face Modena,,MODENA,MODENA,,IT,,https://www.thenorthface.it/,,The North Face,Q152784
 ,visa,,,MODENA,MO,,IT,,,,,
 ,visa,,,MODENA,MO,,IT,,,,,
 ,visa,,,MODENA,MO,,IT,,,,,

@@ -1,6 +1,117 @@
 City,Place Name,Zipcode,Name
+Žilina,billa,,unknown,ŽILINA OC DUBEŇ
+Martin,billa,,unknown,MARTIN-DELVITA
+Cadca,billa,,unknown,CADCA
+Kysucké Nové Mesto,billa,,unknown,KYSUCKE NOVE MESTO
+Bytča,billa,,unknown,BYTCA
+Dolný Kubín,billa,,unknown,DOLNÝ KUBÍN
+Námestovo,billa,,unknown,NAMESTOVO LUTHOR PARK
+Trstená,billa,,unknown,TRSTENÁ
+Ružomberok,billa,,unknown,RUZOMBEROK
+Zilina,billa,,unknown,ZILINA MIRAGE
+Lipt. Mikuláš,billa,,unknown,"LIPTOVSKY MIKULAS,GARBIARSKA"
+Turzovka,billa,,unknown,TURZOVKA
+Turčianske Teplice,billa,,unknown,TURČIANSKE TEPLICE
+Žilina,deichmann,,unknown,DEICHMANN predajňu Žilina Košická 8843/3G
+Ružomberok,deichmann,,unknown,DEICHMANN predajňu Ružomberok Bystrická Cesta 5344
+Námestovo,deichmann,,unknown,DEICHMANN predajňu Námestovo Oc Slanica 1311
+Martin,deichmann,,unknown,DEICHMANN predajňu Martin Jilemnického 63/A
+Liptovský Mikuláš,deichmann,,unknown,DEICHMANN predajňu Liptovský Mikuláš 1. Mája 4531/41
+Dolný Kubín,deichmann,,unknown,DEICHMANN predajňu Dolný Kubín Alej Slobody 3056/13G
+Čadca,deichmann,,unknown,DEICHMANN predajňu Čadca Slobody 3039/4
+Bytča,deichmann,,unknown,DEICHMANN predajňu Bytča Hlavná Ulica 2025/7
+Turzovka,dr_max,,unknown,"Stred 215, Turzovka"
+Liptovský Mikuláš,dr_max,,unknown,"Kamenné pole 4449/3, Liptovský Mikuláš"
+Žilina,dr_max,,unknown,"Prielohy 979/10, Žilina"
+Čadca,dr_max,,unknown,"Slobody 2917/4B, Čadca"
+Ľubochňa,dr_max,,unknown,"Ľubochňa 143, Ľubochňa"
+Ružomberok,dr_max,,unknown,"Štiavnická 2018/7, Ružomberok"
+Martin,dr_max,,unknown,"OC Tulip, Pltníky 2, Martin"
+Turany,dr_max,,unknown,"Krížna 251/2, Turany"
+Dolný Kubín,dr_max,,unknown,"Nemocničná 1944, Dolný Kubín"
+Vrútky,dr_max,,unknown,"Republikánska 6, Vrútky"
+Bytča,dr_max,,unknown,"S. Sakalovej 166, Bytča"
+Tvrdošín,dr_max,,unknown,"Hviezdoslavova 112/11, Tvrdošín"
+Námestovo,dr_max,,unknown,"Námestovo 1311, Námestovo"
+Belá,dr_max,,unknown,"SNP 779, Belá"
+Liptovský Hrádok,dr_max,,unknown,"J. D. Matejovie 542, Liptovský Hrádok"
+Nižná,dr_max,,unknown,"Závodná 270, Nižná"
+Likavka,dr_max,,unknown,"J. Kačku 28, Likavka"
+Trstená,dr_max,,unknown,"Bernolákova 219, Trstená"
+Martin,mercedes_benz,,unknown,"Motorr Martin, s.r.o."
+Žilina,mercedes_benz,,unknown,"Motorr Žilina, s. r. o."
+Žilina - Strážov,shell,,unknown,8220 ŽILINA-STRÁŽOV (III)
+Žilina,shell,,unknown,8269 ŽILINA-VYSOKOŠKOLÁKOV (I)
+Ružomberok,shell,,unknown,8232 RUŽOMBEROK
+Martin,shell,,unknown,8214 MARTIN
+RAJEC,shell,,unknown,8242 RAJEC
+Liptovský Mikuláš,shell,,unknown,8252 LIPTOVSKÝ MIKULÁŠ
+Bytča,tedi,,unknown,TEDi Betriebs s.r.o.
+Zilina,tedi,,unknown,TEDi Betriebs s.r.o.
+Kysucké Nové Mesto,tedi,,unknown,TEDi Betriebs s.r.o.
+Liptovsky Mikulas,tedi,,unknown,TEDi Betriebs s.r.o.
+Martin,tedi,,unknown,TEDi Betriebs s.r.o.
 MARTIN,visa,,unknown,unknown
 ŽILINA,visa,,unknown,unknown
 GBEĽANY,visa,,unknown,unknown
 RUŽOMBEROK,visa,,unknown,unknown
+LIPTOVSKY MIKULAŠ,visa,,unknown,unknown
 OŠČADNICA,visa,,unknown,unknown
+Martin,western_union,,unknown,SLOVENSKA POSTA S P
+Stiavnik,western_union,,unknown,SLOVENSKA POSTA S P
+Makov,western_union,,unknown,SLOVENSKA POSTA S P
+Velke Rovne,western_union,,unknown,SLOVENSKA POSTA S P
+Horna Stubna,western_union,,unknown,SLOVENSKA POSTA S P
+Turcianske Teplice,western_union,,unknown,SLOVENSKA POSTA S P
+Rajecke Teplice,western_union,,unknown,SLOVENSKA POSTA S P RAJECKE TEPLICE
+Rajec,western_union,,unknown,SLOVENSKA POSTA S P
+Bytca,western_union,,unknown,SLOVENSKA POSTA S P
+Zilina,western_union,,unknown,SLOVENSKA POSTA S P
+Rosina,western_union,,unknown,SLOVENSKA POSTA S P
+Pribovce,western_union,,unknown,SLOVENSKA POSTA S P
+Dlhe Pole,western_union,,unknown,SLOVENSKA POSTA S P
+Klastor Pod Znievom,western_union,,unknown,SLOVENSKA POSTA S P
+Neslusa,western_union,,unknown,SLOVENSKA POSTA S P
+Lietavska Lucka,western_union,,unknown,SLOVENSKA POSTA S P
+Turzovka,western_union,,unknown,SLOVENSKA POSTA S P
+Cadca,western_union,,unknown,SLOVENSKA POSTA S P
+Kysucky Lieskovec,western_union,,unknown,SLOVENSKA POSTA S P
+Drazkovce Pri Martine,western_union,,unknown,SLOVENSKA POSTA S P
+Sucany,western_union,,unknown,SLOVENSKA POSTA S P
+Krasno Nad Kysucou,western_union,,unknown,SLOVENSKA POSTA S P
+Teplicka Nad Vahom,western_union,,unknown,SLOVENSKA POSTA S P
+Liptovska Osada,western_union,,unknown,SLOVENSKA POSTA S P
+Oscadnica,western_union,,unknown,SLOVENSKA POSTA S P
+Varin,western_union,,unknown,SLOVENSKA POSTA S P
+Vrutky,western_union,,unknown,SLOVENSKA POSTA S P
+Nova Bystrica,western_union,,unknown,SLOVENSKA POSTA S P
+Terchova,western_union,,unknown,SLOVENSKA POSTA S P
+Ruzomberok,western_union,,unknown,SLOVENSKA POSTA S P
+Skalite,western_union,,unknown,SLOVENSKA POSTA S P
+Turany Nad Vahom,western_union,,unknown,SLOVENSKA POSTA S P
+Zazriva,western_union,,unknown,SLOVENSKA POSTA S P
+Lubochna,western_union,,unknown,SLOVENSKA POSTA S P
+Liptovsky Hradok,western_union,,unknown,SLOVENSKA POSTA S P
+Liptovsky Mikulas,western_union,,unknown,SLOVENSKA POSTA S P
+Oravske Vesele,western_union,,unknown,SLOVENSKA POSTA S P
+Lokca,western_union,,unknown,SLOVENSKA POSTA S P
+Mutne,western_union,,unknown,SLOVENSKA POSTA S P
+Hrustin,western_union,,unknown,SLOVENSKA POSTA S P
+Namestovo,western_union,,unknown,SLOVENSKA POSTA S P
+Nizna Nad Oravou,western_union,,unknown,SLOVENSKA POSTA S P
+Oravska Polhora,western_union,,unknown,SLOVENSKA POSTA S P
+Zakamenne,western_union,,unknown,SLOVENSKA POSTA S P
+Oravsky Podzamok,western_union,,unknown,SLOVENSKA POSTA S P
+Zuberec,western_union,,unknown,SLOVENSKA POSTA S P
+Tvrdosin,western_union,,unknown,SLOVENSKA POSTA S P
+Rabca,western_union,,unknown,SLOVENSKA POSTA S P
+Liptovske Sliace,western_union,,unknown,SLOVENSKA POSTA S P
+Oravska Lesna,western_union,,unknown,SLOVENSKA POSTA S P
+Podbiel,western_union,,unknown,SLOVENSKA POSTA S P
+Dlha Nad Oravou,western_union,,unknown,SLOVENSKA POSTA S P
+Trstena,western_union,,unknown,SLOVENSKA POSTA S P
+Liesek,western_union,,unknown,SLOVENSKA POSTA S P
+Lucky Pri Ruzomberoku,western_union,,unknown,SLOVENSKA POSTA S P
+Lubela,western_union,,unknown,SLOVENSKA POSTA S P
+Liptovska Tepla,western_union,,unknown,SLOVENSKA POSTA S P
+Dolny Kubin,western_union,,unknown,SLOVENSKA POSTA S P

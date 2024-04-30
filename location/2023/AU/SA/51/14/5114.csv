@@ -1,4 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25897190,aldi_sud_au,ALDI Smithfield,,,South Australia,,AU,+61 132534,https://store.aldi.com.au/sa/smithfield/12-george-mccullum-road,Mo-We 08:30-20:00; Th 08:30-21:00; Fr 08:30-20:00; Sa 08:00-17:00; Su 09:00-17:00,ALDI,Q41171672
+https://store.aldi.com.au/#25897240,aldi_sud_au,ALDI Blakeview,,,South Australia,,AU,+61 132534,https://store.aldi.com.au/sa/blakeview/15-main-terrace,Mo-We 08:30-20:00; Th 08:30-21:00; Fr 08:30-20:00; Sa 08:00-17:00; Su 09:00-17:00,ALDI,Q41171672
 AU-1702,anytime_fitness,Anytime Fitness,,Blakeview,SA,,AU,+61 449 748 133,https://anytimefitness.com.au/gyms/au-1702/blakeview-sa-5114/,,Anytime Fitness,Q4778364
 AU-1088,anytime_fitness,Anytime Fitness,,Munno Para,SA,,AU,+61 8 8254 8156,https://anytimefitness.com.au/gyms/au-1088/munno-para-sa-5114/,,Anytime Fitness,Q4778364
 AU-1270,anytime_fitness,Anytime Fitness,,Munno Para West,SA,,AU,+61 8 8288 9107,https://anytimefitness.com.au/gyms/au-1270/munno-para-west-sa-5114/,,Anytime Fitness,Q4778364
@@ -29,6 +31,8 @@ https://www.bridgestone.com.au/stores/sa/bridgestone-select-smithfield-plains,br
 518903,commonwealth_bank_au,Munno Para,,Smithfield,SA,,AU,,,,Commonwealth Bank,Q285328
 518901,commonwealth_bank_au,Munno Para,,Smithfield,SA,,AU,,,,Commonwealth Bank,Q285328
 563,dusk_au,dusk Munno Para,,Smithfield,SA,,AU,,https://www.dusk.com.au/store-locator/dusk-munno-para/,,dusk,Q120669167
+560,fantastic_furniture_au,Munno Para,"Munno Para Shopping Centre, 600 Main North Road, Smithfield, South Australia, 5114",Smithfield,South Australia,,AU,+61 8 8284 5388,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Fantastic Furniture,Q18164803
+51MP,forty_winks_au,Forty Winks Munno Para,,Smithfield (Munno Para),South Australia,,AU,+61 8 8254 9955,https://www.fortywinks.com.au/store-finder/sa/munno-para,Mo-We 09:30-17:30; Th 09:30-18:30; Fr-Sa 09:30-17:30; Su 11:30-17:30,Forty Winks,Q106283438
 fbf43cb5-91fc-426e-be1d-5caa111c3678,goodstart,Goodstart Smithfield,"2D Morialta Drive, SMITHFIELD, 5114, SA",SMITHFIELD,SA,,AU,+61 8 8254 4299,https://www.goodstart.org.au/find-a-centre/all-centres/sa/smithfield,Mo-Fr 06:30-18:30,GoodStart Early Learning,Q24185325
 110e6a1b-8116-4494-b70d-fd4d6da0de2f,goodstart,Goodstart Blakeview,"66-72 Park lake Boulevard, BLAKEVIEW, 5114, SA",BLAKEVIEW,SA,,AU,+61 8 8254 9575,https://www.goodstart.org.au/find-a-centre/all-centres/sa/blakeview,Mo-Fr 06:30-18:30,GoodStart Early Learning,Q24185325
 149,jbhifi,Munno Para HOME,,Smithfield,SA,,AU,+61 8 8256 7000,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa-Su 09:00-17:00,JB Hi-Fi,Q3310113
@@ -36,7 +40,11 @@ fbf43cb5-91fc-426e-be1d-5caa111c3678,goodstart,Goodstart Smithfield,"2D Morialta
 42912,just_group,Jay Jays Munno Para,"Shop 62A,Munno Para S/Cty, Main North Road., Munno Para, Smithfield, SA, 5114, Australia",Smithfield,SA,,AU,+61 8 8284 4471,https://justjeans.jgl.com.au/shop/stores/jayjays-munno-para,,Jay Jays,Q6166759
 9500997,mcdonalds_qstore,SMITHFIELD SA,,Smithfield,SA,,AU,+61 8 8254 3963,,24/7,McDonald's,Q38076
 9502232,mcdonalds_qstore,"Blakes Crossing, SA",,Blakeview,SA,,AU,+61 8 8259 4500,,Mo-Su 06:00-22:30,McDonald's,Q38076
+409,otr_au,OTR Munno Para,,Smithfield,South Australia,,AU,,https://www.otr.com.au/locations/smithfield-43---45-main-north-road-/otr-munno-para/,,OTR,Q116394019
+184,otr_au,OTR Smithfield,,Smithfield,South Australia,,AU,,https://www.otr.com.au/locations/smithfield-23-29-main-north-road/otr-smithfield/,,OTR,Q116394019
 5012,petstock_au,Petstock Munno Para,,Smithfield,SA,,AU,+61 8 8155 6060,https://www.petstock.com.au/pages/store/petstock-munno-para,Mo-We 09:00-18:00; Th 09:00-21:00; Fr 09:00-18:00; Sa 09:00-17:00; Su 10:00-17:00,Petstock,Q106540728
+496,ray_white_au_nz,Ray White Craigmore,,Blakeview,South Australia,,AU,+61 8 8284 0055,http://www.raywhitecraigmore.com.au/,,Ray White,Q81077729
+CN-510,retail_apparel_group,Connor Munno Para,"Shop 40-41 Munno Para Shopping Centre, 600 Main North Road",Smithfield,South Australia,,AU,+61 8 8257 3474,https://www.connor.com.au/au/store/munno-para,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Connor,Q113468988
 3215,specsavers,Munno Para S/C,,Smithfield,SA,,AU,+61 8 8284 1122,https://www.specsavers.com.au/stores/munnopara,,Specsavers,Q2000610
 7215,specsavers,Munno Para S/C,,Smithfield,SA,,AU,+61 8 8284 1122,https://www.specsavers.com.au/stores/munnopara,,Specsavers,Q2000610
 SMUN,spendless_au,Munno Para,,Smithfield,SA,,AU,+61 8 8284 0403,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Spendless,Q120668938
@@ -44,6 +52,7 @@ SMUN,spendless_au,Munno Para,,Smithfield,SA,,AU,+61 8 8284 0403,,Mo-We 09:00-17:
 ,tyrepower_au,Cluse Bros. Tyrepower - Munno Para,,Smithfield,SA,,AU,+61 8 8284 2000,https://clusebrostyrepower.com.au/,,Tyrepower,Q108855867
 520,ultra_tune_au,Ultra Tune Munno Para,,SMITHFIELD,SA,,AU,+61 8 8284 2200,https://www.ultratune.com.au/store/ultra-tune-munno-para,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Ultra Tune,Q29025649
 ,visa,,,SMITHFIELD,SA,,AU,,,,,
+,visa,,,SMITHFIELD,SOUTH AUSTRALIA,,AU,,,,,
 ,visa,,,SMITHFIELD,SA,,AU,,,,,
 ,visa,,,SMITHFIELD PLAINS,SA,,AU,,,,,
 ,visa,,,SMITHFIELD,SA,,AU,,,,,

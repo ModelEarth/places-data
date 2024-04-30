@@ -1,29 +1,29 @@
 State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,137
 UNKNOWN,alstom,unknown,1
-JAKARTA,anytime_fitness,Kec. Menteng,1
-JAKARTA,anytime_fitness,Daerah Khusus Ibukota,5
-JAKARTA,anytime_fitness,Daerah Khusu Ibukota,1
-JAKARTA,anytime_fitness,Kota Jakarta Selatan,1
-TANGERANG,anytime_fitness,Tangerang Selatan,1
-JAKARTA,anytime_fitness,Kerat Kuningan,1
-JAKARTA,anytime_fitness,Mega Kuningan,1
-JAKARTA,anytime_fitness,Jakarta,3
-SURABAYA,anytime_fitness,Jawa Tibur,1
-JAKARTA,anytime_fitness,La Codefin Kemang,1
-TANGERANG,anytime_fitness,Banten,2
-JAVA,anytime_fitness,Gajah Mada,1
-JAKARTA,anytime_fitness,Pluit Village,1
-TANGERANG,anytime_fitness,Pagedang,1
-JAKARTA,anytime_fitness,Citra Towers Kemayoran,1
-JAVA,anytime_fitness,Bandung,1
-JAKARTA,anytime_fitness,Central Jakarta City,2
-JAKARTA,anytime_fitness,Sunter Mall,1
-JAVA,anytime_fitness,Bogor,1
-JAVA,anytime_fitness,Bandung City,1
-JAKARTA,anytime_fitness,West Jakarta City,1
-JAKARTA,anytime_fitness,Taman Anggrek,1
-JAKARTA,anytime_fitness,East Jakarta,1
+JK,anytime_fitness,Kec. Menteng,1
+JK,anytime_fitness,Daerah Khusus Ibukota,5
+JK,anytime_fitness,Daerah Khusu Ibukota,1
+JK,anytime_fitness,Kota Jakarta Selatan,1
+KT,anytime_fitness,Tangerang Selatan,1
+JK,anytime_fitness,Kerat Kuningan,1
+JK,anytime_fitness,Mega Kuningan,1
+JK,anytime_fitness,Jakarta,3
+SB,anytime_fitness,Jawa Tibur,1
+JK,anytime_fitness,La Codefin Kemang,1
+KT,anytime_fitness,Banten,2
+JK,anytime_fitness,Gajah Mada,1
+JK,anytime_fitness,Pluit Village,1
+KT,anytime_fitness,Pagedang,1
+JK,anytime_fitness,Citra Towers Kemayoran,1
+JK,anytime_fitness,Bandung,1
+JK,anytime_fitness,Central Jakarta City,2
+JK,anytime_fitness,Sunter Mall,1
+JK,anytime_fitness,Bogor,1
+JK,anytime_fitness,Bandung City,1
+JK,anytime_fitness,West Jakarta City,1
+JK,anytime_fitness,Taman Anggrek,1
+JK,anytime_fitness,East Jakarta,1
 JT,ashley_furniture,Kabupaten Sleman,1
 KR,ashley_furniture,Kota Batam,1
 JB,ashley_furniture,Kota Bandung,1
@@ -34,90 +34,89 @@ JK,ashley_furniture,West Jakarta City,1
 RI,ashley_furniture,Kota Pekanbaru,1
 BT,ashley_furniture,Kota Tangerang Selatan,1
 BT,ashley_furniture,Kabupaten Tangerang,1
-JAKARTARAYA,audi,Jakarta Cempaka Putih,1
-BANTEN,audi,Jakarta,2
-JAKARTARAYA,aurecongroup,Jakarta,1
+JK,audi,Jakarta Cempaka Putih,1
+BT,audi,Jakarta,2
+JK,aurecongroup,Jakarta,1
 FERRYDETAILSREQUIRED,avis,Batam,3
-AIRLINEPASSENGERSONLY,avis,Batam,1
-YOGYAKARTA,avis,Yogyakarta,1
+GO,avis,Batam,1
+YO,avis,Yogyakarta,1
 AVISWILLMEETCUSTOMER,avis,Yogyakarta,1
-SURABAYA,avis,Surabaya,2
-BALI,avis,Bali,1
-MEETGREETSERVICE,avis,Medan,1
-BARONGDANCETANAHKILAP,avis,Pamogan Denpasar,1
+SB,avis,Surabaya,2
+BA,avis,Bali,1
+AC,avis,Medan,1
+LA,avis,Pamogan Denpasar,1
 AVISWILLMEETCUSTOMER,avis,Jakarta,1
-JAKARTA,avis,Jakarta,1
-INDONESIA,bmw_group,Jakarta Utara,2
-INDONESIA,bmw_group,Makassar,1
-INDONESIA,bmw_group,"Denpasar Timur, Bali",1
-INDONESIA,bmw_group,Jakarta Barat,5
-INDONESIA,bmw_group,Bandung,1
-INDONESIA,bmw_group,Jakarta utara,1
-INDONESIA,bmw_group,Surabaya,2
+JK,avis,Jakarta,1
+RI,bmw_group,Jakarta Utara,2
+RI,bmw_group,Makassar,1
+RI,bmw_group,"Denpasar Timur, Bali",1
+RI,bmw_group,Jakarta Barat,5
+RI,bmw_group,Bandung,1
+RI,bmw_group,Jakarta utara,1
+RI,bmw_group,Surabaya,2
 UNKNOWN,bmw_group,"Pekanbaru, Riau",1
 UNKNOWN,bmw_group,Tangerang Selatan,1
-INDONESIA,bmw_group,Semarang,1
-INDONESIA,bmw_group,Jakarta Selatan,3
+RI,bmw_group,Semarang,1
+RI,bmw_group,Jakarta Selatan,3
 UNKNOWN,bmw_group,Jakarta,1
-INDONESIA,bmw_group,Central Jakarta,2
-INDONESIA,bmw_group,Tangerang Selatan,2
-INDONESIA,bmw_group,Medan,2
+RI,bmw_group,Central Jakarta,2
+RI,bmw_group,Tangerang Selatan,2
+RI,bmw_group,Medan,2
 UNKNOWN,bmw_group,Makassar,1
 UNKNOWN,bmw_group,Jakarta Selatan,1
-INDONESIA,bmw_group,Bekasi,1
-INDONESIA,bmw_group,Tangerang,1
-INDONESIA,bmw_group,Bali,1
-JAKARTA,botteg_aveneta,Jakarta,2
-JAWABARAT,bp,Kota Bogor,1
-JAWABARAT,bp,Kabupaten Bogor,3
-JAWABARAT,bp,Kota Depok,3
-BANTEN,bp,Kota Tangerang Selatan,2
-JAWABARAT,bp,Bogor,1
-DKIJAKARTA,bp,Kota Jakarta Selatan,4
-BANTEN,bp,Tanggerang Selatan,3
-BANTEN,bp,Kota Tangerang,4
-DKIJAKARTA,bp,Jakarta Selatan,1
-JAWABARAT,bp,Kota Bekasi,2
-JAKARTABARAT,bp,Kota Jakarta Barat,1
-DKIJAKARTA,bp,Kota Jakarta Barat,2
-DKIJAKARTA,bp,Kota Jakarta Utara,2
-JAWABARAT,bp,Bekasi,2
-JAWABARAT,bp,Kabupaten Bekasi,1
-JAWABARAT,bp,Karawang,1
-JAWABARAT,bp,Kabupaten Purwakarta,1
-JAWATIMUR,bp,Kabupaten Gresik,1
-JAWATIMUR,bp,Kota Malang,3
-JAWATIMUR,bp,Kota Surabaya,4
-JAWATIMUR,bp,Surabaya,4
-JAWATIMUR,bp,Kabupaten Malang,1
-JAWATIMUR,bp,Kabupaten Probolinggo,1
+RI,bmw_group,Bekasi,1
+RI,bmw_group,Tangerang,1
+RI,bmw_group,Bali,1
+JK,botteg_aveneta,Jakarta,2
+JB,bp,Kota Bogor,1
+JB,bp,Kabupaten Bogor,3
+JB,bp,Kota Depok,3
+BT,bp,Kota Tangerang Selatan,2
+JB,bp,Bogor,1
+JK,bp,Kota Jakarta Selatan,4
+BT,bp,Tanggerang Selatan,3
+BT,bp,Kota Tangerang,4
+JK,bp,Jakarta Selatan,1
+JB,bp,Kota Bekasi,2
+JB,bp,Kota Jakarta Barat,1
+JK,bp,Kota Jakarta Barat,2
+JK,bp,Kota Jakarta Utara,2
+JB,bp,Bekasi,2
+JB,bp,Kabupaten Bekasi,1
+JB,bp,Karawang,1
+JB,bp,Kabupaten Purwakarta,1
+JI,bp,Kabupaten Gresik,1
+JI,bp,Kota Malang,3
+JI,bp,Kota Surabaya,4
+JI,bp,Surabaya,4
+JI,bp,Kabupaten Malang,1
+JI,bp,Kabupaten Probolinggo,1
 UNKNOWN,deloitte,Surabaya,1
 UNKNOWN,deloitte,Jakarta,6
 UNKNOWN,ecco,Jakarta,2
 UNKNOWN,ecco,South Jakarta,3
 UNKNOWN,ernst_young,Jakarta,1
 UNKNOWN,ernst_young,Surabaya,1
-DAERAHISTIMEWAYOGYAKARTA,fedex,unknown,1
-WESTJAVA,fedex,unknown,5
-EASTJAVA,fedex,unknown,1
-CENTRALJAVA,fedex,unknown,2
-RIAU,fedex,unknown,1
-SOUTHSUMATRA,fedex,unknown,1
-NORTHSUMATRA,fedex,unknown,1
-NORTHSULAWESI,fedex,unknown,2
-SOUTHSULAWESI,fedex,unknown,1
-JAKARTARAYA,fedex,unknown,1
-BALI,fedex,unknown,1
-SOUTHKALIMANTAN,fedex,unknown,1
-EASTKALIMANTAN,fedex,unknown,1
-DKIJAKARTA,fossil,Jakarta Selatan,1
-EASTJAVA,fossil,Surabaya,2
-WESTJAVA,fossil,Bandung,1
-DKIJAKARTA,fossil,DKI Jakarta,4
-BALI,fossil,Denpasar,3
-WESTJAVA,fossil,Tangerang,1
-NORTHSUMATRA,fossil,Medan,1
-WESTJAVA,fossil,Bekasi,1
+YO,fedex,unknown,1
+SA,fedex,unknown,5
+JB,fedex,unknown,1
+KS,fedex,unknown,2
+RI,fedex,unknown,1
+SS,fedex,unknown,1
+SB,fedex,unknown,1
+SR,fedex,unknown,2
+SN,fedex,unknown,1
+JK,fedex,unknown,1
+BA,fedex,unknown,2
+KB,fedex,unknown,1
+JK,fossil,Jakarta Selatan,1
+JB,fossil,Surabaya,2
+SA,fossil,Bandung,1
+JK,fossil,DKI Jakarta,4
+BA,fossil,Denpasar,3
+SA,fossil,Tangerang,1
+SB,fossil,Medan,1
+SA,fossil,Bekasi,1
 UNKNOWN,geox,BANDUNGL,1
 UNKNOWN,geox,JAKARTA,5
 UNKNOWN,geox,MAKASSAR,1
@@ -128,7 +127,7 @@ UNKNOWN,goldsgym,Jakarta Pusat,1
 UNKNOWN,goldsgym,Jakarta Utara,1
 UNKNOWN,goldsgym,Jakarta Barat,1
 UNKNOWN,goldsgym,Bandung,1
-JAKARTARAYA,google_offices,unknown,1
+JK,google_offices,unknown,1
 UNKNOWN,hardrock,Denpasar,2
 UNKNOWN,hardrock,Bali,1
 UNKNOWN,hardrock,Bengaluru,1
@@ -158,12 +157,12 @@ UNKNOWN,hm,"Southeast, Sulawesi",1
 UNKNOWN,hm,Samarinda,1
 UNKNOWN,hm,Pontianak,1
 UNKNOWN,hm,Gresik,1
-JAKARTARAYA,hooters,unknown,1
+JK,hooters,unknown,1
 01,hugo_boss,Jakarta Pusat,1
 01,hugo_boss,Jakarta,1
 02,hugo_boss,Jakarta,1
-INDONESIA,jll,Jakarta,1
-RIAU,jll,unknown,1
+RI,jll,Jakarta,1
+RI,jll,unknown,1
 UNKNOWN,lhw,Bali,1
 UNKNOWN,lhw,Sumba,1
 UNKNOWN,lhw,Kerambitan,1
@@ -171,8 +170,8 @@ UNKNOWN,lhw,Ubud,1
 UNKNOWN,little_free_library,Bekasi,1
 ID,little_free_library,Tangerang Selatan,1
 UNKNOWN,little_free_library,Bandung,1
-JAWATENGAH,little_free_library,Wonosobo,1
-JAWATIMUR,little_free_library,Malang,1
+JT,little_free_library,Wonosobo,1
+JI,little_free_library,Malang,1
 UNKNOWN,man_truck_and_bus,Batam,1
 UNKNOWN,man_truck_and_bus,Jakarta Pusat,1
 UNKNOWN,man_truck_and_bus,Jakarta,1
@@ -215,25 +214,24 @@ UNKNOWN,marriott,Lombok,1
 UNKNOWN,marriott,"Sijuk, Belitung",1
 UNKNOWN,marriott,Jakarta Selatan,1
 UNKNOWN,maserati,JAKARTA SELATAN,1
-JAWATIMUR,mercedes_benz,Surabaya,2
-JAWABARAT,mercedes_benz,Bandung,1
-DAERAHKHUSUSIBUKOTAJAKARTA,mercedes_benz,Jakarta Selatan,3
-DAERAHISTIMEWAYOGYAKARTA,mercedes_benz,Yogyakarta,1
-BANTEN,mercedes_benz,Tangerang Selatan,2
-DAERAHKHUSUSIBUKOTAJAKARTA,mercedes_benz,Jakarta Utara,2
-CENTRALJAVA,mercedes_benz,Semarang,1
-SUMATERASELATAN,mercedes_benz,Palembang,1
+JI,mercedes_benz,Surabaya,2
+JB,mercedes_benz,Bandung,1
+JK,mercedes_benz,Jakarta Selatan,3
+YO,mercedes_benz,Yogyakarta,1
+BT,mercedes_benz,Tangerang Selatan,2
+JK,mercedes_benz,Jakarta Utara,2
+KS,mercedes_benz,Semarang,1
+SS,mercedes_benz,Palembang,1
 UNKNOWN,mercedes_benz,Tangerang Selatan,1
-JAWATENGAH,mercedes_benz,Semarang,1
-DAERAHKHUSUSIBUKOTAJAKARTA,mercedes_benz,Jakarta,1
-SUMATERAUTARA,mercedes_benz,Medan,1
-SULAWESISELATAN,mercedes_benz,Makassar,1
-BALI,mercedes_benz,Denpasar,1
-JAKARTARAYA,meta,unknown,1
-JAKARTA,michaelkors,Jakarta,2
-EASTJAVA,michaelkors,Surabaya,2
-DKIJAKARTA,michaelkors,Jakarta,4
-BALI,michaelkors,Bali,2
+JT,mercedes_benz,Semarang,1
+JK,mercedes_benz,Jakarta,1
+SU,mercedes_benz,Medan,1
+SN,mercedes_benz,Makassar,1
+BA,mercedes_benz,Denpasar,1
+JK,meta,unknown,1
+JK,michaelkors,Jakarta,6
+JB,michaelkors,Surabaya,2
+BA,michaelkors,Bali,2
 UNKNOWN,moneygram,BEKASI,146
 UNKNOWN,moneygram,JAKARTA SELATAN,215
 UNKNOWN,moneygram,SIDOARJO,43
@@ -841,73 +839,73 @@ UNKNOWN,moneygram,BARITO KOALA,1
 UNKNOWN,moneygram,KUALA KAPUAS,1
 UNKNOWN,moneygram,BAU-BAU,1
 UNKNOWN,moneygram,BANGKINANG,1
-BALI,nike,Badung,1
-JAKARTA,nike,Jakarta,2
-SOUTHSUMATERA,nike,Palembang,1
-JAVA,nike,Malang,1
-SUMATERA,nike,Medan,2
-NORTHSULAWESI,nike,Manado,1
-EASTJAVA,nike,Surabaya,1
-JAVA,nike,Bekasi,1
+BA,nike,Badung,1
+JK,nike,Jakarta,2
+SS,nike,Palembang,1
+JK,nike,Malang,1
+SB,nike,Medan,2
+SR,nike,Manado,1
+JB,nike,Surabaya,1
+JK,nike,Bekasi,1
 UNKNOWN,petit_bateau,Jakarta,1
-JAWATIMUREASTJAVA,shell,SURABAYA,12
-JAWATIMUREASTJAVA,shell,KOTA SURABAYA,5
-JAWATIMUREASTJAVA,shell,SIDOARJO,2
-JAWATIMUREASTJAVA,shell,SURABAYA.,1
-JAWATIMUREASTJAVA,shell,GRESIK,2
-JAWATIMUREASTJAVA,shell,LAMONGAN,1
-JAWATIMUREASTJAVA,shell,MOJOKERTO,1
-JAWATIMUREASTJAVA,shell,PASURUAAN,1
-JAWATIMUREASTJAVA,shell,MALANG,3
-JAWATIMUREASTJAVA,shell,JOMBANG,1
-JAWATIMUREASTJAVA,shell,KEDIRI,1
-JAWATIMUREASTJAVA,shell,TUBAN,1
-JAWATIMUREASTJAVA,shell,BLITAR,1
-JAWABARATWESTJAVA,shell,CIREBON,2
-JAWABARATWESTJAVA,shell,BANDUNG,8
-JAWABARATWESTJAVA,shell,KOTA BANDUNG,2
-JAWABARATWESTJAVA,shell,LEMBANG,1
-JAWABARATWESTJAVA,shell,KARAWANG,3
-JAWABARATWESTJAVA,shell,KARAWANG BARAT,1
-JAWABARATWESTJAVA,shell,BEKASI,27
-DKIJAKARTAJAKARTA,shell,JAKARTA.,3
-DKIJAKARTAJAKARTA,shell,JAKARTA,50
-DKIJAKARTAJAKARTA,shell,JAKARTA TIMUR,1
-DKIJAKARTAJAKARTA,shell,JAKARTA UTARA,1
-DKIJAKARTAJAKARTA,shell,JAKARTA PUSAT,1
-DKIJAKARTAJAKARTA,shell,EAST JAKARTA,1
-DKIJAKARTAJAKARTA,shell,EAST JAKARTA CITY,1
-JAWABARATWESTJAVA,shell,KOTA BEKASI,2
-DKIJAKARTAJAKARTA,shell,JAKARTA SELATAN,2
-DKIJAKARTAJAKARTA,shell,WEST JAKARTA,2
-DKIJAKARTAJAKARTA,shell,KOTA JAKARTA SELATAN,3
-JAWABARATWESTJAVA,shell,KABUPATEN BOGOR,2
-JAWABARATWESTJAVA,shell,BOGOR,10
-JAWABARATWESTJAVA,shell,DEPOK,8
-JAWABARATWESTJAVA,shell,KOTA DEPOK,1
-DKIJAKARTAJAKARTA,shell,SOUTH JAKARTA,2
-BANTEN,shell,TANGERANG,24
-BANTEN,shell,KOTA TANGERANG,3
-BANTEN,shell, TANGERANG,2
-BANTEN,shell,TANGERANG SELATAN,2
-BANTEN,shell,KOTA TANGERANG SELATAN,1
-DKIJAKARTAJAKARTA,shell,JAKARTA BARAT,1
-DKIJAKARTAJAKARTA,shell,DKI JAKARTA,1
-DKIJAKARTAJAKARTA,shell,TANGERANG,1
-BANTEN,shell,CILEGON,1
-BANTEN,shell,SERANG,2
-BANTEN,shell,KABUPATEN TANGERANG,1
-SUMATERAUTARANORTH,shell,MEDAN,4
-SUMATERAUTARANORTH,shell,KOTA MEDAN,3
-SUMATERAUTARANORTH,shell,KAB. DELI SERDANG,1
-JAWABARATWESTJAVA,shell,BOGOR CITY,1
-DAERAHKHUSUSIBUKOTAJAKARTA,smart,Jakarta Utara,1
-JAWATIMUR,smart,Surabaya,1
-DAERAHKHUSUSIBUKOTAJAKARTA,smart,Jakarta Selatan,1
-JAKARTARAYA,snap_fitness,Kelapa Gading,1
-JAKARTARAYA,snap_fitness,Penjaringan,1
-JAWABARAT,snap_fitness,Jatisampurna,1
-JAKARTARAYA,snap_fitness,Jakarta,1
+JI,shell,SURABAYA,12
+JI,shell,KOTA SURABAYA,5
+JI,shell,SIDOARJO,2
+JI,shell,SURABAYA.,1
+JI,shell,GRESIK,2
+JI,shell,LAMONGAN,1
+JI,shell,MOJOKERTO,1
+JI,shell,PASURUAAN,1
+JI,shell,MALANG,3
+JI,shell,JOMBANG,1
+JI,shell,KEDIRI,1
+JI,shell,TUBAN,1
+JI,shell,BLITAR,1
+JB,shell,CIREBON,2
+JB,shell,BANDUNG,8
+JB,shell,KOTA BANDUNG,2
+JB,shell,LEMBANG,1
+JB,shell,KARAWANG,3
+JB,shell,KARAWANG BARAT,1
+JB,shell,BEKASI,27
+JK,shell,JAKARTA.,3
+JK,shell,JAKARTA,50
+JK,shell,JAKARTA TIMUR,1
+JK,shell,JAKARTA UTARA,1
+JK,shell,JAKARTA PUSAT,1
+JK,shell,EAST JAKARTA,1
+JK,shell,EAST JAKARTA CITY,1
+JB,shell,KOTA BEKASI,2
+JK,shell,JAKARTA SELATAN,2
+JK,shell,WEST JAKARTA,2
+JK,shell,KOTA JAKARTA SELATAN,3
+JB,shell,KABUPATEN BOGOR,2
+JB,shell,BOGOR,10
+JB,shell,DEPOK,8
+JB,shell,KOTA DEPOK,1
+JK,shell,SOUTH JAKARTA,2
+BT,shell,TANGERANG,24
+BT,shell,KOTA TANGERANG,3
+BT,shell, TANGERANG,2
+BT,shell,TANGERANG SELATAN,2
+BT,shell,KOTA TANGERANG SELATAN,1
+JK,shell,JAKARTA BARAT,1
+JK,shell,DKI JAKARTA,1
+JK,shell,TANGERANG,1
+BT,shell,CILEGON,1
+BT,shell,SERANG,2
+BT,shell,KABUPATEN TANGERANG,1
+SU,shell,MEDAN,4
+SU,shell,KOTA MEDAN,3
+SU,shell,KAB. DELI SERDANG,1
+JB,shell,BOGOR CITY,1
+JK,smart,Jakarta Utara,1
+JI,smart,Surabaya,1
+JK,smart,Jakarta Selatan,1
+JK,snap_fitness,Kelapa Gading,1
+JK,snap_fitness,Penjaringan,1
+JB,snap_fitness,Jatisampurna,1
+JK,snap_fitness,Jakarta,1
 UNKNOWN,super_indo_id,Jakarta Selatan,10
 UNKNOWN,super_indo_id,Jakarta Barat,9
 UNKNOWN,super_indo_id,Tangerang,28
@@ -965,96 +963,95 @@ UNKNOWN,visa,TANJUNG PINANG,25
 UNKNOWN,visa,SURABAYA,747
 UNKNOWN,visa,LHOKSEUMAWE,6
 UNKNOWN,visa,BANDA ACEH,12
-NANGGROEACEHDARUSSALAM,visa,BANDA ACEH,3
+AC,visa,BANDA ACEH,3
 UNKNOWN,visa,SUBANG,39
 UNKNOWN,visa,ACEH JEUMPA/BIREUEN,1
 UNKNOWN,visa,ACEH BESAR,1
 UNKNOWN,visa,LANGKAT,2
 UNKNOWN,visa,BINJAI,5
-SUMATERAUTARA,visa,MEDAN,29
+SU,visa,MEDAN,29
 UNKNOWN,visa,MEDAN,242
 UNKNOWN,visa,DELI SERDANG,36
 UNKNOWN,visa,SIMALUNGUN,2
-SUMATERAUTARA,visa,CEMARA ASRI,1
-SUMATERAUTARA,visa,LUBUK PAKAM,1
+SU,visa,CEMARA ASRI,1
+SU,visa,LUBUK PAKAM,1
 UNKNOWN,visa,SERDANG BEDAGAI,3
 UNKNOWN,visa,TAPANULI UTARA,1
 UNKNOWN,visa,PEMATANG SIANTAR,8
-SUMATERAUTARA,visa,PEMATANG SIANTAR,4
+SU,visa,PEMATANG SIANTAR,4
 UNKNOWN,visa,TEBING TINGGI,6
 UNKNOWN,visa,TOBA SAMOSIR,1
 UNKNOWN,visa,BATAM,97
 UNKNOWN,visa,BANDAR LAMPUNG,97
-SUMATERAUTARA,visa,KISARAN,1
+SU,visa,KISARAN,1
 UNKNOWN,visa,TANJUNG BALAI,3
 UNKNOWN,visa,ASAHAN,3
 UNKNOWN,visa,BATU BARA,1
-SUMATERAUTARA,visa,RANTAU PRAPAT,4
+SU,visa,RANTAU PRAPAT,4
 UNKNOWN,visa,LABUHAN BATU,2
 UNKNOWN,visa,PARIAMAN,2
 UNKNOWN,visa,PADANG,36
 UNKNOWN,visa,PAYAKUMBUH,4
 UNKNOWN,visa,KARAWANG,87
-SUMATERABARAT,visa,PADANG,5
-SUMATERABARAT,visa,BUKIT TINGGI,1
+SB,visa,PADANG,5
+SB,visa,BUKIT TINGGI,1
 UNKNOWN,visa,BUKITTINGGI,7
 UNKNOWN,visa,LIMA PULUH KOTA,1
 UNKNOWN,visa,BENGKALIS,6
 UNKNOWN,visa,PEKANBARU,142
 UNKNOWN,visa,KAMPAR,3
-RIAU,visa,PEKANBARU,11
+RI,visa,PEKANBARU,11
 UNKNOWN,visa,DUMAI,5
-RIAU,visa,DUMAI,1
+RI,visa,DUMAI,1
 NTB,visa,MATARAM,1
-JAMBI,visa,JAMBI,12
+JA,visa,JAMBI,12
 UNKNOWN,visa,PELALAWAN,1
 UNKNOWN,visa,BUNGO,5
 UNKNOWN,visa,BENGKULU,21
 UNKNOWN,visa,MALANG,220
-BENGKULU,visa,BENGKULU,4
+BE,visa,BENGKULU,4
 UNKNOWN,visa,MERANGIN,3
 UNKNOWN,visa,KEPAHIANG,1
 UNKNOWN,visa,REJANG LEBONG,2
 UNKNOWN,visa,LUBUKLINGGAU,14
-SUMATERASELATAN,visa,LUBUK LINGGAU,1
+SS,visa,LUBUK LINGGAU,1
 UNKNOWN,visa,INDRAGIRI HILIR,3
 UNKNOWN,visa,PAGAR ALAM,1
 UNKNOWN,visa,KARIMUN,5
 UNKNOWN,visa,LAHAT,3
-JAMBI,visa,KUALA TUNGKAL,1
+JA,visa,KUALA TUNGKAL,1
 UNKNOWN,visa,TANJUNG JABUNG BARAT,1
 UNKNOWN,visa,MUARO JAMBI,3
 UNKNOWN,visa,LEMATANG ILIR OGAN TENGAH (MUARA ENIM),5
 UNKNOWN,visa,JAMBI,50
 UNKNOWN,visa,KOTAWARINGIN BARAT,5
-JAMBI,visa,TALANG BANJAR,1
+JA,visa,TALANG BANJAR,1
 UNKNOWN,visa,MUSI BANYUASIN,1
-KEPULAUANRIAU,visa,BATAM,29
+KR,visa,BATAM,29
 UNKNOWN,visa,PRABUMULIH,9
 UNKNOWN,visa,LUMAJANG,17
 UNKNOWN,visa,OGAN KOMERING ULU,5
 UNKNOWN,visa,BINTAN,8
-KEPULAUANRIAU,visa,TANJUNG PINANG,4
+KR,visa,TANJUNG PINANG,4
 UNKNOWN,visa,OGAN KOMERING ULU TIMUR,1
-KEPULAUANRIAU,visa,BINTAN,1
-RIAU,visa,TANJUNG PINANG,1
+KR,visa,BINTAN,1
+RI,visa,TANJUNG PINANG,1
 UNKNOWN,visa,OGAN ILIR,3
 UNKNOWN,visa,BANYUASIN,5
 UNKNOWN,visa,PALEMBANG,174
-SUMATERASELATAN,visa,PALEMBANG,10
+SS,visa,PALEMBANG,11
 UNKNOWN,visa,TANGGAMUS,1
 UNKNOWN,visa,LAMPUNG UTARA,7
-SUMATERASELATAN,visa,MKK PALEMBANG,1
+SS,visa,MKK PALEMBANG,1
 UNKNOWN,visa,LAMPUNG SELATAN,21
 UNKNOWN,visa,PRINGSEWU,2
-LAMPUNG,visa,BANDAR LAMPUNG,10
+LA,visa,BANDAR LAMPUNG,11
 UNKNOWN,visa,LAMPUNG TENGAH,11
 UNKNOWN,visa,BANGKA,6
 UNKNOWN,visa,BANGKA BARAT,2
 UNKNOWN,visa,BANGKA SELATAN,1
-LAMPUNG,visa,BANDARJAYA,1
+LA,visa,BANDARJAYA,1
 UNKNOWN,visa,TULANG BAWANG,3
-BANDARLAMPUNG,visa,BANDAR LAMPUNG,1
 UNKNOWN,visa,METRO,14
 UNKNOWN,visa,LAMPUNG TIMUR,2
 UNKNOWN,visa,PEKALONGAN,32
@@ -1066,137 +1063,136 @@ UNKNOWN,visa,CILEGON,28
 UNKNOWN,visa,PURWAKARTA,66
 UNKNOWN,visa,SURAKARTA/SOLO,80
 UNKNOWN,visa,JOMBANG,33
-BANTEN,visa,CILEGON,4
-BANTEN,visa,JAKARTA,7
+BT,visa,CILEGON,4
+BT,visa,JAKARTA,7
 UNKNOWN,visa,TANGERANG SELATAN,328
 UNKNOWN,visa,PANGKAL PINANG,22
-KEPULAUANBANGKABELITUNG,visa,PANGKALPINANG,1
+BB,visa,PANGKALPINANG,1
 UNKNOWN,visa,KETAPANG,5
-JAWABARAT,visa,KARAWANG,38
-JAWABARAT,visa,JAKARTA,5
-BANTEN,visa,TANGERANG,47
+JB,visa,KARAWANG,38
+JB,visa,JAKARTA,5
+BT,visa,TANGERANG,47
 UNKNOWN,visa,TANGERANG,760
 UNKNOWN,visa,BOGOR,430
 UNKNOWN,visa,SUKABUMI,75
-BALI,visa,DENPASAR,79
-WESTJAVA,visa,BANDUNG,2
-EASTJAVA,visa,SURABAYA,6
-BANTEN,visa,TANGERANG SELATAN,6
-JAWABARAT,visa,SERPONG,1
+BA,visa,DENPASAR,79
+SA,visa,BANDUNG,2
+JB,visa,SURABAYA,6
+BT,visa,TANGERANG SELATAN,6
+JB,visa,SERPONG,1
 UNKNOWN,visa,JAKARTA BARAT,615
 UNKNOWN,visa,JAKARTA,106
 UNKNOWN,visa,JAKARTA SELATAN,681
 UNKNOWN,visa,JAKARTA PUSAT,379
 UNKNOWN,visa,JAKARTA TIMUR,478
 UNKNOWN,visa,JAKARTA UTARA,437
-DKIJAKARTA,visa,JAKARTA,122
+JK,visa,JAKARTA,122
 UNKNOWN,visa,DEPOK,274
-JAWABARAT,visa,BOGOR,14
+JB,visa,BOGOR,14
 UNKNOWN,visa,TASIKMALAYA,48
-BANTEN,visa,BOGOR,1
-WESTJAVA,visa,BOGOR,1
+BT,visa,BOGOR,1
+SA,visa,BOGOR,1
 EASTBORNEO,visa,SAMARINDA,1
-EASTJAVA,visa,MALANG,1
-SOUTHSUMATERA,visa,PALEMBANG,1
-WESTJAVA,visa,CIREBON,1
+JB,visa,MALANG,1
+SA,visa,CIREBON,1
 SOUTHCELEBES,visa,MAKASSAR,1
 NORTTHCELEBES,visa,MANADO,1
 NTB,visa,SENGGIGI,1
-LAMPUNG,visa,LAMPUNG,1
+LA,visa,LAMPUNG,1
 WESTBORNEO,visa,PONTIANAK,1
-CENTRALJAVA,visa,PURWOKERTO,1
-EASTJAVA,visa,KEDIRI,1
+KS,visa,PURWOKERTO,1
+JB,visa,KEDIRI,1
 SOUTHBORNEO,visa,BANJARMASIN,1
-RIAU,visa,BATAM,1
+RI,visa,BATAM,1
 NTB,visa,DENPASAR,1
-NORTHSUMATERA,visa,MEDAN,1
-CENTRALJAVA,visa,SOLO,1
+SB,visa,MEDAN,1
+KS,visa,SOLO,1
 NTB,visa,GILI TRAWANGAN,1
 EASTBORNEO,visa,BALIKPAPAN,1
-WESTJAVA,visa,BEKASI,1
-WESTJAVA,visa,SEMARANG,1
-JAWABARAT,visa,SUKABUMI,4
-DKIJAKARTA,visa,CINERE,1
-JAWABARAT,visa,CIBINONG,7
-JAWABARAT,visa,BEKASI,34
+SA,visa,BEKASI,1
+SA,visa,SEMARANG,1
+JB,visa,SUKABUMI,4
+JK,visa,CINERE,1
+JB,visa,CIBINONG,7
+JB,visa,BEKASI,34
 UNKNOWN,visa,BEKASI,725
-JAWABARAT,visa,DEPOK,1
+JB,visa,DEPOK,1
 UNKNOWN,visa,MAKASSAR,168
-DKIJAKARTA,visa,CIBUBUR,1
+JK,visa,CIBUBUR,1
 UNKNOWN,visa,YOGYAKARTA,121
-JAWABARAT,visa,CIKARANG,17
-JAWABARAT,visa,CIBUBUR,5
+JB,visa,CIKARANG,17
+JB,visa,CIBUBUR,5
 UNKNOWN,visa,SINGKAWANG,17
 UNKNOWN,visa,CIANJUR,62
-JAWABARAT,visa,TASIKMALAYA,2
-JAWABARAT,visa,JABABEKA,6
-JAWABARAT,visa,CIANJUR,1
+JB,visa,TASIKMALAYA,2
+JB,visa,JABABEKA,6
+JB,visa,CIANJUR,1
 UNKNOWN,visa,BANDUNG,608
 UNKNOWN,visa,BANDUNG BARAT,24
-JAWABARAT,visa,PURWAKARTA,2
+JB,visa,PURWAKARTA,2
 UNKNOWN,visa,PURWOKERTO,1
-JAWABARAT,visa,BANDUNG,43
-JAWABARAT,visa,CIKAMPEK,2
+JB,visa,BANDUNG,43
+JB,visa,CIKAMPEK,2
 UNKNOWN,visa,CIMAHI,36
-JAWATENGAH,visa,SOLO,18
-JAWABARAT,visa,CIMAHI,1
+JT,visa,SOLO,18
+JB,visa,CIMAHI,1
 UNKNOWN,visa,GARUT,39
 UNKNOWN,visa,BONTANG,4
 UNKNOWN,visa,SUMEDANG,30
 UNKNOWN,visa,TULUNGAGUNG,27
 UNKNOWN,visa,BELITUNG,6
-JAWABARAT,visa,GARUT,1
+JB,visa,GARUT,1
 UNKNOWN,visa,INDRAMAYU,14
 UNKNOWN,visa,MAJALENGKA,15
 UNKNOWN,visa,CIAMIS,10
 UNKNOWN,visa,BELITUNG TIMUR,1
 UNKNOWN,visa,SLEMAN,75
-JAWABARAT,visa,CIREBON,10
+JB,visa,CIREBON,10
 UNKNOWN,visa,CIREBON,88
 UNKNOWN,visa,KUNINGAN,12
 UNKNOWN,visa,KARANGASEM,4
 UNKNOWN,visa,BANJAR,13
 UNKNOWN,visa,CILACAP,34
 UNKNOWN,visa,BREBES,16
-JAWATENGAH,visa,PURWOKERTO,4
+JT,visa,PURWOKERTO,4
 UNKNOWN,visa,BANYUMAS,55
 UNKNOWN,visa,TEGAL,41
 UNKNOWN,visa,KENDAL,12
 UNKNOWN,visa,MEMPAWAH,21
 UNKNOWN,visa,KARANGANYAR,22
-JAWATENGAH,visa,TEGAL,6
+JT,visa,TEGAL,6
 UNKNOWN,visa,PEMALANG,12
-KALIMANTANBARAT,visa,SINGKAWANG,1
+KB,visa,SINGKAWANG,1
 UNKNOWN,visa,PONTIANAK,71
 UNKNOWN,visa,BANYUWANGI,45
 UNKNOWN,visa,SAMBAS,7
 UNKNOWN,visa,PURBALINGGA,12
-JAWATENGAH,visa,PURBALINGGA,1
-JAWATENGAH,visa,PEMALANG,1
+JT,visa,PURBALINGGA,1
+JT,visa,PEMALANG,1
 UNKNOWN,visa,BANJARNEGARA,4
 UNKNOWN,visa,KUBU RAYA,21
 UNKNOWN,visa,KEBUMEN,7
-KALIMANTANBARAT,visa,PONTIANAK,4
-JAWATENGAH,visa,PEKALONGAN,4
+KB,visa,PONTIANAK,4
+JT,visa,PEKALONGAN,4
 UNKNOWN,visa,SEMARANG,237
 UNKNOWN,visa,BATANG,7
 UNKNOWN,visa,WONOSOBO,3
 UNKNOWN,visa,PURWOREJO,6
 UNKNOWN,visa,KULON PROGO,7
 UNKNOWN,visa,MAGELANG,30
-KALIMANTANBARAT,visa,KETAPANG,1
+KB,visa,KETAPANG,1
 UNKNOWN,visa,TEMANGGUNG,8
-JAWATENGAH,visa,TEMANGGUNG,1
-JAWATENGAH,visa,MAGELANG,5
+JT,visa,TEMANGGUNG,1
+JT,visa,MAGELANG,5
 UNKNOWN,visa,BANTUL,25
-JAWATENGAH,visa,SEMARANG,13
+JT,visa,SEMARANG,13
 UNKNOWN,visa,TRENGGALEK,3
-DIYOGYAKARTA,visa,YOGYAKARTA,7
-JOGJAKARTA,visa,JOGJAKARTA,1
-JAWATENGAH,visa,SALATIGA,12
+YO,visa,YOGYAKARTA,7
+YO,visa,JOGJAKARTA,1
+JT,visa,SALATIGA,12
 UNKNOWN,visa,SALATIGA,23
 UNKNOWN,visa,BOYOLALI,14
-JAWATENGAH,visa,YOGYAKARTA,3
+JT,visa,YOGYAKARTA,3
 UNKNOWN,visa,KLATEN,16
 UNKNOWN,visa,JEPARA,16
 UNKNOWN,visa,GUNUNG KIDUL,7
@@ -1204,7 +1200,7 @@ UNKNOWN,visa,DEMAK,6
 UNKNOWN,visa,GROBOGAN,13
 UNKNOWN,visa,UJUNGPANDANG,5
 UNKNOWN,visa,SUKOHARJO,34
-JAWATENGAH,visa,KUDUS,3
+JT,visa,KUDUS,3
 UNKNOWN,visa,KUDUS,41
 UNKNOWN,visa,SOLO,4
 UNKNOWN,visa,SRAGEN,7
@@ -1218,92 +1214,92 @@ UNKNOWN,visa,REMBANG,7
 UNKNOWN,visa,PONOROGO,8
 UNKNOWN,visa,NGAWI,4
 UNKNOWN,visa,MADIUN,33
-JAWATIMUR,visa,MADIUN,1
+JI,visa,MADIUN,1
 UNKNOWN,visa,SINTANG,4
 UNKNOWN,visa,TUBAN,19
 UNKNOWN,visa,BOJONEGORO,15
-KALIMANTANTENGAH,visa,PANGKALAN BUN,2
+KT,visa,PANGKALAN BUN,2
 UNKNOWN,visa,NGANJUK,7
-JAWATIMUR,visa,KEDIRI,3
+JI,visa,KEDIRI,3
 UNKNOWN,visa,KEDIRI,58
 UNKNOWN,visa,MOJOKERTO,44
 UNKNOWN,visa,BLITAR,29
-JAWATIMUR,visa,TUBAN,1
-JAWATIMUR,visa,BLITAR,1
+JI,visa,TUBAN,1
+JI,visa,BLITAR,1
 UNKNOWN,visa,LAMONGAN,24
 UNKNOWN,visa,LAMPUNG,4
-JAWATIMUR,visa,JOMBANG,1
-JAWATIMUR,visa,MOJOKERTO,4
+JI,visa,JOMBANG,1
+JI,visa,MOJOKERTO,4
 UNKNOWN,visa,SIDOARJO,240
 UNKNOWN,visa,GRESIK,65
 UNKNOWN,visa,BATU,21
-JAWATIMUR,visa,SURABAYA,33
-JAWATIMUR,visa,MOJOSARI,3
+JI,visa,SURABAYA,33
+JI,visa,MOJOSARI,3
 UNKNOWN,visa,SORONG,6
-JAWATIMUR,visa,MALANG,9
+JI,visa,MALANG,9
 UNKNOWN,visa,PASURUAN,70
-JAWATIMUR,visa,GRESIK,1
-JAWATIMUR,visa,SIDOARJO,1
+JI,visa,GRESIK,1
+JI,visa,SIDOARJO,1
 UNKNOWN,visa,BANGKALAN,20
-JAWATIMUR,visa,PASURUAN,1
-KALIMANTANTENGAH,visa,SAMPIT,5
+JI,visa,PASURUAN,1
+KT,visa,SAMPIT,5
 UNKNOWN,visa,PAMEKASAN,14
 UNKNOWN,visa,PROBOLINGGO,33
 UNKNOWN,visa,KOTAWARINGIN TIMUR,7
 UNKNOWN,visa,SAMPANG,5
-JAWATIMUR,visa,PROBOLINGGO,1
+JI,visa,PROBOLINGGO,1
 UNKNOWN,visa,JEMBER,76
 UNKNOWN,visa,SITUBONDO,20
-JAWATIMUR,visa,JEMBER,1
+JI,visa,JEMBER,1
 UNKNOWN,visa,SUMENEP,10
 UNKNOWN,visa,BONDOWOSO,2
 UNKNOWN,visa,PALANGKARAYA,20
-JAWATIMUR,visa,BANYUWANGI,1
+JI,visa,BANYUWANGI,1
 UNKNOWN,visa,JEMBRANA,7
 UNKNOWN,visa,BULELENG,18
 UNKNOWN,visa,KAPUAS,1
 UNKNOWN,visa,BARITO KUALA,1
 UNKNOWN,visa,BANJARMASIN,62
-KALIMANTANSELATAN,visa,BANJARMASIN,6
+KS,visa,BANJARMASIN,6
 UNKNOWN,visa,BANJARBARU,15
 UNKNOWN,visa,DENPASAR,220
 UNKNOWN,visa,TABANAN,15
 UNKNOWN,visa,BADUNG,165
-BALI,visa,BADUNG,22
-BALI,visa,SINGARAJA,1
+BA,visa,BADUNG,22
+BA,visa,SINGARAJA,1
 UNKNOWN,visa,BITUNG,7
-BALI,visa,BALI,1
+BA,visa,BALI,1
 UNKNOWN,visa,JAYAPURA,23
-BALI,visa,GIANYAR,11
+BA,visa,GIANYAR,11
 UNKNOWN,visa,GIANYAR,29
 UNKNOWN,visa,BANGLI,1
 UNKNOWN,visa,KLUNGKUNG,3
 UNKNOWN,visa,TABALONG,1
 UNKNOWN,visa,LOMBOK UTARA,2
-NUSATENGGARABARAT,visa,MATARAM,5
+NB,visa,MATARAM,5
 UNKNOWN,visa,LOMBOK BARAT,12
 UNKNOWN,visa,MATARAM,39
 UNKNOWN,visa,LOMBOK TENGAH,8
 UNKNOWN,visa,LOMBOK TIMUR,7
-KALIMANTANTIMUR,visa,BALIKPAPAN,10
-KALIMANTANTIMUR,visa,SAMARINDA,13
+KI,visa,BALIKPAPAN,10
+KI,visa,SAMARINDA,13
 UNKNOWN,visa,KUTAI KARTANEGARA,2
 UNKNOWN,visa,SAMARINDA,69
 UNKNOWN,visa,TARAKAN,12
-KALIMANTANTIMUR,visa,BONTANG,2
-KALIMANTANTIMUR,visa,TARAKAN,1
+KI,visa,BONTANG,2
+KI,visa,TARAKAN,1
 UNKNOWN,visa,BERAU,1
 UNKNOWN,visa,KUTAI TIMUR,1
-KALIMANTANUTARA,visa,TARAKAN,3
-SULAWESIBARAT,visa,MAMUJU,1
-SULAWESISELATAN,visa,MAKASAR,13
-SULAWESISELATAN,visa,MAKASSAR,1
+KU,visa,TARAKAN,3
+SR,visa,MAMUJU,1
+SN,visa,MAKASAR,13
+SN,visa,MAKASSAR,1
 UNKNOWN,visa,PAREPARE,6
 UNKNOWN,visa,GOWA,10
 UNKNOWN,visa,MANGGARAI BARAT,1
 UNKNOWN,visa,PINRANG,2
 UNKNOWN,visa,TORAJA UTARA,2
-SULAWESITENGAH,visa,PALU,4
+ST,visa,PALU,4
 UNKNOWN,visa,PALU,23
 UNKNOWN,visa,BANGGAI,3
 UNKNOWN,visa,MANGGARAI,2
@@ -1311,470 +1307,470 @@ UNKNOWN,visa,PALOPO,6
 UNKNOWN,visa,BONE,4
 UNKNOWN,visa,KENDARI,26
 UNKNOWN,visa,BAU-BAU,4
-SULAWESITENGGARA,visa,KENDARI,8
+SG,visa,KENDARI,8
 UNKNOWN,visa,KUPANG,22
 UNKNOWN,visa,GORONTALO,8
-NUSATENGGARATIMUR,visa,KUPANG,2
-GORONTALO,visa,GORONTALO,2
+NT,visa,KUPANG,2
+GO,visa,GORONTALO,2
 UNKNOWN,visa,KOTAMOBAGU,4
 UNKNOWN,visa,BOLAANG MONGONDOW,2
 UNKNOWN,visa,BELU,1
-EASTNUSATENGGARA,visa,BATUGADE,1
+NB,visa,BATUGADE,1
 UNKNOWN,visa,MINAHASA,5
 UNKNOWN,visa,MANADO,75
-SULAWESIUTARA,visa,MANADO,4
+SA,visa,MANADO,4
 UNKNOWN,visa,TOMOHON,4
 UNKNOWN,visa,MINAHASA UTARA,7
 UNKNOWN,visa,DILI,1
 UNKNOWN,visa,TERNATE,7
-MALUKUUTARA,visa,TERNATE,2
-MALUKU,visa,AMBON,5
+MU,visa,TERNATE,2
+MA,visa,AMBON,5
 UNKNOWN,visa,AMBON,15
-PAPUABARAT,visa,SORONG,5
+PB,visa,SORONG,5
 UNKNOWN,visa,MANOKWARI,4
 UNKNOWN,visa,MIMIKA,4
-PAPUA,visa,JAYAPURA,3
-JAWATIMUR,western_union,Jember,56
-RIAU,western_union,Pekanbaru,76
-JAWATIMUR,western_union,Surabaya,164
-NUSATENGGARABARAT,western_union,Mataram,66
-KALIMANTANSELATAN,western_union,Tanah Bumbu,10
-BALI,western_union,Buleleng,38
-BALI,western_union,Gianyar,44
-JAWATIMUR,western_union,Malang,125
-JAWATENGAH,western_union,Surakarta,36
-NANGGROEACEHDARUSSALAM,western_union,Aceh Barat,13
-NANGGROEACEHDARUSSALAM,western_union,Banda Aceh,43
-NANGGROEACEHDARUSSALAM,western_union,Pidie,18
-JAWABARAT,western_union,Indramayu,102
-NUSATENGGARABARAT,western_union,Lombok Timur,54
-DKIJAKARTA,western_union,Jakarta Selatan,221
-BANTEN,western_union,Serang,70
-JAWATENGAH,western_union,Semarang,138
-NUSATENGGARABARAT,western_union,Lombok Tengah,46
-NANGGROEACEHDARUSSALAM,western_union,Aceh Selatan,12
-NANGGROEACEHDARUSSALAM,western_union,Tapaktuan,1
-NANGGROEACEHDARUSSALAM,western_union,Meulaboh,1
-NANGGROEACEHDARUSSALAM,western_union,Sabang,3
-NANGGROEACEHDARUSSALAM,western_union,Bireuen,11
-NANGGROEACEHDARUSSALAM,western_union,Lhokseumawe,23
-NANGGROEACEHDARUSSALAM,western_union,Pidie Jaya,2
-NANGGROEACEHDARUSSALAM,western_union,Aceh Besar,4
-NANGGROEACEHDARUSSALAM,western_union,Sigli,1
-SUMATERAUTARA,western_union,Simalungun,5
-SUMATERAUTARA,western_union,Serdang Bedagai,8
-SUMATERAUTARA,western_union,Pematangsiantar,22
-JAWATENGAH,western_union,Temanggung,31
-SUMATERAUTARA,western_union,Toba Samosir,8
-SUMATERAUTARA,western_union,Padang Sidempuan,16
-SUMATERAUTARA,western_union,Tapanuli Tengah,4
-SUMATERAUTARA,western_union,Tebing Tinggi,18
-SUMATERAUTARA,western_union,Sibolga,6
-SUMATERAUTARA,western_union,Tapanuli Utara,3
-SUMATERAUTARA,western_union,Medan,180
-SUMATERAUTARA,western_union,Deli Serdang,10
-JAWATENGAH,western_union,Boyolali,34
-SUMATERAUTARA,western_union,Padang Lawas,3
-SUMATERAUTARA,western_union,Humbang Hasundutan,2
-JAWATIMUR,western_union,Lamongan,28
-SUMATERAUTARA,western_union,Binjai,15
-NANGGROEACEHDARUSSALAM,western_union,Aceh Timur,4
-SUMATERAUTARA,western_union,Samosir,1
-SUMATERAUTARA,western_union,Rantauprapat,11
-SUMATERAUTARA,western_union,Karo,19
-SUMATERAUTARA,western_union,Dairi,5
-NANGGROEACEHDARUSSALAM,western_union,Langsa,21
-NANGGROEACEHDARUSSALAM,western_union,Aceh Utara,7
-KEPULAUANRIAU,western_union,Tanjung Pinang,27
-KALIMANTANTENGAH,western_union,Kapuas,7
-SUMATERAUTARA,western_union,Nias Selatan,2
-RIAU,western_union,Indragiri Hilir,16
-SUMATERAUTARA,western_union,Langkat,6
-SUMATERAUTARA,western_union,Gunung Sitoli,7
-NANGGROEACEHDARUSSALAM,western_union,Aceh Tamiang,5
-NANGGROEACEHDARUSSALAM,western_union,Bener Meriah,6
-NANGGROEACEHDARUSSALAM,western_union,Aceh Tengah,3
-NANGGROEACEHDARUSSALAM,western_union,Aceh Jaya,1
-NANGGROEACEHDARUSSALAM,western_union,Aceh Tenggara,4
-NANGGROEACEHDARUSSALAM,western_union,Aceh Singkil,3
-NANGGROEACEHDARUSSALAM,western_union,Subulussalam,2
-SUMATERASELATAN,western_union,Ogan Komering Ulu,22
-NANGGROEACEHDARUSSALAM,western_union,Nagan Raya,2
-BENGKULU,western_union,Bengkulu,56
-BENGKULU,western_union,Rejang Lebong,10
-SUMATERABARAT,western_union,Sijunjung,7
-RIAU,western_union,Kampar,4
-KEPULAUANRIAU,western_union,Kepulauan Anambas,1
-KEPULAUANRIAU,western_union,Natuna,4
-BANGKABELITUNG,western_union,Bangka Tengah,3
-BANGKABELITUNG,western_union,Pangkal Pinang,24
-BANGKABELITUNG,western_union,Bangka Selatan,3
-BANGKABELITUNG,western_union,Bangka,8
-BANGKABELITUNG,western_union,Belitung,14
-JAWABARAT,western_union,Sukabumi,105
-JAWABARAT,western_union,Cianjur,99
-JAWABARAT,western_union,Bogor,181
-SUMATERASELATAN,western_union,Musi Rawas,8
-SUMATERASELATAN,western_union,Ogan Komering Ulu Selatan,1
-SUMATERASELATAN,western_union,Lubuklinggau,17
-LAMPUNG,western_union,Kotabumi,21
-BENGKULU,western_union,Kepahiang,1
-SUMATERASELATAN,western_union,Muara Enim,14
-SUMATERABARAT,western_union,Pesisir Selatan,16
-SUMATERASELATAN,western_union,Lahat,18
-LAMPUNG,western_union,Lampung Barat,2
-SUMATERABARAT,western_union,Padang,68
-JAMBI,western_union,Jambi,50
-LAMPUNG,western_union,Lampung Selatan,13
-LAMPUNG,western_union,Tanggamus,9
-BANTEN,western_union,Tangerang,272
-JAWABARAT,western_union,Purwakarta,48
-BANTEN,western_union,Tangerang Selatan,37
-JAWABARAT,western_union,Tasikmalaya,84
-JAWABARAT,western_union,Depok,77
-JAWATENGAH,western_union,Kebumen,34
-LAMPUNG,western_union,Bandar Lampung,35
-JAWATENGAH,western_union,Banjarnegara,31
-JAWABARAT,western_union,Majalengka,53
-JAWATENGAH,western_union,Pekalongan,50
-JAWATENGAH,western_union,Pemalang,28
-LAMPUNG,western_union,Metro,28
-JAWATENGAH,western_union,Purbalingga,33
-LAMPUNG,western_union,Pesawaran,3
-LAMPUNG,western_union,Way Kanan,2
-LAMPUNG,western_union,Lampung Timur,6
-LAMPUNG,western_union,Tanjung Karang,1
-JAWATENGAH,western_union,Tegal,58
-JAWATENGAH,western_union,Cilacap,46
-JAWATENGAH,western_union,Purwokerto,45
-JAWATENGAH,western_union,Banyumas,20
-JAWATENGAH,western_union,Jepara,40
-JAWATIMUR,western_union,Sampang,20
-JAWATENGAH,western_union,Karanganyar,33
-JAWATENGAH,western_union,Brebes,42
-JAWABARAT,western_union,Cirebon,138
-DIYOGYAKARTA,western_union,Bantul,41
-JAWATIMUR,western_union,Tuban,21
-JAWABARAT,western_union,Bandung,382
-DKIJAKARTA,western_union,Kep Seribu,1
-JAWABARAT,western_union,Kuningan,41
-JAWATENGAH,western_union,Magelang,51
-JAWABARAT,western_union,Garut,68
-JAWABARAT,western_union,Banjar,17
-JAWABARAT,western_union,Subang,66
-BANTEN,western_union,Cilegon,25
-BANTEN,western_union,Pandeglang,33
-JAWABARAT,western_union,Pangandaran,2
-JAWABARAT,western_union,Karawang,100
-DKIJAKARTA,western_union,Jakarta Pusat,150
-JAWABARAT,western_union,Bekasi,245
-JAWATIMUR,western_union,Pasuruan,48
-JAWABARAT,western_union,Ciamis,50
-JAWABARAT,western_union,Sumedang,52
-JAWABARAT,western_union,Banten,2
-DKIJAKARTA,western_union,Jakarta Utara,104
-JAWABARAT,western_union,Serang,1
-JAWABARAT,western_union,Tangerang,2
-DKIJAKARTA,western_union,Jakarta Barat,138
-DKIJAKARTA,western_union,Jakarta Timur,177
-JAWABARAT,western_union,Bandung Barat,26
-KALIMANTANSELATAN,western_union,Kotabaru,8
-KEPULAUANRIAU,western_union,Batam,100
-RIAU,western_union,Indragiri Hulu,16
-JAWATENGAH,western_union,Blora,29
-BANGKABELITUNG,western_union,Belitung Timur,3
-SULAWESITENGAH,western_union,Tolitoli,8
-JAWATIMUR,western_union,Mojokerto,30
-BANTEN,western_union,Lebak,38
-KALIMANTANTIMUR,western_union,Berau,11
-SUMATERAUTARA,western_union,Nias Utara,1
-JAMBI,western_union,Tanjung Jabung Barat,7
-JAMBI,western_union,Muaro Jambi,4
-KALIMANTANTIMUR,western_union,Samarinda,36
-NUSATENGGARATIMUR,western_union,Timor Tengah Selatan,8
-BANTEN,western_union,Rangkas Bitung,1
-JAWATIMUR,western_union,Nganjuk,25
-JAWATIMUR,western_union,Madiun,37
-JAWATENGAH,western_union,Ungaran,12
-JAWABARAT,western_union,Cimahi,42
-SUMATERAUTARA,western_union,Labuhanbatu,13
-KALIMANTANBARAT,western_union,Sekadau,2
-DIYOGYAKARTA,western_union,Sleman,74
-JAWATIMUR,western_union,Bangkalan,48
-BANGKABELITUNG,western_union,Bangka Barat,4
-JAWATENGAH,western_union,Wonogiri,33
-DIYOGYAKARTA,western_union,Yogyakarta,88
-LAMPUNG,western_union,Mesuji,1
-SUMATERASELATAN,western_union,Palembang,114
-JAMBI,western_union,Merangin,4
-LAMPUNG,western_union,Pringsewu,5
-SUMATERAUTARA,western_union,Asahan,23
-KEPULAUANRIAU,western_union,Lingga,2
-SUMATERASELATAN,western_union,Banyuasin,7
-SUMATERASELATAN,western_union,Musi Banyuasin,7
-LAMPUNG,western_union,Lampung Tengah,8
-LAMPUNG,western_union,Lampung Utara,3
-SUMATERASELATAN,western_union,Ogan Komering Ulu Timur,5
-SUMATERASELATAN,western_union,Baturaja,1
-SUMATERASELATAN,western_union,Penukal Abab Lematang Ilir,1
-SUMATERASELATAN,western_union,Prabumulih,10
-LAMPUNG,western_union,Tulang Bawang Barat,2
-LAMPUNG,western_union,Tulang Bawang,5
-SUMATERASELATAN,western_union,Ogan Komering Ilir,9
-SUMATERASELATAN,western_union,Ogan Ilir,5
-JAMBI,western_union,Tanjung Jabung Timur,1
-KALIMANTANBARAT,western_union,Sambas,8
-KALIMANTANBARAT,western_union,Pontianak,62
-KALIMANTANBARAT,western_union,Singkawang,16
-KEPULAUANRIAU,western_union,Bintan,5
-JAMBI,western_union,Batanghari,2
-SUMATERAUTARA,western_union,Labuhanbatu Utara,1
-JAMBI,western_union,Muara Bungo,7
-SUMATERABARAT,western_union,Kepulauan Mentawai,3
-JAMBI,western_union,Batang Hari,1
-KEPULAUANRIAU,western_union,Karimun,9
-JAMBI,western_union,Bungo,10
-SUMATERAUTARA,western_union,Tapanuli Selatan,4
-JAMBI,western_union,Sarolangun,2
-SUMATERABARAT,western_union,Bukittinggi,31
-SUMATERAUTARA,western_union,Labuhan Batu,1
-SUMATERAUTARA,western_union,Labuhanbatu Selatan,3
-RIAU,western_union,Rokan Hilir,7
-JAMBI,western_union,Sungai Penuh,7
-RIAU,western_union,Dumai,19
-RIAU,western_union,Bengkalis,11
-SUMATERABARAT,western_union,Solok Selatan,6
-RIAU,western_union,Kepulauan Meranti,2
-SUMATERABARAT,western_union,Pasaman,18
-SUMATERAUTARA,western_union,Padangsidempuan,2
-SUMATERAUTARA,western_union,Padang Lawas Utara,1
-SUMATERABARAT,western_union,Pasaman Barat,8
-SUMATERABARAT,western_union,Solok,21
-SUMATERABARAT,western_union,Dharmasraya,6
-SUMATERABARAT,western_union,Sawahlunto,17
-SUMATERABARAT,western_union,Padang Pariaman,10
-SUMATERABARAT,western_union,Pariaman,16
-SUMATERABARAT,western_union,Padang Panjang,14
-RIAU,western_union,Rokan Hulu,4
-SUMATERAUTARA,western_union,Batu Bara,6
-SUMATERABARAT,western_union,Lima Puluh Kota,6
-RIAU,western_union,Kuantan Singingi,4
-SUMATERAUTARA,western_union,Mandailing Natal,1
-SUMATERABARAT,western_union,Painan,1
-JAMBI,western_union,Tebo,2
-SUMATERABARAT,western_union,Agam,4
-RIAU,western_union,Siak,12
-KALIMANTANSELATAN,western_union,Banjarbaru,25
-SUMATERABARAT,western_union,Tanah Datar,11
-RIAU,western_union,Pelalawan,6
-SUMATERABARAT,western_union,Payakumbuh,13
-SUMATERASELATAN,western_union,Pagar Alam,3
-SUMATERASELATAN,western_union,Empat Lawang,3
-SUMATERAUTARA,western_union,Kisaran,1
-JAWATIMUR,western_union,Banyuwangi,34
-JAWATIMUR,western_union,Tulungagung,31
-JAWATIMUR,western_union,Blitar,33
-KALIMANTANBARAT,western_union,Sintang,20
-JAWATIMUR,western_union,Bojonegoro,28
-JAWATENGAH,western_union,Pati,49
-KALIMANTANBARAT,western_union,Kapuas Hulu,1
-JAWATIMUR,western_union,Gresik,31
-JAWATENGAH,western_union,Rembang,10
-JAWATIMUR,western_union,Probolinggo,39
-JAWATIMUR,western_union,Kediri,38
-KALIMANTANTENGAH,western_union,Palangkaraya,19
-KALIMANTANBARAT,western_union,Ketapang,15
-KALIMANTANTENGAH,western_union,Katingan,1
-KALIMANTANTENGAH,western_union,Kotawaringin Timur,11
-KALIMANTANTENGAH,western_union,Kotawaringin Barat,13
-JAWATIMUR,western_union,Bondowoso,7
-JAWATIMUR,western_union,Ponorogo,29
-KALIMANTANTENGAH,western_union,Pulang Pisau,5
-JAWATIMUR,western_union,Magetan,20
-JAWATIMUR,western_union,Lumajang,26
-JAWATIMUR,western_union,Situbondo,14
-DIYOGYAKARTA,western_union,Kulon Progo,34
-JAWATENGAH,western_union,Purworejo,26
-JAWATIMUR,western_union,Sumenep,37
-DIYOGYAKARTA,western_union,Gunungkidul,37
-KALIMANTANTENGAH,western_union,Seruyan,1
-JAWATENGAH,western_union,Wonosobo,26
-JAWATIMUR,western_union,Pacitan,4
-JAWATENGAH,western_union,Solo,34
-JAWATENGAH,western_union,Sukoharjo,35
-JAWATIMUR,western_union,Trenggalek,10
-KALIMANTANTENGAH,western_union,Sukamara,1
-JAWATIMUR,western_union,Pamekasan,32
-LAMPUNG,western_union,Pesisir Barat,1
-JAWATENGAH,western_union,Klaten,43
-JAWATIMUR,western_union,Sidoarjo,46
-JAWATENGAH,western_union,Batang,10
-JAWATENGAH,western_union,Kendal,32
-JAWATIMUR,western_union,Batu,3
-JAWATIMUR,western_union,Jombang,31
-JAWATENGAH,western_union,Salatiga,14
-JAWATENGAH,western_union,Ambarawa,1
-BALI,western_union,Badung,68
-JAWATENGAH,western_union,Sragen,34
-JAWATIMUR,western_union,Ngawi,21
-JAWATIMUR,western_union,Sidoarjoa,1
-MALUKU,western_union,Ambon,35
-KALIMANTANBARAT,western_union,Kubu Raya,6
-JAWATENGAH,western_union,Demak,11
-JAWATENGAH,western_union,Grobogan,33
-JAWATENGAH,western_union,Kudus,27
-KALIMANTANSELATAN,western_union,Hulu Sungai Selatan,11
-KALIMANTANBARAT,western_union,Kalimantan Barat,1
-KALIMANTANBARAT,western_union,Kayong Utara,2
-KALIMANTANBARAT,western_union,Landak,2
-KALIMANTANTENGAH,western_union,Gunung Mas,2
-KALIMANTANBARAT,western_union,Bengkayang,1
-KALIMANTANBARAT,western_union,Sanggau,14
-KALIMANTANTIMUR,western_union,Tanah Grogot,1
-KALIMANTANTIMUR,western_union,Balikpapan,52
-KALIMANTANSELATAN,western_union,Batu Licin,1
-KALIMANTANUTARA,western_union,Tarakan,23
-KALIMANTANUTARA,western_union,Bulungan,1
-KALIMANTANTIMUR,western_union,Tarakan,1
-NUSATENGGARABARAT,western_union,Dompu,12
-NUSATENGGARABARAT,western_union,Sumbawa,49
-SULAWESISELATAN,western_union,Palopo,6
-SULAWESISELATAN,western_union,Sidenreng Rappang,6
-SULAWESISELATAN,western_union,Enrekang,2
-SULAWESISELATAN,western_union,Parepare,19
-SULAWESISELATAN,western_union,Pangkajene Kepulauan,4
-KALIMANTANTIMUR,western_union,Kutai Kartanegara,19
-SULAWESISELATAN,western_union,Barru,6
-SULAWESISELATAN,western_union,Makassar,89
-KALIMANTANTIMUR,western_union,Bontang,10
-SULAWESISELATAN,western_union,Wajo,8
-KALIMANTANTIMUR,western_union,Kutai Timur,8
-SULAWESISELATAN,western_union,Pinrang,10
-SULAWESISELATAN,western_union,Tana Toraja,3
-NUSATENGGARATIMUR,western_union,Manggarai,12
-BALI,western_union,Jembrana,18
-BALI,western_union,Tabanan,42
-SULAWESISELATAN,western_union,Bulukumba,13
-SULAWESISELATAN,western_union,Takalar,2
-BALI,western_union,Denpasar,114
-NUSATENGGARATIMUR,western_union,Sumba Timur,10
-NUSATENGGARABARAT,western_union,Sumba Tengah,1
-NUSATENGGARATIMUR,western_union,Manggarai Barat,4
-NUSATENGGARATIMUR,western_union,Manggarai Timur,5
-BALI,western_union,Kuta,1
-NUSATENGGARATIMUR,western_union,Sumba Barat,4
-BALI,western_union,Klungkung,11
-BALI,western_union,Bangli,19
-NUSATENGGARATIMUR,western_union,Sumba Barat Daya,1
-BALI,western_union,Karangasem,23
-NUSATENGGARABARAT,western_union,Lombok Barat,20
-NUSATENGGARABARAT,western_union,Bima,28
-SULAWESISELATAN,western_union,Kepulauan Selayar,2
-NUSATENGGARABARAT,western_union,Lombok Utara,3
-NUSATENGGARABARAT,western_union,Sumbawa Barat,5
-NUSATENGGARABARAT,western_union,Selong,1
-KALIMANTANSELATAN,western_union,Banjar,4
-KALIMANTANUTARA,western_union,Nunukan,8
-KALIMANTANUTARA,western_union,Malinau,2
-KALIMANTANSELATAN,western_union,Banjarmasin,47
-SULAWESIBARAT,western_union,Mamuju Utara,2
-KALIMANTANTIMUR,western_union,Kutai Barat,5
-KALIMANTANTIMUR,western_union,Nunukan,1
-KALIMANTANTENGAH,western_union,Barito Utara,2
-SULAWESIBARAT,western_union,Polewali Mandar,17
-SULAWESIBARAT,western_union,Mamuju,9
-KALIMANTANSELATAN,western_union,Hulu Sungai Utara,19
-SULAWESIBARAT,western_union,Mamasa,2
-KALIMANTANTENGAH,western_union,Barito Selatan,3
-KALIMANTANTIMUR,western_union,Tenggarong,1
-KALIMANTANSELATAN,western_union,Banjar Baru,1
-KALIMANTANSELATAN,western_union,Tanah Laut,2
-KALIMANTANSELATAN,western_union,Samarinda,2
-KALIMANTANSELATAN,western_union,Tabalong,3
-KALIMANTANSELATAN,western_union,Tapin,4
-SULAWESIBARAT,western_union,Majene,3
-KALIMANTANSELATAN,western_union,Amuntai,1
-KALIMANTANTIMUR,western_union,Penajam Paser Utara,1
-KALIMANTANSELATAN,western_union,Balikpapan,1
-NUSATENGGARATIMUR,western_union,Rote Ndao,2
-NUSATENGGARATIMUR,western_union,Kupang,33
-SULAWESITENGGARA,western_union,Baubau,8
-SULAWESITENGGARA,western_union,Wakatobi,1
-SULAWESITENGAH,western_union,Banggai,13
-SULAWESITENGGARA,western_union,Kendari,40
-SULAWESITENGGARA,western_union,Muna,1
-GORONTALO,western_union,Gorontalo,22
-SULAWESITENGAH,western_union,Palu,42
-GORONTALO,western_union,Pohuwato,1
-SULAWESITENGAH,western_union,Parigi Moutong,11
-MALUKU,western_union,Tual,9
-NUSATENGGARATIMUR,western_union,Belu,10
-NUSATENGGARATIMUR,western_union,Sikka,14
-NUSATENGGARATIMUR,western_union,Maumere,1
-NUSATENGGARATIMUR,western_union,Ende,13
-NUSATENGGARATIMUR,western_union,Waingapu,1
-MALUKU,western_union,Buru,2
-MALUKU,western_union,Maluku Tenggara,2
-MALUKU,western_union,Buru Selatan,2
-SULAWESISELATAN,western_union,Luwu,2
-SULAWESISELATAN,western_union,Soppeng,3
-SULAWESISELATAN,western_union,Bone,23
-SULAWESISELATAN,western_union,Maros,7
-NUSATENGGARATIMUR,western_union,Alor,2
-NUSATENGGARATIMUR,western_union,Timor Tengah Utara,3
-MALUKU,western_union,Maluku Barat Daya,1
-SULAWESIUTARA,western_union,Minahasa,12
-MALUKU,western_union,Maluku Tengah,3
-MALUKU,western_union,Seram Bagian Barat,1
-MALUKUUTARA,western_union,Ternate,20
-MALUKUUTARA,western_union,Halmahera Barat,1
-SULAWESIUTARA,western_union,Manado,57
-SULAWESIUTARA,western_union,Minahasa Selatan,3
-SULAWESISELATAN,western_union,Luwu Timur,5
-SULAWESITENGAH,western_union,Morowali,5
-SULAWESITENGAH,western_union,Donggala,10
-SULAWESIUTARA,western_union,Minahasa Tenggara,2
-SULAWESIUTARA,western_union,Kotamobagu,15
-SULAWESIUTARA,western_union,Tomohon,4
-SULAWESITENGAH,western_union,Poso,1
-SULAWESIUTARA,western_union,Minahasa Utara,10
-SULAWESITENGAH,western_union,Sigi,1
-GORONTALO,western_union,Gorontalo Utara,1
-SULAWESITENGAH,western_union,Buol,1
-SULAWESITENGAH,western_union,Tojo Una Una,1
-SULAWESISELATAN,western_union,Gowa,12
-NUSATENGGARATIMUR,western_union,Ngada,1
-SULAWESITENGGARA,western_union,Kolaka Utara,2
-SULAWESISELATAN,western_union,Jeneponto,3
-NUSATENGGARATIMUR,western_union,Flores Timur,4
-SULAWESISELATAN,western_union,Bantaeng,3
-SULAWESISELATAN,western_union,Watampone,1
-SULAWESITENGGARA,western_union,Konawe Selatan,3
-SULAWESITENGGARA,western_union,Kolaka,4
-SULAWESISELATAN,western_union,Sinjai,3
-SULAWESITENGGARA,western_union,Konawe Utara,1
-SULAWESITENGGARA,western_union,Konawe,1
-SULAWESIUTARA,western_union,Kepulauan Talaud,3
-SULAWESIUTARA,western_union,Kepulauan Sangihe,11
-MALUKUUTARA,western_union,Pulau Morotai,1
-MALUKUUTARA,western_union,Halmahera Utara,2
-MALUKU,western_union,Kepulauan Tanimbar,1
-MALUKU,western_union,Kepulauan Aru,1
-PAPUABARATDAYA,western_union,Sorong,14
-PAPUABARATDAYA,western_union,Raja Ampat,1
-PAPUABARAT,western_union,Sorong,1
-MALUKUUTARA,western_union,Halmahera Tengah,2
-SULAWESIUTARA,western_union,Bitung,6
-MALUKUUTARA,western_union,Tidore Kepulauan,1
-SULAWESIUTARA,western_union,Sitaro,1
-PAPUA,western_union,Biak Numfor,14
-PAPUATENGAH,western_union,Paniai,1
-PAPUATENGAH,western_union,Nabire,6
-PAPUATENGAH,western_union,Mimika,10
-PAPUASELATAN,western_union,Merauke,12
-PAPUASELATAN,western_union,Boven Digoel,1
-PAPUA,western_union,Supiori,1
-PAPUA,western_union,Jayapura,17
-PAPUAPEGUNUNGAN,western_union,Jayawijaya,1
-PAPUABARAT,western_union,Manokwari,5
-PAPUA,western_union,Timika,1
+PA,visa,JAYAPURA,3
+JI,western_union,Jember,56
+RI,western_union,Pekanbaru,76
+JI,western_union,Surabaya,164
+NB,western_union,Mataram,66
+KS,western_union,Tanah Bumbu,10
+BA,western_union,Buleleng,38
+BA,western_union,Gianyar,44
+JI,western_union,Malang,125
+JT,western_union,Surakarta,36
+AC,western_union,Aceh Barat,13
+AC,western_union,Banda Aceh,43
+AC,western_union,Pidie,18
+JB,western_union,Indramayu,102
+NB,western_union,Lombok Timur,54
+JK,western_union,Jakarta Selatan,221
+BT,western_union,Serang,70
+JT,western_union,Semarang,138
+NB,western_union,Lombok Tengah,46
+AC,western_union,Aceh Selatan,12
+AC,western_union,Tapaktuan,1
+AC,western_union,Meulaboh,1
+AC,western_union,Sabang,3
+AC,western_union,Bireuen,11
+AC,western_union,Lhokseumawe,23
+AC,western_union,Pidie Jaya,2
+AC,western_union,Aceh Besar,4
+AC,western_union,Sigli,1
+SU,western_union,Simalungun,5
+SU,western_union,Serdang Bedagai,8
+SU,western_union,Pematangsiantar,22
+JT,western_union,Temanggung,31
+SU,western_union,Toba Samosir,8
+SU,western_union,Padang Sidempuan,16
+SU,western_union,Tapanuli Tengah,4
+SU,western_union,Tebing Tinggi,18
+SU,western_union,Sibolga,6
+SU,western_union,Tapanuli Utara,3
+SU,western_union,Medan,180
+SU,western_union,Deli Serdang,10
+JT,western_union,Boyolali,34
+SU,western_union,Padang Lawas,3
+SU,western_union,Humbang Hasundutan,2
+JI,western_union,Lamongan,28
+SU,western_union,Binjai,15
+AC,western_union,Aceh Timur,4
+SU,western_union,Samosir,1
+SU,western_union,Rantauprapat,11
+SU,western_union,Karo,19
+SU,western_union,Dairi,5
+AC,western_union,Langsa,21
+AC,western_union,Aceh Utara,7
+KR,western_union,Tanjung Pinang,27
+KT,western_union,Kapuas,7
+SU,western_union,Nias Selatan,2
+RI,western_union,Indragiri Hilir,16
+SU,western_union,Langkat,6
+SU,western_union,Gunung Sitoli,7
+AC,western_union,Aceh Tamiang,5
+AC,western_union,Bener Meriah,6
+AC,western_union,Aceh Tengah,3
+AC,western_union,Aceh Jaya,1
+AC,western_union,Aceh Tenggara,4
+AC,western_union,Aceh Singkil,3
+AC,western_union,Subulussalam,2
+SS,western_union,Ogan Komering Ulu,22
+AC,western_union,Nagan Raya,2
+BE,western_union,Bengkulu,56
+BE,western_union,Rejang Lebong,10
+SB,western_union,Sijunjung,7
+RI,western_union,Kampar,4
+KR,western_union,Kepulauan Anambas,1
+KR,western_union,Natuna,4
+BB,western_union,Bangka Tengah,3
+BB,western_union,Pangkal Pinang,24
+BB,western_union,Bangka Selatan,3
+BB,western_union,Bangka,8
+BB,western_union,Belitung,14
+JB,western_union,Sukabumi,105
+JB,western_union,Cianjur,99
+JB,western_union,Bogor,181
+SS,western_union,Musi Rawas,8
+SS,western_union,Ogan Komering Ulu Selatan,1
+SS,western_union,Lubuklinggau,17
+LA,western_union,Kotabumi,21
+BE,western_union,Kepahiang,1
+SS,western_union,Muara Enim,14
+SB,western_union,Pesisir Selatan,16
+SS,western_union,Lahat,18
+LA,western_union,Lampung Barat,2
+SB,western_union,Padang,68
+JA,western_union,Jambi,50
+LA,western_union,Lampung Selatan,13
+LA,western_union,Tanggamus,9
+BT,western_union,Tangerang,272
+JB,western_union,Purwakarta,48
+BT,western_union,Tangerang Selatan,37
+JB,western_union,Tasikmalaya,84
+JB,western_union,Depok,77
+JT,western_union,Kebumen,34
+LA,western_union,Bandar Lampung,35
+JT,western_union,Banjarnegara,31
+JB,western_union,Majalengka,53
+JT,western_union,Pekalongan,50
+JT,western_union,Pemalang,28
+LA,western_union,Metro,28
+JT,western_union,Purbalingga,33
+LA,western_union,Pesawaran,3
+LA,western_union,Way Kanan,2
+LA,western_union,Lampung Timur,6
+LA,western_union,Tanjung Karang,1
+JT,western_union,Tegal,58
+JT,western_union,Cilacap,46
+JT,western_union,Purwokerto,45
+JT,western_union,Banyumas,20
+JT,western_union,Jepara,40
+JI,western_union,Sampang,20
+JT,western_union,Karanganyar,33
+JT,western_union,Brebes,42
+JB,western_union,Cirebon,138
+YO,western_union,Bantul,41
+JI,western_union,Tuban,21
+JB,western_union,Bandung,382
+JK,western_union,Kep Seribu,1
+JB,western_union,Kuningan,41
+JT,western_union,Magelang,51
+JB,western_union,Garut,68
+JB,western_union,Banjar,17
+JB,western_union,Subang,66
+BT,western_union,Cilegon,25
+BT,western_union,Pandeglang,33
+JB,western_union,Pangandaran,2
+JB,western_union,Karawang,100
+JK,western_union,Jakarta Pusat,150
+JB,western_union,Bekasi,245
+JI,western_union,Pasuruan,48
+JB,western_union,Ciamis,50
+JB,western_union,Sumedang,52
+JB,western_union,Banten,2
+JK,western_union,Jakarta Utara,104
+JB,western_union,Serang,1
+JB,western_union,Tangerang,2
+JK,western_union,Jakarta Barat,138
+JK,western_union,Jakarta Timur,177
+JB,western_union,Bandung Barat,26
+KS,western_union,Kotabaru,8
+KR,western_union,Batam,100
+RI,western_union,Indragiri Hulu,16
+JT,western_union,Blora,29
+BB,western_union,Belitung Timur,3
+ST,western_union,Tolitoli,8
+JI,western_union,Mojokerto,30
+BT,western_union,Lebak,38
+KI,western_union,Berau,11
+SU,western_union,Nias Utara,1
+JA,western_union,Tanjung Jabung Barat,7
+JA,western_union,Muaro Jambi,4
+KI,western_union,Samarinda,36
+NT,western_union,Timor Tengah Selatan,8
+BT,western_union,Rangkas Bitung,1
+JI,western_union,Nganjuk,25
+JI,western_union,Madiun,37
+JT,western_union,Ungaran,12
+JB,western_union,Cimahi,42
+SU,western_union,Labuhanbatu,13
+KB,western_union,Sekadau,2
+YO,western_union,Sleman,74
+JI,western_union,Bangkalan,48
+BB,western_union,Bangka Barat,4
+JT,western_union,Wonogiri,33
+YO,western_union,Yogyakarta,88
+LA,western_union,Mesuji,1
+SS,western_union,Palembang,114
+JA,western_union,Merangin,4
+LA,western_union,Pringsewu,5
+SU,western_union,Asahan,23
+KR,western_union,Lingga,2
+SS,western_union,Banyuasin,7
+SS,western_union,Musi Banyuasin,7
+LA,western_union,Lampung Tengah,8
+LA,western_union,Lampung Utara,3
+SS,western_union,Ogan Komering Ulu Timur,5
+SS,western_union,Baturaja,1
+SS,western_union,Penukal Abab Lematang Ilir,1
+SS,western_union,Prabumulih,10
+LA,western_union,Tulang Bawang Barat,2
+LA,western_union,Tulang Bawang,5
+SS,western_union,Ogan Komering Ilir,9
+SS,western_union,Ogan Ilir,5
+JA,western_union,Tanjung Jabung Timur,1
+KB,western_union,Sambas,8
+KB,western_union,Pontianak,62
+KB,western_union,Singkawang,16
+KR,western_union,Bintan,5
+JA,western_union,Batanghari,2
+SU,western_union,Labuhanbatu Utara,1
+JA,western_union,Muara Bungo,7
+SB,western_union,Kepulauan Mentawai,3
+JA,western_union,Batang Hari,1
+KR,western_union,Karimun,9
+JA,western_union,Bungo,10
+SU,western_union,Tapanuli Selatan,4
+JA,western_union,Sarolangun,2
+SB,western_union,Bukittinggi,31
+SU,western_union,Labuhan Batu,1
+SU,western_union,Labuhanbatu Selatan,3
+RI,western_union,Rokan Hilir,7
+JA,western_union,Sungai Penuh,7
+RI,western_union,Dumai,19
+RI,western_union,Bengkalis,11
+SB,western_union,Solok Selatan,6
+RI,western_union,Kepulauan Meranti,2
+SB,western_union,Pasaman,18
+SU,western_union,Padangsidempuan,2
+SU,western_union,Padang Lawas Utara,1
+SB,western_union,Pasaman Barat,8
+SB,western_union,Solok,21
+SB,western_union,Dharmasraya,6
+SB,western_union,Sawahlunto,17
+SB,western_union,Padang Pariaman,10
+SB,western_union,Pariaman,16
+SB,western_union,Padang Panjang,14
+RI,western_union,Rokan Hulu,4
+SU,western_union,Batu Bara,6
+SB,western_union,Lima Puluh Kota,6
+RI,western_union,Kuantan Singingi,4
+SU,western_union,Mandailing Natal,1
+SB,western_union,Painan,1
+JA,western_union,Tebo,2
+SB,western_union,Agam,4
+RI,western_union,Siak,12
+KS,western_union,Banjarbaru,25
+SB,western_union,Tanah Datar,11
+RI,western_union,Pelalawan,6
+SB,western_union,Payakumbuh,13
+SS,western_union,Pagar Alam,3
+SS,western_union,Empat Lawang,3
+SU,western_union,Kisaran,1
+JI,western_union,Banyuwangi,34
+JI,western_union,Tulungagung,31
+JI,western_union,Blitar,33
+KB,western_union,Sintang,20
+JI,western_union,Bojonegoro,28
+JT,western_union,Pati,49
+KB,western_union,Kapuas Hulu,1
+JI,western_union,Gresik,31
+JT,western_union,Rembang,10
+JI,western_union,Probolinggo,39
+JI,western_union,Kediri,38
+KT,western_union,Palangkaraya,19
+KB,western_union,Ketapang,15
+KT,western_union,Katingan,1
+KT,western_union,Kotawaringin Timur,11
+KT,western_union,Kotawaringin Barat,13
+JI,western_union,Bondowoso,7
+JI,western_union,Ponorogo,29
+KT,western_union,Pulang Pisau,5
+JI,western_union,Magetan,20
+JI,western_union,Lumajang,26
+JI,western_union,Situbondo,14
+YO,western_union,Kulon Progo,34
+JT,western_union,Purworejo,26
+JI,western_union,Sumenep,37
+YO,western_union,Gunungkidul,37
+KT,western_union,Seruyan,1
+JT,western_union,Wonosobo,26
+JI,western_union,Pacitan,4
+JT,western_union,Solo,34
+JT,western_union,Sukoharjo,35
+JI,western_union,Trenggalek,10
+KT,western_union,Sukamara,1
+JI,western_union,Pamekasan,32
+LA,western_union,Pesisir Barat,1
+JT,western_union,Klaten,43
+JI,western_union,Sidoarjo,46
+JT,western_union,Batang,10
+JT,western_union,Kendal,32
+JI,western_union,Batu,3
+JI,western_union,Jombang,31
+JT,western_union,Salatiga,14
+JT,western_union,Ambarawa,1
+BA,western_union,Badung,68
+JT,western_union,Sragen,34
+JI,western_union,Ngawi,21
+JI,western_union,Sidoarjoa,1
+MA,western_union,Ambon,35
+KB,western_union,Kubu Raya,6
+JT,western_union,Demak,11
+JT,western_union,Grobogan,33
+JT,western_union,Kudus,27
+KS,western_union,Hulu Sungai Selatan,11
+KB,western_union,Kalimantan Barat,1
+KB,western_union,Kayong Utara,2
+KB,western_union,Landak,2
+KT,western_union,Gunung Mas,2
+KB,western_union,Bengkayang,1
+KB,western_union,Sanggau,14
+KI,western_union,Tanah Grogot,1
+KI,western_union,Balikpapan,52
+KS,western_union,Batu Licin,1
+KU,western_union,Tarakan,23
+KU,western_union,Bulungan,1
+KI,western_union,Tarakan,1
+NB,western_union,Dompu,12
+NB,western_union,Sumbawa,49
+SN,western_union,Palopo,6
+SN,western_union,Sidenreng Rappang,6
+SN,western_union,Enrekang,2
+SN,western_union,Parepare,19
+SN,western_union,Pangkajene Kepulauan,4
+KI,western_union,Kutai Kartanegara,19
+SN,western_union,Barru,6
+SN,western_union,Makassar,89
+KI,western_union,Bontang,10
+SN,western_union,Wajo,8
+KI,western_union,Kutai Timur,8
+SN,western_union,Pinrang,10
+SN,western_union,Tana Toraja,3
+NT,western_union,Manggarai,12
+BA,western_union,Jembrana,18
+BA,western_union,Tabanan,42
+SN,western_union,Bulukumba,13
+SN,western_union,Takalar,2
+BA,western_union,Denpasar,114
+NT,western_union,Sumba Timur,10
+NB,western_union,Sumba Tengah,1
+NT,western_union,Manggarai Barat,4
+NT,western_union,Manggarai Timur,5
+BA,western_union,Kuta,1
+NT,western_union,Sumba Barat,4
+BA,western_union,Klungkung,11
+BA,western_union,Bangli,19
+NT,western_union,Sumba Barat Daya,1
+BA,western_union,Karangasem,23
+NB,western_union,Lombok Barat,20
+NB,western_union,Bima,28
+SN,western_union,Kepulauan Selayar,2
+NB,western_union,Lombok Utara,3
+NB,western_union,Sumbawa Barat,5
+NB,western_union,Selong,1
+KS,western_union,Banjar,4
+KU,western_union,Nunukan,8
+KU,western_union,Malinau,2
+KS,western_union,Banjarmasin,47
+SR,western_union,Mamuju Utara,2
+KI,western_union,Kutai Barat,5
+KI,western_union,Nunukan,1
+KT,western_union,Barito Utara,2
+SR,western_union,Polewali Mandar,17
+SR,western_union,Mamuju,9
+KS,western_union,Hulu Sungai Utara,19
+SR,western_union,Mamasa,2
+KT,western_union,Barito Selatan,3
+KI,western_union,Tenggarong,1
+KS,western_union,Banjar Baru,1
+KS,western_union,Tanah Laut,2
+KS,western_union,Samarinda,2
+KS,western_union,Tabalong,3
+KS,western_union,Tapin,4
+SR,western_union,Majene,3
+KS,western_union,Amuntai,1
+KI,western_union,Penajam Paser Utara,1
+KS,western_union,Balikpapan,1
+NT,western_union,Rote Ndao,2
+NT,western_union,Kupang,33
+SG,western_union,Baubau,8
+SG,western_union,Wakatobi,1
+ST,western_union,Banggai,13
+SG,western_union,Kendari,40
+SG,western_union,Muna,1
+GO,western_union,Gorontalo,22
+ST,western_union,Palu,42
+GO,western_union,Pohuwato,1
+ST,western_union,Parigi Moutong,11
+MA,western_union,Tual,9
+NT,western_union,Belu,10
+NT,western_union,Sikka,14
+NT,western_union,Maumere,1
+NT,western_union,Ende,13
+NT,western_union,Waingapu,1
+MA,western_union,Buru,2
+MA,western_union,Maluku Tenggara,2
+MA,western_union,Buru Selatan,2
+SN,western_union,Luwu,2
+SN,western_union,Soppeng,3
+SN,western_union,Bone,23
+SN,western_union,Maros,7
+NT,western_union,Alor,2
+NT,western_union,Timor Tengah Utara,3
+MA,western_union,Maluku Barat Daya,1
+SA,western_union,Minahasa,12
+MA,western_union,Maluku Tengah,3
+MA,western_union,Seram Bagian Barat,1
+MU,western_union,Ternate,20
+MU,western_union,Halmahera Barat,1
+SA,western_union,Manado,57
+SA,western_union,Minahasa Selatan,3
+SN,western_union,Luwu Timur,5
+ST,western_union,Morowali,5
+ST,western_union,Donggala,10
+SA,western_union,Minahasa Tenggara,2
+SA,western_union,Kotamobagu,15
+SA,western_union,Tomohon,4
+ST,western_union,Poso,1
+SA,western_union,Minahasa Utara,10
+ST,western_union,Sigi,1
+GO,western_union,Gorontalo Utara,1
+ST,western_union,Buol,1
+ST,western_union,Tojo Una Una,1
+SN,western_union,Gowa,12
+NT,western_union,Ngada,1
+SG,western_union,Kolaka Utara,2
+SN,western_union,Jeneponto,3
+NT,western_union,Flores Timur,4
+SN,western_union,Bantaeng,3
+SN,western_union,Watampone,1
+SG,western_union,Konawe Selatan,3
+SG,western_union,Kolaka,4
+SN,western_union,Sinjai,3
+SG,western_union,Konawe Utara,1
+SG,western_union,Konawe,1
+SA,western_union,Kepulauan Talaud,3
+SA,western_union,Kepulauan Sangihe,11
+MU,western_union,Pulau Morotai,1
+MU,western_union,Halmahera Utara,2
+MA,western_union,Kepulauan Tanimbar,1
+MA,western_union,Kepulauan Aru,1
+PA,western_union,Sorong,14
+PA,western_union,Raja Ampat,1
+PB,western_union,Sorong,1
+MU,western_union,Halmahera Tengah,2
+SA,western_union,Bitung,6
+MU,western_union,Tidore Kepulauan,1
+SA,western_union,Sitaro,1
+PA,western_union,Biak Numfor,14
+PA,western_union,Paniai,1
+PA,western_union,Nabire,6
+PA,western_union,Mimika,10
+PA,western_union,Merauke,12
+PA,western_union,Boven Digoel,1
+PA,western_union,Supiori,1
+PA,western_union,Jayapura,17
+PA,western_union,Jayawijaya,1
+PB,western_union,Manokwari,5
+PA,western_union,Timika,1

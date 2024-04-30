@@ -5,13 +5,13 @@ UNKNOWN,accor,unknown,1
 UNKNOWN,alamo,Paphos,1
 UNKNOWN,alamo,Larnaca,1
 UNKNOWN,american_eagle_outfitters,STROVOLOS,1
-LEFKOSIA,audi,Nicosia,1
-LIMASSOL,audi,Limassol,2
-LARNAKA,audi,Larnaca,2
+01,audi,Nicosia,1
+02,audi,Limassol,2
+03,audi,Larnaca,2
 RITACOURT2,avis,Limassol,1
 AYIANAPA,avis,Ayia Napa,1
-LARNACA,avis,Larnaca,1
-PAPHOS,avis,Paphos,2
+03,avis,Larnaca,1
+05,avis,Paphos,2
 UNKNOWN,beev_gb,Akrotiri,1
 UNKNOWN,bmw_group,Nicosia,1
 ZYPERNSÜD,bmw_group,Paphos,1
@@ -23,11 +23,11 @@ UNKNOWN,crocs_eu,Nicosia,1
 UNKNOWN,deloitte,Limassol,1
 UNKNOWN,deloitte,Nicosia,2
 UNKNOWN,deloitte,unknown,2
-PAFOS,easypay,unknown,3
-LARNAKA,easypay,unknown,2
+05,easypay,unknown,3
+03,easypay,unknown,2
 AMMOCHOSTOS,easypay,unknown,1
-LEFKOSIA,easypay,unknown,5
-LIMASSOL,easypay,unknown,3
+01,easypay,unknown,5
+02,easypay,unknown,3
 UNKNOWN,ecco,Paphos,1
 UNKNOWN,ecco,Lefkosia,4
 UNKNOWN,ecco,Larnaca,2
@@ -50,7 +50,7 @@ UNKNOWN,hm,Limassol,1
 01,hugo_boss,Nicoisa,1
 01,hugo_boss,Limassol,1
 01,hugo_boss,Larnaka,1
-LARNAKA,ich_tanke_strom,unknown,1
+03,ich_tanke_strom,unknown,1
 UNKNOWN,leonidas,Larnaca,2
 UNKNOWN,leonidas,Nicosia,2
 UNKNOWN,leonidas,LIMASSOL,1
@@ -79,14 +79,14 @@ UNKNOWN,marriott,Paphos,1
 UNKNOWN,maserati,NICOSIA,1
 UNKNOWN,maserati,LIMASSOL,1
 UNKNOWN,mcdonalds_cy,unknown,23
-LARNAKA,mercedes_benz,Larnaca,1
+03,mercedes_benz,Larnaca,1
 UNKNOWN,mercedes_benz,Pafos,2
 UNKNOWN,mercedes_benz,Lefkoşa,1
 UNKNOWN,mercedes_benz,Nicosia,2
 UNKNOWN,mercedes_benz,Limassol,3
 CYPRUSNORTH,mercedes_benz,Lefkoşa,1
 CYPRUSNORTH,mercedes_benz,Girne,1
-NICOSIA,mercedes_benz,Nicosia,1
+01,mercedes_benz,Nicosia,1
 UNKNOWN,michaelkors,Larnaca,1
 UNKNOWN,moneygram,PERISTERONA,1
 UNKNOWN,moneygram,KOKKINOTRIMITHIA,2
@@ -170,17 +170,17 @@ UNKNOWN,sixt,Protaras,1
 UNKNOWN,sixt,Larnaca,1
 UNKNOWN,sixt,Limassol,1
 UNKNOWN,skoda,unknown,4
-NICOSIA,smart,Nicosia,1
+01,smart,Nicosia,1
 UNKNOWN,smart,Nicosia,1
 UNKNOWN,smart,Limassol,1
-LIMASSOL,starbucks_eu,Lemesos,5
-PAFOS,starbucks_eu,Paphos,1
-PAFOS,starbucks_eu,Pafos,1
-LARNAKA,starbucks_eu,Larnaca,2
-LARNAKA,starbucks_eu,Larnaka,1
-LEFKOSIA,starbucks_eu,2324 NICOSIA,1
-LEFKOSIA,starbucks_eu,Nicosia,4
-LEFKOSIA,starbucks_eu,2025 NICOSIA,1
+02,starbucks_eu,Lemesos,5
+05,starbucks_eu,Paphos,1
+05,starbucks_eu,Pafos,1
+03,starbucks_eu,Larnaca,2
+03,starbucks_eu,Larnaka,1
+01,starbucks_eu,2324 NICOSIA,1
+01,starbucks_eu,Nicosia,4
+01,starbucks_eu,2025 NICOSIA,1
 AMMOCHOSTOS,starbucks_eu,5280 PROATARAS,1
 UNKNOWN,subway,Paphos,1
 UNKNOWN,subway,Limassol,2
@@ -195,9 +195,9 @@ UNKNOWN,tommy_hilfiger,Larnaca,1
 UNKNOWN,united_colors_of_benetton,NICOSIA,4
 UNKNOWN,united_colors_of_benetton,LEMESOS,3
 UNKNOWN,united_colors_of_benetton,LARNAKA,1
-NICOSIA,vans,Nicosia,2
-KYRENIA,vans,Kyrenia,1
-LIMASSOL,vans,Limassol,1
+01,vans,Nicosia,2
+06,vans,Kyrenia,1
+02,vans,Limassol,1
 UNKNOWN,visa,PAPHOS,93
 UNKNOWN,visa,PAFOS,73
 UNKNOWN,visa,KATO PAPHOS,16
@@ -250,15 +250,15 @@ UNKNOWN,visa,DALI,1
 UNKNOWN,visa,LYMPIA,1
 UNKNOWN,visa,DROMOLAXIA,1
 UNKNOWN,visa,EGKOMI,1
-NICOSIA,visa,LATSIA,1
+01,visa,LATSIA,1
 UNKNOWN,visa,STROVOLOS,1
-NICOSIA,visa,STROVOLOS,2
+01,visa,STROVOLOS,2
 UNKNOWN,visa,LEFKARA PANO,1
 UNKNOWN,visa,ARADIPPOU,1
 UNKNOWN,visa,LEFKOSA,5
 UNKNOWN,visa,LEIVADIA,1
 UNKNOWN,visa,OROKLINI TOURISTIKI PERIOCHI,4
-LARNACA,visa,VOROKLINI,1
+03,visa,VOROKLINI,1
 UNKNOWN,visa,PYLA TOURISTIKI PERIOCHI,1
 UNKNOWN,visa,DEKELEIA,1
 UNKNOWN,visa,GIRNE,3
@@ -280,26 +280,25 @@ PROTARAS,visa,FAMAGUSTA,1
 UNKNOWN,visa,MAGUSA,4
 UNKNOWN,visa,PERNERA,13
 UNKNOWN,visa,AGIA TRIADA,3
-LARNACA,western_union,Larnaca,16
-GIRNE,western_union,Girne,1
-LEFKOSA,western_union,Nicosia,1
-LEFKOSA,western_union,Lefkosa,4
-NICOSIA,western_union,Nicosia,19
-NICOSIA,western_union,Ayios Dometios,1
-NICOSIA,western_union,Strovolos,3
-GAZIMAGUSA,western_union,Akdogan,1
-LARNACA,western_union,Lanarca,1
+03,western_union,Larnaca,16
+06,western_union,Girne,1
+01,western_union,Nicosia,20
+01,western_union,Lefkosa,4
+01,western_union,Ayios Dometios,1
+01,western_union,Strovolos,3
+04,western_union,Akdogan,1
+03,western_union,Lanarca,1
 ISKELE,western_union,Iskele,1
-GAZIMAGUSA,western_union,Gazimagusa,2
-FAMAGUSTA,western_union,Avgorou,1
-FAMAGUSTA,western_union,Ayia Napa,2
-FAMAGUSTA,western_union,Paralimni,2
-GIRNE,western_union,Kyrenia,1
-LIMASSOL,western_union,Limassol,21
-LIMASSOL,western_union,Kolossi,1
+04,western_union,Gazimagusa,2
+04,western_union,Avgorou,1
+04,western_union,Ayia Napa,2
+04,western_union,Paralimni,2
+06,western_union,Kyrenia,1
+02,western_union,Limassol,21
+02,western_union,Kolossi,1
 GUZELYURT,western_union,Guzelyurt,1
-LIMASSOL,western_union,Lemesos,1
-LEFKE,western_union,Gemikonagi,2
-PAPHOS,western_union,Paphos,7
-PAPHOS,western_union,Chlorakas,2
-PAPHOS,western_union,Chloraka,1
+02,western_union,Lemesos,1
+01,western_union,Gemikonagi,2
+05,western_union,Paphos,7
+05,western_union,Chlorakas,2
+05,western_union,Chloraka,1

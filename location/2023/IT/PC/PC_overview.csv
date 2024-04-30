@@ -1,6 +1,7 @@
 City,Place Name,Zipcode,Name
 Borgonovo Val Tidone,arcaplanet_it,,unknown,Arcaplanet
 Piacenza,arcaplanet_it,,unknown,Arcaplanet
+Faenza,avis,,unknown,Avis Italy Faenza
 PIACENZA,bmw_group,,unknown,CARTENI S.P.A. DUE C
 NIBBIANO,carrefour_it,,unknown,Carrefour Express VIA MANIN 19 - NIBBIANO (PC)
 unknown,conad_it,VIA CASTELLANA SNC 29014 CASTELL'ARQUATO,unknown,Conad Superstore
@@ -39,6 +40,10 @@ PONTENURE,q8_italia,,unknown,Q8
 Fiorenzuola D'Arda,shell,,unknown,Fiorenzuola D'Arda
 unknown,skoda,,unknown,AUTOSTAR S.P.A.
 Piacenza,speed_queen,,unknown,Lavanderia self service Speed Queen
+Verano Brianza,tigota_it,,unknown,Tigotà
+Faenza,tigota_it,,unknown,Tigotà
+San Nicolò,tigota_it,,unknown,Tigotà
+Piacenza,tigota_it,,unknown,Tigotà
 PIACENZA,visa,,unknown,unknown
 FIORENZUOLA D'ARDA,visa,,unknown,unknown
 ROTTOFRENO,visa,,unknown,unknown
@@ -59,4 +64,14 @@ CORTEMAGGIORE,visa,,unknown,unknown
 SAN NICOLO',visa,,unknown,unknown
 CAORSO,visa,,unknown,unknown
 MONTICELLI D'ONGINA,visa,,unknown,unknown
+Castelvetro Piacentino,western_union,,unknown,REBECCHI FRANCO
+Alseno,western_union,,unknown,BUSANI EMILIANO
+Monticelli D Ongina,western_union,,unknown,FORESTI MAURIZIO
+Fiorenzuola D Ard,western_union,,unknown,TABACCHERIA JOLLY DI BRUNELLI DANIELA
+Castell Arquato,western_union,,unknown,MAZZETTA CRISTIAN
+Lugagnano Val D Arda,western_union,,unknown,PRESTIGIACOMO FRANCESCO
+Fiorenzuola D Arda,western_union,,unknown,ANWAR KAMRAN
+Piacenza,western_union,,unknown,S I S S R L
+Castel San Giovanni,western_union,,unknown,MIJAJLOVIC MILAN
+Borgonovo Val Tidone,western_union,,unknown,HARJOT MAAN STORE DI SINGH GURMEJ
 Piacenza,yves_rocher_it,,unknown,Yves Rocher Italia

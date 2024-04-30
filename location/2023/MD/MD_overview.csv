@@ -1,12 +1,12 @@
 State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,2
-CHISINAU,audi,Chisinau,1
+CU,audi,Chisinau,1
 UNKNOWN,bmw_group,Kishinev,1
 UNKNOWN,deloitte,unknown,1
 UNKNOWN,ecco,Chisinau,2
 UNKNOWN,enterprise,Balti,1
 UNKNOWN,enterprise,Chisinau,1
-CHISINAU,ernst_young,Chisinau,1
+CU,ernst_young,Chisinau,1
 UNKNOWN,geox,CHISINAU,1
 04,hugo_boss,Chisinau,1
 UNKNOWN,kaufland,Chisinau,5
@@ -15,60 +15,58 @@ UNKNOWN,kaufland,Comrat,1
 UNKNOWN,kaufland,Orhei,1
 UNKNOWN,kaufland,Ungheni,1
 UNKNOWN,leonidas,Chisinau,1
-STRASENI,lukoil,Straseni city,2
-CHISINAU,lukoil,mun. Chisinau,11
-ORHEI,lukoil,unknown,3
-CHISINAU,lukoil,Chisinau,18
-GAGAUZIA,lukoil,Comrat,1
-CHISINAU,lukoil,unknown,3
-FLORESTI,lukoil,Floresti,1
-TARACLIA,lukoil,Telenesti,1
-LALOVENI,lukoil,Ialoveni,1
-BALTI,lukoil,unknown,2
-BRICENI,lukoil,unknown,1
-LALOVENI,lukoil,Ialoveni city,1
-ANENIINOI,lukoil,unknown,2
-NISPORENI,lukoil,unknown,1
-DONDUSENI,lukoil,unknown,1
-RAIONULEDINET,lukoil,Edinet city,1
-UNGHENI,lukoil,unknown,1
-LALOVENI,lukoil,unknown,1
-HINCESTI,lukoil,Hincesti city,2
-REZINA,lukoil,unknown,1
-CANTEMIR,lukoil,Cantemir,1
-BALTI,lukoil,mun. Balti,4
-LEOVA,lukoil,Leova,1
-ANENIINOI,lukoil,Anenii Noi,1
-BALTI,lukoil,Balti,2
-TARACLIA,lukoil,unknown,1
-HINCESTI,lukoil,Hincesti,1
-RISCANI,lukoil,unknown,1
-DROCHIA,lukoil,Drochia,1
-STINGANISTRULUI,lukoil,unknown,1
+ST,lukoil,Straseni city,2
+CU,lukoil,mun. Chisinau,11
+OR,lukoil,unknown,3
+CU,lukoil,Chisinau,18
+GA,lukoil,Comrat,1
+CU,lukoil,unknown,3
+FL,lukoil,Floresti,1
+TA,lukoil,Telenesti,1
+IA,lukoil,Ialoveni,1
+BA,lukoil,unknown,2
+BR,lukoil,unknown,2
+IA,lukoil,Ialoveni city,1
+AN,lukoil,unknown,2
+NI,lukoil,unknown,1
+DO,lukoil,unknown,1
+CR,lukoil,Edinet city,1
+UN,lukoil,unknown,1
+IA,lukoil,unknown,1
+HI,lukoil,Hincesti city,2
+RE,lukoil,unknown,2
+CT,lukoil,Cantemir,1
+BA,lukoil,mun. Balti,4
+IA,lukoil,Leova,1
+AN,lukoil,Anenii Noi,1
+BA,lukoil,Balti,2
+TA,lukoil,unknown,1
+HI,lukoil,Hincesti,1
+DR,lukoil,Drochia,1
 RAIONULOCNITA,lukoil,unknown,1
-STRASENI,lukoil,Taraclia,1
-CAUSENI,lukoil,Causeni city,1
-CALARASI,lukoil,unknown,1
-GLODENI,lukoil,Glodeni,1
-RAIONULSOROCA,lukoil,unknown,1
-FLORESTI,lukoil,unknown,1
-GAGAUZIA,lukoil,Vulcanesti,1
-RISCANI,lukoil,Ryshkany,1
-ORHEI,lukoil,Orhei,1
-GAGAUZIA,lukoil,Chadyr-Lunga,1
-BRICENI,lukoil,Briceni,1
-LALOVENI,lukoil,mun. Chisinau,1
-CAHUL,lukoil,unknown,2
-UNGHENI,lukoil,Ungheni city,1
-ORHEI,lukoil,Orgeyev,1
-HINCESTI,lukoil,unknown,1
-FALESTI,lukoil,Falesti,1
-GAGAUZIA,lukoil,unknown,1
-RAIONULSOROCA,lukoil,Soroca,1
-CAHUL,lukoil,Cahul city,1
-STEFANVODA,lukoil,Stefan-Vode,1
-RAIONULEDINET,lukoil,Edinet,1
-GAGAUZIA,lukoil,Ciadir-Lunga city,1
+ST,lukoil,Taraclia,1
+CS,lukoil,Causeni city,1
+CL,lukoil,unknown,1
+GL,lukoil,Glodeni,1
+SO,lukoil,unknown,1
+FL,lukoil,unknown,1
+GA,lukoil,Vulcanesti,1
+BR,lukoil,Ryshkany,1
+OR,lukoil,Orhei,1
+GA,lukoil,Chadyr-Lunga,1
+BR,lukoil,Briceni,1
+IA,lukoil,mun. Chisinau,1
+CA,lukoil,unknown,2
+UN,lukoil,Ungheni city,1
+OR,lukoil,Orgeyev,1
+HI,lukoil,unknown,1
+FA,lukoil,Falesti,1
+GA,lukoil,unknown,1
+SO,lukoil,Soroca,1
+CA,lukoil,Cahul city,1
+SV,lukoil,Stefan-Vode,1
+CR,lukoil,Edinet,1
+GA,lukoil,Ciadir-Lunga city,1
 UNKNOWN,man_truck_and_bus,Chisinau,1
 UNKNOWN,man_truck_and_bus,"St. Petersburg, Russia",1
 UNKNOWN,moneygram,LEOVA,6
@@ -799,45 +797,45 @@ UNKNOWN,omv,Cimislia,1
 UNKNOWN,omv,Cahul,1
 UNKNOWN,omv,Criuleni,1
 UNKNOWN,ovs,Chisinau,2
-CHISINAU,rompetrol,Chisinau,42
-ANENIINOI,rompetrol,Anenii Noi,2
-HINCESTI,rompetrol,Hincesti,5
-STRASENI,rompetrol,Straseni,1
-RISCANI,rompetrol,Riscani,2
-OCNITA,rompetrol,Ocnita,2
-ORHEI,rompetrol,Orhei,3
-DROCHIA,rompetrol,Drochia,2
-CAHUL,rompetrol,Cahul,2
-STEFANVODA,rompetrol,Stefan Voda,1
-BALTI,rompetrol,Balti,5
-SOROCA,rompetrol,Soroca,1
-FALESTI,rompetrol,Falesti,1
-UNGHENI,rompetrol,Ungheni,1
-NISPORENI,rompetrol,Nisporeni,1
-EDINET,rompetrol,Cupcini,1
-SOLDANESTI,rompetrol,Soldanesti,1
-CALARASI,rompetrol,Calarasi,1
-IALOVENI,rompetrol,Ialoveni,1
-ANENIINOI,rompetrol,Anenii-Noi,1
-EDINET,rompetrol,Edinet,1
-GAGAUZIA,rompetrol,Vulcanesti,1
-CHISINAU,rompetrol,or.Durlesti,2
-DONDUSENI,rompetrol,Donduseni,1
+CU,rompetrol,Chisinau,42
+AN,rompetrol,Anenii Noi,2
+HI,rompetrol,Hincesti,5
+ST,rompetrol,Straseni,1
+BR,rompetrol,Riscani,2
+OC,rompetrol,Ocnita,2
+OR,rompetrol,Orhei,3
+DR,rompetrol,Drochia,2
+CA,rompetrol,Cahul,2
+SV,rompetrol,Stefan Voda,1
+BA,rompetrol,Balti,5
+SO,rompetrol,Soroca,1
+FA,rompetrol,Falesti,1
+UN,rompetrol,Ungheni,1
+NI,rompetrol,Nisporeni,1
+ED,rompetrol,Cupcini,1
+SD,rompetrol,Soldanesti,1
+CL,rompetrol,Calarasi,1
+IA,rompetrol,Ialoveni,1
+AN,rompetrol,Anenii-Noi,1
+ED,rompetrol,Edinet,1
+GA,rompetrol,Vulcanesti,1
+CU,rompetrol,or.Durlesti,2
+DO,rompetrol,Donduseni,1
 COMRAT,rompetrol,Comrat,1
-FLORESTI,rompetrol,Floresti,1
-BĂLȚI,rompetrol,Bălți,1
-FLOREȘTI,rompetrol,Florești,1
-CHIȘINĂU,rompetrol,Stăuceni,1
-DONDUSENI,rompetrol,Sat Taul,1
-CAUSENI,rompetrol,Causeni,1
-TELENESTI,rompetrol,Sat Ratus,1
-BRICENI,rompetrol,Briceni,1
-UNGHENI,rompetrol,Zagarancea,2
-CIMISLIA,rompetrol,Cimislia,1
-CHISINAU,rompetrol,Durlesti,1
-CHISINAU,rompetrol,Codru,1
-STEFANVODA,rompetrol,Ermoclia,1
-CHISINAU,rompetrol,Truseni,1
+FL,rompetrol,Floresti,1
+BA,rompetrol,Bălți,1
+FL,rompetrol,Florești,1
+CU,rompetrol,Stăuceni,1
+DO,rompetrol,Sat Taul,1
+CS,rompetrol,Causeni,1
+TE,rompetrol,Sat Ratus,1
+BR,rompetrol,Briceni,1
+UN,rompetrol,Zagarancea,2
+CM,rompetrol,Cimislia,1
+CU,rompetrol,Durlesti,1
+CU,rompetrol,Codru,1
+SV,rompetrol,Ermoclia,1
+CU,rompetrol,Truseni,1
 UNKNOWN,sixt,Chisinau,6
 1CH,skoda,unknown,1
 UNKNOWN,skoda,unknown,1
@@ -847,14 +845,14 @@ UNKNOWN,united_colors_of_benetton,KISHINEV,1
 UNKNOWN,united_colors_of_benetton,CHISINAU,2
 MDA,visa,VULCANESTI,1
 UNKNOWN,visa,VULCANESTI,2
-GĂGĂUZIA,visa,VULCĂNEŞTI,1
+GA,visa,VULCĂNEŞTI,1
 MDA,visa,CAHUL,4
 UNKNOWN,visa,CAHUL,18
 MDA,visa,COPCEAC,1
 UNKNOWN,visa,COPCEAC,1
 MDA,visa,TARACLIA,2
 UNKNOWN,visa,TARACLIA,7
-TARACLIA,visa,TARACLIA,1
+TA,visa,TARACLIA,1
 MDA,visa,CANTEMIR,2
 UNKNOWN,visa,CANTEMIR,6
 UNKNOWN,visa,CONGAZ,1
@@ -865,7 +863,7 @@ MDA,visa,CEADIR-LUNGA,2
 MDA,visa,LEOVA,2
 UNKNOWN,visa,LEOVA,7
 UNKNOWN,visa,COMRAT,8
-GĂGĂUZIA,visa,COMRAT,2
+GA,visa,COMRAT,2
 MDA,visa,COMRAT,4
 UNKNOWN,visa,TVARDITA,1
 MDA,visa,BASARABEASCA,1
@@ -878,10 +876,10 @@ MDA,visa,UNGENY,5
 MDA,visa,UNGHENI,1
 UNKNOWN,visa,UNGENY,6
 UNKNOWN,visa,UNGHENI,10
-UNGHENI,visa,UNGHENI,2
+UN,visa,UNGHENI,2
 MDA,visa,HINCESTI,6
 UNKNOWN,visa,HANCESTI,1
-HINCEŞTI,visa,HINCEŞTI,1
+HI,visa,HINCEŞTI,1
 MDA,visa,REZINA,3
 UNKNOWN,visa,REZINA,9
 MDA,visa,NISPORENI,4
@@ -892,10 +890,10 @@ UNKNOWN,visa,ERMOCLIA,1
 MDA,visa,BACIOI,1
 UNKNOWN,visa,BACIOI,1
 UNKNOWN,visa,ŞTEFAN-VODĂ,1
-CĂUŞENI,visa,CĂUŞENI,1
+CS,visa,CĂUŞENI,1
 UNKNOWN,visa,CAUSENI,10
 MDA,visa,CAUSENI,3
-ŞTEFANVODĂ,visa,ŞTEFAN-VODĂ,1
+SV,visa,ŞTEFAN-VODĂ,1
 MDA,visa,CHISINAU,108
 MDA,visa,STEFAN VODA,1
 MDA,visa,DURLESTI,2
@@ -907,10 +905,10 @@ UNKNOWN,visa,CALARASI,6
 MDA,visa,TRUSENI,1
 UNKNOWN,visa,CĂLĂRAŞI,1
 MDA,visa,DUMBRAVA,1
-CHIŞINĂU,visa,CHIŞINĂU,24
+CU,visa,CHIŞINĂU,24
 UNKNOWN,visa,CHISHINAU,1
 UNKNOWN,visa,FALESTI,9
-FĂLEŞTI,visa,FĂLEŞTI,1
+FA,visa,FĂLEŞTI,1
 MDA,visa,FALESTI,4
 UNKNOWN,visa,BULBOACA,1
 UNKNOWN,visa,VATRA,1
@@ -944,19 +942,19 @@ UNKNOWN,visa,SINGEREI,6
 MDA,visa,LIPCANI,1
 UNKNOWN,visa,LIPCANI,1
 UNKNOWN,visa,COSNITA,1
-BĂLŢI,visa,BĂLŢI,5
+BA,visa,BĂLŢI,5
 UNKNOWN,visa,BALTI,37
 MDA,visa,RISCANI,1
 UNKNOWN,visa,RISCANI,4
-RIŞCANI,visa,RIŞCANI,1
+BR,visa,RIŞCANI,1
 UNKNOWN,visa,ORHEI,13
-ORHEI,visa,ORHEI,1
+OR,visa,ORHEI,1
 MDA,visa,ORHEI,6
 MDA,visa,CRIULENI,1
 UNKNOWN,visa,CRIULENI,4
 UNKNOWN,visa,PELINIA,1
 UNKNOWN,visa,CUPCINI,1
-EDINEŢ,visa,EDINEŢ,2
+ED,visa,EDINEŢ,2
 UNKNOWN,visa,EDINET,6
 MDA,visa,EDINET,4
 UNKNOWN,visa,DUBASARI,4
@@ -965,20 +963,20 @@ UNKNOWN,visa,BRICENI,6
 UNKNOWN,visa,OXENTEA,1
 MDA,visa,DROCHIA,2
 UNKNOWN,visa,DROCHIA,9
-DROCHIA,visa,DROCHIA,1
+DR,visa,DROCHIA,1
 MDA,visa,DONDUSENI,1
 UNKNOWN,visa,DONDUSENI,1
-FLOREŞTI,visa,FLOREŞTI,2
-DONDUŞENI,visa,DONDUŞENI,2
+FL,visa,FLOREŞTI,2
+DO,visa,DONDUŞENI,2
 UNKNOWN,visa,OCNITA,6
 MDA,visa,OCNITA,1
 MDA,visa,SOLDANESTI,1
 UNKNOWN,visa,SOLDANESTI,3
 MDA,visa,BRICENI,3
-REZINA,visa,REZINA,1
+RE,visa,REZINA,1
 MDA,visa,SOROCA,3
 UNKNOWN,visa,SOROCA,14
-SOROCA,visa,SOROCA,1
+SO,visa,SOROCA,1
 UNKNOWN,western_union,Kongaz,1
 UNKNOWN,western_union,Congaz,1
 UNKNOWN,western_union,Comrat,1
@@ -1022,20 +1020,20 @@ UNKNOWN,western_union,Yaloven,1
 UNKNOWN,western_union,Nisporen,2
 UNKNOWN,western_union,Chisinau,196
 UNKNOWN,western_union,Sat Chetrosu,1
-CHISINAU,western_union,Chisinau,6
+CU,western_union,Chisinau,6
 UNKNOWN,western_union,Mun  Chisinau,2
 UNKNOWN,western_union,Durlesti,2
 UNKNOWN,western_union,Balti,24
 UNKNOWN,western_union,Mereni,1
 UNKNOWN,western_union,Kishineu,1
-MUNCHISINAU,western_union,Mun. Chisinau,2
-MUNCHISINAU,western_union,Bubuieci,1
+BA,western_union,Mun. Chisinau,2
+BA,western_union,Bubuieci,1
 UNKNOWN,western_union,Mun Chisinau,1
 UNKNOWN,western_union,Truseni,1
-MUNCHISINAU,western_union,Or Vatra,1
-CHISINAU,western_union,Ciorescu,1
-CHISINAU,western_union,Budesti,1
-CALARASI,western_union,Calarasi,1
+BA,western_union,Or Vatra,1
+CU,western_union,Ciorescu,1
+CU,western_union,Budesti,1
+CL,western_union,Calarasi,1
 UNKNOWN,western_union,Kalarash,1
 UNKNOWN,western_union,Calarasi,1
 UNKNOWN,western_union,Cricova,1
@@ -1085,6 +1083,6 @@ UNKNOWN,western_union,Kamenka,4
 UNKNOWN,western_union,Soroka,1
 UNKNOWN,western_union,Cahul,11
 UNKNOWN,western_union,Kakhul,2
-CHISINAU,western_union,Stauceni,1
+CU,western_union,Stauceni,1
 UNKNOWN,western_union,Straseni,4
 UNKNOWN,western_union,Strashen,1

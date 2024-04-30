@@ -1,6 +1,7 @@
 City,Place Name,Zipcode,Name
 Sassari,arcaplanet_it,,unknown,Arcaplanet
 Alghero,arcaplanet_it,,unknown,Arcaplanet
+Florence,avis,,unknown,Avis Italy Florence
 SASSARI,bmw_group,,unknown,AUTOPRESTIGE SRL
 Arzachena,brico_io_it,,unknown,ARZACHENA
 Palau,brico_io_it,,unknown,PALAU
@@ -30,11 +31,13 @@ unknown,conad_it,VIA GALVANI SNC 07026 OLBIA,unknown,Conad
 unknown,conad_it,SS 125 Olbia Palau Km.4800 SNC 07026 OLBIA,unknown,Spazio Conad
 unknown,conad_it,SS 125 Olbia Palau Km.4800 snc 07026 OLBIA,unknown,unknown
 unknown,conad_it,VIA G.MARY SNC 07024 LA MADDALENA,unknown,Conad
+Sassari,dan_john,,unknown,Dan John Sassari - CC Porte di Sassari
 Sassari,gamestop_it,,unknown,SASSARI
 Olbia,giunti_al_punto_it,Poltu Quadu - Loc. Sa Marinedda c/o Centro Commerciale Auchan Poltu Quadu 07026 Olbia SS,unknown,Libreria Giunti al Punto Olbia
 Olbia,giunti_al_punto_it,Olbia Palau - Strada Statale 125 c/o Centro Commerciale Terranova -iperstanda 07026 Olbia SS,unknown,Libreria Giunti al Punto Olbia
 Sassari,giunti_al_punto_it,Viale Porto Torres c/o Galleria Porte di Sassari 07100 Sassari SS,unknown,Libreria Giunti al Punto Sassari
 Sassari,giunti_al_punto_it,Via Cavour 16/18 07100 Sassari SS,unknown,Libreria Giunti al Punto Sassari
+Olbia,giunti_al_punto_it,Corso Umberto I 99 07026 Olbia Sassari,unknown,Libreria Giunti al Punto Olbia
 PADRIA,moneygram,,unknown,POSTE ITALIANE
 BULZI,moneygram,,unknown,POSTE ITALIANE
 SASSARI,moneygram,,unknown,CENTRO SERVIZI AL CITTADINO DI MADANI NA
@@ -133,4 +136,9 @@ CANNIGIONE,visa,,unknown,unknown
 PALAU,visa,,unknown,unknown
 SANTA TERESA GALLURA,visa,,unknown,unknown
 LA MADDALENA,visa,,unknown,unknown
+Porto Torres,western_union,,unknown,RIU EMANUELE
+Alghero,western_union,,unknown,MINICHINO ROBERTO
+Sassari,western_union,,unknown,TABACCHINO DEL CORSO DI SECHI PIER GIANN
+Olbia,western_union,,unknown,TABACCHERIA ANZIANI DI CHILLOCCI GIULIA
+Uri,western_union,,unknown,LA NUOVA POSTA DI MARIANO LEDDA
 Sassari,yves_rocher_it,,unknown,Yves Rocher Italia

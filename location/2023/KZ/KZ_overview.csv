@@ -3,32 +3,31 @@ UNKNOWN,accor,unknown,11
 UNKNOWN,adidas,Алматы,1
 PAV,adidas,Павлодар,1
 AKM,adidas,Астана,4
-ALMATY,adidas,Алматы,2
+ALA,adidas,Алматы,7
 ZHAMBYLOBLYSY,adidas,Kazakhstan,1
-ALMATY,adidas,Almaty,3
-ALA,adidas,Алматы,5
+ALA,adidas,Almaty,3
 KAR,adidas,Караганда,2
 AKT,adidas,Актобе,2
 KUS,adidas,Костанай,1
 ALA,adidas,Шымкент,1
 MAN,adidas,Актау,1
 UNKNOWN,alstom,unknown,4
-ALMATYQALASY,audi,Almaty,1
-ASTANAQALASY,audi,Astana,1
-QOSTANAY,audi,Kostanay,1
-ATYRAU,audi,Atyrau,1
-BATYSQAZAQSTAN,audi,Uralsk,1
+ALA,audi,Almaty,1
+ALA,audi,Astana,1
+KUS,audi,Kostanay,1
+ATY,audi,Atyrau,1
+VOS,audi,Uralsk,1
 KABANBAYBATIR119TERMINAL1,avis,Astana,1
-ALMATY,avis,Almaty,1
+ALA,avis,Almaty,1
 UNKNOWN,bmw_group,Karaganda,1
 UNKNOWN,bmw_group,Almaty city,1
 UNKNOWN,bmw_group,Ust Kamenogorsk,1
 UNKNOWN,bmw_group,Atyrau,1
 UNKNOWN,bmw_group,Astana,1
 UNKNOWN,bmw_group,Uralsk,1
-AQTOEBE,coffee_like,Актобе,1
-BATYSQAZAQSTAN,coffee_like,Оренбург,1
-EASTKAZAKHSTAN,coffee_like,Усть-Каменогорск,1
+AKT,coffee_like,Актобе,1
+VOS,coffee_like,Оренбург,1
+VOS,coffee_like,Усть-Каменогорск,1
 UNKNOWN,deloitte,Aktau,1
 UNKNOWN,deloitte,Atyrau,1
 UNKNOWN,deloitte,Almaty,1
@@ -71,16 +70,16 @@ UNKNOWN,geox,ALMATY,2
 UNKNOWN,geox,ASTANA,2
 UNKNOWN,geox,ASTANA KERUENCITY,1
 UNKNOWN,hilton,unknown,2
-ALMATY,hm,Almaty,4
+ALA,hm,Almaty,4
 UNKNOWN,hm,Nur-Sultan,1
-TARAZ,hm,Taraz,1
-PAVLODARREGION,hm,Pavlodar,1
+ATY,hm,Taraz,1
+PAV,hm,Pavlodar,1
 04,hugo_boss,Astana,1
 00,hugo_boss,Shymkent,1
 00,hugo_boss,Almaty,2
 UNKNOWN,leonidas,Nur Sultan,1
-ATYRAU,lukoil,g. Ulyanovsk,1
-ATYRAU,lukoil,Dimitrovgrad,1
+ATY,lukoil,g. Ulyanovsk,1
+ATY,lukoil,Dimitrovgrad,1
 UNKNOWN,man_truck_and_bus,Almaty,1
 UNKNOWN,marriott,Aktau,1
 UNKNOWN,marriott,Atyrau,1
@@ -344,7 +343,7 @@ UNKNOWN,visa,SEREBRYANSK,6
 UNKNOWN,visa,LENGER,18
 UNKNOWN,visa,AKTOBE,402
 UNKNOWN,visa,KOKSHETAU,137
-MANGISTAUSKAYAOBLAST,visa,AKTAU,26
+MAN,visa,AKTAU,26
 UNKNOWN,visa,MANGISTAU,1
 UNKNOWN,visa,KULSARY,49
 UNKNOWN,visa,KYZYL-TOBE,1
@@ -368,7 +367,7 @@ UNKNOWN,visa,TARAZ,276
 UNKNOWN,visa,AKSAY,53
 UNKNOWN,visa,ZACHAGANSK,3
 UNKNOWN,visa,URAL'SK,13
-ZAPADNOKAZAKHSTANSKAYAOBLAST,visa,ORAL,6
+SEV,visa,ORAL,6
 UNKNOWN,visa,KOSTANAY,214
 UNKNOWN,visa,AKOBE,1
 UNKNOWN,visa,LISAKOVSK,17
@@ -432,7 +431,7 @@ UNKNOWN,visa,PAVLODAR,290
 UNKNOWN,visa,KAZYGURT,2
 UNKNOWN,visa,TEMIRLAN,1
 UNKNOWN,visa,SHUBARSU,1
-YUZHNOKAZAKHSTANSKAYAOBLAST,visa,SHYMKENT,33
+SEV,visa,SHYMKENT,33
 UNKNOWN,visa,KAYNARBULAK,1
 UNKNOWN,visa,AKSUKENT,9
 UNKNOWN,visa,SATPAEV,12
@@ -486,7 +485,7 @@ UNKNOWN,visa,STEPNOGORSK,17
 UNKNOWN,visa,KOSHI,5
 UNKNOWN,visa,NUR-SULTAN,65
 UNKNOWN,visa,AKKOL,4
-ASTANA,visa,ASTANA,65
+KUS,visa,ASTANA,65
 UNKNOWN,visa,MYNARAL,1
 UNKNOWN,visa,EREYMENTAU,4
 UNKNOWN,visa,ZHELEZNODOROZHNYI,1
@@ -495,7 +494,7 @@ UNKNOWN,visa,RUDNIK,1
 UNKNOWN,visa,BALQASH,33
 UNKNOWN,visa,PRIOZERSK,2
 UNKNOWN,visa,AYAGOZ,24
-KARAGANDINSKAYAOBLAST,visa,SHAKHTINSK,1
+KAR,visa,SHAKHTINSK,1
 UNKNOWN,visa,DOLINKA,1
 UNKNOWN,visa,BULAEVO,4
 UNKNOWN,visa,AGROGORODOK,1
@@ -503,9 +502,9 @@ UNKNOWN,visa,TOPAR,4
 UNKNOWN,visa,KARABAS,1
 UNKNOWN,visa,DUBOVKA,1
 AKMOLINSKAYAOBLAST,visa,STEPNOGORSK,3
-KARAGANDINSKAYAOBLAST,visa,TEMIRTAU,4
+KAR,visa,TEMIRTAU,4
 UNKNOWN,visa,AKSU,41
-KARAGANDINSKAYAOBLAST,visa,KARAGANDA,39
+KAR,visa,KARAGANDA,39
 UNKNOWN,visa,KURCHATOV,8
 UNKNOWN,visa,SORANG,1
 UNKNOWN,visa,KOKPEKTY,1
@@ -529,7 +528,7 @@ UNKNOWN,visa,ZHANATURMYS,1
 UNKNOWN,visa,AKZHAR,1
 UNKNOWN,visa,KOKSAY,2
 UNKNOWN,visa,KALKAMAN,1
-ALMATI,visa,ALMATY,120
+ALA,visa,ALMATY,120
 UNKNOWN,visa,BORALDAY,9
 UNKNOWN,visa,CHAPAEV,1
 UNKNOWN,visa,BORALD,1
@@ -566,14 +565,14 @@ UNKNOWN,visa,BALPYK BI,1
 UNKNOWN,visa,OTENAY,1
 UNKNOWN,visa,TALDIKORGAN,4
 UNKNOWN,visa,LENINSKIY,1
-PAVLODARSKAYAOBLAST,visa,PAVLODAR,30
+PAV,visa,PAVLODAR,30
 UNKNOWN,visa,HORGOS,1
 UNKNOWN,visa,SHALDAY,1
 UNKNOWN,visa,NOVAYA SOGRA,1
 UNKNOWN,visa,USHARAL,8
 UNKNOWN,visa,SIEMIEI,19
 UNKNOWN,visa,AYAGUZ,2
-VOSTOCHNOKAZAKHSTANSKAYAOBLA,visa,SEMEY,8
+VOS,visa,SEMEY,8
 UNKNOWN,visa,SHAR,5
 UNKNOWN,visa,SEMEI,9
 UNKNOWN,visa,SEMIPALATINSK,24
@@ -583,7 +582,7 @@ UNKNOWN,visa,PERVOMAISKYI,1
 UNKNOWN,visa,SHEMONAIKHA,8
 UNKNOWN,visa,UST'- KAMIENOGHORSK,26
 UNKNOWN,visa,RIDDER,28
-VOSTOCHNOKAZAKHSTANSKAYAOBLA,visa,OSKEMEN,37
+VOS,visa,OSKEMEN,37
 UNKNOWN,visa,ALTAY,11
 UNKNOWN,visa,ZAISAN,5
 UNKNOWN,visa,RIDER,1
@@ -591,237 +590,218 @@ UNKNOWN,visa,ZYRYANOVSK,1
 UNKNOWN,western_union,Astana,3
 UNKNOWN,western_union,Almaty,3
 UNKNOWN,western_union,Atyrau,1
-ATYRAUOBLYSY,western_union,Ganyushkino,1
-MANGYSTAUOBLYSY,western_union,Zhanaozen,4
-ATYRAUOBLYSY,western_union,Kulsary,4
-MANGYSTAUOBLYSY,western_union,Beyneu,2
-ATYRAUOBLYSY,western_union,Atyrau,8
-BATYSKAZAKHSTANOBLYSY,western_union,Aksay,2
-BATYSKAZAKHSTANOBLYSY,western_union,Aksai,1
-BATYSKAZAKHSTANOBLYSY,western_union,Oral,1
-ZAPADNOKAZAKHSTANSKAYA,western_union,Fedorovka,1
-BATYSKAZAKHSTANOBLYSY,western_union,Uralsk,9
-ZAPADNOKAZAKHSTANSKAYA,western_union,Uralsk,1
-MANGYSTAUOBLYSY,western_union,Kuryk,1
-MANGYSTAUOBLYSY,western_union,Fort Shevchenko,1
-MANGYSTAUOBLYSY,western_union,Aktau,16
-KYZYLORDAOBLYSY,western_union,Kent Aiteke Bi,1
-KYZYLORDAOBLYSY,western_union,Kazaly Raion P Ayteke Bi,1
-KYZYLORDAOBLYSY,western_union,Baikonur,2
-KYZYLORDAOBLYSY,western_union,Zhalagash,1
-KARAGANDYOBLYSY,western_union,Zhosaly,1
-KYZYLORDAOBLYSY,western_union,Aralsk,1
-KYZYLORDAOBLYSY,western_union,Terenozek,1
-KYZYLORDAOBLYSY,western_union,Kyzylorda,11
-KOSTANAIOBLYSY,western_union,Zhitikara,2
-KOSTANAIOBLYSY,western_union,Denisovka,1
-KOSTANAIOBLYSY,western_union,Lisakovsk,1
+ATY,western_union,Ganyushkino,1
+MAN,western_union,Zhanaozen,4
+ATY,western_union,Kulsary,4
+MAN,western_union,Beyneu,2
+ATY,western_union,Atyrau,8
+VOS,western_union,Aksay,2
+VOS,western_union,Aksai,1
+VOS,western_union,Oral,1
+SEV,western_union,Fedorovka,1
+VOS,western_union,Uralsk,9
+SEV,western_union,Uralsk,1
+MAN,western_union,Kuryk,1
+MAN,western_union,Fort Shevchenko,1
+MAN,western_union,Aktau,16
+KZY,western_union,Kent Aiteke Bi,1
+KZY,western_union,Kazaly Raion P Ayteke Bi,1
+KZY,western_union,Baikonur,2
+KZY,western_union,Zhalagash,1
+KAR,western_union,Zhosaly,1
+KZY,western_union,Aralsk,1
+KZY,western_union,Terenozek,1
+KZY,western_union,Kyzylorda,11
+KUS,western_union,Zhitikara,2
+KUS,western_union,Denisovka,1
+KUS,western_union,Lisakovsk,1
 UNKNOWN,western_union,Aktobe,1
-KHROMTAY,western_union,Aktobe,1
-AKTOBEOBLYSY,western_union,Hromtau,1
+KUS,western_union,Aktobe,1
+AKT,western_union,Hromtau,1
 AKTYUBINSKAYA,western_union,Martuk,1
-KOSTANAIOBLYSY,western_union,Taranovskoe,1
-KOSTANAIOBLYSY,western_union,Auliekol,1
-KOSTANAIOBLYSY,western_union,Rudnyy,1
-KOSTANAYSKAYA,western_union,Rudnyy,1
-KOSTANAIOBLYSY,western_union,Rudnyi,2
-KOSTANAIOBLYSY,western_union,Rudnyu,1
-YUZHNOKAZAKHSTANSKAYA,western_union,Arys,1
-TURKISTANOBLYSY,western_union,Arys,1
-TURKISTANOBLYSY,western_union,Temirlanovka,1
-TURKISTANOBLYSY,western_union,Saryagash,5
-TURKISTANOBLYSY,western_union,Shymkent,28
-TURKISTANOBLYSY,western_union,Shardara,1
+KUS,western_union,Taranovskoe,1
+KUS,western_union,Auliekol,1
+KUS,western_union,Rudnyy,2
+KUS,western_union,Rudnyi,2
+KUS,western_union,Rudnyu,1
+SEV,western_union,Arys,1
+YUZ,western_union,Arys,1
+YUZ,western_union,Temirlanovka,1
+YUZ,western_union,Saryagash,5
+YUZ,western_union,Shymkent,28
+YUZ,western_union,Shardara,1
 UNKNOWN,western_union,Shymkent,3
-KARAGANDYOBLYSY,western_union,Zhezkazgan,5
-KARAGANDYOBLYSY,western_union,Satpaev,3
-KARAGANDYOBLYSY,western_union,Karazhal,1
-KARAGANDYOBLYSY,western_union,Balkhash,5
-KARAGANDYOBLYSY,western_union,Atasu,1
-KOSTANAIOBLYSY,western_union,Arkalyk,1
-KARAGANDINSKAYA,western_union,Kievka,1
-KARAGANDINSKAYA,western_union,Shakhtinsk,1
-KARAGANDYOBLYSY,western_union,Shakhtinsk,1
-AKTOBEOBLYSY,western_union,Emba,1
-AKTOBEOBLYSY,western_union,Alga,1
-AKTOBEOBLYSY,western_union,Martuk,1
-AKTOBEOBLYSY,western_union,Aktobe,22
+KAR,western_union,Zhezkazgan,5
+KAR,western_union,Satpaev,3
+KAR,western_union,Karazhal,1
+KAR,western_union,Balkhash,5
+KAR,western_union,Atasu,1
+KUS,western_union,Arkalyk,1
+KAR,western_union,Kievka,1
+KAR,western_union,Shakhtinsk,2
+AKT,western_union,Emba,1
+AKT,western_union,Alga,1
+AKT,western_union,Martuk,1
+AKT,western_union,Aktobe,22
 AKTYUBINSKAYA,western_union,Aktobe,2
-KOSTANAIOBLYSY,western_union,Kostanay,10
+KUS,western_union,Kostanay,10
 AKTYUBINSKAYA,western_union,Kandyagash,1
-KARAGANDYOBLYSY,western_union,Kostanay,1
-KOSTANAIOBLYSY,western_union,Tobyl,1
-KOSTANAIOBLYSY,western_union,Zatobolsk,1
-AKTOBEOBLYSY,western_union,Kandyagash,2
-JAMBYLOBLYSY,western_union,Taraz,15
-KYZYLORDAOBLYSY,western_union,Shieli,1
-JAMBYLOBLYSY,western_union,Momyshuly,1
-JAMBYLOBLYSY,western_union,Korday,1
+KAR,western_union,Kostanay,1
+KUS,western_union,Tobyl,1
+KUS,western_union,Zatobolsk,1
+AKT,western_union,Kandyagash,2
+ZHA,western_union,Taraz,15
+KZY,western_union,Shieli,1
+ZHA,western_union,Momyshuly,1
+ZHA,western_union,Korday,1
 ZHAMBYLSKAYA,western_union,Zhanatas,1
-JAMBYLOBLYSY,western_union,Zhanatas,1
-JAMBYLOBLYSY,western_union,Karatau,1
-KYZYLORDAOBLYSY,western_union,Zhanakorgan,1
-KYZYLORDAOBLYSY,western_union,Zhanakorgan. Kyzylorda,1
-TURKISTANOBLYSY,western_union,Atakent,1
-TURKISTANOBLYSY,western_union,Zhetysai,2
-TURKISTANOBLYSY,western_union,Zhetisay,1
-TURKISTANOBLYSY,western_union,Myzarkent,1
-TURKISTANOBLYSY,western_union,Kentau,2
-TURKISTANOBLYSY,western_union,Karabulak,1
-TURKISTANOBLYSY,western_union,Turar Ryskulov,1
-TURKISTANOBLYSY,western_union,Lenger,1
-TURKISTANOBLYSY,western_union,Turkestan,4
-KYZYLORDAOBLYSY,western_union,Turkestan,1
-TURKISTANOBLYSY,western_union,Asykata,1
-ALMATYOBLYSY,western_union,Balpyk Bi,2
-TURKISTANOBLYSY,western_union,"Turkestan Obl, Sairam Raion",1
-TURKISTANOBLYSY,western_union,Aksu,2
+ZHA,western_union,Zhanatas,1
+ZHA,western_union,Karatau,1
+KZY,western_union,Zhanakorgan,1
+KZY,western_union,Zhanakorgan. Kyzylorda,1
+YUZ,western_union,Atakent,1
+YUZ,western_union,Zhetysai,2
+YUZ,western_union,Zhetisay,1
+YUZ,western_union,Myzarkent,1
+YUZ,western_union,Kentau,2
+YUZ,western_union,Karabulak,1
+YUZ,western_union,Turar Ryskulov,1
+YUZ,western_union,Lenger,1
+YUZ,western_union,Turkestan,4
+KZY,western_union,Turkestan,1
+YUZ,western_union,Asykata,1
+ALA,western_union,Balpyk Bi,2
+YUZ,western_union,"Turkestan Obl, Sairam Raion",1
+YUZ,western_union,Aksu,2
 SHYMKENT,western_union,Shymkent,1
-YUZHNOKAZAKHSTANSKAYA,western_union,Shymkent,1
-ALMATY,western_union,Shymkent,1
-ALMATY,western_union,Shymkent. Karatau Rn,1
-KOSTANAIOBLYSY,western_union,Kushmurun,1
+SEV,western_union,Shymkent,1
+ALA,western_union,Shymkent,1
+ALA,western_union,Shymkent. Karatau Rn,1
+KUS,western_union,Kushmurun,1
 AKTYUBINSKAYA,western_union,Alga,1
-KARAGANDYOBLYSY,western_union,Priozersk,1
-ALMATYOBLYSY,western_union,Kapchagai,1
-ALMATYOBLYSY,western_union,Kapchagay,2
+KAR,western_union,Priozersk,1
+ALA,western_union,Kapchagai,1
+ALA,western_union,Kapchagay,2
 ZHAMBYLSKAYA,western_union,Tole Bi,1
-JAMBYLOBLYSY,western_union,"Shu, Taraz",1
-JAMBYLOBLYSY,western_union,Shu,2
-ALMATYOBLYSY,western_union,Ushtobe,1
-ALMATYOBLYSY,western_union,Uzunagach,1
-ALMATYOBLYSY,western_union,Otegen Batyr,1
-TURKISTANOBLYSY,western_union,Merke. Taraz,1
-JAMBYLOBLYSY,western_union,Merke,2
-ALMATYOBLYSY,western_union,Tekeli,1
-ALMATYOBLYSY,western_union,Tekeli. Taldykorgan,1
-ALMATYOBLYSY,western_union,Shelek,1
-ALMATYOBLYSY,western_union,Esik,2
-ALMATYOBLYSY,western_union,Talgar,3
-ALMATYOBLYSY,western_union,Taldykorgan,9
+ZHA,western_union,"Shu, Taraz",1
+ZHA,western_union,Shu,2
+ALA,western_union,Ushtobe,1
+ALA,western_union,Uzunagach,1
+ALA,western_union,Otegen Batyr,1
+YUZ,western_union,Merke. Taraz,1
+ZHA,western_union,Merke,2
+ALA,western_union,Tekeli,1
+ALA,western_union,Tekeli. Taldykorgan,1
+ALA,western_union,Shelek,1
+ALA,western_union,Esik,2
+ALA,western_union,Talgar,3
+ALA,western_union,Taldykorgan,11
 UNKNOWN,western_union,Taldykorgan,1
-ALMATY,western_union,Taldykorgan,2
-ALMATYOBLYSY,western_union,Almaty,107
-ALMATY,western_union,Almaty,7
+ALA,western_union,Almaty,114
 UNKNOWN,western_union,Korday,2
-JAMBYLOBLYSY,western_union,Kordai,1
-ALMATINSKAYA,western_union,Karabulak,1
-JAMBYLOBLYSY,western_union,Kulan,1
-ALMATYOBLYSY,western_union,Kaskelen,3
+ZHA,western_union,Kordai,1
+ALA,western_union,Karabulak,1
+ZHA,western_union,Kulan,1
+ALA,western_union,Kaskelen,3
 UNKNOWN,western_union,Khorgos,1
-SHYGYSKAZAKHSTANOBLYSY,western_union,Urdzhar,1
-SHYGYSKAZAKHSTANOBLYSY,western_union,"Vko,  Urdzhar Raion",1
-SHYGYSKAZAKHSTANOBLYSY,western_union,Zaysan,2
-SHYGYSKAZAKHSTANOBLYSY,western_union,Kurchum,1
-SHYGYSKAZAKHSTANOBLYSY,western_union,Ayagoz,3
-ALMATYOBLYSY,western_union,Usharal,1
-SHYGYSKAZAKHSTANOBLYSY,western_union,Kalbatau,1
-SHYGYSKAZAKHSTANOBLYSY,western_union,Novaya Buhtarma,1
-PAVLODAROBLYSY,western_union,Bayanaul,1
-PAVLODAROBLYSY,western_union,Maykain,1
-PAVLODAROBLYSY,western_union,Kurchatova Semey,1
-SHYGYSKAZAKHSTANOBLYSY,western_union,Kurchatov,1
-PAVLODAROBLYSY,western_union,Aksu,3
-PAVLODAROBLYSY,western_union,Aksu  Pavlodar,1
-PAVLODAROBLYSY,western_union,Ekibastuz,6
-PAVLODAROBLYSY,western_union,Pavlodar,22
-KOSTANAIOBLYSY,western_union,Karabalyk,1
-KOSTANAIOBLYSY,western_union,Fedorovka,1
-SOLTUSTIKKAZAKHSTANOBLYSY,western_union,Taiynsha,1
-SOLTUSTIKKAZAKHSTANOBLYSY,western_union,Smirnovo,1
-AKMOLOBLYSY,western_union,Kokshetau,8
-AKTOBEOBLYSY,western_union,Kokshetau,1
-AKMOLOBLYSY,western_union,Astrahanka,1
-SOLTUSTIKKAZAKHSTANOBLYSY,western_union,Beskol,1
-SEVEROKAZAKHSTANSKAYA,western_union,Petropavlovsk,1
-SOLTUSTIKKAZAKHSTANOBLYSY,western_union,Petropavlovsk,11
-SHYGYSKAZAKHSTANOBLYSY,western_union,Serebryansk,1
-SHYGYSKAZAKHSTANOBLYSY,western_union,Ust Kamenogorsk,19
-SHYGYSKAZAKHSTANOBLYSY,western_union,Altay,1
-SHYGYSKAZAKHSTANOBLYSY,western_union,Zyryanovsk,1
-PAVLODAROBLYSY,western_union,Aktogay,1
-SHYGYSKAZAKHSTANOBLYSY,western_union,Oskemen,3
+VOS,western_union,Urdzhar,1
+VOS,western_union,"Vko,  Urdzhar Raion",1
+VOS,western_union,Zaysan,2
+VOS,western_union,Kurchum,1
+VOS,western_union,Ayagoz,3
+ALA,western_union,Usharal,1
+VOS,western_union,Kalbatau,1
+VOS,western_union,Novaya Buhtarma,1
+PAV,western_union,Bayanaul,1
+PAV,western_union,Maykain,1
+PAV,western_union,Kurchatova Semey,1
+VOS,western_union,Kurchatov,1
+PAV,western_union,Aksu,3
+PAV,western_union,Aksu  Pavlodar,1
+PAV,western_union,Ekibastuz,6
+PAV,western_union,Pavlodar,23
+KUS,western_union,Karabalyk,1
+KUS,western_union,Fedorovka,1
+VOS,western_union,Taiynsha,1
+VOS,western_union,Smirnovo,1
+AKM,western_union,Kokshetau,8
+AKT,western_union,Kokshetau,1
+AKM,western_union,Astrahanka,1
+VOS,western_union,Beskol,1
+VOS,western_union,Petropavlovsk,12
+VOS,western_union,Serebryansk,1
+VOS,western_union,Ust Kamenogorsk,19
+VOS,western_union,Altay,1
+VOS,western_union,Zyryanovsk,1
+PAV,western_union,Aktogay,1
+VOS,western_union,Oskemen,3
 UNKNOWN,western_union,Ust-kamenogorsk,1
-KARAGANDINSKAYA,western_union,Karaganda,4
-KARAGANDYOBLYSY,western_union,Karaganda,25
-KARAGANDYOBLYSY,western_union,Topar,1
-AKMOLOBLYSY,western_union,Nur Sultan,41
-AKMOLINSKAYA,western_union,Nur Sultan,1
-ASTANA,western_union,"Nur Sultan, Essil",1
-KARAGANDYOBLYSY,western_union,Osakarovka,1
-KARAGANDYOBLYSY,western_union,Saran,1
-KARAGANDINSKAYA,western_union,Osakarovka,1
-PAVLODAROBLYSY,western_union,Zhelezinka,1
-PAVLODAROBLYSY,western_union,Irtyshsk,1
+KAR,western_union,Karaganda,29
+KAR,western_union,Topar,1
+AKM,western_union,Nur Sultan,42
+KUS,western_union,"Nur Sultan, Essil",1
+KAR,western_union,Osakarovka,2
+KAR,western_union,Saran,1
+PAV,western_union,Zhelezinka,1
+PAV,western_union,Irtyshsk,1
 UNKNOWN,western_union,Karaganda,1
-VOSTOCHNOKAZAKHSTANSKAYA,western_union,Borodulikha,1
-KARAGANDYOBLYSY,western_union,Temirtau,7
-ASTANA,western_union,Astana,1
+VOS,western_union,Borodulikha,1
+KAR,western_union,Temirtau,7
+KUS,western_union,Astana,1
 ASTANINSKAYA,western_union,Nur Sultan,4
-ASTANA,western_union,Nur Sultan,3
-AKMOLOBLYSY,western_union,Nur Sultan Esil,1
-AKMOLOBLYSY,western_union,Derzhavinsk,1
-SOLTUSTIKKAZAKHSTANOBLYSY,western_union,Novoishimskoe,1
+KUS,western_union,Nur Sultan,3
+AKM,western_union,Nur Sultan Esil,1
+AKM,western_union,Derzhavinsk,1
+VOS,western_union,Novoishimskoe,1
 UNKNOWN,western_union,Petropavlovsk,1
-SOLTUSTIKKAZAKHSTANOBLYSY,western_union,Timiryazevo,1
-AKMOLOBLYSY,western_union,Stepnogorsk,4
-AKTOBEOBLYSY,western_union,Stepnogorsk,1
-AKMOLOBLYSY,western_union,Akkol,2
-AKMOLOBLYSY,western_union,Atbasar,3
-AKMOLINSKAYA,western_union,Shortandy,1
-KOSTANAIOBLYSY,western_union,Sarykol,1
-KOSTANAIOBLYSY,western_union,Uzunkol,1
-AKMOLOBLYSY,western_union,Zhaksy,1
-KOSTANAIOBLYSY,western_union,Karasu,1
-AKMOLOBLYSY,western_union,Esil,1
-AKMOLOBLYSY,western_union,Astana,1
-AKMOLOBLYSY,western_union,"Saryarka, Nur-sultan",1
-SEVEROKAZAKHSTANSKAYA,western_union,Saumalkol,1
-SOLTUSTIKKAZAKHSTANOBLYSY,western_union,Mamlyutka,1
-AKMOLOBLYSY,western_union,Zerenda,1
-AKMOLOBLYSY,western_union,Schuchinsk,2
-AKMOLOBLYSY,western_union,"Kokshetau, Akmola Region",1
-SOLTUSTIKKAZAKHSTANOBLYSY,western_union,Sergeevka,1
-AKMOLOBLYSY,western_union,Stepnyak,1
-SOLTUSTIKKAZAKHSTANOBLYSY,western_union,Talshik,1
-AKMOLOBLYSY,western_union,Makinsk,1
-SOLTUSTIKKAZAKHSTANOBLYSY,western_union,Presnovka,1
-SEVEROKAZAKHSTANSKAYA,western_union,Presnovka,1
-AKMOLOBLYSY,western_union,Balkashino,1
-AKMOLINSKAYA,western_union,Balkashino,1
-SOLTUSTIKKAZAKHSTANOBLYSY,western_union,Kishkenekol,1
-SHYGYSKAZAKHSTANOBLYSY,western_union,Abay,2
-SHYGYSKAZAKHSTANOBLYSY,western_union,Semey,14
-VOSTOCHNOKAZAKHSTANSKAYA,western_union,Semey,1
-AKMOLINSKAYA,western_union,Ereymentau,1
-SOLTUSTIKKAZAKHSTANOBLYSY,western_union,Yavlenka,1
-SOLTUSTIKKAZAKHSTANOBLYSY,western_union,Bishkul,1
-SOLTUSTIKKAZAKHSTANOBLYSY,western_union,Bulaevo,1
+VOS,western_union,Timiryazevo,1
+AKM,western_union,Stepnogorsk,4
+AKT,western_union,Stepnogorsk,1
+AKM,western_union,Akkol,2
+AKM,western_union,Atbasar,3
+AKM,western_union,Shortandy,1
+KUS,western_union,Sarykol,1
+KUS,western_union,Uzunkol,1
+AKM,western_union,Zhaksy,1
+KUS,western_union,Karasu,1
+AKM,western_union,Esil,1
+AKM,western_union,Astana,1
+AKM,western_union,"Saryarka, Nur-sultan",1
+VOS,western_union,Saumalkol,2
+VOS,western_union,Mamlyutka,1
+AKM,western_union,Zerenda,1
+AKM,western_union,Schuchinsk,2
+AKM,western_union,"Kokshetau, Akmola Region",1
+VOS,western_union,Sergeevka,1
+AKM,western_union,Stepnyak,1
+VOS,western_union,Talshik,1
+AKM,western_union,Makinsk,1
+VOS,western_union,Presnovka,2
+AKM,western_union,Balkashino,2
+VOS,western_union,Kishkenekol,1
+VOS,western_union,Abay,2
+VOS,western_union,Semey,15
+AKM,western_union,Ereymentau,1
+VOS,western_union,Yavlenka,1
+VOS,western_union,Bishkul,1
+VOS,western_union,Bulaevo,1
 UNKNOWN,western_union,Burabay,1
-SOLTUSTIKKAZAKHSTANOBLYSY,western_union,Saumalkol,1
-PAVLODARSKAYA,western_union,Pavlodar,1
-PAVLODAROBLYSY,western_union,Uspenka,1
-PAVLODAROBLYSY,western_union,Sharbakty,1
-KARAGANDINSKAYA,western_union,Molodezhnyy,1
-KARAGANDINSKAYA,western_union,Botakara,1
-SHYGYSKAZAKHSTANOBLYSY,western_union,Ridder,3
-MANGGHYSTAU,wildberries,unknown,44
-AQTOEBE,wildberries,unknown,70
-ATYRAU,wildberries,unknown,42
-QARAGHANDY,wildberries,unknown,62
-QARAGHANDY,wildberries,Qaraghandy Qalasy,50
-QOSTANAY,wildberries,unknown,89
-PAVLODAR,wildberries,unknown,70
-EASTKAZAKHSTAN,wildberries,unknown,117
-ASTANAQALASY,wildberries,unknown,109
-ALMATYQALASY,wildberries,unknown,74
-BATYSQAZAQSTAN,wildberries,unknown,94
-ONGTUSTIKQAZAQSTAN,wildberries,unknown,48
-ALMATYOBLYSY,wildberries,unknown,61
-AQMOLA,wildberries,unknown,44
-BAYQONGYRQALASY,wildberries,unknown,3
-SOLTUSTIKQAZAQSTAN,wildberries,unknown,45
-ZHAMBYL,wildberries,unknown,21
-AQMOLA,wildberries,Aqkol Audany,2
+PAV,western_union,Uspenka,1
+PAV,western_union,Sharbakty,1
+KAR,western_union,Molodezhnyy,1
+KAR,western_union,Botakara,1
+VOS,western_union,Ridder,3
+MAN,wildberries,unknown,44
+AKT,wildberries,unknown,70
+ATY,wildberries,unknown,42
+KAR,wildberries,unknown,62
+KAR,wildberries,Qaraghandy Qalasy,50
+KUS,wildberries,unknown,89
+PAV,wildberries,unknown,70
+VOS,wildberries,unknown,304
+ALA,wildberries,unknown,247
+AKM,wildberries,unknown,44
+ZHA,wildberries,unknown,21
+AKM,wildberries,Aqkol Audany,2
 UNKNOWN,wildberries,unknown,3
-QYZYLORDA,wildberries,unknown,6
+KZY,wildberries,unknown,6

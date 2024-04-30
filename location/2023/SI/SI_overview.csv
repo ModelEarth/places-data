@@ -1,33 +1,33 @@
 State,Place Name,City,Establishments
-KOPERCAPODISTRIA,a1_si,Koper,2
-MURSKASOBOTA,a1_si,Murska Sobota,2
-CELJE,a1_si,Celje,2
-LJUBLJANA,a1_si,Ljubljana,2
-MARIBOR,a1_si,Maribor,2
-KRANJ,a1_si,Kranj,2
-SKOFLJICA,a1_si,Ljubljana,1
+038,a1_si,Koper,2
+080,a1_si,Murska Sobota,2
+011,a1_si,Celje,2
+061,a1_si,Ljubljana,2
+070,a1_si,Maribor,2
+052,a1_si,Kranj,2
+123,a1_si,Ljubljana,1
 UNKNOWN,accor,unknown,2
 UNKNOWN,alamo,Ljubljana,1
-LJUBLJANA,audi,Ljubljana,3
-NOVAGORICA,audi,Nova Gorica,1
-SKOFJALOKA,audi,Škofja Loka,1
-NOVOMESTO,audi,Novo mesto,1
-TREBNJE,audi,Trebnje,1
-BREZICE,audi,Brežice,1
-TRBOVLJE,audi,Trbovlje,1
-SLOVENJGRADEC,audi,Slovenj Gradec,1
-MURSKASOBOTA,audi,Murska Sobota,1
-GROSUPLJE,audi,Grosuplje,1
-HOCESLIVNICA,audi,Maribor,1
-JESENICE,audi,Jesenice,1
-PTUJ,audi,Ptuj,1
-CELJE,audi,Celje,1
-TOLMIN,audi,Tolmin,1
-KRANJ,audi,Kranj,1
-KOPERCAPODISTRIA,audi,Koper,1
-MARIBOR,audi,Maribor,1
-PESNICA,audi,Maribor,1
-LJUBLJANA,avis,Ljubljana,2
+061,audi,Ljubljana,3
+084,audi,Nova Gorica,1
+122,audi,Škofja Loka,1
+085,audi,Novo mesto,1
+130,audi,Trebnje,1
+009,audi,Brežice,1
+129,audi,Trbovlje,1
+112,audi,Slovenj Gradec,1
+080,audi,Murska Sobota,1
+032,audi,Grosuplje,1
+160,audi,Maribor,1
+041,audi,Jesenice,1
+096,audi,Ptuj,1
+011,audi,Celje,1
+128,audi,Tolmin,1
+052,audi,Kranj,1
+038,audi,Koper,1
+070,audi,Maribor,1
+089,audi,Maribor,1
+061,avis,Ljubljana,2
 UNKNOWN,best_in_parking,unknown,4
 UNKNOWN,bmw_group,Novo mesto,1
 UNKNOWN,bmw_group,Grosuplje,1
@@ -141,7 +141,7 @@ UNKNOWN,enterprise,Ljubljana,2
 UNKNOWN,ernst_young,Ljubljana,2
 UNKNOWN,extreme_intimo,unknown,2
 UNKNOWN,fjallraven,Ljubljana,1
-SLOVENIA,fjallraven,Ljubljana,1
+160,fjallraven,Ljubljana,1
 UNKNOWN,gbfs,unknown,149
 UNKNOWN,hm,Ljubljana,4
 UNKNOWN,hm,Maribor,2
@@ -219,12 +219,11 @@ UNKNOWN,hofer_si,Šentilj,1
 23,hugo_boss,Ljubljana,2
 29,hugo_boss,Maribor,2
 UNKNOWN,ikea,Ljubljana,1
-RADOVLJICA,ionity,unknown,2
-PESNICA,ionity,unknown,2
-ZALEC,ionity,unknown,1
-ILIRSKABISTRICA,ionity,unknown,1
-SENTJERNEJ,ionity,unknown,1
-KOPERCAPODISTRIA,ionity,unknown,1
+102,ionity,unknown,2
+089,ionity,unknown,2
+190,ionity,unknown,1
+038,ionity,unknown,2
+119,ionity,unknown,1
 UNKNOWN,jysk,Prevalje,1
 UNKNOWN,jysk,Lenart,1
 UNKNOWN,jysk,Trbovlje,1
@@ -342,24 +341,24 @@ UNKNOWN,lidl_si,Ilirska Bistrica,1
 UNKNOWN,lidl_si,Ormož,1
 UNKNOWN,lidl_si,Lenart v Slov. goricah,1
 UNKNOWN,longchamp,Ljubljana,1
-ZAVRC,lukoil,Dubrava Krizovljanska,1
-METLIKA,lukoil,Jurovski Brod,1
+143,lukoil,Dubrava Krizovljanska,1
+073,lukoil,Jurovski Brod,1
 UNKNOWN,man_truck_and_bus,Ljubljana,2
 UNKNOWN,man_truck_and_bus,Maribor,1
 UNKNOWN,man_truck_and_bus,Celje,1
 UNKNOWN,man_truck_and_bus,Novo Mesto,1
 UNKNOWN,man_truck_and_bus,Koper,1
 UNKNOWN,marriott,Ljubljana,1
-SAVINJSKA,mercedes_benz,Vojnik,2
-PODRAVSKA,mercedes_benz,Maribor,2
-PODRAVSKA,mercedes_benz,Ptuj,1
-OSREDNJESLOVENSKA,mercedes_benz,Stahovica,1
-LJUBLJANA,mercedes_benz,Ljubljana,2
-CELJE,mercedes_benz,Celje,1
-OSREDNJESLOVENSKA,mercedes_benz,Brezovica pri Ljubljani,2
-KOPER,mercedes_benz,Koper,1
-RADOVLJICA,mercedes_benz,Lesce,1
-OSREDNJESLOVENSKA,mercedes_benz,Ljubljana,1
+209,mercedes_benz,Vojnik,2
+093,mercedes_benz,Maribor,2
+093,mercedes_benz,Ptuj,1
+204,mercedes_benz,Stahovica,1
+061,mercedes_benz,Ljubljana,2
+011,mercedes_benz,Celje,1
+204,mercedes_benz,Brezovica pri Ljubljani,2
+050,mercedes_benz,Koper,1
+102,mercedes_benz,Lesce,1
+204,mercedes_benz,Ljubljana,1
 UNKNOWN,moneygram,LONDON,1
 UNKNOWN,mueller,Lenart,1
 UNKNOWN,mueller,Trbovlje,1
@@ -409,49 +408,49 @@ UNKNOWN,newyorker,Celje,1
 UNKNOWN,newyorker,Ptuj,1
 UNKNOWN,newyorker,Kranj,1
 UNKNOWN,newyorker,Trbovlje,1
-RADOVLJICA,nissan_europe,Lesce,1
-RADLJEOBDRAVI,nissan_europe,Radlje ob Dravi,1
-LJUBLJANA,nissan_europe,Ljubljana,2
-CELJE,nissan_europe,Celje,1
-KOPERCAPODISTRIA,nissan_europe,Koper,1
-MORAVCE,nissan_europe,Moravče,1
-NOVAGORICA,nissan_europe,Nova Gorica,1
-MARIBOR,nissan_europe,Maribor,1
-MURSKASOBOTA,nissan_europe,Murska Sobota,1
-KRANJ,nissan_europe,Kranj,1
-HOCESLIVNICA,nissan_europe,Maribor,1
-NOVOMESTO,nissan_europe,Novo mesto,1
-MEDVODE,pepco,unknown,1
-KOPERCAPODISTRIA,pepco,unknown,3
-SEVNICA,pepco,unknown,1
-TREBNJE,pepco,unknown,1
-TRZIC,pepco,unknown,1
-SKOFLJICA,pepco,unknown,1
-MARIBOR,pepco,unknown,3
-LENART,pepco,unknown,1
-TRBOVLJE,pepco,unknown,1
-LOGATEC,pepco,unknown,1
-SENTJURPRICELJU,pepco,unknown,1
-LENDAVALENDVA,pepco,unknown,1
-LJUBLJANA,pepco,unknown,4
-NOVAGORICA,pepco,unknown,1
-RADOVLJICA,pepco,unknown,1
-KRANJ,pepco,unknown,2
-PREVALJE,pepco,unknown,1
-VELENJE,pepco,unknown,1
-SLOVENSKABISTRICA,pepco,unknown,1
-SEZANA,pepco,unknown,1
-SLOVENJGRADEC,pepco,unknown,1
-KOCEVJE,pepco,unknown,1
-SEMPETERVRTOJBA,pepco,unknown,1
-METLIKA,pepco,unknown,1
-MURSKASOBOTA,pepco,unknown,1
-KRSKO,pepco,unknown,1
-CELJE,pepco,unknown,1
-LJUTOMER,pepco,unknown,1
-DOMZALE,pepco,unknown,1
-NOVOMESTO,pepco,unknown,1
-PTUJ,pepco,unknown,1
+102,nissan_europe,Lesce,1
+101,nissan_europe,Radlje ob Dravi,1
+061,nissan_europe,Ljubljana,2
+011,nissan_europe,Celje,1
+038,nissan_europe,Koper,1
+077,nissan_europe,Moravče,1
+084,nissan_europe,Nova Gorica,1
+070,nissan_europe,Maribor,1
+080,nissan_europe,Murska Sobota,1
+052,nissan_europe,Kranj,1
+160,nissan_europe,Maribor,1
+085,nissan_europe,Novo mesto,1
+071,pepco,unknown,1
+038,pepco,unknown,3
+110,pepco,unknown,1
+130,pepco,unknown,1
+149,pepco,unknown,1
+123,pepco,unknown,1
+070,pepco,unknown,3
+058,pepco,unknown,1
+129,pepco,unknown,1
+064,pepco,unknown,1
+120,pepco,unknown,1
+059,pepco,unknown,1
+061,pepco,unknown,4
+084,pepco,unknown,1
+102,pepco,unknown,1
+052,pepco,unknown,2
+175,pepco,unknown,1
+157,pepco,unknown,1
+113,pepco,unknown,1
+111,pepco,unknown,1
+112,pepco,unknown,1
+048,pepco,unknown,1
+183,pepco,unknown,1
+073,pepco,unknown,1
+080,pepco,unknown,1
+163,pepco,unknown,1
+011,pepco,unknown,1
+063,pepco,unknown,1
+023,pepco,unknown,1
+085,pepco,unknown,1
+096,pepco,unknown,1
 UNKNOWN,petrol,ŠEMPETER PRI GORICI,2
 UNKNOWN,petrol,ROŽNA DOLINA,1
 UNKNOWN,petrol,LJUBLJANA,30
@@ -695,33 +694,33 @@ UNKNOWN,renault,Idrija,1
 UNKNOWN,scania,Kozina,1
 UNKNOWN,scania,Ljubljana,1
 UNKNOWN,scania,Hoce (Maribor),1
-MURSKASOBOTA,shell,MURSKA SOBOTA,2
-LJUTOMER,shell,LJUTOMER,1
-KOPER,shell,KOPER,3
-KOPER,shell,KOZINA,1
-SEZANA,shell,SEŽANA,2
-POSTOJNA,shell,PRESTRANEK,1
-KOCEVJE,shell, KOČEVJE – STARA CERKEV,1
-AJDOVSCINA,shell,AJDOVŠCINA,1
-NOVAGORICA,shell,ŠEMPETER PRI GORICI,1
-POSTOJNA,shell,POSTOJNA,1
-TREBNJE,shell,VELIKI GABER,1
-NOVOMESTO,shell,NOVO MESTO,1
-LITIJA,shell,SENOŽETI,1
-LITIJA,shell,LITIJA,1
-KRANJ,shell,ŠENČUR,1
-TRBOVLJE,shell,TRBOVLJE,1
-JESENICE,shell,JESENICE,1
-KRSKO,shell,DRNOVO,1
-SMARJEPRIJELSAH,shell,ROGAŠKA SLATINA,1
-SMARJEPRIJELSAH,shell,ŠMARJE PRI JELŠAH,1
-CELJE,shell,CELJE,3
-SLOVENSKEKONJICE,shell,SLOVENSKE KONJICE,1
-CELJE,shell,ARCLIN - ŠKOFJA VAS,1
-ZALEC,shell,PETROVČE,1
-MARIBOR,shell,FRAM,1
-MARIBOR,shell,MIKLAVŽ,1
-MARIBOR,shell,MARIBOR,1
+080,shell,MURSKA SOBOTA,2
+063,shell,LJUTOMER,1
+050,shell,KOPER,3
+050,shell,KOZINA,1
+111,shell,SEŽANA,2
+094,shell,PRESTRANEK,1
+048,shell, KOČEVJE – STARA CERKEV,1
+001,shell,AJDOVŠCINA,1
+084,shell,ŠEMPETER PRI GORICI,1
+094,shell,POSTOJNA,1
+130,shell,VELIKI GABER,1
+085,shell,NOVO MESTO,1
+060,shell,SENOŽETI,1
+060,shell,LITIJA,1
+052,shell,ŠENČUR,1
+129,shell,TRBOVLJE,1
+041,shell,JESENICE,1
+163,shell,DRNOVO,1
+124,shell,ROGAŠKA SLATINA,1
+124,shell,ŠMARJE PRI JELŠAH,1
+011,shell,CELJE,3
+114,shell,SLOVENSKE KONJICE,1
+011,shell,ARCLIN - ŠKOFJA VAS,1
+190,shell,PETROVČE,1
+070,shell,FRAM,1
+070,shell,MIKLAVŽ,1
+070,shell,MARIBOR,1
 UNKNOWN,sixt,Ljubljana,2
 UNKNOWN,sixt,Bled,1
 UNKNOWN,sixt,Portoroz,2
@@ -733,7 +732,7 @@ UNKNOWN,sixt,Maribor,1
 UNKNOWN,sixt,Secovlje,1
 UNKNOWN,sixt,Rogaska Slatina,1
 UNKNOWN,skoda,unknown,27
-LJUBLJANA,smart,Ljubljana,2
+061,smart,Ljubljana,2
 UNKNOWN,speed_queen,Maribor,1
 UNKNOWN,speed_queen,Koper,1
 UNKNOWN,speed_queen,Ljubljana,3
@@ -744,63 +743,63 @@ UNKNOWN,speed_queen,Celje,1
 UNKNOWN,speed_queen,Lubljana,1
 UNKNOWN,subway,Ljubljana,4
 UNKNOWN,subway,Koper,1
-GORENJSKA,tedi,"Jesenice, Stop Shop",1
-GORIŠKA,tedi,"Nova Gorica, SN Mercator",1
-GORENJSKA,tedi,Lesce,1
-GORENJSKA,tedi,Radovljica,1
-GORIŠKA,tedi,Ajdovščina,1
-OBALNOKRAŠKA,tedi,"Portorož, Lucija",1
-OBALNOKRAŠKA,tedi,"Koper, SN",1
-KOROŠKA,tedi,Prevalje,1
-OSREDNJESLOVENSKA,tedi,"Dob, TC Arkadia",1
-OSREDNJESLOVENSKA,tedi,"Ljubljana, BTC Hala 10",1
-OSREDNJESLOVENSKA,tedi,"Ljubljana, BTC Hala A",1
-OSREDNJESLOVENSKA,tedi,"Ljubljana, Litijska",1
-OSREDNJESLOVENSKA,tedi,"Ljubljana, Dunajska",1
-OSREDNJESLOVENSKA,tedi,"Ljubljana, SN Rudnik",1
-OSREDNJESLOVENSKA,tedi,"Ljubljana, Rudnik Park Center",1
-OSREDNJESLOVENSKA,tedi,"Kamnik, SN",1
-OSREDNJESLOVENSKA,tedi,"Ljubljana, SN Šiška MC",1
-OSREDNJESLOVENSKA,tedi,"Ljubljana-Šentvid, TC Loberia",1
-OSREDNJESLOVENSKA,tedi,"Ljubljana, Brdo",1
+012,tedi,"Jesenice, Stop Shop",1
+028,tedi,"Nova Gorica, SN Mercator",1
+012,tedi,Lesce,1
+012,tedi,Radovljica,1
+028,tedi,Ajdovščina,1
+053,tedi,"Portorož, Lucija",1
+053,tedi,"Koper, SN",1
+016,tedi,Prevalje,1
+204,tedi,"Dob, TC Arkadia",1
+204,tedi,"Ljubljana, BTC Hala 10",1
+204,tedi,"Ljubljana, BTC Hala A",1
+204,tedi,"Ljubljana, Litijska",1
+204,tedi,"Ljubljana, Dunajska",1
+204,tedi,"Ljubljana, SN Rudnik",1
+204,tedi,"Ljubljana, Rudnik Park Center",1
+204,tedi,"Kamnik, SN",1
+204,tedi,"Ljubljana, SN Šiška MC",1
+204,tedi,"Ljubljana-Šentvid, TC Loberia",1
+204,tedi,"Ljubljana, Brdo",1
 ZASAVSKA,tedi,"Litija, TPC Litija",1
-GORENJSKA,tedi,"Kranj, Stop Shop",1
-GORENJSKA,tedi,"Škofja Loka, Merkur Center",1
-GORENJSKA,tedi,"Kranj, SN Mercator",1
-OSREDNJESLOVENSKA,tedi,Vrhnika,1
-JUGOVZHODNASLOVENIJA,tedi,Kočevje,1
-KOROŠKA,tedi,"Slovenj Gradec, Stop Shop",1
+012,tedi,"Kranj, Stop Shop",1
+012,tedi,"Škofja Loka, Merkur Center",1
+012,tedi,"Kranj, SN Mercator",1
+204,tedi,Vrhnika,1
+171,tedi,Kočevje,1
+016,tedi,"Slovenj Gradec, Stop Shop",1
 ZASAVSKA,tedi,"Trbovlje, Pilon center",1
-SAVINJSKA,tedi,"Velenje, Center Nova",1
-SAVINJSKA,tedi,"Velenje, Velenjka",1
-SAVINJSKA,tedi,Žalec,1
-JUGOVZHODNASLOVENIJA,tedi,Trebnje,1
-JUGOVZHODNASLOVENIJA,tedi,"Novo mesto, SN Mercator",1
-JUGOVZHODNASLOVENIJA,tedi,"Novo mesto, TPC Bršljin",1
-KOROŠKA,tedi,Radlje ob Dravi,1
-PODRAVSKA,tedi,Šentilj,1
-PODRAVSKA,tedi,"Maribor, SN Tržaška",1
-PODRAVSKA,tedi,"Maribor, Pobrežje Tuš",1
-SAVINJSKA,tedi,"Šentjur, Center Selič",1
-SAVINJSKA,tedi,"Celje, Planet Tuš",1
-SAVINJSKA,tedi,Rogaška Slatina,1
-PODRAVSKA,tedi,"Slovenska Bistrica, Stop Shop",1
+209,tedi,"Velenje, Center Nova",1
+209,tedi,"Velenje, Velenjka",1
+209,tedi,Žalec,1
+171,tedi,Trebnje,1
+171,tedi,"Novo mesto, SN Mercator",1
+171,tedi,"Novo mesto, TPC Bršljin",1
+016,tedi,Radlje ob Dravi,1
+093,tedi,Šentilj,1
+093,tedi,"Maribor, SN Tržaška",1
+093,tedi,"Maribor, Pobrežje Tuš",1
+209,tedi,"Šentjur, Center Selič",1
+209,tedi,"Celje, Planet Tuš",1
+209,tedi,Rogaška Slatina,1
+093,tedi,"Slovenska Bistrica, Stop Shop",1
 SPODNJEPOSAVSKA,tedi,"Krško, Stop Shop",1
 SPODNJEPOSAVSKA,tedi,"Brežice, NC Intermarket",1
 SPODNJEPOSAVSKA,tedi,Sevnica,1
-JUGOVZHODNASLOVENIJA,tedi,"Novo mesto, Stop Shop",1
-JUGOVZHODNASLOVENIJA,tedi,Črnomelj,1
-NOTRANJSKOKRAŠKA,tedi,"Postojna, Stop Shop",1
-NOTRANJSKOKRAŠKA,tedi,Ilirska Bistrica,1
-PODRAVSKA,tedi,"Lenart, Lenapark",1
-PODRAVSKA,tedi,"Lenart, NP Lenart",1
-PODRAVSKA,tedi,"Ptuj, Stop Shop",1
-POMURSKA,tedi,Radenci,1
-OBALNOKRAŠKA,tedi,Sežana,1
-PODRAVSKA,tedi,Ormož,1
-POMURSKA,tedi,Ljutomer,1
-POMURSKA,tedi,Murska Sobota,1
-POMURSKA,tedi,Lendava,1
+171,tedi,"Novo mesto, Stop Shop",1
+171,tedi,Črnomelj,1
+055,tedi,"Postojna, Stop Shop",1
+055,tedi,Ilirska Bistrica,1
+093,tedi,"Lenart, Lenapark",1
+093,tedi,"Lenart, NP Lenart",1
+093,tedi,"Ptuj, Stop Shop",1
+080,tedi,Radenci,1
+053,tedi,Sežana,1
+093,tedi,Ormož,1
+080,tedi,Ljutomer,1
+080,tedi,Murska Sobota,1
+080,tedi,Lendava,1
 UNKNOWN,timberland,Lublijana,1
 UNKNOWN,timberland,Marlbor,1
 UNKNOWN,totalenergies,MARIBOR,5
@@ -920,7 +919,7 @@ UNKNOWN,visa,NOVA GORICA,18
 UNKNOWN,visa,NOVA GORICA,5
 UNKNOWN,visa,AJDOVSCINA,8
 UNKNOWN,visa,SEMPAS,1
-NOVAGORICA,visa,NOVA GORICA,1
+084,visa,NOVA GORICA,1
 UNKNOWN,visa,CRNOMELJ,10
 UNKNOWN,visa,CERKNICA,5
 UNKNOWN,visa,DOBROVO V BRDIH,2
@@ -1151,36 +1150,36 @@ UNKNOWN,visa,RAVNE NA KOROSKEM,6
 UNKNOWN,visa,RAVNE,1
 UNKNOWN,visa,SLOV.BISTRICA,1
 UNKNOWN,visa,SLOV.GRADEC,1
-KATANGA,visa,PWETO,1
-OPLOTNICA,visa,LUBUMBASHI,8
-OPLOTNICA,visa,GOMA,2
+213,visa,PWETO,1
+171,visa,LUBUMBASHI,8
+171,visa,GOMA,2
 EQUATEUR,visa,MBANDAKA,1
 BASCONGO,visa,MOANDA,2
-OPLOTNICA,visa,MBANDAKA,1
-OPLOTNICA,visa,BUKAVU,3
-OPLOTNICA,visa,KOLWEZI,1
+171,visa,MBANDAKA,1
+171,visa,BUKAVU,3
+171,visa,KOLWEZI,1
 BASCONGO,visa,MATADI,1
-OPLOTNICA,visa,BENI,1
+171,visa,BENI,1
 NORDKIVU,visa,BENI,1
-OPLOTNICA,visa,MBUJI-MAYI,1
-OPLOTNICA,visa,LIKASI,1
+171,visa,MBUJI-MAYI,1
+171,visa,LIKASI,1
 BANDUNDU,visa,KIKWIT,1
-OPLOTNICA,visa,AVENUE MARIEN NGOUABI,1
+171,visa,AVENUE MARIEN NGOUABI,1
 SUDKIVU,visa,BUKAVU,1
 NORDKIVU,visa,BUTEMBO,1
-KATANGA,visa,LUBUMBASHI,1
-PROVINCEORIENTAL,visa,BUNIA,1
-OPLOTNICA,visa,BUNIA,1
-KATANGA,visa,KOLWEZI,1
+213,visa,LUBUMBASHI,1
+031,visa,BUNIA,1
+171,visa,BUNIA,1
+213,visa,KOLWEZI,1
 NORDKIVU,visa,GOMA,1
 BASCONGO,visa,BOMA,1
-OPLOTNICA,visa,KISANGANI,1
+171,visa,KISANGANI,1
 SUDKIVU,visa,UVIRA,1
-OPLOTNICA,visa,UVIRA,1
-OPLOTNICA,visa,BUTEMBO,1
-OPLOTNICA,visa,DOLISIE,1
-OPLOTNICA,visa,KINDU,1
-PROVINCEORIENTAL,visa,KISANGANI,1
+171,visa,UVIRA,1
+171,visa,BUTEMBO,1
+171,visa,DOLISIE,1
+171,visa,KINDU,1
+031,visa,KISANGANI,1
 UNKNOWN,visa,ŠMARTNO PRI SLOVENJ GRADCU,1
 UNKNOWN,visa,PODLEHNIK,2
 UNKNOWN,visa,PRAGERSKO,2
@@ -1282,90 +1281,90 @@ UNKNOWN,visa,GRAD,1
 UNKNOWN,visa,KUZMA,1
 UNKNOWN,visa,GORNJI PETROVCI,1
 UNKNOWN,visa,DOBROVNIK,1
-GORENJSKA,western_union,Trzic,1
-POMURSKA,western_union,Moravske Toplice,1
-POMURSKA,western_union,Murska Sobota,5
-GORENJSKA,western_union,Jesenice,3
-PODRAVSKA,western_union,Zgornja Velka,1
-POMURSKA,western_union,Gornja Radgona,2
-POMURSKA,western_union,Sveti Jurij Ob Scavnici,1
-KOROSKA,western_union,Radlje Ob Dravi,1
-PODRAVSKA,western_union,Benedikt,1
-GORENJSKA,western_union,Bled,1
-GORENJSKA,western_union,Lesce,1
-PODRAVSKA,western_union,Maribor,23
-POMURSKA,western_union,Ljutomer,2
-GORENJSKA,western_union,Radovljica,1
-KOROSKA,western_union,Ravne Na Koroskem,2
-PODRAVSKA,western_union,Lenart V Slovenskih Goricah,1
-PODRAVSKA,western_union,Lenart,1
-KOROSKA,western_union,Dravograd,2
-KOROSKA,western_union,Prevalje,1
-KOROSKA,western_union,Crna Na Koroskem,1
-PODRAVSKA,western_union,Ruse,1
-KOROSKA,western_union,Mezica,1
-PODRAVSKA,western_union,Miklavz Na Dravskem Polju,1
-GORISKA,western_union,Cerkno,1
-PODRAVSKA,western_union,Fram,1
-PODRAVSKA,western_union,Ormoz,2
-GORENJSKA,western_union,Kranj,6
-PODRAVSKA,western_union,Ptuj,5
-GORISKA,western_union,Sempeter,1
-GORISKA,western_union,Nova Gorica,4
-KOROSKA,western_union,Slovenj Gradec,1
-PODRAVSKA,western_union,Slovenska Bistrica,3
-SAVINJSKA,western_union,Velenje,4
-SAVINJSKA,western_union,Zrece,1
-GORENJSKA,western_union,Skofja Loka,3
-OSREDNJESLOVENSKA,western_union,Kamnik,2
-SAVINJSKA,western_union,Slovenske Konjice,2
-GORISKA,western_union,Idrija,1
-GORENJSKA,western_union,Ziri,1
-SAVINJSKA,western_union,Sostanj,1
-GORISKA,western_union,Ajdovscina,1
-OSREDNJESLOVENSKA,western_union,Ljubljana,48
-SAVINJSKA,western_union,Zalec,2
-OSREDNJESLOVENSKA,western_union,Lukovica,1
-GORENJSKA,western_union,Domzale,1
-SAVINJSKA,western_union,Celje,9
-OBALNOKRASKA,western_union,Portoroz,4
-OSREDNJESLOVENSKA,western_union,Medvode,1
-OSREDNJESLOVENSKA,western_union,Domzale,1
-SAVINJSKA,western_union,Skofja Vas,1
-OSREDNJESLOVENSKA,western_union,Menges,1
-SAVINJSKA,western_union,Vojnik,1
-OBALNOKRASKA,western_union,Izola,2
-OSREDNJESLOVENSKA,western_union,Vrhnika,2
-OBALNOKRASKA,western_union,Piran,1
-SAVINJSKA,western_union,Sentjur,2
+012,western_union,Trzic,1
+080,western_union,Moravske Toplice,1
+080,western_union,Murska Sobota,5
+012,western_union,Jesenice,3
+093,western_union,Zgornja Velka,1
+080,western_union,Gornja Radgona,2
+080,western_union,Sveti Jurij Ob Scavnici,1
+016,western_union,Radlje Ob Dravi,1
+093,western_union,Benedikt,1
+012,western_union,Bled,1
+012,western_union,Lesce,1
+093,western_union,Maribor,23
+080,western_union,Ljutomer,2
+012,western_union,Radovljica,1
+016,western_union,Ravne Na Koroskem,2
+093,western_union,Lenart V Slovenskih Goricah,1
+093,western_union,Lenart,1
+016,western_union,Dravograd,2
+016,western_union,Prevalje,1
+016,western_union,Crna Na Koroskem,1
+093,western_union,Ruse,1
+016,western_union,Mezica,1
+093,western_union,Miklavz Na Dravskem Polju,1
+039,western_union,Cerkno,1
+093,western_union,Fram,1
+093,western_union,Ormoz,2
+012,western_union,Kranj,6
+093,western_union,Ptuj,5
+039,western_union,Sempeter,1
+039,western_union,Nova Gorica,4
+016,western_union,Slovenj Gradec,1
+093,western_union,Slovenska Bistrica,3
+209,western_union,Velenje,4
+209,western_union,Zrece,1
+012,western_union,Skofja Loka,3
+204,western_union,Kamnik,2
+209,western_union,Slovenske Konjice,2
+039,western_union,Idrija,1
+012,western_union,Ziri,1
+209,western_union,Sostanj,1
+039,western_union,Ajdovscina,1
+204,western_union,Ljubljana,48
+209,western_union,Zalec,2
+204,western_union,Lukovica,1
+012,western_union,Domzale,1
+209,western_union,Celje,9
+053,western_union,Portoroz,4
+204,western_union,Medvode,1
+204,western_union,Domzale,1
+209,western_union,Skofja Vas,1
+204,western_union,Menges,1
+209,western_union,Vojnik,1
+053,western_union,Izola,2
+204,western_union,Vrhnika,2
+053,western_union,Piran,1
+209,western_union,Sentjur,2
 ZASAVSKA,western_union,Trbovlje,4
-OSREDNJESLOVENSKA,western_union,Ljubljana Polje,1
-OBALNOKRASKA,western_union,Koper,13
+204,western_union,Ljubljana Polje,1
+053,western_union,Koper,13
 ZASAVSKA,western_union,Hrastnik,1
 ZASAVSKA,western_union,Zagorje Ob Savi,1
-SAVINJSKA,western_union,Rogaska Slatina,1
-SAVINJSKA,western_union,Lasko,1
-OBALNOKRASKA,western_union,Lucija,1
-GORENJSKA,western_union,Litija,2
-OSREDNJESLOVENSKA,western_union,Logatec,1
-OBALNOKRASKA,western_union,Sezana,1
-OSREDNJESLOVENSKA,western_union,Grosuplje,2
-PRIMORSKONOTRANJSKA,western_union,Postojna,3
-OBALNOKRASKA,western_union,Skofije,1
-PRIMORSKONOTRANJSKA,western_union,Rakek,1
-POSAVSKA,western_union,Krsko,3
-OSREDNJESLOVENSKA,western_union,Krsko,1
-POSAVSKA,western_union,Trebnje,2
-POSAVSKA,western_union,Brezice,2
-POSAVSKA,western_union,Raka,1
-PRIMORSKONOTRANJSKA,western_union,Ilirska Bistrica,1
-JUGOVZHODNASLOVENIA,western_union,Novo Mesto,2
-POSAVSKA,western_union,Dobova,1
-POSAVSKA,western_union,Jesenice Na Dolenjskem,1
-JUGOVZHODNASLOVENIA,western_union,Dolenjske Toplice,1
-OSREDNJESLOVENSKA,western_union,Novo Mesto,3
-JUGOVZHODNASLOVENIA,western_union,Kocevje,2
-JUGOVZHODNASLOVENIA,western_union,Crnomelj,1
+209,western_union,Rogaska Slatina,1
+209,western_union,Lasko,1
+053,western_union,Lucija,1
+012,western_union,Litija,2
+204,western_union,Logatec,1
+053,western_union,Sezana,1
+204,western_union,Grosuplje,2
+055,western_union,Postojna,3
+053,western_union,Skofije,1
+055,western_union,Rakek,1
+078,western_union,Krsko,3
+204,western_union,Krsko,1
+078,western_union,Trebnje,2
+078,western_union,Brezice,2
+078,western_union,Raka,1
+055,western_union,Ilirska Bistrica,1
+171,western_union,Novo Mesto,2
+078,western_union,Dobova,1
+078,western_union,Jesenice Na Dolenjskem,1
+171,western_union,Dolenjske Toplice,1
+204,western_union,Novo Mesto,3
+171,western_union,Kocevje,2
+171,western_union,Crnomelj,1
 UNKNOWN,western_union,Prestranek,1
 UNKNOWN,western_union,Koper,1
 UNKNOWN,western_union,Litija,1

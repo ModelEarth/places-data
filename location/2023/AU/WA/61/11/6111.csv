@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25897173,aldi_sud_au,ALDI Camillo,,,Western Australia,,AU,+61 132534,https://store.aldi.com.au/wa/camillo/131-westfield-road,"Mo 08:30-18:00; Tu-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-20:00; Sa 08:30-17:00; Su 11:00-17:00",ALDI,Q41171672
 RED0001318,australia_post_au,,,KARRAGULLEN,WA,,AU,,,,Australia Post,Q1142936
 RED0000787,australia_post_au,,,ROLEYSTONE,WA,,AU,,,,Australia Post,Q1142936
 641641_PO,australia_post_au,ROLEYSTONE LPO,,ROLEYSTONE,WA,,AU,+61 131318,,,Australia Post,Q1142936
@@ -29,6 +30,7 @@ CT6817,chicken_treat_au,Camillo,,Camillo,WA,,AU,+61 8 6179 4318,https://www.chic
 630,greencross_au,Kelmscott,,Kelmscott,WA,,AU,+61 8 9390 6753,https://www.petbarn.com.au/store-finder/kelmscott,Mo-We 08:30-18:00; Th 08:30-19:00; Fr 08:30-18:00; Sa 08:30-17:00; Su 11:00-17:00,Petbarn,Q104746468
 3154,hungry_jacks,Kelmscott,,Kelmscott,WA,,AU,+61 8 6192 0062,,,Hungry Jack's,Q3036373
 9500735,mcdonalds_qstore,KELMSCOTT WA,,Kelmscott,WA,,AU,+61 8 9390 3070,,24/7,McDonald's,Q38076
+1008,otr_au,OTR Roleystone,,Roleystone,Western Australia,,AU,,https://www.otr.com.au/locations/roleystone-770-brookton-highway/otr-roleystone/,,OTR,Q116394019
 6569,red_rooster_au,Red Rooster Kelmscott,,Kelmscott,WA,,AU,+61 8 9390 5918,https://redrooster.com.au/locations/kelmscott/,Mo-Su 10:00-22:00,Red Rooster,Q376466
 3021,seven_eleven_au,Kelmscott,,Kelmscott,WA,,AU,+61 8 9390 3303,,24/7,7-Eleven,Q259340
 3020,seven_eleven_au,Kelmscott Central,,Kelmscott,WA,,AU,+61 8 9390 9383,,24/7,7-Eleven,Q259340

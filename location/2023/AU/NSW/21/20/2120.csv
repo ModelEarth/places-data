@@ -1,6 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 55,99_bikes_au,Pennant Hills,,Pennant Hills,NSW,,AU,+61 2 8914 5963,,Mo-Fr 09:00-06:00; Sa 09:00-05:00; Su 10:00-04:00,99 Bikes,Q110288298
+https://store.aldi.com.au/#25406343,aldi_sud_au,ALDI Westleigh,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/westleigh/cnr-duffy-ave-eucalyptus-drive,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr-Su 08:30-20:00",ALDI,Q41171672
+https://store.aldi.com.au/#25406274,aldi_sud_au,ALDI Thornleigh,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/thornleigh/275-291-pennant-hills-road,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr-Su 08:30-20:00",ALDI,Q41171672
 AU-1112,anytime_fitness,Anytime Fitness,,Pennant Hills,NSW,,AU,+61 2 9980 2293,https://anytimefitness.com.au/gyms/au-1112/pennant-hills-nsw-2120/,,Anytime Fitness,Q4778364
+AUSA21200,audi,Audi Alto Pennant Hills,"320 Pennant Hills Road, Pennant Hills 2120",Pennant Hills,New South Wales,,AU,+61 2 9875 0111,,,Audi,Q23317
+AUSA90120,audi,Alto Pennant Hills Panel Shop,"320 Pennant Hills Road, Pennant Hills 2120",Pennant Hills,New South Wales,,AU,+61 2987502222,,,Audi,Q23317
 RED0002522,australia_post_au,,,THORNLEIGH,NSW,,AU,,,,Australia Post,Q1142936
 RED0005130,australia_post_au,,,WESTLEIGH,NSW,,AU,,,,Australia Post,Q1142936
 RED0002523,australia_post_au,,,THORNLEIGH,NSW,,AU,,,,Australia Post,Q1142936
@@ -23,6 +27,7 @@ RED0002519,australia_post_au,,,PENNANT HILLS,NSW,,AU,,,,Australia Post,Q1142936
 https://www.kss.com.au:443/locations/nsw/north-shore/thornleigh-storage,kennards_self_storage_au,Kennards Self Storage Thornleigh,,THORNLEIGH,NSW,,AU,+61 2 9481 9400,https://www.kss.com.au:443/locations/nsw/north-shore/thornleigh-storage,Mo-Fr 08:30-18:00; Sa 09:00-17:00; Su 10:00-16:00,Kennards Self Storage,Q115565997
 9500235,mcdonalds_qstore,THORNLEIGH NSW,,Thornleigh,NSW,,AU,+61 2 9484 4802,,24/7,McDonald's,Q38076
 NMA30516,nissan_europe,Pennant Hills Nissan,,PENNANT HILLS,NSW,,AU,+61 2 9473 7111,http://www.pennanthillsnissan.com.au,,Nissan,Q20165
+1157,ray_white_au_nz,Ray White Pennant Hills,,Pennant Hills,New South Wales,,AU,+61 2 9481 8600,raywhitectwph.com.au,,Ray White,Q81077729
 10110975,shell,SHELL COLES EXPRESS THORNLEIGH,,THORNLEIGH,NSW,,AU,+61 2 9883 0498,https://find.shell.com/au/fuel/10110975-shell-coles-express-thornleigh,24/7,Shell,Q110716465
 10110929,shell,SHELL COLES EXPRESS PENNANT HILLS EAST,,PENNANT HILLS,NSW,,AU,+61 2 9883 0674,https://find.shell.com/au/fuel/10110929-shell-coles-express-pennant-hills-east,24/7,Shell,Q110716465
 10110930,shell,SHELL COLES EXPRESS PENNANT HILLS WEST,,PENNANT HILLS,NSW,,AU,+61 2 9883 0496,https://find.shell.com/au/fuel/10110930-shell-coles-express-pennant-hills-west,24/7,Shell,Q110716465
@@ -30,6 +35,7 @@ NMA30516,nissan_europe,Pennant Hills Nissan,,PENNANT HILLS,NSW,,AU,+61 2 9473 71
 3348,terry_white_chemmart_au,TerryWhite Chemmart Thornleigh Old,,Thornleigh,NSW,,AU,+61 2 9484 1704,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-thornleigh-old,,Terry White Chemmart,Q24089773
 294,the_cheesecake_shop,Thornleigh ,"Thornleigh Market Place, Thornleigh, NSW, 2120, Australia",,NSW,,AU,+61 2 7228 9460,https://www.cheesecake.com.au/find-bakery/thornleigh/,Mo-Sa 09:00-20:00; Su 10:00-19:00,The Cheesecake Shop,Q117717103
 ,visa,,,PENNANT HILLS,NSW,,AU,,,,,
+,visa,,,PENNANT HILLS,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,PENNANT HILLS,NSW,,AU,,,,,
 ,visa,,,THORNLEIGH,NSW,,AU,,,,,
 ,visa,,,THORNLEIGH,NSW,,AU,,,,,

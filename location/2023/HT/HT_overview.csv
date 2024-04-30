@@ -2,7 +2,7 @@ State,Place Name,City,Establishments
 PORTAUPRINCE,avis,Port Au Prince,2
 CAPHAITIEN,avis,Cap Haitien,1
 UNKNOWN,bmw_group,Port-au-Prince,1
-OUEST,fedex,Port Au Prince,1
+OU,fedex,Port Au Prince,1
 UNKNOWN,ford,Port Au Prince,1
 UNKNOWN,ford,Port au Prince,1
 UNKNOWN,ford,Port au Prince Haití HT6123,1
@@ -209,189 +209,188 @@ UNKNOWN,totalenergies,Pont Sonde,1
 UNKNOWN,totalenergies,Port-de-Paix,1
 UNKNOWN,totalenergies,Saint Louis du Nord,1
 UNKNOWN,totalenergies,Saint-Marc,1
-GRANDEANSE,visa,JEREMIE,1
+GA,visa,JEREMIE,1
 UNKNOWN,visa,CARREFOUR,5
-NORDEST,visa,FORT LIBERTE,1
-OUEST,visa,CITE SOLEIL,1
-NORDEST,visa,OUANAMINTHE,1
+NE,visa,FORT LIBERTE,1
+OU,visa,CITE SOLEIL,1
+NE,visa,OUANAMINTHE,1
 UNKNOWN,visa,GONAÏVES,2
-CENTRE,visa,HINCHE,1
+CE,visa,HINCHE,1
 UNKNOWN,visa,HINCHE,1
-CENTRE,visa,MIREBALAIS,1
-NORD,visa,CARACOL,2
-OUEST,visa,CROIX DES BOUQUETS,4
+CE,visa,MIREBALAIS,1
+ND,visa,CARACOL,2
+OU,visa,CROIX DES BOUQUETS,4
 UNKNOWN,visa,CROIX DES BOUQUETS,3
-OUEST,visa,PORT-AU-PRINCE,24
-OUEST,visa,TABARRE,8
+OU,visa,PORT-AU-PRINCE,24
+OU,visa,TABARRE,8
 UNKNOWN,visa,TABARRE,2
-OUEST,visa,PETION VILLE,20
+OU,visa,PETION VILLE,20
 UNKNOWN,visa,PETION-VILLE,17
-OUEST,visa,PETIONVILLE,1
-OUEST,visa,DELMAS,14
+OU,visa,PETIONVILLE,1
+OU,visa,DELMAS,14
 UNKNOWN,visa,DELMAS,14
-OUEST,visa,FONDS PARISIENS,1
-OUEST,visa,GRAND GOAVE,1
-OUEST,visa,PETIT GOAVE,1
-NORD,visa,MILOT,1
+OU,visa,FONDS PARISIENS,1
+OU,visa,GRAND GOAVE,1
+OU,visa,PETIT GOAVE,1
+ND,visa,MILOT,1
 UNKNOWN,visa,PORT-AU-PRINCE,13
-NORD,visa,CAP HAITIEN,2
-NORD,visa,CAP-HAÏTIEN,1
+ND,visa,CAP HAITIEN,2
+ND,visa,CAP-HAÏTIEN,1
 UNKNOWN,visa,CAP-HAÏTIEN,3
 UNKNOWN,visa,CITÉ SOLEIL,1
-OUEST,visa,DIQUINI,1
-OUEST,visa,CARREFOUR,3
+OU,visa,DIQUINI,1
+OU,visa,CARREFOUR,3
 UNKNOWN,visa,JACMEL,2
-SUDEST,visa,JACMEL,1
-ARTIBONITE,visa,MONTROUIS,2
-OUEST,visa,LEOGANE,1
+SE,visa,JACMEL,1
+AR,visa,MONTROUIS,2
+OU,visa,LEOGANE,1
 UNKNOWN,visa,LÉOGANE,2
-ARTIBONITE,visa,AGNIBILEKRO,2
-ARTIBONITE,visa,OUANGOLO,1
-ARTIBONITE,visa,KOROGHO,1
-ARTIBONITE,visa,SANDPEDRO,1
+AR,visa,AGNIBILEKRO,2
+AR,visa,OUANGOLO,1
+AR,visa,KOROGHO,1
+AR,visa,SANDPEDRO,1
 UNKNOWN,visa,ARCAHAIE,1
-ARTIBONITE,visa,SAINT MARC,2
+AR,visa,SAINT MARC,2
 UNKNOWN,visa,SAINT-MARC,1
-ARTIBONITE,visa,GONAIVES,3
-NIPPES,visa,MIRAGOANE,2
+AR,visa,GONAIVES,3
+NI,visa,MIRAGOANE,2
 UNKNOWN,visa,CAYES,3
 SUD,visa,LES CAYES,3
-NORDOUEST,visa,PORT DE PAIX,1
-OUEST,western_union,La Gonave,5
-OUEST,western_union,Anse A Galets,1
-NIPPES,western_union,Miragoane,16
-NORDOUEST,western_union,Ouanaminthe,1
-NORDEST,western_union,Ouanaminthe,9
-NORD,western_union,Cap Haitien,49
-NORD,western_union,Port Au Prince,9
-NORDEST,western_union,Trou Du Nord,3
-NORD,western_union,Trou Du Nord,1
+NO,visa,PORT DE PAIX,1
+OU,western_union,La Gonave,5
+OU,western_union,Anse A Galets,1
+NI,western_union,Miragoane,16
+NO,western_union,Ouanaminthe,1
+NE,western_union,Ouanaminthe,9
+ND,western_union,Cap Haitien,49
+ND,western_union,Port Au Prince,9
+NE,western_union,Trou Du Nord,3
+ND,western_union,Trou Du Nord,1
 SUD,western_union,Port Salut,2
-NORD,western_union,Plaine Du Nord,2
-CENTRE,western_union,Belladere,4
+ND,western_union,Plaine Du Nord,2
+CE,western_union,Belladere,4
 SUD,western_union,Les Coteaux,1
-NORDOUEST,western_union,Jean Rabel,3
-NORDOUEST,western_union,Port De Paix,12
-NORDOUEST,western_union,Port-de-paix,1
+NO,western_union,Jean Rabel,3
+NO,western_union,Port De Paix,12
+NO,western_union,Port-de-paix,1
 SUD,western_union,Jakmel,2
-CENTRE,western_union,Cerca La Source,1
-NORD,western_union,Cap-haitien,1
+CE,western_union,Cerca La Source,1
+ND,western_union,Cap-haitien,1
 SUD,western_union,Jeremie,1
-GRANDANSE,western_union,Dame Marie,2
-NORDEST,western_union,Fort Liberte,3
-NORD,western_union,Limbe,4
+GA,western_union,Dame Marie,2
+NE,western_union,Fort Liberte,3
+ND,western_union,Limbe,4
 UNKNOWN,western_union,Cerca Carvajal,1
-NORD,western_union,Acul Du Nord,1
-NORD,western_union,Milot,1
-NORDOUEST,western_union,Jean  Rabel,1
-NORDOUEST,western_union,Mole Saint Nicolas,1
+ND,western_union,Acul Du Nord,1
+ND,western_union,Milot,1
+NO,western_union,Jean  Rabel,1
+NO,western_union,Mole Saint Nicolas,1
 SUD,western_union,Pormagot,1
-NORD,western_union,Port Margot,1
-NORD,western_union,Grande Riviere Du Nord,2
-OUEST,western_union,Fonds Verretes,1
-CENTRE,western_union,Thomassique,1
+ND,western_union,Port Margot,1
+ND,western_union,Grande Riviere Du Nord,2
+OU,western_union,Fonds Verretes,1
+CE,western_union,Thomassique,1
 SUD,western_union,Torbeck,2
-GRANDANSE,western_union,Jeremie,5
-GRANDEANSE,western_union,Jeremie,1
+GA,western_union,Jeremie,6
 SUD,western_union,Grand Anse,1
-NORDEST,western_union,Perches,2
+NE,western_union,Perches,2
 SUD,western_union,Les Anglais,1
-NORDEST,western_union,Caracol,1
-NORDOUEST,western_union,Ile De La Tortue,1
-NORDEST,western_union,Mont Organise,1
-NORDEST,western_union,Terrier Rouge,1
-SUDEST,western_union,Anse-a-pitre,1
-CENTRE,western_union,Mirebalais,12
-OUEST,western_union,Port Au Prince,269
-OUEST,western_union,Croix Des Bouquets,24
-ARTIBONITE,western_union,Saint Michel De L Attalaye,1
-ARTIBONITE,western_union,Gonaives,50
-OUEST,western_union,Ganthier,1
-CENTRE,western_union,Maissade,3
+NE,western_union,Caracol,1
+NO,western_union,Ile De La Tortue,1
+NE,western_union,Mont Organise,1
+NE,western_union,Terrier Rouge,1
+SE,western_union,Anse-a-pitre,1
+CE,western_union,Mirebalais,12
+OU,western_union,Port Au Prince,269
+OU,western_union,Croix Des Bouquets,24
+AR,western_union,Saint Michel De L Attalaye,1
+AR,western_union,Gonaives,50
+OU,western_union,Ganthier,1
+CE,western_union,Maissade,3
 SUD,western_union,Cayes,16
 SUD,western_union,Les Cayes,16
 SUD,western_union,Aquin,12
-NORD,western_union,Limonade,1
-NORD,western_union,Borgne,1
-ARTIBONITE,western_union,Cap Haitien,1
+ND,western_union,Limonade,1
+ND,western_union,Borgne,1
+AR,western_union,Cap Haitien,1
 SUD,western_union,Camp Perrin,2
-ARTIBONITE,western_union,Marmelade,2
-ARTIBONITE,western_union,Gros Morne,4
-NORD,western_union,Plaisance,2
-GRANDANSE,western_union,Beaumont,1
-CENTRE,western_union,Lascahobas,3
-CENTRE,western_union,Hinche,12
+AR,western_union,Marmelade,2
+AR,western_union,Gros Morne,4
+ND,western_union,Plaisance,2
+GA,western_union,Beaumont,1
+CE,western_union,Lascahobas,3
+CE,western_union,Hinche,12
 SUD,western_union,Cavaillon,2
-SUDEST,western_union,Marigot,2
-CENTRE,western_union,Boucan Carre,1
-GRANDANSE,western_union,Pestel,1
-CENTRE,western_union,Las Cahobas,1
-CENTRE,western_union,Thomonde,5
-NORD,western_union,Pignon,3
+SE,western_union,Marigot,2
+CE,western_union,Boucan Carre,1
+GA,western_union,Pestel,1
+CE,western_union,Las Cahobas,1
+CE,western_union,Thomonde,5
+ND,western_union,Pignon,3
 SUD,western_union,Saint Louis Du Sud,2
-SUDEST,western_union,Jacmel,38
-OUEST,western_union,Petit Goave,11
-SUDEST,western_union,Cayes-jacmel,1
-NORD,western_union,Saint Raphael,3
-OUEST,western_union,Cabaret,6
-NORDOUEST,western_union,Bassin Bleu,1
-SUDEST,western_union,Chantal,1
+SE,western_union,Jacmel,38
+OU,western_union,Petit Goave,11
+SE,western_union,Cayes-jacmel,1
+ND,western_union,Saint Raphael,3
+OU,western_union,Cabaret,6
+NO,western_union,Bassin Bleu,1
+SE,western_union,Chantal,1
 SUD,western_union,Chantaal,1
-OUEST,western_union,La Toison,1
-CENTRE,western_union,Saut D'eau,1
-CENTRE,western_union,Saut D Eau,1
-OUEST,western_union,Delmas,69
-OUEST,western_union,Petion Ville,71
-OUEST,western_union,Porta-au-prince,1
-ARTIBONITE,western_union,Saint Marc,29
-OUEST,western_union,Port-au-prince,31
-OUEST,western_union,Tabarre,13
-OUEST,western_union,Freres,1
-OUEST,western_union,Cap Haitien,2
-OUEST,western_union,Bon Repos,1
-OUEST,western_union,Plaine,2
-NORD,western_union,Vertieres,1
+OU,western_union,La Toison,1
+CE,western_union,Saut D'eau,1
+CE,western_union,Saut D Eau,1
+OU,western_union,Delmas,69
+OU,western_union,Petion Ville,71
+OU,western_union,Porta-au-prince,1
+AR,western_union,Saint Marc,29
+OU,western_union,Port-au-prince,31
+OU,western_union,Tabarre,13
+OU,western_union,Freres,1
+OU,western_union,Cap Haitien,2
+OU,western_union,Bon Repos,1
+OU,western_union,Plaine,2
+ND,western_union,Vertieres,1
 SUD,western_union,Tabarre,1
 UNKNOWN,western_union,Croix Des Bouquets,1
-OUEST,western_union,Port Au,1
-NORD,western_union,Pilate,1
+OU,western_union,Port Au,1
+ND,western_union,Pilate,1
 UNKNOWN,western_union,Port-au-prince,1
-ARTIBONITE,western_union,Marchand Dessalines,4
-OUEST,western_union,Port -au-prince,1
-OUEST,western_union,Grand Goave,4
-ARTIBONITE,western_union,L'estere,2
+AR,western_union,Marchand Dessalines,4
+OU,western_union,Port -au-prince,1
+OU,western_union,Grand Goave,4
+AR,western_union,L'estere,2
 SUD,western_union,Port Au Prince,1
-ARTIBONITE,western_union,Port Au Prince,1
-OUEST,western_union,Cul De Sac,1
-ARTIBONITE,western_union,L Estere,2
-NIPPES,western_union,Port Au Prince,1
-OUEST,western_union,Centre Ville,1
-OUEST,western_union,Martissant,1
-ARTIBONITE,western_union,Petite Riviere,2
-OUEST,western_union,Cite Soleil,1
-OUEST,western_union,Carrefour,59
-SUDEST,western_union,Bainet,1
+AR,western_union,Port Au Prince,1
+OU,western_union,Cul De Sac,1
+AR,western_union,L Estere,2
+NI,western_union,Port Au Prince,1
+OU,western_union,Centre Ville,1
+OU,western_union,Martissant,1
+AR,western_union,Petite Riviere,2
+OU,western_union,Cite Soleil,1
+OU,western_union,Carrefour,59
+SE,western_union,Bainet,1
 UNKNOWN,western_union,Carrefour,2
-ARTIBONITE,western_union,Desdunes,2
-NIPPES,western_union,L Asile,2
-SUDEST,western_union,Cotes De Fer,2
-OUEST,western_union,Leogane,31
-NIPPES,western_union,Fonds Des Negres,7
-OUEST,western_union,Gressier,9
+AR,western_union,Desdunes,2
+NI,western_union,L Asile,2
+SE,western_union,Cotes De Fer,2
+OU,western_union,Leogane,31
+NI,western_union,Fonds Des Negres,7
+OU,western_union,Gressier,9
 SUD,western_union,Fond Des Blancs,2
-ARTIBONITE,western_union,Petite Riviere De L Artibonite,1
+AR,western_union,Petite Riviere De L Artibonite,1
 SUD,western_union,Fond Des Negres,1
-OUEST,western_union,Arcahaie,6
-OUEST,western_union,Liancourt,1
-ARTIBONITE,western_union,Liancourt,1
-CENTRE,western_union,Belize City,1
+OU,western_union,Arcahaie,6
+OU,western_union,Liancourt,1
+AR,western_union,Liancourt,1
+CE,western_union,Belize City,1
 SUD,western_union,Vieux Bourg D Aquin,1
-NIPPES,western_union,Petit Trou De Nippes,1
-OUEST,western_union,L Asile,1
-ARTIBONITE,western_union,Verrettes,1
-NIPPES,western_union,Anse A Veau,1
-NIPPES,western_union,Arnaud,1
-OUEST,western_union,Croix Hilaire,1
-NIPPES,western_union,Saint Michel Du Sud,1
-NIPPES,western_union,Petite Riviere De Nippes,2
-OUEST,western_union,Loegane,1
+NI,western_union,Petit Trou De Nippes,1
+OU,western_union,L Asile,1
+AR,western_union,Verrettes,1
+NI,western_union,Anse A Veau,1
+NI,western_union,Arnaud,1
+OU,western_union,Croix Hilaire,1
+NI,western_union,Saint Michel Du Sud,1
+NI,western_union,Petite Riviere De Nippes,2
+OU,western_union,Loegane,1

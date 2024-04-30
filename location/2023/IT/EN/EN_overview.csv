@@ -1,4 +1,8 @@
 City,Place Name,Zipcode,Name
+Malpensa,avis,,unknown,Avis Italy Malpensa Airport
+Cavalese,avis,,unknown,Avis Italy Cavalese
+Rizziconi,avis,,unknown,Avis Italy Rizziconi
+Isola Di Capo Rizz,avis,,unknown,Avis Italy Isola Di Capo Rizz Airport
 unknown,conad_it,CONTRADA SANTA LUCIA SNC 94016 PIETRAPERZIA,unknown,Conad
 unknown,conad_it,Viale dell'Unità d'Italia SNC 94100 ENNA,unknown,unknown
 unknown,conad_it,VIA CAPRA 206 94013 LEONFORTE,unknown,Conad
@@ -14,6 +18,20 @@ NICOSIA,q8_italia,,unknown,Q8
 ENNA,q8_italia,,unknown,Q8 Easy
 CALASCIBETTA,q8_italia,,unknown,Q8
 PIAZZA ARMERINA,q8_italia,,unknown,Q8 Easy
+Piazzola sul Brenta,tigota_it,,unknown,Tigotà
+Limena,tigota_it,,unknown,Tigotà
+Legnaro,tigota_it,,unknown,Tigotà
+Lendinara,tigota_it,,unknown,Tigotà
+Legnago,tigota_it,,unknown,Tigotà
+Enna,tigota_it,,unknown,Tigotà
+Calenzano,tigota_it,,unknown,Tigotà
+Bibbiena,tigota_it,,unknown,Tigotà
+Santena,tigota_it,,unknown,Tigotà
+Legnano,tigota_it,,unknown,Tigotà
+Raffa,tigota_it,,unknown,Tigotà
+Nonantola,tigota_it,,unknown,Tigotà
+San Lazzaro di Savena,tigota_it,,unknown,Tigotà
+Agira,vans,,unknown,VANS Outlet Agira
 BARRAFRANCA,visa,,unknown,unknown
 ENNA,visa,,unknown,unknown
 VALGUARNERA,visa,,unknown,unknown
@@ -36,3 +54,12 @@ NICOSIA,visa,,unknown,unknown
 CERAMI,visa,,unknown,unknown
 TROINA,visa,,unknown,unknown
 ANAGNI,visa,,unknown,unknown
+Piazza Armerina,western_union,,unknown,LO MONACO FRANCESCO
+Valguarnera Caropepe,western_union,,unknown,AGENZIA VIAGGI BENTIVEGNA DI LA VACCARA
+Barrafranca,western_union,,unknown,MESSINA ROBERTO FILIPPO
+Agira,western_union,,unknown,CORRENTE IRENE
+Leonforte,western_union,,unknown,TABACCHI E CAFFETTERIA CAMMARATA
+Enna,western_union,,unknown,GRINDERHOUSE DI LO VERDE FILIPPO
+Regalbuto,western_union,,unknown,BIVONA ANDREA
+Catenanuova,western_union,,unknown,INTERNET POINT DI GRAZIANO FRANCO
+Aidone,western_union,,unknown,SCALMATO GIOVANNI

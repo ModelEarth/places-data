@@ -1,9 +1,9 @@
 State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,1
 UNKNOWN,alamo,Yerevan,2
-ARARAT,audi,Yerevan,1
-YEREVAN,avis,Yerevan,1
-KOTAYKPROVINCE,bmw_group,Arinj Community,1
+AR,audi,Yerevan,1
+ER,avis,Yerevan,1
+KT,bmw_group,Arinj Community,1
 UNKNOWN,ecco,Erevan,2
 UNKNOWN,enterprise,Yerevan,3
 UNKNOWN,ernst_young,Yerevan,1
@@ -102,7 +102,7 @@ UNKNOWN,visa,GEGHARQUNIQ,1
 UNKNOWN,visa,TALIN,2
 UNKNOWN,visa,MYASNIKYAN,1
 UNKNOWN,visa,ARMAVIR,12
-ARMAVIR,visa,ARMAVIR,1
+AV,visa,ARMAVIR,1
 UNKNOWN,visa,MARALIK,1
 UNKNOWN,visa,KOSH,1
 UNKNOWN,visa,YREVAN,1
@@ -114,12 +114,12 @@ UNKNOWN,visa,MASIS,2
 UNKNOWN,visa,ARTIK,3
 UNKNOWN,visa,ARTASHAT,9
 UNKNOWN,visa,GYUMRI,23
-SHIRAK,visa,GYUMRI,1
+SH,visa,GYUMRI,1
 UNKNOWN,visa,NOR KHARBERD,1
 UNKNOWN,visa,AKHURYAN,2
 UNKNOWN,visa,MERDZAVAN,1
 UNKNOWN,visa,ARARAT,6
-YEREVAN,visa,YEREVAN,20
+ER,visa,YEREVAN,20
 UNKNOWN,visa,MRGANUSH,1
 UNKNOWN,visa,ASHTARAK,8
 UNKNOWN,visa,NAIRI,1
@@ -128,7 +128,7 @@ UNKNOWN,visa,OHANAVAN,1
 UNKNOWN,visa,YEGHVARD,3
 UNKNOWN,visa,ASHOTS''K',1
 UNKNOWN,visa,TSAGHKAHOVIT,1
-KOTAYQ,visa,VERIN PTGHNI,1
+KT,visa,VERIN PTGHNI,1
 UNKNOWN,visa,V.PTGHNI,1
 UNKNOWN,visa,HARTAVAN,1
 UNKNOWN,visa,BALAHOVIT,1
@@ -142,7 +142,7 @@ UNKNOWN,visa,HATIS,1
 UNKNOWN,visa,SPITAK,3
 UNKNOWN,visa,CHARENTSAVAN,4
 UNKNOWN,visa,ARZAKAN,1
-KOTAYK,visa,CHARENTSAVAN,1
+KT,visa,CHARENTSAVAN,1
 UNKNOWN,visa,YEGHEGNADZOR,6
 UNKNOWN,visa,VANADZOR,21
 UNKNOWN,visa,TSAGHKADZOR,4
@@ -178,15 +178,15 @@ UNKNOWN,visa,GORIS,4
 UNKNOWN,visa,NOYEMBERYAN,2
 UNKNOWN,visa,BERD,3
 UNKNOWN,visa,NORASHEN,1
-YEREVAN,wildberries,unknown,111
-SHIRAK,wildberries,unknown,43
-LORRI,wildberries,unknown,35
-SYUNIKIMARZ,wildberries,unknown,19
-ARARAT,wildberries,unknown,76
-KOTAYKIMARZ,wildberries,unknown,63
-GEGHARKUNIKIMARZ,wildberries,unknown,31
-ARMAVIR,wildberries,unknown,45
-TAVUSH,wildberries,unknown,20
-ARAGATSOTN,wildberries,unknown,23
+ER,wildberries,unknown,111
+SH,wildberries,unknown,43
+LO,wildberries,unknown,35
+SU,wildberries,unknown,19
+AR,wildberries,unknown,76
+KT,wildberries,unknown,63
+GR,wildberries,unknown,31
+AV,wildberries,unknown,45
+TV,wildberries,unknown,20
+AG,wildberries,unknown,23
 UNKNOWN,wildberries,unknown,5
-VAYOTSDZORIMARZ,wildberries,unknown,9
+VD,wildberries,unknown,9

@@ -2,6 +2,7 @@ City,Place Name,Zipcode,Name
 Montesilvano,anytime_fitness,,unknown,Anytime Fitness
 Pescara,arcaplanet_it,,unknown,Arcaplanet
 Montesilvano,arcaplanet_it,,unknown,Arcaplanet
+Pescara,avis,,unknown,Avis Italy Pescara
 TORRE DE' PASSERI,carrefour_it,,unknown,Carrefour Market VIA FARA VECCHIA SNC - TORRE DE' PASSERI (PE)
 TURRIVALIGNANI,carrefour_it,,unknown,Carrefour Market VIA PESCARINA N.2 - TURRIVALIGNANI (PE)
 PESCARA,carrefour_it,,unknown,Carrefour Express Via Milite Ignoto 9 - PESCARA (PE)
@@ -30,6 +31,10 @@ unknown,conad_it,VIA VERROTTI SNC 65015 MONTESILVANO,unknown,Conad
 unknown,conad_it,VIA LEOPOLDO MUZI 6 65015 MONTESILVANO,unknown,Conad
 unknown,conad_it,VIA LEONARDO PETRUZZI 140 65013 CITTA' SANT'ANGELO,unknown,Spazio Conad
 unknown,conad_it,Via Alberto D' Andrea 1 65015 MONTESILVANO,unknown,Conad
+Città Sant'Angelo,dan_john,,unknown,DAN JOHN CITTÀ SANT’ANGELO – CC PESCARA NORD
+Spoltore (PE),deichmann,,unknown,DEICHMANN negozio Spoltore (PE) Via Federico Fellini 2
+Pescara,deichmann,,unknown,DEICHMANN negozio Pescara Corso Vittorio Emanuele Ii 174
+Città Sant'Angelo,deichmann,,unknown,DEICHMANN negozio Città Sant'Angelo Via Leonardo Petruzzi 140/142/144
 Pescara,gamestop_it,,unknown,PESCARA
 Città Sant’Angelo,gamestop_it,,unknown,CITTA’ S. ANGELO
 Montesilvano,giunti_al_punto_it,Via D'andrea 1 c/o Megastore-porto Allegro 65015 Montesilvano PE,unknown,Libreria Giunti al Punto Montesilvano
@@ -54,6 +59,8 @@ Manoppello,shell,,unknown,Manoppello
 Città S. Angelo,shell,,unknown,Città S. Angelo
 Spoltore,shell,,unknown,Spoltore
 unknown,skoda,,unknown,FRENTAUTO S.P.A.
+Suzzara,tigota_it,,unknown,Tigotà
+Pescara,tigota_it,,unknown,Tigotà
 MONTESILVANO,visa,,unknown,unknown
 PESCARA,visa,,unknown,unknown
 POPOLI,visa,,unknown,unknown
@@ -89,4 +96,19 @@ VILLARASPA,visa,,unknown,unknown
 ELICE,visa,,unknown,unknown
 MONTESILVANO SPIAGGIA,visa,,unknown,unknown
 CITTA' SANT'ANGELO,visa,,unknown,unknown
+Bussi Sul Tirino,western_union,,unknown,MASCONE RENATO
+Popoli,western_union,,unknown,FINOCCHI ALESSANDRA
+Tocco Da Casauria,western_union,,unknown,TERZINI ANDREINA
+Scafa,western_union,,unknown,DE SANCTIS ROBERTO
+Civitella Casanova,western_union,,unknown,2 G ID BURATTINI SAVERIA GIOVANNA
+Cugnoli,western_union,,unknown,CAPONE ANTONIO
+Manoppello,western_union,,unknown,TOPPI SIMONE
+Apecchio,western_union,,unknown,MANCIOLI LAURA
+Moscufo,western_union,,unknown,VIZI E VIRTU DI IZZICUPO SILVIA
+Elice,western_union,,unknown,D ANNUNZIO CLAUDIO
+Pescara,western_union,,unknown,PATRIZIA DE MEDIO
+Pianella,western_union,,unknown,TABACCHERIA DI MARCO DI FIDANZA ADRIANA
+Citta Sant Angelo,western_union,,unknown,PLEVANO FRANCESCO
+Montesilvano,western_union,,unknown,IL CERINO DI PASSARIELLO POMPILIO
+Loreto Aprutino,western_union,,unknown,MAZZATENTA ROBERTO
 Pescara,yves_rocher_it,,unknown,Yves Rocher Italia

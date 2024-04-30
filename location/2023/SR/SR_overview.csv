@@ -1,6 +1,6 @@
 State,Place Name,City,Establishments
 UNKNOWN,alamo,Paramaribo,2
-PARAMARIBO,avis,Paramaribo,1
+PM,avis,Paramaribo,1
 SURINAME,bmw_group,"Paramaribo, Suriname",1
 UNKNOWN,enterprise,Parmaribo,1
 UNKNOWN,enterprise,Paramaribo,1
@@ -15,9 +15,9 @@ UNKNOWN,national,Paramaribo,2
 UNKNOWN,visa,PARAMARIBO,24
 UNKNOWN,visa,LELYDORP,1
 UNKNOWN,visa,NICKERIE,1
-NICKERIE,western_union,Nieuw Nickerie,1
-NICKERIE,western_union,Nickerie,1
+NI,western_union,Nieuw Nickerie,1
+NI,western_union,Nickerie,1
 UNKNOWN,western_union,Uitkijk,1
-WANICA,western_union,Wanica,1
-PARAMARIBO,western_union,Paramaribo,2
-COMMEWIJNE,western_union,Paramaribo,1
+WA,western_union,Wanica,1
+PM,western_union,Paramaribo,2
+CM,western_union,Paramaribo,1

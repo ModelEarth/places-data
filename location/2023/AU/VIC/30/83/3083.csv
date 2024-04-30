@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406726,aldi_sud_au,ALDI Bundoora,,,Victoria,,AU,+61 132534,https://store.aldi.com.au/vic/bundoora/584-604-grimshaw-street,Mo-Su 08:30-20:00,ALDI,Q41171672
 AU-1471,anytime_fitness,Anytime Fitness,,Uni Hill,VIC,,AU,+61 435 050 279,https://anytimefitness.com.au/gyms/au-1471/uni-hill-vic-3083/,,Anytime Fitness,Q4778364
 5170,aquila_au,DFO Uni Hill,,Bundoora,VIC,,AU,+61 3 9467 9000,,Mo-Su 10:00-18:00,Aquila,Q17985574
 RED0012952,australia_post_au,,,BUNDOORA,VIC,,AU,,,,Australia Post,Q1142936
@@ -31,6 +32,7 @@ RED0007137,australia_post_au,,,BUNDOORA,VIC,,AU,,,,Australia Post,Q1142936
 359002,commonwealth_bank_au,Bundoora,,Bundoora,VIC,,AU,,,,Commonwealth Bank,Q285328
 359003,commonwealth_bank_au,Bundoora,,Bundoora,VIC,,AU,,,,Commonwealth Bank,Q285328
 8931,donut_king_au,Donut King Brand Junction,"Kiosk 1 University Hill Factory Outlets (Brand Junction), Cnr Metropolitan Ring and Plenty Road University Hill",Bundoora,VIC,,AU,+61 3 9467 7120,,,Donut King,Q5296921
+11,ferguson_plarres_bakehouse_au,Bundoora,"25-31 Plenty Road, Bundoora VIC 3083, Australia",Bundoora,Victoria,,AU,+61 3 9470 8144,https://www.fergusonplarre.com.au/bundoora,Mo-Fr 07:00-17:00; Sa-Su 07:30-17:00,Ferguson Plarre's Bakehouse,Q5444249
 1030,gloria_jeans_coffees_au,Gloria Jean’s Coffees Bundoora Polaris,"Shop A2 Polaris,",BUNDOORA,VIC,,AU,+61 3 9468 5385,,,Gloria Jean's Coffees,Q2666365
 165,grilld_au,Grill'd Bundoora,,BUNDOORA,VIC,,AU,+61 3 9466 7654,,Mo-Th 10:30-22:00; Fr-Sa 10:30-22:30; Su 10:30-21:00,Grill'd,Q18165852
 337,house_au,House Uni Hill,,Bundoora,VIC,,AU,+61 3 9467 7069,https://www.house.com.au/stores/house-uni-hill,Mo-Su 10:00-18:00,House,Q117921987
@@ -43,15 +45,24 @@ RED0007137,australia_post_au,,,BUNDOORA,VIC,,AU,,,,Australia Post,Q1142936
 9500766,mcdonalds_qstore,KINGSBURY VIC,,Kingsbury,VIC,,AU,+61 3 9466 9395,,24/7,McDonald's,Q38076
 https://www.nandos.com.au/restaurants/vic/bundoora-square,nandos,BUNDOORA SQUARE,,Bundoora,VIC,,AU,+61 1300 626 367,https://www.nandos.com.au/restaurants/vic/bundoora-square,,Nando's,Q3472954
 NMA3376,nissan_europe,Northern Nissan,,BUNDOORA,VIC,,AU,+61 3 9466 5888,http://www.northernnissan.com.au,,Nissan,Q20165
+94,novo_au,Novo Uni Hill,,Bundoora,Victoria,,AU,+61 3 9466 7895,,,NOVO,Q120669012
 86,nutrition_warehouse_au,Bundoora,,Bundoora,VIC,,AU,+61 3 9466 8836,https://www.nutritionwarehouse.com.au/pages/bundoora-vitamins-and-supplements,Mo-We 09:00-17:30; Th 09:00-18:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Nutrition Warehouse,Q117747424
 W315,officeworks_au,Bundoora Officeworks,,Bundoora,VIC,,AU,+61 3 9466 5600,https://www.officeworks.com.au/shop/officeworks/storepage/W315/VIC/Bundoora,Mo-Fr 07:00-21:00; Sa 08:00-18:00; Su 09:00-18:00,Officeworks,Q7079486
+112,ray_white_au_nz,Ray White Bundoora,,Bundoora,Victoria,,AU,+61 3 9468 3000,http://www.raywhitebundoora.com.au/,,Ray White,Q81077729
+JB-215,retail_apparel_group,Johnny Bigg DFO Uni Hill,"Shop T027, DFO Uni Hill, 2 Janefield Dr",Bundoora,Victoria,,AU,+61 3 7007 8083,https://www.johnnybigg.com.au/au/store/unihill,Mo-Su 10:00-18:00,Johnny Bigg,Q113469024
+TC-220,retail_apparel_group,Tarocash Bundoora,"Shop T47/T48 Brand Junction, 2 Janefield Drive",Bundoora,Victoria,,AU,+61 3 9055 8131,https://www.tarocash.com.au/au/store/bundoora,Mo-Su 10:00-18:00,Tarocash,Q7686519
+YD-224,retail_apparel_group,yd. Bundoora,"Shop T36, Uni Hill Bundoora, 2 Janefield Dr",Bundoora,Victoria,,AU,+61 3 9055 8133,https://www.yd.com.au/au/store/bundoora,Mo-Su 10:00-18:00,yd.,Q113469019
+RW-207,retail_apparel_group,Rockwear DFO Uni Hill,"Shop T123 Brand Junction, 2 Janefield Drive,",Bundoora,Victoria,,AU,+61 3 7007 8069,https://www.rockwear.com.au/store/dfo-unihill,Mo-Su 10:00-18:00,Rockwear,Q113469029
+CN-230,retail_apparel_group,Connor Uni Hill DFO,Shop T50/51 Uni Hill Bundoora 2 Janefield Drive,Bundoora,Victoria,,AU,+61 3 9055 8132,https://www.connor.com.au/au/store/uni-hill-dfo,Mo-Su 10:00-18:00,Connor,Q113468988
 Uni-Hill,shaver_shop,Uni Hill,,Bundoora,VIC,,AU,+61 3 9005 1922,https://www.shavershop.com.au/stores/VIC/Uni-Hill,Mo-Su 10:00-18:00,Shaver Shop,Q119443589
 10111204,shell,SHELL COLES EXPRESS BUNDOORA,,BUNDOORA,VIC,,AU,+61 3 9075 1452,https://find.shell.com/au/fuel/10111204-shell-coles-express-bundoora,24/7,Shell,Q110716465
 112,the_cheesecake_shop,Bundoora,"953-955 Plenty Road, Bundoora, VIC, 3083, Australia",,VIC,,AU,+61 3 9471 3930,https://www.cheesecake.com.au/find-bakery/bundoora/,Mo-Sa 09:00-20:00; Su 10:00-19:00,The Cheesecake Shop,Q117717103
+119,tommy_hilfiger_au_nz,Uni Hill DFO,"Shop T-015, Uni Hill Outlet Centre, 2 Janefield Drive, Bundoora, VIC, 3083",Whittlesea,Victoria,,AU,+61 3 9977 2224,https://au.tommy.com/store/uni-hill-dfo,Mo-Su 10:00-18:00,Tommy Hilfiger,Q634881
 ,visa,,,HEIDELBERG WEST,VIC,,AU,,,,,
 ,visa,,,KINGSBURY,VIC,,AU,,,,,
 ,visa,,,BUNDOORA,VIC,,AU,,,,,
 ,visa,,,BUNDOORA,VIC,,AU,,,,,
+,visa,,,BUNDOORA,VICTORIA,,AU,,,,,
 ,visa,,,BUNDOORA,VIC,,AU,,,,,
 ,visa,,,BUNDOORA,VIC,,AU,,,,,
 ,visa,,,BUNDOORA,VIC,,AU,,,,,

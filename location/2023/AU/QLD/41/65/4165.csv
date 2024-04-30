@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406361,aldi_sud_au,ALDI Victoria Point,,,Queensland,,AU,+61 132534,https://store.aldi.com.au/qld/victoria-point/11-17-bunker-road,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-20:00; Sa 08:00-19:00,08:00-20:00; Su 09:00-18:00",ALDI,Q41171672
 13622379,ally_fashion_au,Victoria Point ,,Victoria Point ,QLD,,AU,+61 7 3038 1269,,,Ally Fashion,Q19870623
 AU-1639,anytime_fitness,Anytime Fitness,,Victoria Point,QLD,,AU,+61 491 656 840,https://anytimefitness.com.au/gyms/au-1639/victoria-point-qld-4165/,,Anytime Fitness,Q4778364
 RED0015488,australia_post_au,,,MOUNT COTTON,QLD,,AU,,,,Australia Post,Q1142936
@@ -32,12 +33,17 @@ https://www.bridgestone.com.au/stores/qld/bridgestone-select-victoria-point,brid
 405,greencross_au,Victoria Point,,Victoria Point,QLD,,AU,+61 7 3181 3290,https://www.petbarn.com.au/store-finder/victoria-point,Mo-We 08:30-18:00; Th 08:30-21:00; Fr 08:30-18:00; Sa 08:30-17:00; Su 09:00-17:00,Petbarn,Q104746468
 113,grilld_au,Grill'd Victoria Point,,VICTORIA POINT,QLD,,AU,+61 7 3207 7722,,Mo-Th 10:30-22:00; Fr 10:30-23:00; Sa 10:30-22:30; Su 10:30-22:00,Grill'd,Q18165852
 909,guzmany_gomez,Victoria Point,,Victoria Point,QLD,,AU,+61 7 3077 6805,https://www.guzmanygomez.com.au/locations/Victoria-Point/,Mo-Th 06:00-21:55; Fr-Sa 06:00-22:55; Su 06:00-21:55,Guzman y Gomez,Q23019759
+7205833,kaisercraft_au,Kaisercraft Victoria Point ,Cnr Bunker and Cleveland Redland Bay Road,Victoria Point,Queensland,,AU,+61 7 3207 6936,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Kaisercraft,Q118342651
 9500776,mcdonalds_qstore,VICTORIA POINT QLD,,Victoria Point,QLD,,AU,+61 7 3820 8699,,24/7,McDonald's,Q38076
 83,nutrition_warehouse_au,Victoria Point,,Victoria Point,QLD,,AU,+61 7 3820 7684,https://www.nutritionwarehouse.com.au/pages/victoria-point-vitamins-and-supplements,Mo-Fr 09:00-17:30; Sa 09:00-17:15; Su 10:00-16:00,Nutrition Warehouse,Q117747424
+1754,ray_white_au_nz,Ray White Redland Bay,,Redland Bay,Queensland,,AU,+61 7 3829 4000,http://www.raywhiteredlandbay.com/,,Ray White,Q81077729
 4297,seven_eleven_au,Redland Bay South,,Redland Bay South,QLD,,AU,+61 7 3206 8447,,24/7,7-Eleven,Q259340
 4262,seven_eleven_au,Redland Bay,,Redland Bay,QLD,,AU,+61 7 3206 7386,,24/7,7-Eleven,Q259340
 4203,seven_eleven_au,Victoria Point,,Victoria Point,QLD,,AU,+61 7 3207 9671,,24/7,7-Eleven,Q259340
 10111461,shell,SHELL COLES EXPRESS VICTORIA POINT,,VICTORIA POINT,QLD,,AU,+61 7 3734 0938,https://find.shell.com/au/fuel/10111461-shell-coles-express-victoria-point,,Shell,Q110716465
+3148,snap_fitness,Redland Bay,"Shop 41 & 43, Redland Bay Shopping Village
+133 Broadwater Terrace",Redland Bay,Queensland,,AU,+61 406 011 115,https://www.snapfitness.com/au/gyms/redland-bay,24/7,Snap Fitness,Q7547254
+2466,snap_fitness,Victoria Point,349-369 Colburn Ave,Victoria Point,Queensland,,AU,+61 431 200 515,https://www.snapfitness.com/au/gyms/victoria-point,24/7,Snap Fitness,Q7547254
 QVPT,spendless_au,Victoria Point,,Victoria Point,QLD,,AU,+61 7 3207 0800,,Mo-We 09:00-17:30; Th 09:00-20:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Spendless,Q120668938
 4404,sussan_au,Victoria Point,,Victoria Point,QLD,,AU,+61 7 3207 6236,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-15:00,Sussan,Q28184460
 AI32,telstra_au,Victoria Point,,Victoria Point,QLD,,AU,+61 1800 344 025,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-16:00,Telstra,Q721162
@@ -53,8 +59,10 @@ TCCAUS0102,the_coffee_club_au,TCC - Victoria Point,"Shop 48, Victoria Point Shop
 ,visa,,,VICTORIA POINT,QLD,,AU,,,,,
 ,visa,,,VICTORIA POINT,QLD,,AU,,,,,
 ,visa,,,REDLAND BAY,QLD,,AU,,,,,
+,visa,,,VICTORIA POINT,QUEENSLAND,,AU,,,,,
 ,visa,,,VICTORIA POINT,QLD,,AU,,,,,
 ,visa,,,VICTORIA POINT,QLD,,AU,,,,,
+,visa,,,VICTORIA POINT,QUEENSLAND,,AU,,,,,
 ,visa,,,VICTORIA POINT,QLD,,AU,,,,,
 ,visa,,,VICTORIA POINT,QLD,,AU,,,,,
 ,visa,,,VICTORIA POINT,QLD,,AU,,,,,

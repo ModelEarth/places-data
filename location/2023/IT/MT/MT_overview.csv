@@ -1,4 +1,6 @@
 City,Place Name,Zipcode,Name
+Venice,avis,,unknown,Avis Italy Venice Airport
+Matera,avis,,unknown,Avis Italy Matera
 MATERA,bmw_group,,unknown,ULTRAMOTOR SRL
 Matera,brico_io_it,,unknown,MATERA
 unknown,conad_it,VIA DELLE ARTI 22 75100 MATERA,unknown,Conad
@@ -18,6 +20,13 @@ SCANZANO JONICO,q8_italia,,unknown,Q8
 unknown,remax_it,Via Nazionale 142 75100 Matera MT Italia,unknown,RE/MAX Sprint
 unknown,remax_it,Via Lucana 56 75100 Matera MT Italia,unknown,RE/MAX Sprint 2
 unknown,skoda,,unknown,AUTOCITY MATERA SRL
+Martellago,tigota_it,,unknown,Tigotà
+Masera' di Padova,tigota_it,,unknown,Tigotà
+Abbiategrasso,tigota_it,,unknown,Tigotà
+Brembate,tigota_it,,unknown,Tigotà
+Manerbio,tigota_it,,unknown,Tigotà
+Limbiate,tigota_it,,unknown,Tigotà
+Mortara,tigota_it,,unknown,Tigotà
 VALSINNI,visa,,unknown,unknown
 NOVA SIRI SCALO,visa,,unknown,unknown
 ROTONDELLA,visa,,unknown,unknown
@@ -43,3 +52,18 @@ GROTTOLE,visa,,unknown,unknown
 MIGLIONICO,visa,,unknown,unknown
 MONTESCAGLIOSO,visa,,unknown,unknown
 IRSINA,visa,,unknown,unknown
+Accettura,western_union,,unknown,DIMILTA FILOMENA
+San Mauro Forte,western_union,,unknown,ABATE ENZIO
+Stigliano,western_union,,unknown,MARIANO GIUSEPPE
+Grassano,western_union,,unknown,TABACCHERIA DEL CORSO DI DARAIO DOMENICO
+Matera,western_union,,unknown,SASSO PAOLA
+Pomarico,western_union,,unknown,BAR CENTRALE DI MATERA DOMENICA ANNA
+Ferrandina,western_union,,unknown,TABACCHERIA PUNTOMATIC DI LIUZZI FRANCES
+Rotondella,western_union,,unknown,FALCONE VITTORIA
+Montalbano Jonico,western_union,,unknown,FAVALE NICOLA
+Bernalda,western_union,,unknown,ANTICHI TABACCHI
+Montescaglioso,western_union,,unknown,CARRIERO MARIO
+Nova Siri,western_union,,unknown,CESENA CARMELA
+Pisticci,western_union,,unknown,CARBONE ANTONIO
+Scanzano Jonico,western_union,,unknown,IANUZZIELLO NICOLA
+Policoro,western_union,,unknown,SAMMARTINO FRANCESCO

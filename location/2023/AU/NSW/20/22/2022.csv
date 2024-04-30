@@ -1,6 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 16,99_bikes_au,Bondi Junction,,Bondi Junction,NSW,,AU,+61 2 8367 5912,,Mo-Fr 09:00-06:00; Sa 09:00-05:00; Su 10:00-04:00,99 Bikes,Q110288298
+https://store.aldi.com.au/#25406630,aldi_sud_au,ALDI Bondi Junction,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/bondi-junction/71-91-spring-street,"Mo-Fr 08:30-20:00,08:30-21:00; Sa-Su 08:30-20:00",ALDI,Q41171672
 AU-1124,anytime_fitness,Anytime Fitness,,Bondi Junction,NSW,,AU,+61 2 9386 9350,https://anytimefitness.com.au/gyms/au-1124/bondi-junction-nsw-2022/,,Anytime Fitness,Q4778364
+R254,apple,Apple Bondi,,Bondi Junction,New South Wales,,AU,+61 2 9019 2400,https://www.apple.com/au/retail/bondi,Mo-We 09:00-18:00; Th 09:00-21:00; Fr-Su 09:00-18:00,Apple,Q421253
 5145,aquila_au,Bondi,,Bondi Junction,NSW,,AU,+61 2 9387 6811,,Mo-We 09:30-18:00; Th 09:30-21:00; Fr-Sa 09:30-18:00; Su 10:00-18:00,Aquila,Q17985574
 RED0001524,australia_post_au,,,BONDI JUNCTION,NSW,,AU,,,,Australia Post,Q1142936
 42092450_UPL,australia_post_au,Bondi Junction Railway Station Pcl Lkr,,BONDI JUNCTION,NSW,,AU,,,24/7,Australia Post,Q1142936
@@ -16,6 +18,7 @@ RED0001529,australia_post_au,,,BONDI JUNCTION,NSW,,AU,,,,Australia Post,Q1142936
 2485,bakers_delight,Bakers Delight Eastgate,,Bondi Junction,NSW,,AU,+61 2 8084 7690,https://www.bakersdelight.com.au/bakery-locator/eastgate/,Mo-Sa 07:00-18:30; Su 07:00-18:00,Bakers Delight,Q4849261
 27715374,billini_au,Billini Bondi Junction,,Bondi Junction,NSW,,AU,+61 2 9389 3415,,,Billini,Q117747826
 48,calvin_klein_au,Underwear Bondi Junction,"Shop 1-4059, Westfield Bondi Junction, 500 Oxford St, Bondi Junction, NSW, 2022",Bondi Junction,NSW,,AU,+61 2 8336 6306,https://www.calvinklein.com.au/store/calvin-klein-underwear-bondi-junction,Mo-We 09:30-18:00; Th 09:30-21:00; Fr 09:30-19:00; Sa 09:30-18:00; Su 10:00-18:00,Calvin Klein,Q1068628
+669,carpet_court_au,Bondi Carpet Court,,Bondi,New South Wales,,AU,+61 2 9011 6166,https://www.carpetcourt.com.au/stores/sydney/bondi-junction,Mo-Fr 10:00-17:00; Sa 10:00-15:00,Carpet Court,Q117156437
 1577,coles_au,Coles Express Bondi Junction,,Bondi Junction,NSW,,AU,+61 2 9883 0472,,,Coles Express,Q5144653
 212403,commonwealth_bank_au,Bondi Junction,,Bondi Junction,NSW,,AU,,,,Commonwealth Bank,Q285328
 212402,commonwealth_bank_au,Bondi Junction,,Bondi Junction,NSW,,AU,,,,Commonwealth Bank,Q285328
@@ -51,6 +54,7 @@ bondi,lj_hooker_au_nz,LJ Hooker Bondi Junction | Bondi Beach,,BONDI JUNCTION,NSW
 OF2937,oporto_au,Westfield Bondi Junction,,Bondi Junction,NSW,,AU,+61 2 7923 5719,https://www.oporto.com.au/locations/westfield-bondi-junction,Mo-We 10:30-18:15; Th 10:30-20:15; Fr-Sa 10:30-18:45; Su 10:30-18:15,Oporto,Q4412342
 31229132,pop_mart_au,POP MART Westfield Bondi Junction Robo Shop,,Bondi Junction,NSW,,AU,,,,POP MART,Q97180096
 https://www.qbd.com.au/locations/bondi/,qbd_books_au,QBD Books - Bondi,,Bondi Junction,NSW,,AU,+61 2 9167 7998,https://www.qbd.com.au/locations/bondi/,Mo-We 09:30-18:00; Th 09:30-21:00; Fr 09:30-19:00; Sa 09:30-18:00; Su 10:00-18:00,QBD Books,Q7270909
+3507,ray_white_au_nz,Ray White Bondi Junction,,Bondi Junction,New South Wales,,AU,+61 2 9184 7770,www.raywhitebondijunction.com.au,,Ray White,Q81077729
 2148,seven_eleven_au,Bronte Road,,Bondi Junction,NSW,,AU,+61 2 9386 0790,,24/7,7-Eleven,Q259340
 Bondi-Junction,shaver_shop,Bondi Junction,,Bondi Junction,NSW,,AU,+61 2 9389 6355,https://www.shavershop.com.au/stores/NSW/Bondi-Junction,Mo-We 09:30-18:00; Th 09:30-21:00; Fr 09:30-18:00; Sa 09:00-18:00; Su 10:00-18:00,Shaver Shop,Q119443589
 2494354,sheike_au,Bondi Junction,,Bondi Junction,NSW,,AU,+61 2 9389 6475,,Mo-We 09:30-18:00; Th 09:30-21:00; Fr 09:30-19:00; Sa 09:30-18:00; Su 10:00-18:00,SHEIKE,Q117747877
@@ -65,7 +69,9 @@ https://stores.sunglasshut.com/au/nsw/bondi-junction/500-oxford-street-westfield
 https://stores.superdry.com/#24979612,superdry,Superdry  Bondi,,Bondi Junction,NSW,,AU,+61 2 9389 9741,https://stores.superdry.com/au/bondi-junction/shop-5051-westfield-bondi-junction-500-oxford-st-bondi-junction,Mo-We 09:00-17:30; Th 09:00-18:00; Fr 09:00-21:00; Sa-Su 09:00-17:00,Superdry,Q1684445
 FARC,telstra_au,Bondi Junction,,Bondi Junction,NSW,,AU,+61 1800 723 917,,Mo-We 09:30-17:30; Th 09:30-18:45; Fr-Sa 09:30-17:30; Su 10:00-16:45,Telstra,Q721162
 1540,terry_white_chemmart_au,TerryWhite Chemmart Bondi,,Bondi Junction,NSW,,AU,+61 2 9389 6560,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-bondi,Mo-We 09:00-19:00; Th 09:00-21:00; Fr-Sa 09:00-19:00; Su 10:00-18:00,Terry White Chemmart,Q24089773
+11968420053015,thebodyshop,Bondi,,Bondi Junction,New South Wales,,AU,,https://www.thebodyshop.com/en-au/store-details/bondi/8941,,The Body Shop,Q837851
 4136,the_north_face_au_nz,Bondi Junction,,Bondi Junction,NSW,,AU,+61 2 9387 3195,,Mo-We 09:30-18:00; Th 09:30-19:00; Fr-Sa 09:30-18:00; Su 10:00-18:00,The North Face,Q152784
+76,tommy_hilfiger_au_nz,Bondi Junction,"Shop 4005/6, 500 Oxford Street, Bondi Junction, NSW, 2022",Waverley,New South Wales,,AU,+61 2 8336 6329,https://au.tommy.com/store/bondi-junction,Mo 10:00-18:00; Tu-Th 09:30-18:00; Fr 09:30-21:00; Sa 09:30-19:00; Su 09:30-18:00,Tommy Hilfiger,Q634881
 50d42ac8-16e5-40df-ba6d-6ea027723b99,travelex,"Westfield Shopping Centre, Bondi Junction","Kiosk 03A Westfield Bondi Junction  500 Oxford St, Bondi Junction, 2022",Bondi Junction,NSW,,AU,+61 2 9389 5301,bondi-junction/0245,,Travelex,Q2337964
 ,visa,,,BONDI JUNCTION,NSW,,AU,,,,,
 ,visa,,,BONDI JUNCTION,NSW,,AU,,,,,
@@ -74,6 +80,7 @@ FARC,telstra_au,Bondi Junction,,Bondi Junction,NSW,,AU,+61 1800 723 917,,Mo-We 0
 ,visa,,,BONDI JUNCTION,NSW,,AU,,,,,
 ,visa,,,BONDI JUNCTION,NSW,,AU,,,,,
 ,visa,,,BONDI JUNCTION,NSW,,AU,,,,,
+,visa,,,BONDI JUNCTION,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,BONDI JUNCTION,NSW,,AU,,,,,
 ,visa,,,BONDI JUNCTION,NSW,,AU,,,,,
 ,visa,,,BONDI JUNCTION,NSW,,AU,,,,,

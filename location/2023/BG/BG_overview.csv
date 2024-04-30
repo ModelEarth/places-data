@@ -6,21 +6,20 @@ UNKNOWN,accor,unknown,6
 UNKNOWN,adidas,София,1
 02,adidas,Бургас,1
 UNKNOWN,alamo,Sofia,1
-VELIKOTURNOVO,audi,Veliko Tarnovo,1
-BURGAS,audi,Burgas,1
-STARAZAGORA,audi,Stara Zagora,1
-RUSE,audi,Russe,1
-PLEVEN,audi,Pleven,1
-SOFIYA,audi,Sofia,1
-SOFIACAPITAL,audi,Sofia,1
-VARNA,audi,Varna,1
-PLOVDIV,audi,Plovdiv,1
-VARNA,avis,Varna,2
+04,audi,Veliko Tarnovo,1
+02,audi,Burgas,1
+24,audi,Stara Zagora,1
+18,audi,Russe,1
+15,audi,Pleven,1
+22,audi,Sofia,2
+03,audi,Varna,1
+16,audi,Plovdiv,1
+03,avis,Varna,2
 AHELOY,avis,Aheloy,1
-SOFIA,avis,Sofia,2
+22,avis,Sofia,2
 ARRIVALHALL,avis,Sofia,1
 MAZDASHOWROOM,avis,Sofia,1
-BOURGAS,avis,Bourgas,1
+02,avis,Bourgas,1
 СОФИЯ,billa,София,55
 ЯМБОЛ,billa,Ямбол,1
 ВАРНА,billa,Варна,13
@@ -3209,245 +3208,245 @@ UNKNOWN,dsk_bank_bg,"Елените, обл. Бургас",1
 UNKNOWN,dsk_bank_bg,"Св. Св. Константин и Елена, обл. Варна",1
 UNKNOWN,dsk_bank_bg,"Равда, обл. Бургас",1
 UNKNOWN,dsk_bank_bg,"Приморско, обл. Бургас",1
-BLAGOEVGRAD,easypay,Obshtina Khadzhidimovo,7
-LOVECH,easypay,Obshtina Ugurchin,8
-BURGAS,easypay,unknown,4
-BURGAS,easypay,Obshtina Tsarevo,3
-VARNA,easypay,Obshtina Aksakovo,21
-SOFIYA,easypay,Obshtina Slivnitsa,3
-PAZARDZHIK,easypay,Obshtina Pazardzhik,69
-VELIKOTURNOVO,easypay,Obshtina Svishtov,17
-PLOVDIV,easypay,Obshtina Karlovo,32
-LOVECH,easypay,unknown,4
-SILISTRA,easypay,Obshtina Alfatar,2
-VRATSA,easypay,Obshtina Borovan,8
-TURGOVISHTE,easypay,Obshtina Antonovo,2
-LOVECH,easypay,Obshtina Apriltsi,5
-PLOVDIV,easypay,unknown,11
-KURDZHALI,easypay,unknown,1
-PLOVDIV,easypay,Obshtina Asenovgrad,37
-MONTANA,easypay,Obshtina Medkovets,3
-VARNA,easypay,Obshtina Beloslav,7
-SILISTRA,easypay,Obshtina Silistra,19
-BURGAS,easypay,Obshtina Aytos,8
-BLAGOEVGRAD,easypay,Obshtina Yakoruda,6
-BLAGOEVGRAD,easypay,Obshtina Razlog,12
-LOVECH,easypay,Obshtina Lovech,22
-DOBRICH,easypay,Obshtina Balchik,8
-PLEVEN,easypay,Obshtina Levski,12
-VARNA,easypay,unknown,2
-BURGAS,easypay,Obshtina Kameno,8
-LOVECH,easypay,Obshtina Teteven,9
-SOFIYA,easypay,Obshtina Kostinbrod,16
-RUSE,easypay,Obshtina Borovo,5
-SMOLYAN,easypay,Obshtina Banite,1
-SOFIYA,easypay,Obshtina Bozhurishte,41
-BLAGOEVGRAD,easypay,Obshtina Bansko,16
-VRATSA,easypay,Obshtina Byala Slatina,11
-SMOLYAN,easypay,Obshtina Dospat,5
-MONTANA,easypay,Obshtina Berkovitsa,7
-RUSE,easypay,Obshtina Ivanovo,4
-BURGAS,easypay,Obshtina Pomorie,10
-PAZARDZHIK,easypay,Obshtina Panagyurishte,16
-PAZARDZHIK,easypay,Obshtina Batak,2
-PERNIK,easypay,Obshtina Pernik,57
-RUSE,easypay,Obshtina Dve Mogili,5
-VARNA,easypay,Obshtina Varna,140
-PLOVDIV,easypay,Obshtina Plovdiv,195
-PLEVEN,easypay,Obshtina Belene,4
-LOVECH,easypay,Obshtina Troyan,20
-BLAGOEVGRAD,easypay,Obshtina Belitsa,9
-VIDIN,easypay,Obshtina Belogradchik,6
-VARNA,easypay,Obshtina Vetrino,3
-RAZGRAD,easypay,Obshtina Kubrat,10
-PLOVDIV,easypay,Obshtina Suedinenie,6
-PAZARDZHIK,easypay,Obshtina Belovo,2
-PLOVDIV,easypay,Obshtina Rakovski,12
-PLOVDIV,easypay,Obshtina Sadovo,20
-KURDZHALI,easypay,Obshtina Dzhebel,13
-SOFIACAPITAL,easypay,Stolichna Obshtina,490
-KYUSTENDIL,easypay,Obshtina Dupnitsa,29
-PLEVEN,easypay,Obshtina Dolna Mitropoliya,12
-BLAGOEVGRAD,easypay,Obshtina Blagoevgrad,44
-BLAGOEVGRAD,easypay,Obshtina Sandanski,25
-VARNA,easypay,Obshtina Provadiya,8
-YAMBOL,easypay,Obshtina Straldzha,6
-KYUSTENDIL,easypay,Obshtina Boboshevo,1
-KYUSTENDIL,easypay,Obshtina Bobovdol,3
-BLAGOEVGRAD,easypay,Obshtina Satovcha,13
-STARAZAGORA,easypay,Obshtina Stara Zagora,71
-YAMBOL,easypay,Obshtina Bolyarovo,1
-SMOLYAN,easypay,Obshtina Borino,2
-SOFIYA,easypay,Obshtina Samokov,17
-BLAGOEVGRAD,easypay,Obshtina Gotse Delchev,21
-SOFIYA,easypay,Obshtina Botevgrad,15
-SLIVEN,easypay,Obshtina Sliven,51
-MONTANA,easypay,Obshtina Boychinovtsi,3
-PLOVDIV,easypay,Obshtina Perushtitsa,5
-SILISTRA,easypay,Obshtina Dulovo,16
-SHUMEN,easypay,Obshtina Kaolinovo,7
-PAZARDZHIK,easypay,Obshtina Bratsigovo,3
-PLOVDIV,easypay,Obshtina Brezovo,4
-VIDIN,easypay,unknown,1
-PLEVEN,easypay,Obshtina Cherven Bryag,19
-PLEVEN,easypay,Obshtina Gulyantsi,7
-VIDIN,easypay,Obshtina Ruzhintsi,3
-RAZGRAD,easypay,Obshtina Zavet,7
-BLAGOEVGRAD,easypay,Obshtina Kresna,4
-PERNIK,easypay,Obshtina Breznik,2
-MONTANA,easypay,Obshtina Brusartsi,4
-VELIKOTURNOVO,easypay,Obshtina Strazhitsa,5
-PLEVEN,easypay,Obshtina Pleven,67
-KYUSTENDIL,easypay,Obshtina Kocherinovo,3
-BURGAS,easypay,Obshtina Burgas,82
-VRATSA,easypay,Obshtina Khayredin,4
-STARAZAGORA,easypay,Obshtina Kazanluk,39
-VARNA,easypay,Obshtina Byala,3
-RUSE,easypay,Obshtina Tsenovo,6
-VELIKOTURNOVO,easypay,Obshtina Pavlikeni,10
-SOFIYA,easypay,Obshtina Chavdar,2
-SOFIYA,easypay,Obshtina Chelopech,1
-SMOLYAN,easypay,Obshtina Chepelare,3
-BLAGOEVGRAD,easypay,Obshtina Simitli,9
-BURGAS,easypay,Obshtina Sozopol,5
-KURDZHALI,easypay,Obshtina Chernoochene,5
-RUSE,easypay,Obshtina Ruse,63
-MONTANA,easypay,Obshtina Chiprovtsi,1
-VRATSA,easypay,Obshtina Krivodol,6
-STARAZAGORA,easypay,Obshtina Chirpan,16
-BURGAS,easypay,Obshtina Sungurlare,3
-BLAGOEVGRAD,easypay,Obshtina Gurmen,9
-VARNA,easypay,Obshtina Dolni Chiflik,6
-PLOVDIV,easypay,Obshtina Kaloyanovo,10
-VARNA,easypay,Obshtina Dulgopol,4
-BURGAS,easypay,Obshtina Ruen,6
-VELIKOTURNOVO,easypay,Obshtina Veliko Turnovo,38
-BURGAS,easypay,Obshtina Sredets,3
-LOVECH,easypay,Obshtina Lukovit,6
-SMOLYAN,easypay,Obshtina Devin,4
-VARNA,easypay,Obshtina Devnya,3
-VELIKOTURNOVO,easypay,Obshtina Sukhindol,3
-KHASKOVO,easypay,Obshtina Dimitrovgrad,22
-VIDIN,easypay,Obshtina Dimovo,1
-PAZARDZHIK,easypay,Obshtina Lesichevo,5
-DOBRICH,easypay,Obshtina Dobrich,40
-SMOLYAN,easypay,Obshtina Zlatograd,5
-SOFIYA,easypay,Obshtina Dolna Banya,5
-BLAGOEVGRAD,easypay,Obshtina Strumyani,3
-VELIKOTURNOVO,easypay,Obshtina Lyaskovets,7
-PLEVEN,easypay,Obshtina Dolni Dubnik,9
-PLEVEN,easypay,unknown,3
-SOFIYA,easypay,Obshtina Elin Pelin,22
-SOFIYA,easypay,Obshtina Mirkovo,3
-PAZARDZHIK,easypay,Obshtina Rakitovo,7
-PLEVEN,easypay,Obshtina Pordim,8
-VELIKOTURNOVO,easypay,Obshtina Gorna Oryakhovitsa,20
-PAZARDZHIK,easypay,Obshtina Velingrad,12
-SOFIYA,easypay,Obshtina Dragoman,3
-SOFIYA,easypay,Obshtina Godech,2
-GABROVO,easypay,Obshtina Dryanovo,5
-VIDIN,easypay,Obshtina Vidin,34
-GABROVO,easypay,Obshtina Sevlievo,23
-RAZGRAD,easypay,Obshtina Razgrad,25
-VELIKOTURNOVO,easypay,Obshtina Zlataritsa,2
-LOVECH,easypay,Obshtina Yablanitsa,7
-VELIKOTURNOVO,easypay,unknown,3
-YAMBOL,easypay,Obshtina Elkhovo,8
-SMOLYAN,easypay,Obshtina Madan,4
-SOFIYA,easypay,Obshtina Etropole,6
-RAZGRAD,easypay,Obshtina Tsar Kaloyan,5
-KURDZHALI,easypay,Obshtina Kurdzhali,34
-STARAZAGORA,easypay,Obshtina Pavel Banya,6
-GABROVO,easypay,Obshtina Gabrovo,22
-STARAZAGORA,easypay,unknown,4
-SHUMEN,easypay,Obshtina Khitrino,2
-SOFIYA,easypay,Obshtina Svoge,10
-BLAGOEVGRAD,easypay,Obshtina Petrich,31
-DOBRICH,easypay,unknown,3
-GABROVO,easypay,Obshtina Tryavna,7
-SILISTRA,easypay,Obshtina Glavinitsa,5
-RUSE,easypay,Obshtina Vetovo,12
-VRATSA,easypay,Obshtina Miziya,6
-RAZGRAD,easypay,Obshtina Isperikh,13
-RUSE,easypay,Obshtina Slivo Pole,6
-PLOVDIV,easypay,Obshtina Khisarya,9
-SOFIYA,easypay,Obshtina Gorna Malina,4
-SLIVEN,easypay,Obshtina Kotel,3
-VIDIN,easypay,Obshtina Gramada,1
-YAMBOL,easypay,Obshtina Yambol,39
-STARAZAGORA,easypay,Obshtina Radnevo,14
-KHASKOVO,easypay,Obshtina Kharmanli,10
-KHASKOVO,easypay,Obshtina Khaskovo,50
-SOFIYA,easypay,Obshtina Ikhtiman,6
-SILISTRA,easypay,Obshtina Sitovo,4
-PLOVDIV,easypay,Obshtina Krichim,6
-SHUMEN,easypay,Obshtina Smyadovo,9
-KHASKOVO,easypay,Obshtina Ivaylovgrad,2
-PERNIK,easypay,Obshtina Radomir,8
-PERNIK,easypay,Obshtina Zemen,2
-PAZARDZHIK,easypay,Obshtina Septemvri,9
-BURGAS,easypay,Obshtina Karnobat,8
-SHUMEN,easypay,Obshtina Kaspichan,9
-TURGOVISHTE,easypay,Obshtina Opaka,3
-DOBRICH,easypay,Obshtina Kavarna,6
-BURGAS,easypay,Obshtina Primorsko,7
-PLEVEN,easypay,Obshtina Knezha,7
-MONTANA,easypay,Obshtina Yakimovo,4
-KYUSTENDIL,easypay,Obshtina Kyustendil,26
-SOFIYA,easypay,Obshtina Koprivshtitsa,2
-SLIVEN,easypay,Obshtina Nova Zagora,13
-BURGAS,easypay,Obshtina Nesebur,25
-VRATSA,easypay,Obshtina Kozloduy,9
-TURGOVISHTE,easypay,Obshtina Omurtag,6
-PAZARDZHIK,easypay,Obshtina Strelcha,7
-KYUSTENDIL,easypay,unknown,4
-KURDZHALI,easypay,Obshtina Krumovgrad,3
-VIDIN,easypay,Obshtina Kula,2
-PLOVDIV,easypay,Obshtina Luki,2
-MONTANA,easypay,Obshtina Lom,12
-TURGOVISHTE,easypay,Obshtina Popovo,11
-RAZGRAD,easypay,Obshtina Loznitsa,2
-KHASKOVO,easypay,Obshtina Lyubimets,4
-STARAZAGORA,easypay,Obshtina Muglizh,4
-BURGAS,easypay,Obshtina Malko Turnovo,1
-VELIKOTURNOVO,easypay,Obshtina Polski Trumbesh,7
-VRATSA,easypay,Obshtina Mezdra,11
-KHASKOVO,easypay,Obshtina Mineralni Bani,1
-SMOLYAN,easypay,Obshtina Smolyan,23
-KHASKOVO,easypay,Obshtina Svilengrad,12
-MONTANA,easypay,Obshtina Montana,27
-VRATSA,easypay,Obshtina Vratsa,31
-PLEVEN,easypay,Obshtina Nikopol,2
-STARAZAGORA,easypay,Obshtina Nikolaevo,5
-SMOLYAN,easypay,Obshtina Nedelino,2
-SHUMEN,easypay,Obshtina Novi Pazar,5
-VIDIN,easypay,Obshtina Novo Selo,3
-KHASKOVO,easypay,Obshtina Topolovgrad,3
-DOBRICH,easypay,Obshtina Tervel,5
-VRATSA,easypay,Obshtina Oryakhovo,4
-PAZARDZHIK,easypay,Obshtina Peshtera,12
-SOFIYA,easypay,Obshtina Pirdop,3
-SOFIYA,easypay,Obshtina Pravets,3
-TURGOVISHTE,easypay,Obshtina Turgovishte,19
-KYUSTENDIL,easypay,Obshtina Rila,2
-VRATSA,easypay,Obshtina Roman,1
-SMOLYAN,easypay,unknown,2
-RAZGRAD,easypay,Obshtina Samuil,3
-MONTANA,easypay,Obshtina Vulchedrum,5
-DOBRICH,easypay,Obshtina Shabla,1
-SLIVEN,easypay,Obshtina Tvurditsa,3
-SHUMEN,easypay,Obshtina Shumen,38
-SILISTRA,easypay,Obshtina Tutrakan,8
-KHASKOVO,easypay,Obshtina Madzharovo,1
-SILISTRA,easypay,Obshtina Kaynardzha,1
-KHASKOVO,easypay,Obshtina Simeonovgrad,3
-VARNA,easypay,Obshtina Suvorovo,2
-PERNIK,easypay,Obshtina Trun,2
-SOFIYA,easypay,Obshtina Zlatitsa,4
-SHUMEN,easypay,Obshtina Vurbitsa,3
-MONTANA,easypay,Obshtina Vurshets,5
-SHUMEN,easypay,Obshtina Veliki Preslav,6
-SHUMEN,easypay,Obshtina Venets,1
+01,easypay,Obshtina Khadzhidimovo,7
+11,easypay,Obshtina Ugurchin,8
+02,easypay,unknown,4
+02,easypay,Obshtina Tsarevo,3
+03,easypay,Obshtina Aksakovo,21
+22,easypay,Obshtina Slivnitsa,3
+13,easypay,Obshtina Pazardzhik,69
+04,easypay,Obshtina Svishtov,17
+16,easypay,Obshtina Karlovo,32
+11,easypay,unknown,4
+19,easypay,Obshtina Alfatar,2
+06,easypay,Obshtina Borovan,8
+25,easypay,Obshtina Antonovo,2
+11,easypay,Obshtina Apriltsi,5
+16,easypay,unknown,11
+09,easypay,unknown,1
+16,easypay,Obshtina Asenovgrad,37
+12,easypay,Obshtina Medkovets,3
+03,easypay,Obshtina Beloslav,7
+19,easypay,Obshtina Silistra,19
+02,easypay,Obshtina Aytos,8
+01,easypay,Obshtina Yakoruda,6
+01,easypay,Obshtina Razlog,12
+11,easypay,Obshtina Lovech,22
+08,easypay,Obshtina Balchik,8
+15,easypay,Obshtina Levski,12
+03,easypay,unknown,2
+02,easypay,Obshtina Kameno,8
+11,easypay,Obshtina Teteven,9
+22,easypay,Obshtina Kostinbrod,16
+18,easypay,Obshtina Borovo,5
+21,easypay,Obshtina Banite,1
+22,easypay,Obshtina Bozhurishte,41
+01,easypay,Obshtina Bansko,16
+06,easypay,Obshtina Byala Slatina,11
+21,easypay,Obshtina Dospat,5
+12,easypay,Obshtina Berkovitsa,7
+18,easypay,Obshtina Ivanovo,4
+02,easypay,Obshtina Pomorie,10
+13,easypay,Obshtina Panagyurishte,16
+13,easypay,Obshtina Batak,2
+14,easypay,Obshtina Pernik,57
+18,easypay,Obshtina Dve Mogili,5
+03,easypay,Obshtina Varna,140
+16,easypay,Obshtina Plovdiv,195
+15,easypay,Obshtina Belene,4
+11,easypay,Obshtina Troyan,20
+01,easypay,Obshtina Belitsa,9
+05,easypay,Obshtina Belogradchik,6
+03,easypay,Obshtina Vetrino,3
+17,easypay,Obshtina Kubrat,10
+16,easypay,Obshtina Suedinenie,6
+13,easypay,Obshtina Belovo,2
+16,easypay,Obshtina Rakovski,12
+16,easypay,Obshtina Sadovo,20
+09,easypay,Obshtina Dzhebel,13
+22,easypay,Stolichna Obshtina,490
+10,easypay,Obshtina Dupnitsa,29
+15,easypay,Obshtina Dolna Mitropoliya,12
+01,easypay,Obshtina Blagoevgrad,44
+01,easypay,Obshtina Sandanski,25
+03,easypay,Obshtina Provadiya,8
+28,easypay,Obshtina Straldzha,6
+10,easypay,Obshtina Boboshevo,1
+10,easypay,Obshtina Bobovdol,3
+01,easypay,Obshtina Satovcha,13
+24,easypay,Obshtina Stara Zagora,71
+28,easypay,Obshtina Bolyarovo,1
+21,easypay,Obshtina Borino,2
+22,easypay,Obshtina Samokov,17
+01,easypay,Obshtina Gotse Delchev,21
+22,easypay,Obshtina Botevgrad,15
+20,easypay,Obshtina Sliven,51
+12,easypay,Obshtina Boychinovtsi,3
+16,easypay,Obshtina Perushtitsa,5
+19,easypay,Obshtina Dulovo,16
+27,easypay,Obshtina Kaolinovo,7
+13,easypay,Obshtina Bratsigovo,3
+16,easypay,Obshtina Brezovo,4
+05,easypay,unknown,1
+15,easypay,Obshtina Cherven Bryag,19
+15,easypay,Obshtina Gulyantsi,7
+05,easypay,Obshtina Ruzhintsi,3
+17,easypay,Obshtina Zavet,7
+01,easypay,Obshtina Kresna,4
+14,easypay,Obshtina Breznik,2
+12,easypay,Obshtina Brusartsi,4
+04,easypay,Obshtina Strazhitsa,5
+15,easypay,Obshtina Pleven,67
+10,easypay,Obshtina Kocherinovo,3
+02,easypay,Obshtina Burgas,82
+06,easypay,Obshtina Khayredin,4
+24,easypay,Obshtina Kazanluk,39
+03,easypay,Obshtina Byala,3
+18,easypay,Obshtina Tsenovo,6
+04,easypay,Obshtina Pavlikeni,10
+22,easypay,Obshtina Chavdar,2
+22,easypay,Obshtina Chelopech,1
+21,easypay,Obshtina Chepelare,3
+01,easypay,Obshtina Simitli,9
+02,easypay,Obshtina Sozopol,5
+09,easypay,Obshtina Chernoochene,5
+18,easypay,Obshtina Ruse,63
+12,easypay,Obshtina Chiprovtsi,1
+06,easypay,Obshtina Krivodol,6
+24,easypay,Obshtina Chirpan,16
+02,easypay,Obshtina Sungurlare,3
+01,easypay,Obshtina Gurmen,9
+03,easypay,Obshtina Dolni Chiflik,6
+16,easypay,Obshtina Kaloyanovo,10
+03,easypay,Obshtina Dulgopol,4
+02,easypay,Obshtina Ruen,6
+04,easypay,Obshtina Veliko Turnovo,38
+02,easypay,Obshtina Sredets,3
+11,easypay,Obshtina Lukovit,6
+21,easypay,Obshtina Devin,4
+03,easypay,Obshtina Devnya,3
+04,easypay,Obshtina Sukhindol,3
+26,easypay,Obshtina Dimitrovgrad,22
+05,easypay,Obshtina Dimovo,1
+13,easypay,Obshtina Lesichevo,5
+08,easypay,Obshtina Dobrich,40
+21,easypay,Obshtina Zlatograd,5
+22,easypay,Obshtina Dolna Banya,5
+01,easypay,Obshtina Strumyani,3
+04,easypay,Obshtina Lyaskovets,7
+15,easypay,Obshtina Dolni Dubnik,9
+15,easypay,unknown,3
+22,easypay,Obshtina Elin Pelin,22
+22,easypay,Obshtina Mirkovo,3
+13,easypay,Obshtina Rakitovo,7
+15,easypay,Obshtina Pordim,8
+04,easypay,Obshtina Gorna Oryakhovitsa,20
+13,easypay,Obshtina Velingrad,12
+22,easypay,Obshtina Dragoman,3
+22,easypay,Obshtina Godech,2
+07,easypay,Obshtina Dryanovo,5
+05,easypay,Obshtina Vidin,34
+07,easypay,Obshtina Sevlievo,23
+17,easypay,Obshtina Razgrad,25
+04,easypay,Obshtina Zlataritsa,2
+11,easypay,Obshtina Yablanitsa,7
+04,easypay,unknown,3
+28,easypay,Obshtina Elkhovo,8
+21,easypay,Obshtina Madan,4
+22,easypay,Obshtina Etropole,6
+17,easypay,Obshtina Tsar Kaloyan,5
+09,easypay,Obshtina Kurdzhali,34
+24,easypay,Obshtina Pavel Banya,6
+07,easypay,Obshtina Gabrovo,22
+24,easypay,unknown,4
+27,easypay,Obshtina Khitrino,2
+22,easypay,Obshtina Svoge,10
+01,easypay,Obshtina Petrich,31
+08,easypay,unknown,3
+07,easypay,Obshtina Tryavna,7
+19,easypay,Obshtina Glavinitsa,5
+18,easypay,Obshtina Vetovo,12
+06,easypay,Obshtina Miziya,6
+17,easypay,Obshtina Isperikh,13
+18,easypay,Obshtina Slivo Pole,6
+16,easypay,Obshtina Khisarya,9
+22,easypay,Obshtina Gorna Malina,4
+20,easypay,Obshtina Kotel,3
+05,easypay,Obshtina Gramada,1
+28,easypay,Obshtina Yambol,39
+24,easypay,Obshtina Radnevo,14
+26,easypay,Obshtina Kharmanli,10
+26,easypay,Obshtina Khaskovo,50
+22,easypay,Obshtina Ikhtiman,6
+19,easypay,Obshtina Sitovo,4
+16,easypay,Obshtina Krichim,6
+27,easypay,Obshtina Smyadovo,9
+26,easypay,Obshtina Ivaylovgrad,2
+14,easypay,Obshtina Radomir,8
+14,easypay,Obshtina Zemen,2
+13,easypay,Obshtina Septemvri,9
+02,easypay,Obshtina Karnobat,8
+27,easypay,Obshtina Kaspichan,9
+25,easypay,Obshtina Opaka,3
+08,easypay,Obshtina Kavarna,6
+02,easypay,Obshtina Primorsko,7
+15,easypay,Obshtina Knezha,7
+12,easypay,Obshtina Yakimovo,4
+10,easypay,Obshtina Kyustendil,26
+22,easypay,Obshtina Koprivshtitsa,2
+20,easypay,Obshtina Nova Zagora,13
+02,easypay,Obshtina Nesebur,25
+06,easypay,Obshtina Kozloduy,9
+25,easypay,Obshtina Omurtag,6
+13,easypay,Obshtina Strelcha,7
+10,easypay,unknown,4
+09,easypay,Obshtina Krumovgrad,3
+05,easypay,Obshtina Kula,2
+16,easypay,Obshtina Luki,2
+12,easypay,Obshtina Lom,12
+25,easypay,Obshtina Popovo,11
+17,easypay,Obshtina Loznitsa,2
+26,easypay,Obshtina Lyubimets,4
+24,easypay,Obshtina Muglizh,4
+02,easypay,Obshtina Malko Turnovo,1
+04,easypay,Obshtina Polski Trumbesh,7
+06,easypay,Obshtina Mezdra,11
+26,easypay,Obshtina Mineralni Bani,1
+21,easypay,Obshtina Smolyan,23
+26,easypay,Obshtina Svilengrad,12
+12,easypay,Obshtina Montana,27
+06,easypay,Obshtina Vratsa,31
+15,easypay,Obshtina Nikopol,2
+24,easypay,Obshtina Nikolaevo,5
+21,easypay,Obshtina Nedelino,2
+27,easypay,Obshtina Novi Pazar,5
+05,easypay,Obshtina Novo Selo,3
+26,easypay,Obshtina Topolovgrad,3
+08,easypay,Obshtina Tervel,5
+06,easypay,Obshtina Oryakhovo,4
+13,easypay,Obshtina Peshtera,12
+22,easypay,Obshtina Pirdop,3
+22,easypay,Obshtina Pravets,3
+25,easypay,Obshtina Turgovishte,19
+10,easypay,Obshtina Rila,2
+06,easypay,Obshtina Roman,1
+21,easypay,unknown,2
+17,easypay,Obshtina Samuil,3
+12,easypay,Obshtina Vulchedrum,5
+08,easypay,Obshtina Shabla,1
+20,easypay,Obshtina Tvurditsa,3
+27,easypay,Obshtina Shumen,38
+19,easypay,Obshtina Tutrakan,8
+26,easypay,Obshtina Madzharovo,1
+19,easypay,Obshtina Kaynardzha,1
+26,easypay,Obshtina Simeonovgrad,3
+03,easypay,Obshtina Suvorovo,2
+14,easypay,Obshtina Trun,2
+22,easypay,Obshtina Zlatitsa,4
+27,easypay,Obshtina Vurbitsa,3
+12,easypay,Obshtina Vurshets,5
+27,easypay,Obshtina Veliki Preslav,6
+27,easypay,Obshtina Venets,1
 UNKNOWN,ecco,Sofia,2
 UNKNOWN,enterprise,Sofia,2
 UNKNOWN,enterprise,Bourgas,1
@@ -3474,8 +3473,8 @@ UNKNOWN,hm,Sliven,1
 08,hugo_boss,Sofia,3
 08,hugo_boss,SOFIA,1
 09,hugo_boss,Varna,2
-VARNA,ich_tanke_strom,Obshtina Varna,1
-DOBRICH,ich_tanke_strom,Obshtina Dobrich,1
+03,ich_tanke_strom,Obshtina Varna,1
+08,ich_tanke_strom,Obshtina Dobrich,1
 БЛАГОЕВГРАД,i_and_g_brokers,гр. Благоевград,2
 БЛАГОЕВГРАД,i_and_g_brokers,гр. Разлог,1
 БЛАГОЕВГРАД,i_and_g_brokers,гр. Сандански,1
@@ -3749,124 +3748,123 @@ UNKNOWN,lidl_bg,Ботевград,1
 UNKNOWN,lidl_bg,Поморие,1
 UNKNOWN,lidl_bg,Балчик,1
 UNKNOWN,lilly_bg,unknown,115
-PLEVEN,lukoil,Гоце Делчев,1
-BURGAS,lukoil,Бургас,9
-BLAGOEVGRAD,lukoil,Благоевград,3
-SLIVEN,lukoil,Obshtina Nova Zagora,1
-LOVECH,lukoil,Троян,1
-SHUMEN,lukoil,Obshtina Venets,1
-BLAGOEVGRAD,lukoil,Гоце Делчев,2
-PLOVDIV,lukoil,Асеновград,3
-SOFIACAPITAL,lukoil,София,15
-PAZARDZHIK,lukoil,Пазарджик,4
-PAZARDZHIK,lukoil,Obshtina Pazardzhik,1
-PLOVDIV,lukoil,Obshtina Asenovgrad,1
-BLAGOEVGRAD,lukoil,Obshtina Petrich,1
-YAMBOL,lukoil,Obshtina Straldzha,2
-SOFIYA,lukoil,Ихтиман,2
-VELIKOTURNOVO,lukoil,Obshtina Lyaskovets,1
-KYUSTENDIL,lukoil,Кюстендил,3
-PLOVDIV,lukoil,Пловдив,14
-GABROVO,lukoil,Дряново,1
-BURGAS,lukoil,Обзор,1
-SOFIYA,lukoil,Ботевград,3
-VARNA,lukoil,Obshtina Varna,1
-SHUMEN,lukoil,Шумен,2
-GABROVO,lukoil,Севлиево,2
-SLIVEN,lukoil,Твърдица,1
-VARNA,lukoil,Варна,7
-SOFIYA,lukoil,Obshtina Bozhurishte,1
-SOFIYA,lukoil,София,5
-VRATSA,lukoil,Мездра,1
-BLAGOEVGRAD,lukoil,Банско,1
-VIDIN,lukoil,Видин,2
-KYUSTENDIL,lukoil,Благоевград,1
-STARAZAGORA,lukoil,Стара Загора,2
-GABROVO,lukoil,Габрово,2
-RUSE,lukoil,Бяла,1
-VRATSA,lukoil,Враца,3
-PLOVDIV,lukoil,Сопот,1
-GABROVO,lukoil,Велико Търново,1
-STARAZAGORA,lukoil,Раднево,1
-DOBRICH,lukoil,Добрич,3
-BLAGOEVGRAD,lukoil,Obshtina Sandanski,1
-RUSE,lukoil,Ямбол,1
-SOFIYA,lukoil,Правец,1
-BURGAS,lukoil,Карнобат,2
-BLAGOEVGRAD,lukoil,Obshtina Satovcha,1
-BLAGOEVGRAD,lukoil,Obshtina Gotse Delchev,1
-SMOLYAN,lukoil,Чепеларе,1
-BURGAS,lukoil,Айтос,1
-SOFIYA,lukoil,Самоков,2
-MONTANA,lukoil,Монтана,2
-VRATSA,lukoil,Козлoдуй,1
-SOFIYA,lukoil,Костенец,1
-BLAGOEVGRAD,lukoil,Якоруда,1
-PLEVEN,lukoil,Плевен,3
-TURGOVISHTE,lukoil,Търговище,2
-VELIKOTURNOVO,lukoil,Горна Оряховица,1
-KYUSTENDIL,lukoil,Дупница,2
-LOVECH,lukoil,Ловеч,1
-SOFIYA,lukoil,Елин Пелин,1
-SOFIYA,lukoil,Пирдоп,1
-RAZGRAD,lukoil,Исперих,1
-BLAGOEVGRAD,lukoil,Разлог,2
-VELIKOTURNOVO,lukoil,Павликени,1
-PLOVDIV,lukoil,Карлово,1
-VARNA,lukoil,Девня,1
-VELIKOTURNOVO,lukoil,Велико Търново,2
-LOVECH,lukoil,Obshtina Yablanitsa,1
-VRATSA,lukoil,Бяла Слатина,1
-PERNIK,lukoil,Перник,2
-MONTANA,lukoil,Лом,2
-SLIVEN,lukoil,Сливен,5
-PLEVEN,lukoil,Левски,1
-SOFIYA,lukoil,Своге,1
-SOFIYA,lukoil,Костинброд,2
-BLAGOEVGRAD,lukoil,Петрич,2
-STARAZAGORA,lukoil,Първомай,1
-LOVECH,lukoil,Тетевен,1
-BLAGOEVGRAD,lukoil,Сандански,2
-PAZARDZHIK,lukoil,Пещера,1
-PERNIK,lukoil,Брезник,1
-RUSE,lukoil,Русе,4
-PERNIK,lukoil,Радомир,1
-PAZARDZHIK,lukoil,Велинград,1
-STARAZAGORA,lukoil,Чирпан,1
-SOFIACAPITAL,lukoil,Stolichna Obshtina,1
-KHASKOVO,lukoil,Харманли,1
-PLEVEN,lukoil,Белене,1
-KHASKOVO,lukoil,Хасково,2
-KURDZHALI,lukoil,Кърджали,2
-SOFIACAPITAL,lukoil,Нови Искър,1
-KURDZHALI,lukoil,Obshtina Chernoochene,1
-BURGAS,lukoil,Черноморец,1
-BURGAS,lukoil,Каблешково,1
-RAZGRAD,lukoil,Разград,2
-BURGAS,lukoil,Ахелой,1
-LOVECH,lukoil,Obshtina Teteven,1
-PAZARDZHIK,lukoil,Панагюрище,1
-YAMBOL,lukoil,Ямбол,1
-STARAZAGORA,lukoil,Казанлък,2
-PLOVDIV,lukoil,Садово,1
-PERNIK,lukoil,Obshtina Pernik,1
-SLIVEN,lukoil,Нова Загора,2
-BURGAS,lukoil,Obshtina Sozopol,1
-BURGAS,lukoil,Приморско,1
-SILISTRA,lukoil,Силистра,1
-BLAGOEVGRAD,lukoil,Белица,1
-DOBRICH,lukoil,Генерал Тошево,1
-VELIKOTURNOVO,lukoil,Лясковец,1
-SMOLYAN,lukoil,Смолян,1
-BURGAS,lukoil,Царево,1
-VIDIN,lukoil,Obshtina Ruzhintsi,1
-SOFIYA,lukoil,АМ Хемус- Разлив,1
-BURGAS,lukoil,Дебелт,1
-PLOVDIV,lukoil,unknown,1
-VRATSA,lukoil,Оряхово,1
-BURGAS,lukoil,Obshtina Kameno,1
-VARNA,lukoil,Obshtina Dolni Chiflik,1
-BLAGOEVGRAD,lukoil,Добринище,1
+15,lukoil,Гоце Делчев,1
+02,lukoil,Бургас,9
+01,lukoil,Благоевград,3
+20,lukoil,Obshtina Nova Zagora,1
+11,lukoil,Троян,1
+27,lukoil,Obshtina Venets,1
+01,lukoil,Гоце Делчев,2
+16,lukoil,Асеновград,3
+22,lukoil,София,20
+13,lukoil,Пазарджик,4
+13,lukoil,Obshtina Pazardzhik,1
+16,lukoil,Obshtina Asenovgrad,1
+01,lukoil,Obshtina Petrich,1
+28,lukoil,Obshtina Straldzha,2
+22,lukoil,Ихтиман,2
+04,lukoil,Obshtina Lyaskovets,1
+10,lukoil,Кюстендил,3
+16,lukoil,Пловдив,14
+07,lukoil,Дряново,1
+02,lukoil,Обзор,1
+22,lukoil,Ботевград,3
+03,lukoil,Obshtina Varna,1
+27,lukoil,Шумен,2
+07,lukoil,Севлиево,2
+20,lukoil,Твърдица,1
+03,lukoil,Варна,7
+22,lukoil,Obshtina Bozhurishte,1
+06,lukoil,Мездра,1
+01,lukoil,Банско,1
+05,lukoil,Видин,2
+10,lukoil,Благоевград,1
+24,lukoil,Стара Загора,2
+07,lukoil,Габрово,2
+18,lukoil,Бяла,1
+06,lukoil,Враца,3
+16,lukoil,Сопот,1
+07,lukoil,Велико Търново,1
+24,lukoil,Раднево,1
+08,lukoil,Добрич,3
+01,lukoil,Obshtina Sandanski,1
+18,lukoil,Ямбол,1
+22,lukoil,Правец,1
+02,lukoil,Карнобат,2
+01,lukoil,Obshtina Satovcha,1
+01,lukoil,Obshtina Gotse Delchev,1
+21,lukoil,Чепеларе,1
+02,lukoil,Айтос,1
+22,lukoil,Самоков,2
+12,lukoil,Монтана,2
+06,lukoil,Козлoдуй,1
+22,lukoil,Костенец,1
+01,lukoil,Якоруда,1
+15,lukoil,Плевен,3
+25,lukoil,Търговище,2
+04,lukoil,Горна Оряховица,1
+10,lukoil,Дупница,2
+11,lukoil,Ловеч,1
+22,lukoil,Елин Пелин,1
+22,lukoil,Пирдоп,1
+17,lukoil,Исперих,1
+01,lukoil,Разлог,2
+04,lukoil,Павликени,1
+16,lukoil,Карлово,1
+03,lukoil,Девня,1
+04,lukoil,Велико Търново,2
+11,lukoil,Obshtina Yablanitsa,1
+06,lukoil,Бяла Слатина,1
+14,lukoil,Перник,2
+12,lukoil,Лом,2
+20,lukoil,Сливен,5
+15,lukoil,Левски,1
+22,lukoil,Своге,1
+22,lukoil,Костинброд,2
+01,lukoil,Петрич,2
+24,lukoil,Първомай,1
+11,lukoil,Тетевен,1
+01,lukoil,Сандански,2
+13,lukoil,Пещера,1
+14,lukoil,Брезник,1
+18,lukoil,Русе,4
+14,lukoil,Радомир,1
+13,lukoil,Велинград,1
+24,lukoil,Чирпан,1
+22,lukoil,Stolichna Obshtina,1
+26,lukoil,Харманли,1
+15,lukoil,Белене,1
+26,lukoil,Хасково,2
+09,lukoil,Кърджали,2
+22,lukoil,Нови Искър,1
+09,lukoil,Obshtina Chernoochene,1
+02,lukoil,Черноморец,1
+02,lukoil,Каблешково,1
+17,lukoil,Разград,2
+02,lukoil,Ахелой,1
+11,lukoil,Obshtina Teteven,1
+13,lukoil,Панагюрище,1
+28,lukoil,Ямбол,1
+24,lukoil,Казанлък,2
+16,lukoil,Садово,1
+14,lukoil,Obshtina Pernik,1
+20,lukoil,Нова Загора,2
+02,lukoil,Obshtina Sozopol,1
+02,lukoil,Приморско,1
+19,lukoil,Силистра,1
+01,lukoil,Белица,1
+08,lukoil,Генерал Тошево,1
+04,lukoil,Лясковец,1
+21,lukoil,Смолян,1
+02,lukoil,Царево,1
+05,lukoil,Obshtina Ruzhintsi,1
+22,lukoil,АМ Хемус- Разлив,1
+02,lukoil,Дебелт,1
+16,lukoil,unknown,1
+06,lukoil,Оряхово,1
+02,lukoil,Obshtina Kameno,1
+03,lukoil,Obshtina Dolni Chiflik,1
+01,lukoil,Добринище,1
 UNKNOWN,man_truck_and_bus,Sofia,1
 UNKNOWN,man_truck_and_bus,Varna,1
 UNKNOWN,man_truck_and_bus,Plovdiv,1
@@ -3874,8 +3872,8 @@ UNKNOWN,marriott,Sofia,2
 UNKNOWN,marriott,Bansko,1
 UNKNOWN,maserati,SOFIA,1
 UNKNOWN,mercedes_benz,Ruse,1
-SOFIACITYPROVINCE,mercedes_benz,Sofia,2
-PLOVDIVPROVINCE,mercedes_benz,Radinovo,1
+22,mercedes_benz,Sofia,2
+16,mercedes_benz,Radinovo,1
 UNKNOWN,mercedes_benz,Varna,1
 UNKNOWN,mercedes_benz,Burgas,1
 UNKNOWN,moneygram,STARTSEVO,2
@@ -5979,13 +5977,13 @@ UNKNOWN,next,Sofia 1407,1
 UNKNOWN,nike,Sofia,1
 UNKNOWN,nike,Plovdiv,1
 UNKNOWN,nike,Varna,1
-SOFIACAPITAL,nissan_europe,София,5
-PLOVDIV,nissan_europe,Пловдив,1
-BURGAS,nissan_europe,Бургас,2
-VARNA,nissan_europe,Варна,1
-RUSE,nissan_europe,Русе,1
-VRATSA,nissan_europe,Враца,1
-STARAZAGORA,nissan_europe,Стара Загора,1
+22,nissan_europe,София,5
+16,nissan_europe,Пловдив,1
+02,nissan_europe,Бургас,2
+03,nissan_europe,Варна,1
+18,nissan_europe,Русе,1
+06,nissan_europe,Враца,1
+24,nissan_europe,Стара Загора,1
 UNKNOWN,omv,София,27
 UNKNOWN,omv,Варна,6
 UNKNOWN,omv,Чучулигово,2
@@ -6035,78 +6033,78 @@ UNKNOWN,omv,Добрич,1
 UNKNOWN,omv,Габрово,1
 UNKNOWN,omv,Видин,1
 UNKNOWN,omv,Автомагистрала Тракия + 277 км,1
-PLOVDIV,pepco,Obshtina Asenovgrad,1
-BURGAS,pepco,Obshtina Burgas,6
-SOFIYA,pepco,Obshtina Elin Pelin,1
-PERNIK,pepco,Obshtina Radomir,1
-SLIVEN,pepco,Obshtina Sliven,3
-SOFIACAPITAL,pepco,Stolichna Obshtina,23
-SILISTRA,pepco,Obshtina Silistra,2
-SHUMEN,pepco,Obshtina Shumen,4
-KYUSTENDIL,pepco,Obshtina Dupnitsa,2
-BURGAS,pepco,Obshtina Kameno,1
-STARAZAGORA,pepco,Obshtina Chirpan,2
-RAZGRAD,pepco,Obshtina Kubrat,1
-PLEVEN,pepco,Obshtina Pleven,3
-PERNIK,pepco,Obshtina Pernik,4
-KHASKOVO,pepco,Obshtina Khaskovo,2
-PLOVDIV,pepco,Obshtina Karlovo,2
-STARAZAGORA,pepco,Obshtina Kazanluk,3
-KYUSTENDIL,pepco,unknown,1
-PAZARDZHIK,pepco,Obshtina Pazardzhik,4
-BLAGOEVGRAD,pepco,Obshtina Sandanski,1
-KURDZHALI,pepco,Obshtina Kurdzhali,2
-SMOLYAN,pepco,Obshtina Smolyan,1
-SMOLYAN,pepco,Obshtina Devin,1
-KHASKOVO,pepco,Obshtina Dimitrovgrad,3
-PLOVDIV,pepco,Obshtina Plovdiv,13
-BLAGOEVGRAD,pepco,Obshtina Razlog,1
-SOFIYA,pepco,Obshtina Bozhurishte,4
-DOBRICH,pepco,Obshtina Dobrich,4
-TURGOVISHTE,pepco,Obshtina Popovo,1
-BURGAS,pepco,Obshtina Sozopol,1
-BURGAS,pepco,Obshtina Nesebur,1
-VARNA,pepco,Obshtina Varna,5
-GABROVO,pepco,Obshtina Sevlievo,2
-VELIKOTURNOVO,pepco,Obshtina Gorna Oryakhovitsa,1
-PLOVDIV,pepco,unknown,1
-PAZARDZHIK,pepco,Obshtina Peshtera,1
-PLEVEN,pepco,Obshtina Knezha,1
-BLAGOEVGRAD,pepco,Obshtina Gotse Delchev,2
-SOFIYA,pepco,Obshtina Pirdop,1
-STARAZAGORA,pepco,Obshtina Stara Zagora,4
-PAZARDZHIK,pepco,Obshtina Panagyurishte,1
-LOVECH,pepco,Obshtina Troyan,1
-SOFIYA,pepco,Obshtina Slivnitsa,1
-DOBRICH,pepco,Obshtina Kavarna,1
-YAMBOL,pepco,Obshtina Yambol,4
-BLAGOEVGRAD,pepco,Obshtina Petrich,2
-VRATSA,pepco,Obshtina Kozloduy,1
-VRATSA,pepco,Obshtina Vratsa,2
-RUSE,pepco,Obshtina Ruse,3
-PLEVEN,pepco,Obshtina Cherven Bryag,1
-SOFIYA,pepco,Obshtina Svoge,1
-KURDZHALI,pepco,Obshtina Dzhebel,1
-VARNA,pepco,Obshtina Dolni Chiflik,1
-STARAZAGORA,pepco,Obshtina Radnevo,1
-TURGOVISHTE,pepco,Obshtina Turgovishte,2
-SOFIYA,pepco,Obshtina Ikhtiman,1
-SOFIYA,pepco,Obshtina Etropole,1
-KURDZHALI,pepco,Obshtina Krumovgrad,1
-KHASKOVO,pepco,Obshtina Kharmanli,1
-VRATSA,pepco,Obshtina Byala Slatina,1
-PLEVEN,pepco,Obshtina Levski,1
-MONTANA,pepco,Obshtina Montana,1
-VELIKOTURNOVO,pepco,Obshtina Pavlikeni,1
-SLIVEN,pepco,Obshtina Nova Zagora,1
-YAMBOL,pepco,Obshtina Elkhovo,1
-VELIKOTURNOVO,pepco,Obshtina Veliko Turnovo,2
-BLAGOEVGRAD,pepco,Obshtina Blagoevgrad,1
-VIDIN,pepco,Obshtina Vidin,1
-BURGAS,pepco,Obshtina Karnobat,1
-GABROVO,pepco,Obshtina Gabrovo,2
-LOVECH,pepco,Obshtina Lovech,1
-SOFIYA,pepco,Obshtina Kostinbrod,1
+16,pepco,Obshtina Asenovgrad,1
+02,pepco,Obshtina Burgas,6
+22,pepco,Obshtina Elin Pelin,1
+14,pepco,Obshtina Radomir,1
+20,pepco,Obshtina Sliven,3
+22,pepco,Stolichna Obshtina,23
+19,pepco,Obshtina Silistra,2
+27,pepco,Obshtina Shumen,4
+10,pepco,Obshtina Dupnitsa,2
+02,pepco,Obshtina Kameno,1
+24,pepco,Obshtina Chirpan,2
+17,pepco,Obshtina Kubrat,1
+15,pepco,Obshtina Pleven,3
+14,pepco,Obshtina Pernik,4
+26,pepco,Obshtina Khaskovo,2
+16,pepco,Obshtina Karlovo,2
+24,pepco,Obshtina Kazanluk,3
+10,pepco,unknown,1
+13,pepco,Obshtina Pazardzhik,4
+01,pepco,Obshtina Sandanski,1
+09,pepco,Obshtina Kurdzhali,2
+21,pepco,Obshtina Smolyan,1
+21,pepco,Obshtina Devin,1
+26,pepco,Obshtina Dimitrovgrad,3
+16,pepco,Obshtina Plovdiv,13
+01,pepco,Obshtina Razlog,1
+22,pepco,Obshtina Bozhurishte,4
+08,pepco,Obshtina Dobrich,4
+25,pepco,Obshtina Popovo,1
+02,pepco,Obshtina Sozopol,1
+02,pepco,Obshtina Nesebur,1
+03,pepco,Obshtina Varna,5
+07,pepco,Obshtina Sevlievo,2
+04,pepco,Obshtina Gorna Oryakhovitsa,1
+16,pepco,unknown,1
+13,pepco,Obshtina Peshtera,1
+15,pepco,Obshtina Knezha,1
+01,pepco,Obshtina Gotse Delchev,2
+22,pepco,Obshtina Pirdop,1
+24,pepco,Obshtina Stara Zagora,4
+13,pepco,Obshtina Panagyurishte,1
+11,pepco,Obshtina Troyan,1
+22,pepco,Obshtina Slivnitsa,1
+08,pepco,Obshtina Kavarna,1
+28,pepco,Obshtina Yambol,4
+01,pepco,Obshtina Petrich,2
+06,pepco,Obshtina Kozloduy,1
+06,pepco,Obshtina Vratsa,2
+18,pepco,Obshtina Ruse,3
+15,pepco,Obshtina Cherven Bryag,1
+22,pepco,Obshtina Svoge,1
+09,pepco,Obshtina Dzhebel,1
+03,pepco,Obshtina Dolni Chiflik,1
+24,pepco,Obshtina Radnevo,1
+25,pepco,Obshtina Turgovishte,2
+22,pepco,Obshtina Ikhtiman,1
+22,pepco,Obshtina Etropole,1
+09,pepco,Obshtina Krumovgrad,1
+26,pepco,Obshtina Kharmanli,1
+06,pepco,Obshtina Byala Slatina,1
+15,pepco,Obshtina Levski,1
+12,pepco,Obshtina Montana,1
+04,pepco,Obshtina Pavlikeni,1
+20,pepco,Obshtina Nova Zagora,1
+28,pepco,Obshtina Elkhovo,1
+04,pepco,Obshtina Veliko Turnovo,2
+01,pepco,Obshtina Blagoevgrad,1
+05,pepco,Obshtina Vidin,1
+02,pepco,Obshtina Karnobat,1
+07,pepco,Obshtina Gabrovo,2
+11,pepco,Obshtina Lovech,1
+22,pepco,Obshtina Kostinbrod,1
 UNKNOWN,petrol_bg,Благоевград,1
 UNKNOWN,petrol_bg,Симитли,1
 UNKNOWN,petrol_bg,Кресна,1
@@ -6305,115 +6303,115 @@ UNKNOWN,renault,Pleven,2
 UNKNOWN,renault,Shumen,2
 UNKNOWN,renault,Stara Zagora,2
 UNKNOWN,renault,Pazardjik,2
-BLAGOEVGRAD,rompetrol,Razlog,1
-BURGAS,rompetrol,Burgas,3
-KARDJALI,rompetrol,Djebel,1
-DOBRICH,rompetrol,Dobrich,1
-STARAZAGORA,rompetrol,Tarnicheni,1
-GABROVO,rompetrol,Gabrovo,1
-HASKOVO,rompetrol,Haskovo,1
-KARDJALI,rompetrol,Kardjali,2
-LOVECH,rompetrol,Lovech,1
-LOVECH,rompetrol,Sopot village,1
-LOVECH,rompetrol,Troyan,1
-PAZARAJIK,rompetrol,Pazarajik,1
-PLEVEN,rompetrol,Brestovets,1
-PLEVEN,rompetrol,Dolni Dabnik,1
-PLOVDIV,rompetrol,Plovdiv,6
-RAZGRAD,rompetrol,Razgrad,1
-RAZGRAD,rompetrol,Kubrat,1
-RUSE,rompetrol,Ruse,2
-SHUMEN,rompetrol,Shumen,1
-SILISTRA,rompetrol,Dulovo,1
-SILISTRA,rompetrol,Silistra,1
-SLIVEN,rompetrol,Sliven,2
-SOFIA,rompetrol,Sofia,5
-STARAZAGORA,rompetrol,Stara Zagora,1
-TARGOVISHTE,rompetrol,Omurtag,1
-NOVAZAGORA,rompetrol,Nova Zagora,1
-VARNA,rompetrol,Topola village,1
-VARNA,rompetrol,Varna,2
-RADANOVO,rompetrol,Radanovo,1
-VELIKOTARNOVO,rompetrol,Veliko Tarnovo,1
-VRATSA,rompetrol,Vratsa,3
-BLAGOEVGRAD,rompetrol,Strumyani,1
-TARGOVISHTE,rompetrol,Tragovishte,1
-SOFIA,rompetrol,Plovdiv,1
-HASKOVO,rompetrol,Kozlets,1
-PLOVDIV,rompetrol,Asenovgrad,1
-PLEVEN,rompetrol,Pleven,1
-SOFIA,rompetrol,Pravets,1
-GABROVO,rompetrol,Sevlievo,1
-RUSE,rompetrol,Volovo,1
+01,rompetrol,Razlog,1
+02,rompetrol,Burgas,3
+09,rompetrol,Djebel,1
+08,rompetrol,Dobrich,1
+24,rompetrol,Tarnicheni,1
+07,rompetrol,Gabrovo,1
+26,rompetrol,Haskovo,1
+09,rompetrol,Kardjali,2
+11,rompetrol,Lovech,1
+11,rompetrol,Sopot village,1
+11,rompetrol,Troyan,1
+13,rompetrol,Pazarajik,1
+15,rompetrol,Brestovets,1
+15,rompetrol,Dolni Dabnik,1
+16,rompetrol,Plovdiv,6
+17,rompetrol,Razgrad,1
+17,rompetrol,Kubrat,1
+18,rompetrol,Ruse,2
+27,rompetrol,Shumen,1
+19,rompetrol,Dulovo,1
+19,rompetrol,Silistra,1
+20,rompetrol,Sliven,2
+22,rompetrol,Sofia,5
+24,rompetrol,Stara Zagora,1
+25,rompetrol,Omurtag,1
+24,rompetrol,Nova Zagora,1
+03,rompetrol,Topola village,1
+03,rompetrol,Varna,2
+01,rompetrol,Radanovo,1
+04,rompetrol,Veliko Tarnovo,1
+06,rompetrol,Vratsa,3
+01,rompetrol,Strumyani,1
+25,rompetrol,Tragovishte,1
+22,rompetrol,Plovdiv,1
+26,rompetrol,Kozlets,1
+16,rompetrol,Asenovgrad,1
+15,rompetrol,Pleven,1
+22,rompetrol,Pravets,1
+07,rompetrol,Sevlievo,1
+18,rompetrol,Volovo,1
 DUPNITSA,rompetrol,Dupnitsa,1
 UNKNOWN,scania,Burgas,1
 UNKNOWN,scania,Plovdiv,1
 UNKNOWN,scania,Ruse,1
 UNKNOWN,scania,Sofia,1
 UNKNOWN,scania,Devnya,1
-BLAGOEVGRAD,shell,KOPRIVLEN,1
-BLAGOEVGRAD,shell,GOTSE DELCHEV,1
-BLAGOEVGRAD,shell,KULATA,1
-BLAGOEVGRAD,shell,LEVUNOVO,1
-BLAGOEVGRAD,shell,RAZLOG,1
-BLAGOEVGRAD,shell,BLAGOEVGRAD,1
-PAZARDJIK,shell,PAZARDZHIK,1
-HASKOVO,shell,LYUBIMETZ,2
-HASKOVO,shell,HASKOVO,1
-KYRDJALI,shell,KARDJALI,1
-STARAZAGORA,shell,STARA ZAGORA,3
-BURGAS,shell,CHIRPAN,1
-YAMBOL,shell,YAMBOL,1
-YAMBOL,shell,HADZHI DIMITROVO,1
-YAMBOL,shell,MOGILA VILLAGE,1
-STARAZAGORA,shell,YAMBOL,1
-SLIVEN,shell,SLIVEN,2
-STARAZAGORA,shell,KAZANLAK,1
-BURGAS,shell,BURGAS,4
-BURGAS,shell,RUDNIK,1
-BURGAS,shell,POMORIE,1
-BURGAS,shell,AYTOS,1
-BURGAS,shell,RAVDA,1
-BURGAS,shell,NESSEBAR,1
-BURGAS,shell,SUNNY BEACH,1
-VARNA,shell,VARNA,4
-SHUMEN,shell,ENEVO,1
-SHUMEN,shell,SHUMEN,2
-TYRGOVISTE,shell,TARGOVISHTE,1
-DOBRICH,shell,DOBRICH,1
-VRATZA,shell,VRATSA,1
-SOFIAOBLAST,shell,BOTEVGRAD,1
-SOFIAOBLAST,shell,PRAVETS,1
-LOVECH,shell,YABLANITSA,1
-MONTANA,shell,MONTANA,1
-SOFIAGRAD,shell,SOFIA,21
-SOFIAGRAD,shell,KAZICHENE,1
-PLEVEN,shell,GORNI DABNIK,1
-SOFIAOBLAST,shell,KALOTINA,1
-SOFIAOBLAST,shell,PIRDOP,1
-PERNIK,shell,DRAGICHEVO,1
-PERNIK,shell,PERNIK,1
-VIDIN,shell,DRENOVETS,1
-PERNIK,shell,STUDENA,1
-PLEVEN,shell,PLEVEN,2
-SOFIAOBLAST,shell,SAMOKOV,1
-VIDIN,shell,VIDIN,1
-PLOVDIV,shell,KARLOVO,1
-PAZARDJIK,shell,PAZARDJIK,2
-KIUSTENDIL,shell,KYUSTENDIL,1
-PLOVDIV,shell,KALOYANOVO,1
-PLOVDIV,shell,PLOVDIV,11
-PLOVDIV,shell,PLOVIDV,2
-PLOVDIV,shell,ASENOVGRAD,2
-STARAZAGORA,shell,PAVEL BANIA,1
-GABROVO,shell,GABROVO,1
-RUSE,shell,RUSSE,1
-RUSE,shell,RUSE,1
-RAZGRAD,shell,OSENETS,1
-SILISTRA,shell,TUTRAKAN,1
-RAZGRAD,shell,RAZGRAD,1
-VELIKOTYRNOVO,shell,VELIKO TARNOVO,1
-SILISTRA,shell,SILISTRA,1
+01,shell,KOPRIVLEN,1
+01,shell,GOTSE DELCHEV,1
+01,shell,KULATA,1
+01,shell,LEVUNOVO,1
+01,shell,RAZLOG,1
+01,shell,BLAGOEVGRAD,1
+13,shell,PAZARDZHIK,1
+26,shell,LYUBIMETZ,2
+26,shell,HASKOVO,1
+09,shell,KARDJALI,1
+24,shell,STARA ZAGORA,3
+02,shell,CHIRPAN,1
+28,shell,YAMBOL,1
+28,shell,HADZHI DIMITROVO,1
+28,shell,MOGILA VILLAGE,1
+24,shell,YAMBOL,1
+20,shell,SLIVEN,2
+24,shell,KAZANLAK,1
+02,shell,BURGAS,4
+02,shell,RUDNIK,1
+02,shell,POMORIE,1
+02,shell,AYTOS,1
+02,shell,RAVDA,1
+02,shell,NESSEBAR,1
+02,shell,SUNNY BEACH,1
+03,shell,VARNA,4
+27,shell,ENEVO,1
+27,shell,SHUMEN,2
+25,shell,TARGOVISHTE,1
+08,shell,DOBRICH,1
+06,shell,VRATSA,1
+22,shell,BOTEVGRAD,1
+22,shell,PRAVETS,1
+11,shell,YABLANITSA,1
+12,shell,MONTANA,1
+22,shell,SOFIA,21
+22,shell,KAZICHENE,1
+15,shell,GORNI DABNIK,1
+22,shell,KALOTINA,1
+22,shell,PIRDOP,1
+14,shell,DRAGICHEVO,1
+14,shell,PERNIK,1
+05,shell,DRENOVETS,1
+14,shell,STUDENA,1
+15,shell,PLEVEN,2
+22,shell,SAMOKOV,1
+05,shell,VIDIN,1
+16,shell,KARLOVO,1
+13,shell,PAZARDJIK,2
+10,shell,KYUSTENDIL,1
+16,shell,KALOYANOVO,1
+16,shell,PLOVDIV,11
+16,shell,PLOVIDV,2
+16,shell,ASENOVGRAD,2
+24,shell,PAVEL BANIA,1
+07,shell,GABROVO,1
+18,shell,RUSSE,1
+18,shell,RUSE,1
+17,shell,OSENETS,1
+19,shell,TUTRAKAN,1
+17,shell,RAZGRAD,1
+04,shell,VELIKO TARNOVO,1
+19,shell,SILISTRA,1
 UNKNOWN,sixt,Varna,4
 UNKNOWN,sixt,Burgas,2
 UNKNOWN,sixt,Plovdiv,2
@@ -6422,21 +6420,21 @@ UNKNOWN,sixt,Sunny Beach,2
 UNKNOWN,sixt,Duni,1
 SF,skoda,unknown,3
 PD,skoda,unknown,2
-VARNA,skoda,unknown,1
-BURGAS,skoda,unknown,1
+03,skoda,unknown,1
+02,skoda,unknown,1
 SZ,skoda,unknown,1
 GO,skoda,unknown,1
-PLEVEN,skoda,unknown,1
-SLIVEN,skoda,unknown,1
-DOBRIC,skoda,unknown,1
-HASKOVO,skoda,unknown,1
-BLAGOEVGRAD,skoda,unknown,1
-RUSE,skoda,unknown,1
-SOFIACITYPROVINCE,smart,Sofia,1
-SOFIACAPITAL,starbucks_eu,Sofia,9
-PLOVDIV,starbucks_eu,Plovdiv,2
-BURGAS,starbucks_eu,Burgas,2
-VARNA,starbucks_eu,Varna,3
+15,skoda,unknown,1
+20,skoda,unknown,1
+08,skoda,unknown,1
+26,skoda,unknown,1
+01,skoda,unknown,1
+18,skoda,unknown,1
+22,smart,Sofia,1
+22,starbucks_eu,Sofia,9
+16,starbucks_eu,Plovdiv,2
+02,starbucks_eu,Burgas,2
+03,starbucks_eu,Varna,3
 UNKNOWN,subway,Varna,7
 UNKNOWN,subway,Sofia,6
 UNKNOWN,subway,Stara Zagora,1
@@ -6453,12 +6451,12 @@ YUGOZAPADEN,tedi,Sofia,1
 YUZHENTSENTRALEN,tedi,Pazardzhik,1
 YUZHENTSENTRALEN,tedi,Kardzhali,1
 YUZHENTSENTRALEN,tedi,Haskovo,1
-YUGOIZTOCHEN,tedi,Stara Zagora,1
-YUGOIZTOCHEN,tedi,Sliven,1
-YUGOIZTOCHEN,tedi,Yambol,1
-SEVEROIZTOCHEN,tedi,Schumen,1
-SEVEROIZTOCHEN,tedi,Varna,1
-SEVEROIZTOCHEN,tedi,Dobrich,1
+27,tedi,Stara Zagora,1
+27,tedi,Sliven,1
+27,tedi,Yambol,1
+15,tedi,Schumen,1
+15,tedi,Varna,1
+15,tedi,Dobrich,1
 UNKNOWN,texcycle_bg,unknown,273
 UNKNOWN,the_north_face_eu,Sofia,3
 UNKNOWN,timberland,Sofia,1
@@ -6519,22 +6517,22 @@ UNKNOWN,visa,KAMEN,1
 UNKNOWN,visa,KOLAROVO,1
 UNKNOWN,visa,V. PARVOMAY,1
 UNKNOWN,visa,PETRICH,13
-BLAGOEVGRAD,visa,PETRICH,7
+01,visa,PETRICH,7
 UNKNOWN,visa,KULATA,3
-PETRICH,visa,KULATA,2
+01,visa,KULATA,2
 UNKNOWN,visa,CHUCHULIGOVO,1
 UNKNOWN,visa,MARIKOSTINOVO,2
 UNKNOWN,visa,SANDANSKI,12
-BLAGOEVGRAD,visa,SANDANSKI,3
+01,visa,SANDANSKI,3
 UNKNOWN,visa,BLAGOEVGRAD,40
 UNKNOWN,visa,KOVACHEVO,3
 UNKNOWN,visa,STRUMIANI,1
 UNKNOWN,visa,V.KARNALOVO,1
 UNKNOWN,visa,KRESNA,2
 UNKNOWN,visa,SOFIYA,175
-BLAGOEVGRAD,visa,GOTSE DELCHEV,6
+01,visa,GOTSE DELCHEV,6
 UNKNOWN,visa,GOTSE DELCHEV,18
-BLAGOEVGRAD,visa,SIMITLI,2
+01,visa,SIMITLI,2
 UNKNOWN,visa,SIMITLI,2
 UNKNOWN,visa,RAZLOG,11
 UNKNOWN,visa,GARMEN,1
@@ -6544,28 +6542,28 @@ UNKNOWN,visa,GYUESHEVO,1
 UNKNOWN,visa,OGNYANOVO,1
 UNKNOWN,visa,SLASHTEN,1
 UNKNOWN,visa,VALKOSEL,1
-BLAGOEVGRAD,visa,BLAGOEVGRAD,18
+01,visa,BLAGOEVGRAD,18
 UNKNOWN,visa,DUPNICA,2
 UNKNOWN,visa,SATOVCHA,2
 UNKNOWN,visa,BANSKO,32
-BLAGOEVGRAD,visa,BANSKO,5
-RAZLOG,visa,BANSKO,1
-BLAGOEVGRAD,visa,MELNIK,1
+01,visa,BANSKO,5
+17,visa,BANSKO,1
+01,visa,MELNIK,1
 UNKNOWN,visa,BANSKO BLAGOEVGRAD,1
 UNKNOWN,visa,KOCHAN,1
 UNKNOWN,visa,RIBNOVO,1
 UNKNOWN,visa,KRUMOVO,1
 UNKNOWN,visa,DOBRINISHTE,2
-BLAGOEVGRAD,visa,RAZLOG,3
-RAZLOG,visa,RAZLOG,1
+01,visa,RAZLOG,3
+17,visa,RAZLOG,1
 UNKNOWN,visa,KOCHERINOVO,1
 UNKNOWN,visa,KYUSTENDIL,14
-KYUSTENDIL,visa,KYUSTENDIL,7
+10,visa,KYUSTENDIL,7
 UNKNOWN,visa,BANYA BLAGOEVGRAD,1
-KYUSTENDIL,visa,KJUSTENDIL,2
+10,visa,KJUSTENDIL,2
 UNKNOWN,visa,KJUSTENDIL,1
 UNKNOWN,visa,KJUSTENDIL KYUSTENDIL,2
-KYUSTENDIL,visa,DUPNITSA,5
+10,visa,DUPNITSA,5
 UNKNOWN,visa,BOBOSHEVO,2
 UNKNOWN,visa,RILA,2
 UNKNOWN,visa,NEVESTINO,1
@@ -6577,68 +6575,65 @@ UNKNOWN,visa,TRIGRAD,1
 UNKNOWN,visa,RUDOZEM,4
 UNKNOWN,visa,BOBOV DOL,2
 UNKNOWN,visa,DUPNITSA,15
-SMOLYAN,visa,BORINO,1
+21,visa,BORINO,1
 UNKNOWN,visa,YAKORUDA,3
 UNKNOWN,visa,CHEPINTSI,1
-SMOLYAN,visa,SMILYAN,1
+21,visa,SMILYAN,1
 UNKNOWN,visa,SMOLYAN,18
-SMOLYAN,visa,RUDOZEM,1
+21,visa,RUDOZEM,1
 UNKNOWN,visa,DEVIN,4
-SMOLYAN,visa,SMOLYAN,9
+21,visa,SMOLYAN,9
 UNKNOWN,visa,SMOLYAN SMOLYAN,2
 UNKNOWN,visa,ZLATOGRAD,4
 UNKNOWN,visa,ZEMEN,1
 UNKNOWN,visa,STARTSEVO,1
-SMOLYAN,visa,STOYKITE,1
+21,visa,STOYKITE,1
 UNKNOWN,visa,CHAKALAROVO,1
 UNKNOWN,visa,MADAN,2
-SMOLYAN,visa,MADAN,1
-PAZARDZHIK,visa,VELINGRAD,2
+21,visa,MADAN,1
+13,visa,VELINGRAD,4
 UNKNOWN,visa,VELINGRAD,9
-SMOLYAN,visa,PAMPOROVO,3
-PAZARDJIK,visa,VELINGRAD,2
-SAMOKOV,visa,GOVEDARTSI,1
+21,visa,PAMPOROVO,3
+26,visa,GOVEDARTSI,1
 UNKNOWN,visa,RAZNISHTA,1
 UNKNOWN,visa,BURGAS,111
 UNKNOWN,visa,KIRKOVO,2
 UNKNOWN,visa,PROVADIYA,3
-KURDZHALI,visa,KIRKOVO,1
-PERNIK,visa,RADOMIR,3
+09,visa,KIRKOVO,1
+14,visa,RADOMIR,3
 UNKNOWN,visa,RADOMIR,3
-PAZARDJIK,visa,BATAK,1
-SMOLYAN,visa,MOMCHILOVTSI,1
+13,visa,BATAK,1
+21,visa,MOMCHILOVTSI,1
 UNKNOWN,visa,CHEPELARE,3
-PAZARDJIK,visa,DRAGINOVO,1
-SAMOKOV,visa,BOROVETS,2
-SMOLYAN,visa,CHEPELARE,1
+13,visa,DRAGINOVO,1
+26,visa,BOROVETS,2
+21,visa,CHEPELARE,1
 UNKNOWN,visa,BOROVETS,1
 UNKNOWN,visa,BATAK,1
 UNKNOWN,visa,SAMOKOV,9
 UNKNOWN,visa,RAKITOVO,1
-SOFIYA,visa,BOROVETS,1
+22,visa,BOROVETS,1
 UNKNOWN,visa,BOROVETS SOFIYA,2
 UNKNOWN,visa,KOSTANDOVO,1
 UNKNOWN,visa,BATANOVTSI,1
-PAZARDJIK,visa,DORKOVO,1
+13,visa,DORKOVO,1
 UNKNOWN,visa,KRAN,2
-STARAZAGORA,visa,KRAN,1
-SOFIACITY,visa,SAMOKOV,2
+24,visa,KRAN,1
+22,visa,SAMOKOV,3
 UNKNOWN,visa,CHORBADJIISKO,1
 UNKNOWN,visa,LOZENGRADCI,1
-SAMOKOV,visa,SAMOKOV,4
-SOFIA,visa,SAMOKOV,1
-PERNIK,visa,PERNIK,15
+26,visa,SAMOKOV,4
+14,visa,PERNIK,15
 UNKNOWN,visa,PERNIK,25
 UNKNOWN,visa,DZHEBEL,2
-PERNIK,visa,STUDENA,1
+14,visa,STUDENA,1
 UNKNOWN,visa,ARDINO,3
 UNKNOWN,visa,BANITE,1
 UNKNOWN,visa,PESHTERA,8
-PAZARDJIK,visa,PESHTERA,2
+13,visa,PESHTERA,3
 UNKNOWN,visa,BREZNIK,2
-PAZARDZHIK,visa,PESHTERA,1
-PESHTERA,visa,PESHTERA,1
-PAZARDZHIK,visa,S. OBORISHTE,1
+25,visa,PESHTERA,1
+13,visa,S. OBORISHTE,1
 UNKNOWN,visa,DOLNA BANYA,1
 DOLNABANYA,visa,DOLNA BANYA,1
 UNKNOWN,visa,TRAN,8
@@ -6646,43 +6641,39 @@ UNKNOWN,visa,BELOVO,3
 UNKNOWN,visa,BRATSIGOVO PAZARDZHIK,1
 UNKNOWN,visa,BRACIGOVO,1
 UNKNOWN,visa,LAKI,1
-PAZARDJIK,visa,BELOVO,1
+13,visa,BELOVO,1
 UNKNOWN,visa,RADILOVO,1
 UNKNOWN,visa,KOSTENETS,7
-SOFIA,visa,KOSTENETS,2
+22,visa,KOSTENETS,2
 UNKNOWN,visa,BANKYA,5
 UNKNOWN,visa,MOMCHILGRAD,2
-SOFIA,visa,SOFIA,92
-KARDZHALI,visa,MOMCHILGRAD,1
-KURDZHALI,visa,MOMCHILGRAD,1
-PLOVDIV,visa,LAKI,1
-SOFIYAGRAD,visa,SOFIYA,148
+22,visa,SOFIA,232
+09,visa,MOMCHILGRAD,2
+16,visa,LAKI,1
+22,visa,SOFIYA,148
 UNKNOWN,visa,SEPTEMVRI,4
 UNKNOWN,visa,KARDZHALI,18
-PLOVDIV,visa,KRICHIM,1
+16,visa,KRICHIM,1
 UNKNOWN,visa,SEPTEMVRI PAZARDZHIK,1
 UNKNOWN,visa,BISTRICA,1
 UNKNOWN,visa,SEPTEMBER,1
 UNKNOWN,visa,KRICHIM,2
-SOFIYA,visa,SOFIA,3
 UNKNOWN,visa,PLOVDIV,155
-SOFIAGRAD,visa,SOFIA,24
-SOFIACITY,visa,SOFIA,113
-SOFIA,visa,BANKYA,1
-PAZARDZHIK,visa,PAZARDZHIK,18
+22,visa,BANKYA,1
+13,visa,PAZARDZHIK,18
 UNKNOWN,visa,ELIN PELIN,10
-KARDZHALI,visa,KRUMOVGRAD,1
+09,visa,KRUMOVGRAD,1
 UNKNOWN,visa,KRUMOVGRAD,4
 UNKNOWN,visa,KURDZHALI,2
-SOFIAGRAD,visa,KRASNO SELO,1
+22,visa,KRASNO SELO,1
 UNKNOWN,visa,PAZARDZHIK,21
 UNKNOWN,visa,PERUSHTITSA,1
-KURDZHALI,visa,KURDZHALI,8
+09,visa,KURDZHALI,8
 UNKNOWN,visa,GERMAN,1
-KARDZHALI,visa,KARDZHALI,7
+09,visa,KARDZHALI,7
 UNKNOWN,visa,KURDZHALI KURDZHALI,3
 UNKNOWN,visa,KARDJALI,3
-PAZARDZHIK,visa,PAZARDZIK,1
+13,visa,PAZARDZIK,1
 UNKNOWN,visa,PAZARDJIK,12
 IHTIMAN,visa,IHTIMAN,3
 UNKNOWN,visa,KURTOVO KONARE,1
@@ -6692,52 +6683,50 @@ UNKNOWN,visa,IHTIMAN,2
 UNKNOWN,visa,AYDEMIR,1
 UNKNOWN,visa,BOZHURISHTE,4
 UNKNOWN,visa,ПАЗАРДЖИК,4
-SOFIYA,visa,VRACHESH,1
+22,visa,VRACHESH,1
 UNKNOWN,visa,BERKOVICA,3
 UNKNOWN,visa,TARGOVISHTE,20
 UNKNOWN,visa,HARMANLI,8
 UNKNOWN,visa,BUHOVO,1
 UNKNOWN,visa,MALO KONARE,1
 UNKNOWN,visa,SLIVNITSA,3
-PLOVDIV,visa,STAMBOLIYSKI,1
+16,visa,STAMBOLIYSKI,1
 UNKNOWN,visa,STAMBOLIYSKI,2
 UNKNOWN,visa,NEDELINO,1
 UNKNOWN,visa,MEZDRA,6
 UNKNOWN,visa,ASENOVGRAD,13
 UNKNOWN,visa,DRAGOMAN,4
 UNKNOWN,visa,GALABOVO,7
-SOFIYA,visa,MUSACHEVO,1
+22,visa,MUSACHEVO,1
 UNKNOWN,visa,PARVENETS,1
 UNKNOWN,visa,TOPOLOVO,1
-PAZARDJIK,visa,KALUGEROVO,1
-PAZARDZHIK,visa,LESICHOVO,1
+13,visa,KALUGEROVO,1
+13,visa,LESICHOVO,1
 UNKNOWN,visa,MARKOVO,1
 UNKNOWN,visa,VAKAREL,1
 UNKNOWN,visa,GARA ELIN PELIN,1
 UNKNOWN,visa,KOSTINBROD,7
-SOFIACITY,visa,KOSTINBROD,2
+22,visa,KOSTINBROD,4
 UNKNOWN,visa,BELASHTITSA,1
-SOFIA,visa,KOSTINBROD,2
 UNKNOWN,visa,CHERNOOCHENE,3
 UNKNOWN,visa,KALOTINA,1
-PLOVDIV,visa,ASENOVGRAD,10
-ASENOVGRAD,visa,ASENOVGRAD,1
-PLOVDIV,visa,PLOVDIV,77
+16,visa,ASENOVGRAD,10
+01,visa,ASENOVGRAD,1
+16,visa,PLOVDIV,77
 UNKNOWN,visa,BRANIPOLE,1
 UNKNOWN,visa,RODOPI,1
 UNKNOWN,visa,TSALAPITSA,1
 UNKNOWN,visa,CHERNOGOROVO,2
-SOFIA,visa,ELIN PELIN,1
-SOFIYAGRAD,visa,NOVI ISKUR,1
-SOFIACITY,visa,ELIN PELIN,1
+22,visa,ELIN PELIN,2
+22,visa,NOVI ISKUR,1
 UNKNOWN,visa,CHELOPECHENE,1
 UNKNOWN,visa,NOVI ISKAR,4
-PLOVDIV,visa,BANYA,2
+16,visa,BANYA,2
 KOSTINBROD,visa,KOSTINBROD,1
-SOFIACITY,visa,KRUMOVO,1
+22,visa,KRUMOVO,1
 UNKNOWN,visa,BUZOVGRAD,1
 UNKNOWN,visa,KOSTIEVO,1
-PLOVDIV,visa,SAEDINENIE,1
+16,visa,SAEDINENIE,1
 UNKNOWN,visa,ORYAHOVO,2
 UNKNOWN,visa,IVAYLOVGRAD,1
 UNKNOWN,visa,APRILTSI,1
@@ -6752,17 +6741,16 @@ KATUNICA,visa,KATUNICA,1
 UNKNOWN,visa,POPINTSI,1
 UNKNOWN,visa,GORNA MALINA,1
 UNKNOWN,visa,GODECH,2
-PAZARDZHIK,visa,PANAGYURISHTE,4
+13,visa,PANAGYURISHTE,6
 UNKNOWN,visa,PANAGYURISHTE,7
-HASKOVO,visa,MADZHAROVO,1
+26,visa,MADZHAROVO,1
 UNKNOWN,visa,TRUD,1
 UNKNOWN,visa,PANAGURISHTE,2
-PLOVDIV,visa,TRUD,1
-PAZARDJIK,visa,PANAGYURISHTE,2
+16,visa,TRUD,1
 UNKNOWN,visa,SADOVO,1
-PLOVDIV,visa,SADOVO,1
+16,visa,SADOVO,1
 UNKNOWN,visa,SKUTARE,1
-HASKOVO,visa,IVAYLOVGRAD,2
+26,visa,IVAYLOVGRAD,2
 UNKNOWN,visa,MINERALNI BANI,1
 UNKNOWN,visa,GRAF IGNATIEVO,1
 UNKNOWN,visa,SVOGE,5
@@ -6773,131 +6761,128 @@ UNKNOWN,visa,STRELCHA,1
 UNKNOWN,visa,S. CHALYKOVI,1
 UNKNOWN,visa,STRYAMA,2
 UNKNOWN,visa,CHAVDAR,1
-PLOVDIV,visa,PARVOMAY,1
-HASKOVO,visa,HASKOVO,13
-KHASKOVO,visa,KHASKOVO,5
-PLOVDIV,visa,BELOZEM,1
+16,visa,PARVOMAY,1
+26,visa,HASKOVO,13
+26,visa,KHASKOVO,5
+16,visa,BELOZEM,1
 UNKNOWN,visa,SLAVYANOVO,1
 PARVOMAY,visa,PARVOMAY,1
 UNKNOWN,visa,KHASKOVO KHASKOVO,1
 UNKNOWN,visa,HASKOVO,34
-BULGARIA,visa,HASKOVO,1
+02,visa,HASKOVO,1
 UNKNOWN,visa,DIMITROVGRAD,17
 UNKNOWN,visa,BELOZEM,1
 UNKNOWN,visa,YAMBOL,29
 UNKNOWN,visa,ZHITNITSA,1
-SOFIACITY,visa,CHELOPECH,1
+22,visa,CHELOPECH,1
 UNKNOWN,visa,CHELOPECH,1
 UNKNOWN,visa,VETRINO,2
 UNKNOWN,visa,RAKOVSKI,2
 UNKNOWN,visa,BYALA SLATINA,5
 UNKNOWN,visa,GRADINA,1
-PLOVDIV,visa,RAKOVSKI,2
+16,visa,RAKOVSKI,2
 UNKNOWN,visa,ZLATITZA,1
-SOFIA,visa,ZLATITSA,1
+22,visa,ZLATITSA,1
 UNKNOWN,visa,ZLATITSA,1
 UNKNOWN,visa,PIRDOP,6
-SOFIACITY,visa,PIRDOP,3
+22,visa,PIRDOP,3
 UNKNOWN,visa,ORIZOVO,2
 UNKNOWN,visa,BOTEVGRAD,20
 UNKNOWN,visa,YABALKOVO,1
-DOBRICH,visa,DOBRICH,22
-SOFIA,visa,SVOGE,1
+08,visa,DOBRICH,22
+22,visa,SVOGE,1
 UNKNOWN,visa,BOTEVGRAD SOFIYA,1
-SOFIYA,visa,BOTEVGRAD,1
-SOFIACITY,visa,BOTEVGRAD,1
-MONTANA,visa,BARZIA,1
+22,visa,BOTEVGRAD,3
+12,visa,BARZIA,1
 UNKNOWN,visa,KOPRIVSHTICA,1
 KOPRIVSHTITSA,visa,KOPRIVSHTITSA,1
 UNKNOWN,visa,KREPOST,1
-SOFIA,visa,BOTEVGRAD,1
 UNKNOWN,visa,ETROPOLE,6
-MONTANA,visa,BERKOVITSA,2
+12,visa,BERKOVITSA,2
 UNKNOWN,visa,BERKOVITSA,2
-SOFIACITY,visa,ETROPOLE,1
+22,visa,ETROPOLE,1
 ETROPOLE,visa,ETROPOLE,1
 UNKNOWN,visa,TRUDOVETS,2
-PRAVETS,visa,PRAVETS,1
-BOTEVGRAD,visa,RAZLIV,1
+06,visa,PRAVETS,1
+01,visa,RAZLIV,1
 UNKNOWN,visa,KERMEN,1
-HASKOVO,visa,DIMITROVGRAD,6
+26,visa,DIMITROVGRAD,9
 UNKNOWN,visa,HISARYA,3
 UNKNOWN,visa,PRAVETS,2
-SOFIACOUNTY,visa,PRAVETS,1
+22,visa,PRAVETS,1
 UNKNOWN,visa,KALOYANOVO,1
 UNKNOWN,visa,JEBEL,1
-PLOVDIV,visa,HISARYA,2
-MONTANA,visa,VURSHETS,2
-KHASKOVO,visa,DIMITROVGRAD,3
-MONTANA,visa,VARSHETS,2
+16,visa,HISARYA,2
+12,visa,VURSHETS,2
+12,visa,VARSHETS,2
 DIMITROVGRAD,visa,DIMITROVGRAD,1
 UNKNOWN,visa,VARSHETS,1
-SOFIA,visa,S. ANTON,1
-STARAZAGORA,visa,CHIRPAN,2
+22,visa,S. ANTON,1
+24,visa,CHIRPAN,2
 UNKNOWN,visa,HESEBAR,1
 UNKNOWN,visa,CHIPROVTSI,1
-VRATSA,visa,MEZDRA,5
+06,visa,MEZDRA,5
 UNKNOWN,visa,SVILENGRAD,14
 UNKNOWN,visa,BREZOVO,1
-HASKOVO,visa,SVILENGRAD,5
+26,visa,SVILENGRAD,5
 UNKNOWN,visa,SVILENGRADF,1
 UNKNOWN,visa,BRATYA DASKALOVI,1
-HASKOVO,visa,HARMANLI,1
+26,visa,HARMANLI,1
 UNKNOWN,visa,X,1
-HASKOVO,visa,LYUBIMETS,4
+26,visa,LYUBIMETS,4
 UNKNOWN,visa,LYUBIMETS,3
 UNKNOWN,visa,LIUBIMETS,1
 UNKNOWN,visa,LUBIMEC,1
-PLOVDIV,visa,KARLOVO,7
+16,visa,KARLOVO,7
 UNKNOWN,visa,KAPITAN ANDREEVO,1
-MONTANA,visa,GEORGI DAMYANOVO,1
+12,visa,GEORGI DAMYANOVO,1
 UNKNOWN,visa,KATUNCI,1
 UNKNOWN,visa,BANYA,1
 UNKNOWN,visa,VRATSA,18
 UNKNOWN,visa,VRATZA,2
 UNKNOWN,visa,VRACA,10
-VRATSA,visa,VRATSA,12
+06,visa,VRATSA,12
 UNKNOWN,visa,VRATSA VRATSA,2
 UNKNOWN,visa,STARA ZAGORA,62
 UNKNOWN,visa,VEDRARE,1
 UNKNOWN,visa,BELOGRADCHIK,3
 UNKNOWN,visa,VARVA,1
-PLOVDIV,visa,IGANOVO,1
+16,visa,IGANOVO,1
 UNKNOWN,visa,KURNARE PLOVDIV,1
-VRATSA,visa,BELI IZVOR,1
-PLOVDIV,visa,SOPOT,4
+06,visa,BELI IZVOR,1
+16,visa,SOPOT,4
 UNKNOWN,visa,SOPOT,2
-VIDIN,visa,BELOGRADCHIK,1
+05,visa,BELOGRADCHIK,1
 UNKNOWN,visa,KARLOVO,11
 UNKNOWN,visa,SIMEONOVGRAD,2
 UNKNOWN,visa,TROJAN,5
-KHASKOVO,visa,KHARMANLI,2
-KAZANLAK,visa,KARLOVO,1
-KARLOVO,visa,KARLOVO,1
-LOVECH,visa,TETEVEN,2
+26,visa,KHARMANLI,2
+09,visa,KARLOVO,1
+07,visa,KARLOVO,1
+11,visa,TETEVEN,2
 UNKNOWN,visa,TETEVEN,4
 UNKNOWN,visa,MONTANA,19
-MONTANA,visa,MONTANA,11
+12,visa,MONTANA,11
 UNKNOWN,visa,MONTANA MONTANA,1
 UNKNOWN,visa,TARGOVOSHTE,1
 UNKNOWN,visa,VENETS,2
-LOVECH,visa,YABLANITSA,1
+11,visa,YABLANITSA,1
 UNKNOWN,visa,GULUBOVO,1
 UNKNOWN,visa,KALOFER,1
 UNKNOWN,visa,ROMAN,1
-PLOVDIV,visa,KALOFER,1
-STARAZAGORA,visa,STARA ZAGORA,39
-SAMOKOV,visa,PAVEL BANYA,1
+16,visa,KALOFER,1
+24,visa,STARA ZAGORA,39
+26,visa,PAVEL BANYA,1
 UNKNOWN,visa,YABLANITSA,1
 UNKNOWN,visa,MEDNIKAROVO,1
 UNKNOWN,visa,KRIVODOL,1
-LOVECH,visa,TROYAN,8
-LOVECH,visa,BULGARSKI IZVOR,1
+11,visa,TROYAN,8
+11,visa,BULGARSKI IZVOR,1
 UNKNOWN,visa,ZLATNA PANEGA,1
-STARAZAGORA,visa,MADZHERITO,1
+24,visa,MADZHERITO,1
 UNKNOWN,visa,TROYANOVO,1
 UNKNOWN,visa,PAVEL BANYA,2
-STARAZAGORA,visa,PAVEL BANYA,1
+24,visa,PAVEL BANYA,1
 UNKNOWN,visa,BANITSA,1
 UNKNOWN,visa,UGARCHIN,1
 UNKNOWN,visa,TROYAN,7
@@ -6905,99 +6890,99 @@ UNKNOWN,visa,GRAMADA,1
 UNKNOWN,visa,BRUSARTSI,1
 UNKNOWN,visa,BOYCHINOVTSI,1
 UNKNOWN,visa,KULA,1
-STARAZAGORA,visa,RADNEVO,6
-MONTANA,visa,MEDKOVETS,1
-LOVECH,visa,BORIMA,1
+24,visa,RADNEVO,6
+12,visa,MEDKOVETS,1
+11,visa,BORIMA,1
 UNKNOWN,visa,RADNEVO,10
 UNKNOWN,visa,TOPOLOVGRAD,3
 UNKNOWN,visa,LUKOVIT,4
-LOVECH,visa,LUKOVIT,1
-LOVECH,visa,APRILTSI,1
+11,visa,LUKOVIT,1
+11,visa,APRILTSI,1
 UNKNOWN,visa,KAZANLAK,24
-STARAZAGORA,visa,KAZANLAK,14
+24,visa,KAZANLAK,14
 UNKNOWN,visa,KAPITAN PETKO VOIVODA,1
-KAZANLAK,visa,KAZANLAK,1
-LOVECH,visa,DOBRODAN,1
-VRATSA,visa,BOROVAN,1
+09,visa,KAZANLAK,1
+11,visa,DOBRODAN,1
+06,visa,BOROVAN,1
 UNKNOWN,visa,LESOVO,2
 UNKNOWN,visa,ARCHAR,1
 UNKNOWN,visa,CHERVEN BRYAG,5
 CHERVENBRYAG,visa,CHERVEN BRYAG,1
 UNKNOWN,visa,VIDIN,20
-MONTANA,visa,YAKIMOVO,1
+12,visa,YAKIMOVO,1
 UNKNOWN,visa,BOROVAN,1
 UNKNOWN,visa,ENINA,1
 UNKNOWN,visa,MAGLIZH,1
-STARAZAGORA,visa,MAGLIZH,1
+24,visa,MAGLIZH,1
 UNKNOWN,visa,VRABEVO,1
-VIDIN,visa,DUNAVTSI,1
+05,visa,DUNAVTSI,1
 UNKNOWN,visa,DUNAVTSI,1
 UNKNOWN,visa,NOVA ZAGORA,12
 UNKNOWN,visa,LOZNICA,1
 UNKNOWN,visa,HAYREDIN,1
-MONTANA,visa,VALCHEDRAM,1
-VRATSA,visa,BYALA SLATINA,2
+12,visa,VALCHEDRAM,1
+06,visa,BYALA SLATINA,2
 UNKNOWN,visa,LOM,8
-VIDIN,visa,VIDIN,16
+05,visa,VIDIN,16
 UNKNOWN,visa,DERMATSI VILLAGE,1
 UNKNOWN,visa,LOVECH,21
-LOVECH,visa,LOVECH,13
-MONTANA,visa,LOM,3
+11,visa,LOVECH,13
+12,visa,LOM,3
 UNKNOWN,visa,LOVETCH,1
 UNKNOWN,visa,ELHOVO,6
 UNKNOWN,visa,LOVECH LOVECH,1
-YAMBOL,visa,ELHOVO,2
+28,visa,ELHOVO,2
 UNKNOWN,visa,VALCHEDRAM,1
-SLIVEN,visa,NOVA ZAGORA,3
+20,visa,NOVA ZAGORA,3
 UNKNOWN,visa,KOZLODUY,10
-BURGAS,visa,NOVA ZAGORA,1
-STARAZAGORA,visa,NOVA ZAGORA,1
+02,visa,NOVA ZAGORA,1
+24,visa,NOVA ZAGORA,1
 UNKNOWN,visa,GABROVO,23
-GABROVO,visa,GABROVO,15
-GABROVO,visa,YANKOVTSI,1
+07,visa,GABROVO,15
+07,visa,YANKOVTSI,1
 UNKNOWN,visa,GABROVO GABROVO,1
 UNKNOWN,visa,NIKOLAEVO,1
 UNKNOWN,visa,SEVLIEVO,11
 UNKNOWN,visa,KNEZHA,3
-PLEVEN,visa,S. GORNI DABNIK,1
+15,visa,S. GORNI DABNIK,1
 UNKNOWN,visa,SOFRONIEVO,1
 UNKNOWN,visa,BUTAN,1
 UNKNOWN,visa,BREGOVO,1
-STARAZAGORA,visa,GURKOVO,2
+24,visa,GURKOVO,2
 UNKNOWN,visa,DOLNI DABNIK,2
-GABROVO,visa,SEVLIEVO,7
+07,visa,SEVLIEVO,7
 UNKNOWN,visa,PLACHKOVTSI,1
 SEVLIEVO,visa,SEVLIEVO,1
 UNKNOWN,visa,GORNA ORIAHOVICA,4
 UNKNOWN,visa,ISKAR,2
 UNKNOWN,visa,TRIAVNA,1
-GABROVO,visa,TRYAVNA,2
+07,visa,TRYAVNA,2
 UNKNOWN,visa,TRYAVNA,4
 UNKNOWN,visa,V. YASEN,1
-PLEVEN,visa,DOLNI DABNIK,1
+15,visa,DOLNI DABNIK,1
 UNKNOWN,visa,MIZIA,1
-LOVECH,visa,DOYRANTSI,1
+11,visa,DOYRANTSI,1
 UNKNOWN,visa,TVARDITSA,2
-VRATSA,visa,KOZLODUY,9
+06,visa,KOZLODUY,9
 UNKNOWN,visa,PLEVEN,62
-PLEVEN,visa,PLEVEN,27
+15,visa,PLEVEN,27
 UNKNOWN,visa,GLOJENE,1
 UNKNOWN,visa,KOZLODUY VRATSA,2
 UNKNOWN,visa,SELANOVTSI,1
-YAMBOL,visa,BEZMER,1
-GABROVO,visa,DRYANOVO,2
+28,visa,BEZMER,1
+07,visa,DRYANOVO,2
 UNKNOWN,visa,SHIVACHEVO,1
-YAMBOL,visa,OKOP,1
+28,visa,OKOP,1
 UNKNOWN,visa,PLEVEN PLEVEN,2
 UNKNOWN,visa,DOLNA MITROPOLIYA,2
-PLEVEN,visa,DOLNA MITROPOLIYA,1
-VRATSA,visa,ORYAKHOVO,2
+15,visa,DOLNA MITROPOLIYA,1
+06,visa,ORYAKHOVO,2
 UNKNOWN,visa,VELIKO TARNOVO,46
-YAMBOL,visa,YAMBOL,20
-SLIVEN,visa,SLIVEN,21
+28,visa,YAMBOL,20
+20,visa,SLIVEN,21
 UNKNOWN,visa,TRASTENIK,2
-VELIKOTURNOVO,visa,SUHINDOL,1
-SLIVEN,visa,DRAZHEVO,1
+04,visa,SUHINDOL,1
+20,visa,DRAZHEVO,1
 UNKNOWN,visa,PORDIM,1
 UNKNOWN,visa,KILIFAREVO,2
 UNKNOWN,visa,RUSE,66
@@ -7005,14 +6990,14 @@ UNKNOWN,visa,MALKO TARNOVO,3
 UNKNOWN,visa,LETNITSA,2
 UNKNOWN,visa,SLIVEN,35
 UNKNOWN,visa,SLIVEN SLIVEN,3
-VELIKOTARNOVO,visa,DEBELETS,1
-VELIKOTARNOVO,visa,BYALA CHERKVA,1
-VELIKOTARNOVO,visa,VELIKO TARNOVO,19
+04,visa,DEBELETS,1
+04,visa,BYALA CHERKVA,1
+04,visa,VELIKO TARNOVO,19
 UNKNOWN,visa,ELENA,3
-VELIKOTARNOVO,visa,ELENA,1
-VELIKOTURNOVO,visa,VELIKO TURNOVO,11
+04,visa,ELENA,1
+04,visa,VELIKO TURNOVO,11
 UNKNOWN,visa,V.TARNOVO,4
-VELIKOTARNOVO,visa,PAVLIKENI,3
+04,visa,PAVLIKENI,3
 PAVLIKENI,visa,PAVLIKENI,1
 UNKNOWN,visa,PAVLIKENI,6
 UNKNOWN,visa,SREDETS,5
@@ -7020,22 +7005,20 @@ UNKNOWN,visa,VELIKOTARNOVO,1
 UNKNOWN,visa,VELIKO TURNOVO,1
 UNKNOWN,visa,VELOKO TARNOVO,2
 UNKNOWN,visa,VELIKO TURNOVO VELIKO TURNOVO,1
-PLEVEN,visa,LEVSKI,5
+15,visa,LEVSKI,5
 UNKNOWN,visa,LEVSKI,2
-PLEVEN,visa,OBNOVA,1
+15,visa,OBNOVA,1
 UNKNOWN,visa,SAMOVODENE,1
-VELIKOTURNOVO,visa,LYASKOVETS,2
+04,visa,LYASKOVETS,4
 UNKNOWN,visa,LYASKOVETS VELIKO TURNOVO,1
-VELIKOTARNOVO,visa,LYASKOVETS,2
 UNKNOWN,visa,GORNA ORYAKHOVITSA,2
-VELIKOTARNOVO,visa,GORNA ORYAKHOVITSA,2
+04,visa,GORNA ORYAKHOVITSA,3
 UNKNOWN,visa,GORNA ORYAKHOVITSA VELIKO TURN,5
 UNKNOWN,visa,GORNA ORYAHOVITSA,6
 UNKNOWN,visa,G.ORYAHOVITSA,2
-VELIKOTURNOVO,visa,GORNA ORYAKHOVITSA,1
 UNKNOWN,visa,GORNA ORECHOVITSA,1
 UNKNOWN,visa,GORNA ORYAHOVITSA VELIKO TURNO,1
-YAMBOL,visa,STRALDZHA,1
+28,visa,STRALDZHA,1
 UNKNOWN,visa,STONE,1
 UNKNOWN,visa,STRALDJA,1
 UNKNOWN,visa,СОФИЯ,1
@@ -7049,140 +7032,137 @@ GORNAORYAHOVITSA,visa,GORNA ORYAHOVITSA,1
 UNKNOWN,visa,RESEN,1
 UNKNOWN,visa,NOVACHANE,1
 UNKNOWN,visa,MIZIYA,1
-VARNA,visa,ELENA,1
-VARNA,visa,VARNA,100
+03,visa,ELENA,1
+03,visa,VARNA,100
 UNKNOWN,visa,GULYANTSI,1
-VELIKOTARNOVO,visa,ZLATARITSA,1
-VELIKOTARNOVO,visa,DOLNA ORYAKHOVITSA,1
+04,visa,ZLATARITSA,1
+04,visa,DOLNA ORYAKHOVITSA,1
 UNKNOWN,visa,MOKREN,1
-SVISHTOV,visa,OVCHA MOGILA,1
+25,visa,OVCHA MOGILA,1
 UNKNOWN,visa,NIKOPOL,2
 UNKNOWN,visa,DEBELT,1
 UNKNOWN,visa,KOTEL,1
-BURGAS,visa,NOVO PANICHAREVO,1
+02,visa,NOVO PANICHAREVO,1
 UNKNOWN,visa,SINEMORETS,4
 UNKNOWN,visa,VELIKA,1
 UNKNOWN,visa,ST. VLAS,3
 UNKNOWN,visa,VARVARA,1
 UNKNOWN,visa,AHTOPOL,3
-BURGAS,visa,AHTOPOL,1
-BURGAS,visa,KARNOBAT,2
+02,visa,AHTOPOL,1
+02,visa,KARNOBAT,2
 UNKNOWN,visa,KARNOBAT,13
 UNKNOWN,visa,SUNGURLARE,3
 UNKNOWN,visa,TSAREVO,3
 UNKNOWN,visa,POLSKI TRAMBESH,3
 UNKNOWN,visa,MICHURIN BURGAS,1
-BURGAS,visa,TZAREVO,1
-BURGAS,visa,TSAREVO,1
-VELIKOTARNOVO,visa,P. TRAMBESH,1
+02,visa,TZAREVO,1
+02,visa,TSAREVO,1
+04,visa,P. TRAMBESH,1
 UNKNOWN,visa,CAREVO,1
 UNKNOWN,visa,BOLIAROVO,1
 UNKNOWN,visa,STRAZHITSA,2
 UNKNOWN,visa,BELENE,2
-BURGAS,visa,LOZENETS,3
+02,visa,LOZENETS,3
 UNKNOWN,visa,LOZENETS,1
-PLEVEN,visa,BELENE,1
+15,visa,BELENE,1
 UNKNOWN,visa,KITEN,13
 UNKNOWN,visa,KRAPETS,1
 UNKNOWN,visa,PRIMORSKO,16
-BURGAS,visa,KITEN,1
-SOZOPOL,visa,KITEN,1
-BURGAS,visa,BURGAS,54
+02,visa,KITEN,1
+07,visa,KITEN,1
+02,visa,BURGAS,54
 UNKNOWN,visa,PERUSHTICA,1
 UNKNOWN,visa,T,1
-BURGAS,visa,PRIMORSKO,5
+02,visa,PRIMORSKO,5
 UNKNOWN,visa,ANTONOVO,2
-TURGOVISHTE,visa,ANTONOVO,1
+25,visa,ANTONOVO,1
 UNKNOWN,visa,SVISHTOV,13
 UNKNOWN,visa,SVISTOV,1
-VELIKOTURNOVO,visa,SVISHTOV,3
-VELIKOTARNOVO,visa,SVISHTOV,5
+04,visa,SVISHTOV,8
 UNKNOWN,visa,BALGOEVGRAD,1
 UNKNOWN,visa,BOURGAS,7
 UNKNOWN,visa,BURGAS BURGAS,9
 UNKNOWN,visa,RAVADINOVO,1
-BURGAS,visa,KRUSHEVEC,1
-TURGOVISHTE,visa,OMURTAG,3
+02,visa,KRUSHEVEC,1
+25,visa,OMURTAG,5
 UNKNOWN,visa,SOZOPOL,20
-RUSE,visa,BYALA,1
+18,visa,BYALA,1
 UNKNOWN,visa,BYALA (RUSE),1
 UNKNOWN,visa,OMURTAG,2
-TARGOVISHTE,visa,OMURTAG,2
-RUSE,visa,TSENOVO,2
-SOZOPOL,visa,CHERNOMORETS,1
-BURGAS,visa,TCERNOMORETS,1
+18,visa,TSENOVO,2
+07,visa,CHERNOMORETS,1
+02,visa,TCERNOMORETS,1
 UNKNOWN,visa,CHERNOMOREC,1
 UNKNOWN,visa,BLACK SEA MAN,1
-BURGAS,visa,CHERNOMORETS,1
+02,visa,CHERNOMORETS,1
 UNKNOWN,visa,CHERNOMORETS,5
-BURGAS,visa,SOZOPOL,4
-SOZOPOL,visa,SOZOPOL,1
+02,visa,SOZOPOL,4
+07,visa,SOZOPOL,1
 UNKNOWN,visa,POPOVO,6
-BURGAS,visa,AYTOS,3
+02,visa,AYTOS,3
 UNKNOWN,visa,AYTOS,9
 UNKNOWN,visa,AITOS,2
-TARGOVISHTE,visa,VODITSA,1
-BURGAS,visa,SARAFOVO,1
+25,visa,VODITSA,1
+02,visa,SARAFOVO,1
 UNKNOWN,visa,SARAFOVO,2
 UNKNOWN,visa,BOROVO,2
-RUSE,visa,BOROVO,1
+18,visa,BOROVO,1
 UNKNOWN,visa,VARBITSA,1
 UNKNOWN,visa,SUVOROVO,3
 UNKNOWN,visa,POMORIE,16
-BURGAS,visa,POMORIE,7
+02,visa,POMORIE,7
 UNKNOWN,visa,LYULYAKOVO,2
-BURGAS,visa,YABALCHEVO,1
-TARGOVISHTE,visa,POPOVO,4
-TURGOVISHTE,visa,POPOVO,1
+02,visa,YABALCHEVO,1
+25,visa,POPOVO,5
 UNKNOWN,visa,RUEN,2
 UNKNOWN,visa,DVE MOGILI,1
-RUSE,visa,DVE MOGILI,1
-TARGOVISHTE,visa,OPAKA,1
+18,visa,DVE MOGILI,1
+25,visa,OPAKA,1
 DVEMOGILI,visa,DVE MOGILI,1
 UNKNOWN,visa,AKHELOY,1
-TARGOVISHTE,visa,TARGOVISHTE,13
+25,visa,TARGOVISHTE,13
 UNKNOWN,visa,AHELOY,2
 UNKNOWN,visa,TURGOVISHTE TURGOVISHTE,1
-TURGOVISHTE,visa,TURGOVISHTE,2
+25,visa,TURGOVISHTE,2
 UNKNOWN,visa,RAVDA,21
 NESEBAR,visa,RAVDA,1
 UNKNOWN,visa,NESEBAR,49
 UNKNOWN,visa,RAVDA BURGAS,1
-BURGAS,visa,NESEBAR,9
+02,visa,NESEBAR,9
 NESEBAR,visa,NESEBAR,4
-BURGAS,visa,TRANAK,1
-BURGAS,visa,S. TANKOVO,1
-SHUMEN,visa,VELIKI PRESLAV,3
+02,visa,TRANAK,1
+02,visa,S. TANKOVO,1
+27,visa,VELIKI PRESLAV,3
 UNKNOWN,visa,TRANAK,1
 UNKNOWN,visa,SUNNY BEACH,20
-SHUMEN,visa,DRAGOEVO,1
-BURGAS,visa,SLANCHEV BRYAG,1
+27,visa,DRAGOEVO,1
+02,visa,SLANCHEV BRYAG,1
 UNKNOWN,visa,SMYADOVO,2
 UNKNOWN,visa,KK SLANCHEV BRYAG,2
 UNKNOWN,visa,SUNNY BEACH RESORT,5
 NESEBAR,visa,SLANCHEV BRYAG,3
 UNKNOWN,visa,SLANCHEV BRYAG,1
 UNKNOWN,visa,SVETI VLAS,3
-BURGAS,visa,SVETI VLAS,2
+02,visa,SVETI VLAS,2
 NESEBAR,visa,SVETI VLAS,3
 UNKNOWN,visa,VELIKI PRESLAV,1
 UNKNOWN,visa,ELENITE,2
-RAZGRAD,visa,LOZNITSA,1
+17,visa,LOZNITSA,1
 UNKNOWN,visa,RAZGRAD,23
 UNKNOWN,visa,DEBELETS,1
 UNKNOWN,visa,DALGOPOL,1
 UNKNOWN,visa,EZERCHE,1
-RAZGRAD,visa,TSAR KALOYAN,2
-SHUMEN,visa,SHUMEN,21
-RUSE,visa,SHTRAKLEVO,1
-RUSE,visa,RUSE,50
-RUSE,visa,BASARBOVO,1
+17,visa,TSAR KALOYAN,2
+27,visa,SHUMEN,21
+18,visa,SHTRAKLEVO,1
+18,visa,RUSE,50
+18,visa,BASARBOVO,1
 UNKNOWN,visa,PARVOMAI,1
 UNKNOWN,visa,SHOUMEN,1
-VARNA,visa,DALGOPOL,1
+03,visa,DALGOPOL,1
 UNKNOWN,visa,KIUSTENDIL,1
 UNKNOWN,visa,KAMENO,1
-RAZGRAD,visa,RAZGRAD,12
+17,visa,RAZGRAD,12
 UNKNOWN,visa,TSONEVO,1
 UNKNOWN,visa,ROUSSE,6
 UNKNOWN,visa,RUSE RUSE,4
@@ -7193,7 +7173,7 @@ UNKNOWN,visa,OBZOR,17
 NESEBAR,visa,OBZOR,1
 UNKNOWN,visa,RASGRAD,1
 UNKNOWN,visa,VETOVO,1
-RUSE,visa,VETOVO,1
+18,visa,VETOVO,1
 UNKNOWN,visa,SENOVO,1
 UNKNOWN,visa,MADARA,1
 UNKNOWN,visa,S.CHERVENA VODA,1
@@ -7201,54 +7181,53 @@ UNKNOWN,visa,DOLNI CHIFLIK,2
 UNKNOWN,visa,BREZITSA,1
 UNKNOWN,visa,PROVADIA,1
 UNKNOWN,visa,SAMUIL,2
-RAZGRAD,visa,SAMUIL,1
+17,visa,SAMUIL,1
 UNKNOWN,visa,NOVO SELO,1
 UNKNOWN,visa,HITRINO,2
 UNKNOWN,visa,KASPICHAN,1
-SHUMEN,visa,KASPICHAN,1
-RUSE,visa,NIKOLOVO,1
+27,visa,KASPICHAN,1
+18,visa,NIKOLOVO,1
 UNKNOWN,visa,FOTINOVO,1
 UNKNOWN,visa,GLODZHEVO,1
 GLODZHEVO,visa,GLODZHEVO,1
-VARNA,visa,PROVADIYA,1
-VARNENSKA,visa,PROVADIYA,1
+03,visa,PROVADIYA,2
 UNKNOWN,visa,TETOVO,1
 UNKNOWN,visa,SHKORPILOVTSI,1
 UNKNOWN,visa,NOVI PAZAR,7
-SHUMEN,visa,NOVI PAZAR,3
+27,visa,NOVI PAZAR,3
 UNKNOWN,visa,YIMBOL,1
 UNKNOWN,visa,OSTROVO,1
 UNKNOWN,visa,КОРТЕН,1
 UNKNOWN,visa,DEVNYA,8
 UNKNOWN,visa,DEVNIA,3
-RUSE,visa,SLIVO POLE,1
+18,visa,SLIVO POLE,1
 UNKNOWN,visa,SLIVO POLE,1
 UNKNOWN,visa,KUBRAT,4
-RAZGRAD,visa,KUBRAT,1
-VARNA,visa,DEVNIA,1
+17,visa,KUBRAT,1
+03,visa,DEVNIA,1
 KUBRAT,visa,KUBRAT,1
-VARNA,visa,DEVNYA,2
-VARNA,visa,BELOSLAV,2
+03,visa,DEVNYA,2
+03,visa,BELOSLAV,2
 UNKNOWN,visa,BELOSLAV,1
-RAZGRAD,visa,MALAK POROVETS,1
+17,visa,MALAK POROVETS,1
 UNKNOWN,visa,ZAVET,1
-RAZGRAD,visa,ZAVET,1
+17,visa,ZAVET,1
 UNKNOWN,visa,GOL. VRANOVO,1
-VARNA,visa,SUVOROVO,1
+03,visa,SUVOROVO,1
 UNKNOWN,visa,EZEROVO,1
-RAZGRAD,visa,ISPERIH,2
+17,visa,ISPERIH,2
 UNKNOWN,visa,KABLESHKOVO,1
 UNKNOWN,visa,KAOLINOVO,2
 IGNATIEVO,visa,IGNATIEVO,1
 UNKNOWN,visa,GR. IGNATIEVO,1
-VARNA,visa,IGNATIEVO,1
+03,visa,IGNATIEVO,1
 UNKNOWN,visa,NIKOLA KOZLEVO,2
 UNKNOWN,visa,PRISTOE,1
 VN,visa,VARNA,1
 UNKNOWN,visa,VALCHI DOL,2
-VARNA,visa,SHKORPILOVTSI,1
+03,visa,SHKORPILOVTSI,1
 UNKNOWN,visa,VARNA VARNA,3
-VARNA,visa,AKSAKOVO,2
+03,visa,AKSAKOVO,2
 UNKNOWN,visa,GOLDEN SANDS,3
 UNKNOWN,visa,TODOR IKONOMOVO,1
 UNKNOWN,visa,SWETI KONSTANTIN I SWETA ELENA,2
@@ -7257,342 +7236,341 @@ UNKNOWN,visa,TUTRAKAN,2
 UNKNOWN,visa,KONSTANTIN I ELENA,1
 UNKNOWN,visa,SV.SV.KONSTANTIN I ELENA,1
 UNKNOWN,visa,ORESHAK,1
-SILISTRA,visa,GLAVINITSA,1
-SILISTRA,visa,TUTRAKAN,1
-RUSE,visa,TUTRAKAN,1
+19,visa,GLAVINITSA,1
+19,visa,TUTRAKAN,1
+18,visa,TUTRAKAN,1
 UNKNOWN,visa,YAREBITSA SILISTRA,1
-VARNA,visa,ZLATNI PYASATSI,1
+03,visa,ZLATNI PYASATSI,1
 UNKNOWN,visa,ZLATNI PIASATSI,1
 UNKNOWN,visa,BENKOVSKI,1
 UNKNOWN,visa,PANAGIURISHTE,1
 UNKNOWN,visa,GOLDEN SANDS RESORT,1
-SILISTRA,visa,DULOVO,5
+19,visa,DULOVO,5
 UNKNOWN,visa,KRANEVO,12
 UNKNOWN,visa,GLAVINITSA,1
 UNKNOWN,visa,SUKHODOL,1
 UNKNOWN,visa,ALBENA,5
-DOBRICH,visa,ALBENA,3
+08,visa,ALBENA,3
 UNKNOWN,visa,KARAPELIT,1
 UNKNOWN,visa,BALCHIK,16
 UNKNOWN,visa,TERVEL,4
-DOBRICH,visa,TERVEL,3
+08,visa,TERVEL,3
 UNKNOWN,visa,OBROCHISHTE,1
 UNKNOWN,visa,DOBRICH,29
 UNKNOWN,visa,DOBRICH DOBRICH,1
-DOBRICH,visa,BALCHIK,7
+08,visa,BALCHIK,7
 UNKNOWN,visa,SITOVO,1
-DOBRICH,visa,TOPOLA,1
+08,visa,TOPOLA,1
 UNKNOWN,visa,KAVARNA,9
-SILISTRA,visa,PROFESOR-ISHIRKOVO,1
+19,visa,PROFESOR-ISHIRKOVO,1
 UNKNOWN,visa,TOPOLA,1
 UNKNOWN,visa,DRIANOVO,1
 UNKNOWN,visa,CHERVEN BRIAG,1
-SILISTRA,visa,SILISTRA,8
+19,visa,SILISTRA,8
 UNKNOWN,visa,OVCHAROVO,1
-DOBRICH,visa,KAVARNA,2
+08,visa,KAVARNA,2
 UNKNOWN,visa,KRUSHARI,1
-DOBRICH,visa,KRUSHARI,1
+08,visa,KRUSHARI,1
 SI,visa,SILISTRA,1
 UNKNOWN,visa,GENERAL TOSHEVO,2
-GENERALTOSHEVO,visa,GENERAL TOSHEVO,1
+27,visa,GENERAL TOSHEVO,1
 UNKNOWN,visa,DRYANOVO,1
 UNKNOWN,visa,KARDAM,1
 UNKNOWN,visa,TYULENOVO,1
-DOBRICH,visa,SHABLA,1
+08,visa,SHABLA,1
 UNKNOWN,visa,SHABLA,1
 UNKNOWN,visa,DURANKULAK,1
 UNKNOWN,vivacom_bg,unknown,198
 UNKNOWN,western_union,Plovdiv,2
-VARNA,western_union,Bozveliysko,2
-PAZARDZHIK,western_union,Velingrad,6
-PAZARDZHIK,western_union,Varvara,1
-BURGAS,western_union,Aytos,3
-VARNA,western_union,Varna,5
-PLOVDIV,western_union,Brestovitsa,1
+03,western_union,Bozveliysko,2
+13,western_union,Velingrad,6
+13,western_union,Varvara,1
+02,western_union,Aytos,3
+03,western_union,Varna,5
+16,western_union,Brestovitsa,1
 UNKNOWN,western_union,Panagyurishte,2
-HASKOVO,western_union,Harmanli,9
-DOBRICH,western_union,Shabla,1
-BURGAS,western_union,Aitos,1
-SMOLYAN,western_union,Devin,1
-HASKOVO,western_union,Haskovo,17
+26,western_union,Harmanli,9
+08,western_union,Shabla,1
+02,western_union,Aitos,1
+21,western_union,Devin,1
+26,western_union,Haskovo,17
 UNKNOWN,western_union,Haskovo,1
-VARNA,western_union,Beloslav,1
-DOBRICH,western_union,Kardam,1
-BLAGOEVGRAD,western_union,Bansko,7
-DOBRICH,western_union,General Toshevo,3
-BLAGOEVGRAD,western_union,Simitli,2
-PLOVDIV,western_union,Laki,1
-HASKOVO,western_union,Mineralni Bani,1
-BURGAS,western_union,Karnobat,3
-HASKOVO,western_union,Dimitrovgrad,6
-DOBRICH,western_union,Dobrich,18
-YAMBOL,western_union,Yambol,13
+03,western_union,Beloslav,1
+08,western_union,Kardam,1
+01,western_union,Bansko,7
+08,western_union,General Toshevo,3
+01,western_union,Simitli,2
+16,western_union,Laki,1
+26,western_union,Mineralni Bani,1
+02,western_union,Karnobat,3
+26,western_union,Dimitrovgrad,6
+08,western_union,Dobrich,18
+28,western_union,Yambol,13
 UNKNOWN,western_union,Dobrich,1
-BLAGOEVGRAD,western_union,Blagoevgrad,13
-VARNA,western_union,Dalgopol,1
-VARNA,western_union,Devnya,2
-PLEVEN,western_union,Levski,8
-STARAZAGORA,western_union,Galabovo,2
-BLAGOEVGRAD,western_union,Razlog,3
-VARNA,western_union,Provadia,3
-YAMBOL,western_union,Straldzha,2
-VARNA,western_union,Provadiya,1
-BLAGOEVGRAD,western_union,Belitsa,1
-VARNA,western_union,Suvorovo,1
-PLOVDIV,western_union,Asenovgrad,9
-PAZARDZHIK,western_union,Nova Mahala,1
-PLOVDIV,western_union,Parvomai,2
-PLOVDIV,western_union,Parvomay,2
-BLAGOEVGRAD,western_union,Yakoruda,1
-STARAZAGORA,western_union,Radnevo,3
-PAZARDZHIK,western_union,Rakitovo,2
-VARNA,western_union,Vetrino,1
-PLOVDIV,western_union,Purvomay,1
-BURGAS,western_union,Sungurlare,1
-SLIVEN,western_union,Kermen,1
-PAZARDZHIK,western_union,Peshtera,6
-PLOVDIV,western_union,Krichim,1
-PAZARDZHIK,western_union,Kostandovo,1
-PLOVDIV,western_union,Perushtitsa,1
-STARAZAGORA,western_union,Chirpan,4
-PAZARDZIK,western_union,Dorkovo,1
-PLOVDIV,western_union,Plovdiv,91
-SOFIACITY,western_union,Sofia,211
-KYUSTENDIL,western_union,Kyustendil,8
-KYUSTENDIL,western_union,Kjustendil,1
-SHUMEN,western_union,Smyyadovo,1
-PLOVDIV,western_union,Novo Selo,1
-VARNA,western_union,V Belogradetz,1
-PLOVDIV,western_union,Stamboliyski,1
-PLOVDIV,western_union,Stamboliiski,2
-SLIVEN,western_union,Nova Zagora,7
-PLOVDIV,western_union,Sofia,1
-PLOVDIV,western_union,Yoakim Gruevo,1
-SLIVEN,western_union,Sliven,14
-PAZARDZHIK,western_union,Govedare,1
-PAZARDZHIK,western_union,V Govedare,1
-STARAZAGORA,western_union,Stara Zagora,30
-PAZARDZHIK,western_union,V Aleko Konstantinovo,1
-KYUSTENDIL,western_union,Dupnitsa,5
-PAZARDZHIK,western_union,Pazardzhik,23
-PAZARDZHIK,western_union,Pazardjik,1
-PAZARDZHIK,western_union,Malo Konare,1
-PAZARDZHIK,western_union,Pazarjik,2
-PAZARDZHIK,western_union,Pazardzik,3
-SHUMEN,western_union,Novi Pazar,9
-KYUSTENDIL,western_union,Dupnitza,1
-PAZARDZHIK,western_union,Bratanitsa,1
-PLOVDIV,western_union,Rakovski,3
-PLOVDIV,western_union,Stryama,1
-TARGOVISHTE,western_union,Varbitsa,1
-SHUMEN,western_union,Varbitsa,1
-PAZARDZHIK,western_union,Belovo,1
-KYUSTENDIL,western_union,Bobov Dol,2
-SOFIACITY,western_union,Borovetc,1
-DOBRICH,western_union,Orlyak,1
-DOBRICH,western_union,S Zarnevo,1
-PLOVDIV,western_union,Saedinenie,1
-SOFIAPROVINCE,western_union,Borovets,1
-DOBRICH,western_union,Tervel,2
-SLIVEN,western_union,Kotel,2
-SHUMEN,western_union,Shumen,29
-SHUMEN,western_union,Veliki Preslav,2
-SHUMEN,western_union,Nikola Kozlevo,2
-SHUMEN,western_union,Voyvoda,1
-SHUMEN,western_union,Venetc,1
-SLIVEN,western_union,Yablanovo,1
-SOFIAPROVINCE,western_union,Dolna Banya,1
-PLOVDIV,western_union,Kaloyanovo,1
-SOFIAPROVINCE,western_union,Samokov,4
-SOFIAPROVINCE,western_union,Kostenets,1
-STARAZAGORA,western_union,Yagoda,2
-STARAZAGORA,western_union,Nikolaevo,1
-SHUMEN,western_union,Todor Ikonomovo,1
-STARAZAGORA,western_union,Gurkovo,2
-STARAZAGORA,western_union,Maglish,1
-SHUMEN,western_union,Kaolinovo,2
-BURGAS,western_union,Slanchev Bryag,8
-SOFIAPROVINCE,western_union,Ihtiman,1
-SOFIA,western_union,Ihtiman,1
-STARAZAGORA,western_union,Kazanlak,5
+01,western_union,Blagoevgrad,13
+03,western_union,Dalgopol,1
+03,western_union,Devnya,2
+15,western_union,Levski,8
+24,western_union,Galabovo,2
+01,western_union,Razlog,3
+03,western_union,Provadia,3
+28,western_union,Straldzha,2
+03,western_union,Provadiya,1
+01,western_union,Belitsa,1
+03,western_union,Suvorovo,1
+16,western_union,Asenovgrad,9
+13,western_union,Nova Mahala,1
+16,western_union,Parvomai,2
+16,western_union,Parvomay,2
+01,western_union,Yakoruda,1
+24,western_union,Radnevo,3
+13,western_union,Rakitovo,2
+03,western_union,Vetrino,1
+16,western_union,Purvomay,1
+02,western_union,Sungurlare,1
+20,western_union,Kermen,1
+13,western_union,Peshtera,6
+16,western_union,Krichim,1
+13,western_union,Kostandovo,1
+16,western_union,Perushtitsa,1
+24,western_union,Chirpan,4
+13,western_union,Dorkovo,1
+16,western_union,Plovdiv,91
+22,western_union,Sofia,216
+10,western_union,Kyustendil,8
+10,western_union,Kjustendil,1
+27,western_union,Smyyadovo,1
+16,western_union,Novo Selo,1
+03,western_union,V Belogradetz,1
+16,western_union,Stamboliyski,1
+16,western_union,Stamboliiski,2
+20,western_union,Nova Zagora,7
+16,western_union,Sofia,1
+16,western_union,Yoakim Gruevo,1
+20,western_union,Sliven,14
+13,western_union,Govedare,1
+13,western_union,V Govedare,1
+24,western_union,Stara Zagora,30
+13,western_union,V Aleko Konstantinovo,1
+10,western_union,Dupnitsa,5
+13,western_union,Pazardzhik,23
+13,western_union,Pazardjik,1
+13,western_union,Malo Konare,1
+13,western_union,Pazarjik,2
+13,western_union,Pazardzik,3
+27,western_union,Novi Pazar,9
+10,western_union,Dupnitza,1
+13,western_union,Bratanitsa,1
+16,western_union,Rakovski,3
+16,western_union,Stryama,1
+25,western_union,Varbitsa,1
+27,western_union,Varbitsa,1
+13,western_union,Belovo,1
+10,western_union,Bobov Dol,2
+22,western_union,Borovetc,1
+08,western_union,Orlyak,1
+08,western_union,S Zarnevo,1
+16,western_union,Saedinenie,1
+23,western_union,Borovets,1
+08,western_union,Tervel,2
+20,western_union,Kotel,2
+27,western_union,Shumen,29
+27,western_union,Veliki Preslav,2
+27,western_union,Nikola Kozlevo,2
+27,western_union,Voyvoda,1
+27,western_union,Venetc,1
+20,western_union,Yablanovo,1
+23,western_union,Dolna Banya,1
+16,western_union,Kaloyanovo,1
+23,western_union,Samokov,4
+23,western_union,Kostenets,1
+24,western_union,Yagoda,2
+24,western_union,Nikolaevo,1
+27,western_union,Todor Ikonomovo,1
+24,western_union,Gurkovo,2
+24,western_union,Maglish,1
+27,western_union,Kaolinovo,2
+02,western_union,Slanchev Bryag,8
+23,western_union,Ihtiman,1
+22,western_union,Ihtiman,1
+24,western_union,Kazanlak,5
 UNKNOWN,western_union,Kazanlak,1
-PERNIK,western_union,Radomir,2
-TARGOVISHTE,western_union,Omurtag,5
-SILISTRA,western_union,Dulovo,5
-TARGOVISHTE,western_union,Targovishte,9
-SILISTRA,western_union,Silistra,7
-PERNIK,western_union,Pernik,12
-STARAZAGORA,western_union,Pavel Banya,2
-PLOVDIV,western_union,Hisar,1
-PAZARDZHIK,western_union,Panagyurishte,5
-PAZARDZHIK,western_union,Strelcha,2
-VELIKOTARNOVO,western_union,Elena,2
-SOFIACITY,western_union,Sofia City,30
-STARAZAGORA,western_union,Gorno Sahrane,1
-PLOVDIV,western_union,Karlovo,5
-RAZGRAD,western_union,Loznitsa,1
-SOFIA,western_union,Sofia,5
-RAZGRAD,western_union,Isperih,5
-TARGOVISHTE,western_union,Antonovo,2
-SOFIAPROVINCE,western_union,Bankya,1
-SOFIAPROVINCE,western_union,Sofia,1
-SOFIA,western_union,Lesnovo,1
-SOFIACITY,western_union,Bankya,1
-SOFIAPROVINCE,western_union,Koprivshtitsa,1
+14,western_union,Radomir,2
+25,western_union,Omurtag,5
+19,western_union,Dulovo,5
+25,western_union,Targovishte,9
+19,western_union,Silistra,7
+14,western_union,Pernik,12
+24,western_union,Pavel Banya,2
+16,western_union,Hisar,1
+13,western_union,Panagyurishte,5
+13,western_union,Strelcha,2
+04,western_union,Elena,2
+22,western_union,Sofia City,30
+24,western_union,Gorno Sahrane,1
+16,western_union,Karlovo,5
+17,western_union,Loznitsa,1
+17,western_union,Isperih,5
+25,western_union,Antonovo,2
+23,western_union,Bankya,1
+23,western_union,Sofia,1
+22,western_union,Lesnovo,1
+22,western_union,Bankya,1
+23,western_union,Koprivshtitsa,1
 UNKNOWN,western_union,Sofia,1
-VELIKOTARNOVO,western_union,Zlataritsa,1
-RAZGRAD,western_union,Yasenovets,1
-SOFIAPROVINCE,western_union,Elin Pelin,1
-SOFIAPROVINCE,western_union,Petkovo,1
-RAZGRAD,western_union,Razgrad,11
-SILISTRA,western_union,Glavinitsa,2
-SOFIAPROVINCE,western_union,Bozhurishte,1
-GABROVO,western_union,Gabrovo,6
-VELIKOTARNOVO,western_union,Kilifarevo,1
-SOFIAPROVINCE,western_union,Zlatitsa,1
-TARGOVISHTE,western_union,Popovo,5
-SOFIAPROVINCE,western_union,Kostinbrod,2
-RAZGRAD,western_union,Zavet,2
-SOFIAPROVINCE,western_union,Pirdop,1
-SOFIACITY,western_union,Pirdop,1
-RUSE,western_union,Golyamo Vranovo,1
-VELIKOTARNOVO,western_union,Lyaskovets,1
-SOFIAPROVINCE,western_union,Novi Iskar,1
-VELIKOTARNOVO,western_union,Strazhitsa,1
-GABROVO,western_union,Dryanovo,1
-VELIKOTARNOVO,western_union,Veliko Turnovo,1
-VELIKOTARNOVO,western_union,Veliko Tarnovo,17
-SOFIA,western_union,Svetovrachene,1
-VELIKOTARNOVO,western_union,Varbitsa,1
-VRATSA,western_union,Vratsa,15
-RUSE,western_union,Opaka,1
-VELIKOTARNOVO,western_union,Gorna Oryahovitsa,7
-VELIKOTARNOVO,western_union,Gorna Oryahovitza,1
-VELIKOTARNOVO,western_union,Gorna Oriahovitsa,1
-RAZGRAD,western_union,Kubrat,4
-VELIKOTARNOVO,western_union,Kamen,1
-SOFIAPROVINCE,western_union,Etropole,1
-GABROVO,western_union,Sevlievo,6
-TARGOVISHTE,western_union,Opaka,1
-LOVECH,western_union,Troian,1
-LOVECH,western_union,Troyan,2
-SOFIAPROVINCE,western_union,Botevgrad,5
-SILISTRA,western_union,Tutrakan,4
-RUSE,western_union,Glodzhevo,2
-SOFIAPROVINCE,western_union,Svoge,1
-RAZGRAD,western_union,Tsar Kaloyan,1
-LOVECH,western_union,Teteven,2
-RUSE,western_union,Baniska,1
-VELIKOTARNOVO,western_union,Petko Karavelovo,1
-RUSE,western_union,Smirnenski,1
-RUSE,western_union,Smirnensk,1
-VELIKOTARNOVO,western_union,Pavlikeni,4
-VELIKOTARNOVO,western_union,Polski Trambesh,4
-VELIKOTARNOVO,western_union,Radanovo,1
-RUSE,western_union,Tetovo,1
-VELIKOTARNOVO,western_union,Suhindol,1
-RUSE,western_union,Borovo,1
-RUSE,western_union,Byala,2
-LOVECH,western_union,Yablanitsa,1
-LOVECH,western_union,Lovech,6
-RUSE,western_union,Chervena Voda,1
-MONTANA,western_union,Varshets,2
-LOVECH,western_union,Lesidren,1
-RAZGRAD,western_union,Seslav,1
-RUSE,western_union,Vetovo,2
-RUSE,western_union,Tsenovo,2
-VRATSA,western_union,Mezdra,5
-RUSE,western_union,Dve Mogili,1
-VELIKOTARNOVO,western_union,Varbovka,1
-RUSE,western_union,Ruse,47
-PLEVEN,western_union,Asenovtsi,1
-PLEVEN,western_union,Trastenik,2
-RUSE,western_union,Nikolovo,1
-RUSE,western_union,Slivo Pole,2
-LOVECH,western_union,Lukovit,4
-RUSE,western_union,Rousse,3
-VRATSA,western_union,Vratza,1
-RUSE,western_union,Russe,1
-PLEVEN,western_union,Cherven Bryag,5
-PLEVEN,western_union,Cherven Briag,1
-MONTANA,western_union,Montana,8
-PLEVEN,western_union,Pordim,1
-VELIKOTARNOVO,western_union,Svishtov,4
-PLEVEN,western_union,Slavyanovo,2
-PLEVEN,western_union,Pleven,22
-PLEVEN,western_union,Dolni Dabnik,1
-VRATSA,western_union,Borovan,1
-PLEVEN,western_union,Belene,2
-VRATSA,western_union,Byala Slatina,4
-PLEVEN,western_union,Bozhuritsa,1
-MONTANA,western_union,Medkovets,1
-MONTANA,western_union,Brusartsi,1
-PLEVEN,western_union,Iskar,1
-VIDIN,western_union,Archar,1
-MONTANA,western_union,Vasilovtsi,1
-PLEVEN,western_union,Knezha,3
-PLEVEN,western_union,Kneja,1
-VRATSA,western_union,Tarnava,1
-MONTANA,western_union,Staliyska Mahala,1
-PLEVEN,western_union,Gulyantsi,2
-PLEVEN,western_union,Staversti,1
-PLEVEN,western_union,Nikopol,1
-MONTANA,western_union,Valchedram,3
-VIDIN,western_union,Vidin,9
-MONTANA,western_union,Lom,5
-VRATSA,western_union,Glozhene,1
-MONTANA,western_union,Kovachitsa,1
-VRATSA,western_union,Kozloduy,2
-VRATSA,western_union,Oryahovo,1
-VRATSA,western_union,Kozlodui,1
-BLAGOEVGRAD,western_union,Gotse Delchev,6
-VARNA,western_union,Dolni Chiflik,2
-VARNA,western_union,Pchelnik,1
-BLAGOEVGRAD,western_union,Sandanski,3
-BLAGOEVGRAD,western_union,Debren,1
-PLOVDIV,western_union,Sadovo,1
-BLAGOEVGRAD,western_union,Satovcha,4
-BLAGOEVGRAD,western_union,Hadzhidimovo,1
-BLAGOEVGRAD,western_union,Ablanitsa,1
-BLAGOEVGRAD,western_union,Valkosel,1
-SMOLYAN,western_union,Dospat,1
-BURGAS,western_union,Sveti Vlas,1
-BURGAS,western_union,Tunkovo,1
-SMOLYAN,western_union,Borino,1
-BURGAS,western_union,Ravda,2
-BURGAS,western_union,Kableshkovo,2
-BURGAS,western_union,Karanovo,1
-BURGAS,western_union,Nesebar,3
-BURGAS,western_union,Pomorie,6
-BURGAS,western_union,Kameno,2
-BURGAS,western_union,Burgas,28
-SMOLYAN,western_union,Chepelare,1
-BURGAS,western_union,Bourgas,6
-BURGAS,western_union,Chernomorets,1
-BURGAS,western_union,Sozopol,4
-SMOLYAN,western_union,Smolyan  Raykovo,1
-SMOLYAN,western_union,Smolyan,2
-SMOLYAN,western_union,Smolian,1
-BURGAS,western_union,Primorsko,1
-BURGAS,western_union,Sredetz,1
-SMOLYAN,western_union,Rudozem,1
-BURGAS,western_union,Kiten,1
-YAMBOL,western_union,Elhovo,3
-KARDZHALI,western_union,Chernoochene,1
-BURGAS,western_union,Tsarevo,1
-SMOLYAN,western_union,Madan,1
-KARDZHALI,western_union,Ardino,1
-BURGAS,western_union,Ahtopol,1
-KARDZHALI,western_union,Kardzhali,13
-KARDZHALI,western_union,Kardjali,1
-KARDZHALI,western_union,Kurdzhali,2
-HASKOVO,western_union,Lyubimets,2
-KARDZHALI,western_union,Momchilgrad,3
-BURGAS,western_union,Malko Tarnovo,1
-YAMBOL,western_union,Lesovo,1
-KARDZHALI,western_union,Dzhebel,2
-SMOLYAN,western_union,Zlatograd,1
-KARDZHALI,western_union,Kirkovo,1
-HASKOVO,western_union,Svilengrad,5
-KARDZHALI,western_union,Krumovgrad,2
-HASKOVO,western_union,Kapitan Andreevo,1
+04,western_union,Zlataritsa,1
+17,western_union,Yasenovets,1
+23,western_union,Elin Pelin,1
+23,western_union,Petkovo,1
+17,western_union,Razgrad,11
+19,western_union,Glavinitsa,2
+23,western_union,Bozhurishte,1
+07,western_union,Gabrovo,6
+04,western_union,Kilifarevo,1
+23,western_union,Zlatitsa,1
+25,western_union,Popovo,5
+23,western_union,Kostinbrod,2
+17,western_union,Zavet,2
+23,western_union,Pirdop,1
+22,western_union,Pirdop,1
+18,western_union,Golyamo Vranovo,1
+04,western_union,Lyaskovets,1
+23,western_union,Novi Iskar,1
+04,western_union,Strazhitsa,1
+07,western_union,Dryanovo,1
+04,western_union,Veliko Turnovo,1
+04,western_union,Veliko Tarnovo,17
+22,western_union,Svetovrachene,1
+04,western_union,Varbitsa,1
+06,western_union,Vratsa,15
+18,western_union,Opaka,1
+04,western_union,Gorna Oryahovitsa,7
+04,western_union,Gorna Oryahovitza,1
+04,western_union,Gorna Oriahovitsa,1
+17,western_union,Kubrat,4
+04,western_union,Kamen,1
+23,western_union,Etropole,1
+07,western_union,Sevlievo,6
+25,western_union,Opaka,1
+11,western_union,Troian,1
+11,western_union,Troyan,2
+23,western_union,Botevgrad,5
+19,western_union,Tutrakan,4
+18,western_union,Glodzhevo,2
+23,western_union,Svoge,1
+17,western_union,Tsar Kaloyan,1
+11,western_union,Teteven,2
+18,western_union,Baniska,1
+04,western_union,Petko Karavelovo,1
+18,western_union,Smirnenski,1
+18,western_union,Smirnensk,1
+04,western_union,Pavlikeni,4
+04,western_union,Polski Trambesh,4
+04,western_union,Radanovo,1
+18,western_union,Tetovo,1
+04,western_union,Suhindol,1
+18,western_union,Borovo,1
+18,western_union,Byala,2
+11,western_union,Yablanitsa,1
+11,western_union,Lovech,6
+18,western_union,Chervena Voda,1
+12,western_union,Varshets,2
+11,western_union,Lesidren,1
+17,western_union,Seslav,1
+18,western_union,Vetovo,2
+18,western_union,Tsenovo,2
+06,western_union,Mezdra,5
+18,western_union,Dve Mogili,1
+04,western_union,Varbovka,1
+18,western_union,Ruse,47
+15,western_union,Asenovtsi,1
+15,western_union,Trastenik,2
+18,western_union,Nikolovo,1
+18,western_union,Slivo Pole,2
+11,western_union,Lukovit,4
+18,western_union,Rousse,3
+06,western_union,Vratza,1
+18,western_union,Russe,1
+15,western_union,Cherven Bryag,5
+15,western_union,Cherven Briag,1
+12,western_union,Montana,8
+15,western_union,Pordim,1
+04,western_union,Svishtov,4
+15,western_union,Slavyanovo,2
+15,western_union,Pleven,22
+15,western_union,Dolni Dabnik,1
+06,western_union,Borovan,1
+15,western_union,Belene,2
+06,western_union,Byala Slatina,4
+15,western_union,Bozhuritsa,1
+12,western_union,Medkovets,1
+12,western_union,Brusartsi,1
+15,western_union,Iskar,1
+05,western_union,Archar,1
+12,western_union,Vasilovtsi,1
+15,western_union,Knezha,3
+15,western_union,Kneja,1
+06,western_union,Tarnava,1
+12,western_union,Staliyska Mahala,1
+15,western_union,Gulyantsi,2
+15,western_union,Staversti,1
+15,western_union,Nikopol,1
+12,western_union,Valchedram,3
+05,western_union,Vidin,9
+12,western_union,Lom,5
+06,western_union,Glozhene,1
+12,western_union,Kovachitsa,1
+06,western_union,Kozloduy,2
+06,western_union,Oryahovo,1
+06,western_union,Kozlodui,1
+01,western_union,Gotse Delchev,6
+03,western_union,Dolni Chiflik,2
+03,western_union,Pchelnik,1
+01,western_union,Sandanski,3
+01,western_union,Debren,1
+16,western_union,Sadovo,1
+01,western_union,Satovcha,4
+01,western_union,Hadzhidimovo,1
+01,western_union,Ablanitsa,1
+01,western_union,Valkosel,1
+21,western_union,Dospat,1
+02,western_union,Sveti Vlas,1
+02,western_union,Tunkovo,1
+21,western_union,Borino,1
+02,western_union,Ravda,2
+02,western_union,Kableshkovo,2
+02,western_union,Karanovo,1
+02,western_union,Nesebar,3
+02,western_union,Pomorie,6
+02,western_union,Kameno,2
+02,western_union,Burgas,28
+21,western_union,Chepelare,1
+02,western_union,Bourgas,6
+02,western_union,Chernomorets,1
+02,western_union,Sozopol,4
+21,western_union,Smolyan  Raykovo,1
+21,western_union,Smolyan,2
+21,western_union,Smolian,1
+02,western_union,Primorsko,1
+02,western_union,Sredetz,1
+21,western_union,Rudozem,1
+02,western_union,Kiten,1
+28,western_union,Elhovo,3
+09,western_union,Chernoochene,1
+02,western_union,Tsarevo,1
+21,western_union,Madan,1
+09,western_union,Ardino,1
+02,western_union,Ahtopol,1
+09,western_union,Kardzhali,13
+09,western_union,Kardjali,1
+09,western_union,Kurdzhali,2
+26,western_union,Lyubimets,2
+09,western_union,Momchilgrad,3
+02,western_union,Malko Tarnovo,1
+28,western_union,Lesovo,1
+09,western_union,Dzhebel,2
+21,western_union,Zlatograd,1
+09,western_union,Kirkovo,1
+26,western_union,Svilengrad,5
+09,western_union,Krumovgrad,2
+26,western_union,Kapitan Andreevo,1

@@ -1,10 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 1040032,alamo,Cairns International Airport,,Aeroglen,QLD,,AU,+61 7 4034 9045,,,ALAMO,Q1429287
 1040033,alamo,Cairns Domestic Airport,,Cairns,QLD,,AU,+61 7 4034 9045,,,ALAMO,Q1429287
+3306046,alive_pharmacy_warehouse_au,Alive Pharmacy Warehouse DFO Cairns,,Westcourt,Queensland,,AU,+61 7 4031 4533,,,Alive Pharmacy Warehouse,Q119258489
+3306048,alive_pharmacy_warehouse_au,Alive Pharmacy Warehouse Westcourt,,Westcourt,Queensland,,AU,+61 7 4051 6005,,,Alive Pharmacy Warehouse,Q119258489
 13620757,ally_fashion_au,Cairns ,,Cairns ,QLD,,AU,+61 7 4285 9506,,,Ally Fashion,Q19870623
 13622385,ally_fashion_au,Cairns DFO,,Cairns City ,QLD,,AU,+61 7 4229 0877,,,Ally Fashion,Q19870623
 13620790,ally_fashion_au,Earlville ,,Earlville ,QLD,,AU,+61 7 4960 4856,,,Ally Fashion,Q19870623
+344,angus_and_coote_au,Cairns Central,SH GD 064 Cairns Central Cnr Mcleod & Spence Sts Cairns City QLD 4870,Cairns City,Queensland,,AU,+61 7 4051 0831,https://www.anguscoote.com.au/stores/cairns-central,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:30-16:00,Angus & Coote,Q18162112
+974,angus_and_coote_au,Earlville,"SH 96/96A, Earlville S/Town, 537 Mulgrave Road Cairns QLD 4870",Cairns,Queensland,,AU,+61 7 4054 3572,https://www.anguscoote.com.au/stores/earlville,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:30-15:00,Angus & Coote,Q18162112
 AU-1195,anytime_fitness,Anytime Fitness,,Manunda,QLD,,AU,+61 7 4032 1240,https://anytimefitness.com.au/gyms/au-1195/manunda-qld-4870/,,Anytime Fitness,Q4778364
+AUSA48720,audi,Audi Centre Cairns,"303-309 Mulgrave Road, Cairns 4870",Cairns,Queensland,,AU,+61 7 4046 6322,,,Audi,Q23317
 RED0013261,australia_post_au,,,EARLVILLE,QLD,,AU,,,,Australia Post,Q1142936
 RED0015618,australia_post_au,,,EARLVILLE,QLD,,AU,,,,Australia Post,Q1142936
 RED0013260,australia_post_au,,,EARLVILLE,QLD,,AU,,,,Australia Post,Q1142936
@@ -61,6 +66,10 @@ RED0015513,australia_post_au,,,CAIRNS CITY,QLD,,AU,,,,Australia Post,Q1142936
 RED0015533,australia_post_au,,,CAIRNS NORTH,QLD,,AU,,,,Australia Post,Q1142936
 444939_PO,australia_post_au,STRATFORD LPO,,STRATFORD,QLD,,AU,+61 7 4055 1343,,,Australia Post,Q1142936
 RED0013276,australia_post_au,,,STRATFORD,QLD,,AU,,,,Australia Post,Q1142936
+https://www.avis.com/en/locations/au/ql/cairns/cq4,avis,Avis Australia Cairns,,Cairns,Queensland,,AU,+61 2 9353 9000,https://www.avis.com/en/locations/au/ql/cairns/cq4,Mo-Fr 08:00-17:00; Sa-Su 08:00-12:00,Avis,Q791136
+https://www.avis.com/en/locations/au/ql/cairns/tt4,avis,Avis Australia Cairns,,Cairns,Queensland,,AU,+61 2 9353 9000,https://www.avis.com/en/locations/au/ql/cairns/tt4,Mo-Fr 08:00-17:00; Sa-Su 08:00-12:00,Avis,Q791136
+https://www.avis.com/en/locations/au/ql/cairns/c70,avis,Avis Australia Cairns Airport,,Cairns,Queensland,,AU,+61 2 9353 9000,https://www.avis.com/en/locations/au/ql/cairns/c70,Mo-Su 07:00-00:00,Avis,Q791136
+https://www.avis.com/en/locations/au/ql/cairns/cns,avis,Avis Australia Cairns Airport,,Cairns,Queensland,,AU,+61 2 9353 9000,https://www.avis.com/en/locations/au/ql/cairns/cns,Mo-Su 07:00-00:00,Avis,Q791136
 9,bags_to_go_au,Cairns,,Cairns,QLD,,AU,+61 7 4243 3525,,Mo-Sa 10:00-17:00; Su 10:00-16:00,Bags To Go,Q117745930
 50,barbeques_galore_au,Cairns,,Cairns,QLD,,AU,+61 7 4032 3500,https://www.barbequesgalore.com.au/stores/cairns,Mo-Sa 09:00-17:00; Su 10:00-16:00,Barbeques Galore,Q4859570
 78,battery_world_au,Battery World Cairns,,Westcourt,QLD,,AU,+61 131760;+61 7 4051 6677,https://www.batteryworld.com.au/stores/battery-world-cairns,Mo-Fr 08:00-17:30; Sa 08:00-13:00,Battery World,Q124003678
@@ -81,6 +90,7 @@ https://www.bridgestone.com.au/stores/qld/bridgestone-select-cairns-central,brid
 70696,caltex,Caltex Portsmith,,Portsmith,QLD,,AU,+61 482 187 862,,,Caltex,Q277470
 70712,caltex,Puma Energy Stratford,,Stratford,QLD,,AU,+61 7 4058 0777,,,Caltex,Q277470
 33,camera_house_au,Cairns,"Shop 63 Cairns Central Shopping Centre, Corner McLeod Street & Spence Street, Cairns, 4870, QLD",Cairns,QLD,,AU,+61 7 4031 8466,https://www.camerahouse.com.au/store/cairns,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:30-16:00,Camera House,Q124062505
+702,carpet_court_au,Camerons Carpet Court,,Cairns,Queensland,,AU,+61 7 4051 1088,https://www.carpetcourt.com.au/stores/qld/cairns,Mo-Fr 08:30-17:00; Sa 09:00-12:00,Carpet Court,Q117156437
 9397,cellarbrations_au,CELLARBRATIONS AT GRAND HOTEL CAIRNS,,CAIRNS,QLD,,AU,+61 7 4051 1007,,Mo-Su 10:00-24:00,Cellarbrations,Q109807592
 040,city_beach_au,Earlville,"City Beach Stocklands Cairns Shopping Centre, Shop-77/78 537 Mulgrave Rd.",Earlville,QLD,,AU,+61 7 4033 4300,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 08:30-17:00; Su 10:30-16:00,City Beach,Q16958619
 028,city_beach_au,Cairns,"City Beach Cairns Central Shopping Centre, Shop-12 21 McLeod St.",Cairns City,QLD,,AU,+61 7 4048 8120,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 08:30-17:30; Su 10:30-16:00,City Beach,Q16958619
@@ -119,10 +129,13 @@ CNS1,compleat_angler_camping_world_au,Compleat Angler Cairns,,Earlville,QLD,,AU,
 6100204,exxonmobil,Mobil Cairns North Sheridan St,,North Cairns,QLD,,AU,+61 7 4031 7767,https://www.mobil.com.au/en-au/find-station/mobil-northcairns-qld-cairnsnorth-6100204,24/7,Mobil,Q109676002
 6100037,exxonmobil,Mobil Brinsmead,,Brinsmead,QLD,,AU,+61 7 4034 1325,https://www.mobil.com.au/en-au/find-station/mobil-brinsmead-qld-brinsmead-6100037,24/7,Mobil,Q109676002
 6100029,exxonmobil,Mobil On Spence (Cairns),,Parramatta Park,QLD,,AU,+61 7 4051 5483,https://www.mobil.com.au/en-au/find-station/mobil-parramattapark-qld-onspencecairns-6100029,24/7,Mobil,Q109676002
+411,fantastic_furniture_au,Cairns,"Cairns Homemaker Centre, Corner Draper and Kenny Street, Cairns, Queensland, 4870",Cairns,Queensland,,AU,+61 7 4222 5702,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Fantastic Furniture,Q18164803
 664,first_national_real_estate_au,First National Commercial Cairns,,Cairns,QLD,,AU,+61 7 4046 9300,https://www.firstnational.com.au/pages/real-estate/office/664/first-national-commercial-cairns,,First National Real Estate,Q122888198
 422,first_national_real_estate_au,First National Real Estate Cairns Central and Cairns Beaches,,Parramatta Park,QLD,,AU,+61 7 4046 9300,https://www.firstnational.com.au/pages/real-estate/office/422/first-national-real-estate-cairns-central-and-cairns-beaches,,First National Real Estate,Q122888198
 hoppens-floorworld-cairns,floorworld_au,Hoppens Floorworld,,Cairns,QLD,,AU,+61 7 4053 5551,https://www.floorworld.com.au/store-details/hoppens-floorworld-cairns,Mo-Fr 08:00-17:00; Sa 09:00-12:00,Floorworld,Q117156913
 014-4002,forever_new,Forever New - Cairns,,Cairns,QLD,,AU,+61 7 4041 5151,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:30-16:00,Forever New,Q119221929
+42CN,forty_winks_au,Forty Winks Cairns,,Cairns,Queensland,,AU,+61 7 4054 7000,https://www.fortywinks.com.au/store-finder/qld/cairns,Mo-Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Forty Winks,Q106283438
+216,freedom_furniture,Freedom - Cairns,,Cairns City,Queensland,,AU,+61 7 4051 9888,https://www.freedom.com.au/store-finder/stores/216,Mo-Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Freedom Furniture,Q5500546
 55445,gloria_jeans_coffees_au,Gloria Jean’s Cairns Drive Thru,250 Mulgrave Road,Westcourt,QLD,,AU,,,,Gloria Jean's Coffees,Q2666365
 285,greencross_au,Cairns,,Westcourt,QLD,,AU,+61 7 3181 3267,https://www.petbarn.com.au/store-finder/cairns,Mo-We 08:30-18:00; Th 08:30-19:00; Fr 08:30-18:00; Sa 08:30-17:00; Su 09:00-17:00,Petbarn,Q104746468
 738,greencross_au,Greencross Vets Earlville,,Earlville,QLD,,AU,+61 7 4054 1755,https://www.petbarn.com.au/store-finder/greencross-vets-earlville,Mo-Fr 08:00-18:00,Greencross Vets,Q41179992
@@ -130,6 +143,8 @@ hoppens-floorworld-cairns,floorworld_au,Hoppens Floorworld,,Cairns,QLD,,AU,+61 7
 195,grilld_au,Grill'd Cairns Central,,CAIRNS,QLD,,AU,+61 7 4041 4641,,Mo-Th 10:30-22:00; Fr-Sa 10:30-22:30; Su 10:30-22:00,Grill'd,Q18165852
 37,grilld_au,Grill'd Cairns Esplanade,,CAIRNS,QLD,,AU,+61 7 4041 4200,,Mo-Th 10:30-22:00; Fr-Sa 10:30-23:00; Su 10:30-22:00,Grill'd,Q18165852
 1066,guzmany_gomez,Cairns,,Earlville,QLD,,AU,+61 8 7905 4965,https://www.guzmanygomez.com.au/locations/stuart-park/,Mo-Su 07:00-22:55,Guzman y Gomez,Q23019759
+103,hairhouse_au,Hairhouse DFO Cairns,,Westcourt,Queensland,,AU,+61 7 4222 2104,https://www.hairhouse.com.au/stores/dfo-cairns,Mo-Sa 09:00-17:00; Su 10:00-16:00,Hairhouse,Q118383855
+97,hairhouse_au,Hairhouse Cairns Central,,Cairns City,Queensland,,AU,+61 7 4031 2450,https://www.hairhouse.com.au/stores/cairns-central,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:00-16:00,Hairhouse,Q118383855
 3512,hungry_jacks,Cairns,,Cairns,QLD,,AU,+61 7 4281 6792,,,Hungry Jack's,Q3036373
 9500,hungry_jacks,Cairns Airport,,Cairns Airport,QLD,,AU,+61 7 4034 9199,,,Hungry Jack's,Q3036373
 91,jbhifi,Cairns Central,,Cairns,QLD,,AU,+61 7 4232 5100,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,JB Hi-Fi,Q3310113
@@ -155,6 +170,8 @@ cairnsedgehill,lj_hooker_au_nz,LJ Hooker Cairns Edge Hill,,EDGE HILL,QLD,,AU,+61
 9500884,mcdonalds_qstore,MANOORA QLD,,Cairns,QLD,,AU,+61 7 4032 2666,,24/7,McDonald's,Q38076
 9500926,mcdonalds_qstore,CAIRNS CENTRAL QLD,,Cairns,QLD,,AU,+61 7 4031 8866,,Mo-We 07:30-19:00; Th 07:30-21:00; Fr-Sa 07:30-19:00; Su 10:00-16:00,McDonald's,Q38076
 9501271,mcdonalds_qstore,REDLYNCH QLD,,Redlynch,QLD,,AU,+61 7 4039 3673,,24/7,McDonald's,Q38076
+GS0054091,mercedes_benz,R.G.M. Maintenance Pty Ltd,,Portsmith,Queensland,,AU,+61 7 4080 7500,https://www.rgmmaintenance.com.au,Mo-Fr 07:00-17:00; Sa 08:00-12:00,Mercedes-Benz,Q36008
+GS0026663,mercedes_benz,Trinity Motors Pty Ltd as trustee for White Cairns Dealership Trust,,Cairns,Queensland,,AU,+61 7 4050 5073,http://www.mbcairns.com.au,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Mercedes-Benz,Q36008
 1040202,national,Cairns International Airport,,Aeroglen,QLD,,AU,+61 7 4034 9045,,,NATIONAL,Q1424142
 1040203,national,Cairns Domestic Airport,,Cairns,QLD,,AU,+61 7 4034 9045,,,NATIONAL,Q1424142
 9896793,night_owl_au,NightOwl Cairns Earlville,"Shop 1, Earl Village, 508 Mulgrave Road, Earlville, QLD, 4870, AU",Earlville,QLD,,AU,+61 7 4033 1174,https://nightowl.com.au/store-locator/?location=nightowl-cairns-earlville-earlville-qld,Mo-Su 06:00-24:00,NightOwl,Q7033183
@@ -162,8 +179,10 @@ cairnsedgehill,lj_hooker_au_nz,LJ Hooker Cairns Edge Hill,,EDGE HILL,QLD,,AU,+61
 9896759,night_owl_au,NightOwl Cairns Reservoir Road,"Shop 1, 3 Reservoir Road, Manoora Cairns, QLD, 4870, AU",Manoora Cairns,QLD,,AU,+61 7 4032 3777,https://nightowl.com.au/store-locator/?location=nightowl-cairns-reservoir-road-manoora-cairns-qld,Mo-Th 06:00-23:00; Fr 06:00-24:00; Sa 07:00-24:00; Su 07:00-23:00,NightOwl,Q7033183
 9896834,night_owl_au,NightOwl Cairns Sheridan,"Unit 2/213 Sheridan Street, Cairns North, QLD, 4870, AU",Cairns North,QLD,,AU,+61 7 4051 4280,https://nightowl.com.au/store-locator/?location=nightowl-cairns-sheridan-cairns-north-qld,Mo-Tu 06:00-23:00; We-Sa 06:00-24:00; Su 07:00-23:00,NightOwl,Q7033183
 9896777,night_owl_au,NightOwl Cairns Shields Street,"29B Shields Street, Cairns, QLD, 4870, AU",Cairns,QLD,,AU,+61 7 4031 3529,https://nightowl.com.au/store-locator/?location=nightowl-cairns-shields-street-cairns-qld,24/7,NightOwl,Q7033183
+11760534,night_owl_au,NightOwl Manunda,"52-62 Alfred Street, Manunda, Queensland, 4870, Australia",Manunda,Queensland,,AU,+61 7 4032 5194,https://nightowl.com.au/store-locator/?location=nightowl-manunda-qld,Mo-Su 05:00-22:00,NightOwl,Q7033183
 9896815,night_owl_au,NightOwl Mobil Westcourt,"250 Mulgrave Road, Westcourt, QLD, 4870, AU",Westcourt,QLD,,AU,+61 7 4041 0835,https://nightowl.com.au/store-locator/?location=nightowl-mobil-westcourt-westcourt-qld,24/7,NightOwl,Q7033183
 NMA5290,nissan_europe,Westco Motors,,CAIRNS,QLD,,AU,+61 7 4044 4111,http://www.westcomotors.com.au,,Nissan,Q20165
+89,novo_au,Novo Cairns,,Cairns,Queensland,,AU,+61 7 4230 0711,,,NOVO,Q120669012
 55,nutrition_warehouse_au,Earlville,,Earlville,QLD,,AU,+61 7 4054 2874,https://www.nutritionwarehouse.com.au/pages/earlville-vitamins-and-supplements,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Nutrition Warehouse,Q117747424
 W409,officeworks_au,Cairns Officeworks,,Cairns,QLD,,AU,+61 7 4052 9400,https://www.officeworks.com.au/shop/officeworks/storepage/W409/QLD/Cairns,Mo-Fr 08:00-21:00; Sa 08:00-17:00; Su 09:00-17:00,Officeworks,Q7079486
 OF4263,oporto_au,Cairns Airport,,Cairns North,QLD,,AU,+61 7 4035 9483,https://www.oporto.com.au/locations/cairns-airport,Mo-Su 07:30-19:30,Oporto,Q4412342
@@ -171,6 +190,15 @@ OF4263,oporto_au,Cairns Airport,,Cairns North,QLD,,AU,+61 7 4035 9483,https://ww
 4016,petstock_au,Petstock Cairns,,Bungalow,QLD,,AU,+61 7 4031 5049,https://www.petstock.com.au/pages/store/petstock-cairns,Mo-We 08:30-18:00; Th 08:30-19:00; Fr 08:30-18:00; Sa 08:30-17:00; Su 09:00-17:00,Petstock,Q106540728
 4016,pillow_talk_au,Cairns,,Bungalow,QLD,,AU,+61 7 4033 5922,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Pillow Talk,Q120648495
 https://www.qbd.com.au/locations/cairns/,qbd_books_au,QBD Books - Cairns,,Cairns,QLD,,AU,+61 7 4041 6663,https://www.qbd.com.au/locations/cairns/,Mo-We 08:30-17:30; Th 08:30-21:00; Fr-Sa 08:30-17:30; Su 10:00-16:00,QBD Books,Q7270909
+3853,ray_white_au_nz,Ray White Cairns,,Whitfield,Queensland,,AU,+61 7 4044 4888,http://raywhitecairns.com.au/,,Ray White,Q81077729
+RW-331,retail_apparel_group,Rockwear Cairns DFO,"Shop T47A DFO Cairns, 274 Mulgrave Road",Cairns,Queensland,,AU,+61 7 3515 0460,https://www.rockwear.com.au/store/cairns-dfo,Mo-Sa 09:00-17:00; Su 10:00-16:00,Rockwear,Q113469029
+RW-321,retail_apparel_group,Rockwear Cairns,"Cairns Central Shopping Centre, 1/21 Mcleod Street",Cairns,Queensland,,AU,+61 7 3515 0479,https://www.rockwear.com.au/store/cairns,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:30-16:00,Rockwear,Q113469029
+TC-324,retail_apparel_group,Tarocash DFO Cairns,"Shop T33, DFO Cairns, 274 Mulgrave Rd",DFO Cairns,Queensland,,AU,+61 7 3515 0485,https://www.tarocash.com.au/au/store/dfo-cairns,Mo-Sa 09:00-17:00; Su 10:00-16:00,Tarocash,Q7686519
+YD-412,retail_apparel_group,yd. Cairns Outlet,"Shop T55, Cairns Dfo, 274 Mulgrave Road",Cairns,Queensland,,AU,+61 2 3478 9408,https://www.yd.com.au/au/store/cairns_outlet,Mo-Sa 09:00-17:00; Su 10:00-16:00,yd.,Q113469019
+YD-418,retail_apparel_group,yd. Cairns Central,"Shop G023, Cairns Central, 1-21 Mcleod Street",Cairns,Queensland,,AU,+61 7 3515 0478,https://www.yd.com.au/au/store/cairns_central,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:00-16:00,yd.,Q113469019
+TC-315,retail_apparel_group,Tarocash Cairns,"Shop GD56, Cairns Central Shopping Centre, 1-21 McLeod St",Cairns,Queensland,,AU,+61 7 3515 0476,https://www.tarocash.com.au/au/store/cairns,Mo-We 09:00-17:30; Th 09:00-17:00; Fr-Sa 09:00-17:30; Su 10:30-16:00,Tarocash,Q7686519
+CN-308,retail_apparel_group,Connor Cairns DFO,"Shop T60, DFO Cairns, 274 Mulgrave Road",Cairns,Queensland,,AU,+61 7 3515 0422,https://www.connor.com.au/au/store/cairns-dfo,Mo-Sa 09:00-17:00; Su 10:00-16:00,Connor,Q113468988
+CN-325,retail_apparel_group,Connor Cairns,"Shop No: GD 053-54 Cairns Central, 1 - 21 McLeod Street",Cairns,Queensland,,AU,+61 7 3515 0477,https://www.connor.com.au/au/store/cairns,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:30-16:00,Connor,Q113468988
 416,rsea_safety_au,RSEA Safety Cairns,,Parramatta Park,QLD,,AU,+61 7 3541 5201,https://www.rsea.com.au/store-locator/qld/parramatta-park,Mo-Fr 07:30-17:30; Sa 08:00-16:00; Su 10:00-15:00,RSEA Safety,Q122418895
 4336,seven_eleven_au,North Cairns (FNQ),,North Cairns,QLD,,AU,+61 427 018 334,,24/7,7-Eleven,Q259340
 Cairns,shaver_shop,Cairns,,Cairns,QLD,,AU,+61 7 4041 7182,https://www.shavershop.com.au/stores/QLD/Cairns,Mo-We 09:00-17:30; Th 09:00-18:00; Fr-Sa 09:00-17:30; Su 10:30-16:00,Shaver Shop,Q119443589
@@ -196,11 +224,13 @@ ZYSA,telstra_au,Cairns,,Cairns,QLD,,AU,+61 1800 343 914,,Mo-We 09:00-17:30; Th 0
 1322,terry_white_chemmart_au,TerryWhite Chemmart Cairns Central,,Cairns,QLD,,AU,+61 7 4031 8855,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-cairns-central,Mo-We 08:30-18:00; Th 08:30-21:00; Fr 08:30-18:00; Sa 09:00-17:30; Su 10:30-16:00,Terry White Chemmart,Q24089773
 3945,terry_white_chemmart_au,TerryWhite Chemmart McLeod St,,Cairns,QLD,,AU,+61 7 4031 9611,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-mcleod-st,Mo-Tu 08:30-17:00; We 08:03-17:00; Th-Fr 08:30-17:00,Terry White Chemmart,Q24089773
 3946,terry_white_chemmart_au,TerryWhite Chemmart North Cairns,,Cairns North,QLD,,AU,+61 7 4031 4222,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-north-cairns,Mo-Fr 08:00-18:00; Sa-Su 08:00-17:00,Terry White Chemmart,Q24089773
+8796388851735,thebodyshop,Cairns,,Cairns Qld,Queensland,,AU,,https://www.thebodyshop.com/en-au/store-details/cairns/5068,,The Body Shop,Q837851
 82,the_cheesecake_shop,Cairns,"Shop 2, 377 Mulgrave Road, Cairns, QLD, 4870",,QLD,,AU,+61 7 4033 7188,https://www.cheesecake.com.au/find-bakery/cairns/,Mo-Fr 08:00-20:00; Sa 08:30-20:00; Su 10:00-19:00,The Cheesecake Shop,Q117717103
 TCCAUS0029,the_coffee_club_au,TCC - Cairns Central,"Shop KU0, 50 McLeod St (Opposite Target), Cairns, QLD, Australia, 4870",Cairns,QLD,,AU,+61 7 4299 8601,https://coffeeclub.com.au/pages/store-details?country=Australia&name=cairns-central,Mo-Su 08:00-17:00,The Coffee Club,Q7726599
 TCCAUS0020,the_coffee_club_au,TCC - Cairns Smithfld,"Shop 166 Smithfield Centre, Captain Cook Highway, Smithfield, QLD, Australia, 4870",Smithfield,QLD,,AU,+61 7 4281 3401,https://coffeeclub.com.au/pages/store-details?country=Australia&name=cairns-smithfield,Mo-Su 08:00-16:00,The Coffee Club,Q7726599
 TCCAUS0330,the_coffee_club_au,TCC - Redlynch Central,"Shop T28, Redlynch Central, 20 Larsen Road, Redlynch, QLD, Australia, 4870",Redlynch,QLD,,AU,+61 7 4252 5800,https://coffeeclub.com.au/pages/store-details?country=Australia&name=redlynch-central,Mo-Su 08:00-16:00,The Coffee Club,Q7726599
 https://www.thegoodguys.com.au/cairns,the_good_guys_au,The Good Guys Cairns,,Cairns,QLD,,AU,+61 7 4046 7900,https://www.thegoodguys.com.au/cairns,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 09:00-16:00,The Good Guys,Q7737217
+655,total_tools_au,Total Tools Cairns,,Portsmith,Queensland,,AU,+61 7 4241 0088,https://www.totaltools.com.au/storelocator/cairns,Mo-Fr 07:00-17:30; Sa 08:00-16:00; Su 09:00-15:00,Total Tools,Q116779059
 4548,toyworld_au,Toyworld Thursday Island,,Thursday Island,QLD,,AU,+61 7 4069 1118,https://www.toyworld.com.au/pages/toyworld-thursday-island,Mo-Fr 08:30-17:30; Sa 09:00-13:00,Toyworld,Q95923071
 4675,toyworld_au,Toyworld Cairns,,Portsmith,QLD,,AU,+61 7 4041 0680,https://www.toyworld.com.au/pages/toyworld-cairns,Mo-Fr 09:00-17:00; Sa 09:00-16:00; Su 10:00-16:00,Toyworld,Q95923071
 4456,tradelink_au,Cairns - Anderson Str,"130 Anderson Street, Cairns QLD 4870",Cairns,QLD,,AU,+61 7 4058 5800,,Mo-Fr 06:30-16:00; Sa 08:00-12:00,Tradelink,Q120648432
@@ -218,6 +248,7 @@ https://www.thegoodguys.com.au/cairns,the_good_guys_au,The Good Guys Cairns,,Cai
 ,visa,,,EARLVILLE,QLD,,AU,,,,,
 ,visa,,,EARLVILLE,QLD,,AU,,,,,
 ,visa,,,EARLVILLE,QLD,,AU,,,,,
+,visa,,,EARLVILLE,QUEENSLAND,,AU,,,,,
 ,visa,,,CAIRNS,QLD,,AU,,,,,
 ,visa,,,CAIRNS,QLD,,AU,,,,,
 ,visa,,,MANOORA CAIRNS,QLD,,AU,,,,,
@@ -246,6 +277,7 @@ https://www.thegoodguys.com.au/cairns,the_good_guys_au,The Good Guys Cairns,,Cai
 ,visa,,,CAIRNS,QLD,,AU,,,,,
 ,visa,,,CAIRNS,QLD,,AU,,,,,
 ,visa,,,CAIRNS,QLD,,AU,,,,,
+,visa,,,CAIRNS,QUEENSLAND,,AU,,,,,
 ,visa,,,CAIRNS,QLD,,AU,,,,,
 ,visa,,,CAIRNS,QLD,,AU,,,,,
 ,visa,,,CAIRNS,QLD,,AU,,,,,
@@ -266,6 +298,7 @@ https://www.thegoodguys.com.au/cairns,the_good_guys_au,The Good Guys Cairns,,Cai
 ,visa,,,CAIRNS,QLD,,AU,,,,,
 ,visa,,,CAIRNS,QLD,,AU,,,,,
 ,visa,,,CAIRNS,QLD,,AU,,,,,
+,visa,,,CAIRNS,QUEENSLAND,,AU,,,,,
 ,visa,,,CAIRNS,QLD,,AU,,,,,
 ,visa,,,CAIRNS,QLD,,AU,,,,,
 ,visa,,,CAIRNS,QLD,,AU,,,,,

@@ -1,5 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 61,99_bikes_au,Mordialloc,,Braeside,VIC,,AU,+61 3 8512 9040,,Mo-Fr 09:00-06:00; Sa 09:00-05:00; Su 10:00-04:00,99 Bikes,Q110288298
+https://store.aldi.com.au/#25406352,aldi_sud_au,ALDI Mordialloc,,,Victoria,,AU,+61 132534,https://store.aldi.com.au/vic/mordialloc/542-main-street,"Mo-Fr 08:30-20:00; Sa-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
 15,amcal_au,Amcal+ Pharmacy Mordialloc,"467 Main Street, Mordialloc VIC 3195",Mordialloc,VIC,,AU,+61 3 9580 1019,https://amcal.com.au/store/15/VIC/amcal-plus-pharmacy-mordialloc/,Mo-Fr 09:00-19:00; Sa-Su 09:00-17:00,Amcal,Q63367373
 6,amcal_au,Amcal+ Pharmacy Warren Road Mordialloc,"91 Warren Road, Mordialloc VIC 3195",Mordialloc,VIC,,AU,+61 3 9580 4616,https://amcal.com.au/store/6/VIC/amcal-plus-pharmacy-mordialloc-warren-road/,Mo-Fr 09:00-17:15; Sa 09:00-12:00; Su 00:00-00:00,Amcal,Q63367373
 RED0008821,australia_post_au,,,ASPENDALE GARDENS,VIC,,AU,,,,Australia Post,Q1142936
@@ -59,12 +60,15 @@ https://www.nandos.com.au/restaurants/vic/braeside,nandos,BRAESIDE,,Braeside,VIC
 2275,terry_white_chemmart_au,TerryWhite Chemmart Parkdale,,Parkdale,VIC,,AU,+61 3 9580 1891,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-parkdale,Mo-Fr 08:30-18:00; Sa 09:00-14:00,Terry White Chemmart,Q24089773
 140,the_cheesecake_shop,Mordialloc,"196 Lower Dandenong Road, Mordialloc, VIC, 3195",,VIC,,AU,+61 3 9580 6264,https://www.cheesecake.com.au/find-bakery/mordialloc/,Mo-Sa 09:00-20:00; Su 10:00-19:00,The Cheesecake Shop,Q117717103
 8bda5b9c-e3fb-4da8-8cf8-7a953fd329cd,thirsty_camel_au,Bridge Hotel,"1 Nepean Highway, MORDIALLOC",,VIC,,AU,+61 3 8587 1000,https://www.thirstycamel.com.au/stores/doyles-bridge-hotel,Mo-We 10:00-22:00; Th 10:00-23:00; Fr-Sa 10:00-24:00; Su 10:00-22:00,Thirsty Camel,Q113503937
+622,total_tools_au,Total Tools Braeside,,Braeside,Victoria,,AU,+61 3 9587 3611,https://www.totaltools.com.au/storelocator/braeside,Mo-Fr 07:30-17:30; Sa 08:00-16:00; Su 10:00-15:00,Total Tools,Q116779059
 3308,tradelink_au,Mordialloc,"207 Boundary Road, Mordialloc VIC 3195",Mordialloc,VIC,,AU,+61 3 5984 6420,,Mo-Fr 07:00-17:00; Sa 08:00-12:00,Tradelink,Q120648432
 ,visa,,,ASPENDALE,VIC,,AU,,,,,
 ,visa,,,MORDIALLOC,VIC,,AU,,,,,
 ,visa,,,ASPENDALE,VIC,,AU,,,,,
 ,visa,,,MORDIALLOC,VIC,,AU,,,,,
+,visa,,,MORDIALLOC,VICTORIA,,AU,,,,,
 ,visa,,,MENTONE,VIC,,AU,,,,,
+,visa,,,MORDIALLOC,VICTORIA,,AU,,,,,
 ,visa,,,PARKDALE,VIC,,AU,,,,,
 ,visa,,,ASPENDALE GARDENS,VIC,,AU,,,,,
 ,visa,,,ASPENDALE GARDENS,VIC,,AU,,,,,

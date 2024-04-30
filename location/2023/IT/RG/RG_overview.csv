@@ -1,5 +1,6 @@
 City,Place Name,Zipcode,Name
 Modica,arcaplanet_it,,unknown,Arcaplanet
+"Ragusa, Sicily",avis,,unknown,"Avis Italy Ragusa, Sicily"
 Ragusa,bmw_group,,unknown,AD PUGLIESE SPA
 unknown,conad_it,CONTRADA SPINELLO SNC 97018 SCICLI,unknown,Conad
 unknown,conad_it,VIA CAUCANA 77 97017 SANTA CROCE CAMERINA,unknown,Conad City
@@ -29,6 +30,8 @@ unknown,conad_it,VIA MARANGIO 138 97019 VITTORIA,unknown,Conad City
 unknown,conad_it,VIA VINCENZO MALFITANO 9 97100 RAGUSA,unknown,Conad
 unknown,conad_it,Via Principessa Mafalda di Savoia 1 97100 RAGUSA,unknown,unknown
 unknown,conad_it,VIA BUSSELLO  9/11 97015 MODICA,unknown,Conad
+MODICA,dan_john,,unknown,Dan John Modica
+Modica,deichmann,,unknown,DEICHMANN negozio Modica Via Della Costituzione
 Ragusa,gamestop_it,,unknown,RAGUSA
 Ragusa,giunti_al_punto_it,Via Achille Grandi - Z.i. c/o Centro Commerciale Le Masserie 97100 Ragusa RG,unknown,Libreria Giunti al Punto Ragusa
 SANTA CROCE CAMERINA,moneygram,,unknown,POSTA EXPRESS VITALE
@@ -54,6 +57,7 @@ unknown,remax_it,Via Pozzallo 55 97100 Ragusa RG Italia,unknown,RE/MAX Prima Cla
 unknown,remax_it,Viale delle Americhe 89 97100 Ragusa RG Italia,unknown,RE/MAX Prima classe 3
 unknown,remax_it,Via Gaeta 93 97019 Vittoria RG Italia,unknown,RE/MAX Prima classe 5
 unknown,skoda,,unknown,GIANNI' MOTORS S.R.L.
+Garbagnate Milanese,tigota_it,,unknown,Tigotà
 ISPICA,visa,,unknown,unknown
 SANTA CROCE CAMERINA,visa,,unknown,unknown
 VITTORIA - SCOGLITTI,visa,,unknown,unknown
@@ -74,3 +78,11 @@ PEDALINO,visa,,unknown,unknown
 CHIARAMONTE GULFI,visa,,unknown,unknown
 GIARRATANA,visa,,unknown,unknown
 MONTEROSSO ALMO,visa,,unknown,unknown
+Vittoria,western_union,,unknown,FICHERA GIOVANNI
+Comiso,western_union,,unknown,EDIDEA DI CATALANO GIOVANNI
+Giarratana,western_union,,unknown,PIGNATO SALVATORE
+Acate,western_union,,unknown,STUDIO CITY CONSULTING DI ROSARIO
+Ragusa,western_union,,unknown,LICITRA CONCETTA
+Santa Croce Camerina,western_union,,unknown,LA ROSA GIANCARLO
+Modica,western_union,,unknown,A C AUTO CONSULENZA DI BRUNELLI ANNA
+Pozzallo,western_union,,unknown,ASTA GIUSEPPE

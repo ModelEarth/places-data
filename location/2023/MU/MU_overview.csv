@@ -1,27 +1,27 @@
 State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,2
-MOKA,audi,Réduit,1
+MO,audi,Réduit,1
 BELLEMARE,avis,Belle Mare,3
 TROUDEAUDOUCE,avis,Trou D Eau Douce,2
-POSTEDEFLACQ,avis,Belle Mare,2
+FL,avis,Belle Mare,2
 LECOCOBEACH,avis,Belle Mare,1
 MAHEBOURG,avis,Mahebourg,2
 BAIEAUXTORTUES,avis,Point Aux Piments,1
-BALACLAVA,avis,Balaclava,2
-FLICENFLAC,avis,Flic en Flac,4
-WOLMAR,avis,Flic en Flac,1
-PLAINEMAGNIEN,avis,Plaine Magnien,1
-PLAISANCE,avis,Plaisance,1
+FL,avis,Balaclava,2
+FL,avis,Flic en Flac,4
+MO,avis,Flic en Flac,1
+PW,avis,Plaine Magnien,1
+PW,avis,Plaisance,1
 QUATREBORNES,avis,Quatre Bornes,1
 TROUAUXBICHES,avis,Trou Aux Biches,2
 ANSELARAIE,avis,Anse La Raie,1
-GRANDGAUBE,avis,Grand Gaube,1
+GP,avis,Grand Gaube,1
 POINTEAUXPIMENTS,avis,Pointe Aux Piments,1
 BELOMBRE,avis,Bel Ombre,4
-POINTEAUXCANNONIERS,avis,Pointe Aux Cannoniers,2
+SA,avis,Pointe Aux Cannoniers,2
 LERECIFATTITUDE,avis,Pointe Aux Pemments,1
 MORNEBRABANT,avis,Le Morne,1
-LEMORNE,avis,Le Morne,1
+PA,avis,Le Morne,1
 UNKNOWN,bmw_group,Les Pailles,1
 UNKNOWN,engen,Port-Louis,2
 UNKNOWN,engen,Moka,1
@@ -69,7 +69,7 @@ UNKNOWN,longchamp,MOKA,1
 UNKNOWN,longchamp,PLAINE MAGNIEN,1
 UNKNOWN,marriott,Palmar,1
 UNKNOWN,marriott,Pointe aux Piments,1
-PORTLOUISDISTRICT,mercedes_benz,Pailles ,1
+PL,mercedes_benz,Pailles ,1
 UNKNOWN,mercedes_benz,Phoenix,1
 UNKNOWN,michaelkors,Plaine Magnien,1
 UNKNOWN,moneygram,CUREPIPE,8
@@ -127,12 +127,12 @@ LPW,shell,QUATRE BORNES,2
 LPW,shell,ROSE HILL,3
 LPW,shell,Moka,1
 EASTCENTRAL,shell,RIVIERE DU REMPART,2
-WEST,shell,BLACK RIVER,2
+PA,shell,BLACK RIVER,2
 LPW,shell,BEAU BASSIN,1
-PORTLOUIS,shell,PORT LOUIS,7
-PORTLOUIS,shell,Notre Dame,1
-NORTH,shell,PAMPLEMOUSSES,5
-NORTH,shell,RIVIERE DU REMPART,3
+PL,shell,PORT LOUIS,7
+PL,shell,Notre Dame,1
+GP,shell,PAMPLEMOUSSES,5
+GP,shell,RIVIERE DU REMPART,3
 UNKNOWN,sixt,Saint Felix,1
 UNKNOWN,sixt,Belle Mare,1
 UNKNOWN,sixt,Trou d'Eau Douce,2
@@ -287,21 +287,21 @@ UNKNOWN,visa,RODRIGUES,3
 UNKNOWN,visa,RODRIGUES 2,1
 UNKNOWN,visa,RODRIGUES 3,1
 UNKNOWN,visa,RODRIGUES 1,1
-RIVIEREDUREMPART,western_union,Goodlands,2
-RIVIEREDUREMPART,western_union,Grand Bay,3
-PAMPLEMOUSSES,western_union,Pamplemousses,1
-FLACQ,western_union,Belle Mare,1
-FLACQ,western_union,Flacq,2
-FLACQ,western_union,Central Flacq,1
-PORTLOUIS,western_union,Port Louis,5
-MOKA,western_union,Moka,1
-PLAINESWILHEMS,western_union,Beau Bassin,1
-PLAINESWILHEMS,western_union,Rose Hill,2
-RIVIERENOIRE,western_union,Quatre Bornes,2
-RIVIERENOIRE,western_union,Grand Port,1
-PLAINESWILHEMS,western_union,Quatre Bornes,1
-GRANDPORT,western_union,Mahebourg,1
-PLAINESWILHEMS,western_union,Curepipe,2
-PLAINESWILHEMS,western_union,Curepiepe,1
-GRANDPORT,western_union,Plaine Magnien,1
-RIVIERENOIRE,western_union,Flic En Flac,1
+RR,western_union,Goodlands,2
+RR,western_union,Grand Bay,3
+PA,western_union,Pamplemousses,1
+FL,western_union,Belle Mare,1
+FL,western_union,Flacq,2
+FL,western_union,Central Flacq,1
+PL,western_union,Port Louis,5
+MO,western_union,Moka,1
+PW,western_union,Beau Bassin,1
+PW,western_union,Rose Hill,2
+RR,western_union,Quatre Bornes,2
+RR,western_union,Grand Port,1
+PW,western_union,Quatre Bornes,1
+GP,western_union,Mahebourg,1
+PW,western_union,Curepipe,2
+PW,western_union,Curepiepe,1
+GP,western_union,Plaine Magnien,1
+RR,western_union,Flic En Flac,1

@@ -1,5 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 13,99_bikes_au,Macgregor,,Macgregor,QLD,,AU,+61 7 3038 3293,,Mo-Fr 09:00-05:30; Sa 09:00-05:00; Su 10:00-04:00,99 Bikes,Q110288298
+https://store.aldi.com.au/#25406329,aldi_sud_au,ALDI Sunnybank Hills,,,Queensland,,AU,+61 132534,https://store.aldi.com.au/qld/sunnybank-hills/cnr-calam-road-compton-road,"Mo-We 08:30-19:00,08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-19:00,08:30-20:00; Sa 08:00-19:00,08:00-20:00; Su 09:00-18:00",ALDI,Q41171672
 AU-1457,anytime_fitness,Anytime Fitness,,Sunnybank,QLD,,AU,+61 499 114 511,https://anytimefitness.com.au/gyms/au-1457/sunnybank-qld-4109/,,Anytime Fitness,Q4778364
 RED0011417,australia_post_au,,,SUNNYBANK HILLS,QLD,,AU,,,,Australia Post,Q1142936
 RED0011420,australia_post_au,,,SUNNYBANK SOUTH,QLD,,AU,,,,Australia Post,Q1142936
@@ -23,6 +24,7 @@ RED0011408,australia_post_au,,,MACGREGOR,QLD,,AU,,,,Australia Post,Q1142936
 129,baby_bunting,Macgregor,"Shop 1, 532 Kessels Road Macgregor, QLD",Macgregor,QLD,,AU,+61 7 3349 2655,https://www.babybunting.com.au/find-a-store/macgregor,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Baby Bunting,Q109626935
 8796098560023,best_and_less_au,Sunnybank Hills,"Shop 6 Sunnybank Hills Shoppingtown, 661 Compton Rd, Sunnybank Hills, Queensland, 4109",Sunnybank Hills,QLD,,AU,+61 7 3272 8131,https://www.bestandless.com.au/store/Sunnybank%20Hills,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Best & Less,Q4896542
 1502,bp,BP SUNNYBANK,,SUNNYBANK,QLD,,AU,+61 7 3103 8464,,24/7,BP,Q152057
+1297,carpet_court_au,MacGregor Carpet Court,,MacGregor,Queensland,,AU,+61 7 3341 2177,https://www.carpetcourt.com.au/stores/brisbane/macgregor,Mo-Fr 09:00-17:00; Sa 09:00-14:00,Carpet Court,Q117156437
 420302,commonwealth_bank_au,Sunnybank Hills S/Town,,Sunnybank Hills,QLD,,AU,,,,Commonwealth Bank,Q285328
 420303,commonwealth_bank_au,Sunnybank Hills S/Town,,Sunnybank Hills,QLD,,AU,,,,Commonwealth Bank,Q285328
 420301,commonwealth_bank_au,Sunnybank Hills S/Town,,Sunnybank Hills,QLD,,AU,,,,Commonwealth Bank,Q285328
@@ -40,12 +42,17 @@ RED0011408,australia_post_au,,,MACGREGOR,QLD,,AU,,,,Australia Post,Q1142936
 propertypartners,lj_hooker_au_nz,LJ Hooker Property Partners,,SUNNYBANK HILLS,QLD,,AU,+61 7 3344 0288,https://propertypartners.ljhooker.com.au,Mo-Fr 08:30-17:00; Sa 08:30-14:00,LJ Hooker,Q6456509
 9500555,mcdonalds_qstore,CALAMVALE QLD,,Calamvale,QLD,,AU,+61 7 3711 9160,,24/7,McDonald's,Q38076
 9501034,mcdonalds_qstore,SUNNYBANK QLD,,Sunnybank,QLD,,AU,+61 7 3344 3800,,Mo 00:00-00:00; Tu 00:00-23:30; We 05:00-00:00; Th-Su 00:00-00:00,McDonald's,Q38076
+GS0040512,mercedes_benz,New Centenary Mercedes-Benz Pty Limited,,Brisbane,Queensland,,AU,+61 7 3335 5300,http://www.mbmacgregor.com.au,Mo-Fr 08:30-17:30; Sa 08:30-17:00,Mercedes-Benz,Q36008
 9896821,night_owl_au,NightOwl BP Sunnybank,"841 Musgrave Roads, Macgregor, QLD, 4109, AU",Macgregor,QLD,,AU,+61 7 3103 8464,https://nightowl.com.au/store-locator/?location=nightowl-bp-sunnybank-macgregor-qld,24/7,NightOwl,Q7033183
 79,nutrition_warehouse_au,MacGregor,,Macgregor,QLD,,AU,+61 7 3849 8581,https://www.nutritionwarehouse.com.au/pages/macgregor-vitamins-and-supplements,Mo-We 09:00-17:30; Th 09:00-18:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Nutrition Warehouse,Q117747424
 4106,petstock_au,Best Friends Macgregor,,Macgregor,QLD,,AU,+61 7 3420 2800,https://www.petstock.com.au/pages/store/best-friends-macgregor,Mo-We 08:30-17:30; Th 08:30-19:00; Fr 08:30-17:30; Sa 09:00-17:00; Su 10:00-17:00,Best Friends,Q106540728
 4003,pillow_talk_au,Macgregor,,Macgregor,QLD,,AU,+61 7 3349 3460,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Pillow Talk,Q120648495
+3510,ray_white_au_nz,Ray White Sunnybank,,Sunnybank,Queensland,,AU,+61 7 3319 2088,https://raywhitesunnybank.com.au,,Ray White,Q81077729
+2311,ray_white_au_nz,Ray White Robertson,,Sunnybank,Queensland,,AU,+61 7 3344 5998,http://raywhiterobertson.com.au/,,Ray White,Q81077729
+3820,ray_white_au_nz,Ray White Sunnybank Hills,,Sunnybank Hills,Queensland,,AU,+61 7 3345 1475,http://raywhitesunnybankhills.com.au,,Ray White,Q81077729
 4114,seven_eleven_au,Pinelands Road,,Sunnybank,QLD,,AU,+61 7 3344 5181,,24/7,7-Eleven,Q259340
 10111432,shell,SHELL COLES EXPRESS SUNNYBANK,,SUNNYBANK,QLD,,AU,+61 7 3734 0984,https://find.shell.com/au/fuel/10111432-shell-coles-express-sunnybank,24/7,Shell,Q110716465
+2750,snap_fitness,Sunnybank,289 McCullough Street,Sunnybank,Queensland,,AU,+61 434 353 007,https://www.snapfitness.com/au/gyms/sunnybank,24/7,Snap Fitness,Q7547254
 CSLE,telstra_au,Sunnybank,,Sunnybank,QLD,,AU,+61 1800 343 959,,Mo-Fr 09:00-17:30; Sa 09:00-16:00,Telstra,Q721162
 1830,terry_white_chemmart_au,TerryWhite Chemmart Sunnybank Plaza,,Sunnybank,QLD,,AU,+61 7 3345 4486,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-sunnybank-plaza,Mo-We 08:30-18:00; Th 08:30-21:00; Fr 08:30-18:00; Sa 08:30-17:00; Su 10:00-15:00,Terry White Chemmart,Q24089773
 2322,terry_white_chemmart_au,TerryWhite Chemmart Turton St. Sunnybank,,Sunnybank,QLD,,AU,+61 7 3345 1080,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-turton-st-sunnybank,Mo-Fr 08:00-18:00; Sa 08:00-16:00; Su 09:00-13:00,Terry White Chemmart,Q24089773
@@ -55,9 +62,11 @@ https://www.thegoodguys.com.au/macgregor,the_good_guys_au,The Good Guys Macgrego
 4534,toyworld_au,Toyworld MacGregor,,MacGregor,QLD,,AU,+61 7 3849 8122,https://www.toyworld.com.au/pages/toyworld-macgregor,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 08:30-17:00; Su 09:30-16:30,Toyworld,Q95923071
 409,ultra_tune_au,Ultra Tune Macgregor,,MACGREGOR,QLD,,AU,+61 7 3849 3333,https://www.ultratune.com.au/store/ultra-tune-macgregor,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Ultra Tune,Q29025649
 ,visa,,,PINELANDS ROAD,QLD,,AU,,,,,
+,visa,,,SUNNYBANK HILLS,QUEENSLAND,,AU,,,,,
 ,visa,,,SUNNYBANK HILLS,QLD,,AU,,,,,
 ,visa,,,SUNNYBANK HILLS,QLD,,AU,,,,,
 ,visa,,,SUNNYBANK HILLS,QLD,,AU,,,,,
+,visa,,,SUNNYBANK HILLS,QUEENSLAND,,AU,,,,,
 ,visa,,,SUNNYBANK HILLS,QLD,,AU,,,,,
 ,visa,,,PINELANDS ROAD,QLD,,AU,,,,,
 ,visa,,,SUNNYBANK,QLD,,AU,,,,,
@@ -68,6 +77,8 @@ https://www.thegoodguys.com.au/macgregor,the_good_guys_au,The Good Guys Macgrego
 ,visa,,,SUNNYBANK,QLD,,AU,,,,,
 ,visa,,,SUNNYBANK,QLD,,AU,,,,,
 ,visa,,,SUNNYBANK,QLD,,AU,,,,,
+,visa,,,SUNNYBANK,QUEENSLAND,,AU,,,,,
+,visa,,,SUNNYBANK,QUEENSLAND,,AU,,,,,
 ,visa,,,SUNNYBANK,QLD,,AU,,,,,
 ,visa,,,SUNNYBANK,QLD,,AU,,,,,
 ,visa,,,SUNNYBANK,QLD,,AU,,,,,

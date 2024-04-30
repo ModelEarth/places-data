@@ -1,5 +1,5 @@
 State,Place Name,City,Establishments
-BANGUI,avis,Bangui,1
+BGF,avis,Bangui,1
 BP837,avis,Bangui,1
 UNKNOWN,moneygram,BANGUI,41
 UNKNOWN,moneygram,BERBERATI,1
@@ -12,9 +12,9 @@ UNKNOWN,totalenergies,MBAIKI,1
 UNKNOWN,totalenergies,BOUAR,1
 UNKNOWN,totalenergies,BERBERATI,1
 UNKNOWN,totalenergies,SIBUT,1
-BANGUI,western_union,Bangui,19
-BANGUI,western_union,Pk0,1
-MAMBEREKADEI,western_union,Berberati,1
-BANGUI,western_union,Boyrabe,1
+BGF,western_union,Bangui,19
+BGF,western_union,Pk0,1
+HS,western_union,Berberati,1
+BGF,western_union,Boyrabe,1
 CAR,western_union,Bangui,1
-BANGUI,western_union,Benz Vi,1
+BGF,western_union,Benz Vi,1

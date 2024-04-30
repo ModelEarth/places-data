@@ -1,6 +1,407 @@
 City,Place Name,Zipcode,Name
+Voorhout,aldi_nord_nl,,unknown,ALDI
+Nieuwerkerk aan den IJssel,aldi_nord_nl,,unknown,ALDI
+Lisse,aldi_nord_nl,,unknown,ALDI
+Hillegom,aldi_nord_nl,,unknown,ALDI
+Moordrecht,aldi_nord_nl,,unknown,ALDI
+Zwijndrecht,aldi_nord_nl,,unknown,ALDI
+Maassluis,aldi_nord_nl,,unknown,ALDI
+Wassenaar,aldi_nord_nl,,unknown,ALDI
+Alphen aan den Rijn,aldi_nord_nl,,unknown,ALDI
+Schiedam,aldi_nord_nl,,unknown,ALDI
+Vlaardingen,aldi_nord_nl,,unknown,ALDI
+Den Haag,aldi_nord_nl,,unknown,ALDI
+Rotterdam,aldi_nord_nl,,unknown,ALDI
+Zoetermeer,aldi_nord_nl,,unknown,ALDI
+Dordrecht,aldi_nord_nl,,unknown,ALDI
+Poortugaal,aldi_nord_nl,,unknown,ALDI
+Waddinxveen,aldi_nord_nl,,unknown,ALDI
+Hellevoetsluis,aldi_nord_nl,,unknown,ALDI
+Ter Aar,aldi_nord_nl,,unknown,ALDI
+Berkel en Rodenrijs,aldi_nord_nl,,unknown,ALDI
+Spijkenisse,aldi_nord_nl,,unknown,ALDI
+Gorinchem,aldi_nord_nl,,unknown,ALDI
+Leidschendam,aldi_nord_nl,,unknown,ALDI
+Leiden,aldi_nord_nl,,unknown,ALDI
+Rijswijk,aldi_nord_nl,,unknown,ALDI
+Bodegraven,aldi_nord_nl,,unknown,ALDI
+Voorburg,aldi_nord_nl,,unknown,ALDI
+Capelle aan Den IJssel,aldi_nord_nl,,unknown,ALDI
+Delft,aldi_nord_nl,,unknown,ALDI
+Boskoop,aldi_nord_nl,,unknown,ALDI
+Voorschoten,aldi_nord_nl,,unknown,ALDI
+Krimpen aan Den IJssel,aldi_nord_nl,,unknown,ALDI
+Ridderkerk,aldi_nord_nl,,unknown,ALDI
+Hardinxveld-Giessendam,aldi_nord_nl,,unknown,ALDI
+Sliedrecht,aldi_nord_nl,,unknown,ALDI
+Oud-Beijerland,aldi_nord_nl,,unknown,ALDI
+Nieuw-Lekkerland,aldi_nord_nl,,unknown,ALDI
+Oude-Tonge,aldi_nord_nl,,unknown,ALDI
+Ouddorp,aldi_nord_nl,,unknown,ALDI
+Scheveningen,aldi_nord_nl,,unknown,ALDI
+Sommelsdijk,aldi_nord_nl,,unknown,ALDI
+Rotterdam (Kop van Zuid),anytime_fitness,,unknown,Anytime Fitness
+Rotterdam-Centrum,anytime_fitness,,unknown,Anytime Fitness
+Nootdorp,anytime_fitness,,unknown,Anytime Fitness
+Capelle aan den Ijssel,anytime_fitness,,unknown,Anytime Fitness
+Rotterdam-Zevenkamp,anytime_fitness,,unknown,Anytime Fitness
+Barendrecht,anytime_fitness,,unknown,Anytime Fitness
+Noordwijkerhout,anytime_fitness,,unknown,Anytime Fitness
+Papendrecht,anytime_fitness,,unknown,Anytime Fitness
+Voorburg,anytime_fitness,,unknown,Anytime Fitness
+Berkel en Rodenrijs,anytime_fitness,,unknown,Anytime Fitness
+Ter Aar,anytime_fitness,,unknown,Anytime Fitness
+Puttershoek,anytime_fitness,,unknown,Anytime Fitness
+Zwijndrecht,anytime_fitness,,unknown,Anytime Fitness
+Numansdorp,anytime_fitness,,unknown,Anytime Fitness
+Oostvoorne,anytime_fitness,,unknown,Anytime Fitness
+Ridderkerk,anytime_fitness,,unknown,Anytime Fitness
+Delft,anytime_fitness,,unknown,Anytime Fitness
+Den Haag - Wateringse Veld,anytime_fitness,,unknown,Anytime Fitness
+Hellevoetsluis,anytime_fitness,,unknown,Anytime Fitness
+Delfgauw,anytime_fitness,,unknown,Anytime Fitness
+Rotterdam (Nesselande),anytime_fitness,,unknown,Anytime Fitness
+Den Haag,apple,,unknown,Apple Den Haag
+NIEUWKOOP,audi,Nieuwveenseweg 7 2421 LA NIEUWKOOP,unknown,Autobedrijf J. Maas Nieuwkoop B.V.
+GORINCHEM,audi,Bannepoort 4 4205 MZ GORINCHEM,unknown,De Waal Autogroep B.V.
+VOORSCHOTEN,audi,Hofweg 39 2251 LP VOORSCHOTEN,unknown,Wittebrug B.V.
+ZOETERMEER,audi,Industrieweg 2 2712 LB ZOETERMEER,unknown,Auto-Service Van der Velden
+NOORDWIJK (ZH),audi,De Hooge Krocht 109 2201 TS NOORDWIJK (ZH),unknown,Wittebrug B.V.
+SPIJKENISSE,audi,Faradayweg 1 3208 KS SPIJKENISSE,unknown,Auto Hoogenboom B.V.
+DE LIER,audi,Leehove 49 2678 MA DE LIER,unknown,Wittebrug De Lier
+VLAARDINGEN,audi,Hoogstad 401 3131 KX VLAARDINGEN,unknown,Auto Hoogenboom B.V.
+DEN HAAG,audi,Donau 96 2491 BC DEN HAAG,unknown,Wittebrug B.V.
+ROTTERDAM,audi,Landaulettestraat 7 3063 NR ROTTERDAM,unknown,Auto Hoogenboom B.V.
+ROTTERDAM,audi,Zuiderparkweg 620 3084 CD ROTTERDAM,unknown,Audi Centrum Rotterdam
+CAPELLE A/D IJSSEL,audi,Wormerhoek 5-7 2905 TX CAPELLE A/D IJSSEL,unknown,Automobielbedrijf M. de Koning Capelle aan den IJssel B.V.
+DORDRECHT,audi,Mijlweg 33 3316 BE DORDRECHT,unknown,Ames Autobedrijf B.V.
+RIDDERKERK,audi,Wolweverstraat 2 2984 CD RIDDERKERK,unknown,Ames Autobedrijf B.V.
+ZWIJNDRECHT,audi,Langeweg 350 3331 LG ZWIJNDRECHT,unknown,Ames Autobedrijf B.V.
+ALPHEN AAN DEN RIJN,audi,Curieweg 5 2408 BZ ALPHEN AAN DEN RIJN,unknown,Autobedrijf J. Maas Alphen aan den Rijn B.V.
+OUD BEIJERLAND,audi,Prinses Irenestraat 7 3261 AP OUD BEIJERLAND,unknown,Ames Autobedrijf B.V.
+MOORDRECHT,audi,Grote Esch 60 2841 MJ MOORDRECHT,unknown,Autobedrijf J. Maas Moordrecht
+Gemeente Rotterdam,brewdog,Witte de Withstraat 83-85 3012 BN Rotterdam Netherland,unknown,Rotterdam Witte de Withstraat
+Gemeente Rotterdam,brewdog,Halvemaanpassage 1 3011 DJ Rotterdam Netherlands,unknown,Rotterdam Outpost
+Den Haag,dunkin_be_nl,Spui 10b 2511 BS Den Haag Nederland,unknown,Den Haag Spui
+Den Haag,dunkin_be_nl,Spuistraat 1 2511 BC Den Haag Nederland,unknown,Den Haag Spuistraat
+Leiden,dunkin_be_nl,Haarlemmerstraat 127 2312 DN Leiden Nederland,unknown,Leiden Haarlemmerstraat
+Leidschendam,dunkin_be_nl,Duindoorn 1000 2262 AV Leidschendam Nederland,unknown,Leidschendam The Mall 1 Barista
+Leidschendam,dunkin_be_nl,Liguster 2262 AB Leidschendam Nederland,unknown,Leidschendam The Mall 2 Bakery
+Ridderkerk,dunkin_be_nl,Krommeweg 1 2988 CB Ridderkerk Nederland,unknown,Ridderkerk (Van der Valk Hotel)
+Rotterdam,dunkin_be_nl,Korte Poolsterstraat 30 3067 LZ Rotterdam Nederland,unknown,Rotterdam Alexandrium
+Rotterdam,dunkin_be_nl,Beurstraverse 184 3012 AT Rotterdam Nederland,unknown,Rotterdam Beurs
+Rotterdam,dunkin_be_nl,Binnenwegplein 20 3012 KA Rotterdam Nederland,unknown,Rotterdam Binnenwegplein
+Rotterdam,dunkin_be_nl,Lijnbaan 98 3012 ER Rotterdam Nederland,unknown,Rotterdam Lijnbaan
+Rotterdam,dunkin_be_nl,Dominee Jan Scharpstraat 298 3011 GH Rotterdam Nederland,unknown,Rotterdam Markthal
+Zoetermeer,dunkin_be_nl,Westwaarts 41 2711 AD Zoetermeer Nederland,unknown,Zoetermeer Westwaarts
+Den Hoorn,ep_nl,Dijkshoornseweg 10 2635EP Den Hoorn,unknown,EP:Corona
+Rotterdam,hema,,unknown,HEMA
+Dordrecht,hema,,unknown,HEMA
+Schiedam,hema,,unknown,HEMA
+Leiden,hema,,unknown,HEMA
+Den Haag,hema,,unknown,HEMA
+Rijswijk (ZH),hema,,unknown,HEMA
+Vlaardingen,hema,,unknown,HEMA
+Voorburg,hema,,unknown,HEMA
+Gouda,hema,,unknown,HEMA
+Alphen a/d Rijn,hema,,unknown,HEMA
+Delft,hema,,unknown,HEMA
+Zoetermeer,hema,,unknown,HEMA
+Wassenaar,hema,,unknown,HEMA
+Spijkenisse,hema,,unknown,HEMA
+Papendrecht,hema,,unknown,HEMA
+Hillegom,hema,,unknown,HEMA
+Ridderkerk,hema,,unknown,HEMA
+Gorinchem,hema,,unknown,HEMA
+Naaldwijk,hema,,unknown,HEMA
+Nieuw Vennep,hema,,unknown,HEMA
+Sliedrecht,hema,,unknown,HEMA
+Lisse,hema,,unknown,HEMA
+Alblasserdam,hema,,unknown,HEMA
+'s Gravenzande,hema,,unknown,HEMA
+Sassenheim,hema,,unknown,HEMA
+Noordwijk,hema,,unknown,HEMA
+Leerdam,hema,,unknown,HEMA
+Hellevoetsluis,hema,,unknown,HEMA
+Middelharnis,hema,,unknown,HEMA
+Katwijk,hema,,unknown,HEMA
+Maassluis,hema,,unknown,HEMA
+Voorschoten,hema,,unknown,HEMA
+Oud-Beijerland,hema,,unknown,HEMA
+Zwijndrecht,hema,,unknown,HEMA
+Krimpen a/d IJssel,hema,,unknown,HEMA
+Capelle aan de IJssel,hema,,unknown,HEMA
+Berkel en Rodenrijs,hema,,unknown,HEMA
+Leiderdorp,hema,,unknown,HEMA
+H.I. Ambacht,hema,,unknown,HEMA
+Nootdorp,hema,,unknown,HEMA
+Nieuwerkerk a/d IJssel,hema,,unknown,HEMA
+Bodegraven,hema,,unknown,HEMA
+Barendrecht,hema,,unknown,HEMA
+Brielle,hema,,unknown,HEMA
+Rhoon,hema,,unknown,HEMA
+Oegstgeest,hema,,unknown,HEMA
+Pijnacker,hema,,unknown,HEMA
+Wateringen,hema,,unknown,HEMA
+Rijswijk,hema,,unknown,HEMA
+Schoonhoven,hema,,unknown,HEMA
+Ouddorp (ZH),hema,,unknown,HEMA
+Monster,hema,,unknown,HEMA
+Oostvoorne,hema,,unknown,HEMA
+Ter Aar,hema,,unknown,HEMA
+Hoek van Holland,hema,,unknown,HEMA
+Hardinxveld Giessendam,hema,,unknown,HEMA
+De Lier,hema,,unknown,HEMA
+Rijnsburg,hema,,unknown,HEMA
+Waddinxveen,hema,,unknown,HEMA
+Voorhout,hema,,unknown,HEMA
+Boskoop,hema,,unknown,HEMA
+Noordwijkerhout,hema,,unknown,HEMA
+Nieuwkoop,hema,,unknown,HEMA
+Rozenburg,hema,,unknown,HEMA
+Roelofarendsveen,hema,,unknown,HEMA
+Rockanje,hema,,unknown,HEMA
+ Rotterdam,hema,,unknown,HEMA
+Puttershoek,hema,,unknown,HEMA
+Leidschendam,hema,,unknown,HEMA
+Bergschenhoek,hema,,unknown,HEMA
+SPIJKENISSE,hema,,unknown,HEMA
+Alphen a/d Rijn,hm_nl,Rijnplein 11,unknown,H&M Alphen a/d Rijn
+Rotterdam,hm_nl,Poolsterstraat 42,unknown,H&M Rotterdam Alexandrium
+Dordrecht,hm_nl,Statenplein 66-68,unknown,H&M Dordrecht
+Delft,hm_nl,Bastiaansplein 1,unknown,H&M Delft
+Rotterdam,hm_nl,Lijnbaan 173,unknown,H&M Rotterdam Lijnbaan
+Schiedam,hm_nl,Nieuwe Passage 46,unknown,H&M Schiedam
+Rotterdam,hm_nl,Beurstraverse 38,unknown,H&M Rotterdam Beursplein
+Vlaardingen,hm_nl,Liesveld 159,unknown,H&M Vlaardingen
+Naaldwijk (zh),hm_nl,De Tuinen 80,unknown,H&M Naaldwijk
+Gouda,hm_nl,Kleiweg 27-31,unknown,H&M Gouda
+Capelle A/D IJssel,hm_nl,Koperwiek 44,unknown,H&M Capelle a/d IJssel
+Zoetermeer,hm_nl,Promenade 143-144,unknown,H&M Zoetermeer
+Den Haag,hm_nl,Gravenstraat 2,unknown,H&M Den Haag Maison de Bonneterie
+Leiden,hm_nl,Aalmarkt 17,unknown,H&M Leiden
+Hellevoetsluis,hm_nl,Struytse Hoeck 63,unknown,H&M Hellevoetsluis
+Leidschendam,hm_nl,Duindoorn 20,unknown,H&M Westfield Mall of the Netherlsnds
+Leidschendam,hm_nl,Berkenhove 6,unknown,H&M HOME Mall of the Netherlands
+Rotterdam,ibis_nl,,unknown,ibis Styles Rotterdam Ahoy
+Den Haag,ibis_nl,,unknown,ibis Styles Den Haag City Centre
+Scheveningen,ibis_nl,,unknown,ibis Styles Den Haag Scheveningen
+Vlaardingen,ibis_nl,,unknown,ibis Rotterdam Vlaardingen
+Leiden,ibis_nl,,unknown,ibis Leiden Centre
+Delft,ibis_nl,,unknown,ibis Styles Delft City Centre
+Gemeente Delft,ich_tanke_strom,Thijsseweg 11  2629 JA Delft,unknown,unknown
+DEN HAAG,ikks,,unknown,IKKS Women Junior LA HAYE
+Gemeente Hendrik-Ido-Ambacht,ionity,,unknown,Sandelingen West
+Bodegraven-Reeuwijk,ionity,,unknown,Bodegraven
+Rotterdam,lovisa,,unknown,Lovisa
+Hardinxveld-Giessendam,lukoil,Peulenlaan 261 3371 XL Hardinxveld-Giessendam Netherlands,unknown,Hardinxveld De Peulen
+Brakel,lukoil,Lange Kamp 2 5306 GV Brakel Netherlands,unknown,ROTONDE Brakel
+Zwijndrecht,lukoil,Fruitenierstraat 19-20 3334 KA Zwijndrecht Netherlands,unknown,ROTONDE Zwijndrecht - Fruitenierstraat
+Zwijndrecht,lukoil,Ringdijk 16a 3332 LD Zwijndrecht Netherlands,unknown,ROTONDE Zwijndrecht - Ringdijk
+Meerkerk,lukoil,Beemdweg 4C 4221 LV Meerkerk Netherlands,unknown,ROTONDE Meerkerk - Hoogblokland
+Alblasserdam,lukoil,Nieuwland parc 421 2952 DE Alblasserdam Netherlands,unknown,ROTONDE Alblasserdam
+Rotterdam,lukoil,Nijmwegenstraat 10 pier 2 3087 CD Rotterdam Netherlands,unknown,ROTONDE Rotterdam
+Zwijndrecht,lukoil,Scheepmakerstraat 3334 KG Zwijndrecht Netherlands,unknown,ROTONDE Zwijndrecht - Scheepmakerstraat
+Schelluinen,lukoil,Provinciale weg 1 N216 4209 SK Schelluinen Netherlands,unknown,ROTONDE Schelluinen
+Sliedrecht,lukoil,Marisstraat 3 3364 AZ Sliedrecht Netherlands,unknown,ROTONDE Sliedrecht
+Leerdam,lukoil,Constructiestraat 24 4143 HX Leerdam Netherlands,unknown,ROTONDE Leerdam
+Gorinchem,lukoil,Schelluinsestraat 34 4203 NM Gorinchem Netherlands,unknown,ROTONDE Gorinchem
+Bleskensgraaf,lukoil,Melkweg 22 2971 VK Bleskensgraaf Netherlands,unknown,ROTONDE Bleskensgraaf
+Hardinxveld,lukoil,Rivierdijk 383 3372 BT Hardinxveld Netherlands,unknown,ROTONDE Hardinxveld Boven
+Hardinxveld,lukoil,Industriestraat 1 3371 XD Hardinxveld Netherlands,unknown,ROTONDE Hardinxveld-Beneden
+Rotterdam,mercedes_benz,,unknown,Van Mossel MB Vans & Trucks B.V.
+Roelofarendsveen,mercedes_benz,,unknown,Daimler Truck Nederland B.V.
+Dordrecht,mercedes_benz,,unknown,Van Mossel MB B.V.
+Oud-Beijerland,mercedes_benz,,unknown,Van Mossel MB B.V.
+Alphen aan den Rijn,pearle_studio_nl,,unknown,Pearle Studio Alphen aan den Rijn
+Brielle,pearle_studio_nl,,unknown,Pearle Studio Brielle
+Capelle aan den IJssel,pearle_studio_nl,,unknown,Pearle Studio Capelle aan den IJssel
+Delft,pearle_studio_nl,,unknown,Pearle Studio Delft
+Den Haag,pearle_studio_nl,,unknown,Pearle Studio Den Haag
+Gorinchem,pearle_studio_nl,,unknown,Pearle Studio Gorinchem
+Gouda,pearle_studio_nl,,unknown,Pearle Studio Gouda
+Hoogvliet Rotterdam,pearle_studio_nl,,unknown,Pearle Studio Hoogvliet Rotterdam
+Leerdam,pearle_studio_nl,,unknown,Pearle Studio Leerdam
+Leiden,pearle_studio_nl,,unknown,Pearle Studio Leiden
+Leidschendam,pearle_studio_nl,,unknown,Pearle Studio Leidschendam
+Middelharnis,pearle_studio_nl,,unknown,Pearle Studio Middelharnis
+Papendrecht,pearle_studio_nl,,unknown,Pearle Studio Papendrecht
+Rotterdam,pearle_studio_nl,,unknown,Pearle Studio Rotterdam
+Spijkenisse,pearle_studio_nl,,unknown,Pearle Studio Spijkenisse
+Zoetermeer,pearle_studio_nl,,unknown,Pearle Studio Zoetermeer
+HILLEGOM,peugeot_nl,,unknown,Van Mossel Peugeot Hillegom
+ZOETERMEER,peugeot_nl,,unknown,Wittebrug Zoetermeer
 Den Haag,peugeot_nl,,unknown,Wittebrug Den Haag Forepark
+BERGSCHENHOEK,peugeot_nl,,unknown,Wittebrug Bergschenhoek
 Rijswijk,peugeot_nl,,unknown,Wittebrug Rijswijk
+DELFT,peugeot_nl,,unknown,Wittebrug Delft
+'S-GRAVENHAGE,peugeot_nl,,unknown,Wittebrug Den Haag
+Gorinchem,peugeot_nl,,unknown,Mulder Gorinchem
 RIDDERKERK,peugeot_nl,,unknown,Louwman Peugeot Ridderkerk
+ALBLASSERDAM,peugeot_nl,,unknown,Mulder Alblasserdam
+SLIEDRECHT,peugeot_nl,,unknown,Mulder Sliedrecht
+DORDRECHT,peugeot_nl,,unknown,Mulder Dordrecht
 HELLEVOETSLUIS,peugeot_nl,,unknown,Louwman Peugeot Hellevoetsluis
+WILNIS,shell,,unknown,SHELL STATION WILNIS
+HILLEGOM,shell,,unknown,SHELL STATION HILLEGOM
+ALPHEN AAN DEN RIJN,shell,,unknown,SHELL STATION AZIËLAAN
+LISSE,shell,,unknown,SHELL EXPRESS LISSE
+LEIDERDORP,shell,,unknown,SHELL STATION BOSPOORT
+HAZERSWOUDE-RIJNDIJK,shell,,unknown,SHELL EXPRESS HAZERSWOUDE RIJN
+BODEGRAVEN,shell,,unknown,LNG ROLANDE BODEGRAVEN
+BOSKOOP,shell,,unknown,BOONSTOPPEL BOSKOOP
+WOERDEN,shell,,unknown,SHELL VAN VLIET WOERDEN
+REEUWIJK,shell,,unknown,SHELL STATION DE ANDEL
+WADDINXVEEN,shell,,unknown,BOONSTOPPEL WADDINXVEEN
+GOUDA,shell,,unknown,SHELL STATION GOUDSEPOORT OOST
+MONTFOORT,shell,,unknown,SHELL STATION HEESWIJK
+SCHOONHOVEN,shell,,unknown,SHELL HANEX SCHOONHOVEN
+SCHOONREWOERD,shell,,unknown,SHELL STATION SCHOONREWOERD
+MEERKERK,shell,,unknown,SHELL STATION BLOMMENDAAL
+NOORDELOOS,shell,,unknown,SHELL EXPRESS NOORDELOOS
+ROTTERDAM,shell,,unknown,SHELL STATION ZEVENKAMP
+SCHIEDAM,shell,,unknown,SHELL STATION VLAARDINGERDIJK
+VLAARDINGEN,shell,,unknown,SHELL STATION BEETHOVENSINGEL
+RHOON,shell,,unknown,SHELL STATION PORTLAND
+HOOGVLIET ROTTERDAM,shell,,unknown,SHELL STATION AVELING
+Vlaardingen,shell,,unknown,EV GAMMA VLAARDINGEN
+DELFGAUW,shell,,unknown,SHELL EMERALD
+CAPELLE AAN DEN IJSSEL,shell,,unknown,SHELL STATION SCHOLLEVAAR
+BARENDRECHT,shell,,unknown,SHELL STATION DIERENSTEINWEG
+DELFT,shell,,unknown,SHELL STATION VOORHOF NOORDZYD
+KRIMPEN AAN DEN IJSSEL,shell,,unknown,SHELL STATION AALBERSLAAN
+NIEUWERKERK AD IJSSEL,shell,,unknown,SHELL EXPRESS NIEUWERKERK
+Capelle aan den IJssel,shell,,unknown,EV GAMMA CAPELLE AAN DEN IJSSEL
+PIJNACKER,shell,,unknown,SHELL EXPRESS PIJNACKER
+Oud Beijerland,shell,,unknown,EV GAMMA OUD BEIJERLAND
+MAASSLUIS,shell,,unknown,SHELL STATION MAASSLUIS
+RIJSWIJK,shell,,unknown,SHELL STATION VRIJENBANSELAAN
+DEN HOORN,shell,,unknown,SHELL STATION PEULWIJK OOST
+ROTTERDAM-NESSELANDE,shell,,unknown,SHELL STATION NESSELANDE
+RIDDERKERK,shell,,unknown,SHELL STATION RIDDERKERK
+SPIJKENISSE,shell,,unknown,SHELL STATION SPIJKENISSE
+ZOETERMEER,shell,,unknown,SHELL STATION DE LEEUWENHOEK
+NIEUW-BEIJERLAND,shell,,unknown,SHELL NIEUW-BEIJERLAND
+BLEISWIJK,shell,,unknown,SE / STD BLEISWIJK
+DEN HAAG,shell,,unknown,SHELL MOBILITY HUB Q-PARK DEN HAAG
+RIJSWIJK ZH,shell,,unknown,SHELL STATION SCHAAPWEG
+PUTTERSHOEK,shell,,unknown,SHELL STATION VAN DER VEER
+LEIDSCHENDAM,shell,,unknown,SHELL STATION LEIDSENHAGE
+Numansdorp,shell,,unknown,EV KARWEI NUMANSDORP
+DORDRECHT,shell,,unknown,SHELL STATION REEWEG OOST
+NUMANSDORP,shell,,unknown,SHELL STATION BUTTERVLIET
+ZWIJNDRECHT,shell,,unknown,SHELL EXPRESS ZWIJNDRECHT
+HENDRIK IDO AMBACHT,shell,,unknown,SHELL STATION VAN GODEWIJCKSTRAAT
+PAPENDRECHT,shell,,unknown,SHELL STATION PAPENDRECHT
+Papendrecht,shell,,unknown,EV KARWEI PAPENDRECHT
+ALBLASSERDAM,shell,,unknown,SHELL STATION DE NOORD
+SOMMELSDIJK,shell,,unknown,SHELL MIDDELHARNIS
+HELLEVOETSLUIS,shell,,unknown,SHELL STATION KIEVIT HELLEVOET
+MAASVLAKTE ROTTERDAM,shell,,unknown,SE / STD MAASVLAKTE
+OUDE TONGE,shell,,unknown,SHELL STATION OUDE TONGE
+OOSTVOORNE,shell,,unknown,SHELL STATION OOSTVOORNE
+BRIELLE,shell,,unknown,SHELL STATION BRIELLE
+GEERVLIET,shell,,unknown,SHELL STATION GEERVLIET NZ
+MAASDIJK,shell,,unknown,SHELL STATION WESTLAND
+WASSENAAR,shell,,unknown,SWART & STROUS
+KATWIJK ZH,shell,,unknown,SHELL STATION KATWIJK AD RIJN
+LEIDEN,shell,,unknown,SHELL STATION KEMPENEERS
+OEGSTGEEST,shell,,unknown,SHELL STATION LIJTWEG
+NOORDWIJK ZH,shell,,unknown,SHELL STATION MORTEL
+Gemeente Rotterdam,shurgard,,unknown,Shurgard Rotterdam Alexander
+Gemeente Spijkenisse,shurgard,,unknown,Rotterdam Spijkenisse Hofweg
+Gemeente Schiedam,shurgard,,unknown,Rotterdam Spaanse Polder Schuttevaerweg
+Gemeente Capelle aan den IJssel,shurgard,,unknown,Capelle Dalkruidbaan
+Gemeente Gouda,shurgard,,unknown,Gouda
+Gemeente Papendrecht,shurgard,,unknown,Dordrecht de Staart
+Gemeente Zwijndrecht,shurgard,,unknown,Dordrecht A16
+Gemeente Zoetermeer,shurgard,,unknown,Zoetermeer Bleiswijkseweg
+Gemeente Wassenaar,shurgard,,unknown,Wassenaar
+Gemeente Rijswijk,shurgard,,unknown,Rijswijk
+Gemeente Westland,shurgard,,unknown,Den Haag Lozerlaan
+Gemeente Den Haag,shurgard,,unknown,Delft Noord
+Gemeente Leidschendam-Voorburg,shurgard,,unknown,Den Haag Binckhorst
+Gemeente Delft,shurgard,,unknown,Delft Zuid
+Rotterdam,smart,,unknown,Van Mossel MB B.V.
+Wassenaar,snap_fitness,Rijksstraatweg 453-455,unknown,Wassenaar
+Den Haag,snap_fitness,Elandstraat 160A,unknown,Den Haag
+Rotterdam,snap_fitness,Gedempte Zalmhaven 359,unknown,Rotterdam
+Westland,starbucks_eu,Burgemeester Elsenweg N213 2771 Westland,unknown,Honselersdijk N213
+Den   Haag,starbucks_eu,Professor B M Teldersweg 4 2585 JZ Den Haag,unknown,Shell Station Promenade
+Schipluiden,starbucks_eu,A4 Peulwijk Oost 2635 Schipluiden,unknown,Schipluiden - Shell Peulwijk Oost
+Delft,starbucks_eu,Stationsplein 13 2611 BV Delft,unknown,Delft Station -
+Rotterdam,starbucks_eu,Rotterdam The Hague Airport Rotterdam Airportplein 60 3045AP Rotterdam,unknown,Rotterdam Airport Temp
+Rijswijk,starbucks_eu,Vrijenlandsebaan 15 2289 EX Rijswijk,unknown,Rijswijk - Shell Vrijenbanselaan
+Leiderdorp,starbucks_eu,Rijksweg A4 nr 2 2353 ZW Leiderdorp,unknown,Leiderdorp - Shell Bospoort
+Leiden,starbucks_eu,Stationsplein 3e 2312 AJ Leiden,unknown,Leiden Centraal - Main Entrance -
+Hoofddorp,starbucks_eu,Rijksweg A4 nr 4 2132 Hoofddorp,unknown,Rijsenhout - Shell Den Ruygenhoek
+Leidschedam,starbucks_eu,Unit Korn 02 1182GH Leidschedam,unknown,Westfield Mall of the Netherlands
+Den   Haag,starbucks_eu,Koningin Julianaplein 10 15 2595 AA Den Haag,unknown,Den Haag Centraal Station
+Den   Haag,starbucks_eu,Stationsplein 42 2515 BW Den Haag,unknown,Den Haag Holland Spoor (HS) -
+Den   Haag,starbucks_eu,Grote Marktstraat 2511 BJ Den Haag,unknown,The Hague Grote Marktstraat
+Bleiswijk,starbucks_eu,Jadestraat 2665 NS Bleiswijk,unknown,Bleiswijk Prisma
+Rotterdam,starbucks_eu,Burgemeester Oudlaan 50 Food Plaza 3062 PA Rotterdam,unknown,EUR Rotterdam
+Rotterdam,starbucks_eu,Stadionweg 48 3078 HV Rotterdam,unknown,Rotterdam - Shell - Stadionweg
+Rotterdam,starbucks_eu,Hoogstraat 110 3011 PV Rotterdam,unknown,Rotterdam - Central Library (CBR)
+Rotterdam,starbucks_eu,Hoogstraat 179 3011 PM Rotterdam Paises Bajos 3011 PM Rotterdam,unknown,Rotterdam Hoogstraat
+Rotterdam,starbucks_eu,Forum Rotterdam 3012 AG Rotterdam,unknown,Forum Rotterdam
+Rotterdam,starbucks_eu,Poolsterstraat 114 3067LX Rotterdam,unknown,Rotterdam Alexandrium
+Rotterdam,starbucks_eu,Schiekade 988 3032 AL Rotterdam,unknown,Rotterdam Shell Hofplein
+IJssel,starbucks_eu,Koperwiek 85 2903 AD Capelle aan den IJssel Paises Bajos 2903 AD Capelle aan den IJssel,unknown,Capelle aan den IJssel SC Koperwiek
+Rotterdam,starbucks_eu,Stationsplein 10 3013 AJ Rotterdam,unknown,Rotterdam CS - 1 Tunnel -
+Rotterdam,starbucks_eu,Stationsplein 4 3013 AJ Rotterdam,unknown,Rotterdam CS - 2 Hal -
+Rotterdam,starbucks_eu,Zimmermanweg 3015AA Rotterdam,unknown,Albron Erasmus medical centre
+Dordrecht,starbucks_eu,Rijksweg A16 3316 EJ Dordrecht,unknown,Shell Zuidpunt Rijksweg A16
+Meerkerk,starbucks_eu,Energieweg 116 4231 DJ Meerkerk,unknown,Meerkerk (A27)
+Reeuwijk,starbucks_eu,Rijksweg A12 ZZ 2811 NT Reeuwijk,unknown,Reeuwijk - Shell De Andel
+Dordrecht,travelex,Stationsplein 1 Dordrecht 3311 JV,unknown,GWK Travelex Dordrecht
+Rotterdam,travelex,Beijerlandselaan 7 Rotterdam 3074 EA,unknown,GWK Travelex Rotterdam Zuid
+Rotterdam,travelex,Stationsplein 19C Rotterdam 3013 AJ,unknown,GWK Travelex Rotterdam Centraal
+Rotterdam,travelex,Rotterdam Airportplein 60 Rotterdam 3045 AP,unknown,GWK Travelex Rotterdam Airport
+Delft,travelex,Stationsplein 15 Delft 2611 BV,unknown,GWK Travelex Delft
+Gouda,travelex,Stationsplein 11 Gouda 2801 AK,unknown,GWK Travelex Gouda
+Den Haag,travelex,Waldorpstraat 19 2521 CA Den Haag,unknown,GWK Travelex Den Haag HS
+Den Haag,travelex,Kon Julianaplein 35 Den Haag 2595 AA,unknown,GWK Travelex Den Haag Centraal
+Leiden,travelex,Stationsplein 3 F Leiden 2312 AJ,unknown,GWK Travelex Leiden
+Dordrecht,travelex,Stationsplein 1  Dordrecht  3311 JV,unknown,GWK Travelex Dordrecht
+Rotterdam,travelex,Dordtselaan 152d  Rotterdam  3073 GM,unknown,GWK Travelex Rotterdam Dordtselaan
+Rotterdam,travelex,Beyerlandselaan 7  Rotterdam  3074 EA,unknown,GWK Travelex Rotterdam Zuid
+Rotterdam,travelex,Schiedamseweg 39  Rotterdam  3026 AC,unknown,GWK Travelex Rotterdam Schiedamseweg
+Rotterdam,travelex,Stationsplein 1  Rotterdam  3013 AJ,unknown,GWK Travelex Rotterdam Centraal
+Rotterdam,travelex,Conradstraat 6  Rotterdam  3013 AP,unknown,GWK Travelex Rotterdam Groothandelsgebouw (nabij busterminal Rotterdam CS)
+Delft,travelex,V.Leeuwenhoeksingel 43  Delft  2611 AC,unknown,GWK Travelex Delft
+Gouda,travelex,Stationsplein 11  Gouda  2801 AK,unknown,GWK Travelex Gouda
+Den  Haag,travelex,Stationsplein 50  Den  Haag  2515 BW,unknown,GWK Travelex Den Haag HS
+Den Haag,travelex,Stationsweg 143  Den Haag  2515 BM,unknown,GWK Travelex Den Haag Stationsweg
+Den Haag,travelex,Kon Julianaplein 10  Den Haag  2595 AA,unknown,GWK Travelex Den Haag Centraal
+Leiden,travelex,Stationsplein 3 F  Leiden  2312 AJ,unknown,GWK Travelex Leiden
+Rotterdam,travelex,Rotterdam Airportplein 60  Rotterdam  3045 AP,unknown,GWK Travelex Rotterdam Airport
 DEN HAAG,visa,,unknown,unknown
+Noordwijk,western_union,,unknown,TELECOM NOORDWIJK
+Leiden,western_union,,unknown,AKTIE REIZEN
+Alphen Aan Den Rijn,western_union,,unknown,DIRECTGELD ALPHEN
+Schoonhoven,western_union,,unknown,PRIMERA SCHOONHOVEN
+Zoetermeer,western_union,,unknown,INKMASTER
+Gorinchem,western_union,,unknown,DEN ACR B V
+S Gravenhage,western_union,,unknown,ANASCO TABAK
+Rotterdam,western_union,,unknown,CHAMPS SHOP
+Den Haag,western_union,,unknown,KEIZER TELECOMBINATIE SCHEVENINGEN
+Berkel En Rodenrijs,western_union,,unknown,PRIMERA BERKEL EN RODENRIJS B V
+Krimpen Aan Den Ijssel,western_union,,unknown,NIKA BUURTSUPER
+Delft,western_union,,unknown,OKIDOKI GEMAKSWINKEL
+Ridderkerk,western_union,,unknown,BUDGET TELEFOON
+Rijswijk,western_union,,unknown,ADANA SUPERMARKT EN SNACKBAR
+Sliedrecht,western_union,,unknown,PHONE SHOP SLIEDRECHT
+Zwijndrecht,western_union,,unknown,COMTELSAT
+Dordrecht,western_union,,unknown,SHARIFTRADE TELECOM AND MORE
+Schiedam,western_union,,unknown,KINGTEL
+De Lier,western_union,,unknown,KEES TOETS CD SHOP
+Vlaardingen,western_union,,unknown,SUPERMARKT KARO
+Hoogvliet,western_union,,unknown,TABAK AND LEKTUUR KALLOE
+Spijkenisse,western_union,,unknown,MOBILE FASHION CITY
+Rozenburg,western_union,,unknown,FIRST RETAIL EN VASTGOED BEHEER BV
+Maassluis,western_union,,unknown,SIGARENMAGAZIJN HARTELUST
+Hillegom,western_union,,unknown,TABAKSHOP FRANK EVERS
+Leimuiden,western_union,,unknown,GEMAKSWINKEL LANGERAAR
+Nieuwveen,western_union,,unknown,AFU MENA
+Amsterdam,western_union,,unknown,TABAKSPECIAALZAAK ADMIRAAL

@@ -18,182 +18,180 @@ UNKNOWN,american_eagle_outfitters,Pathumthani Thanyaburi,1
 UNKNOWN,american_eagle_outfitters,Bangkok Watthana,1
 UNKNOWN,american_eagle_outfitters,Bangkok Khan Na Yao,1
 UNKNOWN,american_eagle_outfitters,Bangkok Pathumwan,1
-BANGKOK,anytime_fitness,Nanglinchee Market Place Mall (สาขานางลิ้นจี่),1
+10,anytime_fitness,Nanglinchee Market Place Mall (สาขานางลิ้นจี่),1
 กรงเทพมหานคร,apple,กรุงเทพมหานคร,2
 UNKNOWN,ashley_furniture,Bangkok City,1
 UNKNOWN,ashley_furniture,Raminthra,1
 UNKNOWN,ashley_furniture,Bang Na,1
 UNKNOWN,ashley_furniture,Pattaya,1
 12,ashley_furniture,Tambon Bang Rak Noi,1
-CHONBURI,audi,Pattaya,1
-PHUKET,audi,Phuket,1
-CHANGWATUDONTHANI,audi,Udonthani,1
-BANGKOK,audi,Bangkok,3
-BANGKOK,aurecongroup,Bangkok,1
-MAHKKENG,avis,Udon Thani,1
-UBONRATCHATHANI,avis,Ubon Ratchathani,1
-TRANG,avis,Trang,1
-SURATTHANI,avis,Suratthani,1
-SAMUIISLAND,avis,Samui Island,1
-RAYONG,avis,Rayong,1
-PRACHUABKHIRIKHAN,avis,Hua Hin,1
-PHUKET,avis,Phuket,1
-ARANYIK,avis,Phitsanulok,1
-PATTAYA,avis,Pattaya,1
-MOO2TPHASINGAMUEANG,avis,Nan,1
-NAKORNSITHAMARAT,avis,Nakorn Si Thamarat,1
-TAMBONPOTAKAMUEANG,avis,Nakhon Phanom,1
-TPHRABATAMUEANGLAMPANG,avis,Lampang,1
-AMPHURMUENT,avis,Krabi,1
-KHONKAEN,avis,Khon Kaen,1
-HAADYAI,avis,Haad Yai,1
-CHIANGRAI,avis,Chiang Rai,1
-AMUANG,avis,Chiang Mai,1
-ASATUEK,avis,Buriram,1
-BANGKOKSUVARNABHUMIAIRPORT,avis,Bangkok,1
-BANGKOK,avis,Bangkok,1
-GROUNDFLOOR259SUKHUMVIT19,avis,Bangkok,1
-THAILAND,bmw_group,Chiangmai,1
-THAILAND,bmw_group,Bangkok,19
-THAILAND,bmw_group,Chonburi,1
-THAILAND,bmw_group,Pitsanulok,1
-THAILAND,bmw_group,Nakhonratchasima,1
-THAILAND,bmw_group,Ubonratchatani,1
-THAILAND,bmw_group,Phuket,1
+20,audi,Pattaya,1
+83,audi,Phuket,1
+41,audi,Udonthani,1
+10,audi,Bangkok,3
+10,aurecongroup,Bangkok,1
+63,avis,Udon Thani,1
+34,avis,Ubon Ratchathani,1
+92,avis,Trang,1
+84,avis,Suratthani,1
+74,avis,Samui Island,1
+21,avis,Rayong,1
+77,avis,Hua Hin,1
+83,avis,Phuket,1
+55,avis,Phitsanulok,1
+S,avis,Pattaya,1
+82,avis,Nan,1
+80,avis,Nakorn Si Thamarat,1
+63,avis,Nakhon Phanom,1
+52,avis,Lampang,1
+51,avis,Krabi,1
+40,avis,Khon Kaen,1
+14,avis,Haad Yai,1
+57,avis,Chiang Rai,1
+52,avis,Chiang Mai,1
+91,avis,Buriram,1
+10,avis,Bangkok,2
+64,avis,Bangkok,1
+95,bmw_group,Chiangmai,1
+95,bmw_group,Bangkok,19
+95,bmw_group,Chonburi,1
+95,bmw_group,Pitsanulok,1
+95,bmw_group,Nakhonratchasima,1
+95,bmw_group,Ubonratchatani,1
+95,bmw_group,Phuket,1
 UNKNOWN,bmw_group,Khonkaen,1
 UNKNOWN,bmw_group,Chonburi,1
-THAILAND,bmw_group,Pathumthani,1
+95,bmw_group,Pathumthani,1
 UNKNOWN,bmw_group,Udonthani,1
 UNKNOWN,bmw_group,Bangkok,1
-THAILAND,bmw_group,Suratthani,1
-THAILAND,bmw_group,Bangkhae,1
-THAILAND,bmw_group,Nonthaburi,2
-THAILAND,bmw_group,Nakornpathom,1
-THAILAND,bmw_group,Songkla,1
+95,bmw_group,Suratthani,1
+95,bmw_group,Bangkhae,1
+95,bmw_group,Nonthaburi,2
+95,bmw_group,Nakornpathom,1
+95,bmw_group,Songkla,1
 UNKNOWN,bmw_group,Rayong,1
-PHUKET,boots_th,unknown,16
+83,boots_th,unknown,16
 TAK,boots_th,unknown,1
-CHIANGMAI,boots_th,unknown,13
-KRABI,boots_th,unknown,1
-LAMPANG,boots_th,unknown,1
-SURATTHANI,boots_th,unknown,6
-CHIANGRAI,boots_th,unknown,2
-RATCHABURI,boots_th,unknown,2
-KANCHANABURI,boots_th,unknown,1
-TRANG,boots_th,unknown,1
-PHETCHABURI,boots_th,unknown,1
-PRACHUAPKHIRIKHAN,boots_th,unknown,3
-NAKHONSAWAN,boots_th,unknown,2
-NAKHONPATHOM,boots_th,unknown,5
-PHITSANULOK,boots_th,unknown,1
-NAKHONSITHAMMARAT,boots_th,unknown,1
-SAMUTSAKHON,boots_th,unknown,2
-BANGKOK,boots_th,unknown,117
-NONTHABURI,boots_th,unknown,11
-PHRANAKHONSIAYUTTHAYA,boots_th,unknown,1
-PATHUMTHANI,boots_th,unknown,4
-LOPBURI,boots_th,unknown,1
-SAMUTPRAKAN,boots_th,unknown,13
-SONGKHLA,boots_th,unknown,5
-CHONBURI,boots_th,unknown,18
-SARABURI,boots_th,unknown,1
-CHACHOENGSAO,boots_th,unknown,1
-RAYONG,boots_th,unknown,2
-NAKHONRATCHASIMA,boots_th,unknown,4
-CHANTHABURI,boots_th,unknown,1
-NONGKHAI,boots_th,unknown,2
-SAKAEO,boots_th,unknown,1
-UDONTHANI,boots_th,unknown,2
-UDORNTHANI,boots_th,unknown,1
-KHONKAEN,boots_th,unknown,3
-BURIRAM,boots_th,unknown,2
-MAHASARAKHAM,boots_th,unknown,1
-UBONRATCHATHANI,boots_th,unknown,3
-BANGKOK,botteg_aveneta,Bangkok,6
-PHUKET,botteg_aveneta,Phuket,1
-BANGKOK,caltex,กรุงเทพฯ,32
-NAKHONRATCHASIMA,caltex,นครราชสีมา,10
-SUKHOTHAI,caltex,สุโขทัย,6
-PHRAE,caltex,แพร่,2
-CHIANGMAI,caltex,เชียงใหม่,9
-KHONKAEN,caltex,ขอนแก่น,8
-CHANGWATUDONTHANI,caltex,อุดรธานี,21
-PHATTHALUNG,caltex,พัทลุง,3
-NAKHONPATHOM,caltex,นครปฐม,9
-KANCHANABURI,caltex,กาญจนบุรี,3
-CHACHOENGSAO,caltex,ฉะเชิงเทรา,13
-PRACHINBURI,caltex,ปราจีนบุรี,3
-SURATTHANI,caltex,นครศรีธรรมราช,1
-SONGKHLA,caltex,สงขลา,18
-PHRANAKHONSIAYUTTHAYA,caltex,พระนครศรีอยุธยา,10
-CHANGWATUBONRATCHATHANI,caltex,อุบลราชธานี,4
-BURIRAM,caltex,บุรีรัมย์,7
-YALA,caltex,ยะลา,1
-RAYONG,caltex,ระยอง,15
-KAMPHAENGPHET,caltex,กำแพงเพชร,5
-LOPBURI,caltex,ลพบุรี,2
-NARATHIWAT,caltex,นราธิวาส,2
-CHUMPHON,caltex,ชุมพร,4
-PHANGNGA,caltex,พังงา,7
-BANGKOK,caltex,สมุทรปราการ,4
-NAKHONSAWAN,caltex,นครสวรรค์,3
-CHONBURI,caltex,ชลบุรี,28
-NONTHABURI,caltex,นนทบุรี,11
-SUPHANBURI,caltex,สุพรรณบุรี,4
-PATHUMTHANI,caltex,ปทุมธานี,9
-PHICHIT,caltex,พิจิตร,2
-SATUN,caltex,สตูล,5
-PHITSANULOK,caltex,พิษณุโลก,7
-NONGKHAI,caltex,หนองคาย,4
-BANGKOK,caltex,ปทุมธานี,2
-SISAKET,caltex,ศรีสะเกษ,3
-NAKHONPHANOM,caltex,นครพนม,4
-SAMUTPRAKAN,caltex,สมุทรปราการ,5
-BANGKOK,caltex,นนทบุรี,2
-BANGKOK,caltex,สมุทรสาคร,3
-TRANG,caltex,ตรัง,5
-CHIANGRAI,caltex,เชียงราย,10
-LOEI,caltex,เลย,6
-PHETCHABUN,caltex,เพชรบูรณ์,3
-PHICHIT,caltex,พิษณุโลก,2
-SAKAEO,caltex,สระแก้ว,5
-RANONG,caltex,ระนอง,3
-SURATTHANI,caltex,สุราษฎร์ธานี,8
-CHANGWATBUENGKAN,caltex,บึงกาฬ,5
-RATCHABURI,caltex,ราชบุรี,2
-KALASIN,caltex,กาฬสินธุ์,4
-LAMPANG,caltex,ลำปาง,7
-SAKONNAKHON,caltex,สกลนคร,13
-KRABI,caltex,กระบี่,2
-CHAIYAPHUM,caltex,ชัยภูมิ,3
-SARABURI,caltex,สระบุรี,6
-RAYONG,caltex,ชลบุรี,2
+50,boots_th,unknown,13
+81,boots_th,unknown,1
+52,boots_th,unknown,1
+84,boots_th,unknown,6
+57,boots_th,unknown,2
+70,boots_th,unknown,2
+71,boots_th,unknown,1
+92,boots_th,unknown,1
+76,boots_th,unknown,1
+77,boots_th,unknown,3
+60,boots_th,unknown,2
+73,boots_th,unknown,5
+65,boots_th,unknown,1
+80,boots_th,unknown,1
+74,boots_th,unknown,2
+10,boots_th,unknown,117
+12,boots_th,unknown,11
+14,boots_th,unknown,1
+13,boots_th,unknown,4
+16,boots_th,unknown,1
+11,boots_th,unknown,13
+90,boots_th,unknown,5
+20,boots_th,unknown,18
+19,boots_th,unknown,1
+24,boots_th,unknown,1
+21,boots_th,unknown,2
+30,boots_th,unknown,4
+22,boots_th,unknown,1
+43,boots_th,unknown,2
+27,boots_th,unknown,1
+41,boots_th,unknown,3
+40,boots_th,unknown,3
+31,boots_th,unknown,2
+44,boots_th,unknown,1
+34,boots_th,unknown,3
+10,botteg_aveneta,Bangkok,6
+83,botteg_aveneta,Phuket,1
+10,caltex,กรุงเทพฯ,32
+30,caltex,นครราชสีมา,10
+64,caltex,สุโขทัย,6
+54,caltex,แพร่,2
+50,caltex,เชียงใหม่,9
+40,caltex,ขอนแก่น,8
+41,caltex,อุดรธานี,21
+93,caltex,พัทลุง,3
+73,caltex,นครปฐม,9
+71,caltex,กาญจนบุรี,3
+24,caltex,ฉะเชิงเทรา,13
+25,caltex,ปราจีนบุรี,3
+84,caltex,นครศรีธรรมราช,1
+90,caltex,สงขลา,18
+14,caltex,พระนครศรีอยุธยา,10
+34,caltex,อุบลราชธานี,4
+31,caltex,บุรีรัมย์,7
+95,caltex,ยะลา,1
+21,caltex,ระยอง,15
+62,caltex,กำแพงเพชร,5
+16,caltex,ลพบุรี,2
+96,caltex,นราธิวาส,2
+86,caltex,ชุมพร,4
+82,caltex,พังงา,7
+10,caltex,สมุทรปราการ,4
+60,caltex,นครสวรรค์,3
+20,caltex,ชลบุรี,28
+12,caltex,นนทบุรี,11
+72,caltex,สุพรรณบุรี,4
+13,caltex,ปทุมธานี,9
+66,caltex,พิจิตร,2
+91,caltex,สตูล,5
+65,caltex,พิษณุโลก,7
+43,caltex,หนองคาย,4
+10,caltex,ปทุมธานี,2
+33,caltex,ศรีสะเกษ,3
+48,caltex,นครพนม,4
+11,caltex,สมุทรปราการ,5
+10,caltex,นนทบุรี,2
+10,caltex,สมุทรสาคร,3
+92,caltex,ตรัง,5
+57,caltex,เชียงราย,10
+42,caltex,เลย,6
+67,caltex,เพชรบูรณ์,3
+66,caltex,พิษณุโลก,2
+27,caltex,สระแก้ว,5
+85,caltex,ระนอง,3
+84,caltex,สุราษฎร์ธานี,8
+38,caltex,บึงกาฬ,5
+70,caltex,ราชบุรี,2
+46,caltex,กาฬสินธุ์,4
+52,caltex,ลำปาง,7
+47,caltex,สกลนคร,13
+81,caltex,กระบี่,2
+36,caltex,ชัยภูมิ,3
+19,caltex,สระบุรี,6
+21,caltex,ชลบุรี,2
 TAK,caltex,ตาก,1
-PHUKET,caltex,ภูเก็ต,10
-SURIN,caltex,สุรินทร์,2
-NAKHONNAYOK,caltex,นครนายก,2
-NAKHONSITHAMMARAT,caltex,นครศรีธรรมราช,8
-PRACHUAPKHIRIKHAN,caltex,ประจวบคีรีขันธ์,6
-SAMUTSAKHON,caltex,สมุทรสาคร,4
-CHAINAT,caltex,ชัยนาท,1
-SINGBURI,caltex,ลพบุรี,1
-UTTARADIT,caltex,อุตรดิตถ์ ,1
-PHRANAKHONSIAYUTTHAYA,caltex,ปทุมธานี,1
-SAMUTSONGKHRAM,caltex,สมุทรสงคราม,1
-ANGTHONG,caltex,อ่างทอง,2
-PHETCHABURI,caltex,เพชรบุรี,4
-CHANTHABURI,caltex,จันทบุรี,3
-LAMPHUN,caltex,เชียงใหม่,2
-MAHASARAKHAM,caltex,มหาสารคาม,1
-CHANGWATNONGBUALAMPHU,caltex,หนองบัวลำภู,2
-ANGTHONG,caltex,สุพรรณบุรี,1
-LAMPHUN,caltex,ลำพูน,2
-NONGKHAI,caltex,บึงกาฬ,1
-PATTANI,caltex,ปัตตานี,1
-PRACHINBURI,caltex,ปราจีนบุรี ,1
-YASOTHON,caltex,ยโสธร,2
-PATTANI,caltex,จังหวัดปัตตานี,1
-SAMUTSONGKHRAM,caltex,สมุทรสาคร,1
+83,caltex,ภูเก็ต,10
+32,caltex,สุรินทร์,2
+26,caltex,นครนายก,2
+80,caltex,นครศรีธรรมราช,8
+77,caltex,ประจวบคีรีขันธ์,6
+74,caltex,สมุทรสาคร,4
+18,caltex,ชัยนาท,1
+17,caltex,ลพบุรี,1
+53,caltex,อุตรดิตถ์ ,1
+14,caltex,ปทุมธานี,1
+75,caltex,สมุทรสงคราม,1
+15,caltex,อ่างทอง,2
+76,caltex,เพชรบุรี,4
+22,caltex,จันทบุรี,3
+51,caltex,เชียงใหม่,2
+44,caltex,มหาสารคาม,1
+51,caltex,หนองบัวลำภู,2
+15,caltex,สุพรรณบุรี,1
+51,caltex,ลำพูน,2
+43,caltex,บึงกาฬ,1
+94,caltex,ปัตตานี,1
+25,caltex,ปราจีนบุรี ,1
+35,caltex,ยโสธร,2
+94,caltex,จังหวัดปัตตานี,1
+75,caltex,สมุทรสาคร,1
 UNKNOWN,deloitte,Bangkok 10120,2
 UNKNOWN,ecco,Pranakornsri Ayudthaya,1
 UNKNOWN,ecco,Bangkok,2
@@ -402,7 +400,7 @@ UNKNOWN,fossil,Bangkok,1
 UNKNOWN,geox,BANGKOK,3
 UNKNOWN,geox,BANGKOK OUTLET,1
 UNKNOWN,geox,PHUKET,1
-BANGKOK,google_offices,unknown,1
+10,google_offices,unknown,1
 UNKNOWN,hardrock,Bangkok,1
 UNKNOWN,hardrock,Chiang Mai,1
 UNKNOWN,hardrock,Pattaya City,1
@@ -420,9 +418,9 @@ UNKNOWN,hm,Khon Kaen,1
 UNKNOWN,hm,CHONBURI,1
 UNKNOWN,hm,Samutprakarn,1
 UNKNOWN,hm,Nonthaburi,1
-PHUKET,hooters,unknown,1
-CHONBURI,hooters,unknown,1
-BANGKOK,hooters,unknown,2
+83,hooters,unknown,1
+20,hooters,unknown,1
+10,hooters,unknown,2
 17,hugo_boss,Bangkok,5
 37,hugo_boss,Bangkok,2
 17,hugo_boss,"Pathum Wan District, Bangkok",2
@@ -432,8 +430,8 @@ BANGKOK,hooters,unknown,2
 UNKNOWN,ikea,บางพลี สมุทรปราการ,1
 UNKNOWN,ikea,อำเภอบางใหญ่ นนทบุรี,1
 UNKNOWN,ikea,เขตคลองเตย กรุงเทพฯ,1
-THAILAND,jll,Bangkok,1
-THAILAND,jll,Phuket,1
+95,jll,Bangkok,1
+95,jll,Phuket,1
 UNKNOWN,lhw,Chiang Mai,1
 UNKNOWN,lhw,Krabi,1
 UNKNOWN,lhw,Phuket,1
@@ -461,31 +459,31 @@ UNKNOWN,marriott,Krabi,1
 UNKNOWN,marriott,Pran Buri,1
 UNKNOWN,maserati,BANGKOK,3
 UNKNOWN,mcdonalds_th,unknown,227
-GREATERBANGKOK,mercedes_benz,Bangkok,18
-EASTREGION,mercedes_benz,Rayong,1
-CENTRALREGION,mercedes_benz,Ayutthaya,1
-GREATERBANGKOK,mercedes_benz,Nontaburi,1
-EASTREGION,mercedes_benz,Chon Buri,1
-CENTRALREGION,mercedes_benz,Phitsanulok,1
-CENTRALREGION,mercedes_benz,Nakhon Pathom,1
-CENTRALREGION,mercedes_benz,Pathumthani,1
-SOUTHREGION,mercedes_benz,Songkhla,1
-SOUTHREGION,mercedes_benz,Phuket,1
-EASTREGION,mercedes_benz,Chonburi,1
-CENTRALREGION,mercedes_benz,Bangkok,1
-NORTHREGION,mercedes_benz,Chiang Mai,1
-NORTHEAST,mercedes_benz,Khonkaen,1
-NORTHEAST,mercedes_benz,Udonthani,1
-CENTRALREGION,mercedes_benz,Nonthaburi,1
-NORTHEAST,mercedes_benz,Ubon Ratchathani,1
-EASTREGION,mercedes_benz,Chantaburi,1
-WESTREGION,mercedes_benz,Ratchaburi,1
-GREATERBANGKOK,mercedes_benz,Nonthaburi ,1
-NORTHREGION,mercedes_benz,Chiang Rai,1
-SOUTHREGION,mercedes_benz,Suratthani,1
-WESTREGION,mercedes_benz,Prachuap Khiri Khan,1
-NORTHEAST,mercedes_benz,Nakornratchasima,1
-BANGKOK,meta,unknown,1
+10,mercedes_benz,Bangkok,18
+35,mercedes_benz,Rayong,1
+23,mercedes_benz,Ayutthaya,1
+10,mercedes_benz,Nontaburi,1
+35,mercedes_benz,Chon Buri,1
+23,mercedes_benz,Phitsanulok,1
+23,mercedes_benz,Nakhon Pathom,1
+23,mercedes_benz,Pathumthani,1
+35,mercedes_benz,Songkhla,1
+35,mercedes_benz,Phuket,1
+35,mercedes_benz,Chonburi,1
+23,mercedes_benz,Bangkok,1
+12,mercedes_benz,Chiang Mai,1
+96,mercedes_benz,Khonkaen,1
+96,mercedes_benz,Udonthani,1
+23,mercedes_benz,Nonthaburi,1
+96,mercedes_benz,Ubon Ratchathani,1
+35,mercedes_benz,Chantaburi,1
+92,mercedes_benz,Ratchaburi,1
+10,mercedes_benz,Nonthaburi ,1
+12,mercedes_benz,Chiang Rai,1
+35,mercedes_benz,Suratthani,1
+92,mercedes_benz,Prachuap Khiri Khan,1
+96,mercedes_benz,Nakornratchasima,1
+10,meta,unknown,1
 UNKNOWN,michaelkors,Prakan Prakan,4
 UNKNOWN,michaelkors,"Phuket Amphur, 83, Mueang Phuket District",2
 UNKNOWN,michaelkors,Phuket Phuket,2
@@ -1303,726 +1301,726 @@ UNKNOWN,moneygram,KOHPANGAN,1
 UNKNOWN,moneygram,NUEA MUEANG,2
 UNKNOWN,moneygram,BANKGKOK,1
 UNKNOWN,moneygram,SAKONNAKHON,1
-BANGKOK,nike,Bangkae Nuea Phasicharoen,1
-BANGYAIDISTRICT,nike,Nonthaburi,1
-BANGKOK,nike,Pathumwan,1
-SAMUTPRAKARN,nike,Amphur Bang Sao Thong,1
+10,nike,Bangkae Nuea Phasicharoen,1
+55,nike,Nonthaburi,1
+10,nike,Pathumwan,1
+11,nike,Amphur Bang Sao Thong,1
 UNKNOWN,nike,Bangkok,1
 UNKNOWN,nike,Chiangmai,1
 UNKNOWN,nike,Nonthaburi,1
-CHIANGRAI,nissan_europe,เชียงราย,3
-PHAYAO,nissan_europe,พะเยา,2
-CHIANGMAI,nissan_europe,เชียงใหม่,4
-LAMPHUN,nissan_europe,ลำพูน,1
+57,nissan_europe,เชียงราย,3
+56,nissan_europe,พะเยา,2
+50,nissan_europe,เชียงใหม่,4
+51,nissan_europe,ลำพูน,1
 NAN,nissan_europe,น่าน,1
-UTTARADIT,nissan_europe,อุตรดิตถ์,1
-SUKHOTHAI,nissan_europe,สุโขทัย,1
+53,nissan_europe,อุตรดิตถ์,1
+64,nissan_europe,สุโขทัย,1
 TAK,nissan_europe,ตาก,2
-KAMPHAENGPHET,nissan_europe,กำแพงเพชร,1
-PHICHIT,nissan_europe,พิจิตร,1
-PHETCHABUN,nissan_europe,เพชรบูรณ์,3
-UTHAITHANI,nissan_europe,อุทัยธานี,1
-CHAINAT,nissan_europe,ชัยนาท,1
-PHRAE,nissan_europe,แพร่,1
-LAMPANG,nissan_europe,ลำปาง,1
-NAKHONSAWAN,nissan_europe,นครสวรรค์,2
-PHITSANULOK,nissan_europe,พิษณุโลก,1
-MAEHONGSON,nissan_europe,แม่ฮองสอน  ,1
-LOEI,nissan_europe,เลย,2
-KALASIN,nissan_europe,กาฬสินธุ์,1
-MAHASARAKHAM,nissan_europe,มหาสารคาม,2
-CHAIYAPHUM,nissan_europe,ชัยภูมิ,1
-NAKHONPHANOM,nissan_europe,นครพนม,1
-MUKDAHAN,nissan_europe,มุกดาหาร,1
-SISAKET,nissan_europe,ศรีสะเกษ,2
-CHANGWATUBONRATCHATHANI,nissan_europe,อุบลราชธานี,2
-SAKONNAKHON,nissan_europe,สกลนคร,2
-SURIN,nissan_europe,สุรินทร์,1
-BURIRAM,nissan_europe,บุรีรัมย์,1
-CHANGWATNONGBUALAMPHU,nissan_europe,หนองบัวลำภู,1
-CHANGWATBUENGKAN,nissan_europe,บึงกาฬ,1
-CHANGWATUDONTHANI,nissan_europe,อุดรธานี,2
-NONGKHAI,nissan_europe,หนองคาย,1
-NAKHONRATCHASIMA,nissan_europe,นครราชสีมา,4
-KHONKAEN,nissan_europe,ขอนแก่น,3
-ROIET,nissan_europe,ร้อยเอ็ด,1
-YASOTHON,nissan_europe,ยโสธร,1
-AMNATCHAROEN,nissan_europe,อำนาจเจริญ,1
-PRACHUAPKHIRIKHAN,nissan_europe,ประจวบคีรีขันธ์,3
-CHUMPHON,nissan_europe,ชุมพร,3
-SURATTHANI,nissan_europe,สุราษฏร์ธานี,4
-PHUKET,nissan_europe,ภูเก็ต,2
-PATTANI,nissan_europe,ปัตตานี,1
-SONGKHLA,nissan_europe,สงขลา,3
-YALA,nissan_europe,ยะลา,1
-NAKHONSITHAMMARAT,nissan_europe,นครศรีธรรมราช,2
-NARATHIWAT,nissan_europe,นราธิวาส,1
-PHATTHALUNG,nissan_europe,พัทลุง,1
-RANONG,nissan_europe,ระนอง,1
-TRANG,nissan_europe,ตรัง,1
-PHANGNGA,nissan_europe,พังงา,1
-PHETCHABURI,nissan_europe,เพชรบุรี,2
-RATCHABURI,nissan_europe,ราชบุรี,1
-SAMUTSONGKHRAM,nissan_europe,สมุทรสงคราม,1
-PRACHINBURI,nissan_europe,ปราจีนบุรี,2
-NAKHONNAYOK,nissan_europe,นครนายก,1
-RAYONG,nissan_europe,ระยอง,2
-CHANTHABURI,nissan_europe,จันทบุรี,1
-TRAT,nissan_europe,ตราด,1
-SAKAEO,nissan_europe,สระแก้ว,1
-LOPBURI,nissan_europe,ลพบุรี,2
-SUPHANBURI,nissan_europe,สุพรรณบุรี,1
-SINGBURI,nissan_europe,สิงห์บุรี,1
-SARABURI,nissan_europe,สระบุรี,2
-NAKHONPATHOM,nissan_europe,นครปฐม,1
-CHONBURI,nissan_europe,ชลบุรี,5
-CHACHOENGSAO,nissan_europe,ฉะเชิงเทรา,2
-KANCHANABURI,nissan_europe,กาญจนบุรี,1
-PHRANAKHONSIAYUTTHAYA,nissan_europe,พระนครศรีอยุธยา,2
-BANGKOK,nissan_europe,กรุงเทพฯ,15
-SAMUTSAKHON,nissan_europe,สมุทรสาคร,3
-NONTHABURI,nissan_europe,นนทบุรี,3
-SAMUTPRAKAN,nissan_europe,สมุทรปราการ,2
-BANGKOK,nissan_europe,ปทุมธานี,2
-BANGKOK,nissan_europe,กรุงเทพ,3
-PHRANAKHONSIAYUTTHAYA,nissan_europe,ปทุมธานี,1
-BANGKOK,nissan_europe,กรุงเทพมหานคร,3
-PATHUMTHANI,nissan_europe,ปทุมธานี,2
-SONGKHLA,pizza_hut_th,unknown,2
-BANGKOK,pizza_hut_th,unknown,58
-NAKHONRATCHASIMA,pizza_hut_th,unknown,5
-PATHUMTHANI,pizza_hut_th,unknown,14
-NONTHABURI,pizza_hut_th,unknown,12
-CHONBURI,pizza_hut_th,unknown,13
-PHITSANULOK,pizza_hut_th,unknown,1
-NAKHONSAWAN,pizza_hut_th,unknown,1
-CHIANGMAI,pizza_hut_th,unknown,7
-NAKHONPATHOM,pizza_hut_th,unknown,4
-RAYONG,pizza_hut_th,unknown,4
-UDONTHANI,pizza_hut_th,unknown,2
-CHANTHABURI,pizza_hut_th,unknown,1
-UBONRATCHATHANI,pizza_hut_th,unknown,2
-SURATTHANI,pizza_hut_th,unknown,2
-PHUKET,pizza_hut_th,unknown,5
-NAKHONSITHAMMARAT,pizza_hut_th,unknown,1
-PHICHIT,pizza_hut_th,unknown,1
-PHAYAO,pizza_hut_th,unknown,1
-MAHASARAKHAM,pizza_hut_th,unknown,1
-PHETCHABURI,pizza_hut_th,unknown,1
-UTTARADIT,pizza_hut_th,unknown,1
-RATCHABURI,pizza_hut_th,unknown,3
-KHONKAEN,pizza_hut_th,unknown,3
-BURIRAM,pizza_hut_th,unknown,1
-NONGKHAI,pizza_hut_th,unknown,1
-SARABURI,pizza_hut_th,unknown,1
-SAMUTSAKHON,pizza_hut_th,unknown,3
-CHIANGRAI,pizza_hut_th,unknown,3
-CHUMPHON,pizza_hut_th,unknown,1
-SINGBURI,pizza_hut_th,unknown,1
-SAMUTPRAKAN,pizza_hut_th,unknown,7
-SISAKET,pizza_hut_th,unknown,1
-PHRANAKHONSIAYUTTHAYA,pizza_hut_th,unknown,2
+62,nissan_europe,กำแพงเพชร,1
+66,nissan_europe,พิจิตร,1
+67,nissan_europe,เพชรบูรณ์,3
+61,nissan_europe,อุทัยธานี,1
+18,nissan_europe,ชัยนาท,1
+54,nissan_europe,แพร่,1
+52,nissan_europe,ลำปาง,1
+60,nissan_europe,นครสวรรค์,2
+65,nissan_europe,พิษณุโลก,1
+58,nissan_europe,แม่ฮองสอน  ,1
+42,nissan_europe,เลย,2
+46,nissan_europe,กาฬสินธุ์,1
+44,nissan_europe,มหาสารคาม,2
+36,nissan_europe,ชัยภูมิ,1
+48,nissan_europe,นครพนม,1
+49,nissan_europe,มุกดาหาร,1
+33,nissan_europe,ศรีสะเกษ,2
+34,nissan_europe,อุบลราชธานี,2
+47,nissan_europe,สกลนคร,2
+32,nissan_europe,สุรินทร์,1
+31,nissan_europe,บุรีรัมย์,1
+51,nissan_europe,หนองบัวลำภู,1
+38,nissan_europe,บึงกาฬ,1
+41,nissan_europe,อุดรธานี,2
+43,nissan_europe,หนองคาย,1
+30,nissan_europe,นครราชสีมา,4
+40,nissan_europe,ขอนแก่น,3
+45,nissan_europe,ร้อยเอ็ด,1
+35,nissan_europe,ยโสธร,1
+37,nissan_europe,อำนาจเจริญ,1
+77,nissan_europe,ประจวบคีรีขันธ์,3
+86,nissan_europe,ชุมพร,3
+84,nissan_europe,สุราษฏร์ธานี,4
+83,nissan_europe,ภูเก็ต,2
+94,nissan_europe,ปัตตานี,1
+90,nissan_europe,สงขลา,3
+95,nissan_europe,ยะลา,1
+80,nissan_europe,นครศรีธรรมราช,2
+96,nissan_europe,นราธิวาส,1
+93,nissan_europe,พัทลุง,1
+85,nissan_europe,ระนอง,1
+92,nissan_europe,ตรัง,1
+82,nissan_europe,พังงา,1
+76,nissan_europe,เพชรบุรี,2
+70,nissan_europe,ราชบุรี,1
+75,nissan_europe,สมุทรสงคราม,1
+25,nissan_europe,ปราจีนบุรี,2
+26,nissan_europe,นครนายก,1
+21,nissan_europe,ระยอง,2
+22,nissan_europe,จันทบุรี,1
+23,nissan_europe,ตราด,1
+27,nissan_europe,สระแก้ว,1
+16,nissan_europe,ลพบุรี,2
+72,nissan_europe,สุพรรณบุรี,1
+17,nissan_europe,สิงห์บุรี,1
+19,nissan_europe,สระบุรี,2
+73,nissan_europe,นครปฐม,1
+20,nissan_europe,ชลบุรี,5
+24,nissan_europe,ฉะเชิงเทรา,2
+71,nissan_europe,กาญจนบุรี,1
+14,nissan_europe,พระนครศรีอยุธยา,2
+10,nissan_europe,กรุงเทพฯ,15
+74,nissan_europe,สมุทรสาคร,3
+12,nissan_europe,นนทบุรี,3
+11,nissan_europe,สมุทรปราการ,2
+10,nissan_europe,ปทุมธานี,2
+10,nissan_europe,กรุงเทพ,3
+14,nissan_europe,ปทุมธานี,1
+10,nissan_europe,กรุงเทพมหานคร,3
+13,nissan_europe,ปทุมธานี,2
+90,pizza_hut_th,unknown,2
+10,pizza_hut_th,unknown,58
+30,pizza_hut_th,unknown,5
+13,pizza_hut_th,unknown,14
+12,pizza_hut_th,unknown,12
+20,pizza_hut_th,unknown,13
+65,pizza_hut_th,unknown,1
+60,pizza_hut_th,unknown,1
+50,pizza_hut_th,unknown,7
+73,pizza_hut_th,unknown,4
+21,pizza_hut_th,unknown,4
+41,pizza_hut_th,unknown,2
+22,pizza_hut_th,unknown,1
+34,pizza_hut_th,unknown,2
+84,pizza_hut_th,unknown,2
+83,pizza_hut_th,unknown,5
+80,pizza_hut_th,unknown,1
+66,pizza_hut_th,unknown,1
+56,pizza_hut_th,unknown,1
+44,pizza_hut_th,unknown,1
+76,pizza_hut_th,unknown,1
+53,pizza_hut_th,unknown,1
+70,pizza_hut_th,unknown,3
+40,pizza_hut_th,unknown,3
+31,pizza_hut_th,unknown,1
+43,pizza_hut_th,unknown,1
+19,pizza_hut_th,unknown,1
+74,pizza_hut_th,unknown,3
+57,pizza_hut_th,unknown,3
+86,pizza_hut_th,unknown,1
+17,pizza_hut_th,unknown,1
+11,pizza_hut_th,unknown,7
+33,pizza_hut_th,unknown,1
+14,pizza_hut_th,unknown,2
 TAK,pizza_hut_th,unknown,1
-CHACHOENGSAO,pizza_hut_th,unknown,2
-SURIN,pizza_hut_th,unknown,1
-PRACHINBURI,pizza_hut_th,unknown,1
-KANCHANABURI,pizza_hut_th,unknown,1
-KAMPHAENGPHET,pizza_hut_th,unknown,1
-LAMPANG,pizza_hut_th,unknown,1
-SAKONNAKHON,pizza_hut_th,unknown,1
-TRANG,pizza_hut_th,unknown,1
-PHETCHABUN,pizza_hut_th,unknown,1
-SUPHANBURI,pizza_hut_th,unknown,1
-ROIET,pizza_hut_th,unknown,1
-SUKHOTHAI,pizza_hut_th,unknown,1
-LOBURI,pizza_hut_th,unknown,1
-LOEI,pizza_hut_th,unknown,1
-PRACHUAPKHIRIKHAN,pizza_hut_th,unknown,1
-SAMUTSONGKHRAM,pizza_hut_th,unknown,1
-MUKDAHAN,pizza_hut_th,unknown,1
-PHRAE,pizza_hut_th,unknown,1
-KALASIN,pizza_hut_th,unknown,1
-LAMPHUN,pizza_hut_th,unknown,1
-CHAIYAPHUM,pizza_hut_th,unknown,1
-NONTHABURI,reebok,PAKKRED,1
+24,pizza_hut_th,unknown,2
+32,pizza_hut_th,unknown,1
+25,pizza_hut_th,unknown,1
+71,pizza_hut_th,unknown,1
+62,pizza_hut_th,unknown,1
+52,pizza_hut_th,unknown,1
+47,pizza_hut_th,unknown,1
+92,pizza_hut_th,unknown,1
+67,pizza_hut_th,unknown,1
+72,pizza_hut_th,unknown,1
+45,pizza_hut_th,unknown,1
+64,pizza_hut_th,unknown,1
+16,pizza_hut_th,unknown,1
+42,pizza_hut_th,unknown,1
+77,pizza_hut_th,unknown,1
+75,pizza_hut_th,unknown,1
+49,pizza_hut_th,unknown,1
+54,pizza_hut_th,unknown,1
+46,pizza_hut_th,unknown,1
+51,pizza_hut_th,unknown,1
+36,pizza_hut_th,unknown,1
+12,reebok,PAKKRED,1
 UNKNOWN,scania,Songkhla,1
 UNKNOWN,scania,Nakhon Sawan,1
 UNKNOWN,scania,Rayong,1
 UNKNOWN,scania,Samut Prakarn,1
 UNKNOWN,scania,Saraburi,1
 UNKNOWN,scania,Tak,1
-BANGKOK,shake_shack,unknown,2
-NAKHONRATCHASIMA,shell,T.THONGCHAINUEA  A.PAKTHONGCHAI,1
-NAKHONRATCHASIMA,shell,T.NONGCHABOK A.MUEANG,1
-NAKHONRATCHASIMA,shell,T.NONG BUA SALA A.MUEANG,1
-NAKHONRATCHASIMA,shell,T.SURANARI A.MUEANG,1
-NAKHONRATCHASIMA,shell,T.NONGBUASALA A.MUANG,1
-NAKHONRATCHASIMA,shell,T.CHOKECHAI A.CHOKECHAI.,1
-NAKHONRATCHASIMA,shell,T.CHOKCHAI A.CHOKCHAI,1
-NAKHONRATCHASIMA,shell,T.NAI MUANG A.MUANG,2
-NAKHONRATCHASIMA,shell,T.HUATHALAY A.MUANG,1
-NAKHONRATCHASIMA,shell,T.PRUYAI A.MUEANG,1
-NAKHONRATCHASIMA,shell,T.NONG CHABOK  A.MUEANG,1
-NAKHONRATCHASIMA,shell,T.NAI MUEANG A.MUEANG NAKHON RATCHA,1
-NAKHONRATCHASIMA,shell,T.BANPHO A.MUANG,2
-BURIRAM,shell,T.NANG RONG A.NANG RONG,1
-NAKHONRATCHASIMA,shell,T.UDOMSAP A.WANGNAMKHIAO,1
-NAKHONRATCHASIMA,shell,A.KHON BURI,1
-NAKHONRATCHASIMA,shell,T.CHAE A.KHONBURI,1
-NAKHONRATCHASIMA,shell,T.MITTRAPHAP A.SIKHIO,1
-NAKHONRATCHASIMA,shell,T.LARDBUAKAW A.SIKIEW,1
-NAKHONRATCHASIMA,shell,T.NONETHAI A.NONETHAI,1
-NAKHONRATCHASIMA,shell,T.LATBUAKAEO A.SIKHIO,1
-BURIRAM,shell,T.NONGKI A.NONGKI,1
-NAKHONRATCHASIMA,shell,T.THANPRASAT  A.NONSONG,1
-NAKHONRATCHASIMA,shell,T.NAIMUANG A.PHIMIND,1
-NAKHONRATCHASIMA,shell,T.KHANONGPHRA A.PAKCHONG,1
-NAKHONRATCHASIMA,shell,T.PAKCHONG A.PAKCHONG,1
-NAKHONRATCHASIMA,shell,T.KHANONG PHRA A.PAK CHONG,1
-NAKHONRATCHASIMA,shell,T.PAK CHONG A.PAK CHONG,1
-NAKHONRATCHASIMA,shell,T.NHONGNAMDAENG A.PAKCHONG,1
-NAKHONRATCHASIMA,shell,A.KHONG,1
-BURIRAM,shell,T.BANSING A.NANGRONG,1
-CHAIYAPHUM,shell,T.BANCHUAN A.BAMNETNARONG,1
-BURIRAM,shell,T.LAMPRAIMAS A.LAMPRAIMAS,1
-SARABURI,shell,T.WANGMUANG A.WANGMUANG,1
-BURIRAM,shell,T.SOMPOI A.NONDINDAENG,1
-PRACHINBURI,shell,T.MUANGKAO A.KABINBURI,1
-SARABURI,shell,T.TUBKWANG A.KAENGKHOI,1
-NAKHONRATCHASIMA,shell,T.THUNGSAWANG A.PRATHAI,1
-LOPBURI,shell,A.CHAIBADAN,1
-LOPBURI,shell,T.LAMNARAI A.CHAI BADAN,1
-PRACHINBURI,shell,A.MUANG,1
-PRACHINBURI,shell,T.THATOOM A.SRIMAHAPHO,1
-NAKHONNAYOK,shell,T.KAWPHO A.PAKPLEE,1
-CHAIYAPHUM,shell,T.NAIMUANG A.MUANG,1
-PRACHINBURI,shell,T.THATUM  A.SRIMAHAPHO,1
-CHAIYAPHUM,shell,T.NAIMUEANG A.MUEANG,1
-PRACHINBURI,shell,T.KROKSOMBOON A.SRIMAHAPHO,1
-SAKAEO,shell,T.SAKAEO A.MUEANG SAKAEO,1
-BANGKOK,shell,KW.NUAN CHAN KT.BUENG KUM,1
-BANGKOK,shell,KW.CHORAKHE BUA KT.LATPHRAO,1
-BANGKOK,shell,KW.ANUSAWARI KT.BANGKHEN,2
-BANGKOK,shell,KT.KLONGGKUM KW.BEINGKUM,1
-BANGKOK,shell,KW.LARDPROW KT.LARDPROW,1
-BANGKOK,shell,KW.THARAENG KT.BANGKHEN,1
-BANGKOK,shell,KW.LARDPRAW KT.LARDPRAW.,1
-BANGKOK,shell,T.VICTORY MONUMENT A.BANGKHEN.,1
-BANGKOK,shell,KW.KLONGCHAOKUNSING KT.WANGTHONGLAN,1
-BANGKOK,shell,T.WANGTHONGLANG A. WANGTHONGLANG,1
-BANGKOK,shell,KW. CHANKASEM KT.CHATUCHAK,1
-BANGKOK,shell,A.HUOYKWANG,1
-BANGKOK,shell,T. KLONGKUM A.BUMGKUM,1
-BANGKOK,shell,T.PHLAPPHLA A.WANGTHONGLANG,1
-BANGKOK,shell,KW.KLONGKUM KT.BUNGKUM,1
-BANGKOK,shell,T.LADYAO A.JATUJAK,1
-BANGKOK,shell,KW.SAPHANSUNG KT.SAPHANSUNG,1
-BANGKOK,shell,KW.LADYAO KT.CHATUCHAK,1
-BANGKOK,shell,KW.MINBURI KT.MINBURI,4
-BANGKOK,shell,A.BANGKAPI.,1
-BANGKOK,shell,KW.WANGTHONGLANG KT.WANGTHONGLANG,1
-BANGKOK,shell,KW.THUNGSONGHONG KT.LAKSI,2
-BANGKOK,shell,KW.ORNGERN KT.SAIMAI,1
-BANGKOK,shell,BANGKHEN,1
-BANGKOK,shell,T.THUNGSONGHONG A.LAKSI,1
-BANGKOK,shell,KW.HUAMARK KT.BANGKAPI,1
-NONTHABURI,shell,T.THASAI A.MUEANG NONTHABURI,1
-PATHUMTHANI,shell,A.MUANG,1
-BANGKOK,shell,KW.DINDAENG KT.DINDAENG,1
-BANGKOK,shell,KW.SUANLUANG KT.SUANLUANG,1
-BANGKOK,shell,KW.BANGSUE KT.BANGSUE,2
-BANGKOK,shell,T.SRIKARN A.DONMUANG,1
-NONTHABURI,shell,A.PAKKLED,1
-BANGKOK,shell,RATCHADAPISEK,1
-BANGKOK,shell,T.SUANLUANG A.SUANLUANG,2
-BANGKOK,shell,KW.BANGKRAPI KT.HUAYKWANG,1
-BANGKOK,shell,KW.SANAMBIN KT.DONMUANG,1
-BANGKOK,shell,T.MINBURI A.MINBURI.,1
-BANGKOK,shell,T.SAMSENNAI A.PAYATHAI,1
-NONTHABURI,shell,T.THASAI A.MUANG,1
-BANGKOK,shell,SAMSEANNAI,1
-BANGKOK,shell,T.BANGKAPI A.HUAYKWANG.,1
-PATHUMTHANI,shell,T.LAT SAWAI A.LUMLOOKA,1
-BANGKOK,shell,KW.KHLONGSONGTONNUM KT.LATKRABANG,1
-CHONBURI,shell,A.MUANG,4
-CHONBURI,shell,T.HUAIKAPI A.MUEANG,1
-CHONBURI,shell,T.HUAI KAPI A.CHON BURI,1
-CHONBURI,shell,T.MUANG A.MUANG,1
-CHONBURI,shell,A.SIRACHA,1
-CHONBURI,shell,T.BANGPHRA A.SRIRACHA,1
-CHONBURI,shell,T.NONGMAIDAENG A.MUANG,1
-CHONBURI,shell,T.NONG KHAM A.SRIRACHA,1
-CHONBURI,shell,T.BAANKAO A.PANTHONG,1
-CHONBURI,shell,T.BANBEUNG A.BANBEUNG,1
-CHONBURI,shell,T.NONGTAMLUENG A.PHANTHONG,1
-CHONBURI,shell,T.BAN KAO  A.PHANTHONG,1
-CHONBURI,shell,T.NONGKHAM A.SRIRACHA,1
-CHONBURI,shell,T.THUNG SUKALA A.SRIRACHA,1
-CHONBURI,shell,T.THUNGSUKLA A.SRIRACHA,1
-CHONBURI,shell,T.BUNG A.SRIRACHA,1
-CHONBURI,shell,T.MAPPONG A.PHANTHONG,1
-CHONBURI,shell,A.BANGLAMUNG,5
-CHONBURI,shell,T.BEUNG A.SRIRACHA,1
-CHONBURI,shell,T.BOWIN A.SRIRACHA,3
-CHONBURI,shell,T.THUNGKHWANG A.PHANASNIKOM,1
-CHACHOENGSAO,shell,T.BANGWOA A.BANGPAKONG,1
-CHONBURI,shell,A.BANBUENG,1
-CHACHOENGSAO,shell,T.BANGSAMAK A.BANGPAKONG,1
-CHONBURI,shell,A.SRIRACHA,1
-CHONBURI,shell,T.NONGPAIKEAW A.BANBEUNG,1
-CHACHOENGSAO,shell,T.SAENPOODARD A.BANPHO,1
-CHONBURI,shell,T.KAO KHANSONG A.SRIRACHA,1
-CHACHOENGSAO,shell,T.LAT KHWANG A.BAN PHO,1
-SAMUTPRAKAN,shell,T.BANGSAOTHONG A.BANGSAOTHONG,2
-CHONBURI,shell,T.NAKLUEA  A.BANGLAMUNG,1
-CHONBURI,shell,T.PONG A.BANGLAMUNG,1
-RAYONG,shell,T.PLUAKDEANG  A.PLUAKDEANG,1
-CHONBURI,shell,T.NONGPRUE  A.BANGLAMUNG,1
-RAYONG,shell,T.MAPYANGPHON A.PLUKDAENG,1
-SAMUTPRAKAN,shell,T.BANGCHARONG A.BANGPLEE,1
-SAMUTPRAKAN,shell,T.PREAKASA MAI A.MUEANG,1
-CHONBURI,shell,T.NONGPRUE A.BANGLAMOONG,1
-SAMUTPRAKAN,shell,A.BANGPLEE,3
-SAMUTPRAKAN,shell,T.BANGPLEEYAI  A.BANGPLEE,1
-BANGKOK,shell,A.PRANAKORN.,1
-BANGKOK,shell,T.WATRAJBOPIT.,1
-BANGKOK,shell,T.TEPSIRIN A.POMPRABSUTTRUPAI.,1
-BANGKOK,shell,KT.POMPRABSATTRUPHAY,1
-BANGKOK,shell,KW.RONGMUENG KT.PATHUMWAN,1
-BANGKOK,shell,KW.PETCHABURI KT.RAJTAWEE,1
-BANGKOK,shell,BANGKOKYAI,1
-BANGKOK,shell,BANGRAK,1
-BANGKOK,shell,KW.THAPRA KT.BANGKOKYAI,1
-BANGKOK,shell,KW.BANCHANGLOR KT.BANGKOKNOI,1
-BANGKOK,shell,KT.BANGLUMPU-LANG KW.KLONGSARN,1
-BANGKOK,shell,KW.BUKKHALO KT.THONBURI,1
-BANGKOK,shell,T.TANON-NAKORNCHASRI A.DUSIT,1
-BANGKOK,shell,KW.SILOM KT.BANGRAK,1
-BANGKOK,shell,KW.PAYATHAI KT.RACHTAWEE,1
-BANGKOK,shell,T.THANONNAKORNCHAISRI A.DUSIT,1
-BANGKOK,shell,T.BANGLUMPULANG A.KLONGSARN,1
-BANGKOK,shell,KW.TUNGMAHAMEK KT.SATHORN,1
-BANGKOK,shell,KW.TALADPLU KT.THONBURI,1
-BANGKOK,shell,KW.YANNAWA KT.SATHON,1
-BANGKOK,shell,KW.BANG-AOR KT.BANGPLAD,1
-BANGKOK,shell,KW.BUKKALO  KT.THONBURI,1
-BANGKOK,shell,KW.CHONGNONSRI KT.YANNAWA,1
-BANGKOK,shell,KW.BANGPROM  KT.TALINGCHAN,1
-BANGKOK,shell,BANGSUE,1
-BANGKOK,shell,KW.BUKHALO KT.THONBURI,1
-BANGKOK,shell,KW.PAKLONG KT.PASRICHAROEN,1
-BANGKOK,shell,KW.KHLONGTOEI NUEA KT.WATTHANA,1
-BANGKOK,shell,KW.BANGRAMAT KT.TALINGCHAN,2
-BANGKOK,shell,WATANA,1
-BANGKOK,shell,KW.CHONGNONSE KT.YANNAWA,1
-BANGKOK,shell,KW.BANG PHROM KT.TALING CHAN,1
-BANGKOK,shell,KW.KHLONGTOEI KT.KHLONG TOEI,1
-BANGKOK,shell,KW.CHOMTHONG KT.CHOMTHONG,1
-BANGKOK,shell,KW.KLONGTOEY KT.KLONGTOEY,1
-BANGKOK,shell,KW.KLONGTAN KT.KLONGTOEY,1
-BANGKOK,shell,KW.CHIMPLEE KT.TALINGCHAN,1
-BANGKOK,shell,KW.BANGPONGPANG KT.YANNAWA,1
-BANGKOK,shell,KW.RATBURANA KT.RATBURANA,1
-NONTHABURI,shell,T.BANGPHAI A.MUEANG,1
-NONTHABURI,shell,T.SUANYAI A.MUANG,1
-BANGKOK,shell,KW.KLONGTAN-NUEA KT.VADHANA,1
-NONTHABURI,shell,T.BANGKHEN A.MUANG,1
-RAYONG,shell,T.MABKHA A.NIKOMPATANA,1
-RAYONG,shell,T.MAPKHA A.NIKHOMPHATTHANA,1
-RAYONG,shell,T.MABKLA A.NIKOMPATTANA,1
-RAYONG,shell,T.MAKHAMKHU A.NIKHOMPHATTHANA,1
-RAYONG,shell,T.MAPTAPHUT A.MUEANG,1
-RAYONG,shell,T.NOEN PHRA A.MUEANG RAYONG,1
-RAYONG,shell,T.THAP MA A.MUEANG RAYONG,1
-RAYONG,shell,T.NERNPRA A.MUANG,2
-RAYONG,shell,T.BANCHANG A.BANCHANG,2
-RAYONG,shell,T.TABMA  A.MAUNG,1
-RAYONG,shell,T.BANGBUT A.BANKHAI,1
-RAYONG,shell,T.CHERNGNERN A.MUANG,2
-RAYONG,shell,T.MAENAMKHO A.PLUAKDAENG,1
-CHONBURI,shell,T.PLUTTALUANG A.SUTTAHIP,1
-CHONBURI,shell,T.PHLUTALUANG A.SATTAHIP,1
-RAYONG,shell,T.TAPONG A.MUEANG,1
-RAYONG,shell,T.LAHARN A.PLUAKDAENG,1
-RAYONG,shell,T.PLUAKDAENG A.PLUAKDAENG,1
-CHONBURI,shell,T.NAJOMTIEN A.SATTAHIP,1
-RAYONG,shell,T.TAPHONG A.MAUANG,1
-CHONBURI,shell,T.NONGPRUE A.BANGLAMUNG,1
-CHONBURI,shell,T.NONG PRUE A.BANGLAMUNG,1
-RAYONG,shell,T.HUAIPONG A.MUEANG,1
-RAYONG,shell,T.PAYUBNAI A.WANGCHAN,1
-NONGKHAI,shell,T.NONGKOMKO A.MUANG,1
-NONGKHAI,shell,A.MUANG.,1
-NONGKHAI,shell,T.PHAN PHRAO A.SI CHIANGMAI,1
-UDONTHANI,shell,A.BANPUE,1
-UDONTHANI,shell,T.MOOMON A.MUANG,1
-NONGKHAI,shell,A.PHONPISAI,1
-UDONTHANI,shell,A.MUANG,1
-UDONTHANI,shell,T.MAK KHAENG A.MUANG,1
-UDONTHANI,shell,A.MUANG.,2
-UDONTHANI,shell,T.NADI A.MUEANG UDON THANI,1
-UDONTHANI,shell,A.MUANGUDORNTHANI.,1
-UDONTHANI,shell,T.BANCHAN  A.MUEANG,1
-UDONTHANI,shell,T.NONG PHAI A.MUEANG UDON THANI,1
-NONGBUALAMPHU,shell,T.PHOCHAI A.MUEANG NONGBUALAMPHO.,1
-NONGBUALAMPHU,shell,T.NONGBUA A.MUEANGNONGBUALAMPHU,1
-SAKONNAKHON,shell,T..KHON SAWAN A.WANON NIWAT,1
-SAKONNAKHON,shell,T.PHUNGKON A.PHUNGKON,1
-BUENGKAN,shell,T.BUNGKARN A.BUNGKARN,1
-KHONKAEN,shell,T.NAIMUANG A.MUANG,2
-KHONKAEN,shell,T.SUMRAN A.MUEANG,1
-KHONKAEN,shell,T.BANPED A.MUEANG,1
-KHONKAEN,shell,T.BANPED  A.MUANG.,1
-KHONKAEN,shell,T.KUT KAO A.NONG RUEA,1
-KHONKAEN,shell,T.BUNGNIAM A.MUENG KHONKAEN,1
-KHONKAEN,shell,T.NAIMUANG.  A.MUANG,1
-KHONKAEN,shell,T.CHUMPAE A.CHUMPAE,1
-SAKONNAKHON,shell,T.THADCHENGCHUM A.MUANG,2
-KHONKAEN,shell,T.MUANGKAO A.MUANG,1
-SAKONNAKHON,shell,T.THATNAWENG A.MUANG,1
-CHAIYAPHUM,shell,A.PHU KHIAO,1
-KALASIN,shell,T.SOMDEJ,1
-KHONKAEN,shell,T.THAPRA A.MUEANG,1
-KHONKAEN,shell,T.THAPHRA A.MUEANG,1
-KALASIN,shell,T.KALASIN A.MUANG,1
-KALASIN,shell,T.LUB A.MUANG,1
-MAHASARAKHAM,shell,T.KOENG A.MUEANG,1
-KHONKAEN,shell,T.SUANMON  A.MUNCHAKHIRI,1
-MAHASARAKHAM,shell,A.MUEANG,1
-MAHASARAKHAM,shell,A.MUANG,1
-MAHASARAKHAM,shell,T.KHWAO A.MUEANG MAHA SARAKHAM,1
-KHONKAEN,shell,T.NAIMUANG A.BANPHAI,1
-CHAIYAPHUM,shell,T.NONGPHAI A.KAENGKHRO,1
-CHAIYAPHUM,shell,T.CHONGSAMMOR  A.KONSAWAN,1
-KHONKAEN,shell,T.NONDAENG A.NONSILA,1
-PHETCHABUN,shell,A.LOMSAK,1
-KHONKAEN,shell,T.NONG WAENG NANG BAO A.PHON,1
-ROIET,shell,T.NUAMUANG A.MUANG.,1
-PHETCHABURI,shell,T.DON KHUN HUAI A.CHA AM,1
-PHETCHABURI,shell,A.CHA-UM,1
-PHETCHABURI,shell,T.CHA-AM A.CHA-AM,1
-PHETCHABURI,shell,A.BAN LAT,1
-PHETCHABURI,shell,A.MUANG,1
-PHETCHABURI,shell,T.HUASAPAN A.MUANG,1
-PRACHUAPKHIRIKHAN,shell,A.HUAHIN,1
-PRACHUAPKHIRIKHAN,shell,T.HILEKFAI  A.HUAHIN,1
-PHETCHABURI,shell,T.KHAOYOI A.KHAOYAOI,1
-PRACHUAPKHIRIKHAN,shell,T.KAO-NOI A.PRANBURI,1
-RATCHABURI,shell,T.WANGMANAO  A.PAK THO,1
-PRACHUAPKHIRIKHAN,shell,T.NONGTATAEM A.PRANBURI,1
-SAMUTSONGKHRAM,shell,T.BANG KHAN TAEK A.MUEANG SAMUT SON,1
-SAMUTSONGKHRAM,shell,T.MAEKLONG A.MUANG,1
-SAMUTSONGKHRAM,shell,T.BANGKAEW A.MUANG,1
-SAMUTSONGKHRAM,shell,T.BANPROK A.MUANG,1
-RATCHABURI,shell,A.MUANG,1
-RATCHABURI,shell,T.KHOK MO A.MUEANG RATCHABURI,1
-SAMUTSAKHON,shell,T.BANG KACHAO A.MUANG SAMUTSAKHON,1
-SAMUTSAKHON,shell,T.MAHACHAI A.MUEANG SAMUT SAKHON,1
-RATCHABURI,shell,T.HUAPHO  A.BANGPHAE,1
-RATCHABURI,shell,T.BANSING A.PHOTHARAM,1
-SAMUTSAKHON,shell,T.KHOKKHAM A.MUEANG,1
-SAMUTSAKHON,shell,T.NADEE A.MUANG,1
-SAMUTSAKHON,shell,T.NADEE A.MUEANG,1
-SAMUTSAKHON,shell,T.KHOK KRABUE A.MUANG,1
-RATCHABURI,shell,T.BANLEUK A.PHOTHARAM,1
-SAMUTSAKHON,shell,A.MUANG,1
-BANGKOK,shell,KW.SAMAE DAM KT.BANG KHUN THIAN,1
-NAKHONPATHOM,shell,A.SAMPARN,1
-NAKHONPATHOM,shell,T.SA KATHIAM A.MUEANG,1
-SAMUTSAKHON,shell,T.OMNOI A.KRATOOMBAN,1
-NAKHONPATHOM,shell,T.LAMPHAYA A.MUANG,1
-BANGKOK,shell,KW.NONGKHANGPLOO KT.NONGKHAEM,1
-NAKHONPATHOM,shell,T. THATAMNAK A. NAKHONCHAISRI,1
-BANGKOK,shell,KW.BANGKHAE KT.BANGKHAE,2
-NAKHONPATHOM,shell,A.MUANG,1
-BANGKOK,shell,KW.THAKAM KT.BANGKHUNTIEN,1
-NAKHONPATHOM,shell,T.KRATHUMLOM A.SAM PHRAN,1
-BANGKOK,shell,KW.TUNGKRU KT.TUNGKRU,1
-BANGKOK,shell,KW.BANG BON KT.BANG BON,1
-BANGKOK,shell,KW.LAKSONG KT.BANGKHAE,1
-NAKHONPATHOM,shell,A.SAMPRAN,1
-NAKHONPATHOM,shell,T.RAIKING A.SAMPRAN,1
-NAKHONPATHOM,shell,T.SISA THONG A.NAKHON CHAI SI,1
-BANGKOK,shell,KW.BANGKHAENUEA KT.BANGKHAE,1
-NAKHONPATHOM,shell,A.SAMPHRAN,1
-PHICHIT,shell,T.KHAOSAI A.TUBKLAO,1
-PHICHIT,shell,T.THAPKHLO A.THAPKHLO,1
-PHICHIT,shell,T.NONGPHRA A.WANGSAIPHUN,1
-PHICHIT,shell,T.NAIMUANG A.MUANG,1
-NAKHONSAWAN,shell,T.NONGKROT A.BANPHOTPHISAI,1
-PHETCHABUN,shell,T. SUPSAMOTHOT A.BUENGSAMPHAN,1
-PHICHIT,shell,T.BAN NA A.WACHIRABARAMI,1
-NAKHONSAWAN,shell,A.PAISALI,1
-PHETCHABUN,shell,T.KANJU A.BUENGSAMPHAN,1
-PHITSANULOK,shell,A.MUANG,5
-NAKHONSAWAN,shell,A.MUANG,2
-PHITSANULOK,shell,T.WANGTHONG A.WANGTHONG,1
-PHETCHABUN,shell,T.THARONG  A.WICHIAN BURI,1
-PHITSANULOK,shell,T.NAIMUANG A.MUANG,2
-PHITSANULOK,shell,A.MUANGPHITSANULOK,2
-NAKHONSAWAN,shell,T.YANGTAN A.KROKPHRA,1
-NAKHONSAWAN,shell,T.YANMATSI A.PHAYUHAKHIRI,1
-PHETCHABUN,shell,A.SRITHEP,1
-PHITSANULOK,shell,A.WATBOAT,1
-NAKHONSAWAN,shell,T.MUANG HAK A.PHAYUHA KHIRI,1
-LOPBURI,shell,T.NONGKHAEM  A.KHOKSAMRONG,1
-CHAINAT,shell,A.MUANG,1
-KAMPHAENGPHET,shell,A.MUANG,1
-CHAINAT,shell,T.BANKLOY A.MUANG,1
-KAMPHAENGPHET,shell,A.MUEANG,1
-SUKHOTHAI,shell,A.MUANG,1
-UTTARADIT,shell,T.PHAYA MAEN A.PHICHAI,1
-SINGBURI,shell,A.INTRBURI,1
-SINGBURI,shell,T.INBURI A.INBURI,1
-LOPBURI,shell,T.DI LANG A.PHATTHANA NIKHOM,1
-LOPBURI,shell,A.MUANG,2
-UTHAITHANI,shell,A.BAN RAI,1
-LOPBURI,shell,T.THANONYAI A.MUEANG,1
-LOPBURI,shell,T. BANGKOO.,1
-SUKHOTHAI,shell,A.SAWANKHALOK,1
-SARABURI,shell,T.NA YAO A.PHRA PHUTTHABAT,1
-SINGBURI,shell,T.BANMO A.PROMBURI,1
-KANCHANABURI,shell,A.THONGPHAPHOOM,1
-KANCHANABURI,shell,T.TAMAKAM A.MUANG,1
-KANCHANABURI,shell,T.BANNUE A.MUANG,1
-KANCHANABURI,shell,T.PAKPRAK,1
-KANCHANABURI,shell,A.THAMUANG,1
-SUPHANBURI,shell,T.AUTHONG A.AUTHONG,1
-KANCHANABURI,shell,T.THAMAKA A.THAMAKA,1
-SUPHANBURI,shell,A.SAMCHOOK,1
-SUPHANBURI,shell,A.MUANG,2
-SUPHANBURI,shell,T.TAPEEPLEANG A.MUANG,1
-NAKHONPATHOM,shell,T.WANGTAKU A.MUEANG,1
-NAKHONPATHOM,shell,T.DONTUM A.BANGLEN,1
-PHRANAKHONSIAYUTT,shell,T.SAM-MUEANG A.LAT-BUA-LUANG,1
-NAKHONPATHOM,shell,T.BANGPHASI A.BANGLEN,1
-NAKHONPATHOM,shell,A.NAKHON CHAISRI,1
-ANGTHONG,shell,T.POSRA A.MUANG,1
-PHRANAKHONSIAYUTT,shell,A.MAHARAJ,1
-PATHUMTHANI,shell,T.NAMAI A.LADLUMKAEW,1
-PHRANAKHONSIAYUTT,shell,T.CHAOPLUK  A.MAHARAT,1
-NAKHONPATHOM,shell,T.SONGKHAN ONG A.SAMPRAN,1
-PHRANAKHONSIAYUTT,shell,T.MAHARAT A.MAHARAT,1
-NAKHONPATHOM,shell,T.BANGTOEI A.SAMPRAN,1
-SONGKHLA,shell,A.SADAO,1
-SONGKHLA,shell,T.NA THAWI A.NA THAWI,1
-SONGKHLA,shell,T.SABAYOI A.SABAYOI,1
-NONTHABURI,shell,T.BANGRAKPATTANA A.BANGBUATONG,1
-NONTHABURI,shell,T.SOLTHONGHIN A.BANGYAI,1
-NONTHABURI,shell,T.BANGRAK PATTANA A.BANGBUATHONG,1
-NONTHABURI,shell,T.THA IT A.PAK KRET,1
-NONTHABURI,shell,T.TAIT A.PAKKRED,1
-NONTHABURI,shell,T.BANGMUANG A.BANGYAI,1
-NONTHABURI,shell,T.BANGKUWIENG A.BANGKRUAY,1
-NONTHABURI,shell,T.LAHARN A.BANGBUATHONG,1
-NONTHABURI,shell,T.KHLONGPHRAUDOM  A.PAKKRET,1
-NONTHABURI,shell,T. THASAI A.MUANG,1
-BANGKOK,shell,KW.SALATHAMMASOP KT.THAWEEWATTANA,1
-PATHUMTHANI,shell,T.BANG KHU WAT A.MUEANG PATHUM THAN,1
-NONTHABURI,shell,T.PAKKRET A.PAKKRET,1
-NONTHABURI,shell,T.BANMAI A.PAKKRET,1
-NONTHABURI,shell,A.PAKKRET,1
-BANGKOK,shell,KW.BANGPAI KT.BANGKHAE,1
-NARATHIWAT,shell,T.PALURU  A.SUNGAIPADI,1
-NARATHIWAT,shell,A.MUANG,1
-NARATHIWAT,shell,T.RUESO-OK A.RUESO,1
-NAKHONNAYOK,shell,T.KHLONG YAI A.ONGKHARAK,1
-PATHUMTHANI,shell,A.TANYABURI,1
-PATHUMTHANI,shell,T.BUENGKHAMPHROI A.LAMLUKKA,1
-PATHUMTHANI,shell,T.KHLONG SI A.KHLONG LUANG,2
-PHRANAKHONSIAYUTT,shell,T.CHA-MAEP A.WONGNOI,1
-PATHUMTHANI,shell,T.LUMLOOKA A.LUMLUKKA,1
-PATHUMTHANI,shell,T.KHLONGSAM A.KHLONGLUANG,1
-PATHUMTHANI,shell,T.BUENGKHAMPHROI A.LUMLUKKA,1
-BANGKOK,shell,KW.KHOKFAET KT.NONGCHOK,1
-SARABURI,shell,T.WIHANDAENG A.WIHANDEANG,1
-PHRANAKHONSIAYUTT,shell,T.LAMSAI A.WANGNOI,2
-BANGKOK,shell,T.LUMTOYTING A.NONGJOK.,1
-PHRANAKHONSIAYUTT,shell,T.CHIENGRAKNOI A.BANGPAIN,1
-PHRANAKHONSIAYUTT,shell,A.WANGNOI,1
-PATHUMTHANI,shell,A.KLONGLUANG,1
-PATHUMTHANI,shell,PRACHATIPUD,1
-BANGKOK,shell,KW.SAENDAEP  KT.MINBURI,1
-PRACHINBURI,shell,T.BANSANG A.BANSANG,1
-PATHUMTHANI,shell,T.PRACHATIPAT A.THANYABURI,1
-PHRANAKHONSIAYUTT,shell,A.BANGPRA-IN,1
-SARABURI,shell,T.HUAIKHAMIN A.NONGKHAE,1
-SARABURI,shell,T.HUAI SAI A.NONGKHAE,1
-PATHUMTHANI,shell,T.BAN KLANG A.MUEANG PATHUM THANI,1
-PHRANAKHONSIAYUTT,shell,T.SAMBADIT A.UTHAI,1
-BANGKOK,shell,KW. LAMPLATHIO  KT.LATKRATBANG,1
-PATHUMTHANI,shell,T.BANKLANG A.MUANG,1
-PHRANAKHONSIAYUTT,shell,A.BANGPAIN,1
-BANGKOK,shell,KW. KHLONG SAM PRAWET KT.LAT KRABAN,1
-PATHUMTHANI,shell,T.BANGKRABUE A.SAMKOK,1
-BANGKOK,shell,KW.KHLONG SAMPRAWET KT.LATKRABANG,1
-BANGKOK,shell,KW.THAPYAO KT.LADKRABANG,1
-SURATTHANI,shell,T.KOPHANGAN A.KOPHANGAN,1
-SURATTHANI,shell,T. BOPHUT  A. KOSAMUI,1
-SURATTHANI,shell,T.TALINGNGARM A.SAMUI,1
-SURATTHANI,shell,T.THAUTHAE A.KANCHANADIT,1
-NAKHONSITHAMMARAT,shell,T.SICHON A.SICHON,1
-NAKHONSITHAMMARAT,shell,A.SICHON,1
-SURATTHANI,shell,A.KANCHANADIT,1
-SURATTHANI,shell,T.THATHONGMAI  A.KANCHANADIT,1
-SURATTHANI,shell,T.THUNG A.CHAIYA,1
-SURATTHANI,shell,T.TALAD A.MUANG,1
-SURATTHANI,shell,T.KLONGPHA A.THA CHANA,1
-SURATTHANI,shell,T.WIANG A.CHAIYA,1
-SURATTHANI,shell,T.MAKHAM TIA A.MUEANG,1
-SURATTHANI,shell,T.BANGSAI A.MUEANG,1
-SURATTHANI,shell,T.MAKHAM TIA A.MUEANG SURAT THANI,1
-SURATTHANI,shell,T.MAKARMTIA A.MUANG,1
-SURATTHANI,shell,A.MUANG,1
-SURATTHANI,shell,T.WAT PRADU A.MUENG,1
-CHUMPHON,shell,T.LAMAE A.LAMAE,1
-CHUMPHON,shell,A.LUNGSUAN,1
-CHUMPHON,shell,T.NAKA A.LANGSUAN,1
-CHUMPHON,shell,T.NAKHA A.LANGSUAN,1
-SURATTHANI,shell,A.PHUNPHIN,1
-NAKHONSITHAMMARAT,shell,A.MUEANG,1
-SURATTHANI,shell,T.THARUEA  A.BANNADOEM,1
-NAKHONSITHAMMARAT,shell,T.THASALA  A.THASALA,1
-SURATTHANI,shell,T.THARONGCHANG A.PHUNPHIN,1
-SURATTHANI,shell,T.BANGMADUEA A.PHUNPHIN,1
-NAKHONSITHAMMARAT,shell,T.THASALA A.THASALA,1
-SURATTHANI,shell,T.SAPTHAVEE A.BAANNADERM,1
-CHUMPHON,shell,T.TAKDAD A.MUANG,1
-CHUMPHON,shell,T.KHUN KRATING A.MUANG,1
-CHUMPHON,shell,T.WANGMAI A.MUEANG,1
-SURATTHANI,shell,T.KHIANSA A.KHIANSA,1
-SURATTHANI,shell,T.KHUAN SI A.BAN NA SAN,1
-CHUMPHON,shell,T.HATPANKRAI A.MUANG,1
-SURATTHANI,shell,T.BANSONG A.WIANGSA,1
-SURATTHANI,shell,T.WIENGSRA A.WIENGSRA,1
-NAKHONSITHAMMARAT,shell,A.MUANG,2
-NAKHONSITHAMMARAT,shell,T.THAWANG A.MUANG,1
-NAKHONSITHAMMARAT,shell,T.PAKNAKHON A.MUEANG,1
-NAKHONSITHAMMARAT,shell,T. PHOSADET  A.MUEANG,1
-NAKHONSITHAMMARAT,shell,T.PHOSADEJ A.MAUNG NAKORN SI THAMMA,1
-NAKHONSITHAMMARAT,shell,T.BANGJAK A.MUANG,1
-SURATTHANI,shell,T.TUNGLAUNG A.WAINGSA,1
-RANONG,shell,T.BANGRIN A.MUEANG,1
-NAKHONSITHAMMARAT,shell,T.NAPHUR A.PHRAPHROM,1
-NAKHONSITHAMMARAT,shell,T.PAKPANANG,1
-SURATTHANI,shell,T.TONYUAN A.PHANOM,1
-PRACHUAPKHIRIKHAN,shell,A.MUEANG,1
-PRACHUAPKHIRIKHAN,shell,T.PRACHUAP KHIRI KHAN A.MUEANG,1
-PRACHUAPKHIRIKHAN,shell,T.HUAYANG A.TUPSAKAE,1
-PRACHUAPKHIRIKHAN,shell,T.RONTHONG A.BANGSAPARN,1
-NAKHONSITHAMMARAT,shell,T.TUNGPHO A.CHULAPORN,1
-NAKHONSITHAMMARAT,shell,A.CHAULAPORN,1
-NAKHONSITHAMMARAT,shell,T.RONPIBOON A.RONPIBOON,1
-NAKHONSITHAMMARAT,shell,T.CHAMAI A.THUNGSONG,1
-NAKHONSITHAMMARAT,shell,T.CHAMAI A.TUNGSONG,1
-NAKHONSITHAMMARAT,shell,A.THUNGSONG,1
-NAKHONSITHAMMARAT,shell,T.NONG HONG A.THUNGSONG,1
-TRANG,shell,T.KHUAN MAO A.RATSADA,1
-NAKHONSITHAMMARAT,shell,A.CHIANYAI,1
-NAKHONSITHAMMARAT,shell,T.THUNGSONG  A.NABON,1
-NAKHONSITHAMMARAT,shell,T.PRIK A.THUNGYAI,1
-TRANG,shell,T.NONGCHANGLAEN A.HUAIYOT,1
-NAKHONSITHAMMARAT,shell,A.CHAWANG,1
-PHATTHALUNG,shell,T.PHANANGTUNG A.KHUANKHANUN,1
-KRABI,shell,T.LAM THAP A.LAM THAP,1
-PHATTHALUNG,shell,T.PRANGMU A.MUEANG,1
-PHATTHALUNG,shell,T.KHAO CHIAK A.MUEANG PHATTHALUNG,1
-PHATTHALUNG,shell,A.MUANG,1
-TRANG,shell,T.BANPHO A.MUANGTRANG,1
-TRANG,shell,T.TABTIANG A.MUANGTRANG,1
-TRANG,shell,T.BANKHUAN A.MUANG,1
-PHATTHALUNG,shell,T.KUANKANOON A.KAOCHAISON,1
-KRABI,shell,T.KLONGTOMTAI A.KLONG TOM,1
-TRANG,shell,T.THAPHAYA A.PALIEN,1
-KRABI,shell,T.KHLONG YANG A.KO LANTA,1
-KRABI,shell,T.NUAKLONG A.NUAKLONG,1
-KRABI,shell,T.PAKNAM A.MUANGKRABI,1
-KRABI,shell,A.MUANG,1
-KRABI,shell,A.MUANGKRABI,1
-SAMUTPRAKAN,shell,T.BANGYAPRAEK A.PRAPADAENG,1
-SAMUTPRAKAN,shell,T.SAMRONGTAI A.PRAPADEANG,1
-SAMUTPRAKAN,shell,T.SAMRONGNUA A.MUANG.,2
-BANGKOK,shell,KW.BANGNA KT.BANGNA.,1
-SAMUTPRAKAN,shell,T.TAEPHARAK A.MUANG.,1
-SAMUTPRAKAN,shell,T.PAKNAM A.MUANG.,1
-BANGKOK,shell,PRAKANONG,1
-SAMUTPRAKAN,shell,T.TAEPARAK A.MUANG,1
-BANGKOK,shell,KW.PRAKANONGTAI KT.PRAKANONG,1
-BANGKOK,shell,KW.BANGNA KT.BANGNA,1
-SAMUTPRAKAN,shell,T.BANGMUANG A.MUANG.,1
-BANGKOK,shell,KW.PHRA KHANONG NUEA KT.VADHANA,1
-SAMUTPRAKAN,shell,T.PAKNAM A.MAUNG.,1
-BANGKOK,shell,KW.BANGJAK KT.PRAKANONG,1
-SAMUTPRAKAN,shell,T.TAIBARN A.MUANG.,1
-BANGKOK,shell,KW.ONNUCH KT.SUANLUANG,1
-BANGKOK,shell,KW.NONGBORN KT.PRAWET,1
-SAMUTPRAKAN,shell,T.BANG KAEW A.BANG PHLI,1
-BURIRAM,shell,T. BANBUA A.MUENAG,1
-BURIRAM,shell,T. KRASUNG A.MUANG.,1
-BURIRAM,shell,A.MUEANG,1
-SURIN,shell,T.NAIMUANG A.MUANG,1
-MAHASARAKHAM,shell,T.PALARN A.PAYAKAPOOMAISAI.,1
-MAHASARAKHAM,shell,T.MUNAGTAO A.PAYAKKAPOOMPISAI,1
-SURIN,shell,T.NONG KHWAO A.SIKHORAPHUM,1
-SURIN,shell,T.SANGKHA A.SANGKHA,1
-SURIN,shell,A.RATTANABURI,1
-ROIET,shell,T. KASETWISAI A.KASETWISAI,1
-ROIET,shell,T.NONTAN A.MUEANG,1
-SISAKET,shell,T.NONG KHROK A.MUEANG SISAKET,1
-ROIET,shell,T.DONG LAN A.MUANG,1
-PHANGNGA,shell,T.TUMNUAMPHUD A.MUENGPHANGNGA,1
-PHANGNGA,shell,T.THAMNAMPHUT A.MUANG,1
-PHANGNGA,shell,T.MARUI A.THAPPUT,1
-PHANGNGA,shell,T.THAPPUD A.THAPPUD,1
-KRABI,shell,T.AOLUK NUA A.AOLUK,1
-PHANGNGA,shell,T. THAIMUANG A.THAIMUANG,1
-PHANGNGA,shell,T.LAM KAEN A.THAIMUANG,1
-PHUKET,shell,T.MAIKAOW A.TALANG,1
-PHUKET,shell,T.THEPKRASATTRI A.THALANG,1
-PHUKET,shell,T.TEPKASATTREE A.TALANG,1
-PHUKET,shell,T.SRISOONTHORN A.TALANG,1
-PHUKET,shell,T.KOH KAEW A.MUANGPHUKET,1
-PHUKET,shell,T.RUKSADA A.MUEANG,1
-PHUKET,shell,T.KATHU A.KATHU,1
-PHUKET,shell,T.RAWAI A.MUEANG,1
-PHUKET,shell,T.WICHIT A.MUANG,1
-PHUKET,shell,T.TALADYAI A.MUENGPHUKET,1
-PHUKET,shell,A.MUANGPHUKET,1
-PHUKET,shell,T.WICHIT A.MUANGPHUKET,1
-PHUKET,shell,T.WICHIT A.MUEANG,1
-PHUKET,shell,T.RAWAI A.MUANGPHUKET,1
-CHIANGMAI,shell,T.NONGPHUENG  A.SARAPHI,1
-CHIANGMAI,shell,A.MUANG,2
-CHIANGMAI,shell,T.TONPAO A.SANKAMPHAENG,1
-CHIANGMAI,shell,T.WATKAD A.MUANG,1
-CHIANGMAI,shell,T.WATKED A.MUANG,1
-CHIANGMAI,shell,A.MUEANG,1
-CHIANGMAI,shell,T.SANSAINOI A.SANSAI,1
-CHIANGMAI,shell,T.SUTHEP A.MUANG,1
-CHIANGMAI,shell,T.NONG KWAI A.HANG DONG,1
-CHIANGMAI,shell,T.HANGDONG A.HANGDONG,1
-LAMPHUN,shell,T.UMONG A. MUANG,1
-LAMPHUN,shell,T.MAKEUAJAE A.MUANG,1
-CHIANGMAI,shell,T.MAESA A.MAERIM,1
-LAMPHUN,shell,T.PAKSAK A.MUEANG,1
-CHIANGMAI,shell,T.KHELAKE A.MAETAENG,1
-LAMPANG,shell,T.HANGCHT A.HANGCHAT,1
-LAMPANG,shell,A.MUANG,1
-LAMPANG,shell,T.CHOMPOO  A.MUANG,1
-LAMPANG,shell,T. CHOMPHU  A.MUEANG,1
-CHIANGMAI,shell,T.HANGDONG A.HOD,1
-LAMPANG,shell,T.PRABATH A.MUANG,1
-LAMPANG,shell,T.LUANGTAI A.NGAO,1
-PHAYAO,shell,T.MAETAM A.MUANG,1
-LAMPANG,shell,T.MAE-PA A.THOEN,1
-LAMPANG,shell,T.LOMRAED A.THOEN,1
-PHRAE,shell,T.TUNGHOONG A.MUANGPRAE,1
-PHRAE,shell,T.MAEJUA A.DENCHAI,1
-PHAYAO,shell,T.KHUAN A.PONG,1
-PHAYAO,shell,A.CHIANG KHAM,1
-CHIANGRAI,shell,A.MUANGCHIANGRAI,1
-SUKHOTHAI,shell,T.PA NGUI A.SRI SATCHANALAI,1
-UTTARADIT,shell,T.PASAO A.MUANG,1
+10,shake_shack,unknown,2
+30,shell,T.THONGCHAINUEA  A.PAKTHONGCHAI,1
+30,shell,T.NONGCHABOK A.MUEANG,1
+30,shell,T.NONG BUA SALA A.MUEANG,1
+30,shell,T.SURANARI A.MUEANG,1
+30,shell,T.NONGBUASALA A.MUANG,1
+30,shell,T.CHOKECHAI A.CHOKECHAI.,1
+30,shell,T.CHOKCHAI A.CHOKCHAI,1
+30,shell,T.NAI MUANG A.MUANG,2
+30,shell,T.HUATHALAY A.MUANG,1
+30,shell,T.PRUYAI A.MUEANG,1
+30,shell,T.NONG CHABOK  A.MUEANG,1
+30,shell,T.NAI MUEANG A.MUEANG NAKHON RATCHA,1
+30,shell,T.BANPHO A.MUANG,2
+31,shell,T.NANG RONG A.NANG RONG,1
+30,shell,T.UDOMSAP A.WANGNAMKHIAO,1
+30,shell,A.KHON BURI,1
+30,shell,T.CHAE A.KHONBURI,1
+30,shell,T.MITTRAPHAP A.SIKHIO,1
+30,shell,T.LARDBUAKAW A.SIKIEW,1
+30,shell,T.NONETHAI A.NONETHAI,1
+30,shell,T.LATBUAKAEO A.SIKHIO,1
+31,shell,T.NONGKI A.NONGKI,1
+30,shell,T.THANPRASAT  A.NONSONG,1
+30,shell,T.NAIMUANG A.PHIMIND,1
+30,shell,T.KHANONGPHRA A.PAKCHONG,1
+30,shell,T.PAKCHONG A.PAKCHONG,1
+30,shell,T.KHANONG PHRA A.PAK CHONG,1
+30,shell,T.PAK CHONG A.PAK CHONG,1
+30,shell,T.NHONGNAMDAENG A.PAKCHONG,1
+30,shell,A.KHONG,1
+31,shell,T.BANSING A.NANGRONG,1
+36,shell,T.BANCHUAN A.BAMNETNARONG,1
+31,shell,T.LAMPRAIMAS A.LAMPRAIMAS,1
+19,shell,T.WANGMUANG A.WANGMUANG,1
+31,shell,T.SOMPOI A.NONDINDAENG,1
+25,shell,T.MUANGKAO A.KABINBURI,1
+19,shell,T.TUBKWANG A.KAENGKHOI,1
+30,shell,T.THUNGSAWANG A.PRATHAI,1
+16,shell,A.CHAIBADAN,1
+16,shell,T.LAMNARAI A.CHAI BADAN,1
+25,shell,A.MUANG,1
+25,shell,T.THATOOM A.SRIMAHAPHO,1
+26,shell,T.KAWPHO A.PAKPLEE,1
+36,shell,T.NAIMUANG A.MUANG,1
+25,shell,T.THATUM  A.SRIMAHAPHO,1
+36,shell,T.NAIMUEANG A.MUEANG,1
+25,shell,T.KROKSOMBOON A.SRIMAHAPHO,1
+27,shell,T.SAKAEO A.MUEANG SAKAEO,1
+10,shell,KW.NUAN CHAN KT.BUENG KUM,1
+10,shell,KW.CHORAKHE BUA KT.LATPHRAO,1
+10,shell,KW.ANUSAWARI KT.BANGKHEN,2
+10,shell,KT.KLONGGKUM KW.BEINGKUM,1
+10,shell,KW.LARDPROW KT.LARDPROW,1
+10,shell,KW.THARAENG KT.BANGKHEN,1
+10,shell,KW.LARDPRAW KT.LARDPRAW.,1
+10,shell,T.VICTORY MONUMENT A.BANGKHEN.,1
+10,shell,KW.KLONGCHAOKUNSING KT.WANGTHONGLAN,1
+10,shell,T.WANGTHONGLANG A. WANGTHONGLANG,1
+10,shell,KW. CHANKASEM KT.CHATUCHAK,1
+10,shell,A.HUOYKWANG,1
+10,shell,T. KLONGKUM A.BUMGKUM,1
+10,shell,T.PHLAPPHLA A.WANGTHONGLANG,1
+10,shell,KW.KLONGKUM KT.BUNGKUM,1
+10,shell,T.LADYAO A.JATUJAK,1
+10,shell,KW.SAPHANSUNG KT.SAPHANSUNG,1
+10,shell,KW.LADYAO KT.CHATUCHAK,1
+10,shell,KW.MINBURI KT.MINBURI,4
+10,shell,A.BANGKAPI.,1
+10,shell,KW.WANGTHONGLANG KT.WANGTHONGLANG,1
+10,shell,KW.THUNGSONGHONG KT.LAKSI,2
+10,shell,KW.ORNGERN KT.SAIMAI,1
+10,shell,BANGKHEN,1
+10,shell,T.THUNGSONGHONG A.LAKSI,1
+10,shell,KW.HUAMARK KT.BANGKAPI,1
+12,shell,T.THASAI A.MUEANG NONTHABURI,1
+13,shell,A.MUANG,1
+10,shell,KW.DINDAENG KT.DINDAENG,1
+10,shell,KW.SUANLUANG KT.SUANLUANG,1
+10,shell,KW.BANGSUE KT.BANGSUE,2
+10,shell,T.SRIKARN A.DONMUANG,1
+12,shell,A.PAKKLED,1
+10,shell,RATCHADAPISEK,1
+10,shell,T.SUANLUANG A.SUANLUANG,2
+10,shell,KW.BANGKRAPI KT.HUAYKWANG,1
+10,shell,KW.SANAMBIN KT.DONMUANG,1
+10,shell,T.MINBURI A.MINBURI.,1
+10,shell,T.SAMSENNAI A.PAYATHAI,1
+12,shell,T.THASAI A.MUANG,1
+10,shell,SAMSEANNAI,1
+10,shell,T.BANGKAPI A.HUAYKWANG.,1
+13,shell,T.LAT SAWAI A.LUMLOOKA,1
+10,shell,KW.KHLONGSONGTONNUM KT.LATKRABANG,1
+20,shell,A.MUANG,4
+20,shell,T.HUAIKAPI A.MUEANG,1
+20,shell,T.HUAI KAPI A.CHON BURI,1
+20,shell,T.MUANG A.MUANG,1
+20,shell,A.SIRACHA,1
+20,shell,T.BANGPHRA A.SRIRACHA,1
+20,shell,T.NONGMAIDAENG A.MUANG,1
+20,shell,T.NONG KHAM A.SRIRACHA,1
+20,shell,T.BAANKAO A.PANTHONG,1
+20,shell,T.BANBEUNG A.BANBEUNG,1
+20,shell,T.NONGTAMLUENG A.PHANTHONG,1
+20,shell,T.BAN KAO  A.PHANTHONG,1
+20,shell,T.NONGKHAM A.SRIRACHA,1
+20,shell,T.THUNG SUKALA A.SRIRACHA,1
+20,shell,T.THUNGSUKLA A.SRIRACHA,1
+20,shell,T.BUNG A.SRIRACHA,1
+20,shell,T.MAPPONG A.PHANTHONG,1
+20,shell,A.BANGLAMUNG,5
+20,shell,T.BEUNG A.SRIRACHA,1
+20,shell,T.BOWIN A.SRIRACHA,3
+20,shell,T.THUNGKHWANG A.PHANASNIKOM,1
+24,shell,T.BANGWOA A.BANGPAKONG,1
+20,shell,A.BANBUENG,1
+24,shell,T.BANGSAMAK A.BANGPAKONG,1
+20,shell,A.SRIRACHA,1
+20,shell,T.NONGPAIKEAW A.BANBEUNG,1
+24,shell,T.SAENPOODARD A.BANPHO,1
+20,shell,T.KAO KHANSONG A.SRIRACHA,1
+24,shell,T.LAT KHWANG A.BAN PHO,1
+11,shell,T.BANGSAOTHONG A.BANGSAOTHONG,2
+20,shell,T.NAKLUEA  A.BANGLAMUNG,1
+20,shell,T.PONG A.BANGLAMUNG,1
+21,shell,T.PLUAKDEANG  A.PLUAKDEANG,1
+20,shell,T.NONGPRUE  A.BANGLAMUNG,1
+21,shell,T.MAPYANGPHON A.PLUKDAENG,1
+11,shell,T.BANGCHARONG A.BANGPLEE,1
+11,shell,T.PREAKASA MAI A.MUEANG,1
+20,shell,T.NONGPRUE A.BANGLAMOONG,1
+11,shell,A.BANGPLEE,3
+11,shell,T.BANGPLEEYAI  A.BANGPLEE,1
+10,shell,A.PRANAKORN.,1
+10,shell,T.WATRAJBOPIT.,1
+10,shell,T.TEPSIRIN A.POMPRABSUTTRUPAI.,1
+10,shell,KT.POMPRABSATTRUPHAY,1
+10,shell,KW.RONGMUENG KT.PATHUMWAN,1
+10,shell,KW.PETCHABURI KT.RAJTAWEE,1
+10,shell,BANGKOKYAI,1
+10,shell,BANGRAK,1
+10,shell,KW.THAPRA KT.BANGKOKYAI,1
+10,shell,KW.BANCHANGLOR KT.BANGKOKNOI,1
+10,shell,KT.BANGLUMPU-LANG KW.KLONGSARN,1
+10,shell,KW.BUKKHALO KT.THONBURI,1
+10,shell,T.TANON-NAKORNCHASRI A.DUSIT,1
+10,shell,KW.SILOM KT.BANGRAK,1
+10,shell,KW.PAYATHAI KT.RACHTAWEE,1
+10,shell,T.THANONNAKORNCHAISRI A.DUSIT,1
+10,shell,T.BANGLUMPULANG A.KLONGSARN,1
+10,shell,KW.TUNGMAHAMEK KT.SATHORN,1
+10,shell,KW.TALADPLU KT.THONBURI,1
+10,shell,KW.YANNAWA KT.SATHON,1
+10,shell,KW.BANG-AOR KT.BANGPLAD,1
+10,shell,KW.BUKKALO  KT.THONBURI,1
+10,shell,KW.CHONGNONSRI KT.YANNAWA,1
+10,shell,KW.BANGPROM  KT.TALINGCHAN,1
+10,shell,BANGSUE,1
+10,shell,KW.BUKHALO KT.THONBURI,1
+10,shell,KW.PAKLONG KT.PASRICHAROEN,1
+10,shell,KW.KHLONGTOEI NUEA KT.WATTHANA,1
+10,shell,KW.BANGRAMAT KT.TALINGCHAN,2
+10,shell,WATANA,1
+10,shell,KW.CHONGNONSE KT.YANNAWA,1
+10,shell,KW.BANG PHROM KT.TALING CHAN,1
+10,shell,KW.KHLONGTOEI KT.KHLONG TOEI,1
+10,shell,KW.CHOMTHONG KT.CHOMTHONG,1
+10,shell,KW.KLONGTOEY KT.KLONGTOEY,1
+10,shell,KW.KLONGTAN KT.KLONGTOEY,1
+10,shell,KW.CHIMPLEE KT.TALINGCHAN,1
+10,shell,KW.BANGPONGPANG KT.YANNAWA,1
+10,shell,KW.RATBURANA KT.RATBURANA,1
+12,shell,T.BANGPHAI A.MUEANG,1
+12,shell,T.SUANYAI A.MUANG,1
+10,shell,KW.KLONGTAN-NUEA KT.VADHANA,1
+12,shell,T.BANGKHEN A.MUANG,1
+21,shell,T.MABKHA A.NIKOMPATANA,1
+21,shell,T.MAPKHA A.NIKHOMPHATTHANA,1
+21,shell,T.MABKLA A.NIKOMPATTANA,1
+21,shell,T.MAKHAMKHU A.NIKHOMPHATTHANA,1
+21,shell,T.MAPTAPHUT A.MUEANG,1
+21,shell,T.NOEN PHRA A.MUEANG RAYONG,1
+21,shell,T.THAP MA A.MUEANG RAYONG,1
+21,shell,T.NERNPRA A.MUANG,2
+21,shell,T.BANCHANG A.BANCHANG,2
+21,shell,T.TABMA  A.MAUNG,1
+21,shell,T.BANGBUT A.BANKHAI,1
+21,shell,T.CHERNGNERN A.MUANG,2
+21,shell,T.MAENAMKHO A.PLUAKDAENG,1
+20,shell,T.PLUTTALUANG A.SUTTAHIP,1
+20,shell,T.PHLUTALUANG A.SATTAHIP,1
+21,shell,T.TAPONG A.MUEANG,1
+21,shell,T.LAHARN A.PLUAKDAENG,1
+21,shell,T.PLUAKDAENG A.PLUAKDAENG,1
+20,shell,T.NAJOMTIEN A.SATTAHIP,1
+21,shell,T.TAPHONG A.MAUANG,1
+20,shell,T.NONGPRUE A.BANGLAMUNG,1
+20,shell,T.NONG PRUE A.BANGLAMUNG,1
+21,shell,T.HUAIPONG A.MUEANG,1
+21,shell,T.PAYUBNAI A.WANGCHAN,1
+43,shell,T.NONGKOMKO A.MUANG,1
+43,shell,A.MUANG.,1
+43,shell,T.PHAN PHRAO A.SI CHIANGMAI,1
+41,shell,A.BANPUE,1
+41,shell,T.MOOMON A.MUANG,1
+43,shell,A.PHONPISAI,1
+41,shell,A.MUANG,1
+41,shell,T.MAK KHAENG A.MUANG,1
+41,shell,A.MUANG.,2
+41,shell,T.NADI A.MUEANG UDON THANI,1
+41,shell,A.MUANGUDORNTHANI.,1
+41,shell,T.BANCHAN  A.MUEANG,1
+41,shell,T.NONG PHAI A.MUEANG UDON THANI,1
+39,shell,T.PHOCHAI A.MUEANG NONGBUALAMPHO.,1
+39,shell,T.NONGBUA A.MUEANGNONGBUALAMPHU,1
+47,shell,T..KHON SAWAN A.WANON NIWAT,1
+47,shell,T.PHUNGKON A.PHUNGKON,1
+38,shell,T.BUNGKARN A.BUNGKARN,1
+40,shell,T.NAIMUANG A.MUANG,2
+40,shell,T.SUMRAN A.MUEANG,1
+40,shell,T.BANPED A.MUEANG,1
+40,shell,T.BANPED  A.MUANG.,1
+40,shell,T.KUT KAO A.NONG RUEA,1
+40,shell,T.BUNGNIAM A.MUENG KHONKAEN,1
+40,shell,T.NAIMUANG.  A.MUANG,1
+40,shell,T.CHUMPAE A.CHUMPAE,1
+47,shell,T.THADCHENGCHUM A.MUANG,2
+40,shell,T.MUANGKAO A.MUANG,1
+47,shell,T.THATNAWENG A.MUANG,1
+36,shell,A.PHU KHIAO,1
+46,shell,T.SOMDEJ,1
+40,shell,T.THAPRA A.MUEANG,1
+40,shell,T.THAPHRA A.MUEANG,1
+46,shell,T.KALASIN A.MUANG,1
+46,shell,T.LUB A.MUANG,1
+44,shell,T.KOENG A.MUEANG,1
+40,shell,T.SUANMON  A.MUNCHAKHIRI,1
+44,shell,A.MUEANG,1
+44,shell,A.MUANG,1
+44,shell,T.KHWAO A.MUEANG MAHA SARAKHAM,1
+40,shell,T.NAIMUANG A.BANPHAI,1
+36,shell,T.NONGPHAI A.KAENGKHRO,1
+36,shell,T.CHONGSAMMOR  A.KONSAWAN,1
+40,shell,T.NONDAENG A.NONSILA,1
+67,shell,A.LOMSAK,1
+40,shell,T.NONG WAENG NANG BAO A.PHON,1
+45,shell,T.NUAMUANG A.MUANG.,1
+76,shell,T.DON KHUN HUAI A.CHA AM,1
+76,shell,A.CHA-UM,1
+76,shell,T.CHA-AM A.CHA-AM,1
+76,shell,A.BAN LAT,1
+76,shell,A.MUANG,1
+76,shell,T.HUASAPAN A.MUANG,1
+77,shell,A.HUAHIN,1
+77,shell,T.HILEKFAI  A.HUAHIN,1
+76,shell,T.KHAOYOI A.KHAOYAOI,1
+77,shell,T.KAO-NOI A.PRANBURI,1
+70,shell,T.WANGMANAO  A.PAK THO,1
+77,shell,T.NONGTATAEM A.PRANBURI,1
+75,shell,T.BANG KHAN TAEK A.MUEANG SAMUT SON,1
+75,shell,T.MAEKLONG A.MUANG,1
+75,shell,T.BANGKAEW A.MUANG,1
+75,shell,T.BANPROK A.MUANG,1
+70,shell,A.MUANG,1
+70,shell,T.KHOK MO A.MUEANG RATCHABURI,1
+74,shell,T.BANG KACHAO A.MUANG SAMUTSAKHON,1
+74,shell,T.MAHACHAI A.MUEANG SAMUT SAKHON,1
+70,shell,T.HUAPHO  A.BANGPHAE,1
+70,shell,T.BANSING A.PHOTHARAM,1
+74,shell,T.KHOKKHAM A.MUEANG,1
+74,shell,T.NADEE A.MUANG,1
+74,shell,T.NADEE A.MUEANG,1
+74,shell,T.KHOK KRABUE A.MUANG,1
+70,shell,T.BANLEUK A.PHOTHARAM,1
+74,shell,A.MUANG,1
+10,shell,KW.SAMAE DAM KT.BANG KHUN THIAN,1
+73,shell,A.SAMPARN,1
+73,shell,T.SA KATHIAM A.MUEANG,1
+74,shell,T.OMNOI A.KRATOOMBAN,1
+73,shell,T.LAMPHAYA A.MUANG,1
+10,shell,KW.NONGKHANGPLOO KT.NONGKHAEM,1
+73,shell,T. THATAMNAK A. NAKHONCHAISRI,1
+10,shell,KW.BANGKHAE KT.BANGKHAE,2
+73,shell,A.MUANG,1
+10,shell,KW.THAKAM KT.BANGKHUNTIEN,1
+73,shell,T.KRATHUMLOM A.SAM PHRAN,1
+10,shell,KW.TUNGKRU KT.TUNGKRU,1
+10,shell,KW.BANG BON KT.BANG BON,1
+10,shell,KW.LAKSONG KT.BANGKHAE,1
+73,shell,A.SAMPRAN,1
+73,shell,T.RAIKING A.SAMPRAN,1
+73,shell,T.SISA THONG A.NAKHON CHAI SI,1
+10,shell,KW.BANGKHAENUEA KT.BANGKHAE,1
+73,shell,A.SAMPHRAN,1
+66,shell,T.KHAOSAI A.TUBKLAO,1
+66,shell,T.THAPKHLO A.THAPKHLO,1
+66,shell,T.NONGPHRA A.WANGSAIPHUN,1
+66,shell,T.NAIMUANG A.MUANG,1
+60,shell,T.NONGKROT A.BANPHOTPHISAI,1
+67,shell,T. SUPSAMOTHOT A.BUENGSAMPHAN,1
+66,shell,T.BAN NA A.WACHIRABARAMI,1
+60,shell,A.PAISALI,1
+67,shell,T.KANJU A.BUENGSAMPHAN,1
+65,shell,A.MUANG,5
+60,shell,A.MUANG,2
+65,shell,T.WANGTHONG A.WANGTHONG,1
+67,shell,T.THARONG  A.WICHIAN BURI,1
+65,shell,T.NAIMUANG A.MUANG,2
+65,shell,A.MUANGPHITSANULOK,2
+60,shell,T.YANGTAN A.KROKPHRA,1
+60,shell,T.YANMATSI A.PHAYUHAKHIRI,1
+67,shell,A.SRITHEP,1
+65,shell,A.WATBOAT,1
+60,shell,T.MUANG HAK A.PHAYUHA KHIRI,1
+16,shell,T.NONGKHAEM  A.KHOKSAMRONG,1
+18,shell,A.MUANG,1
+62,shell,A.MUANG,1
+18,shell,T.BANKLOY A.MUANG,1
+62,shell,A.MUEANG,1
+64,shell,A.MUANG,1
+53,shell,T.PHAYA MAEN A.PHICHAI,1
+17,shell,A.INTRBURI,1
+17,shell,T.INBURI A.INBURI,1
+16,shell,T.DI LANG A.PHATTHANA NIKHOM,1
+16,shell,A.MUANG,2
+61,shell,A.BAN RAI,1
+16,shell,T.THANONYAI A.MUEANG,1
+16,shell,T. BANGKOO.,1
+64,shell,A.SAWANKHALOK,1
+19,shell,T.NA YAO A.PHRA PHUTTHABAT,1
+17,shell,T.BANMO A.PROMBURI,1
+71,shell,A.THONGPHAPHOOM,1
+71,shell,T.TAMAKAM A.MUANG,1
+71,shell,T.BANNUE A.MUANG,1
+71,shell,T.PAKPRAK,1
+71,shell,A.THAMUANG,1
+72,shell,T.AUTHONG A.AUTHONG,1
+71,shell,T.THAMAKA A.THAMAKA,1
+72,shell,A.SAMCHOOK,1
+72,shell,A.MUANG,2
+72,shell,T.TAPEEPLEANG A.MUANG,1
+73,shell,T.WANGTAKU A.MUEANG,1
+73,shell,T.DONTUM A.BANGLEN,1
+14,shell,T.SAM-MUEANG A.LAT-BUA-LUANG,1
+73,shell,T.BANGPHASI A.BANGLEN,1
+73,shell,A.NAKHON CHAISRI,1
+15,shell,T.POSRA A.MUANG,1
+14,shell,A.MAHARAJ,1
+13,shell,T.NAMAI A.LADLUMKAEW,1
+14,shell,T.CHAOPLUK  A.MAHARAT,1
+73,shell,T.SONGKHAN ONG A.SAMPRAN,1
+14,shell,T.MAHARAT A.MAHARAT,1
+73,shell,T.BANGTOEI A.SAMPRAN,1
+90,shell,A.SADAO,1
+90,shell,T.NA THAWI A.NA THAWI,1
+90,shell,T.SABAYOI A.SABAYOI,1
+12,shell,T.BANGRAKPATTANA A.BANGBUATONG,1
+12,shell,T.SOLTHONGHIN A.BANGYAI,1
+12,shell,T.BANGRAK PATTANA A.BANGBUATHONG,1
+12,shell,T.THA IT A.PAK KRET,1
+12,shell,T.TAIT A.PAKKRED,1
+12,shell,T.BANGMUANG A.BANGYAI,1
+12,shell,T.BANGKUWIENG A.BANGKRUAY,1
+12,shell,T.LAHARN A.BANGBUATHONG,1
+12,shell,T.KHLONGPHRAUDOM  A.PAKKRET,1
+12,shell,T. THASAI A.MUANG,1
+10,shell,KW.SALATHAMMASOP KT.THAWEEWATTANA,1
+13,shell,T.BANG KHU WAT A.MUEANG PATHUM THAN,1
+12,shell,T.PAKKRET A.PAKKRET,1
+12,shell,T.BANMAI A.PAKKRET,1
+12,shell,A.PAKKRET,1
+10,shell,KW.BANGPAI KT.BANGKHAE,1
+96,shell,T.PALURU  A.SUNGAIPADI,1
+96,shell,A.MUANG,1
+96,shell,T.RUESO-OK A.RUESO,1
+26,shell,T.KHLONG YAI A.ONGKHARAK,1
+13,shell,A.TANYABURI,1
+13,shell,T.BUENGKHAMPHROI A.LAMLUKKA,1
+13,shell,T.KHLONG SI A.KHLONG LUANG,2
+14,shell,T.CHA-MAEP A.WONGNOI,1
+13,shell,T.LUMLOOKA A.LUMLUKKA,1
+13,shell,T.KHLONGSAM A.KHLONGLUANG,1
+13,shell,T.BUENGKHAMPHROI A.LUMLUKKA,1
+10,shell,KW.KHOKFAET KT.NONGCHOK,1
+19,shell,T.WIHANDAENG A.WIHANDEANG,1
+14,shell,T.LAMSAI A.WANGNOI,2
+10,shell,T.LUMTOYTING A.NONGJOK.,1
+14,shell,T.CHIENGRAKNOI A.BANGPAIN,1
+14,shell,A.WANGNOI,1
+13,shell,A.KLONGLUANG,1
+13,shell,PRACHATIPUD,1
+10,shell,KW.SAENDAEP  KT.MINBURI,1
+25,shell,T.BANSANG A.BANSANG,1
+13,shell,T.PRACHATIPAT A.THANYABURI,1
+14,shell,A.BANGPRA-IN,1
+19,shell,T.HUAIKHAMIN A.NONGKHAE,1
+19,shell,T.HUAI SAI A.NONGKHAE,1
+13,shell,T.BAN KLANG A.MUEANG PATHUM THANI,1
+14,shell,T.SAMBADIT A.UTHAI,1
+10,shell,KW. LAMPLATHIO  KT.LATKRATBANG,1
+13,shell,T.BANKLANG A.MUANG,1
+14,shell,A.BANGPAIN,1
+10,shell,KW. KHLONG SAM PRAWET KT.LAT KRABAN,1
+13,shell,T.BANGKRABUE A.SAMKOK,1
+10,shell,KW.KHLONG SAMPRAWET KT.LATKRABANG,1
+10,shell,KW.THAPYAO KT.LADKRABANG,1
+84,shell,T.KOPHANGAN A.KOPHANGAN,1
+84,shell,T. BOPHUT  A. KOSAMUI,1
+84,shell,T.TALINGNGARM A.SAMUI,1
+84,shell,T.THAUTHAE A.KANCHANADIT,1
+80,shell,T.SICHON A.SICHON,1
+80,shell,A.SICHON,1
+84,shell,A.KANCHANADIT,1
+84,shell,T.THATHONGMAI  A.KANCHANADIT,1
+84,shell,T.THUNG A.CHAIYA,1
+84,shell,T.TALAD A.MUANG,1
+84,shell,T.KLONGPHA A.THA CHANA,1
+84,shell,T.WIANG A.CHAIYA,1
+84,shell,T.MAKHAM TIA A.MUEANG,1
+84,shell,T.BANGSAI A.MUEANG,1
+84,shell,T.MAKHAM TIA A.MUEANG SURAT THANI,1
+84,shell,T.MAKARMTIA A.MUANG,1
+84,shell,A.MUANG,1
+84,shell,T.WAT PRADU A.MUENG,1
+86,shell,T.LAMAE A.LAMAE,1
+86,shell,A.LUNGSUAN,1
+86,shell,T.NAKA A.LANGSUAN,1
+86,shell,T.NAKHA A.LANGSUAN,1
+84,shell,A.PHUNPHIN,1
+80,shell,A.MUEANG,1
+84,shell,T.THARUEA  A.BANNADOEM,1
+80,shell,T.THASALA  A.THASALA,1
+84,shell,T.THARONGCHANG A.PHUNPHIN,1
+84,shell,T.BANGMADUEA A.PHUNPHIN,1
+80,shell,T.THASALA A.THASALA,1
+84,shell,T.SAPTHAVEE A.BAANNADERM,1
+86,shell,T.TAKDAD A.MUANG,1
+86,shell,T.KHUN KRATING A.MUANG,1
+86,shell,T.WANGMAI A.MUEANG,1
+84,shell,T.KHIANSA A.KHIANSA,1
+84,shell,T.KHUAN SI A.BAN NA SAN,1
+86,shell,T.HATPANKRAI A.MUANG,1
+84,shell,T.BANSONG A.WIANGSA,1
+84,shell,T.WIENGSRA A.WIENGSRA,1
+80,shell,A.MUANG,2
+80,shell,T.THAWANG A.MUANG,1
+80,shell,T.PAKNAKHON A.MUEANG,1
+80,shell,T. PHOSADET  A.MUEANG,1
+80,shell,T.PHOSADEJ A.MAUNG NAKORN SI THAMMA,1
+80,shell,T.BANGJAK A.MUANG,1
+84,shell,T.TUNGLAUNG A.WAINGSA,1
+85,shell,T.BANGRIN A.MUEANG,1
+80,shell,T.NAPHUR A.PHRAPHROM,1
+80,shell,T.PAKPANANG,1
+84,shell,T.TONYUAN A.PHANOM,1
+77,shell,A.MUEANG,1
+77,shell,T.PRACHUAP KHIRI KHAN A.MUEANG,1
+77,shell,T.HUAYANG A.TUPSAKAE,1
+77,shell,T.RONTHONG A.BANGSAPARN,1
+80,shell,T.TUNGPHO A.CHULAPORN,1
+80,shell,A.CHAULAPORN,1
+80,shell,T.RONPIBOON A.RONPIBOON,1
+80,shell,T.CHAMAI A.THUNGSONG,1
+80,shell,T.CHAMAI A.TUNGSONG,1
+80,shell,A.THUNGSONG,1
+80,shell,T.NONG HONG A.THUNGSONG,1
+92,shell,T.KHUAN MAO A.RATSADA,1
+80,shell,A.CHIANYAI,1
+80,shell,T.THUNGSONG  A.NABON,1
+80,shell,T.PRIK A.THUNGYAI,1
+92,shell,T.NONGCHANGLAEN A.HUAIYOT,1
+80,shell,A.CHAWANG,1
+93,shell,T.PHANANGTUNG A.KHUANKHANUN,1
+81,shell,T.LAM THAP A.LAM THAP,1
+93,shell,T.PRANGMU A.MUEANG,1
+93,shell,T.KHAO CHIAK A.MUEANG PHATTHALUNG,1
+93,shell,A.MUANG,1
+92,shell,T.BANPHO A.MUANGTRANG,1
+92,shell,T.TABTIANG A.MUANGTRANG,1
+92,shell,T.BANKHUAN A.MUANG,1
+93,shell,T.KUANKANOON A.KAOCHAISON,1
+81,shell,T.KLONGTOMTAI A.KLONG TOM,1
+92,shell,T.THAPHAYA A.PALIEN,1
+81,shell,T.KHLONG YANG A.KO LANTA,1
+81,shell,T.NUAKLONG A.NUAKLONG,1
+81,shell,T.PAKNAM A.MUANGKRABI,1
+81,shell,A.MUANG,1
+81,shell,A.MUANGKRABI,1
+11,shell,T.BANGYAPRAEK A.PRAPADAENG,1
+11,shell,T.SAMRONGTAI A.PRAPADEANG,1
+11,shell,T.SAMRONGNUA A.MUANG.,2
+10,shell,KW.BANGNA KT.BANGNA.,1
+11,shell,T.TAEPHARAK A.MUANG.,1
+11,shell,T.PAKNAM A.MUANG.,1
+10,shell,PRAKANONG,1
+11,shell,T.TAEPARAK A.MUANG,1
+10,shell,KW.PRAKANONGTAI KT.PRAKANONG,1
+10,shell,KW.BANGNA KT.BANGNA,1
+11,shell,T.BANGMUANG A.MUANG.,1
+10,shell,KW.PHRA KHANONG NUEA KT.VADHANA,1
+11,shell,T.PAKNAM A.MAUNG.,1
+10,shell,KW.BANGJAK KT.PRAKANONG,1
+11,shell,T.TAIBARN A.MUANG.,1
+10,shell,KW.ONNUCH KT.SUANLUANG,1
+10,shell,KW.NONGBORN KT.PRAWET,1
+11,shell,T.BANG KAEW A.BANG PHLI,1
+31,shell,T. BANBUA A.MUENAG,1
+31,shell,T. KRASUNG A.MUANG.,1
+31,shell,A.MUEANG,1
+32,shell,T.NAIMUANG A.MUANG,1
+44,shell,T.PALARN A.PAYAKAPOOMAISAI.,1
+44,shell,T.MUNAGTAO A.PAYAKKAPOOMPISAI,1
+32,shell,T.NONG KHWAO A.SIKHORAPHUM,1
+32,shell,T.SANGKHA A.SANGKHA,1
+32,shell,A.RATTANABURI,1
+45,shell,T. KASETWISAI A.KASETWISAI,1
+45,shell,T.NONTAN A.MUEANG,1
+33,shell,T.NONG KHROK A.MUEANG SISAKET,1
+45,shell,T.DONG LAN A.MUANG,1
+82,shell,T.TUMNUAMPHUD A.MUENGPHANGNGA,1
+82,shell,T.THAMNAMPHUT A.MUANG,1
+82,shell,T.MARUI A.THAPPUT,1
+82,shell,T.THAPPUD A.THAPPUD,1
+81,shell,T.AOLUK NUA A.AOLUK,1
+82,shell,T. THAIMUANG A.THAIMUANG,1
+82,shell,T.LAM KAEN A.THAIMUANG,1
+83,shell,T.MAIKAOW A.TALANG,1
+83,shell,T.THEPKRASATTRI A.THALANG,1
+83,shell,T.TEPKASATTREE A.TALANG,1
+83,shell,T.SRISOONTHORN A.TALANG,1
+83,shell,T.KOH KAEW A.MUANGPHUKET,1
+83,shell,T.RUKSADA A.MUEANG,1
+83,shell,T.KATHU A.KATHU,1
+83,shell,T.RAWAI A.MUEANG,1
+83,shell,T.WICHIT A.MUANG,1
+83,shell,T.TALADYAI A.MUENGPHUKET,1
+83,shell,A.MUANGPHUKET,1
+83,shell,T.WICHIT A.MUANGPHUKET,1
+83,shell,T.WICHIT A.MUEANG,1
+83,shell,T.RAWAI A.MUANGPHUKET,1
+50,shell,T.NONGPHUENG  A.SARAPHI,1
+50,shell,A.MUANG,2
+50,shell,T.TONPAO A.SANKAMPHAENG,1
+50,shell,T.WATKAD A.MUANG,1
+50,shell,T.WATKED A.MUANG,1
+50,shell,A.MUEANG,1
+50,shell,T.SANSAINOI A.SANSAI,1
+50,shell,T.SUTHEP A.MUANG,1
+50,shell,T.NONG KWAI A.HANG DONG,1
+50,shell,T.HANGDONG A.HANGDONG,1
+51,shell,T.UMONG A. MUANG,1
+51,shell,T.MAKEUAJAE A.MUANG,1
+50,shell,T.MAESA A.MAERIM,1
+51,shell,T.PAKSAK A.MUEANG,1
+50,shell,T.KHELAKE A.MAETAENG,1
+52,shell,T.HANGCHT A.HANGCHAT,1
+52,shell,A.MUANG,1
+52,shell,T.CHOMPOO  A.MUANG,1
+52,shell,T. CHOMPHU  A.MUEANG,1
+50,shell,T.HANGDONG A.HOD,1
+52,shell,T.PRABATH A.MUANG,1
+52,shell,T.LUANGTAI A.NGAO,1
+56,shell,T.MAETAM A.MUANG,1
+52,shell,T.MAE-PA A.THOEN,1
+52,shell,T.LOMRAED A.THOEN,1
+54,shell,T.TUNGHOONG A.MUANGPRAE,1
+54,shell,T.MAEJUA A.DENCHAI,1
+56,shell,T.KHUAN A.PONG,1
+56,shell,A.CHIANG KHAM,1
+57,shell,A.MUANGCHIANGRAI,1
+64,shell,T.PA NGUI A.SRI SATCHANALAI,1
+53,shell,T.PASAO A.MUANG,1
 NAN,shell,T.KLANG WIANG A.WIANG SA,1
 NAN,shell,T.KLANGVIENG A.VIENGSA,1
 NAN,shell,T.DOOTAI A.MUANGNAN,1
@@ -2032,92 +2030,92 @@ NAN,shell,T.PUA A.PUA,1
 TAK,shell,A.MUANG,1
 TAK,shell,T.NAMRUEM A.MUANG,1
 TAK,shell,A.MAESOD,2
-CHACHOENGSAO,shell,T.PLANGYAO A.PLANGYAO,1
-CHACHOENGSAO,shell,T.PLAENGYAO A.PLAENGYAO,1
-CHACHOENGSAO,shell,T.SAMETNEUA  A.BANGKHLA,1
-CHACHOENGSAO,shell,T.BANG PHAI A.MUEANG CHACHOENGSAO,1
-CHACHOENGSAO,shell,T.BANGTEENPED A.MUANG,1
-CHACHOENGSAO,shell,A.MUANG,1
-CHACHOENGSAO,shell,T.KHAOHINSORN A.PHANOMSARAKAM,1
-CHACHOENGSAO,shell,T.WANGTAKEAN  A.MUANG,1
-PRACHINBURI,shell,T.KHOKTHAI   A.SI MAHOSOT,1
-PHRANAKHONSIAYUTT,shell,T.PHACHI A.PHACHI,1
-SARABURI,shell,T.BANGKAMOD A.BANMOR,1
-SARABURI,shell,T.SUAN DOK MAI A.SAO HAI,1
-PHRANAKHONSIAYUTT,shell,A.PHRA NAKHON SRI AYUTHAYA,1
-SARABURI,shell,T.PAKPHRIAO   A.MUEANG,1
-PHRANAKHONSIAYUTT,shell,T.BANPOM A.PHRANAKHON SRI AYUTHAUYA,1
-SARABURI,shell,T.DAORUENG A.MUEANG SARABURI,1
-PHRANAKHONSIAYUTT,shell,T.PAKARN A.PRANAKORNSRIAYUTTHAYA,1
-SARABURI,shell,T.TALINGCHAN A.MUANGSARABURI,1
-SARABURI,shell,T.TRANKASEM A.PRAPUTTABART,1
-SARABURI,shell,T.NAPHRALAN   A.CHALOEMPHARAKIAT,1
-PATHUMTHANI,shell,T.BANGPHONUEA A.SAMKHOK,1
-SONGKHLA,shell,A.CHANA,2
-SONGKHLA,shell,T.NAMOM A.NAMOM,1
-SONGKHLA,shell,T.HATYAI A.HATYAI,1
-SONGKHLA,shell,A.HAADYAI,5
-SONGKHLA,shell,A.MUANG,2
-SONGKHLA,shell,T. BORYANG A.MUANG,1
-SONGKHLA,shell,T.KHUANLANG  A.HATYAI,1
-SONGKHLA,shell,T.THA CHANG A.BANG KLAM,1
-SONGKHLA,shell,T.TACHANG,1
-SONGKHLA,shell,A.SINGHANAKORN,2
-PATTANI,shell,T.THAKAMCHAM A.NONGJIK,1
-PATTANI,shell,A.NONGJIK,1
-PATTANI,shell,A.MUANG,1
-SATUN,shell,T.THUINGNUI A.KHUANKALONG,1
-YALA,shell,T.YUPO  A.MUEANGYALA,1
-NARATHIWAT,shell,T.LUI BO SAWO A.BA CHO,1
-YALA,shell,A.MUANG,1
-SATUN,shell,T.THAPHAE A.THAPHAE,1
-YALA,shell,T.KRONG PINANG A.KRONG PINANG,1
-YALA,shell,T.BU DI A.MUEANG YALA,1
-PATTANI,shell,T.LANGA A.MAYO,1
-YASOTHON,shell,T.TATTHONG  A.MUEANG,1
-YASOTHON,shell,T.NAM KHAM YAI A.MUEANG YASOTHON,1
-AMNATCHAROEN,shell,T.BUNG A.MUANG,1
-SISAKET,shell,T.PHON KHEWA A.MUEANG SI SA KET,1
-UBONRATCHATHANI,shell,T.CHAERAMAE A.MUEANG,1
-NAKHONPHANOM,shell,T.THAT PHANOM A.THAT PHANOM,1
-UBONRATCHATHANI,shell,T.KHULU A.TRAKANPUEDPHOL,1
-UBONRATCHATHANI,shell,T.NAIMUANG A.MUANG,2
-UBONRATCHATHANI,shell,T.NONEPUENG A.WARINCHAMLAP,1
-UBONRATCHATHANI,shell,T.VARINCHAMRAB A.VARINCHAMRAB,1
-MUKDAHAN,shell,T.MUKDAHAN A.MUANG,1
-SISAKET,shell,T.SAMRONGPLAN A.PRAIBUNG.,1
-SISAKET,shell,T.CHANYAI A.KANTARALUCK.,1
-NAKHONPHANOM,shell,T.NA KAE  A.NA KAE,1
-UBONRATCHATHANI,shell,T.SRIWICHIAN A.NAMYEUN.,1
-CHANTHABURI,shell,T.CHANTHANIMIT A.MUANG,1
-CHANTHABURI,shell,T.WATMAI A.MUANG,1
-CHANTHABURI,shell,T.THACHANG A.MUANG,1
-CHANTHABURI,shell,T.TALARD A.MUANG,1
-CHANTHABURI,shell,T.KLONGNARAI A.MUANG.,1
-CHANTHABURI,shell,T.CHANTHANIMIT,1
-CHANTHABURI,shell,T.THACHANG A.MUEANG,1
-CHANTHABURI,shell,T.TAHCHANG A.MUANG,1
-CHANTHABURI,shell,T.MAKHAM A.MAKHAM,1
-CHANTHABURI,shell,T.WAN YAO A.KHLUNG,1
-CHANTHABURI,shell,T.WANGMAI A.NAYAIARM,1
-RAYONG,shell,T.THUNGKHAIKIN A.KLAENG,1
-RAYONG,shell,T.THANGKWIAN A.KLAENG,1
-TRAT,shell,T.WANGKRAJAE A.MUANG,1
-TRAT,shell,T.NHONGSAMED A.MUANG,1
-TRAT,shell,T.MAI ROOD A.KHLONG YAI,1
-SAKAEO,shell,T.KHAOCHAKAN  A.KHAOCHAKAN,1
-SAKAEO,shell,T.ARANYAPRATES A.ARANYAPRATES,1
-SAKAEO,shell,T.BANMAINONGSAI A.ARANYAPRATHET,1
-PRACHINBURI,shell,A.KABINBURI,1
-SAMUTPRAKAN,shell,T.BANGPLEEYAI A.BANGPLEE.,1
-SAMUTPRAKAN,shell,T.BANGPLEEYAI  A.BANGPHLI,1
-SAMUTPRAKAN,shell,T.BANG PHLI YAI A.BANG PHLI,1
-SAMUTPRAKAN,shell,T.BANGKAW A.BANGPLEE,1
-SAMUTPRAKAN,shell,A.BANGPLEE.,1
-BANGKOK,shell,KW.PRAVEJ KT.PRAVEJ,1
-SAMUTPRAKAN,shell,T. RACHATHEWA A.BANGPHLI,1
-BANGKOK,shell,SUANLUANG.,1
-BANGKOK,shell,T.PRAVEJ A.PRAVEJ,1
+24,shell,T.PLANGYAO A.PLANGYAO,1
+24,shell,T.PLAENGYAO A.PLAENGYAO,1
+24,shell,T.SAMETNEUA  A.BANGKHLA,1
+24,shell,T.BANG PHAI A.MUEANG CHACHOENGSAO,1
+24,shell,T.BANGTEENPED A.MUANG,1
+24,shell,A.MUANG,1
+24,shell,T.KHAOHINSORN A.PHANOMSARAKAM,1
+24,shell,T.WANGTAKEAN  A.MUANG,1
+25,shell,T.KHOKTHAI   A.SI MAHOSOT,1
+14,shell,T.PHACHI A.PHACHI,1
+19,shell,T.BANGKAMOD A.BANMOR,1
+19,shell,T.SUAN DOK MAI A.SAO HAI,1
+14,shell,A.PHRA NAKHON SRI AYUTHAYA,1
+19,shell,T.PAKPHRIAO   A.MUEANG,1
+14,shell,T.BANPOM A.PHRANAKHON SRI AYUTHAUYA,1
+19,shell,T.DAORUENG A.MUEANG SARABURI,1
+14,shell,T.PAKARN A.PRANAKORNSRIAYUTTHAYA,1
+19,shell,T.TALINGCHAN A.MUANGSARABURI,1
+19,shell,T.TRANKASEM A.PRAPUTTABART,1
+19,shell,T.NAPHRALAN   A.CHALOEMPHARAKIAT,1
+13,shell,T.BANGPHONUEA A.SAMKHOK,1
+90,shell,A.CHANA,2
+90,shell,T.NAMOM A.NAMOM,1
+90,shell,T.HATYAI A.HATYAI,1
+90,shell,A.HAADYAI,5
+90,shell,A.MUANG,2
+90,shell,T. BORYANG A.MUANG,1
+90,shell,T.KHUANLANG  A.HATYAI,1
+90,shell,T.THA CHANG A.BANG KLAM,1
+90,shell,T.TACHANG,1
+90,shell,A.SINGHANAKORN,2
+94,shell,T.THAKAMCHAM A.NONGJIK,1
+94,shell,A.NONGJIK,1
+94,shell,A.MUANG,1
+91,shell,T.THUINGNUI A.KHUANKALONG,1
+95,shell,T.YUPO  A.MUEANGYALA,1
+96,shell,T.LUI BO SAWO A.BA CHO,1
+95,shell,A.MUANG,1
+91,shell,T.THAPHAE A.THAPHAE,1
+95,shell,T.KRONG PINANG A.KRONG PINANG,1
+95,shell,T.BU DI A.MUEANG YALA,1
+94,shell,T.LANGA A.MAYO,1
+35,shell,T.TATTHONG  A.MUEANG,1
+35,shell,T.NAM KHAM YAI A.MUEANG YASOTHON,1
+37,shell,T.BUNG A.MUANG,1
+33,shell,T.PHON KHEWA A.MUEANG SI SA KET,1
+34,shell,T.CHAERAMAE A.MUEANG,1
+48,shell,T.THAT PHANOM A.THAT PHANOM,1
+34,shell,T.KHULU A.TRAKANPUEDPHOL,1
+34,shell,T.NAIMUANG A.MUANG,2
+34,shell,T.NONEPUENG A.WARINCHAMLAP,1
+34,shell,T.VARINCHAMRAB A.VARINCHAMRAB,1
+49,shell,T.MUKDAHAN A.MUANG,1
+33,shell,T.SAMRONGPLAN A.PRAIBUNG.,1
+33,shell,T.CHANYAI A.KANTARALUCK.,1
+48,shell,T.NA KAE  A.NA KAE,1
+34,shell,T.SRIWICHIAN A.NAMYEUN.,1
+22,shell,T.CHANTHANIMIT A.MUANG,1
+22,shell,T.WATMAI A.MUANG,1
+22,shell,T.THACHANG A.MUANG,1
+22,shell,T.TALARD A.MUANG,1
+22,shell,T.KLONGNARAI A.MUANG.,1
+22,shell,T.CHANTHANIMIT,1
+22,shell,T.THACHANG A.MUEANG,1
+22,shell,T.TAHCHANG A.MUANG,1
+22,shell,T.MAKHAM A.MAKHAM,1
+22,shell,T.WAN YAO A.KHLUNG,1
+22,shell,T.WANGMAI A.NAYAIARM,1
+21,shell,T.THUNGKHAIKIN A.KLAENG,1
+21,shell,T.THANGKWIAN A.KLAENG,1
+23,shell,T.WANGKRAJAE A.MUANG,1
+23,shell,T.NHONGSAMED A.MUANG,1
+23,shell,T.MAI ROOD A.KHLONG YAI,1
+27,shell,T.KHAOCHAKAN  A.KHAOCHAKAN,1
+27,shell,T.ARANYAPRATES A.ARANYAPRATES,1
+27,shell,T.BANMAINONGSAI A.ARANYAPRATHET,1
+25,shell,A.KABINBURI,1
+11,shell,T.BANGPLEEYAI A.BANGPLEE.,1
+11,shell,T.BANGPLEEYAI  A.BANGPHLI,1
+11,shell,T.BANG PHLI YAI A.BANG PHLI,1
+11,shell,T.BANGKAW A.BANGPLEE,1
+11,shell,A.BANGPLEE.,1
+10,shell,KW.PRAVEJ KT.PRAVEJ,1
+11,shell,T. RACHATHEWA A.BANGPHLI,1
+10,shell,SUANLUANG.,1
+10,shell,T.PRAVEJ A.PRAVEJ,1
 UNKNOWN,sixt,Nan,1
 UNKNOWN,sixt,Bangkok,3
 UNKNOWN,sixt,Phuket,2
@@ -2152,1671 +2150,1662 @@ UNKNOWN,visa,CHON BURI,1938
 UNKNOWN,visa,CHUMPHON,191
 UNKNOWN,visa,KRABI,308
 UNKNOWN,visa,SURAT THANI,841
-PHICHIT,visa,PHICHIT,41
-MAEHONGSON,visa,MAE HONG SON,15
+66,visa,PHICHIT,41
+58,visa,MAE HONG SON,15
 UNKNOWN,visa,MAE HONG SON,60
 TAK,visa,TAK,51
 UNKNOWN,visa,TAK,142
-CHIANGMAI,visa,CHIANG MAI,168
+50,visa,CHIANG MAI,168
 UNKNOWN,visa,CHIANG MAI,975
-KANCHANABURI,visa,KANCHANABURI,77
+71,visa,KANCHANABURI,77
 UNKNOWN,visa,PHANGNGA,77
 UNKNOWN,visa,PHANG NGA,39
 UNKNOWN,visa,PHANG-NGA,39
 UNKNOWN,visa,KARNCHANABURI,100
-PHANGNGA,visa,PHANG-NGA,39
-PHANGNGA,visa,THAI MUEANG,2
+82,visa,PHANG-NGA,39
+82,visa,THAI MUEANG,2
 UNKNOWN,visa,KANCHANABURI,205
 UNKNOWN,visa,PHUKET,926
-PHUKET,visa,PHUKET,41
+83,visa,PHUKET,41
 TAK,visa,MAE SOT,1
-PHUKET,visa,MUEANG PHUKET,4
-PHUKET,visa,KATHU,2
-CHIANGMAI,visa,CHOM THONG,1
-PHUKET,visa,THALANG,1
-PHUKET,visa,MUEANG,2
+83,visa,MUEANG PHUKET,4
+83,visa,KATHU,2
+50,visa,CHOM THONG,1
+83,visa,THALANG,1
+83,visa,MUEANG,2
 UNKNOWN,visa,LAMPHUN,192
-RANONG,visa,RANONG,23
-PUKET,visa,PUKET,1
-CHANGWATPUKET,visa,WICHIT,1
-LAMPHUN,visa,LAMPHUN,30
-PHANGNGA,visa,MUEANG,1
-SURATTHANI,visa,SURAT THANI,129
+85,visa,RANONG,23
+83,visa,PUKET,1
+83,visa,WICHIT,1
+51,visa,LAMPHUN,30
+82,visa,MUEANG,1
+84,visa,SURAT THANI,129
 UNKNOWN,visa,RANONG,64
-RANONG,visa,MUEANG,1
+85,visa,MUEANG,1
 UNKNOWN,visa,SONGKHLA,633
-CHIANGMAI,visa,MUEANG CHIANG MAI,3
+50,visa,MUEANG CHIANG MAI,3
 UNKNOWN,visa,CHIANGMAI,5
-CHIANGMAI,visa,MEUANG CHIANG MAI,2
-CHANGWATRANONG,visa,BANG NON,1
-CHIANGMAI,visa,MUEANG,4
-CHIANGMAI,visa,MEAUNG CHIANG MAI,1
-LAMPHUN,visa,MUEANG LAMPHUN,1
-CHIANGMAI,visa,SAN SAI,1
-KRABI,visa,KRABI,49
-CHANGWATLAMPUN,visa,WIANG YONG,1
-CHUMPHON,visa,CHUMPHON,65
-CHIANGMAI,visa,DOISAKET,1
-KRABI,visa,AO LUEK,1
-CHIANGMAI,visa,FANG,1
-LAMPHUN,visa,BAN THI,1
-LAMPANG,visa,LAMPANG,90
+50,visa,MEUANG CHIANG MAI,2
+85,visa,BANG NON,1
+50,visa,MUEANG,4
+50,visa,MEAUNG CHIANG MAI,1
+51,visa,MUEANG LAMPHUN,1
+50,visa,SAN SAI,1
+81,visa,KRABI,49
+51,visa,WIANG YONG,1
+86,visa,CHUMPHON,65
+50,visa,DOISAKET,1
+81,visa,AO LUEK,1
+50,visa,FANG,1
+51,visa,BAN THI,1
+52,visa,LAMPANG,90
 UNKNOWN,visa,LAMPANG,247
 TAK,visa,MUEANG TAK,1
 TAK,visa,WANG CHAO,2
 UNKNOWN,visa,NAKHON SI THAMMARAT,453
-SURATTHANI,visa,BAN TA KHUN,1
-KRABI,visa,MUEANG KRABI,1
+84,visa,BAN TA KHUN,1
+81,visa,MUEANG KRABI,1
 UNKNOWN,visa,BANGKOK,7693
-KAMPHAENGPHET,visa,KAMPHAENG PHET,52
-PHRAE,visa,PHRAE,59
+62,visa,KAMPHAENG PHET,52
+54,visa,PHRAE,59
 UNKNOWN,visa,CHIANG RAI,382
-CHIANGRAI,visa,CHIANG RAI,86
-SUPHANBURI,visa,SUPHAN BURI,67
+57,visa,CHIANG RAI,86
+72,visa,SUPHAN BURI,67
 UNKNOWN,visa,KAMPHAENG,88
 UNKNOWN,visa,KAMPHAENG PHET,99
-CHUMPHON,visa,MUEANG CHUMPHON,1
-CHOMPON,visa,MUEANG CHUMPHON,1
-NAKHONSAWAN,visa,NAKHON SAWAN,94
-CHANGWATCHUMPON,visa,CHUMPON,1
+86,visa,MUEANG CHUMPHON,2
+60,visa,NAKHON SAWAN,94
+86,visa,CHUMPON,1
 UNKNOWN,visa,RATCHABURI,369
-KANCHANABURI,visa,MUEANG,3
-SUKHOTHAI,visa,SUKHOTHAI,76
+71,visa,MUEANG,3
+64,visa,SUKHOTHAI,76
 UNKNOWN,visa,NAKHON SAWAN,311
-RATCHABURI,visa,SUAN PHUENG,1
-RATCHABURI,visa,RATCHABURI,70
+70,visa,SUAN PHUENG,1
+70,visa,RATCHABURI,71
 UNKNOWN,visa,SUKHOTHAI,116
 UNKNOWN,visa,ANG THONG,59
-CHANGWATKAMPANGPET,visa,ANG TONG,1
+52,visa,ANG TONG,1
 UNKNOWN,visa,PHRAE,111
-KAMPHAENGPHET,visa,MUEANG KAMPHAENG PHET,2
-CHANGWATKAMPANGPET,visa,KAMPANG PET,1
-PRACHUAPKHIRIKHAN,visa,PRACHUAP KHIRI KHAN,51
-UTHAITHANI,visa,UTHAI THANI,21
+62,visa,MUEANG KAMPHAENG PHET,2
+52,visa,KAMPANG PET,1
+77,visa,PRACHUAP KHIRI KHAN,51
+61,visa,UTHAI THANI,21
 UNKNOWN,visa,PRACHUAP KHIRI KHAN,358
-UDONTHANI,visa,UDON THANI,124
-SURATTHANI,visa,MUEANG SURAT THANI,4
+41,visa,UDON THANI,124
+84,visa,MUEANG SURAT THANI,4
 UNKNOWN,visa,UTHAI THANI,57
 UNKNOWN,visa,UTHAITHANI,26
-SURATTHANI,visa,MEUANG SURAT THANI,1
+84,visa,MEUANG SURAT THANI,1
 UNKNOWN,visa,SURATTHANI,2
 UNKNOWN,visa,SUPHANBURI,82
-SURATTANI,visa,SURAT TANI,3
+84,visa,SURAT TANI,3
 UNKNOWN,visa,TRANG,205
 UNKNOWN,visa,PHAYAO,127
-NAKHONSITHAMMARAT,visa,NAKHON SI THAMMARAT,132
+80,visa,NAKHON SI THAMMARAT,132
 UNKNOWN,visa,CHIANGRAI,1
-KANCHANABURI,visa,MUEANG KANCHANABURI,1
-UDONTHANI,visa,MUEANG UDON THANI,2
-SURATTHANI,visa,WIANG SA DISTRICT,1
-PRACHUAPKHIRIKHAN,visa,BANG SAPHAN,1
-CHIANGRAI,visa,MAE SAI,1
-PHAYAO,visa,PHAYAO,33
-CHIANGRAI,visa,MEUANG CHIANG RAI,1
-TRANG,visa,TRANG,58
-RATCHABURI,visa,CHOM BUENG,1
-KANCHANABURI,visa,THA MUANG,2
-TRANG,visa,SIKAO,1
-PAYAO,visa,PAYAO,1
+71,visa,MUEANG KANCHANABURI,1
+41,visa,MUEANG UDON THANI,2
+84,visa,WIANG SA DISTRICT,1
+77,visa,BANG SAPHAN,1
+57,visa,MAE SAI,1
+56,visa,PHAYAO,33
+57,visa,MEUANG CHIANG RAI,1
+92,visa,TRANG,58
+70,visa,CHOM BUENG,1
+71,visa,THA MUANG,2
+92,visa,SIKAO,1
+56,visa,PAYAO,1
 UNKNOWN,visa,SUPHAN BURI,157
 UNKNOWN,visa,NONG KHAI,143
 UNKNOWN,visa,PHETCHABURI,250
 UNKNOWN,visa,UBON RATCHATHANI,521
-SUKHOTHAI,visa,SAWANKHALOK,1
+64,visa,SAWANKHALOK,1
 UNKNOWN,visa,PATHUM THANI,1342
-SUKOTAI,visa,SUKOTAI,1
-PHETCHABURI,visa,PHETCHABURI,65
+64,visa,SUKOTAI,1
+76,visa,PHETCHABURI,65
 UNKNOWN,visa,CHAI NAT,64
-RATCHABURI,visa,MUEANG,2
-TRANG,visa,KANTANG,1
-RATCHABURI,visa,BAN PONG,5
-PRACHUAPKHIRIKHAN,visa,THAP SAKAE,1
-RATCHABURI,visa,PHOTHARAM,4
-TRANG,visa,MUEANG,1
-UTTARADIT,visa,UTTARADIT,56
+70,visa,MUEANG,2
+92,visa,KANTANG,1
+70,visa,BAN PONG,5
+77,visa,THAP SAKAE,1
+70,visa,PHOTHARAM,4
+92,visa,MUEANG,1
+53,visa,UTTARADIT,56
 UNKNOWN,visa,CHAINART,22
-CHAINAT,visa,CHAI NAT,29
-PHITSANULOK,visa,PHITSANULOK,88
-RATCHABURI,visa,PAK THO,1
-TRANG,visa,THAP THIANG,1
+18,visa,CHAI NAT,29
+65,visa,PHITSANULOK,88
+70,visa,PAK THO,1
+92,visa,THAP THIANG,1
 UNKNOWN,visa,UTTARADIT,119
-CHANGWATRATCHABURI,visa,RATCHABURI,1
-TRANG,visa,HUAI YOT,1
+92,visa,HUAI YOT,1
 UNKNOWN,visa,NAKHON PATHOM,675
-RATCHABURI,visa,MUEANG RATCHABURI,1
-NAKHONSITHAMMARAT,visa,THUNG SONG,1
-TRANG,visa,YAN TA KHAO,2
-NAKHONSITHAMMARAT,visa,THUNGSONG,3
-SUPHANBURI,visa,U THONG,2
-RATCHABURI,visa,BANGPONG,1
-NAKHONPATHOM,visa,NAKHON PATHOM,67
+70,visa,MUEANG RATCHABURI,1
+80,visa,THUNG SONG,1
+92,visa,YAN TA KHAO,2
+80,visa,THUNGSONG,3
+72,visa,U THONG,2
+70,visa,BANGPONG,1
+73,visa,NAKHON PATHOM,67
 UNKNOWN,visa,PHITSANULOK,334
-NAKHONSAWAN,visa,MUEANG,3
+60,visa,MUEANG,3
 UNKNOWN,visa,SAMUT SONGKHRAM,77
 UNKNOWN,visa,PHRA NAKHONSI AYUTTHAYA,113
 UNKNOWN,visa,PHRA NAKHON SI AYUTTHAYA,457
 UNKNOWN,visa,PHICHIT,125
-SUPHANBURI,visa,SONG PHI NONG,2
-CHAINAT,visa,HUNKHA,1
+72,visa,SONG PHI NONG,2
+18,visa,HUNKHA,1
 UNKNOWN,visa,PHRA NAKHON SI AYUTTAYA,141
 PRA,visa,PRA,1
-SAMUTSONGKHRAM,visa,SAMUT SONGKHRAM,28
-SATUN,visa,SATUN,22
+75,visa,SAMUT SONGKHRAM,28
+91,visa,SATUN,22
 UNKNOWN,visa,SATUN,88
-CHAINAT,visa,HANKHA,1
-SURATTHANI,visa,KO PHA-NGAN,4
-PHETBURI,visa,MUEANG PHETCHABURI,1
-RATCHABURI,visa,DAMNEON SADUAK,1
+18,visa,HANKHA,1
+84,visa,KO PHA-NGAN,4
+76,visa,MUEANG PHETCHABURI,1
+70,visa,DAMNEON SADUAK,1
 UNKNOWN,visa,SURIN,292
-NAKHONPATHOM,visa,MUEANG,4
-NAKHONSITHAMMARAT,visa,LAN SAKA,1
-SAMUTSONGKHRAM,visa,MEAUNG SAMUT SONGKHARM,1
-PHETBURI,visa,MEAUNG PHET BURI,1
-NAKHONPATHOM,visa,KAMPHAENG SAEN,1
-PRACHUAPKHIRIKHAN,visa,HUA HIN,2
-CHANGWATPRACHUAPKIRIKAN,visa,HUA HIN,1
-PHETBURI,visa,CHA-AM,2
+73,visa,MUEANG,4
+80,visa,LAN SAKA,1
+75,visa,MEAUNG SAMUT SONGKHARM,1
+76,visa,MEAUNG PHET BURI,1
+73,visa,KAMPHAENG SAEN,1
+77,visa,HUA HIN,3
+76,visa,CHA-AM,2
 UNKNOWN,visa,SARABURI,460
 UNKNOWN,visa,SAMUTSONGKHRAM,2
 UNKNOWN,visa,NAKHON RATCHASIMA,1078
-PHATTHALUNG,visa,PHATTHALUNG,47
-RATCHABURI,visa,BANG PHAE,1
-NAKONSAWAN,visa,NAKON SAWAN,1
-SUPHANBURI,visa,MUEANG,3
+93,visa,PHATTHALUNG,47
+70,visa,BANG PHAE,1
+60,visa,NAKON SAWAN,1
+72,visa,MUEANG,3
 UNKNOWN,visa,PHATTHALUNG,113
-NAKHONSAWAN,visa,MUEANG NAKHON SAWAN,3
-NAKONPATOM,visa,NAKON PATOM,1
-PITSANULOK,visa,PITSANULOK,3
-NAKORNSAWAN,visa,AMPHUR MUEANG,1
-CHAINAT,visa,MANOROM,1
-SUPHANBURI,visa,SAM CHUK,1
-RATCHABURI,visa,DAMNOEN SADUAK,1
+60,visa,MUEANG NAKHON SAWAN,3
+73,visa,NAKON PATOM,1
+65,visa,PITSANULOK,3
+60,visa,AMPHUR MUEANG,1
+18,visa,MANOROM,1
+72,visa,SAM CHUK,1
+70,visa,DAMNOEN SADUAK,1
 UNKNOWN,visa,NAKHONSAWAN,1
-NAKHONPATHOM,visa,MUEANG NAKHON PATHOM,1
+73,visa,MUEANG NAKHON PATHOM,1
 UNKNOWN,visa,NAKHONPATHOM,3
-NAKHONPATHOM,visa,MUEANG NAKHOM PATHOM,1
-CHAINAT,visa,MUANG CHAI NAT,1
-NAKHONPATHOM,visa,SAM PHRAN,10
-SUPANBURI,visa,SUPAN BURI,1
-NAKONSITAMMARAT,visa,NAKON SI TAMMARAT,1
-CHANGWATNAKONSITAMMARAT,visa,PO SATET,1
-SUPHANBURI,visa,SI PRACHAN,1
-PHITSANULOK,visa,MUEANG,1
-NAKHONSITHAMMARAT,visa,MUEANG NAKHON SI THAMMARAT,4
-SAMUTSAKHON,visa,BAN PHAEO,1
-SAMUTSAKHON,visa,SAMUT SAKHON,31
-SAMUTSAKHON,visa,MUEANG,12
-PHITSANULOK,visa,MEAUNG PHISANULOK,1
-PHITSANULOK,visa,MUEANG PHITSANULOK,2
+73,visa,MUEANG NAKHOM PATHOM,1
+18,visa,MUANG CHAI NAT,1
+73,visa,SAM PHRAN,10
+72,visa,SUPAN BURI,1
+80,visa,NAKON SI TAMMARAT,1
+80,visa,PO SATET,1
+72,visa,SI PRACHAN,1
+65,visa,MUEANG,1
+80,visa,MUEANG NAKHON SI THAMMARAT,4
+74,visa,BAN PHAEO,1
+74,visa,SAMUT SAKHON,31
+74,visa,MUEANG,12
+65,visa,MEAUNG PHISANULOK,1
+65,visa,MUEANG PHITSANULOK,2
 UNKNOWN,visa,7-ELEVEN THANON SAPHAN YAO,1
-NAKHONSITHAMMARAT,visa,MUEANG,2
+80,visa,MUEANG,2
 UNKNOWN,visa,NAKHONSRITHAMMARAT,1
-NAKHONSITHAMMARAT,visa,MEUANG NAKHAN SI THAMMARAT,1
+80,visa,MEUANG NAKHAN SI THAMMARAT,1
 UNKNOWN,visa,PRACHINBURI,180
-NAKHONPATHOM,visa,BANG LEN,1
-ANGTHONG,visa,ANG THONG,16
-SINGBURI,visa,SING BURI,23
+73,visa,BANG LEN,1
+15,visa,ANG THONG,16
+17,visa,SING BURI,23
 UNKNOWN,visa,NAN,90
-SAMUTSAKON,visa,SAMUT SAKON,1
-NAKHONSITHAMMARAT,visa,CHA UAT,1
+74,visa,SAMUT SAKON,1
+80,visa,CHA UAT,1
 UNKNOWN,visa,ANGTHONG,28
-SURATTHANI,visa,KO SAMUI,2
-PHICHIT,visa,MUEANG PHICHIT,1
-PICHIT,visa,PICHIT,1
-NAKHONPATHOM,visa,NAKHON CHAI SI,1
+84,visa,KO SAMUI,2
+66,visa,MUEANG PHICHIT,1
+66,visa,PICHIT,1
+73,visa,NAKHON CHAI SI,1
 UNKNOWN,visa,SING BURI,76
 UNKNOWN,visa,SAMUTSAKHON,2
-SAMUTSAKHON,visa,KRATHUM BAEN,9
-PHRANAKHONSIAYUTTHAYA,visa,LAT BUA LUANG,3
-PHRANAKHONSIAYUTTHAYA,visa,PHRA NAKHON SI AYUTTHAYA,69
+74,visa,KRATHUM BAEN,9
+14,visa,LAT BUA LUANG,3
+14,visa,PHRA NAKHON SI AYUTTHAYA,69
 UNKNOWN,visa,NONTHABURI,1176
-PHRANAKHONSIAYUTTHAYA,visa,BANG SAI,2
-SAMUTSAKHON,visa,MUEANG SAMUT SAKHON,2
-NONTHABURI,visa,NONTHABURI,88
-PHATTHALUNG,visa,MUEANG PHATTHALUNG,1
-BANGKOK,visa,NONG KHAEM,3
-NONTHABURI,visa,SAI NOI,1
-NAKHONPATHOM,visa,PHUTTHAMONTHON,1
-NAKHONPATHOM,visa,PUTTHAMONTON,1
-PHRANAKHONSIAYUTTHAYA,visa,SENA,3
-NAKHONPATHOM,visa,SAMPRAN,2
-BANGKOK,visa,BANGKOK,440
-NONTHABURI,visa,BANGBUATHONG,2
-BANGKOK,visa,NONG KAM,1
-BANGKOK,visa,NONGKHAM,1
-SINGBURI,visa,SINGBURI,2
-SINGBURI,visa,MUEANG SING BURI,1
+14,visa,BANG SAI,2
+74,visa,MUEANG SAMUT SAKHON,2
+12,visa,NONTHABURI,88
+93,visa,MUEANG PHATTHALUNG,1
+10,visa,NONG KHAEM,3
+12,visa,SAI NOI,1
+73,visa,PHUTTHAMONTHON,1
+73,visa,PUTTHAMONTON,1
+14,visa,SENA,3
+73,visa,SAMPRAN,2
+10,visa,BANGKOK,440
+12,visa,BANGBUATHONG,2
+10,visa,NONG KAM,1
+10,visa,NONGKHAM,1
+17,visa,SINGBURI,2
+17,visa,MUEANG SING BURI,1
 UNKNOWN,visa,LOPBURI,126
 UNKNOWN,visa,SINGBURI,1
 NAN,visa,NAN,53
-CHONBURI,visa,CHON BURI,128
-PATHUMTHANI,visa,PATHUM THANI,78
+20,visa,CHON BURI,128
+13,visa,PATHUM THANI,78
 UNKNOWN,visa,LOP BURI,186
-BANGKOK,visa,BANG BON,5
-BANGKOK,visa,BANG KHAE,7
-NONTHABURI,visa,BANG BUA THONG,7
-NONTHABURI,visa,BANG YAI,5
-NAKHONSITHAMMARAT,visa,PAK PHANANG,1
-NONTHABURI,visa,BANG KRUAI,4
-LOPBURI,visa,LOP BURI,46
-BANGKOK,visa,BANG KHUN THIAN,1
-ANGTHONG,visa,MUEANG ANG THONG,1
-SAMUTPRAKARN,visa,SAMUT PRAKARN,60
-ANGTHONG,visa,MEAUNG ANGTHONG,1
+10,visa,BANG BON,5
+10,visa,BANG KHAE,7
+12,visa,BANG BUA THONG,7
+12,visa,BANG YAI,5
+80,visa,PAK PHANANG,1
+12,visa,BANG KRUAI,4
+16,visa,LOP BURI,46
+10,visa,BANG KHUN THIAN,1
+15,visa,MUEANG ANG THONG,1
+11,visa,SAMUT PRAKARN,60
+15,visa,MEAUNG ANGTHONG,1
 UNKNOWN,visa,AYUTTHAYA,14
-BANGKOK,visa,BANG KUN TIAN,2
-NONTHABURI,visa,PAK KRET,8
-BANGKOK,visa,PHASI CHAROEN,2
-NONTHABURI,visa,BANGKRUY,1
-BANGKOK,visa,CHOM THONG,1
-SONGKHLA,visa,SONGKHLA,144
-BANGKOK,visa,BANGKOK-NOI,1
-BANGKOK,visa,BANG PHLAT,2
+10,visa,BANG KUN TIAN,2
+12,visa,PAK KRET,9
+10,visa,PHASI CHAROEN,2
+12,visa,BANGKRUY,1
+10,visa,CHOM THONG,1
+90,visa,SONGKHLA,144
+10,visa,BANGKOK-NOI,1
+10,visa,BANG PHLAT,2
 UNKNOWN,visa,SAMUTPRAKAN,484
 UNKNOWN,visa,SAMUT PRAKAN,1223
-BANGKOK,visa,BANGKOK NOI,3
-NONTABURI,visa,NONTABURI,6
-BANGKOK,visa,THON BURI,1
-NONTHABURI,visa,MUEANG,5
-BANGKOK,visa,THONBURI,1
+10,visa,BANGKOK NOI,3
+12,visa,NONTABURI,6
+10,visa,THON BURI,1
+12,visa,MUEANG,5
+10,visa,THONBURI,1
 UNKNOWN,visa,SA KAEO,139
 UNKNOWN,visa,NAN ,1
-BANGKOK,visa,TON BURI,1
-BANGKOK,visa,BANGPLAD,1
-SAKONNAKHON,visa,SAKON NAKHON,61
-BANGKOK,visa,RAT BURANA,5
-BANGKOK,visa,KHLONG SAN,4
-BANGKOK,visa,PHRA NAKHON,4
-NONTHABURI,visa,MEUANG NONTHABURI,2
+10,visa,TON BURI,1
+10,visa,BANGPLAD,1
+47,visa,SAKON NAKHON,61
+10,visa,RAT BURANA,5
+10,visa,KHLONG SAN,4
+10,visa,PHRA NAKHON,4
+12,visa,MEUANG NONTHABURI,2
 UNKNOWN,visa,BUDDY LODGE HOTEL,1
-BANGKOK,visa,TUNG KRU,1
+10,visa,TUNG KRU,1
 UNKNOWN,visa,7-ELEVEN SAMSEN 2 POINT 2,1
-BANGKOK,visa,KLONGSAN,1
-BANGKOK,visa,PHRANAKHON,1
+10,visa,KLONGSAN,1
+10,visa,PHRANAKHON,1
 NAN,visa,MUEANG NAN,1
-BANGKOK,visa,SAMPHANTHAWONG,3
-PHRANAKHONSIAYUTTHAYA,visa,BANG PAHAN,3
-SAMUTPRAKAN,visa,PHRA SAMUT CHEDI,2
-BANGKOK,visa,THUNG KHRU,4
-PATUMTANI,visa,PATUM TANI,1
-BANGKOK,visa,POM PRAP SATTRU PHAI,2
-BANGKOK,visa,POMPRAB SATTRU PAI,1
-BANGKOK,visa,SATHON,3
-BANGKOK,visa,THUNGKRU,1
+10,visa,SAMPHANTHAWONG,3
+14,visa,BANG PAHAN,3
+11,visa,PHRA SAMUT CHEDI,2
+10,visa,THUNG KHRU,4
+94,visa,PATUM TANI,1
+10,visa,POM PRAP SATTRU PHAI,2
+10,visa,POMPRAB SATTRU PAI,1
+10,visa,SATHON,3
+10,visa,THUNGKRU,1
 UNKNOWN,visa,SAKON NAKHON,241
-BANGKOK,visa,BANGSUE,3
-BANGKOK,visa,BANGRAK,1
-PATHUMTHANI,visa,MUEANG PATHUM THANI,1
-BANGKOK,visa,PATHUM WAN,8
-CHANGWATPATUMTANI,visa,PATUM TANI,2
-BANGKOK,visa,BANG SUE,3
-PRANAKONSIAYUTTAYA,visa,PRA NAKON SI AYUTTAYA,2
-BANGKOK,visa,DUSIT,1
-PATHUMTHANI,visa,MUENG PATHUM THANI,1
-BANGKOK,visa,BANG RAK,8
-BANGKOK,visa,RATCHATHEWI,3
-SAMUTPRAKAN,visa,PHRA PRADAENG,12
-BANGKOK,visa,PATUMWAN,2
-NONTHABURI,visa,PAKKRED,1
-BANGKOK,visa,PHAYA THAI,9
-SURIN,visa,SURIN,79
-NONTHABURI,visa,MUANG NONTHABURI,1
-NONTHABURI,visa,"MUEANG NONTHABURI,",1
-BANGKOK,visa,YAN NAWA,5
-BANGKOK,visa,YANNAWA,1
-NONTABURI,visa,PAK KRET,1
-BANGKOK,visa,LAK SI,2
-BANGKOK,visa,CHATUCHAK,12
-BANGKOK,visa,KHLONG TOEI,9
-BANGKOK,visa,LAKSI,1
-NAKHONSAWAN,visa,PHAISALI,1
-BANGKOK,visa,DIN DAENG,10
-BANGKOK,visa,DINDANG,3
-BANGKOK,visa,VADHANA,8
-BANGKOK,visa,KLONG TOEI,2
-BANGKOK,visa,RATCHATHAEWI,1
+10,visa,BANGSUE,3
+10,visa,BANGRAK,1
+13,visa,MUEANG PATHUM THANI,1
+10,visa,PATHUM WAN,8
+18,visa,PATUM TANI,2
+10,visa,BANG SUE,3
+14,visa,PRA NAKON SI AYUTTAYA,2
+10,visa,DUSIT,1
+13,visa,MUENG PATHUM THANI,1
+10,visa,BANG RAK,8
+10,visa,RATCHATHEWI,3
+11,visa,PHRA PRADAENG,12
+10,visa,PATUMWAN,2
+12,visa,PAKKRED,1
+10,visa,PHAYA THAI,9
+32,visa,SURIN,79
+12,visa,MUANG NONTHABURI,1
+12,visa,"MUEANG NONTHABURI,",1
+10,visa,YAN NAWA,5
+10,visa,YANNAWA,1
+10,visa,LAK SI,2
+10,visa,CHATUCHAK,12
+10,visa,KHLONG TOEI,9
+10,visa,LAKSI,1
+60,visa,PHAISALI,1
+10,visa,DIN DAENG,10
+10,visa,DINDANG,3
+10,visa,VADHANA,8
+10,visa,KLONG TOEI,2
+10,visa,RATCHATHAEWI,1
 UNKNOWN,visa,PHRANAKHON SRI AYUTTHAYA,1
-BANGKOK,visa,HUAI KHWANG,5
-SAMUTPRAKAN,visa,MUEANG,27
+10,visa,HUAI KHWANG,5
+11,visa,MUEANG,27
 UNKNOWN,visa,CHONBURI,555
-BANGKOK,visa,HUAYKWANG,1
-PHRANAKHONSIAYUTTHAYA,visa,MUEANG PHRA NAKHON SI AYUTTHAYA,1
-BANGKOK,visa,BANG KEN,1
-BANGKOK,visa,DONMEAUNG,1
-PATHUMTHANI,visa,KHLONG LUANG,10
-BANGKOK,visa,LAT PHRAO,2
-SAMUTPRAKAN,visa,PHRAPRADANG,1
-BANGKOK,visa,WANG THONGLANG,6
-BANGKOK,visa,DON MUEANG,1
-BANGKOK,visa,PHRA KHANONG,4
-PHETCHABUN,visa,PHETCHABUN,71
+10,visa,HUAYKWANG,1
+14,visa,MUEANG PHRA NAKHON SI AYUTTHAYA,1
+10,visa,BANG KEN,1
+10,visa,DONMEAUNG,1
+13,visa,KHLONG LUANG,10
+10,visa,LAT PHRAO,2
+11,visa,PHRAPRADANG,1
+10,visa,WANG THONGLANG,6
+10,visa,DON MUEANG,1
+10,visa,PHRA KHANONG,4
+67,visa,PHETCHABUN,71
 UNKNOWN,visa,PHETCHABUN,214
-SAMUTPRAKAN,visa,SAMUT PRAKAN,13
-SAMUTPRAKAN,visa,MUANG SAMUT PRAKAN,1
-BANGKOK,visa,BANG KAPI,12
-SAMUTPRAKAN,visa,MUEANG SAMUT PRAKAN,4
-SAMUTPRAKAN,visa,SAMUTPRAKAN,2
-CHANGWATSAMUTPRAKAN,visa,SAMUT PRAKAN,2
+11,visa,SAMUT PRAKAN,15
+11,visa,MUANG SAMUT PRAKAN,1
+10,visa,BANG KAPI,12
+11,visa,MUEANG SAMUT PRAKAN,4
+11,visa,SAMUTPRAKAN,2
 UNKNOWN,visa,PATHUMTHANI,5
-BANGKOK,visa,SAI MAI,5
-SONGKHLA,visa,BANG KLAM,1
-BANGKOK,visa,SUAN LUANG,5
-PATHUMTHANI,visa,LAM LUK KA,7
-PATHUMTHANI,visa,LAMLUKKA,1
-PRATHUMTHANI,visa,AMPHUR LUMLUKKA,1
-BANGKOK,visa,BANGNA,1
+10,visa,SAI MAI,5
+90,visa,BANG KLAM,1
+10,visa,SUAN LUANG,5
+13,visa,LAM LUK KA,7
+13,visa,LAMLUKKA,1
+13,visa,AMPHUR LUMLUKKA,1
+10,visa,BANGNA,1
 UNKNOWN,visa,SONG KHLA,42
-BANGKOK,visa,WANG THONG LANG,1
-PHRANAKHONSIAYUTTHAYA,visa,UTHAI,1
-CHANGWATSAMUTPRAKAN,visa,TAI BAN,1
-PHRANAKORNSIAYUTHAYA,visa,BANG PA-IN DISTRICT,1
-BANGKOK,visa,PHRAKANONG,1
-BANGKOK,visa,BANG NA,4
-SAMUTPRAKAN,visa,BANG PHLI,30
-PATUMTANI,visa,KLONG LUANG,1
-BANGKOK,visa,BANG KHEN,3
-BANGKOK,visa,MUEANG,1
-BANGKOK,visa,BANGKAPI,1
-BANGKOK,visa,PRAVES,2
-PATHUMTHANI,visa,THANYABURI,5
-BANGKOK,visa,BUENG KUM,2
-BANGKOK,visa,BUNGKUM,1
-PATHUMTHANI,visa,KLONG LUANG,1
-BANGKOK,visa,PRAWET,3
-BANGKOK,visa,BUNG KUM,1
-BANGKOK,visa,KHAN NA YAO,4
-SONGKHLA,visa,SADAO,2
-BANGKOK,visa,KANNAYOA,1
-BANGKOK,visa,SAMAI,1
-SAMUTPRAKAN,visa,MEUANG SAMUT PRAKHAN,1
-BANGKOK,visa,SAPHAN SUNG,3
-NONGBUA,visa,NONG BUA,1
-BANGKOK,visa,SAPHANSUNG,1
-BANGKOK,visa,KANNAYAO,1
-BANGKOK,visa,KHANNAYAO,1
-SAMUTPRAKAN,visa,PRAWET,1
-SARABURI,visa,SARABURI,51
-BANGKOK,visa,KLONGSAMWA,1
-SONGKHLA,visa,HAT YAI,3
-BANGKOK,visa,KHLONG SAM WA,1
-SONGKHLA,visa,AMPHOE HAT YAI,1
-SONGKLA,visa,HAT YAI,1
-BANGKOK,visa,MIN BURI,5
-SAMUTPRAHAN,visa,AMPHOE BANGPLI,1
+10,visa,WANG THONG LANG,1
+14,visa,UTHAI,1
+11,visa,TAI BAN,1
+14,visa,BANG PA-IN DISTRICT,1
+10,visa,PHRAKANONG,1
+10,visa,BANG NA,4
+11,visa,BANG PHLI,30
+94,visa,KLONG LUANG,1
+10,visa,BANG KHEN,3
+10,visa,MUEANG,1
+10,visa,BANGKAPI,1
+10,visa,PRAVES,2
+13,visa,THANYABURI,5
+10,visa,BUENG KUM,2
+10,visa,BUNGKUM,1
+13,visa,KLONG LUANG,1
+10,visa,PRAWET,3
+10,visa,BUNG KUM,1
+10,visa,KHAN NA YAO,4
+90,visa,SADAO,2
+10,visa,KANNAYOA,1
+10,visa,SAMAI,1
+11,visa,MEUANG SAMUT PRAKHAN,1
+10,visa,SAPHAN SUNG,3
+39,visa,NONG BUA,1
+10,visa,SAPHANSUNG,1
+10,visa,KANNAYAO,1
+10,visa,KHANNAYAO,1
+11,visa,PRAWET,1
+19,visa,SARABURI,51
+10,visa,KLONGSAMWA,1
+90,visa,HAT YAI,4
+10,visa,KHLONG SAM WA,1
+90,visa,AMPHOE HAT YAI,1
+10,visa,MIN BURI,5
+11,visa,AMPHOE BANGPLI,1
 UNKNOWN,visa,SONGKLA,1
-BANGKOK,visa,LAT KRABANG,5
+10,visa,LAT KRABANG,5
 UNKNOWN,visa,BANKGKOK,1
-PATUMTANI,visa,LAM LUK KA,1
-SAMUTPRAKAN,visa,BANG SAO THONG,8
-SAMUTPRAKAN,visa,BANGPLI,1
+94,visa,LAM LUK KA,1
+11,visa,BANG SAO THONG,8
+11,visa,BANGPLI,1
 UNKNOWN,visa,PATTANI,94
-SAMUTPRAKAN,visa,BANG BO,3
-SONGKLA,visa,SONGKLA,1
-SONGKHLA,visa,MEAUNG SONGKHLA,1
-CHANGWATSONGKLA,visa,SONGKLA,1
-SONGKHLA,visa,MUEANG SONGKHLA,1
-SAMUTPRAKAN,visa,BANGBO,1
-BANGKOK,visa,NONG CHOK,3
-NAKHONRATCHASIMA,visa,NAKHON RATCHASIMA,216
+11,visa,BANG BO,3
+90,visa,SONGKLA,2
+90,visa,MEAUNG SONGKHLA,1
+90,visa,MUEANG SONGKHLA,1
+11,visa,BANGBO,1
+10,visa,NONG CHOK,3
+30,visa,NAKHON RATCHASIMA,216
 UNKNOWN,visa,LOEI,151
-SARABURI,visa,MUEANG,1
-SONGKHLA,visa,MUEANG,1
-PATHUMTHANI,visa,NONG SUEA,1
+19,visa,MUEANG,1
+90,visa,MUEANG,1
+13,visa,NONG SUEA,1
 UNKNOWN,visa,CHACHOENGSAO,472
 UNKNOWN,visa,NAKHON NAYOK,126
-CHONBURI,visa,BANG LAMUNG,9
+20,visa,BANG LAMUNG,9
 UNKNOWN,visa,CHA CHOENG SAO,53
-CHONBURI,visa,AMPHOE BANGLAMUNG,2
-NAKHONNAYOK,visa,ONGKHARAK,1
-CHONBURI,visa,SATTAHIP,1
-CHONBURI,visa,MUEANG,4
-CHONBURI,visa,SI RACHA,9
-LOEI,visa,LOEI,49
-SARABURI,visa,KAENG KHOI,1
-NAKHONNAYOK,visa,NAKHON NAYOK,9
-CHONBURI,visa,BANGLAMUNG,1
-CHACHOENGSAO,visa,BANG PAKONG,1
-CHONBURI,visa,SRI RACHA,3
-CHONBURI,visa,MUEANG CHON BURI,5
-CHACHOENGSAO,visa,CHACHOENGSAO,28
-SONGKHLA,visa,CHANA DISTRICT,1
+20,visa,AMPHOE BANGLAMUNG,2
+26,visa,ONGKHARAK,1
+20,visa,SATTAHIP,1
+20,visa,MUEANG,4
+20,visa,SI RACHA,9
+42,visa,LOEI,50
+19,visa,KAENG KHOI,1
+26,visa,NAKHON NAYOK,9
+20,visa,BANGLAMUNG,1
+24,visa,BANG PAKONG,1
+20,visa,SRI RACHA,3
+20,visa,MUEANG CHON BURI,5
+24,visa,CHACHOENGSAO,28
+90,visa,CHANA DISTRICT,1
 UNKNOWN,visa,PHETCHABOON,2
 UNKNOWN,visa,CHANTHABURI,222
-PHETCHABUN,visa,MUEANG PHETCHABUN,1
-CHACHOENGSAO,visa,BAN PHO,1
-RAYONG,visa,MUEANG,3
-CHACHOENGSAO,visa,BANG NAM PRIAO,1
+67,visa,MUEANG PHETCHABUN,1
+24,visa,BAN PHO,1
+21,visa,MUEANG,3
+24,visa,BANG NAM PRIAO,1
 UNKNOWN,visa,RAYONG,931
-CHONBURI,visa,MEAUNG CHON BURI,1
-RAYONG,visa,RAYONG,64
-CHONBURI,visa,BAN BUENG,3
-RAYONG,visa,BAN CHANG,2
-RAYONG,visa,PLUAK DAENG,4
-RAYONG,visa,NIKHOM PHATTHANA,6
-CHONBURI,visa,PHAN THONG,1
-NAKHONNAYOK,visa,MUEANG,1
-CHONBURI,visa,PHANAT NIKHOM,1
-RAYONG,visa,MUEANG RAYONG 21150,1
-RAYONG,visa,PUEKDANG,1
-RAYONG,visa,MEAUNG RAYONG,1
-YALA,visa,YALA,33
-RAYONG,visa,MUEANG RAYONG,1
+20,visa,MEAUNG CHON BURI,1
+21,visa,RAYONG,64
+20,visa,BAN BUENG,3
+21,visa,BAN CHANG,2
+21,visa,PLUAK DAENG,4
+21,visa,NIKHOM PHATTHANA,6
+20,visa,PHAN THONG,1
+26,visa,MUEANG,1
+20,visa,PHANAT NIKHOM,1
+21,visa,MUEANG RAYONG 21150,1
+21,visa,PUEKDANG,1
+21,visa,MEAUNG RAYONG,1
+95,visa,YALA,33
+21,visa,MUEANG RAYONG,1
 UNKNOWN,visa,CHAIYAPHUM,219
 UNKNOWN,visa,YALA,99
-CHAIYAPHUM,visa,CHAIYAPHUM,62
-PRACHINBURI,visa,PRACHIN BURI,23
-NAKHONRATCHASIMA,visa,PAK CHONG,1
-YALA,visa,BETONG,1
-PATTANI,visa,PATTANI,32
-PRACHINBURI,visa,MUEANG PRACHIN BURI,1
-NAKHONRATCHASIMA,visa,PAK CHONG DISTRICT,1
-SARABURI,visa,MUAK LEK,2
-CHONBURI,visa,NONG YAI,1
-CHANGWATLOEI,visa,LOEI,1
-PRACHINBURI,visa,SI MAHA PHOT,2
-PATTANI,visa,MUEANG PATTANI,1
-LOEI,visa,MEAUNG LOEI,1
-RAYONG,visa,WANG CHAN,1
-PRACHINBURI,visa,KABIN BURI,5
+36,visa,CHAIYAPHUM,62
+25,visa,PRACHIN BURI,23
+30,visa,PAK CHONG,1
+95,visa,BETONG,1
+94,visa,PATTANI,32
+25,visa,MUEANG PRACHIN BURI,1
+30,visa,PAK CHONG DISTRICT,1
+19,visa,MUAK LEK,2
+20,visa,NONG YAI,1
+25,visa,SI MAHA PHOT,2
+94,visa,MUEANG PATTANI,1
+42,visa,MEAUNG LOEI,1
+21,visa,WANG CHAN,1
+25,visa,KABIN BURI,5
 UNKNOWN,visa,KHON KAEN,692
-KHONKAEN,visa,KHON KAEN,129
-RAYONG,visa,KLAENG,1
-TRAT,visa,TRAT,24
+40,visa,KHON KAEN,129
+21,visa,KLAENG,1
+23,visa,TRAT,24
 UNKNOWN,visa,NARATHIWAT,109
-NARATHIWAT,visa,NARATHIWAT,45
-NONGBUALAMPHU,visa,NONG BUA LAM PHU,39
-CHANTHABURI,visa,CHANTHABURI,53
+96,visa,NARATHIWAT,45
+39,visa,NONG BUA LAM PHU,39
+22,visa,CHANTHABURI,53
 UNKNOWN,visa,NONGBUA LUMPHOO,9
 UNKNOWN,visa,NONGBUA LAM PHU,20
 UNKNOWN,visa,UDON THANI,368
-NAKHONRATCHASIMA,visa,PHRA THONG KHAM,1
-NONGKHAI,visa,NONG KHAI,44
-CHAIYAPHUM,visa,MUEANG,2
+30,visa,PHRA THONG KHAM,1
+43,visa,NONG KHAI,44
+36,visa,MUEANG,2
 UNKNOWN,visa,NONG BUA LAM PHU,59
-CHAIYAPHUM,visa,MUEANG CHAIYAPHUM,2
+36,visa,MUEANG CHAIYAPHUM,2
 UNKNOWN,visa,UDONTHANI,113
-KHONKAEN,visa,CHUM PHAE,1
-NAKHONRATCHASIMA,visa,NON THAI,1
+40,visa,CHUM PHAE,1
+30,visa,NON THAI,1
 UNKNOWN,visa,NONG BUA LAMPHU,16
-CHANGWATNAKONRATCHASIMA,visa,NAI MUANG,2
-SAKAEO,visa,SA KAEO,21
-NAKHONRATCHASIMA,visa,MUEANG NAKHON RATCHASIMA,3
+30,visa,NAI MUANG,2
+27,visa,SA KAEO,21
+30,visa,MUEANG NAKHON RATCHASIMA,3
 UNKNOWN,visa,NAKHONRATCHASIMA,2
-CHANTHABURI,visa,THA MAI,1
-SAKAEO,visa,MUEANG SA KAEO,3
+22,visa,THA MAI,1
+27,visa,MUEANG SA KAEO,3
 UNKNOWN,visa,SAKAEO,1
 UNKNOWN,visa,SA KAEW,4
-NARATHIWAT,visa,MEAUNG NARATHIWAT,1
-NAKHONRATCHASIMA,visa,MUEANG,1
-CHANTABURI,visa,CHANTABURI,1
-KHONKAEN,visa,PHU WIANG,1
-SAKAEO,visa,WANG SOMBUN,2
-NONGBUALAMPHU,visa,MUEANG NONG BUA LAM PHU,1
-NARATHIWAT,visa,SU-NGAI KOLOK,1
+96,visa,MEAUNG NARATHIWAT,1
+30,visa,MUEANG,1
+22,visa,CHANTABURI,1
+40,visa,PHU WIANG,1
+27,visa,WANG SOMBUN,2
+39,visa,MUEANG NONG BUA LAM PHU,1
+96,visa,SU-NGAI KOLOK,1
 UNKNOWN,visa,TRAT,118
-TRAT,visa,KO CHANG,1
-BURIRAM,visa,BURI RAM,74
+23,visa,KO CHANG,1
+31,visa,BURI RAM,74
 UNKNOWN,visa,BURI RAM,337
 UNKNOWN,visa,BURIRAM,50
-CHANGWATNONGKAI,visa,NONG KAI,1
-NONGKHAI,visa,NONGKHAI,1
-SAKAEO,visa,ARANYAPRATHET,1
-CHANGWATUTONTANI,visa,UTON TANI,1
-UTONTANI,visa,UTON TANI,1
-CHANGWATUTONTANI,visa,NONG BUA,1
-UDONTHANI,visa,MUEANG,2
-NAKHONRATCHASIMA,visa,PRA THAI,1
-KHONKAEN,visa,MUEANG KHON KAEN,2
+43,visa,NONG KAI,1
+43,visa,NONGKHAI,1
+27,visa,ARANYAPRATHET,1
+18,visa,UTON TANI,1
+41,visa,UTON TANI,1
+18,visa,NONG BUA,1
+41,visa,MUEANG,2
+30,visa,PRA THAI,1
+40,visa,MUEANG KHON KAEN,2
 UNKNOWN,visa,KHONKAEN,3
-KHONKAEN,visa,MEAUNG KHON KAEN,1
-KHONKAEN,visa,MUEANG,1
-BURIRAM,visa,NANG RONG,1
-MAHASARAKHAM,visa,MAHA SARAKHAM,49
+40,visa,MEAUNG KHON KAEN,1
+40,visa,MUEANG,1
+31,visa,NANG RONG,1
+44,visa,MAHA SARAKHAM,49
 UNKNOWN,visa,MAHA SARAKHAM,269
-BURIRAM,visa,CHALEOMPHRAKIET,1
+31,visa,CHALEOMPHRAKIET,1
 UNKNOWN,visa,KALASIN,205
 UNKNOWN,visa,BUENG KAN,79
-BUENGKAN,visa,BUENG KAN,26
-KALASIN,visa,KALASIN,75
+38,visa,BUENG KAN,26
+46,visa,KALASIN,75
 UNKNOWN,visa,BEUNGKARN,6
-BURIRAM,visa,MUEANG BURI RAM,1
-MAHASARAKAM,visa,MAHA SARAKAM,1
-MAHASARAKHAM,visa,MUEANG MAHA SARAKHAM,1
+31,visa,MUEANG BURI RAM,1
+44,visa,MAHA SARAKAM,1
+44,visa,MUEANG MAHA SARAKHAM,1
 UNKNOWN,visa,ROI ET,268
-SAKONNAKHON,visa,SAWANG DAEN DIN,1
-ROIET,visa,ROI ET,78
-BUENGKAN,visa,BUENG KAN MUEANG,1
-SURIN,visa,MUEANG SURIN,1
-SURIN,visa,MUEANG DISTRICT,1
-ROIET,visa,MUEANG ROI ET,2
+47,visa,SAWANG DAEN DIN,1
+45,visa,ROI ET,78
+38,visa,BUENG KAN MUEANG,1
+32,visa,MUEANG SURIN,1
+32,visa,MUEANG DISTRICT,1
+45,visa,MUEANG ROI ET,2
 UNKNOWN,visa,ROIET,1
-NAKHONPHANOM,visa,NAKHON PHANOM,74
+48,visa,NAKHON PHANOM,74
 UNKNOWN,visa,NAKHON PHANOM,144
 UNKNOWN,visa,SAKONNAKHON,2
-YASOTHON,visa,YASOTHON,43
-SISAKET,visa,SI SA KET,62
+35,visa,YASOTHON,43
+33,visa,SI SA KET,62
 UNKNOWN,visa,YOSOTHON,1
 UNKNOWN,visa,SISAKET,97
 UNKNOWN,visa,SI SA KET,173
 UNKNOWN,visa,YASOTHON,131
-YASOTHON,visa,MUEANG YASOTHON,1
-MUKDAHAN,visa,MUKDAHAN,33
+35,visa,MUEANG YASOTHON,1
+49,visa,MUKDAHAN,33
 UNKNOWN,visa,MUKDAHAN,86
-SISAKET,visa,MUEANG,1
-SISAKET,visa,SISAKET,2
+33,visa,MUEANG,1
+33,visa,SISAKET,2
 UNKNOWN,visa,AMNAT CHAROEN,78
-UBONRATCHATHANI,visa,UBON RATCHATHANI,138
-AMNATCHAROEN,visa,AMNAT CHAROEN,20
+34,visa,UBON RATCHATHANI,138
+37,visa,AMNAT CHAROEN,20
 UNKNOWN,visa,UMNAD CHAREUN,2
-AMNATCHAROEN,visa,MUEANG AMNAT CHAROEN,1
+37,visa,MUEANG AMNAT CHAROEN,1
 UNKNOWN,visa,NAKHONPHANOM,1
-UBONRATCHATHANI,visa,MUEANG,1
-CHANGWATUBONRATCHATANI,visa,UBON RATCHATANI,1
-UBONRATCHATANI,visa,UBON RATCHATANI,2
-UBONRATCHATHANI,visa,MUEANG UBON RATCHATHANI,2
-UBONRATCHATHANI,visa,WARIN CHAMRAP,1
-UBONRATCHATHANI,visa,DET UDOM,1
-CHOMTHONG,western_union,Bangkhunthian,1
-PHRANAKHONSIAYUTTHAYA,western_union,Phra Nakhon Si Ayutthaya,28
+34,visa,MUEANG,1
+34,visa,UBON RATCHATANI,3
+34,visa,MUEANG UBON RATCHATHANI,2
+34,visa,WARIN CHAMRAP,1
+34,visa,DET UDOM,1
+86,western_union,Bangkhunthian,1
+14,western_union,Phra Nakhon Si Ayutthaya,28
 NAN,western_union,Mueang,13
-BURIRAM,western_union,Mueang,21
-PRACHUAPKHIRIKHAN,western_union,Hua Hin,27
-PATHUMTHANI,western_union,Thanyaburi,35
-PHRANAKHONSIAYUTTHAYA,western_union,Bang Pa In,12
-PATHUMTHANI,western_union,Lam Luk Ka,27
-NONTHABURI,western_union,Pak Kret,31
-PHRANAKHONSIAYUTTHAYA,western_union,Nakhon Luang,3
-THALANG,western_union,Maikhao,1
-PHANGNGA,western_union,Thai Mueang,4
-TAKUAPA,western_union,Khuekkhak,2
-PHUKET,western_union,Phuket,282
-PHANGNGA,western_union,Phang Nga,38
-PHUKET,western_union,Kathu,61
-KRABI,western_union,Nuea Khlong,5
-KRABI,western_union,Krabi,84
-SURATTHANI,western_union,Ban Ta Khun,4
-PHETCHABURI,western_union,Phetchaburi,41
-SURATTHANI,western_union,Phrasaeng,5
-RANONG,western_union,Mueang,10
-KRABI,western_union,Mueang,31
-RANONG,western_union,Kapoe,2
-KANCHANABURI,western_union,Thong Phaphum,1
-KANCHANABURI,western_union,Thong Pha Phum,3
-CHIANGMAI,western_union,Chom Thong,6
-CHIANGMAI,western_union,Samoeng,3
-CHIANGMAI,western_union,Wiang Haeng,1
-CHIANGMAI,western_union,Wieng Hang,1
-CHIANGMAI,western_union,Hot,5
+31,western_union,Mueang,21
+77,western_union,Hua Hin,27
+13,western_union,Thanyaburi,35
+14,western_union,Bang Pa In,12
+13,western_union,Lam Luk Ka,27
+12,western_union,Pak Kret,31
+14,western_union,Nakhon Luang,3
+93,western_union,Maikhao,1
+82,western_union,Thai Mueang,4
+63,western_union,Khuekkhak,2
+83,western_union,Phuket,282
+82,western_union,Phang Nga,38
+83,western_union,Kathu,61
+81,western_union,Nuea Khlong,5
+81,western_union,Krabi,84
+84,western_union,Ban Ta Khun,4
+76,western_union,Phetchaburi,41
+84,western_union,Phrasaeng,5
+85,western_union,Mueang,10
+81,western_union,Mueang,31
+85,western_union,Kapoe,2
+71,western_union,Thong Phaphum,1
+71,western_union,Thong Pha Phum,3
+50,western_union,Chom Thong,6
+50,western_union,Samoeng,3
+50,western_union,Wiang Haeng,1
+50,western_union,Wieng Hang,1
+50,western_union,Hot,5
 TAK,western_union,Tha Song Yang,2
-CHIANGMAI,western_union,Omkoi,2
-CHIANGMAI,western_union,Chiang Mai,8
-MAEHONGSON,western_union,Pai,5
-MAEHONGSON,western_union,Mae Hong Son,10
-MAEHONGSON,western_union,Pangmapha,2
-CHIANGMAI,western_union,Mae Chaem,1
-MAEHONGSON,western_union,Sop Moei,1
-MAEHONGSON,western_union,Mae La Noi,2
-MAEHONGSON,western_union,Mae Sariang,2
-MAEHONGSON,western_union,Mueang,6
-MAEHONGSON,western_union,Khun Yuam,4
-KRABI,western_union,Plai Phraya,2
-SAMUTPRAKAN,western_union,Samut Prakan,292
-SURATTHANI,western_union,Phanom,1
-CHONBURI,western_union,Chon Buri,519
-SURATTHANI,western_union,Surat Thani,317
-NONTHABURI,western_union,Nonthaburi,141
-CHUMPHON,western_union,Chumphon,16
-KRABI,western_union,Ao Luek,5
-PHANGNGA,western_union,Ko Yao,4
-PHANGNGA,western_union,Khura Buri,4
-PHANGNGA,western_union,Thap Put,3
-PHANGNGA,western_union,Mueang,6
-PHANGNGA,western_union,Takua Pa,11
-PHANGNGA,western_union,Takua Thung,6
-PHANGNGA,western_union,Kapong,2
-PHUKET,western_union,Mueang,79
-NAKHONRATCHASIMA,western_union,Nakhon Ratchasima,141
-YALA,western_union,Yaha,3
-PHUKET,western_union,Mueang Phuket,1
-RATCHABURI,western_union,Ratchaburi,26
-BANGKOK,western_union,Bangkok,1307
-PHUKET,western_union,Thalang,32
-PHUKET,western_union,Muang,1
-PHUKET,western_union,A. Muangphuket,1
-MUEANGPHUKET,western_union,Rawai,1
-PHUKET,western_union,Mueangphuket,1
-MUEANGPHUKET,western_union,Ratsada,1
-TRAT,western_union,Trat,14
-PHUKET,western_union,Ka Too,1
-CHIANGRAI,western_union,Chiang Rai,33
-RAYONG,western_union,Rayong,167
-PHUKET,western_union,Tha Lang,2
-YALA,western_union,Yala,4
-YALA,western_union,Betong,7
-PHETCHABUN,western_union,Nong Phai,8
-PHETCHABUN,western_union,Phetchabun,8
-PHETCHABUN,western_union,Mueang,22
-PATHUMTHANI,western_union,Pathum Thani,165
-BANGKOK,western_union,Sai Mai,13
-BANGKOK,western_union,Lak Si,32
-SUANLUANG,western_union,Phatthanakan,1
-RATCHABURI,western_union,Bang Phae,2
-BANGKOK,western_union,Don Mueang,22
-NONTHABURI,western_union,Mueang,47
-PRACHINBURI,western_union,Kabinburi,1
-PATHUMWAN,western_union,Rongmueang,1
-BANGKOK,western_union,Din Daeng,51
+50,western_union,Omkoi,2
+50,western_union,Chiang Mai,8
+58,western_union,Pai,5
+58,western_union,Mae Hong Son,10
+58,western_union,Pangmapha,2
+50,western_union,Mae Chaem,1
+58,western_union,Sop Moei,1
+58,western_union,Mae La Noi,2
+58,western_union,Mae Sariang,2
+58,western_union,Mueang,6
+58,western_union,Khun Yuam,4
+81,western_union,Plai Phraya,2
+11,western_union,Samut Prakan,292
+84,western_union,Phanom,1
+20,western_union,Chon Buri,519
+84,western_union,Surat Thani,317
+12,western_union,Nonthaburi,141
+86,western_union,Chumphon,16
+81,western_union,Ao Luek,5
+82,western_union,Ko Yao,4
+82,western_union,Khura Buri,4
+82,western_union,Thap Put,3
+82,western_union,Mueang,6
+82,western_union,Takua Pa,11
+82,western_union,Takua Thung,6
+82,western_union,Kapong,2
+83,western_union,Mueang,79
+30,western_union,Nakhon Ratchasima,141
+95,western_union,Yaha,3
+83,western_union,Mueang Phuket,1
+70,western_union,Ratchaburi,26
+10,western_union,Bangkok,1307
+83,western_union,Thalang,32
+83,western_union,Muang,1
+83,western_union,A. Muangphuket,1
+83,western_union,Rawai,1
+83,western_union,Mueangphuket,1
+83,western_union,Ratsada,1
+23,western_union,Trat,14
+83,western_union,Ka Too,1
+57,western_union,Chiang Rai,33
+21,western_union,Rayong,167
+83,western_union,Tha Lang,2
+95,western_union,Yala,4
+95,western_union,Betong,7
+67,western_union,Nong Phai,8
+67,western_union,Phetchabun,8
+67,western_union,Mueang,22
+13,western_union,Pathum Thani,165
+10,western_union,Sai Mai,13
+10,western_union,Lak Si,32
+55,western_union,Phatthanakan,1
+70,western_union,Bang Phae,2
+10,western_union,Don Mueang,22
+12,western_union,Mueang,47
+25,western_union,Kabinburi,1
+13,western_union,Rongmueang,1
+10,western_union,Din Daeng,51
 NAN,western_union,Wieng Sa,1
-BANGKOK,western_union,Huai Khwang,45
-BANGKOK,western_union,Phaya Thai,30
-BANGKOK,western_union,Bang Phlat,24
+10,western_union,Huai Khwang,45
+10,western_union,Phaya Thai,30
+10,western_union,Bang Phlat,24
 NAN,western_union,Wiang Sa,4
-NONTHABURI,western_union,Bang Kruai,18
-BANGKOK,western_union,Bang Kapi,53
-CHONBURI,western_union,Bang Lamung,81
-YASOTHON,western_union,Loeng Nok Tha,1
-SISAKET,western_union,Mueang,14
-MUKDAHAN,western_union,Mueang,10
-SISAKET,western_union,Rasi Salai,5
-SURIN,western_union,Samrong Thap,2
-SISAKET,western_union,Pho Si Suwan,1
-AMNATCHAROEN,western_union,Mueang,7
-AMNATCHAROEN,western_union,Umnad Chareun,2
-SURIN,western_union,Si Narong,2
-SURIN,western_union,Sangkha,4
-AMNATCHAROEN,western_union,Hua Taphan,2
-SISAKET,western_union,Huai Thap Than,2
-SISAKET,western_union,Uthumphon Phisai,4
-YASOTHON,western_union,Kho Wang,2
-SISAKET,western_union,Prang Ku,2
-UBONRATCHATHANI,western_union,Khueang Nai,6
-AMNATCHAROEN,western_union,Lue Amnat,2
-AMNATCHAROEN,western_union,Pathum Ratchawongsa,4
-UBONRATCHATHANI,western_union,Khemarat,3
-SURIN,western_union,Buachet,2
-SISAKET,western_union,Yang Chum Noi,3
-SISAKET,western_union,Si Sa Ket,11
-SISAKET,western_union,Wang Hin,2
-AMNATCHAROEN,western_union,Phana,2
-UBONRATCHATHANI,western_union,Ubon Ratchathani,19
-UBONRATCHATHANI,western_union,Kut Khaopun,2
-UBONRATCHATHANI,western_union,Muang Sam Sip,3
-SISAKET,western_union,Khukhan,6
-UBONRATCHATHANI,western_union,Mueang,27
-UBONRATCHATHANI,western_union,Pho Sai,2
-SISAKET,western_union,Phayu,2
-UBONRATCHATHANI,western_union,Trakan Phuet Phon,6
-SISAKET,western_union,Kanthararom,5
-SISAKET,western_union,Phrai Bueng,2
-SISAKET,western_union,Nam Kliang,1
-UBONRATCHATHANI,western_union,Warin Chamrap,15
-SISAKET,western_union,Si Rattana,2
-SAMUTSAKHON,western_union,Samut Sakhon,170
-SISAKET,western_union,Khun Han,4
-SISAKET,western_union,Non Khun,2
-UBONRATCHATHANI,western_union,Samrong,1
-UBONRATCHATHANI,western_union,Na Chaluai,1
-UBONRATCHATHANI,western_union,Si Mueang Mai,2
-SISAKET,western_union,Kantharalak,8
-UBONRATCHATHANI,western_union,Tan Sum,2
-UBONRATCHATHANI,western_union,Phibun Mangsahan,6
-UBONRATCHATHANI,western_union,Khong Chiam,3
-UBONRATCHATHANI,western_union,Det Udom,9
-UBONRATCHATHANI,western_union,Sirindhorn,3
-UBONRATCHATHANI,western_union,Nam Khun,1
-UBONRATCHATHANI,western_union,Nam Yuen,3
-UBONRATCHATHANI,western_union,Buntharik,4
-SAKONNAKHON,western_union,Khok Si Suphan,2
-SAKONNAKHON,western_union,Akat Amnuai,4
-MUKDAHAN,western_union,Mukdahan,7
-SAKONNAKHON,western_union,Sakon Nakhon,16
-SAKONNAKHON,western_union,Mueang,22
-BUENGKAN,western_union,Seka,4
-BUENGKAN,western_union,Beungkarn,4
-MUKDAHAN,western_union,Dong Luang,2
-NAKHONPHANOM,western_union,Na Wa,2
-NAKHONPHANOM,western_union,Na Kae,4
-SAKONNAKHON,western_union,Phon Na Kaeo,1
-MUKDAHAN,western_union,Wan Yai,1
-NAKHONPHANOM,western_union,Na Thom,1
-SAKONNAKHON,western_union,Kusuman,2
-BUENGKAN,western_union,Bueng Khong Long,2
-BUENGKAN,western_union,Bung Khla,1
-NAKHONPHANOM,western_union,That Phanom,5
-NAKHONPHANOM,western_union,Pla Pak,2
-NAKHONPHANOM,western_union,Si Songkhram,4
-MUEANGNAKHONPHANOM,western_union,Naimueang,1
-NAKHONPHANOM,western_union,Ban Phaeng,3
-NAKHONPHANOM,western_union,Renu Nakhon,4
-NAKHONPHANOM,western_union,Phon Sawan,2
-NAKHONPHANOM,western_union,Nakhon Phanom,2
-NAKHONPHANOM,western_union,Tha Uthen,2
-NAKHONPHANOM,western_union,Mueang,11
-PHAYAO,western_union,Pong,5
-SIRACHA,western_union,Bowin,2
-PHAYAO,western_union,Mueang,15
-RAYONG,western_union,Pluak Daeng,12
+12,western_union,Bang Kruai,18
+10,western_union,Bang Kapi,53
+20,western_union,Bang Lamung,81
+35,western_union,Loeng Nok Tha,1
+33,western_union,Mueang,14
+49,western_union,Mueang,10
+33,western_union,Rasi Salai,5
+32,western_union,Samrong Thap,2
+33,western_union,Pho Si Suwan,1
+37,western_union,Mueang,7
+37,western_union,Umnad Chareun,2
+32,western_union,Si Narong,2
+32,western_union,Sangkha,4
+37,western_union,Hua Taphan,2
+33,western_union,Huai Thap Than,2
+33,western_union,Uthumphon Phisai,4
+35,western_union,Kho Wang,2
+33,western_union,Prang Ku,2
+34,western_union,Khueang Nai,6
+37,western_union,Lue Amnat,2
+37,western_union,Pathum Ratchawongsa,4
+34,western_union,Khemarat,3
+32,western_union,Buachet,2
+33,western_union,Yang Chum Noi,3
+33,western_union,Si Sa Ket,11
+33,western_union,Wang Hin,2
+37,western_union,Phana,2
+34,western_union,Ubon Ratchathani,19
+34,western_union,Kut Khaopun,2
+34,western_union,Muang Sam Sip,3
+33,western_union,Khukhan,6
+34,western_union,Mueang,27
+34,western_union,Pho Sai,2
+33,western_union,Phayu,2
+34,western_union,Trakan Phuet Phon,6
+33,western_union,Kanthararom,5
+33,western_union,Phrai Bueng,2
+33,western_union,Nam Kliang,1
+34,western_union,Warin Chamrap,15
+33,western_union,Si Rattana,2
+74,western_union,Samut Sakhon,170
+33,western_union,Khun Han,4
+33,western_union,Non Khun,2
+34,western_union,Samrong,1
+34,western_union,Na Chaluai,1
+34,western_union,Si Mueang Mai,2
+33,western_union,Kantharalak,8
+34,western_union,Tan Sum,2
+34,western_union,Phibun Mangsahan,6
+34,western_union,Khong Chiam,3
+34,western_union,Det Udom,9
+34,western_union,Sirindhorn,3
+34,western_union,Nam Khun,1
+34,western_union,Nam Yuen,3
+34,western_union,Buntharik,4
+47,western_union,Khok Si Suphan,2
+47,western_union,Akat Amnuai,4
+49,western_union,Mukdahan,7
+47,western_union,Sakon Nakhon,16
+47,western_union,Mueang,22
+38,western_union,Seka,4
+38,western_union,Beungkarn,4
+49,western_union,Dong Luang,2
+48,western_union,Na Wa,2
+48,western_union,Na Kae,4
+47,western_union,Phon Na Kaeo,1
+49,western_union,Wan Yai,1
+48,western_union,Na Thom,1
+47,western_union,Kusuman,2
+38,western_union,Bueng Khong Long,2
+38,western_union,Bung Khla,1
+48,western_union,That Phanom,5
+48,western_union,Pla Pak,2
+48,western_union,Si Songkhram,4
+48,western_union,Naimueang,1
+48,western_union,Ban Phaeng,3
+48,western_union,Renu Nakhon,4
+48,western_union,Phon Sawan,2
+48,western_union,Nakhon Phanom,2
+48,western_union,Tha Uthen,2
+48,western_union,Mueang,11
+56,western_union,Pong,5
+44,western_union,Bowin,2
+56,western_union,Mueang,15
+21,western_union,Pluak Daeng,12
 NAN,western_union,Chiang Klang,2
-RATCHABURI,western_union,Suan Phueng,3
-PHAYAO,western_union,Phayao,3
-PHAYAO,western_union,Muang Phayao,1
-LAMPHUN,western_union,Mae Tha,2
-BUENGKAN,western_union,Si Wilai,2
-CHONBURI,western_union,Si Racha,52
-CHONBURI,western_union,Sriracha,2
-CHONBURI,western_union,Bo Win,1
+70,western_union,Suan Phueng,3
+56,western_union,Phayao,3
+56,western_union,Muang Phayao,1
+51,western_union,Mae Tha,2
+38,western_union,Si Wilai,2
+20,western_union,Si Racha,52
+20,western_union,Sriracha,2
+20,western_union,Bo Win,1
 UNKNOWN,western_union,Si Racha,1
-RATCHABURI,western_union,Pak Tho,5
-PHAYAO,western_union,Dok Khamtai,5
-MUKDAHAN,western_union,Khamcha-i,2
-MUKDAHAN,western_union,Khamcha I,2
-LAMPANG,western_union,Mueang,22
-LAMPANG,western_union,Mueang Pan,1
-BUENGKAN,western_union,Mueang,1
-LAMPHUN,western_union,Mae Ta,2
-YASOTHON,western_union,Thai Charoen,1
-YASOTHON,western_union,Yasothon,3
-YASOTHON,western_union,Pa Tio,3
-CHIANGMAI,western_union,Doi Tao,1
-SIRACHA,western_union,Nongkham,1
+70,western_union,Pak Tho,5
+56,western_union,Dok Khamtai,5
+49,western_union,Khamcha-i,2
+49,western_union,Khamcha I,2
+52,western_union,Mueang,22
+52,western_union,Mueang Pan,1
+38,western_union,Mueang,1
+51,western_union,Mae Ta,2
+35,western_union,Thai Charoen,1
+35,western_union,Yasothon,3
+35,western_union,Pa Tio,3
+50,western_union,Doi Tao,1
+44,western_union,Nongkham,1
 NAN,western_union,Pua,5
-CHONBURI,western_union,Ko Sichang,1
-RATCHABURI,western_union,Wat Phleng,2
-LAMPANG,western_union,Chae Hom,2
-SAMUTSONGKHRAM,western_union,Amphawa,3
-SAMUTSONGKHRAM,western_union,Mueang,9
-BUENGKAN,western_union,Phon Charoen,4
-MUKDAHAN,western_union,Nong Sung,2
-YASOTHON,western_union,Kham Khuean Kaeo,5
-CHONBURI,western_union,Nong Yai,4
-RATCHABURI,western_union,Chom Bueng,5
-RATCHABURI,western_union,Mueang,26
-SAMUTSONGKHRAM,western_union,Samut Songkhram,3
-SAMUTSONGKHRAM,western_union,Bang Khonthi,2
-YASOTHON,western_union,Kut Chum,4
+20,western_union,Ko Sichang,1
+70,western_union,Wat Phleng,2
+52,western_union,Chae Hom,2
+75,western_union,Amphawa,3
+75,western_union,Mueang,9
+38,western_union,Phon Charoen,4
+49,western_union,Nong Sung,2
+35,western_union,Kham Khuean Kaeo,5
+20,western_union,Nong Yai,4
+70,western_union,Chom Bueng,5
+70,western_union,Mueang,26
+75,western_union,Samut Songkhram,3
+75,western_union,Bang Khonthi,2
+35,western_union,Kut Chum,4
 NAN,western_union,Bo Kluea,1
 NAN,western_union,Tha Wang Pha,2
-SAKONNAKHON,western_union,Kham Ta Kla,2
-KHONKAEN,western_union,Khon Kaen,93
-SAKAEO,western_union,Wang Sombun,2
-YASOTHON,western_union,Maha Chana Chai,2
-NAKHONPATHOM,western_union,Nakhon Pathom,78
-KANCHANABURI,western_union,Dan Makham Tia,3
-SURATTHANI,western_union,Mueang,29
-BUENGKAN,western_union,Pak Khat,2
-RATCHABURI,western_union,Damnoen Saduak,6
-CHONBURI,western_union,Mueang,50
-SAKAEO,western_union,Khlong Hat,2
-KANCHANABURI,western_union,Sai Yok,4
-KANCHANABURI,western_union,Sangkhla Buri,3
-LAMPHUN,western_union,Li,5
-SAKONNAKHON,western_union,Tao Ngoi,1
-CHONBURI,western_union,Ban Bueng,9
-LAMPANG,western_union,Ngao,2
-PHAYAO,western_union,Chiang Muan,1
-CHONBURI,western_union,Bo Thong,3
-YASOTHON,western_union,Sai Mun,2
-YASOTHON,western_union,Mueang,11
-LAMPANG,western_union,Lampang,8
-SAKONNAKHON,western_union,Wanon Niwat,2
-ROIET,western_union,Nong Phok,4
-SURIN,western_union,Kap Choeng,2
-SONGKHLA,western_union,Song Khla,63
-SAMUTSAKHON,western_union,Mueang,30
-BUENGKAN,western_union,So Phisai,2
-LAMPHUN,western_union,Thung Hua Chang,1
-ROIET,western_union,Moei Wadi,2
-SAMUTSAKHON,western_union,Ban Phaeo,6
-SISAKET,western_union,Bueng Bun,1
-RATCHABURI,western_union,Photharam,8
-SAKAEO,western_union,Wang Nam Yen,2
-ROIET,western_union,Roi Et,23
-ROIET,western_union,Phanom Phrai,4
-SAKONNAKHON,western_union,Ban Muang,3
-LAMPANG,western_union,Hang Chat,2
+47,western_union,Kham Ta Kla,2
+40,western_union,Khon Kaen,93
+27,western_union,Wang Sombun,2
+35,western_union,Maha Chana Chai,2
+73,western_union,Nakhon Pathom,78
+71,western_union,Dan Makham Tia,3
+84,western_union,Mueang,29
+38,western_union,Pak Khat,2
+70,western_union,Damnoen Saduak,6
+20,western_union,Mueang,50
+27,western_union,Khlong Hat,2
+71,western_union,Sai Yok,4
+71,western_union,Sangkhla Buri,3
+51,western_union,Li,5
+47,western_union,Tao Ngoi,1
+20,western_union,Ban Bueng,9
+52,western_union,Ngao,2
+56,western_union,Chiang Muan,1
+20,western_union,Bo Thong,3
+35,western_union,Sai Mun,2
+35,western_union,Mueang,11
+52,western_union,Lampang,8
+47,western_union,Wanon Niwat,2
+45,western_union,Nong Phok,4
+32,western_union,Kap Choeng,2
+90,western_union,Song Khla,63
+74,western_union,Mueang,30
+38,western_union,So Phisai,2
+51,western_union,Thung Hua Chang,1
+45,western_union,Moei Wadi,2
+74,western_union,Ban Phaeo,6
+33,western_union,Bueng Bun,1
+70,western_union,Photharam,8
+27,western_union,Wang Nam Yen,2
+45,western_union,Roi Et,23
+45,western_union,Phanom Phrai,4
+47,western_union,Ban Muang,3
+52,western_union,Hang Chat,2
 NAN,western_union,Ban Luang,1
-KALASIN,western_union,Khao Wong,4
+46,western_union,Khao Wong,4
 NAN,western_union,Santi Suk,2
-KANCHANABURI,western_union,Mueang,12
-BANGBO,western_union,Bangbo,2
-BANGSAOTHONG,western_union,Bangsaothong,1
-BANGPHLI,western_union,Bangchalong,1
-CHACHOENGSAO,western_union,Cha Choeng Sao,42
-SAKAEO,western_union,Sa Kaew,3
-SAKAEO,western_union,Aranyaprathet,8
-SAKONNAKHON,western_union,Phanna Nikhom,2
+71,western_union,Mueang,12
+10,western_union,Bangbo,2
+15,western_union,Bangsaothong,1
+42,western_union,Bangchalong,1
+24,western_union,Cha Choeng Sao,42
+27,western_union,Sa Kaew,3
+27,western_union,Aranyaprathet,8
+47,western_union,Phanna Nikhom,2
 TAK,western_union,Mae Ramat,4
-NAKHONSAWAN,western_union,Nakhon Sawan,9
-NONGKHAI,western_union,Rattanawapi,2
-CHONBURI,western_union,A. Muang,1
-CHONBURI,western_union,Ko Chan,4
-NONGKHAI,western_union,Nong Khai,5
-PRACHINBURI,western_union,Prachin Buri,19
-KALASIN,western_union,Na Khu,2
-SURIN,western_union,Sikhoraphum,6
-PHATTHALUNG,western_union,Mueang,11
-SURIN,western_union,Lamduan,3
-CHONBURI,western_union,Phan Thong,6
-ROIET,western_union,Phon Sai,2
-UDONTHANI,western_union,Udon Thani,37
-CHONBURI,western_union,Mueang Chon Buri,1
-SURIN,western_union,Non Narai,1
-BANGKHOLAEM,western_union,Bangkhlo,1
-KALASIN,western_union,Kuchinarai,4
-CHANTHABURI,western_union,Mueang,18
-KALASIN,western_union,Kalasin,8
-CHACHOENGSAO,western_union,Tha Takiap,1
+60,western_union,Nakhon Sawan,9
+43,western_union,Rattanawapi,2
+20,western_union,A. Muang,1
+20,western_union,Ko Chan,4
+43,western_union,Nong Khai,5
+25,western_union,Prachin Buri,19
+46,western_union,Na Khu,2
+32,western_union,Sikhoraphum,6
+93,western_union,Mueang,11
+32,western_union,Lamduan,3
+20,western_union,Phan Thong,6
+45,western_union,Phon Sai,2
+41,western_union,Udon Thani,37
+20,western_union,Mueang Chon Buri,1
+32,western_union,Non Narai,1
+10,western_union,Bangkhlo,1
+46,western_union,Kuchinarai,4
+22,western_union,Mueang,18
+46,western_union,Kalasin,8
+24,western_union,Tha Takiap,1
 TAK,western_union,Tak,17
-KANCHANABURI,western_union,Kanchanaburi,17
-LAMPANG,western_union,Soem Ngam,2
-CHONBURI,western_union,Phanat Nikhom,6
-BANGKHOLAEM,western_union,Watphrayakrai,1
-KANCHANABURI,western_union,Si Sawat,1
-BURIRAM,western_union,Buriram,13
-NONGKHAI,western_union,Fao Rai,2
-SATHON,western_union,Thungmahamek,3
-BANGSAOTHONG,western_union,Sisacharakhenoi,1
-SAMUTPRAKAN,western_union,Mueang,67
-RATCHABURI,western_union,Ban Pong,9
-SAMUTSAKHON,western_union,Krathum Baen,15
-BANGRAK,western_union,Silom,1
-KHLONGTOEI,western_union,Phrakhanong,1
-KHLONGSAN,western_union,Khlongtonsai,1
-KHLONGSAN,western_union,Banlamphulang,1
-SATHON,western_union,Yannawa,1
-LAMPANG,western_union,Ko Kha,3
-CHONBURI,western_union,Phanthong,1
-KANCHANABURI,western_union,Tha Muang,5
-SAMPHANTHAWONG,western_union,Talatnoi,1
-BANGRAK,western_union,Suriyawong,1
-SAMUTPRAKAN,western_union,Bang Bo,11
-KHLONGTOEI,western_union,Khlongtoei,1
-SAKONNAKHON,western_union,Phang Khon,6
-KANCHANABURI,western_union,Tha Maka,10
-SAMUTPRAKAN,western_union,Phra Samut Chedi,5
-ANGTHONG,western_union,Ang Thong,3
+71,western_union,Kanchanaburi,17
+52,western_union,Soem Ngam,2
+20,western_union,Phanat Nikhom,6
+10,western_union,Watphrayakrai,1
+71,western_union,Si Sawat,1
+31,western_union,Buriram,13
+43,western_union,Fao Rai,2
+74,western_union,Thungmahamek,3
+15,western_union,Sisacharakhenoi,1
+11,western_union,Mueang,67
+70,western_union,Ban Pong,9
+74,western_union,Krathum Baen,15
+10,western_union,Silom,1
+42,western_union,Phrakhanong,1
+91,western_union,Khlongtonsai,1
+91,western_union,Banlamphulang,1
+74,western_union,Yannawa,1
+52,western_union,Ko Kha,3
+20,western_union,Phanthong,1
+71,western_union,Tha Muang,5
+15,western_union,Talatnoi,1
+10,western_union,Suriyawong,1
+11,western_union,Bang Bo,11
+42,western_union,Khlongtoei,1
+47,western_union,Phang Khon,6
+71,western_union,Tha Maka,10
+11,western_union,Phra Samut Chedi,5
+15,western_union,Ang Thong,3
 TAK,western_union,Mae Sot,16
-RATCHATHEWI,western_union,Makkasan,2
-SAMUTPRAKAN,western_union,Bang Phli,47
-RATCHATHEWI,western_union,Thanonphayathai,1
-HUAIKHWANG,western_union,Bangkapi,2
-CHACHOENGSAO,western_union,Bang Pakong,12
+23,western_union,Makkasan,2
+11,western_union,Bang Phli,47
+23,western_union,Thanonphayathai,1
+55,western_union,Bangkapi,2
+24,western_union,Bang Pakong,12
 NAN,western_union,Nan,1
-HUAIKHWANG,western_union,Huaikhwang,6
-BANGKAPI,western_union,Huamak,6
-PHRANAKHON,western_union,Banphanthom,1
-DINDAENG,western_union,Dindaeng,1
-SAKAEO,western_union,Khok Sung,1
-WANGTHONGLANG,western_union,Phlapphla,1
-SURIN,western_union,Rattanaburi,3
-BANGKAPI,western_union,Khlongchan,2
-WANTHONGLANG,western_union,Wanthonglang,1
-THAWIWATTHANA,western_union,Salathammasop,1
-ROIET,western_union,Phon Thong,6
-SURIN,western_union,Prasat,7
+55,western_union,Huaikhwang,6
+10,western_union,Huamak,6
+14,western_union,Banphanthom,1
+55,western_union,Dindaeng,1
+27,western_union,Khok Sung,1
+15,western_union,Phlapphla,1
+32,western_union,Rattanaburi,3
+10,western_union,Khlongchan,2
+15,western_union,Wanthonglang,1
+55,western_union,Salathammasop,1
+45,western_union,Phon Thong,6
+32,western_union,Prasat,7
 TAK,western_union,Maesod,1
-BANGKOK,western_union,Bang Khun Thian,16
-HUAIKHWANG,western_union,Samsennok,1
-SAKONNAKHON,western_union,Kut Bak,2
+10,western_union,Bang Khun Thian,16
+55,western_union,Samsennok,1
+47,western_union,Kut Bak,2
 NAN,western_union,Phu Phiang,1
-BANGKOK,western_union,Thung Kru,1
-BANGKOK,western_union,Thung Khru,5
-BANGKOK,western_union,Thung Khuru,5
-BANGKOK,western_union,Nong Khaem,12
-BANGKOK,western_union,Bang Bon,12
-SAKAEO,western_union,Watthana Nakhon,5
-SAMUTPRAKAN,western_union,Phra Pradaeng,20
-SUPHANBURI,western_union,Suphan Buri,14
-PHRANAKHONSIAYUTTHAYA,western_union,Phra Nakhon Si Ayuttaya,122
-NAKHONPATHOM,western_union,Muaeng,1
-SAKAEO,western_union,Ta Phraya,3
-NAKHONPATHOM,western_union,Sam Phran,26
-DINDAENG,western_union,Ratchadaphisek,1
-NAKHONPATHOM,western_union,Mueang,25
-SAMUTPRAKAN,western_union,Bang Sao Thong,12
-ROIET,western_union,Selaphum,5
-SAKONNAKHON,western_union,Charoen Sin,2
-LAMPANG,western_union,Mae Mo,4
-CHATUCHAK,western_union,Chankasem,1
-SURIN,western_union,Sanom,2
-BANGKOK,western_union,Bangmod,1
-NAKHONPATHOM,western_union,Samphran,1
-KALASIN,western_union,Huai Phueng,2
-SAKONNAKHON,western_union,Sawang Daen Din,6
-BANGKOK,western_union,Chom Thong,12
-BANGKOK,western_union,Rat Burana,6
-BANGKOK,western_union,Bang Khae,15
-NAKHONPATHOM,western_union,Nakhon Chai Si,8
-LAMPANG,western_union,Mae Tha,4
-SAKONNAKHON,western_union,Nikhom Nam Un,1
-SURIN,western_union,Surin,6
-BANGKOK,western_union,Yan Nawa,21
-SAMUTPRAKAN,western_union,Bangphli,2
-BANGKOK,western_union,Bang Kho Laem,14
-BANGKOK,western_union,Phasi Charoen,15
+10,western_union,Thung Kru,1
+10,western_union,Thung Khru,5
+10,western_union,Thung Khuru,5
+10,western_union,Nong Khaem,12
+10,western_union,Bang Bon,12
+27,western_union,Watthana Nakhon,5
+11,western_union,Phra Pradaeng,20
+72,western_union,Suphan Buri,14
+14,western_union,Phra Nakhon Si Ayuttaya,122
+73,western_union,Muaeng,1
+27,western_union,Ta Phraya,3
+73,western_union,Sam Phran,26
+55,western_union,Ratchadaphisek,1
+73,western_union,Mueang,25
+11,western_union,Bang Sao Thong,12
+45,western_union,Selaphum,5
+47,western_union,Charoen Sin,2
+52,western_union,Mae Mo,4
+34,western_union,Chankasem,1
+32,western_union,Sanom,2
+10,western_union,Bangmod,1
+73,western_union,Samphran,1
+46,western_union,Huai Phueng,2
+47,western_union,Sawang Daen Din,6
+10,western_union,Chom Thong,12
+10,western_union,Rat Burana,6
+10,western_union,Bang Khae,15
+73,western_union,Nakhon Chai Si,8
+52,western_union,Mae Tha,4
+47,western_union,Nikhom Nam Un,1
+32,western_union,Surin,6
+10,western_union,Yan Nawa,21
+11,western_union,Bangphli,2
+10,western_union,Bang Kho Laem,14
+10,western_union,Phasi Charoen,15
 NAN,western_union,Mae Charim,1
-CHACHOENGSAO,western_union,Plaeng Yao,2
-BANGKOK,western_union,Thon Buri,20
-NONGKHAI,western_union,Phon Phisai,4
-BANGKOK,western_union,Bang Na,15
-LAKSI,western_union,Thungsonghong,1
-CHACHOENGSAO,western_union,Ban Pho,4
-SAKONNAKHON,western_union,Waritchaphum,3
-ROIET,western_union,At Samat,3
-CHACHOENGSAO,western_union,Mueang,23
-PHRAE,western_union,Song,3
+24,western_union,Plaeng Yao,2
+10,western_union,Thon Buri,20
+43,western_union,Phon Phisai,4
+10,western_union,Bang Na,15
+46,western_union,Thungsonghong,1
+24,western_union,Ban Pho,4
+47,western_union,Waritchaphum,3
+45,western_union,At Samat,3
+24,western_union,Mueang,23
+54,western_union,Song,3
 NAN,western_union,Na Noi,2
-CHIANGMAI,western_union,Phrao,3
-CHIANGMAI,western_union,Chiang Dao,4
-BANGKOK,western_union,Bangna,1
-LAMPANG,western_union,Wang Nuea,4
-CHIANGRAI,western_union,Wiang Pa Pao,8
-SURIN,western_union,Mueang,17
-BANGKOK,western_union,Thonburi,1
-CHIANGMAI,western_union,Mae Taeng,1
-CHIANGMAI,western_union,Chai Prakan,5
-PHAYAO,western_union,Dok Kham Tai,2
-CHIANGRAI,western_union,Phan,11
-CHIANGMAI,western_union,Mae Ai,6
-CHIANGRAI,western_union,Mae Suai,4
-CHIANGMAI,western_union,Fang,7
-PHAYAO,western_union,Mae Chai,2
-PHAYAO,western_union,Phu Kamyao,1
-PHAYAO,western_union,Chun,4
-BANGKOK,western_union,Prawet,22
-CHIANGRAI,western_union,Pa Daet,2
-BANGKOK,western_union,Khlong San,23
-BANGKOK,western_union,Lat Phrao,20
-BANGKOK,western_union,Sathon,29
-BANGKOK,western_union,Phra Khanong,18
-BANGKOK,western_union,Bangkok Yai,11
-BANGKOK,western_union,Thawi Watthana,6
-BANGKOK,western_union,Pathum Wan,62
-BANGKOK,western_union,Bang Rak,49
-ROIET,western_union,Suwannaphum,5
-BANGKOK,western_union,Khlong Toei,46
-BANGKOK,western_union,Khlong,1
-KANCHANABURI,western_union,Phanom Thuan,3
-BANGKOK,western_union,Watthana,84
-NAKHONPATHOM,western_union,Phutthamonthon,9
-BANGKOK,western_union,Samphanthawong,25
-BANGKOK,western_union,Bangrak,1
-BANGKOK,western_union,Bangkoknoi,3
-ROIET,western_union,Thung Khao Luang,2
-BANGKOK,western_union,Suan Luang,27
-LAMPANG,western_union,Sop Prap,2
-BANGKOK,western_union,Phra Nakhon,45
-BANGKOK,western_union,Bangkok Noi,23
-PHITSANULOK,western_union,Phitsanulok,16
-BANGKOK,western_union,Pom Prap Sattru Phai,25
-BANGKOK,western_union,Klong Toey,1
-BANGKOK,western_union,Taling Chan,13
-BANGKOK,western_union,Wang Burapha Phirom,1
-DONMUEANG,western_union,Donmueang,1
-BANGKOK,western_union,Phranakhom,1
-CHIANGRAI,western_union,Thoeng,6
-PHAYAO,western_union,Chiang Kham,7
-CHIANGRAI,western_union,Mueang,30
-CHIANGRAI,western_union,Mae Lao,2
-CHIANGRAI,western_union,Mae Sai,10
-PHAYAO,western_union,Phu Sang,1
+50,western_union,Phrao,3
+50,western_union,Chiang Dao,4
+10,western_union,Bangna,1
+52,western_union,Wang Nuea,4
+57,western_union,Wiang Pa Pao,8
+32,western_union,Mueang,17
+10,western_union,Thonburi,1
+50,western_union,Mae Taeng,1
+50,western_union,Chai Prakan,5
+56,western_union,Dok Kham Tai,2
+57,western_union,Phan,11
+50,western_union,Mae Ai,6
+57,western_union,Mae Suai,4
+50,western_union,Fang,7
+56,western_union,Mae Chai,2
+56,western_union,Phu Kamyao,1
+56,western_union,Chun,4
+10,western_union,Prawet,22
+57,western_union,Pa Daet,2
+10,western_union,Khlong San,23
+10,western_union,Lat Phrao,20
+10,western_union,Sathon,29
+10,western_union,Phra Khanong,18
+10,western_union,Bangkok Yai,11
+10,western_union,Thawi Watthana,6
+10,western_union,Pathum Wan,62
+10,western_union,Bang Rak,49
+45,western_union,Suwannaphum,5
+10,western_union,Khlong Toei,46
+10,western_union,Khlong,1
+71,western_union,Phanom Thuan,3
+10,western_union,Watthana,84
+73,western_union,Phutthamonthon,9
+10,western_union,Samphanthawong,25
+10,western_union,Bangrak,1
+10,western_union,Bangkoknoi,3
+45,western_union,Thung Khao Luang,2
+10,western_union,Suan Luang,27
+52,western_union,Sop Prap,2
+10,western_union,Phra Nakhon,45
+10,western_union,Bangkok Noi,23
+65,western_union,Phitsanulok,16
+10,western_union,Pom Prap Sattru Phai,25
+10,western_union,Klong Toey,1
+10,western_union,Taling Chan,13
+10,western_union,Wang Burapha Phirom,1
+55,western_union,Donmueang,1
+10,western_union,Phranakhom,1
+57,western_union,Thoeng,6
+56,western_union,Chiang Kham,7
+57,western_union,Mueang,30
+57,western_union,Mae Lao,2
+57,western_union,Mae Sai,10
+56,western_union,Phu Sang,1
 NAN,western_union,Thung Chang,2
-MUEANGCHIANGRAI,western_union,Ropwiang,1
-CHIANGRAI,western_union,Khun Tan,2
-CHIANGRAI,western_union,Phaya Mengrai,2
-CHIANGRAI,western_union,Mae Fa Luang,1
-KANCHANABURI,western_union,Bo Phloi,5
-CHIANGRAI,western_union,Mae Chan,8
-CHIANGRAI,western_union,Wiang Chai,3
-CHALOEMPHRAKIAT,western_union,Huaikon,1
-BANGKOK,western_union,Khlong Toey,1
-MUEANGCHIANGRAI,western_union,Rimkok,1
-CHIANGRAI,western_union,Chiang Khong,8
-CHIANGRAI,western_union,Doi Luang,1
-MUEANGCHIANGRAI,western_union,Sansai,1
-SATUN,western_union,Satun,11
-CHIANGRAI,western_union,Chiang Saen,5
-CHIANGRAI,western_union,Wiang Kaen,2
-CHIANGSAEN,western_union,Wiang,1
-BANGKOK,western_union,Pathumwan,4
-PHITSANULOK,western_union,Mueang,37
-BANGKOK,western_union,Phranakhon,1
-CHIANGMAI,western_union,Mueang,2
-CHACHOENGSAO,western_union,Sanam Chai Khet,3
-BANGKOK,western_union,Prathumwan,2
-CHANTHABURI,western_union,Chanthaburi,10
-BANGKOK,western_union,Wattana,2
-SURIN,western_union,Chom Phra,4
-BANGKOK,western_union,Ratchathewi,61
-BURIRAM,western_union,Ban Kruat,3
-BANGKOK,western_union,Ratewee,1
-SURIN,western_union,Tha Tum,3
-CHACHOENGSAO,western_union,Sanam Chai,1
-BANGKOK,western_union,Dusit,33
-CHAIYAPHUM,western_union,Chaiyaphum,7
-KALASIN,western_union,Na Mon,2
-BANGKOK,western_union,Lat Krabang,24
-BANGKOK,western_union,Rajchathavee,2
-BANGKOK,western_union,Bangplat,1
-BANGKOK,western_union,Latkrabang,2
-BANGKOK,western_union,Bangphlat,3
-NAKHONPATHOM,western_union,Kamphaeng Saen,9
-CHACHOENGSAO,western_union,Bang Khla,5
+57,western_union,Ropwiang,1
+57,western_union,Khun Tan,2
+57,western_union,Phaya Mengrai,2
+57,western_union,Mae Fa Luang,1
+71,western_union,Bo Phloi,5
+57,western_union,Mae Chan,8
+57,western_union,Wiang Chai,3
+54,western_union,Huaikon,1
+10,western_union,Khlong Toey,1
+57,western_union,Rimkok,1
+57,western_union,Chiang Khong,8
+57,western_union,Doi Luang,1
+57,western_union,Sansai,1
+91,western_union,Satun,11
+57,western_union,Chiang Saen,5
+57,western_union,Wiang Kaen,2
+50,western_union,Wiang,1
+10,western_union,Pathumwan,4
+65,western_union,Mueang,37
+10,western_union,Phranakhon,1
+50,western_union,Mueang,2
+24,western_union,Sanam Chai Khet,3
+10,western_union,Prathumwan,2
+22,western_union,Chanthaburi,10
+10,western_union,Wattana,2
+32,western_union,Chom Phra,4
+10,western_union,Ratchathewi,61
+31,western_union,Ban Kruat,3
+10,western_union,Ratewee,1
+32,western_union,Tha Tum,3
+24,western_union,Sanam Chai,1
+10,western_union,Dusit,33
+36,western_union,Chaiyaphum,7
+46,western_union,Na Mon,2
+10,western_union,Lat Krabang,24
+10,western_union,Rajchathavee,2
+10,western_union,Bangplat,1
+10,western_union,Latkrabang,2
+10,western_union,Bangphlat,3
+73,western_union,Kamphaeng Saen,9
+24,western_union,Bang Khla,5
 TAK,western_union,Phop Phra,2
-BANGKOK,western_union,Talingchan,1
-SAKAEO,western_union,Mueang,6
-NAKHONPATHOM,western_union,Don Tum,5
-NONTHABURI,western_union,Nontaburi,1
-BANGKOK,western_union,Bangkapi,1
-KALASIN,western_union,Somdet,5
-BANGKOK,western_union,Wang Thonglang,15
-NAKHONRATCHASIMA,western_union,Mueang,59
-NONTHABURI,western_union,Bang Yai,18
-UDONTHANI,western_union,Ban Dung,4
-NONTHABURI,western_union,Bangkruai,3
-BANGKOK,western_union,Dindaeng,1
-PRACHINBURI,western_union,Kabin Buri,9
-BANGKOK,western_union,Bang Sue,21
-BANGKOK,western_union,Chatuchak,79
-BANGKOK,western_union,Bangsue,1
-SAKONNAKHON,western_union,Song Dao,2
-ROIET,western_union,Pho Chai,2
-BANGKOK,western_union,Saphan Sung,5
-BANGKOK,western_union,Bueng Kum,20
-LAMPANG,western_union,Thoen,6
-BANGKOK,western_union,Khlong Chan,2
-LOEI,western_union,Loei,4
-UDONTHANI,western_union,Sang Khom,2
-BANGKOK,western_union,Khan Na Yao,17
-LAMPANG,western_union,Mae Phrik,1
-BANGKOK,western_union,Lam Pla Thio,1
-KALASIN,western_union,Kham Muang,3
-NONTHABURI,western_union,Bangyai,1
-BANGKOK,western_union,Ladphrao,1
-NONTHABURI,western_union,Bang Bua Thong,14
-CHACHOENGSAO,western_union,Phanom Sarakham,6
-KALASIN,western_union,Rong Kham,2
-ROIET,western_union,Mueang Suang,2
-ROIET,western_union,Mueang,21
-ROIET,western_union,Thawat Buri,1
-NONTHABURI,western_union,Mueangnonthaburi,2
-SARABURI,western_union,Saraburi,59
-BANGKOK,western_union,Bang Khen,28
-BANGKOK,western_union,Min Buri,13
+10,western_union,Talingchan,1
+27,western_union,Mueang,6
+73,western_union,Don Tum,5
+12,western_union,Nontaburi,1
+10,western_union,Bangkapi,1
+46,western_union,Somdet,5
+10,western_union,Wang Thonglang,15
+30,western_union,Mueang,59
+12,western_union,Bang Yai,18
+41,western_union,Ban Dung,4
+12,western_union,Bangkruai,3
+10,western_union,Dindaeng,1
+25,western_union,Kabin Buri,9
+10,western_union,Bang Sue,21
+10,western_union,Chatuchak,79
+10,western_union,Bangsue,1
+47,western_union,Song Dao,2
+45,western_union,Pho Chai,2
+10,western_union,Saphan Sung,5
+10,western_union,Bueng Kum,20
+52,western_union,Thoen,6
+10,western_union,Khlong Chan,2
+42,western_union,Loei,4
+41,western_union,Sang Khom,2
+10,western_union,Khan Na Yao,17
+52,western_union,Mae Phrik,1
+10,western_union,Lam Pla Thio,1
+46,western_union,Kham Muang,3
+12,western_union,Bangyai,1
+10,western_union,Ladphrao,1
+12,western_union,Bang Bua Thong,14
+24,western_union,Phanom Sarakham,6
+46,western_union,Rong Kham,2
+45,western_union,Mueang Suang,2
+45,western_union,Mueang,21
+45,western_union,Thawat Buri,1
+12,western_union,Mueangnonthaburi,2
+19,western_union,Saraburi,59
+10,western_union,Bang Khen,28
+10,western_union,Min Buri,13
 TAK,western_union,Sam Ngao,2
-BANGKOK,western_union,Minburi,3
-BANGKOK,western_union,Kanna-yao,2
-BANGKOK,western_union,Kannayao,1
-NAKHONPATHOM,western_union,Bang Len,6
-NONTHABURI,western_union,Sai Noi,3
-KANCHANABURI,western_union,Huai Krachao,1
-BANGKOK,western_union,Khlong Sam Wa,2
-BANGKOK,western_union,Nong Chok,8
-NONTHABURI,western_union,Pakkret,2
-SURIN,western_union,Chumphon Buri,3
+10,western_union,Minburi,3
+10,western_union,Kanna-yao,2
+10,western_union,Kannayao,1
+73,western_union,Bang Len,6
+12,western_union,Sai Noi,3
+71,western_union,Huai Krachao,1
+10,western_union,Khlong Sam Wa,2
+10,western_union,Nong Chok,8
+12,western_union,Pakkret,2
+32,western_union,Chumphon Buri,3
 UNKNOWN,western_union,Pak Kret,1
-NONTHABURI,western_union,Pakkred,2
-SUPHANBURI,western_union,Song Phi Nong,7
-BURIRAM,western_union,Non Din Daeng,2
-BURIRAM,western_union,Prakhon Chai,5
-PHRAE,western_union,Long,4
-PHRAE,western_union,Phrae,2
-BURIRAM,western_union,Krasang,5
-PHRAE,western_union,Wang Chin,2
-PHRAE,western_union,Nong Muang Khai,2
-BURIRAM,western_union,Lahan Sai,4
-UDONTHANI,western_union,Thung Fon,2
-ROIET,western_union,Kaset Wisai,7
-PHRAE,western_union,Rong Kwang,2
-BURIRAM,western_union,Phlapphla Chai,2
-LATBUALUANG,western_union,Sammueang,1
-KANCHANABURI,western_union,Nong Prue,2
-BANGPAIN,western_union,Chiangraknoi,1
-PATHUMTHANI,western_union,Lat Lum Kaeo,6
-PATHUMTHANI,western_union,Mueang,17
-PHRAE,western_union,Mueang,14
+12,western_union,Pakkred,2
+72,western_union,Song Phi Nong,7
+31,western_union,Non Din Daeng,2
+31,western_union,Prakhon Chai,5
+54,western_union,Long,4
+54,western_union,Phrae,2
+31,western_union,Krasang,5
+54,western_union,Wang Chin,2
+54,western_union,Nong Muang Khai,2
+31,western_union,Lahan Sai,4
+41,western_union,Thung Fon,2
+45,western_union,Kaset Wisai,7
+54,western_union,Rong Kwang,2
+31,western_union,Phlapphla Chai,2
+95,western_union,Sammueang,1
+71,western_union,Nong Prue,2
+55,western_union,Chiangraknoi,1
+13,western_union,Lat Lum Kaeo,6
+13,western_union,Mueang,17
+54,western_union,Mueang,14
 TAK,western_union,Umphang,2
-PATHUMTHANI,western_union,Lamlukka,1
-SUPHANBURI,western_union,U Thong,6
-ROIET,western_union,Changhan,1
-NAKHONPATHOM,western_union,Bang Luang,1
+13,western_union,Lamlukka,1
+72,western_union,U Thong,6
+45,western_union,Changhan,1
+73,western_union,Bang Luang,1
 TAK,western_union,Ban Tak,3
-CHACHOENGSAO,western_union,Bang Nam Priao,7
-PRACHINBURI,western_union,Si Maha Phot,9
-KHONKAEN,western_union,Mueang,60
-UDONTHANI,western_union,Nong Han,7
-NONGKHAI,western_union,Mueang,20
-PRACHINBURI,western_union,Si Mahosot,1
-PATHUMTHANI,western_union,Mueang Pathum Thani,1
-BURIRAM,western_union,Chaloem Phra Kiat,3
-KALASIN,western_union,Kamalasai,2
-UDONTHANI,western_union,Wang Sam Mo,2
-KALASIN,western_union,Sahatsakhan,2
-ROIET,western_union,Chaturaphak Phiman,2
-PATHUMTHANI,western_union,Khlong Luang,45
-BURIRAM,western_union,Pakham,3
-KHONKAEN,western_union,Muang,1
-PHRAE,western_union,Sung Men,5
-KALASIN,western_union,Mueang,10
-UDONTHANI,western_union,Phen,3
-UDONTHANI,western_union,Chai Wan,2
-PATHUMTHANI,western_union,Sam Khok,3
-NONGKHAI,western_union,Si Chiang Mai,4
-PHRANAKHONSIAYUTTHAYA,western_union,Lat Bua Luang,4
-ROIET,western_union,Si Somdet,2
-BURIRAM,western_union,Satuek,4
-PRACHINBURI,western_union,Ban Sang,2
+24,western_union,Bang Nam Priao,7
+25,western_union,Si Maha Phot,9
+40,western_union,Mueang,60
+41,western_union,Nong Han,7
+43,western_union,Mueang,20
+25,western_union,Si Mahosot,1
+13,western_union,Mueang Pathum Thani,1
+31,western_union,Chaloem Phra Kiat,3
+46,western_union,Kamalasai,2
+41,western_union,Wang Sam Mo,2
+46,western_union,Sahatsakhan,2
+45,western_union,Chaturaphak Phiman,2
+13,western_union,Khlong Luang,45
+31,western_union,Pakham,3
+40,western_union,Muang,1
+54,western_union,Sung Men,5
+46,western_union,Mueang,10
+41,western_union,Phen,3
+41,western_union,Chai Wan,2
+13,western_union,Sam Khok,3
+43,western_union,Si Chiang Mai,4
+14,western_union,Lat Bua Luang,4
+45,western_union,Si Somdet,2
+31,western_union,Satuek,4
+25,western_union,Ban Sang,2
 TAK,western_union,Mueang,8
-PHRAE,western_union,Den Chai,3
-NONGKHAI,western_union,Sang Khom,1
-NONGKHAI,western_union,Sangkhom,2
-BURIRAM,western_union,Nang Rong,7
+54,western_union,Den Chai,3
+43,western_union,Sang Khom,1
+43,western_union,Sangkhom,2
+31,western_union,Nang Rong,7
 TAK,western_union,Mueang Tak,2
-BANGPHRAIN,western_union,Bankrot,1
-PRACHINBURI,western_union,Mueang,9
-SUPHANBURI,western_union,Mueang,16
-PRACHINBURI,western_union,Prachantakham,2
-UDONTHANI,western_union,Ku Kaeo,1
-PHRANAKHONSIAYUTTHAYA,western_union,Bang Sai,4
-NONGKHAI,western_union,Sakhrai,2
-KALASIN,western_union,Yang Talat,5
+54,western_union,Bankrot,1
+25,western_union,Mueang,9
+72,western_union,Mueang,16
+25,western_union,Prachantakham,2
+41,western_union,Ku Kaeo,1
+14,western_union,Bang Sai,4
+43,western_union,Sakhrai,2
+46,western_union,Yang Talat,5
 NAN,western_union,Na Muen,2
-NONGKHAI,western_union,Tha Bo,7
-PRACHUAPKHIRIKHAN,western_union,Prachuap Khiri Khan,76
-SUKHOTHAI,western_union,Si Satchanalai,8
-AYUTTHAYA,western_union,Bangpa-in,1
-PRACHINBURI,western_union,Na Di,2
-PHRANAKHONSIAYUTTHAYA,western_union,Banko,1
-KANCHANABURI,western_union,Lao Khwan,3
-NAKHONNAYOK,western_union,Ongkharak,4
-KALASIN,western_union,Tha Khantho,2
-PATHUMTHANI,western_union,Nong Suea,1
-MAHASARAKHAM,western_union,Maha Sarakham,14
-MAHASARAKHAM,western_union,Kae Dam,2
-UDONTHANI,western_union,Si That,2
-BURIRAM,western_union,Ban Dan,1
-NAKHONNAYOK,western_union,Nakhon Nayok,5
-MAHASARAKHAM,western_union,Wapi Pathum,3
-PHRANAKHONSIAYUTTHAYA,western_union,Bang Pa-in,10
-ROIET,western_union,Pathum Rat,2
-NAKHONRATCHASIMA,western_union,Soeng Sang,6
-MAHASARAKHAM,western_union,Kantharawichai,12
-NONGKHAI,western_union,Pho Tak,1
-PHRANAKHONSIAYUTTHAYA,western_union,Sena,7
-SUPHANBURI,western_union,Don Chedi,5
+43,western_union,Tha Bo,7
+77,western_union,Prachuap Khiri Khan,76
+64,western_union,Si Satchanalai,8
+14,western_union,Bangpa-in,1
+25,western_union,Na Di,2
+14,western_union,Banko,1
+71,western_union,Lao Khwan,3
+26,western_union,Ongkharak,4
+46,western_union,Tha Khantho,2
+13,western_union,Nong Suea,1
+44,western_union,Maha Sarakham,14
+44,western_union,Kae Dam,2
+41,western_union,Si That,2
+31,western_union,Ban Dan,1
+26,western_union,Nakhon Nayok,5
+44,western_union,Wapi Pathum,3
+14,western_union,Bang Pa-in,10
+45,western_union,Pathum Rat,2
+30,western_union,Soeng Sang,6
+44,western_union,Kantharawichai,12
+43,western_union,Pho Tak,1
+14,western_union,Sena,7
+72,western_union,Don Chedi,5
 UNKNOWN,western_union,Mueang,1
-KALASIN,western_union,Nong Kung Si,4
-SUPHANBURI,western_union,Bang Pla Ma,1
-SUKHOTHAI,western_union,Thung Saliam,4
-PHRANAKHONSIAYUTTHAYA,western_union,Wang Noi,6
-SUPHANBURI,western_union,Dan Chang,5
-MAHASARAKHAM,western_union,Phayakkhaphum Phisai,5
-MUEANGMAHASARAKHAM,western_union,Talat,1
-MAHASARAKHAM,western_union,Mueang,18
-UTHAITHANI,western_union,Ban Rai,4
-NAKHONNAYOK,western_union,Pak Phli,2
-LOEI,western_union,Pak Chom,3
-KALASIN,western_union,Huai Mek,2
-UDONTHANI,western_union,Na Yung,3
-MAHASARAKHAM,western_union,Na Dun,2
-UDONTHANI,western_union,Mueang,40
-UDONTHANI,western_union,Kumphawapi,8
-NAKHONNAYOK,western_union,Mueang,10
-BURIRAM,western_union,Khaen Dong,1
+46,western_union,Nong Kung Si,4
+72,western_union,Bang Pla Ma,1
+64,western_union,Thung Saliam,4
+14,western_union,Wang Noi,6
+72,western_union,Dan Chang,5
+44,western_union,Phayakkhaphum Phisai,5
+44,western_union,Talat,1
+44,western_union,Mueang,18
+61,western_union,Ban Rai,4
+26,western_union,Pak Phli,2
+42,western_union,Pak Chom,3
+46,western_union,Huai Mek,2
+41,western_union,Na Yung,3
+44,western_union,Na Dun,2
+41,western_union,Mueang,40
+41,western_union,Kumphawapi,8
+26,western_union,Mueang,10
+31,western_union,Khaen Dong,1
 TAK,western_union,Wang Chao,3
-UDONTHANI,western_union,Ban Phue,5
-MUEANGNONGKHAI,western_union,Michai,1
-AYUTTHAYA,western_union,Bangphra-in,1
-AYUTTHAYA,western_union,Phranakhonsiayutthaya,1
-BURIRAM,western_union,Nong Ki,4
-PHRANAKHONSIAYUTTHAYA,western_union,Uthai,9
-PHRANAKHONSIAYUTTHAYA,western_union,Bang Ban,2
-PHRANAKHONSIAYUTTHAYA,western_union,Mueang,2
-PHRANAKHONSIAYUTTHAYA,western_union,Phak Hai,4
-NAKHONRATCHASIMA,western_union,Khon Buri,7
-PHRANAKHONSIAYUTTHAYA,western_union,A. Pra Nakorn Sri Ayutthaya,1
-BURIRAM,western_union,Lam Plai Mat,5
-NAKHONNAYOK,western_union,Ban Na,5
-BURIRAM,western_union,Khu Mueang,5
-BURIRAM,western_union,Nong Hong,2
-UTTARADIT,western_union,Laplae,3
-SUPHANBURI,western_union,Nong Ya Sai,2
-MAHASARAKHAM,western_union,Chuen Chom,1
-UTTARADIT,western_union,Tha Pla,2
-UTTARADIT,western_union,Mueang,18
-SARABURI,western_union,Nong Khae,11
-KHONKAEN,western_union,Kranuan,6
-KAMPHAENGPHET,western_union,Kosamphi Nakhon,1
-UDONTHANI,western_union,Nam Som,3
-ANGTHONG,western_union,Pa Mok,3
-UTTARADIT,western_union,Uttaradit,2
-MAHASARAKHAM,western_union,Yang Sisurat,1
-SUPHANBURI,western_union,Si Prachan,3
-UTTARADIT,western_union,Ban Khok,2
-UTTARADIT,western_union,Fak Tha,2
-BURIRAM,western_union,Phutthaisong,4
-MAHASARAKHAM,western_union,Chiang Yuen,5
-MAHASARAKHAM,western_union,Borabue,4
-UDONTHANI,western_union,Kut Chap,3
-UDONTHANI,western_union,Mueng,1
-NAKHONRATCHASIMA,western_union,Wang Nam Khiao,6
-LOEI,western_union,Chiang Khan,6
-UDONTHANI,western_union,Non Sa At,2
-NAKHONRATCHASIMA,western_union,Nong Bun Mak,2
-PHRANAKHONSIAYUTTHAYA,western_union,Phachi,4
-NAKHONRATCHASIMA,western_union,Huai Thalaeng,2
-ANGTHONG,western_union,Wiset Chai Chan,4
-MAHASARAKHAM,western_union,Kosum Phisa,4
-PHRANAKHONSIAYUTTHAYA,western_union,Maha Rat,1
-SUKHOTHAI,western_union,Sawankhalok,5
-PHRANAKHONSIAYUTTHAYA,western_union,Bang Pahan,2
-SUKHOTHAI,western_union,Ban Dan Lan Hoi,2
-SARABURI,western_union,Wihan Daeng,2
-ANGTHONG,western_union,Samko,2
-SARABURI,western_union,Nongkhae,1
-KAMPHAENGPHET,western_union,Khlong Lan,2
-KAMPHAENGPHET,western_union,Phran Kratai,3
-KAMPHAENGPHET,western_union,Kamphaeng Phet,5
-CHAINAT,western_union,Hankha,7
-KAMPHAENGPHET,western_union,Mueang,14
-MAHASARAKHAM,western_union,Kut Rang,1
-NAKHONRATCHASIMA,western_union,Chok Chai,6
-KHONKAEN,western_union,Khao Suan Kwang,4
-SUKHOTHAI,western_union,Si Nakhon,4
-SUKHOTHAI,western_union,Mueang,9
-ANGTHONG,western_union,Pho Thong,4
-UTHAITHANI,western_union,Huai Khot,1
-ANGTHONG,western_union,Mueang,5
-MAHASARAKHAM,western_union,Kosum Phisai,2
-CHAINAT,western_union,Noen Kham,1
-MAHASARAKHAM,western_union,Na Chueak,4
-SUKHOTHAI,western_union,Si Samrong,4
-SARABURI,western_union,Mueang,14
-ANGTHONG,western_union,Chaiyo,2
-PHRANAKHONSIAYUTTHAYA,western_union,Tha Ruea,6
-UTTARADIT,western_union,Phichai,8
-UTHAITHANI,western_union,Nong Chang,6
-UDONTHANI,western_union,Nong Wua So,5
-SUKHOTHAI,western_union,Sukhothai,2
-SUPHANBURI,western_union,Doem Bang Nang Buat,4
-UTTARADIT,western_union,Tron,4
-NONGBUALAMPHU,western_union,Suwannakhuha,3
-NAKHONSAWAN,western_union,Chumtabong,1
-SARABURI,western_union,Nong Saeng,2
-BURIRAM,western_union,Na Pho,2
-KHONKAEN,western_union,Nam Phong,8
-NAKHONSAWAN,western_union,Mae Wong,1
-ANGTHONG,western_union,Sawaeng Ha,2
-KAMPHAENGPHET,western_union,Muaeng,1
-SUPHANBURI,western_union,Sam Chuk,4
-NAKHONRATCHASIMA,western_union,Lam Thamenchai,1
-UDONTHANI,western_union,Nong Saeng,2
-UTHAITHANI,western_union,Lan Sak,1
-KHONKAEN,western_union,Sam Sung,1
-NAKHONRATCHASIMA,western_union,Chum Phuang,3
-KAMPHAENGPHET,western_union,Pang Sila Thong,1
-SARABURI,western_union,Don Phut,1
-UTTARADIT,western_union,Nam Pat,4
-SARABURI,western_union,Ban Mo,4
-SARABURI,western_union,Sao Hai,4
-SINGBURI,western_union,Khai Bang Rachan,3
-NAKHONRATCHASIMA,western_union,Chakkarat,4
-SARABURI,western_union,Kaeng Khoi,9
-NAKHONRATCHASIMA,western_union,Pak Thong Chai,5
-KHONKAEN,western_union,Pueai Noi,2
-BURIRAM,western_union,Ban Mai Chaiyaphot,1
-PHRANAKHONSIAYUTTHAYA,western_union,Ban Phraek,1
-SINGBURI,western_union,Tha Chang,1
-CHAINAT,western_union,Chai Nat,5
-CHAINAT,western_union,Nong Ma Mong,1
-UTTARADIT,western_union,Thong Saen Khan,3
-SINGBURI,western_union,Bang Rachan,2
-SARABURI,western_union,Nong Don,2
-NAKHONSAWAN,western_union,Lat Yao,6
-NAKHONRATCHASIMA,western_union,Pak Chong,13
-SINGBURI,western_union,Phrom Buri,2
-NONGBUALAMPHU,western_union,Mueang,10
-KHONKAEN,western_union,Nong Song Hong,5
-SUKHOTHAI,western_union,Khiri Mat,2
-NAKHONRATCHASIMA,western_union,Prathai,4
-NONGBUALAMPHU,western_union,Nongbua Lumphoo,9
-NONGBUALAMPHU,western_union,Na Klang,7
-CHAINAT,western_union,Sankhaburi,4
-NAKHONRATCHASIMA,western_union,Phimai,5
-SARABURI,western_union,Muak Lek,6
-SINGBURI,western_union,Mueang,6
-PAKCHONG,western_union,Nongsarai,1
-SARABURI,western_union,Chaloem Phra Kiat,3
-KAMPHAENGPHET,western_union,Khlong Khlung,6
-LOPBURI,western_union,Tha Wung,7
-NAKHONRATCHASIMA,western_union,Chaloem Phra Kiat,1
-LOPBURI,western_union,Mueang,27
-UTHAITHANI,western_union,Thap Than,1
-LOEI,western_union,Na Duang,2
-SARABURI,western_union,Phra Phutthabat,6
-UTHAITHANI,western_union,Nong Khayang,1
-LOPBURI,western_union,Lop Buri,6
-LOEI,western_union,Mueang,13
-CHAINAT,western_union,Wat Sing,4
-KHONKAEN,western_union,Ubolratana,4
-SUKHOTHAI,western_union,Kong Krailat,5
-LOPBURI,western_union,Mueng Lopburi,1
-MUAKLEK,western_union,Muaklek,1
-LOEI,western_union,Tha Li,2
-KAMPHAENGPHET,western_union,Khanu Woralaksaburi,11
-NAKHONRATCHASIMA,western_union,Non Daeng,2
-CHAINAT,western_union,Mueang,6
-NONGBUALAMPHU,western_union,Non Sang,2
-UTHAITHANI,western_union,Sawang Arom,3
-MUEANGNAKHONRATCHASIMA,western_union,Naimueang,1
-KHONKAEN,western_union,Ban Phai,7
-SINGBURI,western_union,In Buri,5
-NAKHONRATCHASIMA,western_union,Non Sung,6
-MUEANGUTHAITHANI,western_union,Namsuem,1
-NAKHONRATCHASIMA,western_union,Kham Thale So,3
-KAMPHAENGPHET,western_union,Lan Krabue,4
-NONGBUALAMPHU,western_union,Na Wang,1
-UTHAITHANI,western_union,Mueang,6
-NAKHONRATCHASIMA,western_union,Sida,2
-NAKHONRATCHASIMA,western_union,Sung Noen,4
-CHAINAT,western_union,Sapphaya,2
-CHAINAT,western_union,Manorom,3
-KAMPHAENGPHET,western_union,Sai Thong Watthana,2
-NAKHONRATCHASIMA,western_union,Sikhio,8
-KAMPHAENGPHET,western_union,Sai Ngam,2
-LOPBURI,western_union,Phatthana Nikhom,6
-KHONKAEN,western_union,Phon,5
-PHITSANULOK,western_union,Phrom Phiram,6
-KHONKAEN,western_union,Non Sila,1
-NAKHONSAWAN,western_union,Phayuha Khiri,5
-NAKHONSAWAN,western_union,Mueang,27
-NAKHONSAWAN,western_union,Takhli,8
-KHONKAEN,western_union,Nong Ruea,6
-NAKHONSAWAN,western_union,Krok Phra,2
-MUEANGNAKHONSAWAN,western_union,Nakhonsawantok,1
-LOPBURI,western_union,Khok Samrong,5
-LOEI,western_union,Phu Ruea,2
-LOPBURI,western_union,Ban Mi,4
-SARABURI,western_union,Wang Muang,2
-KHONKAEN,western_union,Chonnabot,2
-LOEI,western_union,Erawan,2
-LOEI,western_union,Na Haeo,2
-KHONKAEN,western_union,Bangplad,1
-PHITSANULOK,western_union,Bang Rakam,6
-KHONKAEN,western_union,Phra Yuen,3
-KHONKAEN,western_union,Ban Fang,2
-NAKHONRATCHASIMA,western_union,Bua Yai,5
-NONGBUALAMPHU,western_union,Si Bun Rueang,5
-PHITSANULOK,western_union,Chat Trakan,2
-LOEI,western_union,Wang Saphung,6
-NAKHONRATCHASIMA,western_union,Non Thai,5
-NAKHONSAWAN,western_union,Banphot Phisai,5
-KHONKAEN,western_union,Waeng Yai,3
-NAKHONRATCHASIMA,western_union,Khong,2
-KAMPHAENGPHET,western_union,Bueng Samakkhi,2
-KHONKAEN,western_union,Waeng Noi,2
-LOEI,western_union,Pha Khao,2
-NAKHONSAWAN,western_union,Kao Liao,2
-KHONKAEN,western_union,Mancha Khiri,5
-NAKHONRATCHASIMA,western_union,Kham Sakaesaeng,3
-PHITSANULOK,western_union,Wat Bot,2
-SARABURI,western_union,Muak Leak,1
-KHONKAEN,western_union,Nong Na Kham,2
-KHONKAEN,western_union,Phu Wiang,5
-NAKHONSAWAN,western_union,Muangnakhonsawan,1
-LOEI,western_union,Dan Sai,4
-KHONKAEN,western_union,Khok Pho Chai,1
-PHICHIT,western_union,Wachirabarami,1
-LOEI,western_union,Nong Hin,2
-NAKHONRATCHASIMA,western_union,Dan Khun Thot,7
-LOEI,western_union,Phu Luang,2
-PHICHIT,western_union,Sam Ngam,3
-CHAIYAPHUM,western_union,Ban Thaen,3
-PHICHIT,western_union,Bueng Na Rang,1
-PHICHIT,western_union,Phichit,3
-PHITSANULOK,western_union,Wang Thong,7
-LOPBURI,western_union,Sa Bot,2
-NAKHONSAWAN,western_union,Chum Saeng,6
-MUEANGKHONKAEN,western_union,Naimueang,1
-NAKHONRATCHASIMA,western_union,Kaeng Sanam Nang,3
-LOEI,western_union,Phu Kradueng,2
-PHICHIT,western_union,Pho Prathap Chang,3
-LOPBURI,western_union,Chai Badan,6
-PHICHIT,western_union,Pho Thale,3
-CHAIYAPHUM,western_union,Kaeng Khro,6
-NAKHONSAWAN,western_union,Tak Fa,4
-LOPBURI,western_union,Nong Muang,2
-LOPBURI,western_union,Tha Luang,1
-NAKHONRATCHASIMA,western_union,Phra Thong Kham,1
-KHONKAEN,western_union,Si Chomphu,2
-NAKHONRATCHASIMA,western_union,Thepharak,1
-PHICHIT,western_union,Mueang,8
-CHAIYAPHUM,western_union,Chatturat,6
-LOPBURI,western_union,Khok Charoen,2
-PHITSANULOK,western_union,Bang Krathum,3
-LOPBURI,western_union,Lam Sonthi,2
-KHONKAEN,western_union,Chum Phae,11
-NAKHONSAWAN,western_union,Tha Tako,5
-NAKHONRATCHASIMA,western_union,Ban Lueam,2
-PHITSANULOK,western_union,Nakhon Thai,4
-CHAIYAPHUM,western_union,Khon Sawan,2
-PHICHIT,western_union,Sak Lek,4
-CHAIYAPHUM,western_union,Mueang,15
-CHAIYAPHUM,western_union,Bamnet Narong,4
-PHETCHABUN,western_union,Lom Kao,4
-CHAIYAPHUM,western_union,Muang,1
-PHICHIT,western_union,Bang Mun Nak,7
-CHAIYAPHUM,western_union,Thep Sathit,2
-NAKHONSAWAN,western_union,Phaisali,2
-PHICHIT,western_union,Taphan Hin,6
-KHONKAEN,western_union,Phu Pha Man,2
-CHAIYAPHUM,western_union,Phu Keaw,2
-CHAIYAPHUM,western_union,Phu Khiao,2
-PHETCHABUN,western_union,Si Thep,5
-PHICHIT,western_union,Wang Sai Phun,2
-CHAIYAPHUM,western_union,Khon San,2
-CHAIYAPHUM,western_union,Nong Bua Rawe,4
-NAKHONSAWAN,western_union,Nong Bua,5
-PHITSANULOK,western_union,Noen Maprang,2
-PHETCHABUN,western_union,Nam Nao,1
-CHAIYAPHUM,western_union,Kaset Sombun,3
-CHAIYAPHUM,western_union,Ban Khwao,2
-PHETCHABUN,western_union,Wang Pong,2
-PHETCHABUN,western_union,Lom Sak,10
-PHETCHABUN,western_union,Chon Daen,6
-PHETCHABUN,western_union,Wichian Buri,7
-PHETCHABUN,western_union,Khao Kho,1
-CHAIYAPHUM,western_union,Nong Bua Daeng,5
-PHICHIT,western_union,Tap Khlo,3
-PHICHIT,western_union,Thap Khlo,2
-PHETCHABUN,western_union,Bueng Sam Phan,7
-PHICHIT,western_union,Dong Charoen,1
-CHAIYAPHUM,western_union,Phakdi Chumphon,2
-NAKHONSITHAMMARAT,western_union,Thung Yai,5
-NAKHONSITHAMMARAT,western_union,Nakhon Si Thammarat,18
-NAKHONSITHAMMARAT,western_union,Cha Uat,4
-NAKHONSITHAMMARAT,western_union,Cha-uat,2
-NAKHONSITHAMMARAT,western_union,Thung Song,12
-NAKHONSITHAMMARAT,western_union,Thungsong,1
-NAKHONSITHAMMARAT,western_union,Chulabhorn,1
-NAKHONSITHAMMARAT,western_union,Tham Phannara,1
-NAKHONSITHAMMARAT,western_union,Na Bon,2
-SURATTHANI,western_union,Khian Sa,3
-NAKHONSITHAMMARAT,western_union,Ron Phibun,6
-SAKAEO,western_union,Khao Chakan,1
-NAKHONSITHAMMARAT,western_union,Chawang,9
-SURATTHANI,western_union,Ko Samui,38
-NAKHONSITHAMMARAT,western_union,Hua Sai,6
-NAKHONSITHAMMARAT,western_union,Chaloem Phra Kiat,4
-SURATTHANI,western_union,Khiri Rat Nikhom,5
-SURATTHANI,western_union,Wiang Sa,8
-NAKHONSITHAMMARAT,western_union,Chian Yai,1
-NAKHONSITHAMMARAT,western_union,Lan Saka,2
-SURATTHANI,western_union,Ban Na San,6
-NAKHONSITHAMMARAT,western_union,Phra Phrom,1
-PHETCHABURI,western_union,Nong Ya Plong,1
-PHETCHABURI,western_union,Khao Yoi,3
-NAKHONSITHAMMARAT,western_union,Phipun,2
-SURATTHANI,western_union,Vibhavadi,1
-NAKHONSITHAMMARAT,western_union,Mueang,30
-SURATTHANI,western_union,Ban Na Doem,2
-PHETCHABURI,western_union,Ban Laem,2
-SURATTHANI,western_union,Phunphin,10
-NAKHONSITHAMMARAT,western_union,Phrom Khiri,2
-NAKHONSITHAMMARAT,western_union,Pak Phanang,7
-PHETCHABURI,western_union,Mueang,14
-CHUMPHON,western_union,Phato,2
-PRACHUAPKHIRIKHAN,western_union,Mueang,11
-PHETCHABURI,western_union,Kaeng Krachan,2
-SIRACHA,western_union,Surasak,1
-PHETCHABURI,western_union,Ban Lat,4
-RANONG,western_union,La Un,2
-NAKHONSITHAMMARAT,western_union,Nopphitam,1
-SURATTHANI,western_union,Chaiya,5
-PHETCHABURI,western_union,Tha Yang,6
-SURATTHANI,western_union,Tha Chang,4
-NAKHONSITHAMMARAT,western_union,Tha Sala,7
-CHANTHABURI,western_union,Soi Dao,5
-BANGLAMUNG,western_union,Takhiantia,1
-RANONG,western_union,Kra Buri,2
-SURATTHANI,western_union,Kanchanadit,6
-BANGLAMUNG,western_union,Nongplalai,1
-BANGLAMUNG,western_union,Nakluea,3
-SURATTHANI,western_union,Tha Chana,3
-RANONG,western_union,Kraburi,1
-CHUMPHON,western_union,Lamae,4
-BANGLAMUNG,western_union,Nongprue,2
-SURATTHANI,western_union,Ka De,1
-CHUMPHON,western_union,Sawi,7
-PHETCHABURI,western_union,Cha Am,5
-CHUMPHON,western_union,Lang Suan,8
-PHETCHABURI,western_union,Cha-am,2
-NAKHONSITHAMMARAT,western_union,Sichon,6
-CHANTHABURI,western_union,Pong Nam Ron,4
-SURATTHANI,western_union,Don Sak,6
-CHUMPHON,western_union,Thung Tako,2
-CHANTHABURI,western_union,Kaeng Hang Maeo,1
-PRACHUAPKHIRIKHAN,western_union,Huahin,1
-RAYONG,western_union,Khao Chamao,1
-TRAT,western_union,Bo Rai,2
-CHONBURI,western_union,Pattaya,1
-CHANTHABURI,western_union,Khao Khitchakut,2
-CHONBURI,western_union,Banglamung,5
-CHUMPHON,western_union,Mueang,17
-RAYONG,western_union,Wang Chan,4
-NAKHONSITHAMMARAT,western_union,Khanom,4
-CHONBURI,western_union,A Banglamung,1
-CHANTHABURI,western_union,Makham,2
-CHANTHABURI,western_union,Na Yai Am,5
-PRACHUAPKHIRIKHAN,western_union,Pran Buri,11
-CHONBURI,western_union,Sattahip,14
-CHUMPHON,western_union,Tha Sae,5
-RAYONG,western_union,Klaeng,8
-RAYONG,western_union,Nikhom Phatthana,6
-CHANTHABURI,western_union,Tha Mai,6
-RAYONG,western_union,Ban Khai,4
-PRACHUAPKHIRIKHAN,western_union,Sam Roi Yot,2
-CHUMPHON,western_union,Pathio,7
-RAYONG,western_union,Ban Chang,7
-TRAT,western_union,Khao Saming,6
-RAYONG,western_union,Mueang,39
-RAYONG,western_union,A. Banchang,1
-CHANTHABURI,western_union,Laem Sing,4
-TRAT,western_union,Mueang,9
-CHANTHABURI,western_union,Khlung,5
-TRAT,western_union,Khlong Yai,4
-PRACHUAPKHIRIKHAN,western_union,Kui Buri,4
-PRACHUAPKHIRIKHAN,western_union,Bang Saphan,9
-PRACHUAPKHIRIKHAN,western_union,Bang Saphan Noi,4
-KOSAMUI,western_union,Maret,1
-MUEANGRAYONG,western_union,Phe,1
-TRAT,western_union,Laem Ngop,1
-PRACHUAPKHIRIKHAN,western_union,Thap Sakae,3
-KOSAMUI,western_union,Bophut,1
-SURATTHANI,western_union,Ko Pha-ngan,6
-SURATTHANI,western_union,Ko Pha Ngan,9
-SURATTHANI,western_union,Ko Pangan,1
-TRAT,western_union,Ko Chang,7
-SURATTHANI,western_union,Ko Phangan,1
-BANGKHAE,western_union,Bangkhae,1
-NAKHONSITHAMMARAT,western_union,Bang Khan,2
-KRABI,western_union,Khlong Thom,2
-KRABI,western_union,Ko Lanta,7
-TRANG,western_union,Ratsada,4
-TRANG,western_union,Sikao,4
-TRANG,western_union,Trang,9
-TRANG,western_union,Wang Wiset,1
-TRANG,western_union,Huai Yot,8
-PHATTHALUNG,western_union,Pa Phayom,5
-TRANG,western_union,Kantang,4
-TRANG,western_union,Na Yong,4
-PHATTHALUNG,western_union,Si Banphot,2
-TRANG,western_union,Mueang,17
-PHATTHALUNG,western_union,Khuan Khanun,6
-PHATTHALUNG,western_union,Phatthalung,2
-SONGKHLA,western_union,Ranot,6
-PHATTHALUNG,western_union,Srinagarindra,1
-TRANG,western_union,Yan Ta Khao,4
-TRANG,western_union,Hat Samran,1
-SONGKHLA,western_union,Krasae Sin,2
-PHATTHALUNG,western_union,Kong Ra,2
-TRANG,western_union,Palian,3
-SONGKHLA,western_union,Sathing Phra,4
-PHATTHALUNG,western_union,Khao Chaison,4
-PHATTHALUNG,western_union,Bang Kaeo,3
-SATUN,western_union,Thung Wa,2
-SATUN,western_union,Mueang,8
-PHATTHALUNG,western_union,Tamot,3
-PHATTHALUNG,western_union,Pak Phayun,3
-PHATTHALUNG,western_union,Pa Bon,3
-SONGKHLA,western_union,Singhanakhon,5
-LANGU,western_union,Paknam,1
-SATUN,western_union,La Ngu,3
-SATUN,western_union,La-ngu,2
-SATUN,western_union,Khuan Kalong,5
-SONGKHLA,western_union,Rattaphum,5
-SONGKHLA,western_union,Khuan Niang,1
-HATYAI,western_union,Khohong,1
-SONGKHLA,western_union,Mueang,22
-SATUN,western_union,Tha Phae,2
-SONGKHLA,western_union,Bang Klam,1
-SONGKHLA,western_union,Hat Yai,59
-SATUN,western_union,Khuan Don,2
-SONGKHLA,western_union,Na Mom,1
-SONGKHLA,western_union,Khlong Hoi Khong,2
-SONGKHLA,western_union,Sadao,22
-SONGKHLA,western_union,Chana,5
-PATTANI,western_union,Mueang,12
-PATTANI,western_union,Yaring,1
-PATTANI,western_union,Panare,1
-PATTANI,western_union,Pattani,2
-PATTANI,western_union,Mayo,3
-PATTANI,western_union,Khok Pho,4
-PATTANI,western_union,Nong Chik,2
-SONGKHLA,western_union,Na Thawi,6
-SONGKHLA,western_union,Thepha,4
-PATTANI,western_union,Sai Buri,2
-PATTANI,western_union,Yarang,3
-NARATHIWAT,western_union,Mueang,6
-NARATHIWAT,western_union,Narathiwat,1
-NARATHIWAT,western_union,Tak Bai,4
-YALA,western_union,Mueang,9
-NARATHIWAT,western_union,Bacho,2
-PATTANI,western_union,Kapho,1
-SONGKHLA,western_union,Saba Yoi,4
-PATTANI,western_union,Mai Kaen,1
-NARATHIWAT,western_union,Yi Ngo,1
-NARATHIWAT,western_union,Ra Ngae,2
-NARATHIWAT,western_union,Ra-ngae,1
-NARATHIWAT,western_union,Rueso,2
-YALA,western_union,Kabang,1
-YALA,western_union,Raman,4
-NARATHIWAT,western_union,Su Ngai Kolok,3
-NARATHIWAT,western_union,Su-ngai Kolok,2
-NARATHIWAT,western_union,Su Ngai Padi,3
-NARATHIWAT,western_union,Chanae,1
-YALA,western_union,Bannang Sata,4
-NARATHIWAT,western_union,Si Sakhon,2
-NARATHIWAT,western_union,Waeng,2
-NARATHIWAT,western_union,Sukhirin,1
-YALA,western_union,Than To,2
+41,western_union,Ban Phue,5
+43,western_union,Michai,1
+14,western_union,Bangphra-in,1
+14,western_union,Phranakhonsiayutthaya,1
+31,western_union,Nong Ki,4
+14,western_union,Uthai,9
+14,western_union,Bang Ban,2
+14,western_union,Mueang,2
+14,western_union,Phak Hai,4
+30,western_union,Khon Buri,7
+14,western_union,A. Pra Nakorn Sri Ayutthaya,1
+31,western_union,Lam Plai Mat,5
+26,western_union,Ban Na,5
+31,western_union,Khu Mueang,5
+31,western_union,Nong Hong,2
+53,western_union,Laplae,3
+72,western_union,Nong Ya Sai,2
+44,western_union,Chuen Chom,1
+53,western_union,Tha Pla,2
+53,western_union,Mueang,18
+19,western_union,Nong Khae,11
+40,western_union,Kranuan,6
+62,western_union,Kosamphi Nakhon,1
+41,western_union,Nam Som,3
+15,western_union,Pa Mok,3
+53,western_union,Uttaradit,2
+44,western_union,Yang Sisurat,1
+72,western_union,Si Prachan,3
+53,western_union,Ban Khok,2
+53,western_union,Fak Tha,2
+31,western_union,Phutthaisong,4
+44,western_union,Chiang Yuen,5
+44,western_union,Borabue,4
+41,western_union,Kut Chap,3
+41,western_union,Mueng,1
+30,western_union,Wang Nam Khiao,6
+42,western_union,Chiang Khan,6
+41,western_union,Non Sa At,2
+30,western_union,Nong Bun Mak,2
+14,western_union,Phachi,4
+30,western_union,Huai Thalaeng,2
+15,western_union,Wiset Chai Chan,4
+44,western_union,Kosum Phisa,4
+14,western_union,Maha Rat,1
+64,western_union,Sawankhalok,5
+14,western_union,Bang Pahan,2
+64,western_union,Ban Dan Lan Hoi,2
+19,western_union,Wihan Daeng,2
+15,western_union,Samko,2
+19,western_union,Nongkhae,1
+62,western_union,Khlong Lan,2
+62,western_union,Phran Kratai,3
+62,western_union,Kamphaeng Phet,5
+18,western_union,Hankha,7
+62,western_union,Mueang,14
+44,western_union,Kut Rang,1
+30,western_union,Chok Chai,6
+40,western_union,Khao Suan Kwang,4
+64,western_union,Si Nakhon,4
+64,western_union,Mueang,9
+15,western_union,Pho Thong,4
+61,western_union,Huai Khot,1
+15,western_union,Mueang,5
+44,western_union,Kosum Phisai,2
+18,western_union,Noen Kham,1
+44,western_union,Na Chueak,4
+64,western_union,Si Samrong,4
+19,western_union,Mueang,14
+15,western_union,Chaiyo,2
+14,western_union,Tha Ruea,6
+53,western_union,Phichai,8
+61,western_union,Nong Chang,6
+41,western_union,Nong Wua So,5
+64,western_union,Sukhothai,2
+72,western_union,Doem Bang Nang Buat,4
+53,western_union,Tron,4
+39,western_union,Suwannakhuha,3
+60,western_union,Chumtabong,1
+19,western_union,Nong Saeng,2
+31,western_union,Na Pho,2
+40,western_union,Nam Phong,8
+60,western_union,Mae Wong,1
+15,western_union,Sawaeng Ha,2
+62,western_union,Muaeng,1
+72,western_union,Sam Chuk,4
+30,western_union,Lam Thamenchai,1
+41,western_union,Nong Saeng,2
+61,western_union,Lan Sak,1
+40,western_union,Sam Sung,1
+30,western_union,Chum Phuang,3
+62,western_union,Pang Sila Thong,1
+19,western_union,Don Phut,1
+53,western_union,Nam Pat,4
+19,western_union,Ban Mo,4
+19,western_union,Sao Hai,4
+17,western_union,Khai Bang Rachan,3
+30,western_union,Chakkarat,4
+19,western_union,Kaeng Khoi,9
+30,western_union,Pak Thong Chai,5
+40,western_union,Pueai Noi,2
+31,western_union,Ban Mai Chaiyaphot,1
+14,western_union,Ban Phraek,1
+17,western_union,Tha Chang,1
+18,western_union,Chai Nat,5
+18,western_union,Nong Ma Mong,1
+53,western_union,Thong Saen Khan,3
+17,western_union,Bang Rachan,2
+19,western_union,Nong Don,2
+60,western_union,Lat Yao,6
+30,western_union,Pak Chong,13
+17,western_union,Phrom Buri,2
+39,western_union,Mueang,10
+40,western_union,Nong Song Hong,5
+64,western_union,Khiri Mat,2
+30,western_union,Prathai,4
+39,western_union,Nongbua Lumphoo,9
+39,western_union,Na Klang,7
+18,western_union,Sankhaburi,4
+30,western_union,Phimai,5
+19,western_union,Muak Lek,6
+17,western_union,Mueang,6
+24,western_union,Nongsarai,1
+19,western_union,Chaloem Phra Kiat,3
+62,western_union,Khlong Khlung,6
+16,western_union,Tha Wung,7
+30,western_union,Chaloem Phra Kiat,1
+16,western_union,Mueang,27
+61,western_union,Thap Than,1
+42,western_union,Na Duang,2
+19,western_union,Phra Phutthabat,6
+61,western_union,Nong Khayang,1
+16,western_union,Lop Buri,6
+42,western_union,Mueang,13
+18,western_union,Wat Sing,4
+40,western_union,Ubolratana,4
+64,western_union,Kong Krailat,5
+16,western_union,Mueng Lopburi,1
+63,western_union,Muaklek,1
+42,western_union,Tha Li,2
+62,western_union,Khanu Woralaksaburi,11
+30,western_union,Non Daeng,2
+18,western_union,Mueang,6
+39,western_union,Non Sang,2
+61,western_union,Sawang Arom,3
+30,western_union,Naimueang,1
+40,western_union,Ban Phai,7
+17,western_union,In Buri,5
+30,western_union,Non Sung,6
+61,western_union,Namsuem,1
+30,western_union,Kham Thale So,3
+62,western_union,Lan Krabue,4
+39,western_union,Na Wang,1
+61,western_union,Mueang,6
+30,western_union,Sida,2
+30,western_union,Sung Noen,4
+18,western_union,Sapphaya,2
+18,western_union,Manorom,3
+62,western_union,Sai Thong Watthana,2
+30,western_union,Sikhio,8
+62,western_union,Sai Ngam,2
+16,western_union,Phatthana Nikhom,6
+40,western_union,Phon,5
+65,western_union,Phrom Phiram,6
+40,western_union,Non Sila,1
+60,western_union,Phayuha Khiri,5
+60,western_union,Mueang,27
+60,western_union,Takhli,8
+40,western_union,Nong Ruea,6
+60,western_union,Krok Phra,2
+60,western_union,Nakhonsawantok,1
+16,western_union,Khok Samrong,5
+42,western_union,Phu Ruea,2
+16,western_union,Ban Mi,4
+19,western_union,Wang Muang,2
+40,western_union,Chonnabot,2
+42,western_union,Erawan,2
+42,western_union,Na Haeo,2
+40,western_union,Bangplad,1
+65,western_union,Bang Rakam,6
+40,western_union,Phra Yuen,3
+40,western_union,Ban Fang,2
+30,western_union,Bua Yai,5
+39,western_union,Si Bun Rueang,5
+65,western_union,Chat Trakan,2
+42,western_union,Wang Saphung,6
+30,western_union,Non Thai,5
+60,western_union,Banphot Phisai,5
+40,western_union,Waeng Yai,3
+30,western_union,Khong,2
+62,western_union,Bueng Samakkhi,2
+40,western_union,Waeng Noi,2
+42,western_union,Pha Khao,2
+60,western_union,Kao Liao,2
+40,western_union,Mancha Khiri,5
+30,western_union,Kham Sakaesaeng,3
+65,western_union,Wat Bot,2
+19,western_union,Muak Leak,1
+40,western_union,Nong Na Kham,2
+40,western_union,Phu Wiang,5
+60,western_union,Muangnakhonsawan,1
+42,western_union,Dan Sai,4
+40,western_union,Khok Pho Chai,1
+66,western_union,Wachirabarami,1
+42,western_union,Nong Hin,2
+30,western_union,Dan Khun Thot,7
+42,western_union,Phu Luang,2
+66,western_union,Sam Ngam,3
+36,western_union,Ban Thaen,3
+66,western_union,Bueng Na Rang,1
+66,western_union,Phichit,3
+65,western_union,Wang Thong,7
+16,western_union,Sa Bot,2
+60,western_union,Chum Saeng,6
+40,western_union,Naimueang,1
+30,western_union,Kaeng Sanam Nang,3
+42,western_union,Phu Kradueng,2
+66,western_union,Pho Prathap Chang,3
+16,western_union,Chai Badan,6
+66,western_union,Pho Thale,3
+36,western_union,Kaeng Khro,6
+60,western_union,Tak Fa,4
+16,western_union,Nong Muang,2
+16,western_union,Tha Luang,1
+30,western_union,Phra Thong Kham,1
+40,western_union,Si Chomphu,2
+30,western_union,Thepharak,1
+66,western_union,Mueang,8
+36,western_union,Chatturat,6
+16,western_union,Khok Charoen,2
+65,western_union,Bang Krathum,3
+16,western_union,Lam Sonthi,2
+40,western_union,Chum Phae,11
+60,western_union,Tha Tako,5
+30,western_union,Ban Lueam,2
+65,western_union,Nakhon Thai,4
+36,western_union,Khon Sawan,2
+66,western_union,Sak Lek,4
+36,western_union,Mueang,15
+36,western_union,Bamnet Narong,4
+67,western_union,Lom Kao,4
+36,western_union,Muang,1
+66,western_union,Bang Mun Nak,7
+36,western_union,Thep Sathit,2
+60,western_union,Phaisali,2
+66,western_union,Taphan Hin,6
+40,western_union,Phu Pha Man,2
+36,western_union,Phu Keaw,2
+36,western_union,Phu Khiao,2
+67,western_union,Si Thep,5
+66,western_union,Wang Sai Phun,2
+36,western_union,Khon San,2
+36,western_union,Nong Bua Rawe,4
+60,western_union,Nong Bua,5
+65,western_union,Noen Maprang,2
+67,western_union,Nam Nao,1
+36,western_union,Kaset Sombun,3
+36,western_union,Ban Khwao,2
+67,western_union,Wang Pong,2
+67,western_union,Lom Sak,10
+67,western_union,Chon Daen,6
+67,western_union,Wichian Buri,7
+67,western_union,Khao Kho,1
+36,western_union,Nong Bua Daeng,5
+66,western_union,Tap Khlo,3
+66,western_union,Thap Khlo,2
+67,western_union,Bueng Sam Phan,7
+66,western_union,Dong Charoen,1
+36,western_union,Phakdi Chumphon,2
+80,western_union,Thung Yai,5
+80,western_union,Nakhon Si Thammarat,18
+80,western_union,Cha Uat,4
+80,western_union,Cha-uat,2
+80,western_union,Thung Song,12
+80,western_union,Thungsong,1
+80,western_union,Chulabhorn,1
+80,western_union,Tham Phannara,1
+80,western_union,Na Bon,2
+84,western_union,Khian Sa,3
+80,western_union,Ron Phibun,6
+27,western_union,Khao Chakan,1
+80,western_union,Chawang,9
+84,western_union,Ko Samui,38
+80,western_union,Hua Sai,6
+80,western_union,Chaloem Phra Kiat,4
+84,western_union,Khiri Rat Nikhom,5
+84,western_union,Wiang Sa,8
+80,western_union,Chian Yai,1
+80,western_union,Lan Saka,2
+84,western_union,Ban Na San,6
+80,western_union,Phra Phrom,1
+76,western_union,Nong Ya Plong,1
+76,western_union,Khao Yoi,3
+80,western_union,Phipun,2
+84,western_union,Vibhavadi,1
+80,western_union,Mueang,30
+84,western_union,Ban Na Doem,2
+76,western_union,Ban Laem,2
+84,western_union,Phunphin,10
+80,western_union,Phrom Khiri,2
+80,western_union,Pak Phanang,7
+76,western_union,Mueang,14
+86,western_union,Phato,2
+77,western_union,Mueang,11
+76,western_union,Kaeng Krachan,2
+44,western_union,Surasak,1
+76,western_union,Ban Lat,4
+85,western_union,La Un,2
+80,western_union,Nopphitam,1
+84,western_union,Chaiya,5
+76,western_union,Tha Yang,6
+84,western_union,Tha Chang,4
+80,western_union,Tha Sala,7
+22,western_union,Soi Dao,5
+55,western_union,Takhiantia,1
+85,western_union,Kra Buri,2
+84,western_union,Kanchanadit,6
+55,western_union,Nongplalai,1
+55,western_union,Nakluea,3
+84,western_union,Tha Chana,3
+85,western_union,Kraburi,1
+86,western_union,Lamae,4
+55,western_union,Nongprue,2
+84,western_union,Ka De,1
+86,western_union,Sawi,7
+76,western_union,Cha Am,5
+86,western_union,Lang Suan,8
+76,western_union,Cha-am,2
+80,western_union,Sichon,6
+22,western_union,Pong Nam Ron,4
+84,western_union,Don Sak,6
+86,western_union,Thung Tako,2
+22,western_union,Kaeng Hang Maeo,1
+77,western_union,Huahin,1
+21,western_union,Khao Chamao,1
+23,western_union,Bo Rai,2
+20,western_union,Pattaya,1
+22,western_union,Khao Khitchakut,2
+20,western_union,Banglamung,5
+86,western_union,Mueang,17
+21,western_union,Wang Chan,4
+80,western_union,Khanom,4
+20,western_union,A Banglamung,1
+22,western_union,Makham,2
+22,western_union,Na Yai Am,5
+77,western_union,Pran Buri,11
+20,western_union,Sattahip,14
+86,western_union,Tha Sae,5
+21,western_union,Klaeng,8
+21,western_union,Nikhom Phatthana,6
+22,western_union,Tha Mai,6
+21,western_union,Ban Khai,4
+77,western_union,Sam Roi Yot,2
+86,western_union,Pathio,7
+21,western_union,Ban Chang,7
+23,western_union,Khao Saming,6
+21,western_union,Mueang,39
+21,western_union,A. Banchang,1
+22,western_union,Laem Sing,4
+23,western_union,Mueang,9
+22,western_union,Khlung,5
+23,western_union,Khlong Yai,4
+77,western_union,Kui Buri,4
+77,western_union,Bang Saphan,9
+77,western_union,Bang Saphan Noi,4
+27,western_union,Maret,1
+21,western_union,Phe,1
+23,western_union,Laem Ngop,1
+77,western_union,Thap Sakae,3
+27,western_union,Bophut,1
+84,western_union,Ko Pha-ngan,6
+84,western_union,Ko Pha Ngan,9
+84,western_union,Ko Pangan,1
+23,western_union,Ko Chang,7
+84,western_union,Ko Phangan,1
+10,western_union,Bangkhae,1
+80,western_union,Bang Khan,2
+81,western_union,Khlong Thom,2
+81,western_union,Ko Lanta,7
+92,western_union,Ratsada,4
+92,western_union,Sikao,4
+92,western_union,Trang,9
+92,western_union,Wang Wiset,1
+92,western_union,Huai Yot,8
+93,western_union,Pa Phayom,5
+92,western_union,Kantang,4
+92,western_union,Na Yong,4
+93,western_union,Si Banphot,2
+92,western_union,Mueang,17
+93,western_union,Khuan Khanun,6
+93,western_union,Phatthalung,2
+90,western_union,Ranot,6
+93,western_union,Srinagarindra,1
+92,western_union,Yan Ta Khao,4
+92,western_union,Hat Samran,1
+90,western_union,Krasae Sin,2
+93,western_union,Kong Ra,2
+92,western_union,Palian,3
+90,western_union,Sathing Phra,4
+93,western_union,Khao Chaison,4
+93,western_union,Bang Kaeo,3
+91,western_union,Thung Wa,2
+91,western_union,Mueang,8
+93,western_union,Tamot,3
+93,western_union,Pak Phayun,3
+93,western_union,Pa Bon,3
+90,western_union,Singhanakhon,5
+52,western_union,Paknam,1
+91,western_union,La Ngu,3
+91,western_union,La-ngu,2
+91,western_union,Khuan Kalong,5
+90,western_union,Rattaphum,5
+90,western_union,Khuan Niang,1
+14,western_union,Khohong,1
+90,western_union,Mueang,22
+91,western_union,Tha Phae,2
+90,western_union,Bang Klam,1
+90,western_union,Hat Yai,59
+91,western_union,Khuan Don,2
+90,western_union,Na Mom,1
+90,western_union,Khlong Hoi Khong,2
+90,western_union,Sadao,22
+90,western_union,Chana,5
+94,western_union,Mueang,12
+94,western_union,Yaring,1
+94,western_union,Panare,1
+94,western_union,Pattani,2
+94,western_union,Mayo,3
+94,western_union,Khok Pho,4
+94,western_union,Nong Chik,2
+90,western_union,Na Thawi,6
+90,western_union,Thepha,4
+94,western_union,Sai Buri,2
+94,western_union,Yarang,3
+96,western_union,Mueang,6
+96,western_union,Narathiwat,1
+96,western_union,Tak Bai,4
+95,western_union,Mueang,9
+96,western_union,Bacho,2
+94,western_union,Kapho,1
+90,western_union,Saba Yoi,4
+94,western_union,Mai Kaen,1
+96,western_union,Yi Ngo,1
+96,western_union,Ra Ngae,2
+96,western_union,Ra-ngae,1
+96,western_union,Rueso,2
+95,western_union,Kabang,1
+95,western_union,Raman,4
+96,western_union,Su Ngai Kolok,3
+96,western_union,Su-ngai Kolok,2
+96,western_union,Su Ngai Padi,3
+96,western_union,Chanae,1
+95,western_union,Bannang Sata,4
+96,western_union,Si Sakhon,2
+96,western_union,Waeng,2
+96,western_union,Sukhirin,1
+95,western_union,Than To,2

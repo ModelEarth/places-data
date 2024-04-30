@@ -1,6 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 108,amcal_au,Amcal+ Pharmacy Nightcliff Coconut Grove,"159 Dick Ward Drive, Coconut Grove NT 810",Coconut Grove,NT,,AU,+61 8 8985 1538,https://amcal.com.au/store/108/NT/amcal-max-nightcliff/,Mo-Fr 09:00-18:00; Sa 09:00-17:00; Su 10:00-15:00,Amcal,Q63367373
 109,amcal_au,Amcal+ Pharmacy Casuarina,"3/11 Vanderlin Drive, Casuarina NT 810",Casuarina,NT,,AU,+61 8 8927 7857,https://amcal.com.au/store/109/NT/amcal-max-casuarina/,Mo-Fr 08:00-21:00; Sa-Su 09:00-19:00,Amcal,Q63367373
+845,angus_and_coote_au,Darwin (NT),"SH 239 Casuarina Square, 247 Trower Rd, Casuarina NT 810",Casuarina,Northern Territories,,AU,+61 8 8927 8045,https://www.anguscoote.com.au/stores/darwin-nt,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-15:00,Angus & Coote,Q18162112
 8796097445911,best_and_less_au,Casuarina,"Casuarina Square, 247 Trower Rd, Casuarina, Northern Territory, 810",Casuarina,NT,,AU,+61 8 8945 9357,https://www.bestandless.com.au/store/Casuarina,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-15:00,Best & Less,Q4896542
 88,betts_au,BETTS CASUARINA,,Casuarina,NT,,AU,+61 400 770 413,,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-15:00,Betts,Q118555401
 108,betts_au,AIRFLEX CASUARINA - Selected Betts Kids School Shoes,,Casuarina,NT,,AU,+61 414 157 158,,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 11:00-15:00,Betts,Q118555401
@@ -20,14 +21,22 @@ Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,Wik
 1908,coles_au,Coles Express Casuarina (nt),,Casuarina,NT,,AU,+61 8 8968 5528,,,Coles Express,Q5144653
 9426,donut_king_au,Donut King Casuarina Square,17/247 Trower Road,Nakara,NT,,AU,+61 8 7915 4512,,,Donut King,Q5296921
 461,dusk_au,dusk Casuarina,,Casuarina,NT,,AU,,https://www.dusk.com.au/store-locator/dusk-casuarina/,,dusk,Q120669167
+91DA,forty_winks_au,Forty Winks Darwin,,Millner,Northern Territory,,AU,+61 8 8923 1118,https://www.fortywinks.com.au/store-finder/fn-qld/darwin,Mo-Fr 09:00-17:00; Sa 09:00-16:00; Su 10:00-16:00,Forty Winks,Q106283438
 682,just_cuts,Casuarina,,Casuarina,NT,,AU,+61 8 8945 4126,https://www.justcuts.com.au/Australian-Salons/Casuarina?sid=682,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-15:00,Just Cuts,Q116784479
 11801,lovisa,Lovisa,,Casuarina,NT,,AU,+61 8 6103 5131,,,Lovisa,Q106298409
 https://www.nandos.com.au/restaurants/nt/casuarina-nt,nandos,CASUARINA NT,,Casuarina,NT,,AU,+61 1300 626 367,https://www.nandos.com.au/restaurants/nt/casuarina-nt,,Nando's,Q3472954
 7502,petstock_au,Petstock Darwin,,Millner Darwin,NT,,AU,+61 8 8985 1265,https://www.petstock.com.au/pages/store/petstock-darwin,Mo-Th 09:00-17:30; Fr 09:00-19:00; Sa-Su 09:00-17:00,Petstock,Q106540728
+JB-601,retail_apparel_group,Johnny Bigg Casuarina,"Shop GD246, Casuarina Square, 247 Tower Road",Casuarina,Northern Territory,,AU,+61 8 8901 7975,https://www.johnnybigg.com.au/au/store/casuarina,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-15:00,Johnny Bigg,Q113469024
+TC-601,retail_apparel_group,Tarocash Casuarina,"Shop GD 217 Casuarina Square, 247 Trower Road",Casuarina,Northern Territory,,AU,+61 8 8901 7973,https://www.tarocash.com.au/au/store/casuarina,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-15:00,Tarocash,Q7686519
+YD-751,retail_apparel_group,yd. Casuarina,"Shop Gd229, Casuarina Square, 247 Trower Road",Casuarina,Northern Territory,,AU,+61 8 8901 7976,https://www.yd.com.au/au/store/casuarina,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:30; Su 10:00-15:00,yd.,Q113469019
+CN-601,retail_apparel_group,Connor Casuarina,"Shop GD 234/5, Casuarina Square, 247 Trower Road",Casuarina,Northern Territory,,AU,+61 8 8901 7974,https://www.connor.com.au/au/store/casuarina,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-15:00,Connor,Q113468988
+RW-601,retail_apparel_group,Rockwear Casuarina,"Shop GD054/5 Casuarina Square, 247 Tower Road",Casuarina,Northern Territory,,AU,+61 8 8901 7977,https://www.rockwear.com.au/store/casuarina,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-15:00,Rockwear,Q113469029
 4563,sportsgirl_au,DARWIN,,Casuarina,NT,,AU,+61 8 8945 0125,/store-locator/nt/darwin-4563,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-15:00,Sportsgirl,Q7579970
 GUV1,telstra_au,Casuarina,,Casuarina,NT,,AU,+61 1800 729 471,,Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-15:00,Telstra,Q721162
 801,ultra_tune_au,Ultra Tune Casuarina,,CASUARINA,NT,,AU,+61 8 8914 6722,https://www.ultratune.com.au/store/ultra-tune-casuarina,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Ultra Tune,Q29025649
 ,visa,,,NIGHTCLIFF,NT,,AU,,,,,
+,visa,,,COCUNUT GROVE,NORTHERN TERRITORY,,AU,,,,,
 ,visa,,,CASUARINA,NT,,AU,,,,,
+,visa,,,CASUARINA,NORTHERN TERRITORY,,AU,,,,,
 ,visa,,,CASUARINA,NT,,AU,,,,,
 ,visa,,,CASUARINA,NT,,AU,,,,,

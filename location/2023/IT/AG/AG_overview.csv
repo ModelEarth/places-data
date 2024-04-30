@@ -1,4 +1,6 @@
 City,Place Name,Zipcode,Name
+Bari,avis,,unknown,Avis Italy Bari
+"Agrigento, Sicily",avis,,unknown,"Avis Italy Agrigento, Sicily"
 AGRIGENTO,bmw_group,,unknown,AD PUGLIESE SPA
 unknown,conad_it,VIALE ARGENTINA SN SNC 92027 LICATA,unknown,Conad Superstore
 unknown,conad_it,Viale Leonardo Sciascia 180 d/e/f 92100 AGRIGENTO,unknown,unknown
@@ -19,8 +21,11 @@ unknown,conad_it,LARGO BARONE GIACOMO I BONANNO COLONNA 12-13-14-15 92024 CANICA
 unknown,conad_it,VIA FALCONE E BORSELLINO SNC 92020 RACALMUTO,unknown,Conad City
 unknown,conad_it,Via Giacomo Matteotti 9 92025 CASTELTERMINI,unknown,Conad City
 unknown,conad_it,VIA CAMPANIA 18/20 92020 SAN GIOVANNI GEMINI,unknown,Conad
+Triggiano,deichmann,,unknown,DEICHMANN negozio Triggiano Contrada Giannavello
+Sciacca (AG),deichmann,,unknown,DEICHMANN negozio Sciacca (AG) Viale Siena 1
 Agrigento,gamestop_it,,unknown,AGRIGENTO
 Agrigento - Loc. Villaseta,giunti_al_punto_it,Centro Commerciale Città Dei Templi Loca Via Fosse Ardeatine  92100 Agrigento - Loc. Villaseta AG,unknown,Libreria Giunti al Punto Agrigento
+Triggiano,giunti_al_punto_it,Contrada Giannavello C/o C.c. Bariblù 70019 Triggiano Bari,unknown,Libreria Giunti al Punto Triggiano
 Sciacca,giunti_al_punto_it,Via Garibaldi 1 92019 Sciacca AG,unknown,Libreria Giunti al Punto Sciacca
 SCIACCA,moneygram,,unknown,POSTA MULTISERVIZI
 MENFI,moneygram,,unknown,TP MILLUSIANA VIAGGI
@@ -53,6 +58,11 @@ SCIACCA,q8_italia,,unknown,Q8
 unknown,remax_it,Via Leonardo Sciascia 162 92100 Agrigento AG Italia,unknown,RE/MAX Casa Club 3
 unknown,remax_it,Corso Vittorio Veneto 76 92026 Favara AG Italia,unknown,RE/MAX Esperti Immobiliari
 unknown,skoda,,unknown,MERIDIANO S.P.A.
+Bari,tigota_it,,unknown,Tigotà
+Gaggiano,tigota_it,,unknown,Tigotà
+Vigevano,tigota_it,,unknown,Tigotà
+Argenta,tigota_it,,unknown,Tigotà
+Molfetta,vans,,unknown,Vans Store Molfetta
 RAVANUSA,visa,,unknown,unknown
 AGRIGENTO,visa,,unknown,unknown
 RACALMUTO,visa,,unknown,unknown
@@ -101,3 +111,65 @@ BIVONA,visa,,unknown,unknown
 SANTO STEFANO QUISQUINA,visa,,unknown,unknown
 SAN GIOVANNI GEMINI,visa,,unknown,unknown
 CAMMARATA,visa,,unknown,unknown
+Licata,western_union,,unknown,FRATELLI VEDDA SERVIZI POSTALI DI VEDDA
+Ravanusa,western_union,,unknown,MAIDA CALOGERO
+Palma Di Montechiaro,western_union,,unknown,CLEMENTI VINCENZO
+Canicatti,western_union,,unknown,SKY MINI MARKET DI STANIKZAI NOMAN
+Canicatti',western_union,,unknown,ALESSANDRO SFERLAZZA
+Castrofilippo,western_union,,unknown,MANTIONE LILIANA
+Favara,western_union,,unknown,NARDELLI CRISTIANO
+Agrigento,western_union,,unknown,SAFIQ GLOBAL COMMUNICATIONS DI SAFIQUR
+Racalmuto,western_union,,unknown,CARAMAZZA GIOACCHINO
+Porto Empedocle,western_union,,unknown,PULLARA DEBORA
+Aragona,western_union,,unknown,ZAMMUTO PIETRO
+Realmonte,western_union,,unknown,CONSIGLIO PAOLO
+Raffadali,western_union,,unknown,CORREOS TRAVEL VIAGGI E TURISMO
+San Giovanni Gemini,western_union,,unknown,PLATANI TRAVEL DI CIMINNISI GIUSEPPE
+Cattolica Eraclea,western_union,,unknown,AUGELLO VINCENZO FRANCESCO GIUSEPPE
+Casteltermini,western_union,,unknown,CENTRAL POST DI DE MARCO FABIO
+Caltabellotta,western_union,,unknown,PIPIA PINO
+Sciacca,western_union,,unknown,BONO CALOGERO
+Santa Margherita Di Belice,western_union,,unknown,TABACCHERIA VASSALLO DI VASSALLO GASPARE
+Menfi,western_union,,unknown,MILLUSIANA VIAGGI DI NOTO MARIA
+Sambuca Di Sicilia,western_union,,unknown,BONANNO NICOLO
+Ribera,western_union,,unknown,ACCURSIO SAVONA
+Canosa Di Puglia,western_union,,unknown,RAFFAELI VINCENZO
+Barletta,western_union,,unknown,DIVINCENZO LUCIA
+Andria,western_union,,unknown,PORRO SABINA
+Minervino Murge,western_union,,unknown,SCATAMACCHIA SALVATORE
+Trani,western_union,,unknown,TABACCHERIA POZZOPIANO DI DANIELE DI BEN
+Corato,western_union,,unknown,WORLD MAIL EXPRESS
+Bisceglie,western_union,,unknown,ALESSANDRO SOLDANI
+Ruvo Di Puglia,western_union,,unknown,DI BITONTO ALESSIA
+Molfetta,western_union,,unknown,LASORSA LUIGI
+Terlizzi,western_union,,unknown,MALERBA PASQUA
+Gravina In Puglia,western_union,,unknown,MUSSELLA FRANCESCO
+Altamura,western_union,,unknown,CARLO VENTRICELLI AND C S N C
+Bitonto,western_union,,unknown,TABACCHERIA CIOCIA MARIA ROSARIA
+Modugno,western_union,,unknown,CENTRO SERVIZI DI MIRIAM MATTIA
+Bitetto,western_union,,unknown,GAUDIO FRANCESCA
+Bari,western_union,,unknown,RIPARO IL TELEPHONE DI ALI FAISAL LIAQUA
+Palo Del Colle,western_union,,unknown,SALA GIOCHI 2000 DI SCICUTELLA PIETRO
+Giovinazzo,western_union,,unknown,POSTA CENTRALE DI SIGRISI GIANFRANCO
+Cassano Delle Murge,western_union,,unknown,IDEA NOVA
+Bitritto,western_union,,unknown,CARONE DARIO
+Santeramo In Colle,western_union,,unknown,LAZAZZARA MARIA
+Adelfia,western_union,,unknown,PRIDE OF ALOHA DI LIANTONIO MARCO
+Valenzano,western_union,,unknown,CELLULOPOLI DI TOMASICCHIO ADOLFO
+Triggiano,western_union,,unknown,SALLUSTIO CARMELA
+Acquaviva Delle Fonti,western_union,,unknown,CICCARONE LUCIA
+Sannicandro Di Bari,western_union,,unknown,INFOPOINT DI DEL VECCHIO ROSA E CORTIGIA
+Conversano,western_union,,unknown,SE NON GIOCHI NON VINCI DI CASTELLANETA
+Rutigliano,western_union,,unknown,PENSIERI E PAROLE DI ZACCARO V & C SAS
+Noicattaro,western_union,,unknown,CONIUGI ROPPO AND FIGLI SNC
+Mola Di Bari,western_union,,unknown,LA BOTTEGA DEL TABACCO DI CATACCHIO GIOV
+Gioia Del Colle,western_union,,unknown,SERVIZI GLOBALI SRL
+Casamassima,western_union,,unknown,BUSCO ANGELA
+Turi,western_union,,unknown,SPADA FRANCESCO
+Putignano,western_union,,unknown,LOCOROTONDO PIERPAOLO
+Noci,western_union,,unknown,SPERANZA GIOVANNA
+Locorotondo,western_union,,unknown,ROUND TRAVEL DI LOPERFIDO FABIO AND C S.
+Castellana Grotte,western_union,,unknown,TABACCHI FANELLI ANTONIO
+Polignano A Mare,western_union,,unknown,NATOLI LORENZO
+Alberobello,western_union,,unknown,ROUND TRAVEL SRL
+Monopoli,western_union,,unknown,CISTERNINO LEONARDO

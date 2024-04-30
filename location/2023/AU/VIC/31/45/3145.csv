@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+AUSA31450,audi,Audi Penfold Malvern Service,"1852 Malvern Road, Malvern 3145",Malvern,Victoria,,AU,+61 3 9268 1555,,,Audi,Q23317
 RED0007963,australia_post_au,,,MALVERN EAST,VIC,,AU,,,,Australia Post,Q1142936
 RED0008028,australia_post_au,,,MALVERN EAST,VIC,,AU,,,,Australia Post,Q1142936
 329201_PO,australia_post_au,CHADSTONE CENTRE POST SHOP,,MALVERN EAST,VIC,,AU,+61 131318,,,Australia Post,Q1142936
@@ -52,10 +53,12 @@ RED0007951,australia_post_au,,,MALVERN EAST,VIC,,AU,,,,Australia Post,Q1142936
 1007,seven_eleven_au,East Malvern,,East Malvern,VIC,,AU,+61 3 9571 3393,,24/7,7-Eleven,Q259340
 2494331,sheike_au,Chadstone,,Malvern East,VIC,,AU,+61 3 9530 9606,https://www.sheike.com.au/pages/store-chadstone,Mo-We 09:00-17:30; Th-Sa 09:00-21:00; Su 10:00-19:00,SHEIKE,Q117747877
 21796316,the_afl_store_au,AFL Store Chadstone,,Malvern East,VIC,,AU,+61 3 9568 7300,https://www.theaflstore.com.au/pages/the-afl-store-chadstone,,The AFL Store,Q117851311
+18,tommy_hilfiger_au_nz,CHADSTONE,"Shop G076, Chadstone Shopping Centre, 1341 Dandenong Rd, Malvern East, VIC, 3145",Glen Eira,Victoria,,AU,+61 3 9977 2207,https://au.tommy.com/store/chadstone,Mo 10:00-19:00; Tu-Th 09:00-17:30; Fr-Su 09:00-21:00,Tommy Hilfiger,Q634881
 386,ultra_tune_au,Ultra Tune Malvern East,,MALVERN EAST,VIC,,AU,+61 3 9572 1616,https://www.ultratune.com.au/store/ultra-tune-malvern-east,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Ultra Tune,Q29025649
 ,visa,,,HEATHERTON,VIC,,AU,,,,,
 ,visa,,,CAULFIELD EAST,VIC,,AU,,,,,
 ,visa,,,CAULFIELD EAST,VIC,,AU,,,,,
+,visa,,,CAULFIELD EAST,VICTORIA,,AU,,,,,
 ,visa,,,MALVERN,VIC,,AU,,,,,
 ,visa,,,MALVERN EAST,VIC,,AU,,,,,
 ,visa,,,EAST MALVERN,VIC,,AU,,,,,

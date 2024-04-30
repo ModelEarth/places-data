@@ -1,5 +1,6 @@
 City,Place Name,Zipcode,Name
 Ravenna,arcaplanet_it,,unknown,Arcaplanet
+Ravenna,avis,,unknown,Avis Italy Ravenna
 RAVENNA,bmw_group,,unknown,ERREEFFE GROUP SPA Ravenna Motori
 Faenza,brico_io_it,,unknown,FAENZA
 Lugo,brico_io_it,,unknown,LUGO
@@ -49,6 +50,8 @@ unknown,conad_it,VIA MARIO ANGELONI 1 48011 ALFONSINE,unknown,Conad City
 unknown,conad_it,VIA FIUMAZZO 643 48022 LUGO,unknown,Conad City
 unknown,conad_it,VIA GUGLIELMO MARCONI 6 48011 ALFONSINE,unknown,Conad City
 unknown,conad_it,VIA OLINDO GUERRINI 152/M 48123 RAVENNA,unknown,Conad
+Ravenna,deichmann,,unknown,DEICHMANN negozio Ravenna Via Marco Bussato 81
+Faenza,deichmann,,unknown,DEICHMANN negozio Faenza Via Bisaura 1/3
 Ravenna,gamestop_it,,unknown,RAVENNA
 Ravenna,giunti_al_punto_it,Via Camillo Benso Cavour 13 48121 Ravenna RA,unknown,Libreria Giunti al Punto Ravenna
 MASSA LOMBARDA,moneygram,,unknown,NOOR MACELLERIA
@@ -66,6 +69,7 @@ RUSSI,q8_italia,,unknown,Q8
 unknown,remax_it,Viale Vincenzo Randi 102 48121 Ravenna RA Italia,unknown,RE/MAX New Age 2
 Faenza,shell,,unknown,Faenza
 unknown,skoda,,unknown,LINEABLU'S.R.L.
+Ravenna,tigota_it,,unknown,Tigotà
 BAGNACAVALLO,visa,,unknown,unknown
 SOLAROLO,visa,,unknown,unknown
 RAVENNA,visa,,unknown,unknown
@@ -104,4 +108,16 @@ MARINA DI RAVENNA,visa,,unknown,unknown
 SANT'ALBERTO DI RAVENNA,visa,,unknown,unknown
 SANT'ALBERTO,visa,,unknown,unknown
 CASAL BORSETTI-RAVENNA,visa,,unknown,unknown
+Riolo Terme,western_union,,unknown,REMOLLINO GIUSEPPE
+Conselice,western_union,,unknown,SCANDELLARI MARCO
+Solarolo,western_union,,unknown,TABACCHERIA MIKI E CRISTIAN DI SISTI
+Massa Lombarda,western_union,,unknown,TABACCHERIA BORGHI DI NEGRINI
+Faenza,western_union,,unknown,RONCHI LUCA
+Lugo,western_union,,unknown,TABACCHERIA GIRASOLE DI TROMBINI ANNA CH
+Bagnacavallo,western_union,,unknown,PICCHI VERA
+Fusignano,western_union,,unknown,MINGUZZI SIMONE
+Russi,western_union,,unknown,CARTOLERIA TABACCHERIA LOREDANA DI MATTE
+Alfonsine,western_union,,unknown,VECCHI RITA
+Ravenna,western_union,,unknown,CENNI ALBERTO
+Cervia,western_union,,unknown,E SPACIN
 Ravenna,yves_rocher_it,,unknown,Yves Rocher Italia

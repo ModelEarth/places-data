@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+74,agnvet_au,Wellington,"134 Thornton St, Wellington NSW 2820, Australia",Wellington,New South Wales,,AU,+61 2 6845 1133,,,AGnVET,Q119263284
 RED0005940,australia_post_au,,,WELLINGTON,NSW,,AU,,,,Australia Post,Q1142936
 RED0005943,australia_post_au,,,WELLINGTON,NSW,,AU,,,,Australia Post,Q1142936
 RED0005941,australia_post_au,,,WELLINGTON,NSW,,AU,,,,Australia Post,Q1142936
@@ -15,4 +16,5 @@ RED0005937,australia_post_au,,,STUART TOWN,NSW,,AU,,,,Australia Post,Q1142936
 261901,commonwealth_bank_au,Wellington,,Wellington,NSW,,AU,,,,Commonwealth Bank,Q285328
 9500817,mcdonalds_qstore,WELLINGTON NSW,,Wellington,NSW,,AU,+61 2 6845 4377,,Mo-Su 05:00-23:00,McDonald's,Q38076
 10111083,shell,SHELL WELLINGTON,,WELLINGTON,NSW,,AU,+61 2 6845 3127,https://find.shell.com/au/fuel/10111083-shell-wellington,,Shell,Q110716465
+,visa,,,WELLINGTON,NEW SOUTH WALES,,AU,,,,,
 54c8f75de420eb2ac820ca6440d530be,western_union,AUSTRALIA POST,,Wellington,NSW,,AU,+61 1800 501 500,https://location.westernunion.com/au/nsw/wellington/54c8f75de420eb2ac820ca6440d530be,Mo-Fr 09:00-17:00,Western Union,Q861042

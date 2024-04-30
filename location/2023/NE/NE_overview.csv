@@ -38,17 +38,17 @@ UNKNOWN,visa,NIAMEY-BUREAU DE KATAKO,1
 UNKNOWN,visa,AGENCE DE MARADI,1
 UNKNOWN,visa,AGENCE DE TAHOUA,1
 UNKNOWN,visa,AGENCE DE ZINDER,1
-TILLABERI,western_union,Tillabery,4
-TAHOUA,western_union,Tahoua,7
-TAHOUA,western_union,Tahaoua,1
+6,western_union,Tillabery,4
+5,western_union,Tahoua,7
+5,western_union,Tahaoua,1
 NIAMEY,western_union,Niamey,61
-DOSSO,western_union,Doutchi,1
-AGADEZ,western_union,Agadez,6
-MARADI,western_union,Dakoro,1
-ZINDER,western_union,Zinder,10
-MARADI,western_union,Maradi,11
-MARADI,western_union,Tessaoua,1
-MARADI,western_union,Gazaoua,1
-DOSSO,western_union,Gaya,2
-DIFFA,western_union,Diffa,2
+3,western_union,Doutchi,1
+1,western_union,Agadez,6
+4,western_union,Dakoro,1
+7,western_union,Zinder,10
+4,western_union,Maradi,11
+4,western_union,Tessaoua,1
+4,western_union,Gazaoua,1
+3,western_union,Gaya,2
+2,western_union,Diffa,2
 UNKNOWN,western_union,Niamey,1

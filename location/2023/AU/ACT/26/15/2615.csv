@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25408006,aldi_sud_au,ALDI Holt,,,Australian Capital Territory,,AU,+61 132534,https://store.aldi.com.au/act/holt/50-60-hardwick-crescent,"Mo-Th 08:30-20:00; Fr 08:30-20:00,08:30-21:00; Sa-Su 08:30-20:00",ALDI,Q41171672
 AU-1283,anytime_fitness,Anytime Fitness,,Charnwood,ACT,,AU,+61 2 6259 1633,https://anytimefitness.com.au/gyms/au-1283/charnwood-act-2615/,,Anytime Fitness,Q4778364
 RED0005346,australia_post_au,,,DUNLOP,ACT,,AU,,,,Australia Post,Q1142936
 RED0018387,australia_post_au,,,DUNLOP,ACT,,AU,,,,Australia Post,Q1142936
@@ -30,6 +31,7 @@ kippax,lj_hooker_au_nz,LJ Hooker Kippax,,HOLT,ACT,,AU,+61 2 6255 3888,https://ki
 2294,seven_eleven_au,Melba,,Melba (ACT),ACT,,AU,+61 2 6258 7669,,24/7,7-Eleven,Q259340
 2295,seven_eleven_au,Spence,,Spence (ACT),ACT,,AU,+61 2 6258 2997,,24/7,7-Eleven,Q259340
 10110774,shell,SHELL COLES EXPRESS CHARNWOOD,,CHARNWOOD,ACT,,AU,+61 2 5135 9424,https://find.shell.com/au/fuel/10110774-shell-coles-express-charnwood,24/7,Shell,Q110716465
+2670,snap_fitness,Charnwood,"Units 6&7, 6 Charnwood Place",Charnwood,Australian Capital Territory,,AU,+61 408 776 513,https://www.snapfitness.com/au/gyms/charnwood,24/7,Snap Fitness,Q7547254
 TCCAUS0267,the_coffee_club_au,TCC - Kippax Fair,"Shop 32, Kippax Fair, Hardwick Crescent, Holt, ACT, Australia, 2615",Holt,ACT,,AU,+61 2 6132 1501,https://coffeeclub.com.au/pages/store-details?country=Australia&name=kippax-fair,Mo-Sa 08:00-17:00; Su 08:00-16:00,The Coffee Club,Q7726599
 ,visa,,,HOLT,ACT,,AU,,,,,
 ,visa,,,HOLT,ACT,,AU,,,,,
@@ -40,6 +42,7 @@ TCCAUS0267,the_coffee_club_au,TCC - Kippax Fair,"Shop 32, Kippax Fair, Hardwick 
 ,visa,,,FLOREY,ACT,,AU,,,,,
 ,visa,,,CHARNWOOD,ACT,,AU,,,,,
 ,visa,,,CHARNWOOD,ACT,,AU,,,,,
+,visa,,,CHARNWOOD,AUSTRALIAN CAPITAL TERRITORY,,AU,,,,,
 ,visa,,,MELBA,ACT,,AU,,,,,
 ,visa,,,MELBA,ACT,,AU,,,,,
 ,visa,,,MELBA,ACT,,AU,,,,,

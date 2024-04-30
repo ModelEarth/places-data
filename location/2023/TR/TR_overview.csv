@@ -31,129 +31,126 @@ UNKNOWN,alamo,Mardin,1
 UNKNOWN,alamo,Trabzon,1
 UNKNOWN,alamo,Konya,1
 UNKNOWN,alamo,Kayseri,1
-ISTANBUL,alstom,unknown,2
-ANKARA,alstom,unknown,1
-İSTANBUL,apple,Beşiktaş İstanbul,1
-İSTANBUL,apple,Kadıköy İstanbul,1
-İSTANBUL,apple,Üsküdar İstanbul,1
+34,alstom,unknown,2
+06,alstom,unknown,1
+34,apple,Beşiktaş İstanbul,1
+34,apple,Kadıköy İstanbul,1
+34,apple,Üsküdar İstanbul,1
 06,ashley_furniture,Yenimahalle/Ankar,1
 34,ashley_furniture,Basaksehir,1
 16,ashley_furniture,Nilufer,1
-ADANA,audi,Adana,2
-ANKARA,audi,Ankara,3
-ANTALYA,audi,Antalya,2
-AYDIN,audi,Aydın,1
-BURSA,audi,Bursa,1
-CANAKKALE,audi,Çanakkale,1
-CORUM,audi,Çorum,1
-DENIZLI,audi,Denizli,2
-DIYARBAKIR,audi,Diyarbakır,1
-EDIRNE,audi,Edirne ,1
-ERZURUM,audi,Erzurum,1
-ESKISEHIR,audi,Eskişehir,1
-GAZIANTEP,audi,Gaziantep,1
-GAZIANTEP,audi,GAZIANTEP,1
-HATAY,audi,HATAY,1
-ISPARTA,audi,Isparta,1
-MERSIN,audi,Mersin,1
-ISTANBUL,audi,Istanbul,6
-ISTANBUL,audi,ISTANBUL,1
-IZMIR,audi,Izmir,2
-IZMIR,audi,IZMIR,1
-KAYSERI,audi,Kayseri,1
-KOCAELI,audi,Kocaeli,1
-KONYA,audi,Konya,1
-MALATYA,audi,Malatya,1
-MARDIN,audi,MARDIN,1
-MARDIN,audi,Mardin,1
-MUGLA,audi,Muğla,2
-SAKARYA,audi,Sakarya,2
-SAMSUN,audi,Samsun,1
-TEKIRDAG,audi,Tekirdağ,1
-TRABZON,audi,Trabzon,2
-SANLIURFA,audi,Şanlıurfa,1
-ZONGULDAK,audi,Zonguldak,1
-OSMANIYE,audi,Osmaniye,1
+01,audi,Adana,2
+06,audi,Ankara,3
+07,audi,Antalya,2
+09,audi,Aydın,1
+16,audi,Bursa,1
+17,audi,Çanakkale,1
+19,audi,Çorum,1
+20,audi,Denizli,2
+21,audi,Diyarbakır,1
+22,audi,Edirne ,1
+25,audi,Erzurum,1
+26,audi,Eskişehir,1
+27,audi,Gaziantep,1
+27,audi,GAZIANTEP,1
+31,audi,HATAY,1
+32,audi,Isparta,1
+33,audi,Mersin,1
+34,audi,Istanbul,6
+34,audi,ISTANBUL,1
+35,audi,Izmir,2
+35,audi,IZMIR,1
+38,audi,Kayseri,1
+41,audi,Kocaeli,1
+42,audi,Konya,1
+44,audi,Malatya,1
+47,audi,MARDIN,1
+47,audi,Mardin,1
+48,audi,Muğla,2
+54,audi,Sakarya,2
+55,audi,Samsun,1
+59,audi,Tekirdağ,1
+61,audi,Trabzon,2
+63,audi,Şanlıurfa,1
+67,audi,Zonguldak,1
+80,audi,Osmaniye,1
 UNKNOWN,aveda,İSTANBUL,1
 06,aveda,ANKARA,2
 34,aveda,İSTANBUL,2
 34,aveda,ISTANBUL,1
-HACERAPT1451AFENERYOLU,avis,Istanbul,1
-AYDINEVLERMAH,avis,Istanbul,1
-TRABZON,avis,Trabzon,1
-ISTANBUL,avis,Istanbul,3
-MIGROSKARSMELEKAPTNO99B,avis,Yalova,1
-SIVAS,avis,Sivas,2
-ESKISEHIR,avis,Eskisehir,1
-59850CORLUTEKIRDAG,avis,Tekirdag,1
-BEYLINKDUZUBARISMAH,avis,Istanbul,1
-CDNO1ARNAVUTKOY,avis,Istanbul,1
-YBEYAZIDCD,avis,Istanbul,1
-NO7CIZRE,avis,Sirnak,1
-YUREKAPARTMANI,avis,Sirnak,1
-YENMAHYANIAUTOWAX,avis,Siirt,1
-BELEKSERIK,avis,Antalya,1
-SANLIUFRA,avis,Sanliufra,1
-REFAHAPTNO12A,avis,Sanliurfa,1
-NO36ATAKUMSAMSUN,avis,Samsun,1
-BALTURKOTELALTIADAPAZARI,avis,Sakarya,1
-RIZE,avis,Rize,1
-ORDUGIRESUNHAVALIMANI,avis,Ordu,1
-ICHATLARGELENYOLCUSALONU,avis,Nevsehir,1
-DALAMANMUGLA,avis,Dalaman Mugla,1
-NILUFERBURSA,avis,Bursa,1
-BODRUM,avis,Bodrum,2
-ARMUTALAN,avis,Marmaris,1
-LALESANSITESIKARSISINO17,avis,Nevsehir,1
+14,avis,Istanbul,1
+09,avis,Istanbul,1
+61,avis,Trabzon,1
+34,avis,Istanbul,3
+36,avis,Yalova,1
+58,avis,Sivas,2
+26,avis,Eskisehir,1
+59,avis,Tekirdag,1
+36,avis,Istanbul,1
+42,avis,Istanbul,1
+81,avis,Istanbul,1
+53,avis,Sirnak,1
+72,avis,Sirnak,1
+05,avis,Siirt,1
+11,avis,Antalya,1
+63,avis,Sanliufra,1
+31,avis,Sanliurfa,1
+55,avis,Samsun,2
+01,avis,Sakarya,1
+53,avis,Rize,1
+28,avis,Ordu,1
+31,avis,Nevsehir,1
+48,avis,Dalaman Mugla,1
+16,avis,Bursa,1
+19,avis,Bodrum,2
+07,avis,Marmaris,1
+36,avis,Nevsehir,1
 MERMERDELENMAH,avis,Rize,1
-SAMSUN,avis,Samsun,1
-ANTALYA,avis,Antalya,1
-WATERGARDEN,avis,Istanbul,1
-FATIHSKNO1,avis,Istanbul,1
-ZINCIRLIKUYU,avis,Sisli Istanbul,1
-AMASYA,avis,Merzifon,1
-ELIBOLAPT240ASILIFKEMER,avis,Mersin,1
-SITESIBBLOKNO11DYENI,avis,Mersin,1
-MALATYA,avis,Malatya,1
-FAHRIKAYAHANBULVARINO15,avis,Malatya,1
-KONYA,avis,Konya,1
-KAYSERI,avis,Kayseri,1
-MARDIN,avis,Mardin,2
-ESKISANBOLGESI6CDNO1,avis,Kocasinan,1
-FERITPASAMAHALLESIRIDVANSK,avis,Konya,1
-2BLOKZ03ALSANCAK,avis,Izmir,1
-KARS,avis,Kars,1
-SEMAOTOAS164A,avis,Kars,1
-IZMIT,avis,Izmit,1
-IZMIR,avis,Izmir,1
-BORNOVA,avis,Izmir,1
-LALEIMAHALLESI,avis,Manisa,1
-HATAY,avis,Hatay,1
-GUNAYISMERKEZIGUZELBURC,avis,Antakya,1
-ANKARA,avis,Ankara,1
-GAZIANTEP,avis,Gaziantep,1
+07,avis,Antalya,1
+75,avis,Istanbul,1
+57,avis,Istanbul,1
+79,avis,Sisli Istanbul,1
+05,avis,Merzifon,1
+14,avis,Mersin,1
+20,avis,Mersin,1
+44,avis,Malatya,1
+75,avis,Malatya,1
+42,avis,Konya,1
+38,avis,Kayseri,1
+47,avis,Mardin,2
+14,avis,Kocasinan,1
+05,avis,Konya,1
+65,avis,Izmir,2
+36,avis,Kars,1
+31,avis,Kars,1
+35,avis,Izmit,1
+35,avis,Izmir,1
+33,avis,Manisa,1
+31,avis,Hatay,1
+38,avis,Antakya,1
+06,avis,Ankara,1
+27,avis,Gaziantep,1
 FETHIYE,avis,Fethiye,1
-NO224H11ATLANTISAVM,avis,Ankara,1
-ERZURUM,avis,Erzurum,1
-ERZINCAN,avis,Erzincan,1
-YENIMAHALLEBIRMOT,avis,Ankara,1
-MERKEZ,avis,Diyarbakir,1
-KAYALIKCADNO9,avis,Denizli,1
+45,avis,Ankara,1
+25,avis,Erzurum,1
+24,avis,Erzincan,1
+56,avis,Ankara,1
+22,avis,Diyarbakir,1
+43,avis,Denizli,1
 SOGUTOZU,avis,Ankara,1
-CORUM,avis,Corum,1
-NO31MERKEZ,avis,Canakkale,1
-MUGLA,avis,Bodrum,1
+19,avis,Corum,1
+22,avis,Canakkale,1
+48,avis,Bodrum,1
 BEDRITUGCADBBLOK3B,avis,Bingol,1
-BALIKESIR,avis,Balikesir,1
-GUZELHISARMAHALLESI,avis,Aydin,1
-AKAYISHANINO32B,avis,Artvin,1
-AYVALIKSETURMARINANO611,avis,Balikesir,1
-NO216MERKEZ,avis,Aksaray,1
-ADIYAMAN,avis,Adiyaman,1
-ADANA,avis,Adana,1
-FORDPLAZAADIYAMANMERKEZ,avis,Adiyaman,1
-RUYAOTOPARKLARISARPARTVIN,avis,Rize,1
-YATLIMANINO101AT,avis,Aydin,1
+10,avis,Balikesir,1
+75,avis,Aydin,1
+65,avis,Artvin,1
+47,avis,Balikesir,1
+22,avis,Aksaray,1
+02,avis,Adiyaman,2
+01,avis,Adana,1
+08,avis,Rize,1
+72,avis,Aydin,1
 UNKNOWN,bmw_group,Istanbul,14
 UNKNOWN,bmw_group,Ankara,4
 UNKNOWN,bmw_group,Izmir,3
@@ -180,8 +177,8 @@ UNKNOWN,bmw_group,Bursa,3
 UNKNOWN,bmw_group,Erzurum,1
 UNKNOWN,bmw_group,Gaziantep,1
 UNKNOWN,bmw_group,SANLIURFA,1
-BODRUM,botteg_aveneta,Bodrum,1
-ISTANBUL,botteg_aveneta,Istanbul,2
+19,botteg_aveneta,Bodrum,1
+34,botteg_aveneta,Istanbul,2
 UNKNOWN,bp,MANISA,22
 UNKNOWN,bp,IZMIR,45
 UNKNOWN,bp,DENIZLI,20
@@ -259,244 +256,227 @@ UNKNOWN,bp,KARAMAN,1
 UNKNOWN,bp,ADIYAMAN,3
 UNKNOWN,bp,KIRKLARELI,8
 UNKNOWN,bp,DUZCE,6
-BAĞCILAR,burger_king_tr,İstanbul Avrupa,8
-ÇANKAYA,burger_king_tr,Ankara,27
-SEYHAN,burger_king_tr,Adana,8
-YÜREĞIR,burger_king_tr,Adana,3
-ÇUKUROVA,burger_king_tr,Adana,4
-ADAPAZARI,burger_king_tr,Sakarya,6
-MERKEZ,burger_king_tr,Afyonkarahisar,3
-BALÇOVA,burger_king_tr,İzmir,4
-BAKIRKÖY,burger_king_tr,İstanbul Avrupa,12
-ESENYURT,burger_king_tr,İstanbul Avrupa,7
-BEŞIKTAŞ,burger_king_tr,İstanbul Avrupa,8
-ALANYA,burger_king_tr,Antalya,9
-MURATPAŞA,burger_king_tr,Antalya,15
-BEYKOZ,burger_king_tr,İstanbul Asya,2
-OSMANGAZI,burger_king_tr,Bursa,9
-YENIMAHALLE,burger_king_tr,Ankara,9
-KEÇIÖREN,burger_king_tr,Ankara,5
-AKYURT,burger_king_tr,Ankara,1
-ETIMESGUT,burger_king_tr,Ankara,8
+04,burger_king_tr,İstanbul Avrupa,25
+06,burger_king_tr,Ankara,27
+65,burger_king_tr,Adana,13
+40,burger_king_tr,Adana,3
+01,burger_king_tr,Sakarya,7
+22,burger_king_tr,Afyonkarahisar,3
+77,burger_king_tr,İzmir,4
+18,burger_king_tr,İstanbul Avrupa,12
+69,burger_king_tr,İstanbul Avrupa,7
+11,burger_king_tr,İstanbul Avrupa,8
+44,burger_king_tr,Antalya,9
+49,burger_king_tr,Antalya,15
+66,burger_king_tr,İstanbul Asya,2
+80,burger_king_tr,Bursa,9
+17,burger_king_tr,Ankara,9
+22,burger_king_tr,Ankara,5
+69,burger_king_tr,Ankara,1
+28,burger_king_tr,Ankara,8
 KEPEZ,burger_king_tr,Antalya,4
 KÜÇÜKÇEKMECE,burger_king_tr,İstanbul Avrupa,8
-HOPA,burger_king_tr,Artvin,1
-KADIKÖY,burger_king_tr,İstanbul Asya,10
+75,burger_king_tr,Artvin,1
+02,burger_king_tr,İstanbul Asya,10
 BÜYÜKÇEKMECE,burger_king_tr,İstanbul Avrupa,7
-AVCILAR,burger_king_tr,İstanbul Avrupa,4
 EFELER,burger_king_tr,Aydın,2
-BANDIRMA,burger_king_tr,Balıkesir,2
-BAŞAKŞEHIR,burger_king_tr,İstanbul Avrupa,7
-MERKEZ,burger_king_tr,Batman,3
-İZMIT,burger_king_tr,Kocaeli,10
-BEYLIKDÜZÜ,burger_king_tr,İstanbul Avrupa,8
-BODRUM,burger_king_tr,Muğla,6
-MERKEZ,burger_king_tr,Bolu,4
-BORNOVA,burger_king_tr,İzmir,7
-ÜMRANIYE,burger_king_tr,İstanbul Asya,12
-NILÜFER,burger_king_tr,Bursa,8
-ÜSKÜDAR,burger_king_tr,İstanbul Asya,8
-ATAŞEHIR,burger_king_tr,İstanbul Asya,7
-ŞIŞLI,burger_king_tr,İstanbul Avrupa,8
-MERKEZ,burger_king_tr,Çanakkale,4
+65,burger_king_tr,Balıkesir,4
+64,burger_king_tr,İstanbul Avrupa,7
+22,burger_king_tr,Batman,3
+35,burger_king_tr,Kocaeli,10
+81,burger_king_tr,İstanbul Avrupa,8
+19,burger_king_tr,Muğla,6
+22,burger_king_tr,Bolu,4
+65,burger_king_tr,İzmir,7
+80,burger_king_tr,İstanbul Asya,12
+51,burger_king_tr,Bursa,8
+36,burger_king_tr,İstanbul Asya,14
+40,burger_king_tr,İstanbul Asya,7
+79,burger_king_tr,İstanbul Avrupa,8
+22,burger_king_tr,Çanakkale,4
 ÇEKMEKÖY,burger_king_tr,İstanbul Asya,4
 ÇERKEZKÖY,burger_king_tr,Tekirdağ,3
-ÇEŞME,burger_king_tr,İzmir,1
-GÜNGÖREN,burger_king_tr,İstanbul Avrupa,3
-ÇORLU,burger_king_tr,Tekirdağ,4
-PAMUKKALE,burger_king_tr,Denizli,3
-DERINCE,burger_king_tr,Kocaeli,1
-YENIŞEHIR,burger_king_tr,Diyarbakır,3
-EREĞLI,burger_king_tr,Zonguldak,3
-ESENLER,burger_king_tr,İstanbul Avrupa,1
-ODUNPAZARI,burger_king_tr,Eskişehir,1
-TEPEBAŞI,burger_king_tr,Eskişehir,5
-EYÜPSULTAN,burger_king_tr,İstanbul Avrupa,8
+50,burger_king_tr,İzmir,1
+28,burger_king_tr,İstanbul Avrupa,3
+14,burger_king_tr,Tekirdağ,4
+17,burger_king_tr,Denizli,3
+24,burger_king_tr,Kocaeli,1
+26,burger_king_tr,Diyarbakır,3
+39,burger_king_tr,Zonguldak,3
+26,burger_king_tr,İstanbul Avrupa,1
+04,burger_king_tr,Eskişehir,6
+65,burger_king_tr,İstanbul Avrupa,11
 FETHIYE,burger_king_tr,Muğla,3
-ŞEHITKAMIL,burger_king_tr,Gaziantep,7
-ŞAHINBEY,burger_king_tr,Gaziantep,3
-GAZIOSMANPAŞA,burger_king_tr,İstanbul Avrupa,3
+79,burger_king_tr,Gaziantep,7
+29,burger_king_tr,Gaziantep,3
+27,burger_king_tr,İstanbul Avrupa,3
 GEBZE,burger_king_tr,Kocaeli,4
-FATIH,burger_king_tr,İstanbul Avrupa,8
-İSKENDERUN,burger_king_tr,Hatay,2
-MERKEZ,burger_king_tr,Isparta,5
-İNEGÖL,burger_king_tr,Bursa,1
-BAYRAMPAŞA,burger_king_tr,İstanbul Avrupa,5
-SARIYER,burger_king_tr,İstanbul Avrupa,8
-GAZIEMIR,burger_king_tr,İzmir,4
-BUCA,burger_king_tr,İzmir,5
-KARŞIYAKA,burger_king_tr,İzmir,4
-KONAK,burger_king_tr,İzmir,9
-GÖLCÜK,burger_king_tr,Kocaeli,1
-BAHÇELIEVLER,burger_king_tr,İstanbul Avrupa,6
-KARTAL,burger_king_tr,İstanbul Asya,6
-MELIKGAZI,burger_king_tr,Kayseri,6
-KEMER,burger_king_tr,Antalya,1
+08,burger_king_tr,İstanbul Avrupa,8
+51,burger_king_tr,Hatay,2
+22,burger_king_tr,Isparta,5
+12,burger_king_tr,Bursa,1
+05,burger_king_tr,İstanbul Avrupa,5
+27,burger_king_tr,İzmir,4
+16,burger_king_tr,İzmir,5
+04,burger_king_tr,İzmir,5
+42,burger_king_tr,İzmir,9
+11,burger_king_tr,Kocaeli,2
+41,burger_king_tr,İstanbul Avrupa,6
+23,burger_king_tr,Kayseri,6
+33,burger_king_tr,Antalya,1
 SELÇUKLU,burger_king_tr,Konya,6
-EREĞLI,burger_king_tr,Konya,1
-PENDIK,burger_king_tr,İstanbul Asya,12
-MERKEZ,burger_king_tr,Kütahya,2
-KAĞITHANE,burger_king_tr,İstanbul Avrupa,5
-YEŞILYURT,burger_king_tr,Malatya,2
-MANAVGAT,burger_king_tr,Antalya,3
+39,burger_king_tr,Konya,1
+22,burger_king_tr,İstanbul Asya,12
+22,burger_king_tr,Kütahya,2
+69,burger_king_tr,Malatya,2
+65,burger_king_tr,Antalya,3
 ŞEHZADELER,burger_king_tr,Manisa,3
-YENIŞEHIR,burger_king_tr,Mersin,7
-MERKEZ,burger_king_tr,Nevşehir,3
-ZEYTINBURNU,burger_king_tr,İstanbul Avrupa,2
-SALIHLI,burger_king_tr,Manisa,2
-ATAKUM,burger_king_tr,Samsun,3
-SILIVRI,burger_king_tr,İstanbul Avrupa,2
-MERKEZ,burger_king_tr,Sivas,2
-SULTANBEYLI,burger_king_tr,İstanbul Asya,3
-MALTEPE,burger_king_tr,İstanbul Asya,8
-KARAKÖPRÜ,burger_king_tr,Şanlıurfa,2
-BEYOĞLU,burger_king_tr,İstanbul Avrupa,5
-MERKEZ,burger_king_tr,Tekirdağ,1
-ORTAHISAR,burger_king_tr,Trabzon,2
-YOMRA,burger_king_tr,Trabzon,1
-MERKEZ,burger_king_tr,Trabzon,2
-KÖRFEZ,burger_king_tr,Kocaeli,3
-MERKEZ,burger_king_tr,Uşak,3
-MERKEZ,burger_king_tr,Yalova,3
-MERKEZ,burger_king_tr,Zonguldak,3
-SULTANGAZI,burger_king_tr,İstanbul Avrupa,3
-MERKEZ,burger_king_tr,Diyarbakır,1
-MAMAK,burger_king_tr,Ankara,3
-SINCAN,burger_king_tr,Ankara,1
-ALTINDAĞ,burger_king_tr,Ankara,2
-MERKEZ,burger_king_tr,Erzincan,2
-TARSUS,burger_king_tr,Mersin,2
-SÖKE,burger_king_tr,Aydın,1
-KARABAĞLAR,burger_king_tr,İzmir,1
-SANCAKTEPE,burger_king_tr,İstanbul Asya,5
-KONYAALTI,burger_king_tr,Antalya,4
-AYVALIK,burger_king_tr,Balıkesir,2
-İLKADIM,burger_king_tr,Samsun,2
-MERKEZ,burger_king_tr,Manisa,1
-MERKEZ,burger_king_tr,Van,2
-KARESI,burger_king_tr,Balıkesir,1
-MERKEZ,burger_king_tr,Amasya,2
-MERKEZ,burger_king_tr,Aksaray,2
-GÖLBAŞI,burger_king_tr,Ankara,2
-MERKEZ,burger_king_tr,Kars,1
-NARLIDERE,burger_king_tr,İzmir,1
-MERKEZ,burger_king_tr,Ordu,1
-MERKEZ,burger_king_tr,Kırşehir,1
+26,burger_king_tr,Mersin,7
+22,burger_king_tr,Nevşehir,3
+15,burger_king_tr,İstanbul Avrupa,2
+26,burger_king_tr,Manisa,2
+37,burger_king_tr,Samsun,3
+56,burger_king_tr,İstanbul Avrupa,2
+22,burger_king_tr,Sivas,2
+34,burger_king_tr,İstanbul Asya,3
+44,burger_king_tr,İstanbul Asya,8
+78,burger_king_tr,Şanlıurfa,2
+14,burger_king_tr,İstanbul Avrupa,5
+22,burger_king_tr,Tekirdağ,1
+03,burger_king_tr,Trabzon,2
+77,burger_king_tr,Trabzon,1
+22,burger_king_tr,Trabzon,2
+40,burger_king_tr,Kocaeli,3
+22,burger_king_tr,Uşak,3
+22,burger_king_tr,Yalova,3
+22,burger_king_tr,Zonguldak,3
+22,burger_king_tr,Diyarbakır,1
+05,burger_king_tr,Ankara,3
+24,burger_king_tr,Ankara,1
+04,burger_king_tr,Ankara,4
+22,burger_king_tr,Erzincan,2
+36,burger_king_tr,Mersin,2
+10,burger_king_tr,Aydın,1
+78,burger_king_tr,İzmir,1
+65,burger_king_tr,İstanbul Asya,5
+42,burger_king_tr,Antalya,4
+09,burger_king_tr,Samsun,2
+22,burger_king_tr,Manisa,1
+22,burger_king_tr,Van,2
+36,burger_king_tr,Balıkesir,1
+22,burger_king_tr,Amasya,2
+22,burger_king_tr,Aksaray,2
+22,burger_king_tr,Kars,1
+22,burger_king_tr,Ordu,2
+22,burger_king_tr,Kırşehir,1
 ARTUKLU,burger_king_tr,Mardin,1
-MERKEZ,burger_king_tr,Düzce,3
-AKDENIZ,burger_king_tr,Mersin,1
-ALTINORDU,burger_king_tr,Ordu,2
-BIGA,burger_king_tr,Çanakkale,1
-KOCASINAN,burger_king_tr,Kayseri,4
-BAĞLAR,burger_king_tr,Diyarbakır,1
-KEŞAN,burger_king_tr,Edirne,2
-CANIK,burger_king_tr,Samsun,1
-MERKEZ,burger_king_tr,Bilecik,1
-MERKEZ,burger_king_tr,Kahramanmaraş,1
-MERKEZ,burger_king_tr,Giresun,2
-KUŞADASI,burger_king_tr,Aydın,3
-MERKEZ,burger_king_tr,Siirt,2
-ALIAĞA,burger_king_tr,İzmir,1
-MARMARIS,burger_king_tr,Muğla,2
-HALILIYE,burger_king_tr,Şanlıurfa,2
-MERKEZ,burger_king_tr,Çorum,2
-MEZITLI,burger_king_tr,Mersin,1
-KIZILTEPE,burger_king_tr,Mardin,2
-MERKEZ,burger_king_tr,Edirne,2
-MERKEZ,burger_king_tr,Denizli,1
-MERKEZ,burger_king_tr,Kırklareli,1
-MERKEZ,burger_king_tr,Muğla,2
-YAKUTIYE,burger_king_tr,Erzurum,2
-YAHŞIHAN,burger_king_tr,Kırıkkale,1
-MERKEZ,burger_king_tr,Şanlıurfa,1
-MILAS,burger_king_tr,Muğla,1
-KAYAPINAR,burger_king_tr,Diyarbakır,5
-MERKEZ,burger_king_tr,Osmaniye,1
-NAZILLI,burger_king_tr,Aydın,2
-MERKEZ,burger_king_tr,Iğdır,1
-MERKEZEFENDI,burger_king_tr,Denizli,3
-BATTALGAZI,burger_king_tr,Malatya,1
-AKHISAR,burger_king_tr,Manisa,1
-SERDIVAN,burger_king_tr,Sakarya,2
-DARICA,burger_king_tr,Kocaeli,1
-TUZLA,burger_king_tr,İstanbul Asya,3
-MERKEZ,burger_king_tr,Adıyaman,2
-EDREMIT,burger_king_tr,Balıkesir,3
-BAŞISKELE,burger_king_tr,Kocaeli,1
-ARNAVUTKÖY,burger_king_tr,İstanbul Avrupa,7
-MERKEZ,burger_king_tr,Karabük,2
-MERKEZ,burger_king_tr,Yozgat,2
-KARTEPE,burger_king_tr,Kocaeli,1
-MERKEZ,burger_king_tr,Bartın,1
-BAFRA,burger_king_tr,Samsun,1
+22,burger_king_tr,Düzce,3
+20,burger_king_tr,Mersin,2
+52,burger_king_tr,Ordu,2
+12,burger_king_tr,Çanakkale,1
+41,burger_king_tr,Kayseri,4
+04,burger_king_tr,Diyarbakır,1
+65,burger_king_tr,Edirne,2
+24,burger_king_tr,Samsun,1
+22,burger_king_tr,Bilecik,1
+22,burger_king_tr,Kahramanmaraş,1
+22,burger_king_tr,Giresun,2
+64,burger_king_tr,Aydın,3
+22,burger_king_tr,Siirt,2
+44,burger_king_tr,İzmir,2
+36,burger_king_tr,Muğla,2
+79,burger_king_tr,Şanlıurfa,2
+22,burger_king_tr,Çorum,2
+13,burger_king_tr,Mersin,1
+71,burger_king_tr,Mardin,2
+22,burger_king_tr,Edirne,2
+22,burger_king_tr,Denizli,1
+22,burger_king_tr,Kırklareli,1
+22,burger_king_tr,Muğla,2
+80,burger_king_tr,Erzurum,2
+65,burger_king_tr,Kırıkkale,1
+22,burger_king_tr,Şanlıurfa,1
+79,burger_king_tr,Muğla,1
+06,burger_king_tr,Diyarbakır,5
+22,burger_king_tr,Osmaniye,1
+20,burger_king_tr,Aydın,3
+22,burger_king_tr,Iğdır,1
+20,burger_king_tr,Denizli,3
+72,burger_king_tr,Malatya,1
+03,burger_king_tr,Manisa,1
+65,burger_king_tr,Sakarya,2
+04,burger_king_tr,Kocaeli,1
+48,burger_king_tr,İstanbul Asya,3
+22,burger_king_tr,Adıyaman,2
+22,burger_king_tr,Balıkesir,3
+01,burger_king_tr,İstanbul Avrupa,7
+22,burger_king_tr,Karabük,2
+22,burger_king_tr,Yozgat,2
+36,burger_king_tr,Kocaeli,1
+22,burger_king_tr,Bartın,1
+06,burger_king_tr,Samsun,1
 SUSURLUK,burger_king_tr,Balıkesir,1
-ÇIĞLI,burger_king_tr,İzmir,2
-SERIK,burger_king_tr,Antalya,2
-GAZIPAŞA,burger_king_tr,Antalya,1
-DILOVASI,burger_king_tr,Kocaeli,1
-DIDIM,burger_king_tr,Aydın,1
-ORHANGAZI,burger_king_tr,Bursa,1
-GEMLIK,burger_king_tr,Bursa,3
+13,burger_king_tr,İzmir,2
+38,burger_king_tr,Antalya,2
+27,burger_king_tr,Antalya,1
+58,burger_king_tr,Kocaeli,1
+65,burger_king_tr,Bursa,1
+39,burger_king_tr,Bursa,3
 BOZÜYÜK,burger_king_tr,Bilecik,1
-ÜNYE,burger_king_tr,Ordu,1
-MERKEZ,burger_king_tr,Bingöl,2
-ALTIEYLÜL,burger_king_tr,Balıkesir,2
-LÜLEBURGAZ,burger_king_tr,Kırklareli,2
+22,burger_king_tr,Bingöl,2
+44,burger_king_tr,Balıkesir,2
+16,burger_king_tr,Kırklareli,2
 TURGUTLU,burger_king_tr,Manisa,1
-BAYRAKLI,burger_king_tr,İzmir,2
-ANTAKYA,burger_king_tr,Hatay,1
+74,burger_king_tr,İzmir,2
+07,burger_king_tr,Hatay,1
 MENTEŞE,burger_king_tr,Muğla,1
-KEMALPAŞA,burger_king_tr,İzmir,1
-DOĞUBAYAZIT,burger_king_tr,Ağrı,1
-CIZRE,burger_king_tr,Şırnak,2
-TALAS,burger_king_tr,Kayseri,1
-MERKEZ,burger_king_tr,Ağrı,1
-DALAMAN,burger_king_tr,Muğla,1
-POLATLI,burger_king_tr,Ankara,1
-CEYHAN,burger_king_tr,Adana,1
-HENDEK,burger_king_tr,Sakarya,1
-SAFRANBOLU,burger_king_tr,Karabük,1
-KARASU,burger_king_tr,Sakarya,1
-MIDYAT,burger_king_tr,Mardin,1
-PURSAKLAR,burger_king_tr,Ankara,1
-TATVAN,burger_king_tr,Bitlis,1
-MERKEZ,burger_king_tr,Burdur,1
-MUDANYA,burger_king_tr,Bursa,1
-MERKEZ,burger_king_tr,Çankırı,1
-ERGANI,burger_king_tr,Diyarbakır,1
-AKÇAKOCA,burger_king_tr,Düzce,1
-MERKEZ,burger_king_tr,Elazığ,3
-NIZIP,burger_king_tr,Gaziantep,1
-DÖRTYOL,burger_king_tr,Hatay,1
+09,burger_king_tr,Ağrı,1
+53,burger_king_tr,Şırnak,2
+07,burger_king_tr,Kayseri,1
+22,burger_king_tr,Ağrı,1
+70,burger_king_tr,Muğla,1
+60,burger_king_tr,Ankara,1
+51,burger_king_tr,Sakarya,1
+14,burger_king_tr,Karabük,1
+36,burger_king_tr,Sakarya,1
+05,burger_king_tr,Mardin,1
+16,burger_king_tr,Ankara,1
+65,burger_king_tr,Bitlis,1
+22,burger_king_tr,Burdur,1
+01,burger_king_tr,Bursa,1
+22,burger_king_tr,Çankırı,1
+65,burger_king_tr,Diyarbakır,1
+06,burger_king_tr,Düzce,1
+22,burger_king_tr,Elazığ,3
+20,burger_king_tr,Gaziantep,1
+14,burger_king_tr,Hatay,1
 MENEMEN,burger_king_tr,İzmir,2
-ONIKIŞUBAT,burger_king_tr,Kahramanmaraş,2
-MERKEZ,burger_king_tr,Karaman,1
-MERKEZ,burger_king_tr,Kastamonu,3
-ÇAYIROVA,burger_king_tr,Kocaeli,1
-YUNUSEMRE,burger_king_tr,Manisa,1
-ERDEMLI,burger_king_tr,Mersin,1
-MERKEZ,burger_king_tr,Rize,2
-MERKEZ,burger_king_tr,Sinop,1
-SIVEREK,burger_king_tr,Şanlıurfa,1
-SILOPI,burger_king_tr,Şırnak,1
-SÜLEYMANPAŞA,burger_king_tr,Tekirdağ,1
-MERKEZ,burger_king_tr,Tokat,1
-LAPSEKI,burger_king_tr,Çanakkale,2
-GELIBOLU,burger_king_tr,Çanakkale,2
+74,burger_king_tr,Kahramanmaraş,2
+22,burger_king_tr,Karaman,1
+22,burger_king_tr,Kastamonu,3
+65,burger_king_tr,Kocaeli,1
+53,burger_king_tr,Manisa,1
+22,burger_king_tr,Rize,2
+22,burger_king_tr,Sinop,1
+53,burger_king_tr,Şanlıurfa,1
+57,burger_king_tr,Şırnak,1
+06,burger_king_tr,Tekirdağ,1
+22,burger_king_tr,Tokat,1
+38,burger_king_tr,Çanakkale,2
+14,burger_king_tr,Çanakkale,2
 SUR,burger_king_tr,Diyarbakır,1
-MERKEZ,burger_king_tr,Erzurum,1
-KIRIKHAN,burger_king_tr,Hatay,1
-MERKEZ,burger_king_tr,Konya,1
-KULU,burger_king_tr,Konya,1
-MERAM,burger_king_tr,Konya,1
-SOMA,burger_king_tr,Manisa,1
-MERKEZ,burger_king_tr,Mardin,1
-DÖŞEMEALTI,burger_king_tr,Antalya,1
-ARDEŞEN,burger_king_tr,Rize,1
-SAPANCA,burger_king_tr,Sakarya,1
-VIRANŞEHIR,burger_king_tr,Şanlıurfa,1
-MERKEZ,burger_king_tr,Şırnak,1
-MERKEZ,burger_king_tr,Niğde,1
+22,burger_king_tr,Erzurum,1
+71,burger_king_tr,Hatay,1
+22,burger_king_tr,Konya,1
+34,burger_king_tr,Konya,1
+33,burger_king_tr,Konya,1
+80,burger_king_tr,Manisa,1
+22,burger_king_tr,Mardin,1
+74,burger_king_tr,Antalya,1
+47,burger_king_tr,Rize,1
+40,burger_king_tr,Şanlıurfa,1
+22,burger_king_tr,Şırnak,1
+22,burger_king_tr,Niğde,1
 UNKNOWN,church_of_england_gb,unknown,7
 UNKNOWN,crocs_eu,Üsküdar İstanbul,1
 UNKNOWN,crocs_eu,Kadıköy/İstanbul,1
@@ -668,31 +648,31 @@ UNKNOWN,enterprise,Adapazari,1
 UNKNOWN,enterprise,Side,1
 UNKNOWN,enterprise,Rize,1
 UNKNOWN,enterprise,Ordu,1
-ANKARA,ernst_young,Ankara,1
-BURSA,ernst_young,Bursa,1
-ISTANBUL,ernst_young,Istanbul,3
-IZMIR,ernst_young,Izmir,1
-ADANA,ernst_young,Adana,1
+06,ernst_young,Ankara,1
+16,ernst_young,Bursa,1
+34,ernst_young,Istanbul,3
+35,ernst_young,Izmir,1
+01,ernst_young,Adana,1
 UNKNOWN,gbfs,unknown,123
-IZMIR,geox,IZMIR,1
-ISTANBUL,google_offices,unknown,1
+35,geox,IZMIR,1
+34,google_offices,unknown,1
 UNKNOWN,hilton,unknown,24
-MARMARA,hm,Istanbul,18
-ICANADOLU,hm,Ankara,6
-GUNEYDOGUANADOLU,hm,Gaziantep,1
-AKDENIZ,hm,Antalya,4
-KARADENIZ,hm,Samsun,1
-MARMARA,hm,Sakarya,1
-MARMARA,hm,Çanakkale,1
+46,hm,Istanbul,18
+14,hm,Ankara,6
+14,hm,Gaziantep,1
+20,hm,Antalya,4
+36,hm,Samsun,1
+46,hm,Sakarya,1
+46,hm,Çanakkale,1
 EGE,hm,Muğla,1
-MARMARA,hm,Izmit,1
-ICANADOLU,hm,Konya,1
-AKDENIZ,hm,Adana,2
-MARMARA,hm,Balikesir,1
+46,hm,Izmit,1
+14,hm,Konya,1
+20,hm,Adana,2
+46,hm,Balikesir,1
 EGE,hm,Denizli,1
-MARMARA,hm,Bursa,2
+46,hm,Bursa,2
 EGE,hm,Izmir,2
-AKDENIZ,hm,Istanbul,1
+20,hm,Istanbul,1
 389,hugo_boss,ISTANBUL,2
 402,hugo_boss,Esenyurt/Istanbul,1
 393,hugo_boss,Bakırkōy- İstanbul,1
@@ -788,105 +768,105 @@ UNKNOWN,kuveyt_turk_tr,Yozgat,3
 UNKNOWN,leonidas,Istanbul,1
 UNKNOWN,leonidas,YENISEHIR- MERSIN,1
 UNKNOWN,leonidas,EYÜPSULTAN - ISTANBUL,1
-ISTANBUL,lhw,Istanbul,1
-MUGLA,lhw,Marmaris,1
-MUGLA,lhw,Bodrum,1
-ANTALYA,lhw,Kemer,1
-ANTALYA,lhw,Belek,1
+34,lhw,Istanbul,1
+48,lhw,Marmaris,1
+48,lhw,Bodrum,1
+07,lhw,Kemer,1
+07,lhw,Belek,1
 UNKNOWN,longchamp,ISTANBUL,4
 34,longchamp,ISTANBUL,2
-IZMIR,lukoil,IZMIR,15
-MANISA,lukoil,MANISA,21
-HATAY,lukoil,HATAY,20
-ADANA,lukoil,ADANA,5
-CANAKKALE,lukoil,CANAKKALE,5
-ISPARTA,lukoil,ANTALYA,1
-BURSA,lukoil,BURSA,12
-ANKARA,lukoil,ANKARA,8
-TOKAT,lukoil,TOKAT,10
-CANKIRI,lukoil,CANKIRI,2
-KIRSEHIR,lukoil,KIRSEHIR,3
-DENIZLI,lukoil,DENIZLI,3
-ANTALYA,lukoil,ANTALYA,10
-KONYA,lukoil,KONYA,33
-SAKARYA,lukoil,SAKARYA,9
-KIRIKKALE,lukoil,KIRIKKALE,4
-KAYSERI,lukoil,KAYSERI,5
-KUETAHYA,lukoil,KUTAHYA,8
-TRABZON,lukoil,ERZURUM,1
-BALIKESIR,lukoil,BALIKESIR,13
-SIVAS,lukoil,SIVAS,8
-BOLU,lukoil,BOLU,4
-TEKIRDAG,lukoil,TEKIRDAG,1
-BALIKESIR,lukoil,EGE,2
-MALATYA,lukoil,SHANLIURFA,1
-MALATYA,lukoil,MALATYA,13
-YALOVA,lukoil,YALOVA,2
-SANLIURFA,lukoil,SHANLIURFA,1
-ISTANBUL,lukoil,ISTANBUL,5
-SANLIURFA,lukoil,SANLIURFA,4
-MUGLA,lukoil,MUGLA,6
+35,lukoil,IZMIR,15
+45,lukoil,MANISA,21
+31,lukoil,HATAY,20
+01,lukoil,ADANA,5
+17,lukoil,CANAKKALE,5
+32,lukoil,ANTALYA,1
+16,lukoil,BURSA,12
+06,lukoil,ANKARA,8
+60,lukoil,TOKAT,10
+06,lukoil,CANKIRI,2
+40,lukoil,KIRSEHIR,3
+20,lukoil,DENIZLI,3
+07,lukoil,ANTALYA,10
+42,lukoil,KONYA,33
+54,lukoil,SAKARYA,9
+71,lukoil,KIRIKKALE,4
+38,lukoil,KAYSERI,5
+43,lukoil,KUTAHYA,8
+61,lukoil,ERZURUM,1
+10,lukoil,BALIKESIR,13
+58,lukoil,SIVAS,8
+14,lukoil,BOLU,4
+59,lukoil,TEKIRDAG,1
+10,lukoil,EGE,2
+44,lukoil,SHANLIURFA,1
+44,lukoil,MALATYA,13
+77,lukoil,YALOVA,2
+63,lukoil,SHANLIURFA,1
+34,lukoil,ISTANBUL,5
+63,lukoil,SANLIURFA,4
+48,lukoil,MUGLA,6
 VAN,lukoil,VAN,2
-BINGOEL,lukoil,BINGOL,1
-ARTVIN,lukoil,ARTVIN,2
-ISPARTA,lukoil,ISPARTA,5
-SIIRT,lukoil,SIIRT,1
-AYDIN,lukoil,AYDIN,6
-IGDIR,lukoil,IGDIR,3
-KAHRAMANMARAS,lukoil,K.MARAS,6
-KILIS,lukoil,KILIS,4
-MERSIN,lukoil,MERSIN,1
-CORUM,lukoil,ÇORUM,1
-AMASYA,lukoil,AMASYA,4
-SAMSUN,lukoil,SAMSUN,7
-ORDU,lukoil,ORDU,11
-GIRESUN,lukoil,GIRESUN,5
-BALIKESIR,lukoil,Tekirdag,1
-MERSIN,lukoil,MERSİN,1
-USAK,lukoil,USAK,1
-BATMAN,lukoil,BATMAN,1
-BILECIK,lukoil,SAKARYA,1
-AGRI,lukoil,AGRI,4
-MERSIN,lukoil,ICEL,7
-CANAKKALE,lukoil,СANAKKALE,1
-NIGDE,lukoil,NIGDE,3
-MANISA,lukoil,IZMIR,1
-ERZURUM,lukoil,EЕZURUM,1
-ERZURUM,lukoil,ERZURUM,3
-BURDUR,lukoil,BURDUR,2
-ESKISEHIR,lukoil,ESKISEHIR,2
-ARTVIN,lukoil,Batumi,1
-ERZURUM,lukoil,TRABZON,1
-KOCAELI,lukoil,KOCAELI,10
-DIYARBAKIR,lukoil,DIYARBAKIR,4
-KAHRAMANMARAS,lukoil,KAHRAMANMARAS,1
-OSMANIYE,lukoil,OSMANIYE,3
-IZMIR,lukoil,MANISA,1
-YOZGAT,lukoil,YOZGAT,3
-AFYONKARAHISAR,lukoil,AFYONKARAHISAR,6
-ZONGULDAK,lukoil,ZONGULDAK,2
-GAZIANTEP,lukoil,GAZIANTEP,6
-CORUM,lukoil,CORUM,4
-RIZE,lukoil,RIZE,1
-CANAKKALE,lukoil,BALIKESIR,1
+12,lukoil,BINGOL,1
+08,lukoil,ARTVIN,2
+32,lukoil,ISPARTA,5
+56,lukoil,SIIRT,1
+09,lukoil,AYDIN,6
+76,lukoil,IGDIR,3
+46,lukoil,K.MARAS,6
+79,lukoil,KILIS,4
+33,lukoil,MERSIN,1
+19,lukoil,ÇORUM,1
+05,lukoil,AMASYA,4
+55,lukoil,SAMSUN,7
+52,lukoil,ORDU,11
+28,lukoil,GIRESUN,5
+10,lukoil,Tekirdag,1
+33,lukoil,MERSİN,1
+64,lukoil,USAK,1
+72,lukoil,BATMAN,1
+11,lukoil,SAKARYA,1
+47,lukoil,AGRI,4
+33,lukoil,ICEL,7
+17,lukoil,СANAKKALE,1
+51,lukoil,NIGDE,3
+45,lukoil,IZMIR,1
+25,lukoil,EЕZURUM,1
+25,lukoil,ERZURUM,3
+15,lukoil,BURDUR,2
+26,lukoil,ESKISEHIR,2
+08,lukoil,Batumi,1
+25,lukoil,TRABZON,1
+41,lukoil,KOCAELI,10
+21,lukoil,DIYARBAKIR,4
+46,lukoil,KAHRAMANMARAS,1
+80,lukoil,OSMANIYE,3
+35,lukoil,MANISA,1
+66,lukoil,YOZGAT,3
+03,lukoil,AFYONKARAHISAR,6
+67,lukoil,ZONGULDAK,2
+27,lukoil,GAZIANTEP,6
+19,lukoil,CORUM,4
+53,lukoil,RIZE,1
+17,lukoil,BALIKESIR,1
 MUS,lukoil,MUS,2
-AYDIN,lukoil,DENIZLI,1
-DUZCE,lukoil,DUZCE,2
+09,lukoil,DENIZLI,1
+81,lukoil,DUZCE,2
 UNKNOWN,lukoil,MUGLA,1
-ERZINCAN,lukoil,ERZINCAN,2
-NEVSEHIR,lukoil,NEVSEHIR,6
-KARABUK,lukoil,KARABUK,1
-BURSA,lukoil,YALOVA,1
-KASTAMONU,lukoil,KASTAMONU,1
-SINOP,lukoil,SINOP,1
-GUMUSHANE,lukoil,GUMUSHANE,2
-TRABZON,lukoil,TRABZON,1
-ADIYAMAN,lukoil,ADIYAMAN,2
-BITLIS,lukoil,BITLIS,1
-ARDAHAN,lukoil,ARDAHAN,2
-TUNCELI,lukoil,ERZINCAN,1
-ARDAHAN,lukoil,unknown,1
-EDIRNE,lukoil,unknown,2
+24,lukoil,ERZINCAN,2
+50,lukoil,NEVSEHIR,6
+78,lukoil,KARABUK,1
+16,lukoil,YALOVA,1
+37,lukoil,KASTAMONU,1
+57,lukoil,SINOP,1
+29,lukoil,GUMUSHANE,2
+61,lukoil,TRABZON,1
+02,lukoil,ADIYAMAN,2
+13,lukoil,BITLIS,1
+75,lukoil,ARDAHAN,2
+62,lukoil,ERZINCAN,1
+75,lukoil,unknown,1
+22,lukoil,unknown,2
 UNKNOWN,man_truck_and_bus,Izmir,1
 UNKNOWN,man_truck_and_bus,Mardin,1
 UNKNOWN,man_truck_and_bus,Elazığ,1
@@ -934,43 +914,43 @@ UNKNOWN,maserati,ANTALYA,1
 UNKNOWN,maserati,ANKARA,1
 UNKNOWN,maserati,IZMIR,1
 UNKNOWN,mcdonalds_tr,unknown,253
-SIVAS,mercedes_benz,Sivas,1
-EGEBÖLGESI,mercedes_benz,İzmir,4
-İÇANADOLUBÖLGESI,mercedes_benz,Aksaray,1
-AKDENIZBÖLGESI,mercedes_benz,Mersin,1
-AKDENIZBÖLGESI,mercedes_benz,Antalya,2
-MUĞLA,mercedes_benz,Muğla,2
-İÇANADOLUBÖLGESI,mercedes_benz,Ankara,7
-MARMARABÖLGESI,mercedes_benz,İstanbul,15
-MARMARABÖLGESI,mercedes_benz,Istanbul,1
-İSTANBUL,mercedes_benz,İstanbul,6
-İSTANBUL,mercedes_benz, Istanbul,1
-AKDENIZBÖLGESI,mercedes_benz,Adana,1
-ANTALYA,mercedes_benz,Antalya,1
-EGEBÖLGESI,mercedes_benz,Denizli,1
-EGEBÖLGESI,mercedes_benz,Muğla,2
-HATAY,mercedes_benz,Hatay,2
-İÇANADOLUBÖLGESI,mercedes_benz,Konya,1
-İÇANADOLUBÖLGESI,mercedes_benz,Eskişehir,1
-İÇANADOLUBÖLGESI,mercedes_benz,Kayseri,1
-DENIZLI,mercedes_benz,Denizli,1
-ERZURUM,mercedes_benz,Erzurum,1
-MARMARABÖLGESI,mercedes_benz,İSTANBUL,1
-ADANA,mercedes_benz,Adana,1
-TEKIRDAĞ,mercedes_benz,Tekirdağ,1
-MARMARABÖLGESI,mercedes_benz,Kocaeli,1
-TRABZON,mercedes_benz,Trabzon,1
-İZMIR,mercedes_benz,Izmir,1
-BURSA,mercedes_benz,Bursa,1
-DÜZCE,mercedes_benz,Düzce,1
-MERSIN,mercedes_benz,Mersin,1
-GÜNEYDOĞUANADOLUBÖLGESI,mercedes_benz,Gaziantep,1
-MALATYA,mercedes_benz,Malatya,1
-DIYARBAKIR,mercedes_benz,Diyarbakır,1
-İSTANBUL,mercedes_benz,Istanbul,1
-MARMARABÖLGESI,mercedes_benz,Bursa,2
-İZMIR,mercedes_benz,İzmir,1
-SAMSUN,mercedes_benz,Samsun,1
+58,mercedes_benz,Sivas,1
+10,mercedes_benz,İzmir,4
+14,mercedes_benz,Aksaray,1
+20,mercedes_benz,Mersin,1
+20,mercedes_benz,Antalya,2
+48,mercedes_benz,Muğla,2
+14,mercedes_benz,Ankara,7
+06,mercedes_benz,İstanbul,15
+06,mercedes_benz,Istanbul,1
+34,mercedes_benz,İstanbul,6
+34,mercedes_benz, Istanbul,1
+20,mercedes_benz,Adana,1
+07,mercedes_benz,Antalya,1
+10,mercedes_benz,Denizli,1
+10,mercedes_benz,Muğla,2
+31,mercedes_benz,Hatay,2
+14,mercedes_benz,Konya,1
+14,mercedes_benz,Eskişehir,1
+14,mercedes_benz,Kayseri,1
+20,mercedes_benz,Denizli,1
+25,mercedes_benz,Erzurum,1
+06,mercedes_benz,İSTANBUL,1
+01,mercedes_benz,Adana,1
+59,mercedes_benz,Tekirdağ,1
+06,mercedes_benz,Kocaeli,1
+61,mercedes_benz,Trabzon,1
+35,mercedes_benz,Izmir,1
+16,mercedes_benz,Bursa,1
+81,mercedes_benz,Düzce,1
+33,mercedes_benz,Mersin,1
+14,mercedes_benz,Gaziantep,1
+44,mercedes_benz,Malatya,1
+21,mercedes_benz,Diyarbakır,1
+34,mercedes_benz,Istanbul,1
+06,mercedes_benz,Bursa,2
+35,mercedes_benz,İzmir,1
+55,mercedes_benz,Samsun,1
 UNKNOWN,michaelkors,Istanbul Arnavutköy,1
 UNKNOWN,moneygram,MUGLA,101
 UNKNOWN,moneygram,DENIZLI,79
@@ -1105,7 +1085,7 @@ UNKNOWN,national,Kayseri,1
 UNKNOWN,national,Samsun,1
 UNKNOWN,nike,ANTALYA,2
 UNKNOWN,nike,İSTANBUL,3
-ISTANBUL,nike,ISTANBUL,1
+34,nike,ISTANBUL,1
 UNKNOWN,nike,DENİZLİ,1
 UNKNOWN,nike,Muratpaşa ANTALYA,1
 UNKNOWN,nike,MALATYA,1
@@ -1212,746 +1192,745 @@ UNKNOWN,renault,MALATYA,2
 UNKNOWN,renault,OSMANİYE,2
 UNKNOWN,renault,ERZINCAN,2
 UNKNOWN,renault,ADIYAMAN,2
-ANKARA,ricoh_europe,Yenimahalle,1
-İSTANBUL,ricoh_europe,Şişli,1
-İZMIR,ricoh_europe,Withco,1
+06,ricoh_europe,Yenimahalle,1
+34,ricoh_europe,Şişli,1
+35,ricoh_europe,Withco,1
 ᲐᲭᲐᲠᲐ,rompetrol,გონიო,1
 UNKNOWN,rsg_group,Istanbul,1
 VAN,sbarro,VAN,1
 VAN,sbarro,unknown,1
 TURKEY,sbarro,Siirt,1
-BATMAN,sbarro,BATMAN										,1
-KAYAPINAR,sbarro,Diyarbakır,1
-UNKNOWNANLIURFA,sbarro,SANLIURFA,1
-GAZIANTEP,sbarro,unknown,3
-HATAY,sbarro,İSKENDERUN ,1
-ELAZIUNKNOWN,sbarro,unknown,1
-ERZURUM,sbarro,unknown,1
-MALATYA,sbarro,unknown,1
-OSMANIYE,sbarro,Osmaniye Merkez,1
-KAHRAMANMARAUNKNOWN,sbarro,unknown,1
-ADANA,sbarro,unknown,2
-ADANA,sbarro,Adana,1
-ADANA,sbarro,ADANA,1
-MERSIN,sbarro,MERSIN,1
-MERSIN,sbarro,unknown,2
-TRABZON,sbarro,unknown,1
-TRABZON,sbarro,Trabzon,1
-KAYSERI,sbarro,Kacasinan Kayseri ,1
-KARAMAN,sbarro,Karaman,1
-KOCASİNAN,sbarro,Kayseri,1
-TOKAT,sbarro,TOKAT,1
-KONYA,sbarro,Selçuklu/Konya,1
-KONYA,sbarro,unknown,2
-ANTALYA,sbarro,unknown,3
-ANTALYA,sbarro,Antalya,2
-SAMSUN,sbarro,unknown,1
-ISPARTA,sbarro,ISPARTA,1
-ANKARA,sbarro,Goelbasi,1
-ANKARA,sbarro,unknown,5
-ANKARA,sbarro,Ankara,2
-AFYONKARAHISAR,sbarro,unknown,1
-DENIZLI,sbarro,unknown,1
-AYDIN,sbarro,AYDIN,1
-ESKISEHIR,sbarro,ESKISEHIR,1
-ESKIUNKNOWNEHIR,sbarro,unknown,1
-KÜTAHYA,sbarro,unknown,1
-BOLU,sbarro,unknown,1
-ZONGULDAK,sbarro,unknown,1
-SAKARYA,sbarro,Sakarya,1
-UNKNOWNZMIR,sbarro,unknown,2
-IZMIR,sbarro,?ZM?R,1
-IZMIR,sbarro,Izmir,1
-KOCAELI,sbarro,unknown,1
-KOCAELI,sbarro,Dolphin,1
-BURSA,sbarro,Osmangazi,1
-BURSA,sbarro,unknown,3
-BALIKESIR,sbarro,Balikesir,1
-YALOVA,sbarro,Yalova,1
-UNKNOWNSTANBUL,sbarro,unknown,9
-ISTANBUL,sbarro,İstanbul,1
-ISTANBUL,sbarro,Istanbul,9
-ISTANBUL,sbarro,unknown,2
-ISTANBUL,sbarro,Maltepe/İstanbul,1
-UNKNOWNSTANBUL,sbarro,ISTANBUL,2
-ISTANBUL,sbarro,Üsküdar ,1
-ISTANBUL,sbarro,BAGIMIZ ALAL SISLI ISTANBUL,1
-ISTANBUL,sbarro,İSTANBUL,1
-ISTANBUL,sbarro,ESENYURT,1
-ISTANBUL,sbarro,ŞİŞLİ,1
-EDIRNE,sbarro,unknown,1
-ISTANBUL,shake_shack,unknown,5
-ISTANBUL,shake_shack,Atasehir,1
-GAZIANTEP,shell,ŞEHİTKAMİL GAZİANTEP,10
-GAZIANTEP,shell,SEHİTKAMİL GAZİANTEP,1
-GAZIANTEP,shell,MERKEZ GAZİANTEP,2
-GAZIANTEP,shell,ŞAHİNBEY GAZİANTEP,2
-GAZIANTEP,shell,GAZİANTEP,2
-GAZIANTEP,shell,ŞAHİNBEY GAZIANTEP,1
-GAZIANTEP,shell,SEHITKAMIL-GAZIANTEP,1
-GAZIANTEP,shell,ŞEHİTKAMİL  GAZİANTEP,1
-KAHRAMANMARAS,shell,PAZARCIK KAHRAMANMARAŞ,1
-KILIS,shell,MERKEZ / KİLİS,1
-GAZIANTEP,shell,NİZİP / GAZİANTEP,1
-GAZIANTEP,shell,NİZİP - GAZİANTEP,1
-KAHRAMANMARAS,shell, PAZARCIK KAHRAMANMARAŞ,1
-KAHRAMANMARAS,shell,TÜRKOĞLU KAHRAMANMARAŞ,1
-KAHRAMANMARAS,shell,DULKADİROĞLU KAHRAMANMARAŞ,3
-KAHRAMANMARAS,shell,ONİKİŞUBAT KAHRAMANMARAŞ,1
-ADIYAMAN,shell,GÖLBAŞI ADIYAMAN,2
-HATAY,shell,HASSA - HATAY,1
-HATAY,shell,KIRIKHAN HATAY,1
-OSMANIYE,shell,MERKEZ OSMANİYE,3
-OSMANIYE,shell,BAHÇE OSMANİYE,1
-HATAY,shell,DÖRTYOL HATAY,1
-HATAY,shell,KIRIKHAN / HATAY,1
-OSMANIYE,shell,TOPRAKKALE OSMANİYE,1
-ADIYAMAN,shell,MERKEZ ADIYAMAN,2
-HATAY,shell,BELEN HATAY,1
-HATAY,shell,İSKENDERUN - HATAY,1
-ADIYAMAN,shell,ADIYAMAN,1
-HATAY,shell,İSKENDERUN HATAY,2
-KAHRAMANMARAS,shell,ELBİSTAN KAHRAMANMARAŞ,1
-KAHRAMANMARAS,shell,ELBISTAN KAHRAMANMARAŞ,1
-KAHRAMANMARAS,shell,AFŞİN KAHRAMANMARAŞ,1
-ISTANBUL,shell,KARTAL İSTANBUL,6
-ISTANBUL,shell,PENDIK-ISTANBUL,1
-ISTANBUL,shell,PENDIK ISTANBUL,2
-ISTANBUL,shell,PENDİK ISTANBUL,1
-ISTANBUL,shell,PENDİK İSTANBUL,6
-ISTANBUL,shell,MALTEPE İSTANBUL,4
-ISTANBUL,shell,SANCAKTEPE İSTANBUL,6
-ISTANBUL,shell,SULTANBEYLİ İSTANBUL,2
-ISTANBUL,shell,TUZLA İSTANBUL,5
-ISTANBUL,shell,TUZLA ISTANBUL,1
-ISTANBUL,shell, TUZLA ISTANBUL,1
-ISTANBUL,shell,ATAŞEHİR İSTANBUL,1
-ISTANBUL,shell,KADIKÖY İSTANBUL,5
-ISTANBUL,shell,SANCAKTEPE / İSTANBUL,1
-ISTANBUL,shell,ÜMRANİYE İSTANBUL,4
-ISTANBUL,shell,ÇEKMEKÖY İSTANBUL,4
-KOCAELI,shell,ŞEKERPINAR ÇAYIROVA KOCAELİ,1
-KOCAELI,shell,GEBZE KOCAELİ,8
-ISTANBUL,shell,ÜMRANIYE İSTANBUL,1
-ANTALYA,shell,ALANYA ANTALYA,4
-ANTALYA,shell,MERKEZ ANTALYA,4
-ANTALYA,shell,GAZİPAŞA ANTALYA,2
-ANTALYA,shell,MANAVGAT ANTALYA,2
-ANTALYA,shell,MANAVGAT-ANTALYA,1
-ANTALYA,shell,MANAVGAT / ANTALYA,1
-KONYA,shell,HADIM KONYA,1
-ANTALYA,shell,MERKEZ/ANTALYA,1
-MERSIN,shell,MERKEZ MERSIN,1
-ANTALYA,shell,SERİK ANTALYA,4
-ANTALYA,shell,MERKEZ-ANTALYA,2
-KONYA,shell,SEYDİSEHİR KONYA,1
-ANTALYA,shell,AKSU  ANTALYA,1
-ANTALYA,shell,MERKEZ  ANTALYA,1
-ANTALYA,shell,AKSU ANTALYA,1
-ANTALYA,shell,AKSU - ANTALYA,1
-ANTALYA,shell,MURATPAŞA ANTALYA,5
-MERSIN,shell,MERSİN,1
-ANTALYA,shell,KEPEZ ANTALYA,4
-ANTALYA,shell,ANTALYA,3
-ANTALYA,shell,MURATPASA ANTALYA,1
-KARAMAN,shell,MERKEZ KARAMAN,2
-ANTALYA,shell,VARSAK ANTALYA,1
-MERSIN,shell,MUT MERSİN,1
-ANTALYA,shell,KEPEZ / ANTALYA,1
-KONYA,shell,BEYŞEHİR KONYA,2
-KONYA,shell,MERAM / KONYA,1
-KONYA,shell,MERAM KONYA,1
-KONYA,shell,MERAM - KONYA,1
-KONYA,shell,SELÇUKLU KONYA,4
-SAKARYA,shell,AKYAZI SAKARYA,1
-SAKARYA,shell,HENDEK SAKARYA,1
-SAKARYA,shell,MERKEZ SAKARYA,2
-SAKARYA,shell,HENDEK - SAKARYA,1
-SAKARYA,shell,ARİFİYE SAKARYA,2
-SAKARYA,shell,ADAPAZARI SAKARYA,4
-SAKARYA,shell,ARİFİYE - SAKARYA,1
-SAKARYA,shell,SERDİVAN SAKARYA,3
-SAKARYA,shell,SERDİVAN / SAKARYA,1
-SAKARYA,shell,SÖĞÜTLÜ SAKARYA,1
-SAKARYA,shell,FERİZLİ SAKARYA,1
-SAKARYA,shell,GEYVE SAKARYA,1
-DÜZCE,shell,GÜMÜŞOVA DÜZCE,1
-KOCAELI,shell,İZMİT KOCAELİ,4
-DÜZCE,shell,MERKEZ / DÜZCE,1
-DÜZCE,shell,ÇİLİMLİ DÜZCE,1
-KOCAELI,shell,KARTEPE KOCAELİ,3
-KOCAELI,shell,KARTEPE / KOCAELİ,1
-SAKARYA,shell,KARASU SAKARYA,1
-KOCAELI,shell,KARTEPE  KOCAELİ,1
-DÜZCE,shell,MERKEZ DÜZCE,3
-KOCAELI,shell,BAŞİSKELE KOCAELİ,2
-KOCAELI,shell,İZMİT / KOCAELİ,2
-DÜZCE,shell,AKÇAKOCA DÜZCE,2
-KOCAELI,shell,BAŞİSKELE - KOCAELİ,1
-KOCAELI,shell,GÖLCÜK KOCAELİ,1
-KOCAELI,shell,DERİNCE KOCAELİ,2
-KOCAELI,shell,KÖRFEZ KOCAELİ,3
-BOLU,shell,MERKEZ BOLU,5
-BILECIK,shell,MERKEZ BİLECİK,1
-ESKISEHIR,shell,ESKİŞEHİR,1
-AYDIN,shell,ÇİNE AYDIN,3
-AYDIN,shell,KÖŞK AYDIN,1
-AYDIN,shell,MERKEZ AYDIN,3
-AYDIN,shell,EFELER AYDIN,2
-MUGLA,shell,YATAĞAN MUĞLA,2
-AYDIN,shell,AYDIN,1
-AYDIN,shell,KOÇARLI - AYDIN,1
-AYDIN,shell,NAZİLLİ  AYDIN,1
-AYDIN,shell,INCIRLIOVA AYDIN,1
-AYDIN,shell,NAZİLLİ AYDIN,1
-MUGLA,shell,MİLAS MUĞLA,4
-MUGLA,shell,MİLAS /MUĞLA,1
-MUGLA,shell,BAYIR MUĞLA,1
-MUGLA,shell,MUGLA,1
-AYDIN,shell,NAZILLI AYDIN,1
-AYDIN,shell,GERMENCİK AYDIN,1
-MUGLA,shell,MERKEZ MUĞLA,1
-AYDIN,shell,KUYUCAK / AYDIN,1
-AYDIN,shell,SÖKE - AYDIN,2
-IZMIR,shell,AYDIN SÖKE,1
-AYDIN,shell,ORTAKLAR GERMENCİK AYDIN,1
-AYDIN,shell,SÖKE AYDIN,3
-MUGLA,shell,MENTEŞE MUĞLA,2
-AYDIN,shell,DİDİM AYDIN,2
-IZMIR,shell,TİRE İZMİR,1
-IZMIR,shell,ÖDEMİŞ İZMİR,3
-AYDIN,shell,KUŞADASI AYDIN,5
-MUGLA,shell,ULA MUĞLA,2
-IZMIR,shell,ÖDEMİŞ / İZMİR,1
-IZMIR,shell,SELÇUK - İZMİR,1
-IZMIR,shell,BAYINDIR İZMİR,1
-IZMIR,shell,BAYINDIR / İZMİR,1
-MUGLA,shell,MARMARİS MUĞLA,2
-BALIKESIR,shell,EDREMİT BALİKESIR,1
-BALIKESIR,shell,EDREMİT BALIKESİR,3
-BALIKESIR,shell,EDREMIT BALIKESIR,1
-BALIKESIR,shell,BURHANİYE BALIKESİR,1
-BALIKESIR,shell,ALTINOLUK EDREMIT BALIKESIR,1
-BALIKESIR,shell,HAVRAN BALIKESİR,1
-BALIKESIR,shell,AYVALIK BALIKESİR,2
-ÇANAKKALE,shell,BAYRAMİÇ ÇANAKKALE,1
-IZMIR,shell,DIKILI IZMIR,1
-ÇANAKKALE,shell,ÇAN ÇANAKKALE,1
-BALIKESIR,shell,İVRİNDİ  BALIKESİR,1
-ÇANAKKALE,shell,EZİNE ÇANAKKALE,1
-IZMIR,shell,BERGAMA İZMİR,2
-BALIKESIR,shell,İVRİNDİ BALIKESİR,1
-IZMIR,shell,KINIK İZMİR,1
-MANISA,shell,SOMA - MANISA,1
-MANISA,shell,SOMA MANİSA,2
-ÇANAKKALE,shell,MERKEZ ÇANAKKALE,4
-IZMIR,shell,ÇANDARLI İZMİR,1
-MANISA,shell,SOMA MANISA,1
-ÇANAKKALE,shell,BİGA ÇANAKKALE,2
-IZMIR,shell,ALİAĞA İZMİR,3
-ÇANAKKALE,shell,BIGA - CANAKKALE,1
-ÇANAKKALE,shell,LAPSEKI CANAKKALE,1
-ÇANAKKALE,shell,LAPSEKİ ÇANAKKALE,2
-BALIKESIR,shell,KARESİ BALIKESİR,2
-BALIKESIR,shell,ALTIEYLÜL BALIKESİR,3
-BALIKESIR,shell,GONEN / BALIKESIR,1
-ÇANAKKALE,shell,GELİBOLU ÇANAKKALE,3
-BALIKESIR,shell,GÖNEN BALIKESIR,1
-IZMIR,shell,FOÇA İZMİR,1
-IZMIR,shell,MENEMEN İZMİR,2
-IZMIR,shell,KARABAĞLAR İZMİR,2
-IZMIR,shell,KARABAĞLAR  İZMİR,1
-IZMIR,shell,ÜÇKUYULAR İZMİR,1
-IZMIR,shell,BALÇOVA İZMİR,1
-IZMIR,shell,ŞİRİNYER BUCA İZMİR,1
-IZMIR,shell,BORNOVA İZMİR,8
-IZMIR,shell,KONAK İZMİR,1
-IZMIR,shell,BORNOVA IZMIR,1
-IZMIR,shell,KARŞIYAKA İZMİR,1
-IZMIR,shell,BAYRAKLI İZMİR,3
-IZMIR,shell,BAYRAKLI IZMIR,1
-IZMIR,shell,CIGLI IZMIR,1
-IZMIR,shell,MENDERES İZMİR,2
-IZMIR,shell,BORNOVA - İZMİR,1
-IZMIR,shell,BUCA İZMİR,2
-IZMIR,shell,GÜZELBAHÇE / İZMİR,1
-IZMIR,shell,MENEMEN IZMIR,2
-IZMIR,shell,GÜZELBAHÇE İZMİR,3
-IZMIR,shell,KEMALPAŞA İZMİR,1
-IZMIR,shell,ULUCAK KEMALPAŞA İZMİR,1
-IZMIR,shell,İZMİR,1
-IZMIR,shell,IZMIR,1
-IZMIR,shell,KEMALPASA IZMIR,1
-IZMIR,shell,TORBALI İZMİR,2
-MANISA,shell,MERKEZ MANİSA,2
-IZMIR,shell,KEMALPASA-IZMIR,1
-MANISA,shell,YUNUSEMRE MANİSA,1
-IZMIR,shell,MERKEZ İZMİR,1
-IZMIR,shell,SEFERİHİSAR İZMİR,1
-MANISA,shell,SARIGÖL - MANİSA,2
-MANISA,shell,ALAŞEHİR MANİSA,1
-MANISA,shell,ALAŞEHİR MANISA,1
-MANISA,shell,KULA MANİSA,2
-DENIZLI,shell,SARAYKÖY DENİZLİ,1
-MANISA,shell,SALİHLİ / MANİSA,2
-DENIZLI,shell,MERKEZEFENDI DENIZLI,1
-MANISA,shell,SALİHLİ MANİSA,3
-DENIZLI,shell,MERKEZ DENİZLİ,3
-USAK,shell,ULUBEY UŞAK,1
-DENIZLI,shell,GÜMÜŞLER DENİZLİ,1
-DENIZLI,shell,PAMUKKALE DENİZLİ,3
-MANISA,shell,SALİHLİ/MANİSA,1
-DENIZLI,shell,MERKEZ -DENIZLI,1
-MANISA,shell,AHMETLİ MANİSA,1
-USAK,shell,MERKEZ UŞAK,4
-DENIZLI,shell,KAKLIK HONAZ DENİZLİ,1
-USAK,shell,MERKEZ USAK,1
-MANISA,shell,GÖLMARMARA MANİSA,1
-DENIZLI,shell,KALE DENİZLİ,1
-KÜTAHYA,shell,SİMAV - KÜTAHYA,1
-MALATYA,shell,MALATYA,2
-MALATYA,shell,YEŞİLYURT MALATYA,6
-MALATYA,shell,MERKEZ MALATYA,1
-MALATYA,shell,BATTALGAZİ MALATYA,1
-MALATYA,shell,BATTALGAZI MALATYA,1
-MALATYA,shell,YEŞİLYURT - MALATYA,1
-ELAZIG,shell,MERKEZ ELAZIĞ,5
-SIVAS,shell,GÜRÜN SİVAS,2
-SANLIURFA,shell,HİLVAN ŞANLIURFA,1
-SANLIURFA,shell,SİVEREK ŞANLIURFA,1
-DIYARBAKIR,shell,ERGANİ / DİYARBAKIR,1
-SANLIURFA,shell,ŞANLIURFA KARAKÖPRÜ,1
-SANLIURFA,shell,KARAKÖPRÜ ŞANLIURFA,1
-SANLIURFA,shell,MERKEZ ŞANLIURFA,2
-SANLIURFA,shell,HALİLİYE ŞANLIURFA,3
-TUNCELI,shell,MERKEZ TUNCELİ,1
-ANKARA,shell,KIZILCAHAMAM ANKARA,1
-ÇANKIRI,shell,ÇERKEŞ  ÇANKIRI,1
-ANKARA,shell,GÜDÜL ANKARA,1
-ANKARA,shell,KAHRAMANKAZAN / ANKARA,1
-ANKARA,shell,YENİMAHALLE ANKARA,11
-BOLU,shell,GEREDE BOLU,2
-ANKARA,shell,PURSAKLAR ANKARA,2
-ANKARA,shell,KEÇIÖREN ANKARA,1
-ANKARA,shell,YENİMAHALLE / ANKARA,1
-ANKARA,shell,SİNCAN ANKARA,3
-ANKARA,shell,ETİMESGUT ANKARA,6
-ANKARA,shell,ALTINDAĞ ANKARA,8
-ANKARA,shell,KEÇİÖREN ANKARA,2
-ANKARA,shell,İSKİTLER ANKARA,1
-ANKARA,shell,ÇANKAYA ANKARA,12
-ANKARA,shell,MAMAK ANKARA,3
-BURSA,shell,OSMANGAZİ BURSA,5
-BURSA,shell,OSMANGAZI / BURSA,1
-BURSA,shell,OSMANGAZI BURSA,1
-BURSA,shell,BURSA,2
-BURSA,shell,YILDIRIM BURSA,5
-BURSA,shell,NİLÜFER - BURSA,2
-BURSA,shell,NİLÜFER BURSA,7
-BURSA,shell,MERKEZ BURSA,2
-BURSA,shell,OSMANGAZİ / BURSA,1
-BURSA,shell,MUDANYA BURSA,1
-BURSA,shell,YILDIRIM - BURSA,1
-BURSA,shell,GEMLİK BURSA,4
-BURSA,shell,NİLÜFER  BURSA,1
-BURSA,shell,GEMLIK BURSA,1
-BURSA,shell,KESTEL BURSA,3
-BURSA,shell,GEMLİK/BURSA,1
-BURSA,shell,NILUFER BURSA,1
-BURSA,shell,NİLÜFER / BURSA,1
-BURSA,shell,ORHANGAZİ BURSA,1
-BURSA,shell,İNEGÖL BURSA,7
-YALOVA,shell,ARMUTLU YALOVA,1
-YALOVA,shell,MERKEZ YALOVA,4
-YALOVA,shell, CIFTLIKKOY / YALOVA,1
-MARDIN,shell,ARTUKLU MARDİN,2
-MARDIN,shell,MERKEZ MARDİN,3
-MARDIN,shell,KIZILTEPE MARDİN,2
-DIYARBAKIR,shell,BİSMİL DİYARBAKIR,1
-MARDIN,shell,MIDYAT -MARDIN,1
-DIYARBAKIR,shell,BAĞLAR DİYARBAKIR,2
-BATMAN,shell,MERKEZ BATMAN,2
-DIYARBAKIR,shell,YENİŞEHİR DİYARBAKIR,4
-DIYARBAKIR,shell,MERKEZ DİYARBAKIR,4
-DIYARBAKIR,shell,BAGLAR DIYARBAKIR,1
-DIYARBAKIR,shell,DIYARBAKIR,1
-DIYARBAKIR,shell,KAYAPINAR / DİYARBAKIR,1
-DIYARBAKIR,shell,DİYARBAKIR,2
-SANLIURFA,shell,VİRANŞEHİR ŞANLIURFA,2
-DIYARBAKIR,shell,KAYAPINAR DIYARBAKIR,1
-DIYARBAKIR,shell,KAYAPINAR  DİYARBAKIR,1
-BATMAN,shell,KOZLUK BATMAN,1
-SIIRT,shell,MERKEZ SİİRT,1
-SIRNAK,shell,ŞIRNAK MERKEZ,1
+72,sbarro,BATMAN										,1
+06,sbarro,Diyarbakır,1
+63,sbarro,SANLIURFA,1
+27,sbarro,unknown,3
+31,sbarro,İSKENDERUN ,1
+23,sbarro,unknown,1
+25,sbarro,unknown,1
+44,sbarro,unknown,1
+80,sbarro,Osmaniye Merkez,1
+70,sbarro,unknown,1
+01,sbarro,unknown,2
+01,sbarro,Adana,1
+01,sbarro,ADANA,1
+33,sbarro,MERSIN,1
+33,sbarro,unknown,2
+61,sbarro,unknown,1
+61,sbarro,Trabzon,1
+38,sbarro,Kacasinan Kayseri ,1
+70,sbarro,Karaman,1
+65,sbarro,Kayseri,1
+60,sbarro,TOKAT,1
+42,sbarro,Selçuklu/Konya,1
+42,sbarro,unknown,2
+07,sbarro,unknown,3
+07,sbarro,Antalya,2
+55,sbarro,unknown,1
+32,sbarro,ISPARTA,1
+06,sbarro,Goelbasi,1
+06,sbarro,unknown,5
+06,sbarro,Ankara,2
+03,sbarro,unknown,1
+20,sbarro,unknown,1
+09,sbarro,AYDIN,1
+26,sbarro,ESKISEHIR,1
+26,sbarro,unknown,1
+43,sbarro,unknown,1
+14,sbarro,unknown,1
+67,sbarro,unknown,1
+54,sbarro,Sakarya,1
+35,sbarro,unknown,2
+35,sbarro,?ZM?R,1
+35,sbarro,Izmir,1
+41,sbarro,unknown,1
+41,sbarro,Dolphin,1
+16,sbarro,Osmangazi,1
+16,sbarro,unknown,3
+10,sbarro,Balikesir,1
+77,sbarro,Yalova,1
+34,sbarro,unknown,11
+34,sbarro,İstanbul,1
+34,sbarro,Istanbul,9
+34,sbarro,Maltepe/İstanbul,1
+34,sbarro,ISTANBUL,2
+34,sbarro,Üsküdar ,1
+34,sbarro,BAGIMIZ ALAL SISLI ISTANBUL,1
+34,sbarro,İSTANBUL,1
+34,sbarro,ESENYURT,1
+34,sbarro,ŞİŞLİ,1
+22,sbarro,unknown,1
+34,shake_shack,unknown,5
+34,shake_shack,Atasehir,1
+27,shell,ŞEHİTKAMİL GAZİANTEP,10
+27,shell,SEHİTKAMİL GAZİANTEP,1
+27,shell,MERKEZ GAZİANTEP,2
+27,shell,ŞAHİNBEY GAZİANTEP,2
+27,shell,GAZİANTEP,2
+27,shell,ŞAHİNBEY GAZIANTEP,1
+27,shell,SEHITKAMIL-GAZIANTEP,1
+27,shell,ŞEHİTKAMİL  GAZİANTEP,1
+46,shell,PAZARCIK KAHRAMANMARAŞ,1
+79,shell,MERKEZ / KİLİS,1
+27,shell,NİZİP / GAZİANTEP,1
+27,shell,NİZİP - GAZİANTEP,1
+46,shell, PAZARCIK KAHRAMANMARAŞ,1
+46,shell,TÜRKOĞLU KAHRAMANMARAŞ,1
+46,shell,DULKADİROĞLU KAHRAMANMARAŞ,3
+46,shell,ONİKİŞUBAT KAHRAMANMARAŞ,1
+02,shell,GÖLBAŞI ADIYAMAN,2
+31,shell,HASSA - HATAY,1
+31,shell,KIRIKHAN HATAY,1
+80,shell,MERKEZ OSMANİYE,3
+80,shell,BAHÇE OSMANİYE,1
+31,shell,DÖRTYOL HATAY,1
+31,shell,KIRIKHAN / HATAY,1
+80,shell,TOPRAKKALE OSMANİYE,1
+02,shell,MERKEZ ADIYAMAN,2
+31,shell,BELEN HATAY,1
+31,shell,İSKENDERUN - HATAY,1
+02,shell,ADIYAMAN,1
+31,shell,İSKENDERUN HATAY,2
+46,shell,ELBİSTAN KAHRAMANMARAŞ,1
+46,shell,ELBISTAN KAHRAMANMARAŞ,1
+46,shell,AFŞİN KAHRAMANMARAŞ,1
+34,shell,KARTAL İSTANBUL,6
+34,shell,PENDIK-ISTANBUL,1
+34,shell,PENDIK ISTANBUL,2
+34,shell,PENDİK ISTANBUL,1
+34,shell,PENDİK İSTANBUL,6
+34,shell,MALTEPE İSTANBUL,4
+34,shell,SANCAKTEPE İSTANBUL,6
+34,shell,SULTANBEYLİ İSTANBUL,2
+34,shell,TUZLA İSTANBUL,5
+34,shell,TUZLA ISTANBUL,1
+34,shell, TUZLA ISTANBUL,1
+34,shell,ATAŞEHİR İSTANBUL,1
+34,shell,KADIKÖY İSTANBUL,5
+34,shell,SANCAKTEPE / İSTANBUL,1
+34,shell,ÜMRANİYE İSTANBUL,4
+34,shell,ÇEKMEKÖY İSTANBUL,4
+41,shell,ŞEKERPINAR ÇAYIROVA KOCAELİ,1
+41,shell,GEBZE KOCAELİ,8
+34,shell,ÜMRANIYE İSTANBUL,1
+07,shell,ALANYA ANTALYA,4
+07,shell,MERKEZ ANTALYA,4
+07,shell,GAZİPAŞA ANTALYA,2
+07,shell,MANAVGAT ANTALYA,2
+07,shell,MANAVGAT-ANTALYA,1
+07,shell,MANAVGAT / ANTALYA,1
+42,shell,HADIM KONYA,1
+07,shell,MERKEZ/ANTALYA,1
+33,shell,MERKEZ MERSIN,1
+07,shell,SERİK ANTALYA,4
+07,shell,MERKEZ-ANTALYA,2
+42,shell,SEYDİSEHİR KONYA,1
+07,shell,AKSU  ANTALYA,1
+07,shell,MERKEZ  ANTALYA,1
+07,shell,AKSU ANTALYA,1
+07,shell,AKSU - ANTALYA,1
+07,shell,MURATPAŞA ANTALYA,5
+33,shell,MERSİN,1
+07,shell,KEPEZ ANTALYA,4
+07,shell,ANTALYA,3
+07,shell,MURATPASA ANTALYA,1
+70,shell,MERKEZ KARAMAN,2
+07,shell,VARSAK ANTALYA,1
+33,shell,MUT MERSİN,1
+07,shell,KEPEZ / ANTALYA,1
+42,shell,BEYŞEHİR KONYA,2
+42,shell,MERAM / KONYA,1
+42,shell,MERAM KONYA,1
+42,shell,MERAM - KONYA,1
+42,shell,SELÇUKLU KONYA,4
+54,shell,AKYAZI SAKARYA,1
+54,shell,HENDEK SAKARYA,1
+54,shell,MERKEZ SAKARYA,2
+54,shell,HENDEK - SAKARYA,1
+54,shell,ARİFİYE SAKARYA,2
+54,shell,ADAPAZARI SAKARYA,4
+54,shell,ARİFİYE - SAKARYA,1
+54,shell,SERDİVAN SAKARYA,3
+54,shell,SERDİVAN / SAKARYA,1
+54,shell,SÖĞÜTLÜ SAKARYA,1
+54,shell,FERİZLİ SAKARYA,1
+54,shell,GEYVE SAKARYA,1
+81,shell,GÜMÜŞOVA DÜZCE,1
+41,shell,İZMİT KOCAELİ,4
+81,shell,MERKEZ / DÜZCE,1
+81,shell,ÇİLİMLİ DÜZCE,1
+41,shell,KARTEPE KOCAELİ,3
+41,shell,KARTEPE / KOCAELİ,1
+54,shell,KARASU SAKARYA,1
+41,shell,KARTEPE  KOCAELİ,1
+81,shell,MERKEZ DÜZCE,3
+41,shell,BAŞİSKELE KOCAELİ,2
+41,shell,İZMİT / KOCAELİ,2
+81,shell,AKÇAKOCA DÜZCE,2
+41,shell,BAŞİSKELE - KOCAELİ,1
+41,shell,GÖLCÜK KOCAELİ,1
+41,shell,DERİNCE KOCAELİ,2
+41,shell,KÖRFEZ KOCAELİ,3
+14,shell,MERKEZ BOLU,5
+11,shell,MERKEZ BİLECİK,1
+26,shell,ESKİŞEHİR,1
+09,shell,ÇİNE AYDIN,3
+09,shell,KÖŞK AYDIN,1
+09,shell,MERKEZ AYDIN,3
+09,shell,EFELER AYDIN,2
+48,shell,YATAĞAN MUĞLA,2
+09,shell,AYDIN,1
+09,shell,KOÇARLI - AYDIN,1
+09,shell,NAZİLLİ  AYDIN,1
+09,shell,INCIRLIOVA AYDIN,1
+09,shell,NAZİLLİ AYDIN,1
+48,shell,MİLAS MUĞLA,4
+48,shell,MİLAS /MUĞLA,1
+48,shell,BAYIR MUĞLA,1
+48,shell,MUGLA,1
+09,shell,NAZILLI AYDIN,1
+09,shell,GERMENCİK AYDIN,1
+48,shell,MERKEZ MUĞLA,1
+09,shell,KUYUCAK / AYDIN,1
+09,shell,SÖKE - AYDIN,2
+35,shell,AYDIN SÖKE,1
+09,shell,ORTAKLAR GERMENCİK AYDIN,1
+09,shell,SÖKE AYDIN,3
+48,shell,MENTEŞE MUĞLA,2
+09,shell,DİDİM AYDIN,2
+35,shell,TİRE İZMİR,1
+35,shell,ÖDEMİŞ İZMİR,3
+09,shell,KUŞADASI AYDIN,5
+48,shell,ULA MUĞLA,2
+35,shell,ÖDEMİŞ / İZMİR,1
+35,shell,SELÇUK - İZMİR,1
+35,shell,BAYINDIR İZMİR,1
+35,shell,BAYINDIR / İZMİR,1
+48,shell,MARMARİS MUĞLA,2
+10,shell,EDREMİT BALİKESIR,1
+10,shell,EDREMİT BALIKESİR,3
+10,shell,EDREMIT BALIKESIR,1
+10,shell,BURHANİYE BALIKESİR,1
+10,shell,ALTINOLUK EDREMIT BALIKESIR,1
+10,shell,HAVRAN BALIKESİR,1
+10,shell,AYVALIK BALIKESİR,2
+17,shell,BAYRAMİÇ ÇANAKKALE,1
+35,shell,DIKILI IZMIR,1
+17,shell,ÇAN ÇANAKKALE,1
+10,shell,İVRİNDİ  BALIKESİR,1
+17,shell,EZİNE ÇANAKKALE,1
+35,shell,BERGAMA İZMİR,2
+10,shell,İVRİNDİ BALIKESİR,1
+35,shell,KINIK İZMİR,1
+45,shell,SOMA - MANISA,1
+45,shell,SOMA MANİSA,2
+17,shell,MERKEZ ÇANAKKALE,4
+35,shell,ÇANDARLI İZMİR,1
+45,shell,SOMA MANISA,1
+17,shell,BİGA ÇANAKKALE,2
+35,shell,ALİAĞA İZMİR,3
+17,shell,BIGA - CANAKKALE,1
+17,shell,LAPSEKI CANAKKALE,1
+17,shell,LAPSEKİ ÇANAKKALE,2
+10,shell,KARESİ BALIKESİR,2
+10,shell,ALTIEYLÜL BALIKESİR,3
+10,shell,GONEN / BALIKESIR,1
+17,shell,GELİBOLU ÇANAKKALE,3
+10,shell,GÖNEN BALIKESIR,1
+35,shell,FOÇA İZMİR,1
+35,shell,MENEMEN İZMİR,2
+35,shell,KARABAĞLAR İZMİR,2
+35,shell,KARABAĞLAR  İZMİR,1
+35,shell,ÜÇKUYULAR İZMİR,1
+35,shell,BALÇOVA İZMİR,1
+35,shell,ŞİRİNYER BUCA İZMİR,1
+35,shell,BORNOVA İZMİR,8
+35,shell,KONAK İZMİR,1
+35,shell,BORNOVA IZMIR,1
+35,shell,KARŞIYAKA İZMİR,1
+35,shell,BAYRAKLI İZMİR,3
+35,shell,BAYRAKLI IZMIR,1
+35,shell,CIGLI IZMIR,1
+35,shell,MENDERES İZMİR,2
+35,shell,BORNOVA - İZMİR,1
+35,shell,BUCA İZMİR,2
+35,shell,GÜZELBAHÇE / İZMİR,1
+35,shell,MENEMEN IZMIR,2
+35,shell,GÜZELBAHÇE İZMİR,3
+35,shell,KEMALPAŞA İZMİR,1
+35,shell,ULUCAK KEMALPAŞA İZMİR,1
+35,shell,İZMİR,1
+35,shell,IZMIR,1
+35,shell,KEMALPASA IZMIR,1
+35,shell,TORBALI İZMİR,2
+45,shell,MERKEZ MANİSA,2
+35,shell,KEMALPASA-IZMIR,1
+45,shell,YUNUSEMRE MANİSA,1
+35,shell,MERKEZ İZMİR,1
+35,shell,SEFERİHİSAR İZMİR,1
+45,shell,SARIGÖL - MANİSA,2
+45,shell,ALAŞEHİR MANİSA,1
+45,shell,ALAŞEHİR MANISA,1
+45,shell,KULA MANİSA,2
+20,shell,SARAYKÖY DENİZLİ,1
+45,shell,SALİHLİ / MANİSA,2
+20,shell,MERKEZEFENDI DENIZLI,1
+45,shell,SALİHLİ MANİSA,3
+20,shell,MERKEZ DENİZLİ,3
+64,shell,ULUBEY UŞAK,1
+20,shell,GÜMÜŞLER DENİZLİ,1
+20,shell,PAMUKKALE DENİZLİ,3
+45,shell,SALİHLİ/MANİSA,1
+20,shell,MERKEZ -DENIZLI,1
+45,shell,AHMETLİ MANİSA,1
+64,shell,MERKEZ UŞAK,4
+20,shell,KAKLIK HONAZ DENİZLİ,1
+64,shell,MERKEZ USAK,1
+45,shell,GÖLMARMARA MANİSA,1
+20,shell,KALE DENİZLİ,1
+43,shell,SİMAV - KÜTAHYA,1
+44,shell,MALATYA,2
+44,shell,YEŞİLYURT MALATYA,6
+44,shell,MERKEZ MALATYA,1
+44,shell,BATTALGAZİ MALATYA,1
+44,shell,BATTALGAZI MALATYA,1
+44,shell,YEŞİLYURT - MALATYA,1
+23,shell,MERKEZ ELAZIĞ,5
+58,shell,GÜRÜN SİVAS,2
+63,shell,HİLVAN ŞANLIURFA,1
+63,shell,SİVEREK ŞANLIURFA,1
+21,shell,ERGANİ / DİYARBAKIR,1
+63,shell,ŞANLIURFA KARAKÖPRÜ,1
+63,shell,KARAKÖPRÜ ŞANLIURFA,1
+63,shell,MERKEZ ŞANLIURFA,2
+63,shell,HALİLİYE ŞANLIURFA,3
+62,shell,MERKEZ TUNCELİ,1
+06,shell,KIZILCAHAMAM ANKARA,1
+06,shell,ÇERKEŞ  ÇANKIRI,1
+06,shell,GÜDÜL ANKARA,1
+06,shell,KAHRAMANKAZAN / ANKARA,1
+06,shell,YENİMAHALLE ANKARA,11
+14,shell,GEREDE BOLU,2
+06,shell,PURSAKLAR ANKARA,2
+06,shell,KEÇIÖREN ANKARA,1
+06,shell,YENİMAHALLE / ANKARA,1
+06,shell,SİNCAN ANKARA,3
+06,shell,ETİMESGUT ANKARA,6
+06,shell,ALTINDAĞ ANKARA,8
+06,shell,KEÇİÖREN ANKARA,2
+06,shell,İSKİTLER ANKARA,1
+06,shell,ÇANKAYA ANKARA,12
+06,shell,MAMAK ANKARA,3
+16,shell,OSMANGAZİ BURSA,5
+16,shell,OSMANGAZI / BURSA,1
+16,shell,OSMANGAZI BURSA,1
+16,shell,BURSA,2
+16,shell,YILDIRIM BURSA,5
+16,shell,NİLÜFER - BURSA,2
+16,shell,NİLÜFER BURSA,7
+16,shell,MERKEZ BURSA,2
+16,shell,OSMANGAZİ / BURSA,1
+16,shell,MUDANYA BURSA,1
+16,shell,YILDIRIM - BURSA,1
+16,shell,GEMLİK BURSA,4
+16,shell,NİLÜFER  BURSA,1
+16,shell,GEMLIK BURSA,1
+16,shell,KESTEL BURSA,3
+16,shell,GEMLİK/BURSA,1
+16,shell,NILUFER BURSA,1
+16,shell,NİLÜFER / BURSA,1
+16,shell,ORHANGAZİ BURSA,1
+16,shell,İNEGÖL BURSA,7
+77,shell,ARMUTLU YALOVA,1
+77,shell,MERKEZ YALOVA,4
+77,shell, CIFTLIKKOY / YALOVA,1
+47,shell,ARTUKLU MARDİN,2
+47,shell,MERKEZ MARDİN,3
+47,shell,KIZILTEPE MARDİN,2
+21,shell,BİSMİL DİYARBAKIR,1
+47,shell,MIDYAT -MARDIN,1
+21,shell,BAĞLAR DİYARBAKIR,2
+72,shell,MERKEZ BATMAN,2
+21,shell,YENİŞEHİR DİYARBAKIR,4
+21,shell,MERKEZ DİYARBAKIR,4
+21,shell,BAGLAR DIYARBAKIR,1
+21,shell,DIYARBAKIR,1
+21,shell,KAYAPINAR / DİYARBAKIR,1
+21,shell,DİYARBAKIR,2
+63,shell,VİRANŞEHİR ŞANLIURFA,2
+21,shell,KAYAPINAR DIYARBAKIR,1
+21,shell,KAYAPINAR  DİYARBAKIR,1
+72,shell,KOZLUK BATMAN,1
+56,shell,MERKEZ SİİRT,1
+73,shell,ŞIRNAK MERKEZ,1
 MUS,shell,MERKEZ MUŞ,1
 MUS,shell,MERKEZ - MUŞ,1
-BINGÖL,shell,MERKEZ BİNGÖL,2
-BITLIS,shell,TATVAN / BİTLİS,1
-BITLIS,shell,TATVAN BİTLİS,1
-AFYONKARAHISAR,shell,MERKEZ AFYONKARAHİSAR,4
-AFYONKARAHISAR,shell,SİNANPAŞA AFYONKARAHİSAR,2
-AFYONKARAHISAR,shell,İSCEHİSAR AFYONKARAHİSAR,1
-AFYONKARAHISAR,shell,SANDIKLI AFYON,1
-AFYONKARAHISAR,shell,SANDIKLI AFYONKARAHİSAR,2
-AFYONKARAHISAR,shell,ÇAY AFYONKARAHİSAR,1
-AFYONKARAHISAR,shell,BOLVADIN AFYON,1
-AFYONKARAHISAR,shell,BOLVADIN / AFYONKARAHISAR,1
-AFYONKARAHISAR,shell,EMIRDAG- AFYONKARAHISAR,1
-USAK,shell,BANAZ UŞAK,1
-USAK,shell,BANAZ - USAK,1
-ISPARTA,shell,ULUBORLU ISPARTA,1
-ESKISEHIR,shell,ÇİFTELER ESKİŞEHİR,1
-KÜTAHYA,shell,MERKEZ KÜTAHYA,4
-DENIZLI,shell,CIVRIL DENIZLI,1
-AFYONKARAHISAR,shell,DİNAR AFYONKARAHİSAR,1
-AFYONKARAHISAR,shell,DİNAR AFYON,1
-KÜTAHYA,shell,GEDİZ - KÜTAHYA,1
-KONYA,shell,AKŞEHİR KONYA,1
-ISPARTA,shell,KECIBORLU ISPARTA,1
-ESKISEHIR,shell,ODUNPAZARI ESKİŞEHİR,7
-ISPARTA,shell,GÖNEN ISPARTA,1
-ESKISEHIR,shell,MERKEZ ESKİŞEHİR,2
-ESKISEHIR,shell,ODUNPAZARI ESKISEHIR,1
-ISPARTA,shell,MERKEZ ISPARTA,3
-ESKISEHIR,shell,TEPEBAŞI ESKİŞEHİR,1
-ESKISEHIR,shell,İNÖNÜ ESKİŞEHİR,1
-NIGDE,shell,MERKEZ NİĞDE,3
-NIGDE,shell,BOR NİĞDE,1
-KAYSERI,shell,YEŞİLHİSAR KAYSERİ,2
-NEVSEHIR,shell,MERKEZ NEVŞEHİR,4
-ADANA,shell,POZANTI ADANA,1
-KAYSERI,shell,YAHYALI KAYSERİ,1
-AKSARAY,shell,MERKEZ AKSARAY,4
-NEVSEHIR,shell,ACIGÖL - NEVŞEHİR,1
-ADANA,shell,ALADAG ADANA,1
-NEVSEHIR,shell,MERKEZ  NEVŞEHİR,1
-KONYA,shell,EREĞLİ KONYA,2
-AKSARAY,shell,MERKEZ / AKSARAY,1
-AKSARAY,shell,AKSARAY,1
-NEVSEHIR,shell,AVANOS NEVŞEHİR,1
-NEVSEHIR,shell,GÜLŞEHİR  NEVŞEHİR,1
-KAYSERI,shell,DEVELİ KAYSERİ,1
-KONYA,shell,KARAPINAR KONYA,2
-MERSIN,shell,TARSUS MERSİN,5
-KAYSERI,shell,İNCESU KAYSERİ,1
-KAYSERI,shell,MELİKGAZİ - KAYSERİ,1
-KAYSERI,shell,MERKEZ KAYSERİ,1
-KAYSERI,shell,MELIKGAZI / KAYSERİ,1
-KAYSERI,shell,MELİKGAZİ KAYSERİ,7
-KAYSERI,shell,MELİKGAZİ / KAYSERİ,1
-KAYSERI,shell,KOCASİNAN KAYSERİ,3
-KAYSERI,shell,KAYSERİ KOCASİNAN,1
-ADANA,shell,SEYHAN ADANA,11
-MERSIN,shell,TARSUS MERSIN,1
-MERSIN,shell,TARSUS-MERSİN,1
-MERSIN,shell,HUZURKENT TARSUS MERSİN,1
-ISTANBUL,shell,BÜYÜKÇEKMECE İSTANBUL,7
-ISTANBUL,shell,BEYLİKDÜZÜ İSTANBUL,2
-ISTANBUL,shell,ESENYURT  İSTANBUL,2
-ISTANBUL,shell,ESENYURT İSTANBUL,3
-ISTANBUL,shell,ESENYURT ISTANBUL,2
-ISTANBUL,shell,AVCILAR İSTANBUL,1
-ISTANBUL,shell,İSTANBUL,1
-ISTANBUL,shell,BAŞAKŞEHİR / İSTANBUL,1
-ISTANBUL,shell,BAŞAKŞEHİR İSTANBUL,2
-ISTANBUL,shell,KÜÇÜKÇEKMECE / İSTANBUL,1
-ISTANBUL,shell,KÜÇÜKÇEKMECE - İSTANBUL,1
-ISTANBUL,shell,ARNAVUTKÖY İSTANBUL,5
-ISTANBUL,shell,KÜCÜKÇEKMEÇE ISTANBUL,1
-ISTANBUL,shell,KÜÇÜKÇEKMECE İSTANBUL,3
-ISTANBUL,shell,BAKIRKÖY İSTANBUL,5
-ISTANBUL,shell,KÜÇÜKCEKMECE İSTANBUL,1
-ISTANBUL,shell,BAĞCILAR İSTANBUL,5
-ISTANBUL,shell,BAHÇELİEVLER İSTANBUL,1
-ISTANBUL,shell,BAŞAKŞEHIR İSTANBUL,1
-ISTANBUL,shell,BAGCILAR ISTANBUL,2
-ISTANBUL,shell,BAŞAKŞEHİR/ İSTANBUL,1
-ISTANBUL,shell,ESENLER ISTANBUL,2
-ISTANBUL,shell,ESENLER İSTANBUL,2
-ISTANBUL,shell,BASAKSEHIR ISTANBUL,1
-ISTANBUL,shell,ARNAVUTKÖY/ İSTANBUL,1
-IZMIR,shell,CESME /IZMIR,1
-IZMIR,shell,ÇEŞME İZMİR,2
-IZMIR,shell,ÇEŞME - İZMİR,1
-ISTANBUL,shell,EYÜP İSTANBUL,4
-ISTANBUL,shell,GAZIOSMANPASA ISTANBUL,1
-ISTANBUL,shell,KAĞITHANE / İSTANBUL,1
-ISTANBUL,shell,GAZIOSMANPASA İSTANBUL,1
-ISTANBUL,shell,GAZIOSMANPAŞA ISTANBUL,1
-ISTANBUL,shell,BEYOĞLU İSTANBUL,1
-ISTANBUL,shell,KAĞITHANE İSTANBUL,2
-ISTANBUL,shell,BAYRAMPAŞA İSTANBUL,2
-ISTANBUL,shell,KAĞITHANE  İSTANBUL,1
-ISTANBUL,shell,ŞİŞLİ İSTANBUL,1
-ISTANBUL,shell,KAĞITHANE - İSTANBUL,1
-ISTANBUL,shell,ŞİŞLİ  İSTANBUL,1
-ISTANBUL,shell,SULTANGAZİ İSTANBUL,2
-ISTANBUL,shell,BAYRAMPASA ISTANBUL,2
-ISTANBUL,shell,FATİH İSTANBUL,1
-ISTANBUL,shell,SULTANGAZİ - İSTANBUL,1
-ISTANBUL,shell,BEŞİKTAŞ İSTANBUL,3
-ISTANBUL,shell,ZEYTİNBURNU İSTANBUL,3
-ISTANBUL,shell,GÜNGÖREN İSTANBUL,2
-ISTANBUL,shell,SULTANGAZI / İSTANBUL,1
-ISTANBUL,shell,GÜNGÖREN - İSTANBUL,1
-ISTANBUL,shell,ÜSKÜDAR ISTANBUL,1
-ISTANBUL,shell,SARIYER ISTANBUL,1
-ISTANBUL,shell,GÜNGÖREN ISTANBUL,1
-ISTANBUL,shell,ÜSKÜDAR İSTANBUL,2
-ISTANBUL,shell,BEYKOZ İSTANBUL,3
-ISTANBUL,shell,EYÜPSULTAN  İSTANBUL,1
-SINOP,shell,MERKEZ SINOP,1
-TOKAT,shell,MERKEZ TOKAT,3
-TOKAT,shell,ERBAA TOKAT,1
-TOKAT,shell,TURHAL TOKAT,1
-TOKAT,shell,NİKSAR TOKAT,1
-TOKAT,shell,ZİLE TOKAT,1
-AMASYA,shell,TAŞOVA AMASYA,1
-AMASYA,shell,GÖKMEDRESE MERKEZ AMASYA,1
-SIVAS,shell,MERKEZ SİVAS,7
-YOZGAT,shell,AKDAĞMADENİ  YOZGAT,1
-AMASYA,shell,SULUOVA AMASYA,1
-SAMSUN,shell,HAVZA SAMSUN,1
-SAMSUN,shell,ÇARŞAMBA SAMSUN,2
-SAMSUN,shell,TEKKEKÖY SAMSUN,2
-SAMSUN,shell,TERME SAMSUN,2
-SAMSUN,shell,TEKKEKÖY - SAMSUN,1
-ORDU,shell,ÜNYE - ORDU,1
-ORDU,shell,ÜNYE ORDU,1
-AMASYA,shell,MERZİFON AMASYA,2
-SAMSUN,shell,İLKADIM SAMSUN,1
-SIVAS,shell,ZARA SİVAS,1
-SAMSUN,shell,MERKEZ SAMSUN,1
-SIVAS,shell,ŞARKIŞLA SİVAS,1
-ORDU,shell,ORDU,1
-ORDU,shell,FATSA ORDU,1
-SAMSUN,shell,ATAKUM SAMSUN,2
-SAMSUN,shell,VEZİRKÖPRÜ / SAMSUN,1
-SAMSUN,shell,19 MAYIS SAMSUN,2
-YOZGAT,shell,SORGUN - YOZGAT,1
-AMASYA,shell,GÜMÜŞHACIKÖY AMASYA,1
-YOZGAT,shell,SORGUN YOZGAT,1
-SAMSUN,shell,19 MAYIS/SAMSUN,1
-ORDU,shell,MERKEZ ORDU,3
-SIVAS,shell,GEMEREK SIVAS,1
-YOZGAT,shell,SARIYAKA YOZGAT,1
-SAMSUN,shell,BAFRA SAMSUN,1
-ISTANBUL,shell,SARIYER İSTANBUL,3
-TEKIRDAG,shell,MERKEZ TEKİRDAĞ,2
-TEKIRDAG,shell,SÜLEYMANPAŞA TEKİRDAĞ,4
-TEKIRDAG,shell, MERKEZ TEKİRDAĞ,1
-TEKIRDAG,shell,TEKİRDAĞ,1
-TEKIRDAG,shell,MURATLI - TEKİRDAĞ,1
-TEKIRDAG,shell,MARMARAEREĞLİSİ TEKİRDAĞ,2
-TEKIRDAG,shell,ERGENE TEKİRDAĞ,1
-TEKIRDAG,shell,ÇERKEZKÖY TEKİRDAĞ,3
-TEKIRDAG,shell,ÇORLU TEKİRDAĞ,3
-KIRKLARELI,shell,LÜLEBURGAZ KIRKLARELİ,1
-TEKIRDAG,shell,CORLU TEKIRDAG,1
-ISTANBUL,shell,SILIVRI - ISTANBUL,1
-ISTANBUL,shell,SİLİVRİ İSTANBUL,7
-TEKIRDAG,shell,ŞARKÖY TEKİRDAĞ,1
-KIRKLARELI,shell,LÜLEBURGAZ - KIRKLARELİ,1
-TEKIRDAG,shell,SARAY TEKİRDAĞ,1
-ISTANBUL,shell,SİLİVRİ - İSTANBUL,1
-EDIRNE,shell,KEŞAN EDİRNE,2
-KIRKLARELI,shell,VİZE KIRKLARELİ,2
-EDIRNE,shell,UZUNKÖPRÜ EDİRNE,3
-EDIRNE,shell,UZUNKOPRU EDİRNE,1
-BALIKESIR,shell,MERKEZ BALIKESİR,2
-BALIKESIR,shell,BANDIRMA BALIKESİR,2
-BALIKESIR,shell,GÖNEN BALIKESİR,1
-KIRKLARELI,shell,MERKEZ KIRKLARELİ,2
-MANISA,shell,AKHİSAR MANİSA,1
-MANISA,shell,AKHISAR MANİSA,1
-MANISA,shell,AKHISAR MANISA,2
-MANISA,shell,KIRKAGAC MANİSA,1
-MANISA,shell,KIRKAGAÇ MANISA,1
-MANISA,shell,MANİSA,1
-MANISA,shell,ŞEHZADELER MANİSA,1
-MANISA,shell,TURGUTLU MANİSA,3
-IZMIR,shell,KEMALPAŞA IZMIR,1
-BURSA,shell,MUSTAFAKEMALPAŞA BURSA,4
-BURSA,shell,MUSTAFAKEMALPAŞA / BURSA,1
-BALIKESIR,shell,SUSURLUK BALIKESİR,3
-BURSA,shell,KARACABEY BURSA,1
-BALIKESIR,shell,KEPSUT BALIKESİR,1
-EDIRNE,shell,KAPIKULE MERKEZ EDİRNE,1
-EDIRNE,shell,MERKEZ EDİRNE,6
-EDIRNE,shell,EDIRNE,1
-EDIRNE,shell,İPSALA / EDİRNE,1
-ISTANBUL,shell,ÇEKMEKÖY  İSTANBUL,1
-ISTANBUL,shell,ÇEKMEKÖY / İSTANBUL,1
-ISTANBUL,shell,SILE ISTANBUL,1
-ADANA,shell,KOZAN - ADANA,2
-ADANA,shell,KOZAN ADANA,1
-ADANA,shell,KOZAN/ADANA,1
-OSMANIYE,shell,KADİRLİ OSMANİYE,1
-ADANA,shell,İMAMOĞLU ADANA,1
-ADANA,shell,CEYHAN ADANA,1
-ADANA,shell,SARIÇAM ADANA,1
-ADANA,shell,SARIÇAM / ADANA,1
-ADANA,shell,YÜREĞİR ADANA,5
-ADANA,shell,ÇUKUROVA ADANA,1
-ADANA,shell,SEYHAN - ADANA,1
-ADANA,shell,MERKEZ ADANA,1
-ADANA,shell,MERKEZ -ADANA,1
-KAHRAMANMARAS,shell,GÖKSUN  KAHRAMANMARAŞ,1
-ANTALYA,shell,KAŞ ANTALYA,1
-MUGLA,shell,FETHİYE MUĞLA,2
-MUGLA,shell,FETHIYE MUĞLA,1
-MUGLA,shell,FETHİYE - MUĞLA,1
-MUGLA,shell,DALAMAN MUĞLA,1
-MUGLA,shell,ORTACA MUĞLA,1
-MUGLA,shell,DALYAN ORTACA MUĞLA,1
-ANTALYA,shell,KUMLUCA ANTALYA,3
-MUGLA,shell,KOYCEGIZ MUGLA,1
-BURDUR,shell,ÇAVDIR BURDUR,1
-ANTALYA,shell,KEMER ANTALYA,2
-MUGLA,shell,MARMARİS  MUĞLA,1
-ANTALYA,shell,KORKUTELI ANTALYA,1
-ANTALYA,shell,GÖYNÜK KEMER ANTALYA,1
-ANTALYA,shell,KORKUTELİ ANTALYA,1
-BURDUR,shell,KARAMANLI BURDUR,1
-DENIZLI,shell,ACIPAYAM DENIZLI,1
-ANTALYA,shell,DÖŞEMELATI ANTALYA,1
+12,shell,MERKEZ BİNGÖL,2
+13,shell,TATVAN / BİTLİS,1
+13,shell,TATVAN BİTLİS,1
+03,shell,MERKEZ AFYONKARAHİSAR,4
+03,shell,SİNANPAŞA AFYONKARAHİSAR,2
+03,shell,İSCEHİSAR AFYONKARAHİSAR,1
+03,shell,SANDIKLI AFYON,1
+03,shell,SANDIKLI AFYONKARAHİSAR,2
+03,shell,ÇAY AFYONKARAHİSAR,1
+03,shell,BOLVADIN AFYON,1
+03,shell,BOLVADIN / AFYONKARAHISAR,1
+03,shell,EMIRDAG- AFYONKARAHISAR,1
+64,shell,BANAZ UŞAK,1
+64,shell,BANAZ - USAK,1
+32,shell,ULUBORLU ISPARTA,1
+26,shell,ÇİFTELER ESKİŞEHİR,1
+43,shell,MERKEZ KÜTAHYA,4
+20,shell,CIVRIL DENIZLI,1
+03,shell,DİNAR AFYONKARAHİSAR,1
+03,shell,DİNAR AFYON,1
+43,shell,GEDİZ - KÜTAHYA,1
+42,shell,AKŞEHİR KONYA,1
+32,shell,KECIBORLU ISPARTA,1
+26,shell,ODUNPAZARI ESKİŞEHİR,7
+32,shell,GÖNEN ISPARTA,1
+26,shell,MERKEZ ESKİŞEHİR,2
+26,shell,ODUNPAZARI ESKISEHIR,1
+32,shell,MERKEZ ISPARTA,3
+26,shell,TEPEBAŞI ESKİŞEHİR,1
+26,shell,İNÖNÜ ESKİŞEHİR,1
+51,shell,MERKEZ NİĞDE,3
+51,shell,BOR NİĞDE,1
+38,shell,YEŞİLHİSAR KAYSERİ,2
+50,shell,MERKEZ NEVŞEHİR,4
+01,shell,POZANTI ADANA,1
+38,shell,YAHYALI KAYSERİ,1
+68,shell,MERKEZ AKSARAY,4
+50,shell,ACIGÖL - NEVŞEHİR,1
+01,shell,ALADAG ADANA,1
+50,shell,MERKEZ  NEVŞEHİR,1
+42,shell,EREĞLİ KONYA,2
+68,shell,MERKEZ / AKSARAY,1
+68,shell,AKSARAY,1
+50,shell,AVANOS NEVŞEHİR,1
+50,shell,GÜLŞEHİR  NEVŞEHİR,1
+38,shell,DEVELİ KAYSERİ,1
+42,shell,KARAPINAR KONYA,2
+33,shell,TARSUS MERSİN,5
+38,shell,İNCESU KAYSERİ,1
+38,shell,MELİKGAZİ - KAYSERİ,1
+38,shell,MERKEZ KAYSERİ,1
+38,shell,MELIKGAZI / KAYSERİ,1
+38,shell,MELİKGAZİ KAYSERİ,7
+38,shell,MELİKGAZİ / KAYSERİ,1
+38,shell,KOCASİNAN KAYSERİ,3
+38,shell,KAYSERİ KOCASİNAN,1
+01,shell,SEYHAN ADANA,11
+33,shell,TARSUS MERSIN,1
+33,shell,TARSUS-MERSİN,1
+33,shell,HUZURKENT TARSUS MERSİN,1
+34,shell,BÜYÜKÇEKMECE İSTANBUL,7
+34,shell,BEYLİKDÜZÜ İSTANBUL,2
+34,shell,ESENYURT  İSTANBUL,2
+34,shell,ESENYURT İSTANBUL,3
+34,shell,ESENYURT ISTANBUL,2
+34,shell,AVCILAR İSTANBUL,1
+34,shell,İSTANBUL,1
+34,shell,BAŞAKŞEHİR / İSTANBUL,1
+34,shell,BAŞAKŞEHİR İSTANBUL,2
+34,shell,KÜÇÜKÇEKMECE / İSTANBUL,1
+34,shell,KÜÇÜKÇEKMECE - İSTANBUL,1
+34,shell,ARNAVUTKÖY İSTANBUL,5
+34,shell,KÜCÜKÇEKMEÇE ISTANBUL,1
+34,shell,KÜÇÜKÇEKMECE İSTANBUL,3
+34,shell,BAKIRKÖY İSTANBUL,5
+34,shell,KÜÇÜKCEKMECE İSTANBUL,1
+34,shell,BAĞCILAR İSTANBUL,5
+34,shell,BAHÇELİEVLER İSTANBUL,1
+34,shell,BAŞAKŞEHIR İSTANBUL,1
+34,shell,BAGCILAR ISTANBUL,2
+34,shell,BAŞAKŞEHİR/ İSTANBUL,1
+34,shell,ESENLER ISTANBUL,2
+34,shell,ESENLER İSTANBUL,2
+34,shell,BASAKSEHIR ISTANBUL,1
+34,shell,ARNAVUTKÖY/ İSTANBUL,1
+35,shell,CESME /IZMIR,1
+35,shell,ÇEŞME İZMİR,2
+35,shell,ÇEŞME - İZMİR,1
+34,shell,EYÜP İSTANBUL,4
+34,shell,GAZIOSMANPASA ISTANBUL,1
+34,shell,KAĞITHANE / İSTANBUL,1
+34,shell,GAZIOSMANPASA İSTANBUL,1
+34,shell,GAZIOSMANPAŞA ISTANBUL,1
+34,shell,BEYOĞLU İSTANBUL,1
+34,shell,KAĞITHANE İSTANBUL,2
+34,shell,BAYRAMPAŞA İSTANBUL,2
+34,shell,KAĞITHANE  İSTANBUL,1
+34,shell,ŞİŞLİ İSTANBUL,1
+34,shell,KAĞITHANE - İSTANBUL,1
+34,shell,ŞİŞLİ  İSTANBUL,1
+34,shell,SULTANGAZİ İSTANBUL,2
+34,shell,BAYRAMPASA ISTANBUL,2
+34,shell,FATİH İSTANBUL,1
+34,shell,SULTANGAZİ - İSTANBUL,1
+34,shell,BEŞİKTAŞ İSTANBUL,3
+34,shell,ZEYTİNBURNU İSTANBUL,3
+34,shell,GÜNGÖREN İSTANBUL,2
+34,shell,SULTANGAZI / İSTANBUL,1
+34,shell,GÜNGÖREN - İSTANBUL,1
+34,shell,ÜSKÜDAR ISTANBUL,1
+34,shell,SARIYER ISTANBUL,1
+34,shell,GÜNGÖREN ISTANBUL,1
+34,shell,ÜSKÜDAR İSTANBUL,2
+34,shell,BEYKOZ İSTANBUL,3
+34,shell,EYÜPSULTAN  İSTANBUL,1
+57,shell,MERKEZ SINOP,1
+60,shell,MERKEZ TOKAT,3
+60,shell,ERBAA TOKAT,1
+60,shell,TURHAL TOKAT,1
+60,shell,NİKSAR TOKAT,1
+60,shell,ZİLE TOKAT,1
+05,shell,TAŞOVA AMASYA,1
+05,shell,GÖKMEDRESE MERKEZ AMASYA,1
+58,shell,MERKEZ SİVAS,7
+66,shell,AKDAĞMADENİ  YOZGAT,1
+05,shell,SULUOVA AMASYA,1
+55,shell,HAVZA SAMSUN,1
+55,shell,ÇARŞAMBA SAMSUN,2
+55,shell,TEKKEKÖY SAMSUN,2
+55,shell,TERME SAMSUN,2
+55,shell,TEKKEKÖY - SAMSUN,1
+52,shell,ÜNYE - ORDU,1
+52,shell,ÜNYE ORDU,1
+05,shell,MERZİFON AMASYA,2
+55,shell,İLKADIM SAMSUN,1
+58,shell,ZARA SİVAS,1
+55,shell,MERKEZ SAMSUN,1
+58,shell,ŞARKIŞLA SİVAS,1
+52,shell,ORDU,1
+52,shell,FATSA ORDU,1
+55,shell,ATAKUM SAMSUN,2
+55,shell,VEZİRKÖPRÜ / SAMSUN,1
+55,shell,19 MAYIS SAMSUN,2
+66,shell,SORGUN - YOZGAT,1
+05,shell,GÜMÜŞHACIKÖY AMASYA,1
+66,shell,SORGUN YOZGAT,1
+55,shell,19 MAYIS/SAMSUN,1
+52,shell,MERKEZ ORDU,3
+58,shell,GEMEREK SIVAS,1
+66,shell,SARIYAKA YOZGAT,1
+55,shell,BAFRA SAMSUN,1
+34,shell,SARIYER İSTANBUL,3
+59,shell,MERKEZ TEKİRDAĞ,2
+59,shell,SÜLEYMANPAŞA TEKİRDAĞ,4
+59,shell, MERKEZ TEKİRDAĞ,1
+59,shell,TEKİRDAĞ,1
+59,shell,MURATLI - TEKİRDAĞ,1
+59,shell,MARMARAEREĞLİSİ TEKİRDAĞ,2
+59,shell,ERGENE TEKİRDAĞ,1
+59,shell,ÇERKEZKÖY TEKİRDAĞ,3
+59,shell,ÇORLU TEKİRDAĞ,3
+39,shell,LÜLEBURGAZ KIRKLARELİ,1
+59,shell,CORLU TEKIRDAG,1
+34,shell,SILIVRI - ISTANBUL,1
+34,shell,SİLİVRİ İSTANBUL,7
+59,shell,ŞARKÖY TEKİRDAĞ,1
+39,shell,LÜLEBURGAZ - KIRKLARELİ,1
+59,shell,SARAY TEKİRDAĞ,1
+34,shell,SİLİVRİ - İSTANBUL,1
+22,shell,KEŞAN EDİRNE,2
+39,shell,VİZE KIRKLARELİ,2
+22,shell,UZUNKÖPRÜ EDİRNE,3
+22,shell,UZUNKOPRU EDİRNE,1
+10,shell,MERKEZ BALIKESİR,2
+10,shell,BANDIRMA BALIKESİR,2
+10,shell,GÖNEN BALIKESİR,1
+39,shell,MERKEZ KIRKLARELİ,2
+45,shell,AKHİSAR MANİSA,1
+45,shell,AKHISAR MANİSA,1
+45,shell,AKHISAR MANISA,2
+45,shell,KIRKAGAC MANİSA,1
+45,shell,KIRKAGAÇ MANISA,1
+45,shell,MANİSA,1
+45,shell,ŞEHZADELER MANİSA,1
+45,shell,TURGUTLU MANİSA,3
+35,shell,KEMALPAŞA IZMIR,1
+16,shell,MUSTAFAKEMALPAŞA BURSA,4
+16,shell,MUSTAFAKEMALPAŞA / BURSA,1
+10,shell,SUSURLUK BALIKESİR,3
+16,shell,KARACABEY BURSA,1
+10,shell,KEPSUT BALIKESİR,1
+22,shell,KAPIKULE MERKEZ EDİRNE,1
+22,shell,MERKEZ EDİRNE,6
+22,shell,EDIRNE,1
+22,shell,İPSALA / EDİRNE,1
+34,shell,ÇEKMEKÖY  İSTANBUL,1
+34,shell,ÇEKMEKÖY / İSTANBUL,1
+34,shell,SILE ISTANBUL,1
+01,shell,KOZAN - ADANA,2
+01,shell,KOZAN ADANA,1
+01,shell,KOZAN/ADANA,1
+80,shell,KADİRLİ OSMANİYE,1
+01,shell,İMAMOĞLU ADANA,1
+01,shell,CEYHAN ADANA,1
+01,shell,SARIÇAM ADANA,1
+01,shell,SARIÇAM / ADANA,1
+01,shell,YÜREĞİR ADANA,5
+01,shell,ÇUKUROVA ADANA,1
+01,shell,SEYHAN - ADANA,1
+01,shell,MERKEZ ADANA,1
+01,shell,MERKEZ -ADANA,1
+46,shell,GÖKSUN  KAHRAMANMARAŞ,1
+07,shell,KAŞ ANTALYA,1
+48,shell,FETHİYE MUĞLA,2
+48,shell,FETHIYE MUĞLA,1
+48,shell,FETHİYE - MUĞLA,1
+48,shell,DALAMAN MUĞLA,1
+48,shell,ORTACA MUĞLA,1
+48,shell,DALYAN ORTACA MUĞLA,1
+07,shell,KUMLUCA ANTALYA,3
+48,shell,KOYCEGIZ MUGLA,1
+15,shell,ÇAVDIR BURDUR,1
+07,shell,KEMER ANTALYA,2
+48,shell,MARMARİS  MUĞLA,1
+07,shell,KORKUTELI ANTALYA,1
+07,shell,GÖYNÜK KEMER ANTALYA,1
+07,shell,KORKUTELİ ANTALYA,1
+15,shell,KARAMANLI BURDUR,1
+20,shell,ACIPAYAM DENIZLI,1
+07,shell,DÖŞEMELATI ANTALYA,1
 VAN,shell,TUŞBA VAN,1
 VAN,shell,MERKEZ VAN,2
 VAN,shell,İPEKYOLU VAN,2
 VAN,shell,MERKEZ - VAN,1
 VAN,shell,EDREMIT/VAN,1
 VAN,shell,ERCİŞ VAN,1
-HAKKARI,shell,YÜKSEKOVA HAKKARİ,1
-AGRI,shell,DOĞUBAYAZIT AĞRI,1
-AGRI,shell,MERKEZ AGRI,1
-AGRI,shell,MERKEZ AĞRI,1
-IGDIR,shell,MERKEZ  IĞDIR,1
-ERZURUM,shell,PASİNLER ERZURUM,1
-KARS,shell,MERKEZ KARS,2
-ERZURUM,shell,PASİNLER  ERZURUM,1
-KARS,shell,MERKEZ   KARS,1
-ERZURUM,shell,YAKUTİYE - ERZURUM,1
-ERZURUM,shell,YAKUTİYE ERZURUM,2
-ERZURUM,shell,OLTU ERZURUM,1
-ERZURUM,shell,AŞKALE ERZURUM,1
-IZMIR,shell,SELÇUK İZMİR,2
-KASTAMONU,shell,MERKEZ KASTAMONU,6
-KASTAMONU,shell,TOSYA KASTAMONU,1
-KASTAMONU,shell,BOZKURT KASTAMONU,1
-ÇANKIRI,shell,ILGAZ ÇANKIRI,2
-ÇORUM,shell,OSMANCIK ÇORUM,2
-SINOP,shell,BOYABAT SİNOP,1
-ÇANKIRI,shell,MERKEZ ÇANKIRI,1
-KARABÜK,shell,MERKEZ KARABÜK,1
-ÇORUM,shell,OSMANCIK - ÇORUM,1
-BARTIN,shell,MERKEZ BARTIN,2
-BARTIN,shell,BARTIN,1
-ÇORUM,shell,MERKEZ ÇORUM,5
-ÇORUM,shell,MERKEZ - ÇORUM,1
-ZONGULDAK,shell,ÇAYCUMA ZONGULDAK,2
-ÇORUM,shell,SUNGURLU ÇORUM,3
-ÇORUM,shell,ALACA ÇORUM,1
-KIRIKKALE,shell,DELİCE KIRIKKALE,2
-ANKARA,shell,ELMADAG ANKARA,2
-KIRIKKALE,shell,YAHŞİHAN KIRIKKALE,1
-MERSIN,shell,MERSIN,1
-MERSIN,shell,MERKEZ MERSİN,3
-MERSIN,shell,YENİŞEHİR MERSİN,1
-MERSIN,shell,YENİŞEHİR  MERSİN,1
-MERSIN,shell,TOROSLAR MERSİN,2
-MERSIN,shell,MEZİTLİ MERSİN,2
-MERSIN,shell,AKDENİZ MERSİN,1
-MERSIN,shell,MEZITLI MERSIN,2
-MERSIN,shell,AKDENİZ - MERSİN,1
-MERSIN,shell,ERDEMLİ - MERSİN,1
-MERSIN,shell,ERDEMLİ MERSİN,1
-MERSIN,shell,SİLİFKE MERSİN,1
-BURSA,shell,İZNİK BURSA,2
-BURSA,shell,YENİŞEHİR BURSA,1
-KOCAELI,shell,KARAMURSEL KOCAELİ,2
-YALOVA,shell,ÇİFTLİKKÖY YALOVA,1
-KOCAELI,shell,DARICA KOCAELİ,1
-KOCAELI,shell,DARICA / KOCAELİ,1
-BILECIK,shell,PAZARYERİ BİLECİK,1
-YOZGAT,shell,BOĞAZLIYAN YOZGAT,2
-KAYSERI,shell,KOCASINAN KAYSERİ,1
-KAYSERI,shell,KOCASINAN -KAYSERI,1
-KAYSERI,shell,KOCASINAN KAYSERI,1
-KAYSERI,shell,KOCASİNAN - KAYSERİ,2
-KAYSERI,shell,TALAS KAYSERİ,1
-KAYSERI,shell,KAYSERİ,1
-YOZGAT,shell,MERKEZ YOZGAT,2
-KIRSEHIR,shell,MERKEZ KIRŞEHİR,2
-MUGLA,shell,BODRUM MUĞLA,3
-MUGLA,shell,BODRUM MUGLA,2
-MUGLA,shell,DATÇA - MUĞLA,1
-ZONGULDAK,shell,MERKEZ ZONGULDAK,1
-ZONGULDAK,shell,ELVANPAZARCIK ZONGULDAK,1
-ZONGULDAK,shell,DEVREK ZONGULDAK,1
-ZONGULDAK,shell,EREĞLİ ZONGULDAK,2
-ZONGULDAK,shell,ALAPLI ZONGULDAK,1
-BOLU,shell,DÖRTDİVAN BOLU,2
-ANKARA,shell,BEYPAZARI ANKARA,1
-ANKARA,shell,GÖLBAŞI ANKARA,5
-ANKARA,shell,CANKAYA ANKARA,1
-GIRESUN,shell,MERKEZ GİRESUN,2
-GIRESUN,shell,MERKEZ - GİRESUN,1
-GIRESUN,shell,BULANCAK GİRESUN,2
-GIRESUN,shell,TİREBOLU GİRESUN,1
-TRABZON,shell,BEŞIKDÜZÜ/TRABZON,1
+30,shell,YÜKSEKOVA HAKKARİ,1
+47,shell,DOĞUBAYAZIT AĞRI,1
+47,shell,MERKEZ AGRI,1
+47,shell,MERKEZ AĞRI,1
+76,shell,MERKEZ  IĞDIR,1
+25,shell,PASİNLER ERZURUM,1
+36,shell,MERKEZ KARS,2
+25,shell,PASİNLER  ERZURUM,1
+36,shell,MERKEZ   KARS,1
+25,shell,YAKUTİYE - ERZURUM,1
+25,shell,YAKUTİYE ERZURUM,2
+25,shell,OLTU ERZURUM,1
+25,shell,AŞKALE ERZURUM,1
+35,shell,SELÇUK İZMİR,2
+37,shell,MERKEZ KASTAMONU,6
+37,shell,TOSYA KASTAMONU,1
+37,shell,BOZKURT KASTAMONU,1
+06,shell,ILGAZ ÇANKIRI,2
+19,shell,OSMANCIK ÇORUM,2
+57,shell,BOYABAT SİNOP,1
+06,shell,MERKEZ ÇANKIRI,1
+78,shell,MERKEZ KARABÜK,1
+19,shell,OSMANCIK - ÇORUM,1
+08,shell,MERKEZ BARTIN,2
+08,shell,BARTIN,1
+19,shell,MERKEZ ÇORUM,5
+19,shell,MERKEZ - ÇORUM,1
+67,shell,ÇAYCUMA ZONGULDAK,2
+19,shell,SUNGURLU ÇORUM,3
+19,shell,ALACA ÇORUM,1
+71,shell,DELİCE KIRIKKALE,2
+06,shell,ELMADAG ANKARA,2
+71,shell,YAHŞİHAN KIRIKKALE,1
+33,shell,MERSIN,1
+33,shell,MERKEZ MERSİN,3
+33,shell,YENİŞEHİR MERSİN,1
+33,shell,YENİŞEHİR  MERSİN,1
+33,shell,TOROSLAR MERSİN,2
+33,shell,MEZİTLİ MERSİN,2
+33,shell,AKDENİZ MERSİN,1
+33,shell,MEZITLI MERSIN,2
+33,shell,AKDENİZ - MERSİN,1
+33,shell,ERDEMLİ - MERSİN,1
+33,shell,ERDEMLİ MERSİN,1
+33,shell,SİLİFKE MERSİN,1
+16,shell,İZNİK BURSA,2
+16,shell,YENİŞEHİR BURSA,1
+41,shell,KARAMURSEL KOCAELİ,2
+77,shell,ÇİFTLİKKÖY YALOVA,1
+41,shell,DARICA KOCAELİ,1
+41,shell,DARICA / KOCAELİ,1
+11,shell,PAZARYERİ BİLECİK,1
+66,shell,BOĞAZLIYAN YOZGAT,2
+38,shell,KOCASINAN KAYSERİ,1
+38,shell,KOCASINAN -KAYSERI,1
+38,shell,KOCASINAN KAYSERI,1
+38,shell,KOCASİNAN - KAYSERİ,2
+38,shell,TALAS KAYSERİ,1
+38,shell,KAYSERİ,1
+66,shell,MERKEZ YOZGAT,2
+40,shell,MERKEZ KIRŞEHİR,2
+48,shell,BODRUM MUĞLA,3
+48,shell,BODRUM MUGLA,2
+48,shell,DATÇA - MUĞLA,1
+67,shell,MERKEZ ZONGULDAK,1
+67,shell,ELVANPAZARCIK ZONGULDAK,1
+67,shell,DEVREK ZONGULDAK,1
+67,shell,EREĞLİ ZONGULDAK,2
+67,shell,ALAPLI ZONGULDAK,1
+14,shell,DÖRTDİVAN BOLU,2
+06,shell,BEYPAZARI ANKARA,1
+06,shell,GÖLBAŞI ANKARA,5
+06,shell,CANKAYA ANKARA,1
+28,shell,MERKEZ GİRESUN,2
+28,shell,MERKEZ - GİRESUN,1
+28,shell,BULANCAK GİRESUN,2
+28,shell,TİREBOLU GİRESUN,1
+61,shell,BEŞIKDÜZÜ/TRABZON,1
 TURKEY,shell,TORUL GÜMÜŞHANE,1
-SIVAS,shell,SUŞEHRİ SİVAS,1
-TRABZON,shell,SÖĞÜTLÜ AKÇAABAT TRABZON,1
-TRABZON,shell,AKÇAABAT / TRABZON,1
-TRABZON,shell,ORTAHİSAR TRABZON,1
-TRABZON,shell,MERKEZ TRABZON,2
-ERZINCAN,shell,REFAHİYE ERZİNCAN,1
-TRABZON,shell,YOMRA TRABZON,1
-TRABZON,shell,ARSİN / TRABZON,1
-TRABZON,shell,ARSİN TRABZON,1
-TRABZON,shell,ARAKLI TRABZON,1
-ERZINCAN,shell,MERKEZ ERZİNCAN,1
-TRABZON,shell,OF TRABZON,1
-RIZE,shell,İYİDERE RİZE,1
-BAYBURT,shell,MERKEZ BAYBURT,1
-SAMSUN,shell,ALAÇAM SAMSUN,1
-HATAY,shell,SAMANDAG - HATAY,1
-HATAY,shell,DEFNE HATAY,1
-HATAY,shell,MERKEZ HATAY,1
-HATAY,shell,GÜZELBURÇ HATAY,1
-HATAY,shell,ANTAKYA HATAY,2
-HATAY,shell,GÖZCÜLER İSKENDERUN HATAY,1
-KONYA,shell,KONYA,1
-KONYA,shell,KARATAY KONYA,4
-KONYA,shell,SARAYÖNÜ - KONYA,1
-KONYA,shell,SARAYÖNÜ KONYA,2
-KONYA,shell,CİHANBEYLİ KONYA,3
-ISPARTA,shell,ŞARKİKARAAGAÇ ISPARTA,1
-KONYA,shell,KULU KONYA,1
-ANKARA,shell,Ş.KOÇHİSAR ANKARA,1
-ANKARA,shell,ŞEREFLİKOÇHİSAR ANKARA,2
-KONYA,shell,KULU - KONYA,1
-ANKARA,shell,ŞEREFLIKOÇHISAR  ANKARA,1
-ANKARA,shell,HAYMANA ANKARA,1
-RIZE,shell,PAZAR RİZE,1
-RIZE,shell,ÇAMLIHEMŞİN RİZE,1
-RIZE,shell,ÇAYELİ RİZE,2
-ARTVIN,shell,BORÇKA ARTVİN,1
-ANKARA,shell,POLATLI ANKARA,2
-ESKISEHIR,shell,SİVRİHİSAR ESKİŞEHİR,1
-BILECIK,shell,BOZÜYÜK BİLECİK,2
-BILECIK,shell,BOZUYUK BILECIK,1
-KÜTAHYA,shell,TAVŞANLI KÜTAHYA,1
-BURDUR,shell,BUCAK - BURDUR,1
-BURDUR,shell,ÇELTİKÇİ BURDUR,1
-BURDUR,shell,BUCAK BURDUR,1
-ISPARTA,shell,EĞİRDİR ISPARTA,1
-ANTALYA,shell,YEŞİLBAYIR DEŞEMEALTI ANTALYA,1
-DENIZLI,shell,BOZKURT DENIZLI,1
-ISTANBUL,shell,CATALCA ISTANBUL,1
-ANKARA,shell,ANKARA,1
-IZMIR,shell,URLA İZMİR,1
-MERSIN,shell,SİLİFKE / MERSİN,1
+58,shell,SUŞEHRİ SİVAS,1
+61,shell,SÖĞÜTLÜ AKÇAABAT TRABZON,1
+61,shell,AKÇAABAT / TRABZON,1
+61,shell,ORTAHİSAR TRABZON,1
+61,shell,MERKEZ TRABZON,2
+24,shell,REFAHİYE ERZİNCAN,1
+61,shell,YOMRA TRABZON,1
+61,shell,ARSİN / TRABZON,1
+61,shell,ARSİN TRABZON,1
+61,shell,ARAKLI TRABZON,1
+24,shell,MERKEZ ERZİNCAN,1
+61,shell,OF TRABZON,1
+53,shell,İYİDERE RİZE,1
+69,shell,MERKEZ BAYBURT,1
+55,shell,ALAÇAM SAMSUN,1
+31,shell,SAMANDAG - HATAY,1
+31,shell,DEFNE HATAY,1
+31,shell,MERKEZ HATAY,1
+31,shell,GÜZELBURÇ HATAY,1
+31,shell,ANTAKYA HATAY,2
+31,shell,GÖZCÜLER İSKENDERUN HATAY,1
+42,shell,KONYA,1
+42,shell,KARATAY KONYA,4
+42,shell,SARAYÖNÜ - KONYA,1
+42,shell,SARAYÖNÜ KONYA,2
+42,shell,CİHANBEYLİ KONYA,3
+32,shell,ŞARKİKARAAGAÇ ISPARTA,1
+42,shell,KULU KONYA,1
+06,shell,Ş.KOÇHİSAR ANKARA,1
+06,shell,ŞEREFLİKOÇHİSAR ANKARA,2
+42,shell,KULU - KONYA,1
+06,shell,ŞEREFLIKOÇHISAR  ANKARA,1
+06,shell,HAYMANA ANKARA,1
+53,shell,PAZAR RİZE,1
+53,shell,ÇAMLIHEMŞİN RİZE,1
+53,shell,ÇAYELİ RİZE,2
+08,shell,BORÇKA ARTVİN,1
+06,shell,POLATLI ANKARA,2
+26,shell,SİVRİHİSAR ESKİŞEHİR,1
+11,shell,BOZÜYÜK BİLECİK,2
+11,shell,BOZUYUK BILECIK,1
+43,shell,TAVŞANLI KÜTAHYA,1
+15,shell,BUCAK - BURDUR,1
+15,shell,ÇELTİKÇİ BURDUR,1
+15,shell,BUCAK BURDUR,1
+32,shell,EĞİRDİR ISPARTA,1
+07,shell,YEŞİLBAYIR DEŞEMEALTI ANTALYA,1
+20,shell,BOZKURT DENIZLI,1
+34,shell,CATALCA ISTANBUL,1
+06,shell,ANKARA,1
+35,shell,URLA İZMİR,1
+33,shell,SİLİFKE / MERSİN,1
 UNKNOWN,sixt,Adana,2
 UNKNOWN,sixt,Izmir,3
 UNKNOWN,sixt,Istanbul,8
@@ -1975,137 +1954,137 @@ UNKNOWN,skoda,unknown,2
 C,skoda,unknown,8
 B,skoda,unknown,6
 K,skoda,unknown,3
-İÇANADOLUBÖLGESI,smart,Kayseri,1
-GÜNEYDOĞUANADOLUBÖLGESI,smart,Gaziantep,1
-ERZURUM,smart,Erzurum,1
-DENIZLI,smart,Denizli,1
-MARMARABÖLGESI,smart,İstanbul,3
-AKDENIZBÖLGESI,smart,Antalya,1
-AKDENIZBÖLGESI,smart,Mersin,1
-ISTANBUL,snap_fitness,Beşiktaş,1
-ISTANBUL,snap_fitness,Şişli,1
-IZMIR,starbucks_eu,Izmir,52
-EDIRNE,starbucks_eu,Edirne,3
-MUGLA,starbucks_eu,Mugla,16
-MUGLA,starbucks_eu,Bodrum,3
-CANAKKALE,starbucks_eu,Canakkale,5
-BALIKESIR,starbucks_eu,Balikesir,9
-TEKIRDAG,starbucks_eu,Tekirdag,4
-IZMIR,starbucks_eu,35663 Menemen/Izmir,1
-IZMIR,starbucks_eu,35630 IZMIR,1
-MANISA,starbucks_eu,Manisa,6
-IZMIR,starbucks_eu,Istanbul,1
-AYDIN,starbucks_eu,Aydin,9
-KIRKLARELI,starbucks_eu,Kirklareli,3
-ISTANBUL,starbucks_eu,Istanbul,178
-ISTANBUL,starbucks_eu,34515 ISTANBUL,1
-ISTANBUL,starbucks_eu,Avrupa,6
-DENIZLI,starbucks_eu,Denizli,4
-BALIKESIR,starbucks_eu,Susurluk,1
-BURSA,starbucks_eu,Bursa,31
-BURSA,starbucks_eu,Osmangazi,1
-BURSA,starbucks_eu,16370 bursa,1
-YALOVA,starbucks_eu,Yalova,1
-ANTALYA,starbucks_eu,Antalya,35
-ISPARTA,starbucks_eu,Isparta,3
-ISTANBUL,starbucks_eu,"Uskudar, Istanbul",1
-ISTANBUL,starbucks_eu,34394 ISTANBUL,1
-ISTANBUL,starbucks_eu,34899 Pendik/Istanbul,1
-ISTANBUL,starbucks_eu,Beyoglu,1
-ISTANBUL,starbucks_eu,Umraniye,1
-KOCAELI,starbucks_eu,Istanbul,3
-ISTANBUL,starbucks_eu,Pendik,2
-ISTANBUL,starbucks_eu,Asya,2
-ISTANBUL,starbucks_eu,Atasehir,1
-KOCAELI,starbucks_eu,Kocaeli,12
-KOCAELI,starbucks_eu,41050 IZMIT,1
-KOCAELI,starbucks_eu,Kocaeli   Izmit,1
-KOCAELI,starbucks_eu,Izmit,1
-SAKARYA,starbucks_eu,Sakarya,7
-DUZCE,starbucks_eu,Duzce,2
-ZONGULDAK,starbucks_eu,Zonguldak,2
-BOLU,starbucks_eu,Bolu,1
-USAK,starbucks_eu,Usak,1
-KUETAHYA,starbucks_eu,Kutahya,2
-BILECIK,starbucks_eu,Bilecik,2
-ESKISEHIR,starbucks_eu,Tepebasi,1
-ESKISEHIR,starbucks_eu,Eskisehir,10
-AFYONKARAHISAR,starbucks_eu,Afyon,3
-AFYONKARAHISAR,starbucks_eu,Afyonkarahisar,2
-BOLU,starbucks_eu,14100 bolu,1
-BOLU,starbucks_eu,Istanbul,1
-ANKARA,starbucks_eu,Ankara,74
-KONYA,starbucks_eu,Konya,10
-KARAMAN,starbucks_eu,Karaman,1
-ANKARA,starbucks_eu,Yenimahalle   Merkez,1
-ANKARA,starbucks_eu,Cankaya,1
-KIRIKKALE,starbucks_eu,Kirikkale,2
-KONYA,starbucks_eu,Ankara,2
-KASTAMONU,starbucks_eu,Kastamonu,1
-CORUM,starbucks_eu,Corum,1
-MERSIN,starbucks_eu,Mersin,9
-MERSIN,starbucks_eu,Mersin   Icel,1
-MERSIN,starbucks_eu,33160 MERSIN,1
-NIGDE,starbucks_eu,Nigde,1
-MERSIN,starbucks_eu,33800 Mersin (Icel),1
-AKSARAY,starbucks_eu,Aksaray,2
-NEVSEHIR,starbucks_eu,Nevsehir,2
-YOZGAT,starbucks_eu,Yozgat,1
-SAMSUN,starbucks_eu,Samsun,5
-SAMSUN,starbucks_eu,Ilkadim,1
-HATAY,starbucks_eu,Hatay,1
-HATAY,starbucks_eu,Tekirdag,1
-ORDU,starbucks_eu,Ordu,1
-GIRESUN,starbucks_eu,Giresun,1
-ADANA,starbucks_eu,Adana,17
-OSMANIYE,starbucks_eu,Osmaniye,1
-KAYSERI,starbucks_eu,Kayseri,5
-TOKAT,starbucks_eu,Tokat,1
-KAHRAMANMARAS,starbucks_eu,Kahramanmaras,2
-GAZIANTEP,starbucks_eu,Gaziantep,7
-SIVAS,starbucks_eu,Sivas,3
-MALATYA,starbucks_eu,Malatya,1
-RIZE,starbucks_eu,Rize,1
-ELAZIG,starbucks_eu,Elazig,2
-SANLIURFA,starbucks_eu,Sanliurfa,1
-DIYARBAKIR,starbucks_eu,Diyarbakir,6
-MARDIN,starbucks_eu,Mardin,1
-BATMAN,starbucks_eu,Batman,2
-ERZURUM,starbucks_eu,25100 ERZURUM,1
-SIIRT,starbucks_eu,Siirt,1
-PORTUGAL,sunglass_hut_2,Funchal,1
-PORTUGAL,sunglass_hut_2,Faro,1
-FARO,sunglass_hut_2,Faro,1
-FUNCHAL,sunglass_hut_2,Funchal,2
-VIANADOCASTELO,sunglass_hut_2,Viana Do Castelo,1
-PORTO,sunglass_hut_2,Matosinhos,1
-PORTO,sunglass_hut_2,V.N.Gaia,1
-PORTO,sunglass_hut_2,Porto,3
-COIMBRA,sunglass_hut_2,Coimbra,1
-PORTO,sunglass_hut_2,Vila do Conde,1
-VILAREAL,sunglass_hut_2,Vila Real,1
+14,smart,Kayseri,1
+14,smart,Gaziantep,1
+25,smart,Erzurum,1
+20,smart,Denizli,1
+06,smart,İstanbul,3
+20,smart,Antalya,1
+20,smart,Mersin,1
+34,snap_fitness,Beşiktaş,1
+34,snap_fitness,Şişli,1
+35,starbucks_eu,Izmir,52
+22,starbucks_eu,Edirne,3
+48,starbucks_eu,Mugla,16
+48,starbucks_eu,Bodrum,3
+17,starbucks_eu,Canakkale,5
+10,starbucks_eu,Balikesir,9
+59,starbucks_eu,Tekirdag,4
+35,starbucks_eu,35663 Menemen/Izmir,1
+35,starbucks_eu,35630 IZMIR,1
+45,starbucks_eu,Manisa,6
+35,starbucks_eu,Istanbul,1
+09,starbucks_eu,Aydin,9
+39,starbucks_eu,Kirklareli,3
+34,starbucks_eu,Istanbul,178
+34,starbucks_eu,34515 ISTANBUL,1
+34,starbucks_eu,Avrupa,6
+20,starbucks_eu,Denizli,4
+10,starbucks_eu,Susurluk,1
+16,starbucks_eu,Bursa,31
+16,starbucks_eu,Osmangazi,1
+16,starbucks_eu,16370 bursa,1
+77,starbucks_eu,Yalova,1
+07,starbucks_eu,Antalya,35
+32,starbucks_eu,Isparta,3
+34,starbucks_eu,"Uskudar, Istanbul",1
+34,starbucks_eu,34394 ISTANBUL,1
+34,starbucks_eu,34899 Pendik/Istanbul,1
+34,starbucks_eu,Beyoglu,1
+34,starbucks_eu,Umraniye,1
+41,starbucks_eu,Istanbul,3
+34,starbucks_eu,Pendik,2
+34,starbucks_eu,Asya,2
+34,starbucks_eu,Atasehir,1
+41,starbucks_eu,Kocaeli,12
+41,starbucks_eu,41050 IZMIT,1
+41,starbucks_eu,Kocaeli   Izmit,1
+41,starbucks_eu,Izmit,1
+54,starbucks_eu,Sakarya,7
+81,starbucks_eu,Duzce,2
+67,starbucks_eu,Zonguldak,2
+14,starbucks_eu,Bolu,1
+64,starbucks_eu,Usak,1
+43,starbucks_eu,Kutahya,2
+11,starbucks_eu,Bilecik,2
+26,starbucks_eu,Tepebasi,1
+26,starbucks_eu,Eskisehir,10
+03,starbucks_eu,Afyon,3
+03,starbucks_eu,Afyonkarahisar,2
+14,starbucks_eu,14100 bolu,1
+14,starbucks_eu,Istanbul,1
+06,starbucks_eu,Ankara,74
+42,starbucks_eu,Konya,10
+70,starbucks_eu,Karaman,1
+06,starbucks_eu,Yenimahalle   Merkez,1
+06,starbucks_eu,Cankaya,1
+71,starbucks_eu,Kirikkale,2
+42,starbucks_eu,Ankara,2
+37,starbucks_eu,Kastamonu,1
+19,starbucks_eu,Corum,1
+33,starbucks_eu,Mersin,9
+33,starbucks_eu,Mersin   Icel,1
+33,starbucks_eu,33160 MERSIN,1
+51,starbucks_eu,Nigde,1
+33,starbucks_eu,33800 Mersin (Icel),1
+68,starbucks_eu,Aksaray,2
+50,starbucks_eu,Nevsehir,2
+66,starbucks_eu,Yozgat,1
+55,starbucks_eu,Samsun,5
+55,starbucks_eu,Ilkadim,1
+31,starbucks_eu,Hatay,1
+31,starbucks_eu,Tekirdag,1
+52,starbucks_eu,Ordu,1
+28,starbucks_eu,Giresun,1
+01,starbucks_eu,Adana,17
+80,starbucks_eu,Osmaniye,1
+38,starbucks_eu,Kayseri,5
+60,starbucks_eu,Tokat,1
+46,starbucks_eu,Kahramanmaras,2
+27,starbucks_eu,Gaziantep,7
+58,starbucks_eu,Sivas,3
+44,starbucks_eu,Malatya,1
+53,starbucks_eu,Rize,1
+23,starbucks_eu,Elazig,2
+63,starbucks_eu,Sanliurfa,1
+21,starbucks_eu,Diyarbakir,6
+47,starbucks_eu,Mardin,1
+72,starbucks_eu,Batman,2
+25,starbucks_eu,25100 ERZURUM,1
+56,starbucks_eu,Siirt,1
+19,sunglass_hut_2,Funchal,1
+19,sunglass_hut_2,Faro,1
+63,sunglass_hut_2,Faro,1
+62,sunglass_hut_2,Funchal,2
+65,sunglass_hut_2,Viana Do Castelo,1
+32,sunglass_hut_2,Matosinhos,1
+32,sunglass_hut_2,V.N.Gaia,1
+32,sunglass_hut_2,Porto,3
+16,sunglass_hut_2,Coimbra,1
+32,sunglass_hut_2,Vila do Conde,1
+39,sunglass_hut_2,Vila Real,1
 MONTIJO,sunglass_hut_2,Montijo,1
 CARREGADO,sunglass_hut_2,Carregado,1
-LISBOA,sunglass_hut_2,Lisboa,5
-LISBOA,sunglass_hut_2,Alcabideche,1
-BRAGA,sunglass_hut_2,Braga,1
-ALBUFEIRA,sunglass_hut_2,Albufeira,2
-PONTADELGADA,sunglass_hut_2,Ponta Delgada,1
-LEIRIA,sunglass_hut_2,Leiria,1
-PORTO,sunglass_hut_2,S.João da Madeira,1
-LISBOA,sunglass_hut_2,Amadora,1
-COIMBRA,sunglass_hut_2,Santa Clara,1
-FIGUEIRADAFOZ,sunglass_hut_2,Figueira Da Foz,1
-PORTO,sunglass_hut_2,Senhora Da Horta,1
-AVEIRO,sunglass_hut_2,Aveiro,1
+79,sunglass_hut_2,Lisboa,5
+79,sunglass_hut_2,Alcabideche,1
+16,sunglass_hut_2,Braga,1
+16,sunglass_hut_2,Albufeira,2
+01,sunglass_hut_2,Ponta Delgada,1
+59,sunglass_hut_2,Leiria,1
+32,sunglass_hut_2,S.João da Madeira,1
+79,sunglass_hut_2,Amadora,1
+16,sunglass_hut_2,Santa Clara,1
+59,sunglass_hut_2,Figueira Da Foz,1
+32,sunglass_hut_2,Senhora Da Horta,1
+50,sunglass_hut_2,Aveiro,1
 ALCOCHETE,sunglass_hut_2,Alcochete,1
-ALMADA,sunglass_hut_2,Almada,1
-FUNCHAL,sunglass_hut_2,Santa Cruz Madeira,1
+05,sunglass_hut_2,Almada,1
+62,sunglass_hut_2,Santa Cruz Madeira,1
 UNKNOWN,the_north_face_eu,Ankara,1
-ADANA,the_north_face_eu,ADANA,2
-MARMARA,the_north_face_eu,ISTANBUL,1
-CENTRALANATOLIA,the_north_face_eu,ESKISEHIR,1
-MARMARA,the_north_face_eu,Istanbul,1
+01,the_north_face_eu,ADANA,2
+46,the_north_face_eu,ISTANBUL,1
+01,the_north_face_eu,ESKISEHIR,1
+46,the_north_face_eu,Istanbul,1
 UNKNOWN,timberland,Ankara,3
 UNKNOWN,timberland,Istanbul,7
 UNKNOWN,timberland,ISTANBUL,2
@@ -2282,1654 +2261,1502 @@ UNKNOWN,vakif_katilim_tr,Karabük,2
 UNKNOWN,vakif_katilim_tr,Niğde,2
 UNKNOWN,vakif_katilim_tr,Tokat,2
 UNKNOWN,vakif_katilim_tr,Giresun,2
-ANKARA,vans,Ankara,1
-ISTANBUL,vans,Istanbul,2
+06,vans,Ankara,1
+34,vans,Istanbul,2
 UNKNOWN,visa,IZMIR,1172
 UNKNOWN,visa,MUGLA,486
 UNKNOWN,visa,MUĞLA,233
-BODRUM,visa,MUGLA,81
-MUĞLA,visa,BODRUM,47
+19,visa,MUGLA,81
+48,visa,BODRUM,47
 ,visa,MUGLA,57
 UNKNOWN,visa,BODRUM,2
-MUĞLA,visa,DATCA,2
-DATCA,visa,MUGLA,2
-MILAS,visa,MUGLA,21
+48,visa,DATCA,2
+01,visa,MUGLA,2
+79,visa,MUGLA,21
 UNKNOWN,visa,MANISA,231
 TR,visa,MUGLA,13
-MARMARIS,visa,MUGLA,48
-MUĞLA,visa,MARMARIS,28
+36,visa,MUGLA,48
+48,visa,MARMARIS,28
 UNKNOWN,visa,MARMARIS,5
 UNKNOWN,visa,AYDIN,490
-DIDIM,visa,AYDIN,20
-AYDIN,visa,DIDIM,9
+20,visa,AYDIN,28
+09,visa,DIDIM,9
 TR,visa,AYDIN,9
 ,visa,AYDIN,16
-MUĞLA,visa,MILAS,13
-OSMANGAZI,visa,BURSA,120
+48,visa,MILAS,14
+80,visa,BURSA,120
 TR,visa,MUĞLA,2
 UNKNOWN,visa,ANTALYA,1260
 UNKNOWN,visa,ISTANBUL,4591
-İZMIR,visa,CEŞME,14
-CEŞME,visa,IZMIR,6
-MUGLA,visa,MILAS,1
+35,visa,CEŞME,14
+50,visa,IZMIR,6
 CESME,visa,IZMIR,9
 UNKNOWN,visa,İZMİR,596
 UNKNOWN,visa,İZMIR,12
-KUŞADASI,visa,AYDIN,17
-AYDIN,visa,KUŞADASI,17
+64,visa,AYDIN,18
+09,visa,KUŞADASI,17
 ,visa,IZMIR,121
-MUĞLA,visa,ORTACA,3
-ORTACA,visa,MUGLA,10
+48,visa,ORTACA,3
+43,visa,MUGLA,10
 TR,visa,IZMIR,22
-ANTALYA,visa,KAŞ,6
+07,visa,KAŞ,6
 KAŞ,visa,ANTALYA,7
-KUSADASI,visa,AYDIN,9
-MUĞLA,visa,DALAMAN,3
+01,visa,AYDIN,9
+48,visa,DALAMAN,3
 ULA,visa,MUGLA,2
-MUĞLA,visa,ULA,2
-DALAMAN,visa,MUGLA,4
+48,visa,ULA,2
+70,visa,MUGLA,4
 ,visa,ANTALYA,90
 KAS,visa,ANTALYA,2
 TR,visa,ANTALYA,22
 UNKNOWN,visa,KUSADASI,3
 SOKE,visa,AYDIN,8
-AYDIN,visa,SOKE,6
-MUĞLA,visa,FETHIYE,27
+09,visa,SOKE,6
+48,visa,FETHIYE,28
 FETHIYE,visa,MUGLA,47
-İZMIR,visa,SEFERIHISAR,3
-SEFERIHISAR,visa,IZMIR,9
-MENDERES,visa,IZMIR,10
-MUĞLA,visa,YATAĞAN,3
-İZMIR,visa,MENDERES,2
-MUGLA,visa,FETHIYE,1
+35,visa,SEFERIHISAR,3
+32,visa,IZMIR,9
+51,visa,IZMIR,10
+48,visa,YATAĞAN,3
+35,visa,MENDERES,2
 MENTEŞE,visa,MUGLA,12
-MUĞLA,visa,MENTEŞE,8
-İZMIR,visa,SELCUK,4
-SELCUK,visa,IZMIR,5
+48,visa,MENTEŞE,8
+35,visa,SELCUK,4
+64,visa,IZMIR,5
 MENTESE,visa,MUGLA,5
-YATAĞAN,visa,MUGLA,2
-YATAGAN,visa,MUGLA,1
-MUĞLA,visa,KOYCEĞIZ,3
-KOYCEGIZ,visa,MUGLA,2
-KOYCEĞIZ,visa,MUGLA,1
+72,visa,MUGLA,3
+48,visa,KOYCEĞIZ,3
+41,visa,MUGLA,3
 UNKNOWN,visa,FETHIYE,3
 UNKNOWN,visa,MUGLA SUBEYE,1
-İZMIR,visa,URLA,5
-URLA,visa,IZMIR,5
+35,visa,URLA,5
+39,visa,IZMIR,5
 UNKNOWN,visa,DENIZLI,201
-AYDIN,visa,GERMENCIK,2
-İZMIR,visa,KARABURUN,1
-KARABURUN,visa,IZMIR,1
-GERMENCIK,visa,AYDIN,2
-SEYDIKEMER,visa,MUGLA,1
-MUĞLA,visa,SEYDIKEMER,1
+09,visa,GERMENCIK,2
+35,visa,KARABURUN,1
+78,visa,IZMIR,33
+11,visa,AYDIN,2
+22,visa,MUGLA,2
+48,visa,SEYDIKEMER,1
 GUZELBAHCE,visa,IZMIR,3
-İZMIR,visa,GUZELBAHCE,2
-TORBALI,visa,IZMIR,13
-AYDIN,visa,CINE,2
-CINE,visa,AYDIN,3
-KARAKOPRU,visa,SANLIURFA,9
-AYDIN,visa,INCIRLIOVA,1
-AYDIN,visa,İNCIRLIOVA,1
-INCIRLIOVA,visa,AYDIN,1
-İNCIRLIOVA,visa,AYDIN,1
-İZMIR,visa,NARLIDERE,5
-MUĞLA,visa,KAVAKLIDERE,1
-KAVAKLIDERE,visa,MUGLA,1
-ANTALYA,visa,DEMRE,1
+35,visa,GUZELBAHCE,2
+41,visa,IZMIR,22
+09,visa,CINE,2
+22,visa,AYDIN,3
+78,visa,SANLIURFA,9
+09,visa,INCIRLIOVA,1
+09,visa,İNCIRLIOVA,1
+65,visa,AYDIN,2
+35,visa,NARLIDERE,5
+48,visa,KAVAKLIDERE,1
+07,visa,DEMRE,1
 DEMRE,visa,ANTALYA,1
-IZMIR,visa,TORBALI,1
-İZMIR,visa,TORBALI,8
-GAZIEMIR,visa,IZMIR,16
+35,visa,TORBALI,9
+27,visa,IZMIR,16
 EFELER,visa,AYDIN,22
-AYDIN,visa,EFELER,18
-İZMIR,visa,GAZIEMIR,16
-AYDIN,visa,AYDIN,1
+09,visa,EFELER,18
+35,visa,GAZIEMIR,16
+09,visa,AYDIN,1
 UNKNOWN,visa,ANKARA,2333
-NARLIDERE,visa,IZMIR,3
-IZMIR,visa,IZMIR,13
+22,visa,IZMIR,9
+35,visa,IZMIR,13
 UNKNOWN,visa,SANLIURFA,118
-AYDIN,visa,MERKEZ,1
+09,visa,MERKEZ,1
 AYD,visa,AYDIN,2
-İZMIR,visa,BALCOVA,9
-BALCOVA,visa,IZMIR,12
-IZMIR,visa,BASMANE,1
-İZMIR,visa,BUCA,25
-İZMIR,visa,KARABAĞLAR,22
-KONAK,visa,IZMIR,55
-KARABAĞLAR,visa,IZMIR,19
-İZMIR,visa,KONAK,36
-KARABAGLAR,visa,IZMIR,13
-BUCA,visa,IZMIR,44
+35,visa,BALCOVA,9
+77,visa,IZMIR,12
+35,visa,BASMANE,1
+35,visa,BUCA,25
+35,visa,KARABAĞLAR,22
+42,visa,IZMIR,55
+35,visa,KONAK,37
+16,visa,IZMIR,44
 IZM,visa,IZMIR,7
 UNKNOWN,visa,KARABAGLAR,1
-IZMIR,visa,KARABAGLAR,1
-İZMIR,visa,CIĞLI,16
-İZMIR,visa,FOCA,7
+35,visa,KARABAGLAR,1
+35,visa,CIĞLI,16
+35,visa,FOCA,7
 UNKNOWN,visa,DENİZLİ,135
-CIĞLI,visa,IZMIR,12
-FOCA,visa,IZMIR,9
-IZMIR,visa,KONAK,1
-CIGLI,visa,IZMIR,6
+79,visa,IZMIR,42
+12,visa,IZMIR,6
 UNKNOWN,visa,KONAK,1
-KARŞIYAKA,visa,IZMIR,21
-KARSIYAKA,visa,IZMIR,15
-İZMIR,visa,KARŞIYAKA,23
-ANTALYA,visa,FINIKE,2
-FINIKE,visa,ANTALYA,2
-BORNOVA,visa,IZMIR,50
-IZMIR,visa,KARSIYAKA,1
-İZMIR,visa,BORNOVA,40
-İZMIR,visa,BAYRAKLI,16
-BAYRAKLI,visa,IZMIR,22
-KOSK,visa,AYDIN,1
-AYDIN,visa,KOŞK,1
+36,visa,IZMIR,36
+35,visa,KARŞIYAKA,23
+07,visa,FINIKE,2
+51,visa,ANTALYA,2
+65,visa,IZMIR,50
+35,visa,KARSIYAKA,1
+35,visa,BORNOVA,41
+35,visa,BAYRAKLI,16
+36,visa,AYDIN,1
+09,visa,KOŞK,1
 KOŞK,visa,AYDIN,1
-İZMIR,visa,ALIAĞA,8
-IZMIR,visa,TIRE,1
-TIRE,visa,IZMIR,6
-İZMIR,visa,TIRE,5
+35,visa,ALIAĞA,8
+35,visa,TIRE,6
 UNKNOWN,visa,İSTANBUL,1895
-İZMIR,visa,MENEMEN,7
+35,visa,MENEMEN,8
 MENEMEN,visa,IZMIR,10
 UNKNOWN,visa,BURSA,1126
 UNKNOWN,visa,MARDIN,59
-IZMIR,visa,BORNOVA,1
 UNKNOWN,visa,HATAY,343
-İZMIR,visa,BAYINDIR,1
-BAYINDIR,visa,IZMIR,2
-IZMIR,visa,BAYINDIR,1
+35,visa,BAYINDIR,2
+09,visa,IZMIR,2
 UNKNOWN,visa,BURDUR,81
-IZMIR,visa,MENEMEN,1
-KUMLUCA,visa,ANTALYA,3
-KEMALPASA,visa,IZMIR,4
-KALE,visa,DENIZLI,1
+49,visa,ANTALYA,40
+44,visa,IZMIR,20
+17,visa,DENIZLI,21
 UNKNOWN,visa,SAMSUN,359
-DENIZLI,visa,KALE,1
-İZMIR,visa,KEMALPAŞA,4
-KEMALPAŞA,visa,IZMIR,5
-ANTALYA,visa,KUMLUCA,3
-IZMIR,visa,ALIAGA,2
-ALIAĞA,visa,IZMIR,10
-NAZILLI,visa,AYDIN,8
-ANTALYA,visa,ELMALI,3
-ELMALI,visa,ANTALYA,2
-KEMER,visa,ANTALYA,24
-ALIAGA,visa,IZMIR,1
-AYDIN,visa,NAZILLI,7
-MANISA,visa,YUNUSEMRE,15
-YUNUSEMRE,visa,MANISA,30
+20,visa,KALE,1
+35,visa,KEMALPAŞA,4
+07,visa,KUMLUCA,3
+35,visa,ALIAGA,2
+07,visa,ELMALI,3
+39,visa,ANTALYA,2
+33,visa,ANTALYA,24
+09,visa,NAZILLI,7
+45,visa,YUNUSEMRE,15
+53,visa,MANISA,30
 UNKNOWN,visa,MANİSA,184
-ODEMIS,visa,IZMIR,4
-ODEMIŞ,visa,IZMIR,3
+45,visa,IZMIR,4
+49,visa,IZMIR,3
 ,visa,MANISA,18
 TR,visa,MANISA,9
-İZMIR,visa,ODEMIŞ,4
-IZMIR,visa,ODEMIS,1
-GOLHISAR,visa,BURDUR,1
-ANTALYA,visa,KEMER,14
+35,visa,ODEMIŞ,4
+35,visa,ODEMIS,1
+04,visa,BURDUR,1
+07,visa,KEMER,14
 SEHZADELER,visa,MANISA,4
 BEYDAG,visa,IZMIR,1
 ŞEHZADELER,visa,MANISA,7
-KUYUCAK,visa,AYDIN,1
-MANISA,visa,ŞEHZADELER,9
-DIKILI,visa,IZMIR,6
-İZMIR,visa,DIKILI,4
+45,visa,ŞEHZADELER,9
+35,visa,DIKILI,4
 UNKNOWN,visa,SAKARYA,325
 SAK,visa,SAKARYA,1
 TURGUTLU,visa,MANISA,10
 UNKNOWN,visa,BALIKESIR,299
-MANISA,visa,TURGUTLU,8
+45,visa,TURGUTLU,8
 MAN,visa,MANISA,2
-TAVAS,visa,DENIZLI,2
-DENIZLI,visa,TAVAS,1
+58,visa,DENIZLI,2
+20,visa,TAVAS,1
 UNKNOWN,visa,CANAKKALE,239
-MANISA,visa,ANAFARTALAR,1
-KIRAZ,visa,IZMIR,2
-İZMIR,visa,KIRAZ,1
+45,visa,ANAFARTALAR,1
+59,visa,IZMIR,2
+35,visa,KIRAZ,1
 TR,visa,DENIZLI,4
-DENIZLI,visa,ACIPAYAM,1
-ACIPAYAM,visa,DENIZLI,2
-SARUHANLI,visa,MANISA,3
-AYVALIK,visa,BALIKESIR,13
-BALIKESIR,visa,AYVALIK,7
+20,visa,ACIPAYAM,1
+05,visa,DENIZLI,2
+75,visa,MANISA,3
+65,visa,BALIKESIR,30
+10,visa,AYVALIK,7
 UNKNOWN,visa,BALIKESİR,190
-MANISA,visa,SARUHANLI,2
+45,visa,SARUHANLI,2
 UNKNOWN,visa,KEMER,1
-BERGAMA,visa,IZMIR,7
-DENIZLI,visa,SERINHISAR,1
+72,visa,IZMIR,7
+20,visa,SERINHISAR,1
 BAL,visa,BALIKESIR,2
-MANISA,visa,AHMETLI,1
-DENIZLI,visa,MERKEZEFENDI,18
+45,visa,AHMETLI,1
+20,visa,MERKEZEFENDI,18
 ,visa,BALIKESIR,14
-MERKEZEFENDI,visa,DENIZLI,26
+20,visa,DENIZLI,27
 ,visa,DENIZLI,18
-PAMUKKALE,visa,DENIZLI,20
-DENIZLI,visa,DENIZLI,1
-DENIZLI,visa,PAMUKKALE,12
+20,visa,PAMUKKALE,12
 UNKNOWN,visa,MERKEZEFENDI,1
-DENIZLI,visa,MERKEZ,1
+20,visa,MERKEZ,1
 DEN,visa,DENIZLI,2
 UNKNOWN,visa,ADANA,517
-SARAYKOY,visa,DENIZLI,2
-DENIZLI,visa,SARAYKOY,1
+42,visa,DENIZLI,4
+20,visa,SARAYKOY,1
 TR,visa,BURDUR,3
-MANISA,visa,SALIHLI,7
-İZMIR,visa,BERGAMA,4
-SALIHLI,visa,MANISA,8
+45,visa,SALIHLI,7
+35,visa,BERGAMA,5
+26,visa,MANISA,8
 UNKNOWN,visa,ESKISEHIR,219
-IZMIR,visa,BERGAMA,1
-AYVACIK,visa,CANAKKALE,4
+65,visa,CANAKKALE,4
 UNKNOWN,visa,KOCAELI,494
-CANAKKALE,visa,AYVACIK,2
-DENIZLI,visa,BULDAN,1
-BULDAN,visa,DENIZLI,1
-CANAKKALE,visa,BOZCAADA,1
-BOZCAADA,visa,CANAKKALE,1
-HONAZ,visa,DENIZLI,2
-ANTALYA,visa,KORKUTELI,2
-KORKUTELI,visa,ANTALYA,3
-ANTALYA,visa,ANTALYA,4
-BALIKESIR,visa,GOMEC,1
-GOMEC,visa,BALIKESIR,1
+17,visa,AYVACIK,2
+20,visa,BULDAN,1
+34,visa,DENIZLI,1
+17,visa,BOZCAADA,1
+01,visa,CANAKKALE,1
+07,visa,KORKUTELI,2
+19,visa,ANTALYA,3
+07,visa,ANTALYA,4
+10,visa,GOMEC,1
+29,visa,BALIKESIR,5
 UNKNOWN,visa,KARAMAN,63
-MANISA,visa,GOLMARMARA,1
+45,visa,GOLMARMARA,1
 ,visa,CANAKKALE,9
-DENIZLI,visa,HONAZ,1
-EZINE,visa,CANAKKALE,6
-CANAKKALE,visa,EZINE,2
-KINIK,visa,IZMIR,2
-İZMIR,visa,KINIK,1
-ALAŞEHIR,visa,MANISA,3
-ALASEHIR,visa,MANISA,1
-MANISA,visa,ALASEHIR,1
-MANISA,visa,ALAŞEHIR,2
-MANISA,visa,SARIGOL,2
-SARIGOL,visa,MANISA,1
-ANTALYA,visa,KONYAALTI,16
-MANISA,visa,AKHISAR,7
-AKHISAR,visa,MANISA,10
+20,visa,HONAZ,1
+22,visa,CANAKKALE,27
+17,visa,EZINE,2
+35,visa,KINIK,1
+40,visa,MANISA,3
+10,visa,MANISA,1
+45,visa,ALASEHIR,1
+45,visa,ALAŞEHIR,2
+45,visa,SARIGOL,2
+03,visa,MANISA,11
+07,visa,KONYAALTI,16
+45,visa,AKHISAR,7
 UNKNOWN,visa,VAN,171
-KONYAALTI,visa,ANTALYA,22
-ANTALYA,visa,ALANYA,60
-EDREMIT,visa,BALIKESIR,19
-BALIKESIR,visa,EDREMIT,17
-BURHANIYE,visa,BALIKESIR,9
+42,visa,ANTALYA,22
+07,visa,ALANYA,60
+22,visa,BALIKESIR,24
+10,visa,EDREMIT,17
+16,visa,BALIKESIR,10
 ANT,visa,ANTALYA,5
-ANTALYA,visa,KEPEZ,29
+07,visa,KEPEZ,29
 KEPEZ,visa,ANTALYA,39
-BALIKESIR,visa,BURHANIYE,3
-MURATPAŞA,visa,ANTALYA,37
-ANTALYA,visa,MURATPAŞA,39
-MURATPASA,visa,ANTALYA,22
-ANTALYA,visa,MERKEZ,1
+10,visa,BURHANIYE,3
+07,visa,MURATPAŞA,39
+05,visa,ANTALYA,22
+07,visa,MERKEZ,1
 TR,visa,BALIKESIR,8
 UNKNOWN,visa,MURATPASA,2
-DOŞEMEALTI,visa,ANTALYA,4
-MERKEZ,visa,CANAKKALE,21
-KIRKAĞAC,visa,MANISA,1
+08,visa,ANTALYA,7
+59,visa,MANISA,2
 UNKNOWN,visa,GUZELYURT,20
 UNKNOWN,visa,LEFKOŞA,31
-KIRKAGAC,visa,MANISA,1
-MANISA,visa,KIRKAĞAC,1
-DOSEMEALTI,visa,ANTALYA,3
-ANTALYA,visa,DOŞEMEALTI,3
-SOMA,visa,MANISA,7
-MANISA,visa,SOMA,3
-ANTALYA,visa,AKSU,15
-AKSU,visa,ANTALYA,18
-CANAKKALE,visa,BAYRAMIC,1
-BAYRAMIC,visa,CANAKKALE,1
+45,visa,KIRKAĞAC,1
+07,visa,DOŞEMEALTI,3
+80,visa,MANISA,7
+45,visa,SOMA,3
+07,visa,AKSU,15
+68,visa,ANTALYA,18
+17,visa,BAYRAMIC,1
+16,visa,CANAKKALE,1
 UNKNOWN,visa,UŞAK,61
-MANISA,visa,KULA,1
-KULA,visa,MANISA,2
-BALIKESIR,visa,HAVRAN,1
-HAVRAN,visa,BALIKESIR,2
+45,visa,KULA,1
+39,visa,MANISA,2
+10,visa,HAVRAN,1
 UNKNOWN,visa,KARABUK,90
-ANTALYA,visa,SERIK,20
-SERIK,visa,ANTALYA,38
-ESME,visa,USAK,1
+07,visa,SERIK,20
+38,visa,ANTALYA,38
+80,visa,USAK,1
 UNKNOWN,visa,USAK,58
-EŞME,visa,USAK,1
+50,visa,USAK,1
 TR,visa,KIBRIS,7
-CANAKKALE,visa,MERKEZ,11
-GORDES,visa,MANISA,1
+17,visa,MERKEZ,11
+52,visa,MANISA,1
 CAN,visa,CANAKKALE,4
 TR,visa,CANAKKALE,3
-BALIKESIR,visa,SAVAŞTEPE,1
-SAVAŞTEPE,visa,BALIKESIR,1
-SAVASTEPE,visa,BALIKESIR,1
+10,visa,SAVAŞTEPE,1
+58,visa,BALIKESIR,1
 UNKNOWN,visa,CANKIRI,71
 ECEABAT,visa,CANAKKALE,2
 UNKNOWN,visa,LEFKOSA,26
 UNKNOWN,visa,AFYON,98
 UNKNOWN,visa,AFYONKARAHİSAR,95
-MANAVGAT,visa,ANTALYA,72
-ANTALYA,visa,MANAVGAT,27
+65,visa,ANTALYA,72
+07,visa,MANAVGAT,27
 UNKNOWN,visa,GİRNE,14
 ULUBEY,visa,USAK,2
 IVRINDI,visa,BALIKESIR,1
-BALIKESIR,visa,İVRINDI,1
-BURDUR,visa,BUCAK,3
-BUCAK,visa,BURDUR,5
+10,visa,İVRINDI,1
+15,visa,BUCAK,3
+64,visa,BURDUR,5
 BRD,visa,BURDUR,1
 ,visa,BURDUR,4
 UNKNOWN,visa,MANAVGAT,1
-BURDUR,visa,MERKEZ,4
-MERKEZ,visa,BURDUR,7
-YENICE,visa,CANAKKALE,1
+15,visa,MERKEZ,4
+22,visa,BURDUR,7
+51,visa,CANAKKALE,1
 SELENDI,visa,MANISA,1
 UNKNOWN,visa,ISPARTA,158
-ALANYA,visa,ANTALYA,102
+44,visa,ANTALYA,102
 UNKNOWN,visa,LEFKOSE,7
-BALIKESIR,visa,SINDIRGI,1
-SINDIRGI,visa,BALIKESIR,2
+10,visa,SINDIRGI,1
+56,visa,BALIKESIR,2
 UNKNOWN,visa,GIRNE,33
 UNKNOWN,visa,ISKELE,18
 UNKNOWN,visa,KKTC,2
 UNKNOWN,visa,KIBRIS,10
-MERKEZ,visa,USAK,17
+22,visa,USAK,17
 UNKNOWN,visa,MAGOSA,4
 UNKNOWN,visa,LEFKE,2
 UNKNOWN,visa,GAZIMAGUSA,22
-CANAKKALE,visa,CAN,4
-CANAKKALE,visa,YENICE,1
-BIGADIC,visa,BALIKESIR,3
-DEMIRCI,visa,MANISA,1
-BALIKESIR,visa,BIGADIC,1
-MANISA,visa,DEMIRCI,1
-CIVRIL,visa,DENIZLI,3
-BALIKESIR,visa,ALTIEYLUL,11
-DENIZLI,visa,CIVRIL,1
-ANTALYA,visa,GAZIPAŞA,2
-GAZIPASA,visa,ANTALYA,1
-GAZIPAŞA,visa,ANTALYA,1
-UŞAK,visa,MERKEZ,9
+17,visa,CAN,4
+17,visa,YENICE,1
+81,visa,BALIKESIR,3
+20,visa,MANISA,1
+10,visa,BIGADIC,1
+45,visa,DEMIRCI,1
+53,visa,DENIZLI,3
+10,visa,ALTIEYLUL,11
+20,visa,CIVRIL,1
+07,visa,GAZIPAŞA,2
+27,visa,ANTALYA,2
+64,visa,MERKEZ,9
 UNKNOWN,visa,ISIKLAR,1
 UNKNOWN,visa,ALANYA,1
-CANAKKALE,visa,LAPSEKI,1
-LAPSEKI,visa,CANAKKALE,1
-ALTIEYLUL,visa,BALIKESIR,10
+17,visa,LAPSEKI,1
+38,visa,CANAKKALE,1
+44,visa,BALIKESIR,10
 ISP,visa,ISPARTA,1
-MERKEZ,visa,ISPARTA,18
-ISPARTA,visa,MERKEZ,9
+22,visa,ISPARTA,19
+32,visa,MERKEZ,9
 TR,visa,ISPARTA,4
 ,visa,ISPARTA,11
 UNKNOWN,visa,KAYSERI,296
-KARESI,visa,BALIKESIR,14
+36,visa,BALIKESIR,14
 UNKNOWN,visa,EDİRNE,90
 UNKNOWN,visa,AFYONKARAHISAR,23
-AFYONKARAHISAR,visa,DINAR,1
-BALIKESIR,visa,KARESI,9
+03,visa,DINAR,1
+10,visa,KARESI,9
 UNKNOWN,visa,GAZİMAĞUSA,10
-GONEN,visa,ISPARTA,1
-MERKEZ,visa,EDIRNE,30
+29,visa,ISPARTA,1
+22,visa,EDIRNE,30
 UNKNOWN,visa,EDIRNE,115
 TR,visa,AFYON,12
-DINAR,visa,AFYONKARAHISAR,2
-BALIKESIR,visa,BALIKESIR,1
-BALIKESIR,visa,MERKEZ,1
-CANAKKALE,visa,GELIBOLU,2
-GELIBOLU,visa,CANAKKALE,4
+21,visa,AFYONKARAHISAR,2
+10,visa,BALIKESIR,2
+10,visa,MERKEZ,1
+17,visa,GELIBOLU,2
+14,visa,CANAKKALE,4
 ,visa,USAK,4
 TR,visa,USAK,3
-SIVASLI,visa,USAK,1
+58,visa,USAK,1
 UNKNOWN,visa,MERSIN,240
-MERSIN,visa,ANAMUR,2
-ANAMUR,visa,MERSIN,4
+33,visa,ANAMUR,2
+06,visa,MERSIN,4
 ,visa,MERSIN,28
 TR,visa,MERSIN,6
 UNKNOWN,visa,İCEL,100
 UNKNOWN,visa,MERSİN,91
 UNKNOWN,visa,ICEL,46
 UNKNOWN,visa,KUTAHYA,149
-SIMAV,visa,KUTAHYA,3
-KUTAHYA,visa,SIMAV,1
-CANAKKALE,visa,BIGA,8
-BIGA,visa,CANAKKALE,7
-KEPSUT,visa,BALIKESIR,1
-BOZYAZI,visa,MERSIN,2
-MERSIN,visa,BOZYAZI,1
-ISPARTA,visa,EĞIRDIR,1
-SENIRKENT,visa,ISPARTA,1
-GONEN,visa,BALIKESIR,4
-BALIKESIR,visa,GONEN,2
+58,visa,KUTAHYA,3
+43,visa,SIMAV,1
+17,visa,BIGA,8
+12,visa,CANAKKALE,7
+42,visa,MERSIN,2
+33,visa,BOZYAZI,1
+32,visa,EĞIRDIR,1
+10,visa,GONEN,2
 UNKNOWN,visa,KONYA,502
-GEDIZ,visa,KUTAHYA,3
-KUTAHYA,visa,GEDIZ,1
-BANAZ,visa,USAK,2
-UŞAK,visa,BANAZ,1
-EDIRNE,visa,İPSALA,3
-İPSALA,visa,EDIRNE,2
+22,visa,KUTAHYA,21
+43,visa,GEDIZ,1
+01,visa,USAK,2
+64,visa,BANAZ,1
+22,visa,İPSALA,3
+32,visa,EDIRNE,3
 SUSURLUK,visa,BALIKESIR,4
-BALIKESIR,visa,SUSURLUK,4
-IPSALA,visa,EDIRNE,1
-BALIKESIR,visa,DURSUNBEY,1
-DURSUNBEY,visa,BALIKESIR,1
-KEŞAN,visa,EDIRNE,4
+10,visa,SUSURLUK,4
+10,visa,DURSUNBEY,1
+65,visa,EDIRNE,6
 ,visa,AFYON,5
-SANDIKLI,visa,AFYONKARAHISAR,2
-AFYONKARAHISAR,visa,SANDIKLI,3
-EDIRNE,visa,KEŞAN,2
+79,visa,AFYONKARAHISAR,2
+03,visa,SANDIKLI,3
+22,visa,KEŞAN,2
 TR,visa,EDIRNE,4
-KESAN,visa,EDIRNE,2
 ,visa,EDIRNE,10
-MANYAS,visa,BALIKESIR,2
-BALIKESIR,visa,MANYAS,1
+05,visa,BALIKESIR,2
+10,visa,MANYAS,1
 TR,visa,KONYA,12
 UNKNOWN,visa,TEKIRDAG,270
 UNKNOWN,visa,TEKİRDAĞ,123
-HISARCIK,visa,KUTAHYA,1
-ŞARKOY,visa,TEKIRDAG,2
-SARKOY,visa,TEKIRDAG,1
-TEKIRDAĞ,visa,ŞARKOY,2
-BALIKESIR,visa,BANDIRMA,9
+03,visa,KUTAHYA,1
+64,visa,TEKIRDAG,2
+68,visa,TEKIRDAG,7
+59,visa,ŞARKOY,2
+10,visa,BANDIRMA,9
 EMET,visa,KUTAHYA,1
-KONYA,visa,SEYDIŞEHIR,2
-SEYDIŞEHIR,visa,KONYA,1
-SEYDISEHIR,visa,KONYA,1
-BALIKESIR,visa,MARMARA,1
-MARMARA,visa,BALIKESIR,1
-BURSA,visa,MUSTAFAKEMALPAŞA,8
+42,visa,SEYDIŞEHIR,2
+26,visa,KONYA,3
+10,visa,MARMARA,1
+46,visa,BALIKESIR,1
+16,visa,MUSTAFAKEMALPAŞA,8
 TR,visa,TEKIRDAG,9
-TEKIRDAĞ,visa,MALKARA,1
+59,visa,MALKARA,1
 ,visa,TEKIRDAG,17
-MALKARA,visa,TEKIRDAG,3
-MERIC,visa,EDIRNE,1
-ERDEK,visa,BALIKESIR,5
-BALIKESIR,visa,ERDEK,2
+06,visa,TEKIRDAG,20
+33,visa,EDIRNE,1
+10,visa,ERDEK,2
 SUHUT,visa,AFYONKARAHISAR,1
-MUSTAFAKEMALPAŞA,visa,BURSA,3
+44,visa,BURSA,5
 ,visa,BURSA,75
 TR,visa,BURSA,17
-MUSTAFAKEMALPASA,visa,BURSA,2
-KONYA,visa,BEYŞEHIR,2
-BEYSEHIR,visa,KONYA,1
-BEYŞEHIR,visa,KONYA,1
-BANDIRMA,visa,BALIKESIR,14
-MERSIN,visa,GULNAR,1
-GULNAR,visa,MERSIN,1
+42,visa,BEYŞEHIR,2
+50,visa,KONYA,1
+33,visa,GULNAR,1
+04,visa,MERSIN,10
 TEK,visa,TEKIRDAG,4
-KARACABEY,visa,BURSA,5
-MERKEZ,visa,AFYONKARAHISAR,19
-BURSA,visa,KARACABEY,4
-BURSA,visa,OSMANGAZI,95
-AFYONKARAHISAR,visa,MERKEZ,11
+36,visa,BURSA,5
+22,visa,AFYONKARAHISAR,19
+16,visa,KARACABEY,4
+16,visa,OSMANGAZI,95
+03,visa,MERKEZ,11
 AFY,visa,AFYON,1
-UZUNKOPRU,visa,EDIRNE,3
-AFYON,visa,AFYON,1
-EDIRNE,visa,UZUNKOPRU,1
-ISPARTA,visa,YALVAC,2
-YALVAC,visa,ISPARTA,2
-TAVSANLI,visa,KUTAHYA,3
-KUTAHYA,visa,TAVŞANLI,4
-TAVŞANLI,visa,KUTAHYA,3
+19,visa,EDIRNE,3
+03,visa,AFYON,1
+22,visa,UZUNKOPRU,1
+32,visa,YALVAC,2
+77,visa,ISPARTA,2
+65,visa,KUTAHYA,6
+43,visa,TAVŞANLI,4
 ,visa,KUTAHYA,6
-TEKIRDAĞ,visa,SULEYMANPAŞA,11
-SULEYMANPAŞA,visa,TEKIRDAG,13
-SULEYMANPASA,visa,TEKIRDAG,10
+59,visa,SULEYMANPAŞA,11
+05,visa,TEKIRDAG,10
 CAY,visa,AFYONKARAHISAR,2
-AFYONKARAHISAR,visa,CAY,1
-BURSA,visa,NILUFER,71
-TEKIRDAĞ,visa,HAYRABOLU,2
-HAYRABOLU,visa,TEKIRDAG,3
-TEKIRDAG,visa,TEKIRDAG,2
+03,visa,CAY,1
+16,visa,NILUFER,71
+59,visa,HAYRABOLU,2
+14,visa,TEKIRDAG,29
+59,visa,TEKIRDAG,2
 UNKNOWN,visa,TEKIRDAĞ,7
-NILUFER,visa,BURSA,88
+51,visa,BURSA,88
 MUT,visa,MERSIN,1
-MERSIN,visa,MUT,2
-IÇEL,visa,IÇEL,10
+33,visa,MUT,2
+11,visa,IÇEL,10
 UNKNOWN,visa,KIRKLARELİ,69
 KON,visa,KONYA,10
-AKŞEHIR,visa,KONYA,3
-AFYONKARAHISAR,visa,İSCEHISAR,1
+40,visa,KONYA,4
+03,visa,İSCEHISAR,1
 ,visa,KONYA,13
-ISCEHISAR,visa,AFYONKARAHISAR,1
-KONYA,visa,AKŞEHIR,2
-İSCEHISAR,visa,AFYONKARAHISAR,1
+04,visa,AFYONKARAHISAR,2
+42,visa,AKŞEHIR,2
 TR,visa,KUTAHYA,2
 KUT,visa,KUTAHYA,2
-AKSEHIR,visa,KONYA,1
-MERKEZ,visa,KUTAHYA,18
-KUTAHYA,visa,MERKEZ,14
-SILIFKE,visa,MERSIN,9
-MERSIN,visa,SILIFKE,3
-EDIRNE,visa,MERKEZ,15
+43,visa,MERKEZ,14
+11,visa,MERSIN,9
+33,visa,SILIFKE,3
+22,visa,MERKEZ,15
 UNKNOWN,visa,KIRKLARELI,89
-AFYONKARAHISAR,visa,BOLVADIN,1
-BOLVADIN,visa,AFYONKARAHISAR,3
-ICEL,visa,MERSIN,1
+03,visa,BOLVADIN,1
+14,visa,AFYONKARAHISAR,3
+41,visa,MERSIN,1
 BUR,visa,BURSA,7
-TERKIRDAG,visa,CORLU,1
-ORHANGAZI,visa,BURSA,14
+59,visa,CORLU,16
+65,visa,BURSA,14
 UNKNOWN,visa,KIRIKKALE,86
-BABAESKI,visa,KIRKLARELI,4
+10,visa,KIRKLARELI,4
 UNKNOWN,visa,NILUFER,1
-HAVSA,visa,EDIRNE,2
-EDIRNE,visa,HAVSA,1
+31,visa,EDIRNE,2
+22,visa,HAVSA,1
 TR,visa,KIRKLARELI,4
-YILDIRIM,visa,BURSA,53
-BURSA,visa,BURSA,8
-BURSA,visa,YILDIRIM,28
-MURATLI,visa,TEKIRDAG,3
-TEKIRDAĞ,visa,MURATLI,2
-ISTANBUL,visa,YENIBOSNA,1
-MELIKGAZI,visa,KAYSERI,40
+76,visa,BURSA,53
+16,visa,BURSA,8
+16,visa,YILDIRIM,28
+49,visa,TEKIRDAG,3
+59,visa,MURATLI,2
+34,visa,YENIBOSNA,1
+23,visa,KAYSERI,40
 ,visa,KIRKLARELI,7
-MARMARAEREĞLISI,visa,TEKIRDAG,2
-MARMARAEREGLISI,visa,TEKIRDAG,2
-TEKIRDAĞ,visa,MARMARAEREĞLISI,2
-BURSA,visa,MUDANYA,5
-MUDANYA,visa,BURSA,6
-INEGOL,visa,BURSA,11
-BURSA,visa,GURSU,2
-SEYITGAZI,visa,ESKISEHIR,1
-GURSU,visa,BURSA,5
-KESTEL,visa,BURSA,6
-MERKEZ,visa,KARAMAN,8
+59,visa,MARMARAEREĞLISI,2
+16,visa,MUDANYA,5
+01,visa,BURSA,6
+12,visa,BURSA,19
+16,visa,GURSU,2
+56,visa,ESKISEHIR,20
+28,visa,BURSA,5
+10,visa,BURSA,6
+22,visa,KARAMAN,8
 UNKNOWN,visa,ESKİŞEHİR,144
 UNKNOWN,visa,OSMANIYE,55
-BURSA,visa,KESTEL,1
+16,visa,KESTEL,1
 ,visa,KARAMAN,3
-KARAMAN,visa,MERKEZ,6
+70,visa,MERKEZ,6
 TR,visa,KARAMAN,2
 KRM,visa,KARAMAN,1
-CORLU,visa,TEKIRDAG,26
-KIRKLARELI,visa,LULEBURGAZ,9
-LULEBURGAZ,visa,KIRKLARELI,18
-KONYA,visa,MERAM,8
+39,visa,LULEBURGAZ,9
+16,visa,KIRKLARELI,18
+42,visa,MERAM,8
 IST,visa,ISTANBUL,90
 UNKNOWN,visa,CORLU,4
-CUMRA,visa,KONYA,1
-KONYA,visa,CUMRA,1
-ILGIN,visa,KONYA,2
-KONYA,visa,ILGIN,2
-MERAM,visa,KONYA,8
+16,visa,KONYA,1
+42,visa,CUMRA,1
+79,visa,KONYA,2
+42,visa,ILGIN,2
+33,visa,KONYA,8
 UNKNOWN,visa,YALOVA,121
-YALOVA,visa,ARMUTLU,1
+77,visa,ARMUTLU,1
 UNKNOWN,visa,LULEBURGAZ,1
 UNKNOWN,visa,KIRIKLARELI,1
 UNKNOWN,visa,KAHRAMANMARAS,107
-KONYA,visa,SELCUKLU,23
-TEKIRDAĞ,visa,CORLU,14
-TEKIRDAĞ,visa,ERGENE,8
-ARMUTLU,visa,YALOVA,1
-ERGENE,visa,TEKIRDAG,9
+42,visa,SELCUKLU,23
+59,visa,ERGENE,8
+49,visa,YALOVA,1
+22,visa,TEKIRDAG,9
 SELCUKLU,visa,KONYA,40
-İNEGOL,visa,BURSA,8
-BURSA,visa,İNEGOL,11
-KONYA,visa,KONYA,7
-TEKIRDAG,visa,CORLU,1
-KARATAY,visa,KONYA,12
-KONYA,visa,KARATAY,9
-İSTANBUL,visa,SILIVRI,9
+16,visa,İNEGOL,11
+42,visa,KONYA,7
+68,visa,KONYA,12
+42,visa,KARATAY,9
+34,visa,SILIVRI,9
 UNKNOWN,visa,ISTANBUL-AVR,310
-SILIVRI,visa,ISTANBUL,15
-ERDEMLI,visa,MERSIN,14
-MERSIN,visa,ERDEMLI,5
+56,visa,ISTANBUL,48
+20,visa,MERSIN,47
+33,visa,ERDEMLI,5
 UNKNOWN,visa,SELCUKLU,1
-BURSA,visa,GEMLIK,10
-GEMLIK,visa,BURSA,13
-EMIRDAĞ,visa,AFYONKARAHISAR,1
-EDIRNE,visa,LALAPAŞA,1
-SARAY,visa,TEKIRDAG,6
-ISTANBUL,visa,ISTANBUL,60
-CERKEZKOY,visa,TEKIRDAG,23
-KADINHANI,visa,KONYA,1
-KONYA,visa,KADINHANI,1
+16,visa,GEMLIK,10
+39,visa,BURSA,13
+59,visa,AFYONKARAHISAR,1
+22,visa,LALAPAŞA,1
+34,visa,ISTANBUL,87
+42,visa,TEKIRDAG,23
+75,visa,KONYA,1
+42,visa,KADINHANI,1
 UNKNOWN,visa,SILIVRI,1
 UNKNOWN,visa,ERZURUM,185
 UNKNOWN,visa,BILECIK,39
-TEKIRDAĞ,visa,CERKEZKOY,17
-BILECIK,visa,BOZUYUK,4
-ESKIŞEHIR,visa,İNONU,3
+59,visa,CERKEZKOY,17
+11,visa,BOZUYUK,4
+26,visa,İNONU,3
 UNKNOWN,visa,BİLECİK,30
-BOZUYUK,visa,BILECIK,4
+14,visa,BILECIK,4
 ,visa,ISTANBUL,479
 TR,visa,ISTANBUL,96
 TR,visa,BILECIK,1
 ,visa,BILECIK,4
-İNONU,visa,ESKISEHIR,1
-BURSA,visa,ORHANGAZI,6
-KIRKLARELI,visa,MERKEZ,5
-MERKEZ,visa,KIRKLARELI,4
-KAPAKLI,visa,TEKIRDAG,6
-TEKIRDAĞ,visa,KAPAKLI,10
-İSTANBUL,visa,BUYUKCEKMECE,19
+57,visa,ESKISEHIR,1
+16,visa,ORHANGAZI,6
+39,visa,MERKEZ,5
+22,visa,KIRKLARELI,4
+78,visa,TEKIRDAG,6
+59,visa,KAPAKLI,10
+34,visa,BUYUKCEKMECE,19
 BUYUKCEKMECE,visa,ISTANBUL,33
-BURSA,visa,YENIŞEHIR,2
-YENISEHIR,visa,BURSA,3
-YENIŞEHIR,visa,BURSA,1
+16,visa,YENIŞEHIR,2
+26,visa,BURSA,4
 TEPEBAŞI,visa,ESKISEHIR,21
-PINARHISAR,visa,KIRKLARELI,1
-KIRKLARELI,visa,PINARHISAR,1
-İSTANBUL,visa,BEYLIKDUZU,23
-ODUNPAZARI,visa,ESKISEHIR,50
-CINARCIK,visa,YALOVA,4
-TEPEBASI,visa,ESKISEHIR,19
-YALOVA,visa,CINARCIK,2
+03,visa,KIRKLARELI,1
+39,visa,PINARHISAR,1
+34,visa,BEYLIKDUZU,24
+52,visa,ESKISEHIR,50
+11,visa,YALOVA,4
+77,visa,CINARCIK,2
 ,visa,YALOVA,8
 BEYLIKDUZU,visa,ISTANBUL,46
 ,visa,ESKISEHIR,25
-ESKIŞEHIR,visa,ODUNPAZARI,33
-CATALCA,visa,ISTANBUL,5
-ESKIŞEHIR,visa,TEPEBAŞI,20
+26,visa,ODUNPAZARI,33
+07,visa,ISTANBUL,5
+26,visa,TEPEBAŞI,20
 UNKNOWN,visa,ESKIŞEHIR,5
-TEKIRDAĞ,visa,SARAY,2
+59,visa,SARAY,2
 CIFTELER,visa,ESKISEHIR,1
 TR,visa,ESKISEHIR,7
-ESENYURT,visa,ISTANBUL,122
-İSTANBUL,visa,ESENYURT,69
-MERKEZ,visa,BILECIK,5
-ISTANBUL,visa,BEYLIKDUZU,1
-BILECIK,visa,MERKEZ,3
-AVCILAR,visa,ISTANBUL,44
-İSTANBUL,visa,AVCILAR,31
+69,visa,ISTANBUL,122
+34,visa,ESENYURT,71
+22,visa,BILECIK,5
+11,visa,MERKEZ,3
+03,visa,ISTANBUL,44
+34,visa,AVCILAR,32
 UNKNOWN,visa,ESENYURT,2
-İSTANBUL,visa,CATALCA,3
-ESKISEHIR,visa,MERKEZ,1
-SOGUT,visa,BILECIK,1
-BILECIK,visa,SOĞUT,1
+34,visa,CATALCA,3
+26,visa,MERKEZ,1
+66,visa,BILECIK,1
+11,visa,SOĞUT,1
 SOĞUT,visa,BILECIK,1
 UNKNOWN,visa,TEPEBASI,1
-YALOVA,visa,MERKEZ,9
-ODUNPAZARI,visa,ESKİŞEHİR,1
+77,visa,MERKEZ,9
+52,visa,ESKİŞEHİR,1
 UNKNOWN,visa,AVCILAR,1
-MERKEZ,visa,YALOVA,19
-VIZE,visa,KIRKLARELI,4
-KIRKLARELI,visa,VIZE,1
-SULTANGAZI,visa,ISTANBUL,28
-ISTANBUL,visa,AVCILAR,1
-ISTANBUL,visa,ESENYURT,2
+22,visa,YALOVA,19
+53,visa,KIRKLARELI,4
+39,visa,VIZE,1
+65,visa,ISTANBUL,99
 TR,visa,YALOVA,2
-YALOVAMERKEZ,visa,YALOVA,1
+77,visa,YALOVA,1
 YAL,visa,YALOVA,1
-BAKIRKOY,visa,ISTANBUL,48
-İSTANBUL,visa,BAKIRKOY,37
-İSTANBUL,visa,KUCUKCEKMECE,47
+42,visa,ISTANBUL,225
+34,visa,BAKIRKOY,38
+34,visa,KUCUKCEKMECE,48
 KUCUKCEKMECE,visa,ISTANBUL,68
-ISTANBUL,visa,YESILKOY,1
-BAŞAKŞEHIR,visa,ISTANBUL,27
-BASAKSEHIR,visa,ISTANBUL,22
-İSTANBUL,visa,BAŞAKŞEHIR,28
+34,visa,YESILKOY,1
+64,visa,ISTANBUL,27
+26,visa,ISTANBUL,90
+34,visa,BAŞAKŞEHIR,28
 UNKNOWN,visa,BAKIRKOY,2
-CIFTLIKKOY,visa,YALOVA,4
-YALOVA,visa,CIFTLIKKOY,2
-ISTANBUL,visa,KUCUKCEKMECE,1
-SEFAKOY,visa,ISTANBUL,1
+42,visa,YALOVA,4
+77,visa,CIFTLIKKOY,2
+54,visa,ISTANBUL,1
 ESK,visa,ESKISEHIR,1
-ARNAVUTKOY,visa,ISTANBUL,26
-BAHCELIEVLER,visa,ISTANBUL,64
-İSTANBUL,visa,BAHCELIEVLER,38
-İSTANBUL,visa,ARNAVUTKOY,22
-IZNIK,visa,BURSA,1
-BURSA,visa,İZNIK,1
-BAĞCILAR,visa,ISTANBUL,40
-ISTANBUL,visa,BAKIRKOY,1
+41,visa,ISTANBUL,64
+34,visa,BAHCELIEVLER,38
+34,visa,ARNAVUTKOY,22
+35,visa,BURSA,1
+16,visa,İZNIK,1
+48,visa,ISTANBUL,85
 UNKNOWN,visa,ORDU,175
-BAGCILAR,visa,ISTANBUL,40
-İSTANBUL,visa,BAĞCILAR,51
-İSTANBUL,visa,ZEYTINBURNU,27
-ZEYTINBURNU,visa,ISTANBUL,34
-ISTANBUL,visa,GUNESLI,1
-İSTANBUL,visa,GUNGOREN,17
-GUNGOREN,visa,ISTANBUL,25
+04,visa,ISTANBUL,108
+34,visa,BAĞCILAR,51
+34,visa,ZEYTINBURNU,30
+15,visa,ISTANBUL,34
+34,visa,GUNESLI,1
+34,visa,GUNGOREN,17
+53,visa,ISTANBUL,98
 UNKNOWN,visa,BAGCILAR,2
-ISTANBUL,visa,ZEYTINBURNU,3
-ISTANBUL,visa,MERTER,1
-ISTANBUL,visa,BASAKSEHIR,1
-ADALAR,visa,ISTANBUL,3
+34,visa,MERTER,1
+34,visa,BASAKSEHIR,1
+01,visa,ISTANBUL,3
 UNKNOWN,visa,ISTANBUL-AND,214
-İSTANBUL,visa,ADALAR,2
+34,visa,ADALAR,2
 UNKNOWN,visa,GUNGOREN,1
-ISTANBUL,visa,BAGCILAR,2
-FATIH,visa,ISTANBUL,137
+34,visa,BAGCILAR,2
+08,visa,ISTANBUL,137
 UNKNOWN,visa,BASAKSEHIR,1
-ISTANBUL,visa,IKITELLI,1
-İSTANBUL,visa,ESENLER,19
-ESENLER,visa,ISTANBUL,31
-İSTANBUL,visa,FATIH,84
-BAYRAMPASA,visa,ISTANBUL,14
+34,visa,IKITELLI,1
+34,visa,ESENLER,19
+34,visa,FATIH,85
+05,visa,ISTANBUL,35
 UNKNOWN,visa,ZEYTINBURNU,1
-İSTANBUL,visa,BAYRAMPAŞA,22
-BAYRAMPAŞA,visa,ISTANBUL,21
+34,visa,BAYRAMPAŞA,22
 UNKNOWN,visa,FATIH,1
 UNKNOWN,visa,YOZGAT,91
-İSTANBUL,visa,KADIKOY,82
-ISTANBUL,visa,FATIH,1
-MEZITLI,visa,MERSIN,7
-MERSIN,visa,MEZITLI,5
+34,visa,KADIKOY,85
+13,visa,MERSIN,7
+33,visa,MEZITLI,5
 UNKNOWN,visa,BAYRAMPASA,1
 0,visa,ISTANBUL,1
-LALELI,visa,ISTANBUL,1
-İSTANBUL,visa,EYUPSULTAN,40
-ALTINOVA,visa,YALOVA,5
+39,visa,ISTANBUL,1
+34,visa,EYUPSULTAN,40
+65,visa,YALOVA,5
 UNKNOWN,visa,ARDAHAN,29
-EYUP,visa,ISTANBUL,23
-ISTANBUL,visa,TOPCULAR,1
+27,visa,ISTANBUL,67
+34,visa,TOPCULAR,1
 UNKNOWN,visa,EYUP,1
-EYUPSULTAN,visa,ISTANBUL,15
-ISTANBUL,visa,EMINONU,1
-KADIKOY,visa,ISTANBUL,124
-GAZIOSMANPASA,visa,ISTANBUL,20
-MALTEPE,visa,ISTANBUL,50
-İSTANBUL,visa,GAZIOSMANPAŞA,21
-GAZIOSMANPAŞA,visa,ISTANBUL,24
-TUZLA,visa,ISTANBUL,45
-İSTANBUL,visa,KARTAL,36
-KARTAL,visa,ISTANBUL,55
-ISTANBUL,visa,KADIKOY,3
-İSTANBUL,visa,BEYOĞLU,44
-İSTANBUL,visa,MALTEPE,36
-BEYOĞLU,visa,ISTANBUL,47
-İSTANBUL,visa,SULTANGAZI,18
+34,visa,EMINONU,1
+44,visa,ISTANBUL,50
+34,visa,GAZIOSMANPAŞA,21
+34,visa,KARTAL,38
+36,visa,ISTANBUL,79
+34,visa,BEYOĞLU,44
+34,visa,MALTEPE,37
+14,visa,ISTANBUL,65
+34,visa,SULTANGAZI,18
 UNKNOWN,visa,KOCAELİ,234
-DARICA,visa,KOCAELI,19
-BEYOGLU,visa,ISTANBUL,18
-KOCAELI,visa,DARICA,11
+24,visa,KOCAELI,35
+41,visa,DARICA,11
 ,visa,KOCAELI,55
-İSTANBUL,visa,SULTANGAZI MH,1
+34,visa,SULTANGAZI MH,1
 UNKNOWN,visa,KARTAL,1
-ISTANBUL,visa,KARAKOY,1
-ISTANBUL,visa,GOZTEPE,1
-İSTANBUL,visa,TUZLA,24
-ISTANBUL,visa,SUADIYE,2
-ISTANBUL,visa,MALTEPE,1
-ISTANBUL,visa,GAZIOSMANPASA,1
-İSTANBUL,visa,USKUDAR,58
-USKUDAR,visa,ISTANBUL,68
+34,visa,KARAKOY,1
+34,visa,GOZTEPE,1
+34,visa,TUZLA,27
+34,visa,SUADIYE,2
+34,visa,GAZIOSMANPASA,1
+34,visa,USKUDAR,58
 UNKNOWN,visa,KADIKOY,3
-KAĞITHANE,visa,ISTANBUL,25
-ISTANBUL,visa,PENDIK,1
-ISTANBUL,visa,KARTAL,2
-İSTANBUL,visa,PENDIK,59
-PENDIK,visa,ISTANBUL,81
-YENIŞEHIR,visa,MERSIN,15
-BILECIK,visa,OSMANELI,1
-YALOVA,visa,ALTINOVA,1
-İSTANBUL,visa,ŞIŞLI,63
-MERSIN,visa,YENIŞEHIR,14
-ISTANBUL,visa,TAKSIM,1
-ŞIŞLI,visa,ISTANBUL,57
-ATAŞEHIR,visa,ISTANBUL,40
-YENISEHIR,visa,MERSIN,10
-İSTANBUL,visa,ATAŞEHIR,48
-BESIKTAS,visa,ISTANBUL,24
-BEŞIKTAŞ,visa,ISTANBUL,55
-SISLI,visa,ISTANBUL,33
-İSTANBUL,visa,KAĞITHANE,26
-ATASEHIR,visa,ISTANBUL,37
-İSKENDERUN,visa,HATAY,8
-İSTANBUL,visa,BEŞIKTAŞ,53
-KAGITHANE,visa,ISTANBUL,20
+34,visa,PENDIK,60
+22,visa,ISTANBUL,81
+26,visa,MERSIN,25
+11,visa,OSMANELI,1
+77,visa,ALTINOVA,1
+34,visa,ŞIŞLI,63
+33,visa,YENIŞEHIR,14
+34,visa,TAKSIM,1
+79,visa,ISTANBUL,57
+40,visa,ISTANBUL,40
+34,visa,ATAŞEHIR,48
+11,visa,ISTANBUL,58
+34,visa,KAĞITHANE,26
+51,visa,HATAY,14
+34,visa,BEŞIKTAŞ,53
+29,visa,ISTANBUL,20
 UNKNOWN,visa,SISLI,3
-KOCAELI,visa,GEBZE,35
+41,visa,GEBZE,35
 UNKNOWN,visa,PENDIK,2
 UNKNOWN,visa,DIYARBAKIR,125
-ISTANBUL,visa,SISLI,4
+34,visa,SISLI,4
 GEBZE,visa,KOCAELI,47
 UNKNOWN,visa,USKUDAR,1
-ISTANBUL,visa,ALTUNIZADE,1
-CAYIROVA,visa,KOCAELI,18
-DORTYOL,visa,HATAY,10
-SARIYER,visa,ISTANBUL,73
-KOCAELI,visa,CAYIROVA,16
-KOCAELİ,visa,CAYIROVA,1
+34,visa,ALTUNIZADE,1
+65,visa,KOCAELI,18
+14,visa,HATAY,10
+41,visa,CAYIROVA,17
 UNKNOWN,visa,GEBZE,8
-UMRANIYE,visa,ISTANBUL,95
-İSTANBUL,visa,UMRANIYE,61
+80,visa,ISTANBUL,95
+34,visa,UMRANIYE,63
 UNKNOWN,visa,BESIKTAS,1
 KOC,visa,KOCAELI,6
-KONYA,visa,KARAPINAR,3
-ISTANBUL,visa,KAGITHANE,1
-ISTANBUL,visa,UMRANIYE,2
+42,visa,KARAPINAR,3
+34,visa,KAGITHANE,1
 TR,visa,KOCAELI,6
-KARAPINAR,visa,KONYA,1
-KOCAELI,visa,KARAMURSEL,2
-KARAMURSEL,visa,KOCAELI,5
-KOCAELI,visa,IZMIT,1
+03,visa,KONYA,1
+41,visa,KARAMURSEL,2
+36,visa,KOCAELI,23
+41,visa,IZMIT,1
 ESENTEPE,visa,ISTANBUL,1
-SANCAKTEPE,visa,ISTANBUL,31
-İSTANBUL,visa,SARIYER,47
-İSTANBUL,visa,SANCAKTEPE,21
-AKDENIZ,visa,MERSIN,33
+34,visa,SARIYER,48
+34,visa,SANCAKTEPE,22
 UNKNOWN,visa,UMRANIYE,2
-MERSIN,visa,AKDENIZ,14
-DILOVASI,visa,KOCAELI,5
-ISTANBUL,visa,ETILER,1
-TOROSLAR,visa,MERSIN,9
-ISTANBUL,visa,Y.DUDULLU,1
+33,visa,AKDENIZ,14
+58,visa,KOCAELI,7
+34,visa,ETILER,1
+34,visa,Y.DUDULLU,1
 UNKNOWN,visa,AKDENIZ,1
-SULTANBEYLI,visa,ISTANBUL,27
 UNKNOWN,visa,SARIYER,1
-İSTANBUL,visa,BEYKOZ,23
-BEYKOZ,visa,ISTANBUL,27
+34,visa,BEYKOZ,23
+66,visa,ISTANBUL,27
 MER,visa,MERSIN,1
-MERSIN,visa,TOROSLAR,4
-CEKMEKOY,visa,ISTANBUL,27
-ISTANBUL,visa,TUZLA,3
-KOCAELI,visa,DILOVASI,7
-İSTANBUL,visa,SULTANBEYLI,13
-İSTANBUL,visa,CEKMEKOY,17
-ISTANBUL,visa,SULTANBEYLI,1
-ISTANBUL,visa,SANCAKTEPE,1
-ISTANBUL,visa,SARIYER,1
+33,visa,TOROSLAR,4
+41,visa,DILOVASI,7
+34,visa,SULTANBEYLI,14
+34,visa,CEKMEKOY,17
 SUR,visa,DIYARBAKIR,4
-KOCAELI,visa,KORFEZ,9
+41,visa,KORFEZ,9
 KORFEZ,visa,KOCAELI,14
-SIVRIHISAR,visa,ESKISEHIR,1
+04,visa,ESKISEHIR,1
 UNKNOWN,visa,TRABZON,264
-KOCAELI,visa,KOCAELI,1
-GOLCUK,visa,KOCAELI,12
-KOCAELI,visa,GOLCUK,12
+41,visa,KOCAELI,1
+14,visa,KOCAELI,12
+41,visa,GOLCUK,12
 TR,visa,IZMIT,1
-KONYA,visa,EREĞLI,4
-PAMUKOVA,visa,SAKARYA,4
-SAKARYA,visa,PAMUKOVA,1
-DERINCE,visa,KOCAELI,16
-KOCAELI,visa,DERINCE,5
-KOCAELI,visa,BAŞISKELE,5
-EREĞLI,visa,KONYA,5
-EREGLI,visa,KONYA,2
-IZMIT,visa,KOCAELI,23
-BASISKELE,visa,KOCAELI,2
-BAŞISKELE,visa,KOCAELI,5
+42,visa,EREĞLI,4
+65,visa,SAKARYA,19
+54,visa,PAMUKOVA,1
+41,visa,DERINCE,5
+41,visa,BAŞISKELE,5
+39,visa,KONYA,7
+35,visa,KOCAELI,55
+11,visa,KOCAELI,5
 UNKNOWN,visa,IZMIT,7
-İZMIT,visa,KOCAELI,32
-KOCAELI,visa,İZMIT,18
-TARSUS,visa,MERSIN,16
-GEYVE,visa,SAKARYA,2
-SAKARYA,visa,GEYVE,2
-KARTEPE,visa,KOCAELI,18
-KOCAELI,visa,KARTEPE,5
-MERSIN,visa,TARSUS,12
+41,visa,İZMIT,18
+36,visa,MERSIN,16
+50,visa,SAKARYA,2
+54,visa,GEYVE,2
+41,visa,KARTEPE,5
+33,visa,TARSUS,12
 UNKNOWN,visa,TARSUS,1
-ICEL,visa,TARSUS,1
-CIHANBEYLI,visa,KONYA,1
-KONYA,visa,CIHANBEYLI,1
+41,visa,TARSUS,1
+65,visa,KONYA,1
+42,visa,CIHANBEYLI,1
 UNKNOWN,visa,AKSARAY,102
-SAKARYA,visa,SAPANCA,5
-SAPANCA,visa,SAKARYA,7
-KARATAS,visa,ADANA,1
-ADANA,visa,KARATAŞ,1
-KARATAŞ,visa,ADANA,1
-ŞILE,visa,ISTANBUL,2
-HATAY,visa,YAYLADAĞI,1
-İSTANBUL,visa,ŞILE,3
-SILE,visa,ISTANBUL,1
-GOYNUK,visa,BOLU,2
+54,visa,SAPANCA,5
+01,visa,SAKARYA,33
+36,visa,ADANA,1
+01,visa,KARATAŞ,1
+70,visa,ADANA,1
+31,visa,YAYLADAĞI,1
+34,visa,ŞILE,3
+64,visa,BOLU,2
 UNKNOWN,visa,BOLU,121
-BOLU,visa,GOYNUK,1
+14,visa,GOYNUK,1
 UNKNOWN,visa,NEVŞEHİR,46
-ESKIL,visa,AKSARAY,1
-ARIFIYE,visa,SAKARYA,6
-SAMANDAG,visa,HATAY,1
-SAKARYA,visa,ARIFIYE,6
+26,visa,AKSARAY,1
+53,visa,SAKARYA,6
+01,visa,HATAY,1
+54,visa,ARIFIYE,6
 ,visa,SAKARYA,8
 ,visa,HATAY,9
-HATAY,visa,SAMANDAĞ,3
-SERDIVAN,visa,SAKARYA,13
-SAKARYA,visa,SERDIVAN,4
-ADAPAZARI,visa,SAKARYA,26
-SAKARYA,visa,ADAPAZARI,13
-ULUKIŞLA,visa,NIGDE,1
+31,visa,SAMANDAĞ,3
+54,visa,SERDIVAN,4
+54,visa,ADAPAZARI,13
+79,visa,NIGDE,1
 UNKNOWN,visa,NIGDE,37
 UNKNOWN,visa,NİĞDE,42
-SAKARYA,visa,ERENLER,6
+54,visa,ERENLER,6
 TR,visa,SAKARYA,4
 ERENLER,visa,SAKARYA,7
-YUREGIR,visa,ADANA,8
+40,visa,ADANA,22
 UNKNOWN,visa,ADAPAZARI,4
-AKYAZI,visa,SAKARYA,5
-SAKARYA,visa,AKYAZI,3
-SAKARYA,visa,SAKARYA,1
-SEYHAN,visa,ADANA,73
-ANKARA,visa,POLATLI,4
-POLATLI,visa,ANKARA,7
+54,visa,SAKARYA,6
+54,visa,AKYAZI,3
+65,visa,ADANA,106
+06,visa,POLATLI,4
+41,visa,ANKARA,7
 TR,visa,ANKARA,45
 ,visa,ANKARA,88
-ANKARA,visa,ANKARA,12
-ADANA,visa,SEYHAN,38
-NALLIHAN,visa,ANKARA,2
-KULU,visa,KONYA,3
+06,visa,ANKARA,155
+01,visa,SEYHAN,38
+65,visa,ANKARA,3
+34,visa,KONYA,3
 UNKNOWN,visa,SEYHAN,1
 ,visa,ADANA,40
-MERKEZ,visa,OSMANIYE,13
-HATAY,visa,ARSUZ,2
-ARSUZ,visa,HATAY,2
-KANDIRA,visa,KOCAELI,2
-KOCAELI,visa,KANDIRA,1
-HATAY,visa,DEFNE,2
-CUKUROVA,visa,ADANA,28
-ADANA,visa,CUKUROVA,17
-HENDEK,visa,SAKARYA,5
-DEFNE,visa,HATAY,5
+22,visa,OSMANIYE,13
+31,visa,ARSUZ,2
+36,visa,HATAY,2
+06,visa,KOCAELI,2
+41,visa,KANDIRA,1
+31,visa,DEFNE,2
+01,visa,CUKUROVA,17
+51,visa,SAKARYA,5
+22,visa,HATAY,5
 ADA,visa,ADANA,5
 TR,visa,ADANA,9
-HATAY,visa,DORTYOL,3
+31,visa,DORTYOL,3
 UNKNOWN,visa,ANTAKYA,4
-HATAY,visa,ANTAKYA,9
-YUREĞIR,visa,ADANA,14
-ADANA,visa,ADANA,3
-ADANA,visa,YUREĞIR,11
-POZANTI,visa,ADANA,1
-HATAY,visa,ALTINOZU,1
-ALTINOZU,visa,HATAY,1
-ANTAKYA,visa,HATAY,11
+31,visa,ANTAKYA,9
+01,visa,ADANA,3
+01,visa,YUREĞIR,11
+66,visa,ADANA,1
+31,visa,ALTINOZU,1
+08,visa,HATAY,1
+07,visa,HATAY,11
 TR,visa,HATAY,3
-SAKARYA,visa,HENDEK,2
+54,visa,HENDEK,2
 HAT,visa,HATAY,2
-KAYNARCA,visa,SAKARYA,2
-SAKARYA,visa,KAYNARCA,1
-SAKARYA,visa,SOĞUTLU,3
-DIYARBAKIR,visa,YENIŞEHIR,4
-ANKARA,visa,NALLIHAN,1
-FERIZLI,visa,SAKARYA,2
-SAKARYA,visa,FERIZLI,1
-AKSARAY,visa,MERKEZ,11
-MERKEZ,visa,AKSARAY,10
-ADANA,visa,SARICAM,5
-ANKARA,visa,SINCAN,26
-SARICAM,visa,ADANA,6
-MUDURNU,visa,BOLU,3
-BOLU,visa,MUDURNU,1
-KONYA,visa,KULU,1
-NIĞDE,visa,BOR,2
+54,visa,KAYNARCA,1
+54,visa,SOĞUTLU,3
+21,visa,YENIŞEHIR,4
+06,visa,NALLIHAN,1
+20,visa,SAKARYA,2
+54,visa,FERIZLI,1
+68,visa,MERKEZ,11
+22,visa,AKSARAY,10
+01,visa,SARICAM,5
+06,visa,SINCAN,26
+68,visa,ADANA,6
+15,visa,BOLU,3
+14,visa,MUDURNU,1
+42,visa,KULU,1
+51,visa,BOR,2
 ,visa,NIGDE,3
 ,visa,AKSARAY,3
 TR,visa,AKSARAY,2
 BOR,visa,NIGDE,2
-ADANA,visa,YUMURTALIK,1
-YUMURTALIK,visa,ADANA,2
-AKSARAY,visa,AKSARAY,1
+01,visa,YUMURTALIK,1
+49,visa,ADANA,2
+68,visa,AKSARAY,1
 UNKNOWN,visa,DUZCE,112
-GOLYAKA,visa,DUZCE,2
+36,visa,DUZCE,2
 ,visa,DUZCE,5
-ANKARA,visa,BEYPAZARI,2
-GUMUSOVA,visa,DUZCE,1
-GUMUŞOVA,visa,DUZCE,2
+06,visa,BEYPAZARI,2
+65,visa,DUZCE,3
+49,visa,DUZCE,2
 UNKNOWN,visa,ISKENDERUN,2
-BEYPAZARI,visa,ANKARA,2
-HATAY,visa,İSKENDERUN,9
-ISKENDERUN,visa,HATAY,6
-NIĞDE,visa,MERKEZ,5
-CUMAYERI,visa,DUZCE,2
-MERKEZ,visa,NIGDE,6
-ANKARA,visa,ŞEREFLIKOCHISAR,1
-SEREFLIKOCHISAR,visa,ANKARA,1
+08,visa,ANKARA,22
+31,visa,İSKENDERUN,9
+51,visa,MERKEZ,5
+38,visa,DUZCE,4
+22,visa,NIGDE,6
+06,visa,ŞEREFLIKOCHISAR,1
+32,visa,ANKARA,1
 TR,visa,NIGDE,1
-HATAY,visa,HATAY,3
-SINCAN,visa,ANKARA,37
-HATAY,visa,ISKENDERUN,1
-KARASU,visa,SAKARYA,3
-SAKARYA,visa,KARASU,3
-DUZCE,visa,MERKEZ,13
-MERKEZ,visa,DUZCE,19
-CILIMLI,visa,DUZCE,2
-KIRIKHAN,visa,HATAY,5
-REYHANLI,visa,HATAY,3
-HATAY,visa,REYHANLI,1
-DUZCE,visa,KAYNAŞLI,2
-ADANA,visa,CEYHAN,5
-HATAY,visa,KIRIKHAN,2
-CEYHAN,visa,ADANA,5
+31,visa,HATAY,7
+24,visa,ANKARA,37
+31,visa,ISKENDERUN,1
+36,visa,SAKARYA,3
+54,visa,KARASU,3
+81,visa,MERKEZ,13
+22,visa,DUZCE,19
+79,visa,DUZCE,2
+65,visa,HATAY,8
+31,visa,REYHANLI,1
+81,visa,KAYNAŞLI,2
+01,visa,CEYHAN,5
+31,visa,KIRIKHAN,2
 TR,visa,DUZCE,2
 DUZ,visa,DUZCE,1
-KOCAALI,visa,SAKARYA,2
-SAKARYA,visa,KOCAALI,1
-ETIMESGUT,visa,ANKARA,44
-ANKARA,visa,ETIMESGUT,27
+41,visa,SAKARYA,2
+54,visa,KOCAALI,1
+28,visa,ANKARA,44
+06,visa,ETIMESGUT,27
 GOLBAŞI,visa,ANKARA,4
-AYAS,visa,ANKARA,1
-KAYNASLI,visa,DUZCE,2
-KAYNAŞLI,visa,DUZCE,2
-İMAMOĞLU,visa,ADANA,1
-IMAMOGLU,visa,ADANA,1
-ANKARA,visa,GOLBAŞI,6
-ANKARA,visa,CANKAYA,97
-CANKAYA,visa,ANKARA,143
-BOLU,visa,MERKEZ,10
-MERKEZ,visa,BOLU,22
-HATAY,visa,PAYAS,1
-PAYAS,visa,HATAY,1
-ORTAKOY,visa,AKSARAY,1
+05,visa,ANKARA,42
+14,visa,ADANA,2
+06,visa,GOLBAŞI,6
+06,visa,CANKAYA,97
+14,visa,MERKEZ,10
+22,visa,BOLU,22
+31,visa,PAYAS,1
+05,visa,HATAY,1
+31,visa,AKSARAY,1
 ANK,visa,ANKARA,18
-YENIMAHALLE,visa,ANKARA,77
-GOLBASI,visa,ANKARA,3
+17,visa,ANKARA,77
+10,visa,ANKARA,3
 ,visa,BOLU,2
 BOL,visa,BOLU,1
 TR,visa,BOLU,4
-DUZCE,visa,AKCAKOCA,1
-AKCAKOCA,visa,DUZCE,3
-ANKARA,visa,YENIMAHALLE,51
+81,visa,AKCAKOCA,1
+42,visa,DUZCE,3
+06,visa,YENIMAHALLE,51
 UNKNOWN,visa,OSMANİYE,47
-ANKARA,visa,ULUS,1
-OSMANIYE,visa,TOPRAKKALE,1
-ANKARA,visa,KAHRAMANKAZAN,3
-HATAY,visa,ERZIN,1
-ERZIN,visa,HATAY,1
+06,visa,ULUS,1
+80,visa,TOPRAKKALE,1
+06,visa,KAHRAMANKAZAN,3
+31,visa,ERZIN,1
+24,visa,HATAY,1
 UNKNOWN,visa,CANKAYA,1
-KAZAN,visa,ANKARA,4
-ANKARA,visa,BALGAT,1
-HATAY,visa,HASSA,2
+27,visa,ANKARA,4
+06,visa,BALGAT,1
+31,visa,HASSA,2
 UNKNOWN,visa,YENIMAHALLE,2
-HASSA,visa,HATAY,4
-ANKARA,visa,IVEDIK,1
-CAYIROVA,visa,ANKARA,1
+06,visa,IVEDIK,1
 UNKNOWN,visa,AN,1
-YIGILCA,visa,DUZCE,2
+12,visa,DUZCE,2
 UNKNOWN,visa,NEVSEHIR,72
-KAHRAMANKAZAN,visa,ANKARA,2
-DUZCE,visa,YIĞILCA,1
-ALTINDAG,visa,ANKARA,20
-ALTINDAĞ,visa,ANKARA,23
-ANKARA,visa,ALTINDAĞ,23
-ANKARA,visa,KECIOREN,36
-KECIOREN,visa,ANKARA,63
-MAMAK,visa,ANKARA,41
-ANKARA,visa,MAMAK,20
-OSMANIYE,visa,MERKEZ,5
-KOZAN,visa,ADANA,4
-ADANA,visa,KOZAN,2
+46,visa,ANKARA,4
+81,visa,YIĞILCA,1
+59,visa,ANKARA,23
+06,visa,ALTINDAĞ,23
+06,visa,KECIOREN,36
+22,visa,ANKARA,63
+06,visa,MAMAK,20
+80,visa,MERKEZ,5
+42,visa,ADANA,4
+01,visa,KOZAN,2
 ,visa,OSMANIYE,4
 UNKNOWN,visa,ALTINDAG,1
-OSMANIYE,visa,OSMANIYE,1
+80,visa,OSMANIYE,1
 TR,visa,OSMANIYE,2
 OSM,visa,OSMANIYE,1
-KAMAN,visa,KIRSEHIR,1
+70,visa,KIRSEHIR,1
 UNKNOWN,visa,KIRŞEHİR,30
 UNKNOWN,visa,KIRSEHIR,26
-PURSAKLAR,visa,ANKARA,5
-ANKARA,visa,PURSAKLAR,5
+16,visa,ANKARA,5
+06,visa,PURSAKLAR,5
 UNKNOWN,visa,ZONGULDAK,165
-ALAPLI,visa,ZONGULDAK,3
-ZONGULDAK,visa,ALAPLI,2
-ZONGULDAK,visa,ZONGULDAK,1
-MERKEZ,visa,NEVSEHIR,12
-KADIRLI,visa,OSMANIYE,4
-OSMANIYE,visa,KADIRLI,4
+39,visa,ZONGULDAK,11
+67,visa,ALAPLI,2
+67,visa,ZONGULDAK,1
+22,visa,NEVSEHIR,12
+79,visa,OSMANIYE,4
+80,visa,KADIRLI,4
 NEV,visa,NEVSEHIR,1
 UNKNOWN,visa,NEVŞEHIR,1
-NEVŞEHIR,visa,MERKEZ,11
+50,visa,MERKEZ,11
 ,visa,NEVSEHIR,2
-URGUP,visa,NEVSEHIR,6
+15,visa,NEVSEHIR,6
 TR,visa,NEVSEHIR,1
-ANKARA,visa,AKYURT,9
+06,visa,AKYURT,9
 UNKNOWN,visa,KAYSERİ,155
 ,visa,KAYSERI,23
-YAHYALI,visa,KAYSERI,1
+43,visa,KAYSERI,1
 TR,visa,KIRSEHIR,1
-MERKEZ,visa,KIRSEHIR,3
-ELMADAĞ,visa,ANKARA,5
+22,visa,KIRSEHIR,3
+23,visa,ANKARA,5
 ,visa,KIRSEHIR,2
-KIRŞEHIR,visa,MERKEZ,2
+40,visa,MERKEZ,2
 UNKNOWN,visa,KIRŞEHIR,1
-ELMADAG,visa,ANKARA,2
-ANKARA,visa,ELMADAĞ,1
-EREGLI,visa,ZONGULDAK,4
-AKYURT,visa,ANKARA,5
-ZONGULDAK,visa,EREĞLI,6
-KIRIKKALE,visa,MERKEZ,7
+01,visa,ANKARA,2
+06,visa,ELMADAĞ,1
+69,visa,ANKARA,5
+67,visa,EREĞLI,6
+71,visa,MERKEZ,7
 UNKNOWN,visa,KRD EREGLG,1
 ,visa,ZONGULDAK,5
 ZON,visa,ZONGULDAK,2
-EREĞLI,visa,ZONGULDAK,4
 TR,visa,ZONGULDAK,2
 UNKNOWN,visa,GAZIANTEP,251
-NEVŞEHIR,visa,URGUP,2
+50,visa,URGUP,2
 UNKNOWN,visa,GAZİANTEP,126
 UNKNOWN,visa,KILIS,16
-ISLAHIYE,visa,GAZIANTEP,1
-İSLAHIYE,visa,GAZIANTEP,3
-GAZIANTEP,visa,İSLAHIYE,1
+80,visa,GAZIANTEP,4
+27,visa,İSLAHIYE,1
 UNKNOWN,visa,YILDIRIM,1
-GEREDE,visa,BOLU,1
-ANKARA,visa,KIZILCAHAMAM,1
-BOLU,visa,GEREDE,1
-KIZILCAHAMAM,visa,ANKARA,2
-YAHSIYAN,visa,KIRIKKALE,2
-KIRIKKALE,visa,YAHŞIHAN,5
-NEVŞEHIR,visa,AVANOS,1
-AVANOS,visa,NEVSEHIR,4
-DUZICI,visa,OSMANIYE,3
-MERKEZ,visa,KIRIKKALE,5
-YAHŞIHAN,visa,KIRIKKALE,2
-OSMANIYE,visa,DUZICI,2
+81,visa,BOLU,1
+06,visa,KIZILCAHAMAM,1
+14,visa,GEREDE,1
+65,visa,KIRIKKALE,5
+71,visa,YAHŞIHAN,5
+50,visa,AVANOS,1
+65,visa,NEVSEHIR,4
+81,visa,OSMANIYE,3
+22,visa,KIRIKKALE,5
+80,visa,DUZICI,2
 ,visa,KIRIKKALE,2
 TR,visa,KIRIKKALE,1
-YAHSIHAN,visa,KIRIKKALE,1
 CUBUK,visa,ANKARA,4
-ANKARA,visa,CUBUK,2
+06,visa,CUBUK,2
 UNKNOWN,visa,KAHRAMANMARAŞ,91
 BAHCE,visa,OSMANIYE,2
 UNKNOWN,visa,KİLİS,11
-MERKEZ,visa,KILIS,6
-KILIS,visa,MERKEZ,3
+22,visa,KILIS,6
+79,visa,MERKEZ,3
 TR,visa,KILIS,1
-NURDAGI,visa,GAZIANTEP,1
-INCESU,visa,KAYSERI,1
+03,visa,GAZIANTEP,1
+28,visa,KAYSERI,1
 TR,visa,KAYSERI,9
-NURDAĞI,visa,GAZIANTEP,1
-ANDIRIN,visa,KAHRAMANMARAS,1
+59,visa,GAZIANTEP,1
+08,visa,KAHRAMANMARAS,1
 UNKNOWN,visa,K MARAS,2
-ZONGULDAK,visa,DEVREK,3
-DEVREK,visa,ZONGULDAK,3
-KAYSERI,visa,DEVELI,1
-DEVELI,visa,KAYSERI,2
-ZONGULDAK,visa,KOZLU,1
-KOZLU,visa,ZONGULDAK,1
-MERKEZ,visa,ZONGULDAK,7
-ŞAHINBEY,visa,GAZIANTEP,23
-ZONGULDAK,visa,MERKEZ,2
-KILIMLI,visa,ZONGULDAK,1
-ZONGULDAK,visa,KILIMLI,1
+67,visa,DEVREK,3
+53,visa,ZONGULDAK,3
+38,visa,DEVELI,1
+20,visa,KAYSERI,2
+67,visa,KOZLU,1
+14,visa,ZONGULDAK,1
+22,visa,ZONGULDAK,7
+29,visa,GAZIANTEP,23
+67,visa,MERKEZ,2
+79,visa,ZONGULDAK,1
+67,visa,KILIMLI,1
 UNKNOWN,visa,ERZINCAN,41
 UNKNOWN,visa,MALATYA,186
-ZONGULDAK,visa,GOKCEBEY,1
+67,visa,GOKCEBEY,1
 KAY,visa,KAYSERI,4
-KAYSERI,visa,MELIKGAZI,21
-KAHRAMANMARAŞ,visa,TURKOĞLU,1
-TURKOGLU,visa,KAHRAMANMARAS,1
-TURKOĞLU,visa,KAHRAMANMARAS,2
-KOZAKLI,visa,NEVSEHIR,1
-KOCASINAN,visa,KAYSERI,28
-KAYSERI,visa,KOCASINAN,14
-CAYCUMA,visa,ZONGULDAK,2
-ZONGULDAK,visa,CAYCUMA,2
+38,visa,MELIKGAZI,21
+46,visa,TURKOĞLU,1
+14,visa,KAHRAMANMARAS,22
+41,visa,NEVSEHIR,1
+41,visa,KAYSERI,28
+38,visa,KOCASINAN,14
+02,visa,ZONGULDAK,2
+67,visa,CAYCUMA,2
 UNKNOWN,visa,MELIKGAZI,1
-KAYSERI,visa,GESI,1
-KAYSERI,visa,KAYSERI,3
-TALAS,visa,KAYSERI,7
-CANKIRI,visa,MERKEZ,3
-MERKEZ,visa,CANKIRI,7
-KAYSERI,visa,TALAS,3
-YERKOY,visa,YOZGAT,2
-YOZGAT,visa,YERKOY,1
-GAZIANTEP,visa,ŞAHINBEY,24
+38,visa,GESI,1
+38,visa,KAYSERI,3
+07,visa,KAYSERI,7
+06,visa,MERKEZ,3
+22,visa,CANKIRI,7
+38,visa,TALAS,3
+42,visa,YOZGAT,2
+66,visa,YERKOY,1
+27,visa,ŞAHINBEY,24
 ,visa,GAZIANTEP,22
-SAHINBEY,visa,GAZIANTEP,20
+57,visa,GAZIANTEP,20
 TR,visa,GAZIANTEP,7
-ŞEHITKAMIL,visa,GAZIANTEP,30
-SEHITKAMIL,visa,GAZIANTEP,26
-GAZIANTEP,visa,ŞEHITKAMIL,24
-ONIKIŞUBAT,visa,KAHRAMANMARAS,10
-DULKADIROĞLU,visa,KAHRAMANMARAS,11
-ONIKISUBAT,visa,KAHRAMANMARAS,11
-MERKEZ,visa,BATMAN,17
-GAZIANTEP,visa,MERKEZ,1
+79,visa,GAZIANTEP,56
+27,visa,ŞEHITKAMIL,24
+74,visa,KAHRAMANMARAS,21
+22,visa,BATMAN,17
+27,visa,MERKEZ,1
 GAZ,visa,GAZIANTEP,4
-KAHRAMANMARAŞ,visa,ONIKIŞUBAT,8
+46,visa,ONIKIŞUBAT,8
 PAZARCIK,visa,KAHRAMANMARAS,3
-GAZIANTEP,visa,GAZIANTEP,6
+27,visa,GAZIANTEP,6
 UNKNOWN,visa,BARTIN,60
 ,visa,KAHRAMANMARAS,9
 UNKNOWN,visa,ELAZIG,51
 UNKNOWN,visa,SEHITKAMIL,2
-MERKEZ,visa,KARABUK,12
-OĞUZELI,visa,GAZIANTEP,1
-GAZIANTEP,visa,OĞUZELI,1
+22,visa,KARABUK,12
+41,visa,GAZIANTEP,2
+27,visa,OĞUZELI,1
 TR,visa,KAHRAMANMARAS,5
-OGUZELI,visa,GAZIANTEP,1
 TR,visa,KARABUK,3
 ,visa,KARABUK,5
-KARABUK,visa,MERKEZ,5
+78,visa,MERKEZ,5
 KAR,visa,KARABUK,1
-BOĞAZLIYAN,visa,YOZGAT,1
-DULKADIROGLU,visa,KAHRAMANMARAS,8
-KAHRAMANMARAŞ,visa,DULKADIROĞLU,9
-KMARAS,visa,MERKEZ,1
+65,visa,YOZGAT,1
+46,visa,DULKADIROĞLU,9
+36,visa,MERKEZ,4
 KAH,visa,KAHRAMANMARAS,1
-KAHRAMANMARAS,visa,KAHRAMANMARAS,5
-KAHRAMANMARAŞ,visa,GOKSUN,1
-GOKSUN,visa,KAHRAMANMARAS,1
-BARTIN,visa,MERKEZ,8
-MERKEZ,visa,BARTIN,8
+46,visa,KAHRAMANMARAS,5
+46,visa,GOKSUN,1
+28,visa,KAHRAMANMARAS,1
+08,visa,MERKEZ,11
+22,visa,BARTIN,8
 TR,visa,YOZGAT,2
 ,visa,YOZGAT,4
-YOZGAT,visa,BOĞAZLIYAN,1
-BOGAZLIYAN,visa,YOZGAT,1
-SAFRANBOLU,visa,KARABUK,3
-KARABUK,visa,KARABUK,1
-KARABUK,visa,SAFRANBOLU,3
+66,visa,BOĞAZLIYAN,1
+27,visa,YOZGAT,1
+14,visa,KARABUK,3
+78,visa,KARABUK,1
+78,visa,SAFRANBOLU,3
 ,visa,CANKIRI,3
 CNK,visa,CANKIRI,1
 TR,visa,CANKIRI,1
 ,visa,BARTIN,1
-KAHRAMANMARAŞ,visa,PAZARCIK,1
-BUNYAN,visa,KAYSERI,1
-NIZIP,visa,GAZIANTEP,4
-GAZIANTEP,visa,NIZIP,2
+46,visa,PAZARCIK,1
+65,visa,KAYSERI,1
+20,visa,GAZIANTEP,4
+27,visa,NIZIP,2
 UNKNOWN,visa,CORUM,152
-SUNGURLU,visa,CORUM,1
-CORUM,visa,SUNGURLU,1
+12,visa,CORUM,1
+19,visa,SUNGURLU,1
 TR,visa,CORUM,3
 YOZ,visa,YOZGAT,1
-MERKEZ,visa,YOZGAT,5
-YOZGAT,visa,MERKEZ,2
+22,visa,YOZGAT,5
+66,visa,MERKEZ,2
 UNKNOWN,visa,KASTAMONU,107
-AMASRA,visa,BARTIN,2
-BARTIN,visa,AMASRA,1
-ŞANLIURFA,visa,BIRECIK,3
+05,visa,BARTIN,2
+08,visa,AMASRA,1
+63,visa,BIRECIK,3
 UNKNOWN,visa,ŞANLIURFA,99
-BIRECIK,visa,SANLIURFA,2
-SARIZ,visa,KAYSERI,1
-ARABAN,visa,GAZIANTEP,1
-PINARBASI,visa,KAYSERI,1
-KAHRAMANMARAŞ,visa,AFŞIN,1
-AFSIN,visa,KAHRAMANMARAS,1
-ŞANLIURFA,visa,HALFETI,1
-SORGUN,visa,YOZGAT,2
-YOZGAT,visa,SORGUN,1
-ALACA,visa,CORUM,1
+11,visa,SANLIURFA,2
+03,visa,KAYSERI,1
+75,visa,GAZIANTEP,1
+06,visa,KAYSERI,1
+46,visa,AFŞIN,1
+57,visa,KAHRAMANMARAS,1
+63,visa,HALFETI,1
+19,visa,YOZGAT,2
+66,visa,SORGUN,1
+44,visa,CORUM,1
 UNKNOWN,visa,SIVAS,80
-IHSANGAZI,visa,KASTAMONU,1
+65,visa,KASTAMONU,2
 UNKNOWN,visa,SİVAS,81
-SARAYKENT,visa,YOZGAT,1
-ELBISTAN,visa,KAHRAMANMARAS,5
+68,visa,YOZGAT,1
+65,visa,KAHRAMANMARAS,5
 TR,visa,SIVAS,3
-KAHRAMANMARAŞ,visa,ELBISTAN,3
+46,visa,ELBISTAN,3
 UNKNOWN,visa,ADIYAMAN,107
-SURUC,visa,SANLIURFA,2
-ADIYAMAN,visa,GOLBAŞI,1
-GOLBASI,visa,ADIYAMAN,1
-KASTAMONU,visa,TOSYA,1
-TOSYA,visa,KASTAMONU,2
-KASTAMONU,visa,KASTAMONU,1
+15,visa,SANLIURFA,2
+02,visa,GOLBAŞI,1
+10,visa,ADIYAMAN,3
+37,visa,TOSYA,1
+42,visa,KASTAMONU,2
+37,visa,KASTAMONU,1
 TR,visa,KASTAMONU,3
-BESNI,visa,ADIYAMAN,2
-DADAY,visa,KASTAMONU,1
-ADIYAMAN,visa,BESNI,2
-ISKILIP,visa,CORUM,1
-CORUM,visa,İSKILIP,1
+01,visa,KASTAMONU,1
+02,visa,BESNI,2
+79,visa,CORUM,1
+19,visa,İSKILIP,1
 VAN,visa,VAN,2
-KASTAMONU,visa,MERKEZ,7
-MERKEZ,visa,KASTAMONU,14
+37,visa,MERKEZ,7
+22,visa,KASTAMONU,14
 ,visa,KASTAMONU,5
 KAS,visa,KASTAMONU,1
-AKCAKALE,visa,SANLIURFA,1
-CORUM,visa,MERKEZ,13
-MERKEZ,visa,CORUM,19
-ŞANLIURFA,visa,EYYUBIYE,10
+17,visa,SANLIURFA,1
+19,visa,MERKEZ,13
+22,visa,CORUM,19
+63,visa,EYYUBIYE,10
 COR,visa,CORUM,1
 ,visa,CORUM,3
-SIVAS,visa,ŞARKIŞLA,1
+58,visa,ŞARKIŞLA,1
 UNKNOWN,visa,KARS,72
 EYYUBIYE,visa,SANLIURFA,13
-BOZOVA,visa,SANLIURFA,1
-MERKEZ,visa,ADIYAMAN,8
-HALILIYE,visa,SANLIURFA,12
-ŞANLIURFA,visa,HALILIYE,8
+65,visa,SANLIURFA,2
+22,visa,ADIYAMAN,8
+79,visa,SANLIURFA,12
+63,visa,HALILIYE,8
 ,visa,SANLIURFA,7
 TR,visa,SANLIURFA,2
-SANLIURFA,visa,SANLIURFA,2
-ADIYAMAN,visa,MERKEZ,5
-SANLIURFA,visa,MERKEZ,1
+63,visa,SANLIURFA,2
+02,visa,MERKEZ,5
+63,visa,MERKEZ,1
 SAN,visa,SANLIURFA,2
-DEVREKANI,visa,KASTAMONU,1
 TR,visa,ADIYAMAN,2
-ŞANLIURFA,visa,KARAKOPRU,4
+63,visa,KARAKOPRU,4
 ADI,visa,ADIYAMAN,1
 ,visa,ADIYAMAN,1
 UNKNOWN,visa,AMASYA,94
-KURE,visa,KASTAMONU,2
-OSMANCIK,visa,CORUM,2
-CORUM,visa,OSMANCIK,1
+21,visa,KASTAMONU,2
+80,visa,CORUM,2
+19,visa,OSMANCIK,1
 UNKNOWN,visa,SINOP,30
-TASKOPRU,visa,KASTAMONU,1
-TAŞKOPRU,visa,KASTAMONU,1
-KASTAMONU,visa,TAŞKOPRU,1
+19,visa,KASTAMONU,2
+37,visa,TAŞKOPRU,1
 UNKNOWN,visa,TOKAT,143
-İNEBOLU,visa,KASTAMONU,1
-TOKAT,visa,ZILE,1
-ZILE,visa,TOKAT,1
-GUMUŞHACIKOY,visa,AMASYA,1
-GUMUSHACIKOY,visa,AMASYA,1
-ADIYAMAN,visa,KAHTA,4
-KAHTA,visa,ADIYAMAN,3
-MALATYA,visa,YEŞILYURT,15
-BOZKURT,visa,KASTAMONU,1
+14,visa,KASTAMONU,1
+60,visa,ZILE,1
+11,visa,TOKAT,1
+49,visa,AMASYA,1
+42,visa,AMASYA,1
+02,visa,KAHTA,4
+43,visa,ADIYAMAN,3
+44,visa,YEŞILYURT,15
+69,visa,KASTAMONU,1
 UNKNOWN,visa,SİNOP,27
-HILVAN,visa,SANLIURFA,1
-YESILYURT,visa,MALATYA,6
-YILDIZELI,visa,SIVAS,1
-MERZIFON,visa,AMASYA,7
-YEŞILYURT,visa,MALATYA,4
-MALATYA,visa,YEŞILYURRT,1
-AMASYA,visa,MERZIFON,2
+56,visa,MALATYA,6
+81,visa,SIVAS,1
+33,visa,AMASYA,7
+69,visa,MALATYA,4
+44,visa,YEŞILYURRT,1
+05,visa,MERZIFON,2
 TR,visa,AMASYA,2
 ,visa,AMASYA,3
-MERKEZ,visa,AMASYA,10
+22,visa,AMASYA,10
 ,visa,MALATYA,12
-TOKAT,visa,TURHAL,3
-TURHAL,visa,TOKAT,4
-BOYABAT,visa,SINOP,2
+60,visa,TURHAL,3
+16,visa,TOKAT,4
+42,visa,SINOP,2
 TR,visa,TOKAT,4
-MALATYA,visa,BATTALGAZI,7
-BATTALGAZI,visa,MALATYA,13
-MALATYA,visa,MALATYA,4
-MALATYA,visa,HEKIMHAN,1
+44,visa,BATTALGAZI,7
+72,visa,MALATYA,13
+44,visa,MALATYA,4
+44,visa,HEKIMHAN,1
 MAL,visa,MALATYA,1
 TR,visa,MALATYA,2
-AMASYA,visa,MERKEZ,5
-İPEKYOLU,visa,VAN,10
-AMASYA,visa,AMASYA,2
-AMASYA,visa,SULUOVA,1
-SULUOVA,visa,AMASYA,3
-SIVAS,visa,MERKEZ,16
-MERKEZ,visa,SIVAS,13
+05,visa,MERKEZ,5
+14,visa,VAN,13
+05,visa,AMASYA,2
+05,visa,SULUOVA,1
+65,visa,AMASYA,4
+58,visa,MERKEZ,16
+22,visa,SIVAS,13
 ,visa,SIVAS,3
 SIV,visa,SIVAS,1
-HAVZA,visa,SAMSUN,2
-SAMSUN,visa,HAVZA,1
-VEZIRKOPRU,visa,SAMSUN,2
-SAMSUN,visa,VEZIRKOPRU,1
+31,visa,SAMSUN,2
+55,visa,HAVZA,1
+19,visa,SAMSUN,2
+55,visa,VEZIRKOPRU,1
 TR,visa,SAMSUN,8
-TOKAT,visa,MERKEZ,6
-MERKEZ,visa,TOKAT,9
-CEYLANPINAR,visa,SANLIURFA,1
+60,visa,MERKEZ,6
+22,visa,TOKAT,9
+45,visa,SANLIURFA,1
 ,visa,TOKAT,4
 TOK,visa,TOKAT,1
-AYANCIK,visa,SINOP,2
-SINOP,visa,AYANCIK,1
-LADIK,visa,SAMSUN,3
-ŞANLIURFA,visa,VIRANŞEHIR,2
-VIRANSEHIR,visa,SANLIURFA,2
-VIRANŞEHIR,visa,SANLIURFA,3
-PUTURGE,visa,MALATYA,1
-SIVEREK,visa,SANLIURFA,5
-ŞANLIURFA,visa,SIVEREK,2
-AMASYA,visa,TAŞOVA,1
-TAŞOVA,visa,AMASYA,1
-SAMSUN,visa,KAVAK,1
-KAVAK,visa,SAMSUN,1
-DOGANYOL,visa,MALATYA,1
-ERBAA,visa,TOKAT,6
+65,visa,SINOP,2
+57,visa,AYANCIK,1
+67,visa,SAMSUN,3
+63,visa,VIRANŞEHIR,2
+22,visa,SANLIURFA,2
+40,visa,SANLIURFA,3
+53,visa,MALATYA,1
+53,visa,SANLIURFA,5
+63,visa,SIVEREK,2
+05,visa,TAŞOVA,1
+55,visa,KAVAK,1
+78,visa,SAMSUN,1
+65,visa,MALATYA,1
+72,visa,TOKAT,6
 UNKNOWN,visa,ELAZIĞ,75
-TOKAT,visa,ERBAA,2
-GERZE,visa,SINOP,2
-SINOP,visa,GERZE,1
-ASARCIK,visa,SAMSUN,1
+60,visa,ERBAA,2
+53,visa,SINOP,2
+57,visa,GERZE,1
+68,visa,SAMSUN,1
 DIVRIĞI,visa,SIVAS,2
-SINOP,visa,MERKEZ,3
+57,visa,MERKEZ,3
 UNKNOWN,visa,DİYARBAKIR,94
-MERKEZ,visa,SINOP,7
-SAMSUN,visa,ALACAM,1
-ALACAM,visa,SAMSUN,1
+22,visa,SINOP,7
+55,visa,ALACAM,1
+44,visa,SAMSUN,1
 ,visa,SINOP,1
-TOKAT,visa,NIKSAR,2
-NIKSAR,visa,TOKAT,3
+60,visa,NIKSAR,2
+36,visa,TOKAT,3
 UNKNOWN,visa,MARDİN,47
-DERIK,visa,MARDIN,1
-BAFRA,visa,SAMSUN,11
-SAMSUN,visa,BAFRA,4
+33,visa,MARDIN,1
+06,visa,SAMSUN,11
+55,visa,BAFRA,4
 ,visa,SAMSUN,15
 UNKNOWN,visa,ERZİNCAN,46
-SAMSUN,visa,ATAKUM,14
-SAMSUN,visa,İLKADIM,18
-KIZILTEPE,visa,MARDIN,8
-ILKADIM,visa,SAMSUN,14
+55,visa,ATAKUM,14
+55,visa,İLKADIM,18
+27,visa,MARDIN,8
+79,visa,SAMSUN,14
 İLKADIM,visa,SAMSUN,16
-ATAKUM,visa,SAMSUN,16
-CARŞAMBA,visa,SAMSUN,3
-SAMSUN,visa,CANIK,4
-CANIK,visa,SAMSUN,9
-ONDOKUZMAYIS,visa,SAMSUN,1
-SAMSUN,visa,ONDOKUZMAYIS,1
-ELAZIĞ,visa,MERKEZ,10
-MERKEZ,visa,ELAZIG,16
+37,visa,SAMSUN,16
+70,visa,SAMSUN,3
+55,visa,CANIK,4
+24,visa,SAMSUN,9
+45,visa,SAMSUN,1
+55,visa,ONDOKUZMAYIS,1
+23,visa,MERKEZ,10
+22,visa,ELAZIG,16
 UNKNOWN,visa,ILKADIM,1
 SAM,visa,SAMSUN,2
-SAMSUN,visa,MERKEZ,1
+55,visa,MERKEZ,1
 ,visa,ELAZIG,3
-SAMSUN,visa,TEKKEKOY,6
-TEKKEKOY,visa,SAMSUN,7
-MARDIN,visa,KIZILTEPE,3
-MARDIN,visa,MARDIN,1
+55,visa,TEKKEKOY,6
+42,visa,SAMSUN,7
+47,visa,KIZILTEPE,3
+47,visa,MARDIN,1
 ,visa,MARDIN,2
 TR,visa,ELAZIG,1
 ELA,visa,ELAZIG,1
-KAYAPINAR,visa,DIYARBAKIR,25
+03,visa,DIYARBAKIR,25
 UNKNOWN,visa,TUNCELİ,17
-İLIC,visa,ERZINCAN,1
-MAZIDAGI,visa,MARDIN,1
-ERGANI,visa,DIYARBAKIR,2
-DIYARBAKIR,visa,ERGANI,5
-SALIPAZARI,visa,SAMSUN,1
+79,visa,ERZINCAN,1
+45,visa,MARDIN,1
+65,visa,DIYARBAKIR,3
+21,visa,ERGANI,5
+08,visa,SAMSUN,1
 ,visa,DIYARBAKIR,7
-BAĞLAR,visa,DIYARBAKIR,8
-SAMSUN,visa,CARŞAMBA,4
-CARSAMBA,visa,SAMSUN,2
-DIYARBAKIR,visa,KAYAPINAR,14
-SAMSUN,visa,SAMSUN,1
-YENIŞEHIR,visa,DIYARBAKIR,11
+04,visa,DIYARBAKIR,8
+55,visa,CARŞAMBA,4
+36,visa,SAMSUN,2
+21,visa,KAYAPINAR,14
+55,visa,SAMSUN,1
+26,visa,DIYARBAKIR,16
 SII,visa,SIIRT,1
 ARTUKLU,visa,MARDIN,6
-MARDIN,visa,ARTUKLU,5
+47,visa,ARTUKLU,5
 TR,visa,MARDIN,1
 MAR,visa,MARDIN,1
 DIY,visa,DIYARBAKIR,2
-MIDYAT,visa,MARDIN,3
-DIYARBAKIR,visa,BAĞLAR,4
-BAGLAR,visa,DIYARBAKIR,4
-AYBASTI,visa,ORDU,2
-ALTINORDU,visa,ORDU,14
-YENISEHIR,visa,DIYARBAKIR,5
+05,visa,MARDIN,3
+21,visa,BAĞLAR,4
+12,visa,DIYARBAKIR,6
+69,visa,ORDU,2
+52,visa,ORDU,16
 TR,visa,DIYARBAKIR,2
 UNKNOWN,visa,YENISEHIR,1
-DIYARBAKIR,visa,DIYARBAKIR,4
-ESKISEHIR,visa,ESKISEHIR,1
+21,visa,DIYARBAKIR,4
+26,visa,ESKISEHIR,1
 UNKNOWN,visa,TUNCELI,11
-DIYARBAKIR,visa,SUR,1
-CINAR,visa,DIYARBAKIR,1
-DIYARBAKIR,visa,CINAR,1
-KUMRU,visa,ORDU,3
-ORDU,visa,KUMRU,1
-MESUDIYE,visa,ORDU,1
-SAMSUN,visa,TERME,3
-TERME,visa,SAMSUN,2
-DIYARBAKIR,visa,EĞIL,1
-NUSAYBIN,visa,MARDIN,1
-ELAZIĞ,visa,KOVANCILAR,1
-UNYE,visa,ORDU,7
-ORDU,visa,UNYE,3
+21,visa,SUR,1
+06,visa,DIYARBAKIR,1
+21,visa,CINAR,1
+49,visa,ORDU,3
+52,visa,KUMRU,1
+22,visa,ORDU,1
+55,visa,TERME,3
+22,visa,SAMSUN,2
+21,visa,EĞIL,1
+12,visa,MARDIN,1
+23,visa,KOVANCILAR,1
+80,visa,ORDU,7
+52,visa,UNYE,3
 ,visa,ORDU,8
-SAVUR,visa,MARDIN,1
-BISMIL,visa,DIYARBAKIR,2
-DIYARBAKIR,visa,BISMIL,1
-KOVANCILAR,visa,ELAZIG,2
-ORDU,visa,FATSA,4
+03,visa,MARDIN,1
+21,visa,BISMIL,1
+65,visa,ELAZIG,2
+52,visa,FATSA,4
 TR,visa,ORDU,5
 ORD,visa,ORDU,3
-FATSA,visa,ORDU,4
-ORDU,visa,ORDU,2
-TUNCELI,visa,TUNCELI,1
+31,visa,ORDU,4
+62,visa,TUNCELI,1
 UNKNOWN,visa,GIRESUN,68
 UNKNOWN,visa,GİRESUN,67
 UNKNOWN,visa,BINGOL,15
-MARDIN,visa,MIDYAT,2
+47,visa,MIDYAT,2
 PERŞEMBE,visa,ORDU,1
-ORDU,visa,PERŞEMBE,1
-ORDU,visa,ALTINORDU,10
+52,visa,PERŞEMBE,1
+52,visa,ALTINORDU,10
 UNKNOWN,visa,BATMAN,65
-BATMAN,visa,MERKEZ,9
+72,visa,MERKEZ,9
 ,visa,BATMAN,3
 BAT,visa,BATMAN,1
 TR,visa,BATMAN,1
-PIRAZIZ,visa,GIRESUN,2
-GIRESUN,visa,PIRAZIZ,1
-BULANCAK,visa,GIRESUN,3
-MERKEZ,visa,ERZINCAN,7
-ERZINCAN,visa,MERKEZ,4
-GIRESUN,visa,BULANCAK,2
-SILVAN,visa,DIYARBAKIR,1
-DIYARBAKIR,visa,HAZRO,1
+53,visa,GIRESUN,2
+28,visa,PIRAZIZ,1
+65,visa,GIRESUN,3
+22,visa,ERZINCAN,7
+24,visa,MERKEZ,4
+28,visa,BULANCAK,2
+21,visa,HAZRO,1
 ,visa,GIRESUN,5
-BATMAN,visa,BEŞIRI,1
-DERELI,visa,GIRESUN,1
+72,visa,BEŞIRI,1
+20,visa,GIRESUN,2
 ,visa,ERZINCAN,2
-ERZINCAN,visa,ERZINCAN,1
+24,visa,ERZINCAN,1
 TR,visa,ERZINCAN,1
-GIRESUN,visa,MERKEZ,5
-MERKEZ,visa,GIRESUN,11
+28,visa,MERKEZ,5
+22,visa,GIRESUN,11
 UNKNOWN,visa,GUMUSHANE,20
 UNKNOWN,visa,GUMUŞHANE,16
 UNKNOWN,visa,BİNGOL,35
 TR,visa,GIRESUN,1
 GIR,visa,GIRESUN,1
-MERKEZ,visa,BINGOL,5
+22,visa,BINGOL,5
 UNKNOWN,visa,ŞIRNAK,22
 UNKNOWN,visa,SIRNAK,22
-BINGOL,visa,MERKEZ,1
-KESAP,visa,GIRESUN,1
+12,visa,MERKEZ,1
+10,visa,GIRESUN,1
 KEŞAP,visa,GIRESUN,1
-KELKIT,visa,GUMUSHANE,2
-GIRESUN,visa,ESPIYE,1
-ESPIYE,visa,GIRESUN,2
-KURTALAN,visa,SIIRT,2
-SIIRT,visa,KURTALAN,1
+41,visa,GUMUSHANE,2
+28,visa,ESPIYE,1
+26,visa,GIRESUN,2
+70,visa,SIIRT,2
+56,visa,KURTALAN,1
 UNKNOWN,visa,SIIRT,20
 UNKNOWN,visa,SİİRT,29
-KOZLUK,visa,BATMAN,2
-BATMAN,visa,KOZLUK,1
-TIREBOLU,visa,GIRESUN,2
-GIRESUN,visa,TIREBOLU,1
-MERKEZ,visa,GUMUSHANE,5
+14,visa,BATMAN,2
+72,visa,KOZLUK,1
+14,visa,GIRESUN,2
+28,visa,TIREBOLU,1
+22,visa,GUMUSHANE,5
 TR,visa,GUMUSHANE,1
-GUMUŞHANE,visa,MERKEZ,2
-SILOPI,visa,SIRNAK,1
-SIIRT,visa,MERKEZ,3
-MERKEZ,visa,SIIRT,6
+49,visa,MERKEZ,2
+57,visa,SIRNAK,1
+56,visa,MERKEZ,3
+22,visa,SIIRT,6
 ,visa,SIIRT,1
-SIIRT,visa,SIIRT,1
+56,visa,SIIRT,1
 UNKNOWN,visa,BAYBURT,16
-GIRESUN,visa,GIRESUN,1
+28,visa,GIRESUN,1
 GORELE,visa,GIRESUN,2
-GIRESUN,visa,GORELE,1
-TONYA,visa,TRABZON,1
-EYNESIL,visa,GIRESUN,1
+28,visa,GORELE,1
+42,visa,TRABZON,1
 UNKNOWN,visa,MUŞ,31
 UNKNOWN,visa,MUS,22
 MUS,visa,MUS,1
-MERKEZ,visa,MUS,4
-TRABZON,visa,BEŞIKDUZU,1
-BEŞIKDUZU,visa,TRABZON,1
-BESIKDUZU,visa,TRABZON,1
-VAKFIKEBIR,visa,TRABZON,3
-TRABZON,visa,VAKFIKEBIR,1
+22,visa,MUS,4
+61,visa,BEŞIKDUZU,1
+11,visa,TRABZON,2
+65,visa,TRABZON,3
+61,visa,VAKFIKEBIR,1
 UNKNOWN,visa,BİTLİS,34
-MERKEZ,visa,BAYBURT,1
+22,visa,BAYBURT,1
 TR,visa,BAYBURT,1
 UNKNOWN,visa,RIZE,59
 CAT,visa,ERZURUM,1
-ERZURUM,visa,CAT,1
+25,visa,CAT,1
 ,visa,TRABZON,6
-AKCAABAT,visa,TRABZON,6
+06,visa,TRABZON,7
 TRA,visa,TRABZON,3
-TRABZON,visa,AKCAABAT,5
+61,visa,AKCAABAT,5
 TR,visa,TRABZON,4
-ASKALE,visa,ERZURUM,1
+17,visa,ERZURUM,1
 UNKNOWN,visa,BITLIS,26
 BIT,visa,BITLIS,1
-TRABZON,visa,ORTAHISAR,10
-ORTAHISAR,visa,TRABZON,20
-TRABZON,visa,TRABZON,1
-YOMRA,visa,TRABZON,4
-TRABZON,visa,YOMRA,4
-ARSIN,visa,TRABZON,2
-TRABZON,visa,ARSIN,2
+61,visa,ORTAHISAR,10
+03,visa,TRABZON,20
+61,visa,TRABZON,1
+77,visa,TRABZON,4
+61,visa,YOMRA,4
+08,visa,TRABZON,2
+61,visa,ARSIN,2
 ,visa,BITLIS,1
-TATVAN,visa,BITLIS,1
-BITLIS,visa,TATVAN,1
-TRABZON,visa,CAYKARA,2
-CAYKARA,visa,TRABZON,1
-ARAKLI,visa,TRABZON,1
-TRABZON,visa,ARAKLI,1
+65,visa,BITLIS,1
+13,visa,TATVAN,1
+61,visa,CAYKARA,2
+78,visa,TRABZON,1
+61,visa,ARAKLI,1
 SURMENE,visa,TRABZON,2
-TRABZON,visa,SURMENE,1
-AZIZIYE,visa,ERZURUM,3
-ERZURUM,visa,AZIZIYE,1
-YAKUTIYE,visa,ERZURUM,15
-PALANDOKEN,visa,ERZURUM,7
+61,visa,SURMENE,1
+53,visa,ERZURUM,3
+25,visa,AZIZIYE,1
+80,visa,ERZURUM,15
+65,visa,ERZURUM,7
 TR,visa,ERZURUM,2
 ,visa,ERZURUM,2
-ERZURUM,visa,PALANDOKEN,3
-ERZURUM,visa,YAKUTIYE,7
-ERZURUM,visa,ERZURUM,1
+25,visa,PALANDOKEN,3
+25,visa,YAKUTIYE,7
+25,visa,ERZURUM,1
 UNKNOWN,visa,HAKKARİ,37
 ERZ,visa,ERZURUM,1
-TRABZON,visa,OF,2
+61,visa,OF,2
 OF,visa,TRABZON,2
-TRABZON,visa,HAYRAT,1
+61,visa,HAYRAT,1
 UNKNOWN,visa,RİZE,67
-RIZE,visa,İYIDERE,1
-KALKANDERE,visa,RIZE,1
-RIZE,visa,KALKANDERE,1
-RIZE,visa,MERKEZ,10
-RIZE,visa,DEREPAZARI,1
-MERKEZ,visa,RIZE,10
-RIZE,visa,MERKEZI,1
+53,visa,İYIDERE,1
+22,visa,RIZE,11
+53,visa,KALKANDERE,1
+53,visa,MERKEZ,10
+53,visa,DEREPAZARI,1
+53,visa,MERKEZI,1
 ,visa,RIZE,1
 TR,visa,RIZE,1
-RIZE,visa,GUNEYSU,1
+53,visa,GUNEYSU,1
 UNKNOWN,visa,HAKKARI,20
 RIZ,visa,RIZE,1
-ERZURUM,visa,PASINLER,1
-PASINLER,visa,ERZURUM,1
-RIZE,visa,CAYELI,2
-CAYELI,visa,RIZE,3
-EDREMIT,visa,VAN,2
-RIZE,visa,HEMŞIN,1
+25,visa,PASINLER,1
+12,visa,ERZURUM,1
+53,visa,CAYELI,2
+41,visa,RIZE,3
+22,visa,VAN,2
+53,visa,HEMŞIN,1
 VAN,visa,EDREMIT,1
 ,visa,VAN,7
 VAN,visa,TUŞBA,2
-RIZE,visa,CAMLIHEMŞIN,1
-PAZAR,visa,RIZE,3
-RIZE,visa,PAZAR,1
+53,visa,CAMLIHEMŞIN,1
+06,visa,RIZE,3
+53,visa,PAZAR,1
 VAN,visa,İPEKYOLU,7
-IPEKYOLU,visa,VAN,3
 UNKNOWN,visa,TORTUM,1
 TR,visa,VAN,3
-RIZE,visa,ARDEŞEN,2
-ARDEŞEN,visa,RIZE,2
+53,visa,ARDEŞEN,2
+47,visa,RIZE,2
 UNKNOWN,visa,ARTVİN,47
 UNKNOWN,visa,AGRI,24
 UNKNOWN,visa,AĞRI,34
-HORASAN,visa,ERZURUM,1
+46,visa,ERZURUM,1
 UNKNOWN,visa,ARTVIN,37
-RIZE,visa,FINDIKLI,1
-FINDIKLI,visa,RIZE,1
-ARTVIN,visa,YUSUFELI,1
-ELEŞKIRT,visa,AGRI,1
+53,visa,FINDIKLI,1
+79,visa,RIZE,1
+08,visa,YUSUFELI,1
+56,visa,AGRI,1
 VAN,visa,ERCIŞ,5
-OLTU,visa,ERZURUM,1
-ERCIS,visa,VAN,1
-ARTVIN,visa,ARHAVI,1
+14,visa,ERZURUM,1
+33,visa,VAN,1
+08,visa,ARHAVI,1
 ,visa,ARTVIN,2
-ARHAVI,visa,ARTVIN,1
-HOPA,visa,ARTVIN,3
-ARTVIN,visa,HOPA,2
+08,visa,ARTVIN,1
+75,visa,ARTVIN,3
+08,visa,HOPA,2
 TR,visa,ARTVIN,2
-MERKEZ,visa,AGRI,4
-AĞRI,visa,MERKEZ,2
+22,visa,AGRI,4
+04,visa,MERKEZ,2
 TR,visa,AGRI,1
-OZALP,visa,VAN,1
-ARTVIN,visa,MERKEZ,3
-MERKEZ,visa,ARTVIN,3
-ARTVIN,visa,KEMALPAŞA,1
-ARTVIN,visa,BORCKA,1
+66,visa,VAN,1
+22,visa,ARTVIN,3
+08,visa,KEMALPAŞA,1
+08,visa,BORCKA,1
 VAN,visa,CALDIRAN,1
 UNKNOWN,visa,BATUM,4
-KARS,visa,SELIM,1
-MERKEZ,visa,KARS,5
-KARS,visa,MERKEZ,3
+36,visa,SELIM,1
+22,visa,KARS,5
 TR,visa,KARS,1
 ,visa,KARS,1
-DOĞUBAYAZIT,visa,AGRI,1
+69,visa,AGRI,1
 UNKNOWN,visa,IGDIR,9
 UNKNOWN,visa,IĞDIR,18
-MERKEZ,visa,ARDAHAN,2
-IĞDIR,visa,MERKEZ,2
-MERKEZ,visa,IGDIR,2
+22,visa,ARDAHAN,2
+76,visa,MERKEZ,2
+22,visa,IGDIR,2
 ,visa,IGDIR,2
 TR,visa,IGDIR,1
 UNKNOWN,visa,TİFLİS,2
@@ -3981,7 +3808,7 @@ UNKNOWN,western_union,Amasya,30
 UNKNOWN,western_union,Kayseri,144
 UNKNOWN,western_union,Aksaray,36
 UNKNOWN,western_union,Corum,60
-TURKIYE,western_union,Ankara,1
+53,western_union,Ankara,1
 UNKNOWN,western_union,Istanbul,1675
 UNKNOWN,western_union,Kirikkale,34
 UNKNOWN,western_union,Kirsehir,23
@@ -4002,8 +3829,8 @@ UNKNOWN,western_union,Trabzon,121
 UNKNOWN,western_union,Bursa,261
 UNKNOWN,western_union,Kirklareli,40
 UNKNOWN,western_union,Yalova,39
-TURKIYE,western_union,Kocaeli,1
-ISTANBUL,western_union,Istanbul,1
+53,western_union,Kocaeli,1
+34,western_union,Istanbul,1
 UNKNOWN,western_union,Erzurum,65
 UNKNOWN,western_union,Agri,31
 UNKNOWN,western_union,Girne,1

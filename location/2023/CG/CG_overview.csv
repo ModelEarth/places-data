@@ -1,13 +1,13 @@
 State,Place Name,City,Establishments
 MPILABP247,avis,Brassaville,2
 BP1110,avis,Pointe Noire,2
-BRAZZAVILLE,ernst_young,Brazzaville,1
+BZV,ernst_young,Brazzaville,1
 UNKNOWN,ford,Lubumbashi,2
 UNKNOWN,ford,Kinshasa,2
 UNKNOWN,ford,Gombe,2
 01,hugo_boss,Brazaville,1
 UNKNOWN,man_truck_and_bus,Nieuwerkerk,1
-POINTENOIRE,mercedes_benz,Pointe-Noire,1
+16,mercedes_benz,Pointe-Noire,1
 UNKNOWN,moneygram,BRAZZAVILLE,103
 UNKNOWN,moneygram,POINTE NOIRE,49
 UNKNOWN,moneygram,BRAZAVILLE,1
@@ -77,23 +77,23 @@ UNKNOWN,totalenergies,OLLOMBO,1
 UNKNOWN,totalenergies,ETOUMBI,1
 UNKNOWN,totalenergies,NGO,1
 UNKNOWN,totalenergies,BOUANSA,1
-POINTENOIRE,visa,POINTE-NOIRE,8
-POINTENOIRE,visa,POINTENO,1
-NIARI,visa,DOLISIE,1
-BOUENZA,visa,BOUANSA,1
-BRAZZAVILLE,visa,BRAZZAVILLE,9
-BRAZZAVILLE,visa,BRAZAVIL,1
-SANGHA,visa,POINTE NOIRE,8
-BRAZZAVILLE,western_union,Brazzaville,95
-CUVETTEOUEST,western_union,Cuvette Ouest,1
-SANGHA,western_union,Ouesso,2
-POINTENOIRE,western_union,Pointe Noire,42
-POINTENOIRE,western_union,Pointe  Noire,5
-KOUILOU,western_union,Pointe Noire,14
-POINTENOIRE,western_union,Pointe-noire,1
-NIARI,western_union,Dolisie,4
-BRAZZAVILLE,western_union,Plateaux,1
-BRAZZAVILLE,western_union,Moungali,1
-POINTENOIRE,western_union,Brazzaville,1
-POOL,western_union,Brazzaville,4
-POOL,western_union,Mindouli,1
+16,visa,POINTE-NOIRE,8
+16,visa,POINTENO,1
+9,visa,DOLISIE,1
+11,visa,BOUANSA,1
+BZV,visa,BRAZZAVILLE,9
+BZV,visa,BRAZAVIL,1
+13,visa,POINTE NOIRE,8
+BZV,western_union,Brazzaville,95
+15,western_union,Cuvette Ouest,1
+13,western_union,Ouesso,2
+16,western_union,Pointe Noire,42
+16,western_union,Pointe  Noire,5
+5,western_union,Pointe Noire,14
+16,western_union,Pointe-noire,1
+9,western_union,Dolisie,4
+BZV,western_union,Plateaux,1
+BZV,western_union,Moungali,1
+16,western_union,Brazzaville,1
+12,western_union,Brazzaville,4
+12,western_union,Mindouli,1

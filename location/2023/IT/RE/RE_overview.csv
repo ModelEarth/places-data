@@ -1,7 +1,12 @@
 City,Place Name,Zipcode,Name
 Reggio Emilia,anytime_fitness,,unknown,Anytime Fitness
+Milano,apple,,unknown,Apple Piazza Liberty
+Rozzano,apple,,unknown,Apple Fiordaliso
+Carugate,apple,,unknown,Apple Carosello
 Reggio Emilia,arcaplanet_it,,unknown,Arcaplanet
 Reggio Emilia Loc. Pieve Modolena,arcaplanet_it,,unknown,Arcaplanet
+Viareggio,avis,,unknown,Avis Italy Viareggio
+Reggio Emilia,avis,,unknown,Avis Italy Reggio Emilia
 REGGIO EMILIA,bmw_group,,unknown,AUTOCLUB SPA Reggio Motori by Autoclub
 CORREGGIO,bmw_group,,unknown,ONORIO MOTO SRL
 VEGGIA CASALGRANDE,bmw_group,,unknown,SASSUOLAUTO SERVICE SRL
@@ -57,6 +62,20 @@ unknown,conad_it,VIA 11 SETTEMBRE 6 42016 GUASTALLA,unknown,unknown
 unknown,conad_it,VIA 11 SETTEMBRE 8 8 42016 GUASTALLA,unknown,Conad Superstore
 unknown,conad_it,VIA GUGLIELMO MARCONI 5/9 42046 REGGIOLO,unknown,Conad
 unknown,conad_it,VIA TOMBA 6 42045 LUZZARA,unknown,Conad
+Bellinzago Lombardo,dan_john,,unknown,Dan John Bellinzago Lombardo -  CC La Corte Lombarda
+Reggio Emilia,deichmann,,unknown,DEICHMANN negozio Reggio Emilia Viale Martiri Di Piazza Tien An Men
+Gualtieri,deichmann,,unknown,DEICHMANN negozio Gualtieri Via Giacomo Matteotti
+Correggio (RE),deichmann,,unknown,DEICHMANN negozio Correggio (RE) Viale Vecchia Ferrovia 20
+Vimodrone,deichmann,,unknown,DEICHMANN negozio Vimodrone Ss 11 Padana Superiore Km 292
+Vignate (MI),deichmann,,unknown,DEICHMANN negozio Vignate (MI) Via Nuova Cassanese 10
+Vanzaghello,deichmann,,unknown,DEICHMANN negozio Vanzaghello Corso Italia 27
+Sesto San Giovanni,deichmann,,unknown,DEICHMANN negozio Sesto San Giovanni Via Milanese 10
+Sedriano,deichmann,,unknown,DEICHMANN negozio Sedriano Piazza Gandhi 6
+Rozzano,deichmann,,unknown,DEICHMANN negozio Rozzano Via Curiel 25
+Peschiera Borromeo,deichmann,,unknown,DEICHMANN negozio Peschiera Borromeo Via Della Liberazione S.N.C.
+Milano,deichmann,,unknown,DEICHMANN negozio Milano Via Giacomo Quarenghi 23
+Legnano,deichmann,,unknown,DEICHMANN negozio Legnano Piazza Morelli 2
+Buccinasco (MI),deichmann,,unknown,DEICHMANN negozio Buccinasco (MI) Via Piemonte 2
 Reggio Emilia,gamestop_it,,unknown,REGGIO EMILIA
 Reggio Emilia,giunti_al_punto_it,Via Emilia San Pietro 1c 42121 Reggio Emilia RE,unknown,Libreria Giunti al Punto Reggio Emilia
 CORREGGIO,moneygram,,unknown,GONDAL SKY SERVICE
@@ -72,6 +91,7 @@ REGGIO NELL'EMILIA,moneygram,,unknown,HOSSAIN POINT
 SANT ILARIO D ENZA,moneygram,,unknown,GREAT VALUE MARKET
 CAMPEGINE,moneygram,,unknown,ASHU SHOPPING CENTER
 CASTELNOVO DI SOTTO,moneygram,,unknown,INDIAN GROCERY STORE
+Milano,nike,,unknown,Jordan World Of Flight Milan
 SCANDIANO,petit_bateau,,unknown,ALLA CICOGNA
 GUALTIERI,q8_italia,,unknown,Q8
 REGGIOLO,q8_italia,,unknown,Q8
@@ -85,6 +105,18 @@ FONTANETO - S.POLO D'ENZA,q8_italia,,unknown,Q8
 unknown,remax_it,Via Emilia All’Ospizio 51/C 42122 Reggio nell'Emilia RE Italia,unknown,RE/MAX Open
 unknown,remax_it,Via Fratelli Cervi 126 42124 Reggio nell'Emilia RE Italia,unknown,RE/MAX Tricolore
 unknown,skoda,,unknown,RIAZZI & BAROZZI S.R.L.
+ARESE,the_north_face_eu,,unknown,The North Face Arese
+Torre del Lago Puccini,tigota_it,,unknown,Tigotà
+Oleggio,tigota_it,,unknown,Tigotà
+Milano,tigota_it,,unknown,Tigotà
+Finale Emilia,tigota_it,,unknown,Tigotà
+Montecchio Emilia,tigota_it,,unknown,Tigotà
+Correggio,tigota_it,,unknown,Tigotà
+Reggio Emilia,tigota_it,,unknown,Tigotà
+Milano,vans,,unknown,VANS Store Milan Buenos Aires - CLOSED
+Milan,vans,,unknown,VANS Store Milan Porta Ticinese
+Locate Triulzi (MI),vans,,unknown,VANS Outlet Scalo Milano
+Arese,vans,,unknown,Vans Store Arese
 ALBINEA,visa,,unknown,unknown
 CADELBOSCO DI SOPRA,visa,,unknown,unknown
 BIBBIANO,visa,,unknown,unknown
@@ -134,4 +166,75 @@ GUALTIERI,visa,,unknown,unknown
 GUASTALLA,visa,,unknown,unknown
 COLORNO,visa,,unknown,unknown
 REGGIOLO,visa,,unknown,unknown
+San Martino In Rio,western_union,,unknown,SWEET AND SPICY SHOPPING CENTER DI RANI
+Rio Saliceto,western_union,,unknown,BARBIERI ELISA
+Novellara,western_union,,unknown,PAK ASIA VIAGGI  DI HUSSAIN ATIF
+Casalgrande,western_union,,unknown,TABACCHERIA AB BA DI BASCHIERI
+Luzzara,western_union,,unknown,IFRA MINIMARKET DI CHEEMA FAYYAZ AHMED
+Rubiera,western_union,,unknown,TABACCHERIA CENTRALE DI BRUGELLIS G
+Correggio,western_union,,unknown,NUVOLA DI FUMO DI PICASCIA SALVATORE
+Bagnolo In Piano,western_union,,unknown,EDICOLA M B DI MARTINI GIANLUCANLUCA
+Guastalla,western_union,,unknown,AAMAR SPESE DI ALI ZULIFIQAR
+Reggio Nell Emilia,western_union,,unknown,REHOBOTH COMM CENTER AND MERCY SHOP
+Reggio Emilia,western_union,,unknown,JACKPOT DI BUFFAGNI MASSIMO
+Cadelbosco Di Sopra,western_union,,unknown,SALA E TABACCHI DI VACONDIO LARA
+Carpineti,western_union,,unknown,BIZZARRI NICO
+Cavriago,western_union,,unknown,COTIDIE CAFE DI CAGNA CRISTIANA
+Campegine,western_union,,unknown,ASHU SHOPPING CENTER DI KOCHAR RAJNISH
+Poviglio,western_union,,unknown,RAGNI RICCARDO
+Castelnovo Di Sotto,western_union,,unknown,INDIAN GROCERY STORE DI SINGH GURSEWAK
+Quattro Castella,western_union,,unknown,TABACCHERIA LA MATILDICA DI GRANDE DIONI
+Villa Minozzo,western_union,,unknown,TABACCHERIA BIANCHI DI BIANCHI DEBORAH
+Sant Ilario D Enza,western_union,,unknown,GREAT VALUE MARKET DI SINGH SURJIT
+Montecchio Emilia,western_union,,unknown,SINGH VARINDER
+San Polo D Enza,western_union,,unknown,TABACCHERIA CORRADINI DI MOSCARELLI MARC
+Trezzo Sull Adda,western_union,,unknown,TABACCHERIA MERONI DI MERONI ALESSANDR
+Trezzano Rosa,western_union,,unknown,TORTORICI GABRIELE
+Vaprio D Adda,western_union,,unknown,ORNGE MOBILE SERVICE DI ALI ASGHAR
+Basiano,western_union,,unknown,AVALON DI BEGHELLI DARIO
+Cassano D Adda,western_union,,unknown,KHALID HAROON
+Cambiago,western_union,,unknown,RUSSO MATTEO
+Gorgonzola,western_union,,unknown,ALI GENERAL STORE DI AHSAN ALI
+Melzo,western_union,,unknown,AKMAL GENERAL STORE DI AKMAL MOHAMM
+Carugate,western_union,,unknown,AUCIELLO LINDA ELENA
+Pioltello,western_union,,unknown,TACCHIO ANTONIO
+Milano,western_union,,unknown,SHAFI SAMI DI JAHAN DILRUBA
+Bussero,western_union,,unknown,GIOKA DI GIORDANO ROSSETTI
+Cassina De Pecchi,western_union,,unknown,DI LERNIA DOMENICO
+Cologno Monzese,western_union,,unknown,MINIMARKET FIERA DI AHMED SHUVO
+Cassina De  Pecchi,western_union,,unknown,ARSHAD GENERAL STORE DI RASHID MUHAMMAD
+Paullo,western_union,,unknown,TABACCHI RIV N 2
+Segrate,western_union,,unknown,PECCHIA EMILIO
+Sesto San Giovanni,western_union,,unknown,MONDO ALIMENTARE R AND J SRLS
+Mediglia,western_union,,unknown,LUCCHINI EFREM
+Cinisello Balsamo,western_union,,unknown,INTERPLANET DI METWLY MAHMOUD
+Peschiera Borromeo,western_union,,unknown,CARTOLERIA 2 GIUGNO DI INFANTINO
+Melegnano,western_union,,unknown,TIRANZONI CRISTINA
+Milan,western_union,,unknown,ZAKARIA PHONE DI LEMAACHI
+Bresso,western_union,,unknown,PERINI GIOVANNI
+Cusano Milanino,western_union,,unknown,MARTINO 2000
+Paderno Dugnano,western_union,,unknown,TOP SERVICE DI SHUKRIA MOSAMMAD
+San Giuliano Milanese,western_union,,unknown,HAFAZAT PHONE CENTER DI ULLAH HAFAZAT
+Solaro,western_union,,unknown,FRESH POINT DI MAJEED ABDUL
+Senago,western_union,,unknown,GLOBAL SERVICE DI FABOZZI SALVATORE
+Bollate,western_union,,unknown,VENTIMIGLIA LUCA
+Baranzate,western_union,,unknown,ELECTRO PHONE DI ILHAMI JAWAD
+Pero,western_union,,unknown,PUNTO SERVIZI DI LICCIARDELLO LUCA
+Cesate,western_union,,unknown,KHADIJA DI SILVA SILVA OBDULIA AVELINA
+Novate Milanese,western_union,,unknown,GHIRELLO MARCO
+Lainate,western_union,,unknown,BUX PASQUALE
+Pieve Emanuele,western_union,,unknown,BAR LUCY DI ROMAN VASILE
+Rozzano,western_union,,unknown,N GARIBE DI HOQUE AZIZUL
+Rho,western_union,,unknown,HAQUE AZIJUL
+Corsico,western_union,,unknown,SINAI PHONE DI AMIN MOUSTAFA IBRAHIM KAR
+Rescaldina,western_union,,unknown,ZAHID ARIFA
+Parabiago,western_union,,unknown,VIGNATI COSTANZA
+Cornaredo,western_union,,unknown,M A PUNTO VENDITA DI HOSSAIN MD DABIR
+Nerviano,western_union,,unknown,MAROUANE MOHAMED
+Legnano,western_union,,unknown,INTERNATIONAL MINI MARKET S A S DI HOSSA
+Sedriano,western_union,,unknown,FARE' MIRELLA
+Magnago,western_union,,unknown,ROBY NEWS DI BOCHESE ROBERTO AGOSTINO
+Arluno,western_union,,unknown,TUNESI MARIA ISABELLA
+Abbiategrasso,western_union,,unknown,SUPERMONEY DI YAHIA RAMADAN
+Magenta,western_union,,unknown,MBE MAIL BOXES ETC
 Reggio Emilia,yves_rocher_it,,unknown,Yves Rocher Italia

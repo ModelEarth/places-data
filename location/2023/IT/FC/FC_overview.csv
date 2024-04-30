@@ -58,6 +58,7 @@ unknown,conad_it,PIAZZALE DELLA COOPERAZIONE 2 47122 FORLÌ,unknown,Spazio Conad
 unknown,conad_it,PIAZZA G. B. MARTINI 9 47043 GATTEO,unknown,Conad City
 unknown,conad_it,VIA ANTONIO GRAMSCI 33 47042 CESENATICO,unknown,Conad City
 unknown,conad_it,VIALE CECCHINI 56 47042 CESENATICO,unknown,Conad
+Forlì,deichmann,,unknown,DEICHMANN negozio Forlì Piazza Della Cooperazione 2
 Cesena,gamestop_it,,unknown,CESENA
 Forlì,gamestop_it,,unknown,FORLI’
 Cesena,giunti_al_punto_it,Piazza Giovanni Paolo II 1/2 47521 Cesena FC,unknown,Libreria Giunti al Punto Cesena
@@ -77,6 +78,8 @@ GAMBETTOLA,q8_italia,,unknown,Q8
 CESENATICO LOC.BAGNAROLA,q8_italia,,unknown,Q8
 GATTEO,q8_italia,,unknown,Q8
 unknown,skoda,,unknown,LINEABLU'S.R.L.
+Forlì,tigota_it,,unknown,Tigotà
+Cesena,tigota_it,,unknown,Tigotà
 CESENA,visa,,unknown,unknown
 FORLI',visa,,unknown,unknown
 CESENATICO,visa,,unknown,unknown
@@ -116,5 +119,19 @@ BERTINORO,visa,,unknown,unknown
 PIEVESESTINA,visa,,unknown,unknown
 SAN GIORGIO DI CESENA,visa,,unknown,unknown
 GATTEO MARE,visa,,unknown,unknown
+Galeata,western_union,,unknown,PROTONOTARI ITALO
+Modigliana,western_union,,unknown,TABACCHERIA DEL DUOMO
+Rocca San Casciano,western_union,,unknown,RABITI ROBERTO
+Civitella Di Romagna,western_union,,unknown,SNOOPY DI PORTOLANI CRISTIAN
+Forli,western_union,,unknown,BERNABE ANDREA
+Meldola,western_union,,unknown,TABACCHERIA CAVOUR DI BORTOLOTTI SARA
+Forlimpopoli,western_union,,unknown,TABACCHERIA LEONI STEFANO
+Cesena,western_union,,unknown,TABACCHERIA EUROPA
+Roncofreddo,western_union,,unknown,GUIDUCCI ROBERTO
+Gatteo,western_union,,unknown,BUONANNO SABATINO
+Cesenatico,western_union,,unknown,TABACCHERIA SCARPELLINI
+Savignano Sul Rubicone,western_union,,unknown,ALESSANDRINI CRISTINA
+Gambettola,western_union,,unknown,TABACCHERIA DEL CORSO DI TORRI CLAUDIO
+San Mauro Pascoli,western_union,,unknown,TABACCHERIA GRIDELLI
 Savignano Sul Rubicone,yves_rocher_it,,unknown,Yves Rocher Italia
 Forlì,yves_rocher_it,,unknown,Yves Rocher Italia

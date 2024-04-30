@@ -14,11 +14,11 @@ UNKNOWN,moneygram,BAMBADINCA,1
 UNKNOWN,moneygram,SAFIM,1
 UNKNOWN,moneygram,BISSAU CP 874,1
 BISSAU,western_union,Bissau,44
-GABU,western_union,Gabu,6
-CACHEU,western_union,Canchungo,2
+GA,western_union,Gabu,6
+CA,western_union,Canchungo,2
 GUINEBISSAU,western_union,Bissau,10
 UNKNOWN,western_union,Bissau,5
 BISSAU,western_union,Guinea Bissau,1
-BAFATA,western_union,Bafata,5
-CACHEU,western_union,Bula,1
-QUINARA,western_union,Buba,2
+BA,western_union,Bafata,5
+CA,western_union,Bula,1
+QU,western_union,Buba,2

@@ -1,21 +1,21 @@
 State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,6
 UNKNOWN,alamo,Tallinn,1
-HARJU,audi,Tallinn,1
-SAARE,audi,Kuressaare,1
-TARTU,audi,Tartu,1
+37,audi,Tallinn,1
+74,audi,Kuressaare,1
+78,audi,Tartu,1
 PAERNUMAA,audi,Pärnu,1
-IDAVIRUMAA,audi,Jõhvi,1
-TARTUMAA,avis,Tartumaa,1
+44,audi,Jõhvi,1
+78,avis,Tartumaa,1
 TALLINN,avis,Tallinn,2
 UNKNOWN,bmw_group,"Peetri, Rae vald",1
 ESTONIA,bmw_group,Tallinn,1
 MAAKOND,bmw_group,Soinaste  Küla,1
 UNKNOWN,bmw_group,Kohtla-Järve,1
-HARJUMAA,bmw_group,Tallinn,1
-HARJUMAA,bmw_group,Rae Vald Harjumaa,1
+37,bmw_group,Tallinn,1
+37,bmw_group,Rae Vald Harjumaa,1
 ESTONIA,bmw_group,Pärnu,2
-HARJU,brewdog,Tallinna linn,1
+37,brewdog,Tallinna linn,1
 UNKNOWN,calvin_klein,Tallinn,2
 UNKNOWN,church_of_england_gb,unknown,1
 UNKNOWN,crocs_eu,Tallinn,2
@@ -40,8 +40,8 @@ UNKNOWN,hm,Kuressaare,1
 UNKNOWN,hm,Johvi,1
 01,hugo_boss,Tallinn,3
 12,hugo_boss,Tartu,1
-HARJU,ich_tanke_strom,Tallinna linn,1
-RAPLAMAA,ionity,Maerjamaa vald,1
+37,ich_tanke_strom,Tallinna linn,1
+70,ionity,Maerjamaa vald,1
 UNKNOWN,lhw,Tallinn,1
 UNKNOWN,lidl_ee,Tallinn,6
 UNKNOWN,lidl_ee,Narva,2
@@ -57,7 +57,7 @@ UNKNOWN,maserati,TALLINN,1
 UNKNOWN,mercedes_benz,Tallinn,1
 UNKNOWN,mercedes_benz,Maardu/ Tallinn,1
 UNKNOWN,mercedes_benz,Pärnu,1
-TARTUMAAKOND,mercedes_benz,Õssu,1
+78,mercedes_benz,Õssu,1
 UNKNOWN,mercedes_benz,Rakvere,1
 UNKNOWN,moneygram,TALLINN,8
 UNKNOWN,moneygram,PARNU,1
@@ -82,24 +82,24 @@ UNKNOWN,ovs,Tallinn,3
 UNKNOWN,ovs,Tartu,1
 UNKNOWN,ovs,Rae Parish,1
 JAERVAMAA,pepco,Paide linn,1
-HARJU,pepco,Tallinna linn,11
+37,pepco,Tallinna linn,11
 PAERNUMAA,pepco,Paernu linn,3
-HARJU,pepco,Saue vald,3
-HARJU,pepco,Kiili vald,1
+37,pepco,Saue vald,3
+37,pepco,Kiili vald,1
 LAEAENEVIRUMAA,pepco,Rakvere linn,2
-RAPLAMAA,pepco,Rapla vald,1
-IDAVIRUMAA,pepco,Narva linn,2
-TARTU,pepco,Tartu linn,3
-HARJU,pepco,Viimsi vald,1
-HARJU,pepco,Keila linn,1
-HARJU,pepco,Maardu linn,1
+70,pepco,Rapla vald,1
+44,pepco,Narva linn,2
+78,pepco,Tartu linn,3
+37,pepco,Viimsi vald,1
+37,pepco,Keila linn,1
+37,pepco,Maardu linn,1
 LAEAENE,pepco,Ridala Parish,1
-IDAVIRUMAA,pepco,Sillamaee linn,1
-IDAVIRUMAA,pepco,Johvi vald,1
-IDAVIRUMAA,pepco,Kohtla-Jaerve linn,1
+44,pepco,Sillamaee linn,1
+44,pepco,Johvi vald,1
+44,pepco,Kohtla-Jaerve linn,1
 VORUMAA,pepco,Voru linn,1
-SAARE,pepco,Kuressaare linn,1
-VILJANDIMAA,pepco,Viljandi linn,1
+74,pepco,Kuressaare linn,1
+84,pepco,Viljandi linn,1
 UNKNOWN,renault,VILJANDI [EESTI],2
 UNKNOWN,renault,NARVA [EESTI],2
 UNKNOWN,renault,TALLINN  EESTI,4
@@ -253,46 +253,45 @@ UNKNOWN,visa,SILLAMAE,6
 UNKNOWN,visa,SINIMAE,1
 UNKNOWN,visa,NARVA,30
 UNKNOWN,visa,NARVA-JOESUU,2
-IDAVIRU,western_union,Narva,1
-NARVA,western_union,Narva,1
-IDAVIRU,western_union,Sillamae,1
-IDAVIRU,western_union,Johvi,1
-IDAVIRU,western_union,Kohtla-jarve,1
-IDAVIRU,western_union,Kohtla-jaerve,1
-IDAVIRU,western_union,Kivioli,1
-LAANEVIRU,western_union,Rakvere,1
-LAANEVIRU,western_union,Tapa,1
-JOGEVA,western_union,Jogeva,1
-HARJU,western_union,Loksa,1
-TARTU,western_union,Tartu,4
-POLVA,western_union,Polva,1
-JOGEVA,western_union,Poltsamaa,1
-HARJU,western_union,Kehra,1
-TARTU,western_union,Elva,1
-VORU,western_union,Voru,1
-JARVA,western_union,Paide,1
-VALGA,western_union,Otepaeae,1
-HIIU,western_union,Kaerdla,1
-VALGA,western_union,Torva,1
-JARVA,western_union,Tueri,1
-PARNU,western_union,Parnu,1
-PARNU,western_union,Sindi,1
-PARNU,western_union,Paernu,1
-VILJANDI,western_union,Vohma,1
-VILJANDI,western_union,Viljandi,1
-HARJU,western_union,Keila,1
-HARJU,western_union,Tabasalu,1
-HARJU,western_union,Saue,1
-HARJU,western_union,Laagri,1
-HARJU,western_union,Tallinn,11
-HARJUMAA,western_union,Tallinn,3
-HARJU,western_union,Peetri,1
-RAPLA,western_union,Kohila,1
-HARJU,western_union,Haabneeme,1
-HARJU,western_union,Jueri,1
-RAPLA,western_union,Rapla,1
-HARJU,western_union,Maardu,1
-SAARE,western_union,Kuressaare,1
-LAANE,western_union,Paldiski,1
-SAARE,western_union,Orissaare,1
-LAANE,western_union,Haapsalu,1
+44,western_union,Narva,1
+51,western_union,Narva,1
+44,western_union,Sillamae,1
+44,western_union,Johvi,1
+44,western_union,Kohtla-jarve,1
+44,western_union,Kohtla-jaerve,1
+44,western_union,Kivioli,1
+59,western_union,Rakvere,1
+59,western_union,Tapa,1
+49,western_union,Jogeva,1
+37,western_union,Loksa,1
+78,western_union,Tartu,4
+65,western_union,Polva,1
+49,western_union,Poltsamaa,1
+37,western_union,Kehra,1
+78,western_union,Elva,1
+86,western_union,Voru,1
+51,western_union,Paide,1
+82,western_union,Otepaeae,1
+39,western_union,Kaerdla,1
+82,western_union,Torva,1
+51,western_union,Tueri,1
+67,western_union,Parnu,1
+67,western_union,Sindi,1
+67,western_union,Paernu,1
+84,western_union,Vohma,1
+84,western_union,Viljandi,1
+37,western_union,Keila,1
+37,western_union,Tabasalu,1
+37,western_union,Saue,1
+37,western_union,Laagri,1
+37,western_union,Tallinn,14
+37,western_union,Peetri,1
+70,western_union,Kohila,1
+37,western_union,Haabneeme,1
+37,western_union,Jueri,1
+70,western_union,Rapla,1
+37,western_union,Maardu,1
+74,western_union,Kuressaare,1
+57,western_union,Paldiski,1
+74,western_union,Orissaare,1
+57,western_union,Haapsalu,1

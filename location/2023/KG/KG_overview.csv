@@ -3,7 +3,7 @@ UNKNOWN,accor,unknown,1
 UNKNOWN,bmw_group,Bishkek,1
 UNKNOWN,dodo_pizza,Бишкек,7
 UNKNOWN,ecco,Bishkek,1
-CHUY,ernst_young,Bishkek,1
+C,ernst_young,Bishkek,1
 UNKNOWN,geox,BISHKEK TOKTOGULA ST. 90,1
 01,hugo_boss,Bishkek,1
 UNKNOWN,man_truck_and_bus, Bishkek,1
@@ -189,7 +189,7 @@ UNKNOWN,visa,TAYAN,1
 UNKNOWN,visa,TON,1
 UNKNOWN,visa,AYDARKEN,1
 UNKNOWN,visa,KYRGYZ-KYSHTAK,1
-JALALABAD,visa,JALAL-ABAD,28
+J,visa,JALAL-ABAD,28
 UNKNOWN,visa,KHALMION,1
 UNKNOWN,visa,KADAMJAY,2
 UNKNOWN,visa,KADAMJAI,1
@@ -202,7 +202,7 @@ UNKNOWN,visa,JASHTYK,1
 OSH,visa,OSH,50
 UNKNOWN,visa,KERBEN,2
 UNKNOWN,visa,CHAUVAY,1
-BATKEN,visa,KYZYL KIYA,4
+B,visa,KYZYL KIYA,4
 UNKNOWN,visa,KYZYL-KIYA,4
 UNKNOWN,visa,TASH-BASHAT,1
 UNKNOWN,visa,KYZYL-JYLDYZ,1
@@ -233,8 +233,8 @@ UNKNOWN,visa,OSH,34
 UNKNOWN,visa,MASY,2
 UNKNOWN,visa,KUM-ARYK,1
 UNKNOWN,visa,TALAS,14
-CHUI,visa,BISHKEK,196
-TALAS,visa,TALAS,6
+C,visa,BISHKEK,196
+T,visa,TALAS,6
 UNKNOWN,visa,ATAMEREK,1
 UNKNOWN,visa,KYZYL-AI,1
 UNKNOWN,visa,SHARK,1
@@ -289,7 +289,7 @@ UNKNOWN,visa,KARA-BALTA,8
 UNKNOWN,visa,SOSNOVKA,1
 UNKNOWN,visa,ERIKTUU,1
 UNKNOWN,visa,KARABALTA,2
-CHUI,visa,CHUI REGION,11
+C,visa,CHUI REGION,11
 UNKNOWN,visa,POLTAVKA,1
 UNKNOWN,visa,DJERGE-TAL,1
 UNKNOWN,visa,BISHKEK,152
@@ -305,17 +305,17 @@ UNKNOWN,visa,NIJNYAYA ALA-ARCHA,1
 UNKNOWN,visa,BISKEK,1
 UNKNOWN,visa,DJALALABAD,1
 UNKNOWN,visa,BESH-KYUNGEY,1
-ISSYKKUL,visa,CHOLPON-ATA,10
-BISHKEK,visa,BISHKEK,1
+Y,visa,CHOLPON-ATA,10
+GB,visa,BISHKEK,1
 UNKNOWN,visa,NOVOPOKROVKA,1
 UNKNOWN,visa,KANT,7
-CHUI,visa,KANT,3
+C,visa,KANT,3
 UNKNOWN,visa,YUREVKA,1
 UNKNOWN,visa,MANTYSH,1
 UNKNOWN,visa,KEN-BULUN,1
 UNKNOWN,visa,DJANY-DJOL,1
 UNKNOWN,visa,TOKMOK,8
-CHUI,visa,TOKMOK,1
+C,visa,TOKMOK,1
 UNKNOWN,visa,TOKMAK,1
 UNKNOWN,visa,KUM-DOBO,1
 UNKNOWN,visa,AT-BASHY,1
@@ -323,20 +323,20 @@ UNKNOWN,visa,CHIMKORGON,1
 UNKNOWN,visa,OTTTUK,1
 UNKNOWN,visa,ORLOVKA,1
 UNKNOWN,visa,KOCHKOR,1
-NARYN,visa,NARYN,5
+N,visa,NARYN,5
 UNKNOWN,visa,NARYN,4
 UNKNOWN,visa,AK-MOYUN,1
 UNKNOWN,visa,KEMIN,1
 UNKNOWN,visa,AK-BULUN,1
-ISSYKKUL,visa,BALYKCHI,3
+Y,visa,BALYKCHI,3
 UNKNOWN,visa,BALYKCHY,6
 UNKNOWN,visa,BALYKCHI,1
-ISSYKKOL,visa,BALYKCHY,3
+Y,visa,BALYKCHY,3
 UNKNOWN,visa,KARATALAA,1
 UNKNOWN,visa,TORU-AIGYR,1
 UNKNOWN,visa,BOKONBAEVO,1
 UNKNOWN,visa,KADJI-SAY,1
-ISSYKKUL,visa,ISSYK-KUL,2
+Y,visa,ISSYK-KUL,2
 UNKNOWN,visa,BOSTERI,1
 UNKNOWN,visa,S. SARY-OY,1
 UNKNOWN,visa,KOK-JAR,1
@@ -345,20 +345,19 @@ UNKNOWN,visa,AK-TEREK,1
 UNKNOWN,visa,DARKAN,1
 UNKNOWN,visa,SARUU,1
 UNKNOWN,visa,KYZYLSUU,1
-ISSYKKOL,visa,KYZYL-SUU,1
+Y,visa,KYZYL-SUU,1
 UNKNOWN,visa,SVETLAYA POLYANA,2
 UNKNOWN,visa,FRUNZE,1
 UNKNOWN,visa,BELOVODSK,1
-ISSYKKUL,visa,KARAKOL,10
+Y,visa,KARAKOL,12
 UNKNOWN,visa,KARAKOL,15
 UNKNOWN,visa,KARA-KOL,2
-ISSYKKOL,visa,KARAKOL,2
 UNKNOWN,visa,TUP,2
 UNKNOWN,visa,AK-SUU,2
 UNKNOWN,visa,AIRY-TAM,1
-BATKENSKYIREGION,western_union,Kyzyl-kia,1
+B,western_union,Kyzyl-kia,1
 UNKNOWN,western_union,Khalmion,2
-ZHALALABAD,western_union,Shamaldy-sai,1
+J,western_union,Shamaldy-sai,1
 UNKNOWN,western_union,Shamaldy Say,3
 UNKNOWN,western_union,Naryn,13
 UNKNOWN,western_union,Tash Kumyr,2
@@ -401,10 +400,10 @@ UNKNOWN,western_union,Kara Balta,7
 UNKNOWN,western_union,Panfilovka,1
 UNKNOWN,western_union,Osh,55
 UNKNOWN,western_union,Bishkek,201
-CHUI,western_union,Bishkek,4
+C,western_union,Bishkek,4
 UNKNOWN,western_union,Kyzyl Kiya,11
 UNKNOWN,western_union,Zhalal Abad,18
-CHUIREGION,western_union,Bishek,1
+C,western_union,Bishek,1
 UNKNOWN,western_union,Kemin,3
 UNKNOWN,western_union,Novopavlovka,1
 UNKNOWN,western_union,Kara Suu,10
@@ -425,7 +424,7 @@ UNKNOWN,western_union,Masy,1
 UNKNOWN,western_union,Baetovo,1
 UNKNOWN,western_union,Kochkor Ata,6
 UNKNOWN,western_union,Kochkorata,1
-NARYN,western_union,Atbashy,1
+N,western_union,Atbashy,1
 UNKNOWN,western_union,Bazar Korgon,4
 UNKNOWN,western_union,Ak Chiy,1
 UNKNOWN,western_union,Bazarkorgon,2
@@ -458,12 +457,12 @@ UNKNOWN,western_union,Dyykan Kyshtak,1
 UNKNOWN,western_union,Otuz Adyr,2
 UNKNOWN,western_union,Karatay,1
 UNKNOWN,western_union,Kyzyl Suu,5
-ISSYKKUL,western_union,Barskoon,1
+Y,western_union,Barskoon,1
 UNKNOWN,western_union,Barskoon,1
 UNKNOWN,western_union,Kara Kol,1
-CHUY,wildberries,unknown,91
+C,wildberries,unknown,91
 OSH,wildberries,unknown,7
-JALALABAD,wildberries,unknown,2
-YSYKKOEL,wildberries,unknown,5
-TALAS,wildberries,unknown,1
-NARYN,wildberries,unknown,1
+J,wildberries,unknown,2
+Y,wildberries,unknown,5
+T,wildberries,unknown,1
+N,wildberries,unknown,1

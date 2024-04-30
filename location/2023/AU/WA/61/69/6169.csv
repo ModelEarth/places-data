@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25897093,aldi_sud_au,ALDI Waikiki,,,Western Australia,,AU,+61 132534,https://store.aldi.com.au/wa/waikiki/cnr-read-street-gnangara-drive,"Mo 08:30-18:00; Tu-We 08:30-19:00,08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-19:00,08:30-20:00; Sa 08:30-17:00; Su 11:00-17:00",ALDI,Q41171672
 RED0000843,australia_post_au,,,SAFETY BAY,WA,,AU,,,,Australia Post,Q1142936
 RED0000847,australia_post_au,,,WAIKIKI,WA,,AU,,,,Australia Post,Q1142936
 614707_PO,australia_post_au,WAIKIKI POST SHOP,,WAIKIKI,WA,,AU,+61 131318,,,Australia Post,Q1142936
@@ -29,6 +30,7 @@ CT6832,chicken_treat_au,Waikiki,,Waikiki,WA,,AU,+61 8 6157 5329,https://www.chic
 632,house_au,House Rockingham,,Rockingham,WA,,AU,+61 8 9528 6442,https://www.house.com.au/stores/house-rockingham,Mo-We 09:00-17:30; Th 09:00-20:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,House,Q117921987
 9500929,mcdonalds_qstore,WARNBRO WA,,Warnbro,WA,,AU,+61 8 9593 7947,,24/7,McDonald's,Q38076
 https://www.nandos.com.au/restaurants/wa/warnbro-wa,nandos,WARNBRO WA,,Warnbro,WA,,AU,+61 1300 626 367,https://www.nandos.com.au/restaurants/wa/warnbro-wa,,Nando's,Q3472954
+3720,ray_white_au_nz,Ray White The Ialacci Group,,WAIKIKI,Western Australia,,AU,+61 431 096 347,http://raywhitetheialaccigroup.com.au,,Ray White,Q81077729
 10111496,shell,SHELL COLES EXPRESS WAIKIKI,,WAIKIKI,WA,,AU,+61 8 6247 4324,https://find.shell.com/au/fuel/10111496-shell-coles-express-waikiki,24/7,Shell,Q110716465
 3492,specsavers,Warnbro Centre,,Warnbro,WA,,AU,+61 8 9593 1488,https://www.specsavers.com.au/stores/warnbro,,Specsavers,Q2000610
 7492,specsavers,Warnbro Centre,,Warnbro,WA,,AU,,https://www.specsavers.com.au/stores/warnbro,,Specsavers,Q2000610
@@ -42,7 +44,9 @@ TCCAUS0395,the_coffee_club_au,TCC - Warnbro,"SP008 Warnbro Centre, 206 Warnbro S
 ,visa,,,WAIKIKI,WA,,AU,,,,,
 ,visa,,,SAFETY BAY,WA,,AU,,,,,
 ,visa,,,WARNBRO,WA,,AU,,,,,
+,visa,,,WARNBRO,WESTERN AUSTRALIA,,AU,,,,,
 ,visa,,,WARNBRO,WA,,AU,,,,,
+,visa,,,WAIKIKI,WESTERN AUSTRALIA,,AU,,,,,
 ,visa,,,WAIKIKI,WA,,AU,,,,,
 ,visa,,,WARNBRO,WA,,AU,,,,,
 22034daf24ba123af28c701ea85389d9,western_union,AUSTRALIA POST,,Warnbro,WA,,AU,+61 1800 501 500,https://location.westernunion.com/au/wa/warnbro/22034daf24ba123af28c701ea85389d9,Mo-Fr 09:00-17:00,Western Union,Q861042

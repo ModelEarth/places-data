@@ -2,6 +2,7 @@ City,Place Name,Zipcode,Name
 Pordenone,arcaplanet_it,,unknown,Arcaplanet
 Fiume Veneto,arcaplanet_it,,unknown,Arcaplanet
 PORDENONE,aveda,,unknown,SALONE BRUNO
+Rende,avis,,unknown,Avis Italy Rende
 PORDENONE,bmw_group,,unknown,AUTOTORINO SPA
 unknown,conad_it,VIA CAPITELLO 29 33087 PASIANO DI PORDENONE,unknown,Conad City
 unknown,conad_it,VIA ILARIA ALPI 5 33082 AZZANO DECIMO,unknown,unknown
@@ -13,6 +14,7 @@ unknown,conad_it,VIA ROSSINI 6 33074 FONTANAFREDDA,unknown,Conad City
 unknown,conad_it,VIA CONTE CAMILLO PANCIERA DI Z 102 33080 ZOPPOLA,unknown,Conad City
 unknown,conad_it,VIA DE ZAN 9 33081 AVIANO,unknown,Conad
 unknown,conad_it,via marciano ciotti 120 33086 MONTEREALE VALCELLINA,unknown,Conad City
+Sacile,deichmann,,unknown,DEICHMANN negozio Sacile Viale Europa 1
 Fiume Veneto,gamestop_it,,unknown,FIUME VENETO
 Sacile,gamestop_it,,unknown,SACILE
 Pordenone,giunti_al_punto_it,Corso Vittorio Emanuele 31/b 33170 Pordenone PN,unknown,Libreria Giunti al Punto Pordenone
@@ -42,6 +44,10 @@ PORCIA,q8_italia,,unknown,Q8
 TRAVESIO,q8_italia,,unknown,Q8
 unknown,remax_it,Piazzetta Freschi 3 33170 Pordenone PN Italia,unknown,RE/MAX Enterprise 3
 unknown,skoda,,unknown,SILVIO VIT E C. S.N.C.
+Agordo,tigota_it,,unknown,Tigotà
+Pedrengo,tigota_it,,unknown,Tigotà
+Pordenone,tigota_it,,unknown,Tigotà
+Cordenons,tigota_it,,unknown,Tigotà
 CASARSA DELLA DELIZIA,visa,,unknown,unknown
 AVIANO,visa,,unknown,unknown
 VALVASONE,visa,,unknown,unknown
@@ -81,3 +87,21 @@ CLAUT,visa,,unknown,unknown
 TRAVESIO,visa,,unknown,unknown
 CASTELNOVO DEL FRIULI,visa,,unknown,unknown
 ANDUINS,visa,,unknown,unknown
+Sacile,western_union,,unknown,MARTINUZZO NELLI
+Aviano,western_union,,unknown,PHONE CENTER PONTEL ILARIO
+Roveredo In Piano,western_union,,unknown,BARBARIOL IGOR
+Fontanafredda,western_union,,unknown,BARADEL CLAUDIO
+Porcia,western_union,,unknown,EDICOLA IL QUADRIFOGLIO DI REBELLO MAURI
+Brugnera Tamai,western_union,,unknown,VEDOVATO FRANCESCO
+Pordenone,western_union,,unknown,TONELLO SABRINA
+Prata Di Pordenone,western_union,,unknown,TABACCHERIA SAN SIMONE DI LUNATI ANDREA
+Cordenons,western_union,,unknown,TABACCHERIA ELISIR DI MORO ELISA
+Pinzano Al Tagliamento,western_union,,unknown,CARTA MATTA DI MARESCHI VANINA
+Casarsa Della Delizia,western_union,,unknown,FRANZON ERMES
+Azzano Decimo,western_union,,unknown,GAGLIANO FRANCESCO
+Pravisdomini,western_union,,unknown,TEDICOLA CARTOLIBRERIA AIRONE DI SANDRE
+San Giorgio Della Richinvelda,western_union,,unknown,SEDRAN ANTONELLA ROMANA
+Zoppola,western_union,,unknown,EDICOLANDIA SNC DI MICHELA MALFANTE E
+Sesto Al Reghena,western_union,,unknown,VALENTINA BORTOLUS
+Spilimbergo,western_union,,unknown,PHONE CENTER ETC DI PONTEL ILARIO
+San Vito Al Tagliamento,western_union,,unknown,SERVIZI INTERNET DI ROSSET DANIELE

@@ -1,6 +1,11 @@
 City,Place Name,Zipcode,Name
 Cascina,arcaplanet_it,,unknown,Arcaplanet
 Pontedera,arcaplanet_it,,unknown,Arcaplanet
+Milan,avis,,unknown,Avis Italy Milan
+Milano,avis,,unknown,Avis Italy Milano
+Pisa,avis,,unknown,Avis Italy Pisa Airport
+Pozzuoli,avis,,unknown,Avis Italy Pozzuoli
+Rome,avis,,unknown,Avis Italy Rome
 CASTELFRANCO DI SOTTO,bmw_group,,unknown,LIRIO BONSIGNORI SRL BONSIGNORI
 PISA,bmw_group,,unknown,GINO AUTO SRL
 Ponsacco,brico_io_it,,unknown,PONSACCO
@@ -30,6 +35,8 @@ unknown,conad_it,VIA MARTIN LUTHER KING SNC 56017 SAN GIULIANO TERME,unknown,Con
 unknown,conad_it,VIA BRODOLINI 20 56010 SAN GIULIANO TERME,unknown,Conad
 unknown,conad_it,Via Caravaggio snc 56029 SANTA CROCE SULL'ARNO,unknown,Conad
 unknown,conad_it,VIA LIVORNESE 61 56020 SANTA CROCE SULL'ARNO,unknown,unknown
+Pisa,dan_john,,unknown,Dan John Pisa
+Cascina,deichmann,,unknown,DEICHMANN negozio Cascina Via Del Fosso Vecchio 459
 Cascina,gamestop_it,,unknown,CASCINA
 Pontedera,gamestop_it,,unknown,PONTEDERA
 Pisa,giunti_al_punto_it,Piazzale D'ascanio 1 c/o Aeroporto Galileo Galilei 56121 Pisa PI,unknown,Libreria Giunti al Punto Pisa
@@ -68,6 +75,15 @@ Navacchio,shell,,unknown,Navacchio
 San Piero A Grado,shell,,unknown,San Piero A Grado
 unknown,skoda,,unknown,NELLI 1956 S.R.L.
 Pisa,subway,,unknown,Subway
+Camisano Vicentino,tigota_it,,unknown,Tigotà
+Cisano Sul Neva,tigota_it,,unknown,Tigotà
+Piove di Sacco,tigota_it,,unknown,Tigotà
+Vicopisano,tigota_it,,unknown,Tigotà
+Campi Salentina,tigota_it,,unknown,Tigotà
+Piossasco,tigota_it,,unknown,Tigotà
+Gardone Val Trompia,tigota_it,,unknown,Tigotà
+Appiano Gentile,tigota_it,,unknown,Tigotà
+Piantedo,tigota_it,,unknown,Tigotà
 SANTA CROCE SULL'ARNO,visa,,unknown,unknown
 PISA,visa,,unknown,unknown
 POMARANCE,visa,,unknown,unknown
@@ -110,4 +126,19 @@ LA SCALA,visa,,unknown,unknown
 MOLINA DI QUOSA,visa,,unknown,unknown
 STAFFOLI,visa,,unknown,unknown
 LEGNANO,visa,,unknown,unknown
+Volterra,western_union,,unknown,FRIANI MICHELE
+Prato,western_union,,unknown,FAROOQ CALL CENTER DI MUHAMMAD FAROOQ
+San Miniato,western_union,,unknown,TABACCHI FASTELLI DI FASTELLI MILENA
+Peccioli,western_union,,unknown,RIVENDITA N 2 DI MARCO GHIONZOLI
+Castelfranco Di Sotto,western_union,,unknown,CARMIGNANI GINO
+Pontedera,western_union,,unknown,ASSISTENZA EXPRESS DI MUHAMMAD RASIB
+Ponsacco,western_union,,unknown,TABACCHERIA TOSCANA DI RETINI MATTEO
+Santa Croce Sull Arno,western_union,,unknown,MANGA STORE DI SINGH BALJIT
+San Miniato San Donato,western_union,,unknown,VIGLIOTTI MILEDI
+Pisa,western_union,,unknown,HOSSAIN ANWAR
+Calcinaia,western_union,,unknown,SMOKING HOUSE DI BEATRICE TERESSI
+Bientina,western_union,,unknown,TABACCHERIA DI ROBERTO DI BENEDETTO
+Cascina,western_union,,unknown,ROMOLI ALESSIO
+San Giuliano Terme,western_union,,unknown,TABACCHERIA COLLOCA FRANCESCO
+Vecchiano,western_union,,unknown,CERQUA MASSIMILIANO
 Pisa,yves_rocher_it,,unknown,Yves Rocher Italia

@@ -26,6 +26,7 @@ unknown,conad_it,VIA SALUZZO 65 12038 SAVIGLIANO,unknown,unknown
 unknown,conad_it,VIA CORSO ASTI 24 12051 ALBA,unknown,Spazio Conad
 unknown,conad_it,Corso Asti 24 12051 ALBA,unknown,unknown
 unknown,conad_it,CORSO ASTI 24Z 12051 ALBA,unknown,unknown
+Mondovì,deichmann,,unknown,DEICHMANN negozio Mondovì Piazza Cerea 15
 Cuneo,gamestop_it,,unknown,CUNEO
 Alba,gamestop_it,,unknown,ALBA
 Mondovì,gamestop_it,,unknown,MONDOVI’
@@ -80,6 +81,14 @@ SAN MICHELE MONDOVI,q8_italia,,unknown,Q8
 SALUZZO,q8_italia,,unknown,Q8
 RACCONIGI,q8_italia,,unknown,Q8
 unknown,skoda,,unknown,PROGLIO L'AUTOMOBILE S.P.A.
+Conselve,tigota_it,,unknown,Tigotà
+Cuneo,tigota_it,,unknown,Tigotà
+Nembro,tigota_it,,unknown,Tigotà
+Curno,tigota_it,,unknown,Tigotà
+Clusone,tigota_it,,unknown,Tigotà
+Concesio,tigota_it,,unknown,Tigotà
+Lucino,tigota_it,,unknown,Tigotà
+Concorezzo,tigota_it,,unknown,Tigotà
 PAESANA,visa,,unknown,unknown
 SAVIGLIANO,visa,,unknown,unknown
 FOSSANO,visa,,unknown,unknown
@@ -154,4 +163,36 @@ MONTA',visa,,unknown,unknown
 TORINO,visa,,unknown,unknown
 CORSICO,visa,,unknown,unknown
 MILANO,visa,,unknown,unknown
+Sanfront,western_union,,unknown,TABACCHERIA DA CELE DI EDMONDA SHELINAJ
+Venasca,western_union,,unknown,PROGETTA AND STAMPA DI TUTTO DI PIU RESI
+Dronero,western_union,,unknown,KK DI EL SAYED HAFEZ KHOLOUD HANY ABOUZE
+Barge,western_union,,unknown,BADRIOTTI ELISABETTA
+Bagnolo Piemonte,western_union,,unknown,BADELLINO FABRIZIO
+Piasco,western_union,,unknown,CARPANI MARTA
+Verzuolo,western_union,,unknown,RIVOIRA GIORGIO STEFANO
+Santo Stefano Belbo,western_union,,unknown,TURCO MASSIMO
+Canale,western_union,,unknown,CAVAGNERO CARMEN
+Alba,western_union,,unknown,NADIA SERVICE DI MAAROUF NADIA
+Cortemilia,western_union,,unknown,LA CENSA
+Diano D Alba,western_union,,unknown,ICARDI GIORGIO
+Monforte D Alba,western_union,,unknown,BRUNO MARIA LUISA
+Carru,western_union,,unknown,MASSARDO ANDREA
+Dogliani,western_union,,unknown,DROCCO LIVIO
+Racconigi,western_union,,unknown,KANWAR RAJNI
+Cervere,western_union,,unknown,BOSIO PAOLO
+Murazzano,western_union,,unknown,TARDITI DANIELE
+Boves,western_union,,unknown,TANDO TABACCO AND OLTRE DI BRUNO
+Savigliano,western_union,,unknown,PIOLA EVA
+Peveragno,western_union,,unknown,TASSONE BERNARDINO
+Fossano,western_union,,unknown,LAURENTI EMANUELA
+Saluzzo,western_union,,unknown,NON SOLO TABACCHI DI BARALE ERALDO
+Villafalletto,western_union,,unknown,RACCA PAOLO
+Farigliano,western_union,,unknown,DESTEFANIS RICCARDO
+Bene Vagienna,western_union,,unknown,CALANDRI DOMENICA
+Mondovi,western_union,,unknown,AWAIS MINIBAZAR DI MUHAMMAD AWAIS
+Borgo San Dalmazzo,western_union,,unknown,CARLETTO DENISE
+Cuneo,western_union,,unknown,DALMASSO ALESSANDRA PAOLA
+Centallo,western_union,,unknown,TABACCHERIA DI GALFRE MONICA
+Bra,western_union,,unknown,SERVIZI 2000 DI POZZEBON CRISTINA
+Frabosa Sottana,western_union,,unknown,TABACCHI AND CO DI BRUNO OREGLIA
 Cuneo,yves_rocher_it,,unknown,Yves Rocher Italia

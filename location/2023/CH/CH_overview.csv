@@ -298,130 +298,130 @@ UNKNOWN,aldi_sud_ch,Landquart,1
 UNKNOWN,aldi_sud_ch,Versoix,1
 UNKNOWN,aldi_sud_ch,Spreitenbach,1
 UNKNOWN,alstom,unknown,3
-GENÈVE,apple,Genève,1
-ZURICH,apple,Zurich,1
-ZURICH,apple,Wallisellen,1
+GE,apple,Genève,1
+ZH,apple,Zurich,1
+ZH,apple,Wallisellen,1
 BÂLEVILLE,apple,Bâle,1
 TI,arcaplanet_it,Grancia,1
 UNKNOWN,aubert_fr,Carouge,1
 UNKNOWN,aubert_fr,Sion,1
 UNKNOWN,aubert_fr,Échandens,1
 UNKNOWN,aubert_fr,Marin-Epagnier,1
-AARGAU,audi,Schinznach Bad,1
-AARGAU,audi,Merenschwand,1
-AARGAU,audi,Villmergen,1
-AARGAU,audi,Wohlen AG,1
-AARGAU,audi,Windisch,1
-AARGAU,audi,Kölliken,1
-BASELLANDSCHAFT,audi,Laufen,1
-BASELLANDSCHAFT,audi,Aesch,1
-TICINO,audi,Faido,1
-BERN,audi,Bern,1
-BERN,audi,Erlach,1
-BASELLANDSCHAFT,audi,Basel,1
-AARGAU,audi,Rheinfelden,1
-BASELLANDSCHAFT,audi,Liestal,1
-BASELLANDSCHAFT,audi,Pratteln,1
-JURA,audi,Porrentruy,1
-BERN,audi,Huttwil,1
-BERN,audi,Brügg bei Biel,1
-JURA,audi,Develier,1
-SAINTGALLEN,audi,Buchs SG,1
-SOLOTHURN,audi,Zuchwil,1
-BERN,audi,Lyssach,1
-GRISONS,audi,Chur,1
-TICINO,audi,Giubiasco,1
-GRISONS,audi,Schluein,1
-BERN,audi,Langenthal,1
-BERN,audi,Hinterkappelen,1
-GRISONS,audi,Davos Platz,1
-SAINTGALLEN,audi,Bad Ragaz,1
-THURGAU,audi,Frauenfeld,1
-AARGAU,audi,Frick,1
-FRIBOURG,audi,Fribourg,1
-FRIBOURG,audi,Bulle,1
-VAUD,audi,Payerne,1
-VAUD,audi,Prangins,1
-GENEVA,audi,Châtelaine,1
-GENEVA,audi,Collonge-Bellerive,1
-THURGAU,audi,Kreuzlingen,1
-NEUCHATEL,audi,La Chaux-de-Fonds,1
-VAUD,audi,Lutry,1
-VALAIS,audi,Sion,1
-VAUD,audi,Romanel-sur-Morges,1
-VAUD,audi,Crissier,1
-TICINO,audi,Gordola,1
-VAUD,audi,Etoy,1
-TICINO,audi,Lugano,1
-TICINO,audi,Breganzona,1
-LUCERNE,audi,Oberkirch LU,1
-OBWALDEN,audi,Kerns,1
-LUCERNE,audi,Perlen,1
+AG,audi,Schinznach Bad,1
+AG,audi,Merenschwand,1
+AG,audi,Villmergen,1
+AG,audi,Wohlen AG,1
+AG,audi,Windisch,1
+AG,audi,Kölliken,1
+BL,audi,Laufen,1
+BL,audi,Aesch,1
+TI,audi,Faido,1
+BE,audi,Bern,1
+BE,audi,Erlach,1
+BL,audi,Basel,1
+AG,audi,Rheinfelden,1
+BL,audi,Liestal,1
+BL,audi,Pratteln,1
+JU,audi,Porrentruy,1
+BE,audi,Huttwil,1
+BE,audi,Brügg bei Biel,1
+JU,audi,Develier,1
+SG,audi,Buchs SG,1
+SO,audi,Zuchwil,1
+BE,audi,Lyssach,1
+UR,audi,Chur,1
+TI,audi,Giubiasco,1
+UR,audi,Schluein,1
+BE,audi,Langenthal,1
+BE,audi,Hinterkappelen,1
+UR,audi,Davos Platz,1
+SG,audi,Bad Ragaz,1
+TG,audi,Frauenfeld,1
+AG,audi,Frick,1
+FR,audi,Fribourg,1
+FR,audi,Bulle,1
+VD,audi,Payerne,1
+VD,audi,Prangins,1
+GE,audi,Châtelaine,1
+GE,audi,Collonge-Bellerive,1
+TG,audi,Kreuzlingen,1
+NE,audi,La Chaux-de-Fonds,1
+VD,audi,Lutry,1
+VS,audi,Sion,1
+VD,audi,Romanel-sur-Morges,1
+VD,audi,Crissier,1
+TI,audi,Gordola,1
+VD,audi,Etoy,1
+TI,audi,Lugano,1
+TI,audi,Breganzona,1
+LU,audi,Oberkirch LU,1
+OW,audi,Kerns,1
+LU,audi,Perlen,1
 URI,audi,Schattdorf,1
-NIDWALDEN,audi,Stans,1
-LUCERNE,audi,Willisau,1
-LUCERNE,audi,Rotkreuz,1
-LUCERNE,audi,Beromünster,1
-LUCERNE,audi,Kriens,1
-SCHWYZ,audi,Oberarth,1
-NEUCHATEL,audi,Neuchâtel,1
-VAUD,audi,Yverdon-les-Bains,1
-SCHAFFHAUSEN,audi,Schaffhausen,1
-SOLOTHURN,audi,Dulliken,1
-AARGAU,audi,Oftringen,1
-VALAIS,audi,Sierre,1
-VALAIS,audi,Gamsen,1
-VALAIS,audi,Martigny,1
-SAINTGALLEN,audi,Gossau SG,1
-SAINTGALLEN,audi,Heerbrugg,1
-SAINTGALLEN,audi,Wittenbach,1
-APPENZELLINNERRHODEN,audi,Appenzell,1
-AARGAU,audi,Fislisbach,1
-GRISONS,audi,St. Moritz,1
-GRISONS,audi,Le Prese,1
-BERN,audi,Thun,1
-BERN,audi,Interlaken,1
-BERN,audi,Frutigen,1
-VAUD,audi,St-Légier-La Chiésaz,1
-VALAIS,audi,Monthey,1
+NW,audi,Stans,1
+LU,audi,Willisau,1
+LU,audi,Rotkreuz,1
+LU,audi,Beromünster,1
+LU,audi,Kriens,1
+SZ,audi,Oberarth,1
+NE,audi,Neuchâtel,1
+VD,audi,Yverdon-les-Bains,1
+SH,audi,Schaffhausen,1
+SO,audi,Dulliken,1
+AG,audi,Oftringen,1
+VS,audi,Sierre,1
+VS,audi,Gamsen,1
+VS,audi,Martigny,1
+SG,audi,Gossau SG,1
+SG,audi,Heerbrugg,1
+SG,audi,Wittenbach,1
+AI,audi,Appenzell,1
+AG,audi,Fislisbach,1
+UR,audi,St. Moritz,1
+UR,audi,Le Prese,1
+BE,audi,Thun,1
+BE,audi,Interlaken,1
+BE,audi,Frutigen,1
+VD,audi,St-Légier-La Chiésaz,1
+VS,audi,Monthey,1
 ZUG,audi,Cham,1
-SCHWYZ,audi,Lachen SZ,1
-ZURICH,audi,Zürich,3
-ZURICH,audi,Feldmeilen,1
-ZURICH,audi,Hombrechtikon,1
-ZURICH,audi,Bäretswil,1
-GLARUS,audi,Mitlödi,1
-ZURICH,audi,Horgen,1
-ZURICH,audi,Geroldswil,1
-ZURICH,audi,Volketswil,1
-ZURICH,audi,Bachenbülach,1
-ZURICH,audi,Dübendorf,1
-SAINTGALLEN,audi,Uznach,1
-AARGAU,audi,Aarau,1
-ZURICH,audi,Rüschlikon (ZH),1
-TICINO,audi,Mendrisio,1
-ZURICH,audi,Winterthur,1
-SAINTGALLEN,audi,Jona,1
-AARGAU,audi,Waldshut-Tiengen,1
-AARGAU,audi,Albbruck,1
+SZ,audi,Lachen SZ,1
+ZH,audi,Zürich,3
+ZH,audi,Feldmeilen,1
+ZH,audi,Hombrechtikon,1
+ZH,audi,Bäretswil,1
+GL,audi,Mitlödi,1
+ZH,audi,Horgen,1
+ZH,audi,Geroldswil,1
+ZH,audi,Volketswil,1
+ZH,audi,Bachenbülach,1
+ZH,audi,Dübendorf,1
+SG,audi,Uznach,1
+AG,audi,Aarau,1
+ZH,audi,Rüschlikon (ZH),1
+TI,audi,Mendrisio,1
+ZH,audi,Winterthur,1
+SG,audi,Jona,1
+AG,audi,Waldshut-Tiengen,1
+AG,audi,Albbruck,1
 ZH,aveda,Zürich,1
 SH,aveda,Schaffhausen,1
-SCHAFFHAUSEN,avis,Schaffhausen,1
-AARAU,avis,Aarau,1
-ZURICH,avis,Zurich,3
-GLATTBRUGG,avis,Glattbrugg,1
+SH,avis,Schaffhausen,1
+AG,avis,Aarau,1
+ZH,avis,Zurich,3
+GL,avis,Glattbrugg,1
 VEVEY,avis,Vevey,1
-NESTLESUISSESA,avis,Vevey,1
+UR,avis,Vevey,1
 PARKINGRUEDUMOLE36,avis,Geneva,1
-BERN,avis,Bern,1
-GENEVA,avis,Geneva,1
-LUGANO,avis,Lugano,1
+BE,avis,Bern,1
+GE,avis,Geneva,1
+ZG,avis,Lugano,1
 MONTREUX,avis,Montreux,1
-LAUSANNE,avis,Lausanne,1
-NESTLESUISSESA,avis,Orbe,1
-CHUR,avis,Chur,1
-BASEL,avis,Basel,1
-BASELBINNINGEN,avis,Basel Binningen,1
+GL,avis,Lausanne,1
+UR,avis,Orbe,1
+SO,avis,Chur,1
+BL,avis,Basel,1
+GE,avis,Basel Binningen,1
 UNKNOWN,bern_ch,Bern,799
 UNKNOWN,bern_ch,Ostermundigen,10
 UNKNOWN,bern_ch,Belp,2
@@ -572,7 +572,7 @@ UNKNOWN,bmw_group,Dietikon,1
 BE,bmw_group,Neuenegg,1
 GR,bmw_group,Ilanz,1
 ZH,bmw_group,Zwillikon,1
-SWITZERLAND,bmw_group,Nyon,1
+BL,bmw_group,Nyon,1
 BL,bmw_group,Reinach,1
 SO,bmw_group,Grenchen,1
 LU,bmw_group,Ebnet-Entlebuch,1
@@ -585,8 +585,8 @@ SO,bmw_group,Zuchwil,1
 TG,bmw_group,Frauenfeld,1
 FR,bmw_group,Sâles,1
 BE,bmw_group,Ursenbach,1
-GENEVA,botteg_aveneta,Geneva,1
-ZURICH,botteg_aveneta,Zurich,2
+GE,botteg_aveneta,Geneva,1
+ZH,botteg_aveneta,Zurich,2
 UNKNOWN,bp,Lausanne,4
 UNKNOWN,bp,Pully,2
 UNKNOWN,bp,Le Mont-sur-Lausanne,1
@@ -857,86 +857,86 @@ UNKNOWN,bp,Chiasso,1
 UNKNOWN,bp,Cadenazzo,1
 UNKNOWN,bp,Suhr,1
 UNKNOWN,burgerking,Bern,1
-BERN,burgerking,Munsingen,1
+BE,burgerking,Munsingen,1
 UNKNOWN,burgerking,Rudtligen-Alchenfluh,1
-BERN,burgerking,Stefflsburg,1
+BE,burgerking,Stefflsburg,1
 UNKNOWN,burgerking,Biel,1
 UNKNOWN,burgerking,Fribourg,1
-NEUCHATEL,burgerking,Neuchatel,1
-BERN,burgerking,Langenthal,1
-JURA,burgerking,Courrendlin,1
-FRIBOURG,burgerking,Bulle,1
-AARGAU,burgerking,Rothrist,1
+NE,burgerking,Neuchatel,1
+BE,burgerking,Langenthal,1
+JU,burgerking,Courrendlin,1
+FR,burgerking,Bulle,1
+AG,burgerking,Rothrist,1
 UNKNOWN,burgerking,Kölliken,1
 UNKNOWN,burgerking,Rothenburg,2
 UNKNOWN,burgerking,Luzern,1
-AARGAU,burgerking,Aarau,1
-BASELREGIONAL,burgerking,Basel,1
-BASELREGIONAL,burgerking,Pratteln,1
+AG,burgerking,Aarau,1
+BL,burgerking,Basel,1
+BL,burgerking,Pratteln,1
 UNKNOWN,burgerking,Basel,3
-LUCERNE,burgerking,Hochdorf,1
-NIDWALDEN,burgerking,Stans,1
-AARGAU,burgerking,Hunzenschwil,1
-VAUD,burgerking,Bavois,1
-VALAIS,burgerking,Sierre,1
-VAUD,burgerking,Aran,1
+LU,burgerking,Hochdorf,1
+NW,burgerking,Stans,1
+AG,burgerking,Hunzenschwil,1
+VD,burgerking,Bavois,1
+VS,burgerking,Sierre,1
+VD,burgerking,Aran,1
 UNKNOWN,burgerking,Lausanne,1
-NEUCHATEL,burgerking,"Renens, VD",1
-AARGAU,burgerking,Bremgarten,1
-VALAIS,burgerking,Visp,1
-VAUD,burgerking,Crissier,1
-AARGAU,burgerking,Lupfig Birrfeld,1
-VALAIS,burgerking,Conthey,1
+NE,burgerking,"Renens, VD",1
+AG,burgerking,Bremgarten,1
+VS,burgerking,Visp,1
+VD,burgerking,Crissier,1
+AG,burgerking,Lupfig Birrfeld,1
+VS,burgerking,Conthey,1
 ZUG,burgerking,Zug,1
-VALAIS,burgerking,Monthey,1
+VS,burgerking,Monthey,1
 UNKNOWN,burgerking,Wuerenlos,1
-ZURICH,burgerking,Spreitenbach,1
+ZH,burgerking,Spreitenbach,1
 UNKNOWN,burgerking,Baden,1
-AARGAU,burgerking,Spreitenbach,1
+AG,burgerking,Spreitenbach,1
 URI,burgerking,Altdorf,1
-ZURICH,burgerking,Schlieren,1
-ZURICH,burgerking,Regensdorf,1
-ZURICH,burgerking,Zurich,5
-ZURICH,burgerking,Zürich,1
-VAUD,burgerking,Valais,1
-ZURICH,burgerking,Richterswil,1
-ZURICH,burgerking,Rumlang,1
+ZH,burgerking,Schlieren,1
+ZH,burgerking,Regensdorf,1
+ZH,burgerking,Zurich,5
+ZH,burgerking,Zürich,1
+VD,burgerking,Valais,1
+ZH,burgerking,Richterswil,1
+ZH,burgerking,Rumlang,1
 UNKNOWN,burgerking,Bruettisellen,1
-ZURICH,burgerking,Bachenbülach,1
+ZH,burgerking,Bachenbülach,1
 UNKNOWN,burgerking,Bursins,1
-ZURICH,burgerking,Volketswil,1
+ZH,burgerking,Volketswil,1
 UNKNOWN,burgerking,Wetzikon,1
-LUCERNE,burgerking,Zurich,1
-ZURICH,burgerking,Pfäffikon,1
-VALAIS,burgerking,Nyon,1
-ZURICH,burgerking,Hinwil,1
-ZURICH,burgerking,Winterthur,2
-ZURICH,burgerking,Seuzach,2
+LU,burgerking,Zurich,1
+ZH,burgerking,Pfäffikon,1
+VS,burgerking,Nyon,1
+ZH,burgerking,Hinwil,1
+ZH,burgerking,Winterthur,2
+ZH,burgerking,Seuzach,2
 UNKNOWN,burgerking,Netstal,1
 UNKNOWN,burgerking,Niederurnen,1
-GENEVA,burgerking,Genève,1
-GENEVA,burgerking,Geneva,1
+GE,burgerking,Genève,1
+GE,burgerking,Geneva,1
 UNKNOWN,burgerking,Frauenfeld,1
-GENEVA,burgerking,Genève 13,1
-GENEVA,burgerking,Meyrin,1
-GENEVA,burgerking,Petit-Lancy,1
-APPENZELLINNERRH,burgerking,Herisau,1
+GE,burgerking,Genève 13,1
+GE,burgerking,Meyrin,1
+GE,burgerking,Petit-Lancy,1
+AI,burgerking,Herisau,1
 UNKNOWN,burgerking,Vilters-Wangs,1
-THURGAU,burgerking,Kreuzlingen,1
-THURGAU,burgerking,Amriswil,1
-STGALLEN,burgerking,St. Gallen,1
-APPENZELLINNERRH,burgerking,Buchs,1
+TG,burgerking,Kreuzlingen,1
+TG,burgerking,Amriswil,1
+SG,burgerking,St. Gallen,1
+AI,burgerking,Buchs,1
 UNKNOWN,burgerking,Lugano,1
 UNKNOWN,burgerking,Mainenfeld,1
 UNKNOWN,burgerking,Chur,2
 UNKNOWN,burgerking,Thal,1
-STGALLEN,burgerking,St. Margrethen,1
+SG,burgerking,St. Margrethen,1
 UNKNOWN,calvin_klein,Landquart,1
 UNKNOWN,calvin_klein,Aubonne,1
 UNKNOWN,calvin_klein,Mendrisio,1
 UNKNOWN,carhartt_wip,Zuerich,2
 UNKNOWN,church_of_england_gb,unknown,24
-VAUD,church_of_england_gb,Nyon District,1
+VD,church_of_england_gb,Nyon District,1
 UNKNOWN,claires,Zrich,1
 UNKNOWN,claires,Zurich,1
 UNKNOWN,claires,Winterthur,1
@@ -1136,152 +1136,152 @@ UNKNOWN,decathlon_ch,Zermatt,1
 ZUG,deichmann,Zug,1
 ZUG,deichmann,Steinhausen,1
 ZUG,deichmann,Cham,1
-ZÜRICH,deichmann,Zürich,7
-ZÜRICH,deichmann,Winterthur,3
-ZÜRICH,deichmann,Wetzikon,1
-ZÜRICH,deichmann,Wallisellen,1
-ZÜRICH,deichmann,Wädenswil,2
-ZÜRICH,deichmann,Volketswil,2
-ZÜRICH,deichmann,Uster,1
-ZÜRICH,deichmann,Thalwil,1
-ZÜRICH,deichmann,Rüti,1
-ZÜRICH,deichmann,Regensdorf,1
-ZÜRICH,deichmann,Hinwil,1
-ZÜRICH,deichmann,Effretikon,1
-ZÜRICH,deichmann,Dietlikon,2
-ZÜRICH,deichmann,Dietikon,2
-ZÜRICH,deichmann,Dielsdorf,1
-ZÜRICH,deichmann,Bülach,1
-ZÜRICH,deichmann,Affoltern am Albis,1
-VAUD,deichmann,Yverdon-les-Bains,1
-VAUD,deichmann,Vevey,1
-VAUD,deichmann,Signy,1
-VAUD,deichmann,Romanel-s-Lausanne,1
-VAUD,deichmann,Rennaz,1
-VAUD,deichmann,Renens,1
-VAUD,deichmann,Prilly,1
-VAUD,deichmann,Payerne,1
-VAUD,deichmann,Oron-la-Ville,1
-VAUD,deichmann,Morges,1
-VAUD,deichmann,Montreux,1
-VAUD,deichmann,Montagny-près-Yverdon,1
-VAUD,deichmann,Lausanne,2
-VAUD,deichmann,Ecublens,1
-VAUD,deichmann,Crissier,1
-VAUD,deichmann,Allaman,1
-VAUD,deichmann,Aigle,1
-VALAIS,deichmann,Visp,1
-VALAIS,deichmann,Sion,1
-VALAIS,deichmann,Sierre,1
-VALAIS,deichmann,Martigny,2
-VALAIS,deichmann,Glis,1
-VALAIS,deichmann,Eyholz,1
-VALAIS,deichmann,Conthey,1
-VALAIS,deichmann,Collombey,1
-VALAIS,deichmann,Brig,1
+ZH,deichmann,Zürich,7
+ZH,deichmann,Winterthur,3
+ZH,deichmann,Wetzikon,1
+ZH,deichmann,Wallisellen,1
+ZH,deichmann,Wädenswil,2
+ZH,deichmann,Volketswil,2
+ZH,deichmann,Uster,1
+ZH,deichmann,Thalwil,1
+ZH,deichmann,Rüti,1
+ZH,deichmann,Regensdorf,1
+ZH,deichmann,Hinwil,1
+ZH,deichmann,Effretikon,1
+ZH,deichmann,Dietlikon,2
+ZH,deichmann,Dietikon,2
+ZH,deichmann,Dielsdorf,1
+ZH,deichmann,Bülach,1
+ZH,deichmann,Affoltern am Albis,1
+VD,deichmann,Yverdon-les-Bains,1
+VD,deichmann,Vevey,1
+VD,deichmann,Signy,1
+VD,deichmann,Romanel-s-Lausanne,1
+VD,deichmann,Rennaz,1
+VD,deichmann,Renens,1
+VD,deichmann,Prilly,1
+VD,deichmann,Payerne,1
+VD,deichmann,Oron-la-Ville,1
+VD,deichmann,Morges,1
+VD,deichmann,Montreux,1
+VD,deichmann,Montagny-près-Yverdon,1
+VD,deichmann,Lausanne,2
+VD,deichmann,Ecublens,1
+VD,deichmann,Crissier,1
+VD,deichmann,Allaman,1
+VD,deichmann,Aigle,1
+VS,deichmann,Visp,1
+VS,deichmann,Sion,1
+VS,deichmann,Sierre,1
+VS,deichmann,Martigny,2
+VS,deichmann,Glis,1
+VS,deichmann,Eyholz,1
+VS,deichmann,Conthey,1
+VS,deichmann,Collombey,1
+VS,deichmann,Brig,1
 URI,deichmann,Altdorf,1
-TICINO,deichmann,Tenero,1
-TICINO,deichmann,S. Antonino,1
-TICINO,deichmann,Lugano,1
-TICINO,deichmann,Grancia,2
-TICINO,deichmann,Canobbio,1
-THURGAU,deichmann,Weinfelden,1
-THURGAU,deichmann,Rickenbach b. Wil,1
-THURGAU,deichmann,Kreuzlingen,1
-THURGAU,deichmann,Frauenfeld,2
-THURGAU,deichmann,Arbon,1
-THURGAU,deichmann,Amriswil,1
-SOLOTHURN,deichmann,Zuchwil,1
-SOLOTHURN,deichmann,Solothurn,1
-SOLOTHURN,deichmann,Olten,2
-SOLOTHURN,deichmann,Oensingen,1
-SOLOTHURN,deichmann,Grenchen,1
-SOLOTHURN,deichmann,Egerkingen,1
-SCHWYZ,deichmann,Seewen,1
-SCHWYZ,deichmann,Lachen SZ,1
-SCHWYZ,deichmann,Ibach,1
-SCHWYZ,deichmann,Einsiedeln,1
-SCHAFFHAUSEN,deichmann,Schaffhausen,2
-SANKTGALLEN,deichmann,Wil,1
-SANKTGALLEN,deichmann,Wattwil,1
-SANKTGALLEN,deichmann,Uznach,1
-SANKTGALLEN,deichmann,St. Margrethen,1
-SANKTGALLEN,deichmann,St. Gallen,2
-SANKTGALLEN,deichmann,Rapperswil,1
-SANKTGALLEN,deichmann,Niederuzwil,1
-SANKTGALLEN,deichmann,Mels,1
-SANKTGALLEN,deichmann,Jona,1
-SANKTGALLEN,deichmann,Haag (Rheintal),1
-SANKTGALLEN,deichmann,Buchs SG,1
-SANKTGALLEN,deichmann,Abtwil,1
-OBWALDEN,deichmann,Sarnen,1
-NIDWALDEN,deichmann,Stans,1
-NEUCHATEL,deichmann,Neuchâtel,2
-NEUCHATEL,deichmann,Marin-Epagnier,1
-NEUCHATEL,deichmann,La Chaux-de-Fonds,2
-NEUCHATEL,deichmann,Fleurier,1
-LUZERN,deichmann,Willisau,1
-LUZERN,deichmann,Sursee,1
-LUZERN,deichmann,Rothenburg,1
-LUZERN,deichmann,Luzern,2
-LUZERN,deichmann,Kriens,1
-LUZERN,deichmann,Emmenbrücke,1
-LUZERN,deichmann,Ebikon,1
-JURA,deichmann,Porrentruy,1
-JURA,deichmann,Delémont,1
-JURA,deichmann,Bassecourt,1
-GRAUBÜNDEN,deichmann,Chur,2
-GLARUS,deichmann,Näfels,1
-GENEVE,deichmann,Thônex,1
-GENEVE,deichmann,Onex,1
-GENEVE,deichmann,Meyrin,1
-GENEVE,deichmann,Grand-Lancy,1
-GENEVE,deichmann,Genève,7
-GENEVE,deichmann,Carouge,1
-FRIBOURG,deichmann,Romont,1
-FRIBOURG,deichmann,Murten,1
-FRIBOURG,deichmann,Matran,1
-FRIBOURG,deichmann,Granges-Paccot,1
-FRIBOURG,deichmann,Fribourg,1
-FRIBOURG,deichmann,Düdingen,1
-FRIBOURG,deichmann,Avry-sur-Matran,1
-BERN,deichmann,Urtenen-Schönbühl,2
-BERN,deichmann,Thun,2
-BERN,deichmann,Reconvilier,1
-BERN,deichmann,Münsingen,1
-BERN,deichmann,Lyssach,1
-BERN,deichmann,Lyss,1
-BERN,deichmann,Langenthal,1
-BERN,deichmann,Interlaken,1
-BERN,deichmann,Huttwil,1
-BERN,deichmann,Heimberg,1
-BERN,deichmann,Burgdorf,1
-BERN,deichmann,Brügg,1
-BERN,deichmann,Biel/Bienne,1
-BERN,deichmann,Biel,2
-BERN,deichmann,Bern,6
-BASELSTADT,deichmann,Basel,5
-BASELLANDSCHAFT,deichmann,Sissach,1
-BASELLANDSCHAFT,deichmann,Pratteln,1
-BASELLANDSCHAFT,deichmann,Münchenstein,1
-BASELLANDSCHAFT,deichmann,Liestal,1
-AARGAU,deichmann,Würenlingen,1
-AARGAU,deichmann,Wohlen,1
-AARGAU,deichmann,Wettingen,1
-AARGAU,deichmann,Unterentfelden,1
-AARGAU,deichmann,Suhr,1
-AARGAU,deichmann,Staufen,1
-AARGAU,deichmann,Spreitenbach,1
-AARGAU,deichmann,Reinach,1
-AARGAU,deichmann,Oftringen,1
-AARGAU,deichmann,Muri,1
-AARGAU,deichmann,Lupfig,1
-AARGAU,deichmann,Kaiseraugst,1
-AARGAU,deichmann,Frick,1
-AARGAU,deichmann,Dättwil,1
-AARGAU,deichmann,Brugg AG,1
-AARGAU,deichmann,Baden,2
-AARGAU,deichmann,Aarau,2
+TI,deichmann,Tenero,1
+TI,deichmann,S. Antonino,1
+TI,deichmann,Lugano,1
+TI,deichmann,Grancia,2
+TI,deichmann,Canobbio,1
+TG,deichmann,Weinfelden,1
+TG,deichmann,Rickenbach b. Wil,1
+TG,deichmann,Kreuzlingen,1
+TG,deichmann,Frauenfeld,2
+TG,deichmann,Arbon,1
+TG,deichmann,Amriswil,1
+SO,deichmann,Zuchwil,1
+SO,deichmann,Solothurn,1
+SO,deichmann,Olten,2
+SO,deichmann,Oensingen,1
+SO,deichmann,Grenchen,1
+SO,deichmann,Egerkingen,1
+SZ,deichmann,Seewen,1
+SZ,deichmann,Lachen SZ,1
+SZ,deichmann,Ibach,1
+SZ,deichmann,Einsiedeln,1
+SH,deichmann,Schaffhausen,2
+SG,deichmann,Wil,1
+SG,deichmann,Wattwil,1
+SG,deichmann,Uznach,1
+SG,deichmann,St. Margrethen,1
+SG,deichmann,St. Gallen,2
+SG,deichmann,Rapperswil,1
+SG,deichmann,Niederuzwil,1
+SG,deichmann,Mels,1
+SG,deichmann,Jona,1
+SG,deichmann,Haag (Rheintal),1
+SG,deichmann,Buchs SG,1
+SG,deichmann,Abtwil,1
+OW,deichmann,Sarnen,1
+NW,deichmann,Stans,1
+NE,deichmann,Neuchâtel,2
+NE,deichmann,Marin-Epagnier,1
+NE,deichmann,La Chaux-de-Fonds,2
+NE,deichmann,Fleurier,1
+LU,deichmann,Willisau,1
+LU,deichmann,Sursee,1
+LU,deichmann,Rothenburg,1
+LU,deichmann,Luzern,2
+LU,deichmann,Kriens,1
+LU,deichmann,Emmenbrücke,1
+LU,deichmann,Ebikon,1
+JU,deichmann,Porrentruy,1
+JU,deichmann,Delémont,1
+JU,deichmann,Bassecourt,1
+GR,deichmann,Chur,2
+GL,deichmann,Näfels,1
+GE,deichmann,Thônex,1
+GE,deichmann,Onex,1
+GE,deichmann,Meyrin,1
+GE,deichmann,Grand-Lancy,1
+GE,deichmann,Genève,7
+GE,deichmann,Carouge,1
+FR,deichmann,Romont,1
+FR,deichmann,Murten,1
+FR,deichmann,Matran,1
+FR,deichmann,Granges-Paccot,1
+FR,deichmann,Fribourg,1
+FR,deichmann,Düdingen,1
+FR,deichmann,Avry-sur-Matran,1
+BE,deichmann,Urtenen-Schönbühl,2
+BE,deichmann,Thun,2
+BE,deichmann,Reconvilier,1
+BE,deichmann,Münsingen,1
+BE,deichmann,Lyssach,1
+BE,deichmann,Lyss,1
+BE,deichmann,Langenthal,1
+BE,deichmann,Interlaken,1
+BE,deichmann,Huttwil,1
+BE,deichmann,Heimberg,1
+BE,deichmann,Burgdorf,1
+BE,deichmann,Brügg,1
+BE,deichmann,Biel/Bienne,1
+BE,deichmann,Biel,2
+BE,deichmann,Bern,6
+BS,deichmann,Basel,5
+BL,deichmann,Sissach,1
+BL,deichmann,Pratteln,1
+BL,deichmann,Münchenstein,1
+BL,deichmann,Liestal,1
+AG,deichmann,Würenlingen,1
+AG,deichmann,Wohlen,1
+AG,deichmann,Wettingen,1
+AG,deichmann,Unterentfelden,1
+AG,deichmann,Suhr,1
+AG,deichmann,Staufen,1
+AG,deichmann,Spreitenbach,1
+AG,deichmann,Reinach,1
+AG,deichmann,Oftringen,1
+AG,deichmann,Muri,1
+AG,deichmann,Lupfig,1
+AG,deichmann,Kaiseraugst,1
+AG,deichmann,Frick,1
+AG,deichmann,Dättwil,1
+AG,deichmann,Brugg AG,1
+AG,deichmann,Baden,2
+AG,deichmann,Aarau,2
 UNKNOWN,deloitte,1003 Lausanne,1
 UNKNOWN,deloitte,6900 Lugano,1
 UNKNOWN,deloitte,3011 Berne,1
@@ -1859,25 +1859,25 @@ UNKNOWN,denner_ch,Zofingen,1
 UNKNOWN,denner_ch,Zernez,1
 UNKNOWN,denner_ch,Paspels,1
 UNKNOWN,denner_ch,Leuggern,1
-BASEL,dunkin_ch,unknown,2
-SANKTGALLEN,dunkin_ch,Abtwil SG,1
-BADEN,dunkin_ch,unknown,1
-BERN,dunkin_ch,Bern,2
-BIEL,dunkin_ch,unknown,1
+BL,dunkin_ch,unknown,2
+SG,dunkin_ch,Abtwil SG,1
+OW,dunkin_ch,unknown,1
+BE,dunkin_ch,Bern,2
+BE,dunkin_ch,unknown,1
 EMMEN,dunkin_ch,unknown,1
-FRIBOURG,dunkin_ch,unknown,1
-LEGRANDSACONNEX,dunkin_ch,unknown,1
-GENÈVE,dunkin_ch,unknown,1
-ZÜRICH,dunkin_ch,Hinwil,1
-LAUSANNE,dunkin_ch,unknown,1
-SOLOTHURN,dunkin_ch,Olten,1
-SCHAFFHAUSEN,dunkin_ch,unknown,1
-BERN,dunkin_ch,Urtenen-Schönbühl,1
-STGALLEN,dunkin_ch,unknown,1
-AARGAU,dunkin_ch,Spreitenbach,1
-WINTERTHUR,dunkin_ch,unknown,1
-ZÜRICH,dunkin_ch,Zürich,1
-ZÜRICH,dunkin_ch,unknown,2
+FR,dunkin_ch,unknown,1
+LU,dunkin_ch,unknown,1
+GE,dunkin_ch,unknown,1
+ZH,dunkin_ch,Hinwil,1
+GL,dunkin_ch,unknown,1
+SO,dunkin_ch,Olten,1
+SH,dunkin_ch,unknown,1
+BE,dunkin_ch,Urtenen-Schönbühl,1
+SG,dunkin_ch,unknown,1
+AG,dunkin_ch,Spreitenbach,1
+UR,dunkin_ch,unknown,1
+ZH,dunkin_ch,Zürich,1
+ZH,dunkin_ch,unknown,2
 INTERLAKEN,dunkin_ch,unknown,1
 UNKNOWN,ecco,schönenwerd,1
 UNKNOWN,ecco,Mendrisio,1
@@ -1941,49 +1941,49 @@ UNKNOWN,fastned,Lenzburg,1
 UNKNOWN,fastned,Zürich,1
 UNKNOWN,fastned,Landquart,1
 UNKNOWN,fastned,Zizers,1
-VAUD,fedex,Chaux Neuve,1
-SCHWEIZ_1,fielmann_ch,Buchs,1
-SCHWEIZ_2,fielmann_ch,Baden,1
-SCHWEIZ_3,fielmann_ch,Neuchâtel,1
-SCHWEIZ_1,fielmann_ch,Wil,1
-SCHWEIZ_2,fielmann_ch,Burgdorf,1
-SCHWEIZ_2,fielmann_ch,Olten,1
-SCHWEIZ_1,fielmann_ch,Chur,1
-SCHWEIZ_1,fielmann_ch,St. Gallen,1
-SCHWEIZ_2,fielmann_ch,Aarau,1
-SCHWEIZ_1,fielmann_ch,Winterthur,1
-SCHWEIZ_3,fielmann_ch,Lausanne,1
-SCHWEIZ_2,fielmann_ch,Thun,1
-SCHWEIZ_2,fielmann_ch,Schaffhausen,1
-SCHWEIZ_3,fielmann_ch,Genève,1
-SCHWEIZ_1,fielmann_ch,Frauenfeld,1
-SCHWEIZ_3,fielmann_ch,Fribourg,1
-SCHWEIZ_1,fielmann_ch,Wädenswil,1
-SCHWEIZ_3,fielmann_ch,Martigny,1
-SCHWEIZ_3,fielmann_ch,La Chaux de Fonds,1
-SCHWEIZ_3,fielmann_ch,Yverdon-les-Bains,1
-SCHWEIZ_3,fielmann_ch,Bulle,1
-SCHWEIZ_1,fielmann_ch,Uster,1
-SCHWEIZ_1,fielmann_ch,Bellinzona,1
-SCHWEIZ_1,fielmann_ch,Schwyz,1
-SCHWEIZ_3,fielmann_ch,Sion,1
-SCHWEIZ_2,fielmann_ch,Liestal,1
-SCHWEIZ_1,fielmann_ch,Lugano,1
-SCHWEIZ_2,fielmann_ch,Sursee,1
-SCHWEIZ_3,fielmann_ch,Brig-Glis,1
-SCHWEIZ_1,fielmann_ch,Thalwil,1
-SCHWEIZ_2,fielmann_ch,Spreitenbach,1
-SCHWEIZ_1,fielmann_ch,Rapperswil,1
-SCHWEIZ_1,fielmann_ch,Bülach,1
-SCHWEIZ_2,fielmann_ch,Basel,2
-SCHWEIZ_1,fielmann_ch,Zürich,2
-SCHWEIZ_2,fielmann_ch,Solothurn,1
-SCHWEIZ_1,fielmann_ch,Zug,1
-SCHWEIZ_2,fielmann_ch,Bern,1
-SCHWEIZ_2,fielmann_ch,Zofingen,1
-SCHWEIZ_2,fielmann_ch,Luzern,1
-SCHWEIZ_2,fielmann_ch,Biel,1
-SCHWEIZ_2,fielmann_ch,Langenthal,1
+VD,fedex,Chaux Neuve,1
+SZ,fielmann_ch,Buchs,1
+SZ,fielmann_ch,Baden,1
+SZ,fielmann_ch,Neuchâtel,1
+SZ,fielmann_ch,Wil,1
+SZ,fielmann_ch,Burgdorf,1
+SZ,fielmann_ch,Olten,1
+SZ,fielmann_ch,Chur,1
+SZ,fielmann_ch,St. Gallen,1
+SZ,fielmann_ch,Aarau,1
+SZ,fielmann_ch,Winterthur,1
+SZ,fielmann_ch,Lausanne,1
+SZ,fielmann_ch,Thun,1
+SZ,fielmann_ch,Schaffhausen,1
+SZ,fielmann_ch,Genève,1
+SZ,fielmann_ch,Frauenfeld,1
+SZ,fielmann_ch,Fribourg,1
+SZ,fielmann_ch,Wädenswil,1
+SZ,fielmann_ch,Martigny,1
+SZ,fielmann_ch,La Chaux de Fonds,1
+SZ,fielmann_ch,Yverdon-les-Bains,1
+SZ,fielmann_ch,Bulle,1
+SZ,fielmann_ch,Uster,1
+SZ,fielmann_ch,Bellinzona,1
+SZ,fielmann_ch,Schwyz,1
+SZ,fielmann_ch,Sion,1
+SZ,fielmann_ch,Liestal,1
+SZ,fielmann_ch,Lugano,1
+SZ,fielmann_ch,Sursee,1
+SZ,fielmann_ch,Brig-Glis,1
+SZ,fielmann_ch,Thalwil,1
+SZ,fielmann_ch,Spreitenbach,1
+SZ,fielmann_ch,Rapperswil,1
+SZ,fielmann_ch,Bülach,1
+SZ,fielmann_ch,Basel,2
+SZ,fielmann_ch,Zürich,2
+SZ,fielmann_ch,Solothurn,1
+SZ,fielmann_ch,Zug,1
+SZ,fielmann_ch,Bern,1
+SZ,fielmann_ch,Zofingen,1
+SZ,fielmann_ch,Luzern,1
+SZ,fielmann_ch,Biel,1
+SZ,fielmann_ch,Langenthal,1
 UNKNOWN,five_guys_ch,Geneva,2
 UNKNOWN,five_guys_ch,Lausanne,1
 UNKNOWN,five_guys_ch,Landquart,1
@@ -2283,71 +2283,71 @@ UNKNOWN,gant,Zürich,2
 UNKNOWN,gbfs,unknown,9010
 UNKNOWN,geox,LANDQUART OUTLET,1
 UNKNOWN,geox,MENDRISIO OUTLET,1
-ZURICH,google_offices,Bezirk Zuerich,2
+ZH,google_offices,Bezirk Zuerich,2
 UNKNOWN,hardrock,Davos,1
-ZÜRICH,hm,Zürich,8
-GENÈVE,hm,Genève,1
-LUZERN,hm,Ebikon,1
-THURGAU,hm,Frauenfeld,1
-VAUD,hm,Vevey,1
-LUZERN,hm,Luzern,1
+ZH,hm,Zürich,8
+GE,hm,Genève,1
+LU,hm,Ebikon,1
+TG,hm,Frauenfeld,1
+VD,hm,Vevey,1
+LU,hm,Luzern,1
 UNKNOWN,hm,Winterthur,2
-BERN,hm,Bern,2
-VAUD,hm,Montreux,1
-NEUCHÂTEL,hm,Marin,1
+BE,hm,Bern,2
+VD,hm,Montreux,1
+NE,hm,Marin,1
 UNKNOWN,hm,St.Margrethen,1
 UNKNOWN,hm,Conthey,1
-SANKTGALLEN,hm,Mels,1
+SG,hm,Mels,1
 UNKNOWN,hm,Kreuzlingen,1
 UNKNOWN,hm,Brügg,1
 UNKNOWN,hm,Stans,1
 UNKNOWN,hm,Egerkingen,1
-GRISONS,hm,Chur,2
-VALAIS,hm,Sion,1
-BERN,hm,Thun,1
-SANKTGALLEN,hm,Buchs,1
-VALAIS,hm,Martigny,1
-VALAIS,hm,Glis,1
-GRISONS,hm,Davos,1
-VAUD,hm,Lausanne,3
-ZÜRICH,hm,Volketswil,1
-ZÜRICH,hm,Hinwil,1
-ZÜRICH,hm,Bülach,1
-BERN,hm,Langenthal,1
+UR,hm,Chur,2
+VS,hm,Sion,1
+BE,hm,Thun,1
+SG,hm,Buchs,1
+VS,hm,Martigny,1
+VS,hm,Glis,1
+UR,hm,Davos,1
+VD,hm,Lausanne,3
+ZH,hm,Volketswil,1
+ZH,hm,Hinwil,1
+ZH,hm,Bülach,1
+BE,hm,Langenthal,1
 UNKNOWN,hm,Zürich,2
-SCHWYZ,hm,Pfäffikon,1
+SZ,hm,Pfäffikon,1
 UNKNOWN,hm,Genève,3
-SOLOTHURN,hm,Solothurn,1
-BASELSTADT,hm,Basel,3
-VAUD,hm,Nyon,1
-NEUCHÂTEL,hm,Neuchâtel,1
+SO,hm,Solothurn,1
+BS,hm,Basel,3
+VD,hm,Nyon,1
+NE,hm,Neuchâtel,1
 UNKNOWN,hm,Spreitenbach,1
-VALAIS,hm,Sierre,1
-BERN,hm,Schönbühl,1
+VS,hm,Sierre,1
+BE,hm,Schönbühl,1
 ZUG,hm,Zug,1
-VALAIS,hm,Monthey,1
+VS,hm,Monthey,1
 UNKNOWN,hm,Bern,1
-VAUD,hm,Yverdon,1
+VD,hm,Yverdon,1
 UNKNOWN,hm,Luzern,1
-SCHWYZ,hm,Schwyz,1
-VAUD,hm,Crissier,1
+SZ,hm,Schwyz,1
+VD,hm,Crissier,1
 UNKNOWN,hm,Baden,1
-FRIBOURG,hm,Avry,1
+FR,hm,Avry,1
 UNKNOWN,hm,Emmenbrücke,1
-TICINO,hm,Lugano,2
-FRIBOURG,hm,Fribourg,1
+TI,hm,Lugano,2
+FR,hm,Fribourg,1
 UNKNOWN,hm,Chavannes-de-Bogis,1
-TICINO,hm,Tenero,1
-SANKTGALLEN,hm,Rapperswil,1
+TI,hm,Tenero,1
+SG,hm,Rapperswil,1
 UNKNOWN,hm,Oftringen,1
 UNKNOWN,hm,Neuchâtel,1
-AARGAU,hm,Aarau,1
-SCHAFFHAUSEN,hm,Schaffhausen,1
-SANKTGALLEN,hm,St. Gallen,2
+AG,hm,Aarau,1
+SH,hm,Schaffhausen,1
+SG,hm,St. Gallen,2
 UNKNOWN,hm,La Chaux-de-Fonds,1
-SANKTGALLEN,hm,Wil,1
+SG,hm,Wil,1
 URI,hm,Schattdorf,1
-ZURICH,hooters,Bezirk Zuerich,1
+ZH,hooters,Bezirk Zuerich,1
 BS,hugo_boss,Basel,1
 SO,hugo_boss,Schönenwerd,1
 BE,hugo_boss,Bern,1
@@ -2363,153 +2363,153 @@ SG,hugo_boss,St. Gallen,1
 GR,hugo_boss,Landquart,2
 TI,hugo_boss,Ascona,1
 TI,hugo_boss,Mendrisio,1
-GRISONS,ich_tanke_strom,Landquart District,24
-AARGAU,ich_tanke_strom,Bezirk Lenzburg,50
-AARGAU,ich_tanke_strom,Bezirk Aarau,66
-BERN,ich_tanke_strom,Bern-Mittelland District,173
+UR,ich_tanke_strom,Landquart District,24
+AG,ich_tanke_strom,Bezirk Lenzburg,50
+AG,ich_tanke_strom,Bezirk Aarau,66
+BE,ich_tanke_strom,Bern-Mittelland District,173
 URI,ich_tanke_strom,Uri,41
-FRIBOURG,ich_tanke_strom,Broye District,15
-SAINTGALLEN,ich_tanke_strom,Wahlkreis Sarganserland,56
-ZURICH,ich_tanke_strom,Bezirk Pfaeffikon,37
-TICINO,ich_tanke_strom,Bellinzona District,57
-LUCERNE,ich_tanke_strom,Sursee District,83
-VALAIS,ich_tanke_strom,Saint-Maurice District,11
-SAINTGALLEN,ich_tanke_strom,Wahlkreis Wil,83
-ZURICH,ich_tanke_strom,Bezirk Dietikon,67
-ZURICH,ich_tanke_strom,Bezirk Meilen,28
-GRISONS,ich_tanke_strom,Praettigau/Davos District,64
-OBWALDEN,ich_tanke_strom,Obwalden,50
-SCHWYZ,ich_tanke_strom,Bezirk March,20
-THURGAU,ich_tanke_strom,Arbon District,32
-BASELLANDSCHAFT,ich_tanke_strom,Bezirk Sissach,22
-ZURICH,ich_tanke_strom,Bezirk Uster,62
-THURGAU,ich_tanke_strom,Frauenfeld District,37
-SAINTGALLEN,ich_tanke_strom,Wahlkreis See-Gaster,68
-ZURICH,ich_tanke_strom,Bezirk Buelach,92
-AARGAU,ich_tanke_strom,Bezirk Muri,28
-ZURICH,ich_tanke_strom,Bezirk Dielsdorf,48
-SAINTGALLEN,ich_tanke_strom,Wahlkreis St. Gallen,89
-ZURICH,ich_tanke_strom,Bezirk Horgen,59
-THURGAU,ich_tanke_strom,Weinfelden District,30
-ZURICH,ich_tanke_strom,Bezirk Winterthur,97
-SOLOTHURN,ich_tanke_strom,Bezirk Lebern,27
-BERN,ich_tanke_strom,Jura bernois,29
-VAUD,ich_tanke_strom,Morges District,44
-SCHAFFHAUSEN,ich_tanke_strom,Bezirk Reiat,13
-SCHWYZ,ich_tanke_strom,Bezirk Einsiedeln,12
-AARGAU,ich_tanke_strom,Bezirk Bremgarten,66
-AARGAU,ich_tanke_strom,Bezirk Laufenburg,28
-BERN,ich_tanke_strom,Seeland District,53
-GRISONS,ich_tanke_strom,Hinterrhein District,23
-NEUCHATEL,ich_tanke_strom,Boudry District,33
-FRIBOURG,ich_tanke_strom,See District,23
-BERN,ich_tanke_strom,Thun District,115
-BASELLANDSCHAFT,ich_tanke_strom,Bezirk Liestal,31
-VAUD,ich_tanke_strom,Broye-Vully District,22
-AARGAU,ich_tanke_strom,Bezirk Kulm,28
-LUCERNE,ich_tanke_strom,Willisau District,29
-SCHWYZ,ich_tanke_strom,Bezirk Schwyz,74
-SAINTGALLEN,ich_tanke_strom,Wahlkreis Werdenberg,20
-ZURICH,ich_tanke_strom,Bezirk Affoltern,24
-TICINO,ich_tanke_strom,Lugano District,117
-APPENZELLAUSSERRHODEN,ich_tanke_strom,Bezirk Hinterland,29
-NIDWALDEN,ich_tanke_strom,Nidwalden,64
-SOLOTHURN,ich_tanke_strom,Bezirk Wasseramt,29
-AARGAU,ich_tanke_strom,Bezirk Zofingen,71
-FRIBOURG,ich_tanke_strom,Gruyere District,52
-LUCERNE,ich_tanke_strom,Lucerne-Land District,146
-TICINO,ich_tanke_strom,Leventina District,21
-VAUD,ich_tanke_strom,Ouest Lausannois District,60
-GRISONS,ich_tanke_strom,Maloja District,61
-SOLOTHURN,ich_tanke_strom,Bezirk Gaeu,13
-VALAIS,ich_tanke_strom,Leuk District,18
-FRIBOURG,ich_tanke_strom,Sense District,25
-BASELLANDSCHAFT,ich_tanke_strom,Bezirk Arlesheim,134
-GRISONS,ich_tanke_strom,Plessur District,64
-BERN,ich_tanke_strom,Interlaken-Oberhasli District,67
-TICINO,ich_tanke_strom,Locarno District,73
-VALAIS,ich_tanke_strom,Visp District,21
-VALAIS,ich_tanke_strom,Monthey District,29
-THURGAU,ich_tanke_strom,Kreuzlingen District,25
-ZURICH,ich_tanke_strom,Bezirk Zuerich,135
+FR,ich_tanke_strom,Broye District,15
+SG,ich_tanke_strom,Wahlkreis Sarganserland,56
+ZH,ich_tanke_strom,Bezirk Pfaeffikon,37
+TI,ich_tanke_strom,Bellinzona District,57
+LU,ich_tanke_strom,Sursee District,83
+VS,ich_tanke_strom,Saint-Maurice District,11
+SG,ich_tanke_strom,Wahlkreis Wil,83
+ZH,ich_tanke_strom,Bezirk Dietikon,67
+ZH,ich_tanke_strom,Bezirk Meilen,28
+UR,ich_tanke_strom,Praettigau/Davos District,64
+OW,ich_tanke_strom,Obwalden,50
+SZ,ich_tanke_strom,Bezirk March,20
+TG,ich_tanke_strom,Arbon District,32
+BL,ich_tanke_strom,Bezirk Sissach,22
+ZH,ich_tanke_strom,Bezirk Uster,62
+TG,ich_tanke_strom,Frauenfeld District,37
+SG,ich_tanke_strom,Wahlkreis See-Gaster,68
+ZH,ich_tanke_strom,Bezirk Buelach,92
+AG,ich_tanke_strom,Bezirk Muri,28
+ZH,ich_tanke_strom,Bezirk Dielsdorf,48
+SG,ich_tanke_strom,Wahlkreis St. Gallen,89
+ZH,ich_tanke_strom,Bezirk Horgen,59
+TG,ich_tanke_strom,Weinfelden District,30
+ZH,ich_tanke_strom,Bezirk Winterthur,97
+SO,ich_tanke_strom,Bezirk Lebern,27
+BE,ich_tanke_strom,Jura bernois,29
+VD,ich_tanke_strom,Morges District,44
+SH,ich_tanke_strom,Bezirk Reiat,13
+SZ,ich_tanke_strom,Bezirk Einsiedeln,12
+AG,ich_tanke_strom,Bezirk Bremgarten,66
+AG,ich_tanke_strom,Bezirk Laufenburg,28
+BE,ich_tanke_strom,Seeland District,53
+UR,ich_tanke_strom,Hinterrhein District,23
+NE,ich_tanke_strom,Boudry District,33
+FR,ich_tanke_strom,See District,23
+BE,ich_tanke_strom,Thun District,115
+BL,ich_tanke_strom,Bezirk Liestal,31
+VD,ich_tanke_strom,Broye-Vully District,22
+AG,ich_tanke_strom,Bezirk Kulm,28
+LU,ich_tanke_strom,Willisau District,29
+SZ,ich_tanke_strom,Bezirk Schwyz,74
+SG,ich_tanke_strom,Wahlkreis Werdenberg,20
+ZH,ich_tanke_strom,Bezirk Affoltern,24
+TI,ich_tanke_strom,Lugano District,117
+AR,ich_tanke_strom,Bezirk Hinterland,29
+NW,ich_tanke_strom,Nidwalden,64
+SO,ich_tanke_strom,Bezirk Wasseramt,29
+AG,ich_tanke_strom,Bezirk Zofingen,71
+FR,ich_tanke_strom,Gruyere District,52
+LU,ich_tanke_strom,Lucerne-Land District,146
+TI,ich_tanke_strom,Leventina District,21
+VD,ich_tanke_strom,Ouest Lausannois District,60
+UR,ich_tanke_strom,Maloja District,61
+SO,ich_tanke_strom,Bezirk Gaeu,13
+VS,ich_tanke_strom,Leuk District,18
+FR,ich_tanke_strom,Sense District,25
+BL,ich_tanke_strom,Bezirk Arlesheim,134
+UR,ich_tanke_strom,Plessur District,64
+BE,ich_tanke_strom,Interlaken-Oberhasli District,67
+TI,ich_tanke_strom,Locarno District,73
+VS,ich_tanke_strom,Visp District,21
+VS,ich_tanke_strom,Monthey District,29
+TG,ich_tanke_strom,Kreuzlingen District,25
+ZH,ich_tanke_strom,Bezirk Zuerich,135
 ZUG,ich_tanke_strom,Zug,234
-GRISONS,ich_tanke_strom,Surselva District,40
-SCHWYZ,ich_tanke_strom,Bezirk Kuessnacht,6
-SAINTGALLEN,ich_tanke_strom,Wahlkreis Toggenburg,43
-GRISONS,ich_tanke_strom,Imboden District,24
-VAUD,ich_tanke_strom,Nyon District,62
-GENEVA,ich_tanke_strom,Geneva,180
-THURGAU,ich_tanke_strom,Muenchwilen District,25
-ZURICH,ich_tanke_strom,Bezirk Hinwil,53
-SOLOTHURN,ich_tanke_strom,Bezirk Thal,6
-VAUD,ich_tanke_strom,Riviera-Pays-d'Enhaut District,43
-VALAIS,ich_tanke_strom,Martigny District,59
-AARGAU,ich_tanke_strom,Bezirk Baden,102
-SOLOTHURN,ich_tanke_strom,Bezirk Goesgen,6
-LUCERNE,ich_tanke_strom,Lucerne-Stadt District,55
-BASELCITY,ich_tanke_strom,Basel-Stadt,65
-BERN,ich_tanke_strom,Biel/Bienne District,65
-VAUD,ich_tanke_strom,Aigle District,39
-FRIBOURG,ich_tanke_strom,Veveyse District,16
-JURA,ich_tanke_strom,Franches-Montagnes District,9
-FRIBOURG,ich_tanke_strom,Sarine District,46
-JURA,ich_tanke_strom,Porrentruy District,8
-SCHWYZ,ich_tanke_strom,Bezirk Hoefe,27
-NEUCHATEL,ich_tanke_strom,Val-de-Travers District,19
-VAUD,ich_tanke_strom,Gros-de-Vaud District,10
-SOLOTHURN,ich_tanke_strom,Bezirk Solothurn,13
-BERN,ich_tanke_strom,Oberaargau,82
-VALAIS,ich_tanke_strom,Sion District,50
-NEUCHATEL,ich_tanke_strom,Val-de-Ruz District,9
-BERN,ich_tanke_strom,Emmental District,60
-AARGAU,ich_tanke_strom,Bezirk Rheinfelden,22
-NEUCHATEL,ich_tanke_strom,La Chaux-de-Fonds District,16
-AARGAU,ich_tanke_strom,Bezirk Brugg,47
-VALAIS,ich_tanke_strom,Conthey District,40
-VALAIS,ich_tanke_strom,Brig District,32
-ZURICH,ich_tanke_strom,Bezirk Andelfingen,17
-BERN,ich_tanke_strom,Obersimmental-Saanen District,57
-LUCERNE,ich_tanke_strom,Hochdorf District,54
-SOLOTHURN,ich_tanke_strom,Bezirk Olten,35
-FRIBOURG,ich_tanke_strom,Glane District,14
-JURA,ich_tanke_strom,Delemont District,25
-VAUD,ich_tanke_strom,Jura-Nord vaudois District,71
-SCHAFFHAUSEN,ich_tanke_strom,Bezirk Schaffhausen,47
-VALAIS,ich_tanke_strom,Sierre District,60
-BASELLANDSCHAFT,ich_tanke_strom,Bezirk Laufen,13
-NEUCHATEL,ich_tanke_strom,Neuchatel District,41
-SCHAFFHAUSEN,ich_tanke_strom,Bezirk Schleitheim,2
-BASELLANDSCHAFT,ich_tanke_strom,Bezirk Waldenburg,5
-BERN,ich_tanke_strom,Frutigen-Niedersimmental District,24
-VAUD,ich_tanke_strom,Lavaux-Oron District,39
-VAUD,ich_tanke_strom,Lausanne District,67
-SCHAFFHAUSEN,ich_tanke_strom,Bezirk Oberklettgau,2
-SOLOTHURN,ich_tanke_strom,Bezirk Dorneck,6
-SOLOTHURN,ich_tanke_strom,Bezirk Bucheggberg,2
-GRISONS,ich_tanke_strom,Inn District,23
-TICINO,ich_tanke_strom,Mendrisio District,56
-APPENZELLAUSSERRHODEN,ich_tanke_strom,Bezirk Vorderland,10
-SAINTGALLEN,ich_tanke_strom,Wahlkreis Rorschach,51
-SAINTGALLEN,ich_tanke_strom,Wahlkreis Rheintal,42
-APPENZELLINNERRHODEN,ich_tanke_strom,Appenzell Inner Rhodes,23
-GLARUS,ich_tanke_strom,Glarus,60
-GRISONS,ich_tanke_strom,Albula District,8
-GRISONS,ich_tanke_strom,Moesa District,2
-NEUCHATEL,ich_tanke_strom,Le Locle District,12
-VALAIS,ich_tanke_strom,Herens District,32
-TICINO,ich_tanke_strom,Riviera District,8
-LUCERNE,ich_tanke_strom,Entlebuch District,13
-SCHWYZ,ich_tanke_strom,Bezirk Gersau,1
-VALAIS,ich_tanke_strom,Entremont District,13
-AARGAU,ich_tanke_strom,Bezirk Zurzach,9
-APPENZELLAUSSERRHODEN,ich_tanke_strom,Bezirk Mittelland,18
-TICINO,ich_tanke_strom,Blenio District,3
-TICINO,ich_tanke_strom,Vallemaggia District,1
-VALAIS,ich_tanke_strom,Goms District,16
-GRISONS,ich_tanke_strom,Bernina District,10
-SCHAFFHAUSEN,ich_tanke_strom,Bezirk Stein,1
-SOLOTHURN,ich_tanke_strom,Bezirk Thierstein,4
-VALAIS,ich_tanke_strom,Raron District,1
+UR,ich_tanke_strom,Surselva District,40
+SZ,ich_tanke_strom,Bezirk Kuessnacht,6
+SG,ich_tanke_strom,Wahlkreis Toggenburg,43
+UR,ich_tanke_strom,Imboden District,24
+VD,ich_tanke_strom,Nyon District,62
+GE,ich_tanke_strom,Geneva,180
+TG,ich_tanke_strom,Muenchwilen District,25
+ZH,ich_tanke_strom,Bezirk Hinwil,53
+SO,ich_tanke_strom,Bezirk Thal,6
+VD,ich_tanke_strom,Riviera-Pays-d'Enhaut District,43
+VS,ich_tanke_strom,Martigny District,59
+AG,ich_tanke_strom,Bezirk Baden,102
+SO,ich_tanke_strom,Bezirk Goesgen,6
+LU,ich_tanke_strom,Lucerne-Stadt District,55
+BS,ich_tanke_strom,Basel-Stadt,65
+BE,ich_tanke_strom,Biel/Bienne District,65
+VD,ich_tanke_strom,Aigle District,39
+FR,ich_tanke_strom,Veveyse District,16
+JU,ich_tanke_strom,Franches-Montagnes District,9
+FR,ich_tanke_strom,Sarine District,46
+JU,ich_tanke_strom,Porrentruy District,8
+SZ,ich_tanke_strom,Bezirk Hoefe,27
+NE,ich_tanke_strom,Val-de-Travers District,19
+VD,ich_tanke_strom,Gros-de-Vaud District,10
+SO,ich_tanke_strom,Bezirk Solothurn,13
+BE,ich_tanke_strom,Oberaargau,82
+VS,ich_tanke_strom,Sion District,50
+NE,ich_tanke_strom,Val-de-Ruz District,9
+BE,ich_tanke_strom,Emmental District,60
+AG,ich_tanke_strom,Bezirk Rheinfelden,22
+NE,ich_tanke_strom,La Chaux-de-Fonds District,16
+AG,ich_tanke_strom,Bezirk Brugg,47
+VS,ich_tanke_strom,Conthey District,40
+VS,ich_tanke_strom,Brig District,32
+ZH,ich_tanke_strom,Bezirk Andelfingen,17
+BE,ich_tanke_strom,Obersimmental-Saanen District,57
+LU,ich_tanke_strom,Hochdorf District,54
+SO,ich_tanke_strom,Bezirk Olten,35
+FR,ich_tanke_strom,Glane District,14
+JU,ich_tanke_strom,Delemont District,25
+VD,ich_tanke_strom,Jura-Nord vaudois District,71
+SH,ich_tanke_strom,Bezirk Schaffhausen,47
+VS,ich_tanke_strom,Sierre District,60
+BL,ich_tanke_strom,Bezirk Laufen,13
+NE,ich_tanke_strom,Neuchatel District,41
+SH,ich_tanke_strom,Bezirk Schleitheim,2
+BL,ich_tanke_strom,Bezirk Waldenburg,5
+BE,ich_tanke_strom,Frutigen-Niedersimmental District,24
+VD,ich_tanke_strom,Lavaux-Oron District,39
+VD,ich_tanke_strom,Lausanne District,67
+SH,ich_tanke_strom,Bezirk Oberklettgau,2
+SO,ich_tanke_strom,Bezirk Dorneck,6
+SO,ich_tanke_strom,Bezirk Bucheggberg,2
+UR,ich_tanke_strom,Inn District,23
+TI,ich_tanke_strom,Mendrisio District,56
+AR,ich_tanke_strom,Bezirk Vorderland,10
+SG,ich_tanke_strom,Wahlkreis Rorschach,51
+SG,ich_tanke_strom,Wahlkreis Rheintal,42
+AI,ich_tanke_strom,Appenzell Inner Rhodes,23
+GL,ich_tanke_strom,Glarus,60
+UR,ich_tanke_strom,Albula District,8
+UR,ich_tanke_strom,Moesa District,2
+NE,ich_tanke_strom,Le Locle District,12
+VS,ich_tanke_strom,Herens District,32
+TI,ich_tanke_strom,Riviera District,8
+LU,ich_tanke_strom,Entlebuch District,13
+SZ,ich_tanke_strom,Bezirk Gersau,1
+VS,ich_tanke_strom,Entremont District,13
+AG,ich_tanke_strom,Bezirk Zurzach,9
+AR,ich_tanke_strom,Bezirk Mittelland,18
+TI,ich_tanke_strom,Blenio District,3
+TI,ich_tanke_strom,Vallemaggia District,1
+VS,ich_tanke_strom,Goms District,16
+UR,ich_tanke_strom,Bernina District,10
+SH,ich_tanke_strom,Bezirk Stein,1
+SO,ich_tanke_strom,Bezirk Thierstein,4
+VS,ich_tanke_strom,Raron District,1
 UNKNOWN,ikea,Aubonne,1
 UNKNOWN,ikea,Dietlikon,1
 UNKNOWN,ikea,Grancia,1
@@ -2519,18 +2519,18 @@ UNKNOWN,ikea,Rothenburg,1
 UNKNOWN,ikea,Spreitenbach,1
 UNKNOWN,ikea,St. Gallen,1
 UNKNOWN,ikea,Vernier,1
-GENEVA,ikks,GENEVE,1
+GE,ikks,GENEVE,1
 ,indigo,Lausanne,3
-LUCERNE,ionity,Sursee District,1
+LU,ionity,Sursee District,1
 URI,ionity,Uri,2
-VALAIS,ionity,Saint-Maurice District,1
-ZURICH,ionity,Bezirk Pfaeffikon,1
-SAINTGALLEN,ionity,Wahlkreis St. Gallen,1
-TICINO,ionity,Bellinzona District,2
-GRISONS,ionity,Maloja District,1
-BERN,ionity,Bern-Mittelland District,1
-SAINTGALLEN,ionity,Wahlkreis Sarganserland,1
-FRIBOURG,ionity,Broye District,1
+VS,ionity,Saint-Maurice District,1
+ZH,ionity,Bezirk Pfaeffikon,1
+SG,ionity,Wahlkreis St. Gallen,1
+TI,ionity,Bellinzona District,2
+UR,ionity,Maloja District,1
+BE,ionity,Bern-Mittelland District,1
+SG,ionity,Wahlkreis Sarganserland,1
+FR,ionity,Broye District,1
 UNKNOWN,jack_and_jones,St. Gallen,2
 UNKNOWN,jack_and_jones,Luzern,1
 UNKNOWN,jack_and_jones,Bern,2
@@ -2557,8 +2557,8 @@ UNKNOWN,jack_and_jones,Mendrisio,1
 UNKNOWN,jack_and_jones,Monthey,1
 UNKNOWN,jack_and_jones,Marin-Epagnier,1
 UNKNOWN,jack_and_jones,Schonenwerd,1
-SWITZERLAND,jll,Zurich,1
-SWITZERLAND,jll,Geneva,1
+BL,jll,Zurich,1
+BL,jll,Geneva,1
 UNKNOWN,jysk,Stans,1
 UNKNOWN,jysk,Schlieren,1
 UNKNOWN,jysk,Collombey,1
@@ -3178,13 +3178,13 @@ UNKNOWN,longchamp,MORGES,1
 UNKNOWN,longchamp,VEVEY,1
 UNKNOWN,longchamp,MONTREUX,2
 UNKNOWN,longchamp,MONTHEY,1
-GENF,lovisa,Geneve,2
-WAADT,lovisa,Lausanne,3
-ZÜRICH,lovisa,Zürich,1
-BERN,lovisa,Bern,1
-LUZERN,lovisa,Luzern,1
+GE,lovisa,Geneve,2
+BS,lovisa,Lausanne,3
+ZH,lovisa,Zürich,1
+BE,lovisa,Bern,1
+LU,lovisa,Luzern,1
 CH,lovisa,Berne,1
-GRANCIA,lovisa,Grancia,1
+GR,lovisa,Grancia,1
 EMMENBRÜCKE,lovisa,Emmenbrücke,1
 UNKNOWN,madame_frigo_ch,unknown,137
 UNKNOWN,man_truck_and_bus,Egerkingen,1
@@ -3299,116 +3299,116 @@ UNKNOWN,medbase_ch,Zürich,6
 UNKNOWN,medbase_ch,Zürich Oerlikon,1
 UNKNOWN,medbase_ch,Zürich Wiedikon,1
 UNKNOWN,medbase_ch,Zweisimmen,1
-BERN,mercedes_benz,Langenthal,2
-ZÜRICH,mercedes_benz,Au - Wädenswil,1
-STGALLEN,mercedes_benz,Wil SG,2
-WALLIS,mercedes_benz,Sion,2
-AARGAU,mercedes_benz,Brunegg,1
-STGALLEN,mercedes_benz,Jona,1
-ZÜRICH,mercedes_benz,Rümlang,1
-AARGAU,mercedes_benz,Windisch,2
-ZÜRICH,mercedes_benz,Zollikon,1
-WALLIS,mercedes_benz,Martigny,2
+BE,mercedes_benz,Langenthal,2
+ZH,mercedes_benz,Au - Wädenswil,1
+SG,mercedes_benz,Wil SG,2
+VS,mercedes_benz,Sion,2
+AG,mercedes_benz,Brunegg,1
+SG,mercedes_benz,Jona,1
+ZH,mercedes_benz,Rümlang,1
+AG,mercedes_benz,Windisch,2
+ZH,mercedes_benz,Zollikon,1
+VS,mercedes_benz,Martigny,2
 ZUG,mercedes_benz,Zug,1
-BASELLAND,mercedes_benz,Pratteln,2
-GENÈVE,mercedes_benz,Petit-Lancy,1
-VAUD,mercedes_benz,Noville,1
-LUZERN,mercedes_benz,Ennetbürgen,1
-LUZERN,mercedes_benz,Kriens,1
-VAUD,mercedes_benz,Lausanne,1
-GRAUBÜNDEN,mercedes_benz,Samedan,1
-JURA,mercedes_benz,Delémont,1
-WALLIS,mercedes_benz,Sierre,2
-STGALLEN,mercedes_benz,St. Gallen,2
-BERN,mercedes_benz,Bern,2
-NEUENBURG,mercedes_benz,La Chaux-de-Fonds,2
-NEUENBURG,mercedes_benz,Travers,2
+BL,mercedes_benz,Pratteln,2
+GE,mercedes_benz,Petit-Lancy,1
+VD,mercedes_benz,Noville,1
+LU,mercedes_benz,Ennetbürgen,1
+LU,mercedes_benz,Kriens,1
+VD,mercedes_benz,Lausanne,1
+GR,mercedes_benz,Samedan,1
+JU,mercedes_benz,Delémont,1
+VS,mercedes_benz,Sierre,2
+SG,mercedes_benz,St. Gallen,2
+BE,mercedes_benz,Bern,2
+UR,mercedes_benz,La Chaux-de-Fonds,2
+UR,mercedes_benz,Travers,2
 URI,mercedes_benz,Schattdorf,1
-TICINO,mercedes_benz,Mendrisio,1
-WALLIS,mercedes_benz,Fiesch,1
-GENÈVE,mercedes_benz,Cointrin,1
-ZÜRICH,mercedes_benz,Schlieren,2
-AARGAU,mercedes_benz,Muri AG,1
-STGALLEN,mercedes_benz,Schmerikon,1
-ZÜRICH,mercedes_benz,Oberohringen,1
-LUZERN,mercedes_benz,Triengen,1
-GRAUBÜNDEN,mercedes_benz,Davos Wolfgang,1
-BASELSTADT,mercedes_benz,Basel,1
-ZÜRICH,mercedes_benz,Zürich,2
-VAUD,mercedes_benz,Payerne,1
-ZÜRICH,mercedes_benz,Dietlikon,1
-AARGAU,mercedes_benz,Leuggern,1
-TICINO,mercedes_benz,Pazzallo,1
-WALLIS,mercedes_benz,Visp,2
-AARGAU,mercedes_benz,Wettingen,2
-VAUD,mercedes_benz,Renens VD,1
-BERN,mercedes_benz,Oberburg,1
-AARGAU,mercedes_benz,Seon,1
-BERN,mercedes_benz,Wilderswil,1
-FREIBURG,mercedes_benz,Granges-Paccot,2
-LIECHTENSTEIN,mercedes_benz,Schaan,2
-WALLIS,mercedes_benz,Conthey,1
-BERN,mercedes_benz,Lyssach,1
-WALLIS,mercedes_benz,Monthey,1
-SOLOTHURN,mercedes_benz,Neuendorf,1
-TICINO,mercedes_benz,Giubiasco,1
-VAUD,mercedes_benz,Echandens,1
-GLARUS,mercedes_benz,Glarus,1
-AARGAU,mercedes_benz,Aarau Rohr,1
-GENEVE,mercedes_benz,Meyrin,1
-AARGAU,mercedes_benz,Unterentfelden,1
-GENÈVE,mercedes_benz,Carouge GE,1
-AARGAU,mercedes_benz,Villmergen,1
-JURA,mercedes_benz,Develier,1
-BERN,mercedes_benz,Bern 22,1
-ZÜRICH,mercedes_benz,Neftenbach,1
-BERN,mercedes_benz,Aegerten,1
-BERN,mercedes_benz,Uetendorf,1
-LUZERN,mercedes_benz,Luzern,2
-SCHWYZ,mercedes_benz,Seewen SZ,1
-STGALLEN,mercedes_benz,Nesslau,1
-VAUD,mercedes_benz,Yverdon-les-Bains,2
-ZÜRICH,mercedes_benz,Wetzikon ZH,2
-TICINO,mercedes_benz,Riazzino,1
-ZÜRICH,mercedes_benz,Dällikon,1
+TI,mercedes_benz,Mendrisio,1
+VS,mercedes_benz,Fiesch,1
+GE,mercedes_benz,Cointrin,1
+ZH,mercedes_benz,Schlieren,2
+AG,mercedes_benz,Muri AG,1
+SG,mercedes_benz,Schmerikon,1
+ZH,mercedes_benz,Oberohringen,1
+LU,mercedes_benz,Triengen,1
+GR,mercedes_benz,Davos Wolfgang,1
+BS,mercedes_benz,Basel,1
+ZH,mercedes_benz,Zürich,2
+VD,mercedes_benz,Payerne,1
+ZH,mercedes_benz,Dietlikon,1
+AG,mercedes_benz,Leuggern,1
+TI,mercedes_benz,Pazzallo,1
+VS,mercedes_benz,Visp,2
+AG,mercedes_benz,Wettingen,2
+VD,mercedes_benz,Renens VD,1
+BE,mercedes_benz,Oberburg,1
+AG,mercedes_benz,Seon,1
+BE,mercedes_benz,Wilderswil,1
+FR,mercedes_benz,Granges-Paccot,2
+NE,mercedes_benz,Schaan,2
+VS,mercedes_benz,Conthey,1
+BE,mercedes_benz,Lyssach,1
+VS,mercedes_benz,Monthey,1
+SO,mercedes_benz,Neuendorf,1
+TI,mercedes_benz,Giubiasco,1
+VD,mercedes_benz,Echandens,1
+GL,mercedes_benz,Glarus,1
+AG,mercedes_benz,Aarau Rohr,1
+GE,mercedes_benz,Meyrin,1
+AG,mercedes_benz,Unterentfelden,1
+GE,mercedes_benz,Carouge GE,1
+AG,mercedes_benz,Villmergen,1
+JU,mercedes_benz,Develier,1
+BE,mercedes_benz,Bern 22,1
+ZH,mercedes_benz,Neftenbach,1
+BE,mercedes_benz,Aegerten,1
+BE,mercedes_benz,Uetendorf,1
+LU,mercedes_benz,Luzern,2
+SZ,mercedes_benz,Seewen SZ,1
+SG,mercedes_benz,Nesslau,1
+VD,mercedes_benz,Yverdon-les-Bains,2
+ZH,mercedes_benz,Wetzikon ZH,2
+TI,mercedes_benz,Riazzino,1
+ZH,mercedes_benz,Dällikon,1
 ZUG,mercedes_benz,Steinhausen,1
-GRAUBÜNDEN,mercedes_benz,Pontresina,1
-GENEVE,mercedes_benz,Genève,1
-THURGAU,mercedes_benz,Kreuzlingen,1
-GRAUBÜNDEN,mercedes_benz,Chur,1
-AARGAU,mercedes_benz,Frick,1
-VAUD,mercedes_benz,La Tour-de-Peilz,1
-STGALLEN,mercedes_benz,Heerbrugg,1
-SCHWYZ,mercedes_benz,Ibach,1
-BERN,mercedes_benz,Feutersoey,1
-VAUD,mercedes_benz,Nyon,1
-VAUD,mercedes_benz,Morges,1
-ZÜRICH,mercedes_benz,Stäfa,1
-BERN,mercedes_benz,Thun,1
-BASELLAND,mercedes_benz,Oberwil BL,1
-APPENZELLINNERRHODEN,mercedes_benz,Appenzell,1
-LUZERN,mercedes_benz,Sursee,1
-SOLOTHURN,mercedes_benz,Bellach,1
-AARGAU,mercedes_benz,Aarburg,1
-BERN,mercedes_benz,Biel/Bienne 6,1
-GRAUBÜNDEN,mercedes_benz,Maienfeld,1
-NEUENBURG,mercedes_benz,Cortaillod,1
-VAUD,mercedes_benz,Aigle,1
-FREIBURG,mercedes_benz,Bulle,1
-ZÜRICH,mercedes_benz,Winterthur,1
-GENEVE,mercedes_benz,Chêne-Bougeries,1
-ZÜRICH,mercedes_benz,Volketswil,1
-SCHAFFHAUSEN,mercedes_benz,Schaffhausen,1
-SCHWYZ,mercedes_benz,Altendorf,1
-SCHWYZ,mercedes_benz,Küssnacht/Immensee,1
-BERN,mercedes_benz,Gümmenen,1
-THURGAU,mercedes_benz,Frauenfeld,1
-THURGAU,mercedes_benz,Amriswil,1
-ZÜRICH,mercedes_benz,Kloten,1
-TICINO,mercedes_benz,Vezia,1
-ZÜRICH,mercedes_benz,Adliswil,1
-NIDWALDEN,mercedes_benz,Stans,1
-ZURICH,meta,Bezirk Zuerich,1
+GR,mercedes_benz,Pontresina,1
+GE,mercedes_benz,Genève,1
+TG,mercedes_benz,Kreuzlingen,1
+GR,mercedes_benz,Chur,1
+AG,mercedes_benz,Frick,1
+VD,mercedes_benz,La Tour-de-Peilz,1
+SG,mercedes_benz,Heerbrugg,1
+SZ,mercedes_benz,Ibach,1
+BE,mercedes_benz,Feutersoey,1
+VD,mercedes_benz,Nyon,1
+VD,mercedes_benz,Morges,1
+ZH,mercedes_benz,Stäfa,1
+BE,mercedes_benz,Thun,1
+BL,mercedes_benz,Oberwil BL,1
+AI,mercedes_benz,Appenzell,1
+LU,mercedes_benz,Sursee,1
+SO,mercedes_benz,Bellach,1
+AG,mercedes_benz,Aarburg,1
+BE,mercedes_benz,Biel/Bienne 6,1
+GR,mercedes_benz,Maienfeld,1
+UR,mercedes_benz,Cortaillod,1
+VD,mercedes_benz,Aigle,1
+FR,mercedes_benz,Bulle,1
+ZH,mercedes_benz,Winterthur,1
+GE,mercedes_benz,Chêne-Bougeries,1
+ZH,mercedes_benz,Volketswil,1
+SH,mercedes_benz,Schaffhausen,1
+SZ,mercedes_benz,Altendorf,1
+SZ,mercedes_benz,Küssnacht/Immensee,1
+BE,mercedes_benz,Gümmenen,1
+TG,mercedes_benz,Frauenfeld,1
+TG,mercedes_benz,Amriswil,1
+ZH,mercedes_benz,Kloten,1
+TI,mercedes_benz,Vezia,1
+ZH,mercedes_benz,Adliswil,1
+NW,mercedes_benz,Stans,1
+ZH,meta,Bezirk Zuerich,1
 TI,michaelkors,Mendrisio,2
 GE,michaelkors,Geneva,2
 UNKNOWN,michaelkors,Landquart,1
@@ -4263,113 +4263,113 @@ UNKNOWN,newyorker,Winterthur,1
 UNKNOWN,newyorker,Aarau,1
 UNKNOWN,newyorker,Volketswil,1
 UNKNOWN,newyorker,Bachenbülach,1
-VAUD,nike,Aubonne,1
-GRAUBUNDEN,nike,Landquart,1
-BASELSTADT,nike,Basel,1
+VD,nike,Aubonne,1
+GR,nike,Landquart,1
+BS,nike,Basel,1
 AIROLO,nissan_europe,Airolo,1
 EMMEN,nissan_europe,Emmen,1
-KÄGISWILSARNEN,nissan_europe,Kägiswil/Sarnen,1
-BAAR,nissan_europe,Baar,2
-TOFFEN,nissan_europe,Toffen,1
+LU,nissan_europe,Kägiswil/Sarnen,1
+AG,nissan_europe,Baar,2
+BE,nissan_europe,Toffen,1
 FRENKENDORF,nissan_europe,Frenkendorf,1
-LACHEN,nissan_europe,Lachen,1
-VERNIER,nissan_europe,Vernier,1
-BASEL,nissan_europe,Basel,1
+LU,nissan_europe,Lachen,1
+BE,nissan_europe,Vernier,1
+BL,nissan_europe,Basel,1
 LYSS,nissan_europe,Lyss,1
-CAROUGE,nissan_europe,Carouge,1
-RICHENTHAL,nissan_europe,Richenthal,1
+ZG,nissan_europe,Carouge,1
+ZH,nissan_europe,Richenthal,1
 RÖTHENBACH,nissan_europe,Röthenbach,1
-KIRCHBERG,nissan_europe,Kirchberg,1
-OBERARTH,nissan_europe,Oberarth,1
-KONOLFINGEN,nissan_europe,Konolfingen,1
-ZOFINGEN,nissan_europe,Zofingen,1
-NEUENHOF,nissan_europe,Neuenhof,1
-LANGENTHAL,nissan_europe,Langenthal,1
-RICKENBACH,nissan_europe,Rickenbach,1
-UHWIESEN,nissan_europe,Uhwiesen,1
-DOMDIDIER,nissan_europe,Domdidier,1
-MÖHLIN,nissan_europe,Möhlin,1
-BEGNINS,nissan_europe,Begnins,1
+BE,nissan_europe,Kirchberg,1
+BE,nissan_europe,Oberarth,1
+GE,nissan_europe,Konolfingen,1
+BE,nissan_europe,Zofingen,1
+NE,nissan_europe,Neuenhof,1
+GE,nissan_europe,Langenthal,1
+UR,nissan_europe,Rickenbach,1
+SH,nissan_europe,Uhwiesen,1
+BE,nissan_europe,Domdidier,1
+AI,nissan_europe,Möhlin,1
+BE,nissan_europe,Begnins,1
 CORTAILLOD,nissan_europe,Cortaillod,1
-GENESTRERIOMENDRISIO,nissan_europe,Genestrerio-Mendrisio,1
-BELLACH,nissan_europe,Bellach,1
-THIERACHERN,nissan_europe,Thierachern,1
-AARAU,nissan_europe,Aarau,1
-EICHBERG,nissan_europe,Eichberg,1
-GEBENSTORF,nissan_europe,Gebenstorf,1
-USTER,nissan_europe,Uster,1
-UNTERBACH,nissan_europe,Unterbach,1
-MAGLIASO,nissan_europe,Magliaso,1
+GE,nissan_europe,Genestrerio-Mendrisio,1
+BL,nissan_europe,Bellach,1
+BE,nissan_europe,Thierachern,1
+AG,nissan_europe,Aarau,1
+BE,nissan_europe,Eichberg,1
+BE,nissan_europe,Gebenstorf,1
+AR,nissan_europe,Uster,1
+ZH,nissan_europe,Unterbach,1
+GL,nissan_europe,Magliaso,1
 UETIKONAMSEE,nissan_europe,Uetikon am See,1
-HERISAU,nissan_europe,Herisau,1
-OBFELDEN,nissan_europe,Obfelden,1
-HUNZENSCHWIL,nissan_europe,Hunzenschwil,1
-SURSEE,nissan_europe,Sursee,1
-LACHAUXDEFONDS,nissan_europe,La Chaux-de-Fonds,1
-NIEDERBIPP,nissan_europe,Niederbipp,1
-NIDAU,nissan_europe,Nidau,1
-SCHWYZ,nissan_europe,Schwyz,1
-MOUTIER,nissan_europe,Moutier,1
+UR,nissan_europe,Herisau,1
+OW,nissan_europe,Obfelden,1
+SZ,nissan_europe,Hunzenschwil,1
+UR,nissan_europe,Sursee,1
+VD,nissan_europe,La Chaux-de-Fonds,1
+UR,nissan_europe,Niederbipp,1
+NW,nissan_europe,Nidau,1
+SZ,nissan_europe,Schwyz,1
+UR,nissan_europe,Moutier,1
 ARLESHEIM,nissan_europe,Arlesheim,1
-BERNECK,nissan_europe,Berneck,1
-STECKBORN,nissan_europe,Steckborn,1
-OBERBÜREN,nissan_europe,Oberbüren,1
-SCHMITTEN,nissan_europe,Schmitten,1
-NYON,nissan_europe,Nyon,1
-PAYERNE,nissan_europe,Payerne,1
-ECUBLENS,nissan_europe,Ecublens,1
-WANGEN,nissan_europe,Wangen,1
-ULMIZ,nissan_europe,Ulmiz,1
-WABERN,nissan_europe,Wabern,1
-STGALLEN,nissan_europe,St. Gallen,1
-DIETIKON,nissan_europe,Dietikon,1
-MATRAN,nissan_europe,Matran,1
-CHUR,nissan_europe,Chur,1
-KRIENS,nissan_europe,Kriens,1
-WINTERTHUR,nissan_europe,Winterthur,2
-SION,nissan_europe,Sion,1
-LUZERNLITTAU,nissan_europe,Luzern-Littau,1
+BE,nissan_europe,Berneck,1
+BE,nissan_europe,Steckborn,1
+BE,nissan_europe,Oberbüren,1
+BE,nissan_europe,Schmitten,1
+TI,nissan_europe,Nyon,1
+BE,nissan_europe,Payerne,1
+BE,nissan_europe,Ecublens,1
+NW,nissan_europe,Wangen,1
+UR,nissan_europe,Ulmiz,1
+BE,nissan_europe,Wabern,1
+SG,nissan_europe,St. Gallen,1
+AR,nissan_europe,Dietikon,1
+AG,nissan_europe,Matran,1
+SO,nissan_europe,Chur,1
+UR,nissan_europe,Kriens,1
+UR,nissan_europe,Winterthur,2
+TI,nissan_europe,Sion,1
+BE,nissan_europe,Luzern-Littau,1
 CADENAZZO,nissan_europe,Cadenazzo,1
-ENNENDA,nissan_europe,Ennenda,1
+GE,nissan_europe,Ennenda,1
 GLATTPARKOPFIKON,nissan_europe,Glattpark (Opfikon),1
-WALTENSCHWIL,nissan_europe,Waltenschwil,1
-FRIBOURG,nissan_europe,Fribourg,1
-WALLISELLEN,nissan_europe,Wallisellen,1
-ITTIGEN,nissan_europe,Ittigen,1
-MÜNCHWILEN,nissan_europe,Münchwilen,1
-MUOLEN,nissan_europe,Muolen,1
-WEINFELDEN,nissan_europe,Weinfelden,1
-RIVERA,nissan_europe,Rivera,1
-LUGANOPREGASSONA,nissan_europe,Lugano-Pregassona,1
-HIRSCHTHAL,nissan_europe,Hirschthal,1
-BÄCH,nissan_europe,Bäch,1
-MEYRIN1,nissan_europe,Meyrin 1,1
+SZ,nissan_europe,Waltenschwil,1
+FR,nissan_europe,Fribourg,1
+VS,nissan_europe,Wallisellen,1
+BE,nissan_europe,Ittigen,1
+NW,nissan_europe,Münchwilen,1
+OW,nissan_europe,Muolen,1
+OW,nissan_europe,Weinfelden,1
+UR,nissan_europe,Rivera,1
+ZG,nissan_europe,Lugano-Pregassona,1
+ZH,nissan_europe,Hirschthal,1
+NE,nissan_europe,Bäch,1
+UR,nissan_europe,Meyrin 1,1
 CASTIONE,nissan_europe,Castione,1
-BIASCA,nissan_europe,Biasca,1
-ASCONA,nissan_europe,Ascona,1
+BL,nissan_europe,Biasca,1
+SH,nissan_europe,Ascona,1
 ALPNACHDORF,nissan_europe,Alpnach Dorf,1
-NIEDERGLATT,nissan_europe,Niederglatt,1
+GL,nissan_europe,Niederglatt,1
 KIPPEL,nissan_europe,Kippel,1
-ZÜRICH,nissan_europe,Zürich,1
-ZWINGEN,nissan_europe,Zwingen,1
-LEMONTSURLAUSANNE,nissan_europe,Le Mont-sur-Lausanne,1
-NEUENKIRCH,nissan_europe,Neuenkirch,1
+ZH,nissan_europe,Zürich,1
+BE,nissan_europe,Zwingen,1
+JU,nissan_europe,Le Mont-sur-Lausanne,1
+ZH,nissan_europe,Neuenkirch,1
 SCHIERS,nissan_europe,Schiers,1
-LAUSANNE,nissan_europe,Lausanne,1
-WÄDENSWIL,nissan_europe,Wädenswil,1
-MARTIGNY,nissan_europe,Martigny,1
+GL,nissan_europe,Lausanne,1
+OW,nissan_europe,Wädenswil,1
+UR,nissan_europe,Martigny,1
 SULZ,nissan_europe,Sulz,1
 ATTISWIL,nissan_europe,Attiswil,1
-AESCH,nissan_europe,Aesch,1
+SZ,nissan_europe,Aesch,1
 LAAX,nissan_europe,Laax,1
-LEBRASSUS,nissan_europe,Le Brassus,1
-LANGNAUIE,nissan_europe,Langnau i.E.,1
-WALKRINGEN,nissan_europe,Walkringen,1
-FLÜHLI,nissan_europe,Flühli,1
-ROHRBACHGRABEN,nissan_europe,Rohrbachgraben,1
+GL,nissan_europe,Le Brassus,1
+AG,nissan_europe,Langnau i.E.,1
+GE,nissan_europe,Walkringen,1
+AI,nissan_europe,Flühli,1
+BE,nissan_europe,Rohrbachgraben,1
 ALTDORF,nissan_europe,Altdorf,1
-FRAUENFELD,nissan_europe,Frauenfeld,1
-SCHÖTZ,nissan_europe,Schötz,1
+GR,nissan_europe,Frauenfeld,1
+SZ,nissan_europe,Schötz,1
 UNKNOWN,obi_eu,Renens,1
 UNKNOWN,obi_eu,Oftringen,1
 UNKNOWN,obi_eu,Winterthur,1
@@ -4595,11 +4595,11 @@ UNKNOWN,renault,GOLDAU,1
 UNKNOWN,renault,IBACH,2
 UNKNOWN,renault,SARNEN,2
 UNKNOWN,renault,WALCHWIL,1
-BERN,ricoh_europe,Schönbühl (Bern),1
-VAUD,ricoh_europe,Etoy,1
-SOLOTHURN,ricoh_europe,Härkingen,1
-ZÜRICH,ricoh_europe,Wallisellen,1
-STGALLEN,ricoh_europe,St. Gallen,1
+BE,ricoh_europe,Schönbühl (Bern),1
+VD,ricoh_europe,Etoy,1
+SO,ricoh_europe,Härkingen,1
+ZH,ricoh_europe,Wallisellen,1
+SG,ricoh_europe,St. Gallen,1
 UNKNOWN,rotpunkt_apotheken_ch,Zürich,24
 UNKNOWN,rotpunkt_apotheken_ch,Kloten,2
 UNKNOWN,rotpunkt_apotheken_ch,Basel,8
@@ -4695,229 +4695,229 @@ UNKNOWN,scania,St. Gallen-Winkeln,1
 UNKNOWN,scania,Uetendorf,1
 UNKNOWN,scania,Urtenen-Schönbühl,1
 UNKNOWN,scania,Vernier,1
-GRAUBÜNDEN,shell,STAMPA,1
-GRAUBÜNDEN,shell,ST. MORITZ,1
-GRAUBÜNDEN,shell,SAMEDAN,1
-GRAUBÜNDEN,shell,SUFERS,1
-GRAUBÜNDEN,shell,THUSIS,1
-GRAUBÜNDEN,shell,CAMPOCOLOGNO,1
-TICINO,shell,BELLINZONA,1
-TICINO,shell,MONTE CARASSO,1
-TICINO,shell,SANT ANTONINO,1
-TICINO,shell,BIRONICO,1
-GRAUBÜNDEN,shell,ILANZ,1
-GRAUBÜNDEN,shell,CHUR,1
-GRAUBÜNDEN,shell,DAVOS WOLFGANG,1
-TICINO,shell,MINUSIO,1
-GRAUBÜNDEN,shell,TRUN,1
-TICINO,shell,PAZZALLO,1
-TICINO,shell,ASCONA,1
-GRAUBÜNDEN,shell,LANDQUART,1
-STGALLEN,shell,BAD RAGAZ,2
-STGALLEN,shell,TRUEBBACH,1
+GR,shell,STAMPA,1
+GR,shell,ST. MORITZ,1
+GR,shell,SAMEDAN,1
+GR,shell,SUFERS,1
+GR,shell,THUSIS,1
+GR,shell,CAMPOCOLOGNO,1
+TI,shell,BELLINZONA,1
+TI,shell,MONTE CARASSO,1
+TI,shell,SANT ANTONINO,1
+TI,shell,BIRONICO,1
+GR,shell,ILANZ,1
+GR,shell,CHUR,1
+GR,shell,DAVOS WOLFGANG,1
+TI,shell,MINUSIO,1
+GR,shell,TRUN,1
+TI,shell,PAZZALLO,1
+TI,shell,ASCONA,1
+GR,shell,LANDQUART,1
+SG,shell,BAD RAGAZ,2
+SG,shell,TRUEBBACH,1
 URI,shell,ANDERMATT,1
-GRAUBÜNDEN,shell,SAMNAUN DORF,1
-GRAUBÜNDEN,shell,SAMNAUN-COMPATSCH,1
-GLARUS,shell,NAEFELS,1
-STGALLEN,shell,SENNWALD,1
-GLARUS,shell,NIEDERURNEN,1
-LUZERN,shell,PFAFFNAU,1
-LUZERN,shell,WIKON,1
-LUZERN,shell,NEBIKON,1
-BERN,shell,LANGENTHAL,2
-AARGAU,shell,OFTRINGEN,1
-LUZERN,shell,ZELL,1
-SOLOTHURN,shell,NEUENDORF,1
-BERN,shell,AUSWIL,1
-SOLOTHURN,shell,OLTEN,1
-LUZERN,shell,WILLISAU,1
-BERN,shell,HERZOGENBUCHSEE,1
-SOLOTHURN,shell,OENSINGEN,2
-SOLOTHURN,shell,DÄNIKEN,1
-LUZERN,shell,GEUENSEE,1
-LUZERN,shell,SURSEE,1
-SOLOTHURN,shell,BALSTHAL,1
-BERN,shell,OBERBIPP,1
-AARGAU,shell,UNTERENTFELDEN,1
-BERN,shell,WIEDLISBACH,1
-SOLOTHURN,shell,ERLINSBACH,1
-AARGAU,shell,GRÄNICHEN,1
-AARGAU,shell,HUNZENSCHWIL,1
-SOLOTHURN,shell,ZUCHWIL,1
-BERN,shell,BURGDORF,2
-SOLOTHURN,shell,SOLOTHURN,1
-AARGAU,shell,NIEDERLENZ,1
-BERN,shell,LANGNAU IM EMMENTAL,1
-AARGAU,shell,BOSWIL,1
-BASELLAND,shell,FÜLLINSDORF,1
-AARGAU,shell,MURI,1
-LUZERN,shell,KRIENS,2
-AARGAU,shell,BREMGARTEN,1
-AARGAU,shell,BRUGG,2
-BASELLAND,shell,ZWINGEN,1
-AARGAU,shell,STEIN,1
-BASELLAND,shell,REINACH,1
-BERN,shell,SIGNAU,1
-BASELLAND,shell,PRATTELN,1
-AARGAU,shell,DAETTWIL,1
-BASELLAND,shell,THERWIL,1
-BASELLAND,shell,BIRSFELDEN,1
-BASELSTADT,shell,BASEL,6
-BASELSTADT,shell,RIEHEN,1
-THURGAU,shell,KREUZLINGEN,1
-THURGAU,shell,EGNACH,1
-THURGAU,shell,AMRISWIL,1
-THURGAU,shell,WEINFELDEN,1
-STGALLEN,shell,STAAD,1
-STGALLEN,shell,ST MARGRETHEN,1
-STGALLEN,shell,ST. GALLEN,2
-STGALLEN,shell,AU SG,1
-STGALLEN,shell,ST GALLEN,1
-STGALLEN,shell,WIDNAU,1
-BERN,shell,LYSS,1
-BERN,shell,BIEL,2
-BERN,shell,BIEL/BIENNE,1
-BERN,shell,TREITEN,1
-BERN,shell,LENGNAU BEI BIEL,1
-BERN,shell,BERN,7
-BERN,shell,CORGEMONT,1
-BERN,shell,TAVANNES,1
-FRIBOURG,shell,FLAMATT,1
-BERN,shell,MURI B. BERN,1
-BERN,shell,MOUTIER,1
-FRIBOURG,shell,DÜDINGEN,1
-BERN,shell,ST. IMIER,1
-NEUCHATEL,shell,HAUTERIVE,1
-BERN,shell,MÜNSINGEN,1
-FRIBOURG,shell,GRANGES-PACCOT,1
-NEUCHATEL,shell,NEUCHÂTEL,1
-JURA,shell,DELEMONT,1
-NEUCHATEL,shell,LA CHAUX-DE-FONDS,1
-BERN,shell,STEFFISBURG,2
-FRIBOURG,shell,ESTAVAYER-LE-LAC,1
-BERN,shell,THUN,1
-JURA,shell,PORRENTRUY,1
-FRIBOURG,shell,AVRY-DEVANT-PONT,1
-BERN,shell,BOLTIGEN,1
-GENEVA,shell,CHANCY,1
-GENEVA,shell,PERLY,1
-GENEVA,shell,ONEX,1
-GENEVA,shell,MEYRIN,2
-GENEVA,shell,LE LIGNON,1
-GENEVA,shell,CAROUGE,1
-GENEVA,shell,GENEVE 28,1
-GENEVA,shell,GENÈVE,4
-GENEVA,shell,CHÊNE-BOUGERIES,1
-GENEVA,shell,THONEX,1
-VAUD,shell,MIES,1
-VAUD,shell,CHAVANNES-DE-BOGIS,1
-VAUD,shell,SIGNY CENTRE,1
+GR,shell,SAMNAUN DORF,1
+GR,shell,SAMNAUN-COMPATSCH,1
+GL,shell,NAEFELS,1
+SG,shell,SENNWALD,1
+GL,shell,NIEDERURNEN,1
+LU,shell,PFAFFNAU,1
+LU,shell,WIKON,1
+LU,shell,NEBIKON,1
+BE,shell,LANGENTHAL,2
+AG,shell,OFTRINGEN,1
+LU,shell,ZELL,1
+SO,shell,NEUENDORF,1
+BE,shell,AUSWIL,1
+SO,shell,OLTEN,1
+LU,shell,WILLISAU,1
+BE,shell,HERZOGENBUCHSEE,1
+SO,shell,OENSINGEN,2
+SO,shell,DÄNIKEN,1
+LU,shell,GEUENSEE,1
+LU,shell,SURSEE,1
+SO,shell,BALSTHAL,1
+BE,shell,OBERBIPP,1
+AG,shell,UNTERENTFELDEN,1
+BE,shell,WIEDLISBACH,1
+SO,shell,ERLINSBACH,1
+AG,shell,GRÄNICHEN,1
+AG,shell,HUNZENSCHWIL,1
+SO,shell,ZUCHWIL,1
+BE,shell,BURGDORF,2
+SO,shell,SOLOTHURN,1
+AG,shell,NIEDERLENZ,1
+BE,shell,LANGNAU IM EMMENTAL,1
+AG,shell,BOSWIL,1
+BL,shell,FÜLLINSDORF,1
+AG,shell,MURI,1
+LU,shell,KRIENS,2
+AG,shell,BREMGARTEN,1
+AG,shell,BRUGG,2
+BL,shell,ZWINGEN,1
+AG,shell,STEIN,1
+BL,shell,REINACH,1
+BE,shell,SIGNAU,1
+BL,shell,PRATTELN,1
+AG,shell,DAETTWIL,1
+BL,shell,THERWIL,1
+BL,shell,BIRSFELDEN,1
+BS,shell,BASEL,6
+BS,shell,RIEHEN,1
+TG,shell,KREUZLINGEN,1
+TG,shell,EGNACH,1
+TG,shell,AMRISWIL,1
+TG,shell,WEINFELDEN,1
+SG,shell,STAAD,1
+SG,shell,ST MARGRETHEN,1
+SG,shell,ST. GALLEN,2
+SG,shell,AU SG,1
+SG,shell,ST GALLEN,1
+SG,shell,WIDNAU,1
+BE,shell,LYSS,1
+BE,shell,BIEL,2
+BE,shell,BIEL/BIENNE,1
+BE,shell,TREITEN,1
+BE,shell,LENGNAU BEI BIEL,1
+BE,shell,BERN,7
+BE,shell,CORGEMONT,1
+BE,shell,TAVANNES,1
+FR,shell,FLAMATT,1
+BE,shell,MURI B. BERN,1
+BE,shell,MOUTIER,1
+FR,shell,DÜDINGEN,1
+BE,shell,ST. IMIER,1
+NE,shell,HAUTERIVE,1
+BE,shell,MÜNSINGEN,1
+FR,shell,GRANGES-PACCOT,1
+NE,shell,NEUCHÂTEL,1
+JU,shell,DELEMONT,1
+NE,shell,LA CHAUX-DE-FONDS,1
+BE,shell,STEFFISBURG,2
+FR,shell,ESTAVAYER-LE-LAC,1
+BE,shell,THUN,1
+JU,shell,PORRENTRUY,1
+FR,shell,AVRY-DEVANT-PONT,1
+BE,shell,BOLTIGEN,1
+GE,shell,CHANCY,1
+GE,shell,PERLY,1
+GE,shell,ONEX,1
+GE,shell,MEYRIN,2
+GE,shell,LE LIGNON,1
+GE,shell,CAROUGE,1
+GE,shell,GENEVE 28,1
+GE,shell,GENÈVE,4
+GE,shell,CHÊNE-BOUGERIES,1
+GE,shell,THONEX,1
+VD,shell,MIES,1
+VD,shell,CHAVANNES-DE-BOGIS,1
+VD,shell,SIGNY CENTRE,1
 UNKNOWN,shell,ROLLE,1
-VAUD,shell,ETOY,1
-VAUD,shell,MORGES,1
-VAUD,shell,ECUBLENS,1
-VAUD,shell,RENENS,1
-VAUD,shell,CRISSIER,1
-VAUD,shell,VILLARS STE CROIX,1
-VAUD,shell,LAUSANNE,4
-VAUD,shell,PRILLY,2
-VAUD,shell,PULLY,2
-VAUD,shell,ROMANEL-SUR-LAUSANNE,1
-VAUD,shell,CHESEAUX-SUR-LAUSANNE,1
-VAUD,shell,BAVOIS,2
-VALAIS,shell,VISP,1
-VALAIS,shell,STALDEN,1
-VALAIS,shell,GLIS,1
-VALAIS,shell,STEG,1
-VALAIS,shell,TURTMANN,1
-VALAIS,shell,SIERRE,1
-BERN,shell,FRUTIGEN,2
-BERN,shell,WILDERSWIL,1
-VALAIS,shell,SION,1
-BERN,shell,ST. STEPHAN,1
-VALAIS,shell,CONTHEY,1
-VALAIS,shell,VETROZ,1
-BERN,shell,SPIEZ,1
-BERN,shell,BRIENZ,1
-OBWALDEN,shell,LUNGERN,1
-VALAIS,shell,MARTIGNY,2
-OBWALDEN,shell,ENGELBERG,1
-FRIBOURG,shell,LA TOUR DE TREME,1
-NIDWALDEN,shell,STANS,1
-NIDWALDEN,shell,BUOCHS,1
-LUZERN,shell,HORW,1
-SCHAFFHAUSEN,shell,THAYNGEN,2
-SCHAFFHAUSEN,shell,SCHAFFHAUSEN,1
-SCHAFFHAUSEN,shell,NEUHAUSEN AM RHEINFALL,1
-ZÜRICH,shell,EGLISAU,1
-AARGAU,shell,KOBLENZ,1
-AARGAU,shell,BAD ZURZACH,1
-ZÜRICH,shell,GLATTFELDEN,1
-ZÜRICH,shell,BÜLACH,1
-ZÜRICH,shell,WINTERTHUR,3
-AARGAU,shell,SIGGENTAL,1
-ZÜRICH,shell,SÜNIKON,1
-ZÜRICH,shell,DIELSDORF,1
-AARGAU,shell,BADEN,1
-ZÜRICH,shell,RÜMLANG,1
-ZÜRICH,shell,REGENSDORF,1
-ZÜRICH,shell,GLATTBRUGG,1
-BASELLAND,shell,ALLSCHWIL,2
-ZÜRICH,shell,ILLNAU,1
-ZÜRICH,shell,VOLKETSWIL,1
-ZÜRICH,shell,USTER,1
-ZÜRICH,shell,DIETLIKON,1
-ZÜRICH,shell,DÜBENDORF,1
-ZÜRICH,shell,DUEBENDORF,1
-ZÜRICH,shell,WALLISELLEN,3
-ZÜRICH,shell,FORCH,1
-ZÜRICH,shell,ZOLLIKERBERG,1
-ZÜRICH,shell,ZUERICH,10
-ZÜRICH,shell,FELDMEILEN,1
-ZÜRICH,shell,ZÜRICH,1
-ZÜRICH,shell,TANN,1
-ZÜRICH,shell,THALWIL,1
-ZÜRICH,shell,HORGEN,1
-ZÜRICH,shell,WALD,1
-ZÜRICH,shell,SCHLIEREN,1
-THURGAU,shell,FRAUENFELD,2
-ZÜRICH,shell,RICHTERSWIL,1
-ZÜRICH,shell,HIRZEL,1
-SCHWYZ,shell,FREIENBACH,1
-ZÜRICH,shell,BIRMENSDORF,1
-ZÜRICH,shell,SAMSTAGERN,2
+VD,shell,ETOY,1
+VD,shell,MORGES,1
+VD,shell,ECUBLENS,1
+VD,shell,RENENS,1
+VD,shell,CRISSIER,1
+VD,shell,VILLARS STE CROIX,1
+VD,shell,LAUSANNE,4
+VD,shell,PRILLY,2
+VD,shell,PULLY,2
+VD,shell,ROMANEL-SUR-LAUSANNE,1
+VD,shell,CHESEAUX-SUR-LAUSANNE,1
+VD,shell,BAVOIS,2
+VS,shell,VISP,1
+VS,shell,STALDEN,1
+VS,shell,GLIS,1
+VS,shell,STEG,1
+VS,shell,TURTMANN,1
+VS,shell,SIERRE,1
+BE,shell,FRUTIGEN,2
+BE,shell,WILDERSWIL,1
+VS,shell,SION,1
+BE,shell,ST. STEPHAN,1
+VS,shell,CONTHEY,1
+VS,shell,VETROZ,1
+BE,shell,SPIEZ,1
+BE,shell,BRIENZ,1
+OW,shell,LUNGERN,1
+VS,shell,MARTIGNY,2
+OW,shell,ENGELBERG,1
+FR,shell,LA TOUR DE TREME,1
+NW,shell,STANS,1
+NW,shell,BUOCHS,1
+LU,shell,HORW,1
+SH,shell,THAYNGEN,2
+SH,shell,SCHAFFHAUSEN,1
+SH,shell,NEUHAUSEN AM RHEINFALL,1
+ZH,shell,EGLISAU,1
+AG,shell,KOBLENZ,1
+AG,shell,BAD ZURZACH,1
+ZH,shell,GLATTFELDEN,1
+ZH,shell,BÜLACH,1
+ZH,shell,WINTERTHUR,3
+AG,shell,SIGGENTAL,1
+ZH,shell,SÜNIKON,1
+ZH,shell,DIELSDORF,1
+AG,shell,BADEN,1
+ZH,shell,RÜMLANG,1
+ZH,shell,REGENSDORF,1
+ZH,shell,GLATTBRUGG,1
+BL,shell,ALLSCHWIL,2
+ZH,shell,ILLNAU,1
+ZH,shell,VOLKETSWIL,1
+ZH,shell,USTER,1
+ZH,shell,DIETLIKON,1
+ZH,shell,DÜBENDORF,1
+ZH,shell,DUEBENDORF,1
+ZH,shell,WALLISELLEN,3
+ZH,shell,FORCH,1
+ZH,shell,ZOLLIKERBERG,1
+ZH,shell,ZUERICH,10
+ZH,shell,FELDMEILEN,1
+ZH,shell,ZÜRICH,1
+ZH,shell,TANN,1
+ZH,shell,THALWIL,1
+ZH,shell,HORGEN,1
+ZH,shell,WALD,1
+ZH,shell,SCHLIEREN,1
+TG,shell,FRAUENFELD,2
+ZH,shell,RICHTERSWIL,1
+ZH,shell,HIRZEL,1
+SZ,shell,FREIENBACH,1
+ZH,shell,BIRMENSDORF,1
+ZH,shell,SAMSTAGERN,2
 ZUG,shell,SIHLBRUGG,1
-STGALLEN,shell,SCHMERIKON,1
+SG,shell,SCHMERIKON,1
 ZUG,shell,BAAR,1
 ZUG,shell,HUENENBERG,1
-AARGAU,shell,SINS,1
+AG,shell,SINS,1
 ZUG,shell,CHAM,1
 ZUG,shell,ROTKREUZ,1
 ZUG,shell,ZUG,1
-ZÜRICH,shell,AFFOLTERN AM ALBIS,1
-SCHWYZ,shell,KUESSNACHT AM RIGI,1
-LUZERN,shell,MEGGEN,1
-SCHWYZ,shell,ARTH,1
-ZÜRICH,shell,DIETIKON,1
-ZÜRICH,shell,FAHRWEID,1
-AARGAU,shell,KILLWANGEN,1
-AARGAU,shell,WÜRENLOS,2
-VALAIS,shell,TROISTORRENTS,1
-VALAIS,shell,COLLOMBEY-MURAZ,1
-VALAIS,shell,ST-GINGOLPH,1
-VAUD,shell,ROPRAZ,2
-VAUD,shell,ECHALLENS,1
-VAUD,shell,VEVEY 1,1
-VAUD,shell,CLARENS,1
-VAUD,shell,YVERDON-LES-BAINS,2
-VAUD,shell,MONTAGNY-YVERDON,1
-VAUD,shell,NOVILLE,1
-NEUCHATEL,shell,ST-AUBIN-SAUGES,1
+ZH,shell,AFFOLTERN AM ALBIS,1
+SZ,shell,KUESSNACHT AM RIGI,1
+LU,shell,MEGGEN,1
+SZ,shell,ARTH,1
+ZH,shell,DIETIKON,1
+ZH,shell,FAHRWEID,1
+AG,shell,KILLWANGEN,1
+AG,shell,WÜRENLOS,2
+VS,shell,TROISTORRENTS,1
+VS,shell,COLLOMBEY-MURAZ,1
+VS,shell,ST-GINGOLPH,1
+VD,shell,ROPRAZ,2
+VD,shell,ECHALLENS,1
+VD,shell,VEVEY 1,1
+VD,shell,CLARENS,1
+VD,shell,YVERDON-LES-BAINS,2
+VD,shell,MONTAGNY-YVERDON,1
+VD,shell,NOVILLE,1
+NE,shell,ST-AUBIN-SAUGES,1
 URI,shell,ALTDORF,1
-JURA,shell,BONCOURT,1
-STGALLEN,shell,FLAWIL,1
-STGALLEN,shell,KIRCHBERG,1
-STGALLEN,shell,WIL,1
+JU,shell,BONCOURT,1
+SG,shell,FLAWIL,1
+SG,shell,KIRCHBERG,1
+SG,shell,WIL,1
 UNKNOWN,sixt,Zürich,3
 UNKNOWN,sixt,Bern,2
 UNKNOWN,sixt,Biel,1
@@ -4960,39 +4960,39 @@ VS,skoda,unknown,3
 JU,skoda,unknown,2
 NW,skoda,unknown,1
 AI,skoda,unknown,1
-AARGAU,smart,Wettingen,1
-WALLIS,smart,Sion,2
-ZÜRICH,smart,Schlieren,2
-GENÈVE,smart,Cointrin,1
-STGALLEN,smart,Jona,1
-ZÜRICH,smart,Au - Wädenswil,1
-VAUD,smart,Lausanne,1
-LUZERN,smart,Kriens,1
-BASELLAND,smart,Pratteln,1
-ZÜRICH,smart,Zollikon,1
+AG,smart,Wettingen,1
+VS,smart,Sion,2
+ZH,smart,Schlieren,2
+GE,smart,Cointrin,1
+SG,smart,Jona,1
+ZH,smart,Au - Wädenswil,1
+VD,smart,Lausanne,1
+LU,smart,Kriens,1
+BL,smart,Pratteln,1
+ZH,smart,Zollikon,1
 UNKNOWN,stadt_zuerich_ch,Zürich,46245
-BASELCITY,starbucks_eu,Basel,5
-AARGAU,starbucks_eu,Baden,1
-ZURICH,starbucks_eu,Zurich,16
-ZURICH,starbucks_eu,Winterthur,1
-SAINTGALLEN,starbucks_eu,Gallen,2
-GRISONS,starbucks_eu,Landquart,1
-GENEVA,starbucks_eu,Geneve,7
-VAUD,starbucks_eu,Lausanne,3
-VAUD,starbucks_eu,Vevey,1
-FRIBOURG,starbucks_eu,Fribourg,1
-BERN,starbucks_eu,Bern,3
-LUCERNE,starbucks_eu,Luzern,2
-AARGAU,starbucks_eu,Aarau,1
-AARGAU,starbucks_eu,Spreitenbach,1
+BS,starbucks_eu,Basel,5
+AG,starbucks_eu,Baden,1
+ZH,starbucks_eu,Zurich,16
+ZH,starbucks_eu,Winterthur,1
+SG,starbucks_eu,Gallen,2
+UR,starbucks_eu,Landquart,1
+GE,starbucks_eu,Geneve,7
+VD,starbucks_eu,Lausanne,3
+VD,starbucks_eu,Vevey,1
+FR,starbucks_eu,Fribourg,1
+BE,starbucks_eu,Bern,3
+LU,starbucks_eu,Luzern,2
+AG,starbucks_eu,Aarau,1
+AG,starbucks_eu,Spreitenbach,1
 ZUG,starbucks_eu,Zug,2
-ZURICH,starbucks_eu,Thalwil,1
-ZURICH,starbucks_eu,Wallisellen,1
-ZURICH,starbucks_eu,Zuerich,1
-SAINTGALLEN,starbucks_eu,Rapperswil,1
-GRISONS,starbucks_eu,Chur,1
-AARGAU,storebox,Aarau,1
-BASELSTADT,storebox,Basel,1
+ZH,starbucks_eu,Thalwil,1
+ZH,starbucks_eu,Wallisellen,1
+ZH,starbucks_eu,Zuerich,1
+SG,starbucks_eu,Rapperswil,1
+UR,starbucks_eu,Chur,1
+AG,storebox,Aarau,1
+BS,storebox,Basel,1
 ZH,subway,Zürich,3
 ZH,subway,Zuerich,1
 ZG,subway,Zug,1
@@ -5040,9 +5040,9 @@ AG,subway,Baden,1
 AG,subway,Aarau,1
 UNKNOWN,superdry,Montreux,1
 UNKNOWN,superdry,Flims,1
-BERN,swing_kitchen,Bern,1
-ZURICH,swing_kitchen,Zürich,1
-BASELCITY,swing_kitchen,Basel,1
+BE,swing_kitchen,Bern,1
+ZH,swing_kitchen,Zürich,1
+BS,swing_kitchen,Basel,1
 UNKNOWN,the_north_face_eu,Bern,1
 UNKNOWN,the_north_face_eu,ZERMATT,1
 UNKNOWN,the_north_face_eu,Verbier,1
@@ -5050,23 +5050,23 @@ UNKNOWN,the_north_face_eu,ZÜRICH,1
 UNKNOWN,the_north_face_eu,Landquart,1
 UNKNOWN,the_north_face_eu,MENDRISIO,1
 ZUG,tier,Zug,5
-SAINTGALLEN,tier,Wahlkreis St. Gallen,77
-THURGAU,tier,Arbon District,37
-LUCERNE,tier,Lucerne-Land District,6
-BERN,tier,Bern-Mittelland District,2
-SAINTGALLEN,tier,Wahlkreis Rorschach,118
-SAINTGALLEN,tier,Wahlkreis Wil,12
-ZURICH,tier,Bezirk Zuerich,23
-BASELCITY,tier,Basel-Stadt,17
-APPENZELLAUSSERRHODEN,tier,Bezirk Hinterland,2
-APPENZELLAUSSERRHODEN,tier,Bezirk Mittelland,2
-SCHAFFHAUSEN,tier,Bezirk Reiat,10
-SCHAFFHAUSEN,tier,Bezirk Schaffhausen,40
-ZURICH,tier,Bezirk Andelfingen,16
-THURGAU,tier,Weinfelden District,2
-ZURICH,tier,Bezirk Buelach,48
-ZURICH,tier,Bezirk Winterthur,5
-APPENZELLAUSSERRHODEN,tier,Bezirk Vorderland,2
+SG,tier,Wahlkreis St. Gallen,77
+TG,tier,Arbon District,37
+LU,tier,Lucerne-Land District,6
+BE,tier,Bern-Mittelland District,2
+SG,tier,Wahlkreis Rorschach,118
+SG,tier,Wahlkreis Wil,12
+ZH,tier,Bezirk Zuerich,23
+BS,tier,Basel-Stadt,17
+AR,tier,Bezirk Hinterland,2
+AR,tier,Bezirk Mittelland,2
+SH,tier,Bezirk Reiat,10
+SH,tier,Bezirk Schaffhausen,40
+ZH,tier,Bezirk Andelfingen,16
+TG,tier,Weinfelden District,2
+ZH,tier,Bezirk Buelach,48
+ZH,tier,Bezirk Winterthur,5
+AR,tier,Bezirk Vorderland,2
 UNKNOWN,timberland,Mendrisio,1
 UNKNOWN,timberland,Zürich,1
 UNKNOWN,timberland,Aubonne,1
@@ -5077,8 +5077,8 @@ UNKNOWN,tommy_hilfiger,Luzern,1
 UNKNOWN,tommy_hilfiger,St. Moritz,1
 UNKNOWN,tommy_hilfiger,Geneva,1
 UNKNOWN,tommy_hilfiger,Aubonne,1
-BASELLANDSCHAFT,travelex,Basel,1
-ZURICH,travelex,Zuerich-Flughafen,1
+BL,travelex,Basel,1
+ZH,travelex,Zuerich-Flughafen,1
 UNKNOWN,trekbikes,Le Mont-sur-Lausanne,1
 UNKNOWN,trekbikes,Biel Bienne,1
 UNKNOWN,trekbikes,Aarburg,1
@@ -8217,10 +8217,9 @@ ZH,western_union,Richterswil-burghalden,1
 ZH,western_union,Zuerich,1
 GL,western_union,Glarus,1
 ZH,western_union,Zurich Seebach,1
-ZH,western_union,Zurich,8
+ZH,western_union,Zurich,9
 GR,western_union,Domat Ems,1
 ZH,western_union,Regensdorf-watt,1
-ZURICH,western_union,Zurich,1
 ZH,western_union,Meilen,1
 ZH,western_union,Zurich Enge,1
 ZH,western_union,Kusnacht,1
@@ -8276,7 +8275,7 @@ SG,western_union,Rorschach,1
 TG,western_union,Arbon,1
 SG,western_union,Wittenbach,1
 SG,western_union,St Margrethen,1
-NEUCHATEL,western_union,La Chaux-de-fonds,1
+NE,western_union,La Chaux-de-fonds,2
 NE,western_union,La Chaux De Fonds,1
 BE,western_union,Taeuffelen,1
 NE,western_union,Cernier,1
@@ -8284,7 +8283,6 @@ NE,western_union,Le Locle,2
 NE,western_union,Peseux,1
 NE,western_union,Neuchatel,2
 BE,western_union,Ins,1
-NE,western_union,La Chaux-de-fonds,1
 NE,western_union,Fleurier,1
 BE,western_union,Berne,1
 FR,western_union,Murten,1
@@ -8294,10 +8292,10 @@ BE,western_union,Seftigen,1
 BE,western_union,Schwarzenburg,1
 FR,western_union,Fribourg,2
 FR,western_union,Duedingen,1
-WALLIS,western_union,Champery,1
+VS,western_union,Champery,1
 VD,western_union,Yverdon-les-bains,1
 VD,western_union,Yverdon,1
-FRIBOURG,western_union,Villars-sur-glane,1
+FR,western_union,Villars-sur-glane,1
 VD,western_union,Vallorbe,1
 BE,western_union,Spiez,1
 VD,western_union,Orbe,1
@@ -8308,7 +8306,7 @@ VD,western_union,Le Sentier,1
 VD,western_union,Moudon,1
 FR,western_union,La Tour De Treme,1
 VD,western_union,Biere,1
-VAUD,western_union,Crissier,1
+VD,western_union,Crissier,1
 VD,western_union,Lausanne,9
 VD,western_union,Chavannes Pres Renens,1
 TI,western_union,Agno,1
@@ -8323,60 +8321,55 @@ TI,western_union,Mendrisio,1
 TI,western_union,Balerna,1
 TI,western_union,Chiasso,2
 TI,western_union,Caslano,1
-VD,western_union,Nyon,1
+VD,western_union,Nyon,2
 VD,western_union,Vevey,4
 BE,western_union,Gstaad,1
 VD,western_union,Montreux,2
-VAUD,western_union,Nyon,1
 VD,western_union,Chateau D Oex,1
 VS,western_union,Brig,1
 VS,western_union,Visp,1
-WALLIS,western_union,Leukerbad,1
-WALLIS,western_union,Miege,1
-WAADT,western_union,Mollens,1
+VS,western_union,Leukerbad,1
+VS,western_union,Miege,1
+BS,western_union,Mollens,1
 GE,western_union,Corsier,1
-WALLIS,western_union,Chippis,1
+VS,western_union,Chippis,1
 GE,western_union,Vernier,1
-WALLIS,western_union,Montana,1
-GENEVE,western_union,Geneve,4
+VS,western_union,Montana,1
+GE,western_union,Geneve,17
 VS,western_union,Sierre,1
 GE,western_union,Geneva,10
-WALLIS,western_union,Chermignon,1
-WALLIS,western_union,Flanthey,1
-GE,western_union,Geneve,13
+VS,western_union,Chermignon,1
+VS,western_union,Flanthey,1
 GE,western_union,Petit Lancy,1
-WALLIS,western_union,Arbaz,1
+VS,western_union,Arbaz,1
 GE,western_union,Onex,1
-WALLIS,western_union,Sion,5
+VS,western_union,Sion,8
 VD,western_union,Aigle,1
 GE,western_union,Thonex,2
-WALLIS,western_union,St Luc,1
-VS,western_union,Sion,3
-VS,western_union,Monthey,2
-WALLIS,western_union,Massongex,1
+VS,western_union,St Luc,1
+VS,western_union,Monthey,3
+VS,western_union,Massongex,1
 GE,western_union,Carouge,1
-WALLIS,western_union,Grone,1
-WALLIS,western_union,Haute Nendaz,1
-WALLIS,western_union,Euseigne,1
-WALLIS,western_union,Ardon,1
-WALLIS,western_union,Bramois,1
+VS,western_union,Grone,1
+VS,western_union,Haute Nendaz,1
+VS,western_union,Euseigne,1
+VS,western_union,Ardon,1
+VS,western_union,Bramois,1
 VD,western_union,Bex,1
-WALLIS,western_union,Saas Fee,1
-WALLIS,western_union,Collonges,1
-WALLIS,western_union,Iserables,1
-WALLIS,western_union,Les Collons,1
-WALLIS,western_union,Heremence,1
-WAADT,western_union,Noville,1
-WALLIS,western_union,Monthey,1
-WAADT,western_union,St Maurice,1
-WALLIS,western_union,Val D Illiez,1
+VS,western_union,Saas Fee,1
+VS,western_union,Collonges,1
+VS,western_union,Iserables,1
+VS,western_union,Les Collons,1
+VS,western_union,Heremence,1
+BS,western_union,Noville,1
+BS,western_union,St Maurice,1
+VS,western_union,Val D Illiez,1
 VS,western_union,Saxon,1
-WALLIS,western_union,Martigny,3
-WALLIS,western_union,Fully,2
-VS,western_union,Martigny,2
-WALLIS,western_union,Verbier,1
-WALLIS,western_union,Les Marecottes,1
-WALLIS,western_union,Charrat,1
-WALLIS,western_union,Finhaut,1
-WALLIS,western_union,Champex Lac  Orsiere,1
+VS,western_union,Martigny,5
+VS,western_union,Fully,2
+VS,western_union,Verbier,1
+VS,western_union,Les Marecottes,1
+VS,western_union,Charrat,1
+VS,western_union,Finhaut,1
+VS,western_union,Champex Lac  Orsiere,1
 UNKNOWN,winterthur_ch,Winterthur,2190

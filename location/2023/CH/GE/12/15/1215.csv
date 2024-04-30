@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://www.avis.com/en/locations/ch/geneva/gva,avis,Avis Switzerland Geneva Airport,,Geneva,Geneva,,CH,+41 22 929 03 30,https://www.avis.com/en/locations/ch/geneva/gva,Mo-Su 06:45-23:30,Avis,Q791136
 1025917,hugo_boss,BOSS Shop,,Geneva,GE,,CH,,https://www.hugoboss.com/us/storedetail?storeid=1025917,,Hugo Boss,Q491627
 ,visa,,,GENEVE 15 AEROPORT,GE,,CH,,,,,
 ,visa,,,GENEVE,GE,,CH,,,,,
@@ -10,4 +11,8 @@ Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,Wik
 ,visa,,,COINTRIN GE,GE,,CH,,,,,
 ,visa,,,GENEVE,GE,,CH,,,,,
 ,visa,,,GENEVE,GE,,CH,,,,,
+6dda83535733e21419b1d133a287ccaa,western_union,GLOBAL EXCHANGE,,Geneve,GENEVE,,CH,+41 22 717 83 50,https://location.westernunion.com/ch/geneve/geneve/6dda83535733e21419b1d133a287ccaa,Mo-Su 10:30-18:00,Western Union,Q861042
+64ea70f91970fe6c82dfebd9d7a1fcb8,western_union,GLOBAL EXCHANGE,,Geneve,GENEVE,,CH,+41 22 717 83 50,https://location.westernunion.com/ch/geneve/geneve/64ea70f91970fe6c82dfebd9d7a1fcb8,Mo-Su 05:30-20:45,Western Union,Q861042
+09c876e6fcb058100e3257b474afd881,western_union,GLOBAL EXCHANGE,,Geneve,GENEVE,,CH,+41 22 717 83 50,https://location.westernunion.com/ch/geneve/geneve/09c876e6fcb058100e3257b474afd881,Mo-Su 09:30-17:30,Western Union,Q861042
+d52bd02065e136ff89c9797db37d912c,western_union,GLOBAL EXCHANGE,,Geneve,GENEVE,,CH,+41 22 717 83 50,https://location.westernunion.com/ch/geneve/geneve/d52bd02065e136ff89c9797db37d912c,Mo-Su 12:00-16:00,Western Union,Q861042
 4defbac39ee4c64275c7b65ecd0217f5,western_union,SBB CFF FFS,,Geneva,GE,,CH,+41 800 007 107,https://location.westernunion.com/ch/ge/geneva/4defbac39ee4c64275c7b65ecd0217f5,Mo-Fr 08:00-19:00; Sa-Su 09:00-18:00,Western Union,Q861042

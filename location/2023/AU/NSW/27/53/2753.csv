@@ -1,4 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25408169,aldi_sud_au,ALDI Richmond,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/richmond/128-windsor-street,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr-Su 08:30-20:00",ALDI,Q41171672
+4101,angus_and_coote_au,Richmond,"SH 43, Richmond Marketplace, 78 March Street Richmond NSW 2753",Richmond,New South Wales,,AU,+61 2 4555 1820,https://www.anguscoote.com.au/stores/richmond,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Angus & Coote,Q18162112
 AU-1303,anytime_fitness,Anytime Fitness,,Richmond,NSW,,AU,+61 452 082 077,https://anytimefitness.com.au/gyms/au-1303/richmond-nsw-2753/,,Anytime Fitness,Q4778364
 RED0005715,australia_post_au,,,GROSE VALE,NSW,,AU,,,,Australia Post,Q1142936
 234763_PO,australia_post_au,GROSE VALE LPO,,GROSE VALE,NSW,,AU,+61 2 4572 1569,,,Australia Post,Q1142936
@@ -23,6 +25,10 @@ RED0005717,australia_post_au,,,LONDONDERRY,NSW,,AU,,,,Australia Post,Q1142936
 42937,just_group,Jay Jays Richmond Nsw,"Shop 18 Richmond M/Place, March Street, Richmond Nsw, Richmond, NSW, 2753, Australia",Richmond,NSW,,AU,+61 2 4578 6159,https://justjeans.jgl.com.au/shop/stores/jayjays-richmond-nsw,,Jay Jays,Q6166759
 9500375,mcdonalds_qstore,RICHMOND NSW,,Richmond,NSW,,AU,+61 2 4588 5145,,24/7,McDonald's,Q38076
 https://www.mcgrath.com.au/offices/347-hawkesbury,mcgrath_au,McGrath Hawkesbury,,Richmond,NSW,,AU,+61 2 4561 1280,https://www.mcgrath.com.au/offices/347-hawkesbury,Mo-Fr 08:30-17:30,McGrath,Q105290661
+1725,ray_white_au_nz,"Ray White Windsor, Richmond, Pitt Town & Wisemans Ferry",,Richmond,New South Wales,,AU,+61 2 4587 6666,https://raywhitewrpt.com.au/,,Ray White,Q81077729
+3359,ray_white_au_nz,Ray White Rural Hawkesbury,,Richmond,New South Wales,,AU,+61 2 4505 4764,https://raywhiteruralhawkesbury.com.au,,Ray White,Q81077729
+2404,ray_white_au_nz,Ray White Richmond,,Richmond,New South Wales,,AU,+61 2 4505 4764,https://raywhitewrpt.com.au/,,Ray White,Q81077729
+CN-164,retail_apparel_group,Connor Richmond,"Shop 27 Richmond Marketplace, 80 March Street",Richmond,New South Wales,,AU,+61 2 7923 5679,https://www.connor.com.au/au/store/richmond,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 09:30-16:30,Connor,Q113468988
 NRMD,spendless_au,Richmond,,Richmond,NSW,,AU,+61 2 4588 8116,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Spendless,Q120668938
 SVR3,telstra_au,Richmond,,Richmond,NSW,,AU,+61 1800 565 926,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Telstra,Q721162
 12,the_cheesecake_shop,Richmond,"120 Windsor Street, Richmond, NSW, 2753",,NSW,,AU,+61 2 4588 5999,https://www.cheesecake.com.au/find-bakery/richmond/,Mo-Fr 09:00-18:00; Sa 09:00-20:00; Su 10:00-19:00,The Cheesecake Shop,Q117717103
@@ -33,6 +39,7 @@ SVR3,telstra_au,Richmond,,Richmond,NSW,,AU,+61 1800 565 926,,Mo-We 09:00-17:30; 
 ,visa,,,RICHMOND,NSW,,AU,,,,,
 ,visa,,,RICHMOND,NSW,,AU,,,,,
 ,visa,,,RICHMOND,NSW,,AU,,,,,
+,visa,,,RICHMOND,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,RICHMOND,NSW,,AU,,,,,
 ,visa,,,RICHMOND,NSW,,AU,,,,,
 ,visa,,,RICHMOND,NSW,,AU,,,,,

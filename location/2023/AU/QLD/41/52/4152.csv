@@ -1,4 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406342,aldi_sud_au,ALDI Carindale,,,Queensland,,AU,+61 132534,https://store.aldi.com.au/qld/carindale/1154-creek-road,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-20:00; Sa 08:00-19:00,08:00-20:00; Su 09:00-18:00",ALDI,Q41171672
+15367550,ally_fashion_au,Carindale,,Carindale,Queensland,,AU,+61 7 3124 0193,,,Ally Fashion,Q19870623
+964,angus_and_coote_au,Carindale,"SH 1005A Westfield Carindale, 1151 Creek Road Carindale QLD 4152",Carindale,Queensland,,AU,+61 7 3843 5805,https://www.anguscoote.com.au/stores/carindale,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Angus & Coote,Q18162112
+R509,apple,Apple Carindale,,Carindale,Queensland,,AU,+61 7 3199 2200,https://www.apple.com/au/retail/carindale,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Apple,Q421253
 RED0011661,australia_post_au,,,CAMP HILL,QLD,,AU,,,,Australia Post,Q1142936
 RED0011621,australia_post_au,,,CAMP HILL,QLD,,AU,,,,Australia Post,Q1142936
 RED0011642,australia_post_au,,,CAMP HILL,QLD,,AU,,,,Australia Post,Q1142936
@@ -67,15 +71,25 @@ AU706 Carindale,colette_by_colette_hayman_au,Carindale,,Carindale,QLD,,AU,+61 7 
 11448,lovisa,Lovisa,,Carindale,QLD,,AU,+61 7 2111 9834,,,Lovisa,Q106298409
 9500589,mcdonalds_qstore,Carindale,,Carindale,QLD,,AU,+61 7 3395 4120,,Mo-Th 08:00-21:29; Fr-Sa 08:00-24:00; Su 08:00-16:59,McDonald's,Q38076
 412,m_j_bale_au,Westfield Carindale QLD,,Carindale,QLD,,AU,+61 7 3153 4056,,Mo-Sa 09:00-17:00; Su 10:00-16:00,M.J. Bale,Q97516243
+2b462e31-8149-4f0f-af66-8ee0915fdc3e,nike,Nike Carindale,,Carindale,Queensland,,AU,+61 7 3739 4260,https://www.nike.com/retail/s/nike-carindale,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Nike,Q483915
+86,novo_au,Novo Carindale,,Carindale,Queensland,,AU,+61 7 3843 4816,,,NOVO,Q120669012
 64,nutrition_warehouse_au,Carindale,,Carindale,QLD,,AU,+61 7 3843 4935,https://www.nutritionwarehouse.com.au/pages/carindale-vitamins-and-supplements,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Nutrition Warehouse,Q117747424
 OF4273,oporto_au,Carindale,,Carindale,QLD,,AU,+61 7 2105 1500,https://www.oporto.com.au/locations/carindale,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 09:00-16:30,Oporto,Q4412342
 4044,petstock_au,Petstock Carindale,,Carindale,QLD,,AU,+61 7 3843 1124,https://www.petstock.com.au/pages/store/petstock-carindale,Mo-We 09:00-17:30; Th 09:00-18:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Petstock,Q106540728
 159,price_attack_au,Carindale,,Carindale,QLD,,AU,+61 7 3324 8411,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Price Attack,Q117747512
 https://www.qbd.com.au/locations/carindale/,qbd_books_au,QBD Books - Carindale,,Carindale,QLD,,AU,+61 7 3843 5811,https://www.qbd.com.au/locations/carindale/,Mo-We 08:30-17:30; Th 08:30-21:00; Fr 08:30-17:30; Sa 08:30-17:00; Su 10:00-16:00,QBD Books,Q7270909
+3439,ray_white_au_nz,Ray White Camp Hill,,Camp Hill,Queensland,,AU,+61 7 3843 5676,http://raywhitecamphill.com.au,,Ray White,Q81077729
+2398,ray_white_au_nz,Ray White Carina,,Carina,Queensland,,AU,+61 7 3395 1211,http://raywhitecarina.com.au,,Ray White,Q81077729
+JB-308,retail_apparel_group,Johnny Bigg Carindale,"Shop 2056, Westfield Carindale",Carindale,Queensland,,AU,+61 7 3515 0433,https://www.johnnybigg.com.au/au/store/carindale,Mo-We 09:00-17:30; Th 09:00-20:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Johnny Bigg,Q113469024
+RW-317,retail_apparel_group,Rockwear Carindale,"Westfields Carindale, Shop 2057b, 1151 Creek Road",Carindale,Queensland,,AU,+61 7 3515 0435,https://www.rockwear.com.au/store/carindale,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Rockwear,Q113469029
+YD-415,retail_apparel_group,yd. Carindale,"Shop 2227, Carindale Shopping Centre, 1151 Creek Road",Carindale,Queensland,,AU,+61 7 3515 0434,https://www.yd.com.au/au/store/carindale,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,yd.,Q113469019
+TC-307,retail_apparel_group,Tarocash Carindale,"Shop 2026 Westfield Carindale, 1151 Creek Rd",Carindale,Queensland,,AU,+61 7 3515 0431,https://www.tarocash.com.au/au/store/carindale,Mo-We 09:00-17:00; Th 09:00-21:00; Fr-Sa 09:00-17:00; Su 10:00-17:00,Tarocash,Q7686519
+CN-326,retail_apparel_group,Connor Carindale,"Shop 1233 Westfield Carindale, 1151 Creek Road",Carindale,Queensland,,AU,+61 7 3515 0432,https://www.connor.com.au/au/store/carindale,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Connor,Q113468988
 4075,seven_eleven_au,Carina,,Carina,QLD,,AU,+61 7 3843 6433,,24/7,7-Eleven,Q259340
 Carindale,shaver_shop,Carindale,,Carindale,QLD,,AU,+61 7 3398 2444,https://www.shavershop.com.au/stores/QLD/Carindale,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Shaver Shop,Q119443589
 2494364,sheike_au,Carindale,,Carindale,QLD,,AU,+61 7 3843 6188,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,SHEIKE,Q117747877
 10111182,shell,SHELL COLES EXPRESS CAMP HILL,,CAMP HILL,QLD,,AU,+61 7 3734 0952,https://find.shell.com/au/fuel/10111182-shell-coles-express-camp-hill,,Shell,Q110716465
+3238,snap_fitness,Carina,Shops A and B. 799 Old Cleveland Road,Carina,Queensland,,AU,+61 478 202 147,https://www.snapfitness.com/au/gyms/carina,24/7,Snap Fitness,Q7547254
 QCAR,spendless_au,Carindale,,Carindale,QLD,,AU,+61 7 3843 2440,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Spendless,Q120668938
 14302,sportscraft,Carindale,,Carindale,QLD,,AU,+61 7 3398 1221,https://www.sportscraft.com.au/store-locator/store-details?id=14302,Mo-We 10:00-17:00; Th-Fr 09:00-17:00; Sa-Su 10:00-16:00,Sportscraft,Q7579966
 14101,sportscraft,David Jones Carindale,,Carindale,QLD,,AU,+61 7 3398 1221,https://www.sportscraft.com.au/store-locator/store-details?id=14101,Mo-We 09:30-17:30; Th 09:30-20:00; Fr 09:30-17:30; Sa 09:00-17:00; Su 09:30-17:00,Sportscraft,Q7579966
@@ -87,6 +101,7 @@ https://stores.sunglasshut.com/au/qld/carindale/myer-ground-floor-westfield-cari
 4422,suzanne_grae_au,Carindale,,Carindale,QLD,,AU,+61 7 3395 1189,/store-locator/qld/carindale-4422,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:30-16:00,Suzanne Grae,Q117747672
 F34H,telstra_au,Carindale,,Carindale,QLD,,AU,+61 1800 725 701,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Telstra,Q721162
 1582,terry_white_chemmart_au,TerryWhite Chemmart Carindale,,Carindale,QLD,,AU,+61 7 3398 4499,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-carindale,Mo-We 08:30-17:30; Th 08:30-21:00; Fr 08:30-17:30; Sa 08:30-17:00; Su 10:00-16:00,Terry White Chemmart,Q24089773
+8796389834775,thebodyshop,CARINDALE,,Carindale,Queensland,,AU,,https://www.thebodyshop.com/en-au/store-details/carindale/6480,,The Body Shop,Q837851
 TCCAUS0266,the_coffee_club_au,TCC - Carindale,"Kiosk 2.7 Westfield Shopping Town, Cnr Creek & Old Cleveland Roads, Carindale, QLD, Australia, 4152",Carindale,QLD,,AU,+61 7 3031 9201,https://coffeeclub.com.au/pages/store-details?country=Australia&name=carindale,Mo-Sa 08:00-17:00; Su 08:30-16:00,The Coffee Club,Q7726599
 4443,toyworld_au,Toyworld Carindale,,Carindale,QLD,,AU,+61 7 3398 1224,https://www.toyworld.com.au/pages/toyworld-carindale,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 08:30-17:00; Su 09:30-16:30,Toyworld,Q95923071
 4404,tradelink_au,Camp Hill,"472 Old Cleveland Road, Camp Hill QLD 4152",Camp Hill,QLD,,AU,+61 7 3850 2380,,Mo-Fr 06:00-16:30; Sa 07:30-12:00,Tradelink,Q120648432
@@ -101,6 +116,7 @@ TCCAUS0266,the_coffee_club_au,TCC - Carindale,"Kiosk 2.7 Westfield Shopping Town
 ,visa,,,CAMP HILL,QLD,,AU,,,,,
 ,visa,,,CARINDALE,QLD,,AU,,,,,
 ,visa,,,CARINDALE,QLD,,AU,,,,,
+,visa,,,CARINDALE,QUEENSLAND,,AU,,,,,
 ,visa,,,CARINA,QLD,,AU,,,,,
 ,visa,,,CARINDALE,QLD,,AU,,,,,
 ,visa,,,CARINDALE,QLD,,AU,,,,,
@@ -109,6 +125,7 @@ TCCAUS0266,the_coffee_club_au,TCC - Carindale,"Kiosk 2.7 Westfield Shopping Town
 ,visa,,,CARINA,QLD,,AU,,,,,
 ,visa,,,CARINDALE,QLD,,AU,,,,,
 ,visa,,,CARINA,QLD,,AU,,,,,
+,visa,,,CARINDALE,QUEENSLAND,,AU,,,,,
 ,visa,,,ALBION,QLD,,AU,,,,,
 ed8d35fd0d55816a22e9129bca3ee357,western_union,TRAVELEX CARINDALE,,Brisbane,QLD,,AU,+61 1800 501 500,https://location.westernunion.com/au/qld/brisbane/ed8d35fd0d55816a22e9129bca3ee357,Mo-Fr 09:00-17:00,Western Union,Q861042
 4bc97a53ac4f9834529de42decca8081,western_union,AUSTRALIA POST,,Camp Hill,QLD,,AU,+61 1800 501 500,https://location.westernunion.com/au/qld/camp-hill/4bc97a53ac4f9834529de42decca8081,Mo-Fr 09:00-16:30,Western Union,Q861042

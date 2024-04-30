@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406412,aldi_sud_au,ALDI West End,,,Queensland,,AU,+61 132534,https://store.aldi.com.au/qld/west-end/335-montague-road,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-20:00; Sa 08:00-19:00,08:00-20:00; Su 09:00-18:00",ALDI,Q41171672
 AU-1727,anytime_fitness,Anytime Fitness,,Southbank,QLD,,AU,+61 431 998 065,https://anytimefitness.com.au/gyms/au-1727/southbank-qld-4101/,,Anytime Fitness,Q4778364
 AU-1340,anytime_fitness,Anytime Fitness,,West  End,QLD,,AU,+61 468 688 479,https://anytimefitness.com.au/gyms/au-1340/west--end-qld-4101/,,Anytime Fitness,Q4778364
 66204728_UPL,australia_post_au,405 Montague Road Parcel Locker,,WEST END,QLD,,AU,,,24/7,Australia Post,Q1142936
@@ -24,6 +25,8 @@ RED0011314,australia_post_au,,,SOUTH BRISBANE,QLD,,AU,,,,Australia Post,Q1142936
 RED0011329,australia_post_au,,,SOUTH BRISBANE,QLD,,AU,,,,Australia Post,Q1142936
 RED0011324,australia_post_au,,,SOUTH BRISBANE,QLD,,AU,,,,Australia Post,Q1142936
 RED0011328,australia_post_au,,,SOUTH BRISBANE,QLD,,AU,,,,Australia Post,Q1142936
+https://www.avis.com/en/locations/au/ql/south-brisbane/z4t,avis,Avis Australia South Brisbane,,South Brisbane,Queensland,,AU,+61 2 9353 9000,https://www.avis.com/en/locations/au/ql/south-brisbane/z4t,Mo-Fr 08:00-16:00,Avis,Q791136
+https://www.avis.com/en/locations/au/ql/south-brisbane/d0a,avis,Avis Australia South Brisbane,,South Brisbane,Queensland,,AU,+61 2 9353 9000,https://www.avis.com/en/locations/au/ql/south-brisbane/d0a,Mo-Fr 08:00-16:00,Avis,Q791136
 17,bags_to_go_au,Brisbane West End,,West End,QLD,,AU,+61 7 3844 7025,,Mo-Fr 09:30-17:00; Sa 09:00-17:00; Su 10:00-16:00,Bags To Go,Q117745930
 21949496,bottlemart_au,Bottlemart Highgate Hill,,,QLD,,AU,+61 7 3844 5822,,,Bottlemart,Q102863175
 413102,commonwealth_bank_au,West End Brisbane,,South Brisbane,QLD,,AU,,,,Commonwealth Bank,Q285328
@@ -37,9 +40,12 @@ BNECY,marriott,Courtyard Brisbane South Bank,,Brisbane,QLD,,AU,+61 7 3120 0800,h
 https://www.nandos.com.au/restaurants/qld/southbank-bris,nandos,SOUTHBANK BRIS,,South Brisbane,QLD,,AU,+61 1300 626 367,https://www.nandos.com.au/restaurants/qld/southbank-bris,,Nando's,Q3472954
 9896792,night_owl_au,NightOwl Highgate Hill,"Shop 2, 34 Gladstone Road, Highgate Hil, QLD, 4101, AU",Highgate Hil,QLD,,AU,+61 7 3844 5132,https://nightowl.com.au/store-locator/?location=nightowl-highgate-hill-highgate-hil-qld,24/7,NightOwl,Q7033183
 9896795,night_owl_au,NightOwl West End,"Shop 1, 158 Boundary Street, West End, QLD, 4101, AU",West End,QLD,,AU,+61 429 782 365,https://nightowl.com.au/store-locator/?location=nightowl-west-end-west-end-qld,Mo-Fr 06:00-23:00; Sa 09:00-23:00; Su 06:00-23:00,NightOwl,Q7033183
+2419,ray_white_au_nz,Ray White West End,,West End,Queensland,,AU,+61 7 3844 4244,raywhitewestend.com.au,,Ray White,Q81077729
+2420,ray_white_au_nz,Ray White South Brisbane,,South Brisbane,Queensland,,AU,+61 7 3444 0055,http://raywhitesouthbrisbane.com.au/,,Ray White,Q81077729
 4137,seven_eleven_au,Southbank Tafe,,South Brisbane,QLD,,AU,+61 484 268 795,,24/7,7-Eleven,Q259340
 4044,seven_eleven_au,West End,,West End,QLD,,AU,+61 497 920 227,,24/7,7-Eleven,Q259340
 4144,seven_eleven_au,Vulture Street,,West End,QLD,,AU,+61 487 554 627,,24/7,7-Eleven,Q259340
+2508,snap_fitness,West End,10 Browning Street,West End,Queensland,,AU,+61 411 342 430,https://www.snapfitness.com/au/gyms/west-end,24/7,Snap Fitness,Q7547254
 1704,terry_white_chemmart_au,TerryWhite Chemmart West End,,West End,QLD,,AU,+61 7 3844 2501,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-west-end,Mo-Fr 08:00-19:00; Sa 08:00-16:00; Su 09:00-13:30,Terry White Chemmart,Q24089773
 2315,terry_white_chemmart_au,TerryWhite Chemmart Southbank,,South Brisbane,QLD,,AU,+61 7 3846 6091,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-southbank,Mo-Fr 08:00-18:30; Sa 09:00-17:30; Su 10:00-17:00,Terry White Chemmart,Q24089773
 3560,terry_white_chemmart_au,TerryWhite Chemmart West Village,,West End,QLD,,AU,+61 7 3844 3086,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-west-village,Mo-Fr 08:00-19:00; Sa 08:00-17:00; Su 09:00-17:00,Terry White Chemmart,Q24089773
@@ -56,6 +62,7 @@ TCCAUS0007,the_coffee_club_au,TCC - West End,"209 Boundary St, West End, QLD, Au
 ,visa,,,WEST END,QLD,,AU,,,,,
 ,visa,,,HIGHTGATE HILL,QLD,,AU,,,,,
 ,visa,,,HIGHTGATE HILL,QLD,,AU,,,,,
+,visa,,,SOUTH BRISBANE,QUEENSLAND,,AU,,,,,
 ,visa,,,EAST BRISBANE,QLD,,AU,,,,,
 ,visa,,,SOUTH BRISBANE,QLD,,AU,,,,,
 ,visa,,,SOUTH BRISBANE,QLD,,AU,,,,,

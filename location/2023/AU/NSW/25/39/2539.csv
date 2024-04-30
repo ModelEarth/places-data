@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406373,aldi_sud_au,ALDI Ulladulla,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/ulladulla/23-boree-street,"Mo-Fr 08:30-20:00; Sa-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
 AU-1326,anytime_fitness,Anytime Fitness,,Ulladulla,NSW,,AU,+61 2 4455 3471,https://anytimefitness.com.au/gyms/au-1326/ulladulla-nsw-2539/,,Anytime Fitness,Q4778364
 RED0004962,australia_post_au,,,KIOLOA,NSW,,AU,,,,Australia Post,Q1142936
 277659_PO,australia_post_au,BAWLEY POINT CPA,,BAWLEY POINT,NSW,,AU,+61 2 4457 1350,,,Australia Post,Q1142936
@@ -25,6 +26,7 @@ RED0004957,australia_post_au,,,LAKE CONJOLA,NSW,,AU,,,,Australia Post,Q1142936
 21949559,bottlemart_au,Marlin Hotel,,,NSW,,AU,+61 2 4455 1999,,,Bottlemart,Q102863175
 2242,bp,BP TERMEIL,,TERMEIL,NSW,,AU,+61 433 873 456,,24/7,BP,Q152057
 1072,bp,BP ULLADULLA,,Ulladulla,NSW,,AU,+61 2 4454 0325,,Mo-Fr 06:00-21:00; Sa-Su 07:00-20:00,BP,Q152057
+1119,carpet_court_au,Ulladulla Carpet Court,,Ulladulla,New South Wales,,AU,+61 2 4454 0360,https://www.carpetcourt.com.au/stores/nsw/ulladulla,Mo-Fr 09:00-17:00; Sa 09:00-12:00,Carpet Court,Q117156437
 63875,cellarbrations_au,CELLARBRATIONS AT MOLLYMOOK,,MOLLYMOOK,NSW,,AU,+61 2 4455 1911,,Mo-Su 10:00-20:00,Cellarbrations,Q109807592
 87109,cellarbrations_au,CELLARBRATIONS AT TABOURIE TUCKERBOX,,LAKE TABOURIE,NSW,,AU,+61 2 4457 3058,,Mo-Su 05:00-22:00,Cellarbrations,Q109807592
 845,coles_au,Coles Ulladulla,,Ulladulla,NSW,,AU,+61 2 4455 1722,,,Coles Supermarkets,Q1108172
@@ -46,6 +48,8 @@ https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/blue-
 https://www.nationalparks.nsw.gov.au/camping-and-accommodation/accommodation/pretty-beach-cabins,nsw_national_parks_and_wildlife_service_au,Pretty Beach cabins,,Pretty Beach,NSW,,AU,+61 2 4457 2019,https://www.nationalparks.nsw.gov.au/camping-and-accommodation/accommodation/pretty-beach-cabins,24/7,,
 OF2164,oporto_au,Ulladulla,,Ulladulla,NSW,,AU,+61 2 4415 6003,https://www.oporto.com.au/locations/ulladulla,Mo-Su 10:00-22:00,Oporto,Q4412342
 2000,petstock_au,Petstock Ulladulla,,Ulladulla,NSW,,AU,+61 2 4454 2840,https://www.petstock.com.au/pages/store/petstock-ulladulla,Mo-Fr 09:00-17:30; Sa 09:00-17:00; Su 09:30-16:00,Petstock,Q106540728
+61,ray_white_au_nz,Ray White Bendalong Manyana,,Bendalong,New South Wales,,AU,+61 2 4456 1500,http://www.raywhitebendalongmanyana.com.au/,,Ray White,Q81077729
+1706,ray_white_au_nz,Ray White Ulladulla,,Ulladulla,New South Wales,,AU,+61 2 4454 1333,http://raywhiteulladulla.com.au/,,Ray White,Q81077729
 3673,specsavers,Ulladulla,,Ulladulla,NSW,,AU,+61 2 4421 6811,https://www.specsavers.com.au/stores/ulladulla,,Specsavers,Q2000610
 3699,sportspower_au,Ulladulla,,Ulladulla,NSW,,AU,+61 2 4455 5950,https://www.sportspower.com.au/pages/sportspower-ulladulla,Mo-Fr 09:00-17:00; Sa 09:00-14:00,SportsPower,Q117747652
 3396,toyworld_au,Toyworld Ulladulla,,Ulladulla,NSW,,AU,+61 2 4455 2764,https://www.toyworld.com.au/pages/toyworld-ulladulla,Mo-Fr 09:00-17:00; Sa 09:00-14:00,Toyworld,Q95923071
@@ -56,6 +60,7 @@ OF2164,oporto_au,Ulladulla,,Ulladulla,NSW,,AU,+61 2 4415 6003,https://www.oporto
 ,visa,,,ULLADULLA,NSW,,AU,,,,,
 ,visa,,,ULLADULLA,NSW,,AU,,,,,
 ,visa,,,ULLADULLA,NSW,,AU,,,,,
+,visa,,,ULLADULLA,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,ULLADULLA,NSW,,AU,,,,,
 ,visa,,,LAKE CONJOLA,NSW,,AU,,,,,
 a226aa35014d71b7111a518d70155916,western_union,AUSTRALIA POST,,Burrill Lake,NSW,,AU,+61 1800 501 500,https://location.westernunion.com/au/nsw/burrill-lake/a226aa35014d71b7111a518d70155916,Mo-Fr 07:00-17:00; Sa-Su 07:00-13:00,Western Union,Q861042

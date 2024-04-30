@@ -1,4 +1,5 @@
 City,Place Name,Zipcode,Name
+Pesaro,avis,,unknown,Avis Italy Pesaro
 PESARO,bmw_group,,unknown,STILE SPA CAR POINT PESARO
 Fossombrone,brico_io_it,,unknown,FOSSOMBRONE
 unknown,conad_it,VIA ANTONIO GRAMSCI 9 61044 CANTIANO,unknown,Conad City
@@ -38,6 +39,7 @@ unknown,conad_it,Strada della Romagna 1 61012 GRADARA,unknown,Conad
 unknown,conad_it,VIA CANALE 41 61121 PESARO,unknown,Conad
 unknown,conad_it,Via della Robbia Luca 10 61121 PESARO,unknown,unknown
 unknown,conad_it,VIA ALDO MORO 4 61011 GABICCE MARE,unknown,Conad
+Pesaro,deichmann,,unknown,"DEICHMANN negozio Pesaro Loc. Torraccia, Via Yuri Gagarin"
 Pesaro,gamestop_it,,unknown,PESARO
 Fano,giunti_al_punto_it,Via Luigi Einaudi 30  61032 Fano PU,unknown,Libreria Giunti al Punto Fano
 ISOLA DEL PIANO,moneygram,,unknown,POSTE ITALIANE
@@ -64,6 +66,7 @@ unknown,remax_it,Via Ugolino de Pili 32 61032 Fano PU Italia,unknown,RE/MAX Oriz
 unknown,remax_it,Via Litoranea 156/B 61037 Mondolfo PU Italia,unknown,RE/MAX Orizzonti 2
 Pesaro,shell,,unknown,Pesaro
 unknown,skoda,,unknown,ENRICO BASTIANELLI & FIGLI SNC
+Pesaro,tigota_it,,unknown,Tigotà
 OSTERIA NUOVA - MONTELABB,visa,,unknown,unknown
 PESARO,visa,,unknown,unknown
 URBINO,visa,,unknown,unknown
@@ -110,4 +113,21 @@ BORGO SANTA MARIA,visa,,unknown,unknown
 FANO,visa,,unknown,unknown
 TAVULLIA,visa,,unknown,unknown
 GABICCE MARE,visa,,unknown,unknown
+Cagli,western_union,,unknown,CECCHINI ELENA
+Mercatino Conca,western_union,,unknown,MINI FABIO
+Urbania,western_union,,unknown,PAKISTAN MINIMARKET DI ABDULLAH MUHAMMAD
+Macerata Feltria,western_union,,unknown,IL TABACCAIO DI MANGANI CARLO
+Fermignano,western_union,,unknown,TOCCACIELI DOMENICO
+Urbino,western_union,,unknown,VIZI AND SFIZI DI ROTARU LUCIANA
+Pergola,western_union,,unknown,IL QUADRIFOGLIO DI AGOSTINI LUCA
+Fossombrone,western_union,,unknown,FILIPPETTI GIORGIO
+Pesaro,western_union,,unknown,ANYWHERE CALL S R L
+Montelabbate,western_union,,unknown,UGOCCIONI GRAZIELLA
+Vallefoglia,western_union,,unknown,BRIAMONTE ROSA
+Gradara,western_union,,unknown,DE GIORGI DARIO
+Terre Roveresche,western_union,,unknown,BARATTINI FEDERICA
+Cartoceto Lucrezia,western_union,,unknown,CAFFETTERIA PETER PAN DI FAVA GIOVANNI
+Fano,western_union,,unknown,ROSSI MATTEO
+Monte Porzio,western_union,,unknown,TARSI PAOLINI FEDERICA
+Mondolfo,western_union,,unknown,EURO PHONE CENTER DI MAHMUD SE
 Pesaro,yves_rocher_it,,unknown,Yves Rocher Italia

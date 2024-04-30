@@ -1,6 +1,8 @@
 City,Place Name,Zipcode,Name
 Ferrara,arcaplanet_it,,unknown,Arcaplanet
 Comacchio,arcaplanet_it,,unknown,Arcaplanet
+Ferrara,avis,,unknown,Avis Italy Ferrara
+Bari,avis,,unknown,Avis Italy Bari Airport
 FERRARA,bmw_group,,unknown,ERREEFFE GROUP SPA FERRARA MOTORI
 Cento,brico_io_it,,unknown,CENTO
 Comacchio,brico_io_it,,unknown,COMACCHIO
@@ -20,6 +22,9 @@ unknown,conad_it,VIA ARIANUOVA 43 44100 FERRARA,unknown,Conad City
 unknown,conad_it,VIA ERIDANO 12 44100 FERRARA,unknown,unknown
 unknown,conad_it,VIA ESTENSE 2 44020 FISCAGLIA,unknown,Conad City
 unknown,conad_it,VIA ROMA 3 44023 LAGOSANTO,unknown,Conad City
+Ferrara,dan_john,,unknown,Dan John Ferrara - Corso Martiri della Libertà
+Ferrara,deichmann,,unknown,DEICHMANN negozio Ferrara Via Copparo 132
+Cento (FE),deichmann,,unknown,"DEICHMANN negozio Cento (FE) Via Matteo Loves, 7"
 Porto Garibaldi,gamestop_it,,unknown,COMACCHIO - CC GALLERIE BENNET COMACCHIO
 Cento,gamestop_it,,unknown,CENTO
 Ferrara,gamestop_it,,unknown,FERRARA
@@ -42,6 +47,9 @@ unknown,remax_it,Via Bologna 120/A 44122 Ferrara FE Italia,unknown,RE/MAX House 
 unknown,remax_it,Viale Carducci 191/193 44029 Comacchio FE Italia,unknown,RE/MAX House Business 2
 Copparo,shell,,unknown,Copparo
 unknown,skoda,,unknown,ESTENSE MOTORI S.R.L.
+Asola,tigota_it,,unknown,Tigotà
+Ferrara,tigota_it,,unknown,Tigotà
+Ferrara,vans,,unknown,VANS STORE FERRARA
 POGGIO RENATICO,visa,,unknown,unknown
 CENTO,visa,,unknown,unknown
 TRESIGALLO,visa,,unknown,unknown
@@ -88,4 +96,17 @@ RO,visa,,unknown,unknown
 GORO,visa,,unknown,unknown
 MESOLA,visa,,unknown,unknown
 SERRAVALLE,visa,,unknown,unknown
+Cento,western_union,,unknown,TABACCHERIA FABIO E MICHELE DI A F
+Bondeno,western_union,,unknown,FAVARO PAOLA
+Poggio Renatico,western_union,,unknown,WU JING
+Ferrara,western_union,,unknown,DE VITTORIO MAURIZIO
+Vigarano Mainarda,western_union,,unknown,TABACCHERIA DI MANTOVANI MATTIA
+Argenta,western_union,,unknown,BULDRINI MARCO
+Portomaggiore,western_union,,unknown,CARLINI ALESSANDRA
+Berra,western_union,,unknown,GALLI GIORGIO
+Copparo,western_union,,unknown,BOSCARATO MATTEO
+Ostellato,western_union,,unknown,LOCHE FRANCESCO PIO
+Codigoro,western_union,,unknown,SCALAMBRA MAURO
+Mesola,western_union,,unknown,MODENA MARCO
+Comacchio,western_union,,unknown,MERLI DIANA
 Ferrara,yves_rocher_it,,unknown,Yves Rocher Italia

@@ -1,3 +1,46 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+FR003223,aldi_nord_fr,ALDI Sens,,Sens,Bourgogne-Franche-Comté,,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-20:00; Su 08:30-12:30,ALDI,Q41171373
+FR003024,aldi_nord_fr,ALDI Saint-Denis-lès-Sens,,Saint-Denis-lès-Sens,Bourgogne-Franche-Comté,,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-19:30,ALDI,Q41171373
+FRAA08028,audi,JEANNIN AUTOMOBILES SAS,"21, Rue des Carrieres, SENS, 89100",SENS,Bourgogne,,FR,+33 3 86 65 90 13,,,Audi,Q23317
+https://www.cic.fr:443/fr/agences/30087/33512/00/000,cic,CIC,,SENS,Bourgogne,,FR,+33 3 86 83 48 08,https://www.cic.fr:443/fr/agences/30087/33512/00/000,"Tu-We 08:30-12:15,13:30-18:00; Th 08:30-12:15,14:30-18:00; Fr 08:30-12:15,13:30-18:00; Sa 08:15-12:15",cic,Q746525
+0389t001t1,e_leclerc,Parapharmacie,,SAINT DENIS LES SENS,Bourgogne,,FR,+33 3 86 64 40 00,https://e.leclerc/mag/e-leclerc-saint-denis-les-sens,Mo-Th 09:00-19:30; Fr 09:00-20:00; Sa 08:30-19:30, E.Leclerc Parapharmacie,Q1273376
+0389t003t1,e_leclerc,Manège à bijoux,,SAINT DENIS LES SENS,Bourgogne,,FR,+33 3 86 64 40 00,https://e.leclerc/mag/e-leclerc-saint-denis-les-sens,Mo-Sa 08:30-20:00,Manège à Bijoux,Q1273376
+0389t008t1,e_leclerc,Station Service,,SAINT DENIS LES SENS,Bourgogne,,FR,+33 3 86 64 40 00,,24/7,E.Leclerc,Q1273376
+0389t010t1,e_leclerc,Auto,,SENS,Bourgogne,,FR,+33 3 86 64 64 24,https://e.leclerc/mag/e-leclerc-saint-denis-les-sens,"Mo-Fr 08:30-12:30,14:00-19:00; Sa 08:30-19:00",E.Leclerc,Q1273376
+0389t011t1,e_leclerc,Voyages,,SAINT DENIS LES SENS,Bourgogne,,FR,+33 3 86 64 05 41,https://e.leclerc/mag/e-leclerc-saint-denis-les-sens,"Mo-Sa 10:00-12:30,14:00-18:30",E.Leclerc,Q1273376
+0389t078t1,e_leclerc,Espace Culturel,,SAINT DENIS LES SENS,Bourgogne,,FR,+33 3 86 64 64 25,https://e.leclerc/mag/e-leclerc-saint-denis-les-sens,Mo-Sa 09:00-19:30,E.Leclerc Espace Culturel,Q1273376
+0389t083t1,e_leclerc,Une heure pour Soi,,SAINT DENIS LES SENS,Bourgogne,,FR,+33 3 86 83 03 79,https://e.leclerc/mag/e-leclerc-saint-denis-les-sens,Mo-Sa 09:00-19:30,Une Heure Pour Soi,Q1273376
+0389t101t1,e_leclerc,SAINT DENIS LES SENS,,SAINT DENIS LES SENS,Bourgogne,,FR,+33 3 86 64 40 00,https://e.leclerc/mag/e-leclerc-saint-denis-les-sens,Mo-Th 08:30-20:00; Fr 08:30-20:30; Sa 08:30-20:00,E.Leclerc,Q1273376
+0389t117t1,e_leclerc,Location,,SAINT DENIS LES SENS,Bourgogne,,FR,+33 3 86 64 64 24,https://e.leclerc/mag/e-leclerc-saint-denis-les-sens,"Mo-Fr 08:30-12:00,14:00-19:00; Sa 08:30-19:00",E.Leclerc Location,Q1273376
+0389t118t1,e_leclerc,Drive Maillot / Sens,,MAILLOT,Bourgogne,,FR,+33 3 86 64 40 00,https://e.leclerc/mag/e-leclerc-saint-denis-les-sens,Mo-Sa 08:00-19:30,E.Leclerc Drive,Q1273376
+0389t118t2,e_leclerc,Relais Sens,,SENS,Bourgogne,,FR,+33 3 86 66 51 56,https://e.leclerc/mag/e-leclerc-saint-denis-les-sens,Mo-Sa 08:30-19:00,E.Leclerc Drive,Q1273376
+https://local.fedex.com/#1017424336,fedex,,,St Clement,Bourgogne,,FR,,https://local.fedex.com/en-fr/st-clement/aufzb,,FedEx,Q459477
+https://local.fedex.com/#1017443834,fedex,,,Soucy,Bourgogne,,FR,,https://local.fedex.com/en-fr/soucy/aufno,,FedEx,Q459477
+https://local.fedex.com/#1017449128,fedex,,,Sens,Bourgogne,,FR,,https://local.fedex.com/en-fr/sens/aufqv,,FedEx,Q459477
+https://local.fedex.com/#1017452310,fedex,,,Sens,Bourgogne,,FR,,https://local.fedex.com/en-fr/sens/aufqb,,FedEx,Q459477
+https://local.fedex.com/#1017428943,fedex,,,Sens,Bourgogne,,FR,,https://local.fedex.com/en-fr/sens/aufoz,,FedEx,Q459477
+https://local.fedex.com/#1028507044,fedex,,,Sens,Bourgogne,,FR,,https://local.fedex.com/en-fr/sens/aufla,,FedEx,Q459477
+https://local.fedex.com/#1017425552,fedex,,,Sens,Bourgogne,,FR,,https://local.fedex.com/en-fr/sens/auffl,,FedEx,Q459477
+https://local.fedex.com/#1017451756,fedex,,,Nailly,Bourgogne,,FR,,https://local.fedex.com/en-fr/nailly/aufjh,,FedEx,Q459477
+https://local.fedex.com/#1017423422,fedex,,,Maillot,Bourgogne,,FR,,https://local.fedex.com/en-fr/maillot/aufuw,,FedEx,Q459477
+https://local.fedex.com/#1017428356,fedex,,,Gron,Bourgogne,,FR,,https://local.fedex.com/en-fr/gron/aufjk,,FedEx,Q459477
+875,grand_optical,Opticien SENS Générale d'Optique,,Sens,Bourgogne-Franche-Comté,,FR,+33 3 86 66 79 83,,Mo-Sa 09:00-19:00,Grand Optical,Q3113677
+449,grand_optical,Opticien Saint Denis Les Sens Générale d'Optique,,Saint-Denis-lès-Sens,Bourgogne-Franche-Comté,,FR,+33 3 79 51 00 15,,Mo-Sa 09:00-19:30,Grand Optical,Q3113677
+779,grand_optical,Opticien Sens GrandOptical,,Sens,Bourgogne-Franche-Comté,,FR,+33 3 86 65 06 55,,"Mo-Th 09:00-12:30,13:30-19:00; Fr-Sa 09:00-19:00",Grand Optical,Q3113677
+GS0046007,mercedes_benz,ETOILE 89,,SENS,Bourgogne-Franche-Comté,,FR,+33 3 86 83 15 00,https://www.groupechopard.mercedes-benz.fr,,Mercedes-Benz,Q36008
 995-08028,skoda,JEANNIN AUTOMOBILES SAS,,,BFC,,FR,,,,Skoda,Q29637
 995-01530,skoda,JEANNIN NEW CAR SAS,,,BFC,,FR,,,,Skoda,Q29637
+,visa,,,DIJON,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
+,visa,,,ST GEORGES SUR BAULCHE,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
+,visa,,,LANGRES,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
+,visa,,,ERVY-LE-CHATEL,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
+,visa,,,CERISIERS,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
+,visa,,,SENS,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
+,visa,,,SENS,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
+1e6af9d39ebb0d134f5297d901af181c,western_union,SENS CHAMPLAISANTS BP,,Sens,BOURGOGNE FRANCHE COMTE,,FR,(+33) 3631,https://location.westernunion.com/fr/bourgogne-franche-comte/sens/1e6af9d39ebb0d134f5297d901af181c,Mo-Fr 09:00-18:00; Sa 09:00-12:00,Western Union,Q861042
+f8d73018865ac1243f0b95ad869f15eb,western_union,TABAC LOTO PRESSE,,Sens,BOURGOGNE FRANCHE COMTE,,FR,+33 3 86 65 04 91,https://location.westernunion.com/fr/bourgogne-franche-comte/sens/f8d73018865ac1243f0b95ad869f15eb,Mo-Su 06:00-19:00,Western Union,Q861042
+e27ccadd47a8e5bba41c3838020272c2,western_union,SAINT CLEMENT BP,,Saint Clement,BOURGOGNE FRANCHE COMTE,,FR,(+33) 3631,https://location.westernunion.com/fr/bourgogne-franche-comte/saint-clement/e27ccadd47a8e5bba41c3838020272c2,Mo-Th 09:30-17:00; Fr-Sa 09:30-12:00,Western Union,Q861042
+60be2f47227b097e60d021eb9a9b7a91,western_union,EIRL LE CAFE ZYTHO,,Sens,BOURGOGNE FRANCHE COMTE,,FR,+33 3 86 88 37 20,https://location.westernunion.com/fr/bourgogne-franche-comte/sens/60be2f47227b097e60d021eb9a9b7a91,Mo-Fr 06:30-20:00; Sa 07:00-20:00,Western Union,Q861042
+531540d273cfe0971d14c442e73cae8e,western_union,EIRL ANTHONY DEBOUT,,Sens,BOURGOGNE FRANCHE COMTE,,FR,+33 3 86 64 53 87,https://location.westernunion.com/fr/bourgogne-franche-comte/sens/531540d273cfe0971d14c442e73cae8e,Mo-Sa 06:45-19:45; Su 08:30-12:45,Western Union,Q861042
+34dc39c2652db6a8438794c7a98b981d,western_union,TABAC DE LA MADELEINE,,Sens,BOURGOGNE FRANCHE COMTE,,FR,+33 9 83 76 64 74,https://location.westernunion.com/fr/bourgogne-franche-comte/sens/34dc39c2652db6a8438794c7a98b981d,Mo-Fr 07:30-19:00; Sa-Su 07:30-18:00,Western Union,Q861042
+9af306ac4960c7ea539c81b54e95d5e7,western_union,HS MOBILE CENTER,,Sens,BOURGOGNE FRANCHE COMTE,,FR,+33 9 73 26 34 14,https://location.westernunion.com/fr/bourgogne-franche-comte/sens/9af306ac4960c7ea539c81b54e95d5e7,Mo-Su 08:00-21:00,Western Union,Q861042

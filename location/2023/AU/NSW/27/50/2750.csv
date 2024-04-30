@@ -1,9 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 40,99_bikes_au,Penrith,,Penrith,NSW,,AU,+61 2 4761 9047,,Mo-Fr 09:00-06:00; Sa 09:00-05:00; Su 10:00-04:00,99 Bikes,Q110288298
+https://store.aldi.com.au/#25406686,aldi_sud_au,ALDI Penrith,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/penrith/201-205-high-street,Mo-We 08:30-20:00; Th 08:30-21:00; Fr-Su 08:30-20:00,ALDI,Q41171672
+https://store.aldi.com.au/#25408290,aldi_sud_au,ALDI Penrith Westfield,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/penrith-westfield/585-high-street,Mo-We 08:30-20:00; Th 08:30-21:00; Fr-Su 08:30-20:00,ALDI,Q41171672
+https://store.aldi.com.au/#25406411,aldi_sud_au,ALDI Emu Plains,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/emu-plains/cnr-great-western-highway-pyramid-street,Mo-We 08:30-20:00; Th 08:30-21:00; Fr-Su 08:30-20:00,ALDI,Q41171672
 13729871,ally_fashion_au,Penrith,,Penrith,NSW ,,AU,+61 2 4761 3019,,,Ally Fashion,Q19870623
 872,amcal_au,Amcal+ Pharmacy Emu Plains,"Lennox Village, Shop 15, Water Street, Emu Plains NSW 2750",Emu Plains,NSW,,AU,+61 2 4735 1303,https://amcal.com.au/store/872/NSW/amcal-plus-pharmacy-emu-plains/,Mo-We 09:00-18:00; Th 09:00-21:00; Fr 09:00-18:00; Sa 09:00-17:00; Su 09:15-16:00,Amcal,Q63367373
+937,angus_and_coote_au,Penrith,"SH 102 Westfield Penrith, 585 High Street, Penrith NSW 2750",Penrith,New South Wales,,AU,+61 2 4721 0390,https://www.anguscoote.com.au/stores/penrith,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Angus & Coote,Q18162112
 AU-1158,anytime_fitness,Anytime Fitness,,Penrith,NSW,,AU,+61 2 9135 6250,https://anytimefitness.com.au/gyms/au-1158/penrith-nsw-2750/,,Anytime Fitness,Q4778364
 AU-1364,anytime_fitness,Anytime Fitness,,Emu Plains,NSW,,AU,+61 2 4761 1067,https://anytimefitness.com.au/gyms/au-1364/emu-plains-nsw-2750/,,Anytime Fitness,Q4778364
+R440,apple,Apple Penrith,,Penrith,New South Wales,,AU,+61 2 4702 9400,https://www.apple.com/au/retail/penrith,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Apple,Q421253
 https://stores.ashleyfurniture.com/store/au/new-south-wales/penrith/9000119778/,ashley_furniture,"Ashley Penrith, NSW",,Penrith,NSW,,AU,+61 2 4732 6285,https://stores.ashleyfurniture.com/store/au/new-south-wales/penrith/9000119778/,,Ashley Furniture,Q4805437
 RED0005678,australia_post_au,,,CAMBRIDGE GARDENS,NSW,,AU,,,,Australia Post,Q1142936
 RED0005686,australia_post_au,,,EMU HEIGHTS,NSW,,AU,,,,Australia Post,Q1142936
@@ -50,6 +55,7 @@ RED0005701,australia_post_au,,,SOUTH PENRITH,NSW,,AU,,,,Australia Post,Q1142936
 https://www.bridgestone.com.au/stores/nsw/bridgestone-select-penrith-north,bridgestone_select,Bridgestone Select Penrith North,,Penrith,NSW,,AU,+61 2 4708 3044,https://www.bridgestone.com.au/stores/nsw/bridgestone-select-penrith-north/,Mo-Fr 08:00-17:00,Bridgestone Select Tyre & Auto,Q122420123
 697,burson_auto_parts_au,PENRITH,"112-114 BATT STREET, PENRITH NSW 2750, Australia",PENRITH,NSW,,AU,+61 2 4732 4088,,Mo-Fr 08:00-17:00; Sa 08:00-12:00,Burson Auto Parts,Q117075930
 17,camera_house_au,Penrith,"Shop 33 Westfield Shopping Centre, 585 High Street, Penrith, 2750, NSW",Penrith,NSW,,AU,+61 2 4732 2591,https://www.camerahouse.com.au/store/penrith,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Camera House,Q124062505
+1020,carpet_court_au,Penrith Carpet Court,,Penrith,New South Wales,,AU,+61 2 4731 1921,https://www.carpetcourt.com.au/stores/sydney/penrith,Mo-Fr 09:00-17:00; Sa 10:00-15:00,Carpet Court,Q117156437
 045,city_beach_au,Penrith,"City Beach Westfield Penrith Shopping Centre, Shop-95 585 High St.",Penrith,NSW,,AU,+61 2 4729 8000,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,City Beach,Q16958619
 1673,coles_au,Coles Express Jamisontown,,Jamisontown,NSW,,AU,+61 2 9883 0740,,,Coles Express,Q5144653
 7238,coles_au,Penrith,,Penrith,NSW,,AU,+61 2 4720 8400,,,1st Choice,Q4596269
@@ -80,12 +86,16 @@ AU286 Penrith,colette_by_colette_hayman_au,Penrith,,Penrith,NSW,,AU,+61 2 4704 8
 https://restaurants.fiveguys.com.au/#24824908,five_guys_au,Five Guys Penrith NSW,,Penrith,NSW,,AU,+61 2 8629 8855,https://restaurants.fiveguys.com.au/123-mulgoa-road,Mo-We 11:00-21:00; Th-Sa 11:00-22:00; Su 11:00-21:00,Five Guys,Q1131810
 3942568,forcast_au,Forcast Penrith,,Penrith,NSW,,AU,+61 2 4742 5325,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Forcast,Q118384540
 014-2048,forever_new,Forever New - Penrith  ,,Penrith,NSW,,AU,+61 2 4744 5001,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Forever New,Q119221929
+21PE,forty_winks_au,Forty Winks Penrith,,Penrith,New South Wales,,AU,+61 2 4733 0466,https://www.fortywinks.com.au/store-finder/nsw/penrith,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Forty Winks,Q106283438
+112,freedom_furniture,Freedom - Penrith,,Jamisontown,New South Wales,,AU,+61 2 9046 9440,https://www.freedom.com.au/store-finder/stores/112,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Freedom Furniture,Q5500546
 84,greencross_au,Penrith - Coreen Avenue,,Penrith,NSW,,AU,+61 2 4731 6044,https://www.petbarn.com.au/store-finder/penrith---coreen-avenue,Mo-We 08:30-18:00; Th 08:30-19:00; Fr 08:30-18:00; Sa 08:30-17:00; Su 11:00-17:00,Petbarn,Q104746468
 243,greencross_au,Penrith - Homemaker Centre,,Penrith,NSW,,AU,+61 2 4733 5930,https://www.petbarn.com.au/store-finder/penrith-homemaker-centre,Mo-We 08:30-18:00; Th 08:30-21:00; Fr 08:30-18:00; Sa 08:00-18:00; Su 09:00-17:00,Petbarn,Q104746468
 996,greencross_au,Greencross Vets Coreen Avenue,,Penrith,NSW,,AU,+61 2 4731 3055,https://www.petbarn.com.au/store-finder/greencross-vets-coreen-avenue,Mo-We 09:00-19:00; Th 09:00-20:00; Fr 09:00-19:00; Sa-Su 09:00-17:00,Greencross Vets,Q41179992
 1080,greencross_au,Penrith,,Penrith,NSW,,AU,+61 2 4731 6044,https://www.petbarn.com.au/store-finder/penrith,Mo-Th 08:30-18:00; Fr 08:30-19:00; Sa 08:30-17:00; Su 09:00-17:00,Petbarn,Q104746468
 103,grilld_au,Grill'd Penrith,,PENRITH,NSW,,AU,+61 2 4721 8300,,Mo-Th 10:30-22:00; Fr-Sa 10:30-22:30; Su 10:30-22:00,Grill'd,Q18165852
 827,guzmany_gomez,Penrith,,Penrith,NSW,,AU,+61 2 8014 8571,https://www.guzmanygomez.com.au/locations/Penrith/,Mo-Su 08:30-22:55,Guzman y Gomez,Q23019759
+11483,habitania_au,Habitania Penrith,"Shop 118, Westfield Penrith, 585 High Street",Penrith,New South Wales,,AU,+61 2 4707 7297,,Mo-We 09:00-05:30; Th 09:00-09:00; Fr 09:00-05:30; Sa 09:00-05:00; Su 10:00-05:00,Habitania,Q117923291
+84,hairhouse_au,Hairhouse Penrith,,Penrith,New South Wales,,AU,+61 2 4721 1052,https://www.hairhouse.com.au/stores/penrith,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Hairhouse,Q118383855
 216,house_au,House Penrith,,Penrith,NSW,,AU,+61 2 8747 8405,https://www.house.com.au/stores/house-penrith,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa-Su 09:00-17:00,House,Q117921987
 220,house_au,House Nepean Village,,Penrith,NSW,,AU,+61 2 7209 3749,https://www.house.com.au/stores/house-nepean-village,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,House,Q117921987
 3435,hungry_jacks,Penrith GreyGum,,Penrith,NSW,,AU,+61 2 4761 2900,,,Hungry Jack's,Q3036373
@@ -110,13 +120,23 @@ penrith,lj_hooker_au_nz,LJ Hooker Penrith,,PENRITH,NSW,,AU,+61 2 4732 2322,https
 772,myhouse_au,MyHouse Penrith,,Penrtih,NSW,,AU,+61 2 4732 2166,https://myhouse.com.au/stores/myhouse-penrith,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,MyHouse,Q28854270
 https://www.nandos.com.au/restaurants/nsw/penrith-westfield,nandos,PENRITH WESTFIELD,,Penrith,NSW,,AU,+61 1300 626 367,https://www.nandos.com.au/restaurants/nsw/penrith-westfield,,Nando's,Q3472954
 NMA30419,nissan_europe,Penrith Nissan,,PENRITH,NSW,,AU,+61 2 4724 5555,http://www.penrithnissan.com.au,,Nissan,Q20165
+48,novo_au,Novo Penrith,,Penrith,New South Wales,,AU,+61 2 4732 4130,,,NOVO,Q120669012
 W210,officeworks_au,Penrith Officeworks,,South Penrith,NSW,,AU,+61 2 4720 4300,https://www.officeworks.com.au/shop/officeworks/storepage/W210/NSW/South Penrith,Mo-Fr 07:00-21:00; Sa 08:00-18:00; Su 09:00-18:00,Officeworks,Q7079486
 OF2418,oporto_au,Penrith,,Penrith,NSW,,AU,+61 2 4722 5979,https://www.oporto.com.au/locations/penrith,Mo-We 09:00-17:00; Th 09:00-20:30; Fr-Sa 09:00-17:00; Su 09:30-17:00,Oporto,Q4412342
 OF2464,oporto_au,Penrith DTR,,Penrith,NSW,,AU,+61 2 9121 3946,https://www.oporto.com.au/locations/penrith-dtr,Mo-We 08:00-22:00; Th-Sa 08:00-00:00; Su 08:00-22:00,Oporto,Q4412342
 2104,petstock_au,Petstock Penrith,,Jamisontown,NSW,,AU,+61 2 4761 0536,https://www.petstock.com.au/pages/store/petstock-penrith,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Petstock,Q106540728
 2063,pillow_talk_au,Penrith,,Jamisontown,NSW,,AU,+61 2 4721 3861,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Pillow Talk,Q120648495
 https://www.qbd.com.au/locations/penrith/,qbd_books_au,QBD Books - Penrith,,Penrith,NSW,,AU,+61 2 4761 0205,https://www.qbd.com.au/locations/penrith/,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,QBD Books,Q7270909
+3751,ray_white_au_nz,Ray White Emu Plains,,Emu Plains,New South Wales,,AU,+61 2 4712 8089,raywhiteemuplains.com.au,,Ray White,Q81077729
+560,ray_white_au_nz,Ray White Nepean Group,,Penrith,New South Wales,,AU,+61 2 4737 9911,https://rwng.com.au/,,Ray White,Q81077729
 2740,red_rooster_au,Red Rooster Penrith Kendall St,,Penrith,NSW,,AU,+61 2 4731 5597,https://redrooster.com.au/locations/penrith/,Mo-Su 10:00-22:00,Red Rooster,Q376466
+JB-101,retail_apparel_group,Johnny Bigg Penrith ,"Shop 220/21, Westfield Penrith, 585 High St",Penrith,New South Wales,,AU,+61 2 7923 5634,https://www.johnnybigg.com.au/au/store/penrith,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Johnny Bigg,Q113469024
+YD-622,retail_apparel_group,yd. Penrith,"Shop 319 Westfield Penrith, 585 High St, Penrith Nsw 2750",Penrith,New South Wales,,AU,+61 2 7923 5635,https://www.yd.com.au/au/store/penrith,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,yd.,Q113469019
+TC-118,retail_apparel_group,Tarocash Penrith,"Shop 281, Westfield Penrith, 585 High Street",Penrith,New South Wales,,AU,+61 2 7923 5632,https://www.tarocash.com.au/au/store/penrith,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Tarocash,Q7686519
+RW-131,retail_apparel_group,Rockwear Nepean Village,"Shop SP020 Nepean Village, Cnr Woodriff & Station Streets",Penrith,New South Wales,,AU,+61 2 7203 5261,https://www.rockwear.com.au/store/nepean,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Rockwear,Q113469029
+RW-110,retail_apparel_group,Rockwear Penrith,"Westfield Penrith Shop 299, 585 High Street",Penrith,New South Wales,,AU,+61 2 9121 3920,https://www.rockwear.com.au/store/penrith,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Rockwear,Q113469029
+CN-138,retail_apparel_group,Connor Nepean,"Shop SP019 Nepean Centre, Cnr Station and Woodriff Street",Penrith,New South Wales,,AU,+61 2 7923 5667,https://www.connor.com.au/au/store/nepean,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Connor,Q113468988
+CN-103,retail_apparel_group,Connor Penrith,"Shop 230, 585 High Street",Penrith,New South Wales,,AU,+61 2 7923 5633,https://www.connor.com.au/au/store/penrith,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Connor,Q113468988
 211,rsea_safety_au,RSEA Safety Penrith,,Jamisontown,NSW,,AU,+61 2 9717 5060,https://www.rsea.com.au/store-locator/nsw/jamisontown,Mo-Fr 08:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,RSEA Safety,Q122418895
 2158,seven_eleven_au,Emu Plains,,Emu Plains,NSW,,AU,+61 2 4735 4976,,24/7,7-Eleven,Q259340
 2100,seven_eleven_au,Penrith,,Penrith,NSW,,AU,+61 2 4721 0603,,24/7,7-Eleven,Q259340
@@ -127,6 +147,7 @@ Penrith-Plaza,shaver_shop,Penrith Plaza,,Penrith,NSW,,AU,+61 2 4732 2744,https:/
 19776885,sheike_au,Penrith,,Penrith,NSW,,AU,+61 2 4712 8031,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,SHEIKE,Q117747877
 10110837,shell,SHELL COLES EXPRESS JAMISONTOWN,,JAMISONTOWN,NSW,,AU,+61 2 9883 0740,https://find.shell.com/au/fuel/10110837-shell-coles-express-jamisontown,,Shell,Q110716465
 959-23132,skoda,"Penrith Škoda, Penrith (NSW)",,,NSW,,AU,,,,Skoda,Q29637
+8615,snap_fitness,Penrith,"Shop C05, 2 Lord Sheffield Circuit",Penrith,New South Wales,,AU,+61 406 892 899,https://www.snapfitness.com/au/gyms/penrith,24/7,Snap Fitness,Q7547254
 NPNR,spendless_au,Penrith,,Penrith,NSW,,AU,+61 2 4732 6394,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Spendless,Q120668938
 NNPN,spendless_au,Nepean Village,,Penrith,NSW,,AU,+61 2 4721 8910,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Spendless,Q120668938
 2274,sportsgirl_au,PENRITH,,Penrith,NSW,,AU,+61 2 4721 4590,/store-locator/nsw/penrith-2274,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Sportsgirl,Q7579970
@@ -139,11 +160,13 @@ U3RvcmU6OA==,sydney_tools_au,Penrith,,Jamisontown,NSW,,AU,+61 2 4749 5400,https:
 CY2B,telstra_au,Penrith,,Penrith,NSW,,AU,+61 1800 721 549,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Telstra,Q721162
 3548,terry_white_chemmart_au,TerryWhite Chemmart Penrith Medical,,Penrith,NSW,,AU,+61 2 4722 4711,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-penrith-medical,Mo-Fr 08:30-19:00,Terry White Chemmart,Q24089773
 1412,terry_white_chemmart_au,TerryWhite Chemmart Penrith Compounding,,Penrith,NSW,,AU,+61 2 4721 2422,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-penrith-compounding,Mo-Fr 08:30-17:30; Sa 09:00-15:00; Su 09:30-14:00,Terry White Chemmart,Q24089773
+8796389965847,thebodyshop,Penrith,,"Penrith, N",New South Wales,,AU,,https://www.thebodyshop.com/en-au/store-details/penrith/6532,,The Body Shop,Q837851
 17,the_cheesecake_shop,Penrith ,"1/251 High Street, Penrith, NSW, 2750",,NSW,,AU,+61 2 4721 1404,https://www.cheesecake.com.au/find-bakery/penrith/,Mo-Sa 09:00-20:00; Su 09:00-19:00,The Cheesecake Shop,Q117717103
 TCCAUS0249,the_coffee_club_au,TCC - Centro Nepean,"SP006, Nepean Village Shopping Centre, Cnr Station & Woodriff Streets, Penrith, NSW, Australia, 2750",Penrith,NSW,,AU,+61 2 4724 2601,https://coffeeclub.com.au/pages/store-details?country=Australia&name=centro-nepean,Mo-Sa 07:00-18:00; Su 08:00-17:00,The Coffee Club,Q7726599
 TCCAUS0208,the_coffee_club_au,TCC - Nepean River NSW,"78 - 88 Tench Ave, Penrith, NSW, Australia, 2750",Penrith,NSW,,AU,+61 2 4724 9701,https://coffeeclub.com.au/pages/store-details?country=Australia&name=nepean-river,Mo-We 07:00-17:00; Th-Sa 07:00-21:00; Su 07:00-18:00,The Coffee Club,Q7726599
 TCCAUS0124,the_coffee_club_au,TCC - Penrith Plaza,"L01-124 Westfield Penrith, 585 High St, Penrith, NSW, Australia, 2750",Penrith,NSW,,AU,+61 2 4734 5201,https://coffeeclub.com.au/pages/store-details?country=Australia&name=penrith-plaza,Mo-We 07:00-17:30; Th 07:00-21:00; Fr 07:00-17:30; Sa 07:00-17:00; Su 08:00-17:00,The Coffee Club,Q7726599
 https://www.thegoodguys.com.au/penrith,the_good_guys_au,The Good Guys Penrith,,Penrith,NSW,,AU,+61 2 4732 0000,https://www.thegoodguys.com.au/penrith,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,The Good Guys,Q7737217
+639,total_tools_au,Total Tools Penrith,,Penrith,New South Wales,,AU,+61 2 4724 6000,https://www.totaltools.com.au/storelocator/penrith,Mo-We 07:30-17:30; Th 07:30-19:30; Fr 07:30-17:30; Sa 08:00-16:00; Su 09:00-15:00,Total Tools,Q116779059
 2249,tradelink_au,Penrith,"139 Coreen Avenue, Penrith NSW 2750",Penrith,NSW,,AU,+61 2 4726 4800,,Mo-Fr 06:30-16:30; Sa 07:30-11:30,Tradelink,Q120648432
 fa888f32-4e5c-49e6-9d32-e5d5c8353d07,travelex,"Westfield Shopping Centre, Penrith","Kiosk 13, Ground Level Westfield Shopping Centre  585 High Street, Penrith, 2750",Penrith,NSW,,AU,+61 2 4722 5790,penrith/0244,,Travelex,Q2337964
 ,tyrepower_au,Tyrepower Penrith,,Penrith,NSW,,AU,+61 2 4732 5591,https://tyrepowerpenrith.com.au/,,Tyrepower,Q108855867
@@ -163,15 +186,18 @@ fa888f32-4e5c-49e6-9d32-e5d5c8353d07,travelex,"Westfield Shopping Centre, Penrit
 ,visa,,,PENRITH,NSW,,AU,,,,,
 ,visa,,,PENRITH,NSW,,AU,,,,,
 ,visa,,,PENRITH,NSW,,AU,,,,,
+,visa,,,PENRITH,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,PENRITH,NSW,,AU,,,,,
 ,visa,,,PENRITH,NSW,,AU,,,,,
 ,visa,,,PENRITH,NSW,,AU,,,,,
 ,visa,,,PENRITH,NSW,,AU,,,,,
 ,visa,,,PENRITH,NSW,,AU,,,,,
+,visa,,,PENRITH,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,PENRITH,NSW,,AU,,,,,
 ,visa,,,PENRITH,NSW,,AU,,,,,
 ,visa,,,PENRITH,NSW,,AU,,,,,
 ,visa,,,PENRITH,NSW,,AU,,,,,
+,visa,,,PENRITH,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,PENRITH,NSW,,AU,,,,,
 ,visa,,,PENRITH,NSW,,AU,,,,,
 ,visa,,,PENRITH,NSW,,AU,,,,,
@@ -193,6 +219,7 @@ fa888f32-4e5c-49e6-9d32-e5d5c8353d07,travelex,"Westfield Shopping Centre, Penrit
 ,visa,,,PENRITH,NSW,,AU,,,,,
 ,visa,,,CRANEBROOK,NSW,,AU,,,,,
 ,visa,,,MT DRUITT,NSW,,AU,,,,,
+02cdcb64c96fb08dcd5e2a71072b0812,western_union,FRIENDLY GROCER PENRITH,,Penrith South,NEW SOUTH WALES,,AU,+61 1800 501 500,https://location.westernunion.com/au/new-south-wales/penrith-south/02cdcb64c96fb08dcd5e2a71072b0812,Mo-Su 06:00-19:00,Western Union,Q861042
 ae66c5d18fd921009ef165959bb0abf9,western_union,AUSTRALIA POST,,Emu Plains,NSW,,AU,+61 1800 501 500,https://location.westernunion.com/au/nsw/emu-plains/ae66c5d18fd921009ef165959bb0abf9,Mo-Fr 09:00-17:00; Sa 09:00-12:00,Western Union,Q861042
 866848736d3ed0a661c1e42a81cd8c35,western_union,AUSTRALIA POST,,Penrith,NSW,,AU,+61 1800 501 500,https://location.westernunion.com/au/nsw/penrith/866848736d3ed0a661c1e42a81cd8c35,Mo-Fr 08:30-17:00; Sa 09:30-13:00,Western Union,Q861042
 a25d6a7cb1a9a9168c5a17a1d48f3338,western_union,AUSTRALIA POST,,Penrith,NSW,,AU,+61 1800 501 500,https://location.westernunion.com/au/nsw/penrith/a25d6a7cb1a9a9168c5a17a1d48f3338,Mo-Fr 09:00-17:00; Sa 09:00-13:00,Western Union,Q861042

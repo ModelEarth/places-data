@@ -1,7 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 28,99_bikes_au,Castle Hill,,Castle Hill,NSW,,AU,+61 2 7809 4939,,Mo-Fr 09:00-06:00; Sa 09:00-05:00; Su 10:00-04:00,99 Bikes,Q110288298
+https://store.aldi.com.au/#25406464,aldi_sud_au,ALDI Castle Hill,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/castle-hill/6-14-s-castle-street,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr-Su 08:30-20:00",ALDI,Q41171672
+936,angus_and_coote_au,Castle Towers,"SH 338 Castle Towers, 6-14 Castle Street, Castle Hill NSW 2154",Castle Hill,New South Wales,,AU,+61 2 9899 9933,https://www.anguscoote.com.au/stores/castle-towers,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Angus & Coote,Q18162112
 AU-1449,anytime_fitness,Anytime Fitness,,Castle Hill,NSW,,AU,+61 2 9894 6670,https://anytimefitness.com.au/gyms/au-1449/castle-hill-nsw-2154/,,Anytime Fitness,Q4778364
 AU-1090,anytime_fitness,Anytime Fitness,,Castle Hill,NSW,,AU,+61 2 9659 9588,https://anytimefitness.com.au/gyms/au-1090/castle-hill-nsw-2154/,,Anytime Fitness,Q4778364
+R344,apple,Apple Castle Towers,,Castle Hill,New South Wales,,AU,+61 2 8864 0800,https://www.apple.com/au/retail/castletowers,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Apple,Q421253
 RED0002876,australia_post_au,,,CASTLE HILL,NSW,,AU,,,,Australia Post,Q1142936
 RED0002875,australia_post_au,,,CASTLE HILL,NSW,,AU,,,,Australia Post,Q1142936
 RED0002879,australia_post_au,,,CASTLE HILL,NSW,,AU,,,,Australia Post,Q1142936
@@ -23,6 +26,7 @@ https://www.bedshed.com.au/find-a-store/bedshed-castle-hill,bedshed_au,Bedshed C
 https://www.bridgestone.com.au/stores/nsw/bridgestone-select-castle-hill,bridgestone_select,Bridgestone Select Castle Hill,,Castle Hill,NSW,,AU,+61 2 9659 6044,https://www.bridgestone.com.au/stores/nsw/bridgestone-select-castle-hill/,Mo-Fr 08:00-17:00; Sa 08:00-13:00,Bridgestone Select Tyre & Auto,Q122420123
 658,burson_auto_parts_au,CASTLE HILL,"6/15 CARRINGTON ROAD, CASTLE HILL NSW 2154, Australia",CASTLE HILL,NSW,,AU,+61 2 9659 0400,,Mo-Fr 08:00-17:00; Sa 08:00-12:00,Burson Auto Parts,Q117075930
 6,camera_house_au,Castle Hill,"Shop 250A Castle Towers Shopping Centre, 6 Castle Street, Castle Hill, 2154, NSW",Castle Hill,NSW,,AU,9894 5006,https://www.camerahouse.com.au/store/castle-hill,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Camera House,Q124062505
+723,carpet_court_au,Castle Hill Carpet Court,,Castle Hill,New South Wales,,AU,+61 2 9899 8466,https://www.carpetcourt.com.au/stores/sydney/castle-hill,Mo-Fr 09:00-17:00; Sa 09:00-16:00; Su 10:00-16:00,Carpet Court,Q117156437
 AU293 Castle Towers,colette_by_colette_hayman_au,Castle Towers,,Castle Hill,NSW,,AU,+61 2 8677 0094,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Colette by Colette Hayman,Q117746003
 234703,commonwealth_bank_au,Castle Twrs Cstle Hill,,Castle Hill,NSW,,AU,,,,Commonwealth Bank,Q285328
 234701,commonwealth_bank_au,Castle Twrs Cstle Hill,,Castle Hill,NSW,,AU,,,,Commonwealth Bank,Q285328
@@ -35,12 +39,17 @@ AU293 Castle Towers,colette_by_colette_hayman_au,Castle Towers,,Castle Hill,NSW,
 383,dusk_au,dusk Castle Hill,,Castle Hill,NSW,,AU,,https://www.dusk.com.au/store-locator/dusk-castle-hill/,,dusk,Q120669167
 54,early_settler,Castle Hill,,Castle Hill,NSW,,AU,+61 2 9059 5859,https://earlysettler.com.au/pages/early-settler-castle-hill,Mo-Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Early Settler,Q111080173
 6172169,exxonmobil,7-Eleven Castle Hill,,Castle Hill,NSW,,AU,+61 2 9659 2516,https://www.mobil.com.au/en-au/find-station/mobil-castlehill-nsw-castlehill-6172169,24/7,Mobil,Q109676002
+218,fantastic_furniture_au,Castle Hill,"Hills Homemaker Centre, 6 Victoria Avenue, Castle Hill, New South Wales, 2154",Castle Hill,New South Wales,,AU,+61 2 9634 7300,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Fantastic Furniture,Q18164803
 494,first_national_real_estate_au,First National Real Estate Homeway,,Castle Hill,NSW,,AU,+61 2 9634 2222,https://www.firstnational.com.au/pages/real-estate/office/494/first-national-real-estate-homeway,,First National Real Estate,Q122888198
 /clubs/castle-hill/,fitness_first_au,Castle Hill,,Castle Hill,Nsw,,AU,+61 2 9762 1600,https://www.fitnessfirst.com.au/clubs/castle-hill/,,Fitness First,Q127120
 014-2041,forever_new,Forever New - Castle Towers ,,Castle Hill,NSW,,AU,+61 2 9634 3348,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Forever New,Q119221929
+014-2125,forever_new,Forever New at David Jones Castle Towers,,Sydney,New South Wales,,AU,,,Mo-We 09:30-17:30; Th 09:30-21:00; Fr 09:30-17:30; Sa 09:00-17:30; Su 10:00-17:30,Forever New,Q119221929
+21CH,forty_winks_au,Forty Winks Castle Hill,,Castle Hill,New South Wales,,AU,+61 2 9634 4788,https://www.fortywinks.com.au/store-finder/nsw/castle-hill,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Forty Winks,Q106283438
+115,freedom_furniture,Freedom- Castle Hill,,Castle Hill,New South Wales,,AU,+61 2 9046 9460,https://www.freedom.com.au/store-finder/stores/115,Mo-We 09:00-17:30; Th 09:00-20:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Freedom Furniture,Q5500546
 574,gloria_jeans_coffees_au,Gloria Jean’s Coffees  Castle Hill Homemaker,"Shop 53, Hills Homemaker Centre",CASTLE HILL,NSW,,AU,+61 2 9634 6744,,,Gloria Jean's Coffees,Q2666365
 96,greencross_au,Castle Hill,,Castle Hill,NSW,,AU,+61 2 9899 7122,https://www.petbarn.com.au/store-finder/castle-hill,Mo-We 08:30-18:00; Th 08:30-19:00; Fr 08:30-18:00; Sa 08:30-17:00; Su 09:00-17:00,Petbarn,Q104746468
 920,guzmany_gomez,Castle Towers,,Castle Hills,NSW,,AU,+61 2 8859 0365,https://www.guzmanygomez.com.au/locations/Castle-Towers/,Mo-Su 10:00-22:55,Guzman y Gomez,Q23019759
+68,hairhouse_au,Hairhouse Castle Towers,,Castle Hill,New South Wales,,AU,+61 2 9634 1277,https://www.hairhouse.com.au/stores/castle-towers,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Hairhouse,Q118383855
 85,industrie_au,Castle Hill,,Castle Hill,NSW,,AU,+61 2 9139 1327,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 09:30-17:30,Industrie,Q117746099
 215,jbhifi,Castle Hill HOME,,Castle Hill,NSW,,AU,+61 2 8841 5100,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-18:00; Su 10:00-17:00,JB Hi-Fi,Q3310113
 192,jbhifi,Castle Towers,,Castle Hill,NSW,,AU,+61 2 8853 0100,,Mo-We 09:00-18:00; Th 09:00-21:00; Fr-Sa 09:00-18:00; Su 10:00-17:00,JB Hi-Fi,Q3310113
@@ -61,15 +70,24 @@ https://www.kss.com.au:443/locations/nsw/sydney-hills-district/castle-hill-stora
 9500122,mcdonalds_qstore,CASTLE HILL NSW,,Castle Hill,NSW,,AU,+61 2 9680 2312,,24/7,McDonald's,Q38076
 9501845,mcdonalds_qstore,Castle Towers II,,Castle Hill,NSW,,AU,+61 2 8855 1000,,Mo 07:30-20:00; Tu-We 07:30-21:00; Th 07:30-21:30; Fr 07:30-21:00; Sa 07:00-21:00; Su 08:30-20:00,McDonald's,Q38076
 https://www.mcgrath.com.au/offices/388-castle-hill,mcgrath_au,McGrath Castle Hill,,Castle Hill,NSW,,AU,+61 2 9680 5900,https://www.mcgrath.com.au/offices/388-castle-hill,Mo-Fr 08:30-17:30; Sa 09:00-14:00,McGrath,Q105290661
+GS0077078,mercedes_benz,Grand Motors Group NSW Pty Ltd as trustee for Grand Motors Group Sydney Unit Trust,,Castle Hill,New South Wales,,AU,+61 2 8841 3333,http://www.mbcastlehill.com.au,Mo-Fr 08:30-17:30; Sa 09:00-17:00; Su 10:00-17:00,Mercedes-Benz,Q36008
 771,myhouse_au,MYHOUSE - Castle Hill,,Castle Hill,NSW,,AU,+61 2 8850 5559,https://myhouse.com.au/stores/myhouse-castle-hill,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,MyHouse,Q28854270
 225,m_j_bale_au,Castle Towers NSW,,Castle Hill,NSW,,AU,+61 2 9137 4962,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:30-17:30; Sa 09:00-17:00; Su 10:00-17:00,M.J. Bale,Q97516243
+36071416-37d7-46e6-8948-3069f60c40f0,nike,Nike Castle Towers,,Castle Hill,New South Wales,,AU,+61 2 9680 4567,https://www.nike.com/retail/s/nike-castle-towers,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Nike,Q483915
 NMA30594,nissan_europe,Castle Hill Nissan,,CASTLE HILL,NSW,,AU,+61 2 9898 6800,http://www.castlehillnissan.com.au,,Nissan,Q20165
+58,novo_au,Novo Castle Towers,,Castle Hill,New South Wales,,AU,+61 2 9680 7830,,,NOVO,Q120669012
 7,nutrition_warehouse_au,Castle Hill,,Castle Hill,NSW,,AU,+61 2 9894 5949,https://www.nutritionwarehouse.com.au/pages/castle-hill-vitamins-and-supplements,Mo-We 09:00-18:00; Th 09:00-19:00; Fr 09:00-18:00; Sa 09:00-17:00; Su 10:00-16:00,Nutrition Warehouse,Q117747424
 W234,officeworks_au,Castle Hill Officeworks,,Castle Hill,NSW,,AU,+61 2 9846 1300,https://www.officeworks.com.au/shop/officeworks/storepage/W234/NSW/Castle Hill,Mo-Fr 07:00-21:00; Sa 08:00-18:00; Su 09:00-18:00,Officeworks,Q7079486
 OF2493,oporto_au,Castle Towers Lv1,,Castle Hills,NSW,,AU,+61 2 7923 5680,https://www.oporto.com.au/locations/castle-towers-lv1,Mo-We 09:30-19:00; Th 09:30-21:00; Fr-Sa 09:30-19:00; Su 09:30-18:00,Oporto,Q4412342
 19206497,pop_mart_au,POP MART Castle Towers Robo Shop,,Castle Hill,NSW,,AU,,,,POP MART,Q97180096
+267,ray_white_au_nz,Ray White Castle Hill,,Castle Hill,New South Wales,,AU,+61 2 9680 2255,http://www.raywhitecastlehill.com.au/,,Ray White,Q81077729
+RW-105,retail_apparel_group,Rockwear Castle Hill,"Shop 408, Castle Towers, 14/6 Old Castle Hill Road",Castle Hill,New South Wales,,AU,+61 2 7923 5670,https://www.rockwear.com.au/store/castle-towers,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Rockwear,Q113469029
+YD-609,retail_apparel_group,yd. Castle Hill,"Shop 319, Castle Towers, Castle Street",Castle Hill,New South Wales,,AU,+61 2 7923 5671,https://www.yd.com.au/au/store/castle_hill,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,yd.,Q113469019
+TC-106,retail_apparel_group,Tarocash Castle Hill,"Shop 442, Castle Towers, 6-14 Old Castle Hill Rd",Castle Hill,New South Wales,,AU,+61 2 7923 5687,https://www.tarocash.com.au/au/store/castle-hill,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:00-17:00,Tarocash,Q7686519
+CN-108,retail_apparel_group,Connor Castle Hill,"Shop 443 Castle Towers S/C, 6-14 Castle Street",Castle Hill,New South Wales,,AU,+61 2 7923 5669,https://www.connor.com.au/au/store/castle-hill,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Connor,Q113468988
 2169,seven_eleven_au,Castle Hill,,Castle Hill,NSW,,AU,+61 2 9659 2516,,24/7,7-Eleven,Q259340
 Castle-Towers,shaver_shop,Castle Towers,,Castle Hill,NSW,,AU,+61 2 8850 6927,https://www.shavershop.com.au/stores/NSW/Castle-Towers,Mo-We 09:00-17:30; Th 09:00-18:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Shaver Shop,Q119443589
+2707,snap_fitness,Castle Hill,"Shop 126, Castle Mall Shopping Centre",Castle Hill,New South Wales,,AU,+61 478 777 627,https://www.snapfitness.com/au/gyms/castle-hill,24/7,Snap Fitness,Q7547254
 12300,sportscraft,Castle Towers,,Castle Hill,NSW,,AU,+61 2 8898 0636,https://www.sportscraft.com.au/store-locator/store-details?id=12300,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Sportscraft,Q7579966
 12105,sportscraft,David Jones Castle Hill,,Castle Hill,NSW,,AU,+61 2 9842 5222,https://www.sportscraft.com.au/store-locator/store-details?id=12105,Mo-We 09:30-17:30; Th 09:30-20:00; Fr 09:30-18:00; Sa 09:00-18:00; Su 09:30-18:00,Sportscraft,Q7579966
 12104,sportscraft,David Jones Castle Hill,,Castle Hill,NSW,,AU,+61 2 9842 5222,https://www.sportscraft.com.au/store-locator/store-details?id=12104,Mo-We 09:30-17:30; Th 09:30-20:00; Fr 09:30-18:00; Sa 09:00-18:00; Su 09:30-18:00,Sportscraft,Q7579966
@@ -80,7 +98,9 @@ U3RvcmU6NA==,sydney_tools_au,Castle Hill,,Castle Hill,NSW,,AU,+61 2 9899 7005,ht
 48,t2,T2 - Castle Towers,,Castle Hill,NSW,,AU,+61 2 9659 1076,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,T2,Q48802134
 LA0W,telstra_au,Castle Hill,,Castle Hill,NSW,,AU,+61 1800 721 385,,Mo-We 09:00-17:00; Th 09:00-21:00; Fr-Sa 09:00-17:00; Su 10:00-17:00,Telstra,Q721162
 3501,terry_white_chemmart_au,TerryWhite Chemmart Knightsbridge,,Castle Hill,NSW,,AU,+61 2 9680 3252,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-knightsbridge,Mo-Fr 08:30-18:30; Sa 08:30-16:00; Su 09:00-14:00,Terry White Chemmart,Q24089773
+8796389048343,thebodyshop,Castle Towers,,Castle Hil,New South Wales,,AU,,https://www.thebodyshop.com/en-au/store-details/castle-towers/5077,,The Body Shop,Q837851
 https://www.thegoodguys.com.au/castle-hill,the_good_guys_au,The Good Guys Castle Hill,,Castle Hill,NSW,,AU,+61 2 9846 6300,https://www.thegoodguys.com.au/castle-hill,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,The Good Guys,Q7737217
+668,total_tools_au,Total Tools Castle Hill,,Castle Hill,New South Wales,,AU,+61 2 9157 9090,https://www.totaltools.com.au/storelocator/castle-hill,Mo-We 07:30-17:30; Th 07:30-19:00; Fr 07:30-17:30; Sa 08:00-16:00; Su 09:00-16:00,Total Tools,Q116779059
 2279,tradelink_au,Castle Hill,"Unit 1/4 Victoria Ave, Castle Hill NSW 2154",Castle Hill,NSW,,AU,+61 2 8848 6200,,Mo-Fr 06:30-16:30; Sa 07:30-11:30,Tradelink,Q120648432
 2279S,tradelink_au,Castle Hill Showroom,"unit 4/19 Victoria Avenue, Castle Hill NSW, Australia",Castle Hill,NSW,,AU,+61 2 8848 6220,,,Tradelink,Q120648432
 4b94e44f-f101-47cb-9230-c2161ca7ef24,travelex,Castle Towers,"Kiosk K277 - Castle Towers, 6-14 Castle St, Castle Hill, Sydney, 2154",Sydney,NSW,,AU,+61 2 9634 2801,castle-towers/0285,,Travelex,Q2337964
@@ -94,6 +114,7 @@ https://www.thegoodguys.com.au/castle-hill,the_good_guys_au,The Good Guys Castle
 ,visa,,,CASTLE HILL,NSW,,AU,,,,,
 ,visa,,,CASTLE HILL,NSW,,AU,,,,,
 ,visa,,,CASTLE HILL,NSW,,AU,,,,,
+,visa,,,CASTLE HILL,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,CASTLE HILL,NSW,,AU,,,,,
 ,visa,,,CASTLE HILL,NSW,,AU,,,,,
 9ddf427291995df43d25412c79b16503,western_union,AUSTRALIA POST,,Castle Hill,NSW,,AU,+61 1800 501 500,https://location.westernunion.com/au/nsw/castle-hill/9ddf427291995df43d25412c79b16503,Mo-Fr 08:30-17:00; Sa 09:30-13:00,Western Union,Q861042

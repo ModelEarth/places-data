@@ -1,4 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25897108,aldi_sud_au,ALDI Harrisdale,,,Western Australia,,AU,+61 132534,https://store.aldi.com.au/wa/harrisdale/cnr-nicholson-road-yellowwood-avenue,"Mo 08:30-18:00; Tu-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-20:00; Sa 08:30-17:00; Su 11:00-17:00",ALDI,Q41171672
+https://store.aldi.com.au/#25897074,aldi_sud_au,ALDI Armadale,,,Western Australia,,AU,+61 132534,https://store.aldi.com.au/wa/armadale/224-jull-street,"Mo 08:30-18:00; Tu-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-20:00; Sa 08:30-17:00; Su 11:00-17:00",ALDI,Q41171672
 13625970,ally_fashion_au,Armadale ,,Armadale ,WA,,AU,+61 8 6192 0139,,,Ally Fashion,Q19870623
 3661,amcal_au,Amcal+ Pharmacy Armadale - Haynes,"1256 Armadale Road, Haynes Shopping Centre, Shop 7, Armadale WA 6112",Armadale,WA,,AU,+61 8 9399 1136,https://amcal.com.au/store/3661/WA/amcal-plus-pharmacy-armadale-haynes/,Mo-Fr 08:00-18:00; Sa 09:00-17:00; Su 11:00-17:00,Amcal,Q63367373
 3886,amcal_au,Amcal+ Pharmacy Healthways Chemist,"127 Westfield Rd, Camillo WA 6111, Australia",Camillo,WA,,AU,+61 8 9390 9900,https://amcal.com.au/store/3886/WA/amcal-plus-pharmacy-healthways-chemist/,Mo 08:30-18:00; Tu 20:30-18:00; We-Fr 08:30-18:00; Sa 08:30-17:00; Su 00:00-00:00,Amcal,Q63367373
@@ -74,7 +76,9 @@ harrisdale,lj_hooker_au_nz,LJ Hooker Harrisdale,,HARRISDALE,WA,,AU,+61 8 9398 40
 9500214,mcdonalds_qstore,ARMADALE WA,,Armadale,WA,,AU,+61 8 9399 3599,,24/7,McDonald's,Q38076
 9501396,mcdonalds_qstore,Harrisdale,,Harrisdale,WA,,AU,+61 8 9397 2302,,24/7,McDonald's,Q38076
 9501856,mcdonalds_qstore,Forrestdale WA,,Forrestdale,WA,,AU,+61 8 9391 4400,,24/7,McDonald's,Q38076
+42,novo_au,Novo Armadale,,Armadale ,Western Australia,,AU,+61 8 9498 2110,,,NOVO,Q120669012
 6619,red_rooster_au,Red Rooster Armadale,,Armadale,WA,,AU,+61 8 6157 5362,https://redrooster.com.au/locations/armadale/,Mo-Su 10:00-24:00,Red Rooster,Q376466
+CN-412,retail_apparel_group,Connor Armadale,"Shop T42 Armadale Shopping City, Jull Street",Armadale,Western Australia,,AU,+61 8 6112 8646,https://www.connor.com.au/au/store/armadale,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Connor,Q113468988
 608,rsea_safety_au,RSEA Safety Forrestdale,,Forrestdale,WA,,AU,,https://www.rsea.com.au/store-locator/wa/forrestdale,Mo-Fr 08:00-17:30; Sa 09:00-16:00; Su 11:00-16:00,RSEA Safety,Q122418895
 3057,seven_eleven_au,Harrisdale,,Harrisdale,WA,,AU,+61 8 9397 1530,,24/7,7-Eleven,Q259340
 3043,seven_eleven_au,Forrestdale,,Forrestdale,WA,,AU,+61 8 9490 5189,,24/7,7-Eleven,Q259340
@@ -82,6 +86,7 @@ harrisdale,lj_hooker_au_nz,LJ Hooker Harrisdale,,HARRISDALE,WA,,AU,+61 8 9398 40
 10111634,shell,SHELL COLES EXPRESS ARMADALE,,ARMADALE,WA,,AU,+61 8 6157 5670,https://find.shell.com/au/fuel/10111634-shell-coles-express-armadale,,Shell,Q110716465
 10110665,shell,SHELL COLES EXPRESS WESTFIELD,,SEVILLE GROVE,WA,,AU,+61 8 6157 5612,https://find.shell.com/au/fuel/10110665-shell-coles-express-westfield,,Shell,Q110716465
 10111197,shell,SHELL COLES EXPRESS BROOKDALE,,ARMADALE,WA,,AU,+61 8 6247 4336,https://find.shell.com/au/fuel/10111197-shell-coles-express-brookdale,,Shell,Q110716465
+2599,snap_fitness,Armadale WA,92 Third Road,Armadale,Western Australia,,AU,+61 402 218 395,https://www.snapfitness.com/au/gyms/armadale,24/7,Snap Fitness,Q7547254
 3649,specsavers,Harrisdale,,Harrisdale,WA,,AU,+61 8 9451 7981,https://www.specsavers.com.au/stores/harrisdale,,Specsavers,Q2000610
 7649,specsavers,Harrisdale,,Harrisdale,WA,,AU,+61 8 9451 7981,https://www.specsavers.com.au/stores/harrisdale,,Specsavers,Q2000610
 3236,specsavers,Armadale,,Armadale,WA,,AU,+61 8 9399 4222,https://www.specsavers.com.au/stores/armadale,,Specsavers,Q2000610
@@ -105,6 +110,7 @@ TCCAUS0177,the_coffee_club_au,TCC - Armadale WA,"T2-20 Armadale Shopping City, J
 ,visa,,,FORRESTDALE,WA,,AU,,,,,
 ,visa,,,FORRESTDALE,WA,,AU,,,,,
 ,visa,,,ARMADALE,WA,,AU,,,,,
+,visa,,,ARMADALE,WESTERN AUSTRALIA,,AU,,,,,
 ,visa,,,HAYNES,WA,,AU,,,,,
 ,visa,,,HAYNES,WA,,AU,,,,,
 ,visa,,,ARMADALE,WA,,AU,,,,,
@@ -115,8 +121,10 @@ TCCAUS0177,the_coffee_club_au,TCC - Armadale WA,"T2-20 Armadale Shopping City, J
 ,visa,,,ARMADALE,WA,,AU,,,,,
 ,visa,,,ARMADALE,WA,,AU,,,,,
 ,visa,,,ARMADALE,WA,,AU,,,,,
+,visa,,,ARMADALE,WESTERN AUSTRALIA,,AU,,,,,
 ,visa,,,ARMADALE,WA,,AU,,,,,
 ,visa,,,ARMADALE,WA,,AU,,,,,
+,visa,,,ARMADALE,WESTERN AUSTRALIA,,AU,,,,,
 ,visa,,,ARMADALE,WA,,AU,,,,,
 ,visa,,,ARMADALE,WA,,AU,,,,,
 87f3f8fe00f8b544b678a87a432e0f64,western_union,AUSTRALIA POST,,Armadale,WA,,AU,+61 1800 501 500,https://location.westernunion.com/au/wa/armadale/87f3f8fe00f8b544b678a87a432e0f64,Mo-Fr 09:00-17:00; Sa 09:00-12:30,Western Union,Q861042

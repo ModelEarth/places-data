@@ -6,9 +6,12 @@ Coconut Grove,amcal_au,159 Dick Ward Drive Coconut Grove NT 810,unknown,Amcal+ P
 Casuarina,amcal_au,3/11 Vanderlin Drive Casuarina NT 810,unknown,Amcal+ Pharmacy Casuarina
 Humpty Doo,amcal_au,Shop 12 Humpty Doo Shopping Centre Challenor Circuit Humpty Doo NT 836,unknown,Amcal+ Pharmacy Humpty Doo
 Nhulunbuy,amcal_au,81 Chesterfield Circuit Shop 9 Endeavour Sq Nhulunbuy NT 881,unknown,Amcal+ Pharmacy Gove Nhulunbuy
+Casuarina,angus_and_coote_au,SH 239 Casuarina Square 247 Trower Rd Casuarina NT 810,unknown,Darwin (NT)
 Alice Springs,anytime_fitness,,unknown,Anytime Fitness
 Coconut Grove,anytime_fitness,,unknown,Anytime Fitness
 Darwin CBD,anytime_fitness,,unknown,Anytime Fitness
+Berrimah,audi,674-676 Stuart Highway Berrimah 0828,unknown,Audi Centre Darwin
+Darwin,aurecongroup,Building 2 Darwin Corporate Park 631 Stuart Highway  DarwinNT0828,unknown,unknown
 WADEYE,australia_post_au,,unknown,WADEYE LPO
 NGANMARRIYANGA,australia_post_au,,unknown,PALUMPA CPA
 VIA DARWIN MC,australia_post_au,,unknown,PULARUMPI (MELVILLE ISLAND)CPA
@@ -129,12 +132,16 @@ PAPUNYA (WARUMPI),australia_post_au,,unknown,PAPUNYA CPA
 MOUNT LIEBIG (WATIYAWANU),australia_post_au,,unknown,MOUNT LIEBIG (WATIYAWANU) CPA
 KALTUKATJARA,australia_post_au,,unknown,KALTUKATJARA (DOCKER RIVER)CPA
 YUELAMANU,australia_post_au,,unknown,YUELAMU (MT ALLAN STATION) CPA
+Darwin,avis,,unknown,Avis Australia Darwin Airport
+Ayers Rock,avis,,unknown,Avis Australia Ayers Rock Airport
+Alice Springs,avis,,unknown,Avis Australia Alice Springs Airport
 Berrimah,barbeques_galore_au,,unknown,Darwin
 Coconut Grove,battery_world_au,,unknown,Battery World Darwin [A]
 Casuarina,best_and_less_au,Casuarina Square 247 Trower Rd Casuarina Northern Territory 810,unknown,Casuarina
 Palmerston,best_and_less_au,Shop MM2 Roystonea Avenue Palmerston Palmerston Northern Territory 0830,unknown,Palmerston
 Palmerston,betts_au,,unknown,BETTS PALMERSTON - Selected Betts Kids School Shoes
 Casuarina,betts_au,,unknown,AIRFLEX CASUARINA - Selected Betts Kids School Shoes
+Berrimah,bmw_group,,unknown,Darwin BMW
 Winnellie,bmw_group,,unknown,Cyclone Motorcycles
 unknown,bottlemart_au,,unknown,Wanguri Supermarket
 BATCHELOR,bp,,unknown,BP BATCHELOR (LITCHFIELD MOTEL)
@@ -163,6 +170,7 @@ Tennant Creek,bridgestone_select,,unknown,Bridgestone Service Centre Tennant Cre
 Katherine,bridgestone_select,,unknown,Bridgestone Service Centre Katherine
 Alice Springs,bridgestone_select,,unknown,Bridgestone Service Centre Alice Springs Fogarty St
 Darwin - Winnellie,bridgestone_select,,unknown,Bridgestone Service Centre Winnellie
+Larapinta,brumbys_bakeries_au,Albrecht Drive Larapinta NT 0875 Australia,unknown,Brumby's Alice Springs
 COOLALINGA,burson_auto_parts_au,UNIT 12 452 STUART HIGHWAY COOLALINGA NT 839 Australia,unknown,COOLALINGA
 KATHERINE,burson_auto_parts_au,16 FIRST STREET KATHERINE NT 850 Australia,unknown,KATHERINE
 WINNELLIE,burson_auto_parts_au,UNIT 2 14 WINNELLIE ROAD WINNELLIE NT 820 Australia,unknown,WINNELLIE
@@ -188,6 +196,7 @@ Coolalinga,caltex,,unknown,Caltex Coolalinga
 Daly Waters,caltex,,unknown,Puma Energy Daly Waters
 Darwin,camera_house_au,Darwin Camera House  Shop 1/20 Knuckey St Darwin 0800 NT,unknown,Darwin
 Palmerston ,camera_house_au,Shop T61A Gateway Shopping Centre Roystonea Avenue Palmerston  0830 NT,unknown,Palmerston
+Winnellie,carpet_court_au,,unknown,Carpet Court Design and Decor
 ALICE SPRINGS,cellarbrations_au,,unknown,CELLARBRATIONS AT NORTHSIDE IGA
 HOWARD SPRINGS,cellarbrations_au,,unknown,CELLARBRATIONS AT HOWARD SPRINGS
 ZUCCOLI,cellarbrations_au,,unknown,CELLARBRATIONS AT ZUCCOLI
@@ -222,9 +231,11 @@ Palmerston,donut_king_au,Shops 35/6b Palm City Oasis,unknown,Donut King Palm Cit
 Casuarina,dusk_au,,unknown,dusk Casuarina
 Darwin,ernst_young,Level 17 19 The Mall Smith Street,unknown,EY
 Adelaide River,exxonmobil,,unknown,Mobil Diesel Adelaide River
+Stuart Park,fantastic_furniture_au,2 Snell Street Stuart Park Northern Territory 0820,unknown,Darwin
 Darwin,first_national_real_estate_au,,unknown,First National Real Estate O'Donoghues
 Casuarina,flight_centre_au,,unknown,Flight Centre Casuarina
 Palmerston,flight_centre_au,,unknown,Flight Centre Gateway Palmerston (NT)
+Millner,forty_winks_au,,unknown,Forty Winks Darwin
 ALICE SPRINGS,gloria_jeans_coffees_au,Shop T51 Yeperenye Shopping Centre,unknown,Gloria Jean’s Coffees  Alice Springs
 PALMERSTON,gloria_jeans_coffees_au,Shop 25,unknown,Gloria Jean’s Coffees Palmerston Gateway
 Casuarina,gloria_jeans_coffees_au,Casuarina Square,unknown,Gloria Jean’s Coffees Casuarina
@@ -233,6 +244,7 @@ Yarrawonga,greencross_au,,unknown,Palmerston
 CASUARINA,grilld_au,,unknown,Grill'd Casuarina
 Bakewell,guzmany_gomez,,unknown,Bakewell
 Stuart Park,guzmany_gomez,,unknown,Stuart Park
+Casuarina,hairhouse_au,,unknown,Hairhouse Casuarina
 unknown,hilton,32 Mitchell Street Darwin 0800 Australia,unknown,Hilton Darwin
 unknown,hilton,116 The Esplanade Darwin 0800 Australia,unknown,DoubleTree by Hilton Hotel Esplanade Darwin
 Palmerston,house_au,,unknown,House Palmerston
@@ -255,7 +267,12 @@ Casuarina,just_group,Shop 221 Casuarina S/C 247 Trower Road Darwin Casuarina NT 
 Casuarina,just_group,Shop Gd249 247 Trower Road Darwin Casuarina NT 0810 Australia,unknown,Jay Jays Darwin
 Darwin,just_group,Shop T3 The Galleria Cnr Smith St & Bennett St Darwin Mall Darwin NT 0800 Australia,unknown,Just Jeans Darwin Mall
 Palmerston,just_group,Shop T 39 Palmerston S/C Cnr Stuart Hwy&Yarrawonga Palmerston NT 0830 Australia,unknown,Jay Jays Palmerston
+Coolalinga,kaisercraft_au,Coolalinga Central,unknown,Kaisercraft Coolalinga
+Darwin,kaisercraft_au,35-39 Smith Street Mall,unknown,Kaisercraft Darwin
 Stuart Park,liberty_au,,unknown,unknown
+Perth,little_free_library,,unknown,Little Free Library and Seed Bank #93994 Perth North Perth
+Bassendean,little_free_library,,unknown,Bassendean Little Free Library #37396 Bassendean Perth
+Bayswater,little_free_library,,unknown,Enviro House #73540 Bayswater Perth
 PARAP,lj_hooker_au_nz,,unknown,LJ Hooker Darwin
 KATHERINE,lj_hooker_au_nz,,unknown,LJ Hooker Katherine
 ALICE SPRINGS,lj_hooker_au_nz,,unknown,LJ Hooker Alice Springs
@@ -269,15 +286,28 @@ Alice Springs,mcdonalds_qstore,,unknown,ALICE SPRINGS NT
 Coolalinga,mcdonalds_qstore,,unknown,COOLALINGA NT
 Johnston,mcdonalds_qstore,,unknown,JOHNSTON
 Casuarina,mcdonalds_qstore,,unknown,Casuarina North
+Alice Springs,mercedes_benz,,unknown,Centre Bush Bus Pty Ltd
+Holtze,mercedes_benz,,unknown,R.G.M. Maintenance Pty Ltd
+Darwin,mercedes_benz,,unknown,K.A.P. Motors Pty. Ltd.
+BERRY SPRINGS,mitre_10_au,,unknown,BERRY SPRINGS - Berry Srings Home Hardware
+TENNANT CREEK,mitre_10_au,,unknown,TENNANT CREEK - Barkly True Value Hardware
+NHULUNBUY,mitre_10_au,,unknown,NHULUNBUY - Gove True Value Hardware
+KATHERINE EAST,mitre_10_au,,unknown,KATHERINE EAST - Katherine Mitre 10
+ALICE SPRINGS,mitre_10_au,,unknown,ALICE SPRINGS - B & S Mitre 10
 Palmerston,nandos,,unknown,PALMERSTON
 Casuarina,nandos,,unknown,CASUARINA NT
 Alice Springs,national,,unknown,Alice Springs Airport
 Darwin,national,,unknown,Darwin International Airport
 ALICE SPRINGS,nissan_europe,,unknown,Centralian Motors Nissan
 STUART PARK,nissan_europe,,unknown,Kerry Nissan
+Casuarina,novo_au,,unknown,Novo Casuarina Square
+Yarrawonga,novo_au,,unknown,Novo Gateway Palmerston
 Millner,nutrition_warehouse_au,,unknown,Darwin
 Yarrawonga,nutrition_warehouse_au,,unknown,Palmerston
 Stuart Park,officeworks_au,,unknown,Stuart Park Officeworks
+KATHERINE SOUTH,otr_au,,unknown,OTR Katherine
+BERRIMAH,otr_au,,unknown,OTR Berrimah Wishart Road
+FANNIE BAY,otr_au,,unknown,OTR Fannie Bay
 Berrimah,petstock_au,,unknown,Petstock Berrimah
 Millner Darwin,petstock_au,,unknown,Petstock Darwin
 Casuarina,pharmasave_au,Cnr Trower & Bradshaw TC Village SC,unknown,PharmaSave Casuarina Village
@@ -288,8 +318,20 @@ Howard Springs,pharmasave_au,Shop 3 284 Whitewood Road,unknown,PharmaSave Howard
 Katherine,pharmasave_au,Shop 18 1 First Street,unknown,PharmaSave Katherine
 Casuarina,price_attack_au,,unknown,Casuarina Square
 Darwin,qbd_books_au,,unknown,QBD Books - Darwin
+Katherine,ray_white_au_nz,,unknown,Ray White Rural Katherine
+Darwin,ray_white_au_nz,,unknown,Ray White City (NT)
+Stuart Park,ray_white_au_nz,,unknown,Ray White NT Property Management
+Parap,ray_white_au_nz,,unknown,Ray White Darwin
+Nightcliff,ray_white_au_nz,,unknown,Ray White Nightcliff
+Casuarina,retail_apparel_group,Shop GD246 Casuarina Square 247 Tower Road,unknown,Johnny Bigg Casuarina
+Casuarina,retail_apparel_group,Shop GD 217 Casuarina Square 247 Trower Road,unknown,Tarocash Casuarina
+Casuarina,retail_apparel_group,Shop Gd229 Casuarina Square 247 Trower Road,unknown,yd. Casuarina
+Casuarina,retail_apparel_group,Shop GD 234/5 Casuarina Square 247 Trower Road,unknown,Connor Casuarina
+Casuarina,retail_apparel_group,Shop GD054/5 Casuarina Square 247 Tower Road,unknown,Rockwear Casuarina
+Palmerston City,retail_apparel_group,Shop T41-42 Gateway Shopping Centre Stuart & Roystonea Ave,unknown,Connor Palmerston
 Berrimah,rsea_safety_au,,unknown,RSEA Safety Darwin
 Casuarina,shaver_shop,,unknown,Casuarina
+unknown,sheike_au,,unknown,Greenwood
 ALICE SPRINGS,shell,,unknown,SHELL COLES EXPRESS ALICE SPRINGS TRUCK STOP
 GHAN,shell,,unknown,SHELL DESERT OAKS MOTEL ERLDUNDA
 YULARA,shell,,unknown,SHELL AYERS ROCK
@@ -304,6 +346,11 @@ DARWIN CITY,shell,,unknown,SHELL COLES EXPRESS DARWIN CITY
 NIGHTCLIFF,shell,,unknown,SHELL COLES EXPRESS NIGHTCLIFF
 CASUARINA,shell,,unknown,SHELL COLES EXPRESS CASUARINA (NT)
 unknown,skoda,,unknown,Sutton Volkswagen (Service)
+"Darwin, Casuarina",snap_fitness,Shop 23B 54 Bradshaw Terrace,unknown,Casuarina
+Winnellie,snap_fitness,Shop 5-6/14 Winnellie Road,unknown,Winnellie
+Coolalinga,snap_fitness,Shop 10/43 Fairweather Cres,unknown,Coolalinga
+Darwin,snap_fitness,3 Nylander St,unknown,Parap
+Yarrawonga,snap_fitness,Unit 2 2 Middleton Street,unknown,Yarrawonga
 Darwin,specsavers,,unknown,Hibiscus Shoppingtown
 Palmerston,specsavers,,unknown,Palmerston
 Alice Springs,spendless_au,,unknown,Alice Springs
@@ -312,6 +359,7 @@ Casuarina,spendless_au,,unknown,Casuarina
 Casuarina,sportsgirl_au,,unknown,DARWIN
 Palmerston,sportspower_au,,unknown,Palmerston
 Alice Springs,sportspower_au,,unknown,Alice Springs
+Darwin,spotlight,Jape Homemaker Village Tenancy 7E Bagot Road Millner NT 0810 Australia,unknown,Spotlight Darwin
 Yarrawonga,sunglass_hut_1,,unknown,Sunglass Hut Palmerston Kiosk
 Casuarina,sunglass_hut_1,,unknown,Sunglass Hut Darwin
 Palmerston,sydney_tools_au,,unknown,Palmerston
@@ -321,6 +369,7 @@ Darwin,telstra_au,,unknown,Darwin
 Casuarina,telstra_au,,unknown,Casuarina
 Palmerston,telstra_au,,unknown,Palmerston
 Palmerston,terry_white_chemmart_au,,unknown,TerryWhite Chemmart Palmerston
+Casuarina,thebodyshop,,unknown,Casuarina Darwin
 Darwin,the_coffee_club_au,Shop 14K Casuarina Shopping Square 247 Trower Road Darwin NT Australia 0810,unknown,TCC - Casuarina NT
 Palmerston,the_coffee_club_au,Shop T29 The Gateway Shopping Centre Cnr Stuart Highway Roystonea Avenue and Yarrawonga Road Palmerston NT Australia 0830,unknown,TCC - Gateway Palmerston
 Katherine,the_coffee_club_au,23 Katherine Tce Katherine NT Australia 0850,unknown,TCC - Katherine
@@ -332,6 +381,7 @@ unknown,thirsty_camel_au,795 Cox Peninsula Rd Berry Springs,unknown,Berry Spring
 unknown,thirsty_camel_au,280 Whitewood Rd Howard Springs,unknown,Howard Springs Tavern
 unknown,thirsty_camel_au,12 Cavenagh St Darwin City,unknown,The Cavenagh
 unknown,thirsty_camel_au,7 Leanyer Dr Leanyer,unknown,Hibiscus Tavern
+Winnellie,total_tools_au,,unknown,Total Tools Darwin
 Palmerston,toyworld_au,,unknown,Toyworld Palmerston
 Katherine,toyworld_au,,unknown,Toyworld Katherine
 Katherine,tradelink_au,17 Crawford Street Katherine NT 0850,unknown,Katherine
@@ -379,6 +429,7 @@ DARWIN CITY,visa,,unknown,unknown
 STUART PARK,visa,,unknown,unknown
 PARAP,visa,,unknown,unknown
 NIGHTCLIFF,visa,,unknown,unknown
+COCUNUT GROVE,visa,,unknown,unknown
 WINNELLIE,visa,,unknown,unknown
 EATON,visa,,unknown,unknown
 MILLNER,visa,,unknown,unknown

@@ -1,13 +1,13 @@
 State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,3
-ANTANANARIVO,avis,Antananarivo,1
-MORARANOALAROBIA,avis,Antananarivo,1
+T,avis,Antananarivo,1
+D,avis,Antananarivo,1
 UNKNOWN,bmw_group,Antananarivo,1
 UNKNOWN,ford,Antananarivo,4
 UNKNOWN,geox,ANTANANARIVO,1
-ANALAMANGA,mercedes_benz,ANTANANARIVO,1
+F,mercedes_benz,ANTANANARIVO,1
 UNKNOWN,mercedes_benz,ANTANANARIVO,2
-ATSINANANA,mercedes_benz,Toamasina,1
+D,mercedes_benz,Toamasina,1
 UNKNOWN,mercedes_benz,Antsiranana,1
 UNKNOWN,moneygram,MAHAJANGA,6
 UNKNOWN,moneygram,ANTANANARIVO,60
@@ -208,124 +208,124 @@ UNKNOWN,visa,FARAFANGANA,1
 UNKNOWN,visa,ALAROBIA,1
 UNKNOWN,visa,ANTALAHA,1
 UNKNOWN,visa,TOLIARA CENTRE,1
-TOLIARA,western_union,Toliary,3
-TOLIARA,western_union,Tulear,1
-TOLIARA,western_union,Sanfily,1
-TOLIARA,western_union,Amborovy,1
-MAHAJANGA,western_union,Maintirano,2
-TOLIARA,western_union,Morondava,3
-ANTANANARIVO,western_union,Morondava,1
-TOLIARA,western_union,Miandrivazo,2
-TOLIARA,western_union,Morombe,1
-MAHAJANGA,western_union,Mahajanga,1
-TOLIARA,western_union,Ambovombe Androy,1
-TOLIARA,western_union,Ambovombe,2
-FIANARANTSOA,western_union,Farafangana,3
-TOAMASINA,western_union,Farafangana,1
-ANTSIRANANA,western_union,Vangaindrano,1
-FIANARANTSOA,western_union,Vangaindrano,1
-FIANARANTSOA,western_union,Ranontsara Nord,1
-FIANARANTSOA,western_union,Vohipeno,2
-FIANARANTSOA,western_union,Manakara,3
-FIANARANTSOA,western_union,Manakara Sud,1
-FIANARANTSOA,western_union,Ambalavao,3
-TOAMASINA,western_union,Toamasina,11
-ANTSIRANANA,western_union,Toamasina,2
-TOAMASINA,western_union,Tamatave,2
-MAHAJANGA,western_union,Toamasina,2
-ANTSIRANANA,western_union,Befandriana Nord,1
-ANTANANARIVO,western_union,Toliary,1
-ANTSIRANANA,western_union,Antsiranana,5
-ANTSIRANANA,western_union,Diego Suarez,3
-ANTSIRANANA,western_union,Atsiranana,1
-ANTSIRANANA,western_union,Manonga,1
-ANTSIRANANA,western_union,Vohemar,2
-FIANARANTSOA,western_union,Ambilobe,1
-ANTSIRANANA,western_union,Ambilobe,3
-ANTSIRANANA,western_union,Nossi Be,1
-ANTANANARIVO,western_union,Ambalavao Tsiniparihy,1
-FIANARANTSOA,western_union,Ihosy,2
-FIANARANTSOA,western_union,Fianarantsoa,2
-FIANARANTSOA,western_union,Tsianolondroa,1
-TOLIARA,western_union,Fianarantsoa,1
-FIANARANTSOA,western_union,Fianarantsoa 1,1
-ANTSIRANANA,western_union,Ranomafana Centre,1
-FIANARANTSOA,western_union,Mananjary,2
-TOLIARA,western_union,Taolagnaro,1
-TOLIARA,western_union,Tolagnaro,1
-TOLIARA,western_union,Fort Dauphin,1
-TOLIARA,western_union,Bekily,1
-FIANARANTSOA,western_union,Ambositra,4
-TOLIARA,western_union,Miaretaheza,1
-ANTANANARIVO,western_union,Antsirabe,10
-TOLIARA,western_union,Atsimo,1
-TOLIARA,western_union,Sakaraha,1
-FIANARANTSOA,western_union,Fandriana,1
-TOLIARA,western_union,Tongobory,1
-ANTANANARIVO,western_union,Port Berge,1
-MAHAJANGA,western_union,Port Berge,2
-MAHAJANGA,western_union,Analalava,1
-MAHAJANGA,western_union,Fasika,1
-TOLIARA,western_union,Tsiroanomandidy,1
-ANTANANARIVO,western_union,Tsiroanomandidy,1
-ANTANANARIVO,western_union,Tsiroanomadidy,1
-MAHAJANGA,western_union,Marovoay,2
-MAHAJANGA,western_union,Marovoay Ii,1
-MAHAJANGA,western_union,Mampikony,3
-ANTANANARIVO,western_union,Antanifotsy,1
-MAHAJANGA,western_union,Maevatanana,2
-MAHAJANGA,western_union,Maevatanana Ii,1
-ANTANANARIVO,western_union,Faratsiho,1
-ANTANANARIVO,western_union,Soavinandriana Itasy,1
-TOAMASINA,western_union,Maroantsetra,2
-ANTSIRANANA,western_union,Sambava,5
-ANTANANARIVO,western_union,Nosy Be,1
-ANTSIRANANA,western_union,Nosy Be,2
-ANTSIRANANA,western_union,Dzamandzar,1
-MAHAJANGA,western_union,Antsiranana,1
-ANTSIRANANA,western_union,Ambanja,3
-ANTANANARIVO,western_union,Antananarivo,81
-FIANARANTSOA,western_union,Ambohimahasoa,1
-TOAMASINA,western_union,Antananarivo,2
-ANTANANARIVO,western_union,Talatamaty,2
-ANTANANARIVO,western_union,Ambatolampy,2
-TOAMASINA,western_union,Mandritsara,1
-MAHAJANGA,western_union,Mandritsara,3
-ANTANANARIVO,western_union,Ambomahimandroso,1
-TOLIARA,western_union,Miarinarivo,1
-ANTANANARIVO,western_union,Miarinarivo Itasy,1
-ANTANANARIVO,western_union,Miarinarivo,2
-TOAMASINA,western_union,Mampikony,1
-ANTANANARIVO,western_union,Ankazobe,1
-ANTANANARIVO,western_union,Imerintsiatosika,1
-TOAMASINA,western_union,Mahanoro,3
-ANTSIRANANA,western_union,Mahanoro,1
-ANTSIRANANA,western_union,Mananara Nord,1
-TOAMASINA,western_union,Mananara-nord,1
-ANTANANARIVO,western_union,Ambohidratrimo,2
-ANTANANARIVO,western_union,Madagascar,1
-TOAMASINA,western_union,Talatamaty,1
-ANTANANARIVO,western_union,Andoharanofotsy,2
-ANTANANARIVO,western_union,Antananarivo Atsimondrano,1
-TOAMASINA,western_union,Brickaville,2
-TOAMASINA,western_union,Amparafaravola,2
-TOAMASINA,western_union,Andranonahoatra,1
-MAHAJANGA,western_union,Andasibe,1
-ANTANANARIVO,western_union,Anjozorobe,1
-TOAMASINA,western_union,Soanierana Ivongo,1
-TOAMASINA,western_union,Moramanga,2
-TOAMASINA,western_union,Sainte-marie,1
-TOAMASINA,western_union,Sainte Marie,1
-TOAMASINA,western_union,Vatomandry,2
-MAHAJANGA,western_union,Vatomandry,1
-ANTANANARIVO,western_union,Manjakandriana,1
-MAHAJANGA,western_union,Antananarivo,2
-TOLIARA,western_union,Antananarivo,1
-MAHAJANGA,western_union,Mahavelona,1
-FIANARANTSOA,western_union,Ambatondraka,1
-TOAMASINA,western_union,Ambatondrazaka,3
-TOAMASINA,western_union,Fenerive Est,3
-ANTANANARIVO,western_union,Fenerive Est,1
-TOAMASINA,western_union,Tanambe,1
-ANTANANARIVO,western_union,Ambohimanarina,1
-ANTANANARIVO,western_union,Analamanga,1
+U,western_union,Toliary,3
+U,western_union,Tulear,1
+U,western_union,Sanfily,1
+U,western_union,Amborovy,1
+M,western_union,Maintirano,2
+U,western_union,Morondava,3
+T,western_union,Morondava,1
+U,western_union,Miandrivazo,2
+U,western_union,Morombe,1
+M,western_union,Mahajanga,1
+U,western_union,Ambovombe Androy,1
+U,western_union,Ambovombe,2
+F,western_union,Farafangana,3
+A,western_union,Farafangana,1
+D,western_union,Vangaindrano,1
+F,western_union,Vangaindrano,1
+F,western_union,Ranontsara Nord,1
+F,western_union,Vohipeno,2
+F,western_union,Manakara,3
+F,western_union,Manakara Sud,1
+F,western_union,Ambalavao,3
+A,western_union,Toamasina,11
+D,western_union,Toamasina,2
+A,western_union,Tamatave,2
+M,western_union,Toamasina,2
+D,western_union,Befandriana Nord,1
+T,western_union,Toliary,1
+D,western_union,Antsiranana,5
+D,western_union,Diego Suarez,3
+D,western_union,Atsiranana,1
+D,western_union,Manonga,1
+D,western_union,Vohemar,2
+F,western_union,Ambilobe,1
+D,western_union,Ambilobe,3
+D,western_union,Nossi Be,1
+T,western_union,Ambalavao Tsiniparihy,1
+F,western_union,Ihosy,2
+F,western_union,Fianarantsoa,2
+F,western_union,Tsianolondroa,1
+U,western_union,Fianarantsoa,1
+F,western_union,Fianarantsoa 1,1
+D,western_union,Ranomafana Centre,1
+F,western_union,Mananjary,2
+U,western_union,Taolagnaro,1
+U,western_union,Tolagnaro,1
+U,western_union,Fort Dauphin,1
+U,western_union,Bekily,1
+F,western_union,Ambositra,4
+U,western_union,Miaretaheza,1
+T,western_union,Antsirabe,10
+U,western_union,Atsimo,1
+U,western_union,Sakaraha,1
+F,western_union,Fandriana,1
+U,western_union,Tongobory,1
+T,western_union,Port Berge,1
+M,western_union,Port Berge,2
+M,western_union,Analalava,1
+M,western_union,Fasika,1
+U,western_union,Tsiroanomandidy,1
+T,western_union,Tsiroanomandidy,1
+T,western_union,Tsiroanomadidy,1
+M,western_union,Marovoay,2
+M,western_union,Marovoay Ii,1
+M,western_union,Mampikony,3
+T,western_union,Antanifotsy,1
+M,western_union,Maevatanana,2
+M,western_union,Maevatanana Ii,1
+T,western_union,Faratsiho,1
+T,western_union,Soavinandriana Itasy,1
+A,western_union,Maroantsetra,2
+D,western_union,Sambava,5
+T,western_union,Nosy Be,1
+D,western_union,Nosy Be,2
+D,western_union,Dzamandzar,1
+M,western_union,Antsiranana,1
+D,western_union,Ambanja,3
+T,western_union,Antananarivo,81
+F,western_union,Ambohimahasoa,1
+A,western_union,Antananarivo,2
+T,western_union,Talatamaty,2
+T,western_union,Ambatolampy,2
+A,western_union,Mandritsara,1
+M,western_union,Mandritsara,3
+T,western_union,Ambomahimandroso,1
+U,western_union,Miarinarivo,1
+T,western_union,Miarinarivo Itasy,1
+T,western_union,Miarinarivo,2
+A,western_union,Mampikony,1
+T,western_union,Ankazobe,1
+T,western_union,Imerintsiatosika,1
+A,western_union,Mahanoro,3
+D,western_union,Mahanoro,1
+D,western_union,Mananara Nord,1
+A,western_union,Mananara-nord,1
+T,western_union,Ambohidratrimo,2
+T,western_union,Madagascar,1
+A,western_union,Talatamaty,1
+T,western_union,Andoharanofotsy,2
+T,western_union,Antananarivo Atsimondrano,1
+A,western_union,Brickaville,2
+A,western_union,Amparafaravola,2
+A,western_union,Andranonahoatra,1
+M,western_union,Andasibe,1
+T,western_union,Anjozorobe,1
+A,western_union,Soanierana Ivongo,1
+A,western_union,Moramanga,2
+A,western_union,Sainte-marie,1
+A,western_union,Sainte Marie,1
+A,western_union,Vatomandry,2
+M,western_union,Vatomandry,1
+T,western_union,Manjakandriana,1
+M,western_union,Antananarivo,2
+U,western_union,Antananarivo,1
+M,western_union,Mahavelona,1
+F,western_union,Ambatondraka,1
+A,western_union,Ambatondrazaka,3
+A,western_union,Fenerive Est,3
+T,western_union,Fenerive Est,1
+A,western_union,Tanambe,1
+T,western_union,Ambohimanarina,1
+T,western_union,Analamanga,1

@@ -1,62 +1,62 @@
 State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,4
 UNKNOWN,alstom,unknown,1
-BAKI,audi,Baku,1
+BA,audi,Baku,1
 TERMINAL1,avis,Baku,1
-BAKU,avis,Baku,1
+BA,avis,Baku,1
 UNKNOWN,bmw_group,Baku,3
-AZERBAIJAN,botteg_aveneta,Baku,2
+KAL,botteg_aveneta,Baku,2
 UNKNOWN,deloitte,Baku,1
 UNKNOWN,ernst_young,Baku,1
 UNKNOWN,geox,BAKU,3
 UNKNOWN,hilton,unknown,1
 01,hugo_boss,Baku,1
-BAKI,lukoil,BAKI,2
-BAKI,lukoil,BAKI S,1
-BAKI,lukoil,BAKI S  BALAXANI POS.,1
-GOYGOLRAYON,lukoil,GOYGOL R-N,1
-HACIQABUL,lukoil,unknown,3
-BAKI,lukoil,Baku ,1
-BAKI,lukoil,Baki,1
-SALYAN,lukoil,Salyan r-n Marisli ( levaya st),1
-SALYAN,lukoil,Salyan r-n Marisli k,1
-BILASUVARRAYON,lukoil,BILASUVAR 104 KM ALAT-ASTARA,1
-SUMQAYIT,lukoil,SALYAN,1
-BARDARAYON,lukoil,Yevlax s,1
-GANJACITY,lukoil,Q.GANJA ,1
-SHAKICITY,lukoil,Seki,1
-BAKI,lukoil,Abseron r-n pos.Saray,1
-SALYAN,lukoil,unknown,1
-SABIRABAD,lukoil,Sabirabad s,1
-GOYGOLRAYON,lukoil,Gyandzha,1
-BAKI,lukoil,Abseron r-n,1
-FUEZULI,lukoil,BEYLAGAN,1
-BAKI,lukoil,Baku,18
-LANKARAN,lukoil,Lenkoran,1
-GANJACITY,lukoil,unknown,1
-LANKARAN,lukoil,Lankaran,1
-AGDAS,lukoil,Agdash,1
-GANJACITY,lukoil,Ganja,2
-QUBA,lukoil,Guba s.H.Aliyev k 31,1
-SAMUX,lukoil,Ganja s. Mammadov kuc,1
-ABSERON,lukoil,Baku,2
-ABSERON,lukoil,Sumgayit,1
-AGHJABADIRAYON,lukoil,Agjabedi,1
-MASALLY,lukoil,Masalli,1
-SALYAN,lukoil,-,1
-BARDARAYON,lukoil,Barda,2
-BAKI,lukoil,unknown,1
-ASTARA,lukoil,unknown,1
-TOVUZ,lukoil,Tovuz,1
-QABALARAYON,lukoil,Gabala,1
-QABALARAYON,lukoil,GabaLa,1
-SAMAXI,lukoil,Shamakha,1
-BILASUVARRAYON,lukoil,unknown,1
-ABSERON,lukoil,Xirdalan,2
-SUMQAYIT,lukoil,Sumgayit,2
-QUSAR,lukoil,unknown,1
-XACMAZ,lukoil,Xachmaz,1
-YEVLAXCITY,lukoil,Yevlax,1
+BA,lukoil,BAKI,2
+BA,lukoil,BAKI S,1
+BA,lukoil,BAKI S  BALAXANI POS.,1
+GOY,lukoil,GOYGOL R-N,1
+HAC,lukoil,unknown,3
+BA,lukoil,Baku ,1
+BA,lukoil,Baki,1
+SAL,lukoil,Salyan r-n Marisli ( levaya st),1
+SAL,lukoil,Salyan r-n Marisli k,1
+BIL,lukoil,BILASUVAR 104 KM ALAT-ASTARA,1
+SM,lukoil,SALYAN,1
+LAN,lukoil,Yevlax s,1
+GA,lukoil,Q.GANJA ,1
+SA,lukoil,Seki,1
+BA,lukoil,Abseron r-n pos.Saray,1
+SAL,lukoil,unknown,1
+SAB,lukoil,Sabirabad s,1
+GOY,lukoil,Gyandzha,1
+BA,lukoil,Abseron r-n,1
+FUZ,lukoil,BEYLAGAN,1
+BA,lukoil,Baku,18
+LAN,lukoil,Lenkoran,1
+GA,lukoil,unknown,1
+LAN,lukoil,Lankaran,1
+AGS,lukoil,Agdash,1
+GA,lukoil,Ganja,2
+QBA,lukoil,Guba s.H.Aliyev k 31,1
+SMX,lukoil,Ganja s. Mammadov kuc,1
+ABS,lukoil,Baku,2
+ABS,lukoil,Sumgayit,1
+AGC,lukoil,Agjabedi,1
+MAS,lukoil,Masalli,1
+SAL,lukoil,-,1
+LAN,lukoil,Barda,2
+BA,lukoil,unknown,1
+AST,lukoil,unknown,1
+TOV,lukoil,Tovuz,1
+QAB,lukoil,Gabala,1
+QAB,lukoil,GabaLa,1
+ISM,lukoil,Shamakha,1
+BIL,lukoil,unknown,1
+ABS,lukoil,Xirdalan,2
+SM,lukoil,Sumgayit,2
+QUS,lukoil,unknown,1
+XAC,lukoil,Xachmaz,1
+YE,lukoil,Yevlax,1
 UNKNOWN,man_truck_and_bus,Baku,2
 UNKNOWN,man_truck_and_bus,"St. Petersburg, Russia",1
 UNKNOWN,marriott,Baku,4
@@ -186,7 +186,7 @@ UNKNOWN,western_union,Goradiz,1
 UNKNOWN,western_union,Shirvan,5
 UNKNOWN,western_union,Divichi,1
 UNKNOWN,western_union,Belasuvar,1
-SHIRVAN,western_union,Shirvan,2
+SR,western_union,Shirvan,2
 UNKNOWN,western_union,Zangilan,1
 UNKNOWN,western_union,Zangelan,1
 UNKNOWN,western_union,Saatly,4
@@ -194,10 +194,10 @@ UNKNOWN,western_union,Gadzhigabul,3
 UNKNOWN,western_union,Adzhikabul,1
 UNKNOWN,western_union,Imishli,4
 UNKNOWN,western_union,Masally,8
-MASALLI,western_union,Masalli,1
+MAS,western_union,Masalli,1
 UNKNOWN,western_union,Yardymly,2
 UNKNOWN,western_union,Lenkeran,3
-LENKORAN,western_union,Lenkoran,2
+LAN,western_union,Lenkoran,2
 UNKNOWN,western_union,Lerik,2
 UNKNOWN,western_union,Ordubad,2
 UNKNOWN,western_union,Shakhbuz,1
@@ -207,16 +207,16 @@ UNKNOWN,western_union,Babek,1
 UNKNOWN,western_union,Kongerli,1
 UNKNOWN,western_union,Kyvrak,1
 UNKNOWN,western_union,Sharur,2
-NAKHICHEVAN,western_union,Nakhichevan,1
+NX,western_union,Nakhichevan,1
 UNKNOWN,western_union,Nakhichevan,3
 UNKNOWN,western_union,Neftechala,1
 UNKNOWN,western_union,Nakhchyvan,1
 UNKNOWN,western_union,Sadarak,1
 UNKNOWN,western_union,Khachmaz,10
 UNKNOWN,western_union,Khachmas,1
-KHACHMAZ,western_union,Khachmaz,2
+XAC,western_union,Khachmaz,2
 UNKNOWN,western_union,Gusar,3
-KUSARY,western_union,Kusary,1
+QUS,western_union,Kusary,1
 UNKNOWN,western_union,Gedebey,2
 UNKNOWN,western_union,Gazakh,4
 UNKNOWN,western_union,Kedabek,1
@@ -235,17 +235,17 @@ UNKNOWN,western_union,Gedabek,1
 UNKNOWN,western_union,Agdzhabedi,7
 UNKNOWN,western_union,Shamkir,7
 UNKNOWN,western_union,Gandzha,12
-AGDZHABEDI,western_union,Agdzhabedi,1
+AGC,western_union,Agdzhabedi,1
 UNKNOWN,western_union,Geranboy,8
 UNKNOWN,western_union,Goygol,1
 UNKNOWN,western_union,Shemkir,2
 UNKNOWN,western_union,Geygel,1
-SHAMKIR,western_union,Shamkir,1
+SKR,western_union,Shamkir,1
 UNKNOWN,western_union,Gek Gel,2
 UNKNOWN,western_union,Ismailly,3
 UNKNOWN,western_union,Agdash,4
-GYANDZHA,western_union,Gyandzha,1
-GYANDZHA,western_union,Novaya Gendzha,1
+GA,western_union,Gyandzha,1
+GA,western_union,Novaya Gendzha,1
 UNKNOWN,western_union,Samukh,9
 UNKNOWN,western_union,Terter,2
 UNKNOWN,western_union,Ter Ter,1
@@ -254,13 +254,13 @@ UNKNOWN,western_union,Barda,5
 UNKNOWN,western_union,Naftalan,2
 UNKNOWN,western_union,Zardab,3
 UNKNOWN,western_union,Zarlab,2
-BAKU,western_union,Baku,23
+BA,western_union,Baku,23
 UNKNOWN,western_union,Badamdar,2
 UNKNOWN,western_union,Goranboy,1
 UNKNOWN,western_union,Lokbatan,1
-BAKU,western_union,Samad Vurgun,1
+BA,western_union,Samad Vurgun,1
 UNKNOWN,western_union,Bakykhanova,1
-BAKU,western_union,Yasamal,1
+BA,western_union,Yasamal,1
 UNKNOWN,western_union,Sumgait,28
 UNKNOWN,western_union,Absheron,17
 UNKNOWN,western_union,Khyrdalan,8
@@ -269,23 +269,23 @@ UNKNOWN,western_union,Evlakh,5
 UNKNOWN,western_union,Mingechaur,3
 UNKNOWN,western_union,Garadag,1
 UNKNOWN,western_union,Kyurdamir,2
-KYURDAMIR,western_union,Kyurdamir,1
+KUR,western_union,Kyurdamir,1
 UNKNOWN,western_union,Udzhar,6
 UNKNOWN,western_union,Kurdemir,1
-KHYRDALAN,western_union,Khyrdalan,1
+SR,western_union,Khyrdalan,1
 UNKNOWN,western_union,Mingyachevir,1
 UNKNOWN,western_union,Mingechevir,3
 UNKNOWN,western_union,Geychay,8
 UNKNOWN,western_union,Goychay,2
-SUMGAIT,western_union,Sumgait,2
+SM,western_union,Sumgait,2
 UNKNOWN,western_union,Dzheyranbatan,1
-SHAMAKHY,western_union,Shamakhy,1
+SMI,western_union,Shamakhy,1
 UNKNOWN,western_union,Shamakhy,2
 UNKNOWN,western_union,Shemakha,1
 UNKNOWN,western_union,Gakh,5
 UNKNOWN,western_union,Ismayylly,2
 UNKNOWN,western_union,Sheki,8
-AGSU,western_union,Agsu,1
+AGU,western_union,Agsu,1
 UNKNOWN,western_union,Zagatala,11
 UNKNOWN,western_union,Balaken,2
 UNKNOWN,western_union,Zakataly,1
@@ -298,12 +298,12 @@ UNKNOWN,western_union,Gyoychay,2
 UNKNOWN,western_union,Kusary,1
 UNKNOWN,western_union,Kuba,2
 UNKNOWN,western_union,Guba,3
-KUBA,western_union,Kuba,1
+ORD,western_union,Kuba,1
 UNKNOWN,western_union,Khudat,1
 UNKNOWN,western_union,Shabran,4
 UNKNOWN,western_union,Siazan,1
 UNKNOWN,western_union,Siyazan,3
-SHEKI,western_union,Sheki,2
+SA,western_union,Sheki,2
 UNKNOWN,western_union,Budzhag,1
 UNKNOWN,western_union,Ismailli,1
 UNKNOWN,western_union,Kakhi,1

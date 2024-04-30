@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25408063,aldi_sud_au,ALDI Beenleigh,,,Queensland,,AU,+61 132534,https://store.aldi.com.au/qld/beenleigh/90-city-road,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-20:00; Sa 08:00-19:00; Su 09:00-18:00",ALDI,Q41171672
 AU-1593,anytime_fitness,Anytime Fitness,,Beenleigh,QLD,,AU,+61 7 3445 4015,https://anytimefitness.com.au/gyms/au-1593/beenleigh-qld-4207/,,Anytime Fitness,Q4778364
 AU-1653,anytime_fitness,Anytime Fitness,,Yarrabilba,QLD,,AU,+61 460 441 157,https://anytimefitness.com.au/gyms/au-1653/yarrabilba-qld-4207/,,Anytime Fitness,Q4778364
 RED0013357,australia_post_au,,,YARRABILBA,QLD,,AU,,,,Australia Post,Q1142936
@@ -60,6 +61,7 @@ https://www.bridgestone.com.au/stores/qld/bridgestone-select-yarrabilba,bridgest
 3651,hungry_jacks,Beenleigh,,Beenleigh,QLD,,AU,+61 7 3445 6875,,,Hungry Jack's,Q3036373
 43014,just_group,Jay Jays Beenleigh,"Shop G031 Beenleigh S/C, 114-118 George Street, Beenleigh, QLD, 4207, Australia",Beenleigh,QLD,,AU,+61 7 3801 8474,https://justjeans.jgl.com.au/shop/stores/jayjays-beenleigh,,Jay Jays,Q6166759
 https://www.kss.com.au:443/locations/qld/logan-city/Yarrabilba-storage,kennards_self_storage_au,Kennards Self Storage Yarrabilba,,YARRABILBA,QLD,,AU,+61 7 5515 5939,https://www.kss.com.au:443/locations/qld/logan-city/Yarrabilba-storage,Mo-Fr 08:30-18:00; Sa 09:00-17:00; Su 10:00-16:00,Kennards Self Storage,Q115565997
+3446,liberty_au,,,Beenleigh,Queensland,,AU,,,"Mo 00:00-24:00,09:00-17:00; Tu-Fr 09:00-17:00",Liberty Oil,Q106687078
 beenleigh,lj_hooker_au_nz,LJ Hooker Beenleigh,,BEENLEIGH,QLD,,AU,+61 7 3807 7900,https://beenleigh.ljhooker.com.au,Mo-Fr 08:30-17:00; Sa 09:00-13:00,LJ Hooker,Q6456509
 propertycomplete,lj_hooker_au_nz,LJ Hooker Property Complete,,YARRABILBA,QLD,,AU,+61 1300 360 388,https://propertycomplete.ljhooker.com.au,Mo-Fr 08:00-16:00,LJ Hooker,Q6456509
 9500350,mcdonalds_qstore,BEENLEIGH QLD,,Beenleigh,QLD,,AU,+61 7 3807 0800,,24/7,McDonald's,Q38076
@@ -67,8 +69,10 @@ propertycomplete,lj_hooker_au_nz,LJ Hooker Property Complete,,YARRABILBA,QLD,,AU
 9501847,mcdonalds_qstore,EAGLEBY,,Eagleby,QLD,,AU,+61 7 3080 5403,,24/7,McDonald's,Q38076
 9501699,mcdonalds_qstore,Yarrabilba,,Yarrabilba,QLD,,AU,+61 7 5549 8100,,Mo-Su 05:00-00:00,McDonald's,Q38076
 9502010,mcdonalds_qstore,Logan Village QLD,,Logan Village,QLD,,AU,+61 7 5670 7400,,24/7,McDonald's,Q38076
+125,national_tiles_au,Yatala ,,Stapylton,Queensland,,AU,+61 7 3273 0390,https://www.nationaltiles.com.au/locations/yatala,Mo-Fr 05:30-16:30; Sa 06:00-13:00,National Tiles,Q117157007
 10941525,night_owl_au,NightOwl BP Logan Village,"113 Albert St, Logan Village,  QLD , 4207, Australia",Logan Village, QLD ,,AU,+61 7 5546 8145,https://nightowl.com.au/store-locator/?location=nightowl-bp-logan-village-logan-village-qld,24/7,NightOwl,Q7033183
 OF4266,oporto_au,Holmview,,Holmview,QLD,,AU,+61 7 3084 3610,https://www.oporto.com.au/locations/holmview,Mo-Fr 09:00-22:00; Sa 10:00-22:00; Su 10:00-21:00,Oporto,Q4412342
+2996,ray_white_au_nz,Ray White Beenleigh,,Beenleigh,Queensland,,AU,+61 7 3807 6334,http://raywhitebeenleigh.com.au,,Ray White,Q81077729
 4847,red_rooster_au,Red Rooster Beenleigh,,Beenleigh,QLD,,AU,+61 7 3478 9479,https://redrooster.com.au/locations/beenleigh/,Mo-We 09:00-22:00; Th-Fr 09:00-23:00; Sa-Su 09:00-22:00,Red Rooster,Q376466
 4240,seven_eleven_au,Holmview,,Holmview,QLD,,AU,+61 7 3807 4714,,24/7,7-Eleven,Q259340
 4058,seven_eleven_au,Windaroo,,Windaroo,QLD,,AU,+61 7 3804 7551,,24/7,7-Eleven,Q259340
@@ -80,12 +84,16 @@ OF4266,oporto_au,Holmview,,Holmview,QLD,,AU,+61 7 3084 3610,https://www.oporto.c
 10111491,shell,SHELL COLES EXPRESS YARRABILBA,,LOGAN VILLAGE,QLD,,AU,+61 7 3734 0992,https://find.shell.com/au/fuel/10111491-shell-coles-express-yarrabilba,,Shell,Q110716465
 10111167,shell,SHELL COLES EXPRESS BEENLEIGH,,BEENLEIGH,QLD,,AU,+61 7 3734 0948,https://find.shell.com/au/fuel/10111167-shell-coles-express-beenleigh,,Shell,Q110716465
 10111492,shell,SHELL COLES EXPRESS YATALA,,STAPYLTON,QLD,,AU,+61 7 3734 0996,https://find.shell.com/au/fuel/10111492-shell-coles-express-yatala,24/7,Shell,Q110716465
+3097,snap_fitness,Windaroo,"Shops T12-T14 Windaroo Shopping Centre
+2-12 Carl Heck Blvd",Windaroo,Queensland,,AU,+61 458 304 405,https://www.snapfitness.com/au/gyms/windaroo,24/7,Snap Fitness,Q7547254
+3058,snap_fitness,Yarrabilba,25 Wongawallan Drive,yarrabilba,Queensland,,AU,+61 417 006 795,https://www.snapfitness.com/au/gyms/yarrabilba,24/7,Snap Fitness,Q7547254
 QBEE,spendless_au,Beenleigh,,Beenleigh,QLD,,AU,+61 7 3382 0224,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Spendless,Q120668938
 U3RvcmU6MTE4,sydney_tools_au,Beenleigh,,Beenleigh,QLD,,AU,+61 7 3484 0700,https://sydneytools.com.au/stores/qld/beenleigh,Mo-We 07:00-17:30; Th 07:00-20:00; Fr 07:00-17:30; Sa-Su 08:00-16:00,Sydney Tools,Q116779309
 PN28,telstra_au,Beenleigh,,Beenleigh,QLD,,AU,+61 1800 343 905,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-15:00,Telstra,Q721162
 2103,terry_white_chemmart_au,TerryWhite Chemmart Beenleigh,,Beenleigh,QLD,,AU,+61 7 3807 1655,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-beenleigh,Mo-Th 08:00-20:00; Fr-Su 08:00-18:00,Terry White Chemmart,Q24089773
 2473,terry_white_chemmart_au,TerryWhite Chemmart Yarrabilba,,Yarrabilba,QLD,,AU,+61 7 3046 2410,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-yarrabilba,Mo-Fr 07:30-19:00; Sa 08:00-18:00; Su 08:30-18:00,Terry White Chemmart,Q24089773
 95,the_cheesecake_shop,Beenleigh,"86 George Street, Beenleigh, QLD, 4207",,QLD,,AU,+61 7 3807 0711,https://www.cheesecake.com.au/find-bakery/beenleigh/,Mo-Sa 09:00-20:00; Su 10:00-19:00,The Cheesecake Shop,Q117717103
+670,total_tools_au,Total Tools Beenleigh,,Beenleigh,Queensland,,AU,+61 7 3184 3434,https://www.totaltools.com.au/storelocator/beenleigh,Mo-Fr 07:00-17:30; Sa 08:00-16:00; Su 09:00-14:00,Total Tools,Q116779059
 4413,tradelink_au,Beenleigh,"2-4 Frank Heck Close, Beenleigh QLD 4207",Beenleigh,QLD,,AU,+61 7 5646 2060,,Mo-Fr 05:30-16:00,Tradelink,Q120648432
 ,tyrepower_au,Tyrepower Beenleigh,,Beenleigh,QLD,,AU,+61 7 3807 0666,http://beenleigh.tyrepowerstores.com.au/,,Tyrepower,Q108855867
 454,ultra_tune_au,Ultra Tune Beenleigh,,BEENLEIGH,QLD,,AU,+61 7 3807 8133,https://www.ultratune.com.au/store/ultra-tune-beenleigh,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Ultra Tune,Q29025649
@@ -112,10 +120,12 @@ PN28,telstra_au,Beenleigh,,Beenleigh,QLD,,AU,+61 1800 343 905,,Mo-We 09:00-17:30
 ,visa,,,BEENLEIGH,QLD,,AU,,,,,
 ,visa,,,BEENLEIGH,QLD,,AU,,,,,
 ,visa,,,MOUNT WARREN PARK,QLD,,AU,,,,,
+,visa,,,BEENLEIGH,QUEENSLAND,,AU,,,,,
 ,visa,,,BEENLEIGH,QLD,,AU,,,,,
 ,visa,,,WARREN PARK,QLD,,AU,,,,,
 ,visa,,,BEENLEIGH,QLD,,AU,,,,,
 ,visa,,,BEENLEIGH,QLD,,AU,,,,,
+,visa,,,BEENLEIGH,QUEENSLAND,,AU,,,,,
 ,visa,,,BEENLEIGH,QLD,,AU,,,,,
 ,visa,,,BEENLEIGH,QLD,,AU,,,,,
 ,visa,,,STAPYLTON,QLD,,AU,,,,,

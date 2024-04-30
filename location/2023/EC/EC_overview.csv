@@ -8,28 +8,28 @@ UNKNOWN,ashley_furniture,Cuenca,1
 UNKNOWN,ashley_furniture,Quito,1
 UNKNOWN,ashley_furniture,Guayaquil,1
 QUITO,avis,Quito,1
-MANTA,avis,Manta,1
+M,avis,Manta,1
 JOSEJOAQUINDEOLMEDO,avis,Guayaquil,1
-YLACASTELLANAMARISCALLAM,avis,Cuenca,1
+F,avis,Cuenca,1
 UNKNOWN,bmw_group,Quito,1
 UNKNOWN,bmw_group,Guayaquil,1
-GUAYAS,deloitte,Guayaquil,1
-PICHINCHA,deloitte,Quito,1
+G,deloitte,Guayaquil,1
+P,deloitte,Quito,1
 UNKNOWN,enterprise,Guayaquil,1
 UNKNOWN,enterprise,Quito,2
 UNKNOWN,enterprise,Manta,1
 UNKNOWN,ernst_young,Guayaquil,1
 UNKNOWN,ernst_young,Quito,1
-PICHINCHA,fedex,Quito,7
-GUAYAS,fedex,Guayaquil,1
-AZUAY,fedex,Cuenca,1
-TUNGURAHUA,fedex,Ambato,2
+P,fedex,Quito,7
+G,fedex,Guayaquil,1
+A,fedex,Cuenca,1
+T,fedex,Ambato,2
 UNKNOWN,hilton,unknown,2
-PICHINCHA,hm,Quito,2
-GUAYAS,hm,Guayaquil,1
+P,hm,Quito,2
+G,hm,Guayaquil,1
 09,hugo_boss,Quito,3
 13,hugo_boss,Guayaquil,1
-GALAPAGOS,ich_tanke_strom,Canton Isabela,1
+W,ich_tanke_strom,Canton Isabela,1
 UNKNOWN,man_truck_and_bus,Cuenca,2
 UNKNOWN,man_truck_and_bus,Guayaquil,1
 UNKNOWN,man_truck_and_bus,Quito,1
@@ -46,10 +46,10 @@ UNKNOWN,mcdonalds_latin_america,GUAYAQUIL,11
 UNKNOWN,mcdonalds_latin_america,SAMBORONDON,1
 UNKNOWN,mcdonalds_latin_america,DAULE,1
 UNKNOWN,mcdonalds_latin_america,Guayaquil,1
-PICHINCHA,mercedes_benz,Quito,3
+P,mercedes_benz,Quito,3
 QUITO,mercedes_benz,Quito,1
-AZUAY,mercedes_benz,Cuenca,1
-GUAYAS,mercedes_benz,Guayaquil,1
+A,mercedes_benz,Cuenca,1
+G,mercedes_benz,Guayaquil,1
 UNKNOWN,michaelkors,Quito,2
 UNKNOWN,moneygram,EL CHACO,3
 UNKNOWN,moneygram,EL COCA,5
@@ -372,17 +372,17 @@ UNKNOWN,moneygram,LIMON INDANZA,1
 UNKNOWN,national,Guayaquil,1
 UNKNOWN,national,Manta,1
 UNKNOWN,national,Quito,2
-PICHINCHA,nissan_europe,Quito,12
-CHIMBORAZO,nissan_europe,Riobamba,2
-MANABÍ,nissan_europe,Manta,2
-AZUAY,nissan_europe,Cuenca,2
-GUAYAS,nissan_europe,Guayaquil,7
-TUNGURAHUA,nissan_europe,Ambato,2
-GUAYAS,nissan_europe,Samborondón,1
-LOJA,nissan_europe,Loja,1
-IMBABURA,nissan_europe,Ibarra,2
-ELORO,nissan_europe,Machala,2
-GUAYAS,nissan_europe,unknown,1
+P,nissan_europe,Quito,12
+H,nissan_europe,Riobamba,2
+M,nissan_europe,Manta,2
+A,nissan_europe,Cuenca,2
+G,nissan_europe,Guayaquil,7
+T,nissan_europe,Ambato,2
+G,nissan_europe,Samborondón,1
+L,nissan_europe,Loja,1
+I,nissan_europe,Ibarra,2
+O,nissan_europe,Machala,2
+G,nissan_europe,unknown,1
 UNKNOWN,shell,QUITO,5
 UNKNOWN,shell,PICHINCHA,3
 UNKNOWN,shell,GUAYAS,11
@@ -393,731 +393,701 @@ UNKNOWN,shell,MANABÍ,1
 UNKNOWN,shell,EL ORO,3
 UNKNOWN,sixt,Guayaquil,1
 UNKNOWN,sixt,Quito,2
-NORTHERNSOUTHAMERICA,the_north_face,CUMBAYA,1
-NORTHERNSOUTHAMERICA,the_north_face,QUITO,2
+F,the_north_face,CUMBAYA,1
+F,the_north_face,QUITO,2
 UNKNOWN,united_colors_of_benetton,QUITO,2
 UNKNOWN,united_colors_of_benetton,GUAYAQUIL,1
 UNKNOWN,visa,SHUSHUFINFI,1
-SUCUMBIOS,visa,SHUSHUFINDI,5
+U,visa,SHUSHUFINDI,5
 UNKNOWN,visa,JOYA DE LOS SACHAS,1
-PICHINCHA,visa,QUITO,504
-PICHINCHA,visa,RUMINAHUI,20
-ORELLANA,visa,JOYA DE LOS SACHAS,5
+P,visa,QUITO,504
+P,visa,RUMINAHUI,20
+D,visa,JOYA DE LOS SACHAS,5
 UNKNOWN,visa,LAGO AGRIO,7
-SUCUMBIOS,visa,LAGO AGRIO,7
-ORELLANA,visa,EL COCA,2
-ORELLANA,visa,FRANCISCO DE ORELLANA,10
+U,visa,LAGO AGRIO,7
+D,visa,EL COCA,2
+D,visa,FRANCISCO DE ORELLANA,10
 UNKNOWN,visa,ORELLANA,6
-ORELLANA,visa,ORELLANA,1
+D,visa,ORELLANA,1
 UNKNOWN,visa,GUAYAQUIL,323
 UNKNOWN,visa,LORETO,1
-PASTAZA,visa,PUYO,3
-CARCHI,visa,TULCAN,5
+Y,visa,PUYO,3
+C,visa,TULCAN,5
 UNKNOWN,visa,TULCAN,5
 UNKNOWN,visa,SANTO DOMINGO,21
-TULCAN,visa,TULCAN,1
-NAPO,visa,ARCHIDONA,1
+F,visa,TULCAN,1
+N,visa,ARCHIDONA,1
 UNKNOWN,visa,ARCHIDONA,1
 UNKNOWN,visa,TENA,4
-NAPO,visa,TENA,3
-PASTAZA,visa,PASTAZA,12
+N,visa,TENA,3
+Y,visa,PASTAZA,12
 UNKNOWN,visa,BOLIVAR,3
-MORONASANTIAGO,visa,PALORA,1
+S,visa,PALORA,1
 UNKNOWN,visa,NARANJAL,1
 UNKNOWN,visa,PASTAZA,1
 UNKNOWN,visa,AMBUQUI,1
-PASTAZA,visa,SHELL MERA,1
-PASTAZA,visa,MERA,1
+Y,visa,SHELL MERA,1
+Y,visa,MERA,1
 UNKNOWN,visa,MERA,1
-IMBABURA,visa,IBARRA,51
-MORONASANTIAGO,visa,MORONA,10
+I,visa,IBARRA,51
+S,visa,MORONA,10
 UNKNOWN,visa,PUJILI,2
 UNKNOWN,visa,IBARRA,14
 UNKNOWN,visa,GENERAL ANTONIO ELIZALDE,1
-MORONASANTIAGO,visa,MACAS,1
+S,visa,MACAS,1
 UNKNOWN,visa,MORONA,1
-PICHINCHA,visa,CAYAMBE,5
+P,visa,CAYAMBE,5
 UNKNOWN,visa,CAYAMBE,4
 UNKNOWN,visa,SAN PABLO,1
-TUNGURAHUA,visa,AMBATO,65
-MORONASANTIAGO,visa,SUCUA,5
-IMBABURA,visa,ANTONIO ANTE,3
-PICHINCHA,visa,PEDRO MONCAYO,1
-IMBABURA,visa,SAN JOAQUIN,1
-IMBABURA,visa,SAN MIGUEL DE URCUQUI,1
-MORONASANTIAGO,visa,LOGRONO,1
-IMBABURA,visa,ATUNTAQUI,1
+T,visa,AMBATO,65
+S,visa,SUCUA,5
+I,visa,ANTONIO ANTE,3
+P,visa,PEDRO MONCAYO,1
+I,visa,SAN JOAQUIN,1
+I,visa,SAN MIGUEL DE URCUQUI,1
+S,visa,LOGRONO,1
+I,visa,ATUNTAQUI,1
 UNKNOWN,visa,ANTONIO ANTE,1
 UNKNOWN,visa,PEDRO MONCAYO,1
 UNKNOWN,visa,OTAVALO,5
 UNKNOWN,visa,QUITO,314
-IMBABURA,visa,OTAVALO,6
-MACHALA,visa,MACHALA,1
+I,visa,OTAVALO,6
+L,visa,MACHALA,1
 UNKNOWN,visa,COTACACHI,1
-IMBABURA,visa,COTACACHI,3
-MORONASANTIAGO,visa,SANTIAGO,1
-PICHINCHA,visa,DISTRITO METROPOLITANO DE QUITO,86
-PICHINCHA,visa,BABAHOYO,1
+I,visa,COTACACHI,3
+S,visa,SANTIAGO,1
+P,visa,DISTRITO METROPOLITANO DE QUITO,86
+P,visa,BABAHOYO,1
 UNKNOWN,visa,SANTIAGO DE PILLARO,1
 UNKNOWN,visa,RUMIÑAHUI,13
-TUNGURAHUA,visa,BANOS,4
-TUNGURAHUA,visa,BANOS DE AGUA SANTA,1
+T,visa,BANOS,4
+T,visa,BANOS DE AGUA SANTA,1
 UNKNOWN,visa,BAÑOS DE AGUA SANTA,1
 UNKNOWN,visa,RUMINAHUI,17
-PICHINCHA,visa,SANGOLQUÍ,2
-PICHINCHA,visa,SANGOLQUI,8
-MORONASANTIAGO,visa,LIMON INDANZA,1
-CHIMBORAZO,visa,GUANO,3
-PICHINCHA,visa,POMASQUI,1
-GUAYAS,visa,GUAYAQUIL,590
+P,visa,SANGOLQUÍ,2
+P,visa,SANGOLQUI,8
+S,visa,LIMON INDANZA,1
+H,visa,GUANO,3
+P,visa,POMASQUI,1
+G,visa,GUAYAQUIL,590
 UNKNOWN,visa,LATACUNGA,10
-PICHINCHA,visa,CONOCOTO,1
+P,visa,CONOCOTO,1
 UNKNOWN,visa,AMAGUAÑA,1
-ESMERALDAS,visa,ESMERALDAS,21
-TUNGURAHUA,visa,HUAMBALO,1
+E,visa,ESMERALDAS,21
+T,visa,HUAMBALO,1
 UNKNOWN,visa,MEJIA,6
-TUNGURAHUA,visa,PELILEO,2
-TUNGURAHUA,visa,SANTIAGO DE PILLARO,1
-MORONASANTIAGO,visa,SAN JUAN BOSCO,1
+T,visa,PELILEO,2
+T,visa,SANTIAGO DE PILLARO,1
+S,visa,SAN JUAN BOSCO,1
 UNKNOWN,visa,SAN PEDRO DE PELILEO,1
 UNKNOWN,visa,PELILEO,2
-PICHINCHA,visa,MEJIA,2
-TUNGURAHUA,visa,PILLARO,2
-TUNGURAHUA,visa,SAN PEDRO DE PELILEO,2
-GUAYAS,visa,PLAYAS,10
+P,visa,MEJIA,2
+T,visa,PILLARO,2
+T,visa,SAN PEDRO DE PELILEO,2
+G,visa,PLAYAS,10
 UNKNOWN,visa,MACHACHI,1
-COTOPAXI,visa,SALCEDO,2
+X,visa,SALCEDO,2
 UNKNOWN,visa,SALCEDO,2
 UNKNOWN,visa,AMBATO,22
-MORONASANTIAGO,visa,GUALAQUIZA,3
+S,visa,GUALAQUIZA,3
 UNKNOWN,visa,EL PANGUI,1
-TUNGURAHUA,visa,SALCEDO,1
-COTOPAXI,visa,LATACUNGA,25
-ZAMORACHINCHIPE,visa,EL PANGUI,2
-TUNGURAHUA,visa,CEVALLOS,2
-TUNGURAHUA,visa,QUERO,1
+T,visa,SALCEDO,1
+X,visa,LATACUNGA,25
+Z,visa,EL PANGUI,2
+T,visa,CEVALLOS,2
+T,visa,QUERO,1
 UNKNOWN,visa,RIOBAMBA,17
-CHIMBORAZO,visa,RIOBAMBA,42
-CHIMBORAZO,visa,CHIMBORAZO,1
-COTOPAXI,visa,SAQUISILI,1
-AZUAY,visa,SEVILLA DE ORO,1
-AZUAY,visa,EL PAN,1
-TUNGURAHUA,visa,QUISAPINCHA,1
-COTOPAXI,visa,PUJILI,3
-CHIMBORAZO,visa,GUAMOTE,1
-AZUAY,visa,GUACHAPALA,1
-AZUAY,visa,PAUTE,6
-CHIMBORAZO,visa,COLTA,1
-AZUAY,visa,CHORDELEG,2
-LOJA,visa,LOJA,70
-ZAMORACHINCHIPE,visa,YANTZAZA,2
-CANAR,visa,AZOGUES,20
-AZUAY,visa,CUENCA,284
-AZUAY,visa,GUALACEO,7
+H,visa,RIOBAMBA,42
+H,visa,CHIMBORAZO,1
+X,visa,SAQUISILI,1
+A,visa,SEVILLA DE ORO,1
+A,visa,EL PAN,1
+T,visa,QUISAPINCHA,1
+X,visa,PUJILI,3
+H,visa,GUAMOTE,1
+A,visa,GUACHAPALA,1
+A,visa,PAUTE,6
+H,visa,COLTA,1
+A,visa,CHORDELEG,2
+L,visa,LOJA,70
+Z,visa,YANTZAZA,2
+F,visa,AZOGUES,21
+A,visa,CUENCA,284
+A,visa,GUALACEO,7
 UNKNOWN,visa,GUALACEO,3
-SANTODOMINGODELOSTSACHILAS,visa,TANDAPI,1
-AZUAY,visa,SIGSIG,6
+SD,visa,TANDAPI,1
+A,visa,SIGSIG,6
 UNKNOWN,visa,ALAUSI,1
-CHIMBORAZO,visa,ALAUSI,1
+H,visa,ALAUSI,1
 UNKNOWN,visa,AZOGUES,1
-CAÑAR,visa,AZOGUES,1
-SANTODOMINGODELOSTSACHILAS,visa,SANTO DOMINGO,42
-CANAR,visa,CANAR,10
-CANAR,visa,BIBLIAN,3
-CANAR,visa,EL TAMBO,2
-CHIMBORAZO,visa,CHUNCHI,1
-CANAR,visa,DELEG,1
-ZAMORACHINCHIPE,visa,ZAMORA,8
+SD,visa,SANTO DOMINGO,54
+F,visa,CANAR,10
+F,visa,BIBLIAN,3
+F,visa,EL TAMBO,2
+H,visa,CHUNCHI,1
+F,visa,DELEG,1
+Z,visa,ZAMORA,8
 UNKNOWN,visa,CANAR,1
 UNKNOWN,visa,SAN MIGUEL DE LOS BANCOS,2
 UNKNOWN,visa,CUENCA,39
-CHIMBORAZO,visa,PALLATANGA,1
+H,visa,PALLATANGA,1
 UNKNOWN,visa,ALLURIQUIN,1
 UNKNOWN,visa,GUARANDA,4
-BOLIVAR,visa,GUARANDA,4
-CUENCA,visa,CUENCA,1
-BOLIVAR,visa,CHIMBO,1
+B,visa,GUARANDA,4
+F,visa,CUENCA,1
+B,visa,CHIMBO,1
 UNKNOWN,visa,DURAN,22
-CANAR,visa,SUSCAL,2
-BOLIVAR,visa,CHILLANES,1
-AZUAY,visa,NABON,2
-GUAYAS,visa,NARANJAL,7
-BOLIVAR,visa,SAN MIGUEL,1
-CHIMBORAZO,visa,CUMANDA,3
-GUAYAS,visa,MILAGRO,35
-STODOMINGO,visa,STO. DOMINGO,5
-SANTODOMINGODELOSSACHILAS,visa,SANTO DOMINGO,8
-SANTODOMINGO,visa,SANTO DOMINGO,4
-AZUAY,visa,GIRON,4
-SANTODOMINGO,visa,STO. DOMINGO,1
+F,visa,SUSCAL,2
+B,visa,CHILLANES,1
+A,visa,NABON,2
+G,visa,NARANJAL,7
+B,visa,SAN MIGUEL,1
+H,visa,CUMANDA,3
+G,visa,MILAGRO,35
+SD,visa,STO. DOMINGO,6
+A,visa,GIRON,4
 UNKNOWN,visa,PUERTO QUITO,1
-STODOMINGODELOSTSACHILA,visa,STO DOMINGO,2
-AZUAY,visa,ONA,1
+SD,visa,STO DOMINGO,2
+A,visa,ONA,1
 UNKNOWN,visa,BUENA FE,3
 UNKNOWN,visa,LA CONCORDIA,1
 UNKNOWN,visa,LOJA,14
 UNKNOWN,visa,LA MANA,1
-COTOPAXI,visa,LA MANÁ,1
-LOSRIOS,visa,QUEVEDO,26
-COTOPAXI,visa,LA MANA,1
-BOLIVAR,visa,CALUMA,2
-PICHINCHA,visa,PUERTO QUITO,1
-LOJA,visa,VILCABAMBA,1
-LOJA,visa,SARAGURO,1
-BOLIVAR,visa,ECHEANDIA,1
-LOJA,visa,MALACATOS,1
-AZUAY,visa,SANTA ISABEL,7
+X,visa,LA MANÁ,1
+R,visa,QUEVEDO,29
+X,visa,LA MANA,1
+B,visa,CALUMA,2
+P,visa,PUERTO QUITO,1
+L,visa,VILCABAMBA,1
+L,visa,SARAGURO,1
+B,visa,ECHEANDIA,1
+L,visa,MALACATOS,1
+A,visa,SANTA ISABEL,7
 UNKNOWN,visa,MONTALVO,2
-LOSRIOS,visa,MONTALVO,1
-GUAYAS,visa,BABAHOYO,1
-CANAR,visa,LA TRONCAL,12
-LOSRIOS,visa,QUINSALOMA,1
+R,visa,MONTALVO,1
+G,visa,BABAHOYO,1
+F,visa,LA TRONCAL,15
+R,visa,QUINSALOMA,1
 UNKNOWN,visa,NARANJITO,4
-CAÑAR,visa,LA TRONCAL,3
 UNKNOWN,visa,LA TRONCAL,3
 UNKNOWN,visa,VALENCIA,1
-LOSRIOS,visa,VALENCIA,1
-LOSRIOS,visa,BUENA FE,2
-LOJA,visa,CATAMAYO,6
-SANTODOMINGO,visa,LA CONCORDIA,1
-ESMERALDAS,visa,LA CONCORDIA,2
-ESMERALDAS,visa,QUININDE,6
-MANABI,visa,EL CARMEN,3
+R,visa,VALENCIA,1
+R,visa,BUENA FE,3
+L,visa,CATAMAYO,6
+SD,visa,LA CONCORDIA,1
+E,visa,LA CONCORDIA,2
+E,visa,QUININDE,6
+M,visa,EL CARMEN,4
 UNKNOWN,visa,QUININDE,5
 UNKNOWN,visa,EL TRIUNFO,2
-GUAYAS,visa,EL TRIUNFO,1
-LOSRÍOS,visa,QUEVEDO,3
-GUAYAS,visa,MARCELINO MARIDUEÑA,1
-GUAYAS,visa,MARCELINO MARIDUENA,2
-GUAYAS,visa,CORONEL MARCELINO MARIDUENA,1
+G,visa,EL TRIUNFO,1
+G,visa,MARCELINO MARIDUEÑA,1
+G,visa,MARCELINO MARIDUENA,2
+G,visa,CORONEL MARCELINO MARIDUENA,1
 UNKNOWN,visa,MARCELINO MARIDUENA,1
-MANABÍ,visa,EL CARMEN,1
 UNKNOWN,visa,EL CARMEN,1
 UNKNOWN,visa,QUEVEDO,11
-LOSRIOS,visa,VENTANAS,3
+R,visa,VENTANAS,3
 UNKNOWN,visa,VENTANAS,1
 UNKNOWN,visa,EL EMPALME,2
-LOSRIOS,visa,URDANETA,2
+R,visa,URDANETA,2
 UNKNOWN,visa,URDANETA,1
-GUAYAS,visa,NARANJITO,1
-LOSRIOS,visa,BABAHOYO,21
-AZUAY,visa,PUCARA,2
+G,visa,NARANJITO,1
+R,visa,BABAHOYO,24
+A,visa,PUCARA,2
 UNKNOWN,visa,SIMON BOLIVAR,1
-LOSRÍOS,visa,BUENA FE,1
-LOSRIOS,visa,MOCACHE,1
+R,visa,MOCACHE,1
 UNKNOWN,visa,MOCACHE,1
 UNKNOWN,visa,EL GUABO,1
 UNKNOWN,visa,BABAHOYO,10
-LOSRÍOS,visa,BABAHOYO,3
-LOSRIOS,visa,PUEBLOVIEJO,3
+R,visa,PUEBLOVIEJO,3
 UNKNOWN,visa,PUEBLOVIEJO,1
-LOSRIOS,visa,PUEBLO VIEJO,1
+R,visa,PUEBLO VIEJO,1
 UNKNOWN,visa,BABA,2
-ELORO,visa,ZARUMA,2
-GUAYAS,visa,ALFREDO BAQUERIZO MORENO,2
+O,visa,ZARUMA,2
+G,visa,ALFREDO BAQUERIZO MORENO,2
 UNKNOWN,visa,JUJAN,1
-LOSRIOS,visa,SAN JUAN,1
+R,visa,SAN JUAN,1
 UNKNOWN,visa,MILAGRO,12
-LOJA,visa,CARIAMANGA,1
+L,visa,CARIAMANGA,1
 UNKNOWN,visa,PORTOVIEJO,23
-ELORO,visa,PORTOVELO,2
-GUAYAS,visa,EL EMPALME,3
-GUAYAS,visa,SAN JACINTO DE YAGUACHI,3
+O,visa,PORTOVELO,2
+G,visa,EL EMPALME,3
+G,visa,SAN JACINTO DE YAGUACHI,3
 UNKNOWN,visa,ESMERALDAS,13
-LOJA,visa,CHAGUARPAMBA,1
-LOJA,visa,PALTAS,1
-LOJA,visa,CATACOCHA,1
-LOSRIOS,visa,BABA,1
-ELORO,visa,ATAHUALPA,1
-ELORO,visa,PINAS,5
+L,visa,CHAGUARPAMBA,1
+L,visa,PALTAS,1
+L,visa,CATACOCHA,1
+R,visa,BABA,1
+O,visa,ATAHUALPA,1
+O,visa,PINAS,5
 UNKNOWN,visa,YAGUACHI,4
 UNKNOWN,visa,SAMBORONDON,20
-GUAYAS,visa,SAMBORONDON,9
+G,visa,SAMBORONDON,9
 UNKNOWN,visa,PIÑAS,1
 UNKNOWN,visa,VINCES,2
-LOSRIOS,visa,VINCES,4
-AZUAY,visa,CAMILO PONCE ENRIQUEZ,2
-ELORO,visa,MACHALA,77
-ELORO,visa,PASAJE,16
-GUAYAS,visa,DURAN,19
-ELORO,visa,EL GUABO,7
-ESMERALDAS,visa,ATACAMES,2
-GUAYAS,visa,SALITRE,2
-GUAYAS,visa,DURÁN,7
+R,visa,VINCES,4
+A,visa,CAMILO PONCE ENRIQUEZ,2
+O,visa,MACHALA,77
+O,visa,PASAJE,16
+G,visa,DURAN,19
+O,visa,EL GUABO,7
+E,visa,ATACAMES,2
+G,visa,SALITRE,2
+G,visa,DURÁN,7
 UNKNOWN,visa,PASAJE,3
 UNKNOWN,visa,MACHALA,13
-GUAYAS,visa,BALAO,2
-MANABI,visa,FLAVIO ALFARO,2
-ELORO,visa,BALSAS,1
+G,visa,BALAO,2
+M,visa,FLAVIO ALFARO,2
+O,visa,BALSAS,1
 UNKNOWN,visa,DURÁN,1
 UNKNOWN,visa,ATACAMES,1
 UNKNOWN,visa,DAULE,25
-GUAYAS,visa,SAMBORONDÓN,10
-GUAYAS,visa,DAULE,31
-ELORO,visa,GUAYAQUIL,1
-GUAYAS,visa,BALZAR,1
+G,visa,SAMBORONDÓN,10
+G,visa,DAULE,31
+O,visa,GUAYAQUIL,1
+G,visa,BALZAR,1
 UNKNOWN,visa,FLAVIO ALFARO,1
 UNKNOWN,visa,BALZAR,2
-ELORO,visa,MARCABELI,1
+O,visa,MARCABELI,1
 UNKNOWN,visa,PAJAN,1
 UNKNOWN,visa,EMPALME,1
-LOJA,visa,MACARÁ,1
+L,visa,MACARÁ,1
 UNKNOWN,visa,SANTA ROSA,3
-ELORO,visa,SANTA ROSA,12
+O,visa,SANTA ROSA,12
 UNKNOWN,visa,SALITRE,1
 UNKNOWN,visa,SANTA ELENA,9
-GUAYAS,visa,PALESTINA,1
+G,visa,PALESTINA,1
 UNKNOWN,visa,PALESTINA,1
-GUAYAS,visa,SANTA LUCIA,1
+G,visa,SANTA LUCIA,1
 UNKNOWN,visa,SANTA LUCIA,2
 UNKNOWN,visa,COLIMES,1
-LOSRIOS,visa,COLIMES,1
-GUAYAS,visa,NOBOL,2
-LOJA,visa,PUYANGO,1
+R,visa,COLIMES,1
+G,visa,NOBOL,2
+L,visa,PUYANGO,1
 UNKNOWN,visa,PEDERNALES,5
-LOJA,visa,ALAMOR,1
-MANABI,visa,PEDERNALES,1
-MANABI,visa,CHONE,4
-ELORO,visa,LAS LAJAS,1
-ELORO,visa,ARENILLAS,3
+L,visa,ALAMOR,1
+M,visa,PEDERNALES,1
+M,visa,CHONE,4
+O,visa,LAS LAJAS,1
+O,visa,ARENILLAS,3
 UNKNOWN,visa,ARENILLAS,1
-GUAYAS,visa,CHONGON,1
+G,visa,CHONGON,1
 UNKNOWN,visa,LOMAS DE SARGENTILLO,1
-GUAYAS,visa,LOMAS DE SARGENTILLO,1
-MANABI,visa,PORTOVIEJO,56
+G,visa,LOMAS DE SARGENTILLO,1
+M,visa,PORTOVIEJO,61
 UNKNOWN,visa,CHONE,5
-GUAYAS,visa,ISIDRO AYORA,1
+G,visa,ISIDRO AYORA,1
 UNKNOWN,visa,ISIDRO AYORA,1
 UNKNOWN,visa,PEDRO CARBO,2
-MANABI,visa,TOSAGUA,2
-GUAYAS,visa,PEDRO CARBO,1
+M,visa,TOSAGUA,2
+G,visa,PEDRO CARBO,1
 UNKNOWN,visa,TOSAGUA,1
 UNKNOWN,visa,HUAQUILLAS,1
-ELORO,visa,HUAQUILLAS,6
-GUAYAS,visa,POSORJA,3
+O,visa,HUAQUILLAS,6
+G,visa,POSORJA,3
 UNKNOWN,visa,PLAYAS,8
 UNKNOWN,visa,SANTA ANA,2
-MANABI,visa,SANTA ANA,1
+M,visa,SANTA ANA,1
 UNKNOWN,visa,SAN VICENTE,1
-MANABI,visa,SAN VICENTE,1
-MANABI,visa,SUCRE,2
+M,visa,SAN VICENTE,1
+M,visa,SUCRE,2
 UNKNOWN,visa,SUCRE,1
-MANABI,visa,MANTA,62
-MANABI,visa,PAJAN,1
-MANABI,visa,ROCAFUERTE,3
-MANABÍ,visa,PORTOVIEJO,5
+M,visa,MANTA,65
+M,visa,PAJAN,1
+M,visa,ROCAFUERTE,3
 UNKNOWN,visa,ROCAFUERTE,1
-MANABI,visa,JARAMIJO,1
-MANABI,visa,JIPIJAPA,3
+M,visa,JARAMIJO,1
+M,visa,JIPIJAPA,3
 UNKNOWN,visa,JIPIJAPA,2
-MANABI,visa,MONTECRISTI,5
+M,visa,MONTECRISTI,6
 UNKNOWN,visa,JARAMIJO,4
-MANABÍ,visa,MONTECRISTI,1
 UNKNOWN,visa,MONTECRISTI,2
 UNKNOWN,visa,MANTA,25
-MANABÍ,visa,MANTA,3
-SANTAELENA,visa,CHANDUY,1
-MANABI,visa,QUITO,1
-SANTAELENA,visa,LA LIBERTAD,26
+SE,visa,CHANDUY,1
+M,visa,QUITO,1
+SE,visa,LA LIBERTAD,26
 UNKNOWN,visa,LA LIBERTAD,8
-SANTAELENA,visa,SANTA ELENA,12
-SANTAELENA,visa,OLON,1
-MANABI,visa,PUERTO LOPEZ,1
+SE,visa,SANTA ELENA,12
+SE,visa,OLON,1
+M,visa,PUERTO LOPEZ,1
 UNKNOWN,visa,PUERTO LOPEZ,1
-GUAYAS,visa,SANTA ELENA,3
-SANTAELENA,visa,ANCONCITO,1
-GUAYAS,visa,LA LIBERTAD,1
-SANTAELENA,visa,SALINAS,10
-SANTAELENA,visa,SANTA ROSA DE SALINAS,1
+G,visa,SANTA ELENA,3
+SE,visa,ANCONCITO,1
+G,visa,LA LIBERTAD,1
+SE,visa,SALINAS,10
+SE,visa,SANTA ROSA DE SALINAS,1
 UNKNOWN,visa,SALINAS,3
-GALAPAGOS,visa,SAN CRISTOBAL,3
-GALAPAGOS,visa,SANTA CRUZ,4
-GALÁPAGOS,visa,SANTA CRUZ,1
+W,visa,SAN CRISTOBAL,3
+W,visa,SANTA CRUZ,5
 UNKNOWN,visa,PUERTO AYORA,1
 UNKNOWN,visa,SANTA CRUZ,1
-GALAPAGOS,visa,BALTRA,1
-GUAYAS,western_union,Guayaquil,799
-IMBABURA,western_union,Ibarra,107
-PICHINCHA,western_union,San Miguel De Los Bancos,10
-PICHINCHA,western_union,Quito,959
-SANTAELENA,western_union,La Libertad,42
-SANTAELENA,western_union,Santa Elena,53
-MORONASANTIAGO,western_union,Tiwintza,2
-SANTAELENA,western_union,Salinas,15
-GUAYAS,western_union,Posorja,4
-GUAYAS,western_union,El Triunfo,13
-CHIMBORAZO,western_union,Chunchi,3
-CHIMBORAZO,western_union,Alausi,9
-CHIMBORAZO,western_union,Riobamba,107
-MORONASANTIAGO,western_union,Sucua,12
-CAAR,western_union,Canar,22
-CAAR,western_union,La Troncal,19
-CANAR,western_union,La Troncal,3
-CAAR,western_union,Toncal,1
-CAAR,western_union,Bibli�n,8
-CAAR,western_union,El Tambo,7
-SANTODOMINGO,western_union,Santo Domingo,11
-GUAYAS,western_union,Naranjal,48
-CAAR,western_union,Ducur,1
-AZUAY,western_union,Cuenca,310
-CANAR,western_union,Canar,3
-CAAR,western_union,Suscal,3
-MORONASANTIAGO,western_union,Suc�a,1
-CAAR,western_union,Ca�ar,12
-CAAR,western_union,Ingapirca,1
-GUAYAS,western_union,Guayas,28
-MORONASANTIAGO,western_union,Santiago,4
-AZUAY,western_union,Paute,16
-CANAR,western_union,Ca�ar,1
-CAAR,western_union,Biblian,17
-CANAR,western_union,Biblian,1
-CAAR,western_union,Azogues,45
-MORONASANTIAGO,western_union,Logro�o,1
-GUAYAS,western_union,Balao,13
-CANAR,western_union,Azogues,3
-GUAYAS,western_union,San Carlos,1
-CAAR,western_union,Azoguez,2
-AZUAY,western_union,Gualaceo,20
-AZUAY,western_union,Guachapala,2
-CAAR,western_union,Deleg,2
-AZUAY,western_union,Sevilla De Oro,2
-AZUAY,western_union,El Pan,1
-AZUAY,western_union,Azuay,5
-AZUAY,western_union,Nulti,1
-AZUAY,western_union,Camilo Ponce Enriquez,16
-AZUAY,western_union,Ricaurte,1
-AZUAY,western_union,Camilo Ponce Enr�quez,1
-ELORO,western_union,El Guabo,15
-PICHINCHA,western_union,Cuenca,1
-AZUAY,western_union,Santa Isabel,12
-SANTODOMINGODELOSTSACHILAS,western_union,Santo Domingo,173
-AZUAY,western_union,Cuanca,1
-LOJA,western_union,Loja,113
-BOLIVAR,western_union,San Miguel,7
-PICHINCHA,western_union,Cayambe,33
-ELORO,western_union,Balsas,6
-AZUAY,western_union,Chordeleg,6
-ELORO,western_union,Puerto Bol�var,1
-ELORO,western_union,Machala,126
-ELORO,western_union,Huaquillas,41
-ELORO,western_union,El Oro,3
-ELORO,western_union,Puerto Bolivar,1
-ELORO,western_union,Barbones,1
-GUAYAS,western_union,Pedro Carbo,5
-MORONASANTIAGO,western_union,Limon Indanza,3
-ELORO,western_union,Pasaje,30
-MORONASANTIAGO,western_union,Lim�n Indanza,1
-AZUAY,western_union,Sigsig,16
-COTOPAXI,western_union,Saquisil�,1
-AZUAY,western_union,Cumbe,2
-MORONASANTIAGO,western_union,Morona,19
-ELORO,western_union,Santa Rosa,17
-AZUAY,western_union,San Fernando,3
-AZUAY,western_union,Chumblin,1
-AZUAY,western_union,Pucara,2
-AZUAY,western_union,Giron,9
-AZUAY,western_union,Gir�n,1
-MORONASANTIAGO,western_union,San Juan Bosco,2
-AZUAY,western_union,Nabon,6
-CHONE,western_union,Chone,1
-ELORO,western_union,Chilla,1
-MORONASANTIAGO,western_union,Gualaquiza,10
-ELORO,western_union,Atahualpa,2
-MORONASANTIAGO,western_union,Logrono,1
-ELORO,western_union,Las Lajas,2
-LOJA,western_union,Saraguro,16
-ELORO,western_union,Arenillas,4
-ELORO,western_union,Pinas,11
-ELORO,western_union,Pi�as,7
-MANABI,western_union,Portoviejo,126
-ELORO,western_union,Portovelo,7
-ELORO,western_union,Zaruma,6
-LOJA,western_union,Puyango,6
-LOJA,western_union,Alamor,1
-AZUAY,western_union,O�a,1
-ELORO,western_union,Marcabeli,3
-LOJA,western_union,Pindal,3
-GUAYAS,western_union,Pindal,1
-LOJA,western_union,Paltas,2
-LOJA,western_union,Catamayo,16
-ZAMORACHINCHIPE,western_union,Zamora,12
-LOJA,western_union,Macara,6
-LOJA,western_union,Yantzaza,1
-ZAMORACHINCHIPE,western_union,Zamora Chinchipe,1
-ZAMORACHINCHIPE,western_union,El Pangui,9
-IMBABURA,western_union,Zapotillo,1
-LOJA,western_union,Zapotillo,2
-LOJA,western_union,Sozoranga,1
-ZAMORACHINCHIPE,western_union,Centinela Del Condor,2
-ZAMORACHINCHIPE,western_union,Yantzaza,15
-ZAMORACHINCHIPE,western_union,Yanzatza,5
-TUNGURAHUA,western_union,Ambato,182
-LOJA,western_union,Celica,7
-LOJA,western_union,Chaguarpamba,1
-ZAMORACHINCHIPE,western_union,Paquisha,4
-LOJA,western_union,Gonzanama,5
-LOJA,western_union,Calvas,11
-ZAMORACHINCHIPE,western_union,Chinchipe,1
-ZAMORACHINCHIPE,western_union,Nangaritza,1
-LOJA,western_union,Espindola,1
-LOJA,western_union,Vilcabamba,1
-LOJA,western_union,Quilanga,1
-LOJA,western_union,Cariamanga,1
-GUAYAS,western_union,Salinas,2
-SANTAELENA,western_union,Libertad,5
-GUAYAS,western_union,Playas,16
-SANTAELENA,western_union,Ballenita,1
-SUCUMBIOS,western_union,Putumayo,2
-MORONASANTIAGO,western_union,Taisha,3
-MANABI,western_union,Puerto Lopez,5
-MANABI,western_union,Puerto Bolivar,1
-ESMERALDAS,western_union,Eloy Alfaro,7
-GUAYAS,western_union,Guyaquil,1
-GUAYAS,western_union,Duran,58
-GUAYAS,western_union,Balzar,8
-MANABI,western_union,Puerto Machalilla,1
-PICHINCHA,western_union,Guayaquil,1
-GUAYAS,western_union,Tarqui,1
-GUAYAS,western_union,Simon Bolivar,13
+W,visa,BALTRA,1
+G,western_union,Guayaquil,799
+I,western_union,Ibarra,107
+P,western_union,San Miguel De Los Bancos,10
+P,western_union,Quito,959
+SE,western_union,La Libertad,42
+SE,western_union,Santa Elena,53
+S,western_union,Tiwintza,2
+SE,western_union,Salinas,15
+G,western_union,Posorja,4
+G,western_union,El Triunfo,13
+H,western_union,Chunchi,3
+H,western_union,Alausi,9
+H,western_union,Riobamba,107
+S,western_union,Sucua,12
+F,western_union,Canar,25
+F,western_union,La Troncal,22
+F,western_union,Toncal,1
+F,western_union,Bibli�n,8
+F,western_union,El Tambo,7
+SD,western_union,Santo Domingo,184
+G,western_union,Naranjal,48
+F,western_union,Ducur,1
+A,western_union,Cuenca,310
+F,western_union,Suscal,3
+S,western_union,Suc�a,1
+F,western_union,Ca�ar,13
+F,western_union,Ingapirca,1
+G,western_union,Guayas,30
+S,western_union,Santiago,4
+A,western_union,Paute,16
+F,western_union,Biblian,18
+F,western_union,Azogues,48
+S,western_union,Logro�o,1
+G,western_union,Balao,13
+G,western_union,San Carlos,1
+F,western_union,Azoguez,2
+A,western_union,Gualaceo,20
+A,western_union,Guachapala,2
+F,western_union,Deleg,2
+A,western_union,Sevilla De Oro,2
+A,western_union,El Pan,1
+A,western_union,Azuay,5
+A,western_union,Nulti,1
+A,western_union,Camilo Ponce Enriquez,16
+A,western_union,Ricaurte,1
+A,western_union,Camilo Ponce Enr�quez,1
+O,western_union,El Guabo,15
+P,western_union,Cuenca,1
+A,western_union,Santa Isabel,12
+A,western_union,Cuanca,1
+L,western_union,Loja,113
+B,western_union,San Miguel,7
+P,western_union,Cayambe,33
+O,western_union,Balsas,6
+A,western_union,Chordeleg,6
+O,western_union,Puerto Bol�var,1
+O,western_union,Machala,126
+O,western_union,Huaquillas,41
+O,western_union,El Oro,3
+O,western_union,Puerto Bolivar,1
+O,western_union,Barbones,1
+G,western_union,Pedro Carbo,5
+S,western_union,Limon Indanza,3
+O,western_union,Pasaje,30
+S,western_union,Lim�n Indanza,1
+A,western_union,Sigsig,16
+X,western_union,Saquisil�,1
+A,western_union,Cumbe,2
+S,western_union,Morona,19
+O,western_union,Santa Rosa,17
+A,western_union,San Fernando,3
+A,western_union,Chumblin,1
+A,western_union,Pucara,2
+A,western_union,Giron,9
+A,western_union,Gir�n,1
+S,western_union,San Juan Bosco,2
+A,western_union,Nabon,6
+P,western_union,Chone,1
+O,western_union,Chilla,1
+S,western_union,Gualaquiza,10
+O,western_union,Atahualpa,2
+S,western_union,Logrono,1
+O,western_union,Las Lajas,2
+L,western_union,Saraguro,16
+O,western_union,Arenillas,4
+O,western_union,Pinas,11
+O,western_union,Pi�as,7
+M,western_union,Portoviejo,127
+O,western_union,Portovelo,7
+O,western_union,Zaruma,6
+L,western_union,Puyango,6
+L,western_union,Alamor,1
+A,western_union,O�a,1
+O,western_union,Marcabeli,3
+L,western_union,Pindal,3
+G,western_union,Pindal,1
+L,western_union,Paltas,2
+L,western_union,Catamayo,16
+Z,western_union,Zamora,12
+L,western_union,Macara,6
+L,western_union,Yantzaza,1
+Z,western_union,Zamora Chinchipe,1
+Z,western_union,El Pangui,9
+I,western_union,Zapotillo,1
+L,western_union,Zapotillo,2
+L,western_union,Sozoranga,1
+Z,western_union,Centinela Del Condor,2
+Z,western_union,Yantzaza,15
+Z,western_union,Yanzatza,5
+T,western_union,Ambato,182
+L,western_union,Celica,7
+L,western_union,Chaguarpamba,1
+Z,western_union,Paquisha,4
+L,western_union,Gonzanama,5
+L,western_union,Calvas,11
+Z,western_union,Chinchipe,1
+Z,western_union,Nangaritza,1
+L,western_union,Espindola,1
+L,western_union,Vilcabamba,1
+L,western_union,Quilanga,1
+L,western_union,Cariamanga,1
+G,western_union,Salinas,2
+SE,western_union,Libertad,5
+G,western_union,Playas,16
+SE,western_union,Ballenita,1
+U,western_union,Putumayo,2
+S,western_union,Taisha,3
+M,western_union,Puerto Lopez,5
+M,western_union,Puerto Bolivar,1
+E,western_union,Eloy Alfaro,7
+G,western_union,Guyaquil,1
+G,western_union,Duran,58
+G,western_union,Balzar,8
+M,western_union,Puerto Machalilla,1
+P,western_union,Guayaquil,1
+G,western_union,Tarqui,1
+G,western_union,Simon Bolivar,13
 UNKNOWN,western_union,Guayaquil,2
-GUAYAS,western_union,Dur�n,7
-GUAYAQUIL,western_union,Guayas,2
-SUCUMBIOS,western_union,Cuyabeno,3
-COTOPAXI,western_union,Sigchos,3
-GUAYAS,western_union,El Trunfo,1
-GUAYAS,western_union,Samborondon,27
-GUAYAS,western_union,Virgen De Fatima(yaguachi),1
-GUAYAS,western_union,San Jacinto De Yaguachi,17
-GUAYAS,western_union,San Jacinto,1
-GUAYAS,western_union,Daule,47
-MANABI,western_union,Manta,122
-MORONASANTIAGO,western_union,Macas,6
-MANABI,western_union,Pajan,8
-GUAYAS,western_union,Isidro Ayora,2
-GUAYAS,western_union,Milagro,100
-IMBABURA,western_union,Otavalo,27
-GUAYAS,western_union,Nobol,7
-GUAYAS,western_union,Lomas De Sargentillo,5
-GUAYAS,western_union,Coronel Marcelino Mariduena,1
-GUAYAS,western_union,Marcelino Maridue�a,2
-GUAYAS,western_union,Marcelino Mariduena,1
-GUAYAS,western_union,Yaguachi,2
-GUAYAS,western_union,Naranjito,17
-MANABI,western_union,Jipijapa,12
-CHIMBORAZO,western_union,Chambo,2
-CHIMBORAZO,western_union,Cumanda,8
-LOSRIOS,western_union,Babahoyo,41
-GUAYAS,western_union,San Jacinto Yaguachi,1
-MANABI,western_union,Montecristi,17
-GUAYAS,western_union,General Antonio Elizalde ( Buc,2
-GUAYAS,western_union,Bucay,2
-GUAYAS,western_union,General Antonio Elizalde (buca,1
-GUAYAS,western_union,General Antonio Elizalde,3
-MANAB,western_union,Manta,2
-MANABI,western_union,Manabi,11
-GUAYAS,western_union,Montecristi,1
-GUAYAS,western_union,Samborond�n,1
-GUAYAS,western_union,Tres Postes,1
-SUCUMBIOS,western_union,Sucumbios,5
-SUCUMBIOS,western_union,Lago Agrios,1
-SUCUMBIOS,western_union,Shushufindi,11
-MANABI,western_union,Jaramijo,6
-GUAYAS,western_union,El Laurel,1
-GUAYAS,western_union,Sim�n Bol�var,1
+G,western_union,Dur�n,7
+U,western_union,Cuyabeno,3
+X,western_union,Sigchos,3
+G,western_union,El Trunfo,1
+G,western_union,Samborondon,27
+G,western_union,Virgen De Fatima(yaguachi),1
+G,western_union,San Jacinto De Yaguachi,17
+G,western_union,San Jacinto,1
+G,western_union,Daule,47
+M,western_union,Manta,124
+S,western_union,Macas,6
+M,western_union,Pajan,8
+G,western_union,Isidro Ayora,2
+G,western_union,Milagro,100
+I,western_union,Otavalo,27
+G,western_union,Nobol,7
+G,western_union,Lomas De Sargentillo,5
+G,western_union,Coronel Marcelino Mariduena,1
+G,western_union,Marcelino Maridue�a,2
+G,western_union,Marcelino Mariduena,1
+G,western_union,Yaguachi,2
+G,western_union,Naranjito,17
+M,western_union,Jipijapa,12
+H,western_union,Chambo,2
+H,western_union,Cumanda,8
+R,western_union,Babahoyo,41
+G,western_union,San Jacinto Yaguachi,1
+M,western_union,Montecristi,17
+G,western_union,General Antonio Elizalde ( Buc,2
+G,western_union,Bucay,2
+G,western_union,General Antonio Elizalde (buca,1
+G,western_union,General Antonio Elizalde,3
+M,western_union,Manabi,11
+G,western_union,Montecristi,1
+G,western_union,Samborond�n,1
+G,western_union,Tres Postes,1
+U,western_union,Sucumbios,5
+U,western_union,Lago Agrios,1
+U,western_union,Shushufindi,11
+M,western_union,Jaramijo,6
+G,western_union,El Laurel,1
+G,western_union,Sim�n Bol�var,1
 UNKNOWN,western_union,Salitre,1
-GUAYAS,western_union,Alfredo Baquerizo Moreno,6
-MANABI,western_union,24 De Mayo,3
-MANABI,western_union,Sucre,20
-GUAYAS,western_union,Sanata Lucia,1
-GUAYAS,western_union,Santa Lucia,2
-GUAYAS,western_union,Salitre,10
-GUAYAS,western_union,Jujan,1
-SUCUMBIOS,western_union,Lago Agrio,50
-ORELLANA,western_union,Orellana,29
-MORONASANTIAGO,western_union,Huamboya,1
-PALESTINA,western_union,Guayas,1
-GUAYAS,western_union,Palestina,7
-MANABI,western_union,Santa Ana,13
-MANABI,western_union,Lodana,1
-CHIMBORAZO,western_union,Pallatanga,7
-MANABI,western_union,Olmedo,5
-TUNGURAHUA,western_union,Patate,4
-LOSRIOS,western_union,Baba,3
-MANAB,western_union,Portoviejo,1
-GUAYAS,western_union,Colimes,7
-MANABI,western_union,Rocafuerte,12
-BOLIVAR,western_union,Chillanes,2
-MANABI,western_union,Portiviejo,1
-ORELLANA,western_union,La Joya De Los Sachas,11
-MANABI,western_union,San Clemente,1
-MANABI,western_union,El Carmen,31
-CHIMBORAZO,western_union,Guamote,11
-MANABI,western_union,Charapoto,1
-TUNGURAHUA,western_union,San Pedro De Pelileo,17
-LOSRIOS,western_union,Vinces,11
-LOSRIOS,western_union,Los Rios,3
-LOSROS,western_union,El Oro,1
-BABAHOYO,western_union,Babahoyo,1
-ORELLANA,western_union,Joya De Los Sagchas,1
-ORELLANA,western_union,Joya De Los Sachas,1
-MANABI,western_union,Abdon Calderon,1
-MORONASANTIAGO,western_union,Palora,2
-SUCUMBIOS,western_union,Nueva Loja,4
-SUCUMBIOS,western_union,Lago Lagrio,1
-LOSRIOS,western_union,Montalvo,9
-LOSROS,western_union,Montalvo,2
-LAGOAGRIO,western_union,Lago Agrio,1
-SANTODOMINGODELOSTSACHILAS,western_union,Lago Agrio,1
-LOSRIOS,western_union,San Juan,4
-ORELLANA,western_union,Coca,4
-ORELLANA,western_union,Elcoca,1
-ORELLANA,western_union,El Coca,1
-MANABI,western_union,San Placido,1
-PASTAZA,western_union,Arajuno,1
-LOSRIOS,western_union,Palenque,1
-MANABI,western_union,San Vicente,6
-LOSROS,western_union,Patricia Pilar,1
-ORELLANA,western_union,Francisco De Orellana,1
-CHIMBORAZO,western_union,Chimborazo,1
-BOLIVAR,western_union,Chimbo,2
-BOLIVAR,western_union,Caluma,7
-LOSRIOS,western_union,Urdaneta,2
-LOSRIOS,western_union,Ricaurte,1
-MANABI,western_union,Tosagua,4
-CHIMBORAZO,western_union,Colta,4
-MANABI,western_union,Bahia De Caraquez,1
-BOLIVAR,western_union,San Jose De Chimbo,1
-PASTAZA,western_union,Pastaza,27
-PASTAZA,western_union,Puyo,4
-COTOPAXI,western_union,Latacunga,63
-LOSRIOS,western_union,Ventanas,9
-BOLIVAR,western_union,Guaranda,28
-LOSROS,western_union,Ventanas,1
-MANABI,western_union,Junin,2
-LOSROS,western_union,Puebloviejo,1
-LOSRIOS,western_union,Pueblo Viejo,3
-CHIMBORAZO,western_union,Guano,6
-NAPO,western_union,Tena,23
-CHIMBORAZO,western_union,Penipe,3
-PASTAZA,western_union,Mera,3
-MANABI,western_union,Chone,18
-CHIMBORAZO,western_union,San Andres,1
-ORELLANA,western_union,Loreto,3
-BOLIVAR,western_union,Bolivar,1
-BOLIVAR,western_union,Echeandia,4
-ESMERALDAS,western_union,Atacames,13
-NAPO,western_union,Carlos Julio Arosemena,1
-TUNGURAHUA,western_union,Ba�os De Agua Santa,6
-LOSRIOS,western_union,Mocache,4
-MANABI,western_union,Pichincha,4
-BOLIVAR,western_union,Echendia,1
-BOLIVAR,western_union,Echeand�a,1
-MANABI,western_union,Jama,2
-SUCUMBIOS,western_union,Cascales,1
-MANABI,western_union,Calceta,2
-PASTAZA,western_union,Shell,1
-MANAB,western_union,Bol�var,1
-ESMERALDAS,western_union,Muisne,5
-TUNGURAHUA,western_union,Mocha,1
-SUCUMBIOS,western_union,Gonzalo Pizarro,1
-TUNGURAHUA,western_union,Banos De Agua Santa,8
-BOLIVAR,western_union,Las Naves,5
-ESMERALDAS,western_union,Esmeraldas,55
-TUNGURAHUA,western_union,Banos,2
-TUNGURAHUA,western_union,Tungurahua,2
-TUNGURAHUA,western_union,Quero,3
-TUNGURAHUA,western_union,Pelileo,5
-MANABI,western_union,Pedernales,15
-ESMERALDAS,western_union,Rio Verde,7
-TUNGURAHUA,western_union,Tisaleo,6
-TUNGURAHUA,western_union,Cevallos,3
-CARCHI,western_union,Tulcan,27
-GUAYAS,western_union,El Empalme,13
-LOSRIOS,western_union,Quinsaloma,8
-LOSROS,western_union,Quinsaloma,1
-COTOPAXI,western_union,Quinsaloma,1
-NAPO,western_union,Napo,1
-CARCHI,western_union,Tulc�n,2
-LOSRIOS,western_union,Quevedo,32
-NAPO,western_union,Archidona,4
-ESMERALDAS,western_union,Esmeralda,1
-ESMERALDAS,western_union,Quininde,21
-ESMERALDAS,western_union,San Lorenzo,10
-COTOPAXI,western_union,Pangua,7
-IMBABURA,western_union,San Miguel De Urcuqui,3
-LOSROS,western_union,Quevedo,2
-LOSRIOS,western_union,San Camilo,1
-LOSROS,western_union,Buena F�,1
-TUNGURAHUA,western_union,Pillaro,8
-TUNGURAHUA,western_union,P�llaro,2
-TUNGURAHUA,western_union,Santiago De Pillaro,13
-CARCHI,western_union,Huaca,2
-MANABI,western_union,Flavio Alfaro,4
-CARCHI,western_union,Julio Andrade,1
-CARCHI,western_union,San Gabriel,3
-CARCHI,western_union,Montufar,4
-COTOPAXI,western_union,Salcedo,21
-COTOPAXI,western_union,La Mana,13
-COTOPAXI,western_union,Cotopaxi,9
-ESMERALDAS,western_union,Borbon,1
-LOSROS,western_union,Valencia,1
-LOSRIOS,western_union,Valencia,6
-LOSRIOS,western_union,Buena Fe,13
-COTOPAXI,western_union,La Man�,2
-CARCHI,western_union,Carchi,2
-COTOPAXI,western_union,Latacnga,1
-COTOPAXI,western_union,Pujili,9
-NAPO,western_union,Quijos,1
-NAPO,western_union,Baeza,1
-CARCHI,western_union,Bolivar,2
-NAPO,western_union,Chaco,1
-CARCHI,western_union,Mira,4
-IMBABURA,western_union,Pimampiro,4
-NAPO,western_union,El Chaco,1
-CARCHI,western_union,El Angel,1
-CARCHI,western_union,Espejo,3
-COTOPAXI,western_union,La Matriz,1
-MANAB,western_union,La Bramadora,1
-MANAB,western_union,El Carmen,1
-SANTODOMINGODELOSTSACHILAS,western_union,La Concordia,22
-COTOPAXI,western_union,Saquisili,6
-IMBABURA,western_union,Imbabura,6
-PICHINCHA,western_union,Pichincha,11
-IMBABURA,western_union,Cotacachi,13
-IMBABURA,western_union,Antonio Ante,9
-IMBABURA,western_union,Atuntaqui,7
-SANTODOMINGODELOSTSACHILAS,western_union,Santo Domingo De Los Tsachilas,6
-ESMERALDAS,western_union,La Concordia,1
-ESMERALDAS,western_union,Santo Domingo,11
-IMBABURA,western_union,San Antonio Ibarra,1
-PICHINCHA,western_union,Olmedo,1
-PICHINCHA,western_union,Cangahua,1
-PICHINCHA,western_union,Mejia,28
-IMBABURA,western_union,San Pablo,1
-PICHINCHA,western_union,La Concordia,1
-PICHINCHA,western_union,Pedro Moncayo,6
-PICHINCHA,western_union,Machachi,6
-PICHINCHA,western_union,Puerto Quito,3
-PICHINCHA,western_union,Tabacundo,2
-SANTODOMINGODELOSTSACHILAS,western_union,Santo Domingo De Los Colorados,1
-PICHINCHA,western_union,Quinche,1
-PICHINCHA,western_union,Ruminahui,31
-PICHINCHA,western_union,Rumi�ahui,11
-PICHINCHA,western_union,Sangolqui,8
-PICHINCHA,western_union,San Rafael,1
-PICHINCHA,western_union,Malchingui,1
-COTOPAXI,western_union,Sangolqui,1
-PICHINCHA,western_union,Cumbay�,1
-PICHINCHA,western_union,San Jose De Minas,1
-MANAB,western_union,Pichincha,3
-PASTAZA,western_union,Quito,1
+G,western_union,Alfredo Baquerizo Moreno,6
+M,western_union,24 De Mayo,3
+M,western_union,Sucre,20
+G,western_union,Sanata Lucia,1
+G,western_union,Santa Lucia,2
+G,western_union,Salitre,10
+G,western_union,Jujan,1
+U,western_union,Lago Agrio,50
+D,western_union,Orellana,29
+S,western_union,Huamboya,1
+Y,western_union,Guayas,1
+G,western_union,Palestina,7
+M,western_union,Santa Ana,13
+M,western_union,Lodana,1
+H,western_union,Pallatanga,7
+M,western_union,Olmedo,5
+T,western_union,Patate,4
+R,western_union,Baba,3
+G,western_union,Colimes,7
+M,western_union,Rocafuerte,12
+B,western_union,Chillanes,2
+M,western_union,Portiviejo,1
+D,western_union,La Joya De Los Sachas,11
+M,western_union,San Clemente,1
+M,western_union,El Carmen,32
+H,western_union,Guamote,11
+M,western_union,Charapoto,1
+T,western_union,San Pedro De Pelileo,17
+R,western_union,Vinces,11
+R,western_union,Los Rios,3
+R,western_union,El Oro,1
+I,western_union,Babahoyo,1
+D,western_union,Joya De Los Sagchas,1
+D,western_union,Joya De Los Sachas,1
+M,western_union,Abdon Calderon,1
+S,western_union,Palora,2
+U,western_union,Nueva Loja,4
+U,western_union,Lago Lagrio,1
+R,western_union,Montalvo,11
+O,western_union,Lago Agrio,1
+SD,western_union,Lago Agrio,1
+R,western_union,San Juan,4
+D,western_union,Coca,4
+D,western_union,Elcoca,1
+D,western_union,El Coca,1
+M,western_union,San Placido,1
+Y,western_union,Arajuno,1
+R,western_union,Palenque,1
+M,western_union,San Vicente,6
+R,western_union,Patricia Pilar,1
+D,western_union,Francisco De Orellana,1
+H,western_union,Chimborazo,1
+B,western_union,Chimbo,2
+B,western_union,Caluma,7
+R,western_union,Urdaneta,2
+R,western_union,Ricaurte,1
+M,western_union,Tosagua,4
+H,western_union,Colta,4
+M,western_union,Bahia De Caraquez,1
+B,western_union,San Jose De Chimbo,1
+Y,western_union,Pastaza,27
+Y,western_union,Puyo,4
+X,western_union,Latacunga,63
+R,western_union,Ventanas,10
+B,western_union,Guaranda,28
+M,western_union,Junin,2
+R,western_union,Puebloviejo,1
+R,western_union,Pueblo Viejo,3
+H,western_union,Guano,6
+N,western_union,Tena,23
+H,western_union,Penipe,3
+Y,western_union,Mera,4
+M,western_union,Chone,18
+H,western_union,San Andres,1
+D,western_union,Loreto,3
+B,western_union,Bolivar,1
+B,western_union,Echeandia,4
+E,western_union,Atacames,13
+N,western_union,Carlos Julio Arosemena,1
+T,western_union,Ba�os De Agua Santa,6
+R,western_union,Mocache,4
+M,western_union,Pichincha,7
+B,western_union,Echendia,1
+B,western_union,Echeand�a,1
+M,western_union,Jama,2
+U,western_union,Cascales,1
+M,western_union,Calceta,2
+Y,western_union,Shell,1
+M,western_union,Bol�var,1
+E,western_union,Muisne,5
+T,western_union,Mocha,1
+U,western_union,Gonzalo Pizarro,1
+T,western_union,Banos De Agua Santa,8
+B,western_union,Las Naves,5
+E,western_union,Esmeraldas,55
+T,western_union,Banos,2
+T,western_union,Tungurahua,2
+T,western_union,Quero,3
+T,western_union,Pelileo,5
+M,western_union,Pedernales,15
+E,western_union,Rio Verde,7
+T,western_union,Tisaleo,6
+T,western_union,Cevallos,3
+C,western_union,Tulcan,27
+G,western_union,El Empalme,13
+R,western_union,Quinsaloma,9
+X,western_union,Quinsaloma,1
+N,western_union,Napo,1
+C,western_union,Tulc�n,2
+R,western_union,Quevedo,34
+N,western_union,Archidona,4
+E,western_union,Esmeralda,1
+E,western_union,Quininde,21
+E,western_union,San Lorenzo,10
+X,western_union,Pangua,7
+I,western_union,San Miguel De Urcuqui,3
+R,western_union,San Camilo,1
+R,western_union,Buena F�,1
+T,western_union,Pillaro,8
+T,western_union,P�llaro,2
+T,western_union,Santiago De Pillaro,13
+C,western_union,Huaca,2
+M,western_union,Flavio Alfaro,4
+C,western_union,Julio Andrade,1
+C,western_union,San Gabriel,3
+C,western_union,Montufar,4
+X,western_union,Salcedo,21
+X,western_union,La Mana,13
+X,western_union,Cotopaxi,9
+E,western_union,Borbon,1
+R,western_union,Valencia,7
+R,western_union,Buena Fe,13
+X,western_union,La Man�,2
+C,western_union,Carchi,2
+X,western_union,Latacnga,1
+X,western_union,Pujili,9
+N,western_union,Quijos,1
+N,western_union,Baeza,1
+C,western_union,Bolivar,2
+N,western_union,Chaco,1
+C,western_union,Mira,4
+I,western_union,Pimampiro,4
+N,western_union,El Chaco,1
+C,western_union,El Angel,1
+C,western_union,Espejo,3
+X,western_union,La Matriz,1
+M,western_union,La Bramadora,1
+SD,western_union,La Concordia,22
+X,western_union,Saquisili,6
+I,western_union,Imbabura,6
+P,western_union,Pichincha,11
+I,western_union,Cotacachi,13
+I,western_union,Antonio Ante,9
+I,western_union,Atuntaqui,7
+SD,western_union,Santo Domingo De Los Tsachilas,6
+E,western_union,La Concordia,1
+E,western_union,Santo Domingo,11
+I,western_union,San Antonio Ibarra,1
+P,western_union,Olmedo,1
+P,western_union,Cangahua,1
+P,western_union,Mejia,28
+I,western_union,San Pablo,1
+P,western_union,La Concordia,1
+P,western_union,Pedro Moncayo,6
+P,western_union,Machachi,6
+P,western_union,Puerto Quito,3
+P,western_union,Tabacundo,2
+SD,western_union,Santo Domingo De Los Colorados,1
+P,western_union,Quinche,1
+P,western_union,Ruminahui,31
+P,western_union,Rumi�ahui,11
+P,western_union,Sangolqui,8
+P,western_union,San Rafael,1
+P,western_union,Malchingui,1
+X,western_union,Sangolqui,1
+P,western_union,Cumbay�,1
+P,western_union,San Jose De Minas,1
+Y,western_union,Quito,1
 QUITO,western_union,Pichincha,2
-PICHINCHA,western_union,La Magdalena,1
-PICHINCHA,western_union,Pedro Vicente Maldonado,6
-SANTODOMINGODELOSTSACHILAS,western_union,Quito,1
-ORELLANA,western_union,Aguarico,1
-PICHINCHA,western_union,Latacunga,1
-PAZTAZA,western_union,Mera,1
-GALAPAGOS,western_union,San Cristobal,3
-GALAPAGOS,western_union,Galapagos,3
-GALAPAGOS,western_union,Santa Cruz,7
+P,western_union,La Magdalena,1
+P,western_union,Pedro Vicente Maldonado,6
+SD,western_union,Quito,1
+D,western_union,Aguarico,1
+P,western_union,Latacunga,1
+W,western_union,San Cristobal,3
+W,western_union,Galapagos,3
+W,western_union,Santa Cruz,7

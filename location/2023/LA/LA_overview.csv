@@ -2,16 +2,16 @@ State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,5
 TERMINALBUILDING,avis,Vientiane,1
 BANHAYSOKE,avis,Vientiane,1
-MEETGREET,avis,Pakse,1
-MEETGREET,avis,Luang Prabang,1
-LUANGPRABANG,avis,Luang Prabang,1
+VT,avis,Pakse,1
+VT,avis,Luang Prabang,1
+LP,avis,Luang Prabang,1
 THANON12RD,avis,Pakse,1
 UNKNOWN,bmw_group,Vientiane,1
-VIENTIANE,deloitte,Vientiane Capital,1
-VIENTIANE,ernst_young,Vientiane,1
+VT,deloitte,Vientiane Capital,1
+VT,ernst_young,Vientiane,1
 UNKNOWN,ford,Vientiane,4
 UNKNOWN,hardrock,Vientiane,1
-VIENTIANE,ich_tanke_strom,unknown,1
+VT,ich_tanke_strom,unknown,1
 UNKNOWN,la_porchetta,unknown,43
 UNKNOWN,little_free_library,Vientiane,1
 UNKNOWN,man_truck_and_bus,Singapore,1
@@ -255,206 +255,195 @@ UNKNOWN,moneygram,PHEUNG,1
 UNKNOWN,sixt,Luang Prabang,1
 UNKNOWN,sixt,Vientiane,1
 UNKNOWN,visa,LUANGPRABANG,6
-LUANGPRABANGPROVINCE,visa,LUANGPRABANG DISTRICT,5
+LP,visa,LUANGPRABANG DISTRICT,5
 UNKNOWN,visa,VIENTIANE PRO,3
-VIENTIANEPROVINCE,visa,VANGVIENG DISTRICT,5
-VIENTIANEPRO,visa,XAYSOMBOUN PROVINCE,1
+VI,visa,VANGVIENG DISTRICT,5
+VT,visa,XAYSOMBOUN PROVINCE,1
 UNKNOWN,visa,VTE PROVINCE,2
 UNKNOWN,visa,XAYSOMBOUN,3
-XAYSOMBOUNPROVINCE,visa,ANOUVONG DISTRICT,2
-VIENTIANE,visa,VIENTIANE,14
-VIENTIANECAPITAL,visa,SIKHOTTABONG DISTRICT,1
+XS,visa,ANOUVONG DISTRICT,2
+VT,visa,VIENTIANE,14
+VT,visa,SIKHOTTABONG DISTRICT,1
 UNKNOWN,visa,VIENTIANE CAP,16
-VIENTIANECAPITAL,visa,CHANTHABOULI DISTRICT,1
+VT,visa,CHANTHABOULI DISTRICT,1
 UNKNOWN,visa,VIENTIANE,21
-VIENTIANECAPITAL,visa,CHANTHABOULY DISTRICT,5
-VIENTIANECAPITAL,visa,SAYTHANY DISTRICT,2
-VIENTIANECAPITAL,visa,SISATTANAK DISTRICT,6
-VIENTIANECAPITAL,visa,SAYSETTHA DISTRICT,2
-VIENTIANECAPITAL,visa,XAYTHANY DISTRICT,1
+VT,visa,CHANTHABOULY DISTRICT,5
+VT,visa,SAYTHANY DISTRICT,2
+VT,visa,SISATTANAK DISTRICT,6
+VT,visa,SAYSETTHA DISTRICT,2
+VT,visa,XAYTHANY DISTRICT,1
 UNKNOWN,visa,SAVANNAKHET,2
-SAVANNAKHETPROVINCE,visa,KAISONEPHOMVIHAN DISTRICT,2
+SV,visa,KAISONEPHOMVIHAN DISTRICT,2
 UNKNOWN,visa,SAVANNAKHET PRO,1
 UNKNOWN,visa,CHAMPASAK,2
-CHAMPASACKPROVINCE,visa,PAKSE DISTRICT,2
-VIENTIANE,western_union,Xaysettha District,5
-LUANGPRABANGPROVINCE,western_union,Luangprabang District,3
+CH,visa,PAKSE DISTRICT,2
+VT,western_union,Xaysettha District,5
+LP,western_union,Luangprabang District,3
 UNKNOWN,western_union,Paek District,1
-VIENTIANE,western_union,Xaythany District,7
-SAYABOULYPROVINCE,western_union,Kaenthao District,1
-XAISOMBOUN,western_union,Anouvong,1
-LUANGNAMTHA,western_union,Louangnamtha,7
-LUANGNAMTHA,western_union,Luangnamtha District,1
-LUANGNAMTHA,western_union,Luangnamtha,3
-PHONGSALY,western_union,Bounneua District,1
-PHONGSALY,western_union,Bountai,1
-SAVANNAKHET,western_union,Songkhone,1
-SAVANNAKHET,western_union,Songkhone District,1
-SAVANNAKHET,western_union,Savannakhet,25
-SALAVAN,western_union,Lakhonpheng,1
-SALAVAN,western_union,Salavan,1
-SALAVAN,western_union,Kongsedon,1
-SALAVAN,western_union,Khongsedon,1
-SALAVAN,western_union,Salavane,3
-SALAVAN,western_union,Saravane,8
-CHAMPASACK,western_union,Champasack,21
-SALAVAN,western_union,Laongarm,1
-SEKONG,western_union,Darkcheung,1
-CHAMPASACKPROVINCE,western_union,Phonthong District,1
-CHAMPASACKPROVINCE,western_union,Pakse District,1
-CHAMPASACK,western_union,Champasak,4
+VT,western_union,Xaythany District,7
+XA,western_union,Kaenthao District,1
+XN,western_union,Anouvong,1
+LM,western_union,Louangnamtha,7
+LM,western_union,Luangnamtha District,1
+LM,western_union,Luangnamtha,3
+PH,western_union,Bounneua District,1
+PH,western_union,Bountai,1
+SV,western_union,Songkhone,1
+SV,western_union,Songkhone District,1
+SV,western_union,Savannakhet,25
+SL,western_union,Lakhonpheng,1
+SL,western_union,Salavan,1
+SL,western_union,Kongsedon,1
+SL,western_union,Khongsedon,1
+SL,western_union,Salavane,3
+SL,western_union,Saravane,8
+CH,western_union,Champasack,21
+SL,western_union,Laongarm,1
+XE,western_union,Darkcheung,1
+CH,western_union,Phonthong District,1
+CH,western_union,Pakse District,1
+CH,western_union,Champasak,4
 UNKNOWN,western_union,Pakse District,1
-CHAMPASACK,western_union,Pakse,2
-CHAMPASACK,western_union,Bachiangchaleunsook District,1
-SEKONG,western_union,Sekong,5
-CHAMPASACK,western_union,Paksong,1
-CHAMPASACK,western_union,Champasack Lao Pdr,1
-CHAMPASACK,western_union,Moun,1
-CHAMPASACK,western_union,Sukhuma District,1
-ATTAPEU,western_union,Attapue,4
-ATTAPEU,western_union,Samakyxay,1
-SAVANNAKHETPROVINCE,western_union,Xayphouthong District,1
-SAVANNAKHET,western_union,Kaisone,3
-SAVANNAKHET,western_union,Kaisonephomvihan,1
-SAVANNAKHET,western_union,Kaisonphomvihan Province,1
-SAVANNAKHET,western_union,Xayphouthong District,1
-SAVANNAKHET,western_union,Kaisone Phomvihan,1
-SAVANNAKHET,western_union,Kaysonephomevihane,1
-XIANGKHOUANG,western_union,Nonghet,1
-XIANGKHOUANG,western_union,Xiengkhouang,10
-SAVANNAKHET,western_union,Champhone,2
-XIANGKHOUANG,western_union,Xieng Khoung,1
-KHAMMOUANE,western_union,Nongbok,2
-KHAMMOUANE,western_union,Khammoun,1
-BOLIKHAMXAY,western_union,Pakkading,1
-SAVANNAKHET,western_union,Xaybouly,1
-KHAMMOUANE,western_union,Hinboon,1
-KHAMMOUANE,western_union,Khammouan,1
-KHAMMOUANE,western_union,Thakhek,1
-BOLIKHAMXAY,western_union,Bolikhamxay,10
-BOLIKHAMXAY,western_union,Viengthong,2
-SAVANNAKHET,western_union,Savanakhet,1
-KHAMMOUANE,western_union,Khammuane,4
-KHAMMOUANE,western_union,Gnommalath,1
-BOLIKHAMXAY,western_union,Khamkert,1
-BOLIKHAMXAYPROVINCE,western_union,Khamkert District,1
-KHAMMOUANE,western_union,Khammouane,5
-XAIGNABOULI,western_union,Xayabouly,4
-VIENTIANE,western_union,Moungfoueng,1
-XAIGNABOULI,western_union,Xayyabouly,1
-VIENTIANEPREFECTURE,western_union,Muang Fuang District,1
-XAISOMBOUN,western_union,Hom,1
-VIENTIANE,western_union,Vangvieng,2
-XAIGNABOULI,western_union,Phieng District,1
-VIENTIANE,western_union,Vangvieng District,1
-VIENTIANE,western_union,Vientiane,89
-XAISOMBOUN,western_union,Longsan District,1
-XIANGKHOUANG,western_union,Longsan,1
-XAISOMBOUN,western_union,Xaysomboun,1
-XAISOMBOUN,western_union,Longsan,1
-XAIGNABOULI,western_union,Xayyaboury,1
-XAIGNABOULI,western_union,Phiang District,1
-VIENTIANE,western_union,Keo Oudom,1
-VIENTIANEPROVINCE,western_union,Phonhong District,1
-VIENTIANE,western_union,Viengkham,1
-VIENTIANE,western_union,Phonhong,1
-VIENTIANEPROVINCE,western_union,Phonthong District,1
-VIENTIANE,western_union,Phonhong District,2
-VIENTIANE,western_union,Phonehong,2
-XIANGKHOUANG,western_union,Muongmork,1
-XIANGKHOUANG,western_union,Phoukood,1
-XIANGKHOUANG,western_union,Phaxay,1
-HOUAPHANH,western_union,Xiengkor,1
-HOUAPHANH,western_union,Samnuae,1
-XIANGKHOUANG,western_union,Kham District,1
-XIANGKHOUANG,western_union,Muongkham,1
-XIANGKHOUANG,western_union,Xiengkhuang,2
-XIANGKHOUANG,western_union,Khoun,1
-HOUAPHANH,western_union,Houaphan,6
-XAISOMBOUN,western_union,Anouvong District,3
-XIANGKHOUANG,western_union,Phoukout,1
-XIANGKHOUANG,western_union,Paek,2
-XIENGKHUANGPROVINCE,western_union,Paek District,1
-XIANGKHOUANG,western_union,Moungpek,1
-XIANGKHOUANG,western_union,Peak,1
-LUANGPRABANG,western_union,Luangprabang,7
-VIENTIANEPREFECTURE,western_union,Vientiane Capital,8
-XIANGKHOUANG,western_union,Xiengkhoung,1
-VIENTIANEPROVINCE,western_union,Thoulakhom District,1
-VIENTIANEPREFECTURE,western_union,Toulakhom,1
-HOUAPHANH,western_union,Huaphan,1
-XAIGNABOULI,western_union,Xayaboury,9
-LUANGPRABANG,western_union,Xiengngern,1
-LUANGPRABANGPROVINCE,western_union,Nan District,2
-LUANGPRABANG,western_union,Louangprabang,15
-LUANGPRABANG,western_union,Phonxay District,1
-XAIGNABOULI,western_union,Sayabouly,1
-LUANGPRABANG,western_union,Nambark,1
-LUANGPRABANG,western_union,Chomphet District,1
-BOKEO,western_union,Bokeo,10
-VIENTIANECAPITAL,western_union,Luangprabang Province,1
-LUANGPRABANG,western_union,Luang Prabang Province,1
-LUANGPRABANG,western_union,Muongluong,1
-LUANGPRABANG,western_union,Luangphabang,3
-LUANGPRABANG,western_union,Nan,1
-BOKEO,western_union,Huayxai,1
-BOKEOPROVINCE,western_union,Huaysay District,2
-LUANGPRABANGPROVINCE,western_union,Ngoy District,1
-BOKEO,western_union,Pha Oudom,1
-BOKEO,western_union,Houyxay,1
-BOKEO,western_union,Houayxai City,2
-LUANGPRABANG,western_union,Nambak District,1
-LUANGPRABANGPROVINCE,western_union,Nambak District,1
-OUDOMXAY,western_union,Namor District,1
-LUANGNAMTHA,western_union,Viengphoukha District,1
-PHONGSALY,western_union,Phongsaly,4
-PHONGSALY,western_union,Phongsaly District,1
-LUANGNAMTHA,western_union,Nalea,1
-OUDOMXAY,western_union,Xay,1
-OUDOMXAY,western_union,Oudomxay,10
-OUDOMXAYPROVINCE,western_union,Xay District,2
-OUDOMXAY,western_union,Meuangbeng,1
+CH,western_union,Pakse,2
+CH,western_union,Bachiangchaleunsook District,1
+XE,western_union,Sekong,5
+CH,western_union,Paksong,1
+CH,western_union,Champasack Lao Pdr,1
+CH,western_union,Moun,1
+CH,western_union,Sukhuma District,1
+AT,western_union,Attapue,4
+AT,western_union,Samakyxay,1
+SV,western_union,Xayphouthong District,2
+SV,western_union,Kaisone,3
+SV,western_union,Kaisonephomvihan,1
+SV,western_union,Kaisonphomvihan Province,1
+SV,western_union,Kaisone Phomvihan,1
+SV,western_union,Kaysonephomevihane,1
+XI,western_union,Nonghet,1
+XI,western_union,Xiengkhouang,10
+SV,western_union,Champhone,2
+XI,western_union,Xieng Khoung,1
+KH,western_union,Nongbok,2
+KH,western_union,Khammoun,1
+BL,western_union,Pakkading,1
+SV,western_union,Xaybouly,1
+KH,western_union,Hinboon,1
+KH,western_union,Khammouan,1
+KH,western_union,Thakhek,1
+BL,western_union,Bolikhamxay,10
+BL,western_union,Viengthong,2
+SV,western_union,Savanakhet,1
+KH,western_union,Khammuane,4
+KH,western_union,Gnommalath,1
+BL,western_union,Khamkert,1
+BL,western_union,Khamkert District,1
+KH,western_union,Khammouane,5
+XA,western_union,Xayabouly,4
+VT,western_union,Moungfoueng,1
+XA,western_union,Xayyabouly,1
+VT,western_union,Muang Fuang District,1
+XN,western_union,Hom,1
+VT,western_union,Vangvieng,2
+XA,western_union,Phieng District,1
+VT,western_union,Vangvieng District,1
+VT,western_union,Vientiane,92
+XN,western_union,Longsan District,1
+XI,western_union,Longsan,1
+XN,western_union,Xaysomboun,1
+XN,western_union,Longsan,1
+XA,western_union,Xayyaboury,1
+XA,western_union,Phiang District,1
+VT,western_union,Keo Oudom,1
+VI,western_union,Phonhong District,1
+VT,western_union,Viengkham,1
+VT,western_union,Phonhong,1
+VI,western_union,Phonthong District,1
+VT,western_union,Phonhong District,2
+VT,western_union,Phonehong,2
+XI,western_union,Muongmork,1
+XI,western_union,Phoukood,1
+XI,western_union,Phaxay,1
+HO,western_union,Xiengkor,1
+HO,western_union,Samnuae,1
+XI,western_union,Kham District,1
+XI,western_union,Muongkham,1
+XI,western_union,Xiengkhuang,2
+XI,western_union,Khoun,1
+HO,western_union,Houaphan,6
+XN,western_union,Anouvong District,3
+XI,western_union,Phoukout,1
+XI,western_union,Paek,2
+XI,western_union,Paek District,1
+XI,western_union,Moungpek,1
+XI,western_union,Peak,1
+LP,western_union,Luangprabang,7
+VT,western_union,Vientiane Capital,8
+XI,western_union,Xiengkhoung,1
+VI,western_union,Thoulakhom District,1
+VT,western_union,Toulakhom,1
+HO,western_union,Huaphan,1
+XA,western_union,Xayaboury,9
+LP,western_union,Xiengngern,1
+LP,western_union,Nan District,2
+LP,western_union,Louangprabang,15
+LP,western_union,Phonxay District,1
+XA,western_union,Sayabouly,1
+LP,western_union,Nambark,1
+LP,western_union,Chomphet District,1
+BK,western_union,Bokeo,10
+VT,western_union,Luangprabang Province,1
+LP,western_union,Luang Prabang Province,1
+LP,western_union,Muongluong,1
+LP,western_union,Luangphabang,3
+LP,western_union,Nan,1
+BK,western_union,Huayxai,1
+BK,western_union,Huaysay District,2
+LP,western_union,Ngoy District,1
+BK,western_union,Pha Oudom,1
+BK,western_union,Houyxay,1
+BK,western_union,Houayxai City,2
+LP,western_union,Nambak District,2
+OU,western_union,Namor District,1
+LM,western_union,Viengphoukha District,1
+PH,western_union,Phongsaly,4
+PH,western_union,Phongsaly District,1
+LM,western_union,Nalea,1
+OU,western_union,Xay,1
+OU,western_union,Oudomxay,10
+OU,western_union,Xay District,2
+OU,western_union,Meuangbeng,1
 UNKNOWN,western_union,Phonhong District,1
-VIENTIANE,western_union,Xaythany,4
-VIENTIANEPREFECTURE,western_union,Nasaythong,2
-VIENTIANE,western_union,Naxaythong District,1
-VIENTIANEPREFECTURE,western_union,Xaythany,2
-VIENTIANEPREFECTURE,western_union,Vientiane,3
-VIENTIANE,western_union,Huakhua,1
-VIENTIANEPREFECTURE,western_union,Naxaythong,1
-VIENTIANEPREFECTURE,western_union,Chanthabouly,2
-VIENTIANE,western_union,Saythany,1
-VIENTIANEPREFECTURE,western_union,Xaysettha,4
-VIENTIANE,western_union,Sikhodtabong District,3
-VIENTIANE,western_union,Nasaiythong District,1
-VIENTIANE,western_union,Chanthabouly District,8
-VIENTIANEPREFECTURE,western_union,Xayseththa,1
-VIENTIANE,western_union,Xaysettha,3
-VIENTIANECAPITAL,western_union,Saysettha District,1
-VIENTIANEPREFECTURE,western_union,Saysettha Dist,1
-VIENTIANE,western_union,Laos,1
-VIENTIANE,western_union,Xayseththa,1
-VIENTIANE,western_union,Chanthabuly District,1
-VIENTIANE,western_union,Xaisettha District,1
-VIENTIANE,western_union,Vientiane Lao Pdr,2
-VIENTIANEPREFECTURE,western_union,Meun District,1
-VIENTIANE,western_union,Chanthabuly,1
-VIENTIANE,western_union,Sisattanak,2
-VIENTIANEPREFECTURE,western_union,Sisattanak,2
-VIENTIANEPREFECTURE,western_union,Sisatanak District,2
-VIENTIANEPROVINCE,western_union,Meun District,1
-VIENTIANECAPITAL,western_union,Chanthabouly District,1
-VIENTIANE,western_union,Chanthabouly,1
-VIENTIANE,western_union,Sisattanak District,2
-BOKEO,western_union,Tonpherng,1
-VIENTIANE,western_union,Vientiane Province,1
-VIENTIANEPREFECTURE,western_union,Sikhottabong,1
-VIENTIANE,western_union,Sisatanak,1
-VIENTIANE,western_union,Sikhottabong,2
-VIENTIANEPREFECTURE,western_union,Hatsayfong,1
-VIENTIANECAPITAL,western_union,Hadxayfong District,1
-VIENTIANEPREFECTURE,western_union,Sisattanak District,1
-VIENTIANECAPITAL,western_union,Hadsayfong District,1
-VIENTIANE,western_union,Hadxaifong District,1
-VIENTIANEPREFECTURE,western_union,Hadsayfong,1
-VIENTIANEPREFECTURE,western_union,Sanakhom,1
+VT,western_union,Xaythany,6
+VT,western_union,Nasaythong,2
+VT,western_union,Naxaythong District,1
+VT,western_union,Huakhua,1
+VT,western_union,Naxaythong,1
+VT,western_union,Chanthabouly,3
+VT,western_union,Saythany,1
+VT,western_union,Xaysettha,7
+VT,western_union,Sikhodtabong District,3
+VT,western_union,Nasaiythong District,1
+VT,western_union,Chanthabouly District,9
+VT,western_union,Xayseththa,2
+VT,western_union,Saysettha District,1
+VT,western_union,Saysettha Dist,1
+VT,western_union,Laos,1
+VT,western_union,Chanthabuly District,1
+VT,western_union,Xaisettha District,1
+VT,western_union,Vientiane Lao Pdr,2
+VT,western_union,Meun District,1
+VT,western_union,Chanthabuly,1
+VT,western_union,Sisattanak,4
+VT,western_union,Sisatanak District,2
+VI,western_union,Meun District,1
+VT,western_union,Sisattanak District,3
+BK,western_union,Tonpherng,1
+VT,western_union,Vientiane Province,1
+VT,western_union,Sikhottabong,3
+VT,western_union,Sisatanak,1
+VT,western_union,Hatsayfong,1
+VT,western_union,Hadxayfong District,1
+VT,western_union,Hadsayfong District,1
+VT,western_union,Hadxaifong District,1
+VT,western_union,Hadsayfong,1
+VT,western_union,Sanakhom,1

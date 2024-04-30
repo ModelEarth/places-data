@@ -1,4 +1,8 @@
 City,Place Name,Zipcode,Name
+Milan,avis,,unknown,Avis Italy Milan
+Gorzia,avis,,unknown,Avis Italy Gorzia Airport
+Terni,avis,,unknown,Avis Italy Terni
+Rome,avis,,unknown,Avis Italy Rome Airport
 TERNI,bmw_group,,unknown,AMBROSI AUTO SPA
 TERNI,carrefour_it,,unknown,Carrefour Express A1 ROMA - MILANO KM 481 - TERNI (TR)
 unknown,conad_it,VIA AMERINA 135 05020 AMELIA,unknown,Conad City
@@ -52,6 +56,8 @@ unknown,remax_it,Corso Cavour 124/126 05018 Orvieto TR Italia,unknown,RE/MAX Key
 Narni,shell,,unknown,Narni
 Orvieto,shell,,unknown,Orvieto
 unknown,skoda,,unknown,AUTOVER S.R.L.
+Terni,tigota_it,,unknown,Tigotà
+Carate Brianza,tigota_it,,unknown,Tigotà
 TERNI,visa,,unknown,unknown
 ORVIETO,visa,,unknown,unknown
 OTRICOLI,visa,,unknown,unknown
@@ -78,4 +84,19 @@ ARRONE,visa,,unknown,unknown
 ALLERONA STAZIONE,visa,,unknown,unknown
 FERENTILLO,visa,,unknown,unknown
 FABRO SCALO,visa,,unknown,unknown
+Giove,western_union,,unknown,TABACCHERIA VIZI E VIRTU DI PORCACCHIA C
+Orvieto,western_union,,unknown,ROSSI ANTONELLA
+Allerona,western_union,,unknown,LA CARTOLIBREDICOLA DI BELLEZZ
+Penna In Teverina,western_union,,unknown,TABACCHERIA SEGNALI DI FUMO DI CASTIGLIO
+Lugnano In Teverina,western_union,,unknown,SEGNALI DI FUMO DI CAPORALETTI ROBERTA
+Ficulle,western_union,,unknown,LA DEA BENDATA DI OLIVIERI OTELLO
+Fabro,western_union,,unknown,BIANCHINI SAVERIO
+Amelia,western_union,,unknown,SCIARRINI MARIO
+Narni,western_union,,unknown,PIETRINI UGO
+Avigliano Umbro,western_union,,unknown,PIACENTI D UBALDI ROBERTO
+San Gemini,western_union,,unknown,MOSCETTI ELISA
+Terni,western_union,,unknown,TABACCHERIA SAN VALENTINO DI D AMICO FED
+Montecastrilli,western_union,,unknown,BAR TABACCHI PINCHETTO
+Stroncone,western_union,,unknown,MASSOLI ALESSANDRO
+Acquasparta,western_union,,unknown,CASCIOTTA SILVIA
 Terni,yves_rocher_it,,unknown,Yves Rocher Italia

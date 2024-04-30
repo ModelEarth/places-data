@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406741,aldi_sud_au,ALDI Hamilton,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/hamilton/11-swan-street,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-20:00; Sa-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
 RED0003981,australia_post_au,,,HAMILTON NORTH,NSW,,AU,,,,Australia Post,Q1142936
 RED0004036,australia_post_au,,,HAMILTON,NSW,,AU,,,,Australia Post,Q1142936
 RED0004039,australia_post_au,,,HAMILTON,NSW,,AU,,,,Australia Post,Q1142936
@@ -13,11 +14,13 @@ RED0004042,australia_post_au,,,HAMILTON EAST,NSW,,AU,,,,Australia Post,Q1142936
 RED0004044,australia_post_au,,,HAMILTON SOUTH,NSW,,AU,,,,Australia Post,Q1142936
 8627,bp,BP OTR HAMILTON (TUDOR STREET),,HAMILTON,NSW,,AU,+61 2 4961 0441,,24/7,BP,Q152057
 7416,bp,BP HAMILTON SOUTH,,HAMILTON SOUTH,NSW,,AU,+61 2 4961 0441,,Mo-Su 06:00-23:00,BP,Q152057
+981,carpet_court_au,Churchills Carpet Court (Hamilton),,Hamilton,New South Wales,,AU,+61 2 4929 4691,https://www.carpetcourt.com.au/stores/nsw/newcastle,Mo-Fr 09:00-17:00; Sa 09:00-13:00,Carpet Court,Q117156437
 280801,commonwealth_bank_au,Hamilton,,Hamilton,NSW,,AU,,,,Commonwealth Bank,Q285328
 280802,commonwealth_bank_au,Hamilton,,Hamilton,NSW,,AU,,,,Commonwealth Bank,Q285328
 4d522d8ab386272a080000ce,crust_au,Hamilton NSW,"Shop 1, 63 Beaumont Street Hamilton NSW 2303",Hamilton,NSW,,AU,+61 2 4093 1099,https://www.crust.com.au/stores/nsw/hamilton-nsw,Mo-Su 15:30-21:30,Crust,Q100792715
 811,guzmany_gomez,Hamilton,,Hamilton,NSW,,AU,+61 2 9191 0907,https://www.guzmanygomez.com.au/locations/Hamilton/,Mo-Th 10:00-22:55; Fr-Sa 10:00-23:55; Su 10:00-22:55,Guzman y Gomez,Q23019759
 NMA30554,nissan_europe,Kloster Nissan,,HAMILTON,NSW,,AU,+61 2 4922 0550,http://www.klosternissan.com.au,,Nissan,Q20165
+1245,otr_au,OTR Hamilton Tudor Street,,HAMILTON,New South Wales,,AU,,https://www.otr.com.au/locations/hamilton-56-tudor-st-/otr-hamilton-tudor-street/,,OTR,Q116394019
 959-23245,skoda,"Newcastle Škoda, Hamilton East (NSW)",,,NSW,,AU,,,,Skoda,Q29637
 4657,sportspower_au,Newcastle City,,Hamilton,NSW,,AU,+61 2 4031 4723,https://www.sportspower.com.au/pages/sportspower-newcastle-city,Mo-Fr 09:30-17:00; Sa 09:30-14:30,SportsPower,Q117747652
 2231,sussan_au,Hamilton,,Hamilton,NSW,,AU,+61 2 4961 1049,/store-locator/nsw/hamilton-2231,Mo-We 09:00-17:30; Th 09:00-18:00; Fr 09:00-17:30; Sa 09:00-14:00,Sussan,Q28184460
@@ -25,6 +28,7 @@ NMA30554,nissan_europe,Kloster Nissan,,HAMILTON,NSW,,AU,+61 2 4922 0550,http://w
 ,visa,,,HAMILTON,NSW,,AU,,,,,
 ,visa,,,HAMILTON,NSW,,AU,,,,,
 ,visa,,,HAMILTON,NSW,,AU,,,,,
+,visa,,,HAMILTON,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,HAMILTON,NSW,,AU,,,,,
 ,visa,,,HAMILTON,NSW,,AU,,,,,
 ,visa,,,HAMILTON,NSW,,AU,,,,,

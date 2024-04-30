@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406256,aldi_sud_au,ALDI Sandgate,,,Queensland,,AU,+61 132534,https://store.aldi.com.au/qld/sandgate/47-brighton-road,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-20:00; Sa 08:00-19:00,08:00-20:00; Su 09:00-18:00",ALDI,Q41171672
 3667,amcal_au,Amcal+ Pharmacy Brighton Nashville,"Cnr Craig and Nathan Streets, Brighton QLD 4017",Brighton,QLD,,AU,+61 7 3269 3228,https://amcal.com.au/store/3667/QLD/amcal-pharmacy-brighton-nashville/,Mo-Fr 08:30-18:00; Sa-Su 08:30-16:30,Amcal,Q63367373
 AU-1637,anytime_fitness,Anytime Fitness,,Sandgate,QLD,,AU,+61 7 3269 4193,https://anytimefitness.com.au/gyms/au-1637/sandgate-qld-4017/,,Anytime Fitness,Q4778364
 RED0010845,australia_post_au,,,BRACKEN RIDGE,QLD,,AU,,,,Australia Post,Q1142936
@@ -44,10 +45,13 @@ https://www.bridgestone.com.au/stores/qld/bridgestone-select-sandgate,bridgeston
 3660,hungry_jacks,Deagon,,Deagon,QLD,,AU,,,,Hungry Jack's,Q3036373
 9500705,mcdonalds_qstore,BRACKEN RIDGE QLD,,Bracken Ridge,QLD,,AU,+61 7 3261 7300,,Mo-We 05:00-00:00; Th-Su 00:00-00:00,McDonald's,Q38076
 9501500,mcdonalds_qstore,SANDGATE,,Sandgate,QLD,,AU,+61 7 3869 2129,,Mo-Th 05:30-23:30; Fr 05:30-00:00; Sa 00:00-00:00; Su 00:00-23:30,McDonald's,Q38076
+2261,ray_white_au_nz,Ray White Bracken Ridge,,Bracken Ridge,Queensland,,AU,+61 7 3624 9944,http://raywhitebrackenridge.com.au/,,Ray White,Q81077729
+3634,ray_white_au_nz,Ray White Sandgate,,Sandgate,Queensland,,AU,,http://raywhitesandgate.com.au/,,Ray White,Q81077729
 4046,seven_eleven_au,Bracken Ridge,,Bracken Ridge,QLD,,AU,+61 7 3261 7034,,24/7,7-Eleven,Q259340
 4196,seven_eleven_au,Sandgate,,Sandgate,QLD,,AU,+61 7 3269 7883,,24/7,7-Eleven,Q259340
 4300,seven_eleven_au,Bracken Ridge North,,Bracken Ridge,QLD,,AU,+61 7 3261 6710,,24/7,7-Eleven,Q259340
 10111218,shell,SHELL COLES EXPRESS DEAGON,,DEAGON,QLD,,AU,+61 7 3734 0936,https://find.shell.com/au/fuel/10111218-shell-coles-express-deagon,,Shell,Q110716465
+2550,snap_fitness,Sandgate,121 Allen Street,Sandgate,Queensland,,AU,+61 402 777 788,https://www.snapfitness.com/au/gyms/sandgate,24/7,Snap Fitness,Q7547254
 TCCAUS0206,the_coffee_club_au,TCC - Sandgate QLD,"Shop 6, 11 Bowser Pde, Sandgate, QLD, Australia, 4017",Sandgate,QLD,,AU,+61 7 3631 5101,https://coffeeclub.com.au/pages/store-details?country=Australia&name=sandgate-qld,Mo-Th 06:30-16:00; Fr-Sa 06:30-17:00; Su 06:30-16:00,The Coffee Club,Q7726599
 477,ultra_tune_au,Ultra Tune Sandgate,,SANDGATE,QLD,,AU,+61 7 3269 9755,https://www.ultratune.com.au/store/ultra-tune-sandgate,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Ultra Tune,Q29025649
 ,visa,,,BRACKEN RIDGE,QLD,,AU,,,,,
@@ -61,6 +65,7 @@ TCCAUS0206,the_coffee_club_au,TCC - Sandgate QLD,"Shop 6, 11 Bowser Pde, Sandgat
 ,visa,,,SANDGATE,QLD,,AU,,,,,
 ,visa,,,SANDGATE,QLD,,AU,,,,,
 ,visa,,,SANDGATE,QLD,,AU,,,,,
+,visa,,,SANDGATE,QUEENSLAND,,AU,,,,,
 ,visa,,,SANDGATE,QLD,,AU,,,,,
 ,visa,,,BRIGHTON,QLD,,AU,,,,,
 ,visa,,,BRIGHTON,QLD,,AU,,,,,

@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25408080,aldi_sud_au,ALDI Eastwood,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/eastwood/62-80-rowe-street,"Mo-Fr 08:30-20:00,08:30-21:00; Sa-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
 RED0002389,australia_post_au,,,MARSFIELD,NSW,,AU,,,,Australia Post,Q1142936
 RED0002417,australia_post_au,,,MARSFIELD,NSW,,AU,,,,Australia Post,Q1142936
 RED0002560,australia_post_au,,,MARSFIELD,NSW,,AU,,,,Australia Post,Q1142936
@@ -21,9 +22,12 @@ RED0002549,australia_post_au,,,EASTWOOD,NSW,,AU,,,,Australia Post,Q1142936
 216105,commonwealth_bank_au,Eastwood,,Eastwood,NSW,,AU,,,,Commonwealth Bank,Q285328
 216104,commonwealth_bank_au,Eastwood,,Eastwood,NSW,,AU,,,,Commonwealth Bank,Q285328
 216103,commonwealth_bank_au,Eastwood,,Eastwood,NSW,,AU,,,,Commonwealth Bank,Q285328
+120698,mr_liquor_au,Mr Liquor Eastwood,"Shop 4, 161 Rowe St, Eastwood",Sydney,New South Wales,,AU,+61 2 9874 3778,,Mo-Sa 09:00-20:00; Su 10:00-20:00,Mr Liquor,Q117822077
+3162,ray_white_au_nz,Ray White Eastwood,,Eastwood,New South Wales,,AU,+61 2 9859 9991,raywhiteeastwood.com.au,,Ray White,Q81077729
 10110887,shell,SHELL COLES EXPRESS MARSFIELD,,MARSFIELD,NSW,,AU,+61 2 9883 0750,https://find.shell.com/au/fuel/10110887-shell-coles-express-marsfield,24/7,Shell,Q110716465
 2252,tradelink_au,Eastwood,"606 Blaxland Rd Cnr Ball Ave, Eastwood NSW 2122",Eastwood,NSW,,AU,+61 2 9666 2860,,Mo-Fr 07:00-15:30; Sa 07:30-11:30,Tradelink,Q120648432
 ,visa,,,EASTWOOD,NSW,,AU,,,,,
+,visa,,,EASTWOOD,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,EASTWOOD,NSW,,AU,,,,,
 ,visa,,,EASTWOOD,NSW,,AU,,,,,
 ,visa,,,MARSFIELD,NSW,,AU,,,,,

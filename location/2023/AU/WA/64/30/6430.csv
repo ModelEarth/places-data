@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+833,angus_and_coote_au,Kalgoorlie,"SH 11, Kalgoorlie Central S/C, Brookman St, Kalgoorlie WA 6430",Kalgoorlie,Western Australia,,AU,+61 8 9000 1818,https://www.anguscoote.com.au/stores/kalgoorlie,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-14:00,Angus & Coote,Q18162112
 AU-1416,anytime_fitness,Anytime Fitness,,Kalgoorlie,WA,,AU,+61 8 9021 3911,https://anytimefitness.com.au/gyms/au-1416/kalgoorlie-wa-6430/,,Anytime Fitness,Q4778364
 RED0001060,australia_post_au,,,HANNANS,WA,,AU,,,,Australia Post,Q1142936
 613675_PO,australia_post_au,HANNANS LPO,,KARLKURLA,WA,,AU,+61 131318,,,Australia Post,Q1142936
@@ -17,6 +18,10 @@ RED0000955,australia_post_au,,,SOUTH KALGOORLIE,WA,,AU,,,,Australia Post,Q114293
 RED0000984,australia_post_au,,,SOMERVILLE,WA,,AU,,,,Australia Post,Q1142936
 RED0000953,australia_post_au,,,SOUTH KALGOORLIE,WA,,AU,,,,Australia Post,Q1142936
 RED0001056,australia_post_au,,,SOUTH KALGOORLIE,WA,,AU,,,,Australia Post,Q1142936
+https://www.avis.com/en/locations/au/wa/kalgoorlie/ka9,avis,Avis Australia Kalgoorlie,,Kalgoorlie,Western Australia,,AU,+61 8 9021 1722,https://www.avis.com/en/locations/au/wa/kalgoorlie/ka9,Mo-Fr 09:00-16:30; Sa 08:30-11:00,Avis,Q791136
+https://www.avis.com/en/locations/au/wa/kalgoorlie/kg2,avis,Avis Australia Kalgoorlie,,Kalgoorlie,Western Australia,,AU,+61 8 9021 1722,https://www.avis.com/en/locations/au/wa/kalgoorlie/kg2,Mo-Fr 09:00-16:30; Sa 08:30-11:00,Avis,Q791136
+https://www.avis.com/en/locations/au/wa/kalgoorlie/kg4,avis,Avis Australia Kalgoorlie Airport,,Kalgoorlie,Western Australia,,AU,+61 8 9021 1722,https://www.avis.com/en/locations/au/wa/kalgoorlie/kg4,Mo-Fr 07:00-08:45; Sa 08:00-09:30; Su 17:00-19:00,Avis,Q791136
+https://www.avis.com/en/locations/au/wa/kalgoorlie/kgi,avis,Avis Australia Kalgoorlie Airport,,Kalgoorlie,Western Australia,,AU,+61 8 9021 1722,https://www.avis.com/en/locations/au/wa/kalgoorlie/kgi,Mo-Fr 07:00-08:45; Sa 08:00-09:30; Su 17:00-19:00,Avis,Q791136
 21949750,bottlemart_au,Piccadily Hotel,,,WA,,AU,+61 8 9021 2109,,,Bottlemart,Q102863175
 4112,bp,BP KALGOORLIE,,KALGOORLIE,WA,,AU,+61 8 9093 0266,,24/7,BP,Q152057
 1896,bp,BP GOLDEN GATE (KALGOORLIE),,KALGOORLIE,WA,,AU,+61 8 9021 1737,,24/7,BP,Q152057
@@ -44,8 +49,10 @@ https://www.bridgestone.com.au/stores/wa/bridgestone-service-centre-kalgoorlie,b
 kalgoorlie,lj_hooker_au_nz,LJ Hooker Kalgoorlie,,KALGOORLIE,WA,,AU,+61 8 9022 4425,https://kalgoorlie.ljhooker.com.au,Mo-Fr 08:45-16:45,LJ Hooker,Q6456509
 9501408,mcdonalds_qstore,KALGOORLIE CBD,,Kalgoorlie,WA,,AU,+61 8 9022 7502,,Mo-Su 05:00-23:00,McDonald's,Q38076
 https://www.nandos.com.au/restaurants/wa/kalgoorlie,nandos,KALGOORLIE,,Kalgoorlie,WA,,AU,+61 1300 626 367,https://www.nandos.com.au/restaurants/wa/kalgoorlie,,Nando's,Q3472954
+2944,ray_white_au_nz,Ray White Kalgoorlie,,Kalgoorlie,Western Australia,,AU,+61 8 9000 1840,https://raywhitekalgoorlie.com.au/,,Ray White,Q81077729
 602,rsea_safety_au,RSEA Safety Kalgoorlie,,South Kalgoorlie,WA,,AU,+61 8 9258 2502,https://www.rsea.com.au/store-locator/wa/south-kalgoorlie,Mo-Fr 07:30-17:00; Sa 09:00-15:00,RSEA Safety,Q122418895
 10111642,shell,SHELL WEST KALGOORLIE UNMANNED,,KALGOORLIE WEST,WA,,AU,+61 131618,https://find.shell.com/au/fuel/10111642-shell-west-kalgoorlie-unmanned,24/7,Shell,Q110716465
+2697,snap_fitness,Kalgoorlie,180 Boulder Rd,Kalgoorlie,Western Australia,,AU,+61 432 435 113,https://www.snapfitness.com/au/gyms/kalgoorlie,24/7,Snap Fitness,Q7547254
 3493,specsavers,Kalgoorlie Woolworths Centre,,Kalgoorlie,WA,,AU,+61 8 9021 2037,https://www.specsavers.com.au/stores/kalgoorlie,,Specsavers,Q2000610
 WKGL,spendless_au,Kalgoorlie,,Kalgoorlie,WA,,AU,+61 8 9022 3902,,Mo-Fr 09:00-17:00; Sa 09:00-15:00,Spendless,Q120668938
 3586,sportspower_au,Kalgoorlie,,Kalgoorlie,WA,,AU,+61 8 9021 7862,https://www.sportspower.com.au/pages/sportspower-kalgoorlie,Mo-We 09:00-17:30; Th 09:00-18:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-10:00,SportsPower,Q117747652
@@ -64,6 +71,8 @@ REYG,telstra_au,Kalgoorlie,,Kalgoorlie,WA,,AU,+61 1800 512 263,,Tu-Fr 09:00-16:0
 ,visa,,,KALGOORLIE,WA,,AU,,,,,
 ,visa,,,KALGOORLIE,WA,,AU,,,,,
 ,visa,,,KALGOORLIE,WA,,AU,,,,,
+,visa,,,KALGOORLIE,WESTERN AUSTRALIA,,AU,,,,,
+,visa,,,KALGOORLIE,WESTERN AUSTRALIA,,AU,,,,,
 ,visa,,,KALGOORLIE,WA,,AU,,,,,
 ,visa,,,KALGOORLIE,WA,,AU,,,,,
 ,visa,,,KALGOORLIE,WA,,AU,,,,,

@@ -1,6 +1,8 @@
 City,Place Name,Zipcode,Name
 Aiello del Friuli,adidas,,unknown,adidas Outlet Store Aiello del Friuli
 Udine,arcaplanet_it,,unknown,Arcaplanet
+Udine,avis,,unknown,Avis Italy Udine
+Civitanova Marche,avis,,unknown,Avis Italy Civitanova Marche
 TAVAGNACCO,bmw_group,,unknown,AUTOTORINO SPA
 Amaro,brico_io_it,,unknown,AMARO
 UDINE,carrefour_it,,unknown,Carrefour Iper VIALE TRICESIMO SNC - UDINE (UD)
@@ -12,6 +14,7 @@ unknown,conad_it,VIA VITTORIO VENETO 37 33100 UDINE,unknown,Conad City
 unknown,conad_it,VIA ANTONIO BARDELLI 4 33035 MARTIGNACCO,unknown,unknown
 unknown,conad_it,Via Antonio Bardelli 4 33035 MARTIGNACCO,unknown,unknown
 unknown,conad_it,Via Nazionale 127 33010 TAVAGNACCO,unknown,unknown
+TORREANO DI MARTIGNACCO,deichmann,,unknown,DEICHMANN negozio TORREANO DI MARTIGNACCO Via A. Bardelli 4
 Torreano Martignacco,gamestop_it,,unknown,UDINE
 Udine,gamestop_it,,unknown,PRADAMANO - CC GALLERIE BENNET PRADAMANO
 Cassacco,giunti_al_punto_it,Strada Statale Pontebbana 13 c/o Centro Commerciale Alpe Adria 33010 Cassacco UD,unknown,Libreria Giunti al Punto Cassacco
@@ -53,6 +56,10 @@ POVOLETTO,q8_italia,,unknown,Q8
 MORTEGLIANO,q8_italia,,unknown,Q8
 unknown,remax_it,Piazza Matteotti 23 33037 Pasian di Prato UD Italia,unknown,RE/MAX Top House
 unknown,skoda,,unknown,TORRESAN LIVIO & C. S.N.C.
+Dalmine,tigota_it,,unknown,Tigotà
+Guidonia Montecelio,tigota_it,,unknown,Tigotà
+Udine,tigota_it,,unknown,Tigotà
+Martignacco (Udine),vans,,unknown,Vans Store Udine
 CODROIPO,visa,,unknown,unknown
 LIGNANO SABBIADORO,visa,,unknown,unknown
 CIVIDALE DEL FRIULI,visa,,unknown,unknown
@@ -139,4 +146,18 @@ CERCIVENTO,visa,,unknown,unknown
 TREPPO CARNICO,visa,,unknown,unknown
 PAULARO,visa,,unknown,unknown
 PONTEBBA,visa,,unknown,unknown
+Tolmezzo,western_union,,unknown,MARKET STADIO
+Gemona Del Friuli,western_union,,unknown,ROSSI ENZO
+Dignano,western_union,,unknown,L'ALFIERE TABACCHERIA DI DI STEFANO MARC
+Majano,western_union,,unknown,TOFFOLO FABIO
+Tarcento,western_union,,unknown,NOACCO GENNY
+Sedegliano,western_union,,unknown,VALOPPI SANDRO
+Codroipo,western_union,,unknown,DA MAURIZIO DI CATTELAN MAURIZ
+Udine,western_union,,unknown,CALCAGNO GIUSEPPINA
+Pozzuolo Del Friuli,western_union,,unknown,MINI DANIELE
+Palazzolo Dello Stella,western_union,,unknown,VIDA DARIO
+Latisana,western_union,,unknown,LA FORTUNATA DI DAN NICOLETA CAMELIA
+San Giovanni Al Natisone,western_union,,unknown,BAR BOLZICCO
+Lignano Sabbiadoro,western_union,,unknown,INIZIATIVE COMMERCIALI SAS DI ROM FRA
+Cervignano Del Friuli,western_union,,unknown,SERAVALLE GRIGORI
 Martignacco,yves_rocher_it,,unknown,Yves Rocher Italia

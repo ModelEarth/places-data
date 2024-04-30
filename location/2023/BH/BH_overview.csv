@@ -6,7 +6,7 @@ UNKNOWN,american_eagle_outfitters,Manama King Faisal Hi-way,1
 MANAMA,asian_paints_arabia,unknown,2
 TUBLI,asian_paints_arabia,unknown,1
 HIDD,asian_paints_arabia,unknown,1
-MUHARRAQ,asian_paints_arabia,unknown,2
+15,asian_paints_arabia,unknown,2
 HAMADTOWN,asian_paints_arabia,unknown,1
 SALMABAD,asian_paints_arabia,unknown,2
 SADAD,asian_paints_arabia,unknown,1
@@ -14,12 +14,12 @@ BUDAYIA,asian_paints_arabia,unknown,1
 SANAD,asian_paints_arabia,unknown,1
 JIDDALI,asian_paints_arabia,unknown,1
 ALEKER,asian_paints_arabia,unknown,1
-EASTRIFFA,asian_paints_arabia,unknown,3
+16,asian_paints_arabia,unknown,3
 JIDHAFS,asian_paints_arabia,unknown,1
 DIRAZ,asian_paints_arabia,unknown,1
 TASHAN,asian_paints_arabia,unknown,1
-NORTHERN,audi,Manama,1
-MUHARRAQ,avis,Muharraq,1
+17,audi,Manama,1
+15,avis,Muharraq,1
 BLOCK704,avis,Salmabad,1
 UNKNOWN,bmw_group,Manama,1
 MANAMA,botteg_aveneta,Manama,1
@@ -87,7 +87,7 @@ UNKNOWN,moneygram,ASRY,1
 UNKNOWN,moneygram,UMM AL HASSAM,1
 UNKNOWN,mooyah,Muharraq,1
 UNKNOWN,mooyah,Manama/Al Juffair,1
-MUHARRAQ,nandos_bh,Muharraq,1
+15,nandos_bh,Muharraq,1
 ISATOWN,nandos_bh,Central Governorate,1
 SAAR,nandos_bh,Saar Area,1
 MANAMA,nandos_bh,Manama,2
@@ -103,12 +103,12 @@ UNKNOWN,sixt,Muharraq,1
 UNKNOWN,sixt,Manama,1
 UNKNOWN,sunglass_hut_2,Manama,1
 UNKNOWN,sunglass_hut_2,Seef,1
-MUHARRAQ,tier,unknown,1
+15,tier,unknown,1
 UNKNOWN,tommy_hilfiger,Manama,1
 MANAMA,travelex,Al Seef,1
 MANAMA,travelex,Manama,2
-MUHARRAQ,travelex,Kingdom of Bahrain,1
-MUHARRAQ,travelex,Arad,1
+15,travelex,Kingdom of Bahrain,1
+15,travelex,Arad,1
 UNKNOWN,turkiye_is_bankasi,unknown,1
 MANAMA,vans,Manama,1
 UNKNOWN,visa,DAMISTAN,1
@@ -170,21 +170,21 @@ UNKNOWN,visa,SAMAHEEJ,1
 UNKNOWN,visa,HIDD,4
 UNKNOWN,visa,GALALI,2
 UNKNOWN,visa,AL MUHARRAQ,1
-NORTHERNGOVERNORATE,western_union,Hamad Town,3
-NORTHERNGOVERNORATE,western_union,Hamalah,1
-SOUTHERNGOVERNORATE,western_union,Sakheer,1
-NORTHERNGOVERNORATE,western_union,Budaiya,3
-CAPITALGOVERNORATE,western_union,Manama,39
-CAPITALGOVERNORATE,western_union,Sanabis,2
-SOUTHERNGOVERNORATE,western_union,Riffa,11
-CAPITALGOVERNORATE,western_union,Salmabad,2
-NORTHERNGOVERNORATE,western_union,A'ali,1
-CENTRALGOVERNORATE,western_union,A'ali,1
-CAPITALGOVERNORATE,western_union,Qudaibiya,6
-CAPITALGOVERNORATE,western_union,Adliya,3
-CAPITALGOVERNORATE,western_union,Alhoora,1
-SOUTHERNGOVERNORATE,western_union,Sitra,3
-CAPITALGOVERNORATE,western_union,Al Eker,2
-MUHARRAQGOVERNORATE,western_union,Arad,2
-MUHARRAQGOVERNORATE,western_union,Muharraq,6
-MUHARRAQGOVERNORATE,western_union,Hidd,3
+17,western_union,Hamad Town,3
+17,western_union,Hamalah,1
+14,western_union,Sakheer,1
+17,western_union,Budaiya,3
+13,western_union,Manama,39
+13,western_union,Sanabis,2
+14,western_union,Riffa,11
+13,western_union,Salmabad,2
+17,western_union,A'ali,1
+16,western_union,A'ali,1
+13,western_union,Qudaibiya,6
+13,western_union,Adliya,3
+13,western_union,Alhoora,1
+14,western_union,Sitra,3
+13,western_union,Al Eker,2
+15,western_union,Arad,2
+15,western_union,Muharraq,6
+15,western_union,Hidd,3

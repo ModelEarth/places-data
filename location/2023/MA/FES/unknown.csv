@@ -1,4 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+,visa,,,ALNIF,ALNIF,,MA,,,,,
+,visa,,,JORF,JORF,,MA,,,,,
 ,visa,,,FES,FES,,MA,,,,,
 ,visa,,,FES,FES,,MA,,,,,
 ,visa,,,FES,FES,,MA,,,,,
@@ -68,6 +70,8 @@ Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,Wik
 ,visa,,,FES,FES,,MA,,,,,
 ,visa,,,FES,FES,,MA,,,,,
 ,visa,,,FES,FES,,MA,,,,,
+,visa,,,BNI YAKHLAF,BNI YAKHLAF,,MA,,,,,
+,visa,,,BNI YAKHLAF,BNI YAKHLAF,,MA,,,,,
 ,visa,,,FES,FES,,MA,,,,,
 71bea09a57ed29e1c17b84498111d234,western_union,FES RTE BENSOUDA 2 PR,,Fes,FES,,MA,+212 665-269092,https://location.westernunion.com/ma/fes/fes/71bea09a57ed29e1c17b84498111d234,Mo-Su 08:00-24:00,Western Union,Q861042
 74e7c3430077a4379e51bfdab1f3cd88,western_union,EDDOUHA FES,,Fes,FES,,MA,+212 661-257611,https://location.westernunion.com/ma/fes/fes/74e7c3430077a4379e51bfdab1f3cd88,Mo-Su 00:01-24:00,Western Union,Q861042
@@ -76,6 +80,8 @@ Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,Wik
 1e0f7f08b0e873d9600e528d1945fe0f,western_union,FACILITAUX,,Fes,FES,,MA,+212 628-354087,https://location.westernunion.com/ma/fes/fes/1e0f7f08b0e873d9600e528d1945fe0f,Mo-Su 07:00-24:00,Western Union,Q861042
 3179914d929752018fdd9414894c65f2,western_union,STE KHADAMAT AIT TAQUI SARL AU,,Ksabi Moulouya,FES,,MA,+212 668-393861,https://location.westernunion.com/ma/fes/ksabi-moulouya/3179914d929752018fdd9414894c65f2,Mo-Tu 08:00-24:00; We 08:00-23:00; Th-Su 08:00-24:00,Western Union,Q861042
 9593873a405738dc363c75f634398818,western_union,LC TAZA AL MASSOUDIA,,Taza,FES,,MA,+212 675-364795,https://location.westernunion.com/ma/fes/taza/9593873a405738dc363c75f634398818,Mo-Su 08:00-24:00,Western Union,Q861042
+c827051c516aa17797603637917eb3b2,western_union,EL JORF AV MED 5 ER-RAMLIYA,,El Jorf,EL JORF,,MA,+212 770-155841,https://location.westernunion.com/ma/el-jorf/el-jorf/c827051c516aa17797603637917eb3b2,Mo-Su 08:00-24:00,Western Union,Q861042
+1f7eadb08676f28ddd2ff13105f4bc93,western_union,HANNABOU,,El Jorf,EL JORF,,MA,+212 659-484255,https://location.westernunion.com/ma/el-jorf/el-jorf/1f7eadb08676f28ddd2ff13105f4bc93,Mo-Su 08:00-24:00,Western Union,Q861042
 51df4673982cc9fd59f28f8617cd2855,western_union,TAZA AL MOUNTAZAH,,Taza,FES,,MA,+212 5224-29030,https://location.westernunion.com/ma/fes/taza/51df4673982cc9fd59f28f8617cd2855,Mo-Su 08:00-23:00,Western Union,Q861042
 f89a9b80376db947c9b7ab0ab6da77ef,western_union,LC TAZA HAY HASSANI,,Taza,FES,,MA,+212 639-480028,https://location.westernunion.com/ma/fes/taza/f89a9b80376db947c9b7ab0ab6da77ef,Mo-Su 08:00-24:00,Western Union,Q861042
 7f365aa1a1dee39b5cc9b8f4d1d00bf1,western_union,MOULAY IDRISS ZERHOUN,,Moulay Driss Zarhoun,FES,,MA,+212 661-817612,https://location.westernunion.com/ma/fes/moulay-driss-zarhoun/7f365aa1a1dee39b5cc9b8f4d1d00bf1,Mo-Su 00:01-24:00,Western Union,Q861042
@@ -218,6 +224,7 @@ b2a99792ce4e5244b9ca209eccf7b090,western_union,FES BAB ATLAS PR,,Fes,FES,,MA,+21
 5e07cf17437ee134f573a6ce24d8ec90,western_union,FES TAWHID,,Fes,FES,,MA,+212 696-979491,https://location.westernunion.com/ma/fes/fes/5e07cf17437ee134f573a6ce24d8ec90,Mo-Su 00:01-24:00,Western Union,Q861042
 8bd77b9aec8c686d18f93c87bb3d9de6,western_union,CASH PLUS FES BENSOUDA PR,,Fes,FES,,MA,+212 688-639557,https://location.westernunion.com/ma/fes/fes/8bd77b9aec8c686d18f93c87bb3d9de6,Mo-Su 00:01-24:00,Western Union,Q861042
 f985af2be0de6fad445e1fee50072f5e,western_union,TGHATE,,Fes,FES,,MA,+212 669-622055,https://location.westernunion.com/ma/fes/fes/f985af2be0de6fad445e1fee50072f5e,Mo-Su 00:01-24:00,Western Union,Q861042
+f06c212328dcb0d421a04a65106e9353,western_union,SEBT BENI KHLEF,,Sebt Des Beni Khlef,SEBT DES BENI KHLEF,,MA,+212 678-182075,https://location.westernunion.com/ma/sebt-des-beni-khlef/sebt-des-beni-khlef/f06c212328dcb0d421a04a65106e9353,Mo-Su 08:00-24:00,Western Union,Q861042
 e38c6e26d4eb471edd09478c2d1f615d,western_union,FES HAY ANNASSIM,,Fes,FES,,MA,+212 618-364697,https://location.westernunion.com/ma/fes/fes/e38c6e26d4eb471edd09478c2d1f615d,Mo-Su 08:00-24:00,Western Union,Q861042
 a7976a3ce177d32e16304bad2ac41fb8,western_union,DALIA,,Fes,FES,,MA,+212 645-155806,https://location.westernunion.com/ma/fes/fes/a7976a3ce177d32e16304bad2ac41fb8,Mo-Su 00:01-24:00,Western Union,Q861042
 4a8a114497c796163a3ab1cec091fd8f,western_union,FES SIDI EL HADI,,Fes,FES,,MA,+212 665-348331,https://location.westernunion.com/ma/fes/fes/4a8a114497c796163a3ab1cec091fd8f,Mo-Su 00:01-24:00,Western Union,Q861042
@@ -275,6 +282,7 @@ f7c51aeabe90d4098f75bc7638120886,western_union,MOULAY DRISS ZARHOUN 2,,Moulay Dr
 03b32b72385337dc0c632915e70a9556,western_union,CASH PLUS DHAR LAKHMIS,,Fes,FES,,MA,+212 669-450070,https://location.westernunion.com/ma/fes/fes/03b32b72385337dc0c632915e70a9556,Mo-Su 08:00-24:00,Western Union,Q861042
 eb5c94e85311f2ee075c95592c9aaa38,western_union,AGENCE AIN ZIWEN,,Douar El Hamria,FES,,MA,+212 663-465144,https://location.westernunion.com/ma/fes/douar-el-hamria/eb5c94e85311f2ee075c95592c9aaa38,Mo-Su 00:01-24:00,Western Union,Q861042
 54db3bc1063218d0387ad5885de5a05b,western_union,CIH LC TAZA BOULVEVARD DAKHLA,,Taza,FES,,MA,+212 664-404036,https://location.westernunion.com/ma/fes/taza/54db3bc1063218d0387ad5885de5a05b,Mo-Su 00:08-24:00,Western Union,Q861042
+9330f830f66fcd2be76a4f9d32109781,western_union,SEFSAF,,Safsaf,SAFSAF,,MA,+212 677-137347,https://location.westernunion.com/ma/safsaf/safsaf/9330f830f66fcd2be76a4f9d32109781,Mo-Su 08:00-24:00,Western Union,Q861042
 a6ca055ad49fcccb6012c6d48ebdfa9b,western_union,ELMAL FAMILY SARL,,El Menzeh,FES,,MA,+212 662-114656,https://location.westernunion.com/ma/fes/el-menzeh/a6ca055ad49fcccb6012c6d48ebdfa9b,Mo-Su 07:00-24:00,Western Union,Q861042
 4990b4e62c089fbd4847ce90cb7b0fd2,western_union,LAHLOU NABIL YAHYA,,Fes,FES,,MA,+212 661-760192,https://location.westernunion.com/ma/fes/fes/4990b4e62c089fbd4847ce90cb7b0fd2,Mo-Tu 08:00-24:00; We 08:00-23:00; Th-Su 08:00-24:00,Western Union,Q861042
 afb050e7ad4eacc28b79a71d71342255,western_union,RHRICH ABDELLATIF,,Fes,FES,,MA,+212 667-696357,https://location.westernunion.com/ma/fes/fes/afb050e7ad4eacc28b79a71d71342255,Mo-Tu 08:00-24:00; We 08:00-23:00; Th-Su 08:00-24:00,Western Union,Q861042

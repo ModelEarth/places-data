@@ -1,29 +1,29 @@
 State,Place Name,City,Establishments
-KAVADARCI,a1_mk,Кавадарци,1
-KUMANOVO,a1_mk,Куманово,2
-RADOVIS,a1_mk,Радовиш,1
-CAIR,a1_mk,Скопје,1
-NEGOTINO,a1_mk,Неготино,1
-STRUMICA,a1_mk,Струмица,1
-GOSTIVAR,a1_mk,Гостивар,1
-STIP,a1_mk,Штип,1
-OHRID,a1_mk,Охрид,1
-STRUGA,a1_mk,Струга,1
-GEVGELIJA,a1_mk,Гевгелија,1
-KICEVO,a1_mk,Кичево,1
-BITOLA,a1_mk,Битола,2
-VELES,a1_mk,Велес,1
-KARPOS,a1_mk,Скопје,7
-KOCANI,a1_mk,Кочани,1
-TETOVO,a1_mk,Тетово,2
-PRILEP,a1_mk,Прилеп,1
-KISELAVODA,a1_mk,Скопје,1
+36,a1_mk,Кавадарци,1
+47,a1_mk,Куманово,2
+64,a1_mk,Радовиш,1
+79,a1_mk,Скопје,1
+54,a1_mk,Неготино,1
+73,a1_mk,Струмица,1
+19,a1_mk,Гостивар,1
+19,a1_mk,Штип,1
+58,a1_mk,Охрид,1
+72,a1_mk,Струга,1
+18,a1_mk,Гевгелија,1
+40,a1_mk,Кичево,1
+04,a1_mk,Битола,2
+13,a1_mk,Велес,1
+38,a1_mk,Скопје,7
+42,a1_mk,Кочани,1
+76,a1_mk,Тетово,2
+62,a1_mk,Прилеп,1
+39,a1_mk,Скопје,1
 UNKNOWN,accor,unknown,2
 UNKNOWN,alamo,Skopje,1
 UNKNOWN,alamo,Ohrid,1
-CAIR,audi,Skopje,1
-SKOPJE,avis,Skopje,2
-MACEDONIA,bmw_group,Skopje,1
+79,audi,Skopje,1
+85,avis,Skopje,2
+51,bmw_group,Skopje,1
 UNKNOWN,bmw_group,Skopje,1
 UNKNOWN,dan_john,Skopje,1
 UNKNOWN,dm,Скопје,13
@@ -36,7 +36,7 @@ UNKNOWN,dm,Охрид,1
 UNKNOWN,dm,Струга,1
 UNKNOWN,dm,Тетово,1
 UNKNOWN,dm,Велес,1
-NOVOSELO,easypay,unknown,3
+56,easypay,unknown,3
 UNKNOWN,enterprise,Skopje,2
 UNKNOWN,enterprise,Ohrid,1
 UNKNOWN,enterprise,Tetovo,1
@@ -49,33 +49,33 @@ NORTHMACEDONIA,hm,Skopje,2
 01,hugo_boss,Skopje,2
 UNKNOWN,jasmil,unknown,1
 UNKNOWN,lukoil,Kocani,1
-KAVADARCI,lukoil,Kavadarci,1
-STRUGA,lukoil,Struga,1
+36,lukoil,Kavadarci,1
+72,lukoil,Struga,1
 UNKNOWN,lukoil,Skopje,3
-GEVGELIJA,lukoil,Gevgelija,1
+18,lukoil,Gevgelija,1
 OPSTINALIPKOVO,lukoil,"Kumanovo, Slupchane",1
-KOCANI,lukoil,Kocani,2
-ARACINOVO,lukoil,Skopje,1
+42,lukoil,Kocani,2
+02,lukoil,Skopje,1
 UNKNOWN,lukoil,Bitola,1
-ILINDEN,lukoil,Skopje,1
-PETROVEC,lukoil,Skopje,1
-ZELINO,lukoil,Tetovo,1
-TEARCE,lukoil,Tetovo,1
-TETOVO,lukoil,Tetovo,1
-KARPOS,lukoil,Skopje,1
-BOGDANCI,lukoil,Gevgeniya,1
-VASILEVO,lukoil,Strumica,1
-OHRID,lukoil,Ohrid,2
-KUMANOVO,lukoil,Kumanovo,2
-KICEVO,lukoil,Kicevo,1
-KISELAVODA,lukoil,Skopje,3
-BITOLA,lukoil,Bitola,2
-VELES,lukoil,Velez,1
-PRILEP,lukoil,Prilep,1
-STIP,lukoil,Stip,1
-CAIR,lukoil,Skopje,2
-STRUMICA,lukoil,Strumica,1
-KICEVO,lukoil,Gostivar-Kicevo,1
+34,lukoil,Skopje,1
+59,lukoil,Skopje,1
+30,lukoil,Tetovo,1
+75,lukoil,Tetovo,1
+76,lukoil,Tetovo,1
+38,lukoil,Skopje,1
+05,lukoil,Gevgeniya,1
+11,lukoil,Strumica,1
+58,lukoil,Ohrid,2
+47,lukoil,Kumanovo,2
+40,lukoil,Kicevo,1
+39,lukoil,Skopje,3
+04,lukoil,Bitola,2
+13,lukoil,Velez,1
+62,lukoil,Prilep,1
+19,lukoil,Stip,1
+79,lukoil,Skopje,2
+73,lukoil,Strumica,1
+40,lukoil,Gostivar-Kicevo,1
 UNKNOWN,man_truck_and_bus,Skopje,1
 UNKNOWN,man_truck_and_bus,Gevgelija,1
 UNKNOWN,marriott,Skopje,1
@@ -121,7 +121,7 @@ UNKNOWN,nike,Skopje,3
 UNKNOWN,ovs,Skopje,3
 UNKNOWN,renault,Bitola,2
 UNKNOWN,renault,SKOPJE,2
-KARPOS,sbarro,unknown,1
+38,sbarro,unknown,1
 SMOKVITSA,shell,SMOKVITSA,1
 UNKNOWN,sixt,Skopje,6
 UNKNOWN,sixt,Ohrid,3
@@ -132,113 +132,110 @@ UNKNOWN,totalenergies,TABANOVCE,1
 UNKNOWN,united_colors_of_benetton,SKOPJE,2
 807,visa,OHRID,6
 807,visa,STRUGA,2
-OHRID,visa,OHRID,41
+58,visa,OHRID,41
 807,visa,STIP,4
-STRUGA,visa,STRUGA,15
-RESEN,visa,RESEN,9
-VEVCANI,visa,VEVCANI,2
+72,visa,STRUGA,15
+66,visa,RESEN,9
+12,visa,VEVCANI,2
 UNKNOWN,visa,STRUGA,2
 807,visa,RESEN,2
-BITOLA,visa,BITOLA,25
-BITOLA,visa,OBLESEVO,1
-BITOLA,visa,VELES,1
-VELES,visa,VELES,21
+04,visa,BITOLA,25
+04,visa,OBLESEVO,1
+04,visa,VELES,1
+13,visa,VELES,21
 807,visa,BITOLA,5
 807,visa,CENTAR ZUPA,1
-DEMIRHISAR,visa,DEMIR HISAR,3
-DEBAR,visa,DEBAR,2
+25,visa,DEMIR HISAR,3
+22,visa,DEBAR,2
 807,visa,DEBAR,2
-KRUSEVO,visa,KRUSEVO,2
-KRUSEVO,visa,KRUSHEVO,1
+46,visa,KRUSEVO,2
+46,visa,KRUSHEVO,1
 807,visa,KICEVO,2
-KICEVO,visa,KICEVO,6
-KICEVO,visa,KICHEVO,4
+40,visa,KICEVO,6
+40,visa,KICHEVO,4
 807,visa,GOSTIVAR,6
-PRILEP,visa,PRILEP,24
+62,visa,PRILEP,24
 807,visa,PRILEP,3
-PRILEP,visa,DEMIR HISAR,1
-GOSTIVAR,visa,MAVROVI ANOVI,2
-PRILEP,visa,GEVGELIJA,1
-CENTAR,visa,SKOPJE,45
-MAKEDONSKIBROD,visa,MAK.BROD,1
-MAKEDONSKIBROD,visa,MAKEDONSKI BROD,2
-GOSTIVAR,visa,GOSTIVAR,12
-GEVGELIJA,visa,GEVGELIJA,16
+62,visa,DEMIR HISAR,1
+19,visa,MAVROVI ANOVI,2
+62,visa,GEVGELIJA,1
+77,visa,SKOPJE,45
+52,visa,MAK.BROD,1
+52,visa,MAKEDONSKI BROD,2
+19,visa,GOSTIVAR,12
+18,visa,GEVGELIJA,16
 807,visa,GEVGELIJA,3
-BOGDANCI,visa,KUMANOVO,1
-KAVADARCI,visa,KAVADARCI,10
-BOGDANCI,visa,GEVGELIJA,1
+05,visa,KUMANOVO,1
+36,visa,KAVADARCI,10
+05,visa,GEVGELIJA,1
 807,visa,KAVADARCI,1
-BOGDANCI,visa,BOGDANCI,3
-ROSOMAN,visa,SIRKOVO,1
+05,visa,BOGDANCI,3
+67,visa,SIRKOVO,1
 807,visa,BOGDANCI,1
-DOJRAN,visa,DOJRAN,2
+26,visa,DOJRAN,2
 807,visa,DEMIR KAPIJA,1
-NEGOTINO,visa,NEGOTINO,9
-DOJRAN,visa,STAR DOJRAN,1
-DOЈRAN,visa,STAR DOJRAN,1
-DOJRAN,visa,KOLESINO,1
+54,visa,NEGOTINO,9
+26,visa,STAR DOJRAN,2
+26,visa,KOLESINO,1
 807,visa,SV.NIKOLE,1
 807,visa,NEGOTINO,2
 807,visa,TETOVO,6
-TETOVO,visa,TETOVO,20
+76,visa,TETOVO,20
 807,visa,DOJRAN,1
-GRADSKO,visa,GRADSKO,2
-TETOVO,visa,VINICA,1
-VINICA,visa,VINICA,5
-ZELINO,visa,TETOVO,2
-VALANDOVO,visa,VALANDOVO,2
+20,visa,GRADSKO,2
+76,visa,VINICA,1
+14,visa,VINICA,5
+30,visa,TETOVO,2
+10,visa,VALANDOVO,2
 807,visa,VALANDOVO,1
 807,visa,VELES,2
 807,visa,SKOPJE,67
-SARAJ,visa,SKOPJE,5
-SKOPSKI,visa,SKOPJE,15
+68,visa,SKOPJE,5
+85,visa,SKOPJE,24
 UNKNOWN,visa,SKOPJE,11
-SKOPJE,visa,SKOPJE,9
-KISELAVODA,visa,SKOPJE,27
+39,visa,SKOPJE,27
 807,visa,STRUMICA,3
-KARPOS,visa,SKOPJE,140
+38,visa,SKOPJE,141
 TAFTALIDZE,visa,SKOPJE,1
-STRUMICA,visa,STRUMICA,11
-KARPOS4,visa,SKOPJE,1
-KARPOS,visa,1000,1
-SUTOORIZARI,visa,SKOPJE,5
-KARPOS,visa,SVETI NIKOLE,1
-AERODROM,visa,SKOPJE,1
-CAIR,visa,SKOPJE,39
-GAZIBABA,visa,SKOPJE,1
-MACEDONIA,visa,SKOPJE,1
-BUTEL,visa,SKOPJE,2
-ILINDEN,visa,SKOPJE,1
-PETROVEC,visa,SKOPJE,2
-STIP,visa,SHTIP,1
-STIP,visa,STIP,22
-SVETINIKOLE,visa,SVETI NIKOLE,4
-ŠTIP,visa,ŠTIP,1
-RADOVIS,visa,RADOVIS,5
+73,visa,STRUMICA,11
+38,visa,1000,1
+84,visa,SKOPJE,5
+38,visa,SVETI NIKOLE,1
+01,visa,SKOPJE,1
+79,visa,SKOPJE,39
+17,visa,SKOPJE,1
+51,visa,SKOPJE,1
+09,visa,SKOPJE,2
+34,visa,SKOPJE,1
+59,visa,SKOPJE,2
+19,visa,SHTIP,1
+19,visa,STIP,22
+69,visa,SVETI NIKOLE,4
+63,visa,ŠTIP,1
+64,visa,RADOVIS,5
 807,visa,SVETI NIKOLE,1
-RADOVIŠ,visa,RADOVIŠ,1
+64,visa,RADOVIŠ,1
 807,visa,RADOVIS,1
 UNKNOWN,visa,KUMANOVO,2
-KUMANOVO,visa,KUMANOVO,20
-KUMANOVO,visa,PEHCEVO,1
+47,visa,KUMANOVO,20
+47,visa,PEHCEVO,1
 807,visa,KUMANOVO,3
-BEROVO,visa,BEROVO,5
-PROBISTIP,visa,PROBISTIP,3
-PROBIŠTIP,visa,PROBIŠTIP,1
+03,visa,BEROVO,5
+63,visa,PROBISTIP,3
+63,visa,PROBIŠTIP,1
 807,visa,PROBISTIP,1
-PROBISTIP,visa,PROBISHTIP,1
-KOCANI,visa,KOCANI,10
-KOCANI,visa,KOCHANI,3
-KOČANI,visa,KOČANI,1
+63,visa,PROBISHTIP,1
+42,visa,KOCANI,10
+42,visa,KOCHANI,3
+42,visa,KOČANI,1
 807,visa,KOCANI,2
 807,visa,VINICA,1
-KRATOVO,visa,KRATOVO,3
-OPSTINARANKOVCE,visa,KRIVA PALANKA,1
-MAKEDONSKAKAMENICA,visa,MAKEDONSKA KAMENICA,1
-DELCEVO,visa,DELCHEVO,2
-DELCEVO,visa,DELCEVO,3
-KRIVAPALANKA,visa,KRIVA PALANKA,6
+43,visa,KRATOVO,3
+65,visa,KRIVA PALANKA,1
+51,visa,MAKEDONSKA KAMENICA,1
+23,visa,DELCHEVO,2
+23,visa,DELCEVO,3
+44,visa,KRIVA PALANKA,6
 UNKNOWN,western_union,Kochani,2
 UNKNOWN,western_union,Kocani,2
 UNKNOWN,western_union,Kratovo,1
@@ -257,7 +254,7 @@ UNKNOWN,western_union,Bogdanci,1
 UNKNOWN,western_union,Sveti Nikole,4
 UNKNOWN,western_union,Gevgelija,6
 UNKNOWN,western_union,Skopje,119
-MACEDONIA,western_union,Skopje,2
+51,western_union,Skopje,2
 UNKNOWN,western_union,Negotino,4
 UNKNOWN,western_union,Veles,8
 UNKNOWN,western_union,Kavadarci,5

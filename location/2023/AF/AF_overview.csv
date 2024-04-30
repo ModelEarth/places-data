@@ -52,62 +52,62 @@ UNKNOWN,visa,KANDAHAR,3
 UNKNOWN,visa,MAZAR,2
 UNKNOWN,visa,PARWAN,2
 UNKNOWN,visa,JALAABAD,1
-FARAH,western_union,Farah,2
-FARAH,western_union,Maymana,1
-HERAT,western_union,Herat,10
-NIMRUZ,western_union,Zaranj,2
-SAMANGAN,western_union,Samangan,4
-SAMANGAN,western_union,Haibak,1
-SAMANGAN,western_union,Aybak,1
-BALKH,western_union,Mazar E Sharif,7
-BALKH,western_union,Balkh,2
-BALKH,western_union,Mazar,2
-BADAKHSHAN,western_union,Baharak,1
-KANDAHAR,western_union,Kandahar,6
-ZABUL,western_union,Qalat,1
-UROZGAN,western_union,Urozgan,1
-ZABUL,western_union,Zabul,1
-GHOR,western_union,Chaghcharan,2
-PAKTIA,western_union,Paktia,2
-PAKTIA,western_union,Gardez,2
-LAGHMAN,western_union,Mihtarlam,2
-LAGHMAN,western_union,Laghman,2
-BADAKHSHAN,western_union,Keshm,1
-KABUL,western_union,Surobi,1
-LOGAR,western_union,Logar,2
-LOGAR,western_union,Pol E Alam,2
-DAYKUNDI,western_union,Daykundi,1
-GHAZNI,western_union,Herat,1
-GHAZNI,western_union,Ghazni,3
-BADAKHSHAN,western_union,Faizabad,2
-BADAKHSHAN,western_union,Badakhshan,2
-FARYAB,western_union,Andkhoy,1
-KABUL,western_union,Kabul,111
-KABUL,western_union,Karte Seh,1
-FARYAB,western_union,Faryab,3
-FARYAB,western_union,Maymana,2
-FARYAB,western_union,Maimana,1
-KAPISA,western_union,Mahmude Raqi,2
-TAKHAR,western_union,Takhar,2
-TAKHAR,western_union,Taleqan,5
-JOWZJAN,western_union,Sheberghan,2
-JOWZJAN,western_union,Jowzjan,4
-KUNDUZ,western_union,Kunduz,9
-PARWAN,western_union,Parwan,1
-BAMYAN,western_union,Panjab,1
-PARWAN,western_union,Charikar,4
-WARDAK,western_union,Maidan Shahr,1
-WARDAK,western_union,Wardak,1
-BAGHLAN,western_union,Puli Khumri,6
-BAGHLAN,western_union,Pule Khumri,1
-BAGHLAN,western_union,Baghlan,1
-BAGHLAN,western_union,Doshi,1
-BAMYAN,western_union,Bamyan,4
-JOWZJAN,western_union,Aqcha,2
-BALKH,western_union,Hairatan,3
-SAREPOL,western_union,Sar-e Pol,1
-SAREPOL,western_union,Sar E Pol,1
-SAREPOL,western_union,Sarepol,1
-BADAKHSHAN,western_union,Ishkashim,1
-BADAKHSHAN,western_union,Darwaz,1
-BADAKHSHAN,western_union,Shughnan,1
+FRA,western_union,Farah,2
+FRA,western_union,Maymana,1
+HER,western_union,Herat,10
+NIM,western_union,Zaranj,2
+SAM,western_union,Samangan,4
+SAM,western_union,Haibak,1
+SAM,western_union,Aybak,1
+BAL,western_union,Mazar E Sharif,7
+BAL,western_union,Balkh,2
+BAL,western_union,Mazar,2
+BDS,western_union,Baharak,1
+KAN,western_union,Kandahar,6
+ZAB,western_union,Qalat,1
+URU,western_union,Urozgan,1
+ZAB,western_union,Zabul,1
+GHO,western_union,Chaghcharan,2
+PIA,western_union,Paktia,2
+PIA,western_union,Gardez,2
+LAG,western_union,Mihtarlam,2
+LAG,western_union,Laghman,2
+BDS,western_union,Keshm,1
+KAB,western_union,Surobi,1
+LOG,western_union,Logar,2
+LOG,western_union,Pol E Alam,2
+DAY,western_union,Daykundi,1
+GHA,western_union,Herat,1
+GHA,western_union,Ghazni,3
+BDS,western_union,Faizabad,2
+BDS,western_union,Badakhshan,2
+FYB,western_union,Andkhoy,1
+KAB,western_union,Kabul,111
+KAB,western_union,Karte Seh,1
+FYB,western_union,Faryab,3
+FYB,western_union,Maymana,2
+FYB,western_union,Maimana,1
+KAP,western_union,Mahmude Raqi,2
+TAK,western_union,Takhar,2
+TAK,western_union,Taleqan,5
+JOW,western_union,Sheberghan,2
+JOW,western_union,Jowzjan,4
+KDZ,western_union,Kunduz,9
+PAR,western_union,Parwan,1
+BAM,western_union,Panjab,1
+PAR,western_union,Charikar,4
+BDS,western_union,Maidan Shahr,1
+BDS,western_union,Wardak,1
+BGL,western_union,Puli Khumri,6
+BGL,western_union,Pule Khumri,1
+BGL,western_union,Baghlan,1
+BGL,western_union,Doshi,1
+BAM,western_union,Bamyan,4
+JOW,western_union,Aqcha,2
+BAL,western_union,Hairatan,3
+SAR,western_union,Sar-e Pol,1
+SAR,western_union,Sar E Pol,1
+SAR,western_union,Sarepol,1
+BDS,western_union,Ishkashim,1
+BDS,western_union,Darwaz,1
+BDS,western_union,Shughnan,1

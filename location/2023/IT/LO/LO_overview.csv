@@ -2,6 +2,11 @@ City,Place Name,Zipcode,Name
 Lodi,arcaplanet_it,,unknown,Arcaplanet
 Zelo Buon Persico,arcaplanet_it,,unknown,Arcaplanet
 Pieve Fissiraga,arcaplanet_it,,unknown,Arcaplanet
+Sassuolo,avis,,unknown,Avis Italy Sassuolo
+Sala Condilina   (SA),avis,,unknown,Avis Italy Sala Condilina   (SA)
+Chieti,avis,,unknown,Avis Italy Chieti
+Bologna,avis,,unknown,Avis Italy Bologna
+Bari,avis,,unknown,Avis Italy Bari
 LODI,bmw_group,,unknown,CARTENI S.P.A. F.LLI CARTENI
 Lodi,brico_io_it,,unknown,LODI
 LODI,carrefour_it,,unknown,Carrefour Market VIA ITALIA SNC - LODI (LO)
@@ -33,6 +38,22 @@ CASALPUSTERLENGO,q8_italia,,unknown,Q8 Easy
 SANT'ANGELO LODIGIANO,q8_italia,,unknown,Q8
 ZELO BUON PERSICO,q8_italia,,unknown,Q8
 unknown,skoda,,unknown,LAZZARI AUTO S.P.A.
+Santarcangelo di Romagna,tigota_it,,unknown,Tigotà
+Montecchio,tigota_it,,unknown,Tigotà
+Torri di Quartesolo,tigota_it,,unknown,Tigotà
+Lonigo,tigota_it,,unknown,Tigotà
+Morciano di Romagna,tigota_it,,unknown,Tigotà
+Montemurlo,tigota_it,,unknown,Tigotà
+Jesolo,tigota_it,,unknown,Tigotà
+San Donà di Piave,tigota_it,,unknown,Tigotà
+Barcellona Pozzo di Gotto,tigota_it,,unknown,Tigotà
+Candiolo,tigota_it,,unknown,Tigotà
+Rapallo,tigota_it,,unknown,Tigotà
+Rescaldina,tigota_it,,unknown,Tigotà
+Sant'Angelo Lodigiano,tigota_it,,unknown,Tigotà
+Lodi,tigota_it,,unknown,Tigotà
+Sassuolo,tigota_it,,unknown,Tigotà
+Codigoro,tigota_it,,unknown,Tigotà
 TORINO,visa,,unknown,unknown
 SAN ROCCO AL PORTO,visa,,unknown,unknown
 GUARDAMIGLIO,visa,,unknown,unknown
@@ -63,3 +84,6 @@ CASALMAIOCCO,visa,,unknown,unknown
 MULAZZANO,visa,,unknown,unknown
 ZELO BUON PERSICO,visa,,unknown,unknown
 COMAZZO,visa,,unknown,unknown
+Casalpusterlengo,western_union,,unknown,GENERAL MINIMARKET DI FARZANA ASMA AHMED
+Lodi,western_union,,unknown,NAVIRAJ DI SABHARWAL RASHMI
+Sant Angelo Lodigiano,western_union,,unknown,PERNA CARLO

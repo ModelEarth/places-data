@@ -1,6 +1,6 @@
 State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,1
-PWANI,audi,CASTELO BRANCO,1
+19,audi,CASTELO BRANCO,1
 UNKNOWN,ernst_young,Dar es Salaam,1
 UNKNOWN,ford,Dar es Salaam,4
 UNKNOWN,lhw,District of Mafia Island,1
@@ -9,7 +9,7 @@ UNKNOWN,marriott,Dar es Salaam,4
 UNKNOWN,marriott,Arusha,1
 UNKNOWN,marriott,Oyster Bay,1
 ,mercedes_benz,Arusha,1
-DARESSALAM,mercedes_benz,Dar es Salaam,1
+02,mercedes_benz,Dar es Salaam,1
 UNKNOWN,moneygram,MOROGORO,13
 UNKNOWN,moneygram,DAR ES SALAAM ILALA,1
 UNKNOWN,moneygram,KAHAMA,2
@@ -110,15 +110,15 @@ UNKNOWN,totalenergies,MTWARA,2
 UNKNOWN,totalenergies,SINGIDA,1
 UNKNOWN,totalenergies,KAGERA,3
 UNKNOWN,totalenergies,MKURANGA,1
-DARESSALAAM,visa,KINONDONI,7
-DARESSALAAM,visa,ILALA,6
-ARUSHA,visa,ARUSHA,7
-MOROGORO,visa,MOROGORO,1
-ARUSHA,visa,ARUMERU,1
-MWANZA,visa,NYAMAGANA,1
-IRINGA,visa,IRINGA,2
-ZANZIBAR,visa,UNGUJA,1
-DODOMA,visa,DODOMA,2
+02,visa,KINONDONI,7
+02,visa,ILALA,6
+01,visa,ARUSHA,7
+16,visa,MOROGORO,1
+01,visa,ARUMERU,1
+18,visa,NYAMAGANA,1
+04,visa,IRINGA,2
+07,visa,UNGUJA,1
+03,visa,DODOMA,2
 UNKNOWN,visa,KIGOMA,2
 UNKNOWN,visa,KIGOMA TOWN,1
 UNKNOWN,visa,KIGOMA - KASULU,1
@@ -150,7 +150,7 @@ UNKNOWN,visa,MWANZA - KWIMBA,1
 UNKNOWN,visa,MWANZA - MAGU,1
 UNKNOWN,visa,MWANZA,13
 UNKNOWN,visa,MWANZA - SENGEREMA,1
-NYAMAGANA,visa,MWANZA,1
+13,visa,MWANZA,1
 UNKNOWN,visa,TABORA TOWN,1
 UNKNOWN,visa,TABORA,1
 UNKNOWN,visa,TABORA - NZEGA,1
@@ -176,7 +176,7 @@ UNKNOWN,visa,MARA - TARIME,1
 UNKNOWN,visa,TARIME,1
 UNKNOWN,visa,SONGWE - ILEJE,1
 UNKNOWN,visa,SIMIYU - MEATU,1
-MBEYA,visa,MBEYA,2
+14,visa,MBEYA,2
 UNKNOWN,visa,MBEYA CITY,4
 UNKNOWN,visa,MBEYA,5
 UNKNOWN,visa,MBEYA - TUKUYU,1
@@ -235,7 +235,7 @@ UNKNOWN,visa,KILIMANJARO,4
 UNKNOWN,visa,GAIRO - MOROGORO,1
 UNKNOWN,visa,IFAKARA - MOROGORO,1
 UNKNOWN,visa,MOSHI,5
-MOSHI,visa,MOSHI,1
+22,visa,MOSHI,1
 UNKNOWN,visa,"MOSHI,KILIMANJARO",1
 UNKNOWN,visa,KILOSA - MOROGORO,1
 UNKNOWN,visa,KILIMANJARO - ROMBO,1
@@ -248,7 +248,7 @@ UNKNOWN,visa,MORORGORO,1
 UNKNOWN,visa,MAHENGE - MOROGORO,1
 UNKNOWN,visa,MLIMABA - MOROGORO,2
 UNKNOWN,visa,TURIANI - MOROGORO,1
-ILALA,visa,DAR ES SALAAM,5
+02,visa,DAR ES SALAAM,5
 UNKNOWN,visa,KILIMANJARO - MOSHI,1
 UNKNOWN,visa,KILIMANJARO - SAME,1
 UNKNOWN,visa,NGERENGERE,1
@@ -263,19 +263,19 @@ UNKNOWN,visa,"KIBAHA,COAST REGION",1
 UNKNOWN,visa,KISARAWE TOWN,1
 UNKNOWN,visa,TANGA - PANGANI,1
 UNKNOWN,visa,TANGA CITY,1
-TANGA,visa,TANGA,2
+25,visa,TANGA,2
 UNKNOWN,visa,MANYARA - KIBAYA,1
 UNKNOWN,visa,KIBITI TOWN,1
-UNGUJA,visa,ZANZIBAR,7
+25,visa,ZANZIBAR,7
 UNKNOWN,visa,ZANZIBAR,6
 UNKNOWN,visa,DAR ES SALAAM,113
-KINONDONI,visa,DAR ES SALAAM,10
+12,visa,DAR ES SALAAM,10
 UNKNOWN,visa,MKURANGA - MOROGORO,1
 UNKNOWN,visa,DA ES SALAAM,1
 UNKNOWN,visa,MBEYA - KYELA,1
 UNKNOWN,visa,DAR ES SALLAM,1
 UNKNOWN,visa,LINDI - NACHINGWEA,1
-KIGAMBONI,visa,DAR ES SALAAM,1
+08,visa,DAR ES SALAAM,1
 UNKNOWN,visa,LINDI - RUANGWA,1
 UNKNOWN,visa,MOSHI TOWN,1
 UNKNOWN,visa,CHAKE CHAKE - PEMBA,1
@@ -289,157 +289,155 @@ UNKNOWN,visa,MTWARA - NDANDA,1
 UNKNOWN,visa,MTWARA - MASASI,1
 UNKNOWN,visa,MTWARA - NANYUMBU,1
 UNKNOWN,visa,MTWARA - TANDAHIMBA,1
-KIGOMA,western_union,Kigoma,6
-KIGOMA,western_union,Kasulu,2
-SHINYANGA,western_union,Kahama,11
-SHINYANGA,western_union,Shinyanga,15
-KAGERA,western_union,Ngara,1
-GEITA,western_union,Katoro,2
-RUKWA,western_union,Sumbawanga,5
-GEITA,western_union,Geita,11
-MWANZA,western_union,Ngudu,1
-SIMIYU,western_union,Bariadi,2
-GEITA,western_union,Chato,2
+08,western_union,Kigoma,6
+08,western_union,Kasulu,2
+22,western_union,Kahama,11
+22,western_union,Shinyanga,15
+05,western_union,Ngara,1
+27,western_union,Katoro,2
+20,western_union,Sumbawanga,5
+27,western_union,Geita,11
+18,western_union,Ngudu,1
+30,western_union,Bariadi,2
+27,western_union,Chato,2
 UNKNOWN,western_union,Chato,1
-MWANZA,western_union,Misungwi,2
-MARA,western_union,Mugumu,1
+18,western_union,Misungwi,2
+13,western_union,Mugumu,1
 UNKNOWN,western_union,Serengeti,1
-KAGERA,western_union,Biharamulo,1
-MWANZA,western_union,Magu,1
-MWANZA,western_union,Nyamagana,2
-MWANZA,western_union,Ilala,1
-MWANZA,western_union,Sengerema,3
-MWANZA,western_union,Mwanza,38
-MWANZA,western_union,Ilemela,1
-MARA,western_union,Mara,1
-MARA,western_union,Bunda,2
-KAGERA,western_union,Kagera,3
-MARA,western_union,Tarime,2
-KAGERA,western_union,Karagwe,3
-MWANZA,western_union,Nansio,1
-MBEYA,western_union,Mbeya,23
-SIMIYU,western_union,Lamadi,1
-KAGERA,western_union,Muleba,1
-KAGERA,western_union,Bukoba,12
-KAGERA,western_union,Biharamuro,1
-KAGERA,western_union,Kamachumu,1
-MARA,western_union,Musoma,6
-DODOMA,western_union,Bunge,1
-KAGERA,western_union,Kyaka,1
-TABORA,western_union,Tabora,8
-KIGOMA,western_union,Kibondo,4
-KATAVI,western_union,Mpanda,3
-MBEYA,western_union,Kyela,2
-SINGIDA,western_union,Manyoni,2
+05,western_union,Biharamulo,1
+18,western_union,Magu,1
+18,western_union,Nyamagana,2
+18,western_union,Ilala,1
+18,western_union,Sengerema,3
+18,western_union,Mwanza,38
+18,western_union,Ilemela,1
+13,western_union,Mara,1
+13,western_union,Bunda,2
+05,western_union,Kagera,3
+13,western_union,Tarime,2
+05,western_union,Karagwe,3
+18,western_union,Nansio,1
+14,western_union,Mbeya,23
+30,western_union,Lamadi,1
+05,western_union,Muleba,1
+05,western_union,Bukoba,12
+05,western_union,Biharamuro,1
+05,western_union,Kamachumu,1
+13,western_union,Musoma,6
+03,western_union,Bunge,1
+05,western_union,Kyaka,1
+24,western_union,Tabora,8
+08,western_union,Kibondo,4
+28,western_union,Mpanda,3
+14,western_union,Kyela,2
+23,western_union,Manyoni,2
 UNKNOWN,western_union,Singida,1
-SINGIDA,western_union,Kiomboi,1
-DODOMA,western_union,Dodoma,15
-MOROGORO,western_union,Morogoro,23
-KILIMANJARO,western_union,Moshi,24
-KILIMANJARO,western_union,Kilimanjaro,6
-ZANZIBAR,western_union,Zanzibar,4
-KILIMANJARO,western_union,Rombo,1
-ARUSHA,western_union,Namanga,3
-DARESSALAAM,western_union,Dar Es Salaam,335
-MANYARA,western_union,Mererani,1
-MOROGORO,western_union,Kidatu,1
-ARUSHA,western_union,Arusha,50
-DARESSALAAM,western_union,Arusha,2
-ARUSHA,western_union,Usariver,2
-IRINGA,western_union,Mafinga,3
-IRINGA,western_union,Iringa,12
-SHINYANGA,western_union,Mwanihuzi,1
-KILIMANJARO,western_union,Same,3
-KILIMANJARO,western_union,Hai,2
-KILIMANJARO,western_union,Klimanjaro Moshi,1
-KILIMANJARO,western_union,Mwanga,1
-TANGA,western_union,Handeni,2
-MOROGORO,western_union,Ifakara,1
-DARESSALAAM,western_union,Kigamboni,1
-SINGIDA,western_union,Singida,6
-DODOMA,western_union,Kondoa,1
-DODOMA,western_union,Kondoa Dodoma,1
-MANYARA,western_union,Manyara,1
-MANYARA,western_union,Katesh,1
-MANYARA,western_union,Arusha,1
-ARUSHA,western_union,Karatu,3
-ARUSHA,western_union,Mto Wa Mbu,3
-TABORA,western_union,Nzega,3
-MOROGORO,western_union,Tuliani,1
-SHINYANGA,western_union,Maswa,1
-DODOMA,western_union,Kongwa,1
-DODOMA,western_union,Mpwapwa,1
-MANYARA,western_union,Babati,5
-MANYARA,western_union,Mbulu,2
-MOROGORO,western_union,Gairo,1
-TABORA,western_union,Igunga,1
-MOROGORO,western_union,Kilosa,1
-IRINGA,western_union,Ilula,1
-NJOMBE,western_union,Njombe,5
-NJOMBE,western_union,Iringa,1
-MBEYA,western_union,Chunya,1
-MBEYA,western_union,Mbozi,1
-RUVUMA,western_union,Ruvuma,1
-RUVUMA,western_union,Namtumbo,1
-MBEYA,western_union,Rujewa,1
-NJOMBE,western_union,Makambako,3
-RUVUMA,western_union,Songea,3
-RUVUMA,western_union,Mbinga,2
-MBEYA,western_union,Ileje,1
-MBEYA,western_union,Tukuyu,2
-SONGWE,western_union,Tunduma,5
-MBEYA,western_union,Tunduma,1
-SONGWE,western_union,Songwe,1
-LINDI,western_union,Lindi,5
-MTWARA,western_union,Mtwara,11
-LINDI,western_union,Ruangwa,1
-LINDI,western_union,Kilwa,1
-PEMBANORTH,western_union,Pemba,3
-PEMBASOUTH,western_union,Zanzibar,2
-PEMBASOUTH,western_union,Pemba,2
-ZANZIBARWEST,western_union,Zanzibar Town,3
-ZANZIBARWEST,western_union,Zanzibar,35
-PEMBANORTH,western_union,Wete,1
-ZANZIBARNORTH,western_union,Zanzibar,7
-PEMBANORTH,western_union,Zanzibar,1
-DARESSALAAM,western_union,Mbagala,1
-DARESSALAAM,western_union,Chang'ombe,1
-DARESSALAAM,western_union,University Of Dar Es Salaam,1
-DARESSALAAM,western_union,Ubungo,2
-DARESSALAAM,western_union,Tazara,1
-PWANI,western_union,Bagamoyo,2
-TANGA,western_union,Korogwe,1
-TANGA,western_union,Tanga,12
-DARESSALAAM,western_union,Mwenge,1
-DARESSALAAM,western_union,Ilala,4
-PWANI,western_union,Kibaha,4
-DARESSALAAM,western_union,Kinondoni,1
-DARESSALAAM,western_union,Nguruka,1
-DARESSALAAM,western_union,Dar Es Sallaam,1
-DARESSALAAM,western_union,Mnazi Mmoja,1
-RUKWA,western_union,Rukwa,1
-DARESSALAAM,western_union,Kariakoo,1
-DARESSALAAM,western_union,Victoria,1
-DARESSALAAM,western_union,Upanga,1
-DARESSALAAM,western_union,City Centre,4
-DARESSALAAM,western_union,Mbezi Beach,1
-DARESSALAAM,western_union,Tegeta,1
-TANGA,western_union,Muheza,2
-DARESSALAAM,western_union,Masaki,2
-ZANZIBARSOUTHANDCENTRAL,western_union,Zanzibar,5
-ZANZIBAR,western_union,Unguja,3
-ZANZIBARWEST,western_union,Unguja,1
-ZANZIBARSOUTHANDCENTRAL,western_union,Unguja,2
-ZANZIBARNORTH,western_union,Unguja,1
-PWANI,western_union,Pwani,5
-PWANI,western_union,Kisarawe,1
-RUVUMA,western_union,Tunduru,1
-PWANI,western_union,Rufiji,2
-MTWARA,western_union,Kilwa Kivinje,1
-LINDI,western_union,Nachingwea,2
-MTWARA,western_union,Dar Es Salaam,1
-MTWARA,western_union,Newala,1
-MTWARA,western_union,Masasi,1
-MTWARA,western_union,Tunduru,1
-PWANI,western_union,Mafia,1
-PWANI,western_union,Ikwiriri,1
+23,western_union,Kiomboi,1
+03,western_union,Dodoma,15
+16,western_union,Morogoro,23
+09,western_union,Moshi,24
+09,western_union,Kilimanjaro,6
+07,western_union,Zanzibar,11
+09,western_union,Rombo,1
+01,western_union,Namanga,3
+02,western_union,Dar Es Salaam,335
+26,western_union,Mererani,1
+16,western_union,Kidatu,1
+01,western_union,Arusha,50
+02,western_union,Arusha,2
+01,western_union,Usariver,2
+04,western_union,Mafinga,3
+04,western_union,Iringa,12
+22,western_union,Mwanihuzi,1
+09,western_union,Same,3
+09,western_union,Hai,2
+09,western_union,Klimanjaro Moshi,1
+09,western_union,Mwanga,1
+25,western_union,Handeni,2
+16,western_union,Ifakara,1
+02,western_union,Kigamboni,1
+23,western_union,Singida,6
+03,western_union,Kondoa,1
+03,western_union,Kondoa Dodoma,1
+26,western_union,Manyara,1
+26,western_union,Katesh,1
+26,western_union,Arusha,1
+01,western_union,Karatu,3
+01,western_union,Mto Wa Mbu,3
+24,western_union,Nzega,3
+16,western_union,Tuliani,1
+22,western_union,Maswa,1
+03,western_union,Kongwa,1
+03,western_union,Mpwapwa,1
+26,western_union,Babati,5
+26,western_union,Mbulu,2
+16,western_union,Gairo,1
+24,western_union,Igunga,1
+16,western_union,Kilosa,1
+04,western_union,Ilula,1
+29,western_union,Njombe,5
+29,western_union,Iringa,1
+14,western_union,Chunya,1
+14,western_union,Mbozi,1
+21,western_union,Ruvuma,1
+21,western_union,Namtumbo,1
+14,western_union,Rujewa,1
+29,western_union,Makambako,3
+21,western_union,Songea,3
+21,western_union,Mbinga,2
+14,western_union,Ileje,1
+14,western_union,Tukuyu,2
+31,western_union,Tunduma,5
+14,western_union,Tunduma,1
+31,western_union,Songwe,1
+12,western_union,Lindi,5
+17,western_union,Mtwara,11
+12,western_union,Ruangwa,1
+12,western_union,Kilwa,1
+06,western_union,Pemba,3
+10,western_union,Zanzibar,2
+10,western_union,Pemba,2
+15,western_union,Zanzibar Town,3
+15,western_union,Zanzibar,35
+06,western_union,Wete,1
+06,western_union,Zanzibar,1
+02,western_union,Mbagala,1
+02,western_union,Chang'ombe,1
+02,western_union,University Of Dar Es Salaam,1
+02,western_union,Ubungo,2
+02,western_union,Tazara,1
+19,western_union,Bagamoyo,2
+25,western_union,Korogwe,1
+25,western_union,Tanga,12
+02,western_union,Mwenge,1
+02,western_union,Ilala,4
+19,western_union,Kibaha,4
+02,western_union,Kinondoni,1
+02,western_union,Nguruka,1
+02,western_union,Dar Es Sallaam,1
+02,western_union,Mnazi Mmoja,1
+20,western_union,Rukwa,1
+02,western_union,Kariakoo,1
+02,western_union,Victoria,1
+02,western_union,Upanga,1
+02,western_union,City Centre,4
+02,western_union,Mbezi Beach,1
+02,western_union,Tegeta,1
+25,western_union,Muheza,2
+02,western_union,Masaki,2
+11,western_union,Zanzibar,5
+07,western_union,Unguja,4
+15,western_union,Unguja,1
+11,western_union,Unguja,2
+19,western_union,Pwani,5
+19,western_union,Kisarawe,1
+21,western_union,Tunduru,1
+19,western_union,Rufiji,2
+17,western_union,Kilwa Kivinje,1
+12,western_union,Nachingwea,2
+17,western_union,Dar Es Salaam,1
+17,western_union,Newala,1
+17,western_union,Masasi,1
+17,western_union,Tunduru,1
+19,western_union,Mafia,1
+19,western_union,Ikwiriri,1

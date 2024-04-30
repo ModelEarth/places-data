@@ -1,7 +1,7 @@
 State,Place Name,City,Establishments
 KANIFINGPOBOX297,avis,Banjul,1
-BANJULDIVISION,avis,Banjul,1
-BANJUL,fedex,Banjul,1
+B,avis,Banjul,1
+B,fedex,Banjul,1
 UNKNOWN,moneygram,BANJUL,231
 UNKNOWN,moneygram,SERE KUNDA,23
 UNKNOWN,moneygram,BRUSUBI,26
@@ -103,159 +103,158 @@ UNKNOWN,visa,BANJUL,1
 UNKNOWN,visa,SENEGAMBIA,1
 UNKNOWN,visa,SERREKUNDA,3
 UNKNOWN,visa,"FAJARA,KMC",1
-UPPERRIVER,western_union,Fatoto,1
-UPPERRIVER,western_union,Banjul,7
-UPPERRIVER,western_union,Brifu,1
-WESTCOAST,western_union,Serrekunda,52
-UPPERRIVER,western_union,Gambisara,1
-UPPERRIVER,western_union,Urr,2
-BANJUL,western_union,Basse,3
+U,western_union,Fatoto,1
+U,western_union,Banjul,7
+U,western_union,Brifu,1
+W,western_union,Serrekunda,52
+U,western_union,Gambisara,1
+U,western_union,Urr,2
+B,western_union,Basse,3
 THEGAMBIA,western_union,Basse,1
 URR,western_union,Basse,1
-UPPERRIVER,western_union,Koina,1
-UPPERRIVER,western_union,Fulladu East,1
-UPPERRIVER,western_union,Numuyel,3
-WESTCOAST,western_union,Banjul,99
-WESTCOAST,western_union,Kunkujang,2
-WESTCOAST,western_union,Gunjur,2
-UPPERRIVER,western_union,Basse,6
-UPPERRIVER,western_union,Demba Kunda,1
+U,western_union,Koina,1
+U,western_union,Fulladu East,1
+U,western_union,Numuyel,3
+W,western_union,Banjul,99
+W,western_union,Kunkujang,2
+W,western_union,Gunjur,2
+U,western_union,Basse,6
+U,western_union,Demba Kunda,1
 SERREKUNDA,western_union,Basse,1
-BANJUL,western_union,Wuli East,1
-WESTCOAST,western_union,Serekunda,77
-UPPERRIVER,western_union,Basse Santa Su,1
-UPPERRIVER,western_union,Bac,1
-BANJUL,western_union,Serrekunda,60
-WESTCOAST,western_union,Brikama,60
-LOWERRIVER,western_union,Banjul,6
-WESTCOAST,western_union,Wcr,12
-BANJUL,western_union,Banjul,305
-WESTCOAST,western_union,Kmc,1
-WESTCOAST,western_union,Sanyang,1
+B,western_union,Wuli East,1
+W,western_union,Serekunda,77
+U,western_union,Basse Santa Su,1
+U,western_union,Bac,1
+B,western_union,Serrekunda,60
+W,western_union,Brikama,60
+L,western_union,Banjul,6
+W,western_union,Wcr,12
+B,western_union,Banjul,306
+W,western_union,Kmc,1
+W,western_union,Sanyang,1
 SEREKUNDA,western_union,Banjul,9
 UNKNOWN,western_union,Sanyang,1
-WESTCOAST,western_union,Tanji,1
-WESTCOAST,western_union,Yarambamaba Estate,1
-WESTCOAST,western_union,Madiana,1
-BANJUL,western_union,Brikama,3
+W,western_union,Tanji,1
+W,western_union,Yarambamaba Estate,1
+W,western_union,Madiana,1
+B,western_union,Brikama,3
 THEGAMBIA,western_union,Brikama,7
 THEGAMBIA,western_union,West Coast Region,5
 UNKNOWN,western_union,Brikama,2
-BANJUL,western_union,Serekunda,34
+B,western_union,Serekunda,34
 SERREKUNDA,western_union,Banjul,25
 UNKNOWN,western_union,Serekunda,5
-BANJUL,western_union,Bac,1
-WESTCOAST,western_union,Jambanjelly,1
-WESTCOAST,western_union,Jambour,1
-CENTRALRIVER,western_union,Brikamaba,1
-WESTCOAST,western_union,Latriya,1
-WESTCOAST,western_union,Brufut,7
-WESTCOAST,western_union,Yundum,4
-WESTCOAST,western_union,Busumbala,2
-WESTCOAST,western_union,Farato,2
+B,western_union,Bac,1
+W,western_union,Jambanjelly,1
+W,western_union,Jambour,1
+M,western_union,Brikamaba,1
+W,western_union,Latriya,1
+W,western_union,Brufut,7
+W,western_union,Yundum,4
+W,western_union,Busumbala,2
+W,western_union,Farato,2
 UNKNOWN,western_union,Farato,1
-WESTCOAST,western_union,Mariama Kunda,1
-BANJUL,western_union,Busumbala,1
-WESTCOAST,western_union,Jabang,6
-WESTCOAST,western_union,Mandina Ba,1
-WESTCOAST,western_union,Old Yundum,11
-BANJUL,western_union,Ksmd,60
-WESTCOAST,western_union,Brusubi,23
-BANJUL,western_union,Brusubi,1
-WESTCOAST,western_union,Ksmd,3
-WESTCOAST,western_union,Sukuta,13
+W,western_union,Mariama Kunda,1
+B,western_union,Busumbala,1
+W,western_union,Jabang,6
+W,western_union,Mandina Ba,1
+W,western_union,Old Yundum,11
+B,western_union,Ksmd,60
+W,western_union,Brusubi,23
+B,western_union,Brusubi,1
+W,western_union,Ksmd,3
+W,western_union,Sukuta,13
 THEGAMBIA,western_union,Serrekunda,37
 KANIFINGMUNICIPALCOUNCIL,western_union,Fajikunda,1
-WESTCOAST,western_union,Kololi,4
-WESTCOAST,western_union,Serejunda,1
+W,western_union,Kololi,4
+W,western_union,Serejunda,1
 UNKNOWN,western_union,Banjul,10
-UPPERRIVER,western_union,Diabugu,1
-WESTCOAST,western_union,Bac,1
-WESTCOAST,western_union,Sinchu Alagie,1
-WESTCOAST,western_union,Old-yundum,1
+U,western_union,Diabugu,1
+W,western_union,Bac,1
+W,western_union,Sinchu Alagie,1
+W,western_union,Old-yundum,1
 UNKNOWN,western_union,Banuul,1
-WESTCOAST,western_union,Senegambia,2
-LOWERRIVER,western_union,Kaur,1
-WESTCOAST,western_union,Sinchu Balia,1
-BANJUL,western_union,Bijilo,2
-BIJILO,western_union,Banjul,1
-BANJUL,western_union,Kanifing,10
-WESTCOAST,western_union,Nema Kunku,1
-WESTCOAST,western_union,Kerr Serign,1
-WESTCOAST,western_union,Willingara,1
-WESTCOAST,western_union,Kerr Serigne,1
-WESTCOAST,western_union,Foni Brefet,1
-BANJUL,western_union,Kanifing Municipal Council,2
-WESTCOAST,western_union,Lamin,11
-BANJUL,western_union,Kololi,1
-BANJUL,western_union,Kmc,18
-WESTCOAST,western_union,Kerewan,1
+W,western_union,Senegambia,2
+L,western_union,Kaur,1
+W,western_union,Sinchu Balia,1
+B,western_union,Bijilo,2
+B,western_union,Kanifing,10
+W,western_union,Nema Kunku,1
+W,western_union,Kerr Serign,1
+W,western_union,Willingara,1
+W,western_union,Kerr Serigne,1
+W,western_union,Foni Brefet,1
+B,western_union,Kanifing Municipal Council,2
+W,western_union,Lamin,11
+B,western_union,Kololi,1
+B,western_union,Kmc,18
+W,western_union,Kerewan,1
 UNKNOWN,western_union,Lamin,1
-BANJUL,western_union,Bundung,2
-WESTCOAST,western_union,"Lamin, Kmc",1
-BANJUL,western_union,Bakoteh,2
+B,western_union,Bundung,2
+W,western_union,"Lamin, Kmc",1
+B,western_union,Bakoteh,2
 THEGAMBIA,western_union,Kanifing,3
 KANIFINGMUNICIPALCOUNCIL,western_union,Abuko,1
-WESTCOAST,western_union,Kanifing,1
-BANJUL,western_union,Tallinding,4
-WESTCOAST,western_union,Bundung,1
-NORTHBANK,western_union,Ksmd,1
-BANJUL,western_union,Kokoli,1
-WESTCOAST,western_union,Abuko,1
-BANJUL,western_union,Kanifing Municipality,3
+W,western_union,Kanifing,1
+B,western_union,Tallinding,4
+W,western_union,Bundung,1
+N,western_union,Ksmd,1
+B,western_union,Kokoli,1
+W,western_union,Abuko,1
+B,western_union,Kanifing Municipality,3
 KANIFINGMUNICIPALCOUNCIL,western_union,Serrekunda,2
-NORTHBANK,western_union,Banjul,7
-WESTCOAST,western_union,Mandinari,1
-BANJUL,western_union,West Coast Region,1
+N,western_union,Banjul,7
+W,western_union,Mandinari,1
+B,western_union,West Coast Region,1
 UNKNOWN,western_union,Serekunda3,1
-WESTCOAST,western_union,Kotu,1
-BANJUL,western_union,Sayerr,1
-BANJUL,western_union,Serre Kunda,2
-WESTCOAST,western_union,7861827,1
-BANJUL,western_union,Fajara,1
-BANJUL,western_union,Pipepline,1
-BANJUL,western_union,Bakau,3
+W,western_union,Kotu,1
+B,western_union,Sayerr,1
+B,western_union,Serre Kunda,2
+W,western_union,7861827,1
+B,western_union,Fajara,1
+B,western_union,Pipepline,1
+B,western_union,Bakau,3
 UNKNOWN,western_union,Serrekunda,1
-BANJUL,western_union,London Corner,1
-WESTCOAST,western_union,Bakau,5
-WESTCOAST,western_union,Sibanor,1
-BANJUL,western_union,Bcc,16
-BANJUL,western_union,Bjl,11
-WESTCOAST,western_union,Safiden,1
+B,western_union,London Corner,1
+W,western_union,Bakau,5
+W,western_union,Sibanor,1
+B,western_union,Bcc,16
+B,western_union,Bjl,11
+W,western_union,Safiden,1
 THEGAMBIA,western_union,Banjul,5
-WESTCOAST,western_union,Jufureh,1
-NORTHBANK,western_union,Barra,4
-BANJUL,western_union,North Bank Region,1
-UPPERRIVER,western_union,Brikama,1
-CENTRALRIVER,western_union,Banjul,1
-NORTHBANK,western_union,Berending,1
-CENTRALRIVER,western_union,Bansang,1
-NORTHBANK,western_union,Medina Sering Mass,1
-LOWERRIVER,western_union,Keneba,1
-UPPERRIVER,western_union,Amdalie,1
-LOWERRIVER,western_union,Ndungu Kebbe,1
-CENTRALRIVER,western_union,Crr,1
-UPPERRIVER,western_union,Jangjanbureh,1
-CENTRALRIVER,western_union,Sinchu,1
-WESTCOAST,western_union,Brikama Ba,2
-BANJUL,western_union,Nema,1
-LOWERRIVER,western_union,Jalamberh Korosima,1
-NORTHBANK,western_union,Kerewan,1
-LOWERRIVER,western_union,Soma,4
-LOWERRIVER,western_union,Lrr,1
-CENTRALRIVER,western_union,Mandinaba,1
-CENTRALRIVER,western_union,Jarumeh Koto,1
-CENTRALRIVER,western_union,Soma,1
-CENTRALRIVER,western_union,Wassu,2
-UPPERRIVER,western_union,Wasu,1
-WESTCOAST,western_union,Daru Rilwan,1
-NORTHBANK,western_union,Daru Rilwan,1
-CENTRALRIVER,western_union,Niani,2
-CENTRALRIVER,western_union,Serrekunda,1
-CENTRALRIVER,western_union,Dankunku,1
-NORTHBANK,western_union,Illiassa,1
-UPPERRIVER,western_union,Serrekunda,1
-CENTRALRIVER,western_union,Lower Saloum,1
-NORTHBANK,western_union,Farafenni,3
-BANJUL,western_union,Kerewan,2
-WESTCOAST,western_union,Farafenni,1
+W,western_union,Jufureh,1
+N,western_union,Barra,4
+B,western_union,North Bank Region,1
+U,western_union,Brikama,1
+M,western_union,Banjul,1
+N,western_union,Berending,1
+M,western_union,Bansang,1
+N,western_union,Medina Sering Mass,1
+L,western_union,Keneba,1
+U,western_union,Amdalie,1
+L,western_union,Ndungu Kebbe,1
+M,western_union,Crr,1
+U,western_union,Jangjanbureh,1
+M,western_union,Sinchu,1
+W,western_union,Brikama Ba,2
+B,western_union,Nema,1
+L,western_union,Jalamberh Korosima,1
+N,western_union,Kerewan,1
+L,western_union,Soma,4
+L,western_union,Lrr,1
+M,western_union,Mandinaba,1
+M,western_union,Jarumeh Koto,1
+M,western_union,Soma,1
+M,western_union,Wassu,2
+U,western_union,Wasu,1
+W,western_union,Daru Rilwan,1
+N,western_union,Daru Rilwan,1
+M,western_union,Niani,2
+M,western_union,Serrekunda,1
+M,western_union,Dankunku,1
+N,western_union,Illiassa,1
+U,western_union,Serrekunda,1
+M,western_union,Lower Saloum,1
+N,western_union,Farafenni,3
+B,western_union,Kerewan,2
+W,western_union,Farafenni,1

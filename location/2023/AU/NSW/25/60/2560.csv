@@ -1,6 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406646,aldi_sud_au,ALDI Ambarvale,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/ambarvale/45-woodhouse-drive,"Mo-We 08:30-19:00,08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
+https://store.aldi.com.au/#25406665,aldi_sud_au,ALDI Campbelltown,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/campbelltown/271-queen-street,"Mo-We 08:30-19:00,08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
+https://store.aldi.com.au/#25897237,aldi_sud_au,ALDI Campbelltown,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/campbelltown/200-gilchrist-drive,"Mo-We 08:30-19:00,08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
+https://store.aldi.com.au/#25407459,aldi_sud_au,ALDI Blair Athol,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/blair-athol/cnr-blaxland-road-the-kraal-drive,"Mo-We 08:30-19:00,08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
 13751221,ally_fashion_au,Campbelltown,,Campbelltown,NSW,,AU,,,,Ally Fashion,Q19870623
 13729869,ally_fashion_au,Macarthur,,Campbelltown,NSW,,AU,+61 2 4606 3751,,,Ally Fashion,Q19870623
+163,angus_and_coote_au,Macarthur Square,"SH L3 U064, Macarthur Square, 200 Gilchrist Drive Campbelltown NSW 2560",Campbelltown,New South Wales,,AU,+61 2 4627 4170,https://www.anguscoote.com.au/stores/macarthur-square,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Angus & Coote,Q18162112
 AU-1535,anytime_fitness,Anytime Fitness,,Tahmoor,NSW,,AU,+61 2 4683 2297,https://anytimefitness.com.au/gyms/au-1535/tahmoor-nsw-2560/,,Anytime Fitness,Q4778364
 AU-1717,anytime_fitness,Anytime Fitness,,Rosemeadow,NSW,,AU,+61 2 4604 5430,https://anytimefitness.com.au/gyms/au-1717/rosemeadow-nsw-2560/,,Anytime Fitness,Q4778364
 AU-1627,anytime_fitness,Anytime Fitness,,Campbelltown West,NSW,,AU,+61 2 4604 5400,https://anytimefitness.com.au/gyms/au-1627/campbelltown-west-nsw-2560/,,Anytime Fitness,Q4778364
@@ -49,6 +54,8 @@ RED0005071,australia_post_au,,,LEUMEAH,NSW,,AU,,,,Australia Post,Q1142936
 RED0005077,australia_post_au,,,WOODBINE,NSW,,AU,,,,Australia Post,Q1142936
 RED0005069,australia_post_au,,,LEUMEAH,NSW,,AU,,,,Australia Post,Q1142936
 RED0005042,australia_post_au,,,ESCHOL PARK,NSW,,AU,,,,Australia Post,Q1142936
+https://www.avis.com/en/locations/au/ns/campbelltown/x7t,avis,Avis Australia Campbelltown,,Campbelltown,New South Wales,,AU,+61 2 4633 2588,https://www.avis.com/en/locations/au/ns/campbelltown/x7t,Mo-Fr 07:30-17:00; Sa-Su 07:30-12:30,Avis,Q791136
+https://www.avis.com/en/locations/au/ns/campbelltown/c6f,avis,Avis Australia Campbelltown,,Campbelltown,New South Wales,,AU,+61 2 4633 2588,https://www.avis.com/en/locations/au/ns/campbelltown/c6f,Mo-Fr 07:30-17:00; Sa-Su 07:30-12:30,Avis,Q791136
 136,baby_bunting,Campbelltown,"Shop 5, 5 Blaxland Service Way Campbelltown, NSW",Campbelltown,NSW,,AU,+61 2 4620 5222,https://www.babybunting.com.au/find-a-store/campbelltown,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Baby Bunting,Q109626935
 2478,bakers_delight,Bakers Delight Campbelltown Marketfair,,Campbelltown,NSW,,AU,+61 2 4545 1291,https://www.bakersdelight.com.au/bakery-locator/campbelltown-marketfair/,Mo-We 07:00-18:30; Th 07:00-19:00; Fr 07:00-18:30; Sa-Su 07:00-17:30,Bakers Delight,Q4849261
 2358,bakers_delight,Bakers Delight Macarthur Square,,Campbelltown,NSW,,AU,+61 2 4627 4009,https://www.bakersdelight.com.au/bakery-locator/macarthur-square/,Mo-We 07:30-17:45; Th 07:30-20:45; Fr-Sa 07:30-17:45; Su 08:00-17:00,Bakers Delight,Q4849261
@@ -65,6 +72,7 @@ L-CAMP,barbeques_galore_au,Campbelltown,,Leumeah,NSW,,AU,+61 2 4626 5862,https:/
 2246,bp,BP MACARTHUR,,CAMPBELLTOWN,NSW,,AU,+61 2 4628 0899,,24/7,BP,Q152057
 https://www.bridgestone.com.au/stores/nsw/bridgestone-select-campbelltown,bridgestone_select,Bridgestone Select Campbelltown,,Campbelltown,NSW,,AU,+61 2 4604 5077,https://www.bridgestone.com.au/stores/nsw/bridgestone-select-campbelltown/,Mo-Fr 08:00-17:00; Sa 08:00-24:00,Bridgestone Select Tyre & Auto,Q122420123
 687,burson_auto_parts_au,CAMPBELLTOWN,"1/7 MILL ROAD, CAMPBELLTOWN NSW 2560, Australia",CAMPBELLTOWN,NSW,,AU,+61 2 4626 6885,,Mo-Fr 08:00-17:00; Sa 08:00-12:00,Burson Auto Parts,Q117075930
+705,carpet_court_au,Campbelltown Carpet Court,,Campbelltown,New South Wales,,AU,+61 2 4628 4500,https://www.carpetcourt.com.au/stores/sydney/campbelltown,Mo-Fr 09:00-17:00; Sa-Su 10:00-15:00,Carpet Court,Q117156437
 15750,cellarbrations_au,CELLARBRATIONS AT APPIN,,APPIN,NSW,,AU,+61 2 4631 1168,,Mo 10:00-19:30; Tu-Th 10:00-20:00; Fr-Sa 10:00-21:00; Su 10:00-19:00,Cellarbrations,Q109807592
 046,city_beach_au,Macarthur,"City Beach Macarthur Square Shopping Centre, Shop-82/83 200 Gilchrist Dr.",Campbelltown,NSW,,AU,+61 2 4631 8900,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:00-17:00,City Beach,Q16958619
 1546,coles_au,Coles Express St Helens Park,,St Helens Park,NSW,,AU,+61 2 7909 0904,,,Coles Express,Q5144653
@@ -81,6 +89,7 @@ AU290 Macarthur Square,colette_by_colette_hayman_au,Macarthur,,Campbelltown,NSW,
 251703,commonwealth_bank_au,Campbelltown,,Campbelltown,NSW,,AU,,,,Commonwealth Bank,Q285328
 251787,commonwealth_bank_au,Ruse Village S/C,,Ruse,NSW,,AU,,,,Commonwealth Bank,Q285328
 4d522db0b386272a080001c2,crust_au,Campbelltown,"Level 1, Macarthur Square Shopping Centre, Corner Gilchrist Drive and Kellicar Road Campbelltown NSW 2560",Campbelltown,NSW,,AU,+61 2 4625 0400,https://www.crust.com.au/stores/nsw/campbelltown,Mo-We 17:00-22:00; Th 17:00-22:30; Fr-Sa 11:00-22:30; Su 12:00-22:00,Crust,Q100792715
+12706,doors_plus_au,Leumeah – Campbelltown,9/7 Hollylea Rd,Leumeah,New South Wales,,AU,+61 2 9824 0480,https://www.doorsplus.com.au/store-locator/leumeah-campbelltown/,,Doors Plus,Q78945358
 422,dusk_au,dusk Macarthur Square,,Campbelltown,NSW,,AU,,https://www.dusk.com.au/store-locator/dusk-macarthur-square/,,dusk,Q120669167
 41,early_settler,Campbelltown,,Campbelltown,NSW,,AU,+61 2 4625 3488,https://earlysettler.com.au/pages/early-settler-campbelltown,Mo-Fr 10:00-17:00; Sa 09:00-17:00; Su 10:00-16:00,Early Settler,Q111080173
 6172350,exxonmobil,7-Eleven Ambarvale,,Ambarvale,NSW,,AU,+61 2 4625 0595,https://www.mobil.com.au/en-au/find-station/mobil-ambarvale-nsw-ambarvale-6172350,24/7,Mobil,Q109676002
@@ -88,14 +97,19 @@ AU290 Macarthur Square,colette_by_colette_hayman_au,Macarthur,,Campbelltown,NSW,
 6172203,exxonmobil,7-Eleven Campbelltown,,Campbelltown,NSW,,AU,+61 2 4625 1803,https://www.mobil.com.au/en-au/find-station/mobil-campbelltown-nsw-campbelltown-6172203,24/7,Mobil,Q109676002
 6172160,exxonmobil,7-Eleven Blair Athol,,Campbelltown,NSW,,AU,+61 2 4627 1154,https://www.mobil.com.au/en-au/find-station/mobil-campbelltown-nsw-blairathol-6172160,24/7,Mobil,Q109676002
 6100120,exxonmobil,Mobil Appin,,Appin,NSW,,AU,+61 2 4622 1660,https://www.mobil.com.au/en-au/find-station/mobil-appin-nsw-appin-6100120,Mo-Su 06:00-22:00,Mobil,Q109676002
+215,fantastic_furniture_au,Campbelltown,"4 Blaxland Road, Campbelltown, New South Wales, 2560",Campbelltown,New South Wales,,AU,+61 2 4625 3100,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Fantastic Furniture,Q18164803
 1049,first_national_real_estate_au,First National Real Estate Pinnacle,, ,NSW,,AU,+61 2 4628 2248,https://www.firstnational.com.au/pages/real-estate/office/1049/first-national-real-estate-pinnacle,,First National Real Estate,Q122888198
 014-2111,forever_new,Forever New at David Jones Macarthur Square ,,Campbelltown ,NSW ,,AU,,,Mo-We 09:30-17:00; Th 09:30-20:00; Fr 09:30-17:30; Sa 09:00-17:30; Su 10:00-17:00,Forever New,Q119221929
+014-2123,forever_new,Forever New Macarthur Square,,Campbelltown,New South Wales,,AU,+61 2 4620 8377,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:00-18:00,Forever New,Q119221929
+21CT,forty_winks_au,Forty Winks Campbelltown,,Campbelltown,New South Wales,,AU,+61 2 4625 7288,https://www.fortywinks.com.au/store-finder/nsw/campbelltown,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Forty Winks,Q106283438
 1177,gloria_jeans_coffees_au,Gloria Jean’s Coffees Macarthur Square,"Shop L01, KL003 Macarthur Square",Ambarvale,NSW,,AU,+61 2 4625 1551,,,Gloria Jean's Coffees,Q2666365
 1243,gloria_jeans_coffees_au,Gloria Jean’s Coffees Campbelltown Mall,"Shop UK01, Campbelltown Mall",Campbelltown,NSW,,AU,+61 2 4628 0695,,,Gloria Jean's Coffees,Q2666365
 1189,gloria_jeans_coffees_au,Gloria Jean’s Coffees Campbelltown,"Shop 309,",Campbelltown,NSW,,AU,+61 2 4628 0695,,,Gloria Jean's Coffees,Q2666365
 357,greencross_au,Campbelltown,,Campbelltown,NSW,,AU,+61 2 4625 2398,https://www.petbarn.com.au/store-finder/campbelltown,Mo-We 08:30-18:30; Th 08:30-21:00; Fr 08:30-18:30; Sa 08:00-17:30; Su 09:00-17:00,Petbarn,Q104746468
 128,grilld_au,Grill'd MacArthur Square,,CAMPBELLTOWN,NSW,,AU,+61 2 4625 3500,,Mo-Th 10:30-22:00; Fr-Sa 10:30-22:30; Su 10:30-22:00,Grill'd,Q18165852
 823,guzmany_gomez,Macarthur Square,,Campbelltown,NSW,,AU,+61 2 9037 8645,https://www.guzmanygomez.com.au/locations/Macarthur-Square/,Mo-Su 10:00-21:55,Guzman y Gomez,Q23019759
+77,hairhouse_au,Hairhouse Macarthur Square,,Campbelltown,New South Wales,,AU,+61 2 4627 0919,https://www.hairhouse.com.au/stores/macarthur-square,Mo-We 09:00-17:00; Th 09:00-21:00; Fr-Sa 09:00-17:00; Su 10:00-16:00,Hairhouse,Q118383855
+AU0021,hm,Macarthur Square,,Sydney,New South Wales,,AU,+61 1300 401 300,,Mo-We 09:00-18:00; Th 09:00-21:00; Fr-Sa 09:00-18:00; Su 10:00-17:00,H&M,Q188326
 274,house_au,House Campbelltown,,Campbelltown,NSW,,AU,+61 2 4627 4022,https://www.house.com.au/stores/house-campbelltown,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:00-17:00,House,Q117921987
 3424,hungry_jacks,Leumeah,,Leumeah,NSW,,AU,+61 2 4606 4978,,,Hungry Jack's,Q3036373
 3446,hungry_jacks,Campbelltown,,Campbelltown,NSW,,AU,+61 2 4606 4979,,,Hungry Jack's,Q3036373
@@ -117,9 +131,12 @@ https://www.kss.com.au:443/locations/nsw/campbelltown/minto-airds-road-storage,k
 9500037,mcdonalds_qstore,CAMPBELLTOWN NSW,,Campbelltown,NSW,,AU,+61 2 4628 7699,,24/7,McDonald's,Q38076
 9500224,mcdonalds_qstore,WOODBINE NSW,,Woodbine,NSW,,AU,+61 2 4628 2555,,24/7,McDonald's,Q38076
 9500424,mcdonalds_qstore,ROSEMEADOW NSW,,Rosemeadow,NSW,,AU,+61 2 4628 3733,,24/7,McDonald's,Q38076
+GS0004145,mercedes_benz,Peter Warren Automotive Pty Ltd,,Campbelltown,New South Wales,,AU,+61 2 4629 8888,http://www.mbmacarthur.com.au,Mo-Fr 08:30-17:30; Sa 09:00-17:00,Mercedes-Benz,Q36008
 753,myhouse_au,MYHOUSE - Campbelltown,,Campbelltown,NSW,,AU,+61 2 4627 2966,https://myhouse.com.au/stores/myhouse-campbelltown,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:00-17:00,MyHouse,Q28854270
 https://www.nandos.com.au/restaurants/nsw/macarthur-square-shopping-centre,nandos,MACARTHUR SQUARE SHOPPING CENTRE,,Campbelltown,NSW,,AU,+61 1300 626 367,https://www.nandos.com.au/restaurants/nsw/macarthur-square-shopping-centre,,Nando's,Q3472954
+567a2538-d96f-4cec-bfb0-d37a8236513b,nike,Nike Macarthur Square,,Campbelltown,New South Wales,,AU,+61 2 4077 3753,https://www.nike.com/retail/s/nike-macarthur-square,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Nike,Q483915
 NMA30273,nissan_europe,Macarthur Nissan,,CAMPBELLTOWN,NSW,,AU,+61 2 4625 8344,http://www.macarthurnissan.com.au,,Nissan,Q20165
+159,novo_au,Novo Macarthur,,Campbelltown,New South Wales,,AU,,,,NOVO,Q120669012
 62,nutrition_warehouse_au,Campbelltown,,Campbelltown,NSW,,AU,+61 2 4627 2935,https://www.nutritionwarehouse.com.au/pages/campbelltown-vitamins-and-supplements,Mo-We 09:00-17:30; Th 09:00-18:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Nutrition Warehouse,Q117747424
 W229,officeworks_au,Campbelltown Officeworks,,Campbelltown,NSW,,AU,+61 2 4621 6700,https://www.officeworks.com.au/shop/officeworks/storepage/W229/NSW/Campbelltown,Mo-Fr 07:00-21:00; Sa 08:00-18:00; Su 09:00-18:00,Officeworks,Q7079486
 OF2352,oporto_au,Woodbine,,Woodbine,NSW,,AU,+61 2 4628 8070,https://www.oporto.com.au/locations/woodbine,Mo-Th 09:00-22:30; Fr-Sa 09:00-23:00; Su 09:00-22:30,Oporto,Q4412342
@@ -128,8 +145,15 @@ OF2352,oporto_au,Woodbine,,Woodbine,NSW,,AU,+61 2 4628 8070,https://www.oporto.c
 115,price_attack_au,Macarthur Square,,Campbelltown,NSW,,AU,+61 2 4627 4156,,Mo-We 09:00-17:00; Th 09:00-21:00; Fr-Sa 09:00-17:00; Su 10:00-17:00,Price Attack,Q117747512
 https://www.qbd.com.au/locations/macarthur-square/,qbd_books_au,QBD Books - Macarthur Square,,Campbelltown,NSW,,AU,+61 2 4605 9090,https://www.qbd.com.au/locations/macarthur-square/,Mo-We 08:45-17:30; Th 08:45-21:00; Fr-Sa 08:45-17:30; Su 10:00-17:00,QBD Books,Q7270909
 https://www.qbd.com.au/locations/campbelltown-mall/,qbd_books_au,QBD Books - Campbelltown Mall,,Campbelltown,NSW,,AU,+61 2 4628 5525,https://www.qbd.com.au/locations/campbelltown-mall/,Mo-We 08:45-17:30; Th 08:45-21:00; Fr 08:45-17:30; Sa 08:45-16:00; Su 10:00-16:00,QBD Books,Q7270909
+254,ray_white_au_nz,Ray White Macarthur Group,,Campbelltown,New South Wales,,AU,+61 2 4634 5777,http://www.rwmg.com.au/,,Ray White,Q81077729
 2729,red_rooster_au,Red Rooster Woodbine,,Woodbine,NSW,,AU,+61 2 7923 5651,https://redrooster.com.au/locations/woodbine/,Mo-We 10:00-22:00; Th-Sa 10:00-24:00; Su 10:00-22:00,Red Rooster,Q376466
 2715,red_rooster_au,Red Rooster Campbelltown,,Campbelltown,NSW,,AU,+61 2 9121 3976,https://redrooster.com.au/locations/campbelltown/,Mo-Su 09:00-23:00,Red Rooster,Q376466
+JB-108,retail_apparel_group,Johnny Bigg Macarthur,"Macarthur Square, 200 Gilchrist Dr",Campbelltown,New South Wales,,AU,+61 2 9121 3962,https://www.johnnybigg.com.au/au/store/macarthur,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:00-17:00,Johnny Bigg,Q113469024
+TC-124,retail_apparel_group,Tarocash Macarthur,"Shop L03 U058A, Macarthur Square Shopping Centre, 200 Gilchrist Drive",Campbelltown,New South Wales,,AU,+61 2 9121 3960,https://www.tarocash.com.au/au/store/macarthur,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:00-17:00,Tarocash,Q7686519
+YD-621,retail_apparel_group,yd. Macarthur Square,"Shop L03 U102 Macarthur Square, Gilchrist Drive",Macarthur Square,New South Wales,,AU,+61 2 9121 3963,https://www.yd.com.au/au/store/macarthur-square,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,yd.,Q113469019
+RW-108,retail_apparel_group,Rockwear Macarthur SQ,"Macarthur Square, 200 Gilchrist Drive",Campbelltown,New South Wales,,AU,+61 2 9121 3964,https://www.rockwear.com.au/store/macarthur,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:00-17:00,Rockwear,Q113469029
+CN-105,retail_apparel_group,Connor Macarthur Square,"Shop L02/L052B, Macarthur Square S/C, Gilchrist Drive",Campbelltown,New South Wales,,AU,+61 2 9121 3961,https://www.connor.com.au/au/store/macarthur-square,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Connor,Q113468988
+CN-133,retail_apparel_group,Connor Campbelltown,"Shop U18-19 Campbelltown Mall, 271 Queen Street",Campbelltown,New South Wales,,AU,+61 2 9121 3922,https://www.connor.com.au/au/store/campbelltown,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Connor,Q113468988
 2316,seven_eleven_au,St Helens Park,,St Helens Park,NSW,,AU,+61 2 4621 2297,,24/7,7-Eleven,Q259340
 2160,seven_eleven_au,Blair Athol,,Campbelltown,NSW,,AU,+61 2 4627 1154,,24/7,7-Eleven,Q259340
 2073,seven_eleven_au,Campbelltown,,Campbelltown,NSW,,AU,+61 2 4627 0312,,24/7,7-Eleven,Q259340
@@ -139,6 +163,8 @@ Macarthur-Square,shaver_shop,Macarthur Square,,Campbelltown,NSW,,AU,+61 2 4626 5
 2494336,sheike_au,Macarthur Square,,Campbelltown,NSW,,AU,+61 2 4626 4244,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:00-17:00,SHEIKE,Q117747877
 10110743,shell,SHELL COLES EXPRESS CAMPBELLTOWN,,CAMPBELLTOWN,NSW,,AU,+61 2 7909 0908,https://find.shell.com/au/fuel/10110743-shell-coles-express-campbelltown,,Shell,Q110716465
 10110925,shell,SHELL COLES EXPRESS ST HELENS PARK,,ST HELENS PARK,NSW,,AU,+61 2 7909 0904,https://find.shell.com/au/fuel/10110925-shell-coles-express-st-helens-park,,Shell,Q110716465
+8167192,sleep_doctor_au, Sleep Doctor Campbelltown,, Campbelltown, New South Wales,,AU,,https://www.sleepdoctorcampbelltown.com.au,,Sleep Doctor,Q122435030
+3168,snap_fitness,Campbelltown,202 Queen Street,Campbelltown,New South Wales,,AU,+61 400 256 084,https://www.snapfitness.com/au/gyms/campbelltown,24/7,Snap Fitness,Q7547254
 NMSQ,spendless_au,MacArthur Square,,Campbelltown,NSW,,AU,+61 2 4620 7300,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:00-17:00,Spendless,Q120668938
 NCAM,spendless_au,Campbelltown,,Campbelltown,NSW,,AU,+61 2 4628 7014,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Spendless,Q120668938
 12131,sportscraft,David Jones Macarthur Square,,Campbelltown,NSW,,AU,+61 2 4628 9000,https://www.sportscraft.com.au/store-locator/store-details?id=12131,Mo-We 09:30-17:30; Th 09:30-21:00; Fr 09:30-18:00; Sa 09:00-18:00; Su 10:00-17:30,Sportscraft,Q7579966
@@ -149,6 +175,7 @@ U3RvcmU6MzA=,sydney_tools_au,Campbelltown,,Campbelltown,NSW,,AU,+61 2 8199 1130,
 58,t2,T2 - MacArthur Square,,Campbelltown,NSW,,AU,+61 2 4628 6941,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:00-17:00,T2,Q48802134
 TXOV,telstra_au,Macarthur Square,,Campbelltown,NSW,,AU,+61 1800 325 018,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Telstra,Q721162
 3815,terry_white_chemmart_au,TerryWhite Chemmart Campbelltown,,Campbelltown,NSW,,AU,+61 2 4640 8000,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-campbelltown,Mo-Th 08:00-19:00; Fr 20:00-19:00; Sa-Su 09:00-18:00,Terry White Chemmart,Q24089773
+8796389146647,thebodyshop,Macarthur Square,,Ambarvale,New South Wales,,AU,,https://www.thebodyshop.com/en-au/store-details/macarthur-square/5791,,The Body Shop,Q837851
 14,the_cheesecake_shop,Campbelltown,"57 Queen Street, Campbelltown, NSW, 2560",,NSW,,AU,+61 2 4628 0611,https://www.cheesecake.com.au/find-bakery/campbelltown/,Mo-Sa 09:00-20:00; Su 09:00-19:00,The Cheesecake Shop,Q117717103
 TCCAUS0130,the_coffee_club_au,TCC - Mac Square,"Shop C32, Macarthur Square Shopping Centre, Gilchrist Drive, Campbelltown, NSW, Australia, 2560",Campbelltown,NSW,,AU,+61 2 4633 5901,https://coffeeclub.com.au/pages/store-details?country=Australia&name=macarthur-square,Mo-We 07:00-20:00; Th-Sa 07:00-22:00; Su 07:00-20:00,The Coffee Club,Q7726599
 https://www.thegoodguys.com.au/campbelltown,the_good_guys_au,The Good Guys Campbelltown,,Campbelltown,NSW,,AU,+61 2 4629 1200,https://www.thegoodguys.com.au/campbelltown,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,The Good Guys,Q7737217
@@ -169,12 +196,14 @@ https://www.thegoodguys.com.au/campbelltown,the_good_guys_au,The Good Guys Campb
 ,visa,,,CAMPBELLTOWN,NSW,,AU,,,,,
 ,visa,,,AMBARVALE,NSW,,AU,,,,,
 ,visa,,,CAMPBELLTOWN,NSW,,AU,,,,,
+,visa,,,CAMPBELLTOWN,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,CAMPBELLTOWN,NSW,,AU,,,,,
 ,visa,,,CAMPBELLTOWN,NSW,,AU,,,,,
 ,visa,,,AIRDS,NSW,,AU,,,,,
 ,visa,,,CAMPBELLTOWN,NSW,,AU,,,,,
 ,visa,,,CAMPBELLTOWN,NSW,,AU,,,,,
 ,visa,,,CAMPBELLTOWN,NSW,,AU,,,,,
+,visa,,,CAMPBELLTOWN,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,CAMPBELLTOWN,NSW,,AU,,,,,
 ,visa,,,CAMPBELLTOWN,NSW,,AU,,,,,
 ,visa,,,CAMPBELLTOWN,NSW,,AU,,,,,
@@ -189,6 +218,7 @@ https://www.thegoodguys.com.au/campbelltown,the_good_guys_au,The Good Guys Campb
 ,visa,,,CAMPBELLTOWN,NSW,,AU,,,,,
 ,visa,,,CAMPBELLTOWN,NSW,,AU,,,,,
 ,visa,,,RUSE,NSW,,AU,,,,,
+,visa,,,RUSE,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,CAMPBELLTOWN,NSW,,AU,,,,,
 ,visa,,,WOODBINE,NSW,,AU,,,,,
 ,visa,,,LEUMEAH,NSW,,AU,,,,,

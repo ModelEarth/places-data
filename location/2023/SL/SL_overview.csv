@@ -57,46 +57,36 @@ UNKNOWN,moneygram,KAMAKWIE,1
 UNKNOWN,moneygram,TONGO,1
 UNKNOWN,totalenergies,FREETOWN,1
 UNKNOWN,visa,FREETOWN,3
-WESTERNAREA,western_union,Freetown,436
-NORTHERNPROVINCE,western_union,Makeni,31
-EAST,western_union,Freetown,1
-WEST,western_union,Freetown,2
-EASTERNPROVINCE,western_union,Kono,12
-NORTHWESTPROVINCE,western_union,Lungi,3
-NORTHERNPROVINCE,western_union,Lungi,4
-WESTERNAREA,western_union,Freetwon,1
-SOUTHERNPROVINCE,western_union,Moyamba,5
-SOUTHERNPROVINCE,western_union,Waterloo,2
-WESTERNAREA,western_union,Waterloo,4
-WESTERNAREA,western_union,Imat Freetown,1
-EASTERNAREA,western_union,Freetown,1
-NORTHWESTPROVINCE,western_union,Freetown,3
+W,western_union,Freetown,444
+N,western_union,Makeni,38
+E,western_union,Freetown,4
+E,western_union,Kono,12
+N,western_union,Lungi,7
+W,western_union,Freetwon,1
+S,western_union,Moyamba,5
+S,western_union,Waterloo,2
+W,western_union,Waterloo,4
+W,western_union,Imat Freetown,1
+N,western_union,Freetown,5
 UNKNOWN,western_union,Freetown,2
-WESTERNAREA,western_union,Western Rural,3
-NORTHERNPROVINCE,western_union,Mile 91,1
-EASTERNPROVINCE,western_union,Kenema,40
-EASTERNPROVINCE,western_union,Bo,2
-EASTERNPROVINCE,western_union,Freetown,1
-WESTERNAREA,western_union,Hastings,1
-WESTERNAREARURAL,western_union,Freetown,1
-SOUTHERNPROVINCE,western_union,Bo,59
-SOUTHERNPROVINCE,western_union,Bo Town,3
-SOUTHERNPROVINCE,western_union,Freetown,2
-SOUTHERNPROVINCE,western_union,Njala,2
-SOUTHERNAREA,western_union,Bo Town,1
-SOUTHERNPROVINCE,western_union,Pujehun,2
-EASTERNPROVINCE,western_union,Koindu,2
-NORTHERNPROVINCE,western_union,Kambia,1
-NORTHERNPROVINCE,western_union,Lunsar,2
-NORTHWESTPROVINCE,western_union,Makeni,6
-NORTHWESTPROVINCE,western_union,Port Loko,1
-EASTERNPROVINCE,western_union,Kailahun,1
-EASTERNPROVINCE,western_union,Koidu,2
-NORTHERNPROVINCE,western_union,Kono,2
-NORTHERNPROVINCE,western_union,Freetown,2
-NORTHERNPROVINCE,western_union,Magburaka,1
-NORTHERNPROVINCES,western_union,Makeni,1
+W,western_union,Western Rural,3
+N,western_union,Mile 91,1
+E,western_union,Kenema,40
+E,western_union,Bo,2
+W,western_union,Hastings,1
+S,western_union,Bo,59
+S,western_union,Bo Town,3
+S,western_union,Freetown,2
+S,western_union,Njala,2
+W,western_union,Bo Town,1
+S,western_union,Pujehun,2
+E,western_union,Koindu,2
+N,western_union,Kambia,1
+N,western_union,Lunsar,2
+N,western_union,Port Loko,1
+E,western_union,Kailahun,1
+E,western_union,Koidu,2
+N,western_union,Kono,2
+N,western_union,Magburaka,1
 KONO,western_union,Koidu City,1
-NORTHERNPROVINCE,western_union,Kabala,7
-EASTERN,western_union,Freetown,2
-WESTERN,western_union,Freetown,4
+N,western_union,Kabala,7

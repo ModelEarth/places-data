@@ -1,5 +1,13 @@
 City,Place Name,Zipcode,Name
 Siena,arcaplanet_it,,unknown,Arcaplanet
+Novara,avis,,unknown,Avis Italy Novara
+Assago Milanofiori,avis,,unknown,Avis Italy Assago Milanofiori
+Desenzano,avis,,unknown,Avis Italy Desenzano
+Sala Condilina,avis,,unknown,Avis Italy Sala Condilina
+"Siracusa, Sicily",avis,,unknown,"Avis Italy Siracusa, Sicily"
+Siena,avis,,unknown,Avis Italy Siena
+Ivrea,avis,,unknown,Avis Italy Ivrea
+Bari,avis,,unknown,Avis Italy Bari
 SIENA,bmw_group,,unknown,MOTOFABBRIS SIENA S.N.C. DI BALDI E
 Poggibonsi,brico_io_it,,unknown,POGGIBONSI
 Siena,brico_io_it,,unknown,SIENA
@@ -15,6 +23,8 @@ unknown,conad_it,VIA GOFFREDO MAMELI 60 62 53100 SIENA,unknown,Conad City
 unknown,conad_it,VIA DELLE PROVINCE 2 53100 SIENA,unknown,Conad
 unknown,conad_it,Via Masson ang. Via Livini SNC 53034 COLLE DI VAL D'ELSA,unknown,Conad Superstore
 unknown,conad_it,Via Masson SNC 53034 COLLE DI VAL D'ELSA,unknown,unknown
+Siena,dan_john,,unknown,Dan John Siena
+Messina,deichmann,,unknown,"DEICHMANN negozio Messina S.S. 114 Km 4,800, Fraz. Pistunina"
 Siena,gamestop_it,,unknown,SIENA
 Sinalunga,gamestop_it,,unknown,SINALUNGA
 Chiusi,giunti_al_punto_it,Loc. Querce Al Pino 18 c/o Centro Commerciale Etrusco 53043 Chiusi SI,unknown,Libreria Giunti al Punto Chiusi
@@ -45,6 +55,18 @@ Siena,shell,,unknown,Siena
 Colle Val d'Elsa,shell,,unknown,Colle Val d'Elsa
 unknown,skoda,,unknown,EUROMOTORI S.P.A.
 Sinalunga,tigota_it,,unknown,Tigotà
+Siena,tigota_it,,unknown,Tigotà
+Spinea,tigota_it,,unknown,Tigotà
+Badia Polesine,tigota_it,,unknown,Tigotà
+Casale Sul Sile,tigota_it,,unknown,Tigotà
+Messina,tigota_it,,unknown,Tigotà
+Romagnano Sesia,tigota_it,,unknown,Tigotà
+Soresina,tigota_it,,unknown,Tigotà
+Senago,tigota_it,,unknown,Tigotà
+Esine,tigota_it,,unknown,Tigotà
+Desenzano del Garda,tigota_it,,unknown,Tigotà
+Villanova,tigota_it,,unknown,Tigotà
+Soliera,tigota_it,,unknown,Tigotà
 POGGIBONSI,visa,,unknown,unknown
 MONTEPULCIANO,visa,,unknown,unknown
 ABBADIA SAN SALVATORE,visa,,unknown,unknown
@@ -84,3 +106,35 @@ STAGGIA,visa,,unknown,unknown
 SAN GIMIGNANO,visa,,unknown,unknown
 CASTELLINA IN CHIANTI,visa,,unknown,unknown
 GAIOLE IN CHIANTI,visa,,unknown,unknown
+Montepulciano,western_union,,unknown,SEGNALI DI FUMO TABACCHI RIV 9
+Sarteano,western_union,,unknown,NON SOLO FUMO DI BIANCUCCI MARCO
+Chianciano Terme,western_union,,unknown,BATTISTINI LAURA
+Sinalunga,western_union,,unknown,DI TUTTI I COLORI SNC DI GIULIA BARTOLI
+Torrita Di Siena,western_union,,unknown,REGGIA DEI SERVIZI DI MARCO MAZZETTI
+Chiusi,western_union,,unknown,PIETRINI CLAUDIA
+Tortorici,western_union,,unknown,BEVACQUA SALVATORE
+Piraino,western_union,,unknown,CAFARELLA GIOVANNI
+Brolo,western_union,,unknown,GAMMERI EUGENIO MARIA ANTONINO
+Lipari,western_union,,unknown,TURCARELLI IVAN
+Naso,western_union,,unknown,TRIPICIANO CALOGERO
+Capo D Orlando,western_union,,unknown,BONTEMPO MARIA ANTONIETTA
+Capo D  Orlando,western_union,,unknown,TABACCHERIA VALENTI DI CARRELLO FABRIZIO
+Sant Agata Di Militello,western_union,,unknown,RICCA BENEDETTO
+Acquedolci,western_union,,unknown,MAGGIORE VINCENZO
+Santo Stefano Di Camastra,western_union,,unknown,LO IACONO TERESA
+Meri,western_union,,unknown,LENZO GIUSEPPE
+Milazzo,western_union,,unknown,ALESSIO CLAUDIO
+San Filippo Del Mela,western_union,,unknown,TABACCHI EDICOLA LA COCCINELLA DI SCARCE
+Messina,western_union,,unknown,COMPUTER CENTER DI MARESSA FABIO
+Torregrotta,western_union,,unknown,EDICOLA AL SEMAFORO DI POLLINO LUCIA
+Venetico,western_union,,unknown,LISA ROCCO
+Villafranca Tirrena,western_union,,unknown,ANASTASI GIACOMO
+Barcellona Pozzo Di Gotto,western_union,,unknown,CHORAZY LIDIA
+Oliveri,western_union,,unknown,FLYERSOFTWARE DI FABBRINI RICC
+Terme Vigliatore,western_union,,unknown,SMOKING PLANET DI MAIMONE MANUEL
+Patti,western_union,,unknown,GIUTTARI PAOLO FRANCESCO
+Mazzarra Sant Andrea,western_union,,unknown,LA SPADA VINCENZA
+Roccalumera,western_union,,unknown,RIV 7 DI ROBERTO BERCOLLI
+Santa Teresa Di Riva,western_union,,unknown,ZAGARELLA NATALE
+Taormina,western_union,,unknown,PATERNITI BARBINO ROSALINDA
+Graniti,western_union,,unknown,BAR TABACCHI DI BRUNETTO PAOLO

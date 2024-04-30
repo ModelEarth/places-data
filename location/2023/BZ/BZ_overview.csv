@@ -53,24 +53,24 @@ UNKNOWN,visa,SAN IGNACIO,5
 BZ,visa,BENQUE VIEJO TOWN,1
 BZ,visa,SAN IGNACIO,2
 UNKNOWN,visa,BENQUE VIEJO,1
-COROZAL,western_union,Corozal,2
-COROZAL,western_union,Belize,2
-COROZAL,western_union,Corozal Town,4
-BELIZE,western_union,San Pedro,1
-BELIZE,western_union,San Pedro Town,3
-BELIZE,western_union,Belize,9
-BELIZE,western_union,Belize City,23
-ORANGEWALK,western_union,Orange Walk Town,4
-STANNCREEK,western_union,Dangriga,3
-CAYO,western_union,Belmopan,4
-CAYO,western_union,Belmopan City,1
-STANNCREEK,western_union,Santa Cruz Village,1
-STANNCREEK,western_union,Stann Creek,2
-STANNCREEK,western_union,Placencia,2
-STANNCREEK,western_union,Mango Creek,1
-TOLEDO,western_union,Punta Gorda,5
-TOLEDO,western_union,Bella Vista,1
-CAYO,western_union,Santa Elena,1
-CAYO,western_union,San Ignacio Town,1
-CAYO,western_union,Cayo,1
-CAYO,western_union,Benque Viejo Del Carmen,1
+CZL,western_union,Corozal,2
+CZL,western_union,Belize,2
+CZL,western_union,Corozal Town,4
+BZ,western_union,San Pedro,1
+BZ,western_union,San Pedro Town,3
+BZ,western_union,Belize,9
+BZ,western_union,Belize City,23
+OW,western_union,Orange Walk Town,4
+SC,western_union,Dangriga,3
+CY,western_union,Belmopan,4
+CY,western_union,Belmopan City,1
+SC,western_union,Santa Cruz Village,1
+SC,western_union,Stann Creek,2
+SC,western_union,Placencia,2
+SC,western_union,Mango Creek,1
+TOL,western_union,Punta Gorda,5
+TOL,western_union,Bella Vista,1
+CY,western_union,Santa Elena,1
+CY,western_union,San Ignacio Town,1
+CY,western_union,Cayo,1
+CY,western_union,Benque Viejo Del Carmen,1

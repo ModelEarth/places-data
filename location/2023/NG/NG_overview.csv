@@ -1,10 +1,10 @@
 State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,4
-NIGERIA,avis,Nigeria,1
-OWERRI,avis,Owerri,1
-BEHINDIMOHOURSEOFASSEMBLY,avis,Owerri,1
+NI,avis,Nigeria,1
+FC,avis,Owerri,1
+IM,avis,Owerri,1
 GRAPHASE2,avis,Port Harcourt,1
-PARKLANEROADGRAAPAPA,avis,Lagos,1
+KN,avis,Lagos,1
 LOCALAIRPORT,avis,Benin,1
 UNKNOWN,bmw_group,Abuja,1
 UNKNOWN,bmw_group,Uyo,2
@@ -20,7 +20,7 @@ UNKNOWN,bmw_group,Ibadan,1
 UNKNOWN,dodo_pizza,Lagos,11
 UNKNOWN,dodo_pizza,Abuja,3
 UNKNOWN,ford,Lagos,7
-LAGOS,google_offices,unknown,1
+LA,google_offices,unknown,1
 UNKNOWN,hardrock,Lagos,1
 UNKNOWN,hilton,unknown,1
 02,hugo_boss,Abuja,1
@@ -31,18 +31,18 @@ UNKNOWN,marriott,Ikot Ekpene,1
 UNKNOWN,marriott,Lagos,5
 UNKNOWN,marriott,Benin City,1
 UNKNOWN,marriott,New Owerri,1
-LAGOS,mercedes_benz,Lagos,1
+LA,mercedes_benz,Lagos,1
 UNKNOWN,mercedes_benz,Kaduna,1
 UNKNOWN,mercedes_benz,"Ikeja, Lagos",1
 UNKNOWN,mercedes_benz,Maitma/Abuja,1
 UNKNOWN,mercedes_benz,Enugu,1
 UNKNOWN,mercedes_benz,Abuja,1
-FEDERALCAPITALTERRITORY,mercedes_benz,Abuja,1
+FC,mercedes_benz,Abuja,1
 UNKNOWN,mercedes_benz,"Lekkis, Lagos",1
-LAGOS,mercedes_benz,"Ikate-Lekki, Lagos",1
+LA,mercedes_benz,"Ikate-Lekki, Lagos",1
 UNKNOWN,mercedes_benz,Lagos,1
 UNKNOWN,mercedes_benz,Lekki,1
-LAGOS,meta,unknown,1
+LA,meta,unknown,1
 UNKNOWN,moneygram,OGUN,42
 UNKNOWN,moneygram,IBADAN,114
 UNKNOWN,moneygram,LAGOS,1064
@@ -901,354 +901,354 @@ UNKNOWN,visa,DAMATURU,2
 UNKNOWN,visa,MUBI,2
 UNKNOWN,visa,YOBE,2
 UNKNOWN,visa,MAIDUGURI,16
-RIVERSSTATE,western_union,Port Harcourt City,2
-NIGER,western_union,Kontagora,2
-KEBBI,western_union,Yauri,2
-KEBBI,western_union,Zuru,3
-NIGER,western_union,Minna,10
-NIGER,western_union,Niger,4
+RI,western_union,Port Harcourt City,2
+NI,western_union,Kontagora,2
+KE,western_union,Yauri,2
+KE,western_union,Zuru,3
+NI,western_union,Minna,10
+NI,western_union,Niger,4
 FCT,western_union,Abuja,311
-KWARA,western_union,Ilorin,37
-KANO,western_union,Kano,96
-EKITI,western_union,Aramoko,2
-DELTA,western_union,Patani,2
-EKITI,western_union,Ikere,4
-DELTA,western_union,Abraka,1
-KATSINA,western_union,Daura,2
-KATSINA,western_union,Katsina,14
-OSUN,western_union,Osogbo,12
+KW,western_union,Ilorin,37
+KN,western_union,Kano,96
+EK,western_union,Aramoko,2
+DE,western_union,Patani,2
+EK,western_union,Ikere,4
+DE,western_union,Abraka,1
+KT,western_union,Daura,2
+KT,western_union,Katsina,14
+OS,western_union,Osogbo,12
 OYO,western_union,Ogbomosho,4
-OSUN,western_union,Iragbiji,2
+OS,western_union,Iragbiji,2
 OYO,western_union,Ogbomoso,2
-OSUN,western_union,Ipetu,1
+OS,western_union,Ipetu,1
 EDO,western_union,Benin,23
-OSUN,western_union,Ilesa,3
-OSUN,western_union,Oshogbo,10
-BAYELSA,western_union,Amassoma,2
+OS,western_union,Ilesa,3
+OS,western_union,Oshogbo,10
+BY,western_union,Amassoma,2
 EDO,western_union,Benin City,61
 EDO,western_union,Oredo,8
-ONDO,western_union,Akure,20
-ONDO,western_union,Ilara,2
-OGUN,western_union,Akure,2
-OSUN,western_union,Osun,6
-DELTA,western_union,Ughelli,6
-DELTA,western_union,Uvwie,6
-DELTA,western_union,Warri,49
-ONDO,western_union,Idanre,4
-DELTA,western_union,Sapele,6
-OSUN,western_union,Ede,4
+ON,western_union,Akure,20
+ON,western_union,Ilara,2
+OG,western_union,Akure,2
+OS,western_union,Osun,6
+DE,western_union,Ughelli,6
+DE,western_union,Uvwie,6
+DE,western_union,Warri,49
+ON,western_union,Idanre,4
+DE,western_union,Sapele,6
+OS,western_union,Ede,4
 OYO,western_union,Oyo,6
 EDO,western_union,Warri,2
-ONDO,western_union,Ile Oluji,2
-OSUN,western_union,Modakeke,2
-OSUN,western_union,Ile Ife,7
-OSUN,western_union,Ife,2
-ONDO,western_union,Ondo,12
-RIVERS,western_union,Port Hacourt,2
+ON,western_union,Ile Oluji,2
+OS,western_union,Modakeke,2
+OS,western_union,Ile Ife,7
+OS,western_union,Ife,2
+ON,western_union,Ondo,12
+RI,western_union,Port Hacourt,2
 OYO,western_union,Iwo,2
 EDO,western_union,Egor,2
-ONDO,western_union,Ore,4
+ON,western_union,Ore,4
 OYO,western_union,Ibadan,106
 OYO,western_union,Monatan,2
 OYO,western_union,Lanlate,2
 OYO,western_union,Oyo Town,2
-DELTA,western_union,Delta,2
+DE,western_union,Delta,2
 OYO,western_union,Igboora,2
-ONDO,western_union,Ilutitun,2
-OGUN,western_union,Abeokuta,38
-OGUN,western_union,Ogun,16
-OGUN,western_union,Ago Iwoye,2
-OGUN,western_union,Ilishan,4
-OGUN,western_union,Ilishan Remo,2
-OGUN,western_union,Iperu,2
-OGUN,western_union,Ijebu Ode,12
-OGUN,western_union,Sagamu,1
-OGUN,western_union,Owode,1
-LAGOS,western_union,Lagos,1118
-LAGOS,western_union,Lekki,24
-OGUN,western_union,Ijebu,4
-OGUN,western_union,Ifo,7
-OGUN,western_union,Shagamu,2
-OGUN,western_union,Mowe,4
-LAGOS,western_union,Epe,4
-LAGOS,western_union,Ibeju Lekki,1
-OGUN,western_union,Ibafo,3
-LAGOS,western_union,Agbowa,2
-OGUN,western_union,Pakuro,2
-LAGOS,western_union,Ojodu,2
-LAGOS,western_union,Abule-egba,2
-LAGOS,western_union,Ikorodu,9
-OGUN,western_union,Yewa,2
-LAGOS,western_union,Ifako,4
-OGUN,western_union,Ota,8
-OGUN,western_union,Sango Ota,2
-OGUN,western_union,Iju,2
-OGUN,western_union,Sango Otta,2
-OGUN,western_union,Idi Iroko,2
-LAGOS,western_union,Agege,4
+ON,western_union,Ilutitun,2
+OG,western_union,Abeokuta,38
+OG,western_union,Ogun,16
+OG,western_union,Ago Iwoye,2
+OG,western_union,Ilishan,4
+OG,western_union,Ilishan Remo,2
+OG,western_union,Iperu,2
+OG,western_union,Ijebu Ode,12
+OG,western_union,Sagamu,1
+OG,western_union,Owode,1
+LA,western_union,Lagos,1118
+LA,western_union,Lekki,24
+OG,western_union,Ijebu,4
+OG,western_union,Ifo,7
+OG,western_union,Shagamu,2
+OG,western_union,Mowe,4
+LA,western_union,Epe,4
+LA,western_union,Ibeju Lekki,1
+OG,western_union,Ibafo,3
+LA,western_union,Agbowa,2
+OG,western_union,Pakuro,2
+LA,western_union,Ojodu,2
+LA,western_union,Abule-egba,2
+LA,western_union,Ikorodu,9
+OG,western_union,Yewa,2
+LA,western_union,Ifako,4
+OG,western_union,Ota,8
+OG,western_union,Sango Ota,2
+OG,western_union,Iju,2
+OG,western_union,Sango Otta,2
+OG,western_union,Idi Iroko,2
+LA,western_union,Agege,4
 OYO,western_union,Lagos,2
-OGUN,western_union,Alimosho,2
-LAGOS,western_union,Ikeja,40
-NIGER,western_union,Lagos,2
-LAGOS,western_union,Alausa,1
-LAGOS,western_union,Magodo,2
-LAGOS,western_union,Iyana Ipaja,1
-LAGOS,western_union,Ketu,5
-LAGOS,western_union,Sangotedo,2
-LAGOS,western_union,Ikotun,4
-LAGOS,western_union,Opebi,4
-LAGOS,western_union,Alimosho,4
-LAGOS,western_union,Ojota,2
-LAGOS,western_union,Allen Olowu,1
-LAGOS,western_union,Maryland,2
-LAGOS,western_union,Maryland Estate,2
-LAGOS,western_union,Oregun,2
-LAGOS,western_union,Eti Osa,11
-LAGOS,western_union,Idimu,2
-LAGOS,western_union,Ilupeju,6
-LAGOS,western_union,Gbagada,3
-LAGOS,western_union,Dopemu Egbeda,1
-LAGOS,western_union,Obanikoro,2
-LAGOS,western_union,Shomolu,6
-LAGOS,western_union,Isolo,6
-LAGOS,western_union,Ajao,2
-LAGOS,western_union,Somulu,2
-LAGOS,western_union,Yaba,14
-LAGOS,western_union,Mushin,4
-LAGOS,western_union,Matori,2
-LAGOS,western_union,Ikota,6
-LAGOS,western_union,Igando,2
-LAGOS,western_union,Somolu,2
-LAGOS,western_union,Ajah Lagos,2
-LAGOS,western_union,Idi-oro,2
-LAGOS,western_union,Idi Araba,2
-LAGOS,western_union,Surulere,6
-LAGOS,western_union,Okota,2
-LAGOS,western_union,Orile,3
-LAGOS,western_union,Surelere,2
-LAGOS,western_union,Ikoyi,5
-LAGOS,western_union,Aguda,1
-LAGOS,western_union,Ebute Metta,1
-LAGOS,western_union,Ojo,6
-LAGOS,western_union,Iddo,2
-LAGOS,western_union,Moloney,2
-LAGOS,western_union,Idumota,2
-LAGOS,western_union,Lagos Island,3
-OGUN,western_union,Agbara,2
-LAGOS,western_union,Victoria Island,27
-LAGOS,western_union,Pbl House Branch,1
-LAGOS,western_union,Vi,2
-LAGOS,western_union,Festac Town,2
-LAGOS,western_union,Apapa,10
-LAGOS,western_union,Awuwo,2
-LAGOS,western_union,Victorial Island,2
-LAGOS,western_union,Maza Maza,2
-LAGOS,western_union,Amuwo,4
-LAGOS,western_union,Satelite,2
-LAGOS,western_union,Amuwo Odofin,2
+OG,western_union,Alimosho,2
+LA,western_union,Ikeja,40
+NI,western_union,Lagos,2
+LA,western_union,Alausa,1
+LA,western_union,Magodo,2
+LA,western_union,Iyana Ipaja,1
+LA,western_union,Ketu,5
+LA,western_union,Sangotedo,2
+LA,western_union,Ikotun,4
+LA,western_union,Opebi,4
+LA,western_union,Alimosho,4
+LA,western_union,Ojota,2
+LA,western_union,Allen Olowu,1
+LA,western_union,Maryland,2
+LA,western_union,Maryland Estate,2
+LA,western_union,Oregun,2
+LA,western_union,Eti Osa,11
+LA,western_union,Idimu,2
+LA,western_union,Ilupeju,6
+LA,western_union,Gbagada,3
+LA,western_union,Dopemu Egbeda,1
+LA,western_union,Obanikoro,2
+LA,western_union,Shomolu,6
+LA,western_union,Isolo,6
+LA,western_union,Ajao,2
+LA,western_union,Somulu,2
+LA,western_union,Yaba,14
+LA,western_union,Mushin,4
+LA,western_union,Matori,2
+LA,western_union,Ikota,6
+LA,western_union,Igando,2
+LA,western_union,Somolu,2
+LA,western_union,Ajah Lagos,2
+LA,western_union,Idi-oro,2
+LA,western_union,Idi Araba,2
+LA,western_union,Surulere,6
+LA,western_union,Okota,2
+LA,western_union,Orile,3
+LA,western_union,Surelere,2
+LA,western_union,Ikoyi,5
+LA,western_union,Aguda,1
+LA,western_union,Ebute Metta,1
+LA,western_union,Ojo,6
+LA,western_union,Iddo,2
+LA,western_union,Moloney,2
+LA,western_union,Idumota,2
+LA,western_union,Lagos Island,3
+OG,western_union,Agbara,2
+LA,western_union,Victoria Island,27
+LA,western_union,Pbl House Branch,1
+LA,western_union,Vi,2
+LA,western_union,Festac Town,2
+LA,western_union,Apapa,10
+LA,western_union,Awuwo,2
+LA,western_union,Victorial Island,2
+LA,western_union,Maza Maza,2
+LA,western_union,Amuwo,4
+LA,western_union,Satelite,2
+LA,western_union,Amuwo Odofin,2
 IMO,western_union,Owerri,65
-LAGOS,western_union,Badagry,4
-LAGOS,western_union,Marina,1
-KOGI,western_union,Okene,8
-ONDO,western_union,Ikare,4
-PLATEAU,western_union,Bassa,2
-KOGI,western_union,Lokoja,18
+LA,western_union,Badagry,4
+LA,western_union,Marina,1
+KO,western_union,Okene,8
+ON,western_union,Ikare,4
+PL,western_union,Bassa,2
+KO,western_union,Lokoja,18
 OYO,western_union,Saki,2
-EKITI,western_union,Ado Ekiti,17
-NASARAWA,western_union,Akwanga,2
-KOGI,western_union,Ajaokuta,2
-SOKOTO,western_union,Sokoto,16
+EK,western_union,Ado Ekiti,17
+NA,western_union,Akwanga,2
+KO,western_union,Ajaokuta,2
+SO,western_union,Sokoto,16
 OYO,western_union,Igboho,2
-KWARA,western_union,Offa,2
-ZAMFARA,western_union,Shinkafi,1
-KOGI,western_union,Obajana,2
-NASARAWA,western_union,Mararaba,8
-NASARAWA,western_union,Mararaba Karu Lga,2
+KW,western_union,Offa,2
+ZA,western_union,Shinkafi,1
+KO,western_union,Obajana,2
+NA,western_union,Mararaba,8
+NA,western_union,Mararaba Karu Lga,2
 FCT,western_union,Garki,2
-NASARAWA,western_union,Lafia,2
+NA,western_union,Lafia,2
 OYO,western_union,Igbeti,2
-KEBBI,western_union,Birnin Kebbi,4
-NASARAWA,western_union,Keffi,9
-EKITI,western_union,Omuo,2
-EKITI,western_union,Oye-ekiti,2
-EKITI,western_union,Ikole,4
-KATSINA,western_union,Dutsinma,2
-KADUNA,western_union,Kafanchan,2
-KOGI,western_union,Kabba,2
-NASARAWA,western_union,Karu,2
-NASARAWA,western_union,Masaka,2
-ADAMAWA,western_union,Yola,20
+KE,western_union,Birnin Kebbi,4
+NA,western_union,Keffi,9
+EK,western_union,Omuo,2
+EK,western_union,Oye-ekiti,2
+EK,western_union,Ikole,4
+KT,western_union,Dutsinma,2
+KD,western_union,Kafanchan,2
+KO,western_union,Kabba,2
+NA,western_union,Karu,2
+NA,western_union,Masaka,2
+AD,western_union,Yola,20
 FCT,western_union,Garki Ii,2
-RIVERS,western_union,Bonny Island,1
-KEBBI,western_union,Argungu,2
-TARABA,western_union,Potiskum,1
+RI,western_union,Bonny Island,1
+KE,western_union,Argungu,2
+TA,western_union,Potiskum,1
 FCT,western_union,Lagos,2
-ANAMBRA,western_union,Awka,33
-BORNO,western_union,Maiduguri,15
-ANAMBRA,western_union,Anambra,5
+AN,western_union,Awka,33
+BO,western_union,Maiduguri,15
+AN,western_union,Anambra,5
 FCT,western_union,Maitama,4
-ABUJA,western_union,Abuja,1
+FC,western_union,Abuja,1
 FCT,western_union,Lugbe,2
 FCT,western_union,Utako,2
-ADAMAWA,western_union,Mubi,4
+AD,western_union,Mubi,4
 FCT,western_union,Kuje,2
 FCT,western_union,Wuse,2
 FCT,western_union,Gwarimpa,4
 FCT,western_union,Wuse 2,2
-ZAMFARA,western_union,Mafara,2
-KADUNA,western_union,Zaria,20
-KADUNA,western_union,Kaduna,70
-NIGER,western_union,Lapai,2
-ZAMFARA,western_union,Gusau,7
-KADUNA,western_union,Igabi,2
-KATSINA,western_union,Funtua,2
-NIGER,western_union,Suleja,4
+ZA,western_union,Mafara,2
+KD,western_union,Zaria,20
+KD,western_union,Kaduna,70
+NI,western_union,Lapai,2
+ZA,western_union,Gusau,7
+KD,western_union,Igabi,2
+KT,western_union,Funtua,2
+NI,western_union,Suleja,4
 EDO,western_union,Edo,2
-KADUNA,western_union,Mogadishu,2
-KADUNA,western_union,Kaduna South,2
-KEBBI,western_union,Kebbi-aliero,1
+KD,western_union,Mogadishu,2
+KD,western_union,Kaduna South,2
+KE,western_union,Kebbi-aliero,1
 FCT,western_union,Gwagwalada,6
-KEBBI,western_union,Maiyama,1
-KADUNA,western_union,Samaru,4
-ANAMBRA,western_union,Kaduna,2
+KE,western_union,Maiyama,1
+KD,western_union,Samaru,4
+AN,western_union,Kaduna,2
 EDO,western_union,Uromi,2
-KADUNA,western_union,Sabon Tasha,2
-KEBBI,western_union,Koko,2
-NIGER,western_union,Bida,4
-ZAMFARA,western_union,Gummi,1
-CROSSRIVER,western_union,Calabar,47
-GOMBE,western_union,Gombe,11
-GOMBE,western_union,Kaltungo,1
-TARABA,western_union,Gembu,2
-KANO,western_union,Sabon Gari,2
-TARABA,western_union,Wukari,2
-KANO,western_union,Hotoro,2
-KANO,western_union,Kofar Ruwa,1
-PLATEAU,western_union,Plateau,6
-PLATEAU,western_union,Jos,38
-YOBE,western_union,Nguru,2
-PLATEAU,western_union,Laranto Jos,2
-NASARAWA,western_union,Nasarawa,2
-PLATEAU,western_union,Shendam,2
-YOBE,western_union,Gashua,1
-JIGAWA,western_union,Hadejia,4
-BORNO,western_union,Maiduguro,2
-ADAMAWA,western_union,Adamawa,2
-JIGAWA,western_union,Dutse,2
-TARABA,western_union,Jalingo,8
-TARABA,western_union,Taraba,2
-ADAMAWA,western_union,Yola South,2
-BAUCHI,western_union,Ningi,2
-BAUCHI,western_union,Bauchi,11
-YOBE,western_union,Damaturu,8
-ADAMAWA,western_union,Gombi,1
-BAUCHI,western_union,Jama Are,1
-YOBE,western_union,Potiskum,2
-ADAMAWA,western_union,Numam,2
-BAUCHI,western_union,Darazo,2
+KD,western_union,Sabon Tasha,2
+KE,western_union,Koko,2
+NI,western_union,Bida,4
+ZA,western_union,Gummi,1
+CR,western_union,Calabar,47
+GO,western_union,Gombe,11
+GO,western_union,Kaltungo,1
+TA,western_union,Gembu,2
+KN,western_union,Sabon Gari,2
+TA,western_union,Wukari,2
+KN,western_union,Hotoro,2
+KN,western_union,Kofar Ruwa,1
+PL,western_union,Plateau,6
+PL,western_union,Jos,38
+YO,western_union,Nguru,2
+PL,western_union,Laranto Jos,2
+NA,western_union,Nasarawa,2
+PL,western_union,Shendam,2
+YO,western_union,Gashua,1
+JI,western_union,Hadejia,4
+BO,western_union,Maiduguro,2
+AD,western_union,Adamawa,2
+JI,western_union,Dutse,2
+TA,western_union,Jalingo,8
+TA,western_union,Taraba,2
+AD,western_union,Yola South,2
+BA,western_union,Ningi,2
+BA,western_union,Bauchi,11
+YO,western_union,Damaturu,8
+AD,western_union,Gombi,1
+BA,western_union,Jama Are,1
+YO,western_union,Potiskum,2
+AD,western_union,Numam,2
+BA,western_union,Darazo,2
 EDO,western_union,Auchi,2
 EDO,western_union,Etsako,6
 EDO,western_union,Agenebode,2
-DELTA,western_union,Agbor,8
-OGUN,western_union,Idanre,2
+DE,western_union,Agbor,8
+OG,western_union,Idanre,2
 EDO,western_union,Ekpoma,4
 EDO,western_union,Esan,2
-BENUE,western_union,Makurdi,8
-BENUE,western_union,Markurdi,6
-BAYELSA,western_union,Yenegoa,6
-BAYELSA,western_union,Otuoke,2
-BAYELSA,western_union,Yenagoa,12
-DELTA,western_union,Asaba,11
-BENUE,western_union,Katsina-ala,1
-BENUE,western_union,Gboko,8
-BAYELSA,western_union,Yenaoga,2
-DELTA,western_union,Ozoro,2
-DELTA,western_union,Oshimili,24
-ANAMBRA,western_union,Onitsha,69
-ANAMBRA,western_union,Nsugbe,2
-BENUE,western_union,Otukpo,2
-BENUE,western_union,Oturkpo,2
-ANAMBRA,western_union,Otuocha,2
-DELTA,western_union,Kwale,2
-ENUGU,western_union,Nsukka,20
-ANAMBRA,western_union,Igbariam,2
-ANAMBRA,western_union,Idemili,1
-ANAMBRA,western_union,Nkpor,4
-ANAMBRA,western_union,P. Oyi L.g.a.,2
-ANAMBRA,western_union,Oba,2
-RIVERS,western_union,Port Harcourt,228
-RIVERS,western_union,Ahoada Town,2
-ANAMBRA,western_union,Nnewi,20
-ANAMBRA,western_union,Ihiala,2
-ANAMBRA,western_union,Akwa,2
-RIVERS,western_union,Eleme,3
-ENUGU,western_union,Oji River,2
-ENUGU,western_union,Udi,4
-ENUGU,western_union,Ngwo,2
-RIVERS,western_union,Rivers,5
+BE,western_union,Makurdi,8
+BE,western_union,Markurdi,6
+BY,western_union,Yenegoa,6
+BY,western_union,Otuoke,2
+BY,western_union,Yenagoa,12
+DE,western_union,Asaba,11
+BE,western_union,Katsina-ala,1
+BE,western_union,Gboko,8
+BY,western_union,Yenaoga,2
+DE,western_union,Ozoro,2
+DE,western_union,Oshimili,24
+AN,western_union,Onitsha,69
+AN,western_union,Nsugbe,2
+BE,western_union,Otukpo,2
+BE,western_union,Oturkpo,2
+AN,western_union,Otuocha,2
+DE,western_union,Kwale,2
+EN,western_union,Nsukka,20
+AN,western_union,Igbariam,2
+AN,western_union,Idemili,1
+AN,western_union,Nkpor,4
+AN,western_union,P. Oyi L.g.a.,2
+AN,western_union,Oba,2
+RI,western_union,Port Harcourt,228
+RI,western_union,Ahoada Town,2
+AN,western_union,Nnewi,20
+AN,western_union,Ihiala,2
+AN,western_union,Akwa,2
+RI,western_union,Eleme,3
+EN,western_union,Oji River,2
+EN,western_union,Udi,4
+EN,western_union,Ngwo,2
+RI,western_union,Rivers,5
 IMO,western_union,Mgbidi,2
 IMO,western_union,Umuelemai,2
-ANAMBRA,western_union,Ekwulobia,4
-ANAMBRA,western_union,Aguata,6
-RIVERS,western_union,Bonny,2
-RIVERS,western_union,Portharcout,1
-ENUGU,western_union,Enugu,107
-BENUE,western_union,Vandeika,1
-RIVERS,western_union,Choba,2
-RIVERS,western_union,Isiokpo,1
-ABIA,western_union,Aba,87
+AN,western_union,Ekwulobia,4
+AN,western_union,Aguata,6
+RI,western_union,Bonny,2
+RI,western_union,Portharcout,1
+EN,western_union,Enugu,107
+BE,western_union,Vandeika,1
+RI,western_union,Choba,2
+RI,western_union,Isiokpo,1
+AB,western_union,Aba,87
 IMO,western_union,Orlu,2
-LAGOS,western_union,Enugu,1
+LA,western_union,Enugu,1
 IMO,western_union,Nkwerre,2
-CROSSRIVER,western_union,Port Harcourt,2
+CR,western_union,Port Harcourt,2
 UNKNOWN,western_union,Port Harcourt,1
-RIVERS,western_union,Onne,2
+RI,western_union,Onne,2
 IMO,western_union,Akokwa,2
 IMO,western_union,Urualla,2
 IMO,western_union,Obinze,2
-RIVERS,western_union,Phc,2
-RIVERS,western_union,Woji,2
-ANAMBRA,western_union,Orumba,4
-ABIA,western_union,Umuahia,31
-RIVERS,western_union,Fot Onne,2
+RI,western_union,Phc,2
+RI,western_union,Woji,2
+AN,western_union,Orumba,4
+AB,western_union,Umuahia,31
+RI,western_union,Fot Onne,2
 IMO,western_union,Naze,2
-ENUGU,western_union,Akpugo,2
-CROSSRIVER,western_union,Ogoja,2
-RIVERS,western_union,Elele,1
-RIVERS,western_union,Oyigbo,6
-ABIA,western_union,Okigwe,2
+EN,western_union,Akpugo,2
+CR,western_union,Ogoja,2
+RI,western_union,Elele,1
+RI,western_union,Oyigbo,6
+AB,western_union,Okigwe,2
 IMO,western_union,Okigwe,6
-ABIA,western_union,Okigwe L.g.a,2
-ABIA,western_union,Umudike,4
-ABIA,western_union,Umuikaa,2
-AKWAIBOM,western_union,Ikot Abasi,4
+AB,western_union,Okigwe L.g.a,2
+AB,western_union,Umudike,4
+AB,western_union,Umuikaa,2
+AK,western_union,Ikot Abasi,4
 IMO,western_union,Oru,2
 IMO,western_union,Mbaise,2
 IMO,western_union,Okwelle,2
-RIVERS,western_union,Bori,2
-RIVERS,western_union,Khana,2
+RI,western_union,Bori,2
+RI,western_union,Khana,2
 IMO,western_union,Umuokwara,2
 IMO,western_union,Aba,2
-ABIA,western_union,Abia,4
-EBONYI,western_union,Abakaliki,20
-EBONYI,western_union,Ohaozara Lga,2
-EBONYI,western_union,Ebonyi,2
-AKWAIBOM,western_union,Eket,8
-AKWAIBOM,western_union,Ibeno,2
-DELTA,western_union,Umudike,1
+AB,western_union,Abia,4
+EB,western_union,Abakaliki,20
+EB,western_union,Ohaozara Lga,2
+EB,western_union,Ebonyi,2
+AK,western_union,Eket,8
+AK,western_union,Ibeno,2
+DE,western_union,Umudike,1
 IMO,western_union,Umuahia,2
-AKWAIBOM,western_union,Uyo,51
-AKWAIBOM,western_union,Oron,2
-CROSSRIVER,western_union,Ikom,4
-AKWAIBOM,western_union,Abak,4
-ABIA,western_union,Umu Obasi,2
-ABIA,western_union,Ohafia,2
-AKWAIBOM,western_union,Ikot Ekpene,10
-AKWAIBOM,western_union,Akwa-ibom,2
-EBONYI,western_union,Afikpo,2
-CROSSRIVER,western_union,Uyo,2
-AKWAIBOM,western_union,Udo Udoma Uyo,2
-ANAMBRA,western_union,Obosi,2
-AKWAIBOM,western_union,Itu,2
-ABIA,western_union,Arochukwu,4
-AKWAIBOM,western_union,Akwa Ibom,2
+AK,western_union,Uyo,51
+AK,western_union,Oron,2
+CR,western_union,Ikom,4
+AK,western_union,Abak,4
+AB,western_union,Umu Obasi,2
+AB,western_union,Ohafia,2
+AK,western_union,Ikot Ekpene,10
+AK,western_union,Akwa-ibom,2
+EB,western_union,Afikpo,2
+CR,western_union,Uyo,2
+AK,western_union,Udo Udoma Uyo,2
+AN,western_union,Obosi,2
+AK,western_union,Itu,2
+AB,western_union,Arochukwu,4
+AK,western_union,Akwa Ibom,2

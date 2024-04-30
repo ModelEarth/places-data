@@ -1,5 +1,6 @@
 City,Place Name,Zipcode,Name
 Occhiobello,arcaplanet_it,,unknown,Arcaplanet
+Venice,avis,,unknown,Avis Italy Venice Airport
 ROVIGO,bmw_group,,unknown,ERREEFFE GROUP SPA ROVIGO MOTORI
 Giacciano con Baruchella,brico_io_it,,unknown,BADIA POLESINE
 unknown,conad_it,VIA CESARE BATTISTI 60 45035 CASTELMASSA,unknown,unknown
@@ -25,6 +26,13 @@ GIACCIANO C/BARUCHEL,q8_italia,,unknown,Q8 Easy
 COSTA DI ROVIGO,q8_italia,,unknown,Q8
 unknown,skoda,,unknown,LUIGI RONCONI & FIGLI S.R.L.
 Rovigo,tigota_it,,unknown,Tigotà
+Noviglio,tigota_it,,unknown,Tigotà
+Inverigo,tigota_it,,unknown,Tigotà
+Vignola,tigota_it,,unknown,Tigotà
+Altedo,tigota_it,,unknown,Tigotà
+Codroipo,tigota_it,,unknown,Tigotà
+Cervignano del Friuli,tigota_it,,unknown,Tigotà
+Roma,vans,,unknown,Vans Store Romaest
 ROVIGO,visa,,unknown,unknown
 BADIA POLESINE,visa,,unknown,unknown
 OCCHIOBELLO,visa,,unknown,unknown
@@ -66,3 +74,18 @@ DONADA,visa,,unknown,unknown
 LOREO,visa,,unknown,unknown
 ROSOLINA,visa,,unknown,unknown
 PETTORAZZA GRIMANI,visa,,unknown,unknown
+Castelmassa,western_union,,unknown,TABACCHERIA RICEVITORIA ANDREA E MAURO D
+Badia Polesine,western_union,,unknown,DAL CAPPELLO EDDA
+Trecenta,western_union,,unknown,CARTOPROF DI PULGA DANIELA
+Fiesso Umbertiano,western_union,,unknown,BUONOMO EMANUELE
+Occhiobello,western_union,,unknown,MALAVASI MARIA CHIARA
+Lendinara,western_union,,unknown,ILIOS VIAGGI DI GUERRATO PAOLO
+Villanova Del Ghebbo,western_union,,unknown,GASPARETTO ALESSANDRO
+Rovigo,western_union,,unknown,LA TABACCHERIA DI GALOZZI ALESSANDRO
+Pontecchio Polesine,western_union,,unknown,CASA FORTUNA DI MORETTO LORENZA
+Villadose,western_union,,unknown,IL BRUCALIFFO DI CATERINO CARMELA
+Adria,western_union,,unknown,FRANZOSO ENRICO
+Ariano Nel Polesine,western_union,,unknown,MANGOLINI ENRICO
+Loreo,western_union,,unknown,RIZZATO ROBERTO
+Rosolina,western_union,,unknown,PATRIAN TULLIO
+Porto Tolle,western_union,,unknown,TIME OUT DI GREGUOLDO BERTA

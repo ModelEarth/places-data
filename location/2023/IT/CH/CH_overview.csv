@@ -3,6 +3,10 @@ Francavilla al Mare,anytime_fitness,,unknown,Anytime Fitness
 Francavilla al mare,arcaplanet_it,,unknown,Arcaplanet
 Chieti,arcaplanet_it,,unknown,Arcaplanet
 San Giovanni Teatino,arcaplanet_it,,unknown,Arcaplanet
+Trento,avis,,unknown,Avis Italy Trento
+Schio,avis,,unknown,Avis Italy Schio
+Chiusi,avis,,unknown,Avis Italy Chiusi
+Civitavecchia,avis,,unknown,Avis Italy Civitavecchia
 SAN GIOVANNI TEATINO - SAMBUCETO,bmw_group,,unknown,AUTOABRUZZO SRL
 MOZZAGROGNA,bmw_group,,unknown,AUTOABRUZZO SRL
 Lanciano,brico_io_it,,unknown,LANCIANO
@@ -40,11 +44,14 @@ unknown,conad_it,VIA ROMA 21 66026 ORTONA,unknown,Conad
 unknown,conad_it,Via Camillo Benso Conte di Cavour SNC 66020 SAN GIOVANNI TEATINO,unknown,Conad
 unknown,conad_it,VIA ADRIATICA SUD 75 66023 FRANCAVILLA AL MARE,unknown,Conad
 unknown,conad_it,VIA NAZIONALE ADRIATICA 117 66023 FRANCAVILLA AL MARE,unknown,Conad
+Milano,footlocker,,unknown,"Foot Locker in : Milano, Milano | Approved | Own It"
+Carugate,footlocker,,unknown,"Foot Locker in Carugate: Carugate, Milano | Approved | Own It"
 Chieti,gamestop_it,,unknown,CHIETI
 Lanciano,gamestop_it,,unknown,LANCIANO
 Vasto,gamestop_it,,unknown,VASTO
 Chieti Scalo,giunti_al_punto_it,Loc. S. Filomena c/o Centro Commerciale Megalò 66100 Chieti Scalo CH,unknown,Libreria Giunti al Punto Chieti Scalo
 Lanciano,giunti_al_punto_it,c/o Centro Commerciale Lanciano S.s. 84 Localita' Gaeta 66034 Lanciano CH,unknown,Libreria Giunti al Punto Lanciano
+Chieti,giunti_al_punto_it,Corso Marrucino 125 66100 Chieti,unknown,Libreria Giunti al Punto Chieti
 SAN SALVO,moneygram,,unknown,TARGET - SAN SALVO
 FRANCAVILLA AL MARE,moneygram,,unknown,D.& D. TABACCHI - FRANCAVILLA AL MARE
 VASTO,moneygram,,unknown,GOLD FLY
@@ -71,6 +78,12 @@ unknown,remax_it,Via Luigi de Crecchio 12 66034 Lanciano CH Italia,unknown,RE/MA
 unknown,remax_it,Viale Benedetto Croce 77 66100 Chieti CH Italia,unknown,RE/MAX Venere
 Vasto,shell,,unknown,Vasto
 unknown,skoda,,unknown,FIRST CAR S.R.L.
+Montevarchi,tigota_it,,unknown,Tigotà
+Chiavari,tigota_it,,unknown,Tigotà
+Montichiari,tigota_it,,unknown,Tigotà
+Ghedi,tigota_it,,unknown,Tigotà
+Chiari,tigota_it,,unknown,Tigotà
+Chieti,tigota_it,,unknown,Tigotà
 SAN GIOVANNI TEATINO,visa,,unknown,unknown
 CHIETI,visa,,unknown,unknown
 VASTO,visa,,unknown,unknown
@@ -138,3 +151,25 @@ TORREVECCHIA TEATINA,visa,,unknown,unknown
 SAMBUCETO,visa,,unknown,unknown
 FRANCAVILLA AL MARE RIONE FORO,visa,,unknown,unknown
 FRANCAVILLA AL MARE,visa,,unknown,unknown
+Villa Santa Maria,western_union,,unknown,VATIERI PASQUALE CIRO
+Roccaspinalveti,western_union,,unknown,RAMUNDO JOSE  DONATO
+Tornareccio,western_union,,unknown,TOTARO SERGIO
+Gissi,western_union,,unknown,DI CANDILO ANDREA
+San Salvo,western_union,,unknown,MANCINI FABIO
+Altino,western_union,,unknown,ROSSETTI VIAGGI SAS DI ROSSETTI ELEONO
+Casoli,western_union,,unknown,CANIGLIA MARIA GIACINTA
+Atessa,western_union,,unknown,TINARO MARCO
+Guardiagrele,western_union,,unknown,CENTRO TOUR DI CIANCIO FILIPPO 2 PUNTO
+Vasto,western_union,,unknown,BEST OFFICE SRLS
+Orsogna,western_union,,unknown,CENTRO TOUR CIANCIO AGENZIA DI VIAGGIO E
+Casalbordino,western_union,,unknown,MOLISANI MARCO
+Lanciano,western_union,,unknown,BIUNDO ANTONINO
+Canosa Sannita,western_union,,unknown,PICCIANO MARTINA
+Chieti,western_union,,unknown,BARONE CAFE DI TACCONELLI ANGELO
+Fossacesia,western_union,,unknown,DELLA PENNA ELIA
+Torrevecchia Teatina,western_union,,unknown,COSTANTINI LUCIO
+San Giovanni Teatino,western_union,,unknown,TABACCHERIA GIAMPAOLO DANILO
+Ortona,western_union,,unknown,LEONZIO DAVIDE
+Ripa Teatina,western_union,,unknown,TROIANO ALESSANDRO
+Villamagna,western_union,,unknown,DE LUCA ISABELLA
+Francavilla Al Mare,western_union,,unknown,CAMPLI MARIA ROSARIA

@@ -43,14 +43,14 @@ UNKNOWN,american_eagle_outfitters,Abha,1
 UNKNOWN,ashley_furniture,Al Hufuf,1
 UNKNOWN,ashley_furniture,Riyadh,1
 UNKNOWN,ashley_furniture,Al Khobar,1
-MAKKAH,audi,Jeddah,2
-ARRIYAD,audi,Riyadh,3
-EASTERNPROVINCE,audi,Al Khobar,1
-EASTERNPROVINCE,audi,Khobar,1
-TABUK,avis,Tabuk,1
+02,audi,Jeddah,2
+01,audi,Riyadh,3
+04,audi,Al Khobar,1
+04,audi,Khobar,1
+07,avis,Tabuk,1
 KKIATERMINAL5,avis,Riyadh,1
-RIYADH,avis,Riyadh,2
-INDUSTRIALAREANO1,avis,Dammam,1
+01,avis,Riyadh,2
+10,avis,Dammam,1
 CAMP2,avis,Jubail,1
 TERMINAL1,avis,Jeddah,1
 BAMAROUFCEMTER,avis,Jeddah,1
@@ -61,7 +61,7 @@ UNKNOWN,bmw_group,Buraydah,1
 UNKNOWN,bmw_group,Makkah,1
 UNKNOWN,bmw_group,Jeddah,3
 JEDDAH,botteg_aveneta,Jeddah,2
-RIYADH,botteg_aveneta,Riyadh,4
+01,botteg_aveneta,Riyadh,4
 UNKNOWN,carhartt_wip,Al Khobar,1
 UNKNOWN,carhartt_wip,Jeddah,1
 UNKNOWN,crocs_eu,Al Khobar,3
@@ -201,28 +201,28 @@ UNKNOWN,hm,Tabuk,2
 UNKNOWN,ikea,الرياض,2
 UNKNOWN,ikea,الظهران,1
 UNKNOWN,ikea,جدة,1
-MAKKAH,ikks,JEDDAH,3
-ARRIYAD,ikks,RIYADH,8
-EASTERNPROVINCE,ikks,DHAHRAN,1
-EASTERNPROVINCE,ikks,DAMMAM,1
-EASTERNPROVINCE,ikks,AL KHOBAR,1
-SAUDIARABIA,jll,Jeddah,1
-SAUDIARABIA,jll,Al Khobar,1
-SAUDIARABIA,jll,Riyadh,1
+02,ikks,JEDDAH,3
+01,ikks,RIYADH,8
+04,ikks,DHAHRAN,1
+04,ikks,DAMMAM,1
+04,ikks,AL KHOBAR,1
+01,jll,Jeddah,1
+01,jll,Al Khobar,1
+01,jll,Riyadh,1
 UNKNOWN,leonidas,RIYADH,1
 JEDDAH,lovisa,Abdullah Fuad Dammam,1
 JEDDAH,lovisa,unknown,1
-ARRIYAD,lukoil,Alesd,1
-ARRIYAD,lukoil,Sebes,1
-MINTAQATHAIL,lukoil,EDIRNE,1
-ARRIYAD,lukoil,Arad,1
-ALJAWF,lukoil,KUTAHYA,1
-ALQASSIM,lukoil,Afumati,1
-ARRIYAD,lukoil,Remetea MAre,1
-ARRIYAD,lukoil,Oradea,1
+01,lukoil,Alesd,1
+01,lukoil,Sebes,1
+06,lukoil,EDIRNE,1
+01,lukoil,Arad,1
+12,lukoil,KUTAHYA,1
+05,lukoil,Afumati,1
+01,lukoil,Remetea MAre,1
+01,lukoil,Oradea,1
 UNKNOWN,lukoil,Constanta,2
-MINTAQATTABUK,lukoil,YALOVA,1
-ALJAWF,lukoil,YALOVA,1
+07,lukoil,YALOVA,1
+12,lukoil,YALOVA,1
 UNKNOWN,man_truck_and_bus,Al-Khobar,1
 UNKNOWN,man_truck_and_bus,Khamis Mushait,1
 UNKNOWN,man_truck_and_bus,Riyadh,1
@@ -383,19 +383,19 @@ UNKNOWN,newyorker,Ryadh,1
 UNKNOWN,newyorker,Dammam,1
 UNKNOWN,next,Taif,1
 KSA,next,Taif,1
-WESTERNPROVINCE,next,Jeddah 23432,1
+04,next,Jeddah 23432,1
 UNKNOWN,next,Western Province,2
 UNKNOWN,next,KSA,1
 UNKNOWN,next,Riyadh,4
 UNKNOWN,next,Jeddah,1
 UNKNOWN,next,K.S.A,1
 UNKNOWN,next,Riyadh 14241,1
-CENTRALPROVINCE,next,Unayzah,1
-EASTERNPROVINCE,next,Al Hofuf,1
+CENTRAL,next,Unayzah,1
+04,next,Al Hofuf,1
 UNKNOWN,next,Othaim Mall Hail,1
 UNKNOWN,next,Ksa Central Riyadh,1
 UNKNOWN,next,Central Province,3
-WESTERNPROVINCE,next,Tabuk,1
+04,next,Tabuk,1
 UNKNOWN,next,Eastern Province,2
 UNKNOWN,next,Madinah,1
 KSA,next,Jeddah,1
@@ -410,7 +410,7 @@ UNKNOWN,nike,AL KHOBAR,1
 UNKNOWN,nike,Makkah,1
 UNKNOWN,nike,JEDDAH,1
 UNKNOWN,nike,MEDINA,1
-RIYADH,nike,RIYADH,1
+01,nike,RIYADH,1
 المنطقةالوسطى,nissan_europe,الرياض,26
 المنطقةالوسطى,nissan_europe,القصيم,8
 المنطقةالوسطى,nissan_europe,الرياض ,2
@@ -456,20 +456,18 @@ NA,reebok,Jeddah,1
 UNKNOWN,reebok,Riyadh,2
 UNKNOWN,reebok,Al Khobar,2
 UNKNOWN,reebok,Jeddah,1
-EASTERNPROVINCE,sbarro,Al Khobar,1
-RIYADH,sbarro,Riyadh,1
-RIYADHPROVINCE,sbarro,RIYADH,4
-ARRIYAD,sbarro,Riyadh,1
-ARRIYAD,sbarro,Riyadh										,1
-MAKKAH,sbarro,Taif,1
-MAKKAHPROVINCE,sbarro,MECCA,1
-MAKKAHPROVINCE,sbarro,Jeddah,1
-MAKKAH,sbarro,Jeddah,1
-MAKKAH,sbarro,JEDDAH,2
-MAKKAH,sbarro,Dublin,1
+04,sbarro,Al Khobar,1
+01,sbarro,Riyadh,2
+01,sbarro,RIYADH,4
+01,sbarro,Riyadh										,1
+02,sbarro,Taif,1
+02,sbarro,MECCA,1
+02,sbarro,Jeddah,2
+02,sbarro,JEDDAH,2
+02,sbarro,Dublin,1
 UNKNOWN,scania,Al-Khobar,1
-ARRIYAD,shake_shack,unknown,4
-MAKKAH,shake_shack,unknown,1
+01,shake_shack,unknown,4
+02,shake_shack,unknown,1
 UNKNOWN,sixt,Riyadh,4
 UNKNOWN,sixt,Al Hofuf,1
 UNKNOWN,sixt,Al Qassim,1
@@ -478,14 +476,14 @@ UNKNOWN,sixt,Jizan,1
 UNKNOWN,sixt,Khobar,1
 UNKNOWN,sixt,Tabuk,1
 UNKNOWN,skoda,unknown,3
-ASHSHARQIYAH,snap_fitness,Al-Jubail,1
-ARRIYAD,sunglass_hut_2,Riyadh,3
-ALQASSIM,sunglass_hut_2,Riyadh,1
-EASTERNPROVINCE,sunglass_hut_2,Dahran,1
-MAKKAH,sunglass_hut_2,Jeddah,2
-EASTERNPROVINCE,the_good_feet_store,unknown,1
-MAKKAH,tier,unknown,4
-ARRIYAD,tier,unknown,50
+01,snap_fitness,Al-Jubail,1
+01,sunglass_hut_2,Riyadh,3
+05,sunglass_hut_2,Riyadh,1
+04,sunglass_hut_2,Dahran,1
+02,sunglass_hut_2,Jeddah,2
+04,the_good_feet_store,unknown,1
+02,tier,unknown,4
+01,tier,unknown,50
 UNKNOWN,tommy_hilfiger,Dhahran,1
 UNKNOWN,tommy_hilfiger,Riyadh,5
 UNKNOWN,tommy_hilfiger,Jeddah,3
@@ -493,8 +491,8 @@ UNKNOWN,tommy_hilfiger,Mecca,1
 UNKNOWN,tommy_hilfiger,Al Khobar,2
 UNKNOWN,united_colors_of_benetton,RIYADH,3
 UNKNOWN,united_colors_of_benetton,DHAHRAN,1
-TABŪK,vans,Tabuk,1
-ASHSHARQĪYAH,vans,Dammam,2
+07,vans,Tabuk,1
+01,vans,Dammam,2
 UNKNOWN,visa,JAZAN – DHAMAD,2
 UNKNOWN,visa,MADINAH,175
 UNKNOWN,visa,JEDDAH,814
@@ -889,61 +887,59 @@ UNKNOWN,visa,RAS TANNOURAH,2
 UNKNOWN,visa,RA''S TANNURAH,1
 UNKNOWN,visa,AREEDAH,1
 UNKNOWN,visa,ARTAWIYA,1
-TABUK,western_union,Tabuk,5
-MEDINAH,western_union,Al Madinah,12
-MADINAH,western_union,Al Madinah,4
-MEDINA,western_union,Al Madinah,1
-ASIR,western_union,Al Namas,1
-ASIR,western_union,Mahayil,1
-ASIR,western_union,Khamis Mushait,2
-ASIR,western_union,Abha,1
-ASIR,western_union,Bisha,2
-JIZAN,western_union,Al Darb,1
-MAKKAH,western_union,Al Qunfudhah,1
-JIZAN,western_union,Baish,1
-MAKKAH,western_union,Al Bahah,1
-JAZAN,western_union,Dumat Al Jandal,1
-JAZAN,western_union,Al Jouf,2
-NAJRAN,western_union,Turaif,1
-JAZAN,western_union,Al Gurayyat,1
-NAJRAN,western_union,Arar,1
-MADINAH,western_union,Al Ula,1
-NAJRAN,western_union,Hail,1
-MAKKAH,western_union,Taif,3
-MAKKAH,western_union,Makkah,14
-MAKKAH,western_union,Jeddah,13
-RIYADH,western_union,Afif,1
-MAKKAH,western_union,Rabigh,4
-MAKKAH,western_union,Thuwal,1
-MADINAH,western_union,Yanbu,3
-JIZAN,western_union,Sabya,1
-JIZAN,western_union,Abu Arish,1
-JIZAN,western_union,Jazan,3
-NAJRAN,western_union,Najran,3
-JIZAN,western_union,Samtah,1
-RIYADH,western_union,Wadi Al Dawasir,1
-NAJRAN,western_union,Sharorah,1
-RIYADH,western_union,Al Kharj,1
-RIYADH,western_union,Riyadh,58
-EASTERN,western_union,Hafr Al Batin,2
-RIYADH,western_union,Al Zulfi,1
-RIYADH,western_union,Al Majma Ah,1
-ALQASSIM,western_union,Buraidah,5
-EASTERN,western_union,Al Khafji,1
-EASTERN,western_union,Al Nairyah,1
-RIYADH,western_union,Shaqra,1
-ALQASSIM,western_union,Al Rass,1
-ALAHSA,western_union,Al Ahsa,6
-EASTERN,western_union,Al Mubarraz,1
-EASTERN,western_union,Al Hofuf,2
-EASTERN,western_union,Al Khobar,5
-EASTERN,western_union,Al Thuqbah,1
-EASTERN,western_union,Dammam,12
-EASTERN,western_union,Ras Tanura,1
-EASTERN,western_union,Saihat,1
-EASTERN,western_union,Al Jubail,3
-EASTERN,western_union,Abqaiq,1
-ALQASSIM,western_union,Al Qassim,1
-ALQASSIM,western_union,Al Bukayriah,1
-NAJRAN,western_union,Rafha,1
-ALQASSIM,western_union,Unaizah,3
+07,western_union,Tabuk,5
+03,western_union,Al Madinah,17
+14,western_union,Al Namas,1
+14,western_union,Mahayil,1
+14,western_union,Khamis Mushait,2
+14,western_union,Abha,1
+14,western_union,Bisha,2
+09,western_union,Al Darb,1
+02,western_union,Al Qunfudhah,1
+09,western_union,Baish,1
+02,western_union,Al Bahah,1
+09,western_union,Dumat Al Jandal,1
+09,western_union,Al Jouf,2
+10,western_union,Turaif,1
+09,western_union,Al Gurayyat,1
+10,western_union,Arar,1
+03,western_union,Al Ula,1
+10,western_union,Hail,1
+02,western_union,Taif,3
+02,western_union,Makkah,14
+02,western_union,Jeddah,13
+01,western_union,Afif,1
+02,western_union,Rabigh,4
+02,western_union,Thuwal,1
+03,western_union,Yanbu,3
+09,western_union,Sabya,1
+09,western_union,Abu Arish,1
+09,western_union,Jazan,3
+10,western_union,Najran,3
+09,western_union,Samtah,1
+01,western_union,Wadi Al Dawasir,1
+10,western_union,Sharorah,1
+01,western_union,Al Kharj,1
+01,western_union,Riyadh,58
+04,western_union,Hafr Al Batin,2
+01,western_union,Al Zulfi,1
+01,western_union,Al Majma Ah,1
+05,western_union,Buraidah,5
+04,western_union,Al Khafji,1
+04,western_union,Al Nairyah,1
+01,western_union,Shaqra,1
+05,western_union,Al Rass,1
+11,western_union,Al Ahsa,6
+04,western_union,Al Mubarraz,1
+04,western_union,Al Hofuf,2
+04,western_union,Al Khobar,5
+04,western_union,Al Thuqbah,1
+04,western_union,Dammam,12
+04,western_union,Ras Tanura,1
+04,western_union,Saihat,1
+04,western_union,Al Jubail,3
+04,western_union,Abqaiq,1
+05,western_union,Al Qassim,1
+05,western_union,Al Bukayriah,1
+10,western_union,Rafha,1
+05,western_union,Unaizah,3

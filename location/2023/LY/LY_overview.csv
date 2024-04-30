@@ -1,13 +1,13 @@
 State,Place Name,City,Establishments
-ALKUFRAH,audi,New Taipei City,1
+JU,audi,New Taipei City,1
 WILLMEETALLPREBOOKINGS,avis,Tripoli,19
-TRIPOLI,avis,Tripoli,1
+TB,avis,Tripoli,1
 UNKNOWN,bmw_group,Tripoli,1
 LY,dan_john,Tripoli,1
 UNKNOWN,deloitte,Tripoli,1
 UNKNOWN,man_truck_and_bus,Tripoli,1
 UNKNOWN,man_truck_and_bus,Benghazi,1
-TRIPOLIDISTRICT,mercedes_benz,Tripoli,1
+TB,mercedes_benz,Tripoli,1
 UNKNOWN,moneygram,ZINTAN,1
 UNKNOWN,moneygram,OJILA,1
 UNKNOWN,moneygram,TRIPOLI,37
@@ -87,7 +87,7 @@ UNKNOWN,visa,MISURATA,2
 UNKNOWN,visa,GARABOLLI,1
 UNKNOWN,visa,ALIDHAE,1
 UNKNOWN,visa,BENGHAZI,31
-ALJABALALAKHDAR,visa,SAL REI,1
+JA,visa,SAL REI,1
 UNKNOWN,visa,BEIDA,1
 UNKNOWN,visa,AL-BAIDA,1
 UNKNOWN,visa,SHAHHAT,1
@@ -104,30 +104,30 @@ UNKNOWN,western_union,Alawenat,2
 UNKNOWN,western_union,Badr,1
 UNKNOWN,western_union,Jadu,2
 UNKNOWN,western_union,Alasaba,2
-TRIPOLI,western_union,Tripoli,49
+TB,western_union,Tripoli,49
 UNKNOWN,western_union,Bani Waled,1
 UNKNOWN,western_union,Tripoli,4
-JABALALAKHDAR,western_union,Zliten,1
-MISRATA,western_union,Misrata,15
+JA,western_union,Zliten,1
+MI,western_union,Misrata,15
 UNKNOWN,western_union,Tripoly,1
-MISRATA,western_union,Zliten,1
-MURZUQ,western_union,Zliten,2
+MI,western_union,Zliten,1
+MQ,western_union,Zliten,2
 UNKNOWN,western_union,Zlitan,2
-MURQUB,western_union,Almarqp,1
-MURQUB,western_union,Khoms,2
-WADIALHAYAA,western_union,Aljmail,1
+MB,western_union,Almarqp,1
+MB,western_union,Khoms,2
+WD,western_union,Aljmail,1
 UNKNOWN,western_union,Rakdalin,1
-ZAWIYA,western_union,Sabrata,1
-ZAWIYA,western_union,Sabratha,2
-ZAWIYA,western_union,Zawiya,1
-JABALALAKHDAR,western_union,Garyan,1
-JABALALGHARBI,western_union,Ghryn,1
-WADIALSHATII,western_union,Wadial Shatii,2
-NUQATALKHAMS,western_union,Msallata,1
+ZA,western_union,Sabrata,1
+ZA,western_union,Sabratha,2
+ZA,western_union,Zawiya,1
+JA,western_union,Garyan,1
+JG,western_union,Ghryn,1
+WS,western_union,Wadial Shatii,2
+NQ,western_union,Msallata,1
 UNKNOWN,western_union,Down Town,1
 UNKNOWN,western_union,Mesallath,1
-BENGHAZI,western_union,Benghazi,9
-SIRTE,western_union,Sirte,1
-JABALALAKHDAR,western_union,Houn,2
+BA,western_union,Benghazi,9
+SR,western_union,Sirte,1
+JA,western_union,Houn,2
 UNKNOWN,western_union,Tawergha,2
-JABALALAKHDAR,western_union,Shahaat,1
+JA,western_union,Shahaat,1

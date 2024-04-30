@@ -1,5 +1,7 @@
 City,Place Name,Zipcode,Name
 Brindisi,arcaplanet_it,,unknown,Arcaplanet
+Palermo,avis,,unknown,Avis Italy Palermo Airport
+Brindisi,avis,,unknown,Avis Italy Brindisi Airport
 BRINDISI,bmw_group,,unknown,EMMEAUTO SRL
 unknown,conad_it,VIA PROV.LE ERCHIE/TORRE S.S. 92 SNC 72020 ERCHIE,unknown,Conad
 unknown,conad_it,VIA CESARE BATTISTI 25/27 72022 LATIANO,unknown,Conad City
@@ -12,6 +14,7 @@ unknown,conad_it,VIA DALMAZIA ANGOLO VIA MORO 46 72100 BRINDISI,unknown,Conad
 unknown,conad_it,STRADA STATALE 16 KM.859 SNC 72015 FASANO,unknown,Spazio Conad
 unknown,conad_it,VIA LUCIO STRABONE SNC 72100 BRINDISI,unknown,Conad
 unknown,conad_it,PIAZZA CAIROLI SNC 72100 BRINDISI,unknown,Conad City
+Brindisi,deichmann,,unknown,DEICHMANN negozio Brindisi Via S.S Appia K.K. 712
 Brindisi,gamestop_it,,unknown,BRINDISI
 Mesagne,gamestop_it,,unknown,MESAGNE
 Brindisi,giunti_al_punto_it,S.s. 7 Appia - Unita' 40 c/o Centro Commerciale Le Colonne 72100 Brindisi BR,unknown,Libreria Giunti al Punto Brindisi
@@ -35,6 +38,8 @@ FASANO LOC.MONTALBANO,q8_italia,,unknown,Q8 Easy
 BRINDISI,q8_italia,,unknown,Q8
 TORRE S. SUSANNA,q8_italia,,unknown,Q8 Easy
 unknown,remax_it,Via Provinciale per Lecce 29/31 72100 Brindisi BR Italia,unknown,RE/MAX Leader
+Desio,tigota_it,,unknown,Tigotà
+Broni,tigota_it,,unknown,Tigotà
 FRANCAVILLA FONTANA,visa,,unknown,unknown
 BRINDISI,visa,,unknown,unknown
 GROTTAGLIE,visa,,unknown,unknown
@@ -61,3 +66,19 @@ MONTALBANO,visa,,unknown,unknown
 PEZZE DI GRECO,visa,,unknown,unknown
 FASANO,visa,,unknown,unknown
 BRINDISI CASALE,visa,,unknown,unknown
+Fasano,western_union,,unknown,CITO GIOVANNI
+Cisternino,western_union,,unknown,LAERA DONATO
+Ostuni,western_union,,unknown,SCATIGNA GIUSEPPE
+Ceglie Messapica,western_union,,unknown,NACCI GIUSEPPE I
+Fasano Frazione Pezze Di Greco,western_union,,unknown,CONVERSANO VITO
+San Vito Dei Normanni,western_union,,unknown,CAVALLO ROCCO
+Latiano,western_union,,unknown,DE FAZIO VINCENZA VENERE
+Francavilla Fontana,western_union,,unknown,PIGNATARO IVAN ROMANO
+Carovigno,western_union,,unknown,ALBANESE MARIA LUIGIA
+Oria,western_union,,unknown,CALO ALESSANDRO
+Torre Santa Susanna,western_union,,unknown,PARATO PIERO
+San Pietro Vernotico,western_union,,unknown,COSTANTINI ETTORE
+San Donaci,western_union,,unknown,STIFFI CARMELA
+San Pancrazio Salentino,western_union,,unknown,GRECO COSIMO GIUSEPPE
+Brindisi,western_union,,unknown,DE FAZIO ANTONIO
+Mesagne,western_union,,unknown,MONTINARO MICHELE

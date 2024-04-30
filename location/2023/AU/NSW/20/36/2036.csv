@@ -1,4 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25897170,aldi_sud_au,ALDI Hillsdale,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/hillsdale/238-262-bunnerong-road,Mo-We 08:30-20:00; Th 08:30-21:00; Fr-Su 08:30-20:00,ALDI,Q41171672
+https://store.aldi.com.au/#25897215,aldi_sud_au,ALDI Eastgardens,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/eastgardens/152-bunnerong-road,Mo-We 08:30-20:00; Th 08:30-21:00; Fr-Su 08:30-20:00,ALDI,Q41171672
+927,angus_and_coote_au,Eastgardens,"SH 108 Westfield Eastgardens S/C, 152 Bunnerong Rd, Eastgardens NSW 2036",Eastgardens,New South Wales,,AU,+61 2 9349 3616,https://www.anguscoote.com.au/stores/eastgardens,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Angus & Coote,Q18162112
+AUSA90020,audi,Scientific Motor Body Works,"7-9 Perry Street, Mattraville 2036",Mattraville,New South Wales,,AU,+61 2 9212 3566,,,Audi,Q23317
 RED0001726,australia_post_au,,,PHILLIP BAY,NSW,,AU,,,,Australia Post,Q1142936
 RED0001715,australia_post_au,,,LITTLE BAY,NSW,,AU,,,,Australia Post,Q1142936
 RED0001727,australia_post_au,,,LITTLE BAY,NSW,,AU,,,,Australia Post,Q1142936
@@ -38,6 +42,11 @@ RED0015632,australia_post_au,,,EASTGARDENS,NSW,,AU,,,,Australia Post,Q1142936
 760,myhouse_au,MYHOUSE - Eastgardens,,Eastgardens,NSW,,AU,+61 2 9314 2333,https://myhouse.com.au/stores/myhouse-eastgardens,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,MyHouse,Q28854270
 OF2219,oporto_au,Eastgardens,,Eastgardens,NSW,,AU,+61 2 7203 5252,https://www.oporto.com.au/locations/eastgardens,Mo-We 09:00-18:30; Th 09:00-21:30; Fr 09:00-19:00; Sa-Su 09:00-18:30,Oporto,Q4412342
 25994822,pop_mart_au,POP MART Westfield Eastgardens Robo Shop,,Eastgardens,NSW,,AU,,,,POP MART,Q97180096
+JB-115,retail_apparel_group,Johnny Bigg Eastgardens,"Shop 336, Westfield Eastgardens 152 Bunnerong Road",Eastgardens,New South Wales,,AU,+61 2 9121 3952,https://www.johnnybigg.com.au/au/store/eastgardens,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Johnny Bigg,Q113469024
+RW-114,retail_apparel_group,Rockwear Eastgardens,"Westfield Eastgardens Shop 341, 152 Bunnerong Road",Eastgardens,New South Wales,,AU,+61 2 9121 3954,https://www.rockwear.com.au/store/eastgardens,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Rockwear,Q113469029
+TC-121,retail_apparel_group,Tarocash Eastgardens,"Shop 153, Westfield Eastgardens, 152 Bunnerong Road",Eastgardens,New South Wales,,AU,+61 2 9121 3950,https://www.tarocash.com.au/au/store/eastgardens,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Tarocash,Q7686519
+YD-608,retail_apparel_group,yd. Eastgardens,"Shop 323/5, Westfield Eastgarden, 152 Bunnerong Road",Eastgardens,New South Wales,,AU,+61 2 9121 3953,https://www.yd.com.au/au/store/eastgardens,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,yd.,Q113469019
+CN-112,retail_apparel_group,Connor Eastgardens,"Shop 333 Westfield Eastgardens, 152 Bunnerong Road",Eastgardens,New South Wales,,AU,+61 2 9121 3951,https://www.connor.com.au/au/store/eastgardens,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Connor,Q113468988
 2016,seven_eleven_au,Matraville,,Matraville,NSW,,AU,+61 2 9661 7644,,24/7,7-Eleven,Q259340
 2494353,sheike_au,Eastgardens,,Eastgardens,NSW,,AU,+61 2 9349 7499,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,SHEIKE,Q117747877
 959-06716,skoda,Scientifics Motor Body Works,,,NSW,,AU,,,,Skoda,Q29637
@@ -46,11 +55,15 @@ NEGD,spendless_au,Eastgardens,,Eastgardens,NSW,,AU,+61 2 8347 0000,,Mo-We 09:00-
 https://stores.sunglasshut.com/au/nsw/eastgardens/myer-ground-floor-westfield-eastgardens,sunglass_hut_1,Sunglass Hut Myer Eastgardens,,Eastgardens,NSW,,AU,+61 2 9136 7621,https://stores.sunglasshut.com/au/nsw/eastgardens/myer-ground-floor-westfield-eastgardens,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-18:00; Su 09:00-17:00,Sunglass Hut,Q136311
 2309,suzanne_grae_au,Pagewood,,Matraville,NSW,,AU,+61 2 9344 5529,/store-locator/nsw/pagewood-2309,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Suzanne Grae,Q117747672
 3708,terry_white_chemmart_au,TerryWhite Chemmart Matraville,,Matraville,NSW,,AU,+61 2 9311 1686,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-matraville,Mo-Fr 08:00-19:00; Sa-Su 09:00-18:00,Terry White Chemmart,Q24089773
+8796390555671,thebodyshop,Eastgardens,,,New South Wales,,AU,,https://www.thebodyshop.com/en-au/store-details/eastgardens/6906,,The Body Shop,Q837851
+701,total_tools_au,Total Tools Matraville,,Matraville,New South Wales,,AU,+61 2 9069 6500,https://www.totaltools.com.au/storelocator/matraville,Mo-Fr 06:30-17:00; Sa 08:00-16:00; Su 10:00-15:00,Total Tools,Q116779059
 02deb0eb-af40-49bc-9ab8-54b993d5ce2d,travelex,Eastgardens,"Shop 315, Westfield Eastgardens, 152 Bunnerong Road, Eastgardens, 2036",Eastgardens,NSW,,AU,+61 2 9344 9195,eastgardens/0293,,Travelex,Q2337964
 ,visa,,,MATRAVILLE,NSW,,AU,,,,,
 ,visa,,,MATRAVILLE,NSW,,AU,,,,,
 ,visa,,,MATRAVILLE,NSW,,AU,,,,,
+,visa,,,MATRAVILLE,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,PAGEWOOD,NSW,,AU,,,,,
+,visa,,,EASTGARDENS,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,MALABAR,NSW,,AU,,,,,
 ,visa,,,EASTGARDENS,NSW,,AU,,,,,
 ,visa,,,EASTGARDENS,NSW,,AU,,,,,

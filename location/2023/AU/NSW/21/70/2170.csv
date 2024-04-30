@@ -1,6 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406718,aldi_sud_au,ALDI Liverpool,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/liverpool/82-hoxton-park-road,"Mo-We 08:30-19:00,08:30-20:00; Th 08:30-19:00,08:30-20:00,08:30-21:00; Fr-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
+https://store.aldi.com.au/#25406290,aldi_sud_au,ALDI Liverpool,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/liverpool/165-191-macquarie-street,"Mo-We 08:30-19:00,08:30-20:00; Th 08:30-19:00,08:30-20:00,08:30-21:00; Fr-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
+https://store.aldi.com.au/#25897156,aldi_sud_au,ALDI Casula,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/casula/1-ingham-drive,"Mo-We 08:30-19:00,08:30-20:00; Th 08:30-19:00,08:30-20:00,08:30-21:00; Fr-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
 13751205,ally_fashion_au,Liverpool,,Liverpool,NSW ,,AU,+61 2 8107 5766,,,Ally Fashion,Q19870623
 388,amcal_au,Amcal+ Pharmacy Moorebank,"Shop 1 42 Stockton Avenue, Moorebank NSW 2170",Moorebank,NSW,,AU,+61 2 9602 3255,https://amcal.com.au/store/388/NSW/amcal-plus-pharmacy-moorebank/,Mo-Fr 08:00-20:30; Sa 08:30-19:00; Su 09:00-19:00,Amcal,Q63367373
+944,angus_and_coote_au,Liverpool,"SH 2075A, Westfield Liverpool, Macquarie Street, Liverpool NSW 2170",Liverpool,New South Wales,,AU,+61 2 9602 1395,https://www.anguscoote.com.au/stores/liverpool,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Angus & Coote,Q18162112
 AU-1076,anytime_fitness,Anytime Fitness,,Liverpool,NSW,,AU,+61 2 9601 3862,https://anytimefitness.com.au/gyms/au-1076/liverpool-nsw-2170/,,Anytime Fitness,Q4778364
 AU-1682,anytime_fitness,Anytime Fitness,,Prestons,NSW,,AU,+61 2 8103 5460,https://anytimefitness.com.au/gyms/au-1682/prestons-nsw-2170/,,Anytime Fitness,Q4778364
 AU-1527,anytime_fitness,Anytime Fitness,,Casula,NSW,,AU,+61 2 9601 5479,https://anytimefitness.com.au/gyms/au-1527/casula-nsw-2170/,,Anytime Fitness,Q4778364
@@ -71,6 +75,7 @@ RED0003014,australia_post_au,,,CHIPPING NORTON,NSW,,AU,,,,Australia Post,Q114293
 7659,bp,BP PRESTONS,,PRESTONS,NSW,,AU,+61 2 9607 5880,,24/7,BP,Q152057
 690,burson_auto_parts_au,LIVERPOOL,"9-380 HOXTON PARK ROAD, LIVERPOOL NSW 2170, Australia",LIVERPOOL,NSW,,AU,+61 2 9826 8322,,Mo-Fr 08:00-17:00; Sa 08:00-12:00,Burson Auto Parts,Q117075930
 71,calvin_klein_au,Liverpool Fashion Spree Outlet,"Shop 3A, Liverpool Fashion Spree, 5 Viscount Place, Liverpool, NSW, 2170",Liverpool,NSW,,AU,+61 2 8336 6331,https://www.calvinklein.com.au/store/liverpool-fashion-spree,Mo-We 10:00-18:00; Th 10:00-21:00; Fr-Su 10:00-18:00,Calvin Klein,Q1068628
+909,carpet_court_au,Liverpool Carpet Court,,Liverpool,New South Wales,,AU,+61 2 9602 5184,https://www.carpetcourt.com.au/stores/sydney/liverpool,Mo-Fr 09:00-17:00; Sa 09:00-14:00,Carpet Court,Q117156437
 251280,cellarbrations_au,CELLARBRATIONS AT PRESTONS,,PRESTONS,NSW,,AU,+61 2 9608 8887,,Mo-We 09:00-21:00; Th-Sa 10:00-22:00; Su 10:00-20:00,Cellarbrations,Q109807592
 AU288 Liverpool,colette_by_colette_hayman_au,Liverpool,,Liverpool,NSW,,AU,+61 2 8798 9339,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Colette by Colette Hayman,Q117746003
 242403,commonwealth_bank_au,Westfield Liverpool,,Liverpool,NSW,,AU,,,,Commonwealth Bank,Q285328
@@ -97,17 +102,23 @@ AU288 Liverpool,colette_by_colette_hayman_au,Liverpool,,Liverpool,NSW,,AU,+61 2 
 6172177,exxonmobil,7-Eleven Cabramatta West,,Mount Pritchard,NSW,,AU,+61 2 8786 0307,https://www.mobil.com.au/en-au/find-station/mobil-mountpritchard-nsw-cabramattawest-6172177,Mo-Su 05:00-24:00,Mobil,Q109676002
 6172093,exxonmobil,7-Eleven Moorebank,,Moorebank,NSW,,AU,+61 2 9600 6054,https://www.mobil.com.au/en-au/find-station/mobil-moorebank-nsw-moorebank-6172093,24/7,Mobil,Q109676002
 6172024,exxonmobil,7-Eleven Mount Pritchard,,Mount Pritchard,NSW,,AU,+61 2 9608 1336,https://www.mobil.com.au/en-au/find-station/mobil-mountpritchard-nsw-mountpritchard-6172024,24/7,Mobil,Q109676002
+212,fantastic_furniture_au,Crossroads,"Crossroads Homemaker Centre, Corner Beech Road & Camden Valley Way, Casula, New South Wales, 2170",Casula,New South Wales,,AU,+61 2 9734 0794,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Fantastic Furniture,Q18164803
+298,fantastic_furniture_au,Warwick Farm,"Hometown Warrick Farm, 1-3 Sappho Road, Warwick Farm, New South Wales, 2170",Warwick Farm,New South Wales,,AU,+61 2 9821 3773,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Fantastic Furniture,Q18164803
 458,first_national_real_estate_au,First National Real Estate Davidson,,Hammondville,NSW,,AU,+61 2 8798 2661,https://www.firstnational.com.au/pages/real-estate/office/458/first-national-real-estate-davidson,,First National Real Estate,Q122888198
 521,first_national_real_estate_au,First National Real Estate Liverpool,,Liverpool,NSW,,AU,+61 2 9734 6001,https://www.firstnational.com.au/pages/real-estate/office/521/first-national-real-estate-liverpool,,First National Real Estate,Q122888198
 3942555,forcast_au,Forcast Chipping Norton Outlet,,Chipping Norton,NSW,,AU,+61 2 9755 3469,,Mo-Fr 09:00-17:00; Sa 10:00-17:00; Su 10:00-16:00,Forcast,Q118384540
 3942565,forcast_au,Forcast Fashionspree Liverpool,,Liverpool,NSW,,AU,+61 2 9600 8467,,Mo-We 10:00-18:00; Th 10:00-21:00; Fr-Su 10:00-18:00,Forcast,Q118384540
 3942557,forcast_au,Forcast Liverpool,,Liverpool,NSW,,AU,+61 2 9821 2580,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Forcast,Q118384540
 014-2001,forever_new,Forever New - Liverpool,,Liverpool,NSW,,AU,+61 2 9602 5366,,Mo 09:00-17:00; Tu-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Forever New,Q119221929
+21LI,forty_winks_au,Forty Winks Liverpool,,Liverpool (Casula) ,New South Wales,,AU,+61 2 9824 2133,https://www.fortywinks.com.au/store-finder/nsw/liverpool,Mo-Su 09:00-17:00,Forty Winks,Q106283438
+109,freedom_furniture,Freedom - Casula,,Casula,New South Wales,,AU,+61 2 9824 1258,https://www.freedom.com.au/store-finder/stores/109,Mo-We 09:00-17:30; Th 09:00-20:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Freedom Furniture,Q5500546
 697,gloria_jeans_coffees_au,Gloria Jean’s Coffees  Chipping Norton,Shop T5A Chipping Norton Market Plaza,CHIPPING NORTON,NSW,,AU,+61 2 9727 0208,,,Gloria Jean's Coffees,Q2666365
 1181,gloria_jeans_coffees_au,Gloria Jean’s Coffees Casula Mall,"Kiosk 3, Casula Mall Shopping Centre",Casula,NSW,,AU,+61 2 8798 3491,,,Gloria Jean's Coffees,Q2666365
 78,greencross_au,Hoxton Park,,Prestons,NSW,,AU,+61 2 9607 9173,https://www.petbarn.com.au/store-finder/hoxton-park,Mo-We 09:00-18:00; Th 09:00-19:00; Fr 09:00-18:00; Sa 08:30-17:00; Su 09:00-17:00,Petbarn,Q104746468
 315,greencross_au,Casula,,Casula,NSW,,AU,+61 2 9146 1140,https://www.petbarn.com.au/store-finder/casula,Mo-We 08:30-18:00; Th 08:30-21:00; Fr 08:30-18:00; Sa 08:30-17:00; Su 09:00-17:00,Petbarn,Q104746468
 946,guzmany_gomez,Casula,,Casula,NSW,,AU,+61 2 8004 3307,https://www.guzmanygomez.com.au/locations/Casula/,Mo-Su 07:00-24:00,Guzman y Gomez,Q23019759
+11478,habitania_au,Habitania Liverpool,"Shop 147-148, Westfield Liverpool, Macquarie Street",Liverpool,New South Wales,,AU,+61 2 9600 9997,,Mo-We 09:30-05:30; Th 09:30-09:00; Fr 09:30-05:30; Sa 09:00-05:00; Su 10:00-04:00,Habitania,Q117923291
+76,hairhouse_au,Hairhouse Liverpool,,Liverpool,New South Wales,,AU,+61 2 9600 9377,https://www.hairhouse.com.au/stores/liverpool,Mo-Sa 09:00-17:30,Hairhouse,Q118383855
 208,house_au,House Bed & Bath Fashion Spree Liverpool,,Warwick Farm,NSW,,AU,+61 2 7229 5399,https://www.house.com.au/stores/house-bed-bath-fashion-spree-liverpool,Mo-Su 10:00-18:00,House,Q117921987
 227,house_au,House Fashion Spree Liverpool,,Warwick Farm,NSW,,AU,+61 2 8014 5416,https://www.house.com.au/stores/house-fashion-spree-liverpool,Mo-We 10:00-18:00; Th 10:00-21:00; Fr-Su 10:00-18:00,House,Q117921987
 229,house_au,House Casula,,Casula,NSW,,AU,+61 2 8014 5467,https://www.house.com.au/stores/house-casula,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,House,Q117921987
@@ -140,20 +151,32 @@ casula,lj_hooker_au_nz,LJ Hooker Casula,,CASULA,NSW,,AU,+61 2 9601 8333,https://
 9501044,mcdonalds_qstore,LIVERPOOL MEGA CENTRE NSW,,Liverpool,NSW,,AU,+61 2 9821 2423,,24/7,McDonald's,Q38076
 9501957,mcdonalds_qstore,"Warwick Farm, NSW",,Warwick Farm,NSW,,AU,+61 2 8777 6900,,24/7,McDonald's,Q38076
 https://www.mcgrath.com.au/offices/301-liverpool,mcgrath_au,McGrath Liverpool,,Liverpool,NSW,,AU,+61 2 9824 1100,https://www.mcgrath.com.au/offices/301-liverpool,Mo-Fr 09:00-17:30,McGrath,Q105290661
+GS0004100,mercedes_benz,Peter Warren Automotive Pty Ltd,,Warwick Farm,New South Wales,,AU,+61 2 9828 8002,http://www.mbpeterwarrenautomotive.com.au,Mo-Fr 08:30-17:30; Sa 09:00-17:00,Mercedes-Benz,Q36008
 766,myhouse_au,MYHOUSE - Liverpool,,Liverpool,NSW,,AU,+61 2 9824 2000,https://myhouse.com.au/stores/myhouse-liverpool,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,MyHouse,Q28854270
 207,neverland_au,Liverpool,,Liverpool,NSW,,AU,,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Neverland,Q117747218
 NMA30411,nissan_europe,Liverpool Nissan,,LIVERPOOL,NSW,,AU,+61 2 9731 5200,http://www.liverpoolnissan.com.au,,Nissan,Q20165
+54,novo_au,Novo Liverpool,,Liverpool,New South Wales,,AU,+61 2 9601 0866,,,NOVO,Q120669012
 68,nutrition_warehouse_au,Liverpool,,Liverpool,NSW,,AU,+61 2 8798 6974,https://www.nutritionwarehouse.com.au/pages/liverpool-vitamins-and-supplements,Mo-We 09:00-17:30; Th 09:00-18:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-16:00,Nutrition Warehouse,Q117747424
 W275,officeworks_au,Casula Officeworks,,Casula,NSW,,AU,+61 2 9426 6000,https://www.officeworks.com.au/shop/officeworks/storepage/W275/NSW/Casula,Mo-Fr 07:00-21:00; Sa 08:00-18:00; Su 09:00-18:00,Officeworks,Q7079486
 W212,officeworks_au,Liverpool Officeworks,,Liverpool,NSW,,AU,+61 2 9612 5300,https://www.officeworks.com.au/shop/officeworks/storepage/W212/NSW/Liverpool,Mo-Fr 07:00-21:00; Sa 08:00-18:00; Su 09:00-18:00,Officeworks,Q7079486
 OF2417,oporto_au,Liverpool Westfield,,Liverpool,NSW,,AU,+61 2 7203 5230,https://www.oporto.com.au/locations/liverpool-westfield,Mo-We 09:30-18:30; Th 09:30-22:00; Fr-Su 09:30-18:30,Oporto,Q4412342
 OF2900,oporto_au,Liverpool Mega Centre,,Liverpool,NSW,,AU,+61 2 9602 1766,https://www.oporto.com.au/locations/liverpool-mega-centre,Mo-We 08:00-02:00; Th 08:00-00:00; Fr-Su 00:01-24:00,Oporto,Q4412342
 OF2804,oporto_au,Casula,,Casula,NSW,,AU,+61 2 9600 9677,https://www.oporto.com.au/locations/casula,Mo-Th 09:00-23:00; Fr-Sa 09:00-00:00; Su 09:00-23:00,Oporto,Q4412342
+1150,otr_au,OTR Prestons,,Prestons,New South Wales,,AU,,https://www.otr.com.au/locations/prestons-1---5-yato-rd/otr-prestons/,,OTR,Q116394019
 2068,pillow_talk_au,Casula,,Casula,NSW,,AU,+61 2 9602 0210,,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Pillow Talk,Q120648495
 197,price_attack_au,Liverpool,,Liverpool,NSW,,AU,+61 7 3215 6000,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 10:00-16:00,Price Attack,Q117747512
 https://www.qbd.com.au/locations/liverpool/,qbd_books_au,QBD Books - Liverpool,,Liverpool,NSW,,AU,+61 2 8711 4626,https://www.qbd.com.au/locations/liverpool/,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,QBD Books,Q7270909
+3099,ray_white_au_nz,Ray White Liverpool,,Liverpool,New South Wales,,AU,+61 2 9822 5761,raywhiteliverpool.com.au,,Ray White,Q81077729
 2707,red_rooster_au,Red Rooster Lurnea Hoxton Park Road,,Lurnea,NSW,,AU,+61 2 7923 5673,https://redrooster.com.au/locations/lurnea/,Mo-Tu 09:00-22:00; We 09:00-23:00; Th-Sa 09:00-24:00; Su 09:00-22:00,Red Rooster,Q376466
 2761,red_rooster_au,Red Rooster Moorebank,,Moorebank,NSW,,AU,+61 2 9600 8371,https://redrooster.com.au/locations/moorebank/,Mo-Su 10:00-22:00,Red Rooster,Q376466
+JB-102,retail_apparel_group,Johnny Bigg Liverpool,"Shop 208/9, Westfield Liverpool, Macquarie St",Liverpool,New South Wales,,AU,+61 2 9121 3991,https://www.johnnybigg.com.au/au/store/liverpool,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Johnny Bigg,Q113469024
+JB-104,retail_apparel_group,Johnny Bigg Fashion Spree Liverpool,"Shop 31, Fashion Spree Outlet Centre, 5 Viscount Place",Warwick Farm,New South Wales,,AU,+61 2 7923 5640,https://www.johnnybigg.com.au/au/store/warwick-farm,Mo-We 10:00-18:00; Th 10:00-21:00; Fr-Sa 10:00-18:00,Johnny Bigg,Q113469024
+TC-128,retail_apparel_group,Tarocash Liverpool,"Shop 2067, Westfield Liverpool, Macquarie Street",Liverpool,New South Wales,,AU,+61 2 9121 3989,https://www.tarocash.com.au/au/store/liverpool,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Tarocash,Q7686519
+TC-164,retail_apparel_group,Tarocash Warwick Farm,"Shop 43, Fashion Spree Outlet Centre, 5 Viscount Place",Warwick Farm,New South Wales,,AU,+61 2 7923 5641,https://www.tarocash.com.au/au/store/warwick-farm,Mo-We 10:00-18:00; Th 10:00-21:00; Fr-Su 10:00-18:00,Tarocash,Q7686519
+YD-611,retail_apparel_group,yd. Liverpool,"Shop 1 275/76, Westfield Liverpool, Macquarie Street",Liverpool,New South Wales,,AU,+61 2 9824 0742,https://www.yd.com.au/au/store/liverpool,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,yd.,Q113469019
+YD-647,retail_apparel_group,yd. Warwick Farm Outlet,"Shop 24, Fashion Spree Outlet, 2-20 Orange Grove Rd",Liverpool,New South Wales,,AU,+61 2 7923 5642,https://www.yd.com.au/au/store/warwick_farm_outlet,Mo-We 10:00-18:00; Th 10:00-21:00; Fr-Su 10:00-18:00,yd.,Q113469019
+CN-116,retail_apparel_group,Connor Liverpool,"Shop 242/43 Westfield Liverpool, Macquarie Street",Liverpool,New South Wales,,AU,+61 2 9121 3990,https://www.connor.com.au/au/store/liverpool,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Connor,Q113468988
+CN-155,retail_apparel_group,Connor Warwick Farm DFO,Shop 48 Fashion Spree 5 Viscount Place,Warwick Farm,New South Wales,,AU,+61 2 7923 5639,https://www.connor.com.au/au/store/warwick-farm-dfo,Mo-We 10:00-18:00; Th 10:00-21:00; Fr-Su 10:00-18:00,Connor,Q113468988
 213,rsea_safety_au,RSEA Safety Casula,,Casula,NSW,,AU,+61 2 9717 5011,https://www.rsea.com.au/store-locator/nsw/casula,Mo-We 08:00-17:30; Th 08:00-18:00; Fr 08:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,RSEA Safety,Q122418895
 2308,seven_eleven_au,Lurnea,,Lurnea,NSW,,AU,+61 2 9607 4175,,24/7,7-Eleven,Q259340
 2182,seven_eleven_au,Casula,,Casula,NSW,,AU,+61 2 9607 2127,,24/7,7-Eleven,Q259340
@@ -169,6 +192,8 @@ Liverpool,shaver_shop,Liverpool,,Liverpool,NSW,,AU,+61 2 9824 3022,https://www.s
 10110772,shell,SHELL COLES EXPRESS CASULA,,CASULA,NSW,,AU,+61 2 9883 0656,https://find.shell.com/au/fuel/10110772-shell-coles-express-casula,,Shell,Q110716465
 10121887,shell,SHELL OTR PRESTONS,,PRESTONS,NSW,,AU,+61 2 8200 5757,https://find.shell.com/au/fuel/10121887-shell-otr-prestons,24/7,Shell,Q110716465
 959-23181,skoda,"Peter Warren Škoda, Warwick Farm, Sydney (NSW)",,,NSW,,AU,,,,Skoda,Q29637
+3196,snap_fitness,Liverpool,"Shop 4, 138-140 Elizabeth Drive",Liverpool,New South Wales,,AU,+61 457 897 214,https://www.snapfitness.com/au/gyms/liverpool,24/7,Snap Fitness,Q7547254
+2931,snap_fitness,Casula,629-631 Hume Highway,Casula,New South Wales,,AU,+61 434 692 442,https://www.snapfitness.com/au/gyms/casula,24/7,Snap Fitness,Q7547254
 NCLA,spendless_au,Casula,,Casula,NSW,,AU,+61 2 9600 8169,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Spendless,Q120668938
 NLIV,spendless_au,Liverpool,,Liverpool,NSW,,AU,+61 2 9600 6830,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Spendless,Q120668938
 2275,sportsgirl_au,LIVERPOOL,,Liverpool,NSW,,AU,+61 2 9821 1464,/store-locator/nsw/liverpool-2275,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Sportsgirl,Q7579970
@@ -178,9 +203,12 @@ https://stores.superdry.com/#1022497323,superdry,Superdry  Liverpool,,Liverpool,
 2378,suzanne_grae_au,Liverpool,,Liverpool,NSW,,AU,+61 2 9602 3435,/store-locator/nsw/liverpool-2378,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Suzanne Grae,Q117747672
 JPVC,telstra_au,Liverpool,,Liverpool,NSW,,AU,+61 1800 721 928,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Telstra,Q721162
 3692,terry_white_chemmart_au,TerryWhite Chemmart Liverpool,,Liverpool,NSW,,AU,+61 2 8798 5588,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-liverpool,Mo-Fr 09:00-18:00; Sa 09:00-16:00,Terry White Chemmart,Q24089773
+8796390948887,thebodyshop,Liverpool,,Liverpool,New South Wales,,AU,,https://www.thebodyshop.com/en-au/store-details/liverpool/8610,,The Body Shop,Q837851
 9,the_cheesecake_shop,Casula,"2/562 Hume Highway, Casula, NSW, 2170",,NSW,,AU,+61 2 9821 4633,https://www.cheesecake.com.au/find-bakery/casula/,Mo-Sa 09:00-20:00; Su 10:00-19:00,The Cheesecake Shop,Q117717103
 TCCAUS0137,the_coffee_club_au,TCC - Liverpool,"Shop 1074 Westfield Liverpool, George St, Liverpool, NSW, Australia, 2170",Liverpool,NSW,,AU,+61 2 9734 5201,https://coffeeclub.com.au/pages/store-details?country=Australia&name=liverpool,Mo-We 08:00-17:30; Th 08:00-21:00; Fr-Sa 08:00-17:30; Su 08:00-17:00,The Coffee Club,Q7726599
 https://www.thegoodguys.com.au/casula,the_good_guys_au,The Good Guys Casula,,Casula,NSW,,AU,+61 2 9827 1000,https://www.thegoodguys.com.au/casula,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,The Good Guys,Q7737217
+74,tommy_hilfiger_au_nz,Liverpool Fashion Spree,"Shop 3, 5 Viscount Place, Liverpool, NSW, 2170",Fairfield,New South Wales,,AU,+61 2 8336 6330,https://au.tommy.com/store/liverpool-fashion-spree,Mo-Th 10:00-18:00; Fr 10:00-21:00; Sa-Su 10:00-18:00,Tommy Hilfiger,Q634881
+679,total_tools_au,Total Tools Hoxton Park,,Prestons,New South Wales,,AU,+61 2 8107 5900,https://www.totaltools.com.au/storelocator/hoxton-park,Mo-We 06:30-17:30; Th 06:30-19:30; Fr 06:30-17:30; Sa 08:00-17:00; Su 09:00-17:00,Total Tools,Q116779059
 2235,tradelink_au,Moorebank,"2/52 Heathcote Road, Moorebank NSW 2170",Moorebank,NSW,,AU,+61 2 8784 7740,,Mo-Fr 06:30-16:30,Tradelink,Q120648432
 af6c9656-3294-4980-8a5d-f0e3783da194,travelex,"Westfield Shopping Centre, Liverpool","Shop K2013, Westfield Shopping Centre, Liverpool, 2170",Liverpool,NSW,,AU,+61 2 9600 6574,liverpool/0279,,Travelex,Q2337964
 216,ultra_tune_au,Ultra Tune Liverpool,,LIVERPOOL,NSW,,AU,+61 2 9601 4011,https://www.ultratune.com.au/store/ultra-tune-liverpool,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Ultra Tune,Q29025649
@@ -192,11 +220,13 @@ af6c9656-3294-4980-8a5d-f0e3783da194,travelex,"Westfield Shopping Centre, Liverp
 ,visa,,,PRESTONS,NSW,,AU,,,,,
 ,visa,,,CASULA,NSW,,AU,,,,,
 ,visa,,,CASULA,NSW,,AU,,,,,
+,visa,,,CASULA,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,CASULA,NSW,,AU,,,,,
 ,visa,,,CASULA,NSW,,AU,,,,,
 ,visa,,,LURNEA,NSW,,AU,,,,,
 ,visa,,,LURNEA,NSW,,AU,,,,,
 ,visa,,,CASULA,NSW,,AU,,,,,
+,visa,,,LURNEA,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,CASULA,NSW,,AU,,,,,
 ,visa,,,LURNEA,NSW,,AU,,,,,
 ,visa,,,LURNEA,NSW,,AU,,,,,
@@ -217,6 +247,7 @@ af6c9656-3294-4980-8a5d-f0e3783da194,travelex,"Westfield Shopping Centre, Liverp
 ,visa,,,LIVERPOOL,NSW,,AU,,,,,
 ,visa,,,MOUNT PRITCHARD,NSW,,AU,,,,,
 ,visa,,,LIVERPOOL,NSW,,AU,,,,,
+,visa,,,LIVERPOOL,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,LIVERPOOL,NSW,,AU,,,,,
 ,visa,,,MOUNT PRITCHARD,NSW,,AU,,,,,
 ,visa,,,LIVERPOOL,NSW,,AU,,,,,
@@ -232,8 +263,10 @@ af6c9656-3294-4980-8a5d-f0e3783da194,travelex,"Westfield Shopping Centre, Liverp
 ,visa,,,LIVERPOOL,NSW,,AU,,,,,
 ,visa,,,LIVERPOOL,NSW,,AU,,,,,
 ,visa,,,LIVERPOOL,NSW,,AU,,,,,
+,visa,,,LIVERPOOL,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,LIVERPOOL,NSW,,AU,,,,,
 ,visa,,,MT PRITCHARD,NSW,,AU,,,,,
+,visa,,,MOOREBANK,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,LIVERPOOL,NSW,,AU,,,,,
 ,visa,,,WARWICK FARM,NSW,,AU,,,,,
 ,visa,,,WARWICK FARM,NSW,,AU,,,,,

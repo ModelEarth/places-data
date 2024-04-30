@@ -2,11 +2,11 @@ State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,2
 UNKNOWN,alamo,Tivat,1
 UNKNOWN,alamo,Podgorica,1
-PODGORICA,audi,Podgorica,1
-TIVAT,avis,Tivat,1
-PODGORICA,avis,Podgorica,2
+16,audi,Podgorica,1
+19,avis,Tivat,1
+16,avis,Podgorica,2
 UNKNOWN,bmw_group,Podgorica,1
-PODGORICA,dan_john,Podgorica,1
+16,dan_john,Podgorica,1
 UNKNOWN,dan_john,Budva,1
 UNKNOWN,enterprise,Tivat,1
 UNKNOWN,enterprise,Herceg Novi,3
@@ -20,10 +20,10 @@ UNKNOWN,jasmil,unknown,4
 UNKNOWN,lhw,Reževići,1
 UNKNOWN,lhw,Radovici,1
 UNKNOWN,lukoil,Herceg Novi,1
-PODGORICA,lukoil,Podgorica,2
-BUDVA,lukoil,Budva,1
-ULCINJ,lukoil,Ulcinj,1
-BIJELOPOLJE,lukoil,Bijelo Polje,1
+16,lukoil,Podgorica,2
+05,lukoil,Budva,1
+20,lukoil,Ulcinj,1
+04,lukoil,Bijelo Polje,1
 UNKNOWN,lukoil,Podgorica,1
 OPSTINAKOLASIN,lukoil,Kolasin,1
 UNKNOWN,man_truck_and_bus,Tivat,2
@@ -172,11 +172,11 @@ MONTENEGRO,visa,CETINJE,2
 UNKNOWN,visa,CETINJE,4
 02_JUG,visa,CETINJE,1
 MONTENEGRO,visa,PODGORICA,32
-01_PODGORICA,visa,PODGORICA,26
-01_PODGORICA,visa,SPUZ,1
+16,visa,PODGORICA,26
+16,visa,SPUZ,1
 UNKNOWN,visa,DANILOVGRAD,2
 MONTENEGRO,visa,DANILOVGRAD,2
-01_PODGORICA,visa,DANILOVGRAD,1
+16,visa,DANILOVGRAD,1
 MONTENEGRO,visa,NIKSIC,7
 03_SJEVER,visa,NIKSIC,3
 UNKNOWN,visa,NIKŠIĆ,2

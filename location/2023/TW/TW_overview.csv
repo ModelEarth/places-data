@@ -25,32 +25,32 @@ UNKNOWN,adidas,Taipei,1
 臺北市,anytime_fitness,Taipei,1
 台北市,apple,台北市,2
 TXG,ashley_furniture,Taichung,1
-TAIPEI,audi,Taipei City,7
-TAIPEI,audi,New Taipei City,1
-TAIPEI,audi,New Taipei CIty,1
-TAIWAN,audi,Taoyuan City,1
-TAIWAN,audi,Hsinchu City,1
-TAIWAN,audi,Hualien County,1
-TAIWAN,audi,Taichung City,3
-TAIWAN,audi,Changhua County,1
-TAIWAN,audi,Tainan City,1
-KAOHSIUNG,audi,Kaohsiung City,2
-TAIWAN,audi,Kaohsiung City,1
+TPE,audi,Taipei City,7
+TPE,audi,New Taipei City,1
+TPE,audi,New Taipei CIty,1
+TNN,audi,Taoyuan City,1
+TNN,audi,Hsinchu City,1
+TNN,audi,Hualien County,1
+TNN,audi,Taichung City,3
+TNN,audi,Changhua County,1
+TNN,audi,Tainan City,1
+KHH,audi,Kaohsiung City,2
+TNN,audi,Kaohsiung City,1
 NEIHUDIST,avis,Taipei City,1
-NANGANDIST,avis,Taipei City,1
+NAN,avis,Taipei City,1
 XINYIDIST,avis,Taipei City,1
 BEITOUDIST,avis,Taipei City,1
-BANQIAODIST,avis,New Taipei City,1
+MIA,avis,New Taipei City,1
 WESTDIST,avis,Taichung,1
-DAYUANDISTNORTHSIDEOFT2,avis,Taoyuan City,1
-TAITUNGCITY,avis,Taitung County,1
+TAO,avis,Taoyuan City,1
+TTT,avis,Taitung County,1
 NO26GAOTIEEAST1STRD,avis,Taichung City,1
 HUSITOWNSHIP,avis,Penghu,1
-CHINHUTOWNSHIP,avis,Kinmen,1
-NO62YANHAI1STRD,avis,Kaohsiung City,1
-SHOUFENGTOWNSHIP,avis,Hualien County,1
-HUALIENCITYHUALIENCOUNTY,avis,Hualien City,1
-XINCHENGTOWNSHIP,avis,Hualien,1
+HSQ,avis,Kinmen,1
+ILA,avis,Kaohsiung City,1
+HUA,avis,Hualien County,1
+HUA,avis,Hualien City,1
+KIN,avis,Hualien,1
 UNKNOWN,bmw_group,New Taipei City,3
 UNKNOWN,bmw_group,Taipei City,9
 UNKNOWN,bmw_group,Chiayi City,1
@@ -60,19 +60,19 @@ UNKNOWN,bmw_group,Taichung City,4
 UNKNOWN,bmw_group,Taoyuan County,3
 UNKNOWN,bmw_group,Changhua County,1
 UNKNOWN,bmw_group,Kaohsiung City,2
-KAOHSIUNGCITY,bmw_group,Qianzhen,1
-TAIWAN,bmw_group,Taichung City,1
+KHH,bmw_group,Qianzhen,1
+TNN,bmw_group,Taichung City,1
 UNKNOWN,bmw_group,Tainan City,2
-TAIWAN,bmw_group,Taipei City,1
+TNN,bmw_group,Taipei City,1
 UNKNOWN,bmw_group,Hualien County,1
-TAOYUAN,bmw_group,Taoyuan City,1
-TAIPEICITY,bmw_group,Taipei,1
+TAO,bmw_group,Taoyuan City,1
+TPE,bmw_group,Taipei,1
 UNKNOWN,bmw_group,Pingtung County,1
-YILANCOUNTY,bmw_group,Yilan,1
-NORTHERNTAIWAN,botteg_aveneta,Taipei,8
-CENTRALTAIWAN,botteg_aveneta,Taichung,1
-SOUTHERNTAIWAN,botteg_aveneta,Kaohsiung,1
-SOUTHWESTERNTAIWAN,botteg_aveneta,Tainan,1
+ILA,bmw_group,Yilan,1
+TNN,botteg_aveneta,Taipei,8
+TNN,botteg_aveneta,Taichung,1
+TNN,botteg_aveneta,Kaohsiung,1
+TNN,botteg_aveneta,Tainan,1
 UNKNOWN,carrefour_tw,台北市,70
 UNKNOWN,carrefour_tw,台中市,28
 UNKNOWN,carrefour_tw,嘉義市,5
@@ -104,7 +104,7 @@ TW,ernst_young,Hsinchu,1
 高雄市,fossil,大樹區,1
 新北,fossil,林口區,1
 UNKNOWN,geox,TAIPEI OUTLET,1
-TAIPEI,google_offices,unknown,1
+TPE,google_offices,unknown,1
 UNKNOWN,hilton,unknown,1
 UNKNOWN,hm,Taipei,3
 UNKNOWN,hm,Kaohsiung,3
@@ -113,8 +113,8 @@ UNKNOWN,hm,Hsinchu,1
 UNKNOWN,hm,Taoyuan,1
 UNKNOWN,hm,Hualien,1
 UNKNOWN,hm,Tainan,2
-TAIWAN,hooters,Hsinchu,1
-TAIPEI,hooters,unknown,2
+TNN,hooters,Hsinchu,1
+TPE,hooters,unknown,2
 TWN,hugo_boss,Taoyuan City (Taiwan Region / 台灣地區),1
 TWN,hugo_boss,New Taipei City (Taiwan Region / 台灣地區),1
 TPE,hugo_boss,Taipei City (Taiwan Region / 台灣地區),8
@@ -126,16 +126,16 @@ TWN,hugo_boss,Tainan City (Taiwan Region / 台灣地區),1
 TPE,hugo_boss,Tainan (Taiwan Region / 台灣地區),1
 KSH,hugo_boss,Kaohsiung City (Taiwan Region / 台灣地區),3
 KSH,hugo_boss,Kaohsiung (Taiwan Region / 台灣地區),1
-TAIPEI,ikks,TAIPEI CITY,1
+TPE,ikks,TAIPEI CITY,1
 ASIAPACIFIC,jll,"Taiwan, China",1
 ASIAPACIFIC,jll,China,1
 UNKNOWN,little_free_library,Taipei,1
-NEWTAIPEICITY,little_free_library,Xindian Dist.,1
+TPE,little_free_library,Xindian Dist.,1
 台灣,little_free_library,Taoyuan City,1
-TAIWAN,little_free_library,Kaohsiung,1
-TAIWAN,louisa_coffee,Hsinchu,1
-TAIPEI,louisa_coffee,unknown,1
-TAIPEICITY,lovisa,Taipei City,1
+TNN,little_free_library,Kaohsiung,1
+TNN,louisa_coffee,Hsinchu,1
+TPE,louisa_coffee,unknown,1
+TPE,lovisa,Taipei City,1
 UNKNOWN,man_truck_and_bus,Singapore ,1
 UNKNOWN,man_truck_and_bus,Guishan Dist. Taoyuan City,1
 UNKNOWN,man_truck_and_bus,"Renwu Dist., Kaohsiung City ",1
@@ -148,27 +148,26 @@ UNKNOWN,maserati,TAIPEI,1
 UNKNOWN,maserati,KAOHSIUNG,1
 UNKNOWN,maserati,Taichung,1
 UNKNOWN,maserati,TAICHUNG,1
-TAIPEICITY,mercedes_benz,Taipei City,9
-TAOYUANCOUNTY,mercedes_benz,Taoyuan City,2
-HSINCHUCITY,mercedes_benz,Hsinchu City,1
-NEWTAIPEICITY,mercedes_benz,New Taipei City,2
-KAOHSIUNGCITY,mercedes_benz,Kaohsiung City,4
+TPE,mercedes_benz,Taipei City,9
+TAO,mercedes_benz,Taoyuan City,3
+HSQ,mercedes_benz,Hsinchu City,1
+TPE,mercedes_benz,New Taipei City,2
+KHH,mercedes_benz,Kaohsiung City,4
 台南市,mercedes_benz,Tainan City,1
-TAINANCITY,mercedes_benz,Tainan City,1
-TAICHUNGCITY,mercedes_benz,Taichung City,5
-CHIAYICOUNTY,mercedes_benz,Chiayi County,1
-TAOYUANCITY,mercedes_benz,Taoyuan City,1
-CHANGHUACOUNTY,mercedes_benz,Changhua County,1
-YILANCOUNTY,mercedes_benz,Yilan County,1
-CHANGHUACOUNTY,mercedes_benz,Chunghwa County,1
-HUALIENCOUNTY,mercedes_benz,HuaLien County,1
-TAIPEI,meta,unknown,1
-台湾,nike,新竹縣,1
-台湾,nike,台北市,3
-台湾,nike,桃園市,1
-台湾,nike,台中市,1
-台湾,nike,新北市,1
-台湾,nike,高雄市,1
+TNN,mercedes_benz,Tainan City,1
+TXG,mercedes_benz,Taichung City,5
+CYQ,mercedes_benz,Chiayi County,1
+CHA,mercedes_benz,Changhua County,1
+ILA,mercedes_benz,Yilan County,1
+CHA,mercedes_benz,Chunghwa County,1
+HUA,mercedes_benz,HuaLien County,1
+TPE,meta,unknown,1
+TNN,nike,新竹縣,1
+TNN,nike,台北市,3
+TNN,nike,桃園市,1
+TNN,nike,台中市,1
+TNN,nike,新北市,1
+TNN,nike,高雄市,1
 台北市,pizza_hut_tw,中正區,4
 台北市,pizza_hut_tw,大同區,2
 台北市,pizza_hut_tw,中山區,5
@@ -353,14 +352,14 @@ HL,skoda,unknown,1
 YL,skoda,unknown,1
 KH1,skoda,unknown,1
 KH2,skoda,unknown,1
-HUALIENCOUNTY,smart,HuaLien County,1
-TAIPEICITY,smart,Taipei City,1
-TAOYUANCITY,smart,Taoyuan City,1
-TAICHUNGCITY,smart,Taichung City,1
-TAINANCITY,smart,Tainan City,1
-KAOHSIUNGCITY,smart,Kaohsiung City,1
+HUA,smart,HuaLien County,1
+TPE,smart,Taipei City,1
+TAO,smart,Taoyuan City,1
+TXG,smart,Taichung City,1
+TNN,smart,Tainan City,1
+KHH,smart,Kaohsiung City,1
 ,snap_fitness,Hsinchu City,1
-HSINCHU,snap_fitness,Zhubei City,1
+HSQ,snap_fitness,Zhubei City,1
 UNKNOWN,subway_tw,unknown,128
 UNKNOWN,timberland,Taichung,3
 UNKNOWN,timberland,Tainan,2
@@ -484,18 +483,18 @@ UNKNOWN,visa,CHUGHO,1
 UNKNOWN,visa,YUNBO,1
 UNKNOWN,visa,YI LAN,1
 UNKNOWN,visa,HUA LIEN,1
-TAIWANROC,western_union,Changhua County,1
-TAIWANROC,western_union,Hsinchu City,2
-TAIWANROC,western_union,New Taipei City,2
-TAIWANROC,western_union,Taipei,4
-TAIWANROC,western_union,New Taipei,3
-TAIWANROC,western_union,Taoyuan City,1
-TAIWANROC,western_union,Taichung City,1
-TAIWANROC,western_union,Taoyuan,2
-TAIWANROC,western_union,Chia Yi County,8
-TAIWANROC,western_union,Yunlin County,6
-TAIWANROC,western_union,Tainan,19
-TAIWANROC,western_union,Kaohsiung,3
-TAIWANROC,western_union,Kaohsiung City,2
-TAIWANROC,western_union,Taichung,2
-TAIWANROC,western_union,Chiayi City,2
+TNN,western_union,Changhua County,1
+TNN,western_union,Hsinchu City,2
+TNN,western_union,New Taipei City,2
+TNN,western_union,Taipei,4
+TNN,western_union,New Taipei,3
+TNN,western_union,Taoyuan City,1
+TNN,western_union,Taichung City,1
+TNN,western_union,Taoyuan,2
+TNN,western_union,Chia Yi County,8
+TNN,western_union,Yunlin County,6
+TNN,western_union,Tainan,19
+TNN,western_union,Kaohsiung,3
+TNN,western_union,Kaohsiung City,2
+TNN,western_union,Taichung,2
+TNN,western_union,Chiayi City,2

@@ -1,5 +1,6 @@
 City,Place Name,Zipcode,Name
 Benevento,arcaplanet_it,,unknown,Arcaplanet
+San Benedetto del Tronto,avis,,unknown,Avis Italy San Benedetto del Tronto
 CEPPALONI,bmw_group,,unknown,PINAUTO GROUP S.r.l. PINAUTO
 unknown,conad_it,VIA APPIA KM. 234400 SNC 82010 ARPAIA,unknown,Conad
 unknown,conad_it,VIA TROCIANO SNC 82011 AIROLA,unknown,Conad City
@@ -23,6 +24,7 @@ unknown,conad_it,VIA S.ROCCO 3 82027 PONTELANDOLFO,unknown,Conad
 unknown,conad_it,VIA PRINC.MARIA DI PIEMONTE 64 82029 SAN MARCO DEI CAVOTI,unknown,Conad City
 unknown,conad_it,CORSO MUNICIPIO 94 82020 CIRCELLO,unknown,unknown
 unknown,conad_it,ZONA P.I.P. SNC 82028 SAN BARTOLOMEO IN GALDO,unknown,Conad
+San Vito,dan_john,,unknown,DAN JOHN BENEVENTO - CC BUONVENTO
 Benevento,gamestop_it,,unknown,BENEVENTO
 SANT'ARCANGELO TRIMONTE,moneygram,,unknown,POSTE ITALIANE
 BENEVENTO,moneygram,,unknown,SERVIZI SANNITI
@@ -40,6 +42,7 @@ SOLOPACA,q8_italia,,unknown,Q8
 CEPPALONI,q8_italia,,unknown,Q8
 unknown,remax_it,Via del Pomerio 45 82100 Benevento BN Italia,unknown,RE/MAX The Wall
 unknown,skoda,,unknown,CAVUOTO S.R.L.
+San Benedetto del Tronto,tigota_it,,unknown,Tigotà
 SAN SALVATORE TELESINO,visa,,unknown,unknown
 BENEVENTO,visa,,unknown,unknown
 ARPAIA,visa,,unknown,unknown
@@ -103,3 +106,10 @@ FOIANO DI VAL FORTORE,visa,,unknown,unknown
 BASELICE,visa,,unknown,unknown
 SAN BARTOLOMEO IN GALDO,visa,,unknown,unknown
 CASTELVETERE IN VAL FORTORE,visa,,unknown,unknown
+San Salvatore Telesino,western_union,,unknown,DI MASSA LUCIANO
+Telese Terme,western_union,,unknown,DE CENZO FELICIANO
+Montesarchio,western_union,,unknown,LA TORRE SRL
+Amorosi,western_union,,unknown,TABACCHI E VALORI BOLLATI
+Arpaia,western_union,,unknown,IZZO CARMINE
+Airola,western_union,,unknown,MIGLIORE JULIA CARMEN
+Sant Agata De Goti,western_union,,unknown,TERRE DI MADELGRIMA DI PASQUALE LUBRANO

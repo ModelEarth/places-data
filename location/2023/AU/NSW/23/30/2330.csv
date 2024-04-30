@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406705,aldi_sud_au,ALDI Singleton,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/singleton/17-john-street,"Mo-We 08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr-Su 08:30-20:00",ALDI,Q41171672
 13751099,ally_fashion_au,Singleton,,Singleton,NSW,,AU,,,,Ally Fashion,Q19870623
 AU-1008,anytime_fitness,Anytime Fitness,,Singleton,NSW,,AU,+61 427 806 820,https://anytimefitness.com.au/gyms/au-1008/singleton-nsw-2330/,,Anytime Fitness,Q4778364
 RED0004190,australia_post_au,,,SINGLETON,NSW,,AU,,,,Australia Post,Q1142936
@@ -18,6 +19,7 @@ RED0004186,australia_post_au,,,BROKE,NSW,,AU,,,,Australia Post,Q1142936
 7779,bp,BP WHITTINGHAM,,WHITTINGHAM,NSW,,AU,+61 499 333 828,,24/7,BP,Q152057
 0315,bp,BP OPT MT THORLEY,,MOUNT THORLEY,NSW,,AU,+61 2 6574 6631,,24/7,BP,Q152057
 5520,bp,BP JERRYS PLAINS,,JERRYS PLAINS,NSW,,AU,+61 2 6576 4155,,24/7,BP,Q152057
+1071,carpet_court_au,Jones Carpet Court,,Singleton,New South Wales,,AU,+61 2 6571 1969,https://www.carpetcourt.com.au/stores/nsw/singleton,Mo-Fr 09:00-17:00,Carpet Court,Q117156437
 945,coles_au,Coles Singleton,,Singleton,NSW,,AU,+61 2 6575 4300,,,Coles Supermarkets,Q1108172
 7281,coles_au,Singleton,,Singleton,NSW,,AU,+61 2 6575 4600,,,1st Choice,Q4596269
 1657,coles_au,Coles Express Singleton (nsw),,Singleton,NSW,,AU,+61 2 9883 0406,,,Coles Express,Q5144653
@@ -36,6 +38,9 @@ NMA30510,nissan_europe,Singleton Nissan,,SINGLETON,NSW,,AU,+61 2 6578 8700,http:
 https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/youngville-campground,nsw_national_parks_and_wildlife_service_au,Youngville campground,,Mount Royal,NSW,,AU,+61 2 6574 5555,https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/youngville-campground,24/7,,
 https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/sheepskin-hut-campground,nsw_national_parks_and_wildlife_service_au,Sheepskin Hut campground,,Putty,NSW,,AU,+61 2 6574 5555,https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/sheepskin-hut-campground,24/7,,
 https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/blue-gums-campground,nsw_national_parks_and_wildlife_service_au,Blue Gums campground,,Big Yengo,NSW,,AU,+61 2 6574 5555,https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/blue-gums-campground,24/7,,
+1783,ray_white_au_nz,Ray White Singleton,,Singleton,New South Wales,,AU,+61 2 6572 4055,http://www.raywhitesingleton.com.au/,,Ray White,Q81077729
+2646,ray_white_au_nz,Ray White Rural Singleton,,Singleton,New South Wales,,AU,+61 2 6572 4055,http://raywhitesingleton.com.au/,,Ray White,Q81077729
+CN-146,retail_apparel_group,Connor Singleton,"Shop 04-05 Gowrie Street Mall Ground Floor Building 1, 1 Gowrie Street",Singleton,New South Wales,,AU,+61 2 7923 5631,https://www.connor.com.au/au/store/singleton,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Connor,Q113468988
 2361,seven_eleven_au,Singleton,,Singleton,NSW,,AU,+61 2 6572 4796,,24/7,7-Eleven,Q259340
 10110920,shell,SHELL COLES EXPRESS SINGLETON (NSW),,SINGLETON,NSW,,AU,+61 2 9883 0406,https://find.shell.com/au/fuel/10110920-shell-coles-express-singleton-nsw,24/7,Shell,Q110716465
 NSGL,spendless_au,Singleton,,Singleton,NSW,,AU,+61 2 6571 4234,,Mo-We 09:00-17:30; Th 09:00-20:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Spendless,Q120668938
@@ -47,6 +52,7 @@ WFI8,telstra_au,Singleton,,Singleton,NSW,,AU,+61 1800 574 924,,Mo-We 09:00-17:00
 ,visa,,,SINGLETON,NSW,,AU,,,,,
 ,visa,,,SINGLETON,NSW,,AU,,,,,
 ,visa,,,SINGLETON,NSW,,AU,,,,,
+,visa,,,SINGLETON,NEW SOUTH WALES,,AU,,,,,
 ,visa,,,SINGLETON,NSW,,AU,,,,,
 ,visa,,,SINGLETON,NSW,,AU,,,,,
 ,visa,,,MCDOUGALLS HILL,NSW,,AU,,,,,

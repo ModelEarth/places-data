@@ -1,5 +1,8 @@
 City,Place Name,Zipcode,Name
 Aprilia,arcaplanet_it,,unknown,Arcaplanet
+Pordenone,avis,,unknown,Avis Italy Pordenone
+Latina,avis,,unknown,Avis Italy Latina
+Lavagna,avis,,unknown,Avis Italy Lavagna
 LATINA,bmw_group,,unknown,MARIO MARANGONI E FIGLI SAS
 FORMIA,bmw_group,,unknown,L'AUTOMOBILE SRL
 CISTERNA DI LATINA,bmw_group,,unknown,L'AUTOMOBILE SRL
@@ -100,6 +103,7 @@ unknown,conad_it,VIA APPIA NORD KM. 507 SNC 04012 CISTERNA DI LATINA,unknown,Con
 unknown,conad_it,CORSO DELLA REPUBBLICA 78 04010 ROCCAGORGA,unknown,unknown
 unknown,conad_it,VIA DEL CORSO 6 04010 NORMA,unknown,Conad City
 unknown,conad_it,PIAZZA DELLA CROCE SNC 04010 CORI,unknown,Conad
+Cisterna di Latina (LT),deichmann,,unknown,DEICHMANN negozio Cisterna di Latina (LT) Via Delle Regioni 3
 Formia,gamestop_it,,unknown,FORMIA
 Aprilia,gamestop_it,,unknown,APRILIA
 Latina,gamestop_it,,unknown,LATINA
@@ -139,6 +143,14 @@ unknown,remax_it,Via Appia 649 04026 Minturno LT Italia,unknown,RE/MAX Rhodium
 unknown,remax_it,Via Vitruvio 49 04023 Formia LT Italia,unknown,RE/MAX Rhodium 2
 Sabaudia,shell,,unknown,Sabaudia
 unknown,skoda,,unknown,AUTOEUROPA SPA
+Lana,tigota_it,,unknown,Tigotà
+Albignasego,tigota_it,,unknown,Tigotà
+Rivarolo Canavese,tigota_it,,unknown,Tigotà
+Latina,tigota_it,,unknown,Tigotà
+Lainate,tigota_it,,unknown,Tigotà
+Cusano Milanino,tigota_it,,unknown,Tigotà
+San Felice Sul Panaro,tigota_it,,unknown,Tigotà
+Latisana,tigota_it,,unknown,Tigotà
 APRILIA,visa,,unknown,unknown
 PRIVERNO,visa,,unknown,unknown
 SEZZE,visa,,unknown,unknown
@@ -192,4 +204,25 @@ NORMA,visa,,unknown,unknown
 CORI,visa,,unknown,unknown
 TORINO,visa,,unknown,unknown
 FIORANO AL SERIO,visa,,unknown,unknown
+Cisterna Di Latina,western_union,,unknown,MIRIMIN GIUSEPPE
+Castelforte,western_union,,unknown,FRANCO ERICA GABRIELLA
+Santi Cosma E Damiano,western_union,,unknown,MARCIANO ANTONINO
+Minturno,western_union,,unknown,ROTONDO PASQUALE
+Roccasecca Dei Volsci,western_union,,unknown,GIOVANNELLI SIMONE
+Itri,western_union,,unknown,MANZO MAURO
+Roccagorga,western_union,,unknown,TRENTA 2 DI MENAREI INES
+Cori,western_union,,unknown,VECCHIA CORI SOCIETA COOPERATIVA
+Norma,western_union,,unknown,MARINUCCI GIANPIERO
+Formia,western_union,,unknown,ALESSANDRO SALVATORE VIAGGI
+Priverno,western_union,,unknown,DI ERRE SERVICES DI D ATINO ROBERTO
+Fondi,western_union,,unknown,FORCINA ENZO AND LUCA SNC
+Gaeta,western_union,,unknown,VENEZIANO GIANCARLO
+Latina,western_union,,unknown,TABACCHERIA PASINI DI PASINI PATRIZIA
+Sezze,western_union,,unknown,ROBIBARO MAURIZIO
+Sermoneta,western_union,,unknown,NANNI ROBERTO
+Terracina,western_union,,unknown,SINGH GURMUKH
+Sabaudia,western_union,,unknown,SINGH SUKHWINDER
+San Felice Circeo,western_union,,unknown,GENTUR
+Aprilia,western_union,,unknown,CLAZZER ORIETTA
+Pontinia,western_union,,unknown,K G ASIAN FOOD STORE DI KUMAR JIWAN E CO
 Aprilia,yves_rocher_it,,unknown,Yves Rocher Italia

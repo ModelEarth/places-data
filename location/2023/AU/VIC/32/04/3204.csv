@@ -1,6 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 26,99_bikes_au,Bentleigh,,Bentleigh,VIC,,AU,+61 3 9086 1890,,Mo-Fr 09:00-06:00; Sa 09:00-05:00; Su 10:00-05:00,99 Bikes,Q110288298
+https://store.aldi.com.au/#25406422,aldi_sud_au,ALDI Bentleigh,,,Victoria,,AU,+61 132534,https://store.aldi.com.au/vic/bentleigh/285-305-centre-road,"Mo-Fr 08:30-20:00; Sa-Su 08:30-19:00,08:30-20:00",ALDI,Q41171672
 1454,amcal_au,Amcal+ Pharmacy Ormond,"517 North Road, Ormond VIC 3204",Ormond,VIC,,AU,+61 3 9578 2027,https://amcal.com.au/store/1454/VIC/amcal-plus-pharmacy-ormond/,Mo-Fr 09:00-19:00; Sa-Su 09:00-13:00,Amcal,Q63367373
+AUSA31880,audi,Audi Centre Brighton,"869 Nepean Highway, Bentleigh 3204",Bentleigh,Victoria,,AU,+61 3 9519 8888,,,Audi,Q23317
 RED0008940,australia_post_au,,,BENTLEIGH,VIC,,AU,,,,Australia Post,Q1142936
 RED0017845,australia_post_au,,,BENTLEIGH,VIC,,AU,,,,Australia Post,Q1142936
 RED0008932,australia_post_au,,,BENTLEIGH,VIC,,AU,,,,Australia Post,Q1142936
@@ -40,7 +42,9 @@ RED0017850,australia_post_au,,,MCKINNON,VIC,,AU,,,,Australia Post,Q1142936
 4520,compleat_angler_camping_world_au,Compleat Angler Bentleigh,,Bentleigh,VIC,,AU,+61 3 9557 8011,https://compleatangler.com.au/pages/Compleat-Angler-Bentleigh,Mo-Fr 09:00-17:30; Sa 09:00-17:00; Su 09:00-16:00,Compleat Angler,Q124062620
 4d522d73b386272a08000026,crust_au,Bentleigh,320 Centre Road Bentleigh VIC 3204,Bentleigh,VIC,,AU,+61 3 9557 8800,https://www.crust.com.au/stores/vic/bentleigh,Mo-Th 10:30-21:30; Fr-Sa 10:30-22:00; Su 10:30-21:30,Crust,Q100792715
 6171031,exxonmobil,7-Eleven McKinnon,,McKinnon,VIC,,AU,+61 3 9576 9149,https://www.mobil.com.au/en-au/find-station/mobil-mckinnon-vic-mckinnon-6171031,24/7,Mobil,Q109676002
+31BR,forty_winks_au,Forty Winks Brighton,,Bentleigh,Victoria,,AU,+61 3 9576 5100,https://www.fortywinks.com.au/store-finder/south-states/brighton,Mo-Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Forty Winks,Q106283438
 762,greencross_au,Greencross Vets Glen Eira,,Ormond,VIC,,AU,+61 3 9578 0041,https://www.petbarn.com.au/store-finder/greencross-vets-glen-eira,Mo-Fr 08:00-19:00; Sa 09:00-13:00,Greencross Vets,Q41179992
+10,hairhouse_au,Hairhouse Bentleigh,,Bentleigh,Victoria,,AU,+61 3 9557 7374,https://www.hairhouse.com.au/stores/bentleigh,Mo-Fr 09:30-17:30; Sa 09:00-17:00,Hairhouse,Q118383855
 9500401,mcdonalds_qstore,ORMOND VIC,,Ormond,VIC,,AU,+61 3 9578 4496,,Mo-Su 06:00-01:00,McDonald's,Q38076
 NMA30584,nissan_europe,Brighton Nissan,,BENTLEIGH,VIC,,AU,+61 3 9563 9977,http://www.brightonnissan.com.au,,Nissan,Q20165
 3064,petstock_au,Petstock Ormond,,Ormond,VIC,,AU,+61 3 9578 3655,https://www.petstock.com.au/pages/store/petstock-ormond,Mo-Tu 09:00-18:00; We-Fr 09:00-19:00; Sa-Su 09:00-17:00,Petstock,Q106540728
@@ -55,6 +59,7 @@ NMA30584,nissan_europe,Brighton Nissan,,BENTLEIGH,VIC,,AU,+61 3 9563 9977,http:/
 3388,suzanne_grae_au,Bentleigh,,Bentleigh,VIC,,AU,+61 3 9557 7258,/store-locator/vic/bentleigh-3388,Mo-Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Suzanne Grae,Q117747672
 307,ultra_tune_au,Ultra Tune McKinnon,,ORMOND,VIC,,AU,+61 3 9578 2400,https://www.ultratune.com.au/store/ultra-tune-mckinnon,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Ultra Tune,Q29025649
 ,visa,,,BENTLEIGH,VIC,,AU,,,,,
+,visa,,,BENTLEIGH,VICTORIA,,AU,,,,,
 ,visa,,,BENTLEIGH,VIC,,AU,,,,,
 ,visa,,,MCKINNON,VIC,,AU,,,,,
 ,visa,,,ORMOND,VIC,,AU,,,,,

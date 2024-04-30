@@ -1,7 +1,122 @@
 City,Place Name,Zipcode,Name
+Trnava,audi,Nitrianska 1 917 02 Trnava,unknown,Autocomodex
+Dunajská Streda,audi,Istvána Gyurcsóa 5552/36 929 01 Dunajská Streda,unknown,DS-Car
+Trnava,billa,,unknown,TRNAVA II
+Piešťany,billa,,unknown,PIEŠŤANY AUPARK
+Skalica,billa,,unknown,SKALICA
+Veľký Meder,billa,,unknown,VELKY MEDER
+Sereď,billa,,unknown,SERED
+Senica,billa,,unknown,SENICA
+Hlohovec,billa,,unknown,HLOHOVEC
+Galanta,billa,,unknown,GALANTA
+Dunajská Streda,billa,,unknown,DUNAJSKÁ STREDA
+Samorín,billa,,unknown,SAMORIN
+Holíč,billa,,unknown,HOLIC
+Kvetoslavov,billa,,unknown,KVETOSLAVOV
+Trnava,deichmann,,unknown,DEICHMANN predajňu Trnava Kollárova 20
+Skalica,deichmann,,unknown,DEICHMANN predajňu Skalica Mallého 55
+Sereď,deichmann,,unknown,DEICHMANN predajňu Sereď Cukrovarská 743/26
+Senica,deichmann,,unknown,DEICHMANN predajňu Senica Obchodná 2876/5
+Šamorín,deichmann,,unknown,DEICHMANN predajňu Šamorín Kasárenská 16
+Piešťany,deichmann,,unknown,DEICHMANN predajňu Piešťany Nikola Teslu 7430/29
+Hlohovec,deichmann,,unknown,DEICHMANN predajňu Hlohovec Nitrianská 3880
+Galanta,deichmann,,unknown,DEICHMANN predajňu Galanta Esterhazyovcov 3169/30
+Dunajská Streda,deichmann,,unknown,DEICHMANN predajňu Dunajská Streda Galantská Cesta 5695/15
+Piešťany,dr_max,,unknown,"Winterova 1745/41, Piešťany"
+Sereď,dr_max,,unknown,"Námestie Slobody 4330/47, Sereď"
+Galanta,dr_max,,unknown,"Šafárikova 1531, Galanta"
+Lehnice,dr_max,,unknown,"Veľký Lég 16, Lehnice"
+Dunajská Streda,dr_max,,unknown,"Veľkoblahovská 10, Dunajská Streda"
+Trstice,dr_max,,unknown,"Trstice 1057, Trstice"
+Borský Svätý Jur,dr_max,,unknown,"SNP 60, Borský Svätý Jur"
+Trnava,dr_max,,unknown,"Ferka Urbánka 11, Trnava"
+Holíč,dr_max,,unknown,"Hviezdoslavova 1742/10, Holíč"
+Skalica,dr_max,,unknown,"Tesco, Mallého 53, Skalica"
+Majcichov,dr_max,,unknown,"Majcichov 39, Majcichov"
+Šamorín,dr_max,,unknown,"Hlavná ulica 52/811, Šamorín"
+Holíč,mercedes_benz,,unknown,"INTRO.CO, s.r.o."
+Trnava,mercedes_benz,,unknown,"Autogroup TT, s.r.o."
+Dunajská Streda,mercedes_benz,,unknown,MB Dunajská Streda s.r.o.
+Trebatice,orlen,,unknown,Benzina 714 Trebatice
+Dunajská Streda,orlen,,unknown,Benzina 712 Dunajská Streda
+Šamorín,orlen,,unknown,ORLEN 728 Šamorín
+Holice,orlen,,unknown,Benzina 705 Holice
+Šelpice,orlen,,unknown,Benzina 703 - Šelpice
+unknown,pepco,,unknown,Pepco
+Okres Trnava,pepco,,unknown,Pepco
+Okres Skalica,pepco,,unknown,Pepco
+Okres Galanta,pepco,,unknown,Pepco
+Okres Senica,pepco,,unknown,Pepco
+Okres Dunajska Streda,pepco,,unknown,Pepco
+ČASTKOV,shell,,unknown,8608 CASTKOV DO
+TRNAVA,shell,,unknown,8228 TRNAVA II
+Trnava,shell,,unknown,8204 TRNAVA
+BERNOLAKOVO,shell,,unknown,8626 BERNOLAKOVO
+Hlohovec,shell,,unknown,8207 ČERVENÍK I
+Sered,shell,,unknown,8296 SERED
+Galanta,shell,,unknown,8241 GALANTA-VAJANSKÉHO (I)
+Žlkovce,shell,,unknown,8279 CERVENIK II
+Piešťany,shell,,unknown,8216 PIEŠŤANY-KRAJINSKÁ (II)
+Kútniky,shell,,unknown,8268 KÚTNIKY
+Vel'ký Meder,tedi,,unknown,TEDi Betriebs s.r.o.
+Dunajska Streda,tedi,,unknown,TEDi Betriebs s.r.o.
+Galanta,tedi,,unknown,TEDi Betriebs s.r.o.
+Šamorín,tedi,,unknown,TEDi Betriebs s.r.o.
+Trnava,tedi,,unknown,TEDi Betriebs s.r.o.
+Hlohovec,tedi,,unknown,TEDi Betriebs s.r.o.
+Piešťany,tedi,,unknown,TEDi Betriebs s.r.o.
+Senica,tedi,,unknown,TEDi Betriebs s.r.o.
+Skalica,tedi,,unknown,TEDi Betriebs s.r.o.
+Okres Trnava,tier,,unknown,Tier
 ŠAMORIN,visa,,unknown,unknown
 DUNAJSKA STREDA,visa,,unknown,unknown
+ZLATE KLAŠY,visa,,unknown,unknown
 GALANTA,visa,,unknown,unknown
 TRNAVA,visa,,unknown,unknown
+HLOHOVEC,visa,,unknown,unknown
 SENICA,visa,,unknown,unknown
+PIEŠŤANY,visa,,unknown,unknown
 SKALICA,visa,,unknown,unknown
+Samorin,western_union,,unknown,SLOVENSKA POSTA S P
+Gabcikovov,western_union,,unknown,SLOVENSKA POSTA S P
+Zlate Klasy,western_union,,unknown,SLOVENSKA POSTA S P
+Moravsky Svaety Jan,western_union,,unknown,SLOVENSKA POSTA S P
+Dunajska Streda,western_union,,unknown,SLOVENSKA POSTA S P
+Kuty,western_union,,unknown,SLOVENSKA POSTA S P
+Jelka,western_union,,unknown,SLOVENSKA POSTA S P
+Trhova Hradska,western_union,,unknown,SLOVENSKA POSTA S P
+Dolny Stal,western_union,,unknown,SLOVENSKA POSTA S P
+Brodske,western_union,,unknown,SLOVENSKA POSTA S P
+Sastin Straze,western_union,,unknown,SLOVENSKA POSTA S P
+Okoc,western_union,,unknown,SLOVENSKA POSTA S P
+Velke Ulany,western_union,,unknown,SLOVENSKA POSTA S P
+Borsky Mikulas,western_union,,unknown,SLOVENSKA POSTA S P
+Gbely,western_union,,unknown,SLOVENSKA POSTA S P
+Trstice,western_union,,unknown,SLOVENSKA POSTA S P
+Horne Saliby,western_union,,unknown,SLOVENSKA POSTA S P
+Galanta,western_union,,unknown,SLOVENSKA POSTA S P
+Sladkovicovo,western_union,,unknown,SLOVENSKA POSTA S P
+Voderady Pri Tmave,western_union,,unknown,SLOVENSKA POSTA S P
+Smlenice,western_union,,unknown,SLOVENSKA POSTA S P
+Velka Maca,western_union,,unknown,SLOVENSKA POSTA S P
+Vlcany,western_union,,unknown,SLOVENSKA POSTA S P
+Tesedikovo,western_union,,unknown,SLOVENSKA POSTA S P
+Trnava,western_union,,unknown,SLOVENSKA POSTA S P
+Skalica,western_union,,unknown,SLOVENSKA POSTA S P
+Neded,western_union,,unknown,SLOVENSKA POSTA S P
+Boleraz,western_union,,unknown,SLOVENSKA POSTA S P
+Trstin,western_union,,unknown,SLOVENSKA POSTA S P
+Bohdanovce Nad Trnavou,western_union,,unknown,SLOVENSKA POSTA S P
+Senica Nad Myjavou,western_union,,unknown,SLOVENSKA POSTA S P
+Jablonica,western_union,,unknown,SLOVENSKA POSTA S P
+Senica,western_union,,unknown,SLOVENSKA POSTA S P
+Sered,western_union,,unknown,SLOVENSKA POSTA S P
+Zavar,western_union,,unknown,SLOVENSKA POSTA S P
+Brestovany,western_union,,unknown,SLOVENSKA POSTA S P
+Soporna,western_union,,unknown,SLOVENSKA POSTA S P
+Hlohovec,western_union,,unknown,SLOVENSKA POSTA S P
+Madunice,western_union,,unknown,SLOVENSKA POSTA S P
+Leopoldov,western_union,,unknown,SLOVENSKA POSTA S P
+Vrbove,western_union,,unknown,SLOVENSKA POSTA S P
+Piestany,western_union,,unknown,SLOVENSKA POSTA S P
+Moravany Nad Vahom,western_union,,unknown,SLOVENSKA POSTA S P

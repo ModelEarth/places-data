@@ -2,18 +2,18 @@ State,Place Name,City,Establishments
 UNKNOWN,accor,unknown,1
 UNKNOWN,alamo,Reykjavik,1
 UNKNOWN,alamo,Reykjanesbaer,1
-CAPITALREGION,audi,Reykjavik,1
-NORTHEAST,audi,Akureyri,1
+1,audi,Reykjavik,1
+6,audi,Akureyri,1
 SAUDARKROKUR,avis,Saudarkrokur,1
 KEFLAVIK,avis,Keflavik,1
 REYKJAVIK,avis,Reykjavik,2
-ISAFJORDUR,avis,Isafjordur,1
-HOFN,avis,Hofn,1
+4,avis,Isafjordur,1
+1,avis,Hofn,1
 EGILSTADIR,avis,Egilstadir,1
 AKUREYRI,avis,Akureyri,2
 ICELAND,bmw_group,Hafnarfjördur,1
 UNKNOWN,bmw_group,Reykjavik,1
-CAPITALREGION,brewdog,unknown,1
+1,brewdog,unknown,1
 UNKNOWN,church_of_england_gb,unknown,1
 201KÓPAVOGUR,deloitte,unknown,1
 230REYKJANESBÆR,deloitte,unknown,1
@@ -44,24 +44,22 @@ UNKNOWN,national,Reykjavik,1
 UNKNOWN,newyorker,Kópavogur - Reykjavik,1
 UNKNOWN,newyorker,Reykjavik,1
 UNKNOWN,next,Reykjavík,1
-ÍSLAND,nissan_europe,Reykjavík,1
-ÍSLAND,nissan_europe,Reykjanesbæ,1
-ÍSLAND,nissan_europe,Akureyri,1
-NORTHWEST,nissan_europe,Sauðárkrókur,1
-SOUTHERNPENINSULA,nissan_europe,Reykjanesbæ,1
-CAPITALREGION,nissan_europe,Kópavogur,2
-NORTHEAST,nissan_europe,Akureyri,1
-EAST,nissan_europe,Egilsstaðir,1
-CAPITALREGION,nissan_europe,Reykjavík,1
-SOUTH,nissan_europe,Selfoss,1
-BREIÐHOLT,sbarro,Reykjavik,1
-CAPITALREGION,sbarro,REYKJAVÍK,2
-CAPITALREGION,sbarro,"201, Kopavogur",1
-CAPITALREGION,sbarro,BATMAN										,1
+2,nissan_europe,Reykjavík,1
+2,nissan_europe,Reykjanesbæ,2
+2,nissan_europe,Akureyri,1
+5,nissan_europe,Sauðárkrókur,1
+1,nissan_europe,Kópavogur,2
+6,nissan_europe,Akureyri,1
+7,nissan_europe,Egilsstaðir,1
+1,nissan_europe,Reykjavík,1
+2,nissan_europe,Selfoss,1
+1,sbarro,Reykjavik,2
+1,sbarro,REYKJAVÍK,2
+1,sbarro,"201, Kopavogur",1
+1,sbarro,BATMAN										,1
 REYKJAVIK,sbarro,101,1
-CAPITALREGION,sbarro,Reykjavik,1
-WEST,sbarro,Akranes,1
-SOUTHERNPENINSULA,sbarro,KEFLAVÍK,1
+5,sbarro,Akranes,1
+2,sbarro,KEFLAVÍK,1
 UNKNOWN,sixt,Reykjavik,1
 UNKNOWN,sixt,Reykjanesbaer,1
 UNKNOWN,subway,Selfoss,1

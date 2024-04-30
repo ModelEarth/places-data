@@ -2,10 +2,10 @@ State,Place Name,City,Establishments
 UNKNOWN,alamo,Tola,1
 UNKNOWN,alamo,Managua,2
 UNKNOWN,alamo,Rivas,2
-RIVAS,avis,San Juan Del Sur,1
-GRANADA,avis,Granada,1
-MANAGUA,avis,Managua,3
-MANAGUA,deloitte,unknown,1
+RI,avis,San Juan Del Sur,1
+GR,avis,Granada,1
+MN,avis,Managua,3
+MN,deloitte,unknown,1
 UNKNOWN,enterprise,Mangua,1
 UNKNOWN,enterprise,Tola,1
 UNKNOWN,enterprise,Managua,1
@@ -165,7 +165,7 @@ UNKNOWN,visa,SAN PEDRO DE LOVAGO,1
 UNKNOWN,visa,RIO BLANCO,2
 UNKNOWN,visa,LA LIBERTAD,1
 UNKNOWN,visa,JUIGALPA,7
-JUIGALPA,visa,JUIGALPA,1
+MT,visa,JUIGALPA,1
 UNKNOWN,visa,WASLALA,1
 UNKNOWN,visa,MATIGUAS,2
 UNKNOWN,visa,BOACO,10
@@ -176,23 +176,23 @@ UNKNOWN,visa,PEÑAS BLANCAS,1
 UNKNOWN,visa,OMETEPE,2
 UNKNOWN,visa,LA DALIA,1
 UNKNOWN,visa,ESQUIPULAS,1
-RIVAS,visa,RIVAS,1
+RI,visa,RIVAS,1
 UNKNOWN,visa,SAN JUAN DEL SUR,6
-RIVAS,visa,SAN JUAN DEL SUR,1
+RI,visa,SAN JUAN DEL SUR,1
 UNKNOWN,visa,TOLA,6
-MATAGALPA,visa,MATAGALPA,1
-GRANADA,visa,GRANADA,1
+MT,visa,MATAGALPA,1
+GR,visa,GRANADA,1
 UNKNOWN,visa,JINOTEGA,9
 UNKNOWN,visa,NANDAIME,2
 UNKNOWN,visa,MASAYA,36
 UNKNOWN,visa,MASATEPE,3
 UNKNOWN,visa,TIPITAPA,6
-MASAYA,visa,MASAYA,2
-MANAGUA,visa,MANAGUA,42
+MS,visa,MASAYA,2
+MN,visa,MANAGUA,42
 UNKNOWN,visa,NINDIRI,3
 UNKNOWN,visa,SAN MARCOS,5
 UNKNOWN,visa,JINOTEPE,9
-MATAGALPA,visa,SEBACO,1
+MT,visa,SEBACO,1
 UNKNOWN,visa,SEBACO,6
 UNKNOWN,visa,DIRIAMBA,3
 UNKNOWN,visa,OCOTAL,8
@@ -200,13 +200,13 @@ UNKNOWN,visa,JALAPA,1
 UNKNOWN,visa,NUEVA SEGOVIA,1
 UNKNOWN,visa,LA CONCHA,1
 UNKNOWN,visa,CARAZO,8
-JINOTEPE,visa,JINOTEPE,1
+JI,visa,JINOTEPE,1
 UNKNOWN,visa,TICUANTEPE,2
-DIRIAMBA,visa,DIRIAMBA,1
+RI,visa,DIRIAMBA,1
 UNKNOWN,visa,SOMOTO,5
 UNKNOWN,visa,CIUDAD SANDINO,2
 UNKNOWN,visa,ESTELI,32
-ESTELI,visa,ESTELI,2
+ES,visa,ESTELI,2
 UNKNOWN,visa,ESTELÍ,1
 UNKNOWN,visa,CONDEGA,1
 UNKNOWN,visa,SAN RAFAEL DEL SUR,2
@@ -216,123 +216,123 @@ UNKNOWN,visa,NAGAROTE,1
 SOMOTO,visa,SOMOTO,1
 UNKNOWN,visa,LA PAZ CENTRO,1
 UNKNOWN,visa,SOMOTILLO,2
-LEON,visa,LEON,2
+LE,visa,LEON,2
 UNKNOWN,visa,GUASAULE,1
 UNKNOWN,visa,LAS PEÑITAS,1
 UNKNOWN,visa,CHINANDEGA,34
 UNKNOWN,visa,CHICHIGALPA,2
-CHINANDEGA,visa,CHINANDEGA,2
+CI,visa,CHINANDEGA,2
 UNKNOWN,visa,EL VIEJO,3
 UNKNOWN,visa,CORINTO,1
-RACCN,western_union,Coperna,2
-RAUTONDELCARIBENORTERACN,western_union,Rosita,7
-RAAN,western_union,Rosita,1
-RAUTONDELCARIBENORTERACN,western_union,Siuna,6
-CHINANDEGA,western_union,Chichigalpa,10
-CHINANDEGA,western_union,Corinto,8
-CHINANDEGA,western_union,El Viejo,8
-CHINANDEGA,western_union,Chinandega,37
-CHINANDEGA,western_union,Puerto Morazan,2
-CHINANDEGA,western_union,Posoltega,2
-LEON,western_union,Leon,36
-RIVAS,western_union,San Juan Del Sur,6
-MANAGUA,western_union,San Rafael Del Sur,4
-RIVAS,western_union,Tola,2
-LEON,western_union,Nagarote,11
-RIVAS,western_union,Rivas,17
-ESTELI,western_union,Pueblo Nuevo,5
-CHINANDEGA,western_union,San Pedro Del Norte,2
-LEON,western_union,La Paz Centro,10
-BOACO,western_union,Boaco,10
-CHINANDEGA,western_union,Villa Nueva,4
-CHINANDEGA,western_union,Somotillo,8
-CARAZO,western_union,San Marcos,4
-CARAZO,western_union,Jinotepe,18
-GRANADA,western_union,Nandaime,8
-LEON,western_union,Malpaisillo,2
-CARAZO,western_union,Diriamba,2
-RIVAS,western_union,San Jorge,2
-MANAGUA,western_union,Managua,216
-MANAGUA,western_union,Ciudad Sandino,12
-MASAYA,western_union,La Concepcion,5
-RIOSANJUAN,western_union,San Carlos,8
-RIVAS,western_union,Moyogalpa,3
-RIVAS,western_union,Isla De Ometepe,2
-MATAGALPA,western_union,Rio Blanco,8
-CARAZO,western_union,Santa Teresa,2
-MANAGUA,western_union,Mateare,3
-MASAYA,western_union,Masatepe,4
-MANAGUA,western_union,Ticuantepe,7
-GRANADA,western_union,Diriomo,2
-MASAYA,western_union,Masaya,24
-MASAYA,western_union,Niquinohomo,2
-JINOTEGA,western_union,Santa Maria De Pantasma,4
-MANAGUA,western_union,Esquipulas,1
-MASAYA,western_union,Nindiri,3
-RIVAS,western_union,Altagracia,2
-LEON,western_union,El Sauce,6
-ESTELI,western_union,San Juan De Limay,2
-LEON,western_union,Achuapa,2
-GRANADA,western_union,Granada,17
-MADRIZ,western_union,Somoto,6
-MANAGUA,western_union,Tipitapa,17
-MANAGUA,western_union,San Francisco Libre,1
-MASAYA,western_union,Tisma,2
-LEON,western_union,El Jicaral,2
-NUEVASEGOVIA,western_union,Ocotal,11
-LEON,western_union,Santa Rosa Del Penon,2
-OCOTAL,western_union,Nueva Segovia,1
-MANAGUA,western_union,San Benito,2
-ESTELI,western_union,Esteli,32
-ESTELI,western_union,Condega,4
-MADRIZ,western_union,Palacaguina,3
-ESTELI,western_union,San Nicolas De Oriente,2
-NUEVASEGOVIA,western_union,Jalapa,11
-BOACO,western_union,Teustepe,2
-NUEVASEGOVIA,western_union,Susucayan,2
-JINOTEGA,western_union,San Sebastian De Yali,2
-MATAGALPA,western_union,Sebaco,9
-MATAGALPA,western_union,San Isidro,5
-MADRIZ,western_union,Telpaneca,2
-MATAGALPA,western_union,Ciudad Dario,6
-ESTELI,western_union,La Trinidad,2
-RAUTONDELCARIBESURRACS,western_union,Nueva Guinea,18
-BOACO,western_union,Tecolostote,2
-MADRIZ,western_union,San Juan De Rio Coco,4
-JINOTEGA,western_union,Jinotega,16
-CHONTALES,western_union,Juigalpa,22
-CHONTALES,western_union,Acoyapa,4
-NUEVASEGOVIA,western_union,El Jicaro,2
-MATAGALPA,western_union,Terrabona,2
-MATAGALPA,western_union,Matagalpa,25
-MATAGALPA,western_union,Esquipulas,2
-NUEVASEGOVIA,western_union,Quilali,4
-BOACO,western_union,Santa Lucia,2
-RAUTONDELCARIBESURRACS,western_union,Bluefields,5
-MATAGALPA,western_union,San Ramon,1
-BOACO,western_union,Camoapa,7
-CHONTALES,western_union,Santo Tomas,6
-JINOTEGA,western_union,Wiwili,5
-JINOTEGA,western_union,El Cua,4
-RAUTONDELCARIBESURRACS,western_union,Kukrahill,2
-RAUTONDELCARIBESURRACS,western_union,Muelle De Los Bueyes,2
-MATAGALPA,western_union,El Tuma La Dalia,4
-NUEVASEGOVIA,western_union,Wiwili,2
-MATAGALPA,western_union,Muy Muy,4
-MATAGALPA,western_union,Matiguas,10
-RAUTONDELCARIBESURRACS,western_union,El Rama,6
-RAUTONDELCARIBENORTERACN,western_union,Puerto Cabezas,5
-RAAN,western_union,Waslala,2
-RAUTONDELCARIBENORTERACN,western_union,Waslala,2
-RAUTONDELCARIBESURRACS,western_union,Paiwas,2
-RAUTONDELCARIBESURRACS,western_union,El Ayote,2
-RACCN,western_union,Siuna,2
-RACCN,western_union,Santa Rita,2
-BONANZA,western_union,Raan,2
-RAAN,western_union,Mulukuku,1
-RAUTONDELCARIBENORTERACN,western_union,Mulukuku,1
-RACCN,western_union,Bilwi,2
-JINOTEGA,western_union,San Jose De Bocay,8
-RAUTONDELCARIBENORTERACN,western_union,Waspan,2
-RAUTONDELCARIBESURRACS,western_union,Laguna De Perlas,2
-BLUEFIELDS,western_union,Raas,2
+GR,western_union,Coperna,2
+LE,western_union,Rosita,7
+GR,western_union,Rosita,1
+LE,western_union,Siuna,6
+CI,western_union,Chichigalpa,10
+CI,western_union,Corinto,8
+CI,western_union,El Viejo,8
+CI,western_union,Chinandega,37
+CI,western_union,Puerto Morazan,2
+CI,western_union,Posoltega,2
+LE,western_union,Leon,36
+RI,western_union,San Juan Del Sur,6
+MN,western_union,San Rafael Del Sur,4
+RI,western_union,Tola,2
+LE,western_union,Nagarote,11
+RI,western_union,Rivas,17
+ES,western_union,Pueblo Nuevo,5
+CI,western_union,San Pedro Del Norte,2
+LE,western_union,La Paz Centro,10
+BO,western_union,Boaco,10
+CI,western_union,Villa Nueva,4
+CI,western_union,Somotillo,8
+CA,western_union,San Marcos,4
+CA,western_union,Jinotepe,18
+GR,western_union,Nandaime,8
+LE,western_union,Malpaisillo,2
+CA,western_union,Diriamba,2
+RI,western_union,San Jorge,2
+MN,western_union,Managua,216
+MN,western_union,Ciudad Sandino,12
+MS,western_union,La Concepcion,5
+SJ,western_union,San Carlos,8
+RI,western_union,Moyogalpa,3
+RI,western_union,Isla De Ometepe,2
+MT,western_union,Rio Blanco,8
+CA,western_union,Santa Teresa,2
+MN,western_union,Mateare,3
+MS,western_union,Masatepe,4
+MN,western_union,Ticuantepe,7
+GR,western_union,Diriomo,2
+MS,western_union,Masaya,24
+MS,western_union,Niquinohomo,2
+JI,western_union,Santa Maria De Pantasma,4
+MN,western_union,Esquipulas,1
+MS,western_union,Nindiri,3
+RI,western_union,Altagracia,2
+LE,western_union,El Sauce,6
+ES,western_union,San Juan De Limay,2
+LE,western_union,Achuapa,2
+GR,western_union,Granada,17
+MD,western_union,Somoto,6
+MN,western_union,Tipitapa,17
+MN,western_union,San Francisco Libre,1
+MS,western_union,Tisma,2
+LE,western_union,El Jicaral,2
+NS,western_union,Ocotal,11
+LE,western_union,Santa Rosa Del Penon,2
+CO,western_union,Nueva Segovia,1
+MN,western_union,San Benito,2
+ES,western_union,Esteli,32
+ES,western_union,Condega,4
+MD,western_union,Palacaguina,3
+ES,western_union,San Nicolas De Oriente,2
+NS,western_union,Jalapa,11
+BO,western_union,Teustepe,2
+NS,western_union,Susucayan,2
+JI,western_union,San Sebastian De Yali,2
+MT,western_union,Sebaco,9
+MT,western_union,San Isidro,5
+MD,western_union,Telpaneca,2
+MT,western_union,Ciudad Dario,6
+ES,western_union,La Trinidad,2
+RI,western_union,Nueva Guinea,18
+BO,western_union,Tecolostote,2
+MD,western_union,San Juan De Rio Coco,4
+JI,western_union,Jinotega,16
+CO,western_union,Juigalpa,22
+CO,western_union,Acoyapa,4
+NS,western_union,El Jicaro,2
+MT,western_union,Terrabona,2
+MT,western_union,Matagalpa,25
+MT,western_union,Esquipulas,2
+NS,western_union,Quilali,4
+BO,western_union,Santa Lucia,2
+RI,western_union,Bluefields,5
+MT,western_union,San Ramon,1
+BO,western_union,Camoapa,7
+CO,western_union,Santo Tomas,6
+JI,western_union,Wiwili,5
+JI,western_union,El Cua,4
+RI,western_union,Kukrahill,2
+RI,western_union,Muelle De Los Bueyes,2
+MT,western_union,El Tuma La Dalia,4
+NS,western_union,Wiwili,2
+MT,western_union,Muy Muy,4
+MT,western_union,Matiguas,10
+RI,western_union,El Rama,6
+LE,western_union,Puerto Cabezas,5
+GR,western_union,Waslala,2
+LE,western_union,Waslala,2
+RI,western_union,Paiwas,2
+RI,western_union,El Ayote,2
+GR,western_union,Siuna,2
+GR,western_union,Santa Rita,2
+BO,western_union,Raan,2
+GR,western_union,Mulukuku,1
+LE,western_union,Mulukuku,1
+GR,western_union,Bilwi,2
+JI,western_union,San Jose De Bocay,8
+LE,western_union,Waspan,2
+RI,western_union,Laguna De Perlas,2
+LE,western_union,Raas,2

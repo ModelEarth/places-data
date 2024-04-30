@@ -3,6 +3,7 @@ from os.path import isfile, join
 import json
 import csv
 import re
+from fuzzywuzzy import process
 
 # Data structures for overview data
 overview_data = {}
@@ -104,14 +105,16 @@ def sanitize_string(s):
      .replace('ᲑᲝᲠᲯᲝᲛᲘ', 'BORJOMI')
     
     s = re.sub(r'[^\w\s]', '', s)
+
+    s = cn_state(s)
     return s  # Remove non-alphanumeric characters
 
 def cn_state(s):
     if s.endswith("Sheng"):
         s = s[:-5]  # Remove 'Sheng' from the end
-    if s.endswith("Province"):
+    elif s.endswith("Province"):
         s = s[:-8]  # Remove 'Sheng' from the end
-    if s.endswith("Shi"):
+    elif s.endswith("Shi"):
         s = s[:-3]  # Remove 'Sheng' from the end
     # Mapping of Chinese province names to their English equivalents
     province_translations = {
@@ -188,9 +191,45 @@ def replace_country_name_with_code(s):
             return code
     return s  # This should be outside the loop
 
+def get_state_code(state_name, country_code, state_reference):
+    """
+    This function uses fuzzy matching to find the closest state code
+    for a given state name within a country.
+    """
+    states_in_country = state_reference.get(country_code, {})
+    if states_in_country:
+        # Fuzzy match the state name to the states in the country
+        result = process.extractOne(state_name, states_in_country.keys(), score_cutoff=50)
+        
+        # Check if the result is not None (i.e., a match was found)
+        if result:
+            best_match, score = result  # Unpack the result
+            # print(states_in_country[best_match], score)
+            return states_in_country[best_match]
+    return state_name
+
 def main():
+
+    """
+    Load the state data from JSON and create a nested dictionary
+    for quick lookups.
+    """
+    try:
+        with open('states.json', 'r', encoding='utf-8') as f:
+            data = json.load(f)
+        processed_data = {}
+        for state in data:
+            country_code = state['country_code']
+            if country_code not in processed_data:
+                processed_data[country_code] = {}
+            processed_data[country_code][state['name']] = state['state_code']
+        
+    except Exception as e:
+        print(f"Error loading or processing data: {e}")
+
     alltheplaces_dir = 'output_2023'
     files = [f for f in os.listdir(alltheplaces_dir) if isfile(join(alltheplaces_dir, f))]
+
     for file in files:
         full_file = join(alltheplaces_dir, file)
         if os.stat(full_file).st_size > 0:
@@ -212,15 +251,23 @@ def main():
                 # if country contains the states
                 country_original = country.split(", ")
                 state = None
+
+                # extract state that are embedded in country field
                 if len(country_original) > 1:
                     country = country_original[1]
                     state = country_original[0]
                     state = sanitize_string(state)
                 # clean all countries to two digit codes
                 country = replace_country_name_with_code(country)
+
+                # extract state that in state field
                 if not state:
                     state = prop.get('addr:state', 'unknown')
                     state = sanitize_string(state)
+                    
+                # state matching
+                if len(state) > 3 and state != 'unknown':
+                    state = get_state_code(state, country, processed_data)
                 place_name = prop.get('@spider', 'unknown')
                 city = prop.get('addr:city', 'unknown')
 
@@ -249,13 +296,6 @@ def main():
                     # Split the zipcode into individual folders
                     folders = [zipcode_digits[i:i+2] for i in range(0, len(zipcode_digits)-1, 2)]
                     csv_dir = os.path.join(country_folder, state, *folders)
-                elif country == 'CN' and zipcode != "unknown":
-                    state = cn_state(state)
-                    zipcode_digits = ''.join(filter(str.isdigit, zipcode))
-                    # Split the zipcode into individual folders
-                    folders = [zipcode_digits[i:i+2] for i in range(0, len(zipcode_digits)-1, 2)]
-                    csv_dir = os.path.join(country_folder, state, *folders)
-
                 elif zipcode != "unknown":
                     zipcode_digits = ''.join(filter(str.isdigit, zipcode))
                     # Assuming non-US zipcodes use a different structure or are just placed under the state/country
@@ -263,10 +303,8 @@ def main():
                     csv_dir = os.path.join(country_folder, state, *folders)
                 else:
                     csv_dir = os.path.join(country_folder, state)
-
                 
                 update_overview_data(country, state, place_name, city, prop)
-
 
                 csv_filename = f"{zipcode}.csv"
                 csv_path = join(csv_dir, csv_filename)
@@ -291,14 +329,14 @@ def main():
                     "Brand": prop.get("brand", ""),
                     "WikiData": prop.get("brand:wikidata", "")
                 }
-                    
+                
                 with open(csv_path, mode='a', newline='', encoding='utf-8') as csv_file:
                     writer = csv.DictWriter(csv_file, fieldnames=csv_data.keys())
                     if not os.path.isfile(csv_path) or os.stat(csv_path).st_size == 0:
                         writer.writeheader()
                     writer.writerow(csv_data)
     
-    # After processing all files:
+    # After processing all files:g
     write_overview_csv()  # Global overview
     write_country_state_overviews()
  # Generate overview CSV after processing all files

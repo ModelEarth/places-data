@@ -1,5 +1,7 @@
 City,Place Name,Zipcode,Name
 Nuoro,arcaplanet_it,,unknown,Arcaplanet
+Pontirolo Nuovo,avis,,unknown,Avis Italy Pontirolo Nuovo
+"Nuoro, Sardinia",avis,,unknown,"Avis Italy Nuoro, Sardinia"
 unknown,conad_it,VIA MARCONI 90 08040 ULASSAI,unknown,unknown
 unknown,conad_it,VIA VERDI 31 08042 BARI SARDO,unknown,Conad City
 unknown,conad_it,VIA UMBERTO 127 08045 LANUSEI,unknown,Conad City
@@ -36,6 +38,8 @@ LULA,q8_italia,,unknown,Q8
 DORGALI,q8_italia,,unknown,Q8
 OTTANA,q8_italia,,unknown,Q8
 unknown,skoda,,unknown,GRAZIANO CATTE & C. S.R.L.
+Castelnuovo Rangone,tigota_it,,unknown,Tigotà
+Fiano Romano,tigota_it,,unknown,Tigotà
 PERDASDEFOGU,visa,,unknown,unknown
 TERTENIA,visa,,unknown,unknown
 JERZU,visa,,unknown,unknown
@@ -68,3 +72,7 @@ SINISCOLA,visa,,unknown,unknown
 LA CALETTA,visa,,unknown,unknown
 POSADA,visa,,unknown,unknown
 SAN TEODORO,visa,,unknown,unknown
+Bari Sardo,western_union,,unknown,MURRU PEPPINO
+Macomer,western_union,,unknown,MAIL BOXES ETC
+Olzai,western_union,,unknown,CURRELI LINA
+Nuoro,western_union,,unknown,GADDARI ANTONELLA

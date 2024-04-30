@@ -1,4 +1,6 @@
 City,Place Name,Zipcode,Name
+Potenza,avis,,unknown,Avis Italy Potenza
+Pomezia,avis,,unknown,Avis Italy Pomezia
 Sant'Arcangelo,brico_io_it,,unknown,SANT'ARCANGELO
 unknown,conad_it,ZONA INDUSTRIALE - CONTRADA GALDO F/4 85044 LAURIA,unknown,Conad Superstore
 unknown,conad_it,ZONA INDUSTRIALE - CONTRADA GALDO SNC 85040 LAURIA,unknown,unknown
@@ -11,6 +13,7 @@ unknown,conad_it,Via della Meccanica 3 85100 POTENZA,unknown,Conad
 unknown,conad_it,Via Giovanni XXIII snc 85100 POTENZA,unknown,Conad
 unknown,conad_it,VIA ROMA C.DA FOCARETE SNC 85020 PESCOPAGANO,unknown,Conad City
 unknown,conad_it,Corso Umberto I 102 85013 GENZANO DI LUCANIA,unknown,Conad City
+Potenza,dan_john,,unknown,Dan John Potenza
 Tito Scalo,gamestop_it,,unknown,TITO SCALO
 Tito Scalo,giunti_al_punto_it,C.c.le Lucania - Zona Industriale c/o Polo Acquisti Lucania In Tito 85050 Tito Scalo PZ,unknown,Libreria Giunti al Punto Tito Scalo
 Potenza,giunti_al_punto_it,Via Pretoria 67/69 c/o Centro Storico 85100 Potenza PZ,unknown,Libreria Giunti al Punto Potenza
@@ -42,6 +45,10 @@ BALVANO,q8_italia,,unknown,Q8
 MARSICO NUOVO,q8_italia,,unknown,Q8
 TITO,q8_italia,,unknown,Q8
 unknown,skoda,,unknown,AUTO R  S.R.L.
+Potenza,tigota_it,,unknown,Tigotà
+Ponte San Nicolò,tigota_it,,unknown,Tigotà
+Pontedera,tigota_it,,unknown,Tigotà
+Pomezia,tigota_it,,unknown,Tigotà
 POTENZA,visa,,unknown,unknown
 MARATEA,visa,,unknown,unknown
 ROTONDA,visa,,unknown,unknown
@@ -126,3 +133,25 @@ TRECCHINA,visa,,unknown,unknown
 PALAZZO SAN GERVASIO,visa,,unknown,unknown
 LAVELLO,visa,,unknown,unknown
 BARILE,visa,,unknown,unknown
+Muro Lucano,western_union,,unknown,DEBATECH DI DE PIANO DINA
+San Fele,western_union,,unknown,FASANELLA ANTONIETTA
+Melfi,western_union,,unknown,STERPELLONE RAFFAELE
+Rapolla,western_union,,unknown,COLANGELO CARMEN
+Baragiano,western_union,,unknown,RUSSO CLAUDIA
+Rionero In Volture,western_union,,unknown,BIBI SAEEDA
+Atella,western_union,,unknown,STORICA TABACCHERIA CARLUCCI
+Lavello,western_union,,unknown,TABACCHERIA SUMMA DI SUMMA DONATO
+Filiano,western_union,,unknown,SPERA PAOLO
+Venosa,western_union,,unknown,TABACCHI ZULLINO
+Avigliano,western_union,,unknown,ROMANO VALERIA
+Potenza,western_union,,unknown,LO SASSO FAUSTINO
+Paterno,western_union,,unknown,PASQUARIELLO NICOLA
+Marsico Nuovo,western_union,,unknown,TABACCHI PACE DI PASSERI MARIA
+Pietragalla,western_union,,unknown,PAFUNDI MICHELE
+Moliterno,western_union,,unknown,SHOP CAFFE DI CIRIGLIANO FRANCO
+Palazzo San Gervasio,western_union,,unknown,GENTILE GIANBATTISTA
+Genzano Di Lucania,western_union,,unknown,VERDEROSA GIUSEPPE
+Lauria,western_union,,unknown,BOTTEGA REALE DI REALE LUCA
+Corleto Perticara,western_union,,unknown,ABATE VINCENZO
+Sant Arcangelo,western_union,,unknown,GOTTI ERSILIO
+Senise,western_union,,unknown,POSTE MEDITERRANEE B&L SERVICES SOCIETA'

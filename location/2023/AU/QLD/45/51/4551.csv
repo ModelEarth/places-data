@@ -1,4 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406306,aldi_sud_au,ALDI Meridan Plains,,,Queensland,,AU,+61 132534,https://store.aldi.com.au/qld/meridan-plains/238-parklands-boulevard,"Mo-We 08:30-19:00,08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-19:00,08:30-20:00; Sa 08:00-19:00; Su 09:00-18:00",ALDI,Q41171672
+https://store.aldi.com.au/#25406309,aldi_sud_au,ALDI Caloundra,,,Queensland,,AU,+61 132534,https://store.aldi.com.au/qld/caloundra/2-baldwin-street,"Mo-We 08:30-19:00,08:30-20:00; Th 08:30-20:00,08:30-21:00; Fr 08:30-19:00,08:30-20:00; Sa 08:00-19:00; Su 09:00-18:00",ALDI,Q41171672
+982,angus_and_coote_au,Caloundra,"SH 26, Stockland S/C, 47 Bowman Road Caloundra QLD 4551",Caloundra,Queensland,,AU,+61 7 5437 0003,https://www.anguscoote.com.au/stores/caloundra,Mo-Sa 09:00-17:30; Su 10:30-15:00,Angus & Coote,Q18162112
 AU-1097,anytime_fitness,Anytime Fitness,,Currimundi,QLD,,AU,+61 7 5341 8120,https://anytimefitness.com.au/gyms/au-1097/currimundi-qld-4551/,,Anytime Fitness,Q4778364
 426909_DC,australia_post_au,BARINGA PDC,,BARINGA,QLD,,AU,+61 131318,,,Australia Post,Q1142936
 420849_PO,australia_post_au,STOCKLAND BARINGA,,BARINGA,QLD,,AU,+61 131318,,,Australia Post,Q1142936
@@ -35,6 +38,8 @@ RED0012540,australia_post_au,,,MOFFAT BEACH,QLD,,AU,,,,Australia Post,Q1142936
 441228_PO,australia_post_au,MOFFAT BEACH LPO,,MOFFAT BEACH,QLD,,AU,+61 131318,,,Australia Post,Q1142936
 RED0015594,australia_post_au,,,SHELLY BEACH,QLD,,AU,,,,Australia Post,Q1142936
 RED0015606,australia_post_au,,,DICKY BEACH,QLD,,AU,,,,Australia Post,Q1142936
+https://www.avis.com/en/locations/au/ql/currimundi/z2t,avis,Avis Australia Currimundi,,Currimundi,Queensland,,AU,+61 7 5493 4925,https://www.avis.com/en/locations/au/ql/currimundi/z2t,Mo-Fr 08:00-16:00; Sa-Su 08:00-12:00,Avis,Q791136
+https://www.avis.com/en/locations/au/ql/currimundi/z1t,avis,Avis Australia Currimundi,,Currimundi,Queensland,,AU,+61 7 5493 4925,https://www.avis.com/en/locations/au/ql/currimundi/z1t,Mo-Fr 08:00-16:00; Sa-Su 08:00-12:00,Avis,Q791136
 2732,bakers_delight,Bakers Delight Currimundi,,Currimundi,QLD,,AU,+61 7 5327 3046,https://www.bakersdelight.com.au/bakery-locator/currimundi/,Mo-Fr 06:00-19:00; Sa-Su 06:00-18:00,Bakers Delight,Q4849261
 150,battery_world_au,Battery World Caloundra,,Caloundra,QLD,,AU,+61 131760;+61 7 5341 8232,https://www.batteryworld.com.au/stores/battery-world-caloundra,Mo-Fr 08:00-17:00; Sa 08:00-13:00,Battery World,Q124003678
 45512_1,bmw_group,Coastline BMW,,Currimundi,QLD,,AU,+61 7 5491 9100,http://www.coastline.bmwmotorrad.com.au/,,BMW,Q26678
@@ -61,6 +66,7 @@ https://www.bridgestone.com.au/stores/qld/bridgestone-select-baringa,bridgestone
 264,greencross_au,Caloundra,,Caloundra,QLD,,AU,+61 7 3181 3203,https://www.petbarn.com.au/store-finder/caloundra-,Mo-Fr 08:30-18:00; Sa 08:30-17:00; Su 09:00-17:00,Petbarn,Q104746468
 696,greencross_au,Greencross Vets Caloundra,,Caloundra,QLD,,AU,+61 7 5491 5368,https://www.petbarn.com.au/store-finder/greencross-vets-caloundra,Mo-Fr 08:00-18:00,Greencross Vets,Q41179992
 993,guzmany_gomez,Caloundra,,Caloundra,QLD,,AU,+61 7 5306 1104,https://www.guzmanygomez.com.au/locations/Caloundra/,Mo-We 07:00-21:55; Th-Sa 07:00-22:55; Su 07:00-21:55,Guzman y Gomez,Q23019759
+99,hairhouse_au,Hairhouse Caloundra,,Caloundra,Queensland,,AU,+61 7 5438 0050,https://www.hairhouse.com.au/stores/caloundra,Mo-We 08:30-17:30; Th 09:00-19:00; Fr-Sa 08:30-17:30; Su 09:00-16:00,Hairhouse,Q118383855
 433,house_au,House Caloundra Popup,,Caloundra,QLD,,AU,+61 7 5437 2902,https://www.house.com.au/stores/house-caloundra-popup,Mo-We 09:00-17:30; Th 09:00-20:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:30-16:30,House,Q117921987
 3575,hungry_jacks,Caloundra,,Caloundra West,QLD,,AU,+61 7 5329 4517,,,Hungry Jack's,Q3036373
 42568,just_group,Just Jeans Caloundra,"Shop 8, Sunland S/Centre, Bowman Road, Caloundra, QLD, 4551, Australia",Caloundra,QLD,,AU,+61 7 5491 4898,https://justjeans.jgl.com.au/shop/stores/justjeans-caloundra,,Just Jeans,Q6316068
@@ -72,10 +78,15 @@ caloundraaura,lj_hooker_au_nz,LJ Hooker Caloundra | Aura,,BARINGA,QLD,,AU,+61 7 
 https://www.mcgrath.com.au/offices/200-caloundra,mcgrath_au,McGrath Caloundra,,Caloundra,QLD,,AU,+61 7 5438 8548,https://www.mcgrath.com.au/offices/200-caloundra,Mo-Fr 09:00-17:00,McGrath,Q105290661
 9896786,night_owl_au,NightOwl Little Mountain,"Shop 4, Birrobeen Court, 11 Birrobeen Street, Little Mountain, QLD, 4551, AU",Little Mountain,QLD,,AU,+61 7 5341 8290,https://nightowl.com.au/store-locator/?location=nightowl-little-mountain-little-mountain-qld,Mo-Fr 04:30-23:00; Sa-Su 06:00-23:00,NightOwl,Q7033183
 NMA30344,nissan_europe,Sunshine Coast Nissan,,CALOUNDRA,QLD,,AU,+61 7 5436 7000,http://www.sunshinecoastnissan.com.au,,Nissan,Q20165
+2393,ray_white_au_nz,Ray White Pelican Waters,,Pelican Waters,Queensland,,AU,+61 7 5343 6900,http://raywhitepelicanwaters.com.au/,,Ray White,Q81077729
+563,ray_white_au_nz,Ray White Golden Beach Qld,,Golden Beach,Queensland,,AU,+61 7 5492 2100,http://www.raywhitegoldenbeach.com.au/,,Ray White,Q81077729
+134,ray_white_au_nz,Ray White Caloundra,,Caloundra,Queensland,,AU,+61 7 5491 5055,http://www.raywhitecaloundra.com.au/,,Ray White,Q81077729
 4866,red_rooster_au,Red Rooster Currimundi,,Currimundi,QLD,,AU,+61 7 3478 9421,https://redrooster.com.au/locations/currimundi/,Mo-Su 10:00-22:00,Red Rooster,Q376466
+CN-320,retail_apparel_group,Connor Caloundra,"Shop 007, Stockland Caloundra, 47 Bowman Road",Caloundra,Queensland,,AU,+61 7 3515 0495,https://www.connor.com.au/au/store/caloundra,Mo-We 09:00-17:30; Th 09:00-20:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-16:00,Connor,Q113468988
 4260,seven_eleven_au,Meridan Plains,,Meridan Plains,QLD,,AU,+61 7 5492 6532,,24/7,7-Eleven,Q259340
 4223,seven_eleven_au,Little Mountain,,Little Mountain,QLD,,AU,+61 7 5438 0983,,24/7,7-Eleven,Q259340
 10111180,shell,SHELL COLES EXPRESS CALOUNDRA,,CALOUNDRA,QLD,,AU,+61 7 3734 0702,https://find.shell.com/au/fuel/10111180-shell-coles-express-caloundra,24/7,Shell,Q110716465
+2506,snap_fitness,Caloundra,Level 1 / 130 – 132 Bulcock Street,Caloundra,Queensland,,AU,+61 432 510 056,https://www.snapfitness.com/au/gyms/caloundra,24/7,Snap Fitness,Q7547254
 QCAL,spendless_au,Caloundra,,Caloundra,QLD,,AU,+61 7 5457 9201,,Mo-We 09:00-17:30; Th 09:00-20:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:30-16:00,Spendless,Q120668938
 4401,sussan_au,Caloundra,,Caloundra,QLD,,AU,+61 7 5492 5586,/store-locator/qld/caloundra-4401,Mo-We 09:00-17:30; Th 09:00-20:00; Fr-Sa 09:00-17:30; Su 10:30-16:00,Sussan,Q28184460
 4436,suzanne_grae_au,Caloundra,,Caloundra,QLD,,AU,+61 7 5492 7852,/store-locator/qld/caloundra-4436,Mo-We 09:00-17:30; Th 09:00-20:00; Fr-Sa 09:00-17:30; Su 10:15-15:00,Suzanne Grae,Q117747672
@@ -103,6 +114,8 @@ TCCAUS0227,the_coffee_club_au,TCC - Rumba,"Shop 3, 30 Esplanade, Bulcock Beach, 
 ,visa,,,LITTLE MOUNTAIN,QLD,,AU,,,,,
 ,visa,,,CALOUNDRA,QLD,,AU,,,,,
 ,visa,,,CALOUNDRA,QLD,,AU,,,,,
+,visa,,,CALOUNDRA,QUEENSLAND,,AU,,,,,
+,visa,,,CALOUNDRA,QUEENSLAND,,AU,,,,,
 ,visa,,,CALOUNDRA,QLD,,AU,,,,,
 ,visa,,,CALOUNDRA,QLD,,AU,,,,,
 ,visa,,,CALOUNDRA,QLD,,AU,,,,,

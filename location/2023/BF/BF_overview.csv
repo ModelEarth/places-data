@@ -1,6 +1,6 @@
 State,Place Name,City,Establishments
 BP23,avis,Ouagadougou,1
-OUAGADOUGOU,avis,Ouagadougou,1
+BLG,avis,Ouagadougou,1
 UNKNOWN,ford,Ouagadougou,3
 UNKNOWN,ford,Uagadugu,1
 UNKNOWN,moneygram,OUAGADOUGOU,656
@@ -253,86 +253,84 @@ UNKNOWN,visa,KAYA,1
 UNKNOWN,visa,DEDOUGOU,1
 UNKNOWN,visa,OUAHIGOUYA,1
 UNKNOWN,visa,DORI,1
-KENEDOUGOU,western_union,Orodara,2
-KENEDOUGOU,western_union,Banzon,1
-COMOE,western_union,Banfora,6
-HOUET,western_union,Bobo Dioulasso,42
-HOUET,western_union,Bobo-dioulasso,7
-PASSORE,western_union,Samba,1
-BOULKIEMDE,western_union,Koudougou,14
+KEN,western_union,Orodara,2
+KEN,western_union,Banzon,1
+COM,western_union,Banfora,6
+HOU,western_union,Bobo Dioulasso,42
+HOU,western_union,Bobo-dioulasso,7
+PAS,western_union,Samba,1
+01,western_union,Koudougou,14
 UNKNOWN,western_union,Boulkiemde,1
-BOULKIEMDE,western_union,Sabou,1
-YATENGA,western_union,Ouahigouya,4
-SOUROU,western_union,Tougan,1
-ZONDOMA,western_union,Gourcy,1
+01,western_union,Sabou,1
+YAT,western_union,Ouahigouya,4
+SOR,western_union,Tougan,1
+ZON,western_union,Gourcy,1
 BAM,western_union,Kongoussi,1
-YATENGA,western_union,Yako,1
-KADIOGO,western_union,Ouagadougou,418
-BOULGOU,western_union,Boussouma,4
-SISSILI,western_union,Leo,3
-SANGUIE,western_union,Tita,1
-PONI,western_union,Kampti,1
-IOBA,western_union,Dano,1
-PONI,western_union,Gaoua,2
-MOUHOUN,western_union,Tcheriba,1
-MOUHOUN,western_union,Safane,1
-BANWA,western_union,Dedougou,1
-MOUHOUN,western_union,Dedougou,4
-BALE,western_union,Boromo,3
-BALES,western_union,Boromo,1
-BOULGOU,western_union,Tenkodogo,11
+YAT,western_union,Yako,1
+KAD,western_union,Ouagadougou,419
+BLG,western_union,Boussouma,4
+SIS,western_union,Leo,3
+SNG,western_union,Tita,1
+PON,western_union,Kampti,1
+IOB,western_union,Dano,1
+PON,western_union,Gaoua,2
+MOU,western_union,Tcheriba,1
+MOU,western_union,Safane,1
+BAN,western_union,Dedougou,1
+MOU,western_union,Dedougou,4
+BAL,western_union,Boromo,4
+BLG,western_union,Tenkodogo,11
 TUY,western_union,Hounde,4
-BURKINAFASO,western_union,Bobo Dioulasso,3
-COMOE,western_union,Niangoloko,1
-BOUGOURIBA,western_union,Diebougou,2
-KADIOGO,western_union,Bobo Dioulasso,2
-HOUET,western_union,Bobo- Dioulasso,1
-BOULGOU,western_union,Garango,8
-NAHOURI,western_union,Po,3
-SANMATENGA,western_union,Kaya,3
-BOULKIEMDE,western_union,Nanoro,1
+10,western_union,Bobo Dioulasso,3
+COM,western_union,Niangoloko,1
+BGR,western_union,Diebougou,2
+KAD,western_union,Bobo Dioulasso,2
+HOU,western_union,Bobo- Dioulasso,1
+BLG,western_union,Garango,8
+NAO,western_union,Po,3
+SMT,western_union,Kaya,3
+01,western_union,Nanoro,1
 UNKNOWN,western_union,Kaya,1
-PASSORE,western_union,Ouagadougou,1
-KOURWEOGO,western_union,Bousse,1
-BOULKIEMDE,western_union,Kokologo,2
-KADIOGO,western_union,Saaba,5
-KOURWEOGO,western_union,Sourgoubila,1
-KADIOGO,western_union,Kadiogo,1
-KADIOGO,western_union,Tanghin Dassouri,1
+PAS,western_union,Ouagadougou,1
+KOW,western_union,Bousse,1
+01,western_union,Kokologo,2
+KAD,western_union,Saaba,5
+KOW,western_union,Sourgoubila,1
+KAD,western_union,Kadiogo,1
+KAD,western_union,Tanghin Dassouri,1
 UNKNOWN,western_union,Kadiogo,1
-BURKINAFASO,western_union,Ouagadougou,2
+10,western_union,Ouagadougou,2
 UNKNOWN,western_union,Ouagadougou,5
-KADIOGO,western_union,Ziniare,1
-OUBRITENGA,western_union,Ziniare,2
-SENO,western_union,Dori,2
-KADIOGO,western_union,Ouagdougou,2
-ZOUNDWEOGO,western_union,Manga,3
-KADIAOGO,western_union,Ouagadougou,1
-KADIOGO,western_union,00788698gou,1
-BOULGOU,western_union,Beguedo,8
-BAZEGA,western_union,Kombissiri,3
-KADIOGO,western_union,Kombissiri,1
-NAMENTENGA,western_union,Boulsa,1
-BAZEGA,western_union,Sapone,1
-GANZOURGOU,western_union,Mogtedo,1
-GANZOURGOU,western_union,Tenkodogo,1
-GANZOURGOU,western_union,Zorgho,1
-KOURITENGA,western_union,Pouytenga,3
-GANZOURGOU,western_union,Boudri,1
-KOURITENGA,western_union,Koupela,3
-GOURMA,western_union,Fada N Gourma,4
-BOULGOU,western_union,Torla,1
-BOULGOU,western_union,Komtoega,1
-KADIOGO,western_union,Beguedo,1
-BOULGOU,western_union,Niaogho,1
-KADIOGO,western_union,Niaogho,1
-GOURMA,western_union,Fada Ngourma,1
-KOULPELOGO,western_union,Cinkanse,1
+KAD,western_union,Ziniare,1
+OUB,western_union,Ziniare,2
+SEN,western_union,Dori,2
+KAD,western_union,Ouagdougou,2
+ZOU,western_union,Manga,3
+KAD,western_union,00788698gou,1
+BLG,western_union,Beguedo,8
+BAZ,western_union,Kombissiri,3
+KAD,western_union,Kombissiri,1
+NAM,western_union,Boulsa,1
+BAZ,western_union,Sapone,1
+GAN,western_union,Mogtedo,1
+GAN,western_union,Tenkodogo,1
+GAN,western_union,Zorgho,1
+KOT,western_union,Pouytenga,3
+GAN,western_union,Boudri,1
+KOT,western_union,Koupela,3
+GOU,western_union,Fada N Gourma,4
+BLG,western_union,Torla,1
+BLG,western_union,Komtoega,1
+KAD,western_union,Beguedo,1
+BLG,western_union,Niaogho,1
+KAD,western_union,Niaogho,1
+GOU,western_union,Fada Ngourma,1
+KOP,western_union,Cinkanse,1
 UNKNOWN,western_union,Tenkodogo,1
-ZOUNDWEOGO,western_union,Komboussougou,1
-ZOUNDWEOGO,western_union,Gomboussougou,1
-BURKINAFASO,western_union,Manga,1
-NAHOURI,western_union,Tiebele Corabie,1
-KOULPELOGO,western_union,Ouargaye,1
-BOULGOU,western_union,Zabre,1
-BOULGOU,western_union,Bagre,1
+ZOU,western_union,Komboussougou,1
+ZOU,western_union,Gomboussougou,1
+10,western_union,Manga,1
+NAO,western_union,Tiebele Corabie,1
+KOP,western_union,Ouargaye,1
+BLG,western_union,Zabre,1
+BLG,western_union,Bagre,1

@@ -1,14 +1,20 @@
 City,Place Name,Zipcode,Name
+ALNIF,visa,,unknown,unknown
+JORF,visa,,unknown,unknown
 FES,visa,,unknown,unknown
+BNI YAKHLAF,visa,,unknown,unknown
 Fes,western_union,,unknown,AMRANI IDRISSI ABDALLAH
 Meknes,western_union,,unknown,Meknes Zerhounia
 Guercif,western_union,,unknown,EKLS GUERCIF EL HOURIA
 Ksabi Moulouya,western_union,,unknown,STE KHADAMAT AIT TAQUI SARL AU
 Taza,western_union,,unknown,CIH LC TAZA BOULVEVARD DAKHLA
 Outat Lhaj,western_union,,unknown,MD OUTAT EL HAJ ENNAHDA
+Alnif,western_union,,unknown,DC ALNIF HSSIYA CENTRE 2
+El Jorf,western_union,,unknown,HANNABOU
 Dr Boukallal,western_union,,unknown,SB DR BOUKALLA
 Moulay Driss Zarhoun,western_union,,unknown,MOULAY IDRISS ZERHOUN
 Sefrou,western_union,,unknown,LC AIN CHGAG HAY LAMSALLAH
+Ouled Youssef,western_union,,unknown,DC OULED YOUSSEF PRINCIPAL
 Ouled Rahhou,western_union,,unknown,DC OULED RAHHOU
 Boulemane,western_union,,unknown,PMS GUIGOU
 Oued Amlil,western_union,,unknown,ROND-POINT  OUED AMLIL
@@ -33,6 +39,7 @@ Bouarouss,western_union,,unknown,OKY BOUAROUSS
 Fericha,western_union,,unknown,SOUISSI TAOUNATE FERICHA
 My Yacoub,western_union,,unknown,SOCIETE KAOUKAB AKHDAR
 Fes Sais,western_union,,unknown,BCP AIN CHKEF
+Sebt Des Beni Khlef,western_union,,unknown,SEBT BENI KHLEF
 Zouagha,western_union,,unknown,BC FES ZOUAGHA
 Galaz Taounate,western_union,,unknown,ELBRAHMI GALAZ HASSAN 2
 Merja,western_union,,unknown,MTR BENSOUDA
@@ -49,6 +56,8 @@ Mekn�s,western_union,,unknown,CASH PLUS MEKNES AL MANSOUR 6
 Mekness,western_union,,unknown,CIH LC  MEKNES Tfilalt
 Moulay Dris Zarhoun,western_union,,unknown,MOULAY DRISS ZARHOUN 2
 Douar El Hamria,western_union,,unknown,AGENCE AIN ZIWEN
+Bni Yakhlef,western_union,,unknown,DC BENI YEKHLEF MECHROUAA
+Safsaf,western_union,,unknown,SEFSAF
 Imouzzer,western_union,,unknown,CIH LC  IMOUZZER CENTRE KASBAH
 El Menzeh,western_union,,unknown,ELMAL FAMILY SARL
 Ait Boutayeb,western_union,,unknown,CASH PLUS AIT BOUTAYEB

@@ -1,4 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+https://store.aldi.com.au/#25406621,aldi_sud_au,ALDI Altona North,,,Victoria,,AU,+61 132534,https://store.aldi.com.au/vic/altona-north/302-330-millers-road,Mo-Su 08:30-20:00,ALDI,Q41171672
+https://store.aldi.com.au/#25406455,aldi_sud_au,ALDI Altona Gate,,,Victoria,,AU,+61 132534,https://store.aldi.com.au/vic/altona-gate/124-134-millers-road,Mo-Su 08:30-20:00,ALDI,Q41171672
 AU-1276,anytime_fitness,Anytime Fitness,,Altona North,VIC,,AU,+61 3 9325 1362,https://anytimefitness.com.au/gyms/au-1276/altona-north-vic-3025/,,Anytime Fitness,Q4778364
 RED0006383,australia_post_au,,,ALTONA NORTH,VIC,,AU,,,,Australia Post,Q1142936
 RED0006387,australia_post_au,,,ALTONA NORTH,VIC,,AU,,,,Australia Post,Q1142936
@@ -29,8 +31,10 @@ W355,officeworks_au,Altona North Officeworks,,Altona North,VIC,,AU,+61 3 9392 66
 OF3241,oporto_au,Altona North,,Altona North,VIC,,AU,+61 3 7007 8012,https://www.oporto.com.au/locations/altona-north,Mo-We 10:00-22:00; Th-Sa 10:00-23:00; Su 10:00-22:00,Oporto,Q4412342
 3090,petstock_au,Petstock Altona North,,Altona North,VIC,,AU,+61 3 9391 0455,https://www.petstock.com.au/pages/store/petstock-altona-north,Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 09:00-17:00,Petstock,Q106540728
 3094,petstock_au,Petstock VET Altona North,,Altona North,VIC,,AU,+61 3 9391 0455,https://www.petstock.com.au/pages/store/petstock-vet-altona-north,Mo-Fr 08:00-19:00; Sa 09:00-16:00,Petstock,Q106540728
+CN-246,retail_apparel_group,Connor Altona Gate,Shop G022 Altona Gate 124-134 Millers Road,ALTONA NORTH,Victoria,,AU,+61 3 7007 8079,https://www.connor.com.au/au/store/altona-gate,Mo-We 09:00-17:30; Th-Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-17:00,Connor,Q113468988
 10111121,shell,SHELL COLES EXPRESS ALTONA - GRIEVE PDE,,ALTONA NORTH,VIC,,AU,+61 3 9075 1510,https://find.shell.com/au/fuel/10111121-shell-coles-express-altona-grieve-pde,,Shell,Q110716465
 10111123,shell,SHELL COLES EXPRESS ALTONA NORTH,,ALTONA NORTH,VIC,,AU,+61 3 9075 1288,https://find.shell.com/au/fuel/10111123-shell-coles-express-altona-north,24/7,Shell,Q110716465
+2884,snap_fitness,Altona North,"Shop 301, Basement",Altona North,Victoria,,AU,+61 408 891 341,https://www.snapfitness.com/au/gyms/altona-north,24/7,Snap Fitness,Q7547254
 3457,specsavers,Altona Gate S/C,,Altona North,VIC,,AU,+61 3 9314 4788,https://www.specsavers.com.au/stores/altonanorth,,Specsavers,Q2000610
 7457,specsavers,Altona Gate S/C,,Altona North,VIC,,AU,+61 3 9314 4788,https://www.specsavers.com.au/stores/altonanorth,,Specsavers,Q2000610
 3367,sportsgirl_au,ALTONA GATE,,Altona North,VIC,,AU,+61 3 9318 0167,/store-locator/vic/altona-gate-3367,Mo-We 09:00-17:30; Th-Fr 09:00-21:00; Sa 09:00-17:00; Su 10:00-17:00,Sportsgirl,Q7579970
@@ -43,6 +47,7 @@ TCCAUS0384,the_coffee_club_au,TCC - Altona Gate,"Kiosk K006, Altona Gate Shoppin
 ,visa,,,ALTONA NORTH,VIC,,AU,,,,,
 ,visa,,,ALTONA NORTH,VIC,,AU,,,,,
 ,visa,,,ALTONA NORTH,VIC,,AU,,,,,
+,visa,,,ALTONA NORTH,VICTORIA,,AU,,,,,
 ,visa,,,BROOKLYN,VIC,,AU,,,,,
 ,visa,,,BROOKLYN,VIC,,AU,,,,,
 ,visa,,,ALTONA NORTH,VIC,,AU,,,,,

@@ -1,7 +1,90 @@
 City,Place Name,Zipcode,Name
+Bratislava,audi,Dolnozemská 5 852 99 Bratislava,unknown,Porsche Bratislava
+Bratislava,audi,Harmincová 2/B 841 01 Bratislava,unknown,Audi Centrum Bratislava
+Bratislava,audi,Cesta na Senec 2/A 831 04 Bratislava,unknown,Porsche Bratislava
+Bratislava,audi,Panónska cesta 23 821 04 Bratislava,unknown,IMPA Bratislava
+Bratislava,avis,,unknown,Avis Slovak Republic Bratislava Airport
+Bratislava,billa,,unknown,BRATISLAVA BACHOVA
+Senec,billa,,unknown,SENEC
+Stupava,billa,,unknown,STUPAVA
+Miloslavov,billa,,unknown,MILOSLAVOV
+Modra,billa,,unknown,MODRA
+Most Pri Bratislave,billa,,unknown,MOST PRI BRATISLAVE
+Bernolákovo,billa,,unknown,BERNOLAKOVO
+Rovinka,billa,,unknown,ROVINKA CITY PARK
+Malacky,billa,,unknown,MALACKY
+Pezinok,billa,,unknown,PEZINOK
+Senec,deichmann,,unknown,DEICHMANN predajňu Senec Bratislavská 5870
+Pezinok,deichmann,,unknown,DEICHMANN predajňu Pezinok Šenkvická Cesta 4798/12D
+Malacky,deichmann,,unknown,DEICHMANN predajňu Malacky Pezinská 5647/11A
+Bratislava,deichmann,,unknown,DEICHMANN predajňu Bratislava Cesta Na Senec 2/A
+Bratislava,dr_max,,unknown,"Tehelná 26, Bratislava"
+Senec,dr_max,,unknown,"Diaľničná cesta 5967/2G (hala16), Senec"
+Malacky,dr_max,,unknown,"Brnianska ul., Malacky"
+Modra,dr_max,,unknown,"Vajanského 68, Modra"
+Pezinok,dr_max,,unknown,"Moyzesova 4, Pezinok"
+Bratislava ,dr_max,,unknown,"Ulica Tomislava P. Kolakoviča 7445/1A, Bratislava "
+Zohor,dr_max,,unknown,"Kvetná 1, Zohor"
+Bratislava - Záhorská Bystrica,dr_max,,unknown,"Bratislavská 63, Bratislava - Záhorská Bystrica"
+Bratislava,indigo,,unknown,Istropolis
+unknown,ionity,,unknown,Senec
+unknown,jll,,unknown,Retro Sport and Wellness Ltd.
+Bratislava,mercedes_benz,,unknown,"MB Panónska, s. r. o."
+Senec,orlen,,unknown,Benzina 704 Senec
+Malacky,orlen,,unknown,Benzina 701 Malacky
+unknown,pepco,,unknown,Pepco
+Okres Pezinok,pepco,,unknown,Pepco
+Okres Malacky,pepco,,unknown,Pepco
+MALACKY,shell,,unknown,8244 MALACKY
+Svätý Jur,shell,,unknown,8246 SVÄTÝ JUR
+Senec,shell,,unknown,8206 SENEC
+Bratislava,shell,,unknown,8210 BRATISLAVA-PANÓNSKA (VI)
+Štvrtok na Ostrove,shell,,unknown,8295 ŠTVRTOK NA OSTROVE
+ROVINKA,shell,,unknown,8224 ROVINKA
+Bratislava,smart,,unknown,"Motor-Car Bratislava, spol. s r.o."
+Bratislava,starbucks_eu,Einsteinova 18 821 01 Bratislava 851 01 Bratislava,unknown,"Bratislava, AuPark"
+Bratislava,starbucks_eu,Sedlarska 12 81101 Bratislava,unknown,Bratislava Sedlarska
+Bratislava,starbucks_eu,Pribinova 8 811 09 Bratislava,unknown,"Bratislava, Eurovea"
+Bratislava,starbucks_eu,Lamač 6780 840 02 Bratislava,unknown,Bratislava Bory Mall
+Bratislava,starbucks_eu,Mlynske Nivy 821 08 Bratislava,unknown,"Bratislava, Stanica Nivy"
+Bratislava,starbucks_eu,Metodova 6 821 08 Bratislava,unknown,"Bratislava, Central Shopping Mall"
+Bratislava,starbucks_eu,Ivanská cesta 16 821 04 Bratislava 821 04 Bratislava,unknown,"Bratislava, Avion Shopping Park"
+Senec,tedi,,unknown,TEDi Betriebs s.r.o.
+Chorvátsky Grob,tedi,,unknown,TEDi Betriebs s.r.o.
+Bratislava,tedi,,unknown,TEDi Betriebs s.r.o.
+Malacky,tedi,,unknown,TEDi Betriebs s.r.o.
+Bratislava Raca,tedi,,unknown,TEDi Betriebs s.r.o.
+Pezinok,tedi,,unknown,TEDi Betriebs s.r.o.
+unknown,tier,,unknown,Tier
+Okres Pezinok,tier,,unknown,Tier
 BRATISLAVA,visa,,unknown,unknown
+BRATISLAVA - PETRŽALKA,visa,,unknown,unknown
+ROVINKA,visa,,unknown,unknown
+BRATISLAVA - STARE MESTO,visa,,unknown,unknown
+IVANKA PRI DUNAJI,visa,,unknown,unknown
+MARIANKA,visa,,unknown,unknown
+STUPAVA,visa,,unknown,unknown
 BERNOLAKOVO,visa,,unknown,unknown
 SENEC,visa,,unknown,unknown
 PEZINOK,visa,,unknown,unknown
-MALACKY,visa,,unknown,unknown
+LIMBACH,visa,,unknown,unknown
 MODRA,visa,,unknown,unknown
+MALACKY,visa,,unknown,unknown
+GAJARY,visa,,unknown,unknown
+ČASTA,visa,,unknown,unknown
+Bratislava,western_union,,unknown,SLOVENSKA POSTA S P
+Gajary,western_union,,unknown,SLOVENSKA POSTA S P
+Dunajska Luzna,western_union,,unknown,SLOVENSKA POSTA S P
+Zohor,western_union,,unknown,SLOVENSKA POSTA S P
+Stupava,western_union,,unknown,SLOVENSKA POSTA S P
+Malacky,western_union,,unknown,SLOVENSKA POSTA S P
+Ivanka Pri Dunaji,western_union,,unknown,SLOVENSKA POSTA S P
+Velke Levare,western_union,,unknown,SLOVENSKA POSTA S P
+Bernolakovo,western_union,,unknown,SLOVENSKA POSTA S P
+Svaty Jur,western_union,,unknown,SLOVENSKA POSTA S P
+Pezinok,western_union,,unknown,SLOVENSKA POSTA S P
+Senkvice,western_union,,unknown,SLOVENSKA POSTA S P
+Modra,western_union,,unknown,SLOVENSKA POSTA S P
+Casta,western_union,,unknown,SLOVENSKA POSTA S P
+Sala,western_union,,unknown,SLOVENSKA POSTA S P
+Stara Lubovna,western_union,,unknown,SLOVENSKA POSTA S P

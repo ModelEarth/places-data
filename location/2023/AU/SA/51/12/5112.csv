@@ -1,5 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 13729754,ally_fashion_au,Elizabeth ,,Elizabeth,SA ,,AU,+61 8 8486 0119,,,Ally Fashion,Q19870623
+815,angus_and_coote_au,Elizabeth,"SH S123 Elizabeth S/Centre, 50 Elizabeth Way, Elizabeth SA 5112",Elizabeth,South Australia,,AU,+61 8 8287 4266,https://www.anguscoote.com.au/stores/elizabeth,Mo-We 09:00-17:30; Th-Fr 09:00-21:00; Sa 09:00-17:00; Su 11:00-17:00,Angus & Coote,Q18162112
 AU-1259,anytime_fitness,Anytime Fitness,,Elizabeth,SA,,AU,+61 8 8252 0213,https://anytimefitness.com.au/gyms/au-1259/elizabeth-sa-5112/,,Anytime Fitness,Q4778364
 RED0016761,australia_post_au,,,ELIZABETH EAST,SA,,AU,,,,Australia Post,Q1142936
 533827_PO,australia_post_au,ELIZABETH EAST LPO,,ELIZABETH EAST,SA,,AU,+61 8 8255 2295,,,Australia Post,Q1142936
@@ -37,6 +38,7 @@ RED0016762,australia_post_au,,,ELIZABETH SOUTH,SA,,AU,,,,Australia Post,Q1142936
 6100102,exxonmobil,Mobil Philip Hwy,,Elizabeth South,SA,,AU,+61 8 8252 2697,https://www.mobil.com.au/en-au/find-station/mobil-elizabethsouth-sa-philiphwy-6100102,24/7,Mobil,Q109676002
 d423ac33-c538-4961-8138-0a241cff8773,goodstart,Goodstart Elizabeth Vale,"9 Everleigh Road, ELIZABETH VALE, 5112, SA",ELIZABETH VALE,SA,,AU,+61 8 8252 8539,https://www.goodstart.org.au/find-a-centre/all-centres/sa/elizabeth-vale,Mo-Fr 06:30-18:00,GoodStart Early Learning,Q24185325
 210,greencross_au,Elizabeth,,Elizabeth,SA,,AU,+61 8 8287 4155,https://www.petbarn.com.au/store-finder/elizabeth,Mo-We 08:30-18:00; Th 08:30-19:00; Fr 08:30-18:00; Sa 08:30-17:00; Su 11:00-17:00,Petbarn,Q104746468
+127,hairhouse_au,Hairhouse Elizabeth,,Elizabeth,South Australia,,AU,+61 8 8252 8501,https://www.hairhouse.com.au/stores/elizabeth,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:30-17:00,Hairhouse,Q118383855
 519,house_au,House Elizabeth Centre,,Elizabeth,SA,,AU,+61 8 8423 1280,https://www.house.com.au/stores/house-elizabeth-centre,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,House,Q117921987
 3208,hungry_jacks,Elizabeth,,Elizabeth,SA,,AU,+61 8 8133 5786,,,Hungry Jack's,Q3036373
 505,jbhifi,Elizabeth,,Elizabeth,SA,,AU,+61 8 8283 6400,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa-Su 09:00-17:00,JB Hi-Fi,Q3310113
@@ -48,11 +50,21 @@ d423ac33-c538-4961-8138-0a241cff8773,goodstart,Goodstart Elizabeth Vale,"9 Everl
 11501,lovisa,Lovisa,,Elizabeth,SA,,AU,+61 8 7079 9923,,,Lovisa,Q106298409
 9501201,mcdonalds_qstore,ELIZABETH FOODCOURT SA,,Elizabeth,SA,,AU,+61 8 8252 1055,,Mo-We 08:30-18:00; Th 08:30-21:00; Fr 08:30-18:00; Sa 08:30-17:00; Su 11:00-17:00,McDonald's,Q38076
 9500219,mcdonalds_qstore,ELIZABETH SA,,Elizabeth,SA,,AU,+61 8 8255 5335,,24/7,McDonald's,Q38076
+66,novo_au,Novo Elizabeth,,Elizabeth,South Australia,,AU,+61 8 8255 2366,,,NOVO,Q120669012
 93,nutrition_warehouse_au,Elizabeth,,Elizabeth,SA,,AU,+61 8 8252 7282,https://www.nutritionwarehouse.com.au/pages/elizabeth-vitamins-and-supplements,Mo-We 09:00-17:30; Th 09:00-18:00; Fr 09:00-17:30; Sa 09:00-16:00; Su 11:00-17:00,Nutrition Warehouse,Q117747424
 W508,officeworks_au,Elizabeth Officeworks,,Elizabeth,SA,,AU,+61 8 8182 8100,https://www.officeworks.com.au/shop/officeworks/storepage/W508/SA/Elizabeth,Mo-Fr 07:00-21:00; Sa 08:00-17:00; Su 09:00-17:00,Officeworks,Q7079486
 OF5209,oporto_au,Hillbank,,Hillbank,SA,,AU,+61 8 8200 5625,https://www.oporto.com.au/locations/hillbank,Mo-Su 10:00-00:00,Oporto,Q4412342
+22,otr_au,OTR Elizabeth Drive Thru,,Elizabeth ,South Australia,,AU,,https://www.otr.com.au/locations/elizabeth--11-elizabeth-way/otr-elizabeth-drive-thru/,,OTR,Q116394019
+26,otr_au,OTR Elizabeth,,Elizabeth,South Australia,,AU,,https://www.otr.com.au/locations/elizabeth-17-21-philip-highway/otr-elizabeth/,,OTR,Q116394019
+283,otr_au,OTR Hillbank,,Hillbank,South Australia,,AU,,https://www.otr.com.au/locations/hillbank-lot-92-main-north-rd/otr-hillbank/,,OTR,Q116394019
+271,otr_au,OTR Elizabeth South,,Elizabeth South,South Australia,,AU,,https://www.otr.com.au/locations/elizabeth-south-john-rice-av-commercial-rd/otr-elizabeth-south/,,OTR,Q116394019
 11063,pharmasave_au,PharmaSave Elizabeth Late Night Pharmacy,"Shop 5, 55 Spruance Road",Elizabeth East,SA,,AU,+61 8 8255 2409,https://www.pharmasave.com.au/stores/pharmasave-elizabeth-east/,,PharmaSave,Q63367906
 https://www.qbd.com.au/locations/elizabeth/,qbd_books_au,QBD Books - Elizabeth,,Elizabeth,SA,,AU,+61 8 8486 1000,https://www.qbd.com.au/locations/elizabeth/,Mo-We 08:30-17:30; Th 08:30-21:00; Fr 08:30-17:30; Sa 08:30-17:00; Su 09:00-17:00,QBD Books,Q7270909
+JB-504,retail_apparel_group,Johnny Bigg Elizabeth,"Shop S024, Elizabeth Shopping Centre, 50 Elizabeth Way",Elizabeth,South Australia,,AU,+61 8 8257 3464,https://www.johnnybigg.com.au/au/store/elizabeth,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa-Su 09:00-17:00,Johnny Bigg,Q113469024
+TC-501,retail_apparel_group,Tarocash Elizabeth,"Elizabeth City Centre, Shop S116, 50 Elizabeth Way",Elizabeth,South Australia,,AU,+61 8 8257 3465,https://www.tarocash.com.au/au/store/elizabeth,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa-Su 09:00-17:00,Tarocash,Q7686519
+YD-305,retail_apparel_group,yd. Elizabeth,"Shop S022, Elizabeth Shopping Centre, 50 Elizabeth Way",Elizabeth,South Australia,,AU,+61 8 8257 3466,https://www.yd.com.au/au/store/elizabeth,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,yd.,Q113469019
+CN-507,retail_apparel_group,Connor Elizabeth,"Shop 033 Elizabeth Shopping Centre, 50 Elizabeth Way",Elizabeth,South Australia,,AU,+61 8 8257 3463,https://www.connor.com.au/au/store/elizabeth,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Connor,Q113468988
+RW-502,retail_apparel_group,Rockwear Elizabeth,"Shop S039 Elizabeth City Centre, 50 Elizabeth Way",Elizabeth,South Australia,,AU,+61 8 8257 3483,https://www.rockwear.com.au/store/elizabeth,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Rockwear,Q113469029
 502,rsea_safety_au,RSEA Safety Elizabeth,,Elizabeth,SA,,AU,+61 8 8350 1102,https://www.rsea.com.au/store-locator/sa/elizabeth,Mo-We 07:30-17:30; Th 07:30-19:30; Fr 07:30-17:30; Sa 08:00-17:00; Su 11:00-17:00,RSEA Safety,Q122418895
 Elizabeth,shaver_shop,Elizabeth,,Elizabeth,SA,,AU,+61 8 7200 2364,https://www.shavershop.com.au/stores/SA/Elizabeth,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa-Su 09:00-17:00,Shaver Shop,Q119443589
 3351,specsavers,Elizabeth S/C,,Elizabeth,SA,,AU,+61 8 8252 0177,https://www.specsavers.com.au/stores/elizabeth,,Specsavers,Q2000610
@@ -64,18 +76,22 @@ https://stores.sunglasshut.com/au/sa/elizabeth/shop-s030-ground-floor-east-mall-
 5347,suzanne_grae_au,Elizabeth,,Elizabeth,SA,,AU,+61 8 8255 9311,/store-locator/sa/elizabeth-5347,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 12:00-16:00,Suzanne Grae,Q117747672
 IQIX,telstra_au,Elizabeth,,Elizabeth,SA,,AU,+61 1800 430 764,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Telstra,Q721162
 1915,terry_white_chemmart_au,TerryWhite Chemmart Elizabeth South,,Elizabeth South,SA,,AU,+61 8 8255 2077,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-elizabeth-south,,Terry White Chemmart,Q24089773
+8796389081111,thebodyshop,Elizabeth,,Elizabeth,South Australia,,AU,,https://www.thebodyshop.com/en-au/store-details/elizabeth/5743,,The Body Shop,Q837851
 173,the_cheesecake_shop,Elizabeth,"53-57 Elizabeth Way, Elizabeth, SA, 5112",,SA,,AU,+61 8 8287 5355,https://www.cheesecake.com.au/find-bakery/elizabeth/,Mo-Sa 09:00-20:00; Su 10:00-19:00,The Cheesecake Shop,Q117717103
 TCCAUS0402,the_coffee_club_au,TCC - Elizabeth,"SK01 Elizabeth Shopping Centre, 50 Elizabeth Way, Elizabeth, SA, Australia, 5112",Elizabeth,SA,,AU,+61 8 8982 2601,https://coffeeclub.com.au/pages/store-details?country=Australia&name=elizabeth,Mo-Su 07:00-17:00,The Coffee Club,Q7726599
+604,total_tools_au,Total Tools Elizabeth ,,Elizabeth,South Australia,,AU,+61 8 8286 0788,https://www.totaltools.com.au/storelocator/elizabeth,Mo-We 07:00-17:30; Th 07:00-19:00; Fr 07:00-17:30; Sa 08:00-16:00; Su 10:00-15:00,Total Tools,Q116779059
 1e02cb53-8273-4d03-bb5d-c418ced7710d,travelex,Elizabeth,"Shop 72/50  Elizabeth Way, Elizabeth, 5112",ELIZABETH,SA,,AU,+61 8 8255 6561,elizabeth/0578,,Travelex,Q2337964
 ,tyrepower_au,Elizabeth Way Tyrepower,,Elizabeth Way,SA,,AU,+61 8 7099 8175,https://clusebrostyrepower.com.au/,,Tyrepower,Q108855867
 ,visa,,,ELIZABETH VALE,SA,,AU,,,,,
 ,visa,,,ELIZABETH VALE,SA,,AU,,,,,
 ,visa,,,ELIZABETH SOUTH,SA,,AU,,,,,
 ,visa,,,ELIZABETH SOUTH,SA,,AU,,,,,
+,visa,,,ELIZABETH SOUTH,SOUTH AUSTRALIA,,AU,,,,,
 ,visa,,,ELIZABETH VALE,SA,,AU,,,,,
 ,visa,,,ELIZABETH,SA,,AU,,,,,
 ,visa,,,ELIZABETH SOUTH,SA,,AU,,,,,
 ,visa,,,ELIZABETH,SA,,AU,,,,,
+,visa,,,ELIZABETH,SOUTH AUSTRALIA,,AU,,,,,
 ,visa,,,ELIZABETH,SA,,AU,,,,,
 ,visa,,,ELIZABETH,SA,,AU,,,,,
 ,visa,,,ELIZABETH EAST,SA,,AU,,,,,

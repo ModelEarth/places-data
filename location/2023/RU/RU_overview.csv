@@ -4,11 +4,11 @@ MOW,adidas,Москва,32
 BRY,adidas,Брянск,1
 NVS,adidas,Новосибирск,4
 YAR,adidas,Ярославль,1
-SPE,adidas,Санкт-Петербург,8
+SPE,adidas,Санкт-Петербург,10
 KHA,adidas,Хабаровск,1
 TYU,adidas,Тюмень,1
-SVE,adidas,Екатеринбург,3
-OMS,adidas,Омск,1
+SVE,adidas,Екатеринбург,4
+OMS,adidas,Омск,2
 TA,adidas,Казань,1
 KHM,adidas,Сургут,2
 KYA,adidas,Красноярск,1
@@ -16,12 +16,12 @@ KDA,adidas,Краснодар,4
 ROS,adidas,Ростов-На-Дону,2
 IRK,adidas,Иркутск,2
 KDA,adidas,Сочи,1
-UD,adidas,Ижевск,1
+UD,adidas,Ижевск,2
 VOR,adidas,Воронеж,1
 SAR,adidas,Саратов,1
 KDA,adidas,Геленджик,1
 KIR,adidas,Абакан,1
-SAM,adidas,Самара,1
+SAM,adidas,Самара,2
 MOW,adidas,Химки,1
 NIZ,adidas,Нижний Новгород,1
 MOS,adidas,Мытищи,1
@@ -31,76 +31,69 @@ CHE,adidas,Челябинск,1
 BA,adidas,Уфа,1
 RYA,adidas,Рязань,1
 MOS,adidas,ОДИНЦОВО,1
-ARKHANGELSKAYAOBLAST,adidas,Архангельск,1
-NIZHEGORODSKAYAOBLAST,adidas,Нижний Новгород,1
-VOLGOGRADSKAYAOBLAST,adidas,Волгоград,1
-MOSKVA,adidas,Москва,12
-OMSKAYAOBLAST,adidas,Омск,1
-SVERDLOVSKAYAOBLAST,adidas,Екатеринбург,1
-MOSKOVSKAYAOBLAST,adidas,Мытищи,1
-MOSKOVSKAYAOBLAST,adidas,Балашиха,1
-SAMARSKAYAOBLAST,adidas,Самара,1
-UDMURTSKAYARESPUBLIKA,adidas,Ижевск,1
-MOSKOVSKAYAOBLAST,adidas,Пушкино,1
+ARK,adidas,Архангельск,2
+KLU,adidas,Нижний Новгород,1
+VGG,adidas,Волгоград,1
+PRI,adidas,Москва,12
+PSK,adidas,Мытищи,1
+PSK,adidas,Балашиха,1
+PSK,adidas,Пушкино,1
 VLA,adidas,Владимир,1
-SANKTPETERBURG,adidas,Санкт-Петербург,2
-KRASNODARSKIYKRAY,adidas,Новороссийск,1
-LIPETSKAYAOBLAST,adidas,Липецк,1
-SARATOVSKAYAOBLAST,adidas,Энгельс,1
+KYA,adidas,Новороссийск,1
+LIP,adidas,Липецк,1
+SAR,adidas,Энгельс,1
 KIR,adidas,Киров,1
-KRASNODARSKIYKRAY,adidas,Сочи,1
-PERMSKIYKRAY,adidas,Пермь,1
-VOLOGODSKAYAOBLAST,adidas,Череповец,1
+KYA,adidas,Сочи,1
+PRI,adidas,Пермь,1
+VLG,adidas,Череповец,1
 SAK,adidas,Южно-Сахалинск,1
 KLU,adidas,Калуга,2
 KLU,adidas,Обнинск,1
 MOS,adidas,Реутов,1
 KO,adidas,Сыктывкар,1
-ARK,adidas,Архангельск,1
 TUL,adidas,Тула,1
 UNKNOWN,alstom,unknown,1
 UNKNOWN,ashley_furniture,Krasnodar,1
 UNKNOWN,ashley_furniture,Rostov-on-Don,1
-PERM,audi,Perm,1
-NOVOSIBIRSK,audi,Novosibirsk,1
-TVERSKAYA,audi,Tver,1
-STPETERSBURG,audi,St. Petersburg,4
-PENZA,audi,Penza,1
-ROSTOV,audi,Rostov-na-Donu,1
-SVERDLOVSK,audi,Ekaterinburg,2
-MOSKOVSKAYA,audi,Moscow,4
-MOSCOW,audi,Moscow,5
-LIPETSK,audi,Lipetsk,1
-ORENBURG,audi,Orenburg,1
-KRASNODARSKIY,audi,Krasnodar,2
-UDMURTIYA,audi,Izhevsk,1
-TATARSTAN,audi,Naberezhnye Chelny,2
-STAVROPOLSKIY,audi,Mineralnye Vody,1
-ULYANOVSK,audi,Ulyanovsk,1
-KHABAROVSKKRAI,audi,Khabarovsk,1
-TULA,audi,Tula,1
-KIROV,audi,Kirov,1
-IRKUTSK,audi,Irkutsk,1
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,audi,Surgut,1
-VORONEZJ,audi,Voronezh,1
-ALTAIKRAI,audi,Barnaul,1
-VLADIMIR,audi,Vladimir,1
-KEMEROVO,audi,Kemerovo,1
-RJAZAN,audi,Ryazan,1
-KALININGRAD,audi,Kaliningrad,1
-BELGOROD,audi,Belgorod,1
-CHELYABINSK,audi,Chelyabinsk,1
-MOSCOW,audi,Balashikha,1
-KRASNODARSKIY,audi,Sochi,1
-STAVROPOLSKIY,audi,Stavropol,1
-SARATOV,audi,Saratov,1
-KRASNODARSKIY,audi,Novorossiysk,1
-BASHKORTOSTAN,audi,Ufa,2
-NIZJNIJNOVGOROD,audi,Nizhniy Novgorod,2
-TATARSTAN,audi,Kazan,1
-SAMARA,audi,Samara,1
-KRASNOYARSKIY,audi,Krasnoyarsk,1
-TJUMEN,audi,Tyumen,1
+PER,audi,Perm,1
+NVS,audi,Novosibirsk,1
+SVE,audi,Tver,1
+SPE,audi,St. Petersburg,4
+PNZ,audi,Penza,1
+ROS,audi,Rostov-na-Donu,1
+SVE,audi,Ekaterinburg,2
+MOW,audi,Moscow,9
+LIP,audi,Lipetsk,1
+ORE,audi,Orenburg,1
+KDA,audi,Krasnodar,2
+UD,audi,Izhevsk,1
+TA,audi,Naberezhnye Chelny,2
+STA,audi,Mineralnye Vody,1
+ULY,audi,Ulyanovsk,1
+KHA,audi,Khabarovsk,1
+TUL,audi,Tula,1
+KIR,audi,Kirov,1
+IRK,audi,Irkutsk,1
+KHM,audi,Surgut,1
+VOR,audi,Voronezh,1
+ALT,audi,Barnaul,1
+VLA,audi,Vladimir,1
+KEM,audi,Kemerovo,1
+RYA,audi,Ryazan,1
+KGD,audi,Kaliningrad,1
+BEL,audi,Belgorod,1
+CHE,audi,Chelyabinsk,1
+MOW,audi,Balashikha,1
+KDA,audi,Sochi,1
+STA,audi,Stavropol,1
+SAR,audi,Saratov,1
+KDA,audi,Novorossiysk,1
+BA,audi,Ufa,2
+NIZ,audi,Nizhniy Novgorod,2
+TA,audi,Kazan,1
+SAM,audi,Samara,1
+KYA,audi,Krasnoyarsk,1
+TYU,audi,Tyumen,1
 KR,aveda,Krasnodar,1
 UNKNOWN,bmw_group,Moscow,17
 UNKNOWN,bmw_group,Krasnoyarsk,1
@@ -162,161 +155,160 @@ UNKNOWN,calvin_klein,Novosibirsk,1
 UNKNOWN,chetyre_lapy_ru,unknown,510
 UNKNOWN,chizhik_ru,unknown,734
 UNKNOWN,church_of_england_gb,unknown,2
-KHAKASIYA,coffee_like,Абакан,9
-KRASNODARSKIY,coffee_like,Абинск,1
-CHELYABINSK,coffee_like,Актобе,1
-TATARSTAN,coffee_like,Альметьевск,1
-KRASNODARSKIY,coffee_like,Анапа,7
-IRKUTSK,coffee_like,Ангарск,11
-MURMANSK,coffee_like,Апатиты,1
-NIZJNIJNOVGOROD,coffee_like,Арзамас,1
-ARKHANGELSKAYA,coffee_like,Архангельск,23
-ARKHANGELSKAYA,coffee_like,Архангельск ,1
-ASTRAKHAN,coffee_like,Астрахань,3
-ALTAIKRAI,coffee_like,Барнаул,12
-SVERDLOVSK,coffee_like,Березовский,2
-JEWISHAUTONOMOUSOBLAST,coffee_like,Биробиджан,6
-AMUR,coffee_like,Благовещенск,3
-NIZJNIJNOVGOROD,coffee_like,Бор,2
-ORENBURG,coffee_like,Бузулук,3
-VLADIMIR,coffee_like,Владимир,5
-VOLGOGRAD,coffee_like,Волгоград,35
-VOLGOGRAD,coffee_like,Волжский,3
-VOLOGDA,coffee_like,Вологда,6
-KOMIREPUBLIC,coffee_like,Воркута,3
-VORONEZJ,coffee_like,Воронеж,32
-UDMURTIYA,coffee_like,Воткинск,3
-NIZJNIJNOVGOROD,coffee_like,Выкса,4
-ARKHANGELSKAYA,coffee_like,г. Архангельск,1
-VORONEZJ,coffee_like,г. Воронеж,1
-JAROSLAVL,coffee_like,г. Кострома,1
-ORENBURG,coffee_like,г. Оренбург,1
-LENINGRAD,coffee_like,г. Санкт-Петербург,1
-STPETERSBURG,coffee_like,г. Санкт-Петербург,1
-ORENBURG,coffee_like,Гай,1
-KRASNODARSKIY,coffee_like,Геленджик,1
-NIZJNIJNOVGOROD,coffee_like,д. Анкудиновка,1
-SMOLENSK,coffee_like,Десногорск,1
-NIZJNIJNOVGOROD,coffee_like,Дзержинск,6
-VOLGOGRAD,coffee_like,Дзержинск,1
-ULYANOVSK,coffee_like,Димитровград,1
-MOSKOVSKAYA,coffee_like,Дмитров,1
-KRASNOYARSKIY,coffee_like,Дудинка,1
-SVERDLOVSK,coffee_like,Екатеринбург,7
-TATARSTAN,coffee_like,Елабуга,3
-KAMTSJATKA,coffee_like,Елизово,1
-PENZA,coffee_like,Заречный,2
-MOSCOW,coffee_like,Зеленоград,1
-TATARSTAN,coffee_like,Зеленодольск,3
-IVANOVO,coffee_like,Иваново,2
-MOSKOVSKAYA,coffee_like,Ивантеевка,1
-UDMURTIYA,coffee_like,Ижевск,21
-IRKUTSK,coffee_like,Иркутск,12
-MARIYEL,coffee_like,Йошкар-Ола,6
-TATARSTAN,coffee_like,Казань,20
-KALININGRAD,coffee_like,Калининград,15
-CHUKOTSKIYAVTONOMNYYOKRUG,coffee_like,Калининград,1
-VOLGOGRAD,coffee_like,Камышин,1
-KEMEROVO,coffee_like,Кемерово,16
-KIROV,coffee_like,Киров,31
-KIROV,coffee_like,Кирово-Чепецк,2
-KHABAROVSKKRAI,coffee_like,Комсомольск-на-Амуре,11
-KOSTROMA,coffee_like,Кострома,14
-ARKHANGELSKAYA,coffee_like,Котлас,1
-MOSKOVSKAYA,coffee_like,Красногорск,1
-KRASNODARSKIY,coffee_like,Краснодар,7
-ADYGEYA,coffee_like,Краснодар,1
-NIZJNIJNOVGOROD,coffee_like,Кстово,2
-LENINGRAD,coffee_like,Кудрово,3
-KURSK,coffee_like,Курск,5
-PERM,coffee_like,Лысьва,2
-MAGADAN,coffee_like,Магадан,4
-CHELYABINSK,coffee_like,Магнитогорск,1
-DAGESTAN,coffee_like,Махачкала,5
-KEMEROVO,coffee_like,Междуреченск,2
-TATARSTAN,coffee_like,Менделеевск,1
-VOLGOGRAD,coffee_like,Михайловка,4
-MOSCOW,coffee_like,Москва,3
-MOSKOVSKAYA,coffee_like,Москва,5
-KRASNODARSKIY,coffee_like,Мостовской,1
-LENINGRAD,coffee_like,Мурино,2
-MURMANSK,coffee_like,Мурманск,10
-VLADIMIR,coffee_like,Муром,3
-TATARSTAN,coffee_like,Набережные Челны,23
-PERM,coffee_like,Набережные Челны,1
-BASHKORTOSTAN,coffee_like,Нефтекамск,5
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,coffee_like,Нефтеюганск,2
-TATARSTAN,coffee_like,Нижнекамск,4
-NIZJNIJNOVGOROD,coffee_like,Нижний Новгород,53
-VLADIMIR,coffee_like,Нижний Новгород,1
-SVERDLOVSK,coffee_like,Нижний Тагил,10
-ARKHANGELSKAYA,coffee_like,Новодвинск,1
-KEMEROVO,coffee_like,Новокузнецк,14
-ALTAIKRAI,coffee_like,Новокузнецк,1
-SAMARA,coffee_like,Новокуйбышевск,1
-KRASNODARSKIY,coffee_like,Новороссийск,2
-NOVOSIBIRSK,coffee_like,Новосибирск,7
-ORENBURG,coffee_like,Новотроицк,3
-YAMALONENETSKIYAVTONOMNYYOKRUG,coffee_like,Ноябрьск,2
-BASHKORTOSTAN,coffee_like,Октябрьский,1
-MURMANSK,coffee_like,Оленегорск,1
-OMSK,coffee_like,Омск,2
-ORENBURG,coffee_like,Оренбург,32
-ORENBURG,coffee_like,Орск,6
-KEMEROVO,coffee_like,Осинники,1
-IRKUTSK,coffee_like,п. Листвянка,1
-PENZA,coffee_like,Пенза,12
-PERM,coffee_like,Пермь,34
-TATARSTAN,coffee_like,Пермь,1
-KAMTSJATKA,coffee_like,Петропавловск-Камчатский,5
-KOMIREPUBLIC,coffee_like,Печора,3
-KEMEROVO,coffee_like,Прокопьевск,2
-MOSKOVSKAYA,coffee_like,Пушкино,2
-ROSTOV,coffee_like,Ростов-на-Дону,29
-MORDOVIYA,coffee_like,Рузаевка,1
-RJAZAN,coffee_like,Рязань,15
-BASHKORTOSTAN,coffee_like,Салават,2
-YAMALONENETSKIYAVTONOMNYYOKRUG,coffee_like,Салехард,1
-SAMARA,coffee_like,Самара,4
-ROSTOV,coffee_like,Санкт-Петербур,1
-STPETERSBURG,coffee_like,Санкт-Петербург,63
-LENINGRAD,coffee_like,Санкт-Петербург,12
-MORDOVIYA,coffee_like,Саранск,21
-SARATOV,coffee_like,Саратов,38
-KHAKASIYA,coffee_like,Саяногорск,1
-ARKHANGELSKAYA,coffee_like,Северодвинск,6
-MURMANSK,coffee_like,Североморск,1
-NIZJNIJNOVGOROD,coffee_like,Семенов,1
-KIROV,coffee_like,Слободской,1
-SMOLENSK,coffee_like,Смоленск,8
-STAVROPOLSKIY,coffee_like,Ставрополь,3
-BASHKORTOSTAN,coffee_like,Стерлитамак,3
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,coffee_like,Сургут,4
-KOMIREPUBLIC,coffee_like,Сыктывкар,5
-ROSTOV,coffee_like,Таганрог,3
-TAMBOV,coffee_like,Тамбов,10
-TVERSKAYA,coffee_like,Тверь,3
-TJUMEN,coffee_like,Тобольск,3
-SAMARA,coffee_like,Тольятти,19
-TOMSK,coffee_like,Томск,14
-JAROSLAVL,coffee_like,Тутаев,2
-TJUMEN,coffee_like,Тюмень,14
-RESPUBLIKABURYATIYA,coffee_like,Улан-Удэ,6
-VOLGOGRAD,coffee_like,Урюпинск,2
-BASHKORTOSTAN,coffee_like,Уфа,31
-KOMIREPUBLIC,coffee_like,Ухта,3
-VOLGOGRAD,coffee_like,Фролово,1
-KHABAROVSKKRAI,coffee_like,Хабаровск,2
-CHUVASHIA,coffee_like,Чебоксары,20
-CHELYABINSK,coffee_like,Челябинск,14
-VOLOGDA,coffee_like,Череповец,15
-MOSKOVSKAYA,coffee_like,Чехов,1
-TRANSBAIKALTERRITORY,coffee_like,Чита,4
-STPETERSBURG,coffee_like,Шушары,1
-KALMYKIYA,coffee_like,Элиста,1
-SARATOV,coffee_like,Энгельс,2
-TJUMEN,coffee_like,Ялуторовск,1
-JAROSLAVL,coffee_like,Ярославль,13
+KK,coffee_like,Абакан,9
+KDA,coffee_like,Абинск,1
+CHE,coffee_like,Актобе,1
+TA,coffee_like,Альметьевск,1
+KDA,coffee_like,Анапа,7
+IRK,coffee_like,Ангарск,11
+MUR,coffee_like,Апатиты,1
+NIZ,coffee_like,Арзамас,1
+ARK,coffee_like,Архангельск,23
+ARK,coffee_like,Архангельск ,1
+AST,coffee_like,Астрахань,3
+ALT,coffee_like,Барнаул,12
+SVE,coffee_like,Березовский,2
+YEV,coffee_like,Биробиджан,6
+AMU,coffee_like,Благовещенск,3
+NIZ,coffee_like,Бор,2
+ORE,coffee_like,Бузулук,3
+VLA,coffee_like,Владимир,5
+VGG,coffee_like,Волгоград,35
+VGG,coffee_like,Волжский,3
+VLG,coffee_like,Вологда,6
+KO,coffee_like,Воркута,3
+VOR,coffee_like,Воронеж,32
+UD,coffee_like,Воткинск,3
+NIZ,coffee_like,Выкса,4
+ARK,coffee_like,г. Архангельск,1
+VOR,coffee_like,г. Воронеж,1
+YAR,coffee_like,г. Кострома,1
+ORE,coffee_like,г. Оренбург,1
+LEN,coffee_like,г. Санкт-Петербург,1
+SPE,coffee_like,г. Санкт-Петербург,1
+ORE,coffee_like,Гай,1
+KDA,coffee_like,Геленджик,1
+NIZ,coffee_like,д. Анкудиновка,1
+SMO,coffee_like,Десногорск,1
+NIZ,coffee_like,Дзержинск,6
+VGG,coffee_like,Дзержинск,1
+ULY,coffee_like,Димитровград,1
+MOW,coffee_like,Дмитров,1
+KYA,coffee_like,Дудинка,1
+SVE,coffee_like,Екатеринбург,7
+TA,coffee_like,Елабуга,3
+KAM,coffee_like,Елизово,1
+PNZ,coffee_like,Заречный,2
+MOW,coffee_like,Зеленоград,1
+TA,coffee_like,Зеленодольск,3
+IVA,coffee_like,Иваново,2
+MOW,coffee_like,Ивантеевка,1
+UD,coffee_like,Ижевск,21
+IRK,coffee_like,Иркутск,12
+ME,coffee_like,Йошкар-Ола,6
+TA,coffee_like,Казань,20
+KGD,coffee_like,Калининград,15
+CHU,coffee_like,Калининград,1
+VGG,coffee_like,Камышин,1
+KEM,coffee_like,Кемерово,16
+KIR,coffee_like,Киров,31
+KIR,coffee_like,Кирово-Чепецк,2
+KHA,coffee_like,Комсомольск-на-Амуре,11
+KOS,coffee_like,Кострома,14
+ARK,coffee_like,Котлас,1
+MOW,coffee_like,Красногорск,1
+KDA,coffee_like,Краснодар,7
+AD,coffee_like,Краснодар,1
+NIZ,coffee_like,Кстово,2
+LEN,coffee_like,Кудрово,3
+KRS,coffee_like,Курск,5
+PER,coffee_like,Лысьва,2
+MAG,coffee_like,Магадан,4
+CHE,coffee_like,Магнитогорск,1
+DA,coffee_like,Махачкала,5
+KEM,coffee_like,Междуреченск,2
+TA,coffee_like,Менделеевск,1
+VGG,coffee_like,Михайловка,4
+MOW,coffee_like,Москва,8
+KDA,coffee_like,Мостовской,1
+LEN,coffee_like,Мурино,2
+MUR,coffee_like,Мурманск,10
+VLA,coffee_like,Муром,3
+TA,coffee_like,Набережные Челны,23
+PER,coffee_like,Набережные Челны,1
+BA,coffee_like,Нефтекамск,5
+KHM,coffee_like,Нефтеюганск,2
+TA,coffee_like,Нижнекамск,4
+NIZ,coffee_like,Нижний Новгород,53
+VLA,coffee_like,Нижний Новгород,1
+SVE,coffee_like,Нижний Тагил,10
+ARK,coffee_like,Новодвинск,1
+KEM,coffee_like,Новокузнецк,14
+ALT,coffee_like,Новокузнецк,1
+SAM,coffee_like,Новокуйбышевск,1
+KDA,coffee_like,Новороссийск,2
+NVS,coffee_like,Новосибирск,7
+ORE,coffee_like,Новотроицк,3
+YAN,coffee_like,Ноябрьск,2
+BA,coffee_like,Октябрьский,1
+MUR,coffee_like,Оленегорск,1
+OMS,coffee_like,Омск,2
+ORE,coffee_like,Оренбург,32
+ORE,coffee_like,Орск,6
+KEM,coffee_like,Осинники,1
+IRK,coffee_like,п. Листвянка,1
+PNZ,coffee_like,Пенза,12
+PER,coffee_like,Пермь,34
+TA,coffee_like,Пермь,1
+KAM,coffee_like,Петропавловск-Камчатский,5
+KO,coffee_like,Печора,3
+KEM,coffee_like,Прокопьевск,2
+MOW,coffee_like,Пушкино,2
+ROS,coffee_like,Ростов-на-Дону,29
+MO,coffee_like,Рузаевка,1
+RYA,coffee_like,Рязань,15
+BA,coffee_like,Салават,2
+YAN,coffee_like,Салехард,1
+SAM,coffee_like,Самара,4
+ROS,coffee_like,Санкт-Петербур,1
+SPE,coffee_like,Санкт-Петербург,63
+LEN,coffee_like,Санкт-Петербург,12
+MO,coffee_like,Саранск,21
+SAR,coffee_like,Саратов,38
+KK,coffee_like,Саяногорск,1
+ARK,coffee_like,Северодвинск,6
+MUR,coffee_like,Североморск,1
+NIZ,coffee_like,Семенов,1
+KIR,coffee_like,Слободской,1
+SMO,coffee_like,Смоленск,8
+STA,coffee_like,Ставрополь,3
+BA,coffee_like,Стерлитамак,3
+KHM,coffee_like,Сургут,4
+KO,coffee_like,Сыктывкар,5
+ROS,coffee_like,Таганрог,3
+TAM,coffee_like,Тамбов,10
+SVE,coffee_like,Тверь,3
+TYU,coffee_like,Тобольск,3
+SAM,coffee_like,Тольятти,19
+TOM,coffee_like,Томск,14
+YAR,coffee_like,Тутаев,2
+TYU,coffee_like,Тюмень,14
+BU,coffee_like,Улан-Удэ,6
+VGG,coffee_like,Урюпинск,2
+BA,coffee_like,Уфа,31
+KO,coffee_like,Ухта,3
+VGG,coffee_like,Фролово,1
+KHA,coffee_like,Хабаровск,2
+CU,coffee_like,Чебоксары,20
+CHE,coffee_like,Челябинск,14
+VLG,coffee_like,Череповец,15
+MOW,coffee_like,Чехов,1
+SAK,coffee_like,Чита,4
+SPE,coffee_like,Шушары,1
+KL,coffee_like,Элиста,1
+SAR,coffee_like,Энгельс,2
+TYU,coffee_like,Ялуторовск,1
+YAR,coffee_like,Ярославль,13
 UNKNOWN,dan_john,Moskva,1
 UNKNOWN,dixy_ru,2-й Западный,1
 UNKNOWN,dixy_ru,Авсюнино,2
@@ -1683,779 +1675,771 @@ UNKNOWN,lenta_ru,Ярославль,5
 UNKNOWN,lhw,Moscow,1
 UNKNOWN,lhw,St. Petersburg,1
 UNKNOWN,little_free_library,Vladivostok,1
-IRKUTSK,little_free_library,unknown,1
-CHELYABINSK,lukoil,Chelyabinsk,33
-CHELYABINSK,lukoil,g. Chelyabinsk,2
-CHELYABINSK,lukoil,Yuzhnouralʹsk,1
-CHELYABINSK,lukoil,unknown,17
-CHELYABINSK,lukoil,Kopyeisk,1
-CHELYABINSK,lukoil,Plast,1
-CHELYABINSK,lukoil,Chebarkulskiy,1
-PERM,lukoil,Chaykovskiy,3
-VORONEZJ,lukoil,Ramonskiy area,2
-ROSTOV,lukoil,Azerbaydjan Goygol rayonu Qızılca k,1
-BASHKORTOSTAN,lukoil,Iglinskiy area,1
-STAVROPOLSKIY,lukoil,Stavropol,5
-MOSKOVSKAYA,lukoil,Naro-Fominskiy area,1
-NIZJNIJNOVGOROD,lukoil,unknown,32
-KRASNOYARSKIY,lukoil,Krasnoyarsk,1
-KRASNOYARSKIY,lukoil,g. Krasnoyarsk,1
-KRASNOYARSKIY,lukoil,PGT Berezovka,1
-KRASNOYARSKIY,lukoil,unknown,1
-CHUVASHIA,lukoil,Ibresinskiy area,1
-KALININGRAD,lukoil,r-n Guryevskiy,1
-VLADIMIR,lukoil,Sudogodskiy area,1
-CHUVASHIA,lukoil,Ibresinskiy,1
-NIZJNIJNOVGOROD,lukoil,Arzamas,4
-TATARSTAN,lukoil,g. Naberezhnyye Chelny,3
-YAMALONENETSKIYAVTONOMNYYOKRUG,lukoil,g. Labytnangi,1
-MOSKOVSKAYA,lukoil,Ramenskoye,2
-MOSKOVSKAYA,lukoil,Naro-Fominskoye lesnich.,1
-ULYANOVSK,lukoil,g. Ulyanovsk,1
-MOSKOVSKAYA,lukoil,unknown,85
-MOSKOVSKAYA,lukoil,Chekhovskiy Rayon,1
-BASHKORTOSTAN,lukoil,Kushnarenkovskiy munitsipalnyy r-n,1
-BASHKORTOSTAN,lukoil,"Kushnarenkovskiy munitsipalnyy r-n, s.p.Sharipovskiy selsovet",1
-SAMARA,lukoil,Syzranskiy area,1
-SAMARA,lukoil,Syzran,1
-ORENBURG,lukoil,Novotroitsk,1
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,lukoil,Nyagan,1
-VLADIMIR,lukoil,unknown,13
-MOSKOVSKAYA,lukoil,Sergiyev Posad,2
-KOSTROMA,lukoil,unknown,2
-MARIYEL,lukoil,unknown,9
-NIZJNIJNOVGOROD,lukoil,Bogorodsk,1
-NIZJNIJNOVGOROD,lukoil,Vorsma,2
-NIZJNIJNOVGOROD,lukoil,Pavlovo,1
-ROSTOV,lukoil,Rostov-na-Donu,11
-SARATOV,lukoil,area Ivanteyevskiy,1
-NORTHOSSETIA,lukoil,Prigorodnyy r-n,1
-MOSKOVSKAYA,lukoil,Taldomskiy area,1
-TVERSKAYA,lukoil,Kimry,1
-VOLOGDA,lukoil,unknown,26
-NORTHOSSETIA,lukoil,Vladikavkaz,2
-NORTHOSSETIA,lukoil,unknown,1
-KRASNODARSKIY,lukoil,Krasnodar,25
-ADYGEYA,lukoil,Krasnodar,3
-VORONEZJ,lukoil,Voronezh,10
-JAROSLAVL,lukoil,unknown,2
-RJAZAN,lukoil,unknown,2
-MOSKOVSKAYA,lukoil,Moscow,48
-CHUVASHIA,lukoil,Shumerlya,1
-LENINGRAD,lukoil,Tosnenskiy area,1
-VLADIMIR,lukoil,Sobinskiy area,2
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,lukoil,g. Nyagan,2
-MOSCOW,lukoil,Moscow,122
-MOSKOVSKAYA,lukoil,area Pavlovo-Posadskiy,1
-MOSCOW,lukoil,Leninskiy area,1
-MOSKOVSKAYA,lukoil,Sergiyevo-Posadskiy area,1
-MOSKOVSKAYA,lukoil,Mytishchinskiy area,1
-MOSKOVSKAYA,lukoil,Krasnogorskiy area,1
-MOSKOVSKAYA,lukoil,Domodedovo,1
-MOSKOVSKAYA,lukoil,Krasnogorskiy munitsipalnyy area,1
-MOSKOVSKAYA,lukoil,Dmitrovskiy area,1
-MOSCOW,lukoil,Khimki,2
-STAVROPOLSKIY,lukoil,Kislovodsk,1
-LENINGRAD,lukoil,unknown,18
-ARKHANGELSKAYA,lukoil,Arkhangelsk,4
-TVERSKAYA,lukoil,area Vyshnevolotskiy,1
-MOSKOVSKAYA,lukoil,"Odintsovskiy area, Kubinka",1
-STPETERSBURG,lukoil,Sankt-Peterburg,53
-LIPETSK,lukoil,Lipetsk,2
-ORJOL,lukoil,Orel,1
-TULA,lukoil,Novomoskovsk,1
-BRJANSK,lukoil,Bryansk,3
-TAMBOV,lukoil,g.p. Novolyadinskiy possovet,2
-BRJANSK,lukoil,unknown,3
-TAMBOV,lukoil,Tambovskiy area,1
-RJAZAN,lukoil,Ryazan,1
-TAMBOV,lukoil,Tambovskiy m.r-n,1
-TAMBOV,lukoil,Tambov,3
-BRJANSK,lukoil,area Klintsovskiy,1
-TAMBOV,lukoil,Pervomayskiy m.r-n,1
-KALUGA,lukoil,Maloyaroslavetskiy area,1
-KALUGA,lukoil,area Maloyaroslavetskiy,1
-BRJANSK,lukoil,Brasovskiy area,1
-BRJANSK,lukoil,area Bryanskiy,1
-BRJANSK,lukoil,Karachev,1
-KALUGA,lukoil,Kaluga,2
-TULA,lukoil,Tula,10
-KALUGA,lukoil,unknown,2
-TULA,lukoil,-,1
-TULA,lukoil,g. Venev,1
-TULA,lukoil,unknown,6
-TULA,lukoil,Kireyevskiy area,1
-TULA,lukoil,g.o. gorod Tula,1
-KALUGA,lukoil,Balabanovo,1
-TULA,lukoil,Leninsky area,1
-TULA,lukoil,Leninskiy area,1
-TULA,lukoil,Suvorov,1
-LIPETSK,lukoil,Yelets,5
-LIPETSK,lukoil,Lipetskiy area,2
-LIPETSK,lukoil,unknown,6
-LIPETSK,lukoil,area Lipetskiy,1
-LIPETSK,lukoil,area Khlevenskiy,1
-LIPETSK,lukoil,Khlevenskiy area,1
-LIPETSK,lukoil,Zadonskiy area,1
-LIPETSK,lukoil,Zadonsk,1
-TULA,lukoil,Shchekino,1
-VOLOGDA,lukoil,Cherepovets,13
-VOLOGDA,lukoil,Vologda,11
-VOLOGDA,lukoil,Kharovsk,1
-VOLOGDA,lukoil,Sokol,1
-VOLOGDA,lukoil,Totʹma,1
-VOLOGDA,lukoil,Nikolʹsk,2
-VOLOGDA,lukoil,Babaevo,1
-VOLOGDA,lukoil,Kirillov,1
-VOLOGDA,lukoil,Vytegra,1
-VOLOGDA,lukoil,Gryazovets,2
-VOLOGDA,lukoil,Velikii Ustyug,2
-TATARSTAN,lukoil,Naberezhnyye Chelny,2
-LENINGRAD,lukoil, Vsevolozhskiy area,1
-TVERSKAYA,lukoil,Vyshnevolotskiy area,1
-MOSCOW,lukoil,Dolgoprudnyy,1
-KRASNODARSKIY,lukoil,unknown,31
-BELGOROD,lukoil,Belgorod,7
-ALTAIKRAI,lukoil,Barnaul,9
-TVERSKAYA,lukoil,unknown,8
-SVERDLOVSK,lukoil,Yekaterinburg,36
-ROSTOV,lukoil,Taganrog,2
-ROSTOV,lukoil,unknown,21
-TJUMEN,lukoil,Tyumenʹ,15
-ROSTOV,lukoil,Rostov-on-Don,1
-NOVGOROD,lukoil, Okulovskiy area,1
-NOVGOROD,lukoil,Okulovskiy area,1
-KRASNODARSKIY,lukoil,Labinsk,2
-VORONEZJ,lukoil,-,1
-VORONEZJ,lukoil,area Pavlovskiy,1
-VORONEZJ,lukoil,Kalach,1
-KURSK,lukoil,Kursk,7
-BELGOROD,lukoil,Stroitel,1
-VORONEZJ,lukoil,unknown,16
-VORONEZJ,lukoil,Rossosh,1
-BELGOROD,lukoil,unknown,3
-BELGOROD,lukoil,Stary Oskol,2
-BELGOROD,lukoil,Staryy Oskol,2
-KURSK,lukoil,Novoposelenovskiy,1
-KURSK,lukoil,unknown,1
-VORONEZJ,lukoil,Novousmanskiy area,1
-BELGOROD,lukoil,Gubkin,1
-VORONEZJ,lukoil,Borisoglebsk,1
-VORONEZJ,lukoil,Liskinskiy area,1
-VORONEZJ,lukoil,Liski,1
-VORONEZJ,lukoil,Semilukskiy area,1
-VORONEZJ,lukoil,Novousmanskiy m.r-n,1
-VLADIMIR,lukoil,Aleksandrov,2
-NIZJNIJNOVGOROD,lukoil,Nizhnii Novgorod,30
-JAROSLAVL,lukoil,Rybinsk,3
-NIZJNIJNOVGOROD,lukoil,Sarov,2
-NIZJNIJNOVGOROD,lukoil,Bor,4
-JAROSLAVL,lukoil,Rybinskii area,1
-NIZJNIJNOVGOROD,lukoil,Vyksa,2
-MORDOVIYA,lukoil,g. Saransk,4
-CHUVASHIA,lukoil,unknown,8
-NIZJNIJNOVGOROD,lukoil,Dzerzhinsk,7
-MORDOVIYA,lukoil,Ruzaevka,1
-NIZJNIJNOVGOROD,lukoil,Arzamasskiy area,1
-MORDOVIYA,lukoil,Temnikov,1
-MORDOVIYA,lukoil,Saransk,7
-MORDOVIYA,lukoil,unknown,9
-MORDOVIYA,lukoil,Insar,1
-MORDOVIYA,lukoil,Kovylkino,1
-JAROSLAVL,lukoil,Rostovskiy area,2
-JAROSLAVL,lukoil,Yaroslavl,1
-JAROSLAVL,lukoil,Yaroslavlʹ,1
-NIZJNIJNOVGOROD,lukoil,Kstovo,3
-CHUVASHIA,lukoil,Cheboksary,5
-VLADIMIR,lukoil,Sudogodskiy m.r-n,1
-MARIYEL,lukoil,Ioshkar-Ola,2
-MARIYEL,lukoil,Zvenigovo,1
-VLADIMIR,lukoil,Pokrov,1
-VLADIMIR,lukoil,Murom,3
-VLADIMIR,lukoil,Kolʹchugino,2
-VLADIMIR,lukoil,Kovrov,3
-VLADIMIR,lukoil,Kirzhach,1
-VLADIMIR,lukoil,Gusʹ-Khrustalʹnyi,1
-VLADIMIR,lukoil,Gus-Khrustalnyy m.r-n,1
-VLADIMIR,lukoil,Goroхovets,2
-VLADIMIR,lukoil,Vyazniki,3
-VLADIMIR,lukoil,Vladimir,6
-VLADIMIR,lukoil,Lakinsk,1
-VLADIMIR,lukoil,Suzdalʹ,2
-CHUVASHIA,lukoil,Kanash,1
-CHUVASHIA,lukoil,Novocheboksarsk,2
-NIZJNIJNOVGOROD,lukoil,Lyskovo,1
-NIZJNIJNOVGOROD,lukoil,Chkalovsk,1
-NIZJNIJNOVGOROD,lukoil,Zavolzhʹe,1
-NIZJNIJNOVGOROD,lukoil,Balaхna,1
-NIZJNIJNOVGOROD,lukoil,Lukoyanov,1
-NIZJNIJNOVGOROD,lukoil,Knyaginino,1
-NIZJNIJNOVGOROD,lukoil,Sergach,2
-NIZJNIJNOVGOROD,lukoil,Perevoz,1
-NIZJNIJNOVGOROD,lukoil,Kulebaki,1
-NIZJNIJNOVGOROD,lukoil,Navashino,1
-NIZJNIJNOVGOROD,lukoil,Gorodets,1
-NIZJNIJNOVGOROD,lukoil,g.o. Semenovskiy,1
-NIZJNIJNOVGOROD,lukoil,Semenov,1
-NIZJNIJNOVGOROD,lukoil,Vetluga,1
-NIZJNIJNOVGOROD,lukoil,Shaхunya,1
-NIZJNIJNOVGOROD,lukoil,Uren,1
-ASTRAKHAN,lukoil,Astrakhan',9
-SARATOV,lukoil,Balakovo,2
-SARATOV,lukoil,Krasnoarmeyskiy area,1
-ASTRAKHAN,lukoil,Narimanov,1
-ASTRAKHAN,lukoil,Volodarskiy area,1
-ASTRAKHAN,lukoil,Znamensk,1
-ASTRAKHAN,lukoil,Akhtubinsk,2
-KALMYKIYA,lukoil,Yenotaevskii area,1
-ASTRAKHAN,lukoil,Chernoyarskii area,1
-ASTRAKHAN,lukoil,Chernoyarskiy area,1
-ASTRAKHAN,lukoil,Yenotayevskiy area,1
-ASTRAKHAN,lukoil,Krasnoyarskii area,1
-ASTRAKHAN,lukoil,Limanskii area,1
-ASTRAKHAN,lukoil,Kharabalinskii area,1
-ASTRAKHAN,lukoil,Kharabalinsky area,2
-ASTRAKHAN,lukoil,Astrakhan,4
-ASTRAKHAN,lukoil,Kamyzyak,1
-ASTRAKHAN,lukoil,Ikryaninskii area,1
-ASTRAKHAN,lukoil,Narimanovskii area,1
-ASTRAKHAN,lukoil,Privolzhskii area,1
-PENZA,lukoil,Penzenskii area,1
-PENZA,lukoil,Bessonovskiy area,1
-PENZA,lukoil,Penza,11
-PENZA,lukoil,Kamenka,1
-PENZA,lukoil,Serdobsk,1
-PENZA,lukoil,Mokshanskiy area,1
-PENZA,lukoil,Kuznetskii area,1
-PENZA,lukoil,Penzenskiy r-n,1
-PENZA,lukoil,Nizhnii Lomov,1
-PENZA,lukoil,Issa,1
-PENZA,lukoil,Kuznetsk,1
-PENZA,lukoil, g. Kuznetsk,1
-PENZA,lukoil,Bessonovskii area,1
-SARATOV,lukoil,g. Saratov,1
-SARATOV,lukoil,area Tatishchevskiy,1
-SARATOV,lukoil,Saratovskiy area,2
-SARATOV,lukoil,unknown,2
-SARATOV,lukoil,Engels area,1
-SARATOV,lukoil,Saratovskii area,2
-SARATOV,lukoil,Khvalynskiy m.r-n,1
-SARATOV,lukoil,Saratovkiy area,1
-SARATOV,lukoil,Engelʹs,1
-SARATOV,lukoil,Saratov,17
-SARATOV,lukoil,Engelskiy area,1
-SARATOV,lukoil,Engels,3
-SARATOV,lukoil,Balakovskii area,1
-SARATOV,lukoil,Lysogorskiy area,1
-KALMYKIYA,lukoil,g. Elista,1
-KALMYKIYA,lukoil,Maloderbetovsky area,1
-KALMYKIYA,lukoil,Ketchenerovskiy area,1
-KALMYKIYA,lukoil,Sarpinskiy area,1
-KALMYKIYA,lukoil,Elista,3
-VOLGOGRAD,lukoil,Volgograd,40
-VOLGOGRAD,lukoil,Kalachevskii area,1
-VOLGOGRAD,lukoil,Kamyshin,3
-VOLGOGRAD,lukoil,Yelanskiy r-n,1
-VOLGOGRAD,lukoil,area Gorodishchenskiy,1
-VOLGOGRAD,lukoil,Gorodishchenskiy area,1
-VOLGOGRAD,lukoil,unknown,12
-VOLGOGRAD,lukoil,Mikhaylovka,2
-VOLGOGRAD,lukoil,Novoanninskiy r-n,3
-VOLGOGRAD,lukoil,Volzhskii,6
-VOLGOGRAD,lukoil,Nikolayevsk,1
-VOLGOGRAD,lukoil,Serafimovichskiy area,1
-VOLGOGRAD,lukoil,"Surovikinskii area, Surovikino",1
-ROSTOV,lukoil,Oblivskiy area,1
-VOLGOGRAD,lukoil,"Kamyshinskiy r-n, Michurinskoye s.p.",1
-VOLGOGRAD,lukoil,Volzhskiy,2
-VOLGOGRAD,lukoil,Krasnoslobodsk,1
-VOLGOGRAD,lukoil,Svetloyarskii area,2
-VOLGOGRAD,lukoil,Novonikolayevskiy r-n,1
-VOLGOGRAD,lukoil,Zhirnovskiy area,1
-VOLGOGRAD,lukoil,Alekseyevskiy area,1
-VOLGOGRAD,lukoil,Staropoltavskiy area,1
-VOLGOGRAD,lukoil,Chernyshkovskiy area,1
-VOLGOGRAD,lukoil,g. Uryupinsk,2
-VOLGOGRAD,lukoil,Mikhailovka,1
-VOLGOGRAD,lukoil,Miхailovka,1
-VOLGOGRAD,lukoil,Surovikino,1
-VOLGOGRAD,lukoil,Dubovka,1
-VOLGOGRAD,lukoil,Pallasovka,1
-VOLGOGRAD,lukoil,Zhirnovsk,2
-VOLGOGRAD,lukoil,Leninsk,1
-VOLGOGRAD,lukoil,Kotovo,2
-VOLGOGRAD,lukoil,Kletskiy area,1
-VOLGOGRAD,lukoil,Kotelʹnikovo,1
-VOLGOGRAD,lukoil,Kumylzhenskiy area,1
-VOLGOGRAD,lukoil,Nekhayevskiy area,1
-VOLGOGRAD,lukoil,Kotelnikovo,1
-VOLGOGRAD,lukoil,munitsipalnyy rayon Chernyshkovskiy,1
-VOLGOGRAD,lukoil,Kamyshinskiy m.r-n,1
-VOLGOGRAD,lukoil,Oktyabrskiy area,1
-VOLGOGRAD,lukoil,g. Novoanninskiy,1
-VOLGOGRAD,lukoil,Kikvidzenskiy r-n,1
-VOLGOGRAD,lukoil,Yelanskiy rayon,1
-VORONEZJ,lukoil,r-n Uryupinskiy,1
-VOLGOGRAD,lukoil,Kalach-na-Donu,1
-VOLGOGRAD,lukoil,Frolovo,2
-VOLGOGRAD,lukoil,Ilovlinskiy m.r-n,1
-KIROV,lukoil,Kirov,17
-SVERDLOVSK,lukoil,unknown,13
-PERM,lukoil,Perm,36
-PERM,lukoil,unknown,40
-SVERDLOVSK,lukoil,Lesnoy,1
-SVERDLOVSK,lukoil,N. Tagil,1
-SVERDLOVSK,lukoil,Karpinsk,1
-UDMURTIYA,lukoil,Izhevsk,17
-SVERDLOVSK,lukoil,Verkhnyaya Salda,1
-SVERDLOVSK,lukoil,Verkhnyaya Pyshma,2
-SVERDLOVSK,lukoil,Nizhniy Tagil,5
-SVERDLOVSK,lukoil,Berezovskiy,1
-PERM,lukoil,Dobryanka,6
-SVERDLOVSK,lukoil,gorod Nizhniy Tagil g.o.,1
-SVERDLOVSK,lukoil,Ivdel,1
-KIROV,lukoil,Murashi,1
-SVERDLOVSK,lukoil,Severouralsk,1
-SVERDLOVSK,lukoil,g. Berezovskiy,1
-KIROV,lukoil,g. Omutninsk,1
-KIROV,lukoil,Kirovo-Chepetsk,1
-KIROV,lukoil,unknown,16
-KIROV,lukoil,g. Kirov,1
-SVERDLOVSK,lukoil,g. Yekaterinburg,3
-PERM,lukoil,Perm',3
-UDMURTIYA,lukoil,unknown,30
-PERM,lukoil,Solikamsk,5
-UDMURTIYA,lukoil,g. Sarapul,1
-UDMURTIYA,lukoil,Sarapul,4
-TATARSTAN,lukoil,unknown,11
-UDMURTIYA,lukoil,Mozhga,3
-UDMURTIYA,lukoil,g. Izhevsk,1
-UDMURTIYA,lukoil,Glazov,3
-UDMURTIYA,lukoil,Votkinsk,3
-SVERDLOVSK,lukoil,Rezh,1
-SVERDLOVSK,lukoil,Kamensk-Uralskiy,3
-SVERDLOVSK,lukoil,g. Pervouralsk,4
-SVERDLOVSK,lukoil,Polevskoy,1
-SVERDLOVSK,lukoil,Revda,2
-SVERDLOVSK,lukoil,Pervouralsk,3
-PERM,lukoil,Gornozavodsk,1
-SVERDLOVSK,lukoil,g. Nizhniy Tagil,1
-SVERDLOVSK,lukoil,Asbest,1
-SVERDLOVSK,lukoil,g.o. Yekaterinburg,1
-SVERDLOVSK,lukoil,Kamensk-Uralskiy g.o.,1
-SVERDLOVSK,lukoil,g. Asbest,1
-SVERDLOVSK,lukoil,g.o. Asbestovskiy,1
-KIROV,lukoil,Urzhum,1
-SVERDLOVSK,lukoil,Sukhoy Log,1
-KIROV,lukoil,Nolinsk,2
-KIROV,lukoil,Malmyzh,1
-KIROV,lukoil,Kotelnich,1
-KIROV,lukoil,"Yaranskiy munitsipalnyy area, Yaransk",1
-PERM,lukoil,Kudymkar,1
-PERM,lukoil,Berezniki,3
-PERM,lukoil,Chusovoy,2
-PERM,lukoil,"Chernushinskiy area, Chernushka",1
-PERM,lukoil,Ocher,1
-PERM,lukoil,"Nytvenskiy area, Nytva",1
-PERM,lukoil,Krasnovishersk,1
-PERM,lukoil,g. Berezniki,1
-PERM,lukoil,Gubakha,1
-PERM,lukoil,Aleksandrovsk,2
-PERM,lukoil,Kizel,1
-PERM,lukoil,Kungur,2
-SVERDLOVSK,lukoil,Krasnoufimsk,1
-PERM,lukoil,g. Perm,3
-PERM,lukoil,Krasnokamsk,2
-PERM,lukoil,g. Kungur,1
-PERM,lukoil,"Osinskiy area, Osa",1
-PERM,lukoil,Lys'va,1
-PERM,lukoil,Chernushka,1
-PERM,lukoil,g.o. Krasnokamskiy,1
-PERM,lukoil,Lysva,1
-PERM,lukoil,Vereshchagino,1
-PERM,lukoil,Cherdyn,1
-PERM,lukoil,Gremyachinsk,1
-KIROV,lukoil,Yaransk,1
-KIROV,lukoil,Vyatskiye Polyany,1
-KIROV,lukoil,Belaya Kholunitsa,1
-KIROV,lukoil,Slobodskoy,1
-KIROV,lukoil,Sovetsk,1
-ROSTOV,lukoil,Novocherkassk,1
-ROSTOV,lukoil,Volgodonsk,1
-MOSKOVSKAYA,lukoil,Krasnozavodsk,1
-KRASNODARSKIY,lukoil,Sochi,16
-KRASNODARSKIY,lukoil,Tbilisskiy area,1
-NOVGOROD,lukoil,Velikii Novgorod,1
-ROSTOV,lukoil,area Aksayskiy ,2
-ROSTOV,lukoil,area Kamenskiy ,1
-STAVROPOLSKIY,lukoil,unknown,5
-ROSTOV,lukoil,Kamensk-Shakhtinskii,2
-ROSTOV,lukoil,area Konstantinovskiy ,1
-ROSTOV,lukoil,Zernogradskiy area,1
-ROSTOV,lukoil,Zernograd,1
-ROSTOV,lukoil, area Peschanokopskiy,1
-ROSTOV,lukoil,area Peschanokopskiy ,1
-ROSTOV,lukoil,Shakhty,2
-ROSTOV,lukoil,Donetsk,3
-ROSTOV,lukoil,Yegorlykskii area,1
-ROSTOV,lukoil,area Oktyabrʹskii ,1
-ROSTOV,lukoil,Kamensk-Shakhtinskiy,1
-ROSTOV,lukoil,Novoshakhtinsk,1
-ROSTOV,lukoil,Novoshaхtinsk,1
-ROSTOV,lukoil,Krasnyi Sulin,2
-ROSTOV,lukoil,area Millerovskii ,1
-ROSTOV,lukoil,Tarasovskii area,1
-ROSTOV,lukoil,area Kamenskiy,1
-ROSTOV,lukoil,Kamenskiy area,1
-ROSTOV,lukoil,area Krasnosulinskiy,1
-ROSTOV,lukoil,Neklinovskii area,1
-ROSTOV,lukoil,Myasnikovskiy area,2
-ROSTOV,lukoil,Bataisk,3
-ROSTOV,lukoil,Azovskiy area,1
-ROSTOV,lukoil,Rostov-na Donu,1
-STAVROPOLSKIY,lukoil,Pyatigorsk,4
-KRASNODARSKIY,lukoil,area Tuapsinskiy,1
-ALTAY,lukoil,unknown,3
-MOSKOVSKAYA,lukoil,Ruza,1
-MOSCOW,lukoil,Balashikha,1
-MOSKOVSKAYA,lukoil,Balashikha,1
-ALTAIKRAI,lukoil,unknown,11
-ALTAIKRAI,lukoil,Rubtsovsk,1
-ALTAY,lukoil,Mayminskiy Rayon,1
-KRASNODARSKIY,lukoil,Armavir,3
-ULYANOVSK,lukoil,Ulyanovsk,1
-NORTHOSSETIA,lukoil,Mozdok,1
-MOSKOVSKAYA,lukoil,Podolʹsk,1
-MOSCOW,lukoil,unknown,6
-MOSCOW,lukoil,g.o. Solnechnogorsk,1
-ARKHANGELSKAYA,lukoil,Mirnyi,1
-ALTAIKRAI,lukoil,g. Kamenʹ-na-Obi,1
-TATARSTAN,lukoil,Kazanʹ,6
-SAMARA,lukoil,g. Samara,1
-TATARSTAN,lukoil,Alʹmetʹevsk,2
-KEMEROVO,lukoil,Novokuznetsk,1
-KEMEROVO,lukoil,Ugra,1
-KEMEROVO,lukoil,Leninsk-Kuznetsky,1
-MOSKOVSKAYA,lukoil,g.o. Podolsk,1
-KEMEROVO,lukoil,Leninsk-Kusnetsky,1
-KRASNODARSKIY,lukoil,Korzhevski,1
-MOSKOVSKAYA,lukoil,Podolsk,1
-MOSKOVSKAYA,lukoil,Balashiхa,1
-SAMARA,lukoil,Syzranʹ,1
-REPUBLICOFKARELIA,lukoil,Segezha,1
-ALTAIKRAI,lukoil,Biisk,2
-ALTAIKRAI,lukoil,Belokuriхa,1
-ALTAIKRAI,lukoil,Novoaltaisk,1
-KHABAROVSKKRAI,lukoil,unknown,2
-ULYANOVSK,lukoil,Ulʹyanovsk,8
-KOMIREPUBLIC,lukoil,Syktyvkar,11
-KRASNODARSKIY,lukoil,Takhtamukai area,1
-MOSKOVSKAYA,lukoil,Dolgoprudnyi,1
-MURMANSK,lukoil,Apatity,1
-NOVGOROD,lukoil,Borovichi,1
-NOVGOROD,lukoil,"Starorusskiy area, Staraya Russa",1
-MOSKOVSKAYA,lukoil,Volokolamskiy Rayon,1
-MOSKOVSKAYA,lukoil,g.o. Khimki,1
-SAMARA,lukoil,Samara,5
-SAMARA,lukoil,unknown,14
-ARKHANGELSKAYA,lukoil,Kotlas,1
-REPUBLICOFKARELIA,lukoil,unknown,2
-ARKHANGELSKAYA,lukoil,unknown,8
-KRASNODARSKIY,lukoil,Slavyanskiy area,1
-TATARSTAN,lukoil,Naberezhnye Chelny,3
-KARACHAYEVOCHERKESIYA,lukoil,Zelenchukskiy area,1
-KRASNODARSKIY,lukoil,Abinskiy area,2
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,lukoil,Kogalym,5
-ADYGEYA,lukoil,Takhtamukayskiy area,1
-KRASNODARSKIY,lukoil,Gelendzhik,3
-KRASNODARSKIY,lukoil,Belorechenskiy area,1
-KEMEROVO,lukoil,Prokopʹevsk,1
-KEMEROVO,lukoil,g. Mariinsk,1
-KEMEROVO,lukoil,Anzhero-Sudzhensk,1
-KEMEROVO,lukoil,unknown,6
-ALTAY,lukoil,Gorno-Altaisk,1
-ULYANOVSK,lukoil,Dmitrovograd,1
-STAVROPOLSKIY,lukoil,Mineralnyye Vody,1
-ULYANOVSK,lukoil,Novomalykinskii area,1
-ULYANOVSK,lukoil,Tsilʹninskii area,1
-TATARSTAN,lukoil,Kazan,5
-TJUMEN,lukoil,unknown,8
-ULYANOVSK,lukoil,unknown,2
-ULYANOVSK,lukoil,Dimitrovograd,1
-MOSKOVSKAYA,lukoil,Voskresensk,1
-SAMARA,lukoil,Novokuibyshevsk,1
-STPETERSBURG,lukoil,"Sankt-Peterburg, Kolpino",2
-KABARDINOBALKARIYA,lukoil,Leskenskiy area,1
-KRASNODARSKIY,lukoil,Abinsk,1
-TATARSTAN,lukoil,Nizhnekamsk,2
-LENINGRAD,lukoil,Tikhvin,1
-ADYGEYA,lukoil,Ust-Labinskiy area,1
-KRASNODARSKIY,lukoil,Ustʹ-Labinsk,2
-KRASNODARSKIY,lukoil,Ust-Labinskiy area,1
-KRASNODARSKIY,lukoil,Primorsko-Ahtarsk,1
-BASHKORTOSTAN,lukoil,Ufa,17
-KEMEROVO,lukoil,g. Kemerovo,6
-KEMEROVO,lukoil,g. Prokopʹevsk,1
-KEMEROVO,lukoil,g. Novokuznetsk,11
-KEMEROVO,lukoil,g. Mezhdurechinsk,2
-KEMEROVO,lukoil,g. Belovo,1
-KEMEROVO,lukoil,g. Myski,1
-KRASNODARSKIY,lukoil,Novorossiisk,5
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,lukoil,Yugorsk,1
-KRASNODARSKIY,lukoil,Timashevskiy area,1
-MOSKOVSKAYA,lukoil,Noginsk,1
-SMOLENSK,lukoil,unknown,7
-KEMEROVO,lukoil,g. Osinniki,1
-KEMEROVO,lukoil,g. Tashtagol,1
-KRASNODARSKIY,lukoil,Novokubansk,2
-KRASNODARSKIY,lukoil,Anapa,3
-LENINGRAD,lukoil,"Tosnenskiy r-n, g. Tosno",1
-PSKOV,lukoil,unknown,4
-LENINGRAD,lukoil,"Kingiseppskiy munitsipalnyy area, Kingiseppskoye gorodskoye poseleniye, Kingisepp",1
-MOSKOVSKAYA,lukoil,Khimki,3
-MOSCOW,lukoil,Barviхinskoe,1
-MOSCOW,lukoil,Balashiha,1
-KRASNODARSKIY,lukoil,Korenovsk,2
-LENINGRAD,lukoil,Sankt-Peterburg,10
-ADYGEYA,lukoil,Maikop ,1
-BASHKORTOSTAN,lukoil,unknown,20
-KABARDINOBALKARIYA,lukoil,Prohladnyi,1
-KRASNODARSKIY,lukoil,Gulkevichi,1
-KABARDINOBALKARIYA,lukoil,Terek,1
-STAVROPOLSKIY,lukoil,Yessentuki,3
-REPUBLICOFKARELIA,lukoil,Petrozavodsk,4
-KRASNODARSKIY,lukoil,Kropotkin,1
-KRASNODARSKIY,lukoil,Anapskiy area,1
-KRASNODARSKIY,lukoil,area Ust-Labinskiy ,1
-KABARDINOBALKARIYA,lukoil,Nartkala,1
-TJUMEN,lukoil,g. Tyumenʹ,5
-TJUMEN,lukoil,g. Tobolʹsk,3
-KURGAN,lukoil,g. Shadrinsk,1
-KARACHAYEVOCHERKESIYA,lukoil,Karachayevskiy district,1
-LENINGRAD,lukoil,g. Sankt-Peterburg,2
-LENINGRAD,lukoil,Saint Petersburg,4
-TATARSTAN,lukoil,Chistopol'skiy Rayon,1
-BASHKORTOSTAN,lukoil,Salavat,2
-KRASNODARSKIY,lukoil,Krymsk,2
-ADYGEYA,lukoil,unknown,5
-TJUMEN,lukoil,Tyumen,5
-MOSKOVSKAYA,lukoil,Dmitrov,1
-MOSKOVSKAYA,lukoil,Oktyabrʹskii,1
-KABARDINOBALKARIYA,lukoil,Gorod Nal'chik,1
-KARACHAYEVOCHERKESIYA,lukoil,Cherkessk,5
-KRASNODARSKIY,lukoil,area Anapa,1
-ADYGEYA,lukoil,Maikop,6
-ADYGEYA,lukoil,area Teuchezhskiy,1
-STAVROPOLSKIY,lukoil,Novoaleksandrovsk,1
-KABARDINOBALKARIYA,lukoil,Nalʹchik,4
-TJUMEN,lukoil,Tobolsk,1
-YAMALONENETSKIYAVTONOMNYYOKRUG,lukoil,Noyabrʹsk,1
-MOSKOVSKAYA,lukoil,Kolomna,2
-TJUMEN,lukoil,Tobolʹsk,1
-KRASNODARSKIY,lukoil,area Belorechenskiy,1
-LENINGRAD,lukoil,St. Peterburg,5
-BASHKORTOSTAN,lukoil,Sterlitamak,6
-KABARDINOBALKARIYA,lukoil,Chegemskij,1
-KRASNODARSKIY,lukoil,Novorossiysk,3
-KRASNODARSKIY,lukoil,Yeisk,2
-KRASNODARSKIY,lukoil,Krasnoarmeyskiy area,1
-STPETERSBURG,lukoil,"St. Petersburg, Pushkin",1
-STPETERSBURG,lukoil,Lomonosov,2
-STPETERSBURG,lukoil,Petergof,1
-MOSKOVSKAYA,lukoil,Kubinka,1
-KRASNODARSKIY,lukoil,f.t. Sirius,1
-SMOLENSK,lukoil,Smolensk,3
-BASHKORTOSTAN,lukoil,Uchaly,1
-ORENBURG,lukoil,unknown,5
-BASHKORTOSTAN,lukoil,Neftekamsk,3
-MURMANSK,lukoil,Severomorsk,2
-MOSKOVSKAYA,lukoil,Fryazino,1
-MOSKOVSKAYA,lukoil,Shchelkovo,2
-MOSKOVSKAYA,lukoil,Lyubertsy,1
-MOSKOVSKAYA,lukoil,Shchelkovskiy Rayon,2
-MOSKOVSKAYA,lukoil,Tomilino,1
-MOSKOVSKAYA,lukoil,Dubna,2
-MOSKOVSKAYA,lukoil,Solnechnogorsk,3
-MOSKOVSKAYA,lukoil,Odintsovo,2
-MOSKOVSKAYA,lukoil,g.o. Voskresensk,2
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,lukoil,Nizhnevartovsk,4
-STPETERSBURG,lukoil,Saint Petersburg,12
-KABARDINOBALKARIYA,lukoil,Proхladnyi,1
-MOSCOW,lukoil,Moskow,1
-MOSCOW,lukoil,Moskva,5
-MOSKOVSKAYA,lukoil,Moskva,3
-MOSCOW,lukoil,g. Moskva,2
-MOSKOVSKAYA,lukoil,Yakhroma,1
-MOSKOVSKAYA,lukoil,g. Kashira,1
-MOSKOVSKAYA,lukoil,Naro-Fominsk,1
-MOSKOVSKAYA,lukoil,Ramenskoe,1
-KRASNODARSKIY,lukoil,area Kurganinsk,1
-ORENBURG,lukoil,Abdulino,1
-SAMARA,lukoil,Tolʹyatti,3
-KRASNODARSKIY,lukoil,area Kanevskoy ,1
-SAMARA,lukoil,g Samara,2
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,lukoil,unknown,13
-MOSKOVSKAYA,lukoil,Lytkarino,1
-STPETERSBURG,lukoil,St. Petersburg,3
-KRASNODARSKIY,lukoil,area Starominskiy ,1
-KOMIREPUBLIC,lukoil,Vuktyl,1
-STPETERSBURG,lukoil,"St. Petersburg, Moscow Slavyanka",1
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,lukoil,Surgut,7
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,lukoil,Sovetskii,3
-STAVROPOLSKIY,lukoil,Stavropolʹ,10
-ORENBURG,lukoil,Solʹ-Iletsk,1
-ORENBURG,lukoil,Orenburg,14
-STAVROPOLSKIY,lukoil,Blagodarnyi,1
-STAVROPOLSKIY,lukoil,Gyeorgievsk,2
-STAVROPOLSKIY,lukoil,Nevinnomyssk,2
-STAVROPOLSKIY,lukoil,Trunovskiy area,1
-STAVROPOLSKIY,lukoil,Kochubeyevskiy area,2
-STAVROPOLSKIY,lukoil,Izobilʹnyi area,1
-KOMIREPUBLIC,lukoil,Pechora,3
-STPETERSBURG,lukoil,St. Peterburg,3
-KRASNODARSKIY,lukoil,Temryukskiy area,2
-SMOLENSK,lukoil,Yartsevo,3
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,lukoil,Urai,2
-LENINGRAD,lukoil,-,2
-NENETSKIYAVTONOMNYYOKRUG,lukoil,Narʹyan-Mar,2
-KURGAN,lukoil,"g.o. gorod Kurgan, g. Kurgan",1
-KURGAN,lukoil,Kurgan,2
-KURGAN,lukoil,unknown,1
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,lukoil,Surgutsky district,1
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,lukoil,"g.o. Pokachi, g. Pokachi",1
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,lukoil,Pokachi,2
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,lukoil,Langepas,3
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,lukoil,Хanty-Mansiisk,1
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,lukoil,"g.o. Khanty-Mansiysk, g. Khanty-Mansiysk",1
-YAMALONENETSKIYAVTONOMNYYOKRUG,lukoil,Labytnangi,1
-YAMALONENETSKIYAVTONOMNYYOKRUG,lukoil,Saleхard,1
-KOMIREPUBLIC,lukoil,Sosnogorsk,4
-STAVROPOLSKIY,lukoil,Budennovsk,2
-KRASNODARSKIY,lukoil,area Kanevskoj,1
-KALININGRAD,lukoil,Kaliningrad,11
-MOSKOVSKAYA,lukoil,Luхovitsy,2
-MOSKOVSKAYA,lukoil,Klin,1
-KRASNODARSKIY,lukoil,Apsheronsk,4
-KRASNODARSKIY,lukoil,Slavyansk-na-Kubani,1
-STAVROPOLSKIY,lukoil,area Grachevskiy,1
-ADYGEYA,lukoil,Maykopskiy area,1
-STAVROPOLSKIY,lukoil,Novopavlovsk,1
-ADYGEYA,lukoil,area Takhtamukayskiy,1
-ADYGEYA,lukoil,Tyeuchezhskii area,1
-ADYGEYA,lukoil,Takhtamukayskiy region,1
-KRASNODARSKIY,lukoil,Goryachii Klyuch,1
-KRASNODARSKIY,lukoil,Goryachiy klyuch,1
-KRASNODARSKIY,lukoil,Goryachii klyuch,2
-KRASNODARSKIY,lukoil,Dinskoy area,1
-KRASNODARSKIY,lukoil,Severskiy area,1
-STAVROPOLSKIY,lukoil,area Kochubeyevskiy,1
-STAVROPOLSKIY,lukoil,Ipatovo,1
-STAVROPOLSKIY,lukoil,Mineralovodskiy area,1
-STAVROPOLSKIY,lukoil,Zheleznovodsk,1
-STAVROPOLSKIY,lukoil,Lermontov,1
-KABARDINOBALKARIYA,lukoil,area Zolskiy,2
-STAVROPOLSKIY,lukoil,area Blagodarnenskiy,1
-STAVROPOLSKIY,lukoil,Sovetskii,1
-KRASNODARSKIY,lukoil,Kalininskiy area,1
-ADYGEYA,lukoil,area Takhtamukaysky,1
-KRASNODARSKIY,lukoil,Belorechensk,1
-KRASNODARSKIY,lukoil,Khadyzhensk,1
-ARKHANGELSKAYA,lukoil,Koryazhma,1
-KOMIREPUBLIC,lukoil,Usinsk,4
-STPETERSBURG,lukoil,Krasnoe Selo,1
-SMOLENSK,lukoil,Smolenskiy m.r-n,1
-SMOLENSK,lukoil,"g.p. Vyazemskoye, g. Vyazma",1
-MOSCOW,lukoil,Хimki,1
-MOSKOVSKAYA,lukoil,Pushkino,1
-TVERSKAYA,lukoil,Tverʹ,1
-MOSCOW,lukoil,Himki,1
-MOSKOVSKAYA,lukoil,Kotelniki,1
-STPETERSBURG,lukoil,Sestroretsk,2
-LENINGRAD,lukoil,Slantsy,1
-STPETERSBURG,lukoil,Kronshtadt,1
-STPETERSBURG,lukoil,Krasnoye Selo,1
-STPETERSBURG,lukoil,unknown,2
-LENINGRAD,lukoil,"Vyborgskiy area, Vyborg",1
-LENINGRAD,lukoil,Sosnovyi Bor,1
-NOVGOROD,lukoil,Velikiy Novgorod,4
-STPETERSBURG,lukoil,St.Peterburg,3
-STPETERSBURG,lukoil,Zelenogorsk,1
-LENINGRAD,lukoil,"Volkhovskiy area, Syasstroy",1
-LENINGRAD,lukoil,St. Petersburg,2
-LENINGRAD,lukoil,"Priozerskiy munitsipalnyy rayon, Priozerskoye gorodskoye poseleniye",1
-LENINGRAD,lukoil,Vyborg,1
-KALININGRAD,lukoil,unknown,3
-KALININGRAD,lukoil,"Gvardeysk, road Kaliningrad-Chernyakhovsk-Nesterov, 36 km 400m",1
-KALININGRAD,lukoil,Chernyakhovsk,1
-KALININGRAD,lukoil,Gvardyeisk,1
-KALININGRAD,lukoil,Bagrationovsk,2
-KALININGRAD,lukoil,Mamonovo,1
-KALININGRAD,lukoil,Baltiysk,1
-KALININGRAD,lukoil,Sovetsk,2
-KALININGRAD,lukoil,Svetlogorsk,1
-KALININGRAD,lukoil,Svetlyi,1
-KALININGRAD,lukoil,Gvardeysk,1
-KALININGRAD,lukoil,Zelenogradsk,1
-TATARSTAN,lukoil,Bugulʹma,2
-BASHKORTOSTAN,lukoil,Belebyei,1
-BASHKORTOSTAN,lukoil,Tuimazy,2
-BASHKORTOSTAN,lukoil,Dyurtyuli,1
-BASHKORTOSTAN,lukoil,Melyeuz,1
-BASHKORTOSTAN,lukoil,Oktyabrʹskii,1
-CHELYABINSK,lukoil,Magnitogorsk,8
-CHELYABINSK,lukoil,Asha,2
-TATARSTAN,lukoil,"g.o. Kazan, g. Kazan",1
-TATARSTAN,lukoil,Leninogorsk,1
-TATARSTAN,lukoil,Bavly,1
-TATARSTAN,lukoil,Aznakaevo,1
-KOMIREPUBLIC,lukoil,unknown,16
-KOMIREPUBLIC,lukoil,Uхta,1
-KOMIREPUBLIC,lukoil,Uhta,4
-TJUMEN,lukoil,Yalutorovsk,1
-CHELYABINSK,lukoil,Kusa,2
-CHELYABINSK,lukoil,Zlatoust,8
-CHELYABINSK,lukoil,Zlatoustovskiy g.o.,2
-CHELYABINSK,lukoil,Ozersk,1
-CHELYABINSK,lukoil,Treхgornyi,1
-CHELYABINSK,lukoil,Sim,1
-CHELYABINSK,lukoil,Snezhinsk,1
-CHELYABINSK,lukoil,Kyshtym,3
-CHELYABINSK,lukoil,Troitsk,1
-CHELYABINSK,lukoil,Yuryuzanʹ,1
-CHELYABINSK,lukoil,Miass,3
-CHELYABINSK,lukoil,Kasli,1
-CHELYABINSK,lukoil,Verхnyeuralʹsk,1
-CHELYABINSK,lukoil,Minʹyar,1
-CHELYABINSK,lukoil,Verхnii Ufalyei,1
-CHELYABINSK,lukoil,Satka,1
-NOVGOROD,lukoil,unknown,3
-REPUBLICOFKARELIA,lukoil,Sortavala,1
-REPUBLICOFKARELIA,lukoil,Laхdenpokhya,1
-MURMANSK,lukoil,unknown,1
-MURMANSK,lukoil,Murmansk,4
-PSKOV,lukoil,Pskov,2
-PSKOV,lukoil,-,1
-PSKOV,lukoil,"Pechorskiy area, Pechory, Pribaltiyskoye road",1
-PSKOV,lukoil,Ostrov,1
-LENINGRAD,lukoil,Ivangorod,1
-STPETERSBURG,lukoil,"St. Petersburg, Shushary",1
-KOMIREPUBLIC,lukoil,Ust-Vimskii area,1
-KOMIREPUBLIC,lukoil,Yemva,2
-KOMIREPUBLIC,lukoil,Syktyvdinskiy Rayon,1
-KOMIREPUBLIC,lukoil,"Syktyvkar, Chovyu, industrialized Chovyu",1
-KOMIREPUBLIC,lukoil,Vorkuta,4
-KOMIREPUBLIC,lukoil,Inta,2
-ARKHANGELSKAYA,lukoil,Severodvinsk,2
-ARKHANGELSKAYA,lukoil,Arхangelʹsk,3
-ARKHANGELSKAYA,lukoil,"Arkhangelsk, okrug Mayskaya Gorka",1
-ARKHANGELSKAYA,lukoil,Novodvinsk,1
-KRASNODARSKIY,lukoil,Bryukhovetskiy area,1
-KRASNODARSKIY,lukoil,Timashevsk area,1
-KRASNODARSKIY,lukoil,Timashevsk,1
-KRASNODARSKIY,lukoil,Tihoretsk,1
-KRASNODARSKIY,lukoil,Poltavskaya,1
-KRASNODARSKIY,lukoil,Temryuk,1
-CHELYABINSK,lukoil,Chebarkulʹ,1
+IRK,little_free_library,unknown,1
+CHE,lukoil,Chelyabinsk,33
+CHE,lukoil,g. Chelyabinsk,2
+CHE,lukoil,Yuzhnouralʹsk,1
+CHE,lukoil,unknown,17
+CHE,lukoil,Kopyeisk,1
+CHE,lukoil,Plast,1
+CHE,lukoil,Chebarkulskiy,1
+PER,lukoil,Chaykovskiy,3
+VOR,lukoil,Ramonskiy area,2
+ROS,lukoil,Azerbaydjan Goygol rayonu Qızılca k,1
+BA,lukoil,Iglinskiy area,1
+STA,lukoil,Stavropol,5
+MOW,lukoil,Naro-Fominskiy area,1
+NIZ,lukoil,unknown,35
+KYA,lukoil,Krasnoyarsk,1
+KYA,lukoil,g. Krasnoyarsk,1
+KYA,lukoil,PGT Berezovka,1
+KYA,lukoil,unknown,1
+CU,lukoil,Ibresinskiy area,1
+KGD,lukoil,r-n Guryevskiy,1
+VLA,lukoil,Sudogodskiy area,1
+CU,lukoil,Ibresinskiy,1
+NIZ,lukoil,Arzamas,4
+TA,lukoil,g. Naberezhnyye Chelny,3
+YAN,lukoil,g. Labytnangi,1
+MOW,lukoil,Ramenskoye,2
+MOW,lukoil,Naro-Fominskoye lesnich.,1
+ULY,lukoil,g. Ulyanovsk,1
+MOW,lukoil,unknown,91
+MOW,lukoil,Chekhovskiy Rayon,1
+BA,lukoil,Kushnarenkovskiy munitsipalnyy r-n,1
+BA,lukoil,"Kushnarenkovskiy munitsipalnyy r-n, s.p.Sharipovskiy selsovet",1
+SAM,lukoil,Syzranskiy area,1
+SAM,lukoil,Syzran,1
+ORE,lukoil,Novotroitsk,1
+KHM,lukoil,Nyagan,1
+VLA,lukoil,unknown,13
+MOW,lukoil,Sergiyev Posad,2
+KOS,lukoil,unknown,2
+ME,lukoil,unknown,9
+NIZ,lukoil,Bogorodsk,1
+NIZ,lukoil,Vorsma,2
+NIZ,lukoil,Pavlovo,1
+ROS,lukoil,Rostov-na-Donu,11
+SAR,lukoil,area Ivanteyevskiy,1
+SE,lukoil,Prigorodnyy r-n,1
+MOW,lukoil,Taldomskiy area,1
+SVE,lukoil,Kimry,1
+VLG,lukoil,unknown,26
+SE,lukoil,Vladikavkaz,2
+SE,lukoil,unknown,1
+KDA,lukoil,Krasnodar,25
+AD,lukoil,Krasnodar,3
+VOR,lukoil,Voronezh,10
+YAR,lukoil,unknown,2
+RYA,lukoil,unknown,2
+MOW,lukoil,Moscow,170
+CU,lukoil,Shumerlya,1
+LEN,lukoil,Tosnenskiy area,1
+VLA,lukoil,Sobinskiy area,2
+KHM,lukoil,g. Nyagan,2
+MOW,lukoil,area Pavlovo-Posadskiy,1
+MOW,lukoil,Leninskiy area,1
+MOW,lukoil,Sergiyevo-Posadskiy area,1
+MOW,lukoil,Mytishchinskiy area,1
+MOW,lukoil,Krasnogorskiy area,1
+MOW,lukoil,Domodedovo,1
+MOW,lukoil,Krasnogorskiy munitsipalnyy area,1
+MOW,lukoil,Dmitrovskiy area,1
+MOW,lukoil,Khimki,5
+STA,lukoil,Kislovodsk,1
+LEN,lukoil,unknown,18
+ARK,lukoil,Arkhangelsk,4
+SVE,lukoil,area Vyshnevolotskiy,1
+MOW,lukoil,"Odintsovskiy area, Kubinka",1
+SPE,lukoil,Sankt-Peterburg,53
+LIP,lukoil,Lipetsk,2
+ORL,lukoil,Orel,1
+TUL,lukoil,Novomoskovsk,1
+BRY,lukoil,Bryansk,3
+TAM,lukoil,g.p. Novolyadinskiy possovet,2
+BRY,lukoil,unknown,3
+TAM,lukoil,Tambovskiy area,1
+RYA,lukoil,Ryazan,1
+TAM,lukoil,Tambovskiy m.r-n,1
+TAM,lukoil,Tambov,3
+BRY,lukoil,area Klintsovskiy,1
+TAM,lukoil,Pervomayskiy m.r-n,1
+KLU,lukoil,Maloyaroslavetskiy area,1
+KLU,lukoil,area Maloyaroslavetskiy,1
+BRY,lukoil,Brasovskiy area,1
+BRY,lukoil,area Bryanskiy,1
+BRY,lukoil,Karachev,1
+KLU,lukoil,Kaluga,2
+TUL,lukoil,Tula,10
+KLU,lukoil,unknown,2
+TUL,lukoil,-,1
+TUL,lukoil,g. Venev,1
+TUL,lukoil,unknown,6
+TUL,lukoil,Kireyevskiy area,1
+TUL,lukoil,g.o. gorod Tula,1
+KLU,lukoil,Balabanovo,1
+TUL,lukoil,Leninsky area,1
+TUL,lukoil,Leninskiy area,1
+TUL,lukoil,Suvorov,1
+LIP,lukoil,Yelets,5
+LIP,lukoil,Lipetskiy area,2
+LIP,lukoil,unknown,6
+LIP,lukoil,area Lipetskiy,1
+LIP,lukoil,area Khlevenskiy,1
+LIP,lukoil,Khlevenskiy area,1
+LIP,lukoil,Zadonskiy area,1
+LIP,lukoil,Zadonsk,1
+TUL,lukoil,Shchekino,1
+VLG,lukoil,Cherepovets,13
+VLG,lukoil,Vologda,11
+VLG,lukoil,Kharovsk,1
+VLG,lukoil,Sokol,1
+VLG,lukoil,Totʹma,1
+VLG,lukoil,Nikolʹsk,2
+VLG,lukoil,Babaevo,1
+VLG,lukoil,Kirillov,1
+VLG,lukoil,Vytegra,1
+VLG,lukoil,Gryazovets,2
+VLG,lukoil,Velikii Ustyug,2
+TA,lukoil,Naberezhnyye Chelny,2
+LEN,lukoil, Vsevolozhskiy area,1
+SVE,lukoil,Vyshnevolotskiy area,1
+MOW,lukoil,Dolgoprudnyy,1
+KDA,lukoil,unknown,31
+BEL,lukoil,Belgorod,7
+ALT,lukoil,Barnaul,9
+SVE,lukoil,unknown,21
+SVE,lukoil,Yekaterinburg,36
+ROS,lukoil,Taganrog,2
+ROS,lukoil,unknown,21
+TYU,lukoil,Tyumenʹ,15
+ROS,lukoil,Rostov-on-Don,1
+NIZ,lukoil, Okulovskiy area,1
+NIZ,lukoil,Okulovskiy area,1
+KDA,lukoil,Labinsk,2
+VOR,lukoil,-,1
+VOR,lukoil,area Pavlovskiy,1
+VOR,lukoil,Kalach,1
+KRS,lukoil,Kursk,7
+BEL,lukoil,Stroitel,1
+VOR,lukoil,unknown,16
+VOR,lukoil,Rossosh,1
+BEL,lukoil,unknown,3
+BEL,lukoil,Stary Oskol,2
+BEL,lukoil,Staryy Oskol,2
+KRS,lukoil,Novoposelenovskiy,1
+KRS,lukoil,unknown,1
+VOR,lukoil,Novousmanskiy area,1
+BEL,lukoil,Gubkin,1
+VOR,lukoil,Borisoglebsk,1
+VOR,lukoil,Liskinskiy area,1
+VOR,lukoil,Liski,1
+VOR,lukoil,Semilukskiy area,1
+VOR,lukoil,Novousmanskiy m.r-n,1
+VLA,lukoil,Aleksandrov,2
+NIZ,lukoil,Nizhnii Novgorod,30
+YAR,lukoil,Rybinsk,3
+NIZ,lukoil,Sarov,2
+NIZ,lukoil,Bor,4
+YAR,lukoil,Rybinskii area,1
+NIZ,lukoil,Vyksa,2
+MO,lukoil,g. Saransk,4
+CU,lukoil,unknown,8
+NIZ,lukoil,Dzerzhinsk,7
+MO,lukoil,Ruzaevka,1
+NIZ,lukoil,Arzamasskiy area,1
+MO,lukoil,Temnikov,1
+MO,lukoil,Saransk,7
+MO,lukoil,unknown,9
+MO,lukoil,Insar,1
+MO,lukoil,Kovylkino,1
+YAR,lukoil,Rostovskiy area,2
+YAR,lukoil,Yaroslavl,1
+YAR,lukoil,Yaroslavlʹ,1
+NIZ,lukoil,Kstovo,3
+CU,lukoil,Cheboksary,5
+VLA,lukoil,Sudogodskiy m.r-n,1
+ME,lukoil,Ioshkar-Ola,2
+ME,lukoil,Zvenigovo,1
+VLA,lukoil,Pokrov,1
+VLA,lukoil,Murom,3
+VLA,lukoil,Kolʹchugino,2
+VLA,lukoil,Kovrov,3
+VLA,lukoil,Kirzhach,1
+VLA,lukoil,Gusʹ-Khrustalʹnyi,1
+VLA,lukoil,Gus-Khrustalnyy m.r-n,1
+VLA,lukoil,Goroхovets,2
+VLA,lukoil,Vyazniki,3
+VLA,lukoil,Vladimir,6
+VLA,lukoil,Lakinsk,1
+VLA,lukoil,Suzdalʹ,2
+CU,lukoil,Kanash,1
+CU,lukoil,Novocheboksarsk,2
+NIZ,lukoil,Lyskovo,1
+NIZ,lukoil,Chkalovsk,1
+NIZ,lukoil,Zavolzhʹe,1
+NIZ,lukoil,Balaхna,1
+NIZ,lukoil,Lukoyanov,1
+NIZ,lukoil,Knyaginino,1
+NIZ,lukoil,Sergach,2
+NIZ,lukoil,Perevoz,1
+NIZ,lukoil,Kulebaki,1
+NIZ,lukoil,Navashino,1
+NIZ,lukoil,Gorodets,1
+NIZ,lukoil,g.o. Semenovskiy,1
+NIZ,lukoil,Semenov,1
+NIZ,lukoil,Vetluga,1
+NIZ,lukoil,Shaхunya,1
+NIZ,lukoil,Uren,1
+AST,lukoil,Astrakhan',9
+SAR,lukoil,Balakovo,2
+SAR,lukoil,Krasnoarmeyskiy area,1
+AST,lukoil,Narimanov,1
+AST,lukoil,Volodarskiy area,1
+AST,lukoil,Znamensk,1
+AST,lukoil,Akhtubinsk,2
+KL,lukoil,Yenotaevskii area,1
+AST,lukoil,Chernoyarskii area,1
+AST,lukoil,Chernoyarskiy area,1
+AST,lukoil,Yenotayevskiy area,1
+AST,lukoil,Krasnoyarskii area,1
+AST,lukoil,Limanskii area,1
+AST,lukoil,Kharabalinskii area,1
+AST,lukoil,Kharabalinsky area,2
+AST,lukoil,Astrakhan,4
+AST,lukoil,Kamyzyak,1
+AST,lukoil,Ikryaninskii area,1
+AST,lukoil,Narimanovskii area,1
+AST,lukoil,Privolzhskii area,1
+PNZ,lukoil,Penzenskii area,1
+PNZ,lukoil,Bessonovskiy area,1
+PNZ,lukoil,Penza,11
+PNZ,lukoil,Kamenka,1
+PNZ,lukoil,Serdobsk,1
+PNZ,lukoil,Mokshanskiy area,1
+PNZ,lukoil,Kuznetskii area,1
+PNZ,lukoil,Penzenskiy r-n,1
+PNZ,lukoil,Nizhnii Lomov,1
+PNZ,lukoil,Issa,1
+PNZ,lukoil,Kuznetsk,1
+PNZ,lukoil, g. Kuznetsk,1
+PNZ,lukoil,Bessonovskii area,1
+SAR,lukoil,g. Saratov,1
+SAR,lukoil,area Tatishchevskiy,1
+SAR,lukoil,Saratovskiy area,2
+SAR,lukoil,unknown,2
+SAR,lukoil,Engels area,1
+SAR,lukoil,Saratovskii area,2
+SAR,lukoil,Khvalynskiy m.r-n,1
+SAR,lukoil,Saratovkiy area,1
+SAR,lukoil,Engelʹs,1
+SAR,lukoil,Saratov,17
+SAR,lukoil,Engelskiy area,1
+SAR,lukoil,Engels,3
+SAR,lukoil,Balakovskii area,1
+SAR,lukoil,Lysogorskiy area,1
+KL,lukoil,g. Elista,1
+KL,lukoil,Maloderbetovsky area,1
+KL,lukoil,Ketchenerovskiy area,1
+KL,lukoil,Sarpinskiy area,1
+KL,lukoil,Elista,3
+VGG,lukoil,Volgograd,40
+VGG,lukoil,Kalachevskii area,1
+VGG,lukoil,Kamyshin,3
+VGG,lukoil,Yelanskiy r-n,1
+VGG,lukoil,area Gorodishchenskiy,1
+VGG,lukoil,Gorodishchenskiy area,1
+VGG,lukoil,unknown,12
+VGG,lukoil,Mikhaylovka,2
+VGG,lukoil,Novoanninskiy r-n,3
+VGG,lukoil,Volzhskii,6
+VGG,lukoil,Nikolayevsk,1
+VGG,lukoil,Serafimovichskiy area,1
+VGG,lukoil,"Surovikinskii area, Surovikino",1
+ROS,lukoil,Oblivskiy area,1
+VGG,lukoil,"Kamyshinskiy r-n, Michurinskoye s.p.",1
+VGG,lukoil,Volzhskiy,2
+VGG,lukoil,Krasnoslobodsk,1
+VGG,lukoil,Svetloyarskii area,2
+VGG,lukoil,Novonikolayevskiy r-n,1
+VGG,lukoil,Zhirnovskiy area,1
+VGG,lukoil,Alekseyevskiy area,1
+VGG,lukoil,Staropoltavskiy area,1
+VGG,lukoil,Chernyshkovskiy area,1
+VGG,lukoil,g. Uryupinsk,2
+VGG,lukoil,Mikhailovka,1
+VGG,lukoil,Miхailovka,1
+VGG,lukoil,Surovikino,1
+VGG,lukoil,Dubovka,1
+VGG,lukoil,Pallasovka,1
+VGG,lukoil,Zhirnovsk,2
+VGG,lukoil,Leninsk,1
+VGG,lukoil,Kotovo,2
+VGG,lukoil,Kletskiy area,1
+VGG,lukoil,Kotelʹnikovo,1
+VGG,lukoil,Kumylzhenskiy area,1
+VGG,lukoil,Nekhayevskiy area,1
+VGG,lukoil,Kotelnikovo,1
+VGG,lukoil,munitsipalnyy rayon Chernyshkovskiy,1
+VGG,lukoil,Kamyshinskiy m.r-n,1
+VGG,lukoil,Oktyabrskiy area,1
+VGG,lukoil,g. Novoanninskiy,1
+VGG,lukoil,Kikvidzenskiy r-n,1
+VGG,lukoil,Yelanskiy rayon,1
+VOR,lukoil,r-n Uryupinskiy,1
+VGG,lukoil,Kalach-na-Donu,1
+VGG,lukoil,Frolovo,2
+VGG,lukoil,Ilovlinskiy m.r-n,1
+KIR,lukoil,Kirov,17
+PER,lukoil,Perm,36
+PER,lukoil,unknown,40
+SVE,lukoil,Lesnoy,1
+SVE,lukoil,N. Tagil,1
+SVE,lukoil,Karpinsk,1
+UD,lukoil,Izhevsk,17
+SVE,lukoil,Verkhnyaya Salda,1
+SVE,lukoil,Verkhnyaya Pyshma,2
+SVE,lukoil,Nizhniy Tagil,5
+SVE,lukoil,Berezovskiy,1
+PER,lukoil,Dobryanka,6
+SVE,lukoil,gorod Nizhniy Tagil g.o.,1
+SVE,lukoil,Ivdel,1
+KIR,lukoil,Murashi,1
+SVE,lukoil,Severouralsk,1
+SVE,lukoil,g. Berezovskiy,1
+KIR,lukoil,g. Omutninsk,1
+KIR,lukoil,Kirovo-Chepetsk,1
+KIR,lukoil,unknown,16
+KIR,lukoil,g. Kirov,1
+SVE,lukoil,g. Yekaterinburg,3
+PER,lukoil,Perm',3
+UD,lukoil,unknown,30
+PER,lukoil,Solikamsk,5
+UD,lukoil,g. Sarapul,1
+UD,lukoil,Sarapul,4
+TA,lukoil,unknown,11
+UD,lukoil,Mozhga,3
+UD,lukoil,g. Izhevsk,1
+UD,lukoil,Glazov,3
+UD,lukoil,Votkinsk,3
+SVE,lukoil,Rezh,1
+SVE,lukoil,Kamensk-Uralskiy,3
+SVE,lukoil,g. Pervouralsk,4
+SVE,lukoil,Polevskoy,1
+SVE,lukoil,Revda,2
+SVE,lukoil,Pervouralsk,3
+PER,lukoil,Gornozavodsk,1
+SVE,lukoil,g. Nizhniy Tagil,1
+SVE,lukoil,Asbest,1
+SVE,lukoil,g.o. Yekaterinburg,1
+SVE,lukoil,Kamensk-Uralskiy g.o.,1
+SVE,lukoil,g. Asbest,1
+SVE,lukoil,g.o. Asbestovskiy,1
+KIR,lukoil,Urzhum,1
+SVE,lukoil,Sukhoy Log,1
+KIR,lukoil,Nolinsk,2
+KIR,lukoil,Malmyzh,1
+KIR,lukoil,Kotelnich,1
+KIR,lukoil,"Yaranskiy munitsipalnyy area, Yaransk",1
+PER,lukoil,Kudymkar,1
+PER,lukoil,Berezniki,3
+PER,lukoil,Chusovoy,2
+PER,lukoil,"Chernushinskiy area, Chernushka",1
+PER,lukoil,Ocher,1
+PER,lukoil,"Nytvenskiy area, Nytva",1
+PER,lukoil,Krasnovishersk,1
+PER,lukoil,g. Berezniki,1
+PER,lukoil,Gubakha,1
+PER,lukoil,Aleksandrovsk,2
+PER,lukoil,Kizel,1
+PER,lukoil,Kungur,2
+SVE,lukoil,Krasnoufimsk,1
+PER,lukoil,g. Perm,3
+PER,lukoil,Krasnokamsk,2
+PER,lukoil,g. Kungur,1
+PER,lukoil,"Osinskiy area, Osa",1
+PER,lukoil,Lys'va,1
+PER,lukoil,Chernushka,1
+PER,lukoil,g.o. Krasnokamskiy,1
+PER,lukoil,Lysva,1
+PER,lukoil,Vereshchagino,1
+PER,lukoil,Cherdyn,1
+PER,lukoil,Gremyachinsk,1
+KIR,lukoil,Yaransk,1
+KIR,lukoil,Vyatskiye Polyany,1
+KIR,lukoil,Belaya Kholunitsa,1
+KIR,lukoil,Slobodskoy,1
+KIR,lukoil,Sovetsk,1
+ROS,lukoil,Novocherkassk,1
+ROS,lukoil,Volgodonsk,1
+MOW,lukoil,Krasnozavodsk,1
+KDA,lukoil,Sochi,16
+KDA,lukoil,Tbilisskiy area,1
+NIZ,lukoil,Velikii Novgorod,1
+ROS,lukoil,area Aksayskiy ,2
+ROS,lukoil,area Kamenskiy ,1
+STA,lukoil,unknown,5
+ROS,lukoil,Kamensk-Shakhtinskii,2
+ROS,lukoil,area Konstantinovskiy ,1
+ROS,lukoil,Zernogradskiy area,1
+ROS,lukoil,Zernograd,1
+ROS,lukoil, area Peschanokopskiy,1
+ROS,lukoil,area Peschanokopskiy ,1
+ROS,lukoil,Shakhty,2
+ROS,lukoil,Donetsk,3
+ROS,lukoil,Yegorlykskii area,1
+ROS,lukoil,area Oktyabrʹskii ,1
+ROS,lukoil,Kamensk-Shakhtinskiy,1
+ROS,lukoil,Novoshakhtinsk,1
+ROS,lukoil,Novoshaхtinsk,1
+ROS,lukoil,Krasnyi Sulin,2
+ROS,lukoil,area Millerovskii ,1
+ROS,lukoil,Tarasovskii area,1
+ROS,lukoil,area Kamenskiy,1
+ROS,lukoil,Kamenskiy area,1
+ROS,lukoil,area Krasnosulinskiy,1
+ROS,lukoil,Neklinovskii area,1
+ROS,lukoil,Myasnikovskiy area,2
+ROS,lukoil,Bataisk,3
+ROS,lukoil,Azovskiy area,1
+ROS,lukoil,Rostov-na Donu,1
+STA,lukoil,Pyatigorsk,4
+KDA,lukoil,area Tuapsinskiy,1
+ALT,lukoil,unknown,14
+MOW,lukoil,Ruza,1
+MOW,lukoil,Balashikha,2
+ALT,lukoil,Rubtsovsk,1
+ALT,lukoil,Mayminskiy Rayon,1
+KDA,lukoil,Armavir,3
+ULY,lukoil,Ulyanovsk,1
+SE,lukoil,Mozdok,1
+MOW,lukoil,Podolʹsk,1
+MOW,lukoil,g.o. Solnechnogorsk,1
+ARK,lukoil,Mirnyi,1
+ALT,lukoil,g. Kamenʹ-na-Obi,1
+TA,lukoil,Kazanʹ,6
+SAM,lukoil,g. Samara,1
+TA,lukoil,Alʹmetʹevsk,2
+KEM,lukoil,Novokuznetsk,1
+KEM,lukoil,Ugra,1
+KEM,lukoil,Leninsk-Kuznetsky,1
+MOW,lukoil,g.o. Podolsk,1
+KEM,lukoil,Leninsk-Kusnetsky,1
+KDA,lukoil,Korzhevski,1
+MOW,lukoil,Podolsk,1
+MOW,lukoil,Balashiхa,1
+SAM,lukoil,Syzranʹ,1
+KR,lukoil,Segezha,1
+ALT,lukoil,Biisk,2
+ALT,lukoil,Belokuriхa,1
+ALT,lukoil,Novoaltaisk,1
+KHA,lukoil,unknown,2
+ULY,lukoil,Ulʹyanovsk,8
+KO,lukoil,Syktyvkar,11
+KDA,lukoil,Takhtamukai area,1
+MOW,lukoil,Dolgoprudnyi,1
+MUR,lukoil,Apatity,1
+NIZ,lukoil,Borovichi,1
+NIZ,lukoil,"Starorusskiy area, Staraya Russa",1
+MOW,lukoil,Volokolamskiy Rayon,1
+MOW,lukoil,g.o. Khimki,1
+SAM,lukoil,Samara,5
+SAM,lukoil,unknown,14
+ARK,lukoil,Kotlas,1
+KR,lukoil,unknown,2
+ARK,lukoil,unknown,8
+KDA,lukoil,Slavyanskiy area,1
+TA,lukoil,Naberezhnye Chelny,3
+KC,lukoil,Zelenchukskiy area,1
+KDA,lukoil,Abinskiy area,2
+KHM,lukoil,Kogalym,5
+AD,lukoil,Takhtamukayskiy area,1
+KDA,lukoil,Gelendzhik,3
+KDA,lukoil,Belorechenskiy area,1
+KEM,lukoil,Prokopʹevsk,1
+KEM,lukoil,g. Mariinsk,1
+KEM,lukoil,Anzhero-Sudzhensk,1
+KEM,lukoil,unknown,6
+ALT,lukoil,Gorno-Altaisk,1
+ULY,lukoil,Dmitrovograd,1
+STA,lukoil,Mineralnyye Vody,1
+ULY,lukoil,Novomalykinskii area,1
+ULY,lukoil,Tsilʹninskii area,1
+TA,lukoil,Kazan,5
+TYU,lukoil,unknown,8
+ULY,lukoil,unknown,2
+ULY,lukoil,Dimitrovograd,1
+MOW,lukoil,Voskresensk,1
+SAM,lukoil,Novokuibyshevsk,1
+SPE,lukoil,"Sankt-Peterburg, Kolpino",2
+KB,lukoil,Leskenskiy area,1
+KDA,lukoil,Abinsk,1
+TA,lukoil,Nizhnekamsk,2
+LEN,lukoil,Tikhvin,1
+AD,lukoil,Ust-Labinskiy area,1
+KDA,lukoil,Ustʹ-Labinsk,2
+KDA,lukoil,Ust-Labinskiy area,1
+KDA,lukoil,Primorsko-Ahtarsk,1
+BA,lukoil,Ufa,17
+KEM,lukoil,g. Kemerovo,6
+KEM,lukoil,g. Prokopʹevsk,1
+KEM,lukoil,g. Novokuznetsk,11
+KEM,lukoil,g. Mezhdurechinsk,2
+KEM,lukoil,g. Belovo,1
+KEM,lukoil,g. Myski,1
+KDA,lukoil,Novorossiisk,5
+KHM,lukoil,Yugorsk,1
+KDA,lukoil,Timashevskiy area,1
+MOW,lukoil,Noginsk,1
+SMO,lukoil,unknown,7
+KEM,lukoil,g. Osinniki,1
+KEM,lukoil,g. Tashtagol,1
+KDA,lukoil,Novokubansk,2
+KDA,lukoil,Anapa,3
+LEN,lukoil,"Tosnenskiy r-n, g. Tosno",1
+PSK,lukoil,unknown,4
+LEN,lukoil,"Kingiseppskiy munitsipalnyy area, Kingiseppskoye gorodskoye poseleniye, Kingisepp",1
+MOW,lukoil,Barviхinskoe,1
+MOW,lukoil,Balashiha,1
+KDA,lukoil,Korenovsk,2
+LEN,lukoil,Sankt-Peterburg,10
+AD,lukoil,Maikop ,1
+BA,lukoil,unknown,20
+KB,lukoil,Prohladnyi,1
+KDA,lukoil,Gulkevichi,1
+KB,lukoil,Terek,1
+STA,lukoil,Yessentuki,3
+KR,lukoil,Petrozavodsk,4
+KDA,lukoil,Kropotkin,1
+KDA,lukoil,Anapskiy area,1
+KDA,lukoil,area Ust-Labinskiy ,1
+KB,lukoil,Nartkala,1
+TYU,lukoil,g. Tyumenʹ,5
+TYU,lukoil,g. Tobolʹsk,3
+KGN,lukoil,g. Shadrinsk,1
+KC,lukoil,Karachayevskiy district,1
+LEN,lukoil,g. Sankt-Peterburg,2
+LEN,lukoil,Saint Petersburg,4
+TA,lukoil,Chistopol'skiy Rayon,1
+BA,lukoil,Salavat,2
+KDA,lukoil,Krymsk,2
+AD,lukoil,unknown,5
+TYU,lukoil,Tyumen,5
+MOW,lukoil,Dmitrov,1
+MOW,lukoil,Oktyabrʹskii,1
+KB,lukoil,Gorod Nal'chik,1
+KC,lukoil,Cherkessk,5
+KDA,lukoil,area Anapa,1
+AD,lukoil,Maikop,6
+AD,lukoil,area Teuchezhskiy,1
+STA,lukoil,Novoaleksandrovsk,1
+KB,lukoil,Nalʹchik,4
+TYU,lukoil,Tobolsk,1
+YAN,lukoil,Noyabrʹsk,1
+MOW,lukoil,Kolomna,2
+TYU,lukoil,Tobolʹsk,1
+KDA,lukoil,area Belorechenskiy,1
+LEN,lukoil,St. Peterburg,5
+BA,lukoil,Sterlitamak,6
+KB,lukoil,Chegemskij,1
+KDA,lukoil,Novorossiysk,3
+KDA,lukoil,Yeisk,2
+KDA,lukoil,Krasnoarmeyskiy area,1
+SPE,lukoil,"St. Petersburg, Pushkin",1
+SPE,lukoil,Lomonosov,2
+SPE,lukoil,Petergof,1
+MOW,lukoil,Kubinka,1
+KDA,lukoil,f.t. Sirius,1
+SMO,lukoil,Smolensk,3
+BA,lukoil,Uchaly,1
+ORE,lukoil,unknown,5
+BA,lukoil,Neftekamsk,3
+MUR,lukoil,Severomorsk,2
+MOW,lukoil,Fryazino,1
+MOW,lukoil,Shchelkovo,2
+MOW,lukoil,Lyubertsy,1
+MOW,lukoil,Shchelkovskiy Rayon,2
+MOW,lukoil,Tomilino,1
+MOW,lukoil,Dubna,2
+MOW,lukoil,Solnechnogorsk,3
+MOW,lukoil,Odintsovo,2
+MOW,lukoil,g.o. Voskresensk,2
+KHM,lukoil,Nizhnevartovsk,4
+SPE,lukoil,Saint Petersburg,12
+KB,lukoil,Proхladnyi,1
+MOW,lukoil,Moskow,1
+MOW,lukoil,Moskva,8
+MOW,lukoil,g. Moskva,2
+MOW,lukoil,Yakhroma,1
+MOW,lukoil,g. Kashira,1
+MOW,lukoil,Naro-Fominsk,1
+MOW,lukoil,Ramenskoe,1
+KDA,lukoil,area Kurganinsk,1
+ORE,lukoil,Abdulino,1
+SAM,lukoil,Tolʹyatti,3
+KDA,lukoil,area Kanevskoy ,1
+SAM,lukoil,g Samara,2
+KHM,lukoil,unknown,13
+MOW,lukoil,Lytkarino,1
+SPE,lukoil,St. Petersburg,3
+KDA,lukoil,area Starominskiy ,1
+KO,lukoil,Vuktyl,1
+SPE,lukoil,"St. Petersburg, Moscow Slavyanka",1
+KHM,lukoil,Surgut,7
+KHM,lukoil,Sovetskii,3
+STA,lukoil,Stavropolʹ,10
+ORE,lukoil,Solʹ-Iletsk,1
+ORE,lukoil,Orenburg,14
+STA,lukoil,Blagodarnyi,1
+STA,lukoil,Gyeorgievsk,2
+STA,lukoil,Nevinnomyssk,2
+STA,lukoil,Trunovskiy area,1
+STA,lukoil,Kochubeyevskiy area,2
+STA,lukoil,Izobilʹnyi area,1
+KO,lukoil,Pechora,3
+SPE,lukoil,St. Peterburg,3
+KDA,lukoil,Temryukskiy area,2
+SMO,lukoil,Yartsevo,3
+KHM,lukoil,Urai,2
+LEN,lukoil,-,2
+NEN,lukoil,Narʹyan-Mar,2
+KGN,lukoil,"g.o. gorod Kurgan, g. Kurgan",1
+KGN,lukoil,Kurgan,2
+KGN,lukoil,unknown,1
+KHM,lukoil,Surgutsky district,1
+KHM,lukoil,"g.o. Pokachi, g. Pokachi",1
+KHM,lukoil,Pokachi,2
+KHM,lukoil,Langepas,3
+KHM,lukoil,Хanty-Mansiisk,1
+KHM,lukoil,"g.o. Khanty-Mansiysk, g. Khanty-Mansiysk",1
+YAN,lukoil,Labytnangi,1
+YAN,lukoil,Saleхard,1
+KO,lukoil,Sosnogorsk,4
+STA,lukoil,Budennovsk,2
+KDA,lukoil,area Kanevskoj,1
+KGD,lukoil,Kaliningrad,11
+MOW,lukoil,Luхovitsy,2
+MOW,lukoil,Klin,1
+KDA,lukoil,Apsheronsk,4
+KDA,lukoil,Slavyansk-na-Kubani,1
+STA,lukoil,area Grachevskiy,1
+AD,lukoil,Maykopskiy area,1
+STA,lukoil,Novopavlovsk,1
+AD,lukoil,area Takhtamukayskiy,1
+AD,lukoil,Tyeuchezhskii area,1
+AD,lukoil,Takhtamukayskiy region,1
+KDA,lukoil,Goryachii Klyuch,1
+KDA,lukoil,Goryachiy klyuch,1
+KDA,lukoil,Goryachii klyuch,2
+KDA,lukoil,Dinskoy area,1
+KDA,lukoil,Severskiy area,1
+STA,lukoil,area Kochubeyevskiy,1
+STA,lukoil,Ipatovo,1
+STA,lukoil,Mineralovodskiy area,1
+STA,lukoil,Zheleznovodsk,1
+STA,lukoil,Lermontov,1
+KB,lukoil,area Zolskiy,2
+STA,lukoil,area Blagodarnenskiy,1
+STA,lukoil,Sovetskii,1
+KDA,lukoil,Kalininskiy area,1
+AD,lukoil,area Takhtamukaysky,1
+KDA,lukoil,Belorechensk,1
+KDA,lukoil,Khadyzhensk,1
+ARK,lukoil,Koryazhma,1
+KO,lukoil,Usinsk,4
+SPE,lukoil,Krasnoe Selo,1
+SMO,lukoil,Smolenskiy m.r-n,1
+SMO,lukoil,"g.p. Vyazemskoye, g. Vyazma",1
+MOW,lukoil,Хimki,1
+MOW,lukoil,Pushkino,1
+SVE,lukoil,Tverʹ,1
+MOW,lukoil,Himki,1
+MOW,lukoil,Kotelniki,1
+SPE,lukoil,Sestroretsk,2
+LEN,lukoil,Slantsy,1
+SPE,lukoil,Kronshtadt,1
+SPE,lukoil,Krasnoye Selo,1
+SPE,lukoil,unknown,2
+LEN,lukoil,"Vyborgskiy area, Vyborg",1
+LEN,lukoil,Sosnovyi Bor,1
+NIZ,lukoil,Velikiy Novgorod,4
+SPE,lukoil,St.Peterburg,3
+SPE,lukoil,Zelenogorsk,1
+LEN,lukoil,"Volkhovskiy area, Syasstroy",1
+LEN,lukoil,St. Petersburg,2
+LEN,lukoil,"Priozerskiy munitsipalnyy rayon, Priozerskoye gorodskoye poseleniye",1
+LEN,lukoil,Vyborg,1
+KGD,lukoil,unknown,3
+KGD,lukoil,"Gvardeysk, road Kaliningrad-Chernyakhovsk-Nesterov, 36 km 400m",1
+KGD,lukoil,Chernyakhovsk,1
+KGD,lukoil,Gvardyeisk,1
+KGD,lukoil,Bagrationovsk,2
+KGD,lukoil,Mamonovo,1
+KGD,lukoil,Baltiysk,1
+KGD,lukoil,Sovetsk,2
+KGD,lukoil,Svetlogorsk,1
+KGD,lukoil,Svetlyi,1
+KGD,lukoil,Gvardeysk,1
+KGD,lukoil,Zelenogradsk,1
+TA,lukoil,Bugulʹma,2
+BA,lukoil,Belebyei,1
+BA,lukoil,Tuimazy,2
+BA,lukoil,Dyurtyuli,1
+BA,lukoil,Melyeuz,1
+BA,lukoil,Oktyabrʹskii,1
+CHE,lukoil,Magnitogorsk,8
+CHE,lukoil,Asha,2
+TA,lukoil,"g.o. Kazan, g. Kazan",1
+TA,lukoil,Leninogorsk,1
+TA,lukoil,Bavly,1
+TA,lukoil,Aznakaevo,1
+KO,lukoil,unknown,16
+KO,lukoil,Uхta,1
+KO,lukoil,Uhta,4
+TYU,lukoil,Yalutorovsk,1
+CHE,lukoil,Kusa,2
+CHE,lukoil,Zlatoust,8
+CHE,lukoil,Zlatoustovskiy g.o.,2
+CHE,lukoil,Ozersk,1
+CHE,lukoil,Treхgornyi,1
+CHE,lukoil,Sim,1
+CHE,lukoil,Snezhinsk,1
+CHE,lukoil,Kyshtym,3
+CHE,lukoil,Troitsk,1
+CHE,lukoil,Yuryuzanʹ,1
+CHE,lukoil,Miass,3
+CHE,lukoil,Kasli,1
+CHE,lukoil,Verхnyeuralʹsk,1
+CHE,lukoil,Minʹyar,1
+CHE,lukoil,Verхnii Ufalyei,1
+CHE,lukoil,Satka,1
+KR,lukoil,Sortavala,1
+KR,lukoil,Laхdenpokhya,1
+MUR,lukoil,unknown,1
+MUR,lukoil,Murmansk,4
+PSK,lukoil,Pskov,2
+PSK,lukoil,-,1
+PSK,lukoil,"Pechorskiy area, Pechory, Pribaltiyskoye road",1
+PSK,lukoil,Ostrov,1
+LEN,lukoil,Ivangorod,1
+SPE,lukoil,"St. Petersburg, Shushary",1
+KO,lukoil,Ust-Vimskii area,1
+KO,lukoil,Yemva,2
+KO,lukoil,Syktyvdinskiy Rayon,1
+KO,lukoil,"Syktyvkar, Chovyu, industrialized Chovyu",1
+KO,lukoil,Vorkuta,4
+KO,lukoil,Inta,2
+ARK,lukoil,Severodvinsk,2
+ARK,lukoil,Arхangelʹsk,3
+ARK,lukoil,"Arkhangelsk, okrug Mayskaya Gorka",1
+ARK,lukoil,Novodvinsk,1
+KDA,lukoil,Bryukhovetskiy area,1
+KDA,lukoil,Timashevsk area,1
+KDA,lukoil,Timashevsk,1
+KDA,lukoil,Tihoretsk,1
+KDA,lukoil,Poltavskaya,1
+KDA,lukoil,Temryuk,1
+CHE,lukoil,Chebarkulʹ,1
 UNKNOWN,magnit_ru,Нижневартовск,60
 UNKNOWN,magnit_ru,Дивный,1
 UNKNOWN,magnit_ru,Излучинск,2
@@ -5730,16 +5714,16 @@ UNKNOWN,newyorker,Armavir,1
 UNKNOWN,newyorker,Nizhny Tagil,1
 UNKNOWN,newyorker,Tambov,1
 UNKNOWN,newyorker,Ulan-Ude,1
-MOSKVA,ovs,Mosca,3
-SANKTPETERBURG,ovs,San Pietroburgo,1
-MOSCOWOBLAST,ovs,Mosca,2
+PRI,ovs,Mosca,3
+SPE,ovs,San Pietroburgo,1
+MOS,ovs,Mosca,2
 UNKNOWN,ovs,Yekaterinburg,1
 UNKNOWN,ovs,Moscow,14
-OBLAST,ovs,Moscow,3
+AMU,ovs,Moscow,3
 UNKNOWN,ovs,St Petersburg,1
-OBLAST,ovs,Yekaterinburg,1
-RUSSIA,ovs,Murmansk,1
-KRASNODARTERRITORY,ovs,Sochi,1
+AMU,ovs,Yekaterinburg,1
+KK,ovs,Murmansk,1
+KDA,ovs,Sochi,1
 UNKNOWN,ovs,Mosca,1
 UNKNOWN,ovs,Moskva,2
 UNKNOWN,ovs,Kiev,1
@@ -5752,8 +5736,8 @@ SAM,reebok,Самара,1
 TA,reebok,Казань,1
 CHE,reebok,Челябинск,1
 ROS,reebok,Ростов-на-Дону,1
-STAVROPOLSKIYKRAY,reebok,Ставрополь,1
-KRASNODARSKIYKRAY,reebok,Новороссийск,1
+STA,reebok,Ставрополь,1
+KYA,reebok,Новороссийск,1
 UNKNOWN,renault,Москва,14
 UNKNOWN,renault,Челябинск,2
 UNKNOWN,renault,Балашиха,1
@@ -5863,11 +5847,11 @@ UNKNOWN,renault,Севастополь,1
 UNKNOWN,renault,Волжский,1
 КАЗАХСТАН,ricoh_europe,Алматы,1
 UNKNOWN,svetofor_ru,unknown,727
-CHUKOTSKIYAVTONOMNYYOKRUG,swarco_e_connect,unknown,1
+CHU,swarco_e_connect,unknown,1
 UNKNOWN,teboil_ru,unknown,345
 UNKNOWN,the_north_face_eu,Moscow,1
 UNKNOWN,the_north_face_eu,Irkutsk,1
-NENETSKIYAVTONOMNYYOKRUG,tier,unknown,2
+NEN,tier,unknown,2
 UNKNOWN,timberland,Moscow,6
 UNKNOWN,timberland,St Petersburg,2
 UNKNOWN,timberland,Kazan,1
@@ -6666,142 +6650,137 @@ UNKNOWN,vtb_ru,Клинцы,1
 UNKNOWN,vtb_ru,Заречный,1
 UNKNOWN,vtb_ru,Егорьевск,1
 UNKNOWN,vtb_ru,Советский,1
-TATARSTAN,wildberries,unknown,259
-ARKHANGELSKAYA,wildberries,unknown,242
-KRASNOYARSKIY,wildberries,unknown,757
-ALTAIKRAI,wildberries,Gorod Barnaulskiy,85
-BELGOROD,wildberries,Belgorodskiy Rayon,138
-AMUR,wildberries,unknown,121
-BRJANSK,wildberries,Bryanskiy Rayon,74
-NOVGOROD,wildberries,unknown,97
-NORTHOSSETIA,wildberries,unknown,149
-VLADIMIR,wildberries,unknown,303
-ALTAY,wildberries,Mayminskiy Rayon,19
-UDMURTIYA,wildberries,unknown,280
-TATARSTAN,wildberries,Gorod Kazan',187
-KALININGRAD,wildberries,Gorod Kaliningrad,75
-KALUGA,wildberries,unknown,301
-KIROV,wildberries,Kirovo-Chepetskiy Rayon,99
-MOSKOVSKAYA,wildberries,unknown,4211
-KOSTROMA,wildberries,Kostromskoy Rayon,45
-KURGAN,wildberries,unknown,117
-KURSK,wildberries,unknown,261
-TYVA,wildberries,unknown,78
-LIPETSK,wildberries,unknown,260
-CHELYABINSK,wildberries,Gorod Magnitogorsk,71
-DAGESTAN,wildberries,unknown,463
-MURMANSK,wildberries,unknown,194
-PRIMORSKIY,wildberries,unknown,292
-KHANTYMANSIYSKIYAVTONOMNYYOKRUG,wildberries,unknown,434
-NIZJNIJNOVGOROD,wildberries,unknown,724
-SVERDLOVSK,wildberries,unknown,874
-KEMEROVO,wildberries,unknown,556
-KRASNODARSKIY,wildberries,unknown,1879
-OMSK,wildberries,unknown,349
-ORJOL,wildberries,unknown,171
-ORENBURG,wildberries,unknown,367
-PENZA,wildberries,unknown,269
-PERM,wildberries,unknown,554
-REPUBLICOFKARELIA,wildberries,unknown,125
-PSKOV,wildberries,unknown,111
-YAMALONENETSKIYAVTONOMNYYOKRUG,wildberries,unknown,121
-SAMARA,wildberries,unknown,627
-MORDOVIYA,wildberries,unknown,166
-SMOLENSK,wildberries,unknown,225
-KRASNODARSKIY,wildberries,Sochi City,136
-ROSTOV,wildberries,unknown,1228
-TAMBOV,wildberries,unknown,208
-TVERSKAYA,wildberries,unknown,266
-TJUMEN,wildberries,unknown,371
-BASHKORTOSTAN,wildberries,unknown,596
-VOLOGDA,wildberries,unknown,209
-TRANSBAIKALTERRITORY,wildberries,unknown,209
-SAKHA,wildberries,unknown,116
-JAROSLAVL,wildberries,unknown,246
-KHABAROVSKKRAI,wildberries,unknown,131
-MOSCOW,wildberries,unknown,2253
-KALMYKIYA,wildberries,unknown,42
-JEWISHAUTONOMOUSOBLAST,wildberries,unknown,20
-TULA,wildberries,unknown,380
-NENETSKIYAVTONOMNYYOKRUG,wildberries,unknown,4
-CHUKOTSKIYAVTONOMNYYOKRUG,wildberries,unknown,5
-ADYGEYA,wildberries,unknown,208
-STPETERSBURG,wildberries,unknown,939
-ALTAIKRAI,wildberries,unknown,344
-KOMIREPUBLIC,wildberries,unknown,85
-LENINGRAD,wildberries,unknown,727
-CHELYABINSK,wildberries,unknown,396
-IRKUTSK,wildberries,unknown,511
-SARATOV,wildberries,unknown,315
-MOSKOVSKAYA,wildberries,Leninskiy Rayon,25
-IRKUTSK,wildberries,Irkutskiy Rayon,177
-MOSKOVSKAYA,wildberries,Podol'skiy Rayon,78
-STAVROPOLSKIY,wildberries,unknown,656
-KAMTSJATKA,wildberries,unknown,58
-RJAZAN,wildberries,unknown,265
-SAKHALIN,wildberries,unknown,63
-KHABAROVSKKRAI,wildberries,Khabarovskiy Rayon,58
-ULYANOVSK,wildberries,unknown,101
-CHELYABINSK,wildberries,Gorod Chelyabinsk,151
-VLADIMIR,wildberries,Kovrovskiy Rayon,32
-TATARSTAN,wildberries,Bugul'minskiy Rayon,18
-IVANOVO,wildberries,Gorod Ivanovo,65
-BELGOROD,wildberries,unknown,322
-VOLGOGRAD,wildberries,unknown,434
-VORONEZJ,wildberries,unknown,563
-SARATOV,wildberries,Saratovskiy Rayon,188
-MAGADAN,wildberries,unknown,28
-BRJANSK,wildberries,unknown,184
-KHAKASIYA,wildberries,unknown,120
-NOVOSIBIRSK,wildberries,Novosibirskiy Rayon,258
-RESPUBLIKABURYATIYA,wildberries,Ivolginskiy Rayon,87
-TOMSK,wildberries,Tomskiy Rayon,114
-NOVOSIBIRSK,wildberries,unknown,329
-CHECHNYA,wildberries,unknown,209
-KOSTROMA,wildberries,unknown,80
-ASTRAKHAN,wildberries,Gorod Astrakhan',106
-CHUVASHIA,wildberries,Cheboksarskiy Rayon,71
-KABARDINOBALKARIYA,wildberries,Gorod Nal'chik,22
-KOMIREPUBLIC,wildberries,Syktyvdinskiy Rayon,60
-KARACHAYEVOCHERKESIYA,wildberries,unknown,94
-MOSKOVSKAYA,wildberries,Volokolamskiy Rayon,19
-MOSKOVSKAYA,wildberries,Chekhovskiy Rayon,51
-MARIYEL,wildberries,unknown,109
-IVANOVO,wildberries,unknown,106
-ASTRAKHAN,wildberries,unknown,124
-TATARSTAN,wildberries,Tukayevskiy Rayon,87
-KABARDINOBALKARIYA,wildberries,unknown,130
-ULYANOVSK,wildberries,Ulyanovskiy Rayon,86
-KALININGRAD,wildberries,unknown,50
-TOMSK,wildberries,unknown,83
-KIROV,wildberries,unknown,109
-CHUVASHIA,wildberries,unknown,109
-ALTAY,wildberries,unknown,21
-LENINGRAD,wildberries,Volosovskiy Rayon,4
-TATARSTAN,wildberries,Zelenodol'skiy Rayon,18
-TATARSTAN,wildberries,Bavlinskiy Rayon,4
-TATARSTAN,wildberries,Chistopol'skiy Rayon,18
-RESPUBLIKABURYATIYA,wildberries,unknown,107
-TATARSTAN,wildberries,Arskiy Rayon,3
-INGUSHETIYA,wildberries,unknown,60
-MOSKOVSKAYA,wildberries,Shchelkovskiy Rayon,7
-TATARSTAN,wildberries,Alekseyevskiy Rayon,3
-TATARSTAN,wildberries,Aznakayevskiy Rayon,8
-BRJANSK,wildberries,Pochepskiy Rayon,5
-TATARSTAN,wildberries,Aktanyshskiy Rayon,2
-KRASNODARSKIY,wildberries,Taymyrsky Dolgano-Nenetsky District,3
-KALININGRAD,wildberries,Zelenogradskiy Rayon,6
-ALTAY,wildberries,Ust'-Koksinskiy Rayon,2
-CHECHNYA,wildberries,Shalinskiy Rayon,6
-TATARSTAN,wildberries,Baltasinskiy Rayon,2
-TATARSTAN,wildberries,Apastovskiy Rayon,2
-KALININGRAD,wildberries,Gorod Svetlogorsk,4
-DAGESTAN,wildberries,Botlikhskiy Rayon,4
-LENINGRAD,wildberries,Vsevolzhskij Rajon,2
-DAGESTAN,wildberries,Khasavyurtovskiy Rayon,1
-DAGESTAN,wildberries,Tsumadinskiy Rayon,1
-SAKHA,wildberries,Verkhnevilyuysky District,2
-IVANOVO,wildberries,Privolzhskiy Rayon,1
+TA,wildberries,unknown,259
+ARK,wildberries,unknown,242
+KYA,wildberries,unknown,757
+ALT,wildberries,Gorod Barnaulskiy,85
+BEL,wildberries,Belgorodskiy Rayon,138
+AMU,wildberries,unknown,121
+BRY,wildberries,Bryanskiy Rayon,74
+NIZ,wildberries,unknown,821
+SE,wildberries,unknown,149
+VLA,wildberries,unknown,303
+ALT,wildberries,Mayminskiy Rayon,19
+UD,wildberries,unknown,280
+TA,wildberries,Gorod Kazan',187
+KGD,wildberries,Gorod Kaliningrad,75
+KLU,wildberries,unknown,301
+KIR,wildberries,Kirovo-Chepetskiy Rayon,99
+MOW,wildberries,unknown,6464
+KOS,wildberries,Kostromskoy Rayon,45
+KGN,wildberries,unknown,117
+KRS,wildberries,unknown,261
+TY,wildberries,unknown,78
+LIP,wildberries,unknown,260
+CHE,wildberries,Gorod Magnitogorsk,71
+DA,wildberries,unknown,463
+MUR,wildberries,unknown,194
+PRI,wildberries,unknown,292
+KHM,wildberries,unknown,434
+SVE,wildberries,unknown,1140
+KEM,wildberries,unknown,556
+KDA,wildberries,unknown,1879
+OMS,wildberries,unknown,349
+ORL,wildberries,unknown,171
+ORE,wildberries,unknown,367
+PNZ,wildberries,unknown,269
+PER,wildberries,unknown,554
+KR,wildberries,unknown,125
+PSK,wildberries,unknown,111
+YAN,wildberries,unknown,121
+SAM,wildberries,unknown,627
+MO,wildberries,unknown,166
+SMO,wildberries,unknown,225
+KDA,wildberries,Sochi City,136
+ROS,wildberries,unknown,1228
+TAM,wildberries,unknown,208
+TYU,wildberries,unknown,371
+BA,wildberries,unknown,596
+VLG,wildberries,unknown,209
+SAK,wildberries,unknown,272
+SA,wildberries,unknown,116
+YAR,wildberries,unknown,246
+KHA,wildberries,unknown,131
+KL,wildberries,unknown,42
+YEV,wildberries,unknown,20
+TUL,wildberries,unknown,380
+NEN,wildberries,unknown,4
+CHU,wildberries,unknown,5
+AD,wildberries,unknown,208
+SPE,wildberries,unknown,939
+ALT,wildberries,unknown,365
+KO,wildberries,unknown,85
+LEN,wildberries,unknown,727
+CHE,wildberries,unknown,396
+IRK,wildberries,unknown,511
+SAR,wildberries,unknown,315
+MOW,wildberries,Leninskiy Rayon,25
+IRK,wildberries,Irkutskiy Rayon,177
+MOW,wildberries,Podol'skiy Rayon,78
+STA,wildberries,unknown,656
+KAM,wildberries,unknown,58
+RYA,wildberries,unknown,265
+KHA,wildberries,Khabarovskiy Rayon,58
+ULY,wildberries,unknown,101
+CHE,wildberries,Gorod Chelyabinsk,151
+VLA,wildberries,Kovrovskiy Rayon,32
+TA,wildberries,Bugul'minskiy Rayon,18
+IVA,wildberries,Gorod Ivanovo,65
+BEL,wildberries,unknown,322
+VGG,wildberries,unknown,434
+VOR,wildberries,unknown,563
+SAR,wildberries,Saratovskiy Rayon,188
+MAG,wildberries,unknown,28
+BRY,wildberries,unknown,184
+KK,wildberries,unknown,120
+NVS,wildberries,Novosibirskiy Rayon,258
+BU,wildberries,Ivolginskiy Rayon,87
+TOM,wildberries,Tomskiy Rayon,114
+NVS,wildberries,unknown,329
+CE,wildberries,unknown,209
+KOS,wildberries,unknown,80
+AST,wildberries,Gorod Astrakhan',106
+CU,wildberries,Cheboksarskiy Rayon,71
+KB,wildberries,Gorod Nal'chik,22
+KO,wildberries,Syktyvdinskiy Rayon,60
+KC,wildberries,unknown,94
+MOW,wildberries,Volokolamskiy Rayon,19
+MOW,wildberries,Chekhovskiy Rayon,51
+ME,wildberries,unknown,109
+IVA,wildberries,unknown,106
+AST,wildberries,unknown,124
+TA,wildberries,Tukayevskiy Rayon,87
+KB,wildberries,unknown,130
+ULY,wildberries,Ulyanovskiy Rayon,86
+KGD,wildberries,unknown,50
+TOM,wildberries,unknown,83
+KIR,wildberries,unknown,109
+CU,wildberries,unknown,109
+LEN,wildberries,Volosovskiy Rayon,4
+TA,wildberries,Zelenodol'skiy Rayon,18
+TA,wildberries,Bavlinskiy Rayon,4
+TA,wildberries,Chistopol'skiy Rayon,18
+BU,wildberries,unknown,107
+TA,wildberries,Arskiy Rayon,3
+IN,wildberries,unknown,60
+MOW,wildberries,Shchelkovskiy Rayon,7
+TA,wildberries,Alekseyevskiy Rayon,3
+TA,wildberries,Aznakayevskiy Rayon,8
+BRY,wildberries,Pochepskiy Rayon,5
+TA,wildberries,Aktanyshskiy Rayon,2
+KDA,wildberries,Taymyrsky Dolgano-Nenetsky District,3
+KGD,wildberries,Zelenogradskiy Rayon,6
+ALT,wildberries,Ust'-Koksinskiy Rayon,2
+CE,wildberries,Shalinskiy Rayon,6
+TA,wildberries,Baltasinskiy Rayon,2
+TA,wildberries,Apastovskiy Rayon,2
+KGD,wildberries,Gorod Svetlogorsk,4
+DA,wildberries,Botlikhskiy Rayon,4
+LEN,wildberries,Vsevolzhskij Rajon,2
+DA,wildberries,Khasavyurtovskiy Rayon,1
+DA,wildberries,Tsumadinskiy Rayon,1
+SA,wildberries,Verkhnevilyuysky District,2
+IVA,wildberries,Privolzhskiy Rayon,1
 UNKNOWN,winelab_ru,г. Москва,371
 UNKNOWN,winelab_ru,с. Юдино,1
 UNKNOWN,winelab_ru,г. Котельники,5

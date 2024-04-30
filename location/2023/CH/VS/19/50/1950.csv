@@ -1,7 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+CHEA00317,audi,"Autocorner J.-C. & C. Oberson S.A.
+succursale de Sion","Rue Traversière 10, 1950 Sion",Sion,Valais,,CH,+41 27 326 60 60,,,Audi,Q23317
 20321_2,bmw_group,Claude Urfer SA,,Sion,VS,,CH,+41 58 122 52 00,http://www.bmw-urfer-sion.ch/,,BMW,Q26678
 46515_1,bmw_group,Urfer Motosports SA,,Sion,VS,,CH,+41 58 122 52 60,https://www.bmw-motorrad.ch/urfer-motosports-sion,,BMW Motorrad,Q249173
+55185704,deichmann,DOSENBACH Filiale Sion Place Du Midi 36,,Sion,Valais,,CH,+41 27 322 95 43,https://stores.dosenbach.ch/ch-de/ch/valais/sion/place-du-midi-36,Mo-Fr 09:00-18:30; Sa 09:00-17:00,Dosenbach,Q2677329
+CH0082,hm,Galeries du Midi,,Sion,Valais,,CH,+41 800 665 590,,Mo-Fr 09:00-18:30; Sa 09:00-17:00,H&M,Q188326
+GS0008293,mercedes_benz,Garage Hediger SA,,Sion,Wallis,,CH,+41 27 322 01 31,http://www.mercedes-benz-sion.ch,,Mercedes-Benz,Q36008
+GS0008284,mercedes_benz,Centre Automobile Hediger & D'Andrès SA,,Sion,Wallis,,CH,+41 27 322 01 23,http://www.mercedes-benz-dandres-hediger.ch,Mo-Fr 08:00-18:00; Sa 09:00-17:00,Mercedes-Benz,Q36008
+11614922,shell,MIGROL SERVICE SION,,SION,Valais,,CH,+41 27 322 98 95,https://find.shell.com/ch/fuel/11614922-migrol-service-sion,24/7,Shell,Q110716465
 223-06391,skoda,GARAGE CORBASSIERES Sàrl,,,VS,,CH,,,,Skoda,Q29637
+GS0008284,smart,Centre Automobile Hediger & D'Andrès SA,,Sion,Wallis,,CH,+41 27 322 01 23,http://www.mercedes-benz-dandres-hediger.ch,,smart,Q156490
+GS0008293,smart,Garage Hediger SA,,Sion,Wallis,,CH,+41 27 322 01 31,http://www.mercedes-benz-sion.ch,,smart,Q156490
 ,visa,,,SION,VS,,CH,,,,,
 ,visa,,,SION,VS,,CH,,,,,
 ,visa,,,SION,VS,,CH,,,,,
@@ -38,6 +47,11 @@ Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,Wik
 ,visa,,,SION 2 VS,VS,,CH,,,,,
 ,visa,,,SION 2 VS,VS,,CH,,,,,
 ,visa,,,SION,VS,,CH,,,,,
+ebdbe5a99711d384d531b6cfa2834edd,western_union,13* PAM SHOP,,Sion,WALLIS,,CH,+41 27 744 30 22,https://location.westernunion.com/ch/wallis/sion/ebdbe5a99711d384d531b6cfa2834edd,Mo-Fr 06:00-21:00,Western Union,Q861042
+634ae295b2751a4aac3fd36ebc992d3f,western_union,13* PAM SHOP,,Sion,WALLIS,,CH,+41 27 744 30 22,https://location.westernunion.com/ch/wallis/sion/634ae295b2751a4aac3fd36ebc992d3f,Mo-Fr 06:00-22:00,Western Union,Q861042
 01e971a343dd67ade4ae308a09d74a13,western_union,DANIENANDO LOCATION,,Sion,VS,,CH,+41 76 469 83 05,https://location.westernunion.com/ch/vs/sion/01e971a343dd67ade4ae308a09d74a13,Tu-Fr 09:00-17:30; Sa 08:00-12:00,Western Union,Q861042
 db0d09d13db127df86396b7625f7bd2c,western_union,LE KIOSQUE VALAISAN,,Sion,VS,,CH,+41 76 295 86 16,https://location.westernunion.com/ch/vs/sion/db0d09d13db127df86396b7625f7bd2c,Mo-Fr 07:00-18:30; Sa 08:00-17:00,Western Union,Q861042
+26e6d36231ea80c86112efc550b69a65,western_union,13* PAM SHOP,,Sion,WALLIS,,CH,+41 27 744 30 22,https://location.westernunion.com/ch/wallis/sion/26e6d36231ea80c86112efc550b69a65,Mo-Fr 06:00-21:00,Western Union,Q861042
+4c6d968fe1b533bcbde8331d56657b7a,western_union,EDELWEISS MARKET,,Sion,WALLIS,,CH,+41 27 744 30 22,https://location.westernunion.com/ch/wallis/sion/4c6d968fe1b533bcbde8331d56657b7a,Mo-Fr 06:00-18:30,Western Union,Q861042
 a84b93d62808d03a101051c894b830c2,western_union,SBB CFF FFS,,Sion,VS,,CH,+41 800 007 107,https://location.westernunion.com/ch/vs/sion/a84b93d62808d03a101051c894b830c2,Mo-Fr 07:00-19:00; Sa-Su 08:30-17:30,Western Union,Q861042
+2e7fbb4892a2debfa3596168c703417c,western_union,13* PAM SHOP,,Sion,WALLIS,,CH,+41 27 744 30 22,https://location.westernunion.com/ch/wallis/sion/2e7fbb4892a2debfa3596168c703417c,Mo-Fr 06:00-22:00,Western Union,Q861042

@@ -22,232 +22,225 @@ UNKNOWN,alamo,Salta,2
 UNKNOWN,alamo,Ushuaia,2
 UNKNOWN,alamo,Tucuman,1
 UNKNOWN,alstom,unknown,3
-BUENOSAIRES,audi,Vicente Lopez - Buenos Aires,2
-BUENOSAIRESFD,audi,Ciudad Autónoma de Buenos Aires,8
-BUENOSAIRES,audi,Quilmes- Buenos Aires,1
-BUENOSAIRES,audi,Pilar - Buenos Aires,1
-SANTAFE,audi,Rosario - Santa Fe,2
-CORDOBA,audi,Cordoba - Cordoba,2
-MENDOZA,audi,Mendoza - Mendoza,2
-BUENOSAIRES,audi,Acassuso - Buenos Aires,2
-TIERRADELFUEGO,audi,Ushuaia - Tierra Del Fuego,1
-TIERRADELFUEGO,audi,Usuahia - Tierra Del Fuego,1
-BUENOSAIRES,audi,Bahia Blanca - Buenos Aires,2
-BUENOSAIRESFD,audi,Ciudad Autonoma de Buenos Aires,1
-TUCUMAN,audi,San Miguel De Tucuman - Tucuman,1
-CHACO,audi,Resistencia Chaco,1
-BUENOSAIRES,audi,"Mar del Plata, Buenos Aires",1
-BUENOSAIRES,audi,"La Plata, Buenos Aires",1
-BUENOSAIRES,audi,"Moreno, Buenos Aires",1
-BUENOSAIRES,audi,La Plata - Buenos Aires,1
-BUENOSAIRES,audi,Quilmes - Buenos Aires,1
-TIERRADELFUEGO,audi,Main City,4
-GOBEDGARDOCASTELLOAIRPORT,avis,Viedma,1
-USHUAIA,avis,Ushuaia,2
-TUCUMAN,avis,Tucuman,1
-AEROPUERTOLOCAL,avis,Trelew,1
-BUENOSAIRES,avis,Buenos Aires,3
-SANTIAGODELESTERO,avis,Santiago del Estero,1
-SANTAFE,avis,Santa Fe,2
-SANMARTINDEANDES,avis,San Martin De Andes,1
-MENDOZA,avis,Mendoza,2
-SANLUIS,avis,San Luis,1
-SANJUAN,avis,San Juan,2
-SALTA,avis,Salta,1
-ROSARIO,avis,Rosario,2
+B,audi,Vicente Lopez - Buenos Aires,2
+B,audi,Ciudad Autónoma de Buenos Aires,8
+B,audi,Quilmes- Buenos Aires,1
+B,audi,Pilar - Buenos Aires,1
+S,audi,Rosario - Santa Fe,2
+X,audi,Cordoba - Cordoba,2
+M,audi,Mendoza - Mendoza,2
+B,audi,Acassuso - Buenos Aires,2
+V,audi,Ushuaia - Tierra Del Fuego,1
+V,audi,Usuahia - Tierra Del Fuego,1
+B,audi,Bahia Blanca - Buenos Aires,2
+B,audi,Ciudad Autonoma de Buenos Aires,1
+T,audi,San Miguel De Tucuman - Tucuman,1
+H,audi,Resistencia Chaco,1
+B,audi,"Mar del Plata, Buenos Aires",1
+B,audi,"La Plata, Buenos Aires",1
+B,audi,"Moreno, Buenos Aires",1
+B,audi,La Plata - Buenos Aires,1
+B,audi,Quilmes - Buenos Aires,1
+V,audi,Main City,4
+X,avis,Viedma,1
+G,avis,Ushuaia,2
+T,avis,Tucuman,1
+R,avis,Trelew,1
+B,avis,Buenos Aires,3
+G,avis,Santiago del Estero,1
+S,avis,Santa Fe,2
+A,avis,San Martin De Andes,1
+M,avis,Mendoza,2
+D,avis,San Luis,1
+J,avis,San Juan,2
+A,avis,Salta,1
+P,avis,Rosario,2
 PERGAMINO,avis,Pergamino,1
-RIOGRANDE,avis,Rio Grande,2
-RIOGALLEGOS,avis,Rio Gallegos,1
-AEROPUERTOLOCAL,avis,Corrientes,1
-AEROPUERTOLOCAL,avis,Resistencia,1
-ROJAS,avis,Rojas,1
+V,avis,Rio Grande,2
+R,avis,Rio Gallegos,1
+R,avis,Corrientes,1
+R,avis,Resistencia,1
+F,avis,Rojas,1
 OFFICE16,avis,San Luis,1
 LOCALSS06,avis,Tortuguitas,1
-AEROPUERTOLOCAL,avis,Puerto Madryn,1
-POSADAS,avis,Posadas,1
-PARANA,avis,Parana,1
-NEUQUEN,avis,Neuquen,1
-AEROPUERTOINTERNACIONAL,avis,Mar Del Plata,1
-MARDELPLATA,avis,Mar Del Plata,1
-DRHORACIOGUZMANINTLAPO,avis,Jujuy,1
-IGUAZULOCALAIRPORT,avis,Iguazu,1
-JUJUY,avis,Jujuy,1
+R,avis,Puerto Madryn,1
+A,avis,Posadas,1
+K,avis,Parana,1
+Q,avis,Neuquen,1
+R,avis,Mar Del Plata,1
+A,avis,Mar Del Plata,1
+H,avis,Jujuy,1
+A,avis,Iguazu,1
+Y,avis,Jujuy,1
 RUTA11SN,avis,El Calafate,1
-CORDOBA,avis,Cordoba,1
-COMODORORIVADAVIA,avis,Comodoro Rivadavia,1
+X,avis,Cordoba,1
+P,avis,Comodoro Rivadavia,1
 LOCAL2,avis,Cordoba,1
-RIONEGROPROVINCE,avis,Bariloche,1
-BAHIABLANCA,avis,Bahia Blanca,2
-BUENOSAIRESARGENTINA,bmw_group,Acasusso,1
+R,avis,Bariloche,1
+A,avis,Bahia Blanca,2
+B,bmw_group,Acasusso,1
 CAPITALFEDERALARGENTINA,bmw_group,Capital Federal,3
-CAPITALFEDERAL,bmw_group,Puerto Madero,1
-BUENOSAIRESARGENTINA,bmw_group,Del Viso,1
-CAPITALFEDERAL,bmw_group,Belgrano,2
-BUENOSAIRES,bmw_group,Vicente López,1
-ARGENTINA,bmw_group,Ciudad de Buenos Aires,1
-CÓRDOBAARGENTINA,bmw_group,Córdoba,1
-CÓRDOBA,bmw_group,Cordoba,1
+S,bmw_group,Puerto Madero,1
+B,bmw_group,Del Viso,1
+S,bmw_group,Belgrano,2
+B,bmw_group,Vicente López,1
+G,bmw_group,Ciudad de Buenos Aires,1
+X,bmw_group,Córdoba,1
+X,bmw_group,Cordoba,1
 CAPITALFEDERALARGENTINA,bmw_group,Núñez,1
-TUCUMÁN,bmw_group,Yerba Buena,2
-ARGENTINA,bmw_group,Olivos,1
-ARGENTINA,bmw_group,Vicente López,1
-TUCUMÁNARGENTINA,bmw_group,Yerba Buena,1
-MENDOZAARGENTINA,bmw_group,Mendoza,1
-BUENOSAIRESARGENTINA,bmw_group,City Bell - La Plata,1
-NEUQUÉNARGENTINA,bmw_group,Neuquén,1
-SALTAARGENTINA,bmw_group,Tres Cerritos,1
-BUENOSAIRESARGENTINA,bmw_group,Bahía Blanca,1
-BUENOSAIRES,bmw_group,Olivos,1
-SANTAFE,bmw_group,Rosario,1
-SANTAFEARGENTINA,bmw_group,Rosario,1
-BUENOSAIRESARGENTINA,bmw_group,Buenos Aires,1
-BUENOSAIRES,bmw_group,del viso,1
-BUENOSAIRES,bmw_group,Bahía Blanca,1
-BUENOSAIRES,bmw_group,Rincón de Milberg,1
-BUENOSAIRES,carrefour_ar,San Isidro,4
-BUENOSAIRES,carrefour_ar,Hurlingham,3
-BUENOSAIRES,carrefour_ar,Avellaneda,1
-BUENOSAIRES,carrefour_ar,La Plata,4
-BUENOSAIRES,carrefour_ar,Malvinas Argentinas,1
-CORRIENTES,carrefour_ar,Corrientes,2
-SALTA,carrefour_ar,Salta,3
-BUENOSAIRES,carrefour_ar,Bahía Blanca,1
-CIUDADAUTÓNOMADEBUENOSAIRES,carrefour_ar,Ciudad Autónoma de Buenos Aires,332
-CÓRDOBA,carrefour_ar,Río Cuarto,1
-BUENOSAIRES,carrefour_ar,San Justo,1
-JUJUY,carrefour_ar,Jujuy,3
-SANJUAN,carrefour_ar,San Juan,1
-ENTRERÍOS,carrefour_ar,Paraná,9
-CHUBUT,carrefour_ar,Comodoro Rivadavia,2
-BUENOSAIRES,carrefour_ar,Mar del Plata,3
-CATAMARCA,carrefour_ar,San Fernando del Valle de Catamarca,2
-BUENOSAIRES,carrefour_ar,Tandil,3
-LARIOJA,carrefour_ar,La Rioja,1
-RÍONEGRO,carrefour_ar,General Roca,1
-SANLUIS,carrefour_ar,San Luis,1
-ENTRERÍOS,carrefour_ar,Concordia,2
-BUENOSAIRES,carrefour_ar,Olavarría,2
-FORMOSA,carrefour_ar,Formosa,2
-TIERRADELFUEGO,carrefour_ar,Río Grande,2
-SANTACRUZ,carrefour_ar,Río Gallegos,2
-CHUBUT,carrefour_ar,Trelew,3
-LAPAMPA,carrefour_ar,Santa Rosa,2
-RÍONEGRO,carrefour_ar,Bariloche,1
-BUENOSAIRES,carrefour_ar,San Martín,3
-BUENOSAIRES,carrefour_ar,San Nicolás de Los Arroyos,1
-NEUQUÉN,carrefour_ar,Neuquén,2
-BUENOSAIRES,carrefour_ar,Monte Grande,1
-TIERRADELFUEGO,carrefour_ar,Ushuaia,1
-CHUBUT,carrefour_ar,Puerto Madryn,2
-MENDOZA,carrefour_ar,Guaymallen,1
-TUCUMÁN,carrefour_ar,San Miguel de Tucumán,3
-SANTAFE,carrefour_ar,Rosario,5
-BUENOSAIRES,carrefour_ar,Maschwitz,1
-BUENOSAIRES,carrefour_ar,Vicente López,2
-PROVINCIADEBUENOSAIRES,carrefour_ar,Provincia de Buenos Aires,7
-BUENOSAIRES,carrefour_ar,Carapachay,1
-BUENOSAIRES,carrefour_ar,Chilavert,1
-BUENOSAIRES,carrefour_ar,Olivos,2
-BUENOSAIRES,carrefour_ar,Ciudad Jardín del Palomar,1
-BUENOSAIRES,carrefour_ar,Campana,2
-BUENOSAIRES,carrefour_ar,Martínez,3
-BUENOSAIRES,carrefour_ar,Moreno,2
-BUENOSAIRES,carrefour_ar,Zárate,1
-BUENOSAIRES,carrefour_ar,Villa Ballester,3
-BUENOSAIRES,carrefour_ar,San Miguel,3
-BUENOSAIRES,carrefour_ar,Tigre,3
-BUENOSAIRES,carrefour_ar,Bernal,1
-BUENOSAIRES,carrefour_ar,Pergamino,2
-BUENOSAIRES,carrefour_ar,Adrogué,2
-BUENOSAIRES,carrefour_ar,Lomas de Zamora,5
-BUENOSAIRES,carrefour_ar,Don Torcuato,1
-SANLUIS,carrefour_ar,Villa Mercedes,1
-BUENOSAIRES,carrefour_ar,General Pacheco,1
-CÓRDOBA,carrefour_ar,Jardin Espinoza,1
-ENTRERÍOS,carrefour_ar,Gualeguaychu,1
-BUENOSAIRES,carrefour_ar,Luján,2
-BUENOSAIRES,carrefour_ar,San Fernando,2
-BUENOSAIRES,carrefour_ar,Acassuso,1
-BUENOSAIRES,carrefour_ar,San Nicolás,1
-SANTAFE,carrefour_ar,Venado Tuerto,1
-ENTRERIOS,carrefour_ar,Entre Rios,1
-BUENOSAIRES,carrefour_ar,José León Suárez,1
-BUENOSAIRES,carrefour_ar,Pilar,3
-MENDOZA,carrefour_ar,Mendoza,16
-MENDOZA,carrefour_ar,Tupungato,1
-MENDOZA,carrefour_ar,Luján de Cuyo,1
-MENDOZA,carrefour_ar,Godoy Cruz,1
-BUENOSAIRES,carrefour_ar,Ituzaingó,2
-CÓRDOBA,carrefour_ar,Alto Verde,1
-BUENOSAIRES,carrefour_ar,General Rodríguez,2
-BUENOSAIRES,carrefour_ar,Merlo,4
-BUENOSAIRES,carrefour_ar,Jose León Suárez,1
-BUENOSAIRES,carrefour_ar,Haedo,2
-BUENOSAIRES,carrefour_ar,Adolfo Sordeaux,1
-BUENOSAIRES,carrefour_ar,Victoria,1
-BUENOSAIRES,carrefour_ar,Del Viso,1
-BUENOSAIRES,carrefour_ar,Maquinista Savio,1
-BUENOSAIRES,carrefour_ar,Villa Adelina,1
-BUENOSAIRES,carrefour_ar,Beccar,1
-BUENOSAIRES,carrefour_ar,Los Polvorines,1
-BUENOSAIRES,carrefour_ar,Castelar,1
-CHACO,carrefour_ar,Resistencia,1
-BUENOSAIRES,carrefour_ar,Munro,1
-BUENOSAIRES,carrefour_ar,Morón,1
-BUENOSAIRES,carrefour_ar,Don Bosco,1
-BUENOSAIRES,carrefour_ar,Florencio Varela,3
-BUENOSAIRES,carrefour_ar,Monte Chingolo,1
-BUENOSAIRES,carrefour_ar,Lanús,4
-BUENOSAIRES,carrefour_ar,Burzaco,1
-BUENOSAIRES,carrefour_ar,Longchamps,1
-BUENOSAIRES,carrefour_ar,Almirante Brown,1
-BUENOSAIRES,carrefour_ar,Ezpeleta,1
-BUENOSAIRES,carrefour_ar,Banfield,1
-BUENOSAIRES,carrefour_ar,Quilmes,3
-BUENOSAIRES,carrefour_ar,Gerli,1
-BUENOSAIRES,carrefour_ar,Remedios de Escalada,1
-BUENOSAIRES,carrefour_ar,Glew,2
-BUENOSAIRES,carrefour_ar,Budge,1
-BUENOSAIRES,carrefour_ar,Valentín Alsina,1
-BUENOSAIRES,carrefour_ar,Wilde,1
-BUENOSAIRES,carrefour_ar,Isidro Casanova,1
-BUENOSAIRES,carrefour_ar,Martín Coronado,1
-BUENOSAIRES,carrefour_ar,Villa Bosh,1
-BUENOSAIRES,carrefour_ar,Gregorio de Laferrere,2
-BUENOSAIRES,carrefour_ar,Ramos Mejía,2
-BUENOSAIRES,carrefour_ar,Villa Celina,1
-BUENOSAIRES,carrefour_ar,La Matanza,5
-BUENOSAIRES,carrefour_ar,Palomar,1
-BUENOSAIRES,carrefour_ar,Tapiales,1
-BUENOSAIRES,carrefour_ar,San Antonio de Padua,2
-BUENOSAIRES,carrefour_ar,Paso del Rey,1
-BUENOSAIRES,carrefour_ar,Grand Bourg,1
-BUENOSAIRES,carrefour_ar,Berazategui,1
-BUENOSAIRES,carrefour_ar,Ezeiza,1
-CÓRDOBA,carrefour_ar,Quintas de Arguello,1
-SANVICENTE,carrefour_ar,San Vicente,1
-CORDOBA,carrefour_ar,Cordoba,8
-PROVINCIADEBUENOSAIRES,carrefour_ar,Pilar,1
-CHACO,carrefour_ar,Chaco,1
-BUENOSAIRES,carrefour_ar,3 de Febrero,1
-CÓRDOBA,carrefour_ar,Villa Allende Lomas,1
-BUENOSAIRES,carrefour_ar,Balcarce,1
-TUCUMÁN,carrefour_ar,Yerba Buena,1
-CÓRDOBA,carrefour_ar,Córdoba,29
-SANTACRUZ,carrefour_ar,Santa Cruz,1
-BUENOSAIRES,carrefour_ar,Caseros,1
-BUENOSAIRES,carrefour_ar,Derqui,1
-CATAMARCA,carrefour_ar,Catamarca,1
-PROVINCIADEBUENOSAIRES,carrefour_ar,Tortuguitas,1
-PROVINCIADEBUENOSAIRES,carrefour_ar,Loma Hermosa,1
-BUENOSAIRES,carrefour_ar,Escobar,1
-BUENOSAIRES,carrefour_ar,Temperley,1
-PROVINCIADEBUENOSAIRES,carrefour_ar,Temperley,1
-BUENOSAIRES,carrefour_ar,Provincia de Buenos Aires,1
-CIUDADDEBUENOSAIRES,carrefour_ar,Ciudad de Buenos Aires,8
-MENDOZA,carrefour_ar,Maipú,1
-PROVINCIADEBUENOSAIRES,carrefour_ar,Moreno,1
-CÓRDOBA,carrefour_ar,Villa Urquiza,1
+T,bmw_group,Yerba Buena,3
+G,bmw_group,Olivos,1
+G,bmw_group,Vicente López,1
+M,bmw_group,Mendoza,1
+B,bmw_group,City Bell - La Plata,1
+Q,bmw_group,Neuquén,1
+A,bmw_group,Tres Cerritos,1
+B,bmw_group,Bahía Blanca,2
+B,bmw_group,Olivos,1
+S,bmw_group,Rosario,2
+B,bmw_group,Buenos Aires,1
+B,bmw_group,del viso,1
+B,bmw_group,Rincón de Milberg,1
+B,carrefour_ar,San Isidro,4
+B,carrefour_ar,Hurlingham,3
+B,carrefour_ar,Avellaneda,1
+B,carrefour_ar,La Plata,4
+B,carrefour_ar,Malvinas Argentinas,1
+W,carrefour_ar,Corrientes,2
+A,carrefour_ar,Salta,3
+B,carrefour_ar,Bahía Blanca,1
+C,carrefour_ar,Ciudad Autónoma de Buenos Aires,332
+X,carrefour_ar,Río Cuarto,1
+B,carrefour_ar,San Justo,1
+Y,carrefour_ar,Jujuy,3
+J,carrefour_ar,San Juan,1
+E,carrefour_ar,Paraná,9
+U,carrefour_ar,Comodoro Rivadavia,2
+B,carrefour_ar,Mar del Plata,3
+K,carrefour_ar,San Fernando del Valle de Catamarca,2
+B,carrefour_ar,Tandil,3
+F,carrefour_ar,La Rioja,1
+R,carrefour_ar,General Roca,1
+D,carrefour_ar,San Luis,1
+E,carrefour_ar,Concordia,2
+B,carrefour_ar,Olavarría,2
+P,carrefour_ar,Formosa,2
+V,carrefour_ar,Río Grande,2
+Z,carrefour_ar,Río Gallegos,2
+U,carrefour_ar,Trelew,3
+L,carrefour_ar,Santa Rosa,2
+R,carrefour_ar,Bariloche,1
+B,carrefour_ar,San Martín,3
+B,carrefour_ar,San Nicolás de Los Arroyos,1
+Q,carrefour_ar,Neuquén,2
+B,carrefour_ar,Monte Grande,1
+V,carrefour_ar,Ushuaia,1
+U,carrefour_ar,Puerto Madryn,2
+M,carrefour_ar,Guaymallen,1
+T,carrefour_ar,San Miguel de Tucumán,3
+S,carrefour_ar,Rosario,5
+B,carrefour_ar,Maschwitz,1
+B,carrefour_ar,Vicente López,2
+B,carrefour_ar,Provincia de Buenos Aires,8
+B,carrefour_ar,Carapachay,1
+B,carrefour_ar,Chilavert,1
+B,carrefour_ar,Olivos,2
+B,carrefour_ar,Ciudad Jardín del Palomar,1
+B,carrefour_ar,Campana,2
+B,carrefour_ar,Martínez,3
+B,carrefour_ar,Moreno,3
+B,carrefour_ar,Zárate,1
+B,carrefour_ar,Villa Ballester,3
+B,carrefour_ar,San Miguel,3
+B,carrefour_ar,Tigre,3
+B,carrefour_ar,Bernal,1
+B,carrefour_ar,Pergamino,2
+B,carrefour_ar,Adrogué,2
+B,carrefour_ar,Lomas de Zamora,5
+B,carrefour_ar,Don Torcuato,1
+D,carrefour_ar,Villa Mercedes,1
+B,carrefour_ar,General Pacheco,1
+X,carrefour_ar,Jardin Espinoza,1
+E,carrefour_ar,Gualeguaychu,1
+B,carrefour_ar,Luján,2
+B,carrefour_ar,San Fernando,2
+B,carrefour_ar,Acassuso,1
+B,carrefour_ar,San Nicolás,1
+S,carrefour_ar,Venado Tuerto,1
+E,carrefour_ar,Entre Rios,1
+B,carrefour_ar,José León Suárez,1
+B,carrefour_ar,Pilar,4
+M,carrefour_ar,Mendoza,16
+M,carrefour_ar,Tupungato,1
+M,carrefour_ar,Luján de Cuyo,1
+M,carrefour_ar,Godoy Cruz,1
+B,carrefour_ar,Ituzaingó,2
+X,carrefour_ar,Alto Verde,1
+B,carrefour_ar,General Rodríguez,2
+B,carrefour_ar,Merlo,4
+B,carrefour_ar,Jose León Suárez,1
+B,carrefour_ar,Haedo,2
+B,carrefour_ar,Adolfo Sordeaux,1
+B,carrefour_ar,Victoria,1
+B,carrefour_ar,Del Viso,1
+B,carrefour_ar,Maquinista Savio,1
+B,carrefour_ar,Villa Adelina,1
+B,carrefour_ar,Beccar,1
+B,carrefour_ar,Los Polvorines,1
+B,carrefour_ar,Castelar,1
+H,carrefour_ar,Resistencia,1
+B,carrefour_ar,Munro,1
+B,carrefour_ar,Morón,1
+B,carrefour_ar,Don Bosco,1
+B,carrefour_ar,Florencio Varela,3
+B,carrefour_ar,Monte Chingolo,1
+B,carrefour_ar,Lanús,4
+B,carrefour_ar,Burzaco,1
+B,carrefour_ar,Longchamps,1
+B,carrefour_ar,Almirante Brown,1
+B,carrefour_ar,Ezpeleta,1
+B,carrefour_ar,Banfield,1
+B,carrefour_ar,Quilmes,3
+B,carrefour_ar,Gerli,1
+B,carrefour_ar,Remedios de Escalada,1
+B,carrefour_ar,Glew,2
+B,carrefour_ar,Budge,1
+B,carrefour_ar,Valentín Alsina,1
+B,carrefour_ar,Wilde,1
+B,carrefour_ar,Isidro Casanova,1
+B,carrefour_ar,Martín Coronado,1
+B,carrefour_ar,Villa Bosh,1
+B,carrefour_ar,Gregorio de Laferrere,2
+B,carrefour_ar,Ramos Mejía,2
+B,carrefour_ar,Villa Celina,1
+B,carrefour_ar,La Matanza,5
+B,carrefour_ar,Palomar,1
+B,carrefour_ar,Tapiales,1
+B,carrefour_ar,San Antonio de Padua,2
+B,carrefour_ar,Paso del Rey,1
+B,carrefour_ar,Grand Bourg,1
+B,carrefour_ar,Berazategui,1
+B,carrefour_ar,Ezeiza,1
+X,carrefour_ar,Quintas de Arguello,1
+W,carrefour_ar,San Vicente,1
+X,carrefour_ar,Cordoba,8
+H,carrefour_ar,Chaco,1
+B,carrefour_ar,3 de Febrero,1
+X,carrefour_ar,Villa Allende Lomas,1
+B,carrefour_ar,Balcarce,1
+T,carrefour_ar,Yerba Buena,1
+X,carrefour_ar,Córdoba,29
+Z,carrefour_ar,Santa Cruz,1
+B,carrefour_ar,Caseros,1
+B,carrefour_ar,Derqui,1
+K,carrefour_ar,Catamarca,1
+B,carrefour_ar,Tortuguitas,1
+B,carrefour_ar,Loma Hermosa,1
+B,carrefour_ar,Escobar,1
+B,carrefour_ar,Temperley,2
+B,carrefour_ar,Ciudad de Buenos Aires,8
+M,carrefour_ar,Maipú,1
+X,carrefour_ar,Villa Urquiza,1
 UNKNOWN,coto_ar,unknown,122
 UNKNOWN,enterprise,Buenos Aires,3
 UNKNOWN,enterprise,Rosario,2
@@ -265,11 +258,11 @@ UNKNOWN,enterprise,Mendoza,2
 UNKNOWN,enterprise,Cordoba,1
 UNKNOWN,ernst_young,Buenos Aires,5
 UNKNOWN,ernst_young,Córdoba,1
-SANTAFE,fedex,Rosario,1
-BUENOSAIRES,fedex,Martinez,1
-BUENOSAIRES,fedex,Mar Del Plata,1
-CORDOBA,fedex,Cordoba,1
-BUENOSAIRESFD,fedex,Buenos Aires,3
+S,fedex,Rosario,1
+B,fedex,Martinez,1
+B,fedex,Mar Del Plata,1
+X,fedex,Cordoba,1
+B,fedex,Buenos Aires,3
 UNKNOWN,ford,Rafaela,2
 UNKNOWN,ford,Lobos,1
 UNKNOWN,ford,Cordoba,7
@@ -377,23 +370,22 @@ UNKNOWN,ford,Monte Caseros,1
 UNKNOWN,ford,Barrio Alto Alberdi,1
 UNKNOWN,ford,Balcarce,1
 UNKNOWN,gbfs,unknown,464
-BUENOSAIRESFD,google_offices,unknown,1
+B,google_offices,unknown,1
 UNKNOWN,hardrock,Buenos Aires,3
 UNKNOWN,hardrock,Iguazu,1
 UNKNOWN,hardrock,Ushuaia,1
 UNKNOWN,hilton,unknown,1
 01,hugo_boss,Buenos Aires,4
-CORDOBA,ich_tanke_strom,unknown,1
-ARGENTINA,jll,Buenos Aires,1
-CAPITALFEDERAL,jumbo_ar,unknown,10
-CHUBUT,jumbo_ar,unknown,1
-SANTAFE,jumbo_ar,unknown,1
-BUENOSAIRES,jumbo_ar,unknown,13
-MENDOZA,jumbo_ar,unknown,2
-TUCUMÁN,jumbo_ar,unknown,1
-NEUQUÉN,jumbo_ar,unknown,1
-CORDOBA,jumbo_ar,unknown,1
-SALTA,jumbo_ar,unknown,1
+X,ich_tanke_strom,unknown,1
+G,jll,Buenos Aires,1
+S,jumbo_ar,unknown,11
+U,jumbo_ar,unknown,1
+B,jumbo_ar,unknown,13
+M,jumbo_ar,unknown,2
+T,jumbo_ar,unknown,1
+Q,jumbo_ar,unknown,1
+X,jumbo_ar,unknown,1
+A,jumbo_ar,unknown,1
 UNKNOWN,lhw,Buenos Aires,1
 UNKNOWN,lhw,Ushuaia,1
 UNKNOWN,lhw,Mendoza,1
@@ -472,36 +464,36 @@ UNKNOWN,mcdonalds_latin_america,MENDOZA Guaymallen,1
 UNKNOWN,mcdonalds_latin_america,Bahía Blanca,1
 UNKNOWN,mcdonalds_latin_america,Neuquén,4
 UNKNOWN,mcdonalds_latin_america,Bariloche,1
-PROVINCIADEBUENOSAIRES,mercedes_benz,Pilar,1
-BUENOSAIRES,mercedes_benz,Ciudad Autonoma de Buenos Aires,2
-SANTAFE,mercedes_benz,Santa Fe,1
-TIERRADELFUEGO,mercedes_benz,Ushuaia,1
-BUENOSAIRES,mercedes_benz,Barracas,1
-BUENOSAIRES,mercedes_benz,Lisandro Olmos,1
-TUCUMÁN,mercedes_benz,Yerba Buena,1
-BUENOSAIRES,mercedes_benz,Tandil,1
-POSADAS,mercedes_benz,Misiones - Posadas,1
-TIERRADELFUEGO,mercedes_benz,Río Grande,1
-PROVINCIADEBUENOSAIRES,mercedes_benz,Moreno,1
-PROVINCIADEBUENOSAIRES,mercedes_benz,Don Torcuato,1
-BUENOSAIRES,mercedes_benz,Palermo,1
-CIUDADAUTONOMADEBUENOSAIRES,mercedes_benz,Palermo,1
-PROVINCIADEBUENOSAIRES,mercedes_benz,Bahía Blanca,1
-CÓRDOBA,mercedes_benz,Córdoba,1
-TUCUMÁN,mercedes_benz,Las Talitas,1
-SANTAFE,mercedes_benz,Rosario,1
-PROVINCIADEBUENOSAIRES,mercedes_benz,Victoria,1
-SALTA,mercedes_benz,Salta,1
-PROVINCIADEBUENOSAIRES,mercedes_benz,Mar del plata,1
-MENDOZA,mercedes_benz,"Maipu, Mendoza",1
-BUENOSAIRES,mercedes_benz,Vicente Lopez,1
-CHACO,mercedes_benz,Resistencia,1
-NEUQUÉN,mercedes_benz,Neuquén,1
-BUENOSAIRES,mercedes_benz,Carlos Casares,1
-PROVINCIADEBUENOSAIRES,mercedes_benz,Junín,1
-TIERRADELFUEGO,mercedes_benz,Rio Grande,1
-BUENOSAIRES,mercedes_benz,Tigre,1
-BUENOSAIRESFD,meta,unknown,1
+B,mercedes_benz,Pilar,1
+B,mercedes_benz,Ciudad Autonoma de Buenos Aires,2
+S,mercedes_benz,Santa Fe,1
+V,mercedes_benz,Ushuaia,1
+B,mercedes_benz,Barracas,1
+B,mercedes_benz,Lisandro Olmos,1
+T,mercedes_benz,Yerba Buena,1
+B,mercedes_benz,Tandil,1
+A,mercedes_benz,Misiones - Posadas,1
+V,mercedes_benz,Río Grande,1
+B,mercedes_benz,Moreno,1
+B,mercedes_benz,Don Torcuato,1
+B,mercedes_benz,Palermo,1
+C,mercedes_benz,Palermo,1
+B,mercedes_benz,Bahía Blanca,1
+X,mercedes_benz,Córdoba,1
+T,mercedes_benz,Las Talitas,1
+S,mercedes_benz,Rosario,1
+B,mercedes_benz,Victoria,1
+A,mercedes_benz,Salta,1
+B,mercedes_benz,Mar del plata,1
+M,mercedes_benz,"Maipu, Mendoza",1
+B,mercedes_benz,Vicente Lopez,1
+H,mercedes_benz,Resistencia,1
+Q,mercedes_benz,Neuquén,1
+B,mercedes_benz,Carlos Casares,1
+B,mercedes_benz,Junín,1
+V,mercedes_benz,Rio Grande,1
+B,mercedes_benz,Tigre,1
+B,meta,unknown,1
 UNKNOWN,moneygram,SAN JUAN,3
 UNKNOWN,moneygram,LA PLATA,4
 UNKNOWN,moneygram,JUJUY,1
@@ -755,74 +747,71 @@ UNKNOWN,national,Bariloche,2
 UNKNOWN,national,Rosario,2
 UNKNOWN,national,Tucuman,1
 UNKNOWN,national,San Miguel De Tucuman,1
-BUENOSAIRES,nike,Capital Federal,2
-BUENOSAIRES,nike,Boulogne,1
-NEUQUÉN,nissan_europe,Neuquén,1
-SANTAFE,nissan_europe,Santa Fe,1
-CABA,nissan_europe,CABA,14
-BUENOSAIRES,nissan_europe,Bahía Blanca,1
-LAPAMPA,nissan_europe,Santa Rosa,1
-TIERRADELFUEGO,nissan_europe,Ushuaia,2
-TIERRADELFUEGO,nissan_europe,Río Grande,1
-BUENOSAIRES,nissan_europe,La Plata,1
-BUENOSAIRES,nissan_europe,Mar del Plata,2
-CÓRDOBA,nissan_europe,Córdoba,2
-ENTRERÍOS,nissan_europe,Crespo,2
-ENTRERÍOS,nissan_europe,Concordia,1
-ENTRERÍOS,nissan_europe,Paraná,1
-BUENOSAIRES,nissan_europe,Lanus,2
-BUENOSAIRES,nissan_europe,Quilmes,2
-BUENOSAIRES,nissan_europe,Lobos,1
-CORRIENTES,nissan_europe,Corrientes,2
-BUENOSAIRES,nissan_europe,Tortuguitas,1
-BUENOSAIRES,nissan_europe,Campana,1
-CÓRDOBA,nissan_europe,Río Cuarto,1
-BUENOSAIRES,nissan_europe,Pergamino,1
-BUENOSAIRES,nissan_europe,Junín,1
-BUENOSAIRES,nissan_europe,Trenque Lauquen,1
-SANTAFE,nissan_europe,Rosario,3
-CHUBUT,nissan_europe,Trelew,2
-CHUBUT,nissan_europe,Comodoro Rivadavia,1
-CHUBUT,nissan_europe,Puerto Madryn,1
-BUENOSAIRES,nissan_europe,Martinez,1
-SALTA,nissan_europe,Salta,1
-JUJUY,nissan_europe,Jujuy,2
-CATAMARCA,nissan_europe,San Fernando del Valle de Catamarca,2
-MENDOZA,nissan_europe,Godoy Cruz,1
-BUENOSAIRES,nissan_europe,Ituzaingó,1
-TUCUMÁN,nissan_europe,Yerba Buena,1
-CÓRDOBA,nissan_europe,Villa Maria,1
-LAPAMPA,nissan_europe,General Pico,1
-BUENOSAIRES,nissan_europe,Olavarría,1
-MISIONES,nissan_europe,Posadas,2
-BUENOSAIRES,nissan_europe,Mercedes,1
-CHUBUT,nissan_europe,Esquel,1
-BUENOSAIRES,nissan_europe,Ciudadela,1
-MENDOZA,nissan_europe,San Rafael,1
-BUENOSAIRES,nissan_europe,San Nicolás,1
-SANTAFE,nissan_europe,Cañada de Gomez,1
-SANTAFE,nissan_europe,Rafaela,1
-BUENOSAIRES,nissan_europe,Adrogué,1
-SANLUIS,nissan_europe,San Luis,1
-SANTAFE,nissan_europe,Venado Tuerto,2
-PROVBUENOSAIRES,nissan_europe,Pergamino,1
-CORDOBA,nissan_europe,San Francisco,1
-RIONEGRO,nissan_europe,Bariloche,1
-BUENOSAIRES,nissan_europe,Blahia Blanca,1
-BUENOSAIRES,nissan_europe,Adrogue,1
-CORDOBA,nissan_europe,Córdoba,2
-CHACO,nissan_europe,Resistencia,1
-BUENOSAIRES,nissan_europe,San Nicolas,1
-SANTIAGODELESTERO,nissan_europe,Santiago del Estero,1
+B,nike,Capital Federal,2
+B,nike,Boulogne,1
+Q,nissan_europe,Neuquén,1
+S,nissan_europe,Santa Fe,1
+K,nissan_europe,CABA,14
+B,nissan_europe,Bahía Blanca,1
+L,nissan_europe,Santa Rosa,1
+V,nissan_europe,Ushuaia,2
+V,nissan_europe,Río Grande,1
+B,nissan_europe,La Plata,1
+B,nissan_europe,Mar del Plata,2
+X,nissan_europe,Córdoba,4
+E,nissan_europe,Crespo,2
+E,nissan_europe,Concordia,1
+E,nissan_europe,Paraná,1
+B,nissan_europe,Lanus,2
+B,nissan_europe,Quilmes,2
+B,nissan_europe,Lobos,1
+W,nissan_europe,Corrientes,2
+B,nissan_europe,Tortuguitas,1
+B,nissan_europe,Campana,1
+X,nissan_europe,Río Cuarto,1
+B,nissan_europe,Pergamino,2
+B,nissan_europe,Junín,1
+B,nissan_europe,Trenque Lauquen,1
+S,nissan_europe,Rosario,3
+U,nissan_europe,Trelew,2
+U,nissan_europe,Comodoro Rivadavia,1
+U,nissan_europe,Puerto Madryn,1
+B,nissan_europe,Martinez,1
+A,nissan_europe,Salta,1
+Y,nissan_europe,Jujuy,2
+K,nissan_europe,San Fernando del Valle de Catamarca,2
+M,nissan_europe,Godoy Cruz,1
+B,nissan_europe,Ituzaingó,1
+T,nissan_europe,Yerba Buena,1
+X,nissan_europe,Villa Maria,1
+L,nissan_europe,General Pico,1
+B,nissan_europe,Olavarría,1
+N,nissan_europe,Posadas,2
+B,nissan_europe,Mercedes,1
+U,nissan_europe,Esquel,1
+B,nissan_europe,Ciudadela,1
+M,nissan_europe,San Rafael,1
+B,nissan_europe,San Nicolás,1
+S,nissan_europe,Cañada de Gomez,1
+S,nissan_europe,Rafaela,1
+B,nissan_europe,Adrogué,1
+D,nissan_europe,San Luis,1
+S,nissan_europe,Venado Tuerto,2
+X,nissan_europe,San Francisco,1
+R,nissan_europe,Bariloche,1
+B,nissan_europe,Blahia Blanca,1
+B,nissan_europe,Adrogue,1
+H,nissan_europe,Resistencia,1
+B,nissan_europe,San Nicolas,1
+G,nissan_europe,Santiago del Estero,1
 UNKNOWN,pandora,Córdoba,1
 UNKNOWN,pandora,Santa Fe,1
 UNKNOWN,pandora,Cordoba,1
 UNKNOWN,pandora,Buenos Aires,7
-BUENOSAIRES,reebok,Martinez,1
-BUENOSAIRESFD,sbarro,Buenos Aires,1
+B,reebok,Martinez,1
+B,sbarro,Buenos Aires,3
 C1043AAM,sbarro,Buenos Aires,1
-BUENOSAIRES,sbarro,Buenos Aires,2
-SANTAFE,sbarro,Rosario,1
+S,sbarro,Rosario,1
 UNKNOWN,scania,Bahía Blanca-Buenos Aires,1
 UNKNOWN,scania,Banda del Río Salí-Tucuman,1
 UNKNOWN,scania,Capital Federal-Buenos Aires,1
@@ -874,9 +863,9 @@ UNKNOWN,shell,CAPITAL FEDERAL,55
 UNKNOWN,shell,BILLINGHURST,1
 UNKNOWN,shell,SAN MARTIN,2
 UNKNOWN,shell,LABOULAYE,1
-SANTAFE,shell,RUFINO,1
-SANTAFE,shell,RUFINO ,1
-CORDOBA,shell,LA CARLOTA,2
+S,shell,RUFINO,1
+S,shell,RUFINO ,1
+X,shell,LA CARLOTA,2
 UNKNOWN,shell,ADELIA MARIA,1
 UNKNOWN,shell,VICUÑA MACKENNA,1
 UNKNOWN,shell,GENERAL VILLEGAS,1
@@ -886,26 +875,26 @@ UNKNOWN,shell,CORONEL GRANADA,1
 UNKNOWN,shell,ETRURIA,1
 UNKNOWN,shell,VENADO TUERTO,2
 UNKNOWN,shell,RIO CUARTO,4
-CORDOBA,shell,RÍO CUARTO,1
-CÓRDOBA,shell,IDIAZABAL,1
-CÓRDOBA,shell,ORDOÑEZ,1
+X,shell,RÍO CUARTO,1
+X,shell,IDIAZABAL,1
+X,shell,ORDOÑEZ,1
 UNKNOWN,shell,GENERAL CABRERA,1
-CORDOBA,shell,PASCO,1
+X,shell,PASCO,1
 UNKNOWN,shell,CHAÑAR LADEADO,1
-CORDOBA,shell,Monte Buey,1
+X,shell,Monte Buey,1
 UNKNOWN,shell,LAS PERDICES,1
-CORDOBA,shell,Inriville,1
+X,shell,Inriville,1
 UNKNOWN,shell,GENERAL PICO,3
 UNKNOWN,shell,VEDIA,1
-CORDOBA,shell,BELL VILLE,1
-CORDOBA,shell,Ballesteros,1
+X,shell,BELL VILLE,1
+X,shell,Ballesteros,1
 UNKNOWN,shell,BELL VILLE,1
 UNKNOWN,shell,LINCOLN,2
 UNKNOWN,shell,VILLA MARIA,3
 UNKNOWN,shell,VILLA MERCEDES,1
 UNKNOWN,shell,Villa Mercedes,1
-CORDOBA,shell,MARCOS JUAREZ,1
-SANTAFE,shell,AREQUITO,1
+X,shell,MARCOS JUAREZ,1
+S,shell,AREQUITO,1
 UNKNOWN,shell,TRENQUE LAUQUEN,2
 UNKNOWN,shell,RIO TERCERO,1
 UNKNOWN,shell,ALMAFUERTE,1
@@ -913,33 +902,33 @@ UNKNOWN,shell,OLIVA,1
 UNKNOWN,shell,ROSARIO,23
 UNKNOWN,shell,PEREZ,1
 UNKNOWN,shell,VILLA GOBERNADOR GALVEZ,1
-SANTAFE,shell,FUNES,2
+S,shell,FUNES,2
 UNKNOWN,shell,GRANADERO BAIGORRIA,1
 UNKNOWN,shell,PUEBLO ESTHER,1
 UNKNOWN,shell,SAN LORENZO,2
 UNKNOWN,shell,PUERTO SAN MARTIN,1
 UNKNOWN,shell,ARROYO SECO,1
-SANTAFE,shell,CASILDA,1
-SANTAFE,shell,CARCARAÃ‘A,1
+S,shell,CASILDA,1
+S,shell,CARCARAÃ‘A,1
 UNKNOWN,shell,VILLA CONSTITUCION,1
 UNKNOWN,shell,SANTA TERESA,1
 UNKNOWN,shell,SAN NICOLAS,3
 UNKNOWN,shell,PEYRANO,1
 UNKNOWN,shell,VICTORIA,1
-ENTRERIOS,shell,VICTORIA,1
+E,shell,VICTORIA,1
 UNKNOWN,shell,CHABAS,1
 UNKNOWN,shell,RAMALLO,1
 UNKNOWN,shell,SAN GENARO,1
-ENTRERIOS,shell,STROBEL,1
-ENTRERIOS,shell,DIAMANTE,1
+E,shell,STROBEL,1
+E,shell,DIAMANTE,1
 UNKNOWN,shell,PERGAMINO,2
 UNKNOWN,shell,VILLA LYNCH,1
-BUENOSAIRES,shell,GENERAL SAN MARTIN,2
+B,shell,GENERAL SAN MARTIN,2
 UNKNOWN,shell,CASEROS,4
-CABA,shell,CABA,1
+K,shell,CABA,1
 UNKNOWN,shell,CIUDADELA,3
-BUENOSAIRES,shell,CIUDADELA,1
-MISIONES,shell,POSADAS,1
+B,shell,CIUDADELA,1
+N,shell,POSADAS,1
 UNKNOWN,shell,POSADAS,6
 UNKNOWN,shell,Gobernador Roca,1
 UNKNOWN,shell,JARDIN AMERICA,1
@@ -949,19 +938,19 @@ UNKNOWN,shell,RUIZ DE MONTOYA,1
 UNKNOWN,shell,CAPIOVI,1
 UNKNOWN,shell,PUERTO RICO,1
 UNKNOWN,shell,MONTECARLO,1
-CORRIENTES,shell,Santo Tome,1
+W,shell,Santo Tome,1
 UNKNOWN,shell,RAUCH,1
 UNKNOWN,shell,TANDIL,4
 UNKNOWN,shell,AYACUCHO,1
 UNKNOWN,shell,AZUL,2
 UNKNOWN,shell,LAS FLORES,2
 UNKNOWN,shell,OLAVARRIA,3
-BUENOSAIRES,shell,SAN MANUEL,1
+B,shell,SAN MANUEL,1
 UNKNOWN,shell,LAS ARMAS,1
 UNKNOWN,shell,GENERAL BELGRANO,1
-DOLORES,shell,buenos aires,1
+G,shell,buenos aires,1
 UNKNOWN,shell,DOLORES,1
-DOLORES,shell,BUENOS AIRES,1
+G,shell,BUENOS AIRES,1
 UNKNOWN,shell,BALCARCE,2
 UNKNOWN,shell,SALADILLO,2
 UNKNOWN,shell,LEZAMA,1
@@ -972,38 +961,38 @@ UNKNOWN,shell,LOBOS,3
 UNKNOWN,shell,25 DE MAYO,1
 UNKNOWN,shell,SAN CAYETANO,1
 UNKNOWN,shell,MAR DEL PLATA,16
-BUENOSAIRES,shell,MAR DEL PLATA,2
+B,shell,MAR DEL PLATA,2
 UNKNOWN,shell,BRANDSEN,2
 UNKNOWN,shell,CAÑUELAS,2
 UNKNOWN,shell,NECOCHEA,2
 UNKNOWN,shell,NAVARRO,1
 UNKNOWN,shell,MIRAMAR,2
 UNKNOWN,shell,ALEJANDRO KORN,1
-BUENOSAIRES,shell,CANNING,1
+B,shell,CANNING,1
 UNKNOWN,shell,COLON,3
 UNKNOWN,shell,ROJAS,2
-BUENOSAIRES,shell,PERGAMINO,1
+B,shell,PERGAMINO,1
 UNKNOWN,shell,JUNIN,2
 UNKNOWN,shell,SALTO,1
 UNKNOWN,shell,Salto,1
 UNKNOWN,shell,Arrecifes,1
 UNKNOWN,shell,CHACABUCO,1
-JUJUY,shell,YALA,1
-JUJUY,shell,SAN SALVADOR DE JUJUY,1
+Y,shell,YALA,1
+Y,shell,SAN SALVADOR DE JUJUY,1
 UNKNOWN,shell,SAN SALVADOR DE JUJUY,1
-JUJUY,shell,San Salvador de jujuy,1
-BUENOSAIRES,shell,BERNAL,1
+Y,shell,San Salvador de jujuy,1
+B,shell,BERNAL,1
 UNKNOWN,shell,FRAILE PINTADO,1
-JUJUY,shell,PERICO,1
+Y,shell,PERICO,1
 UNKNOWN,shell,SALTA,4
 UNKNOWN,shell,SAN PEDRO,3
 UNKNOWN,shell,CERRILLOS,1
 UNKNOWN,shell,Tafi Viejo,1
 UNKNOWN,shell,LOS NOGALES,1
-CATAMARCA,shell,BELEN,1
-TUCUMAN,shell,YERBA BUENA ,1
+K,shell,BELEN,1
+T,shell,YERBA BUENA ,1
 UNKNOWN,shell,SAN MIGUEL DE TUCUMAN,9
-TUCUMAN,shell,San Miguel de Tucuman,1
+T,shell,San Miguel de Tucuman,1
 UNKNOWN,shell,QUILMES,9
 UNKNOWN,shell,BERNAL,2
 QUILMES,shell,BUENOS AIRES,1
@@ -1022,35 +1011,35 @@ UNKNOWN,shell,GERLI,2
 UNKNOWN,shell,LOMAS DE ZAMORA,5
 UNKNOWN,shell,ADROGUE,2
 UNKNOWN,shell,RANELAGH,1
-BUENOSAIRES,shell,LANUS,1
+B,shell,LANUS,1
 UNKNOWN,shell,LANUS OESTE,2
 UNKNOWN,shell,BURZACO,3
-BUENOSAIRES,shell,LOBERIA,1
+B,shell,LOBERIA,1
 UNKNOWN,shell,Banfield,1
 UNKNOWN,shell,MORENO,2
-BUENOSAIRES,shell,MORENO,2
+B,shell,MORENO,2
 UNKNOWN,shell,PASO DEL REY,1
 UNKNOWN,shell,MERLO,3
-BUENOSAIRES,shell,GENERAL RODRIGUEZ,1
+B,shell,GENERAL RODRIGUEZ,1
 UNKNOWN,shell,FRANCISCO ALVAREZ,1
 UNKNOWN,shell,ITUZAINGO,4
 UNKNOWN,shell,SAN MIGUEL,3
 UNKNOWN,shell,BELLA VISTA,3
 UNKNOWN,shell,GRAL. RODRIGUEZ,1
-BUENOSAIRES,shell,LIBERTAD,1
+B,shell,LIBERTAD,1
 UNKNOWN,shell,JOSE C. PAZ,2
 UNKNOWN,shell,HURLINGHAM,1
 UNKNOWN,shell,CASTELAR,1
-BUENOSAIRES,shell,CASTELAR,1
-BUENOSAIRES,shell,Las Heras,1
+B,shell,CASTELAR,1
+B,shell,Las Heras,1
 UNKNOWN,shell,MORON,3
 UNKNOWN,shell,MARCOS PAZ,1
 UNKNOWN,shell,Malvinas Argentinas,2
-BUENOSAIRES,shell,LA MATANZA,1
+B,shell,LA MATANZA,1
 UNKNOWN,shell,HAEDO,2
 UNKNOWN,shell,J. L. SUAREZ,1
 UNKNOWN,shell,SAN JUSTO,8
-BUENOSAIRES,shell,Haedo,1
+B,shell,Haedo,1
 UNKNOWN,shell,LAFERRERE,1
 UNKNOWN,shell,ESCOBAR,5
 UNKNOWN,shell,DEL VISO,1
@@ -1063,12 +1052,12 @@ UNKNOWN,shell,CARRODILLA,1
 UNKNOWN,shell,LUZURIAGA,1
 UNKNOWN,shell,MAIPÚ,1
 UNKNOWN,shell,LUJAN DE CUYO,1
-MENDOZA,shell,San Martin,1
+M,shell,San Martin,1
 UNKNOWN,shell,COSTA DE ARAUJO,1
 UNKNOWN,shell,TUNUYAN,1
 UNKNOWN,shell,LA CONSULTA,1
 UNKNOWN,shell,EUGENIO BUSTOS,1
-SANJUAN,shell,POCITO,1
+J,shell,POCITO,1
 UNKNOWN,shell,CAUCETE,1
 UNKNOWN,shell,SAN JUAN,3
 UNKNOWN,shell,Rawson,1
@@ -1076,20 +1065,20 @@ UNKNOWN,shell,CHIMBAS,1
 UNKNOWN,shell,SAN VICENTE,1
 UNKNOWN,shell,PCIA ROQUE SAENZ PEÑA,1
 UNKNOWN,shell,SAENZ PEÑA,1
-CHACO,shell,SAENZ PEÑA,1
+H,shell,SAENZ PEÑA,1
 UNKNOWN,shell,PRESIDENCIA ROQUE SAENZ PEÃ‘A,1
 UNKNOWN,shell,QUITILIPI,1
 UNKNOWN,shell,LAS BREÑAS,1
 UNKNOWN,shell,PAMPA DEL INFIERNO,1
-CHACO,shell,CHARATA,2
+H,shell,CHARATA,2
 UNKNOWN,shell,VILLA ANGELA,2
-CHACO,shell,CORONEL DUGRATY,1
+H,shell,CORONEL DUGRATY,1
 UNKNOWN,shell,GANCEDO,1
-CHACO,shell,Fontana,1
+H,shell,Fontana,1
 UNKNOWN,shell,RESISTENCIA,8
 UNKNOWN,shell,BARRANQUERAS,1
 UNKNOWN,shell,CORRIENTES,7
-CORRIENTES,shell,CORRIENTES,1
+W,shell,CORRIENTES,1
 UNKNOWN,shell,CIUDAD DE CORRIENTES,1
 UNKNOWN,shell,RIACHUELO,1
 UNKNOWN,shell,FORMOSA,4
@@ -1103,36 +1092,36 @@ UNKNOWN,shell,COLONIA DORA,1
 UNKNOWN,shell,CALCHAQUI,1
 UNKNOWN,shell,MALAGUEÑO,2
 UNKNOWN,shell,CORDOBA,36
-CORDOBA,shell,CORDOBA,4
+X,shell,CORDOBA,4
 UNKNOWN,shell,SALDAN,1
 UNKNOWN,shell,VILLA CARLOS PAZ,2
 UNKNOWN,shell,VILLA ALLENDE,1
 UNKNOWN,shell,NUEVA ITALIA,1
-CORDOBA,shell,cordoba,1
-CORDOBA,shell,Berrotaran,1
+X,shell,cordoba,1
+X,shell,Berrotaran,1
 UNKNOWN,shell,ALTA GRACIA,2
 UNKNOWN,shell,NOGOYA,2
 UNKNOWN,shell,VILLA GENERAL RAMIREZ,1
-ENTRERIOS,shell,SEGUI,1
+E,shell,SEGUI,1
 UNKNOWN,shell,ROSARIO DEL TALA,1
 UNKNOWN,shell,CRESPO,1
-ENTRERIOS,shell,VILLA LIBERTADOR SAN MARTIN,1
+E,shell,VILLA LIBERTADOR SAN MARTIN,1
 UNKNOWN,shell,MARIA GRANDE,2
 UNKNOWN,shell,VILLA VALLE MARIA,1
 UNKNOWN,shell,GUALEGUAY,2
 UNKNOWN,shell,VILLAGUAY,1
 UNKNOWN,shell,PARANA,5
 UNKNOWN,shell,HASENKAMP,1
-ENTRERIOS,shell,PARANA,2
-ENTRERIOS,shell,CHAJARÁ,1
+E,shell,PARANA,2
+E,shell,CHAJARÁ,1
 UNKNOWN,shell,FEDERACION,1
-CORRIENTES,shell,MONTE CASEROS,1
+W,shell,MONTE CASEROS,1
 UNKNOWN,shell,MONTE CASEROS,1
-ENTRERIOS,shell,CONCORDIA,1
+E,shell,CONCORDIA,1
 UNKNOWN,shell,CONCORDIA,1
 UNKNOWN,shell,COLONIA ADELA,1
 UNKNOWN,shell,CURUZU CUATIA,1
-ENTRERIOS,shell,Concordia,1
+E,shell,Concordia,1
 UNKNOWN,shell,PASO DE LOS LIBRES,3
 UNKNOWN,shell,FLORENCIO VARELA,1
 UNKNOWN,shell,LA PAZ,1
@@ -1146,14 +1135,14 @@ UNKNOWN,shell,GUALEGUAYCHU,2
 UNKNOWN,shell,PUERTO IGUAZU,1
 UNKNOWN,shell,PUERTO LIBERTAD,1
 UNKNOWN,shell,WANDA,1
-MISIONES,shell,COMANDANTE ANDRESITO,1
+N,shell,COMANDANTE ANDRESITO,1
 UNKNOWN,shell,PUERTO ESPERANZA,1
 UNKNOWN,shell,PIGUE,1
 UNKNOWN,shell,PUAN,1
 UNKNOWN,shell,CORONEL SUAREZ,1
 UNKNOWN,shell,CARHUE,1
-LAPAMPA,shell,GUATRACHE,1
-BUENOSAIRES,shell,CORONEL PRINGLES,1
+L,shell,GUATRACHE,1
+B,shell,CORONEL PRINGLES,1
 UNKNOWN,shell,CORONEL PRINGLES,1
 UNKNOWN,shell,BAHIA BLANCA,4
 UNKNOWN,shell,DAIREAUX,2
@@ -1161,18 +1150,18 @@ UNKNOWN,shell,BOLIVAR,2
 UNKNOWN,shell,SANTA ROSA,1
 UNKNOWN,shell,PEHUEAJO,1
 UNKNOWN,shell,TRES ARROYOS,1
-BUENOSAIRES,shell,TRES ARROYOS,1
+B,shell,TRES ARROYOS,1
 UNKNOWN,shell,PEDRO LURO,1
-LAPAMPA,shell,WINIFREDA,1
+L,shell,WINIFREDA,1
 UNKNOWN,shell,CARLOS CASARES,1
-BUENOSAIRES,shell,CLAROMECO,1
+B,shell,CLAROMECO,1
 UNKNOWN,shell,VILLALONGA,1
-BUENOSAIRES,shell,ORENSE,1
+B,shell,ORENSE,1
 UNKNOWN,shell,9 DE JULIO,1
 UNKNOWN,shell,STROEDER,1
-BUENOSAIRES,shell,LOS TOLDOS,1
+B,shell,LOS TOLDOS,1
 UNKNOWN,shell,BRAGADO,3
-BUENOSAIRES,shell,VILLA GESELL ,1
+B,shell,VILLA GESELL ,1
 UNKNOWN,shell,VILLA GESELL,1
 UNKNOWN,shell,CARILO,1
 UNKNOWN,shell,VALERIA DEL MAR,1
@@ -1180,18 +1169,18 @@ UNKNOWN,shell,PINAMAR,1
 UNKNOWN,shell,GRAL. MADARIAGA,1
 UNKNOWN,shell,MAR DE AJO,1
 UNKNOWN,shell,GENERAL LAVALLE,1
-BUENOSAIRES,shell,SAN BERNARDO,1
+B,shell,SAN BERNARDO,1
 UNKNOWN,shell,SAN BERNARDO,1
-BUENOSAIRES,shell,MAR DEL TUYU,1
+B,shell,MAR DEL TUYU,1
 UNKNOWN,shell,SANTA TERESITA,1
 UNKNOWN,shell,VALENTIN ALSINA,1
-CAPITALFEDERAL,shell,CAPITAL FEDERAL,1
-BUENOSAIRES,shell,MUNRO,1
-SANTAFE,shell,SAN CARLOS SUD,1
-SANTAFE,shell,SAUCE VIEJO,1
+S,shell,CAPITAL FEDERAL,1
+B,shell,MUNRO,1
+S,shell,SAN CARLOS SUD,1
+S,shell,SAUCE VIEJO,1
 UNKNOWN,shell,CORONDA,1
 UNKNOWN,shell,SANTO TOME,1
-SANTAFE,shell,SANTO TOME,1
+S,shell,SANTO TOME,1
 UNKNOWN,shell,GALVEZ,1
 UNKNOWN,shell,ESPERANZA,4
 UNKNOWN,shell,SANTA FE,6
@@ -1211,7 +1200,7 @@ UNKNOWN,shell,SUNCHALES,2
 UNKNOWN,shell,HUMBERTO I,1
 UNKNOWN,shell,MONTE GRANDE,4
 UNKNOWN,shell,LUIS GUILLON,1
-BUENOSAIRES,shell,LUIS GUILLON,1
+B,shell,LUIS GUILLON,1
 UNKNOWN,shell,EZEIZA,1
 UNKNOWN,shell,9 DE ABRIL,2
 UNKNOWN,shell,LONGCHAMPS,1
@@ -1219,17 +1208,17 @@ UNKNOWN,shell,"LA UNION FERROVIARIA, EZEIZA",1
 UNKNOWN,shell,GLEW,1
 UNKNOWN,shell,TRISTAN SUAREZ,2
 UNKNOWN,shell,CIUDAD EVITA,1
-BUENOSAIRES,shell,LAFERRERE,1
+B,shell,LAFERRERE,1
 UNKNOWN,shell,LA TABLADA,1
 UNKNOWN,shell,ISIDRO CASANOVA,1
-CORDOBA,shell,ALTA GRACIA,1
+X,shell,ALTA GRACIA,1
 UNKNOWN,shell,VILLA CIUDAD DE AMERICA,1
 UNKNOWN,shell,DESPEÑADEROS,1
 UNKNOWN,shell,TANTI,1
 UNKNOWN,shell,VILLA GENERAL BELGRANO,1
 UNKNOWN,shell,PARADA ROBLES,1
 UNKNOWN,shell,LUJAN,3
-BUENOSAIRES,shell,CAMPANA,1
+B,shell,CAMPANA,1
 UNKNOWN,shell,MATHEU,1
 UNKNOWN,shell,CAMPANA,1
 UNKNOWN,shell,Escobar,1
@@ -1237,18 +1226,18 @@ UNKNOWN,shell,ZARATE,1
 UNKNOWN,shell,SAN ANTONIO DE ARECO,1
 UNKNOWN,shell,INGENIERO MASCHWITZ,1
 UNKNOWN,shell,DIQUE LUJAN,1
-BUENOSAIRES,shell,DIQUE LUJAN,1
+B,shell,DIQUE LUJAN,1
 UNKNOWN,shell,LA PLATA,12
 UNKNOWN,shell,ENSENADA,1
 UNKNOWN,shell,LISANDRO OLMOS / LA PLATA,1
-BUENOSAIRES,shell,BERAZATEGUI,2
+B,shell,BERAZATEGUI,2
 UNKNOWN,shell,Berazategui,1
-CORDOBA,shell,SINSACATE,1
+X,shell,SINSACATE,1
 UNKNOWN,shell,COLONIA CAROYA,1
 UNKNOWN,shell,RIO CEBALLOS,2
 UNKNOWN,shell,SANTA MARIA DE PUNILLA,1
 UNKNOWN,shell,EL DORADO,2
-MISIONES,shell,COLONIA VICTORIA,1
+N,shell,COLONIA VICTORIA,1
 UNKNOWN,shell,LAS VARILLAS,2
 UNKNOWN,shell,POZO DEL MOLLE,1
 UNKNOWN,shell,SACANTA,1
@@ -1258,17 +1247,17 @@ UNKNOWN,shell,ONCATIVO,1
 UNKNOWN,shell,FREYRE,1
 UNKNOWN,shell,SANTA ROSA DEL RIO 1RO.,1
 UNKNOWN,shell,RIO PRIMERO,1
-PILAR,shell,CORDOBA,1
+F,shell,CORDOBA,1
 UNKNOWN,shell,RIO SEGUNDO,1
 UNKNOWN,shell,MORTEROS,1
 UNKNOWN,shell,LA BANDA,3
-SANTIAGODELESTERO,shell,LA BANDA,1
+G,shell,LA BANDA,1
 UNKNOWN,shell,SANTIAGO DEL ESTERO,5
-SANTIAGODELESTERO,shell,SANTIAGO DEL ESTERO,1
+G,shell,SANTIAGO DEL ESTERO,1
 UNKNOWN,shell,FERNANDEZ,1
 UNKNOWN,shell,VILLA SAN MARTIN LORETO,1
 UNKNOWN,shell,TERMAS DE RIO HONDO,1
-TUCUMAN,shell,VILLA FIAD,1
+T,shell,VILLA FIAD,1
 UNKNOWN,shell,BANDA DEL RIO SALI,1
 UNKNOWN,shell,FRIAS,1
 UNKNOWN,shell,La Cocha,1
@@ -1282,8 +1271,8 @@ UNKNOWN,shell,DEAN FUNES,1
 UNKNOWN,shell,LA RIOJA,2
 UNKNOWN,shell,CLORINDA,1
 UNKNOWN,shell,NEUQUEN,4
-NEUQUEN,shell,NEUQUEN,1
-NEUQUEN,shell,PLOTTIER,1
+Q,shell,NEUQUEN,1
+Q,shell,PLOTTIER,1
 UNKNOWN,shell,CENTENARIO,1
 UNKNOWN,shell,ALLEN,1
 UNKNOWN,shell,GENERAL ROCA,1
@@ -1296,18 +1285,18 @@ UNKNOWN,shell,CARMEN DE ARECO,1
 UNKNOWN,shell,CAPITAN SARMIENTO,1
 UNKNOWN,shell,SUIPACHA,1
 UNKNOWN,shell,CHIVILCOY,2
-BUENOSAIRES,shell,BARADERO,1
+B,shell,BARADERO,1
 UNKNOWN,shell,SAN GUILLERMO,1
 UNKNOWN,shell,SUARDI,1
 UNKNOWN,shell,ARRUFO,1
 UNKNOWN,shell,CERES,1
 UNKNOWN,shell,MINA CLAVERO,1
 UNKNOWN,shell,VILLA DOLORES,1
-SANLUIS,shell,MERLO,1
-CORDOBA,shell,VILLA DEL SOTO,1
+D,shell,MERLO,1
+X,shell,VILLA DEL SOTO,1
 UNKNOWN,shell,LOMAS DEL MIRADOR,1
-BUENOSAIRES,shell,SAN JUSTO,1
-BUENOSAIRES,shell,MAGDALENA,1
+B,shell,SAN JUSTO,1
+B,shell,MAGDALENA,1
 UNKNOWN,shell,CHEPES,1
 UNKNOWN,shell,CHAMICAL,1
 UNKNOWN,shell,San Luis,1
@@ -1329,43 +1318,43 @@ UNKNOWN,sixt,Mendoza,2
 UNKNOWN,sixt,Bariloche,1
 UNKNOWN,sixt,Salta,2
 UNKNOWN,sixt,"Cevil Pozo, Pcia de Tucuman",1
-TUCUMÁN,smart,Las Talitas,1
-CÓRDOBA,smart,Córdoba,1
-BUENOSAIRES,smart,Palermo,1
-PROVINCIADEBUENOSAIRES,smart,Moreno,1
-POSADAS,smart,Misiones - Posadas,1
-BUENOSAIRES,smart,Lisandro Olmos,1
-TIERRADELFUEGO,smart,Ushuaia,1
-SANTAFE,smart,Santa Fe,1
-CÓRDOBA,smart,Villa María,1
-PROVINCIADEBUENOSAIRES,smart,Pilar,1
-BUENOSAIRES,starbucks_ar_cl,CABA,82
-BUENOSAIRES,starbucks_ar_cl,Canning,1
-BUENOSAIRES,starbucks_ar_cl,San Justo,1
-BUENOSAIRES,starbucks_ar_cl,Ramos Mejía,1
-BUENOSAIRES,starbucks_ar_cl,Avellaneda,2
-BUENOSAIRES,starbucks_ar_cl,Lomas de Zamora,2
-BUENOSAIRES,starbucks_ar_cl,Quilmes,1
-BUENOSAIRES,starbucks_ar_cl,Morón,1
-BUENOSAIRES,starbucks_ar_cl,Malvinas Argentinas,1
-BUENOSAIRES,starbucks_ar_cl,Boulogne,1
-BUENOSAIRES,starbucks_ar_cl,Martinez,4
-BUENOSAIRES,starbucks_ar_cl,San Isidro,3
-BUENOSAIRES,starbucks_ar_cl,Vicente Lopez,2
-BUENOSAIRES,starbucks_ar_cl,Olivos,1
-BUENOSAIRES,starbucks_ar_cl,Ezeiza,3
-BUENOSAIRES,starbucks_ar_cl,EZEIZA,1
-BUENOSAIRES,starbucks_ar_cl,Tortuguitas,1
-BUENOSAIRES,starbucks_ar_cl,Buenos Aires,1
-BUENOSAIRES,starbucks_ar_cl,Pilar,2
-BUENOSAIRES,starbucks_ar_cl,La Plata,2
-SANTAFE,starbucks_ar_cl,Rosario,4
-NEUQUÉN,starbucks_ar_cl,Neuquén,3
-MENDOZA,starbucks_ar_cl,Mendoza,2
-CÓRDOBA,starbucks_ar_cl,Córdoba,5
-BUENOSAIRES,starbucks_ar_cl,Tigre,2
-SOUTHAMERICA,the_north_face,BARILOCHE,1
-SOUTHAMERICA,the_north_face,SAN MARTIN DE LOS ANDES,1
+T,smart,Las Talitas,1
+X,smart,Córdoba,1
+B,smart,Palermo,1
+B,smart,Moreno,1
+A,smart,Misiones - Posadas,1
+B,smart,Lisandro Olmos,1
+V,smart,Ushuaia,1
+S,smart,Santa Fe,1
+X,smart,Villa María,1
+B,smart,Pilar,1
+B,starbucks_ar_cl,CABA,82
+B,starbucks_ar_cl,Canning,1
+B,starbucks_ar_cl,San Justo,1
+B,starbucks_ar_cl,Ramos Mejía,1
+B,starbucks_ar_cl,Avellaneda,2
+B,starbucks_ar_cl,Lomas de Zamora,2
+B,starbucks_ar_cl,Quilmes,1
+B,starbucks_ar_cl,Morón,1
+B,starbucks_ar_cl,Malvinas Argentinas,1
+B,starbucks_ar_cl,Boulogne,1
+B,starbucks_ar_cl,Martinez,4
+B,starbucks_ar_cl,San Isidro,3
+B,starbucks_ar_cl,Vicente Lopez,2
+B,starbucks_ar_cl,Olivos,1
+B,starbucks_ar_cl,Ezeiza,3
+B,starbucks_ar_cl,EZEIZA,1
+B,starbucks_ar_cl,Tortuguitas,1
+B,starbucks_ar_cl,Buenos Aires,1
+B,starbucks_ar_cl,Pilar,2
+B,starbucks_ar_cl,La Plata,2
+S,starbucks_ar_cl,Rosario,4
+Q,starbucks_ar_cl,Neuquén,3
+M,starbucks_ar_cl,Mendoza,2
+X,starbucks_ar_cl,Córdoba,5
+B,starbucks_ar_cl,Tigre,2
+K,the_north_face,BARILOCHE,1
+K,the_north_face,SAN MARTIN DE LOS ANDES,1
 UNKNOWN,timberland,Salta,1
 UNKNOWN,timberland,Buenos Aires,7
 UNKNOWN,timberland,Rosario,1
@@ -1789,1173 +1778,1173 @@ UNKNOWN,visa,RIO GRANDE,3
 UNKNOWN,visa,RIO GALLEGOS,8
 UNKNOWN,visa,USHUAIA,2
 UNKNOWN,visa,USUAHIA,1
-JUJUY,western_union,Fraile Pintado,6
-SALTA,western_union,Oran,8
-SALTA,western_union,Colonia Santa Rosa,3
-SALTA,western_union,General Enrique Mosconi,1
-SALTA,western_union,Tartagal,2
-SALTA,western_union,Aguaray,1
-SALTA,western_union,P Salvador Mazza Est Poci,2
-SALTA,western_union,Salvador Mazza,1
-SALTA,western_union,San Ramon De La Nueva Ora,1
-JUJUY,western_union,El Carmen,2
-JUJUY,western_union,Lib Gral San Martin,4
-JUJUY,western_union,Palpala,3
-JUJUY,western_union,San Salvador De Jujuy,40
-JUJUY,western_union,Alto Comedero,4
-JUJUY,western_union,Atalaya,1
-JUJUY,western_union,Ledesma,1
-JUJUY,western_union,Barrio Cuyaya,1
-JUJUY,western_union,Volcan,1
-JUJUY,western_union,Lozano,1
-JUJUY,western_union,Yala,1
-JUJUY,western_union,Humahuaca,2
-JUJUY,western_union,Uquia,1
-SALTA,western_union,San Antonio De Los Cobres,1
-JUJUY,western_union,Tilcara,2
-JUJUY,western_union,Purmamarca,1
-JUJUY,western_union,La Quiaca,7
-JUJUY,western_union,Abra Pampa,1
-JUJUY,western_union,Susques,1
-CATAMARCA,western_union,Tinogasta,4
-CATAMARCA,western_union,Fiambala,1
-CATAMARCA,western_union,Londres,1
-LARIOJA,western_union,Alpasinche,1
-LARIOJA,western_union,Salicas - San Blas,1
-LARIOJA,western_union,Salicas San Blas,1
-CATAMARCA,western_union,Belen,4
-LARIOJA,western_union,Aimogasta,4
-SANTIAGODELESTERO,western_union,Monte Quemado,6
-SANTIAGODELESTERO,western_union,Pampa De Los Guanacos,4
-SANTIAGODELESTERO,western_union,Campo Gallo,1
-CHACO,western_union,Taco Pozo,3
-SANTIAGODELESTERO,western_union,Sachayoj,2
-CORDOBA,western_union,Alicia,1
-CORDOBA,western_union,Las Varas,1
-CORDOBA,western_union,Trinchera,1
-CORDOBA,western_union,Las Varillas,5
-SANTAFE,western_union,San Jorge,5
-CORDOBA,western_union,Noetinger,1
-CORDOBA,western_union,Chilibroste,1
-CORRIENTES,western_union,Yapeyu,1
-CORRIENTES,western_union,Paso De Los Libres,9
-CORRIENTES,western_union,La Cruz,2
-CORRIENTES,western_union,Alvear,1
-SANTIAGODELESTERO,western_union,La Banda,7
-SANTIAGODELESTERO,western_union,Santiago Del Estero,24
-TUCUMAN,western_union,Burruyacu,1
-SANTIAGODELESTERO,western_union,Loreto,4
-FORMOSA,western_union,Gral Manuel Belgrano,1
-FORMOSA,western_union,General Manuel Belgrano,1
-SALTA,western_union,Salta,51
-TUCUMAN,western_union,Simoca,2
-SALTA,western_union,Embarcacion,2
-SALTA,western_union,Rosario De Lerma,2
-SALTA,western_union,Cerrillos,2
-TUCUMAN,western_union,Famailla,2
-SALTA,western_union,Caldera,1
-SALTA,western_union,Pichanal,1
-SANTIAGODELESTERO,western_union,Arenales,1
-SANTIAGODELESTERO,western_union,Fernandez,3
-MISIONES,western_union,2 De Mayo,3
-MISIONES,western_union,Puerto Rico,5
-MISIONES,western_union,Campo Viera,1
-ENTRERIOS,western_union,1 De Mayo,1
-SANTAFE,western_union,La Criolla,1
-MISIONES,western_union,Ruiz De Montoya,1
-MISIONES,western_union,Capiovi,1
-SANTAFE,western_union,Vera,3
-CORRIENTES,western_union,Esquina,12
-BUENOSAIRES,western_union,Capitan Sarmiento,4
-SANLUIS,western_union,Justo Daract,3
-BUENOSAIRES,western_union,Chacabuco,2
-MISIONES,western_union,Campo Grande,1
-MISIONES,western_union,Garuhape,1
-MISIONES,western_union,Puerto Iguazu,6
-MISIONES,western_union,Aristobulo Del Valle,5
-MISIONES,western_union,Montecarlo,4
-MISIONES,western_union,Eldorado,3
-MISIONES,western_union,El Dorado,5
-MISIONES,western_union,Wanda,2
-MISIONES,western_union,Puerto Piray,2
-MISIONES,western_union,Puerto Esperanza,2
-MISIONES,western_union,Libertad,1
-MISIONES,western_union,25 De Mayo,2
-MISIONES,western_union,Santa Rita,1
-MISIONES,western_union,Salto Encantado,1
-MISIONES,western_union,Colonia Aurora,1
-MISIONES,western_union,El Soberbio,3
-MISIONES,western_union,San Vicente,13
-MISIONES,western_union,Comandante Andresito,2
-MISIONES,western_union,San Pedro,7
-MISIONES,western_union,Bernardo De Irigoyen,4
-MISIONES,western_union,San Antonio,1
-ENTRERIOS,western_union,Villaguay,6
-ENTRERIOS,western_union,Colon,8
-ENTRERIOS,western_union,San Jose,2
-ENTRERIOS,western_union,Villa Elisa,4
-ENTRERIOS,western_union,Bovril,4
-ENTRERIOS,western_union,Villa Clara,1
-ENTRERIOS,western_union,Santa Elena,2
-CHACO,western_union,La Leonesa,2
-SANTAFE,western_union,San Javier,3
-CHACO,western_union,Colonia Benitez,1
-CHACO,western_union,Puerto Tirol,2
-CHACO,western_union,Margarita Belen,1
-MISIONES,western_union,Jardin America,4
-CORRIENTES,western_union,Corrientes,21
-CHACO,western_union,Barranqueras,1
-ENTRERIOS,western_union,San Salvador,4
-MISIONES,western_union,Colonia Alberdi,1
-SANTAFE,western_union,Alejandra,1
-CORRIENTES,western_union,Paso De La Patria,1
-MISIONES,western_union,Obera,19
-SANTAFE,western_union,Villa Ana,1
-CHACO,western_union,Resistencia,12
-CHACO,western_union,Fontana,3
-ENTRERIOS,western_union,Arroyo Baru,1
-SANTAFE,western_union,Reconquista,14
-SANTAFE,western_union,Avellaneda,3
-CORRIENTES,western_union,San Luis Del Palmar,3
-ENTRERIOS,western_union,La Paz,4
-SANTAFE,western_union,Florencia,1
-CORRIENTES,western_union,Riachuelo,2
-CORRIENTES,western_union,Itati,1
-MISIONES,western_union,San Ignacio,1
-MISIONES,western_union,Santo Pipo,1
-MISIONES,western_union,Santa Ana,1
-SANTAFE,western_union,Villa Guillermina,1
-CORRIENTES,western_union,Doctor Felix Maria Gomez,1
-CORRIENTES,western_union,Corriente,1
-MISIONES,western_union,Posadas,35
-CORRIENTES,western_union,Libertador,1
-ENTRERIOS,western_union,Puerto Yerua,1
-ENTRERIOS,western_union,Concordia,8
-MISIONES,western_union,Garupa,3
-ENTRERIOS,western_union,Federal,3
-MISIONES,western_union,Garupa Norte,2
-SANTAFE,western_union,Las Toscas,1
-MISIONES,western_union,Leandro N Alem,6
-MISIONES,western_union,Cerro Azul,3
-MISIONES,western_union,San Javier,5
-MISIONES,western_union,Candelaria,2
-CORRIENTES,western_union,Empedrado,1
-CORRIENTES,western_union,Goya,14
-CORRIENTES,western_union,Bella Vista,8
-CORRIENTES,western_union,Santa Lucia,5
-CORRIENTES,western_union,Beron De Astrada,1
-ENTRERIOS,western_union,Los Charruas,1
-CORRIENTES,western_union,Ita Ibate,1
-CORRIENTES,western_union,Saladas,5
-CORRIENTES,western_union,San Lorenzo,1
-MISIONES,western_union,Concepcion De La Sierra,1
-CORRIENTES,western_union,San Carlos,1
-MISIONES,western_union,San Jose,2
-CORRIENTES,western_union,Curuzu Cuatia,5
-CORRIENTES,western_union,Mercedes,2
-CORRIENTES,western_union,Mariano I Losas Est Solari,1
-CORRIENTES,western_union,Santo Tome,3
-CORRIENTES,western_union,Felipe Yofre,1
-CORRIENTES,western_union,Concepcion,1
-CORRIENTES,western_union,Perugorria,2
-CORRIENTES,western_union,Mocoreta,2
-CORRIENTES,western_union,Ituzaingo,3
-SANLUIS,western_union,La Toma,2
-SANLUIS,western_union,Canteras Santa Isabel,1
-SANTIAGODELESTERO,western_union,Bandera,2
-CORDOBA,western_union,Del Campillo,1
-BUENOSAIRES,western_union,Junin,18
-BUENOSAIRES,western_union,Piedritas,1
-BUENOSAIRES,western_union,Salto,3
-CORDOBA,western_union,Jovita,1
-ENTRERIOS,western_union,Basavilbaso,2
-BUENOSAIRES,western_union,Emilio Bunge,1
-ENTRERIOS,western_union,Chajari,10
-CORRIENTES,western_union,Gdor Ing Valentin Viraso,5
-CORRIENTES,western_union,Gobernador Ing Valentin Viraso,1
-CORRIENTES,western_union,Gobernador Virasoro,2
-CORRIENTES,western_union,Gdor Valentin Viraso,1
-CORRIENTES,western_union,Loreto,1
-CORRIENTES,western_union,Sauce,2
-ENTRERIOS,western_union,Federacion,4
-CORRIENTES,western_union,San Roque,2
-CORRIENTES,western_union,Mburucuya,3
-ENTRERIOS,western_union,San Jose De Feliciano,1
-MISIONES,western_union,Apostoles,6
-CORDOBA,western_union,Hipolito Bouchard,1
-ENTRERIOS,western_union,Urdinarrain,1
-CORDOBA,western_union,Mattaldi,1
-BUENOSAIRES,western_union,Lincoln,4
-ENTRERIOS,western_union,Larroque,1
-SANLUIS,western_union,Quines,1
-BUENOSAIRES,western_union,Baradero,2
-SANLUIS,western_union,Candelaria,1
-ENTRERIOS,western_union,San Jaime De La Frontera,1
-CORRIENTES,western_union,San Miguel,1
-CORRIENTES,western_union,Santa Rosa,2
-ENTRERIOS,western_union,Villa Del Rosario,2
-ENTRERIOS,western_union,Gualeguay,5
-BUENOSAIRES,western_union,Arrecifes,7
-BUENOSAIRES,western_union,Santa Lucia,2
-SANTIAGODELESTERO,western_union,Pinto - Villa General Mit,1
-SANTIAGODELESTERO,western_union,Pinto,1
-BUENOSAIRES,western_union,San Pedro,6
-CORRIENTES,western_union,Monte Caseros,4
-BUENOSAIRES,western_union,Mercedes,9
-SANTIAGODELESTERO,western_union,Sumampa,2
-SANLUIS,western_union,Naschel,2
-CORDOBA,western_union,Chajan,1
-BUENOSAIRES,western_union,Rojas,7
-CORDOBA,western_union,Suco,1
-BUENOSAIRES,western_union,Vedia,3
-CORDOBA,western_union,Vicuna Mackenna,3
-SANLUIS,western_union,Tilisarao,5
-BUENOSAIRES,western_union,Doyle,1
-BUENOSAIRES,western_union,Coronel Charlone,1
-CORDOBA,western_union,Los Cerrillos,1
-BUENOSAIRES,western_union,Leandro N Alem,2
-ENTRERIOS,western_union,Rosario Del Tala,3
-SANTIAGODELESTERO,western_union,Ojo De Agua,2
-SANTIAGODELESTERO,western_union,Villa Ojo De Agua,3
-CORDOBA,western_union,Serrano,2
-SANTAFE,western_union,Tostado,2
-BUENOSAIRES,western_union,Pergamino,15
-BUENOSAIRES,western_union,Ramallo,1
-CORDOBA,western_union,Cruz Del Eje,10
-CORDOBA,western_union,Villa Dolores,9
-SANTAFE,western_union,San Gregorio,1
-SANLUIS,western_union,Papagayos,1
-CORDOBA,western_union,Ambul,1
-BUENOSAIRES,western_union,Arribenos,1
-SANTIAGODELESTERO,western_union,Sol De Julio,3
-SANLUIS,western_union,Concaran,2
-SANTIAGODELESTERO,western_union,Malbran,1
-CORDOBA,western_union,Achiras,2
-BUENOSAIRES,western_union,Perez Millan,2
-CORDOBA,western_union,Pueblo Sarmiento,2
-CORDOBA,western_union,Salsacate,3
-ENTRERIOS,western_union,Macia,3
-CORDOBA,western_union,General Levalle,1
-CORDOBA,western_union,General Lavalle,1
-BUENOSAIRES,western_union,Ascension,1
-BUENOSAIRES,western_union,General Arenales,2
-SANLUIS,western_union,Santa Rosa De Conlara,3
-CORDOBA,western_union,Sampacho,4
-SANLUIS,western_union,Merlo,9
-SANTAFE,western_union,Rufino,3
-CORDOBA,western_union,Villa De Las Rosas,2
-SANLUIS,western_union,Carpinteria,2
-SANLUIS,western_union,Cortaderas,2
-CORDOBA,western_union,San Carlos Minas,1
-SANLUIS,western_union,Villa Del Carmen,1
-CORDOBA,western_union,La Cautiva,1
-CORDOBA,western_union,Bulnes,1
-CORDOBA,western_union,Villa De Soto,3
-CORDOBA,western_union,Quilino,1
-CORDOBA,western_union,Coronel Moldes,1
-CORDOBA,western_union,Capilla Del Monte,3
-BUENOSAIRES,western_union,Colon,9
-BUENOSAIRES,western_union,La Emilia,2
-CORDOBA,western_union,Santa Catalina,1
-CORDOBA,western_union,Holmberg,2
-BUENOSAIRES,western_union,San Nicolas De Los Arroyos,12
-CORDOBA,western_union,Adela Maria,2
-SANLUIS,western_union,Los Molles,1
-CORDOBA,western_union,La Paz,1
-CORDOBA,western_union,Laboulaye,4
-CORDOBA,western_union,Villa De Maria Del Rio Seco,1
-SANLUIS,western_union,Villa Larca,1
-ENTRERIOS,western_union,Lucas Gonzalez,2
-BUENOSAIRES,western_union,Ferre,1
-CORDOBA,western_union,Rio Cuarto,25
-SANTAFE,western_union,Villa Constitucion,10
-CORDOBA,western_union,La Cumbre,2
-CORDOBA,western_union,San Jose De La Dormida,1
-ENTRERIOS,western_union,Hasenkamp,1
-CORDOBA,western_union,Los Cocos,1
-SANTAFE,western_union,J B Molina,1
-ENTRERIOS,western_union,Nogoya,5
-SANTIAGODELESTERO,western_union,Selva,2
-CORDOBA,western_union,Dean Funes,10
-BUENOSAIRES,western_union,General Conesa,1
-CORDOBA,western_union,San Javier,1
-CORDOBA,western_union,Villa Cura Brochero,3
-SANTAFE,western_union,Teodolina,3
-CORDOBA,western_union,La Falda,6
-ENTRERIOS,western_union,Maria Grande,2
-SANTAFE,western_union,Wheelwright,1
-CORDOBA,western_union,Huanchilla,1
-SANTAFE,western_union,Helvecia,1
-SANTAFE,western_union,Marcelino Escalada,1
-SANTAFE,western_union,Ceres,3
-CORDOBA,western_union,San Basilio,3
-CORDOBA,western_union,Mina Clavero,4
-CORDOBA,western_union,Nono,1
-CORDOBA,western_union,San Marcos Sierra,1
-BUENOSAIRES,western_union,Mariano H Alfonzo,1
-SANTAFE,western_union,Gobernador Crespo,3
-CORDOBA,western_union,Candelaria,1
-CORDOBA,western_union,Villa Carlos Paz,14
-CORDOBA,western_union,Cordoba,193
-CORDOBA,western_union,Bialet Masse,3
-CORDOBA,western_union,Villa Del Totoral,3
-CORDOBA,western_union,San Antonio De Arredondo,1
-CORDOBA,western_union,Villa Santa Cruz Del Lago,3
-CORDOBA,western_union,Cosquin,5
-CORDOBA,western_union,Santa Maria De Punilla,1
-SANTAFE,western_union,Fighiera,1
-CORDOBA,western_union,Las Penas,1
-CORDOBA,western_union,Valle Hermoso,3
-CORDOBA,western_union,Tanti,1
-CORDOBA,western_union,Villa Giardino,2
-CORDOBA,western_union,La Cesira,1
-CORDOBA,western_union,Marcos Juarez,12
-CORDOBA,western_union,Sebastian El Cano,1
-CORDOBA,western_union,Yacanto Calamuchita,1
-ENTRERIOS,western_union,Hernandarias,1
-CORDOBA,western_union,Alta Gracia,16
-SANTAFE,western_union,Pueblo Esther,3
-CORDOBA,western_union,Berrotaran,3
-CORDOBA,western_union,Villa Del Dique,1
-SANTAFE,western_union,Carreras,1
-BUENOSAIRES,western_union,San Justo,27
-CORDOBA,western_union,La Calera,2
-SANTAFE,western_union,San Justo,2
-ENTRERIOS,western_union,Victoria,7
-SANTAFE,western_union,Arroyo Seco,3
-CORDOBA,western_union,Los Reartes,1
-ENTRERIOS,western_union,Parana,16
-CORDOBA,western_union,Santa Monica,1
-CORDOBA,western_union,Malagueno,4
-CORDOBA,western_union,Santa Rosa De Calamuchita,5
-CORDOBA,western_union,Las Arrias,1
-CORDOBA,western_union,Villa General Belgrano,3
-ENTRERIOS,western_union,Cerrito,1
-CORDOBA,western_union,Alejandro,2
-CORDOBA,western_union,Unquillo,1
-CORDOBA,western_union,Villa Rumipal,1
-CORDOBA,western_union,Rio Ceballos,3
-SANTAFE,western_union,General Lagos,2
-CORDOBA,western_union,Elena,1
-CORDOBA,western_union,La Cruz,1
-CORDOBA,western_union,Falda De Los Reartes,1
-SANTAFE,western_union,Chovet,1
-CORDOBA,western_union,Carnerillo,2
-SANTAFE,western_union,Rosario,63
-CORDOBA,western_union,Colonia Caroya,2
-CORDOBA,western_union,San Agustin,1
-SANTAFE,western_union,Villa Gobernador Galvez,3
-CORDOBA,western_union,Estacion General Paz,1
-SANTAFE,western_union,Galvez,2
-MENDOZA,western_union,General Alvear,1
-SANTAFE,western_union,Maggiolo,1
-ENTRERIOS,western_union,General Ramirez,1
-CORDOBA,western_union,Jesus Maria,4
-SANTAFE,western_union,Venado Tuerto,7
-CORDOBA,western_union,Villa Allende,2
-CORDOBA,western_union,Saldan,1
-SANTAFE,western_union,Alvear,1
-CORDOBA,western_union,Mendiolaza,1
-CORDOBA,western_union,La Granja,1
-CORDOBA,western_union,Reduccion,1
-SANTAFE,western_union,Santa Rosa De Calchines,2
-SANTAFE,western_union,Bombal,2
-CORDOBA,western_union,Los Condores,1
-SANTAFE,western_union,Alvarez,1
-CORDOBA,western_union,Juarez Celman,1
-SANTAFE,western_union,Bigand,1
-CORDOBA,western_union,Alcira Gigena,1
-CORDOBA,western_union,El Dorado,1
-CORDOBA,western_union,Despenaderos,2
-CORDOBA,western_union,La Carlota,2
-CORDOBA,western_union,Arias,4
-CORDOBA,western_union,Canals,2
-ENTRERIOS,western_union,Crespo,3
-CORDOBA,western_union,Alta Cordoba,1
-CORDOBA,western_union,Almafuerte,2
-CORDOBA,western_union,Alejo Ledesma,2
-CORDOBA,western_union,La Para,1
-CORDOBA,western_union,General Cabrera,5
-SANTAFE,western_union,Capitan Bermudez,1
-CORDOBA,western_union,Malvinas Argentinas,1
-SANTAFE,western_union,San Guillermo,1
-CORDOBA,western_union,Corralito,1
-SANTAFE,western_union,Granadero Baigorria,2
-SANTAFE,western_union,Firmat,3
-ENTRERIOS,western_union,Libertador General San Martin,1
-CORDOBA,western_union,Rio Tercero,13
-SANTAFE,western_union,Fray Luis Beltran,2
-SANTAFE,western_union,Funes,5
-CORDOBA,western_union,Cavanagh,1
-SANTAFE,western_union,Puerto General San Martin,1
-SANTAFE,western_union,Puerto Gral San Martin,2
-CORDOBA,western_union,Monte Cristo,1
-SANTAFE,western_union,San Lorenzo,5
-SANTAFE,western_union,Laguna Paiva,1
-SANTAFE,western_union,Santa Fe,30
-ENTRERIOS,western_union,Diamante,2
-CORDOBA,western_union,Las Perdices,1
-SANTAFE,western_union,Suardi,1
-SANTAFE,western_union,Monte Vera,1
-SANTAFE,western_union,Berabevu,1
-SANTAFE,western_union,Arteaga,2
-SANTAFE,western_union,Casilda,3
-CORDOBA,western_union,Estacion Colonia Tirolesa,1
-SANTAFE,western_union,Perez,1
-SANTAFE,western_union,San Jose Del Rincon,1
-CORDOBA,western_union,Tancacha,1
-SANTAFE,western_union,Timbues Jose Maria,2
-SANTAFE,western_union,Aldao,2
-SANTAFE,western_union,Nelson,1
-SANTAFE,western_union,Sanford,1
-CORDOBA,western_union,Ucacha,2
-CORDOBA,western_union,General Deheza,3
-CORDOBA,western_union,Obispo Trejo,1
-SANTAFE,western_union,Godeken,1
-SANTAFE,western_union,Recreo,2
-CORDOBA,western_union,Rio Segundo,3
-CORDOBA,western_union,Chazon,1
-SANTAFE,western_union,Roldan,4
-CORDOBA,western_union,James Craik,1
-SANTAFE,western_union,Los Quirquinchos,1
-ENTRERIOS,western_union,Oro Verde,1
-SANTAFE,western_union,Chabas,1
-CORDOBA,western_union,Guatimozin,2
-SANTAFE,western_union,Maciel,1
-CORDOBA,western_union,Laborde,1
-SANTAFE,western_union,Sarmiento,1
-CORDOBA,western_union,Hernando,4
-SANTAFE,western_union,Santo Tome,5
-SANTAFE,western_union,Serodino,1
-CORDOBA,western_union,La Puerta,2
-SANTAFE,western_union,Carcarana,1
-SANTAFE,western_union,Humberto Primero,3
-CORDOBA,western_union,Pascanas,2
-CORDOBA,western_union,Corral De Bustos,3
-CORDOBA,western_union,Pilar,3
-CORDOBA,western_union,Villa Ascasubi,1
-CORDOBA,western_union,Morteros,4
-SANTAFE,western_union,Esperanza,4
-CORDOBA,western_union,Villa Fontana,1
-SANTAFE,western_union,San Jose De La Esquina,1
-CORDOBA,western_union,Etruria,1
-CORDOBA,western_union,Rio Primero,1
-CORDOBA,western_union,Monte Maiz,3
-CORDOBA,western_union,Isla Verde,1
-SANTAFE,western_union,Arequito,2
-MENDOZA,western_union,Las Heras,1
-CORDOBA,western_union,Oliva,2
-CORDOBA,western_union,Brinkmann,2
-SANTAFE,western_union,San Jeronimo Norte,1
-CORDOBA,western_union,Villa Del Rosario,3
-CORDOBA,western_union,Colonia Vignaud,1
-CORDOBA,western_union,Cruz Alta,4
-SANTAFE,western_union,Totoras,1
-SANTAFE,western_union,Barrancas,1
-SANTAFE,western_union,Canada De Gomez,3
-SANTAFE,western_union,Coronda,2
-SANTAFE,western_union,Humboldt,1
-SANTAFE,western_union,Sunchales,3
-CORDOBA,western_union,La Laguna,1
-CORDOBA,western_union,Oncativo,3
-CORDOBA,western_union,General Baldissera,2
-CORDOBA,western_union,Camilo Aldao,2
-SANTAFE,western_union,Ataliva,1
-CORDOBA,western_union,Pasco,1
-SANTAFE,western_union,Villa Eloisa,3
-SANTAFE,western_union,Franck,1
-CORDOBA,western_union,Ticino,1
-CORDOBA,western_union,Santa De Rio Primero,1
-CORDOBA,western_union,Santa Rosa De Rio Primero,2
-SANTAFE,western_union,Sauce Viejo,1
-CORDOBA,western_union,Ballesteros,2
-SANTAFE,western_union,Tortugas,2
-SANTAFE,western_union,Pueblo Ramona,1
-CORDOBA,western_union,Villa Maria,11
-BUENOSAIRES,western_union,Villa Luzuriaga,11
-CORDOBA,western_union,Transito,1
-CORDOBA,western_union,Colazo,1
-CORDOBA,western_union,Bell Ville,8
-SANTAFE,western_union,Montes De Oca,1
-CORDOBA,western_union,Los Zorros,1
-CORDOBA,western_union,Freyre,2
-SANTAFE,western_union,Rafaela,16
-BUENOSAIRES,western_union,Lujan,6
-CORDOBA,western_union,Monte Buey,1
-CORDOBA,western_union,Balnearia,1
-CORDOBA,western_union,Las Junturas,1
-SANTAFE,western_union,Las Parejas,2
-CORDOBA,western_union,Villa Nueva,4
-CORDOBA,western_union,Tio Pujio,2
-CORDOBA,western_union,Sacanta,1
-CORDOBA,western_union,Colonia Marina,1
-CORDOBA,western_union,Leones,3
-CORDOBA,western_union,Villa Concepcion Del Tio,1
-CORDOBA,western_union,Justiniano Posse,1
-SANTAFE,western_union,Gessler,1
-CORDOBA,western_union,Inriville,2
-SANTAFE,western_union,Colonia Bella Italia,1
-SANTAFE,western_union,Armstrong,5
-SANTAFE,western_union,San Carlos Centro,1
-CORDOBA,western_union,Matorrales,1
-CORDOBA,western_union,Idiazabal,1
-SANTAFE,western_union,Carlos Pellegrini,1
-SANTAFE,western_union,Maria Susana,1
-CORDOBA,western_union,Cintra,1
-CORDOBA,western_union,Pozo Del Molle,2
-CORDOBA,western_union,San Francisco,11
-CORDOBA,western_union,Devoto,1
-CORDOBA,western_union,El Aranado,1
-SANTAFE,western_union,Frontera,1
-CORDOBA,western_union,Colonia San Bartolome,1
-SANTAFE,western_union,El Trebol,2
-SANTAFE,western_union,Canada Rosquin,1
-CORDOBA,western_union,La Francia,2
-CORDOBA,western_union,Colonia Silvio Pellico,1
-CORDOBA,western_union,Alto Alegre,1
-SANTAFE,western_union,San Vicente,3
-CORDOBA,western_union,Morrison,1
-SANTAFE,western_union,Las Rosas,4
-CORDOBA,western_union,Calchin,2
-CORDOBA,western_union,Arroyito,6
-SALTA,western_union,La Merced,1
-SANTIAGODELESTERO,western_union,Termas De Rio Hondo,11
-JUJUY,western_union,San Pedro,6
-TUCUMAN,western_union,San Miguel De Tucuman,97
-TUCUMAN,western_union,Yerba Buena,5
-JUJUY,western_union,Pampa Blanca,1
-FORMOSA,western_union,Pirane,3
-SALTA,western_union,Cerrillo,1
-SALTA,western_union,El Carril,2
-SALTA,western_union,Huguerillas,1
-SANTIAGODELESTERO,western_union,Brea Pozo,2
-TUCUMAN,western_union,Tafi Viejo,4
-SANTAFE,western_union,Villa Minetti,1
-JUJUY,western_union,Perico,5
-TUCUMAN,western_union,Bella Vista,4
-JUJUY,western_union,Yuto,2
-JUJUY,western_union,Monterrico,2
-JUJUY,western_union,Monte Rico,1
-JUJUY,western_union,Caimancito,1
-TUCUMAN,western_union,Los Pocitos,1
-TUCUMAN,western_union,Villa Quinteros,2
-TUCUMAN,western_union,Banda Del Rio Sali,3
-TUCUMAN,western_union,Los Nogales,1
-TUCUMAN,western_union,Las Talitas,1
-SALTA,western_union,Campo Santo,1
-SANTIAGODELESTERO,western_union,Colonia Dora,1
-TUCUMAN,western_union,Manantial,1
-SANTIAGODELESTERO,western_union,Icano,1
-CHACO,western_union,La Verde,1
-FORMOSA,western_union,Mayor Vicente E Villafane,1
-FORMOSA,western_union,M E Villafane,1
-SALTA,western_union,La Florida,1
-TUCUMAN,western_union,Lules,3
-JUJUY,western_union,Santa Clara,1
-FORMOSA,western_union,Gral Mosconi,1
-SANTIAGODELESTERO,western_union,Anatuya,5
-FORMOSA,western_union,Villa Dos Trece,1
-FORMOSA,western_union,El Colorado,2
-TUCUMAN,western_union,Los Gutierrez,1
-CHACO,western_union,General Jose De San Marti,1
-CHACO,western_union,General Jose De San Martin,4
-JUJUY,western_union,El Piquete,1
-TUCUMAN,western_union,Alderetes,4
-FORMOSA,western_union,Villa General Guemes,1
-SALTA,western_union,General Guemes,4
-TUCUMAN,western_union,El Naranjo,1
-FORMOSA,western_union,Palo Santo,3
-JUJUY,western_union,Aguas Calientes,1
-CHACO,western_union,Colonia Elisa,1
-SALTA,western_union,El Tala,1
-TUCUMAN,western_union,Trancas,2
-CHACO,western_union,Villa Angela,25
-CHACO,western_union,Santa Sylvina,3
-CHACO,western_union,Machagai,2
-FORMOSA,western_union,Ibarreta,2
-CHACO,western_union,Presidencia Roque Saenz Pena,20
-CHACO,western_union,Presidencia Roque Saenz P,9
-FORMOSA,western_union,Las Lomitas,3
-SANTIAGODELESTERO,western_union,Suncho Corral,2
-CHACO,western_union,Las Garcitas,2
-SANTIAGODELESTERO,western_union,Pozo Hondo,1
-SANTIAGODELESTERO,western_union,Clodomira,1
-FORMOSA,western_union,Comandante Fontana,1
-SALTA,western_union,Rosario De La Frontera,3
-CHACO,western_union,Presidencia Roca,2
-SALTA,western_union,El Bordo,1
-SALTA,western_union,Metan,6
-CHACO,western_union,Comandante Fernandez,1
-CHACO,western_union,Hermoso Campo,2
-FORMOSA,western_union,Ingeniero Juarez,3
-CHACO,western_union,La Tigra,2
-FORMOSA,western_union,Pozo Del Tigre,2
-CHACO,western_union,Presidencia De La Plaza,4
-SANTIAGODELESTERO,western_union,Ingeniero Forres,2
-SANTIAGODELESTERO,western_union,Forres,1
-SANTIAGODELESTERO,western_union,Beltran,1
-CHACO,western_union,San Bernardo,2
-TUCUMAN,western_union,7 De Abril,1
-SALTA,western_union,Las Lajitas,1
-SANTIAGODELESTERO,western_union,Bobedals,1
-SALTA,western_union,Apolinario Saravia,2
-CHACO,western_union,Quitilipi,5
-CHACO,western_union,Pampa Del Indio,4
-CHACO,western_union,Charata,10
-SANTIAGODELESTERO,western_union,El Balde,2
-CHACO,western_union,General Pinedo,2
-CHACO,western_union,Gral. Pinedo,1
-CHACO,western_union,Tres Isletas,10
-CHACO,western_union,Napenay,2
-JUJUY,western_union,Tres Cruces,1
-SANTIAGODELESTERO,western_union,Quimili,2
-SANTIAGODELESTERO,western_union,Nueva Esperanza,6
-SALTA,western_union,Joaquin V Gonzalez,1
-CHACO,western_union,Villa Rio Bermejito,3
-FORMOSA,western_union,Estanislao Del Campo,2
-SALTA,western_union,El Galpon Est Foguista J,1
-SALTA,western_union,El Galpon,2
-CHACO,western_union,Coronel Du Graty,3
-CHACO,western_union,Villa Berthet,3
-TUCUMAN,western_union,La Ramada,1
-SANTAFE,western_union,Santa Margarita,1
-SANTIAGODELESTERO,western_union,Garza,1
-SANTIAGODELESTERO,western_union,Los Juries,3
-CHACO,western_union,Castelli,6
-CHACO,western_union,Juan Jose Castelli,2
-CHACO,western_union,El Sauzalito,1
-CHACO,western_union,Campo Largo,1
-CHACO,western_union,Corzuela,3
-CHACO,western_union,Avia Terai,3
-SANTIAGODELESTERO,western_union,Mojon,1
-SANTIAGODELESTERO,western_union,El Mojon,1
-FORMOSA,western_union,Laguna Yema,2
-CHACO,western_union,P.roque Saenz Pena,1
-CHACO,western_union,Los Frentones,4
-CHACO,western_union,Pampa Infierno,1
-CHACO,western_union,Pampa Del Infierno,2
-SANTIAGODELESTERO,western_union,Tintina,2
-CHACO,western_union,Miraflores,2
-CHACO,western_union,Concepcion Del Bermejo,3
-CHACO,western_union,Colonia Juan Jose Castell,1
-FORMOSA,western_union,Formosa,25
-CHACO,western_union,Las Brenas,4
-SALTA,western_union,El Quebrachal,1
-CORDOBA,western_union,Las Vertientes,1
-FORMOSA,western_union,Colonia Pastoril,1
-FORMOSA,western_union,Riacho He He,4
-FORMOSA,western_union,Punta Pora,2
-FORMOSA,western_union,El Espinillo,4
-FORMOSA,western_union,Mision Tacaagle,1
-FORMOSA,western_union,Laguna Blanca,3
-FORMOSA,western_union,Buena Vista,2
-FORMOSA,western_union,Laguna Naick Neck,2
-FORMOSA,western_union,Clorinda,14
-SANJUAN,western_union,Villa San Agustin,1
-LARIOJA,western_union,Chamical,1
-CATAMARCA,western_union,Recreo,4
-SALTA,western_union,San Carlos,1
-SANJUAN,western_union,Iglesia,1
-LARIOJA,western_union,Olta,1
-SALTA,western_union,Molinos,1
-LARIOJA,western_union,El Portezuelo,1
-SALTA,western_union,Cafayate,3
-CATAMARCA,western_union,Esquiu,1
-SANTIAGODELESTERO,western_union,Frias,11
-SANJUAN,western_union,Jachal,4
-TUCUMAN,western_union,Concepcion,10
-CATAMARCA,western_union,Santa Maria,4
-TUCUMAN,western_union,La Trinidad,1
-TUCUMAN,western_union,Graneros,1
-TUCUMAN,western_union,Rio Seco,1
-TUCUMAN,western_union,Monteros,3
-TUCUMAN,western_union,Tafi Del Valle,2
-TUCUMAN,western_union,Amaiche Del Valle,1
-TUCUMAN,western_union,Amaicha Del Valle,1
-CATAMARCA,western_union,San Antonio De La Paz,1
-CATAMARCA,western_union,Icano,1
-CATAMARCA,western_union,Lavalle,1
-TUCUMAN,western_union,Juan Bautista Alberdi,5
-TUCUMAN,western_union,Villa Belgrano,1
-CATAMARCA,western_union,San Jose,1
-CATAMARCA,western_union,Los Altos,5
-CATAMARCA,western_union,Banado De Ovanta,1
-TUCUMAN,western_union,Aguilares,5
-CATAMARCA,western_union,San Fdo Del Valle De Catamarca,11
-CATAMARCA,western_union,El Tala,1
-CATAMARCA,western_union,San Fdo Del Valle De Cata,9
-CATAMARCA,western_union,Las Tejas De Valle Viejo,1
-TUCUMAN,western_union,Santa Ana,1
-TUCUMAN,western_union,La Cocha,3
-CATAMARCA,western_union,Sumalao,1
-LARIOJA,western_union,La Rioja,14
-LARIOJA,western_union,Ulapes,1
-LARIOJA,western_union,Famatina,1
-CATAMARCA,western_union,El Alamito,1
-CATAMARCA,western_union,Los Varelas,1
-LARIOJA,western_union,Nonogasta,1
-LARIOJA,western_union,Sanogasta,1
-LARIOJA,western_union,Villa Sanagasta,1
-CATAMARCA,western_union,Andalgala,1
-CATAMARCA,western_union,Saujil,1
-CATAMARCA,western_union,La Banda,1
-LARIOJA,western_union,Villa Union,2
-LARIOJA,western_union,Vichigasta,1
-CATAMARCA,western_union,El Milagro,1
-LARIOJA,western_union,Anillaco,1
-LARIOJA,western_union,Villa Castelli,1
-LARIOJA,western_union,Chilecito,11
-LARIOJA,western_union,Villa Maza,1
-NEUQUEN,western_union,Junin De Los Andes,7
-NEUQUEN,western_union,San Martin De Los Andes,5
-NEUQUEN,western_union,Alumine,2
-NEUQUEN,western_union,Piedra Del Aguila,2
-LAPAMPA,western_union,General San Martin,1
-LAPAMPA,western_union,Bernasconi,1
-LAPAMPA,western_union,Guatrache,2
-BUENOSAIRES,western_union,Darregueira,2
-LAPAMPA,western_union,Gral Manuel Campos,1
-LAPAMPA,western_union,Alpachiri,2
-BUENOSAIRES,western_union,Rivera,1
-CAPITALFEDERAL,western_union,Capital Federal,443
-BUENOSAIRES,western_union,Pigue,6
-BUENOSAIRES,western_union,General Villegas,3
-LAPAMPA,western_union,Realico,1
-RIONEGRO,western_union,San Antonio Oeste,8
-RIONEGRO,western_union,Villa Regina,8
-BUENOSAIRES,western_union,Carmen De Areco,4
-BUENOSAIRES,western_union,25 De Mayo,4
-BUENOSAIRES,western_union,General Alvear,1
-BUENOSAIRES,western_union,Alsina,1
-BUENOSAIRES,western_union,Azul,7
-RIONEGRO,western_union,Catriel,6
-CHUBUT,western_union,Paso Del Sapo,1
-CHUBUT,western_union,Esquel,8
-BUENOSAIRES,western_union,San Antonio De Areco,7
-BUENOSAIRES,western_union,Miramar,3
-LAPAMPA,western_union,Rancul,1
-BUENOSAIRES,western_union,Roberts,1
-BUENOSAIRES,western_union,San Cayetano,1
-RIONEGRO,western_union,Balneario Las Grutas,2
-RIONEGRO,western_union,General Enrique Godoy,1
-BUENOSAIRES,western_union,Tandil,14
-BUENOSAIRES,western_union,Villa Moquehua,1
-BUENOSAIRES,western_union,Suipacha,1
-BUENOSAIRES,western_union,Balcarce,11
-BUENOSAIRES,western_union,Comandante Nicanor Otamen,1
-BUENOSAIRES,western_union,Comandante Nicanor Otamendi,1
-BUENOSAIRES,western_union,Otamendi,1
-BUENOSAIRES,western_union,Saladillo,5
-BUENOSAIRES,western_union,La Pastora,1
-BUENOSAIRES,western_union,San Andres De Giles,2
-BUENOSAIRES,western_union,Norberto De La Riestra,1
-BUENOSAIRES,western_union,Chivilcoy,8
-BUENOSAIRES,western_union,Mar Del Plata,139
-BUENOSAIRES,western_union,Exaltacion De La Cruz,1
-BUENOSAIRES,western_union,Capilla Del Senor,1
-BUENOSAIRES,western_union,Batan,1
-BUENOSAIRES,western_union,Barrio Batan,1
-BUENOSAIRES,western_union,Cachari,1
-BUENOSAIRES,western_union,Zarate,4
-BUENOSAIRES,western_union,Pedernales,1
-BUENOSAIRES,western_union,Campana,8
-BUENOSAIRES,western_union,Loma Negra,1
-BUENOSAIRES,western_union,Rauch,2
-BUENOSAIRES,western_union,Open Door,1
-BUENOSAIRES,western_union,Carlos Lemee,1
-BUENOSAIRES,western_union,Los Cardales,2
-BUENOSAIRES,western_union,Villa Flandria,1
-BUENOSAIRES,western_union,Laguna Del Soldado,1
-BUENOSAIRES,western_union,Belen De Escobar,6
-BUENOSAIRES,western_union,Pilar,12
-BUENOSAIRES,western_union,Villa Rosa,2
-BUENOSAIRES,western_union,Santa Clara Del Mar,3
-BUENOSAIRES,western_union,Del Viso,8
-BUENOSAIRES,western_union,Maquinista Fco. Savio,2
-BUENOSAIRES,western_union,General Rodriguez,7
-BUENOSAIRES,western_union,Las Malvinas,1
-BUENOSAIRES,western_union,Presidente Derqui,4
-BUENOSAIRES,western_union,Pte Derqui,1
-BUENOSAIRES,western_union,Moreno,24
-BUENOSAIRES,western_union,Jose Clemente Paz,18
-BUENOSAIRES,western_union,Ingeniero Maschwitz,4
-BUENOSAIRES,western_union,Almirante Irizar,1
-BUENOSAIRES,western_union,Matheu,1
-BUENOSAIRES,western_union,Loma Verde,2
-BUENOSAIRES,western_union,Barrio Pinares,1
-BUENOSAIRES,western_union,Roque Perez,4
-BUENOSAIRES,western_union,Navarro,5
-BUENOSAIRES,western_union,Tortuguitas,4
-BUENOSAIRES,western_union,Garin,4
-BUENOSAIRES,western_union,Dique Lujan,1
-BUENOSAIRES,western_union,Ayacucho,3
-BUENOSAIRES,western_union,Francisco Alvarez,2
-BUENOSAIRES,western_union,Lobos,6
-BUENOSAIRES,western_union,Jose C. Paz,1
-BUENOSAIRES,western_union,Grand Bourg,6
-BUENOSAIRES,western_union,Las Flores,5
-BUENOSAIRES,western_union,Benavidez,5
-BUENOSAIRES,western_union,Los Polvorines,2
-BUENOSAIRES,western_union,San Miguel,20
-BUENOSAIRES,western_union,Rincon De Milberg,5
-BUENOSAIRES,western_union,Buenos Aires,2
-BUENOSAIRES,western_union,General Las Heras,3
-BUENOSAIRES,western_union,Pablo Nogues,2
-BUENOSAIRES,western_union,Jose C Paz,1
-BUENOSAIRES,western_union,El Talar,5
-BUENOSAIRES,western_union,Malvinas Argentinas,2
-BUENOSAIRES,western_union,General Pacheco,10
-BUENOSAIRES,western_union,Ingeniero Adolfo Sourdeau,1
-BUENOSAIRES,western_union,Don Torcuato,9
-BUENOSAIRES,western_union,Villa De Mayo,1
-BUENOSAIRES,western_union,Bella Vista,10
-BUENOSAIRES,western_union,Gral Pacheco,1
-BUENOSAIRES,western_union,Merlo,13
-BUENOSAIRES,western_union,Tigre,10
-BUENOSAIRES,western_union,Mariano Acosta,3
-BUENOSAIRES,western_union,Troncos Del Talar,1
-BUENOSAIRES,western_union,Paso Del Rey,3
-BUENOSAIRES,western_union,Parque San Martin,5
-BUENOSAIRES,western_union,Virreyes,7
-BUENOSAIRES,western_union,San Fernando,8
-BUENOSAIRES,western_union,Ituzaingo,11
-BUENOSAIRES,western_union,Villa Gobernador Udaondo,1
-BUENOSAIRES,western_union,Trujui,2
-BUENOSAIRES,western_union,Marcos Paz,2
-BUENOSAIRES,western_union,Hurlingham,13
-BUENOSAIRES,western_union,Boulogne,9
-BUENOSAIRES,western_union,William Morris,2
-BUENOSAIRES,western_union,Gral Las Heras,1
-BUENOSAIRES,western_union,Beccar,5
-BUENOSAIRES,western_union,San Isidro,10
-BUENOSAIRES,western_union,San Antonio De Padua,3
-BUENOSAIRES,western_union,Victoria,2
-BUENOSAIRES,western_union,Loma Hermosa,7
-BUENOSAIRES,western_union,Jose Leon Suarez,10
-BUENOSAIRES,western_union,Coronel Vidal,1
-BUENOSAIRES,western_union,Libertad,5
-BUENOSAIRES,western_union,Villa Santos Tesei,3
-BUENOSAIRES,western_union,Pablo Podesta,2
-BUENOSAIRES,western_union,Castelar,4
-BUENOSAIRES,western_union,General San Martin,10
-BUENOSAIRES,western_union,Villa Adelina,4
-BUENOSAIRES,western_union,El Libertador,5
-BUENOSAIRES,western_union,Pontevedra,3
-BUENOSAIRES,western_union,Villa Ballester,11
-BUENOSAIRES,western_union,Moron,17
-BUENOSAIRES,western_union,Martinez,13
-BUENOSAIRES,western_union,Carapachay,3
-BUENOSAIRES,western_union,Munro,10
-BUENOSAIRES,western_union,Acassuso,2
-BUENOSAIRES,western_union,El Palomar,4
-BUENOSAIRES,western_union,Olivos,8
-BUENOSAIRES,western_union,Villa Bosch,5
-BUENOSAIRES,western_union,Gral San Martin,2
-BUENOSAIRES,western_union,Caseros,13
-BUENOSAIRES,western_union,San Andres,1
-BUENOSAIRES,western_union,La Lucila,1
-BUENOSAIRES,western_union,Idaberry 4796,1
-BUENOSAIRES,western_union,Villa Lynch,3
-BUENOSAIRES,western_union,Vicente Lopez,8
-BUENOSAIRES,western_union,San Martin,5
-BUENOSAIRES,western_union,Rafael Castillo,14
-BUENOSAIRES,western_union,Florida,3
-BUENOSAIRES,western_union,Haedo,3
-BUENOSAIRES,western_union,Villa Martelli,2
-BUENOSAIRES,western_union,Florida Oeste,1
-BUENOSAIRES,western_union,Martin Coronado,2
-BUENOSAIRES,western_union,Ciudad Jardin Del Palomar,1
-BUENOSAIRES,western_union,Gonzalez Catan,26
-BUENOSAIRES,western_union,Santos Lugares,1
-BUENOSAIRES,western_union,Ramos Mejia,16
-BUENOSAIRES,western_union,Isidro Casanova,16
-BUENOSAIRES,western_union,Gregorio De Laferrere,11
-BUENOSAIRES,western_union,Gregorio De La Ferrere,12
-BUENOSAIRES,western_union,Canuelas,5
-BUENOSAIRES,western_union,Ciudadela,3
-BUENOSAIRES,western_union,Virrey Del Pino,13
-CAPITALFEDERAL,western_union,Liniers,3
-BUENOSAIRES,western_union,Lomas Del Mirador,9
-BUENOSAIRES,western_union,Liniers,1
-CAPITALFEDERAL,western_union,Villa Ortuzar,1
-BUENOSAIRES,western_union,Villa Insuperable,2
-BUENOSAIRES,western_union,Laferrere,1
-CAPITALFEDERAL,western_union,Colegiales,2
-BUENOSAIRES,western_union,General Piran,1
-BUENOSAIRES,western_union,Tablada,9
-BUENOSAIRES,western_union,La Tablada,3
-CAPITALFEDERAL,western_union,Chacarita,1
-BUENOSAIRES,western_union,San Miguel Del Monte,3
-BUENOSAIRES,western_union,Mataderos,1
-BUENOSAIRES,western_union,Berazategui,17
-CAPITALFEDERAL,western_union,Flores,5
-BUENOSAIRES,western_union,Aldo Bonzi,3
-BUENOSAIRES,western_union,Ciudad Madero,5
-CAPITALFEDERAL,western_union,Villa Crespo,1
-CAPITALFEDERAL,western_union,Palermo,4
-CAPITALFEDERAL,western_union,Villa Lugano,3
-BUENOSAIRES,western_union,Villa Celina,3
-CAPITALFEDERAL,western_union,Recoleta,2
-BUENOSAIRES,western_union,Villa Madero,1
-BUENOSAIRES,western_union,Ciudad Maderp,1
-CAPITALFEDERAL,western_union,Parque Avellaneda,1
-BUENOSAIRES,western_union,Tapiales,1
-CAPITALFEDERAL,western_union,Abasto,1
-BUENOSAIRES,western_union,Lomas De Zamora,32
-BUENOSAIRES,western_union,Maximo Paz,2
-BUENOSAIRES,western_union,La Salada,1
-CAPITALFEDERAL,western_union,Boedo,1
-CAPITALFEDERAL,western_union,Pompeya,1
-BUENOSAIRES,western_union,Ingeniero Budge,4
-CAPITALFEDERAL,western_union,Parque Patricios,1
-BUENOSAIRES,western_union,Carlos Spegazzini,1
-CAPITALFEDERAL,western_union,Retiro,1
-BUENOSAIRES,western_union,Tristan Suarez,3
-BUENOSAIRES,western_union,Ezeiza,9
-BUENOSAIRES,western_union,Recoleta,1
-CAPITALFEDERAL,western_union,Nueva Pompeya,1
-CAPITALFEDERAL,western_union,Monserrat,1
-BUENOSAIRES,western_union,Maipu,2
-BUENOSAIRES,western_union,Banfield,13
-BUENOSAIRES,western_union,Lanus,21
-BUENOSAIRES,western_union,Valentin Alsina,7
-BUENOSAIRES,western_union,9 De Abril,4
-BUENOSAIRES,western_union,Villa Albertina,1
-BUENOSAIRES,western_union,Monte Grande,19
-BUENOSAIRES,western_union,Capital Federal,1
-BUENOSAIRES,western_union,Union Ferroviaria,2
-BUENOSAIRES,western_union,Barracas,1
-CAPITALFEDERAL,western_union,Constitucion,1
-BUENOSAIRES,western_union,Canning,3
-BUENOSAIRES,western_union,El Jaguel,2
-BUENOSAIRES,western_union,Gerli,8
-BUENOSAIRES,western_union,Pineyro,2
-BUENOSAIRES,western_union,Luis Guillon,7
-TUCUMAN,western_union,Santa Lucia,1
-CAPITALFEDERAL,western_union,La Boca,1
-BUENOSAIRES,western_union,Villa Centenario,1
-BUENOSAIRES,western_union,Avellaneda,14
-BUENOSAIRES,western_union,Remedios De Escalada,2
-BUENOSAIRES,western_union,Sarandi,8
-BUENOSAIRES,western_union,Dolores,3
-BUENOSAIRES,western_union,Llavallol,5
-BUENOSAIRES,western_union,Crucesita,1
-BUENOSAIRES,western_union,Burzaco,8
-BUENOSAIRES,western_union,Bernal,4
-BUENOSAIRES,western_union,Rafael Calzada,3
-BUENOSAIRES,western_union,Bernal Oeste,1
-BUENOSAIRES,western_union,Quilmes Oeste,12
-BUENOSAIRES,western_union,Temperley,11
-BUENOSAIRES,western_union,Adrogue,8
-BUENOSAIRES,western_union,San Francisco Solano,11
-BUENOSAIRES,western_union,Bernal Este,3
-BUENOSAIRES,western_union,Longchamps,4
-BUENOSAIRES,western_union,Longhchamps,1
-BUENOSAIRES,western_union,Glew,4
-BUENOSAIRES,western_union,Claypole,4
-BUENOSAIRES,western_union,Ministro Rivadavia,1
-BUENOSAIRES,western_union,Monte Chingolo,4
-BUENOSAIRES,western_union,Villa Dominico,5
-BUENOSAIRES,western_union,Florencio Varela,14
-BUENOSAIRES,western_union,Zeballos,1
-BUENOSAIRES,western_union,Santa Rosa,1
-BUENOSAIRES,western_union,Villa Gesell,7
-BUENOSAIRES,western_union,Ezpeleta Este,1
-BUENOSAIRES,western_union,Alejandro Korn,2
-BUENOSAIRES,western_union,Wilde,4
-BUENOSAIRES,western_union,Jose Marmol,2
-BUENOSAIRES,western_union,Turdera,1
-BUENOSAIRES,western_union,Guernica,5
-BUENOSAIRES,western_union,Gobernador Costa,1
-BUENOSAIRES,western_union,Quilmes,10
-BUENOSAIRES,western_union,Ezpeleta,2
-BUENOSAIRES,western_union,Ezpeleta Oeste,2
-BUENOSAIRES,western_union,La Plata,33
-BUENOSAIRES,western_union,San Vicente,2
-BUENOSAIRES,western_union,Bosques,5
-BUENOSAIRES,western_union,General Belgrano,1
-BUENOSAIRES,western_union,Centro Agricola El Pato,1
-BUENOSAIRES,western_union,El Pato,1
-BUENOSAIRES,western_union,Domselaar,1
-BUENOSAIRES,western_union,Ingeniero Allan,1
-BUENOSAIRES,western_union,Villa Nueva,1
-BUENOSAIRES,western_union,Guillermo E Hudson,1
-BUENOSAIRES,western_union,General Madariaga,9
-BUENOSAIRES,western_union,La Perla,1
-BUENOSAIRES,western_union,Lisandro Olmo Etcheverry,1
-BUENOSAIRES,western_union,Coronel Brandsen,1
-BUENOSAIRES,western_union,Ranchos,2
-BUENOSAIRES,western_union,Valeria Del Mar,1
-BUENOSAIRES,western_union,Villa Elisa,1
-BUENOSAIRES,western_union,Carilo,1
-BUENOSAIRES,western_union,Ranelagh,1
-BUENOSAIRES,western_union,Platanos,1
-BUENOSAIRES,western_union,Pila,2
-BUENOSAIRES,western_union,Lisandro Olmos Etcheverry,2
-BUENOSAIRES,western_union,Manuel B Gonnet,2
-BUENOSAIRES,western_union,Melchor Romero,1
-BUENOSAIRES,western_union,Pinamar,6
-BUENOSAIRES,western_union,City Bell,2
-BUENOSAIRES,western_union,Abasto,1
-BUENOSAIRES,western_union,Ostende,4
-BUENOSAIRES,western_union,Berisso,2
-BUENOSAIRES,western_union,Castelli,3
-BUENOSAIRES,western_union,Bme Bavio Gral Mansilla,1
-BUENOSAIRES,western_union,Chascomus,5
-BUENOSAIRES,western_union,Mar De Ajo,7
-BUENOSAIRES,western_union,San Bernardo,1
-BUENOSAIRES,western_union,San Bernardo Del Tuyu,2
-BUENOSAIRES,western_union,Magdalena,2
-BUENOSAIRES,western_union,Santa Teresita,4
-BUENOSAIRES,western_union,Mar Del Tuyu,1
-BUENOSAIRES,western_union,Veronica,1
-BUENOSAIRES,western_union,San Clemente Del Tuyu,5
-BUENOSAIRES,western_union,Sierras Bayas,1
-BUENOSAIRES,western_union,Carmen De Patagones,2
-BUENOSAIRES,western_union,Chillar,1
-RIONEGRO,western_union,Viedma,4
-BUENOSAIRES,western_union,Carlos Casares,3
-BUENOSAIRES,western_union,Benito Juarez,2
-RIONEGRO,western_union,Chichinales,1
-BUENOSAIRES,western_union,Jose A Guisasola,1
-BUENOSAIRES,western_union,Villalonga,1
-BUENOSAIRES,western_union,Trenque Lauquen,4
-BUENOSAIRES,western_union,Indio Rico,1
-BUENOSAIRES,western_union,Pirovano,1
-LAPAMPA,western_union,Eduardo Castex,1
-RIONEGRO,western_union,Choele Choel,2
-BUENOSAIRES,western_union,Laprida,4
-BUENOSAIRES,western_union,Carlos Tejedor,1
-LAPAMPA,western_union,Intendente Alvear,2
-BUENOSAIRES,western_union,Olavarria,7
-BUENOSAIRES,western_union,Olvarria,1
-BUENOSAIRES,western_union,Bahia San Blas,1
-BUENOSAIRES,western_union,Tres Algarrobos,1
-BUENOSAIRES,western_union,Claromeco,1
-BUENOSAIRES,western_union,Bolivar,3
-BUENOSAIRES,western_union,Tres Arroyos,9
-BUENOSAIRES,western_union,Balneario Reta,1
-BUENOSAIRES,western_union,Gonzalez Chavez,1
-BUENOSAIRES,western_union,Adolfo Gonzales Chaves,1
-LAPAMPA,western_union,Ingeniero Luiggi,2
-BUENOSAIRES,western_union,Henderson,1
-RIONEGRO,western_union,Luis Beltran,1
-BUENOSAIRES,western_union,Urdampilleta,1
-RIONEGRO,western_union,Lamarque,1
-RIONEGRO,western_union,Gral Conesa,1
-RIONEGRO,western_union,General Conesa,2
-LAPAMPA,western_union,General Pico,10
-LAPAMPA,western_union,Gral Pico,1
-BUENOSAIRES,western_union,Coronel Pringles,2
-BUENOSAIRES,western_union,Pellegrini,1
-BUENOSAIRES,western_union,Juan A Pradere,2
-LAPAMPA,western_union,Colonia Baron,1
-BUENOSAIRES,western_union,30 De Agosto,1
-BUENOSAIRES,western_union,Coronel Dorrego,2
-BUENOSAIRES,western_union,Daireaux,5
-BUENOSAIRES,western_union,Monte Hermoso,1
-BUENOSAIRES,western_union,Stroeder,1
-LAPAMPA,western_union,Victoria,2
-RIONEGRO,western_union,Chimpay,1
-LAPAMPA,western_union,Speluzzi,1
-BUENOSAIRES,western_union,Pehuajo,2
-BUENOSAIRES,western_union,America,2
-BUENOSAIRES,western_union,Coronel Suarez,4
-BUENOSAIRES,western_union,Sierra De La Ventana,1
-BUENOSAIRES,western_union,Punta Alta,4
-LAPAMPA,western_union,Toay,1
-LAPAMPA,western_union,Santa Rosa,11
-BUENOSAIRES,western_union,Mayor Buratovich,1
-BUENOSAIRES,western_union,Bahia Blanca,26
-BUENOSAIRES,western_union,Ingeniero White,2
-BUENOSAIRES,western_union,Guamini,2
-BUENOSAIRES,western_union,Salliquelo,1
-BUENOSAIRES,western_union,Saliquello,1
-LAPAMPA,western_union,Barrancas Coloradas,1
-BUENOSAIRES,western_union,Huanguelen,2
-BUENOSAIRES,western_union,Hilario Ascasubi,1
-BUENOSAIRES,western_union,Pedro Luro,4
-NEUQUEN,western_union,Barrancas,1
-BUENOSAIRES,western_union,Carhue,1
-BUENOSAIRES,western_union,Tornquist,2
-LAPAMPA,western_union,General Acha,2
-BUENOSAIRES,western_union,Medanos,1
-RIONEGRO,western_union,Pichi Mahuida,1
-RIONEGRO,western_union,Rio Colorado,3
-BUENOSAIRES,western_union,Cerri,1
-RIONEGRO,western_union,General Roca,17
-CHUBUT,western_union,Cholila,1
-CHUBUT,western_union,Gastre,1
-NEUQUEN,western_union,Las Ovejas,1
-RIONEGRO,western_union,Cervantes,3
-NEUQUEN,western_union,Rincon De Los Sauces,4
-NEUQUEN,western_union,Buta Ranquil,1
-RIONEGRO,western_union,Mainque,2
-RIONEGRO,western_union,Ingeniero Huergo,2
-CHUBUT,western_union,Gualjaina,1
-NEUQUEN,western_union,Andacollo,3
-RIONEGRO,western_union,Contralmirante Cordero,1
-RIONEGRO,western_union,Cipolletti,13
-RIONEGRO,western_union,General Fernandez Oro,3
-NEUQUEN,western_union,Chos Malal,3
-RIONEGRO,western_union,Allen,2
-NEUQUEN,western_union,Neuquen,41
-RIONEGRO,western_union,Barda Del Medio,1
-RIONEGRO,western_union,Los Menucos,3
-RIONEGRO,western_union,Cinco Saltos,3
-NEUQUEN,western_union,Centenario,7
-RIONEGRO,western_union,Villa Manzano,1
-NEUQUEN,western_union,San Patricio Del Chanar,4
-RIONEGRO,western_union,Maquinchao,2
-RIONEGRO,western_union,El Bolson,4
-NEUQUEN,western_union,Plottier,6
-CHUBUT,western_union,El Maiten,1
-NEUQUEN,western_union,Anelo,2
-CHUBUT,western_union,El Hoyo,1
-CHUBUT,western_union,Lago Puelo,1
-NEUQUEN,western_union,Caviahue,1
-NEUQUEN,western_union,Senillosa,2
-NEUQUEN,western_union,El Huecu,1
-RIONEGRO,western_union,Ingeniero Jacobacci,5
-NEUQUEN,western_union,Loncopue,1
-RIONEGRO,western_union,Bariloche,15
-NEUQUEN,western_union,Cutral Co,2
-NEUQUEN,western_union,Plaza Huincul,1
-RIONEGRO,western_union,San Carlos De Bariloche,3
-NEUQUEN,western_union,Villa La Angostura,4
-NEUQUEN,western_union,Picun Leufu,1
-RIONEGRO,western_union,Dina Huapi,1
-NEUQUEN,western_union,Las Lajas,1
-NEUQUEN,western_union,Villa Traful,1
-NEUQUEN,western_union,Zapala,8
-SANTACRUZ,western_union,Los Antiguos,3
-CHUBUT,western_union,Rio Pico,1
-CHUBUT,western_union,Alto Rio Senguer,1
-CHUBUT,western_union,Gaiman,4
-CHUBUT,western_union,Trelew,11
-BUENOSAIRES,western_union,Necochea,9
-BUENOSAIRES,western_union,La Dulce,1
-BUENOSAIRES,western_union,Quequen,2
-SANTACRUZ,western_union,Gobernador Gregores,2
-SANTACRUZ,western_union,Comandante Luis Piedrabuena,2
-SANTACRUZ,western_union,Puerto Santa Cruz,3
-SANTACRUZ,western_union,Puerto San Julian,2
-SANTACRUZ,western_union,Tres Lagos,1
-SANTACRUZ,western_union,El Calafate,4
-SANTACRUZ,western_union,Rio Gallegos,19
-CHUBUT,western_union,Sarmiento,2
-SANTACRUZ,western_union,Caleta Olivia,11
-RIONEGRO,western_union,Valcheta,1
-CHUBUT,western_union,Rawson,7
-CHUBUT,western_union,Puerto Madryn,16
-CHUBUT,western_union,Comodoro Rivadavia,19
-CHUBUT,western_union,Rada Tilly,1
-TIERRADELFUEGO,western_union,Ushuaia,9
-SANTACRUZ,western_union,Pico Truncado,3
-SANTACRUZ,western_union,Las Heras,2
-SANTACRUZ,western_union,Puerto Deseado,1
-SANTACRUZ,western_union,Perito Moreno,2
-SANTACRUZ,western_union,28 De Noviembre,1
-SANTACRUZ,western_union,Rio Turbio,2
-TIERRADELFUEGO,western_union,Rio Grande,13
-TIERRADELFUEGO,western_union,Tolhuin,2
+Y,western_union,Fraile Pintado,6
+A,western_union,Oran,8
+A,western_union,Colonia Santa Rosa,3
+A,western_union,General Enrique Mosconi,1
+A,western_union,Tartagal,2
+A,western_union,Aguaray,1
+A,western_union,P Salvador Mazza Est Poci,2
+A,western_union,Salvador Mazza,1
+A,western_union,San Ramon De La Nueva Ora,1
+Y,western_union,El Carmen,2
+Y,western_union,Lib Gral San Martin,4
+Y,western_union,Palpala,3
+Y,western_union,San Salvador De Jujuy,40
+Y,western_union,Alto Comedero,4
+Y,western_union,Atalaya,1
+Y,western_union,Ledesma,1
+Y,western_union,Barrio Cuyaya,1
+Y,western_union,Volcan,1
+Y,western_union,Lozano,1
+Y,western_union,Yala,1
+Y,western_union,Humahuaca,2
+Y,western_union,Uquia,1
+A,western_union,San Antonio De Los Cobres,1
+Y,western_union,Tilcara,2
+Y,western_union,Purmamarca,1
+Y,western_union,La Quiaca,7
+Y,western_union,Abra Pampa,1
+Y,western_union,Susques,1
+K,western_union,Tinogasta,4
+K,western_union,Fiambala,1
+K,western_union,Londres,1
+F,western_union,Alpasinche,1
+F,western_union,Salicas - San Blas,1
+F,western_union,Salicas San Blas,1
+K,western_union,Belen,4
+F,western_union,Aimogasta,4
+G,western_union,Monte Quemado,6
+G,western_union,Pampa De Los Guanacos,4
+G,western_union,Campo Gallo,1
+H,western_union,Taco Pozo,3
+G,western_union,Sachayoj,2
+X,western_union,Alicia,1
+X,western_union,Las Varas,1
+X,western_union,Trinchera,1
+X,western_union,Las Varillas,5
+S,western_union,San Jorge,5
+X,western_union,Noetinger,1
+X,western_union,Chilibroste,1
+W,western_union,Yapeyu,1
+W,western_union,Paso De Los Libres,9
+W,western_union,La Cruz,2
+W,western_union,Alvear,1
+G,western_union,La Banda,7
+G,western_union,Santiago Del Estero,24
+T,western_union,Burruyacu,1
+G,western_union,Loreto,4
+P,western_union,Gral Manuel Belgrano,1
+P,western_union,General Manuel Belgrano,1
+A,western_union,Salta,51
+T,western_union,Simoca,2
+A,western_union,Embarcacion,2
+A,western_union,Rosario De Lerma,2
+A,western_union,Cerrillos,2
+T,western_union,Famailla,2
+A,western_union,Caldera,1
+A,western_union,Pichanal,1
+G,western_union,Arenales,1
+G,western_union,Fernandez,3
+N,western_union,2 De Mayo,3
+N,western_union,Puerto Rico,5
+N,western_union,Campo Viera,1
+E,western_union,1 De Mayo,1
+S,western_union,La Criolla,1
+N,western_union,Ruiz De Montoya,1
+N,western_union,Capiovi,1
+S,western_union,Vera,3
+W,western_union,Esquina,12
+B,western_union,Capitan Sarmiento,4
+D,western_union,Justo Daract,3
+B,western_union,Chacabuco,2
+N,western_union,Campo Grande,1
+N,western_union,Garuhape,1
+N,western_union,Puerto Iguazu,6
+N,western_union,Aristobulo Del Valle,5
+N,western_union,Montecarlo,4
+N,western_union,Eldorado,3
+N,western_union,El Dorado,5
+N,western_union,Wanda,2
+N,western_union,Puerto Piray,2
+N,western_union,Puerto Esperanza,2
+N,western_union,Libertad,1
+N,western_union,25 De Mayo,2
+N,western_union,Santa Rita,1
+N,western_union,Salto Encantado,1
+N,western_union,Colonia Aurora,1
+N,western_union,El Soberbio,3
+N,western_union,San Vicente,13
+N,western_union,Comandante Andresito,2
+N,western_union,San Pedro,7
+N,western_union,Bernardo De Irigoyen,4
+N,western_union,San Antonio,1
+E,western_union,Villaguay,6
+E,western_union,Colon,8
+E,western_union,San Jose,2
+E,western_union,Villa Elisa,4
+E,western_union,Bovril,4
+E,western_union,Villa Clara,1
+E,western_union,Santa Elena,2
+H,western_union,La Leonesa,2
+S,western_union,San Javier,3
+H,western_union,Colonia Benitez,1
+H,western_union,Puerto Tirol,2
+H,western_union,Margarita Belen,1
+N,western_union,Jardin America,4
+W,western_union,Corrientes,21
+H,western_union,Barranqueras,1
+E,western_union,San Salvador,4
+N,western_union,Colonia Alberdi,1
+S,western_union,Alejandra,1
+W,western_union,Paso De La Patria,1
+N,western_union,Obera,19
+S,western_union,Villa Ana,1
+H,western_union,Resistencia,12
+H,western_union,Fontana,3
+E,western_union,Arroyo Baru,1
+S,western_union,Reconquista,14
+S,western_union,Avellaneda,3
+W,western_union,San Luis Del Palmar,3
+E,western_union,La Paz,4
+S,western_union,Florencia,1
+W,western_union,Riachuelo,2
+W,western_union,Itati,1
+N,western_union,San Ignacio,1
+N,western_union,Santo Pipo,1
+N,western_union,Santa Ana,1
+S,western_union,Villa Guillermina,1
+W,western_union,Doctor Felix Maria Gomez,1
+W,western_union,Corriente,1
+N,western_union,Posadas,35
+W,western_union,Libertador,1
+E,western_union,Puerto Yerua,1
+E,western_union,Concordia,8
+N,western_union,Garupa,3
+E,western_union,Federal,3
+N,western_union,Garupa Norte,2
+S,western_union,Las Toscas,1
+N,western_union,Leandro N Alem,6
+N,western_union,Cerro Azul,3
+N,western_union,San Javier,5
+N,western_union,Candelaria,2
+W,western_union,Empedrado,1
+W,western_union,Goya,14
+W,western_union,Bella Vista,8
+W,western_union,Santa Lucia,5
+W,western_union,Beron De Astrada,1
+E,western_union,Los Charruas,1
+W,western_union,Ita Ibate,1
+W,western_union,Saladas,5
+W,western_union,San Lorenzo,1
+N,western_union,Concepcion De La Sierra,1
+W,western_union,San Carlos,1
+N,western_union,San Jose,2
+W,western_union,Curuzu Cuatia,5
+W,western_union,Mercedes,2
+W,western_union,Mariano I Losas Est Solari,1
+W,western_union,Santo Tome,3
+W,western_union,Felipe Yofre,1
+W,western_union,Concepcion,1
+W,western_union,Perugorria,2
+W,western_union,Mocoreta,2
+W,western_union,Ituzaingo,3
+D,western_union,La Toma,2
+D,western_union,Canteras Santa Isabel,1
+G,western_union,Bandera,2
+X,western_union,Del Campillo,1
+B,western_union,Junin,18
+B,western_union,Piedritas,1
+B,western_union,Salto,3
+X,western_union,Jovita,1
+E,western_union,Basavilbaso,2
+B,western_union,Emilio Bunge,1
+E,western_union,Chajari,10
+W,western_union,Gdor Ing Valentin Viraso,5
+W,western_union,Gobernador Ing Valentin Viraso,1
+W,western_union,Gobernador Virasoro,2
+W,western_union,Gdor Valentin Viraso,1
+W,western_union,Loreto,1
+W,western_union,Sauce,2
+E,western_union,Federacion,4
+W,western_union,San Roque,2
+W,western_union,Mburucuya,3
+E,western_union,San Jose De Feliciano,1
+N,western_union,Apostoles,6
+X,western_union,Hipolito Bouchard,1
+E,western_union,Urdinarrain,1
+X,western_union,Mattaldi,1
+B,western_union,Lincoln,4
+E,western_union,Larroque,1
+D,western_union,Quines,1
+B,western_union,Baradero,2
+D,western_union,Candelaria,1
+E,western_union,San Jaime De La Frontera,1
+W,western_union,San Miguel,1
+W,western_union,Santa Rosa,2
+E,western_union,Villa Del Rosario,2
+E,western_union,Gualeguay,5
+B,western_union,Arrecifes,7
+B,western_union,Santa Lucia,2
+G,western_union,Pinto - Villa General Mit,1
+G,western_union,Pinto,1
+B,western_union,San Pedro,6
+W,western_union,Monte Caseros,4
+B,western_union,Mercedes,9
+G,western_union,Sumampa,2
+D,western_union,Naschel,2
+X,western_union,Chajan,1
+B,western_union,Rojas,7
+X,western_union,Suco,1
+B,western_union,Vedia,3
+X,western_union,Vicuna Mackenna,3
+D,western_union,Tilisarao,5
+B,western_union,Doyle,1
+B,western_union,Coronel Charlone,1
+X,western_union,Los Cerrillos,1
+B,western_union,Leandro N Alem,2
+E,western_union,Rosario Del Tala,3
+G,western_union,Ojo De Agua,2
+G,western_union,Villa Ojo De Agua,3
+X,western_union,Serrano,2
+S,western_union,Tostado,2
+B,western_union,Pergamino,15
+B,western_union,Ramallo,1
+X,western_union,Cruz Del Eje,10
+X,western_union,Villa Dolores,9
+S,western_union,San Gregorio,1
+D,western_union,Papagayos,1
+X,western_union,Ambul,1
+B,western_union,Arribenos,1
+G,western_union,Sol De Julio,3
+D,western_union,Concaran,2
+G,western_union,Malbran,1
+X,western_union,Achiras,2
+B,western_union,Perez Millan,2
+X,western_union,Pueblo Sarmiento,2
+X,western_union,Salsacate,3
+E,western_union,Macia,3
+X,western_union,General Levalle,1
+X,western_union,General Lavalle,1
+B,western_union,Ascension,1
+B,western_union,General Arenales,2
+D,western_union,Santa Rosa De Conlara,3
+X,western_union,Sampacho,4
+D,western_union,Merlo,9
+S,western_union,Rufino,3
+X,western_union,Villa De Las Rosas,2
+D,western_union,Carpinteria,2
+D,western_union,Cortaderas,2
+X,western_union,San Carlos Minas,1
+D,western_union,Villa Del Carmen,1
+X,western_union,La Cautiva,1
+X,western_union,Bulnes,1
+X,western_union,Villa De Soto,3
+X,western_union,Quilino,1
+X,western_union,Coronel Moldes,1
+X,western_union,Capilla Del Monte,3
+B,western_union,Colon,9
+B,western_union,La Emilia,2
+X,western_union,Santa Catalina,1
+X,western_union,Holmberg,2
+B,western_union,San Nicolas De Los Arroyos,12
+X,western_union,Adela Maria,2
+D,western_union,Los Molles,1
+X,western_union,La Paz,1
+X,western_union,Laboulaye,4
+X,western_union,Villa De Maria Del Rio Seco,1
+D,western_union,Villa Larca,1
+E,western_union,Lucas Gonzalez,2
+B,western_union,Ferre,1
+X,western_union,Rio Cuarto,25
+S,western_union,Villa Constitucion,10
+X,western_union,La Cumbre,2
+X,western_union,San Jose De La Dormida,1
+E,western_union,Hasenkamp,1
+X,western_union,Los Cocos,1
+S,western_union,J B Molina,1
+E,western_union,Nogoya,5
+G,western_union,Selva,2
+X,western_union,Dean Funes,10
+B,western_union,General Conesa,1
+X,western_union,San Javier,1
+X,western_union,Villa Cura Brochero,3
+S,western_union,Teodolina,3
+X,western_union,La Falda,6
+E,western_union,Maria Grande,2
+S,western_union,Wheelwright,1
+X,western_union,Huanchilla,1
+S,western_union,Helvecia,1
+S,western_union,Marcelino Escalada,1
+S,western_union,Ceres,3
+X,western_union,San Basilio,3
+X,western_union,Mina Clavero,4
+X,western_union,Nono,1
+X,western_union,San Marcos Sierra,1
+B,western_union,Mariano H Alfonzo,1
+S,western_union,Gobernador Crespo,3
+X,western_union,Candelaria,1
+X,western_union,Villa Carlos Paz,14
+X,western_union,Cordoba,193
+X,western_union,Bialet Masse,3
+X,western_union,Villa Del Totoral,3
+X,western_union,San Antonio De Arredondo,1
+X,western_union,Villa Santa Cruz Del Lago,3
+X,western_union,Cosquin,5
+X,western_union,Santa Maria De Punilla,1
+S,western_union,Fighiera,1
+X,western_union,Las Penas,1
+X,western_union,Valle Hermoso,3
+X,western_union,Tanti,1
+X,western_union,Villa Giardino,2
+X,western_union,La Cesira,1
+X,western_union,Marcos Juarez,12
+X,western_union,Sebastian El Cano,1
+X,western_union,Yacanto Calamuchita,1
+E,western_union,Hernandarias,1
+X,western_union,Alta Gracia,16
+S,western_union,Pueblo Esther,3
+X,western_union,Berrotaran,3
+X,western_union,Villa Del Dique,1
+S,western_union,Carreras,1
+B,western_union,San Justo,27
+X,western_union,La Calera,2
+S,western_union,San Justo,2
+E,western_union,Victoria,7
+S,western_union,Arroyo Seco,3
+X,western_union,Los Reartes,1
+E,western_union,Parana,16
+X,western_union,Santa Monica,1
+X,western_union,Malagueno,4
+X,western_union,Santa Rosa De Calamuchita,5
+X,western_union,Las Arrias,1
+X,western_union,Villa General Belgrano,3
+E,western_union,Cerrito,1
+X,western_union,Alejandro,2
+X,western_union,Unquillo,1
+X,western_union,Villa Rumipal,1
+X,western_union,Rio Ceballos,3
+S,western_union,General Lagos,2
+X,western_union,Elena,1
+X,western_union,La Cruz,1
+X,western_union,Falda De Los Reartes,1
+S,western_union,Chovet,1
+X,western_union,Carnerillo,2
+S,western_union,Rosario,63
+X,western_union,Colonia Caroya,2
+X,western_union,San Agustin,1
+S,western_union,Villa Gobernador Galvez,3
+X,western_union,Estacion General Paz,1
+S,western_union,Galvez,2
+M,western_union,General Alvear,1
+S,western_union,Maggiolo,1
+E,western_union,General Ramirez,1
+X,western_union,Jesus Maria,4
+S,western_union,Venado Tuerto,7
+X,western_union,Villa Allende,2
+X,western_union,Saldan,1
+S,western_union,Alvear,1
+X,western_union,Mendiolaza,1
+X,western_union,La Granja,1
+X,western_union,Reduccion,1
+S,western_union,Santa Rosa De Calchines,2
+S,western_union,Bombal,2
+X,western_union,Los Condores,1
+S,western_union,Alvarez,1
+X,western_union,Juarez Celman,1
+S,western_union,Bigand,1
+X,western_union,Alcira Gigena,1
+X,western_union,El Dorado,1
+X,western_union,Despenaderos,2
+X,western_union,La Carlota,2
+X,western_union,Arias,4
+X,western_union,Canals,2
+E,western_union,Crespo,3
+X,western_union,Alta Cordoba,1
+X,western_union,Almafuerte,2
+X,western_union,Alejo Ledesma,2
+X,western_union,La Para,1
+X,western_union,General Cabrera,5
+S,western_union,Capitan Bermudez,1
+X,western_union,Malvinas Argentinas,1
+S,western_union,San Guillermo,1
+X,western_union,Corralito,1
+S,western_union,Granadero Baigorria,2
+S,western_union,Firmat,3
+E,western_union,Libertador General San Martin,1
+X,western_union,Rio Tercero,13
+S,western_union,Fray Luis Beltran,2
+S,western_union,Funes,5
+X,western_union,Cavanagh,1
+S,western_union,Puerto General San Martin,1
+S,western_union,Puerto Gral San Martin,2
+X,western_union,Monte Cristo,1
+S,western_union,San Lorenzo,5
+S,western_union,Laguna Paiva,1
+S,western_union,Santa Fe,30
+E,western_union,Diamante,2
+X,western_union,Las Perdices,1
+S,western_union,Suardi,1
+S,western_union,Monte Vera,1
+S,western_union,Berabevu,1
+S,western_union,Arteaga,2
+S,western_union,Casilda,3
+X,western_union,Estacion Colonia Tirolesa,1
+S,western_union,Perez,1
+S,western_union,San Jose Del Rincon,1
+X,western_union,Tancacha,1
+S,western_union,Timbues Jose Maria,2
+S,western_union,Aldao,2
+S,western_union,Nelson,1
+S,western_union,Sanford,1
+X,western_union,Ucacha,2
+X,western_union,General Deheza,3
+X,western_union,Obispo Trejo,1
+S,western_union,Godeken,1
+S,western_union,Recreo,2
+X,western_union,Rio Segundo,3
+X,western_union,Chazon,1
+S,western_union,Roldan,4
+X,western_union,James Craik,1
+S,western_union,Los Quirquinchos,1
+E,western_union,Oro Verde,1
+S,western_union,Chabas,1
+X,western_union,Guatimozin,2
+S,western_union,Maciel,1
+X,western_union,Laborde,1
+S,western_union,Sarmiento,1
+X,western_union,Hernando,4
+S,western_union,Santo Tome,5
+S,western_union,Serodino,1
+X,western_union,La Puerta,2
+S,western_union,Carcarana,1
+S,western_union,Humberto Primero,3
+X,western_union,Pascanas,2
+X,western_union,Corral De Bustos,3
+X,western_union,Pilar,3
+X,western_union,Villa Ascasubi,1
+X,western_union,Morteros,4
+S,western_union,Esperanza,4
+X,western_union,Villa Fontana,1
+S,western_union,San Jose De La Esquina,1
+X,western_union,Etruria,1
+X,western_union,Rio Primero,1
+X,western_union,Monte Maiz,3
+X,western_union,Isla Verde,1
+S,western_union,Arequito,2
+M,western_union,Las Heras,1
+X,western_union,Oliva,2
+X,western_union,Brinkmann,2
+S,western_union,San Jeronimo Norte,1
+X,western_union,Villa Del Rosario,3
+X,western_union,Colonia Vignaud,1
+X,western_union,Cruz Alta,4
+S,western_union,Totoras,1
+S,western_union,Barrancas,1
+S,western_union,Canada De Gomez,3
+S,western_union,Coronda,2
+S,western_union,Humboldt,1
+S,western_union,Sunchales,3
+X,western_union,La Laguna,1
+X,western_union,Oncativo,3
+X,western_union,General Baldissera,2
+X,western_union,Camilo Aldao,2
+S,western_union,Ataliva,1
+X,western_union,Pasco,1
+S,western_union,Villa Eloisa,3
+S,western_union,Franck,1
+X,western_union,Ticino,1
+X,western_union,Santa De Rio Primero,1
+X,western_union,Santa Rosa De Rio Primero,2
+S,western_union,Sauce Viejo,1
+X,western_union,Ballesteros,2
+S,western_union,Tortugas,2
+S,western_union,Pueblo Ramona,1
+X,western_union,Villa Maria,11
+B,western_union,Villa Luzuriaga,11
+X,western_union,Transito,1
+X,western_union,Colazo,1
+X,western_union,Bell Ville,8
+S,western_union,Montes De Oca,1
+X,western_union,Los Zorros,1
+X,western_union,Freyre,2
+S,western_union,Rafaela,16
+B,western_union,Lujan,6
+X,western_union,Monte Buey,1
+X,western_union,Balnearia,1
+X,western_union,Las Junturas,1
+S,western_union,Las Parejas,2
+X,western_union,Villa Nueva,4
+X,western_union,Tio Pujio,2
+X,western_union,Sacanta,1
+X,western_union,Colonia Marina,1
+X,western_union,Leones,3
+X,western_union,Villa Concepcion Del Tio,1
+X,western_union,Justiniano Posse,1
+S,western_union,Gessler,1
+X,western_union,Inriville,2
+S,western_union,Colonia Bella Italia,1
+S,western_union,Armstrong,5
+S,western_union,San Carlos Centro,1
+X,western_union,Matorrales,1
+X,western_union,Idiazabal,1
+S,western_union,Carlos Pellegrini,1
+S,western_union,Maria Susana,1
+X,western_union,Cintra,1
+X,western_union,Pozo Del Molle,2
+X,western_union,San Francisco,11
+X,western_union,Devoto,1
+X,western_union,El Aranado,1
+S,western_union,Frontera,1
+X,western_union,Colonia San Bartolome,1
+S,western_union,El Trebol,2
+S,western_union,Canada Rosquin,1
+X,western_union,La Francia,2
+X,western_union,Colonia Silvio Pellico,1
+X,western_union,Alto Alegre,1
+S,western_union,San Vicente,3
+X,western_union,Morrison,1
+S,western_union,Las Rosas,4
+X,western_union,Calchin,2
+X,western_union,Arroyito,6
+A,western_union,La Merced,1
+G,western_union,Termas De Rio Hondo,11
+Y,western_union,San Pedro,6
+T,western_union,San Miguel De Tucuman,97
+T,western_union,Yerba Buena,5
+Y,western_union,Pampa Blanca,1
+P,western_union,Pirane,3
+A,western_union,Cerrillo,1
+A,western_union,El Carril,2
+A,western_union,Huguerillas,1
+G,western_union,Brea Pozo,2
+T,western_union,Tafi Viejo,4
+S,western_union,Villa Minetti,1
+Y,western_union,Perico,5
+T,western_union,Bella Vista,4
+Y,western_union,Yuto,2
+Y,western_union,Monterrico,2
+Y,western_union,Monte Rico,1
+Y,western_union,Caimancito,1
+T,western_union,Los Pocitos,1
+T,western_union,Villa Quinteros,2
+T,western_union,Banda Del Rio Sali,3
+T,western_union,Los Nogales,1
+T,western_union,Las Talitas,1
+A,western_union,Campo Santo,1
+G,western_union,Colonia Dora,1
+T,western_union,Manantial,1
+G,western_union,Icano,1
+H,western_union,La Verde,1
+P,western_union,Mayor Vicente E Villafane,1
+P,western_union,M E Villafane,1
+A,western_union,La Florida,1
+T,western_union,Lules,3
+Y,western_union,Santa Clara,1
+P,western_union,Gral Mosconi,1
+G,western_union,Anatuya,5
+P,western_union,Villa Dos Trece,1
+P,western_union,El Colorado,2
+T,western_union,Los Gutierrez,1
+H,western_union,General Jose De San Marti,1
+H,western_union,General Jose De San Martin,4
+Y,western_union,El Piquete,1
+T,western_union,Alderetes,4
+P,western_union,Villa General Guemes,1
+A,western_union,General Guemes,4
+T,western_union,El Naranjo,1
+P,western_union,Palo Santo,3
+Y,western_union,Aguas Calientes,1
+H,western_union,Colonia Elisa,1
+A,western_union,El Tala,1
+T,western_union,Trancas,2
+H,western_union,Villa Angela,25
+H,western_union,Santa Sylvina,3
+H,western_union,Machagai,2
+P,western_union,Ibarreta,2
+H,western_union,Presidencia Roque Saenz Pena,20
+H,western_union,Presidencia Roque Saenz P,9
+P,western_union,Las Lomitas,3
+G,western_union,Suncho Corral,2
+H,western_union,Las Garcitas,2
+G,western_union,Pozo Hondo,1
+G,western_union,Clodomira,1
+P,western_union,Comandante Fontana,1
+A,western_union,Rosario De La Frontera,3
+H,western_union,Presidencia Roca,2
+A,western_union,El Bordo,1
+A,western_union,Metan,6
+H,western_union,Comandante Fernandez,1
+H,western_union,Hermoso Campo,2
+P,western_union,Ingeniero Juarez,3
+H,western_union,La Tigra,2
+P,western_union,Pozo Del Tigre,2
+H,western_union,Presidencia De La Plaza,4
+G,western_union,Ingeniero Forres,2
+G,western_union,Forres,1
+G,western_union,Beltran,1
+H,western_union,San Bernardo,2
+T,western_union,7 De Abril,1
+A,western_union,Las Lajitas,1
+G,western_union,Bobedals,1
+A,western_union,Apolinario Saravia,2
+H,western_union,Quitilipi,5
+H,western_union,Pampa Del Indio,4
+H,western_union,Charata,10
+G,western_union,El Balde,2
+H,western_union,General Pinedo,2
+H,western_union,Gral. Pinedo,1
+H,western_union,Tres Isletas,10
+H,western_union,Napenay,2
+Y,western_union,Tres Cruces,1
+G,western_union,Quimili,2
+G,western_union,Nueva Esperanza,6
+A,western_union,Joaquin V Gonzalez,1
+H,western_union,Villa Rio Bermejito,3
+P,western_union,Estanislao Del Campo,2
+A,western_union,El Galpon Est Foguista J,1
+A,western_union,El Galpon,2
+H,western_union,Coronel Du Graty,3
+H,western_union,Villa Berthet,3
+T,western_union,La Ramada,1
+S,western_union,Santa Margarita,1
+G,western_union,Garza,1
+G,western_union,Los Juries,3
+H,western_union,Castelli,6
+H,western_union,Juan Jose Castelli,2
+H,western_union,El Sauzalito,1
+H,western_union,Campo Largo,1
+H,western_union,Corzuela,3
+H,western_union,Avia Terai,3
+G,western_union,Mojon,1
+G,western_union,El Mojon,1
+P,western_union,Laguna Yema,2
+H,western_union,P.roque Saenz Pena,1
+H,western_union,Los Frentones,4
+H,western_union,Pampa Infierno,1
+H,western_union,Pampa Del Infierno,2
+G,western_union,Tintina,2
+H,western_union,Miraflores,2
+H,western_union,Concepcion Del Bermejo,3
+H,western_union,Colonia Juan Jose Castell,1
+P,western_union,Formosa,25
+H,western_union,Las Brenas,4
+A,western_union,El Quebrachal,1
+X,western_union,Las Vertientes,1
+P,western_union,Colonia Pastoril,1
+P,western_union,Riacho He He,4
+P,western_union,Punta Pora,2
+P,western_union,El Espinillo,4
+P,western_union,Mision Tacaagle,1
+P,western_union,Laguna Blanca,3
+P,western_union,Buena Vista,2
+P,western_union,Laguna Naick Neck,2
+P,western_union,Clorinda,14
+J,western_union,Villa San Agustin,1
+F,western_union,Chamical,1
+K,western_union,Recreo,4
+A,western_union,San Carlos,1
+J,western_union,Iglesia,1
+F,western_union,Olta,1
+A,western_union,Molinos,1
+F,western_union,El Portezuelo,1
+A,western_union,Cafayate,3
+K,western_union,Esquiu,1
+G,western_union,Frias,11
+J,western_union,Jachal,4
+T,western_union,Concepcion,10
+K,western_union,Santa Maria,4
+T,western_union,La Trinidad,1
+T,western_union,Graneros,1
+T,western_union,Rio Seco,1
+T,western_union,Monteros,3
+T,western_union,Tafi Del Valle,2
+T,western_union,Amaiche Del Valle,1
+T,western_union,Amaicha Del Valle,1
+K,western_union,San Antonio De La Paz,1
+K,western_union,Icano,1
+K,western_union,Lavalle,1
+T,western_union,Juan Bautista Alberdi,5
+T,western_union,Villa Belgrano,1
+K,western_union,San Jose,1
+K,western_union,Los Altos,5
+K,western_union,Banado De Ovanta,1
+T,western_union,Aguilares,5
+K,western_union,San Fdo Del Valle De Catamarca,11
+K,western_union,El Tala,1
+K,western_union,San Fdo Del Valle De Cata,9
+K,western_union,Las Tejas De Valle Viejo,1
+T,western_union,Santa Ana,1
+T,western_union,La Cocha,3
+K,western_union,Sumalao,1
+F,western_union,La Rioja,14
+F,western_union,Ulapes,1
+F,western_union,Famatina,1
+K,western_union,El Alamito,1
+K,western_union,Los Varelas,1
+F,western_union,Nonogasta,1
+F,western_union,Sanogasta,1
+F,western_union,Villa Sanagasta,1
+K,western_union,Andalgala,1
+K,western_union,Saujil,1
+K,western_union,La Banda,1
+F,western_union,Villa Union,2
+F,western_union,Vichigasta,1
+K,western_union,El Milagro,1
+F,western_union,Anillaco,1
+F,western_union,Villa Castelli,1
+F,western_union,Chilecito,11
+F,western_union,Villa Maza,1
+Q,western_union,Junin De Los Andes,7
+Q,western_union,San Martin De Los Andes,5
+Q,western_union,Alumine,2
+Q,western_union,Piedra Del Aguila,2
+L,western_union,General San Martin,1
+L,western_union,Bernasconi,1
+L,western_union,Guatrache,2
+B,western_union,Darregueira,2
+L,western_union,Gral Manuel Campos,1
+L,western_union,Alpachiri,2
+B,western_union,Rivera,1
+S,western_union,Capital Federal,443
+B,western_union,Pigue,6
+B,western_union,General Villegas,3
+L,western_union,Realico,1
+R,western_union,San Antonio Oeste,8
+R,western_union,Villa Regina,8
+B,western_union,Carmen De Areco,4
+B,western_union,25 De Mayo,4
+B,western_union,General Alvear,1
+B,western_union,Alsina,1
+B,western_union,Azul,7
+R,western_union,Catriel,6
+U,western_union,Paso Del Sapo,1
+U,western_union,Esquel,8
+B,western_union,San Antonio De Areco,7
+B,western_union,Miramar,3
+L,western_union,Rancul,1
+B,western_union,Roberts,1
+B,western_union,San Cayetano,1
+R,western_union,Balneario Las Grutas,2
+R,western_union,General Enrique Godoy,1
+B,western_union,Tandil,14
+B,western_union,Villa Moquehua,1
+B,western_union,Suipacha,1
+B,western_union,Balcarce,11
+B,western_union,Comandante Nicanor Otamen,1
+B,western_union,Comandante Nicanor Otamendi,1
+B,western_union,Otamendi,1
+B,western_union,Saladillo,5
+B,western_union,La Pastora,1
+B,western_union,San Andres De Giles,2
+B,western_union,Norberto De La Riestra,1
+B,western_union,Chivilcoy,8
+B,western_union,Mar Del Plata,139
+B,western_union,Exaltacion De La Cruz,1
+B,western_union,Capilla Del Senor,1
+B,western_union,Batan,1
+B,western_union,Barrio Batan,1
+B,western_union,Cachari,1
+B,western_union,Zarate,4
+B,western_union,Pedernales,1
+B,western_union,Campana,8
+B,western_union,Loma Negra,1
+B,western_union,Rauch,2
+B,western_union,Open Door,1
+B,western_union,Carlos Lemee,1
+B,western_union,Los Cardales,2
+B,western_union,Villa Flandria,1
+B,western_union,Laguna Del Soldado,1
+B,western_union,Belen De Escobar,6
+B,western_union,Pilar,12
+B,western_union,Villa Rosa,2
+B,western_union,Santa Clara Del Mar,3
+B,western_union,Del Viso,8
+B,western_union,Maquinista Fco. Savio,2
+B,western_union,General Rodriguez,7
+B,western_union,Las Malvinas,1
+B,western_union,Presidente Derqui,4
+B,western_union,Pte Derqui,1
+B,western_union,Moreno,24
+B,western_union,Jose Clemente Paz,18
+B,western_union,Ingeniero Maschwitz,4
+B,western_union,Almirante Irizar,1
+B,western_union,Matheu,1
+B,western_union,Loma Verde,2
+B,western_union,Barrio Pinares,1
+B,western_union,Roque Perez,4
+B,western_union,Navarro,5
+B,western_union,Tortuguitas,4
+B,western_union,Garin,4
+B,western_union,Dique Lujan,1
+B,western_union,Ayacucho,3
+B,western_union,Francisco Alvarez,2
+B,western_union,Lobos,6
+B,western_union,Jose C. Paz,1
+B,western_union,Grand Bourg,6
+B,western_union,Las Flores,5
+B,western_union,Benavidez,5
+B,western_union,Los Polvorines,2
+B,western_union,San Miguel,20
+B,western_union,Rincon De Milberg,5
+B,western_union,Buenos Aires,2
+B,western_union,General Las Heras,3
+B,western_union,Pablo Nogues,2
+B,western_union,Jose C Paz,1
+B,western_union,El Talar,5
+B,western_union,Malvinas Argentinas,2
+B,western_union,General Pacheco,10
+B,western_union,Ingeniero Adolfo Sourdeau,1
+B,western_union,Don Torcuato,9
+B,western_union,Villa De Mayo,1
+B,western_union,Bella Vista,10
+B,western_union,Gral Pacheco,1
+B,western_union,Merlo,13
+B,western_union,Tigre,10
+B,western_union,Mariano Acosta,3
+B,western_union,Troncos Del Talar,1
+B,western_union,Paso Del Rey,3
+B,western_union,Parque San Martin,5
+B,western_union,Virreyes,7
+B,western_union,San Fernando,8
+B,western_union,Ituzaingo,11
+B,western_union,Villa Gobernador Udaondo,1
+B,western_union,Trujui,2
+B,western_union,Marcos Paz,2
+B,western_union,Hurlingham,13
+B,western_union,Boulogne,9
+B,western_union,William Morris,2
+B,western_union,Gral Las Heras,1
+B,western_union,Beccar,5
+B,western_union,San Isidro,10
+B,western_union,San Antonio De Padua,3
+B,western_union,Victoria,2
+B,western_union,Loma Hermosa,7
+B,western_union,Jose Leon Suarez,10
+B,western_union,Coronel Vidal,1
+B,western_union,Libertad,5
+B,western_union,Villa Santos Tesei,3
+B,western_union,Pablo Podesta,2
+B,western_union,Castelar,4
+B,western_union,General San Martin,10
+B,western_union,Villa Adelina,4
+B,western_union,El Libertador,5
+B,western_union,Pontevedra,3
+B,western_union,Villa Ballester,11
+B,western_union,Moron,17
+B,western_union,Martinez,13
+B,western_union,Carapachay,3
+B,western_union,Munro,10
+B,western_union,Acassuso,2
+B,western_union,El Palomar,4
+B,western_union,Olivos,8
+B,western_union,Villa Bosch,5
+B,western_union,Gral San Martin,2
+B,western_union,Caseros,13
+B,western_union,San Andres,1
+B,western_union,La Lucila,1
+B,western_union,Idaberry 4796,1
+B,western_union,Villa Lynch,3
+B,western_union,Vicente Lopez,8
+B,western_union,San Martin,5
+B,western_union,Rafael Castillo,14
+B,western_union,Florida,3
+B,western_union,Haedo,3
+B,western_union,Villa Martelli,2
+B,western_union,Florida Oeste,1
+B,western_union,Martin Coronado,2
+B,western_union,Ciudad Jardin Del Palomar,1
+B,western_union,Gonzalez Catan,26
+B,western_union,Santos Lugares,1
+B,western_union,Ramos Mejia,16
+B,western_union,Isidro Casanova,16
+B,western_union,Gregorio De Laferrere,11
+B,western_union,Gregorio De La Ferrere,12
+B,western_union,Canuelas,5
+B,western_union,Ciudadela,3
+B,western_union,Virrey Del Pino,13
+S,western_union,Liniers,3
+B,western_union,Lomas Del Mirador,9
+B,western_union,Liniers,1
+S,western_union,Villa Ortuzar,1
+B,western_union,Villa Insuperable,2
+B,western_union,Laferrere,1
+S,western_union,Colegiales,2
+B,western_union,General Piran,1
+B,western_union,Tablada,9
+B,western_union,La Tablada,3
+S,western_union,Chacarita,1
+B,western_union,San Miguel Del Monte,3
+B,western_union,Mataderos,1
+B,western_union,Berazategui,17
+S,western_union,Flores,5
+B,western_union,Aldo Bonzi,3
+B,western_union,Ciudad Madero,5
+S,western_union,Villa Crespo,1
+S,western_union,Palermo,4
+S,western_union,Villa Lugano,3
+B,western_union,Villa Celina,3
+S,western_union,Recoleta,2
+B,western_union,Villa Madero,1
+B,western_union,Ciudad Maderp,1
+S,western_union,Parque Avellaneda,1
+B,western_union,Tapiales,1
+S,western_union,Abasto,1
+B,western_union,Lomas De Zamora,32
+B,western_union,Maximo Paz,2
+B,western_union,La Salada,1
+S,western_union,Boedo,1
+S,western_union,Pompeya,1
+B,western_union,Ingeniero Budge,4
+S,western_union,Parque Patricios,1
+B,western_union,Carlos Spegazzini,1
+S,western_union,Retiro,1
+B,western_union,Tristan Suarez,3
+B,western_union,Ezeiza,9
+B,western_union,Recoleta,1
+S,western_union,Nueva Pompeya,1
+S,western_union,Monserrat,1
+B,western_union,Maipu,2
+B,western_union,Banfield,13
+B,western_union,Lanus,21
+B,western_union,Valentin Alsina,7
+B,western_union,9 De Abril,4
+B,western_union,Villa Albertina,1
+B,western_union,Monte Grande,19
+B,western_union,Capital Federal,1
+B,western_union,Union Ferroviaria,2
+B,western_union,Barracas,1
+S,western_union,Constitucion,1
+B,western_union,Canning,3
+B,western_union,El Jaguel,2
+B,western_union,Gerli,8
+B,western_union,Pineyro,2
+B,western_union,Luis Guillon,7
+T,western_union,Santa Lucia,1
+S,western_union,La Boca,1
+B,western_union,Villa Centenario,1
+B,western_union,Avellaneda,14
+B,western_union,Remedios De Escalada,2
+B,western_union,Sarandi,8
+B,western_union,Dolores,3
+B,western_union,Llavallol,5
+B,western_union,Crucesita,1
+B,western_union,Burzaco,8
+B,western_union,Bernal,4
+B,western_union,Rafael Calzada,3
+B,western_union,Bernal Oeste,1
+B,western_union,Quilmes Oeste,12
+B,western_union,Temperley,11
+B,western_union,Adrogue,8
+B,western_union,San Francisco Solano,11
+B,western_union,Bernal Este,3
+B,western_union,Longchamps,4
+B,western_union,Longhchamps,1
+B,western_union,Glew,4
+B,western_union,Claypole,4
+B,western_union,Ministro Rivadavia,1
+B,western_union,Monte Chingolo,4
+B,western_union,Villa Dominico,5
+B,western_union,Florencio Varela,14
+B,western_union,Zeballos,1
+B,western_union,Santa Rosa,1
+B,western_union,Villa Gesell,7
+B,western_union,Ezpeleta Este,1
+B,western_union,Alejandro Korn,2
+B,western_union,Wilde,4
+B,western_union,Jose Marmol,2
+B,western_union,Turdera,1
+B,western_union,Guernica,5
+B,western_union,Gobernador Costa,1
+B,western_union,Quilmes,10
+B,western_union,Ezpeleta,2
+B,western_union,Ezpeleta Oeste,2
+B,western_union,La Plata,33
+B,western_union,San Vicente,2
+B,western_union,Bosques,5
+B,western_union,General Belgrano,1
+B,western_union,Centro Agricola El Pato,1
+B,western_union,El Pato,1
+B,western_union,Domselaar,1
+B,western_union,Ingeniero Allan,1
+B,western_union,Villa Nueva,1
+B,western_union,Guillermo E Hudson,1
+B,western_union,General Madariaga,9
+B,western_union,La Perla,1
+B,western_union,Lisandro Olmo Etcheverry,1
+B,western_union,Coronel Brandsen,1
+B,western_union,Ranchos,2
+B,western_union,Valeria Del Mar,1
+B,western_union,Villa Elisa,1
+B,western_union,Carilo,1
+B,western_union,Ranelagh,1
+B,western_union,Platanos,1
+B,western_union,Pila,2
+B,western_union,Lisandro Olmos Etcheverry,2
+B,western_union,Manuel B Gonnet,2
+B,western_union,Melchor Romero,1
+B,western_union,Pinamar,6
+B,western_union,City Bell,2
+B,western_union,Abasto,1
+B,western_union,Ostende,4
+B,western_union,Berisso,2
+B,western_union,Castelli,3
+B,western_union,Bme Bavio Gral Mansilla,1
+B,western_union,Chascomus,5
+B,western_union,Mar De Ajo,7
+B,western_union,San Bernardo,1
+B,western_union,San Bernardo Del Tuyu,2
+B,western_union,Magdalena,2
+B,western_union,Santa Teresita,4
+B,western_union,Mar Del Tuyu,1
+B,western_union,Veronica,1
+B,western_union,San Clemente Del Tuyu,5
+B,western_union,Sierras Bayas,1
+B,western_union,Carmen De Patagones,2
+B,western_union,Chillar,1
+R,western_union,Viedma,4
+B,western_union,Carlos Casares,3
+B,western_union,Benito Juarez,2
+R,western_union,Chichinales,1
+B,western_union,Jose A Guisasola,1
+B,western_union,Villalonga,1
+B,western_union,Trenque Lauquen,4
+B,western_union,Indio Rico,1
+B,western_union,Pirovano,1
+L,western_union,Eduardo Castex,1
+R,western_union,Choele Choel,2
+B,western_union,Laprida,4
+B,western_union,Carlos Tejedor,1
+L,western_union,Intendente Alvear,2
+B,western_union,Olavarria,7
+B,western_union,Olvarria,1
+B,western_union,Bahia San Blas,1
+B,western_union,Tres Algarrobos,1
+B,western_union,Claromeco,1
+B,western_union,Bolivar,3
+B,western_union,Tres Arroyos,9
+B,western_union,Balneario Reta,1
+B,western_union,Gonzalez Chavez,1
+B,western_union,Adolfo Gonzales Chaves,1
+L,western_union,Ingeniero Luiggi,2
+B,western_union,Henderson,1
+R,western_union,Luis Beltran,1
+B,western_union,Urdampilleta,1
+R,western_union,Lamarque,1
+R,western_union,Gral Conesa,1
+R,western_union,General Conesa,2
+L,western_union,General Pico,10
+L,western_union,Gral Pico,1
+B,western_union,Coronel Pringles,2
+B,western_union,Pellegrini,1
+B,western_union,Juan A Pradere,2
+L,western_union,Colonia Baron,1
+B,western_union,30 De Agosto,1
+B,western_union,Coronel Dorrego,2
+B,western_union,Daireaux,5
+B,western_union,Monte Hermoso,1
+B,western_union,Stroeder,1
+L,western_union,Victoria,2
+R,western_union,Chimpay,1
+L,western_union,Speluzzi,1
+B,western_union,Pehuajo,2
+B,western_union,America,2
+B,western_union,Coronel Suarez,4
+B,western_union,Sierra De La Ventana,1
+B,western_union,Punta Alta,4
+L,western_union,Toay,1
+L,western_union,Santa Rosa,11
+B,western_union,Mayor Buratovich,1
+B,western_union,Bahia Blanca,26
+B,western_union,Ingeniero White,2
+B,western_union,Guamini,2
+B,western_union,Salliquelo,1
+B,western_union,Saliquello,1
+L,western_union,Barrancas Coloradas,1
+B,western_union,Huanguelen,2
+B,western_union,Hilario Ascasubi,1
+B,western_union,Pedro Luro,4
+Q,western_union,Barrancas,1
+B,western_union,Carhue,1
+B,western_union,Tornquist,2
+L,western_union,General Acha,2
+B,western_union,Medanos,1
+R,western_union,Pichi Mahuida,1
+R,western_union,Rio Colorado,3
+B,western_union,Cerri,1
+R,western_union,General Roca,17
+U,western_union,Cholila,1
+U,western_union,Gastre,1
+Q,western_union,Las Ovejas,1
+R,western_union,Cervantes,3
+Q,western_union,Rincon De Los Sauces,4
+Q,western_union,Buta Ranquil,1
+R,western_union,Mainque,2
+R,western_union,Ingeniero Huergo,2
+U,western_union,Gualjaina,1
+Q,western_union,Andacollo,3
+R,western_union,Contralmirante Cordero,1
+R,western_union,Cipolletti,13
+R,western_union,General Fernandez Oro,3
+Q,western_union,Chos Malal,3
+R,western_union,Allen,2
+Q,western_union,Neuquen,41
+R,western_union,Barda Del Medio,1
+R,western_union,Los Menucos,3
+R,western_union,Cinco Saltos,3
+Q,western_union,Centenario,7
+R,western_union,Villa Manzano,1
+Q,western_union,San Patricio Del Chanar,4
+R,western_union,Maquinchao,2
+R,western_union,El Bolson,4
+Q,western_union,Plottier,6
+U,western_union,El Maiten,1
+Q,western_union,Anelo,2
+U,western_union,El Hoyo,1
+U,western_union,Lago Puelo,1
+Q,western_union,Caviahue,1
+Q,western_union,Senillosa,2
+Q,western_union,El Huecu,1
+R,western_union,Ingeniero Jacobacci,5
+Q,western_union,Loncopue,1
+R,western_union,Bariloche,15
+Q,western_union,Cutral Co,2
+Q,western_union,Plaza Huincul,1
+R,western_union,San Carlos De Bariloche,3
+Q,western_union,Villa La Angostura,4
+Q,western_union,Picun Leufu,1
+R,western_union,Dina Huapi,1
+Q,western_union,Las Lajas,1
+Q,western_union,Villa Traful,1
+Q,western_union,Zapala,8
+Z,western_union,Los Antiguos,3
+U,western_union,Rio Pico,1
+U,western_union,Alto Rio Senguer,1
+U,western_union,Gaiman,4
+U,western_union,Trelew,11
+B,western_union,Necochea,9
+B,western_union,La Dulce,1
+B,western_union,Quequen,2
+Z,western_union,Gobernador Gregores,2
+Z,western_union,Comandante Luis Piedrabuena,2
+Z,western_union,Puerto Santa Cruz,3
+Z,western_union,Puerto San Julian,2
+Z,western_union,Tres Lagos,1
+Z,western_union,El Calafate,4
+Z,western_union,Rio Gallegos,19
+U,western_union,Sarmiento,2
+Z,western_union,Caleta Olivia,11
+R,western_union,Valcheta,1
+U,western_union,Rawson,7
+U,western_union,Puerto Madryn,16
+U,western_union,Comodoro Rivadavia,19
+U,western_union,Rada Tilly,1
+V,western_union,Ushuaia,9
+Z,western_union,Pico Truncado,3
+Z,western_union,Las Heras,2
+Z,western_union,Puerto Deseado,1
+Z,western_union,Perito Moreno,2
+Z,western_union,28 De Noviembre,1
+Z,western_union,Rio Turbio,2
+V,western_union,Rio Grande,13
+V,western_union,Tolhuin,2

@@ -1,6 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
 47,99_bikes_au,West Lakes,,West Lakes,SA,,AU,+61 8 8450 9912,,Mo-We 09:00-06:00; Th 09:00-07:30; Fr 09:00-06:00; Sa 09:00-05:00; Su 10:00-05:00,99 Bikes,Q110288298
+https://store.aldi.com.au/#25897234,aldi_sud_au,ALDI West Lakes,,,South Australia,,AU,+61 132534,https://store.aldi.com.au/sa/west-lakes/44-frederick-road,Mo-We 08:30-20:00; Th 08:30-21:00; Fr 08:30-20:00; Sa 08:00-17:00; Su 09:00-17:00,ALDI,Q41171672
 3760,amcal_au,Amcal+ Pharmacy West Lakes,"Westfield West Lakes, 111 West Lakes Boulevard, Shop 18, West Lakes SA 5021",West Lakes,SA,,AU,+61 8 8356 6555,https://amcal.com.au/store/3760/SA/amcal-pharmacy-west-lakes/,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 00:00-00:00,Amcal,Q63367373
+800,angus_and_coote_au,Westlakes,111 West Lakes Boulevard West Lakes SA 5021,West Lakes,South Australia,,AU,+61 8 8235 2332,https://www.anguscoote.com.au/stores/westlakes,Mo-We 09:00-17:30; Th 09:00-19:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-16:00,Angus & Coote,Q18162112
 RED0016179,australia_post_au,,,WEST LAKES,SA,,AU,,,,Australia Post,Q1142936
 98931665_UPL,australia_post_au,West Lakes Parcel Locker,,WEST LAKES,SA,,AU,,,24/7,Australia Post,Q1142936
 544411_PO,australia_post_au,WEST LAKES POST SHOP,,WEST LAKES,SA,,AU,+61 131318,,,Australia Post,Q1142936
@@ -16,6 +18,7 @@ https://www.bridgestone.com.au/stores/sa/bridgestone-select-west-lakes,bridgesto
 19509539,dangerfield,DANGERFIELD SA - WEST LAKES,,West Lakes,SA,,AU,+61 8 8235 1975,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 10:00-17:00,Dangerfield,Q119220880
 548,dusk_au,dusk West Lakes,,West Lakes,SA,,AU,,https://www.dusk.com.au/store-locator/dusk-west-lakes/,,dusk,Q120669167
 014-5007,forever_new,Forever New - West Lakes,,West Lakes,SA,,AU,+61 8 8355 6245,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Forever New,Q119221929
+135,hairhouse_au,Hairhouse West Lakes,,West Lakes,South Australia,,AU,+61 8 8355 1010,https://www.hairhouse.com.au/stores/west-lakes,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Hairhouse,Q118383855
 511,house_au,House West Lakes,,West Lakes,SA,,AU,+61 8 8355 5655,https://www.house.com.au/stores/house-west-lakes,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,House,Q117921987
 78,jbhifi,West Lakes,,West Lakes,SA,,AU,+61 8 8358 7200,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa-Su 09:00-17:00,JB Hi-Fi,Q3310113
 742,just_cuts,West Lakes,,West Lakes,SA,,AU,+61 8 8353 7883,https://www.justcuts.com.au/Australian-Salons/West-Lakes?sid=742,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 12:00-16:00,Just Cuts,Q116784479
@@ -24,8 +27,13 @@ https://www.bridgestone.com.au/stores/sa/bridgestone-select-west-lakes,bridgesto
 42980,just_group,Jay Jays Westlakes,"Shop T140 Westlakes Mall, 111 West Lakes Boulevard, Westlakes, West Lakes, SA, 5021, Australia",West Lakes,SA,,AU,+61 8 7904 9140,https://justjeans.jgl.com.au/shop/stores/jayjays-westlakes,,Jay Jays,Q6166759
 11513,lovisa,Lovisa,,Westlakes,SA,,AU,+61 8 7079 9875,,,Lovisa,Q106298409
 9500077,mcdonalds_qstore,WESTLAKES SA,,West Lakes,SA,,AU,+61 8 8353 1591,,Mo-Su 06:00-23:00,McDonald's,Q38076
+61,novo_au,Novo Westlakes,,West Lakes,South Australia,,AU,+61 8 8235 2711,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr-Sa 09:00-17:30; Su 11:30-16:30,NOVO,Q120669012
 106,price_attack_au,West Lakes,,West Lakes,SA,,AU,+61 8 8353 1646,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-16:00,Price Attack,Q117747512
 https://www.qbd.com.au/locations/westlakes/,qbd_books_au,QBD Books - West Lakes,,West Lakes,SA,,AU,+61 8 8127 5026,https://www.qbd.com.au/locations/westlakes/,Mo-We 08:30-17:30; Th 08:30-21:00; Fr 08:30-17:30; Sa 08:30-17:00; Su 10:00-17:00,QBD Books,Q7270909
+JB-507,retail_apparel_group,Johnny Bigg West Lakes,"SHOP 329, Westfield West Lakes",West Lakes,South Australia,,AU,+61 8 8257 3491,https://www.johnnybigg.com.au/au/store/westlakes,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa-Su 09:00-17:00,Johnny Bigg,Q113469024
+YD-304,retail_apparel_group,yd. West Lakes,"Shop T139, Westfield West Lakes, 111 West Lakes Boulevarde",West Lakes,South Australia,,AU,+61 8 8257 3456,https://www.yd.com.au/au/store/west_lakes,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,yd.,Q113469019
+TC-506,retail_apparel_group,Tarocash Westlakes,"Shop 120/21, Westfield West lakes, 111 West Lakes Boulevard",West Lakes,South Australia,,AU,+61 8 8257 3455,https://www.tarocash.com.au/au/store/westlakes,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Tarocash,Q7686519
+CN-505,retail_apparel_group,Connor Westlakes,"Shop 222 Westfield Westlakes, 111 West Lakes Boulevard",West Lakes,South Australia,,AU,+61 8 8257 3454,https://www.connor.com.au/au/store/westlakes,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Connor,Q113468988
 West-Lakes,shaver_shop,West Lakes,,West Lakes,SA,,AU,+61 8 8353 0655,https://www.shavershop.com.au/stores/SA/West-Lakes,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Shaver Shop,Q119443589
 10111506,shell,SHELL COLES EXPRESS WEST LAKES,,WEST LAKES,SA,,AU,+61 8 8286 2226,https://find.shell.com/au/fuel/10111506-shell-coles-express-west-lakes,,Shell,Q110716465
 3375,specsavers,West Lakes Westfield,,West Lakes,SA,,AU,+61 8 8235 1488,https://www.specsavers.com.au/stores/westlakes,,Specsavers,Q2000610
@@ -38,6 +46,7 @@ https://stores.sunglasshut.com/au/sa/west-lakes/t145-ground-floor-westfield-west
 5511,sussan_au,West Lakes,,West Lakes,SA,,AU,+61 8 8235 9599,/store-locator/sa/west-lakes-5511,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Sussan,Q28184460
 5376,suzanne_grae_au,West Lakes,,West Lakes,SA,,AU,+61 8 8235 9285,/store-locator/sa/west-lakes-5376,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-17:00,Suzanne Grae,Q117747672
 LI7O,telstra_au,West Lakes,,West Lakes,SA,,AU,+61 1800 566 051,,Mo-We 09:00-17:30; Th 09:00-21:00; Fr 09:00-17:30; Sa-Su 09:00-17:00,Telstra,Q721162
+8796388294679,thebodyshop,Westlakes,,West Lakes,South Australia,,AU,,https://www.thebodyshop.com/en-au/store-details/westlakes/5030,,The Body Shop,Q837851
 TCCAUS0399,the_coffee_club_au,TCC - West Lakes,"Kiosk K01, Westfield Shopping Centre,111 West Lakes Boulevard, West Lakes, SA, Australia, 5021",West Lakes,SA,,AU,+61 8 9068 5002,https://coffeeclub.com.au/pages/store-details?country=Australia&name=west-lakes,Mo-We 08:00-17:30; Th 08:00-21:00; Fr 08:00-17:30; Sa 08:00-17:00; Su 09:00-17:00,The Coffee Club,Q7726599
 abca63b6-216b-4560-8c69-2d32fe2e0edc,travelex,West Lakes,"Shop 23, Westfield Shoppingtown, 111 West Lakes Boulevard, West Lakes, 5021",West Lakes,SA,,AU,+61 8 8353 0948,west-lakes/0573,,Travelex,Q2337964
 ,visa,,,WEST LAKES,SA,,AU,,,,,
@@ -45,6 +54,7 @@ abca63b6-216b-4560-8c69-2d32fe2e0edc,travelex,West Lakes,"Shop 23, Westfield Sho
 ,visa,,,WEST LAKES,SA,,AU,,,,,
 ,visa,,,WEST LAKES,SA,,AU,,,,,
 ,visa,,,WEST LAKES,SA,,AU,,,,,
+,visa,,,WEST LAKES,SOUTH AUSTRALIA,,AU,,,,,
 ,visa,,,WEST LAKES,SA,,AU,,,,,
 ,visa,,,WEST LAKES,SA,,AU,,,,,
 ,visa,,,WEST LAKES,SA,,AU,,,,,

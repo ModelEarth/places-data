@@ -1,6 +1,6 @@
 State,Place Name,City,Establishments
-SHABWAH,audi,Judenburg,1
-SHABWAH,audi,Knittelfeld,1
+SH,audi,Judenburg,1
+SH,audi,Knittelfeld,1
 UNKNOWN,deloitte,Sana'a,1
 UNKNOWN,ford,صنعاء,2
 UNKNOWN,ford,Sanaa,1
@@ -320,81 +320,80 @@ UNKNOWN,moneygram,CRATER,2
 UNKNOWN,moneygram,CREATER,2
 UNKNOWN,moneygram,ALMEHWEET,1
 UNKNOWN,moneygram,ALTTORBAH,1
-ALHODAIDA,visa,ALHODAIDA,1
+HU,visa,ALHODAIDA,1
 UNKNOWN,visa,HUDAIDA,2
 UNKNOWN,visa,TAIZ,4
-TAIZ,visa,TAIZ,1
+TA,visa,TAIZ,1
 UNKNOWN,visa,IBB,2
 IBB,visa,IBB,1
 UNKNOWN,visa,AMRAN,2
 UNKNOWN,visa,SANA'A,22
 UNKNOWN,visa,DHAMAR,3
 UNKNOWN,visa,SANAA,12
-SANAA,visa,SANAA,2
+SN,visa,SANAA,2
 UNKNOWN,visa,MOKALA,2
-ADEN,visa,ADEN,1
+AD,visa,ADEN,1
 UNKNOWN,visa,ADEN,7
 UNKNOWN,visa,ALHODAIDAH,1
 UNKNOWN,visa,SHABWAH,1
 MUKALLA,visa,MUKALLA,1
 UNKNOWN,visa,HADHRAMAUT,3
-MUHAFAZATHADRAMAWT,visa,SLAVKOV U BRNA,1
-MUHAFAZATHADRAMAWT,visa,BENATKY NAD JIZEROU,1
-MUHAFAZATHADRAMAWT,visa,SVIADNOV,1
+HD,visa,SLAVKOV U BRNA,1
+HD,visa,BENATKY NAD JIZEROU,1
+HD,visa,SVIADNOV,1
 IBB,western_union,Ibb,66
-AMRAN,western_union,Amran,13
-HAJJAH,western_union,Hajjah,10
-HAJJAH,western_union,Al Mahabesha,1
-HAJJAH,western_union,Abs,1
-HAJJAH,western_union,Haradh,1
-ALHUDAYDAH,western_union,Alhodaidah,8
-ALJAWF,western_union,Al Jawf,1
-SADAH,western_union,Saada,5
-HAJJAH,western_union,Harad,1
-HAJJAH,western_union,Hajja,1
+AM,western_union,Amran,13
+HJ,western_union,Hajjah,10
+HJ,western_union,Al Mahabesha,1
+HJ,western_union,Abs,1
+HJ,western_union,Haradh,1
+HU,western_union,Alhodaidah,8
+JA,western_union,Al Jawf,1
+SD,western_union,Saada,5
+HJ,western_union,Harad,1
+HJ,western_union,Hajja,1
 YEMEN,western_union,Marib,2
-SANAA,western_union,Sana A,10
-ALHUDAYDAH,western_union,Al Hudaydah,21
-MARIB,western_union,Marib,24
-AMANATALASIMAH,western_union,Sanaa,31
-ALMAHWIT,western_union,Al Mahwit,4
-SANAA,western_union,Sanaa,283
-ALHUDAYDAH,western_union,Alhoudaidah,1
-ALHUDAYDAH,western_union,Hodaidah,1
-ALHUDAYDAH,western_union,Bajil,1
-DHAMAR,western_union,Dhamar,21
-ALHODEIDAH,western_union,Alhodeidah,1
-AMANATALASEMAH,western_union,Sana'a,2
-TAIZ,western_union,Taizz,23
+SN,western_union,Sana A,10
+HU,western_union,Al Hudaydah,21
+MA,western_union,Marib,24
+SA,western_union,Sanaa,31
+MW,western_union,Al Mahwit,4
+SN,western_union,Sanaa,283
+HU,western_union,Alhoudaidah,1
+HU,western_union,Hodaidah,1
+HU,western_union,Bajil,1
+DH,western_union,Dhamar,21
+HU,western_union,Alhodeidah,1
+SA,western_union,Sana'a,2
+TA,western_union,Taizz,23
 UNKNOWN,western_union,Sanaa,1
 YEMEN,western_union,Sanaa,1
-ADEN,western_union,Aden,74
+AD,western_union,Aden,74
 YEMEN,western_union,Aden,14
-ADEN,western_union,Al Mansourah,1
-LAHIJ,western_union,Lahij,2
-ALHUDAYDAH,western_union,Bayt Al Faqih,2
-SANAA,western_union,Alwahdah,1
+AD,western_union,Al Mansourah,1
+LA,western_union,Lahij,2
+HU,western_union,Bayt Al Faqih,2
+SN,western_union,Alwahdah,1
 YEMEN,western_union,Lahj,4
-TAIZ,western_union,Almukha,1
-TAIZ,western_union,Mocha,1
-TAIZ,western_union,Taiz,28
-DHAMAR,western_union,Thamar,2
-DHALE,western_union,Dhale,2
-DHALE,western_union,Damt,2
+TA,western_union,Almukha,1
+TA,western_union,Mocha,1
+TA,western_union,Taiz,28
+DH,western_union,Thamar,2
+DH,western_union,Dhale,2
+DH,western_union,Damt,2
 YEMEN,western_union,Taiz,21
-ALMAAFER,western_union,Taiz,1
+MR,western_union,Taiz,2
 UNKNOWN,western_union,Shamar,1
 YEMEN,western_union,Aldhala,1
-ALHUDAYDAH,western_union,Al Jarrahi,1
-LAHIJ,western_union,Lahj,2
-RAYMAH,western_union,Raymah,1
-ALHUDAYDAH,western_union,Zabeed,1
+HU,western_union,Al Jarrahi,1
+LA,western_union,Lahj,2
+RA,western_union,Raymah,1
+HU,western_union,Zabeed,1
 YEMEN,western_union,Alhudaydah,2
-HODEIDAH,western_union,Hodeidah,1
-DHALE,western_union,Ad Dal,3
-DHALE,western_union,Aldalea,1
-ALTHAWRAH,western_union,Taiz,1
+HU,western_union,Hodeidah,1
+DH,western_union,Ad Dal,3
+DH,western_union,Aldalea,1
 IBB,western_union,Al Qaidah,2
 IBB,western_union,Yareem,1
-DHALE,western_union,Aldhalea,1
-ALMAHRAH,western_union,Almahrah,1
+DH,western_union,Aldhalea,1
+MR,western_union,Almahrah,1
