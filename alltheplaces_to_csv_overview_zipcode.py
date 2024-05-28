@@ -59,8 +59,10 @@ def write_country_state_overviews():
 
                     for (city, place_name, address), prop in cities.items():
                         name = prop.get("name", "unknown")
-                        zipcode = prop.get("addr:postcode", "unknown")
-                        state_writer.writerow([city, place_name, address, zipcode, name])
+                        zipcode = str(prop.get("addr:postcode", "unknown"))
+                        if zipcode != "unknown":  # Ensure it's treated as a string with leading zero if needed
+                            zipcode = f'="{zipcode}"'  # This will keep leading zeros in Excel
+                        state_writer.writerow([city, place_name, zipcode, name])
             except Exception as e:
                 print(e)
                 pass
@@ -151,7 +153,38 @@ def cn_state(s):
     "宁夏": "Ningxia",
     "新疆": "Xinjiang",
     "香港": "Hong Kong",
-    "澳门": "Macau"}
+    "澳门": "Macau",
+    "010": "Beijing",
+    "020": "Shanghai",
+    "030": "Tianjing",
+    "040": "Inner Mongolia",
+    "050": "Shanxi",
+    "060": "Hebei",
+    "070": "Liaoning",
+    "080": "Jilin",
+    "090": "Heilongjiang",
+    "100": "Jiangsu",
+    "110": "Anhui",
+    "120": "Shandong",
+    "130": "Zhejiang",
+    "140": "Jiangxi",
+    "150": "Fujian",
+    "160": "Hunan",
+    "170": "Hubei",
+    "180": "Henan",
+    "190": "Guangdong",
+    "200": "Hainan",
+    "210": "Guangxi",
+    "220": "Guizhou",
+    "230": "Sichuan",
+    "240": "Yunnan",
+    "250": "Shanxi",
+    "260": "Gansu",
+    "280": "Qinghai",
+    "320": "Chongqing"
+###   clean area code data ~~~~~~~~
+###   zipcode match ~~~~~~~~
+    }
 
     # Convert input string to uppercase for case-insensitive match
     for chinese, english in province_translations.items():
@@ -208,6 +241,18 @@ def get_state_code(state_name, country_code, state_reference):
             return states_in_country[best_match]
     return state_name
 
+def validate_and_truncate_postal(country_code, postal_code, COUNTRY_ADDRESS_POSTALS):
+    # this function reformat and match the postal code
+
+    for country in COUNTRY_ADDRESS_POSTALS:
+        if country['abbrev'] == country_code:
+            pattern = country.get('postal')
+            if pattern and re.match(pattern, postal_code):
+                # Truncate or reformat if necessary
+                return re.match(pattern, postal_code).group(0)
+            break
+    return postal_code  # Return as is if no pattern is found or doesn't match
+
 def main():
 
     """
@@ -216,9 +261,9 @@ def main():
     """
     try:
         with open('states.json', 'r', encoding='utf-8') as f:
-            data = json.load(f)
+            state_data = json.load(f)
         processed_data = {}
-        for state in data:
+        for state in state_data:
             country_code = state['country_code']
             if country_code not in processed_data:
                 processed_data[country_code] = {}
@@ -227,10 +272,18 @@ def main():
     except Exception as e:
         print(f"Error loading or processing data: {e}")
 
+    # try:
+    #     with open('countriesAddressPostal.json', 'r', encoding='utf-8') as f:
+    #         country_data = json.load(f)
+    # except Exception as e:
+    #     print(f"Error loading or processing data: {e}")
+
+    # print(country_data)
+
     alltheplaces_dir = 'output_2023'
     files = [f for f in os.listdir(alltheplaces_dir) if isfile(join(alltheplaces_dir, f))]
 
-    for file in files:
+    for file in files[:20]:
         full_file = join(alltheplaces_dir, file)
         if os.stat(full_file).st_size > 0:
             try:
@@ -278,7 +331,7 @@ def main():
                 else:
                     country_folder = 'location/2023/unknown'
 
-                zipcode = str(prop.pop('addr:postcode', "unknown"))                    
+                zipcode = str(prop.get("addr:postcode", "unknown"))                    
                 
                 # Replace special characters in zipcode
                 zipcode = re.sub(r'\s+', '', zipcode)  # Remove whitespace characters
@@ -290,16 +343,18 @@ def main():
                 if zipcode == "NULL":
                     zipcode = "unknown"
 
+                #validate_and_truncate_postal(country, state)
+
                 # Determine the directory and filename based on the modified structure for US only
                 if country == 'US' and zipcode != "unknown":
-                    zipcode_digits = ''.join(filter(str.isdigit, zipcode))[:5]
+                    zipcode = ''.join(filter(str.isdigit, zipcode))[:5]
                     # Split the zipcode into individual folders
-                    folders = [zipcode_digits[i:i+2] for i in range(0, len(zipcode_digits)-1, 2)]
+                    folders = [zipcode[i:i+2] for i in range(0, len(zipcode)-1, 2)]
                     csv_dir = os.path.join(country_folder, state, *folders)
                 elif zipcode != "unknown":
-                    zipcode_digits = ''.join(filter(str.isdigit, zipcode))
+                    zipcode = ''.join(filter(str.isdigit, zipcode))
                     # Assuming non-US zipcodes use a different structure or are just placed under the state/country
-                    folders = [zipcode_digits[i:i+2] for i in range(0, len(zipcode_digits)-1, 2)]
+                    folders = [zipcode[i:i+2] for i in range(0, len(zipcode)-1, 2)]
                     csv_dir = os.path.join(country_folder, state, *folders)
                 else:
                     csv_dir = os.path.join(country_folder, state)
@@ -321,7 +376,7 @@ def main():
                     "Address": prop.get("addr:full", ""),
                     "City": prop.get("addr:city", ""),
                     "State": prop.get("addr:state", ""),
-                    "Zipcode": prop.pop('addr:postcode', ""),
+                    "Zipcode": zipcode,
                     "Country": country,  # Add country column
                     "Phone": prop.get("phone", ""),
                     "Website": prop.get("website", ""),
