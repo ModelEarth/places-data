@@ -283,7 +283,7 @@ def main():
     alltheplaces_dir = 'output_2023'
     files = [f for f in os.listdir(alltheplaces_dir) if isfile(join(alltheplaces_dir, f))]
 
-    for file in files:
+    for file in files[:20]:
         full_file = join(alltheplaces_dir, file)
         if os.stat(full_file).st_size > 0:
             try:
