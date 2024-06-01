@@ -1,13 +1,13 @@
 City,Place Name,Zipcode,Name
-Parral,shell,,unknown,Shell
-Teno,shell,,unknown,Shell
-Romeral,shell,,unknown,Shell
-Curicó,shell,,unknown,Shell
-Lontue,shell,,unknown,Shell
-Hualañe,shell,,unknown,Shell
-Molina,shell,,unknown,Shell
-Talca,shell,,unknown,Shell
-San Javier,shell,,unknown,Shell
-Linares,shell,,unknown,Shell
-Longavi,shell,,unknown,Shell
-Cauquenes,shell,,unknown,Shell
+Parral,shell,"=""0""",Shell
+Teno,shell,"=""0""",Shell
+Romeral,shell,"=""0""",Shell
+Curicó,shell,unknown,Shell
+Lontue,shell,unknown,Shell
+Hualañe,shell,"=""0""",Shell
+Molina,shell,"=""0""",Shell
+Talca,shell,"=""0""",Shell
+San Javier,shell,unknown,Shell
+Linares,shell,unknown,Shell
+Longavi,shell,unknown,Shell
+Cauquenes,shell,"=""0""",Shell

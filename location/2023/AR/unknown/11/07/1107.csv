@@ -1,4 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
-,visa,,,BUENOS AIRES,,,AR,,,,,
+bike_buenosaires:48,gbfs,034 - Colonia Express,,,,1107,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+bike_buenosaires:79,gbfs,079 - AZUCENA VILLAFLOR,,,,1107,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+bike_buenosaires:228,gbfs,010 - Madero UCA,,,,1107,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+,visa,,,CAPITAL FEDERAL,,1107,AR,,,,,
+,visa,,,CAPITAL FEDERAL,,1107,AR,,,,,
+,visa,,,BUENOS AIRES,,1107,AR,,,,,

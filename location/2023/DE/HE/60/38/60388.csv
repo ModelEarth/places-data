@@ -1,19 +1,19 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1869,das_futterhaus,Das Futterhaus Frankfurt,,Frankfurt,Hesse,,DE,+49 69 40148300,,Mo-Sa 09:00-19:00,Das Futterhaus,Q1167914
-55187294,deichmann,DEICHMANN Filiale Frankfurt Borsigallee 26,,Frankfurt,Hessen,,DE,+49 6109 733010,https://stores.deichmann.com/de-de/de/hessen/frankfurt/borsigallee-26,Mo-Sa 09:30-20:00,Deichmann,Q664543
-10001858,edeka_de,E center Langanki,,Frankfurt,Hessen,,DE,+49 69 87403150,https://www.edeka.de/eh/südwest/e-center-langanki-borsigallee-26/index.jsp,Mo-Sa 07:00-21:00,E-Center,Q701755
-8108,netto_de,Netto Marken-Discount,,Frankfurt am Main,Hessen,,DE,,https://www.netto-online.de/filialen/frankfurt-am-main/kruppstr-103/8108,Mo-Sa 07:00-20:00,Netto Marken-Discount,Q879858
-73,nordsee,NORDSEE Frankfurt Hessen-Center,,Bergen-Enkheim,Hesse,,DE,+49 6109 731130,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Frankfurt%20Hessen-Center-73,Mo-Sa 10:00-20:00,Nordsee,Q74866
-1018825,starbucks_eu,"Frankfurt, Hessencenter","Borsigallee 26, 60388 Frankfurt",Frankfurt,Hesse,,DE,,,,Starbucks,Q37158
-FEB,storebox,Storebox Frankfurt Enkheim,"Borsigallee 26, 60388 Frankfurt am Main, Deutschland ",Frankfurt am Main,Hessen,,DE,,https://www.yourstorebox.com/en/location-details/storebox-frankfurt-enkheim,,Storebox,Q117430004
-https://restaurants.subway.com/#14925191,subway,Subway Hessen-Center,,Frankfurt/Main,HE,,DE,+49 6109 376666,https://restaurants.subway.com/germany/he/frankfurt/main/borsigallee-26,Mo-Sa 10:00-20:00,Subway,Q244457
-5829,tedi,TEDi GmbH & Co. KG,,Frankfurt am Main,HESSEN,,DE,+49 231 555770,https://www.tedi.com/stores/5829/de/HESSEN/Frankfurt-am-Main/Bergen-Enkheim/Victor-Slotosch-Str-18,Mo-Sa 00:00-24:00,TEDi,Q1364603
-,visa,,,FRANKFURT-ENKHEIM,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT-ENKHEIM,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT-ENKHEIM,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT-ENKHEIM,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT-ENKHEIM,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT BERGEN/ENKHEIM,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT-BERGEN ENKHEIM,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT-BERGEN ENKHEIM,HESSEN,,DE,,,,,
-f132301dcff9dfe1aa0a72639e8c393e,western_union,ALL IN ONE SHOP,,Frankfurt Am Main,HESSEN,,DE,+49 6109 5099920,https://location.westernunion.com/de/hessen/frankfurt-am-main/f132301dcff9dfe1aa0a72639e8c393e,Mo-Fr 06:00-22:00; Sa-Su 08:00-22:00,Western Union,Q861042
+1869,das_futterhaus,Das Futterhaus Frankfurt,,Frankfurt,Hesse,60388,DE,+49 69 40148300,,Mo-Sa 09:00-19:00,Das Futterhaus,Q1167914
+55187294,deichmann,DEICHMANN Filiale Frankfurt Borsigallee 26,,Frankfurt,Hessen,60388,DE,+49 6109 733010,https://stores.deichmann.com/de-de/de/hessen/frankfurt/borsigallee-26,Mo-Sa 09:30-20:00,Deichmann,Q664543
+10001858,edeka_de,E center Langanki,,Frankfurt,Hessen,60388,DE,+49 69 87403150,https://www.edeka.de/eh/südwest/e-center-langanki-borsigallee-26/index.jsp,Mo-Sa 07:00-21:00,E-Center,Q701755
+8108,netto_de,Netto Marken-Discount,,Frankfurt am Main,Hessen,60388,DE,,https://www.netto-online.de/filialen/frankfurt-am-main/kruppstr-103/8108,Mo-Sa 07:00-20:00,Netto Marken-Discount,Q879858
+73,nordsee,NORDSEE Frankfurt Hessen-Center,,Bergen-Enkheim,Hesse,60388,DE,+49 6109 731130,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Frankfurt%20Hessen-Center-73,Mo-Sa 10:00-20:00,Nordsee,Q74866
+1018825,starbucks_eu,"Frankfurt, Hessencenter","Borsigallee 26, 60388 Frankfurt",Frankfurt,Hesse,60388,DE,,,,Starbucks,Q37158
+FEB,storebox,Storebox Frankfurt Enkheim,"Borsigallee 26, 60388 Frankfurt am Main, Deutschland ",Frankfurt am Main,Hessen,60388,DE,,https://www.yourstorebox.com/en/location-details/storebox-frankfurt-enkheim,,Storebox,Q117430004
+https://restaurants.subway.com/#14925191,subway,Subway Hessen-Center,,Frankfurt/Main,HE,60388,DE,+49 6109 376666,https://restaurants.subway.com/germany/he/frankfurt/main/borsigallee-26,Mo-Sa 10:00-20:00,Subway,Q244457
+5829,tedi,TEDi GmbH & Co. KG,,Frankfurt am Main,HESSEN,60388,DE,+49 231 555770,https://www.tedi.com/stores/5829/de/HESSEN/Frankfurt-am-Main/Bergen-Enkheim/Victor-Slotosch-Str-18,Mo-Sa 00:00-24:00,TEDi,Q1364603
+,visa,,,FRANKFURT-ENKHEIM,HESSEN,60388,DE,,,,,
+,visa,,,FRANKFURT-ENKHEIM,HESSEN,60388,DE,,,,,
+,visa,,,FRANKFURT-ENKHEIM,HESSEN,60388,DE,,,,,
+,visa,,,FRANKFURT-ENKHEIM,HESSEN,60388,DE,,,,,
+,visa,,,FRANKFURT-ENKHEIM,HESSEN,60388,DE,,,,,
+,visa,,,FRANKFURT BERGEN/ENKHEIM,HESSEN,60388,DE,,,,,
+,visa,,,FRANKFURT-BERGEN ENKHEIM,HESSEN,60388,DE,,,,,
+,visa,,,FRANKFURT-BERGEN ENKHEIM,HESSEN,60388,DE,,,,,
+f132301dcff9dfe1aa0a72639e8c393e,western_union,ALL IN ONE SHOP,,Frankfurt Am Main,HESSEN,60388,DE,+49 6109 5099920,https://location.westernunion.com/de/hessen/frankfurt-am-main/f132301dcff9dfe1aa0a72639e8c393e,Mo-Fr 06:00-22:00; Sa-Su 08:00-22:00,Western Union,Q861042

@@ -1,12 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-15887,ace_hardware,Hufford's Ace Home & Auto,,Leachville,AR,,US,+1 870-539-8667,,Mo-Fr 08:00-17:00; Sa 08:00-12:00,Ace Hardware,Q4672981
-56236,citi,ATM FIRST MISSOURI BANK OF SEMO 08,,Leachville,AR,,US,,,,Citibank,Q857063
-027423,uhaul,Crabtree Companee,5122 Hwy 18 W,Leachville,AR,,US,+1 870-539-1116,,Mo-Fr 00:00-17:00,U-Haul,Q7862902
-1370032,usps,LEACHVILLE,,LEACHVILLE,AR,,US,+1 870-539-6421,,"Mo-Fr 08:00-12:00,12:30-16:00; Sa 09:30-10:30",United States Postal Service,Q668687
-7243800006,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,300 W DOC RODMAN ST,LEACHVILLE,AR,,US,,,,United States Postal Service,Q668687
-7243800008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,300 W DOC RODMAN ST,LEACHVILLE,AR,,US,,,,United States Postal Service,Q668687
-7243800009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,300 W DOC RODMAN ST,LEACHVILLE,AR,,US,,,,United States Postal Service,Q668687
-7243800012,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,300 W DOC RODMAN ST,LEACHVILLE,AR,,US,,,,United States Postal Service,Q668687
-,visa,,,LEACHVILLE,AR,,US,,,,,
-,visa,,,LEACHVILLE,AR,,US,,,,,
-,visa,,,LEACHVILLE,AR,,US,,,,,
+15887,ace_hardware,Hufford's Ace Home & Auto,,Leachville,AR,72438,US,+1 870-539-8667,,Mo-Fr 08:00-17:00; Sa 08:00-12:00,Ace Hardware,Q4672981
+56236,citi,ATM FIRST MISSOURI BANK OF SEMO 08,,Leachville,AR,72438,US,,,,Citibank,Q857063
+24695,dollar_general,Dollar General,,Leachville,AR,72438,US,+1 479-395-1315,https://www.dollargeneral.com/store-directory/ar/leachville/24695,Mo-Su 08:00-22:00,Dollar General,Q145168
+0000906615,phillips_66_conoco_76,GARYS FOOD MART LEACHVILLE,,LEACHVILLE,AR,72438,US,+1 870-539-5711,,,Conoco,Q109341187
+027423,uhaul,Crabtree Companee,5122 Hwy 18 W,Leachville,AR,72438,US,+1 870-539-1116,,Mo-Fr 00:00-17:00,U-Haul,Q7862902
+1370032,usps,LEACHVILLE,,LEACHVILLE,AR,72438,US,+1 870-539-6421,,"Mo-Fr 08:00-12:00,12:30-16:00; Sa 09:30-10:30",United States Postal Service,Q668687
+7243800006,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,300 W DOC RODMAN ST,LEACHVILLE,AR,72438,US,,,,United States Postal Service,Q668687
+7243800008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,300 W DOC RODMAN ST,LEACHVILLE,AR,72438,US,,,,United States Postal Service,Q668687
+7243800009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,300 W DOC RODMAN ST,LEACHVILLE,AR,72438,US,,,,United States Postal Service,Q668687
+7243800012,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,300 W DOC RODMAN ST,LEACHVILLE,AR,72438,US,,,,United States Postal Service,Q668687
+,visa,,,LEACHVILLE,AR,72438,US,,,,,
+,visa,,,LEACHVILLE,AR,72438,US,,,,,
+,visa,,,LEACHVILLE,AR,72438,US,,,,,

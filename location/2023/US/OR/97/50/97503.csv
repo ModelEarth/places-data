@@ -1,44 +1,56 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-206540,chevron,Chevron Station #206540,6779 CRATER LAKE HWY,WHITE CITY,OR,,US,,,,Chevron,Q319642
-93872,citi,ATM WASHINGTON FEDERAL BANK,,White City,OR,,US,,,,Citibank,Q857063
-27947,citi,ATM 7ELEVEN-FCTI,,White City,OR,,US,,,,Citibank,Q857063
-73895,citi,ATM Rogue Cc,,White City,OR,,US,,,,Citibank,Q857063
-70235627,cricket_wireless,Cricket Wireless Authorized Retailer,,White City,OR,,US,+1 541-879-0427,https://www.cricketwireless.com/stores/ll/US/OR/White-City/8336-Hwy-62,Mo-Fr 10:00-19:00; Sa 10:00-18:00; Su 11:00-16:00,Cricket Wireless,Q5184987
-DB011,dutchbros,"White City, OR (VA 8380 Crater Lake Hwy)",,White City,OR,,US,,https://locations.dutchbros.com/dutch-bros-coffee-9c1a7fffaa61,Mo-Fr 05:00-22:00; Sa-Su 05:00-23:00,Dutch Bros. Coffee,Q5317253
-DB064,dutchbros,"White City, OR (White City)",,White City,OR,,US,,https://locations.dutchbros.com/dutch-bros-coffee-6f04863d0909,Mo-Th 05:00-22:00; Fr-Sa 05:00-23:00; Su 05:00-22:00,Dutch Bros. Coffee,Q5317253
-875ea7b1-458a-e111-8dde-005056934050,goodwill,White City Retail Store,,White City,OR,,US,+1 541-826-4900,https://www.goodwill.org/locator/location/?store=ODc1ZWE3YjEtNDU4YS1lMTExLThkZGUtMDA1MDU2OTM0MDUw&lat=NDIuNDI2NTk=&lng=LTEyMi44NDk5Mw==,,Goodwill,Q5583655
-36239,h_r_block,H&R Block,,White City,OR,,US,+1 541-830-3600,https://www.hrblock.com/local-tax-offices/oregon/white-city/lakewood-center-shop-ctr/36239/,,H&R Block,Q5627799
-https://locations.papamurphys.com/#15431029,papamurphys,Pizza Takeout & Delivery,,White City,OR,,US,+1 541-830-4000,https://locations.papamurphys.com/or/white-city/7413-crater-lake-highway,Mo-Th 11:00-20:30; Fr-Sa 11:00-21:30; Su 11:00-20:30,Papa Murphy's,Q7132349
-0000894661,phillips_66_conoco_76,RAINEYS CORNER MARKET,,WHITE CITY,OR,,US,+1 541-826-5421,,,U76,Q1658320
-https://restaurants.subway.com/#14903032,subway,Subway Antelope Center,,White City Jackson,OR,,US,+1 541-826-9109,https://restaurants.subway.com/united-states/or/white-city/7584-hwy-62,Mo-Su 09:00-23:00,Subway,Q244457
-https://locations.tacobell.com/#6142249,taco_bell,Taco Bell,,White City,OR,,US,+1 541-826-4817,https://locations.tacobell.com/or/white-city/7511-crater-lake-hwy.html,Mo-Th 07:00-02:00; Fr-Sa 07:00-03:00; Su 07:00-02:00,Taco Bell,Q752941
-1439997,usps,WHITE CITY,,WHITE CITY,OR,,US,+1 541-826-4903,,Mo-Fr 09:30-17:00,United States Postal Service,Q668687
-9750300005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7561 CRATER LAKE HWY STE A,MEDFORD,OR,,US,,,,United States Postal Service,Q668687
-9750300000,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7561 CRATER LAKE HWY,MEDFORD,OR,,US,,,,United States Postal Service,Q668687
-9750300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7561 CRATER LAKE HWY,MEDFORD,OR,,US,,,,United States Postal Service,Q668687
-9750300003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7561 CRATER LAKE HWY,MEDFORD,OR,,US,,,,United States Postal Service,Q668687
-9750300004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4000 HIGHWAY 234,MEDFORD,OR,,US,,,,United States Postal Service,Q668687
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,WHITE CITY,OR,,US,,,,,
-,visa,,,MEDFORD,OR,,US,,,,,
-7445__CRATER__LAKE__HWY_WHITE__CITY_OR_97503,wellsfargo,Wells Fargo,7445 CRATER LAKE HWY,WHITE CITY,OR,,US,+1 541-830-2400,https://www.wellsfargo.com/locator/bank/7445__CRATER__LAKE__HWY_WHITE__CITY_OR_97503/,Mo-Fr 09:00-17:00,Wells Fargo,Q744149
+7691,burgerking,Burger King,,WHITE CITY,OR,97503,US,+1 541-826-1900,https://www.bk.com/store-locator/store/restaurant_4398,Mo-Su 07:00-22:00,Burger King,Q177054
+206540,chevron,Chevron Station #206540,6779 CRATER LAKE HWY,WHITE CITY,OR,97503,US,,,,Chevron,Q319642
+384286,chevron,Chevron Station #384286,7640 CRATER LAKE HWY,WHITE CITY,OR,97503,US,,,,Chevron,Q319642
+93872,citi,ATM WASHINGTON FEDERAL BANK,,White City,OR,97503,US,,,,Citibank,Q857063
+27947,citi,ATM 7ELEVEN-FCTI,,White City,OR,97503,US,,,,Citibank,Q857063
+73895,citi,ATM Rogue Cc,,White City,OR,97503,US,,,,Citibank,Q857063
+70235627,cricket_wireless,Cricket Wireless Authorized Retailer,,White City,OR,97503,US,+1 541-879-0427,https://www.cricketwireless.com/stores/ll/US/OR/White-City/8336-Hwy-62,Mo-Fr 10:00-19:00; Sa 10:00-18:00; Su 11:00-16:00,Cricket Wireless,Q5184987
+e1daec14-2d78-4c5d-9019-bf1e764220e1,dairy_queen_us,7635 Crater Lake Hwy,,White City,OR,97503,US,+1 541-826-5517,https://www.dairyqueen.com/locations/or/white-city/7635-crater-lake-hwy/5954,,DQ Grill & Chill,Q1141226
+vha_692,department_veterans_affairs,White City VA Medical Center,,White City,OR,97503,US,+1 541-826-2111,https://www.va.gov/southern-oregon-health-care/locations/white-city-va-medical-center/,,Department Veterans Affairs,Q592576
+2805,dollartree,DollarTree,,White City,OR,97503,US,+1 541-879-6014,,Mo-Sa 09:00-21:00; Su 10:00-20:00,Dollar Tree,Q5289230
+21130,dollar_general,Dollar General,,White City,OR,97503,US,+1 458-246-8952,https://www.dollargeneral.com/store-directory/or/white-city/21130,Mo-Su 08:00-22:00,Dollar General,Q145168
+DB011,dutchbros,"White City, OR (VA 8380 Crater Lake Hwy)",,White City,OR,97503,US,,https://locations.dutchbros.com/dutch-bros-coffee-9c1a7fffaa61,Mo-Fr 05:00-22:00; Sa-Su 05:00-23:00,Dutch Bros. Coffee,Q5317253
+DB064,dutchbros,"White City, OR (White City)",,White City,OR,97503,US,,https://locations.dutchbros.com/dutch-bros-coffee-6f04863d0909,Mo-Th 05:00-22:00; Fr-Sa 05:00-23:00; Su 05:00-22:00,Dutch Bros. Coffee,Q5317253
+https://branches.fleetpride.com/or/medford/truckparts-med.html,fleet_pride_us,FleetPride,,Medford,OR,97503,US,+1 541-538-2252,https://branches.fleetpride.com/or/medford/truckparts-med.html,Mo-Fr 08:00-17:00,FleetPride,Q121436710
+875ea7b1-458a-e111-8dde-005056934050,goodwill,White City Retail Store,,White City,OR,97503,US,+1 541-826-4900,https://www.goodwill.org/locator/location/?store=ODc1ZWE3YjEtNDU4YS1lMTExLThkZGUtMDA1MDU2OTM0MDUw&lat=NDIuNDI2NTk=&lng=LTEyMi44NDk5Mw==,,Goodwill,Q5583655
+36239,h_r_block,H&R Block,,White City,OR,97503,US,+1 541-830-3600,https://www.hrblock.com/local-tax-offices/oregon/white-city/lakewood-center-shop-ctr/36239/,,H&R Block,Q5627799
+3415,jiffy_lube_us,Crater Lake Hwy,,WHITE CITY,OR,97503,US,+1 541-826-0667,https://www.jiffylube.com/locations/or/white-city/3415,Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su 09:00-17:00,Jiffy Lube,Q6192247
+https://locations.papamurphys.com/#15431029,papamurphys,Pizza Takeout & Delivery,,White City,OR,97503,US,+1 541-830-4000,https://locations.papamurphys.com/or/white-city/7413-crater-lake-highway,Mo-Th 11:00-20:30; Fr-Sa 11:00-21:30; Su 11:00-20:30,Papa Murphy's,Q7132349
+0000894661,phillips_66_conoco_76,RAINEYS CORNER MARKET,,WHITE CITY,OR,97503,US,+1 541-826-5421,,,U76,Q1658320
+23044,seven_eleven_ca_us,7-Eleven Store,,White City,OR,97503,US,+1 541-826-7077,https://www.7-eleven.com/locations/or/white-city/2410-antelope-rd-23044,,7-Eleven,Q259340
+10007287,shell,7600 CRATER LAKE HWY,,WHITE CITY,OR,97503,US,+1 541-664-6640,https://find.shell.com/us/fuel/10007287-7600-crater-lake-hwy,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14903032,subway,Subway Antelope Center,,White City Jackson,OR,97503,US,+1 541-826-9109,https://restaurants.subway.com/united-states/or/white-city/7584-hwy-62,Mo-Su 09:00-23:00,Subway,Q244457
+https://locations.tacobell.com/#6142249,taco_bell,Taco Bell,,White City,OR,97503,US,+1 541-826-4817,https://locations.tacobell.com/or/white-city/7511-crater-lake-hwy.html,Mo-Th 07:00-02:00; Fr-Sa 07:00-03:00; Su 07:00-02:00,Taco Bell,Q752941
+1439997,usps,WHITE CITY,,WHITE CITY,OR,97503,US,+1 541-826-4903,,Mo-Fr 09:30-17:00,United States Postal Service,Q668687
+9750300005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7561 CRATER LAKE HWY STE A,MEDFORD,OR,97503,US,,,,United States Postal Service,Q668687
+9750300000,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7561 CRATER LAKE HWY,MEDFORD,OR,97503,US,,,,United States Postal Service,Q668687
+9750300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7561 CRATER LAKE HWY,MEDFORD,OR,97503,US,,,,United States Postal Service,Q668687
+9750300003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7561 CRATER LAKE HWY,MEDFORD,OR,97503,US,,,,United States Postal Service,Q668687
+9750300004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4000 HIGHWAY 234,MEDFORD,OR,97503,US,,,,United States Postal Service,Q668687
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,WHITE CITY,OR,97503,US,,,,,
+,visa,,,MEDFORD,OR,97503,US,,,,,
+7445__CRATER__LAKE__HWY_WHITE__CITY_OR_97503,wellsfargo,Wells Fargo,7445 CRATER LAKE HWY,WHITE CITY,OR,97503,US,+1 541-830-2400,https://www.wellsfargo.com/locator/bank/7445__CRATER__LAKE__HWY_WHITE__CITY_OR_97503/,Mo-Fr 09:00-17:00,Wells Fargo,Q744149
+824969c7bbbb6c455e67bab2e394a20f,western_union,7-ELEVEN #23044,,White City,OR,97503,US,+1 541-826-7077,https://location.westernunion.com/us/or/white-city/824969c7bbbb6c455e67bab2e394a20f,,Western Union,Q861042

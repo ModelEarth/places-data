@@ -1,12 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-86-1,penny,PENNY,,Szentes,Csongrád,,HU,+36 29 339 345,,,Penny,Q284688
-10200869,shell,SZENTES,,SZENTES,Csongrad,,HU,+36 63 311 212,https://find.shell.com/hu/fuel/10200869-szentes,,Shell,Q110716465
-233-01901,skoda,Vass Autó,,,CS,,HU,,,,Skoda,Q29637
-,visa,,,SZENTES,CSONGRAD,,HU,,,,,
-,visa,,,SZENTES,CSONGRÁD,,HU,,,,,
-,visa,,,SZENTES,CSONGRÁD,,HU,,,,,
-,visa,,,SZENTES,CSONGRAD,,HU,,,,,
-,visa,,,SZENTES,CSONGRAD,,HU,,,,,
-,visa,,,SZENTES,CSONGRÁD,,HU,,,,,
-220ca2f026cf057966b403aa260f992c,western_union,MAGYAR POSTA ZRT,,Szentes,CSONGRAD CSANAD,,HU,+36 1 456 6030,https://location.westernunion.com/hu/csongrad-csanad/szentes/220ca2f026cf057966b403aa260f992c,Mo-Fr 08:00-19:00; Sa 08:00-12:00,Western Union,Q861042
-a5b5fb0d25167f7e759578245a510184,western_union,EXCLUSIVE BEST CHANGE B023,,Szentes,CSONGRAD CSANAD,,HU,+36 1 267 4369,https://location.westernunion.com/hu/csongrad-csanad/szentes/a5b5fb0d25167f7e759578245a510184,Mo-Fr 09:00-19:00; Sa-Su 10:00-16:00,Western Union,Q861042
+86-1,penny,PENNY,,Szentes,Csongrád,6600,HU,+36 29 339 345,,,Penny,Q284688
+10200869,shell,SZENTES,,SZENTES,Csongrad,6600,HU,+36 63 311 212,https://find.shell.com/hu/fuel/10200869-szentes,,Shell,Q110716465
+233-01901,skoda,Vass Autó,,,CS,6600,HU,,,,Skoda,Q29637
+,visa,,,SZENTES,CSONGRAD,6600,HU,,,,,
+,visa,,,SZENTES,CSONGRÁD,6600,HU,,,,,
+,visa,,,SZENTES,CSONGRÁD,6600,HU,,,,,
+,visa,,,SZENTES,CSONGRAD,6600,HU,,,,,
+,visa,,,SZENTES,CSONGRAD,6600,HU,,,,,
+,visa,,,SZENTES,CSONGRÁD,6600,HU,,,,,
+220ca2f026cf057966b403aa260f992c,western_union,MAGYAR POSTA ZRT,,Szentes,CSONGRAD CSANAD,6600,HU,+36 1 456 6030,https://location.westernunion.com/hu/csongrad-csanad/szentes/220ca2f026cf057966b403aa260f992c,Mo-Fr 08:00-19:00; Sa 08:00-12:00,Western Union,Q861042
+a5b5fb0d25167f7e759578245a510184,western_union,EXCLUSIVE BEST CHANGE B023,,Szentes,CSONGRAD CSANAD,6600,HU,+36 1 267 4369,https://location.westernunion.com/hu/csongrad-csanad/szentes/a5b5fb0d25167f7e759578245a510184,Mo-Fr 09:00-19:00; Sa-Su 10:00-16:00,Western Union,Q861042

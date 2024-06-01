@@ -1,19 +1,24 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-165422,bluerhino,Ovid Clover Farm DBA Ovid Big M #64289,,Ovid,NY,,US,+1 607-869-3551,,,Blue Rhino,Q65681213
-196980,bluerhino,Fastrac #285,,Ovid,NY,,US,+1 607-259-5624,,,Blue Rhino,Q65681213
-520766,eg_america_us,Fastrac,,Ovid,NY,,US,+1 607-269-5624,https://www.fastraccafe.com/find-us/generic-store-page/?id=500285,,Fastrac,Q117324848
-520766,fastrac_cafe_us,Fastrac,,Ovid,NY,,US,+1 607-269-5624,https://fastraccafe.com/find-us/generic-store-page/?id=500285,,Fastrac Cafe,Q117324848
-Motorcraft4199USAEnglish,ford,"N.R. Boyce, Inc.",,New York,NY,,US,+1 607-869-3291,,,Ford,Q44294
-4234,mightyflame,SNED ACRES,,OVID,NY,,US,+1 607-869-9787,,,Mighty Flame,
-1376475,usps,OVID,,OVID,NY,,US,+1 607-869-2841,,"Mo-Fr 09:30-12:30,13:30-16:30; Sa 10:00-12:00",United States Postal Service,Q668687
-1452100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7161 MAIN ST,OVID,NY,,US,,,,United States Postal Service,Q668687
-1452100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7161 MAIN ST,OVID,NY,,US,,,,United States Postal Service,Q668687
-1452100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7161 MAIN ST,OVID,NY,,US,,,,United States Postal Service,Q668687
-,visa,,,OVID,NY,,US,,,,,
-,visa,,,OVID,NY,,US,,,,,
-,visa,,,OVID,NY,,US,,,,,
-,visa,,,OVID,NY,,US,,,,,
-,visa,,,OVID,NY,,US,,,,,
-,visa,,,OVID,NY,,US,,,,,
-,visa,,,OVID,NY,,US,,,,,
-,visa,,,ROCHESTER,NY,,US,,,,,
+165422,bluerhino,Ovid Clover Farm DBA Ovid Big M #64289,,Ovid,NY,14521,US,+1 607-869-3551,,,Blue Rhino,Q65681213
+196980,bluerhino,Fastrac #285,,Ovid,NY,14521,US,+1 607-259-5624,,,Blue Rhino,Q65681213
+6429,dollar_general,Dollar General,,Ovid,NY,14521,US,+1 315-994-9440,https://www.dollargeneral.com/store-directory/ny/ovid/6429,Mo-Su 08:00-21:00,Dollar General,Q145168
+520766,eg_america_us,Fastrac,,Ovid,NY,14521,US,+1 607-269-5624,https://www.fastraccafe.com/find-us/generic-store-page/?id=500285,,Fastrac,Q117324848
+520766,fastrac_cafe_us,Fastrac,,Ovid,NY,14521,US,+1 607-269-5624,https://fastraccafe.com/find-us/generic-store-page/?id=500285,,Fastrac Cafe,Q117324848
+Motorcraft4199USAEnglish,ford,"N.R. Boyce, Inc.",,New York,NY,14521,US,+1 607-869-3291,,,Ford,Q44294
+4234,mightyflame,SNED ACRES,,OVID,NY,14521,US,+1 607-869-9787,,,Mighty Flame,
+1376475,usps,OVID,,OVID,NY,14521,US,+1 607-869-2841,,"Mo-Fr 09:30-12:30,13:30-16:30; Sa 10:00-12:00",United States Postal Service,Q668687
+1452100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7161 MAIN ST,OVID,NY,14521,US,,,,United States Postal Service,Q668687
+1452100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7161 MAIN ST,OVID,NY,14521,US,,,,United States Postal Service,Q668687
+1452100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7161 MAIN ST,OVID,NY,14521,US,,,,United States Postal Service,Q668687
+,visa,,,OVID,NY,14521,US,,,,,
+,visa,,,OVID,NY,14521,US,,,,,
+,visa,,,OVID,NY,14521,US,,,,,
+,visa,,,OVID,NY,14521,US,,,,,
+,visa,,,OVID,NY,14521,US,,,,,
+,visa,,,OVID,NY,14521,US,,,,,
+,visa,,,OVID,NY,14521,US,,,,,
+,visa,,,OVID,NY,14521,US,,,,,
+,visa,,,ROCHESTER,NY,14521,US,,,,,
+62e942091f117b7f1bb2221921e14f49,western_union,DOLLAR GENERAL #6429,,Ovid,NY,14521,US,+1 315-994-9440,https://location.westernunion.com/us/ny/ovid/62e942091f117b7f1bb2221921e14f49,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042
+2eb1d16d9d6e11ba2f98b58fbd31bccd,western_union,KINNEY DRUGS #111,,Ovid,NY,14521,US,+1 607-416-5466,https://location.westernunion.com/us/ny/ovid/2eb1d16d9d6e11ba2f98b58fbd31bccd,Mo-Fr 09:00-18:00; Sa 09:00-16:00,Western Union,Q861042
+31f564eb39ead5f842e41fab0c809142,western_union,BIG M #878,,Ovid,NY,14521,US,+1 607-869-2551,https://location.westernunion.com/us/ny/ovid/31f564eb39ead5f842e41fab0c809142,Mo-Su 08:00-20:00,Western Union,Q861042

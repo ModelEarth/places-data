@@ -1,3 +1,56 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-donkey_rotterdam_den_haag:1870,gbfs,Schiedamsedijk,,,,,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
-donkey_rt:1870,gbfs,Schiedamsedijk,,,,,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+3011001,abn_amro_nl,Geldmaat,,Rotterdam,,3011,NL,,,Mo-Fr 07:00-22:00; Sa-Su 08:00-22:00,ABN AMRO,Q287471
+3011002,abn_amro_nl,Geldmaat,,Rotterdam,,3011,NL,,,Mo-Su 07:00-23:00,ABN AMRO,Q287471
+3011005,abn_amro_nl,Geldmaat,,Rotterdam,,3011,NL,,,Mo-Th 10:00-20:00; Fr 10:00-21:00; Sa 10:00-20:00; Su 12:00-18:00,ABN AMRO,Q287471
+3011007,abn_amro_nl,Geldmaat,,Rotterdam,,3011,NL,,,Mo-Fr 07:00-22:00; Sa-Su 08:00-22:00,ABN AMRO,Q287471
+VGWrRw,carhartt_wip,Carhartt WIP Store Rotterdam,,Rotterdam,,3011,NL,+31 10 230 6680,https://www.carhartt-wip.com/stores/9612,Mo 12:00-18:00; Tu-Sa 10:00-18:00; Su 12:00-18:00,Carhartt Work in Progress,Q123015694
+NL0155,c_and_a,Rotterdam Beursgallery,"Hoogstraat 199, 3011 PM Rotterdam",Rotterdam,,3011,NL,,https://www.c-and-a.com/stores/nl-nl/zuid-holland/rotterdam/hoogstraat-199.html,Mo 10:00-18:00; Tu 10:00-18:00; We 10:00-18:00; Th 10:00-18:00; Fr 10:00-21:00; Sa 10:00-18:00; Su 12:00-18:00,C&A,Q701338
+30622,dominos_pizza_nl,Domino's Pizza Rotterdam Mariniersweg,,ROTTERDAM,,3011,NL,,https://www.dominos.nl/winkel/nl-rotterdammariniersweg-30622,,Domino's,Q839466
+netherlands#rotterdam-boompjes,ernst_young,EY,"Rotterdam Boompjes, Boompjes 258",Rotterdam,,3011,NL,+31 88 407 1000,https://www.ey.com/locations/netherlands#rotterdam-boompjes,,EY,Q489097
+15186065,esprit,Esprit Store Rotterdam,,Rotterdam,,3011,NL,,"https://www.esprit.com/storefinder?storeid=15186065&location=51.92030000,4.48027000",Mo-Tu 12:00-18:00; We-Fr 10:00-18:00; Sa 10:00-21:00; Su 10:00-18:00,Esprit,Q532746
+https://restaurants.fiveguys.nl/#15398819,five_guys_nl,Five Guys Rotterdam Hoogstraat,,Rotterdam,,3011,NL,+31 10 310 6210,https://restaurants.fiveguys.nl/en_nl/hoogstraat-170-172,Mo 00:00-20:00; Tu-Th 12:00-20:00; Fr-Sa 12:00-21:00; Su 12:00-20:00,Five Guys,Q1131810
+donkey_rotterdam_den_haag:1870,gbfs,Schiedamsedijk,,,,3011,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rotterdam_den_haag:2049,gbfs,Willemskade 1,,,,3011,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rotterdam_den_haag:1841,gbfs,Coolsingel de Bijenkorf,,,,3011,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rotterdam_den_haag:1836,gbfs,Gelderskade / Wijnhaven,,,,3011,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rotterdam_den_haag:2112,gbfs,Scheepstimmermanslaan,,,,3011,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rotterdam_den_haag:2333,gbfs,"CoffeeCompany, Pannekoekstraat",,,,3011,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rotterdam_den_haag:3551,gbfs,Markthal Kerk ,,,,3011,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rotterdam_den_haag:2111,gbfs,"Metro Leuvehaven, GGD side",,,,3011,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rotterdam_den_haag:3552,gbfs,Meent,,,,3011,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rt:1870,gbfs,Schiedamsedijk,,,,3011,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+donkey_rt:2049,gbfs,Willemskade 1,,,,3011,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+donkey_rt:1841,gbfs,Coolsingel de Bijenkorf,,,,3011,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+donkey_rt:1836,gbfs,Gelderskade / Wijnhaven,,,,3011,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+donkey_rt:2112,gbfs,Scheepstimmermanslaan,,,,3011,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+donkey_rt:2333,gbfs,"CoffeeCompany, Pannekoekstraat",,,,3011,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+donkey_rt:3551,gbfs,Markthal Kerk ,,,,3011,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+donkey_rt:2111,gbfs,"Metro Leuvehaven, GGD side",,,,3011,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+donkey_rt:3552,gbfs,Meent,,,,3011,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+NL0078,hm,H&M Rotterdam Beursplein,,Rotterdam,,3011,NL,+31 900 1988,,Mo 11:00-19:00; Tu-Th 10:00-19:00; Fr 10:00-21:00; Sa 10:00-19:00; Su 11:00-19:00,H&M,Q188326
+7740,holland_and_barrett,ROTTERDAM MARKTHAL,,Rotterdam,,3011,NL,+31 10 213 1807,https://www.hollandandbarrett.com/stores/rotterdam-markthal-7740/,Mo-Th 10:00-20:00; Fr 10:00-21:00; Sa 10:00-20:00; Su 12:00-18:00,Holland & Barrett,Q5880870
+7973,holland_and_barrett,ROTTERDAM HOOGSTRAAT,,Rotterdam,,3011,NL,+31 10 412 5664,https://www.hollandandbarrett.com/stores/rotterdam-hoogstraat-7973/,Mo 10:00-18:30; Tu-Th 09:30-18:30; Fr 09:30-21:00; Sa 09:30-18:30; Su 11:30-18:00,Holland & Barrett,Q5880870
+80374,ing,Rotterdam-Coolsingel,,Rotterdam,,3011,NL,,,Mo-Fr 10:00-18:00; Sa 10:00-16:00,ING,Q645708
+6249,kinki_nl,Kinki Kappers,,Rotterdam,,3011,NL,+31 10 280 0410,https://www.kinki.nl/rotterdam-hoogstraat,,Kinki Kappers,Q124152910
+NL014,longchamp,Van Os Tassen En Koffers,,ROTTERDAM,,3011,NL,+31 172 447 590,,,Longchamp,Q1869471
+https://www.spar.nl/winkels/spar-city-glashaven-96/,spar_nl,SPAR city Glashaven,,Rotterdam,,3011,NL,+31 10 404 7655,https://prod.spar.nl/winkels/spar-city-glashaven-96/,Mo-Sa 08:00-21:00; Su 10:00-18:00,Spar,Q610492
+8796411396119,thebodyshop,Rotterdam Beurstraverse,,ROTTERDAM,,3011,NL,,https://www.thebodyshop.com/nl-nl/store-details/rotterdam-beurstraverse/3436,,The Body Shop,Q837851
+S382,timberland,Timberland - Rotterdam,,Rotterdam,,3011,NL,+31 10 213 3029,,Mo 12:00-18:00; Tu-Th 10:00-18:00; Fr 10:00-21:00; Sa 10:00-18:00; Su 12:00-18:00,Timberland,Q1539185
+,visa,,,ROTTERDAM,,3011,NL,,,,,
+,visa,,,ROTTERDAM,,3011,NL,,,,,
+,visa,,,ROTTERDAM,,3011,NL,,,,,
+,visa,,,ROTTERDAM,,3011,NL,,,,,
+,visa,,,ROTTERDAM,,3011,NL,,,,,
+,visa,,,ROTTERDAM,,3011,NL,,,,,
+,visa,,,ROTTERDAM,,3011,NL,,,,,
+,visa,,,ROTTERDAM,,3011,NL,,,,,
+,visa,,,ROTTERDAM,,3011,NL,,,,,
+,visa,,,ROTTERDAM,,3011,NL,,,,,
+,visa,,,ROTTERDAM,,3011,NL,,,,,
+,visa,,,ROTTERDAM,,3011,NL,,,,,
+,visa,,,ROTTERDAM,,3011,NL,,,,,
+,visa,,,ROTTERDAM,,3011,NL,,,,,
+,visa,,,ROTTERDAM,,3011,NL,,,,,
+6NL12101,volvo,Down Town Store Rotterdam,,Rotterdam,,3011,NL,,https://www.mobilitycentre.nl,,Volvo,Q215293
+1231,we_nl,WE,,Rotterdam,,3011,NL,+31 10 411 5755,,Mo 12:00-19:00; Tu-Th 10:00-19:00; Fr 10:00-21:00; Sa 10:00-19:00; Su 12:00-18:00,We,Q1987861
+1027,we_nl,WE,,Rotterdam,,3011,NL,+31 10 240 0629,,Mo 12:00-19:00; Tu-Th 10:00-19:00; Fr 10:00-21:00; Sa 10:00-19:00; Su 12:00-18:00,We,Q1987861

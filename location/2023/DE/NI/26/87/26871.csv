@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA21407,audi,Autohaus Gebr. Schwarte GmbH & Co. KG,"Lehrer-Köhne-Straße 9-13, 26871 Papenburg",Papenburg,Lower Saxony,,DE,+49 4961 929740,,,Audi,Q23317
-https://www.mediamarkt.de/de/store/papenburg-280,media_markt_de,MediaMarkt Papenburg,,Papenburg,NI,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/papenburg-280,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
-32080,thomas_philipps,Thomas Philipps Papenburg,,Papenburg,Lower Saxony,,DE,+49 4961 768725,,Mo-Fr 08:00-18:00; Sa 08:00-15:00,Thomas Philipps,Q1424735
+DEUA21407,audi,Autohaus Gebr. Schwarte GmbH & Co. KG,"Lehrer-Köhne-Straße 9-13, 26871 Papenburg",Papenburg,Lower Saxony,26871,DE,+49 4961 929740,,,Audi,Q23317
+https://www.mediamarkt.de/de/store/papenburg-280,media_markt_de,MediaMarkt Papenburg,,Papenburg,NI,26871,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/papenburg-280,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
+32080,thomas_philipps,Thomas Philipps Papenburg,,Papenburg,Lower Saxony,26871,DE,+49 4961 768725,,Mo-Fr 08:00-18:00; Sa 08:00-15:00,Thomas Philipps,Q1424735

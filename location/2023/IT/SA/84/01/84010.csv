@@ -1,34 +1,34 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-140689,conad_it,,"VIA TRAV.SAN GIOVANNI A MARE 8, 84010 MINORI",,SA,,IT,+39 089 853538,https://www.conad.it/ricerca-negozi/margherita-conad-via-travsan-giovanni-a-mare-8-84010-minori--004783,"Mo-Sa 07:15-14:00,16:30-21:00; Su 08:00-12:30",Margherita Conad,
-67935464,moneygram,LUN@TEL,,SAN MARZANO SUL SARNO,SA,,IT,+39 081 955154,,Mo-Sa 09:00-20:30; Su 09:00-13:00,MoneyGram,Q1944412
-65735624,moneygram,PIGNATARO ANGELA,,SAN MARZANO SUL SARNO,SA,,IT,+39 081 518 6627,,Mo-Su 07:30-23:00,MoneyGram,Q1944412
-74134818,moneygram,ISOLA DEL CAFFE',,SAN MARZANO SUL SARNO,SA,,IT,+39 081 957778,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
-74904475,moneygram,AGENZIA DI VIAGGI LUNEVILLE,,SAN MARZANO SUL SARNO,SA,,IT,+39 338 322 3689,,Mo-Su 07:00-23:00,MoneyGram,Q1944412
-66476775,moneygram,MARTORELLI FRANCESCO,,SAN VALENTINO TORIO,SA,,IT,+39 081 956482,,Mo-Sa 08:30-21:00; Su 00:00-24:00,MoneyGram,Q1944412
-00PV008019,q8_italia,Q8,,CONCA DEI MARINI,SA,,IT,,,,Q8,Q1634762
-,visa,,,RAVELLO,SA,,IT,,,,,
-,visa,,,MINORI,SA,,IT,,,,,
-,visa,,,MINORI,SA,,IT,,,,,
-,visa,,,MINORI,SA,,IT,,,,,
-,visa,,,MINORI,SA,,IT,,,,,
-,visa,,,MAIORI,SA,,IT,,,,,
-,visa,,,MAIORI,SA,,IT,,,,,
-,visa,,,MAIORI,SA,,IT,,,,,
-,visa,,,CETARA,SA,,IT,,,,,
-,visa,,,TRAMONTI,SA,,IT,,,,,
-,visa,,,SAN LORENZO DI S.EGIDIO,SA,,IT,,,,,
-,visa,,,SANT'EGIDIO DEL MONTE AL,SA,,IT,,,,,
-,visa,,,SANT'EGIDIO DEL MONTE AL,SA,,IT,,,,,
-,visa,,,SANT'EGIDIO DEL MONTE AL,SA,,IT,,,,,
-,visa,,,SAN MARZANO SUL SARNO,SA,,IT,,,,,
-,visa,,,SAN MARZANO SUL SARNO,SA,,IT,,,,,
-,visa,,,SAN MARZANO SUL SARNO,SA,,IT,,,,,
-,visa,,,SAN VALENTINO TORIO,SA,,IT,,,,,
-cead404fcb70e523c878b1fa254dd796,western_union,LONGOBARDI ANTONIO,,San Valentino Torio,SALERNO,,IT,+39 081 939269,https://location.westernunion.com/it/salerno/san-valentino-torio/cead404fcb70e523c878b1fa254dd796,Mo-Sa 07:00-19:30; Su 07:00-23:00,Western Union,Q861042
-1abd6369aed707e8cd245e79d8119020,western_union,MARTORELLI FRANCESCO,,San Valentino Torio,SALERNO,,IT,+39 081 956482,https://location.westernunion.com/it/salerno/san-valentino-torio/1abd6369aed707e8cd245e79d8119020,Mo-Sa 07:30-20:30,Western Union,Q861042
-fbc5e0bae0357442a0f391c7c16364fc,western_union,ZAMBRANO VALENTINO,,San Valentino Torio,SALERNO,,IT,+39 081 320 8023,https://location.westernunion.com/it/salerno/san-valentino-torio/fbc5e0bae0357442a0f391c7c16364fc,Mo-Sa 06:00-21:30; Su 06:00-13:30,Western Union,Q861042
-216a8de783ecb2f191b135335c2df04b,western_union,LUNEVILLE ANDREA,,San Marzano Sul Sarno,SALERNO,,IT,+39 081 955154,https://location.westernunion.com/it/salerno/san-marzano-sul-sarno/216a8de783ecb2f191b135335c2df04b,Mo-Su 09:00-20:30,Western Union,Q861042
-228c5910dc5eee679c7d68fe5cfda5d3,western_union,ISOLA DEL CAFFE  DI WYDRONEK JANKOWSKA M,,San Marzano Sul Sarno,SALERNO,,IT,+39 081 957778,https://location.westernunion.com/it/salerno/san-marzano-sul-sarno/228c5910dc5eee679c7d68fe5cfda5d3,Mo-Su 04:00-23:00,Western Union,Q861042
-ff705326dea1ded5203d2760e0bc3c4d,western_union,POINT SERVICE DI PIGNATARO ANGELA,,San Marzano Sul Sarno,SALERNO,,IT,+39 081 518 6627,https://location.westernunion.com/it/salerno/san-marzano-sul-sarno/ff705326dea1ded5203d2760e0bc3c4d,Mo-Su 09:00-21:00,Western Union,Q861042
-71bd17adda5869e64756f5c2513d2da7,western_union,APICELLA RAFFAELE,,Maiori,SALERNO,,IT,+39 800 464 464,https://location.westernunion.com/it/salerno/maiori/71bd17adda5869e64756f5c2513d2da7,Mo-Sa 08:00-20:30; Su 10:30-14:00,Western Union,Q861042
-67a5287d71ea4882cb951eedbd53af68,western_union,DE VITA ANDREA,,Maiori,SALERNO,,IT,+39 089 851432,https://location.westernunion.com/it/salerno/maiori/67a5287d71ea4882cb951eedbd53af68,Mo-Sa 09:00-21:00,Western Union,Q861042
+140689,conad_it,,"VIA TRAV.SAN GIOVANNI A MARE 8, 84010 MINORI",,SA,84010,IT,+39 089 853538,https://www.conad.it/ricerca-negozi/margherita-conad-via-travsan-giovanni-a-mare-8-84010-minori--004783,"Mo-Sa 07:15-14:00,16:30-21:00; Su 08:00-12:30",Margherita Conad,
+67935464,moneygram,LUN@TEL,,SAN MARZANO SUL SARNO,SA,84010,IT,+39 081 955154,,Mo-Sa 09:00-20:30; Su 09:00-13:00,MoneyGram,Q1944412
+65735624,moneygram,PIGNATARO ANGELA,,SAN MARZANO SUL SARNO,SA,84010,IT,+39 081 518 6627,,Mo-Su 07:30-23:00,MoneyGram,Q1944412
+74134818,moneygram,ISOLA DEL CAFFE',,SAN MARZANO SUL SARNO,SA,84010,IT,+39 081 957778,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
+74904475,moneygram,AGENZIA DI VIAGGI LUNEVILLE,,SAN MARZANO SUL SARNO,SA,84010,IT,+39 338 322 3689,,Mo-Su 07:00-23:00,MoneyGram,Q1944412
+66476775,moneygram,MARTORELLI FRANCESCO,,SAN VALENTINO TORIO,SA,84010,IT,+39 081 956482,,Mo-Sa 08:30-21:00; Su 00:00-24:00,MoneyGram,Q1944412
+00PV008019,q8_italia,Q8,,CONCA DEI MARINI,SA,84010,IT,,,,Q8,Q1634762
+,visa,,,RAVELLO,SA,84010,IT,,,,,
+,visa,,,MINORI,SA,84010,IT,,,,,
+,visa,,,MINORI,SA,84010,IT,,,,,
+,visa,,,MINORI,SA,84010,IT,,,,,
+,visa,,,MINORI,SA,84010,IT,,,,,
+,visa,,,MAIORI,SA,84010,IT,,,,,
+,visa,,,MAIORI,SA,84010,IT,,,,,
+,visa,,,MAIORI,SA,84010,IT,,,,,
+,visa,,,CETARA,SA,84010,IT,,,,,
+,visa,,,TRAMONTI,SA,84010,IT,,,,,
+,visa,,,SAN LORENZO DI S.EGIDIO,SA,84010,IT,,,,,
+,visa,,,SANT'EGIDIO DEL MONTE AL,SA,84010,IT,,,,,
+,visa,,,SANT'EGIDIO DEL MONTE AL,SA,84010,IT,,,,,
+,visa,,,SANT'EGIDIO DEL MONTE AL,SA,84010,IT,,,,,
+,visa,,,SAN MARZANO SUL SARNO,SA,84010,IT,,,,,
+,visa,,,SAN MARZANO SUL SARNO,SA,84010,IT,,,,,
+,visa,,,SAN MARZANO SUL SARNO,SA,84010,IT,,,,,
+,visa,,,SAN VALENTINO TORIO,SA,84010,IT,,,,,
+cead404fcb70e523c878b1fa254dd796,western_union,LONGOBARDI ANTONIO,,San Valentino Torio,SALERNO,84010,IT,+39 081 939269,https://location.westernunion.com/it/salerno/san-valentino-torio/cead404fcb70e523c878b1fa254dd796,Mo-Sa 07:00-19:30; Su 07:00-23:00,Western Union,Q861042
+1abd6369aed707e8cd245e79d8119020,western_union,MARTORELLI FRANCESCO,,San Valentino Torio,SALERNO,84010,IT,+39 081 956482,https://location.westernunion.com/it/salerno/san-valentino-torio/1abd6369aed707e8cd245e79d8119020,Mo-Sa 07:30-20:30,Western Union,Q861042
+fbc5e0bae0357442a0f391c7c16364fc,western_union,ZAMBRANO VALENTINO,,San Valentino Torio,SALERNO,84010,IT,+39 081 320 8023,https://location.westernunion.com/it/salerno/san-valentino-torio/fbc5e0bae0357442a0f391c7c16364fc,Mo-Sa 06:00-21:30; Su 06:00-13:30,Western Union,Q861042
+216a8de783ecb2f191b135335c2df04b,western_union,LUNEVILLE ANDREA,,San Marzano Sul Sarno,SALERNO,84010,IT,+39 081 955154,https://location.westernunion.com/it/salerno/san-marzano-sul-sarno/216a8de783ecb2f191b135335c2df04b,Mo-Su 09:00-20:30,Western Union,Q861042
+228c5910dc5eee679c7d68fe5cfda5d3,western_union,ISOLA DEL CAFFE  DI WYDRONEK JANKOWSKA M,,San Marzano Sul Sarno,SALERNO,84010,IT,+39 081 957778,https://location.westernunion.com/it/salerno/san-marzano-sul-sarno/228c5910dc5eee679c7d68fe5cfda5d3,Mo-Su 04:00-23:00,Western Union,Q861042
+ff705326dea1ded5203d2760e0bc3c4d,western_union,POINT SERVICE DI PIGNATARO ANGELA,,San Marzano Sul Sarno,SALERNO,84010,IT,+39 081 518 6627,https://location.westernunion.com/it/salerno/san-marzano-sul-sarno/ff705326dea1ded5203d2760e0bc3c4d,Mo-Su 09:00-21:00,Western Union,Q861042
+71bd17adda5869e64756f5c2513d2da7,western_union,APICELLA RAFFAELE,,Maiori,SALERNO,84010,IT,+39 800 464 464,https://location.westernunion.com/it/salerno/maiori/71bd17adda5869e64756f5c2513d2da7,Mo-Sa 08:00-20:30; Su 10:30-14:00,Western Union,Q861042
+67a5287d71ea4882cb951eedbd53af68,western_union,DE VITA ANDREA,,Maiori,SALERNO,84010,IT,+39 089 851432,https://location.westernunion.com/it/salerno/maiori/67a5287d71ea4882cb951eedbd53af68,Mo-Sa 09:00-21:00,Western Union,Q861042

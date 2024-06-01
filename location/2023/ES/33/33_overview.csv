@@ -1,7 +1,7 @@
 City,Place Name,Zipcode,Name
-Gijon,hugo_boss,,unknown,BOSS Menswear Shop
-Oviedo,hugo_boss,,unknown,BOSS Menswear Shop
-SILVOTA LLANERA,q8_italia,,unknown,Q8
-GIJON,q8_italia,,unknown,Q8
-LA LLOREDA-GIJON,q8_italia,,unknown,Q8
-unknown,skoda,,unknown,"AUTOPRIN, S.A."
+Gijon,hugo_boss,"=""33211""",BOSS Menswear Shop
+Oviedo,hugo_boss,"=""33003""",BOSS Menswear Shop
+SILVOTA LLANERA,q8_italia,"=""33192""",Q8
+GIJON,q8_italia,"=""33211""",Q8
+LA LLOREDA-GIJON,q8_italia,"=""33211""",Q8
+unknown,skoda,"=""33392""","AUTOPRIN, S.A."

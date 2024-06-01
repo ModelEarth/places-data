@@ -1,69 +1,69 @@
 City,Place Name,Zipcode,Name
-Aguascalientes Aguascalientes,american_eagle_outfitters,,unknown,American Eagle & Aerie Store Altaria Mall
-Aguascalientes,anytime_fitness,,unknown,Anytime Fitness
-Aguascalientes,audi,Boulevard Luis Donaldo Colosio No. 402 402 20115 Aguascalientes,unknown,Audi Center Aguascalientes
-Cabo San Lucas,avis,,unknown,Avis Mexico Cabo San Lucas
-Tuxtla Gutierrez,avis,,unknown,Avis Mexico Tuxtla Gutierrez
-La Paz,avis,,unknown,Avis Mexico La Paz
-Aguascalientes,avis,,unknown,Avis Mexico Aguascalientes Airport
-Aguascalientes,bmw_group,,unknown,Soni Aguascalientes Soni Aguascalientes S.A de C.V Soni Aguascalientes
-Pabellon de Arteaga,bp,,unknown,BP
-Aguascalientes,bp,,unknown,BP
-Calvillo,bp,,unknown,BP
-Jesus Maria,bp,,unknown,BP
-Rincón de Romos,bp,,unknown,BP
-Aguascalientes,citi,,unknown,SAB ESPACIO 3
-Rincón De Romos,first_cash,,unknown,First Cash Pawn
-Pabellón De Arteaga,first_cash,,unknown,First Cash Pawn
-Jesús María,first_cash,,unknown,First Cash Pawn
-Aguascalientes,first_cash,,unknown,Cash Ya! Empeno
-Aguascalientes,hm,,unknown,Boulevard Zacatecas Norte #849
-Aguascalientes,hugo_boss,,unknown,BOSS Menswear Store
-Aguascalientes,mercedes_benz,,unknown,"Automotriz Romo, S.A. de C.V."
-Aguascalientes,nissan_europe,,unknown,AGUASCALIENTES SUR
-Pachuca de Soto Hidalgo,petland_us,Av Camino Real de La Plata No 100 Local 262 Col. Zona Plateada,unknown,Petland Pachuca
-Mexico DF,petland_us,Del Cuajimalpa de Morelos,unknown,Petland Santa Fe
-Aguascalientes,sams_club_mx,,unknown,"Sam's Club Santa Monica, Ags."
-Aguascalientes,vertiche_mx,Andador Juárez 105 A Col. Centro,unknown,AGUASCALIENTES III
-Aguascalientes,vertiche_mx,Andador Allende 118 y 120,unknown,AGUASCALIENTES
-Aguascalientes,vertiche_mx,AV. Km1 de la Av. Tecnologico del Ejido Num. 120,unknown,ESPACIO AGUASCALIENTES
-AGUASCALIENTES,visa,,unknown,unknown
-CAMPECHE,visa,,unknown,unknown
-CHIAPAS,visa,,unknown,unknown
-VERACRUZ,visa,,unknown,unknown
-OAXACA,visa,,unknown,unknown
-HIDALGO,visa,,unknown,unknown
-TAMAULIPAS,visa,,unknown,unknown
-JESUS MARIA,visa,,unknown,unknown
-NUEVO LEON,visa,,unknown,unknown
-GUERRERO,visa,,unknown,unknown
-RINCON DE ROMOS,visa,,unknown,unknown
-ZACATECAS,visa,,unknown,unknown
-PABELLON DE ARTEAGA,visa,,unknown,unknown
-SAN FCO. DE LOS ROMO,visa,,unknown,unknown
-SAN FRANCISCO DE LOS ROMO,visa,,unknown,unknown
-SAN FRANCISCO DE LOS,visa,,unknown,unknown
-COSIO,visa,,unknown,unknown
-SAN FCODE LOS ROMOS,visa,,unknown,unknown
-PENUELAS,visa,,unknown,unknown
-JESUS MARIA (AGUASCALIENTES),visa,,unknown,unknown
-SAN JOSE DE GRACIA,visa,,unknown,unknown
-CALVILLO,visa,,unknown,unknown
-CHIHUAHUA,visa,,unknown,unknown
-SINALOA,visa,,unknown,unknown
-SONORA,visa,,unknown,unknown
-Aguascalientes,western_union,,unknown,OXXO SAN ANTONIO AGU
-Rincon De Romos,western_union,,unknown,OXXO PADRE NIEVES AGU
-Jesus Maria,western_union,,unknown,OXXO SERV MARGARITAS AGU
-Gral J M Morelos Y Pavon,western_union,,unknown,TELECOMM 01007
-Asientos,western_union,,unknown,OXXO CIENEGA AGU
-San Francisco De Los Romo,western_union,,unknown,FARMACIAS STA MARIA SAN PANCHO TD
-Pabellon De Arteaga,western_union,,unknown,AURRERA PABELLON DE ARTEAGA 2113
-Calvillo,western_union,,unknown,OXXO CALVILLO CENTRO AGU
-Cosio,western_union,,unknown,OXXO PIEDRA GORDA AGU
-Villa Licenciado Jesus Teran,western_union,,unknown,TELECOMM 01022
-El Llano,western_union,,unknown,TIENDAS NETO PALO ALTO 0866
-San Jose De Gracia,western_union,,unknown,TELECOMM 01017
-Tepezala,western_union,,unknown,TELECOMM 01019
-Palo Alto,western_union,,unknown,ENVIOS SILVA GWIN AP CASH
-Villa Juarez,western_union,,unknown,TELECOMM 01016
+Aguascalientes Aguascalientes,american_eagle_outfitters,"=""20116""",American Eagle & Aerie Store Altaria Mall
+Aguascalientes,anytime_fitness,"=""20230""",Anytime Fitness
+Aguascalientes,audi,"=""20115""",Audi Center Aguascalientes
+Cabo San Lucas,avis,"=""23410""",Avis Mexico Cabo San Lucas
+Tuxtla Gutierrez,avis,"=""29000""",Avis Mexico Tuxtla Gutierrez
+La Paz,avis,unknown,Avis Mexico La Paz
+Aguascalientes,avis,"=""20340""",Avis Mexico Aguascalientes Airport
+Aguascalientes,bmw_group,"=""20115""",Soni Aguascalientes Soni Aguascalientes S.A de C.V Soni Aguascalientes
+Pabellon de Arteaga,bp,"=""87099""",BP
+Aguascalientes,bp,"=""20670""",BP
+Calvillo,bp,"=""20862""",BP
+Jesus Maria,bp,"=""20920""",BP
+Rincón de Romos,bp,"=""20400""",BP
+Aguascalientes,citi,"=""20196""",SAB ESPACIO 3
+Rincón De Romos,first_cash,"=""20410""",First Cash Pawn
+Pabellón De Arteaga,first_cash,"=""20676""",First Cash Pawn
+Jesús María,first_cash,"=""20920""",First Cash Pawn
+Aguascalientes,first_cash,"=""20299""",Cash Ya! Empeno
+Aguascalientes,hm,"=""20126""",Boulevard Zacatecas Norte #849
+Aguascalientes,hugo_boss,"=""20116""",BOSS Menswear Store
+Aguascalientes,mercedes_benz,"=""20115""","Automotriz Romo, S.A. de C.V."
+Aguascalientes,nissan_europe,"=""20270""",AGUASCALIENTES SUR
+Pachuca de Soto Hidalgo,petland_us,unknown,Petland Pachuca
+Mexico DF,petland_us,"=""1219""",Petland Santa Fe
+Aguascalientes,sams_club_mx,"=""20289""","Sam's Club Santa Monica, Ags."
+Aguascalientes,vertiche_mx,"=""20000""",AGUASCALIENTES III
+Aguascalientes,vertiche_mx,"=""20000""",AGUASCALIENTES
+Aguascalientes,vertiche_mx,"=""20198""",ESPACIO AGUASCALIENTES
+AGUASCALIENTES,visa,"=""20311""",unknown
+CAMPECHE,visa,"=""24900""",unknown
+CHIAPAS,visa,"=""29960""",unknown
+VERACRUZ,visa,"=""96600""",unknown
+OAXACA,visa,"=""70190""",unknown
+HIDALGO,visa,"=""42000""",unknown
+TAMAULIPAS,visa,"=""89800""",unknown
+JESUS MARIA,visa,"=""20910""",unknown
+NUEVO LEON,visa,"=""66004""",unknown
+GUERRERO,visa,"=""39200""",unknown
+RINCON DE ROMOS,visa,"=""20420""",unknown
+ZACATECAS,visa,"=""98600""",unknown
+PABELLON DE ARTEAGA,visa,"=""20680""",unknown
+SAN FCO. DE LOS ROMO,visa,"=""20300""",unknown
+SAN FRANCISCO DE LOS ROMO,visa,"=""20358""",unknown
+SAN FRANCISCO DE LOS,visa,"=""20358""",unknown
+COSIO,visa,"=""20460""",unknown
+SAN FCODE LOS ROMOS,visa,"=""20355""",unknown
+PENUELAS,visa,"=""20340""",unknown
+JESUS MARIA (AGUASCALIENTES),visa,"=""20900""",unknown
+SAN JOSE DE GRACIA,visa,"=""20500""",unknown
+CALVILLO,visa,"=""20800""",unknown
+CHIHUAHUA,visa,"=""31820""",unknown
+SINALOA,visa,"=""81121""",unknown
+SONORA,visa,"=""85420""",unknown
+Aguascalientes,western_union,"=""20376""",OXXO SAN ANTONIO AGU
+Rincon De Romos,western_union,"=""20400""",OXXO PADRE NIEVES AGU
+Jesus Maria,western_union,"=""20909""",OXXO SERV MARGARITAS AGU
+Gral J M Morelos Y Pavon,western_union,"=""20320""",TELECOMM 01007
+Asientos,western_union,"=""20722""",OXXO CIENEGA AGU
+San Francisco De Los Romo,western_union,"=""20300""",FARMACIAS STA MARIA SAN PANCHO TD
+Pabellon De Arteaga,western_union,"=""20677""",AURRERA PABELLON DE ARTEAGA 2113
+Calvillo,western_union,"=""20800""",OXXO CALVILLO CENTRO AGU
+Cosio,western_union,"=""20467""",OXXO PIEDRA GORDA AGU
+Villa Licenciado Jesus Teran,western_union,unknown,TELECOMM 01022
+El Llano,western_union,"=""20330""",TIENDAS NETO PALO ALTO 0866
+San Jose De Gracia,western_union,"=""20500""",TELECOMM 01017
+Tepezala,western_union,"=""20600""",TELECOMM 01019
+Palo Alto,western_union,"=""20330""",ENVIOS SILVA GWIN AP CASH
+Villa Juarez,western_union,"=""20170""",TELECOMM 01016

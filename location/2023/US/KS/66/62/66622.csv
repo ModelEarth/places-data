@@ -1,5 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-50725,citi,ATM CVS,,Topeka,KS,,US,,,,Citibank,Q857063
-,visa,,,TOPEKA,KS,,US,,,,,
-,visa,,,TOPEKA,KS,,US,,,,,
-,visa,,,TOPEKA,KS,,US,,,,,
+50725,citi,ATM CVS,,Topeka,KS,66622,US,,,,Citibank,Q857063
+vha_589A5,department_veterans_affairs,Colmery-O'Neil Veterans' Administration Medical Center,,Topeka,KS,66622,US,+1 785-350-3111,https://www.va.gov/eastern-kansas-health-care/locations/colmery-oneil-veterans-administration-medical-center/,,Department Veterans Affairs,Q592576
+,visa,,,TOPEKA,KS,66622,US,,,,,
+,visa,,,TOPEKA,KS,66622,US,,,,,
+,visa,,,TOPEKA,KS,66622,US,,,,,

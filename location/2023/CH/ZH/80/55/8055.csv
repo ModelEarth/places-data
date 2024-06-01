@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-11362276,shell,MIGROL SERVICE TRIEMLI.,,ZUERICH,Zürich,,CH,+41 44 450 25 55,https://find.shell.com/ch/fuel/11362276-migrol-service-triemli,24/7,Shell,Q110716465
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH WIEDIKON,ZH,,CH,,,,,
-,visa,,,ZUERICH WIEDIKON,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
+11362276,shell,MIGROL SERVICE TRIEMLI.,,ZUERICH,Zürich,8055,CH,+41 44 450 25 55,https://find.shell.com/ch/fuel/11362276-migrol-service-triemli,24/7,Shell,Q110716465
+,visa,,,ZUERICH,ZH,8055,CH,,,,,
+,visa,,,ZUERICH,ZH,8055,CH,,,,,
+,visa,,,ZUERICH WIEDIKON,ZH,8055,CH,,,,,
+,visa,,,ZUERICH WIEDIKON,ZH,8055,CH,,,,,
+,visa,,,ZUERICH,ZH,8055,CH,,,,,

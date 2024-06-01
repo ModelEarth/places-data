@@ -1,14 +1,18 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25232602,fedex,,,Lake View,IA,,US,+1 800-463-3339,https://local.fedex.com/en-us/ia/lake-view/amwah,,FedEx,Q459477
-https://stations.sinclairoil.com/ia/lake-view/1211-9th-st,sinclair_us,Sinclair Gas Station,,Lake View,IA,,US,+1 712-657-2412,https://stations.sinclairoil.com/ia/lake-view/1211-9th-st,Mo-Su 05:00-22:00,Sinclair,Q1290900
-1369649,usps,LAKE VIEW,,LAKE VIEW,IA,,US,+1 712-657-8531,,"Mo-Fr 08:00-11:00,12:00-16:15; Sa 08:30-10:00",United States Postal Service,Q668687
-1435472,usps,CARNARVON,,CARNARVON,IA,,US,+1 712-664-2075,,Mo-Fr 07:30-11:30; Sa 08:00-12:00,United States Postal Service,Q668687
-5145000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,521 3RD ST,LAKE VIEW,IA,,US,,,,United States Postal Service,Q668687
-5145000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,521 3RD ST,LAKE VIEW,IA,,US,,,,United States Postal Service,Q668687
-5145000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,521 3RD ST,LAKE VIEW,IA,,US,,,,United States Postal Service,Q668687
-5145000002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,201 370TH ST,LAKE VIEW,IA,,US,,,,United States Postal Service,Q668687
-,visa,,,CARNARVON,IA,,US,,,,,
-,visa,,,LAKE VIEW,IA,,US,,,,,
-,visa,,,LAKE VIEW,IA,,US,,,,,
-,visa,,,LAKE VIEW,IA,,US,,,,,
-,visa,,,LAKEVIEW,IA,,US,,,,,
+15854,dollar_general,Dollar General,,Lake View,IA,51450,US,+1 515-207-7615,https://www.dollargeneral.com/store-directory/ia/lake-view/15854,Mo-Su 08:00-21:00,Dollar General,Q145168
+https://local.fedex.com/#25232602,fedex,,,Lake View,IA,51450,US,+1 800-463-3339,https://local.fedex.com/en-us/ia/lake-view/amwah,,FedEx,Q459477
+https://stations.sinclairoil.com/ia/lake-view/1211-9th-st,sinclair_us,Sinclair Gas Station,,Lake View,IA,51450,US,+1 712-657-2412,https://stations.sinclairoil.com/ia/lake-view/1211-9th-st,Mo-Su 05:00-22:00,Sinclair,Q1290900
+1369649,usps,LAKE VIEW,,LAKE VIEW,IA,51450,US,+1 712-657-8531,,"Mo-Fr 08:00-11:00,12:00-16:15; Sa 08:30-10:00",United States Postal Service,Q668687
+1435472,usps,CARNARVON,,CARNARVON,IA,51450,US,+1 712-664-2075,,Mo-Fr 07:30-11:30; Sa 08:00-12:00,United States Postal Service,Q668687
+5145000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,521 3RD ST,LAKE VIEW,IA,51450,US,,,,United States Postal Service,Q668687
+5145000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,521 3RD ST,LAKE VIEW,IA,51450,US,,,,United States Postal Service,Q668687
+5145000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,521 3RD ST,LAKE VIEW,IA,51450,US,,,,United States Postal Service,Q668687
+5145000002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,201 370TH ST,LAKE VIEW,IA,51450,US,,,,United States Postal Service,Q668687
+,visa,,,CARNARVON,IA,51450,US,,,,,
+,visa,,,LAKE VIEW,IA,51450,US,,,,,
+,visa,,,LAKE VIEW,IA,51450,US,,,,,
+,visa,,,LAKE VIEW,IA,51450,US,,,,,
+,visa,,,LAKEVIEW,IA,51450,US,,,,,
+,visa,,,LAKE VIEW,IA,51450,US,,,,,
+,visa,,,LAKE VIEW,IA,51450,US,,,,,
+4eaeebfef55f34261716298a7d12170b,western_union,DOLLAR GENERAL #15854,,Lake View,IA,51450,US,+1 515-207-7615,https://location.westernunion.com/us/ia/lake-view/4eaeebfef55f34261716298a7d12170b,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

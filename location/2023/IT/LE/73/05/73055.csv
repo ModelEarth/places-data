@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-143794,conad_it,,"VIA SAN GIOVANNI BOSCO SNC, 73055 RACALE",,LE,,IT,+39 0833 552618,https://www.conad.it/ricerca-negozi/margherita-conad-via-san-giovanni-bosco-snc-73055-racale--007030,"Mo-We 08:00-13:00,16:00-19:00; Th 08:00-13:00; Fr-Sa 08:00-13:00,16:00-19:00",Margherita Conad,
-143823,conad_it,Conad,"S.P. PER GALLIPOLI SNC, 73055 RACALE",,LE,,IT,+39 0833 550302,https://www.conad.it/ricerca-negozi/conad-sp-per-gallipoli-snc-73055-racale--009561,Mo-Sa 08:00-20:30; Su 09:00-13:00,Conad,Q639075
-,visa,,,RACALE,LE,,IT,,,,,
-bb385f200ed189f4d0b656f9794e88a0,western_union,TABACCHERIA RACALE VINCENTE DI,,Racale,LECCE,,IT,+39 0833 551183,https://location.westernunion.com/it/lecce/racale/bb385f200ed189f4d0b656f9794e88a0,Mo-Sa 09:00-19:30,Western Union,Q861042
-28251daae9be7d82ab7727cb1cb0654f,western_union,POST FINANCE SOCIETA A RESPONSABILITA,,Racale,LECCE,,IT,+39 0833 185 7465,https://location.westernunion.com/it/lecce/racale/28251daae9be7d82ab7727cb1cb0654f,Mo-Sa 08:00-19:00,Western Union,Q861042
+143794,conad_it,,"VIA SAN GIOVANNI BOSCO SNC, 73055 RACALE",,LE,73055,IT,+39 0833 552618,https://www.conad.it/ricerca-negozi/margherita-conad-via-san-giovanni-bosco-snc-73055-racale--007030,"Mo-We 08:00-13:00,16:00-19:00; Th 08:00-13:00; Fr-Sa 08:00-13:00,16:00-19:00",Margherita Conad,
+143823,conad_it,Conad,"S.P. PER GALLIPOLI SNC, 73055 RACALE",,LE,73055,IT,+39 0833 550302,https://www.conad.it/ricerca-negozi/conad-sp-per-gallipoli-snc-73055-racale--009561,Mo-Sa 08:00-20:30; Su 09:00-13:00,Conad,Q639075
+,visa,,,RACALE,LE,73055,IT,,,,,
+bb385f200ed189f4d0b656f9794e88a0,western_union,TABACCHERIA RACALE VINCENTE DI,,Racale,LECCE,73055,IT,+39 0833 551183,https://location.westernunion.com/it/lecce/racale/bb385f200ed189f4d0b656f9794e88a0,Mo-Sa 09:00-19:30,Western Union,Q861042
+28251daae9be7d82ab7727cb1cb0654f,western_union,POST FINANCE SOCIETA A RESPONSABILITA,,Racale,LECCE,73055,IT,+39 0833 185 7465,https://location.westernunion.com/it/lecce/racale/28251daae9be7d82ab7727cb1cb0654f,Mo-Sa 08:00-19:00,Western Union,Q861042

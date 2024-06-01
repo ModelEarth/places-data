@@ -1,26 +1,30 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-204087,bluerhino,CASEY'S GENERAL STORE #3441,,WESTVILLE,OK,,US,+1 918-602-1213,,,Blue Rhino,Q65681213
-7756,dollar_general,Dollar General,,Westville,OK,,US,+1 539-202-3895,https://www.dollargeneral.com/store-directory/ok/westville/7756,Mo-Su 08:00-22:00,Dollar General,Q145168
-33337,family_dollar_us,FAMILY DOLLAR #13337,,Westville,OK,,US,+1 918-525-6078,https://www.familydollar.com/locations/ok/westville/33337/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
-https://stations.sinclairoil.com/ok/westville/hwy-59-&-buffington-rd,sinclair_us,Sinclair Gas Station,,WESTVILLE,OK,,US,+1 918-723-3424,https://stations.sinclairoil.com/ok/westville/hwy-59-&-buffington-rd,24/7,Sinclair,Q1290900
-https://restaurants.subway.com/#14916679,subway,Subway Shopping Center,,Westville Adair,OK,,US,+1 918-723-4810,https://restaurants.subway.com/united-states/ok/westville/70882-highway-59,Mo-Su 09:00-22:00,Subway,Q244457
-1387396,usps,WESTVILLE,,WESTVILLE,OK,,US,+1 918-723-3231,,"Mo-Fr 08:30-12:00,13:00-16:00; Sa 09:00-11:00",United States Postal Service,Q668687
-7496500003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,210 S WILLIAMS ST,WESTVILLE,OK,,US,,,,United States Postal Service,Q668687
-7496500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,210 S WILLIAMS ST,WESTVILLE,OK,,US,,,,United States Postal Service,Q668687
-7496500005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,210 S WILLIAMS ST,WESTVILLE,OK,,US,,,,United States Postal Service,Q668687
-7496500006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,210 S WILLIAMS ST,WESTVILLE,OK,,US,,,,United States Postal Service,Q668687
-7496500002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,901 N HWY 59,WESTVILLE,OK,,US,,,,United States Postal Service,Q668687
-0000030753,valero,Kwik Kountry,,Westville,OK,,US,+1 918-723-3424,https://locations.valero.com/en-us/LocationDetails/Index/7407-HIGHWAY-59/0000030753,24/7,Valero,Q1283291
-,visa,,,WESTVILLE,OK,,US,,,,,
-,visa,,,WESTVILLE,OK,,US,,,,,
-,visa,,,WESTVILLE,OK,,US,,,,,
-,visa,,,WESTVILLE,OK,,US,,,,,
-,visa,,,WESTVILLE,OK,,US,,,,,
-,visa,,,WESTVILLE,OK,,US,,,,,
-,visa,,,WESTVILLE,OK,,US,,,,,
-,visa,,,WESTVILLE,OK,,US,,,,,
-,visa,,,WESTVILLE,OK,,US,,,,,
-,visa,,,WESTVILLE,OK,,US,,,,,
-,visa,,,WESTVILLE,OK,,US,,,,,
-,visa,,,WESTVILLE,OK,,US,,,,,
-,visa,,,WESTVILLE,OK,,US,,,,,
+204087,bluerhino,CASEY'S GENERAL STORE #3441,,WESTVILLE,OK,74965,US,+1 918-602-1213,,,Blue Rhino,Q65681213
+7756,dollar_general,Dollar General,,Westville,OK,74965,US,+1 539-202-3895,https://www.dollargeneral.com/store-directory/ok/westville/7756,Mo-Su 08:00-22:00,Dollar General,Q145168
+33337,family_dollar_us,FAMILY DOLLAR #13337,,Westville,OK,74965,US,+1 918-525-6078,https://www.familydollar.com/locations/ok/westville/33337/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+0000901181,phillips_66_conoco_76,WESTVILLE QUICK STOP,,WESTVILLE,OK,74965,US,+1 918-723-3582,,,Phillips 66,Q1656230
+12831892,shell,US HIGHWAY 62 E & PINEY RD,,WESTVILLE,OK,74965,US,+1 972-750-1437,https://find.shell.com/us/fuel/12831892-us-highway-62-e-piney-rd,24/7,Shell,Q110716465
+https://stations.sinclairoil.com/ok/westville/hwy-59-&-buffington-rd,sinclair_us,Sinclair Gas Station,,WESTVILLE,OK,74965,US,+1 918-723-3424,https://stations.sinclairoil.com/ok/westville/hwy-59-&-buffington-rd,24/7,Sinclair,Q1290900
+https://restaurants.subway.com/#14916679,subway,Subway Shopping Center,,Westville Adair,OK,74965,US,+1 918-723-4810,https://restaurants.subway.com/united-states/ok/westville/70882-highway-59,Mo-Su 09:00-22:00,Subway,Q244457
+1387396,usps,WESTVILLE,,WESTVILLE,OK,74965,US,+1 918-723-3231,,"Mo-Fr 08:30-12:00,13:00-16:00; Sa 09:00-11:00",United States Postal Service,Q668687
+7496500003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,210 S WILLIAMS ST,WESTVILLE,OK,74965,US,,,,United States Postal Service,Q668687
+7496500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,210 S WILLIAMS ST,WESTVILLE,OK,74965,US,,,,United States Postal Service,Q668687
+7496500005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,210 S WILLIAMS ST,WESTVILLE,OK,74965,US,,,,United States Postal Service,Q668687
+7496500006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,210 S WILLIAMS ST,WESTVILLE,OK,74965,US,,,,United States Postal Service,Q668687
+7496500002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,901 N HWY 59,WESTVILLE,OK,74965,US,,,,United States Postal Service,Q668687
+0000030753,valero,Kwik Kountry,,Westville,OK,74965,US,+1 918-723-3424,https://locations.valero.com/en-us/LocationDetails/Index/7407-HIGHWAY-59/0000030753,24/7,Valero,Q1283291
+,visa,,,WESTVILLE,OK,74965,US,,,,,
+,visa,,,WESTVILLE,OK,74965,US,,,,,
+,visa,,,WESTVILLE,OK,74965,US,,,,,
+,visa,,,WESTVILLE,OK,74965,US,,,,,
+,visa,,,WESTVILLE,OK,74965,US,,,,,
+,visa,,,WESTVILLE,OK,74965,US,,,,,
+,visa,,,WESTVILLE,OK,74965,US,,,,,
+,visa,,,WESTVILLE,OK,74965,US,,,,,
+,visa,,,WESTVILLE,OK,74965,US,,,,,
+,visa,,,WESTVILLE,OK,74965,US,,,,,
+,visa,,,WESTVILLE,OK,74965,US,,,,,
+,visa,,,WESTVILLE,OK,74965,US,,,,,
+,visa,,,WESTVILLE,OK,74965,US,,,,,
+46861ff0be5991bc234f167b0e708f2f,western_union,HARPS FOOD STORE #191,,Westville,OK,74965,US,+1 918-723-3554,https://location.westernunion.com/us/ok/westville/46861ff0be5991bc234f167b0e708f2f,Mo-Su 08:00-20:00,Western Union,Q861042
+7af37803f657d012736bfe7b4c5ddc00,western_union,DOLLAR GENERAL #7756,,Westville,OK,74965,US,+1 539-202-3895,https://location.westernunion.com/us/ok/westville/7af37803f657d012736bfe7b4c5ddc00,Mo-Su 08:00-22:00,Western Union,Q861042

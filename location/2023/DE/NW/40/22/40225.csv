@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-80627af8-8201-3053-8601-810500a567e7,penny_de,Penny Düsseldorf,,Düsseldorf,Nordrhein-Westfalen,,DE,,https://www.penny.de/markt/duesseldorf/8000059/penny-duesseldorf-himmelgeister-strasse-66-d,Mo-Sa 07:00-22:00,Penny,Q284688
-10024612,shell,"DUESSELDORF, AUFM HENNEKAMP.",,DÜSSELDORF,Nordrhein-Westfalen,,DE,+49 211 334769,https://find.shell.com/de/fuel/10024612-duesseldorf-aufm-hennekamp,24/7,Shell,Q110716465
-https://restaurants.subway.com/#14925389,subway,Subway,,Duesseldorf,NW,,DE,+49 211 3119965,https://restaurants.subway.com/de/deutschland/nw/duesseldorf/christophstraße-59,Mo-Fr 09:00-22:00; Sa-Su 11:00-22:00,Subway,Q244457
-,visa,,,DUESSELDORF,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,DUESSELDORF,NORDRHEIN-WESTFALEN,,DE,,,,,
+80627af8-8201-3053-8601-810500a567e7,penny_de,Penny Düsseldorf,,Düsseldorf,Nordrhein-Westfalen,40225,DE,,https://www.penny.de/markt/duesseldorf/8000059/penny-duesseldorf-himmelgeister-strasse-66-d,Mo-Sa 07:00-22:00,Penny,Q284688
+10024612,shell,"DUESSELDORF, AUFM HENNEKAMP.",,DÜSSELDORF,Nordrhein-Westfalen,40225,DE,+49 211 334769,https://find.shell.com/de/fuel/10024612-duesseldorf-aufm-hennekamp,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14925389,subway,Subway,,Duesseldorf,NW,40225,DE,+49 211 3119965,https://restaurants.subway.com/de/deutschland/nw/duesseldorf/christophstraße-59,Mo-Fr 09:00-22:00; Sa-Su 11:00-22:00,Subway,Q244457
+,visa,,,DUESSELDORF,NORDRHEIN-WESTFALEN,40225,DE,,,,,
+,visa,,,DUESSELDORF,NORDRHEIN-WESTFALEN,40225,DE,,,,,

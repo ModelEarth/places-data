@@ -1,55 +1,55 @@
 City,Place Name,Zipcode,Name
-Bordeaux,apple,,unknown,Apple Sainte-Catherine
-Rodez,avis,,unknown,Avis France Rodez
-Bordeaux,hugo_boss,,unknown,BOSS Menswear Shop
-Bordeaux Cedex,hugo_boss,,unknown,BOSS Men's Bodywear & Hosiery Shop
-Begles,lovisa,,unknown,Lovisa
-CESTAS,shell,,unknown,CESTAS EST A63
-SAINT MICHEL DE RIEUFRET,shell,,unknown,SAINT MICHEL DE RIEUFRET NORD A62
-Bordeaux,vans,,unknown,VANS Store Bordeaux
-MIOS,visa,,unknown,unknown
-ARES,visa,,unknown,unknown
-MAZERES,visa,,unknown,unknown
-COUTRAS,visa,,unknown,unknown
-BLAYE,visa,,unknown,unknown
-BAZAS,visa,,unknown,unknown
-LANGON,visa,,unknown,unknown
-LA TESTE DE BUCH,visa,,unknown,unknown
-BIGANOS,visa,,unknown,unknown
-GUJAN MESTRAS,visa,,unknown,unknown
-ARCACHON,visa,,unknown,unknown
-LA BREDE,visa,,unknown,unknown
-LEOGNAN,visa,,unknown,unknown
-CESTAS,visa,,unknown,unknown
-ANDERNOS LES BAINS,visa,,unknown,unknown
-VILLENAVE D ORNON,visa,,unknown,unknown
-CREON,visa,,unknown,unknown
-GRADIGNAN,visa,,unknown,unknown
-PESSAC,visa,,unknown,unknown
-TALENCE CEDEX,visa,,unknown,unknown
-BEGLES,visa,,unknown,unknown
-TALENCE,visa,,unknown,unknown
-ST JEAN D ILLAC,visa,,unknown,unknown
-BORDEAUX,visa,,unknown,unknown
-MERIGNAC,visa,,unknown,unknown
-STE FOY LA GRANDE,visa,,unknown,unknown
-PINEUILH,visa,,unknown,unknown
-CENON,visa,,unknown,unknown
-LE BOUSCAT,visa,,unknown,unknown
-ST MAGNE DE CASTILLON,visa,,unknown,unknown
-BRUGES CEDEX,visa,,unknown,unknown
-EYSINES,visa,,unknown,unknown
-BRUGES,visa,,unknown,unknown
-ST MEDARD EN JALLES CEDEX,visa,,unknown,unknown
-ST MEDARD EN JALLES,visa,,unknown,unknown
-STE EULALIE,visa,,unknown,unknown
-AMBARES ET LAGRAVE,visa,,unknown,unknown
-LE TAILLAN MEDOC,visa,,unknown,unknown
-BLANQUEFORT,visa,,unknown,unknown
-LIBOURNE,visa,,unknown,unknown
-ST LOUBES,visa,,unknown,unknown
-LE PIAN MEDOC,visa,,unknown,unknown
-ST ANDRE DE CUBZAC,visa,,unknown,unknown
-PAUILLAC,visa,,unknown,unknown
-LESPARRE MEDOC,visa,,unknown,unknown
-LE VERDON SUR MER,visa,,unknown,unknown
+Bordeaux,apple,"=""33000""",Apple Sainte-Catherine
+Rodez,avis,"=""12000""",Avis France Rodez
+Bordeaux,hugo_boss,"=""33000""",BOSS Menswear Shop
+Bordeaux Cedex,hugo_boss,"=""33036""",BOSS Men's Bodywear & Hosiery Shop
+Begles,lovisa,"=""33130""",Lovisa
+CESTAS,shell,"=""33610""",CESTAS EST A63
+SAINT MICHEL DE RIEUFRET,shell,"=""33720""",SAINT MICHEL DE RIEUFRET NORD A62
+Bordeaux,vans,"=""33000""",VANS Store Bordeaux
+MIOS,visa,"=""33380""",unknown
+ARES,visa,"=""33740""",unknown
+MAZERES,visa,"=""33210""",unknown
+COUTRAS,visa,"=""33230""",unknown
+BLAYE,visa,"=""33390""",unknown
+BAZAS,visa,"=""33430""",unknown
+LANGON,visa,"=""33210""",unknown
+LA TESTE DE BUCH,visa,"=""33260""",unknown
+BIGANOS,visa,"=""33380""",unknown
+GUJAN MESTRAS,visa,"=""33470""",unknown
+ARCACHON,visa,"=""33120""",unknown
+LA BREDE,visa,"=""33650""",unknown
+LEOGNAN,visa,"=""33850""",unknown
+CESTAS,visa,"=""33610""",unknown
+ANDERNOS LES BAINS,visa,"=""33510""",unknown
+VILLENAVE D ORNON,visa,"=""33140""",unknown
+CREON,visa,"=""33670""",unknown
+GRADIGNAN,visa,"=""33170""",unknown
+PESSAC,visa,"=""33600""",unknown
+TALENCE CEDEX,visa,"=""33402""",unknown
+BEGLES,visa,"=""33130""",unknown
+TALENCE,visa,"=""33400""",unknown
+ST JEAN D ILLAC,visa,"=""33127""",unknown
+BORDEAUX,visa,"=""33300""",unknown
+MERIGNAC,visa,"=""33700""",unknown
+STE FOY LA GRANDE,visa,"=""33220""",unknown
+PINEUILH,visa,"=""33220""",unknown
+CENON,visa,"=""33150""",unknown
+LE BOUSCAT,visa,"=""33110""",unknown
+ST MAGNE DE CASTILLON,visa,"=""33350""",unknown
+BRUGES CEDEX,visa,"=""33523""",unknown
+EYSINES,visa,"=""33320""",unknown
+BRUGES,visa,"=""33520""",unknown
+ST MEDARD EN JALLES CEDEX,visa,"=""33165""",unknown
+ST MEDARD EN JALLES,visa,"=""33160""",unknown
+STE EULALIE,visa,"=""33560""",unknown
+AMBARES ET LAGRAVE,visa,"=""33440""",unknown
+LE TAILLAN MEDOC,visa,"=""33320""",unknown
+BLANQUEFORT,visa,"=""33290""",unknown
+LIBOURNE,visa,"=""33500""",unknown
+ST LOUBES,visa,"=""33450""",unknown
+LE PIAN MEDOC,visa,"=""33290""",unknown
+ST ANDRE DE CUBZAC,visa,"=""33240""",unknown
+PAUILLAC,visa,"=""33250""",unknown
+LESPARRE MEDOC,visa,"=""33340""",unknown
+LE VERDON SUR MER,visa,"=""33123""",unknown

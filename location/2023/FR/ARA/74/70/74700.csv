@@ -1,9 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-FR012059,aldi_nord_fr,ALDI Sallanches,,Sallanches,Auvergne-Rhône-Alpes,,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-20:00; Su 08:30-12:30,ALDI,Q41171373
-FRAA02308,audi,JEAN LAIN MONT BLANC,"500, Avenue André Lasquin, SALLANCHES, 74700",SALLANCHES,Rhone-Alpes,,FR,+33 4 50 58 36 44,,,Audi,Q23317
-https://www.cic.fr:443/fr/agences/10096/18231/00/000,cic,CIC SALLANCHES - CIC LES CARROZ D'ARACHES,,SALLANCHES,Rhone-Alpes,,FR,+33 4 50 78 63 72,https://www.cic.fr:443/fr/agences/10096/18231/00/000,"Tu 09:00-12:30,14:00-18:00; We-Fr 09:00-12:30,13:30-18:00; Sa 09:00-12:30",cic,Q746525
-899,grand_optical,Opticien SALLANCHES Générale d'Optique,,Sallanches,Auvergne-Rhône-Alpes,,FR,+33 4 50 96 42 85,,"Mo 14:00-19:00; Tu-Fr 09:30-12:30,14:00-19:00; Sa 09:30-19:00",Grand Optical,Q3113677
-995-02308,skoda,JEAN LAIN MONT BLANC,,,ARA,,FR,,,,Skoda,Q29637
-,visa,,,ST PIERRE D ENTREMONT,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,SALLANCHES,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,SALLANCHES,AUVERGNE-RHONE-ALPES,,FR,,,,,
+FR012059,aldi_nord_fr,ALDI Sallanches,,Sallanches,Auvergne-Rhône-Alpes,74700,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-20:00; Su 08:30-12:30,ALDI,Q41171373
+FRAA02308,audi,JEAN LAIN MONT BLANC,"500, Avenue André Lasquin, SALLANCHES, 74700",SALLANCHES,Rhone-Alpes,74700,FR,+33 4 50 58 36 44,,,Audi,Q23317
+https://www.cic.fr:443/fr/agences/10096/18231/00/000,cic,CIC SALLANCHES - CIC LES CARROZ D'ARACHES,,SALLANCHES,Rhone-Alpes,74700,FR,+33 4 50 78 63 72,https://www.cic.fr:443/fr/agences/10096/18231/00/000,"Tu 09:00-12:30,14:00-18:00; We-Fr 09:00-12:30,13:30-18:00; Sa 09:00-12:30",cic,Q746525
+899,grand_optical,Opticien SALLANCHES Générale d'Optique,,Sallanches,Auvergne-Rhône-Alpes,74700,FR,+33 4 50 96 42 85,,"Mo 14:00-19:00; Tu-Fr 09:30-12:30,14:00-19:00; Sa 09:30-19:00",Grand Optical,Q3113677
+995-02308,skoda,JEAN LAIN MONT BLANC,,,ARA,74700,FR,,,,Skoda,Q29637
+,visa,,,ST PIERRE D ENTREMONT,AUVERGNE-RHONE-ALPES,74700,FR,,,,,
+,visa,,,SALLANCHES,AUVERGNE-RHONE-ALPES,74700,FR,,,,,
+,visa,,,SALLANCHES,AUVERGNE-RHONE-ALPES,74700,FR,,,,,

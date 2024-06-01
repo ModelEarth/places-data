@@ -1,62 +1,62 @@
 City,Place Name,Zipcode,Name
-Stans,audi,Riedenmatt 5 6370 Stans,unknown,Pargger AG
-Buochs,bmw_group,,unknown,Steiner Group AG
-Stans,burgerking,,unknown,Burger King
-Stans,deichmann,,unknown,DOSENBACH Filiale Stans Bitzistrasse 2
-Nidwalden,ich_tanke_strom,Buochserstrasse  6375 Beckenried,unknown,Tesla Supercharger
-Nidwalden,ich_tanke_strom,Rotzlochstrasse  6370 Stans,unknown,unknown
-Nidwalden,ich_tanke_strom,Hansmatt 13  0 Stans,unknown,unknown
-Nidwalden,ich_tanke_strom,Rieden 4  0 Stans,unknown,unknown
-Nidwalden,ich_tanke_strom,Rieden 5  6370 Stans,unknown,unknown
-Nidwalden,ich_tanke_strom,Ennetmooserstrasse  6370 Stans,unknown,unknown
-Nidwalden,ich_tanke_strom,Hinterhostattstrasse  6376 Emmetten,unknown,unknown
-Nidwalden,ich_tanke_strom,Stanserstrasse  6372 Ennetmoos,unknown,unknown
-Nidwalden,ich_tanke_strom,Ennetbürgerstrasse 5  6370 Stans,unknown,unknown
-Nidwalden,ich_tanke_strom,Riedenmatt 4  6370 Stans,unknown,unknown
-Nidwalden,ich_tanke_strom,Parkettistrasse 3  6374 Buochs,unknown,unknown
-Nidwalden,ich_tanke_strom,Bahnhofstrasse 16  6362 Stansstad,unknown,unknown
-Nidwalden,ich_tanke_strom,Wilgasse 3  6370 Oberdorf,unknown,unknown
-Nidwalden,ich_tanke_strom,Oberstmühle 10  6370 Stans Oberstmühle,unknown,unknown
-Nidwalden,ich_tanke_strom,Oeliweg 4  6375 Beckenried,unknown,unknown
-Nidwalden,ich_tanke_strom,Parkweg 10  6383 Dallenwil,unknown,unknown
-Nidwalden,ich_tanke_strom,Erlenwäldlistrasse 9  6374 Buochs,unknown,unknown
-Nidwalden,ich_tanke_strom,Am Bergli 41  6370 Stans,unknown,unknown
-Nidwalden,ich_tanke_strom,Bahnhofstrasse 3  6386 Wolfenschiessen,unknown,unknown
-Nidwalden,ich_tanke_strom,Rotzloch 10  6362 Stansstad,unknown,unknown
-Nidwalden,ich_tanke_strom,Robert-Durrerstrasse 6  6370 Stans,unknown,unknown
-Nidwalden,ich_tanke_strom,Ridlistrasse 30  6375 Beckenried,unknown,unknown
-Nidwalden,ich_tanke_strom,Rütistrasse 26  6375 Beckenried,unknown,unknown
-Nidwalden,ich_tanke_strom,Ober Trogen 3  6363 Bürgenstock,unknown,unknown
-Nidwalden,ich_tanke_strom,Stansstaderstrasse 54  6370 Stans,unknown,unknown
-Nidwalden,ich_tanke_strom,Renggstrasse 2  6052 Hergiswil,unknown,unknown
-Nidwalden,ich_tanke_strom,Allmendstrasse 31  6382 Oberdorf,unknown,unknown
-Nidwalden,ich_tanke_strom,Bahnhofstrasse 2  6052 Hergiswil,unknown,unknown
-Nidwalden,ich_tanke_strom,Stettlistrasse 29  6383 Dallenwil,unknown,unknown
-Nidwalden,ich_tanke_strom,XFHC+PQ Beckenried  - Schweiz,unknown,unknown
-Nidwalden,ich_tanke_strom,Hofurlistrasse 1  6373 Ennetbürgen,unknown,unknown
-Nidwalden,ich_tanke_strom,Nähseydi 6  6374 Buochs,unknown,unknown
-Nidwalden,ich_tanke_strom,XFHF+C9 Beckenried  - Schweiz,unknown,unknown
-Nidwalden,ich_tanke_strom,Kantonsstrasse 5  6370 Oberdorf,unknown,unknown
-Nidwalden,ich_tanke_strom,Faden 5  6374 Buochs,unknown,unknown
-Nidwalden,ich_tanke_strom,Oberstmühle 1  6370 Stans,unknown,unknown
-Nidwalden,ich_tanke_strom,Hansmatt 30  6370 Stans,unknown,unknown
-Nidwalden,ich_tanke_strom,Allmendstrasse 9  6382 Oberdorf,unknown,unknown
-Stans,mercedes_benz,,unknown,Brunner Nutzfahrzeuge AG
-Nidau,nissan_europe,,unknown,Zollhaus & Paoluzzo AutomoBiel GmbH 
-Wangen,nissan_europe,,unknown,J. Vogt AG
-Münchwilen,nissan_europe,,unknown,Dorfgarage Joel Moreillon AG
-STANS,shell,,unknown,MIGROL SERVICE STANS.
-BUOCHS,shell,,unknown,AUTO HELLER AG BUOCHS
-unknown,skoda,,unknown,Pargger AG
-WOLFENSCHIESSEN,visa,,unknown,unknown
-DALLENWIL,visa,,unknown,unknown
-STANS,visa,,unknown,unknown
-STANSSTAD,visa,,unknown,unknown
-HERGISWIL,visa,,unknown,unknown
-HERGISWIL NW,visa,,unknown,unknown
-EMMETTEN,visa,,unknown,unknown
-OBBUERGEN,visa,,unknown,unknown
-BUOCHS,visa,,unknown,unknown
-BECKENRIED,visa,,unknown,unknown
-ENNETBUERGEN,visa,,unknown,unknown
-Hergiswil,western_union,,unknown,ZB
+Stans,audi,"=""6370""",Pargger AG
+Buochs,bmw_group,"=""6374""",Steiner Group AG
+Stans,burgerking,"=""6370""",Burger King
+Stans,deichmann,"=""6370""",DOSENBACH Filiale Stans Bitzistrasse 2
+Nidwalden,ich_tanke_strom,unknown,Tesla Supercharger
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Nidwalden,ich_tanke_strom,unknown,unknown
+Stans,mercedes_benz,"=""6370""",Brunner Nutzfahrzeuge AG
+Nidau,nissan_europe,"=""2560""",Zollhaus & Paoluzzo AutomoBiel GmbH 
+Wangen,nissan_europe,"=""8855""",J. Vogt AG
+Münchwilen,nissan_europe,"=""9542""",Dorfgarage Joel Moreillon AG
+STANS,shell,"=""6370""",MIGROL SERVICE STANS.
+BUOCHS,shell,"=""6374""",AUTO HELLER AG BUOCHS
+unknown,skoda,"=""6370""",Pargger AG
+WOLFENSCHIESSEN,visa,"=""6386""",unknown
+DALLENWIL,visa,"=""6383""",unknown
+STANS,visa,"=""6370""",unknown
+STANSSTAD,visa,"=""6362""",unknown
+HERGISWIL,visa,"=""6052""",unknown
+HERGISWIL NW,visa,"=""6052""",unknown
+EMMETTEN,visa,"=""6376""",unknown
+OBBUERGEN,visa,"=""6363""",unknown
+BUOCHS,visa,"=""6374""",unknown
+BECKENRIED,visa,"=""6375""",unknown
+ENNETBUERGEN,visa,"=""6373""",unknown
+Hergiswil,western_union,"=""6052""",ZB

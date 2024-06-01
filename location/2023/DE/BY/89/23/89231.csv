@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA48691,audi,Held & Ströhle GmbH & Co. KG,"Memminger Straße 65-67, 89231 Neu-Ulm",Neu-Ulm,Bavaria,,DE,+49 731 80170,,,Audi,Q23317
-https://www.mediamarkt.de/de/store/neu-ulm-456,media_markt_de,MediaMarkt Neu-Ulm,,Neu-Ulm,BY,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/neu-ulm-456,Mo-Sa 10:00-20:00,MediaMarkt,Q2381223
-https://restaurants.subway.com/#14927181,subway,Subway Glacis-Galerie,,Neu Ulm,BY,,DE,+49 731 37860310,https://restaurants.subway.com/germany/by/neu-ulm/bahnhofstraße,Mo-Sa 10:00-20:00,Subway,Q244457
-https://restaurants.subway.com/#14926914,subway,Subway,,Neu-Ulm,BY,,DE,+49 731 72565300,https://restaurants.subway.com/germany/by/neu-ulm/im-starkfeld-55,Mo-Th 09:00-22:00; Fr 09:00-23:00; Sa 10:00-23:00; Su 11:00-22:00,Subway,Q244457
-0d0b0ffe252ad5e8b02675f1a5216481,western_union,FIRST CLASS,,Neu Ulm,BAVARIA,,DE,(+49) 00800-20010001,https://location.westernunion.com/de/bavaria/neu-ulm/0d0b0ffe252ad5e8b02675f1a5216481,Mo-Fr 09:00-18:00; Sa 09:00-14:00,Western Union,Q861042
+DEUA48691,audi,Held & Ströhle GmbH & Co. KG,"Memminger Straße 65-67, 89231 Neu-Ulm",Neu-Ulm,Bavaria,89231,DE,+49 731 80170,,,Audi,Q23317
+https://www.mediamarkt.de/de/store/neu-ulm-456,media_markt_de,MediaMarkt Neu-Ulm,,Neu-Ulm,BY,89231,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/neu-ulm-456,Mo-Sa 10:00-20:00,MediaMarkt,Q2381223
+https://restaurants.subway.com/#14927181,subway,Subway Glacis-Galerie,,Neu Ulm,BY,89231,DE,+49 731 37860310,https://restaurants.subway.com/germany/by/neu-ulm/bahnhofstraße,Mo-Sa 10:00-20:00,Subway,Q244457
+https://restaurants.subway.com/#14926914,subway,Subway,,Neu-Ulm,BY,89231,DE,+49 731 72565300,https://restaurants.subway.com/germany/by/neu-ulm/im-starkfeld-55,Mo-Th 09:00-22:00; Fr 09:00-23:00; Sa 10:00-23:00; Su 11:00-22:00,Subway,Q244457
+0d0b0ffe252ad5e8b02675f1a5216481,western_union,FIRST CLASS,,Neu Ulm,BAVARIA,89231,DE,(+49) 00800-20010001,https://location.westernunion.com/de/bavaria/neu-ulm/0d0b0ffe252ad5e8b02675f1a5216481,Mo-Fr 09:00-18:00; Sa 09:00-14:00,Western Union,Q861042

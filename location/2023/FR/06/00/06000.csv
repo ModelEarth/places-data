@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-massena,indigo,Massena,,Nice,.,,FR,+33 810 26 30 00,,,,
-louvre,indigo,Louvre,,Nice,.,,FR,+33 810 26 30 00,,,,
-palais-mediterranee,indigo,Palais Méditerranée,,Nice,.,,FR,+33 810 26 30 00,,,,
-magnan,indigo,Magnan,,Nice,.,,FR,+33 810 26 30 00,,,,
-mozart,indigo,Mozart,,Nice,.,,FR,+33 810 26 30 00,,,,
-nice-etoile,indigo,Nice Etoile,,Nice,.,,FR,+33 810 26 30 00,,,,
+massena,indigo,Massena,,Nice,.,06000,FR,+33 810 26 30 00,,,,
+louvre,indigo,Louvre,,Nice,.,06000,FR,+33 810 26 30 00,,,,
+palais-mediterranee,indigo,Palais Méditerranée,,Nice,.,06000,FR,+33 810 26 30 00,,,,
+magnan,indigo,Magnan,,Nice,.,06000,FR,+33 810 26 30 00,,,,
+mozart,indigo,Mozart,,Nice,.,06000,FR,+33 810 26 30 00,,,,
+nice-etoile,indigo,Nice Etoile,,Nice,.,06000,FR,+33 810 26 30 00,,,,

@@ -1,8 +1,8 @@
 City,Place Name,Zipcode,Name
-Petaling Jaya,lovisa,,unknown,Lovisa
-"Subang Jaya, Selangor",lovisa,,unknown,Lovisa
-"Shah Alam, Selangor",lovisa,,unknown,Lovisa
-Subang Jaya,lovisa,,unknown,Lovisa
-"Petaling Jaya, Selangor",lovisa,,unknown,Lovisa
-Shah Alam,lovisa,,unknown,Lovisa
- Shah Alam,lovisa,,unknown,Lovisa
+Petaling Jaya,lovisa,"=""47301""",Lovisa
+"Subang Jaya, Selangor",lovisa,"=""47630""",Lovisa
+"Shah Alam, Selangor",lovisa,"=""40000""",Lovisa
+Subang Jaya,lovisa,"=""47500""",Lovisa
+"Petaling Jaya, Selangor",lovisa,"=""47800""",Lovisa
+Shah Alam,lovisa,"=""40000 """,Lovisa
+ Shah Alam,lovisa,"=""40100 """,Lovisa

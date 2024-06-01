@@ -1,47 +1,45 @@
 City,Place Name,Zipcode,Name
-Tel Aviv,adidas,,unknown,"adidas Store Tel Aviv, Dizengoff Center"
-Givataim,american_eagle_outfitters,,unknown,American Eagle Store Derech Yitshak Rabin 53
-Tel Aviv,american_eagle_outfitters,,unknown,American Eagle Store Derech Menachem Begin 132
-Kiryat Ono,american_eagle_outfitters,,unknown,American Eagle Store Shlomo Ha-Melech 37
-Herzliya,american_eagle_outfitters,,unknown,American Eagle Store Shivat Ha-Kohavim 8
-Bnei Brak,audi,Baruh Hirsh 27 51202 Bnei Brak,unknown,Champion Tower
-Herzliya,audi,HaChoshlim 6 46733 Herzliya,unknown,Audi Herzliya
-Petach Tikva,audi,HaTnofa Kiryat Arie 5 49510 Petach Tikva,unknown,Champion Petach Tikva
-Tel Aviv,audi,Taberski 5 67210 Tel Aviv,unknown,Felix
-Tel Aviv,audi,Haachim Mislavita 10 67010 Tel Aviv,unknown,Toshiya
-Petach Tikva,audi,Hameretz Kiryat Arie 7 49517 Petach Tikva,unknown,Motor Up
-Tel Aviv,avis,,unknown,Avis Israel Tel Aviv
-unknown,google_offices,"Yigal Alon 98
-Tel Aviv 6789141
-Israel ",unknown,Tel Aviv
-unknown,meta,,unknown,Meta
-Tel Aviv,michaelkors,,unknown,Michael Kors Ramat Aviv
-Kfar Saba,orangetheory_fitness,,unknown,"Kfar Saba, Israel"
-unknown,tier,,unknown,Tier
-BAT YAM,visa,,unknown,unknown
-HOLON,visa,,unknown,unknown
-TEL AVIV,visa,,unknown,unknown
-TEL AVIV-YAFO,visa,,unknown,unknown
-TEL' AVIV-YAFO,visa,,unknown,unknown
-RAMAT GAN,visa,,unknown,unknown
-OR YEHUDA,visa,,unknown,unknown
-QIRYAT ONO,visa,,unknown,unknown
-BNEY BRAK,visa,,unknown,unknown
-BNE BRAK,visa,,unknown,unknown
-RAMAT HASHARON,visa,,unknown,unknown
-HERZLIYA,visa,,unknown,unknown
-Ramat Gan,western_union,,unknown,ISRAEL POSTAL BANK
-Tel Aviv,western_union,,unknown,MM CENTRAL EXCHANGE LTD
-Bene Beraq,western_union,,unknown,ISRAEL POSTAL BANK
-Or Yehuda,western_union,,unknown,ISRAEL POSTAL BANK
-Or Yeuda,western_union,,unknown,GALAXY A  R LTD
-Holon,western_union,,unknown,ISRAEL POSTAL BANK
-Jaffa,western_union,,unknown,ISRAEL POSTAL BANK
-Bat Yam,western_union,,unknown,ISRAEL POSTAL BANK
-Tel Aviv Yafo,western_union,,unknown,O R SMILE
-Azur,western_union,,unknown,ISRAEL POSTAL BANK
-Maale Edomim,western_union,,unknown,ISRAEL POSTAL BANK
-Herzliyya,western_union,,unknown,ISRAEL POSTAL BANK
-Ramat Hasharon,western_union,,unknown,ISRAEL POSTAL BANK
-Herzeliya,western_union,,unknown,MAYA ROM INVESTING LTD
-Herzliya,western_union,,unknown,CHANGE 10
+Tel Aviv,adidas,"=""TEL AVIV""","adidas Store Tel Aviv, Dizengoff Center"
+Givataim,american_eagle_outfitters,"=""5320001""",American Eagle Store Derech Yitshak Rabin 53
+Tel Aviv,american_eagle_outfitters,"=""6701101""",American Eagle Store Derech Menachem Begin 132
+Kiryat Ono,american_eagle_outfitters,"=""5542133""",American Eagle Store Shlomo Ha-Melech 37
+Herzliya,american_eagle_outfitters,"=""46505""",American Eagle Store Shivat Ha-Kohavim 8
+Bnei Brak,audi,"=""51202""",Champion Tower
+Herzliya,audi,"=""46733""",Audi Herzliya
+Petach Tikva,audi,"=""49510""",Champion Petach Tikva
+Tel Aviv,audi,"=""67210""",Felix
+Tel Aviv,audi,"=""67010""",Toshiya
+Petach Tikva,audi,"=""49517""",Motor Up
+Tel Aviv,avis,unknown,Avis Israel Tel Aviv
+unknown,google_offices,unknown,Tel Aviv
+unknown,meta,unknown,Meta
+Tel Aviv,michaelkors,"=""69102""",Michael Kors Ramat Aviv
+Kfar Saba,orangetheory_fitness,"=""5VXR+63""","Kfar Saba, Israel"
+unknown,tier,unknown,Tier
+BAT YAM,visa,"=""59371""",unknown
+HOLON,visa,"=""58671""",unknown
+TEL AVIV,visa,unknown,unknown
+TEL AVIV-YAFO,visa,"=""60000""",unknown
+TEL' AVIV-YAFO,visa,"=""60000""",unknown
+RAMAT GAN,visa,"=""52571""",unknown
+OR YEHUDA,visa,"=""60000""",unknown
+QIRYAT ONO,visa,unknown,unknown
+BNEY BRAK,visa,"=""51521""",unknown
+BNE BRAK,visa,"=""51544""",unknown
+RAMAT HASHARON,visa,"=""47239""",unknown
+HERZLIYA,visa,"=""46497""",unknown
+Ramat Gan,western_union,"=""5221537""",ISRAEL POSTAL BANK
+Tel Aviv,western_union,"=""N A""",MM CENTRAL EXCHANGE LTD
+Bene Beraq,western_union,unknown,ISRAEL POSTAL BANK
+Or Yehuda,western_union,unknown,ISRAEL POSTAL BANK
+Or Yeuda,western_union,"=""60350""",GALAXY A  R LTD
+Holon,western_union,unknown,ISRAEL POSTAL BANK
+Jaffa,western_union,unknown,ISRAEL POSTAL BANK
+Bat Yam,western_union,"=""5944635""",ISRAEL POSTAL BANK
+Tel Aviv Yafo,western_union,"=""6380216""",O R SMILE
+Azur,western_union,unknown,ISRAEL POSTAL BANK
+Maale Edomim,western_union,unknown,ISRAEL POSTAL BANK
+Herzliyya,western_union,unknown,ISRAEL POSTAL BANK
+Ramat Hasharon,western_union,unknown,ISRAEL POSTAL BANK
+Herzeliya,western_union,unknown,MAYA ROM INVESTING LTD
+Herzliya,western_union,"=""4649713""",CHANGE 10

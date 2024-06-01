@@ -1,10 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-193360,bluerhino,Brookshire Brothers Express #83,,Apple Springs,TX,,US,+1 936-831-2564,,,Blue Rhino,Q65681213
-https://restaurants.subway.com/#14984010,subway,Subway Brooks Grocery & Gas,,Apple Springs Trinity,TX,,US,+1 936-831-3877,https://restaurants.subway.com/united-states/tx/apple-springs/hwy-94-w-townsite,Mo-Su 08:00-21:00,Subway,Q244457
-1353195,usps,APPLE SPRINGS,,APPLE SPRINGS,TX,,US,+1 936-831-2737,,"Mo-Fr 08:00-12:00,12:30-14:30",United States Postal Service,Q668687
-7592600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,15799 N STATE HIGHWAY 94,APPLE SPRINGS,TX,,US,,,,United States Postal Service,Q668687
-7592600001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,15799 N STATE HIGHWAY 94,APPLE SPRINGS,TX,,US,,,,United States Postal Service,Q668687
-7592600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,15799 N STATE HIGHWAY 94,APPLE SPRINGS,TX,,US,,,,United States Postal Service,Q668687
-,visa,,,APPLE SPRINGS,TX,,US,,,,,
-,visa,,,APPLE SPRINGS,TX,,US,,,,,
-,visa,,,APPLE SPRINGS,TX,,US,,,,,
+193360,bluerhino,Brookshire Brothers Express #83,,Apple Springs,TX,75926,US,+1 936-831-2564,,,Blue Rhino,Q65681213
+31226,family_dollar_us,FAMILY DOLLAR #11226,,Apple Springs,TX,75926,US,+1 936-243-6516,https://www.familydollar.com/locations/tx/apple-springs/31226/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+https://restaurants.subway.com/#14984010,subway,Subway Brooks Grocery & Gas,,Apple Springs Trinity,TX,75926,US,+1 936-831-3877,https://restaurants.subway.com/united-states/tx/apple-springs/hwy-94-w-townsite,Mo-Su 08:00-21:00,Subway,Q244457
+1353195,usps,APPLE SPRINGS,,APPLE SPRINGS,TX,75926,US,+1 936-831-2737,,"Mo-Fr 08:00-12:00,12:30-14:30",United States Postal Service,Q668687
+7592600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,15799 N STATE HIGHWAY 94,APPLE SPRINGS,TX,75926,US,,,,United States Postal Service,Q668687
+7592600001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,15799 N STATE HIGHWAY 94,APPLE SPRINGS,TX,75926,US,,,,United States Postal Service,Q668687
+7592600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,15799 N STATE HIGHWAY 94,APPLE SPRINGS,TX,75926,US,,,,United States Postal Service,Q668687
+,visa,,,APPLE SPRINGS,TX,75926,US,,,,,
+,visa,,,APPLE SPRINGS,TX,75926,US,,,,,
+,visa,,,APPLE SPRINGS,TX,75926,US,,,,,
+03ef3f2a227bb8afc9116705749d7083,western_union,BROOKSHIRE BROS #83 EXPRES,,Apple Springs,TX,75926,US,+1 936-831-2564,https://location.westernunion.com/us/tx/apple-springs/03ef3f2a227bb8afc9116705749d7083,Mo-Su 08:00-20:00,Western Union,Q861042

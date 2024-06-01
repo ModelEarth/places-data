@@ -1,57 +1,57 @@
 City,Place Name,Zipcode,Name
-Puerto Montt,ashley_furniture,,unknown,"Ashley Puerto Montt, LL"
-Los Angeles,avis,,unknown,Avis Chile Los Angeles
-Valdivia,fedex,,unknown,Centro de Envío FedEx
-Puerto Montt,fedex,,unknown,Centro de Envío FedEx
-Osorno,fedex,,unknown,Centro de Envío FedEx
-Castro,fedex,,unknown,Centro de Envío FedEx
-Puerto Montt,hm,,unknown,Paseo Costanera
-Castro,mercedes_benz,,unknown,COMERCIAL KAUFMANN S.A.
-Llanquihue,mercedes_benz,,unknown,COMERCIAL KAUFMANN S.A.
-Osorno,mercedes_benz,,unknown,COMERCIAL KAUFMANN S.A.
-Puerto Montt,nike,,unknown,Nike Puerto Montt
-PUERTO MONTT,nissan_europe,,unknown,DIFOR PUERTO MONTT
-CASTRO,nissan_europe,,unknown,DIFOR CHILOÉ
-OSORNO,nissan_europe,,unknown,DIFOR OSORNO 
-VALDIVIA,nissan_europe,,unknown,TECNOSUR VALDIVIA 
-Puerto Montt,starbucks_ar_cl,,unknown,Munita Puerto Montt
-FUTALEUFÚ,visa,,unknown,unknown
-PUYEHUE,visa,,unknown,unknown
-PALENA,visa,,unknown,unknown
-HUALAIHUE,visa,,unknown,unknown
-SAN PABLO,visa,,unknown,unknown
-PUERTO OCTAY,visa,,unknown,unknown
-OSORNO,visa,,unknown,unknown
-PUERTO MONTT,visa,,unknown,unknown
-PUERTO VARAS,visa,,unknown,unknown
-FRUTILLAR,visa,,unknown,unknown
-PURRANQUE,visa,,unknown,unknown
-RÍO NEGRO,visa,,unknown,unknown
-CHAITÉN,visa,,unknown,unknown
-CALBUCO,visa,,unknown,unknown
-FRESIA,visa,,unknown,unknown
-LOS MUERMOS,visa,,unknown,unknown
-MAULLÍN,visa,,unknown,unknown
-QUEMCHI,visa,,unknown,unknown
-QUINCHAO,visa,,unknown,unknown
-DALCAHUE,visa,,unknown,unknown
-ANCUD,visa,,unknown,unknown
-QUELLÓN,visa,,unknown,unknown
-CASTRO,visa,,unknown,unknown
-CHONCHI,visa,,unknown,unknown
-Los Angeles,western_union,,unknown,AE LOS ANGELES VICU�A MACKENNA
-Ancud,western_union,,unknown,CHILEXPRESS SA
-Maullin,western_union,,unknown,CHILEXPRESS SA
-Puerto Montt,western_union,,unknown,SANTA ISABEL PUERTO MONTT
-Calbuco,western_union,,unknown,AE CALBUCO LOS HEROES
-Fresia,western_union,,unknown,AE FRESIA SAN CARLOS
-Puerto Varas,western_union,,unknown,CHILEXPRESS SA
-Entre Lagos,western_union,,unknown,CHILEXPRESS SA
-Osorno,western_union,,unknown,CHILEXPRESS SA
-Rio Negro,western_union,,unknown,AE RIO NEGRO VICU�A MACKENNA
-Purranque,western_union,,unknown,CHILEXPRESS SA
-Frutillar,western_union,,unknown,CHILEXPRESS SA
-Llanquihue,western_union,,unknown,CHILEXPRESS SA
-Quellon,western_union,,unknown,CHILEXPRESS SA
-Puerto Montt (pmc),western_union,,unknown,CIS TIENDA EL PILCHERO
-Chonchi,western_union,,unknown,CHILEXPRESS SA
+Puerto Montt,ashley_furniture,"=""5504750""","Ashley Puerto Montt, LL"
+Los Angeles,avis,unknown,Avis Chile Los Angeles
+Valdivia,fedex,unknown,Centro de Envío FedEx
+Puerto Montt,fedex,unknown,Centro de Envío FedEx
+Osorno,fedex,unknown,Centro de Envío FedEx
+Castro,fedex,unknown,Centro de Envío FedEx
+Puerto Montt,hm,"=""5502910""",Paseo Costanera
+Castro,mercedes_benz,"=""-""",COMERCIAL KAUFMANN S.A.
+Llanquihue,mercedes_benz,"=""-""",COMERCIAL KAUFMANN S.A.
+Osorno,mercedes_benz,"=""-""",COMERCIAL KAUFMANN S.A.
+Puerto Montt,nike,"=""5502910""",Nike Puerto Montt
+PUERTO MONTT,nissan_europe,unknown,DIFOR PUERTO MONTT
+CASTRO,nissan_europe,unknown,DIFOR CHILOÉ
+OSORNO,nissan_europe,unknown,DIFOR OSORNO 
+VALDIVIA,nissan_europe,unknown,TECNOSUR VALDIVIA 
+Puerto Montt,starbucks_ar_cl,"=""5500071""",Munita Puerto Montt
+FUTALEUFÚ,visa,"=""5870000""",unknown
+PUYEHUE,visa,"=""5360000""",unknown
+PALENA,visa,"=""5880000""",unknown
+HUALAIHUE,visa,"=""5860000""",unknown
+SAN PABLO,visa,"=""5350000""",unknown
+PUERTO OCTAY,visa,"=""5370000""",unknown
+OSORNO,visa,"=""5290000""",unknown
+PUERTO MONTT,visa,"=""5480000""",unknown
+PUERTO VARAS,visa,"=""5550000""",unknown
+FRUTILLAR,visa,"=""5620000""",unknown
+PURRANQUE,visa,"=""5380000""",unknown
+RÍO NEGRO,visa,"=""5390000""",unknown
+CHAITÉN,visa,"=""5850000""",unknown
+CALBUCO,visa,"=""5570000""",unknown
+FRESIA,visa,"=""5600000""",unknown
+LOS MUERMOS,visa,"=""5590000""",unknown
+MAULLÍN,visa,"=""5580000""",unknown
+QUEMCHI,visa,"=""5720000""",unknown
+QUINCHAO,visa,"=""5750000""",unknown
+DALCAHUE,visa,"=""5730000""",unknown
+ANCUD,visa,"=""5710000""",unknown
+QUELLÓN,visa,"=""5790000""",unknown
+CASTRO,visa,"=""5700000""",unknown
+CHONCHI,visa,"=""5770000""",unknown
+Los Angeles,western_union,unknown,AE LOS ANGELES VICU�A MACKENNA
+Ancud,western_union,unknown,CHILEXPRESS SA
+Maullin,western_union,unknown,CHILEXPRESS SA
+Puerto Montt,western_union,unknown,SANTA ISABEL PUERTO MONTT
+Calbuco,western_union,unknown,AE CALBUCO LOS HEROES
+Fresia,western_union,unknown,AE FRESIA SAN CARLOS
+Puerto Varas,western_union,unknown,CHILEXPRESS SA
+Entre Lagos,western_union,unknown,CHILEXPRESS SA
+Osorno,western_union,unknown,CHILEXPRESS SA
+Rio Negro,western_union,unknown,AE RIO NEGRO VICU�A MACKENNA
+Purranque,western_union,unknown,CHILEXPRESS SA
+Frutillar,western_union,unknown,CHILEXPRESS SA
+Llanquihue,western_union,unknown,CHILEXPRESS SA
+Quellon,western_union,unknown,CHILEXPRESS SA
+Puerto Montt (pmc),western_union,unknown,CIS TIENDA EL PILCHERO
+Chonchi,western_union,unknown,CHILEXPRESS SA

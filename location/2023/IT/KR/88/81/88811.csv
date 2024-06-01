@@ -1,10 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-146122,conad_it,Conad,"Via Roma 267, 88811 CIRO' MARINA",,KR,,IT,+39 0962 911125,https://www.conad.it/ricerca-negozi/conad-via-roma-267-88811-ciro-marina--010439,Mo-Su 08:00-20:00,Conad,Q639075
-146268,conad_it,Conad,"VIA P.TOGLIATTI SNC, 88811 CIRO' MARINA",,KR,,IT,+39 0962 35981,https://www.conad.it/ricerca-negozi/conad-via-ptogliatti-snc-88811-ciro-marina--007811,Mo-Sa 08:00-21:00; Su 08:30-13:00,Conad,Q639075
-00PV007849,q8_italia,Q8,,CIRO' MARINA,KR,,IT,,,,Q8,Q1634762
-00PV008002,q8_italia,Q8,,CIRO' MARINA,KR,,IT,,,,Q8,Q1634762
-,visa,,,CIRO' MARINA,KR,,IT,,,,,
-,visa,,,CIRO' MARINA,KR,,IT,,,,,
-,visa,,,CIRO' MARINA,KR,,IT,,,,,
-c43d4d71ce034b3beb19ebed637aa7b6,western_union,COSMO TRAVEL DI ALESSIO ANGELO,,Ciro Marina,CROTONE,,IT,+39 0962 371390,https://location.westernunion.com/it/crotone/ciro-marina/c43d4d71ce034b3beb19ebed637aa7b6,Mo-Fr 09:00-21:00; Sa 09:00-13:00,Western Union,Q861042
-963934241167c210eccc0d71cd7b46ee,western_union,JONICA TRAVEL DI PERISSINOTTO ANGELO C S,,Ciro Marina,CROTONE,,IT,+39 0962 373331,https://location.westernunion.com/it/crotone/ciro-marina/963934241167c210eccc0d71cd7b46ee,Mo-Sa 08:30-20:00,Western Union,Q861042
+146122,conad_it,Conad,"Via Roma 267, 88811 CIRO' MARINA",,KR,88811,IT,+39 0962 911125,https://www.conad.it/ricerca-negozi/conad-via-roma-267-88811-ciro-marina--010439,Mo-Su 08:00-20:00,Conad,Q639075
+146268,conad_it,Conad,"VIA P.TOGLIATTI SNC, 88811 CIRO' MARINA",,KR,88811,IT,+39 0962 35981,https://www.conad.it/ricerca-negozi/conad-via-ptogliatti-snc-88811-ciro-marina--007811,Mo-Sa 08:00-21:00; Su 08:30-13:00,Conad,Q639075
+00PV007849,q8_italia,Q8,,CIRO' MARINA,KR,88811,IT,,,,Q8,Q1634762
+00PV008002,q8_italia,Q8,,CIRO' MARINA,KR,88811,IT,,,,Q8,Q1634762
+,visa,,,CIRO' MARINA,KR,88811,IT,,,,,
+,visa,,,CIRO' MARINA,KR,88811,IT,,,,,
+,visa,,,CIRO' MARINA,KR,88811,IT,,,,,
+c43d4d71ce034b3beb19ebed637aa7b6,western_union,COSMO TRAVEL DI ALESSIO ANGELO,,Ciro Marina,CROTONE,88811,IT,+39 0962 371390,https://location.westernunion.com/it/crotone/ciro-marina/c43d4d71ce034b3beb19ebed637aa7b6,Mo-Fr 09:00-21:00; Sa 09:00-13:00,Western Union,Q861042
+963934241167c210eccc0d71cd7b46ee,western_union,JONICA TRAVEL DI PERISSINOTTO ANGELO C S,,Ciro Marina,CROTONE,88811,IT,+39 0962 373331,https://location.westernunion.com/it/crotone/ciro-marina/963934241167c210eccc0d71cd7b46ee,Mo-Sa 08:30-20:00,Western Union,Q861042

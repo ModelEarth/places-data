@@ -1,7 +1,7 @@
 City,Place Name,Zipcode,Name
-Biard,alamo,,unknown,Poitiers Biard Airport
-Poitiers,alamo,,unknown,Poitiers Train Station
-Rochelle,alamo,,unknown,La Rochelle Train Station
-Rochelle,national,,unknown,La Rochelle Gare
-Biard,national,,unknown,Poitiers Biard Airport
-Poitiers,national,,unknown,Poitiers Train Station
+Biard,alamo,"=""86000""",Poitiers Biard Airport
+Poitiers,alamo,"=""86000""",Poitiers Train Station
+Rochelle,alamo,"=""17000""",La Rochelle Train Station
+Rochelle,national,"=""17000""",La Rochelle Gare
+Biard,national,"=""86000""",Poitiers Biard Airport
+Poitiers,national,"=""86000""",Poitiers Train Station

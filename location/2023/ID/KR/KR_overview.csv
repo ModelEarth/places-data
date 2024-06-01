@@ -1,12 +1,12 @@
 City,Place Name,Zipcode,Name
-Kota Batam,ashley_furniture,,unknown,"Ashley Kota Batam, KR"
-BATAM,visa,,unknown,unknown
-TANJUNG PINANG,visa,,unknown,unknown
-BINTAN,visa,,unknown,unknown
-Tanjung Pinang,western_union,,unknown,PEGADAIAN UPC GANET
-Kepulauan Anambas,western_union,,unknown,BSI KCP ANAMBAS
-Natuna,western_union,,unknown,PT POS INDONESIA KCP SERASAN
-Batam,western_union,,unknown,PEGADAIAN UPC TANJUNG UMA
-Lingga,western_union,,unknown,PT POS KPC DABO SINGKEP
-Bintan,western_union,,unknown,PEGADAIAN UPC KAMPUNG SIMPANGAN
-Karimun,western_union,,unknown,PEGADAIAN UPC PARIT BENUT
+Kota Batam,ashley_furniture,"=""29461""","Ashley Kota Batam, KR"
+BATAM,visa,"=""29422""",unknown
+TANJUNG PINANG,visa,"=""29444""",unknown
+BINTAN,visa,"=""29152""",unknown
+Tanjung Pinang,western_union,unknown,PEGADAIAN UPC GANET
+Kepulauan Anambas,western_union,"=""29791""",BSI KCP ANAMBAS
+Natuna,western_union,"=""29781""",PT POS INDONESIA KCP SERASAN
+Batam,western_union,"=""29456""",PEGADAIAN UPC TANJUNG UMA
+Lingga,western_union,unknown,PT POS KPC DABO SINGKEP
+Bintan,western_union,unknown,PEGADAIAN UPC KAMPUNG SIMPANGAN
+Karimun,western_union,unknown,PEGADAIAN UPC PARIT BENUT

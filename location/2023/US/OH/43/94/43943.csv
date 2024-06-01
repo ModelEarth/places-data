@@ -1,9 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1378867,usps,RAYLAND,,RAYLAND,OH,,US,+1 740-859-4684,,"Mo-Fr 08:00-12:00,13:00-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
-4394300004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,140 MAIN ST,RAYLAND,OH,,US,,,,United States Postal Service,Q668687
-4394300000,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,140 MAIN ST,RAYLAND,OH,,US,,,,United States Postal Service,Q668687
-4394300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,140 MAIN ST,RAYLAND,OH,,US,,,,United States Postal Service,Q668687
-,visa,,,RAYLAND,OH,,US,,,,,
-,visa,,,RAYLAND,OH,,US,,,,,
-,visa,,,RAYLAND,OH,,US,,,,,
-,visa,,,RAYLAND,OH,,US,,,,,
+d496b256-fef1-4955-a9d9-371107464f52,dairy_queen_us,142 Warren St,,Rayland,OH,43943,US,+1 740-859-4348,https://www.dairyqueen.com/locations/oh/rayland/142-warren-st/7136,,DQ Grill & Chill,Q1141226
+1378867,usps,RAYLAND,,RAYLAND,OH,43943,US,+1 740-859-4684,,"Mo-Fr 08:00-12:00,13:00-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
+4394300004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,140 MAIN ST,RAYLAND,OH,43943,US,,,,United States Postal Service,Q668687
+4394300000,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,140 MAIN ST,RAYLAND,OH,43943,US,,,,United States Postal Service,Q668687
+4394300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,140 MAIN ST,RAYLAND,OH,43943,US,,,,United States Postal Service,Q668687
+,visa,,,RAYLAND,OH,43943,US,,,,,
+,visa,,,RAYLAND,OH,43943,US,,,,,
+,visa,,,RAYLAND,OH,43943,US,,,,,
+,visa,,,RAYLAND,OH,43943,US,,,,,

@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-10023814,shell,SHELL KRIEG.,,GENÈVE,Geneva,,CH,+41 22 736 22 33,https://find.shell.com/ch/fuel/10023814-shell-krieg,24/7,Shell,Q110716465
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-a5a59cd098cc7e3c7648f996f5982343,western_union,SBB CFF FFS,,Geneve,GE,,CH,+41 800 007 107,https://location.westernunion.com/ch/ge/geneve/a5a59cd098cc7e3c7648f996f5982343,Mo-Fr 07:30-18:30; Sa 08:00-16:00,Western Union,Q861042
+10023814,shell,SHELL KRIEG.,,GENÈVE,Geneva,1208,CH,+41 22 736 22 33,https://find.shell.com/ch/fuel/10023814-shell-krieg,24/7,Shell,Q110716465
+,visa,,,GENEVE,GE,1208,CH,,,,,
+,visa,,,GENEVE,GE,1208,CH,,,,,
+,visa,,,GENEVE,GE,1208,CH,,,,,
+,visa,,,GENEVE,GE,1208,CH,,,,,
+,visa,,,GENEVE,GE,1208,CH,,,,,
+a5a59cd098cc7e3c7648f996f5982343,western_union,SBB CFF FFS,,Geneve,GE,1208,CH,+41 800 007 107,https://location.westernunion.com/ch/ge/geneve/a5a59cd098cc7e3c7648f996f5982343,Mo-Fr 07:30-18:30; Sa 08:00-16:00,Western Union,Q861042

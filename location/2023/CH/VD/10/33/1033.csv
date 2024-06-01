@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-10023807,shell,SHELL CHESEAUX.,,CHESEAUX-SUR-LAUSANNE,Vaud,,CH,+41 21 847 00 01,https://find.shell.com/ch/fuel/10023807-shell-cheseaux,24/7,Shell,Q110716465
-,visa,,,CHESEAUX,VD,,CH,,,,,
-,visa,,,CHESEAUX-SUR-LAUSANNE,VD,,CH,,,,,
-,visa,,,CHESEAUX SUR LAUSANNE,VD,,CH,,,,,
-,visa,,,CHESEAUX-SUR-LAUSANNE,VD,,CH,,,,,
-,visa,,,CHESEAUX,VD,,CH,,,,,
+10023807,shell,SHELL CHESEAUX.,,CHESEAUX-SUR-LAUSANNE,Vaud,1033,CH,+41 21 847 00 01,https://find.shell.com/ch/fuel/10023807-shell-cheseaux,24/7,Shell,Q110716465
+,visa,,,CHESEAUX,VD,1033,CH,,,,,
+,visa,,,CHESEAUX-SUR-LAUSANNE,VD,1033,CH,,,,,
+,visa,,,CHESEAUX SUR LAUSANNE,VD,1033,CH,,,,,
+,visa,,,CHESEAUX-SUR-LAUSANNE,VD,1033,CH,,,,,
+,visa,,,CHESEAUX,VD,1033,CH,,,,,

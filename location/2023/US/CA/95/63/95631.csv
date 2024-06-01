@@ -1,18 +1,26 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-Worton's Foresthill IGA,iga,Worton's Foresthill IGA,"23140 Foresthill Road, Foresthill, CA, 95631",Foresthill,CA,,US,+1 530-257-5136,http://www.wortonsmarket.com,,IGA,Q3146662
-66174,little_free_library,Penny's Place #66174 Foresthill CA,,Foresthill,CA,,US,,,,Little Free Library,Q6650101
-1363703,usps,FORESTHILL,,FORESTHILL,CA,,US,+1 530-367-4280,,"Mo-Fr 09:00-11:30,12:30-17:00",United States Postal Service,Q668687
-9563100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,23140 FORESTHILL RD,FORESTHILL,CA,,US,,,,United States Postal Service,Q668687
-9563100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,24035 RACETRACK ST,FORESTHILL,CA,,US,,,,United States Postal Service,Q668687
-9563100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,24035 RACETRACK ST,FORESTHILL,CA,,US,,,,United States Postal Service,Q668687
-9563100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,24035 RACETRACK ST,FORESTHILL,CA,,US,,,,United States Postal Service,Q668687
-9563100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,24035 RACETRACK ST,FORESTHILL,CA,,US,,,,United States Postal Service,Q668687
-,visa,,,FORESTHILL,CA,,US,,,,,
-,visa,,,FORESTHILL,CA,,US,,,,,
-,visa,,,FORESTHILL,CA,,US,,,,,
-,visa,,,FORESTHILL,CA,,US,,,,,
-,visa,,,FORESTHILL,CA,,US,,,,,
-,visa,,,FORESTHILL,CA,,US,,,,,
-,visa,,,FOREST HILL,CA,,US,,,,,
-,visa,,,FOREST HILL,CA,,US,,,,,
-24025__RACETRACK__ST_FORESTHILL_CA_95631,wellsfargo,,24025 RACETRACK ST,FORESTHILL,CA,,US,+1 800-869-3557,https://www.wellsfargo.com/locator/bank/24025__RACETRACK__ST_FORESTHILL_CA_95631/,,Wells Fargo,Q744149
+16086,dollar_general,Dollar General,,Foresthill,CA,95631,US,+1 916-562-3120,https://www.dollargeneral.com/store-directory/ca/foresthill/16086,Mo-Su 08:00-22:00,Dollar General,Q145168
+Worton's Foresthill IGA,iga,Worton's Foresthill IGA,"23140 Foresthill Road, Foresthill, CA, 95631",Foresthill,CA,95631,US,+1 530-257-5136,http://www.wortonsmarket.com,,IGA,Q3146662
+66174,little_free_library,Penny's Place #66174 Foresthill CA,,Foresthill,CA,95631,US,,,,Little Free Library,Q6650101
+1363703,usps,FORESTHILL,,FORESTHILL,CA,95631,US,+1 530-367-4280,,"Mo-Fr 09:00-11:30,12:30-17:00",United States Postal Service,Q668687
+9563100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,23140 FORESTHILL RD,FORESTHILL,CA,95631,US,,,,United States Postal Service,Q668687
+9563100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,24035 RACETRACK ST,FORESTHILL,CA,95631,US,,,,United States Postal Service,Q668687
+9563100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,24035 RACETRACK ST,FORESTHILL,CA,95631,US,,,,United States Postal Service,Q668687
+9563100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,24035 RACETRACK ST,FORESTHILL,CA,95631,US,,,,United States Postal Service,Q668687
+9563100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,24035 RACETRACK ST,FORESTHILL,CA,95631,US,,,,United States Postal Service,Q668687
+0000002336,valero,FORESTHILL VALERO,,FORESTHILL,CA,95631,US,+1 530-367-2607,https://locations.valero.com/en-us/LocationDetails/Index/23970-FORESTHILL-ROAD/0000002336,,Valero,Q1283291
+,visa,,,FORESTHILL,CA,95631,US,,,,,
+,visa,,,FORESTHILL,CA,95631,US,,,,,
+,visa,,,FORESTHILL,CA,95631,US,,,,,
+,visa,,,FORESTHILL,CA,95631,US,,,,,
+,visa,,,FORESTHILL,CA,95631,US,,,,,
+,visa,,,FORESTHILL,CA,95631,US,,,,,
+,visa,,,FORESTHILL,CA,95631,US,,,,,
+,visa,,,FORESTHILL,CA,95631,US,,,,,
+,visa,,,FOREST HILL,CA,95631,US,,,,,
+,visa,,,FOREST HILL,CA,95631,US,,,,,
+,visa,,,FOREST HILL,CA,95631,US,,,,,
+,visa,,,FOREST HILL,CA,95631,US,,,,,
+24025__RACETRACK__ST_FORESTHILL_CA_95631,wellsfargo,,24025 RACETRACK ST,FORESTHILL,CA,95631,US,+1 800-869-3557,https://www.wellsfargo.com/locator/bank/24025__RACETRACK__ST_FORESTHILL_CA_95631/,,Wells Fargo,Q744149
+ebd036bf0617958924456045deeda9e3,western_union,DOLLAR GENERAL #16086,,Foresthill,CA,95631,US,+1 916-562-3120,https://location.westernunion.com/us/ca/foresthill/ebd036bf0617958924456045deeda9e3,Mo-Su 08:00-22:00,Western Union,Q861042
+f5a9bdb58dcafc08c0b39dc664162c34,western_union,WORTON'S FORESTHILL GROCERY,,Foresthill,CA,95631,US,+1 530-367-4040,https://location.westernunion.com/us/ca/foresthill/f5a9bdb58dcafc08c0b39dc664162c34,Mo-Su 07:00-23:00,Western Union,Q861042

@@ -1,3 +1,3 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA31526,audi,Fischer Automobile GmbH,"Nürnberger Straße 45-47, 92318 Neumarkt",Neumarkt,Bavaria,,DE,+49 9181 47550,,,Audi,Q23317
-https://www.mediamarkt.de/de/store/neumarkt-1392,media_markt_de,MediaMarkt Neumarkt,,Neumarkt,BY,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/neumarkt-1392,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
+DEUA31526,audi,Fischer Automobile GmbH,"Nürnberger Straße 45-47, 92318 Neumarkt",Neumarkt,Bavaria,92318,DE,+49 9181 47550,,,Audi,Q23317
+https://www.mediamarkt.de/de/store/neumarkt-1392,media_markt_de,MediaMarkt Neumarkt,,Neumarkt,BY,92318,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/neumarkt-1392,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223

@@ -1,51 +1,51 @@
 City,Place Name,Zipcode,Name
-unknown,aldi_sud_ie,,unknown,"ALDI Riverside Road, Carrickmacross"
-unknown,allied_irish_banks_ie,,unknown,AIB Bank - Carrickmacross
-Carrickmacross,an_post_ie,MACE MAGHERACLOONE SERVICE STATION MACE MAGHERACLOONE SERVICE STATION MAGHERACLOONE CARRICKMACROSS CO. MONAGHAN,unknown,MACE MAGHERACLOONE SERVICE STATION
-Latton,an_post_ie,LATTON POST OFFICE LISDRUMCLEVE LATTON CASTLEBLAYNEY CO. MONAGHAN,unknown,LATTON
-Shantonagh,an_post_ie,SHANTONAGH POST OFFICE TULLYRAIN SHANTONAGH CASTLEBLAYNEY CO. MONAGHAN,unknown,SHANTONAGH
-Clones,an_post_ie,CLONES POST OFFICE FERMANAGH STREET CLONES CO. MONAGHAN,unknown,CLONES
-Carrickmacross,an_post_ie,CARRICKMACROSS POST OFFICE MARKET SQUARE SHOPPING CENTRE MARKET SQUARE CARRICKMACROSS CO. MONAGHAN,unknown,CARRICKMACROSS
-Newbliss,an_post_ie,NEWBLISS POST OFFICE MAIN STREET NEWBLISS MONAGHAN,unknown,NEWBLISS
-Carrickmacross,an_post_ie,LONDIS TOP SHOP LANNET LANNAT KILLANNY CARRICKMACROSS CO. MONAGHAN,unknown,LONDIS TOP SHOP LANNET
-Smithborough,an_post_ie,LATNAMARD POST OFFICE CARN SMITHBOROUGH MONAGHAN,unknown,LATNAMARD
-Ballybay,an_post_ie,BALLYBAY POST OFFICE 64 MAIN STREET BALLYBAY CO. MONAGHAN,unknown,BALLYBAY
-Inniskeen,an_post_ie,INNISKEEN POST OFFICE THE GLEBE INNISKEEN DUNDALK CO. LOUTH,unknown,INNISKEEN
-Three Mile House,an_post_ie,THREE MILE HOUSE POST OFFICE DRUMGUILL THREE MILE HOUSE MONAGHAN,unknown,THREE MILE HOUSE
-Castleblayney,an_post_ie,CASTLEBLAYNEY POST OFFICE GLENCARN SHOPPING CENTRE GLENCARN TOWN CENTRE MAIN STREET CASTLEBLAYNEY CO. MONAGHAN,unknown,CASTLEBLAYNEY
-Monaghan,an_post_ie,BRANDRUM POST OFFICE TULLYBRYAN MONAGHAN,unknown,BRANDRUM
-Monaghan,an_post_ie,Spar SPAR GLEN ROAD KILLYGOAN MONAGHAN,unknown,Spar
-Scotstown,an_post_ie,SCOTSTOWN POST OFFICE SCOTSTOWN MONAGHAN,unknown,SCOTSTOWN
-Monaghan,an_post_ie,MONAGHAN POST OFFICE MILL STREET MONAGHAN,unknown,MONAGHAN
-Clontibret,an_post_ie,BRAESIDE STORES CARRICKADERRY MACE BRAESIDE STORES CARRICKADERRY CLONTIBRET MONAGHAN,unknown,BRAESIDE STORES CARRICKADERRY
-Emyvale,an_post_ie,EMYVALE POST OFFICE MAIN STREET EMYVALE MONAGHAN,unknown,EMYVALE
-Emyvale,an_post_ie,MCANENLY FUELS MOY MOY EMYVALE MONAGHAN,unknown,MCANENLY FUELS MOY
-unknown,inver,Inver Cloughvalley Stores Eurospar Carrickmacross Co. Monaghan.,unknown,Inver Cloughvalley Stores
-Castleblayney,lidl_ie,,unknown,Castleblayney
-Carrickmacross,lidl_ie,,unknown,Carrickmacross
-Monaghan,lidl_ie,,unknown,Monaghan
-Monaghan,maxol_ie,,unknown,Maxol Service Station Coolshannagh
-Kingscourt,mercedes_benz,,unknown,GILMORES KINGSCOURT LIMITED
-MONAGHAN,next,,unknown,MONOGHAN - MONAGHAN RETAIL PARK
-unknown,skoda,,unknown,Doran Motors
-Monaghan,subway,,unknown,Subway
-Clones Co. Monaghan,subway,,unknown,Subway Applegreen Service Station
-Carrickmacross,supervalu_ie,,unknown,SuperValu
-Castleblayney,supervalu_ie,,unknown,SuperValu
-Clones,supervalu_ie,,unknown,SuperValu
-Monaghan,supervalu_ie,,unknown,SuperValu
-CARRICKMACROSS,visa,,unknown,unknown
-CASTLEBLANEY,visa,,unknown,unknown
-CASTLEBLAYNEY,visa,,unknown,unknown
-NEWPORT,visa,,unknown,unknown
-CLONES,visa,,unknown,unknown
-MONAGHAN,visa,,unknown,unknown
-Fermanagh,western_union,,unknown,CLONES POST OFFICE
-Newbliss,western_union,,unknown,NEWBLISS POST OFFICE
-Monaghan,western_union,,unknown,MONAGHAN POST OFFICE
-Scotstown,western_union,,unknown,SCOTSTOWN POST OFFICE
-Emyvale,western_union,,unknown,EMYVALE POST OFFICE
-Co Monaghan,western_union,,unknown,SHANTONAGH POST OFFICE
-Co  Monaghan,western_union,,unknown,BALLYBAY POST OFFICE
-Castleblaney,western_union,,unknown,CASTLEBLANEY POST OFFICE
-Carrickmacross,western_union,,unknown,CARRICKMACROSS POST OFFICE
+unknown,aldi_sud_ie,"=""A81 TK35""","ALDI Riverside Road, Carrickmacross"
+unknown,allied_irish_banks_ie,unknown,AIB Bank - Carrickmacross
+Carrickmacross,an_post_ie,"=""A81 KR80""",MACE MAGHERACLOONE SERVICE STATION
+Latton,an_post_ie,"=""A75 TW74""",LATTON
+Shantonagh,an_post_ie,"=""A75 FK75""",SHANTONAGH
+Clones,an_post_ie,"=""H23 XE81""",CLONES
+Carrickmacross,an_post_ie,"=""A81 X897""",CARRICKMACROSS
+Newbliss,an_post_ie,"=""H18 FC99""",NEWBLISS
+Carrickmacross,an_post_ie,"=""A81 H985""",LONDIS TOP SHOP LANNET
+Smithborough,an_post_ie,"=""H18 X663""",LATNAMARD
+Ballybay,an_post_ie,"=""A75 R244""",BALLYBAY
+Inniskeen,an_post_ie,"=""A91 DD32""",INNISKEEN
+Three Mile House,an_post_ie,"=""H18 HX58""",THREE MILE HOUSE
+Castleblayney,an_post_ie,"=""A75 YY20""",CASTLEBLAYNEY
+Monaghan,an_post_ie,"=""H18 K797""",BRANDRUM
+Monaghan,an_post_ie,"=""H18 E658""",Spar
+Scotstown,an_post_ie,"=""H18 ND28""",SCOTSTOWN
+Monaghan,an_post_ie,"=""H18 PT89""",MONAGHAN
+Clontibret,an_post_ie,"=""H18 H583""",BRAESIDE STORES CARRICKADERRY
+Emyvale,an_post_ie,"=""H18 D278""",EMYVALE
+Emyvale,an_post_ie,"=""H18 TX97""",MCANENLY FUELS MOY
+unknown,inver,unknown,Inver Cloughvalley Stores
+Castleblayney,lidl_ie,"=""A75 EK44""",Castleblayney
+Carrickmacross,lidl_ie,"=""A81 FD70""",Carrickmacross
+Monaghan,lidl_ie,"=""H18 C927""",Monaghan
+Monaghan,maxol_ie,"=""H18K585""",Maxol Service Station Coolshannagh
+Kingscourt,mercedes_benz,"=""A82VW71""",GILMORES KINGSCOURT LIMITED
+MONAGHAN,next,unknown,MONOGHAN - MONAGHAN RETAIL PARK
+unknown,skoda,"=""A81 DN80""",Doran Motors
+Monaghan,subway,"=""H18 TH68""",Subway
+Clones Co. Monaghan,subway,"=""H23 XT20""",Subway Applegreen Service Station
+Carrickmacross,supervalu_ie,unknown,SuperValu
+Castleblayney,supervalu_ie,unknown,SuperValu
+Clones,supervalu_ie,unknown,SuperValu
+Monaghan,supervalu_ie,unknown,SuperValu
+CARRICKMACROSS,visa,unknown,unknown
+CASTLEBLANEY,visa,unknown,unknown
+CASTLEBLAYNEY,visa,unknown,unknown
+NEWPORT,visa,unknown,unknown
+CLONES,visa,unknown,unknown
+MONAGHAN,visa,unknown,unknown
+Fermanagh,western_union,"=""H23 XE81""",CLONES POST OFFICE
+Newbliss,western_union,"=""H18 FC99""",NEWBLISS POST OFFICE
+Monaghan,western_union,"=""H18 YR71""",MONAGHAN POST OFFICE
+Scotstown,western_union,"=""H18 ND28""",SCOTSTOWN POST OFFICE
+Emyvale,western_union,"=""H18 D278""",EMYVALE POST OFFICE
+Co Monaghan,western_union,"=""A75 FK75""",SHANTONAGH POST OFFICE
+Co  Monaghan,western_union,"=""A75 R244""",BALLYBAY POST OFFICE
+Castleblaney,western_union,"=""A75 TX22""",CASTLEBLANEY POST OFFICE
+Carrickmacross,western_union,"=""A81 CX64""",CARRICKMACROSS POST OFFICE

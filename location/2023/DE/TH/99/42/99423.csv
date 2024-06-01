@@ -1,18 +1,18 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DE031062,aldi_nord_de,ALDI Nord,,Weimar,Thüringen,,DE,+49 800 7234870,,Mo-Fr 08:00-21:00; Sa 08:00-20:00,ALDI Nord,Q41171373
-DEUA40711,audi,AUTOHAUS GLINICKE GMBH & CO. VERTRIEBS KG,"Erfurter Straße 76, 99423 Weimar",Weimar,Thuringia,,DE,+49 3643 208300,,,Audi,Q23317
-55185115,deichmann,DEICHMANN Filiale Weimar Friedensstraße 1,,Weimar,Thüringen,,DE,+49 3643 490870,https://stores.deichmann.com/de-de/de/thueringen/weimar/friedensstrasse-1,Mo-Sa 09:00-19:00,Deichmann,Q664543
-180212,edeka_de,E-Center Herkules SB Warenhaus,,Weimar,Thüringen,,DE,+49 3643 492090,,Mo-Fr 08:00-21:00; Sa 08:00-20:00,HERKULES Ecenter,Q701755
-7494,edeka_de,Mario Schoob,,Weimar,Thüringen,,DE,+49 3643 850586,https://www.edeka.de/eh/hessenring/mario-schoob-erfurter-straße-31/index.jsp,Mo-Sa 07:30-20:00,EDEKA,Q701755
-https://www.fielmann.de/niederlassungen/weimar/99423-schillerstrasse-17/,fielmann_de,"Fielmann - Ihr Optiker in Weimar, Schillerstraße 17",,Weimar,Thüringen,,DE,+49 3643 902953,https://www.fielmann.de/niederlassungen/weimar/99423-schillerstrasse-17/,Mo-Sa 09:00-18:00,Fielmann,Q457822
-543,hypovereinsbank_de,HypoVereinsbank Weimar,,Weimar,Thüringen,,DE,+49 89 37848000,https://www.hypovereinsbank.de/hvb/kontaktwege/filiale#!/l/weimar/schillerstraße-17/543,,HypoVereinsbank,Q220189
-181,nordsee,NORDSEE Weimar Wielandstraße,,Weimar,Thuringia,,DE,+49 3643 779428,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Weimar%20Wielandstra%C3%9Fe-181,Mo-Fr 09:30-18:30; Sa 10:00-16:30,Nordsee,Q74866
-https://restaurants.subway.com/#14926916,subway,Subway,,Weimar,TH,,DE,+49 3643 9082759,https://restaurants.subway.com/de/deutschland/th/weimar/wielandstraße-2,Mo-Fr 09:00-20:00; Sa 09:00-19:00; Su 09:00-18:00,Subway,Q244457
-https://restaurants.subway.com/#14924272,subway,Subway,,Weimar,TH,,DE,+49 3643 4684820,https://restaurants.subway.com/de/deutschland/th/weimar/friedensstraße-1,Mo-Sa 09:00-20:30,Subway,Q244457
-5799,tedi,TEDi GmbH & Co. KG,,Weimar,THÜRINGEN,,DE,+49 231 555770,https://www.tedi.com/stores/5799/de/THÜRINGEN/Weimar/Marcel-Paul-Str-48,Mo-Sa 00:00-24:00,TEDi,Q1364603
-,visa,,,WEIMAR,THUERINGEN,,DE,,,,,
-,visa,,,WEIMAR,THUERINGEN,,DE,,,,,
-,visa,,,WEIMAR,THUERINGEN,,DE,,,,,
-,visa,,,WEIMAR,THUERINGEN,,DE,,,,,
-,visa,,,WEIMAR,THUERINGEN,,DE,,,,,
-,visa,,,WEIMAR,THUERINGEN,,DE,,,,,
+DE031062,aldi_nord_de,ALDI Nord,,Weimar,Thüringen,99423,DE,+49 800 7234870,,Mo-Fr 08:00-21:00; Sa 08:00-20:00,ALDI Nord,Q41171373
+DEUA40711,audi,AUTOHAUS GLINICKE GMBH & CO. VERTRIEBS KG,"Erfurter Straße 76, 99423 Weimar",Weimar,Thuringia,99423,DE,+49 3643 208300,,,Audi,Q23317
+55185115,deichmann,DEICHMANN Filiale Weimar Friedensstraße 1,,Weimar,Thüringen,99423,DE,+49 3643 490870,https://stores.deichmann.com/de-de/de/thueringen/weimar/friedensstrasse-1,Mo-Sa 09:00-19:00,Deichmann,Q664543
+180212,edeka_de,E-Center Herkules SB Warenhaus,,Weimar,Thüringen,99423,DE,+49 3643 492090,,Mo-Fr 08:00-21:00; Sa 08:00-20:00,HERKULES Ecenter,Q701755
+7494,edeka_de,Mario Schoob,,Weimar,Thüringen,99423,DE,+49 3643 850586,https://www.edeka.de/eh/hessenring/mario-schoob-erfurter-straße-31/index.jsp,Mo-Sa 07:30-20:00,EDEKA,Q701755
+https://www.fielmann.de/niederlassungen/weimar/99423-schillerstrasse-17/,fielmann_de,"Fielmann - Ihr Optiker in Weimar, Schillerstraße 17",,Weimar,Thüringen,99423,DE,+49 3643 902953,https://www.fielmann.de/niederlassungen/weimar/99423-schillerstrasse-17/,Mo-Sa 09:00-18:00,Fielmann,Q457822
+543,hypovereinsbank_de,HypoVereinsbank Weimar,,Weimar,Thüringen,99423,DE,+49 89 37848000,https://www.hypovereinsbank.de/hvb/kontaktwege/filiale#!/l/weimar/schillerstraße-17/543,,HypoVereinsbank,Q220189
+181,nordsee,NORDSEE Weimar Wielandstraße,,Weimar,Thuringia,99423,DE,+49 3643 779428,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Weimar%20Wielandstra%C3%9Fe-181,Mo-Fr 09:30-18:30; Sa 10:00-16:30,Nordsee,Q74866
+https://restaurants.subway.com/#14926916,subway,Subway,,Weimar,TH,99423,DE,+49 3643 9082759,https://restaurants.subway.com/de/deutschland/th/weimar/wielandstraße-2,Mo-Fr 09:00-20:00; Sa 09:00-19:00; Su 09:00-18:00,Subway,Q244457
+https://restaurants.subway.com/#14924272,subway,Subway,,Weimar,TH,99423,DE,+49 3643 4684820,https://restaurants.subway.com/de/deutschland/th/weimar/friedensstraße-1,Mo-Sa 09:00-20:30,Subway,Q244457
+5799,tedi,TEDi GmbH & Co. KG,,Weimar,THÜRINGEN,99423,DE,+49 231 555770,https://www.tedi.com/stores/5799/de/THÜRINGEN/Weimar/Marcel-Paul-Str-48,Mo-Sa 00:00-24:00,TEDi,Q1364603
+,visa,,,WEIMAR,THUERINGEN,99423,DE,,,,,
+,visa,,,WEIMAR,THUERINGEN,99423,DE,,,,,
+,visa,,,WEIMAR,THUERINGEN,99423,DE,,,,,
+,visa,,,WEIMAR,THUERINGEN,99423,DE,,,,,
+,visa,,,WEIMAR,THUERINGEN,99423,DE,,,,,
+,visa,,,WEIMAR,THUERINGEN,99423,DE,,,,,

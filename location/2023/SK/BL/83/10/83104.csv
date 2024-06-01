@@ -1,9 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-SVKA08135,audi,Porsche Bratislava,"Cesta na Senec 2/A, 831 04 Bratislava",Bratislava,Bratislavsky,,SK,+421 2/492 625 00,,,Audi,Q23317
-27,dr_max,"OD Kaufland, Trnavská cesta 41/A, Bratislava",,Bratislava,Bratislavský kraj,,SK,+421 901 961 027,https://www.drmax.sk/lekarne/bratislava-od-kaufland-trnavska-cesta-41-a,,Dr. Max,Q56317371
-10051633,shell,8297 BRATISLAVA VAJNORSKA,,Bratislava,Bratislavský kraj,,SK,+421 2/444 538 28,https://find.shell.com/sk/fuel/10051633-8297-bratislava-vajnorska,24/7,Shell,Q110716465
-,visa,,,BRATISLAVA,BL,,SK,,,,,
-,visa,,,BRATISLAVA,BRATISLAVSKY KRAJ,,SK,,,,,
-,visa,,,BRATISLAVA,BRATISLAVSKY KRAJ,,SK,,,,,
-,visa,,,BRATISLAVA,BRATISLAVSKY KRAJ,,SK,,,,,
-d795bc3166577a79f6fea13e856d0400,western_union,SLOVENSKA POSTA S P,,Bratislava,BRATISLAVA,,SK,+421 2/492 222 45,https://location.westernunion.com/sk/bratislava/bratislava/d795bc3166577a79f6fea13e856d0400,Mo 07:00-24:00; Sa 00:00-12:00,Western Union,Q861042
+SVKA08135,audi,Porsche Bratislava,"Cesta na Senec 2/A, 831 04 Bratislava",Bratislava,Bratislavsky,83104,SK,+421 2/492 625 00,,,Audi,Q23317
+27,dr_max,"OD Kaufland, Trnavská cesta 41/A, Bratislava",,Bratislava,Bratislavský kraj,83104,SK,+421 901 961 027,https://www.drmax.sk/lekarne/bratislava-od-kaufland-trnavska-cesta-41-a,,Dr. Max,Q56317371
+10051633,shell,8297 BRATISLAVA VAJNORSKA,,Bratislava,Bratislavský kraj,83104,SK,+421 2/444 538 28,https://find.shell.com/sk/fuel/10051633-8297-bratislava-vajnorska,24/7,Shell,Q110716465
+,visa,,,BRATISLAVA,BL,83104,SK,,,,,
+,visa,,,BRATISLAVA,BRATISLAVSKY KRAJ,83104,SK,,,,,
+,visa,,,BRATISLAVA,BRATISLAVSKY KRAJ,83104,SK,,,,,
+,visa,,,BRATISLAVA,BRATISLAVSKY KRAJ,83104,SK,,,,,
+d795bc3166577a79f6fea13e856d0400,western_union,SLOVENSKA POSTA S P,,Bratislava,BRATISLAVA,83104,SK,+421 2/492 222 45,https://location.westernunion.com/sk/bratislava/bratislava/d795bc3166577a79f6fea13e856d0400,Mo 07:00-24:00; Sa 00:00-12:00,Western Union,Q861042

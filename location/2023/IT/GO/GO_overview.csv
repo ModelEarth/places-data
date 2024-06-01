@@ -1,50 +1,50 @@
 City,Place Name,Zipcode,Name
-Villesse,arcaplanet_it,,unknown,Arcaplanet
-Monfalcone,arcaplanet_it,,unknown,Arcaplanet
-Gorizia,arcaplanet_it,,unknown,Arcaplanet
-Monfalcone,brico_io_it,,unknown,MONFALCONE
-unknown,conad_it,Via Arrigo Boito snc 34074 MONFALCONE,unknown,unknown
-unknown,conad_it,Via Pietro Micca 19 34077 RONCHI DEI LEGIONARI,unknown,unknown
-unknown,conad_it,PIAZZALE VON CZOERNIG CARLO SNC 34170 GORIZIA,unknown,Conad City
-unknown,conad_it,VIALE LOCCHI 14/16 34170 GORIZIA,unknown,Conad City
-Villesse,deichmann,,unknown,DEICHMANN negozio Villesse Località Maranuz 2
-Villesse,gamestop_it,,unknown,VILLESSE
-Grado,giunti_al_punto_it,Viale Regina Elena 11 34073 Grado GO,unknown,Libreria Giunti al Punto Grado
-Villesse,giunti_al_punto_it,Via Cividale-loc. Maranuz 2 c/o Centro Commerciale Tiare Shopping (ikea 34070 Villesse GO,unknown,Libreria Giunti al Punto Villesse
-MONFALCONE,gnp_it,,unknown,GNP
-MONFALCONE,moneygram,,unknown,AL-BARAKA
-PA,moneygram,,unknown,AKTER STORE
-GORIZIA,moneygram,,unknown,FERRARINI ALESSANDRO
-GRADISCA D'ISONZO,moneygram,,unknown,FEDEL GIOVANNI
-GRADISCA D'ISONZO,q8_italia,,unknown,Q8
-GRADO,q8_italia,,unknown,Q8
-MONFALCONE,q8_italia,,unknown,Q8
-GORIZIA,q8_italia,,unknown,Q8
-CORMONS,q8_italia,,unknown,Q8
-RONCHI DEI LEGIONARI,q8_italia,,unknown,Q8 Easy
-STARANZANO,q8_italia,,unknown,Q8
-Mori,tigota_it,,unknown,Tigotà
-Gorgonzola,tigota_it,,unknown,Tigotà
-Gorizia,tigota_it,,unknown,Tigotà
-MONFALCONE,visa,,unknown,unknown
-GORIZIA,visa,,unknown,unknown
-LOCALITA' MARANUZ,visa,,unknown,unknown
-GRADO,visa,,unknown,unknown
-RONCHI DEI LEGIONARI,visa,,unknown,unknown
-SAN CANZIAN D'ISONZO,visa,,unknown,unknown
-PIERIS,visa,,unknown,unknown
-STARANZANO,visa,,unknown,unknown
-TURRIACO,visa,,unknown,unknown
-REDIPUGLIA,visa,,unknown,unknown
-VILLESSE,visa,,unknown,unknown
-SAGRADO,visa,,unknown,unknown
-ROMANS D'ISONZO,visa,,unknown,unknown
-GRADISCA D'ISONZO,visa,,unknown,unknown
-MARIANO DEL FRIULI,visa,,unknown,unknown
-CORMONS,visa,,unknown,unknown
-FRAZIONE LUCINICO,visa,,unknown,unknown
-Cormons,western_union,,unknown,TABACCHERIA MASTROMATTEO 2 0
-Gorizia,western_union,,unknown,EDICOLA E TABACCHI DAL TIZ DI DAP TIZ
-Gradisca D Isonzo,western_union,,unknown,FEDEL GIOVANNI
-Monfalcone,western_union,,unknown,HAFSA AYESHA DI ALBARAKA DI REJAUL HAQ
-Monfakcone,western_union,,unknown,ALAM MULTI SERVICE DI ALAM MD JAHANGIR
+Villesse,arcaplanet_it,"=""34070""",Arcaplanet
+Monfalcone,arcaplanet_it,"=""34074""",Arcaplanet
+Gorizia,arcaplanet_it,"=""34170""",Arcaplanet
+Monfalcone,brico_io_it,"=""34074""",MONFALCONE
+unknown,conad_it,"=""34074""",unknown
+unknown,conad_it,"=""34077""",unknown
+unknown,conad_it,"=""34170""",Conad City
+unknown,conad_it,"=""34170""",Conad City
+Villesse,deichmann,"=""34070""",DEICHMANN negozio Villesse Località Maranuz 2
+Villesse,gamestop_it,"=""34070""",VILLESSE
+Grado,giunti_al_punto_it,"=""34073""",Libreria Giunti al Punto Grado
+Villesse,giunti_al_punto_it,"=""34070""",Libreria Giunti al Punto Villesse
+MONFALCONE,gnp_it,"=""34074""",GNP
+MONFALCONE,moneygram,"=""34074""",AL-BARAKA
+PA,moneygram,"=""90139""",AKTER STORE
+GORIZIA,moneygram,"=""34170""",FERRARINI ALESSANDRO
+GRADISCA D'ISONZO,moneygram,"=""34072""",FEDEL GIOVANNI
+GRADISCA D'ISONZO,q8_italia,"=""34072""",Q8
+GRADO,q8_italia,"=""34073""",Q8
+MONFALCONE,q8_italia,"=""34074""",Q8
+GORIZIA,q8_italia,"=""34170""",Q8
+CORMONS,q8_italia,"=""34071""",Q8
+RONCHI DEI LEGIONARI,q8_italia,"=""34077""",Q8 Easy
+STARANZANO,q8_italia,"=""34079""",Q8
+Mori,tigota_it,"=""38065""",Tigotà
+Gorgonzola,tigota_it,"=""20064""",Tigotà
+Gorizia,tigota_it,"=""34170""",Tigotà
+MONFALCONE,visa,"=""34074""",unknown
+GORIZIA,visa,"=""34170""",unknown
+LOCALITA' MARANUZ,visa,"=""34072""",unknown
+GRADO,visa,"=""34073""",unknown
+RONCHI DEI LEGIONARI,visa,"=""34077""",unknown
+SAN CANZIAN D'ISONZO,visa,"=""34075""",unknown
+PIERIS,visa,"=""34075""",unknown
+STARANZANO,visa,"=""34079""",unknown
+TURRIACO,visa,"=""34070""",unknown
+REDIPUGLIA,visa,"=""34070""",unknown
+VILLESSE,visa,"=""34070""",unknown
+SAGRADO,visa,"=""34078""",unknown
+ROMANS D'ISONZO,visa,"=""34076""",unknown
+GRADISCA D'ISONZO,visa,"=""34070""",unknown
+MARIANO DEL FRIULI,visa,"=""34070""",unknown
+CORMONS,visa,"=""34071""",unknown
+FRAZIONE LUCINICO,visa,"=""34170""",unknown
+Cormons,western_union,"=""34071""",TABACCHERIA MASTROMATTEO 2 0
+Gorizia,western_union,"=""34170""",EDICOLA E TABACCHI DAL TIZ DI DAP TIZ
+Gradisca D Isonzo,western_union,"=""34072""",FEDEL GIOVANNI
+Monfalcone,western_union,"=""34074""",HAFSA AYESHA DI ALBARAKA DI REJAUL HAQ
+Monfakcone,western_union,"=""34074""",ALAM MULTI SERVICE DI ALAM MD JAHANGIR

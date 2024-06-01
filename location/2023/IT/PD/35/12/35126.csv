@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-140373,conad_it,Conad City,"VIA JACOPO FACCIOLATI 80-82, 35126 PADOVA",,PD,,IT,+39 049 802 2190,https://www.conad.it/ricerca-negozi/conad-city-via-jacopo-facciolati-80-82-35126-padova--009079,Mo-Sa 07:00-21:30; Su 08:00-21:00,Conad City,Q57543102
-,visa,,,PADOVA,PD,,IT,,,,,
-4e294df0fecc25be6a45794a45825361,western_union,CALLEGARI PAOLO,,Padova,PADOVA,,IT,+39 049 685196,https://location.westernunion.com/it/padova/padova/4e294df0fecc25be6a45794a45825361,Mo 06:00-20:00; Tu 06:00-23:00; We 06:00-20:00; Th-Su 06:00-23:00,Western Union,Q861042
-3faa7896ebed0caad38b0c233e4379ce,western_union,GROSSELLE MICHELE,,Padova,PADOVA,,IT,+39 049 802 1247,https://location.westernunion.com/it/padova/padova/3faa7896ebed0caad38b0c233e4379ce,Mo-Sa 07:00-19:30,Western Union,Q861042
+140373,conad_it,Conad City,"VIA JACOPO FACCIOLATI 80-82, 35126 PADOVA",,PD,35126,IT,+39 049 802 2190,https://www.conad.it/ricerca-negozi/conad-city-via-jacopo-facciolati-80-82-35126-padova--009079,Mo-Sa 07:00-21:30; Su 08:00-21:00,Conad City,Q57543102
+,visa,,,PADOVA,PD,35126,IT,,,,,
+4e294df0fecc25be6a45794a45825361,western_union,CALLEGARI PAOLO,,Padova,PADOVA,35126,IT,+39 049 685196,https://location.westernunion.com/it/padova/padova/4e294df0fecc25be6a45794a45825361,Mo 06:00-20:00; Tu 06:00-23:00; We 06:00-20:00; Th-Su 06:00-23:00,Western Union,Q861042
+3faa7896ebed0caad38b0c233e4379ce,western_union,GROSSELLE MICHELE,,Padova,PADOVA,35126,IT,+39 049 802 1247,https://location.westernunion.com/it/padova/padova/3faa7896ebed0caad38b0c233e4379ce,Mo-Sa 07:00-19:30,Western Union,Q861042

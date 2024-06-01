@@ -1,25 +1,37 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-6259,autozone_us,AutoZone Auto Parts Longview,,Longview,TX,,US,+1 903-475-1748,https://www.autozone.com/locations/tx/longview/3663-estes-pkwy.html,Mo-Fr 07:30-21:00; Sa 08:00-21:00; Su 08:00-20:00,AutoZone,Q4826087
-https://www.avis.com/en/locations/us/tx/longview/ggg,avis,Avis U S A Longview Airport,,Longview,TX,,US,+1 903-643-2292,https://www.avis.com/en/locations/us/tx/longview/ggg,Mo-Su 09:00-17:00,Avis,Q791136
-5357,bluerhino,Lowe's #463,,Tyler,TX,,US,+1 903-581-8500,,,Blue Rhino,Q65681213
-96931,bluerhino,Walmart #3828,,Longview,TX,,US,+1 903-236-0947,,,Blue Rhino,Q65681213
-240833,bluerhino,Spring Market (Brookshire) #727,,Longview,TX,,US,+1 903-643-2000,,,Blue Rhino,Q65681213
-164255,bluerhino,Family Dollar #04525,,LONGVIEW,TX,,US,+1 903-643-7488,,,Blue Rhino,Q65681213
-210769,bluerhino,Dollar General #22335,,Longview,TX,,US,+1 430-201-5875,,,Blue Rhino,Q65681213
-22335,dollar_general,Dollar General,,Longview,TX,,US,+1 430-201-5875,https://www.dollargeneral.com/store-directory/tx/longview/22335,Mo-Su 08:00-22:00,Dollar General,Q145168
-15475,dollar_general,Dollar General,,Longview,TX,,US,+1 430-201-5860,https://www.dollargeneral.com/store-directory/tx/longview/15475,Mo-Su 08:00-21:00,Dollar General,Q145168
-E1511T,enterprise,Longview Texas Truck Rental on West 281 Loop,,Longview,TX,,US,+1 430-625-4601,,,Enterprise Rent-A-Car,Q17085454
-200320550,exxonmobil,BARRACUDA GAS AND GRILL,,LONGVIEW,TX,,US,+1 903-331-0452,https://www.exxon.com/en/find-station/exxon-longview-tx-barracudagasandgrill-200320550,Mo-Th 05:00-22:00; Fr-Sa 05:00-00:00; Su 05:00-22:00,Exxon,Q109675651
-https://local.fedex.com/#25231007,fedex,,,Longview,TX,,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/longview/gggal,,FedEx,Q459477
-https://office.jacksonhewitt.com/#27575168,jackson_hewitt,Jackson Hewitt,,Longview,TX,,US,+1 903-234-1407,https://office.jacksonhewitt.com/tax-preparation-services-locations/en/tx/longview/4006-estes-parkway/53828,Mo 17:00-19:00; Tu 11:00-19:00; Th 11:00-19:00; Fr 17:00-19:00; Sa 10:00-14:00,Jackson Hewitt,Q6117132
-7391,murphy_usa_us,,,Longview,TX,,US,+1 903-234-1691,,Mo-Sa 04:30-00:00; Su 05:00-00:00,Murphy USA,Q19604459
-https://restaurants.subway.com/#14910544,subway,Subway Wal-Mart #3828,,Longview Gregg,TX,,US,+1 903-234-9924,https://restaurants.subway.com/united-states/tx/longview/4006-estes-parkway,Mo-Su 08:30-21:30,Subway,Q244457
-7560300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,5001 ESTES PKWY,LONGVIEW,TX,,US,,,,United States Postal Service,Q668687
-0000031709,valero,Longview Food Mart,,Longview,TX,,US,,https://locations.valero.com/en-us/LocationDetails/Index/100-S-ACCESS-HIGHWAY/0000031709,,Valero,Q1283291
-,visa,,,LONGVIEW,TX,,US,,,,,
-,visa,,,LONGVIEW,TX,,US,,,,,
-,visa,,,LONGVIEW,TX,,US,,,,,
-,visa,,,LONGVIEW,TX,,US,,,,,
-,visa,,,LONGVIEW,TX,,US,,,,,
-,visa,,,LONGVIEW,TX,,US,,,,,
-0adeff579c9e8d5dd1df0b78917d3a1b,western_union,WALMART #003828,,Longview,TX,,US,+1 903-236-0947,https://location.westernunion.com/us/tx/longview/0adeff579c9e8d5dd1df0b78917d3a1b,Mo-Sa 08:00-20:00; Su 10:00-18:00,Western Union,Q861042
+16803,ace_hardware,Lakeport Ace Hardware,,Longview,TX,75603,US,+1 903-218-0670,,Mo-Fr 07:30-19:00; Sa 08:00-18:00; Su 13:00-17:00,Ace Hardware,Q4672981
+6259,autozone_us,AutoZone Auto Parts Longview,,Longview,TX,75603,US,+1 903-475-1748,https://www.autozone.com/locations/tx/longview/3663-estes-pkwy.html,Mo-Fr 07:30-21:00; Sa 08:00-21:00; Su 08:00-20:00,AutoZone,Q4826087
+https://www.avis.com/en/locations/us/tx/longview/ggg,avis,Avis U S A Longview Airport,,Longview,TX,75603,US,+1 903-643-2292,https://www.avis.com/en/locations/us/tx/longview/ggg,Mo-Su 09:00-17:00,Avis,Q791136
+5357,bluerhino,Lowe's #463,,Tyler,TX,75603,US,+1 903-581-8500,,,Blue Rhino,Q65681213
+96931,bluerhino,Walmart #3828,,Longview,TX,75603,US,+1 903-236-0947,,,Blue Rhino,Q65681213
+240833,bluerhino,Spring Market (Brookshire) #727,,Longview,TX,75603,US,+1 903-643-2000,,,Blue Rhino,Q65681213
+164255,bluerhino,Family Dollar #04525,,LONGVIEW,TX,75603,US,+1 903-643-7488,,,Blue Rhino,Q65681213
+210769,bluerhino,Dollar General #22335,,Longview,TX,75603,US,+1 430-201-5875,,,Blue Rhino,Q65681213
+385315,chevron,Texaco Station #385315,5031 ESTES PKWY,LONGVIEW,TX,75603,US,+1 903-230-0819,,,Chevron,Q319642
+ea326468-8577-457d-b34a-6ff5d40479a5,dairy_queen_us,5002 Estes Pkwy,,Longview,TX,75603,US,+1 903-643-7311,https://www.dairyqueen.com/locations/tx/longview/5002-estes-pkwy/4136,,DQ Grill & Chill,Q1141226
+22335,dollar_general,Dollar General,,Longview,TX,75603,US,+1 430-201-5875,https://www.dollargeneral.com/store-directory/tx/longview/22335,Mo-Su 08:00-22:00,Dollar General,Q145168
+15475,dollar_general,Dollar General,,Longview,TX,75603,US,+1 430-201-5860,https://www.dollargeneral.com/store-directory/tx/longview/15475,Mo-Su 08:00-21:00,Dollar General,Q145168
+E1511T,enterprise,Longview Texas Truck Rental on West 281 Loop,,Longview,TX,75603,US,+1 430-625-4601,,,Enterprise Rent-A-Car,Q17085454
+200320550,exxonmobil,BARRACUDA GAS AND GRILL,,LONGVIEW,TX,75603,US,+1 903-331-0452,https://www.exxon.com/en/find-station/exxon-longview-tx-barracudagasandgrill-200320550,Mo-Th 05:00-22:00; Fr-Sa 05:00-00:00; Su 05:00-22:00,Exxon,Q109675651
+200311992,exxonmobil,ZIPPY J #6,,LONGVIEW,TX,75603,US,+1 903-757-0551,https://www.exxon.com/en/find-station/exxon-longview-tx-zippyj6-200311992,24/7,Exxon,Q109675651
+24525,family_dollar_us,FAMILY DOLLAR #4525,,Longview,TX,75603,US,+1 430-240-6007,https://www.familydollar.com/locations/tx/longview/24525/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+https://local.fedex.com/#25231007,fedex,,,Longview,TX,75603,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/longview/gggal,,FedEx,Q459477
+https://office.jacksonhewitt.com/#27575168,jackson_hewitt,Jackson Hewitt,,Longview,TX,75603,US,+1 903-234-1407,https://office.jacksonhewitt.com/tax-preparation-services-locations/en/tx/longview/4006-estes-parkway/53828,Mo 17:00-19:00; Tu 11:00-19:00; Th 11:00-19:00; Fr 17:00-19:00; Sa 10:00-14:00,Jackson Hewitt,Q6117132
+71465409,moneygram,WAL-MART - #3828,,LONGVIEW,TX,75603,US,+1 903-236-0947,,Mo-Su 07:00-21:00,MoneyGram,Q1944412
+44772967,moneygram,WAL-MART - #3828,,LONGVIEW,TX,75603,US,+1 903-236-0947,,Mo-Su 07:00-21:00,MoneyGram,Q1944412
+7391,murphy_usa_us,,,Longview,TX,75603,US,+1 903-234-1691,,Mo-Sa 04:30-00:00; Su 05:00-00:00,Murphy USA,Q19604459
+10003101,shell,15785 STATE HIGHWAY 322 N,,LONGVIEW,TX,75603,US,+1 903-643-2038,https://find.shell.com/us/fuel/10003101-15785-state-highway-322-n,24/7,Shell,Q110716465
+791421,sherwin_williams,LONGVIEW/TYLER TX - PCG FACILITY,11112 Fm 349,Longview,TX,75603,US,+1 903-643-7289,https://www.sherwin-williams.com/store-locator/product-finishes-facility/longview/tx/791421?storeNumber=24948&from=,,Sherwin-Williams Product Finishes Facility,Q48881
+https://restaurants.subway.com/#14910544,subway,Subway Wal-Mart #3828,,Longview Gregg,TX,75603,US,+1 903-234-9924,https://restaurants.subway.com/united-states/tx/longview/4006-estes-parkway,Mo-Su 08:30-21:30,Subway,Q244457
+7560300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,5001 ESTES PKWY,LONGVIEW,TX,75603,US,,,,United States Postal Service,Q668687
+0000031709,valero,Longview Food Mart,,Longview,TX,75603,US,,https://locations.valero.com/en-us/LocationDetails/Index/100-S-ACCESS-HIGHWAY/0000031709,,Valero,Q1283291
+,visa,,,LONGVIEW,TX,75603,US,,,,,
+,visa,,,LONGVIEW,TX,75603,US,,,,,
+,visa,,,LONGVIEW,TX,75603,US,,,,,
+,visa,,,LONGVIEW,TX,75603,US,,,,,
+,visa,,,LONGVIEW,TX,75603,US,,,,,
+,visa,,,LONGVIEW,TX,75603,US,,,,,
+,visa,,,LONGVIEW,TX,75603,US,,,,,
+581491f479b96e132562046b81b8a70a,western_union,FIRST CONV BANK #693,,Longview,TX,75603,US,+1 800-677-9801,https://location.westernunion.com/us/tx/longview/581491f479b96e132562046b81b8a70a,Mo-We 09:00-18:00; Th-Fr 09:00-19:00; Sa 10:00-18:00; Su 12:00-16:00,Western Union,Q861042
+0adeff579c9e8d5dd1df0b78917d3a1b,western_union,WALMART #003828,,Longview,TX,75603,US,+1 903-236-0947,https://location.westernunion.com/us/tx/longview/0adeff579c9e8d5dd1df0b78917d3a1b,Mo-Sa 08:00-20:00; Su 10:00-18:00,Western Union,Q861042
+ec2917757fbe413b32b998d49e954cfe,western_union,DOLLAR GENERAL #15475,,Longview,TX,75603,US,+1 430-201-5860,https://location.westernunion.com/us/tx/longview/ec2917757fbe413b32b998d49e954cfe,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

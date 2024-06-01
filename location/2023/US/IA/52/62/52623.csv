@@ -1,6 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1360285,usps,DANVILLE,,DANVILLE,IA,,US,+1 319-392-4291,,Mo-Fr 10:30-14:30; Sa 09:45-11:45,United States Postal Service,Q668687
-5262300000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,104 N ELM ST,DANVILLE,IA,,US,,,,United States Postal Service,Q668687
-5262300001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,104 N ELM ST,DANVILLE,IA,,US,,,,United States Postal Service,Q668687
-5262300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,104 N ELM ST,DANVILLE,IA,,US,,,,United States Postal Service,Q668687
-,visa,,,DANVILLE,IA,,US,,,,,
+0000859235,phillips_66_conoco_76,OLD HWY 34 GAS N GRILLE,,DANVILLE,IA,52623,US,+1 319-392-4671,,,Phillips 66,Q1656230
+1360285,usps,DANVILLE,,DANVILLE,IA,52623,US,+1 319-392-4291,,Mo-Fr 10:30-14:30; Sa 09:45-11:45,United States Postal Service,Q668687
+5262300000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,104 N ELM ST,DANVILLE,IA,52623,US,,,,United States Postal Service,Q668687
+5262300001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,104 N ELM ST,DANVILLE,IA,52623,US,,,,United States Postal Service,Q668687
+5262300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,104 N ELM ST,DANVILLE,IA,52623,US,,,,United States Postal Service,Q668687
+,visa,,,DANVILLE,IA,52623,US,,,,,
+,visa,,,DANVILLE,IA,52623,US,,,,,

@@ -1,86 +1,84 @@
 City,Place Name,Zipcode,Name
-Добрич,billa,,unknown,DOBRICH 1
-Добрич,bulgarian_posts_bg,,unknown,Добрич 7
-Стожер,bulgarian_posts_bg,,unknown,Стожер
-Дончево,bulgarian_posts_bg,,unknown,Дончево
-Ведрина,bulgarian_posts_bg,,unknown,Ведрина
-Одринци,bulgarian_posts_bg,,unknown,Одринци
-Стефаново,bulgarian_posts_bg,,unknown,Стефаново
-Батово,bulgarian_posts_bg,,unknown,Батово
-Плачи дол,bulgarian_posts_bg,,unknown,Плачи дол
-Божурово,bulgarian_posts_bg,,unknown,Божурово
-Паскалево,bulgarian_posts_bg,,unknown,Паскалево
-Стефан Караджа,bulgarian_posts_bg,,unknown,Стефан Караджа
-Победа,bulgarian_posts_bg,,unknown,Победа
-Методиево,bulgarian_posts_bg,,unknown,Методиево
-Владимирово,bulgarian_posts_bg,,unknown,Владимирово
-Бенковски,bulgarian_posts_bg,,unknown,Бенковски
-Смолница,bulgarian_posts_bg,,unknown,Смолница
-Карапелит,bulgarian_posts_bg,,unknown,Карапелит
-Овчарово,bulgarian_posts_bg,,unknown,Овчарово
-Свобода,bulgarian_posts_bg,,unknown,Свобода
-Полковник Дяково,bulgarian_posts_bg,,unknown,Полковник Дяково
-Коритен,bulgarian_posts_bg,,unknown,Коритен
-Крушари,bulgarian_posts_bg,,unknown,Крушари
-Лозенец,bulgarian_posts_bg,,unknown,Лозенец
-Черна,bulgarian_posts_bg,,unknown,Черна
-Телериг,bulgarian_posts_bg,,unknown,Телериг
-Житница,bulgarian_posts_bg,,unknown,Житница
-Ловчанци,bulgarian_posts_bg,,unknown,Ловчанци
-Хитово,bulgarian_posts_bg,,unknown,Хитово
-Тервел,bulgarian_posts_bg,,unknown,Тервел
-Честименско,bulgarian_posts_bg,,unknown,Честименско
-Божан,bulgarian_posts_bg,,unknown,Божан
-Кочмар,bulgarian_posts_bg,,unknown,Кочмар
-Безмер,bulgarian_posts_bg,,unknown,Безмер
-Коларци,bulgarian_posts_bg,,unknown,Коларци
-Каблешково,bulgarian_posts_bg,,unknown,Каблешково
-Орляк,bulgarian_posts_bg,,unknown,Орляк
-Зърнево,bulgarian_posts_bg,,unknown,Зърнево
-Жегларци,bulgarian_posts_bg,,unknown,Жегларци
-Нова Камена,bulgarian_posts_bg,,unknown,Нова Камена
-Кладенци,bulgarian_posts_bg,,unknown,Кладенци
-Генерал Тошево,bulgarian_posts_bg,,unknown,Генерал Тошево
-Петлешково,bulgarian_posts_bg,,unknown,Петлешково
-Люляково,bulgarian_posts_bg,,unknown,Люляково
-Кардам,bulgarian_posts_bg,,unknown,Кардам
-Чернооково,bulgarian_posts_bg,,unknown,Чернооково
-Красен,bulgarian_posts_bg,,unknown,Красен
-Изворово,bulgarian_posts_bg,,unknown,Изворово
-Росица,bulgarian_posts_bg,,unknown,Росица
-Василево,bulgarian_posts_bg,,unknown,Василево
-Пчеларово,bulgarian_posts_bg,,unknown,Пчеларово
-Дъбовик,bulgarian_posts_bg,,unknown,Дъбовик
-Житен,bulgarian_posts_bg,,unknown,Житен
-Преселенци,bulgarian_posts_bg,,unknown,Преселенци
-Малина,bulgarian_posts_bg,,unknown,Малина
-Спасово,bulgarian_posts_bg,,unknown,Спасово
-Балчик,bulgarian_posts_bg,,unknown,Балчик 1
-Стражица ,bulgarian_posts_bg,,unknown,Стражица
-Албена,bulgarian_posts_bg,,unknown,Албена
-Оброчище,bulgarian_posts_bg,,unknown,Оброчище
-Сенокос,bulgarian_posts_bg,,unknown,Сенокос
-Соколово,bulgarian_posts_bg,,unknown,Соколово
-Дропла,bulgarian_posts_bg,,unknown,Дропла
-Змеево,bulgarian_posts_bg,,unknown,Змеево
-Гурково,bulgarian_posts_bg,,unknown,Гурково
-Кранево,bulgarian_posts_bg,,unknown,Кранево
-Каварна,bulgarian_posts_bg,,unknown,Каварна
-Българево,bulgarian_posts_bg,,unknown,Българево
-Вранино,bulgarian_posts_bg,,unknown,Вранино
-Дуранкулак,bulgarian_posts_bg,,unknown,Дуранкулак
-Ваклино,bulgarian_posts_bg,,unknown,Ваклино
-Крапец,bulgarian_posts_bg,,unknown,Крапец
-Шабла,bulgarian_posts_bg,,unknown,Шабла
-Белгун,bulgarian_posts_bg,,unknown,Белгун
-Добрич,deichmann,,unknown,DEICHMANN филиал Добрич Бул. 25-Ти Септември 70
-гр. Балчик,i_and_g_brokers,ул. Асен Петков № 9,unknown,Балчик
-гр. Добрич,i_and_g_brokers,ул. Георги Кирков № 18,unknown,Добрич
-гр. Добрич,i_and_g_brokers,ул. Гоце Делчев № 10,unknown,Добрич
-гр. Генерал Тошево,i_and_g_brokers,ул. Васил Априлов № 36,unknown,Генерал Тошево
-гр. Каварна,i_and_g_brokers,ул. България № 26,unknown,Каварна
-гр. Тервел,i_and_g_brokers,ул. Хан Аспарух № 29,unknown,Тервел
-гр. Добрич,i_and_g_brokers,"бул. 25- септември автокъща Виктория
-",unknown,Добрич 
-гр. Тервел,i_and_g_brokers,"ул. Христо Ботев №1 
-",unknown,Tервел
+Добрич,billa,"=""9300""",DOBRICH 1
+Добрич,bulgarian_posts_bg,"=""9307""",Добрич 7
+Стожер,bulgarian_posts_bg,"=""9350""",Стожер
+Дончево,bulgarian_posts_bg,"=""9354""",Дончево
+Ведрина,bulgarian_posts_bg,"=""9355""",Ведрина
+Одринци,bulgarian_posts_bg,"=""9357""",Одринци
+Стефаново,bulgarian_posts_bg,"=""9360""",Стефаново
+Батово,bulgarian_posts_bg,"=""9364""",Батово
+Плачи дол,bulgarian_posts_bg,"=""9365""",Плачи дол
+Божурово,bulgarian_posts_bg,"=""9368""",Божурово
+Паскалево,bulgarian_posts_bg,"=""9370""",Паскалево
+Стефан Караджа,bulgarian_posts_bg,"=""9371""",Стефан Караджа
+Победа,bulgarian_posts_bg,"=""9372""",Победа
+Методиево,bulgarian_posts_bg,"=""9375""",Методиево
+Владимирово,bulgarian_posts_bg,"=""9379""",Владимирово
+Бенковски,bulgarian_posts_bg,"=""9380""",Бенковски
+Смолница,bulgarian_posts_bg,"=""9383""",Смолница
+Карапелит,bulgarian_posts_bg,"=""9390""",Карапелит
+Овчарово,bulgarian_posts_bg,"=""9395""",Овчарово
+Свобода,bulgarian_posts_bg,"=""9398""",Свобода
+Полковник Дяково,bulgarian_posts_bg,"=""9401""",Полковник Дяково
+Коритен,bulgarian_posts_bg,"=""9403""",Коритен
+Крушари,bulgarian_posts_bg,"=""9410""",Крушари
+Лозенец,bulgarian_posts_bg,"=""9414""",Лозенец
+Черна,bulgarian_posts_bg,"=""9417""",Черна
+Телериг,bulgarian_posts_bg,"=""9420""",Телериг
+Житница,bulgarian_posts_bg,"=""9424""",Житница
+Ловчанци,bulgarian_posts_bg,"=""9430""",Ловчанци
+Хитово,bulgarian_posts_bg,"=""9433""",Хитово
+Тервел,bulgarian_posts_bg,"=""9450""",Тервел
+Честименско,bulgarian_posts_bg,"=""9469""",Честименско
+Божан,bulgarian_posts_bg,"=""9475""",Божан
+Кочмар,bulgarian_posts_bg,"=""9477""",Кочмар
+Безмер,bulgarian_posts_bg,"=""9480""",Безмер
+Коларци,bulgarian_posts_bg,"=""9481""",Коларци
+Каблешково,bulgarian_posts_bg,"=""9488""",Каблешково
+Орляк,bulgarian_posts_bg,"=""9490""",Орляк
+Зърнево,bulgarian_posts_bg,"=""9491""",Зърнево
+Жегларци,bulgarian_posts_bg,"=""9492""",Жегларци
+Нова Камена,bulgarian_posts_bg,"=""9493""",Нова Камена
+Кладенци,bulgarian_posts_bg,"=""9497""",Кладенци
+Генерал Тошево,bulgarian_posts_bg,"=""9500""",Генерал Тошево
+Петлешково,bulgarian_posts_bg,"=""9521""",Петлешково
+Люляково,bulgarian_posts_bg,"=""9525""",Люляково
+Кардам,bulgarian_posts_bg,"=""9530""",Кардам
+Чернооково,bulgarian_posts_bg,"=""9532""",Чернооково
+Красен,bulgarian_posts_bg,"=""9534""",Красен
+Изворово,bulgarian_posts_bg,"=""9538""",Изворово
+Росица,bulgarian_posts_bg,"=""9540""",Росица
+Василево,bulgarian_posts_bg,"=""9543""",Василево
+Пчеларово,bulgarian_posts_bg,"=""9550""",Пчеларово
+Дъбовик,bulgarian_posts_bg,"=""9551""",Дъбовик
+Житен,bulgarian_posts_bg,"=""9555""",Житен
+Преселенци,bulgarian_posts_bg,"=""9558""",Преселенци
+Малина,bulgarian_posts_bg,"=""9559""",Малина
+Спасово,bulgarian_posts_bg,"=""9561""",Спасово
+Балчик,bulgarian_posts_bg,"=""9601""",Балчик 1
+Стражица ,bulgarian_posts_bg,"=""9615""",Стражица
+Албена,bulgarian_posts_bg,"=""9620""",Албена
+Оброчище,bulgarian_posts_bg,"=""9630""",Оброчище
+Сенокос,bulgarian_posts_bg,"=""9634""",Сенокос
+Соколово,bulgarian_posts_bg,"=""9640""",Соколово
+Дропла,bulgarian_posts_bg,"=""9641""",Дропла
+Змеево,bulgarian_posts_bg,"=""9643""",Змеево
+Гурково,bulgarian_posts_bg,"=""9644""",Гурково
+Кранево,bulgarian_posts_bg,"=""9649""",Кранево
+Каварна,bulgarian_posts_bg,"=""9650""",Каварна
+Българево,bulgarian_posts_bg,"=""9660""",Българево
+Вранино,bulgarian_posts_bg,"=""9663""",Вранино
+Дуранкулак,bulgarian_posts_bg,"=""9670""",Дуранкулак
+Ваклино,bulgarian_posts_bg,"=""9672""",Ваклино
+Крапец,bulgarian_posts_bg,"=""9674""",Крапец
+Шабла,bulgarian_posts_bg,"=""9680""",Шабла
+Белгун,bulgarian_posts_bg,"=""9690""",Белгун
+Добрич,deichmann,"=""9301""",DEICHMANN филиал Добрич Бул. 25-Ти Септември 70
+гр. Балчик,i_and_g_brokers,unknown,Балчик
+гр. Добрич,i_and_g_brokers,unknown,Добрич
+гр. Добрич,i_and_g_brokers,unknown,Добрич
+гр. Генерал Тошево,i_and_g_brokers,unknown,Генерал Тошево
+гр. Каварна,i_and_g_brokers,unknown,Каварна
+гр. Тервел,i_and_g_brokers,unknown,Тервел
+гр. Добрич,i_and_g_brokers,unknown,Добрич 
+гр. Тервел,i_and_g_brokers,unknown,Tервел

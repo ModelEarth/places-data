@@ -1,30 +1,30 @@
 City,Place Name,Zipcode,Name
-Nice,apple,,unknown,Apple CAP 3000
-Lescar,avis,,unknown,Avis France Lescar Airport
-CANNES,g_star_raw,,unknown,G-Star RAW Store Cannes
-Cagnes-sur-Mer,hugo_boss,,unknown,BOSS Menswear Shop
-Nice Cedex,hugo_boss,,unknown,BOSS Menswear Shop
-Saint-Laurent-du-Var,hugo_boss,,unknown,BOSS Store
-Saint Laurent du Var,hugo_boss,,unknown,HUGO Shop
-Cannes,hugo_boss,,unknown,BOSS Store
-MOUGINS,shell,,unknown,SHELL MOUGINS AUT A 8
-CANNES,visa,,unknown,unknown
-GRASSE,visa,,unknown,unknown
-VALLAURIS,visa,,unknown,unknown
-ANTIBES JUAN LES PINS,visa,,unknown,unknown
-NICE CEDEX 4,visa,,unknown,unknown
-MANDELIEU LA NAPOULE,visa,,unknown,unknown
-LE CANNET,visa,,unknown,unknown
-ANTIBES,visa,,unknown,unknown
-MOUGINS,visa,,unknown,unknown
-MOUANS SARTOUX,visa,,unknown,unknown
-VILLENEUVE LOUBET,visa,,unknown,unknown
-CAGNES SUR MER,visa,,unknown,unknown
-NICE CEDEX 3,visa,,unknown,unknown
-ST LAURENT DU VAR,visa,,unknown,unknown
-NICE,visa,,unknown,unknown
-TOURRETTES SUR LOUP,visa,,unknown,unknown
-VENCE,visa,,unknown,unknown
-LA TRINITE,visa,,unknown,unknown
-CARROS,visa,,unknown,unknown
-MENTON,visa,,unknown,unknown
+Nice,apple,"=""06700""",Apple CAP 3000
+Lescar,avis,"=""64230""",Avis France Lescar Airport
+CANNES,g_star_raw,"=""06400""",G-Star RAW Store Cannes
+Cagnes-sur-Mer,hugo_boss,"=""06800""",BOSS Menswear Shop
+Nice Cedex,hugo_boss,"=""06007""",BOSS Menswear Shop
+Saint-Laurent-du-Var,hugo_boss,"=""06700""",BOSS Store
+Saint Laurent du Var,hugo_boss,"=""06703""",HUGO Shop
+Cannes,hugo_boss,"=""06400""",BOSS Store
+MOUGINS,shell,"=""06250""",SHELL MOUGINS AUT A 8
+CANNES,visa,"=""6400""",unknown
+GRASSE,visa,"=""6130""",unknown
+VALLAURIS,visa,"=""6220""",unknown
+ANTIBES JUAN LES PINS,visa,"=""6600""",unknown
+NICE CEDEX 4,visa,"=""6359""",unknown
+MANDELIEU LA NAPOULE,visa,"=""6210""",unknown
+LE CANNET,visa,"=""6110""",unknown
+ANTIBES,visa,"=""6600""",unknown
+MOUGINS,visa,"=""6250""",unknown
+MOUANS SARTOUX,visa,"=""6370""",unknown
+VILLENEUVE LOUBET,visa,"=""6270""",unknown
+CAGNES SUR MER,visa,"=""6800""",unknown
+NICE CEDEX 3,visa,"=""6201""",unknown
+ST LAURENT DU VAR,visa,"=""6700""",unknown
+NICE,visa,"=""6000""",unknown
+TOURRETTES SUR LOUP,visa,"=""6140""",unknown
+VENCE,visa,"=""6140""",unknown
+LA TRINITE,visa,"=""6340""",unknown
+CARROS,visa,"=""6510""",unknown
+MENTON,visa,"=""6500""",unknown

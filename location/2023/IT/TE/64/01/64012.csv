@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-139565,conad_it,Conad City,"PIAZZA SAN SALVATORE SNC, 64012 CAMPLI",,TE,,IT,+39 0861 569100,https://www.conad.it/ricerca-negozi/conad-city-piazza-san-salvatore-snc-64012-campli--001809,"Mo-Sa 08:00-13:00,16:00-19:30; Su 08:00-13:00",Conad City,Q57543102
-71948078,moneygram,POSTE ITALIANE,,CAMPLI,TE,,IT,86156164,,Mo 08:20-13:45; Tu 00:00-24:00; We 08:20-13:45; Th 00:00-24:00; Fr 08:20-13:45; Sa-Su 00:00-24:00,MoneyGram,Q1944412
-,visa,,,SANT'ONOFRIO,TE,,IT,,,,,
-,visa,,,SANT'EGIDIO ALLA VIBRATA,TE,,IT,,,,,
-,visa,,,CAMPLI,TE,,IT,,,,,
-ba723bc8d60db055deb9105c7bd35eb7,western_union,CIPRIETTI GEREMIA,,Campli,TERAMO,,IT,+39 0861 569930,https://location.westernunion.com/it/teramo/campli/ba723bc8d60db055deb9105c7bd35eb7,Mo-Sa 07:30-20:00; Su 07:30-13:00,Western Union,Q861042
+139565,conad_it,Conad City,"PIAZZA SAN SALVATORE SNC, 64012 CAMPLI",,TE,64012,IT,+39 0861 569100,https://www.conad.it/ricerca-negozi/conad-city-piazza-san-salvatore-snc-64012-campli--001809,"Mo-Sa 08:00-13:00,16:00-19:30; Su 08:00-13:00",Conad City,Q57543102
+71948078,moneygram,POSTE ITALIANE,,CAMPLI,TE,64012,IT,86156164,,Mo 08:20-13:45; Tu 00:00-24:00; We 08:20-13:45; Th 00:00-24:00; Fr 08:20-13:45; Sa-Su 00:00-24:00,MoneyGram,Q1944412
+,visa,,,SANT'ONOFRIO,TE,64012,IT,,,,,
+,visa,,,SANT'EGIDIO ALLA VIBRATA,TE,64012,IT,,,,,
+,visa,,,CAMPLI,TE,64012,IT,,,,,
+ba723bc8d60db055deb9105c7bd35eb7,western_union,CIPRIETTI GEREMIA,,Campli,TERAMO,64012,IT,+39 0861 569930,https://location.westernunion.com/it/teramo/campli/ba723bc8d60db055deb9105c7bd35eb7,Mo-Sa 07:30-20:00; Su 07:30-13:00,Western Union,Q861042

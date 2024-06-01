@@ -1,11 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-30407,bluerhino,Olean #358 - Harrington's Shursave,,Belfast,NY,,US,+1 585-365-2653,,,Blue Rhino,Q65681213
-58759,citi,ATM Harringtons Shopwise,,Belfast,NY,,US,,,,Citibank,Q857063
-0142519800,sunoco_us,Sunoco,,BELFAST,NY,,US,+1 585-365-2653,,,Sunoco,Q1423218
-1354467,usps,BELFAST,,BELFAST,NY,,US,+1 585-365-2678,,"Mo-Fr 09:00-13:00,14:15-17:00; Sa 10:00-12:00",United States Postal Service,Q668687
-1471100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,53 S MAIN ST,BELFAST,NY,,US,,,,United States Postal Service,Q668687
-1471100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,53 S MAIN ST,BELFAST,NY,,US,,,,United States Postal Service,Q668687
-,visa,,,BELFAST,NY,,US,,,,,
-,visa,,,BELFAST,NY,,US,,,,,
-,visa,,,BELFAST,NY,,US,,,,,
-,visa,,,BELFAST,NY,,US,,,,,
+30407,bluerhino,Olean #358 - Harrington's Shursave,,Belfast,NY,14711,US,+1 585-365-2653,,,Blue Rhino,Q65681213
+58759,citi,ATM Harringtons Shopwise,,Belfast,NY,14711,US,,,,Citibank,Q857063
+11056,dollar_general,Dollar General,,Belfast,NY,14711,US,+1 585-365-4710,https://www.dollargeneral.com/store-directory/ny/belfast/11056,Mo-Su 08:00-22:00,Dollar General,Q145168
+0142519800,sunoco_us,Sunoco,,BELFAST,NY,14711,US,+1 585-365-2653,,,Sunoco,Q1423218
+1354467,usps,BELFAST,,BELFAST,NY,14711,US,+1 585-365-2678,,"Mo-Fr 09:00-13:00,14:15-17:00; Sa 10:00-12:00",United States Postal Service,Q668687
+1471100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,53 S MAIN ST,BELFAST,NY,14711,US,,,,United States Postal Service,Q668687
+1471100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,53 S MAIN ST,BELFAST,NY,14711,US,,,,United States Postal Service,Q668687
+,visa,,,BELFAST,NY,14711,US,,,,,
+,visa,,,BELFAST,NY,14711,US,,,,,
+,visa,,,BELFAST,NY,14711,US,,,,,
+,visa,,,BELFAST,NY,14711,US,,,,,
+f4765add42325458d0292619bc4fc16d,western_union,DOLLAR GENERAL #11056,,Belfast,NY,14711,US,+1 585-365-4710,https://location.westernunion.com/us/ny/belfast/f4765add42325458d0292619bc4fc16d,Mo-Fr 08:00-22:00; Sa-Su 07:00-23:00,Western Union,Q861042

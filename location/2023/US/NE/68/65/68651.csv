@@ -1,14 +1,17 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-207393,bluerhino,CASEY'S GENERAL STORE #2740,,Osceola,NE,,US,+1 402-747-8913,,,Blue Rhino,Q65681213
-158260,bluerhino,Osceola Foodmart #9026,,Osceola,NE,,US,+1 402-747-2711,,,Blue Rhino,Q65681213
-161097,bluerhino,Frontier Cooperative #126,,Osceola,NE,,US,+1 402-747-2941,,,Blue Rhino,Q65681213
-15302,dollar_general,Dollar General,,Osceola,NE,,US,+1 402-603-0239,https://www.dollargeneral.com/store-directory/ne/osceola/15302,Mo-Su 08:00-21:00,Dollar General,Q145168
-Osceola Food Mart IGA Express #9026,iga,Osceola Food Mart IGA Express #9026,"441 North State Street, Osceola, NE, 68651",Osceola,NE,,US,+1 402-747-2711,http://www.osceolafoodmart.com,,IGA,Q3146662
-1376365,usps,OSCEOLA,,OSCEOLA,NE,,US,+1 402-747-4751,,"Mo-Fr 09:00-12:30,13:30-16:00; Sa 09:00-10:30",United States Postal Service,Q668687
-6865100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,241 N MAIN ST,OSCEOLA,NE,,US,,,,United States Postal Service,Q668687
-6865100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,241 N MAIN ST,OSCEOLA,NE,,US,,,,United States Postal Service,Q668687
-6865100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,241 N MAIN ST,OSCEOLA,NE,,US,,,,United States Postal Service,Q668687
-,visa,,,OSCEOLA,NE,,US,,,,,
-,visa,,,OSCEOLA,NE,,US,,,,,
-,visa,,,OSCEOLA,NE,,US,,,,,
-,visa,,,OSCEOLA,NE,,US,,,,,
+207393,bluerhino,CASEY'S GENERAL STORE #2740,,Osceola,NE,68651,US,+1 402-747-8913,,,Blue Rhino,Q65681213
+158260,bluerhino,Osceola Foodmart #9026,,Osceola,NE,68651,US,+1 402-747-2711,,,Blue Rhino,Q65681213
+161097,bluerhino,Frontier Cooperative #126,,Osceola,NE,68651,US,+1 402-747-2941,,,Blue Rhino,Q65681213
+05891,chevrolet,"TONNIGES CHEVROLET, INC.",,OSCEOLA,NE,68651,US,+1 888-707-8593,https://www.tonniges.com,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Chevrolet,Q29570
+15302,dollar_general,Dollar General,,Osceola,NE,68651,US,+1 402-603-0239,https://www.dollargeneral.com/store-directory/ne/osceola/15302,Mo-Su 08:00-21:00,Dollar General,Q145168
+Osceola Food Mart IGA Express #9026,iga,Osceola Food Mart IGA Express #9026,"441 North State Street, Osceola, NE, 68651",Osceola,NE,68651,US,+1 402-747-2711,http://www.osceolafoodmart.com,,IGA,Q3146662
+1376365,usps,OSCEOLA,,OSCEOLA,NE,68651,US,+1 402-747-4751,,"Mo-Fr 09:00-12:30,13:30-16:00; Sa 09:00-10:30",United States Postal Service,Q668687
+6865100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,241 N MAIN ST,OSCEOLA,NE,68651,US,,,,United States Postal Service,Q668687
+6865100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,241 N MAIN ST,OSCEOLA,NE,68651,US,,,,United States Postal Service,Q668687
+6865100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,241 N MAIN ST,OSCEOLA,NE,68651,US,,,,United States Postal Service,Q668687
+,visa,,,OSCEOLA,NE,68651,US,,,,,
+,visa,,,OSCEOLA,NE,68651,US,,,,,
+,visa,,,OSCEOLA,NE,68651,US,,,,,
+,visa,,,OSCEOLA,NE,68651,US,,,,,
+,visa,,,OSCEOLA,NE,68651,US,,,,,
+91649c36c10d4abd0e28ad17d4847bf2,western_union,DOLLAR GENERAL #15302,,Osceola,NE,68651,US,+1 402-603-0239,https://location.westernunion.com/us/ne/osceola/91649c36c10d4abd0e28ad17d4847bf2,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

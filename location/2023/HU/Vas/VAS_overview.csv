@@ -1,39 +1,39 @@
 City,Place Name,Zipcode,Name
-Szombathely,audi,Pálya utca 3. 9700 Szombathely,unknown,Savaria Autóház
-Szombathely,kfc_amrest,,unknown,KFC Szombathely Zanati út DT
-Szombathely,penny,,unknown,PENNY
-Sárvár,penny,,unknown,PENNY
-Szombathely II.,penny,,unknown,PENNY
-Szombathely III.,penny,,unknown,PENNY
-Celldömölk,penny,,unknown,PENNY
-Körmend,penny,,unknown,PENNY
-Kőszeg,penny,,unknown,PENNY
-Szentgotthárd,penny,,unknown,PENNY
-unknown,pepco,,unknown,Pepco
-SZOMBATHELY,shell,,unknown,SZOMBATHELY IV.
-SZENTGOTHARD,shell,,unknown,RABAFUZES
-KÖRMEND,shell,,unknown,KÖRMEND
-SÁRVÁR,shell,,unknown,SÁRVÁR.
-SZENTGOTTHARD,visa,,unknown,unknown
-SZENTGOTTHÁRD,visa,,unknown,unknown
-KORMEND,visa,,unknown,unknown
-KÖRMEND,visa,,unknown,unknown
-SZOMBATHELY,visa,,unknown,unknown
-SÁRVÁR,visa,,unknown,unknown
-SARVAR,visa,,unknown,unknown
-KŐSZEG,visa,,unknown,unknown
-KOSZEG,visa,,unknown,unknown
-CELLDÖMÖLK,visa,,unknown,unknown
-BÜK,visa,,unknown,unknown
-RÉPCELAK,visa,,unknown,unknown
-Repcelak,western_union,,unknown,MAGYAR POSTA ZRT
-Buek,western_union,,unknown,MAGYAR POSTA ZRT
-Celldomolk,western_union,,unknown,MAGYAR POSTA ZRT
-Koszeg,western_union,,unknown,MAGYAR POSTA ZRT
-Rabapaty,western_union,,unknown,MAGYAR POSTA ZRT
-Sarvar,western_union,,unknown,EXCLUSIVE CHANGE ZRT E620
-Szombathely,western_union,,unknown,EXCLUSIVE CHANGE ZRT E610
-Vasvar,western_union,,unknown,MAGYAR POSTA ZRT
-Kormend,western_union,,unknown,MAGYAR POSTA ZRT
-Szentgotthard,western_union,,unknown,MAGYAR POSTA ZRT
-Oriszentpeter,western_union,,unknown,MAGYAR POSTA ZRT
+Szombathely,audi,"=""9700""",Savaria Autóház
+Szombathely,kfc_amrest,"=""9700""",KFC Szombathely Zanati út DT
+Szombathely,penny,"=""9700""",PENNY
+Sárvár,penny,"=""9600""",PENNY
+Szombathely II.,penny,"=""9700""",PENNY
+Szombathely III.,penny,"=""9700""",PENNY
+Celldömölk,penny,"=""9500""",PENNY
+Körmend,penny,"=""9900""",PENNY
+Kőszeg,penny,"=""9730""",PENNY
+Szentgotthárd,penny,"=""9970""",PENNY
+unknown,pepco,unknown,Pepco
+SZOMBATHELY,shell,"=""9700""",SZOMBATHELY IV.
+SZENTGOTHARD,shell,"=""9970""",RABAFUZES
+KÖRMEND,shell,"=""9900""",KÖRMEND
+SÁRVÁR,shell,"=""9600""",SÁRVÁR.
+SZENTGOTTHARD,visa,"=""9970""",unknown
+SZENTGOTTHÁRD,visa,"=""9970""",unknown
+KORMEND,visa,"=""9900""",unknown
+KÖRMEND,visa,"=""9900""",unknown
+SZOMBATHELY,visa,"=""9700""",unknown
+SÁRVÁR,visa,"=""9600""",unknown
+SARVAR,visa,"=""9600""",unknown
+KŐSZEG,visa,"=""9730""",unknown
+KOSZEG,visa,"=""9730""",unknown
+CELLDÖMÖLK,visa,"=""9500""",unknown
+BÜK,visa,"=""9740""",unknown
+RÉPCELAK,visa,"=""9653""",unknown
+Repcelak,western_union,"=""9653""",MAGYAR POSTA ZRT
+Buek,western_union,"=""9737""",MAGYAR POSTA ZRT
+Celldomolk,western_union,"=""9501""",MAGYAR POSTA ZRT
+Koszeg,western_union,"=""9730""",MAGYAR POSTA ZRT
+Rabapaty,western_union,"=""9641""",MAGYAR POSTA ZRT
+Sarvar,western_union,"=""9600""",EXCLUSIVE CHANGE ZRT E620
+Szombathely,western_union,"=""9700""",EXCLUSIVE CHANGE ZRT E610
+Vasvar,western_union,"=""9801""",MAGYAR POSTA ZRT
+Kormend,western_union,"=""9901""",MAGYAR POSTA ZRT
+Szentgotthard,western_union,"=""9970""",MAGYAR POSTA ZRT
+Oriszentpeter,western_union,"=""9941""",MAGYAR POSTA ZRT

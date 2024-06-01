@@ -1,52 +1,52 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00430,audi,Automobiles Senn SA,"Pierre-à-Mazel 25, 2000 Neuchâtel",Neuchâtel,Neuchatel,,CH,+41 32 723 97 97,,,Audi,Q23317
-08929_3,bmw_group,Facchinetti Motorrad SA,,Neuchâtel,NE,,CH,+41 32 720 22 22,https://www.bmw-motorrad.ch/facchinetti-neuchatel/fr/home.html,,BMW Motorrad,Q249173
-30290_1,bmw_group,Facchinetti Automobiles SA,,Neuchâtel,NE,,CH,+41 32 720 22 22,https://www.facchinetti-neuchatel.mini.ch,,BMW,Q26678
-92630073,deichmann,DOSENBACH Filiale Neuchâtel Rue Saint-Maurice 10,,Neuchâtel,Neuchatel,,CH,+41 32 725 77 35,https://stores.dosenbach.ch/ch-de/ch/neuchatel/neuchatel/rue-saint-maurice-10,Mo-Fr 09:00-19:00; Sa 08:30-18:00,Dosenbach,Q2677329
-55185577,deichmann,DOSENBACH Filiale Neuchâtel Rue De La Pierre-À-Mazel 10,,Neuchâtel,Neuchatel,,CH,+41 32 724 09 34,https://stores.dosenbach.ch/ch-de/ch/neuchatel/neuchatel/rue-de-la-pierre-a-mazel-10,Mo-We 08:30-19:00; Th 08:30-20:00; Fr 08:30-19:00; Sa 08:30-18:00,Dosenbach,Q2677329
-CH0911,hm,Rue de la Treille 1,,Neuchâtel,Neuchâtel,,CH,+41 800 665 590,,Mo-We 09:00-19:00; Th 09:00-20:00; Fr 09:00-19:00; Sa 09:00-18:00,H&M,Q188326
-10023823,shell,SHELL QUAI-PERRIER.,,NEUCHÂTEL,Neuchatel,,CH,+41 32 730 37 47,https://find.shell.com/ch/fuel/10023823-shell-quai-perrier,24/7,Shell,Q110716465
-https://restaurants.subway.com/#15352064,subway,Subway Centre Commercial La Maladiere,,Neuchatel,NE,,CH,+41 32 721 05 93,https://restaurants.subway.com/fr/suisse/neuchatel/rue-pierre-a-mazel-10,Mo-We 08:30-18:30; Th 08:30-19:30; Fr 08:30-18:30; Sa 08:30-17:30,Subway,Q244457
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-4ae544478b62e14d7654e55a66aee9ba,western_union,TRANSN NEUCHATEL,,Neuchatel,NE,,CH,+41 32 924 25 26,https://location.westernunion.com/ch/ne/neuchatel/4ae544478b62e14d7654e55a66aee9ba,Mo-Fr 08:00-17:30,Western Union,Q861042
-9a9af2ed8e857af0556e76211cf48d25,western_union,SBB CFF FFS,,Neuchatel,NE,,CH,+41 800 007 107,https://location.westernunion.com/ch/ne/neuchatel/9a9af2ed8e857af0556e76211cf48d25,Mo-Fr 07:00-19:00; Sa-Su 08:00-18:00,Western Union,Q861042
+CHEA00430,audi,Automobiles Senn SA,"Pierre-à-Mazel 25, 2000 Neuchâtel",Neuchâtel,Neuchatel,2000,CH,+41 32 723 97 97,,,Audi,Q23317
+08929_3,bmw_group,Facchinetti Motorrad SA,,Neuchâtel,NE,2000,CH,+41 32 720 22 22,https://www.bmw-motorrad.ch/facchinetti-neuchatel/fr/home.html,,BMW Motorrad,Q249173
+30290_1,bmw_group,Facchinetti Automobiles SA,,Neuchâtel,NE,2000,CH,+41 32 720 22 22,https://www.facchinetti-neuchatel.mini.ch,,BMW,Q26678
+92630073,deichmann,DOSENBACH Filiale Neuchâtel Rue Saint-Maurice 10,,Neuchâtel,Neuchatel,2000,CH,+41 32 725 77 35,https://stores.dosenbach.ch/ch-de/ch/neuchatel/neuchatel/rue-saint-maurice-10,Mo-Fr 09:00-19:00; Sa 08:30-18:00,Dosenbach,Q2677329
+55185577,deichmann,DOSENBACH Filiale Neuchâtel Rue De La Pierre-À-Mazel 10,,Neuchâtel,Neuchatel,2000,CH,+41 32 724 09 34,https://stores.dosenbach.ch/ch-de/ch/neuchatel/neuchatel/rue-de-la-pierre-a-mazel-10,Mo-We 08:30-19:00; Th 08:30-20:00; Fr 08:30-19:00; Sa 08:30-18:00,Dosenbach,Q2677329
+CH0911,hm,Rue de la Treille 1,,Neuchâtel,Neuchâtel,2000,CH,+41 800 665 590,,Mo-We 09:00-19:00; Th 09:00-20:00; Fr 09:00-19:00; Sa 09:00-18:00,H&M,Q188326
+10023823,shell,SHELL QUAI-PERRIER.,,NEUCHÂTEL,Neuchatel,2000,CH,+41 32 730 37 47,https://find.shell.com/ch/fuel/10023823-shell-quai-perrier,24/7,Shell,Q110716465
+https://restaurants.subway.com/#15352064,subway,Subway Centre Commercial La Maladiere,,Neuchatel,NE,2000,CH,+41 32 721 05 93,https://restaurants.subway.com/fr/suisse/neuchatel/rue-pierre-a-mazel-10,Mo-We 08:30-18:30; Th 08:30-19:30; Fr 08:30-18:30; Sa 08:30-17:30,Subway,Q244457
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+,visa,,,NEUCHATEL,NE,2000,CH,,,,,
+4ae544478b62e14d7654e55a66aee9ba,western_union,TRANSN NEUCHATEL,,Neuchatel,NE,2000,CH,+41 32 924 25 26,https://location.westernunion.com/ch/ne/neuchatel/4ae544478b62e14d7654e55a66aee9ba,Mo-Fr 08:00-17:30,Western Union,Q861042
+9a9af2ed8e857af0556e76211cf48d25,western_union,SBB CFF FFS,,Neuchatel,NE,2000,CH,+41 800 007 107,https://location.westernunion.com/ch/ne/neuchatel/9a9af2ed8e857af0556e76211cf48d25,Mo-Fr 07:00-19:00; Sa-Su 08:00-18:00,Western Union,Q861042

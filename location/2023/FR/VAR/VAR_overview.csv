@@ -1,35 +1,35 @@
 City,Place Name,Zipcode,Name
-TOULON,visa,,unknown,unknown
-FREJUS,visa,,unknown,unknown
-ST RAPHAEL,visa,,unknown,unknown
-LA CRAU,visa,,unknown,unknown
-LE LUC,visa,,unknown,unknown
-COGOLIN,visa,,unknown,unknown
-LA SEYNE SUR MER,visa,,unknown,unknown
-SIX FOURS LES PLAGES,visa,,unknown,unknown
-SANARY SUR MER,visa,,unknown,unknown
-CARQUEIRANNE,visa,,unknown,unknown
-BANDOL,visa,,unknown,unknown
-OLLIOULES,visa,,unknown,unknown
-HYERES,visa,,unknown,unknown
-LA VALETTE DU VAR,visa,,unknown,unknown
-LA GARDE,visa,,unknown,unknown
-ST CYR SUR MER,visa,,unknown,unknown
-LA LONDE LES MAURES,visa,,unknown,unknown
-LE BEAUSSET,visa,,unknown,unknown
-LE LAVANDOU,visa,,unknown,unknown
-SOLLIES PONT,visa,,unknown,unknown
-CAVALAIRE SUR MER,visa,,unknown,unknown
-LA CROIX VALMER,visa,,unknown,unknown
-BRIGNOLES,visa,,unknown,unknown
-ST TROPEZ,visa,,unknown,unknown
-STE MAXIME,visa,,unknown,unknown
-ST MAXIMIN LA STE BAUME,visa,,unknown,unknown
-LE CANNET DES MAURES,visa,,unknown,unknown
-ROQUEBRUNE SUR ARGENS,visa,,unknown,unknown
-LORGUES,visa,,unknown,unknown
-LES ARCS,visa,,unknown,unknown
-BARJOLS,visa,,unknown,unknown
-DRAGUIGNAN,visa,,unknown,unknown
-FAYENCE,visa,,unknown,unknown
-MONTAUROUX,visa,,unknown,unknown
+TOULON,visa,"=""83200""",unknown
+FREJUS,visa,"=""83600""",unknown
+ST RAPHAEL,visa,"=""83700""",unknown
+LA CRAU,visa,"=""83260""",unknown
+LE LUC,visa,"=""83340""",unknown
+COGOLIN,visa,"=""83310""",unknown
+LA SEYNE SUR MER,visa,"=""83500""",unknown
+SIX FOURS LES PLAGES,visa,"=""83140""",unknown
+SANARY SUR MER,visa,"=""83110""",unknown
+CARQUEIRANNE,visa,"=""83320""",unknown
+BANDOL,visa,"=""83150""",unknown
+OLLIOULES,visa,"=""83190""",unknown
+HYERES,visa,"=""83400""",unknown
+LA VALETTE DU VAR,visa,"=""83160""",unknown
+LA GARDE,visa,"=""83130""",unknown
+ST CYR SUR MER,visa,"=""83270""",unknown
+LA LONDE LES MAURES,visa,"=""83250""",unknown
+LE BEAUSSET,visa,"=""83330""",unknown
+LE LAVANDOU,visa,"=""83980""",unknown
+SOLLIES PONT,visa,"=""83210""",unknown
+CAVALAIRE SUR MER,visa,"=""83240""",unknown
+LA CROIX VALMER,visa,"=""83420""",unknown
+BRIGNOLES,visa,"=""83170""",unknown
+ST TROPEZ,visa,"=""83990""",unknown
+STE MAXIME,visa,"=""83120""",unknown
+ST MAXIMIN LA STE BAUME,visa,"=""83470""",unknown
+LE CANNET DES MAURES,visa,"=""83340""",unknown
+ROQUEBRUNE SUR ARGENS,visa,"=""83520""",unknown
+LORGUES,visa,"=""83510""",unknown
+LES ARCS,visa,"=""83460""",unknown
+BARJOLS,visa,"=""83670""",unknown
+DRAGUIGNAN,visa,"=""83300""",unknown
+FAYENCE,visa,"=""83440""",unknown
+MONTAUROUX,visa,"=""83440""",unknown

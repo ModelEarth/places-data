@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-4573,coop_no,Extra Majorstuen,,Oslo,,,NO,+47 22 69 73 20,https://www.coop.no/butikker/extra/extra-majorstuen-4573,Mo-Sa 07:00-23:00,Extra,Q11964085
-hyrenorge:HYR:Station:ccc2419e-5465-42e8-8b5a-7067fdf5178b,gbfs,Harald Hårfagres gate - Hyre bildelingsplass,,,,,NO,,https://www.hyre.no/,,Hyre,
-hertzbildeling:YHZ:Station:2832,gbfs,Trudvangveien,,,,,NO,,https://www.hertzbildeling.no/,,Hertz Bildeling,
+4573,coop_no,Extra Majorstuen,,Oslo,,0363,NO,+47 22 69 73 20,https://www.coop.no/butikker/extra/extra-majorstuen-4573,Mo-Sa 07:00-23:00,Extra,Q11964085
+hyrenorge:HYR:Station:ccc2419e-5465-42e8-8b5a-7067fdf5178b,gbfs,Harald Hårfagres gate - Hyre bildelingsplass,,,,0363,NO,,https://www.hyre.no/,,Hyre,
+hertzbildeling:YHZ:Station:2832,gbfs,Trudvangveien,,,,0363,NO,,https://www.hertzbildeling.no/,,Hertz Bildeling,

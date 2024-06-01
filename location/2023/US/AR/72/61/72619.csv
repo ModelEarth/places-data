@@ -1,8 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1356308,usps,BULL SHOALS,,BULL SHOALS,AR,,US,+1 870-445-4320,,"Mo-Fr 08:30-11:30,12:30-15:45; Sa 08:30-10:30",United States Postal Service,Q668687
-7261900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,904 LAKESHORE RD,BULL SHOALS,AR,,US,,,,United States Postal Service,Q668687
-7261900001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,904 LAKESHORE RD,BULL SHOALS,AR,,US,,,,United States Postal Service,Q668687
-7261900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,904 LAKESHORE RD,BULL SHOALS,AR,,US,,,,United States Postal Service,Q668687
-7261900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,904 LAKESHORE RD,BULL SHOALS,AR,,US,,,,United States Postal Service,Q668687
-,visa,,,BULL SHOALS,AR,,US,,,,,
-,visa,,,BULL SHOALS,AR,,US,,,,,
+7980,dollar_general,Dollar General,,Bull Shoals,AR,72619,US,+1 501-215-8917,https://www.dollargeneral.com/store-directory/ar/bull-shoals/7980,Mo-Su 08:00-20:00,Dollar General,Q145168
+12993880,shell,702 CENTRAL BLVD,,BULL SHOALS,AR,72619,US,+1 770-693-2623,https://find.shell.com/us/fuel/12993880-702-central-blvd,24/7,Shell,Q110716465
+1356308,usps,BULL SHOALS,,BULL SHOALS,AR,72619,US,+1 870-445-4320,,"Mo-Fr 08:30-11:30,12:30-15:45; Sa 08:30-10:30",United States Postal Service,Q668687
+7261900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,904 LAKESHORE RD,BULL SHOALS,AR,72619,US,,,,United States Postal Service,Q668687
+7261900001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,904 LAKESHORE RD,BULL SHOALS,AR,72619,US,,,,United States Postal Service,Q668687
+7261900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,904 LAKESHORE RD,BULL SHOALS,AR,72619,US,,,,United States Postal Service,Q668687
+7261900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,904 LAKESHORE RD,BULL SHOALS,AR,72619,US,,,,United States Postal Service,Q668687
+,visa,,,BULL SHOALS,AR,72619,US,,,,,
+,visa,,,BULL SHOALS,AR,72619,US,,,,,
+,visa,,,BULL SHOALS,AR,72619,US,,,,,
+988f0ab40e2d1260dedf575c7c9bcfa2,western_union,HARPS FOOD STORE #130,,Bull Shoals,AR,72619,US,+1 870-445-4791,https://location.westernunion.com/us/ar/bull-shoals/988f0ab40e2d1260dedf575c7c9bcfa2,Mo-Su 08:00-20:00,Western Union,Q861042

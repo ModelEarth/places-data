@@ -1,3 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-GVXC61,enterprise,Gavle Downtown,,Gavle,,,SE,+46 250 61 90 00,,,Enterprise Rent-A-Car,Q17085454
-FordST31600  SWE,ford,Bilkompaniet Gävleborg AB,,Gävle,,,SE,+46 26 54 53 60,http://www.bilkompaniet.se,,Ford,Q44294
+GVXC61,enterprise,Gavle Downtown,,Gavle,,80006,SE,+46 250 61 90 00,,,Enterprise Rent-A-Car,Q17085454
+FordST31600  SWE,ford,Bilkompaniet Gävleborg AB,,Gävle,,80006,SE,+46 26 54 53 60,http://www.bilkompaniet.se,,Ford,Q44294
+37153831,nissan_europe,Bilkompaniet Gävle,,Gävle,,80006,SE,+46 26 54 53 60,https://bilkompaniet.se/gavle/,,Nissan,Q20165

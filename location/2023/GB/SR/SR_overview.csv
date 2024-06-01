@@ -1,6 +1,6 @@
 City,Place Name,Zipcode,Name
-Surbiton,fedex,,unknown,FedEx Authorised ShipCentre Surbiton
-Epsom,fedex,,unknown,FedEx Authorised ShipCentre Epsom
-Croydon,fedex,,unknown,FedEx Station
-Camberley,fedex,,unknown,FedEx Station
-Byfleet,fedex,,unknown,FedEx Station
+Surbiton,fedex,"=""KT6 4JX""",FedEx Authorised ShipCentre Surbiton
+Epsom,fedex,"=""KT17 1HX""",FedEx Authorised ShipCentre Epsom
+Croydon,fedex,"=""CR0 4TS""",FedEx Station
+Camberley,fedex,"=""GU15 3AD""",FedEx Station
+Byfleet,fedex,"=""KT14 7JT""",FedEx Station

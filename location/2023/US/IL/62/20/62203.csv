@@ -1,14 +1,19 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1362065,usps,EDGEMONT,,EAST SAINT LOUIS,IL,,US,+1 618-398-3594,,"Mo-Fr 08:30-13:30,15:00-17:00; Sa 08:30-12:30",United States Postal Service,Q668687
-6220300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7301 LAKE DR,EAST ST. LOUIS,IL,,US,,,,United States Postal Service,Q668687
-,visa,,,EAST ST. LOUIS,IL,,US,,,,,
-,visa,,,EAST ST LOUIS,IL,,US,,,,,
-,visa,,,EAST ST LOUIS,IL,,US,,,,,
-,visa,,,EAST ST. LOUIS,IL,,US,,,,,
-,visa,,,EAST ST. LOUIS,IL,,US,,,,,
-,visa,,,EAST ST LOUIS,IL,,US,,,,,
-,visa,,,EAST ST LOUIS,IL,,US,,,,,
-,visa,,,EAST ST. LOUIS,IL,,US,,,,,
-,visa,,,EAST ST. LOUIS,IL,,US,,,,,
-,visa,,,EAST ST. LOUIS,IL,,US,,,,,
-,visa,,,E ST LOUIS,IL,,US,,,,,
+11674,davita,DaVita Edgemont Dialysis,,East Saint Louis,IL,62203,US,+1 833-452-2165,https://davita.com/locations/11674,,DaVita,Q5207184
+4350,mightyflame,GAS MART,,EAST ST LOUIS,IL,62203,US,+1 954-643-1141,,,Mighty Flame,
+1362065,usps,EDGEMONT,,EAST SAINT LOUIS,IL,62203,US,+1 618-398-3594,,"Mo-Fr 08:30-13:30,15:00-17:00; Sa 08:30-12:30",United States Postal Service,Q668687
+6220300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7301 LAKE DR,EAST ST. LOUIS,IL,62203,US,,,,United States Postal Service,Q668687
+,visa,,,EAST ST. LOUIS,IL,62203,US,,,,,
+,visa,,,EAST ST LOUIS,IL,62203,US,,,,,
+,visa,,,EAST ST LOUIS,IL,62203,US,,,,,
+,visa,,,EAST ST. LOUIS,IL,62203,US,,,,,
+,visa,,,EAST ST. LOUIS,IL,62203,US,,,,,
+,visa,,,EAST ST LOUIS,IL,62203,US,,,,,
+,visa,,,EAST ST LOUIS,IL,62203,US,,,,,
+,visa,,,EAST ST LOUIS,IL,62203,US,,,,,
+,visa,,,EAST ST LOUIS,IL,62203,US,,,,,
+,visa,,,EAST ST. LOUIS,IL,62203,US,,,,,
+,visa,,,EAST ST. LOUIS,IL,62203,US,,,,,
+,visa,,,EAST ST. LOUIS,IL,62203,US,,,,,
+,visa,,,E ST LOUIS,IL,62203,US,,,,,
+e94474a49d7ae55035850e3ac392edcc,western_union,REGIONS #5429,,East Saint Louis,IL,62203,US,+1 618-688-4570,https://location.westernunion.com/us/il/east-saint-louis/e94474a49d7ae55035850e3ac392edcc,Mo-Fr 09:00-17:00; Sa 09:00-12:00,Western Union,Q861042

@@ -1,13 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-55187480,deichmann,DOSENBACH Filiale Thônex Rue De Genève 106,,Thônex,Geneve,,CH,+41 22 860 07 75,https://stores.dosenbach.ch/ch-de/ch/geneve/thonex/rue-de-geneve-106,Mo-We 09:00-19:00; Th 09:00-20:00; Fr 09:00-19:30; Sa 09:00-18:00,Dosenbach,Q2677329
-10023777,shell,SHELL AMBILLY.,,THONEX,Geneva,,CH,+41 22 348 80 93,https://find.shell.com/ch/fuel/10023777-shell-ambilly,24/7,Shell,Q110716465
-,visa,,,THONEX,GE,,CH,,,,,
-,visa,,,THONEX,GE,,CH,,,,,
-,visa,,,THONEX,GE,,CH,,,,,
-,visa,,,THONEX,GE,,CH,,,,,
-,visa,,,THONEX,GE,,CH,,,,,
-,visa,,,THONEX,GE,,CH,,,,,
-,visa,,,THONEX,GE,,CH,,,,,
-,visa,,,THONEX,GE,,CH,,,,,
-bf31ed8b23742a81cbcef159b0b6f433,western_union,EPICERIE TABAC BELLE TERRE,,Thonex,GE,,CH,+41 22 900 10 90,https://location.westernunion.com/ch/ge/thonex/bf31ed8b23742a81cbcef159b0b6f433,Mo-Su 09:00-20:00,Western Union,Q861042
-89efc5ad635937874e601d54ae08bec9,western_union,ME MONEY EXCHANGE GMBH THONEX,,Thonex,GE,,CH,+41 22 860 13 50,https://location.westernunion.com/ch/ge/thonex/89efc5ad635937874e601d54ae08bec9,Mo-Fr 09:00-19:00; Sa 09:00-18:00,Western Union,Q861042
+55187480,deichmann,DOSENBACH Filiale Thônex Rue De Genève 106,,Thônex,Geneve,1226,CH,+41 22 860 07 75,https://stores.dosenbach.ch/ch-de/ch/geneve/thonex/rue-de-geneve-106,Mo-We 09:00-19:00; Th 09:00-20:00; Fr 09:00-19:30; Sa 09:00-18:00,Dosenbach,Q2677329
+10023777,shell,SHELL AMBILLY.,,THONEX,Geneva,1226,CH,+41 22 348 80 93,https://find.shell.com/ch/fuel/10023777-shell-ambilly,24/7,Shell,Q110716465
+,visa,,,THONEX,GE,1226,CH,,,,,
+,visa,,,THONEX,GE,1226,CH,,,,,
+,visa,,,THONEX,GE,1226,CH,,,,,
+,visa,,,THONEX,GE,1226,CH,,,,,
+,visa,,,THONEX,GE,1226,CH,,,,,
+,visa,,,THONEX,GE,1226,CH,,,,,
+,visa,,,THONEX,GE,1226,CH,,,,,
+,visa,,,THONEX,GE,1226,CH,,,,,
+bf31ed8b23742a81cbcef159b0b6f433,western_union,EPICERIE TABAC BELLE TERRE,,Thonex,GE,1226,CH,+41 22 900 10 90,https://location.westernunion.com/ch/ge/thonex/bf31ed8b23742a81cbcef159b0b6f433,Mo-Su 09:00-20:00,Western Union,Q861042
+89efc5ad635937874e601d54ae08bec9,western_union,ME MONEY EXCHANGE GMBH THONEX,,Thonex,GE,1226,CH,+41 22 860 13 50,https://location.westernunion.com/ch/ge/thonex/89efc5ad635937874e601d54ae08bec9,Mo-Fr 09:00-19:00; Sa 09:00-18:00,Western Union,Q861042

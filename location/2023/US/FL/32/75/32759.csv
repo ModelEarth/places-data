@@ -1,7 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25230802,fedex,,,Oak Hill,FL,,US,+1 800-463-3339,https://local.fedex.com/en-us/fl/oak-hill/dabaf,,FedEx,Q459477
-0391066801,sunoco_us,Sunoco,,OAK HILL,FL,,US,+1 386-345-4333,,,Sunoco,Q1423218
-1375719,usps,OAK HILL,,OAK HILL,FL,,US,+1 386-345-3574,,"Mo-Fr 09:00-12:00,13:00-16:00; Sa 09:00-11:30",United States Postal Service,Q668687
-3275900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,129 E HALIFAX AVE,OAK HILL,FL,,US,,,,United States Postal Service,Q668687
-3275900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,129 E HALIFAX AVE,OAK HILL,FL,,US,,,,United States Postal Service,Q668687
-3275900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,129 E HALIFAX AVE,OAK HILL,FL,,US,,,,United States Postal Service,Q668687
+11533,dollar_general,Dollar General,,Oak Hill,FL,32759,US,+1 706-530-5320,https://www.dollargeneral.com/store-directory/fl/oak-hill/11533,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25230802,fedex,,,Oak Hill,FL,32759,US,+1 800-463-3339,https://local.fedex.com/en-us/fl/oak-hill/dabaf,,FedEx,Q459477
+0391066801,sunoco_us,Sunoco,,OAK HILL,FL,32759,US,+1 386-345-4333,,,Sunoco,Q1423218
+1375719,usps,OAK HILL,,OAK HILL,FL,32759,US,+1 386-345-3574,,"Mo-Fr 09:00-12:00,13:00-16:00; Sa 09:00-11:30",United States Postal Service,Q668687
+3275900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,129 E HALIFAX AVE,OAK HILL,FL,32759,US,,,,United States Postal Service,Q668687
+3275900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,129 E HALIFAX AVE,OAK HILL,FL,32759,US,,,,United States Postal Service,Q668687
+3275900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,129 E HALIFAX AVE,OAK HILL,FL,32759,US,,,,United States Postal Service,Q668687
+19c4b29ab944db22ee85aa33260ffe6a,western_union,DOLLAR GENERAL #11533,,Oak Hill,FL,32759,US,706-530-5320-320,https://location.westernunion.com/us/fl/oak-hill/19c4b29ab944db22ee85aa33260ffe6a,Mo-Fr 08:00-22:00; Sa-Su 07:00-23:00,Western Union,Q861042

@@ -1,82 +1,94 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://stores.advanceautoparts.com/al/montgomery/460-w-fairview-ave,advance_auto_parts_us,Advance Auto Parts,,Montgomery,AL,,US,+1 334-262-4535,https://stores.advanceautoparts.com/al/montgomery/460-w-fairview-ave,Mo-Sa 07:30-21:00; Su 09:00-20:00,Advance Auto Parts,Q4686051
-140,autozone_us,AutoZone Auto Parts Montgomery,,Montgomery,AL,,US,+1 334-262-8517,https://www.autozone.com/locations/al/montgomery/443-w-fairview-ave.html,Mo-Sa 07:00-21:00; Su 08:00-20:00,AutoZone,Q4826087
-211123,bluerhino,Dollar General #22786,,Montgomery,AL,,US,+1 334-523-6242,,,Blue Rhino,Q65681213
-237120,bluerhino,Circle K #2723673,,Montgomery,AL,,US,+1 334-286-8972,,,Blue Rhino,Q65681213
-173072,bluerhino,Family Dollar #04280,,Montgomery,AL,,US,+1 334-286-8380,,,Blue Rhino,Q65681213
-173663,bluerhino,Family Dollar #08414,,Montgomery,AL,,US,+1 334-832-1052,,,Blue Rhino,Q65681213
-173124,bluerhino,Family Dollar #01102,,Montgomery,AL,,US,+1 334-286-9767,,,Blue Rhino,Q65681213
-128053,bp,Amoco,,Montgomery,AL,,US,+1 334-288-3700,,,BP,Q152057
-3660,captaind,Captain D's,,Montgomery,AL,,US,+1 334-281-0764,https://locations.captainds.com/ll/US/AL/Montgomery/949-W-South-Blvd,Mo-Th 10:30-22:00; Fr-Sa 10:30-23:00; Su 10:30-22:00,Captain D's,Q5036616
-311-w-fairview-avenue,churchs_chicken,W. Fairview Avenue,,Montgomery,AL,,US,+1 334-262-3032,https://locations.churchs.com/al/montgomery/311-w-fairview-avenue,,Church's Chicken,Q1089932
-36032,citi,ATM BANK OF HOPE12,,Montgomery,AL,,US,,,,Citibank,Q857063
-44430,citi,ATM Circle K,,Montgomery,AL,,US,,,,Citibank,Q857063
-om_al_montgomery_29-w--fairview-ave,cititrends,Citi Trends,,Montgomery,AL,,US,+1 334-359-0753,https://locations.cititrends.com/al/montgomery/29-w--fairview-ave.html,Mo 11:00-21:00; Tu 11:00-21:00; We 11:00-21:00; Th 11:00-21:00; Fr 10:00-21:00; Sa 10:00-21:00; Su 12:00-18:00,Citi Trends,Q5122438
-4895,cvs_us,CVS Pharmacy,,Montgomery,AL,,US,+1 334-263-0225,https://www.cvs.com/store-locator/montgomery-al-pharmacies/3000-rosa-l-parks-ave-montgomery-al-36105/storeid=4895,Mo-Sa 09:00-20:00; Su 10:00-19:00,CVS Pharmacy,Q2078880
-22786,dollar_general,Dollar General,,Montgomery,AL,,US,+1 334-523-6242,https://www.dollargeneral.com/store-directory/al/montgomery/22786,Mo-Su 08:00-22:00,Dollar General,Q145168
-1557,dollar_general,Dollar General,,Montgomery,AL,,US,+1 334-523-0270,https://www.dollargeneral.com/store-directory/al/montgomery/1557,Mo-Su 07:00-21:00,Dollar General,Q145168
-1000001396,extra_space_storage,Montgomery Self Storage at 854 W South Blvd,,Montgomery,AL,,US,+1 334-269-8619,https://www.extraspace.com/storage/facilities/us/alabama/montgomery/1000001396/,Mo-Fr 09:30-18:00; Sa 09:00-17:30,Extra Space Storage,Q5422162
-2078,first_cash,Cash America Pawn,,Montgomery,AL,,US,+1 334-264-5611,,,Cash America,Q5048636
-3280,first_cash,Quik Pawn Shop,,Montgomery,AL,,US,+1 334-281-3615,,,,
-https://locations.kfc.com/#11247604,kfc,Chicken Nuggets Near Montgomery,,Montgomery,AL,,US,,https://locations.kfc.com/al/montgomery/917-w-south-boulevard/chickennugget,Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 10:00-22:00,KFC,Q524757
-MGMAP,marriott,Fairfield Inn & Suites Montgomery Airport South,,Montgomery,AL,,US,+1 334-281-6882,https://www.marriott.com/MGMAP,,Fairfield by Marriott,Q5430314
-https://locations.oreillyauto.com/al/montgomery/check-engine-light-testing-1092.html,oreilly,Your Montgomery O'Reilly Auto Parts Store,,Montgomery,AL,,US,+1 334-241-8890,https://locations.oreillyauto.com/al/montgomery/check-engine-light-testing-1092.html,Mo-Sa 07:00-20:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/al/montgomery/wiper-installation-1092.html,oreilly,Your Montgomery O'Reilly Auto Parts Store,,Montgomery,AL,,US,+1 334-241-8890,https://locations.oreillyauto.com/al/montgomery/wiper-installation-1092.html,Mo-Sa 07:00-20:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/al/montgomery/battery-testing-1092.html,oreilly,Your Montgomery O'Reilly Auto Parts Store,,Montgomery,AL,,US,+1 334-241-8890,https://locations.oreillyauto.com/al/montgomery/battery-testing-1092.html,Mo-Sa 07:00-20:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/al/montgomery/autopartes-1092.html,oreilly,Tu tienda O'Reilly Auto Parts en Montgomery,,Montgomery,AL,,US,+1 334-241-8890,https://locations.oreillyauto.com/al/montgomery/autopartes-1092.html,Mo-Sa 07:00-20:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
-al_montgomery_941-w-south-blvd,pizza_hut_us,941 W South Blvd,,Montgomery,AL,,US,,https://locations.pizzahut.com/al/montgomery/941-w-south-blvd,,Pizza Hut,Q191615
-restaurant_83543,popeyes_us_fr,Popeyes,"955 W South Blvd Montgomery, Alabama 36105 - USA",Montgomery,AL,,US,+1 334-281-4572,https://www.popeyes.com/store-locator/store/restaurant_83543,Mo-Su 10:30-22:00,Popeyes,Q1330910
-https://restaurants.subway.com/#16036499,subway,Subway Chevron Gas Station/C-Store,,Montgomery,AL,,US,+1 334-593-9576,https://restaurants.subway.com/united-states/al/montgomery/i-65,Mo-Su 08:00-21:00,Subway,Q244457
-https://restaurants.subway.com/#14912008,subway,Subway,,Montgomery Montgomery,AL,,US,+1 334-286-1107,https://restaurants.subway.com/united-states/al/montgomery/3782a-norman-bridge-rd,Mo-Su 07:00-20:00,Subway,Q244457
-8002191901,sunoco_us,Sunoco,,MONTGOMERY,AL,,US,+1 334-263-2266,,Mo-Su 06:00-00:00,Sunoco,Q1423218
-0180045700,sunoco_us,Sunoco,,MONTGOMERY,AL,,US,+1 334-834-3100,,Mo-Su 05:00-23:00,Sunoco,Q1423218
-https://locations.tacobell.com/#6141723,taco_bell,Taco Bell,,Montgomery,AL,,US,+1 334-284-8404,https://locations.tacobell.com/al/montgomery/921-west-south-blvd.html,Mo-We 08:00-01:00; Th-Sa 08:00-02:00; Su 08:00-01:00,Taco Bell,Q752941
-0425,travelcenters_of_america_us,TA Montgomery #0425,,Montgomery,AL,,US,+1 334-288-3700,https://www.ta-petro.com/location/al/ta-montgomery/,,TA,Q7835892
-007480,uhaul,Johnnys Garage,14 Bolton Dr,Montgomery,AL,,US,+1 334-286-8003,,Mo-Fr 00:00-17:00; Sa 00:00-24:00,U-Haul,Q7862902
-1358456,usps,CLOVERLAND,,MONTGOMERY,AL,,US,+1 334-286-3866,,Mo-Fr 09:00-17:00; Sa 09:00-13:00,United States Postal Service,Q668687
-3610500021,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4365 S COURT ST,MONTGOMERY,AL,,US,,,,United States Postal Service,Q668687
-3610500018,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4365 S COURT ST,MONTGOMERY,AL,,US,,,,United States Postal Service,Q668687
-3610500008,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3770 NORMAN BRIDGE RD,MONTGOMERY,AL,,US,,,,United States Postal Service,Q668687
-3610500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4365 S COURT ST,MONTGOMERY,AL,,US,,,,United States Postal Service,Q668687
-,visa,,,AUBURN,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,MONTGOMERY,AL,,US,,,,,
-,visa,,,BIRMINGHAM,AL,,US,,,,,
-1430,waffle_house_us,Waffle House #1430,,MONTGOMERY,AL,,US,+1 334-281-1677,https://locations.wafflehouse.com/montgomery-al-1430,24/7,Waffle House,Q1701206
-835,waffle_house_us,Waffle House #835,,MONTGOMERY,AL,,US,+1 334-288-2699,https://locations.wafflehouse.com/montgomery-al-835,24/7,Waffle House,Q1701206
-https://locations.wendys.com/#9254217,wendys,"Wendy's West South in Montgomery, AL",,Montgomery,AL,,US,+1 334-284-4531,https://locations.wendys.com/united-states/al/montgomery/1195-w-south-blvd,"Mo-Sa 06:30-10:30,07:00-22:00; Su 06:30-10:30,09:00-22:00",Wendy's,Q550258
+https://stores.advanceautoparts.com/al/montgomery/460-w-fairview-ave,advance_auto_parts_us,Advance Auto Parts,,Montgomery,AL,36105,US,+1 334-262-4535,https://stores.advanceautoparts.com/al/montgomery/460-w-fairview-ave,Mo-Sa 07:30-21:00; Su 09:00-20:00,Advance Auto Parts,Q4686051
+140,autozone_us,AutoZone Auto Parts Montgomery,,Montgomery,AL,36105,US,+1 334-262-8517,https://www.autozone.com/locations/al/montgomery/443-w-fairview-ave.html,Mo-Sa 07:00-21:00; Su 08:00-20:00,AutoZone,Q4826087
+211123,bluerhino,Dollar General #22786,,Montgomery,AL,36105,US,+1 334-523-6242,,,Blue Rhino,Q65681213
+237120,bluerhino,Circle K #2723673,,Montgomery,AL,36105,US,+1 334-286-8972,,,Blue Rhino,Q65681213
+173072,bluerhino,Family Dollar #04280,,Montgomery,AL,36105,US,+1 334-286-8380,,,Blue Rhino,Q65681213
+173663,bluerhino,Family Dollar #08414,,Montgomery,AL,36105,US,+1 334-832-1052,,,Blue Rhino,Q65681213
+173124,bluerhino,Family Dollar #01102,,Montgomery,AL,36105,US,+1 334-286-9767,,,Blue Rhino,Q65681213
+128053,bp,Amoco,,Montgomery,AL,36105,US,+1 334-288-3700,,,BP,Q152057
+3660,captaind,Captain D's,,Montgomery,AL,36105,US,+1 334-281-0764,https://locations.captainds.com/ll/US/AL/Montgomery/949-W-South-Blvd,Mo-Th 10:30-22:00; Fr-Sa 10:30-23:00; Su 10:30-22:00,Captain D's,Q5036616
+45438,chevron,Chevron Station #45438,1030 W SOUTH BLVD,MONTGOMERY,AL,36105,US,,,,Chevron,Q319642
+311-w-fairview-avenue,churchs_chicken,W. Fairview Avenue,,Montgomery,AL,36105,US,+1 334-262-3032,https://locations.churchs.com/al/montgomery/311-w-fairview-avenue,,Church's Chicken,Q1089932
+36032,citi,ATM BANK OF HOPE12,,Montgomery,AL,36105,US,,,,Citibank,Q857063
+44430,citi,ATM Circle K,,Montgomery,AL,36105,US,,,,Citibank,Q857063
+om_al_montgomery_29-w--fairview-ave,cititrends,Citi Trends,,Montgomery,AL,36105,US,+1 334-359-0753,https://locations.cititrends.com/al/montgomery/29-w--fairview-ave.html,Mo 11:00-21:00; Tu 11:00-21:00; We 11:00-21:00; Th 11:00-21:00; Fr 10:00-21:00; Sa 10:00-21:00; Su 12:00-18:00,Citi Trends,Q5122438
+4895,cvs_us,CVS Pharmacy,,Montgomery,AL,36105,US,+1 334-263-0225,https://www.cvs.com/store-locator/montgomery-al-pharmacies/3000-rosa-l-parks-ave-montgomery-al-36105/storeid=4895,Mo-Sa 09:00-20:00; Su 10:00-19:00,CVS Pharmacy,Q2078880
+6128,dollartree,DollarTree,,Montgomery,AL,36105,US,+1 334-604-4149,,Mo-Sa 09:00-21:00; Su 10:00-21:00,Dollar Tree,Q5289230
+9209,dollartree,DollarTree,,Montgomery,AL,36105,US,+1 334-694-5296,,Mo-Su 09:00-21:00,Dollar Tree,Q5289230
+9638,dollar_general,Dollar General,,Montgomery,AL,36105,US,+1 334-530-8620,https://www.dollargeneral.com/store-directory/al/montgomery/9638,Mo-Su 07:00-21:00,Dollar General,Q145168
+22786,dollar_general,Dollar General,,Montgomery,AL,36105,US,+1 334-523-6242,https://www.dollargeneral.com/store-directory/al/montgomery/22786,Mo-Su 08:00-22:00,Dollar General,Q145168
+1557,dollar_general,Dollar General,,Montgomery,AL,36105,US,+1 334-523-0270,https://www.dollargeneral.com/store-directory/al/montgomery/1557,Mo-Su 07:00-21:00,Dollar General,Q145168
+1000001396,extra_space_storage,Montgomery Self Storage at 854 W South Blvd,,Montgomery,AL,36105,US,+1 334-269-8619,https://www.extraspace.com/storage/facilities/us/alabama/montgomery/1000001396/,Mo-Fr 09:30-18:00; Sa 09:00-17:30,Extra Space Storage,Q5422162
+28414,family_dollar_us,FAMILY DOLLAR #8414,,Montgomery,AL,36105,US,+1 334-777-0688,https://www.familydollar.com/locations/al/montgomery/28414/,Mo-Su 08:00-21:00,Family Dollar,Q5433101
+24280,family_dollar_us,FAMILY DOLLAR #4280,,Montgomery,AL,36105,US,+1 334-777-0345,https://www.familydollar.com/locations/al/montgomery/24280/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
+21102,family_dollar_us,FAMILY DOLLAR #1102,,Montgomery,AL,36105,US,+1 334-245-4640,https://www.familydollar.com/locations/al/montgomery/21102/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+2078,first_cash,Cash America Pawn,,Montgomery,AL,36105,US,+1 334-264-5611,,,Cash America,Q5048636
+3280,first_cash,Quik Pawn Shop,,Montgomery,AL,36105,US,+1 334-281-3615,,,,
+1501408,hardees_us,Hardee's,,Montgomery,AL,36105,US,+1 334-281-7367,https://locations.hardees.com/al/montgomery/1183-w-south-blvd,,Hardee's,Q1585088
+https://locations.kfc.com/#11247604,kfc,Chicken Nuggets Near Montgomery,,Montgomery,AL,36105,US,,https://locations.kfc.com/al/montgomery/917-w-south-boulevard/chickennugget,Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 10:00-22:00,KFC,Q524757
+MGMAP,marriott,Fairfield Inn & Suites Montgomery Airport South,,Montgomery,AL,36105,US,+1 334-281-6882,https://www.marriott.com/MGMAP,,Fairfield by Marriott,Q5430314
+https://locations.oreillyauto.com/al/montgomery/check-engine-light-testing-1092.html,oreilly,Your Montgomery O'Reilly Auto Parts Store,,Montgomery,AL,36105,US,+1 334-241-8890,https://locations.oreillyauto.com/al/montgomery/check-engine-light-testing-1092.html,Mo-Sa 07:00-20:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/al/montgomery/wiper-installation-1092.html,oreilly,Your Montgomery O'Reilly Auto Parts Store,,Montgomery,AL,36105,US,+1 334-241-8890,https://locations.oreillyauto.com/al/montgomery/wiper-installation-1092.html,Mo-Sa 07:00-20:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/al/montgomery/battery-testing-1092.html,oreilly,Your Montgomery O'Reilly Auto Parts Store,,Montgomery,AL,36105,US,+1 334-241-8890,https://locations.oreillyauto.com/al/montgomery/battery-testing-1092.html,Mo-Sa 07:00-20:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/al/montgomery/autopartes-1092.html,oreilly,Tu tienda O'Reilly Auto Parts en Montgomery,,Montgomery,AL,36105,US,+1 334-241-8890,https://locations.oreillyauto.com/al/montgomery/autopartes-1092.html,Mo-Sa 07:00-20:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
+al_montgomery_941-w-south-blvd,pizza_hut_us,941 W South Blvd,,Montgomery,AL,36105,US,,https://locations.pizzahut.com/al/montgomery/941-w-south-blvd,,Pizza Hut,Q191615
+restaurant_83543,popeyes_us_fr,Popeyes,"955 W South Blvd Montgomery, Alabama 36105 - USA",Montgomery,AL,36105,US,+1 334-281-4572,https://www.popeyes.com/store-locator/store/restaurant_83543,Mo-Su 10:30-22:00,Popeyes,Q1330910
+https://restaurants.subway.com/#16036499,subway,Subway Chevron Gas Station/C-Store,,Montgomery,AL,36105,US,+1 334-593-9576,https://restaurants.subway.com/united-states/al/montgomery/i-65,Mo-Su 08:00-21:00,Subway,Q244457
+https://restaurants.subway.com/#14912008,subway,Subway,,Montgomery Montgomery,AL,36105,US,+1 334-286-1107,https://restaurants.subway.com/united-states/al/montgomery/3782a-norman-bridge-rd,Mo-Su 07:00-20:00,Subway,Q244457
+8002191901,sunoco_us,Sunoco,,MONTGOMERY,AL,36105,US,+1 334-263-2266,,Mo-Su 06:00-00:00,Sunoco,Q1423218
+0180045700,sunoco_us,Sunoco,,MONTGOMERY,AL,36105,US,+1 334-834-3100,,Mo-Su 05:00-23:00,Sunoco,Q1423218
+https://locations.tacobell.com/#6141723,taco_bell,Taco Bell,,Montgomery,AL,36105,US,+1 334-284-8404,https://locations.tacobell.com/al/montgomery/921-west-south-blvd.html,Mo-We 08:00-01:00; Th-Sa 08:00-02:00; Su 08:00-01:00,Taco Bell,Q752941
+0425,travelcenters_of_america_us,TA Montgomery #0425,,Montgomery,AL,36105,US,+1 334-288-3700,https://www.ta-petro.com/location/al/ta-montgomery/,,TA,Q7835892
+18288,true_value_us,Cloverland True Value Hardware,,Montgomery,AL,36105,US,+1 334-264-6876,http://www.truevalue.com/cloverlandtruevalue,,True Value,Q7847545
+007480,uhaul,Johnnys Garage,14 Bolton Dr,Montgomery,AL,36105,US,+1 334-286-8003,,Mo-Fr 00:00-17:00; Sa 00:00-24:00,U-Haul,Q7862902
+1358456,usps,CLOVERLAND,,MONTGOMERY,AL,36105,US,+1 334-286-3866,,Mo-Fr 09:00-17:00; Sa 09:00-13:00,United States Postal Service,Q668687
+3610500021,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4365 S COURT ST,MONTGOMERY,AL,36105,US,,,,United States Postal Service,Q668687
+3610500018,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4365 S COURT ST,MONTGOMERY,AL,36105,US,,,,United States Postal Service,Q668687
+3610500008,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3770 NORMAN BRIDGE RD,MONTGOMERY,AL,36105,US,,,,United States Postal Service,Q668687
+3610500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4365 S COURT ST,MONTGOMERY,AL,36105,US,,,,United States Postal Service,Q668687
+,visa,,,AUBURN,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,MONTGOMERY,AL,36105,US,,,,,
+,visa,,,BIRMINGHAM,AL,36105,US,,,,,
+1430,waffle_house_us,Waffle House #1430,,MONTGOMERY,AL,36105,US,+1 334-281-1677,https://locations.wafflehouse.com/montgomery-al-1430,24/7,Waffle House,Q1701206
+835,waffle_house_us,Waffle House #835,,MONTGOMERY,AL,36105,US,+1 334-288-2699,https://locations.wafflehouse.com/montgomery-al-835,24/7,Waffle House,Q1701206
+https://locations.wendys.com/#9254217,wendys,"Wendy's West South in Montgomery, AL",,Montgomery,AL,36105,US,+1 334-284-4531,https://locations.wendys.com/united-states/al/montgomery/1195-w-south-blvd,"Mo-Sa 06:30-10:30,07:00-22:00; Su 06:30-10:30,09:00-22:00",Wendy's,Q550258
+4879137bed525ebf48dc6fa73de78431,western_union,REGIONS #0361,,Montgomery,AL,36105,US,+1 334-387-3850,https://location.westernunion.com/us/al/montgomery/4879137bed525ebf48dc6fa73de78431,Mo-Th 09:00-16:00; Fr 09:00-17:00,Western Union,Q861042
+0c90e4986d30f773a6d3d1a3c5bdf8bf,western_union,EASY MONEY #360,,Montgomery,AL,36105,US,+1 334-558-9000,https://location.westernunion.com/us/al/montgomery/0c90e4986d30f773a6d3d1a3c5bdf8bf,Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 11:00-17:00,Western Union,Q861042

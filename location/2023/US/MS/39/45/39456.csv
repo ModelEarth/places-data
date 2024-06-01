@@ -1,6 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-3009,mightyflame,MCLAIN EXPRESS,,MCLAIN,MS,,US,+1 769-305-6003,,,Mighty Flame,
-1372442,usps,MC LAIN,,MC LAIN,MS,,US,+1 601-753-2793,,Mo-Fr 08:00-12:00; Sa 10:00-11:30,United States Postal Service,Q668687
-3945600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,103 W MAIN ST,MCLAIN,MS,,US,,,,United States Postal Service,Q668687
-3945600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,103 W MAIN ST,MCLAIN,MS,,US,,,,United States Postal Service,Q668687
-,visa,,,MCLAIN,MS,,US,,,,,
+12093,dollar_general,Dollar General,,Mclain,MS,39456,US,+1 769-305-5012,https://www.dollargeneral.com/store-directory/ms/mclain/12093,Mo-Su 07:00-22:00,Dollar General,Q145168
+3009,mightyflame,MCLAIN EXPRESS,,MCLAIN,MS,39456,US,+1 769-305-6003,,,Mighty Flame,
+1372442,usps,MC LAIN,,MC LAIN,MS,39456,US,+1 601-753-2793,,Mo-Fr 08:00-12:00; Sa 10:00-11:30,United States Postal Service,Q668687
+3945600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,103 W MAIN ST,MCLAIN,MS,39456,US,,,,United States Postal Service,Q668687
+3945600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,103 W MAIN ST,MCLAIN,MS,39456,US,,,,United States Postal Service,Q668687
+,visa,,,MCLAIN,MS,39456,US,,,,,

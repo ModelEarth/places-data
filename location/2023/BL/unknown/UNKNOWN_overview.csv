@@ -1,14 +1,14 @@
 City,Place Name,Zipcode,Name
-St Barthelemy,alamo,,unknown,Gustavia Harbour
-St Jean,alamo,,unknown,Saint Barthelemy Airport
-Saint Barthélemy,bmw_group,,unknown,FBM Automobile
-St Jean,enterprise,,unknown,Saint Barthelemy Airport
-St Barthelemy,enterprise,,unknown,Gustavia Harbour
-St. Barthélémy,lhw,Grand Cul de Sac BP 19 St. Barthelemy 97133 FWI,unknown,"Le Sereno Hotel, Villas & Spa"
-GUSTAVIA,longchamp,,unknown,Longchamp Saint Barthélémy
-GUSTAVIA,longchamp_us,,unknown,Longchamp Saint Barthélémy
-Gustavia,man_truck_and_bus,,unknown,Hugues Marine
-St Barthelemy,national,,unknown,Gustavia Harbour
-St Jean,national,,unknown,Saint Barthelemy Airport
-Saint-Barthélemy,sixt,,unknown,Car Hire Saint-Barth/Pearl Beach Hotel | SIXT rent a car
-Saint-Barthelemy,sixt,,unknown,Car Hire Saint-Barthelemy Airport | SIXT rent a car
+St Barthelemy,alamo,"=""97133""",Gustavia Harbour
+St Jean,alamo,"=""97133""",Saint Barthelemy Airport
+Saint Barthélemy,bmw_group,"=""97133""",FBM Automobile
+St Jean,enterprise,"=""11111""",Saint Barthelemy Airport
+St Barthelemy,enterprise,"=""11111""",Gustavia Harbour
+St. Barthélémy,lhw,unknown,"Le Sereno Hotel, Villas & Spa"
+GUSTAVIA,longchamp,"=""97133""",Longchamp Saint Barthélémy
+GUSTAVIA,longchamp_us,"=""97133""",Longchamp Saint Barthélémy
+Gustavia,man_truck_and_bus,"=""97133""",Hugues Marine
+St Barthelemy,national,"=""97133""",Gustavia Harbour
+St Jean,national,"=""97133""",Saint Barthelemy Airport
+Saint-Barthélemy,sixt,"=""97133""",Car Hire Saint-Barth/Pearl Beach Hotel | SIXT rent a car
+Saint-Barthelemy,sixt,"=""97133""",Car Hire Saint-Barthelemy Airport | SIXT rent a car

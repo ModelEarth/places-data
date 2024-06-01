@@ -1,8 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-240495,bluerhino,Circle K #4701597,,Carbondale,IL,,US,+1 618-549-3623,,,Blue Rhino,Q65681213
-80204,bluerhino,Kroger #714 - Louisville,,Carbondale,IL,,US,+1 618-457-5313,,,Blue Rhino,Q65681213
-41265,citi,ATM Circle K,,Carbondale,IL,,US,,,,Citibank,Q857063
-16875,dollar_general,Dollar General,,Carbondale,IL,,US,+1 618-732-9953,https://www.dollargeneral.com/store-directory/il/carbondale/16875,Mo-Su 08:00-22:00,Dollar General,Q145168
-https://local.fedex.com/#25233667,fedex,,,Carbondale,IL,,US,+1 800-463-3339,https://local.fedex.com/en-us/il/carbondale/mwack,,FedEx,Q459477
-,visa,,,CARBONDALE,IL,,US,,,,,
-,visa,,,CARBONDALE,IL,,US,,,,,
+240495,bluerhino,Circle K #4701597,,Carbondale,IL,62903,US,+1 618-549-3623,,,Blue Rhino,Q65681213
+80204,bluerhino,Kroger #714 - Louisville,,Carbondale,IL,62903,US,+1 618-457-5313,,,Blue Rhino,Q65681213
+41265,citi,ATM Circle K,,Carbondale,IL,62903,US,,,,Citibank,Q857063
+16875,dollar_general,Dollar General,,Carbondale,IL,62903,US,+1 618-732-9953,https://www.dollargeneral.com/store-directory/il/carbondale/16875,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25233667,fedex,,,Carbondale,IL,62903,US,+1 800-463-3339,https://local.fedex.com/en-us/il/carbondale/mwack,,FedEx,Q459477
+,visa,,,CARBONDALE,IL,62903,US,,,,,
+,visa,,,CARBONDALE,IL,62903,US,,,,,
+,visa,,,CARBONDALE,IL,62903,US,,,,,
+7d0ed2712750c9e98aad1bed4239703a,western_union,DOLLAR GENERAL #16875,,Carbondale,IL,62903,US,+1 618-732-9953,https://location.westernunion.com/us/il/carbondale/7d0ed2712750c9e98aad1bed4239703a,Mo-Su 08:00-22:00,Western Union,Q861042

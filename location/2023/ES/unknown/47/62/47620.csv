@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1001915,dia_es,,,Villanubla,,,ES,,,Mo-Sa 09:00-21:00,Dia,Q925132
-VLLT61,enterprise,Valladolid Airport,,Villanubla,,,ES,+34 983 99 80 02,,,Enterprise Rent-A-Car,Q17085454
-,visa,,,LAGUNA DE DUERO,,,ES,,,,,
-,visa,,,VALLADOLID,,,ES,,,,,
+1001915,dia_es,,,Villanubla,,47620,ES,,,Mo-Sa 09:00-21:00,Dia,Q925132
+VLLT61,enterprise,Valladolid Airport,,Villanubla,,47620,ES,+34 983 99 80 02,,,Enterprise Rent-A-Car,Q17085454
+,visa,,,LAGUNA DE DUERO,,47620,ES,,,,,
+,visa,,,VALLADOLID,,47620,ES,,,,,

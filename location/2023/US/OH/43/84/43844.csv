@@ -1,8 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1386466,usps,WARSAW,,WARSAW,OH,,US,+1 740-824-3414,,"Mo-Fr 08:00-11:30,12:30-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
-4384400000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,803 E MAIN ST,WARSAW,OH,,US,,,,United States Postal Service,Q668687
-4384400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,803 E MAIN ST,WARSAW,OH,,US,,,,United States Postal Service,Q668687
-4384400006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,803 E MAIN ST,WARSAW,OH,,US,,,,United States Postal Service,Q668687
-,visa,,,WARSAW,OH,,US,,,,,
-,visa,,,WARSAW,OH,,US,,,,,
-,visa,,,WARSWA,OH,,US,,,,,
+13980,dollar_general,Dollar General,,Warsaw,OH,43844,US,+1 740-824-0146,https://www.dollargeneral.com/store-directory/oh/warsaw/13980,Mo-Su 08:00-22:00,Dollar General,Q145168
+1386466,usps,WARSAW,,WARSAW,OH,43844,US,+1 740-824-3414,,"Mo-Fr 08:00-11:30,12:30-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
+4384400000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,803 E MAIN ST,WARSAW,OH,43844,US,,,,United States Postal Service,Q668687
+4384400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,803 E MAIN ST,WARSAW,OH,43844,US,,,,United States Postal Service,Q668687
+4384400006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,803 E MAIN ST,WARSAW,OH,43844,US,,,,United States Postal Service,Q668687
+,visa,,,WARSAW,OH,43844,US,,,,,
+,visa,,,WARSAW,OH,43844,US,,,,,
+,visa,,,WARSWA,OH,43844,US,,,,,

@@ -1,8 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1372320,usps,MC DONALD,,MC DONALD,OH,,US,+1 330-530-2887,,Mo-Fr 08:30-17:00; Sa 08:30-12:00,United States Postal Service,Q668687
-4443700000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,500 OHIO AVE,MCDONALD,OH,,US,,,,United States Postal Service,Q668687
-4443700001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,500 OHIO AVE,MCDONALD,OH,,US,,,,United States Postal Service,Q668687
-4443700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,500 OHIO AVE,MCDONALD,OH,,US,,,,United States Postal Service,Q668687
-4443700011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,500 OHIO AVE,MCDONALD,OH,,US,,,,United States Postal Service,Q668687
-,visa,,,MCDONALD,OH,,US,,,,,
-,visa,,,MC DONALD,OH,,US,,,,,
+10128,dollar_general,Dollar General,,Mcdonald,OH,44437,US,+1 234-421-2976,https://www.dollargeneral.com/store-directory/oh/mcdonald/10128,Mo-Su 08:00-22:00,Dollar General,Q145168
+12862914,shell,950 OHIO AVE,,MC DONALD,OH,44437,US,+1 330-530-0291,https://find.shell.com/us/fuel/12862914-950-ohio-ave,,Shell,Q110716465
+1372320,usps,MC DONALD,,MC DONALD,OH,44437,US,+1 330-530-2887,,Mo-Fr 08:30-17:00; Sa 08:30-12:00,United States Postal Service,Q668687
+4443700000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,500 OHIO AVE,MCDONALD,OH,44437,US,,,,United States Postal Service,Q668687
+4443700001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,500 OHIO AVE,MCDONALD,OH,44437,US,,,,United States Postal Service,Q668687
+4443700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,500 OHIO AVE,MCDONALD,OH,44437,US,,,,United States Postal Service,Q668687
+4443700011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,500 OHIO AVE,MCDONALD,OH,44437,US,,,,United States Postal Service,Q668687
+,visa,,,MCDONALD,OH,44437,US,,,,,
+,visa,,,MC DONALD,OH,44437,US,,,,,

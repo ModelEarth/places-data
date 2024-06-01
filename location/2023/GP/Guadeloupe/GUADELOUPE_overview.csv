@@ -1,44 +1,44 @@
 City,Place Name,Zipcode,Name
-Baie Mahault,audi,Rue Ferdinand Forest n/a 97122 Baie Mahault,unknown,Audi Center Guadeloupe
-LE GOSIER,e_leclerc,,unknown,Pliane
-SAINTE ROSE,e_leclerc,,unknown,Sainte Rose
-St Jean,fedex,,unknown,FedEx Station
-Baie Mahault,fedex,,unknown,FedEx Ship Center
-STE ROSE,visa,,unknown,unknown
-ST MARTIN,visa,,unknown,unknown
-BESANCON,visa,,unknown,unknown
-BELLEHERBE,visa,,unknown,unknown
-DAMPRICHARD,visa,,unknown,unknown
-JUSSEY,visa,,unknown,unknown
-BOUROGNE,visa,,unknown,unknown
-PETIT_BOURG,visa,,unknown,unknown
-BASSE TERRE,visa,,unknown,unknown
-POINTE A PITRE,visa,,unknown,unknown
-PETIT CANAL,visa,,unknown,unknown
-ANSE-BERTRAND,visa,,unknown,unknown
-PETIT-BOURG,visa,,unknown,unknown
-LE MOULE,visa,,unknown,unknown
-DESHAIES,visa,,unknown,unknown
-GOSIER,visa,,unknown,unknown
-SAINT JEAN,visa,,unknown,unknown
-LES ABYMES,visa,,unknown,unknown
-SAINT BARTHELEMY,visa,,unknown,unknown
-LE GOSIER,visa,,unknown,unknown
-SAINT MARTIN,visa,,unknown,unknown
-SAINTE-ROSE,visa,,unknown,unknown
-BAIE MAHAULT,visa,,unknown,unknown
-GRAND BOURG,visa,,unknown,unknown
-SAINT GILLES LES BAINS,visa,,unknown,unknown
-SAINT LOUIS,visa,,unknown,unknown
-SAINT FRANCOIS,visa,,unknown,unknown
-SAINTE-ANNE,visa,,unknown,unknown
-MORNE A L'EAU,visa,,unknown,unknown
-TERRE DE HAUT,visa,,unknown,unknown
-CAPESTERRE BELLE EAU,visa,,unknown,unknown
-PORT-LOUIS,visa,,unknown,unknown
-TROIS RIVIERES,visa,,unknown,unknown
-LE LAMENTIN,visa,,unknown,unknown
-BASSE-TERRE,visa,,unknown,unknown
-BOUILLANTE,visa,,unknown,unknown
-POINTE NOIRE,visa,,unknown,unknown
-SAINT-BARTHELEMY,visa,,unknown,unknown
+Baie Mahault,audi,"=""97122""",Audi Center Guadeloupe
+LE GOSIER,e_leclerc,"=""97190""",Pliane
+SAINTE ROSE,e_leclerc,"=""97115""",Sainte Rose
+St Jean,fedex,"=""99998""",FedEx Station
+Baie Mahault,fedex,"=""97122""",FedEx Ship Center
+STE ROSE,visa,"=""97115""",unknown
+ST MARTIN,visa,"=""97150""",unknown
+BESANCON,visa,"=""97126""",unknown
+BELLEHERBE,visa,"=""97118""",unknown
+DAMPRICHARD,visa,"=""97121""",unknown
+JUSSEY,visa,"=""97125""",unknown
+BOUROGNE,visa,"=""97190""",unknown
+PETIT_BOURG,visa,"=""97176""",unknown
+BASSE TERRE,visa,"=""97100""",unknown
+POINTE A PITRE,visa,"=""97133""",unknown
+PETIT CANAL,visa,"=""97122""",unknown
+ANSE-BERTRAND,visa,"=""97118""",unknown
+PETIT-BOURG,visa,"=""97122""",unknown
+LE MOULE,visa,"=""97116""",unknown
+DESHAIES,visa,"=""97100""",unknown
+GOSIER,visa,"=""97128""",unknown
+SAINT JEAN,visa,"=""97133""",unknown
+LES ABYMES,visa,"=""97190""",unknown
+SAINT BARTHELEMY,visa,"=""97133""",unknown
+LE GOSIER,visa,"=""97190""",unknown
+SAINT MARTIN,visa,"=""97150""",unknown
+SAINTE-ROSE,visa,"=""97110""",unknown
+BAIE MAHAULT,visa,"=""97122""",unknown
+GRAND BOURG,visa,"=""97180""",unknown
+SAINT GILLES LES BAINS,visa,"=""97425""",unknown
+SAINT LOUIS,visa,"=""97170""",unknown
+SAINT FRANCOIS,visa,"=""97131""",unknown
+SAINTE-ANNE,visa,"=""97160""",unknown
+MORNE A L'EAU,visa,"=""97117""",unknown
+TERRE DE HAUT,visa,"=""97122""",unknown
+CAPESTERRE BELLE EAU,visa,"=""97111""",unknown
+PORT-LOUIS,visa,"=""97110""",unknown
+TROIS RIVIERES,visa,"=""97110""",unknown
+LE LAMENTIN,visa,"=""97115""",unknown
+BASSE-TERRE,visa,"=""97130""",unknown
+BOUILLANTE,visa,"=""97117""",unknown
+POINTE NOIRE,visa,"=""97130""",unknown
+SAINT-BARTHELEMY,visa,"=""97122""",unknown

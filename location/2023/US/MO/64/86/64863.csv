@@ -1,13 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-0000869970,phillips_66_conoco_76,SOUTHWEST CITY STA,,SOUTH WEST CITY,MO,,US,+1 417-762-4050,,,Conoco,Q109341187
-0000871121,phillips_66_conoco_76,CORNER STONE ST,,SOUTH WEST CITY,MO,,US,+1 417-762-4262,,,Phillips 66,Q1656230
-1382318,usps,SOUTH WEST CITY,,SOUTH WEST CITY,MO,,US,+1 417-762-3300,,"Mo-Fr 09:30-12:30,13:00-16:00; Sa 11:00-12:30",United States Postal Service,Q668687
-6486300000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,214 S MAIN ST,SOUTHWEST CITY,MO,,US,,,,United States Postal Service,Q668687
-6486300001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,214 S MAIN ST,SOUTHWEST CITY,MO,,US,,,,United States Postal Service,Q668687
-6486300003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,214 S MAIN ST,SOUTHWEST CITY,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,SOUTHWEST CITY,MO,,US,,,,,
-,visa,,,SOUTHWEST CITY,MO,,US,,,,,
-,visa,,,SW CITY,MO,,US,,,,,
-,visa,,,SOUTHWEST CITY,MO,,US,,,,,
-,visa,,,SOUTHWEST CITY,MO,,US,,,,,
-,visa,,,SOUTHWEST CITY,MO,,US,,,,,
+9522,dollar_general,Dollar General,,South West City,MO,64863,US,+1 314-230-0435,https://www.dollargeneral.com/store-directory/mo/south-west-city/9522,Mo-Su 08:00-23:00,Dollar General,Q145168
+0000869970,phillips_66_conoco_76,SOUTHWEST CITY STA,,SOUTH WEST CITY,MO,64863,US,+1 417-762-4050,,,Conoco,Q109341187
+0000871121,phillips_66_conoco_76,CORNER STONE ST,,SOUTH WEST CITY,MO,64863,US,+1 417-762-4262,,,Phillips 66,Q1656230
+1382318,usps,SOUTH WEST CITY,,SOUTH WEST CITY,MO,64863,US,+1 417-762-3300,,"Mo-Fr 09:30-12:30,13:00-16:00; Sa 11:00-12:30",United States Postal Service,Q668687
+6486300000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,214 S MAIN ST,SOUTHWEST CITY,MO,64863,US,,,,United States Postal Service,Q668687
+6486300001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,214 S MAIN ST,SOUTHWEST CITY,MO,64863,US,,,,United States Postal Service,Q668687
+6486300003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,214 S MAIN ST,SOUTHWEST CITY,MO,64863,US,,,,United States Postal Service,Q668687
+,visa,,,SOUTHWEST CITY,MO,64863,US,,,,,
+,visa,,,SOUTHWEST CITY,MO,64863,US,,,,,
+,visa,,,SW CITY,MO,64863,US,,,,,
+,visa,,,SOUTHWEST CITY,MO,64863,US,,,,,
+,visa,,,SOUTHWEST CITY,MO,64863,US,,,,,
+,visa,,,SOUTHWEST CITY,MO,64863,US,,,,,
+eda00d3425af5b673f97d2381c39aab4,western_union,DOLLAR GENERAL #9522,,South West City,MO,64863,US,+1 314-230-0435,https://location.westernunion.com/us/mo/south-west-city/eda00d3425af5b673f97d2381c39aab4,Mo-Su 08:00-22:00,Western Union,Q861042

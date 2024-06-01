@@ -1,16 +1,18 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-202589,bluerhino,CASEY'S GENERAL STORE #2817,,GRISWOLD,IA,,US,+1 712-778-2110,,,Blue Rhino,Q65681213
-220824,bluerhino,Dollar General #20294,,GRISWOLD,IA,,US,+1 515-257-6924,,,Blue Rhino,Q65681213
-10607,cenex,Tiger Mart,,Griswold,IA,,US,+1 712-778-2660,,24/7,Cenex,Q62127191
-https://local.fedex.com/#25903049,fedex,,,Griswold,IA,,US,+1 800-463-3339,https://local.fedex.com/en-us/ia/griswold/omabi,,FedEx,Q459477
-Motorcraft3549USAEnglish,ford,"Wyman's Ford, Inc.",,Iowa,IA,,US,+1 712-778-2126,,,Ford,Q44294
-1365757,usps,GRISWOLD,,GRISWOLD,IA,,US,+1 712-778-2384,,"Mo-Fr 08:30-12:30,13:30-16:00; Sa 09:00-10:00",United States Postal Service,Q668687
-5153500002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,608 4TH ST,GRISWOLD,IA,,US,,,,United States Postal Service,Q668687
-5153500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,608 4TH ST,GRISWOLD,IA,,US,,,,United States Postal Service,Q668687
-5153500005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,608 4TH ST,GRISWOLD,IA,,US,,,,United States Postal Service,Q668687
-,visa,,,GRISWOLD,IA,,US,,,,,
-,visa,,,GRISWOLD,IA,,US,,,,,
-,visa,,,GRISWOLD,IA,,US,,,,,
-,visa,,,GRISWOLD,IA,,US,,,,,
-,visa,,,GRISWOLD,IA,,US,,,,,
-,visa,,,GRISWOLD,IA,,US,,,,,
+202589,bluerhino,CASEY'S GENERAL STORE #2817,,GRISWOLD,IA,51535,US,+1 712-778-2110,,,Blue Rhino,Q65681213
+220824,bluerhino,Dollar General #20294,,GRISWOLD,IA,51535,US,+1 515-257-6924,,,Blue Rhino,Q65681213
+10607,cenex,Tiger Mart,,Griswold,IA,51535,US,+1 712-778-2660,,24/7,Cenex,Q62127191
+20294,dollar_general,Dollar General,,Griswold,IA,51535,US,+1 515-257-6924,https://www.dollargeneral.com/store-directory/ia/griswold/20294,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25903049,fedex,,,Griswold,IA,51535,US,+1 800-463-3339,https://local.fedex.com/en-us/ia/griswold/omabi,,FedEx,Q459477
+Motorcraft3549USAEnglish,ford,"Wyman's Ford, Inc.",,Iowa,IA,51535,US,+1 712-778-2126,,,Ford,Q44294
+1365757,usps,GRISWOLD,,GRISWOLD,IA,51535,US,+1 712-778-2384,,"Mo-Fr 08:30-12:30,13:30-16:00; Sa 09:00-10:00",United States Postal Service,Q668687
+5153500002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,608 4TH ST,GRISWOLD,IA,51535,US,,,,United States Postal Service,Q668687
+5153500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,608 4TH ST,GRISWOLD,IA,51535,US,,,,United States Postal Service,Q668687
+5153500005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,608 4TH ST,GRISWOLD,IA,51535,US,,,,United States Postal Service,Q668687
+,visa,,,GRISWOLD,IA,51535,US,,,,,
+,visa,,,GRISWOLD,IA,51535,US,,,,,
+,visa,,,GRISWOLD,IA,51535,US,,,,,
+,visa,,,GRISWOLD,IA,51535,US,,,,,
+,visa,,,GRISWOLD,IA,51535,US,,,,,
+,visa,,,GRISWOLD,IA,51535,US,,,,,
+00f783937f044ad67e2e7318cc11fb95,western_union,DOLLAR GENERAL #20294,,Griswold,IA,51535,US,+1 515-257-6924,https://location.westernunion.com/us/ia/griswold/00f783937f044ad67e2e7318cc11fb95,Mo-Su 08:00-22:00,Western Union,Q861042

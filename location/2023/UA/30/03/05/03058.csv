@@ -1,11 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-UA428212,adidas,"дисконт-центр adidas, ТЦ ""Спектр"" | в магазині встановлено генератор",,Київ,30,,UA,+380 44 495 2905,"https://www.adidas.co.uk/storefront/UA428212-київ-вулиця-борщагівська-173187-дисконт-центр-adidas-тц-""спектр""-|-в-магазині-встановлено-генератор",,Adidas,Q3895
-,visa,,,KYIV,KYIV,,UA,,,,,
-,visa,,,KYIV,KYIVSKA,,UA,,,,,
-,visa,,,KYIV,KYIVSKA,,UA,,,,,
-d361fa047d7ec1d1418ca51916057284,western_union,OSCHADBANK,,Kyiv,KYIV,,UA,+380 44 363 9191,https://location.westernunion.com/ua/kyiv/kyiv/d361fa047d7ec1d1418ca51916057284,Mo-Fr 09:00-18:00,Western Union,Q861042
-88648da5d85605624113999e61f7d1c9,western_union,UKRGASBANK,,Kyiv,KYIV REGION,,UA,+380 44 494 4650,https://location.westernunion.com/ua/kyiv-region/kyiv/88648da5d85605624113999e61f7d1c9,Mo-Th 09:00-17:00; Fr 09:00-16:00,Western Union,Q861042
-c80748f4bcf3ba089c60821330910636,western_union,PRIVATBANK,,Kyiv,KYIV,,UA,+380 56 716 1131,https://location.westernunion.com/ua/kyiv/kyiv/c80748f4bcf3ba089c60821330910636,Mo-Fr 09:00-18:00; Sa 09:00-16:00,Western Union,Q861042
-1bc66fc7a535394716e8229e17725968,western_union,UKRGASBANK,,Kyiv,KYIV REGION,,UA,+380 44 494 4650,https://location.westernunion.com/ua/kyiv-region/kyiv/1bc66fc7a535394716e8229e17725968,Mo-Th 09:00-17:00; Fr 09:00-16:00,Western Union,Q861042
-6c95d2ff69a241146af60de4f0d17c41,western_union,FUIB,,Kyiv,KYIVSKA,,UA,+380 44 290 7290,https://location.westernunion.com/ua/kyivska/kyiv/6c95d2ff69a241146af60de4f0d17c41,Mo-Fr 09:00-19:00; Sa 08:30-19:30,Western Union,Q861042
-24e19afaaacf5687cdfa706808dc6e16,western_union,"OSCHADBANK, 10027",,Kyiv,KYIV,,UA,+380 44 363 9370,https://location.westernunion.com/ua/kyiv/kyiv/24e19afaaacf5687cdfa706808dc6e16,Mo-Fr 08:00-20:30; Sa 08:00-18:00,Western Union,Q861042
+UA428212,adidas,"дисконт-центр adidas, ТЦ ""Спектр"" | в магазині встановлено генератор",,Київ,30,03058,UA,+380 44 495 2905,"https://www.adidas.co.uk/storefront/UA428212-київ-вулиця-борщагівська-173187-дисконт-центр-adidas-тц-""спектр""-|-в-магазині-встановлено-генератор",,Adidas,Q3895
+,visa,,,KYIV,KYIV,03058,UA,,,,,
+,visa,,,KYIV,KYIVSKA,03058,UA,,,,,
+,visa,,,KYIV,KYIVSKA,03058,UA,,,,,
+d361fa047d7ec1d1418ca51916057284,western_union,OSCHADBANK,,Kyiv,KYIV,03058,UA,+380 44 363 9191,https://location.westernunion.com/ua/kyiv/kyiv/d361fa047d7ec1d1418ca51916057284,Mo-Fr 09:00-18:00,Western Union,Q861042
+88648da5d85605624113999e61f7d1c9,western_union,UKRGASBANK,,Kyiv,KYIV REGION,03058,UA,+380 44 494 4650,https://location.westernunion.com/ua/kyiv-region/kyiv/88648da5d85605624113999e61f7d1c9,Mo-Th 09:00-17:00; Fr 09:00-16:00,Western Union,Q861042
+c80748f4bcf3ba089c60821330910636,western_union,PRIVATBANK,,Kyiv,KYIV,03058,UA,+380 56 716 1131,https://location.westernunion.com/ua/kyiv/kyiv/c80748f4bcf3ba089c60821330910636,Mo-Fr 09:00-18:00; Sa 09:00-16:00,Western Union,Q861042
+1bc66fc7a535394716e8229e17725968,western_union,UKRGASBANK,,Kyiv,KYIV REGION,03058,UA,+380 44 494 4650,https://location.westernunion.com/ua/kyiv-region/kyiv/1bc66fc7a535394716e8229e17725968,Mo-Th 09:00-17:00; Fr 09:00-16:00,Western Union,Q861042
+6c95d2ff69a241146af60de4f0d17c41,western_union,FUIB,,Kyiv,KYIVSKA,03058,UA,+380 44 290 7290,https://location.westernunion.com/ua/kyivska/kyiv/6c95d2ff69a241146af60de4f0d17c41,Mo-Fr 09:00-19:00; Sa 08:30-19:30,Western Union,Q861042
+24e19afaaacf5687cdfa706808dc6e16,western_union,"OSCHADBANK, 10027",,Kyiv,KYIV,03058,UA,+380 44 363 9370,https://location.westernunion.com/ua/kyiv/kyiv/24e19afaaacf5687cdfa706808dc6e16,Mo-Fr 08:00-20:30; Sa 08:00-18:00,Western Union,Q861042

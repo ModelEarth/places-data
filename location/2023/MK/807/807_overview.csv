@@ -1,29 +1,29 @@
 City,Place Name,Zipcode,Name
-OHRID,visa,,unknown,unknown
-STRUGA,visa,,unknown,unknown
-STIP,visa,,unknown,unknown
-RESEN,visa,,unknown,unknown
-BITOLA,visa,,unknown,unknown
-CENTAR ZUPA,visa,,unknown,unknown
-DEBAR,visa,,unknown,unknown
-KICEVO,visa,,unknown,unknown
-GOSTIVAR,visa,,unknown,unknown
-PRILEP,visa,,unknown,unknown
-GEVGELIJA,visa,,unknown,unknown
-KAVADARCI,visa,,unknown,unknown
-BOGDANCI,visa,,unknown,unknown
-DEMIR KAPIJA,visa,,unknown,unknown
-SV.NIKOLE,visa,,unknown,unknown
-NEGOTINO,visa,,unknown,unknown
-TETOVO,visa,,unknown,unknown
-DOJRAN,visa,,unknown,unknown
-VALANDOVO,visa,,unknown,unknown
-VELES,visa,,unknown,unknown
-SKOPJE,visa,,unknown,unknown
-STRUMICA,visa,,unknown,unknown
-SVETI NIKOLE,visa,,unknown,unknown
-RADOVIS,visa,,unknown,unknown
-KUMANOVO,visa,,unknown,unknown
-PROBISTIP,visa,,unknown,unknown
-KOCANI,visa,,unknown,unknown
-VINICA,visa,,unknown,unknown
+OHRID,visa,"=""6000""",unknown
+STRUGA,visa,"=""6330""",unknown
+STIP,visa,"=""2000""",unknown
+RESEN,visa,"=""7310""",unknown
+BITOLA,visa,"=""1000""",unknown
+CENTAR ZUPA,visa,"=""1258""",unknown
+DEBAR,visa,"=""1250""",unknown
+KICEVO,visa,"=""6250""",unknown
+GOSTIVAR,visa,"=""1000""",unknown
+PRILEP,visa,"=""7500""",unknown
+GEVGELIJA,visa,"=""1480""",unknown
+KAVADARCI,visa,"=""1430""",unknown
+BOGDANCI,visa,"=""1480""",unknown
+DEMIR KAPIJA,visa,"=""1442""",unknown
+SV.NIKOLE,visa,"=""1440""",unknown
+NEGOTINO,visa,"=""1440""",unknown
+TETOVO,visa,"=""1200""",unknown
+DOJRAN,visa,"=""1487""",unknown
+VALANDOVO,visa,"=""2460""",unknown
+VELES,visa,"=""1400""",unknown
+SKOPJE,visa,"=""1000""",unknown
+STRUMICA,visa,"=""2400""",unknown
+SVETI NIKOLE,visa,"=""1000""",unknown
+RADOVIS,visa,"=""2420""",unknown
+KUMANOVO,visa,"=""1300""",unknown
+PROBISTIP,visa,"=""2210""",unknown
+KOCANI,visa,"=""2300""",unknown
+VINICA,visa,"=""2310""",unknown

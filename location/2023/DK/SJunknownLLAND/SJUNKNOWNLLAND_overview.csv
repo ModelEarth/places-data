@@ -1,80 +1,80 @@
 City,Place Name,Zipcode,Name
-R?DBY,visa,,unknown,unknown
-NYSTED,visa,,unknown,unknown
-HOLEBY,visa,,unknown,unknown
-DANNEMARE,visa,,unknown,unknown
-V?GGERL?SE,visa,,unknown,unknown
-S?LLESTED,visa,,unknown,unknown
-MARIBO,visa,,unknown,unknown
-NAKSKOV,visa,,unknown,unknown
-NYK?BING F,visa,,unknown,unknown
-SAKSK?BING,visa,,unknown,unknown
-HORSLUNDE,visa,,unknown,unknown
-N?RRE ALSLEV,visa,,unknown,unknown
-STUBBEK?BING,visa,,unknown,unknown
-ASKEBY,visa,,unknown,unknown
-VORDINGBORG,visa,,unknown,unknown
-STENSVED,visa,,unknown,unknown
-KALVEHAVE,visa,,unknown,unknown
-BORRE,visa,,unknown,unknown
-STEGE,visa,,unknown,unknown
-LUNDBY,visa,,unknown,unknown
-PR?ST?,visa,,unknown,unknown
-KARREBAEKSMINDE,visa,,unknown,unknown
-SK?LSK?R,visa,,unknown,unknown
-NAESTVED,visa,,unknown,unknown
-SANDVED,visa,,unknown,unknown
-KORS?R,visa,,unknown,unknown
-DALMOSE,visa,,unknown,unknown
-FUGLEBJERG,visa,,unknown,unknown
-HOLMEGAARD,visa,,unknown,unknown
-FAXE LADEPLADS,visa,,unknown,unknown
-R?NNEDE,visa,,unknown,unknown
-VEMMELEV,visa,,unknown,unknown
-FAXE,visa,,unknown,unknown
-HERLUFMAGLE,visa,,unknown,unknown
-SLAGELSE,visa,,unknown,unknown
-GLUMS?,visa,,unknown,unknown
-R?DVIG STEVNS,visa,,unknown,unknown
-HASLEV,visa,,unknown,unknown
-KARISE,visa,,unknown,unknown
-STORE HEDDINGE,visa,,unknown,unknown
-SOR?,visa,,unknown,unknown
-H?RLEV,visa,,unknown,unknown
-H?NG,visa,,unknown,unknown
-G?RLEV,visa,,unknown,unknown
-RINGSTED,visa,,unknown,unknown
-HERF?LGE,visa,,unknown,unknown
-DIANALUND,visa,,unknown,unknown
-BJAEVERSKOV,visa,,unknown,unknown
-K?GE,visa,,unknown,unknown
-STENLILLE,visa,,unknown,unknown
-BORUP,visa,,unknown,unknown
-LILLE SKENSVED,visa,,unknown,unknown
-SVEB?LLE,visa,,unknown,unknown
-KALUNDBORG,visa,,unknown,unknown
-VIBY SJAELLAND,visa,,unknown,unknown
-HAVDRUP,visa,,unknown,unknown
-LEJRE,visa,,unknown,unknown
-SOLR?D STRAND,visa,,unknown,unknown
-HVALS?,visa,,unknown,unknown
-JYDERUP,visa,,unknown,unknown
-T?LL?SE,visa,,unknown,unknown
-M?RK?V,visa,,unknown,unknown
-KARLSLUNDE,visa,,unknown,unknown
-REGSTRUP,visa,,unknown,unknown
-TUNE,visa,,unknown,unknown
-GREVE,visa,,unknown,unknown
-VIPPER?D,visa,,unknown,unknown
-ROSKILDE,visa,,unknown,unknown
-SVINNINGE,visa,,unknown,unknown
-HOLBAEK,visa,,unknown,unknown
-H?RVE,visa,,unknown,unknown
-KIRKE HYLLINGE,visa,,unknown,unknown
-ASNAES,visa,,unknown,unknown
-JYLLINGE,visa,,unknown,unknown
-VIG,visa,,unknown,unknown
-H?JBY,visa,,unknown,unknown
-NYK?BING SJ,visa,,unknown,unknown
-SJAELLANDS ODDE,visa,,unknown,unknown
-R?RVIG,visa,,unknown,unknown
+R?DBY,visa,"=""4970""",unknown
+NYSTED,visa,"=""4880""",unknown
+HOLEBY,visa,"=""4960""",unknown
+DANNEMARE,visa,"=""4983""",unknown
+V?GGERL?SE,visa,"=""4873""",unknown
+S?LLESTED,visa,"=""4920""",unknown
+MARIBO,visa,"=""4930""",unknown
+NAKSKOV,visa,"=""4900""",unknown
+NYK?BING F,visa,"=""4800""",unknown
+SAKSK?BING,visa,"=""4990""",unknown
+HORSLUNDE,visa,"=""4913""",unknown
+N?RRE ALSLEV,visa,"=""4840""",unknown
+STUBBEK?BING,visa,"=""4850""",unknown
+ASKEBY,visa,"=""4792""",unknown
+VORDINGBORG,visa,"=""4760""",unknown
+STENSVED,visa,"=""4773""",unknown
+KALVEHAVE,visa,"=""4771""",unknown
+BORRE,visa,"=""4791""",unknown
+STEGE,visa,"=""4780""",unknown
+LUNDBY,visa,"=""4750""",unknown
+PR?ST?,visa,"=""4720""",unknown
+KARREBAEKSMINDE,visa,"=""4736""",unknown
+SK?LSK?R,visa,"=""4230""",unknown
+NAESTVED,visa,"=""4700""",unknown
+SANDVED,visa,"=""4262""",unknown
+KORS?R,visa,"=""4220""",unknown
+DALMOSE,visa,"=""4261""",unknown
+FUGLEBJERG,visa,"=""4250""",unknown
+HOLMEGAARD,visa,"=""4684""",unknown
+FAXE LADEPLADS,visa,"=""4654""",unknown
+R?NNEDE,visa,"=""4683""",unknown
+VEMMELEV,visa,"=""4241""",unknown
+FAXE,visa,"=""4640""",unknown
+HERLUFMAGLE,visa,"=""4160""",unknown
+SLAGELSE,visa,"=""4200""",unknown
+GLUMS?,visa,"=""4171""",unknown
+R?DVIG STEVNS,visa,"=""4673""",unknown
+HASLEV,visa,"=""4690""",unknown
+KARISE,visa,"=""4653""",unknown
+STORE HEDDINGE,visa,"=""4660""",unknown
+SOR?,visa,"=""4180""",unknown
+H?RLEV,visa,"=""4652""",unknown
+H?NG,visa,"=""4270""",unknown
+G?RLEV,visa,"=""4281""",unknown
+RINGSTED,visa,"=""4100""",unknown
+HERF?LGE,visa,"=""4681""",unknown
+DIANALUND,visa,"=""4293""",unknown
+BJAEVERSKOV,visa,"=""4632""",unknown
+K?GE,visa,"=""4600""",unknown
+STENLILLE,visa,"=""4295""",unknown
+BORUP,visa,"=""4140""",unknown
+LILLE SKENSVED,visa,"=""4623""",unknown
+SVEB?LLE,visa,"=""4470""",unknown
+KALUNDBORG,visa,"=""4400""",unknown
+VIBY SJAELLAND,visa,"=""4130""",unknown
+HAVDRUP,visa,"=""4622""",unknown
+LEJRE,visa,"=""4320""",unknown
+SOLR?D STRAND,visa,"=""2680""",unknown
+HVALS?,visa,"=""4330""",unknown
+JYDERUP,visa,"=""4450""",unknown
+T?LL?SE,visa,"=""4340""",unknown
+M?RK?V,visa,"=""4440""",unknown
+KARLSLUNDE,visa,"=""2690""",unknown
+REGSTRUP,visa,"=""4420""",unknown
+TUNE,visa,"=""4030""",unknown
+GREVE,visa,"=""2670""",unknown
+VIPPER?D,visa,"=""4390""",unknown
+ROSKILDE,visa,"=""4000""",unknown
+SVINNINGE,visa,"=""4520""",unknown
+HOLBAEK,visa,"=""4300""",unknown
+H?RVE,visa,"=""4534""",unknown
+KIRKE HYLLINGE,visa,"=""4070""",unknown
+ASNAES,visa,"=""4550""",unknown
+JYLLINGE,visa,"=""4040""",unknown
+VIG,visa,"=""4560""",unknown
+H?JBY,visa,"=""4573""",unknown
+NYK?BING SJ,visa,"=""4500""",unknown
+SJAELLANDS ODDE,visa,"=""4583""",unknown
+R?RVIG,visa,"=""4581""",unknown

@@ -1,8 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-LT0507,hm,PC GO9,,Vilnius,,,LT,+370 5 250 3583,,Mo-Sa 10:00-20:00; Su 11:00-18:00,H&M,Q188326
-VNODS,marriott,"Hotel Pacai, a Member of Design Hotels™",,Vilnius,,,LT,+370 5 277 0000,https://www.marriott.com/VNODS,,Design Hotels,Q5264274
-N591881,united_colors_of_benetton,Benetton Vilnius,,VILNIUS,,,LT,+370 5 261 0018,,,United Colors of Benetton,Q817139
-,visa,,,VILNIUS,,,LT,,,,,
-,visa,,,VILNIUS,,,LT,,,,,
-,visa,,,VILNIUS,,,LT,,,,,
-,visa,,,VILNIUS,,,LT,,,,,
+LT0507,hm,PC GO9,,Vilnius,,01103,LT,+370 5 250 3583,,Mo-Sa 10:00-20:00; Su 11:00-18:00,H&M,Q188326
+190,lidl_lt,Lidl,,Vilnius,,01103,LT,,,,Lidl,Q151954
+VNODS,marriott,"Hotel Pacai, a Member of Design Hotels™",,Vilnius,,01103,LT,+370 5 277 0000,https://www.marriott.com/VNODS,,Design Hotels,Q5264274
+70711044,moneygram,TOP EXCHANGE,,VILNIUS,,01103,LT,+370 5 262 0907,,Mo-Fr 10:00-20:00; Sa-Su 11:00-18:00,MoneyGram,Q1944412
+N591881,united_colors_of_benetton,Benetton Vilnius,,VILNIUS,,01103,LT,+370 5 261 0018,,,United Colors of Benetton,Q817139
+,visa,,,VILNIUS,,01103,LT,,,,,
+,visa,,,VILNIUS,,01103,LT,,,,,
+,visa,,,VILNIUS,,01103,LT,,,,,
+,visa,,,VILNIUS,,01103,LT,,,,,

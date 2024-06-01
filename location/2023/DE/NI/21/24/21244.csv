@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA47341,audi,Autohaus Kuhn & Witte GmbH & Co. KG,"Lüneburger Straße 9, 21244 Buchholz",Buchholz,Lower Saxony,,DE,+49 4181 90800,,,Audi,Q23317
-801,das_futterhaus,Das Futterhaus Buchholz,,Buchholz,Lower Saxony,,DE,+49 4181 234833,,Mo-Fr 09:00-19:00; Sa 09:00-18:00,Das Futterhaus,Q1167914
-https://www.mediamarkt.de/de/store/buchholz-in-der-nordheide-275,media_markt_de,MediaMarkt Buchholz in der Nordheide,,Buchholz in der Nordheide,NI,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/buchholz-in-der-nordheide-275,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
-3219,orlen,STAR Tankstelle 325,,Buchholz,Lower Saxony,,DE,+49 4181 6418,,,star,Q109930371
-https://restaurants.subway.com/#14927364,subway,Subway,,Buchholz,NI,,DE,+49 4181 9994318,https://restaurants.subway.com/de/deutschland/ni/buchholz/lindenstrasse-2-10,Mo-Su 10:00-22:00,Subway,Q244457
+DEUA47341,audi,Autohaus Kuhn & Witte GmbH & Co. KG,"Lüneburger Straße 9, 21244 Buchholz",Buchholz,Lower Saxony,21244,DE,+49 4181 90800,,,Audi,Q23317
+801,das_futterhaus,Das Futterhaus Buchholz,,Buchholz,Lower Saxony,21244,DE,+49 4181 234833,,Mo-Fr 09:00-19:00; Sa 09:00-18:00,Das Futterhaus,Q1167914
+https://www.mediamarkt.de/de/store/buchholz-in-der-nordheide-275,media_markt_de,MediaMarkt Buchholz in der Nordheide,,Buchholz in der Nordheide,NI,21244,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/buchholz-in-der-nordheide-275,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
+3219,orlen,STAR Tankstelle 325,,Buchholz,Lower Saxony,21244,DE,+49 4181 6418,,,star,Q109930371
+https://restaurants.subway.com/#14927364,subway,Subway,,Buchholz,NI,21244,DE,+49 4181 9994318,https://restaurants.subway.com/de/deutschland/ni/buchholz/lindenstrasse-2-10,Mo-Su 10:00-22:00,Subway,Q244457

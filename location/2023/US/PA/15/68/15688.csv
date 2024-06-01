@@ -1,7 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25232252,fedex,,,Tarrs,PA,,US,+1 800-463-3339,https://local.fedex.com/en-us/pa/tarrs/csvsb,,FedEx,Q459477
-1384302,usps,TARRS,,TARRS,PA,,US,+1 724-696-4010,,Mo-Fr 08:00-12:00; Sa 08:00-11:30,United States Postal Service,Q668687
-1568800001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,980 STATE ROUTE 31,TARRS,PA,,US,,,,United States Postal Service,Q668687
-1568800004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,980 STATE ROUTE 31,TARRS,PA,,US,,,,United States Postal Service,Q668687
-1568800002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,980 STATE ROUTE 31,TARRS,PA,,US,,,,United States Postal Service,Q668687
-,visa,,,TARRS,PA,,US,,,,,
+16236,dollar_general,Dollar General,,Tarrs,PA,15688,US,+1 724-542-5090,https://www.dollargeneral.com/store-directory/pa/tarrs/16236,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25232252,fedex,,,Tarrs,PA,15688,US,+1 800-463-3339,https://local.fedex.com/en-us/pa/tarrs/csvsb,,FedEx,Q459477
+1384302,usps,TARRS,,TARRS,PA,15688,US,+1 724-696-4010,,Mo-Fr 08:00-12:00; Sa 08:00-11:30,United States Postal Service,Q668687
+1568800001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,980 STATE ROUTE 31,TARRS,PA,15688,US,,,,United States Postal Service,Q668687
+1568800004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,980 STATE ROUTE 31,TARRS,PA,15688,US,,,,United States Postal Service,Q668687
+1568800002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,980 STATE ROUTE 31,TARRS,PA,15688,US,,,,United States Postal Service,Q668687
+,visa,,,TARRS,PA,15688,US,,,,,
+12f2aabf9712a1b9135eb9e81fa445b0,western_union,DOLLAR GENERAL #16236,,Tarrs,PA,15688,US,+1 724-542-5090,https://location.westernunion.com/us/pa/tarrs/12f2aabf9712a1b9135eb9e81fa445b0,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,9 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-62306,little_free_library,Los Molinos Little Free Library #1 #62306 Los Molinos CA,,Los Molinos,CA,,US,,,,Little Free Library,Q6650101
-1370980,usps,LOS MOLINOS,,LOS MOLINOS,CA,,US,+1 530-384-1933,,"Mo-Fr 09:00-11:00,11:30-16:30",United States Postal Service,Q668687
-9605500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7865 STATE HIGHWAY 99E,LOS MOLINOS,CA,,US,,,,United States Postal Service,Q668687
-9605500005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7865 HIGHWAY 99 E,LOS MOLINOS,CA,,US,,,,United States Postal Service,Q668687
-9605500002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7865 STATE HIGHWAY 99E,LOS MOLINOS,CA,,US,,,,United States Postal Service,Q668687
-0000028977,valero,CROSSLANDS,,LOS MOLINOS,CA,,US,+1 530-384-2929,https://locations.valero.com/en-us/LocationDetails/Index/8215-CA-99/0000028977,,Valero,Q1283291
-,visa,,,LOS MOLINOS,CA,,US,,,,,
-,visa,,,LOS MOLINOS,CA,,US,,,,,
+10313,ace_hardware,Los Molinos Ace Hardware,,Los Molinos,CA,96055,US,+1 530-384-1250,,Mo-Fr 08:00-17:30; Sa 08:00-17:00; Su 09:00-16:00,Ace Hardware,Q4672981
+14507,dollar_general,Dollar General,,Los Molinos,CA,96055,US,+1 530-384-3830,https://www.dollargeneral.com/store-directory/ca/los-molinos/14507,Mo-Su 08:00-22:00,Dollar General,Q145168
+62306,little_free_library,Los Molinos Little Free Library #1 #62306 Los Molinos CA,,Los Molinos,CA,96055,US,,,,Little Free Library,Q6650101
+1370980,usps,LOS MOLINOS,,LOS MOLINOS,CA,96055,US,+1 530-384-1933,,"Mo-Fr 09:00-11:00,11:30-16:30",United States Postal Service,Q668687
+9605500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7865 STATE HIGHWAY 99E,LOS MOLINOS,CA,96055,US,,,,United States Postal Service,Q668687
+9605500005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7865 HIGHWAY 99 E,LOS MOLINOS,CA,96055,US,,,,United States Postal Service,Q668687
+9605500002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7865 STATE HIGHWAY 99E,LOS MOLINOS,CA,96055,US,,,,United States Postal Service,Q668687
+0000028977,valero,CROSSLANDS,,LOS MOLINOS,CA,96055,US,+1 530-384-2929,https://locations.valero.com/en-us/LocationDetails/Index/8215-CA-99/0000028977,,Valero,Q1283291
+,visa,,,LOS MOLINOS,CA,96055,US,,,,,
+,visa,,,LOS MOLINOS,CA,96055,US,,,,,
+ba3b99139c6bd6e09be8d25ec26d2ff5,western_union,DOLLAR GENERAL #14507,,Los Molinos,CA,96055,US,+1 530-384-3830,https://location.westernunion.com/us/ca/los-molinos/ba3b99139c6bd6e09be8d25ec26d2ff5,Mo-Su 08:00-22:00,Western Union,Q861042

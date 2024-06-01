@@ -1,73 +1,73 @@
 City,Place Name,Zipcode,Name
-Puerto,caltex,,unknown,Caltex Puerto
-Calayan,little_free_library,,unknown,Tugod Little Free Library #85298 Calayan Cagayan
-Tuguegarao City,mcdonalds_ph,BONIFACIO COR. AGUINALDO STS. TUGUEGARAO CITY CAGAYAN,unknown,TUGUEGARAO
-Tuguegarao City,mcdonalds_ph,BALZAIN ROAD TUGUEGARAO CITY,unknown,TANZA TUGUEGARAO
-Tuguegarao City,mcdonalds_ph,Enrile Avenue Across Dept Ed Carig Tuguegarao City Cagayan Valley,unknown,TUGUEGARAO CARIG
-Cagayan de Oro,nissan_europe,,unknown,NISSAN CAGAYAN DE ORO
-Tuguegarao,nissan_europe,,unknown,NISSAN TUGUEGARAO
-LAL LO,shell,,unknown,SH MAGAPIT LALLO CAGAYAN
-LASAM,shell,,unknown,SH CENTRO 1 LASAM CAGAYAN
-GATTARAN,shell,,unknown,SH CENTRO GATARAN CAGAYAN
-CAGAYAN,shell,,unknown,SH BULALA CAMALANIUGAN
-SOLANA CAGAYAN,shell,,unknown,SH SOLANA CAGAYAN
-TUGUEGARAO CITY,shell,,unknown,SH CAGGAY TUGUEGARAO CITY
-TUGUEGARAO CAGAYAN,shell,,unknown,SH CARIG SUR TUGUEGARAO
-APARRI,shell,,unknown,SH SMART GONZAGA
-BAGGAO,shell,,unknown,SH SN JOSE BAGGAO CAGAYAN
-Cagayan De Oro City,tobys_sports_ph,,unknown,Limketkai CDO
-TUGUEGARAO CITY,visa,,unknown,unknown
-APARRI,visa,,unknown,unknown
-TUGUEGARAO,visa,,unknown,unknown
-BAGGAO,visa,,unknown,unknown
-GATTARAN,visa,,unknown,unknown
-CAMALANIUGAN,visa,,unknown,unknown
-CAGAYAN DE ORO,visa,,unknown,unknown
-SOLANA,visa,,unknown,unknown
-SAN MANUEL,visa,,unknown,unknown
-SANCHEZ MIRA,visa,,unknown,unknown
-ABULUG,visa,,unknown,unknown
-KAUSWAGAN,visa,,unknown,unknown
-CAGAYAN DE ORO CITY,visa,,unknown,unknown
-MISAMIS ORIENTAL,visa,,unknown,unknown
-Baggao,western_union,,unknown,CLH TALLANG
-Tuguegarao City Capital,western_union,,unknown,SAM AND GAB DRY GOODS STORE
-Claveria,western_union,,unknown,MLI CLAVERIA CAGAYAN
-Santa Praxedes,western_union,,unknown,CLH STA PRAXEDES
-Sanchez Mira,western_union,,unknown,PETNET SANCHEZ MIRA
-Lasam,western_union,,unknown,PS MILEVA PAWSHOP LASAM CAGAYAN
-Pamplona,western_union,,unknown,CLH PAMPLONA CAGAYAN
-Aparri,western_union,,unknown,USSC SERVICE STORE - APARRI
-Abulug,western_union,,unknown,BLESSED ARNOLD PAWNSHOPS  INC
-Abulog,western_union,,unknown,USSC SERVICE STORE   ABULOG
-Ballesteros,western_union,,unknown,MILEVA PAWNSHOP - BALLESTEROS
-Allacapan,western_union,,unknown,MLI ALLACAPAN CAGAYAN
-Camalaniugan Dugo,western_union,,unknown,USSC SERVICE STORE   CAMALANIUGAN DUGO
-Lallo,western_union,,unknown,PFSI CAGAYAN-LAL-LO
-Tuao,western_union,,unknown,AMP SOLUTIONS AND FINANCIAL SE
-Camalaniugan,western_union,,unknown,MLI CAMALANIUGAN
-Piat,western_union,,unknown,PFSI CAGAYAN-PIAT
-Lal Lo,western_union,,unknown,CLH LAL LO
-Gattaran,western_union,,unknown,CLH NABACCAYAN
-Magapit,western_union,,unknown,MLI MAGAPIT CAGAYAN
-Santo Nino,western_union,,unknown,CLH FAIRE
-Sto Nino,western_union,,unknown,DAC MONEY REMITTANCE AND FOREX
-Sta Ana,western_union,,unknown,MILEVA PAWNSHOP - STA ANA
-Alcala,western_union,,unknown,PFSI CAGAYAN-ALCALA
-Santa Ana,western_union,,unknown,CLH STA  ANA   CAGAYAN
-Sta. Ana,western_union,,unknown,BDO NETWORK BANK CAGAYAN-STA. ANA
-Buguey,western_union,,unknown,CLH BUGUEY
-Solana,western_union,,unknown,PFSI CAGAYAN-SOLANA
-Tuguegarao,western_union,,unknown,CLH TUGUEGARAO 6
-Enrile,western_union,,unknown,CLH ENRILE
-Solana Cagayan,western_union,,unknown,RD PAWNSHOP SOLANA
-Amulung,western_union,,unknown,CLH AMULUNG
-Amulong,western_union,,unknown,PFSI CAGAYAN-AMULUNG
-Sta Teresita,western_union,,unknown,MLI STA TERESITA CAGAYAN
-Santa Teresita,western_union,,unknown,CLH STA  TERESITA
-East Ballesteros,western_union,,unknown,RD PAWNSHOP STA TERESITA 1
-Sta. Teresita,western_union,,unknown,PFSI CAGAYAN-STA. TERESITA
-Tuguegarao City,western_union,,unknown,EBIZ TUGUEGARAO
-Iguig,western_union,,unknown,BLESSED ARNOLD PAWNSHOPS  INC
-Gonzaga,western_union,,unknown,CLH BAUA
-Penablanca,western_union,,unknown,CLH CAMASI
+Puerto,caltex,unknown,Caltex Puerto
+Calayan,little_free_library,"=""3520""",Tugod Little Free Library #85298 Calayan Cagayan
+Tuguegarao City,mcdonalds_ph,unknown,TUGUEGARAO
+Tuguegarao City,mcdonalds_ph,unknown,TANZA TUGUEGARAO
+Tuguegarao City,mcdonalds_ph,unknown,TUGUEGARAO CARIG
+Cagayan de Oro,nissan_europe,"=""9000""",NISSAN CAGAYAN DE ORO
+Tuguegarao,nissan_europe,"=""3500""",NISSAN TUGUEGARAO
+LAL LO,shell,"=""3509""",SH MAGAPIT LALLO CAGAYAN
+LASAM,shell,"=""3524""",SH CENTRO 1 LASAM CAGAYAN
+GATTARAN,shell,"=""3508""",SH CENTRO GATARAN CAGAYAN
+CAGAYAN,shell,"=""3510""",SH BULALA CAMALANIUGAN
+SOLANA CAGAYAN,shell,"=""3503""",SH SOLANA CAGAYAN
+TUGUEGARAO CITY,shell,"=""3500""",SH CAGGAY TUGUEGARAO CITY
+TUGUEGARAO CAGAYAN,shell,"=""3500""",SH CARIG SUR TUGUEGARAO
+APARRI,shell,"=""3515""",SH SMART GONZAGA
+BAGGAO,shell,"=""3506""",SH SN JOSE BAGGAO CAGAYAN
+Cagayan De Oro City,tobys_sports_ph,"=""9000""",Limketkai CDO
+TUGUEGARAO CITY,visa,unknown,unknown
+APARRI,visa,unknown,unknown
+TUGUEGARAO,visa,"=""3500""",unknown
+BAGGAO,visa,unknown,unknown
+GATTARAN,visa,unknown,unknown
+CAMALANIUGAN,visa,unknown,unknown
+CAGAYAN DE ORO,visa,unknown,unknown
+SOLANA,visa,unknown,unknown
+SAN MANUEL,visa,unknown,unknown
+SANCHEZ MIRA,visa,unknown,unknown
+ABULUG,visa,unknown,unknown
+KAUSWAGAN,visa,unknown,unknown
+CAGAYAN DE ORO CITY,visa,unknown,unknown
+MISAMIS ORIENTAL,visa,unknown,unknown
+Baggao,western_union,"=""3506""",CLH TALLANG
+Tuguegarao City Capital,western_union,"=""2016""",SAM AND GAB DRY GOODS STORE
+Claveria,western_union,"=""9004""",MLI CLAVERIA CAGAYAN
+Santa Praxedes,western_union,"=""3521""",CLH STA PRAXEDES
+Sanchez Mira,western_union,"=""3518""",PETNET SANCHEZ MIRA
+Lasam,western_union,"=""3524""",PS MILEVA PAWSHOP LASAM CAGAYAN
+Pamplona,western_union,"=""3522""",CLH PAMPLONA CAGAYAN
+Aparri,western_union,"=""3515""",USSC SERVICE STORE - APARRI
+Abulug,western_union,"=""3517""",BLESSED ARNOLD PAWNSHOPS  INC
+Abulog,western_union,"=""3517""",USSC SERVICE STORE   ABULOG
+Ballesteros,western_union,"=""3516""",MILEVA PAWNSHOP - BALLESTEROS
+Allacapan,western_union,"=""3523""",MLI ALLACAPAN CAGAYAN
+Camalaniugan Dugo,western_union,"=""3510""",USSC SERVICE STORE   CAMALANIUGAN DUGO
+Lallo,western_union,"=""3509""",PFSI CAGAYAN-LAL-LO
+Tuao,western_union,"=""3528""",AMP SOLUTIONS AND FINANCIAL SE
+Camalaniugan,western_union,"=""3510""",MLI CAMALANIUGAN
+Piat,western_union,"=""3527""",PFSI CAGAYAN-PIAT
+Lal Lo,western_union,"=""3509""",CLH LAL LO
+Gattaran,western_union,"=""3508""",CLH NABACCAYAN
+Magapit,western_union,"=""3509""",MLI MAGAPIT CAGAYAN
+Santo Nino,western_union,"=""3525""",CLH FAIRE
+Sto Nino,western_union,"=""3525""",DAC MONEY REMITTANCE AND FOREX
+Sta Ana,western_union,"=""3514""",MILEVA PAWNSHOP - STA ANA
+Alcala,western_union,"=""3507""",PFSI CAGAYAN-ALCALA
+Santa Ana,western_union,"=""3514""",CLH STA  ANA   CAGAYAN
+Sta. Ana,western_union,"=""3514""",BDO NETWORK BANK CAGAYAN-STA. ANA
+Buguey,western_union,"=""3511""",CLH BUGUEY
+Solana,western_union,"=""3503""",PFSI CAGAYAN-SOLANA
+Tuguegarao,western_union,"=""3500""",CLH TUGUEGARAO 6
+Enrile,western_union,"=""3501""",CLH ENRILE
+Solana Cagayan,western_union,"=""3503""",RD PAWNSHOP SOLANA
+Amulung,western_union,"=""3505""",CLH AMULUNG
+Amulong,western_union,"=""3505""",PFSI CAGAYAN-AMULUNG
+Sta Teresita,western_union,"=""3512""",MLI STA TERESITA CAGAYAN
+Santa Teresita,western_union,"=""3512""",CLH STA  TERESITA
+East Ballesteros,western_union,"=""3515""",RD PAWNSHOP STA TERESITA 1
+Sta. Teresita,western_union,"=""3512""",PFSI CAGAYAN-STA. TERESITA
+Tuguegarao City,western_union,"=""3500""",EBIZ TUGUEGARAO
+Iguig,western_union,"=""3504""",BLESSED ARNOLD PAWNSHOPS  INC
+Gonzaga,western_union,"=""3513""",CLH BAUA
+Penablanca,western_union,"=""3502""",CLH CAMASI

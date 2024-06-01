@@ -1,11 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-214614,bluerhino,Par Mar #178 (Valero),,Reedsville,WV,,US,+1 304-980-2620,,,Blue Rhino,Q65681213
-44763,citi,ATM CLEAR MOUNTAIN BANK 05,,Reedsville,WV,,US,,,,Citibank,Q857063
-https://local.fedex.com/#25230929,fedex,,,Reedsville,WV,,US,+1 800-463-3339,https://local.fedex.com/en-us/wv/reedsville/mgwca,,FedEx,Q459477
-https://restaurants.subway.com/#14904936,subway,Subway,,Reedsville Preston,WV,,US,+1 304-864-3500,https://restaurants.subway.com/united-states/wv/reedsville/237-n-robert-stone-way,Mo-Su 08:00-21:00,Subway,Q244457
-1379029,usps,REEDSVILLE,,REEDSVILLE,WV,,US,+1 304-864-3885,,"Mo-Fr 08:00-12:00,13:00-16:00; Sa 09:00-11:00",United States Postal Service,Q668687
-2654700000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,13275 VETERANS MEMORIAL HWY,REEDSVILLE,WV,,US,,,,United States Postal Service,Q668687
-2654700001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13275 VETERANS MEMORIAL HWY,REEDSVILLE,WV,,US,,,,United States Postal Service,Q668687
-2654700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13275 VETERANS MEMORIAL HWY,REEDSVILLE,WV,,US,,,,United States Postal Service,Q668687
-,visa,,,REEDSVILLE,WV,,US,,,,,
-,visa,,,REEDSVILLE,WV,,US,,,,,
+214614,bluerhino,Par Mar #178 (Valero),,Reedsville,WV,26547,US,+1 304-980-2620,,,Blue Rhino,Q65681213
+44763,citi,ATM CLEAR MOUNTAIN BANK 05,,Reedsville,WV,26547,US,,,,Citibank,Q857063
+60467f5c-a31b-46a8-959c-ccb619dea70f,dairy_queen_us,87 N Robert Stone Way,,Reedsville,WV,26547,US,+1 304-864-3801,https://www.dairyqueen.com/locations/wv/reedsville/87-n-robert-stone-way/2655,,DQ Grill & Chill,Q1141226
+9146,dollar_general,Dollar General,,Reedsville,WV,26547,US,+1 681-441-0757,https://www.dollargeneral.com/store-directory/wv/reedsville/9146,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25230929,fedex,,,Reedsville,WV,26547,US,+1 800-463-3339,https://local.fedex.com/en-us/wv/reedsville/mgwca,,FedEx,Q459477
+https://restaurants.subway.com/#14904936,subway,Subway,,Reedsville Preston,WV,26547,US,+1 304-864-3500,https://restaurants.subway.com/united-states/wv/reedsville/237-n-robert-stone-way,Mo-Su 08:00-21:00,Subway,Q244457
+1379029,usps,REEDSVILLE,,REEDSVILLE,WV,26547,US,+1 304-864-3885,,"Mo-Fr 08:00-12:00,13:00-16:00; Sa 09:00-11:00",United States Postal Service,Q668687
+2654700000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,13275 VETERANS MEMORIAL HWY,REEDSVILLE,WV,26547,US,,,,United States Postal Service,Q668687
+2654700001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13275 VETERANS MEMORIAL HWY,REEDSVILLE,WV,26547,US,,,,United States Postal Service,Q668687
+2654700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13275 VETERANS MEMORIAL HWY,REEDSVILLE,WV,26547,US,,,,United States Postal Service,Q668687
+0000029780,valero,Par Mar 178,,Reedsville,WV,26547,US,+1 304-980-2620,https://locations.valero.com/en-us/LocationDetails/Index/12016-N-MOUNTAINEER-HWY/0000029780,,Valero,Q1283291
+,visa,,,REEDSVILLE,WV,26547,US,,,,,
+,visa,,,REEDSVILLE,WV,26547,US,,,,,
+,visa,,,REEDSVILLE,WV,26547,US,,,,,
+3589c9004f65b97c19637aab58529189,western_union,DOLLAR GENERAL #9146,,Reedsville,WV,26547,US,+1 681-441-0757,https://location.westernunion.com/us/wv/reedsville/3589c9004f65b97c19637aab58529189,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,39 +1,39 @@
 City,Place Name,Zipcode,Name
-Požega,a1_hr,,unknown,A1 centar Požega
-RIJEKA,aveda,,unknown,PERMAN D.O.O.
-Požega,deichmann,,unknown,DEICHMANN poslovnicu Požega Zagrebačka Ulica 52
-unknown,pepco,,unknown,Pepco
-unknown,skoda,,unknown,Zubak Grupa d.o.o. Poslovnica Požega
-Vukovar,spar_hr,,unknown,SPAR supermarket Vukovar
-Čepin,spar_hr,,unknown,SPAR supermarket Čepin
-Osijek,spar_hr,,unknown,SPAR supermarket Osijek Strossmayerova
-Požega,spar_hr,,unknown,SPAR supermarket Požega
-Slavonski Brod,spar_hr,,unknown,SPAR supermarket Slavonski Brod Svačićeva
-Valpovo,spar_hr,,unknown,SPAR supermarket Valpovo
-Vinkovci,spar_hr,,unknown,SPAR supermarket Vinkovci
-Đakovo,spar_hr,,unknown,SPAR supermarket Đakovo
-Orahovica,spar_hr,,unknown,SPAR supermarket Orahovica
-Pakrac,spar_hr,,unknown,SPAR supermarket Pakrac
-Suhopolje,spar_hr,,unknown,SPAR supermarket Suhopolje
-Daruvar,spar_hr,,unknown,SPAR supermarket Daruvar
-Pleternica,spar_hr,,unknown,SPAR supermarket Pleternica
-Našice,spar_hr,,unknown,SPAR supermarket Našice
-"Požega, Supernova",tedi,,unknown,TEDI Poslovanje d.o.o.
-"Požega, Shopping Capitol",tedi,,unknown,TEDI Poslovanje d.o.o.
-POZEGA,visa,,unknown,unknown
-LIPIK,visa,,unknown,unknown
-PAKRAC,visa,,unknown,unknown
-PLETERNICA,visa,,unknown,unknown
-POŽEGA,visa,,unknown,unknown
-KUTJEVO,visa,,unknown,unknown
-Chaglin,western_union,,unknown,HRVATSKA POSTA
-Pleternica,western_union,,unknown,FINA PLETERNICA
-Jaksic,western_union,,unknown,HRVATSKA POSTA
-Kaptol,western_union,,unknown,HRVATSKA POSTA
-Kutjevo,western_union,,unknown,FINA KUTJEVO
-Velika,western_union,,unknown,HRVATSKA POSTA
-Pozhega,western_union,,unknown,HRVATSKA POSTA
-Brestovac,western_union,,unknown,HRVATSKA POSTA
-Pakrac,western_union,,unknown,HRVATSKA POSTA
-Lipik,western_union,,unknown,HRVATSKA POSTA
-Poljana,western_union,,unknown,HRVATSKA POSTA
+Požega,a1_hr,unknown,A1 centar Požega
+RIJEKA,aveda,"=""51100""",PERMAN D.O.O.
+Požega,deichmann,"=""34000""",DEICHMANN poslovnicu Požega Zagrebačka Ulica 52
+unknown,pepco,unknown,Pepco
+unknown,skoda,"=""34000""",Zubak Grupa d.o.o. Poslovnica Požega
+Vukovar,spar_hr,"=""32000""",SPAR supermarket Vukovar
+Čepin,spar_hr,"=""31431""",SPAR supermarket Čepin
+Osijek,spar_hr,"=""31000""",SPAR supermarket Osijek Strossmayerova
+Požega,spar_hr,"=""34000""",SPAR supermarket Požega
+Slavonski Brod,spar_hr,"=""35000""",SPAR supermarket Slavonski Brod Svačićeva
+Valpovo,spar_hr,"=""31550""",SPAR supermarket Valpovo
+Vinkovci,spar_hr,"=""32100""",SPAR supermarket Vinkovci
+Đakovo,spar_hr,"=""31400""",SPAR supermarket Đakovo
+Orahovica,spar_hr,"=""33515""",SPAR supermarket Orahovica
+Pakrac,spar_hr,"=""34550""",SPAR supermarket Pakrac
+Suhopolje,spar_hr,"=""33410""",SPAR supermarket Suhopolje
+Daruvar,spar_hr,"=""43500""",SPAR supermarket Daruvar
+Pleternica,spar_hr,"=""34310""",SPAR supermarket Pleternica
+Našice,spar_hr,"=""31500""",SPAR supermarket Našice
+"Požega, Supernova",tedi,"=""34000""",TEDI Poslovanje d.o.o.
+"Požega, Shopping Capitol",tedi,"=""34000""",TEDI Poslovanje d.o.o.
+POZEGA,visa,"=""34000""",unknown
+LIPIK,visa,"=""34551""",unknown
+PAKRAC,visa,"=""34550""",unknown
+PLETERNICA,visa,"=""34310""",unknown
+POŽEGA,visa,"=""34000""",unknown
+KUTJEVO,visa,"=""34340""",unknown
+Chaglin,western_union,"=""34350""",HRVATSKA POSTA
+Pleternica,western_union,"=""34310""",FINA PLETERNICA
+Jaksic,western_union,"=""34308""",HRVATSKA POSTA
+Kaptol,western_union,"=""34334""",HRVATSKA POSTA
+Kutjevo,western_union,"=""34340""",FINA KUTJEVO
+Velika,western_union,"=""34330""",HRVATSKA POSTA
+Pozhega,western_union,"=""34000""",HRVATSKA POSTA
+Brestovac,western_union,"=""34322""",HRVATSKA POSTA
+Pakrac,western_union,"=""34550""",HRVATSKA POSTA
+Lipik,western_union,"=""34551""",HRVATSKA POSTA
+Poljana,western_union,"=""34543""",HRVATSKA POSTA

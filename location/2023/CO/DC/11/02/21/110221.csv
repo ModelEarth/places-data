@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CO516381,adidas,"adidas Originals Store Bogota, Centro Comercial Andino",,Bogota,DC,,CO,+57 318 7344121,https://www.adidas.co.uk/storefront/CO516381-bogota-carrera-11-#82-71-l274-adidas-originals-store-bogota-centro-comercial-andino,,Adidas,Q3895
-CO518835,adidas,adidas Brand Center Bogota,,Bogota,DC,,CO,,https://www.adidas.co.uk/storefront/CO518835-bogota-calle-82-13---20-adidas-brand-center-bogota,,Adidas,Q3895
-https://local.fedex.com/#25995977,fedex,Centro de Envío FedEx,,Bogota,Bogota D.C.,,CO,+57 1 800 0110339,https://local.fedex.com/es-co/bogota/bogq,,FedEx,Q459477
-https://local.fedex.com/#14698988,fedex,Centro de Envío FedEx,,Bogota,Bogota D.C.,,CO,+57 1 800 0110339,https://local.fedex.com/es-co/bogota/bogc,,FedEx,Q459477
-https://local.fedex.com/#14698989,fedex,Centro de Envío FedEx,,Bogota,Bogota D.C.,,CO,+57 1 800 0110339,https://local.fedex.com/es-co/bogota/bogb,,FedEx,Q459477
-GS00112043,mercedes_benz,Motores y Maquinas S.A.,,Bogotá,Bogotá,,CO,,,Mo-Fr 08:00-17:00; Sa 08:00-13:00,Mercedes-Benz,Q36008
-2873,orangetheory_fitness,Bogota 72,,Bogota,Bogotá,,CO,5717047100,,,Orangetheory Fitness,Q25005163
+CO516381,adidas,"adidas Originals Store Bogota, Centro Comercial Andino",,Bogota,DC,110221,CO,+57 318 7344121,https://www.adidas.co.uk/storefront/CO516381-bogota-carrera-11-#82-71-l274-adidas-originals-store-bogota-centro-comercial-andino,,Adidas,Q3895
+CO518835,adidas,adidas Brand Center Bogota,,Bogota,DC,110221,CO,,https://www.adidas.co.uk/storefront/CO518835-bogota-calle-82-13---20-adidas-brand-center-bogota,,Adidas,Q3895
+https://local.fedex.com/#25995977,fedex,Centro de Envío FedEx,,Bogota,Bogota D.C.,110221,CO,+57 1 800 0110339,https://local.fedex.com/es-co/bogota/bogq,,FedEx,Q459477
+https://local.fedex.com/#14698988,fedex,Centro de Envío FedEx,,Bogota,Bogota D.C.,110221,CO,+57 1 800 0110339,https://local.fedex.com/es-co/bogota/bogc,,FedEx,Q459477
+https://local.fedex.com/#14698989,fedex,Centro de Envío FedEx,,Bogota,Bogota D.C.,110221,CO,+57 1 800 0110339,https://local.fedex.com/es-co/bogota/bogb,,FedEx,Q459477
+GS00112043,mercedes_benz,Motores y Maquinas S.A.,,Bogotá,Bogotá,110221,CO,,,Mo-Fr 08:00-17:00; Sa 08:00-13:00,Mercedes-Benz,Q36008
+2873,orangetheory_fitness,Bogota 72,,Bogota,Bogotá,110221,CO,5717047100,,,Orangetheory Fitness,Q25005163

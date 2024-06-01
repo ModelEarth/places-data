@@ -1,10 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-156319,marathon_petroleum_us,FASTWAY FUEL MART,,STEARNS,KY,,US,+1 606-376-7400,,,Marathon,Q458363
-8002328901,sunoco_us,Sunoco,,STEARNS,KY,,US,,,,Sunoco,Q1423218
-1383478,usps,STEARNS,,STEARNS,KY,,US,+1 606-588-6009,,"Mo-Fr 08:30-12:30,13:30-16:00; Sa 09:30-12:00",United States Postal Service,Q668687
-4264700000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2539 S HIGHWAY 1651,STEARNS,KY,,US,,,,United States Postal Service,Q668687
-4264700001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2539 S HIGHWAY 1651,STEARNS,KY,,US,,,,United States Postal Service,Q668687
-4264700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2539 S HIGHWAY 1651,STEARNS,KY,,US,,,,United States Postal Service,Q668687
-,visa,,,STEARNS,KY,,US,,,,,
-,visa,,,STERNS,KY,,US,,,,,
-,visa,,,STEARNS,KY,,US,,,,,
+18342,dollar_general,Dollar General,,Stearns,KY,42647,US,+1 859-286-7681,https://www.dollargeneral.com/store-directory/ky/stearns/18342,Mo-Su 08:00-23:00,Dollar General,Q145168
+156319,marathon_petroleum_us,FASTWAY FUEL MART,,STEARNS,KY,42647,US,+1 606-376-7400,,,Marathon,Q458363
+8002328901,sunoco_us,Sunoco,,STEARNS,KY,42647,US,,,,Sunoco,Q1423218
+1383478,usps,STEARNS,,STEARNS,KY,42647,US,+1 606-588-6009,,"Mo-Fr 08:30-12:30,13:30-16:00; Sa 09:30-12:00",United States Postal Service,Q668687
+4264700000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2539 S HIGHWAY 1651,STEARNS,KY,42647,US,,,,United States Postal Service,Q668687
+4264700001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2539 S HIGHWAY 1651,STEARNS,KY,42647,US,,,,United States Postal Service,Q668687
+4264700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2539 S HIGHWAY 1651,STEARNS,KY,42647,US,,,,United States Postal Service,Q668687
+,visa,,,STEARNS,KY,42647,US,,,,,
+,visa,,,STERNS,KY,42647,US,,,,,
+,visa,,,STEARNS,KY,42647,US,,,,,
+deb0bc2836c41613c161620d1a1cc529,western_union,DOLLAR GENERAL #18342,,Stearns,KY,42647,US,+1 859-286-7681,https://location.westernunion.com/us/ky/stearns/deb0bc2836c41613c161620d1a1cc529,Mo-Su 08:00-22:00,Western Union,Q861042

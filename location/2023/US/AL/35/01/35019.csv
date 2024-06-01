@@ -1,5 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1353873,usps,BAILEYTON,,BAILEYTON,AL,,US,+1 256-796-7240,,"Mo-Fr 09:00-12:00,13:00-16:00; Sa 07:30-10:30",United States Postal Service,Q668687
-3501900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,12125 AL HIGHWAY 69 N,BAILEYTON,AL,,US,,,,United States Postal Service,Q668687
-3501900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,12125 AL HIGHWAY 69 N,BAILEYTON,AL,,US,,,,United States Postal Service,Q668687
-3501900001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,12125 AL HIGHWAY 69 N,BAILEYTON,AL,,US,,,,United States Postal Service,Q668687
+6138,dollar_general,Dollar General,,Baileyton,AL,35019,US,+1 256-507-9411,https://www.dollargeneral.com/store-directory/al/baileyton/6138,Mo-Su 08:00-22:00,Dollar General,Q145168
+1353873,usps,BAILEYTON,,BAILEYTON,AL,35019,US,+1 256-796-7240,,"Mo-Fr 09:00-12:00,13:00-16:00; Sa 07:30-10:30",United States Postal Service,Q668687
+3501900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,12125 AL HIGHWAY 69 N,BAILEYTON,AL,35019,US,,,,United States Postal Service,Q668687
+3501900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,12125 AL HIGHWAY 69 N,BAILEYTON,AL,35019,US,,,,United States Postal Service,Q668687
+3501900001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,12125 AL HIGHWAY 69 N,BAILEYTON,AL,35019,US,,,,United States Postal Service,Q668687
+90db8f8d1b97415ca66145a3285300f1,western_union,DOLLAR GENERAL #6138,,Baileyton,AL,35019,US,+1 256-507-9411,https://location.westernunion.com/us/al/baileyton/90db8f8d1b97415ca66145a3285300f1,Mo-Su 08:00-22:00,Western Union,Q861042

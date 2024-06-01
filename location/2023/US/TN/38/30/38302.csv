@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-59947,citi,ATM Hucks,,Jackson,TN,,US,,,,Citibank,Q857063
-,visa,,,CAMDEN,TN,,US,,,,,
-,visa,,,JACKSON,TN,,US,,,,,
+59947,citi,ATM Hucks,,Jackson,TN,38302,US,,,,Citibank,Q857063
+,visa,,,CAMDEN,TN,38302,US,,,,,
+,visa,,,JACKSON,TN,38302,US,,,,,

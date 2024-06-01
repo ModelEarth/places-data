@@ -1,68 +1,68 @@
 City,Place Name,Zipcode,Name
-Lyon,adidas,,unknown,adidas Store Lyon
-Lyon,apple,,unknown,Apple Confluence
-Bethune,avis,,unknown,Avis France Bethune
-Le Havre,avis,,unknown,Avis France Le Havre
-SALLANCHES,cigusto_fr,,unknown,CIGUSTO SALLANCHES
-SALAISE SUR SANNE,cigusto_fr,,unknown,CIGUSTO SALAISE-SUR-SANNE
-BASSENS,cigusto_fr,,unknown,CIGUSTO CHAMBERY BASSENS
-CALUIRE-ET-CUIRE,cigusto_fr,,unknown,CIGUSTO CALUIRE-ET-CUIRE
-BOURGOIN JALLIEU,cigusto_fr,,unknown,CIGUSTO BOURGOIN-JALLIEU
-BOURG EN BRESSE,cigusto_fr,,unknown,CIGUSTO BOURG EN BRESSE
-EPAGNY METZ TESSY,cigusto_fr,,unknown,CIGUSTO ANNECY - EPAGNY
-ANNECY,cigusto_fr,,unknown,CIGUSTO ANNECY
-Rennes,hugo_boss,,unknown,BOSS Menswear Shop / Casual
-Lyon Part Dieu Cedex 03,hugo_boss,,unknown,BOSS Shoes & Accessories Shop
-Lyon Cedex 03,hugo_boss,,unknown,BOSS Menswear Shop
-Lyon,hugo_boss,,unknown,BOSS Store
-BRON,hugo_boss,,unknown,BOSS Menswear Shop
-Lyon Bron Cedex,hugo_boss,,unknown,BOSS Shoes & Accessories Shop
-TAPONAS,shell,,unknown,TAPONAS A6
-Lyon,vans,,unknown,VANS Store Lyon
-LYON,visa,,unknown,unknown
-CONDRIEU,visa,,unknown,unknown
-GIVORS,visa,,unknown,unknown
-ST SYMPHORIEN SUR COISE,visa,,unknown,unknown
-CHAPONNAY,visa,,unknown,unknown
-BRIGNAIS,visa,,unknown,unknown
-MIONS,visa,,unknown,unknown
-CORBAS,visa,,unknown,unknown
-ST GENIS LAVAL,visa,,unknown,unknown
-ST PRIEST,visa,,unknown,unknown
-PIERRE BENITE,visa,,unknown,unknown
-VENISSIEUX,visa,,unknown,unknown
-ST BONNET DE MURE,visa,,unknown,unknown
-ST FONS,visa,,unknown,unknown
-OULLINS,visa,,unknown,unknown
-GREZIEU LA VARENNE,visa,,unknown,unknown
-STE FOY LES LYON,visa,,unknown,unknown
-FRANCHEVILLE,visa,,unknown,unknown
-CHASSIEU,visa,,unknown,unknown
-CRAPONNE,visa,,unknown,unknown
-BRON,visa,,unknown,unknown
-TASSIN LA DEMI LUNE,visa,,unknown,unknown
-VILLEURBANNE,visa,,unknown,unknown
-ECULLY,visa,,unknown,unknown
-CHARBONNIERES LES BAINS,visa,,unknown,unknown
-DECINES CHARPIEU,visa,,unknown,unknown
-LA TOUR DE SALVAGNY,visa,,unknown,unknown
-MEYZIEU,visa,,unknown,unknown
-VAULX EN VELIN,visa,,unknown,unknown
-CHAMPAGNE AU MONT D OR,visa,,unknown,unknown
-CALUIRE ET CUIRE,visa,,unknown,unknown
-L ARBRESLE,visa,,unknown,unknown
-RILLIEUX LA PAPE,visa,,unknown,unknown
-CIVRIEUX D AZERGUES,visa,,unknown,unknown
-TARARE,visa,,unknown,unknown
-NEUVILLE SUR SAONE,visa,,unknown,unknown
-ST GERMAIN AU MONT D OR,visa,,unknown,unknown
-GENAY,visa,,unknown,unknown
-ANSE,visa,,unknown,unknown
-AMPLEPUIS,visa,,unknown,unknown
-LIMAS,visa,,unknown,unknown
-VILLEFRANCHE SUR SAONE,visa,,unknown,unknown
-THIZY LES BOURGS,visa,,unknown,unknown
-ST GEORGES DE RENEINS,visa,,unknown,unknown
-BELLEVILLE EN BEAUJOLAIS,visa,,unknown,unknown
-BELLEVILLE,visa,,unknown,unknown
-ST LOUP,visa,,unknown,unknown
+Lyon,adidas,"=""69003""",adidas Store Lyon
+Lyon,apple,"=""69002""",Apple Confluence
+Bethune,avis,"=""62400""",Avis France Bethune
+Le Havre,avis,"=""76600""",Avis France Le Havre
+SALLANCHES,cigusto_fr,unknown,CIGUSTO SALLANCHES
+SALAISE SUR SANNE,cigusto_fr,unknown,CIGUSTO SALAISE-SUR-SANNE
+BASSENS,cigusto_fr,unknown,CIGUSTO CHAMBERY BASSENS
+CALUIRE-ET-CUIRE,cigusto_fr,unknown,CIGUSTO CALUIRE-ET-CUIRE
+BOURGOIN JALLIEU,cigusto_fr,unknown,CIGUSTO BOURGOIN-JALLIEU
+BOURG EN BRESSE,cigusto_fr,unknown,CIGUSTO BOURG EN BRESSE
+EPAGNY METZ TESSY,cigusto_fr,unknown,CIGUSTO ANNECY - EPAGNY
+ANNECY,cigusto_fr,unknown,CIGUSTO ANNECY
+Rennes,hugo_boss,"=""35000""",BOSS Menswear Shop / Casual
+Lyon Part Dieu Cedex 03,hugo_boss,"=""69431""",BOSS Shoes & Accessories Shop
+Lyon Cedex 03,hugo_boss,"=""69431""",BOSS Menswear Shop
+Lyon,hugo_boss,"=""69003""",BOSS Store
+BRON,hugo_boss,"=""69500""",BOSS Menswear Shop
+Lyon Bron Cedex,hugo_boss,"=""69671""",BOSS Shoes & Accessories Shop
+TAPONAS,shell,"=""69220""",TAPONAS A6
+Lyon,vans,"=""69003""",VANS Store Lyon
+LYON,visa,"=""69006""",unknown
+CONDRIEU,visa,"=""69420""",unknown
+GIVORS,visa,"=""69700""",unknown
+ST SYMPHORIEN SUR COISE,visa,"=""69590""",unknown
+CHAPONNAY,visa,"=""69970""",unknown
+BRIGNAIS,visa,"=""69530""",unknown
+MIONS,visa,"=""69780""",unknown
+CORBAS,visa,"=""69960""",unknown
+ST GENIS LAVAL,visa,"=""69230""",unknown
+ST PRIEST,visa,"=""69800""",unknown
+PIERRE BENITE,visa,"=""69310""",unknown
+VENISSIEUX,visa,"=""69200""",unknown
+ST BONNET DE MURE,visa,"=""69720""",unknown
+ST FONS,visa,"=""69190""",unknown
+OULLINS,visa,"=""69600""",unknown
+GREZIEU LA VARENNE,visa,"=""69290""",unknown
+STE FOY LES LYON,visa,"=""69110""",unknown
+FRANCHEVILLE,visa,"=""69340""",unknown
+CHASSIEU,visa,"=""69680""",unknown
+CRAPONNE,visa,"=""69290""",unknown
+BRON,visa,"=""69500""",unknown
+TASSIN LA DEMI LUNE,visa,"=""69160""",unknown
+VILLEURBANNE,visa,"=""69100""",unknown
+ECULLY,visa,"=""69130""",unknown
+CHARBONNIERES LES BAINS,visa,"=""69260""",unknown
+DECINES CHARPIEU,visa,"=""69150""",unknown
+LA TOUR DE SALVAGNY,visa,"=""69890""",unknown
+MEYZIEU,visa,"=""69330""",unknown
+VAULX EN VELIN,visa,"=""69120""",unknown
+CHAMPAGNE AU MONT D OR,visa,"=""69410""",unknown
+CALUIRE ET CUIRE,visa,"=""69300""",unknown
+L ARBRESLE,visa,"=""69210""",unknown
+RILLIEUX LA PAPE,visa,"=""69140""",unknown
+CIVRIEUX D AZERGUES,visa,"=""69380""",unknown
+TARARE,visa,"=""69170""",unknown
+NEUVILLE SUR SAONE,visa,"=""69250""",unknown
+ST GERMAIN AU MONT D OR,visa,"=""69650""",unknown
+GENAY,visa,"=""69730""",unknown
+ANSE,visa,"=""69480""",unknown
+AMPLEPUIS,visa,"=""69550""",unknown
+LIMAS,visa,"=""69400""",unknown
+VILLEFRANCHE SUR SAONE,visa,"=""69400""",unknown
+THIZY LES BOURGS,visa,"=""69240""",unknown
+ST GEORGES DE RENEINS,visa,"=""69830""",unknown
+BELLEVILLE EN BEAUJOLAIS,visa,"=""69220""",unknown
+BELLEVILLE,visa,"=""69220""",unknown
+ST LOUP,visa,"=""69490""",unknown

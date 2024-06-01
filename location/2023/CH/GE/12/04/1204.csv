@@ -1,42 +1,42 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-R275,apple,Apple Rue de Rive,,Genève,Genève,,CH,+41 22 318 03 00,https://www.apple.com/chfr/retail/ruederive,Mo-Fr 10:00-19:00; Sa 09:00-18:00,Apple,Q421253
-60414,botteg_aveneta,Geneva - Rue du Rhône,,Geneva,Geneva,,CH,+41 22 319 27 20,https://www.bottegaveneta.com/de-de/storelocator/geneva-ruedurh%C3%B4ne,Mo-Fr 09:30-18:30; Sa 09:30-17:00,BottegAveneta,Q894874
-55187300,deichmann,DOSENBACH Filiale Genève Rue De La Croix-D'Or 4,,Genève,Geneve,,CH,+41 22 310 73 88,https://stores.dosenbach.ch/ch-de/ch/geneve/geneve/rue-de-la-croix-dor-4,Mo-We 09:00-19:00; Th 09:00-21:00; Fr 09:00-19:30; Sa 09:00-18:00,Dosenbach,Q2677329
-55186277,deichmann,DOSENBACH Filiale Genève Cours De Rive 1,,Genève,Geneve,,CH,+41 22 810 31 80,https://stores.dosenbach.ch/ch-de/ch/geneve/geneve/cours-de-rive-1,Mo-We 09:00-19:00; Th 09:00-21:00; Fr 09:00-19:30; Sa 09:00-18:00,Dosenbach,Q2677329
-CH0003,hm,H&M Home,,Genève,Genève,,CH,+41 800 665 590,,Mo-Fr 10:00-19:00; Sa 10:00-18:00,H&M,Q188326
-9926806,hugo_boss,BOSS Shop,,Genève,GE,,CH,+41 58 578 51 40,https://www.hugoboss.com/us/storedetail?storeid=9926806,Mo-We 09:00-19:00; Th 09:00-20:00; Fr 09:00-19:30; Sa 09:00-18:00,Hugo Boss,Q491627
-9926807,hugo_boss,BOSS Store,,Genève,GE,,CH,+41 22 311 53 77,https://www.hugoboss.com/us/storedetail?storeid=9926807,Mo-We 10:00-19:00; Th 10:00-20:00; Fr 10:00-19:00; Sa 10:00-18:00,Hugo Boss,Q491627
-12b1c83e0bca00aa6f39389cbf252570,ikks,IKKS Women Junior GENEVE,,GENEVE,Geneva,,CH,+41 22 310 00 55,,Mo-We 10:00-18:30; Th 10:00-20:00; Fr 10:00-19:30; Sa 09:30-18:00,IKKS,Q3146711
-49511,lovisa,Lovisa,,Geneve,Genf,,CH,+41 43 883 03 04,,,Lovisa,Q106298409
-https://locations.michaelkors.com/switzerland/ge/geneva/rue-de-la-croix-d-or-1.html,michaelkors,Michael Kors Geneva,,Geneva,GE,,CH,+41 22 310 10 01,https://locations.michaelkors.com/switzerland/ge/geneva/rue-de-la-croix-d-or-1.html,Mo-Fr 09:30-19:00; Sa 09:30-18:00,Michael Kors,Q19572998
-https://locations.michaelkors.com/fr/switzerland/ge/geneva/rue-de-la-croix-d-or-1.html,michaelkors,Michael Kors Geneva,,Geneva,GE,,CH,+41 22 310 10 01,https://locations.michaelkors.com/fr/switzerland/ge/geneva/rue-de-la-croix-d-or-1.html,Mo-Fr 09:30-19:00; Sa 09:30-18:00,Michael Kors,Q19572998
-1005458,starbucks_eu,Longemalle,"Place de Longemalle 14, 1204 Geneve",Geneve,Geneva,,CH,+41 43 421 42 63,,,Starbucks,Q37158
-1488,starbucks_eu,Cours de Rive,"Cours de Rive 11, 1204 Geneve",Geneve,Geneva,,CH,+41 43 421 42 29,,,Starbucks,Q37158
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-d0b6bb651448074c8d2e3204d5ff5996,western_union,CHANGE LEMAN,,Geneva,GE,,CH,+41 22 310 58 45,https://location.westernunion.com/ch/ge/geneva/d0b6bb651448074c8d2e3204d5ff5996,Mo-Fr 08:30-18:00; Sa 08:30-17:00,Western Union,Q861042
+R275,apple,Apple Rue de Rive,,Genève,Genève,1204,CH,+41 22 318 03 00,https://www.apple.com/chfr/retail/ruederive,Mo-Fr 10:00-19:00; Sa 09:00-18:00,Apple,Q421253
+60414,botteg_aveneta,Geneva - Rue du Rhône,,Geneva,Geneva,1204,CH,+41 22 319 27 20,https://www.bottegaveneta.com/de-de/storelocator/geneva-ruedurh%C3%B4ne,Mo-Fr 09:30-18:30; Sa 09:30-17:00,BottegAveneta,Q894874
+55187300,deichmann,DOSENBACH Filiale Genève Rue De La Croix-D'Or 4,,Genève,Geneve,1204,CH,+41 22 310 73 88,https://stores.dosenbach.ch/ch-de/ch/geneve/geneve/rue-de-la-croix-dor-4,Mo-We 09:00-19:00; Th 09:00-21:00; Fr 09:00-19:30; Sa 09:00-18:00,Dosenbach,Q2677329
+55186277,deichmann,DOSENBACH Filiale Genève Cours De Rive 1,,Genève,Geneve,1204,CH,+41 22 810 31 80,https://stores.dosenbach.ch/ch-de/ch/geneve/geneve/cours-de-rive-1,Mo-We 09:00-19:00; Th 09:00-21:00; Fr 09:00-19:30; Sa 09:00-18:00,Dosenbach,Q2677329
+CH0003,hm,H&M Home,,Genève,Genève,1204,CH,+41 800 665 590,,Mo-Fr 10:00-19:00; Sa 10:00-18:00,H&M,Q188326
+9926806,hugo_boss,BOSS Shop,,Genève,GE,1204,CH,+41 58 578 51 40,https://www.hugoboss.com/us/storedetail?storeid=9926806,Mo-We 09:00-19:00; Th 09:00-20:00; Fr 09:00-19:30; Sa 09:00-18:00,Hugo Boss,Q491627
+9926807,hugo_boss,BOSS Store,,Genève,GE,1204,CH,+41 22 311 53 77,https://www.hugoboss.com/us/storedetail?storeid=9926807,Mo-We 10:00-19:00; Th 10:00-20:00; Fr 10:00-19:00; Sa 10:00-18:00,Hugo Boss,Q491627
+12b1c83e0bca00aa6f39389cbf252570,ikks,IKKS Women Junior GENEVE,,GENEVE,Geneva,1204,CH,+41 22 310 00 55,,Mo-We 10:00-18:30; Th 10:00-20:00; Fr 10:00-19:30; Sa 09:30-18:00,IKKS,Q3146711
+49511,lovisa,Lovisa,,Geneve,Genf,1204,CH,+41 43 883 03 04,,,Lovisa,Q106298409
+https://locations.michaelkors.com/switzerland/ge/geneva/rue-de-la-croix-d-or-1.html,michaelkors,Michael Kors Geneva,,Geneva,GE,1204,CH,+41 22 310 10 01,https://locations.michaelkors.com/switzerland/ge/geneva/rue-de-la-croix-d-or-1.html,Mo-Fr 09:30-19:00; Sa 09:30-18:00,Michael Kors,Q19572998
+https://locations.michaelkors.com/fr/switzerland/ge/geneva/rue-de-la-croix-d-or-1.html,michaelkors,Michael Kors Geneva,,Geneva,GE,1204,CH,+41 22 310 10 01,https://locations.michaelkors.com/fr/switzerland/ge/geneva/rue-de-la-croix-d-or-1.html,Mo-Fr 09:30-19:00; Sa 09:30-18:00,Michael Kors,Q19572998
+1005458,starbucks_eu,Longemalle,"Place de Longemalle 14, 1204 Geneve",Geneve,Geneva,1204,CH,+41 43 421 42 63,,,Starbucks,Q37158
+1488,starbucks_eu,Cours de Rive,"Cours de Rive 11, 1204 Geneve",Geneve,Geneva,1204,CH,+41 43 421 42 29,,,Starbucks,Q37158
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+,visa,,,GENEVE,GE,1204,CH,,,,,
+d0b6bb651448074c8d2e3204d5ff5996,western_union,CHANGE LEMAN,,Geneva,GE,1204,CH,+41 22 310 58 45,https://location.westernunion.com/ch/ge/geneva/d0b6bb651448074c8d2e3204d5ff5996,Mo-Fr 08:30-18:00; Sa 08:30-17:00,Western Union,Q861042

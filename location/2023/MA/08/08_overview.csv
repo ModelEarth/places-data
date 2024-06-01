@@ -1,11 +1,11 @@
 City,Place Name,Zipcode,Name
-Casablanca,adidas,,unknown,"adidas Store Casablanca, 25 Boulevard Al Massira Al Khadra, Casablanca"
-DRARGUA,visa,,unknown,unknown
-TIFLET,visa,,unknown,unknown
-Tinzouline,western_union,,unknown,LC CENTRE TINZOULINE
-Tinghir,western_union,,unknown,LC TINGHIR EL MAJD I
-Centre Rich,western_union,,unknown,LC CENTRE RICH
-Zagora,western_union,,unknown,LC CENTRE TAZARINE
-Goulmima,western_union,,unknown,LC GOULMIMA TARIK BNOU ZYAD
-Tiflet,western_union,,unknown,TIFLET RESIDENCE RIYAD
-Ouarzazate,western_union,,unknown,LC OUARZAZATE CENTRE TERMKIT
+Casablanca,adidas,"=""20250""","adidas Store Casablanca, 25 Boulevard Al Massira Al Khadra, Casablanca"
+DRARGUA,visa,unknown,unknown
+TIFLET,visa,unknown,unknown
+Tinzouline,western_union,unknown,LC CENTRE TINZOULINE
+Tinghir,western_union,unknown,LC TINGHIR EL MAJD I
+Centre Rich,western_union,unknown,LC CENTRE RICH
+Zagora,western_union,unknown,LC CENTRE TAZARINE
+Goulmima,western_union,unknown,LC GOULMIMA TARIK BNOU ZYAD
+Tiflet,western_union,unknown,TIFLET RESIDENCE RIYAD
+Ouarzazate,western_union,unknown,LC OUARZAZATE CENTRE TERMKIT

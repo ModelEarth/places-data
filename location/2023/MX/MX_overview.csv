@@ -289,11 +289,12 @@ AGU,avis,Cabo San Lucas,1
 TLA,avis,Saltillo,1
 QUE,avis,Queretaro,1
 COA,avis,Nayarit,1
-MOR,avis,Cancun,2
+MOR,avis,Cancun,1
 SON,avis,Cancun,2
 NAY,avis,Cancun,1
 YUC,avis,Cancun,2
 ACROSSFROMEMPORIOHOTEL,avis,Cancun,1
+ROO,avis,Cancun,1
 MOR,avis,Puerto Vallarta,1
 QUE,avis,Puerto Vallarta,1
 KM25,avis,Queretaro,1
@@ -327,7 +328,7 @@ MOR,avis,Merida,1
 COL,avis,Mazatlan,1
 TAB,avis,Mazatlan,1
 JAL,avis,Leon,1
-SNINTMID1306,avis,Merida,1
+HID,avis,Merida,1
 TAM,avis,La Paz,1
 AGU,avis,La Paz,1
 HERMOSILLO,avis,Hermosillo,1
@@ -1495,7 +1496,7 @@ CDMX,dominos_pizza_mx,México,1
 DF,dominos_pizza_mx,Mexico,13
 DF,dominos_pizza_mx,MEXICO,2
 MX,dominos_pizza_mx,San Juan Teotihuacan,1
-06010,dominos_pizza_mx,Mexico,1
+BEIJING,dominos_pizza_mx,Mexico,1
 DF,dominos_pizza_mx,mexico distrito federal,1
 CDMX,dominos_pizza_mx,MEXICO,1
 MEX,dominos_pizza_mx,Nezahualcoyotl,4
@@ -11956,7 +11957,7 @@ NAY,western_union,Ahuacatlan,18
 NAY,western_union,Sentispac,3
 NAY,western_union,Estancia De Los Lopez,6
 NAY,western_union,Francisco I Madero,3
-48130,western_union,Los Volcanes,2
+HID,western_union,Los Volcanes,2
 NAY,western_union,Villa Hidalgo,6
 NAY,western_union,San Blas,43
 NAY,western_union,Guadalupe Victoria,6

@@ -1,6 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1365614,usps,GREENS FORK,,GREENS FORK,IN,,US,+1 765-886-5341,,Mo-Fr 08:00-12:00; Sa 08:00-10:00,United States Postal Service,Q668687
-4734500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,15 S MAIN ST,GREENS FORK,IN,,US,,,,United States Postal Service,Q668687
-4734500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,15 S MAIN ST,GREENS FORK,IN,,US,,,,United States Postal Service,Q668687
-4734500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,15 S MAIN ST,GREENS FORK,IN,,US,,,,United States Postal Service,Q668687
-,visa,,,GREENSFORK,IN,,US,,,,,
+wayne-co-sales-llc-38043,ppgpaints,"WAYNE CO. SALES, LLC.",,"Greenfork, ",IN,47345,US,,https://www.ppgpaints.com/store-locator/us/indiana/greenfork-paint-stores/wayne-co-sales-llc-38043,,PPG Paints,Q83891559
+1365614,usps,GREENS FORK,,GREENS FORK,IN,47345,US,+1 765-886-5341,,Mo-Fr 08:00-12:00; Sa 08:00-10:00,United States Postal Service,Q668687
+4734500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,15 S MAIN ST,GREENS FORK,IN,47345,US,,,,United States Postal Service,Q668687
+4734500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,15 S MAIN ST,GREENS FORK,IN,47345,US,,,,United States Postal Service,Q668687
+4734500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,15 S MAIN ST,GREENS FORK,IN,47345,US,,,,United States Postal Service,Q668687
+,visa,,,GREENSFORK,IN,47345,US,,,,,

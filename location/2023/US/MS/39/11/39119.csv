@@ -1,9 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-128128,bluerhino,Greer's #42 - AWG #6685,,Mount Olive,MS,,US,+1 601-797-3343,,,Blue Rhino,Q65681213
-304405,chevron,Texaco Station #304405,1196 ROCK HILL RD,MOUNT OLIVE,MS,,US,,,,Chevron,Q319642
-1374043,usps,MOUNT OLIVE,,MOUNT OLIVE,MS,,US,+1 601-797-3929,,"Mo-We 08:30-12:00,13:00-16:30; Th 08:30-12:00; Fr 08:30-12:00,13:00-16:30; Sa 08:30-10:30",United States Postal Service,Q668687
-3911900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,408 S MAIN ST,MOUNT OLIVE,MS,,US,,,,United States Postal Service,Q668687
-3911900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,408 S MAIN ST,MOUNT OLIVE,MS,,US,,,,United States Postal Service,Q668687
-3911900005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,408 S MAIN ST,MOUNT OLIVE,MS,,US,,,,United States Postal Service,Q668687
-,visa,,,MOUNT OLIVE,MS,,US,,,,,
-,visa,,,MOUNT OLIVE,MS,,US,,,,,
+128128,bluerhino,Greer's #42 - AWG #6685,,Mount Olive,MS,39119,US,+1 601-797-3343,,,Blue Rhino,Q65681213
+304405,chevron,Texaco Station #304405,1196 ROCK HILL RD,MOUNT OLIVE,MS,39119,US,,,,Chevron,Q319642
+9787,dollar_general,Dollar General,,Mount Olive,MS,39119,US,+1 601-837-1900,https://www.dollargeneral.com/store-directory/ms/mount-olive/9787,Mo-Su 08:00-22:00,Dollar General,Q145168
+1374043,usps,MOUNT OLIVE,,MOUNT OLIVE,MS,39119,US,+1 601-797-3929,,"Mo-We 08:30-12:00,13:00-16:30; Th 08:30-12:00; Fr 08:30-12:00,13:00-16:30; Sa 08:30-10:30",United States Postal Service,Q668687
+3911900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,408 S MAIN ST,MOUNT OLIVE,MS,39119,US,,,,United States Postal Service,Q668687
+3911900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,408 S MAIN ST,MOUNT OLIVE,MS,39119,US,,,,United States Postal Service,Q668687
+3911900005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,408 S MAIN ST,MOUNT OLIVE,MS,39119,US,,,,United States Postal Service,Q668687
+,visa,,,MOUNT OLIVE,MS,39119,US,,,,,
+,visa,,,MOUNT OLIVE,MS,39119,US,,,,,
+5f873fcab623fd2b0c20e7e8782355f0,western_union,CASH SAVER #42,,Mount Olive,MS,39119,US,+1 601-797-3343,https://location.westernunion.com/us/ms/mount-olive/5f873fcab623fd2b0c20e7e8782355f0,Mo-Su 07:00-19:00,Western Union,Q861042
+fbe0d2b60a1206a8cdfd01eac319d317,western_union,REGIONS #1262,,Mount Olive,MS,39119,US,+1 601-797-6980,https://location.westernunion.com/us/ms/mount-olive/fbe0d2b60a1206a8cdfd01eac319d317,Mo-Th 09:00-16:30; Fr 09:00-17:00,Western Union,Q861042
+428b73fff1460495a2860657e17e0fbf,western_union,DOLLAR GENERAL #9787,,Mount Olive,MS,39119,US,+1 601-837-1900,https://location.westernunion.com/us/ms/mount-olive/428b73fff1460495a2860657e17e0fbf,Mo-Su 08:00-22:00,Western Union,Q861042

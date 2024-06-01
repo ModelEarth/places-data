@@ -1,13 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-SVKA08161,audi,DS-Car,"Istvána Gyurcsóa 5552/36, 929 01 Dunajská Streda",Dunajská Streda,Trnavsky,,SK,+421 31/591 02 31,,,Audi,Q23317
-84-417,billa,DUNAJSKÁ STREDA,,Dunajská Streda,Trnavský kraj,,SK,,,Mo-Sa 07:00-21:00; Su 08:00-20:00,BILLA,Q537781
-84-409,billa,DUNAJSKÁ STREDA,,Dunajská Streda,Trnavský kraj,,SK,+421 911 444 396,,Mo-Sa 07:00-21:00; Su 08:00-21:00,BILLA,Q537781
-55187195,deichmann,DEICHMANN predajňu Dunajská Streda Galantská Cesta 5695/15,,Dunajská Streda,Trnavský kraj,,SK,+421 901 758 016,https://stores.deichmann.com/sk-sk/sk/trnavsky-kraj/dunajska-streda/galantska-cesta-569515,Mo-Su 09:00-20:00,Deichmann,Q664543
-226,dr_max,"Galantská cesta č. 5692/20, Dunajská Streda",,Dunajská Streda,Trnavský kraj,,SK,+421 901 961 226,https://www.drmax.sk/lekarne/dunajska-streda-galantska-cesta-c-5692-20,,Dr. Max,Q56317371
-263,dr_max,"Veľkoblahovská 10, Dunajská Streda",,Dunajská Streda,Trnavský kraj,,SK,+421 901 961 263,https://www.drmax.sk/lekarne/dunajska-streda-velkoblahovska-10,,Dr. Max,Q56317371
-GS0043451,mercedes_benz,MB Dunajská Streda s.r.o.,,Dunajská Streda,Trnavský,,SK,+421 31/591 06 00,https://www.mbdunajskastreda.mercedes-benz.sk,Mo-Fr 08:00-17:00; Sa 09:00-12:00,Mercedes-Benz,Q36008
-4370,orlen,Benzina 712 Dunajská Streda,,Dunajská Streda,Trnavsky,,SK,---,,Mo-Su 05:00-23:00,Benzina,Q11130894
-10053776,shell,8268 KÚTNIKY,,Kútniky,Trnavský kraj,,SK,+421 917 205 466,https://find.shell.com/sk/fuel/10053776-8268-kutniky,24/7,Shell,Q110716465
-1750,tedi,TEDi Betriebs s.r.o.,,Dunajska Streda,Trnavský kraj,,SK,+421 31/552 75 51,https://www.tedi.com/stores/1750/sk/Trnavský-kraj/Dunajska-Streda/Galantska-cesta-611717,Mo-Sa 09:00-20:00,TEDi,Q1364603
-,visa,,,DUNAJSKA STREDA,TA,,SK,,,,,
-8f3d3dc88f160817f5746a7374da5bdc,western_union,SLOVENSKA POSTA S P,,Dunajska Streda,TRNAVA,,SK,+421 911 667 261,https://location.westernunion.com/sk/trnava/dunajska-streda/8f3d3dc88f160817f5746a7374da5bdc,Mo-Su 07:00-21:00,Western Union,Q861042
+SVKA08161,audi,DS-Car,"Istvána Gyurcsóa 5552/36, 929 01 Dunajská Streda",Dunajská Streda,Trnavsky,92901,SK,+421 31/591 02 31,,,Audi,Q23317
+84-417,billa,DUNAJSKÁ STREDA,,Dunajská Streda,Trnavský kraj,92901,SK,,,Mo-Sa 07:00-21:00; Su 08:00-20:00,BILLA,Q537781
+84-409,billa,DUNAJSKÁ STREDA,,Dunajská Streda,Trnavský kraj,92901,SK,+421 911 444 396,,Mo-Sa 07:00-21:00; Su 08:00-21:00,BILLA,Q537781
+55187195,deichmann,DEICHMANN predajňu Dunajská Streda Galantská Cesta 5695/15,,Dunajská Streda,Trnavský kraj,92901,SK,+421 901 758 016,https://stores.deichmann.com/sk-sk/sk/trnavsky-kraj/dunajska-streda/galantska-cesta-569515,Mo-Su 09:00-20:00,Deichmann,Q664543
+226,dr_max,"Galantská cesta č. 5692/20, Dunajská Streda",,Dunajská Streda,Trnavský kraj,92901,SK,+421 901 961 226,https://www.drmax.sk/lekarne/dunajska-streda-galantska-cesta-c-5692-20,,Dr. Max,Q56317371
+263,dr_max,"Veľkoblahovská 10, Dunajská Streda",,Dunajská Streda,Trnavský kraj,92901,SK,+421 901 961 263,https://www.drmax.sk/lekarne/dunajska-streda-velkoblahovska-10,,Dr. Max,Q56317371
+GS0043451,mercedes_benz,MB Dunajská Streda s.r.o.,,Dunajská Streda,Trnavský,92901,SK,+421 31/591 06 00,https://www.mbdunajskastreda.mercedes-benz.sk,Mo-Fr 08:00-17:00; Sa 09:00-12:00,Mercedes-Benz,Q36008
+4370,orlen,Benzina 712 Dunajská Streda,,Dunajská Streda,Trnavsky,92901,SK,---,,Mo-Su 05:00-23:00,Benzina,Q11130894
+10053776,shell,8268 KÚTNIKY,,Kútniky,Trnavský kraj,92901,SK,+421 917 205 466,https://find.shell.com/sk/fuel/10053776-8268-kutniky,24/7,Shell,Q110716465
+1750,tedi,TEDi Betriebs s.r.o.,,Dunajska Streda,Trnavský kraj,92901,SK,+421 31/552 75 51,https://www.tedi.com/stores/1750/sk/Trnavský-kraj/Dunajska-Streda/Galantska-cesta-611717,Mo-Sa 09:00-20:00,TEDi,Q1364603
+,visa,,,DUNAJSKA STREDA,TA,92901,SK,,,,,
+8f3d3dc88f160817f5746a7374da5bdc,western_union,SLOVENSKA POSTA S P,,Dunajska Streda,TRNAVA,92901,SK,+421 911 667 261,https://location.westernunion.com/sk/trnava/dunajska-streda/8f3d3dc88f160817f5746a7374da5bdc,Mo-Su 07:00-21:00,Western Union,Q861042

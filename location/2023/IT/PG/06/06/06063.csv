@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-140870,conad_it,Conad City,"VIA DELL'AURORA 27, 06063 MAGIONE",,PG,,IT,+39 075 695484,https://www.conad.it/ricerca-negozi/conad-city-via-dellaurora-27-06063-magione--000081,,Conad City,Q57543102
-141386,conad_it,Conad Superstore,"VIA DEI MOLINI SNC, 06063 MAGIONE",,PG,,IT,+39 075 847 2558,https://www.conad.it/ricerca-negozi/conad-superstore-via-dei-molini-snc-06063-magione--000154,Mo-Sa 08:30-20:00; Su 09:00-13:00,Conad Superstore,Q118129616
-140977,conad_it,Conad City,"CORSO MARCHESI 67, 06063 MAGIONE",,PG,,IT,+39 075 843662,https://www.conad.it/ricerca-negozi/conad-city-corso-marchesi-67-06063-magione--000114,Mo-Sa 08:00-20:00,Conad City,Q57543102
-142063,conad_it,,"VIA DELLA ROCCA MONALDI 7, 06063 MAGIONE",,PG,,IT,+39 075 847 2037,https://www.conad.it/ricerca-negozi/margherita-conad-via-della-rocca-monaldi-7-06063-magione--000028,,Margherita Conad,
-,visa,,,MAGIONE,PG,,IT,,,,,
-c323fc990398eb63ced400dc3125cc07,western_union,BELARDINELLI FRANCA,,Magione,PERUGIA,,IT,+39 075 848258,https://location.westernunion.com/it/perugia/magione/c323fc990398eb63ced400dc3125cc07,Mo-Sa 07:30-20:30,Western Union,Q861042
-44bd1a746710d4c3fdb939b8d687ad0e,western_union,TABACCHERIA BATTISTINI PAOLO,,Magione,PERUGIA,,IT,+39 075 840719,https://location.westernunion.com/it/perugia/magione/44bd1a746710d4c3fdb939b8d687ad0e,Mo-Sa 05:30-24:00; Su 06:00-24:00,Western Union,Q861042
+140870,conad_it,Conad City,"VIA DELL'AURORA 27, 06063 MAGIONE",,PG,06063,IT,+39 075 695484,https://www.conad.it/ricerca-negozi/conad-city-via-dellaurora-27-06063-magione--000081,,Conad City,Q57543102
+141386,conad_it,Conad Superstore,"VIA DEI MOLINI SNC, 06063 MAGIONE",,PG,06063,IT,+39 075 847 2558,https://www.conad.it/ricerca-negozi/conad-superstore-via-dei-molini-snc-06063-magione--000154,Mo-Sa 08:30-20:00; Su 09:00-13:00,Conad Superstore,Q118129616
+140977,conad_it,Conad City,"CORSO MARCHESI 67, 06063 MAGIONE",,PG,06063,IT,+39 075 843662,https://www.conad.it/ricerca-negozi/conad-city-corso-marchesi-67-06063-magione--000114,Mo-Sa 08:00-20:00,Conad City,Q57543102
+142063,conad_it,,"VIA DELLA ROCCA MONALDI 7, 06063 MAGIONE",,PG,06063,IT,+39 075 847 2037,https://www.conad.it/ricerca-negozi/margherita-conad-via-della-rocca-monaldi-7-06063-magione--000028,,Margherita Conad,
+,visa,,,MAGIONE,PG,06063,IT,,,,,
+c323fc990398eb63ced400dc3125cc07,western_union,BELARDINELLI FRANCA,,Magione,PERUGIA,06063,IT,+39 075 848258,https://location.westernunion.com/it/perugia/magione/c323fc990398eb63ced400dc3125cc07,Mo-Sa 07:30-20:30,Western Union,Q861042
+44bd1a746710d4c3fdb939b8d687ad0e,western_union,TABACCHERIA BATTISTINI PAOLO,,Magione,PERUGIA,06063,IT,+39 075 840719,https://location.westernunion.com/it/perugia/magione/44bd1a746710d4c3fdb939b8d687ad0e,Mo-Sa 05:30-24:00; Su 06:00-24:00,Western Union,Q861042

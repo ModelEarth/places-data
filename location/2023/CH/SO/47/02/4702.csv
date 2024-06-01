@@ -1,14 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-55187473,deichmann,DOSENBACH Filiale Oensingen Bienkenstrasse 18,,Oensingen,Solothurn,,CH,+41 62 396 10 55,https://stores.dosenbach.ch/ch-de/ch/solothurn/oensingen/bienkenstrasse-18,Mo-We 08:00-18:30; Th 08:00-20:00; Fr 08:00-18:30; Sa 08:00-17:00,Dosenbach,Q2677329
-10023561,shell,GARAGE BASCHNAGEL AG (OLTENSTR.),,OENSINGEN,Solothurn,,CH,+41 62 388 08 68,https://find.shell.com/ch/fuel/10023561-garage-baschnagel-ag-oltenstr,24/7,Shell,Q110716465
-10023501,shell,GARAGE BASCHNAGEL AG (SOLOTH.),,OENSINGEN,Solothurn,,CH,+41 62 388 08 48,https://find.shell.com/ch/fuel/10023501-garage-baschnagel-ag-soloth,24/7,Shell,Q110716465
-,visa,,,OENSINGEN,SO,,CH,,,,,
-,visa,,,OENSINGEN,SO,,CH,,,,,
-,visa,,,OENSINGEN,SO,,CH,,,,,
-,visa,,,OENSINGEN,SO,,CH,,,,,
-,visa,,,OENSINGEN,SO,,CH,,,,,
-,visa,,,OENSINGEN,SO,,CH,,,,,
-,visa,,,OENSINGEN,SO,,CH,,,,,
-,visa,,,OENSINGEN,SO,,CH,,,,,
-,visa,,,OENSINGEN,SO,,CH,,,,,
-6bd6aea4139139507c0be2bd98f38caa,western_union,SBB CFF FFS,,Oensingen,SO,,CH,+41 800 007 107,https://location.westernunion.com/ch/so/oensingen/6bd6aea4139139507c0be2bd98f38caa,Mo-Fr 08:00-18:30; Sa 08:00-13:30,Western Union,Q861042
+55187473,deichmann,DOSENBACH Filiale Oensingen Bienkenstrasse 18,,Oensingen,Solothurn,4702,CH,+41 62 396 10 55,https://stores.dosenbach.ch/ch-de/ch/solothurn/oensingen/bienkenstrasse-18,Mo-We 08:00-18:30; Th 08:00-20:00; Fr 08:00-18:30; Sa 08:00-17:00,Dosenbach,Q2677329
+10023561,shell,GARAGE BASCHNAGEL AG (OLTENSTR.),,OENSINGEN,Solothurn,4702,CH,+41 62 388 08 68,https://find.shell.com/ch/fuel/10023561-garage-baschnagel-ag-oltenstr,24/7,Shell,Q110716465
+10023501,shell,GARAGE BASCHNAGEL AG (SOLOTH.),,OENSINGEN,Solothurn,4702,CH,+41 62 388 08 48,https://find.shell.com/ch/fuel/10023501-garage-baschnagel-ag-soloth,24/7,Shell,Q110716465
+,visa,,,OENSINGEN,SO,4702,CH,,,,,
+,visa,,,OENSINGEN,SO,4702,CH,,,,,
+,visa,,,OENSINGEN,SO,4702,CH,,,,,
+,visa,,,OENSINGEN,SO,4702,CH,,,,,
+,visa,,,OENSINGEN,SO,4702,CH,,,,,
+,visa,,,OENSINGEN,SO,4702,CH,,,,,
+,visa,,,OENSINGEN,SO,4702,CH,,,,,
+,visa,,,OENSINGEN,SO,4702,CH,,,,,
+,visa,,,OENSINGEN,SO,4702,CH,,,,,
+6bd6aea4139139507c0be2bd98f38caa,western_union,SBB CFF FFS,,Oensingen,SO,4702,CH,+41 800 007 107,https://location.westernunion.com/ch/so/oensingen/6bd6aea4139139507c0be2bd98f38caa,Mo-Fr 08:00-18:30; Sa 08:00-13:30,Western Union,Q861042

@@ -1,44 +1,44 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00488,audi,Garage Olympic P. Antille Martigny SA,"Route du Levant 149, 1920 Martigny",Martigny,Valais,,CH,+41 27 721 70 40,,,Audi,Q23317
-20321_1,bmw_group,Claude Urfer SA,,Martigny,VS,,CH,+41 58 122 52 10,https://www.service-urfer-martigny.mini.ch,,BMW,Q26678
-55186244,deichmann,DOSENBACH Filiale Martigny Avenue De La Gare 25,,Martigny,Valais,,CH,+41 27 722 77 60,https://stores.dosenbach.ch/ch-de/ch/valais/martigny/avenue-de-la-gare-25,Mo-Fr 09:00-18:30; Sa 09:00-17:00,Dosenbach,Q2677329
-55185510,deichmann,DOSENBACH Filiale Martigny Avenue De Fully 53,,Martigny,Valais,,CH,+41 27 722 93 55,https://stores.dosenbach.ch/ch-de/ch/valais/martigny/avenue-de-fully-53,Mo-Th 08:30-18:30; Fr 08:30-20:00; Sa 08:00-17:00,Dosenbach,Q2677329
-CH0087,hm,Shopping-Center Quartz,,Martigny,Valais,,CH,+41 800 665 590,,Mo-Th 08:30-18:30; Fr 08:30-20:00; Sa 08:00-17:00,H&M,Q188326
-GS0015390,mercedes_benz,Centre Automobile Hediger & D'Andrès SA,,Martigny,Wallis,,CH,+41 27 721 65 16,http://www.dandres-hediger.mercedes-benz.ch,Mo-Fr 08:00-18:00; Sa 09:00-17:00,Mercedes-Benz,Q36008
-GS0054259,mercedes_benz,Carline Automobiles Boisset SA,,Martigny,Wallis,,CH,+41 27 721 65 16,http://www.carlineautomobiles.ch,,Mercedes-Benz,Q36008
-11633437,shell,MIGROL SERVICE MARTIGNY.,,MARTIGNY,Valais,,CH,+41 27 723 24 77,https://find.shell.com/ch/fuel/11633437-migrol-service-martigny,24/7,Shell,Q110716465
-10023794,shell,SHELL RELAIS DU ST-BERNARD.,,MARTIGNY,Valais,,CH,+41 27 723 25 55,https://find.shell.com/ch/fuel/10023794-shell-relais-du-st-bernard,24/7,Shell,Q110716465
-223-00483,skoda,Garage Olympic SA,,,VS,,CH,,,,Skoda,Q29637
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-,visa,,,MARTIGNY,VS,,CH,,,,,
-8b70920339ef744f5f6473d7c5aac20e,western_union,13* PAM SHOP,,Martigny,WALLIS,,CH,+41 27 744 30 22,https://location.westernunion.com/ch/wallis/martigny/8b70920339ef744f5f6473d7c5aac20e,Mo-Fr 06:00-22:00,Western Union,Q861042
-bbae5732123953771b072206b2299cfb,western_union,13*PAM VALAIS,,Martigny,WALLIS,,CH,+41 27 744 30 22,https://location.westernunion.com/ch/wallis/martigny/bbae5732123953771b072206b2299cfb,Mo-Fr 08:00-18:30,Western Union,Q861042
-582994844d937535853b560ccf051856,western_union,KIOSQUE DU LEVANT,,Martigny,VS,,CH,+41 27 525 24 44,https://location.westernunion.com/ch/vs/martigny/582994844d937535853b560ccf051856,Mo-Fr 07:30-18:30; Sa 07:30-17:00,Western Union,Q861042
-15bf2cdf0f6d0eb2f7b3463f767b80b2,western_union,SBB CFF FFS,,Martigny,VS,,CH,+41 800 007 107,https://location.westernunion.com/ch/vs/martigny/15bf2cdf0f6d0eb2f7b3463f767b80b2,Mo-Fr 08:00-18:30; Sa-Su 08:30-17:30,Western Union,Q861042
-7a9274606242a7417dbfd76a56962d9d,western_union,13*PAM VALAIS,,Martigny,WALLIS,,CH,+41 27 744 30 22,https://location.westernunion.com/ch/wallis/martigny/7a9274606242a7417dbfd76a56962d9d,Mo-Fr 08:30-18:30,Western Union,Q861042
+CHEA00488,audi,Garage Olympic P. Antille Martigny SA,"Route du Levant 149, 1920 Martigny",Martigny,Valais,1920,CH,+41 27 721 70 40,,,Audi,Q23317
+20321_1,bmw_group,Claude Urfer SA,,Martigny,VS,1920,CH,+41 58 122 52 10,https://www.service-urfer-martigny.mini.ch,,BMW,Q26678
+55186244,deichmann,DOSENBACH Filiale Martigny Avenue De La Gare 25,,Martigny,Valais,1920,CH,+41 27 722 77 60,https://stores.dosenbach.ch/ch-de/ch/valais/martigny/avenue-de-la-gare-25,Mo-Fr 09:00-18:30; Sa 09:00-17:00,Dosenbach,Q2677329
+55185510,deichmann,DOSENBACH Filiale Martigny Avenue De Fully 53,,Martigny,Valais,1920,CH,+41 27 722 93 55,https://stores.dosenbach.ch/ch-de/ch/valais/martigny/avenue-de-fully-53,Mo-Th 08:30-18:30; Fr 08:30-20:00; Sa 08:00-17:00,Dosenbach,Q2677329
+CH0087,hm,Shopping-Center Quartz,,Martigny,Valais,1920,CH,+41 800 665 590,,Mo-Th 08:30-18:30; Fr 08:30-20:00; Sa 08:00-17:00,H&M,Q188326
+GS0015390,mercedes_benz,Centre Automobile Hediger & D'Andrès SA,,Martigny,Wallis,1920,CH,+41 27 721 65 16,http://www.dandres-hediger.mercedes-benz.ch,Mo-Fr 08:00-18:00; Sa 09:00-17:00,Mercedes-Benz,Q36008
+GS0054259,mercedes_benz,Carline Automobiles Boisset SA,,Martigny,Wallis,1920,CH,+41 27 721 65 16,http://www.carlineautomobiles.ch,,Mercedes-Benz,Q36008
+11633437,shell,MIGROL SERVICE MARTIGNY.,,MARTIGNY,Valais,1920,CH,+41 27 723 24 77,https://find.shell.com/ch/fuel/11633437-migrol-service-martigny,24/7,Shell,Q110716465
+10023794,shell,SHELL RELAIS DU ST-BERNARD.,,MARTIGNY,Valais,1920,CH,+41 27 723 25 55,https://find.shell.com/ch/fuel/10023794-shell-relais-du-st-bernard,24/7,Shell,Q110716465
+223-00483,skoda,Garage Olympic SA,,,VS,1920,CH,,,,Skoda,Q29637
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+,visa,,,MARTIGNY,VS,1920,CH,,,,,
+8b70920339ef744f5f6473d7c5aac20e,western_union,13* PAM SHOP,,Martigny,WALLIS,1920,CH,+41 27 744 30 22,https://location.westernunion.com/ch/wallis/martigny/8b70920339ef744f5f6473d7c5aac20e,Mo-Fr 06:00-22:00,Western Union,Q861042
+bbae5732123953771b072206b2299cfb,western_union,13*PAM VALAIS,,Martigny,WALLIS,1920,CH,+41 27 744 30 22,https://location.westernunion.com/ch/wallis/martigny/bbae5732123953771b072206b2299cfb,Mo-Fr 08:00-18:30,Western Union,Q861042
+582994844d937535853b560ccf051856,western_union,KIOSQUE DU LEVANT,,Martigny,VS,1920,CH,+41 27 525 24 44,https://location.westernunion.com/ch/vs/martigny/582994844d937535853b560ccf051856,Mo-Fr 07:30-18:30; Sa 07:30-17:00,Western Union,Q861042
+15bf2cdf0f6d0eb2f7b3463f767b80b2,western_union,SBB CFF FFS,,Martigny,VS,1920,CH,+41 800 007 107,https://location.westernunion.com/ch/vs/martigny/15bf2cdf0f6d0eb2f7b3463f767b80b2,Mo-Fr 08:00-18:30; Sa-Su 08:30-17:30,Western Union,Q861042
+7a9274606242a7417dbfd76a56962d9d,western_union,13*PAM VALAIS,,Martigny,WALLIS,1920,CH,+41 27 744 30 22,https://location.westernunion.com/ch/wallis/martigny/7a9274606242a7417dbfd76a56962d9d,Mo-Fr 08:30-18:30,Western Union,Q861042

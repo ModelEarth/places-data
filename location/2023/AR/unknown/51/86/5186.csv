@@ -1,7 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-Ford861ARGes,ford,QUICK LANE ALTA GRACIA,,Alta Gracia,,,AR,,www.quicklane.com.ar,,Ford,Q44294
-71032214,moneygram,MEGATONE - ALTA GRACIA,,ALTA GRACIA,,,AR,+54 3547 42-4580,,Mo-Fr 08:00-20:30; Sa 08:30-20:30; Su 00:00-24:00,MoneyGram,Q1944412
-AR_10039150,shell,ALT ALBERTO R. Y ALT HECTOR J. S.H,,ALTA GRACIA,,,AR,+54 3547 42-8723,https://find.shell.com/ar/fuel/AR_10039150-alt-alberto-r-y-alt-hector-j-s-h,24/7,Shell,Q110716465
-AR_10038584,shell,VILLACE MARIO OSCAR,,ALTA GRACIA,,,AR,+54 3547 42-1207,https://find.shell.com/ar/fuel/AR_10038584-villace-mario-oscar,24/7,Shell,Q110716465
-,visa,,,CÓRDOBA,,,AR,,,,,
-,visa,,,CORDOBA,,,AR,,,,,
+Ford861ARGes,ford,QUICK LANE ALTA GRACIA,,Alta Gracia,,5186,AR,,www.quicklane.com.ar,,Ford,Q44294
+73705361,moneygram,REMISES VILLAR IGLESIAS - ALTA GRACIA,,ALTA GRACIA,,5186,AR,+54 3492 43-8000,,Mo-Fr 08:00-19:00; Sa-Su 00:00-24:00,MoneyGram,Q1944412
+73993908,moneygram,MEGACASH ALTA GRACIA,,ALTA GRACIA,,5186,AR,+54 3492 43-8001,,Mo-Fr 09:00-19:00; Sa-Su 00:00-24:00,MoneyGram,Q1944412
+71032214,moneygram,MEGATONE - ALTA GRACIA,,ALTA GRACIA,,5186,AR,+54 3547 42-4580,,Mo-Fr 08:00-20:30; Sa 08:30-20:30; Su 00:00-24:00,MoneyGram,Q1944412
+AR_10039150,shell,ALT ALBERTO R. Y ALT HECTOR J. S.H,,ALTA GRACIA,,5186,AR,+54 3547 42-8723,https://find.shell.com/ar/fuel/AR_10039150-alt-alberto-r-y-alt-hector-j-s-h,24/7,Shell,Q110716465
+AR_10038584,shell,VILLACE MARIO OSCAR,,ALTA GRACIA,,5186,AR,+54 3547 42-1207,https://find.shell.com/ar/fuel/AR_10038584-villace-mario-oscar,24/7,Shell,Q110716465
+,visa,,,CÓRDOBA,,5186,AR,,,,,
+,visa,,,CORDOBA,,5186,AR,,,,,

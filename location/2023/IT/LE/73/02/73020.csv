@@ -1,35 +1,35 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://negozi.arcaplanet.it/puglia/le/cavallino-strada-statale-16,arcaplanet_it,Arcaplanet,,Cavallino,LE,,IT,+39 0832 152 1108,https://negozi.arcaplanet.it/puglia/le/cavallino-strada-statale-16,,Arcaplanet,Q105530937
-143674,conad_it,Conad,"VIA ROMA SNC, 73020 SAN CASSIANO",,LE,,IT,+39 0836 992507,https://www.conad.it/ricerca-negozi/conad-via-roma-snc-73020-san-cassiano--008147,Mo-Sa 07:30-20:30; Su 08:00-13:00,Conad,Q639075
-143789,conad_it,Conad Superstore,"S.P. PER MAGLIE SNC, 73020 MELPIGNANO",,LE,,IT,+39 0836 331772,https://www.conad.it/ricerca-negozi/conad-superstore-sp-per-maglie-snc-73020-melpignano--009567,Mo-Sa 08:00-20:00; Su 08:00-13:00,Conad Superstore,Q118129616
-143650,conad_it,Conad City,"VIA OTRANTO 38, 73020 UGGIANO LA CHIESA",,LE,,IT,+39 0836 817040,https://www.conad.it/ricerca-negozi/conad-city-via-otranto-38-73020-uggiano-la-chiesa--007737,Mo-Sa 07:30-20:00; Su 08:00-13:00,Conad City,Q57543102
-143766,conad_it,Spazio Conad,"SS 16 KM 962,700 SNC, 73020 CAVALLINO",,LE,,IT,+39 0832 614650,https://www.conad.it/ricerca-negozi/spazio-conad-ss-16-km-962700-snc-73020-cavallino--008027,Mo-Su 09:00-21:00,Spazio Conad,Q118130063
-00PV008862,q8_italia,Q8 Easy,,CAVALLINO,LE,,IT,,,,Q8 Easy,Q1806948
-00PV008643,q8_italia,Q8,,CAVALLINO LOC. CASTROMEDIANO,LE,,IT,,,,Q8,Q1634762
-00PV008682,q8_italia,Q8,,CAVALLINO,LE,,IT,,,,Q8,Q1634762
-00PV008901,q8_italia,Q8,,SANTA CESAREA TERME,LE,,IT,,,,Q8,Q1634762
-264-80153,skoda,V.A.R.S. S.N.C.,,,LE,,IT,,,,Skoda,Q29637
-,visa,,,NOCIGLIA,LE,,IT,,,,,
-,visa,,,CASTRIGNANO DE' GRECI,LE,,IT,,,,,
-,visa,,,BOTRUGNO,LE,,IT,,,,,
-,visa,,,CUTROFIANO,LE,,IT,,,,,
-,visa,,,CUTROFIANO,LE,,IT,,,,,
-,visa,,,CUTROFIANO,LE,,IT,,,,,
-,visa,,,SCORRANO,LE,,IT,,,,,
-,visa,,,CARPIGNANO SALENTINO,LE,,IT,,,,,
-,visa,,,CURSI,LE,,IT,,,,,
-,visa,,,MELPIGNANO,LE,,IT,,,,,
-,visa,,,UGGIANO LA CHIESA,LE,,IT,,,,,
-,visa,,,PALMARIGGI,LE,,IT,,,,,
-,visa,,,CANNOLE,LE,,IT,,,,,
-,visa,,,MARTIGNANO,LE,,IT,,,,,
-,visa,,,CAVALLINO,LE,,IT,,,,,
-,visa,,,CAVALLINO,LE,,IT,,,,,
-,visa,,,CASTROMEDIANO,LE,,IT,,,,,
-cadbb5f63db2c056bbc59ff129db3bde,western_union,TOBACCOS DI FIORASO PAOLA ANNA,,Cavallino,LECCE,,IT,+39 0832 614666,https://location.westernunion.com/it/lecce/cavallino/cadbb5f63db2c056bbc59ff129db3bde,Mo-Su 09:00-21:00,Western Union,Q861042
-4b1f7521be0290338bd90870c4adeec7,western_union,VENNERI ARMANDO,,Scorrano,LECCE,,IT,+39 0836 460425,https://location.westernunion.com/it/lecce/scorrano/4b1f7521be0290338bd90870c4adeec7,Mo-Su 07:00-21:00,Western Union,Q861042
-d348ec11f27f1df5b42c8fb9be99d7a5,western_union,MARASCHIO GIOVANNI LUCA,,Scorrano,LECCE,,IT,+39 0836 460267,https://location.westernunion.com/it/lecce/scorrano/d348ec11f27f1df5b42c8fb9be99d7a5,Mo-Su 07:00-21:30,Western Union,Q861042
-73fcffb32678c33887082ee8749075d0,western_union,BRK DI CARDINALE MICHELE,,Melpignano,LECCE,,IT,+39 0836 439042,https://location.westernunion.com/it/lecce/melpignano/73fcffb32678c33887082ee8749075d0,Mo-Sa 08:00-20:00,Western Union,Q861042
-3aceca5aa032600b2519bf5e5af214d3,western_union,PUNTO GIOCO F LLI GUGLIELMO SN,,Botrugno,LECCE,,IT,+39 0836 992227,https://location.westernunion.com/it/lecce/botrugno/3aceca5aa032600b2519bf5e5af214d3,Mo-Su 08:00-20:00,Western Union,Q861042
-933d553b7571f4ba36283176d7a0d895,western_union,LEONE MARCO,,Nociglia,LECCE,,IT,+39 0836 938034,https://location.westernunion.com/it/lecce/nociglia/933d553b7571f4ba36283176d7a0d895,Mo-Sa 07:30-20:00,Western Union,Q861042
-684f1c0945eb47598eab5488aeae3383,western_union,CALABRESE LUCA,,Cannole,LECCE,,IT,+39 0836 318095,https://location.westernunion.com/it/lecce/cannole/684f1c0945eb47598eab5488aeae3383,Mo-Su 08:00-24:00,Western Union,Q861042
+https://negozi.arcaplanet.it/puglia/le/cavallino-strada-statale-16,arcaplanet_it,Arcaplanet,,Cavallino,LE,73020,IT,+39 0832 152 1108,https://negozi.arcaplanet.it/puglia/le/cavallino-strada-statale-16,,Arcaplanet,Q105530937
+143674,conad_it,Conad,"VIA ROMA SNC, 73020 SAN CASSIANO",,LE,73020,IT,+39 0836 992507,https://www.conad.it/ricerca-negozi/conad-via-roma-snc-73020-san-cassiano--008147,Mo-Sa 07:30-20:30; Su 08:00-13:00,Conad,Q639075
+143789,conad_it,Conad Superstore,"S.P. PER MAGLIE SNC, 73020 MELPIGNANO",,LE,73020,IT,+39 0836 331772,https://www.conad.it/ricerca-negozi/conad-superstore-sp-per-maglie-snc-73020-melpignano--009567,Mo-Sa 08:00-20:00; Su 08:00-13:00,Conad Superstore,Q118129616
+143650,conad_it,Conad City,"VIA OTRANTO 38, 73020 UGGIANO LA CHIESA",,LE,73020,IT,+39 0836 817040,https://www.conad.it/ricerca-negozi/conad-city-via-otranto-38-73020-uggiano-la-chiesa--007737,Mo-Sa 07:30-20:00; Su 08:00-13:00,Conad City,Q57543102
+143766,conad_it,Spazio Conad,"SS 16 KM 962,700 SNC, 73020 CAVALLINO",,LE,73020,IT,+39 0832 614650,https://www.conad.it/ricerca-negozi/spazio-conad-ss-16-km-962700-snc-73020-cavallino--008027,Mo-Su 09:00-21:00,Spazio Conad,Q118130063
+00PV008862,q8_italia,Q8 Easy,,CAVALLINO,LE,73020,IT,,,,Q8 Easy,Q1806948
+00PV008643,q8_italia,Q8,,CAVALLINO LOC. CASTROMEDIANO,LE,73020,IT,,,,Q8,Q1634762
+00PV008682,q8_italia,Q8,,CAVALLINO,LE,73020,IT,,,,Q8,Q1634762
+00PV008901,q8_italia,Q8,,SANTA CESAREA TERME,LE,73020,IT,,,,Q8,Q1634762
+264-80153,skoda,V.A.R.S. S.N.C.,,,LE,73020,IT,,,,Skoda,Q29637
+,visa,,,NOCIGLIA,LE,73020,IT,,,,,
+,visa,,,CASTRIGNANO DE' GRECI,LE,73020,IT,,,,,
+,visa,,,BOTRUGNO,LE,73020,IT,,,,,
+,visa,,,CUTROFIANO,LE,73020,IT,,,,,
+,visa,,,CUTROFIANO,LE,73020,IT,,,,,
+,visa,,,CUTROFIANO,LE,73020,IT,,,,,
+,visa,,,SCORRANO,LE,73020,IT,,,,,
+,visa,,,CARPIGNANO SALENTINO,LE,73020,IT,,,,,
+,visa,,,CURSI,LE,73020,IT,,,,,
+,visa,,,MELPIGNANO,LE,73020,IT,,,,,
+,visa,,,UGGIANO LA CHIESA,LE,73020,IT,,,,,
+,visa,,,PALMARIGGI,LE,73020,IT,,,,,
+,visa,,,CANNOLE,LE,73020,IT,,,,,
+,visa,,,MARTIGNANO,LE,73020,IT,,,,,
+,visa,,,CAVALLINO,LE,73020,IT,,,,,
+,visa,,,CAVALLINO,LE,73020,IT,,,,,
+,visa,,,CASTROMEDIANO,LE,73020,IT,,,,,
+cadbb5f63db2c056bbc59ff129db3bde,western_union,TOBACCOS DI FIORASO PAOLA ANNA,,Cavallino,LECCE,73020,IT,+39 0832 614666,https://location.westernunion.com/it/lecce/cavallino/cadbb5f63db2c056bbc59ff129db3bde,Mo-Su 09:00-21:00,Western Union,Q861042
+4b1f7521be0290338bd90870c4adeec7,western_union,VENNERI ARMANDO,,Scorrano,LECCE,73020,IT,+39 0836 460425,https://location.westernunion.com/it/lecce/scorrano/4b1f7521be0290338bd90870c4adeec7,Mo-Su 07:00-21:00,Western Union,Q861042
+d348ec11f27f1df5b42c8fb9be99d7a5,western_union,MARASCHIO GIOVANNI LUCA,,Scorrano,LECCE,73020,IT,+39 0836 460267,https://location.westernunion.com/it/lecce/scorrano/d348ec11f27f1df5b42c8fb9be99d7a5,Mo-Su 07:00-21:30,Western Union,Q861042
+73fcffb32678c33887082ee8749075d0,western_union,BRK DI CARDINALE MICHELE,,Melpignano,LECCE,73020,IT,+39 0836 439042,https://location.westernunion.com/it/lecce/melpignano/73fcffb32678c33887082ee8749075d0,Mo-Sa 08:00-20:00,Western Union,Q861042
+3aceca5aa032600b2519bf5e5af214d3,western_union,PUNTO GIOCO F LLI GUGLIELMO SN,,Botrugno,LECCE,73020,IT,+39 0836 992227,https://location.westernunion.com/it/lecce/botrugno/3aceca5aa032600b2519bf5e5af214d3,Mo-Su 08:00-20:00,Western Union,Q861042
+933d553b7571f4ba36283176d7a0d895,western_union,LEONE MARCO,,Nociglia,LECCE,73020,IT,+39 0836 938034,https://location.westernunion.com/it/lecce/nociglia/933d553b7571f4ba36283176d7a0d895,Mo-Sa 07:30-20:00,Western Union,Q861042
+684f1c0945eb47598eab5488aeae3383,western_union,CALABRESE LUCA,,Cannole,LECCE,73020,IT,+39 0836 318095,https://location.westernunion.com/it/lecce/cannole/684f1c0945eb47598eab5488aeae3383,Mo-Su 08:00-24:00,Western Union,Q861042

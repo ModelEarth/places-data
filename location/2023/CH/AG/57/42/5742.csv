@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00051,audi,Garage F. Eggenberg AG,"Hauptstrasse 3, 5742 Kölliken",Kölliken,Aargau,,CH,+41 62 723 22 55,,,Audi,Q23317
-,visa,,,KOELLIKEN,AG,,CH,,,,,
-,visa,,,KOELLIKEN,AG,,CH,,,,,
-,visa,,,KOELLIKEN,AG,,CH,,,,,
-,visa,,,KOLLIKEN,AG,,CH,,,,,
+CHEA00051,audi,Garage F. Eggenberg AG,"Hauptstrasse 3, 5742 Kölliken",Kölliken,Aargau,5742,CH,+41 62 723 22 55,,,Audi,Q23317
+,visa,,,KOELLIKEN,AG,5742,CH,,,,,
+,visa,,,KOELLIKEN,AG,5742,CH,,,,,
+,visa,,,KOELLIKEN,AG,5742,CH,,,,,
+,visa,,,KOLLIKEN,AG,5742,CH,,,,,

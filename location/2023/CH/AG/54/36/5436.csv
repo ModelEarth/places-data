@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-10023396,shell,SHELL WÜRENLOS-WALD.,,WÜRENLOS,Aargau,,CH,+41 56 424 17 76,https://find.shell.com/ch/fuel/10023396-shell-wurenlos-wald,24/7,Shell,Q110716465
-10023369,shell,SHELL WÜRENLOS-LIMMAT.,,WÜRENLOS,Aargau,,CH,+41 56 424 11 24,https://find.shell.com/ch/fuel/10023369-shell-wurenlos-limmat,24/7,Shell,Q110716465
-,visa,,,WUERENLOS,AG,,CH,,,,,
-,visa,,,WUERENLOS,AG,,CH,,,,,
-,visa,,,WURENLOS,AG,,CH,,,,,
-,visa,,,WUERENLOS RASTPLATZ,AG,,CH,,,,,
+10023396,shell,SHELL WÜRENLOS-WALD.,,WÜRENLOS,Aargau,5436,CH,+41 56 424 17 76,https://find.shell.com/ch/fuel/10023396-shell-wurenlos-wald,24/7,Shell,Q110716465
+10023369,shell,SHELL WÜRENLOS-LIMMAT.,,WÜRENLOS,Aargau,5436,CH,+41 56 424 11 24,https://find.shell.com/ch/fuel/10023369-shell-wurenlos-limmat,24/7,Shell,Q110716465
+,visa,,,WUERENLOS,AG,5436,CH,,,,,
+,visa,,,WUERENLOS,AG,5436,CH,,,,,
+,visa,,,WURENLOS,AG,5436,CH,,,,,
+,visa,,,WUERENLOS RASTPLATZ,AG,5436,CH,,,,,

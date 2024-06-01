@@ -1,12 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-141151,conad_it,Conad,"VIA APPIA KM.268 SNC, 04026 MINTURNO",,LT,,IT,+39 0771 681205,https://www.conad.it/ricerca-negozi/conad-via-appia-km268-snc-04026-minturno--008807,,Conad,Q639075
-147192,conad_it,Conad City,"Via Filippo Signore 7, 04026 MINTURNO",,LT,,IT,+39 0771 208630,https://www.conad.it/ricerca-negozi/conad-city-via-filippo-signore-7-04026-minturno--010569,,Conad City,Q57543102
-142127,conad_it,Conad,"VIA A. SEBASTIANO 119, 04026 MINTURNO",,LT,,IT,+39 0771 660015,https://www.conad.it/ricerca-negozi/conad-via-a-sebastiano-119-04026-minturno--004700,Mo-Sa 08:00-20:00; Su 08:30-13:00,Conad,Q639075
-141399,conad_it,,"PIAZZA ROMA 2, 04026 MINTURNO",,LT,,IT,+39 0771 658100,https://www.conad.it/ricerca-negozi/margherita-conad-piazza-roma-2-04026-minturno--002414,"Mo-We 07:30-13:00,16:30-20:30; Th 07:30-13:00; Fr-Sa 07:30-13:00,16:30-20:30",Margherita Conad,
-141589,conad_it,,"VIA ARMANDO DIAZ 7, 04026 MINTURNO",,LT,,IT,+39 0771 65753,https://www.conad.it/ricerca-negozi/margherita-conad-via-armando-diaz-7-04026-minturno--004142,"Mo-We 07:45-13:00,16:30-20:00; Th 07:45-13:00; Fr-Sa 07:45-13:00,16:30-20:00",Margherita Conad,
-68395252,moneygram,POSTA PRIVATA NAZIONALE SCAURI,,MINTURNO,LT,,IT,+39 0771 614230,,Mo-Su 08:00-21:00,MoneyGram,Q1944412
-74706398,moneygram,D'ACUNTO MARIA TERESA - MINTURNO,,MINTURNO,LT,,IT,+39 353 302 4658,,Mo-Su 09:00-21:00,MoneyGram,Q1944412
-5f2421e3f62e9b04c65f64d8,remax_it,RE/MAX Rhodium,"Via Appia, 649, 04026, Minturno, LT, Italia",,LT,,IT,+39 0771 613084,,,RE/MAX,Q965845
-03614aa2bd70b7fc3767e08bed5305a6,western_union,D ACUNTO MARIA TERESA,,Minturno,LATINA,,IT,+39 0771 613059,https://location.westernunion.com/it/latina/minturno/03614aa2bd70b7fc3767e08bed5305a6,Mo-Sa 09:00-20:00,Western Union,Q861042
-26c06cfac0184cfd7f0eba32997b5314,western_union,CORRENTE ANTONIO,,Minturno,LATINA,,IT,+39 0771 202677,https://location.westernunion.com/it/latina/minturno/26c06cfac0184cfd7f0eba32997b5314,Mo-Sa 07:00-20:00; Su 07:00-13:00,Western Union,Q861042
-736c21393a15d5656290c48773883087,western_union,ROTONDO PASQUALE,,Minturno,LATINA,,IT,+39 339 698 4059,https://location.westernunion.com/it/latina/minturno/736c21393a15d5656290c48773883087,Mo-Su 07:30-20:00,Western Union,Q861042
+141151,conad_it,Conad,"VIA APPIA KM.268 SNC, 04026 MINTURNO",,LT,04026,IT,+39 0771 681205,https://www.conad.it/ricerca-negozi/conad-via-appia-km268-snc-04026-minturno--008807,,Conad,Q639075
+147192,conad_it,Conad City,"Via Filippo Signore 7, 04026 MINTURNO",,LT,04026,IT,+39 0771 208630,https://www.conad.it/ricerca-negozi/conad-city-via-filippo-signore-7-04026-minturno--010569,,Conad City,Q57543102
+142127,conad_it,Conad,"VIA A. SEBASTIANO 119, 04026 MINTURNO",,LT,04026,IT,+39 0771 660015,https://www.conad.it/ricerca-negozi/conad-via-a-sebastiano-119-04026-minturno--004700,Mo-Sa 08:00-20:00; Su 08:30-13:00,Conad,Q639075
+141399,conad_it,,"PIAZZA ROMA 2, 04026 MINTURNO",,LT,04026,IT,+39 0771 658100,https://www.conad.it/ricerca-negozi/margherita-conad-piazza-roma-2-04026-minturno--002414,"Mo-We 07:30-13:00,16:30-20:30; Th 07:30-13:00; Fr-Sa 07:30-13:00,16:30-20:30",Margherita Conad,
+141589,conad_it,,"VIA ARMANDO DIAZ 7, 04026 MINTURNO",,LT,04026,IT,+39 0771 65753,https://www.conad.it/ricerca-negozi/margherita-conad-via-armando-diaz-7-04026-minturno--004142,"Mo-We 07:45-13:00,16:30-20:00; Th 07:45-13:00; Fr-Sa 07:45-13:00,16:30-20:00",Margherita Conad,
+68395252,moneygram,POSTA PRIVATA NAZIONALE SCAURI,,MINTURNO,LT,04026,IT,+39 0771 614230,,Mo-Su 08:00-21:00,MoneyGram,Q1944412
+74706398,moneygram,D'ACUNTO MARIA TERESA - MINTURNO,,MINTURNO,LT,04026,IT,+39 353 302 4658,,Mo-Su 09:00-21:00,MoneyGram,Q1944412
+5f2421e3f62e9b04c65f64d8,remax_it,RE/MAX Rhodium,"Via Appia, 649, 04026, Minturno, LT, Italia",,LT,04026,IT,+39 0771 613084,,,RE/MAX,Q965845
+03614aa2bd70b7fc3767e08bed5305a6,western_union,D ACUNTO MARIA TERESA,,Minturno,LATINA,04026,IT,+39 0771 613059,https://location.westernunion.com/it/latina/minturno/03614aa2bd70b7fc3767e08bed5305a6,Mo-Sa 09:00-20:00,Western Union,Q861042
+26c06cfac0184cfd7f0eba32997b5314,western_union,CORRENTE ANTONIO,,Minturno,LATINA,04026,IT,+39 0771 202677,https://location.westernunion.com/it/latina/minturno/26c06cfac0184cfd7f0eba32997b5314,Mo-Sa 07:00-20:00; Su 07:00-13:00,Western Union,Q861042
+736c21393a15d5656290c48773883087,western_union,ROTONDO PASQUALE,,Minturno,LATINA,04026,IT,+39 339 698 4059,https://location.westernunion.com/it/latina/minturno/736c21393a15d5656290c48773883087,Mo-Su 07:30-20:00,Western Union,Q861042

@@ -1,39 +1,39 @@
 City,Place Name,Zipcode,Name
-Caen Cedex 4,hugo_boss,,unknown,BOSS Menswear Shop / Casual
-Caen,hugo_boss,,unknown,BOSS Menswear Shop
-Mondeville,lovisa,,unknown,Lovisa
-ARGENCES,visa,,unknown,unknown
-VILLERS BOCAGE,visa,,unknown,unknown
-VIRE,visa,,unknown,unknown
-VAUDRY,visa,,unknown,unknown
-CONDE SUR NOIREAU,visa,,unknown,unknown
-FALAISE,visa,,unknown,unknown
-THURY HARCOURT,visa,,unknown,unknown
-ST PIERRE EN AUGE,visa,,unknown,unknown
-ORBEC,visa,,unknown,unknown
-AUNAY SUR ODON,visa,,unknown,unknown
-EVRECY,visa,,unknown,unknown
-FLEURY SUR ORNE,visa,,unknown,unknown
-IFS,visa,,unknown,unknown
-LISIEUX CEDEX,visa,,unknown,unknown
-LISIEUX,visa,,unknown,unknown
-MONDEVILLE,visa,,unknown,unknown
-CAEN,visa,,unknown,unknown
-CAEN CEDEX 4,visa,,unknown,unknown
-COLOMBELLES,visa,,unknown,unknown
-HEROUVILLE ST CLAIR,visa,,unknown,unknown
-LE MOLAY LITTRY,visa,,unknown,unknown
-BAYEUX,visa,,unknown,unknown
-BAYEUX CEDEX,visa,,unknown,unknown
-OUISTREHAM,visa,,unknown,unknown
-PONT L EVEQUE,visa,,unknown,unknown
-DIVES SUR MER,visa,,unknown,unknown
-CABOURG,visa,,unknown,unknown
-DOUVRES LA DELIVRANDE,visa,,unknown,unknown
-ISIGNY SUR MER,visa,,unknown,unknown
-ST AUBIN SUR MER,visa,,unknown,unknown
-PORT EN BESSIN HUPPAIN,visa,,unknown,unknown
-DEAUVILLE,visa,,unknown,unknown
-TROUVILLE SUR MER,visa,,unknown,unknown
-HONFLEUR,visa,,unknown,unknown
-Bayeux,western_union,,unknown,TABAC PRESSE DE LA CATHEDRALE
+Caen Cedex 4,hugo_boss,"=""14050""",BOSS Menswear Shop / Casual
+Caen,hugo_boss,"=""14000""",BOSS Menswear Shop
+Mondeville,lovisa,"=""14120""",Lovisa
+ARGENCES,visa,"=""14370""",unknown
+VILLERS BOCAGE,visa,"=""14310""",unknown
+VIRE,visa,"=""14500""",unknown
+VAUDRY,visa,"=""14500""",unknown
+CONDE SUR NOIREAU,visa,"=""14110""",unknown
+FALAISE,visa,"=""14700""",unknown
+THURY HARCOURT,visa,"=""14220""",unknown
+ST PIERRE EN AUGE,visa,"=""14170""",unknown
+ORBEC,visa,"=""14290""",unknown
+AUNAY SUR ODON,visa,"=""14260""",unknown
+EVRECY,visa,"=""14210""",unknown
+FLEURY SUR ORNE,visa,"=""14123""",unknown
+IFS,visa,"=""14123""",unknown
+LISIEUX CEDEX,visa,"=""14107""",unknown
+LISIEUX,visa,"=""14100""",unknown
+MONDEVILLE,visa,"=""14120""",unknown
+CAEN,visa,"=""14000""",unknown
+CAEN CEDEX 4,visa,"=""14062""",unknown
+COLOMBELLES,visa,"=""14460""",unknown
+HEROUVILLE ST CLAIR,visa,"=""14200""",unknown
+LE MOLAY LITTRY,visa,"=""14330""",unknown
+BAYEUX,visa,"=""14400""",unknown
+BAYEUX CEDEX,visa,"=""14404""",unknown
+OUISTREHAM,visa,"=""14150""",unknown
+PONT L EVEQUE,visa,"=""14130""",unknown
+DIVES SUR MER,visa,"=""14160""",unknown
+CABOURG,visa,"=""14390""",unknown
+DOUVRES LA DELIVRANDE,visa,"=""14440""",unknown
+ISIGNY SUR MER,visa,"=""14230""",unknown
+ST AUBIN SUR MER,visa,"=""14750""",unknown
+PORT EN BESSIN HUPPAIN,visa,"=""14520""",unknown
+DEAUVILLE,visa,"=""14800""",unknown
+TROUVILLE SUR MER,visa,"=""14360""",unknown
+HONFLEUR,visa,"=""14600""",unknown
+Bayeux,western_union,"=""14400""",TABAC PRESSE DE LA CATHEDRALE

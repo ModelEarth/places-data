@@ -1,13 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-71965310,moneygram,POSTE ITALIANE,,FRASCAROLO,PV,,IT,38484432,,Mo 00:00-24:00; Tu 08:20-13:45; We 00:00-24:00; Th 08:20-13:45; Fr 00:00-24:00; Sa 08:20-12:45; Su 00:00-24:00,MoneyGram,Q1944412
-71965572,moneygram,POSTE ITALIANE,,ZEME,PV,,IT,38454018,,Mo 08:20-13:45; Tu 00:00-24:00; We 08:20-13:45; Th 00:00-24:00; Fr 08:20-13:45; Sa-Su 00:00-24:00,MoneyGram,Q1944412
-,visa,,,OTTOBIANO,PV,,IT,,,,,
-,visa,,,OTTOBIANO,PV,,IT,,,,,
-,visa,,,ZINASCO,PV,,IT,,,,,
-,visa,,,VALLE LOMELLINA,PV,,IT,,,,,
-,visa,,,VALLE LOMELLINA,PV,,IT,,,,,
-,visa,,,CAVA MANARA,PV,,IT,,,,,
-,visa,,,ZINASCO,PV,,IT,,,,,
-,visa,,,CONFIENZA,PV,,IT,,,,,
-ab563311f79afa867ae8939aec59106a,western_union,TABACCHERIA ELISA DI PEVERONI,,Confienza,PAVIA,,IT,+39 0384 64246,https://location.westernunion.com/it/pavia/confienza/ab563311f79afa867ae8939aec59106a,Mo-Sa 07:30-19:30,Western Union,Q861042
-2069024b5cb29eda25a5e92fbc84eea9,western_union,CATTANEO PAOLO,,Sant Angelo Lomellina,PAVIA,,IT,+39 0384 197 0505,https://location.westernunion.com/it/pavia/sant-angelo-lomellina/2069024b5cb29eda25a5e92fbc84eea9,Mo 06:00-21:00; Tu 06:00-12:00; We-Su 06:00-21:00,Western Union,Q861042
+71965310,moneygram,POSTE ITALIANE,,FRASCAROLO,PV,27030,IT,38484432,,Mo 00:00-24:00; Tu 08:20-13:45; We 00:00-24:00; Th 08:20-13:45; Fr 00:00-24:00; Sa 08:20-12:45; Su 00:00-24:00,MoneyGram,Q1944412
+71965572,moneygram,POSTE ITALIANE,,ZEME,PV,27030,IT,38454018,,Mo 08:20-13:45; Tu 00:00-24:00; We 08:20-13:45; Th 00:00-24:00; Fr 08:20-13:45; Sa-Su 00:00-24:00,MoneyGram,Q1944412
+,visa,,,OTTOBIANO,PV,27030,IT,,,,,
+,visa,,,OTTOBIANO,PV,27030,IT,,,,,
+,visa,,,ZINASCO,PV,27030,IT,,,,,
+,visa,,,VALLE LOMELLINA,PV,27030,IT,,,,,
+,visa,,,VALLE LOMELLINA,PV,27030,IT,,,,,
+,visa,,,CAVA MANARA,PV,27030,IT,,,,,
+,visa,,,ZINASCO,PV,27030,IT,,,,,
+,visa,,,CONFIENZA,PV,27030,IT,,,,,
+ab563311f79afa867ae8939aec59106a,western_union,TABACCHERIA ELISA DI PEVERONI,,Confienza,PAVIA,27030,IT,+39 0384 64246,https://location.westernunion.com/it/pavia/confienza/ab563311f79afa867ae8939aec59106a,Mo-Sa 07:30-19:30,Western Union,Q861042
+2069024b5cb29eda25a5e92fbc84eea9,western_union,CATTANEO PAOLO,,Sant Angelo Lomellina,PAVIA,27030,IT,+39 0384 197 0505,https://location.westernunion.com/it/pavia/sant-angelo-lomellina/2069024b5cb29eda25a5e92fbc84eea9,Mo 06:00-21:00; Tu 06:00-12:00; We-Su 06:00-21:00,Western Union,Q861042

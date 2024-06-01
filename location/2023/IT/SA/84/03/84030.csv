@@ -1,11 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-141307,conad_it,Conad Superstore,"VIA PANTONI C.C. DIANO SNC, 84030 ATENA LUCANA",,SA,,IT,+39 0975 71270,https://www.conad.it/ricerca-negozi/conad-superstore-via-pantoni-cc-diano-snc-84030-atena-lucana--009420,Mo-Su 09:00-21:00,Conad Superstore,Q118129616
-70305,giunti_al_punto_it,Libreria Giunti al Punto Atena Lucana,"Contrada Pantoni Snc, c/o Centro Commerciale Diano, 84030 Atena Lucana Scalo SA",Atena Lucana Scalo,SA,,IT,+39 0975 511417,,Mo-Sa 09:00-21:00; Su 10:00-21:00,Giunti al Punto,Q76505309
-00PV008916,q8_italia,Q8,,CASELLE IN PITTARI,SA,,IT,,,,Q8,Q1634762
-264-02278,skoda,AUTO HAUS S.R.L.,,,SA,,IT,,,,Skoda,Q29637
-,visa,,,CASELLE IN PITTARI,SA,,IT,,,,,
-,visa,,,SANZA,SA,,IT,,,,,
-,visa,,,SAN PIETRO AL TANAGRO,SA,,IT,,,,,
-,visa,,,CAGGIANO,SA,,IT,,,,,
-473383514a29e415f2a306f17fcafbef,western_union,PAGANO ROSA,,San Rufo,SALERNO,,IT,+39 0975 395213,https://location.westernunion.com/it/salerno/san-rufo/473383514a29e415f2a306f17fcafbef,Mo-Su 08:00-20:30,Western Union,Q861042
-5c6683ed5af095a29e3d93b7b96a9c29,western_union,FEMMINELLA MARIANNA,,Atena Lucana,SALERNO,,IT,+39 0975 76013,https://location.westernunion.com/it/salerno/atena-lucana/5c6683ed5af095a29e3d93b7b96a9c29,Mo-Su 07:30-20:00,Western Union,Q861042
+141307,conad_it,Conad Superstore,"VIA PANTONI C.C. DIANO SNC, 84030 ATENA LUCANA",,SA,84030,IT,+39 0975 71270,https://www.conad.it/ricerca-negozi/conad-superstore-via-pantoni-cc-diano-snc-84030-atena-lucana--009420,Mo-Su 09:00-21:00,Conad Superstore,Q118129616
+70305,giunti_al_punto_it,Libreria Giunti al Punto Atena Lucana,"Contrada Pantoni Snc, c/o Centro Commerciale Diano, 84030 Atena Lucana Scalo SA",Atena Lucana Scalo,SA,84030,IT,+39 0975 511417,,Mo-Sa 09:00-21:00; Su 10:00-21:00,Giunti al Punto,Q76505309
+00PV008916,q8_italia,Q8,,CASELLE IN PITTARI,SA,84030,IT,,,,Q8,Q1634762
+264-02278,skoda,AUTO HAUS S.R.L.,,,SA,84030,IT,,,,Skoda,Q29637
+,visa,,,CASELLE IN PITTARI,SA,84030,IT,,,,,
+,visa,,,SANZA,SA,84030,IT,,,,,
+,visa,,,SAN PIETRO AL TANAGRO,SA,84030,IT,,,,,
+,visa,,,CAGGIANO,SA,84030,IT,,,,,
+473383514a29e415f2a306f17fcafbef,western_union,PAGANO ROSA,,San Rufo,SALERNO,84030,IT,+39 0975 395213,https://location.westernunion.com/it/salerno/san-rufo/473383514a29e415f2a306f17fcafbef,Mo-Su 08:00-20:30,Western Union,Q861042
+5c6683ed5af095a29e3d93b7b96a9c29,western_union,FEMMINELLA MARIANNA,,Atena Lucana,SALERNO,84030,IT,+39 0975 76013,https://location.westernunion.com/it/salerno/atena-lucana/5c6683ed5af095a29e3d93b7b96a9c29,Mo-Su 07:30-20:00,Western Union,Q861042

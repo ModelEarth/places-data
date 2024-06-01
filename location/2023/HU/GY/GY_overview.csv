@@ -1,21 +1,21 @@
 City,Place Name,Zipcode,Name
-Gyor,avis,,unknown,Avis Hungary Gyor
-Győr,mercedes_benz,,unknown,Autentik Motor-Car Kft.
-Sopron,mercedes_benz,,unknown,Autentik Motor-Car Kft.
-Kapuvár,penny,,unknown,PENNY
-Győr I.,penny,,unknown,PENNY
-Győr Ii.,penny,,unknown,PENNY
-Győr Iii.,penny,,unknown,PENNY
-Sopron,penny,,unknown,PENNY
-Mosonmagyaróvár,penny,,unknown,PENNY
-Csorna,penny,,unknown,PENNY
-unknown,skoda,,unknown,Walter Autó
-Hatvan,tedi,,unknown,TEDi Árukereskedelmi Kft.
-Miskolc,tedi,,unknown,TEDi Árukereskedelmi Kft.
-SOPRONKÖVESD,visa,,unknown,unknown
-FERTŐSZENTMIKLÓS,visa,,unknown,unknown
-SOPRON,visa,,unknown,unknown
-KAPUVÁR,visa,,unknown,unknown
-CSORNA,visa,,unknown,unknown
-JÁNOSSOMORJA,visa,,unknown,unknown
-GYŐR,visa,,unknown,unknown
+Gyor,avis,"=""9024""",Avis Hungary Gyor
+Győr,mercedes_benz,"=""9012""",Autentik Motor-Car Kft.
+Sopron,mercedes_benz,"=""9400""",Autentik Motor-Car Kft.
+Kapuvár,penny,"=""9330""",PENNY
+Győr I.,penny,"=""9023""",PENNY
+Győr Ii.,penny,"=""9026""",PENNY
+Győr Iii.,penny,"=""9024""",PENNY
+Sopron,penny,"=""9400""",PENNY
+Mosonmagyaróvár,penny,"=""9200""",PENNY
+Csorna,penny,"=""9300""",PENNY
+unknown,skoda,"=""9027""",Walter Autó
+Hatvan,tedi,"=""3000""",TEDi Árukereskedelmi Kft.
+Miskolc,tedi,"=""3516""",TEDi Árukereskedelmi Kft.
+SOPRONKÖVESD,visa,"=""9483""",unknown
+FERTŐSZENTMIKLÓS,visa,"=""9444""",unknown
+SOPRON,visa,"=""9400""",unknown
+KAPUVÁR,visa,"=""9330""",unknown
+CSORNA,visa,"=""9300""",unknown
+JÁNOSSOMORJA,visa,"=""9241""",unknown
+GYŐR,visa,"=""9027""",unknown

@@ -1,9 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-105940,bluerhino,AG #177 - Houlka Supermarket,,Houlka,MS,,US,+1 662-568-2455,,,Blue Rhino,Q65681213
-1367472,usps,HOULKA,,HOULKA,MS,,US,+1 662-568-3302,,"Mo-Fr 07:00-11:00,12:00-14:00; Sa 07:30-09:00",United States Postal Service,Q668687
-3885000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,206 WALKER ST,HOULKA,MS,,US,,,,United States Postal Service,Q668687
-3885000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,206 WALKER ST,HOULKA,MS,,US,,,,United States Postal Service,Q668687
-3885000005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,206 WALKER ST,HOULKA,MS,,US,,,,United States Postal Service,Q668687
-,visa,,,NEW HOULKA,MS,,US,,,,,
-,visa,,,HOULKA,MS,,US,,,,,
-,visa,,,HOULKA,MS,,US,,,,,
+105940,bluerhino,AG #177 - Houlka Supermarket,,Houlka,MS,38850,US,+1 662-568-2455,,,Blue Rhino,Q65681213
+6830,dollar_general,Dollar General,,Houlka,MS,38850,US,+1 601-345-3508,https://www.dollargeneral.com/store-directory/ms/houlka/6830,Mo-Su 07:00-22:00,Dollar General,Q145168
+1367472,usps,HOULKA,,HOULKA,MS,38850,US,+1 662-568-3302,,"Mo-Fr 07:00-11:00,12:00-14:00; Sa 07:30-09:00",United States Postal Service,Q668687
+3885000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,206 WALKER ST,HOULKA,MS,38850,US,,,,United States Postal Service,Q668687
+3885000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,206 WALKER ST,HOULKA,MS,38850,US,,,,United States Postal Service,Q668687
+3885000005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,206 WALKER ST,HOULKA,MS,38850,US,,,,United States Postal Service,Q668687
+,visa,,,NEW HOULKA,MS,38850,US,,,,,
+,visa,,,HOULKA,MS,38850,US,,,,,
+,visa,,,HOULKA,MS,38850,US,,,,,
+93d11036e64990480181d96847a01b8a,western_union,DOLLAR GENERAL #6830,,Houlka,MS,38850,US,+1 601-345-3508,https://location.westernunion.com/us/ms/houlka/93d11036e64990480181d96847a01b8a,Mo-Su 07:00-22:00,Western Union,Q861042

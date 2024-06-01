@@ -1,949 +1,945 @@
 City,Place Name,Zipcode,Name
-Contagem,adidas,,unknown,adidas Outlet Store Contagem
-Belo Horizonte,adidas,,unknown,adidas Outlet Store Belo Horizonte
-Uberlândia,audi,Av. Afonso Pena 2698 38400-708 Uberlândia,unknown,AC Uberlândia
-Belo Horizonte,audi,Avenida Raja Gabaglia 4148 30360-670 Belo Horizonte,unknown,AC Belo Horizonte
-Juiz de Fora,audi,Av. Dr. Deusdedith Salgado 5555 36033-000 Juiz de Fora,unknown,AC Juiz de Fora
-Belo Horizonte,bmw_group,,unknown,Euroville BH
-Uberlândia,bmw_group,,unknown,Euroville
-Juiz de Fora,bmw_group,,unknown,Euroville
-Uberaba,bmw_group,,unknown,Euroville Uberaba
-Belo Horizonte,ernst_young,Edifício Statement - Av. do Contorno 5800 16º e 17º andares - Savassi - Belo Horizonte,unknown,EY
-Belo Horizonte,google_offices,"Boulevard Corporate Tower
-Av. dos Andradas 3000 - Andares 14-17
-Santa Efigênia
-Belo Horizonte
-30260-070 Brazil",unknown,Belo Horizonte
-Belo Horizonte,hugo_boss,,unknown,BOSS Menswear Store
-Contagem,hugo_boss,,unknown,BOSS Outlet
-Contagem,indigo,,unknown,Big Contagem
-Varginha,indigo,,unknown,Via Café Garden Shopping
-Pouso Alegre,indigo,,unknown,Serra Sul Shopping
-Uberlândia,indigo,,unknown,Center Shopping Uberlândia
-UBERLÂNDIA,mercedes_benz,,unknown,"TECAR TRIÂNGULO VEÍCULO, PEÇAS E SERVIÇOS LTDA"
-BELO HORIZONTE,mercedes_benz,,unknown,BAMAQ AUTOMÓVEIS LTDA.
-JUIZ DE FORA,mercedes_benz,,unknown,BAMAQ AUTOMÓVEIS LTDA.
-Contagem,nike,,unknown,Nike Factory Store - Contagem
-Belo Horizonte,nissan_europe,,unknown,NAGAI BH
-Ipatinga,nissan_europe,,unknown,KOBE IPATINGA
-Manhuaçu,nissan_europe,,unknown,KOBE MANHUAÇU
-Governador Valadares,nissan_europe,,unknown,KOBE GOV VALADARES
-Pouso Alegre,nissan_europe,,unknown,TOTAL POUSO ALEGRE
-Unaí,nissan_europe,,unknown,PRIMAVIA UNAI
-Ubá,nissan_europe,,unknown,MIHARA UBA
-Sete Lagoas,nissan_europe,,unknown,VIA MONDO SETE LAGOAS
-Uberlândia,nissan_europe,,unknown,CICAL UBERLANDIA
-Juiz de Fora,nissan_europe,,unknown,NAGAI JUIZ DE FORA
-Varginha,nissan_europe,,unknown,VIA MONDO VARGINHA
-Montes Claros,nissan_europe,,unknown,VIA MONTES CLAROS
-Contagem,nissan_europe,,unknown,NAGAI CONTAGEM
-Uberlândia,pague_menos_br,,unknown,Pague Menos
-Juiz de Fora,pague_menos_br,,unknown,Pague Menos
-Montes Claros,pague_menos_br,,unknown,Pague Menos
-Pouso Alegre,pague_menos_br,,unknown,Pague Menos
-Uberaba,pague_menos_br,,unknown,Pague Menos
-Cataguases,pague_menos_br,,unknown,Pague Menos
-Ubá,pague_menos_br,,unknown,Pague Menos
-Itajubá,pague_menos_br,,unknown,Pague Menos
-Coronel Fabriciano,pague_menos_br,,unknown,Pague Menos
-Poços de Caldas,pague_menos_br,,unknown,Pague Menos
-Araguari,pague_menos_br,,unknown,Pague Menos
-Ituiutaba,pague_menos_br,,unknown,Pague Menos
-Araxá,pague_menos_br,,unknown,Pague Menos
-Patos de Minas,pague_menos_br,,unknown,Pague Menos
-Lavras,pague_menos_br,,unknown,Pague Menos
-Belo Horizonte,pague_menos_br,,unknown,Pague Menos
-Contagem,pague_menos_br,,unknown,Pague Menos
-Sete Lagoas,pague_menos_br,,unknown,Pague Menos
-Governador Valadares,pague_menos_br,,unknown,Pague Menos
-Divinópolis,pague_menos_br,,unknown,Pague Menos
-Minas Gerais,petland_us,,unknown,Ouro Fino
-MONTE AZUL,shell,,unknown,POSTO MARTINS E BALDOINO LTDA  EPP
-MAMONAS,shell,,unknown,MARTINS E MARTINS COM COMB LTDA EPP
-JANAUBA,shell,,unknown,MC COM DERIV PETROLEO LTD
-VERDELANDIA,shell,,unknown,POSTO UNIAO VERDELANDIA LTDA EPP
-SALINAS,shell,,unknown,POSTO DE COMB NORTE SUL LTD
-MANGA,shell,,unknown,J J COMBUSTIVEIS LTDA
-SAO JOAO DA PONTE,shell,,unknown,POSTO UNIAO DE SAO JOAO DA PONTE LT
-SANTA CRUZ DE SALINAS,shell,,unknown,RG COM E DERIVADOS DE COMB LTDA ME
-GRAO MOGOL,shell,,unknown,POSTO SHELL - POSTO VEJA LTDA
-FRANCISCO SA,shell,,unknown,JVM DERIV DE PETROLEO E TRANSP LTDA
-JANUARIA,shell,,unknown,J J COMBUSTIVEIS LTDA
-CACHOEIRA DE PAJEU,shell,,unknown,BBC COMERCIO DE COMBUSTIVEIS LTDA
-DIVISA ALEGRE,shell,,unknown,COM DE COMB FLORES DA CUNHA LTDA
-MONTES CLAROS,shell,,unknown,POSTO CATEDRAL DER DE PETROLEO LTD
-MONTE BELO,shell,,unknown,AUTOPOSTO SANHARAO LTDA
-BELO HORIZONTE,shell,,unknown,POSTO ESTEVES LTDA
-CONTAGEM,shell,,unknown,NOVA CONTAGEM COMBUSTIVEIS LTDA
-OLIVEIRA,shell,,unknown,AUTO POSTO CENTER NORTE LTDA
-RIBEIRAO DAS NEVES,shell,,unknown,POSTO ESMERALDAS LTDA
-CAPINOPOLIS,shell,,unknown,POSTO TODA HORA LTDA
-CENTRALINA,shell,,unknown,REDE DE POSTOS MARAJO CENTRALINA LT
-SANTA VITORIA,shell,,unknown,BERNARDES E BASTOS LTDA  ME
-ITUIUTABA,shell,,unknown,AUTO POSTO ITAMARATY LTDA
-MONTE ALEGRE DE MINAS,shell,,unknown,AUTO POSTO DO LEAO LTDA
-PRATA,shell,,unknown,COM E DER DE PETRO BELA VISTA LTDA
-MONTE SIAO,shell,,unknown,AUTO POSTO PETRO CENTER LTDA
-OURO FINO,shell,,unknown,TREVO DE OURO AUTO POSTO LTDA
-SANTA RITA DE CALDAS,shell,,unknown,JOAO BATISTA DE SOUSA E FILHA LTDA
-EXTREMA,shell,,unknown,APICE AUTO POSTO LTDA ME
-ITAPEVA,shell,,unknown,AUTO POSTO ITASUL LTDA
-ARAXA,shell,,unknown,POSTOS ALPA LTDA
-IBIA,shell,,unknown,POSTOS ALPA LTDA
-PERDIZES,shell,,unknown,POSTO CAXUXA MGM LTDA
-PATROCINIO,shell,,unknown,PATROCINIO PETROLEO E PECAS LTDA
-SAO GOTARDO,shell,,unknown,POSTOS ALPA LTDA
-IBIRACI,shell,,unknown,AUTO POSTO RAMOS E GUERRA LTDA EPP
-MONTE CARMELO,shell,,unknown,AUTO POSTO BRASIL LTDA
-UBERABA,shell,,unknown,AUTO POSTO MELO BORGES EIRELI
-PATOS DE MINAS,shell,,unknown,COIMBRA E GOMES LTDA
-DIVINOPOLIS,shell,,unknown,AUTO POSTO TRES BANDEIRAS LTDA
-ITAUNA,shell,,unknown,POSTO NOGUEIRINHA LTDA
-NOVA SERRANA,shell,,unknown,AUTO POSTO CALYPSO LTDA
-CLAUDIO,shell,,unknown,RESENDE RODRIGUES E CIA LTDA
-ARAUJOS,shell,,unknown,PSA COMB LTDA
-PARA DE MINAS,shell,,unknown,AUTO POSTO ALMEIDA LTDA
-CARMOPOLIS DE MINAS,shell,,unknown,AUTO POSTO AMARAL LTDA
-ITATIAIUCU,shell,,unknown,AUTO POSTO RODOCHAVES LTDA
-ITAGUARA,shell,,unknown,POSTO ALVORADA DA SERRA LTDA EPP
-PITANGUI,shell,,unknown,AUTO POSTO CIDADE E CIA LTDA
-MATEUS LEME,shell,,unknown,POSTO AZURITA LTDA
-BOM DESPACHO,shell,,unknown,POSTO E RESTAURANTE PRIMAVERA LTDA
-RIO MANSO,shell,,unknown,POSTO PARAGUAI LTDA
-JUATUBA,shell,,unknown,POSTO RODA D AGUA LTDA
-IGARAPE,shell,,unknown,POSTO BARRA LIMPA LTDA
-FORMIGA,shell,,unknown,POSTO PLANALTO LTDA
-ARCOS,shell,,unknown,POSTO SANTA EDWIGES PETROLEO LTDA
-BETIM,shell,,unknown,POSTO TREVO BETIM LTDA
-CANDEIAS,shell,,unknown,AUTO POSTO CANDEIAS LTDA
-CORREGO FUNDO,shell,,unknown,AUTO POSTO PORTAL DE OURO LTDA
-MARIO CAMPOS,shell,,unknown,EDAL EMPREENDIMENTOS IMOB LTDA
-ESMERALDAS,shell,,unknown,SAO JOSE COMBUSTIVEIS LTDA
-PAPAGAIOS,shell,,unknown,PAREBEM POSTO SANTO ANTONIO LTDA
-SANTA RITA DE JACUTINGA,shell,,unknown,AUTO POSTO JACUTINGA LTDA
-NOVA LIMA,shell,,unknown,PORTOPETRO COMBUSTIVEIS LTDA
-DELFIM MOREIRA,shell,,unknown,POSTO 11 ABAST DE COMB LTDA
-UNAI,shell,,unknown,COM PETR NOVO HORIZONTE LTDA
-BURITIS,shell,,unknown,AUTO POSTO FALCAO BURITIS LTDA
-PARACATU,shell,,unknown,POSTO CRUZEIRO LTDA
-SANTA LUZIA,shell,,unknown,POSTO MORADA DO RIO LTDA
-VESPASIANO,shell,,unknown,WEC EMPREENDIMENTOS EIRELI
-FORMOSO,shell,,unknown,AUTO POSTO FALCAO FORMOSO LTDA
-SABARA,shell,,unknown,POSTO AVIEN LTDA
-LAGOA SANTA,shell,,unknown,AUTO POSTO LS SANTOS DUMONT LTDA
-CAMPANHA,shell,,unknown,POSTO FAZENDINHA COM DE COMB LTDA
-CAMBUQUIRA,shell,,unknown,POSTO ARIEL LTDA ME
-LAMBARI,shell,,unknown,AUTO POSTO CASSINO LTDA
-SAO GONCALO DO SAPUCAI,shell,,unknown,AUTO POSTO PINHEIRINHO LTDA
-TRES CORACOES,shell,,unknown,POSTO BOAVENTURA LTDA.
-ELOI MENDES,shell,,unknown,CARVALHO COM DE COMB LTDA EPP
-VARGINHA,shell,,unknown,AUTO POSTO PGM 500 LTDA
-CONCEICAO DO RIO VERDE,shell,,unknown,AUTO POSTO COSTA NETO LTDA
-NATERCIA,shell,,unknown,AUTO POSTO NATERCIA LTDA
-CAREACU,shell,,unknown,AUTO POSTO TUPY CAREACU LTDA
-CARMO DE MINAS,shell,,unknown,POSTO SHELL N S DO CARMO LTDA
-PARAGUACU,shell,,unknown,UNIAO COM RODRIGUES PAIVA LTDA
-CARMO DA CACHOEIRA,shell,,unknown,COMERCIO DE C NOVA AL CARMO DA CA L
-SAO LOURENCO,shell,,unknown,MOTOR EXPRESS SAO LOU AUTO POSTO LT
-PEDRALVA,shell,,unknown,AUTO POSTO PEDRALVA LTDA
-CAXAMBU,shell,,unknown,AUTO POSTO NUNES E ANDRADE LTDA
-SAO SEBASTIAO DA BELA VISTA,shell,,unknown,REDE DOM PEDRO DE POSTOS LTDA
-TRES PONTAS,shell,,unknown,AUTO POSTO MOTOR EX OSW CRUZ LTDA
-MARIA DA FE,shell,,unknown,AUTO POSTO PONTAL DA SERRA LTDA EPP
-PIUMHI,shell,,unknown,POSTO 4I LTDA
-CAPARAO,shell,,unknown,AUTO POSTO CAPARAO LTDA
-CARANGOLA,shell,,unknown,AUTO POSTO TREVO D AGUA LTDA
-MANHUMIRIM,shell,,unknown,TC AUTO POSTO LTDA
-FERVEDOURO,shell,,unknown,AUTO POSTO XODOZAO LTDA
-REDUTO,shell,,unknown,AUTO POSTO PETROLINA 1 MG LTDA
-MANHUACU,shell,,unknown,AUTO POSTO NAZARAO REALEZA LTDA
-LAJINHA,shell,,unknown,ALESSANDRO HUBNER E FILHOS LTDA
-MURIAE,shell,,unknown,POSTO RIO BAHIA DE MURIAE LTDA
-MATIPO,shell,,unknown,C E C COMERCIO DE COMBUSTIVEIS LTDA
-NANUQUE,shell,,unknown,LIDER COMERCIO DE COMB E LUB LTDA
-SERRA DOS AIMORES,shell,,unknown,AUTO POSTO AIMORES LTDA
-SARDOA,shell,,unknown,SERASELF COMERCIO DE PETROLEO LTDA
-GOVERNADOR VALADARES,shell,,unknown,POSTO MONTE SIAO LTDA
-FREI INOCENCIO,shell,,unknown,REDE DOM PEDRO DE POSTOS LTDA
-ENGENHEIRO CALDAS,shell,,unknown,REDE HG COMBUSTIVEIS LTDA
-GUANHAES,shell,,unknown,POSTO PARAGOMINAS LTDA
-PADRE PARAISO,shell,,unknown,POSTO JK 2 LTDA
-IAPU,shell,,unknown,VITORIA AUTO POSTO LTDA ME
-IPATINGA,shell,,unknown,AP MAGALHAES & CIA LTDA
-CORONEL FABRICIANO,shell,,unknown,AP MAGALHAES E CIA LTDA
-TIMOTEO,shell,,unknown,POSTO CAMPESTRE LTDA
-SERRO,shell,,unknown,POSTO CARGA PESADA LTDA
-MALACACHETA,shell,,unknown,POSTO MALACACHETA S.A
-ITAMBACURI,shell,,unknown,REDE HG COMBUSTIVEIS LTDA
-CARATINGA,shell,,unknown,CIMINI PRAIS CIA LTDA ME
-CONCEICAO DO MATO DENTRO,shell,,unknown,AUTO POSTO BANSOL LTDA EPP
-CAPELINHA,shell,,unknown,JWD COMERCIAL LTDA
-SANTA RITA DE MINAS,shell,,unknown,AUTO POSTO ALIANCA LTDA ME
-ITABIRA,shell,,unknown,POSTO CAMPESTRE ITABIRA LTDA
-IPANEMA,shell,,unknown,LUANA DE MELLO LADEIRA CARVALHO
-TEOFILO OTONI,shell,,unknown,AUTO POSTO TEOFILO OTONI LTDA
-ALEM PARAIBA,shell,,unknown,ALEM PARAIBA COMBUSTIVEIS LTDA
-BICAS,shell,,unknown,POSTO SAO JOSE LTDA
-JUIZ DE FORA,shell,,unknown,AUTO POSTO 040 LTDA
-BARBACENA,shell,,unknown,AUTO POSTO ROSELANCHE LTDA
-BARROSO,shell,,unknown,MOREIRA & FILHOS COM PETRO LTDA
-ANTONIO CARLOS,shell,,unknown,POSTO MIRANDA LTDA
-CARANDAI,shell,,unknown,POSTO ESPERANCA LTDA
-SANTOS DUMONT,shell,,unknown,POSTO LUBEL LTDA
-CRISTIANO OTONI,shell,,unknown,CRISTIANENSE AUTO SERVICOS LTDA EPP
-SAO JOAO DEL REI,shell,,unknown,ORGANIZACOES TEXAS LTDA
-CONSELHEIRO LAFAIETE,shell,,unknown,POSTO NR LTDA
-RIO POMBA,shell,,unknown,RIO POMBA COMBUSTIVEIS LTDA
-RIO NOVO,shell,,unknown,AUTO POSTO RIO NOVO LTDA
-PIRAUBA,shell,,unknown,POSTO UIRAPURU LTDA
-CONGONHAS,shell,,unknown,POSTO ESTANCIA REAL LTDA EPP
-GUAXUPE,shell,,unknown,POSTO SHELL - SAO PAULO MINAS COM.DERIV.PETR.LTDA
-GUARANESIA,shell,,unknown,POSTO 77 LTDA EPP
-ARCEBURGO,shell,,unknown,JOSE ANTONIO TOSCANO
-MONTE SANTO DE MINAS,shell,,unknown,POSTO 7 LTDA
-JACUI,shell,,unknown,JOSE AVELAR DE OLIVEIRA CIA LTDA
-NOVA RESENDE,shell,,unknown,AUTO POSTO TOME LTDA
-SAO SEBASTIAO DO PARAISO,shell,,unknown,POSTO COOLAPA LTDA
-POCOS DE CALDAS,shell,,unknown,R R COMERCIO DE COMBUSTIVEIS LTDA
-ALPINOPOLIS,shell,,unknown,AUTO POSTO VENTANIA LTDA
-ITAU DE MINAS,shell,,unknown,BRASIL NEGOCIOS ITAU AUTO POSTO LTD
-PASSOS,shell,,unknown,POSTO SHELL - AUTO POSTO 17 EIRELI
-CAMPESTRE,shell,,unknown,POSTO SANTO AGOSTINHO LTDA
-CARMO DO RIO CLARO,shell,,unknown,POSTO PIMENTA LTDA
-ALFENAS,shell,,unknown,ALVES E CIA LTDA
-ALMENARA,shell,,unknown,DISTRIBUIDORA AUTO VALE LTDA
-PONTE NOVA,shell,,unknown,AUTO POSTO VITORIA LTDA
-URUCANIA,shell,,unknown,POSTO LUPIAZZA EIRELI EPP
-PORTO FIRME,shell,,unknown,IRMAOS CARVALHO SOUZA E CIA LTDA.
-RIO CASCA,shell,,unknown,POSTO CAMPOS E FARIA LTDA EPP
-VICOSA,shell,,unknown,POSTO CANAA LTDA
-ABRE CAMPO,shell,,unknown,OLIVEIRA FERNANDES COM DE COMB LTDA
-MARIANA,shell,,unknown,ELIAS E GUIMARAES COM DE COMB E LUB
-ERVALIA,shell,,unknown,AUTO POSTO BELA VISTA DE ERVALIA LT
-SENADOR FIRMINO,shell,,unknown,P DE COMB E LUB N.S. DA CONCEICAO
-OURO PRETO,shell,,unknown,AUTO POSTO OURO PRETO
-VISCONDE DO RIO BRANCO,shell,,unknown,POSTO VARGAS DE VISCONDE LTDA
-JOAO MONLEVADE,shell,,unknown,POSTO LULU LTDA
-SANTA BARBARA,shell,,unknown,POSTO CARACA EIRELI EPP
-UBA,shell,,unknown,G5 COMERCIO DE COMBUSTIVEIS LTDA
-BARAO DE COCAIS,shell,,unknown,POSTO CAMPESTRE ITABIRA LTDA
-RODEIRO,shell,,unknown,AUTO POSTO RODEIRO LTDA
-CATUJI,shell,,unknown,ENZO DERIVADOS DE PETROLEO LTDA
-CARLOS CHAGAS,shell,,unknown,POSAR COM DE COMB E LUB EIRELI
-ITAOBIM,shell,,unknown,POSTO TEIMOZAO LTDA
-CARBONITA,shell,,unknown,AUTO POSTO NUNES ROCHA LTDA  EPP
-CAMPOS GERAIS,shell,,unknown,AUTO POSTO CAMPOS GERAIS LTDA
-BOA ESPERANCA,shell,,unknown,AUTO P S PADRE VICTOR LTDA
-MACHADO,shell,,unknown,AUTO POSTO MENINO JESUS DE PRAGA MR LTDA
-NEPOMUCENO,shell,,unknown,AUTO POSTO ARCANJO MIGUEL II LTDA
-GUAPE,shell,,unknown,COOP AGRO PECUARIA DE BOA ESP LTDA
-CAMPO BELO,shell,,unknown,AUTO POSTO TUPY CAMPO BELO LTDA
-POCO FUNDO,shell,,unknown,AUTO POSTO POCO FUNDO LTDA
-LAVRAS,shell,,unknown,AUTO POSTO LAVRAS SHELL LTDA
-FRONTEIRA,shell,,unknown,AUTO POSTO KALFAR LTDA
-SANTO ANTONIO DO AMPARO,shell,,unknown,AUTO POSTO SANTA MONICA MR LTDA
-BOM SUCESSO,shell,,unknown,POSTO LUIZINHO COME DE COMB EIRELI VEIS EIRELI
-NAZARENO,shell,,unknown,AUTO POSTO MOTOR EXP NAZARENO LTDA
-CARRANCAS,shell,,unknown,POSTO FELIZ EIRELI
-SAO TIAGO,shell,,unknown,RICARDO COMBUSTIVEIS LTDA
-DIAMANTINA,shell,,unknown,COMERC COMBUST COELHO NEVES LTDA
-GOUVEIA,shell,,unknown,POSTO KOBU LTDA EPP
-SANTANA DO RIACHO,shell,,unknown,POSTO SERRA DO CIPO LTDA
-CURVELO,shell,,unknown,POSTO DENISE II LTDA
-CORDISBURGO,shell,,unknown,POSTO CORDISBURGO LTDA
-BOCAIUVA,shell,,unknown,POSTO ZUMBI LTDA  EPP
-FELIXLANDIA,shell,,unknown,COMERCIAL DE PETROLEO ALIANCA LTDA
-SETE LAGOAS,shell,,unknown,IRMAOS SILVA SA
-MATOZINHOS,shell,,unknown,POSTO VALE VERDE MATOZINHOS LTDA
-CLARO DOS POCOES,shell,,unknown,POSTO HAVANA DER DE PET LTDA
-BOM JESUS DO AMPARO,shell,,unknown,TREVO POSTO DE SERVICOS LTDA
-ITURAMA,shell,,unknown,AUTO POSTO ELDORADO LTDA
-CARNEIRINHO,shell,,unknown,ROSSINI E ROSSINI LTDA
-FRUTAL,shell,,unknown,AUTO POSTO WV FRUTAL COM COM LTDA
-UBERLANDIA,shell,,unknown,EDEM AUTO POSTO LTDA
-ARAGUARI,shell,,unknown,COOPERCITRUS COOP PRODUTORES RURAIS
-INDIANOPOLIS,shell,,unknown,JAIR FERREIRA DA CUNHA
-SARZEDO,shell,,unknown,POSTO DE COM AQUI SARZEDO LTDA
-LUZ,shell,,unknown,POSTO SANTA EDWIGES PETROLEO LTDA
-POMPEU,shell,,unknown,LEONARDO CAMPOS E CIA LTDA
-CAPITOLIO,shell,,unknown,POSTO MIRANTE DO LAGO LTDA
-LEOPOLDINA,shell,,unknown,COM DE COMB 3 D DE LEOPOLDINA LTDA
-TRES MARIAS,shell,,unknown,POSTO PARDAL LTDA.
-SAO GONCALO DO ABAETE,shell,,unknown,POSTO SANTA EDWIGES PETROLEO LTDA
-BURITIZEIRO,shell,,unknown,LAUTON E VARGAS COMBUSTIVEIS LTDA
-PIRAPORA,shell,,unknown,POSTO VILA PIRAPORA LTDA
-JOAO PINHEIRO,shell,,unknown,POSTO SANTA EDWIGES PETROLEO LTDA
-PRESIDENTE OLEGARIO,shell,,unknown,MARRA E MARRA COMERCIAL LTDA
-VAZANTE,shell,,unknown,POSTO LAPAO LTDA
-CATAGUASES,shell,,unknown,MODELO COM. E SERV. CATAGUASES LTDA
-DESTERRO DE ENTRE RIOS,shell,,unknown,AUTO POSTO JA DUARTE COM LTDA
-ITABIRITO,shell,,unknown,V E G COM DE COMBUS E LUBRIF LTDA
-POUSO ALEGRE,shell,,unknown,NUNES COMERCIO DE COMBUSTIVEIS LTDA
-CONGONHAL,shell,,unknown,JOSE ERNESTO ANSORGE EIRELI
-SANTA RITA DO SAPUCAI,shell,,unknown,COOPREGIONAL AGROPECUARIA DE SANTA
-CONCEICAO DOS OUROS,shell,,unknown,IRMAOS ROGERIO LTDA
-PIRANGUINHO,shell,,unknown,POSTO 5 ABAST DE COMB LTDA
-CAMBUI,shell,,unknown,GERALDO CYPRIANO DE MORAIS
-GONCALVES,shell,,unknown,POSTO 8 ABAST DE COMB LTDA
-ITAJUBA,shell,,unknown,SOC.MOTORISTAS DO SUL DE MINAS LTDA
-MUTUM,shell,,unknown,AUTO POSTO KASAG LTDA EPP
-SAO VICENTE DE MINAS,shell,,unknown,AUTO POSTO FERES SILVA LTDA
-BOM JARDIM DE MINAS,shell,,unknown,AUTO POSTO FERES MACIELLO LTDA
-CRUZILIA,shell,,unknown,DTA AUTO POSTO LTDA
-BAEPENDI,shell,,unknown,AUTO POSTO BAEPENDI LTDA
-POUSO ALTO,shell,,unknown,POSTO DE SERVICOS R R 33 LTDA EPP
-ITAMONTE,shell,,unknown,COM COMB NOVA ALIANCA ITAMONTE LTDA
-CHAPADA GAUCHA,shell,,unknown,POSTO CHAPADAO EIRELI
-BRASILIA DE MINAS,shell,,unknown,JHR COM DE COMB VIP LTDA EPP
-CORACAO DE JESUS,shell,,unknown,ALENCAR E PRATES LTDA
-OURO BRANCO,visa,,unknown,unknown
-MORADA NOVA DE MINAS,visa,,unknown,unknown
-CRUZEIRO FORTALEZA,visa,,unknown,unknown
-JORDANIA,visa,,unknown,unknown
-SANTA MARIA DO SALTO,visa,,unknown,unknown
-JACINTO,visa,,unknown,unknown
-SANTO ANTONIO DO JACINTO,visa,,unknown,unknown
-RUBIM,visa,,unknown,unknown
-BANDEIRA,visa,,unknown,unknown
-NOVA UNIAO,visa,,unknown,unknown
-MATA VERDE,visa,,unknown,unknown
-PALMOPOLIS,visa,,unknown,unknown
-ALMENARA,visa,,unknown,unknown
-RIO DO PRADO,visa,,unknown,unknown
-SERRA DOS AIMORES,visa,,unknown,unknown
-DIVISOPOLIS,visa,,unknown,unknown
-FELISBURGO,visa,,unknown,unknown
-NANUQUE,visa,,unknown,unknown
-UMBURATIBA,visa,,unknown,unknown
-JEQUITINHONHA,visa,,unknown,unknown
-FRONTEIRA DOS VALES,visa,,unknown,unknown
-JOAIMA,visa,,unknown,unknown
-DIVISA ALEGRE,visa,,unknown,unknown
-PEDRA AZUL,visa,,unknown,unknown
-AGUAS FORMOSAS,visa,,unknown,unknown
-CRISOLITA,visa,,unknown,unknown
-CARLOS CHAGAS,visa,,unknown,unknown
-AGUAS VERMELHAS,visa,,unknown,unknown
-NINHEIRA,visa,,unknown,unknown
-PAVAO,visa,,unknown,unknown
-MONTE FORMOSO,visa,,unknown,unknown
-MEDINA,visa,,unknown,unknown
-TURMALINA,visa,,unknown,unknown
-BERIZAL,visa,,unknown,unknown
-NOVO ORIENTE DE MINAS,visa,,unknown,unknown
-ITAOBIM,visa,,unknown,unknown
-PONTO DOS VOLANTES,visa,,unknown,unknown
-SAO JOAO DO PARAISO,visa,,unknown,unknown
-S JOAO DO PARAISO,visa,,unknown,unknown
-ATALEIA,visa,,unknown,unknown
-CURRAL DE DENTRO,visa,,unknown,unknown
-PADRE PARAISO,visa,,unknown,unknown
-MANTENA,visa,,unknown,unknown
-CATUJI,visa,,unknown,unknown
-ITINGA,visa,,unknown,unknown
-OURO VERDE DE MINAS,visa,,unknown,unknown
-CARAI,visa,,unknown,unknown
-VARGEM GRANDE DO RIO PARDO,visa,,unknown,unknown
-TEOFILO OTONI,visa,,unknown,unknown
-ITABIRINHA DE MANTENA,visa,,unknown,unknown
-ITABIRINHA,visa,,unknown,unknown
-ITAIPE,visa,,unknown,unknown
-ENGENHEIRO CALDAS,visa,,unknown,unknown
-CUPARAQUE,visa,,unknown,unknown
-TAIOBEIRAS,visa,,unknown,unknown
-FREI GASPAR,visa,,unknown,unknown
-MONTEZUMA,visa,,unknown,unknown
-CENTRAL DE MINAS,visa,,unknown,unknown
-SAO JOSE DO DIVINO,visa,,unknown,unknown
-LADAINHA,visa,,unknown,unknown
-AIMORES,visa,,unknown,unknown
-MENDES PIMENTEL,visa,,unknown,unknown
-ARACUAI,visa,,unknown,unknown
-SALINAS,visa,,unknown,unknown
-NOVO CRUZEIRO,visa,,unknown,unknown
-ITAMBACURI,visa,,unknown,unknown
-SAO FELIX DE MINAS,visa,,unknown,unknown
-POTE,visa,,unknown,unknown
-NOVORIZONTE,visa,,unknown,unknown
-RIO PARDO DE MINAS,visa,,unknown,unknown
-RESPLENDOR,visa,,unknown,unknown
-DIVINO DAS LARANJEIRAS,visa,,unknown,unknown
-ESPINOSA,visa,,unknown,unknown
-FRUTA DE LEITE,visa,,unknown,unknown
-CONSELHEIRO PENA,visa,,unknown,unknown
-VIRGEM DA LAPA,visa,,unknown,unknown
-JENIPAPO DE MINAS,visa,,unknown,unknown
-MONTE AZUL,visa,,unknown,unknown
-FRUTAL,visa,,unknown,unknown
-MATO VERDE,visa,,unknown,unknown
-FRANCISCOPOLIS,visa,,unknown,unknown
-MAMONAS,visa,,unknown,unknown
-FRANCISCO BADARO,visa,,unknown,unknown
-MALACACHETA,visa,,unknown,unknown
-BERILO,visa,,unknown,unknown
-CATUTI,visa,,unknown,unknown
-FREI INOCENCIO,visa,,unknown,unknown
-MATHIAS LOBATO,visa,,unknown,unknown
-SERRANOPOLIS DE MINAS,visa,,unknown,unknown
-MUTUM,visa,,unknown,unknown
-ANGELANDIA,visa,,unknown,unknown
-GAMELEIRAS,visa,,unknown,unknown
-SETUBINHA,visa,,unknown,unknown
-CHAPADA DO NORTE,visa,,unknown,unknown
-GOVERNADOR VALADARES,visa,,unknown,unknown
-JOSE GONCALVES DE MINAS,visa,,unknown,unknown
-POCRANE,visa,,unknown,unknown
-SAO JOSE DA SAFIRA,visa,,unknown,unknown
-CAPITAO ANDRADE,visa,,unknown,unknown
-ITANHOMI,visa,,unknown,unknown
-PAI PEDRO,visa,,unknown,unknown
-IBIRACI,visa,,unknown,unknown
-PORTEIRINHA,visa,,unknown,unknown
-MINAS NOVAS,visa,,unknown,unknown
-AGUA BOA,visa,,unknown,unknown
-ALPERCATA,visa,,unknown,unknown
-LEME DO PRADO,visa,,unknown,unknown
-VIRGOLANDIA,visa,,unknown,unknown
-RIACHO DOS MACHADOS,visa,,unknown,unknown
-CRISTALIA,visa,,unknown,unknown
-IPANEMA,visa,,unknown,unknown
-GRAO MOGOL,visa,,unknown,unknown
-CAPELINHA,visa,,unknown,unknown
-SANTA MARIA DO SUACUI,visa,,unknown,unknown
-MONTE ALEGRE DE MINAS,visa,,unknown,unknown
-LAJINHA,visa,,unknown,unknown
-CHALE,visa,,unknown,unknown
-TARUMIRIM,visa,,unknown,unknown
-COROACI,visa,,unknown,unknown
-VEREDINHA,visa,,unknown,unknown
-SOBRALIA,visa,,unknown,unknown
-IMBE DE MINAS,visa,,unknown,unknown
-JOSE RAYDAN,visa,,unknown,unknown
-NOVA PORTEIRINHA,visa,,unknown,unknown
-JANAUBA,visa,,unknown,unknown
-DOM CAVATI,visa,,unknown,unknown
-BOTUMIRIM,visa,,unknown,unknown
-SARDOA,visa,,unknown,unknown
-SAO JOAO DO ORIENTE,visa,,unknown,unknown
-PERIQUITO,visa,,unknown,unknown
-INHAPIM,visa,,unknown,unknown
-UBAPORANGA,visa,,unknown,unknown
-SAO PEDRO DO SUACUI,visa,,unknown,unknown
-PIEDADE DE CARATINGA,visa,,unknown,unknown
-IAPU,visa,,unknown,unknown
-PECANHA,visa,,unknown,unknown
-SAO JOSE DO JACURI,visa,,unknown,unknown
-GUANHAES,visa,,unknown,unknown
-GONZAGA,visa,,unknown,unknown
-BUGRE,visa,,unknown,unknown
-CARATINGA,visa,,unknown,unknown
-SIMONESIA,visa,,unknown,unknown
-ITAMARANDIBA,visa,,unknown,unknown
-ALTO CAPARAO,visa,,unknown,unknown
-JAIBA,visa,,unknown,unknown
-VERDELANDIA,visa,,unknown,unknown
-ENTRE FOLHAS,visa,,unknown,unknown
-BELO ORIENTE,visa,,unknown,unknown
-CARBONITA,visa,,unknown,unknown
-MANHUMIRIM,visa,,unknown,unknown
-MANHUACU,visa,,unknown,unknown
-SANTA BARBARA DO LESTE,visa,,unknown,unknown
-VARGEM ALEGRE,visa,,unknown,unknown
-DIVINOLANDIA DE MINAS,visa,,unknown,unknown
-COLUNA,visa,,unknown,unknown
-ESPERA FELIZ,visa,,unknown,unknown
-MANGA,visa,,unknown,unknown
-IPABA,visa,,unknown,unknown
-MATIAS CARDOSO,visa,,unknown,unknown
-SAO JOAO EVANGELISTA,visa,,unknown,unknown
-S JOAO EVANGELISTA,visa,,unknown,unknown
-FRANCISCO SA,visa,,unknown,unknown
-ITACAMBIRA,visa,,unknown,unknown
-VIRGINOPOLIS,visa,,unknown,unknown
-VARZELANDIA,visa,,unknown,unknown
-PAULISTAS,visa,,unknown,unknown
-SANTANA DO PARAISO,visa,,unknown,unknown
-PINGO-D'AGUA,visa,,unknown,unknown
-MESQUITA,visa,,unknown,unknown
-SAO JOAO DO MANHUACU,visa,,unknown,unknown
-IPATINGA,visa,,unknown,unknown
-CARANGOLA,visa,,unknown,unknown
-CAPUTIRA,visa,,unknown,unknown
-BRAUNAS,visa,,unknown,unknown
-RIO VERMELHO,visa,,unknown,unknown
-SAO JOAO DAS MISSOES,visa,,unknown,unknown
-S JOAO DAS MISSOES,visa,,unknown,unknown
-DATAS,visa,,unknown,unknown
-DIVINO,visa,,unknown,unknown
-SANTA MARGARIDA,visa,,unknown,unknown
-TIMOTEO,visa,,unknown,unknown
-CORONEL FABRICIANO,visa,,unknown,unknown
-CAPITAO ENEAS,visa,,unknown,unknown
-ITACARAMBI,visa,,unknown,unknown
-MATIPO,visa,,unknown,unknown
-SERRA AZUL DE MINAS,visa,,unknown,unknown
-RAUL SOARES,visa,,unknown,unknown
-FELICIO DOS SANTOS,visa,,unknown,unknown
-PEDRA BONITA,visa,,unknown,unknown
-MONTALVANIA,visa,,unknown,unknown
-MONTES CLAROS,visa,,unknown,unknown
-DORES DE GUANHAES,visa,,unknown,unknown
-SABINOPOLIS,visa,,unknown,unknown
-ABRE CAMPO,visa,,unknown,unknown
-SAO JOAO DA PONTE,visa,,unknown,unknown
-OLHOS-D'AGUA,visa,,unknown,unknown
-EUGENOPOLIS,visa,,unknown,unknown
-SAO GONCALO DO RIO PRETO,visa,,unknown,unknown
-SERICITA,visa,,unknown,unknown
-NOVA ERA,visa,,unknown,unknown
-PATROCINIO DO MURIAE,visa,,unknown,unknown
-IBIRACATU,visa,,unknown,unknown
-MIRADOURO,visa,,unknown,unknown
-FERROS,visa,,unknown,unknown
-JEQUERI,visa,,unknown,unknown
-PATIS,visa,,unknown,unknown
-RIO CASCA,visa,,unknown,unknown
-BOCAIUVA,visa,,unknown,unknown
-ARAPONGA,visa,,unknown,unknown
-JEQUITAI,visa,,unknown,unknown
-CARMESIA,visa,,unknown,unknown
-MURIAE,visa,,unknown,unknown
-CONEGO MARINHO,visa,,unknown,unknown
-JANUARIA,visa,,unknown,unknown
-MONSENHOR PAULO,visa,,unknown,unknown
-SERRO,visa,,unknown,unknown
-DELFIM MOREIRA,visa,,unknown,unknown
-LEOPOLDINA,visa,,unknown,unknown
-MIRABELA,visa,,unknown,unknown
-URUCANIA,visa,,unknown,unknown
-SEM PEIXE,visa,,unknown,unknown
-ALVORADA DE MINAS,visa,,unknown,unknown
-CANAA,visa,,unknown,unknown
-SANTA MARIA DE ITABIRA,visa,,unknown,unknown
-JAPONVAR,visa,,unknown,unknown
-SANTA CRUZ DO ESCALVADO,visa,,unknown,unknown
-PEDRAS DE MARIA DA CRUZ,visa,,unknown,unknown
-LONTRA,visa,,unknown,unknown
-S DOMINGOS PRATA,visa,,unknown,unknown
-SAO DOMINGOS DO PRATA,visa,,unknown,unknown
-DIAMANTINA,visa,,unknown,unknown
-SANTO ANTONIO DO RIO ABAIXO,visa,,unknown,unknown
-ERVALIA,visa,,unknown,unknown
-PIRAPETINGA,visa,,unknown,unknown
-LARANJAL,visa,,unknown,unknown
-PRESIDENTE KUBITSCHEK,visa,,unknown,unknown
-PONTE NOVA,visa,,unknown,unknown
-CONCEICAO DO MATO DENTRO,visa,,unknown,unknown
-ITABIRA,visa,,unknown,unknown
-JOAO MONLEVADE,visa,,unknown,unknown
-SANTANA DE CATAGUASES,visa,,unknown,unknown
-MORRO DO PILAR,visa,,unknown,unknown
-VICOSA,visa,,unknown,unknown
-MIRAI,visa,,unknown,unknown
-ALVINOPOLIS,visa,,unknown,unknown
-COIMBRA,visa,,unknown,unknown
-TEIXEIRAS,visa,,unknown,unknown
-ITAMBE DO MATO DENTRO,visa,,unknown,unknown
-GUIRICEMA,visa,,unknown,unknown
-RIO PIRACICABA,visa,,unknown,unknown
-BRASILIA DE MINAS,visa,,unknown,unknown
-BARRA LONGA,visa,,unknown,unknown
-GOUVEA,visa,,unknown,unknown
-GOUVEIA,visa,,unknown,unknown
-CLARO DOS POCOES,visa,,unknown,unknown
-SAO GERALDO,visa,,unknown,unknown
-CORACAO DE JESUS,visa,,unknown,unknown
-BONITO DE MINAS,visa,,unknown,unknown
-GUARACIABA,visa,,unknown,unknown
-CONGONHAS DO NORTE,visa,,unknown,unknown
-VISCONDE DO RIO BRANCO,visa,,unknown,unknown
-CATAGUASES,visa,,unknown,unknown
-GUIDOVAL,visa,,unknown,unknown
-VOLTA GRANDE,visa,,unknown,unknown
-ACAIACA,visa,,unknown,unknown
-MOEDA,visa,,unknown,unknown
-SAO GONCALO DO RIO ABAIXO,visa,,unknown,unknown
-PAULA CANDIDO,visa,,unknown,unknown
-DONA EUZEBIA,visa,,unknown,unknown
-RODEIRO,visa,,unknown,unknown
-PORTO FIRME,visa,,unknown,unknown
-SAO JOAO DA LAGOA,visa,,unknown,unknown
-UBA,visa,,unknown,unknown
-ASTOLFO DUTRA,visa,,unknown,unknown
-SANTA BARBARA,visa,,unknown,unknown
-ITAMARATI DE MINAS,visa,,unknown,unknown
-DIVINESIA,visa,,unknown,unknown
-BUENOPOLIS,visa,,unknown,unknown
-ALEM PARAIBA,visa,,unknown,unknown
-CATAS ALTAS,visa,,unknown,unknown
-MARIANA,visa,,unknown,unknown
-BARAO DE COCAIS,visa,,unknown,unknown
-SENADOR FIRMINO,visa,,unknown,unknown
-TOCANTINS,visa,,unknown,unknown
-ARGIRITA,visa,,unknown,unknown
-PRESIDENTE BERNARDES,visa,,unknown,unknown
-SAO FRANCISCO,visa,,unknown,unknown
-UBAI,visa,,unknown,unknown
-PIRAUBA,visa,,unknown,unknown
-JABOTICATUBAS,visa,,unknown,unknown
-PIRANGA,visa,,unknown,unknown
-DORES DO TURVO,visa,,unknown,unknown
-BRAS PIRES,visa,,unknown,unknown
-AUGUSTO DE LIMA,visa,,unknown,unknown
-BELO VALE,visa,,unknown,unknown
-GUARANI,visa,,unknown,unknown
-SANTO HIPOLITO,visa,,unknown,unknown
-CAETE,visa,,unknown,unknown
-SAO JOAO NEPOMUCENO,visa,,unknown,unknown
-ICARAI DE MINAS,visa,,unknown,unknown
-OURO PRETO,visa,,unknown,unknown
-SENHORA DE OLIVEIRA,visa,,unknown,unknown
-BALDIM,visa,,unknown,unknown
-RIO POMBA,visa,,unknown,unknown
-CAETANOPOLIS,visa,,unknown,unknown
-CIPOTANEA,visa,,unknown,unknown
-RIO NOVO,visa,,unknown,unknown
-NOVA PONTE,visa,,unknown,unknown
-JEQUITIBA,visa,,unknown,unknown
-LAGOA SANTA,visa,,unknown,unknown
-SANTA LUZIA,visa,,unknown,unknown
-BICAS,visa,,unknown,unknown
-VESPASIANO,visa,,unknown,unknown
-SABARA,visa,,unknown,unknown
-MAR DE ESPANHA,visa,,unknown,unknown
-LAMIM,visa,,unknown,unknown
-TABULEIRO,visa,,unknown,unknown
-RAPOSOS,visa,,unknown,unknown
-ITABIRITO,visa,,unknown,unknown
-RIO ESPERA,visa,,unknown,unknown
-INHAUMA,visa,,unknown,unknown
-MERCES,visa,,unknown,unknown
-BELO HORIZONTE,visa,,unknown,unknown
-GOIANA,visa,,unknown,unknown
-RIO ACIMA,visa,,unknown,unknown
-CONFINS,visa,,unknown,unknown
-LASSANCE,visa,,unknown,unknown
-NOVA LIMA,visa,,unknown,unknown
-SAO JOSE DA LAPA,visa,,unknown,unknown
-CHIADOR,visa,,unknown,unknown
-SAO ROMAO,visa,,unknown,unknown
-PEQUERI,visa,,unknown,unknown
-CORINTO,visa,,unknown,unknown
-ITAVERAVA,visa,,unknown,unknown
-PEDRO LEOPOLDO,visa,,unknown,unknown
-VARZEA DA PALMA,visa,,unknown,unknown
-CORONEL PACHECO,visa,,unknown,unknown
-RIBEIRAO DAS NEVES,visa,,unknown,unknown
-PASSABEM,visa,,unknown,unknown
-INDAIABIRA,visa,,unknown,unknown
-MATOZINHOS,visa,,unknown,unknown
-CAPIM BRANCO,visa,,unknown,unknown
-FORMOSO,visa,,unknown,unknown
-CAPELA NOVA,visa,,unknown,unknown
-PINTOPOLIS,visa,,unknown,unknown
-SANTANA DO DESERTO,visa,,unknown,unknown
-CURVELO,visa,,unknown,unknown
-PRUDENTE DE MORAIS,visa,,unknown,unknown
-CONTAGEM,visa,,unknown,unknown
-SENHORA DOS REMEDIOS,visa,,unknown,unknown
-JUIZ DE FORA,visa,,unknown,unknown
-CONGONHAS,visa,,unknown,unknown
-SANTANA DOS MONTES,visa,,unknown,unknown
-PIRAPORA,visa,,unknown,unknown
-CORDISBURGO,visa,,unknown,unknown
-SETE LAGOAS,visa,,unknown,unknown
-BRUMADINHO,visa,,unknown,unknown
-CONSELHEIRO LAFAIETE,visa,,unknown,unknown
-C LAFAIETE,visa,,unknown,unknown
-IBIRITE,visa,,unknown,unknown
-BURITIZEIRO,visa,,unknown,unknown
-MACHADO,visa,,unknown,unknown
-SANTA BARBARA DO TUGURIO,visa,,unknown,unknown
-ESMERALDAS,visa,,unknown,unknown
-BETIM,visa,,unknown,unknown
-TRES MARIAS,visa,,unknown,unknown
-MATIAS BARBOSA,visa,,unknown,unknown
-SIMAO PEREIRA,visa,,unknown,unknown
-CHAPADA GAUCHA,visa,,unknown,unknown
-SANTOS DUMONT,visa,,unknown,unknown
-CRISTIANO OTONI,visa,,unknown,unknown
-SARZEDO,visa,,unknown,unknown
-PARAOPEBA,visa,,unknown,unknown
-CARANDAI,visa,,unknown,unknown
-MARIO CAMPOS,visa,,unknown,unknown
-JECEABA,visa,,unknown,unknown
-BARBACENA,visa,,unknown,unknown
-ALFREDO VASCONCELOS,visa,,unknown,unknown
-SANTANA PIRAPAMA,visa,,unknown,unknown
-URUCUIA,visa,,unknown,unknown
-D ENTRE RIOS,visa,,unknown,unknown
-ANTONIO CARLOS,visa,,unknown,unknown
-CACHOEIRA DA PRATA,visa,,unknown,unknown
-SAO JOAQUIM DE BICAS,visa,,unknown,unknown
-IGARAPE,visa,,unknown,unknown
-JUATUBA,visa,,unknown,unknown
-MARTINHO CAMPOS,visa,,unknown,unknown
-PIEDADE DOS GERAIS,visa,,unknown,unknown
-MATEUS LEME,visa,,unknown,unknown
-LAGOA DOURADA,visa,,unknown,unknown
-BARROSO,visa,,unknown,unknown
-DORES DE CAMPOS,visa,,unknown,unknown
-FELIXLANDIA,visa,,unknown,unknown
-PRADOS,visa,,unknown,unknown
-ITATIAIUCU,visa,,unknown,unknown
-MARAVILHAS,visa,,unknown,unknown
-LIMA DUARTE,visa,,unknown,unknown
-SANTA RITA DO IBITIPOCA,visa,,unknown,unknown
-IBERTIOGA,visa,,unknown,unknown
-PARA DE MINAS,visa,,unknown,unknown
-PAPAGAIOS,visa,,unknown,unknown
-RESENDE COSTA,visa,,unknown,unknown
-ITAUNA,visa,,unknown,unknown
-TIRADENTES,visa,,unknown,unknown
-ITAGUARA,visa,,unknown,unknown
-SAO JOAO DEL REI,visa,,unknown,unknown
-SANTA CRUZ DE MINAS,visa,,unknown,unknown
-CABECEIRA GRANDE,visa,,unknown,unknown
-IGARATINGA,visa,,unknown,unknown
-POMPEU,visa,,unknown,unknown
-PASSA TEMPO,visa,,unknown,unknown
-PITANGUI,visa,,unknown,unknown
-ARINOS,visa,,unknown,unknown
-CARMO DO CAJURU,visa,,unknown,unknown
-CARMOPOLIS DE MINAS,visa,,unknown,unknown
-SAO TIAGO,visa,,unknown,unknown
-DIVINOPOLIS,visa,,unknown,unknown
-CONCEICAO DA BARRA DE MINAS,visa,,unknown,unknown
-NOVA SERRANA,visa,,unknown,unknown
-CLAUDIO,visa,,unknown,unknown
-SANTA RITA DE JACUTINGA,visa,,unknown,unknown
-BOM JARDIM DE MINAS,visa,,unknown,unknown
-ARANTINA,visa,,unknown,unknown
-URUANA DE MINAS,visa,,unknown,unknown
-BRASILANDIA DE MINAS,visa,,unknown,unknown
-BURITIS,visa,,unknown,unknown
-PERDIGAO,visa,,unknown,unknown
-NAZARENO,visa,,unknown,unknown
-CARMO DA MATA,visa,,unknown,unknown
-OLIVEIRA,visa,,unknown,unknown
-SAO VICENTE DE MINAS,visa,,unknown,unknown
-SAO SEBASTIAO DO OESTE,visa,,unknown,unknown
-ARAUJOS,visa,,unknown,unknown
-ABAETE,visa,,unknown,unknown
-BOM SUCESSO,visa,,unknown,unknown
-ITUTINGA,visa,,unknown,unknown
-PAINEIRAS,visa,,unknown,unknown
-BOM DESPACHO,visa,,unknown,unknown
-DOM BOSCO,visa,,unknown,unknown
-BOCAINA DE MINAS,visa,,unknown,unknown
-SAO FRANCISCO DE PAULA,visa,,unknown,unknown
-SAO GONCALO DO ABAETE,visa,,unknown,unknown
-SANTO ANTONIO DO AMPARO,visa,,unknown,unknown
-ITAPECERICA,visa,,unknown,unknown
-MINDURI,visa,,unknown,unknown
-SANTO ANTONIO DO MONTE,visa,,unknown,unknown
-STO ANTONIO MONTE,visa,,unknown,unknown
-MOEMA,visa,,unknown,unknown
-AIURUOCA,visa,,unknown,unknown
-IJACI,visa,,unknown,unknown
-ITUMIRIM,visa,,unknown,unknown
-NATALANDIA,visa,,unknown,unknown
-JOAO PINHEIRO,visa,,unknown,unknown
-DORES DO INDAIA,visa,,unknown,unknown
-LAVRAS,visa,,unknown,unknown
-VARJAO DE MINAS,visa,,unknown,unknown
-PERDOES,visa,,unknown,unknown
-CRUZILIA,visa,,unknown,unknown
-LAGOA DA PRATA,visa,,unknown,unknown
-CANDEIAS,visa,,unknown,unknown
-FORMIGA,visa,,unknown,unknown
-CAMPO BELO,visa,,unknown,unknown
-TIROS,visa,,unknown,unknown
-BAEPENDI,visa,,unknown,unknown
-ARCOS,visa,,unknown,unknown
-SAO BENTO ABADE,visa,,unknown,unknown
-CAXAMBU,visa,,unknown,unknown
-NEPOMUCENO,visa,,unknown,unknown
-ITAMONTE,visa,,unknown,unknown
-UNAI,visa,,unknown,unknown
-CARMO DA CACHOEIRA,visa,,unknown,unknown
-IGUATAMA,visa,,unknown,unknown
-PAINS,visa,,unknown,unknown
-LAGAMAR,visa,,unknown,unknown
-SAO GOTARDO,visa,,unknown,unknown
-POUSO ALTO,visa,,unknown,unknown
-ITANHANDU,visa,,unknown,unknown
-SOLEDADE DE MINAS,visa,,unknown,unknown
-SAO SEBASTIAO DO RIO VERDE,visa,,unknown,unknown
-CRISTAIS,visa,,unknown,unknown
-COQUEIRAL,visa,,unknown,unknown
-SAO LOURENCO,visa,,unknown,unknown
-TRES CORACOES,visa,,unknown,unknown
-PASSA QUATRO,visa,,unknown,unknown
-PRESIDENTE OLEGARIO,visa,,unknown,unknown
-CARMO DE MINAS,visa,,unknown,unknown
-BOA ESPERANCA,visa,,unknown,unknown
-RIO PARANAIBA,visa,,unknown,unknown
-SANTANA DA VARGEM,visa,,unknown,unknown
-CARMO DO PARANAIBA,visa,,unknown,unknown
-PIMENTA,visa,,unknown,unknown
-PARACATU,visa,,unknown,unknown
-BAMBUI,visa,,unknown,unknown
-CAMBUQUIRA,visa,,unknown,unknown
-VARGINHA,visa,,unknown,unknown
-LAGOA FORMOSA,visa,,unknown,unknown
-TRES PONTAS,visa,,unknown,unknown
-PATOS DE MINAS,visa,,unknown,unknown
-JESUANIA,visa,,unknown,unknown
-OLIMPIO NORONHA,visa,,unknown,unknown
-CAMPOS ALTOS,visa,,unknown,unknown
-CAMPANHA,visa,,unknown,unknown
-LAMBARI,visa,,unknown,unknown
-CRISTINA,visa,,unknown,unknown
-PIUMHI,visa,,unknown,unknown
-ELOI MENDES,visa,,unknown,unknown
-ILICINEA,visa,,unknown,unknown
-GUAPE,visa,,unknown,unknown
-CAMPOS GERAIS,visa,,unknown,unknown
-CAMPO DO MEIO,visa,,unknown,unknown
-MARIA DA FE,visa,,unknown,unknown
-VAZANTE,visa,,unknown,unknown
-CAPITOLIO,visa,,unknown,unknown
-LAGOA GRANDE,visa,,unknown,unknown
-SAO GONCALO DO SAPUCAI,visa,,unknown,unknown
-NATERCIA,visa,,unknown,unknown
-PARAGUACU,visa,,unknown,unknown
-PEDRALVA,visa,,unknown,unknown
-HELIODORA,visa,,unknown,unknown
-IBIA,visa,,unknown,unknown
-ITAJUBA,visa,,unknown,unknown
-SERRA DO SALITRE,visa,,unknown,unknown
-ESTRELA DO SUL,visa,,unknown,unknown
-GUARDA-MOR,visa,,unknown,unknown
-SAO JOSE DO ALEGRE,visa,,unknown,unknown
-PIRANGUINHO,visa,,unknown,unknown
-PIRANGUCU,visa,,unknown,unknown
-SAO ROQUE DE MINAS,visa,,unknown,unknown
-CAREACU,visa,,unknown,unknown
-ALFENAS,visa,,unknown,unknown
-TURVOLANDIA,visa,,unknown,unknown
-CARVALHOPOLIS,visa,,unknown,unknown
-CALDAS,visa,,unknown,unknown
-SANTA RITA DO SAPUCAI,visa,,unknown,unknown
-BRAZOPOLIS,visa,,unknown,unknown
-BRASOPOLIS,visa,,unknown,unknown
-SAO JOSE DA BARRA,visa,,unknown,unknown
-SILVIANOPOLIS,visa,,unknown,unknown
-ALTEROSA,visa,,unknown,unknown
-CONCEICAO DA APARECIDA,visa,,unknown,unknown
-SERRANIA,visa,,unknown,unknown
-POCO FUNDO,visa,,unknown,unknown
-PATROCINIO,visa,,unknown,unknown
-AREADO,visa,,unknown,unknown
-SAO JOAO DA MATA,visa,,unknown,unknown
-SAO SEBASTIAO DA BELA VISTA,visa,,unknown,unknown
-CACHOEIRA DE MINAS,visa,,unknown,unknown
-CONCEICAO DOS OUROS,visa,,unknown,unknown
-ALPINOPOLIS,visa,,unknown,unknown
-ESPIRITO SANTO DO DOURADO,visa,,unknown,unknown
-COROMANDEL,visa,,unknown,unknown
-POUSO ALEGRE,visa,,unknown,unknown
-PARAISOPOLIS,visa,,unknown,unknown
-SAO JOAO BATISTA DO GLORIA,visa,,unknown,unknown
-DIVISA NOVA,visa,,unknown,unknown
-SAPUCAI-MIRIM,visa,,unknown,unknown
-TAPIRA,visa,,unknown,unknown
-ARAXA,visa,,unknown,unknown
-NOVA RESENDE,visa,,unknown,unknown
-CONGONHAL,visa,,unknown,unknown
-MONTE BELO,visa,,unknown,unknown
-PASSOS,visa,,unknown,unknown
-IPUIUNA,visa,,unknown,unknown
-CAMPESTRE,visa,,unknown,unknown
-ABADIA DOS DOURADOS,visa,,unknown,unknown
-ESTIVA,visa,,unknown,unknown
-CABO VERDE,visa,,unknown,unknown
-SAO PEDRO DA UNIAO,visa,,unknown,unknown
-TOCOS DO MOJI,visa,,unknown,unknown
-JACUI,visa,,unknown,unknown
-MUZAMBINHO,visa,,unknown,unknown
-BOTELHOS,visa,,unknown,unknown
-BORDA DA MATA,visa,,unknown,unknown
-BANDEIRA DO SUL,visa,,unknown,unknown
-ITAU DE MINAS,visa,,unknown,unknown
-CAMBUI,visa,,unknown,unknown
-JURUAIA,visa,,unknown,unknown
-BOM REPOUSO,visa,,unknown,unknown
-PERDIZES,visa,,unknown,unknown
-MONTE CARMELO,visa,,unknown,unknown
-PADRE CARVALHO,visa,,unknown,unknown
-FORTALEZA DE MINAS,visa,,unknown,unknown
-CAMANDUCAIA,visa,,unknown,unknown
-CASSIA,visa,,unknown,unknown
-SENADOR AMARAL,visa,,unknown,unknown
-IRAI DE MINAS,visa,,unknown,unknown
-POCOS DE CALDAS,visa,,unknown,unknown
-GUAXUPE,visa,,unknown,unknown
-INCONFIDENTES,visa,,unknown,unknown
-OURO FINO,visa,,unknown,unknown
-SANTA FE DE MINAS,visa,,unknown,unknown
-PEDRINOPOLIS,visa,,unknown,unknown
-BUENO BRANDAO,visa,,unknown,unknown
-ITAPEVA,visa,,unknown,unknown
-GUARANESIA,visa,,unknown,unknown
-CAPETINGA,visa,,unknown,unknown
-BOM JESUS DA PENHA,visa,,unknown,unknown
-SAO SEBASTIAO DO PARAISO,visa,,unknown,unknown
-SANTA JULIANA,visa,,unknown,unknown
-ANDRADAS,visa,,unknown,unknown
-MUNHOZ,visa,,unknown,unknown
-EXTREMA,visa,,unknown,unknown
-TOLEDO,visa,,unknown,unknown
-MONTE SANTO DE MINAS,visa,,unknown,unknown
-MONTE SANTO MINAS,visa,,unknown,unknown
-SACRAMENTO,visa,,unknown,unknown
-ARCEBURGO,visa,,unknown,unknown
-JACUTINGA,visa,,unknown,unknown
-MONTE SIAO,visa,,unknown,unknown
-ARAGUARI,visa,,unknown,unknown
-DELTA,visa,,unknown,unknown
-UBERABA,visa,,unknown,unknown
-UBERLANDIA,visa,,unknown,unknown
-CONCEICAO DAS ALAGOAS,visa,,unknown,unknown
-TUPACIGUARA,visa,,unknown,unknown
-PRATA,visa,,unknown,unknown
-CAMPO FLORIDO,visa,,unknown,unknown
-ARAPORA,visa,,unknown,unknown
-PLANURA,visa,,unknown,unknown
-CENTRALINA,visa,,unknown,unknown
-ITUIUTABA,visa,,unknown,unknown
-CANAPOLIS,visa,,unknown,unknown
-CACHOEIRA DOURADA,visa,,unknown,unknown
-CAPINOPOLIS,visa,,unknown,unknown
-FRONTEIRA,visa,,unknown,unknown
-CAMPINA VERDE,visa,,unknown,unknown
-ITAPAGIPE,visa,,unknown,unknown
-GURINHATA,visa,,unknown,unknown
-SAO FRANCISCO DE SALES,visa,,unknown,unknown
-SANTA VITORIA,visa,,unknown,unknown
-ITURAMA,visa,,unknown,unknown
-LIMEIRA DO OESTE,visa,,unknown,unknown
-CARNEIRINHO,visa,,unknown,unknown
-Patos De Minas,western_union,,unknown,PATOS CAMBIO
-Uberlandia,western_union,,unknown,IFP DC UBERLANDIA
-Montes Claros,western_union,,unknown,CAR TURISMO LTDA
-Cidade Nova,western_union,,unknown,CONFIDENCE MG SH MONTES CLAROS
-Teofilo Otoni,western_union,,unknown,HOS VIAGENS E CAMBIO
-Divinopolis,western_union,,unknown,FOX CAMBIO DIVINOPOLIS
-Uberaba,western_union,,unknown,CONFIDENCE SH UBERABA
-Varginha,western_union,,unknown,XAVITUR CASA DE CAMBIO
-Pouso Alegre,western_union,,unknown,DAYCAMBIO SERRA SUL SHOPPING
-Pocos De Caldas,western_union,,unknown,LOJA WU POCOS DE CALDAS
-Resplendor,western_union,,unknown,RAMITUR VIAGENS
-Belo Horizonte,western_union,,unknown,LOJA BELVITUR BOULEVARD
-Contagem,western_union,,unknown,LOJA WU CONTAGEM
-Ipatinga,western_union,,unknown,LOJA WU IPATINGA
-Juiz De Fora,western_union,,unknown,CONFIDENCE JUIZ DE FORA SH IND
-Governador Valadares,western_union,,unknown,CASH TRANSFER
-Mantena,western_union,,unknown,V B  BRAGANCA AGROVETERINARIA
-Vila Da Serra,western_union,,unknown,BELVEDERE CAMBIO LTDA
+Contagem,adidas,"=""32210-002""",adidas Outlet Store Contagem
+Belo Horizonte,adidas,"=""30320-765""",adidas Outlet Store Belo Horizonte
+Uberlândia,audi,"=""38400-708""",AC Uberlândia
+Belo Horizonte,audi,"=""30360-670""",AC Belo Horizonte
+Juiz de Fora,audi,"=""36033-000""",AC Juiz de Fora
+Belo Horizonte,bmw_group,"=""30350-563""",Euroville BH
+Uberlândia,bmw_group,"=""38408-100""",Euroville
+Juiz de Fora,bmw_group,"=""36033-000""",Euroville
+Uberaba,bmw_group,"=""38022-300""",Euroville Uberaba
+Belo Horizonte,ernst_young,"=""30110-042""",EY
+Belo Horizonte,google_offices,unknown,Belo Horizonte
+Belo Horizonte,hugo_boss,"=""30180-111""",BOSS Menswear Store
+Contagem,hugo_boss,"=""32210-002""",BOSS Outlet
+Contagem,indigo,"=""32315-000""",Big Contagem
+Varginha,indigo,"=""37006-715""",Via Café Garden Shopping
+Pouso Alegre,indigo,"=""37550-000""",Serra Sul Shopping
+Uberlândia,indigo,"=""38405-140""",Center Shopping Uberlândia
+UBERLÂNDIA,mercedes_benz,"=""38408-144""","TECAR TRIÂNGULO VEÍCULO, PEÇAS E SERVIÇOS LTDA"
+BELO HORIZONTE,mercedes_benz,"=""30494-275""",BAMAQ AUTOMÓVEIS LTDA.
+JUIZ DE FORA,mercedes_benz,"=""36033-000""",BAMAQ AUTOMÓVEIS LTDA.
+Contagem,nike,"=""32210-002""",Nike Factory Store - Contagem
+Belo Horizonte,nissan_europe,"=""31270-122""",NAGAI BH
+Ipatinga,nissan_europe,"=""35160-291""",KOBE IPATINGA
+Manhuaçu,nissan_europe,"=""36900-000""",KOBE MANHUAÇU
+Governador Valadares,nissan_europe,"=""35010-070""",KOBE GOV VALADARES
+Pouso Alegre,nissan_europe,"=""37554-210""",TOTAL POUSO ALEGRE
+Unaí,nissan_europe,"=""38610-000""",PRIMAVIA UNAI
+Ubá,nissan_europe,"=""36500-000""",MIHARA UBA
+Sete Lagoas,nissan_europe,"=""35700-293""",VIA MONDO SETE LAGOAS
+Uberlândia,nissan_europe,"=""38400-658""",CICAL UBERLANDIA
+Juiz de Fora,nissan_europe,"=""36033-000""",NAGAI JUIZ DE FORA
+Varginha,nissan_europe,"=""37026-080""",VIA MONDO VARGINHA
+Montes Claros,nissan_europe,"=""39400-839""",VIA MONTES CLAROS
+Contagem,nissan_europe,"=""32210-110""",NAGAI CONTAGEM
+Uberlândia,pague_menos_br,"=""38408170""",Pague Menos
+Juiz de Fora,pague_menos_br,"=""36090300""",Pague Menos
+Montes Claros,pague_menos_br,"=""39400546""",Pague Menos
+Pouso Alegre,pague_menos_br,"=""37550000""",Pague Menos
+Uberaba,pague_menos_br,"=""38045100""",Pague Menos
+Cataguases,pague_menos_br,"=""36770071""",Pague Menos
+Ubá,pague_menos_br,"=""36500000""",Pague Menos
+Itajubá,pague_menos_br,"=""37500000""",Pague Menos
+Coronel Fabriciano,pague_menos_br,"=""35170111""",Pague Menos
+Poços de Caldas,pague_menos_br,"=""37704746""",Pague Menos
+Araguari,pague_menos_br,"=""38440128""",Pague Menos
+Ituiutaba,pague_menos_br,"=""38300076""",Pague Menos
+Araxá,pague_menos_br,"=""38183186""",Pague Menos
+Patos de Minas,pague_menos_br,"=""38702054""",Pague Menos
+Lavras,pague_menos_br,"=""37200000""",Pague Menos
+Belo Horizonte,pague_menos_br,"=""31560112""",Pague Menos
+Contagem,pague_menos_br,"=""32310000""",Pague Menos
+Sete Lagoas,pague_menos_br,"=""35700014""",Pague Menos
+Governador Valadares,pague_menos_br,"=""35010150""",Pague Menos
+Divinópolis,pague_menos_br,"=""35500002""",Pague Menos
+Minas Gerais,petland_us,unknown,Ouro Fino
+MONTE AZUL,shell,unknown,POSTO MARTINS E BALDOINO LTDA  EPP
+MAMONAS,shell,unknown,MARTINS E MARTINS COM COMB LTDA EPP
+JANAUBA,shell,unknown,MC COM DERIV PETROLEO LTD
+VERDELANDIA,shell,unknown,POSTO UNIAO VERDELANDIA LTDA EPP
+SALINAS,shell,unknown,POSTO DE COMB NORTE SUL LTD
+MANGA,shell,unknown,J J COMBUSTIVEIS LTDA
+SAO JOAO DA PONTE,shell,unknown,POSTO UNIAO DE SAO JOAO DA PONTE LT
+SANTA CRUZ DE SALINAS,shell,unknown,RG COM E DERIVADOS DE COMB LTDA ME
+GRAO MOGOL,shell,"=""39570-000""",POSTO SHELL - POSTO VEJA LTDA
+FRANCISCO SA,shell,unknown,JVM DERIV DE PETROLEO E TRANSP LTDA
+JANUARIA,shell,unknown,J J COMBUSTIVEIS LTDA
+CACHOEIRA DE PAJEU,shell,unknown,BBC COMERCIO DE COMBUSTIVEIS LTDA
+DIVISA ALEGRE,shell,unknown,COM DE COMB FLORES DA CUNHA LTDA
+MONTES CLAROS,shell,unknown,POSTO CATEDRAL DER DE PETROLEO LTD
+MONTE BELO,shell,unknown,AUTOPOSTO SANHARAO LTDA
+BELO HORIZONTE,shell,unknown,POSTO ESTEVES LTDA
+CONTAGEM,shell,unknown,NOVA CONTAGEM COMBUSTIVEIS LTDA
+OLIVEIRA,shell,unknown,AUTO POSTO CENTER NORTE LTDA
+RIBEIRAO DAS NEVES,shell,unknown,POSTO ESMERALDAS LTDA
+CAPINOPOLIS,shell,unknown,POSTO TODA HORA LTDA
+CENTRALINA,shell,unknown,REDE DE POSTOS MARAJO CENTRALINA LT
+SANTA VITORIA,shell,unknown,BERNARDES E BASTOS LTDA  ME
+ITUIUTABA,shell,unknown,AUTO POSTO ITAMARATY LTDA
+MONTE ALEGRE DE MINAS,shell,unknown,AUTO POSTO DO LEAO LTDA
+PRATA,shell,unknown,COM E DER DE PETRO BELA VISTA LTDA
+MONTE SIAO,shell,unknown,AUTO POSTO PETRO CENTER LTDA
+OURO FINO,shell,unknown,TREVO DE OURO AUTO POSTO LTDA
+SANTA RITA DE CALDAS,shell,unknown,JOAO BATISTA DE SOUSA E FILHA LTDA
+EXTREMA,shell,unknown,APICE AUTO POSTO LTDA ME
+ITAPEVA,shell,unknown,AUTO POSTO ITASUL LTDA
+ARAXA,shell,unknown,POSTOS ALPA LTDA
+IBIA,shell,unknown,POSTOS ALPA LTDA
+PERDIZES,shell,unknown,POSTO CAXUXA MGM LTDA
+PATROCINIO,shell,unknown,PATROCINIO PETROLEO E PECAS LTDA
+SAO GOTARDO,shell,unknown,POSTOS ALPA LTDA
+IBIRACI,shell,unknown,AUTO POSTO RAMOS E GUERRA LTDA EPP
+MONTE CARMELO,shell,unknown,AUTO POSTO BRASIL LTDA
+UBERABA,shell,unknown,AUTO POSTO MELO BORGES EIRELI
+PATOS DE MINAS,shell,unknown,COIMBRA E GOMES LTDA
+DIVINOPOLIS,shell,unknown,AUTO POSTO TRES BANDEIRAS LTDA
+ITAUNA,shell,unknown,POSTO NOGUEIRINHA LTDA
+NOVA SERRANA,shell,unknown,AUTO POSTO CALYPSO LTDA
+CLAUDIO,shell,unknown,RESENDE RODRIGUES E CIA LTDA
+ARAUJOS,shell,unknown,PSA COMB LTDA
+PARA DE MINAS,shell,unknown,AUTO POSTO ALMEIDA LTDA
+CARMOPOLIS DE MINAS,shell,unknown,AUTO POSTO AMARAL LTDA
+ITATIAIUCU,shell,unknown,AUTO POSTO RODOCHAVES LTDA
+ITAGUARA,shell,unknown,POSTO ALVORADA DA SERRA LTDA EPP
+PITANGUI,shell,unknown,AUTO POSTO CIDADE E CIA LTDA
+MATEUS LEME,shell,unknown,POSTO AZURITA LTDA
+BOM DESPACHO,shell,unknown,POSTO E RESTAURANTE PRIMAVERA LTDA
+RIO MANSO,shell,unknown,POSTO PARAGUAI LTDA
+JUATUBA,shell,unknown,POSTO RODA D AGUA LTDA
+IGARAPE,shell,unknown,POSTO BARRA LIMPA LTDA
+FORMIGA,shell,unknown,POSTO PLANALTO LTDA
+ARCOS,shell,unknown,POSTO SANTA EDWIGES PETROLEO LTDA
+BETIM,shell,unknown,POSTO TREVO BETIM LTDA
+CANDEIAS,shell,unknown,AUTO POSTO CANDEIAS LTDA
+CORREGO FUNDO,shell,unknown,AUTO POSTO PORTAL DE OURO LTDA
+MARIO CAMPOS,shell,unknown,EDAL EMPREENDIMENTOS IMOB LTDA
+ESMERALDAS,shell,unknown,SAO JOSE COMBUSTIVEIS LTDA
+PAPAGAIOS,shell,unknown,PAREBEM POSTO SANTO ANTONIO LTDA
+SANTA RITA DE JACUTINGA,shell,unknown,AUTO POSTO JACUTINGA LTDA
+NOVA LIMA,shell,unknown,PORTOPETRO COMBUSTIVEIS LTDA
+DELFIM MOREIRA,shell,unknown,POSTO 11 ABAST DE COMB LTDA
+UNAI,shell,unknown,COM PETR NOVO HORIZONTE LTDA
+BURITIS,shell,unknown,AUTO POSTO FALCAO BURITIS LTDA
+PARACATU,shell,unknown,POSTO CRUZEIRO LTDA
+SANTA LUZIA,shell,unknown,POSTO MORADA DO RIO LTDA
+VESPASIANO,shell,unknown,WEC EMPREENDIMENTOS EIRELI
+FORMOSO,shell,unknown,AUTO POSTO FALCAO FORMOSO LTDA
+SABARA,shell,unknown,POSTO AVIEN LTDA
+LAGOA SANTA,shell,unknown,AUTO POSTO LS SANTOS DUMONT LTDA
+CAMPANHA,shell,unknown,POSTO FAZENDINHA COM DE COMB LTDA
+CAMBUQUIRA,shell,unknown,POSTO ARIEL LTDA ME
+LAMBARI,shell,unknown,AUTO POSTO CASSINO LTDA
+SAO GONCALO DO SAPUCAI,shell,unknown,AUTO POSTO PINHEIRINHO LTDA
+TRES CORACOES,shell,unknown,POSTO BOAVENTURA LTDA.
+ELOI MENDES,shell,unknown,CARVALHO COM DE COMB LTDA EPP
+VARGINHA,shell,unknown,AUTO POSTO PGM 500 LTDA
+CONCEICAO DO RIO VERDE,shell,unknown,AUTO POSTO COSTA NETO LTDA
+NATERCIA,shell,unknown,AUTO POSTO NATERCIA LTDA
+CAREACU,shell,unknown,AUTO POSTO TUPY CAREACU LTDA
+CARMO DE MINAS,shell,unknown,POSTO SHELL N S DO CARMO LTDA
+PARAGUACU,shell,unknown,UNIAO COM RODRIGUES PAIVA LTDA
+CARMO DA CACHOEIRA,shell,unknown,COMERCIO DE C NOVA AL CARMO DA CA L
+SAO LOURENCO,shell,unknown,MOTOR EXPRESS SAO LOU AUTO POSTO LT
+PEDRALVA,shell,unknown,AUTO POSTO PEDRALVA LTDA
+CAXAMBU,shell,unknown,AUTO POSTO NUNES E ANDRADE LTDA
+SAO SEBASTIAO DA BELA VISTA,shell,unknown,REDE DOM PEDRO DE POSTOS LTDA
+TRES PONTAS,shell,unknown,AUTO POSTO MOTOR EX OSW CRUZ LTDA
+MARIA DA FE,shell,unknown,AUTO POSTO PONTAL DA SERRA LTDA EPP
+PIUMHI,shell,unknown,POSTO 4I LTDA
+CAPARAO,shell,unknown,AUTO POSTO CAPARAO LTDA
+CARANGOLA,shell,unknown,AUTO POSTO TREVO D AGUA LTDA
+MANHUMIRIM,shell,unknown,TC AUTO POSTO LTDA
+FERVEDOURO,shell,unknown,AUTO POSTO XODOZAO LTDA
+REDUTO,shell,unknown,AUTO POSTO PETROLINA 1 MG LTDA
+MANHUACU,shell,unknown,AUTO POSTO NAZARAO REALEZA LTDA
+LAJINHA,shell,unknown,ALESSANDRO HUBNER E FILHOS LTDA
+MURIAE,shell,unknown,POSTO RIO BAHIA DE MURIAE LTDA
+MATIPO,shell,unknown,C E C COMERCIO DE COMBUSTIVEIS LTDA
+NANUQUE,shell,unknown,LIDER COMERCIO DE COMB E LUB LTDA
+SERRA DOS AIMORES,shell,unknown,AUTO POSTO AIMORES LTDA
+SARDOA,shell,unknown,SERASELF COMERCIO DE PETROLEO LTDA
+GOVERNADOR VALADARES,shell,unknown,POSTO MONTE SIAO LTDA
+FREI INOCENCIO,shell,unknown,REDE DOM PEDRO DE POSTOS LTDA
+ENGENHEIRO CALDAS,shell,unknown,REDE HG COMBUSTIVEIS LTDA
+GUANHAES,shell,unknown,POSTO PARAGOMINAS LTDA
+PADRE PARAISO,shell,unknown,POSTO JK 2 LTDA
+IAPU,shell,unknown,VITORIA AUTO POSTO LTDA ME
+IPATINGA,shell,unknown,AP MAGALHAES & CIA LTDA
+CORONEL FABRICIANO,shell,unknown,AP MAGALHAES E CIA LTDA
+TIMOTEO,shell,unknown,POSTO CAMPESTRE LTDA
+SERRO,shell,unknown,POSTO CARGA PESADA LTDA
+MALACACHETA,shell,unknown,POSTO MALACACHETA S.A
+ITAMBACURI,shell,unknown,REDE HG COMBUSTIVEIS LTDA
+CARATINGA,shell,unknown,CIMINI PRAIS CIA LTDA ME
+CONCEICAO DO MATO DENTRO,shell,unknown,AUTO POSTO BANSOL LTDA EPP
+CAPELINHA,shell,unknown,JWD COMERCIAL LTDA
+SANTA RITA DE MINAS,shell,unknown,AUTO POSTO ALIANCA LTDA ME
+ITABIRA,shell,unknown,POSTO CAMPESTRE ITABIRA LTDA
+IPANEMA,shell,unknown,LUANA DE MELLO LADEIRA CARVALHO
+TEOFILO OTONI,shell,unknown,AUTO POSTO TEOFILO OTONI LTDA
+ALEM PARAIBA,shell,unknown,ALEM PARAIBA COMBUSTIVEIS LTDA
+BICAS,shell,unknown,POSTO SAO JOSE LTDA
+JUIZ DE FORA,shell,unknown,AUTO POSTO 040 LTDA
+BARBACENA,shell,unknown,AUTO POSTO ROSELANCHE LTDA
+BARROSO,shell,unknown,MOREIRA & FILHOS COM PETRO LTDA
+ANTONIO CARLOS,shell,unknown,POSTO MIRANDA LTDA
+CARANDAI,shell,unknown,POSTO ESPERANCA LTDA
+SANTOS DUMONT,shell,unknown,POSTO LUBEL LTDA
+CRISTIANO OTONI,shell,unknown,CRISTIANENSE AUTO SERVICOS LTDA EPP
+SAO JOAO DEL REI,shell,unknown,ORGANIZACOES TEXAS LTDA
+CONSELHEIRO LAFAIETE,shell,unknown,POSTO NR LTDA
+RIO POMBA,shell,unknown,RIO POMBA COMBUSTIVEIS LTDA
+RIO NOVO,shell,unknown,AUTO POSTO RIO NOVO LTDA
+PIRAUBA,shell,unknown,POSTO UIRAPURU LTDA
+CONGONHAS,shell,unknown,POSTO ESTANCIA REAL LTDA EPP
+GUAXUPE,shell,"=""37800-000""",POSTO SHELL - SAO PAULO MINAS COM.DERIV.PETR.LTDA
+GUARANESIA,shell,unknown,POSTO 77 LTDA EPP
+ARCEBURGO,shell,unknown,JOSE ANTONIO TOSCANO
+MONTE SANTO DE MINAS,shell,unknown,POSTO 7 LTDA
+JACUI,shell,unknown,JOSE AVELAR DE OLIVEIRA CIA LTDA
+NOVA RESENDE,shell,unknown,AUTO POSTO TOME LTDA
+SAO SEBASTIAO DO PARAISO,shell,unknown,POSTO COOLAPA LTDA
+POCOS DE CALDAS,shell,unknown,R R COMERCIO DE COMBUSTIVEIS LTDA
+ALPINOPOLIS,shell,unknown,AUTO POSTO VENTANIA LTDA
+ITAU DE MINAS,shell,unknown,BRASIL NEGOCIOS ITAU AUTO POSTO LTD
+PASSOS,shell,"=""37903-024""",POSTO SHELL - AUTO POSTO 17 EIRELI
+CAMPESTRE,shell,unknown,POSTO SANTO AGOSTINHO LTDA
+CARMO DO RIO CLARO,shell,unknown,POSTO PIMENTA LTDA
+ALFENAS,shell,unknown,ALVES E CIA LTDA
+ALMENARA,shell,unknown,DISTRIBUIDORA AUTO VALE LTDA
+PONTE NOVA,shell,unknown,AUTO POSTO VITORIA LTDA
+URUCANIA,shell,unknown,POSTO LUPIAZZA EIRELI EPP
+PORTO FIRME,shell,unknown,IRMAOS CARVALHO SOUZA E CIA LTDA.
+RIO CASCA,shell,unknown,POSTO CAMPOS E FARIA LTDA EPP
+VICOSA,shell,unknown,POSTO CANAA LTDA
+ABRE CAMPO,shell,unknown,OLIVEIRA FERNANDES COM DE COMB LTDA
+MARIANA,shell,unknown,ELIAS E GUIMARAES COM DE COMB E LUB
+ERVALIA,shell,unknown,AUTO POSTO BELA VISTA DE ERVALIA LT
+SENADOR FIRMINO,shell,unknown,P DE COMB E LUB N.S. DA CONCEICAO
+OURO PRETO,shell,unknown,AUTO POSTO OURO PRETO
+VISCONDE DO RIO BRANCO,shell,unknown,POSTO VARGAS DE VISCONDE LTDA
+JOAO MONLEVADE,shell,unknown,POSTO LULU LTDA
+SANTA BARBARA,shell,unknown,POSTO CARACA EIRELI EPP
+UBA,shell,unknown,G5 COMERCIO DE COMBUSTIVEIS LTDA
+BARAO DE COCAIS,shell,unknown,POSTO CAMPESTRE ITABIRA LTDA
+RODEIRO,shell,unknown,AUTO POSTO RODEIRO LTDA
+CATUJI,shell,unknown,ENZO DERIVADOS DE PETROLEO LTDA
+CARLOS CHAGAS,shell,unknown,POSAR COM DE COMB E LUB EIRELI
+ITAOBIM,shell,unknown,POSTO TEIMOZAO LTDA
+CARBONITA,shell,unknown,AUTO POSTO NUNES ROCHA LTDA  EPP
+CAMPOS GERAIS,shell,unknown,AUTO POSTO CAMPOS GERAIS LTDA
+BOA ESPERANCA,shell,unknown,AUTO P S PADRE VICTOR LTDA
+MACHADO,shell,unknown,AUTO POSTO MENINO JESUS DE PRAGA MR LTDA
+NEPOMUCENO,shell,unknown,AUTO POSTO ARCANJO MIGUEL II LTDA
+GUAPE,shell,unknown,COOP AGRO PECUARIA DE BOA ESP LTDA
+CAMPO BELO,shell,unknown,AUTO POSTO TUPY CAMPO BELO LTDA
+POCO FUNDO,shell,unknown,AUTO POSTO POCO FUNDO LTDA
+LAVRAS,shell,unknown,AUTO POSTO LAVRAS SHELL LTDA
+FRONTEIRA,shell,unknown,AUTO POSTO KALFAR LTDA
+SANTO ANTONIO DO AMPARO,shell,unknown,AUTO POSTO SANTA MONICA MR LTDA
+BOM SUCESSO,shell,unknown,POSTO LUIZINHO COME DE COMB EIRELI VEIS EIRELI
+NAZARENO,shell,unknown,AUTO POSTO MOTOR EXP NAZARENO LTDA
+CARRANCAS,shell,unknown,POSTO FELIZ EIRELI
+SAO TIAGO,shell,unknown,RICARDO COMBUSTIVEIS LTDA
+DIAMANTINA,shell,unknown,COMERC COMBUST COELHO NEVES LTDA
+GOUVEIA,shell,unknown,POSTO KOBU LTDA EPP
+SANTANA DO RIACHO,shell,unknown,POSTO SERRA DO CIPO LTDA
+CURVELO,shell,unknown,POSTO DENISE II LTDA
+CORDISBURGO,shell,unknown,POSTO CORDISBURGO LTDA
+BOCAIUVA,shell,unknown,POSTO ZUMBI LTDA  EPP
+FELIXLANDIA,shell,unknown,COMERCIAL DE PETROLEO ALIANCA LTDA
+SETE LAGOAS,shell,unknown,IRMAOS SILVA SA
+MATOZINHOS,shell,unknown,POSTO VALE VERDE MATOZINHOS LTDA
+CLARO DOS POCOES,shell,unknown,POSTO HAVANA DER DE PET LTDA
+BOM JESUS DO AMPARO,shell,unknown,TREVO POSTO DE SERVICOS LTDA
+ITURAMA,shell,unknown,AUTO POSTO ELDORADO LTDA
+CARNEIRINHO,shell,unknown,ROSSINI E ROSSINI LTDA
+FRUTAL,shell,unknown,AUTO POSTO WV FRUTAL COM COM LTDA
+UBERLANDIA,shell,unknown,EDEM AUTO POSTO LTDA
+ARAGUARI,shell,unknown,COOPERCITRUS COOP PRODUTORES RURAIS
+INDIANOPOLIS,shell,unknown,JAIR FERREIRA DA CUNHA
+SARZEDO,shell,unknown,POSTO DE COM AQUI SARZEDO LTDA
+LUZ,shell,unknown,POSTO SANTA EDWIGES PETROLEO LTDA
+POMPEU,shell,unknown,LEONARDO CAMPOS E CIA LTDA
+CAPITOLIO,shell,unknown,POSTO MIRANTE DO LAGO LTDA
+LEOPOLDINA,shell,unknown,COM DE COMB 3 D DE LEOPOLDINA LTDA
+TRES MARIAS,shell,unknown,POSTO PARDAL LTDA.
+SAO GONCALO DO ABAETE,shell,unknown,POSTO SANTA EDWIGES PETROLEO LTDA
+BURITIZEIRO,shell,unknown,LAUTON E VARGAS COMBUSTIVEIS LTDA
+PIRAPORA,shell,unknown,POSTO VILA PIRAPORA LTDA
+JOAO PINHEIRO,shell,unknown,POSTO SANTA EDWIGES PETROLEO LTDA
+PRESIDENTE OLEGARIO,shell,unknown,MARRA E MARRA COMERCIAL LTDA
+VAZANTE,shell,unknown,POSTO LAPAO LTDA
+CATAGUASES,shell,unknown,MODELO COM. E SERV. CATAGUASES LTDA
+DESTERRO DE ENTRE RIOS,shell,unknown,AUTO POSTO JA DUARTE COM LTDA
+ITABIRITO,shell,unknown,V E G COM DE COMBUS E LUBRIF LTDA
+POUSO ALEGRE,shell,unknown,NUNES COMERCIO DE COMBUSTIVEIS LTDA
+CONGONHAL,shell,unknown,JOSE ERNESTO ANSORGE EIRELI
+SANTA RITA DO SAPUCAI,shell,unknown,COOPREGIONAL AGROPECUARIA DE SANTA
+CONCEICAO DOS OUROS,shell,unknown,IRMAOS ROGERIO LTDA
+PIRANGUINHO,shell,unknown,POSTO 5 ABAST DE COMB LTDA
+CAMBUI,shell,unknown,GERALDO CYPRIANO DE MORAIS
+GONCALVES,shell,unknown,POSTO 8 ABAST DE COMB LTDA
+ITAJUBA,shell,unknown,SOC.MOTORISTAS DO SUL DE MINAS LTDA
+MUTUM,shell,unknown,AUTO POSTO KASAG LTDA EPP
+SAO VICENTE DE MINAS,shell,unknown,AUTO POSTO FERES SILVA LTDA
+BOM JARDIM DE MINAS,shell,unknown,AUTO POSTO FERES MACIELLO LTDA
+CRUZILIA,shell,unknown,DTA AUTO POSTO LTDA
+BAEPENDI,shell,unknown,AUTO POSTO BAEPENDI LTDA
+POUSO ALTO,shell,unknown,POSTO DE SERVICOS R R 33 LTDA EPP
+ITAMONTE,shell,unknown,COM COMB NOVA ALIANCA ITAMONTE LTDA
+CHAPADA GAUCHA,shell,unknown,POSTO CHAPADAO EIRELI
+BRASILIA DE MINAS,shell,unknown,JHR COM DE COMB VIP LTDA EPP
+CORACAO DE JESUS,shell,unknown,ALENCAR E PRATES LTDA
+OURO BRANCO,visa,"=""36406000""",unknown
+MORADA NOVA DE MINAS,visa,"=""35628000""",unknown
+CRUZEIRO FORTALEZA,visa,"=""38735001""",unknown
+JORDANIA,visa,"=""39920000""",unknown
+SANTA MARIA DO SALTO,visa,"=""39928000""",unknown
+JACINTO,visa,"=""39930000""",unknown
+SANTO ANTONIO DO JACINTO,visa,"=""39935000""",unknown
+RUBIM,visa,"=""39950000""",unknown
+BANDEIRA,visa,"=""39917000""",unknown
+NOVA UNIAO,visa,"=""34990000""",unknown
+MATA VERDE,visa,"=""39904000""",unknown
+PALMOPOLIS,visa,"=""39943000""",unknown
+ALMENARA,visa,"=""39900000""",unknown
+RIO DO PRADO,visa,"=""39940000""",unknown
+SERRA DOS AIMORES,visa,"=""39868000""",unknown
+DIVISOPOLIS,visa,"=""39903001""",unknown
+FELISBURGO,visa,"=""39895000""",unknown
+NANUQUE,visa,"=""39860-000""",unknown
+UMBURATIBA,visa,"=""39878000""",unknown
+JEQUITINHONHA,visa,"=""39960-000""",unknown
+FRONTEIRA DOS VALES,visa,"=""39870000""",unknown
+JOAIMA,visa,"=""39890-000""",unknown
+DIVISA ALEGRE,visa,"=""39995000""",unknown
+PEDRA AZUL,visa,"=""39970000""",unknown
+AGUAS FORMOSAS,visa,"=""39880000""",unknown
+CRISOLITA,visa,"=""39885000""",unknown
+CARLOS CHAGAS,visa,"=""39864-000""",unknown
+AGUAS VERMELHAS,visa,"=""39990000""",unknown
+NINHEIRA,visa,"=""39553000""",unknown
+PAVAO,visa,"=""39814000""",unknown
+MONTE FORMOSO,visa,"=""39893000""",unknown
+MEDINA,visa,"=""39620000""",unknown
+TURMALINA,visa,"=""39660000""",unknown
+BERIZAL,visa,"=""39555000""",unknown
+NOVO ORIENTE DE MINAS,visa,"=""39817000""",unknown
+ITAOBIM,visa,"=""39625000""",unknown
+PONTO DOS VOLANTES,visa,"=""39615000""",unknown
+SAO JOAO DO PARAISO,visa,"=""39540000""",unknown
+S JOAO DO PARAISO,visa,"=""39540000""",unknown
+ATALEIA,visa,"=""39850-000""",unknown
+CURRAL DE DENTRO,visa,"=""39569970""",unknown
+PADRE PARAISO,visa,"=""39818-000""",unknown
+MANTENA,visa,"=""35290-000""",unknown
+CATUJI,visa,"=""39816000""",unknown
+ITINGA,visa,"=""39610000""",unknown
+OURO VERDE DE MINAS,visa,"=""39855000""",unknown
+CARAI,visa,"=""39810000""",unknown
+VARGEM GRANDE DO RIO PARDO,visa,"=""39535000""",unknown
+TEOFILO OTONI,visa,"=""39804-000""",unknown
+ITABIRINHA DE MANTENA,visa,"=""35280000""",unknown
+ITABIRINHA,visa,"=""35280-000""",unknown
+ITAIPE,visa,"=""39815000""",unknown
+ENGENHEIRO CALDAS,visa,"=""35130000""",unknown
+CUPARAQUE,visa,"=""35246000""",unknown
+TAIOBEIRAS,visa,"=""39550-000""",unknown
+FREI GASPAR,visa,"=""39840000""",unknown
+MONTEZUMA,visa,"=""39547000""",unknown
+CENTRAL DE MINAS,visa,"=""35260000""",unknown
+SAO JOSE DO DIVINO,visa,"=""39848000""",unknown
+LADAINHA,visa,"=""39825000""",unknown
+AIMORES,visa,"=""35200000""",unknown
+MENDES PIMENTEL,visa,"=""35270000""",unknown
+ARACUAI,visa,"=""39600000""",unknown
+SALINAS,visa,"=""39560-000""",unknown
+NOVO CRUZEIRO,visa,"=""39820000""",unknown
+ITAMBACURI,visa,"=""39830-000""",unknown
+SAO FELIX DE MINAS,visa,"=""35275972""",unknown
+POTE,visa,"=""39827000""",unknown
+NOVORIZONTE,visa,"=""39568000""",unknown
+RIO PARDO DE MINAS,visa,"=""39530-000""",unknown
+RESPLENDOR,visa,"=""35230000""",unknown
+DIVINO DAS LARANJEIRAS,visa,"=""35265-000""",unknown
+ESPINOSA,visa,"=""39510000""",unknown
+FRUTA DE LEITE,visa,"=""39558972""",unknown
+CONSELHEIRO PENA,visa,"=""35240-000""",unknown
+VIRGEM DA LAPA,visa,"=""39630000""",unknown
+JENIPAPO DE MINAS,visa,"=""39645000""",unknown
+MONTE AZUL,visa,"=""39500-000""",unknown
+FRUTAL,visa,"=""38200000""",unknown
+MATO VERDE,visa,"=""39527000""",unknown
+FRANCISCOPOLIS,visa,"=""39695000""",unknown
+MAMONAS,visa,"=""39516000""",unknown
+FRANCISCO BADARO,visa,"=""39644-000""",unknown
+MALACACHETA,visa,"=""39690000""",unknown
+BERILO,visa,"=""39640-000""",unknown
+CATUTI,visa,"=""39526000""",unknown
+FREI INOCENCIO,visa,"=""35112000""",unknown
+MATHIAS LOBATO,visa,"=""35110000""",unknown
+SERRANOPOLIS DE MINAS,visa,"=""39518000""",unknown
+MUTUM,visa,"=""36955000""",unknown
+ANGELANDIA,visa,"=""39685000""",unknown
+GAMELEIRAS,visa,"=""39505000""",unknown
+SETUBINHA,visa,"=""39688000""",unknown
+CHAPADA DO NORTE,visa,"=""39648000""",unknown
+GOVERNADOR VALADARES,visa,"=""35040-570""",unknown
+JOSE GONCALVES DE MINAS,visa,"=""39642000""",unknown
+POCRANE,visa,"=""36960000""",unknown
+SAO JOSE DA SAFIRA,visa,"=""39785000""",unknown
+CAPITAO ANDRADE,visa,"=""35123970""",unknown
+ITANHOMI,visa,"=""35120-000""",unknown
+PAI PEDRO,visa,"=""39517000""",unknown
+IBIRACI,visa,"=""37990000""",unknown
+PORTEIRINHA,visa,"=""39520-000""",unknown
+MINAS NOVAS,visa,"=""39650000""",unknown
+AGUA BOA,visa,"=""39790000""",unknown
+ALPERCATA,visa,"=""35138000""",unknown
+LEME DO PRADO,visa,"=""39655000""",unknown
+VIRGOLANDIA,visa,"=""39715000""",unknown
+RIACHO DOS MACHADOS,visa,"=""39529000""",unknown
+CRISTALIA,visa,"=""39598000""",unknown
+IPANEMA,visa,"=""36950000""",unknown
+GRAO MOGOL,visa,"=""39570-000""",unknown
+CAPELINHA,visa,"=""39680000""",unknown
+SANTA MARIA DO SUACUI,visa,"=""39780-000""",unknown
+MONTE ALEGRE DE MINAS,visa,"=""38475-000""",unknown
+LAJINHA,visa,"=""36980000""",unknown
+CHALE,visa,"=""36985000""",unknown
+TARUMIRIM,visa,"=""35140-000""",unknown
+COROACI,visa,"=""39710-000""",unknown
+VEREDINHA,visa,"=""39663000""",unknown
+SOBRALIA,visa,"=""35145000""",unknown
+IMBE DE MINAS,visa,"=""35323000""",unknown
+JOSE RAYDAN,visa,"=""39775000""",unknown
+NOVA PORTEIRINHA,visa,"=""39525000""",unknown
+JANAUBA,visa,"=""39440000""",unknown
+DOM CAVATI,visa,"=""35148000""",unknown
+BOTUMIRIM,visa,"=""39596000""",unknown
+SARDOA,visa,"=""39728000""",unknown
+SAO JOAO DO ORIENTE,visa,"=""35146-000""",unknown
+PERIQUITO,visa,"=""35118000""",unknown
+INHAPIM,visa,"=""35330000""",unknown
+UBAPORANGA,visa,"=""35306000""",unknown
+SAO PEDRO DO SUACUI,visa,"=""39784000""",unknown
+PIEDADE DE CARATINGA,visa,"=""35325970""",unknown
+IAPU,visa,"=""35190-000""",unknown
+PECANHA,visa,"=""39700-000""",unknown
+SAO JOSE DO JACURI,visa,"=""39707000""",unknown
+GUANHAES,visa,"=""39740-000""",unknown
+GONZAGA,visa,"=""39720000""",unknown
+BUGRE,visa,"=""35193000""",unknown
+CARATINGA,visa,"=""35300037""",unknown
+SIMONESIA,visa,"=""36930000""",unknown
+ITAMARANDIBA,visa,"=""39670-000""",unknown
+ALTO CAPARAO,visa,"=""36979000""",unknown
+JAIBA,visa,"=""39508000""",unknown
+VERDELANDIA,visa,"=""39458000""",unknown
+ENTRE FOLHAS,visa,"=""35315000""",unknown
+BELO ORIENTE,visa,"=""35195000""",unknown
+CARBONITA,visa,"=""39665000""",unknown
+MANHUMIRIM,visa,"=""36970000""",unknown
+MANHUACU,visa,"=""36900000""",unknown
+SANTA BARBARA DO LESTE,visa,"=""35328000""",unknown
+VARGEM ALEGRE,visa,"=""35199000""",unknown
+DIVINOLANDIA DE MINAS,visa,"=""39735000""",unknown
+COLUNA,visa,"=""39770000""",unknown
+ESPERA FELIZ,visa,"=""36830000""",unknown
+MANGA,visa,"=""39460-000""",unknown
+IPABA,visa,"=""35198000""",unknown
+MATIAS CARDOSO,visa,"=""39478000""",unknown
+SAO JOAO EVANGELISTA,visa,"=""39705000""",unknown
+S JOAO EVANGELISTA,visa,"=""39705000""",unknown
+FRANCISCO SA,visa,"=""39580-000""",unknown
+ITACAMBIRA,visa,"=""39594000""",unknown
+VIRGINOPOLIS,visa,"=""39730-000""",unknown
+VARZELANDIA,visa,"=""39450000""",unknown
+PAULISTAS,visa,"=""39765000""",unknown
+SANTANA DO PARAISO,visa,"=""35167000""",unknown
+PINGO-D'AGUA,visa,"=""35348000""",unknown
+MESQUITA,visa,"=""35166-000""",unknown
+SAO JOAO DO MANHUACU,visa,"=""36918000""",unknown
+IPATINGA,visa,"=""35160290""",unknown
+CARANGOLA,visa,"=""36800000""",unknown
+CAPUTIRA,visa,"=""36925000""",unknown
+BRAUNAS,visa,"=""35169000""",unknown
+RIO VERMELHO,visa,"=""39170000""",unknown
+SAO JOAO DAS MISSOES,visa,"=""39475000""",unknown
+S JOAO DAS MISSOES,visa,"=""39475000""",unknown
+DATAS,visa,"=""39130000""",unknown
+DIVINO,visa,"=""36820000""",unknown
+SANTA MARGARIDA,visa,"=""36913000""",unknown
+TIMOTEO,visa,"=""35182352""",unknown
+CORONEL FABRICIANO,visa,"=""35170-002""",unknown
+CAPITAO ENEAS,visa,"=""39472000""",unknown
+ITACARAMBI,visa,"=""39470000""",unknown
+MATIPO,visa,"=""35367000""",unknown
+SERRA AZUL DE MINAS,visa,"=""39165000""",unknown
+RAUL SOARES,visa,"=""35350000""",unknown
+FELICIO DOS SANTOS,visa,"=""39180000""",unknown
+PEDRA BONITA,visa,"=""35364000""",unknown
+MONTALVANIA,visa,"=""39495-000""",unknown
+MONTES CLAROS,visa,"=""39401-708""",unknown
+DORES DE GUANHAES,visa,"=""35894000""",unknown
+SABINOPOLIS,visa,"=""39750-000""",unknown
+ABRE CAMPO,visa,"=""35365000""",unknown
+SAO JOAO DA PONTE,visa,"=""39430-000""",unknown
+OLHOS-D'AGUA,visa,"=""39398000""",unknown
+EUGENOPOLIS,visa,"=""36855000""",unknown
+SAO GONCALO DO RIO PRETO,visa,"=""39185000""",unknown
+SERICITA,visa,"=""35368000""",unknown
+NOVA ERA,visa,"=""35920000""",unknown
+PATROCINIO DO MURIAE,visa,"=""36860000""",unknown
+IBIRACATU,visa,"=""39455000""",unknown
+MIRADOURO,visa,"=""36893000""",unknown
+FERROS,visa,"=""35800-000""",unknown
+JEQUERI,visa,"=""35390-000""",unknown
+PATIS,visa,"=""39425000""",unknown
+RIO CASCA,visa,"=""35370-000""",unknown
+BOCAIUVA,visa,"=""39390-000""",unknown
+ARAPONGA,visa,"=""36594000""",unknown
+JEQUITAI,visa,"=""39370000""",unknown
+CARMESIA,visa,"=""35878000""",unknown
+MURIAE,visa,"=""36880-000""",unknown
+CONEGO MARINHO,visa,"=""39489000""",unknown
+JANUARIA,visa,"=""39480000""",unknown
+MONSENHOR PAULO,visa,"=""37405000""",unknown
+SERRO,visa,"=""39150000""",unknown
+DELFIM MOREIRA,visa,"=""37514000""",unknown
+LEOPOLDINA,visa,"=""36700-000""",unknown
+MIRABELA,visa,"=""39420000""",unknown
+URUCANIA,visa,"=""35380000""",unknown
+SEM PEIXE,visa,"=""35441000""",unknown
+ALVORADA DE MINAS,visa,"=""39140000""",unknown
+CANAA,visa,"=""36592000""",unknown
+SANTA MARIA DE ITABIRA,visa,"=""35910-000""",unknown
+JAPONVAR,visa,"=""39335000""",unknown
+SANTA CRUZ DO ESCALVADO,visa,"=""35384000""",unknown
+PEDRAS DE MARIA DA CRUZ,visa,"=""39492-000""",unknown
+LONTRA,visa,"=""39437000""",unknown
+S DOMINGOS PRATA,visa,"=""35995000""",unknown
+SAO DOMINGOS DO PRATA,visa,"=""35995000""",unknown
+DIAMANTINA,visa,"=""39100-000""",unknown
+SANTO ANTONIO DO RIO ABAIXO,visa,"=""35880000""",unknown
+ERVALIA,visa,"=""36555000""",unknown
+PIRAPETINGA,visa,"=""36730000""",unknown
+LARANJAL,visa,"=""36760000""",unknown
+PRESIDENTE KUBITSCHEK,visa,"=""39135000""",unknown
+PONTE NOVA,visa,"=""35430020""",unknown
+CONCEICAO DO MATO DENTRO,visa,"=""35860000""",unknown
+ITABIRA,visa,"=""35900900""",unknown
+JOAO MONLEVADE,visa,"=""35931-206""",unknown
+SANTANA DE CATAGUASES,visa,"=""36795000""",unknown
+MORRO DO PILAR,visa,"=""35875000""",unknown
+VICOSA,visa,"=""36570-000""",unknown
+MIRAI,visa,"=""36790000""",unknown
+ALVINOPOLIS,visa,"=""35950000""",unknown
+COIMBRA,visa,"=""36550000""",unknown
+TEIXEIRAS,visa,"=""36580000""",unknown
+ITAMBE DO MATO DENTRO,visa,"=""35820000""",unknown
+GUIRICEMA,visa,"=""36525-000""",unknown
+RIO PIRACICABA,visa,"=""35940000""",unknown
+BRASILIA DE MINAS,visa,"=""39330000""",unknown
+BARRA LONGA,visa,"=""35447-000""",unknown
+GOUVEA,visa,"=""39120000""",unknown
+GOUVEIA,visa,"=""39120000""",unknown
+CLARO DOS POCOES,visa,"=""38380000""",unknown
+SAO GERALDO,visa,"=""36530000""",unknown
+CORACAO DE JESUS,visa,"=""30350213""",unknown
+BONITO DE MINAS,visa,"=""39490000""",unknown
+GUARACIABA,visa,"=""35436000""",unknown
+CONGONHAS DO NORTE,visa,"=""35850000""",unknown
+VISCONDE DO RIO BRANCO,visa,"=""36520000""",unknown
+CATAGUASES,visa,"=""36772-022""",unknown
+GUIDOVAL,visa,"=""36515000""",unknown
+VOLTA GRANDE,visa,"=""36720000""",unknown
+ACAIACA,visa,"=""35438000""",unknown
+MOEDA,visa,"=""35470000""",unknown
+SAO GONCALO DO RIO ABAIXO,visa,"=""35900000""",unknown
+PAULA CANDIDO,visa,"=""36544000""",unknown
+DONA EUZEBIA,visa,"=""36784000""",unknown
+RODEIRO,visa,"=""36510000""",unknown
+PORTO FIRME,visa,"=""36576000""",unknown
+SAO JOAO DA LAGOA,visa,"=""39355000""",unknown
+UBA,visa,"=""36500-000""",unknown
+ASTOLFO DUTRA,visa,"=""36780000""",unknown
+SANTA BARBARA,visa,"=""35960-000""",unknown
+ITAMARATI DE MINAS,visa,"=""36788000""",unknown
+DIVINESIA,visa,"=""36546000""",unknown
+BUENOPOLIS,visa,"=""39230000""",unknown
+ALEM PARAIBA,visa,"=""36660000""",unknown
+CATAS ALTAS,visa,"=""35969000""",unknown
+MARIANA,visa,"=""35420-000""",unknown
+BARAO DE COCAIS,visa,"=""35970-000""",unknown
+SENADOR FIRMINO,visa,"=""36540000""",unknown
+TOCANTINS,visa,"=""36512000""",unknown
+ARGIRITA,visa,"=""36710000""",unknown
+PRESIDENTE BERNARDES,visa,"=""36475000""",unknown
+SAO FRANCISCO,visa,"=""39300000""",unknown
+UBAI,visa,"=""39320000""",unknown
+PIRAUBA,visa,"=""36170000""",unknown
+JABOTICATUBAS,visa,"=""35830-000""",unknown
+PIRANGA,visa,"=""36480-000""",unknown
+DORES DO TURVO,visa,"=""36513000""",unknown
+BRAS PIRES,visa,"=""36542000""",unknown
+AUGUSTO DE LIMA,visa,"=""39220970""",unknown
+BELO VALE,visa,"=""35473000""",unknown
+GUARANI,visa,"=""36160000""",unknown
+SANTO HIPOLITO,visa,"=""39210000""",unknown
+CAETE,visa,"=""34800000""",unknown
+SAO JOAO NEPOMUCENO,visa,"=""36680000""",unknown
+ICARAI DE MINAS,visa,"=""39318000""",unknown
+OURO PRETO,visa,"=""35400-000""",unknown
+SENHORA DE OLIVEIRA,visa,"=""36470000""",unknown
+BALDIM,visa,"=""35706000""",unknown
+RIO POMBA,visa,"=""36180000""",unknown
+CAETANOPOLIS,visa,"=""35770-000""",unknown
+CIPOTANEA,visa,"=""36265000""",unknown
+RIO NOVO,visa,"=""36150-000""",unknown
+NOVA PONTE,visa,"=""38160000""",unknown
+JEQUITIBA,visa,"=""35767000""",unknown
+LAGOA SANTA,visa,"=""33400-000""",unknown
+SANTA LUZIA,visa,"=""33120-472""",unknown
+BICAS,visa,"=""36600-000""",unknown
+VESPASIANO,visa,"=""33200-000""",unknown
+SABARA,visa,"=""34710-000""",unknown
+MAR DE ESPANHA,visa,"=""36640000""",unknown
+LAMIM,visa,"=""36455000""",unknown
+TABULEIRO,visa,"=""36165000""",unknown
+RAPOSOS,visa,"=""34400-000""",unknown
+ITABIRITO,visa,"=""35459-970""",unknown
+RIO ESPERA,visa,"=""36460000""",unknown
+INHAUMA,visa,"=""35710-000""",unknown
+MERCES,visa,"=""36190-000""",unknown
+BELO HORIZONTE,visa,"=""30692-290""",unknown
+GOIANA,visa,"=""36152000""",unknown
+RIO ACIMA,visa,"=""34300-000""",unknown
+CONFINS,visa,"=""33500000""",unknown
+LASSANCE,visa,"=""39250-000""",unknown
+NOVA LIMA,visa,"=""34000000""",unknown
+SAO JOSE DA LAPA,visa,"=""33350-000""",unknown
+CHIADOR,visa,"=""36630000""",unknown
+SAO ROMAO,visa,"=""39290000""",unknown
+PEQUERI,visa,"=""36610000""",unknown
+CORINTO,visa,"=""39200000""",unknown
+ITAVERAVA,visa,"=""36440000""",unknown
+PEDRO LEOPOLDO,visa,"=""33600000""",unknown
+VARZEA DA PALMA,visa,"=""39260000""",unknown
+CORONEL PACHECO,visa,"=""36155000""",unknown
+RIBEIRAO DAS NEVES,visa,"=""33825-362""",unknown
+PASSABEM,visa,"=""35810000""",unknown
+INDAIABIRA,visa,"=""39536000""",unknown
+MATOZINHOS,visa,"=""35720000""",unknown
+CAPIM BRANCO,visa,"=""35730-000""",unknown
+FORMOSO,visa,"=""38690000""",unknown
+CAPELA NOVA,visa,"=""36290000""",unknown
+PINTOPOLIS,visa,"=""39317000""",unknown
+SANTANA DO DESERTO,visa,"=""36620-000""",unknown
+CURVELO,visa,"=""35790-000""",unknown
+PRUDENTE DE MORAIS,visa,"=""35715000""",unknown
+CONTAGEM,visa,"=""32073-140""",unknown
+SENHORA DOS REMEDIOS,visa,"=""36275000""",unknown
+JUIZ DE FORA,visa,"=""36090-000""",unknown
+CONGONHAS,visa,"=""36415000""",unknown
+SANTANA DOS MONTES,visa,"=""36430000""",unknown
+PIRAPORA,visa,"=""39270-074""",unknown
+CORDISBURGO,visa,"=""35780-000""",unknown
+SETE LAGOAS,visa,"=""35700-024""",unknown
+BRUMADINHO,visa,"=""35460000""",unknown
+CONSELHEIRO LAFAIETE,visa,"=""36400000""",unknown
+C LAFAIETE,visa,"=""36400000""",unknown
+IBIRITE,visa,"=""32415-320""",unknown
+BURITIZEIRO,visa,"=""39280000""",unknown
+MACHADO,visa,"=""37750-000""",unknown
+SANTA BARBARA DO TUGURIO,visa,"=""36215000""",unknown
+ESMERALDAS,visa,"=""32800-092""",unknown
+BETIM,visa,"=""32601-898""",unknown
+TRES MARIAS,visa,"=""39205-000""",unknown
+MATIAS BARBOSA,visa,"=""36120-000""",unknown
+SIMAO PEREIRA,visa,"=""36123000""",unknown
+CHAPADA GAUCHA,visa,"=""39314000""",unknown
+SANTOS DUMONT,visa,"=""36240000""",unknown
+CRISTIANO OTONI,visa,"=""36426000""",unknown
+SARZEDO,visa,"=""32450000""",unknown
+PARAOPEBA,visa,"=""35774000""",unknown
+CARANDAI,visa,"=""36280000""",unknown
+MARIO CAMPOS,visa,"=""32470-000""",unknown
+JECEABA,visa,"=""35498000""",unknown
+BARBACENA,visa,"=""36200-032""",unknown
+ALFREDO VASCONCELOS,visa,"=""36272000""",unknown
+SANTANA PIRAPAMA,visa,"=""35785000""",unknown
+URUCUIA,visa,"=""39315-000""",unknown
+D ENTRE RIOS,visa,"=""35496001""",unknown
+ANTONIO CARLOS,visa,"=""36220000""",unknown
+CACHOEIRA DA PRATA,visa,"=""35765000""",unknown
+SAO JOAQUIM DE BICAS,visa,"=""32920000""",unknown
+IGARAPE,visa,"=""32900-000""",unknown
+JUATUBA,visa,"=""35675000""",unknown
+MARTINHO CAMPOS,visa,"=""35606000""",unknown
+PIEDADE DOS GERAIS,visa,"=""35526000""",unknown
+MATEUS LEME,visa,"=""35670-000""",unknown
+LAGOA DOURADA,visa,"=""36345000""",unknown
+BARROSO,visa,"=""36212000""",unknown
+DORES DE CAMPOS,visa,"=""36213000""",unknown
+FELIXLANDIA,visa,"=""35794000""",unknown
+PRADOS,visa,"=""36320000""",unknown
+ITATIAIUCU,visa,"=""35685000""",unknown
+MARAVILHAS,visa,"=""35666000""",unknown
+LIMA DUARTE,visa,"=""36140000""",unknown
+SANTA RITA DO IBITIPOCA,visa,"=""36235000""",unknown
+IBERTIOGA,visa,"=""36225000""",unknown
+PARA DE MINAS,visa,"=""35660-163""",unknown
+PAPAGAIOS,visa,"=""35669000""",unknown
+RESENDE COSTA,visa,"=""36340-000""",unknown
+ITAUNA,visa,"=""35681-184""",unknown
+TIRADENTES,visa,"=""36325000""",unknown
+ITAGUARA,visa,"=""35488000""",unknown
+SAO JOAO DEL REI,visa,"=""36300-168""",unknown
+SANTA CRUZ DE MINAS,visa,"=""36328972""",unknown
+CABECEIRA GRANDE,visa,"=""38625000""",unknown
+IGARATINGA,visa,"=""35695000""",unknown
+POMPEU,visa,"=""35640000""",unknown
+PASSA TEMPO,visa,"=""35537-000""",unknown
+PITANGUI,visa,"=""35650-000""",unknown
+ARINOS,visa,"=""38680000""",unknown
+CARMO DO CAJURU,visa,"=""35510000""",unknown
+CARMOPOLIS DE MINAS,visa,"=""35534000""",unknown
+SAO TIAGO,visa,"=""36350000""",unknown
+DIVINOPOLIS,visa,"=""35501-221""",unknown
+CONCEICAO DA BARRA DE MINAS,visa,"=""36360000""",unknown
+NOVA SERRANA,visa,"=""35519-000""",unknown
+CLAUDIO,visa,"=""35530000""",unknown
+SANTA RITA DE JACUTINGA,visa,"=""36135000""",unknown
+BOM JARDIM DE MINAS,visa,"=""37310-000""",unknown
+ARANTINA,visa,"=""37360000""",unknown
+URUANA DE MINAS,visa,"=""38630000""",unknown
+BRASILANDIA DE MINAS,visa,"=""38779000""",unknown
+BURITIS,visa,"=""38660-000""",unknown
+PERDIGAO,visa,"=""35515000""",unknown
+NAZARENO,visa,"=""36370000""",unknown
+CARMO DA MATA,visa,"=""35547000""",unknown
+OLIVEIRA,visa,"=""35540000""",unknown
+SAO VICENTE DE MINAS,visa,"=""37370000""",unknown
+SAO SEBASTIAO DO OESTE,visa,"=""35506-000""",unknown
+ARAUJOS,visa,"=""35603-000""",unknown
+ABAETE,visa,"=""35620000""",unknown
+BOM SUCESSO,visa,"=""37220000""",unknown
+ITUTINGA,visa,"=""36390000""",unknown
+PAINEIRAS,visa,"=""35622000""",unknown
+BOM DESPACHO,visa,"=""35600-000""",unknown
+DOM BOSCO,visa,"=""38654000""",unknown
+BOCAINA DE MINAS,visa,"=""37340000""",unknown
+SAO FRANCISCO DE PAULA,visa,"=""35543000""",unknown
+SAO GONCALO DO ABAETE,visa,"=""38790-000""",unknown
+SANTO ANTONIO DO AMPARO,visa,"=""37262000""",unknown
+ITAPECERICA,visa,"=""35550000""",unknown
+MINDURI,visa,"=""37447-000""",unknown
+SANTO ANTONIO DO MONTE,visa,"=""35560000""",unknown
+STO ANTONIO MONTE,visa,"=""35560000""",unknown
+MOEMA,visa,"=""35604000""",unknown
+AIURUOCA,visa,"=""37450000""",unknown
+IJACI,visa,"=""37205000""",unknown
+ITUMIRIM,visa,"=""37210000""",unknown
+NATALANDIA,visa,"=""38658000""",unknown
+JOAO PINHEIRO,visa,"=""38770000""",unknown
+DORES DO INDAIA,visa,"=""35610000""",unknown
+LAVRAS,visa,"=""37200000""",unknown
+VARJAO DE MINAS,visa,"=""38794000""",unknown
+PERDOES,visa,"=""37260000""",unknown
+CRUZILIA,visa,"=""37445000""",unknown
+LAGOA DA PRATA,visa,"=""35590-000""",unknown
+CANDEIAS,visa,"=""37280000""",unknown
+FORMIGA,visa,"=""35570-000""",unknown
+CAMPO BELO,visa,"=""37270000""",unknown
+TIROS,visa,"=""38880000""",unknown
+BAEPENDI,visa,"=""37443000""",unknown
+ARCOS,visa,"=""35588000""",unknown
+SAO BENTO ABADE,visa,"=""37414000""",unknown
+CAXAMBU,visa,"=""37440000""",unknown
+NEPOMUCENO,visa,"=""37250000""",unknown
+ITAMONTE,visa,"=""37466000""",unknown
+UNAI,visa,"=""38610-000""",unknown
+CARMO DA CACHOEIRA,visa,"=""37225000""",unknown
+IGUATAMA,visa,"=""38910000""",unknown
+PAINS,visa,"=""35582000""",unknown
+LAGAMAR,visa,"=""38785000""",unknown
+SAO GOTARDO,visa,"=""38800000""",unknown
+POUSO ALTO,visa,"=""37468000""",unknown
+ITANHANDU,visa,"=""37464000""",unknown
+SOLEDADE DE MINAS,visa,"=""37478000""",unknown
+SAO SEBASTIAO DO RIO VERDE,visa,"=""37467000""",unknown
+CRISTAIS,visa,"=""37275000""",unknown
+COQUEIRAL,visa,"=""37235000""",unknown
+SAO LOURENCO,visa,"=""37470000""",unknown
+TRES CORACOES,visa,"=""37410000""",unknown
+PASSA QUATRO,visa,"=""37460000""",unknown
+PRESIDENTE OLEGARIO,visa,"=""38750000""",unknown
+CARMO DE MINAS,visa,"=""37472000""",unknown
+BOA ESPERANCA,visa,"=""37170-000""",unknown
+RIO PARANAIBA,visa,"=""38810-000""",unknown
+SANTANA DA VARGEM,visa,"=""37195000""",unknown
+CARMO DO PARANAIBA,visa,"=""38840000""",unknown
+PIMENTA,visa,"=""35585000""",unknown
+PARACATU,visa,"=""38600-000""",unknown
+BAMBUI,visa,"=""38900000""",unknown
+CAMBUQUIRA,visa,"=""37420000""",unknown
+VARGINHA,visa,"=""37072-000""",unknown
+LAGOA FORMOSA,visa,"=""38720000""",unknown
+TRES PONTAS,visa,"=""37190000""",unknown
+PATOS DE MINAS,visa,"=""38706-000""",unknown
+JESUANIA,visa,"=""37485-000""",unknown
+OLIMPIO NORONHA,visa,"=""37488000""",unknown
+CAMPOS ALTOS,visa,"=""38970-000""",unknown
+CAMPANHA,visa,"=""37400000""",unknown
+LAMBARI,visa,"=""37480000""",unknown
+CRISTINA,visa,"=""37476000""",unknown
+PIUMHI,visa,"=""37925000""",unknown
+ELOI MENDES,visa,"=""37110000""",unknown
+ILICINEA,visa,"=""37175000""",unknown
+GUAPE,visa,"=""37177000""",unknown
+CAMPOS GERAIS,visa,"=""37160-000""",unknown
+CAMPO DO MEIO,visa,"=""37165000""",unknown
+MARIA DA FE,visa,"=""37517000""",unknown
+VAZANTE,visa,"=""38780-000""",unknown
+CAPITOLIO,visa,"=""37930000""",unknown
+LAGOA GRANDE,visa,"=""38755000""",unknown
+SAO GONCALO DO SAPUCAI,visa,"=""37490000""",unknown
+NATERCIA,visa,"=""37524000""",unknown
+PARAGUACU,visa,"=""37120000""",unknown
+PEDRALVA,visa,"=""37520-000""",unknown
+HELIODORA,visa,"=""37484000""",unknown
+IBIA,visa,"=""38950-000""",unknown
+ITAJUBA,visa,"=""37500000""",unknown
+SERRA DO SALITRE,visa,"=""38760000""",unknown
+ESTRELA DO SUL,visa,"=""38525000""",unknown
+GUARDA-MOR,visa,"=""38570000""",unknown
+SAO JOSE DO ALEGRE,visa,"=""37510000""",unknown
+PIRANGUINHO,visa,"=""37508000""",unknown
+PIRANGUCU,visa,"=""37511000""",unknown
+SAO ROQUE DE MINAS,visa,"=""37928000""",unknown
+CAREACU,visa,"=""37582-000""",unknown
+ALFENAS,visa,"=""37130-029""",unknown
+TURVOLANDIA,visa,"=""37496000""",unknown
+CARVALHOPOLIS,visa,"=""37760000""",unknown
+CALDAS,visa,"=""37780000""",unknown
+SANTA RITA DO SAPUCAI,visa,"=""37540000""",unknown
+BRAZOPOLIS,visa,"=""37530000""",unknown
+BRASOPOLIS,visa,"=""37530-000""",unknown
+SAO JOSE DA BARRA,visa,"=""37945000""",unknown
+SILVIANOPOLIS,visa,"=""37589-000""",unknown
+ALTEROSA,visa,"=""37145000""",unknown
+CONCEICAO DA APARECIDA,visa,"=""37148000""",unknown
+SERRANIA,visa,"=""37143-000""",unknown
+POCO FUNDO,visa,"=""37757-000""",unknown
+PATROCINIO,visa,"=""38742-130""",unknown
+AREADO,visa,"=""37140000""",unknown
+SAO JOAO DA MATA,visa,"=""37568000""",unknown
+SAO SEBASTIAO DA BELA VISTA,visa,"=""37567000""",unknown
+CACHOEIRA DE MINAS,visa,"=""37545000""",unknown
+CONCEICAO DOS OUROS,visa,"=""37548000""",unknown
+ALPINOPOLIS,visa,"=""37940000""",unknown
+ESPIRITO SANTO DO DOURADO,visa,"=""37566000""",unknown
+COROMANDEL,visa,"=""38550000""",unknown
+POUSO ALEGRE,visa,"=""37550-456""",unknown
+PARAISOPOLIS,visa,"=""37660000""",unknown
+SAO JOAO BATISTA DO GLORIA,visa,"=""37920-000""",unknown
+DIVISA NOVA,visa,"=""37134000""",unknown
+SAPUCAI-MIRIM,visa,"=""37690000""",unknown
+TAPIRA,visa,"=""38185000""",unknown
+ARAXA,visa,"=""38184270""",unknown
+NOVA RESENDE,visa,"=""37860000""",unknown
+CONGONHAL,visa,"=""37584-000""",unknown
+MONTE BELO,visa,"=""37115000""",unknown
+PASSOS,visa,"=""37902-026""",unknown
+IPUIUNA,visa,"=""37559000""",unknown
+CAMPESTRE,visa,"=""37730000""",unknown
+ABADIA DOS DOURADOS,visa,"=""38540000""",unknown
+ESTIVA,visa,"=""37542000""",unknown
+CABO VERDE,visa,"=""37880000""",unknown
+SAO PEDRO DA UNIAO,visa,"=""37855000""",unknown
+TOCOS DO MOJI,visa,"=""37563000""",unknown
+JACUI,visa,"=""37965000""",unknown
+MUZAMBINHO,visa,"=""37890-000""",unknown
+BOTELHOS,visa,"=""37720000""",unknown
+BORDA DA MATA,visa,"=""37564000""",unknown
+BANDEIRA DO SUL,visa,"=""37740000""",unknown
+ITAU DE MINAS,visa,"=""37975000""",unknown
+CAMBUI,visa,"=""37600000""",unknown
+JURUAIA,visa,"=""37805000""",unknown
+BOM REPOUSO,visa,"=""37610000""",unknown
+PERDIZES,visa,"=""38170000""",unknown
+MONTE CARMELO,visa,"=""38500-000""",unknown
+PADRE CARVALHO,visa,"=""39573000""",unknown
+FORTALEZA DE MINAS,visa,"=""37905000""",unknown
+CAMANDUCAIA,visa,"=""37650000""",unknown
+CASSIA,visa,"=""37980000""",unknown
+SENADOR AMARAL,visa,"=""37615000""",unknown
+IRAI DE MINAS,visa,"=""38510000""",unknown
+POCOS DE CALDAS,visa,"=""37701355""",unknown
+GUAXUPE,visa,"=""37800-000""",unknown
+INCONFIDENTES,visa,"=""37576000""",unknown
+OURO FINO,visa,"=""37570000""",unknown
+SANTA FE DE MINAS,visa,"=""39295000""",unknown
+PEDRINOPOLIS,visa,"=""38178-000""",unknown
+BUENO BRANDAO,visa,"=""37578000""",unknown
+ITAPEVA,visa,"=""37655-000""",unknown
+GUARANESIA,visa,"=""37810000""",unknown
+CAPETINGA,visa,"=""37993000""",unknown
+BOM JESUS DA PENHA,visa,"=""37948000""",unknown
+SAO SEBASTIAO DO PARAISO,visa,"=""37950-000""",unknown
+SANTA JULIANA,visa,"=""38175000""",unknown
+ANDRADAS,visa,"=""37795-000""",unknown
+MUNHOZ,visa,"=""37620000""",unknown
+EXTREMA,visa,"=""37640000""",unknown
+TOLEDO,visa,"=""37630000""",unknown
+MONTE SANTO DE MINAS,visa,"=""37968-000""",unknown
+MONTE SANTO MINAS,visa,"=""37958000""",unknown
+SACRAMENTO,visa,"=""38190000""",unknown
+ARCEBURGO,visa,"=""37820000""",unknown
+JACUTINGA,visa,"=""37590000""",unknown
+MONTE SIAO,visa,"=""37580-000""",unknown
+ARAGUARI,visa,"=""38442-192""",unknown
+DELTA,visa,"=""38108-000""",unknown
+UBERABA,visa,"=""38055-010""",unknown
+UBERLANDIA,visa,"=""38421-637""",unknown
+CONCEICAO DAS ALAGOAS,visa,"=""38120000""",unknown
+TUPACIGUARA,visa,"=""38480-000""",unknown
+PRATA,visa,"=""38140000""",unknown
+CAMPO FLORIDO,visa,"=""38130000""",unknown
+ARAPORA,visa,"=""38465-000""",unknown
+PLANURA,visa,"=""38220000""",unknown
+CENTRALINA,visa,"=""38390000""",unknown
+ITUIUTABA,visa,"=""38300000""",unknown
+CANAPOLIS,visa,"=""38380000""",unknown
+CACHOEIRA DOURADA,visa,"=""38370000""",unknown
+CAPINOPOLIS,visa,"=""38360000""",unknown
+FRONTEIRA,visa,"=""38230-000""",unknown
+CAMPINA VERDE,visa,"=""38270000""",unknown
+ITAPAGIPE,visa,"=""38240000""",unknown
+GURINHATA,visa,"=""38310000""",unknown
+SAO FRANCISCO DE SALES,visa,"=""38260000""",unknown
+SANTA VITORIA,visa,"=""38320000""",unknown
+ITURAMA,visa,"=""38280000""",unknown
+LIMEIRA DO OESTE,visa,"=""38295000""",unknown
+CARNEIRINHO,visa,"=""38292000""",unknown
+Patos De Minas,western_union,"=""38700-022""",PATOS CAMBIO
+Uberlandia,western_union,"=""38400-112""",IFP DC UBERLANDIA
+Montes Claros,western_union,"=""39401-832""",CAR TURISMO LTDA
+Cidade Nova,western_union,"=""39402-778""",CONFIDENCE MG SH MONTES CLAROS
+Teofilo Otoni,western_union,"=""39800-090""",HOS VIAGENS E CAMBIO
+Divinopolis,western_union,"=""35500-119""",FOX CAMBIO DIVINOPOLIS
+Uberaba,western_union,"=""38050-106""",CONFIDENCE SH UBERABA
+Varginha,western_union,"=""37002-000""",XAVITUR CASA DE CAMBIO
+Pouso Alegre,western_union,"=""37556-140""",DAYCAMBIO SERRA SUL SHOPPING
+Pocos De Caldas,western_union,"=""37704-369""",LOJA WU POCOS DE CALDAS
+Resplendor,western_union,"=""35230-000""",RAMITUR VIAGENS
+Belo Horizonte,western_union,"=""30260-070""",LOJA BELVITUR BOULEVARD
+Contagem,western_union,"=""32110-005""",LOJA WU CONTAGEM
+Ipatinga,western_union,"=""35160-291""",LOJA WU IPATINGA
+Juiz De Fora,western_union,"=""36025-290""",CONFIDENCE JUIZ DE FORA SH IND
+Governador Valadares,western_union,"=""35010050""",CASH TRANSFER
+Mantena,western_union,"=""35290-000""",V B  BRAGANCA AGROVETERINARIA
+Vila Da Serra,western_union,"=""34006-053""",BELVEDERE CAMBIO LTDA

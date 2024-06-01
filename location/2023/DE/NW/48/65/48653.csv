@@ -1,20 +1,20 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DE001056,aldi_nord_de,ALDI Nord,,Coesfeld,Nordrhein-Westfalen,,DE,+49 800 7234870,,Mo-Sa 07:00-21:00,ALDI Nord,Q41171373
-DE001055,aldi_nord_de,ALDI Nord,,Coesfeld,Nordrhein-Westfalen,,DE,+49 800 7234870,,Mo-Sa 07:00-21:00,ALDI Nord,Q41171373
-DEUA48470,audi,"Knubel GmbH & Co.KG, Zweigniederlassung Coesfeld","Druffels Weg 91/91a, 48653 Coesfeld",Coesfeld,North Rhine-Westphalia,,DE,+49 2541 94840,,,Audi,Q23317
-78898,edeka_de,Edeka Strohband,,Coesfeld,Nordrhein-Westfalen,,DE,+49 2541 2528,https://www.edeka.de/eh/rhein-ruhr/edeka-strohband-hengtestr.-51/index.jsp,"Mo 07:00-13:00; Tu-Fr 07:00-13:00,15:00-18:00; Sa 07:00-13:00",EDEKA,Q701755
-8001176,edeka_de,EDEKA Littmann,,Coesfeld-Lette,Nordrhein-Westfalen,,DE,+49 2546 98021,https://www.edeka.de/eh/rhein-ruhr/edeka-littmann-bruchstraße-9/index.jsp,Mo-Sa 08:00-21:00,EDEKA,Q701755
-93619,edeka_de,E center Stroetmann Coesfeld,,Coesfeld,Nordrhein-Westfalen,,DE,+49 2541 84560,https://www.edeka.de/eh/rhein-ruhr/e-center-stroetmann-coesfeld-borkener-straße-75/index.jsp,Mo-Sa 07:00-21:00,E-Center,Q701755
-DE0345,hm,Kupferpassage,,Coesfeld,Nordrhein-Westfalen,,DE,+49 800 6655900,,Mo-Fr 09:30-18:30; Sa 09:30-17:00,H&M,Q188326
-5787,netto_de,Netto Marken-Discount,,Coesfeld,Nordrhein-Westfalen,,DE,,https://www.netto-online.de/filialen/coesfeld/poststr-3/5787,Mo-Sa 07:00-21:00,Netto Marken-Discount,Q879858
-2923,orlen,STAR Tankstelle 674,,Coesfeld,North Rhine-Westphalia,,DE,+49 2541 2416,,,star,Q109930371
-https://restaurants.subway.com/#14926578,subway,Subway,,Coesfeld,NW,,DE,+49 2541 9712590,https://restaurants.subway.com/de/deutschland/nw/coesfeld/duelmener-str-25,Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 10:00-22:00,Subway,Q244457
-6097,tedi,TEDi GmbH & Co. KG,,Coesfeld,NORDRHEIN-WESTFALEN,,DE,+49 231 555770,https://www.tedi.com/stores/6097/de/NORDRHEIN-WESTFALEN/Coesfeld/Kupferstr-10Ecke-Davidstr,Mo-Sa 00:00-24:00,TEDi,Q1364603
-,visa,,,ASCHEBERG,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,COESFELD,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,COESFELD,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,COESFELD,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,COESFELD,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,COESFELD,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,COESFELD,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,COESFELD,NORDRHEIN-WESTFALEN,,DE,,,,,
+DE001056,aldi_nord_de,ALDI Nord,,Coesfeld,Nordrhein-Westfalen,48653,DE,+49 800 7234870,,Mo-Sa 07:00-21:00,ALDI Nord,Q41171373
+DE001055,aldi_nord_de,ALDI Nord,,Coesfeld,Nordrhein-Westfalen,48653,DE,+49 800 7234870,,Mo-Sa 07:00-21:00,ALDI Nord,Q41171373
+DEUA48470,audi,"Knubel GmbH & Co.KG, Zweigniederlassung Coesfeld","Druffels Weg 91/91a, 48653 Coesfeld",Coesfeld,North Rhine-Westphalia,48653,DE,+49 2541 94840,,,Audi,Q23317
+78898,edeka_de,Edeka Strohband,,Coesfeld,Nordrhein-Westfalen,48653,DE,+49 2541 2528,https://www.edeka.de/eh/rhein-ruhr/edeka-strohband-hengtestr.-51/index.jsp,"Mo 07:00-13:00; Tu-Fr 07:00-13:00,15:00-18:00; Sa 07:00-13:00",EDEKA,Q701755
+8001176,edeka_de,EDEKA Littmann,,Coesfeld-Lette,Nordrhein-Westfalen,48653,DE,+49 2546 98021,https://www.edeka.de/eh/rhein-ruhr/edeka-littmann-bruchstraße-9/index.jsp,Mo-Sa 08:00-21:00,EDEKA,Q701755
+93619,edeka_de,E center Stroetmann Coesfeld,,Coesfeld,Nordrhein-Westfalen,48653,DE,+49 2541 84560,https://www.edeka.de/eh/rhein-ruhr/e-center-stroetmann-coesfeld-borkener-straße-75/index.jsp,Mo-Sa 07:00-21:00,E-Center,Q701755
+DE0345,hm,Kupferpassage,,Coesfeld,Nordrhein-Westfalen,48653,DE,+49 800 6655900,,Mo-Fr 09:30-18:30; Sa 09:30-17:00,H&M,Q188326
+5787,netto_de,Netto Marken-Discount,,Coesfeld,Nordrhein-Westfalen,48653,DE,,https://www.netto-online.de/filialen/coesfeld/poststr-3/5787,Mo-Sa 07:00-21:00,Netto Marken-Discount,Q879858
+2923,orlen,STAR Tankstelle 674,,Coesfeld,North Rhine-Westphalia,48653,DE,+49 2541 2416,,,star,Q109930371
+https://restaurants.subway.com/#14926578,subway,Subway,,Coesfeld,NW,48653,DE,+49 2541 9712590,https://restaurants.subway.com/de/deutschland/nw/coesfeld/duelmener-str-25,Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 10:00-22:00,Subway,Q244457
+6097,tedi,TEDi GmbH & Co. KG,,Coesfeld,NORDRHEIN-WESTFALEN,48653,DE,+49 231 555770,https://www.tedi.com/stores/6097/de/NORDRHEIN-WESTFALEN/Coesfeld/Kupferstr-10Ecke-Davidstr,Mo-Sa 00:00-24:00,TEDi,Q1364603
+,visa,,,ASCHEBERG,NORDRHEIN-WESTFALEN,48653,DE,,,,,
+,visa,,,COESFELD,NORDRHEIN-WESTFALEN,48653,DE,,,,,
+,visa,,,COESFELD,NORDRHEIN-WESTFALEN,48653,DE,,,,,
+,visa,,,COESFELD,NORDRHEIN-WESTFALEN,48653,DE,,,,,
+,visa,,,COESFELD,NORDRHEIN-WESTFALEN,48653,DE,,,,,
+,visa,,,COESFELD,NORDRHEIN-WESTFALEN,48653,DE,,,,,
+,visa,,,COESFELD,NORDRHEIN-WESTFALEN,48653,DE,,,,,
+,visa,,,COESFELD,NORDRHEIN-WESTFALEN,48653,DE,,,,,

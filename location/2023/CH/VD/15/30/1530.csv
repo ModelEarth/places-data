@@ -1,22 +1,22 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00229,audi,AutoNova Payerne SA,"Route de la Grosse Pierre 24, 1530 Payerne",Payerne,Vaud,,CH,+41 26 662 42 42,,,Audi,Q23317
-07296_1,bmw_group,Dimab SA Payerne,,Payerne,VD,,CH,+41 26 662 40 30,https://www.bmw-dimab.ch,,BMW,Q26678
-55186453,deichmann,DOSENBACH Filiale Payerne Route De Bussy 18-20,,Payerne,Vaud,,CH,+41 26 660 86 26,https://stores.dosenbach.ch/ch-de/ch/vaud/payerne/route-de-bussy-18-20,Mo-Fr 09:00-18:30; Sa 08:30-17:00,Dosenbach,Q2677329
-GS0008249,mercedes_benz,Liechti Automobiles SA,,Payerne,Vaud,,CH,+41 26 660 50 50,http://www.mercedes-benz-payerne.ch,Mo-Fr 07:30-17:30; Sa 08:00-14:00,Mercedes-Benz,Q36008
-223-00229,skoda,AutoNova Payerne SA,,,VD,,CH,,,,Skoda,Q29637
-,visa,,,PAYERNE,VD,,CH,,,,,
-,visa,,,PAYERNE,VD,,CH,,,,,
-,visa,,,PAYERNE,VD,,CH,,,,,
-,visa,,,PAYERNE,VD,,CH,,,,,
-,visa,,,PAYERNE,VD,,CH,,,,,
-,visa,,,PAYERNE,VD,,CH,,,,,
-,visa,,,PAYERNE,VD,,CH,,,,,
-,visa,,,PAYERNE,VD,,CH,,,,,
-,visa,,,PAYERNE,VD,,CH,,,,,
-,visa,,,PAYERNE,VD,,CH,,,,,
-,visa,,,PAYERNE,VD,,CH,,,,,
-,visa,,,PAYERNE,VD,,CH,,,,,
-,visa,,,PAYERNE,VD,,CH,,,,,
-6296512c2eb86fa514fc2f183b08e734,western_union,KIOSQUE EXPRESS,,Payerne,VD,,CH,+41 26 660 06 67,https://location.westernunion.com/ch/vd/payerne/6296512c2eb86fa514fc2f183b08e734,Mo-Fr 07:30-18:30; Sa 07:30-16:00,Western Union,Q861042
-b2e5ba918cf426b5cc04bc49bd3b5534,western_union,SBB CFF FFS,,Payerne,VD,,CH,+41 800 007 107,https://location.westernunion.com/ch/vd/payerne/b2e5ba918cf426b5cc04bc49bd3b5534,Mo-Fr 09:00-17:30,Western Union,Q861042
-b410e525ffcbfe08c0e343014afe950f,western_union,KIOSQUE DISCOUNT,,Payerne,VD,,CH,+41 26 660 28 19,https://location.westernunion.com/ch/vd/payerne/b410e525ffcbfe08c0e343014afe950f,Mo-Fr 08:00-18:30; Sa 08:00-17:00,Western Union,Q861042
+CHEA00229,audi,AutoNova Payerne SA,"Route de la Grosse Pierre 24, 1530 Payerne",Payerne,Vaud,1530,CH,+41 26 662 42 42,,,Audi,Q23317
+07296_1,bmw_group,Dimab SA Payerne,,Payerne,VD,1530,CH,+41 26 662 40 30,https://www.bmw-dimab.ch,,BMW,Q26678
+55186453,deichmann,DOSENBACH Filiale Payerne Route De Bussy 18-20,,Payerne,Vaud,1530,CH,+41 26 660 86 26,https://stores.dosenbach.ch/ch-de/ch/vaud/payerne/route-de-bussy-18-20,Mo-Fr 09:00-18:30; Sa 08:30-17:00,Dosenbach,Q2677329
+GS0008249,mercedes_benz,Liechti Automobiles SA,,Payerne,Vaud,1530,CH,+41 26 660 50 50,http://www.mercedes-benz-payerne.ch,Mo-Fr 07:30-17:30; Sa 08:00-14:00,Mercedes-Benz,Q36008
+223-00229,skoda,AutoNova Payerne SA,,,VD,1530,CH,,,,Skoda,Q29637
+,visa,,,PAYERNE,VD,1530,CH,,,,,
+,visa,,,PAYERNE,VD,1530,CH,,,,,
+,visa,,,PAYERNE,VD,1530,CH,,,,,
+,visa,,,PAYERNE,VD,1530,CH,,,,,
+,visa,,,PAYERNE,VD,1530,CH,,,,,
+,visa,,,PAYERNE,VD,1530,CH,,,,,
+,visa,,,PAYERNE,VD,1530,CH,,,,,
+,visa,,,PAYERNE,VD,1530,CH,,,,,
+,visa,,,PAYERNE,VD,1530,CH,,,,,
+,visa,,,PAYERNE,VD,1530,CH,,,,,
+,visa,,,PAYERNE,VD,1530,CH,,,,,
+,visa,,,PAYERNE,VD,1530,CH,,,,,
+,visa,,,PAYERNE,VD,1530,CH,,,,,
+6296512c2eb86fa514fc2f183b08e734,western_union,KIOSQUE EXPRESS,,Payerne,VD,1530,CH,+41 26 660 06 67,https://location.westernunion.com/ch/vd/payerne/6296512c2eb86fa514fc2f183b08e734,Mo-Fr 07:30-18:30; Sa 07:30-16:00,Western Union,Q861042
+b2e5ba918cf426b5cc04bc49bd3b5534,western_union,SBB CFF FFS,,Payerne,VD,1530,CH,+41 800 007 107,https://location.westernunion.com/ch/vd/payerne/b2e5ba918cf426b5cc04bc49bd3b5534,Mo-Fr 09:00-17:30,Western Union,Q861042
+b410e525ffcbfe08c0e343014afe950f,western_union,KIOSQUE DISCOUNT,,Payerne,VD,1530,CH,+41 26 660 28 19,https://location.westernunion.com/ch/vd/payerne/b410e525ffcbfe08c0e343014afe950f,Mo-Fr 08:00-18:30; Sa 08:00-17:00,Western Union,Q861042

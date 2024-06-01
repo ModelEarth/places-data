@@ -1,24 +1,24 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://store.aldi.com.au/#25407585,aldi_sud_au,ALDI Edgecliff,,,New South Wales,,AU,+61 132534,https://store.aldi.com.au/nsw/edgecliff/203-233-new-south-head-road,"Mo-Fr 08:30-20:00,08:30-21:00; Sa-Su 08:30-20:00",ALDI,Q41171672
-RED0001525,australia_post_au,,,WAVERLEY,NSW,,AU,,,,Australia Post,Q1142936
-RED0001551,australia_post_au,,,WAVERLEY,NSW,,AU,,,,Australia Post,Q1142936
-RED0001543,australia_post_au,,,WAVERLEY,NSW,,AU,,,,Australia Post,Q1142936
-264700_PO,australia_post_au,WAVERLEY LPO,,WAVERLEY,NSW,,AU,+61 131318,,,Australia Post,Q1142936
-RED0001546,australia_post_au,,,BRONTE,NSW,,AU,,,,Australia Post,Q1142936
-RED0001550,australia_post_au,,,WAVERLEY,NSW,,AU,,,,Australia Post,Q1142936
-RED0001544,australia_post_au,,,WAVERLEY,NSW,,AU,,,,Australia Post,Q1142936
-RED0001549,australia_post_au,,,BRONTE,NSW,,AU,,,,Australia Post,Q1142936
-RED0001547,australia_post_au,,,BRONTE,NSW,,AU,,,,Australia Post,Q1142936
-RED0001545,australia_post_au,,,BRONTE,NSW,,AU,,,,Australia Post,Q1142936
-RED0001548,australia_post_au,,,WAVERLEY,NSW,,AU,,,,Australia Post,Q1142936
-6032578,decathlon_au,Decathlon Tempe,634-726 Princes Hwy,Tempe,New South Wales,,AU,,,Mo-We 09:00-20:00; Th 09:00-21:00; Fr-Sa 09:00-20:00; Su 09:00-19:00,Decathlon,Q509349
-3339,ray_white_au_nz,Ray White Eastern Beaches,,Waverley,New South Wales,,AU,+61 2 9172 5550,raywhiteeasternbeaches.com.au,,Ray White,Q81077729
-3932,terry_white_chemmart_au,TerryWhite Chemmart Bronte,,Bronte,NSW,,AU,+61 2 9387 1791,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-bronte,Mo-Fr 09:00-18:00; Sa 09:00-14:00,Terry White Chemmart,Q24089773
-,visa,,,BRONTE,NSW,,AU,,,,,
-,visa,,,WAVERLEY,NSW,,AU,,,,,
-,visa,,,WAVERLEY,NSW,,AU,,,,,
-,visa,,,WAVERLEY,NSW,,AU,,,,,
-,visa,,,BRONTE,NSW,,AU,,,,,
-,visa,,,BRONTE,NSW,,AU,,,,,
-,visa,,,ELIZABETH BAY,NSW,,AU,,,,,
-4f1de0ef082ec7e87e0cf20bcaeeecd6,western_union,AUSTRALIA POST,,Waverley,NSW,,AU,+61 1800 501 500,https://location.westernunion.com/au/nsw/waverley/4f1de0ef082ec7e87e0cf20bcaeeecd6,Mo-Fr 09:00-17:00; Sa 09:30-13:30,Western Union,Q861042
+https://store.aldi.com.au/#25407585,aldi_sud_au,ALDI Edgecliff,,,New South Wales,2024,AU,+61 132534,https://store.aldi.com.au/nsw/edgecliff/203-233-new-south-head-road,"Mo-Fr 08:30-20:00,08:30-21:00; Sa-Su 08:30-20:00",ALDI,Q41171672
+RED0001525,australia_post_au,,,WAVERLEY,NSW,2024,AU,,,,Australia Post,Q1142936
+RED0001551,australia_post_au,,,WAVERLEY,NSW,2024,AU,,,,Australia Post,Q1142936
+RED0001543,australia_post_au,,,WAVERLEY,NSW,2024,AU,,,,Australia Post,Q1142936
+264700_PO,australia_post_au,WAVERLEY LPO,,WAVERLEY,NSW,2024,AU,+61 131318,,,Australia Post,Q1142936
+RED0001546,australia_post_au,,,BRONTE,NSW,2024,AU,,,,Australia Post,Q1142936
+RED0001550,australia_post_au,,,WAVERLEY,NSW,2024,AU,,,,Australia Post,Q1142936
+RED0001544,australia_post_au,,,WAVERLEY,NSW,2024,AU,,,,Australia Post,Q1142936
+RED0001549,australia_post_au,,,BRONTE,NSW,2024,AU,,,,Australia Post,Q1142936
+RED0001547,australia_post_au,,,BRONTE,NSW,2024,AU,,,,Australia Post,Q1142936
+RED0001545,australia_post_au,,,BRONTE,NSW,2024,AU,,,,Australia Post,Q1142936
+RED0001548,australia_post_au,,,WAVERLEY,NSW,2024,AU,,,,Australia Post,Q1142936
+6032578,decathlon_au,Decathlon Tempe,634-726 Princes Hwy,Tempe,New South Wales,2024,AU,,,Mo-We 09:00-20:00; Th 09:00-21:00; Fr-Sa 09:00-20:00; Su 09:00-19:00,Decathlon,Q509349
+3339,ray_white_au_nz,Ray White Eastern Beaches,,Waverley,New South Wales,2024,AU,+61 2 9172 5550,raywhiteeasternbeaches.com.au,,Ray White,Q81077729
+3932,terry_white_chemmart_au,TerryWhite Chemmart Bronte,,Bronte,NSW,2024,AU,+61 2 9387 1791,https://terrywhitechemmart.com.au/stores/terrywhite-chemmart-bronte,Mo-Fr 09:00-18:00; Sa 09:00-14:00,Terry White Chemmart,Q24089773
+,visa,,,BRONTE,NSW,2024,AU,,,,,
+,visa,,,WAVERLEY,NSW,2024,AU,,,,,
+,visa,,,WAVERLEY,NSW,2024,AU,,,,,
+,visa,,,WAVERLEY,NSW,2024,AU,,,,,
+,visa,,,BRONTE,NSW,2024,AU,,,,,
+,visa,,,BRONTE,NSW,2024,AU,,,,,
+,visa,,,ELIZABETH BAY,NSW,2024,AU,,,,,
+4f1de0ef082ec7e87e0cf20bcaeeecd6,western_union,AUSTRALIA POST,,Waverley,NSW,2024,AU,+61 1800 501 500,https://location.westernunion.com/au/nsw/waverley/4f1de0ef082ec7e87e0cf20bcaeeecd6,Mo-Fr 09:00-17:00; Sa 09:30-13:30,Western Union,Q861042

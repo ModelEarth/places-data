@@ -1,14 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-R367,apple,Apple Odysseum,,Montpellier,Hérault,,FR,+33 4 67 13 99 00,https://www.apple.com/fr/retail/odysseum,Mo-Sa 10:00-20:00,Apple,Q421253
-9922113,hugo_boss,BOSS Store,,Montpellier,34,,FR,+33 4 67 02 16 16,https://www.hugoboss.com/us/storedetail?storeid=9922113,"Mo-Sa 10:00-13:00,14:00-19:00; Su 14:00-13:00",Hugo Boss,Q491627
-9923594,hugo_boss,BOSS Menswear Shop,,Montpellier,34,,FR,+33 4 99 54 37 31,https://www.hugoboss.com/us/storedetail?storeid=9923594,Mo-Sa 10:00-20:00,Hugo Boss,Q491627
-9925294,hugo_boss,HUGO Shop,,MONTPELLIER,34,,FR,,https://www.hugoboss.com/us/storedetail?storeid=9925294,Mo-Sa 10:00-20:00,Hugo Boss,Q491627
-S226,vans,VANS Store Montpellier,,Montpellier,Hérault,,FR,+33 4 99 63 51 64,https://www.vans.com/en-us/stores/hérault/montpellier/s226,Mo-Sa 10:30-19:00,Vans,Q1135366
-,visa,,,MONTPELLIER,HERAULT,,FR,,,,,
-,visa,,,MONTPELLIER,HERAULT,,FR,,,,,
-,visa,,,MONTPELLIER,HERAULT,,FR,,,,,
-,visa,,,MONTPELLIER,HERAULT,,FR,,,,,
-,visa,,,MONTPELLIER,HERAULT,,FR,,,,,
-,visa,,,MONTPELLIER,HERAULT,,FR,,,,,
-,visa,,,MONTPELLIER,HERAULT,,FR,,,,,
-,visa,,,MONTPELLIER,HERAULT,,FR,,,,,
+R367,apple,Apple Odysseum,,Montpellier,Hérault,34000,FR,+33 4 67 13 99 00,https://www.apple.com/fr/retail/odysseum,Mo-Sa 10:00-20:00,Apple,Q421253
+9922113,hugo_boss,BOSS Store,,Montpellier,34,34000,FR,+33 4 67 02 16 16,https://www.hugoboss.com/us/storedetail?storeid=9922113,"Mo-Sa 10:00-13:00,14:00-19:00; Su 14:00-13:00",Hugo Boss,Q491627
+9923594,hugo_boss,BOSS Menswear Shop,,Montpellier,34,34000,FR,+33 4 99 54 37 31,https://www.hugoboss.com/us/storedetail?storeid=9923594,Mo-Sa 10:00-20:00,Hugo Boss,Q491627
+9925294,hugo_boss,HUGO Shop,,MONTPELLIER,34,34000,FR,,https://www.hugoboss.com/us/storedetail?storeid=9925294,Mo-Sa 10:00-20:00,Hugo Boss,Q491627
+S226,vans,VANS Store Montpellier,,Montpellier,Hérault,34000,FR,+33 4 99 63 51 64,https://www.vans.com/en-us/stores/hérault/montpellier/s226,Mo-Sa 10:30-19:00,Vans,Q1135366
+,visa,,,MONTPELLIER,HERAULT,34000,FR,,,,,
+,visa,,,MONTPELLIER,HERAULT,34000,FR,,,,,
+,visa,,,MONTPELLIER,HERAULT,34000,FR,,,,,
+,visa,,,MONTPELLIER,HERAULT,34000,FR,,,,,
+,visa,,,MONTPELLIER,HERAULT,34000,FR,,,,,
+,visa,,,MONTPELLIER,HERAULT,34000,FR,,,,,
+,visa,,,MONTPELLIER,HERAULT,34000,FR,,,,,
+,visa,,,MONTPELLIER,HERAULT,34000,FR,,,,,

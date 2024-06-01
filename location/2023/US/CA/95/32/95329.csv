@@ -1,5 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1369368,usps,LA GRANGE,,LA GRANGE,CA,,US,+1 209-853-2269,,"Mo-Fr 09:00-11:30,12:30-16:00",United States Postal Service,Q668687
-9532900003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3317 HIGHWAY 132,LAGRANGE,CA,,US,,,,United States Postal Service,Q668687
-9532900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,30204 FLOTO ST,LAGRANGE,CA,,US,,,,United States Postal Service,Q668687
-9532900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,30204 FLOTO ST,LAGRANGE,CA,,US,,,,United States Postal Service,Q668687
+16817,dollar_general,Dollar General,,La Grange,CA,95329,US,+1 209-441-6975,https://www.dollargeneral.com/store-directory/ca/la-grange/16817,Mo-Su 08:00-23:00,Dollar General,Q145168
+1369368,usps,LA GRANGE,,LA GRANGE,CA,95329,US,+1 209-853-2269,,"Mo-Fr 09:00-11:30,12:30-16:00",United States Postal Service,Q668687
+9532900003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3317 HIGHWAY 132,LAGRANGE,CA,95329,US,,,,United States Postal Service,Q668687
+9532900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,30204 FLOTO ST,LAGRANGE,CA,95329,US,,,,United States Postal Service,Q668687
+9532900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,30204 FLOTO ST,LAGRANGE,CA,95329,US,,,,United States Postal Service,Q668687
+0000004355,valero,DON PEDRO VALERO,,LA GRANGE,CA,95329,US,+1 209-852-2028,https://locations.valero.com/en-us/LocationDetails/Index/3317-HIGHWAY-132/0000004355,,Valero,Q1283291
+5d8ec0bf20dd97fc872cc9f3a67f5705,western_union,DOLLAR GENERAL #16817,,La Grange,CA,95329,US,+1 209-441-6975,https://location.westernunion.com/us/ca/la-grange/5d8ec0bf20dd97fc872cc9f3a67f5705,Mo-Su 08:00-22:00,Western Union,Q861042

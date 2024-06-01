@@ -1,33 +1,40 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-181000,bluerhino,Family Dollar #04353,,Troy,PA,,US,+1 570-512-6001,,,Blue Rhino,Q65681213
-168181,bluerhino,Dandy Mini Mart #060,,Troy,PA,,US,+1 570-297-2030,,,Blue Rhino,Q65681213
-15844,chevrolet,EIGHMEY CHEVROLET,,Troy,PA,,US,+1 570-297-2148,https://www.eighmeychevy.com,Mo-Fr 08:00-18:00; Sa 08:00-13:00,Chevrolet,Q29570
-7505,dollartree,DollarTree,,Troy,PA,,US,+1 570-512-6000,,Mo-Sa 09:00-21:00; Su 10:00-20:00,Dollar Tree,Q5289230
-351703,dunkin_us,Dunkin',,Troy,PA,,US,+1 570-297-0884,https://locations.dunkindonuts.com/en/pa/troy/472-elmira-rd/351703,Mo-Su 04:30-20:00,Dunkin',Q847743
-https://local.fedex.com/#25233305,fedex,,,Troy,PA,,US,+1 800-463-3339,https://local.fedex.com/en-us/pa/troy/elmbb,,FedEx,Q459477
-23422,h_r_block,H&R Block,,Troy,PA,,US,+1 570-297-2604,https://www.hrblock.com/local-tax-offices/pennsylvania/troy/789-canton-st/23422/,,H&R Block,Q5627799
-4967,mightyflame,TOPS MARKET #677,,TROY,PA,,US,+1 570-297-2475,,,Mighty Flame,
-https://restaurants.subway.com/#14902794,subway,Subway Dandy Gas/C-Store/SUBWAY,,Troy Bradford,PA,,US,+1 570-297-2675,https://restaurants.subway.com/united-states/pa/troy/101-canton-street,Mo-Su 08:00-21:00,Subway,Q244457
-677,tops,Tops,684 Elmira Street,Troy,PA,,US,+1 570-297-2475,,,Tops,Q7825137
-1385067,usps,TROY,,TROY,PA,,US,+1 570-297-3345,,Mo-Fr 09:00-16:30; Sa 10:00-12:00,United States Postal Service,Q668687
-1694700003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,684 ELMIRA ST,TROY,PA,,US,,,,United States Postal Service,Q668687
-1694700004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,833 CANTON ST,TROY,PA,,US,,,,United States Postal Service,Q668687
-1694700001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,41 CANTON ST,TROY,PA,,US,,,,United States Postal Service,Q668687
-1694700005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,416 CANTON ST,TROY,PA,,US,,,,United States Postal Service,Q668687
-1694700011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,416 CANTON ST,TROY,PA,,US,,,,United States Postal Service,Q668687
-1694700013,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,416 CANTON ST,TROY,PA,,US,,,,United States Postal Service,Q668687
-,visa,,,TROY,PA,,US,,,,,
-,visa,,,TROY,PA,,US,,,,,
-,visa,,,TROY,PA,,US,,,,,
-,visa,,,TROY,PA,,US,,,,,
-,visa,,,TROY,PA,,US,,,,,
-,visa,,,TROY,PA,,US,,,,,
-,visa,,,TROY,PA,,US,,,,,
-,visa,,,TROY,PA,,US,,,,,
-,visa,,,TROY,PA,,US,,,,,
-,visa,,,TROY,PA,,US,,,,,
-,visa,,,TROY,PA,,US,,,,,
-,visa,,,TROY,PA,,US,,,,,
-,visa,,,TROY,PA,,US,,,,,
-,visa,,,TROY,PA,,US,,,,,
-,visa,,,TROY,PA,,US,,,,,
+https://www.ameripriseadvisors.com/david.m.jackson/contact/,ameriprise_us,Dave Jackson,,Troy,PA,16947,US,+1 570-297-2612,https://www.ameripriseadvisors.com/david.m.jackson/,Mo-Fr 09:00-05:00,Ameriprise Financial,Q2843129
+181000,bluerhino,Family Dollar #04353,,Troy,PA,16947,US,+1 570-512-6001,,,Blue Rhino,Q65681213
+168181,bluerhino,Dandy Mini Mart #060,,Troy,PA,16947,US,+1 570-297-2030,,,Blue Rhino,Q65681213
+15844,chevrolet,EIGHMEY CHEVROLET,,Troy,PA,16947,US,+1 570-297-2148,https://www.eighmeychevy.com,Mo-Fr 08:00-18:00; Sa 08:00-13:00,Chevrolet,Q29570
+7505,dollartree,DollarTree,,Troy,PA,16947,US,+1 570-512-6000,,Mo-Sa 09:00-21:00; Su 10:00-20:00,Dollar Tree,Q5289230
+7869,dollar_general,Dollar General,,Troy,PA,16947,US,+1 570-284-2580,https://www.dollargeneral.com/store-directory/pa/troy/7869,Mo-Su 08:00-22:00,Dollar General,Q145168
+351703,dunkin_us,Dunkin',,Troy,PA,16947,US,+1 570-297-0884,https://locations.dunkindonuts.com/en/pa/troy/472-elmira-rd/351703,Mo-Su 04:30-20:00,Dunkin',Q847743
+24353,family_dollar_us,FAMILY DOLLAR #4353,,Troy,PA,16947,US,+1 570-512-6001,https://www.familydollar.com/locations/pa/troy/24353/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+https://local.fedex.com/#25233305,fedex,,,Troy,PA,16947,US,+1 800-463-3339,https://local.fedex.com/en-us/pa/troy/elmbb,,FedEx,Q459477
+23422,h_r_block,H&R Block,,Troy,PA,16947,US,+1 570-297-2604,https://www.hrblock.com/local-tax-offices/pennsylvania/troy/789-canton-st/23422/,,H&R Block,Q5627799
+4967,mightyflame,TOPS MARKET #677,,TROY,PA,16947,US,+1 570-297-2475,,,Mighty Flame,
+https://restaurants.subway.com/#14902794,subway,Subway Dandy Gas/C-Store/SUBWAY,,Troy Bradford,PA,16947,US,+1 570-297-2675,https://restaurants.subway.com/united-states/pa/troy/101-canton-street,Mo-Su 08:00-21:00,Subway,Q244457
+677,tops,Tops,684 Elmira Street,Troy,PA,16947,US,+1 570-297-2475,,,Tops,Q7825137
+6851,true_value_us,Warner True Value,,Troy,PA,16947,US,+1 570-297-2141,http://www.truevalue.com/warnertruevalue,,True Value,Q7847545
+1385067,usps,TROY,,TROY,PA,16947,US,+1 570-297-3345,,Mo-Fr 09:00-16:30; Sa 10:00-12:00,United States Postal Service,Q668687
+1694700003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,684 ELMIRA ST,TROY,PA,16947,US,,,,United States Postal Service,Q668687
+1694700004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,833 CANTON ST,TROY,PA,16947,US,,,,United States Postal Service,Q668687
+1694700001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,41 CANTON ST,TROY,PA,16947,US,,,,United States Postal Service,Q668687
+1694700005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,416 CANTON ST,TROY,PA,16947,US,,,,United States Postal Service,Q668687
+1694700011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,416 CANTON ST,TROY,PA,16947,US,,,,United States Postal Service,Q668687
+1694700013,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,416 CANTON ST,TROY,PA,16947,US,,,,United States Postal Service,Q668687
+,visa,,,TROY,PA,16947,US,,,,,
+,visa,,,TROY,PA,16947,US,,,,,
+,visa,,,TROY,PA,16947,US,,,,,
+,visa,,,TROY,PA,16947,US,,,,,
+,visa,,,TROY,PA,16947,US,,,,,
+,visa,,,TROY,PA,16947,US,,,,,
+,visa,,,TROY,PA,16947,US,,,,,
+,visa,,,TROY,PA,16947,US,,,,,
+,visa,,,TROY,PA,16947,US,,,,,
+,visa,,,TROY,PA,16947,US,,,,,
+,visa,,,TROY,PA,16947,US,,,,,
+,visa,,,TROY,PA,16947,US,,,,,
+,visa,,,TROY,PA,16947,US,,,,,
+,visa,,,TROY,PA,16947,US,,,,,
+,visa,,,TROY,PA,16947,US,,,,,
+,visa,,,TROY,PA,16947,US,,,,,
+,visa,,,TROY,PA,16947,US,,,,,
+30823f45ab5eed94cef6cf7795dd5b65,western_union,TOPS MARKETS #677,,Troy,PA,16947,US,+1 570-297-2475,https://location.westernunion.com/us/pa/troy/30823f45ab5eed94cef6cf7795dd5b65,Mo-Sa 08:00-19:00; Su 08:00-18:00,Western Union,Q861042

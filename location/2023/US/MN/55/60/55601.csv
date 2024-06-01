@@ -1,11 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-240626,bluerhino,Circle K #2746179 (Holiday),,Beaver Bay,MN,,US,+1 218-226-3227,,,Blue Rhino,Q65681213
-1354353,usps,BEAVER BAY,,BEAVER BAY,MN,,US,+1 218-226-4129,,Mo-Fr 12:30-16:30; Sa 09:00-10:00,United States Postal Service,Q668687
-5560100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1014 MAIN ST,BEAVER BAY,MN,,US,,,,United States Postal Service,Q668687
-5560100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1014 MAIN ST,BEAVER BAY,MN,,US,,,,United States Postal Service,Q668687
-5560100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1014 MAIN ST,BEAVER BAY,MN,,US,,,,United States Postal Service,Q668687
-,visa,,,BEAVER BAY,MN,,US,,,,,
-,visa,,,BEAVER BAY,MN,,US,,,,,
-,visa,,,BEAVER BAY,MN,,US,,,,,
-,visa,,,BEAVER BAY,MN,,US,,,,,
-,visa,,,BEAVER BAY,MN,,US,,,,,
+240626,bluerhino,Circle K #2746179 (Holiday),,Beaver Bay,MN,55601,US,+1 218-226-3227,,,Blue Rhino,Q65681213
+200309810,exxonmobil,BEAVER BAY MOBIL MART,,BEAVER BAY,MN,55601,US,+1 218-226-3550,https://www.exxon.com/en/find-station/mobil-beaverbay-mn-beaverbaymobilmart-200309810,Mo-Sa 05:00-22:00; Su 06:00-22:00,Mobil,Q109676002
+1354353,usps,BEAVER BAY,,BEAVER BAY,MN,55601,US,+1 218-226-4129,,Mo-Fr 12:30-16:30; Sa 09:00-10:00,United States Postal Service,Q668687
+5560100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1014 MAIN ST,BEAVER BAY,MN,55601,US,,,,United States Postal Service,Q668687
+5560100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1014 MAIN ST,BEAVER BAY,MN,55601,US,,,,United States Postal Service,Q668687
+5560100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1014 MAIN ST,BEAVER BAY,MN,55601,US,,,,United States Postal Service,Q668687
+,visa,,,BEAVER BAY,MN,55601,US,,,,,
+,visa,,,BEAVER BAY,MN,55601,US,,,,,
+,visa,,,BEAVER BAY,MN,55601,US,,,,,
+,visa,,,BEAVER BAY,MN,55601,US,,,,,
+,visa,,,BEAVER BAY,MN,55601,US,,,,,

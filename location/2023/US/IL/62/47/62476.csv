@@ -1,10 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-202871,bluerhino,CASEY'S GENERAL STORE #1792,,WEST SALEM,IL,,US,+1 618-456-3519,,,Blue Rhino,Q65681213
-56333,citi,ATM First National Bank IL,,West Salem,IL,,US,,,,Citibank,Q857063
-https://local.fedex.com/#25902515,fedex,,,West Salem,IL,,US,+1 800-463-3339,https://local.fedex.com/en-us/il/west-salem/evvdc,,FedEx,Q459477
-1387176,usps,WEST SALEM,,WEST SALEM,IL,,US,+1 618-456-3461,,"Mo-Fr 08:00-11:15,12:15-15:00; Sa 08:00-10:00",United States Postal Service,Q668687
-6247600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 E NORTH ST,WEST SALEM,IL,,US,,,,United States Postal Service,Q668687
-6247600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 E NORTH ST,WEST SALEM,IL,,US,,,,United States Postal Service,Q668687
-6247600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,115 E NORTH ST,WEST SALEM,IL,,US,,,,United States Postal Service,Q668687
-6247600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 E NORTH ST,WEST SALEM,IL,,US,,,,United States Postal Service,Q668687
-,visa,,,WEST SALEM,IL,,US,,,,,
+202871,bluerhino,CASEY'S GENERAL STORE #1792,,WEST SALEM,IL,62476,US,+1 618-456-3519,,,Blue Rhino,Q65681213
+56333,citi,ATM First National Bank IL,,West Salem,IL,62476,US,,,,Citibank,Q857063
+17453,dollar_general,Dollar General,,West Salem,IL,62476,US,+1 331-205-7380,https://www.dollargeneral.com/store-directory/il/west-salem/17453,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25902515,fedex,,,West Salem,IL,62476,US,+1 800-463-3339,https://local.fedex.com/en-us/il/west-salem/evvdc,,FedEx,Q459477
+1387176,usps,WEST SALEM,,WEST SALEM,IL,62476,US,+1 618-456-3461,,"Mo-Fr 08:00-11:15,12:15-15:00; Sa 08:00-10:00",United States Postal Service,Q668687
+6247600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 E NORTH ST,WEST SALEM,IL,62476,US,,,,United States Postal Service,Q668687
+6247600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 E NORTH ST,WEST SALEM,IL,62476,US,,,,United States Postal Service,Q668687
+6247600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,115 E NORTH ST,WEST SALEM,IL,62476,US,,,,United States Postal Service,Q668687
+6247600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 E NORTH ST,WEST SALEM,IL,62476,US,,,,United States Postal Service,Q668687
+,visa,,,WEST SALEM,IL,62476,US,,,,,
+65dfe50b5edb57c6af7d60cdb7f9768a,western_union,DOLLAR GENERAL #17453,,West Salem,IL,62476,US,+1 331-205-7380,https://location.westernunion.com/us/il/west-salem/65dfe50b5edb57c6af7d60cdb7f9768a,Mo-Su 08:00-22:00,Western Union,Q861042

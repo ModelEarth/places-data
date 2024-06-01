@@ -1,16 +1,20 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-236920,bluerhino,Circle K #2709990,,Judsonia,AR,,US,+1 501-451-7530,,,Blue Rhino,Q65681213
-44427,citi,ATM Circle K,,Judsonia,AR,,US,,,,Citibank,Q857063
-1368584,usps,JUDSONIA,,JUDSONIA,AR,,US,+1 501-729-3130,,Mo-Fr 09:00-16:30; Sa 09:00-12:00,United States Postal Service,Q668687
-7208100008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 W WASHINGTON ST,JUDSONIA,AR,,US,,,,United States Postal Service,Q668687
-7208100003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,100 W WASHINGTON ST,JUDSONIA,AR,,US,,,,United States Postal Service,Q668687
-7208100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 W WASHINGTON ST,JUDSONIA,AR,,US,,,,United States Postal Service,Q668687
-7208100005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 W WASHINGTON ST,JUDSONIA,AR,,US,,,,United States Postal Service,Q668687
-7208100006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 W WASHINGTON ST,JUDSONIA,AR,,US,,,,United States Postal Service,Q668687
-7208100007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 W WASHINGTON ST,JUDSONIA,AR,,US,,,,United States Postal Service,Q668687
-,visa,,,JUDSONIA,AR,,US,,,,,
-,visa,,,JUDSONIA,AR,,US,,,,,
-,visa,,,JUDSONIA,AR,,US,,,,,
-,visa,,,JUDSONIA,AR,,US,,,,,
-,visa,,,JUDSONIA,AR,,US,,,,,
-,visa,,,JUDSONIA,AR,,US,,,,,
+236920,bluerhino,Circle K #2709990,,Judsonia,AR,72081,US,+1 501-451-7530,,,Blue Rhino,Q65681213
+44427,citi,ATM Circle K,,Judsonia,AR,72081,US,,,,Citibank,Q857063
+7726,dollar_general,Dollar General,,Judsonia,AR,72081,US,+1 501-507-0386,https://www.dollargeneral.com/store-directory/ar/judsonia/7726,Mo-Su 08:00-22:00,Dollar General,Q145168
+15092,dollar_general,Dollar General,,Judsonia,AR,72081,US,+1 501-246-7847,https://www.dollargeneral.com/store-directory/ar/judsonia/15092,Mo-Su 08:00-22:00,Dollar General,Q145168
+1368584,usps,JUDSONIA,,JUDSONIA,AR,72081,US,+1 501-729-3130,,Mo-Fr 09:00-16:30; Sa 09:00-12:00,United States Postal Service,Q668687
+7208100008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 W WASHINGTON ST,JUDSONIA,AR,72081,US,,,,United States Postal Service,Q668687
+7208100003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,100 W WASHINGTON ST,JUDSONIA,AR,72081,US,,,,United States Postal Service,Q668687
+7208100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 W WASHINGTON ST,JUDSONIA,AR,72081,US,,,,United States Postal Service,Q668687
+7208100005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 W WASHINGTON ST,JUDSONIA,AR,72081,US,,,,United States Postal Service,Q668687
+7208100006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 W WASHINGTON ST,JUDSONIA,AR,72081,US,,,,United States Postal Service,Q668687
+7208100007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 W WASHINGTON ST,JUDSONIA,AR,72081,US,,,,United States Postal Service,Q668687
+,visa,,,JUDSONIA,AR,72081,US,,,,,
+,visa,,,JUDSONIA,AR,72081,US,,,,,
+,visa,,,JUDSONIA,AR,72081,US,,,,,
+,visa,,,JUDSONIA,AR,72081,US,,,,,
+,visa,,,JUDSONIA,AR,72081,US,,,,,
+,visa,,,JUDSONIA,AR,72081,US,,,,,
+347a212b6740f226ad3b1b8ffcab6cce,western_union,DOLLAR GENERAL #15092,,Judsonia,AR,72081,US,+1 501-246-7847,https://location.westernunion.com/us/ar/judsonia/347a212b6740f226ad3b1b8ffcab6cce,Mo-Su 08:00-22:00,Western Union,Q861042
+b871b55e6128cd324ff7c0c98134e656,western_union,DOLLAR GENERAL #7726,,Judsonia,AR,72081,US,+1 501-507-0386,https://location.westernunion.com/us/ar/judsonia/b871b55e6128cd324ff7c0c98134e656,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA42307,audi,Auto König GmbH & Co. KG,"Augsburger Straße 48, 86720 Nördlingen",Nördlingen,Bavaria,,DE,+49 9081 29520,,,Audi,Q23317
-577,fussl_at_de,Nördlingen - EGM Center,,Nördlingen,Bavaria,,DE,+49 9081 3019421,,Mo-Fr 09:00-19:00; Sa 09:00-18:00,Fussl,Q24266366
-https://www.mediamarkt.de/de/store/noerdlingen-1248,media_markt_de,MediaMarkt Nördlingen,,Nördlingen,BY,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/noerdlingen-1248,Mo-Fr 10:00-19:00; Sa 10:00-18:00,MediaMarkt,Q2381223
-https://restaurants.subway.com/#14924337,subway,Subway,,Nordlingen,BY,,DE,+49 9081 7807906,https://restaurants.subway.com/germany/by/nordlingen/augsburger-straße-42,Mo-Th 10:00-21:00; Fr-Sa 10:00-22:00; Su 11:00-21:00,Subway,Q244457
+DEUA42307,audi,Auto König GmbH & Co. KG,"Augsburger Straße 48, 86720 Nördlingen",Nördlingen,Bavaria,86720,DE,+49 9081 29520,,,Audi,Q23317
+577,fussl_at_de,Nördlingen - EGM Center,,Nördlingen,Bavaria,86720,DE,+49 9081 3019421,,Mo-Fr 09:00-19:00; Sa 09:00-18:00,Fussl,Q24266366
+https://www.mediamarkt.de/de/store/noerdlingen-1248,media_markt_de,MediaMarkt Nördlingen,,Nördlingen,BY,86720,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/noerdlingen-1248,Mo-Fr 10:00-19:00; Sa 10:00-18:00,MediaMarkt,Q2381223
+https://restaurants.subway.com/#14924337,subway,Subway,,Nordlingen,BY,86720,DE,+49 9081 7807906,https://restaurants.subway.com/germany/by/nordlingen/augsburger-straße-42,Mo-Th 10:00-21:00; Fr-Sa 10:00-22:00; Su 11:00-21:00,Subway,Q244457

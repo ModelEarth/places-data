@@ -1,50 +1,57 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-210761,bluerhino,Dollar General #22430,,Prichard,AL,,US,+1 251-460-1201,,,Blue Rhino,Q65681213
-308934,chevron,Chevron Station #308934,1651 ST. STEPHENS RD.,PRICHARD,AL,,US,+1 251-456-7857,,,Chevron,Q319642
-49255,citi,ATM CVS,,Mobile,AL,,US,,,,Citibank,Q857063
-4877,cvs_us,CVS Pharmacy,,Mobile,AL,,US,+1 251-471-6229,https://www.cvs.com/store-locator/mobile-al-pharmacies/2280-mlk-blvd-mobile-al-36610/storeid=4877,Mo-Th 09:00-20:00; Fr-Sa 09:00-21:00; Su 10:00-19:00,CVS Pharmacy,Q2078880
-200327430,exxonmobil,AL0127,,PRICHARD,AL,,US,+1 251-586-8228,https://www.exxon.com/en/find-station/exxon-prichard-al-al0127-200327430,24/7,Exxon,Q109675651
-https://restaurants.subway.com/#14898952,subway,Subway,,Mobile Mobile,AL,,US,+1 251-456-8655,https://restaurants.subway.com/united-states/al/mobile/512-wilson-ave,Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-22:00,Subway,Q244457
-010091,uhaul,Eastside Auto Enterprise,901 Telegraph Rd,Prichard,AL,,US,+1 251-545-4004,,Mo-Sa 30:00-16:00,U-Haul,Q7862902
-013546,uhaul,Storage Plus,308 N Wilson Ave,Prichard,AL,,US,+1 251-476-8661,,Tu-Fr 00:00-17:00; Sa 00:00-14:00,U-Haul,Q7862902
-1437776,usps,PRICHARD,,MOBILE,AL,,US,+1 251-457-4512,,Mo-Fr 08:30-16:30; Sa 09:00-12:00,United States Postal Service,Q668687
-3661000025,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,130 E PRICHARD AVE,MOBILE,AL,,US,,,,United States Postal Service,Q668687
-3661000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,130 E PRICHARD AVE,MOBILE,AL,,US,,,,United States Postal Service,Q668687
-3661000022,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,130 E PRICHARD AVE,MOBILE,AL,,US,,,,United States Postal Service,Q668687
-,visa,,,DAPHNE,AL,,US,,,,,
-,visa,,,MOBILE,AL,,US,,,,,
-,visa,,,MOBILE,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,MOBILE,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,MOBILE,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,MOBILE,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRITCHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,MOBILE,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,MOBILE,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,PRICHARD,AL,,US,,,,,
-,visa,,,MOBILE,AL,,US,,,,,
+210761,bluerhino,Dollar General #22430,,Prichard,AL,36610,US,+1 251-460-1201,,,Blue Rhino,Q65681213
+308934,chevron,Chevron Station #308934,1651 ST. STEPHENS RD.,PRICHARD,AL,36610,US,+1 251-456-7857,,,Chevron,Q319642
+49255,citi,ATM CVS,,Mobile,AL,36610,US,,,,Citibank,Q857063
+4877,cvs_us,CVS Pharmacy,,Mobile,AL,36610,US,+1 251-471-6229,https://www.cvs.com/store-locator/mobile-al-pharmacies/2280-mlk-blvd-mobile-al-36610/storeid=4877,Mo-Th 09:00-20:00; Fr-Sa 09:00-21:00; Su 10:00-19:00,CVS Pharmacy,Q2078880
+22430,dollar_general,Dollar General,,Prichard,AL,36610,US,+1 251-460-1201,https://www.dollargeneral.com/store-directory/al/prichard/22430,Mo-Su 08:00-21:00,Dollar General,Q145168
+200327430,exxonmobil,AL0127,,PRICHARD,AL,36610,US,+1 251-586-8228,https://www.exxon.com/en/find-station/exxon-prichard-al-al0127-200327430,24/7,Exxon,Q109675651
+30545,family_dollar_us,FAMILY DOLLAR #10545,,Prichard,AL,36610,US,+1 251-509-0413,https://www.familydollar.com/locations/al/prichard/30545/,Mo-Su 08:00-21:00,Family Dollar,Q5433101
+https://restaurants.subway.com/#14898952,subway,Subway,,Mobile Mobile,AL,36610,US,+1 251-456-8655,https://restaurants.subway.com/united-states/al/mobile/512-wilson-ave,Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-22:00,Subway,Q244457
+010091,uhaul,Eastside Auto Enterprise,901 Telegraph Rd,Prichard,AL,36610,US,+1 251-545-4004,,Mo-Sa 30:00-16:00,U-Haul,Q7862902
+013546,uhaul,Storage Plus,308 N Wilson Ave,Prichard,AL,36610,US,+1 251-476-8661,,Tu-Fr 00:00-17:00; Sa 00:00-14:00,U-Haul,Q7862902
+1437776,usps,PRICHARD,,MOBILE,AL,36610,US,+1 251-457-4512,,Mo-Fr 08:30-16:30; Sa 09:00-12:00,United States Postal Service,Q668687
+3661000025,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,130 E PRICHARD AVE,MOBILE,AL,36610,US,,,,United States Postal Service,Q668687
+3661000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,130 E PRICHARD AVE,MOBILE,AL,36610,US,,,,United States Postal Service,Q668687
+3661000022,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,130 E PRICHARD AVE,MOBILE,AL,36610,US,,,,United States Postal Service,Q668687
+,visa,,,DAPHNE,AL,36610,US,,,,,
+,visa,,,MOBILE,AL,36610,US,,,,,
+,visa,,,MOBILE,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,MOBILE,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,MOBILE,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,MOBILE,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRITCHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,MOBILE,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,MOBILE,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,PRICHARD,AL,36610,US,,,,,
+,visa,,,MOBILE,AL,36610,US,,,,,
+8964ad7682a91ff2fab1966fef0283df,western_union,NORTHSIDE CHECK EXCHANGE,,Prichard,AL,36610,US,+1 251-457-7595,https://location.westernunion.com/us/al/prichard/8964ad7682a91ff2fab1966fef0283df,Mo-Sa 08:00-18:00,Western Union,Q861042
+7f1a97fdee00b0586ec3022fa7993b3a,western_union,CASH SAVER #27,,Prichard,AL,36610,US,+1 251-457-6917,https://location.westernunion.com/us/al/prichard/7f1a97fdee00b0586ec3022fa7993b3a,Mo-Su 07:00-19:00,Western Union,Q861042
+091ade040d019012afce17802a88bd8d,western_union,NORTHSIDE CHECK EXCHANGE,,Prichard,AL,36610,US,+1 251-457-0645,https://location.westernunion.com/us/al/prichard/091ade040d019012afce17802a88bd8d,Mo-Sa 08:00-18:30,Western Union,Q861042
+78ca33e88e2acfca1ec6b78cea9e2037,western_union,REGIONS #0030,,Prichard,AL,36610,US,+1 251-438-8450,https://location.westernunion.com/us/al/prichard/78ca33e88e2acfca1ec6b78cea9e2037,Mo-Th 09:00-16:30; Fr 09:00-17:00; Sa 09:00-12:00,Western Union,Q861042

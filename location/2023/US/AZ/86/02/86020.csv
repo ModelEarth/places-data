@@ -1,9 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-376935,chevron,Chevron Station #376935, NORTH HWY 89 AND SR 64,CAMERON,AZ,,US,+1 928-555-5555,,,Chevron,Q319642
-https://stations.sinclairoil.com/az/cameron/498-n-us-hwy-89,sinclair_us,Sinclair Gas Station,,Cameron,AZ,,US,+1 928-283-6981,https://stations.sinclairoil.com/az/cameron/498-n-us-hwy-89,Mo-Su 06:00-22:00,Sinclair,Q1290900
-1356750,usps,CAMERON,,CAMERON,AZ,,US,+1 928-679-2393,,"Mo-Fr 09:00-13:00,14:00-16:00; Sa 09:00-11:00",United States Postal Service,Q668687
-8602000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,465 HIGHWAY 89,CAMERON,AZ,,US,,,,United States Postal Service,Q668687
-8602000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,465 HIGHWAY 89,CAMERON,AZ,,US,,,,United States Postal Service,Q668687
-8602000005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,465 HIGHWAY 89,CAMERON,AZ,,US,,,,United States Postal Service,Q668687
-,visa,,,CAMERON,AZ,,US,,,,,
-,visa,,,CAMERON,AZ,,US,,,,,
+21195,burgerking,Burger King,,CAMERON,AZ,86020,US,+1 928-679-9819,https://www.bk.com/store-locator/store/restaurant_25020,Mo-Su 06:00-21:00,Burger King,Q177054
+376935,chevron,Chevron Station #376935, NORTH HWY 89 AND SR 64,CAMERON,AZ,86020,US,+1 928-555-5555,,,Chevron,Q319642
+0000914067,phillips_66_conoco_76,CAMERON,,CAMERON,AZ,86020,US,+1 928-679-2281,,,Conoco,Q109341187
+10007068,shell,HWY 89/54 MILES N OF FLAGSTAFF,,CAMERON,AZ,86020,US,+1 928-679-2257,https://find.shell.com/us/fuel/10007068-hwy-89-54-miles-n-of-flagstaff,24/7,Shell,Q110716465
+https://stations.sinclairoil.com/az/cameron/498-n-us-hwy-89,sinclair_us,Sinclair Gas Station,,Cameron,AZ,86020,US,+1 928-283-6981,https://stations.sinclairoil.com/az/cameron/498-n-us-hwy-89,Mo-Su 06:00-22:00,Sinclair,Q1290900
+1356750,usps,CAMERON,,CAMERON,AZ,86020,US,+1 928-679-2393,,"Mo-Fr 09:00-13:00,14:00-16:00; Sa 09:00-11:00",United States Postal Service,Q668687
+8602000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,465 HIGHWAY 89,CAMERON,AZ,86020,US,,,,United States Postal Service,Q668687
+8602000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,465 HIGHWAY 89,CAMERON,AZ,86020,US,,,,United States Postal Service,Q668687
+8602000005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,465 HIGHWAY 89,CAMERON,AZ,86020,US,,,,United States Postal Service,Q668687
+,visa,,,CAMERON,AZ,86020,US,,,,,
+,visa,,,CAMERON,AZ,86020,US,,,,,

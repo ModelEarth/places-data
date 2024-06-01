@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-BRAA04589,audi,AC Sorocaba,"Av. Doutor Armando Pannunzio 1091, 18050-000 Sorocaba",Sorocaba,Sao Paulo,,BR,+55 15 3141-9000,,,Audi,Q23317
-GS0032682,mercedes_benz,ITATIAIA  DISTRIBUIDORA DE VEÍCULOS LTDA.,,SOROCABA,SÃO PAULO,,BR,+55 15 3219-3000,https://www.itatiaiamercedes.com.br,,Mercedes-Benz,Q36008
-07600211,nissan_europe,VALEC SOROCABA,,Sorocaba,SÃO PAULO,,BR,+55 15 3333-2200,,,Nissan,Q20165
-,visa,,,SOROCABA,SP,,BR,,,,,
-,visa,,,SOROCABA,SP,,BR,,,,,
+BRAA04589,audi,AC Sorocaba,"Av. Doutor Armando Pannunzio 1091, 18050-000 Sorocaba",Sorocaba,Sao Paulo,18050000,BR,+55 15 3141-9000,,,Audi,Q23317
+GS0032682,mercedes_benz,ITATIAIA  DISTRIBUIDORA DE VEÍCULOS LTDA.,,SOROCABA,SÃO PAULO,18050000,BR,+55 15 3219-3000,https://www.itatiaiamercedes.com.br,,Mercedes-Benz,Q36008
+07600211,nissan_europe,VALEC SOROCABA,,Sorocaba,SÃO PAULO,18050000,BR,+55 15 3333-2200,,,Nissan,Q20165
+,visa,,,SOROCABA,SP,18050000,BR,,,,,
+,visa,,,SOROCABA,SP,18050000,BR,,,,,

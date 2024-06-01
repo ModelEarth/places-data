@@ -1,2 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-,visa,,,TIEL,GE,,NL,,,,,
+NL001009,aldi_nord_nl,ALDI,,Tiel,Gelderland,4001,NL,+31 88 202 9300,,Mo-Sa 08:00-21:00; Su 12:00-17:00,ALDI,Q41171373
+0112,hema,HEMA,,Tiel,Gelderland,4001,NL,+31 575 518 751,,Mo 10:00-18:00; Tu-We 09:00-18:00; Th 09:00-21:00; Fr 09:00-18:00; Sa 09:00-17:30,HEMA,Q903805
+10030732,shell,SHELL STATION BEATRIXLAAN,,TIEL,Gelderland,4001,NL,+31 344 622 014,https://find.shell.com/nl/fuel/10030732-shell-station-beatrixlaan,,Shell,Q110716465
+,visa,,,TIEL,GE,4001,NL,,,,,
+e452cdcd9e10819a60d272f9c4d557f4,western_union,GSM REPAIR SHOP TIEL,,Tiel,GELDERLAND,4001,NL,+31 6 40264423,https://location.westernunion.com/nl/gelderland/tiel/e452cdcd9e10819a60d272f9c4d557f4,Mo-We 10:00-18:00; Th 10:00-21:00; Fr-Sa 10:00-18:00,Western Union,Q861042

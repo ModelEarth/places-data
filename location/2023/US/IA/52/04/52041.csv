@@ -1,6 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-218086,bluerhino,Dollar General #21112,,EARLVILLE,IA,,US,+1 515-337-2268,,,Blue Rhino,Q65681213
-128098,bp,Amoco,,Earlville,IA,,US,+1 563-923-2005,,24/7,BP,Q152057
-21112,dollar_general,Dollar General,,Earlville,IA,,US,+1 515-337-2268,https://www.dollargeneral.com/store-directory/ia/earlville/21112,Mo-Su 08:00-22:00,Dollar General,Q145168
-5204100002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,19 NORTHERN AVE,EARLVILLE,IA,,US,,,,United States Postal Service,Q668687
-,visa,,,EARLVILLE,IA,,US,,,,,
+218086,bluerhino,Dollar General #21112,,EARLVILLE,IA,52041,US,+1 515-337-2268,,,Blue Rhino,Q65681213
+128098,bp,Amoco,,Earlville,IA,52041,US,+1 563-923-2005,,24/7,BP,Q152057
+21112,dollar_general,Dollar General,,Earlville,IA,52041,US,+1 515-337-2268,https://www.dollargeneral.com/store-directory/ia/earlville/21112,Mo-Su 08:00-22:00,Dollar General,Q145168
+5204100002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,19 NORTHERN AVE,EARLVILLE,IA,52041,US,,,,United States Postal Service,Q668687
+,visa,,,EARLVILLE,IA,52041,US,,,,,
+f546144271205f7af63c2e4f4332ef5a,western_union,DOLLAR GENERAL #21112,,Earlville,IA,52041,US,+1 515-337-2268,https://location.westernunion.com/us/ia/earlville/f546144271205f7af63c2e4f4332ef5a,Mo-Su 08:00-22:00,Western Union,Q861042

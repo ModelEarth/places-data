@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00460,audi,AMAG Dulliken,"Bodenackerstrasse 61, 4657 Dulliken",Dulliken,Solothurn,,CH,+41 62 295 14 14,,,Audi,Q23317
-223-00460,skoda,AMAG Automobil und Motoren AG AMAG Dulliken,,,SO,,CH,,,,Skoda,Q29637
-,visa,,,DULLIKEN,SO,,CH,,,,,
-,visa,,,DULLIKEN,SO,,CH,,,,,
-,visa,,,DULLIKEN,SO,,CH,,,,,
-,visa,,,DULLIKEN,SO,,CH,,,,,
-,visa,,,DULLIKEN,SO,,CH,,,,,
+CHEA00460,audi,AMAG Dulliken,"Bodenackerstrasse 61, 4657 Dulliken",Dulliken,Solothurn,4657,CH,+41 62 295 14 14,,,Audi,Q23317
+223-00460,skoda,AMAG Automobil und Motoren AG AMAG Dulliken,,,SO,4657,CH,,,,Skoda,Q29637
+,visa,,,DULLIKEN,SO,4657,CH,,,,,
+,visa,,,DULLIKEN,SO,4657,CH,,,,,
+,visa,,,DULLIKEN,SO,4657,CH,,,,,
+,visa,,,DULLIKEN,SO,4657,CH,,,,,
+,visa,,,DULLIKEN,SO,4657,CH,,,,,

@@ -1,3 +1,3 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA48503,audi,Audi München GmbH,"Wasserburger Landstraße 69, 81825 München",München,Bavaria,,DE,+49 89 8965500,,,Audi,Q23317
-https://restaurants.subway.com/#14925329,subway,Subway,,München,BY,,DE,+49 89 42001244,https://restaurants.subway.com/germany/by/munchen/kreillerstraße-216,Mo-Th 10:00-23:00; Fr-Sa 10:00-24:00; Su 12:00-23:00,Subway,Q244457
+DEUA48503,audi,Audi München GmbH,"Wasserburger Landstraße 69, 81825 München",München,Bavaria,81825,DE,+49 89 8965500,,,Audi,Q23317
+https://restaurants.subway.com/#14925329,subway,Subway,,München,BY,81825,DE,+49 89 42001244,https://restaurants.subway.com/germany/by/munchen/kreillerstraße-216,Mo-Th 10:00-23:00; Fr-Sa 10:00-24:00; Su 12:00-23:00,Subway,Q244457

@@ -1,14 +1,14 @@
 City,Place Name,Zipcode,Name
-NIKSIC,visa,,unknown,unknown
-PLAV,visa,,unknown,unknown
-GUSINJE,visa,,unknown,unknown
-KOLASIN,visa,,unknown,unknown
-ANDRIJEVICA,visa,,unknown,unknown
-PLUZINE,visa,,unknown,unknown
-BERANE,visa,,unknown,unknown
-MOJKOVAC,visa,,unknown,unknown
-ZABLJAK,visa,,unknown,unknown
-PETNJICA,visa,,unknown,unknown
-ROZAJE,visa,,unknown,unknown
-BIJELO POLJE,visa,,unknown,unknown
-PLJEVLJA,visa,,unknown,unknown
+NIKSIC,visa,"=""81400""",unknown
+PLAV,visa,"=""84325""",unknown
+GUSINJE,visa,"=""84326""",unknown
+KOLASIN,visa,"=""81210""",unknown
+ANDRIJEVICA,visa,"=""84320""",unknown
+PLUZINE,visa,"=""81435""",unknown
+BERANE,visa,"=""84300""",unknown
+MOJKOVAC,visa,"=""84205""",unknown
+ZABLJAK,visa,"=""84220""",unknown
+PETNJICA,visa,"=""84312""",unknown
+ROZAJE,visa,"=""84310""",unknown
+BIJELO POLJE,visa,"=""84000""",unknown
+PLJEVLJA,visa,"=""84210""",unknown

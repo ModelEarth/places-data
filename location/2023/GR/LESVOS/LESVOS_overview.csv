@@ -1,17 +1,17 @@
 City,Place Name,Zipcode,Name
-MYTILINE,visa,,unknown,unknown
-LESVOS,visa,,unknown,unknown
-POLICHNITOS,visa,,unknown,unknown
-PLOMARI,visa,,unknown,unknown
-SIGRI,visa,,unknown,unknown
-PAPPADOS,visa,,unknown,unknown
-LEMNOS,visa,,unknown,unknown
-MYRINA LIMNOU,visa,,unknown,unknown
-MYRINA,visa,,unknown,unknown
-KALLONI,visa,,unknown,unknown
-MYTILENE,visa,,unknown,unknown
-PETRA,visa,,unknown,unknown
-MITILINI,visa,,unknown,unknown
-MITHIMNA,visa,,unknown,unknown
-MANTAMADOS,visa,,unknown,unknown
-Mytilini,western_union,,unknown,KOULOUKAKIS P VERRIS P O E
+MYTILINE,visa,"=""811 00""",unknown
+LESVOS,visa,"=""811 01""",unknown
+POLICHNITOS,visa,"=""81100""",unknown
+PLOMARI,visa,"=""81200""",unknown
+SIGRI,visa,"=""811 03""",unknown
+PAPPADOS,visa,"=""81106""",unknown
+LEMNOS,visa,"=""81400""",unknown
+MYRINA LIMNOU,visa,"=""814 00""",unknown
+MYRINA,visa,"=""814 00""",unknown
+KALLONI,visa,"=""81107""",unknown
+MYTILENE,visa,"=""811 00""",unknown
+PETRA,visa,"=""811 09""",unknown
+MITILINI,visa,"=""81100""",unknown
+MITHIMNA,visa,"=""81108""",unknown
+MANTAMADOS,visa,"=""811 04""",unknown
+Mytilini,western_union,"=""81100""",KOULOUKAKIS P VERRIS P O E

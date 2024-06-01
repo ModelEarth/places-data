@@ -1,12 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-FR008237,aldi_nord_fr,ALDI Avignon,,Avignon,Provence-Alpes-Côte d'Azur,,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-19:30; Su 08:30-12:30,ALDI,Q41171373
-https://www.cic.fr:443/fr/agences/10096/18559/00/000,cic,CIC,,AVIGNON,Provence-Alpes-Cote d'Azur,,FR,+33 4 75 75 80 82,https://www.cic.fr:443/fr/agences/10096/18559/00/000,"Mo-Th 08:30-12:15,13:45-17:45; Fr 08:30-12:15,13:45-17:00",cic,Q746525
-https://local.fedex.com/#1028507059,fedex,,,Montfavet,Provence-Alpes-Cote d'Azur,,FR,,https://local.fedex.com/en-fr/montfavet/mrsnh,,FedEx,Q459477
-https://local.fedex.com/#1017435772,fedex,,,Montfavet,Provence-Alpes-Cote d'Azur,,FR,,https://local.fedex.com/en-fr/montfavet/mrsjf,,FedEx,Q459477
-272,grand_optical,Opticien AVIGNON MISTRAL 7 Générale d'Optique,,Avignon,Provence-Alpes-Côte d'Azur,,FR,+33 4 90 39 80 71,,Mo-Sa 09:30-19:00,Grand Optical,Q3113677
-995-90129,skoda,MC MOTORS,,,PAC,,FR,,,,Skoda,Q29637
-,visa,,,VITROLLES,PROVENCE-ALPES-COTE D'AZUR,,FR,,,,,
-,visa,,,AVIGNON,PROVENCE-ALPES-COTE D'AZUR,,FR,,,,,
-,visa,,,MONTFAVET,PROVENCE-ALPES-COTE D'AZUR,,FR,,,,,
-,visa,,,LAPALUD,PROVENCE-ALPES-COTE D'AZUR,,FR,,,,,
-e2036c2fd84b72fa33737cbaa819f266,western_union,COOL MARKET,,Montfavet,PROVENCE ALPES COTE D AZUR,,FR,+33 6 18 41 71 06,https://location.westernunion.com/fr/provence-alpes-cote-d-azur/montfavet/e2036c2fd84b72fa33737cbaa819f266,Mo-Su 08:30-22:00,Western Union,Q861042
+FR008237,aldi_nord_fr,ALDI Avignon,,Avignon,Provence-Alpes-Côte d'Azur,84140,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-19:30; Su 08:30-12:30,ALDI,Q41171373
+https://www.cic.fr:443/fr/agences/10096/18559/00/000,cic,CIC,,AVIGNON,Provence-Alpes-Cote d'Azur,84140,FR,+33 4 75 75 80 82,https://www.cic.fr:443/fr/agences/10096/18559/00/000,"Mo-Th 08:30-12:15,13:45-17:45; Fr 08:30-12:15,13:45-17:00",cic,Q746525
+https://local.fedex.com/#1028507059,fedex,,,Montfavet,Provence-Alpes-Cote d'Azur,84140,FR,,https://local.fedex.com/en-fr/montfavet/mrsnh,,FedEx,Q459477
+https://local.fedex.com/#1017435772,fedex,,,Montfavet,Provence-Alpes-Cote d'Azur,84140,FR,,https://local.fedex.com/en-fr/montfavet/mrsjf,,FedEx,Q459477
+272,grand_optical,Opticien AVIGNON MISTRAL 7 Générale d'Optique,,Avignon,Provence-Alpes-Côte d'Azur,84140,FR,+33 4 90 39 80 71,,Mo-Sa 09:30-19:00,Grand Optical,Q3113677
+995-90129,skoda,MC MOTORS,,,PAC,84140,FR,,,,Skoda,Q29637
+,visa,,,VITROLLES,PROVENCE-ALPES-COTE D'AZUR,84140,FR,,,,,
+,visa,,,AVIGNON,PROVENCE-ALPES-COTE D'AZUR,84140,FR,,,,,
+,visa,,,MONTFAVET,PROVENCE-ALPES-COTE D'AZUR,84140,FR,,,,,
+,visa,,,LAPALUD,PROVENCE-ALPES-COTE D'AZUR,84140,FR,,,,,
+e2036c2fd84b72fa33737cbaa819f266,western_union,COOL MARKET,,Montfavet,PROVENCE ALPES COTE D AZUR,84140,FR,+33 6 18 41 71 06,https://location.westernunion.com/fr/provence-alpes-cote-d-azur/montfavet/e2036c2fd84b72fa33737cbaa819f266,Mo-Su 08:30-22:00,Western Union,Q861042

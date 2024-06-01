@@ -1,19 +1,26 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-165291,bluerhino,Family Dollar #03303,,CHARLESTON,MS,,US,+1 662-647-2295,,,Blue Rhino,Q65681213
-157637,marathon_petroleum_us,MR JIFFY 5,,CHARLESTON,MS,,US,+1 662-647-8781,,,Marathon,Q458363
-1594,mightyflame,FARMERS STOP,,CHARLSTON,MS,,US,+1 662-647-5990,,,Mighty Flame,
-961,mightyflame,CHARLESTON MARKET & DELI,,CHARLESTON,MS,,US,+1 662-647-5727,,,Mighty Flame,
-2496,mightyflame,LITTLES EXPRESS,,CHARLESTON,MS,,US,+1 662-647-0080,,,Mighty Flame,
-966,mightyflame,CHARLESTON MARKET PLACE,,CHARLESTON,MS,,US,+1 662-701-7170,,,Mighty Flame,
-1357671,usps,CHARLESTON,,CHARLESTON,MS,,US,+1 662-647-2164,,"Mo-Fr 08:00-11:00,12:00-16:30; Sa 08:30-12:00",United States Postal Service,Q668687
-3892100000,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3 NORTH SQ,CHARLESTON,MS,,US,,,,United States Postal Service,Q668687
-3892100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3 NORTH SQ,CHARLESTON,MS,,US,,,,United States Postal Service,Q668687
-3892100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3 NORTH SQUARE,CHARLESTON,MS,,US,,,,United States Postal Service,Q668687
-,visa,,,CHARLESTON,MS,,US,,,,,
-,visa,,,CHARLESTON,MS,,US,,,,,
-,visa,,,CHARLESTON,MS,,US,,,,,
-,visa,,,CHARLESTON,MS,,US,,,,,
-,visa,,,CHARLESTON,MS,,US,,,,,
-,visa,,,CHARLTON,MS,,US,,,,,
-,visa,,,CHARLESTOWN,MS,,US,,,,,
-,visa,,,CHARLESTON,MS,,US,,,,,
+165291,bluerhino,Family Dollar #03303,,CHARLESTON,MS,38921,US,+1 662-647-2295,,,Blue Rhino,Q65681213
+384264,chevron,Texaco Station #384264,525 W Main St,CHARLESTON,MS,38921,US,+1 662-647-3235,,,Chevron,Q319642
+7983,dollar_general,Dollar General,,Charleston,MS,38921,US,+1 662-354-3145,https://www.dollargeneral.com/store-directory/ms/charleston/7983,Mo-Su 08:00-22:00,Dollar General,Q145168
+23303,family_dollar_us,FAMILY DOLLAR #3303,,Charleston,MS,38921,US,+1 662-849-6000,https://www.familydollar.com/locations/ms/charleston/23303/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
+157637,marathon_petroleum_us,MR JIFFY 5,,CHARLESTON,MS,38921,US,+1 662-647-8781,,,Marathon,Q458363
+1594,mightyflame,FARMERS STOP,,CHARLSTON,MS,38921,US,+1 662-647-5990,,,Mighty Flame,
+961,mightyflame,CHARLESTON MARKET & DELI,,CHARLESTON,MS,38921,US,+1 662-647-5727,,,Mighty Flame,
+2496,mightyflame,LITTLES EXPRESS,,CHARLESTON,MS,38921,US,+1 662-647-0080,,,Mighty Flame,
+966,mightyflame,CHARLESTON MARKET PLACE,,CHARLESTON,MS,38921,US,+1 662-701-7170,,,Mighty Flame,
+10014469,shell,606 E MAIN ST,,CHARLESTON,MS,38921,US,+1 662-647-5590,https://find.shell.com/us/fuel/10014469-606-e-main-st,24/7,Shell,Q110716465
+1357671,usps,CHARLESTON,,CHARLESTON,MS,38921,US,+1 662-647-2164,,"Mo-Fr 08:00-11:00,12:00-16:30; Sa 08:30-12:00",United States Postal Service,Q668687
+3892100000,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3 NORTH SQ,CHARLESTON,MS,38921,US,,,,United States Postal Service,Q668687
+3892100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3 NORTH SQ,CHARLESTON,MS,38921,US,,,,United States Postal Service,Q668687
+3892100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3 NORTH SQUARE,CHARLESTON,MS,38921,US,,,,United States Postal Service,Q668687
+0000013832,valero,Little's Express,,Charleston,MS,38921,US,+1 662-563-4604,https://locations.valero.com/en-us/LocationDetails/Index/412-S-CLAY/0000013832,,Valero,Q1283291
+,visa,,,CHARLESTON,MS,38921,US,,,,,
+,visa,,,CHARLESTON,MS,38921,US,,,,,
+,visa,,,CHARLESTON,MS,38921,US,,,,,
+,visa,,,CHARLESTON,MS,38921,US,,,,,
+,visa,,,CHARLESTON,MS,38921,US,,,,,
+,visa,,,CHARLESTON,MS,38921,US,,,,,
+,visa,,,CHARLTON,MS,38921,US,,,,,
+,visa,,,CHARLESTOWN,MS,38921,US,,,,,
+,visa,,,CHARLESTON,MS,38921,US,,,,,
+d518dfc08e6801631e4fa32b3f582192,western_union,REGIONS #1515,,Charleston,MS,38921,US,+1 662-625-4000,https://location.westernunion.com/us/ms/charleston/d518dfc08e6801631e4fa32b3f582192,Mo-Th 09:00-16:30; Fr 09:00-17:00,Western Union,Q861042

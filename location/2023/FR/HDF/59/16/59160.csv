@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-FR006003,aldi_nord_fr,ALDI Lille,,Lille,Hauts-de-France,,FR,+33 1 81 09 78 25,,Mo-Sa 08:00-19:30; Su 08:30-12:30,ALDI,Q41171373
-127,grand_optical,Opticien LOMME Générale d'Optique,,Lille,Hauts-de-France,,FR,+33 3 20 93 78 69,,Mo-Sa 09:30-19:30,Grand Optical,Q3113677
-995-02637,skoda,VALAUTO LOMME,,,HDF,,FR,,,,Skoda,Q29637
-,visa,,,CAMBRAI,HAUTS-DE-FRANCE,,FR,,,,,
-,visa,,,PONT SUR SAMBRE,HAUTS-DE-FRANCE,,FR,,,,,
-,visa,,,VIMY,HAUTS-DE-FRANCE,,FR,,,,,
-,visa,,,NEUFCHATEL,HAUTS-DE-FRANCE,,FR,,,,,
+FR006003,aldi_nord_fr,ALDI Lille,,Lille,Hauts-de-France,59160,FR,+33 1 81 09 78 25,,Mo-Sa 08:00-19:30; Su 08:30-12:30,ALDI,Q41171373
+127,grand_optical,Opticien LOMME Générale d'Optique,,Lille,Hauts-de-France,59160,FR,+33 3 20 93 78 69,,Mo-Sa 09:30-19:30,Grand Optical,Q3113677
+995-02637,skoda,VALAUTO LOMME,,,HDF,59160,FR,,,,Skoda,Q29637
+,visa,,,CAMBRAI,HAUTS-DE-FRANCE,59160,FR,,,,,
+,visa,,,PONT SUR SAMBRE,HAUTS-DE-FRANCE,59160,FR,,,,,
+,visa,,,VIMY,HAUTS-DE-FRANCE,59160,FR,,,,,
+,visa,,,NEUFCHATEL,HAUTS-DE-FRANCE,59160,FR,,,,,

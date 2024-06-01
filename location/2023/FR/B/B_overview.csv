@@ -1,15 +1,15 @@
 City,Place Name,Zipcode,Name
-Bergerac,alamo,,unknown,Bergerac Dordogne Périgord Airport
-Uzein,alamo,,unknown,Pau Pyrenees Airport
-Biarritz,alamo,,unknown,Biarritz Train Station
-Dax,alamo,,unknown,Dax Train Station
-Anglet,alamo,,unknown,Biarritz Airport
-Merignac,alamo,,unknown,Bordeaux Airport
-Bordeaux,alamo,,unknown,Bordeaux Saint-Jean Train Station
-Dax,national,,unknown,Dax Train Station
-Anglet,national,,unknown,Biarritz Airport
-Merignac,national,,unknown,Bordeaux Airport
-Bordeaux,national,,unknown,Bordeaux Saint-Jean Train Station
-Bergerac,national,,unknown,Bergerac Dordogne Périgord Airport
-Uzein,national,,unknown,Pau Pyrenees Airport
-Biarritz,national,,unknown,Biarritz Train Station
+Bergerac,alamo,"=""24100""",Bergerac Dordogne Périgord Airport
+Uzein,alamo,"=""64230""",Pau Pyrenees Airport
+Biarritz,alamo,"=""64200""",Biarritz Train Station
+Dax,alamo,"=""40100""",Dax Train Station
+Anglet,alamo,"=""64600""",Biarritz Airport
+Merignac,alamo,"=""33700""",Bordeaux Airport
+Bordeaux,alamo,"=""33800""",Bordeaux Saint-Jean Train Station
+Dax,national,"=""40100""",Dax Train Station
+Anglet,national,"=""64600""",Biarritz Airport
+Merignac,national,"=""33700""",Bordeaux Airport
+Bordeaux,national,"=""33800""",Bordeaux Saint-Jean Train Station
+Bergerac,national,"=""24100""",Bergerac Dordogne Périgord Airport
+Uzein,national,"=""64230""",Pau Pyrenees Airport
+Biarritz,national,"=""64200""",Biarritz Train Station

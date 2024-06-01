@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA48976,audi,Motor-Nützel Vertriebs-GmbH,"Sauerbruchstraße 23, 91257 Pegnitz",Pegnitz,Bavaria,,DE,+49 9241 9790,,,Audi,Q23317
-347,nordsee,NORDSEE Autobahnraststätte Frankische Schweiz Ost,,Pegnitz,Bavaria,,DE,,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Fr%C3%A4nkische%20Schweiz%20Ost-347,Mo-Su 11:00-20:00,Nordsee,Q74866
-358,nordsee,NORDSEE Autobahnraststätte Fränkische Schweiz West,,Pegnitz,Bavaria,,DE,,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Fr%C3%A4nkische%20Schweiz%20West-358,Mo-Su 11:00-20:00,Nordsee,Q74866
-https://restaurants.subway.com/#14928036,subway,Subway Aral Gas Station/C-Store,,Pegnitz,BY,,DE,+49 9241 8099999,https://restaurants.subway.com/germany/by/pegnitz/nurnberger-straße-39,Mo-Su 11:00-22:00,Subway,Q244457
+DEUA48976,audi,Motor-Nützel Vertriebs-GmbH,"Sauerbruchstraße 23, 91257 Pegnitz",Pegnitz,Bavaria,91257,DE,+49 9241 9790,,,Audi,Q23317
+347,nordsee,NORDSEE Autobahnraststätte Frankische Schweiz Ost,,Pegnitz,Bavaria,91257,DE,,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Fr%C3%A4nkische%20Schweiz%20Ost-347,Mo-Su 11:00-20:00,Nordsee,Q74866
+358,nordsee,NORDSEE Autobahnraststätte Fränkische Schweiz West,,Pegnitz,Bavaria,91257,DE,,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Fr%C3%A4nkische%20Schweiz%20West-358,Mo-Su 11:00-20:00,Nordsee,Q74866
+https://restaurants.subway.com/#14928036,subway,Subway Aral Gas Station/C-Store,,Pegnitz,BY,91257,DE,+49 9241 8099999,https://restaurants.subway.com/germany/by/pegnitz/nurnberger-straße-39,Mo-Su 11:00-22:00,Subway,Q244457

@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1053300,alamo,Salamanca Train Station,,Salamanca,SA,,ES,+34 923 18 79 98,,,ALAMO,Q1429287
-,carrefour_es,Carrefour Express Avenida Comuneros,,Salamanca,Salamanca,,ES,+34 914 90 89 00,https://www.carrefour.es/tiendas-carrefour/supermercados/carrefour-express/avenida-comuneros-salamanca-s.aspx,,Carrefour Express,Q2940190
-,carrefour_es,Carrefour Express Paseo del Rollo 17-19 - Salamanca,,Salamanca,Salamanca,,ES,+34 605 38 25 60,https://www.carrefour.es/tiendas-carrefour/supermercados/carrefour-express/paseo-del-rollo-17-19-salamanca-s.aspx,,Carrefour Express,Q2940190
-1053301,national,Salamanca Train Station,,Salamanca,SA,,ES,+34 923 18 79 98,,,NATIONAL,Q1424142
+1053300,alamo,Salamanca Train Station,,Salamanca,SA,37003,ES,+34 923 18 79 98,,,ALAMO,Q1429287
+,carrefour_es,Carrefour Express Avenida Comuneros,,Salamanca,Salamanca,37003,ES,+34 914 90 89 00,https://www.carrefour.es/tiendas-carrefour/supermercados/carrefour-express/avenida-comuneros-salamanca-s.aspx,,Carrefour Express,Q2940190
+,carrefour_es,Carrefour Express Paseo del Rollo 17-19 - Salamanca,,Salamanca,Salamanca,37003,ES,+34 605 38 25 60,https://www.carrefour.es/tiendas-carrefour/supermercados/carrefour-express/paseo-del-rollo-17-19-salamanca-s.aspx,,Carrefour Express,Q2940190
+1053301,national,Salamanca Train Station,,Salamanca,SA,37003,ES,+34 923 18 79 98,,,NATIONAL,Q1424142

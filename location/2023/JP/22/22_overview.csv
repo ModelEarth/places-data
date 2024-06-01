@@ -1,35 +1,35 @@
 City,Place Name,Zipcode,Name
-磐田市,adidas,,unknown,adidas Originals Store Iwata
-御殿場市,adidas,,unknown,adidas Outlet Store Gotenba
-Shizuoka,audi,422-8054 Shizuoka SHIZUOKA Shizuoka Minamiabe Suruga-ku 3-6-30,unknown,Audi Shizuoka
-Hamamatsu,audi,435-0043 Shizuoka HAMAMATSU Hamamatsu Miyatakecho Higashiku 667,unknown,Audi Approved Automobile Hamamatsu
-Numazu,audi,410-0006 Shizuoka NUMAZU/ FUJI Numazu Nakasawada 308-9,unknown,Audi Numazu
-Shizuoka,audi,422-8004 Shizuoka SHIZUOKAHIGASHI Shizuoka Kuniyoshida Suruga-ku 1-2-23,unknown,Audi Shizuoka Higashi
-静岡県沼津市,aveda,,unknown,Soil AVEDA　ららぽーと沼津店
-"Hamamatsu-city,",bmw_group,,unknown,"Fuji Motoren K.K., BMW Premium Sele ction Hamamatsu"
-Shizuoka-shi,bmw_group,,unknown,K.K.Techno Koshida / M.Shizuoka
-"Numazu-city,",bmw_group,,unknown,"K.K. Motoren Shizuoka, Numazu/Numaz u Service Workshop"
-"Fuji-city,",bmw_group,,unknown,"K.K. ALC, MINI NEXT Fuji"
-"Shizuoka-city,",bmw_group,,unknown,"K.K. ALC, MINI Shizuoka/MINI NEXT S hizuoka"
-"Yaizu-city,",bmw_group,,unknown,"K.K. Motoren Shizuoka, BPS Yaizu"
-Hamamatsu-city,bmw_group,,unknown,K.K. DATZ / Motorrad Hamamatsu Motorrad Hamamatsu
-"Sunto-gun,",bmw_group,,unknown,"K.K. ALC, MINI Numazu"
-Shizuoka,hugo_boss,,unknown,BOSS Menswear Shop
-Shizuoka,orangetheory_fitness,,unknown,Shizuoka
-Shizuoka Aoi Ward,petit_bateau,,unknown,Petit Bateau Shizuoka Isetan
-Gotemba,petit_bateau,,unknown,Petit Bateau Gotemba Outlet
-unknown,shake_shack,Gotemba Premium Outlets 3300; 1312 Fukasawa Gotemba Shizuoka 412-0023  Japan,unknown,"Gotemba, Gotemba Premium Outlets"
-"Hamamatsu-shi,",travelex,4F May-One 6-1 Sunayama-cho chuo-ku Hamamatsu-City 430-0926,unknown,HAMAMATSU MAY ONE
-Makinohara-shi,travelex,3336-4 Sakaguchi 1F Fujisan Shizuoka Airport Makinohara-shi 421-0411,unknown,Fujisan Shizuoka Airport
-Shizuoka-shi,travelex,Asty Shizuoka West 47 Kuroganecho Aoi-ku Shizuoka Shizuoka-shi 420-0851,unknown,Asty Shizuoka
-AOI-KU,visa,,unknown,unknown
-Shizuoka Shi,western_union,,unknown,JTA HOW MUCH LIFE SHIMIZUTAKAHASHI TEN
-Yaizu Shi,western_union,,unknown,DSK JAPAN MARINE SERVICE CO LT
-Numazu Shi,western_union,,unknown,DSK PROSE
-Shizuoka,western_union,,unknown,GOLDEX MOBILE
-Kakegawa,western_union,,unknown,FREEDOM
-Iwata Shi,western_union,,unknown,DSK EMPORIOBRAZIL
-Fuji,western_union,,unknown,INTERNATIONAL SPACE
-Fuji Shi,western_union,,unknown,JTA TICKET LAND FUJI TEN
-Kosai,western_union,,unknown,SACHIFUDOUSAN
-Hamamatsu,western_union,,unknown,GOLD CARS HAMAMATSU
+磐田市,adidas,"=""4380801""",adidas Originals Store Iwata
+御殿場市,adidas,"=""4120023""",adidas Outlet Store Gotenba
+Shizuoka,audi,"=""422-8054""",Audi Shizuoka
+Hamamatsu,audi,"=""435-0043""",Audi Approved Automobile Hamamatsu
+Numazu,audi,"=""410-0006""",Audi Numazu
+Shizuoka,audi,"=""422-8004""",Audi Shizuoka Higashi
+静岡県沼津市,aveda,"=""410-8541""",Soil AVEDA　ららぽーと沼津店
+"Hamamatsu-city,",bmw_group,"=""435-0057""","Fuji Motoren K.K., BMW Premium Sele ction Hamamatsu"
+Shizuoka-shi,bmw_group,"=""422-8058""",K.K.Techno Koshida / M.Shizuoka
+"Numazu-city,",bmw_group,"=""410-0012""","K.K. Motoren Shizuoka, Numazu/Numaz u Service Workshop"
+"Fuji-city,",bmw_group,"=""416-0945""","K.K. ALC, MINI NEXT Fuji"
+"Shizuoka-city,",bmw_group,"=""422-8004""","K.K. ALC, MINI Shizuoka/MINI NEXT S hizuoka"
+"Yaizu-city,",bmw_group,"=""425-0088""","K.K. Motoren Shizuoka, BPS Yaizu"
+Hamamatsu-city,bmw_group,"=""431-1103""",K.K. DATZ / Motorrad Hamamatsu Motorrad Hamamatsu
+"Sunto-gun,",bmw_group,"=""411-0902""","K.K. ALC, MINI Numazu"
+Shizuoka,hugo_boss,"=""430-8588""",BOSS Menswear Shop
+Shizuoka,orangetheory_fitness,"=""420-0858""",Shizuoka
+Shizuoka Aoi Ward,petit_bateau,"=""420-0031""",Petit Bateau Shizuoka Isetan
+Gotemba,petit_bateau,"=""412-0023""",Petit Bateau Gotemba Outlet
+unknown,shake_shack,unknown,"Gotemba, Gotemba Premium Outlets"
+"Hamamatsu-shi,",travelex,"=""430-0926""",HAMAMATSU MAY ONE
+Makinohara-shi,travelex,"=""421-0411""",Fujisan Shizuoka Airport
+Shizuoka-shi,travelex,"=""420-0851""",Asty Shizuoka
+AOI-KU,visa,"=""4200857""",unknown
+Shizuoka Shi,western_union,"=""424-0041""",JTA HOW MUCH LIFE SHIMIZUTAKAHASHI TEN
+Yaizu Shi,western_union,"=""425-0021""",DSK JAPAN MARINE SERVICE CO LT
+Numazu Shi,western_union,"=""410-0057""",DSK PROSE
+Shizuoka,western_union,"=""437-0027""",GOLDEX MOBILE
+Kakegawa,western_union,"=""436 0078""",FREEDOM
+Iwata Shi,western_union,"=""438-0026""",DSK EMPORIOBRAZIL
+Fuji,western_union,"=""417-0051""",INTERNATIONAL SPACE
+Fuji Shi,western_union,"=""416-0952""",JTA TICKET LAND FUJI TEN
+Kosai,western_union,"=""431 0442""",SACHIFUDOUSAN
+Hamamatsu,western_union,"=""430-0813""",GOLD CARS HAMAMATSU

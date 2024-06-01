@@ -1,9 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-55186466,deichmann,DEICHMANN Filiale Potsdam Babelsberger Straße 16,,Potsdam,Brandenburg,,DE,+49 331 64721993,https://stores.deichmann.com/de-de/de/brandenburg/potsdam/babelsberger-strasse-16,Mo-Sa 09:00-20:00,Deichmann,Q664543
-789,hypovereinsbank_de,HypoVereinsbank Potsdam SB-Standort,,Potsdam,Brandenburg,,DE,+49 89 37848000,https://www.hypovereinsbank.de/hvb/kontaktwege/filiale#!/l/potsdam/babelsberger-straße-16/789,,HypoVereinsbank,Q220189
-https://www.mediamarkt.de/de/store/potsdam-city-1289,media_markt_de,MediaMarkt Potsdam-City,,Potsdam,BB,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/potsdam-city-1289,Mo-Sa 10:00-20:00,MediaMarkt,Q2381223
-320,nordsee,NORDSEE Potsdam Hauptbahnhof,,Potsdam,Brandenburg,,DE,+49 331 2709564,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Potsdam%20Hauptbahnhof-320,Mo-Sa 09:30-20:00; Su 11:00-17:00,Nordsee,Q74866
-PBL,storebox,Storebox Potsdam Babelsberg,"Lotte-Pulewka-Straße 4, 14473 Potsdam, Deutschland ",Potsdam,Brandenburg,,DE,,https://www.yourstorebox.com/en/location-details/storebox-potsdam-babelsberg,,Storebox,Q117430004
-https://restaurants.subway.com/#14927696,subway,Subway Bahnhofpassagen Potsdam-Rail,,Potsdam,BB,,DE,+49 331 8709663,https://restaurants.subway.com/germany/bb/potsdam/babelsbereger-straße-16,Mo-Fr 09:00-21:00; Sa 09:30-21:00; Su 10:00-21:00,Subway,Q244457
-,visa,,,POTSDAM,BRANDENBURG,,DE,,,,,
-,visa,,,POTSDAM,BRANDENBURG,,DE,,,,,
+55186466,deichmann,DEICHMANN Filiale Potsdam Babelsberger Straße 16,,Potsdam,Brandenburg,14473,DE,+49 331 64721993,https://stores.deichmann.com/de-de/de/brandenburg/potsdam/babelsberger-strasse-16,Mo-Sa 09:00-20:00,Deichmann,Q664543
+789,hypovereinsbank_de,HypoVereinsbank Potsdam SB-Standort,,Potsdam,Brandenburg,14473,DE,+49 89 37848000,https://www.hypovereinsbank.de/hvb/kontaktwege/filiale#!/l/potsdam/babelsberger-straße-16/789,,HypoVereinsbank,Q220189
+https://www.mediamarkt.de/de/store/potsdam-city-1289,media_markt_de,MediaMarkt Potsdam-City,,Potsdam,BB,14473,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/potsdam-city-1289,Mo-Sa 10:00-20:00,MediaMarkt,Q2381223
+320,nordsee,NORDSEE Potsdam Hauptbahnhof,,Potsdam,Brandenburg,14473,DE,+49 331 2709564,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Potsdam%20Hauptbahnhof-320,Mo-Sa 09:30-20:00; Su 11:00-17:00,Nordsee,Q74866
+PBL,storebox,Storebox Potsdam Babelsberg,"Lotte-Pulewka-Straße 4, 14473 Potsdam, Deutschland ",Potsdam,Brandenburg,14473,DE,,https://www.yourstorebox.com/en/location-details/storebox-potsdam-babelsberg,,Storebox,Q117430004
+https://restaurants.subway.com/#14927696,subway,Subway Bahnhofpassagen Potsdam-Rail,,Potsdam,BB,14473,DE,+49 331 8709663,https://restaurants.subway.com/germany/bb/potsdam/babelsbereger-straße-16,Mo-Fr 09:00-21:00; Sa 09:30-21:00; Su 10:00-21:00,Subway,Q244457
+,visa,,,POTSDAM,BRANDENBURG,14473,DE,,,,,
+,visa,,,POTSDAM,BRANDENBURG,14473,DE,,,,,

@@ -1,10 +1,10 @@
 City,Place Name,Zipcode,Name
-MICHALOVCE,shell,,unknown,8239 MICHALOVCE II
-Michalovce,shell,,unknown,8233 MICHALOVCE
-TREBIŠOV,shell,,unknown,8240 TREBIŠOV
-SVINICA,shell,,unknown,8253 BIDOVCE
-Košice,shell,,unknown,8258 KOŠICE-ALEJOVA (III)
-KRÁĽOVSKÝ CHLMEC,shell,,unknown,8254 KRÁĽOVSKÝ CHLMEC
-KECHNEC,shell,,unknown,8604 KECHNEC DO
-Spišská Nová Ves,shell,,unknown,8273 SPISSKA NOVA VES
-Rožňava,shell,,unknown,8292 ROZNAVA
+MICHALOVCE,shell,"=""071 01""",8239 MICHALOVCE II
+Michalovce,shell,"=""071 01""",8233 MICHALOVCE
+TREBIŠOV,shell,"=""075 01""",8240 TREBIŠOV
+SVINICA,shell,"=""044 45""",8253 BIDOVCE
+Košice,shell,"=""040 12""",8258 KOŠICE-ALEJOVA (III)
+KRÁĽOVSKÝ CHLMEC,shell,"=""077 01""",8254 KRÁĽOVSKÝ CHLMEC
+KECHNEC,shell,"=""044 58""",8604 KECHNEC DO
+Spišská Nová Ves,shell,"=""052 01""",8273 SPISSKA NOVA VES
+Rožňava,shell,"=""048 01""",8292 ROZNAVA

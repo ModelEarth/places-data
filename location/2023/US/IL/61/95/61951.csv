@@ -1,42 +1,52 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-139222,bluerhino,Sullivan Phillips 66,,Sullivan,IL,,US,+1 217-728-2810,,,Blue Rhino,Q65681213
-200774,bluerhino,Jerry's IGA UNFI #610375,,Sullivan,IL,,US,+1 217-728-8366,,,Blue Rhino,Q65681213
-177018,bluerhino,Sullivan Hardware #08204,,Sullivan,IL,,US,+1 217-728-4100,,,Blue Rhino,Q65681213
-202874,bluerhino,CASEY'S GENERAL STORE #1808,,SULLIVAN,IL,,US,+1 217-728-2486,,,Blue Rhino,Q65681213
-221004,bluerhino,Dollar General #1125,,SULLIVAN,IL,,US,+1 630-635-7426,,,Blue Rhino,Q65681213
-49217,chevrolet,JACKSON FAMILY OF DEALERSHIPS,,Sullivan,IL,,US,+1 217-728-4338,https://www.jacksonchevybuickgmc.com,Mo 08:30-19:00; Tu-Th 08:30-18:00; Fr 08:30-19:00; Sa 09:00-17:00,Chevrolet,Q29570
-48962,citi,ATM CVS,,Sullivan,IL,,US,,,,Citibank,Q857063
-6923,cvs_us,CVS Pharmacy,,Sullivan,IL,,US,+1 217-728-7216,https://www.cvs.com/store-locator/sullivan-il-pharmacies/208-w-jackson-st-sullivan-il-61951/storeid=6923,Mo-Su 08:00-21:00,CVS Pharmacy,Q2078880
-https://www.edwardjones.com/us-en/financial-advisor/troy-rogers,edwardjones,Troy D Rogers,,Sullivan,IL,,US,+1 217-728-9330,https://www.edwardjones.com/us-en/financial-advisor/troy-rogers,Mo-Fr 08:00-16:00,Edward Jones,Q5343830
-https://www.efaststop.com/store-locator/pv/3000/id/211,fast_stop_us,Sullivan FAST STOP,,Sullivan,IL,,US,+1 217-728-4316,https://www.efaststop.com/store-locator/pv/3000/id/211,,FAST STOP,Q116734101
-https://www.efaststop.com/store-locator/pv/3000/id/212,fast_stop_us,Sullivan FAST STOP Express,,Sullivan,IL,,US,+1 217-342-9231,https://www.efaststop.com/store-locator/pv/3000/id/212,,FAST STOP,Q116734101
-20761,h_r_block,H&R Block,,Sullivan,IL,,US,+1 636-484-5178,https://www.hrblock.com/local-tax-offices/illinois/sullivan/1207-s-hamilton/20761/,,H&R Block,Q5627799
-Sullivan IGA (61-0375),iga,Sullivan IGA (61-0375),"431 S. Hamilton, Sullivan, IL, 61951",Sullivan,IL,,US,+1 217-482-9442,https://www.kirbyfoodsiga.com,,IGA,Q3146662
-161279,marathon_petroleum_us,SULLIVAN MART,,SULLIVAN,IL,,US,+1 217-728-9600,,,Marathon,Q458363
-https://www.monicals.com/locations/monicals-pizza-of-sullivan/,monicals_pizza_us,Monical’s Pizza of Sullivan,,Sullivan,IL,,US,+1 217-728-2373,https://www.monicals.com/locations/monicals-pizza-of-sullivan/,,Monical's Pizza,Q6900121
-0000877371,phillips_66_conoco_76,JACKSON SULLIVAN FOODS INC,,SULLIVAN,IL,,US,+1 217-728-2296,,,Phillips 66,Q1656230
-https://restaurants.subway.com/#14907252,subway,Subway,,Sullivan Moultrie,IL,,US,+1 217-728-4020,https://restaurants.subway.com/united-states/il/sullivan/720-w-jackson,Mo-Th 08:30-21:30; Fr-Sa 08:30-22:00; Su 09:00-21:30,Subway,Q244457
-1383865,usps,SULLIVAN,,SULLIVAN,IL,,US,+1 217-728-7111,,Mo-Fr 09:00-16:30; Sa 09:00-12:00,United States Postal Service,Q668687
-6195100003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,431 S HAMILTON ST,SULLIVAN,IL,,US,,,,United States Postal Service,Q668687
-6195100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,10 S MAIN ST,SULLIVAN,IL,,US,,,,United States Postal Service,Q668687
-6195100012,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,16 S MADISON ST,SULLIVAN,IL,,US,,,,United States Postal Service,Q668687
-6195100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,16 S MADISON ST,SULLIVAN,IL,,US,,,,United States Postal Service,Q668687
-6195100007,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,16 S MADISON ST,SULLIVAN,IL,,US,,,,United States Postal Service,Q668687
-6195100008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,16 S MADISON ST,SULLIVAN,IL,,US,,,,United States Postal Service,Q668687
-,visa,,,SULLIVAN,IL,,US,,,,,
-,visa,,,SULLIVAN,IL,,US,,,,,
-,visa,,,SULLIVAN,IL,,US,,,,,
-,visa,,,SULLIVAN,IL,,US,,,,,
-,visa,,,SULLIVAN,IL,,US,,,,,
-,visa,,,SULLIVAN,IL,,US,,,,,
-,visa,,,SULLIVAN,IL,,US,,,,,
-,visa,,,SULLIVAN,IL,,US,,,,,
-,visa,,,SULLIVAN,IL,,US,,,,,
-,visa,,,SULLIVAN,IL,,US,,,,,
-,visa,,,SULLIVAN,IL,,US,,,,,
-,visa,,,SULLIVAN,IL,,US,,,,,
-,visa,,,SULLIVAN,IL,,US,,,,,
-,visa,,,SULLIVAN,IL,,US,,,,,
-,visa,,,SULLIVAN,IL,,US,,,,,
-,visa,,,SULLIVAN,IL,,US,,,,,
-,visa,,,SULLIVAN,IL,,US,,,,,
+08204,ace_hardware,Sullivan Ace Hardware,,Sullivan,IL,61951,US,+1 217-728-4100,,Mo-Fr 07:00-18:00; Sa 08:00-17:00; Su 12:00-16:00,Ace Hardware,Q4672981
+139222,bluerhino,Sullivan Phillips 66,,Sullivan,IL,61951,US,+1 217-728-2810,,,Blue Rhino,Q65681213
+200774,bluerhino,Jerry's IGA UNFI #610375,,Sullivan,IL,61951,US,+1 217-728-8366,,,Blue Rhino,Q65681213
+177018,bluerhino,Sullivan Hardware #08204,,Sullivan,IL,61951,US,+1 217-728-4100,,,Blue Rhino,Q65681213
+202874,bluerhino,CASEY'S GENERAL STORE #1808,,SULLIVAN,IL,61951,US,+1 217-728-2486,,,Blue Rhino,Q65681213
+221004,bluerhino,Dollar General #1125,,SULLIVAN,IL,61951,US,+1 630-635-7426,,,Blue Rhino,Q65681213
+49217,chevrolet,JACKSON FAMILY OF DEALERSHIPS,,Sullivan,IL,61951,US,+1 217-728-4338,https://www.jacksonchevybuickgmc.com,Mo 08:30-19:00; Tu-Th 08:30-18:00; Fr 08:30-19:00; Sa 09:00-17:00,Chevrolet,Q29570
+48962,citi,ATM CVS,,Sullivan,IL,61951,US,,,,Citibank,Q857063
+6923,cvs_us,CVS Pharmacy,,Sullivan,IL,61951,US,+1 217-728-7216,https://www.cvs.com/store-locator/sullivan-il-pharmacies/208-w-jackson-st-sullivan-il-61951/storeid=6923,Mo-Su 08:00-21:00,CVS Pharmacy,Q2078880
+1125,dollar_general,Dollar General,,Sullivan,IL,61951,US,+1 630-635-7426,https://www.dollargeneral.com/store-directory/il/sullivan/1125,Mo-Su 07:00-22:00,Dollar General,Q145168
+https://www.edwardjones.com/us-en/financial-advisor/troy-rogers,edwardjones,Troy D Rogers,,Sullivan,IL,61951,US,+1 217-728-9330,https://www.edwardjones.com/us-en/financial-advisor/troy-rogers,Mo-Fr 08:00-16:00,Edward Jones,Q5343830
+https://www.efaststop.com/store-locator/pv/3000/id/211,fast_stop_us,Sullivan FAST STOP,,Sullivan,IL,61951,US,+1 217-728-4316,https://www.efaststop.com/store-locator/pv/3000/id/211,,FAST STOP,Q116734101
+https://www.efaststop.com/store-locator/pv/3000/id/212,fast_stop_us,Sullivan FAST STOP Express,,Sullivan,IL,61951,US,+1 217-342-9231,https://www.efaststop.com/store-locator/pv/3000/id/212,,FAST STOP,Q116734101
+1501125,hardees_us,Hardee's,,Sullivan,IL,61951,US,+1 217-728-4123,https://locations.hardees.com/il/sullivan/203-w-jackson,,Hardee's,Q1585088
+20761,h_r_block,H&R Block,,Sullivan,IL,61951,US,+1 636-484-5178,https://www.hrblock.com/local-tax-offices/illinois/sullivan/1207-s-hamilton/20761/,,H&R Block,Q5627799
+Sullivan IGA (61-0375),iga,Sullivan IGA (61-0375),"431 S. Hamilton, Sullivan, IL, 61951",Sullivan,IL,61951,US,+1 217-482-9442,https://www.kirbyfoodsiga.com,,IGA,Q3146662
+161279,marathon_petroleum_us,SULLIVAN MART,,SULLIVAN,IL,61951,US,+1 217-728-9600,,,Marathon,Q458363
+66021256,moneygram,CVS - #6923,,SULLIVAN,IL,61951,US,+1 217-728-7216,,Mo-Su 08:00-21:00,MoneyGram,Q1944412
+https://www.monicals.com/locations/monicals-pizza-of-sullivan/,monicals_pizza_us,Monical’s Pizza of Sullivan,,Sullivan,IL,61951,US,+1 217-728-2373,https://www.monicals.com/locations/monicals-pizza-of-sullivan/,,Monical's Pizza,Q6900121
+0000877371,phillips_66_conoco_76,JACKSON SULLIVAN FOODS INC,,SULLIVAN,IL,61951,US,+1 217-728-2296,,,Phillips 66,Q1656230
+0000875592,phillips_66_conoco_76,SULIIVAN 66,,SULLIVAN,IL,61951,US,+1 765-643-3016,,,Phillips 66,Q1656230
+https://restaurants.subway.com/#14907252,subway,Subway,,Sullivan Moultrie,IL,61951,US,+1 217-728-4020,https://restaurants.subway.com/united-states/il/sullivan/720-w-jackson,Mo-Th 08:30-21:30; Fr-Sa 08:30-22:00; Su 09:00-21:30,Subway,Q244457
+1383865,usps,SULLIVAN,,SULLIVAN,IL,61951,US,+1 217-728-7111,,Mo-Fr 09:00-16:30; Sa 09:00-12:00,United States Postal Service,Q668687
+6195100003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,431 S HAMILTON ST,SULLIVAN,IL,61951,US,,,,United States Postal Service,Q668687
+6195100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,10 S MAIN ST,SULLIVAN,IL,61951,US,,,,United States Postal Service,Q668687
+6195100012,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,16 S MADISON ST,SULLIVAN,IL,61951,US,,,,United States Postal Service,Q668687
+6195100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,16 S MADISON ST,SULLIVAN,IL,61951,US,,,,United States Postal Service,Q668687
+6195100007,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,16 S MADISON ST,SULLIVAN,IL,61951,US,,,,United States Postal Service,Q668687
+6195100008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,16 S MADISON ST,SULLIVAN,IL,61951,US,,,,United States Postal Service,Q668687
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+,visa,,,SULLIVAN,IL,61951,US,,,,,
+bc4cc158da61219cdf7f0b7b40bb8964,western_union,DOLLAR GENERAL #1125,,Sullivan,IL,61951,US,+1 217-728-8673,https://location.westernunion.com/us/il/sullivan/bc4cc158da61219cdf7f0b7b40bb8964,Mo-Su 07:00-22:00,Western Union,Q861042
+a1b4925ed7cd8e962de4bb4842d7e459,western_union,SULLIVA IGA #375,,Sullivan,IL,61951,US,+1 217-728-8366,https://location.westernunion.com/us/il/sullivan/a1b4925ed7cd8e962de4bb4842d7e459,Mo-Su 06:00-22:00,Western Union,Q861042

@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-141495,conad_it,Conad City,"VIA CASTELLO 27, 89844 NICOTERA",,VV,,IT,+39 0963 81060,https://www.conad.it/ricerca-negozi/conad-city-via-castello-27-89844-nicotera--008230,,Conad City,Q57543102
-140871,conad_it,Conad City,"CORSO UMBERTO I 37, 89844 LIMBADI",,VV,,IT,+39 0963 85890,https://www.conad.it/ricerca-negozi/conad-city-corso-umberto-i-37-89844-limbadi--008214,,Conad City,Q57543102
-00PV007824,q8_italia,Q8,,LIMBADI- NICOTERA,VV,,IT,,,,Q8,Q1634762
-00PV007925,q8_italia,Q8,,NICOTERA,VV,,IT,,,,Q8,Q1634762
-,visa,,,NICOTERA,VV,,IT,,,,,
-,visa,,,LIMBADI,VV,,IT,,,,,
-2a3415af31aa41fd155a4e1dc1193584,western_union,TRIPODI PASQUALE,,Nicotera,VIBO VALENTIA,,IT,+39 0963 542507,https://location.westernunion.com/it/vibo-valentia/nicotera/2a3415af31aa41fd155a4e1dc1193584,Tu-Sa 07:30-20:00; Su 07:30-13:00,Western Union,Q861042
+141495,conad_it,Conad City,"VIA CASTELLO 27, 89844 NICOTERA",,VV,89844,IT,+39 0963 81060,https://www.conad.it/ricerca-negozi/conad-city-via-castello-27-89844-nicotera--008230,,Conad City,Q57543102
+140871,conad_it,Conad City,"CORSO UMBERTO I 37, 89844 LIMBADI",,VV,89844,IT,+39 0963 85890,https://www.conad.it/ricerca-negozi/conad-city-corso-umberto-i-37-89844-limbadi--008214,,Conad City,Q57543102
+00PV007824,q8_italia,Q8,,LIMBADI- NICOTERA,VV,89844,IT,,,,Q8,Q1634762
+00PV007925,q8_italia,Q8,,NICOTERA,VV,89844,IT,,,,Q8,Q1634762
+,visa,,,NICOTERA,VV,89844,IT,,,,,
+,visa,,,LIMBADI,VV,89844,IT,,,,,
+2a3415af31aa41fd155a4e1dc1193584,western_union,TRIPODI PASQUALE,,Nicotera,VIBO VALENTIA,89844,IT,+39 0963 542507,https://location.westernunion.com/it/vibo-valentia/nicotera/2a3415af31aa41fd155a4e1dc1193584,Tu-Sa 07:30-20:00; Su 07:30-13:00,Western Union,Q861042

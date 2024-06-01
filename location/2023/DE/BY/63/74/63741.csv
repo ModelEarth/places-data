@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA21782,audi,Scherer GmbH & Co. KG,"Schönbornstraße 52, 63741 Aschaffenburg",Aschaffenburg,Bavaria,,DE,+49 6021 4590640,,,Audi,Q23317
-DEUA42188,audi,Künzig + Bleuel GmbH,"Mörswiesenstraße 30, 63741 Aschaffenburg",Aschaffenburg,Bavaria,,DE,+49 6021 35150,,,Audi,Q23317
-https://www.mediamarkt.de/de/store/aschaffenburg-416,media_markt_de,MediaMarkt Aschaffenburg,,Aschaffenburg,BY,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/aschaffenburg-416,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
+DEUA21782,audi,Scherer GmbH & Co. KG,"Schönbornstraße 52, 63741 Aschaffenburg",Aschaffenburg,Bavaria,63741,DE,+49 6021 4590640,,,Audi,Q23317
+DEUA42188,audi,Künzig + Bleuel GmbH,"Mörswiesenstraße 30, 63741 Aschaffenburg",Aschaffenburg,Bavaria,63741,DE,+49 6021 35150,,,Audi,Q23317
+https://www.mediamarkt.de/de/store/aschaffenburg-416,media_markt_de,MediaMarkt Aschaffenburg,,Aschaffenburg,BY,63741,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/aschaffenburg-416,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223

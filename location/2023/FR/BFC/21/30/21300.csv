@@ -1,15 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-FR004047,aldi_nord_fr,ALDI Chenôve,,Chenôve,Bourgogne-Franche-Comté,,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-20:00; Su 08:30-12:30,ALDI,Q41171373
-FRAA02593,audi,GVA BYMYCAR BOURGOGNE,"5, RUE des Freres Montgolfier, DIJON (CHENOVE), 21300",DIJON (CHENOVE),Bourgogne,,FR,+33 3 80 54 90 00,,,Audi,Q23317
-https://www.cic.fr:443/fr/agences/10096/18049/00/000,cic,CIC,,CHENOVE,Bourgogne,,FR,+33 3 80 63 21 78,https://www.cic.fr:443/fr/agences/10096/18049/00/000,"Tu 09:00-12:30,14:15-18:00; We-Fr 09:00-12:30,13:30-18:00; Sa 09:00-12:30",cic,Q746525
-https://local.fedex.com/#1017424851,fedex,,,Chenove,Bourgogne,,FR,+33 820 12 38 00,https://local.fedex.com/en-fr/chenove/dijzv,,FedEx,Q459477
-https://local.fedex.com/#1017444671,fedex,,,Chenove,Bourgogne,,FR,,https://local.fedex.com/en-fr/chenove/dijyf,,FedEx,Q459477
-https://local.fedex.com/#1017451528,fedex,,,Chenove,Bourgogne,,FR,,https://local.fedex.com/en-fr/chenove/dijso,,FedEx,Q459477
-https://local.fedex.com/#1017426452,fedex,,,Chenove,Bourgogne,,FR,,https://local.fedex.com/en-fr/chenove/dijbe,,FedEx,Q459477
-311,grand_optical,Opticien CHENOVE Générale d'Optique,,Chenôve,Bourgogne-Franche-Comté,,FR,+33 3 80 50 11 95,,Mo-Sa 09:30-19:30,Grand Optical,Q3113677
-GS0005482,mercedes_benz,ETOILE 21 VEHICULES INDUSTRIELS,,CHENÔVE,Bourgogne-Franche-Comté,,FR,+33 3 80 59 68 68,https://www.groupechopard.mercedes-benz.fr,"Mo-Fr 08:00-12:00,14:00-19:00; Sa 08:30-11:30",Mercedes-Benz,Q36008
-GS0012401,mercedes_benz,ETOILE 21,,CHENÔVE,Bourgogne-Franche-Comté,,FR,+33 3 80 59 64 64,https://www.groupechopard.mercedes-benz.fr,"Mo-Sa 08:00-12:00,14:00-18:00",Mercedes-Benz,Q36008
-995-64550,skoda,SARL DB AUTO 21,,,BFC,,FR,,,,Skoda,Q29637
-,visa,,,CHENOVE,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
-,visa,,,LES RICEYS,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
-,visa,,,TROYES,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
+FR004047,aldi_nord_fr,ALDI Chenôve,,Chenôve,Bourgogne-Franche-Comté,21300,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-20:00; Su 08:30-12:30,ALDI,Q41171373
+FRAA02593,audi,GVA BYMYCAR BOURGOGNE,"5, RUE des Freres Montgolfier, DIJON (CHENOVE), 21300",DIJON (CHENOVE),Bourgogne,21300,FR,+33 3 80 54 90 00,,,Audi,Q23317
+https://www.cic.fr:443/fr/agences/10096/18049/00/000,cic,CIC,,CHENOVE,Bourgogne,21300,FR,+33 3 80 63 21 78,https://www.cic.fr:443/fr/agences/10096/18049/00/000,"Tu 09:00-12:30,14:15-18:00; We-Fr 09:00-12:30,13:30-18:00; Sa 09:00-12:30",cic,Q746525
+https://local.fedex.com/#1017424851,fedex,,,Chenove,Bourgogne,21300,FR,+33 820 12 38 00,https://local.fedex.com/en-fr/chenove/dijzv,,FedEx,Q459477
+https://local.fedex.com/#1017444671,fedex,,,Chenove,Bourgogne,21300,FR,,https://local.fedex.com/en-fr/chenove/dijyf,,FedEx,Q459477
+https://local.fedex.com/#1017451528,fedex,,,Chenove,Bourgogne,21300,FR,,https://local.fedex.com/en-fr/chenove/dijso,,FedEx,Q459477
+https://local.fedex.com/#1017426452,fedex,,,Chenove,Bourgogne,21300,FR,,https://local.fedex.com/en-fr/chenove/dijbe,,FedEx,Q459477
+311,grand_optical,Opticien CHENOVE Générale d'Optique,,Chenôve,Bourgogne-Franche-Comté,21300,FR,+33 3 80 50 11 95,,Mo-Sa 09:30-19:30,Grand Optical,Q3113677
+GS0005482,mercedes_benz,ETOILE 21 VEHICULES INDUSTRIELS,,CHENÔVE,Bourgogne-Franche-Comté,21300,FR,+33 3 80 59 68 68,https://www.groupechopard.mercedes-benz.fr,"Mo-Fr 08:00-12:00,14:00-19:00; Sa 08:30-11:30",Mercedes-Benz,Q36008
+GS0012401,mercedes_benz,ETOILE 21,,CHENÔVE,Bourgogne-Franche-Comté,21300,FR,+33 3 80 59 64 64,https://www.groupechopard.mercedes-benz.fr,"Mo-Sa 08:00-12:00,14:00-18:00",Mercedes-Benz,Q36008
+995-64550,skoda,SARL DB AUTO 21,,,BFC,21300,FR,,,,Skoda,Q29637
+,visa,,,CHENOVE,BOURGOGNE-FRANCHE-COMTE,21300,FR,,,,,
+,visa,,,LES RICEYS,BOURGOGNE-FRANCHE-COMTE,21300,FR,,,,,
+,visa,,,TROYES,BOURGOGNE-FRANCHE-COMTE,21300,FR,,,,,

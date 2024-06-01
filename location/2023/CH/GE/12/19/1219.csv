@@ -1,9 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00254,audi,AMAG Châtelaine Centre Audi,"Chemin J.-Ph. De-Sauvage 44-46, 1219 Châtelaine",Châtelaine,Geneva,,CH,+41 22 970 36 36,,,Audi,Q23317
-10023812,shell,SHELL LIBELLULES.,,LE LIGNON,Geneva,,CH,+41 22 796 28 22,https://find.shell.com/ch/fuel/10023812-shell-libellules,24/7,Shell,Q110716465
-,visa,,,LE LIGNON,GE,,CH,,,,,
-,visa,,,LE LIGNON,GE,,CH,,,,,
-,visa,,,CHATELAINE,GE,,CH,,,,,
-,visa,,,CHATELAINE,GE,,CH,,,,,
-,visa,,,CHATELAINE,GE,,CH,,,,,
-,visa,,,GRAND-SACONNEX,GE,,CH,,,,,
+CHEA00254,audi,AMAG Châtelaine Centre Audi,"Chemin J.-Ph. De-Sauvage 44-46, 1219 Châtelaine",Châtelaine,Geneva,1219,CH,+41 22 970 36 36,,,Audi,Q23317
+10023812,shell,SHELL LIBELLULES.,,LE LIGNON,Geneva,1219,CH,+41 22 796 28 22,https://find.shell.com/ch/fuel/10023812-shell-libellules,24/7,Shell,Q110716465
+,visa,,,LE LIGNON,GE,1219,CH,,,,,
+,visa,,,LE LIGNON,GE,1219,CH,,,,,
+,visa,,,CHATELAINE,GE,1219,CH,,,,,
+,visa,,,CHATELAINE,GE,1219,CH,,,,,
+,visa,,,CHATELAINE,GE,1219,CH,,,,,
+,visa,,,GRAND-SACONNEX,GE,1219,CH,,,,,

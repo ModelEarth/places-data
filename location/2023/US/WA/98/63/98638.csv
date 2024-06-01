@@ -1,7 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-170730,bluerhino,Okies #1 Naselle #406464,,Naselle,WA,,US,+1 360-484-7133,,,Blue Rhino,Q65681213
-1374417,usps,NASELLE,,NASELLE,WA,,US,+1 360-484-3822,,"Mo-Fr 08:00-12:30,13:00-16:00",United States Postal Service,Q668687
-9863800001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,294 KNAPPTON RD,NASELLE,WA,,US,,,,United States Postal Service,Q668687
-9863800002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,294 KNAPPTON RD,NASELLE,WA,,US,,,,United States Postal Service,Q668687
-9863800004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,294 KNAPPTON RD,NASELLE,WA,,US,,,,United States Postal Service,Q668687
-,visa,,,NASELLE,WA,,US,,,,,
+170730,bluerhino,Okies #1 Naselle #406464,,Naselle,WA,98638,US,+1 360-484-7133,,,Blue Rhino,Q65681213
+10015782,shell,823 STATE RD 4,,NASELLE,WA,98638,US,+1 360-484-3455,https://find.shell.com/us/fuel/10015782-823-state-rd-4,24/7,Shell,Q110716465
+1374417,usps,NASELLE,,NASELLE,WA,98638,US,+1 360-484-3822,,"Mo-Fr 08:00-12:30,13:00-16:00",United States Postal Service,Q668687
+9863800001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,294 KNAPPTON RD,NASELLE,WA,98638,US,,,,United States Postal Service,Q668687
+9863800002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,294 KNAPPTON RD,NASELLE,WA,98638,US,,,,United States Postal Service,Q668687
+9863800004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,294 KNAPPTON RD,NASELLE,WA,98638,US,,,,United States Postal Service,Q668687
+,visa,,,NASELLE,WA,98638,US,,,,,

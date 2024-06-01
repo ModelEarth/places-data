@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-Ford58ARGes,ford,LOWE,,Eldorado,,,AR,,www.loweycia.com,Mo-Fr 08:00-19:00; Sa 08:00-12:00,Ford,Q44294
-AR_10038982,shell,BEIRUT S.A.,,EL DORADO,,,AR,+54 3751 42-9970,https://find.shell.com/ar/fuel/AR_10038982-beirut-s-a,24/7,Shell,Q110716465
-AR_10092786,shell,GRONDAL S.A.,,EL DORADO,,,AR,,https://find.shell.com/ar/fuel/AR_10092786-grondal-s-a,24/7,Shell,Q110716465
+Ford58ARGes,ford,LOWE,,Eldorado,,3380,AR,,www.loweycia.com,Mo-Fr 08:00-19:00; Sa 08:00-12:00,Ford,Q44294
+74223020,moneygram,MEGATONE ELDORADO,,ELDORADO,,3380,AR,+54 3492 43-8000,,Mo-Fr 09:00-19:00; Sa-Su 00:00-24:00,MoneyGram,Q1944412
+AR_10038982,shell,BEIRUT S.A.,,EL DORADO,,3380,AR,+54 3751 42-9970,https://find.shell.com/ar/fuel/AR_10038982-beirut-s-a,24/7,Shell,Q110716465
+AR_10092786,shell,GRONDAL S.A.,,EL DORADO,,3380,AR,,https://find.shell.com/ar/fuel/AR_10092786-grondal-s-a,24/7,Shell,Q110716465

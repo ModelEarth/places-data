@@ -1,22 +1,23 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-30682,citi,ATM 7ELEVEN-FCTI,,Fairfield,PA,,US,,,,Citibank,Q857063
-85988,citi,ATM VENTURAS,,Pairfield,PA,,US,,,,Citibank,Q857063
-0648375400,sunoco_us,Sunoco,,FAIRFIELD,PA,,US,+1 717-642-0095,,,Sunoco,Q1423218
-1362992,usps,FAIRFIELD,,FAIRFIELD,PA,,US,+1 717-642-5198,,Mo-Fr 08:30-16:30; Sa 08:00-11:30,United States Postal Service,Q668687
-1732000005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6 CARROLLS TRACT RD,FAIRFIELD,PA,,US,,,,United States Postal Service,Q668687
-1732000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6 CARROLLS TRACT RD,FAIRFIELD,PA,,US,,,,United States Postal Service,Q668687
-1732000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6 CARROLLS TRACT RD,FAIRFIELD,PA,,US,,,,United States Postal Service,Q668687
-,visa,,,FAIRFIELD,PA,,US,,,,,
-,visa,,,FAIRFIELD,PA,,US,,,,,
-,visa,,,PAIRFIELD,PA,,US,,,,,
-,visa,,,FAIRFIELD,PA,,US,,,,,
-,visa,,,FAIRFIELD,PA,,US,,,,,
-,visa,,,CARROLL VALLEY,PA,,US,,,,,
-,visa,,,CARROLL VALLEY,PA,,US,,,,,
-,visa,,,FAIRFIELD,PA,,US,,,,,
-,visa,,,FAIRFIELD,PA,,US,,,,,
-,visa,,,FAIRFIELD,PA,,US,,,,,
-,visa,,,FAIRFIELD,PA,,US,,,,,
-,visa,,,FAIRFIELD,PA,,US,,,,,
-,visa,,,FAIRFIELD,PA,,US,,,,,
-,visa,,,FAIRFIELD,PA,,US,,,,,
+30682,citi,ATM 7ELEVEN-FCTI,,Fairfield,PA,17320,US,,,,Citibank,Q857063
+85988,citi,ATM VENTURAS,,Pairfield,PA,17320,US,,,,Citibank,Q857063
+7506,dollar_general,Dollar General,,Fairfield,PA,17320,US,+1 717-408-9010,https://www.dollargeneral.com/store-directory/pa/fairfield/7506,Mo-Su 08:00-21:00,Dollar General,Q145168
+0648375400,sunoco_us,Sunoco,,FAIRFIELD,PA,17320,US,+1 717-642-0095,,,Sunoco,Q1423218
+1362992,usps,FAIRFIELD,,FAIRFIELD,PA,17320,US,+1 717-642-5198,,Mo-Fr 08:30-16:30; Sa 08:00-11:30,United States Postal Service,Q668687
+1732000005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6 CARROLLS TRACT RD,FAIRFIELD,PA,17320,US,,,,United States Postal Service,Q668687
+1732000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6 CARROLLS TRACT RD,FAIRFIELD,PA,17320,US,,,,United States Postal Service,Q668687
+1732000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6 CARROLLS TRACT RD,FAIRFIELD,PA,17320,US,,,,United States Postal Service,Q668687
+,visa,,,FAIRFIELD,PA,17320,US,,,,,
+,visa,,,FAIRFIELD,PA,17320,US,,,,,
+,visa,,,PAIRFIELD,PA,17320,US,,,,,
+,visa,,,FAIRFIELD,PA,17320,US,,,,,
+,visa,,,FAIRFIELD,PA,17320,US,,,,,
+,visa,,,CARROLL VALLEY,PA,17320,US,,,,,
+,visa,,,CARROLL VALLEY,PA,17320,US,,,,,
+,visa,,,FAIRFIELD,PA,17320,US,,,,,
+,visa,,,FAIRFIELD,PA,17320,US,,,,,
+,visa,,,FAIRFIELD,PA,17320,US,,,,,
+,visa,,,FAIRFIELD,PA,17320,US,,,,,
+,visa,,,FAIRFIELD,PA,17320,US,,,,,
+,visa,,,FAIRFIELD,PA,17320,US,,,,,
+,visa,,,FAIRFIELD,PA,17320,US,,,,,

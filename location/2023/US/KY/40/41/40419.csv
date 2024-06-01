@@ -1,12 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-193752,bluerhino,D&M Mart (Mary's Market),,Crab Orchard,KY,,US,+1 606-355-0502,,,Blue Rhino,Q65681213
-33603,family_dollar_us,FAMILY DOLLAR #13603,,Crab Orchard,KY,,US,+1 859-559-0159,https://www.familydollar.com/locations/ky/crab-orchard/33603/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
-1359704,usps,CRAB ORCHARD,,CRAB ORCHARD,KY,,US,+1 606-355-2337,,"Mo-Fr 08:30-12:00,13:00-15:45; Sa 08:30-12:30",United States Postal Service,Q668687
-4041900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,209 MAIN ST,CRAB ORCHARD,KY,,US,,,,United States Postal Service,Q668687
-4041900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,209 MAIN ST,CRAB ORCHARD,KY,,US,,,,United States Postal Service,Q668687
-4041900006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,209 MAIN ST,CRAB ORCHARD,KY,,US,,,,United States Postal Service,Q668687
-,visa,,,CRAB ORCHARD,KY,,US,,,,,
-,visa,,,CRAB ORCHARD,KY,,US,,,,,
-,visa,,,CRAB ORCHARD,KY,,US,,,,,
-,visa,,,CRAB ORCHARD,KY,,US,,,,,
-,visa,,,CRAB ORCHARD,KY,,US,,,,,
+193752,bluerhino,D&M Mart (Mary's Market),,Crab Orchard,KY,40419,US,+1 606-355-0502,,,Blue Rhino,Q65681213
+4915,dollar_general,Dollar General,,Crab Orchard,KY,40419,US,+1 502-353-2100,https://www.dollargeneral.com/store-directory/ky/crab-orchard/4915,Mo-Su 08:00-23:00,Dollar General,Q145168
+33603,family_dollar_us,FAMILY DOLLAR #13603,,Crab Orchard,KY,40419,US,+1 859-559-0159,https://www.familydollar.com/locations/ky/crab-orchard/33603/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+0000894075,phillips_66_conoco_76,DONS COUNTRY MART,,CRAB ORCHARD,KY,40419,US,+1 606-355-2847,,,U76,Q1658320
+1359704,usps,CRAB ORCHARD,,CRAB ORCHARD,KY,40419,US,+1 606-355-2337,,"Mo-Fr 08:30-12:00,13:00-15:45; Sa 08:30-12:30",United States Postal Service,Q668687
+4041900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,209 MAIN ST,CRAB ORCHARD,KY,40419,US,,,,United States Postal Service,Q668687
+4041900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,209 MAIN ST,CRAB ORCHARD,KY,40419,US,,,,United States Postal Service,Q668687
+4041900006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,209 MAIN ST,CRAB ORCHARD,KY,40419,US,,,,United States Postal Service,Q668687
+,visa,,,CRAB ORCHARD,KY,40419,US,,,,,
+,visa,,,CRAB ORCHARD,KY,40419,US,,,,,
+,visa,,,CRAB ORCHARD,KY,40419,US,,,,,
+,visa,,,CRAB ORCHARD,KY,40419,US,,,,,
+,visa,,,CRAB ORCHARD,KY,40419,US,,,,,
+,visa,,,CRAB ORCHARD,KY,40419,US,,,,,
+fdea3d26b10b46ce88f2852fb1b827e9,western_union,DOLLAR GENERAL #4915,,Crab Orchard,KY,40419,US,+1 502-353-2100,https://location.westernunion.com/us/ky/crab-orchard/fdea3d26b10b46ce88f2852fb1b827e9,Mo-Fr 08:00-22:00; Sa-Su 08:00-23:00,Western Union,Q861042

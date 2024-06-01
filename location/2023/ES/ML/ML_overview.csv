@@ -1,14 +1,14 @@
 City,Place Name,Zipcode,Name
-Melilla,audi,Pedro Navarro 10 52006 Melilla,unknown,Melillawagen (Melilla)
-Marbella,avis,,unknown,Avis Spain Marbella
-Almeria,avis,,unknown,Avis Spain Almeria Airport
-Melilla,burgerking,,unknown,Burger King
-Melilla,carrefour_es,,unknown,Carrefour Melilla
-Melilla,hm,,unknown,C.C. Parque Melilla
-Melilla,mcdonalds_es,P.º Maritimo Alcalde Rafael Ginel nº 7,unknown,McDonald´s Melilla Puerto
-Melilla,mercedes_benz,,unknown,COMPAÑÍA IMPORTADORA DE AUTOMÓVILES Y ACCESORIOS DE MELILLA S.A.
-Marbella,subway,,unknown,Subway
-Fuengirola,subway,,unknown,Subway
-MELILLA,visa,,unknown,unknown
-Melilla,vodafone_es,,unknown,Vodafone Melilla- Las Rosas
-Melilla,western_union,,unknown,CORREOS Y TELEGRAFOS
+Melilla,audi,"=""52006""",Melillawagen (Melilla)
+Marbella,avis,"=""29660""",Avis Spain Marbella
+Almeria,avis,"=""04009""",Avis Spain Almeria Airport
+Melilla,burgerking,"=""52006""",Burger King
+Melilla,carrefour_es,"=""52005""",Carrefour Melilla
+Melilla,hm,"=""52002""",C.C. Parque Melilla
+Melilla,mcdonalds_es,"=""52005""",McDonald´s Melilla Puerto
+Melilla,mercedes_benz,"=""52006""",COMPAÑÍA IMPORTADORA DE AUTOMÓVILES Y ACCESORIOS DE MELILLA S.A.
+Marbella,subway,"=""29660""",Subway
+Fuengirola,subway,"=""29640""",Subway
+MELILLA,visa,"=""52001""",unknown
+Melilla,vodafone_es,"=""52006""",Vodafone Melilla- Las Rosas
+Melilla,western_union,"=""52001""",CORREOS Y TELEGRAFOS

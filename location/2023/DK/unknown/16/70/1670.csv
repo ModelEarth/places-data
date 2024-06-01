@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-donkey_copenhagen:1884,gbfs,Enghave Plads - Flensborggade,,,,,DK,,https://www.donkey.bike/cities/bike-rental-copenhagen/,,Donkey Republic Copenhagen,
-,visa,,,KOBENHAVN V,,,DK,,,,,
-,visa,,,KOBENHAVN V,,,DK,,,,,
-,visa,,,COPENHAGEN,,,DK,,,,,
+donkey_copenhagen:1884,gbfs,Enghave Plads - Flensborggade,,,,1670,DK,,https://www.donkey.bike/cities/bike-rental-copenhagen/,,Donkey Republic Copenhagen,
+,visa,,,KOBENHAVN V,,1670,DK,,,,,
+,visa,,,KOBENHAVN V,,1670,DK,,,,,
+,visa,,,COPENHAGEN,,1670,DK,,,,,

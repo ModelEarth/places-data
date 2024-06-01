@@ -1,26 +1,26 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://www.avis.com/en/locations/it/belluno/v2u,avis,Avis Italy Belluno,,Belluno,Belluno,,IT,+39 0437 34331,https://www.avis.com/en/locations/it/belluno/v2u,Mo-Fr 08:30-12:30,Avis,Q791136
-39135_21,bmw_group,AUTOTORINO SPA,,BELLUNO,BL,,IT,+39 0437 355113,http://www.autotorino-belluno.mini.it/,,BMW,Q26678
-140197,conad_it,Conad City,"VIA LUNGARDO 92, 32100 BELLUNO",,BL,,IT,+39 0437 291038,https://www.conad.it/ricerca-negozi/conad-city-via-lungardo-92-32100-belluno--009080,"Mo-Fr 08:00-13:30,15:30-20:00; Sa 08:00-20:00",Conad City,Q57543102
-45829628,moneygram,GHARBI MONCEF,,BELLUNO,BL,,IT,+39 0437 941575,,Mo-Sa 05:00-23:00; Su 14:00-23:00,MoneyGram,Q1944412
-00PV002670,q8_italia,Q8 Easy,,BELLUNO,BL,,IT,,,,Q8 Easy,Q1806948
-5d92147bf62e9b7df2dee4c1,remax_it,RE/MAX Casamia,"Via Ippolito Caffi, 116, 32100, Belluno, BL, Italia",,BL,,IT,+39 0437 950360,,,RE/MAX,Q965845
-264-30894,skoda,DE BONA S.R.L.,,,BL,,IT,,,,Skoda,Q29637
-https://negozi.tigota.it/7347-belluno,tigota_it,Tigotà,,Belluno,Belluno,,IT,+39 0437 943352,https://negozi.tigota.it/7347-belluno,Mo-Sa 08:30-19:30,Tigotà,Q107464330
-https://negozi.tigota.it/5665-belluno,tigota_it,Tigotà,,Belluno,Belluno,,IT,+39 0437 34524,https://negozi.tigota.it/5665-belluno,"Mo-Sa 09:00-19:30; Su 09:30-13:00,15:30-19:00",Tigotà,Q107464330
-,visa,,,BELLUNO,BL,,IT,,,,,
-,visa,,,CASTION,BL,,IT,,,,,
-,visa,,,BELLUNO,BL,,IT,,,,,
-,visa,,,BELLUNO,BL,,IT,,,,,
-,visa,,,BELLUNO,BL,,IT,,,,,
-,visa,,,BELLUNO,BL,,IT,,,,,
-,visa,,,BELLUNO,BL,,IT,,,,,
-,visa,,,BELLUNO,BL,,IT,,,,,
-,visa,,,BELLUNO,BL,,IT,,,,,
-,visa,,,BELLUNO,BL,,IT,,,,,
-,visa,,,BELLUNO,BL,,IT,,,,,
-,visa,,,BELLUNO,BL,,IT,,,,,
-,visa,,,BELLUNO,BL,,IT,,,,,
-,visa,,,BELLUNO,BL,,IT,,,,,
-7642746aca2f528891525a6e20cc5a0e,western_union,NEMBA LADE ESTHER,,Belluno,BELLUNO,,IT,+39 0437 869474,https://location.westernunion.com/it/belluno/belluno/7642746aca2f528891525a6e20cc5a0e,Mo-Sa 09:30-19:30; Su 15:30-19:30,Western Union,Q861042
-1029935b2e52f5d604be159c96025e73,western_union,GHARBI MONCEF,,Belluno,BELLUNO,,IT,+39 0437 941575,https://location.westernunion.com/it/belluno/belluno/1029935b2e52f5d604be159c96025e73,Mo-Su 08:30-19:00,Western Union,Q861042
+https://www.avis.com/en/locations/it/belluno/v2u,avis,Avis Italy Belluno,,Belluno,Belluno,32100,IT,+39 0437 34331,https://www.avis.com/en/locations/it/belluno/v2u,Mo-Fr 08:30-12:30,Avis,Q791136
+39135_21,bmw_group,AUTOTORINO SPA,,BELLUNO,BL,32100,IT,+39 0437 355113,http://www.autotorino-belluno.mini.it/,,BMW,Q26678
+140197,conad_it,Conad City,"VIA LUNGARDO 92, 32100 BELLUNO",,BL,32100,IT,+39 0437 291038,https://www.conad.it/ricerca-negozi/conad-city-via-lungardo-92-32100-belluno--009080,"Mo-Fr 08:00-13:30,15:30-20:00; Sa 08:00-20:00",Conad City,Q57543102
+45829628,moneygram,GHARBI MONCEF,,BELLUNO,BL,32100,IT,+39 0437 941575,,Mo-Sa 05:00-23:00; Su 14:00-23:00,MoneyGram,Q1944412
+00PV002670,q8_italia,Q8 Easy,,BELLUNO,BL,32100,IT,,,,Q8 Easy,Q1806948
+5d92147bf62e9b7df2dee4c1,remax_it,RE/MAX Casamia,"Via Ippolito Caffi, 116, 32100, Belluno, BL, Italia",,BL,32100,IT,+39 0437 950360,,,RE/MAX,Q965845
+264-30894,skoda,DE BONA S.R.L.,,,BL,32100,IT,,,,Skoda,Q29637
+https://negozi.tigota.it/7347-belluno,tigota_it,Tigotà,,Belluno,Belluno,32100,IT,+39 0437 943352,https://negozi.tigota.it/7347-belluno,Mo-Sa 08:30-19:30,Tigotà,Q107464330
+https://negozi.tigota.it/5665-belluno,tigota_it,Tigotà,,Belluno,Belluno,32100,IT,+39 0437 34524,https://negozi.tigota.it/5665-belluno,"Mo-Sa 09:00-19:30; Su 09:30-13:00,15:30-19:00",Tigotà,Q107464330
+,visa,,,BELLUNO,BL,32100,IT,,,,,
+,visa,,,CASTION,BL,32100,IT,,,,,
+,visa,,,BELLUNO,BL,32100,IT,,,,,
+,visa,,,BELLUNO,BL,32100,IT,,,,,
+,visa,,,BELLUNO,BL,32100,IT,,,,,
+,visa,,,BELLUNO,BL,32100,IT,,,,,
+,visa,,,BELLUNO,BL,32100,IT,,,,,
+,visa,,,BELLUNO,BL,32100,IT,,,,,
+,visa,,,BELLUNO,BL,32100,IT,,,,,
+,visa,,,BELLUNO,BL,32100,IT,,,,,
+,visa,,,BELLUNO,BL,32100,IT,,,,,
+,visa,,,BELLUNO,BL,32100,IT,,,,,
+,visa,,,BELLUNO,BL,32100,IT,,,,,
+,visa,,,BELLUNO,BL,32100,IT,,,,,
+7642746aca2f528891525a6e20cc5a0e,western_union,NEMBA LADE ESTHER,,Belluno,BELLUNO,32100,IT,+39 0437 869474,https://location.westernunion.com/it/belluno/belluno/7642746aca2f528891525a6e20cc5a0e,Mo-Sa 09:30-19:30; Su 15:30-19:30,Western Union,Q861042
+1029935b2e52f5d604be159c96025e73,western_union,GHARBI MONCEF,,Belluno,BELLUNO,32100,IT,+39 0437 941575,https://location.westernunion.com/it/belluno/belluno/1029935b2e52f5d604be159c96025e73,Mo-Su 08:30-19:00,Western Union,Q861042

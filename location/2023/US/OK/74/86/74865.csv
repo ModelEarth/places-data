@@ -1,8 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-0000914433,phillips_66_conoco_76,ROFF SNACK STOP,,ROFF,OK,,US,+1 580-453-9793,,,Conoco,Q109341187
-1379747,usps,ROFF,,ROFF,OK,,US,+1 580-456-7661,,"Mo-Fr 08:30-11:30,13:00-16:00; Sa 08:00-09:00",United States Postal Service,Q668687
-7486500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,204 W MAIN ST,ROFF,OK,,US,,,,United States Postal Service,Q668687
-7486500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,204 W MAIN ST,ROFF,OK,,US,,,,United States Postal Service,Q668687
-7486500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,204 W MAIN ST,ROFF,OK,,US,,,,United States Postal Service,Q668687
-7486500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,204 W MAIN ST,ROFF,OK,,US,,,,United States Postal Service,Q668687
-,visa,,,RUFF,OK,,US,,,,,
+16468,dollar_general,Dollar General,,Roff,OK,74865,US,+1 580-645-0970,https://www.dollargeneral.com/store-directory/ok/roff/16468,Mo-Su 08:00-22:00,Dollar General,Q145168
+0000914433,phillips_66_conoco_76,ROFF SNACK STOP,,ROFF,OK,74865,US,+1 580-453-9793,,,Conoco,Q109341187
+1379747,usps,ROFF,,ROFF,OK,74865,US,+1 580-456-7661,,"Mo-Fr 08:30-11:30,13:00-16:00; Sa 08:00-09:00",United States Postal Service,Q668687
+7486500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,204 W MAIN ST,ROFF,OK,74865,US,,,,United States Postal Service,Q668687
+7486500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,204 W MAIN ST,ROFF,OK,74865,US,,,,United States Postal Service,Q668687
+7486500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,204 W MAIN ST,ROFF,OK,74865,US,,,,United States Postal Service,Q668687
+7486500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,204 W MAIN ST,ROFF,OK,74865,US,,,,United States Postal Service,Q668687
+0000026059,valero,ROFF'S QUICK STOP,,ROFF,OK,74865,US,,https://locations.valero.com/en-us/LocationDetails/Index/101-W-MAIN/0000026059,,Valero,Q1283291
+,visa,,,RUFF,OK,74865,US,,,,,
+9f63bdd479877007f16f97ce72c8d054,western_union,DOLLAR GENERAL #16468,,Roff,OK,74865,US,+1 580-645-0970,https://location.westernunion.com/us/ok/roff/9f63bdd479877007f16f97ce72c8d054,Mo-Su 08:00-22:00,Western Union,Q861042

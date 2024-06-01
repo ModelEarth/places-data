@@ -1,9 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-73327100880203062400100000000000,bp,BP,,Bowman,GA,,US,+1 706-245-5907,,24/7,BP,Q152057
-https://local.fedex.com/#25234313,fedex,,,Bowman,GA,,US,+1 800-463-3339,https://local.fedex.com/en-us/ga/bowman/ahnbi,,FedEx,Q459477
-1355548,usps,BOWMAN,,BOWMAN,GA,,US,+1 706-245-5418,,"Mo-Fr 08:30-12:30,13:30-16:30; Sa 08:30-11:30",United States Postal Service,Q668687
-3062400002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,21 W CHURCH ST,BOWMAN,GA,,US,,,,United States Postal Service,Q668687
-3062400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21 W CHURCH ST,BOWMAN,GA,,US,,,,United States Postal Service,Q668687
-3062400005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21 W CHURCH ST,BOWMAN,GA,,US,,,,United States Postal Service,Q668687
-,visa,,,BOWMAN,GA,,US,,,,,
-,visa,,,BOWMAN,GA,,US,,,,,
+73327100880203062400100000000000,bp,BP,,Bowman,GA,30624,US,+1 706-245-5907,,24/7,BP,Q152057
+8748,dollar_general,Dollar General,,Bowman,GA,30624,US,+1 706-680-7619,https://www.dollargeneral.com/store-directory/ga/bowman/8748,Mo-Su 08:00-23:00,Dollar General,Q145168
+https://local.fedex.com/#25234313,fedex,,,Bowman,GA,30624,US,+1 800-463-3339,https://local.fedex.com/en-us/ga/bowman/ahnbi,,FedEx,Q459477
+1355548,usps,BOWMAN,,BOWMAN,GA,30624,US,+1 706-245-5418,,"Mo-Fr 08:30-12:30,13:30-16:30; Sa 08:30-11:30",United States Postal Service,Q668687
+3062400002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,21 W CHURCH ST,BOWMAN,GA,30624,US,,,,United States Postal Service,Q668687
+3062400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21 W CHURCH ST,BOWMAN,GA,30624,US,,,,United States Postal Service,Q668687
+3062400005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21 W CHURCH ST,BOWMAN,GA,30624,US,,,,United States Postal Service,Q668687
+,visa,,,BOWMAN,GA,30624,US,,,,,
+,visa,,,BOWMAN,GA,30624,US,,,,,
+a20452259f38d094d56fb07dc9e383d5,western_union,DOLLAR GENERAL #8748,,Bowman,GA,30624,US,+1 706-680-7619,https://location.westernunion.com/us/ga/bowman/a20452259f38d094d56fb07dc9e383d5,Mo-Fr 08:00-22:00; Sa-Su 08:00-23:00,Western Union,Q861042

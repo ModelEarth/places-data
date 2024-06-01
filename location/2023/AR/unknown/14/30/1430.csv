@@ -1,7 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-72986987,moneygram,SAAVEDRA COBRO EXPRESS - #LEAR1-1476 - S,,BUENOS AIRES,,,AR,+54 11 5238-1000,,Mo-Fr 09:00-18:00; Sa 09:00-13:00; Su 00:00-24:00,MoneyGram,Q1944412
-AR_10038846,shell,YAPAY NEASA S.R.L.,,CAPITAL FEDERAL,,,AR,+54 11 4541-2939,https://find.shell.com/ar/fuel/AR_10038846-yapay-neasa-s-r-l,24/7,Shell,Q110716465
-AR_10038941,shell,ROJO Y AMARILLO SRL,,CAPITAL FEDERAL,,,AR,+54 11 4553-2631,https://find.shell.com/ar/fuel/AR_10038941-rojo-y-amarillo-srl,24/7,Shell,Q110716465
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
+bike_buenosaires:349,gbfs,232 - Sucre y Martinez,,,,1430,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+bike_buenosaires:362,gbfs,262 - Holmberg,,,,1430,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+bike_buenosaires:511,gbfs,284 - AV. FOREST,,,,1430,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+72986987,moneygram,SAAVEDRA COBRO EXPRESS - #LEAR1-1476 - S,,BUENOS AIRES,,1430,AR,+54 11 5238-1000,,Mo-Fr 09:00-18:00; Sa 09:00-13:00; Su 00:00-24:00,MoneyGram,Q1944412
+ar76eda326,pandora,Acerca de Joyería Pandora Pandora @ Dot Baires Shopping &ndash; Store # 840,,Buenos Aires,,1430,AR,+54 11 5777-9971,https://stores.pandora.net/ar-b/buenosaires/joyeria-pandora-ar76eda326.html,Mo-Su 10:00-22:00,Pandora,Q2241604
+AR_10038846,shell,YAPAY NEASA S.R.L.,,CAPITAL FEDERAL,,1430,AR,+54 11 4541-2939,https://find.shell.com/ar/fuel/AR_10038846-yapay-neasa-s-r-l,24/7,Shell,Q110716465
+AR_10038941,shell,ROJO Y AMARILLO SRL,,CAPITAL FEDERAL,,1430,AR,+54 11 4553-2631,https://find.shell.com/ar/fuel/AR_10038941-rojo-y-amarillo-srl,24/7,Shell,Q110716465
+,visa,,,CAPITAL FEDERAL,,1430,AR,,,,,
+,visa,,,CAPITAL FEDERAL,,1430,AR,,,,,
+,visa,,,CAPITAL FEDERAL,,1430,AR,,,,,

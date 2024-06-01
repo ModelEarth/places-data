@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-RNET6784,millennium_bank_pl,RNET6784,,Poznań,,,PL,,,,Bank Millennium,Q4855947
-,visa,,,POZNAŃ,,,PL,,,,,
-,visa,,,POZNAŃ,,,PL,,,,,
-,visa,,,POZNAN,,,PL,,,,,
-,visa,,,POZNAŃ,,,PL,,,,,
+RNET6784,millennium_bank_pl,RNET6784,,Poznań,,61885,PL,,,,Bank Millennium,Q4855947
+,visa,,,POZNAŃ,,61885,PL,,,,,
+,visa,,,POZNAŃ,,61885,PL,,,,,
+,visa,,,POZNAN,,61885,PL,,,,,
+,visa,,,POZNAŃ,,61885,PL,,,,,

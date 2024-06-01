@@ -1,21 +1,21 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1203,brico_io_it,SPOLETO,,Spoleto,PG,,IT,+39 0743 49779,https://www.bricoio.it/it/it/brit/storelocator/store/1203,"Mo-Fr 09:00-13:00,15:00-20:00; Sa 09:00-20:00; Su 09:00-13:00,15:30-20:00",Brico io,Q15965705
-142082,conad_it,Conad City,"Via dei Mestieri 15, 06049 SPOLETO",,PG,,IT,+39 0743 220007,https://www.conad.it/ricerca-negozi/conad-city-via-dei-mestieri-15-06049-spoleto--005088,,Conad City,Q57543102
-144907,conad_it,Conad Superstore,"VIA FLAMINIA VECCHIA SNC, 06049 SPOLETO",,PG,,IT,+39 0743 224029,https://www.conad.it/ricerca-negozi/conad-superstore-via-flaminia-vecchia-snc-06049-spoleto--007160,Mo-Sa 08:30-20:00; Su 09:00-20:00,Conad Superstore,Q118129616
-141007,conad_it,Conad,"VIA SAN BENEDETTO SNC, 06049 SPOLETO",,PG,,IT,+39 0743 260436,https://www.conad.it/ricerca-negozi/conad-via-san-benedetto-snc-06049-spoleto--008218,Mo-Sa 08:30-20:00; Su 09:00-13:00,Conad,Q639075
-66348803,moneygram,MIKO SERVICE SAS,,SPOLETO,PG,,IT,+39 0743 225837,,Mo-Fr 09:00-20:00; Sa 09:00-19:00; Su 11:00-19:00,MoneyGram,Q1944412
-73566429,moneygram,PHONE AND MONEY TRANSFER,,SPOLETO,PG,,IT,+39 335 687 7950,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
-72400793,moneygram,TABACCHERIA CMB,,SPOLETO,PG,,IT,+39 338 268 5255,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
-T03889,q8_italia,Q8,,SPOLETO,PG,,IT,,,,Q8,Q1634762
-00PV005078,q8_italia,Q8,,SPOLETO,PG,,IT,,,,Q8,Q1634762
-,visa,,,SPOLETO,PG,,IT,,,,,
-,visa,,,SPOLETO,PG,,IT,,,,,
-,visa,,,SPOLETO,PG,,IT,,,,,
-,visa,,,SPOLETO,PG,,IT,,,,,
-,visa,,,SPOLETO,PG,,IT,,,,,
-,visa,,,SPOLETO,PG,,IT,,,,,
-a780b8e59422769e3c84c8ba2aab840b,western_union,TABACCHERIA CMB,,Spoleto,PERUGIA,,IT,+39 0743 221141,https://location.westernunion.com/it/perugia/spoleto/a780b8e59422769e3c84c8ba2aab840b,Mo-Su 08:00-22:00,Western Union,Q861042
-2c7e717c396433253dc344a692857ae2,western_union,SABATINI SIMONA,,Spoleto,PERUGIA,,IT,+39 0743 223241,https://location.westernunion.com/it/perugia/spoleto/2c7e717c396433253dc344a692857ae2,Mo-Su 04:00-24:00,Western Union,Q861042
-026d77cffd25061a04a2ce91b3865e3b,western_union,MIKO SERVICE SAS DI DONELLA CAMICIOTTOLI,,Spoleto,PERUGIA,,IT,+39 0743 225837,https://location.westernunion.com/it/perugia/spoleto/026d77cffd25061a04a2ce91b3865e3b,Mo-Sa 08:00-20:00,Western Union,Q861042
-b5dcc924497e165460c2ff5eafea4ba8,western_union,PLANET SERVIZI DI DJEZAR REDA,,Spoleto,PERUGIA,,IT,+39 0743 299924,https://location.westernunion.com/it/perugia/spoleto/b5dcc924497e165460c2ff5eafea4ba8,Mo-Sa 09:00-21:00; Su 10:00-20:00,Western Union,Q861042
-b385dc8790a7fed99b42858fae341ff8,western_union,MARIANI ZUCCHI DANILA,,Spoleto,PERUGIA,,IT,+39 0743 45682,https://location.westernunion.com/it/perugia/spoleto/b385dc8790a7fed99b42858fae341ff8,Mo-Sa 07:45-20:00,Western Union,Q861042
+1203,brico_io_it,SPOLETO,,Spoleto,PG,06049,IT,+39 0743 49779,https://www.bricoio.it/it/it/brit/storelocator/store/1203,"Mo-Fr 09:00-13:00,15:00-20:00; Sa 09:00-20:00; Su 09:00-13:00,15:30-20:00",Brico io,Q15965705
+142082,conad_it,Conad City,"Via dei Mestieri 15, 06049 SPOLETO",,PG,06049,IT,+39 0743 220007,https://www.conad.it/ricerca-negozi/conad-city-via-dei-mestieri-15-06049-spoleto--005088,,Conad City,Q57543102
+144907,conad_it,Conad Superstore,"VIA FLAMINIA VECCHIA SNC, 06049 SPOLETO",,PG,06049,IT,+39 0743 224029,https://www.conad.it/ricerca-negozi/conad-superstore-via-flaminia-vecchia-snc-06049-spoleto--007160,Mo-Sa 08:30-20:00; Su 09:00-20:00,Conad Superstore,Q118129616
+141007,conad_it,Conad,"VIA SAN BENEDETTO SNC, 06049 SPOLETO",,PG,06049,IT,+39 0743 260436,https://www.conad.it/ricerca-negozi/conad-via-san-benedetto-snc-06049-spoleto--008218,Mo-Sa 08:30-20:00; Su 09:00-13:00,Conad,Q639075
+66348803,moneygram,MIKO SERVICE SAS,,SPOLETO,PG,06049,IT,+39 0743 225837,,Mo-Fr 09:00-20:00; Sa 09:00-19:00; Su 11:00-19:00,MoneyGram,Q1944412
+73566429,moneygram,PHONE AND MONEY TRANSFER,,SPOLETO,PG,06049,IT,+39 335 687 7950,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
+72400793,moneygram,TABACCHERIA CMB,,SPOLETO,PG,06049,IT,+39 338 268 5255,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
+T03889,q8_italia,Q8,,SPOLETO,PG,06049,IT,,,,Q8,Q1634762
+00PV005078,q8_italia,Q8,,SPOLETO,PG,06049,IT,,,,Q8,Q1634762
+,visa,,,SPOLETO,PG,06049,IT,,,,,
+,visa,,,SPOLETO,PG,06049,IT,,,,,
+,visa,,,SPOLETO,PG,06049,IT,,,,,
+,visa,,,SPOLETO,PG,06049,IT,,,,,
+,visa,,,SPOLETO,PG,06049,IT,,,,,
+,visa,,,SPOLETO,PG,06049,IT,,,,,
+a780b8e59422769e3c84c8ba2aab840b,western_union,TABACCHERIA CMB,,Spoleto,PERUGIA,06049,IT,+39 0743 221141,https://location.westernunion.com/it/perugia/spoleto/a780b8e59422769e3c84c8ba2aab840b,Mo-Su 08:00-22:00,Western Union,Q861042
+2c7e717c396433253dc344a692857ae2,western_union,SABATINI SIMONA,,Spoleto,PERUGIA,06049,IT,+39 0743 223241,https://location.westernunion.com/it/perugia/spoleto/2c7e717c396433253dc344a692857ae2,Mo-Su 04:00-24:00,Western Union,Q861042
+026d77cffd25061a04a2ce91b3865e3b,western_union,MIKO SERVICE SAS DI DONELLA CAMICIOTTOLI,,Spoleto,PERUGIA,06049,IT,+39 0743 225837,https://location.westernunion.com/it/perugia/spoleto/026d77cffd25061a04a2ce91b3865e3b,Mo-Sa 08:00-20:00,Western Union,Q861042
+b5dcc924497e165460c2ff5eafea4ba8,western_union,PLANET SERVIZI DI DJEZAR REDA,,Spoleto,PERUGIA,06049,IT,+39 0743 299924,https://location.westernunion.com/it/perugia/spoleto/b5dcc924497e165460c2ff5eafea4ba8,Mo-Sa 09:00-21:00; Su 10:00-20:00,Western Union,Q861042
+b385dc8790a7fed99b42858fae341ff8,western_union,MARIANI ZUCCHI DANILA,,Spoleto,PERUGIA,06049,IT,+39 0743 45682,https://location.westernunion.com/it/perugia/spoleto/b385dc8790a7fed99b42858fae341ff8,Mo-Sa 07:45-20:00,Western Union,Q861042

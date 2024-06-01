@@ -1,15 +1,17 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-157731,marathon_petroleum_us,GOWEN GENERAL STORE,,GOWEN,MI,,US,+1 616-984-2664,,,Marathon,Q458363
-1365229,usps,GOWEN,,GOWEN,MI,,US,+1 616-984-2003,,"Mo-Fr 09:00-12:30,13:30-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
-4932600002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,12091 18 MILE RD,GOWEN,MI,,US,,,,United States Postal Service,Q668687
-4932600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2922 OAK ST,GOWEN,MI,,US,,,,United States Postal Service,Q668687
-4932600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2922 OAK ST,GOWEN,MI,,US,,,,United States Postal Service,Q668687
-4932600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2921 OAK ST,GOWEN,MI,,US,,,,United States Postal Service,Q668687
-,visa,,,GOWEN,MI,,US,,,,,
-,visa,,,GOWEN,MI,,US,,,,,
-,visa,,,GOWEN,MI,,US,,,,,
-,visa,,,GOWEN,MI,,US,,,,,
-,visa,,,GOWEN,MI,,US,,,,,
-,visa,,,GOWEN,MI,,US,,,,,
-,visa,,,GOWEN,MI,,US,,,,,
-,visa,,,GOWEN,MI,,US,,,,,
+18010,dollar_general,Dollar General,,Gowen,MI,49326,US,+1 616-824-2841,https://www.dollargeneral.com/store-directory/mi/gowen/18010,Mo-Su 08:00-22:00,Dollar General,Q145168
+157731,marathon_petroleum_us,GOWEN GENERAL STORE,,GOWEN,MI,49326,US,+1 616-984-2664,,,Marathon,Q458363
+1365229,usps,GOWEN,,GOWEN,MI,49326,US,+1 616-984-2003,,"Mo-Fr 09:00-12:30,13:30-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
+4932600002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,12091 18 MILE RD,GOWEN,MI,49326,US,,,,United States Postal Service,Q668687
+4932600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2922 OAK ST,GOWEN,MI,49326,US,,,,United States Postal Service,Q668687
+4932600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2922 OAK ST,GOWEN,MI,49326,US,,,,United States Postal Service,Q668687
+4932600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2921 OAK ST,GOWEN,MI,49326,US,,,,United States Postal Service,Q668687
+,visa,,,GOWEN,MI,49326,US,,,,,
+,visa,,,GOWEN,MI,49326,US,,,,,
+,visa,,,GOWEN,MI,49326,US,,,,,
+,visa,,,GOWEN,MI,49326,US,,,,,
+,visa,,,GOWEN,MI,49326,US,,,,,
+,visa,,,GOWEN,MI,49326,US,,,,,
+,visa,,,GOWEN,MI,49326,US,,,,,
+,visa,,,GOWEN,MI,49326,US,,,,,
+377f8b557caf2ac5c078f93efc68acb0,western_union,DOLLAR GENERAL #18010,,Gowen,MI,49326,US,+1 616-824-2841,https://location.westernunion.com/us/mi/gowen/377f8b557caf2ac5c078f93efc68acb0,Mo-Su 08:00-22:00,Western Union,Q861042

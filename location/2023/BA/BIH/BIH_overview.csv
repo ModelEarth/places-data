@@ -1,88 +1,88 @@
 City,Place Name,Zipcode,Name
-Sarajevo,audi,Bulevar Mese Selimovica 16 71000 Sarajevo,unknown,Porsche Sarajevo
-Tuzla,audi,Turalibegova bb 75000 Tuzla,unknown,INTER AUTO
-Mostar,audi,Rodoc bb 88000 Mostar,unknown,MRM MOSTAR
-Bihac,audi,Zagrebacka 57 77000 Bihac,unknown,BERLINA
-unknown,ich_tanke_strom,QJ9X+FFP  Sanski Most,unknown,unknown
-Nova Bila,mercedes_benz,,unknown,"""LAŠVA-KOMERC"" d.o.o. Nova Bila, Travnik"
-Mostar,mercedes_benz,,unknown,AUTO LIJANOVIĆI d.o.o. Mostar
-Ilidža,mercedes_benz,,unknown,"STARLINE Društvo za trgovinu, promet i usluge d.o.o. Sarajevo"
-Živinice,mercedes_benz,,unknown,STAR-CENTAR d.o.o. Živinice
-unknown,pepco,,unknown,Pepco
-Kanton Sarajevo,pepco,,unknown,Pepco
-Hercegovacko-Bosanski Kanton,pepco,,unknown,Pepco
-CAPLJINA,visa,,unknown,unknown
-LJUBUŠKI,visa,,unknown,unknown
-CITLUK,visa,,unknown,unknown
-MOSTAR,visa,,unknown,unknown
-BLAGAJ,visa,,unknown,unknown
-SIROKI BRIJEG,visa,,unknown,unknown
-TOMISLAVGRAD,visa,,unknown,unknown
-DRVAR,visa,,unknown,unknown
-SARAJEVO,visa,,unknown,unknown
-ILIDZA,visa,,unknown,unknown
-DONJI VAKUF,visa,,unknown,unknown
-ILIDŽA,visa,,unknown,unknown
-KISELJAK,visa,,unknown,unknown
-VOGOSCA,visa,,unknown,unknown
-STARI GRAD,visa,,unknown,unknown
-VOGOŠCA,visa,,unknown,unknown
-VISOKO,visa,,unknown,unknown
-VITEZ,visa,,unknown,unknown
-TRAVNIK,visa,,unknown,unknown
-BIHAC,visa,,unknown,unknown
-KAKANJ,visa,,unknown,unknown
-ZENICA,visa,,unknown,unknown
-CAZIN,visa,,unknown,unknown
-SANSKI MOST,visa,,unknown,unknown
-ŽEPCE,visa,,unknown,unknown
-BANOVICI,visa,,unknown,unknown
-TEŠANJ,visa,,unknown,unknown
-TESANJ,visa,,unknown,unknown
-ZIVINICE,visa,,unknown,unknown
-LUKAVAC,visa,,unknown,unknown
-TUZLA,visa,,unknown,unknown
-GRACANICA,visa,,unknown,unknown
-GRADACAC,visa,,unknown,unknown
-GRADAČAC,visa,,unknown,unknown
-BRCKO,visa,,unknown,unknown
-ORASJE,visa,,unknown,unknown
-Trebinje,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Bijeljina,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Gacko,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Ljubinje,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Brcko,western_union,,unknown,ASA BANKA DD SARAJEVO
-Pale,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Orasje,western_union,,unknown,ASA BANKA DD SARAJEVO
-Zivinice,western_union,,unknown,NOVA BANKA FIL ZIVINICE
-Tuzla,western_union,,unknown,ASA BANKA DD SARAJEVO
-Sarajevo,western_union,,unknown,ASA BANKA DD SARAJEVO
-Istocno Sarajevo,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Lukavac,western_union,,unknown,ASA BANKA DD SARAJEVO
-Banovici,western_union,,unknown,ASA BANKA DD SARAJEVO
-Gradacac,western_union,,unknown,ASA BANKA DD SARAJEVO
-Mostar,western_union,,unknown,ASA BANKA DD SARAJEVO
-Modrica,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Visoko,western_union,,unknown,ASA BANKA DD SARAJEVO
-Siroki Brijeg,western_union,,unknown,ASA BANKA DD SARAJEVO
-Kakanj,western_union,,unknown,ASA BANKA DD SARAJEVO
-Doboj,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Tesanj,western_union,,unknown,ASA BANKA DD SARAJEVO
-Zenica,western_union,,unknown,ASA BANKA DD SARAJEVO
-Derventa,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Brod,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Vitez,western_union,,unknown,ASA BANKA DD SARAJEVO
-Teslic,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Travnik,western_union,,unknown,ASA BANKA DD SARAJEVO
-Srbac,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Prnjavor,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Gradiska,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Laktasi,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Trn,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Banja Luka,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Kozarska Dubica,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Prijedor,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Sanski Most,western_union,,unknown,ASA BANKA DD SARAJEVO
-Novi Grad,western_union,,unknown,ATOS BANK AD BANJA LUKA
-Cazin,western_union,,unknown,ASA BANKA DD SARAJEVO
-Bihac,western_union,,unknown,ASA BANKA DD SARAJEVO
+Sarajevo,audi,"=""71000""",Porsche Sarajevo
+Tuzla,audi,"=""75000""",INTER AUTO
+Mostar,audi,"=""88000""",MRM MOSTAR
+Bihac,audi,"=""77000""",BERLINA
+unknown,ich_tanke_strom,unknown,unknown
+Nova Bila,mercedes_benz,"=""72276""","""LAŠVA-KOMERC"" d.o.o. Nova Bila, Travnik"
+Mostar,mercedes_benz,"=""88000""",AUTO LIJANOVIĆI d.o.o. Mostar
+Ilidža,mercedes_benz,"=""71210""","STARLINE Društvo za trgovinu, promet i usluge d.o.o. Sarajevo"
+Živinice,mercedes_benz,"=""75270""",STAR-CENTAR d.o.o. Živinice
+unknown,pepco,unknown,Pepco
+Kanton Sarajevo,pepco,unknown,Pepco
+Hercegovacko-Bosanski Kanton,pepco,unknown,Pepco
+CAPLJINA,visa,"=""88300""",unknown
+LJUBUŠKI,visa,"=""88320""",unknown
+CITLUK,visa,"=""88266""",unknown
+MOSTAR,visa,unknown,unknown
+BLAGAJ,visa,"=""88201""",unknown
+SIROKI BRIJEG,visa,"=""88220""",unknown
+TOMISLAVGRAD,visa,"=""80240""",unknown
+DRVAR,visa,"=""80260""",unknown
+SARAJEVO,visa,"=""71000""",unknown
+ILIDZA,visa,"=""71000""",unknown
+DONJI VAKUF,visa,unknown,unknown
+ILIDŽA,visa,"=""71000""",unknown
+KISELJAK,visa,unknown,unknown
+VOGOSCA,visa,"=""71320""",unknown
+STARI GRAD,visa,"=""71000""",unknown
+VOGOŠCA,visa,"=""71320""",unknown
+VISOKO,visa,"=""71300""",unknown
+VITEZ,visa,"=""72250""",unknown
+TRAVNIK,visa,"=""72270""",unknown
+BIHAC,visa,"=""77000""",unknown
+KAKANJ,visa,"=""72240""",unknown
+ZENICA,visa,"=""72000""",unknown
+CAZIN,visa,"=""77220""",unknown
+SANSKI MOST,visa,"=""79260""",unknown
+ŽEPCE,visa,"=""72230""",unknown
+BANOVICI,visa,"=""75290""",unknown
+TEŠANJ,visa,"=""74260""",unknown
+TESANJ,visa,"=""74260""",unknown
+ZIVINICE,visa,"=""75270""",unknown
+LUKAVAC,visa,"=""75300""",unknown
+TUZLA,visa,"=""75000""",unknown
+GRACANICA,visa,"=""75320""",unknown
+GRADACAC,visa,"=""76250""",unknown
+GRADAČAC,visa,"=""76250""",unknown
+BRCKO,visa,"=""76100""",unknown
+ORASJE,visa,"=""76270""",unknown
+Trebinje,western_union,"=""89101""",ATOS BANK AD BANJA LUKA
+Bijeljina,western_union,"=""76300""",ATOS BANK AD BANJA LUKA
+Gacko,western_union,"=""89240""",ATOS BANK AD BANJA LUKA
+Ljubinje,western_union,"=""88380""",ATOS BANK AD BANJA LUKA
+Brcko,western_union,"=""76100""",ASA BANKA DD SARAJEVO
+Pale,western_union,"=""71420""",ATOS BANK AD BANJA LUKA
+Orasje,western_union,"=""76270""",ASA BANKA DD SARAJEVO
+Zivinice,western_union,"=""75270""",NOVA BANKA FIL ZIVINICE
+Tuzla,western_union,"=""75000""",ASA BANKA DD SARAJEVO
+Sarajevo,western_union,"=""71210""",ASA BANKA DD SARAJEVO
+Istocno Sarajevo,western_union,"=""71123""",ATOS BANK AD BANJA LUKA
+Lukavac,western_union,"=""75300""",ASA BANKA DD SARAJEVO
+Banovici,western_union,"=""75290""",ASA BANKA DD SARAJEVO
+Gradacac,western_union,"=""76250""",ASA BANKA DD SARAJEVO
+Mostar,western_union,"=""88000""",ASA BANKA DD SARAJEVO
+Modrica,western_union,"=""74480""",ATOS BANK AD BANJA LUKA
+Visoko,western_union,"=""75000""",ASA BANKA DD SARAJEVO
+Siroki Brijeg,western_union,"=""88220""",ASA BANKA DD SARAJEVO
+Kakanj,western_union,"=""72240""",ASA BANKA DD SARAJEVO
+Doboj,western_union,"=""74000""",ATOS BANK AD BANJA LUKA
+Tesanj,western_union,"=""74264""",ASA BANKA DD SARAJEVO
+Zenica,western_union,"=""72000""",ASA BANKA DD SARAJEVO
+Derventa,western_union,"=""74400""",ATOS BANK AD BANJA LUKA
+Brod,western_union,"=""74450""",ATOS BANK AD BANJA LUKA
+Vitez,western_union,"=""72250""",ASA BANKA DD SARAJEVO
+Teslic,western_union,"=""74270""",ATOS BANK AD BANJA LUKA
+Travnik,western_union,"=""72270""",ASA BANKA DD SARAJEVO
+Srbac,western_union,"=""78420""",ATOS BANK AD BANJA LUKA
+Prnjavor,western_union,"=""78430""",ATOS BANK AD BANJA LUKA
+Gradiska,western_union,"=""78400""",ATOS BANK AD BANJA LUKA
+Laktasi,western_union,"=""78250""",ATOS BANK AD BANJA LUKA
+Trn,western_union,"=""78252""",ATOS BANK AD BANJA LUKA
+Banja Luka,western_union,"=""78000""",ATOS BANK AD BANJA LUKA
+Kozarska Dubica,western_union,"=""79240""",ATOS BANK AD BANJA LUKA
+Prijedor,western_union,"=""79901""",ATOS BANK AD BANJA LUKA
+Sanski Most,western_union,unknown,ASA BANKA DD SARAJEVO
+Novi Grad,western_union,"=""79220""",ATOS BANK AD BANJA LUKA
+Cazin,western_union,"=""77220""",ASA BANKA DD SARAJEVO
+Bihac,western_union,"=""77000""",ASA BANKA DD SARAJEVO

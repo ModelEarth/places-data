@@ -1,53 +1,62 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-2472,anytime_fitness,Anytime Fitness,,Church Point,LA,,US,+1 337-684-0045,https://www.anytimefitness.com/gyms/2472/church-point-la-70525/,,Anytime Fitness,Q4778364
-162795,bluerhino,Family Dollar #02562,,Church Point,LA,,US,+1 337-306-2449,,,Blue Rhino,Q65681213
-209762,chevron,Chevron Station #209762,122 E PLAQUEMINE,CHURCH POINT,LA,,US,,,,Chevron,Q319642
-308681,chevron,Chevron Station #308681,1038 PEACH BLOOM HWY,CHURCH POINT,LA,,US,+1 337-684-6164,,,Chevron,Q319642
-22562,family_dollar_us,FAMILY DOLLAR #2562,,Church Point,LA,,US,+1 337-227-5008,https://www.familydollar.com/locations/la/church-point/22562/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
-https://office.jacksonhewitt.com/#27580270,jackson_hewitt,Jackson Hewitt,,Church Point,LA,,US,+1 337-381-0584,https://office.jacksonhewitt.com/tax-preparation-services-locations/en/la/church-point/114-e-plaquemine-street/19092,Mo-Sa 10:00-19:00; Su 13:00-17:00,Jackson Hewitt,Q6117132
-2463,mightyflame,LEGERS COUNTRY MARKET,,CHURCH POINT,LA,,US,+1 337-873-8858,,,Mighty Flame,
-2471,mightyflame,LEWISBURG GROCERY,,CHURCH POINT,LA,,US,+1 337-678-3200,,,Mighty Flame,
-https://locations.oreillyauto.com/la/churchpoint/check-engine-light-testing-6458.html,oreilly,Your Church Point O'Reilly Auto Parts Store,,Church Point,LA,,US,+1 337-684-1120,https://locations.oreillyauto.com/la/churchpoint/check-engine-light-testing-6458.html,Mo-Sa 07:00-21:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/la/churchpoint/wiper-installation-6458.html,oreilly,Your Church Point O'Reilly Auto Parts Store,,Church Point,LA,,US,+1 337-684-1120,https://locations.oreillyauto.com/la/churchpoint/wiper-installation-6458.html,Mo-Sa 07:00-21:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/la/churchpoint/battery-testing-6458.html,oreilly,Your Church Point O'Reilly Auto Parts Store,,Church Point,LA,,US,+1 337-684-1120,https://locations.oreillyauto.com/la/churchpoint/battery-testing-6458.html,Mo-Sa 07:00-21:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/la/churchpoint/autopartes-6458.html,oreilly,O'Reilly Auto Parts,,Church Point,LA,,US,+1 337-684-1120,https://locations.oreillyauto.com/la/churchpoint/autopartes-6458.html,Mo-Sa 07:00-21:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
-492,piggly_wiggly_us,Piggly Wiggly,,Church Point,LA,,US,+1 337-684-3315,,,Piggly Wiggly,Q3388303
-https://restaurants.subway.com/#14905340,subway,Subway,,Church Point Acadia,LA,,US,+1 337-684-7827,https://restaurants.subway.com/united-states/la/church-point/813-c-south-main-st,Mo-Su 08:00-21:00,Subway,Q244457
-1358036,usps,CHURCH POINT,,CHURCH POINT,LA,,US,+1 337-684-0175,,Mo-Fr 09:00-16:00; Sa 09:00-12:00,United States Postal Service,Q668687
-7052500004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,739 S MAIN ST,CHURCH POINT,LA,,US,,,,United States Postal Service,Q668687
-7052500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,739 S MAIN ST,CHURCH POINT,LA,,US,,,,United States Postal Service,Q668687
-7052500009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,739 S MAIN ST,CHURCH POINT,LA,,US,,,,United States Postal Service,Q668687
-7052500011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,739 S MAIN ST,CHURCH POINT,LA,,US,,,,United States Postal Service,Q668687
-,visa,,,SCOTT,LA,,US,,,,,
-,visa,,,SCOTT,LA,,US,,,,,
-,visa,,,SCOTT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHRUCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCHPOINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CHURCH POINT,LA,,US,,,,,
-,visa,,,CROWLEY,LA,,US,,,,,
+2472,anytime_fitness,Anytime Fitness,,Church Point,LA,70525,US,+1 337-684-0045,https://www.anytimefitness.com/gyms/2472/church-point-la-70525/,,Anytime Fitness,Q4778364
+162795,bluerhino,Family Dollar #02562,,Church Point,LA,70525,US,+1 337-306-2449,,,Blue Rhino,Q65681213
+386006,chevron,Chevron Station #386006,8019 GRAND PRAIRIE HWY,CHURCH POINT (MIRE),LA,70525,US,+1 337-692-0711,,,Chevron,Q319642
+209762,chevron,Chevron Station #209762,122 E PLAQUEMINE,CHURCH POINT,LA,70525,US,,,,Chevron,Q319642
+302072,chevron,Texaco Station #302072,620 W CANAL ST,CHURCH POINT,LA,70525,US,+1 337-684-3127,,,Chevron,Q319642
+308681,chevron,Chevron Station #308681,1038 PEACH BLOOM HWY,CHURCH POINT,LA,70525,US,+1 337-684-6164,,,Chevron,Q319642
+610,dollar_general,Dollar General,,Church Point,LA,70525,US,+1 337-541-1490,https://www.dollargeneral.com/store-directory/la/church-point/610,Mo-Su 08:00-22:00,Dollar General,Q145168
+22608,dollar_general,Dollar General,,Church Point,LA,70525,US,+1 337-516-0774,https://www.dollargeneral.com/store-directory/la/church-point/22608,Mo-Su 08:00-22:00,Dollar General,Q145168
+22562,family_dollar_us,FAMILY DOLLAR #2562,,Church Point,LA,70525,US,+1 337-227-5008,https://www.familydollar.com/locations/la/church-point/22562/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
+https://office.jacksonhewitt.com/#27580270,jackson_hewitt,Jackson Hewitt,,Church Point,LA,70525,US,+1 337-381-0584,https://office.jacksonhewitt.com/tax-preparation-services-locations/en/la/church-point/114-e-plaquemine-street/19092,Mo-Sa 10:00-19:00; Su 13:00-17:00,Jackson Hewitt,Q6117132
+2463,mightyflame,LEGERS COUNTRY MARKET,,CHURCH POINT,LA,70525,US,+1 337-873-8858,,,Mighty Flame,
+2471,mightyflame,LEWISBURG GROCERY,,CHURCH POINT,LA,70525,US,+1 337-678-3200,,,Mighty Flame,
+65381353,moneygram,SMART MONEY FINANCIAL CENTER,,CHURCH POINT,LA,70525,US,+1 337-684-3131,,Mo-Fr 09:00-18:00; Sa-Su 00:00-24:00,MoneyGram,Q1944412
+https://locations.oreillyauto.com/la/churchpoint/check-engine-light-testing-6458.html,oreilly,Your Church Point O'Reilly Auto Parts Store,,Church Point,LA,70525,US,+1 337-684-1120,https://locations.oreillyauto.com/la/churchpoint/check-engine-light-testing-6458.html,Mo-Sa 07:00-21:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/la/churchpoint/wiper-installation-6458.html,oreilly,Your Church Point O'Reilly Auto Parts Store,,Church Point,LA,70525,US,+1 337-684-1120,https://locations.oreillyauto.com/la/churchpoint/wiper-installation-6458.html,Mo-Sa 07:00-21:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/la/churchpoint/battery-testing-6458.html,oreilly,Your Church Point O'Reilly Auto Parts Store,,Church Point,LA,70525,US,+1 337-684-1120,https://locations.oreillyauto.com/la/churchpoint/battery-testing-6458.html,Mo-Sa 07:00-21:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/la/churchpoint/autopartes-6458.html,oreilly,O'Reilly Auto Parts,,Church Point,LA,70525,US,+1 337-684-1120,https://locations.oreillyauto.com/la/churchpoint/autopartes-6458.html,Mo-Sa 07:00-21:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
+492,piggly_wiggly_us,Piggly Wiggly,,Church Point,LA,70525,US,+1 337-684-3315,,,Piggly Wiggly,Q3388303
+10089568,shell,249 S MAIN ST,,CHURCH POINT,LA,70525,US,+1 337-233-3058,https://find.shell.com/us/fuel/10089568-249-s-main-st,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14905340,subway,Subway,,Church Point Acadia,LA,70525,US,+1 337-684-7827,https://restaurants.subway.com/united-states/la/church-point/813-c-south-main-st,Mo-Su 08:00-21:00,Subway,Q244457
+1358036,usps,CHURCH POINT,,CHURCH POINT,LA,70525,US,+1 337-684-0175,,Mo-Fr 09:00-16:00; Sa 09:00-12:00,United States Postal Service,Q668687
+7052500004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,739 S MAIN ST,CHURCH POINT,LA,70525,US,,,,United States Postal Service,Q668687
+7052500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,739 S MAIN ST,CHURCH POINT,LA,70525,US,,,,United States Postal Service,Q668687
+7052500009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,739 S MAIN ST,CHURCH POINT,LA,70525,US,,,,United States Postal Service,Q668687
+7052500011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,739 S MAIN ST,CHURCH POINT,LA,70525,US,,,,United States Postal Service,Q668687
+,visa,,,SCOTT,LA,70525,US,,,,,
+,visa,,,SCOTT,LA,70525,US,,,,,
+,visa,,,SCOTT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHRUCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCHPOINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CHURCH POINT,LA,70525,US,,,,,
+,visa,,,CROWLEY,LA,70525,US,,,,,
+ccf87877b2bb10fa0db723a1f2eddc6e,western_union,PIGGLY WIGGLY OF CHURCH PT,,Church Point,LA,70525,US,+1 337-684-3315,https://location.westernunion.com/us/la/church-point/ccf87877b2bb10fa0db723a1f2eddc6e,Mo-Su 06:00-21:00,Western Union,Q861042
+048372883f1ba3fc7aef2b84f5621ea8,western_union,ROD'S THRIFT T MART #365,,Church Point,LA,70525,US,+1 337-684-5040,https://location.westernunion.com/us/la/church-point/048372883f1ba3fc7aef2b84f5621ea8,Mo-Sa 07:00-20:00; Su 07:00-19:00,Western Union,Q861042

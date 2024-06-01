@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-TR475494,adidas,"adidas Outlet Store Istanbul, Gen Ali Riza Gurcan Caddesi Merter",,İstanbul,34,,TR,+90 212 482 05 73,https://www.adidas.co.uk/storefront/TR475494-i̇stanbul-gen-ali-riza-gurcan-caddesi-merter-312-adidas-outlet-store-istanbul-gen-ali-riza-gurcan-caddesi-merter,,Adidas,Q3895
-10048825,shell,ZEYTİNBURNU MERKEZ.,,ZEYTİNBURNU İSTANBUL,Istanbul,,TR,+90 212 546 84 83,https://find.shell.com/tr/fuel/10048825-zeytinburnu-merkez,,Shell,Q110716465
-1021841,starbucks_eu,A Ofis Topkapi,"Yedikule cirpici yolu Zeytinburnu, 34010 Istanbul",Istanbul,Istanbul,,TR,,,,Starbucks,Q37158
+TR475494,adidas,"adidas Outlet Store Istanbul, Gen Ali Riza Gurcan Caddesi Merter",,İstanbul,34,34010,TR,+90 212 482 05 73,https://www.adidas.co.uk/storefront/TR475494-i̇stanbul-gen-ali-riza-gurcan-caddesi-merter-312-adidas-outlet-store-istanbul-gen-ali-riza-gurcan-caddesi-merter,,Adidas,Q3895
+10048825,shell,ZEYTİNBURNU MERKEZ.,,ZEYTİNBURNU İSTANBUL,Istanbul,34010,TR,+90 212 546 84 83,https://find.shell.com/tr/fuel/10048825-zeytinburnu-merkez,,Shell,Q110716465
+1021841,starbucks_eu,A Ofis Topkapi,"Yedikule cirpici yolu Zeytinburnu, 34010 Istanbul",Istanbul,Istanbul,34010,TR,,,,Starbucks,Q37158

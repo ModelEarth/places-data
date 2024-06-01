@@ -1,45 +1,57 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://stores.advanceautoparts.com/tx/san-antonio/2619-nogalitos,advance_auto_parts_us,Advance Auto Parts,,San Antonio,TX,,US,+1 210-923-7755,https://stores.advanceautoparts.com/tx/san-antonio/2619-nogalitos,Mo-Sa 07:30-21:00; Su 09:00-20:00,Advance Auto Parts,Q4686051
-237946,bluerhino,Circle K #2741018,,San Antonio,TX,,US,+1 210-922-8828,,,Blue Rhino,Q65681213
-155454,bluerhino,Walgreens #2943,,San Antonio,TX,,US,+1 210-533-7773,,,Blue Rhino,Q65681213
-89616,citi,ATM Walgreens,,San Antonio,TX,,US,,,,Citibank,Q857063
-https://local.fedex.com/#25207413,fedex,,,San Antonio,TX,,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/san-antonio/bfvej,,FedEx,Q459477
-43010,h_r_block,H&R Block,,San Antonio,TX,,US,+1 210-927-9817,https://www.hrblock.com/local-tax-offices/texas/san-antonio/3330-nogalitos/43010/,,H&R Block,Q5627799
-https://locations.jackinthebox.com/us/tx/san-antonio/3706-s-zarzamora-st,jackinthebox,Jack in the Box,,San Antonio,TX,,US,+1 210-699-4490,https://locations.jackinthebox.com/us/tx/san-antonio/3706-s-zarzamora-st,Mo-Su 04:00-04:00,Jack in the Box,Q1538507
-https://office.jacksonhewitt.com/#27578396,jackson_hewitt,Jackson Hewitt,,San Antonio,TX,,US,+1 210-780-3230,https://office.jacksonhewitt.com/tax-preparation-services-locations/en/tx/san-antonio/3226-nogalitos/16880,Mo-Sa 11:00-19:00; Su 12:00-16:00,Jackson Hewitt,Q6117132
-https://locations.oreillyauto.com/tx/sanantonio/check-engine-light-testing-587.html,oreilly,Your San Antonio O'Reilly Auto Parts Store,,San Antonio,TX,,US,+1 210-532-1414,https://locations.oreillyauto.com/tx/sanantonio/check-engine-light-testing-587.html,Mo-Sa 07:00-22:00; Su 07:30-21:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/tx/sanantonio/wiper-installation-587.html,oreilly,Your San Antonio O'Reilly Auto Parts Store,,San Antonio,TX,,US,+1 210-532-1414,https://locations.oreillyauto.com/tx/sanantonio/wiper-installation-587.html,Mo-Sa 07:00-22:00; Su 07:30-21:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/tx/sanantonio/battery-testing-587.html,oreilly,Your San Antonio O'Reilly Auto Parts Store,,San Antonio,TX,,US,+1 210-532-1414,https://locations.oreillyauto.com/tx/sanantonio/battery-testing-587.html,Mo-Sa 07:00-22:00; Su 07:30-21:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/tx/sanantonio/autopartes-587.html,oreilly,Tu tienda O'Reilly Auto Parts en San Antonio,,San Antonio,TX,,US,+1 210-532-1414,https://locations.oreillyauto.com/tx/sanantonio/autopartes-587.html,Mo-Sa 07:00-22:00; Su 07:30-21:00,O'Reilly Auto Parts,Q7071951
-https://restaurants.subway.com/#14905068,subway,Subway,,San Antonio Bexar,TX,,US,+1 210-533-5453,https://restaurants.subway.com/united-states/tx/san-antonio/1911-nogalitos-st,Mo-Fr 09:00-22:00; Sa-Su 09:00-21:00,Subway,Q244457
-7822500003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3414 NOGALITOS,SAN ANTONIO,TX,,US,,,,United States Postal Service,Q668687
-0000032146,valero,Theo Valero,,San Antonio,TX,,US,+1 210-532-4126,https://locations.valero.com/en-us/LocationDetails/Index/606-W-THEO-AVENUE/0000032146,,Valero,Q1283291
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO ,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-https://www.walgreens.com/locator/walgreens-2710+nogalitos-san+antonio-tx-78225/id=2943,walgreens,Walgreens,,San Antonio,TX,,US,+1 210-533-7773,https://www.walgreens.com/locator/walgreens-2710+nogalitos-san+antonio-tx-78225/id=2943,Mo-Su 08:00-21:00,Walgreens,Q1591889
-1600,world_finance_us,,"3226 Nogalitos Ste 102, San Antonio, TX, 78225",San Antonio,TX,,US,+1 210-688-4479,https://www.loansbyworld.com/branches/branch-1600,Mo-Fr 09:00-17:30; Sa 09:00-12:00,World Finance,Q3569971
+https://stores.advanceautoparts.com/tx/san-antonio/2619-nogalitos,advance_auto_parts_us,Advance Auto Parts,,San Antonio,TX,78225,US,+1 210-923-7755,https://stores.advanceautoparts.com/tx/san-antonio/2619-nogalitos,Mo-Sa 07:30-21:00; Su 09:00-20:00,Advance Auto Parts,Q4686051
+237946,bluerhino,Circle K #2741018,,San Antonio,TX,78225,US,+1 210-922-8828,,,Blue Rhino,Q65681213
+155454,bluerhino,Walgreens #2943,,San Antonio,TX,78225,US,+1 210-533-7773,,,Blue Rhino,Q65681213
+89616,citi,ATM Walgreens,,San Antonio,TX,78225,US,,,,Citibank,Q857063
+d0441509-2f3f-4b13-aa66-f94448fadb27,dairy_queen_us,3301 Nogalitos,,San Antonio,TX,78225,US,+1 210-927-5097,https://www.dairyqueen.com/locations/tx/san-antonio/3301-nogalitos/4350,,DQ Grill & Chill,Q1141226
+10753,dollar_general,Dollar General,,San Antonio,TX,78225,US,+1 210-729-6540,https://www.dollargeneral.com/store-directory/tx/san-antonio/10753,Mo-Su 08:00-21:00,Dollar General,Q145168
+https://local.fedex.com/#25207413,fedex,,,San Antonio,TX,78225,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/san-antonio/bfvej,,FedEx,Q459477
+43010,h_r_block,H&R Block,,San Antonio,TX,78225,US,+1 210-927-9817,https://www.hrblock.com/local-tax-offices/texas/san-antonio/3330-nogalitos/43010/,,H&R Block,Q5627799
+https://locations.jackinthebox.com/us/tx/san-antonio/3706-s-zarzamora-st,jackinthebox,Jack in the Box,,San Antonio,TX,78225,US,+1 210-699-4490,https://locations.jackinthebox.com/us/tx/san-antonio/3706-s-zarzamora-st,Mo-Su 04:00-04:00,Jack in the Box,Q1538507
+https://office.jacksonhewitt.com/#27578396,jackson_hewitt,Jackson Hewitt,,San Antonio,TX,78225,US,+1 210-780-3230,https://office.jacksonhewitt.com/tax-preparation-services-locations/en/tx/san-antonio/3226-nogalitos/16880,Mo-Sa 11:00-19:00; Su 12:00-16:00,Jackson Hewitt,Q6117132
+44233341,moneygram,ACE CASH EXPRESS - #1508,,SAN ANTONIO,TX,78225,US,+1 210-531-8737,,Mo-Th 09:00-19:00; Fr 09:00-20:00; Sa 09:00-17:00; Su 00:00-24:00,MoneyGram,Q1944412
+https://locations.oreillyauto.com/tx/sanantonio/check-engine-light-testing-587.html,oreilly,Your San Antonio O'Reilly Auto Parts Store,,San Antonio,TX,78225,US,+1 210-532-1414,https://locations.oreillyauto.com/tx/sanantonio/check-engine-light-testing-587.html,Mo-Sa 07:00-22:00; Su 07:30-21:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/tx/sanantonio/wiper-installation-587.html,oreilly,Your San Antonio O'Reilly Auto Parts Store,,San Antonio,TX,78225,US,+1 210-532-1414,https://locations.oreillyauto.com/tx/sanantonio/wiper-installation-587.html,Mo-Sa 07:00-22:00; Su 07:30-21:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/tx/sanantonio/battery-testing-587.html,oreilly,Your San Antonio O'Reilly Auto Parts Store,,San Antonio,TX,78225,US,+1 210-532-1414,https://locations.oreillyauto.com/tx/sanantonio/battery-testing-587.html,Mo-Sa 07:00-22:00; Su 07:30-21:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/tx/sanantonio/autopartes-587.html,oreilly,Tu tienda O'Reilly Auto Parts en San Antonio,,San Antonio,TX,78225,US,+1 210-532-1414,https://locations.oreillyauto.com/tx/sanantonio/autopartes-587.html,Mo-Sa 07:00-22:00; Su 07:30-21:00,O'Reilly Auto Parts,Q7071951
+https://restaurants.subway.com/#14905068,subway,Subway,,San Antonio Bexar,TX,78225,US,+1 210-533-5453,https://restaurants.subway.com/united-states/tx/san-antonio/1911-nogalitos-st,Mo-Fr 09:00-22:00; Sa-Su 09:00-21:00,Subway,Q244457
+7822500003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3414 NOGALITOS,SAN ANTONIO,TX,78225,US,,,,United States Postal Service,Q668687
+0000020025,valero,VALERO 2740025,,SAN ANTONIO,TX,78225,US,+1 210-922-7611,https://locations.valero.com/en-us/LocationDetails/Index/2601-NOGALITOS-ST/0000020025,24/7,Valero,Q1283291
+0000032146,valero,Theo Valero,,San Antonio,TX,78225,US,+1 210-532-4126,https://locations.valero.com/en-us/LocationDetails/Index/606-W-THEO-AVENUE/0000032146,,Valero,Q1283291
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO ,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+,visa,,,SAN ANTONIO,TX,78225,US,,,,,
+https://www.walgreens.com/locator/walgreens-2710+nogalitos-san+antonio-tx-78225/id=2943,walgreens,Walgreens,,San Antonio,TX,78225,US,+1 210-533-7773,https://www.walgreens.com/locator/walgreens-2710+nogalitos-san+antonio-tx-78225/id=2943,Mo-Su 08:00-21:00,Walgreens,Q1591889
+f3b92450e55f20629f8fdbbac3a638e2,western_union,CIRCLE K #1018,,San Antonio,TX,78225,US,+1 210-922-8828,https://location.westernunion.com/us/tx/san-antonio/f3b92450e55f20629f8fdbbac3a638e2,,Western Union,Q861042
+f74ed56a8027e1a32388df1140107795,western_union,CIRCLE K #0025,,San Antonio,TX,78225,US,+1 210-922-7611,https://location.westernunion.com/us/tx/san-antonio/f74ed56a8027e1a32388df1140107795,,Western Union,Q861042
+0c450138681a5725c65994ec9d6bf218,western_union,WALGREENS #2943,,San Antonio,TX,78225,US,+1 210-533-7773,https://location.westernunion.com/us/tx/san-antonio/0c450138681a5725c65994ec9d6bf218,Mo-Su 08:00-21:00,Western Union,Q861042
+1600,world_finance_us,,"3226 Nogalitos Ste 102, San Antonio, TX, 78225",San Antonio,TX,78225,US,+1 210-688-4479,https://www.loansbyworld.com/branches/branch-1600,Mo-Fr 09:00-17:30; Sa 09:00-12:00,World Finance,Q3569971

@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-11634826,shell,MIGROL SERVICE ZWINGEN.,,ZWINGEN,Basel Land,,CH,+41 61 761 84 10,https://find.shell.com/ch/fuel/11634826-migrol-service-zwingen,24/7,Shell,Q110716465
-223-00076,skoda,"hoffmann automobile ag, Zweigniederlassung Zwingen",,,BL,,CH,,,,Skoda,Q29637
-,visa,,,ZWINGEN,BL,,CH,,,,,
-,visa,,,ZWINGEN,BL,,CH,,,,,
+11634826,shell,MIGROL SERVICE ZWINGEN.,,ZWINGEN,Basel Land,4222,CH,+41 61 761 84 10,https://find.shell.com/ch/fuel/11634826-migrol-service-zwingen,24/7,Shell,Q110716465
+223-00076,skoda,"hoffmann automobile ag, Zweigniederlassung Zwingen",,,BL,4222,CH,,,,Skoda,Q29637
+,visa,,,ZWINGEN,BL,4222,CH,,,,,
+,visa,,,ZWINGEN,BL,4222,CH,,,,,

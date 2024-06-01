@@ -1,14 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-00PV007511,q8_italia,Q8 Easy,,SPERONE,AV,,IT,,,,Q8 Easy,Q1806948
-00PV007505,q8_italia,Q8,,SAN MICHELE DI SERINO,AV,,IT,,,,Q8,Q1634762
-00PV008222,q8_italia,Q8,,DOMICELLA,AV,,IT,,,,Q8,Q1634762
-00PV008206,q8_italia,Q8,,CONTRADA,AV,,IT,,,,Q8,Q1634762
-,visa,,,MARZANO DI NOLA,AV,,IT,,,,,
-,visa,,,PAGO DEL VALLO DI LAURO,AV,,IT,,,,,
-,visa,,,FORINO,AV,,IT,,,,,
-,visa,,,CONTRADA,AV,,IT,,,,,
-,visa,,,SAN MICHELE DI SERINO,AV,,IT,,,,,
-,visa,,,SPERONE,AV,,IT,,,,,
-,visa,,,AIELLO DEL SABATO,AV,,IT,,,,,
-777356a5b22b8ebbfa3501918d9ee952,western_union,BARBATO NICOLA,,Forino,AVELLINO,,IT,+39 0825 762402,https://location.westernunion.com/it/avellino/forino/777356a5b22b8ebbfa3501918d9ee952,Mo-Sa 08:00-22:30; Su 09:00-22:00,Western Union,Q861042
-6c4937421f51f63ba4b92e1ee7700403,western_union,SANTELLA IMMACOLATA,,Marzano Di Nola,AVELLINO,,IT,+39 081 825 5458,https://location.westernunion.com/it/avellino/marzano-di-nola/6c4937421f51f63ba4b92e1ee7700403,Mo-Sa 07:00-20:00; Su 07:00-13:00,Western Union,Q861042
+00PV007511,q8_italia,Q8 Easy,,SPERONE,AV,83020,IT,,,,Q8 Easy,Q1806948
+00PV007505,q8_italia,Q8,,SAN MICHELE DI SERINO,AV,83020,IT,,,,Q8,Q1634762
+00PV008222,q8_italia,Q8,,DOMICELLA,AV,83020,IT,,,,Q8,Q1634762
+00PV008206,q8_italia,Q8,,CONTRADA,AV,83020,IT,,,,Q8,Q1634762
+,visa,,,MARZANO DI NOLA,AV,83020,IT,,,,,
+,visa,,,PAGO DEL VALLO DI LAURO,AV,83020,IT,,,,,
+,visa,,,FORINO,AV,83020,IT,,,,,
+,visa,,,CONTRADA,AV,83020,IT,,,,,
+,visa,,,SAN MICHELE DI SERINO,AV,83020,IT,,,,,
+,visa,,,SPERONE,AV,83020,IT,,,,,
+,visa,,,AIELLO DEL SABATO,AV,83020,IT,,,,,
+777356a5b22b8ebbfa3501918d9ee952,western_union,BARBATO NICOLA,,Forino,AVELLINO,83020,IT,+39 0825 762402,https://location.westernunion.com/it/avellino/forino/777356a5b22b8ebbfa3501918d9ee952,Mo-Sa 08:00-22:30; Su 09:00-22:00,Western Union,Q861042
+6c4937421f51f63ba4b92e1ee7700403,western_union,SANTELLA IMMACOLATA,,Marzano Di Nola,AVELLINO,83020,IT,+39 081 825 5458,https://location.westernunion.com/it/avellino/marzano-di-nola/6c4937421f51f63ba4b92e1ee7700403,Mo-Sa 07:00-20:00; Su 07:00-13:00,Western Union,Q861042

@@ -1,3 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-3803,coop_se,Coop Gamletull Halmstad,,Halmstad,,,SE,+46 10 745 02 50,https://www.coop.se/butiker-erbjudanden/coop/coop-gamletull-halmstad/,Mo-Su 07:00-23:00,Coop,Q15229319
-65e2c1c639b256001897d561,handelsbanken_se,Halmstad,,Halmstad,,,SE,+46 35 15 49 00,www.handelsbanken.se/halmstad,Mo-We 10:00-15:00; Th 10:00-18:00; Fr 10:00-15:00,Handelsbanken,Q1421630
+3803,coop_se,Coop Gamletull Halmstad,,Halmstad,,30227,SE,+46 10 745 02 50,https://www.coop.se/butiker-erbjudanden/coop/coop-gamletull-halmstad/,Mo-Su 07:00-23:00,Coop,Q15229319
+sweden#halmstad,ernst_young,EY,"Gamletullsgatan 12, floor 3",Halmstad,,30227,SE,+46 35 18 02 00,https://www.ey.com/locations/sweden#halmstad,,EY,Q489097
+65e2c1c639b256001897d561,handelsbanken_se,Halmstad,,Halmstad,,30227,SE,+46 35 15 49 00,www.handelsbanken.se/halmstad,Mo-We 10:00-15:00; Th 10:00-18:00; Fr 10:00-15:00,Handelsbanken,Q1421630

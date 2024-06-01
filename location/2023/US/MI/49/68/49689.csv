@@ -1,12 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-137782,bluerhino,Dublin EZ Mart #396 (Blarney Castle),,Dublin,MI,,US,+1 231-859-4771,,,Blue Rhino,Q65681213
-189183,bluerhino,Corner Express,,Wellston,MI,,US,+1 231-862-3755,,,Blue Rhino,Q65681213
-157082,marathon_petroleum_us,DUBLIN EZ MART,,WELLSTON,MI,,US,+1 231-859-4771,,,Marathon,Q458363
-155368,marathon_petroleum_us,CORNER EXPRESS,,WELLSTON,MI,,US,+1 231-862-3755,,,Marathon,Q458363
-1386886,usps,WELLSTON,,WELLSTON,MI,,US,+1 231-848-4424,,"Mo-Fr 08:00-12:00,13:00-15:00; Sa 09:00-10:00",United States Postal Service,Q668687
-4968900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,17114 6TH ST,WELLSTON,MI,,US,,,,United States Postal Service,Q668687
-4968900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,17114 6TH ST,WELLSTON,MI,,US,,,,United States Postal Service,Q668687
-4968900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,17114 6TH ST,WELLSTON,MI,,US,,,,United States Postal Service,Q668687
-,visa,,,WELLSTON,MI,,US,,,,,
-,visa,,,WELLSTON,MI,,US,,,,,
-,visa,,,WELLSTON,MI,,US,,,,,
+17690,ace_hardware,Dublin General Store,,Wellston,MI,49689,US,+1 231-859-4121,,Mo-Sa 09:00-19:00; Su 09:00-18:00,Ace Hardware,Q4672981
+137782,bluerhino,Dublin EZ Mart #396 (Blarney Castle),,Dublin,MI,49689,US,+1 231-859-4771,,,Blue Rhino,Q65681213
+189183,bluerhino,Corner Express,,Wellston,MI,49689,US,+1 231-862-3755,,,Blue Rhino,Q65681213
+12354,dollar_general,Dollar General,,Wellston,MI,49689,US,+1 231-577-6016,https://www.dollargeneral.com/store-directory/mi/wellston/12354,Mo-Su 08:00-22:00,Dollar General,Q145168
+157082,marathon_petroleum_us,DUBLIN EZ MART,,WELLSTON,MI,49689,US,+1 231-859-4771,,,Marathon,Q458363
+155368,marathon_petroleum_us,CORNER EXPRESS,,WELLSTON,MI,49689,US,+1 231-862-3755,,,Marathon,Q458363
+1386886,usps,WELLSTON,,WELLSTON,MI,49689,US,+1 231-848-4424,,"Mo-Fr 08:00-12:00,13:00-15:00; Sa 09:00-10:00",United States Postal Service,Q668687
+4968900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,17114 6TH ST,WELLSTON,MI,49689,US,,,,United States Postal Service,Q668687
+4968900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,17114 6TH ST,WELLSTON,MI,49689,US,,,,United States Postal Service,Q668687
+4968900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,17114 6TH ST,WELLSTON,MI,49689,US,,,,United States Postal Service,Q668687
+,visa,,,WELLSTON,MI,49689,US,,,,,
+,visa,,,WELLSTON,MI,49689,US,,,,,
+,visa,,,WELLSTON,MI,49689,US,,,,,
+,visa,,,WELLSTON,MI,49689,US,,,,,
+891a65882b4ee308303058e318350080,western_union,DOLLAR GENERAL #12354,,Wellston,MI,49689,US,+1 231-577-6016,https://location.westernunion.com/us/mi/wellston/891a65882b4ee308303058e318350080,Mo-Su 08:00-22:00,Western Union,Q861042

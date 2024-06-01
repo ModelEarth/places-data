@@ -1,14 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-202822,bluerhino,CASEY'S GENERAL STORE #1637,,DALLAS CITY,IL,,US,+1 217-852-6315,,,Blue Rhino,Q65681213
-127706,bp,BP,,Dallas City,IL,,US,1111111111,,Mo-Su 05:00-23:00,BP,Q152057
-18568,dollar_general,Dollar General,,Dallas City,IL,,US,+1 224-603-2830,https://www.dollargeneral.com/store-directory/il/dallas-city/18568,Mo-Su 08:00-21:00,Dollar General,Q145168
-1360196,usps,DALLAS CITY,,DALLAS CITY,IL,,US,+1 217-852-3516,,"Mo-Fr 09:30-11:00,13:00-16:00; Sa 09:45-11:00",United States Postal Service,Q668687
-6233000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,45 E 3RD ST,DALLAS CITY,IL,,US,,,,United States Postal Service,Q668687
-6233000006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,45 E 3RD ST,DALLAS CITY,IL,,US,,,,United States Postal Service,Q668687
-6233000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,45 E 3RD ST,DALLAS CITY,IL,,US,,,,United States Postal Service,Q668687
-,visa,,,DALLAS CITY,IL,,US,,,,,
-,visa,,,DALLAS CITY,IL,,US,,,,,
-,visa,,,DALLAS CITY,IL,,US,,,,,
-,visa,,,DALLAS CITY,IL,,US,,,,,
-,visa,,,DALLAS CITY,IL,,US,,,,,
-,visa,,,DALLAS CITY,IL,,US,,,,,
+202822,bluerhino,CASEY'S GENERAL STORE #1637,,DALLAS CITY,IL,62330,US,+1 217-852-6315,,,Blue Rhino,Q65681213
+127706,bp,BP,,Dallas City,IL,62330,US,1111111111,,Mo-Su 05:00-23:00,BP,Q152057
+18568,dollar_general,Dollar General,,Dallas City,IL,62330,US,+1 224-603-2830,https://www.dollargeneral.com/store-directory/il/dallas-city/18568,Mo-Su 08:00-21:00,Dollar General,Q145168
+1360196,usps,DALLAS CITY,,DALLAS CITY,IL,62330,US,+1 217-852-3516,,"Mo-Fr 09:30-11:00,13:00-16:00; Sa 09:45-11:00",United States Postal Service,Q668687
+6233000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,45 E 3RD ST,DALLAS CITY,IL,62330,US,,,,United States Postal Service,Q668687
+6233000006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,45 E 3RD ST,DALLAS CITY,IL,62330,US,,,,United States Postal Service,Q668687
+6233000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,45 E 3RD ST,DALLAS CITY,IL,62330,US,,,,United States Postal Service,Q668687
+,visa,,,DALLAS CITY,IL,62330,US,,,,,
+,visa,,,DALLAS CITY,IL,62330,US,,,,,
+,visa,,,DALLAS CITY,IL,62330,US,,,,,
+,visa,,,DALLAS CITY,IL,62330,US,,,,,
+,visa,,,DALLAS CITY,IL,62330,US,,,,,
+,visa,,,DALLAS CITY,IL,62330,US,,,,,
+,visa,,,DALLAS CITY,IL,62330,US,,,,,
+9adf384e999ca4e462cf9be93dfdf2b1,western_union,DOLLAR GENERAL #18568,,Dallas City,IL,62330,US,+1 224-603-2830,https://location.westernunion.com/us/il/dallas-city/9adf384e999ca4e462cf9be93dfdf2b1,Mo-Su 08:00-22:00,Western Union,Q861042

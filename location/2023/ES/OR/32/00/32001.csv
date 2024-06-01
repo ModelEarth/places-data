@@ -1,12 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1038489,alamo,Ourense Train Station,,Orense,OR,,ES,+34 988 37 36 40,,,ALAMO,Q1429287
-https://www.avis.com/en/locations/es/ourense/os5,avis,Avis Spain Ourense,,Ourense,Estacion Renfe,,ES,+34 988 37 27 31,https://www.avis.com/en/locations/es/ourense/os5,Mo-Sa 09:00-13:00,Avis,Q791136
-01211_1,bmw_group,Autogal,,Orense,Orense,,ES,+34 988 21 44 72,https://autogal.concesionariobmw.es,,BMW,Q26678
-396,gadisa_es,CASH OURENSE,,OURENSE,OURENSE,,ES,+34 988 21 32 42,,,Cash IFA,Q123369964
-727,gadisa_es,CLAUDIO EXPRESS V 21,,OURENSE,OURENSE,,ES,+34 988 21 56 49,,,Claudio,Q123369953
-325,gadisa_es,MERCADO,,Ourense,Ourense,,ES,+34 988 51 00 82,,,Gadis,Q114398305
-323,gadisa_es,RIO ARNOIA,,Ourense,Ourense,,ES,+34 988 51 00 19,,,Gadis,Q114398305
-327,gadisa_es,SAN ROSENDO,,Ourense,Ourense,,ES,+34 988 51 00 78,,,Gadis,Q114398305
-1038490,national,Ourense Train Station,,Orense,OR,,ES,+34 988 37 36 40,,,NATIONAL,Q1424142
-https://tiendas.vodafone.es/tiendas/orense/orense/vodafone-orense-vicente-risco,vodafone_es,Vodafone Orense - Vicente Risco,,Orense,Ourense,,ES,+34 607 10 02 17,https://tiendas.vodafone.es/tiendas/orense/orense/vodafone-orense-vicente-risco,"Mo-Fr 10:00-13:30,16:30-20:15; Sa 10:00-13:30",Vodafone,Q122141
-0c25dd637c9d473329638bb8195baf31,western_union,CORREOS Y TELEGRAFOS,,Ourense,ORENSE,,ES,+34 915 19 71 97,https://location.westernunion.com/es/orense/ourense/0c25dd637c9d473329638bb8195baf31,Mo-Fr 08:00-21:00; Sa 08:30-14:30,Western Union,Q861042
+1038489,alamo,Ourense Train Station,,Orense,OR,32001,ES,+34 988 37 36 40,,,ALAMO,Q1429287
+https://www.avis.com/en/locations/es/ourense/os5,avis,Avis Spain Ourense,,Ourense,Estacion Renfe,32001,ES,+34 988 37 27 31,https://www.avis.com/en/locations/es/ourense/os5,Mo-Sa 09:00-13:00,Avis,Q791136
+01211_1,bmw_group,Autogal,,Orense,Orense,32001,ES,+34 988 21 44 72,https://autogal.concesionariobmw.es,,BMW,Q26678
+396,gadisa_es,CASH OURENSE,,OURENSE,OURENSE,32001,ES,+34 988 21 32 42,,,Cash IFA,Q123369964
+727,gadisa_es,CLAUDIO EXPRESS V 21,,OURENSE,OURENSE,32001,ES,+34 988 21 56 49,,,Claudio,Q123369953
+325,gadisa_es,MERCADO,,Ourense,Ourense,32001,ES,+34 988 51 00 82,,,Gadis,Q114398305
+323,gadisa_es,RIO ARNOIA,,Ourense,Ourense,32001,ES,+34 988 51 00 19,,,Gadis,Q114398305
+327,gadisa_es,SAN ROSENDO,,Ourense,Ourense,32001,ES,+34 988 51 00 78,,,Gadis,Q114398305
+1038490,national,Ourense Train Station,,Orense,OR,32001,ES,+34 988 37 36 40,,,NATIONAL,Q1424142
+https://tiendas.vodafone.es/tiendas/orense/orense/vodafone-orense-vicente-risco,vodafone_es,Vodafone Orense - Vicente Risco,,Orense,Ourense,32001,ES,+34 607 10 02 17,https://tiendas.vodafone.es/tiendas/orense/orense/vodafone-orense-vicente-risco,"Mo-Fr 10:00-13:30,16:30-20:15; Sa 10:00-13:30",Vodafone,Q122141
+0c25dd637c9d473329638bb8195baf31,western_union,CORREOS Y TELEGRAFOS,,Ourense,ORENSE,32001,ES,+34 915 19 71 97,https://location.westernunion.com/es/orense/ourense/0c25dd637c9d473329638bb8195baf31,Mo-Fr 08:00-21:00; Sa 08:30-14:30,Western Union,Q861042

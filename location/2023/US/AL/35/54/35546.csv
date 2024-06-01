@@ -1,12 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-136835,bluerhino,Orgill #402917-Moore Auto Parts,,Berry,AL,,US,+1 205-689-4744,,,Blue Rhino,Q65681213
-377042,chevron,Chevron Station #377042,289 HWY 13 S.,BERRY,AL,,US,+1 205-689-4190,,,Chevron,Q319642
-380209,chevron,Texaco Station #380209,17810 HWY 18 E,BERRY,AL,,US,+1 205-689-4706,,,Chevron,Q319642
-6,piggly_wiggly_us,Piggly Wiggly,,Berry,AL,,US,+1 205-689-4566,,,Piggly Wiggly,Q3388303
-1354768,usps,BERRY,,BERRY,AL,,US,+1 205-689-4249,,"Mo-Tu 08:00-11:00,12:00-16:30; We 08:00-12:00; Th-Fr 08:00-11:00,12:00-16:30; Sa 08:00-10:30",United States Postal Service,Q668687
-3554600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,107 FEDERAL AVE,BERRY,AL,,US,,,,United States Postal Service,Q668687
-3554600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,107 FEDERAL AVE,BERRY,AL,,US,,,,United States Postal Service,Q668687
-3554600001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,107 FEDERAL AVE,BERRY,AL,,US,,,,United States Postal Service,Q668687
-,visa,,,BERRY,AL,,US,,,,,
-,visa,,,BERRY,AL,,US,,,,,
-,visa,,,BERRY,AL,,US,,,,,
+136835,bluerhino,Orgill #402917-Moore Auto Parts,,Berry,AL,35546,US,+1 205-689-4744,,,Blue Rhino,Q65681213
+377042,chevron,Chevron Station #377042,289 HWY 13 S.,BERRY,AL,35546,US,+1 205-689-4190,,,Chevron,Q319642
+208715,chevron,Chevron Station #208715,17870 HWY 18 E,BERRY,AL,35546,US,+1 205-689-0908,,,Chevron,Q319642
+380209,chevron,Texaco Station #380209,17810 HWY 18 E,BERRY,AL,35546,US,+1 205-689-4706,,,Chevron,Q319642
+25015,dollar_general,Dollar General,,Berry,AL,35546,US,+1 205-545-4722,https://www.dollargeneral.com/store-directory/al/berry/25015,Mo-Su 08:00-22:00,Dollar General,Q145168
+1501,dollar_general,Dollar General,,Berry,AL,35546,US,+1 205-878-4382,https://www.dollargeneral.com/store-directory/al/berry/1501,Mo-Su 08:00-22:00,Dollar General,Q145168
+6,piggly_wiggly_us,Piggly Wiggly,,Berry,AL,35546,US,+1 205-689-4566,,,Piggly Wiggly,Q3388303
+1354768,usps,BERRY,,BERRY,AL,35546,US,+1 205-689-4249,,"Mo-Tu 08:00-11:00,12:00-16:30; We 08:00-12:00; Th-Fr 08:00-11:00,12:00-16:30; Sa 08:00-10:30",United States Postal Service,Q668687
+3554600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,107 FEDERAL AVE,BERRY,AL,35546,US,,,,United States Postal Service,Q668687
+3554600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,107 FEDERAL AVE,BERRY,AL,35546,US,,,,United States Postal Service,Q668687
+3554600001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,107 FEDERAL AVE,BERRY,AL,35546,US,,,,United States Postal Service,Q668687
+,visa,,,BERRY,AL,35546,US,,,,,
+,visa,,,BERRY,AL,35546,US,,,,,
+,visa,,,BERRY,AL,35546,US,,,,,
+ff411e428e06f73850b35eb091ee6083,western_union,DOLLAR GENERAL #1501,,Berry,AL,35546,US,+1 205-878-4382,https://location.westernunion.com/us/al/berry/ff411e428e06f73850b35eb091ee6083,Mo-Fr 08:00-22:00; Sa-Su 07:00-23:00,Western Union,Q861042

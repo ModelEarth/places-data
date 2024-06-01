@@ -1,7 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-99881,little_free_library,Ledford House Library #99881 Albion CA,,Albion,CA,,US,,,,Little Free Library,Q6650101
-1352601,usps,ALBION,,ALBION,CA,,US,+1 707-937-0667,,"Mo-Fr 08:30-12:00,12:30-16:30",United States Postal Service,Q668687
-9541000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3350 ALBION RIDGE RD,ALBION,CA,,US,,,,United States Postal Service,Q668687
-9541000004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3350 ALBION RIDGE RD,ALBION,CA,,US,,,,United States Postal Service,Q668687
-9541000005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3350 ALBION RIDGE RD,ALBION,CA,,US,,,,United States Postal Service,Q668687
-,visa,,,ABLION,CA,,US,,,,,
+99881,little_free_library,Ledford House Library #99881 Albion CA,,Albion,CA,95410,US,,,,Little Free Library,Q6650101
+5953,true_value_us,Village True Value Hardware,,Albion,CA,95410,US,+1 707-937-0276,http://www.truevalue.com/villagealbion,,True Value,Q7847545
+1352601,usps,ALBION,,ALBION,CA,95410,US,+1 707-937-0667,,"Mo-Fr 08:30-12:00,12:30-16:30",United States Postal Service,Q668687
+9541000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3350 ALBION RIDGE RD,ALBION,CA,95410,US,,,,United States Postal Service,Q668687
+9541000004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3350 ALBION RIDGE RD,ALBION,CA,95410,US,,,,United States Postal Service,Q668687
+9541000005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3350 ALBION RIDGE RD,ALBION,CA,95410,US,,,,United States Postal Service,Q668687
+,visa,,,ABLION,CA,95410,US,,,,,

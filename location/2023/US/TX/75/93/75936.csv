@@ -1,8 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-34609,citi,ATM American State Bank,,Chester,TX,,US,,,,Citibank,Q857063
-1357856,usps,CHESTER,,CHESTER,TX,,US,+1 936-969-2595,,"Mo-Fr 08:00-11:00,11:30-14:30",United States Postal Service,Q668687
-7593600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,13884 MAIN ST,CHESTER,TX,,US,,,,United States Postal Service,Q668687
-7593600001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13884 MAIN ST,CHESTER,TX,,US,,,,United States Postal Service,Q668687
-7593600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13884 MAIN ST,CHESTER,TX,,US,,,,United States Postal Service,Q668687
-,visa,,,CHESTER,TX,,US,,,,,
-,visa,,,CHESTER,TX,,US,,,,,
+34609,citi,ATM American State Bank,,Chester,TX,75936,US,,,,Citibank,Q857063
+200310601,exxonmobil,CHESTER JIFFY MART,,CHESTER,TX,75936,US,+1 936-969-2195,https://www.exxon.com/en/find-station/exxon-chester-tx-chesterjiffymart-200310601,Mo-Su 05:00-22:00,Exxon,Q109675651
+1357856,usps,CHESTER,,CHESTER,TX,75936,US,+1 936-969-2595,,"Mo-Fr 08:00-11:00,11:30-14:30",United States Postal Service,Q668687
+7593600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,13884 MAIN ST,CHESTER,TX,75936,US,,,,United States Postal Service,Q668687
+7593600001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13884 MAIN ST,CHESTER,TX,75936,US,,,,United States Postal Service,Q668687
+7593600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13884 MAIN ST,CHESTER,TX,75936,US,,,,United States Postal Service,Q668687
+,visa,,,CHESTER,TX,75936,US,,,,,
+,visa,,,CHESTER,TX,75936,US,,,,,

@@ -1,8 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-33645,family_dollar_us,FAMILY DOLLAR #13645,,Mcdaniels,KY,,US,+1 502-493-6713,https://www.familydollar.com/locations/ky/mcdaniels/33645/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
-1372316,usps,MC DANIELS,,MC DANIELS,KY,,US,+1 270-257-8089,,Mo-Fr 11:00-15:00; Sa 09:00-12:00,United States Postal Service,Q668687
-4015200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,9501 S HIGHWAY 259,MCDANIELS,KY,,US,,,,United States Postal Service,Q668687
-4015200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,9501 S HIGHWAY 259,MCDANIELS,KY,,US,,,,United States Postal Service,Q668687
-4015200005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,9501 S HIGHWAY 259,MCDANIELS,KY,,US,,,,United States Postal Service,Q668687
-,visa,,,MCDANIELS,KY,,US,,,,,
-,visa,,,MC DANIELS,KY,,US,,,,,
+12089,dollar_general,Dollar General,,Mc Daniels,KY,40152,US,+1 812-503-0110,https://www.dollargeneral.com/store-directory/ky/mc-daniels/12089,Mo-Su 07:00-22:00,Dollar General,Q145168
+33645,family_dollar_us,FAMILY DOLLAR #13645,,Mcdaniels,KY,40152,US,+1 502-493-6713,https://www.familydollar.com/locations/ky/mcdaniels/33645/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+12726634,shell,9635 S HIGHWAY 259,,MC DANIELS,KY,40152,US,+1 270-257-9914,https://find.shell.com/us/fuel/12726634-9635-s-highway-259,24/7,Shell,Q110716465
+1372316,usps,MC DANIELS,,MC DANIELS,KY,40152,US,+1 270-257-8089,,Mo-Fr 11:00-15:00; Sa 09:00-12:00,United States Postal Service,Q668687
+4015200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,9501 S HIGHWAY 259,MCDANIELS,KY,40152,US,,,,United States Postal Service,Q668687
+4015200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,9501 S HIGHWAY 259,MCDANIELS,KY,40152,US,,,,United States Postal Service,Q668687
+4015200005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,9501 S HIGHWAY 259,MCDANIELS,KY,40152,US,,,,United States Postal Service,Q668687
+,visa,,,MCDANIELS,KY,40152,US,,,,,
+,visa,,,MC DANIELS,KY,40152,US,,,,,
+e124def53697ffd142cbdf2ff529c2ed,western_union,DOLLAR GENERAL #12089,,Mc Daniels,KY,40152,US,+1 812-503-0110,https://location.westernunion.com/us/ky/mc-daniels/e124def53697ffd142cbdf2ff529c2ed,Mo-Fr 07:00-21:00; Sa-Su 07:00-22:00,Western Union,Q861042

@@ -1,9 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1609,mightyflame,FASTSTOP OF ENTERPRISE,,Enterprise,MS,,US,+1 504-715-2783,,,Mighty Flame,
-1362653,usps,ENTERPRISE,,ENTERPRISE,MS,,US,+1 601-659-4671,,Mo-Fr 09:00-13:00; Sa 09:00-11:00,United States Postal Service,Q668687
-3933000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,77 OLD MILL CREEK RD,ENTERPRISE,MS,,US,,,,United States Postal Service,Q668687
-3933000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,77 OLD MILL CREEK RD,ENTERPRISE,MS,,US,,,,United States Postal Service,Q668687
-3933000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,205 W BRIDGE ST,ENTERPRISE,MS,,US,,,,United States Postal Service,Q668687
-,visa,,,ENTERPRISE,MS,,US,,,,,
-,visa,,,ENTERPRISE,MS,,US,,,,,
-,visa,,,ENTERPRISE,MS,,US,,,,,
+10878,dollar_general,Dollar General,,Enterprise,MS,39330,US,+1 601-840-0026,https://www.dollargeneral.com/store-directory/ms/enterprise/10878,Mo-Su 07:00-22:00,Dollar General,Q145168
+1609,mightyflame,FASTSTOP OF ENTERPRISE,,Enterprise,MS,39330,US,+1 504-715-2783,,,Mighty Flame,
+1362653,usps,ENTERPRISE,,ENTERPRISE,MS,39330,US,+1 601-659-4671,,Mo-Fr 09:00-13:00; Sa 09:00-11:00,United States Postal Service,Q668687
+3933000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,77 OLD MILL CREEK RD,ENTERPRISE,MS,39330,US,,,,United States Postal Service,Q668687
+3933000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,77 OLD MILL CREEK RD,ENTERPRISE,MS,39330,US,,,,United States Postal Service,Q668687
+3933000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,205 W BRIDGE ST,ENTERPRISE,MS,39330,US,,,,United States Postal Service,Q668687
+,visa,,,ENTERPRISE,MS,39330,US,,,,,
+,visa,,,ENTERPRISE,MS,39330,US,,,,,
+,visa,,,ENTERPRISE,MS,39330,US,,,,,
+,visa,,,ENTERPRISE,MS,39330,US,,,,,
+,visa,,,ENTERPRISE,MS,39330,US,,,,,
+ff975b46ce968c6f3bddf4df4044af20,western_union,DOLLAR GENERAL #10878,,Enterprise,MS,39330,US,+1 601-840-0026,https://location.westernunion.com/us/ms/enterprise/ff975b46ce968c6f3bddf4df4044af20,Mo-Su 07:00-22:00,Western Union,Q861042

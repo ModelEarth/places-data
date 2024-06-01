@@ -1,11 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-HUNA00904,audi,Porsche Szeged,"Sárosi utca 11., 6724 Szeged",Szeged,Csongrad,,HU,+36 62 549 400,,,Audi,Q23317
-1073,pizza_hut_amrest,Pizza Hut Szeged Árkád,,Szeged,Csongrad,,HU,+36 70 551 9911,,Mo-Sa 09:00-21:00; Su 10:00-19:00,Pizza Hut,Q191615
-233-01907,skoda,Porsche Inter Auto Szeged,,,CS,,HU,,,,Skoda,Q29637
-1020574,starbucks_eu,Szeged Arkad,"Szeged Londoni krt 3, 6724 Szeged",Szeged,Csongrad,,HU,,,,Starbucks,Q37158
-,visa,,,SZEGED,CSONGRÁD,,HU,,,,,
-,visa,,,SZEGED,CSONGRÁD,,HU,,,,,
-86f66b277d8930b4dcfb591ef646a5d9,western_union,MAGYAR POSTA ZRT,,Szeged,CSONGRAD CSANAD,,HU,+36 1 421 7640,https://location.westernunion.com/hu/csongrad-csanad/szeged/86f66b277d8930b4dcfb591ef646a5d9,Mo-Fr 07:00-20:00; Sa 08:00-14:00,Western Union,Q861042
-4fd1e050e0f8c3b32c2bc5d1c43b972e,western_union,EXCLUSIVE BEST CHANGE B033,,Szeged,CSONGRAD CSANAD,,HU,+36 1 267 4369,https://location.westernunion.com/hu/csongrad-csanad/szeged/4fd1e050e0f8c3b32c2bc5d1c43b972e,Mo-Fr 10:00-18:00; Sa 12:00-18:00,Western Union,Q861042
-593841a1c46bbb93e28af7efd3017aed,western_union,EXCLUSIVE BEST CHANGE B039,,Szeged,CSONGRAD CSANAD,,HU,+36 62 996 769,https://location.westernunion.com/hu/csongrad-csanad/szeged/593841a1c46bbb93e28af7efd3017aed,Mo-Sa 09:00-20:00; Su 10:00-18:00,Western Union,Q861042
-faac51b13f4c383bcc1449bae954376e,western_union,EXCLUSIVE BEST CHANGE B036,,Szeged,CSONGRAD CSANAD,,HU,+36 1 267 4369,https://location.westernunion.com/hu/csongrad-csanad/szeged/faac51b13f4c383bcc1449bae954376e,Mo-Fr 08:00-16:00,Western Union,Q861042
+HUNA00904,audi,Porsche Szeged,"Sárosi utca 11., 6724 Szeged",Szeged,Csongrad,6724,HU,+36 62 549 400,,,Audi,Q23317
+1073,pizza_hut_amrest,Pizza Hut Szeged Árkád,,Szeged,Csongrad,6724,HU,+36 70 551 9911,,Mo-Sa 09:00-21:00; Su 10:00-19:00,Pizza Hut,Q191615
+233-01907,skoda,Porsche Inter Auto Szeged,,,CS,6724,HU,,,,Skoda,Q29637
+1020574,starbucks_eu,Szeged Arkad,"Szeged Londoni krt 3, 6724 Szeged",Szeged,Csongrad,6724,HU,,,,Starbucks,Q37158
+,visa,,,SZEGED,CSONGRÁD,6724,HU,,,,,
+,visa,,,SZEGED,CSONGRÁD,6724,HU,,,,,
+86f66b277d8930b4dcfb591ef646a5d9,western_union,MAGYAR POSTA ZRT,,Szeged,CSONGRAD CSANAD,6724,HU,+36 1 421 7640,https://location.westernunion.com/hu/csongrad-csanad/szeged/86f66b277d8930b4dcfb591ef646a5d9,Mo-Fr 07:00-20:00; Sa 08:00-14:00,Western Union,Q861042
+4fd1e050e0f8c3b32c2bc5d1c43b972e,western_union,EXCLUSIVE BEST CHANGE B033,,Szeged,CSONGRAD CSANAD,6724,HU,+36 1 267 4369,https://location.westernunion.com/hu/csongrad-csanad/szeged/4fd1e050e0f8c3b32c2bc5d1c43b972e,Mo-Fr 10:00-18:00; Sa 12:00-18:00,Western Union,Q861042
+593841a1c46bbb93e28af7efd3017aed,western_union,EXCLUSIVE BEST CHANGE B039,,Szeged,CSONGRAD CSANAD,6724,HU,+36 62 996 769,https://location.westernunion.com/hu/csongrad-csanad/szeged/593841a1c46bbb93e28af7efd3017aed,Mo-Sa 09:00-20:00; Su 10:00-18:00,Western Union,Q861042
+faac51b13f4c383bcc1449bae954376e,western_union,EXCLUSIVE BEST CHANGE B036,,Szeged,CSONGRAD CSANAD,6724,HU,+36 1 267 4369,https://location.westernunion.com/hu/csongrad-csanad/szeged/faac51b13f4c383bcc1449bae954376e,Mo-Fr 08:00-16:00,Western Union,Q861042

@@ -1,9 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-130671,little_free_library,Little Free Longhorn Library #130671 Jetmore KS,,Jetmore,KS,,US,,,,Little Free Library,Q6650101
-1368433,usps,JETMORE,,JETMORE,KS,,US,+1 620-357-8338,,"Mo-Fr 09:00-12:30,14:00-15:30; Sa 09:00-10:00",United States Postal Service,Q668687
-6785400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,320 BOWLUS ST,JETMORE,KS,,US,,,,United States Postal Service,Q668687
-6785400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,320 BOWLUS ST,JETMORE,KS,,US,,,,United States Postal Service,Q668687
-6785400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,320 BOWLUS ST,JETMORE,KS,,US,,,,United States Postal Service,Q668687
-,visa,,,JETMORE,KS,,US,,,,,
-,visa,,,JETMORE,KS,,US,,,,,
-,visa,,,JETMORE,KS,,US,,,,,
+20286,dollar_general,Dollar General,,Jetmore,KS,67854,US,+1 620-371-8580,https://www.dollargeneral.com/store-directory/ks/jetmore/20286,Mo-Su 08:00-22:00,Dollar General,Q145168
+130671,little_free_library,Little Free Longhorn Library #130671 Jetmore KS,,Jetmore,KS,67854,US,,,,Little Free Library,Q6650101
+0000906160,phillips_66_conoco_76,QUICK PICK #10,,JETMORE,KS,67854,US,1234567890,,,Phillips 66,Q1656230
+1368433,usps,JETMORE,,JETMORE,KS,67854,US,+1 620-357-8338,,"Mo-Fr 09:00-12:30,14:00-15:30; Sa 09:00-10:00",United States Postal Service,Q668687
+6785400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,320 BOWLUS ST,JETMORE,KS,67854,US,,,,United States Postal Service,Q668687
+6785400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,320 BOWLUS ST,JETMORE,KS,67854,US,,,,United States Postal Service,Q668687
+6785400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,320 BOWLUS ST,JETMORE,KS,67854,US,,,,United States Postal Service,Q668687
+,visa,,,JETMORE,KS,67854,US,,,,,
+,visa,,,JETMORE,KS,67854,US,,,,,
+,visa,,,JETMORE,KS,67854,US,,,,,
+,visa,,,JETMORE,KS,67854,US,,,,,
+0ac9f0967bc2ff1d752af2a537489548,western_union,DOLLAR GENERAL #20286,,Jetmore,KS,67854,US,+1 620-371-8580,https://location.westernunion.com/us/ks/jetmore/0ac9f0967bc2ff1d752af2a537489548,Mo-Su 08:00-22:00,Western Union,Q861042

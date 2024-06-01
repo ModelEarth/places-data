@@ -1,13 +1,13 @@
 City,Place Name,Zipcode,Name
-蒲生郡,adidas,,unknown,adidas Outlet Store Gamo
-Otsu,audi,520-0816 Shiga SHIGA Otsu Sagamicho 3-33,unknown,Audi Shiga
-Hikone,audi,522-0223 Shiga SHIGA Hikone Kawasebabacho 244-1,unknown,Audi Hikone*
-Ritto,audi,520-3022 Shiga RITTO Ritto Kamimagari 230,unknown,Audi Ritto
-Otsu-city,bmw_group,,unknown,K.K Mitsuoka Jidosha/Mitsuoka Shiga
-"Otsu-city,",bmw_group,,unknown,"K.K. Hattori Motors, HQ Workshop"
-"Ritto-city,",bmw_group,,unknown,"K.K. Hattori Motors, Ritto"
-"Higashi-Omi-city,",bmw_group,,unknown,"K.K. Hattori Motors, Koto"
-Shiga,hugo_boss,,unknown,BOSS Outlet
-KUSATSU-SHI,visa,,unknown,unknown
-Kusatsu Shi,western_union,,unknown,JTA TICKET LIFE KUSATSU HONTEN
-Koka,western_union,,unknown,WHITESTONES
+蒲生郡,adidas,"=""5202551""",adidas Outlet Store Gamo
+Otsu,audi,"=""520-0816""",Audi Shiga
+Hikone,audi,"=""522-0223""",Audi Hikone*
+Ritto,audi,"=""520-3022""",Audi Ritto
+Otsu-city,bmw_group,"=""520-0821""",K.K Mitsuoka Jidosha/Mitsuoka Shiga
+"Otsu-city,",bmw_group,"=""520-0846""","K.K. Hattori Motors, HQ Workshop"
+"Ritto-city,",bmw_group,"=""520-3046""","K.K. Hattori Motors, Ritto"
+"Higashi-Omi-city,",bmw_group,"=""529-1421""","K.K. Hattori Motors, Koto"
+Shiga,hugo_boss,"=""520-2551""",BOSS Outlet
+KUSATSU-SHI,visa,"=""5250032""",unknown
+Kusatsu Shi,western_union,"=""525-0032""",JTA TICKET LIFE KUSATSU HONTEN
+Koka,western_union,"=""528-0007""",WHITESTONES

@@ -1,19 +1,22 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-242338,bluerhino,Lowe's Super S #179,,Marfa,TX,,US,+1 432-729-4375,,,Blue Rhino,Q65681213
-176448,bluerhino,Cal's #5058,,Marfa,TX,,US,+1 432-729-3933,,,Blue Rhino,Q65681213
-219099,bluerhino,Dollar General #7154,,MARFA,TX,,US,+1 432-294-5269,,,Blue Rhino,Q65681213
-95098,citi,ATM WEST TEXAS NATIONAL BANK,,Marfa,TX,,US,,,,Citibank,Q857063
-https://local.fedex.com/#25234029,fedex,,,Marfa,TX,,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/marfa/uvaad,,FedEx,Q459477
-https://restaurants.subway.com/#14900554,subway,Subway Town & Country,,Marfa Presidio,TX,,US,+1 432-729-4541,https://restaurants.subway.com/united-states/tx/marfa/812-w-san-antonio,Mo-Th 07:00-21:00; Fr 07:00-22:00; Sa-Su 09:00-19:00,Subway,Q244457
-0713259000,sunoco_us,Sunoco,,MARFA,TX,,US,,,24/7,Sunoco,Q1423218
-0581426400,sunoco_us,Sunoco,,MARFA,TX,,US,,,24/7,Sunoco,Q1423218
-1371821,usps,MARFA,,MARFA,TX,,US,+1 432-729-4001,,Mo-Fr 08:00-16:00,United States Postal Service,Q668687
-7984300000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,100 N HIGHLAND AVE,MARFA,TX,,US,,,,United States Postal Service,Q668687
-7984300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 N HIGHLAND AVE,MARFA,TX,,US,,,,United States Postal Service,Q668687
-7984300006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 N HIGHLAND AVE,MARFA,TX,,US,,,,United States Postal Service,Q668687
-,visa,,,MARFA,TX,,US,,,,,
-,visa,,,MARFA,TX,,US,,,,,
-,visa,,,MARFA,TX,,US,,,,,
-,visa,,,MARFA,TX,,US,,,,,
-df2a497798e86394054ea415136381a2,western_union,STRIPES #5058,,Marfa,TX,,US,+1 432-729-3933,https://location.westernunion.com/us/tx/marfa/df2a497798e86394054ea415136381a2,,Western Union,Q861042
-4533abcb6300e003f25ef637abf7bfd1,western_union,STRIPES #0246,,Marfa,TX,,US,+1 432-729-4541,https://location.westernunion.com/us/tx/marfa/4533abcb6300e003f25ef637abf7bfd1,,Western Union,Q861042
+242338,bluerhino,Lowe's Super S #179,,Marfa,TX,79843,US,+1 432-729-4375,,,Blue Rhino,Q65681213
+176448,bluerhino,Cal's #5058,,Marfa,TX,79843,US,+1 432-729-3933,,,Blue Rhino,Q65681213
+219099,bluerhino,Dollar General #7154,,MARFA,TX,79843,US,+1 432-294-5269,,,Blue Rhino,Q65681213
+95098,citi,ATM WEST TEXAS NATIONAL BANK,,Marfa,TX,79843,US,,,,Citibank,Q857063
+489922e0-023e-4f2d-8d98-dce6b3d596dd,dairy_queen_us,704 W San Antonio St,,Marfa,TX,79843,US,+1 432-729-4471,https://www.dairyqueen.com/locations/tx/marfa/704-w-san-antonio-st/8573,,DQ Grill & Chill,Q1141226
+7154,dollar_general,Dollar General,,Marfa,TX,79843,US,+1 432-294-5269,https://www.dollargeneral.com/store-directory/tx/marfa/7154,Mo-Su 08:00-23:00,Dollar General,Q145168
+https://local.fedex.com/#25234029,fedex,,,Marfa,TX,79843,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/marfa/uvaad,,FedEx,Q459477
+https://restaurants.subway.com/#14900554,subway,Subway Town & Country,,Marfa Presidio,TX,79843,US,+1 432-729-4541,https://restaurants.subway.com/united-states/tx/marfa/812-w-san-antonio,Mo-Th 07:00-21:00; Fr 07:00-22:00; Sa-Su 09:00-19:00,Subway,Q244457
+0713259000,sunoco_us,Sunoco,,MARFA,TX,79843,US,,,24/7,Sunoco,Q1423218
+0581426400,sunoco_us,Sunoco,,MARFA,TX,79843,US,,,24/7,Sunoco,Q1423218
+1371821,usps,MARFA,,MARFA,TX,79843,US,+1 432-729-4001,,Mo-Fr 08:00-16:00,United States Postal Service,Q668687
+7984300000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,100 N HIGHLAND AVE,MARFA,TX,79843,US,,,,United States Postal Service,Q668687
+7984300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 N HIGHLAND AVE,MARFA,TX,79843,US,,,,United States Postal Service,Q668687
+7984300006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 N HIGHLAND AVE,MARFA,TX,79843,US,,,,United States Postal Service,Q668687
+,visa,,,MARFA,TX,79843,US,,,,,
+,visa,,,MARFA,TX,79843,US,,,,,
+,visa,,,MARFA,TX,79843,US,,,,,
+,visa,,,MARFA,TX,79843,US,,,,,
+c025d84eee10345b9649f0a8b0b17c93,western_union,DOLLAR GENERAL #7154,,Marfa,TX,79843,US,+1 432-294-5269,https://location.westernunion.com/us/tx/marfa/c025d84eee10345b9649f0a8b0b17c93,Mo-Su 08:00-22:00,Western Union,Q861042
+df2a497798e86394054ea415136381a2,western_union,STRIPES #5058,,Marfa,TX,79843,US,+1 432-729-3933,https://location.westernunion.com/us/tx/marfa/df2a497798e86394054ea415136381a2,,Western Union,Q861042
+4533abcb6300e003f25ef637abf7bfd1,western_union,STRIPES #0246,,Marfa,TX,79843,US,+1 432-729-4541,https://location.westernunion.com/us/tx/marfa/4533abcb6300e003f25ef637abf7bfd1,,Western Union,Q861042

@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1997,shellrecharge,Orlando - 4,,NA,FL,,US,,,,Shell Recharge,Q105883058
-,visa,,,PLANTATION,FL,,US,,,,,
-,visa,,,GAINESVILLE,FL,,US,,,,,
-,visa,,,CLEARWATER,FL,,US,,,,,
+1997,shellrecharge,Orlando - 4,,NA,FL,0,US,,,,Shell Recharge,Q105883058
+,visa,,,PLANTATION,FL,0,US,,,,,
+,visa,,,GAINESVILLE,FL,0,US,,,,,
+,visa,,,CLEARWATER,FL,0,US,,,,,

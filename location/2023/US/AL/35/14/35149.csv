@@ -1,6 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1384149,usps,SYCAMORE,,SYCAMORE,AL,,US,+1 256-245-2651,,,United States Postal Service,Q668687
-3514900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,479 MAIN ST,SYCAMORE,AL,,US,,,,United States Postal Service,Q668687
-3514900001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,479 MAIN ST,SYCAMORE,AL,,US,,,,United States Postal Service,Q668687
-3514900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,479 MAIN ST,SYCAMORE,AL,,US,,,,United States Postal Service,Q668687
-,visa,,,SYLACAUGA,AL,,US,,,,,
+12775,dollar_general,Dollar General,,Sycamore,AL,35149,US,+1 256-626-6158,https://www.dollargeneral.com/store-directory/al/sycamore/12775,Mo-Su 07:00-21:00,Dollar General,Q145168
+1384149,usps,SYCAMORE,,SYCAMORE,AL,35149,US,+1 256-245-2651,,,United States Postal Service,Q668687
+3514900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,479 MAIN ST,SYCAMORE,AL,35149,US,,,,United States Postal Service,Q668687
+3514900001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,479 MAIN ST,SYCAMORE,AL,35149,US,,,,United States Postal Service,Q668687
+3514900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,479 MAIN ST,SYCAMORE,AL,35149,US,,,,United States Postal Service,Q668687
+,visa,,,SYLACAUGA,AL,35149,US,,,,,

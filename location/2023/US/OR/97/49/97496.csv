@@ -1,31 +1,38 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-147267,bluerhino,Bi-Mart - Winston #676 - Ace #: 28688,,Winston,OR,,US,+1 541-679-0577,,,Blue Rhino,Q65681213
-30762,citi,ATM 7ELEVEN-FCTI,,Winston,OR,,US,,,,Citibank,Q857063
-7241,dominos_pizza_us,Domino's Pizza,,Winston,OR,,US,+1 541-637-0515,https://pizza.dominos.com/oregon/winston/160-nw-main-street,Mo-Th 10:30-24:00; Fr-Sa 10:30-01:00; Su 10:30-24:00,Domino's,Q839466
-200322004,exxonmobil,STATION # 7,,WINSTON,OR,,US,+1 541-679-1355,https://www.exxon.com/en/find-station/mobil-winston-or-station7-200322004,Mo-Su 06:00-23:00,Mobil,Q109676002
-34417,little_free_library,Diane Anderson #34417 Winston OR,,Winston,OR,,US,,,,Little Free Library,Q6650101
-https://locations.oreillyauto.com/or/winston/check-engine-light-testing-5659.html,oreilly,Your Winston O'Reilly Auto Parts Store,,Winston,OR,,US,+1 541-378-3012,https://locations.oreillyauto.com/or/winston/check-engine-light-testing-5659.html,Mo-Sa 07:30-20:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/or/winston/wiper-installation-5659.html,oreilly,Your Winston O'Reilly Auto Parts Store,,Winston,OR,,US,+1 541-378-3012,https://locations.oreillyauto.com/or/winston/wiper-installation-5659.html,Mo-Sa 07:30-20:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/or/winston/battery-testing-5659.html,oreilly,Your Winston O'Reilly Auto Parts Store,,Winston,OR,,US,+1 541-378-3012,https://locations.oreillyauto.com/or/winston/battery-testing-5659.html,Mo-Sa 07:30-20:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/or/winston/autopartes-5659.html,oreilly,Tu tienda O'Reilly Auto Parts en Winston,,Winston,OR,,US,+1 541-378-3012,https://locations.oreillyauto.com/or/winston/autopartes-5659.html,Mo-Sa 07:30-20:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
-https://restaurants.subway.com/#14901701,subway,Subway,,Winston Douglas,OR,,US,+1 541-784-2377,https://restaurants.subway.com/united-states/or/winston/301-nw-douglas-boulevard,Mo-Sa 08:00-22:00; Su 09:00-21:00,Subway,Q244457
-1388032,usps,WINSTON,,WINSTON,OR,,US,+1 541-679-7793,,Mo-Fr 09:15-16:45,United States Postal Service,Q668687
-9749600002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,18493 HIGHWAY 42,WINSTON,OR,,US,,,,United States Postal Service,Q668687
-9749600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,291 SW MAIN ST,WINSTON,OR,,US,,,,United States Postal Service,Q668687
-9749600001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,291 SW MAIN ST,WINSTON,OR,,US,,,,United States Postal Service,Q668687
-9749600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,291 SW MAIN ST,WINSTON,OR,,US,,,,United States Postal Service,Q668687
-,visa,,,WINSTON,OR,,US,,,,,
-,visa,,,WINSTON,OR,,US,,,,,
-,visa,,,WINSTON,OR,,US,,,,,
-,visa,,,WINSTON,OR,,US,,,,,
-,visa,,,WINSTON,OR,,US,,,,,
-,visa,,,WINSTON,OR,,US,,,,,
-,visa,,,WINSTON,OR,,US,,,,,
-,visa,,,WINSTON,OR,,US,,,,,
-,visa,,,WINSTON,OR,,US,,,,,
-,visa,,,WINSTON,OR,,US,,,,,
-,visa,,,WINSTON,OR,,US,,,,,
-,visa,,,WINSTON,OR,,US,,,,,
-,visa,,,WINSTON,OR,,US,,,,,
-,visa,,,WINSTON,OR,,US,,,,,
-a86325bfbdf7ed4dfe5d9d177de9ed90,western_union,7-ELEVEN #21300,,Winston,OR,,US,+1 541-679-7626,https://location.westernunion.com/us/or/winston/a86325bfbdf7ed4dfe5d9d177de9ed90,,Western Union,Q861042
+147267,bluerhino,Bi-Mart - Winston #676 - Ace #: 28688,,Winston,OR,97496,US,+1 541-679-0577,,,Blue Rhino,Q65681213
+30762,citi,ATM 7ELEVEN-FCTI,,Winston,OR,97496,US,,,,Citibank,Q857063
+5da86b98-467e-4cd2-b3f5-78dacf5ae1ed,dairy_queen_us,375 NW Douglas Blvd,,Winston,OR,97496,US,+1 541-679-5851,https://www.dairyqueen.com/locations/or/winston/375-nw-douglas-blvd/5273,,DQ Grill & Chill,Q1141226
+4186,dollartree,DollarTree,,Winston,OR,97496,US,+1 541-378-9379,,Mo-Sa 09:00-21:00; Su 09:00-20:00,Dollar Tree,Q5289230
+15483,dollar_general,Dollar General,,Winston,OR,97496,US,+1 541-236-0251,https://www.dollargeneral.com/store-directory/or/winston/15483,Mo-Su 08:00-23:00,Dollar General,Q145168
+7241,dominos_pizza_us,Domino's Pizza,,Winston,OR,97496,US,+1 541-637-0515,https://pizza.dominos.com/oregon/winston/160-nw-main-street,Mo-Th 10:30-24:00; Fr-Sa 10:30-01:00; Su 10:30-24:00,Domino's,Q839466
+200322004,exxonmobil,STATION # 7,,WINSTON,OR,97496,US,+1 541-679-1355,https://www.exxon.com/en/find-station/mobil-winston-or-station7-200322004,Mo-Su 06:00-23:00,Mobil,Q109676002
+34417,little_free_library,Diane Anderson #34417 Winston OR,,Winston,OR,97496,US,,,,Little Free Library,Q6650101
+https://locations.oreillyauto.com/or/winston/check-engine-light-testing-5659.html,oreilly,Your Winston O'Reilly Auto Parts Store,,Winston,OR,97496,US,+1 541-378-3012,https://locations.oreillyauto.com/or/winston/check-engine-light-testing-5659.html,Mo-Sa 07:30-20:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/or/winston/wiper-installation-5659.html,oreilly,Your Winston O'Reilly Auto Parts Store,,Winston,OR,97496,US,+1 541-378-3012,https://locations.oreillyauto.com/or/winston/wiper-installation-5659.html,Mo-Sa 07:30-20:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/or/winston/battery-testing-5659.html,oreilly,Your Winston O'Reilly Auto Parts Store,,Winston,OR,97496,US,+1 541-378-3012,https://locations.oreillyauto.com/or/winston/battery-testing-5659.html,Mo-Sa 07:30-20:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/or/winston/autopartes-5659.html,oreilly,Tu tienda O'Reilly Auto Parts en Winston,,Winston,OR,97496,US,+1 541-378-3012,https://locations.oreillyauto.com/or/winston/autopartes-5659.html,Mo-Sa 07:30-20:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
+21300,seven_eleven_ca_us,7-Eleven Store,,Winston,OR,97496,US,+1 541-679-7626,https://www.7-eleven.com/locations/or/winston/50-nw-main-21300,,7-Eleven,Q259340
+12817140,shell,850 ABRAHAM DRIVE,,WINSTON,OR,97496,US,,https://find.shell.com/us/fuel/12817140-850-abraham-drive,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14901701,subway,Subway,,Winston Douglas,OR,97496,US,+1 541-784-2377,https://restaurants.subway.com/united-states/or/winston/301-nw-douglas-boulevard,Mo-Sa 08:00-22:00; Su 09:00-21:00,Subway,Q244457
+1388032,usps,WINSTON,,WINSTON,OR,97496,US,+1 541-679-7793,,Mo-Fr 09:15-16:45,United States Postal Service,Q668687
+9749600002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,18493 HIGHWAY 42,WINSTON,OR,97496,US,,,,United States Postal Service,Q668687
+9749600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,291 SW MAIN ST,WINSTON,OR,97496,US,,,,United States Postal Service,Q668687
+9749600001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,291 SW MAIN ST,WINSTON,OR,97496,US,,,,United States Postal Service,Q668687
+9749600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,291 SW MAIN ST,WINSTON,OR,97496,US,,,,United States Postal Service,Q668687
+,visa,,,WINSTON,OR,97496,US,,,,,
+,visa,,,WINSTON,OR,97496,US,,,,,
+,visa,,,WINSTON,OR,97496,US,,,,,
+,visa,,,WINSTON,OR,97496,US,,,,,
+,visa,,,WINSTON,OR,97496,US,,,,,
+,visa,,,WINSTON,OR,97496,US,,,,,
+,visa,,,WINSTON,OR,97496,US,,,,,
+,visa,,,WINSTON,OR,97496,US,,,,,
+,visa,,,WINSTON,OR,97496,US,,,,,
+,visa,,,WINSTON,OR,97496,US,,,,,
+,visa,,,WINSTON,OR,97496,US,,,,,
+,visa,,,WINSTON,OR,97496,US,,,,,
+,visa,,,WINSTON,OR,97496,US,,,,,
+,visa,,,WINSTON,OR,97496,US,,,,,
+,visa,,,WINSTON,OR,97496,US,,,,,
+d649711cc3e097de153df78fdfe4aa54,western_union,DOLLAR GENERAL #15483,,Winston,OR,97496,US,+1 541-236-0251,https://location.westernunion.com/us/or/winston/d649711cc3e097de153df78fdfe4aa54,Mo-Su 08:00-22:00,Western Union,Q861042
+a86325bfbdf7ed4dfe5d9d177de9ed90,western_union,7-ELEVEN #21300,,Winston,OR,97496,US,+1 541-679-7626,https://location.westernunion.com/us/or/winston/a86325bfbdf7ed4dfe5d9d177de9ed90,,Western Union,Q861042

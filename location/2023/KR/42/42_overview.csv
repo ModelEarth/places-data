@@ -1,42 +1,42 @@
 City,Place Name,Zipcode,Name
-Wonju,adidas,,unknown,adidas Golf Concession Corners Wonju
-Gangwon Wonju,audi,Chiak-ro 1221-7 26505 Gangwon Wonju,unknown,Audi Service Wonju
-Gangwon Wonju,audi,Chiak-ro 1316 26505 Gangwon Wonju,unknown,Audi Wonju
-Gangwon Chuncheon,audi,Dongm-yeon Chuncheonsunhwan-ro 503 24215 Gangwon Chuncheon,unknown,Audi Service Chuncheon
-Chuncheon,citi,,unknown,Chuncheon Branch
-Gangneung-si,mercedes_benz,,unknown,"Han Sung Motor Co., Ltd."
-Wonju-si,mercedes_benz,,unknown,"Han Sung Motor Co., Ltd."
-Chuncheon,mercedes_benz,,unknown,"Han Sung Motor Co., Ltd."
-Wonju,mercedes_benz,,unknown,"Han Sung Motor Co., Ltd."
-Goseong-gun,western_union,,unknown,NH BANK
-Goseong Gun,western_union,,unknown,NONGHYUP_SUB AGENT OF NH BANK
-Toseong Myeon,western_union,,unknown,NONGHYUP_SUB AGENT OF NH BANK
-Sokchosi,western_union,,unknown,KOOKMIN BANK
-Yangyang-gun,western_union,,unknown,NH BANK
-Injegun,western_union,,unknown,NH BANK
-Yanggu-gun,western_union,,unknown,NH BANK
-Hwacheon-gun,western_union,,unknown,NH BANK
-Gangneungsi,western_union,,unknown,KOOKMIN BANK
-Chuncheonsi,western_union,,unknown,NH BANK
-Cheolwongun,western_union,,unknown,NH BANK
-Wonjusi,western_union,,unknown,NH BANK
-Taebaeksi,western_union,,unknown,NH BANK
-Taebak Si,western_union,,unknown,NONGHYUP_SUB AGENT OF NH BANK
-Samcheoksi,western_union,,unknown,KOOKMIN BANK
-Yeongwol-gun,western_union,,unknown,NH BANK
-Jeongseon-gun,western_union,,unknown,NH BANK
-Wonju Si,western_union,,unknown,NONGHYUP_SUB AGENT OF NH BANK
-Yeongwol Gun,western_union,,unknown,NONGHYUP_SUB AGENT OF NH BANK
-Wonju-si,western_union,,unknown,NH BANK
-Hwengseong-gun,western_union,,unknown,NH BANK
-Donghaesi,western_union,,unknown,NH BANK
-Donghae Si,western_union,,unknown,NONGHYUP_SUB AGENT OF NH BANK
-Pyeongchang-gun,western_union,,unknown,NH BANK
-Pyeongchang Gun,western_union,,unknown,NONGHYUP_SUB AGENT OF NH BANK
-Chuncheon Si,western_union,,unknown,NH BANK
-Gangneung-si,western_union,,unknown,KOREA INVESTMENT AND SECURITIES CO LTD
-Gangwon Do,western_union,,unknown,NONGHYUP_SUB AGENT OF NH BANK
-Hongcheongun,western_union,,unknown,KOOKMIN BANK
-Hongcheon Gun,western_union,,unknown,NONGHYUP_SUB AGENT OF NH BANK
-Chuncheon-si,western_union,,unknown,NH BANK
-Gangneung Si,western_union,,unknown,NH BANK
+Wonju,adidas,"=""26437""",adidas Golf Concession Corners Wonju
+Gangwon Wonju,audi,"=""26505""",Audi Service Wonju
+Gangwon Wonju,audi,"=""26505""",Audi Wonju
+Gangwon Chuncheon,audi,"=""24215""",Audi Service Chuncheon
+Chuncheon,citi,"=""200941""",Chuncheon Branch
+Gangneung-si,mercedes_benz,"=""25493""","Han Sung Motor Co., Ltd."
+Wonju-si,mercedes_benz,"=""26343""","Han Sung Motor Co., Ltd."
+Chuncheon,mercedes_benz,"=""24431""","Han Sung Motor Co., Ltd."
+Wonju,mercedes_benz,"=""26332""","Han Sung Motor Co., Ltd."
+Goseong-gun,western_union,"=""219801""",NH BANK
+Goseong Gun,western_union,"=""247 34""",NONGHYUP_SUB AGENT OF NH BANK
+Toseong Myeon,western_union,"=""247 64""",NONGHYUP_SUB AGENT OF NH BANK
+Sokchosi,western_union,"=""24824""",KOOKMIN BANK
+Yangyang-gun,western_union,"=""215803""",NH BANK
+Injegun,western_union,"=""252807""",NH BANK
+Yanggu-gun,western_union,"=""255800""",NH BANK
+Hwacheon-gun,western_union,"=""209804""",NH BANK
+Gangneungsi,western_union,"=""25539""",KOOKMIN BANK
+Chuncheonsi,western_union,"=""200043""",NH BANK
+Cheolwongun,western_union,"=""269817""",NH BANK
+Wonjusi,western_union,"=""220930""",NH BANK
+Taebaeksi,western_union,"=""235010""",NH BANK
+Taebak Si,western_union,"=""26011""",NONGHYUP_SUB AGENT OF NH BANK
+Samcheoksi,western_union,"=""25920""",KOOKMIN BANK
+Yeongwol-gun,western_union,"=""230805""",NH BANK
+Jeongseon-gun,western_union,"=""233804""",NH BANK
+Wonju Si,western_union,"=""26436""",NONGHYUP_SUB AGENT OF NH BANK
+Yeongwol Gun,western_union,"=""26203""",NONGHYUP_SUB AGENT OF NH BANK
+Wonju-si,western_union,"=""26478""",NH BANK
+Hwengseong-gun,western_union,"=""225808""",NH BANK
+Donghaesi,western_union,"=""240806""",NH BANK
+Donghae Si,western_union,"=""258 13""",NONGHYUP_SUB AGENT OF NH BANK
+Pyeongchang-gun,western_union,"=""232807""",NH BANK
+Pyeongchang Gun,western_union,"=""25315""",NONGHYUP_SUB AGENT OF NH BANK
+Chuncheon Si,western_union,"=""24377""",NH BANK
+Gangneung-si,western_union,"=""25532""",KOREA INVESTMENT AND SECURITIES CO LTD
+Gangwon Do,western_union,"=""25325""",NONGHYUP_SUB AGENT OF NH BANK
+Hongcheongun,western_union,"=""25139""",KOOKMIN BANK
+Hongcheon Gun,western_union,"=""251 08""",NONGHYUP_SUB AGENT OF NH BANK
+Chuncheon-si,western_union,"=""24342""",NH BANK
+Gangneung Si,western_union,"=""25634""",NH BANK

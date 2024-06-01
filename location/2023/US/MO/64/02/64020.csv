@@ -1,22 +1,26 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-174655,bluerhino,Bratcher's Market #0174,,Concordia,MO,,US,+1 660-463-0400,,,Blue Rhino,Q65681213
-203952,bluerhino,CASEY'S GENERAL STORE #3489,,CONCORDIA,MO,,US,+1 660-463-2803,,,Blue Rhino,Q65681213
-128721,bp,Amoco,,Concordia,MO,,US,+1 660-463-2001,,,BP,Q152057
-10218,cenex,Concordia Eagle Stop,,Concordia,MO,,US,+1 660-463-7283,,,Cenex,Q62127191
-Motorcraft2672USAEnglish,ford,Meyer Motors Inc,,Missouri,MO,,US,+1 660-463-2300,,,Ford,Q44294
-https://www.ford.com/dealerships/dealer-details/mo/concordia/meyer-motors-inc/,ford_dealers_us,Meyer Motors Inc,,Concordia,MO,,US,+1 660-371-1008,https://www.ford.com/dealerships/dealer-details/mo/concordia/meyer-motors-inc/,Mo-Fr 08:00-17:00; Sa 08:00-12:00,Ford Motor Company,Q44294
-1358907,usps,CONCORDIA,,CONCORDIA,MO,,US,+1 660-463-2263,,"Mo-Fr 09:30-12:30,14:30-16:30; Sa 09:30-11:00",United States Postal Service,Q668687
-6402000004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,102 NW 4TH ST,CONCORDIA,MO,,US,,,,United States Postal Service,Q668687
-6402000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13 SE 7TH ST,CONCORDIA,MO,,US,,,,United States Postal Service,Q668687
-6402000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,13 SE 7TH ST,CONCORDIA,MO,,US,,,,United States Postal Service,Q668687
-6402000007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13 SE 7TH ST,CONCORDIA,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,CONCORDIA,MO,,US,,,,,
-,visa,,,CONCORDIA,MO,,US,,,,,
-,visa,,,CONCORDIA,MO,,US,,,,,
-,visa,,,CONCORDIA,MO,,US,,,,,
-,visa,,,CONCORDIA,MO,,US,,,,,
-,visa,,,CONCORDIA,MO,,US,,,,,
-,visa,,,CONCORDIA,MO,,US,,,,,
-,visa,,,CONCORDIA,MO,,US,,,,,
-,visa,,,CONCORDIA,MO,,US,,,,,
-,visa,,,CONCORDIA,MO,,US,,,,,
+174655,bluerhino,Bratcher's Market #0174,,Concordia,MO,64020,US,+1 660-463-0400,,,Blue Rhino,Q65681213
+203952,bluerhino,CASEY'S GENERAL STORE #3489,,CONCORDIA,MO,64020,US,+1 660-463-2803,,,Blue Rhino,Q65681213
+128721,bp,Amoco,,Concordia,MO,64020,US,+1 660-463-2001,,,BP,Q152057
+10218,cenex,Concordia Eagle Stop,,Concordia,MO,64020,US,+1 660-463-7283,,,Cenex,Q62127191
+2850,dollar_general,Dollar General,,Concordia,MO,64020,US,+1 660-279-0790,https://www.dollargeneral.com/store-directory/mo/concordia/2850,Mo-Su 08:00-21:00,Dollar General,Q145168
+Motorcraft2672USAEnglish,ford,Meyer Motors Inc,,Missouri,MO,64020,US,+1 660-463-2300,,,Ford,Q44294
+https://www.ford.com/dealerships/dealer-details/mo/concordia/meyer-motors-inc/,ford_dealers_us,Meyer Motors Inc,,Concordia,MO,64020,US,+1 660-371-1008,https://www.ford.com/dealerships/dealer-details/mo/concordia/meyer-motors-inc/,Mo-Fr 08:00-17:00; Sa 08:00-12:00,Ford Motor Company,Q44294
+0018,travelcenters_of_america_us,TA Concordia #0018,,Concordia,MO,64020,US,+1 660-463-2001,https://www.ta-petro.com/location/mo/ta-concordia/,,TA,Q7835892
+1358907,usps,CONCORDIA,,CONCORDIA,MO,64020,US,+1 660-463-2263,,"Mo-Fr 09:30-12:30,14:30-16:30; Sa 09:30-11:00",United States Postal Service,Q668687
+6402000004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,102 NW 4TH ST,CONCORDIA,MO,64020,US,,,,United States Postal Service,Q668687
+6402000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13 SE 7TH ST,CONCORDIA,MO,64020,US,,,,United States Postal Service,Q668687
+6402000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,13 SE 7TH ST,CONCORDIA,MO,64020,US,,,,United States Postal Service,Q668687
+6402000007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13 SE 7TH ST,CONCORDIA,MO,64020,US,,,,United States Postal Service,Q668687
+,visa,,,CONCORDIA,MO,64020,US,,,,,
+,visa,,,CONCORDIA,MO,64020,US,,,,,
+,visa,,,CONCORDIA,MO,64020,US,,,,,
+,visa,,,CONCORDIA,MO,64020,US,,,,,
+,visa,,,CONCORDIA,MO,64020,US,,,,,
+,visa,,,CONCORDIA,MO,64020,US,,,,,
+,visa,,,CONCORDIA,MO,64020,US,,,,,
+,visa,,,CONCORDIA,MO,64020,US,,,,,
+,visa,,,CONCORDIA,MO,64020,US,,,,,
+,visa,,,CONCORDIA,MO,64020,US,,,,,
+c2c175b84ad21df0553c11a79d81560b,western_union,DOLLAR GENERAL #2850,,Concordia,MO,64020,US,+1 660-279-0790,https://location.westernunion.com/us/mo/concordia/c2c175b84ad21df0553c11a79d81560b,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042
+8af34a6870a535ff2af940a816638518,western_union,TA #018 CONCORDIA,,Concordia,MO,64020,US,+1 660-463-2001,https://location.westernunion.com/us/mo/concordia/8af34a6870a535ff2af940a816638518,Mo-Su 07:00-23:00,Western Union,Q861042

@@ -1,9 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-71954800,moneygram,POSTE ITALIANE,,COPPARO,FE,,IT,532865984,,Mo-Fr 08:20-13:45; Sa 08:20-12:45; Su 00:00-24:00,MoneyGram,Q1944412
-IT_19838,shell,Copparo,,Copparo,FE,,IT,,https://find.shell.com/it/fuel/IT_19838-copparo,,Shell,Q110716465
-,visa,,,TAMARA,FE,,IT,,,,,
-,visa,,,COPPARO,FE,,IT,,,,,
-,visa,,,COPPARO,FE,,IT,,,,,
-,visa,,,COPPARO,FE,,IT,,,,,
-,visa,,,COPPARO,FE,,IT,,,,,
-4ae444322410427e5a67c09448cac8f1,western_union,BOSCARATO MATTEO,,Copparo,FERRARA,,IT,+39 0532 865146,https://location.westernunion.com/it/ferrara/copparo/4ae444322410427e5a67c09448cac8f1,Mo-Sa 07:00-19:00; Su 07:00-13:00,Western Union,Q861042
+71954800,moneygram,POSTE ITALIANE,,COPPARO,FE,44034,IT,532865984,,Mo-Fr 08:20-13:45; Sa 08:20-12:45; Su 00:00-24:00,MoneyGram,Q1944412
+IT_19838,shell,Copparo,,Copparo,FE,44034,IT,,https://find.shell.com/it/fuel/IT_19838-copparo,,Shell,Q110716465
+,visa,,,TAMARA,FE,44034,IT,,,,,
+,visa,,,COPPARO,FE,44034,IT,,,,,
+,visa,,,COPPARO,FE,44034,IT,,,,,
+,visa,,,COPPARO,FE,44034,IT,,,,,
+,visa,,,COPPARO,FE,44034,IT,,,,,
+4ae444322410427e5a67c09448cac8f1,western_union,BOSCARATO MATTEO,,Copparo,FERRARA,44034,IT,+39 0532 865146,https://location.westernunion.com/it/ferrara/copparo/4ae444322410427e5a67c09448cac8f1,Mo-Sa 07:00-19:00; Su 07:00-13:00,Western Union,Q861042

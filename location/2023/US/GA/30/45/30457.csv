@@ -1,32 +1,38 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-238169,bluerhino,Circle K #2745026,,Soperton,GA,,US,+1 912-529-6454,,,Blue Rhino,Q65681213
-33549,bluerhino,TruServ - Dennard True Value #04926-2,,Soperton,GA,,US,+1 912-529-3737,,,Blue Rhino,Q65681213
-184785,bluerhino,RDP Enterprise Chevron  / Sai Food Chief,,Soperton,GA,,US,+1 912-529-3062,,,Blue Rhino,Q65681213
-202691,chevron,Chevron Station #202691,5630 ORIANNA ROAD,SOPERTON,GA,,US,+1 912-529-3062,,,Chevron,Q319642
-43993,citi,ATM Circle K,,Soperton,GA,,US,,,,Citibank,Q857063
-https://local.fedex.com/#25234870,fedex,,,Soperton,GA,,US,+1 800-463-3339,https://local.fedex.com/en-us/ga/soperton/mcnae,,FedEx,Q459477
-159059,marathon_petroleum_us,Jet Food Store 97,,Soperton,GA,,US,+1 478-552-2588,,,Marathon,Q458363
-155521,marathon_petroleum_us,JET FOOD STORES 74,,Soperton,GA,,US,+1 912-529-6156,,,Marathon,Q458363
-188,piggly_wiggly_us,Piggly Wiggly,,Soperton,GA,,US,+1 912-529-3434,,,Piggly Wiggly,Q3388303
-ga_soperton_1035-n-second-street,pizza_hut_us,1035 N Second Street,,Soperton,GA,,US,+1 912-386-7755,https://locations.pizzahut.com/ga/soperton/1035-n-second-street,,Pizza Hut,Q191615
-https://restaurants.subway.com/#14910953,subway,Subway,,Soperton Treutlen,GA,,US,+1 912-529-5143,https://restaurants.subway.com/united-states/ga/soperton/408-2nd-street,Mo-Th 09:00-22:00; Fr-Sa 09:00-23:00; Su 10:00-22:00,Subway,Q244457
-8002257501,sunoco_us,Sunoco,,SOPERTON,GA,,US,+1 912-529-6334,,,Sunoco,Q1423218
-1382063,usps,SOPERTON,,SOPERTON,GA,,US,+1 912-529-5049,,Mo-Tu 08:30-16:00; We 08:30-12:00; Th-Fr 08:30-16:00; Sa 08:30-11:00,United States Postal Service,Q668687
-3045700010,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,5059 S THIRD ST,SOPERTON,GA,,US,,,,United States Postal Service,Q668687
-3045700011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,5059 S THIRD ST,SOPERTON,GA,,US,,,,United States Postal Service,Q668687
-3045700013,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,5059 S THIRD ST,SOPERTON,GA,,US,,,,United States Postal Service,Q668687
-,visa,,,SOPERTON,GA,,US,,,,,
-,visa,,,SOPERTON,GA,,US,,,,,
-,visa,,,SOPERTON,GA,,US,,,,,
-,visa,,,SOPERTON,GA,,US,,,,,
-,visa,,,SOPERTON,GA,,US,,,,,
-,visa,,,SOPERTON,GA,,US,,,,,
-,visa,,,SOPERTON,GA,,US,,,,,
-,visa,,,SOPERTON,GA,,US,,,,,
-,visa,,,SOPERTON,GA,,US,,,,,
-,visa,,,SOPERTON,GA,,US,,,,,
-,visa,,,SOPERTON,GA,,US,,,,,
-,visa,,,SOPERTON,GA,,US,,,,,
-,visa,,,SOPERTON,GA,,US,,,,,
-,visa,,,SOPERTON,GA,,US,,,,,
-,visa,,,SOPERTON,GA,,US,,,,,
+238169,bluerhino,Circle K #2745026,,Soperton,GA,30457,US,+1 912-529-6454,,,Blue Rhino,Q65681213
+33549,bluerhino,TruServ - Dennard True Value #04926-2,,Soperton,GA,30457,US,+1 912-529-3737,,,Blue Rhino,Q65681213
+184785,bluerhino,RDP Enterprise Chevron  / Sai Food Chief,,Soperton,GA,30457,US,+1 912-529-3062,,,Blue Rhino,Q65681213
+385169,chevron,Texaco Station #385169,3687 MOUNT VERNON RD,SOPERTON,GA,30457,US,,,,Chevron,Q319642
+202691,chevron,Chevron Station #202691,5630 ORIANNA ROAD,SOPERTON,GA,30457,US,+1 912-529-3062,,,Chevron,Q319642
+43993,citi,ATM Circle K,,Soperton,GA,30457,US,,,,Citibank,Q857063
+94a8a2c1-b3e5-40e2-a121-1f1359678144,dairy_queen_us,3973 E Main St,,Soperton,GA,30457,US,+1 912-529-4689,https://www.dairyqueen.com/locations/ga/soperton/3973-e-main-st/15593,,DQ Grill & Chill,Q1141226
+10178,dollar_general,Dollar General,,Soperton,GA,30457,US,+1 470-766-0839,https://www.dollargeneral.com/store-directory/ga/soperton/10178,Mo-Su 08:00-23:00,Dollar General,Q145168
+https://local.fedex.com/#25234870,fedex,,,Soperton,GA,30457,US,+1 800-463-3339,https://local.fedex.com/en-us/ga/soperton/mcnae,,FedEx,Q459477
+159059,marathon_petroleum_us,Jet Food Store 97,,Soperton,GA,30457,US,+1 478-552-2588,,,Marathon,Q458363
+155521,marathon_petroleum_us,JET FOOD STORES 74,,Soperton,GA,30457,US,+1 912-529-6156,,,Marathon,Q458363
+188,piggly_wiggly_us,Piggly Wiggly,,Soperton,GA,30457,US,+1 912-529-3434,,,Piggly Wiggly,Q3388303
+ga_soperton_1035-n-second-street,pizza_hut_us,1035 N Second Street,,Soperton,GA,30457,US,+1 912-386-7755,https://locations.pizzahut.com/ga/soperton/1035-n-second-street,,Pizza Hut,Q191615
+https://restaurants.subway.com/#14910953,subway,Subway,,Soperton Treutlen,GA,30457,US,+1 912-529-5143,https://restaurants.subway.com/united-states/ga/soperton/408-2nd-street,Mo-Th 09:00-22:00; Fr-Sa 09:00-23:00; Su 10:00-22:00,Subway,Q244457
+8002257501,sunoco_us,Sunoco,,SOPERTON,GA,30457,US,+1 912-529-6334,,,Sunoco,Q1423218
+4926,true_value_us,Dennard True Value Hardware,,Soperton,GA,30457,US,+1 912-529-3737,http://www.truevalue.com/dennards,,True Value,Q7847545
+1382063,usps,SOPERTON,,SOPERTON,GA,30457,US,+1 912-529-5049,,Mo-Tu 08:30-16:00; We 08:30-12:00; Th-Fr 08:30-16:00; Sa 08:30-11:00,United States Postal Service,Q668687
+3045700010,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,5059 S THIRD ST,SOPERTON,GA,30457,US,,,,United States Postal Service,Q668687
+3045700011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,5059 S THIRD ST,SOPERTON,GA,30457,US,,,,United States Postal Service,Q668687
+3045700013,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,5059 S THIRD ST,SOPERTON,GA,30457,US,,,,United States Postal Service,Q668687
+,visa,,,SOPERTON,GA,30457,US,,,,,
+,visa,,,SOPERTON,GA,30457,US,,,,,
+,visa,,,SOPERTON,GA,30457,US,,,,,
+,visa,,,SOPERTON,GA,30457,US,,,,,
+,visa,,,SOPERTON,GA,30457,US,,,,,
+,visa,,,SOPERTON,GA,30457,US,,,,,
+,visa,,,SOPERTON,GA,30457,US,,,,,
+,visa,,,SOPERTON,GA,30457,US,,,,,
+,visa,,,SOPERTON,GA,30457,US,,,,,
+,visa,,,SOPERTON,GA,30457,US,,,,,
+,visa,,,SOPERTON,GA,30457,US,,,,,
+,visa,,,SOPERTON,GA,30457,US,,,,,
+,visa,,,SOPERTON,GA,30457,US,,,,,
+,visa,,,SOPERTON,GA,30457,US,,,,,
+,visa,,,SOPERTON,GA,30457,US,,,,,
+,visa,,,SOPERTON,GA,30457,US,,,,,
+cef36701189fa93a583cf017c3d07bd5,western_union,DOLLAR GENERAL #10178,,Soperton,GA,30457,US,+1 470-766-0839,https://location.westernunion.com/us/ga/soperton/cef36701189fa93a583cf017c3d07bd5,Mo-Su 08:00-23:00,Western Union,Q861042

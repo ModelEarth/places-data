@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-71962957,moneygram,POSTE ITALIANE,,PERTICA BASSA,BS,,IT,+39 365 821 132,,Mo 08:20-13:45; Tu 00:00-24:00; We 08:20-13:45; Th 00:00-24:00; Fr 08:20-13:45; Sa-Su 00:00-24:00,MoneyGram,Q1944412
-IT_19929,shell,Vestone,,Vestone,BS,,IT,,https://find.shell.com/it/fuel/IT_19929-vestone,24/7,Shell,Q110716465
-,visa,,,VESTONE,BS,,IT,,,,,
-,visa,,,VESTONE,BS,,IT,,,,,
-,visa,,,VESTONE,BS,,IT,,,,,
-b0cc6ba1f64ba2b4557a97e3975225ea,western_union,HOTEL RISTORANTE CENTRALE DI BONOMINI,,Vestone,BRESCIA,,IT,+39 339 630 3369,https://location.westernunion.com/it/brescia/vestone/b0cc6ba1f64ba2b4557a97e3975225ea,Mo-Su 09:30-21:00,Western Union,Q861042
+71962957,moneygram,POSTE ITALIANE,,PERTICA BASSA,BS,25078,IT,+39 365 821 132,,Mo 08:20-13:45; Tu 00:00-24:00; We 08:20-13:45; Th 00:00-24:00; Fr 08:20-13:45; Sa-Su 00:00-24:00,MoneyGram,Q1944412
+IT_19929,shell,Vestone,,Vestone,BS,25078,IT,,https://find.shell.com/it/fuel/IT_19929-vestone,24/7,Shell,Q110716465
+,visa,,,VESTONE,BS,25078,IT,,,,,
+,visa,,,VESTONE,BS,25078,IT,,,,,
+,visa,,,VESTONE,BS,25078,IT,,,,,
+b0cc6ba1f64ba2b4557a97e3975225ea,western_union,HOTEL RISTORANTE CENTRALE DI BONOMINI,,Vestone,BRESCIA,25078,IT,+39 339 630 3369,https://location.westernunion.com/it/brescia/vestone/b0cc6ba1f64ba2b4557a97e3975225ea,Mo-Su 09:30-21:00,Western Union,Q861042

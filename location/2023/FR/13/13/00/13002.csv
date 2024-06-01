@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-R357,apple,Apple Marseille,,Marseille,Bouches-du-Rhône,,FR,+33 4 20 10 54 00,https://www.apple.com/fr/retail/marseille,Mo-Su 10:00-20:00,Apple,Q421253
-0003023338,g_star_raw,G-Star RAW Store Marseille Les Terrasses du Port,,MARSEILLE,Bouches-du-Rhône,,FR,+33 4 91 31 74 17,https://www.g-star.com/en_us/stores/fr/g-star-raw-store-marseille-les-terrasses-du-port,Mo-Su 10:00-10:00,G-Star Raw,Q1484081
-9929262,hugo_boss,BOSS Menswear Store,,Marseille,13,,FR,+33 4 91 19 26 67,https://www.hugoboss.com/us/storedetail?storeid=9929262,Mo-Su 10:00-20:00,Hugo Boss,Q491627
-9925634,hugo_boss,"Printemps TDP, HUGO Men SiS",,Marseille,13,,FR,+33 4 91 35 53 65,https://www.hugoboss.com/us/storedetail?storeid=9925634,Mo-Su 10:00-20:00,Hugo Boss,Q491627
-,visa,,,MARSEILLE,BOUCHES-DU-RHONE,,FR,,,,,
+R357,apple,Apple Marseille,,Marseille,Bouches-du-Rhône,13002,FR,+33 4 20 10 54 00,https://www.apple.com/fr/retail/marseille,Mo-Su 10:00-20:00,Apple,Q421253
+0003023338,g_star_raw,G-Star RAW Store Marseille Les Terrasses du Port,,MARSEILLE,Bouches-du-Rhône,13002,FR,+33 4 91 31 74 17,https://www.g-star.com/en_us/stores/fr/g-star-raw-store-marseille-les-terrasses-du-port,Mo-Su 10:00-10:00,G-Star Raw,Q1484081
+9929262,hugo_boss,BOSS Menswear Store,,Marseille,13,13002,FR,+33 4 91 19 26 67,https://www.hugoboss.com/us/storedetail?storeid=9929262,Mo-Su 10:00-20:00,Hugo Boss,Q491627
+9925634,hugo_boss,"Printemps TDP, HUGO Men SiS",,Marseille,13,13002,FR,+33 4 91 35 53 65,https://www.hugoboss.com/us/storedetail?storeid=9925634,Mo-Su 10:00-20:00,Hugo Boss,Q491627
+,visa,,,MARSEILLE,BOUCHES-DU-RHONE,13002,FR,,,,,

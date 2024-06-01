@@ -1,23 +1,23 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00100,audi,AMAG Bern,"Wankdorffeldstrasse 60, 3014 Bern",Bern,Bern,,CH,+41 31 337 55 11,,,Audi,Q23317
-55187222,deichmann,DOSENBACH Filiale Bern Papiermühlestrasse 85,,Bern,Bern,,CH,+41 31 332 06 92,https://stores.dosenbach.ch/ch-de/ch/bern/bern/papiermuehlestrasse-85,Mo-Th 09:00-20:00; Fr 09:00-21:00; Sa 09:00-17:00,Dosenbach,Q2677329
-10023727,shell,SHELL WANKDORF.,,BERN,Bern,,CH,+41 31 332 53 57,https://find.shell.com/ch/fuel/10023727-shell-wankdorf,,Shell,Q110716465
-223-00100,skoda,AMAG Automobil und Motoren AG AMAG Bern,,,BE,,CH,,,,Skoda,Q29637
-https://restaurants.subway.com/#14926651,subway,Subway Wankdorf Center,,Bern,BE,,CH,+41 31 331 04 04,https://restaurants.subway.com/fr/suisse/bern/papiermuhlestr-85,Mo-Th 08:30-20:00; Fr 08:30-21:00; Sa 08:30-17:00,Subway,Q244457
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN BREITENRAIN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
+CHEA00100,audi,AMAG Bern,"Wankdorffeldstrasse 60, 3014 Bern",Bern,Bern,3014,CH,+41 31 337 55 11,,,Audi,Q23317
+55187222,deichmann,DOSENBACH Filiale Bern Papiermühlestrasse 85,,Bern,Bern,3014,CH,+41 31 332 06 92,https://stores.dosenbach.ch/ch-de/ch/bern/bern/papiermuehlestrasse-85,Mo-Th 09:00-20:00; Fr 09:00-21:00; Sa 09:00-17:00,Dosenbach,Q2677329
+10023727,shell,SHELL WANKDORF.,,BERN,Bern,3014,CH,+41 31 332 53 57,https://find.shell.com/ch/fuel/10023727-shell-wankdorf,,Shell,Q110716465
+223-00100,skoda,AMAG Automobil und Motoren AG AMAG Bern,,,BE,3014,CH,,,,Skoda,Q29637
+https://restaurants.subway.com/#14926651,subway,Subway Wankdorf Center,,Bern,BE,3014,CH,+41 31 331 04 04,https://restaurants.subway.com/fr/suisse/bern/papiermuhlestr-85,Mo-Th 08:30-20:00; Fr 08:30-21:00; Sa 08:30-17:00,Subway,Q244457
+,visa,,,BERN,BE,3014,CH,,,,,
+,visa,,,BERN,BE,3014,CH,,,,,
+,visa,,,BERN,BE,3014,CH,,,,,
+,visa,,,BERN,BE,3014,CH,,,,,
+,visa,,,BERN,BE,3014,CH,,,,,
+,visa,,,BERN,BE,3014,CH,,,,,
+,visa,,,BERN,BE,3014,CH,,,,,
+,visa,,,BERN,BE,3014,CH,,,,,
+,visa,,,BERN BREITENRAIN,BE,3014,CH,,,,,
+,visa,,,BERN,BE,3014,CH,,,,,
+,visa,,,BERN,BE,3014,CH,,,,,
+,visa,,,BERN,BE,3014,CH,,,,,
+,visa,,,BERN,BE,3014,CH,,,,,
+,visa,,,BERN,BE,3014,CH,,,,,
+,visa,,,BERN,BE,3014,CH,,,,,
+,visa,,,BERN,BE,3014,CH,,,,,
+,visa,,,BERN,BE,3014,CH,,,,,

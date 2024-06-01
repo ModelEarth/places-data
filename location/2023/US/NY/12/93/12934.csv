@@ -1,9 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-15350,dollar_general,Dollar General,,Ellenburg Center,NY,,US,+1 518-594-2146,https://www.dollargeneral.com/store-directory/ny/ellenburg-center/15350,Mo-Su 08:00-22:00,Dollar General,Q145168
-363667,dunkin_us,Dunkin',,Ellenburg Center,NY,,US,+1 518-483-5705,https://locations.dunkindonuts.com/en/ny/ellenburg-center/5556-state-route-11/363667,Mo-Su 05:00-20:00,Dunkin',Q847743
-1362364,usps,ELLENBURG CENTER,,ELLENBURG CENTER,NY,,US,+1 518-594-7011,,Mo-Fr 08:00-12:00; Sa 08:30-11:30,United States Postal Service,Q668687
-1293400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,40 BRANDY BROOK RD,ELLENBURG CTR,NY,,US,,,,United States Postal Service,Q668687
-1293400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,40 BRANDY BROOK RD,ELLENBURG CTR,NY,,US,,,,United States Postal Service,Q668687
-1293400004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,40 BRANDY BROOK RD,ELLENBURG CTR,NY,,US,,,,United States Postal Service,Q668687
-,visa,,,ELLENBURG CENTER,NY,,US,,,,,
-,visa,,,MERRILL,NY,,US,,,,,
+15350,dollar_general,Dollar General,,Ellenburg Center,NY,12934,US,+1 518-594-2146,https://www.dollargeneral.com/store-directory/ny/ellenburg-center/15350,Mo-Su 08:00-22:00,Dollar General,Q145168
+363667,dunkin_us,Dunkin',,Ellenburg Center,NY,12934,US,+1 518-483-5705,https://locations.dunkindonuts.com/en/ny/ellenburg-center/5556-state-route-11/363667,Mo-Su 05:00-20:00,Dunkin',Q847743
+200327604,exxonmobil,MOUNTAIN MART 112 LLC,,ELLENBURG CENTER,NY,12934,US,,https://www.exxon.com/en/find-station/mobil-ellenburgcenter-ny-mountainmart112llc-200327604,24/7,Mobil,Q109676002
+1362364,usps,ELLENBURG CENTER,,ELLENBURG CENTER,NY,12934,US,+1 518-594-7011,,Mo-Fr 08:00-12:00; Sa 08:30-11:30,United States Postal Service,Q668687
+1293400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,40 BRANDY BROOK RD,ELLENBURG CTR,NY,12934,US,,,,United States Postal Service,Q668687
+1293400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,40 BRANDY BROOK RD,ELLENBURG CTR,NY,12934,US,,,,United States Postal Service,Q668687
+1293400004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,40 BRANDY BROOK RD,ELLENBURG CTR,NY,12934,US,,,,United States Postal Service,Q668687
+,visa,,,ELLENBURG CENTER,NY,12934,US,,,,,
+,visa,,,MERRILL,NY,12934,US,,,,,
+17add5534a5a073b1d28ddd9ef222722,western_union,DOLLAR GENERAL #15350,,Ellenburg Center,NY,12934,US,+1 518-594-2146,https://location.westernunion.com/us/ny/ellenburg-center/17add5534a5a073b1d28ddd9ef222722,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

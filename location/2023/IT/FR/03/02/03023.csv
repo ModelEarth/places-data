@@ -1,13 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-142034,conad_it,Conad,"VIA GIUSEPPE DI VITTORIO 31, 03023 CECCANO",,FR,,IT,+39 0775 621022,https://www.conad.it/ricerca-negozi/conad-via-giuseppe-di-vittorio-31-03023-ceccano--005705,,Conad,Q639075
-141198,conad_it,Conad City,"VIA MAGENTA SNC, 03023 CECCANO",,FR,,IT,+39 0775 623585,https://www.conad.it/ricerca-negozi/conad-city-via-magenta-snc-03023-ceccano--002783,,Conad City,Q57543102
-145248,conad_it,Conad,"VIA PRINCIPE UMBERTO 1, 03023 CECCANO",,FR,,IT,+39 0775 604480,https://www.conad.it/ricerca-negozi/conad-via-principe-umberto-1-03023-ceccano--004232,Mo-Sa 08:30-20:00,Conad,Q639075
-144742,conad_it,Conad,"VIA FABRATERIA VETUS SNC, 03023 CECCANO",,FR,,IT,+39 0775 600560,https://www.conad.it/ricerca-negozi/conad-via-fabrateria-vetus-snc-03023-ceccano--008223,,Conad,Q639075
-141660,conad_it,Conad,"VIA MARANO 297, 03023 CECCANO",,FR,,IT,+39 0775 600573,https://www.conad.it/ricerca-negozi/conad-via-marano-297-03023-ceccano--009196,,Conad,Q639075
-141982,conad_it,Conad,"VIA PER FROSINONE 376, 03023 CECCANO",,FR,,IT,+39 0775 600939,https://www.conad.it/ricerca-negozi/conad-via-per-frosinone-376-03023-ceccano--009771,Mo-Sa 08:00-20:30; Su 08:30-20:30,Conad,Q639075
-T04661,q8_italia,Q8,,CECCANO,FR,,IT,,,,Q8,Q1634762
-T04662,q8_italia,Q8,,CECCANO,FR,,IT,,,,Q8,Q1634762
-,visa,,,CECCANO,FR,,IT,,,,,
-d564a212b947a020ea28eb4fc7752639,western_union,LA CURVA DEL TABACCAIO DI MAGLIOCHETTI G,,Ceccano,FROSINONE,,IT,+39 0775 640189,https://location.westernunion.com/it/frosinone/ceccano/d564a212b947a020ea28eb4fc7752639,Mo-Sa 05:00-20:00,Western Union,Q861042
-82ca7ce7fecdbe739a447fc673c1a84f,western_union,TABACCHERIA PORTAFORTUNA DI DANILO,,Ceccano,FROSINONE,,IT,+39 0775 961118,https://location.westernunion.com/it/frosinone/ceccano/82ca7ce7fecdbe739a447fc673c1a84f,Mo-Sa 06:30-20:00; Su 09:00-13:00,Western Union,Q861042
-745436f99b3b426d4d69cf4de8e7e994,western_union,PALLADINI DINO,,Ceccano,FROSINONE,,IT,+39 0775 604641,https://location.westernunion.com/it/frosinone/ceccano/745436f99b3b426d4d69cf4de8e7e994,Mo-Sa 08:00-20:00,Western Union,Q861042
+142034,conad_it,Conad,"VIA GIUSEPPE DI VITTORIO 31, 03023 CECCANO",,FR,03023,IT,+39 0775 621022,https://www.conad.it/ricerca-negozi/conad-via-giuseppe-di-vittorio-31-03023-ceccano--005705,,Conad,Q639075
+141198,conad_it,Conad City,"VIA MAGENTA SNC, 03023 CECCANO",,FR,03023,IT,+39 0775 623585,https://www.conad.it/ricerca-negozi/conad-city-via-magenta-snc-03023-ceccano--002783,,Conad City,Q57543102
+145248,conad_it,Conad,"VIA PRINCIPE UMBERTO 1, 03023 CECCANO",,FR,03023,IT,+39 0775 604480,https://www.conad.it/ricerca-negozi/conad-via-principe-umberto-1-03023-ceccano--004232,Mo-Sa 08:30-20:00,Conad,Q639075
+144742,conad_it,Conad,"VIA FABRATERIA VETUS SNC, 03023 CECCANO",,FR,03023,IT,+39 0775 600560,https://www.conad.it/ricerca-negozi/conad-via-fabrateria-vetus-snc-03023-ceccano--008223,,Conad,Q639075
+141660,conad_it,Conad,"VIA MARANO 297, 03023 CECCANO",,FR,03023,IT,+39 0775 600573,https://www.conad.it/ricerca-negozi/conad-via-marano-297-03023-ceccano--009196,,Conad,Q639075
+141982,conad_it,Conad,"VIA PER FROSINONE 376, 03023 CECCANO",,FR,03023,IT,+39 0775 600939,https://www.conad.it/ricerca-negozi/conad-via-per-frosinone-376-03023-ceccano--009771,Mo-Sa 08:00-20:30; Su 08:30-20:30,Conad,Q639075
+T04661,q8_italia,Q8,,CECCANO,FR,03023,IT,,,,Q8,Q1634762
+T04662,q8_italia,Q8,,CECCANO,FR,03023,IT,,,,Q8,Q1634762
+,visa,,,CECCANO,FR,03023,IT,,,,,
+d564a212b947a020ea28eb4fc7752639,western_union,LA CURVA DEL TABACCAIO DI MAGLIOCHETTI G,,Ceccano,FROSINONE,03023,IT,+39 0775 640189,https://location.westernunion.com/it/frosinone/ceccano/d564a212b947a020ea28eb4fc7752639,Mo-Sa 05:00-20:00,Western Union,Q861042
+82ca7ce7fecdbe739a447fc673c1a84f,western_union,TABACCHERIA PORTAFORTUNA DI DANILO,,Ceccano,FROSINONE,03023,IT,+39 0775 961118,https://location.westernunion.com/it/frosinone/ceccano/82ca7ce7fecdbe739a447fc673c1a84f,Mo-Sa 06:30-20:00; Su 09:00-13:00,Western Union,Q861042
+745436f99b3b426d4d69cf4de8e7e994,western_union,PALLADINI DINO,,Ceccano,FROSINONE,03023,IT,+39 0775 604641,https://location.westernunion.com/it/frosinone/ceccano/745436f99b3b426d4d69cf4de8e7e994,Mo-Sa 08:00-20:00,Western Union,Q861042

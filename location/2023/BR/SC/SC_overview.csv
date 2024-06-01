@@ -1,420 +1,421 @@
 City,Place Name,Zipcode,Name
-Porto Belo,adidas,,unknown,adidas Outlet Store Porto Belo
-Balneário Camboriú,audi,Av. do Estado Dalmo Vieira 360 88338635 Balneário Camboriú,unknown,AC Balneário
-Blumenau,audi,Rua Dois de Setembro 460 89052-000 Blumenau,unknown,AC Blumenau
-Florianópolis,audi,Avenida Marinheiro Max Schramm 3722 88095-000 Florianópolis,unknown,AC Florianópolis
-Joinville,audi,Rua Ottokar Doerffel 899 89203-307 Joinville,unknown,AC Joinville
-Rio De Janeiro,avis,,unknown,Avis Brazil Rio De Janeiro Airport
-Blumenau,bmw_group,,unknown,Top Car Blumenau
-Florianópolis,bmw_group,,unknown,Top Car FLN
-Chapecó,bmw_group,,unknown,Top Car Chapecó
-Balneário Camboriú,bmw_group,,unknown,Top Car Balneário
-Joinville,bmw_group,,unknown,Euro Import
-Criciúma,bmw_group,,unknown,Top Car Criciúma
-Blumenau,ernst_young,Edifício Tarumã Office Rua 7 de Setembro 1600 - 13º andar - Salas 1302 e 1303 Centro,unknown,EY
-Balneário Camboriú,hugo_boss,,unknown,BOSS Store
-Pomerode,indigo,,unknown,Alles Park
-Jaraguá do Sul,indigo,,unknown,Jaraguá Do Sul Park Shopping
-Lages,indigo,,unknown,Lages Shopping Center
-SÃO JOSÉ,mercedes_benz,,unknown,DVA AUTO COMÉRCIO DE VEÍCULOS LTDA.
-CHAPECÓ,mercedes_benz,,unknown,DVA AUTO COMÉRCIO DE VEÍCULOS LTDA.
-BLUMENAU,mercedes_benz,,unknown,DVA AUTO COMÉRCIO DE VEÍCULOS LTDA.
-JOINVILLE,mercedes_benz,,unknown,DVA AUTO COMÉRCIO DE VEÍCULOS LTDA.
-ITAJAÍ,mercedes_benz,,unknown,DVA AUTO COMÉRCIO DE VEÍCULOS LTDA.
-Florianópolis,nissan_europe,,unknown,VIP FLORIANOPOLIS
-Balneário Camboriú,nissan_europe,,unknown,GLOBO BALNEÁRIO CAMBORIÚ
-São José,nissan_europe,,unknown,GLOBO SAO JOSE
-Itajaí,nissan_europe,,unknown,GLOBO ITAJAI
-Tubarão,nissan_europe,,unknown,VIP TUBARAO
-Lages,nissan_europe,,unknown,VIP LAGES
-Criciúma,nissan_europe,,unknown,VIP CRICIUMA
-Araranguá,nissan_europe,,unknown,VIP ARARANGUA
-Rio do Sul,nissan_europe,,unknown,VIP RIO DO SUL
-Chapecó,nissan_europe,,unknown,VIP CHAPECÓ
-Jaraguá do Sul,nissan_europe,,unknown,NIX JARAGUA DO SUL
-Joinville,nissan_europe,,unknown,NIX JOINVILLE
-Blumenau,nissan_europe,,unknown,NIX BLUMENAU
-Balneário Camboriú,pague_menos_br,,unknown,Pague Menos
-Joinville,pague_menos_br,,unknown,Pague Menos
-São José,pague_menos_br,,unknown,Pague Menos
-Tubarão,pague_menos_br,,unknown,Pague Menos
-Criciúma,pague_menos_br,,unknown,Pague Menos
-Biguaçu,pague_menos_br,,unknown,Pague Menos
-Palhoça,pague_menos_br,,unknown,Pague Menos
-Navegantes,pague_menos_br,,unknown,Pague Menos
-Florianópolis,pague_menos_br,,unknown,Pague Menos
-Araranguá,pague_menos_br,,unknown,Pague Menos
-Sao Caetano,petland_us,879 Rua Rafael Correa Sampaio,unknown,Sao Caetano
-Itajai,petland_us,869 Av. Sete de Setembro,unknown,Itajai
-PORTO UNIAO,shell,,unknown,AUTO POSTO VERENKA LTDA
-BOM RETIRO,shell,,unknown,POSTO AGRICOPEL LTDA
-ITUPORANGA,shell,,unknown,POSTO AGRICOPEL LTDA
-AURORA,shell,,unknown,POSTO DE COMB ESTRELA DO VALE LTDA
-GRAO PARA,shell,,unknown,POSTO GRAO PARA LTDA
-RIO FORTUNA,shell,,unknown,OENNING E CIA LTDA
-SAO MARTINHO,shell,,unknown,AUTO POSTO GABIROBA LTDA
-SAO JOAQUIM,shell,,unknown,NAZARE DE FATIMA D CORREA E CIA LTD
-BRACO DO NORTE,shell,,unknown,MS COMERCIO DE COMBUSTIVEIS LTDA
-ORLEANS,shell,,unknown,POSTO LEAO DO TREVO LTDA
-RIO DO SUL,shell,,unknown,POSTO AGRICOPEL LTDA
-SAO LUDGERO,shell,,unknown,AUTO POSTO COM LTDA
-SAO JOSE,shell,,unknown,POSTO AVENIDA DAS TORRES LTDA
-JOINVILLE,shell,,unknown,POSTO GUAIRA LTDA
-LAGES,shell,,unknown,LUBRISEN COMB E LUBRIF LTDA
-POUSO REDONDO,shell,,unknown,POSTO AGRICOPEL LTDA
-GRAVATAL,shell,,unknown,EDINHO COMERCIO DE COMBUSTIVEIS LTD
-LONTRAS,shell,,unknown,EDEMAR RUSSI CIA LTDA
-SANTO AMARO DA IMPERATRIZ,shell,,unknown,AUTO POSTO ST AMARO IMPERATRIZ LTDA
-PALHOCA,shell,,unknown,POSTO IDEAL LTDA
-MIRIM DOCE,shell,,unknown,COMERCIO DE COMBUSTIVEIS SEMANN LTD
-IBIRAMA,shell,,unknown,POSTO AGRICOPEL LTDA
-GASPAR,shell,,unknown,POSTO AVENIDA DAS COMUNIDADES LTDA
-PRESIDENTE GETULIO,shell,,unknown,COMERCIO DE COMBUSTIVEIS ADAMI LTDA
-NOVA TRENTO,shell,,unknown,TREVISO COMBUSTIVEIS LTDA
-SIDEROPOLIS,shell,,unknown,RIO JORDAO COM DE COMBUSTIVEIS LTDA
-APIUNA,shell,,unknown,POSTO AGRICOPEL LTDA
-TAIO,shell,,unknown,SEEMANN E ANDERLE LTDA
-TUBARAO,shell,,unknown,DNB COMBUST?VEIS EIRELI
-COCAL DO SUL,shell,,unknown,POSTO COCAL DO SUL LTDA
-ITAJAI,shell,,unknown,AUTO POSTO M LTDA
-NAVEGANTES,shell,,unknown,ZONI SUPERMERCADOS LTDA
-BALNEARIO CAMBORIU,shell,,unknown,POSTO AGRICOPEL LTDA
-ILHOTA,shell,,unknown,AUTO POSTO ILHOTA LTDA
-PENHA,shell,,unknown,GIROTTO POSTO DE GASOLINA LTDA
-ITAPEMA,shell,,unknown,COM VAR DERIV PET QUATRO ILHAS LTDA
-BRUSQUE,shell,,unknown,GUARANI COMERCIO COMBUSTIVEIS LTDA
-LUIZ ALVES,shell,,unknown,COMERCIO DE COMBUSTIVEIS MARTENDAL
-BARRA VELHA,shell,,unknown,HAVAN AUTO CENTER LTDA
-GUARAMIRIM,shell,,unknown,POSTO DE GASOLINA MAIOCHI LTDA
-SAO JOAO DO ITAPERIU,shell,,unknown,POSTO DE COMBUSTIVEIS VEH LTDA
-BLUMENAU,shell,,unknown,WF COMERCIO DE COMBUSTVEIS LTDA
-PORTO BELO,shell,,unknown,MENEGATTI PORTO BELO COM COMB LTDA
-BOMBINHAS,shell,,unknown,POSTO PRAIA BOMBAS LTDA
-MAFRA,shell,,unknown,AUTO POSTO PIRAMIDE II LTDA EPP
-SAO LOURENCO DO OESTE,shell,,unknown,BAUER POSTOS COM DE COMB E CONV LTD
-PALMA SOLA,shell,,unknown,NIEDERMAIER E DAHMER LTDA
-SAO DOMINGOS,shell,,unknown,ABAST DE COMBUSTIVEIS GRISS LTDA
-SERRA ALTA,shell,,unknown,AUTO POSTO SERRA ALTA LTDA
-SAO JOSE DO CEDRO,shell,,unknown,POSTO CEDRO LTDA
-MODELO,shell,,unknown,COOP REG ITAIPU
-MARAVILHA,shell,,unknown,ABASTECEDORA FAE LTDA
-SAUDADES,shell,,unknown,POSTO SAUDADES LTDA
-PINHALZINHO,shell,,unknown,COMERCIO DE COMBUSTIVEIS 2012 LTDA
-CORONEL FREITAS,shell,,unknown,PIVA COMERCIO LTDA
-XANXERE,shell,,unknown,EDILSON MARCIO
-FAXINAL DOS GUEDES,shell,,unknown,POSTOS ECONORTE LTDA
-XAXIM,shell,,unknown,BMG COMERCIO DE COMBUSTIVEIS LTDA
-CHAPECO,shell,,unknown,POSTO GAUCHO LTDA
-SEARA,shell,,unknown,IRMAOS BIFFI LTDA
-IPUMIRIM,shell,,unknown,BIFFI E BIFFI LTDA
-NOVA ITABERABA,shell,,unknown,A P ITABERABA COM DE COMB LTDA
-IRANI,shell,,unknown,POSTO SGANZERLA LTDA ME
-CONCORDIA,shell,,unknown,POSTO PARISENTI LTDA
-CAXAMBU DO SUL,shell,,unknown,ABASTECEDORA CAXAMBU LTDA EPP
-SAO CARLOS,shell,,unknown,AUTO POSTO CAMPO VERDE LTDA EPP
-AGUAS DE CHAPECO,shell,,unknown,INES ZEN E FILHOS LTDA
-VARGEM BONITA,shell,,unknown,COM DE COMBUSTIVEL BULGARELLI LTDA
-JABORA,shell,,unknown,AUTO POSTO POYER LTDA
-CATANDUVAS,shell,,unknown,ASSOTRAN TRAN E COM DE COMBU LTDA
-CRICIUMA,shell,,unknown,POSTO ALBINO COM DE COMB TRANSP LT
-ICARA,shell,,unknown,POSTO PARADA OBRIGATORIA LTDA ME
-BALNEARIO RINCAO,shell,,unknown,POSTO FERREIRA LTDA ME
-MARACAJA,shell,,unknown,POSTO PERDIGAO LTDA
-MORRO DA FUMACA,shell,,unknown,POSTO MARAGNO LTDA
-ARARANGUA,shell,,unknown,HAVAN AUTO CENTER LTDA
-MELEIRO,shell,,unknown,AUTO POSTO MELEIRO LTDA
-MORRO GRANDE,shell,,unknown,AUTO POSTO MORRO GRANDE LTDA
-TURVO,shell,,unknown,POSTO ROMANO LTDA
-SOMBRIO,shell,,unknown,COMERCIO DE COMB JAPONES LTDA
-CAPIVARI DE BAIXO,shell,,unknown,L.M COMERCIO DE COMBUSTIVEIS LTDA
-SANTA ROSA DO SUL,shell,,unknown,ABAST DE COMBUSTIVEIS ROBEDER LTDA
-LAGUNA,shell,,unknown,POSTO LEAO DO TREVO LTDA
-SAO JOAO DO SUL,shell,,unknown,BROCCA E VARGAS COMBUSTIVEIS LTDA
-JOACABA,shell,,unknown,COM DE COMB E TRANS ARALDI LTDA EPP
-LUZERNA,shell,,unknown,AUTO POSTO LUZERNA LTDA
-ERVAL VELHO,shell,,unknown,DISTRIB DE COMB PASINATO LTDA
-OURO,shell,,unknown,IRMAOS DAMBROS LTDA
-AGUA DOCE,shell,,unknown,COOPERATIVA DE PROD E CON CONCORDIA
-TANGARA,shell,,unknown,COOP DOS TRANSP DE CARGAS DA REG TA
-CAMPOS NOVOS,shell,,unknown,POSTO COELHO LTDA
-VIDEIRA,shell,,unknown,AUTO POSTO E COM DE COMB ELLO LTDA
-RIO DAS ANTAS,shell,,unknown,AUTO POSTO IPOMEIA LTDA EPP
-ANITA GARIBALDI,shell,,unknown,POSTO DE COMB ARMINDO FOREST LTDA
-CACADOR,shell,,unknown,POSTO BRASILIA LTDA
-FREI ROGERIO,shell,,unknown,CESCA E CIA LTDA
-SAO JOSE DO CERRITO,shell,,unknown,AUTO POSTO JORDY LTDA
-LEBON REGIS,shell,,unknown,AUTO POSTO AG3 EIRELI
-JARAGUA DO SUL,shell,,unknown,POSTO DE COMBUSTVEIS ZE LUCAS LTDA
-SCHROEDER,shell,,unknown,POSTO AGRICOPEL LTDA
-POMERODE,shell,,unknown,POSTO AGRICOPEL LTDA
-ARAQUARI,shell,,unknown,REDE DE POSTOS APOLO LTDA
-TIMBO,shell,,unknown,AUTO POSTO MANARIN LTDA.
-CAMPO ALEGRE,shell,,unknown,AUTO POSTO JK LTDA
-SAO BENTO DO SUL,shell,,unknown,POSTO AGRICOPEL LTDA
-INDAIAL,shell,,unknown,EDEMAR RUSSI CIA LTDA
-FLORIANOPOLIS,shell,,unknown,INGLESES COM DE COMBUSTVEIS LTDA
-BIGUACU,shell,,unknown,POSTO MAR DAS PEDRAS LTDA
-TIJUCAS,shell,,unknown,AUTO POSTO UNIAO LTDA
-CANELINHA,shell,,unknown,SOMMAS COMBUSTIVEIS LTDA
-SAO JOAO BATISTA,shell,,unknown,POSTO AVENIDA DAS PALMEIRAS LTDA
-CURITIBANOS,shell,,unknown,AUTO POSTO R.R.D LTDA
-SAO CRISTOVAO DO SUL,shell,,unknown,POSTO MACA LTDA
-PONTE ALTA DO NORTE,shell,,unknown,CESCA E CIA LTDA
-SANTA CECILIA,shell,,unknown,POSTOS AG LTDA
-SANTA TEREZINHA,shell,,unknown,AUTO POSTO PIJURAUTO LTDA
-MONTE CASTELO,shell,,unknown,AUTO POSTO DE LUCA LTDA
-MAJOR VIEIRA,shell,,unknown,AUTO POSTO DENILSON LTDA
-SAO FRANCISCO DO SUL,shell,,unknown,POSTO AGRICOPEL LTDA
-ASCURRA,shell,,unknown,POSTO Z9 LTDA
-CANOINHAS,shell,,unknown,AUTO POSTO PWIEDADE LTDA
-PAPANDUVA,shell,,unknown,AUTO POSTO PIRAMIDE LTDA
-RIO NEGRINHO,shell,,unknown,AUTO POSTO TRADICAO LTDA
-PAULO LOPES,shell,,unknown,AUTO POSTO LITORAL LTDA
-IMBITUBA,shell,,unknown,IMBITUBA COM DE DER DE PETRO LTDA
-CHAPECÓ,smart,,unknown,DVA AUTO COMÉRCIO DE VEÍCULOS LTDA.
-SÃO JOSÉ,smart,,unknown,DVA AUTO COMÉRCIO DE VEÍCULOS LTDA.
-S FRANCISCO DO SUL,visa,,unknown,unknown
-SAO FRANCISCO DO SUL,visa,,unknown,unknown
-BALNEARIO BARRA DO SUL,visa,,unknown,unknown
-GARUVA,visa,,unknown,unknown
-ARAQUARI,visa,,unknown,unknown
-JOINVILLE,visa,,unknown,unknown
-BARRA VELHA,visa,,unknown,unknown
-PENHA,visa,,unknown,unknown
-NAVEGANTES,visa,,unknown,unknown
-BOMBINHAS,visa,,unknown,unknown
-BALNEARIO PICARRAS,visa,,unknown,unknown
-FLORIANOPOLIS,visa,,unknown,unknown
-SAO JOAO DO ITAPERIU,visa,,unknown,unknown
-PORTO BELO,visa,,unknown,unknown
-ITAJAI,visa,,unknown,unknown
-BALNEARIO CAMBORIU,visa,,unknown,unknown
-ITAPEMA,visa,,unknown,unknown
-CAMBORIU,visa,,unknown,unknown
-GUARAMIRIM,visa,,unknown,unknown
-GOVERNADOR CELSO RAMOS,visa,,unknown,unknown
-TIJUCAS,visa,,unknown,unknown
-LUIZ ALVES,visa,,unknown,unknown
-ILHOTA,visa,,unknown,unknown
-JARAGUA DO SUL,visa,,unknown,unknown
-SCHROEDER,visa,,unknown,unknown
-MASSARANDUBA,visa,,unknown,unknown
-SAO JOSE,visa,,unknown,unknown
-BIGUACU,visa,,unknown,unknown
-CANELINHA,visa,,unknown,unknown
-ITAPOA,visa,,unknown,unknown
-GASPAR,visa,,unknown,unknown
-BRUSQUE,visa,,unknown,unknown
-CAMPO ALEGRE,visa,,unknown,unknown
-PALHOCA,visa,,unknown,unknown
-BLUMENAU,visa,,unknown,unknown
-SAO JOAO BATISTA,visa,,unknown,unknown
-ANTONIO CARLOS,visa,,unknown,unknown
-CORUPA,visa,,unknown,unknown
-SAO BENTO DO SUL,visa,,unknown,unknown
-GUABIRUBA,visa,,unknown,unknown
-POMERODE,visa,,unknown,unknown
-NOVA TRENTO,visa,,unknown,unknown
-SANTO AMARO DA IMPERATRIZ,visa,,unknown,unknown
-SAO PEDRO DE ALCANTARA,visa,,unknown,unknown
-GAROPABA,visa,,unknown,unknown
-PAULO LOPES,visa,,unknown,unknown
-MAJOR GERCINO,visa,,unknown,unknown
-RIO DOS CEDROS,visa,,unknown,unknown
-RIO NEGRINHO,visa,,unknown,unknown
-INDAIAL,visa,,unknown,unknown
-TIMBO,visa,,unknown,unknown
-LAGUNA,visa,,unknown,unknown
-IMBITUBA,visa,,unknown,unknown
-BENEDITO NOVO,visa,,unknown,unknown
-RANCHO QUEIMADO,visa,,unknown,unknown
-SAO BONIFACIO,visa,,unknown,unknown
-ASCURRA,visa,,unknown,unknown
-APIUNA,visa,,unknown,unknown
-MAFRA,visa,,unknown,unknown
-IMARUI,visa,,unknown,unknown
-SAO MARTINHO,visa,,unknown,unknown
-IBIRAMA,visa,,unknown,unknown
-ARMAZEM,visa,,unknown,unknown
-JOSE BOITEUX,visa,,unknown,unknown
-CAPIVARI DE BAIXO,visa,,unknown,unknown
-LONTRAS,visa,,unknown,unknown
-ITAIOPOLIS,visa,,unknown,unknown
-RIO FORTUNA,visa,,unknown,unknown
-GRAVATAL,visa,,unknown,unknown
-IMBUIA,visa,,unknown,unknown
-PRESIDENTE GETULIO,visa,,unknown,unknown
-ALFREDO WAGNER,visa,,unknown,unknown
-TUBARAO,visa,,unknown,unknown
-BRACO DO NORTE,visa,,unknown,unknown
-RIO DO SUL,visa,,unknown,unknown
-JAGUARUNA,visa,,unknown,unknown
-WITMARSUM,visa,,unknown,unknown
-SAO LUDGERO,visa,,unknown,unknown
-ITUPORANGA,visa,,unknown,unknown
-LAURENTINO,visa,,unknown,unknown
-BOM RETIRO,visa,,unknown,unknown
-TREZE DE MAIO,visa,,unknown,unknown
-SANGAO,visa,,unknown,unknown
-PAPANDUVA,visa,,unknown,unknown
-ORLEANS,visa,,unknown,unknown
-TROMBUDO CENTRAL,visa,,unknown,unknown
-PETROLANDIA,visa,,unknown,unknown
-TRES BARRAS,visa,,unknown,unknown
-MORRO DA FUMACA,visa,,unknown,unknown
-SALETE,visa,,unknown,unknown
-URUSSANGA,visa,,unknown,unknown
-AGROLANDIA,visa,,unknown,unknown
-MONTE CASTELO,visa,,unknown,unknown
-LAURO MULLER,visa,,unknown,unknown
-URUBICI,visa,,unknown,unknown
-COCAL DO SUL,visa,,unknown,unknown
-SAO JOAQUIM,visa,,unknown,unknown
-POUSO REDONDO,visa,,unknown,unknown
-TAIO,visa,,unknown,unknown
-CANOINHAS,visa,,unknown,unknown
-BALNEARIO RINCAO,visa,,unknown,unknown
-MAJOR VIEIRA,visa,,unknown,unknown
-ICARA,visa,,unknown,unknown
-CRICIUMA,visa,,unknown,unknown
-BALNEARIO GAIVOTA,visa,,unknown,unknown
-RIO DO CAMPO,visa,,unknown,unknown
-TREVISO,visa,,unknown,unknown
-NOVA VENEZA,visa,,unknown,unknown
-FORQUILHINHA,visa,,unknown,unknown
-SIDEROPOLIS,visa,,unknown,unknown
-ARARANGUA,visa,,unknown,unknown
-BALNEARIO ARROIO DO SILVA,visa,,unknown,unknown
-OTACILIO COSTA,visa,,unknown,unknown
-SANTA CECILIA,visa,,unknown,unknown
-MELEIRO,visa,,unknown,unknown
-IRINEOPOLIS,visa,,unknown,unknown
-TIMBO GRANDE,visa,,unknown,unknown
-TURVO,visa,,unknown,unknown
-SOMBRIO,visa,,unknown,unknown
-LAGES,visa,,unknown,unknown
-CORREIA PINTO,visa,,unknown,unknown
-JACINTO MACHADO,visa,,unknown,unknown
-TIMBE DO SUL,visa,,unknown,unknown
-LEBON REGIS,visa,,unknown,unknown
-SANTA ROSA DO SUL,visa,,unknown,unknown
-CURITIBANOS,visa,,unknown,unknown
-SAO CRISTOVAO DO SUL,visa,,unknown,unknown
-PORTO UNIAO,visa,,unknown,unknown
-CACADOR,visa,,unknown,unknown
-PRAIA GRANDE,visa,,unknown,unknown
-FRAIBURGO,visa,,unknown,unknown
-MATOS COSTA,visa,,unknown,unknown
-MONTE CARLO,visa,,unknown,unknown
-VIDEIRA,visa,,unknown,unknown
-CAMPO BELO DO SUL,visa,,unknown,unknown
-CERRO NEGRO,visa,,unknown,unknown
-IOMERE,visa,,unknown,unknown
-PINHEIRO PRETO,visa,,unknown,unknown
-TANGARA,visa,,unknown,unknown
-IBIAM,visa,,unknown,unknown
-ARROIO TRINTA,visa,,unknown,unknown
-SALTO VELOSO,visa,,unknown,unknown
-CAMPOS NOVOS,visa,,unknown,unknown
-VARGEAO,visa,,unknown,unknown
-IBICARE,visa,,unknown,unknown
-TREZE TILIAS,visa,,unknown,unknown
-ANITA GARIBALDI,visa,,unknown,unknown
-AGUA DOCE,visa,,unknown,unknown
-ERVAL VELHO,visa,,unknown,unknown
-HERVAL D'OESTE,visa,,unknown,unknown
-JOACABA,visa,,unknown,unknown
-LACERDOPOLIS,visa,,unknown,unknown
-CATANDUVAS,visa,,unknown,unknown
-CAPINZAL,visa,,unknown,unknown
-OURO,visa,,unknown,unknown
-VARGEM BONITA,visa,,unknown,unknown
-JABORA,visa,,unknown,unknown
-IRANI,visa,,unknown,unknown
-PONTE SERRADA,visa,,unknown,unknown
-PERITIBA,visa,,unknown,unknown
-CONCORDIA,visa,,unknown,unknown
-ABELARDO LUZ,visa,,unknown,unknown
-IPUMIRIM,visa,,unknown,unknown
-FAXINAL DOS GUEDES,visa,,unknown,unknown
-ARABUTA,visa,,unknown,unknown
-BOM JESUS,visa,,unknown,unknown
-XANXERE,visa,,unknown,unknown
-SAO DOMINGOS,visa,,unknown,unknown
-SEARA,visa,,unknown,unknown
-CHAPECO,visa,,unknown,unknown
-ITA,visa,,unknown,unknown
-XAXIM,visa,,unknown,unknown
-CORDILHEIRA ALTA,visa,,unknown,unknown
-SAO LOURENCO DO OESTE,visa,,unknown,unknown
-QUILOMBO,visa,,unknown,unknown
-CORONEL FREITAS,visa,,unknown,unknown
-GUATAMBU,visa,,unknown,unknown
-CAMPO ERE,visa,,unknown,unknown
-SALTINHO,visa,,unknown,unknown
-PINHALZINHO,visa,,unknown,unknown
-SAUDADES,visa,,unknown,unknown
-AGUAS DE CHAPECO,visa,,unknown,unknown
-SAO CARLOS,visa,,unknown,unknown
-PALMA SOLA,visa,,unknown,unknown
-CUNHATAI,visa,,unknown,unknown
-MARAVILHA,visa,,unknown,unknown
-CUNHA PORA,visa,,unknown,unknown
-PALMITOS,visa,,unknown,unknown
-ROMELANDIA,visa,,unknown,unknown
-IRACEMINHA,visa,,unknown,unknown
-CAIBI,visa,,unknown,unknown
-SAO JOSE DO CEDRO,visa,,unknown,unknown
-RIQUEZA,visa,,unknown,unknown
-DIONISIO CERQUEIRA,visa,,unknown,unknown
-GUARACIABA,visa,,unknown,unknown
-SAO MIGUEL DO OESTE,visa,,unknown,unknown
-DESCANSO,visa,,unknown,unknown
-MONDAI,visa,,unknown,unknown
-IPORA DO OESTE,visa,,unknown,unknown
-PARAISO,visa,,unknown,unknown
-TUNAPOLIS,visa,,unknown,unknown
-SAO JOAO DO OESTE,visa,,unknown,unknown
-ITAPIRANGA,visa,,unknown,unknown
-Concordia,western_union,,unknown,SICOOB CREDIAUC CONCORDIA PA16
-Xaxim,western_union,,unknown,SICOOB MAXICREDITO XAXIM
-Chapeco,western_union,,unknown,KESS COMPANY LTDA
-Centro,western_union,,unknown,BAIANAO MOVEIS 42 FEIRA DE SANTANA
-Sao Francisco Do Sul,western_union,,unknown,LOJAS MM 134 SAO FRANCISCO DO SUL
-Garopaba,western_union,,unknown,CASCAES CAMBIO GAROPABA
-Florianopolis,western_union,,unknown,LOJA BELVITUR FLORIANOPOLIS
-Criciuma,western_union,,unknown,LOJA WU CRICIUMA
-Itajai,western_union,,unknown,LOJAS MM 160 ITAJAI SAO VICENTE
-Navegantes,western_union,,unknown,LOJAS MM 127 NAVEGANTES
-Meia Praia,western_union,,unknown,CONFIDENCE SC NAVEGANTES - QUIOESQUE
-Balneario Camboriu,western_union,,unknown,FAIR BALNEARIO CAMBORIU
-Itapema,western_union,,unknown,LOJAS MM 226 ITAPEMA
-Balneario Barra Do Sul,western_union,,unknown,LOJAS MM 191 BALNEARIO BARRA DO SUL
-Santa Catarina,western_union,,unknown,CONFIDENCE SC CRICIUMA NACOES SH
-Sao Jose,western_union,,unknown,FAIR SAO JOSE
-Itapoa,western_union,,unknown,LOJAS MM 167 ITAPOA
-Joinville,western_union,,unknown,LOJAS MM 142 PARANAGUAMIRIM
-Barra Velha,western_union,,unknown,LOJAS MM 145 BARRA VELHA
-Balneario De Picarras,western_union,,unknown,LOJAS MM 195 PICARRAS
-Jaragua Do Sul,western_union,,unknown,DAYCAMBIO JARAGUA DO SUL
-Blumenau,western_union,,unknown,CONFIDENCE SC BLUMENAU PARK EUROPEU QUIO
-Guaramirim,western_union,,unknown,LOJAS MM 162 GUARAMIRIM
-Gaspar,western_union,,unknown,LOJAS MM 128 GASPAR
-Indaial,western_union,,unknown,LOJAS MM 119 INDAIAL
-Corupa,western_union,,unknown,LOJAS MM 156 CORUPA
-Brusque,western_union,,unknown,LOJAS MM 174 BRUSQUE
-Dionisio Cerqueira,western_union,,unknown,R S S SERVICOS EMPRESARIAIS LTDA
-Rio Negrinho,western_union,,unknown,LOJAS MM 121 RIO NEGRINHO
-Sao Bento Do Sul,western_union,,unknown,LOJAS MM 143 SAO BENTO DO SUL
-Timbo,western_union,,unknown,LOJAS MM 223 TIMBO II
-Bom Jesus Do Oeste,western_union,,unknown,SICOOB CREDITAIPU BOM JESUS DO
-Canoinhas,western_union,,unknown,LOJAS MM 101 CANOINHAS
-Cunha Pora,western_union,,unknown,SICOOB CREDIAL
-Papanduva,western_union,,unknown,LOJAS MM 190 PAPANDUVA
-Pinhalzinho,western_union,,unknown,SICOOB CREDITAIPU MATRIZ
-Saudades,western_union,,unknown,SICOOB CREDITAIPU SAUDADES
-Araquari,western_union,,unknown,LOJAS MM 171 ARAQUARI
-Garuva,western_union,,unknown,LOJAS MM 102 GARUVA
-Itaiopolis,western_union,,unknown,LOJAS MM 122 ITAIOPOLIS
-Mafra,western_union,,unknown,LOJAS MM 103 MAFRA
-Porto Alegre,western_union,,unknown,IFP DC PRAIA DE BELAS
+Porto Belo,adidas,"=""88210-000""",adidas Outlet Store Porto Belo
+Balneário Camboriú,audi,"=""88338635""",AC Balneário
+Blumenau,audi,"=""89052-000""",AC Blumenau
+Florianópolis,audi,"=""88095-000""",AC Florianópolis
+Joinville,audi,"=""89203-307""",AC Joinville
+Rio De Janeiro,avis,"=""21942900""",Avis Brazil Rio De Janeiro Airport
+Blumenau,bmw_group,"=""89015-200""",Top Car Blumenau
+Florianópolis,bmw_group,"=""88075-100""",Top Car FLN
+Chapecó,bmw_group,"=""89805-042""",Top Car Chapecó
+Balneário Camboriú,bmw_group,"=""88338-635""",Top Car Balneário
+Joinville,bmw_group,"=""89214-110""",Euro Import
+Criciúma,bmw_group,"=""88801-100""",Top Car Criciúma
+Blumenau,ernst_young,"=""89010-204""",EY
+Balneário Camboriú,hugo_boss,"=""88339-005""",BOSS Store
+Pomerode,indigo,"=""89107-000""",Alles Park
+Jaraguá do Sul,indigo,"=""89251-000""",Jaraguá Do Sul Park Shopping
+Lages,indigo,"=""88524-400""",Lages Shopping Center
+SÃO JOSÉ,mercedes_benz,"=""88110-600""",DVA AUTO COMÉRCIO DE VEÍCULOS LTDA.
+CHAPECÓ,mercedes_benz,"=""89805-203""",DVA AUTO COMÉRCIO DE VEÍCULOS LTDA.
+BLUMENAU,mercedes_benz,"=""89052-000""",DVA AUTO COMÉRCIO DE VEÍCULOS LTDA.
+JOINVILLE,mercedes_benz,"=""89204-413""",DVA AUTO COMÉRCIO DE VEÍCULOS LTDA.
+ITAJAÍ,mercedes_benz,"=""88301-320""",DVA AUTO COMÉRCIO DE VEÍCULOS LTDA.
+Florianópolis,nissan_europe,"=""88035-000""",VIP FLORIANOPOLIS
+Balneário Camboriú,nissan_europe,"=""88330-663""",GLOBO BALNEÁRIO CAMBORIÚ
+São José,nissan_europe,"=""88102-650""",GLOBO SAO JOSE
+Itajaí,nissan_europe,"=""88306-000""",GLOBO ITAJAI
+Tubarão,nissan_europe,"=""88708-285""",VIP TUBARAO
+Lages,nissan_europe,"=""88523-090""",VIP LAGES
+Criciúma,nissan_europe,"=""88802-001""",VIP CRICIUMA
+Araranguá,nissan_europe,"=""88901-044""",VIP ARARANGUA
+Rio do Sul,nissan_europe,"=""89163-244""",VIP RIO DO SUL
+Chapecó,nissan_europe,"=""89804-060""",VIP CHAPECÓ
+Jaraguá do Sul,nissan_europe,"=""89251-100""",NIX JARAGUA DO SUL
+Joinville,nissan_europe,"=""89237-001""",NIX JOINVILLE
+Blumenau,nissan_europe,"=""89015-203""",NIX BLUMENAU
+Balneário Camboriú,pague_menos_br,"=""88330050""",Pague Menos
+Joinville,pague_menos_br,"=""89204000""",Pague Menos
+São José,pague_menos_br,"=""88117000""",Pague Menos
+Tubarão,pague_menos_br,"=""88705000""",Pague Menos
+Criciúma,pague_menos_br,"=""89201420""",Pague Menos
+Biguaçu,pague_menos_br,"=""88160000""",Pague Menos
+Palhoça,pague_menos_br,"=""88130100""",Pague Menos
+Navegantes,pague_menos_br,"=""88370074""",Pague Menos
+Florianópolis,pague_menos_br,"=""88020302""",Pague Menos
+Araranguá,pague_menos_br,"=""88900049""",Pague Menos
+Sao Caetano,petland_us,unknown,Sao Caetano
+Itajai,petland_us,unknown,Itajai
+PORTO UNIAO,shell,unknown,AUTO POSTO VERENKA LTDA
+BOM RETIRO,shell,unknown,POSTO AGRICOPEL LTDA
+ITUPORANGA,shell,unknown,POSTO AGRICOPEL LTDA
+AURORA,shell,unknown,POSTO DE COMB ESTRELA DO VALE LTDA
+GRAO PARA,shell,unknown,POSTO GRAO PARA LTDA
+RIO FORTUNA,shell,unknown,OENNING E CIA LTDA
+SAO MARTINHO,shell,unknown,AUTO POSTO GABIROBA LTDA
+SAO JOAQUIM,shell,unknown,NAZARE DE FATIMA D CORREA E CIA LTD
+BRACO DO NORTE,shell,unknown,MS COMERCIO DE COMBUSTIVEIS LTDA
+ORLEANS,shell,unknown,POSTO LEAO DO TREVO LTDA
+RIO DO SUL,shell,unknown,POSTO AGRICOPEL LTDA
+SAO LUDGERO,shell,unknown,AUTO POSTO COM LTDA
+SAO JOSE,shell,unknown,POSTO AVENIDA DAS TORRES LTDA
+JOINVILLE,shell,unknown,POSTO GUAIRA LTDA
+LAGES,shell,unknown,LUBRISEN COMB E LUBRIF LTDA
+POUSO REDONDO,shell,unknown,POSTO AGRICOPEL LTDA
+GRAVATAL,shell,unknown,EDINHO COMERCIO DE COMBUSTIVEIS LTD
+LONTRAS,shell,unknown,EDEMAR RUSSI CIA LTDA
+SANTO AMARO DA IMPERATRIZ,shell,unknown,AUTO POSTO ST AMARO IMPERATRIZ LTDA
+PALHOCA,shell,unknown,POSTO IDEAL LTDA
+MIRIM DOCE,shell,unknown,COMERCIO DE COMBUSTIVEIS SEMANN LTD
+IBIRAMA,shell,unknown,POSTO AGRICOPEL LTDA
+GASPAR,shell,unknown,POSTO AVENIDA DAS COMUNIDADES LTDA
+PRESIDENTE GETULIO,shell,unknown,COMERCIO DE COMBUSTIVEIS ADAMI LTDA
+NOVA TRENTO,shell,unknown,TREVISO COMBUSTIVEIS LTDA
+SIDEROPOLIS,shell,unknown,RIO JORDAO COM DE COMBUSTIVEIS LTDA
+APIUNA,shell,unknown,POSTO AGRICOPEL LTDA
+TAIO,shell,unknown,SEEMANN E ANDERLE LTDA
+TUBARAO,shell,unknown,DNB COMBUST?VEIS EIRELI
+COCAL DO SUL,shell,unknown,POSTO COCAL DO SUL LTDA
+ITAJAI,shell,unknown,AUTO POSTO M LTDA
+NAVEGANTES,shell,unknown,ZONI SUPERMERCADOS LTDA
+BALNEARIO CAMBORIU,shell,unknown,POSTO AGRICOPEL LTDA
+ILHOTA,shell,unknown,AUTO POSTO ILHOTA LTDA
+PENHA,shell,unknown,GIROTTO POSTO DE GASOLINA LTDA
+ITAPEMA,shell,unknown,COM VAR DERIV PET QUATRO ILHAS LTDA
+BRUSQUE,shell,unknown,GUARANI COMERCIO COMBUSTIVEIS LTDA
+LUIZ ALVES,shell,unknown,COMERCIO DE COMBUSTIVEIS MARTENDAL
+BARRA VELHA,shell,unknown,HAVAN AUTO CENTER LTDA
+GUARAMIRIM,shell,unknown,POSTO DE GASOLINA MAIOCHI LTDA
+SAO JOAO DO ITAPERIU,shell,unknown,POSTO DE COMBUSTIVEIS VEH LTDA
+BLUMENAU,shell,unknown,WF COMERCIO DE COMBUSTVEIS LTDA
+PORTO BELO,shell,unknown,MENEGATTI PORTO BELO COM COMB LTDA
+BOMBINHAS,shell,unknown,POSTO PRAIA BOMBAS LTDA
+MAFRA,shell,unknown,AUTO POSTO PIRAMIDE II LTDA EPP
+SAO LOURENCO DO OESTE,shell,unknown,BAUER POSTOS COM DE COMB E CONV LTD
+PALMA SOLA,shell,unknown,NIEDERMAIER E DAHMER LTDA
+SAO DOMINGOS,shell,unknown,ABAST DE COMBUSTIVEIS GRISS LTDA
+SERRA ALTA,shell,unknown,AUTO POSTO SERRA ALTA LTDA
+SAO JOSE DO CEDRO,shell,unknown,POSTO CEDRO LTDA
+MODELO,shell,unknown,COOP REG ITAIPU
+MARAVILHA,shell,unknown,ABASTECEDORA FAE LTDA
+SAUDADES,shell,unknown,POSTO SAUDADES LTDA
+PINHALZINHO,shell,unknown,COMERCIO DE COMBUSTIVEIS 2012 LTDA
+CORONEL FREITAS,shell,unknown,PIVA COMERCIO LTDA
+XANXERE,shell,unknown,EDILSON MARCIO
+FAXINAL DOS GUEDES,shell,unknown,POSTOS ECONORTE LTDA
+XAXIM,shell,unknown,BMG COMERCIO DE COMBUSTIVEIS LTDA
+CHAPECO,shell,unknown,POSTO GAUCHO LTDA
+SEARA,shell,unknown,IRMAOS BIFFI LTDA
+IPUMIRIM,shell,unknown,BIFFI E BIFFI LTDA
+NOVA ITABERABA,shell,unknown,A P ITABERABA COM DE COMB LTDA
+IRANI,shell,unknown,POSTO SGANZERLA LTDA ME
+CONCORDIA,shell,unknown,POSTO PARISENTI LTDA
+CAXAMBU DO SUL,shell,unknown,ABASTECEDORA CAXAMBU LTDA EPP
+SAO CARLOS,shell,unknown,AUTO POSTO CAMPO VERDE LTDA EPP
+AGUAS DE CHAPECO,shell,unknown,INES ZEN E FILHOS LTDA
+VARGEM BONITA,shell,unknown,COM DE COMBUSTIVEL BULGARELLI LTDA
+JABORA,shell,unknown,AUTO POSTO POYER LTDA
+CATANDUVAS,shell,unknown,ASSOTRAN TRAN E COM DE COMBU LTDA
+CRICIUMA,shell,unknown,POSTO ALBINO COM DE COMB TRANSP LT
+ICARA,shell,unknown,POSTO PARADA OBRIGATORIA LTDA ME
+BALNEARIO RINCAO,shell,unknown,POSTO FERREIRA LTDA ME
+MARACAJA,shell,unknown,POSTO PERDIGAO LTDA
+MORRO DA FUMACA,shell,unknown,POSTO MARAGNO LTDA
+ARARANGUA,shell,unknown,HAVAN AUTO CENTER LTDA
+MELEIRO,shell,unknown,AUTO POSTO MELEIRO LTDA
+MORRO GRANDE,shell,unknown,AUTO POSTO MORRO GRANDE LTDA
+TURVO,shell,unknown,POSTO ROMANO LTDA
+SOMBRIO,shell,unknown,COMERCIO DE COMB JAPONES LTDA
+CAPIVARI DE BAIXO,shell,unknown,L.M COMERCIO DE COMBUSTIVEIS LTDA
+SANTA ROSA DO SUL,shell,unknown,ABAST DE COMBUSTIVEIS ROBEDER LTDA
+LAGUNA,shell,unknown,POSTO LEAO DO TREVO LTDA
+SAO JOAO DO SUL,shell,unknown,BROCCA E VARGAS COMBUSTIVEIS LTDA
+JOACABA,shell,unknown,COM DE COMB E TRANS ARALDI LTDA EPP
+LUZERNA,shell,unknown,AUTO POSTO LUZERNA LTDA
+ERVAL VELHO,shell,unknown,DISTRIB DE COMB PASINATO LTDA
+OURO,shell,unknown,IRMAOS DAMBROS LTDA
+AGUA DOCE,shell,unknown,COOPERATIVA DE PROD E CON CONCORDIA
+TANGARA,shell,unknown,COOP DOS TRANSP DE CARGAS DA REG TA
+CAMPOS NOVOS,shell,unknown,POSTO COELHO LTDA
+VIDEIRA,shell,unknown,AUTO POSTO E COM DE COMB ELLO LTDA
+RIO DAS ANTAS,shell,unknown,AUTO POSTO IPOMEIA LTDA EPP
+ANITA GARIBALDI,shell,unknown,POSTO DE COMB ARMINDO FOREST LTDA
+CACADOR,shell,unknown,POSTO BRASILIA LTDA
+FREI ROGERIO,shell,unknown,CESCA E CIA LTDA
+SAO JOSE DO CERRITO,shell,unknown,AUTO POSTO JORDY LTDA
+LEBON REGIS,shell,unknown,AUTO POSTO AG3 EIRELI
+JARAGUA DO SUL,shell,unknown,POSTO DE COMBUSTVEIS ZE LUCAS LTDA
+SCHROEDER,shell,unknown,POSTO AGRICOPEL LTDA
+POMERODE,shell,unknown,POSTO AGRICOPEL LTDA
+ARAQUARI,shell,unknown,REDE DE POSTOS APOLO LTDA
+TIMBO,shell,unknown,AUTO POSTO MANARIN LTDA.
+CAMPO ALEGRE,shell,unknown,AUTO POSTO JK LTDA
+SAO BENTO DO SUL,shell,unknown,POSTO AGRICOPEL LTDA
+INDAIAL,shell,unknown,EDEMAR RUSSI CIA LTDA
+FLORIANOPOLIS,shell,unknown,INGLESES COM DE COMBUSTVEIS LTDA
+BIGUACU,shell,unknown,POSTO MAR DAS PEDRAS LTDA
+TIJUCAS,shell,unknown,AUTO POSTO UNIAO LTDA
+CANELINHA,shell,unknown,SOMMAS COMBUSTIVEIS LTDA
+SAO JOAO BATISTA,shell,unknown,POSTO AVENIDA DAS PALMEIRAS LTDA
+CURITIBANOS,shell,unknown,AUTO POSTO R.R.D LTDA
+SAO CRISTOVAO DO SUL,shell,unknown,POSTO MACA LTDA
+PONTE ALTA DO NORTE,shell,unknown,CESCA E CIA LTDA
+SANTA CECILIA,shell,unknown,POSTOS AG LTDA
+SANTA TEREZINHA,shell,unknown,AUTO POSTO PIJURAUTO LTDA
+MONTE CASTELO,shell,unknown,AUTO POSTO DE LUCA LTDA
+MAJOR VIEIRA,shell,unknown,AUTO POSTO DENILSON LTDA
+SAO FRANCISCO DO SUL,shell,unknown,POSTO AGRICOPEL LTDA
+ASCURRA,shell,unknown,POSTO Z9 LTDA
+CANOINHAS,shell,unknown,AUTO POSTO PWIEDADE LTDA
+PAPANDUVA,shell,unknown,AUTO POSTO PIRAMIDE LTDA
+RIO NEGRINHO,shell,unknown,AUTO POSTO TRADICAO LTDA
+PAULO LOPES,shell,unknown,AUTO POSTO LITORAL LTDA
+IMBITUBA,shell,unknown,IMBITUBA COM DE DER DE PETRO LTDA
+CHAPECÓ,smart,"=""89805-203""",DVA AUTO COMÉRCIO DE VEÍCULOS LTDA.
+SÃO JOSÉ,smart,"=""88110-600""",DVA AUTO COMÉRCIO DE VEÍCULOS LTDA.
+RIO DE JANEIRO,visa,"=""BRAZIL""",unknown
+S FRANCISCO DO SUL,visa,"=""89240000""",unknown
+SAO FRANCISCO DO SUL,visa,"=""89240-000""",unknown
+BALNEARIO BARRA DO SUL,visa,"=""89247000""",unknown
+GARUVA,visa,"=""89248000""",unknown
+ARAQUARI,visa,"=""89245-000""",unknown
+JOINVILLE,visa,"=""89237-000""",unknown
+BARRA VELHA,visa,"=""88390-000""",unknown
+PENHA,visa,"=""88385-000""",unknown
+NAVEGANTES,visa,"=""88371-890""",unknown
+BOMBINHAS,visa,"=""88215-000""",unknown
+BALNEARIO PICARRAS,visa,"=""88380-000""",unknown
+FLORIANOPOLIS,visa,"=""88085-000""",unknown
+SAO JOAO DO ITAPERIU,visa,"=""88395000""",unknown
+PORTO BELO,visa,"=""88210-000""",unknown
+ITAJAI,visa,"=""88317-200""",unknown
+BALNEARIO CAMBORIU,visa,"=""88330000""",unknown
+ITAPEMA,visa,"=""88220-000""",unknown
+CAMBORIU,visa,"=""88345-146""",unknown
+GUARAMIRIM,visa,"=""89270-000""",unknown
+GOVERNADOR CELSO RAMOS,visa,"=""88190-000""",unknown
+TIJUCAS,visa,"=""88200-000""",unknown
+LUIZ ALVES,visa,"=""89115000""",unknown
+ILHOTA,visa,"=""88320-000""",unknown
+JARAGUA DO SUL,visa,"=""89261090""",unknown
+SCHROEDER,visa,"=""89275000""",unknown
+MASSARANDUBA,visa,"=""89108000""",unknown
+SAO JOSE,visa,"=""88106-115""",unknown
+BIGUACU,visa,"=""88164-180""",unknown
+CANELINHA,visa,"=""88230000""",unknown
+ITAPOA,visa,"=""89249000""",unknown
+GASPAR,visa,"=""89117-545""",unknown
+BRUSQUE,visa,"=""88359-001""",unknown
+CAMPO ALEGRE,visa,"=""89294000""",unknown
+PALHOCA,visa,"=""88130-005""",unknown
+BLUMENAU,visa,"=""89072-000""",unknown
+SAO JOAO BATISTA,visa,"=""88240000""",unknown
+ANTONIO CARLOS,visa,"=""88180000""",unknown
+CORUPA,visa,"=""89278-000""",unknown
+SAO BENTO DO SUL,visa,"=""89290-000""",unknown
+GUABIRUBA,visa,"=""88360-000""",unknown
+POMERODE,visa,"=""89107-000""",unknown
+NOVA TRENTO,visa,"=""88270000""",unknown
+SANTO AMARO DA IMPERATRIZ,visa,"=""88140000""",unknown
+SAO PEDRO DE ALCANTARA,visa,"=""88125000""",unknown
+GAROPABA,visa,"=""88495-000""",unknown
+PAULO LOPES,visa,"=""88490000""",unknown
+MAJOR GERCINO,visa,"=""88260000""",unknown
+RIO DOS CEDROS,visa,"=""89121000""",unknown
+RIO NEGRINHO,visa,"=""89295-000""",unknown
+INDAIAL,visa,"=""89130-000""",unknown
+TIMBO,visa,"=""89120000""",unknown
+LAGUNA,visa,"=""88790-000""",unknown
+IMBITUBA,visa,"=""88780-000""",unknown
+BENEDITO NOVO,visa,"=""89124000""",unknown
+RANCHO QUEIMADO,visa,"=""88470970""",unknown
+SAO BONIFACIO,visa,"=""88485000""",unknown
+ASCURRA,visa,"=""89138-000""",unknown
+APIUNA,visa,"=""89135-000""",unknown
+MAFRA,visa,"=""89300-000""",unknown
+IMARUI,visa,"=""88770-000""",unknown
+SAO MARTINHO,visa,"=""88765000""",unknown
+IBIRAMA,visa,"=""89140-000""",unknown
+ARMAZEM,visa,"=""88740-000""",unknown
+JOSE BOITEUX,visa,"=""89145000""",unknown
+CAPIVARI DE BAIXO,visa,"=""88745-000""",unknown
+LONTRAS,visa,"=""89182000""",unknown
+ITAIOPOLIS,visa,"=""89340-000""",unknown
+RIO FORTUNA,visa,"=""88760000""",unknown
+GRAVATAL,visa,"=""88735000""",unknown
+IMBUIA,visa,"=""88440000""",unknown
+PRESIDENTE GETULIO,visa,"=""89150-000""",unknown
+ALFREDO WAGNER,visa,"=""88450000""",unknown
+TUBARAO,visa,"=""88702-700""",unknown
+BRACO DO NORTE,visa,"=""88750-000""",unknown
+RIO DO SUL,visa,"=""89160000""",unknown
+JAGUARUNA,visa,"=""88715000""",unknown
+WITMARSUM,visa,"=""89157000""",unknown
+SAO LUDGERO,visa,"=""88730000""",unknown
+ITUPORANGA,visa,"=""88400000""",unknown
+LAURENTINO,visa,"=""89170000""",unknown
+BOM RETIRO,visa,"=""88680-000""",unknown
+TREZE DE MAIO,visa,"=""88710000""",unknown
+SANGAO,visa,"=""88717000""",unknown
+PAPANDUVA,visa,"=""89370-000""",unknown
+ORLEANS,visa,"=""88870000""",unknown
+TROMBUDO CENTRAL,visa,"=""89176-000""",unknown
+PETROLANDIA,visa,"=""88430000""",unknown
+TRES BARRAS,visa,"=""89490000""",unknown
+MORRO DA FUMACA,visa,"=""88830000""",unknown
+SALETE,visa,"=""89196000""",unknown
+URUSSANGA,visa,"=""88840000""",unknown
+AGROLANDIA,visa,"=""88420000""",unknown
+MONTE CASTELO,visa,"=""89380000""",unknown
+LAURO MULLER,visa,"=""88880000""",unknown
+URUBICI,visa,"=""88650000""",unknown
+COCAL DO SUL,visa,"=""88845000""",unknown
+SAO JOAQUIM,visa,"=""88600000""",unknown
+POUSO REDONDO,visa,"=""89172000""",unknown
+TAIO,visa,"=""89190000""",unknown
+CANOINHAS,visa,"=""89460-054""",unknown
+BALNEARIO RINCAO,visa,"=""88828-000""",unknown
+MAJOR VIEIRA,visa,"=""89480000""",unknown
+ICARA,visa,"=""88820-000""",unknown
+CRICIUMA,visa,"=""88808-001""",unknown
+BALNEARIO GAIVOTA,visa,"=""88955-000""",unknown
+RIO DO CAMPO,visa,"=""89198000""",unknown
+TREVISO,visa,"=""88862-000""",unknown
+NOVA VENEZA,visa,"=""88865-000""",unknown
+FORQUILHINHA,visa,"=""88850000""",unknown
+SIDEROPOLIS,visa,"=""88860000""",unknown
+ARARANGUA,visa,"=""88900-000""",unknown
+BALNEARIO ARROIO DO SILVA,visa,"=""88914-000""",unknown
+OTACILIO COSTA,visa,"=""88540000""",unknown
+SANTA CECILIA,visa,"=""89540000""",unknown
+MELEIRO,visa,"=""88920000""",unknown
+IRINEOPOLIS,visa,"=""89440000""",unknown
+TIMBO GRANDE,visa,"=""89545000""",unknown
+TURVO,visa,"=""88930000""",unknown
+SOMBRIO,visa,"=""88960000""",unknown
+LAGES,visa,"=""88505-001""",unknown
+CORREIA PINTO,visa,"=""88535-000""",unknown
+JACINTO MACHADO,visa,"=""88950000""",unknown
+TIMBE DO SUL,visa,"=""88940000""",unknown
+LEBON REGIS,visa,"=""89515000""",unknown
+SANTA ROSA DO SUL,visa,"=""88965000""",unknown
+CURITIBANOS,visa,"=""89520-000""",unknown
+SAO CRISTOVAO DO SUL,visa,"=""89533000""",unknown
+PORTO UNIAO,visa,"=""89400-000""",unknown
+CACADOR,visa,"=""89500000""",unknown
+PRAIA GRANDE,visa,"=""88990000""",unknown
+FRAIBURGO,visa,"=""89580-000""",unknown
+MATOS COSTA,visa,"=""89420000""",unknown
+MONTE CARLO,visa,"=""89618-000""",unknown
+VIDEIRA,visa,"=""89567-102""",unknown
+CAMPO BELO DO SUL,visa,"=""88580000""",unknown
+CERRO NEGRO,visa,"=""88585000""",unknown
+IOMERE,visa,"=""89558000""",unknown
+PINHEIRO PRETO,visa,"=""89570000""",unknown
+TANGARA,visa,"=""89642000""",unknown
+IBIAM,visa,"=""89652000""",unknown
+ARROIO TRINTA,visa,"=""89590000""",unknown
+SALTO VELOSO,visa,"=""89595000""",unknown
+CAMPOS NOVOS,visa,"=""89620000""",unknown
+VARGEAO,visa,"=""89690000""",unknown
+IBICARE,visa,"=""89640000""",unknown
+TREZE TILIAS,visa,"=""89650000""",unknown
+ANITA GARIBALDI,visa,"=""88590000""",unknown
+AGUA DOCE,visa,"=""89654000""",unknown
+ERVAL VELHO,visa,"=""89613000""",unknown
+HERVAL D'OESTE,visa,"=""89610000""",unknown
+JOACABA,visa,"=""89600-000""",unknown
+LACERDOPOLIS,visa,"=""89660000""",unknown
+CATANDUVAS,visa,"=""89670000""",unknown
+CAPINZAL,visa,"=""89665000""",unknown
+OURO,visa,"=""89663-000""",unknown
+VARGEM BONITA,visa,"=""89600000""",unknown
+JABORA,visa,"=""89677000""",unknown
+IRANI,visa,"=""89680000""",unknown
+PONTE SERRADA,visa,"=""89683-000""",unknown
+PERITIBA,visa,"=""89750000""",unknown
+CONCORDIA,visa,"=""89708-015""",unknown
+ABELARDO LUZ,visa,"=""89830000""",unknown
+IPUMIRIM,visa,"=""89790000""",unknown
+FAXINAL DOS GUEDES,visa,"=""89694-000""",unknown
+ARABUTA,visa,"=""89740000""",unknown
+BOM JESUS,visa,"=""89824000""",unknown
+XANXERE,visa,"=""89820000""",unknown
+SAO DOMINGOS,visa,"=""89835000""",unknown
+SEARA,visa,"=""89770000""",unknown
+CHAPECO,visa,"=""89809506""",unknown
+ITA,visa,"=""89760000""",unknown
+XAXIM,visa,"=""89825000""",unknown
+CORDILHEIRA ALTA,visa,"=""89819-000""",unknown
+SAO LOURENCO DO OESTE,visa,"=""89990000""",unknown
+QUILOMBO,visa,"=""89850000""",unknown
+CORONEL FREITAS,visa,"=""89840000""",unknown
+GUATAMBU,visa,"=""89817970""",unknown
+CAMPO ERE,visa,"=""89980000""",unknown
+SALTINHO,visa,"=""89981000""",unknown
+PINHALZINHO,visa,"=""89870000""",unknown
+SAUDADES,visa,"=""89868000""",unknown
+AGUAS DE CHAPECO,visa,"=""89883000""",unknown
+SAO CARLOS,visa,"=""89885000""",unknown
+PALMA SOLA,visa,"=""89985-000""",unknown
+CUNHATAI,visa,"=""89886000""",unknown
+MARAVILHA,visa,"=""89874000""",unknown
+CUNHA PORA,visa,"=""89890000""",unknown
+PALMITOS,visa,"=""89887000""",unknown
+ROMELANDIA,visa,"=""89908000""",unknown
+IRACEMINHA,visa,"=""89891000""",unknown
+CAIBI,visa,"=""89888000""",unknown
+SAO JOSE DO CEDRO,visa,"=""89930000""",unknown
+RIQUEZA,visa,"=""89895000""",unknown
+DIONISIO CERQUEIRA,visa,"=""89950000""",unknown
+GUARACIABA,visa,"=""89920000""",unknown
+SAO MIGUEL DO OESTE,visa,"=""89900000""",unknown
+DESCANSO,visa,"=""89910000""",unknown
+MONDAI,visa,"=""89893000""",unknown
+IPORA DO OESTE,visa,"=""89899000""",unknown
+PARAISO,visa,"=""89906971""",unknown
+TUNAPOLIS,visa,"=""89898000""",unknown
+SAO JOAO DO OESTE,visa,"=""89897000""",unknown
+ITAPIRANGA,visa,"=""89896000""",unknown
+Concordia,western_union,"=""89700-168""",SICOOB CREDIAUC CONCORDIA PA16
+Xaxim,western_union,"=""89825-000""",SICOOB MAXICREDITO XAXIM
+Chapeco,western_union,"=""89803-404""",KESS COMPANY LTDA
+Centro,western_union,unknown,BAIANAO MOVEIS 42 FEIRA DE SANTANA
+Sao Francisco Do Sul,western_union,"=""89240-000""",LOJAS MM 134 SAO FRANCISCO DO SUL
+Garopaba,western_union,"=""88495-000""",CASCAES CAMBIO GAROPABA
+Florianopolis,western_union,"=""88020302""",LOJA BELVITUR FLORIANOPOLIS
+Criciuma,western_union,"=""88801-250""",LOJA WU CRICIUMA
+Itajai,western_union,"=""88309-203""",LOJAS MM 160 ITAJAI SAO VICENTE
+Navegantes,western_union,"=""88375-000""",LOJAS MM 127 NAVEGANTES
+Meia Praia,western_union,"=""88375-000""",CONFIDENCE SC NAVEGANTES - QUIOESQUE
+Balneario Camboriu,western_union,"=""88330-048""",FAIR BALNEARIO CAMBORIU
+Itapema,western_union,"=""88220-000""",LOJAS MM 226 ITAPEMA
+Balneario Barra Do Sul,western_union,"=""89247-000""",LOJAS MM 191 BALNEARIO BARRA DO SUL
+Santa Catarina,western_union,"=""88813-390""",CONFIDENCE SC CRICIUMA NACOES SH
+Sao Jose,western_union,"=""88102-401""",FAIR SAO JOSE
+Itapoa,western_union,"=""89249-000""",LOJAS MM 167 ITAPOA
+Joinville,western_union,"=""89231-595""",LOJAS MM 142 PARANAGUAMIRIM
+Barra Velha,western_union,"=""88390-000""",LOJAS MM 145 BARRA VELHA
+Balneario De Picarras,western_union,"=""88380-000""",LOJAS MM 195 PICARRAS
+Jaragua Do Sul,western_union,"=""89251-700""",DAYCAMBIO JARAGUA DO SUL
+Blumenau,western_union,"=""89052-381""",CONFIDENCE SC BLUMENAU PARK EUROPEU QUIO
+Guaramirim,western_union,"=""89270-000""",LOJAS MM 162 GUARAMIRIM
+Gaspar,western_union,"=""89110-000""",LOJAS MM 128 GASPAR
+Indaial,western_union,"=""89130-000""",LOJAS MM 119 INDAIAL
+Corupa,western_union,"=""89278-000""",LOJAS MM 156 CORUPA
+Brusque,western_union,"=""88350-001""",LOJAS MM 174 BRUSQUE
+Dionisio Cerqueira,western_union,"=""89950000""",R S S SERVICOS EMPRESARIAIS LTDA
+Rio Negrinho,western_union,"=""89295-000""",LOJAS MM 121 RIO NEGRINHO
+Sao Bento Do Sul,western_union,"=""89280-061""",LOJAS MM 143 SAO BENTO DO SUL
+Timbo,western_union,"=""89120-000""",LOJAS MM 223 TIMBO II
+Bom Jesus Do Oeste,western_union,"=""89870-000""",SICOOB CREDITAIPU BOM JESUS DO
+Canoinhas,western_union,"=""89460-000""",LOJAS MM 101 CANOINHAS
+Cunha Pora,western_union,"=""89890-000""",SICOOB CREDIAL
+Papanduva,western_union,"=""89370-000""",LOJAS MM 190 PAPANDUVA
+Pinhalzinho,western_union,"=""89870-000""",SICOOB CREDITAIPU MATRIZ
+Saudades,western_union,"=""89868-000""",SICOOB CREDITAIPU SAUDADES
+Araquari,western_union,unknown,LOJAS MM 171 ARAQUARI
+Garuva,western_union,"=""89248-000""",LOJAS MM 102 GARUVA
+Itaiopolis,western_union,"=""89340-000""",LOJAS MM 122 ITAIOPOLIS
+Mafra,western_union,"=""89300-000""",LOJAS MM 103 MAFRA
+Porto Alegre,western_union,"=""90110-001""",IFP DC PRAIA DE BELAS

@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CL516796,adidas,"adidas Brand Center Santiago, Costanera Center",,santiago,RM,,CL,+56 2 2715 6942,https://www.adidas.co.uk/storefront/CL516796-santiago-av.-andrés-bello-2447-adidas-brand-center-santiago-costanera-center,,Adidas,Q3895
-FOSSI-AAB2425MCC,fossil,Fossil,,Santiago,Región Metropolitana,,CL,+56 2 2916 9226,,Mo-Su 10:00-22:00,Fossil,Q356212
-21f148c6-485d-48c5-8f46-813c3dcf817a,nike,Nike Kicks Lounge Costanera Center,,Santiago,Región Metropolitana,,CL,+56 2 2618 9694,https://www.nike.com/retail/s/nike-kicks-lounge-costanera-center,Mo-Su 10:30-18:00,Nike,Q483915
-40658,starbucks_ar_cl,Costanera Center Pasarela,,Santiago,Metropolitana,,CL,,https://www.starbucks.cl/stores,Mo-Sa 08:30-21:00; Su 09:30-21:00,Starbucks,Q37158
+CL516796,adidas,"adidas Brand Center Santiago, Costanera Center",,santiago,RM,7510689,CL,+56 2 2715 6942,https://www.adidas.co.uk/storefront/CL516796-santiago-av.-andrés-bello-2447-adidas-brand-center-santiago-costanera-center,,Adidas,Q3895
+FOSSI-AAB2425MCC,fossil,Fossil,,Santiago,Región Metropolitana,7510689,CL,+56 2 2916 9226,,Mo-Su 10:00-22:00,Fossil,Q356212
+21f148c6-485d-48c5-8f46-813c3dcf817a,nike,Nike Kicks Lounge Costanera Center,,Santiago,Región Metropolitana,7510689,CL,+56 2 2618 9694,https://www.nike.com/retail/s/nike-kicks-lounge-costanera-center,Mo-Su 10:30-18:00,Nike,Q483915
+40658,starbucks_ar_cl,Costanera Center Pasarela,,Santiago,Metropolitana,7510689,CL,,https://www.starbucks.cl/stores,Mo-Sa 08:30-21:00; Su 09:30-21:00,Starbucks,Q37158

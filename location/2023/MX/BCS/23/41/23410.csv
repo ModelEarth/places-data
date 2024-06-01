@@ -1,14 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-11088,dominos_pizza_mx,Domino's,,Cabo San Lucas,BCS,,MX,+52 624 143 3232,,,Domino's Pizza,Q839466
-productos-famza-sa-de-cv-7291,ppgpaints,"Productos FAMZA, S.A. de C.V.",,"Cabo San Lucas, ",B.C.S.,,MX,+52 624 144 4896,https://www.ppgpaints.com/store-locator/mx/baja-california-sur/cabo-san-lucas-paint-stores/productos-famza-sa-de-cv-7291,,PPG Paints,Q83891559
-,visa,,,LOS CABOS,BAJA CALIFORNIA SUR,,MX,,,,,
-,visa,,,LOS CABOS,BAJA CALIFORNIA SUR,,MX,,,,,
-,visa,,,CABO SAN LUCAS,BAJA CALIFORNIA SUR,,MX,,,,,
-,visa,,,LOS CABOS,BAJA CALIFORNIA SUR,,MX,,,,,
-,visa,,,CABO SAN LUCAS,BAJA CALIFORNIA SUR,,MX,,,,,
-,visa,,,CABO SAN LUCAS,BAJA CALIFORNIA SUR,,MX,,,,,
-,visa,,,LOS CABOS,BAJA CALIFORNIA SUR,,MX,,,,,
-,visa,,,LOS CABOS,B C S,,MX,,,,,
-,visa,,,LOS CABOS,B C S,,MX,,,,,
-c57303a1ced36baf922286a6f9f2895d,western_union,TELECOMM 03003,,Cabo San Lucas,BAJA CALIFORNIA SUR,,MX,+52 800 800 8930,https://location.westernunion.com/mx/baja-california-sur/cabo-san-lucas/c57303a1ced36baf922286a6f9f2895d,Mo-Su 09:00-20:00,Western Union,Q861042
-4a3505dc02b954ce5b82e61e2db235b0,western_union,TELECOMM 03003,,Cabo San Lucas,BAJA CALIFORNIA SUR,,MX,+52 800 800 9889,https://location.westernunion.com/mx/baja-california-sur/cabo-san-lucas/4a3505dc02b954ce5b82e61e2db235b0,Mo-Fr 09:00-15:00; Sa 09:00-12:00,Western Union,Q861042
+11088,dominos_pizza_mx,Domino's,,Cabo San Lucas,BCS,23410,MX,+52 624 143 3232,,,Domino's Pizza,Q839466
+productos-famza-sa-de-cv-7291,ppgpaints,"Productos FAMZA, S.A. de C.V.",,"Cabo San Lucas, ",B.C.S.,23410,MX,+52 624 144 4896,https://www.ppgpaints.com/store-locator/mx/baja-california-sur/cabo-san-lucas-paint-stores/productos-famza-sa-de-cv-7291,,PPG Paints,Q83891559
+,visa,,,LOS CABOS,BAJA CALIFORNIA SUR,23410,MX,,,,,
+,visa,,,LOS CABOS,BAJA CALIFORNIA SUR,23410,MX,,,,,
+,visa,,,CABO SAN LUCAS,BAJA CALIFORNIA SUR,23410,MX,,,,,
+,visa,,,LOS CABOS,BAJA CALIFORNIA SUR,23410,MX,,,,,
+,visa,,,CABO SAN LUCAS,BAJA CALIFORNIA SUR,23410,MX,,,,,
+,visa,,,CABO SAN LUCAS,BAJA CALIFORNIA SUR,23410,MX,,,,,
+,visa,,,LOS CABOS,BAJA CALIFORNIA SUR,23410,MX,,,,,
+,visa,,,LOS CABOS,B C S,23410,MX,,,,,
+,visa,,,LOS CABOS,B C S,23410,MX,,,,,
+c57303a1ced36baf922286a6f9f2895d,western_union,TELECOMM 03003,,Cabo San Lucas,BAJA CALIFORNIA SUR,23410,MX,+52 800 800 8930,https://location.westernunion.com/mx/baja-california-sur/cabo-san-lucas/c57303a1ced36baf922286a6f9f2895d,Mo-Su 09:00-20:00,Western Union,Q861042
+4a3505dc02b954ce5b82e61e2db235b0,western_union,TELECOMM 03003,,Cabo San Lucas,BAJA CALIFORNIA SUR,23410,MX,+52 800 800 9889,https://location.westernunion.com/mx/baja-california-sur/cabo-san-lucas/4a3505dc02b954ce5b82e61e2db235b0,Mo-Fr 09:00-15:00; Sa 09:00-12:00,Western Union,Q861042

@@ -1,3 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-606,lidl_be,,,Pétange,,,LU,,,Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 08:00-13:00,Lidl,Q151954
-3972,valora,k kiosk,,Petange,,,LU,,,,k kiosk,Q60381703
+606,lidl_be,,,Pétange,,4702,LU,,,Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 08:00-13:00,Lidl,Q151954
+44200642_001-renault,renault,GARAGE REINERT SARL,,PETANGE,,4702,LU,+352 50 37 87,,,Renault,Q6686
+44200642_001-dacia,renault,GARAGE REINERT SARL,,PETANGE,,4702,LU,+352 50 37 87,,,Dacia,Q27460
+3972,valora,k kiosk,,Petange,,4702,LU,,,,k kiosk,Q60381703

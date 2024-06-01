@@ -1,24 +1,24 @@
 City,Place Name,Zipcode,Name
-Bragança,audi,Alto das Cantarias Alto das Cantarias 5300-107 Bragança,unknown,Mcoutinho
-Bragança,continente_pt,,unknown,Continente Modelo Bragança
-Macedo de Cavaleiros,continente_pt,,unknown,Continente Bom Dia Macedo de Cavaleiros
-Mirandela,continente_pt,,unknown,Continente Modelo Mirandela
-Arganil,continente_pt,,unknown,Continente Bom Dia Arganil
-Alcanena,continente_pt,,unknown,Continente Bom Dia Alcanena
-Estrada Nacional 249 – km4,mcdonalds_pt,,unknown,McDonald&#39;s Ab&#243;boda
-Bragança,mercedes_benz,,unknown,"M. Coutinho Nordeste - Comércio de Automóveis, S.A."
-unknown,skoda,,unknown,M.COUTINHO NORDESTE
-Vinhais,western_union,,unknown,CTT-CORREIOS DE PORTUGAL S.A
-Mirandela,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Braganca,western_union,,unknown,CAIXA DE CREDITO AGRICOLA
-Macedo De Cavaleiros,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Carrazeda De Ansiaes,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Vila Flor,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Moncorvo,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Torre De Moncorvo,western_union,,unknown,CAIXA DE CREDITO AGRICOLA
-Alfandega Da Fe,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Izeda,western_union,,unknown,CAIXA DE CREDITO AGRICOLA
-Vimioso,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Mogadouro,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Miranda Do Douro,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Freixo De Espada A Cinta,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Bragança,audi,"=""5300-107""",Mcoutinho
+Bragança,continente_pt,"=""5300-068""",Continente Modelo Bragança
+Macedo de Cavaleiros,continente_pt,"=""5340-249""",Continente Bom Dia Macedo de Cavaleiros
+Mirandela,continente_pt,"=""5370-408""",Continente Modelo Mirandela
+Arganil,continente_pt,"=""3300-035 """,Continente Bom Dia Arganil
+Alcanena,continente_pt,"=""2380-015""",Continente Bom Dia Alcanena
+Estrada Nacional 249 – km4,mcdonalds_pt,"=""2785-784""",McDonald&#39;s Ab&#243;boda
+Bragança,mercedes_benz,"=""5300-107""","M. Coutinho Nordeste - Comércio de Automóveis, S.A."
+unknown,skoda,"=""5300-901""",M.COUTINHO NORDESTE
+Vinhais,western_union,"=""5320-999""",CTT-CORREIOS DE PORTUGAL S.A
+Mirandela,western_union,"=""5370999""","CTT - CORREIOS DE PORTUGAL, SA"
+Braganca,western_union,"=""5300-178""",CAIXA DE CREDITO AGRICOLA
+Macedo De Cavaleiros,western_union,"=""5340999""","CTT - CORREIOS DE PORTUGAL, SA"
+Carrazeda De Ansiaes,western_union,"=""5140999""","CTT - CORREIOS DE PORTUGAL, SA"
+Vila Flor,western_union,"=""5360999""","CTT - CORREIOS DE PORTUGAL, SA"
+Moncorvo,western_union,"=""5160999""","CTT - CORREIOS DE PORTUGAL, SA"
+Torre De Moncorvo,western_union,"=""5160-258""",CAIXA DE CREDITO AGRICOLA
+Alfandega Da Fe,western_union,"=""5350999""","CTT - CORREIOS DE PORTUGAL, SA"
+Izeda,western_union,"=""5300-593""",CAIXA DE CREDITO AGRICOLA
+Vimioso,western_union,"=""5230999""","CTT - CORREIOS DE PORTUGAL, SA"
+Mogadouro,western_union,"=""5200999""","CTT - CORREIOS DE PORTUGAL, SA"
+Miranda Do Douro,western_union,"=""5210999""","CTT - CORREIOS DE PORTUGAL, SA"
+Freixo De Espada A Cinta,western_union,"=""5180999""","CTT - CORREIOS DE PORTUGAL, SA"

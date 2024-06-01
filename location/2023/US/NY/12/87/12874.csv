@@ -1,6 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1381660,usps,SILVER BAY,,SILVER BAY,NY,,US,+1 518-543-6613,,Mo-Fr 07:30-11:30; Sa 07:45-11:30,United States Postal Service,Q668687
-1287400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8461 LAKESHORE DR,SILVER BAY,NY,,US,,,,United States Postal Service,Q668687
-1287400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,8461 LAKESHORE DR,SILVER BAY,NY,,US,,,,United States Postal Service,Q668687
-1287400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8461 LAKESHORE DR,SILVER BAY,NY,,US,,,,United States Postal Service,Q668687
-,visa,,,SILVER BAY,NY,,US,,,,,
+1381660,usps,SILVER BAY,,SILVER BAY,NY,12874,US,+1 518-543-6613,,Mo-Fr 07:30-11:30; Sa 07:45-11:30,United States Postal Service,Q668687
+1287400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8461 LAKESHORE DR,SILVER BAY,NY,12874,US,,,,United States Postal Service,Q668687
+1287400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,8461 LAKESHORE DR,SILVER BAY,NY,12874,US,,,,United States Postal Service,Q668687
+1287400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8461 LAKESHORE DR,SILVER BAY,NY,12874,US,,,,United States Postal Service,Q668687
+,visa,,,SILVER BAY,NY,12874,US,,,,,
+silver-bay-ymca,ymca,Silver Bay YMCA,87 Silver Bay Rd,Silver Bay,NY,12874,US,+1 518-543-8833,https://www.ymca.org/locations/silver-bay-ymca,24/7,YMCA,Q157169

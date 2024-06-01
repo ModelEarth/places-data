@@ -1,12 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-183319,bluerhino,Kelly's Food Store (NEW KELLY'S),,Scurry,TX,,US,+1 817-966-9565,,,Blue Rhino,Q65681213
-200311374,exxonmobil,KELLY'S FOOD,,SCURRY,TX,,US,+1 972-452-3900,https://www.exxon.com/en/find-station/exxon-scurry-tx-kellysfood-200311374,Mo-Fr 05:00-22:00; Sa 06:00-22:00; Su 07:00-22:00,Exxon,Q109675651
-https://local.fedex.com/#25233990,fedex,,,Scurry,TX,,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/scurry/crscb,,FedEx,Q459477
-1381054,usps,SCURRY,,SCURRY,TX,,US,+1 972-452-8842,,"Mo-Fr 08:30-12:00,13:30-16:30",United States Postal Service,Q668687
-7515805297,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8315 S STATE HIGHWAY 34,SCURRY,TX,,US,,,,United States Postal Service,Q668687
-7515800968,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,8315 S STATE HIGHWAY 34,SCURRY,TX,,US,,,,United States Postal Service,Q668687
-7515805295,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8315 S STATE HIGHWAY 34,SCURRY,TX,,US,,,,United States Postal Service,Q668687
-,visa,,,SCURRY,TX,,US,,,,,
-,visa,,,SCURRY,TX,,US,,,,,
-,visa,,,SCURRY,TX,,US,,,,,
-,visa,,,SCURRY,TX,,US,,,,,
+183319,bluerhino,Kelly's Food Store (NEW KELLY'S),,Scurry,TX,75158,US,+1 817-966-9565,,,Blue Rhino,Q65681213
+15698,dollar_general,Dollar General,,Scurry,TX,75158,US,+1 972-703-9031,https://www.dollargeneral.com/store-directory/tx/scurry/15698,Mo-Su 08:00-22:00,Dollar General,Q145168
+200311374,exxonmobil,KELLY'S FOOD,,SCURRY,TX,75158,US,+1 972-452-3900,https://www.exxon.com/en/find-station/exxon-scurry-tx-kellysfood-200311374,Mo-Fr 05:00-22:00; Sa 06:00-22:00; Su 07:00-22:00,Exxon,Q109675651
+https://local.fedex.com/#25233990,fedex,,,Scurry,TX,75158,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/scurry/crscb,,FedEx,Q459477
+1381054,usps,SCURRY,,SCURRY,TX,75158,US,+1 972-452-8842,,"Mo-Fr 08:30-12:00,13:30-16:30",United States Postal Service,Q668687
+7515805297,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8315 S STATE HIGHWAY 34,SCURRY,TX,75158,US,,,,United States Postal Service,Q668687
+7515800968,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,8315 S STATE HIGHWAY 34,SCURRY,TX,75158,US,,,,United States Postal Service,Q668687
+7515805295,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8315 S STATE HIGHWAY 34,SCURRY,TX,75158,US,,,,United States Postal Service,Q668687
+,visa,,,SCURRY,TX,75158,US,,,,,
+,visa,,,SCURRY,TX,75158,US,,,,,
+,visa,,,SCURRY,TX,75158,US,,,,,
+,visa,,,SCURRY,TX,75158,US,,,,,
+b81f28e586f4ad52653189c1027307a8,western_union,DOLLAR GENERAL #15698,,Scurry,TX,75158,US,+1 972-703-9031,https://location.westernunion.com/us/tx/scurry/b81f28e586f4ad52653189c1027307a8,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,19 +1,22 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-67407,citi,ATM PENNCREST BANK,,Gallitzin,PA,,US,,,,Citibank,Q857063
-1364361,usps,GALLITZIN,,GALLITZIN,PA,,US,+1 814-886-8231,,Mo-Fr 08:30-12:30; Sa 09:00-12:00,United States Postal Service,Q668687
-1664100006,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,301 FOREST ST,GALLITZIN,PA,,US,,,,United States Postal Service,Q668687
-1664100010,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,701 MAIN ST,GALLITZIN,PA,,US,,,,United States Postal Service,Q668687
-1664100011,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,312 CHURCH ST,GALLITZIN,PA,,US,,,,United States Postal Service,Q668687
-1664100012,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,312 CHURCH ST,GALLITZIN,PA,,US,,,,United States Postal Service,Q668687
-1664100014,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,312 CHURCH ST,GALLITZIN,PA,,US,,,,United States Postal Service,Q668687
-1664100003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,402 SHORT ST,GALLITZIN,PA,,US,,,,United States Postal Service,Q668687
-1664100002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,621 CHURCH ST,GALLITZIN,PA,,US,,,,United States Postal Service,Q668687
-1664100008,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,808 PORTAGE ST,GALLITZIN,PA,,US,,,,United States Postal Service,Q668687
-,visa,,,GALLITZIN,PA,,US,,,,,
-,visa,,,GALLITZIN,PA,,US,,,,,
-,visa,,,GALLITZIN,PA,,US,,,,,
-,visa,,,GALLITZIN,PA,,US,,,,,
-,visa,,,GALLITZIN,PA,,US,,,,,
-,visa,,,GALLITZIN,PA,,US,,,,,
-,visa,,,GALLITZIN,PA,,US,,,,,
-,visa,,,GALLITZIN,PA,,US,,,,,
+67407,citi,ATM PENNCREST BANK,,Gallitzin,PA,16641,US,,,,Citibank,Q857063
+11408,dollar_general,Dollar General,,Gallitzin,PA,16641,US,+1 814-408-4210,https://www.dollargeneral.com/store-directory/pa/gallitzin/11408,Mo-Su 08:00-22:00,Dollar General,Q145168
+1364361,usps,GALLITZIN,,GALLITZIN,PA,16641,US,+1 814-886-8231,,Mo-Fr 08:30-12:30; Sa 09:00-12:00,United States Postal Service,Q668687
+1664100006,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,301 FOREST ST,GALLITZIN,PA,16641,US,,,,United States Postal Service,Q668687
+1664100010,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,701 MAIN ST,GALLITZIN,PA,16641,US,,,,United States Postal Service,Q668687
+1664100011,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,312 CHURCH ST,GALLITZIN,PA,16641,US,,,,United States Postal Service,Q668687
+1664100012,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,312 CHURCH ST,GALLITZIN,PA,16641,US,,,,United States Postal Service,Q668687
+1664100014,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,312 CHURCH ST,GALLITZIN,PA,16641,US,,,,United States Postal Service,Q668687
+1664100003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,402 SHORT ST,GALLITZIN,PA,16641,US,,,,United States Postal Service,Q668687
+1664100002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,621 CHURCH ST,GALLITZIN,PA,16641,US,,,,United States Postal Service,Q668687
+1664100008,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,808 PORTAGE ST,GALLITZIN,PA,16641,US,,,,United States Postal Service,Q668687
+,visa,,,GALLITZIN,PA,16641,US,,,,,
+,visa,,,GALLITZIN,PA,16641,US,,,,,
+,visa,,,GALLITZIN,PA,16641,US,,,,,
+,visa,,,GALLITZIN,PA,16641,US,,,,,
+,visa,,,GALLITZIN,PA,16641,US,,,,,
+,visa,,,GALLITZIN,PA,16641,US,,,,,
+,visa,,,GALLITZIN,PA,16641,US,,,,,
+,visa,,,GALLITZIN,PA,16641,US,,,,,
+,visa,,,GALLITZIN,PA,16641,US,,,,,
+a9ab573d5d6e72a874ab2a225ae6feba,western_union,DOLLAR GENERAL #11408,,Gallitzin,PA,16641,US,+1 814-408-4210,https://location.westernunion.com/us/pa/gallitzin/a9ab573d5d6e72a874ab2a225ae6feba,Mo-Su 08:00-22:00,Western Union,Q861042

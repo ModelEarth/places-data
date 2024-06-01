@@ -1,4 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1043725,alamo,Querétaro Fiesta Inn,,Queretaro,,,MX,422150474,,,ALAMO,Q1429287
-,visa,,,QUERETARO,,,MX,,,,,
-,visa,,,QUERETARO,,,MX,,,,,
+1043725,alamo,Querétaro Fiesta Inn,,Queretaro,,76010,MX,422150474,,,ALAMO,Q1429287
+mexico#queretaro,ernst_young,EY,"Localidad El Marqués Autopista KM 206 Col. Fracc. Monte Miranda N° Exterior 5 Int, Torre, Complejo Nouvalia, Piso 8 Municipio El Marqués",Querétaro,,76010,MX,+52 442 216 6429,https://www.ey.com/locations/mexico#queretaro,,EY,Q489097
+mexico#ey-cybersecurity-operations-center,ernst_young,EY Cybersecurity Operations Center,"Localidad El Marqués Autopista KM 206 Col. Fracc. Monte Miranda N° Exterior 5 Int, Torre, Complejo Nouvalia, Piso 5 Municipio El Marqués",Querétaro,,76010,MX,+52 442 216 6429,https://www.ey.com/locations/mexico#ey-cybersecurity-operations-center,,EY,Q489097
+,visa,,,QUERETARO,,76010,MX,,,,,
+,visa,,,QUERETARO,,76010,MX,,,,,

@@ -1,14 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-FR011017,aldi_nord_fr,ALDI Auray,,Auray,Bretagne,,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-20:00; Su 08:30-12:30,ALDI,Q41171373
-https://www.avis.com/en/locations/fr/auray/ay1,avis,Avis France Auray,,Auray,1ER Etage,,FR,+33 2 97 29 00 29,https://www.avis.com/en/locations/fr/auray/ay1,Mo 08:30-12:00; Tu-Fr 09:00-12:00; Sa 09:00-14:00,Avis,Q791136
-https://www.avis.com/en/locations/fr/auray/xm1,avis,Avis France Auray,,Auray,1ER Etage,,FR,+33 2 97 29 00 29,https://www.avis.com/en/locations/fr/auray/xm1,Mo 08:30-12:00; Tu-Fr 09:00-12:00; Sa 09:00-14:00,Avis,Q791136
-569,grand_optical,Opticien AURAY Générale d'Optique,,Auray,Bretagne,,FR,+33 2 97 31 27 39,,Mo-Sa 09:30-19:00,Grand Optical,Q3113677
-995-02034,skoda,KERMORVANT AUTOMOBILES,,,BRE,,FR,,,,Skoda,Q29637
-,visa,,,SENE,BRETAGNE,,FR,,,,,
-,visa,,,AURAY,BRETAGNE,,FR,,,,,
-,visa,,,BAUD,BRETAGNE,,FR,,,,,
-,visa,,,LOMENER,BRETAGNE,,FR,,,,,
-,visa,,,PLUMELEC,BRETAGNE,,FR,,,,,
-,visa,,,BUBRY,BRETAGNE,,FR,,,,,
-,visa,,,PONTIVY,BRETAGNE,,FR,,,,,
-,visa,,,GUEMENE SUR SCORFF,BRETAGNE,,FR,,,,,
+FR011017,aldi_nord_fr,ALDI Auray,,Auray,Bretagne,56400,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-20:00; Su 08:30-12:30,ALDI,Q41171373
+https://www.avis.com/en/locations/fr/auray/ay1,avis,Avis France Auray,,Auray,1ER Etage,56400,FR,+33 2 97 29 00 29,https://www.avis.com/en/locations/fr/auray/ay1,Mo 08:30-12:00; Tu-Fr 09:00-12:00; Sa 09:00-14:00,Avis,Q791136
+https://www.avis.com/en/locations/fr/auray/xm1,avis,Avis France Auray,,Auray,1ER Etage,56400,FR,+33 2 97 29 00 29,https://www.avis.com/en/locations/fr/auray/xm1,Mo 08:30-12:00; Tu-Fr 09:00-12:00; Sa 09:00-14:00,Avis,Q791136
+569,grand_optical,Opticien AURAY Générale d'Optique,,Auray,Bretagne,56400,FR,+33 2 97 31 27 39,,Mo-Sa 09:30-19:00,Grand Optical,Q3113677
+995-02034,skoda,KERMORVANT AUTOMOBILES,,,BRE,56400,FR,,,,Skoda,Q29637
+,visa,,,SENE,BRETAGNE,56400,FR,,,,,
+,visa,,,AURAY,BRETAGNE,56400,FR,,,,,
+,visa,,,BAUD,BRETAGNE,56400,FR,,,,,
+,visa,,,LOMENER,BRETAGNE,56400,FR,,,,,
+,visa,,,PLUMELEC,BRETAGNE,56400,FR,,,,,
+,visa,,,BUBRY,BRETAGNE,56400,FR,,,,,
+,visa,,,PONTIVY,BRETAGNE,56400,FR,,,,,
+,visa,,,GUEMENE SUR SCORFF,BRETAGNE,56400,FR,,,,,

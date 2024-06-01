@@ -1,8 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-Ford23ARGes,ford,VIEL AUTOMOTORES,,Capital Federal,,,AR,,www.vielautomotores.com.ar,Mo-Su 09:00-20:00,Ford,Q44294
-AR_10038144,shell,DEHEZA S.A.,,CAPITAL FEDERAL,,,AR,+54 11 4701-5491,https://find.shell.com/ar/fuel/AR_10038144-deheza-s-a,24/7,Shell,Q110716465
-AR_10038122,shell,DEHEZA S.A.,,CAPITAL FEDERAL,,,AR,+54 11 4782-6598,https://find.shell.com/ar/fuel/AR_10038122-deheza-s-a,24/7,Shell,Q110716465
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
+Ford23ARGes,ford,VIEL AUTOMOTORES,,Capital Federal,,1429,AR,,www.vielautomotores.com.ar,Mo-Su 09:00-20:00,Ford,Q44294
+bike_buenosaires:483,gbfs,175 - PLAZA MACKENNA,,,,1429,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+bike_buenosaires:486,gbfs,220 - PLAZA FELIX LIMA,,,,1429,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+bike_buenosaires:489,gbfs,288 - SECRETARÍA DE DEPORTES,,,,1429,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+bike_buenosaires:500,gbfs,235 - COMUNA 13,,,,1429,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+bike_buenosaires:501,gbfs,020 - GRECIA,,,,1429,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+bike_buenosaires:525,gbfs,317 - ESCUELA RAGGIO,,,,1429,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+bike_buenosaires:526,gbfs,088 - NUÑEZ ,,,,1429,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+AR_10038144,shell,DEHEZA S.A.,,CAPITAL FEDERAL,,1429,AR,+54 11 4701-5491,https://find.shell.com/ar/fuel/AR_10038144-deheza-s-a,24/7,Shell,Q110716465
+AR_10038122,shell,DEHEZA S.A.,,CAPITAL FEDERAL,,1429,AR,+54 11 4782-6598,https://find.shell.com/ar/fuel/AR_10038122-deheza-s-a,24/7,Shell,Q110716465
+,visa,,,CAPITAL FEDERAL,,1429,AR,,,,,
+,visa,,,CAPITAL FEDERAL,,1429,AR,,,,,
+,visa,,,CAPITAL FEDERAL,,1429,AR,,,,,
+,visa,,,CAPITAL FEDERAL,,1429,AR,,,,,

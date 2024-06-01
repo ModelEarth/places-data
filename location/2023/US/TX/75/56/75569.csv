@@ -1,20 +1,25 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-226173,bluerhino,Atwoods Ranch & Home Goods #63,,Nash,TX,,US,+1 903-716-0770,,,Blue Rhino,Q65681213
-355919,dunkin_us,Dunkin',,Nash,TX,,US,+1 903-255-7622,https://locations.dunkindonuts.com/en/tx/nash/1955-n-kings-highway/355919,Mo-Su 05:00-22:00,Dunkin',Q847743
-200315540,exxonmobil,PARADISE QUICKSTOP #06,,NASH,TX,,US,+1 903-831-6999,https://www.exxon.com/en/find-station/exxon-nash-tx-paradisequickstop06-200315540,Mo-Su 05:00-00:00,Exxon,Q109675651
-https://local.fedex.com/#25236030,fedex,,,Nash,TX,,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/nash/txkda,,FedEx,Q459477
-3470,mightyflame,PARADISE QUICK STOP #6,,NASH,TX,,US,+1 903-831-6999,,,Mighty Flame,
-1284,pilot_flyingj,Pilot Dealer,,Nash,TX,,US,+1 903-255-7167,https://locations.pilotflyingj.com/us/tx/nash/1955-n-kings-hwy,,Pilot,Q7194412
-1272,steak_n_shake,Steak n Shake,,Nash,TX,,US,+1 903-255-7277,https://www.steaknshake.com/locations/tx-nash-n-kings-highway/,,Steak N Shake,Q7605233
-1374418,usps,NASH,,NASH,TX,,US,+1 903-838-7991,,Mo-Fr 08:30-16:30,United States Postal Service,Q668687
-7556900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1910 N KINGS HWY,NASH,TX,,US,,,,United States Postal Service,Q668687
-7556900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1910 N KINGS HWY,NASH,TX,,US,,,,United States Postal Service,Q668687
-7556900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1910 N KINGS HWY,NASH,TX,,US,,,,United States Postal Service,Q668687
-7556900005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1910 N KINGS HWY,NASH,TX,,US,,,,United States Postal Service,Q668687
-,visa,,,NASH,TX,,US,,,,,
-,visa,,,NASH,TX,,US,,,,,
-,visa,,,NASH,TX,,US,,,,,
-,visa,,,NASH,TX,,US,,,,,
-,visa,,,TEXARKANA,TX,,US,,,,,
-,visa,,,NASH,TX,,US,,,,,
-47d4d23f9e1f003dddb3dfe8253191ee,western_union,E-Z MART #4449,,Nash,TX,,US,+1 903-832-9182,https://location.westernunion.com/us/tx/nash/47d4d23f9e1f003dddb3dfe8253191ee,Mo-Su 08:00-20:00,Western Union,Q861042
+226173,bluerhino,Atwoods Ranch & Home Goods #63,,Nash,TX,75569,US,+1 903-716-0770,,,Blue Rhino,Q65681213
+10358,burgerking,Burger King,,NASH,TX,75569,US,+1 903-831-6999,https://www.bk.com/store-locator/store/restaurant_5858,Mo-Th 05:00-22:00; Fr 05:00-23:00; Sa 06:00-23:00; Su 07:00-22:00,Burger King,Q177054
+9494,dollar_general,Dollar General,,Nash,TX,75569,US,+1 430-562-3127,https://www.dollargeneral.com/store-directory/tx/nash/9494,Mo-Su 08:00-22:00,Dollar General,Q145168
+355919,dunkin_us,Dunkin',,Nash,TX,75569,US,+1 903-255-7622,https://locations.dunkindonuts.com/en/tx/nash/1955-n-kings-highway/355919,Mo-Su 05:00-22:00,Dunkin',Q847743
+200315540,exxonmobil,PARADISE QUICKSTOP #06,,NASH,TX,75569,US,+1 903-831-6999,https://www.exxon.com/en/find-station/exxon-nash-tx-paradisequickstop06-200315540,Mo-Su 05:00-00:00,Exxon,Q109675651
+https://local.fedex.com/#25236030,fedex,,,Nash,TX,75569,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/nash/txkda,,FedEx,Q459477
+3470,mightyflame,PARADISE QUICK STOP #6,,NASH,TX,75569,US,+1 903-831-6999,,,Mighty Flame,
+1284,pilot_flyingj,Pilot Dealer,,Nash,TX,75569,US,+1 903-255-7167,https://locations.pilotflyingj.com/us/tx/nash/1955-n-kings-hwy,,Pilot,Q7194412
+12744857,shell,1955 N KINGS HWY,,NASH,TX,75569,US,+1 903-255-7167,https://find.shell.com/us/fuel/12744857-1955-n-kings-hwy,24/7,Shell,Q110716465
+12483119,shell,257 E NEW BOSTON RD,,NASH,TX,75569,US,+1 903-255-1487,https://find.shell.com/us/fuel/12483119-257-e-new-boston-rd,24/7,Shell,Q110716465
+1272,steak_n_shake,Steak n Shake,,Nash,TX,75569,US,+1 903-255-7277,https://www.steaknshake.com/locations/tx-nash-n-kings-highway/,,Steak N Shake,Q7605233
+1374418,usps,NASH,,NASH,TX,75569,US,+1 903-838-7991,,Mo-Fr 08:30-16:30,United States Postal Service,Q668687
+7556900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1910 N KINGS HWY,NASH,TX,75569,US,,,,United States Postal Service,Q668687
+7556900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1910 N KINGS HWY,NASH,TX,75569,US,,,,United States Postal Service,Q668687
+7556900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1910 N KINGS HWY,NASH,TX,75569,US,,,,United States Postal Service,Q668687
+7556900005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1910 N KINGS HWY,NASH,TX,75569,US,,,,United States Postal Service,Q668687
+,visa,,,NASH,TX,75569,US,,,,,
+,visa,,,NASH,TX,75569,US,,,,,
+,visa,,,NASH,TX,75569,US,,,,,
+,visa,,,NASH,TX,75569,US,,,,,
+,visa,,,TEXARKANA,TX,75569,US,,,,,
+,visa,,,NASH,TX,75569,US,,,,,
+02d9fe1d70ea5eaa96b50ebdb2519a2d,western_union,DOLLAR GENERAL #9494,,Nash,TX,75569,US,+1 430-562-3127,https://location.westernunion.com/us/tx/nash/02d9fe1d70ea5eaa96b50ebdb2519a2d,Mo-Su 08:00-22:00,Western Union,Q861042
+47d4d23f9e1f003dddb3dfe8253191ee,western_union,E-Z MART #4449,,Nash,TX,75569,US,+1 903-832-9182,https://location.westernunion.com/us/tx/nash/47d4d23f9e1f003dddb3dfe8253191ee,Mo-Su 08:00-20:00,Western Union,Q861042

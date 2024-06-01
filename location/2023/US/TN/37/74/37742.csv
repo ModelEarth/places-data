@@ -1,8 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25236621,fedex,,,Greenback,TN,,US,+1 800-463-3339,https://local.fedex.com/en-us/tn/greenback/rkwaa,,FedEx,Q459477
-161759,marathon_petroleum_us,GREENBACK CORNER MKT DELI,,GREENBACK,TN,,US,+1 865-856-5000,,,Marathon,Q458363
-1365562,usps,GREENBACK,,GREENBACK,TN,,US,+1 865-856-3523,,"Mo-Fr 08:00-12:00,13:00-16:00",United States Postal Service,Q668687
-3774200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6726 MORGANTON RD,GREENBACK,TN,,US,,,,United States Postal Service,Q668687
-3774200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6726 MORGANTON RD,GREENBACK,TN,,US,,,,United States Postal Service,Q668687
-,visa,,,GREENBACK,TN,,US,,,,,
-,visa,,,GREENBACK,TN,,US,,,,,
+11517,dollar_general,Dollar General,,Greenback,TN,37742,US,+1 865-424-0379,https://www.dollargeneral.com/store-directory/tn/greenback/11517,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25236621,fedex,,,Greenback,TN,37742,US,+1 800-463-3339,https://local.fedex.com/en-us/tn/greenback/rkwaa,,FedEx,Q459477
+161759,marathon_petroleum_us,GREENBACK CORNER MKT DELI,,GREENBACK,TN,37742,US,+1 865-856-5000,,,Marathon,Q458363
+1365562,usps,GREENBACK,,GREENBACK,TN,37742,US,+1 865-856-3523,,"Mo-Fr 08:00-12:00,13:00-16:00",United States Postal Service,Q668687
+3774200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6726 MORGANTON RD,GREENBACK,TN,37742,US,,,,United States Postal Service,Q668687
+3774200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6726 MORGANTON RD,GREENBACK,TN,37742,US,,,,United States Postal Service,Q668687
+,visa,,,GREENBACK,TN,37742,US,,,,,
+,visa,,,GREENBACK,TN,37742,US,,,,,
+2cdced4e25c9f37200d51c86eac096f7,western_union,DOLLAR GENERAL #11517,,Greenback,TN,37742,US,+1 865-424-0379,https://location.westernunion.com/us/tn/greenback/2cdced4e25c9f37200d51c86eac096f7,Mo-Fr 08:00-22:00; Sa-Su 07:00-23:00,Western Union,Q861042

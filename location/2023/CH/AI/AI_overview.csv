@@ -1,37 +1,37 @@
 City,Place Name,Zipcode,Name
-Appenzell,audi,Gontenstrasse 1 9050 Appenzell,unknown,Scheidweg-Garage AG
-Appenzell,bmw_group,,unknown,Sepp Fässler AG
-Herisau,burgerking,,unknown,Burger King
-Buchs,burgerking,,unknown,Burger King
-Appenzell Inner Rhodes,ich_tanke_strom,Zielstrasse 13  0 Appenzell,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Balgacherstrasse 203  0 Heerbrugg,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Bankgasse  9050 Appenzell,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Spitalgässli Spital und Pflegezentrum Appenzell  9050 Appenzell,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,St. Josefstrasse  9108 Gonten,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Gaiserstrasse  9050 Appenzell,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Im Park Hotel Hof Weissbad AG  9057 Weissbad,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Schachen  9063 Stein,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Kaustrasse  9108 Gontenbad,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Zielstrasse  9050 Appenzell,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Im Park  9057 Weissbad,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Dorfstrasse  9413 Oberegg,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Sportplatzstrasse 2  9436 Balgach,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Erlenstrasse  9435 Heerbrugg,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Zehntfeldstrasse 4  9443 Widnau,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Turnhallestrasse 1  9436 Balgach,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Bahnhofstrasse 29-33  9443 Widnau,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Hauptstrasse  Balgach,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Schützenstrasse 15  9436 Balgach,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Feldstrasse 11  9050 Appenzell,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Rössli  Steinegg / West,unknown,unknown
-Appenzell Inner Rhodes,ich_tanke_strom,Nollisweid 36  9050 Appenzell Meistersrüte,unknown,unknown
-Appenzell,mercedes_benz,,unknown,Zeughausgarage AG
-Möhlin,nissan_europe,,unknown,Vasellari AG
-Flühli,nissan_europe,,unknown,Frei Touring Garage GmbH
-unknown,skoda,,unknown,Scheidweg-Garage AG
-BRUELISAU,visa,,unknown,unknown
-WEISSBAD,visa,,unknown,unknown
-GONTEN,visa,,unknown,unknown
-APPENZELL,visa,,unknown,unknown
-HASLEN,visa,,unknown,unknown
-OBEREGG,visa,,unknown,unknown
+Appenzell,audi,"=""9050""",Scheidweg-Garage AG
+Appenzell,bmw_group,"=""9050""",Sepp Fässler AG
+Herisau,burgerking,"=""9100""",Burger King
+Buchs,burgerking,"=""9470""",Burger King
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell Inner Rhodes,ich_tanke_strom,unknown,unknown
+Appenzell,mercedes_benz,"=""9050""",Zeughausgarage AG
+Möhlin,nissan_europe,"=""4313""",Vasellari AG
+Flühli,nissan_europe,"=""6173""",Frei Touring Garage GmbH
+unknown,skoda,"=""9050""",Scheidweg-Garage AG
+BRUELISAU,visa,"=""9058""",unknown
+WEISSBAD,visa,"=""9057""",unknown
+GONTEN,visa,"=""9108""",unknown
+APPENZELL,visa,"=""9050""",unknown
+HASLEN,visa,"=""9054""",unknown
+OBEREGG,visa,"=""9413""",unknown

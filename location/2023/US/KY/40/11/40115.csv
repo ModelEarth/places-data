@@ -1,6 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1360084,usps,CUSTER,,CUSTER,KY,,US,+1 270-536-3627,,Mo-Fr 10:00-14:00; Sa 09:30-12:30,United States Postal Service,Q668687
-4011500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6028 E HIGHWAY 86,CUSTER,KY,,US,,,,United States Postal Service,Q668687
-4011500005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6028 E HIGHWAY 86,CUSTER,KY,,US,,,,United States Postal Service,Q668687
-,visa,,,CUSTER,KY,,US,,,,,
-,visa,,,CUSTER,KY,,US,,,,,
+17041,dollar_general,Dollar General,,Custer,KY,40115,US,+1 502-632-7225,https://www.dollargeneral.com/store-directory/ky/custer/17041,Mo-Su 08:00-22:00,Dollar General,Q145168
+1360084,usps,CUSTER,,CUSTER,KY,40115,US,+1 270-536-3627,,Mo-Fr 10:00-14:00; Sa 09:30-12:30,United States Postal Service,Q668687
+4011500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6028 E HIGHWAY 86,CUSTER,KY,40115,US,,,,United States Postal Service,Q668687
+4011500005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6028 E HIGHWAY 86,CUSTER,KY,40115,US,,,,United States Postal Service,Q668687
+,visa,,,CUSTER,KY,40115,US,,,,,
+,visa,,,CUSTER,KY,40115,US,,,,,
+ec93807bf5599ec26273aab33a7c7403,western_union,DOLLAR GENERAL #17041,,Custer,KY,40115,US,+1 502-632-7225,https://location.westernunion.com/us/ky/custer/ec93807bf5599ec26273aab33a7c7403,Mo-Su 08:00-22:00,Western Union,Q861042

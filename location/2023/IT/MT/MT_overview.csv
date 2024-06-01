@@ -1,69 +1,69 @@
 City,Place Name,Zipcode,Name
-Venice,avis,,unknown,Avis Italy Venice Airport
-Matera,avis,,unknown,Avis Italy Matera
-MATERA,bmw_group,,unknown,ULTRAMOTOR SRL
-Matera,brico_io_it,,unknown,MATERA
-unknown,conad_it,VIA DELLE ARTI 22 75100 MATERA,unknown,Conad
-unknown,conad_it,VIA GIACOMO RACIOPPI 7 75100 MATERA,unknown,unknown
-Matera,gamestop_it,,unknown,MATERA
-Bosco Soprano - Policoro,giunti_al_punto_it,S.s. Ionica 106 Km 422 c/o Centro Commerciale Heraclea 75025 Bosco Soprano - Policoro MT,unknown,Libreria Giunti al Punto Policoro
-SCANZANO JONICO,moneygram,,unknown,UFFICIO IN STILE
-FERRANDINA,moneygram,,unknown,EUROPOSTE
-MATERA,moneygram,,unknown,TABACCHI GUERRICCHIO
-POLICORO,moneygram,,unknown,FLORENTINA SERVIZI
-MATERA,q8_italia,,unknown,Q8 Easy
-PISTICCI,q8_italia,,unknown,Q8
-POLICORO,q8_italia,,unknown,Q8
-NOVA SIRI,q8_italia,,unknown,Q8
-FERRANDINA,q8_italia,,unknown,Q8
-SCANZANO JONICO,q8_italia,,unknown,Q8
-unknown,remax_it,Via Nazionale 142 75100 Matera MT Italia,unknown,RE/MAX Sprint
-unknown,remax_it,Via Lucana 56 75100 Matera MT Italia,unknown,RE/MAX Sprint 2
-unknown,skoda,,unknown,AUTOCITY MATERA SRL
-Martellago,tigota_it,,unknown,Tigotà
-Masera' di Padova,tigota_it,,unknown,Tigotà
-Abbiategrasso,tigota_it,,unknown,Tigotà
-Brembate,tigota_it,,unknown,Tigotà
-Manerbio,tigota_it,,unknown,Tigotà
-Limbiate,tigota_it,,unknown,Tigotà
-Mortara,tigota_it,,unknown,Tigotà
-VALSINNI,visa,,unknown,unknown
-NOVA SIRI SCALO,visa,,unknown,unknown
-ROTONDELLA,visa,,unknown,unknown
-ALIANO,visa,,unknown,unknown
-TURSI,visa,,unknown,unknown
-POLICORO,visa,,unknown,unknown
-STIGLIANO,visa,,unknown,unknown
-MONTALBANO JONICO,visa,,unknown,unknown
-SCANZANO JONICO,visa,,unknown,unknown
-ACCETTURA,visa,,unknown,unknown
-PISTICCI,visa,,unknown,unknown
-MARCONIA,visa,,unknown,unknown
-GARAGUSO,visa,,unknown,unknown
-SALANDRA,visa,,unknown,unknown
-BERNALDA,visa,,unknown,unknown
-METAPONTO,visa,,unknown,unknown
-FERRANDINA,visa,,unknown,unknown
-TRICARICO,visa,,unknown,unknown
-POMARICO,visa,,unknown,unknown
-GRASSANO,visa,,unknown,unknown
-MATERA,visa,,unknown,unknown
-GROTTOLE,visa,,unknown,unknown
-MIGLIONICO,visa,,unknown,unknown
-MONTESCAGLIOSO,visa,,unknown,unknown
-IRSINA,visa,,unknown,unknown
-Accettura,western_union,,unknown,DIMILTA FILOMENA
-San Mauro Forte,western_union,,unknown,ABATE ENZIO
-Stigliano,western_union,,unknown,MARIANO GIUSEPPE
-Grassano,western_union,,unknown,TABACCHERIA DEL CORSO DI DARAIO DOMENICO
-Matera,western_union,,unknown,SASSO PAOLA
-Pomarico,western_union,,unknown,BAR CENTRALE DI MATERA DOMENICA ANNA
-Ferrandina,western_union,,unknown,TABACCHERIA PUNTOMATIC DI LIUZZI FRANCES
-Rotondella,western_union,,unknown,FALCONE VITTORIA
-Montalbano Jonico,western_union,,unknown,FAVALE NICOLA
-Bernalda,western_union,,unknown,ANTICHI TABACCHI
-Montescaglioso,western_union,,unknown,CARRIERO MARIO
-Nova Siri,western_union,,unknown,CESENA CARMELA
-Pisticci,western_union,,unknown,CARBONE ANTONIO
-Scanzano Jonico,western_union,,unknown,IANUZZIELLO NICOLA
-Policoro,western_union,,unknown,SAMMARTINO FRANCESCO
+Venice,avis,"=""30100""",Avis Italy Venice Airport
+Matera,avis,"=""75100""",Avis Italy Matera
+MATERA,bmw_group,"=""75100""",ULTRAMOTOR SRL
+Matera,brico_io_it,"=""75100""",MATERA
+unknown,conad_it,"=""75100""",Conad
+unknown,conad_it,"=""75100""",unknown
+Matera,gamestop_it,"=""75100""",MATERA
+Bosco Soprano - Policoro,giunti_al_punto_it,"=""75025""",Libreria Giunti al Punto Policoro
+SCANZANO JONICO,moneygram,"=""75020""",UFFICIO IN STILE
+FERRANDINA,moneygram,"=""75013""",EUROPOSTE
+MATERA,moneygram,"=""75100""",TABACCHI GUERRICCHIO
+POLICORO,moneygram,"=""75025""",FLORENTINA SERVIZI
+MATERA,q8_italia,"=""75100""",Q8 Easy
+PISTICCI,q8_italia,"=""75015""",Q8
+POLICORO,q8_italia,"=""75025""",Q8
+NOVA SIRI,q8_italia,"=""75020""",Q8
+FERRANDINA,q8_italia,"=""75013""",Q8
+SCANZANO JONICO,q8_italia,"=""75020""",Q8
+unknown,remax_it,"=""75100""",RE/MAX Sprint
+unknown,remax_it,"=""75100""",RE/MAX Sprint 2
+unknown,skoda,"=""75100""",AUTOCITY MATERA SRL
+Martellago,tigota_it,"=""30030""",Tigotà
+Masera' di Padova,tigota_it,"=""35020""",Tigotà
+Abbiategrasso,tigota_it,"=""20081""",Tigotà
+Brembate,tigota_it,"=""24041""",Tigotà
+Manerbio,tigota_it,"=""25025""",Tigotà
+Limbiate,tigota_it,"=""20812""",Tigotà
+Mortara,tigota_it,"=""27036""",Tigotà
+VALSINNI,visa,"=""75029""",unknown
+NOVA SIRI SCALO,visa,"=""75020""",unknown
+ROTONDELLA,visa,"=""75026""",unknown
+ALIANO,visa,"=""75010""",unknown
+TURSI,visa,"=""75028""",unknown
+POLICORO,visa,"=""75025""",unknown
+STIGLIANO,visa,"=""75018""",unknown
+MONTALBANO JONICO,visa,"=""75023""",unknown
+SCANZANO JONICO,visa,"=""75020""",unknown
+ACCETTURA,visa,"=""75011""",unknown
+PISTICCI,visa,"=""75015""",unknown
+MARCONIA,visa,"=""75015""",unknown
+GARAGUSO,visa,"=""75010""",unknown
+SALANDRA,visa,"=""75017""",unknown
+BERNALDA,visa,"=""75012""",unknown
+METAPONTO,visa,"=""75012""",unknown
+FERRANDINA,visa,"=""75013""",unknown
+TRICARICO,visa,"=""75019""",unknown
+POMARICO,visa,"=""75016""",unknown
+GRASSANO,visa,"=""75014""",unknown
+MATERA,visa,"=""75100""",unknown
+GROTTOLE,visa,"=""75010""",unknown
+MIGLIONICO,visa,"=""75010""",unknown
+MONTESCAGLIOSO,visa,"=""75024""",unknown
+IRSINA,visa,"=""75022""",unknown
+Accettura,western_union,"=""75011""",DIMILTA FILOMENA
+San Mauro Forte,western_union,"=""75010""",ABATE ENZIO
+Stigliano,western_union,"=""75018""",MARIANO GIUSEPPE
+Grassano,western_union,"=""75014""",TABACCHERIA DEL CORSO DI DARAIO DOMENICO
+Matera,western_union,"=""75100""",SASSO PAOLA
+Pomarico,western_union,"=""75016""",BAR CENTRALE DI MATERA DOMENICA ANNA
+Ferrandina,western_union,"=""75013""",TABACCHERIA PUNTOMATIC DI LIUZZI FRANCES
+Rotondella,western_union,"=""75026""",FALCONE VITTORIA
+Montalbano Jonico,western_union,"=""75023""",FAVALE NICOLA
+Bernalda,western_union,"=""75012""",ANTICHI TABACCHI
+Montescaglioso,western_union,"=""75024""",CARRIERO MARIO
+Nova Siri,western_union,"=""75020""",CESENA CARMELA
+Pisticci,western_union,"=""75015""",CARBONE ANTONIO
+Scanzano Jonico,western_union,"=""75020""",IANUZZIELLO NICOLA
+Policoro,western_union,"=""75025""",SAMMARTINO FRANCESCO

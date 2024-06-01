@@ -1,12 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-202809,bluerhino,CASEY'S GENERAL STORE #1615,,CUBA,IL,,US,+1 309-785-5105,,,Blue Rhino,Q65681213
-68616426545006142700100000000000,bp,BP,,Cuba,IL,,US,+1 309-785-7143,,24/7,BP,Q152057
-https://restaurants.subway.com/#14903942,subway,Subway,,Cuba Fulton,IL,,US,+1 309-785-7081,https://restaurants.subway.com/united-states/il/cuba/330-n-1st-st,Mo-Sa 08:30-22:00; Su 09:00-20:00,Subway,Q244457
-1359983,usps,CUBA,,CUBA,IL,,US,+1 309-785-8043,,"Mo-Fr 09:00-13:00,14:00-16:00; Sa 09:00-10:30",United States Postal Service,Q668687
-6142700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,307 E JEFFERSON ST,CUBA,IL,,US,,,,United States Postal Service,Q668687
-6142700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,307 E JEFFERSON ST,CUBA,IL,,US,,,,United States Postal Service,Q668687
-6142700000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,200 S 3RD ST,CUBA,IL,,US,,,,United States Postal Service,Q668687
-,visa,,,CUBA,IL,,US,,,,,
-,visa,,,CUBA,IL,,US,,,,,
-,visa,,,CUBA,IL,,US,,,,,
-,visa,,,CUBA,IL,,US,,,,,
+202809,bluerhino,CASEY'S GENERAL STORE #1615,,CUBA,IL,61427,US,+1 309-785-5105,,,Blue Rhino,Q65681213
+68616426545006142700100000000000,bp,BP,,Cuba,IL,61427,US,+1 309-785-7143,,24/7,BP,Q152057
+12400,dollar_general,Dollar General,,Cuba,IL,61427,US,+1 309-322-2260,https://www.dollargeneral.com/store-directory/il/cuba/12400,Mo-Su 08:00-21:00,Dollar General,Q145168
+https://restaurants.subway.com/#14903942,subway,Subway,,Cuba Fulton,IL,61427,US,+1 309-785-7081,https://restaurants.subway.com/united-states/il/cuba/330-n-1st-st,Mo-Sa 08:30-22:00; Su 09:00-20:00,Subway,Q244457
+1359983,usps,CUBA,,CUBA,IL,61427,US,+1 309-785-8043,,"Mo-Fr 09:00-13:00,14:00-16:00; Sa 09:00-10:30",United States Postal Service,Q668687
+6142700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,307 E JEFFERSON ST,CUBA,IL,61427,US,,,,United States Postal Service,Q668687
+6142700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,307 E JEFFERSON ST,CUBA,IL,61427,US,,,,United States Postal Service,Q668687
+6142700000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,200 S 3RD ST,CUBA,IL,61427,US,,,,United States Postal Service,Q668687
+,visa,,,CUBA,IL,61427,US,,,,,
+,visa,,,CUBA,IL,61427,US,,,,,
+,visa,,,CUBA,IL,61427,US,,,,,
+,visa,,,CUBA,IL,61427,US,,,,,
+6b6833c82feceed5b225118d2e935f47,western_union,DOLLAR GENERAL #12400,,Cuba,IL,61427,US,+1 309-322-2260,https://location.westernunion.com/us/il/cuba/6b6833c82feceed5b225118d2e935f47,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

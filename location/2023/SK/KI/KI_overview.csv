@@ -1,150 +1,150 @@
 City,Place Name,Zipcode,Name
-Košice,audi,Vozárová 5 040 17 Košice,unknown,Audi Centrum Košice
-Košice,audi,Alejová 4 040 11 Košice,unknown,Moris Slovakia
-Košice,billa,,unknown,KOŠICE ŤAHANOVCE
-Moldava Nad Bodvou,billa,,unknown,MOLDAVA NAD BODVOU
-Michalovce,billa,,unknown,MICHALOVCE
-Rožňava,billa,,unknown,ROŽŇAVA
-Strážske,billa,,unknown,STRÁŽSKE
-Spišská N/V,billa,,unknown,BILLA SLOWAKEI FIL. 520
-Trebišov,deichmann,,unknown,DEICHMANN predajňu Trebišov Komenského 3907
-Spišská Nová Ves,deichmann,,unknown,DEICHMANN predajňu Spišská Nová Ves Medza 14
-Rožňava,deichmann,,unknown,DEICHMANN predajňu Rožňava Alej Jána Pavla Ii. 4048/2
-Michalovce,deichmann,,unknown,DEICHMANN predajňu Michalovce A. Sládkoviča 6110/5
-Košice,deichmann,,unknown,DEICHMANN predajňu Košice Moldavská Cesta 32
-Košice-Nad jazerom,deichmann,,unknown,DEICHMANN predajňu Košice-Nad jazerom Napájadlá 3212/1E
-Michalovce,dr_max,,unknown,"Špitálska 4, Michalovce"
-Košice,dr_max,,unknown,"Panelová ulica 536/2, Košice"
-Spišská Nová Ves,dr_max,,unknown,"Hviezdoslavova 24, Spišská Nová Ves"
-Čierna nad Tisou,dr_max,,unknown,"Hlavná 106, Čierna nad Tisou"
-Gelnica,dr_max,,unknown,"Nemocničná 42/33, Gelnica"
-Rožňava,dr_max,,unknown,"Šafárikova 1970, Rožňava"
-Trebišov,dr_max,,unknown,"HM Tesco, M.R. Štefánika 3824/208, Trebišov"
-Dobšiná,dr_max,,unknown,"SNP 549, Dobšiná"
-Plešivec,dr_max,,unknown,"Železničná 865, Plešivec"
-Moldava nad Bodvou,dr_max,,unknown,"Školská 24, Moldava nad Bodvou"
-Sečovce,dr_max,,unknown,"Dargovských hrdinov 6, Sečovce"
-Krompachy,dr_max,,unknown,"Banícka štvrť 774/1, Krompachy"
-unknown,ich_tanke_strom,Ptrukša 170  076 77 Ptrukša,unknown,unknown
-unknown,ich_tanke_strom,Drahňov 8  076 74 Drahňov,unknown,unknown
-unknown,ich_tanke_strom,Veľká Ida 373  044 55 Veľká Ida,unknown,unknown
-unknown,ich_tanke_strom,Námestie osloboditeľov 1035/70  071 1 Michalovce,unknown,unknown
-unknown,ich_tanke_strom,Námestie Jána Pavla II. č. 520  094 22 Nižný Hrušov,unknown,unknown
-unknown,ich_tanke_strom,Dubčekova 227  076 61 Dargov,unknown,unknown
-unknown,ich_tanke_strom,Fraňa Kráľa 66  071 1 Michalovce,unknown,unknown
-unknown,ich_tanke_strom,07101 Michalovce  071 1 Michalovce,unknown,unknown
-unknown,ich_tanke_strom,Rešica 118  044 73 Rešica,unknown,unknown
-unknown,ich_tanke_strom,Tušická Nová Ves 213  072 2 Tušická Nová Ves,unknown,unknown
-unknown,ich_tanke_strom,Štefánikova 1390/10  071 1 Michalovce,unknown,unknown
-unknown,ich_tanke_strom,Lipová 3  076 62 Dvorianky,unknown,unknown
-unknown,ich_tanke_strom,Tušice 129  072 2 Tušice,unknown,unknown
-unknown,ich_tanke_strom,Jána Kostru 2583  075 1 Trebišov,unknown,unknown
-unknown,ich_tanke_strom,Kolinovce 129 05342  053 42 Kolinovce,unknown,unknown
-unknown,ich_tanke_strom,L. N. Tolstého 86/1  079 1 Veľké Kapušany,unknown,unknown
-unknown,ich_tanke_strom,Herľany 47  044 45 Rankovce,unknown,unknown
-unknown,ich_tanke_strom,Trhovište 400  072 4 Trhovište,unknown,unknown
-unknown,ich_tanke_strom,Československej armády 724  045 1 Moldava nad Bodvou,unknown,unknown
-Košice,mercedes_benz,,unknown,MOTOR - CAR Košice s.r.o.
-Michalovce,mercedes_benz,,unknown,"Motor - Car Michalovce, s.r.o."
-Spišská Nová Ves,orlen,,unknown,Benzina 718 Spišská Nová Ves
-unknown,pepco,,unknown,Pepco
-Kosice,starbucks_eu,Namestie osloboditelov 1 040 01 Kosice 04001 Kosice,unknown,Kosice Aupark
-Spišská Nová Ves,tedi,,unknown,TEDi Betriebs s.r.o.
-Spisska Nova Ves,tedi,,unknown,TEDi Betriebs s.r.o.
-Moldava nad Bodvou,tedi,,unknown,TEDi Betriebs s.r.o.
-Košice,tedi,,unknown,TEDi Betriebs s.r.o.
-Kosice,tedi,,unknown,TEDi Betriebs s.r.o.
-Kosice - Nad Jazerom,tedi,,unknown,TEDi Betriebs s.r.o.
-Michalovce,tedi,,unknown,TEDi Betriebs s.r.o.
-Trebisov,tedi,,unknown,TEDi Betriebs s.r.o.
-KOŠICE,visa,,unknown,unknown
-PLEŠIVEC,visa,,unknown,unknown
-SLAVOŠOVCE,visa,,unknown,unknown
-ROŽŇAVA,visa,,unknown,unknown
-MOLDAVA NAD BODVOU,visa,,unknown,unknown
-JASOV,visa,,unknown,unknown
-NALEPKOVO,visa,,unknown,unknown
-KRAĽOVSKY CHLMEC,visa,,unknown,unknown
-KOŠICE - JUH,visa,,unknown,unknown
-SPIŠSKA NOVA VES,visa,,unknown,unknown
-ČIERNA NAD TISOU,visa,,unknown,unknown
-KOŠICE - TAHANOVCE,visa,,unknown,unknown
-TREBIŠOV,visa,,unknown,unknown
-VEĽKE KAPUŠANY,visa,,unknown,unknown
-SEČOVCE,visa,,unknown,unknown
-KYSAK,visa,,unknown,unknown
-MICHALOVCE,visa,,unknown,unknown
-SOBRANCE,visa,,unknown,unknown
-Velky Hores,western_union,,unknown,SLOVENSKA POSTA S P
-Leles,western_union,,unknown,SLOVENSKA POSTA S P
-Streda Nad Bodrogom,western_union,,unknown,SLOVENSKA POSTA S P
-Kralovsky Chlmec,western_union,,unknown,SLOVENSKA POSTA S P
-Velke Kapusany,western_union,,unknown,SLOVENSKA POSTA S P
-Somotor,western_union,,unknown,SLOVENSKA POSTA S P
-Oborin,western_union,,unknown,SLOVENSKA POSTA S P
-Malcice,western_union,,unknown,SLOVENSKA POSTA S P
-Palin,western_union,,unknown,SKPAY AS
-Sobrance,western_union,,unknown,SLOVENSKA POSTA S P
-Drahnov,western_union,,unknown,SKPAY AS
-Jovsa,western_union,,unknown,SLOVENSKA POSTA S P
-Hatalov,western_union,,unknown,SLOVENSKA POSTA S P
-Michalany Pri Trebisove,western_union,,unknown,SLOVENSKA POSTA S P
-Cecehov,western_union,,unknown,SLOVENSKA POSTA S P
-Zaluzice,western_union,,unknown,SLOVENSKA POSTA S P
-Lastomir,western_union,,unknown,SLOVENSKA POSTA S P
-Bracovce,western_union,,unknown,SLOVENSKA POSTA S P
-Hran,western_union,,unknown,SKPAY AS
-Michalovce,western_union,,unknown,SLOVENSKA POSTA S P
-Trebisov,western_union,,unknown,SLOVENSKA POSTA S P
-Vojcice,western_union,,unknown,SLOVENSKA POSTA S P
-Lekarovce,western_union,,unknown,SLOVENSKA POSTA S P
-Secovce,western_union,,unknown,SLOVENSKA POSTA S P
-Rakovec Nad Ondavou,western_union,,unknown,SLOVENSKA POSTA S P
-Zemplinska Teplica,western_union,,unknown,SKPAY AS
-Kuzmice,western_union,,unknown,SLOVENSKA POSTA S P
-Trhoviste,western_union,,unknown,SLOVENSKA POSTA S P
-Pozdisovce,western_union,,unknown,SLOVENSKA POSTA S P
-Zdana,western_union,,unknown,SLOVENSKA POSTA S P
-Sena,western_union,,unknown,SLOVENSKA POSTA S P
-Slanec,western_union,,unknown,SKPAY AS
-Perin Chym,western_union,,unknown,SKPAY AS
-Plesivec,western_union,,unknown,SLOVENSKA POSTA S P
-Cecejovce,western_union,,unknown,SKPAY AS
-Gemerska Horka,western_union,,unknown,SLOVENSKA POSTA S P
-Valaliky,western_union,,unknown,SLOVENSKA POSTA S P
-Velka Ida,western_union,,unknown,SLOVENSKA POSTA S P
-Kosice,western_union,,unknown,SLOVENSKA POSTA S P
-Rozhanovce,western_union,,unknown,SLOVENSKA POSTA S P
-Brezno,western_union,,unknown,SLOVENSKA POSTA S P
-Strazske,western_union,,unknown,SLOVENSKA POSTA S P
-Remetske Hamre,western_union,,unknown,SLOVENSKA POSTA S P
-Kecerovce,western_union,,unknown,SLOVENSKA POSTA S P
-Turna Nad Bodvou,western_union,,unknown,SLOVENSKA POSTA S P
-Moldava Nad Bodvou,western_union,,unknown,SLOVENSKA POSTA S P
-Sady Nad Torysou,western_union,,unknown,SLOVENSKA POSTA S P
-Bidovce,western_union,,unknown,SLOVENSKA POSTA S P
-Svedlar,western_union,,unknown,SLOVENSKA POSTA S P
-Helcmanovce,western_union,,unknown,SLOVENSKA POSTA S P
-Mnisek Nad Hnilcom,western_union,,unknown,SLOVENSKA POSTA S P
-Kysak,western_union,,unknown,SLOVENSKA POSTA S P
-Nalepkovo,western_union,,unknown,SLOVENSKA POSTA S P
-Slavosovce,western_union,,unknown,SLOVENSKA POSTA S P
-Rudnany,western_union,,unknown,SLOVENSKA POSTA S P
-Pavlovce Nad Uhom,western_union,,unknown,SLOVENSKA POSTA S P
-Slovinky,western_union,,unknown,SLOVENSKA POSTA S P
-Krasnohorske Podhradie,western_union,,unknown,SLOVENSKA POSTA S P
-Roznava,western_union,,unknown,SLOVENSKA POSTA S P
-Stitnik,western_union,,unknown,SLOVENSKA POSTA S P
-Jasov,western_union,,unknown,SLOVENSKA POSTA S P
-Krompachy,western_union,,unknown,SLOVENSKA POSTA S P
-Kluknava,western_union,,unknown,SLOVENSKA POSTA S P
-Gelnica,western_union,,unknown,SLOVENSKA POSTA S P
-Dobsina,western_union,,unknown,SLOVENSKA POSTA S P
-Prakovce,western_union,,unknown,SLOVENSKA POSTA S P
-Spisska Nova Ves,western_union,,unknown,SLOVENSKA POSTA S P
-Spissky Hrusov,western_union,,unknown,SLOVENSKA POSTA S P
-Spisske Vlachy,western_union,,unknown,SLOVENSKA POSTA S P
-Hrabusice,western_union,,unknown,SLOVENSKA POSTA S P
-Smizany,western_union,,unknown,SLOVENSKA POSTA S P
-Druzstevna Pri Hornade,western_union,,unknown,SLOVENSKA POSTA S P
-Medzev,western_union,,unknown,SLOVENSKA POSTA S P
+Košice,audi,"=""040 17""",Audi Centrum Košice
+Košice,audi,"=""040 11""",Moris Slovakia
+Košice,billa,"=""040 13""",KOŠICE ŤAHANOVCE
+Moldava Nad Bodvou,billa,"=""045 01""",MOLDAVA NAD BODVOU
+Michalovce,billa,"=""071 01""",MICHALOVCE
+Rožňava,billa,"=""048 01""",ROŽŇAVA
+Strážske,billa,"=""072 22""",STRÁŽSKE
+Spišská N/V,billa,"=""052 01""",BILLA SLOWAKEI FIL. 520
+Trebišov,deichmann,"=""07501""",DEICHMANN predajňu Trebišov Komenského 3907
+Spišská Nová Ves,deichmann,"=""05201""",DEICHMANN predajňu Spišská Nová Ves Medza 14
+Rožňava,deichmann,"=""04801""",DEICHMANN predajňu Rožňava Alej Jána Pavla Ii. 4048/2
+Michalovce,deichmann,"=""07101""",DEICHMANN predajňu Michalovce A. Sládkoviča 6110/5
+Košice,deichmann,"=""04001""",DEICHMANN predajňu Košice Moldavská Cesta 32
+Košice-Nad jazerom,deichmann,"=""04012""",DEICHMANN predajňu Košice-Nad jazerom Napájadlá 3212/1E
+Michalovce,dr_max,"=""071 01""","Špitálska 4, Michalovce"
+Košice,dr_max,"=""040 01""","Panelová ulica 536/2, Košice"
+Spišská Nová Ves,dr_max,"=""052 01""","Hviezdoslavova 24, Spišská Nová Ves"
+Čierna nad Tisou,dr_max,"=""076 43""","Hlavná 106, Čierna nad Tisou"
+Gelnica,dr_max,"=""056 01""","Nemocničná 42/33, Gelnica"
+Rožňava,dr_max,"=""048 01""","Šafárikova 1970, Rožňava"
+Trebišov,dr_max,"=""075 01""","HM Tesco, M.R. Štefánika 3824/208, Trebišov"
+Dobšiná,dr_max,"=""049 23""","SNP 549, Dobšiná"
+Plešivec,dr_max,"=""049 11""","Železničná 865, Plešivec"
+Moldava nad Bodvou,dr_max,"=""045 01""","Školská 24, Moldava nad Bodvou"
+Sečovce,dr_max,"=""078 01""","Dargovských hrdinov 6, Sečovce"
+Krompachy,dr_max,"=""053 42""","Banícka štvrť 774/1, Krompachy"
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+unknown,ich_tanke_strom,unknown,unknown
+Košice,mercedes_benz,"=""040 01""",MOTOR - CAR Košice s.r.o.
+Michalovce,mercedes_benz,"=""071 01""","Motor - Car Michalovce, s.r.o."
+Spišská Nová Ves,orlen,"=""052 01""",Benzina 718 Spišská Nová Ves
+unknown,pepco,unknown,Pepco
+Kosice,starbucks_eu,"=""04001""",Kosice Aupark
+Spišská Nová Ves,tedi,"=""05201""",TEDi Betriebs s.r.o.
+Spisska Nova Ves,tedi,"=""05201""",TEDi Betriebs s.r.o.
+Moldava nad Bodvou,tedi,"=""045 01""",TEDi Betriebs s.r.o.
+Košice,tedi,"=""040 01""",TEDi Betriebs s.r.o.
+Kosice,tedi,"=""040 14""",TEDi Betriebs s.r.o.
+Kosice - Nad Jazerom,tedi,"=""040 12""",TEDi Betriebs s.r.o.
+Michalovce,tedi,"=""071 01""",TEDi Betriebs s.r.o.
+Trebisov,tedi,"=""075 01""",TEDi Betriebs s.r.o.
+KOŠICE,visa,"=""4013""",unknown
+PLEŠIVEC,visa,"=""049 11""",unknown
+SLAVOŠOVCE,visa,"=""4936""",unknown
+ROŽŇAVA,visa,"=""048 01""",unknown
+MOLDAVA NAD BODVOU,visa,"=""4501""",unknown
+JASOV,visa,"=""4423""",unknown
+NALEPKOVO,visa,"=""5333""",unknown
+KRAĽOVSKY CHLMEC,visa,"=""7701""",unknown
+KOŠICE - JUH,visa,"=""040 11""",unknown
+SPIŠSKA NOVA VES,visa,"=""5201""",unknown
+ČIERNA NAD TISOU,visa,"=""7643""",unknown
+KOŠICE - TAHANOVCE,visa,"=""040 13""",unknown
+TREBIŠOV,visa,"=""7501""",unknown
+VEĽKE KAPUŠANY,visa,"=""7901""",unknown
+SEČOVCE,visa,"=""7801""",unknown
+KYSAK,visa,"=""4481""",unknown
+MICHALOVCE,visa,"=""071 01""",unknown
+SOBRANCE,visa,"=""7301""",unknown
+Velky Hores,western_union,"=""076 52""",SLOVENSKA POSTA S P
+Leles,western_union,"=""076 84""",SLOVENSKA POSTA S P
+Streda Nad Bodrogom,western_union,"=""076 31""",SLOVENSKA POSTA S P
+Kralovsky Chlmec,western_union,"=""077 01""",SLOVENSKA POSTA S P
+Velke Kapusany,western_union,"=""079 01""",SLOVENSKA POSTA S P
+Somotor,western_union,"=""076 35""",SLOVENSKA POSTA S P
+Oborin,western_union,"=""076 75""",SLOVENSKA POSTA S P
+Malcice,western_union,"=""072 06""",SLOVENSKA POSTA S P
+Palin,western_union,"=""07213""",SKPAY AS
+Sobrance,western_union,"=""073 01""",SLOVENSKA POSTA S P
+Drahnov,western_union,"=""07674""",SKPAY AS
+Jovsa,western_union,"=""072 32""",SLOVENSKA POSTA S P
+Hatalov,western_union,"=""072 16""",SLOVENSKA POSTA S P
+Michalany Pri Trebisove,western_union,"=""076 14""",SLOVENSKA POSTA S P
+Cecehov,western_union,"=""072 11""",SLOVENSKA POSTA S P
+Zaluzice,western_union,"=""072 34""",SLOVENSKA POSTA S P
+Lastomir,western_union,"=""072 37""",SLOVENSKA POSTA S P
+Bracovce,western_union,"=""072 05""",SLOVENSKA POSTA S P
+Hran,western_union,"=""07603""",SKPAY AS
+Michalovce,western_union,"=""071 03""",SLOVENSKA POSTA S P
+Trebisov,western_union,"=""075 03""",SLOVENSKA POSTA S P
+Vojcice,western_union,"=""076 22""",SLOVENSKA POSTA S P
+Lekarovce,western_union,unknown,SLOVENSKA POSTA S P
+Secovce,western_union,"=""078 01""",SLOVENSKA POSTA S P
+Rakovec Nad Ondavou,western_union,"=""072 03""",SLOVENSKA POSTA S P
+Zemplinska Teplica,western_union,"=""076 74""",SKPAY AS
+Kuzmice,western_union,"=""076 12""",SLOVENSKA POSTA S P
+Trhoviste,western_union,"=""072 04""",SLOVENSKA POSTA S P
+Pozdisovce,western_union,"=""072 01""",SLOVENSKA POSTA S P
+Zdana,western_union,"=""044 11""",SLOVENSKA POSTA S P
+Sena,western_union,"=""044 58""",SLOVENSKA POSTA S P
+Slanec,western_union,"=""044 17""",SKPAY AS
+Perin Chym,western_union,"=""044 74""",SKPAY AS
+Plesivec,western_union,"=""049 11""",SLOVENSKA POSTA S P
+Cecejovce,western_union,"=""044 71""",SKPAY AS
+Gemerska Horka,western_union,"=""049 12""",SLOVENSKA POSTA S P
+Valaliky,western_union,"=""044 13""",SLOVENSKA POSTA S P
+Velka Ida,western_union,"=""044 55""",SLOVENSKA POSTA S P
+Kosice,western_union,"=""040 15""",SLOVENSKA POSTA S P
+Rozhanovce,western_union,"=""044 42""",SLOVENSKA POSTA S P
+Brezno,western_union,"=""977 01""",SLOVENSKA POSTA S P
+Strazske,western_union,"=""072 22""",SLOVENSKA POSTA S P
+Remetske Hamre,western_union,unknown,SLOVENSKA POSTA S P
+Kecerovce,western_union,"=""044 47""",SLOVENSKA POSTA S P
+Turna Nad Bodvou,western_union,"=""044 02""",SLOVENSKA POSTA S P
+Moldava Nad Bodvou,western_union,"=""045 01""",SLOVENSKA POSTA S P
+Sady Nad Torysou,western_union,"=""044 41""",SLOVENSKA POSTA S P
+Bidovce,western_union,"=""044 45""",SLOVENSKA POSTA S P
+Svedlar,western_union,"=""053 34""",SLOVENSKA POSTA S P
+Helcmanovce,western_union,"=""055 63""",SLOVENSKA POSTA S P
+Mnisek Nad Hnilcom,western_union,"=""055 64""",SLOVENSKA POSTA S P
+Kysak,western_union,"=""044 81""",SLOVENSKA POSTA S P
+Nalepkovo,western_union,"=""053 33""",SLOVENSKA POSTA S P
+Slavosovce,western_union,"=""049 36""",SLOVENSKA POSTA S P
+Rudnany,western_union,"=""053 23""",SLOVENSKA POSTA S P
+Pavlovce Nad Uhom,western_union,unknown,SLOVENSKA POSTA S P
+Slovinky,western_union,"=""053 40""",SLOVENSKA POSTA S P
+Krasnohorske Podhradie,western_union,"=""049 41""",SLOVENSKA POSTA S P
+Roznava,western_union,"=""048 03""",SLOVENSKA POSTA S P
+Stitnik,western_union,"=""049 32""",SLOVENSKA POSTA S P
+Jasov,western_union,"=""044 23""",SLOVENSKA POSTA S P
+Krompachy,western_union,"=""053 42""",SLOVENSKA POSTA S P
+Kluknava,western_union,"=""053 51""",SLOVENSKA POSTA S P
+Gelnica,western_union,"=""056 01""",SLOVENSKA POSTA S P
+Dobsina,western_union,"=""049 25""",SLOVENSKA POSTA S P
+Prakovce,western_union,"=""055 62""",SLOVENSKA POSTA S P
+Spisska Nova Ves,western_union,"=""052 05""",SLOVENSKA POSTA S P
+Spissky Hrusov,western_union,"=""053 63""",SLOVENSKA POSTA S P
+Spisske Vlachy,western_union,"=""053 61""",SLOVENSKA POSTA S P
+Hrabusice,western_union,"=""053 15""",SLOVENSKA POSTA S P
+Smizany,western_union,"=""053 11""",SLOVENSKA POSTA S P
+Druzstevna Pri Hornade,western_union,"=""044 31""",SLOVENSKA POSTA S P
+Medzev,western_union,"=""044 25""",SLOVENSKA POSTA S P

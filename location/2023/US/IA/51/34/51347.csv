@@ -1,9 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-12508,cenex,Cooperative Energy Company ,,Lake Park,IA,,US,+1 712-754-2586,,,Cenex,Q62127191
-https://local.fedex.com/#25903193,fedex,,,Lake Park,IA,,US,+1 800-463-3339,https://local.fedex.com/en-us/ia/lake-park/fsdbj,,FedEx,Q459477
-1369628,usps,LAKE PARK,,LAKE PARK,IA,,US,+1 712-832-3364,,"Mo-Fr 08:30-12:00,12:30-16:00; Sa 08:30-10:30",United States Postal Service,Q668687
-5134700000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,202 N MARKET ST,LAKE PARK,IA,,US,,,,United States Postal Service,Q668687
-5134700001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,202 N MARKET ST,LAKE PARK,IA,,US,,,,United States Postal Service,Q668687
-5134700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,202 N MARKET ST,LAKE PARK,IA,,US,,,,United States Postal Service,Q668687
-,visa,,,LAKE PARK,IA,,US,,,,,
-,visa,,,LAKE PARK,IA,,US,,,,,
+12508,cenex,Cooperative Energy Company ,,Lake Park,IA,51347,US,+1 712-754-2586,,,Cenex,Q62127191
+19991,dollar_general,Dollar General,,Lake Park,IA,51347,US,+1 651-583-5222,https://www.dollargeneral.com/store-directory/ia/lake-park/19991,Mo-Su 09:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25903193,fedex,,,Lake Park,IA,51347,US,+1 800-463-3339,https://local.fedex.com/en-us/ia/lake-park/fsdbj,,FedEx,Q459477
+1369628,usps,LAKE PARK,,LAKE PARK,IA,51347,US,+1 712-832-3364,,"Mo-Fr 08:30-12:00,12:30-16:00; Sa 08:30-10:30",United States Postal Service,Q668687
+5134700000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,202 N MARKET ST,LAKE PARK,IA,51347,US,,,,United States Postal Service,Q668687
+5134700001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,202 N MARKET ST,LAKE PARK,IA,51347,US,,,,United States Postal Service,Q668687
+5134700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,202 N MARKET ST,LAKE PARK,IA,51347,US,,,,United States Postal Service,Q668687
+,visa,,,LAKE PARK,IA,51347,US,,,,,
+,visa,,,LAKE PARK,IA,51347,US,,,,,
+,visa,,,LAKE PARK,IA,51347,US,,,,,
+cbd7d0f9f2bfe032b8ac5f8edf069ebb,western_union,DOLLAR GENERAL #19991,,Lake Park,IA,51347,US,+1 651-583-5222,https://location.westernunion.com/us/ia/lake-park/cbd7d0f9f2bfe032b8ac5f8edf069ebb,Mo-Fr 09:00-22:00; Sa-Su 08:00-22:00,Western Union,Q861042

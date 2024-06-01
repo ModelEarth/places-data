@@ -1,81 +1,81 @@
 City,Place Name,Zipcode,Name
-Castione Andevenno,arcaplanet_it,,unknown,Arcaplanet
-Piantedo,arcaplanet_it,,unknown,Arcaplanet
-Sondrio,avis,,unknown,Avis Italy Sondrio
-S.PIETRO BERBENNO,bmw_group,,unknown,LARIO BERGAUTO SPA
-Morbegno,brico_io_it,,unknown,MORBEGNO
-Piantedo,brico_io_it,,unknown,PIANTEDO
-SONDRIO,carrefour_it,,unknown,Carrefour Express Via De Simoni 106/112 - SONDRIO (SO)
-POGGIRIDENTI,carrefour_it,,unknown,Carrefour Market VIA STAZIONE 1 - POGGIRIDENTI (SO)
-CHIESA IN VALMALENCO,carrefour_it,,unknown,Carrefour Express Via Bernina 17 - CHIESA IN VALMALENCO (SO)
-unknown,conad_it,VIA CARLO CIAPONI 89/B 23018 TALAMONA,unknown,unknown
-unknown,conad_it,VIA ADUA 138 23010 BERBENNO DI VALTELLINA,unknown,unknown
-unknown,conad_it,Via Damiano Chiesa 2 23100 SONDRIO,unknown,Conad City
-unknown,conad_it,VIA MALTA 1 23100 SONDRIO,unknown,Conad City
-unknown,conad_it,VIA ROMA 122 23031 APRICA,unknown,Conad City
-unknown,conad_it,VIA NAZIONALE SNC 23030 VILLA DI TIRANO,unknown,Conad
-Piantedo,gamestop_it,,unknown,PIANTEDO
-Piantedo,giunti_al_punto_it,Via La Rosa 354 c/o Centro Commerciale Fuentes - Località Tr 23010 Piantedo SO,unknown,Libreria Giunti al Punto Piantedo
-Castione Andevenno,giunti_al_punto_it,Viale Bruno Tirelli 2 c/o Centro Commerciale Le Torri 23100 Castione Andevenno SO,unknown,Libreria Giunti al Punto Sondrio
-BORGONUOVO DI PIURO,moneygram,,unknown,POSTE ITALIANE
-CASTIONE ANDEVENNO,q8_italia,,unknown,Q8
-SONDALO,q8_italia,,unknown,Q8
-SAMOLACO,q8_italia,,unknown,Q8
-TEGLIO,q8_italia,,unknown,Q8
-DUBINO,q8_italia,,unknown,Q8
-POSTALESIO,q8_italia,,unknown,Q8
-PIATEDA,q8_italia,,unknown,Q8
-BERBENNO DI VALTELLINA,q8_italia,,unknown,Q8
-TEGLIO - LOC. TRESENDA,q8_italia,,unknown,Q8
-LIVIGNO,q8_italia,,unknown,Q8
-unknown,skoda,,unknown,F.LLI MALUGANI S.R.L.
-LIVIGNO,the_north_face_eu,,unknown,The North Face Store LIVIGNO
-Oderzo,tigota_it,,unknown,Tigotà
-Mondovì,tigota_it,,unknown,Tigotà
-Corsico,tigota_it,,unknown,Tigotà
-Artigianale-commerciale,tigota_it,,unknown,Tigotà
-Scandiano,tigota_it,,unknown,Tigotà
-DELEBIO,visa,,unknown,unknown
-MORBEGNO,visa,,unknown,unknown
-CERCINO,visa,,unknown,unknown
-FAEDO VALTELLINO,visa,,unknown,unknown
-CEDRASCO,visa,,unknown,unknown
-SONDRIO,visa,,unknown,unknown
-MILANO,visa,,unknown,unknown
-APRICA,visa,,unknown,unknown
-TEGLIO,visa,,unknown,unknown
-CHIAVENNA,visa,,unknown,unknown
-CHIESA IN VALMALENCO,visa,,unknown,unknown
-TIRANO,visa,,unknown,unknown
-BORGONUOVO DI PIURO,visa,,unknown,unknown
-VERVIO,visa,,unknown,unknown
-SONDALO,visa,,unknown,unknown
-BORMIO,visa,,unknown,unknown
-LIVIGNO,visa,,unknown,unknown
-Piantedo,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Delebio,western_union,,unknown,SCORTAIOLI OSCAR
-Morbegno,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Cosio Valtellino,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Dubino,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Novate Mezzola,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Prata Camportaccio,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Berbenno Di Valtellina,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Chiuro,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Chiavenna,western_union,,unknown,TAM MAURO
-Sondrio,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Albosaggia,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Montagna In Valtellina,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Ponte In Valtellina,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Teglio,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Aprica,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Madesimo,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Villa Di Tirano,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Chiesa In Valmalenco,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Tirano,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Grosotto,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Grosio,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Sondalo,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Valdidentro,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Valfurva,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Bormio,western_union,,unknown,BANCA POPOLARE DI SONDRIO
-Livigno,western_union,,unknown,BANCA POPOLARE DI SONDRIO
+Castione Andevenno,arcaplanet_it,"=""23012""",Arcaplanet
+Piantedo,arcaplanet_it,"=""23010""",Arcaplanet
+Sondrio,avis,"=""23100""",Avis Italy Sondrio
+S.PIETRO BERBENNO,bmw_group,"=""23010""",LARIO BERGAUTO SPA
+Morbegno,brico_io_it,"=""23017""",MORBEGNO
+Piantedo,brico_io_it,"=""23010""",PIANTEDO
+SONDRIO,carrefour_it,"=""23100""",Carrefour Express Via De Simoni 106/112 - SONDRIO (SO)
+POGGIRIDENTI,carrefour_it,"=""23020""",Carrefour Market VIA STAZIONE 1 - POGGIRIDENTI (SO)
+CHIESA IN VALMALENCO,carrefour_it,"=""23023""",Carrefour Express Via Bernina 17 - CHIESA IN VALMALENCO (SO)
+unknown,conad_it,"=""23018""",unknown
+unknown,conad_it,"=""23010""",unknown
+unknown,conad_it,"=""23100""",Conad City
+unknown,conad_it,"=""23100""",Conad City
+unknown,conad_it,"=""23031""",Conad City
+unknown,conad_it,"=""23030""",Conad
+Piantedo,gamestop_it,"=""23010""",PIANTEDO
+Piantedo,giunti_al_punto_it,"=""23010""",Libreria Giunti al Punto Piantedo
+Castione Andevenno,giunti_al_punto_it,"=""23100""",Libreria Giunti al Punto Sondrio
+BORGONUOVO DI PIURO,moneygram,"=""23020""",POSTE ITALIANE
+CASTIONE ANDEVENNO,q8_italia,"=""23012""",Q8
+SONDALO,q8_italia,"=""23035""",Q8
+SAMOLACO,q8_italia,"=""23027""",Q8
+TEGLIO,q8_italia,"=""23036""",Q8
+DUBINO,q8_italia,"=""23015""",Q8
+POSTALESIO,q8_italia,"=""23010""",Q8
+PIATEDA,q8_italia,"=""23020""",Q8
+BERBENNO DI VALTELLINA,q8_italia,"=""23010""",Q8
+TEGLIO - LOC. TRESENDA,q8_italia,"=""23036""",Q8
+LIVIGNO,q8_italia,"=""23030""",Q8
+unknown,skoda,"=""23018""",F.LLI MALUGANI S.R.L.
+LIVIGNO,the_north_face_eu,"=""23030""",The North Face Store LIVIGNO
+Oderzo,tigota_it,"=""31046""",Tigotà
+Mondovì,tigota_it,"=""12084""",Tigotà
+Corsico,tigota_it,"=""20094""",Tigotà
+Artigianale-commerciale,tigota_it,"=""23012""",Tigotà
+Scandiano,tigota_it,"=""42019""",Tigotà
+DELEBIO,visa,"=""23014""",unknown
+MORBEGNO,visa,"=""23017""",unknown
+CERCINO,visa,"=""23019""",unknown
+FAEDO VALTELLINO,visa,"=""23100""",unknown
+CEDRASCO,visa,"=""23010""",unknown
+SONDRIO,visa,"=""23100""",unknown
+MILANO,visa,"=""23100""",unknown
+APRICA,visa,"=""23031""",unknown
+TEGLIO,visa,"=""23036""",unknown
+CHIAVENNA,visa,"=""23022""",unknown
+CHIESA IN VALMALENCO,visa,"=""23023""",unknown
+TIRANO,visa,"=""23032""",unknown
+BORGONUOVO DI PIURO,visa,"=""23020""",unknown
+VERVIO,visa,"=""23033""",unknown
+SONDALO,visa,"=""23035""",unknown
+BORMIO,visa,"=""23032""",unknown
+LIVIGNO,visa,"=""23030""",unknown
+Piantedo,western_union,"=""23014""",BANCA POPOLARE DI SONDRIO
+Delebio,western_union,"=""23014""",SCORTAIOLI OSCAR
+Morbegno,western_union,"=""23017""",BANCA POPOLARE DI SONDRIO
+Cosio Valtellino,western_union,"=""23013""",BANCA POPOLARE DI SONDRIO
+Dubino,western_union,"=""23020""",BANCA POPOLARE DI SONDRIO
+Novate Mezzola,western_union,"=""23025""",BANCA POPOLARE DI SONDRIO
+Prata Camportaccio,western_union,"=""23020""",BANCA POPOLARE DI SONDRIO
+Berbenno Di Valtellina,western_union,"=""23010""",BANCA POPOLARE DI SONDRIO
+Chiuro,western_union,"=""23030""",BANCA POPOLARE DI SONDRIO
+Chiavenna,western_union,"=""23022""",TAM MAURO
+Sondrio,western_union,"=""23100""",BANCA POPOLARE DI SONDRIO
+Albosaggia,western_union,"=""23010""",BANCA POPOLARE DI SONDRIO
+Montagna In Valtellina,western_union,"=""23020""",BANCA POPOLARE DI SONDRIO
+Ponte In Valtellina,western_union,"=""23026""",BANCA POPOLARE DI SONDRIO
+Teglio,western_union,"=""23030""",BANCA POPOLARE DI SONDRIO
+Aprica,western_union,"=""23031""",BANCA POPOLARE DI SONDRIO
+Madesimo,western_union,"=""23024""",BANCA POPOLARE DI SONDRIO
+Villa Di Tirano,western_union,"=""23030""",BANCA POPOLARE DI SONDRIO
+Chiesa In Valmalenco,western_union,"=""23023""",BANCA POPOLARE DI SONDRIO
+Tirano,western_union,"=""23037""",BANCA POPOLARE DI SONDRIO
+Grosotto,western_union,"=""23034""",BANCA POPOLARE DI SONDRIO
+Grosio,western_union,"=""23033""",BANCA POPOLARE DI SONDRIO
+Sondalo,western_union,"=""23035""",BANCA POPOLARE DI SONDRIO
+Valdidentro,western_union,"=""23038""",BANCA POPOLARE DI SONDRIO
+Valfurva,western_union,"=""23030""",BANCA POPOLARE DI SONDRIO
+Bormio,western_union,"=""23032""",BANCA POPOLARE DI SONDRIO
+Livigno,western_union,"=""23030""",BANCA POPOLARE DI SONDRIO

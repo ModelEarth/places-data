@@ -1,3 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-30503_1,bmw_group,WESS Select,,Riga,,,LV,+371 67 004 700,http://www.bmwwess.lv,,BMW,Q26678
-,visa,,,MARUPE,,,LV,,,,,
+30503_1,bmw_group,WESS Select,,Riga,,2167,LV,+371 67 004 700,http://www.bmwwess.lv,,BMW,Q26678
+RIXO61,enterprise,Riga International Airport Offsite,,Riga,,2167,LV,+371 29 338 899,,,Enterprise Rent-A-Car,Q17085454
+rixrahx-hampton-riga-airport,hilton,Hampton by Hilton Riga Airport,"Priezkalni A, Marupes novads, Riga, LV-2167, Latvia",,,2167,LV,+371 67 102 599,https://www.hilton.com/ar/hotels/rixrahx-hampton-riga-airport/,,Hampton by Hilton,Q5646230
+,visa,,,RIGA,,2167,LV,,,,,
+,visa,,,RIGA,,2167,LV,,,,,
+,visa,,,MARUPE,,2167,LV,,,,,

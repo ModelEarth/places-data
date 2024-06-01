@@ -1,6 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-352185,dunkin_us,Dunkin',,Greenville,NH,,US,+1 603-291-0230,https://locations.dunkindonuts.com/en/nh/greenville/750-fitchburg-rd/352185,Mo-Su 04:00-21:00,Dunkin',Q847743
-1365653,usps,GREENVILLE,,GREENVILLE,NH,,US,+1 603-878-2032,,"Mo-Fr 08:00-13:00,14:00-17:00; Sa 08:00-12:00",United States Postal Service,Q668687
-0304800001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,15 MAIN ST,GREENVILLE,NH,,US,,,,United States Postal Service,Q668687
-0304800003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,15 MAIN ST,GREENVILLE,NH,,US,,,,United States Postal Service,Q668687
-0304800004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,15 MAIN ST,GREENVILLE,NH,,US,,,,United States Postal Service,Q668687
+19762,dollar_general,Dollar General,,Greenville,NH,03048,US,+1 978-297-6613,https://www.dollargeneral.com/store-directory/nh/greenville/19762,Mo-Su 08:00-22:00,Dollar General,Q145168
+352185,dunkin_us,Dunkin',,Greenville,NH,03048,US,+1 603-291-0230,https://locations.dunkindonuts.com/en/nh/greenville/750-fitchburg-rd/352185,Mo-Su 04:00-21:00,Dunkin',Q847743
+1365653,usps,GREENVILLE,,GREENVILLE,NH,03048,US,+1 603-878-2032,,"Mo-Fr 08:00-13:00,14:00-17:00; Sa 08:00-12:00",United States Postal Service,Q668687
+0304800001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,15 MAIN ST,GREENVILLE,NH,03048,US,,,,United States Postal Service,Q668687
+0304800003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,15 MAIN ST,GREENVILLE,NH,03048,US,,,,United States Postal Service,Q668687
+0304800004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,15 MAIN ST,GREENVILLE,NH,03048,US,,,,United States Postal Service,Q668687
+ab970a3225da8ae0d1d284fb93087e91,western_union,DOLLAR GENERAL #19762,,Greenville,NH,03048,US,+1 978-297-6613,https://location.westernunion.com/us/nh/greenville/ab970a3225da8ae0d1d284fb93087e91,Mo-Su 08:00-22:00,Western Union,Q861042

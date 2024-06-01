@@ -1,13 +1,13 @@
 City,Place Name,Zipcode,Name
-GEDERA,visa,,unknown,unknown
-RA'ANANA,visa,,unknown,unknown
-REHOVOT,visa,,unknown,unknown
-RISHON LETSIYON,visa,,unknown,unknown
-RAMLA,visa,,unknown,unknown
-LOD,visa,,unknown,unknown
-GIV'AT SHMU'EL,visa,,unknown,unknown
-PETAH TIKVA,visa,,unknown,unknown
-KAFR KASEM,visa,,unknown,unknown
-KFAR SABA,visa,,unknown,unknown
-KFAR SAVA,visa,,unknown,unknown
-NETANYA,visa,,unknown,unknown
+GEDERA,visa,unknown,unknown
+RA'ANANA,visa,"=""43000""",unknown
+REHOVOT,visa,"=""76100""",unknown
+RISHON LETSIYON,visa,"=""75000""",unknown
+RAMLA,visa,unknown,unknown
+LOD,visa,"=""71272""",unknown
+GIV'AT SHMU'EL,visa,"=""54053""",unknown
+PETAH TIKVA,visa,"=""49363""",unknown
+KAFR KASEM,visa,unknown,unknown
+KFAR SABA,visa,unknown,unknown
+KFAR SAVA,visa,"=""44425""",unknown
+NETANYA,visa,"=""42432""",unknown

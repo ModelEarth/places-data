@@ -1,38 +1,38 @@
 City,Place Name,Zipcode,Name
-Zamora,alamo,,unknown,Zamora Estacion de Tren
-Zamora,aldi_nord_es,,unknown,ALDI
-Cala Millor,avis,,unknown,Avis Spain Cala Millor
-Zamora,bmw_group,,unknown,Autoram
-Zamora,burgerking,,unknown,Burger King
-Benavente,burgerking,,unknown,Burger King
-El Puente de Sanabria,carrefour_es,,unknown,Carrefour Express Puente de Sanabria
-Zamora,carrefour_es,,unknown,Viajes Carrefour Zamora 1
-Benavente,carrefour_es,,unknown,Carrefour Express EESS Benavente
-Puebla de Sanabria,carrefour_es,,unknown,Carrefour Express Puebla de Sanabria
-Camarzana de Tera,carrefour_es,,unknown,Carrefour Express Camarzana de Tera
-Alcañices,carrefour_es,,unknown,Carrefour Express Calle Estacada - Alcañices 
-Tábara,carrefour_es,,unknown,Carrefour Express Tabara
-Vitoria,carrefour_es,,unknown,Carrefour Express EESS Trabazos - Zamora
-Zamora,gadisa_es,,unknown,AV. PORTUGAL
-Benavente,gadisa_es,,unknown,GADIS-HÍPER BENAVENTE
-Toro,gadisa_es,,unknown,TORO
-Zamora,mcdonalds_es,Centro Comercial Valderaduey | Avda. Cardenal Cisneros s/n,unknown,Zamora
-Zamora,national,,unknown,Zamora Estacion de Tren
-Zamora,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
-BENAVENTE,shell,,unknown,BENAVENTE
-VILLALPANDO,shell,,unknown,VILLALPANDO
-TORO,visa,,unknown,unknown
-ZAMORA,visa,,unknown,unknown
-BENAVENTE,visa,,unknown,unknown
-Zamora,vodafone_es,,unknown,Vodafone Vallderaduey
-Benavente,vodafone_es,,unknown,Vodafone Benavente
-Toro,vodafone_es,,unknown,Vodafone Toro
-Puebla De Sanabria,western_union,,unknown,CORREOS Y TELEGRAFOS
-Alca�ices,western_union,,unknown,CORREOS Y TELEGRAFOS
-Benavente,western_union,,unknown,VIAJES ALBUR
-Monfarracinos,western_union,,unknown,KIOSKO  LOCUTORIO
-Zamora,western_union,,unknown,CORREOS Y TELEGRAFOS
-Bermillo De Sayago,western_union,,unknown,CORREOS Y TELEGRAFOS
-Villanueva Del Campo,western_union,,unknown,ESTANCO VILLANUEVA DEL CAMPO
-Toro,western_union,,unknown,UN MUNDO DE ANTOJOS
-Fuentesauco,western_union,,unknown,CORREOS Y TELEGRAFOS
+Zamora,alamo,"=""49029""",Zamora Estacion de Tren
+Zamora,aldi_nord_es,"=""49021""",ALDI
+Cala Millor,avis,"=""07560""",Avis Spain Cala Millor
+Zamora,bmw_group,"=""49025""",Autoram
+Zamora,burgerking,"=""49029""",Burger King
+Benavente,burgerking,"=""49600""",Burger King
+El Puente de Sanabria,carrefour_es,"=""49350 """,Carrefour Express Puente de Sanabria
+Zamora,carrefour_es,"=""49013""",Viajes Carrefour Zamora 1
+Benavente,carrefour_es,"=""49600""",Carrefour Express EESS Benavente
+Puebla de Sanabria,carrefour_es,"=""49300""",Carrefour Express Puebla de Sanabria
+Camarzana de Tera,carrefour_es,"=""49332""",Carrefour Express Camarzana de Tera
+Alcañices,carrefour_es,"=""49500""",Carrefour Express Calle Estacada - Alcañices 
+Tábara,carrefour_es,"=""49140""",Carrefour Express Tabara
+Vitoria,carrefour_es,"=""49516""",Carrefour Express EESS Trabazos - Zamora
+Zamora,gadisa_es,"=""49015""",AV. PORTUGAL
+Benavente,gadisa_es,"=""49.600""",GADIS-HÍPER BENAVENTE
+Toro,gadisa_es,"=""49800""",TORO
+Zamora,mcdonalds_es,"=""49023""",Zamora
+Zamora,national,"=""49029""",Zamora Estacion de Tren
+Zamora,peluquerias_low_cost_es,"=""49017""",Peluquerías Low Cost
+BENAVENTE,shell,"=""49600""",BENAVENTE
+VILLALPANDO,shell,"=""49630""",VILLALPANDO
+TORO,visa,"=""49800""",unknown
+ZAMORA,visa,"=""49013""",unknown
+BENAVENTE,visa,"=""49600""",unknown
+Zamora,vodafone_es,"=""49020""",Vodafone Vallderaduey
+Benavente,vodafone_es,"=""49600""",Vodafone Benavente
+Toro,vodafone_es,"=""49800""",Vodafone Toro
+Puebla De Sanabria,western_union,"=""49300""",CORREOS Y TELEGRAFOS
+Alca�ices,western_union,"=""49500""",CORREOS Y TELEGRAFOS
+Benavente,western_union,"=""49600""",VIAJES ALBUR
+Monfarracinos,western_union,"=""49013""",KIOSKO  LOCUTORIO
+Zamora,western_union,"=""49001""",CORREOS Y TELEGRAFOS
+Bermillo De Sayago,western_union,"=""49200""",CORREOS Y TELEGRAFOS
+Villanueva Del Campo,western_union,"=""49100""",ESTANCO VILLANUEVA DEL CAMPO
+Toro,western_union,"=""49800""",UN MUNDO DE ANTOJOS
+Fuentesauco,western_union,"=""49400""",CORREOS Y TELEGRAFOS

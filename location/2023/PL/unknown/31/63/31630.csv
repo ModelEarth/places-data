@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-PL2761,kaufland,Kaufland Krakow-Mistrzejowice,,Kraków,,,PL,+48 800 300 062,https://www.kaufland.pl/dla-klienta/sklepy/krakow-mistrzejowice-2761.html,Mo-Sa 06:00-23:00,Kaufland,Q685967
-7295,lewiatan_pl,Lewiatan,,Kraków,,,PL,,https://www.lewiatan.pl/znajdz-sklep/lewiatan-krakow-os-kombatantow-9,,Lewiatan,Q11755396
-RCNH0C29,millennium_bank_pl,RCNH0C29,,Kraków,,,PL,,,,Bank Millennium,Q4855947
-RNET2687,millennium_bank_pl,RNET2687,,Kraków,,,PL,,,,Bank Millennium,Q4855947
-,visa,,,KRAKOW,,,PL,,,,,
+PL2761,kaufland,Kaufland Krakow-Mistrzejowice,,Kraków,,31630,PL,+48 800 300 062,https://www.kaufland.pl/dla-klienta/sklepy/krakow-mistrzejowice-2761.html,Mo-Sa 06:00-23:00,Kaufland,Q685967
+7295,lewiatan_pl,Lewiatan,,Kraków,,31630,PL,,https://www.lewiatan.pl/znajdz-sklep/lewiatan-krakow-os-kombatantow-9,,Lewiatan,Q11755396
+RCNH0C29,millennium_bank_pl,RCNH0C29,,Kraków,,31630,PL,,,,Bank Millennium,Q4855947
+RNET2687,millennium_bank_pl,RNET2687,,Kraków,,31630,PL,,,,Bank Millennium,Q4855947
+,visa,,,KRAKOW,,31630,PL,,,,,

@@ -1,7 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-011489,uhaul,Douglas Mini Storage,9403 AL Hwy 75,Douglas,AL,,US,,,,U-Haul,Q7862902
-1367438,usps,HORTON,,HORTON,AL,,US,+1 256-593-7196,,"Mo-Fr 07:30-11:00,13:00-16:00; Sa 07:00-09:00",United States Postal Service,Q668687
-3598000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6396 AL HIGHWAY 75,HORTON,AL,,US,,,,United States Postal Service,Q668687
-3598000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6396 AL HIGHWAY 75,HORTON,AL,,US,,,,United States Postal Service,Q668687
-3598000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6396 AL HIGHWAY 75,HORTON,AL,,US,,,,United States Postal Service,Q668687
-,visa,,,HORTON,AL,,US,,,,,
+8789,dollar_general,Dollar General,,Horton,AL,35980,US,+1 256-803-0241,https://www.dollargeneral.com/store-directory/al/horton/8789,Mo-Su 08:00-22:00,Dollar General,Q145168
+011489,uhaul,Douglas Mini Storage,9403 AL Hwy 75,Douglas,AL,35980,US,,,,U-Haul,Q7862902
+1367438,usps,HORTON,,HORTON,AL,35980,US,+1 256-593-7196,,"Mo-Fr 07:30-11:00,13:00-16:00; Sa 07:00-09:00",United States Postal Service,Q668687
+3598000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6396 AL HIGHWAY 75,HORTON,AL,35980,US,,,,United States Postal Service,Q668687
+3598000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6396 AL HIGHWAY 75,HORTON,AL,35980,US,,,,United States Postal Service,Q668687
+3598000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6396 AL HIGHWAY 75,HORTON,AL,35980,US,,,,United States Postal Service,Q668687
+,visa,,,HORTON,AL,35980,US,,,,,
+c2640c377c60450cbf56265096e28b37,western_union,DOLLAR GENERAL #8789,,Horton,AL,35980,US,+1 256-803-0241,https://location.westernunion.com/us/al/horton/c2640c377c60450cbf56265096e28b37,Mo-Su 08:00-22:00,Western Union,Q861042

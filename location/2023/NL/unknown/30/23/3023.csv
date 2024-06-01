@@ -1,3 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-donkey_rotterdam_den_haag:2072,gbfs,Buurthub Metro Coolhaven,,,,,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
-donkey_rt:2072,gbfs,Buurthub Metro Coolhaven,,,,,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+3023001,abn_amro_nl,Geldmaat,,Rotterdam,,3023,NL,,,Mo-Su 07:00-23:00,ABN AMRO,Q287471
+30782,dominos_pizza_nl,Domino's Pizza Rotterdam Aelbrechtskade,,ROTTERDAM,,3023,NL,,https://www.dominos.nl/winkel/nl-rotterdamaelbrechtskade-30782,,Domino's,Q839466
+donkey_rotterdam_den_haag:1830,gbfs,Sluys,,,,3023,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rotterdam_den_haag:2072,gbfs,Buurthub Metro Coolhaven,,,,3023,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rt:1830,gbfs,Sluys,,,,3023,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+donkey_rt:2072,gbfs,Buurthub Metro Coolhaven,,,,3023,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+743,lidl_nl,Lidl,,Rotterdam,,3023,NL,,,Mo-Sa 08:00-22:00; Su 09:00-21:00,Lidl,Q151954
+hoogeterp,service_apotheek_nl,Service Apotheek de Binnenweg - Hoogeterp,,Rotterdam,,3023,NL,,https://www.serviceapotheek.nl/hoogeterp/,,Service Apotheek,Q124129179

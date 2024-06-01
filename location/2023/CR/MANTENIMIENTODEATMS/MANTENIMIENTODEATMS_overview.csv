@@ -1,6 +1,6 @@
 City,Place Name,Zipcode,Name
-CARTAGO,visa,,unknown,unknown
-SAN JOSE,visa,,unknown,unknown
-HEREDIA,visa,,unknown,unknown
-ALAJUELA,visa,,unknown,unknown
-GUANACASTE,visa,,unknown,unknown
+CARTAGO,visa,"=""40101""",unknown
+SAN JOSE,visa,"=""20101""",unknown
+HEREDIA,visa,"=""20101""",unknown
+ALAJUELA,visa,"=""30101""",unknown
+GUANACASTE,visa,"=""70101""",unknown

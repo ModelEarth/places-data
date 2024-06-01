@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00527,audi,PP Autotreff AG,"Arbonerstrasse 14, 9300 Wittenbach",Wittenbach,Saint Gallen,,CH,+41 71 292 32 00,,,Audi,Q23317
-,visa,,,ABTWIL SG,SG,,CH,,,,,
-,visa,,,WITTENBACH,SG,,CH,,,,,
-,visa,,,WITTENBACH,SG,,CH,,,,,
-,visa,,,WITTENBACH,SG,,CH,,,,,
-,visa,,,WITTENBACH,SG,,CH,,,,,
-bb393340a576804f4edffc7f86947a54,western_union,SOB,,Wittenbach,SG,,CH,+41 800 007 107,https://location.westernunion.com/ch/sg/wittenbach/bb393340a576804f4edffc7f86947a54,Mo-Fr 07:30-17:15,Western Union,Q861042
+CHEA00527,audi,PP Autotreff AG,"Arbonerstrasse 14, 9300 Wittenbach",Wittenbach,Saint Gallen,9300,CH,+41 71 292 32 00,,,Audi,Q23317
+,visa,,,ABTWIL SG,SG,9300,CH,,,,,
+,visa,,,WITTENBACH,SG,9300,CH,,,,,
+,visa,,,WITTENBACH,SG,9300,CH,,,,,
+,visa,,,WITTENBACH,SG,9300,CH,,,,,
+,visa,,,WITTENBACH,SG,9300,CH,,,,,
+bb393340a576804f4edffc7f86947a54,western_union,SOB,,Wittenbach,SG,9300,CH,+41 800 007 107,https://location.westernunion.com/ch/sg/wittenbach/bb393340a576804f4edffc7f86947a54,Mo-Fr 07:30-17:15,Western Union,Q861042

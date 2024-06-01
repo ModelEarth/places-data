@@ -1,14 +1,14 @@
 City,Place Name,Zipcode,Name
-Estarreja,burgerking,,unknown,Burger King
-Santa Maria Da Feira,burgerking,,unknown,Burger King
-Guimarães,burgerking,,unknown,Burger King
-Braga,burgerking,,unknown,Burger King
-GUIMARAES Z0461698,repsol_pt,,unknown,E.S. CREIXOMIL
-PEDOME,repsol_pt,,unknown,E.S. MOGEGE
-GUIMARAES Z0461700,repsol_pt,,unknown,E.S. S. JOAO PONTE B
-POLVOREIRA,repsol_pt,,unknown,E.S. POLVOREIRA B
-V N FAMALICAO Z0461727,repsol_pt,,unknown,E.S. CAVALOES
-GONFIFELOS,repsol_pt,,unknown,E.S. GONDIFELOS
-V NOVA FAMALICAO Z0470583,repsol_pt,,unknown,E.S. FAMALICAO
-S JOAO DA PONTE-GUIMARAES Z0470587,repsol_pt,,unknown,E.S. S. JOAO PONTE A
-CALDAS DAS TAIPAS - GUIM Z0470596,repsol_pt,,unknown,E.S. TAIPAS
+Estarreja,burgerking,"=""3860-207""",Burger King
+Santa Maria Da Feira,burgerking,"=""4520-249""",Burger King
+Guimarães,burgerking,"=""4810-225""",Burger King
+Braga,burgerking,"=""4700-068""",Burger King
+GUIMARAES Z0461698,repsol_pt,"=""4835-015""",E.S. CREIXOMIL
+PEDOME,repsol_pt,"=""4765-167""",E.S. MOGEGE
+GUIMARAES Z0461700,repsol_pt,"=""4805-319""",E.S. S. JOAO PONTE B
+POLVOREIRA,repsol_pt,"=""4835-164""",E.S. POLVOREIRA B
+V N FAMALICAO Z0461727,repsol_pt,"=""4760-450""",E.S. CAVALOES
+GONFIFELOS,repsol_pt,"=""4760-503""",E.S. GONDIFELOS
+V NOVA FAMALICAO Z0470583,repsol_pt,"=""4760-005""",E.S. FAMALICAO
+S JOAO DA PONTE-GUIMARAES Z0470587,repsol_pt,"=""4810-525""",E.S. S. JOAO PONTE A
+CALDAS DAS TAIPAS - GUIM Z0470596,repsol_pt,"=""4800-826""",E.S. TAIPAS

@@ -1,32 +1,38 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-190761,bluerhino,Speedway #1486,,Lockeford,CA,,US,+1 209-727-0823,,,Blue Rhino,Q65681213
-191582,bluerhino,Young's Lockeford Payless Market #16810,,Lockeford,CA,,US,+1 209-727-5551,,,Blue Rhino,Q65681213
-191584,bluerhino,Young's Lockeford Ace Hardware #16810,,Lockeford,CA,,US,+1 209-727-3791,,,Blue Rhino,Q65681213
-376789,chevron,Chevron Station #376789,14000 EAST HIGHWAY 88,LOCKEFORD,CA,,US,+1 209-727-5442,,,Chevron,Q319642
-76937,citi,ATM Speedway,,Lockeford,CA,,US,,,,Citibank,Q857063
-15928,dollar_general,Dollar General,,Lockeford,CA,,US,+1 209-727-2450,https://www.dollargeneral.com/store-directory/ca/lockeford/15928,Mo-Su 08:00-23:00,Dollar General,Q145168
-Young's Payless IGA #1,iga,Young's Payless IGA #1,"18980 Hwy 88, Lockeford, CA, 95237",Lockeford,CA,,US,+1 209-727-5628,https://www.youngspaylessiga.com/,,IGA,Q3146662
-https://locations.kfc.com/#11250469,kfc,Chicken Nuggets Near Lockeford,,Lockeford,CA,,US,,https://locations.kfc.com/ca/lockeford/18780-n-highway-88/chickennugget,Mo-Th 08:00-23:00; Fr-Sa 08:00-24:00; Su 08:00-23:00,KFC,Q524757
-94339,little_free_library,Lucy and Ethel's Library #94339 Lockeford CA,,Lockeford,CA,,US,,,,Little Free Library,Q6650101
-https://restaurants.subway.com/#14894821,subway,Subway,,Lockeford San Joaquin,CA,,US,+1 209-727-3400,https://restaurants.subway.com/united-states/ca/lockeford/14035-highway-88,Mo-Su 08:00-21:00,Subway,Q244457
-https://locations.tacobell.com/#6145594,taco_bell,Taco Bell,,Lockeford,CA,,US,+1 209-727-5744,https://locations.tacobell.com/ca/lockeford/18780-n-highway-88.html,Mo-Su 08:00-01:00,Taco Bell,Q752941
-029243,uhaul,Lockeford Garage,13336 CA 88,Lockeford,CA,,US,+1 209-727-4022,,Mo-Fr 00:00-17:00; Sa 00:00-15:00,U-Haul,Q7862902
-1370739,usps,LOCKEFORD,,LOCKEFORD,CA,,US,+1 209-727-5129,,Mo-Fr 09:00-17:00,United States Postal Service,Q668687
-9523700000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,18980 N HIGHWAY 88,LOCKEFORD,CA,,US,,,,United States Postal Service,Q668687
-9523700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13355 E HIGHWAY 88,LOCKEFORD,CA,,US,,,,United States Postal Service,Q668687
-9523700001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,13355 E HIGHWAY 88,LOCKEFORD,CA,,US,,,,United States Postal Service,Q668687
-9523700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13355 E HIGHWAY 88,LOCKEFORD,CA,,US,,,,United States Postal Service,Q668687
-,visa,,,LOCKEFORD,CA,,US,,,,,
-,visa,,,LOCKEFORD,CA,,US,,,,,
-,visa,,,LOCKEFORD,CA,,US,,,,,
-,visa,,,LOCKEFORD,CA,,US,,,,,
-,visa,,,LOCKEFORD,CA,,US,,,,,
-,visa,,,LOCKEFORD,CA,,US,,,,,
-,visa,,,LOCKEFORD,CA,,US,,,,,
-,visa,,,LOCKEFORD,CA,,US,,,,,
-,visa,,,LOCKEFORD,CA,,US,,,,,
-,visa,,,LOCKEFORD,CA,,US,,,,,
-,visa,,,LOCKEFORD,CA,,US,,,,,
-,visa,,,LOCKEFORD,CA,,US,,,,,
-,visa,,,LOCKEFORD,CA,,US,,,,,
-19000__N__HWY__88_LOCKEFORD_CA_95237,wellsfargo,Wells Fargo,19000 N HWY 88,LOCKEFORD,CA,,US,+1 209-367-2090,https://www.wellsfargo.com/locator/bank/19000__N__HWY__88_LOCKEFORD_CA_95237/,Mo-Fr 09:00-17:00,Wells Fargo,Q744149
+16810,ace_hardware,Lockeford Ace Hardware,,Lockeford,CA,95237,US,+1 209-727-3791,,Mo-Fr 07:00-19:00; Sa-Su 07:00-18:00,Ace Hardware,Q4672981
+190761,bluerhino,Speedway #1486,,Lockeford,CA,95237,US,+1 209-727-0823,,,Blue Rhino,Q65681213
+191582,bluerhino,Young's Lockeford Payless Market #16810,,Lockeford,CA,95237,US,+1 209-727-5551,,,Blue Rhino,Q65681213
+191584,bluerhino,Young's Lockeford Ace Hardware #16810,,Lockeford,CA,95237,US,+1 209-727-3791,,,Blue Rhino,Q65681213
+7628,burgerking,Burger King,,LOCKEFORD,CA,95237,US,+1 209-727-0213,https://www.bk.com/store-locator/store/restaurant_4372,Mo-Su 06:00-22:00,Burger King,Q177054
+209619,chevron,Chevron Station #209619,18662 N HIGHWAY 88,LOCKEFORD,CA,95237,US,,,,Chevron,Q319642
+376789,chevron,Chevron Station #376789,14000 EAST HIGHWAY 88,LOCKEFORD,CA,95237,US,+1 209-727-5442,,,Chevron,Q319642
+76937,citi,ATM Speedway,,Lockeford,CA,95237,US,,,,Citibank,Q857063
+15928,dollar_general,Dollar General,,Lockeford,CA,95237,US,+1 209-727-2450,https://www.dollargeneral.com/store-directory/ca/lockeford/15928,Mo-Su 08:00-23:00,Dollar General,Q145168
+Young's Payless IGA #1,iga,Young's Payless IGA #1,"18980 Hwy 88, Lockeford, CA, 95237",Lockeford,CA,95237,US,+1 209-727-5628,https://www.youngspaylessiga.com/,,IGA,Q3146662
+https://locations.kfc.com/#11250469,kfc,Chicken Nuggets Near Lockeford,,Lockeford,CA,95237,US,,https://locations.kfc.com/ca/lockeford/18780-n-highway-88/chickennugget,Mo-Th 08:00-23:00; Fr-Sa 08:00-24:00; Su 08:00-23:00,KFC,Q524757
+94339,little_free_library,Lucy and Ethel's Library #94339 Lockeford CA,,Lockeford,CA,95237,US,,,,Little Free Library,Q6650101
+https://restaurants.subway.com/#14894821,subway,Subway,,Lockeford San Joaquin,CA,95237,US,+1 209-727-3400,https://restaurants.subway.com/united-states/ca/lockeford/14035-highway-88,Mo-Su 08:00-21:00,Subway,Q244457
+https://locations.tacobell.com/#6145594,taco_bell,Taco Bell,,Lockeford,CA,95237,US,+1 209-727-5744,https://locations.tacobell.com/ca/lockeford/18780-n-highway-88.html,Mo-Su 08:00-01:00,Taco Bell,Q752941
+029243,uhaul,Lockeford Garage,13336 CA 88,Lockeford,CA,95237,US,+1 209-727-4022,,Mo-Fr 00:00-17:00; Sa 00:00-15:00,U-Haul,Q7862902
+1370739,usps,LOCKEFORD,,LOCKEFORD,CA,95237,US,+1 209-727-5129,,Mo-Fr 09:00-17:00,United States Postal Service,Q668687
+9523700000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,18980 N HIGHWAY 88,LOCKEFORD,CA,95237,US,,,,United States Postal Service,Q668687
+9523700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13355 E HIGHWAY 88,LOCKEFORD,CA,95237,US,,,,United States Postal Service,Q668687
+9523700001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,13355 E HIGHWAY 88,LOCKEFORD,CA,95237,US,,,,United States Postal Service,Q668687
+9523700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13355 E HIGHWAY 88,LOCKEFORD,CA,95237,US,,,,United States Postal Service,Q668687
+,visa,,,LOCKEFORD,CA,95237,US,,,,,
+,visa,,,LOCKEFORD,CA,95237,US,,,,,
+,visa,,,LOCKEFORD,CA,95237,US,,,,,
+,visa,,,LOCKEFORD,CA,95237,US,,,,,
+,visa,,,LOCKEFORD,CA,95237,US,,,,,
+,visa,,,LOCKEFORD,CA,95237,US,,,,,
+,visa,,,LOCKEFORD,CA,95237,US,,,,,
+,visa,,,LOCKEFORD,CA,95237,US,,,,,
+,visa,,,LOCKEFORD,CA,95237,US,,,,,
+,visa,,,LOCKEFORD,CA,95237,US,,,,,
+,visa,,,LOCKEFORD,CA,95237,US,,,,,
+,visa,,,LOCKEFORD,CA,95237,US,,,,,
+,visa,,,LOCKEFORD,CA,95237,US,,,,,
+19000__N__HWY__88_LOCKEFORD_CA_95237,wellsfargo,Wells Fargo,19000 N HWY 88,LOCKEFORD,CA,95237,US,+1 209-367-2090,https://www.wellsfargo.com/locator/bank/19000__N__HWY__88_LOCKEFORD_CA_95237/,Mo-Fr 09:00-17:00,Wells Fargo,Q744149
+5ee049e3a49a2a43af5e261dff89362f,western_union,GEORGE'S MINI MART,,Lockeford,CA,95237,US,+1 209-727-3064,https://location.westernunion.com/us/ca/lockeford/5ee049e3a49a2a43af5e261dff89362f,,Western Union,Q861042
+1741092afc20dd0183be201288e89b58,western_union,DOLLAR GENERAL #15928,,Lockeford,CA,95237,US,+1 209-727-2450,https://location.westernunion.com/us/ca/lockeford/1741092afc20dd0183be201288e89b58,Mo-Su 08:00-22:00,Western Union,Q861042
+0d313ce42a24bdf3eaa8b06208f7e35c,western_union,PAYLESS MARKET,,Lockeford,CA,95237,US,+1 209-727-5551,https://location.westernunion.com/us/ca/lockeford/0d313ce42a24bdf3eaa8b06208f7e35c,Mo-Su 07:00-21:00,Western Union,Q861042

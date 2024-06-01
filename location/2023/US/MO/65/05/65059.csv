@@ -1,7 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-83450,citi,ATM The Callaway Bank,,Mokane,MO,,US,,,,Citibank,Q857063
-1373470,usps,MOKANE,,MOKANE,MO,,US,+1 573-676-5881,,Mo-Fr 07:30-11:30; Sa 08:00-09:45,United States Postal Service,Q668687
-6505900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,212 FULTON AVE,MOKANE,MO,,US,,,,United States Postal Service,Q668687
-6505900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,212 FULTON AVE,MOKANE,MO,,US,,,,United States Postal Service,Q668687
-6505900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,212 FULTON AVE,MOKANE,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,MOKANE,MO,,US,,,,,
+83450,citi,ATM The Callaway Bank,,Mokane,MO,65059,US,,,,Citibank,Q857063
+20500,dollar_general,Dollar General,,Mokane,MO,65059,US,+1 573-298-6970,https://www.dollargeneral.com/store-directory/mo/mokane/20500,Mo-Su 08:00-22:00,Dollar General,Q145168
+1373470,usps,MOKANE,,MOKANE,MO,65059,US,+1 573-676-5881,,Mo-Fr 07:30-11:30; Sa 08:00-09:45,United States Postal Service,Q668687
+6505900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,212 FULTON AVE,MOKANE,MO,65059,US,,,,United States Postal Service,Q668687
+6505900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,212 FULTON AVE,MOKANE,MO,65059,US,,,,United States Postal Service,Q668687
+6505900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,212 FULTON AVE,MOKANE,MO,65059,US,,,,United States Postal Service,Q668687
+,visa,,,MOKANE,MO,65059,US,,,,,

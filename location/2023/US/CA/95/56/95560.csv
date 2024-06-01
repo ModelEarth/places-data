@@ -1,12 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-167489,bluerhino,C&K #32 SS Redway - #752432,,Redway,CA,,US,+1 707-923-2172,,,Blue Rhino,Q65681213
-1230,true_value_us,Redway Coast To Coast,,Redway,CA,,US,+1 707-923-4200,http://www.truevalue.com/redwaytruevalue,,True Value,Q7847545
-1379007,usps,REDWAY,,REDWAY,CA,,US,+1 707-923-3784,,Mo-Fr 08:45-16:45,United States Postal Service,Q668687
-9556000002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3400 REDWOOD DR,REDWAY,CA,,US,,,,United States Postal Service,Q668687
-9556000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3400 REDWOOD DR,REDWAY,CA,,US,,,,United States Postal Service,Q668687
-9556000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3400 REDWOOD DR,REDWAY,CA,,US,,,,United States Postal Service,Q668687
-,visa,,,REDWAY,CA,,US,,,,,
-,visa,,,REDWAY,CA,,US,,,,,
-,visa,,,REDWAY,CA,,US,,,,,
-,visa,,,REDWAY,CA,,US,,,,,
-camp-ravencliff-ymca,ymca,Camp Ravencliff YMCA,2830 Briceland Rd,Redway,CA,,US,,https://www.ymca.org/locations/camp-ravencliff-ymca,,YMCA,Q157169
+167489,bluerhino,C&K #32 SS Redway - #752432,,Redway,CA,95560,US,+1 707-923-2172,,,Blue Rhino,Q65681213
+10010613,shell,600 REDWOOD DR,,REDWAY,CA,95560,US,+1 707-923-3886,https://find.shell.com/us/fuel/10010613-600-redwood-dr,24/7,Shell,Q110716465
+1230,true_value_us,Redway Coast To Coast,,Redway,CA,95560,US,+1 707-923-4200,http://www.truevalue.com/redwaytruevalue,,True Value,Q7847545
+1379007,usps,REDWAY,,REDWAY,CA,95560,US,+1 707-923-3784,,Mo-Fr 08:45-16:45,United States Postal Service,Q668687
+9556000002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3400 REDWOOD DR,REDWAY,CA,95560,US,,,,United States Postal Service,Q668687
+9556000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3400 REDWOOD DR,REDWAY,CA,95560,US,,,,United States Postal Service,Q668687
+9556000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3400 REDWOOD DR,REDWAY,CA,95560,US,,,,United States Postal Service,Q668687
+,visa,,,REDWAY,CA,95560,US,,,,,
+,visa,,,REDWAY,CA,95560,US,,,,,
+,visa,,,REDWAY,CA,95560,US,,,,,
+,visa,,,REDWAY,CA,95560,US,,,,,
+98b7e9a304eb00ed6fce69f2ee51f503,western_union,SHOP SMART #32,,Redway,CA,95560,US,+1 707-923-2172,https://location.westernunion.com/us/ca/redway/98b7e9a304eb00ed6fce69f2ee51f503,Mo-Su 09:00-20:00,Western Union,Q861042
+camp-ravencliff-ymca,ymca,Camp Ravencliff YMCA,2830 Briceland Rd,Redway,CA,95560,US,,https://www.ymca.org/locations/camp-ravencliff-ymca,,YMCA,Q157169

@@ -1,4 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-5001,action,Mersch,,Mersch,,,LU,,https://www.action.com/fr-lu/points-de-vente/mersch-um-mierscherbierg/,,Action,Q2634111
-835,colruyt,Colruyt,,MERSCH,,,LU,,https://www.colruyt.be/nl/colruyt-openingsuren/4052,,Colruyt,Q2363991
-608,lidl_be,,,Mersch,,,LU,,,Mo-Sa 08:00-20:00; Su 08:00-13:00,Lidl,Q151954
+5001,action,Mersch,,Mersch,,7526,LU,,https://www.action.com/fr-lu/points-de-vente/mersch-um-mierscherbierg/,,Action,Q2634111
+835,colruyt,Colruyt,,MERSCH,,7526,LU,,https://www.colruyt.be/nl/colruyt-openingsuren/4052,,Colruyt,Q2363991
+608,lidl_be,,,Mersch,,7526,LU,,,Mo-Sa 08:00-20:00; Su 08:00-13:00,Lidl,Q151954
+44200551_001-renault,renault,GARAGE THOMMES MERSCH,,MERSCH,,7526,LU,+352 26 32 39 1,,,Renault,Q6686
+44200551_001-dacia,renault,GARAGE THOMMES MERSCH,,MERSCH,,7526,LU,+352 26 32 39 1,,,Dacia,Q27460

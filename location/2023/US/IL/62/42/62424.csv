@@ -1,10 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-147527,bluerhino,Old Mac's Drive Thru,,Dieterich,IL,,US,+1 217-925-5588,,,Blue Rhino,Q65681213
-158981,marathon_petroleum_us,DIETERICH MART,,DIETERICH,IL,,US,+1 217-925-5611,,,Marathon,Q458363
-https://restaurants.subway.com/#14911732,subway,Subway,,Dieterich Effingham,IL,,US,+1 217-925-5470,https://restaurants.subway.com/united-states/il/dieterich/106-e-center-street,Mo-Sa 08:00-21:30; Su 08:00-21:00,Subway,Q244457
-1360848,usps,DIETERICH,,DIETERICH,IL,,US,+1 217-925-5535,,"Mo-Fr 08:00-11:30,13:30-16:00; Sa 08:00-09:45",United States Postal Service,Q668687
-6242400004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,201 S MAIN ST,DIETERICH,IL,,US,,,,United States Postal Service,Q668687
-6242400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,201 S MAIN ST,DIETERICH,IL,,US,,,,United States Postal Service,Q668687
-6242400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,201 S MAIN ST,DIETERICH,IL,,US,,,,United States Postal Service,Q668687
-,visa,,,DIETERICH,IL,,US,,,,,
-,visa,,,EFFINGHAM,IL,,US,,,,,
+147527,bluerhino,Old Mac's Drive Thru,,Dieterich,IL,62424,US,+1 217-925-5588,,,Blue Rhino,Q65681213
+20244,dollar_general,Dollar General,,Dieterich,IL,62424,US,+1 317-943-4723,https://www.dollargeneral.com/store-directory/il/dieterich/20244,Mo-Su 08:00-22:00,Dollar General,Q145168
+158981,marathon_petroleum_us,DIETERICH MART,,DIETERICH,IL,62424,US,+1 217-925-5611,,,Marathon,Q458363
+https://restaurants.subway.com/#14911732,subway,Subway,,Dieterich Effingham,IL,62424,US,+1 217-925-5470,https://restaurants.subway.com/united-states/il/dieterich/106-e-center-street,Mo-Sa 08:00-21:30; Su 08:00-21:00,Subway,Q244457
+1360848,usps,DIETERICH,,DIETERICH,IL,62424,US,+1 217-925-5535,,"Mo-Fr 08:00-11:30,13:30-16:00; Sa 08:00-09:45",United States Postal Service,Q668687
+6242400004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,201 S MAIN ST,DIETERICH,IL,62424,US,,,,United States Postal Service,Q668687
+6242400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,201 S MAIN ST,DIETERICH,IL,62424,US,,,,United States Postal Service,Q668687
+6242400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,201 S MAIN ST,DIETERICH,IL,62424,US,,,,United States Postal Service,Q668687
+,visa,,,DIETERICH,IL,62424,US,,,,,
+,visa,,,EFFINGHAM,IL,62424,US,,,,,

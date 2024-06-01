@@ -1,17 +1,21 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-138090,bluerhino,Lowe's Super S #110,,Orange Grove,TX,,US,+1 361-384-2761,,,Blue Rhino,Q65681213
-https://local.fedex.com/#27757848,fedex,FedEx Authorized ShipCenter,,Orange Grove,TX,,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/orange-grove/crpak,,FedEx,Q459477
-https://local.fedex.com/#27762332,fedex,FedEx Authorized ShipCenter,,Orange Grove,TX,,US,+1 361-490-4114,https://local.fedex.com/en-us/tx/orange-grove/00my1,,FedEx,Q459477
-0000865755,phillips_66_conoco_76,LOWES FUEL 110,,ORANGE GROVE,TX,,US,+1 361-384-2761,,24/7,Phillips 66,Q1656230
-40819,seven_eleven_ca_us,Stripes,,Orange Grove,TX,,US,+1 361-384-2722,,,7-Eleven,Q259340
-0121363600,sunoco_us,Sunoco,,ORANGE GROVE,TX,,US,+1 361-384-2722,,,Sunoco,Q1423218
-1376211,usps,ORANGE GROVE,,ORANGE GROVE,TX,,US,+1 361-384-2301,,"Mo-Fr 08:00-12:00,13:00-16:30; Sa 08:30-10:00",United States Postal Service,Q668687
-7837200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,214 S EUGENIA ST,ORANGE GROVE,TX,,US,,,,United States Postal Service,Q668687
-7837200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,214 S EUGENIA ST,ORANGE GROVE,TX,,US,,,,United States Postal Service,Q668687
-7837200006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,214 S EUGENIA ST,ORANGE GROVE,TX,,US,,,,United States Postal Service,Q668687
-,visa,,,ROCKPORT,TX,,US,,,,,
-,visa,,,ORANGE GROVE,TX,,US,,,,,
-,visa,,,ORANGE GROVE,TX,,US,,,,,
-,visa,,,ORANGE GROVE,TX,,US,,,,,
-,visa,,,ORANGE GROVE,TX,,US,,,,,
-,visa,,,ORANGE GROVE,TX,,US,,,,,
+138090,bluerhino,Lowe's Super S #110,,Orange Grove,TX,78372,US,+1 361-384-2761,,,Blue Rhino,Q65681213
+a0e463df-ab06-4713-8b8c-4914e1c29a68,dairy_queen_us,515 E Orange Ave,,Orange Grove,TX,78372,US,+1 361-384-9013,https://www.dairyqueen.com/locations/tx/orange-grove/515-e-orange-ave/4232,,DQ Grill & Chill,Q1141226
+10488,dollar_general,Dollar General,,Orange Grove,TX,78372,US,+1 361-302-1489,https://www.dollargeneral.com/store-directory/tx/orange-grove/10488,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#27757848,fedex,FedEx Authorized ShipCenter,,Orange Grove,TX,78372,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/orange-grove/crpak,,FedEx,Q459477
+https://local.fedex.com/#27762332,fedex,FedEx Authorized ShipCenter,,Orange Grove,TX,78372,US,+1 361-490-4114,https://local.fedex.com/en-us/tx/orange-grove/00my1,,FedEx,Q459477
+0000865755,phillips_66_conoco_76,LOWES FUEL 110,,ORANGE GROVE,TX,78372,US,+1 361-384-2761,,24/7,Phillips 66,Q1656230
+40819,seven_eleven_ca_us,Stripes,,Orange Grove,TX,78372,US,+1 361-384-2722,,,7-Eleven,Q259340
+0121363600,sunoco_us,Sunoco,,ORANGE GROVE,TX,78372,US,+1 361-384-2722,,,Sunoco,Q1423218
+1376211,usps,ORANGE GROVE,,ORANGE GROVE,TX,78372,US,+1 361-384-2301,,"Mo-Fr 08:00-12:00,13:00-16:30; Sa 08:30-10:00",United States Postal Service,Q668687
+7837200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,214 S EUGENIA ST,ORANGE GROVE,TX,78372,US,,,,United States Postal Service,Q668687
+7837200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,214 S EUGENIA ST,ORANGE GROVE,TX,78372,US,,,,United States Postal Service,Q668687
+7837200006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,214 S EUGENIA ST,ORANGE GROVE,TX,78372,US,,,,United States Postal Service,Q668687
+,visa,,,ROCKPORT,TX,78372,US,,,,,
+,visa,,,ORANGE GROVE,TX,78372,US,,,,,
+,visa,,,ORANGE GROVE,TX,78372,US,,,,,
+,visa,,,ORANGE GROVE,TX,78372,US,,,,,
+,visa,,,ORANGE GROVE,TX,78372,US,,,,,
+,visa,,,ORANGE GROVE,TX,78372,US,,,,,
+fb12a2f797411050372f1ca06ad93730,western_union,DOLLAR GENERAL #10488,,Orange Grove,TX,78372,US,+1 361-302-1489,https://location.westernunion.com/us/tx/orange-grove/fb12a2f797411050372f1ca06ad93730,Mo-Fr 08:00-22:00; Sa-Su 07:00-23:00,Western Union,Q861042
+fbd3e1a625c00b46f680aa1441527297,western_union,7 ELEVEN/SUNOCO #40819,,Orange Grove,TX,78372,US,+1 361-384-2722,https://location.westernunion.com/us/tx/orange-grove/fbd3e1a625c00b46f680aa1441527297,,Western Union,Q861042

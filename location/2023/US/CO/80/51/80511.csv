@@ -1,3 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-,visa,,,ESTES PARK,CO,,US,,,,,
-ymca-rockies,ymca,YMCA of the Rockies,2515 Tunnel Rd,Estes Park,CO,,US,+1 970-586-4444,https://www.ymca.org/locations/ymca-rockies,Mo-Fr 08:00-16:30,YMCA,Q157169
+,visa,,,ESTES PARK,CO,80511,US,,,,,
+estes-park-center-ymca,ymca,Estes Park Center YMCA,2515 Tunnel Rd,Estes Park,CO,80511,US,+1 970-586-3341,https://www.ymca.org/locations/estes-park-center-ymca,24/7,YMCA,Q157169
+ymca-rockies,ymca,YMCA of the Rockies,2515 Tunnel Rd,Estes Park,CO,80511,US,+1 970-586-4444,https://www.ymca.org/locations/ymca-rockies,Mo-Fr 08:00-16:30,YMCA,Q157169

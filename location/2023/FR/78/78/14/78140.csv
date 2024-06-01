@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-R315,apple,Apple Vélizy 2,,Vélizy-Villacoublay,Yvelines,,FR,+33 1 30 70 77 00,https://www.apple.com/fr/retail/velizy2,Mo-Sa 10:00-20:30; Su 10:00-18:00,Apple,Q421253
-https://www.avis.com/en/locations/fr/velizy/vlz,avis,Avis France Velizy,,Velizy,Velizy,,FR,+33 1 84 20 40 15,https://www.avis.com/en/locations/fr/velizy/vlz,Mo 08:00-12:00; Tu-Fr 08:30-12:00; Sa 08:00-11:00,Avis,Q791136
-9922139,hugo_boss,BOSS Menswear Shop,,Vélizy,78,,FR,+33 1 80 80 51 69,https://www.hugoboss.com/us/storedetail?storeid=9922139,Mo-Sa 10:00-21:00; Su 10:00-19:00,Hugo Boss,Q491627
-9923357,hugo_boss,HUGO Menswear Shop,,Vélizy,78,,FR,+33 1 80 80 51 69,https://www.hugoboss.com/us/storedetail?storeid=9923357,Mo-Sa 10:00-21:00; Su 10:00-19:00,Hugo Boss,Q491627
-10029128,shell,VELIZY VILLACOUBLAY N118,,VELIZY VILLACOUBLAY,Yvelines,,FR,+33 1 60 12 14 81,https://find.shell.com/fr/fuel/10029128-velizy-villacoublay-n118,24/7,Shell,Q110716465
-,visa,,,VELIZY VILLACOUBLAY,YVELINES,,FR,,,,,
-,visa,,,VELIZY VILLACOUBLAY,YVELINES,,FR,,,,,
+R315,apple,Apple Vélizy 2,,Vélizy-Villacoublay,Yvelines,78140,FR,+33 1 30 70 77 00,https://www.apple.com/fr/retail/velizy2,Mo-Sa 10:00-20:30; Su 10:00-18:00,Apple,Q421253
+https://www.avis.com/en/locations/fr/velizy/vlz,avis,Avis France Velizy,,Velizy,Velizy,78140,FR,+33 1 84 20 40 15,https://www.avis.com/en/locations/fr/velizy/vlz,Mo 08:00-12:00; Tu-Fr 08:30-12:00; Sa 08:00-11:00,Avis,Q791136
+9922139,hugo_boss,BOSS Menswear Shop,,Vélizy,78,78140,FR,+33 1 80 80 51 69,https://www.hugoboss.com/us/storedetail?storeid=9922139,Mo-Sa 10:00-21:00; Su 10:00-19:00,Hugo Boss,Q491627
+9923357,hugo_boss,HUGO Menswear Shop,,Vélizy,78,78140,FR,+33 1 80 80 51 69,https://www.hugoboss.com/us/storedetail?storeid=9923357,Mo-Sa 10:00-21:00; Su 10:00-19:00,Hugo Boss,Q491627
+10029128,shell,VELIZY VILLACOUBLAY N118,,VELIZY VILLACOUBLAY,Yvelines,78140,FR,+33 1 60 12 14 81,https://find.shell.com/fr/fuel/10029128-velizy-villacoublay-n118,24/7,Shell,Q110716465
+,visa,,,VELIZY VILLACOUBLAY,YVELINES,78140,FR,,,,,
+,visa,,,VELIZY VILLACOUBLAY,YVELINES,78140,FR,,,,,

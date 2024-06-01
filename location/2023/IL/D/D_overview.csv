@@ -1,26 +1,26 @@
 City,Place Name,Zipcode,Name
-Rehovot,adidas,,unknown,adidas Outlet Store Rehovot
-Eilat,american_eagle_outfitters,,unknown,American Eagle Store Ha-Satat 20
-Beer Sheva,american_eagle_outfitters,,unknown,American Eagle Store David Tuviyahu Ave
-Ashdod,american_eagle_outfitters,,unknown,American Eagle Store Jebotinski 44
-Beer Sheva,audi,Hasadna 3 84247 Beer Sheva,unknown,Meimad
-Beer Sheva,audi,Hasadna 10 84247 Beer Sheva,unknown,Audi Beer Sheva
-unknown,ich_tanke_strom,Omarim st  8496501 Omer - Israel,unknown,unknown
-Arad,western_union,,unknown,ISRAEL POSTAL BANK
-Beersheva,western_union,,unknown,MEGED AHARON MONEY EXCHANGE LTD
-Beer Sheva,western_union,,unknown,SHERY AND ALEX INVESTMENT AND PROJECT MA
-Negev,western_union,,unknown,ISRAEL POSTAL BANK
-Segev Shalom,western_union,,unknown,ISRAEL POSTAL BANK
-Omer,western_union,,unknown,ISRAEL POSTAL BANK
-Ashkelon,western_union,,unknown,ISRAEL POSTAL BANK
-Ashqkelon,western_union,,unknown,ISRAEL POSTAL BANK
-Dimona,western_union,,unknown,S B EDGAR LTD
-Kiryat Gat,western_union,,unknown,EURO CHANGE
-Ashdod,western_union,,unknown,ISRAEL POSTAL BANK
-Eilat,western_union,,unknown,I CHANGE
-Israel,western_union,,unknown,ISRAEL POSTAL BANK
-Mizpe Ramon,western_union,,unknown,ISRAEL POSTAL BANK
-Kiryat Malakhi,western_union,,unknown,ADIR BEN PORAT YOSEF ENTERPRISES AND INV
-Hatzor Ashdod,western_union,,unknown,ISRAEL POSTAL BANK
-Ofakim,western_union,,unknown,ISRAEL POSTAL BANK
-Rahat,western_union,,unknown,A J A FINANCIAL SERVICES LTD
+Rehovot,adidas,"=""REHOVOT""",adidas Outlet Store Rehovot
+Eilat,american_eagle_outfitters,"=""8850400""",American Eagle Store Ha-Satat 20
+Beer Sheva,american_eagle_outfitters,"=""8400501""",American Eagle Store David Tuviyahu Ave
+Ashdod,american_eagle_outfitters,"=""7724500""",American Eagle Store Jebotinski 44
+Beer Sheva,audi,"=""84247""",Meimad
+Beer Sheva,audi,"=""84247""",Audi Beer Sheva
+unknown,ich_tanke_strom,unknown,unknown
+Arad,western_union,unknown,ISRAEL POSTAL BANK
+Beersheva,western_union,"=""84200""",MEGED AHARON MONEY EXCHANGE LTD
+Beer Sheva,western_union,unknown,SHERY AND ALEX INVESTMENT AND PROJECT MA
+Negev,western_union,unknown,ISRAEL POSTAL BANK
+Segev Shalom,western_union,unknown,ISRAEL POSTAL BANK
+Omer,western_union,"=""8496500""",ISRAEL POSTAL BANK
+Ashkelon,western_union,"=""7868088""",ISRAEL POSTAL BANK
+Ashqkelon,western_union,unknown,ISRAEL POSTAL BANK
+Dimona,western_union,unknown,S B EDGAR LTD
+Kiryat Gat,western_union,unknown,EURO CHANGE
+Ashdod,western_union,"=""7760049""",ISRAEL POSTAL BANK
+Eilat,western_union,"=""88000""",I CHANGE
+Israel,western_union,"=""99999""",ISRAEL POSTAL BANK
+Mizpe Ramon,western_union,unknown,ISRAEL POSTAL BANK
+Kiryat Malakhi,western_union,unknown,ADIR BEN PORAT YOSEF ENTERPRISES AND INV
+Hatzor Ashdod,western_union,unknown,ISRAEL POSTAL BANK
+Ofakim,western_union,"=""8753501""",ISRAEL POSTAL BANK
+Rahat,western_union,unknown,A J A FINANCIAL SERVICES LTD

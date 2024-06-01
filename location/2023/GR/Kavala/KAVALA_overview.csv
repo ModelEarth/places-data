@@ -1,14 +1,14 @@
 City,Place Name,Zipcode,Name
-Kavala,avis,,unknown,Avis Greece Kavala Airport
-Kavala,mercedes_benz,,unknown,CHARALAMPOS SAMERKAS ANTIPROSOPEIES-EMPORIO ANONYMOS ETAIREIA
-Kavala,smart,,unknown,CHARALAMPOS SAMERKAS ANTIPROSOPEIES-EMPORIO ANONYMOS ETAIREIA
-KAVALA,visa,,unknown,unknown
-THASOS,visa,,unknown,unknown
-ELEFTHERES,visa,,unknown,unknown
-KERAMOTI,visa,,unknown,unknown
-ELEFTHEROUPOLI,visa,,unknown,unknown
-KAVALAS,visa,,unknown,unknown
-CITY CENTER,visa,,unknown,unknown
-FILIPPI,visa,,unknown,unknown
-CHRISOUPOLI,visa,,unknown,unknown
-CHRISSOUPOLI,visa,,unknown,unknown
+Kavala,avis,"=""64200""",Avis Greece Kavala Airport
+Kavala,mercedes_benz,"=""652 01""",CHARALAMPOS SAMERKAS ANTIPROSOPEIES-EMPORIO ANONYMOS ETAIREIA
+Kavala,smart,"=""652 01""",CHARALAMPOS SAMERKAS ANTIPROSOPEIES-EMPORIO ANONYMOS ETAIREIA
+KAVALA,visa,"=""65 500""",unknown
+THASOS,visa,"=""64004""",unknown
+ELEFTHERES,visa,"=""640 07""",unknown
+KERAMOTI,visa,"=""640 11""",unknown
+ELEFTHEROUPOLI,visa,"=""641 00""",unknown
+KAVALAS,visa,"=""640 12""",unknown
+CITY CENTER,visa,"=""653 02""",unknown
+FILIPPI,visa,"=""64003""",unknown
+CHRISOUPOLI,visa,"=""642 00""",unknown
+CHRISSOUPOLI,visa,"=""64200""",unknown

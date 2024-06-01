@@ -1,224 +1,224 @@
 City,Place Name,Zipcode,Name
-Oberarth,audi,Gotthardstrasse 18 6414 Oberarth,unknown,Auto Inderbitzin AG
-Lachen SZ,audi,Glärnischstrasse 17 8853 Lachen SZ,unknown,Furrer Auto Lachen AG
-Seewen,bmw_group,,unknown,Moto Center Schwyz AG
-Ibach,bmw_group,,unknown,Mythen-Garage AG
-Seewen,deichmann,,unknown,DOSENBACH Filiale Seewen Steinbislin 7A
-Lachen SZ,deichmann,,unknown,DOSENBACH Filiale Lachen SZ Feldstrasse 6
-Ibach,deichmann,,unknown,DOSENBACH Filiale Ibach Mythencenterstrasse 15
-Einsiedeln,deichmann,,unknown,DOSENBACH Filiale Einsiedeln Zürichstrasse 44
-Buchs,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Buchs, Bahnhofstrasse 39"
-Baden,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Baden Altstadt, Weite Gasse 27"
-Neuchâtel,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Neuchâtel, Grand-Rue 2"
-Wil,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Wil, Obere Bahnhofstrasse 38"
-Burgdorf,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Burgdorf Unterstadt, Bahnhofstrasse 15"
-Olten,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Olten Altstadt, Hauptgasse 25"
-Chur,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Chur Zentrum, Quaderstrasse 11"
-St. Gallen,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in St. Gallen, Multergasse 8"
-Aarau,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Aarau, Igelweid 1"
-Winterthur,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Winterthur, Marktgasse 74"
-Lausanne,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Lausanne, Rue du Pont 22"
-Thun,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Thun, Bälliz 48"
-Schaffhausen,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Schaffhausen, Fronwagplatz 10"
-Genève,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Genève, Rue de la Croix d&#x27;Or 9"
-Frauenfeld,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Frauenfeld, Zürcherstrasse 173"
-Fribourg,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Fribourg, Rue de Romont 14"
-Wädenswil,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Wädenswil, Bahnhofstrasse 5"
-Martigny,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Martigny, Avenue de la Gare 8"
-La Chaux de Fonds,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in La Chaux de Fonds, av. Léopold Robert 38"
-Yverdon-les-Bains,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Yverdon-les-Bains, Rue du Lac 36/38"
-Bulle,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Bulle, Grand Rue 23"
-Uster,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Uster, Illuster"
-Bellinzona,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Bellinzona, Via Nosetto 3"
-Schwyz,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Schwyz, Herrengasse 20"
-Sion,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Sion, Avenue du Midi 10"
-Liestal,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Liestal, Rathausstrasse 59"
-Lugano,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Lugano, Via Pietro Peri 4"
-Sursee,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Sursee, Bahnhofstrasse 29"
-Brig-Glis,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Brig-Glis, Simplon Center"
-Thalwil,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Thalwil, Gotthardstrasse 16b"
-Spreitenbach,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Spreitenbach, Shoppi Tivoli"
-Rapperswil,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Rapperswil, Untere Bahnhofstrasse 11"
-Bülach,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Bülach, Bahnhofstrasse 11"
-Basel,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Basel, Marktplatz 16"
-Zürich,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Zürich Zentrum, Bahnhofstrasse 83"
-Solothurn,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Solothurn, Gurzelngasse 7"
-Zug,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Zug, Bahnhofstrasse 32"
-Bern,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Bern, Waisenhausplatz 1"
-Zofingen,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Zofingen Altstadt, Vordere Hauptgasse 16"
-Luzern,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Luzern, Weggisgasse 29"
-Biel,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Biel, Nidaugasse 14"
-Langenthal,fielmann_ch,,unknown,"Fielmann - Ihr Optiker in Langenthal, Marktgasse 17"
-Pfäffikon,hm,,unknown,Seedamm-Center
-Schwyz,hm,,unknown,Mythen Center Schwyz
-Bezirk March,ich_tanke_strom,Zürcherstrasse  8852 Altendorf,unknown,unknown
-Bezirk Einsiedeln,ich_tanke_strom,Zürichstrasse  8840 Einsiedeln,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Bahnhofstrasse  6423 Seewen,unknown,unknown
-Bezirk March,ich_tanke_strom,Gwattstrasse  8808 Pfäffikon,unknown,Tesla Supercharger
-Bezirk Schwyz,ich_tanke_strom,Parkhaus Hofmatt  6430 Schwyz,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Parkhaus Mythenforum  6430 Schwyz,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Lindenmattparkplatz  6434 Illgau,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Minsterplatz  8842 Unteriberg,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Poststrasse (Gemeindeparkplatz)  6436 Muotathal,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Parkplatz Talstation Luftseilbahn Sahli-Glattalp  6436 Bisisthal,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,15A Gotthardstrasse  6438 Ibach SZ,unknown,unknown
-Bezirk Kuessnacht,ich_tanke_strom,23 Artherstrasse vor Werkstatt  6405 Immensee,unknown,unknown
-Bezirk March,ich_tanke_strom,Glarnerstrasse 59  8854 Siebnen,unknown,unknown
-Bezirk Einsiedeln,ich_tanke_strom,Klosterplatz  8840 Einsiedeln,unknown,unknown
-Bezirk Einsiedeln,ich_tanke_strom,Lincolnweg 23  8840 Einsiedeln,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Bahnhofstrasse 158  0 Seewen SZ,unknown,unknown
-Bezirk Hoefe,ich_tanke_strom,Schönfelsstrasse 3  0 Feusisberg,unknown,unknown
-Bezirk Hoefe,ich_tanke_strom,Chaltenbodenstrasse 16  0 Schindellegi,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Mythencenterstrasse 15  6438 Ibach SZ,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Bergstrasse  6424 Lauerz,unknown,unknown
-Bezirk Hoefe,ich_tanke_strom,zw. Churerstrasse 43 und 47  8808 Pfäffikon SZ,unknown,unknown
-Bezirk Hoefe,ich_tanke_strom,Gwattstrasse 11  0 Pfäffikon,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Hauptstrasse 79  6436 Muotathal,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Jägerweg  6410 Goldau,unknown,unknown
-Bezirk Hoefe,ich_tanke_strom,Pfarrmatte 6  0 Freienbach,unknown,unknown
-Bezirk Einsiedeln,ich_tanke_strom,Quellweg 7  0 Gross,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Zaystrasse 44  0 Goldau,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Parkplatz Kreisel  6417 Sattel SZ,unknown,unknown
-Bezirk Einsiedeln,ich_tanke_strom,Kobiboden 57  8840 Einsiedeln,unknown,unknown
-Bezirk March,ich_tanke_strom,Feldstrasse 6  8853 Lachen,unknown,unknown
-Bezirk Hoefe,ich_tanke_strom,Höhenweg  8834 Feusisberg,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Schwyz  0 Rickenbach SZ,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Steinbislin 7  0 Seewen,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Husmatt 1  6424 Lauerz,unknown,unknown
-Bezirk Kuessnacht,ich_tanke_strom,Zugerstrasse 4  0 Küssnacht,unknown,unknown
-Bezirk Einsiedeln,ich_tanke_strom,Seestrasse 31  0 Willerzell,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Ägeristrasse 21  6417 Sattel,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,MPS Oberarth  0 Oberarth,unknown,unknown
-Bezirk Einsiedeln,ich_tanke_strom,Zürichstrasse 44  0 Einsiedeln,unknown,unknown
-Bezirk Kuessnacht,ich_tanke_strom,Zugerstrasse  6403 Küssnacht,unknown,unknown
-Bezirk Kuessnacht,ich_tanke_strom,Artherstrasse  6405 Immensee,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Sattelstrasse  6416 Steinerberg,unknown,unknown
-Bezirk Gersau,ich_tanke_strom,Schulhausplatz  6442 Gersau,unknown,unknown
-Bezirk March,ich_tanke_strom,Stachelhofstrasse  8854 Siebnen,unknown,unknown
-Bezirk March,ich_tanke_strom,Kantonsstrasse  8854 Galgenen,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Stoosplatz  6433 Stoos,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Tschalunstrasse  8843 Oberiberg,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Gätzlistrasse  6440 Brunnen,unknown,unknown
-Bezirk Kuessnacht,ich_tanke_strom,Parking Monsejour  6403 Küssnacht,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Gemeindeparkplatz Brunnen Föhneneichstrasse  6440 Brunnen,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Franzosenstrasse 6  6423 Seewen SZ,unknown,unknown
-Bezirk Hoefe,ich_tanke_strom,Gwattstrasse  Pfäffikon SZ,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Riedweg  Rothenthurm,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Tafelstatstrasse  Arth,unknown,unknown
-Bezirk March,ich_tanke_strom,Ausserdorfweg  Siebnen,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Gotthardstrasse  Goldau,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Dorfstrasse  Morschach,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Silbergasse  Morschach,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Klausenstrasse  Unterschächen,unknown,unknown
-Bezirk March,ich_tanke_strom,Etzelstrasse  Altendorf,unknown,unknown
-Bezirk March,ich_tanke_strom,Oberdorfstrasse  Altendorf,unknown,unknown
-Bezirk Hoefe,ich_tanke_strom,Schwerzistrasse  Freienbach,unknown,unknown
-Bezirk Hoefe,ich_tanke_strom,Weidstrasse  Pfäffikon,unknown,unknown
-Bezirk Hoefe,ich_tanke_strom,Parkhaus Wollerau Dorf  Wollerau,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Industriestrasse 10  6440 Brunnen SZ,unknown,unknown
-Bezirk March,ich_tanke_strom,Buchbergstrasse 5  8856 Tuggen,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Brunnistrasse 21  8849 Alpthal,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Ibergereggstrasse 17  6432 Schwyz,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Strehlgasse 13  6430 Schwyz,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Rickenbach SZ Handgruobi  6432 Schwyz,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Archivgasse 8  6430 Schwyz,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Bahnhofstrasse 76  6430 Schwyz,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Bahnhofstrasse 7  6430 Schwyz,unknown,unknown
-Bezirk Kuessnacht,ich_tanke_strom,Im Bethlehem 3  6405 Immensee,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Gotthardweg 12  6422 Steinen,unknown,unknown
-Bezirk Hoefe,ich_tanke_strom,Schwerzistrasse 6  8807 Freienbach,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,53 8  6417 Sattel,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Fuchsmatt 1  6432 Schwyz,unknown,unknown
-Bezirk Hoefe,ich_tanke_strom,Etzelstrasse 18  8808 Pfäffikon,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Karl Bucher AG  Bernerhöhe Süd 5a,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Steinbislin 19  6423 Seewen SZ,unknown,unknown
-Bezirk Hoefe,ich_tanke_strom,3 67  8806 Freienbach,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Lindenmatt 3  6434 Illgau,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Postpl. 6  6422 Steinen,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Gotthardstrasse 6  6438 Ibach,unknown,unknown
-Bezirk March,ich_tanke_strom,Zürcherstrasse 5  8856 Tuggen,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Schmiedgasse 3  6430 Schwyz,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Rubiswilstrasse 37  6438 Ibach,unknown,unknown
-Bezirk March,ich_tanke_strom,Churerstrasse 13  8852 Altendorf,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Industriestrasse 12  6440 Brunnen SZ,unknown,unknown
-Bezirk Hoefe,ich_tanke_strom,Bächaustrasse 61  8806 Bäch SZ,unknown,unknown
-Bezirk March,ich_tanke_strom,Alter Schulhauspl. 3  8853 Lachen,unknown,unknown
-Bezirk March,ich_tanke_strom,Glärnischstrasse 17  8853 Lachen,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Oberibergerstrasse 9  8842 Unteriberg,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Grossmatt 25  6440 Brunnen SZ,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Poststrasse 1  6436 Muotathal,unknown,unknown
-Bezirk March,ich_tanke_strom,Zürcherstrasse 86a  8852 Altendorf,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Kollegiumstrasse 30  6430 Schwyz,unknown,unknown
-Bezirk Einsiedeln,ich_tanke_strom,Allmeindstrasse 15  8840 Einsiedeln,unknown,unknown
-Bezirk March,ich_tanke_strom,Kanzleiweg 1  8864 Reichenburg,unknown,unknown
-Bezirk March,ich_tanke_strom,Zürcherstrasse 24  8853 Lachen,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Goldauerstrasse 8  6416 Steinerberg,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Stalden 15  6436 Muotathal,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,6436 Muotathal  - Schweiz,unknown,unknown
-Bezirk Schwyz,ich_tanke_strom,Gutwindeweg 6  6410 Goldau,unknown,unknown
-Seewen SZ,mercedes_benz,,unknown,H. Kiener AG
-Ibach,mercedes_benz,,unknown,Auto-Center Benno Müller AG
-Altendorf,mercedes_benz,,unknown,"Emil Frey AG, Altendorf"
-Küssnacht/Immensee,mercedes_benz,,unknown,MB Auto Center Küssnacht am Rigi AG
-Hunzenschwil,nissan_europe,,unknown,Auto Germann AG
-Schwyz,nissan_europe,,unknown,Ruedi Horat AG
-Waltenschwil,nissan_europe,,unknown,Koller + Amstutz AG
-Aesch,nissan_europe,,unknown,Stadelmann Garage AG
-Schötz,nissan_europe,,unknown,Auto Heller AG
-FREIENBACH,shell,,unknown,SHELL GRÜTZE.
-KUESSNACHT AM RIGI,shell,,unknown,GARAGE-REICHLIN AG.
-ARTH,shell,,unknown,RIGI-GARAGE KENEL GMBH.
-unknown,skoda,,unknown,Garage Gianella AG
-Pfäffikon,subway,,unknown,Subway
-GERSAU,visa,,unknown,unknown
-MORSCHACH,visa,,unknown,unknown
-STOOS SZ,visa,,unknown,unknown
-STOOS,visa,,unknown,unknown
-BRUNNEN,visa,,unknown,unknown
-MUOTATHAL,visa,,unknown,unknown
-ILLGAU,visa,,unknown,unknown
-IBACH,visa,,unknown,unknown
-SCHWYZ,visa,,unknown,unknown
-SEEWEN,visa,,unknown,unknown
-SEEWEN SZ,visa,,unknown,unknown
-LAUERZ,visa,,unknown,unknown
-MERLISCHACHEN,visa,,unknown,unknown
-GOLDAU,visa,,unknown,unknown
-STEINEN,visa,,unknown,unknown
-ARTH,visa,,unknown,unknown
-KUESSNACHT,visa,,unknown,unknown
-KUESSNACHT AM RIGI,visa,,unknown,unknown
-KUSSNACHT AM RIGI,visa,,unknown,unknown
-KUESSNACHT (SZ),visa,,unknown,unknown
-KUESSNACHT SZ,visa,,unknown,unknown
-OBERIBERG,visa,,unknown,unknown
-IMMENSEE,visa,,unknown,unknown
-SATTEL,visa,,unknown,unknown
-UNTERIBERG,visa,,unknown,unknown
-ROTHENTHURM,visa,,unknown,unknown
-EINSIEDELN,visa,,unknown,unknown
-VORDERTHAL,visa,,unknown,unknown
-SCHINDELLEGI,visa,,unknown,unknown
-WOLLERAU,visa,,unknown,unknown
-SIEBNEN,visa,,unknown,unknown
-SCHUEBELBACH,visa,,unknown,unknown
-GALGENEN,visa,,unknown,unknown
-REICHENBURG,visa,,unknown,unknown
-BAECH,visa,,unknown,unknown
-ALTENDORF,visa,,unknown,unknown
-LACHEN,visa,,unknown,unknown
-BUTTIKON,visa,,unknown,unknown
-SIEBNEN WANGEN,visa,,unknown,unknown
-PFAEFFIKON,visa,,unknown,unknown
-PFAEFFIKON SZ,visa,,unknown,unknown
-LACHEN SZ,visa,,unknown,unknown
-PFAFFIKON SZ,visa,,unknown,unknown
-FREIENBACH,visa,,unknown,unknown
-WANGEN,visa,,unknown,unknown
-WANGEN SZ,visa,,unknown,unknown
-TUGGEN,visa,,unknown,unknown
-Arth Goldau,western_union,,unknown,SBB CFF FFS
-Brunnen,western_union,,unknown,SBB CFF FFS
-Einsiedeln,western_union,,unknown,SOB
-Pfaffikon,western_union,,unknown,SBB CFF FFS
-Lachen,western_union,,unknown,SBB CFF FFS
+Oberarth,audi,"=""6414""",Auto Inderbitzin AG
+Lachen SZ,audi,"=""8853""",Furrer Auto Lachen AG
+Seewen,bmw_group,"=""6423""",Moto Center Schwyz AG
+Ibach,bmw_group,"=""6438""",Mythen-Garage AG
+Seewen,deichmann,"=""6423""",DOSENBACH Filiale Seewen Steinbislin 7A
+Lachen SZ,deichmann,"=""8853""",DOSENBACH Filiale Lachen SZ Feldstrasse 6
+Ibach,deichmann,"=""6438""",DOSENBACH Filiale Ibach Mythencenterstrasse 15
+Einsiedeln,deichmann,"=""8840""",DOSENBACH Filiale Einsiedeln Zürichstrasse 44
+Buchs,fielmann_ch,"=""9470""","Fielmann - Ihr Optiker in Buchs, Bahnhofstrasse 39"
+Baden,fielmann_ch,"=""5400""","Fielmann - Ihr Optiker in Baden Altstadt, Weite Gasse 27"
+Neuchâtel,fielmann_ch,"=""2000""","Fielmann - Ihr Optiker in Neuchâtel, Grand-Rue 2"
+Wil,fielmann_ch,"=""9500""","Fielmann - Ihr Optiker in Wil, Obere Bahnhofstrasse 38"
+Burgdorf,fielmann_ch,"=""3400""","Fielmann - Ihr Optiker in Burgdorf Unterstadt, Bahnhofstrasse 15"
+Olten,fielmann_ch,"=""4600""","Fielmann - Ihr Optiker in Olten Altstadt, Hauptgasse 25"
+Chur,fielmann_ch,"=""7001""","Fielmann - Ihr Optiker in Chur Zentrum, Quaderstrasse 11"
+St. Gallen,fielmann_ch,"=""9000""","Fielmann - Ihr Optiker in St. Gallen, Multergasse 8"
+Aarau,fielmann_ch,"=""5000""","Fielmann - Ihr Optiker in Aarau, Igelweid 1"
+Winterthur,fielmann_ch,"=""8400""","Fielmann - Ihr Optiker in Winterthur, Marktgasse 74"
+Lausanne,fielmann_ch,"=""1003""","Fielmann - Ihr Optiker in Lausanne, Rue du Pont 22"
+Thun,fielmann_ch,"=""3600""","Fielmann - Ihr Optiker in Thun, Bälliz 48"
+Schaffhausen,fielmann_ch,"=""8200""","Fielmann - Ihr Optiker in Schaffhausen, Fronwagplatz 10"
+Genève,fielmann_ch,"=""1204""","Fielmann - Ihr Optiker in Genève, Rue de la Croix d&#x27;Or 9"
+Frauenfeld,fielmann_ch,"=""8500""","Fielmann - Ihr Optiker in Frauenfeld, Zürcherstrasse 173"
+Fribourg,fielmann_ch,"=""1700""","Fielmann - Ihr Optiker in Fribourg, Rue de Romont 14"
+Wädenswil,fielmann_ch,"=""8820""","Fielmann - Ihr Optiker in Wädenswil, Bahnhofstrasse 5"
+Martigny,fielmann_ch,"=""1920""","Fielmann - Ihr Optiker in Martigny, Avenue de la Gare 8"
+La Chaux de Fonds,fielmann_ch,"=""2300""","Fielmann - Ihr Optiker in La Chaux de Fonds, av. Léopold Robert 38"
+Yverdon-les-Bains,fielmann_ch,"=""1400""","Fielmann - Ihr Optiker in Yverdon-les-Bains, Rue du Lac 36/38"
+Bulle,fielmann_ch,"=""1630""","Fielmann - Ihr Optiker in Bulle, Grand Rue 23"
+Uster,fielmann_ch,"=""8610""","Fielmann - Ihr Optiker in Uster, Illuster"
+Bellinzona,fielmann_ch,"=""6500""","Fielmann - Ihr Optiker in Bellinzona, Via Nosetto 3"
+Schwyz,fielmann_ch,"=""6430""","Fielmann - Ihr Optiker in Schwyz, Herrengasse 20"
+Sion,fielmann_ch,"=""1950""","Fielmann - Ihr Optiker in Sion, Avenue du Midi 10"
+Liestal,fielmann_ch,"=""4410""","Fielmann - Ihr Optiker in Liestal, Rathausstrasse 59"
+Lugano,fielmann_ch,"=""6900""","Fielmann - Ihr Optiker in Lugano, Via Pietro Peri 4"
+Sursee,fielmann_ch,"=""6210""","Fielmann - Ihr Optiker in Sursee, Bahnhofstrasse 29"
+Brig-Glis,fielmann_ch,"=""3902""","Fielmann - Ihr Optiker in Brig-Glis, Simplon Center"
+Thalwil,fielmann_ch,"=""8800""","Fielmann - Ihr Optiker in Thalwil, Gotthardstrasse 16b"
+Spreitenbach,fielmann_ch,"=""8957""","Fielmann - Ihr Optiker in Spreitenbach, Shoppi Tivoli"
+Rapperswil,fielmann_ch,"=""8640""","Fielmann - Ihr Optiker in Rapperswil, Untere Bahnhofstrasse 11"
+Bülach,fielmann_ch,"=""8180""","Fielmann - Ihr Optiker in Bülach, Bahnhofstrasse 11"
+Basel,fielmann_ch,"=""4001""","Fielmann - Ihr Optiker in Basel, Marktplatz 16"
+Zürich,fielmann_ch,"=""8001""","Fielmann - Ihr Optiker in Zürich Zentrum, Bahnhofstrasse 83"
+Solothurn,fielmann_ch,"=""4500""","Fielmann - Ihr Optiker in Solothurn, Gurzelngasse 7"
+Zug,fielmann_ch,"=""6300""","Fielmann - Ihr Optiker in Zug, Bahnhofstrasse 32"
+Bern,fielmann_ch,"=""3011""","Fielmann - Ihr Optiker in Bern, Waisenhausplatz 1"
+Zofingen,fielmann_ch,"=""4800""","Fielmann - Ihr Optiker in Zofingen Altstadt, Vordere Hauptgasse 16"
+Luzern,fielmann_ch,"=""6004""","Fielmann - Ihr Optiker in Luzern, Weggisgasse 29"
+Biel,fielmann_ch,"=""2502""","Fielmann - Ihr Optiker in Biel, Nidaugasse 14"
+Langenthal,fielmann_ch,"=""4900""","Fielmann - Ihr Optiker in Langenthal, Marktgasse 17"
+Pfäffikon,hm,"=""8808""",Seedamm-Center
+Schwyz,hm,"=""6438""",Mythen Center Schwyz
+Bezirk March,ich_tanke_strom,unknown,unknown
+Bezirk Einsiedeln,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk March,ich_tanke_strom,unknown,Tesla Supercharger
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Kuessnacht,ich_tanke_strom,unknown,unknown
+Bezirk March,ich_tanke_strom,unknown,unknown
+Bezirk Einsiedeln,ich_tanke_strom,unknown,unknown
+Bezirk Einsiedeln,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Hoefe,ich_tanke_strom,unknown,unknown
+Bezirk Hoefe,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Hoefe,ich_tanke_strom,unknown,unknown
+Bezirk Hoefe,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Hoefe,ich_tanke_strom,unknown,unknown
+Bezirk Einsiedeln,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Einsiedeln,ich_tanke_strom,unknown,unknown
+Bezirk March,ich_tanke_strom,unknown,unknown
+Bezirk Hoefe,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Kuessnacht,ich_tanke_strom,unknown,unknown
+Bezirk Einsiedeln,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Einsiedeln,ich_tanke_strom,unknown,unknown
+Bezirk Kuessnacht,ich_tanke_strom,unknown,unknown
+Bezirk Kuessnacht,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Gersau,ich_tanke_strom,unknown,unknown
+Bezirk March,ich_tanke_strom,unknown,unknown
+Bezirk March,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Kuessnacht,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Hoefe,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk March,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk March,ich_tanke_strom,unknown,unknown
+Bezirk March,ich_tanke_strom,unknown,unknown
+Bezirk Hoefe,ich_tanke_strom,unknown,unknown
+Bezirk Hoefe,ich_tanke_strom,unknown,unknown
+Bezirk Hoefe,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk March,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Kuessnacht,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Hoefe,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Hoefe,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Hoefe,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk March,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk March,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Hoefe,ich_tanke_strom,unknown,unknown
+Bezirk March,ich_tanke_strom,unknown,unknown
+Bezirk March,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk March,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Einsiedeln,ich_tanke_strom,unknown,unknown
+Bezirk March,ich_tanke_strom,unknown,unknown
+Bezirk March,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Bezirk Schwyz,ich_tanke_strom,unknown,unknown
+Seewen SZ,mercedes_benz,"=""6423""",H. Kiener AG
+Ibach,mercedes_benz,"=""6438""",Auto-Center Benno Müller AG
+Altendorf,mercedes_benz,"=""8852""","Emil Frey AG, Altendorf"
+Küssnacht/Immensee,mercedes_benz,"=""6405""",MB Auto Center Küssnacht am Rigi AG
+Hunzenschwil,nissan_europe,"=""5502""",Auto Germann AG
+Schwyz,nissan_europe,"=""6430""",Ruedi Horat AG
+Waltenschwil,nissan_europe,"=""5622""",Koller + Amstutz AG
+Aesch,nissan_europe,"=""6287""",Stadelmann Garage AG
+Schötz,nissan_europe,"=""6247""",Auto Heller AG
+FREIENBACH,shell,"=""8807""",SHELL GRÜTZE.
+KUESSNACHT AM RIGI,shell,"=""6403""",GARAGE-REICHLIN AG.
+ARTH,shell,"=""6415""",RIGI-GARAGE KENEL GMBH.
+unknown,skoda,"=""6423""",Garage Gianella AG
+Pfäffikon,subway,"=""8808""",Subway
+GERSAU,visa,"=""6442""",unknown
+MORSCHACH,visa,"=""6443""",unknown
+STOOS SZ,visa,"=""6433""",unknown
+STOOS,visa,"=""6433""",unknown
+BRUNNEN,visa,"=""6440""",unknown
+MUOTATHAL,visa,"=""6436""",unknown
+ILLGAU,visa,"=""6434""",unknown
+IBACH,visa,"=""6438""",unknown
+SCHWYZ,visa,"=""6430""",unknown
+SEEWEN,visa,"=""6423""",unknown
+SEEWEN SZ,visa,"=""6423""",unknown
+LAUERZ,visa,"=""6424""",unknown
+MERLISCHACHEN,visa,"=""6402""",unknown
+GOLDAU,visa,"=""6410""",unknown
+STEINEN,visa,"=""6422""",unknown
+ARTH,visa,"=""6415""",unknown
+KUESSNACHT,visa,"=""6403""",unknown
+KUESSNACHT AM RIGI,visa,"=""6403""",unknown
+KUSSNACHT AM RIGI,visa,"=""6403""",unknown
+KUESSNACHT (SZ),visa,"=""6403""",unknown
+KUESSNACHT SZ,visa,"=""6403""",unknown
+OBERIBERG,visa,"=""8843""",unknown
+IMMENSEE,visa,"=""6405""",unknown
+SATTEL,visa,"=""6417""",unknown
+UNTERIBERG,visa,"=""8842""",unknown
+ROTHENTHURM,visa,"=""6418""",unknown
+EINSIEDELN,visa,"=""8840""",unknown
+VORDERTHAL,visa,"=""8857""",unknown
+SCHINDELLEGI,visa,"=""8834""",unknown
+WOLLERAU,visa,"=""8832""",unknown
+SIEBNEN,visa,"=""8854""",unknown
+SCHUEBELBACH,visa,"=""8862""",unknown
+GALGENEN,visa,"=""8854""",unknown
+REICHENBURG,visa,"=""8864""",unknown
+BAECH,visa,"=""8806""",unknown
+ALTENDORF,visa,"=""8852""",unknown
+LACHEN,visa,"=""8853""",unknown
+BUTTIKON,visa,"=""8863""",unknown
+SIEBNEN WANGEN,visa,"=""8854""",unknown
+PFAEFFIKON,visa,"=""8808""",unknown
+PFAEFFIKON SZ,visa,"=""8808""",unknown
+LACHEN SZ,visa,"=""8853""",unknown
+PFAFFIKON SZ,visa,"=""8808""",unknown
+FREIENBACH,visa,"=""8807""",unknown
+WANGEN,visa,"=""8855""",unknown
+WANGEN SZ,visa,"=""8855""",unknown
+TUGGEN,visa,"=""8856""",unknown
+Arth Goldau,western_union,"=""6410""",SBB CFF FFS
+Brunnen,western_union,"=""6440""",SBB CFF FFS
+Einsiedeln,western_union,"=""8840""",SOB
+Pfaffikon,western_union,"=""8808""",SBB CFF FFS
+Lachen,western_union,"=""8853""",SBB CFF FFS

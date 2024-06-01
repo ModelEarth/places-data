@@ -1,29 +1,35 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-696,biggby_coffee_us,Biggby Coffee,69821 M-62 Unit 11 Edwardsburg MI 49112,Edwardsburg,MI,,US,+1 269-699-4181,,Mo-Sa 06:00-20:00; Su 07:00-20:00,Biggby Coffee,Q4906876
-219669,bluerhino,Edwardsburg Marathon,,Edwardsburg,MI,,US,+1 269-663-8655,,,Blue Rhino,Q65681213
-187926,bluerhino,Stateline Liquor,,Edwardsburg,MI,,US,+1 269-663-7375,,,Blue Rhino,Q65681213
-220337,bluerhino,Dollar General #24309,,EDWARDSBURG,MI,,US,+1 269-699-6483,,,Blue Rhino,Q65681213
-128388,bp,Amoco,,EDWARDSBURG,MI,,US,+1 574-532-7858,,24/7,BP,Q152057
-26783,h_r_block,H&R Block,,Edwardsburg,MI,,US,+1 269-663-3715,https://www.hrblock.com/local-tax-offices/michigan/edwardsburg/26091-us-12/26783/,,H&R Block,Q5627799
-159617,marathon_petroleum_us,GND 1 INC,,EDWARDSBURG,MI,,US,+1 269-663-8655,,,Marathon,Q458363
-https://restaurants.subway.com/#14916039,subway,Subway,,Edwardsburg Cass,MI,,US,+1 269-663-8558,https://restaurants.subway.com/united-states/mi/edwardsburg/69045-m-62,Mo-Su 08:00-21:00,Subway,Q244457
-https://locations.tacobell.com/#6142496,taco_bell,Taco Bell,,Edwardsburg,MI,,US,+1 269-663-0242,https://locations.tacobell.com/mi/edwardsburg/69069-m-62.html,Mo-Su 08:00-01:00,Taco Bell,Q752941
-1362129,usps,EDWARDSBURG,,EDWARDSBURG,MI,,US,+1 269-663-5205,,Mo-Fr 09:00-16:30; Sa 09:30-11:30,United States Postal Service,Q668687
-4911200005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,15479 US HIGHWAY 12,EDWARDSBURG,MI,,US,,,,United States Postal Service,Q668687
-4911200008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,68926 CASS ST,EDWARDSBURG,MI,,US,,,,United States Postal Service,Q668687
-4911200006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,68926 CASS ST,EDWARDSBURG,MI,,US,,,,United States Postal Service,Q668687
-4911200007,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,68926 CASS ST,EDWARDSBURG,MI,,US,,,,United States Postal Service,Q668687
-,visa,,,EDWARDSBURG,MI,,US,,,,,
-,visa,,,EDWARDSBURG,MI,,US,,,,,
-,visa,,,EDWARDSBURG,MI,,US,,,,,
-,visa,,,EDWARDSBURG,MI,,US,,,,,
-,visa,,,EDWARDSBURG,MI,,US,,,,,
-,visa,,,EDWARDSBURG,MI,,US,,,,,
-,visa,,,EDWARDSBURG,MI,,US,,,,,
-,visa,,,EDWARDSBURG,MI,,US,,,,,
-,visa,,,EDWARDSBURG,MI,,US,,,,,
-,visa,,,EDWARDSBURG,MI,,US,,,,,
-,visa,,,EDWARDSBURG,MI,,US,,,,,
-,visa,,,EDWARDSBURG,MI,,US,,,,,
-,visa,,,EDWARDSBURG,MI,,US,,,,,
-,visa,,,EDWARDSBURG,MI,,US,,,,,
+696,biggby_coffee_us,Biggby Coffee,69821 M-62 Unit 11 Edwardsburg MI 49112,Edwardsburg,MI,49112,US,+1 269-699-4181,,Mo-Sa 06:00-20:00; Su 07:00-20:00,Biggby Coffee,Q4906876
+219669,bluerhino,Edwardsburg Marathon,,Edwardsburg,MI,49112,US,+1 269-663-8655,,,Blue Rhino,Q65681213
+187926,bluerhino,Stateline Liquor,,Edwardsburg,MI,49112,US,+1 269-663-7375,,,Blue Rhino,Q65681213
+220337,bluerhino,Dollar General #24309,,EDWARDSBURG,MI,49112,US,+1 269-699-6483,,,Blue Rhino,Q65681213
+128388,bp,Amoco,,EDWARDSBURG,MI,49112,US,+1 574-532-7858,,24/7,BP,Q152057
+7549,dollar_general,Dollar General,,Edwardsburg,MI,49112,US,+1 269-240-9114,https://www.dollargeneral.com/store-directory/mi/edwardsburg/7549,Mo-Su 08:00-22:00,Dollar General,Q145168
+24309,dollar_general,Dollar General,,Edwardsburg,MI,49112,US,+1 269-888-6949,https://www.dollargeneral.com/store-directory/mi/edwardsburg/24309,Mo-Su 08:00-22:00,Dollar General,Q145168
+20923,dollar_general,Dollar General,,Edwardsburg,MI,49112,US,+1 269-386-1020,https://www.dollargeneral.com/store-directory/mi/edwardsburg/20923,Mo-Su 08:00-22:00,Dollar General,Q145168
+29564,huntingtonbank,Edwardsburg,,Edwardsburg,MI,49112,US,+1 269-663-3343,https://www.huntington.com/Community/branch-info?locationId=29564,Mo-Fr 09:00-17:00; Sa 09:00-12:00; Su 00:00-00:00,Huntington Bank,Q798819
+26783,h_r_block,H&R Block,,Edwardsburg,MI,49112,US,+1 269-663-3715,https://www.hrblock.com/local-tax-offices/michigan/edwardsburg/26091-us-12/26783/,,H&R Block,Q5627799
+159617,marathon_petroleum_us,GND 1 INC,,EDWARDSBURG,MI,49112,US,+1 269-663-8655,,,Marathon,Q458363
+https://restaurants.subway.com/#14916039,subway,Subway,,Edwardsburg Cass,MI,49112,US,+1 269-663-8558,https://restaurants.subway.com/united-states/mi/edwardsburg/69045-m-62,Mo-Su 08:00-21:00,Subway,Q244457
+https://locations.tacobell.com/#6142496,taco_bell,Taco Bell,,Edwardsburg,MI,49112,US,+1 269-663-0242,https://locations.tacobell.com/mi/edwardsburg/69069-m-62.html,Mo-Su 08:00-01:00,Taco Bell,Q752941
+1362129,usps,EDWARDSBURG,,EDWARDSBURG,MI,49112,US,+1 269-663-5205,,Mo-Fr 09:00-16:30; Sa 09:30-11:30,United States Postal Service,Q668687
+4911200005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,15479 US HIGHWAY 12,EDWARDSBURG,MI,49112,US,,,,United States Postal Service,Q668687
+4911200008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,68926 CASS ST,EDWARDSBURG,MI,49112,US,,,,United States Postal Service,Q668687
+4911200006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,68926 CASS ST,EDWARDSBURG,MI,49112,US,,,,United States Postal Service,Q668687
+4911200007,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,68926 CASS ST,EDWARDSBURG,MI,49112,US,,,,United States Postal Service,Q668687
+,visa,,,EDWARDSBURG,MI,49112,US,,,,,
+,visa,,,EDWARDSBURG,MI,49112,US,,,,,
+,visa,,,EDWARDSBURG,MI,49112,US,,,,,
+,visa,,,EDWARDSBURG,MI,49112,US,,,,,
+,visa,,,EDWARDSBURG,MI,49112,US,,,,,
+,visa,,,EDWARDSBURG,MI,49112,US,,,,,
+,visa,,,EDWARDSBURG,MI,49112,US,,,,,
+,visa,,,EDWARDSBURG,MI,49112,US,,,,,
+,visa,,,EDWARDSBURG,MI,49112,US,,,,,
+,visa,,,EDWARDSBURG,MI,49112,US,,,,,
+,visa,,,EDWARDSBURG,MI,49112,US,,,,,
+,visa,,,EDWARDSBURG,MI,49112,US,,,,,
+,visa,,,EDWARDSBURG,MI,49112,US,,,,,
+,visa,,,EDWARDSBURG,MI,49112,US,,,,,
+,visa,,,EDWARDSBURG,MI,49112,US,,,,,
+8003a970a4610dc5c18db47333fe6795,western_union,DOLLAR GENERAL #7549,,Edwardsburg,MI,49112,US,+1 269-240-9114,https://location.westernunion.com/us/mi/edwardsburg/8003a970a4610dc5c18db47333fe6795,Mo-Fr 08:00-22:00; Sa-Su 07:00-23:00,Western Union,Q861042

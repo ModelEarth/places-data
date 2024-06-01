@@ -1,65 +1,65 @@
 City,Place Name,Zipcode,Name
-Malpensa,avis,,unknown,Avis Italy Malpensa Airport
-Cavalese,avis,,unknown,Avis Italy Cavalese
-Rizziconi,avis,,unknown,Avis Italy Rizziconi
-Isola Di Capo Rizz,avis,,unknown,Avis Italy Isola Di Capo Rizz Airport
-unknown,conad_it,CONTRADA SANTA LUCIA SNC 94016 PIETRAPERZIA,unknown,Conad
-unknown,conad_it,Viale dell'Unità d'Italia SNC 94100 ENNA,unknown,unknown
-unknown,conad_it,VIA CAPRA 206 94013 LEONFORTE,unknown,Conad
-unknown,conad_it,VIA SAN GIUSEPPE 9 94010 NISSORIA,unknown,unknown
-unknown,conad_it,CONTRADA MURATA SN SNC 94014 NICOSIA,unknown,Conad Superstore
-Agira,crocs_eu,,unknown,Crocs Sicilia Outlet Village
-Agira,hugo_boss,,unknown,"HUGO Outlet, Sicilia Outlet Village"
-PIAZZA ARMERINA,moneygram,,unknown,LA NUOVA POSTA PIAZZA ARMERINA
-ENNA,moneygram,,unknown,RIPARO EXPERT - ENNA
-CENTURIPE,moneygram,,unknown,AUTOSCUOLA VIRZI
-NISSORIA,q8_italia,,unknown,Q8
-NICOSIA,q8_italia,,unknown,Q8
-ENNA,q8_italia,,unknown,Q8 Easy
-CALASCIBETTA,q8_italia,,unknown,Q8
-PIAZZA ARMERINA,q8_italia,,unknown,Q8 Easy
-Piazzola sul Brenta,tigota_it,,unknown,Tigotà
-Limena,tigota_it,,unknown,Tigotà
-Legnaro,tigota_it,,unknown,Tigotà
-Lendinara,tigota_it,,unknown,Tigotà
-Legnago,tigota_it,,unknown,Tigotà
-Enna,tigota_it,,unknown,Tigotà
-Calenzano,tigota_it,,unknown,Tigotà
-Bibbiena,tigota_it,,unknown,Tigotà
-Santena,tigota_it,,unknown,Tigotà
-Legnano,tigota_it,,unknown,Tigotà
-Raffa,tigota_it,,unknown,Tigotà
-Nonantola,tigota_it,,unknown,Tigotà
-San Lazzaro di Savena,tigota_it,,unknown,Tigotà
-Agira,vans,,unknown,VANS Outlet Agira
-BARRAFRANCA,visa,,unknown,unknown
-ENNA,visa,,unknown,unknown
-VALGUARNERA,visa,,unknown,unknown
-LEONFORTE,visa,,unknown,unknown
-AIDONE,visa,,unknown,unknown
-PIETRAPERZIA,visa,,unknown,unknown
-PIAZZA ARMERINA,visa,,unknown,unknown
-CALASCIBETTA,visa,,unknown,unknown
-PERGUSA,visa,,unknown,unknown
-VALGUARNERA CAROPEPE,visa,,unknown,unknown
-VILLAROSA,visa,,unknown,unknown
-ASSORO,visa,,unknown,unknown
-VILLADORO,visa,,unknown,unknown
-CATENANUOVA,visa,,unknown,unknown
-NISSORIA,visa,,unknown,unknown
-AGIRA,visa,,unknown,unknown
-REGALBUTO,visa,,unknown,unknown
-CENTURIPE,visa,,unknown,unknown
-NICOSIA,visa,,unknown,unknown
-CERAMI,visa,,unknown,unknown
-TROINA,visa,,unknown,unknown
-ANAGNI,visa,,unknown,unknown
-Piazza Armerina,western_union,,unknown,LO MONACO FRANCESCO
-Valguarnera Caropepe,western_union,,unknown,AGENZIA VIAGGI BENTIVEGNA DI LA VACCARA
-Barrafranca,western_union,,unknown,MESSINA ROBERTO FILIPPO
-Agira,western_union,,unknown,CORRENTE IRENE
-Leonforte,western_union,,unknown,TABACCHI E CAFFETTERIA CAMMARATA
-Enna,western_union,,unknown,GRINDERHOUSE DI LO VERDE FILIPPO
-Regalbuto,western_union,,unknown,BIVONA ANDREA
-Catenanuova,western_union,,unknown,INTERNET POINT DI GRAZIANO FRANCO
-Aidone,western_union,,unknown,SCALMATO GIOVANNI
+Malpensa,avis,"=""21010""",Avis Italy Malpensa Airport
+Cavalese,avis,"=""38033""",Avis Italy Cavalese
+Rizziconi,avis,"=""89016""",Avis Italy Rizziconi
+Isola Di Capo Rizz,avis,"=""88841""",Avis Italy Isola Di Capo Rizz Airport
+unknown,conad_it,"=""94016""",Conad
+unknown,conad_it,"=""94100""",unknown
+unknown,conad_it,"=""94013""",Conad
+unknown,conad_it,"=""94010""",unknown
+unknown,conad_it,"=""94014""",Conad Superstore
+Agira,crocs_eu,"=""94011""",Crocs Sicilia Outlet Village
+Agira,hugo_boss,"=""94011""","HUGO Outlet, Sicilia Outlet Village"
+PIAZZA ARMERINA,moneygram,"=""94015""",LA NUOVA POSTA PIAZZA ARMERINA
+ENNA,moneygram,"=""94100""",RIPARO EXPERT - ENNA
+CENTURIPE,moneygram,"=""94010""",AUTOSCUOLA VIRZI
+NISSORIA,q8_italia,"=""94010""",Q8
+NICOSIA,q8_italia,"=""94014""",Q8
+ENNA,q8_italia,"=""94100""",Q8 Easy
+CALASCIBETTA,q8_italia,"=""94010""",Q8
+PIAZZA ARMERINA,q8_italia,"=""94015""",Q8 Easy
+Piazzola sul Brenta,tigota_it,"=""35016""",Tigotà
+Limena,tigota_it,"=""35010""",Tigotà
+Legnaro,tigota_it,"=""35020""",Tigotà
+Lendinara,tigota_it,"=""45027""",Tigotà
+Legnago,tigota_it,"=""37045""",Tigotà
+Enna,tigota_it,"=""94100""",Tigotà
+Calenzano,tigota_it,"=""50041""",Tigotà
+Bibbiena,tigota_it,"=""52011""",Tigotà
+Santena,tigota_it,"=""10026""",Tigotà
+Legnano,tigota_it,"=""20025""",Tigotà
+Raffa,tigota_it,"=""25080""",Tigotà
+Nonantola,tigota_it,"=""41015""",Tigotà
+San Lazzaro di Savena,tigota_it,"=""40068""",Tigotà
+Agira,vans,"=""94011""",VANS Outlet Agira
+BARRAFRANCA,visa,"=""94012""",unknown
+ENNA,visa,"=""94100""",unknown
+VALGUARNERA,visa,"=""94019""",unknown
+LEONFORTE,visa,"=""94013""",unknown
+AIDONE,visa,"=""94010""",unknown
+PIETRAPERZIA,visa,"=""94016""",unknown
+PIAZZA ARMERINA,visa,"=""94015""",unknown
+CALASCIBETTA,visa,"=""94010""",unknown
+PERGUSA,visa,"=""94100""",unknown
+VALGUARNERA CAROPEPE,visa,"=""94019""",unknown
+VILLAROSA,visa,"=""94010""",unknown
+ASSORO,visa,"=""94010""",unknown
+VILLADORO,visa,"=""94014""",unknown
+CATENANUOVA,visa,"=""94010""",unknown
+NISSORIA,visa,"=""94010""",unknown
+AGIRA,visa,"=""94011""",unknown
+REGALBUTO,visa,"=""94017""",unknown
+CENTURIPE,visa,"=""94010""",unknown
+NICOSIA,visa,"=""94014""",unknown
+CERAMI,visa,"=""94010""",unknown
+TROINA,visa,"=""94018""",unknown
+ANAGNI,visa,"=""3012""",unknown
+Piazza Armerina,western_union,"=""94015""",LO MONACO FRANCESCO
+Valguarnera Caropepe,western_union,"=""94019""",AGENZIA VIAGGI BENTIVEGNA DI LA VACCARA
+Barrafranca,western_union,"=""94012""",MESSINA ROBERTO FILIPPO
+Agira,western_union,"=""94011""",CORRENTE IRENE
+Leonforte,western_union,"=""94013""",TABACCHI E CAFFETTERIA CAMMARATA
+Enna,western_union,"=""94100""",GRINDERHOUSE DI LO VERDE FILIPPO
+Regalbuto,western_union,"=""94017""",BIVONA ANDREA
+Catenanuova,western_union,"=""94010""",INTERNET POINT DI GRAZIANO FRANCO
+Aidone,western_union,"=""94010""",SCALMATO GIOVANNI

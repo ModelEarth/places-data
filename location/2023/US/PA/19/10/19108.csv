@@ -1,6 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-,visa,,,PHILADELPHIA,PA,,US,,,,,
-,visa,,,PHILADELPHIA,PA,,US,,,,,
-,visa,,,PHILA,PA,,US,,,,,
-,visa,,,UPPER DARBY,PA,,US,,,,,
-,visa,,,CLIFTON HEIGHTS,PA,,US,,,,,
+,visa,,,PHILADELPHIA,PA,19108,US,,,,,
+,visa,,,PHILADELPHIA,PA,19108,US,,,,,
+,visa,,,PHILADELPHIA,PA,19108,US,,,,,
+,visa,,,PHILA,PA,19108,US,,,,,
+,visa,,,UPPER DARBY,PA,19108,US,,,,,
+,visa,,,CLIFTON HEIGHTS,PA,19108,US,,,,,

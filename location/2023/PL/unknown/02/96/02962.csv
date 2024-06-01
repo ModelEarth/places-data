@@ -1,10 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-2778,biedronka_pl,Biedronka,,Warszawa,,,PL,,"https://www.biedronka.pl/pl/shop,id,2778",Mo-Sa 05:00-23:30,Biedronka,Q857182
-1017000070,bp,WILANOW,,WARSZAWA,,,PL,+48 22 544 04 01,,24/7,BP,Q152057
-R285,hebe_pl,Drogeria Hebe nr 285,,Warszawa,,,PL,,https://www.hebe.pl/sklep?StoreID=R285,,Hebe,Q113093841
-MBPL002R,millennium_bank_pl,MBPL002R,,Warszawa,,,PL,,,,Bank Millennium,Q4855947
-228651,orlen_paczka_pl,,,Warszawa,,,PL,,,,Orlen Paczka,Q110457879
-BP_EXT_22627,totalenergies,WILANÓW,,Warszawa,,,PL,,https://store.totalenergies.fr/en_EN/BP_EXT_22627,,BP,Q152057
-,visa,,,WARSZAWA,,,PL,,,,,
-,visa,,,WARSZAWA,,,PL,,,,,
-,visa,,,WARSZAWA,,,PL,,,,,
+2778,biedronka_pl,Biedronka,,Warszawa,,02962,PL,,"https://www.biedronka.pl/pl/shop,id,2778",Mo-Sa 05:00-23:30,Biedronka,Q857182
+1017000070,bp,WILANOW,,WARSZAWA,,02962,PL,+48 22 544 04 01,,24/7,BP,Q152057
+R285,hebe_pl,Drogeria Hebe nr 285,,Warszawa,,02962,PL,,https://www.hebe.pl/sklep?StoreID=R285,,Hebe,Q113093841
+MBPL002R,millennium_bank_pl,MBPL002R,,Warszawa,,02962,PL,,,,Bank Millennium,Q4855947
+228651,orlen_paczka_pl,,,Warszawa,,02962,PL,,,,Orlen Paczka,Q110457879
+BP_EXT_22627,totalenergies,WILANÓW,,Warszawa,,02962,PL,,https://store.totalenergies.fr/en_EN/BP_EXT_22627,,BP,Q152057
+,visa,,,WARSZAWA,,02962,PL,,,,,
+,visa,,,WARSZAWA,,02962,PL,,,,,
+,visa,,,WARSZAWA,,02962,PL,,,,,

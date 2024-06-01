@@ -1,21 +1,21 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://negozi.arcaplanet.it/emilia-romagna/ra/ravenna-via-travaglini-snc,arcaplanet_it,Arcaplanet,,Ravenna,RA,,IT,+39 0544 180 0712,https://negozi.arcaplanet.it/emilia-romagna/ra/ravenna-via-travaglini-snc,,Arcaplanet,Q105530937
-4901,carrefour_it,Carrefour Express via Giovanni Santucci 48 - RAVENNA (RA),,RAVENNA,RA,,IT,,https://www.carrefour.it/punti-vendita/carrefour-express-ravenna-via-giovanni-santucci-48-4901.html,"Mo-Sa 07:30-13:00,15:30-19:30",Carrefour Express,Q2940190
-70375,giunti_al_punto_it,Libreria Giunti al Punto Ravenna,"Via Camillo Benso Cavour 13, 48121 Ravenna RA",Ravenna,RA,,IT,+39 0544 213562,,"Mo-Sa 09:00-19:30; Su 10:00-13:00,15:30-19:30",Giunti al Punto,Q76505309
-74966316,moneygram,AMPARO,,RAVENNA,RA,,IT,+39 345 241 8102,,Mo-Su 07:00-23:00,MoneyGram,Q1944412
-https://stores.petit-bateau.com/#1025838379,petit_bateau,SOGNO DEL BAMBINO,,RAVENNA,RA,,IT,+39 335 838 1211,https://stores.petit-bateau.com/italy/ravenna/via-faentina-119,,Petit Bateau,Q3377090
-https://stores.petit-bateau.com/#1025843059,petit_bateau,COLLETTI BIANCHI,,RAVENNA,RA,,IT,+39 0544 63159,https://stores.petit-bateau.com/italy/ravenna/via--m.gordini-8,,Petit Bateau,Q3377090
-63998d4ff62e9b76112ded7f,remax_it,RE/MAX New Age 2,"Viale Vincenzo Randi, 102, 48121, Ravenna, RA, Italia",,RA,,IT,-,,,RE/MAX,Q965845
-https://negozi.tigota.it/5755-ravenna,tigota_it,Tigotà,,Ravenna,Ravenna,,IT,+39 0544 32113,https://negozi.tigota.it/5755-ravenna,Mo-Sa 08:30-19:30,Tigotà,Q107464330
-https://negozi.tigota.it/5689-ravenna,tigota_it,Tigotà,,Ravenna,Ravenna,,IT,+39 0544 218953,https://negozi.tigota.it/5689-ravenna,Mo-Sa 08:30-19:30,Tigotà,Q107464330
-,visa,,,RAVENNA,RA,,IT,,,,,
-,visa,,,PORTO FUORI,RA,,IT,,,,,
-,visa,,,RAVENNA,RA,,IT,,,,,
-,visa,,,RAVENNA,RA,,IT,,,,,
-,visa,,,RAVENNA,RA,,IT,,,,,
-0e3e7025baa1da2bfba242893efa4864,western_union,RUFFILLI MICHELE,,Ravenna,RAVENNA,,IT,+39 0544 432553,https://location.westernunion.com/it/ravenna/ravenna/0e3e7025baa1da2bfba242893efa4864,Mo-Sa 06:30-19:30,Western Union,Q861042
-3c191a64285e680916592581763c4c9b,western_union,SBARAGLI FABIO,,Ravenna,RAVENNA,,IT,+39 0544 212325,https://location.westernunion.com/it/ravenna/ravenna/3c191a64285e680916592581763c4c9b,Mo-Sa 07:00-20:00; Su 09:00-13:00,Western Union,Q861042
-1591b95de9ca654add54dac8d1c7edae,western_union,DORIGO YUKIKO,,Ravenna,RAVENNA,,IT,+39 0544 34761,https://location.westernunion.com/it/ravenna/ravenna/1591b95de9ca654add54dac8d1c7edae,Mo-Fr 09:30-20:00; Sa 10:00-15:30,Western Union,Q861042
-09fdbd246bd2af5d085008b6550169aa,western_union,AMPARO SRL,,Ravenna,RAVENNA,,IT,+39 0544 269358,https://location.westernunion.com/it/ravenna/ravenna/09fdbd246bd2af5d085008b6550169aa,Mo-Sa 09:00-20:00; Su 10:00-18:00,Western Union,Q861042
-ddd5410cf69b11bc285a27672d41f18d,western_union,RS SERVIZI DI JALAL SABA,,Ravenna,RAVENNA,,IT,+39 0544 37565,https://location.westernunion.com/it/ravenna/ravenna/ddd5410cf69b11bc285a27672d41f18d,Mo-Su 08:00-21:00,Western Union,Q861042
-79,yves_rocher_it,Yves Rocher Italia,,Ravenna,RA,,IT,+39 0544 193 5600,,"Mo-Sa 09:30-13:30,15:30-19:30",Yves Rocher,Q1477321
+https://negozi.arcaplanet.it/emilia-romagna/ra/ravenna-via-travaglini-snc,arcaplanet_it,Arcaplanet,,Ravenna,RA,48121,IT,+39 0544 180 0712,https://negozi.arcaplanet.it/emilia-romagna/ra/ravenna-via-travaglini-snc,,Arcaplanet,Q105530937
+4901,carrefour_it,Carrefour Express via Giovanni Santucci 48 - RAVENNA (RA),,RAVENNA,RA,48121,IT,,https://www.carrefour.it/punti-vendita/carrefour-express-ravenna-via-giovanni-santucci-48-4901.html,"Mo-Sa 07:30-13:00,15:30-19:30",Carrefour Express,Q2940190
+70375,giunti_al_punto_it,Libreria Giunti al Punto Ravenna,"Via Camillo Benso Cavour 13, 48121 Ravenna RA",Ravenna,RA,48121,IT,+39 0544 213562,,"Mo-Sa 09:00-19:30; Su 10:00-13:00,15:30-19:30",Giunti al Punto,Q76505309
+74966316,moneygram,AMPARO,,RAVENNA,RA,48121,IT,+39 345 241 8102,,Mo-Su 07:00-23:00,MoneyGram,Q1944412
+https://stores.petit-bateau.com/#1025838379,petit_bateau,SOGNO DEL BAMBINO,,RAVENNA,RA,48121,IT,+39 335 838 1211,https://stores.petit-bateau.com/italy/ravenna/via-faentina-119,,Petit Bateau,Q3377090
+https://stores.petit-bateau.com/#1025843059,petit_bateau,COLLETTI BIANCHI,,RAVENNA,RA,48121,IT,+39 0544 63159,https://stores.petit-bateau.com/italy/ravenna/via--m.gordini-8,,Petit Bateau,Q3377090
+63998d4ff62e9b76112ded7f,remax_it,RE/MAX New Age 2,"Viale Vincenzo Randi, 102, 48121, Ravenna, RA, Italia",,RA,48121,IT,-,,,RE/MAX,Q965845
+https://negozi.tigota.it/5755-ravenna,tigota_it,Tigotà,,Ravenna,Ravenna,48121,IT,+39 0544 32113,https://negozi.tigota.it/5755-ravenna,Mo-Sa 08:30-19:30,Tigotà,Q107464330
+https://negozi.tigota.it/5689-ravenna,tigota_it,Tigotà,,Ravenna,Ravenna,48121,IT,+39 0544 218953,https://negozi.tigota.it/5689-ravenna,Mo-Sa 08:30-19:30,Tigotà,Q107464330
+,visa,,,RAVENNA,RA,48121,IT,,,,,
+,visa,,,PORTO FUORI,RA,48121,IT,,,,,
+,visa,,,RAVENNA,RA,48121,IT,,,,,
+,visa,,,RAVENNA,RA,48121,IT,,,,,
+,visa,,,RAVENNA,RA,48121,IT,,,,,
+0e3e7025baa1da2bfba242893efa4864,western_union,RUFFILLI MICHELE,,Ravenna,RAVENNA,48121,IT,+39 0544 432553,https://location.westernunion.com/it/ravenna/ravenna/0e3e7025baa1da2bfba242893efa4864,Mo-Sa 06:30-19:30,Western Union,Q861042
+3c191a64285e680916592581763c4c9b,western_union,SBARAGLI FABIO,,Ravenna,RAVENNA,48121,IT,+39 0544 212325,https://location.westernunion.com/it/ravenna/ravenna/3c191a64285e680916592581763c4c9b,Mo-Sa 07:00-20:00; Su 09:00-13:00,Western Union,Q861042
+1591b95de9ca654add54dac8d1c7edae,western_union,DORIGO YUKIKO,,Ravenna,RAVENNA,48121,IT,+39 0544 34761,https://location.westernunion.com/it/ravenna/ravenna/1591b95de9ca654add54dac8d1c7edae,Mo-Fr 09:30-20:00; Sa 10:00-15:30,Western Union,Q861042
+09fdbd246bd2af5d085008b6550169aa,western_union,AMPARO SRL,,Ravenna,RAVENNA,48121,IT,+39 0544 269358,https://location.westernunion.com/it/ravenna/ravenna/09fdbd246bd2af5d085008b6550169aa,Mo-Sa 09:00-20:00; Su 10:00-18:00,Western Union,Q861042
+ddd5410cf69b11bc285a27672d41f18d,western_union,RS SERVIZI DI JALAL SABA,,Ravenna,RAVENNA,48121,IT,+39 0544 37565,https://location.westernunion.com/it/ravenna/ravenna/ddd5410cf69b11bc285a27672d41f18d,Mo-Su 08:00-21:00,Western Union,Q861042
+79,yves_rocher_it,Yves Rocher Italia,,Ravenna,RA,48121,IT,+39 0544 193 5600,,"Mo-Sa 09:30-13:30,15:30-19:30",Yves Rocher,Q1477321

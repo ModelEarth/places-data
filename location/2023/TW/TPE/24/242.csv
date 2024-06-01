@@ -1,3 +1,3 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-TWNA12043,audi,Audi Xinzhuang,"Zhongzheng Rd., 54, 242 New Taipei CIty",New Taipei CIty,Taipei,,TW,+886 2 2998 8866,,,Audi,Q23317
-9928439,hugo_boss,BOSS Store,,Taipei City (Taiwan Region / 台灣地區),TPE,,TW,+886 2 8521 2468,https://www.hugoboss.com/us/storedetail?storeid=9928439,Mo-Th 11:00-21:30; Fr-Sa 11:00-22:00; Su 11:00-21:30,Hugo Boss,Q491627
+TWNA12043,audi,Audi Xinzhuang,"Zhongzheng Rd., 54, 242 New Taipei CIty",New Taipei CIty,Taipei,242,TW,+886 2 2998 8866,,,Audi,Q23317
+9928439,hugo_boss,BOSS Store,,Taipei City (Taiwan Region / 台灣地區),TPE,242,TW,+886 2 8521 2468,https://www.hugoboss.com/us/storedetail?storeid=9928439,Mo-Th 11:00-21:30; Fr-Sa 11:00-22:00; Su 11:00-21:30,Hugo Boss,Q491627

@@ -1,27 +1,27 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00798,audi,Audi Center AMAG Zürich (AMAG Autowelt),"Giessenstrasse 4, 8600 Dübendorf",Dübendorf,Zurich,,CH,+41 44 325 45 45,,,Audi,Q23317
-10023386,shell,SHELL IM GIESSEN,,DÜBENDORF,Zürich,,CH,+41 44 821 34 72,https://find.shell.com/ch/fuel/10023386-shell-im-giessen,24/7,Shell,Q110716465
-10023358,shell,SHELL SONNENTAL.,,DUEBENDORF,Zürich,,CH,+41 44 820 31 20,https://find.shell.com/ch/fuel/10023358-shell-sonnental,24/7,Shell,Q110716465
-223-00698,skoda,AMAG Automobil und Motoren AG AMAG Autowelt Zürich,,,ZH,,CH,,,,Skoda,Q29637
-,visa,,,DUEBENDORF STETTBACH,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-,visa,,,DUE¨BENDORF,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-,visa,,,DUBENDORF,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-,visa,,,DUBENDORF,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-,visa,,,DUEBENDORF,ZH,,CH,,,,,
-976be11320c375cacb1a21b9c5237d2f,western_union,SBB CFF FFS,,Dubendorf,ZH,,CH,+41 800 007 107,https://location.westernunion.com/ch/zh/dubendorf/976be11320c375cacb1a21b9c5237d2f,Mo-Fr 08:30-17:30,Western Union,Q861042
+CHEA00798,audi,Audi Center AMAG Zürich (AMAG Autowelt),"Giessenstrasse 4, 8600 Dübendorf",Dübendorf,Zurich,8600,CH,+41 44 325 45 45,,,Audi,Q23317
+10023386,shell,SHELL IM GIESSEN,,DÜBENDORF,Zürich,8600,CH,+41 44 821 34 72,https://find.shell.com/ch/fuel/10023386-shell-im-giessen,24/7,Shell,Q110716465
+10023358,shell,SHELL SONNENTAL.,,DUEBENDORF,Zürich,8600,CH,+41 44 820 31 20,https://find.shell.com/ch/fuel/10023358-shell-sonnental,24/7,Shell,Q110716465
+223-00698,skoda,AMAG Automobil und Motoren AG AMAG Autowelt Zürich,,,ZH,8600,CH,,,,Skoda,Q29637
+,visa,,,DUEBENDORF STETTBACH,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUE¨BENDORF,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+,visa,,,DUEBENDORF,ZH,8600,CH,,,,,
+976be11320c375cacb1a21b9c5237d2f,western_union,SBB CFF FFS,,Dubendorf,ZH,8600,CH,+41 800 007 107,https://location.westernunion.com/ch/zh/dubendorf/976be11320c375cacb1a21b9c5237d2f,Mo-Fr 08:30-17:30,Western Union,Q861042

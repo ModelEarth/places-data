@@ -1,38 +1,35 @@
 City,Place Name,Zipcode,Name
-OSLO,apotek_1_no,,unknown,Apotek 1 Stovner
-Oslo,apotek_1_no,,unknown,Apotek 1 Tonsenhagen
-Oslo,audi,Grenseveien 65 0663 Oslo,unknown,Møller Bil Ensjø
-Oslo,audi,Nils Hansens vei 1 0667 Oslo,unknown,Erik Arnesen Bryn AS
-Hamar,aveda,,unknown,Podium
-Moss,avis,,unknown,Avis Norway Moss
-Oslo,avis,,unknown,Avis Norway Oslo
-Gardermoen,avis,,unknown,Avis Norway Gardermoen Airport
-Hoenefoss,avis,,unknown,Avis Norway Hoenefoss
-Voss,avis,,unknown,Avis Norway Voss
-Mosjoen,avis,,unknown,Avis Norway Mosjoen
-Floroe,avis,,unknown,Avis Norway Floroe Airport
-Leikanger,avis,,unknown,Avis Norway Leikanger
-Bardufoss,avis,,unknown,Avis Norway Bardufoss
-Oslo,botteg_aveneta,,unknown,Oslo
-Oslo,brewdog,Markveien 57 0550 Oslo Norway,unknown,Grünerløkka
-Oslo,google_offices,"Aker Brygge
-Bryggegata 6
-0250 Oslo
-Norway",unknown,Oslo
-Vestby,hugo_boss,,unknown,BOSS Outlet
-Oslo,hugo_boss,,unknown,BOSS Store
-Oslo,ionity,,unknown,Oslo Vest
-Oslo,mercedes_benz,,unknown,Bertel O. Steen Brobekk AS
-Oslo,meta,,unknown,Meta
-Innspurten 13,ricoh_europe,,unknown,Ricoh Norge AS 
-Oslo,smart,,unknown,Bertel O. Steen Ullevål AS
-Oslo,starbucks_eu,Karenlyst Alle 11 278 Oslo,unknown,Skoyen
-Oslo,starbucks_eu,Stranden 7 250 Oslo,unknown,Aker Brygge
-Oslo,starbucks_eu,Bogstadveien 60 366 Oslo,unknown,Bogstadveien 60
-Oslo,starbucks_eu,Thereses gate 52 0354 Oslo 0354 Oslo,unknown,Oslo Bislett
-Oslo,starbucks_eu,Jernbanetorget 1 0154 Oslo,unknown,Oslo S
-Oslo,starbucks_eu,Stenersgata 1 0550 Oslo,unknown,Oslo City
-Oslo,starbucks_eu,Torggata 17B 183 Oslo,unknown,Torggata
-Oslo,starbucks_eu,Gronlandsleiret 1 190 Oslo,unknown,Gronlandsleiret
-OSLO,visa,,unknown,unknown
-Oslo,western_union,,unknown,FOREX
+OSLO,apotek_1_no,"=""0985""",Apotek 1 Stovner
+Oslo,apotek_1_no,"=""0591""",Apotek 1 Tonsenhagen
+Oslo,audi,"=""0663""",Møller Bil Ensjø
+Oslo,audi,"=""0667""",Erik Arnesen Bryn AS
+Hamar,aveda,"=""2317""",Podium
+Moss,avis,"=""1528""",Avis Norway Moss
+Oslo,avis,"=""0250""",Avis Norway Oslo
+Gardermoen,avis,"=""2061""",Avis Norway Gardermoen Airport
+Hoenefoss,avis,"=""3510""",Avis Norway Hoenefoss
+Voss,avis,"=""5709""",Avis Norway Voss
+Mosjoen,avis,"=""8657""",Avis Norway Mosjoen
+Floroe,avis,"=""6906""",Avis Norway Floroe Airport
+Leikanger,avis,"=""6863""",Avis Norway Leikanger
+Bardufoss,avis,"=""9201""",Avis Norway Bardufoss
+Oslo,botteg_aveneta,unknown,Oslo
+Oslo,brewdog,unknown,Grünerløkka
+Oslo,google_offices,unknown,Oslo
+Vestby,hugo_boss,"=""1540""",BOSS Outlet
+Oslo,hugo_boss,"=""0159""",BOSS Store
+Oslo,ionity,unknown,Oslo Vest
+Oslo,mercedes_benz,"=""0581""",Bertel O. Steen Brobekk AS
+Oslo,meta,unknown,Meta
+Innspurten 13,ricoh_europe,"=""0663""",Ricoh Norge AS 
+Oslo,smart,"=""0372""",Bertel O. Steen Ullevål AS
+Oslo,starbucks_eu,"=""278""",Skoyen
+Oslo,starbucks_eu,"=""250""",Aker Brygge
+Oslo,starbucks_eu,"=""366""",Bogstadveien 60
+Oslo,starbucks_eu,"=""0354""",Oslo Bislett
+Oslo,starbucks_eu,"=""0154""",Oslo S
+Oslo,starbucks_eu,"=""0550""",Oslo City
+Oslo,starbucks_eu,"=""183""",Torggata
+Oslo,starbucks_eu,"=""190""",Gronlandsleiret
+OSLO,visa,"=""1051""",unknown
+Oslo,western_union,"=""0188""",FOREX

@@ -1,7 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1369896,usps,LARUE,,LARUE,TX,,US,+1 903-675-1460,,"Mo-Fr 07:00-11:00,11:30-13:30",United States Postal Service,Q668687
-7577000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,11085 LOOP 60,LARUE,TX,,US,,,,United States Postal Service,Q668687
-7577000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,11085 LOOP 60,LARUE,TX,,US,,,,United States Postal Service,Q668687
-7577000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,11085 LOOP 60,LARUE,TX,,US,,,,United States Postal Service,Q668687
-,visa,,,NEW BOSTON,TX,,US,,,,,
-,visa,,,LAURE,TX,,US,,,,,
+1369896,usps,LARUE,,LARUE,TX,75770,US,+1 903-675-1460,,"Mo-Fr 07:00-11:00,11:30-13:30",United States Postal Service,Q668687
+7577000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,11085 LOOP 60,LARUE,TX,75770,US,,,,United States Postal Service,Q668687
+7577000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,11085 LOOP 60,LARUE,TX,75770,US,,,,United States Postal Service,Q668687
+7577000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,11085 LOOP 60,LARUE,TX,75770,US,,,,United States Postal Service,Q668687
+0000027655,valero,TriStar La Rue,,LARUE,TX,75770,US,+1 903-675-3120,https://locations.valero.com/en-us/LocationDetails/Index/10809-US-HIGHWAY-175-E/0000027655,,Valero,Q1283291
+,visa,,,NEW BOSTON,TX,75770,US,,,,,
+,visa,,,LAURE,TX,75770,US,,,,,

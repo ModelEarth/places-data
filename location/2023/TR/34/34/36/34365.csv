@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-9034774,aveda,KAİZEN NİŞANTAŞI,,ISTANBUL,34,,TR,+90 532 440 25 88,,,Aveda,Q4827965
-10049370,shell,IHLAMUR.,,ŞİŞLİ İSTANBUL,Istanbul,,TR,+90 212 296 81 81,https://find.shell.com/tr/fuel/10049370-ihlamur,,Shell,Q110716465
-1017944,starbucks_eu,Akkavak Sokak,"Akkavak Sokak Tesvikiye Sisli, 34365 Istanbul",Istanbul,Istanbul,,TR,,,,Starbucks,Q37158
+9034774,aveda,KAİZEN NİŞANTAŞI,,ISTANBUL,34,34365,TR,+90 532 440 25 88,,,Aveda,Q4827965
+10049370,shell,IHLAMUR.,,ŞİŞLİ İSTANBUL,Istanbul,34365,TR,+90 212 296 81 81,https://find.shell.com/tr/fuel/10049370-ihlamur,,Shell,Q110716465
+5972,starbucks_eu,Citys Avm,"Tesvikiye Mah. Tesvikiye Cad. No:162 K:1 D:108 Nisantasi Istanbul, 34365 Istanbul - Avrupa",Avrupa,Istanbul,34365,TR,+90 212 373 19 41,,,Starbucks,Q37158
+1017944,starbucks_eu,Akkavak Sokak,"Akkavak Sokak Tesvikiye Sisli, 34365 Istanbul",Istanbul,Istanbul,34365,TR,,,,Starbucks,Q37158

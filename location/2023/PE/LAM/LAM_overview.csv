@@ -1,28 +1,28 @@
 City,Place Name,Zipcode,Name
-Chiclayo,adidas,,unknown,adidas Originals Store Chiclayo
-Lambayeque,mercedes_benz,,unknown,DIVEIMPORT S.A.
-Chiclayo,nissan_europe,,unknown,SAN ANTONIO CHICLAYO
-CHANCHAMAYO,visa,,unknown,unknown
-LAMAS,visa,,unknown,unknown
-BARRANCA,visa,,unknown,unknown
-OYOTÚN,visa,,unknown,unknown
-MOTUPE,visa,,unknown,unknown
-LAMBAYEQUE,visa,,unknown,unknown
-OLMOS,visa,,unknown,unknown
-JAYANCA,visa,,unknown,unknown
-FERREÑAFE,visa,,unknown,unknown
-FERRENAFE,visa,,unknown,unknown
-CHICLAYO,visa,,unknown,unknown
-LA VICTORIA,visa,,unknown,unknown
-JOSÉ LEONARDO ORTIZ,visa,,unknown,unknown
-Chiclayo,western_union,,unknown,CAJA SULLANA  AG CHICLAYO
-Oyotun,western_union,,unknown,EMPRESA DE CREDITO ALTERNATIVA OYOTUN
-Lambayeque,western_union,,unknown,GW CMAC HUANCAYO AG  OLMOS
-Jose Leonardo Ortiz,western_union,,unknown,EMPRESA DE CREDITO ALTERNATIVA MOSHOQUEQ
-Patapo,western_union,,unknown,EMPRESA DE CREDITO ALTERNATIVA PATAPO
-La Victoria,western_union,,unknown,PREPAGO   SALUD FARMA
-Ferrenafe,western_union,,unknown,EMPRESA DE CREDITO ALTERNATIVA FERRE�AFE
-Cayalti,western_union,,unknown,EMPRESA DE CREDITO ALTERNATIVA CAYALTI
-Jayanca,western_union,,unknown,EMPRESA DE CREDITO ALTERNATIVA JAYANCA
-Olmos,western_union,,unknown,EMPRESA DE CREDITO ALTERNATIVA OLMOS
-Motupe,western_union,,unknown,EMPRESA DE CREDITO ALTERNATIVA MOTUPE
+Chiclayo,adidas,"=""00002""",adidas Originals Store Chiclayo
+Lambayeque,mercedes_benz,"=""-""",DIVEIMPORT S.A.
+Chiclayo,nissan_europe,"=""51""",SAN ANTONIO CHICLAYO
+CHANCHAMAYO,visa,"=""120301""",unknown
+LAMAS,visa,"=""220501""",unknown
+BARRANCA,visa,"=""150204""",unknown
+OYOTÚN,visa,unknown,unknown
+MOTUPE,visa,unknown,unknown
+LAMBAYEQUE,visa,"=""140301""",unknown
+OLMOS,visa,unknown,unknown
+JAYANCA,visa,unknown,unknown
+FERREÑAFE,visa,unknown,unknown
+FERRENAFE,visa,"=""P74""",unknown
+CHICLAYO,visa,unknown,unknown
+LA VICTORIA,visa,unknown,unknown
+JOSÉ LEONARDO ORTIZ,visa,unknown,unknown
+Chiclayo,western_union,"=""14001""",CAJA SULLANA  AG CHICLAYO
+Oyotun,western_union,"=""14740""",EMPRESA DE CREDITO ALTERNATIVA OYOTUN
+Lambayeque,western_union,"=""14160""",GW CMAC HUANCAYO AG  OLMOS
+Jose Leonardo Ortiz,western_union,"=""14003""",EMPRESA DE CREDITO ALTERNATIVA MOSHOQUEQ
+Patapo,western_union,"=""14610""",EMPRESA DE CREDITO ALTERNATIVA PATAPO
+La Victoria,western_union,"=""14007""",PREPAGO   SALUD FARMA
+Ferrenafe,western_union,unknown,EMPRESA DE CREDITO ALTERNATIVA FERRE�AFE
+Cayalti,western_union,"=""14720""",EMPRESA DE CREDITO ALTERNATIVA CAYALTI
+Jayanca,western_union,"=""14150""",EMPRESA DE CREDITO ALTERNATIVA JAYANCA
+Olmos,western_union,"=""14210""",EMPRESA DE CREDITO ALTERNATIVA OLMOS
+Motupe,western_union,"=""14200""",EMPRESA DE CREDITO ALTERNATIVA MOTUPE

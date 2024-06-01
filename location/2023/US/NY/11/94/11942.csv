@@ -1,18 +1,20 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-29805,citi,ATM 7ELEVEN-FCTI,,East Quogue,NY,,US,,,,Citibank,Q857063
-4556,gulf_pr_us,EAST QUOGUE GULF,,East Quogue,NY,,US,+1 631-830-5063,https://www.gulfoil.com/east-quogue-gulf,,Gulf Oil,Q5617505
-1361825,usps,EAST QUOGUE,,EAST QUOGUE,NY,,US,+1 631-653-5247,,Mo-Fr 08:00-17:00; Sa 08:00-13:00,United States Postal Service,Q668687
-1194200006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6 BAY AVE,EAST QUOGUE,NY,,US,,,,United States Postal Service,Q668687
-1194200008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6 BAY AVE,EAST QUOGUE,NY,,US,,,,United States Postal Service,Q668687
-1194200002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6 BAY AVE,EAST QUOGUE,NY,,US,,,,United States Postal Service,Q668687
-,visa,,,EAST QUOGUE,NY,,US,,,,,
-,visa,,,EAST QUOGUE,NY,,US,,,,,
-,visa,,,EAST QUOGUE,NY,,US,,,,,
-,visa,,,EAST QUOGUE,NY,,US,,,,,
-,visa,,,EAST QUOGUE,NY,,US,,,,,
-,visa,,,EAST QUOGUE,NY,,US,,,,,
-,visa,,,E. QUOGUE,NY,,US,,,,,
-,visa,,,EAST QUOGUE,NY,,US,,,,,
-,visa,,,EAST QUOGUE,NY,,US,,,,,
-,visa,,,EAST QUOGUE,NY,,US,,,,,
-,visa,,,EAST QUOGUE,NY,,US,,,,,
+29805,citi,ATM 7ELEVEN-FCTI,,East Quogue,NY,11942,US,,,,Citibank,Q857063
+4556,gulf_pr_us,EAST QUOGUE GULF,,East Quogue,NY,11942,US,+1 631-830-5063,https://www.gulfoil.com/east-quogue-gulf,,Gulf Oil,Q5617505
+15837,seven_eleven_ca_us,7-Eleven Store,,East Quogue,NY,11942,US,+1 631-653-9889,https://www.7-eleven.com/locations/ny/east-quogue/397-montauk-hwy-15837,,7-Eleven,Q259340
+1361825,usps,EAST QUOGUE,,EAST QUOGUE,NY,11942,US,+1 631-653-5247,,Mo-Fr 08:00-17:00; Sa 08:00-13:00,United States Postal Service,Q668687
+1194200006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6 BAY AVE,EAST QUOGUE,NY,11942,US,,,,United States Postal Service,Q668687
+1194200008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6 BAY AVE,EAST QUOGUE,NY,11942,US,,,,United States Postal Service,Q668687
+1194200002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6 BAY AVE,EAST QUOGUE,NY,11942,US,,,,United States Postal Service,Q668687
+,visa,,,EAST QUOGUE,NY,11942,US,,,,,
+,visa,,,EAST QUOGUE,NY,11942,US,,,,,
+,visa,,,EAST QUOGUE,NY,11942,US,,,,,
+,visa,,,EAST QUOGUE,NY,11942,US,,,,,
+,visa,,,EAST QUOGUE,NY,11942,US,,,,,
+,visa,,,EAST QUOGUE,NY,11942,US,,,,,
+,visa,,,E. QUOGUE,NY,11942,US,,,,,
+,visa,,,EAST QUOGUE,NY,11942,US,,,,,
+,visa,,,EAST QUOGUE,NY,11942,US,,,,,
+,visa,,,EAST QUOGUE,NY,11942,US,,,,,
+,visa,,,EAST QUOGUE,NY,11942,US,,,,,
+d33306d08625f1c4677b67c4d449990e,western_union,7-ELEVEN #15837,,East Quogue,NY,11942,US,+1 631-653-9889,https://location.westernunion.com/us/ny/east-quogue/d33306d08625f1c4677b67c4d449990e,,Western Union,Q861042

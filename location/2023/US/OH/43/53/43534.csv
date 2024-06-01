@@ -1,9 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-188078,bluerhino,McClure Carry Out,,McClure,OH,,US,+1 419-748-7601,,,Blue Rhino,Q65681213
-159166,marathon_petroleum_us,McClure Carry Out,,MCCLURE,OH,,US,+1 419-748-7601,,,Marathon,Q458363
-1372407,usps,MC CLURE,,MC CLURE,OH,,US,+1 419-748-8130,,Mo-Fr 09:00-13:00; Sa 08:00-12:00,United States Postal Service,Q668687
-4353400000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,232 S EAST ST,MCCLURE,OH,,US,,,,United States Postal Service,Q668687
-4353400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,232 S EAST ST,MCCLURE,OH,,US,,,,United States Postal Service,Q668687
-4353400004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,232 S EAST ST,MCCLURE,OH,,US,,,,United States Postal Service,Q668687
-,visa,,,MCCLURE,OH,,US,,,,,
-,visa,,,MCCLURE,OH,,US,,,,,
+188078,bluerhino,McClure Carry Out,,McClure,OH,43534,US,+1 419-748-7601,,,Blue Rhino,Q65681213
+18852,dollar_general,Dollar General,,Mcclure,OH,43534,US,+1 567-341-4755,https://www.dollargeneral.com/store-directory/oh/mcclure/18852,Mo-Su 08:00-22:00,Dollar General,Q145168
+159166,marathon_petroleum_us,McClure Carry Out,,MCCLURE,OH,43534,US,+1 419-748-7601,,,Marathon,Q458363
+1372407,usps,MC CLURE,,MC CLURE,OH,43534,US,+1 419-748-8130,,Mo-Fr 09:00-13:00; Sa 08:00-12:00,United States Postal Service,Q668687
+4353400000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,232 S EAST ST,MCCLURE,OH,43534,US,,,,United States Postal Service,Q668687
+4353400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,232 S EAST ST,MCCLURE,OH,43534,US,,,,United States Postal Service,Q668687
+4353400004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,232 S EAST ST,MCCLURE,OH,43534,US,,,,United States Postal Service,Q668687
+,visa,,,MCCLURE,OH,43534,US,,,,,
+,visa,,,MCCLURE,OH,43534,US,,,,,

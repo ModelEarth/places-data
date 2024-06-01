@@ -1,11 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA65404,audi,Autohaus Hoff GmbH & Co. KG,"Urbacher Straße 8, 53842 Troisdorf",Troisdorf,North Rhine-Westphalia,,DE,+49 2241 951260,,,Audi,Q23317
-12135,edeka_de,EDEKA Engels,,Troisdorf-Spich,Nordrhein-Westfalen,,DE,+49 2241 408800,https://www.edeka.de/eh/rhein-ruhr/edeka-engels-hauptstraße-142-144/index.jsp,Mo-Sa 07:00-21:00,EDEKA,Q701755
-6943,netto_de,Netto Marken-Discount,,Troisdorf,Nordrhein-Westfalen,,DE,,https://www.netto-online.de/filialen/troisdorf/hauptstr-75/6943,Mo-Sa 07:00-21:00,Netto Marken-Discount,Q879858
-https://restaurants.subway.com/#14924135,subway,Subway /Mundorf C-Store,,Troisdorf,NW,,DE,+49 2241 8445140,https://restaurants.subway.com/de/deutschland/nw/troisdorf/echternacher-straße-2,,Subway,Q244457
-,visa,,,TROISDORF-OBERLAR,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,TROISDORF-OBERLAR,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,TROISDORF,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,TROISDORF,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,TROISDORF-SPICH,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,TROISDORF-SPICH,NORDRHEIN-WESTFALEN,,DE,,,,,
+DEUA65404,audi,Autohaus Hoff GmbH & Co. KG,"Urbacher Straße 8, 53842 Troisdorf",Troisdorf,North Rhine-Westphalia,53842,DE,+49 2241 951260,,,Audi,Q23317
+12135,edeka_de,EDEKA Engels,,Troisdorf-Spich,Nordrhein-Westfalen,53842,DE,+49 2241 408800,https://www.edeka.de/eh/rhein-ruhr/edeka-engels-hauptstraße-142-144/index.jsp,Mo-Sa 07:00-21:00,EDEKA,Q701755
+6943,netto_de,Netto Marken-Discount,,Troisdorf,Nordrhein-Westfalen,53842,DE,,https://www.netto-online.de/filialen/troisdorf/hauptstr-75/6943,Mo-Sa 07:00-21:00,Netto Marken-Discount,Q879858
+https://restaurants.subway.com/#14924135,subway,Subway /Mundorf C-Store,,Troisdorf,NW,53842,DE,+49 2241 8445140,https://restaurants.subway.com/de/deutschland/nw/troisdorf/echternacher-straße-2,,Subway,Q244457
+,visa,,,TROISDORF-OBERLAR,NORDRHEIN-WESTFALEN,53842,DE,,,,,
+,visa,,,TROISDORF-OBERLAR,NORDRHEIN-WESTFALEN,53842,DE,,,,,
+,visa,,,TROISDORF,NORDRHEIN-WESTFALEN,53842,DE,,,,,
+,visa,,,TROISDORF,NORDRHEIN-WESTFALEN,53842,DE,,,,,
+,visa,,,TROISDORF-SPICH,NORDRHEIN-WESTFALEN,53842,DE,,,,,
+,visa,,,TROISDORF-SPICH,NORDRHEIN-WESTFALEN,53842,DE,,,,,

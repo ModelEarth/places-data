@@ -1,9 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25236043,fedex,,,Drummonds,TN,,US,+1 800-463-3339,https://local.fedex.com/en-us/tn/drummonds/nqacc,,FedEx,Q459477
-1361338,usps,DRUMMONDS,,DRUMMONDS,TN,,US,+1 901-835-3131,,"Mo-Fr 08:00-12:00,13:00-16:00; Sa 08:00-10:30",United States Postal Service,Q668687
-3802300001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,5701 RICHARDSON LANDING RD,DRUMMONDS,TN,,US,,,,United States Postal Service,Q668687
-3802300000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,5701 RICHARDSON LANDING RD,DRUMMONDS,TN,,US,,,,United States Postal Service,Q668687
-3802300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,5701 RICHARDSON LANDING RD,DRUMMONDS,TN,,US,,,,United States Postal Service,Q668687
-,visa,,,DRUMMONDS,TN,,US,,,,,
-,visa,,,DRUMMONDS,TN,,US,,,,,
-,visa,,,DRUMMONDS,TN,,US,,,,,
+10701,dollar_general,Dollar General,,Drummonds,TN,38023,US,+1 901-286-2755,https://www.dollargeneral.com/store-directory/tn/drummonds/10701,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25236043,fedex,,,Drummonds,TN,38023,US,+1 800-463-3339,https://local.fedex.com/en-us/tn/drummonds/nqacc,,FedEx,Q459477
+12468415,shell,3795 DRUMMONDS RD,,DRUMMONDS,TN,38023,US,+1 901-835-4244,https://find.shell.com/us/fuel/12468415-3795-drummonds-rd,24/7,Shell,Q110716465
+1361338,usps,DRUMMONDS,,DRUMMONDS,TN,38023,US,+1 901-835-3131,,"Mo-Fr 08:00-12:00,13:00-16:00; Sa 08:00-10:30",United States Postal Service,Q668687
+3802300001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,5701 RICHARDSON LANDING RD,DRUMMONDS,TN,38023,US,,,,United States Postal Service,Q668687
+3802300000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,5701 RICHARDSON LANDING RD,DRUMMONDS,TN,38023,US,,,,United States Postal Service,Q668687
+3802300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,5701 RICHARDSON LANDING RD,DRUMMONDS,TN,38023,US,,,,United States Postal Service,Q668687
+,visa,,,DRUMMONDS,TN,38023,US,,,,,
+,visa,,,DRUMMONDS,TN,38023,US,,,,,
+,visa,,,DRUMMONDS,TN,38023,US,,,,,
+b073a903bac93f1db43fc90d8f272b61,western_union,DOLLAR GENERAL #10701,,Drummonds,TN,38023,US,+1 901-286-2755,https://location.westernunion.com/us/tn/drummonds/b073a903bac93f1db43fc90d8f272b61,Mo-Su 08:00-22:00,Western Union,Q861042

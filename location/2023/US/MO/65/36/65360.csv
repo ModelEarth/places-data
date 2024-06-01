@@ -1,15 +1,18 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-209279,bluerhino,Family Dollar #12792,,Windsor,MO,,US,+1 816-605-7658,,,Blue Rhino,Q65681213
-128319,bluerhino,Do It Best #2704- Windsor Hardware & Supply,,Windsor,MO,,US,+1 660-647-3521,,,Blue Rhino,Q65681213
-203715,bluerhino,CASEY'S GENERAL STORE #1287,,WINDSOR,MO,,US,+1 660-647-0142,,,Blue Rhino,Q65681213
-208515,bluerhino,Brothers Market #772,,Windsor,MO,,US,+1 660-647-2133,,,Blue Rhino,Q65681213
-170867,bluerhino,Orgill #042135 - TH Rogers,,Windsor,MO,,US,+1 660-647-2129,,,Blue Rhino,Q65681213
-32792,family_dollar_us,FAMILY DOLLAR #12792,,Windsor,MO,,US,+1 816-605-7658,https://www.familydollar.com/locations/mo/windsor/32792/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
-https://restaurants.subway.com/#14906845,subway,Subway,,Windsor Henry,MO,,US,+1 660-647-0220,https://restaurants.subway.com/united-states/mo/windsor/116-w-benton,Mo-Su 09:00-20:00,Subway,Q244457
-1387954,usps,WINDSOR,,WINDSOR,MO,,US,+1 660-647-2313,,Mo-Fr 08:30-16:30; Sa 08:30-09:30,United States Postal Service,Q668687
-6536000002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,107 N MAIN ST,WINDSOR,MO,,US,,,,United States Postal Service,Q668687
-6536000007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,107 N MAIN ST,WINDSOR,MO,,US,,,,United States Postal Service,Q668687
-6536000009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,107 N MAIN ST,WINDSOR,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,WINDSOR,MO,,US,,,,,
-,visa,,,WINDSOR,MO,,US,,,,,
-,visa,,,WINDSOR,MO,,US,,,,,
+209279,bluerhino,Family Dollar #12792,,Windsor,MO,65360,US,+1 816-605-7658,,,Blue Rhino,Q65681213
+128319,bluerhino,Do It Best #2704- Windsor Hardware & Supply,,Windsor,MO,65360,US,+1 660-647-3521,,,Blue Rhino,Q65681213
+203715,bluerhino,CASEY'S GENERAL STORE #1287,,WINDSOR,MO,65360,US,+1 660-647-0142,,,Blue Rhino,Q65681213
+208515,bluerhino,Brothers Market #772,,Windsor,MO,65360,US,+1 660-647-2133,,,Blue Rhino,Q65681213
+170867,bluerhino,Orgill #042135 - TH Rogers,,Windsor,MO,65360,US,+1 660-647-2129,,,Blue Rhino,Q65681213
+08536762-8adb-4afe-bba9-2a71824ba043,dairy_queen_us,500 S Main St,,Windsor,MO,65360,US,+1 660-647-3763,https://www.dairyqueen.com/locations/mo/windsor/500-s-main-st/1297,,DQ Grill & Chill,Q1141226
+1638,dollar_general,Dollar General,,Windsor,MO,65360,US,+1 660-924-0162,https://www.dollargeneral.com/store-directory/mo/windsor/1638,Mo-Su 08:00-22:00,Dollar General,Q145168
+32792,family_dollar_us,FAMILY DOLLAR #12792,,Windsor,MO,65360,US,+1 816-605-7658,https://www.familydollar.com/locations/mo/windsor/32792/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
+https://restaurants.subway.com/#14906845,subway,Subway,,Windsor Henry,MO,65360,US,+1 660-647-0220,https://restaurants.subway.com/united-states/mo/windsor/116-w-benton,Mo-Su 09:00-20:00,Subway,Q244457
+1387954,usps,WINDSOR,,WINDSOR,MO,65360,US,+1 660-647-2313,,Mo-Fr 08:30-16:30; Sa 08:30-09:30,United States Postal Service,Q668687
+6536000002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,107 N MAIN ST,WINDSOR,MO,65360,US,,,,United States Postal Service,Q668687
+6536000007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,107 N MAIN ST,WINDSOR,MO,65360,US,,,,United States Postal Service,Q668687
+6536000009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,107 N MAIN ST,WINDSOR,MO,65360,US,,,,United States Postal Service,Q668687
+,visa,,,WINDSOR,MO,65360,US,,,,,
+,visa,,,WINDSOR,MO,65360,US,,,,,
+,visa,,,WINDSOR,MO,65360,US,,,,,
+8ee28cdf51764ce21d46aa0db74e0eca,western_union,DOLLAR GENERAL #1638,,Windsor,MO,65360,US,+1 660-924-0162,https://location.westernunion.com/us/mo/windsor/8ee28cdf51764ce21d46aa0db74e0eca,Mo-Fr 08:00-22:00; Sa-Su 07:00-23:00,Western Union,Q861042

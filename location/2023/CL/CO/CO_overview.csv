@@ -1,43 +1,43 @@
 City,Place Name,Zipcode,Name
-coquimbo,adidas,,unknown,adidas Outlet Store Coquimbo
-La Serena,ashley_furniture,,unknown,"Ashley La Serena, CO"
-La Serena,audi,Balmaceda 3570 1700000 La Serena,unknown,Carmona
-Ovalle,fedex,,unknown,Centro de Envío FedEx
-Los Vilos,fedex,,unknown,Centro de Envío FedEx
-Coquimbo,fedex,,unknown,Centro de Envío FedEx
-La Serena,mercedes_benz,,unknown,COMERCIAL KAUFMANN S.A.
-La Serena,nike,,unknown,Nike Serena
-OVALLE,nissan_europe,,unknown,CALLEGARI OVALLE
-LA SERENA,nissan_europe,,unknown,CALLEGARI LA SERENA 
-coquimbo,reebok,,unknown,adidas & Reebok Outlet Store Coquimbo
-Machali,starbucks_ar_cl,,unknown,Machali DT
-Concepción,starbucks_ar_cl,,unknown,Coquimbo
-La serena,starbucks_ar_cl,,unknown,Mall Plaza La Serena
-VICUÑA,visa,,unknown,unknown
-MONTE PATRIA,visa,,unknown,unknown
-LA HIGUERA,visa,,unknown,unknown
-ANDACOLLO,visa,,unknown,unknown
-LA SERENA,visa,,unknown,unknown
-COMBARBALÁ,visa,,unknown,unknown
-COQUIMBO,visa,,unknown,unknown
-OVALLE,visa,,unknown,unknown
-SALAMANCA,visa,,unknown,unknown
-PUNITAQUI,visa,,unknown,unknown
-ILLAPEL,visa,,unknown,unknown
-CANELA,visa,,unknown,unknown
-LOS VILOS,visa,,unknown,unknown
-Tongoy,western_union,,unknown,CHILEXPRESS S A
-Coquimbo,western_union,,unknown,CHILEXPRESS SA
-Tierras Blancas,western_union,,unknown,CHILEXPRESS SA
-Alto Penuelas,western_union,,unknown,CHILEXPRESS SA
-La Serena,western_union,,unknown,CHILEXPRESS SA
-Copiapo,western_union,,unknown,FR MALL PLAZA COPIAPO
-Vicuna,western_union,,unknown,CHILEXPRESS SA
-Combarbala,western_union,,unknown,CHILEXPRESS SA
-Illapel,western_union,,unknown,CHILEXPRESS SA
-Salamanca,western_union,,unknown,CHILEXPRESS SA
-La Serena( Ulriksen),western_union,,unknown,JUMBO LA SERENA( ULRIKSEN)
-Ovalle,western_union,,unknown,CHILEXPRESS SA
-Andacollo,western_union,,unknown,CHILEXPRESS SA
-Punitaqui,western_union,,unknown,CHILEXPRESS SA
-Canela,western_union,,unknown,CHILEXPRESS SA
+coquimbo,adidas,"=""1801872""",adidas Outlet Store Coquimbo
+La Serena,ashley_furniture,"=""1700000""","Ashley La Serena, CO"
+La Serena,audi,"=""1700000""",Carmona
+Ovalle,fedex,unknown,Centro de Envío FedEx
+Los Vilos,fedex,unknown,Centro de Envío FedEx
+Coquimbo,fedex,unknown,Centro de Envío FedEx
+La Serena,mercedes_benz,"=""-""",COMERCIAL KAUFMANN S.A.
+La Serena,nike,"=""1711007""",Nike Serena
+OVALLE,nissan_europe,unknown,CALLEGARI OVALLE
+LA SERENA,nissan_europe,unknown,CALLEGARI LA SERENA 
+coquimbo,reebok,"=""1801872""",adidas & Reebok Outlet Store Coquimbo
+Machali,starbucks_ar_cl,"=""2910000""",Machali DT
+Concepción,starbucks_ar_cl,"=""1780000""",Coquimbo
+La serena,starbucks_ar_cl,"=""1700000""",Mall Plaza La Serena
+VICUÑA,visa,"=""1760000""",unknown
+MONTE PATRIA,visa,"=""1880000""",unknown
+LA HIGUERA,visa,"=""1740000""",unknown
+ANDACOLLO,visa,"=""1750000""",unknown
+LA SERENA,visa,"=""1700000""",unknown
+COMBARBALÁ,visa,"=""1890000""",unknown
+COQUIMBO,visa,"=""1780000""",unknown
+OVALLE,visa,"=""1840000""",unknown
+SALAMANCA,visa,"=""1950000""",unknown
+PUNITAQUI,visa,"=""1900000""",unknown
+ILLAPEL,visa,"=""1930000""",unknown
+CANELA,visa,"=""1960000""",unknown
+LOS VILOS,visa,"=""1940000""",unknown
+Tongoy,western_union,unknown,CHILEXPRESS S A
+Coquimbo,western_union,unknown,CHILEXPRESS SA
+Tierras Blancas,western_union,unknown,CHILEXPRESS SA
+Alto Penuelas,western_union,unknown,CHILEXPRESS SA
+La Serena,western_union,unknown,CHILEXPRESS SA
+Copiapo,western_union,unknown,FR MALL PLAZA COPIAPO
+Vicuna,western_union,unknown,CHILEXPRESS SA
+Combarbala,western_union,unknown,CHILEXPRESS SA
+Illapel,western_union,unknown,CHILEXPRESS SA
+Salamanca,western_union,unknown,CHILEXPRESS SA
+La Serena( Ulriksen),western_union,unknown,JUMBO LA SERENA( ULRIKSEN)
+Ovalle,western_union,unknown,CHILEXPRESS SA
+Andacollo,western_union,unknown,CHILEXPRESS SA
+Punitaqui,western_union,unknown,CHILEXPRESS SA
+Canela,western_union,unknown,CHILEXPRESS SA

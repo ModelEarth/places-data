@@ -1,11 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-94362,citi,ATM WAYNE BANK03,,Callicoon,NY,,US,,,,Citibank,Q857063
-Peck's Market of Callicoon #822,iga,Peck's Market of Callicoon #822,"9 Lower Main Street, Callicoon, NY, 12723",Callicoon,NY,,US,+1 989-876-7191,www.pecksmarket.com,,IGA,Q3146662
-1356659,usps,CALLICOON,,CALLICOON,NY,,US,+1 845-887-6810,,"Mo-Fr 08:00-11:00,12:30-17:00; Sa 09:00-12:00",United States Postal Service,Q668687
-1272300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,13 RIVER RD,CALLICOON,NY,,US,,,,United States Postal Service,Q668687
-1272300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13 RIVER RD LBBY SLOT,CALLICOON,NY,,US,,,,United States Postal Service,Q668687
-1272300003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13 RIVER RD,CALLICOON,NY,,US,,,,United States Postal Service,Q668687
-,visa,,,CALLICOON,NY,,US,,,,,
-,visa,,,CALLICOON,NY,,US,,,,,
-,visa,,,CALLICOON,NY,,US,,,,,
-,visa,,,CALLICOON,NY,,US,,,,,
+94362,citi,ATM WAYNE BANK03,,Callicoon,NY,12723,US,,,,Citibank,Q857063
+Peck's Market of Callicoon #822,iga,Peck's Market of Callicoon #822,"9 Lower Main Street, Callicoon, NY, 12723",Callicoon,NY,12723,US,+1 989-876-7191,www.pecksmarket.com,,IGA,Q3146662
+10004162,shell,20A DORRER DR,,CALLICOON,NY,12723,US,+1 845-887-4212,https://find.shell.com/us/fuel/10004162-20a-dorrer-dr,24/7,Shell,Q110716465
+22705,true_value_us,CALLICOON TRUE VALUE,,CALLICOON,NY,12723,US,+1 845-887-5100,,,True Value,Q7847545
+1356659,usps,CALLICOON,,CALLICOON,NY,12723,US,+1 845-887-6810,,"Mo-Fr 08:00-11:00,12:30-17:00; Sa 09:00-12:00",United States Postal Service,Q668687
+1272300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,13 RIVER RD,CALLICOON,NY,12723,US,,,,United States Postal Service,Q668687
+1272300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13 RIVER RD LBBY SLOT,CALLICOON,NY,12723,US,,,,United States Postal Service,Q668687
+1272300003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13 RIVER RD,CALLICOON,NY,12723,US,,,,United States Postal Service,Q668687
+,visa,,,CALLICOON,NY,12723,US,,,,,
+,visa,,,CALLICOON,NY,12723,US,,,,,
+,visa,,,CALLICOON,NY,12723,US,,,,,
+,visa,,,CALLICOON,NY,12723,US,,,,,
+,visa,,,CALLICOON,NY,12723,US,,,,,

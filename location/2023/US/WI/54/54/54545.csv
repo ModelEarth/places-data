@@ -1,15 +1,17 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1371659,usps,MANITOWISH WATERS,,MANITOWISH WATERS,WI,,US,+1 715-543-8322,,"Mo-Fr 09:00-12:30,13:15-15:45; Sa 09:15-10:45",United States Postal Service,Q668687
-5454500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,5971 COUNTY RD W,MANITOWISH WATER,WI,,US,,,,United States Postal Service,Q668687
-5454500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,5971 COUNTY RD W,MANITOWISH WATER,WI,,US,,,,United States Postal Service,Q668687
-5454500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,5971 COUNTY RD W,MANITOWISH WATER,WI,,US,,,,United States Postal Service,Q668687
-5454500003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,522 US HIGHWAY 51,MANITOWISH WATER,WI,,US,,,,United States Postal Service,Q668687
-,visa,,,MANITOWISH WATERS,WI,,US,,,,,
-,visa,,,MANITOWISH,WI,,US,,,,,
-,visa,,,MANITOWISH WATERS,WI,,US,,,,,
-,visa,,,MANITOWISH,WI,,US,,,,,
-,visa,,,MANITOWISH WATERS,WI,,US,,,,,
-,visa,,,MANITOWISH WATERS,WI,,US,,,,,
-,visa,,,MANITOWISH WATERS,WI,,US,,,,,
-,visa,,,MANITOWISH WATERS,WI,,US,,,,,
-,visa,,,RHINELANDER,WI,,US,,,,,
+10541,true_value_us,Lakeland True Value Hardware,,Manitowish Waters,WI,54545,US,+1 715-543-8036,http://www.truevalue.com/lakeland,,True Value,Q7847545
+1371659,usps,MANITOWISH WATERS,,MANITOWISH WATERS,WI,54545,US,+1 715-543-8322,,"Mo-Fr 09:00-12:30,13:15-15:45; Sa 09:15-10:45",United States Postal Service,Q668687
+5454500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,5971 COUNTY RD W,MANITOWISH WATER,WI,54545,US,,,,United States Postal Service,Q668687
+5454500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,5971 COUNTY RD W,MANITOWISH WATER,WI,54545,US,,,,United States Postal Service,Q668687
+5454500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,5971 COUNTY RD W,MANITOWISH WATER,WI,54545,US,,,,United States Postal Service,Q668687
+5454500003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,522 US HIGHWAY 51,MANITOWISH WATER,WI,54545,US,,,,United States Postal Service,Q668687
+,visa,,,MANITOWISH WATERS,WI,54545,US,,,,,
+,visa,,,MANITOWISH,WI,54545,US,,,,,
+,visa,,,MANITOWISH WATERS,WI,54545,US,,,,,
+,visa,,,MANITOWISH,WI,54545,US,,,,,
+,visa,,,MANITOWISH WATERS,WI,54545,US,,,,,
+,visa,,,MANITOWISH WATERS,WI,54545,US,,,,,
+,visa,,,MANITOWISH WATERS,WI,54545,US,,,,,
+,visa,,,MANITOWISH WATERS,WI,54545,US,,,,,
+,visa,,,RHINELANDER,WI,54545,US,,,,,
+camp-jorn-ymca-inc,ymca,Camp Jorn YMCA Inc.,13591 Zenner Lane,Manitowish Waters,WI,54545,US,+1 715-543-8808,https://www.ymca.org/locations/camp-jorn-ymca-inc,Mo-Su 08:00-17:30,YMCA,Q157169

@@ -1,9 +1,9 @@
 City,Place Name,Zipcode,Name
-Poznan,hm,,unknown,Galeria A2
-Konin,hm,,unknown,CH Ferio
-Ostrów Wielkopolski,hm,,unknown,Galeria Ostrovia
-Gniezno,hm,,unknown,Galeria Gniezno
-Leszno,hm,,unknown,Galeria Leszno
-Kalisz,hm,,unknown,Galeria Amber
-Pila,hm,,unknown,VIVO! Piła
-Poznan,western_union,,unknown,RELAY
+Poznan,hm,"=""60-004""",Galeria A2
+Konin,hm,"=""62-571""",CH Ferio
+Ostrów Wielkopolski,hm,"=""63-400""",Galeria Ostrovia
+Gniezno,hm,"=""62-200""",Galeria Gniezno
+Leszno,hm,"=""64-100""",Galeria Leszno
+Kalisz,hm,"=""62-800""",Galeria Amber
+Pila,hm,"=""64-920""",VIVO! Piła
+Poznan,western_union,"=""60 829""",RELAY

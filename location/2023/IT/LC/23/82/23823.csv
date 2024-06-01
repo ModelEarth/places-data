@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-143614,conad_it,Conad City,"VIA NAZIONALE 121, 23823 COLICO",,LC,,IT,+39 0341 930441,https://www.conad.it/ricerca-negozi/conad-city-via-nazionale-121-23823-colico--008500,"Mo-Th 08:30-13:00,15:30-19:30; Fr-Sa 08:30-19:30; Su 08:30-12:30",Conad City,Q57543102
-,visa,,,COLICO,LC,,IT,,,,,
-,visa,,,COLICO,LC,,IT,,,,,
-,visa,,,COLICO,LC,,IT,,,,,
-,visa,,,COLICO,LC,,IT,,,,,
-c1721fbbf8dcbf1d1a67e70c2accd06d,western_union,BANCA POPOLARE DI SONDRIO,,Colico,LECCO,,IT,+39 0341 941260,https://location.westernunion.com/it/lecco/colico/c1721fbbf8dcbf1d1a67e70c2accd06d,Mo-Fr 08:30-15:30,Western Union,Q861042
-1ba91a5b433c33a06a212e4fc5097774,western_union,FARRIS CARMEN,,Colico,LECCO,,IT,+39 0341 592795,https://location.westernunion.com/it/lecco/colico/1ba91a5b433c33a06a212e4fc5097774,Mo-Sa 07:00-19:30; Su 07:00-12:30,Western Union,Q861042
+143614,conad_it,Conad City,"VIA NAZIONALE 121, 23823 COLICO",,LC,23823,IT,+39 0341 930441,https://www.conad.it/ricerca-negozi/conad-city-via-nazionale-121-23823-colico--008500,"Mo-Th 08:30-13:00,15:30-19:30; Fr-Sa 08:30-19:30; Su 08:30-12:30",Conad City,Q57543102
+,visa,,,COLICO,LC,23823,IT,,,,,
+,visa,,,COLICO,LC,23823,IT,,,,,
+,visa,,,COLICO,LC,23823,IT,,,,,
+,visa,,,COLICO,LC,23823,IT,,,,,
+c1721fbbf8dcbf1d1a67e70c2accd06d,western_union,BANCA POPOLARE DI SONDRIO,,Colico,LECCO,23823,IT,+39 0341 941260,https://location.westernunion.com/it/lecco/colico/c1721fbbf8dcbf1d1a67e70c2accd06d,Mo-Fr 08:30-15:30,Western Union,Q861042
+1ba91a5b433c33a06a212e4fc5097774,western_union,FARRIS CARMEN,,Colico,LECCO,23823,IT,+39 0341 592795,https://location.westernunion.com/it/lecco/colico/1ba91a5b433c33a06a212e4fc5097774,Mo-Sa 07:00-19:30; Su 07:00-12:30,Western Union,Q861042

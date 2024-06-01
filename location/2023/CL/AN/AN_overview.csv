@@ -1,27 +1,27 @@
 City,Place Name,Zipcode,Name
-Antofagasta,american_eagle_outfitters,,unknown,American Eagle Store Paris - Antofagasta M
-Antofagasta,ashley_furniture,,unknown,"Ashley Antofagasta, AN"
-Antofagasta,audi,Avenida Pedro Aguirre Cerda 7903 1240000 Antofagasta,unknown,Marubeni
-Calama,avis,,unknown,Avis Chile Calama
-Antofagasta,avis,,unknown,Avis Chile Antofagasta
-Calama,fedex,,unknown,Centro de Envío FedEx
-Antofagasta,fedex,,unknown,Centro de Envío FedEx
-Antofagasta,mercedes_benz,,unknown,COMERCIAL KAUFMANN S.A.
-Calama,mercedes_benz,,unknown,COMERCIAL KAUFMANN S.A.
-Antofagasta,nike,,unknown,Nike Antofagasta
-ANTOFAGASTA,nissan_europe,,unknown,SALFA MALL PLAZA ANTOFAGASTA
-Antofagasta,starbucks_ar_cl,,unknown,Mall Paseo La Portada
-SAN PEDRO DE ATACAMA,visa,,unknown,unknown
-CALAMA,visa,,unknown,unknown
-SIERRA GORDA,visa,,unknown,unknown
-MARÍA ELENA,visa,,unknown,unknown
-TOCOPILLA,visa,,unknown,unknown
-MEJILLONES,visa,,unknown,unknown
-ANTOFAGASTA,visa,,unknown,unknown
-TALTAL,visa,,unknown,unknown
-Calama,western_union,,unknown,AE MARIA ELENA MRODRIGUEZ
-Antofagasta,western_union,,unknown,CIS EL VECINO EXPRES
-Antofagasta Pto Encuentro,western_union,,unknown,JUMBO  ANTOFAGASTA  PUNTO DE ENCUENTRO
-Mejillones,western_union,,unknown,CIS TODO ELECTRICO
-Maria Elena,western_union,,unknown,AE MARIA ELENA MANUEL RODRIGUEZ
-Pichilemu,western_union,,unknown,CHILEXPRESS SA
+Antofagasta,american_eagle_outfitters,unknown,American Eagle Store Paris - Antofagasta M
+Antofagasta,ashley_furniture,"=""1240000""","Ashley Antofagasta, AN"
+Antofagasta,audi,"=""1240000""",Marubeni
+Calama,avis,unknown,Avis Chile Calama
+Antofagasta,avis,unknown,Avis Chile Antofagasta
+Calama,fedex,unknown,Centro de Envío FedEx
+Antofagasta,fedex,unknown,Centro de Envío FedEx
+Antofagasta,mercedes_benz,"=""-""",COMERCIAL KAUFMANN S.A.
+Calama,mercedes_benz,"=""-""",COMERCIAL KAUFMANN S.A.
+Antofagasta,nike,"=""1271968""",Nike Antofagasta
+ANTOFAGASTA,nissan_europe,unknown,SALFA MALL PLAZA ANTOFAGASTA
+Antofagasta,starbucks_ar_cl,"=""1267128""",Mall Paseo La Portada
+SAN PEDRO DE ATACAMA,visa,"=""1410000""",unknown
+CALAMA,visa,"=""1390000""",unknown
+SIERRA GORDA,visa,"=""1320000""",unknown
+MARÍA ELENA,visa,"=""1360000""",unknown
+TOCOPILLA,visa,"=""1340000""",unknown
+MEJILLONES,visa,"=""1310000""",unknown
+ANTOFAGASTA,visa,"=""1240000""",unknown
+TALTAL,visa,"=""1300000""",unknown
+Calama,western_union,unknown,AE MARIA ELENA MRODRIGUEZ
+Antofagasta,western_union,unknown,CIS EL VECINO EXPRES
+Antofagasta Pto Encuentro,western_union,unknown,JUMBO  ANTOFAGASTA  PUNTO DE ENCUENTRO
+Mejillones,western_union,unknown,CIS TODO ELECTRICO
+Maria Elena,western_union,unknown,AE MARIA ELENA MANUEL RODRIGUEZ
+Pichilemu,western_union,unknown,CHILEXPRESS SA

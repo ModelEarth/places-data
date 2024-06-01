@@ -1,9 +1,9 @@
 City,Place Name,Zipcode,Name
-Pretoria,adidas,,unknown,"adidas Outlet Store Pretoria, Kolonnade Retail Park"
-Johannesburg,adidas,,unknown,"adidas Store Johannesburg, Johannesburg"
-Johannesburg,fedex,,unknown,FedEx Station
-Pretoria,hugo_boss,,unknown,BOSS Store
-Midrand,hugo_boss,,unknown,HUGO Store Menswear
-Umlanga,hugo_boss,,unknown,BOSS Store
-Sandton,hugo_boss,,unknown,BOSS Store
-Benoni,lovisa,,unknown,Lovisa
+Pretoria,adidas,"=""0151""","adidas Outlet Store Pretoria, Kolonnade Retail Park"
+Johannesburg,adidas,"=""2007""","adidas Store Johannesburg, Johannesburg"
+Johannesburg,fedex,"=""1446""",FedEx Station
+Pretoria,hugo_boss,"=""0063""",BOSS Store
+Midrand,hugo_boss,"=""1685""",HUGO Store Menswear
+Umlanga,hugo_boss,"=""2198""",BOSS Store
+Sandton,hugo_boss,"=""2196""",BOSS Store
+Benoni,lovisa,"=""1501""",Lovisa

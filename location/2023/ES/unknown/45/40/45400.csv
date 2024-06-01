@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-16418,bp,bp MENCHERO VEGUE,,MORA,,,ES,+34 925 30 09 05,,Mo-Fr 07:00-22:00; Sa-Su 08:00-21:00,BP,Q152057
-453,dia_es,,,Mora,,,ES,,,Mo-Sa 09:00-21:30,Dia,Q925132
-61045,dia_es,,,Mora,,,ES,,,Mo-Sa 09:00-21:00; Su 09:00-14:00,Dia,Q925132
-,visa,,,MORA DE TOLEDO,,,ES,,,,,
-,visa,,,MORA DE TOLEDO,,,ES,,,,,
-,visa,,,TOLEDO,,,ES,,,,,
-,visa,,,MORA,,,ES,,,,,
+16418,bp,bp MENCHERO VEGUE,,MORA,,45400,ES,+34 925 30 09 05,,Mo-Fr 07:00-22:00; Sa-Su 08:00-21:00,BP,Q152057
+453,dia_es,,,Mora,,45400,ES,,,Mo-Sa 09:00-21:30,Dia,Q925132
+61045,dia_es,,,Mora,,45400,ES,,,Mo-Sa 09:00-21:00; Su 09:00-14:00,Dia,Q925132
+,visa,,,MORA DE TOLEDO,,45400,ES,,,,,
+,visa,,,MORA DE TOLEDO,,45400,ES,,,,,
+,visa,,,TOLEDO,,45400,ES,,,,,
+,visa,,,MORA,,45400,ES,,,,,

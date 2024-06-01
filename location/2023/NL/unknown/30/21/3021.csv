@@ -1,3 +1,17 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-donkey_rotterdam_den_haag:2499,gbfs,Mathenesserlaan 318,,,,,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
-donkey_rt:2499,gbfs,Mathenesserlaan 318,,,,,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+3021001,abn_amro_nl,Geldmaat,,Rotterdam,,3021,NL,,,Mo-Su 07:00-23:00,ABN AMRO,Q287471
+3021002,abn_amro_nl,Geldmaat,,Rotterdam,,3021,NL,,,Mo-Fr 07:00-22:00; Sa-Su 08:00-22:00,ABN AMRO,Q287471
+278,ekoplaza_nl,Ekoplaza Nieuwe Binnenweg,236-242 Nieuwe Binnenweg 3021GN Rotterdam,Rotterdam,,3021,NL,+31 10 425 3322,,Mo-Sa 08:30-19:00; Su 12:00-19:00,EkoPlaza,Q47017915
+donkey_rotterdam_den_haag:2069,gbfs,2e Middellandstraat 27,,,,3021,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rotterdam_den_haag:2499,gbfs,Mathenesserlaan 318,,,,3021,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rotterdam_den_haag:4181,gbfs,Vierambachtsstraat,,,,3021,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rt:2069,gbfs,2e Middellandstraat 27,,,,3021,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+donkey_rt:2499,gbfs,Mathenesserlaan 318,,,,3021,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+donkey_rt:4181,gbfs,Vierambachtsstraat,,,,3021,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+binnenweg,service_apotheek_nl,Service Apotheek de Binnenweg,,Rotterdam,,3021,NL,,https://www.serviceapotheek.nl/binnenweg/,,Service Apotheek,Q124129179
+SQLS442,speed_queen,Wasserette Speed Queen,,Rotterdam,,3021,NL,,,24/7,Speed Queen,Q7575499
+,visa,,,ROTTERDAM,,3021,NL,,,,,
+,visa,,,ROTTERDAM,,3021,NL,,,,,
+,visa,,,ROTTERDAM,,3021,NL,,,,,
+,visa,,,ROTTERDAM,,3021,NL,,,,,
+,visa,,,ROTTERDAM,,3021,NL,,,,,

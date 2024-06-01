@@ -1,5 +1,5 @@
 City,Place Name,Zipcode,Name
-Brive La Gaillarde,alamo,,unknown,Brive-la-Gaillarde Train Station
-Limoges,alamo,,unknown,Limoges Airport
-Brive La Gaillarde,national,,unknown,Brive Train Station 1809
-Limoges,national,,unknown,Limoges Airport
+Brive La Gaillarde,alamo,"=""19100""",Brive-la-Gaillarde Train Station
+Limoges,alamo,"=""87100""",Limoges Airport
+Brive La Gaillarde,national,"=""19100""",Brive Train Station 1809
+Limoges,national,"=""87100""",Limoges Airport

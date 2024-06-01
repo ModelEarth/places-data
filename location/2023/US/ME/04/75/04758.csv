@@ -1,11 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-171632,bluerhino,Family Dollar #07467,,Mars Hill,ME,,US,+1 207-254-5007,,,Blue Rhino,Q65681213
-218521,bluerhino,Mars Hill Freshies #1812,,Mars Hill,ME,,US,+1 207-429-9286,,,Blue Rhino,Q65681213
-71883,bluerhino,C & S - Mars Hill IGA #3009,,Mars Hill,ME,,US,+1 207-425-2411,,,Blue Rhino,Q65681213
-1371951,usps,MARS HILL,,MARS HILL,ME,,US,+1 207-429-9177,,"Mo-Fr 08:30-10:30,11:30-16:45; Sa 08:30-10:30",United States Postal Service,Q668687
-0475800004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7 LINCOLN ST,MARS HILL,ME,,US,,,,United States Postal Service,Q668687
-0475800001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7 LINCOLN ST,MARS HILL,ME,,US,,,,United States Postal Service,Q668687
-0475800002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7 LINCOLN ST,MARS HILL,ME,,US,,,,United States Postal Service,Q668687
-,visa,,,MARS HILL,ME,,US,,,,,
-,visa,,,MARS HILL,ME,,US,,,,,
-,visa,,,MARS HILL,ME,,US,,,,,
+171632,bluerhino,Family Dollar #07467,,Mars Hill,ME,04758,US,+1 207-254-5007,,,Blue Rhino,Q65681213
+218521,bluerhino,Mars Hill Freshies #1812,,Mars Hill,ME,04758,US,+1 207-429-9286,,,Blue Rhino,Q65681213
+71883,bluerhino,C & S - Mars Hill IGA #3009,,Mars Hill,ME,04758,US,+1 207-425-2411,,,Blue Rhino,Q65681213
+27467,family_dollar_us,FAMILY DOLLAR #7467,,Mars Hill,ME,04758,US,+1 207-254-5007,https://www.familydollar.com/locations/me/mars-hill/27467/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+Mars Hill IGA #2091,iga,Mars Hill IGA #2091,"7 Market Street, Mars Hill, ME, 04758-0409",Mars Hill,ME,04758,US,+1 206-463-9725,http://www.tweedieiga.com/,,IGA,Q3146662
+12644977,shell,27 MAIN ST,,MARS HILL,ME,04758,US,+1 207-429-9286,https://find.shell.com/us/fuel/12644977-27-main-st,24/7,Shell,Q110716465
+1371951,usps,MARS HILL,,MARS HILL,ME,04758,US,+1 207-429-9177,,"Mo-Fr 08:30-10:30,11:30-16:45; Sa 08:30-10:30",United States Postal Service,Q668687
+0475800004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7 LINCOLN ST,MARS HILL,ME,04758,US,,,,United States Postal Service,Q668687
+0475800001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7 LINCOLN ST,MARS HILL,ME,04758,US,,,,United States Postal Service,Q668687
+0475800002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7 LINCOLN ST,MARS HILL,ME,04758,US,,,,United States Postal Service,Q668687
+,visa,,,MARS HILL,ME,04758,US,,,,,
+,visa,,,MARS HILL,ME,04758,US,,,,,
+,visa,,,MARS HILL,ME,04758,US,,,,,

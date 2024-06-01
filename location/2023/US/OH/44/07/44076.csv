@@ -1,28 +1,37 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://awrestaurants.com/locations/ohio/orwell/23-w-main-street/,awrestaurants,A&W Restaurant,,Orwell,OH,,US,+1 440-437-8480,https://awrestaurants.com/locations/ohio/orwell/23-w-main-street/,Mo-Su 10:00-22:00,A&W Restaurants,Q277641
-239997,bluerhino,Circle K #4705203,,Orwell,OH,,US,+1 440-437-6620,,,Blue Rhino,Q65681213
-164273,bluerhino,Family Dollar #04728,,ORWELL,OH,,US,+1 440-648-6005,,,Blue Rhino,Q65681213
-28413,chevrolet,"MIDWAY CHEVROLET, INC",,Orwell,OH,,US,+1 440-437-6200,https://www.midwayorwellchevy.com,Mo-Fr 08:00-18:00; Sa 08:00-12:00,Chevrolet,Q29570
-57697,citi,ATM Geauga Credit Union,,Orwell,OH,,US,,,,Citibank,Q857063
-42665,citi,ATM Circle K,,Orwell,OH,,US,,,,Citibank,Q857063
-83561,citi,ATM THE MIDDLEFIELD BANKING COMPANY,,Orwell,OH,,US,,,,Citibank,Q857063
-2403,dominos_pizza_us,Domino's Pizza,,Orwell,OH,,US,+1 440-437-3030,https://pizza.dominos.com/ohio/orwell/25-emain-street,Mo-Th 10:30-24:00; Fr-Sa 10:30-01:00; Su 10:30-24:00,Domino's,Q839466
-10114,huntingtonbank,Orwell ,,Orwell,OH,,US,+1 440-437-5181,https://www.huntington.com/Community/branch-info?locationId=10114,Mo-Th 09:00-16:00; Fr 09:00-17:00; Sa 09:00-12:00; Su 00:00-00:00,Huntington Bank,Q798819
-0503640500,sunoco_us,Sunoco,,ORWELL,OH,,US,+1 440-437-2230,,Mo-Su 06:00-23:00,Sunoco,Q1423218
-1376339,usps,ORWELL,,ORWELL,OH,,US,+1 440-437-6133,,"Mo-Fr 09:00-12:30,13:30-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
-4407600000,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,47 S MAPLE ST,ORWELL,OH,,US,,,,United States Postal Service,Q668687
-4407600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,47 S MAPLE ST,ORWELL,OH,,US,,,,United States Postal Service,Q668687
-4407600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,47 S MAPLE ST,ORWELL,OH,,US,,,,United States Postal Service,Q668687
-,visa,,,ORWELL,OH,,US,,,,,
-,visa,,,ORWELL,OH,,US,,,,,
-,visa,,,ORWELL,OH,,US,,,,,
-,visa,,,ORWELL,OH,,US,,,,,
-,visa,,,ORWELL,OH,,US,,,,,
-,visa,,,ORWELL,OH,,US,,,,,
-,visa,,,ORWELL,OH,,US,,,,,
-,visa,,,ORWELL,OH,,US,,,,,
-,visa,,,ORWELL,OH,,US,,,,,
-,visa,,,ORWELL,OH,,US,,,,,
-,visa,,,ORWELL,OH,,US,,,,,
-,visa,,,ORWELL,OH,,US,,,,,
-,visa,,,ORWELL,OH,,US,,,,,
+https://awrestaurants.com/locations/ohio/orwell/23-w-main-street/,awrestaurants,A&W Restaurant,,Orwell,OH,44076,US,+1 440-437-8480,https://awrestaurants.com/locations/ohio/orwell/23-w-main-street/,Mo-Su 10:00-22:00,A&W Restaurants,Q277641
+239997,bluerhino,Circle K #4705203,,Orwell,OH,44076,US,+1 440-437-6620,,,Blue Rhino,Q65681213
+164273,bluerhino,Family Dollar #04728,,ORWELL,OH,44076,US,+1 440-648-6005,,,Blue Rhino,Q65681213
+28413,chevrolet,"MIDWAY CHEVROLET, INC",,Orwell,OH,44076,US,+1 440-437-6200,https://www.midwayorwellchevy.com,Mo-Fr 08:00-18:00; Sa 08:00-12:00,Chevrolet,Q29570
+57697,citi,ATM Geauga Credit Union,,Orwell,OH,44076,US,,,,Citibank,Q857063
+42665,citi,ATM Circle K,,Orwell,OH,44076,US,,,,Citibank,Q857063
+83561,citi,ATM THE MIDDLEFIELD BANKING COMPANY,,Orwell,OH,44076,US,,,,Citibank,Q857063
+40c3475e-7727-4e47-8f62-18aafd0dcf90,dairy_queen_us,6 S Maple St,,Orwell,OH,44076,US,+1 440-437-6373,https://www.dairyqueen.com/locations/oh/orwell/6-s-maple-st/11731,,DQ Grill & Chill,Q1141226
+6078,dollar_general,Dollar General,,Orwell,OH,44076,US,+1 440-462-0770,https://www.dollargeneral.com/store-directory/oh/orwell/6078,Mo-Su 08:00-22:00,Dollar General,Q145168
+2403,dominos_pizza_us,Domino's Pizza,,Orwell,OH,44076,US,+1 440-437-3030,https://pizza.dominos.com/ohio/orwell/25-emain-street,Mo-Th 10:30-24:00; Fr-Sa 10:30-01:00; Su 10:30-24:00,Domino's,Q839466
+24728,family_dollar_us,FAMILY DOLLAR #4728,,Orwell,OH,44076,US,+1 380-444-3701,https://www.familydollar.com/locations/oh/orwell/24728/,Mo-Su 08:00-21:00,Family Dollar,Q5433101
+10114,huntingtonbank,Orwell ,,Orwell,OH,44076,US,+1 440-437-5181,https://www.huntington.com/Community/branch-info?locationId=10114,Mo-Th 09:00-16:00; Fr 09:00-17:00; Sa 09:00-12:00; Su 00:00-00:00,Huntington Bank,Q798819
+10005528,shell,15 E MAIN ST,,ORWELL,OH,44076,US,+1 440-437-8500,https://find.shell.com/us/fuel/10005528-15-e-main-st,24/7,Shell,Q110716465
+0503640500,sunoco_us,Sunoco,,ORWELL,OH,44076,US,+1 440-437-2230,,Mo-Su 06:00-23:00,Sunoco,Q1423218
+2354,true_value_us,Davis True Value Hardware,,Orwell,OH,44076,US,+1 440-437-6512,http://www.truevalue.com/davisorwell,,True Value,Q7847545
+1376339,usps,ORWELL,,ORWELL,OH,44076,US,+1 440-437-6133,,"Mo-Fr 09:00-12:30,13:30-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
+4407600000,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,47 S MAPLE ST,ORWELL,OH,44076,US,,,,United States Postal Service,Q668687
+4407600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,47 S MAPLE ST,ORWELL,OH,44076,US,,,,United States Postal Service,Q668687
+4407600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,47 S MAPLE ST,ORWELL,OH,44076,US,,,,United States Postal Service,Q668687
+,visa,,,ORWELL,OH,44076,US,,,,,
+,visa,,,ORWELL,OH,44076,US,,,,,
+,visa,,,ORWELL,OH,44076,US,,,,,
+,visa,,,ORWELL,OH,44076,US,,,,,
+,visa,,,ORWELL,OH,44076,US,,,,,
+,visa,,,ORWELL,OH,44076,US,,,,,
+,visa,,,ORWELL,OH,44076,US,,,,,
+,visa,,,ORWELL,OH,44076,US,,,,,
+,visa,,,ORWELL,OH,44076,US,,,,,
+,visa,,,ORWELL,OH,44076,US,,,,,
+,visa,,,ORWELL,OH,44076,US,,,,,
+,visa,,,ORWELL,OH,44076,US,,,,,
+,visa,,,ORWELL,OH,44076,US,,,,,
+,visa,,,ORWELL,OH,44076,US,,,,,
+,visa,,,ORWELL,OH,44076,US,,,,,
+,visa,,,ORWELL,OH,44076,US,,,,,
+9517ad327f310c5f9eabd9cf1730da81,western_union,DOLLAR GENERAL #6078,,Orwell,OH,44076,US,+1 440-462-0770,https://location.westernunion.com/us/oh/orwell/9517ad327f310c5f9eabd9cf1730da81,Mo-Su 08:00-22:00,Western Union,Q861042

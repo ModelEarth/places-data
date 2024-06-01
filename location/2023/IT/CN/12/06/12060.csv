@@ -1,12 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-71968663,moneygram,POSTE ITALIANE,,NOVELLO,CN,,IT,173731156,,Mo-Fr 08:20-13:45; Sa 08:20-12:45; Su 00:00-24:00,MoneyGram,Q1944412
-71972358,moneygram,POSTE ITALIANE,,MAGLIANO ALPI,CN,,IT,17466120,,Mo-Fr 08:20-13:45; Sa 08:20-12:45; Su 00:00-24:00,MoneyGram,Q1944412
-T08956,q8_italia,Q8,,BOSSOLASCO,CN,,IT,,,,Q8,Q1634762
-,visa,,,MONDOVI',CN,,IT,,,,,
-,visa,,,DOGLIANI,CN,,IT,,,,,
-,visa,,,GALLO,CN,,IT,,,,,
-,visa,,,BOSSOLASCO,CN,,IT,,,,,
-,visa,,,BOSSOLASCO,CN,,IT,,,,,
-,visa,,,ALBA,CN,,IT,,,,,
-df0b5f79b9d0b213feabe48456c75cba,western_union,TARDITI DANIELE,,Murazzano,CUNEO,,IT,+39 0173 791275,https://location.westernunion.com/it/cuneo/murazzano/df0b5f79b9d0b213feabe48456c75cba,Mo-Sa 09:00-19:00; Su 09:00-12:00,Western Union,Q861042
-c3389c238940417dd8f6ca04ab88cbee,western_union,DESTEFANIS RICCARDO,,Farigliano,CUNEO,,IT,+39 0173 737018,https://location.westernunion.com/it/cuneo/farigliano/c3389c238940417dd8f6ca04ab88cbee,Mo-Tu 08:00-20:00; We 08:00-19:00; Th-Sa 08:00-20:00; Su 08:00-14:00,Western Union,Q861042
+71968663,moneygram,POSTE ITALIANE,,NOVELLO,CN,12060,IT,173731156,,Mo-Fr 08:20-13:45; Sa 08:20-12:45; Su 00:00-24:00,MoneyGram,Q1944412
+71972358,moneygram,POSTE ITALIANE,,MAGLIANO ALPI,CN,12060,IT,17466120,,Mo-Fr 08:20-13:45; Sa 08:20-12:45; Su 00:00-24:00,MoneyGram,Q1944412
+T08956,q8_italia,Q8,,BOSSOLASCO,CN,12060,IT,,,,Q8,Q1634762
+,visa,,,MONDOVI',CN,12060,IT,,,,,
+,visa,,,DOGLIANI,CN,12060,IT,,,,,
+,visa,,,GALLO,CN,12060,IT,,,,,
+,visa,,,BOSSOLASCO,CN,12060,IT,,,,,
+,visa,,,BOSSOLASCO,CN,12060,IT,,,,,
+,visa,,,ALBA,CN,12060,IT,,,,,
+df0b5f79b9d0b213feabe48456c75cba,western_union,TARDITI DANIELE,,Murazzano,CUNEO,12060,IT,+39 0173 791275,https://location.westernunion.com/it/cuneo/murazzano/df0b5f79b9d0b213feabe48456c75cba,Mo-Sa 09:00-19:00; Su 09:00-12:00,Western Union,Q861042
+c3389c238940417dd8f6ca04ab88cbee,western_union,DESTEFANIS RICCARDO,,Farigliano,CUNEO,12060,IT,+39 0173 737018,https://location.westernunion.com/it/cuneo/farigliano/c3389c238940417dd8f6ca04ab88cbee,Mo-Tu 08:00-20:00; We 08:00-19:00; Th-Sa 08:00-20:00; Su 08:00-14:00,Western Union,Q861042

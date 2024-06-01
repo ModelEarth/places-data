@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1003225,dia_es,,,Villamartín,,,ES,,,Mo-Sa 09:00-21:30,Dia,Q925132
-72456602_001-renault,renault,"AUTOMOVILES TINAJERO, S.L.",,VILLAMARTIN,,,ES,+34 956 73 02 53,,,Renault,Q6686
-72456602_001-dacia,renault,"AUTOMOVILES TINAJERO, S.L.",,VILLAMARTIN,,,ES,+34 956 73 02 53,,,Dacia,Q27460
+1003225,dia_es,,,Villamartín,,11650,ES,,,Mo-Sa 09:00-21:30,Dia,Q925132
+72456602_001-renault,renault,"AUTOMOVILES TINAJERO, S.L.",,VILLAMARTIN,,11650,ES,+34 956 73 02 53,,,Renault,Q6686
+72456602_001-dacia,renault,"AUTOMOVILES TINAJERO, S.L.",,VILLAMARTIN,,11650,ES,+34 956 73 02 53,,,Dacia,Q27460

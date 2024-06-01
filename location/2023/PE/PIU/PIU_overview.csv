@@ -1,51 +1,51 @@
 City,Place Name,Zipcode,Name
-Piura,adidas,,unknown,"adidas Store Piura, Real Plaza"
-Piura,mercedes_benz,,unknown,DIVEIMPORT S.A.
-Piura,nissan_europe,,unknown,SAN ANTONIO PIURA
-Talara,nissan_europe,,unknown,SAN ANTONIO TALARA
-TACNA,visa,,unknown,unknown
-CUSCO,visa,,unknown,unknown
-URUBAMBA,visa,,unknown,unknown
-OLLANTAYTAMBO,visa,,unknown,unknown
-MACHUPICCHU,visa,,unknown,unknown
-OXAPAMPA,visa,,unknown,unknown
-PIURA,visa,,unknown,unknown
-SIHUAS,visa,,unknown,unknown
-UTCUBAMBA,visa,,unknown,unknown
-HUANCABAMBA,visa,,unknown,unknown
-PACAIPAMPA,visa,,unknown,unknown
-AYABACA,visa,,unknown,unknown
-SALITRAL,visa,,unknown,unknown
-PAIMAS,visa,,unknown,unknown
-MORROPÓN,visa,,unknown,unknown
-CHULUCANAS,visa,,unknown,unknown
-LAS LOMAS,visa,,unknown,unknown
-TAMBOGRANDE,visa,,unknown,unknown
-CASTILLA,visa,,unknown,unknown
-27 DE OCTUBRE,visa,,unknown,unknown
-VEINTISÉIS DE OCTUBRE,visa,,unknown,unknown
-QUERECOTILLO,visa,,unknown,unknown
-CATACAOS,visa,,unknown,unknown
-SULLANA,visa,,unknown,unknown
-LA UNIÓN,visa,,unknown,unknown
-BELLAVISTA DE LA UNION,visa,,unknown,unknown
-VICE,visa,,unknown,unknown
-SECHURA,visa,,unknown,unknown
-IGNACIO ESCUDERO,visa,,unknown,unknown
-MÁNCORA,visa,,unknown,unknown
-PAITA,visa,,unknown,unknown
-PARIÑAS,visa,,unknown,unknown
-Talara,western_union,,unknown,CASA DE CAMBIO TERRONES
-Paita,western_union,,unknown,CMAC PAITA - PAITA
-Sechura,western_union,,unknown,CAJA SULLANA   OF ESPECIAL SECHURA
-Piura,western_union,,unknown,AG. PLAZA DEL SOL PIURA CENTRO
-Sullana,western_union,,unknown,CAJA SULLANA   OF ESPECIAL STA ROSA
-La Union,western_union,,unknown,CMAC HUANCAYO AG  LA UNION PIURA
-Bellavista,western_union,,unknown,PREPAGO  SERVICIOS GENERALES MATHEO
-Chulucanas,western_union,,unknown,CMAC HUANCAYO AG  CHULUCANAS
-Castilla,western_union,,unknown,CMAC HUANCAYO AG  CASTILLA PIURA
-Tambogrande,western_union,,unknown,EMPRESA DE CREDITO ALTERNATIVA TAMBOGRAN
-Ayabaca,western_union,,unknown,NORANDINO OF MONTERO
-Morropon,western_union,,unknown,EMPRESA DE CREDITO ALTERNATIVA MORROPON
-Huancabamba,western_union,,unknown,FIN CONFIANZA AG HUARMACA
-Aplao,western_union,,unknown,CAJA LOS ANDES AG APLAO
+Piura,adidas,"=""20001""","adidas Store Piura, Real Plaza"
+Piura,mercedes_benz,"=""20008""",DIVEIMPORT S.A.
+Piura,nissan_europe,"=""73""",SAN ANTONIO PIURA
+Talara,nissan_europe,"=""73""",SAN ANTONIO TALARA
+TACNA,visa,"=""230101""",unknown
+CUSCO,visa,unknown,unknown
+URUBAMBA,visa,unknown,unknown
+OLLANTAYTAMBO,visa,unknown,unknown
+MACHUPICCHU,visa,unknown,unknown
+OXAPAMPA,visa,"=""190306""",unknown
+PIURA,visa,unknown,unknown
+SIHUAS,visa,"=""021901""",unknown
+UTCUBAMBA,visa,"=""010701""",unknown
+HUANCABAMBA,visa,unknown,unknown
+PACAIPAMPA,visa,unknown,unknown
+AYABACA,visa,unknown,unknown
+SALITRAL,visa,unknown,unknown
+PAIMAS,visa,unknown,unknown
+MORROPÓN,visa,unknown,unknown
+CHULUCANAS,visa,unknown,unknown
+LAS LOMAS,visa,unknown,unknown
+TAMBOGRANDE,visa,unknown,unknown
+CASTILLA,visa,unknown,unknown
+27 DE OCTUBRE,visa,unknown,unknown
+VEINTISÉIS DE OCTUBRE,visa,unknown,unknown
+QUERECOTILLO,visa,unknown,unknown
+CATACAOS,visa,unknown,unknown
+SULLANA,visa,unknown,unknown
+LA UNIÓN,visa,unknown,unknown
+BELLAVISTA DE LA UNION,visa,unknown,unknown
+VICE,visa,unknown,unknown
+SECHURA,visa,unknown,unknown
+IGNACIO ESCUDERO,visa,unknown,unknown
+MÁNCORA,visa,unknown,unknown
+PAITA,visa,unknown,unknown
+PARIÑAS,visa,unknown,unknown
+Talara,western_union,unknown,CASA DE CAMBIO TERRONES
+Paita,western_union,"=""20700""",CMAC PAITA - PAITA
+Sechura,western_union,"=""20690""",CAJA SULLANA   OF ESPECIAL SECHURA
+Piura,western_union,"=""PERU44""",AG. PLAZA DEL SOL PIURA CENTRO
+Sullana,western_union,"=""20100""",CAJA SULLANA   OF ESPECIAL STA ROSA
+La Union,western_union,"=""10620""",CMAC HUANCAYO AG  LA UNION PIURA
+Bellavista,western_union,"=""06815""",PREPAGO  SERVICIOS GENERALES MATHEO
+Chulucanas,western_union,"=""20300""",CMAC HUANCAYO AG  CHULUCANAS
+Castilla,western_union,"=""20002""",CMAC HUANCAYO AG  CASTILLA PIURA
+Tambogrande,western_union,unknown,EMPRESA DE CREDITO ALTERNATIVA TAMBOGRAN
+Ayabaca,western_union,"=""20540""",NORANDINO OF MONTERO
+Morropon,western_union,"=""20310""",EMPRESA DE CREDITO ALTERNATIVA MORROPON
+Huancabamba,western_union,"=""19240""",FIN CONFIANZA AG HUARMACA
+Aplao,western_union,"=""04605""",CAJA LOS ANDES AG APLAO

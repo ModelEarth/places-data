@@ -1,34 +1,40 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-206454,bluerhino,Rite Aid #01621,,Attica,NY,,US,+1 585-591-0945,,,Blue Rhino,Q65681213
-163430,bluerhino,Attica Ace Hardware #10128,,Attica,NY,,US,+1 585-591-0646,,,Blue Rhino,Q65681213
-170812,bluerhino,BenGo's Express Mart,,Attica,NY,,US,+1 585-708-5070,,,Blue Rhino,Q65681213
-5800,burgerking,Burger King,,Attica,NY,,US,+1 585-505-8782,https://www.bk.com/store-locator/store/restaurant_3254,Mo-Th 07:00-22:00; Fr-Sa 07:00-23:00; Su 07:00-22:00,Burger King,Q177054
-33467,citi,ATM 7ELEVEN-FCTI,,Attica,NY,,US,,,,Citibank,Q857063
-30122,h_r_block,H&R Block,,Attica,NY,,US,+1 585-591-2288,https://www.hrblock.com/local-tax-offices/new-york/attica/190-e-main-st/30122/,,H&R Block,Q5627799
-4898,mightyflame,TOPS MARKET #277,,ATTICA,NY,,US,+1 585-591-8092,,,Mighty Flame,
-01621,rite_aid_us,Rite Aid #01621 Attica,,Attica,NY,,US,+1 585-591-0945,https://locations2.riteaid.com.yext-cdn.com/ny/attica/153-prospect-street.html,Mo-Sa 08:00-21:00; Su 09:00-20:00,Rite Aid,Q3433273
-35103,seven_eleven_ca_us,7-11 Str   91 Market St,,Attica,NY,,US,+1 585-591-1733,https://www.7-eleven.com/locations/ny/attica/91-market-st-35103,,7-Eleven,Q259340
-0268095700,sunoco_us,Sunoco,,ATTICA,NY,,US,+1 585-708-5070,,Mo-Sa 05:00-21:00; Su 06:00-21:00,Sunoco,Q1423218
-277,tops,Tops,150 Prospect Street,Attica,NY,,US,+1 585-591-8092,,,Tops,Q7825137
-1353626,usps,ATTICA,,ATTICA,NY,,US,+1 585-591-0900,,"Mo-Fr 09:00-13:00,14:00-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
-1401100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,18 MARKET ST,ATTICA,NY,,US,,,,United States Postal Service,Q668687
-1401100004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,35 MAIN ST,ATTICA,NY,,US,,,,United States Postal Service,Q668687
-1401100014,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,76 MAIN ST,ATTICA,NY,,US,,,,United States Postal Service,Q668687
-1401100016,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,76 MAIN ST,ATTICA,NY,,US,,,,United States Postal Service,Q668687
-1401100019,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,76 MAIN ST,ATTICA,NY,,US,,,,United States Postal Service,Q668687
-1401100022,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,76 MAIN ST,ATTICA,NY,,US,,,,United States Postal Service,Q668687
-1401100018,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,221 MAIN ST,ATTICA,NY,,US,,,,United States Postal Service,Q668687
-1401100009,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,150 PROSPECT ST,ATTICA,NY,,US,,,,United States Postal Service,Q668687
-,visa,,,ATTICA,NY,,US,,,,,
-,visa,,,ATTICA,NY,,US,,,,,
-,visa,,,ATTICA,NY,,US,,,,,
-,visa,,,ATTICA,NY,,US,,,,,
-,visa,,,ATTICA,NY,,US,,,,,
-,visa,,,ATTICA,NY,,US,,,,,
-,visa,,,ATTICA,NY,,US,,,,,
-,visa,,,ATTICA,NY,,US,,,,,
-,visa,,,ATTICA,NY,,US,,,,,
-,visa,,,ATTICA,NY,,US,,,,,
-,visa,,,ATTICA,NY,,US,,,,,
-,visa,,,ATTICA,NY,,US,,,,,
-5bf16382c8cc745abfe3bddb8abd6f54,western_union,7-ELEVEN #35103,,Attica,NY,,US,+1 585-591-1733,https://location.westernunion.com/us/ny/attica/5bf16382c8cc745abfe3bddb8abd6f54,,Western Union,Q861042
+10128,ace_hardware,Attica Ace Hardware,,Attica,NY,14011,US,+1 585-591-0646,,Mo-Fr 08:00-20:00; Sa 08:00-17:00; Su 10:00-13:00,Ace Hardware,Q4672981
+206454,bluerhino,Rite Aid #01621,,Attica,NY,14011,US,+1 585-591-0945,,,Blue Rhino,Q65681213
+163430,bluerhino,Attica Ace Hardware #10128,,Attica,NY,14011,US,+1 585-591-0646,,,Blue Rhino,Q65681213
+170812,bluerhino,BenGo's Express Mart,,Attica,NY,14011,US,+1 585-708-5070,,,Blue Rhino,Q65681213
+5800,burgerking,Burger King,,Attica,NY,14011,US,+1 585-505-8782,https://www.bk.com/store-locator/store/restaurant_3254,Mo-Th 07:00-22:00; Fr-Sa 07:00-23:00; Su 07:00-22:00,Burger King,Q177054
+33467,citi,ATM 7ELEVEN-FCTI,,Attica,NY,14011,US,,,,Citibank,Q857063
+10405,dollar_general,Dollar General,,Attica,NY,14011,US,+1 585-547-0157,https://www.dollargeneral.com/store-directory/ny/attica/10405,Mo-Su 08:00-21:00,Dollar General,Q145168
+21687,family_dollar_us,FAMILY DOLLAR #1687,,Attica,NY,14011,US,+1 585-300-2085,https://www.familydollar.com/locations/ny/attica/21687/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+30122,h_r_block,H&R Block,,Attica,NY,14011,US,+1 585-591-2288,https://www.hrblock.com/local-tax-offices/new-york/attica/190-e-main-st/30122/,,H&R Block,Q5627799
+4898,mightyflame,TOPS MARKET #277,,ATTICA,NY,14011,US,+1 585-591-8092,,,Mighty Flame,
+01621,rite_aid_us,Rite Aid #01621 Attica,,Attica,NY,14011,US,+1 585-591-0945,https://locations2.riteaid.com.yext-cdn.com/ny/attica/153-prospect-street.html,Mo-Sa 08:00-21:00; Su 09:00-20:00,Rite Aid,Q3433273
+35103,seven_eleven_ca_us,7-11 Str   91 Market St,,Attica,NY,14011,US,+1 585-591-1733,https://www.7-eleven.com/locations/ny/attica/91-market-st-35103,,7-Eleven,Q259340
+0268095700,sunoco_us,Sunoco,,ATTICA,NY,14011,US,+1 585-708-5070,,Mo-Sa 05:00-21:00; Su 06:00-21:00,Sunoco,Q1423218
+277,tops,Tops,150 Prospect Street,Attica,NY,14011,US,+1 585-591-8092,,,Tops,Q7825137
+1353626,usps,ATTICA,,ATTICA,NY,14011,US,+1 585-591-0900,,"Mo-Fr 09:00-13:00,14:00-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
+1401100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,18 MARKET ST,ATTICA,NY,14011,US,,,,United States Postal Service,Q668687
+1401100004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,35 MAIN ST,ATTICA,NY,14011,US,,,,United States Postal Service,Q668687
+1401100014,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,76 MAIN ST,ATTICA,NY,14011,US,,,,United States Postal Service,Q668687
+1401100016,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,76 MAIN ST,ATTICA,NY,14011,US,,,,United States Postal Service,Q668687
+1401100019,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,76 MAIN ST,ATTICA,NY,14011,US,,,,United States Postal Service,Q668687
+1401100022,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,76 MAIN ST,ATTICA,NY,14011,US,,,,United States Postal Service,Q668687
+1401100018,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,221 MAIN ST,ATTICA,NY,14011,US,,,,United States Postal Service,Q668687
+1401100009,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,150 PROSPECT ST,ATTICA,NY,14011,US,,,,United States Postal Service,Q668687
+,visa,,,ATTICA,NY,14011,US,,,,,
+,visa,,,ATTICA,NY,14011,US,,,,,
+,visa,,,ATTICA,NY,14011,US,,,,,
+,visa,,,ATTICA,NY,14011,US,,,,,
+,visa,,,ATTICA,NY,14011,US,,,,,
+,visa,,,ATTICA,NY,14011,US,,,,,
+,visa,,,ATTICA,NY,14011,US,,,,,
+,visa,,,ATTICA,NY,14011,US,,,,,
+,visa,,,ATTICA,NY,14011,US,,,,,
+,visa,,,ATTICA,NY,14011,US,,,,,
+,visa,,,ATTICA,NY,14011,US,,,,,
+,visa,,,ATTICA,NY,14011,US,,,,,
+,visa,,,ATTICA,NY,14011,US,,,,,
+79f852fb800898e2a4fbedc061ff60bf,western_union,RITE AID #1621,,Attica,NY,14011,US,+1 585-591-0945,https://location.westernunion.com/us/ny/attica/79f852fb800898e2a4fbedc061ff60bf,Mo-Fr 09:00-21:00; Sa 10:00-20:00; Su 10:00-19:00,Western Union,Q861042
+cb5fd59f12ac7e17e89e31dec857ffd6,western_union,TOPS MARKETS #277,,Attica,NY,14011,US,+1 585-591-8092,https://location.westernunion.com/us/ny/attica/cb5fd59f12ac7e17e89e31dec857ffd6,Mo-Sa 08:00-19:00; Su 08:00-18:00,Western Union,Q861042
+5bf16382c8cc745abfe3bddb8abd6f54,western_union,7-ELEVEN #35103,,Attica,NY,14011,US,+1 585-591-1733,https://location.westernunion.com/us/ny/attica/5bf16382c8cc745abfe3bddb8abd6f54,,Western Union,Q861042

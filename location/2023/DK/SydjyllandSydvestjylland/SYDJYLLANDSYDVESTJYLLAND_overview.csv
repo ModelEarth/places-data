@@ -1,9 +1,9 @@
 City,Place Name,Zipcode,Name
-Sønderborg,mercedes_benz,,unknown,Bent Pedersen AS
-Rødekro,mercedes_benz,,unknown,P. Christensen A/S
-Esbjerg Ø,mercedes_benz,,unknown,Bent Pedersen AS
-Varde,mercedes_benz,,unknown,Bent Pedersen AS
-Kolding,mercedes_benz,,unknown,P. Christensen A/S
-Padborg,mercedes_benz,,unknown,P. Christensen A/S
-Kolding,smart,,unknown,P. Christensen A/S
-Esbjerg Ø,smart,,unknown,Bent Pedersen AS
+Sønderborg,mercedes_benz,"=""6400""",Bent Pedersen AS
+Rødekro,mercedes_benz,"=""6230""",P. Christensen A/S
+Esbjerg Ø,mercedes_benz,"=""6705""",Bent Pedersen AS
+Varde,mercedes_benz,"=""6800""",Bent Pedersen AS
+Kolding,mercedes_benz,"=""6000""",P. Christensen A/S
+Padborg,mercedes_benz,"=""6330""",P. Christensen A/S
+Kolding,smart,"=""6000""",P. Christensen A/S
+Esbjerg Ø,smart,"=""6705""",Bent Pedersen AS

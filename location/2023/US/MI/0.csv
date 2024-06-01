@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-,visa,,,BRIDGETON,MI,,US,,,,,
-,visa,,,DETROIT,MI,,US,,,,,
-,visa,,,DETROIT,MI,,US,,,,,
-,visa,,,DETROIT,MI,,US,,,,,
-,visa,,,FLINT,MI,,US,,,,,
-,visa,,,FLOWERVILLE,MI,,US,,,,,
+,visa,,,BRIDGETON,MI,0,US,,,,,
+,visa,,,DETROIT,MI,0,US,,,,,
+,visa,,,DETROIT,MI,0,US,,,,,
+,visa,,,DETROIT,MI,0,US,,,,,
+,visa,,,FLINT,MI,0,US,,,,,
+,visa,,,FLOWERVILLE,MI,0,US,,,,,

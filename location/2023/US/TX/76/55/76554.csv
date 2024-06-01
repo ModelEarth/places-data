@@ -1,11 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-205567,bluerhino,Cefco #0049,,Little River-Academy,TX,,US,+1 254-982-4986,,,Blue Rhino,Q65681213
-https://local.fedex.com/#25230632,fedex,,,Little River,TX,,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/little-river/tplbc,,FedEx,Q459477
-1370643,usps,LITTLE RIVER ACADEMY,,LITTLE RIVER ACADEMY,TX,,US,+1 254-982-4411,,"Mo-Fr 08:30-11:30,12:00-15:30; Sa 08:30-09:30",United States Postal Service,Q668687
-7655400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,106 N EVANS ST,LTL RVR ACAD,TX,,US,,,,United States Postal Service,Q668687
-7655400005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,106 N EVANS ST,LTL RVR ACAD,TX,,US,,,,United States Postal Service,Q668687
-,visa,,,LITTLE RIVER,TX,,US,,,,,
-,visa,,,LITTLE RIVER,TX,,US,,,,,
-,visa,,,LITTLE RIVER,TX,,US,,,,,
-,visa,,,LITTLE RIVER ACADEMY,TX,,US,,,,,
-,visa,,,LITTLE RIVER ACADEMY,TX,,US,,,,,
+205567,bluerhino,Cefco #0049,,Little River-Academy,TX,76554,US,+1 254-982-4986,,,Blue Rhino,Q65681213
+13374,dollar_general,Dollar General,,Little River Academy,TX,76554,US,+1 254-268-8580,https://www.dollargeneral.com/store-directory/tx/little-river-academy/13374,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25230632,fedex,,,Little River,TX,76554,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/little-river/tplbc,,FedEx,Q459477
+1370643,usps,LITTLE RIVER ACADEMY,,LITTLE RIVER ACADEMY,TX,76554,US,+1 254-982-4411,,"Mo-Fr 08:30-11:30,12:00-15:30; Sa 08:30-09:30",United States Postal Service,Q668687
+7655400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,106 N EVANS ST,LTL RVR ACAD,TX,76554,US,,,,United States Postal Service,Q668687
+7655400005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,106 N EVANS ST,LTL RVR ACAD,TX,76554,US,,,,United States Postal Service,Q668687
+,visa,,,LITTLE RIVER,TX,76554,US,,,,,
+,visa,,,LITTLE RIVER,TX,76554,US,,,,,
+,visa,,,LITTLE RIVER,TX,76554,US,,,,,
+,visa,,,LITTLE RIVER ACADEMY,TX,76554,US,,,,,
+,visa,,,LITTLE RIVER ACADEMY,TX,76554,US,,,,,
+,visa,,,LITTLE RIVER ACADEMY,TX,76554,US,,,,,
+9ad757c9769d15c263795da7995337a1,western_union,DOLLAR GENERAL #13374,,Little River Academy,TX,76554,US,+1 254-268-8580,https://location.westernunion.com/us/tx/little-river-academy/9ad757c9769d15c263795da7995337a1,Mo-Su 08:00-22:00,Western Union,Q861042

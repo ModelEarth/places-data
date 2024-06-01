@@ -1,21 +1,24 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-137903,bluerhino,The Corner Store,,Battle Lake,MN,,US,+1 218-495-2565,,,Blue Rhino,Q65681213
-140354,bluerhino,Ben's Bait Shop,,Battle Lake,MN,,US,+1 218-864-5596,,,Blue Rhino,Q65681213
-9134,cenex,Lakes Community Cooperative,,Battle Lake,MN,,US,+1 218-864-5574,,24/7,Cenex,Q62127191
-https://www.edwardjones.com/us-en/financial-advisor/mackenzie-provost,edwardjones,MacKenzie Provost,,Battle Lake,MN,,US,+1 218-862-2888,https://www.edwardjones.com/us-en/financial-advisor/mackenzie-provost,Mo-Th 08:30-16:30; Fr 08:30-15:00,Edward Jones,Q5343830
-https://stations.sinclairoil.com/mn/battle-lake/420-s-lake-ave,sinclair_us,Sinclair Gas Station,,Battle Lake,MN,,US,+1 218-864-5221,https://stations.sinclairoil.com/mn/battle-lake/420-s-lake-ave,Mo-Sa 07:00-19:00; Su 07:00-18:00,Sinclair,Q1290900
-1354211,usps,BATTLE LAKE,,BATTLE LAKE,MN,,US,+1 218-864-8962,,"Mo-Fr 09:00-11:30,13:00-16:00; Sa 09:00-09:30",United States Postal Service,Q668687
-5651500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,116 N LAKE AVE,BATTLE LAKE,MN,,US,,,,United States Postal Service,Q668687
-5651500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,116 N LAKE AVE,BATTLE LAKE,MN,,US,,,,United States Postal Service,Q668687
-5651500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,116 N LAKE AVE,BATTLE LAKE,MN,,US,,,,United States Postal Service,Q668687
-,visa,,,BATTLE LAKE,MN,,US,,,,,
-,visa,,,BATTLE LAKE,MN,,US,,,,,
-,visa,,,BATTLE LAKE,MN,,US,,,,,
-,visa,,,BATTLE LAKE,MN,,US,,,,,
-,visa,,,BATTLE LAKE,MN,,US,,,,,
-,visa,,,BATTLE LAKE,MN,,US,,,,,
-,visa,,,BATTLE LAKE,MN,,US,,,,,
-,visa,,,BATTLE LAKE,MN,,US,,,,,
-,visa,,,AMOR,MN,,US,,,,,
-,visa,,,BATTLE LAKE,MN,,US,,,,,
-,visa,,,BATTLE LAKE,MN,,US,,,,,
+137903,bluerhino,The Corner Store,,Battle Lake,MN,56515,US,+1 218-495-2565,,,Blue Rhino,Q65681213
+140354,bluerhino,Ben's Bait Shop,,Battle Lake,MN,56515,US,+1 218-864-5596,,,Blue Rhino,Q65681213
+9134,cenex,Lakes Community Cooperative,,Battle Lake,MN,56515,US,+1 218-864-5574,,24/7,Cenex,Q62127191
+59c233b3-31e8-4d97-9d01-f2fa17a03a02,dairy_queen_us,301 Lake Ave S,,Battle Lake,MN,56515,US,+1 218-864-5288,https://www.dairyqueen.com/locations/mn/battle-lake/301-lake-ave-s/1320,,DQ Grill & Chill,Q1141226
+15641,dollar_general,Dollar General,,Battle Lake,MN,56515,US,+1 218-282-5290,https://www.dollargeneral.com/store-directory/mn/battle-lake/15641,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://www.edwardjones.com/us-en/financial-advisor/mackenzie-provost,edwardjones,MacKenzie Provost,,Battle Lake,MN,56515,US,+1 218-862-2888,https://www.edwardjones.com/us-en/financial-advisor/mackenzie-provost,Mo-Th 08:30-16:30; Fr 08:30-15:00,Edward Jones,Q5343830
+https://stations.sinclairoil.com/mn/battle-lake/420-s-lake-ave,sinclair_us,Sinclair Gas Station,,Battle Lake,MN,56515,US,+1 218-864-5221,https://stations.sinclairoil.com/mn/battle-lake/420-s-lake-ave,Mo-Sa 07:00-19:00; Su 07:00-18:00,Sinclair,Q1290900
+1354211,usps,BATTLE LAKE,,BATTLE LAKE,MN,56515,US,+1 218-864-8962,,"Mo-Fr 09:00-11:30,13:00-16:00; Sa 09:00-09:30",United States Postal Service,Q668687
+5651500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,116 N LAKE AVE,BATTLE LAKE,MN,56515,US,,,,United States Postal Service,Q668687
+5651500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,116 N LAKE AVE,BATTLE LAKE,MN,56515,US,,,,United States Postal Service,Q668687
+5651500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,116 N LAKE AVE,BATTLE LAKE,MN,56515,US,,,,United States Postal Service,Q668687
+,visa,,,BATTLE LAKE,MN,56515,US,,,,,
+,visa,,,BATTLE LAKE,MN,56515,US,,,,,
+,visa,,,BATTLE LAKE,MN,56515,US,,,,,
+,visa,,,BATTLE LAKE,MN,56515,US,,,,,
+,visa,,,BATTLE LAKE,MN,56515,US,,,,,
+,visa,,,BATTLE LAKE,MN,56515,US,,,,,
+,visa,,,BATTLE LAKE,MN,56515,US,,,,,
+,visa,,,BATTLE LAKE,MN,56515,US,,,,,
+,visa,,,AMOR,MN,56515,US,,,,,
+,visa,,,BATTLE LAKE,MN,56515,US,,,,,
+,visa,,,BATTLE LAKE,MN,56515,US,,,,,
+b58633cb402a1d7083bfd251bd35fc2e,western_union,DOLLAR GENERAL #15641,,Battle Lake,MN,56515,US,+1 218-282-5290,https://location.westernunion.com/us/mn/battle-lake/b58633cb402a1d7083bfd251bd35fc2e,Mo-Su 08:00-22:00,Western Union,Q861042

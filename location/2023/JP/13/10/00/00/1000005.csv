@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-9923758,hugo_boss,BOSS Menswear Shop,,Tokyo,13,,JP,+81 3-3201-2620,https://www.hugoboss.com/us/storedetail?storeid=9923758,Mo-Su 10:00-20:00,Hugo Boss,Q491627
-181ab6bf-8c46-43fa-a46c-765a90af1cf2,travelex,Tokyo Station JR EAST Travel Service Center,"C/O JR EAST Travel Service Center JR Tokyo Station, Marunouchi North Exit  1-9-1 Marunouchi, Chiyoda-ku, 100-0005","Chiyoda-ku,",Tokyo,,JP,+81 3-5220-4311,tokyo-station-jr-east-travel-service-center/6098,,Travelex,Q2337964
-,visa,,,CHIYODA-KU,TOKYO,,JP,,,,,
-,visa,,,CHIYODA-KU,TOKYO,,JP,,,,,
-,visa,,,CHIYODA-KU,TOKYO,,JP,,,,,
+9923758,hugo_boss,BOSS Menswear Shop,,Tokyo,13,1000005,JP,+81 3-3201-2620,https://www.hugoboss.com/us/storedetail?storeid=9923758,Mo-Su 10:00-20:00,Hugo Boss,Q491627
+181ab6bf-8c46-43fa-a46c-765a90af1cf2,travelex,Tokyo Station JR EAST Travel Service Center,"C/O JR EAST Travel Service Center JR Tokyo Station, Marunouchi North Exit  1-9-1 Marunouchi, Chiyoda-ku, 100-0005","Chiyoda-ku,",Tokyo,1000005,JP,+81 3-5220-4311,tokyo-station-jr-east-travel-service-center/6098,,Travelex,Q2337964
+,visa,,,CHIYODA-KU,TOKYO,1000005,JP,,,,,
+,visa,,,CHIYODA-KU,TOKYO,1000005,JP,,,,,
+,visa,,,CHIYODA-KU,TOKYO,1000005,JP,,,,,

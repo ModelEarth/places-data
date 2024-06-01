@@ -1,17 +1,21 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-178304,bluerhino,Food Fair,,Appleton City,MO,,US,+1 660-476-2131,,,Blue Rhino,Q65681213
-203680,bluerhino,CASEY'S GENERAL STORE #1096,,Appleton City,MO,,US,+1 660-476-2126,,,Blue Rhino,Q65681213
-45415,citi,ATM COMMUNITY FIRST BANK,,Appleton City,MO,,US,,,,Citibank,Q857063
-Motorcraft2457USAEnglish,ford,Zink Motor Co Inc,,Missouri,MO,,US,+1 660-476-5533,,,Ford,Q44294
-https://www.ford.com/dealerships/dealer-details/mo/appleton-city/zink-motor-co-inc/,ford_dealers_us,Zink Motor Co Inc,,Appleton City,MO,,US,+1 660-476-3088,https://www.ford.com/dealerships/dealer-details/mo/appleton-city/zink-motor-co-inc/,,Ford Motor Company,Q44294
-1353200,usps,APPLETON CITY,,APPLETON CITY,MO,,US,+1 660-476-5454,,"Mo-Fr 09:00-12:00,14:00-16:00; Sa 08:15-10:30",United States Postal Service,Q668687
-6472400005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,119 W 4TH ST,APPLETON CITY,MO,,US,,,,United States Postal Service,Q668687
-6472400009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,119 W 4TH ST,APPLETON CITY,MO,,US,,,,United States Postal Service,Q668687
-6472400007,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,119 W 4TH ST,APPLETON CITY,MO,,US,,,,United States Postal Service,Q668687
-6472400006,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,118 E 4TH ST,APPLETON CITY,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,LIBERAL,MO,,US,,,,,
-,visa,,,LIBERAL,MO,,US,,,,,
-,visa,,,APPLETON CIT,MO,,US,,,,,
-,visa,,,APPLETON CITY,MO,,US,,,,,
-,visa,,,APPLETON CITY,MO,,US,,,,,
-,visa,,,APPLETON CITY,MO,,US,,,,,
+178304,bluerhino,Food Fair,,Appleton City,MO,64724,US,+1 660-476-2131,,,Blue Rhino,Q65681213
+203680,bluerhino,CASEY'S GENERAL STORE #1096,,Appleton City,MO,64724,US,+1 660-476-2126,,,Blue Rhino,Q65681213
+45415,citi,ATM COMMUNITY FIRST BANK,,Appleton City,MO,64724,US,,,,Citibank,Q857063
+6234,dollar_general,Dollar General,,Appleton City,MO,64724,US,+1 816-313-8567,https://www.dollargeneral.com/store-directory/mo/appleton-city/6234,Mo-Su 08:00-21:00,Dollar General,Q145168
+Motorcraft2457USAEnglish,ford,Zink Motor Co Inc,,Missouri,MO,64724,US,+1 660-476-5533,,,Ford,Q44294
+https://www.ford.com/dealerships/dealer-details/mo/appleton-city/zink-motor-co-inc/,ford_dealers_us,Zink Motor Co Inc,,Appleton City,MO,64724,US,+1 660-476-3088,https://www.ford.com/dealerships/dealer-details/mo/appleton-city/zink-motor-co-inc/,,Ford Motor Company,Q44294
+7024,true_value_us,Powell's  True Value,,Appleton City,MO,64724,US,+1 660-476-5600,http://www.truevalue.com/powellstruevalue,,True Value,Q7847545
+1353200,usps,APPLETON CITY,,APPLETON CITY,MO,64724,US,+1 660-476-5454,,"Mo-Fr 09:00-12:00,14:00-16:00; Sa 08:15-10:30",United States Postal Service,Q668687
+6472400005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,119 W 4TH ST,APPLETON CITY,MO,64724,US,,,,United States Postal Service,Q668687
+6472400009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,119 W 4TH ST,APPLETON CITY,MO,64724,US,,,,United States Postal Service,Q668687
+6472400007,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,119 W 4TH ST,APPLETON CITY,MO,64724,US,,,,United States Postal Service,Q668687
+6472400006,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,118 E 4TH ST,APPLETON CITY,MO,64724,US,,,,United States Postal Service,Q668687
+,visa,,,LIBERAL,MO,64724,US,,,,,
+,visa,,,LIBERAL,MO,64724,US,,,,,
+,visa,,,APPLETON CIT,MO,64724,US,,,,,
+,visa,,,APPLETON CITY,MO,64724,US,,,,,
+,visa,,,APPLETON CITY,MO,64724,US,,,,,
+,visa,,,APPLETON CITY,MO,64724,US,,,,,
+,visa,,,APPLETON CITY,MO,64724,US,,,,,
+50df9525f4c5e4820ddaff5a38a0f678,western_union,DOLLAR GENERAL #6234,,Appleton City,MO,64724,US,+1 816-313-8567,https://location.westernunion.com/us/mo/appleton-city/50df9525f4c5e4820ddaff5a38a0f678,Mo-Su 08:00-21:00,Western Union,Q861042

@@ -1,14 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-98528,little_free_library,MiniMe #98528 Sedalia CO,,Sedalia,CO,,US,,,,Little Free Library,Q6650101
-1381134,usps,SEDALIA,,SEDALIA,CO,,US,+1 720-733-1896,,Mo-Fr 08:00-17:00; Sa 10:00-12:00,United States Postal Service,Q668687
-8013500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4195 DOUGLAS AVE,SEDALIA,CO,,US,,,,United States Postal Service,Q668687
-8013500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4195 DOUGLAS AVE,SEDALIA,CO,,US,,,,United States Postal Service,Q668687
-8013500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4195 DOUGLAS AVE,SEDALIA,CO,,US,,,,United States Postal Service,Q668687
-,visa,,,SEDALIA,CO,,US,,,,,
-,visa,,,SEDALIA,CO,,US,,,,,
-,visa,,,SEDALIA,CO,,US,,,,,
-,visa,,,SEDALIA,CO,,US,,,,,
-,visa,,,SEDALIA,CO,,US,,,,,
-,visa,,,SEDALIA,CO,,US,,,,,
-,visa,,,DECKERS,CO,,US,,,,,
-ymca-camp-shady-brook,ymca,YMCA Camp Shady Brook,8716 South Y Camp Rd,Deckers,CO,,US,+1 303-647-2313,https://www.ymca.org/locations/ymca-camp-shady-brook,,YMCA,Q157169
+98528,little_free_library,MiniMe #98528 Sedalia CO,,Sedalia,CO,80135,US,,,,Little Free Library,Q6650101
+0000911805,phillips_66_conoco_76,SEDALIA,,SEDALIA,CO,80135,US,+1 303-688-4053,,,Conoco,Q109341187
+1381134,usps,SEDALIA,,SEDALIA,CO,80135,US,+1 720-733-1896,,Mo-Fr 08:00-17:00; Sa 10:00-12:00,United States Postal Service,Q668687
+8013500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4195 DOUGLAS AVE,SEDALIA,CO,80135,US,,,,United States Postal Service,Q668687
+8013500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4195 DOUGLAS AVE,SEDALIA,CO,80135,US,,,,United States Postal Service,Q668687
+8013500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4195 DOUGLAS AVE,SEDALIA,CO,80135,US,,,,United States Postal Service,Q668687
+,visa,,,SEDALIA,CO,80135,US,,,,,
+,visa,,,SEDALIA,CO,80135,US,,,,,
+,visa,,,SEDALIA,CO,80135,US,,,,,
+,visa,,,SEDALIA,CO,80135,US,,,,,
+,visa,,,SEDALIA,CO,80135,US,,,,,
+,visa,,,SEDALIA,CO,80135,US,,,,,
+,visa,,,DECKERS,CO,80135,US,,,,,
+ymca-camp-shady-brook,ymca,YMCA Camp Shady Brook,8716 South Y Camp Rd,Deckers,CO,80135,US,+1 303-647-2313,https://www.ymca.org/locations/ymca-camp-shady-brook,,YMCA,Q157169

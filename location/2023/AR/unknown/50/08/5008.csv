@@ -1,5 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-Ford117ARGes,ford,MONTIRONI AUTOMOTORES,,Cordoba,,,AR,,www.montironiford.com.ar,Mo-Fr 08:30-20:30; Sa 08:30-19:00; Su 10:00-19:00,Ford,Q44294
-Ford60627ARGes,ford,MONTIRONI AUTOMOTORES,,Ciudad De Córdoba,,,AR,,www.montironiford.com.ar,,Ford,Q44294
-AR_10038850,shell,CASTRO BARROS GNC,,CORDOBA,,,AR,+54 351 480-7591,https://find.shell.com/ar/fuel/AR_10038850-castro-barros-gnc,24/7,Shell,Q110716465
-AR_10048296,shell,ANJOR S.A.,,CORDOBA,,,AR,+54 351 471-8887,https://find.shell.com/ar/fuel/AR_10048296-anjor-s-a,24/7,Shell,Q110716465
+Ford117ARGes,ford,MONTIRONI AUTOMOTORES,,Cordoba,,5008,AR,,www.montironiford.com.ar,Mo-Fr 08:30-20:30; Sa 08:30-19:00; Su 10:00-19:00,Ford,Q44294
+Ford60627ARGes,ford,MONTIRONI AUTOMOTORES,,Ciudad De Córdoba,,5008,AR,,www.montironiford.com.ar,,Ford,Q44294
+AR_10038850,shell,CASTRO BARROS GNC,,CORDOBA,,5008,AR,+54 351 480-7591,https://find.shell.com/ar/fuel/AR_10038850-castro-barros-gnc,24/7,Shell,Q110716465
+AR_10048296,shell,ANJOR S.A.,,CORDOBA,,5008,AR,+54 351 471-8887,https://find.shell.com/ar/fuel/AR_10048296-anjor-s-a,24/7,Shell,Q110716465
+https://www.sixt.co.uk/car-hire/argentina/cordoba/cordoba-parque-empresarial-apt/,sixt,Car Hire Cordoba Parque Empresarial Airport | SIXT rent a car,,Cordoba,,5008,AR,,https://www.sixt.co.uk/car-hire/argentina/cordoba/cordoba-parque-empresarial-apt/,Mo-Fr 09:00-18:00; Sa 09:00-13:00,SIXT,Q705664
+https://www.sixt.co.uk/car-hire/argentina/cordoba/cordoba-airport/,sixt,Car Hire Cordoba Airport | SIXT rent a car,,Cordoba,,5008,AR,,https://www.sixt.co.uk/car-hire/argentina/cordoba/cordoba-airport/,Mo-Su 07:30-20:30,SIXT,Q705664

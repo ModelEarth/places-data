@@ -1,9 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1359754,usps,CRAWFORD,,CRAWFORD,NE,,US,+1 308-665-1488,,"Mo-Fr 08:15-11:00,12:30-16:30; Sa 08:30-10:30",United States Postal Service,Q668687
-6933900005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,144 MAIN ST,CRAWFORD,NE,,US,,,,United States Postal Service,Q668687
-6933900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,144 MAIN ST,CRAWFORD,NE,,US,,,,United States Postal Service,Q668687
-6933900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,144 MAIN ST,CRAWFORD,NE,,US,,,,United States Postal Service,Q668687
-6933900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,144 MAIN ST,CRAWFORD,NE,,US,,,,United States Postal Service,Q668687
-,visa,,,CRAWFORD,NE,,US,,,,,
-,visa,,,CRAWFORD,NE,,US,,,,,
-,visa,,,CRAWFORD,NE,,US,,,,,
+17426,dollar_general,Dollar General,,Crawford,NE,69339,US,+1 402-761-0205,https://www.dollargeneral.com/store-directory/ne/crawford/17426,Mo-Su 08:00-21:00,Dollar General,Q145168
+10581,true_value_us,Herren Brothers True Value Hardware,,Crawford,NE,69339,US,+1 308-665-1600,http://www.truevalue.com/herrenbrothers,,True Value,Q7847545
+1359754,usps,CRAWFORD,,CRAWFORD,NE,69339,US,+1 308-665-1488,,"Mo-Fr 08:15-11:00,12:30-16:30; Sa 08:30-10:30",United States Postal Service,Q668687
+6933900005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,144 MAIN ST,CRAWFORD,NE,69339,US,,,,United States Postal Service,Q668687
+6933900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,144 MAIN ST,CRAWFORD,NE,69339,US,,,,United States Postal Service,Q668687
+6933900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,144 MAIN ST,CRAWFORD,NE,69339,US,,,,United States Postal Service,Q668687
+6933900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,144 MAIN ST,CRAWFORD,NE,69339,US,,,,United States Postal Service,Q668687
+,visa,,,CRAWFORD,NE,69339,US,,,,,
+,visa,,,CRAWFORD,NE,69339,US,,,,,
+,visa,,,CRAWFORD,NE,69339,US,,,,,
+,visa,,,CRAWFORD,NE,69339,US,,,,,

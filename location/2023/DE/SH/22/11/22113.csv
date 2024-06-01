@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DE016032,aldi_nord_de,ALDI Nord,,Oststeinbek,Schleswig-Holstein,,DE,+49 800 7234870,,Mo-Sa 07:00-21:00,ALDI Nord,Q41171373
-961,das_futterhaus,Das Futterhaus Oststeinbek,,Oststeinbek,Schleswig-Holstein,,DE,+49 40 71140491,,Mo-Sa 09:00-19:00,Das Futterhaus,Q1167914
-https://www.mediamarkt.de/de/store/hamburg-oststeinbek-1172,media_markt_de,MediaMarkt Hamburg-Oststeinbek,,Oststeinbek,SH,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/hamburg-oststeinbek-1172,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
-2183,netto_de,Netto Marken-Discount,,Oststeinbek,Schleswig-Holstein,,DE,,https://www.netto-online.de/filialen/oststeinbek/möllner-landstr-28/2183,Mo-Sa 07:00-21:00,Netto Marken-Discount,Q879858
-,visa,,,OSTSTEINBEK,SCHLESWIG-HOLSTEIN,,DE,,,,,
-,visa,,,OSTSTEINBEK,SCHLESWIG-HOLSTEIN,,DE,,,,,
+DE016032,aldi_nord_de,ALDI Nord,,Oststeinbek,Schleswig-Holstein,22113,DE,+49 800 7234870,,Mo-Sa 07:00-21:00,ALDI Nord,Q41171373
+961,das_futterhaus,Das Futterhaus Oststeinbek,,Oststeinbek,Schleswig-Holstein,22113,DE,+49 40 71140491,,Mo-Sa 09:00-19:00,Das Futterhaus,Q1167914
+https://www.mediamarkt.de/de/store/hamburg-oststeinbek-1172,media_markt_de,MediaMarkt Hamburg-Oststeinbek,,Oststeinbek,SH,22113,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/hamburg-oststeinbek-1172,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
+2183,netto_de,Netto Marken-Discount,,Oststeinbek,Schleswig-Holstein,22113,DE,,https://www.netto-online.de/filialen/oststeinbek/möllner-landstr-28/2183,Mo-Sa 07:00-21:00,Netto Marken-Discount,Q879858
+,visa,,,OSTSTEINBEK,SCHLESWIG-HOLSTEIN,22113,DE,,,,,
+,visa,,,OSTSTEINBEK,SCHLESWIG-HOLSTEIN,22113,DE,,,,,

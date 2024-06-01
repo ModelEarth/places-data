@@ -1,10 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://www.edwardjones.com/us-en/financial-advisor/alex-huff,edwardjones,Alex Huff,,Bella Vista,AR,,US,+1 479-876-1742,https://www.edwardjones.com/us-en/financial-advisor/alex-huff,Mo-Fr 08:00-17:00,Edward Jones,Q5343830
-1439181,usps,THE HIGHLANDS,,BELLA VISTA,AR,,US,+1 479-855-9891,,Mo-Fr 09:00-16:00,United States Postal Service,Q668687
-7271500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1750 FOREST HILLS BLVD,BELLA VISTA,AR,,US,,,,United States Postal Service,Q668687
-7271500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1750 FOREST HILLS BLVD,BELLA VISTA,AR,,US,,,,United States Postal Service,Q668687
-7271500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1750 FOREST HILLS BLVD,BELLA VISTA,AR,,US,,,,United States Postal Service,Q668687
-7271500005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1750 FOREST HILLS BLVD,BELLA VISTA,AR,,US,,,,United States Postal Service,Q668687
-7271500006,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1750 FOREST HILLS BLVD,BELLA VISTA,AR,,US,,,,United States Postal Service,Q668687
-,visa,,,BELLA VISTA,AR,,US,,,,,
-,visa,,,BELLA VISTA,AR,,US,,,,,
+https://www.edwardjones.com/us-en/financial-advisor/alex-huff,edwardjones,Alex Huff,,Bella Vista,AR,72715,US,+1 479-876-1742,https://www.edwardjones.com/us-en/financial-advisor/alex-huff,Mo-Fr 08:00-17:00,Edward Jones,Q5343830
+0000869938,phillips_66_conoco_76,GRAND CENTRAL STA,,BELLA VISTA,AR,72715,US,+1 479-855-9214,,,Phillips 66,Q1656230
+1439181,usps,THE HIGHLANDS,,BELLA VISTA,AR,72715,US,+1 479-855-9891,,Mo-Fr 09:00-16:00,United States Postal Service,Q668687
+7271500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1750 FOREST HILLS BLVD,BELLA VISTA,AR,72715,US,,,,United States Postal Service,Q668687
+7271500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1750 FOREST HILLS BLVD,BELLA VISTA,AR,72715,US,,,,United States Postal Service,Q668687
+7271500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1750 FOREST HILLS BLVD,BELLA VISTA,AR,72715,US,,,,United States Postal Service,Q668687
+7271500005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1750 FOREST HILLS BLVD,BELLA VISTA,AR,72715,US,,,,United States Postal Service,Q668687
+7271500006,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1750 FOREST HILLS BLVD,BELLA VISTA,AR,72715,US,,,,United States Postal Service,Q668687
+,visa,,,BELLA VISTA,AR,72715,US,,,,,
+,visa,,,BELLA VISTA,AR,72715,US,,,,,
+a0ca4cb173ee9dfd50af933ea5d4c4cf,western_union,DOLLAR GENERAL #5712,,Bella Vista,AR,72715,US,+1 479-326-8015,https://location.westernunion.com/us/ar/bella-vista/a0ca4cb173ee9dfd50af933ea5d4c4cf,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

@@ -1,6 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-0586060600,sunoco_us,Sunoco,,SHILOH,GA,,US,,,Mo-Su 06:00-22:00,Sunoco,Q1423218
-1381533,usps,SHILOH,,SHILOH,GA,,US,+1 706-846-2309,,Mo-Fr 09:00-13:00; Sa 08:30-10:30,United States Postal Service,Q668687
-3182600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21901 GA HIGHWAY 116,SHILOH,GA,,US,,,,United States Postal Service,Q668687
-3182600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21901 GA HIGHWAY 116,SHILOH,GA,,US,,,,United States Postal Service,Q668687
-,visa,,,SHILOH,GA,,US,,,,,
+15054,dollar_general,Dollar General,,Shiloh,GA,31826,US,+1 470-766-0083,https://www.dollargeneral.com/store-directory/ga/shiloh/15054,Mo-Su 08:00-22:00,Dollar General,Q145168
+0586060600,sunoco_us,Sunoco,,SHILOH,GA,31826,US,,,Mo-Su 06:00-22:00,Sunoco,Q1423218
+1381533,usps,SHILOH,,SHILOH,GA,31826,US,+1 706-846-2309,,Mo-Fr 09:00-13:00; Sa 08:30-10:30,United States Postal Service,Q668687
+3182600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21901 GA HIGHWAY 116,SHILOH,GA,31826,US,,,,United States Postal Service,Q668687
+3182600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21901 GA HIGHWAY 116,SHILOH,GA,31826,US,,,,United States Postal Service,Q668687
+,visa,,,SHILOH,GA,31826,US,,,,,
+980beaf09455f8c9956c1309b2b0e9f7,western_union,DOLLAR GENERAL #15054,,Shiloh,GA,31826,US,+1 470-766-0083,https://location.westernunion.com/us/ga/shiloh/980beaf09455f8c9956c1309b2b0e9f7,Mo-Su 08:00-22:00,Western Union,Q861042

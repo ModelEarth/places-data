@@ -1,14 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-nca_082,department_veterans_affairs,Fort Mackinac Post Cemetery,,Mackinac Island,MI,,US,+1 248-328-0386,https://www.cem.va.gov/cems/lots/Fort_Mackinac.asp,,Department Veterans Affairs,Q592576
-1371321,usps,MACKINAC ISLAND,,MACKINAC ISLAND,MI,,US,+1 906-847-3821,,"Mo-Fr 09:00-13:00,14:00-16:00; Sa 10:00-11:00",United States Postal Service,Q668687
-4975700001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7316 MARKET ST,MACKINAC ISLAND,MI,,US,,,,United States Postal Service,Q668687
-4975700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7316 MARKET ST,MACKINAC ISLAND,MI,,US,,,,United States Postal Service,Q668687
-4975700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7316 MARKET ST,MACKINAC ISLAND,MI,,US,,,,United States Postal Service,Q668687
-,visa,,,MACKINAC ISLAND,MI,,US,,,,,
-,visa,,,MACKINAC ISLAND,MI,,US,,,,,
-,visa,,,MACKINAC ISLAND,MI,,US,,,,,
-,visa,,,MACKINAC ISLD,MI,,US,,,,,
-,visa,,,MACKINAW ISLAND,MI,,US,,,,,
-,visa,,,MACKINAC ISLAND,MI,,US,,,,,
-,visa,,,MACKINAC ISLA,MI,,US,,,,,
-,visa,,,MACKINAC ISLAND,MI,,US,,,,,
+nca_082,department_veterans_affairs,Fort Mackinac Post Cemetery,,Mackinac Island,MI,49757,US,+1 248-328-0386,https://www.cem.va.gov/cems/lots/Fort_Mackinac.asp,,Department Veterans Affairs,Q592576
+1371321,usps,MACKINAC ISLAND,,MACKINAC ISLAND,MI,49757,US,+1 906-847-3821,,"Mo-Fr 09:00-13:00,14:00-16:00; Sa 10:00-11:00",United States Postal Service,Q668687
+4975700001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7316 MARKET ST,MACKINAC ISLAND,MI,49757,US,,,,United States Postal Service,Q668687
+4975700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7316 MARKET ST,MACKINAC ISLAND,MI,49757,US,,,,United States Postal Service,Q668687
+4975700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7316 MARKET ST,MACKINAC ISLAND,MI,49757,US,,,,United States Postal Service,Q668687
+,visa,,,MACKINAC ISLAND,MI,49757,US,,,,,
+,visa,,,MACKINAC ISLAND,MI,49757,US,,,,,
+,visa,,,MACKINAC ISLAND,MI,49757,US,,,,,
+,visa,,,MACKINAC ISLD,MI,49757,US,,,,,
+,visa,,,MACKINAW ISLAND,MI,49757,US,,,,,
+,visa,,,MACKINAC ISLAND,MI,49757,US,,,,,
+,visa,,,MACKINAC ISLA,MI,49757,US,,,,,
+,visa,,,MACKINAC ISLAND,MI,49757,US,,,,,
+7e0da174b622ca8d08aa69065bff4e8a,western_union,FIRST NATIONAL BANK ST IGNACE,,Mackinac Island,MI,49757,US,+1 906-847-3732,https://location.westernunion.com/us/mi/mackinac-island/7e0da174b622ca8d08aa69065bff4e8a,Mo-Fr 09:00-16:00; Sa 09:00-12:00,Western Union,Q861042

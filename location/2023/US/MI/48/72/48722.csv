@@ -1,38 +1,47 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://locations.arbys.com/mi/bridgeport/6360-dixie-hwy.html,arbys_us,"Arby's Fast-Food Drive Through Near You in Bridgeport, MI",,Bridgeport,MI,,US,+1 989-777-4499,https://locations.arbys.com/mi/bridgeport/6360-dixie-hwy.html,Mo-Su 10:00-23:00,Arby's,Q630866
-1010,biggby_coffee_us,Biggby Coffee,6605 Dixie Hwy Bridgeport MI 48722,Bridgeport,MI,,US,+1 989-321-7633,,Mo-Sa 06:00-20:00; Su 07:00-20:00,Biggby Coffee,Q4906876
-205966,bluerhino,Rite Aid #01551,,Bridgeport,MI,,US,+1 989-777-3550,,,Blue Rhino,Q65681213
-158822,bluerhino,Kroger #437 - Michigan - Fuel Site,,Bridgeport,MI,,US,+1 989-777-0881,,,Blue Rhino,Q65681213
-65925,bluerhino,Kroger #437 - Michigan,,Bridgeport,MI,,US,+1 989-777-0881,,,Blue Rhino,Q65681213
-73287,bluerhino,Speedway #8723,,Bridgeport,MI,,US,+1 989-777-8425,,,Blue Rhino,Q65681213
-128740,bp,Amoco,,Bridgeport,MI,,US,+1 989-777-7650,,,BP,Q152057
-61537,citi,ATM Kroger,,Bridgeport,MI,,US,,,,Citibank,Q857063
-78886,citi,ATM Speedway,,Bridgeport,MI,,US,,,,Citibank,Q857063
-79612,citi,ATM SPEEDWAY #8723,,Bridgeport,MI,,US,,,,Citibank,Q857063
-200309766,exxonmobil,BARAKAT PETROLEUM LLC,,BRIDGEPORT,MI,,US,+1 989-777-2851,https://www.exxon.com/en/find-station/mobil-bridgeport-mi-barakatpetroleumllc-200309766,Mo-Su 05:00-22:00,Mobil,Q109676002
-1506388,hardees_us,Hardee's,,Bridgeport,MI,,US,+1 989-746-9567,https://locations.hardees.com/mi/bridgeport/6560-dixie-highway,,Hardee's,Q1585088
-21050,h_r_block,H&R Block,,Bridgeport,MI,,US,+1 989-777-4640,https://www.hrblock.com/local-tax-offices/michigan/bridgeport/bridgeport-village-shpg-ctr/21050/,,H&R Block,Q5627799
-968,loves,Site 743,,Bridgeport,MI,,US,+1 989-746-9561,,,Love's,Q1872496
-01551,rite_aid_us,Rite Aid #01551 Bridgeport,,Bridgeport,MI,,US,+1 989-777-3550,https://locations2.riteaid.com.yext-cdn.com/mi/bridgeport/6155-dixie-highway.html,Mo-Su 08:00-22:00,Rite Aid,Q3433273
-https://restaurants.subway.com/#14894838,subway,Subway,,Bridgeport Saginaw,MI,,US,+1 989-777-5995,https://restaurants.subway.com/united-states/mi/bridgeport/6375-dixie-highway,Mo-Fr 09:00-21:00; Sa-Su 10:00-20:00,Subway,Q244457
-https://locations.tacobell.com/#6142668,taco_bell,Taco Bell,,Bridgeport,MI,,US,+1 989-777-1511,https://locations.tacobell.com/mi/bridgeport/6345-dixie-highway.html,Mo-Th 09:00-02:00; Fr-Sa 09:00-03:00; Su 09:00-02:00,Taco Bell,Q752941
-1355809,usps,BRIDGEPORT,,BRIDGEPORT,MI,,US,+1 989-777-5870,,"Mo-Fr 09:30-12:30,13:30-17:00",United States Postal Service,Q668687
-4872200005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3760 STATE ST,BRIDGEPORT,MI,,US,,,,United States Postal Service,Q668687
-4872200006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3760 STATE ST,BRIDGEPORT,MI,,US,,,,United States Postal Service,Q668687
-4872200007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3760 STATE ST,BRIDGEPORT,MI,,US,,,,United States Postal Service,Q668687
-4872200002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6370 BRIDGEPORT VILLAGE SQUARE DR,BRIDGEPORT,MI,,US,,,,United States Postal Service,Q668687
-4872200003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6364 DIXIE HWY,BRIDGEPORT,MI,,US,,,,United States Postal Service,Q668687
-,visa,,,BRIDGE PORT,MI,,US,,,,,
-,visa,,,BRIDGEPORT,MI,,US,,,,,
-,visa,,,BRIDGEPORT,MI,,US,,,,,
-,visa,,,BRIDGEPORT,MI,,US,,,,,
-,visa,,,BRIDGEPORT,MI,,US,,,,,
-,visa,,,BRIDGEPORT,MI,,US,,,,,
-,visa,,,BRIDGEPORT,MI,,US,,,,,
-,visa,,,BRIDGEPORT,MI,,US,,,,,
-,visa,,,BRIDGEPORT,MI,,US,,,,,
-,visa,,,BRIDGEPORT,MI,,US,,,,,
-,visa,,,BRIDGEPORT,MI,,US,,,,,
-,visa,,,BRIDGEPORT,MI,,US,,,,,
-https://locations.wendys.com/#9251061,wendys,"Wendy's Bridgeport #6 in Bridgeport, MI",,Bridgeport,MI,,US,+1 989-777-8110,https://locations.wendys.com/united-states/mi/bridgeport/6324-dixie-highway,"Mo-Su 06:00-10:30,09:00-22:00",Wendy's,Q550258
-340ec8632ee3c7450e9f744af4a65095,western_union,TA #198 SAGINAW,,Bridgeport,MI,,US,+1 989-777-7650,https://location.westernunion.com/us/mi/bridgeport/340ec8632ee3c7450e9f744af4a65095,Mo-Su 07:00-23:00,Western Union,Q861042
+https://locations.arbys.com/mi/bridgeport/6360-dixie-hwy.html,arbys_us,"Arby's Fast-Food Drive Through Near You in Bridgeport, MI",,Bridgeport,MI,48722,US,+1 989-777-4499,https://locations.arbys.com/mi/bridgeport/6360-dixie-hwy.html,Mo-Su 10:00-23:00,Arby's,Q630866
+1010,biggby_coffee_us,Biggby Coffee,6605 Dixie Hwy Bridgeport MI 48722,Bridgeport,MI,48722,US,+1 989-321-7633,,Mo-Sa 06:00-20:00; Su 07:00-20:00,Biggby Coffee,Q4906876
+205966,bluerhino,Rite Aid #01551,,Bridgeport,MI,48722,US,+1 989-777-3550,,,Blue Rhino,Q65681213
+158822,bluerhino,Kroger #437 - Michigan - Fuel Site,,Bridgeport,MI,48722,US,+1 989-777-0881,,,Blue Rhino,Q65681213
+65925,bluerhino,Kroger #437 - Michigan,,Bridgeport,MI,48722,US,+1 989-777-0881,,,Blue Rhino,Q65681213
+73287,bluerhino,Speedway #8723,,Bridgeport,MI,48722,US,+1 989-777-8425,,,Blue Rhino,Q65681213
+128740,bp,Amoco,,Bridgeport,MI,48722,US,+1 989-777-7650,,,BP,Q152057
+61537,citi,ATM Kroger,,Bridgeport,MI,48722,US,,,,Citibank,Q857063
+78886,citi,ATM Speedway,,Bridgeport,MI,48722,US,,,,Citibank,Q857063
+79612,citi,ATM SPEEDWAY #8723,,Bridgeport,MI,48722,US,,,,Citibank,Q857063
+11590,davita,DaVita Colmare Dialysis,,Bridgeport,MI,48722,US,+1 833-452-1260,https://davita.com/locations/11590,,DaVita,Q5207184
+15331,dollar_general,Dollar General,,Bridgeport,MI,48722,US,+1 989-272-2520,https://www.dollargeneral.com/store-directory/mi/bridgeport/15331,Mo-Su 08:00-21:00,Dollar General,Q145168
+200309766,exxonmobil,BARAKAT PETROLEUM LLC,,BRIDGEPORT,MI,48722,US,+1 989-777-2851,https://www.exxon.com/en/find-station/mobil-bridgeport-mi-barakatpetroleumllc-200309766,Mo-Su 05:00-22:00,Mobil,Q109676002
+23908,family_dollar_us,FAMILY DOLLAR #3908,,Bridgeport,MI,48722,US,+1 989-558-6127,https://www.familydollar.com/locations/mi/bridgeport/23908/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+1506388,hardees_us,Hardee's,,Bridgeport,MI,48722,US,+1 989-746-9567,https://locations.hardees.com/mi/bridgeport/6560-dixie-highway,,Hardee's,Q1585088
+21050,h_r_block,H&R Block,,Bridgeport,MI,48722,US,+1 989-777-4640,https://www.hrblock.com/local-tax-offices/michigan/bridgeport/bridgeport-village-shpg-ctr/21050/,,H&R Block,Q5627799
+968,loves,Site 743,,Bridgeport,MI,48722,US,+1 989-746-9561,,,Love's,Q1872496
+01551,rite_aid_us,Rite Aid #01551 Bridgeport,,Bridgeport,MI,48722,US,+1 989-777-3550,https://locations2.riteaid.com.yext-cdn.com/mi/bridgeport/6155-dixie-highway.html,Mo-Su 08:00-22:00,Rite Aid,Q3433273
+https://restaurants.subway.com/#14894838,subway,Subway,,Bridgeport Saginaw,MI,48722,US,+1 989-777-5995,https://restaurants.subway.com/united-states/mi/bridgeport/6375-dixie-highway,Mo-Fr 09:00-21:00; Sa-Su 10:00-20:00,Subway,Q244457
+https://locations.tacobell.com/#6142668,taco_bell,Taco Bell,,Bridgeport,MI,48722,US,+1 989-777-1511,https://locations.tacobell.com/mi/bridgeport/6345-dixie-highway.html,Mo-Th 09:00-02:00; Fr-Sa 09:00-03:00; Su 09:00-02:00,Taco Bell,Q752941
+0198,travelcenters_of_america_us,TA Saginaw #0198,,Bridgeport,MI,48722,US,+1 989-777-7650,https://www.ta-petro.com/location/mi/ta-saginaw/,,TA,Q7835892
+1355809,usps,BRIDGEPORT,,BRIDGEPORT,MI,48722,US,+1 989-777-5870,,"Mo-Fr 09:30-12:30,13:30-17:00",United States Postal Service,Q668687
+4872200005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3760 STATE ST,BRIDGEPORT,MI,48722,US,,,,United States Postal Service,Q668687
+4872200006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3760 STATE ST,BRIDGEPORT,MI,48722,US,,,,United States Postal Service,Q668687
+4872200007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3760 STATE ST,BRIDGEPORT,MI,48722,US,,,,United States Postal Service,Q668687
+4872200002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6370 BRIDGEPORT VILLAGE SQUARE DR,BRIDGEPORT,MI,48722,US,,,,United States Postal Service,Q668687
+4872200003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6364 DIXIE HWY,BRIDGEPORT,MI,48722,US,,,,United States Postal Service,Q668687
+,visa,,,BRIDGE PORT,MI,48722,US,,,,,
+,visa,,,BRIDGEPORT,MI,48722,US,,,,,
+,visa,,,BRIDGEPORT,MI,48722,US,,,,,
+,visa,,,BRIDGEPORT,MI,48722,US,,,,,
+,visa,,,BRIDGEPORT,MI,48722,US,,,,,
+,visa,,,BRIDGEPORT,MI,48722,US,,,,,
+,visa,,,BRIDGEPORT,MI,48722,US,,,,,
+,visa,,,BRIDGEPORT,MI,48722,US,,,,,
+,visa,,,BRIDGEPORT,MI,48722,US,,,,,
+,visa,,,BRIDGEPORT,MI,48722,US,,,,,
+,visa,,,BRIDGEPORT,MI,48722,US,,,,,
+,visa,,,BRIDGEPORT,MI,48722,US,,,,,
+,visa,,,BRIDGEPORT,MI,48722,US,,,,,
+https://locations.wendys.com/#9251061,wendys,"Wendy's Bridgeport #6 in Bridgeport, MI",,Bridgeport,MI,48722,US,+1 989-777-8110,https://locations.wendys.com/united-states/mi/bridgeport/6324-dixie-highway,"Mo-Su 06:00-10:30,09:00-22:00",Wendy's,Q550258
+edd1e37e9c7959db44a592350fe1005d,western_union,RITE AID #1551,,Bridgeport,MI,48722,US,+1 989-777-9923,https://location.westernunion.com/us/mi/bridgeport/edd1e37e9c7959db44a592350fe1005d,Mo-Fr 09:00-21:00; Sa 10:00-20:00; Su 10:00-19:00,Western Union,Q861042
+5a6bf7ff55bf66da037922182f5a8321,western_union,DOLLAR GENERAL #15331,,Bridgeport,MI,48722,US,+1 989-272-2520,https://location.westernunion.com/us/mi/bridgeport/5a6bf7ff55bf66da037922182f5a8321,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042
+dad5ac6712e203c8889144a31d9d686c,western_union,KROGER #437,,Bridgeport,MI,48722,US,+1 989-777-0881,https://location.westernunion.com/us/mi/bridgeport/dad5ac6712e203c8889144a31d9d686c,Mo-Su 08:00-22:00,Western Union,Q861042
+badd8984b61926e3418b35fdfd40b0de,western_union,TA #198 SAGINAW,,Bridgeport,MI,48722,US,+1 989-777-7650,https://location.westernunion.com/us/mi/bridgeport/badd8984b61926e3418b35fdfd40b0de,Mo-Su 07:00-23:00,Western Union,Q861042
+340ec8632ee3c7450e9f744af4a65095,western_union,TA #198 SAGINAW,,Bridgeport,MI,48722,US,+1 989-777-7650,https://location.westernunion.com/us/mi/bridgeport/340ec8632ee3c7450e9f744af4a65095,Mo-Su 07:00-23:00,Western Union,Q861042

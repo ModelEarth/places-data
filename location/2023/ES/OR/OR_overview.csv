@@ -1,74 +1,74 @@
 City,Place Name,Zipcode,Name
-Orense,alamo,,unknown,Ourense Train Station
-Ourense,aristocrazy_es,,unknown,Aristocrazy Ourense
-Valladolid,avis,,unknown,Avis Spain Valladolid
-"Tenerife, Canary Islands",avis,,unknown,"Avis Spain Tenerife, Canary Islands Airport"
-Ourense,avis,,unknown,Avis Spain Ourense
-"Las Palmas, Canary Islands",avis,,unknown,"Avis Spain Las Palmas, Canary Islands"
-Orense,bmw_group,,unknown,Autogal
-Orense,burgerking,,unknown,Burger King
-Orense,carrefour_es,,unknown,EESS Ourense
-Maside,carrefour_es,,unknown,Carrefour Express EESS Esor Maside - Dacon
-Ribadavia,carrefour_es,,unknown,Carrefour Express EESS Ribadavia - Ourense
-Badajoz,footlocker,,unknown,"Foot Locker in Badajoz: Badajoz, Extremadura | Approved | Own It"
-O BARCO,gadisa_es,,unknown,CASH O BARCO
-OURENSE,gadisa_es,,unknown,CLAUDIO EXPRESS V 21
-A VEIGA,gadisa_es,,unknown,CLAUDIO A VEIGA 
-O IRIXO,gadisa_es,,unknown,CLAUDIO ABANICO
-AVION,gadisa_es,,unknown,CLAUDIO AVION
-CASTRO CALDELAS,gadisa_es,,unknown,CLAUDIO CASTRO CALDELAS
-A GUDIÑA,gadisa_es,,unknown,CLAUDIO DIEGUEZ
-A MERCA,gadisa_es,,unknown,CLAUDIO EXPRESS A MANCHICA
-PEREIRO DE AGUIAR,gadisa_es,,unknown,CLAUDIO EXPRESS CASTADON
-VILAMARIN,gadisa_es,,unknown,CLAUDIO EXPRESS TAMALLANCOS
- VILAMARTÍN DE VALDEORRAS,gadisa_es,,unknown,CLAUDIO EXPRESS VILAMARTÍN DE VALDEORRAS
-XINZO DE LIMIA,gadisa_es,,unknown,CLAUDIO EXPRESS XINZO DE LIMIA
-LOBIOS,gadisa_es,,unknown,CLAUDIO LOBIOS
-CEA,gadisa_es,,unknown,CLAUDIO LORENA
-MANZANEDA,gadisa_es,,unknown,CLAUDIO MANZANEDA
-O CARBALLIÑO,gadisa_es,,unknown,CLAUDIO O CARBALLIÑO
-VERIN,gadisa_es,,unknown,CLAUDIO ROSYMAR
-POBRA DE TRIVES,gadisa_es,,unknown,CLAUDIO TRIVES
-VIANA DO BOLO,gadisa_es,,unknown,CLAUDIO VIANA
-VILAMARTIN DE VALDEORRAS,gadisa_es,,unknown,CLAUDIO VILAMARTIN DE VALDEORRAS
-VILAR DE BARRIO,gadisa_es,,unknown,CLAUDIO VILAR DE BARRIO
-VILARDEVOS,gadisa_es,,unknown,CLAUDIO VILARDEVOS
-Ourense,gadisa_es,,unknown,XOAN DE NOVOA
-O Barco,gadisa_es,,unknown,GADIS-HIPER O BARCO
-Maside,gadisa_es,,unknown,MASIDE
-O Carballiño,gadisa_es,,unknown,O CARBALLIÑO
-Verín,gadisa_es,,unknown,VERIN
-Xinzo de Limia,gadisa_es,,unknown,XINZO DE LIMIA II
-Orense,mcdonalds_es,Rua do Fonsillón s/n,unknown,Orense Fonsillon
-Ourense,mcdonalds_es,AVDA OTERO PEDRAYO SN OURENSE,unknown,MCDONALDS ORENSE UNIVERSIDAD
-Orense,mcdonalds_es,"Centro Comercial ""Pontevella"" Local 0-10 | Camino do Vao s/n",unknown,Orense PonteVella
-Orense,national,,unknown,Ourense Train Station
-Carballiño,ovs,,unknown,OVS Kids FC Carballino Rosalia
-OURENSE,visa,,unknown,unknown
-ORENSE,visa,,unknown,unknown
-Orense,vodafone_es,,unknown,Vodafone Orense - Vicente Risco
-Carballino,vodafone_es,,unknown,Vodafone Carballiño - Rosalía de Castro
-Verín,vodafone_es,,unknown,Vodafone Verín
-El Barco De Valdeorras,vodafone_es,,unknown,Vodafone Barco De Valdeorras
-Xinzo de Limia,vodafone_es,,unknown,Corner Ceblanal Xinzo
-Barbadas,vodafone_es,,unknown,Vodafone Barbadas - CC Carrefour
-O Barco De Valdeorras,western_union,,unknown,CORREOS Y TELEGRAFOS
-Xinzo De Limia,western_union,,unknown,CORREOS Y TELEGRAFOS
-A Rua,western_union,,unknown,CORREOS Y TELEGRAFOS
-Bande,western_union,,unknown,CORREOS Y TELEGRAFOS
-A Pobra De Trives,western_union,,unknown,CORREOS Y TELEGRAFOS
-Ribadavia,western_union,,unknown,CORREOS Y TELEGRAFOS
-Punxin,western_union,,unknown,CORREOS Y TELEGRAFOS
-Celanova,western_union,,unknown,CORREOS Y TELEGRAFOS
-Maceda,western_union,,unknown,CORREOS Y TELEGRAFOS
-Allariz,western_union,,unknown,CORREOS Y TELEGRAFOS
-Castro Caldelas,western_union,,unknown,CORREOS Y TELEGRAFOS
-O Carballi�o,western_union,,unknown,CORREOS Y TELEGRAFOS
-Leiro,western_union,,unknown,CORREOS Y TELEGRAFOS
-A Valenza,western_union,,unknown,CORREOS Y TELEGRAFOS A VALENZA
-Reboredo,western_union,,unknown,CORREOS Y TELEGRAFOS
-Ourense,western_union,,unknown,TIERRA MIA
-Barbadas,western_union,,unknown,LOCUTORIO SHAEL
-Verin,western_union,,unknown,CORREOS Y TELEGRAFOS
-Viana Do Bolo,western_union,,unknown,CORREOS Y TELEGRAFOS
-A Gudi�a,western_union,,unknown,CORREOS Y TELEGRAFOS
+Orense,alamo,"=""32001""",Ourense Train Station
+Ourense,aristocrazy_es,"=""32003""",Aristocrazy Ourense
+Valladolid,avis,"=""47007""",Avis Spain Valladolid
+"Tenerife, Canary Islands",avis,"=""38611""","Avis Spain Tenerife, Canary Islands Airport"
+Ourense,avis,"=""32001""",Avis Spain Ourense
+"Las Palmas, Canary Islands",avis,"=""35008""","Avis Spain Las Palmas, Canary Islands"
+Orense,bmw_group,"=""32001""",Autogal
+Orense,burgerking,"=""32003""",Burger King
+Orense,carrefour_es,"=""32005""",EESS Ourense
+Maside,carrefour_es,"=""32570""",Carrefour Express EESS Esor Maside - Dacon
+Ribadavia,carrefour_es,"="" 32415""",Carrefour Express EESS Ribadavia - Ourense
+Badajoz,footlocker,"=""06006""","Foot Locker in Badajoz: Badajoz, Extremadura | Approved | Own It"
+O BARCO,gadisa_es,"=""32316""",CASH O BARCO
+OURENSE,gadisa_es,"=""32001""",CLAUDIO EXPRESS V 21
+A VEIGA,gadisa_es,"=""32360""",CLAUDIO A VEIGA 
+O IRIXO,gadisa_es,"=""32530""",CLAUDIO ABANICO
+AVION,gadisa_es,"=""32435""",CLAUDIO AVION
+CASTRO CALDELAS,gadisa_es,"=""32760""",CLAUDIO CASTRO CALDELAS
+A GUDIÑA,gadisa_es,"=""32540""",CLAUDIO DIEGUEZ
+A MERCA,gadisa_es,"=""32830""",CLAUDIO EXPRESS A MANCHICA
+PEREIRO DE AGUIAR,gadisa_es,"=""32710""",CLAUDIO EXPRESS CASTADON
+VILAMARIN,gadisa_es,"=""32140""",CLAUDIO EXPRESS TAMALLANCOS
+ VILAMARTÍN DE VALDEORRAS,gadisa_es,"=""32340""",CLAUDIO EXPRESS VILAMARTÍN DE VALDEORRAS
+XINZO DE LIMIA,gadisa_es,"=""32630""",CLAUDIO EXPRESS XINZO DE LIMIA
+LOBIOS,gadisa_es,"=""32870""",CLAUDIO LOBIOS
+CEA,gadisa_es,"=""32130""",CLAUDIO LORENA
+MANZANEDA,gadisa_es,"=""32781""",CLAUDIO MANZANEDA
+O CARBALLIÑO,gadisa_es,"=""32500""",CLAUDIO O CARBALLIÑO
+VERIN,gadisa_es,"=""32600""",CLAUDIO ROSYMAR
+POBRA DE TRIVES,gadisa_es,"=""32780""",CLAUDIO TRIVES
+VIANA DO BOLO,gadisa_es,"=""32550""",CLAUDIO VIANA
+VILAMARTIN DE VALDEORRAS,gadisa_es,"=""32340""",CLAUDIO VILAMARTIN DE VALDEORRAS
+VILAR DE BARRIO,gadisa_es,"=""32702""",CLAUDIO VILAR DE BARRIO
+VILARDEVOS,gadisa_es,"=""32616""",CLAUDIO VILARDEVOS
+Ourense,gadisa_es,"=""32004""",XOAN DE NOVOA
+O Barco,gadisa_es,"=""32317""",GADIS-HIPER O BARCO
+Maside,gadisa_es,"=""32570""",MASIDE
+O Carballiño,gadisa_es,"=""32500""",O CARBALLIÑO
+Verín,gadisa_es,"=""32600""",VERIN
+Xinzo de Limia,gadisa_es,"=""32630""",XINZO DE LIMIA II
+Orense,mcdonalds_es,"=""32005""",Orense Fonsillon
+Ourense,mcdonalds_es,"=""32004""",MCDONALDS ORENSE UNIVERSIDAD
+Orense,mcdonalds_es,"=""32003""",Orense PonteVella
+Orense,national,"=""32001""",Ourense Train Station
+Carballiño,ovs,"=""32500""",OVS Kids FC Carballino Rosalia
+OURENSE,visa,"=""32003""",unknown
+ORENSE,visa,"=""32003""",unknown
+Orense,vodafone_es,"=""32001""",Vodafone Orense - Vicente Risco
+Carballino,vodafone_es,"=""32500""",Vodafone Carballiño - Rosalía de Castro
+Verín,vodafone_es,"=""32600""",Vodafone Verín
+El Barco De Valdeorras,vodafone_es,"=""32300""",Vodafone Barco De Valdeorras
+Xinzo de Limia,vodafone_es,"=""32630""",Corner Ceblanal Xinzo
+Barbadas,vodafone_es,"=""32890""",Vodafone Barbadas - CC Carrefour
+O Barco De Valdeorras,western_union,"=""32300""",CORREOS Y TELEGRAFOS
+Xinzo De Limia,western_union,"=""32630""",CORREOS Y TELEGRAFOS
+A Rua,western_union,"=""32350""",CORREOS Y TELEGRAFOS
+Bande,western_union,"=""32840""",CORREOS Y TELEGRAFOS
+A Pobra De Trives,western_union,"=""32780""",CORREOS Y TELEGRAFOS
+Ribadavia,western_union,"=""32400""",CORREOS Y TELEGRAFOS
+Punxin,western_union,"=""32450""",CORREOS Y TELEGRAFOS
+Celanova,western_union,"=""32800""",CORREOS Y TELEGRAFOS
+Maceda,western_union,"=""32703""",CORREOS Y TELEGRAFOS
+Allariz,western_union,"=""32660""",CORREOS Y TELEGRAFOS
+Castro Caldelas,western_union,"=""32760""",CORREOS Y TELEGRAFOS
+O Carballi�o,western_union,"=""32500""",CORREOS Y TELEGRAFOS
+Leiro,western_union,"=""32420""",CORREOS Y TELEGRAFOS
+A Valenza,western_union,"=""32890""",CORREOS Y TELEGRAFOS A VALENZA
+Reboredo,western_union,"=""32901""",CORREOS Y TELEGRAFOS
+Ourense,western_union,"=""32005""",TIERRA MIA
+Barbadas,western_union,"=""32002""",LOCUTORIO SHAEL
+Verin,western_union,"=""32600""",CORREOS Y TELEGRAFOS
+Viana Do Bolo,western_union,"=""32550""",CORREOS Y TELEGRAFOS
+A Gudi�a,western_union,"=""32540""",CORREOS Y TELEGRAFOS

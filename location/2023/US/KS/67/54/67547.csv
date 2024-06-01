@@ -1,10 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-41449,bluerhino,Kinsley Food Pride,,Kinsley,KS,,US,+1 620-659-2671,,,Blue Rhino,Q65681213
-1369137,usps,KINSLEY,,KINSLEY,KS,,US,+1 620-659-2541,,"Mo-Fr 09:00-11:00,12:00-16:30; Sa 09:00-10:30",United States Postal Service,Q668687
-6754700006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,717 MARSH AVE,KINSLEY,KS,,US,,,,United States Postal Service,Q668687
-6754700004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,717 MARSH AVE,KINSLEY,KS,,US,,,,United States Postal Service,Q668687
-6754700007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,717 MARSH AVE,KINSLEY,KS,,US,,,,United States Postal Service,Q668687
-,visa,,,KINSLEY,KS,,US,,,,,
-,visa,,,KINSLEY,KS,,US,,,,,
-,visa,,,KINSLEY,KS,,US,,,,,
-,visa,,,KINSLEY,KS,,US,,,,,
+41449,bluerhino,Kinsley Food Pride,,Kinsley,KS,67547,US,+1 620-659-2671,,,Blue Rhino,Q65681213
+16114,dollar_general,Dollar General,,Kinsley,KS,67547,US,+1 620-371-8670,https://www.dollargeneral.com/store-directory/ks/kinsley/16114,Mo-Su 08:00-22:00,Dollar General,Q145168
+60992,little_free_library,Joan Weaver #60992 Kinsley KS,,Kinsley,KS,67547,US,,,,Little Free Library,Q6650101
+1369137,usps,KINSLEY,,KINSLEY,KS,67547,US,+1 620-659-2541,,"Mo-Fr 09:00-11:00,12:00-16:30; Sa 09:00-10:30",United States Postal Service,Q668687
+6754700006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,717 MARSH AVE,KINSLEY,KS,67547,US,,,,United States Postal Service,Q668687
+6754700004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,717 MARSH AVE,KINSLEY,KS,67547,US,,,,United States Postal Service,Q668687
+6754700007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,717 MARSH AVE,KINSLEY,KS,67547,US,,,,United States Postal Service,Q668687
+,visa,,,KINSLEY,KS,67547,US,,,,,
+,visa,,,KINSLEY,KS,67547,US,,,,,
+,visa,,,KINSLEY,KS,67547,US,,,,,
+,visa,,,KINSLEY,KS,67547,US,,,,,
+ea9922260eb11441aae2b1aca039187f,western_union,DOLLAR GENERAL #16114,,Kinsley,KS,67547,US,+1 620-371-8670,https://location.westernunion.com/us/ks/kinsley/ea9922260eb11441aae2b1aca039187f,Mo-Su 08:00-22:00,Western Union,Q861042
+b8e73572e2363e7c5774bb567d36510c,western_union,KINSLEY FOOD PRIDE,,Kinsley,KS,67547,US,+1 620-659-2671,https://location.westernunion.com/us/ks/kinsley/b8e73572e2363e7c5774bb567d36510c,Mo-Sa 07:00-20:00; Su 09:00-19:00,Western Union,Q861042

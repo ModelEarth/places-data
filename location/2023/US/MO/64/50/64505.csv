@@ -1,12 +1,20 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://stores.gnc.com/#24058202,gnc,GNC The Shoppes At North Village,,,MO,,US,+1 816-671-0116,https://stores.gnc.com/all-stores-missouri/st-joseph/5107-n-belt-hwy,Mo-Sa 10:00-19:00; Su 11:00-18:00,GNC,Q4808595
-https://stations.sinclairoil.com/mo/saint-joseph/1525-saint-joseph-ave,sinclair_us,Sinclair Gas Station,,Saint Joseph,MO,,US,+1 816-279-1141,https://stations.sinclairoil.com/mo/saint-joseph/1525-saint-joseph-ave,24/7,Sinclair,Q1290900
-8002451701,sunoco_us,Sunoco,,SAINT JOSEPH,MO,,US,,,Mo-Su 05:00-23:00,Sunoco,Q1423218
-6450500004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1525 SAINT JOSEPH AVE,SAINT JOSEPH,MO,,US,,,,United States Postal Service,Q668687
-6450500006,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1002 5TH AVE,SAINT JOSEPH,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,ST. JOSEPH,MO,,US,,,,,
-,visa,,,SAINT JOSEPH,MO,,US,,,,,
-,visa,,,SAINTJOE,MO,,US,,,,,
-,visa,,,ST JOSEPH,MO,,US,,,,,
-,visa,,,ST JOSEPH,MO,,US,,,,,
-,visa,,,ST JOSEPH,MO,,US,,,,,
+12131,burgerking,Burger King,,SAINT JOSEPH,MO,64505,US,+1 816-685-8954,https://www.bk.com/store-locator/store/restaurant_6997,Mo-Su 06:00-21:00,Burger King,Q177054
+cbdac04a-2c8f-41ff-acd2-e24dcbe17e4c,dairy_queen_us,3202 St Joseph Ave,,Saint Joseph,MO,64505,US,+1 816-233-5495,https://www.dairyqueen.com/locations/mo/saint-joseph/3202-st-joseph-ave/1291,,Dairy Queen,Q1141226
+219,dollar_general,Dollar General,,Saint Joseph,MO,64505,US,+1 417-231-9297,https://www.dollargeneral.com/store-directory/mo/saint-joseph/219,Mo-Su 08:00-22:00,Dollar General,Q145168
+18383,dollar_general,Dollar General,,Saint Joseph,MO,64505,US,+1 816-396-6043,https://www.dollargeneral.com/store-directory/mo/saint-joseph/18383,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://stores.gnc.com/#24058202,gnc,GNC The Shoppes At North Village,,,MO,64505,US,+1 816-671-0116,https://stores.gnc.com/all-stores-missouri/st-joseph/5107-n-belt-hwy,Mo-Sa 10:00-19:00; Su 11:00-18:00,GNC,Q4808595
+0000907784,phillips_66_conoco_76,JESSES LAST STOP,,SAINT JOSEPH,MO,64505,US,+1 816-364-1600,,,Phillips 66,Q1656230
+0000200715,phillips_66_conoco_76,FASTGAS #7,,SAINT JOSEPH,MO,64505,US,+1 816-233-1001,,,Phillips 66,Q1656230
+https://stations.sinclairoil.com/mo/saint-joseph/1525-saint-joseph-ave,sinclair_us,Sinclair Gas Station,,Saint Joseph,MO,64505,US,+1 816-279-1141,https://stations.sinclairoil.com/mo/saint-joseph/1525-saint-joseph-ave,24/7,Sinclair,Q1290900
+8002451701,sunoco_us,Sunoco,,SAINT JOSEPH,MO,64505,US,,,Mo-Su 05:00-23:00,Sunoco,Q1423218
+6450500004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1525 SAINT JOSEPH AVE,SAINT JOSEPH,MO,64505,US,,,,United States Postal Service,Q668687
+6450500006,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1002 5TH AVE,SAINT JOSEPH,MO,64505,US,,,,United States Postal Service,Q668687
+0000008472,valero,QUICK STOP FOOD 2,,SAINT JOSEPH,MO,64505,US,+1 816-671-1060,https://locations.valero.com/en-us/LocationDetails/Index/2143-ST-JOSEPH-AVE/0000008472,,Valero,Q1283291
+,visa,,,ST. JOSEPH,MO,64505,US,,,,,
+,visa,,,SAINT JOSEPH,MO,64505,US,,,,,
+,visa,,,SAINTJOE,MO,64505,US,,,,,
+,visa,,,ST JOSEPH,MO,64505,US,,,,,
+,visa,,,ST JOSEPH,MO,64505,US,,,,,
+,visa,,,ST JOSEPH,MO,64505,US,,,,,
+624f07e6d0deb5f1315e8d04a02a7fff,western_union,DOLLAR GENERAL #219,,Saint Joseph,MO,64505,US,+1 417-231-9297,https://location.westernunion.com/us/mo/saint-joseph/624f07e6d0deb5f1315e8d04a02a7fff,Mo-Su 08:00-22:00,Western Union,Q861042

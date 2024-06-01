@@ -1,8 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://www.circlek.se/station/circle-k-mora-tuvan,circle_k_se,CIRCLE K MORA TUVAN,,Mora,,,SE,+46 250 109 84,https://www.circlek.se/station/circle-k-mora-tuvan,Mo-Su 06:00-24:00,Circle K,Q3268010
-https://www.circlek.se/station/circle-k-mora-kristineberg,circle_k_se,CIRCLE K MORA KRISTINEBERG,,Mora,,,SE,+46 250 172 00,https://www.circlek.se/station/circle-k-mora-kristineberg,Mo-Fr 05:00-24:00; Sa 06:00-24:00; Su 07:00-24:00,Circle K,Q3268010
-MXXX61,enterprise,Mora Train Station,,Mora,,,SE,+46 250 61 90 00,,,Enterprise Rent-A-Car,Q17085454
-https://www.firsthotels.com/hotels/sweden/mora/hotell-kung-gosta-first-partner-collection/,first_hotels,Hotell Kung Gösta | First Partner Collection,,Mora,,,SE,,https://www.firsthotels.com/hotels/sweden/mora/hotell-kung-gosta-first-partner-collection/,,First Hotels,Q11969007
-S653,jysk,Mora,,Mora,,,SE,+46 250 59 32 35,https://jysk.se/butiker?storeId=S653,Mo-Fr 10:00-19:00; Sa 10:00-16:00; Su 11:00-16:00,JYSK,Q138913
-75221773_001-renault,renault,Bilkompaniet Mora Leksand Malung Mora,,Mora,,,SE,+46 250 288 00,,,Renault,Q6686
-75221773_001-dacia,renault,Bilkompaniet Mora Leksand Malung Mora,,Mora,,,SE,+46 250 288 00,,,Dacia,Q27460
+https://www.circlek.se/station/circle-k-mora-tuvan,circle_k_se,CIRCLE K MORA TUVAN,,Mora,,79232,SE,+46 250 109 84,https://www.circlek.se/station/circle-k-mora-tuvan,Mo-Su 06:00-24:00,Circle K,Q3268010
+https://www.circlek.se/station/circle-k-mora-kristineberg,circle_k_se,CIRCLE K MORA KRISTINEBERG,,Mora,,79232,SE,+46 250 172 00,https://www.circlek.se/station/circle-k-mora-kristineberg,Mo-Fr 05:00-24:00; Sa 06:00-24:00; Su 07:00-24:00,Circle K,Q3268010
+MXXX61,enterprise,Mora Train Station,,Mora,,79232,SE,+46 250 61 90 00,,,Enterprise Rent-A-Car,Q17085454
+https://www.firsthotels.com/hotels/sweden/mora/hotell-kung-gosta-first-partner-collection/,first_hotels,Hotell Kung Gösta | First Partner Collection,,Mora,,79232,SE,,https://www.firsthotels.com/hotels/sweden/mora/hotell-kung-gosta-first-partner-collection/,,First Hotels,Q11969007
+S653,jysk,Mora,,Mora,,79232,SE,+46 250 59 32 35,https://jysk.se/butiker?storeId=S653,Mo-Fr 10:00-19:00; Sa 10:00-16:00; Su 11:00-16:00,JYSK,Q138913
+37153830,nissan_europe,Bilkompaniet Mora,,Mora,,79232,SE,+46 250 288 00,http://nissan.bilkompaniet.se,,Nissan,Q20165
+75221773_001-renault,renault,Bilkompaniet Mora Leksand Malung Mora,,Mora,,79232,SE,+46 250 288 00,,,Renault,Q6686
+75221773_001-dacia,renault,Bilkompaniet Mora Leksand Malung Mora,,Mora,,79232,SE,+46 250 288 00,,,Dacia,Q27460

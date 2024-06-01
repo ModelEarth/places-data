@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-GS0008327,mercedes_benz,"Mercedes-Benz Automobil AG, Zweigniederlassung Bern",,Bern 22,Bern,,CH,+41 31 339 77 77,https://www.mercedes-benz-merbag-bern-personenwagen.ch/de/desktop/home.html,"Mo-Th 07:30-18:30,08:00-18:30; Fr 07:30-18:00,08:00-18:00,08:00-18:30; Sa 09:00-17:00",Mercedes-Benz,Q36008
-,visa,,,BERN 6,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERNA 8,BE,,CH,,,,,
-,visa,,,BERN 22,BE,,CH,,,,,
+GS0008327,mercedes_benz,"Mercedes-Benz Automobil AG, Zweigniederlassung Bern",,Bern 22,Bern,3000,CH,+41 31 339 77 77,https://www.mercedes-benz-merbag-bern-personenwagen.ch/de/desktop/home.html,"Mo-Th 07:30-18:30,08:00-18:30; Fr 07:30-18:00,08:00-18:00,08:00-18:30; Sa 09:00-17:00",Mercedes-Benz,Q36008
+,visa,,,BERN 6,BE,3000,CH,,,,,
+,visa,,,BERN,BE,3000,CH,,,,,
+,visa,,,BERN,BE,3000,CH,,,,,
+,visa,,,BERNA 8,BE,3000,CH,,,,,
+,visa,,,BERN 22,BE,3000,CH,,,,,

@@ -1,29 +1,29 @@
 City,Place Name,Zipcode,Name
-Kota Tangerang Selatan,ashley_furniture,,unknown,"Ashley Kota Tangerang Selatan, BT"
-Kabupaten Tangerang,ashley_furniture,,unknown,"Ashley Kabupaten Tangerang, BT"
-Jakarta,audi,Jl. Sultan Iskandar Muda Kav. 12240 Jakarta,unknown,Audi Pondok Indah
-Jakarta,audi,Jl. RA Kartini Kavling 14 12440 Jakarta,unknown,Audi Pondok Indah
-Kota Tangerang Selatan,bp,,unknown,bp Graha Raya Silktown
-Tanggerang Selatan,bp,,unknown,bp GS Paramount
-Kota Tangerang,bp,,unknown,bp Imam Bonjol
-Tangerang Selatan,mercedes_benz,,unknown,PT. Panji Rama Otomotif
-TANGERANG,shell,,unknown,SHELL PONDOK CABE - TGR
-KOTA TANGERANG,shell,,unknown,SHELL KARANG TENGAH-1 TGR DO
- TANGERANG,shell,,unknown,SHELL SERANG BALARAJA-1 TGR
-TANGERANG SELATAN,shell,,unknown,SHELL BINTARO U-TOWN - TGR
-KOTA TANGERANG SELATAN,shell,,unknown,SHELL CEGER RAYA-1 TGR
-CILEGON,shell,,unknown,SHELL AHMAD YANI - CILEGON DO
-SERANG,shell,,unknown,SHELL CIKANDE-1 SERANG
-KABUPATEN TANGERANG,shell,,unknown,SHELL PIK-2 TGR DO
-CILEGON,visa,,unknown,unknown
-JAKARTA,visa,,unknown,unknown
-TANGERANG,visa,,unknown,unknown
-TANGERANG SELATAN,visa,,unknown,unknown
-BOGOR,visa,,unknown,unknown
-Serang,western_union,,unknown,KOPERASI PAYU 92
-Tangerang,western_union,,unknown,BRI UNIT PASAR MALABAR
-Tangerang Selatan,western_union,,unknown,PEGADAIAN UPS PONDOK CABE
-Cilegon,western_union,,unknown,PT POS KPC CILEGON JOMBANG TANGSI
-Pandeglang,western_union,,unknown,PT POS KPC CIMANGGU
-Lebak,western_union,,unknown,KOPERASI PAYU 587
-Rangkas Bitung,western_union,,unknown,KOPERASI PAYU 591
+Kota Tangerang Selatan,ashley_furniture,"=""15325""","Ashley Kota Tangerang Selatan, BT"
+Kabupaten Tangerang,ashley_furniture,"=""15331""","Ashley Kabupaten Tangerang, BT"
+Jakarta,audi,"=""12240""",Audi Pondok Indah
+Jakarta,audi,"=""12440""",Audi Pondok Indah
+Kota Tangerang Selatan,bp,"=""15326""",bp Graha Raya Silktown
+Tanggerang Selatan,bp,"=""15332""",bp GS Paramount
+Kota Tangerang,bp,"=""15115""",bp Imam Bonjol
+Tangerang Selatan,mercedes_benz,"=""15331""",PT. Panji Rama Otomotif
+TANGERANG,shell,"=""15418""",SHELL PONDOK CABE - TGR
+KOTA TANGERANG,shell,"=""15157""",SHELL KARANG TENGAH-1 TGR DO
+ TANGERANG,shell,"=""15610""",SHELL SERANG BALARAJA-1 TGR
+TANGERANG SELATAN,shell,"=""15413""",SHELL BINTARO U-TOWN - TGR
+KOTA TANGERANG SELATAN,shell,"=""15222""",SHELL CEGER RAYA-1 TGR
+CILEGON,shell,"=""42422""",SHELL AHMAD YANI - CILEGON DO
+SERANG,shell,"=""42186""",SHELL CIKANDE-1 SERANG
+KABUPATEN TANGERANG,shell,"=""15214""",SHELL PIK-2 TGR DO
+CILEGON,visa,"=""42124""",unknown
+JAKARTA,visa,"=""15211""",unknown
+TANGERANG,visa,"=""15224""",unknown
+TANGERANG SELATAN,visa,"=""15417""",unknown
+BOGOR,visa,"=""16125""",unknown
+Serang,western_union,unknown,KOPERASI PAYU 92
+Tangerang,western_union,unknown,BRI UNIT PASAR MALABAR
+Tangerang Selatan,western_union,unknown,PEGADAIAN UPS PONDOK CABE
+Cilegon,western_union,unknown,PT POS KPC CILEGON JOMBANG TANGSI
+Pandeglang,western_union,"=""42284""",PT POS KPC CIMANGGU
+Lebak,western_union,unknown,KOPERASI PAYU 587
+Rangkas Bitung,western_union,unknown,KOPERASI PAYU 591

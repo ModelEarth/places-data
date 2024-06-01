@@ -1,46 +1,46 @@
 City,Place Name,Zipcode,Name
-Šahy,billa,,unknown,ŠAHY
-Nitra,billa,,unknown,NITRA OC CENTRO
-Štúrovo,billa,,unknown,ŠTÚROVO
-Topoľčany,billa,,unknown,TOPOĽČANY OC TOPOLIS
-Komárno,billa,,unknown,KOMÁRNO
-Levice,billa,,unknown,LEVICE
-Nové Zámky,billa,,unknown,NOVÉ ZAMKY
-Šaľa,billa,,unknown,"SALA,SNP"
-Šurany,billa,,unknown,ŠURANY
-Zlaté Moravce,billa,,unknown,ZLATE MORAVCE
-Želiezovce,billa,,unknown,ŽELIEZOVCE
-Zlaté Moravce,deichmann,,unknown,DEICHMANN predajňu Zlaté Moravce Továrenská 3647/35C
-Topoľčany,deichmann,,unknown,DEICHMANN predajňu Topoľčany P. O. Hviezdoslava 4997
-Štúrovo,deichmann,,unknown,DEICHMANN predajňu Štúrovo Hlavná 2956/71
-Šaľa-Veča,deichmann,,unknown,DEICHMANN predajňu Šaľa-Veča Fraňa Kráľa 2422/2A
-Nové Zámky,deichmann,,unknown,DEICHMANN predajňu Nové Zámky Nitrianska Cesta 109/E
-Nitra,deichmann,,unknown,DEICHMANN predajňu Nitra Bratislavská 5
-Levice,deichmann,,unknown,DEICHMANN predajňu Levice Turecký Rad 11
-Komárno,deichmann,,unknown,DEICHMANN predajňu Komárno Bratislavská 4579
-Topoľčany,dr_max,,unknown,"Bernolákova 2476/34, Topoľčany"
-Nitra,dr_max,,unknown,"Špitálska 4, Nitra"
-Nové Zámky,dr_max,,unknown,"Letomostie 2/9694, Nové Zámky"
-Levice,dr_max,,unknown,"Námestia Hrdinov 15, Levice"
-Šaľa,dr_max,,unknown,"Nemocničná 933, Šaľa"
-Komárno,dr_max,,unknown,"Župná 4462, Komárno"
-Štúrovo,dr_max,,unknown,"Jesenského 3559/135, Štúrovo"
-Vráble,dr_max,,unknown,"Moravská 1211/31, Vráble"
-Kolárovo,dr_max,,unknown,"Brnenské námestie 3, Kolárovo"
-Nitra,mercedes_benz,,unknown,"Motor - Car Nitra, s.r.o."
-ZLATNA NA OSTROVE,shell,,unknown,8639 ZLATNÁ NA OSTROVE
-Komárno,shell,,unknown,8299 KOMARNO
-Nitra,shell,,unknown,8208 NITRA-CHRENOVSKÁ (I)
-NITRA,shell,,unknown,8218 NITRA-NOVOZÁMOCKÁ (III)
-BELADICE,shell,,unknown,8245 BELADICE
-Šaľa,shell,,unknown,8222 ŠAĽA
-Topoľčany,shell,,unknown,8217 TOPOĽČANY
-TOPOĽČANY,shell,,unknown,"8265 TOPOĽČANY, KRUSOVSKA (II)"
-Nové Zámky,shell,,unknown,8211 NOVÉ ZÁMKY
-Nitra,tedi,,unknown,TEDi Betriebs s.r.o.
-Sturovo,tedi,,unknown,TEDi Betriebs s.r.o.
-Levice,tedi,,unknown,TEDi Betriebs s.r.o.
-Zlate Moravce,tedi,,unknown,TEDi Betriebs s.r.o.
-Topolcany,tedi,,unknown,TEDi Betriebs s.r.o.
-Nové Zámky,tedi,,unknown,TEDi Betriebs s.r.o.
-Komárno,tedi,,unknown,TEDi Betriebs s.r.o.
+Šahy,billa,"=""936 01""",ŠAHY
+Nitra,billa,"=""949 01""",NITRA OC CENTRO
+Štúrovo,billa,"=""943 01""",ŠTÚROVO
+Topoľčany,billa,"=""955 01""",TOPOĽČANY OC TOPOLIS
+Komárno,billa,"=""945 01""",KOMÁRNO
+Levice,billa,"=""934 01""",LEVICE
+Nové Zámky,billa,"=""940 02""",NOVÉ ZAMKY
+Šaľa,billa,"=""927 01""","SALA,SNP"
+Šurany,billa,"=""942 01""",ŠURANY
+Zlaté Moravce,billa,"=""953 01""",ZLATE MORAVCE
+Želiezovce,billa,"=""937 01""",ŽELIEZOVCE
+Zlaté Moravce,deichmann,"=""95301""",DEICHMANN predajňu Zlaté Moravce Továrenská 3647/35C
+Topoľčany,deichmann,"=""95501""",DEICHMANN predajňu Topoľčany P. O. Hviezdoslava 4997
+Štúrovo,deichmann,"=""94301""",DEICHMANN predajňu Štúrovo Hlavná 2956/71
+Šaľa-Veča,deichmann,"=""92705""",DEICHMANN predajňu Šaľa-Veča Fraňa Kráľa 2422/2A
+Nové Zámky,deichmann,"=""94067""",DEICHMANN predajňu Nové Zámky Nitrianska Cesta 109/E
+Nitra,deichmann,"=""94901""",DEICHMANN predajňu Nitra Bratislavská 5
+Levice,deichmann,"=""93405""",DEICHMANN predajňu Levice Turecký Rad 11
+Komárno,deichmann,"=""94501""",DEICHMANN predajňu Komárno Bratislavská 4579
+Topoľčany,dr_max,"=""955 01""","Bernolákova 2476/34, Topoľčany"
+Nitra,dr_max,"=""949 01""","Špitálska 4, Nitra"
+Nové Zámky,dr_max,"=""940 02""","Letomostie 2/9694, Nové Zámky"
+Levice,dr_max,"=""934 01""","Námestia Hrdinov 15, Levice"
+Šaľa,dr_max,"=""927 01""","Nemocničná 933, Šaľa"
+Komárno,dr_max,"=""945 01""","Župná 4462, Komárno"
+Štúrovo,dr_max,"=""943 01""","Jesenského 3559/135, Štúrovo"
+Vráble,dr_max,"=""952 01""","Moravská 1211/31, Vráble"
+Kolárovo,dr_max,"=""946 03""","Brnenské námestie 3, Kolárovo"
+Nitra,mercedes_benz,"=""949 01""","Motor - Car Nitra, s.r.o."
+ZLATNA NA OSTROVE,shell,"=""946 12""",8639 ZLATNÁ NA OSTROVE
+Komárno,shell,"=""945 01""",8299 KOMARNO
+Nitra,shell,"=""949 01""",8208 NITRA-CHRENOVSKÁ (I)
+NITRA,shell,"=""949 05""",8218 NITRA-NOVOZÁMOCKÁ (III)
+BELADICE,shell,"=""951 75""",8245 BELADICE
+Šaľa,shell,"=""927 01""",8222 ŠAĽA
+Topoľčany,shell,"=""955 01""",8217 TOPOĽČANY
+TOPOĽČANY,shell,"=""955 01""","8265 TOPOĽČANY, KRUSOVSKA (II)"
+Nové Zámky,shell,"=""940 01""",8211 NOVÉ ZÁMKY
+Nitra,tedi,"=""949 01""",TEDi Betriebs s.r.o.
+Sturovo,tedi,"=""94301""",TEDi Betriebs s.r.o.
+Levice,tedi,"=""934 01""",TEDi Betriebs s.r.o.
+Zlate Moravce,tedi,"=""953 01""",TEDi Betriebs s.r.o.
+Topolcany,tedi,"=""95501""",TEDi Betriebs s.r.o.
+Nové Zámky,tedi,"=""940 67""",TEDi Betriebs s.r.o.
+Komárno,tedi,"=""94501""",TEDi Betriebs s.r.o.

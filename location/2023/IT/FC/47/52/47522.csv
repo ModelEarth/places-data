@@ -1,21 +1,21 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-140177,conad_it,Conad City,"PIAZZA INDIPENDENZA 2, 47522 CESENA",,FC,,IT,+39 0547 372008,https://www.conad.it/ricerca-negozi/conad-city-piazza-indipendenza-2-47522-cesena--001498,Mo-Sa 07:00-20:00; Su 08:30-12:30,Conad City,Q57543102
-144161,conad_it,Conad City,"VIA G. BELLETTI 94, 47522 CESENA",,FC,,IT,+39 0547 330075,https://www.conad.it/ricerca-negozi/conad-city-via-g-belletti-94-47522-cesena--001457,Mo-Sa 07:30-20:00; Su 08:30-13:00,Conad City,Q57543102
-144138,conad_it,,"VIA RAVENNATE 1954, 47522 CESENA",,FC,,IT,+39 0547 383111,https://www.conad.it/ricerca-negozi/tuday-conad-via-ravennate-1954-47522-cesena--001528,Mo-Sa 07:30-20:00,Tuday Conad,
-140356,conad_it,Conad City,"VIA DISMANO 4910, 47522 CESENA",,FC,,IT,+39 0547 317024,https://www.conad.it/ricerca-negozi/conad-city-via-dismano-4910-47522-cesena--001594,Mo-Sa 07:00-19:30; Su 08:00-12:30,Conad City,Q57543102
-140336,conad_it,Conad City,"VIA RAVENNATE 5101, 47522 CESENA",,FC,,IT,+39 0547 353079,https://www.conad.it/ricerca-negozi/conad-city-via-ravennate-5101-47522-cesena--008672,Mo-Sa 07:30-19:30; Su 08:30-12:30,Conad City,Q57543102
-68412465,moneygram,HAZI BADSHA PUNTO SCUOLA,,CESENA,FC,,IT,+39 0547 610746,,Mo-Su 08:00-23:00,MoneyGram,Q1944412
-T07139,q8_italia,Q8,,CESENA,FC,,IT,,,,Q8,Q1634762
-T07085,q8_italia,Q8,,CESENA,FC,,IT,,,,Q8,Q1634762
-https://negozi.tigota.it/5910-cesena,tigota_it,Tigotà,,Cesena,Cesena,,IT,+39 0547 603336,https://negozi.tigota.it/5910-cesena,"Mo-Sa 08:30-19:30; Su 09:00-13:00,15:00-19:00",Tigotà,Q107464330
-,visa,,,BORELLO,FC,,IT,,,,,
-,visa,,,SAN VITTORE,FC,,IT,,,,,
-,visa,,,CESENA,FC,,IT,,,,,
-,visa,,,CESENA,FC,,IT,,,,,
-,visa,,,CESENA,FC,,IT,,,,,
-,visa,,,DIEGARO,FC,,IT,,,,,
-,visa,,,PIEVESESTINA,FC,,IT,,,,,
-,visa,,,SAN GIORGIO DI CESENA,FC,,IT,,,,,
-ff84e8488ed8960160551a67083314a1,western_union,TABACCHERIA 72,,Cesena,FORLI CESENA,,IT,+39 0547 334470,https://location.westernunion.com/it/forli-cesena/cesena/ff84e8488ed8960160551a67083314a1,Mo-Sa 06:30-20:00; Su 07:30-12:30,Western Union,Q861042
-b7c51971349420d085a80ebcc0b9a13c,western_union,DRUDI MARCO,,Cesena,FORLI CESENA,,IT,+39 0547 630334,https://location.westernunion.com/it/forli-cesena/cesena/b7c51971349420d085a80ebcc0b9a13c,Mo-Su 08:30-20:00,Western Union,Q861042
-10012df2e88e847840196fbaf7e6b276,western_union,CAFFE INCONTRO DI NARDI ROBERTO,,Cesena,FORLI CESENA,,IT,+39 0547 324508,https://location.westernunion.com/it/forli-cesena/cesena/10012df2e88e847840196fbaf7e6b276,Mo-Sa 06:00-19:30,Western Union,Q861042
+140177,conad_it,Conad City,"PIAZZA INDIPENDENZA 2, 47522 CESENA",,FC,47522,IT,+39 0547 372008,https://www.conad.it/ricerca-negozi/conad-city-piazza-indipendenza-2-47522-cesena--001498,Mo-Sa 07:00-20:00; Su 08:30-12:30,Conad City,Q57543102
+144161,conad_it,Conad City,"VIA G. BELLETTI 94, 47522 CESENA",,FC,47522,IT,+39 0547 330075,https://www.conad.it/ricerca-negozi/conad-city-via-g-belletti-94-47522-cesena--001457,Mo-Sa 07:30-20:00; Su 08:30-13:00,Conad City,Q57543102
+144138,conad_it,,"VIA RAVENNATE 1954, 47522 CESENA",,FC,47522,IT,+39 0547 383111,https://www.conad.it/ricerca-negozi/tuday-conad-via-ravennate-1954-47522-cesena--001528,Mo-Sa 07:30-20:00,Tuday Conad,
+140356,conad_it,Conad City,"VIA DISMANO 4910, 47522 CESENA",,FC,47522,IT,+39 0547 317024,https://www.conad.it/ricerca-negozi/conad-city-via-dismano-4910-47522-cesena--001594,Mo-Sa 07:00-19:30; Su 08:00-12:30,Conad City,Q57543102
+140336,conad_it,Conad City,"VIA RAVENNATE 5101, 47522 CESENA",,FC,47522,IT,+39 0547 353079,https://www.conad.it/ricerca-negozi/conad-city-via-ravennate-5101-47522-cesena--008672,Mo-Sa 07:30-19:30; Su 08:30-12:30,Conad City,Q57543102
+68412465,moneygram,HAZI BADSHA PUNTO SCUOLA,,CESENA,FC,47522,IT,+39 0547 610746,,Mo-Su 08:00-23:00,MoneyGram,Q1944412
+T07139,q8_italia,Q8,,CESENA,FC,47522,IT,,,,Q8,Q1634762
+T07085,q8_italia,Q8,,CESENA,FC,47522,IT,,,,Q8,Q1634762
+https://negozi.tigota.it/5910-cesena,tigota_it,Tigotà,,Cesena,Cesena,47522,IT,+39 0547 603336,https://negozi.tigota.it/5910-cesena,"Mo-Sa 08:30-19:30; Su 09:00-13:00,15:00-19:00",Tigotà,Q107464330
+,visa,,,BORELLO,FC,47522,IT,,,,,
+,visa,,,SAN VITTORE,FC,47522,IT,,,,,
+,visa,,,CESENA,FC,47522,IT,,,,,
+,visa,,,CESENA,FC,47522,IT,,,,,
+,visa,,,CESENA,FC,47522,IT,,,,,
+,visa,,,DIEGARO,FC,47522,IT,,,,,
+,visa,,,PIEVESESTINA,FC,47522,IT,,,,,
+,visa,,,SAN GIORGIO DI CESENA,FC,47522,IT,,,,,
+ff84e8488ed8960160551a67083314a1,western_union,TABACCHERIA 72,,Cesena,FORLI CESENA,47522,IT,+39 0547 334470,https://location.westernunion.com/it/forli-cesena/cesena/ff84e8488ed8960160551a67083314a1,Mo-Sa 06:30-20:00; Su 07:30-12:30,Western Union,Q861042
+b7c51971349420d085a80ebcc0b9a13c,western_union,DRUDI MARCO,,Cesena,FORLI CESENA,47522,IT,+39 0547 630334,https://location.westernunion.com/it/forli-cesena/cesena/b7c51971349420d085a80ebcc0b9a13c,Mo-Su 08:30-20:00,Western Union,Q861042
+10012df2e88e847840196fbaf7e6b276,western_union,CAFFE INCONTRO DI NARDI ROBERTO,,Cesena,FORLI CESENA,47522,IT,+39 0547 324508,https://location.westernunion.com/it/forli-cesena/cesena/10012df2e88e847840196fbaf7e6b276,Mo-Sa 06:00-19:30,Western Union,Q861042

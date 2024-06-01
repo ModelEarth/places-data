@@ -1,45 +1,45 @@
 City,Place Name,Zipcode,Name
-unknown,accor,Avenue de St Exupéry 97310 KOUROU,unknown,Hotel Mercure Kourou Ariatel
-unknown,accor,45 Rue De L Ara Bleu 97300 CAYENNE,unknown,Mercure Cayenne Royal Amazonia hotel
-unknown,accor,26-28 AVE GENERAL GAULLE 97300 CAYENNE,unknown,"Ibis Styles Cayenne Ctre Amazonia, open spring 2024"
-Cayenne,bmw_group,,unknown,JCS Automobiles
-Cayenne,enterprise,,unknown,Cayenne
-Cayenne,kpmg_fr,,unknown,KPMG Cayenne
-97351 Matoury,mcdonalds_latin_america,,unknown,McDonald's Matoury
-97300 Cayenne,mcdonalds_latin_america,,unknown,McDonald's Cayenne
-97310 Kourou,mcdonalds_latin_america,,unknown,McDonald's Kourou
-CAYENNE,moneygram,,unknown,C3 GUIOLET CONSULTING - CAYENNE
-MATOURY,moneygram,,unknown,JRN SOLUTION MULTISERVICES
-MANA,moneygram,,unknown,KOU LY - MANA
-SAINT-LAURENT-DU-MARONI,moneygram,,unknown,PASHA MULTISERVICES SUPERETTE - SAINT-LA
-KOUROU,moneygram,,unknown,CARNOR
-REMIRE MONTJOLY,moneygram,,unknown,BONJOUR
-Saint Laurent du Maroni,sixt,,unknown,Car Hire St. Laurent du Maroni | SIXT rent a car
-Kourou,sixt,,unknown,Car Hire Kourou | SIXT rent a car
-Matoury,sixt,,unknown,Car Hire Cayenne Airport | SIXT rent a car
-Cayenne,sixt,,unknown,Car Hire Cayenne | SIXT rent a car
-CAYENNE,totalenergies,,unknown,TOTAL DEUX ROUES
-REMIRE MONTJOLY,totalenergies,,unknown,TOTAL REMIRE
-MATOURY,totalenergies,,unknown,TOTA STOUPAN
-KOUROU,totalenergies,,unknown,TOTAL KDIS
-SAINT LAURENT DU MARONI,totalenergies,,unknown,TOTAL SAINT LAURENT
-SAINT GEORGES DE L'OYAPOCK,totalenergies,,unknown,TOTAL SAINT GEORGES
-ST GEORGES,visa,,unknown,unknown
-REGINA,visa,,unknown,unknown
-CAMOPI,visa,,unknown,unknown
-REMIRE MONTJOLY,visa,,unknown,unknown
-REMIRE-MONTJOLY,visa,,unknown,unknown
-CAYENNE,visa,,unknown,unknown
-ROURA,visa,,unknown,unknown
-MATOURY,visa,,unknown,unknown
-MACOURIA,visa,,unknown,unknown
-KOUROU,visa,,unknown,unknown
-SINNAMARY,visa,,unknown,unknown
-IRACOUBO,visa,,unknown,unknown
-MANA,visa,,unknown,unknown
-MARIPASOULA,visa,,unknown,unknown
-ST LAURENT DU MARONI,visa,,unknown,unknown
-SAINT LAURENT,visa,,unknown,unknown
-ST LAURENT,visa,,unknown,unknown
-POMPIDOU PAPA ICHTON,visa,,unknown,unknown
-GRAND SANTI,visa,,unknown,unknown
+unknown,accor,unknown,Hotel Mercure Kourou Ariatel
+unknown,accor,unknown,Mercure Cayenne Royal Amazonia hotel
+unknown,accor,unknown,"Ibis Styles Cayenne Ctre Amazonia, open spring 2024"
+Cayenne,bmw_group,"=""97327""",JCS Automobiles
+Cayenne,enterprise,"=""97344""",Cayenne
+Cayenne,kpmg_fr,"=""97300""",KPMG Cayenne
+97351 Matoury,mcdonalds_latin_america,unknown,McDonald's Matoury
+97300 Cayenne,mcdonalds_latin_america,unknown,McDonald's Cayenne
+97310 Kourou,mcdonalds_latin_america,unknown,McDonald's Kourou
+CAYENNE,moneygram,"=""97300""",C3 GUIOLET CONSULTING - CAYENNE
+MATOURY,moneygram,"=""97351""",JRN SOLUTION MULTISERVICES
+MANA,moneygram,"=""97360""",KOU LY - MANA
+SAINT-LAURENT-DU-MARONI,moneygram,"=""97320""",PASHA MULTISERVICES SUPERETTE - SAINT-LA
+KOUROU,moneygram,"=""97310""",CARNOR
+REMIRE MONTJOLY,moneygram,"=""97354""",BONJOUR
+Saint Laurent du Maroni,sixt,"=""97320""",Car Hire St. Laurent du Maroni | SIXT rent a car
+Kourou,sixt,"=""97310""",Car Hire Kourou | SIXT rent a car
+Matoury,sixt,"=""97351""",Car Hire Cayenne Airport | SIXT rent a car
+Cayenne,sixt,"=""97300""",Car Hire Cayenne | SIXT rent a car
+CAYENNE,totalenergies,"=""97300""",TOTAL DEUX ROUES
+REMIRE MONTJOLY,totalenergies,"=""97354""",TOTAL REMIRE
+MATOURY,totalenergies,"=""97351""",TOTA STOUPAN
+KOUROU,totalenergies,"=""97310""",TOTAL KDIS
+SAINT LAURENT DU MARONI,totalenergies,"=""97320""",TOTAL SAINT LAURENT
+SAINT GEORGES DE L'OYAPOCK,totalenergies,"=""97313""",TOTAL SAINT GEORGES
+ST GEORGES,visa,"=""97313""",unknown
+REGINA,visa,"=""97390""",unknown
+CAMOPI,visa,"=""97330""",unknown
+REMIRE MONTJOLY,visa,"=""97354""",unknown
+REMIRE-MONTJOLY,visa,"=""97354""",unknown
+CAYENNE,visa,"=""97300""",unknown
+ROURA,visa,"=""97311""",unknown
+MATOURY,visa,"=""97351""",unknown
+MACOURIA,visa,"=""97355""",unknown
+KOUROU,visa,"=""97310""",unknown
+SINNAMARY,visa,"=""97315""",unknown
+IRACOUBO,visa,"=""97350""",unknown
+MANA,visa,"=""97360""",unknown
+MARIPASOULA,visa,"=""97370""",unknown
+ST LAURENT DU MARONI,visa,"=""97320""",unknown
+SAINT LAURENT,visa,"=""97320""",unknown
+ST LAURENT,visa,"=""97320""",unknown
+POMPIDOU PAPA ICHTON,visa,"=""97316""",unknown
+GRAND SANTI,visa,"=""97340""",unknown

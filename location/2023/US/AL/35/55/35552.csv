@@ -1,6 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1360761,usps,DETROIT,,DETROIT,AL,,US,+1 205-273-4227,,Mo-Fr 08:00-12:00; Sa 08:00-11:00,United States Postal Service,Q668687
-3555200003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,65424 HIGHWAY 17,DETROIT,AL,,US,,,,United States Postal Service,Q668687
-3555200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,65910 HIGHWAY 17,DETROIT,AL,,US,,,,United States Postal Service,Q668687
-3555200001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,65910 HIGHWAY 17,DETROIT,AL,,US,,,,United States Postal Service,Q668687
-3555200004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,65910 HIGHWAY 17,DETROIT,AL,,US,,,,United States Postal Service,Q668687
+19704,dollar_general,Dollar General,,Detroit,AL,35552,US,+1 205-387-3712,https://www.dollargeneral.com/store-directory/al/detroit/19704,Mo-Su 07:00-21:00,Dollar General,Q145168
+1360761,usps,DETROIT,,DETROIT,AL,35552,US,+1 205-273-4227,,Mo-Fr 08:00-12:00; Sa 08:00-11:00,United States Postal Service,Q668687
+3555200003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,65424 HIGHWAY 17,DETROIT,AL,35552,US,,,,United States Postal Service,Q668687
+3555200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,65910 HIGHWAY 17,DETROIT,AL,35552,US,,,,United States Postal Service,Q668687
+3555200001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,65910 HIGHWAY 17,DETROIT,AL,35552,US,,,,United States Postal Service,Q668687
+3555200004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,65910 HIGHWAY 17,DETROIT,AL,35552,US,,,,United States Postal Service,Q668687
+d89df5c04006c2e9f9b34aaf155b8240,western_union,DOLLAR GENERAL #19704,,Detroit,AL,35552,US,+1 205-387-3712,https://location.westernunion.com/us/al/detroit/d89df5c04006c2e9f9b34aaf155b8240,Mo-Su 08:00-22:00,Western Union,Q861042

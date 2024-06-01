@@ -1,15 +1,20 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-70675,bluerhino,Rhodes 101 Stop #220,,Chaffee,MO,,US,+1 573-887-3711,,,Blue Rhino,Q65681213
-171937,bluerhino,Family Dollar #10528,,Chaffee,MO,,US,+1 573-887-3748,,,Blue Rhino,Q65681213
-39495,citi,ATM Chaffee Banking Center,,Chaffee,MO,,US,,,,Citibank,Q857063
-76308,citi,ATM SOUTHERN BANK,,Chaffee,MO,,US,,,,Citibank,Q857063
-1357580,usps,CHAFFEE,,CHAFFEE,MO,,US,+1 573-887-3594,,"Mo-Fr 09:00-11:00,12:00-16:30; Sa 08:30-10:30",United States Postal Service,Q668687
-6374000003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,217 S MAIN ST,CHAFFEE,MO,,US,,,,United States Postal Service,Q668687
-6374000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,217 S MAIN ST,CHAFFEE,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,CHAFFEE,MO,,US,,,,,
-,visa,,,CHAFFEE,MO,,US,,,,,
-,visa,,,CHAFFEE,MO,,US,,,,,
-,visa,,,CHAFFEE,MO,,US,,,,,
-,visa,,,CHAFFEE,MO,,US,,,,,
-,visa,,,CHAFFEE,MO,,US,,,,,
-,visa,,,CHAFFEE,MO,,US,,,,,
+00462,ace_hardware,Whitakers Ace Hardware,,Chaffee,MO,63740,US,+1 573-887-3504,,Mo-Fr 08:00-18:00; Sa 08:00-17:00,Ace Hardware,Q4672981
+70675,bluerhino,Rhodes 101 Stop #220,,Chaffee,MO,63740,US,+1 573-887-3711,,,Blue Rhino,Q65681213
+171937,bluerhino,Family Dollar #10528,,Chaffee,MO,63740,US,+1 573-887-3748,,,Blue Rhino,Q65681213
+39495,citi,ATM Chaffee Banking Center,,Chaffee,MO,63740,US,,,,Citibank,Q857063
+76308,citi,ATM SOUTHERN BANK,,Chaffee,MO,63740,US,,,,Citibank,Q857063
+1197,dollar_general,Dollar General,,Chaffee,MO,63740,US,+1 573-212-4123,https://www.dollargeneral.com/store-directory/mo/chaffee/1197,Mo-Su 08:00-21:00,Dollar General,Q145168
+30528,family_dollar_us,FAMILY DOLLAR #10528,,Chaffee,MO,63740,US,+1 573-545-7206,https://www.familydollar.com/locations/mo/chaffee/30528/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+1357580,usps,CHAFFEE,,CHAFFEE,MO,63740,US,+1 573-887-3594,,"Mo-Fr 09:00-11:00,12:00-16:30; Sa 08:30-10:30",United States Postal Service,Q668687
+6374000003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,217 S MAIN ST,CHAFFEE,MO,63740,US,,,,United States Postal Service,Q668687
+6374000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,217 S MAIN ST,CHAFFEE,MO,63740,US,,,,United States Postal Service,Q668687
+,visa,,,CHAFFEE,MO,63740,US,,,,,
+,visa,,,CHAFFEE,MO,63740,US,,,,,
+,visa,,,CHAFFEE,MO,63740,US,,,,,
+,visa,,,CHAFFEE,MO,63740,US,,,,,
+,visa,,,CHAFFEE,MO,63740,US,,,,,
+,visa,,,CHAFFEE,MO,63740,US,,,,,
+,visa,,,CHAFFEE,MO,63740,US,,,,,
+f4302eda423aba66e113d972a338baca,western_union,DOLLAR GENERAL #1197,,Chaffee,MO,63740,US,+1 573-212-4123,https://location.westernunion.com/us/mo/chaffee/f4302eda423aba66e113d972a338baca,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042
+394478301ae8ab6a7600995f2b7d40ef,western_union,FOOD GIANT #546,,Chaffee,MO,63740,US,+1 573-887-6833,https://location.westernunion.com/us/mo/chaffee/394478301ae8ab6a7600995f2b7d40ef,Mo-Su 07:00-22:00,Western Union,Q861042

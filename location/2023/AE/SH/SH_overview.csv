@@ -1,33 +1,33 @@
 City,Place Name,Zipcode,Name
-Sharjah,adidas,,unknown,"adidas Outlet Store Sharjah, Alwahda Street"
-Fujairah,adidas,,unknown,"adidas Outlet Store Fujairah, Waterfront Mall"
-Sharjah,avis,,unknown,Avis United Arab Emirates Sharjah
-Dubai,bmw_group,,unknown,AGMC Dubai Motor City Showroom
-Dubai,five_guys_ae,,unknown,Five Guys Barsha Galleria Mall
-Abu Dhabi,jll,,unknown,Abu Dhabi
-Dubai,jll,,unknown,Dubai
-Sharjah,lovisa,,unknown,Lovisa
-SHARJAH,visa,,unknown,unknown
-AL DHAID,visa,,unknown,unknown
-KALBA,visa,,unknown,unknown
-DIBBA,visa,,unknown,unknown
-KHORFAKKAN,visa,,unknown,unknown
-Al Majaz,western_union,,unknown,AL ANSARI EXCHANGE
-Sharjah,western_union,,unknown,SAAD EXCHANGE
-Muweilah,western_union,,unknown,AL ANSARI EXCHANGE
-Industrial Area 15,western_union,,unknown,AL ANSARI EXCHANGE
-Sharjah 5,western_union,,unknown,LULU INTERNATIONAL EXCHANGE LLC
-Abu Shagara,western_union,,unknown,AL ANSARI EXCHANGE
-Al Nahda,western_union,,unknown,DELMA AL WAHDA
-Al Sharq Butina,western_union,,unknown,AL BUTINA
-Al Nasserya,western_union,,unknown,AL ANSARI EXCHANGE
-Rolla Sharjah,western_union,,unknown,FEDERAL EXCHANGE
-Al Qasmia,western_union,,unknown,AL ANSARI EXCHANGE
-Al Khan,western_union,,unknown,AL ANSARI EXCHANGE
-Alqarain,western_union,,unknown,AL ANSARI EXCHANGE
-Juraina,western_union,,unknown,AL ANSARI EXCHANGE
-Al Dhaid,western_union,,unknown,AL ANSARI EXCHANGE
-Sajaa,western_union,,unknown,LULU INTERNATIONAL EXCHANGE LLC
-Khorfakkan,western_union,,unknown,EMIRATES INDIA INTL EXCHANGE
-Khor Fakkan,western_union,,unknown,AL ANSARI EXCHANGE
-Kalba,western_union,,unknown,AL ANSARI EXCHANGE
+Sharjah,adidas,"=""32512""","adidas Outlet Store Sharjah, Alwahda Street"
+Fujairah,adidas,"=""32612""","adidas Outlet Store Fujairah, Waterfront Mall"
+Sharjah,avis,"=""6891""",Avis United Arab Emirates Sharjah
+Dubai,bmw_group,"=""9999""",AGMC Dubai Motor City Showroom
+Dubai,five_guys_ae,unknown,Five Guys Barsha Galleria Mall
+Abu Dhabi,jll,"=""Abu Dhabi, United Arab Emirates   PO Box 36788""",Abu Dhabi
+Dubai,jll,"=""PO Box 214029 Dubai, UAE""",Dubai
+Sharjah,lovisa,"=""-""",Lovisa
+SHARJAH,visa,unknown,unknown
+AL DHAID,visa,unknown,unknown
+KALBA,visa,unknown,unknown
+DIBBA,visa,unknown,unknown
+KHORFAKKAN,visa,unknown,unknown
+Al Majaz,western_union,unknown,AL ANSARI EXCHANGE
+Sharjah,western_union,unknown,SAAD EXCHANGE
+Muweilah,western_union,unknown,AL ANSARI EXCHANGE
+Industrial Area 15,western_union,unknown,AL ANSARI EXCHANGE
+Sharjah 5,western_union,unknown,LULU INTERNATIONAL EXCHANGE LLC
+Abu Shagara,western_union,unknown,AL ANSARI EXCHANGE
+Al Nahda,western_union,unknown,DELMA AL WAHDA
+Al Sharq Butina,western_union,unknown,AL BUTINA
+Al Nasserya,western_union,unknown,AL ANSARI EXCHANGE
+Rolla Sharjah,western_union,"=""29407""",FEDERAL EXCHANGE
+Al Qasmia,western_union,unknown,AL ANSARI EXCHANGE
+Al Khan,western_union,unknown,AL ANSARI EXCHANGE
+Alqarain,western_union,unknown,AL ANSARI EXCHANGE
+Juraina,western_union,unknown,AL ANSARI EXCHANGE
+Al Dhaid,western_union,unknown,AL ANSARI EXCHANGE
+Sajaa,western_union,unknown,LULU INTERNATIONAL EXCHANGE LLC
+Khorfakkan,western_union,"=""7190""",EMIRATES INDIA INTL EXCHANGE
+Khor Fakkan,western_union,unknown,AL ANSARI EXCHANGE
+Kalba,western_union,unknown,AL ANSARI EXCHANGE

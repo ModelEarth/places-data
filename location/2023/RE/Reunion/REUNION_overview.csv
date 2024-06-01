@@ -1,63 +1,63 @@
 City,Place Name,Zipcode,Name
-Sainte-Clotilde,audi,Boulevard du Chaudron 17 97490 Sainte-Clotilde,unknown,Audi St. Denis / Cotrans
-Le Port,audi,Chemin des Anglais 97420 Le Port,unknown,Audi Le Port / Cotrans
-Saint Benoit,e_leclerc,,unknown,Express Bras-Panon
-Saint Joseph,e_leclerc,,unknown,Les Terrasses saint Joseph
-SAINT PIERRE,e_leclerc,,unknown,Hyper Les Casernes
-Sainte-Marie,e_leclerc,,unknown,LA RESERVE SAINTE MARIE
-Le Tampon,e_leclerc,,unknown,Tampon Centre
-Sainte Clotilde,e_leclerc,,unknown,Saint Denis Butor
-Le tampon,e_leclerc,,unknown,Tampon 400
-Ravine des cabris,e_leclerc,,unknown,Ravine des cabris
-Saint Denis,e_leclerc,,unknown,Express saint Denis Monthyon
-Plaine des Cafres,e_leclerc,,unknown,Express Plaine des Cafres
-Le Port,e_leclerc,,unknown,Express le Port
-Saint Paul,e_leclerc,,unknown,Express saint Paul
-Sainte Marie,e_leclerc,,unknown,Riviere des pluies
-Saint Louis,e_leclerc,,unknown,Express saint Louis
-La Possession,e_leclerc,,unknown,Express possession
-SAINT DENIS,ikks,,unknown,IKKS WOMEN MEN
-Reunion,pokawa,4 Route de Savanna  Saint-Paul   97460,unknown,Pokawa La Réunion Saint-Paul
-LE TAMPON,visa,,unknown,unknown
-BANDRAOUDA,visa,,unknown,unknown
-TSINGONI,visa,,unknown,unknown
-MAMOUDZOU,visa,,unknown,unknown
-DZAOUDZI,visa,,unknown,unknown
-PAMANDZI,visa,,unknown,unknown
-SAINT PAUL,visa,,unknown,unknown
-SAINT GILLES LES BAINS,visa,,unknown,unknown
-LE PORT,visa,,unknown,unknown
-SAINTE CLOTILDE,visa,,unknown,unknown
-LA SALINE LES HAUTS,visa,,unknown,unknown
-SAINT GILLES LES HAUTS,visa,,unknown,unknown
-LE GUILLAUME,visa,,unknown,unknown
-LA POSSESSION,visa,,unknown,unknown
-POSSESSION,visa,,unknown,unknown
-BOIS DE NEFLES,visa,,unknown,unknown
-SAINT LEU,visa,,unknown,unknown
-PITON SAINT LEU,visa,,unknown,unknown
-LA MONTAGNE,visa,,unknown,unknown
-AVIRONS,visa,,unknown,unknown
-L ETANG SALE,visa,,unknown,unknown
-SAINT DENIS,visa,,unknown,unknown
-ETANG SALE,visa,,unknown,unknown
-SAINTE MARIE,visa,,unknown,unknown
-SAINT LOUIS,visa,,unknown,unknown
-CILAOS,visa,,unknown,unknown
-LA RIVIERE,visa,,unknown,unknown
-SAINT PIERRE,visa,,unknown,unknown
-RAVINE DES CABRIS,visa,,unknown,unknown
-SAINTE SUZANNE,visa,,unknown,unknown
-LA SALINE,visa,,unknown,unknown
-ENTRE DEUX,visa,,unknown,unknown
-PLAINE DES CAFRES,visa,,unknown,unknown
-SAINT SUZANNE,visa,,unknown,unknown
-ST ANDRE,visa,,unknown,unknown
-SAINT ANDRE,visa,,unknown,unknown
-PETITE ILE,visa,,unknown,unknown
-PLAINE DES PALMISTES,visa,,unknown,unknown
-BRAS PANON,visa,,unknown,unknown
-SAINT BENOIT,visa,,unknown,unknown
-SAINT JOSEPH,visa,,unknown,unknown
-SAINTE ROSE,visa,,unknown,unknown
-SAINT PHILIPPE,visa,,unknown,unknown
+Sainte-Clotilde,audi,"=""97490""",Audi St. Denis / Cotrans
+Le Port,audi,"=""97420""",Audi Le Port / Cotrans
+Saint Benoit,e_leclerc,"=""97412""",Express Bras-Panon
+Saint Joseph,e_leclerc,"=""97480""",Les Terrasses saint Joseph
+SAINT PIERRE,e_leclerc,"=""97410""",Hyper Les Casernes
+Sainte-Marie,e_leclerc,"=""97438""",LA RESERVE SAINTE MARIE
+Le Tampon,e_leclerc,"=""97430""",Tampon Centre
+Sainte Clotilde,e_leclerc,"=""97490""",Saint Denis Butor
+Le tampon,e_leclerc,"=""97430""",Tampon 400
+Ravine des cabris,e_leclerc,"=""97432""",Ravine des cabris
+Saint Denis,e_leclerc,"=""97400""",Express saint Denis Monthyon
+Plaine des Cafres,e_leclerc,"=""97418""",Express Plaine des Cafres
+Le Port,e_leclerc,"=""97420""",Express le Port
+Saint Paul,e_leclerc,"=""97460""",Express saint Paul
+Sainte Marie,e_leclerc,"=""97438""",Riviere des pluies
+Saint Louis,e_leclerc,"=""97450""",Express saint Louis
+La Possession,e_leclerc,"=""97419""",Express possession
+SAINT DENIS,ikks,"=""97400""",IKKS WOMEN MEN
+Reunion,pokawa,unknown,Pokawa La Réunion Saint-Paul
+LE TAMPON,visa,"=""97410""",unknown
+BANDRAOUDA,visa,"=""97450""",unknown
+TSINGONI,visa,"=""97470""",unknown
+MAMOUDZOU,visa,"=""97438""",unknown
+DZAOUDZI,visa,"=""97460""",unknown
+PAMANDZI,visa,"=""97438""",unknown
+SAINT PAUL,visa,"=""97470""",unknown
+SAINT GILLES LES BAINS,visa,"=""97419""",unknown
+LE PORT,visa,"=""97430""",unknown
+SAINTE CLOTILDE,visa,"=""97440""",unknown
+LA SALINE LES HAUTS,visa,"=""97427""",unknown
+SAINT GILLES LES HAUTS,visa,"=""97460""",unknown
+LE GUILLAUME,visa,"=""97429""",unknown
+LA POSSESSION,visa,"=""97400""",unknown
+POSSESSION,visa,"=""97460""",unknown
+BOIS DE NEFLES,visa,"=""97410""",unknown
+SAINT LEU,visa,"=""97420""",unknown
+PITON SAINT LEU,visa,"=""97400""",unknown
+LA MONTAGNE,visa,"=""97434""",unknown
+AVIRONS,visa,"=""97400""",unknown
+L ETANG SALE,visa,"=""97460""",unknown
+SAINT DENIS,visa,"=""97432""",unknown
+ETANG SALE,visa,"=""97440""",unknown
+SAINTE MARIE,visa,"=""97480""",unknown
+SAINT LOUIS,visa,"=""97424""",unknown
+CILAOS,visa,"=""97470""",unknown
+LA RIVIERE,visa,"=""97400""",unknown
+SAINT PIERRE,visa,"=""97480""",unknown
+RAVINE DES CABRIS,visa,"=""97490""",unknown
+SAINTE SUZANNE,visa,"=""97410""",unknown
+LA SALINE,visa,"=""97417""",unknown
+ENTRE DEUX,visa,"=""97450""",unknown
+PLAINE DES CAFRES,visa,"=""97400""",unknown
+SAINT SUZANNE,visa,"=""97490""",unknown
+ST ANDRE,visa,"=""97490""",unknown
+SAINT ANDRE,visa,"=""97480""",unknown
+PETITE ILE,visa,"=""97430""",unknown
+PLAINE DES PALMISTES,visa,"=""97400""",unknown
+BRAS PANON,visa,"=""97414""",unknown
+SAINT BENOIT,visa,"=""97490""",unknown
+SAINT JOSEPH,visa,"=""97400""",unknown
+SAINTE ROSE,visa,"=""97412""",unknown
+SAINT PHILIPPE,visa,"=""97439""",unknown

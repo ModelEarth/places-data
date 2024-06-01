@@ -1,11 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1365750,usps,GRIMESLAND,,GRIMESLAND,NC,,US,+1 252-758-3365,,"Mo-Fr 08:30-12:00,14:00-17:00; Sa 08:30-12:00",United States Postal Service,Q668687
-2783700001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7607 PITT ST,GRIMESLAND,NC,,US,,,,United States Postal Service,Q668687
-2783700002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7607 PITT ST,GRIMESLAND,NC,,US,,,,United States Postal Service,Q668687
-2783700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7607 PITT ST,GRIMESLAND,NC,,US,,,,United States Postal Service,Q668687
-,visa,,,GRIMESLAND,NC,,US,,,,,
-,visa,,,GRIMESLAND,NC,,US,,,,,
-,visa,,,GRIMESLAND,NC,,US,,,,,
-,visa,,,GRIMESLAND,NC,,US,,,,,
-,visa,,,GRIMESLAND,NC,,US,,,,,
-,visa,,,GRIMESLAND,NC,,US,,,,,
+13150,dollar_general,Dollar General,,Grimesland,NC,27837,US,+1 252-378-2260,https://www.dollargeneral.com/store-directory/nc/grimesland/13150,Mo-Su 07:00-22:00,Dollar General,Q145168
+1365750,usps,GRIMESLAND,,GRIMESLAND,NC,27837,US,+1 252-758-3365,,"Mo-Fr 08:30-12:00,14:00-17:00; Sa 08:30-12:00",United States Postal Service,Q668687
+2783700001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7607 PITT ST,GRIMESLAND,NC,27837,US,,,,United States Postal Service,Q668687
+2783700002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7607 PITT ST,GRIMESLAND,NC,27837,US,,,,United States Postal Service,Q668687
+2783700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7607 PITT ST,GRIMESLAND,NC,27837,US,,,,United States Postal Service,Q668687
+0000028308,valero,Sams Mart 1025,,Grimesland,NC,27837,US,+1 252-752-0055,https://locations.valero.com/en-us/LocationDetails/Index/7330-NC-HWY-33/0000028308,,Valero,Q1283291
+,visa,,,GRIMESLAND,NC,27837,US,,,,,
+,visa,,,GRIMESLAND,NC,27837,US,,,,,
+,visa,,,GRIMESLAND,NC,27837,US,,,,,
+,visa,,,GRIMESLAND,NC,27837,US,,,,,
+,visa,,,GRIMESLAND,NC,27837,US,,,,,
+,visa,,,GRIMESLAND,NC,27837,US,,,,,
+826ade9650791b599f0243dc5171df5f,western_union,DOLLAR GENERAL #13150,,Grimesland,NC,27837,US,+1 252-378-2260,https://location.westernunion.com/us/nc/grimesland/826ade9650791b599f0243dc5171df5f,Mo-Fr 07:00-22:00; Sa-Su 07:00-23:00,Western Union,Q861042

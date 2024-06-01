@@ -1,28 +1,28 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-52,gnp_it,GNP,,CASTELLO DI GODEGO,TV,,IT,,https://www.nordpetroli.it/distributori/castello-di-godego,24/7,GNP,Q113950825
-00PV002323,q8_italia,Q8 Easy,,CASTELLO DI GODEGO,TV,,IT,,,,Q8 Easy,Q1806948
-00PV002286,q8_italia,Q8,,CARBONERA,TV,,IT,,,,Q8,Q1634762
-601c029cf62e9b7963f2b046,remax_it,RE/MAX Sparks,"Via Erizzo, 323, 31030, Valdobbiadene, TV, Italia",,TV,,IT,+39 0423 375573,,,RE/MAX,Q965845
-,visa,,,CASTELLO DI GODEGO,TV,,IT,,,,,
-,visa,,,CASTELLO DI GODEGO,TV,,IT,,,,,
-,visa,,,DOSSON,TV,,IT,,,,,
-,visa,,,CASELLE DI ALTIVOLE,TV,,IT,,,,,
-,visa,,,ALTIVOLE,TV,,IT,,,,,
-,visa,,,RIESE PIO X,TV,,IT,,,,,
-,visa,,,CARBONERA,TV,,IT,,,,,
-,visa,,,BREDA DI PIAVE,TV,,IT,,,,,
-,visa,,,BORSO DEL GRAPPA,TV,,IT,,,,,
-,visa,,,BORSO DEL GRAPPA,TV,,IT,,,,,
-,visa,,,BORSO DEL GRAPPA,TV,,IT,,,,,
-,visa,,,BREDA DI PIAVE,TV,,IT,,,,,
-,visa,,,BREDA DI PIAVE,TV,,IT,,,,,
-,visa,,,BREDA DI PIAVE,TV,,IT,,,,,
-,visa,,,CASTELCUCCO,TV,,IT,,,,,
-,visa,,,PIEVE DEL GRAPPA,TV,,IT,,,,,
-,visa,,,CASTELCUCCO,TV,,IT,,,,,
-,visa,,,ARCADE,TV,,IT,,,,,
-,visa,,,ARCADE,TV,,IT,,,,,
-,visa,,,FARRA DI SOLIGO,TV,,IT,,,,,
-,visa,,,FARRA DI SOLIGO,TV,,IT,,,,,
-150660c73d99bfdd502df9416df0f335,western_union,ENEDINO GIUSEPPE,,Casier,TREVISO,,IT,+39 334 590 9784,https://location.westernunion.com/it/treviso/casier/150660c73d99bfdd502df9416df0f335,Mo-Sa 07:00-19:30,Western Union,Q861042
-650bf5b0447da76b29fde351cff6fd40,western_union,TABACCHERIA MARCOLIN DI MARCOLIN MARCO,,Altivole,TREVISO,,IT,+39 0423 569210,https://location.westernunion.com/it/treviso/altivole/650bf5b0447da76b29fde351cff6fd40,Mo-Sa 08:00-19:30,Western Union,Q861042
+52,gnp_it,GNP,,CASTELLO DI GODEGO,TV,31030,IT,,https://www.nordpetroli.it/distributori/castello-di-godego,24/7,GNP,Q113950825
+00PV002323,q8_italia,Q8 Easy,,CASTELLO DI GODEGO,TV,31030,IT,,,,Q8 Easy,Q1806948
+00PV002286,q8_italia,Q8,,CARBONERA,TV,31030,IT,,,,Q8,Q1634762
+601c029cf62e9b7963f2b046,remax_it,RE/MAX Sparks,"Via Erizzo, 323, 31030, Valdobbiadene, TV, Italia",,TV,31030,IT,+39 0423 375573,,,RE/MAX,Q965845
+,visa,,,CASTELLO DI GODEGO,TV,31030,IT,,,,,
+,visa,,,CASTELLO DI GODEGO,TV,31030,IT,,,,,
+,visa,,,DOSSON,TV,31030,IT,,,,,
+,visa,,,CASELLE DI ALTIVOLE,TV,31030,IT,,,,,
+,visa,,,ALTIVOLE,TV,31030,IT,,,,,
+,visa,,,RIESE PIO X,TV,31030,IT,,,,,
+,visa,,,CARBONERA,TV,31030,IT,,,,,
+,visa,,,BREDA DI PIAVE,TV,31030,IT,,,,,
+,visa,,,BORSO DEL GRAPPA,TV,31030,IT,,,,,
+,visa,,,BORSO DEL GRAPPA,TV,31030,IT,,,,,
+,visa,,,BORSO DEL GRAPPA,TV,31030,IT,,,,,
+,visa,,,BREDA DI PIAVE,TV,31030,IT,,,,,
+,visa,,,BREDA DI PIAVE,TV,31030,IT,,,,,
+,visa,,,BREDA DI PIAVE,TV,31030,IT,,,,,
+,visa,,,CASTELCUCCO,TV,31030,IT,,,,,
+,visa,,,PIEVE DEL GRAPPA,TV,31030,IT,,,,,
+,visa,,,CASTELCUCCO,TV,31030,IT,,,,,
+,visa,,,ARCADE,TV,31030,IT,,,,,
+,visa,,,ARCADE,TV,31030,IT,,,,,
+,visa,,,FARRA DI SOLIGO,TV,31030,IT,,,,,
+,visa,,,FARRA DI SOLIGO,TV,31030,IT,,,,,
+150660c73d99bfdd502df9416df0f335,western_union,ENEDINO GIUSEPPE,,Casier,TREVISO,31030,IT,+39 334 590 9784,https://location.westernunion.com/it/treviso/casier/150660c73d99bfdd502df9416df0f335,Mo-Sa 07:00-19:30,Western Union,Q861042
+650bf5b0447da76b29fde351cff6fd40,western_union,TABACCHERIA MARCOLIN DI MARCOLIN MARCO,,Altivole,TREVISO,31030,IT,+39 0423 569210,https://location.westernunion.com/it/treviso/altivole/650bf5b0447da76b29fde351cff6fd40,Mo-Sa 08:00-19:30,Western Union,Q861042

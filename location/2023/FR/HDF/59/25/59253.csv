@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-FR006021,aldi_nord_fr,ALDI La Gorgue,,La Gorgue,Hauts-de-France,,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-19:30; Su 08:30-12:30,ALDI,Q41171373
-995-01671,skoda,GARAGE BERNARD,,,HDF,,FR,,,,Skoda,Q29637
-,visa,,,LONGUENESSE,HAUTS-DE-FRANCE,,FR,,,,,
+FR006021,aldi_nord_fr,ALDI La Gorgue,,La Gorgue,Hauts-de-France,59253,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-19:30; Su 08:30-12:30,ALDI,Q41171373
+995-01671,skoda,GARAGE BERNARD,,,HDF,59253,FR,,,,Skoda,Q29637
+,visa,,,LONGUENESSE,HAUTS-DE-FRANCE,59253,FR,,,,,

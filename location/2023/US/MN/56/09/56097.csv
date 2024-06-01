@@ -1,17 +1,23 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-203541,bluerhino,CASEY'S GENERAL STORE #2567,,WELLS,MN,,US,+1 507-553-3535,,,Blue Rhino,Q65681213
-158455,bluerhino,Wells Marketplace #7087,,Wells,MN,,US,+1 507-553-3177,,,Blue Rhino,Q65681213
-10534,cenex,Central Farm Service Co,,Wells,MN,,US,+1 507-456-4108,,24/7,Cenex,Q62127191
-44633,citi,ATM CITIZENS COMMUNITY FED29,,Wells,MN,,US,,,,Citibank,Q857063
-32518,smilebrands,Midwest Dental Wells,150 3rd St. NW,Wells,MN,,US,+1 507-553-5085,https://midwest-dental.com/locations/minnesota-dental-centers/wells-mn/,,Smile Brands Inc.,Q108286823
-https://restaurants.subway.com/#14911596,subway,Subway Janel's Pantry C-Store,,Wells Faribault,MN,,US,+1 507-553-6050,https://restaurants.subway.com/united-states/mn/wells/259-nw-2nd-ave,Mo-Su 09:00-22:00,Subway,Q244457
-1386874,usps,WELLS,,WELLS,MN,,US,+1 507-553-5608,,Mo-Fr 08:30-16:15; Sa 08:30-09:30,United States Postal Service,Q668687
-5609700004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,40 S BROADWAY,WELLS,MN,,US,,,,United States Postal Service,Q668687
-5609700005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,40 S BROADWAY,WELLS,MN,,US,,,,United States Postal Service,Q668687
-5609700006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,40 S BROADWAY,WELLS,MN,,US,,,,United States Postal Service,Q668687
-5609700007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,40 S BROADWAY,WELLS,MN,,US,,,,United States Postal Service,Q668687
-,visa,,,WELLS,MN,,US,,,,,
-,visa,,,WELLS,MN,,US,,,,,
-,visa,,,WELLS,MN,,US,,,,,
-,visa,,,WELLS,MN,,US,,,,,
-,visa,,,WELLS,MN,,US,,,,,
+https://www.ameripriseadvisors.com/oren.l.roeker/contact/,ameriprise_us,Marty Roeker,,Wells,MN,56097,US,+1 507-553-3101,https://www.ameripriseadvisors.com/oren.l.roeker/,,Ameriprise Financial,Q2843129
+203541,bluerhino,CASEY'S GENERAL STORE #2567,,WELLS,MN,56097,US,+1 507-553-3535,,,Blue Rhino,Q65681213
+158455,bluerhino,Wells Marketplace #7087,,Wells,MN,56097,US,+1 507-553-3177,,,Blue Rhino,Q65681213
+10534,cenex,Central Farm Service Co,,Wells,MN,56097,US,+1 507-456-4108,,24/7,Cenex,Q62127191
+44633,citi,ATM CITIZENS COMMUNITY FED29,,Wells,MN,56097,US,,,,Citibank,Q857063
+0a25d9f0-17da-4dcd-a7c3-1ea1d370df63,dairy_queen_us,210 3rd St NW,,Wells,MN,56097,US,+1 507-553-3813,https://www.dairyqueen.com/locations/mn/wells/210-3rd-st-nw/3250,,DQ Grill & Chill,Q1141226
+10403,dollar_general,Dollar General,,Wells,MN,56097,US,+1 507-225-0710,https://www.dollargeneral.com/store-directory/mn/wells/10403,Mo-Su 08:00-22:00,Dollar General,Q145168
+32518,smilebrands,Midwest Dental Wells,150 3rd St. NW,Wells,MN,56097,US,+1 507-553-5085,https://midwest-dental.com/locations/minnesota-dental-centers/wells-mn/,,Smile Brands Inc.,Q108286823
+https://restaurants.subway.com/#14911596,subway,Subway Janel's Pantry C-Store,,Wells Faribault,MN,56097,US,+1 507-553-6050,https://restaurants.subway.com/united-states/mn/wells/259-nw-2nd-ave,Mo-Su 09:00-22:00,Subway,Q244457
+10052,true_value_us,True Value,,Wells,MN,56097,US,+1 507-553-3713,http://www.truevalue.com/wellsmn,,True Value,Q7847545
+1386874,usps,WELLS,,WELLS,MN,56097,US,+1 507-553-5608,,Mo-Fr 08:30-16:15; Sa 08:30-09:30,United States Postal Service,Q668687
+5609700004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,40 S BROADWAY,WELLS,MN,56097,US,,,,United States Postal Service,Q668687
+5609700005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,40 S BROADWAY,WELLS,MN,56097,US,,,,United States Postal Service,Q668687
+5609700006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,40 S BROADWAY,WELLS,MN,56097,US,,,,United States Postal Service,Q668687
+5609700007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,40 S BROADWAY,WELLS,MN,56097,US,,,,United States Postal Service,Q668687
+,visa,,,WELLS,MN,56097,US,,,,,
+,visa,,,WELLS,MN,56097,US,,,,,
+,visa,,,WELLS,MN,56097,US,,,,,
+,visa,,,WELLS,MN,56097,US,,,,,
+,visa,,,WELLS,MN,56097,US,,,,,
+,visa,,,WELLS,MN,56097,US,,,,,
+36231acc842052c2ff00d2e4aef8665b,western_union,DOLLAR GENERAL #10403,,Wells,MN,56097,US,+1 507-225-0710,https://location.westernunion.com/us/mn/wells/36231acc842052c2ff00d2e4aef8665b,Mo-Su 08:00-22:00,Western Union,Q861042

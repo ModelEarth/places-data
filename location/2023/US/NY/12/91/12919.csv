@@ -1,29 +1,37 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-128550,bluerhino,Champlain Valero,,Champlain,NY,,US,+1 518-298-8438,,,Blue Rhino,Q65681213
-213573,bluerhino,Champlain Ace Hardware #14585,,Champlain,NY,,US,+1 518-298-3355,,,Blue Rhino,Q65681213
-191705,bluerhino,Price Chopper #220,,Champlain,NY,,US,+1 518-298-4200,,,Blue Rhino,Q65681213
-32180,chevrolet,"GOSS CHEVROLET, INC.",,Champlain,NY,,US,+1 518-298-8272,https://www.gosschevrolet.com,Mo-Fr 08:00-18:00; Sa 08:00-15:30,Chevrolet,Q29570
-53669,citi,ATM DANNEMORA FEDERAL CREDIT UNION,,Champlain,NY,,US,,,,Citibank,Q857063
-349130,dunkin_us,Dunkin',,Champlain,NY,,US,+1 518-298-3869,https://locations.dunkindonuts.com/en/ny/champlain/1038-state-route-11/349130,Mo-Su 05:00-19:00,Dunkin',Q847743
-220,golub_corporation_us,Price Chopper Champlain,,Champlain,NY,,US,+1 518-298-4200,https://www.pricechopper.com/stores/ny/champlain/price-chopper-220.html,Mo-Su 06:00-23:00,Price Chopper,Q7242574
-https://restaurants.subway.com/#14896646,subway,Subway Border Views C-Store/,,Champlain Clinton,NY,,US,+1 518-298-7827,https://restaurants.subway.com/united-states/ny/champlain/2018-ridge-rd,Mo-Su 08:00-21:00,Subway,Q244457
-0438923500,sunoco_us,Sunoco,,CHAMPLAIN,NY,,US,+1 518-298-3050,,Mo-Sa 07:00-22:00; Su 08:00-22:00,Sunoco,Q1423218
-1357609,usps,CHAMPLAIN,,CHAMPLAIN,NY,,US,+1 518-298-3341,,Mo-Fr 08:30-16:30; Sa 09:00-12:00,United States Postal Service,Q668687
-1291900002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,880 STATE ROUTE 11,CHAMPLAIN,NY,,US,,,,United States Postal Service,Q668687
-1291900005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,880 STATE ROUTE 11,CHAMPLAIN,NY,,US,,,,United States Postal Service,Q668687
-1291900006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,880 STATE ROUTE 11,CHAMPLAIN,NY,,US,,,,United States Postal Service,Q668687
-1291900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,880 STATE ROUTE 11,CHAMPLAIN,NY,,US,,,,United States Postal Service,Q668687
-1291900008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,880 STATE ROUTE 11,CHAMPLAIN,NY,,US,,,,United States Postal Service,Q668687
-,visa,,,CHAMPLAIN,NY,,US,,,,,
-,visa,,,CHAMPLAIN,NY,,US,,,,,
-,visa,,,PLATTSBURGH,NY,,US,,,,,
-,visa,,,CHAMPLAIN,NY,,US,,,,,
-,visa,,,CHAMPLAIN,NY,,US,,,,,
-,visa,,,CHAMPLAIN,NY,,US,,,,,
-,visa,,,CHAMPLAIN,NY,,US,,,,,
-,visa,,,CHAMPLAIN,NY,,US,,,,,
-,visa,,,CHAMPLAIN,NY,,US,,,,,
-,visa,,,CHAMPLAIN,NY,,US,,,,,
-,visa,,,CHAMPLAIN,NY,,US,,,,,
-,visa,,,CHAMPLAIN,NY,,US,,,,,
-,visa,,,CHAMPLAIN,NY,,US,,,,,
+14585,ace_hardware,Champlain Ace Hardware,,Champlain,NY,12919,US,+1 518-298-3355,,Mo-Fr 07:30-19:00; Sa 07:30-18:00; Su 09:00-16:00,Ace Hardware,Q4672981
+128550,bluerhino,Champlain Valero,,Champlain,NY,12919,US,+1 518-298-8438,,,Blue Rhino,Q65681213
+213573,bluerhino,Champlain Ace Hardware #14585,,Champlain,NY,12919,US,+1 518-298-3355,,,Blue Rhino,Q65681213
+191705,bluerhino,Price Chopper #220,,Champlain,NY,12919,US,+1 518-298-4200,,,Blue Rhino,Q65681213
+32180,chevrolet,"GOSS CHEVROLET, INC.",,Champlain,NY,12919,US,+1 518-298-8272,https://www.gosschevrolet.com,Mo-Fr 08:00-18:00; Sa 08:00-15:30,Chevrolet,Q29570
+53669,citi,ATM DANNEMORA FEDERAL CREDIT UNION,,Champlain,NY,12919,US,,,,Citibank,Q857063
+6404,dollartree,DollarTree,,Champlain,NY,12919,US,+1 518-298-2109,,Mo-Sa 09:00-21:00; Su 09:00-20:00,Dollar Tree,Q5289230
+14943,dollar_general,Dollar General,,Champlain,NY,12919,US,+1 518-219-0995,https://www.dollargeneral.com/store-directory/ny/champlain/14943,Mo-Su 08:00-21:00,Dollar General,Q145168
+349130,dunkin_us,Dunkin',,Champlain,NY,12919,US,+1 518-298-3869,https://locations.dunkindonuts.com/en/ny/champlain/1038-state-route-11/349130,Mo-Su 05:00-19:00,Dunkin',Q847743
+200315616,exxonmobil,ROUTE 11 TRUCK STOP,,CHAMPLAIN,NY,12919,US,+1 518-298-4143,https://www.exxon.com/en/find-station/mobil-champlain-ny-route11truckstop-200315616,24/7,Mobil,Q109676002
+220,golub_corporation_us,Price Chopper Champlain,,Champlain,NY,12919,US,+1 518-298-4200,https://www.pricechopper.com/stores/ny/champlain/price-chopper-220.html,Mo-Su 06:00-23:00,Price Chopper,Q7242574
+https://restaurants.subway.com/#14896646,subway,Subway Border Views C-Store/,,Champlain Clinton,NY,12919,US,+1 518-298-7827,https://restaurants.subway.com/united-states/ny/champlain/2018-ridge-rd,Mo-Su 08:00-21:00,Subway,Q244457
+0438923500,sunoco_us,Sunoco,,CHAMPLAIN,NY,12919,US,+1 518-298-3050,,Mo-Sa 07:00-22:00; Su 08:00-22:00,Sunoco,Q1423218
+1357609,usps,CHAMPLAIN,,CHAMPLAIN,NY,12919,US,+1 518-298-3341,,Mo-Fr 08:30-16:30; Sa 09:00-12:00,United States Postal Service,Q668687
+1291900002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,880 STATE ROUTE 11,CHAMPLAIN,NY,12919,US,,,,United States Postal Service,Q668687
+1291900005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,880 STATE ROUTE 11,CHAMPLAIN,NY,12919,US,,,,United States Postal Service,Q668687
+1291900006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,880 STATE ROUTE 11,CHAMPLAIN,NY,12919,US,,,,United States Postal Service,Q668687
+1291900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,880 STATE ROUTE 11,CHAMPLAIN,NY,12919,US,,,,United States Postal Service,Q668687
+1291900008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,880 STATE ROUTE 11,CHAMPLAIN,NY,12919,US,,,,United States Postal Service,Q668687
+0000011422,valero,CHAMPLAIN VALERO,,CHAMPLAIN,NY,12919,US,+1 518-298-8438,https://locations.valero.com/en-us/LocationDetails/Index/1038-ROUTE-11/0000011422,,Valero,Q1283291
+,visa,,,CHAMPLAIN,NY,12919,US,,,,,
+,visa,,,CHAMPLAIN,NY,12919,US,,,,,
+,visa,,,PLATTSBURGH,NY,12919,US,,,,,
+,visa,,,CHAMPLAIN,NY,12919,US,,,,,
+,visa,,,CHAMPLAIN,NY,12919,US,,,,,
+,visa,,,CHAMPLAIN,NY,12919,US,,,,,
+,visa,,,CHAMPLAIN,NY,12919,US,,,,,
+,visa,,,CHAMPLAIN,NY,12919,US,,,,,
+,visa,,,CHAMPLAIN,NY,12919,US,,,,,
+,visa,,,CHAMPLAIN,NY,12919,US,,,,,
+,visa,,,CHAMPLAIN,NY,12919,US,,,,,
+,visa,,,CHAMPLAIN,NY,12919,US,,,,,
+,visa,,,CHAMPLAIN,NY,12919,US,,,,,
+,visa,,,CHAMPLAIN,NY,12919,US,,,,,
+793f85eeb801f247a6d5f6a2a4d91cc5,western_union,KINNEY DRUGS #52,,Champlain,NY,12919,US,+1 518-299-5466,https://location.westernunion.com/us/ny/champlain/793f85eeb801f247a6d5f6a2a4d91cc5,Mo-Su 08:00-21:00,Western Union,Q861042
+4c3f0c624365b8f2b21422aaabf927ee,western_union,PRICE CHOPPER #220,,Champlain,NY,12919,US,+1 518-298-4200,https://location.westernunion.com/us/ny/champlain/4c3f0c624365b8f2b21422aaabf927ee,Mo-Su 08:00-19:00,Western Union,Q861042

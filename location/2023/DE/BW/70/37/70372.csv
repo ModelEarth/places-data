@@ -1,18 +1,18 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-55185056,deichmann,DEICHMANN Filiale Stuttgart Wildunger Straße 2-4,,Stuttgart,Baden-Württemberg,,DE,+49 711 5055223,https://stores.deichmann.com/de-de/de/baden-wuerttemberg/stuttgart/wildunger-strasse-2-4,Mo-Sa 09:30-20:00,Deichmann,Q664543
-strpkgi-hilton-garden-inn-stuttgart-neckarpark,hilton,Hilton Garden Inn Stuttgart NeckarPark,"Mercedesstrasse 75, 70372 Stuttgart, Germany",,BW,,DE,+49 711 900550,https://www.hilton.com/ar/hotels/strpkgi-hilton-garden-inn-stuttgart-neckarpark/,,Hilton Garden Inn,Q1162859
-DE0272,hm,Carré Bad Cannstatt,,Stuttgart,Baden-Württemberg,,DE,+49 800 6655900,,Mo-Sa 09:30-20:00,H&M,Q188326
-https://www.kieser.de/studios/stuttgart-bad-cannstatt/,kieser_training_de,Kieser Stuttgart-Bad Cannstatt,,Stuttgart,Baden-Württemberg,,DE,,https://www.kieser.de/studios/stuttgart-bad-cannstatt/,Mo-Fr 07:30-21:30; Sa-Su 09:00-18:00,Kieser Training,Q1112367
-GS0010844,mercedes_benz,Mercedes-Benz AG,,Stuttgart,Baden-Württemberg,,DE,+49 711 25900,https://www.mercedes-benz-stuttgart.de,Mo-Fr 08:00-18:00; Sa 09:00-16:00,Mercedes-Benz,Q36008
-7979,netto_de,Netto Marken-Discount,,Stuttgart,Baden-Württemberg,,DE,,https://www.netto-online.de/filialen/stuttgart/daimler-str-86/7979,Mo-Sa 07:00-22:00,Netto Marken-Discount,Q879858
-4460,santander_de,Santander,,Bad Cannstatt,Baden-Württemberg,,DE,+49 711 6335760,,"Mo-Tu 09:00-13:00,14:00-18:00; We 09:00-13:00,14:00-16:00; Th 09:00-13:00,14:00-18:00; Fr 09:00-14:00",Santander,Q875292
-SCS,storebox,Storebox Stuttgart Bad Cannstatt,"Sodener Straße 27, 70372 Stuttgart, Deutschland ",Stuttgart,Baden-Württemberg,,DE,,https://www.yourstorebox.com/en/location-details/storebox-stuttgart-bad-cannstatt,,Storebox,Q117430004
-https://restaurants.subway.com/#14926717,subway,Subway,,Stuttgart Bad Cannstatt,BW,,DE,+49 711 79483058,https://restaurants.subway.com/germany/bw/stuttgart-bad-cannstatt/konig-karl-straße-54,Mo-Th 09:00-23:00; Fr 09:00-24:00; Sa 10:00-24:00; Su 10:00-23:00,Subway,Q244457
-6645,tedi,TEDi GmbH & Co. KG,,Stuttgart,BADEN-WÜRTTEMBERG,,DE,+49 231 555770,https://www.tedi.com/stores/6645/de/BADEN-WÜRTTEMBERG/Stuttgart/Waiblinger-Str-12,Mo-Sa 00:00-24:00,TEDi,Q1364603
-,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,STUTTGART,BADEN-WUERTTEMBERG,,DE,,,,,
-a04abc614ff7256887f0d4d2cef356c4,western_union,UCAMBIO EXCHANGE AND MONEY TRANSFER,,Stuttgart,BADEN WUERTTEMBERG,,DE,+49 711 55346734,https://location.westernunion.com/de/baden-wuerttemberg/stuttgart/a04abc614ff7256887f0d4d2cef356c4,Mo-Fr 08:30-19:00; Sa 09:00-16:00,Western Union,Q861042
-82bd00c4e763845a1933f777359e1216,western_union,ADNAN KIOSK,,Stuttgart,BADEN WURTTEMBERG,,DE,(+49) 00800-20010001,https://location.westernunion.com/de/baden-wurttemberg/stuttgart/82bd00c4e763845a1933f777359e1216,Mo-Fr 09:30-19:00; Sa 03:00-18:00; Su 03:00-03:00,Western Union,Q861042
-962e1eb7123a8ad8e6a17a45d1c37c45,western_union,ARIANA CALLSHOP,,Stuttgart,BADEN WUERTTEMBERG,,DE,+49 174 8651786,https://location.westernunion.com/de/baden-wuerttemberg/stuttgart/962e1eb7123a8ad8e6a17a45d1c37c45,Mo-Su 09:30-21:00,Western Union,Q861042
+55185056,deichmann,DEICHMANN Filiale Stuttgart Wildunger Straße 2-4,,Stuttgart,Baden-Württemberg,70372,DE,+49 711 5055223,https://stores.deichmann.com/de-de/de/baden-wuerttemberg/stuttgart/wildunger-strasse-2-4,Mo-Sa 09:30-20:00,Deichmann,Q664543
+strpkgi-hilton-garden-inn-stuttgart-neckarpark,hilton,Hilton Garden Inn Stuttgart NeckarPark,"Mercedesstrasse 75, 70372 Stuttgart, Germany",,BW,70372,DE,+49 711 900550,https://www.hilton.com/ar/hotels/strpkgi-hilton-garden-inn-stuttgart-neckarpark/,,Hilton Garden Inn,Q1162859
+DE0272,hm,Carré Bad Cannstatt,,Stuttgart,Baden-Württemberg,70372,DE,+49 800 6655900,,Mo-Sa 09:30-20:00,H&M,Q188326
+https://www.kieser.de/studios/stuttgart-bad-cannstatt/,kieser_training_de,Kieser Stuttgart-Bad Cannstatt,,Stuttgart,Baden-Württemberg,70372,DE,,https://www.kieser.de/studios/stuttgart-bad-cannstatt/,Mo-Fr 07:30-21:30; Sa-Su 09:00-18:00,Kieser Training,Q1112367
+GS0010844,mercedes_benz,Mercedes-Benz AG,,Stuttgart,Baden-Württemberg,70372,DE,+49 711 25900,https://www.mercedes-benz-stuttgart.de,Mo-Fr 08:00-18:00; Sa 09:00-16:00,Mercedes-Benz,Q36008
+7979,netto_de,Netto Marken-Discount,,Stuttgart,Baden-Württemberg,70372,DE,,https://www.netto-online.de/filialen/stuttgart/daimler-str-86/7979,Mo-Sa 07:00-22:00,Netto Marken-Discount,Q879858
+4460,santander_de,Santander,,Bad Cannstatt,Baden-Württemberg,70372,DE,+49 711 6335760,,"Mo-Tu 09:00-13:00,14:00-18:00; We 09:00-13:00,14:00-16:00; Th 09:00-13:00,14:00-18:00; Fr 09:00-14:00",Santander,Q875292
+SCS,storebox,Storebox Stuttgart Bad Cannstatt,"Sodener Straße 27, 70372 Stuttgart, Deutschland ",Stuttgart,Baden-Württemberg,70372,DE,,https://www.yourstorebox.com/en/location-details/storebox-stuttgart-bad-cannstatt,,Storebox,Q117430004
+https://restaurants.subway.com/#14926717,subway,Subway,,Stuttgart Bad Cannstatt,BW,70372,DE,+49 711 79483058,https://restaurants.subway.com/germany/bw/stuttgart-bad-cannstatt/konig-karl-straße-54,Mo-Th 09:00-23:00; Fr 09:00-24:00; Sa 10:00-24:00; Su 10:00-23:00,Subway,Q244457
+6645,tedi,TEDi GmbH & Co. KG,,Stuttgart,BADEN-WÜRTTEMBERG,70372,DE,+49 231 555770,https://www.tedi.com/stores/6645/de/BADEN-WÜRTTEMBERG/Stuttgart/Waiblinger-Str-12,Mo-Sa 00:00-24:00,TEDi,Q1364603
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,70372,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,70372,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,70372,DE,,,,,
+,visa,,,STUTTGART,BADEN-WUERTTEMBERG,70372,DE,,,,,
+a04abc614ff7256887f0d4d2cef356c4,western_union,UCAMBIO EXCHANGE AND MONEY TRANSFER,,Stuttgart,BADEN WUERTTEMBERG,70372,DE,+49 711 55346734,https://location.westernunion.com/de/baden-wuerttemberg/stuttgart/a04abc614ff7256887f0d4d2cef356c4,Mo-Fr 08:30-19:00; Sa 09:00-16:00,Western Union,Q861042
+82bd00c4e763845a1933f777359e1216,western_union,ADNAN KIOSK,,Stuttgart,BADEN WURTTEMBERG,70372,DE,(+49) 00800-20010001,https://location.westernunion.com/de/baden-wurttemberg/stuttgart/82bd00c4e763845a1933f777359e1216,Mo-Fr 09:30-19:00; Sa 03:00-18:00; Su 03:00-03:00,Western Union,Q861042
+962e1eb7123a8ad8e6a17a45d1c37c45,western_union,ARIANA CALLSHOP,,Stuttgart,BADEN WUERTTEMBERG,70372,DE,+49 174 8651786,https://location.westernunion.com/de/baden-wuerttemberg/stuttgart/962e1eb7123a8ad8e6a17a45d1c37c45,Mo-Su 09:30-21:00,Western Union,Q861042

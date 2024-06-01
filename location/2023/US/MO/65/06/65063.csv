@@ -1,9 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-39132,citi,ATM Central Bank,,New Bloomfield,MO,,US,,,,Citibank,Q857063
-0000815018,phillips_66_conoco_76,SPEEDY B 4,,NEW BLOOMFIELD,MO,,US,+1 573-491-3318,,,Phillips 66,Q1656230
-1374646,usps,NEW BLOOMFIELD,,NEW BLOOMFIELD,MO,,US,+1 573-491-3717,,Mo-Fr 09:30-13:30; Sa 10:00-12:30,United States Postal Service,Q668687
-6506300003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,712 GOLDEN VILLAGE DR,NEW BLOOMFIELD,MO,,US,,,,United States Postal Service,Q668687
-6506300006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,150 CHESTNUT ST,NEW BLOOMFIELD,MO,,US,,,,United States Postal Service,Q668687
-6506300002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,150 CHESTNUT ST,NEW BLOOMFIELD,MO,,US,,,,United States Postal Service,Q668687
-6506300004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,150 CHESTNUT ST,NEW BLOOMFIELD,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,NEW BLOOMFIELD,MO,,US,,,,,
+39132,citi,ATM Central Bank,,New Bloomfield,MO,65063,US,,,,Citibank,Q857063
+16182,dollar_general,Dollar General,,New Bloomfield,MO,65063,US,+1 314-762-1520,https://www.dollargeneral.com/store-directory/mo/new-bloomfield/16182,Mo-Su 08:00-22:00,Dollar General,Q145168
+0000815018,phillips_66_conoco_76,SPEEDY B 4,,NEW BLOOMFIELD,MO,65063,US,+1 573-491-3318,,,Phillips 66,Q1656230
+1374646,usps,NEW BLOOMFIELD,,NEW BLOOMFIELD,MO,65063,US,+1 573-491-3717,,Mo-Fr 09:30-13:30; Sa 10:00-12:30,United States Postal Service,Q668687
+6506300003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,712 GOLDEN VILLAGE DR,NEW BLOOMFIELD,MO,65063,US,,,,United States Postal Service,Q668687
+6506300006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,150 CHESTNUT ST,NEW BLOOMFIELD,MO,65063,US,,,,United States Postal Service,Q668687
+6506300002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,150 CHESTNUT ST,NEW BLOOMFIELD,MO,65063,US,,,,United States Postal Service,Q668687
+6506300004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,150 CHESTNUT ST,NEW BLOOMFIELD,MO,65063,US,,,,United States Postal Service,Q668687
+,visa,,,NEW BLOOMFIELD,MO,65063,US,,,,,
+dfe54236b6f45a2d45dd6e83b92d0df0,western_union,DOLLAR GENERAL #16182,,New Bloomfield,MO,65063,US,+1 314-762-1520,https://location.westernunion.com/us/mo/new-bloomfield/dfe54236b6f45a2d45dd6e83b92d0df0,Mo-Su 08:00-22:00,Western Union,Q861042

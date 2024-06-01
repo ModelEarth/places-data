@@ -1,34 +1,42 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://locations.auntieannes.com/#8840,auntie_annes,Auntie Anne's Greenville KY Food Truck,,Greenville,KY,,US,+1 270-543-7968,https://locations.auntieannes.com/ky/greenville/greenville-ky-food-truck,,Auntie Anne's,Q4822010
-229797,bluerhino,Casey's General Store #4435,,Greenville,KY,,US,+1 270-600-4647,,,Blue Rhino,Q65681213
-210770,bluerhino,Dollar General #22361,,Greenville,KY,,US,+1 502-208-2645,,,Blue Rhino,Q65681213
-192070,bluerhino,Walgreens #17956,,Greenville,KY,,US,+1 270-338-4241,,,Blue Rhino,Q65681213
-16010724990404234500100000000000,bp,BP,,Greenville,KY,,US,+1 270-338-0890,,24/7,BP,Q152057
-88703,citi,ATM Walgreens,,Greenville,KY,,US,,,,Citibank,Q857063
-22361,dollar_general,Dollar General,,Greenville,KY,,US,+1 502-208-2645,https://www.dollargeneral.com/store-directory/ky/greenville/22361,Mo-Su 08:00-22:00,Dollar General,Q145168
-https://www.edwardjones.com/us-en/financial-advisor/alan-grewe,edwardjones,Alan Grewe,,Greenville,KY,,US,+1 270-338-4141,https://www.edwardjones.com/us-en/financial-advisor/alan-grewe,,Edward Jones,Q5343830
-27167,h_r_block,H&R Block,,Greenville,KY,,US,+1 270-338-4570,https://www.hrblock.com/local-tax-offices/kentucky/greenville/140-n-main-st/27167/,,H&R Block,Q5627799
-https://office.jacksonhewitt.com/#27579462,jackson_hewitt,Jackson Hewitt,,Greenville,KY,,US,+1 270-338-2218,https://office.jacksonhewitt.com/tax-preparation-services-locations/en/ky/greenville/700-north-main-street/19284,Mo-Fr 09:00-18:00; Sa 09:00-17:00,Jackson Hewitt,Q6117132
-158034,marathon_petroleum_us,IDEAL MARKET 10,,GREENVILLE,KY,,US,+1 270-338-2454,,,Marathon,Q458363
-ky_greenville_910-n-main,pizza_hut_us,910 N Main,,Greenville,KY,,US,+1 270-338-6467,https://locations.pizzahut.com/ky/greenville/910-n-main,,Pizza Hut,Q191615
-malone-lumber-co-26732,ppgpaints,MALONE LUMBER CO,,"Greenville, ",KY,,US,+1 270-338-3252,https://www.ppgpaints.com/store-locator/us/kentucky/greenville-paint-stores/malone-lumber-co-26732,,PPG Paints,Q83891559
-1365666,usps,GREENVILLE,,GREENVILLE,KY,,US,+1 270-338-4900,,Mo-Fr 09:00-16:00; Sa 09:00-11:00,United States Postal Service,Q668687
-4234500028,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,158 S MAIN ST,GREENVILLE,KY,,US,,,,United States Postal Service,Q668687
-4234500024,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,102 COURT ST,GREENVILLE,KY,,US,,,,United States Postal Service,Q668687
-4234500030,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,102 COURT ST,GREENVILLE,KY,,US,,,,United States Postal Service,Q668687
-,visa,,,GREENVILLE,KY,,US,,,,,
-,visa,,,GREENVILLE,KY,,US,,,,,
-,visa,,,GREENVILLE,KY,,US,,,,,
-,visa,,,GREENVILLE,KY,,US,,,,,
-,visa,,,GREENVILLE,KY,,US,,,,,
-,visa,,,GREENVILLE,KY,,US,,,,,
-,visa,,,GREENVILLE,KY,,US,,,,,
-,visa,,,GREENVILLE,KY,,US,,,,,
-,visa,,,GREENVILLE,KY,,US,,,,,
-,visa,,,GREENVILLE,KY,,US,,,,,
-,visa,,,GREEVILLE,KY,,US,,,,,
-,visa,,,GREENVILLE,KY,,US,,,,,
-,visa,,,GREENVILLE,KY,,US,,,,,
-,visa,,,GREENVILLE,KY,,US,,,,,
-https://www.walgreens.com/locator/walgreens-201+s+main+st-greenville-ky-42345/id=17956,walgreens,Walgreens,,Greenville,KY,,US,+1 270-338-4241,https://www.walgreens.com/locator/walgreens-201+s+main+st-greenville-ky-42345/id=17956,Mo-Su 09:00-21:00,Walgreens,Q1591889
-1e835b046d8d8c85247d757524da798f,western_union,WALGREENS #17956,,Greenville,KY,,US,+1 270-338-4241,https://location.westernunion.com/us/ky/greenville/1e835b046d8d8c85247d757524da798f,Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 08:00-19:00,Western Union,Q861042
+https://locations.auntieannes.com/#8840,auntie_annes,Auntie Anne's Greenville KY Food Truck,,Greenville,KY,42345,US,+1 270-543-7968,https://locations.auntieannes.com/ky/greenville/greenville-ky-food-truck,,Auntie Anne's,Q4822010
+229797,bluerhino,Casey's General Store #4435,,Greenville,KY,42345,US,+1 270-600-4647,,,Blue Rhino,Q65681213
+210770,bluerhino,Dollar General #22361,,Greenville,KY,42345,US,+1 502-208-2645,,,Blue Rhino,Q65681213
+192070,bluerhino,Walgreens #17956,,Greenville,KY,42345,US,+1 270-338-4241,,,Blue Rhino,Q65681213
+16010724990404234500100000000000,bp,BP,,Greenville,KY,42345,US,+1 270-338-0890,,24/7,BP,Q152057
+88703,citi,ATM Walgreens,,Greenville,KY,42345,US,,,,Citibank,Q857063
+e7490559-9b7e-4bd6-840e-17b77b130fbd,dairy_queen_us,450 N Main St,,Greenville,KY,42345,US,+1 270-377-0090,https://www.dairyqueen.com/locations/ky/greenville/450-n-main-st/759,,DQ Grill & Chill,Q1141226
+22361,dollar_general,Dollar General,,Greenville,KY,42345,US,+1 502-208-2645,https://www.dollargeneral.com/store-directory/ky/greenville/22361,Mo-Su 08:00-22:00,Dollar General,Q145168
+10575,dollar_general,Dollar General,,Greenville,KY,42345,US,+1 502-632-4701,https://www.dollargeneral.com/store-directory/ky/greenville/10575,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://www.edwardjones.com/us-en/financial-advisor/alan-grewe,edwardjones,Alan Grewe,,Greenville,KY,42345,US,+1 270-338-4141,https://www.edwardjones.com/us-en/financial-advisor/alan-grewe,,Edward Jones,Q5343830
+23636,family_dollar_us,FAMILY DOLLAR #3636,,Greenville,KY,42345,US,+1 270-377-5078,https://www.familydollar.com/locations/ky/greenville/23636/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+1503771,hardees_us,Hardee's,,Greenville,KY,42345,US,+1 270-338-4411,https://locations.hardees.com/ky/greenville/840-n-main-st,,Hardee's,Q1585088
+27167,h_r_block,H&R Block,,Greenville,KY,42345,US,+1 270-338-4570,https://www.hrblock.com/local-tax-offices/kentucky/greenville/140-n-main-st/27167/,,H&R Block,Q5627799
+https://office.jacksonhewitt.com/#27579462,jackson_hewitt,Jackson Hewitt,,Greenville,KY,42345,US,+1 270-338-2218,https://office.jacksonhewitt.com/tax-preparation-services-locations/en/ky/greenville/700-north-main-street/19284,Mo-Fr 09:00-18:00; Sa 09:00-17:00,Jackson Hewitt,Q6117132
+158034,marathon_petroleum_us,IDEAL MARKET 10,,GREENVILLE,KY,42345,US,+1 270-338-2454,,,Marathon,Q458363
+ky_greenville_910-n-main,pizza_hut_us,910 N Main,,Greenville,KY,42345,US,+1 270-338-6467,https://locations.pizzahut.com/ky/greenville/910-n-main,,Pizza Hut,Q191615
+malone-lumber-co-26732,ppgpaints,MALONE LUMBER CO,,"Greenville, ",KY,42345,US,+1 270-338-3252,https://www.ppgpaints.com/store-locator/us/kentucky/greenville-paint-stores/malone-lumber-co-26732,,PPG Paints,Q83891559
+12826847,shell,748 N MAIN ST,,GREENVILLE,KY,42345,US,+1 404-819-4509,https://find.shell.com/us/fuel/12826847-748-n-main-st,24/7,Shell,Q110716465
+10051264,shell,443 HOPKINSVILLE ST,,GREENVILLE,KY,42345,US,+1 270-338-6241,https://find.shell.com/us/fuel/10051264-443-hopkinsville-st,24/7,Shell,Q110716465
+1365666,usps,GREENVILLE,,GREENVILLE,KY,42345,US,+1 270-338-4900,,Mo-Fr 09:00-16:00; Sa 09:00-11:00,United States Postal Service,Q668687
+4234500028,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,158 S MAIN ST,GREENVILLE,KY,42345,US,,,,United States Postal Service,Q668687
+4234500024,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,102 COURT ST,GREENVILLE,KY,42345,US,,,,United States Postal Service,Q668687
+4234500030,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,102 COURT ST,GREENVILLE,KY,42345,US,,,,United States Postal Service,Q668687
+,visa,,,GREENVILLE,KY,42345,US,,,,,
+,visa,,,GREENVILLE,KY,42345,US,,,,,
+,visa,,,GREENVILLE,KY,42345,US,,,,,
+,visa,,,GREENVILLE,KY,42345,US,,,,,
+,visa,,,GREENVILLE,KY,42345,US,,,,,
+,visa,,,GREENVILLE,KY,42345,US,,,,,
+,visa,,,GREENVILLE,KY,42345,US,,,,,
+,visa,,,GREENVILLE,KY,42345,US,,,,,
+,visa,,,GREENVILLE,KY,42345,US,,,,,
+,visa,,,GREENVILLE,KY,42345,US,,,,,
+,visa,,,GREEVILLE,KY,42345,US,,,,,
+,visa,,,GREENVILLE,KY,42345,US,,,,,
+,visa,,,GREENVILLE,KY,42345,US,,,,,
+,visa,,,GREENVILLE,KY,42345,US,,,,,
+https://www.walgreens.com/locator/walgreens-201+s+main+st-greenville-ky-42345/id=17956,walgreens,Walgreens,,Greenville,KY,42345,US,+1 270-338-4241,https://www.walgreens.com/locator/walgreens-201+s+main+st-greenville-ky-42345/id=17956,Mo-Su 09:00-21:00,Walgreens,Q1591889
+11a6f6f642a7cbe829f2e6527f51c58f,western_union,FOOD GIANT #532,,Greenville,KY,42345,US,+1 270-338-1512,https://location.westernunion.com/us/ky/greenville/11a6f6f642a7cbe829f2e6527f51c58f,Mo-Su 07:00-22:00,Western Union,Q861042
+1e835b046d8d8c85247d757524da798f,western_union,WALGREENS #17956,,Greenville,KY,42345,US,+1 270-338-4241,https://location.westernunion.com/us/ky/greenville/1e835b046d8d8c85247d757524da798f,Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 08:00-19:00,Western Union,Q861042
+47519184a749f3cbfac8a0ea56c1a29a,western_union,DOLLAR GENERAL #10575,,Greenville,KY,42345,US,+1 502-632-4701,https://location.westernunion.com/us/ky/greenville/47519184a749f3cbfac8a0ea56c1a29a,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,26 +1,32 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-101045,bluerhino,Love's #360,,Horse Cave,KY,,US,+1 270-786-4000,,,Blue Rhino,Q65681213
-193135,bluerhino,Walgreens #17438,,Horse Cave,KY,,US,+1 270-786-1147,,,Blue Rhino,Q65681213
-90727,citi,ATM Walgreens,,Horse Cave,KY,,US,,,,Citibank,Q857063
-67530,citi,ATM PEOPLES BANK,,Horse Cave,KY,,US,,,,Citibank,Q857063
-83613,citi,ATM The Peoples Bank,,Horse Cave,KY,,US,,,,Citibank,Q857063
-83606,citi,ATM The Peoples Bank,,Horse Cave,KY,,US,,,,Citibank,Q857063
-Horse Cave IGA #5,iga,Horse Cave IGA #5,"390 N Dixie Hwy, Horse Cave, KY, 42749",Horse Cave,KY,,US,+1 270-756-5547,http://www.myiga.com,,IGA,Q3146662
-360,loves,Site 360,,Horse Cave,KY,,US,+1 270-786-4000,,,Love's,Q1872496
-158145,marathon_petroleum_us,DAILY STOP,,HORSE CAVE,KY,,US,+1 270-786-2306,,,Marathon,Q458363
-https://restaurants.subway.com/#14902005,subway,Subway Love's Travel Truck Stop,,Horse Cave Hart,KY,,US,+1 270-786-4000,https://restaurants.subway.com/united-states/ky/horse-cave/4000-l-&-n-turnpike,,Subway,Q244457
-8002408701,sunoco_us,Sunoco,,HORSE CAVE,KY,,US,+1 270-786-4935,,,Sunoco,Q1423218
-8002408501,sunoco_us,Sunoco,,HORSE CAVE,KY,,US,+1 270-786-1949,,,Sunoco,Q1423218
-1367425,usps,HORSE CAVE,,HORSE CAVE,KY,,US,+1 270-786-2427,,Mo-Fr 09:00-16:00,United States Postal Service,Q668687
-4274900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,117 WATER ST,HORSE CAVE,KY,,US,,,,United States Postal Service,Q668687
-4274900007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,117 WATER ST,HORSE CAVE,KY,,US,,,,United States Postal Service,Q668687
-4274900009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,117 WATER ST,HORSE CAVE,KY,,US,,,,United States Postal Service,Q668687
-,visa,,,HORSE CAVE,KY,,US,,,,,
-,visa,,,HORSE CAVE,KY,,US,,,,,
-,visa,,,HORSE CAVE,KY,,US,,,,,
-,visa,,,HORSE CAVE,KY,,US,,,,,
-,visa,,,HORSE CAVE,KY,,US,,,,,
-,visa,,,HORSE CAVE,KY,,US,,,,,
-,visa,,,HORSE CAVE,KY,,US,,,,,
-,visa,,,HORSE CAVE,KY,,US,,,,,
-https://www.walgreens.com/locator/walgreens-394+n+dixie+st-horse+cave-ky-42749/id=17438,walgreens,Walgreens,,Horse Cave,KY,,US,+1 270-786-1147,https://www.walgreens.com/locator/walgreens-394+n+dixie+st-horse+cave-ky-42749/id=17438,Mo-Su 09:00-21:00,Walgreens,Q1591889
+101045,bluerhino,Love's #360,,Horse Cave,KY,42749,US,+1 270-786-4000,,,Blue Rhino,Q65681213
+193135,bluerhino,Walgreens #17438,,Horse Cave,KY,42749,US,+1 270-786-1147,,,Blue Rhino,Q65681213
+90727,citi,ATM Walgreens,,Horse Cave,KY,42749,US,,,,Citibank,Q857063
+67530,citi,ATM PEOPLES BANK,,Horse Cave,KY,42749,US,,,,Citibank,Q857063
+83613,citi,ATM The Peoples Bank,,Horse Cave,KY,42749,US,,,,Citibank,Q857063
+83606,citi,ATM The Peoples Bank,,Horse Cave,KY,42749,US,,,,Citibank,Q857063
+13448,dollar_general,Dollar General,,Horse Cave,KY,42749,US,+1 502-632-9805,https://www.dollargeneral.com/store-directory/ky/horse-cave/13448,Mo-Su 08:00-22:00,Dollar General,Q145168
+20641,family_dollar_us,FAMILY DOLLAR #641,,Horse Cave,KY,42749,US,+1 270-861-6210,https://www.familydollar.com/locations/ky/horse-cave/20641/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+Horse Cave IGA #5,iga,Horse Cave IGA #5,"390 N Dixie Hwy, Horse Cave, KY, 42749",Horse Cave,KY,42749,US,+1 270-756-5547,http://www.myiga.com,,IGA,Q3146662
+360,loves,Site 360,,Horse Cave,KY,42749,US,+1 270-786-4000,,,Love's,Q1872496
+158145,marathon_petroleum_us,DAILY STOP,,HORSE CAVE,KY,42749,US,+1 270-786-2306,,,Marathon,Q458363
+12774334,shell,515 FLINT RIDGE RD,,HORSE CAVE,KY,42749,US,+1 270-786-5636,https://find.shell.com/us/fuel/12774334-515-flint-ridge-rd,,Shell,Q110716465
+https://restaurants.subway.com/#14902005,subway,Subway Love's Travel Truck Stop,,Horse Cave Hart,KY,42749,US,+1 270-786-4000,https://restaurants.subway.com/united-states/ky/horse-cave/4000-l-&-n-turnpike,,Subway,Q244457
+8002408701,sunoco_us,Sunoco,,HORSE CAVE,KY,42749,US,+1 270-786-4935,,,Sunoco,Q1423218
+8002408501,sunoco_us,Sunoco,,HORSE CAVE,KY,42749,US,+1 270-786-1949,,,Sunoco,Q1423218
+1367425,usps,HORSE CAVE,,HORSE CAVE,KY,42749,US,+1 270-786-2427,,Mo-Fr 09:00-16:00,United States Postal Service,Q668687
+4274900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,117 WATER ST,HORSE CAVE,KY,42749,US,,,,United States Postal Service,Q668687
+4274900007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,117 WATER ST,HORSE CAVE,KY,42749,US,,,,United States Postal Service,Q668687
+4274900009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,117 WATER ST,HORSE CAVE,KY,42749,US,,,,United States Postal Service,Q668687
+,visa,,,HORSE CAVE,KY,42749,US,,,,,
+,visa,,,HORSE CAVE,KY,42749,US,,,,,
+,visa,,,HORSE CAVE,KY,42749,US,,,,,
+,visa,,,HORSE CAVE,KY,42749,US,,,,,
+,visa,,,HORSE CAVE,KY,42749,US,,,,,
+,visa,,,HORSE CAVE,KY,42749,US,,,,,
+,visa,,,HORSE CAVE,KY,42749,US,,,,,
+,visa,,,HORSE CAVE,KY,42749,US,,,,,
+,visa,,,HORSE CAVE,KY,42749,US,,,,,
+https://www.walgreens.com/locator/walgreens-394+n+dixie+st-horse+cave-ky-42749/id=17438,walgreens,Walgreens,,Horse Cave,KY,42749,US,+1 270-786-1147,https://www.walgreens.com/locator/walgreens-394+n+dixie+st-horse+cave-ky-42749/id=17438,Mo-Su 09:00-21:00,Walgreens,Q1591889
+16fd8e272aa71ed468820029533100a3,western_union,HOUCHENS MARKET #005,,Horse Cave,KY,42749,US,270-786-2639-0000,https://location.westernunion.com/us/ky/horse-cave/16fd8e272aa71ed468820029533100a3,Mo-Su 08:00-21:00,Western Union,Q861042
+54ef4622590b776157cffe45f0e644b8,western_union,DOLLAR GENERAL #13448,,Horse Cave,KY,42749,US,+1 502-632-9805,https://location.westernunion.com/us/ky/horse-cave/54ef4622590b776157cffe45f0e644b8,Mo-Fr 08:00-22:00; Sa-Su 07:00-23:00,Western Union,Q861042

@@ -1,18 +1,22 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://stations.sinclairoil.com/ok/salina/96-lake-land-dr,sinclair_us,Sinclair Gas Station,,Salina,OK,,US,+1 918-434-4600,https://stations.sinclairoil.com/ok/salina/96-lake-land-dr,Mo-Sa 06:00-21:00; Su 07:00-21:00,Sinclair,Q1290900
-https://stations.sinclairoil.com/ok/salina/519-e-ferry-st,sinclair_us,Sinclair Gas Station,,Salina,OK,,US,+1 918-434-5371,https://stations.sinclairoil.com/ok/salina/519-e-ferry-st,Mo-Th 05:00-23:00; Fr-Sa 05:00-24:00; Su 06:00-24:00,Sinclair,Q1290900
-https://restaurants.subway.com/#14907169,subway,Subway,,Salina Mayes,OK,,US,+1 918-434-3100,https://restaurants.subway.com/united-states/ok/salina/103-owen-walters-blvd,Mo-Fr 08:00-22:00; Sa-Su 09:00-22:00,Subway,Q244457
-1380502,usps,SALINA,,SALINA,OK,,US,+1 918-434-2520,,"Mo-Fr 08:30-12:00,13:00-16:00",United States Postal Service,Q668687
-7436500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,200 S CHEROKEE ST,SALINA,OK,,US,,,,United States Postal Service,Q668687
-7436500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,200 S CHEROKEE ST,SALINA,OK,,US,,,,United States Postal Service,Q668687
-7436500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,200 S CHEROKEE ST,SALINA,OK,,US,,,,United States Postal Service,Q668687
-7436500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,200 S CHEROKEE ST,SALINA,OK,,US,,,,United States Postal Service,Q668687
-,visa,,,SPIRO,OK,,US,,,,,
-,visa,,,SALINA,OK,,US,,,,,
-,visa,,,SALINA,OK,,US,,,,,
-,visa,,,SALINA,OK,,US,,,,,
-,visa,,,SALINA,OK,,US,,,,,
-,visa,,,SALINA,OK,,US,,,,,
-,visa,,,SALINA,OK,,US,,,,,
-,visa,,,SALINA,OK,,US,,,,,
-,visa,,,SALINA,OK,,US,,,,,
+10197,dollar_general,Dollar General,,Salina,OK,74365,US,+1 539-204-4166,https://www.dollargeneral.com/store-directory/ok/salina/10197,Mo-Su 08:00-23:00,Dollar General,Q145168
+0000901262,phillips_66_conoco_76,LAKESIDE JIFFY STOP,,SALINA,OK,74365,US,+1 918-434-6560,,,Conoco,Q109341187
+https://stations.sinclairoil.com/ok/salina/96-lake-land-dr,sinclair_us,Sinclair Gas Station,,Salina,OK,74365,US,+1 918-434-4600,https://stations.sinclairoil.com/ok/salina/96-lake-land-dr,Mo-Sa 06:00-21:00; Su 07:00-21:00,Sinclair,Q1290900
+https://stations.sinclairoil.com/ok/salina/519-e-ferry-st,sinclair_us,Sinclair Gas Station,,Salina,OK,74365,US,+1 918-434-5371,https://stations.sinclairoil.com/ok/salina/519-e-ferry-st,Mo-Th 05:00-23:00; Fr-Sa 05:00-24:00; Su 06:00-24:00,Sinclair,Q1290900
+https://restaurants.subway.com/#14907169,subway,Subway,,Salina Mayes,OK,74365,US,+1 918-434-3100,https://restaurants.subway.com/united-states/ok/salina/103-owen-walters-blvd,Mo-Fr 08:00-22:00; Sa-Su 09:00-22:00,Subway,Q244457
+1380502,usps,SALINA,,SALINA,OK,74365,US,+1 918-434-2520,,"Mo-Fr 08:30-12:00,13:00-16:00",United States Postal Service,Q668687
+7436500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,200 S CHEROKEE ST,SALINA,OK,74365,US,,,,United States Postal Service,Q668687
+7436500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,200 S CHEROKEE ST,SALINA,OK,74365,US,,,,United States Postal Service,Q668687
+7436500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,200 S CHEROKEE ST,SALINA,OK,74365,US,,,,United States Postal Service,Q668687
+7436500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,200 S CHEROKEE ST,SALINA,OK,74365,US,,,,United States Postal Service,Q668687
+,visa,,,SPIRO,OK,74365,US,,,,,
+,visa,,,SALINA,OK,74365,US,,,,,
+,visa,,,SALINA,OK,74365,US,,,,,
+,visa,,,SALINA,OK,74365,US,,,,,
+,visa,,,SALINA,OK,74365,US,,,,,
+,visa,,,SALINA,OK,74365,US,,,,,
+,visa,,,SALINA,OK,74365,US,,,,,
+,visa,,,SALINA,OK,74365,US,,,,,
+,visa,,,SALINA,OK,74365,US,,,,,
+a7d489cfacba2cf4cfe955f189a3dfd3,western_union,DOLLAR GENERAL #10197,,Salina,OK,74365,US,+1 539-204-4166,https://location.westernunion.com/us/ok/salina/a7d489cfacba2cf4cfe955f189a3dfd3,Mo-Su 08:00-22:00,Western Union,Q861042
+68e3ca6ac8c0be8642f3249b5f98ce6c,western_union,HARPS FOOD STORE #182,,Salina,OK,74365,US,+1 918-434-2525,https://location.westernunion.com/us/ok/salina/68e3ca6ac8c0be8642f3249b5f98ce6c,Mo-Su 08:00-20:00,Western Union,Q861042

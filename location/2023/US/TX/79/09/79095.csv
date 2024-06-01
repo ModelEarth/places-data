@@ -1,19 +1,25 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-102168,allsups_yesway_us,Allsup's,,Wellington,TX,,US,+1 806-447-2819,,24/7,Allsup's,Q4733292
-102049,allsups_yesway_us,Allsup's,,Wellington,TX,,US,+1 806-447-2148,,24/7,Allsup's,Q4733292
-100855,bluerhino,Market Square #211- Wellington (Velasq),,Wellington,TX,,US,+1 806-447-2462,,,Blue Rhino,Q65681213
-212801,bluerhino,Family Dollar #13186,,Wellington,TX,,US,+1 806-571-6003,,,Blue Rhino,Q65681213
-81197,bluerhino,Orgill #334169 - Bartlett's Lumber #07,,Wellington,TX,,US,+1 806-447-2324,,,Blue Rhino,Q65681213
-33186,family_dollar_us,FAMILY DOLLAR #13186,,Wellington,TX,,US,+1 806-571-6003,https://www.familydollar.com/locations/tx/wellington/33186/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
-https://local.fedex.com/#25232541,fedex,,,Wellington,TX,,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/wellington/amaak,,FedEx,Q459477
-1386857,usps,WELLINGTON,,WELLINGTON,TX,,US,+1 806-447-5129,,"Mo-Fr 08:30-12:30,13:00-16:00",United States Postal Service,Q668687
-7909500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1000 WEST AVE,WELLINGTON,TX,,US,,,,United States Postal Service,Q668687
-7909500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1000 WEST AVE,WELLINGTON,TX,,US,,,,United States Postal Service,Q668687
-7909500008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1000 WEST AVE,WELLINGTON,TX,,US,,,,United States Postal Service,Q668687
-0000026419,valero,ALLSUP 102049,,WELLINGTON,TX,,US,,https://locations.valero.com/en-us/LocationDetails/Index/1410-WEST-AVENUE/0000026419,24/7,Valero,Q1283291
-0000026499,valero,ALLSUP 102168,,WELLINGTON,TX,,US,,https://locations.valero.com/en-us/LocationDetails/Index/710-HOUSTON/0000026499,24/7,Valero,Q1283291
-,visa,,,WELLINGTON,TX,,US,,,,,
-,visa,,,WELLINGTON,TX,,US,,,,,
-,visa,,,WELLINGTON,TX,,US,,,,,
-,visa,,,WELLINGTON,TX,,US,,,,,
-,visa,,,WELLINGTON,TX,,US,,,,,
+102168,allsups_yesway_us,Allsup's,,Wellington,TX,79095,US,+1 806-447-2819,,24/7,Allsup's,Q4733292
+102049,allsups_yesway_us,Allsup's,,Wellington,TX,79095,US,+1 806-447-2148,,24/7,Allsup's,Q4733292
+100855,bluerhino,Market Square #211- Wellington (Velasq),,Wellington,TX,79095,US,+1 806-447-2462,,,Blue Rhino,Q65681213
+212801,bluerhino,Family Dollar #13186,,Wellington,TX,79095,US,+1 806-571-6003,,,Blue Rhino,Q65681213
+81197,bluerhino,Orgill #334169 - Bartlett's Lumber #07,,Wellington,TX,79095,US,+1 806-447-2324,,,Blue Rhino,Q65681213
+3552,dollar_general,Dollar General,,Wellington,TX,79095,US,+1 325-307-1314,https://www.dollargeneral.com/store-directory/tx/wellington/3552,Mo-Su 08:00-22:00,Dollar General,Q145168
+33186,family_dollar_us,FAMILY DOLLAR #13186,,Wellington,TX,79095,US,+1 806-571-6003,https://www.familydollar.com/locations/tx/wellington/33186/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
+https://local.fedex.com/#25232541,fedex,,,Wellington,TX,79095,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/wellington/amaak,,FedEx,Q459477
+1386857,usps,WELLINGTON,,WELLINGTON,TX,79095,US,+1 806-447-5129,,"Mo-Fr 08:30-12:30,13:00-16:00",United States Postal Service,Q668687
+7909500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1000 WEST AVE,WELLINGTON,TX,79095,US,,,,United States Postal Service,Q668687
+7909500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1000 WEST AVE,WELLINGTON,TX,79095,US,,,,United States Postal Service,Q668687
+7909500008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1000 WEST AVE,WELLINGTON,TX,79095,US,,,,United States Postal Service,Q668687
+0000026419,valero,ALLSUP 102049,,WELLINGTON,TX,79095,US,,https://locations.valero.com/en-us/LocationDetails/Index/1410-WEST-AVENUE/0000026419,24/7,Valero,Q1283291
+0000026499,valero,ALLSUP 102168,,WELLINGTON,TX,79095,US,,https://locations.valero.com/en-us/LocationDetails/Index/710-HOUSTON/0000026499,24/7,Valero,Q1283291
+,visa,,,WELLINGTON,TX,79095,US,,,,,
+,visa,,,WELLINGTON,TX,79095,US,,,,,
+,visa,,,WELLINGTON,TX,79095,US,,,,,
+,visa,,,WELLINGTON,TX,79095,US,,,,,
+,visa,,,WELLINGTON,TX,79095,US,,,,,
+,visa,,,WELLINGTON,TX,79095,US,,,,,
+,visa,,,WELLINGTON,TX,79095,US,,,,,
+f7e72e1871f858058379d4c21319ed7a,western_union,MARKET SQUARE,,Wellington,TX,79095,US,+1 806-447-2462,https://location.westernunion.com/us/tx/wellington/f7e72e1871f858058379d4c21319ed7a,Mo-Su 07:00-18:00,Western Union,Q861042
+dd4f23e422234b1f9687cac270097b4c,western_union,DOLLAR GENERAL #3552,,Wellington,TX,79095,US,+1 325-307-1314,https://location.westernunion.com/us/tx/wellington/dd4f23e422234b1f9687cac270097b4c,Mo-Su 08:00-22:00,Western Union,Q861042
+394d4e45197a39c6a7ad0eabe54ba76f,western_union,CEFCO #2022,,Wellington,TX,79095,US,+1 806-447-2668,https://location.westernunion.com/us/tx/wellington/394d4e45197a39c6a7ad0eabe54ba76f,,Western Union,Q861042

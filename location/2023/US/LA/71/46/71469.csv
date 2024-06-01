@@ -1,9 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-207226,bluerhino,Family Dollar #12597,,Robeline,LA,,US,+1 318-951-4066,,,Blue Rhino,Q65681213
-208640,chevron,Chevron Station #208640,9103 HWY 6,ROBELINE,LA,,US,,,,Chevron,Q319642
-32597,family_dollar_us,FAMILY DOLLAR #12597,,Robeline,LA,,US,+1 318-951-4066,https://www.familydollar.com/locations/la/robeline/32597/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
-1379537,usps,ROBELINE,,ROBELINE,LA,,US,+1 318-472-4049,,"Mo-Fr 08:00-11:30,12:00-15:00",United States Postal Service,Q668687
-7146900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,175 CHAPLIN LOOP,ROBELINE,LA,,US,,,,United States Postal Service,Q668687
-7146900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,175 CHAPLIN LOOP,ROBELINE,LA,,US,,,,United States Postal Service,Q668687
-7146900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,175 CHAPLIN LOOP,ROBELINE,LA,,US,,,,United States Postal Service,Q668687
-,visa,,,ROBELINE,LA,,US,,,,,
+207226,bluerhino,Family Dollar #12597,,Robeline,LA,71469,US,+1 318-951-4066,,,Blue Rhino,Q65681213
+208640,chevron,Chevron Station #208640,9103 HWY 6,ROBELINE,LA,71469,US,,,,Chevron,Q319642
+12806,dollar_general,Dollar General,,Robeline,LA,71469,US,+1 318-931-5006,https://www.dollargeneral.com/store-directory/la/robeline/12806,Mo-Su 08:00-22:00,Dollar General,Q145168
+32597,family_dollar_us,FAMILY DOLLAR #12597,,Robeline,LA,71469,US,+1 318-951-4066,https://www.familydollar.com/locations/la/robeline/32597/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+1379537,usps,ROBELINE,,ROBELINE,LA,71469,US,+1 318-472-4049,,"Mo-Fr 08:00-11:30,12:00-15:00",United States Postal Service,Q668687
+7146900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,175 CHAPLIN LOOP,ROBELINE,LA,71469,US,,,,United States Postal Service,Q668687
+7146900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,175 CHAPLIN LOOP,ROBELINE,LA,71469,US,,,,United States Postal Service,Q668687
+7146900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,175 CHAPLIN LOOP,ROBELINE,LA,71469,US,,,,United States Postal Service,Q668687
+,visa,,,ROBELINE,LA,71469,US,,,,,
+6316048ac448bd5094ed07fc9869c5af,western_union,DOLLAR GENERAL #12806,,Robeline,LA,71469,US,+1 318-931-5006,https://location.westernunion.com/us/la/robeline/6316048ac448bd5094ed07fc9869c5af,Mo-Su 08:00-22:00,Western Union,Q861042

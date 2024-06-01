@@ -1,10 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-73801,citi,ATM RIVERWOOD BANK,,Bemidji,MN,,US,,,,Citibank,Q857063
-73800,citi,ATM RIVERWOOD BANK,,Bemidji,MN,,US,,,,Citibank,Q857063
-,visa,,,BEMIDJI,MN,,US,,,,,
-,visa,,,BEMIDJI,MN,,US,,,,,
-,visa,,,BENIDJI,MN,,US,,,,,
-,visa,,,BEMIDJI PBD,MN,,US,,,,,
-,visa,,,BEMIDJI,MN,,US,,,,,
-,visa,,,BEMIDJI,MN,,US,,,,,
-,visa,,,BEMIDJI,MN,,US,,,,,
+73801,citi,ATM RIVERWOOD BANK,,Bemidji,MN,56619,US,,,,Citibank,Q857063
+73800,citi,ATM RIVERWOOD BANK,,Bemidji,MN,56619,US,,,,Citibank,Q857063
+,visa,,,BEMIDJI,MN,56619,US,,,,,
+,visa,,,BEMIDJI,MN,56619,US,,,,,
+,visa,,,BENIDJI,MN,56619,US,,,,,
+,visa,,,BEMIDJI PBD,MN,56619,US,,,,,
+,visa,,,BEMIDJI,MN,56619,US,,,,,
+,visa,,,BEMIDJI,MN,56619,US,,,,,
+,visa,,,BEMIDJI,MN,56619,US,,,,,

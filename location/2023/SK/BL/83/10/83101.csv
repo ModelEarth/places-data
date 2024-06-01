@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-84-136,billa,"BRATISLAVA, VLÁRSKA",,Bratislava,Bratislavský kraj,,SK,,,Mo-Su 07:00-21:00,BILLA,Q537781
-,visa,,,BRATISLAVA,BL,,SK,,,,,
-,visa,,,BRATISLAVA,BRATISLAVSKY KRAJ,,SK,,,,,
-,visa,,,BRATISLAVA,BRATISLAVSKY KRAJ,,SK,,,,,
-,visa,,,BRATISLAVA,BL,,SK,,,,,
-a1caf60c3963856e6affc9319c89a5d7,western_union,SLOVENSKA POSTA S P,,Bratislava,BRATISLAVA,,SK,+421 2/547 717 27,https://location.westernunion.com/sk/bratislava/bratislava/a1caf60c3963856e6affc9319c89a5d7,Mo-Su 07:00-21:00,Western Union,Q861042
+84-136,billa,"BRATISLAVA, VLÁRSKA",,Bratislava,Bratislavský kraj,83101,SK,,,Mo-Su 07:00-21:00,BILLA,Q537781
+,visa,,,BRATISLAVA,BL,83101,SK,,,,,
+,visa,,,BRATISLAVA,BRATISLAVSKY KRAJ,83101,SK,,,,,
+,visa,,,BRATISLAVA,BRATISLAVSKY KRAJ,83101,SK,,,,,
+,visa,,,BRATISLAVA,BL,83101,SK,,,,,
+a1caf60c3963856e6affc9319c89a5d7,western_union,SLOVENSKA POSTA S P,,Bratislava,BRATISLAVA,83101,SK,+421 2/547 717 27,https://location.westernunion.com/sk/bratislava/bratislava/a1caf60c3963856e6affc9319c89a5d7,Mo-Su 07:00-21:00,Western Union,Q861042

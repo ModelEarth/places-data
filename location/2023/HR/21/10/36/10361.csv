@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1033218,hugo_boss,Outlet,,Zagreb,21,,HR,+385 1 7002 260,https://www.hugoboss.com/us/storedetail?storeid=1033218,Mo-Su 10:00-21:00,Hugo Boss,Q491627
-425-03019,skoda,Zubak Grupa d.o.o. Poslovnica Sesvetski Kraljevec,,,Zagrebačka,,HR,,,,Skoda,Q29637
-https://www.spar.hr/lokacije/spar-supermarket-hrvatska-10361-dugoselska-cesta-20,spar_hr,SPAR supermarket Sesvetski Kraljevec,,Sesvetski Kraljevec,Zagrebačka regija,,HR,+385 1 5563 442,https://www.spar.hr/lokacije/spar-supermarket-hrvatska-10361-dugoselska-cesta-20,Mo-Sa 07:00-21:00; Su 08:00-14:00,Spar,Q610492
-,visa,,,SESVETSKI KRALJEVEC,GRAD ZAGREB,,HR,,,,,
-,visa,,,SESVETE KRALJEVEC,GRAD ZAGREB,,HR,,,,,
-b43ba56be90117494e83af55bd21005d,western_union,HRVATSKA POSTA,,Sesvete-kraljevec,GRAD ZAGREB,,HR,+385 1 4839 166,https://location.westernunion.com/hr/grad-zagreb/sesvete-kraljevec/b43ba56be90117494e83af55bd21005d,Mo-Fr 08:00-19:00; Sa 08:00-13:00,Western Union,Q861042
+1033218,hugo_boss,Outlet,,Zagreb,21,10361,HR,+385 1 7002 260,https://www.hugoboss.com/us/storedetail?storeid=1033218,Mo-Su 10:00-21:00,Hugo Boss,Q491627
+425-03019,skoda,Zubak Grupa d.o.o. Poslovnica Sesvetski Kraljevec,,,Zagrebačka,10361,HR,,,,Skoda,Q29637
+https://www.spar.hr/lokacije/spar-supermarket-hrvatska-10361-dugoselska-cesta-20,spar_hr,SPAR supermarket Sesvetski Kraljevec,,Sesvetski Kraljevec,Zagrebačka regija,10361,HR,+385 1 5563 442,https://www.spar.hr/lokacije/spar-supermarket-hrvatska-10361-dugoselska-cesta-20,Mo-Sa 07:00-21:00; Su 08:00-14:00,Spar,Q610492
+,visa,,,SESVETSKI KRALJEVEC,GRAD ZAGREB,10361,HR,,,,,
+,visa,,,SESVETE KRALJEVEC,GRAD ZAGREB,10361,HR,,,,,
+b43ba56be90117494e83af55bd21005d,western_union,HRVATSKA POSTA,,Sesvete-kraljevec,GRAD ZAGREB,10361,HR,+385 1 4839 166,https://location.westernunion.com/hr/grad-zagreb/sesvete-kraljevec/b43ba56be90117494e83af55bd21005d,Mo-Fr 08:00-19:00; Sa 08:00-13:00,Western Union,Q861042

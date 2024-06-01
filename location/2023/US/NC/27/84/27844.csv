@@ -1,13 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-60550,citi,ATM JOURNIGAN FOOD STORE #3,,Hollister,NC,,US,,,,Citibank,Q857063
-32521,family_dollar_us,FAMILY DOLLAR #12521,,Hollister,NC,,US,+1 252-776-4300,https://www.familydollar.com/locations/nc/hollister/32521/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
-1367211,usps,HOLLISTER,,HOLLISTER,NC,,US,+1 252-586-3644,,"Mo-Fr 09:00-12:00,13:45-16:15; Sa 09:00-11:00",United States Postal Service,Q668687
-2784400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,231 GIBBS AVE,HOLLISTER,NC,,US,,,,United States Postal Service,Q668687
-2784400002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,231 GIBBS AVE,HOLLISTER,NC,,US,,,,United States Postal Service,Q668687
-2784400004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,231 GIBBS AVE,HOLLISTER,NC,,US,,,,United States Postal Service,Q668687
-,visa,,,HOLLISTER,NC,,US,,,,,
-,visa,,,STOKES,NC,,US,,,,,
-,visa,,,HOLLISTER,NC,,US,,,,,
-,visa,,,HOLLISTER,NC,,US,,,,,
-,visa,,,HOLLISTER,NC,,US,,,,,
-,visa,,,HOLLISTER,NC,,US,,,,,
+60550,citi,ATM JOURNIGAN FOOD STORE #3,,Hollister,NC,27844,US,,,,Citibank,Q857063
+10063,dollar_general,Dollar General,,Hollister,NC,27844,US,+1 252-629-1395,https://www.dollargeneral.com/store-directory/nc/hollister/10063,Mo-Su 07:00-23:00,Dollar General,Q145168
+32521,family_dollar_us,FAMILY DOLLAR #12521,,Hollister,NC,27844,US,+1 252-776-4300,https://www.familydollar.com/locations/nc/hollister/32521/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+1367211,usps,HOLLISTER,,HOLLISTER,NC,27844,US,+1 252-586-3644,,"Mo-Fr 09:00-12:00,13:45-16:15; Sa 09:00-11:00",United States Postal Service,Q668687
+2784400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,231 GIBBS AVE,HOLLISTER,NC,27844,US,,,,United States Postal Service,Q668687
+2784400002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,231 GIBBS AVE,HOLLISTER,NC,27844,US,,,,United States Postal Service,Q668687
+2784400004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,231 GIBBS AVE,HOLLISTER,NC,27844,US,,,,United States Postal Service,Q668687
+,visa,,,HOLLISTER,NC,27844,US,,,,,
+,visa,,,STOKES,NC,27844,US,,,,,
+,visa,,,HOLLISTER,NC,27844,US,,,,,
+,visa,,,HOLLISTER,NC,27844,US,,,,,
+,visa,,,HOLLISTER,NC,27844,US,,,,,
+,visa,,,HOLLISTER,NC,27844,US,,,,,

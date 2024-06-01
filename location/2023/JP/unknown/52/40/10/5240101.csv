@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-OSALB,marriott,Lake Biwa Marriott Hotel,,Shiga,,,JP,+81 77-585-6100,https://www.marriott.com/OSALB,,Marriott Hotels & Resorts,Q3918608
-,visa,,,MORIYAMA-SHI SHIGA,,,JP,,,,,
-,visa,,,SHIGA,,,JP,,,,,
+OSALB,marriott,Lake Biwa Marriott Hotel,,Shiga,,5240101,JP,+81 77-585-6100,https://www.marriott.com/OSALB,,Marriott Hotels & Resorts,Q3918608
+,visa,,,MORIYAMA-SHI SHIGA,,5240101,JP,,,,,
+,visa,,,SHIGA,,5240101,JP,,,,,

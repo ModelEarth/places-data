@@ -1,7 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-239424,crocs_eu,Crocs Mega Mall Kaunas,,Kaunas,,,LT,,,,Crocs,Q926699
-15186034,esprit,Esprit Franchise Store Kaunas,,Kaunas,,,LT,+370 619 18560,"https://www.esprit.com/storefinder?storeid=15186034&location=54.93940000,23.89680000",Mo-Su 10:00-21:00,Esprit,Q532746
-N591885,united_colors_of_benetton,Benetton Kaunas,,KAUNAS,,,LT,+370 640 88626,,,United Colors of Benetton,Q817139
-,visa,,,KAUNAS,,,LT,,,,,
-,visa,,,KAUNAS,,,LT,,,,,
-,visa,,,KAUNAS,,,LT,,,,,
+239424,crocs_eu,Crocs Mega Mall Kaunas,,Kaunas,,47446,LT,,,,Crocs,Q926699
+0001043710,ecco,ECCO Mega,,Kaunas,,47446,LT,+370 646 12208,,Mo-Su 10:00-21:00,Ecco,Q1280255
+15186034,esprit,Esprit Franchise Store Kaunas,,Kaunas,,47446,LT,+370 619 18560,"https://www.esprit.com/storefinder?storeid=15186034&location=54.93940000,23.89680000",Mo-Su 10:00-21:00,Esprit,Q532746
+194,lidl_lt,Lidl,,Kaunas,,47446,LT,,,,Lidl,Q151954
+N591885,united_colors_of_benetton,Benetton Kaunas,,KAUNAS,,47446,LT,+370 640 88626,,,United Colors of Benetton,Q817139
+,visa,,,KAUNAS,,47446,LT,,,,,
+,visa,,,KAUNAS,,47446,LT,,,,,
+,visa,,,KAUNAS,,47446,LT,,,,,

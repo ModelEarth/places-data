@@ -1,19 +1,24 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-85920,citi,ATM V&W - Pure,,Vinemont,AL,,US,,,,Citibank,Q857063
-71584,citi,ATM Pure,,Vinemont,AL,,US,,,,Citibank,Q857063
-64682,citi,ATM Marathon Gas,,Vinemont,AL,,US,,,,Citibank,Q857063
-20739,dollar_general,Dollar General,,Vinemont,AL,,US,+1 256-531-9515,https://www.dollargeneral.com/store-directory/al/vinemont/20739,Mo-Su 08:00-22:00,Dollar General,Q145168
-155928,marathon_petroleum_us,HWY 157 MARATHON,,VINEMONT,AL,,US,+1 256-737-0090,,,Marathon,Q458363
-159015,marathon_petroleum_us,MARATHON 0011,,Vinemont,AL,,US,+1 256-734-2219,,,Marathon,Q458363
-1386015,usps,VINEMONT,,VINEMONT,AL,,US,+1 256-734-7028,,"Mo-Fr 08:30-11:30,12:30-16:30; Sa 08:30-12:00",United States Postal Service,Q668687
-3517900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,18181 US HIGHWAY 31,VINEMONT,AL,,US,,,,United States Postal Service,Q668687
-3517900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,18181 US HIGHWAY 31,VINEMONT,AL,,US,,,,United States Postal Service,Q668687
-3517900001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,18181 US HIGHWAY 31,VINEMONT,AL,,US,,,,United States Postal Service,Q668687
-,visa,,,VINEMONT,AL,,US,,,,,
-,visa,,,VINEMONT,AL,,US,,,,,
-,visa,,,VINEMONT,AL,,US,,,,,
-,visa,,,VINEMONET,AL,,US,,,,,
-,visa,,,VINEMONT,AL,,US,,,,,
-,visa,,,VINEMONT,AL,,US,,,,,
-,visa,,,VINEMONT,AL,,US,,,,,
-,visa,,,VINEMONT,AL,,US,,,,,
+85920,citi,ATM V&W - Pure,,Vinemont,AL,35179,US,,,,Citibank,Q857063
+71584,citi,ATM Pure,,Vinemont,AL,35179,US,,,,Citibank,Q857063
+64682,citi,ATM Marathon Gas,,Vinemont,AL,35179,US,,,,Citibank,Q857063
+9404,dollar_general,Dollar General,,Vinemont,AL,35179,US,+1 256-531-9120,https://www.dollargeneral.com/store-directory/al/vinemont/9404,Mo-Su 08:00-22:00,Dollar General,Q145168
+8701,dollar_general,Dollar General,,Vinemont,AL,35179,US,+1 256-507-9230,https://www.dollargeneral.com/store-directory/al/vinemont/8701,Mo-Su 07:00-22:00,Dollar General,Q145168
+20739,dollar_general,Dollar General,,Vinemont,AL,35179,US,+1 256-531-9515,https://www.dollargeneral.com/store-directory/al/vinemont/20739,Mo-Su 08:00-22:00,Dollar General,Q145168
+20150,dollar_general,Dollar General,,Vinemont,AL,35179,US,+1 256-531-9212,https://www.dollargeneral.com/store-directory/al/vinemont/20150,Mo-Su 08:00-22:00,Dollar General,Q145168
+155928,marathon_petroleum_us,HWY 157 MARATHON,,VINEMONT,AL,35179,US,+1 256-737-0090,,,Marathon,Q458363
+159015,marathon_petroleum_us,MARATHON 0011,,Vinemont,AL,35179,US,+1 256-734-2219,,,Marathon,Q458363
+12858379,shell,275 CO RD 1242,,WEST POINT,AL,35179,US,+1 256-735-4440,https://find.shell.com/us/fuel/12858379-275-co-rd-1242,24/7,Shell,Q110716465
+1386015,usps,VINEMONT,,VINEMONT,AL,35179,US,+1 256-734-7028,,"Mo-Fr 08:30-11:30,12:30-16:30; Sa 08:30-12:00",United States Postal Service,Q668687
+3517900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,18181 US HIGHWAY 31,VINEMONT,AL,35179,US,,,,United States Postal Service,Q668687
+3517900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,18181 US HIGHWAY 31,VINEMONT,AL,35179,US,,,,United States Postal Service,Q668687
+3517900001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,18181 US HIGHWAY 31,VINEMONT,AL,35179,US,,,,United States Postal Service,Q668687
+,visa,,,VINEMONT,AL,35179,US,,,,,
+,visa,,,VINEMONT,AL,35179,US,,,,,
+,visa,,,VINEMONT,AL,35179,US,,,,,
+,visa,,,VINEMONET,AL,35179,US,,,,,
+,visa,,,VINEMONT,AL,35179,US,,,,,
+,visa,,,VINEMONT,AL,35179,US,,,,,
+,visa,,,VINEMONT,AL,35179,US,,,,,
+,visa,,,VINEMONT,AL,35179,US,,,,,
+5112431f10c5c86da4038a527833fbc8,western_union,DOLLAR GENERAL #8701,,Vinemont,AL,35179,US,+1 256-507-9230,https://location.westernunion.com/us/al/vinemont/5112431f10c5c86da4038a527833fbc8,Mo-Su 07:00-22:00,Western Union,Q861042

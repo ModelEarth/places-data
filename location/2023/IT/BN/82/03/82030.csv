@@ -1,27 +1,27 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-141367,conad_it,,"VIA SAN NICOLA VECCHIO SNC, 82030 CAMPOLI DEL MONTE TABURNO",,BN,,IT,+39 0824 873622,https://www.conad.it/ricerca-negozi/margherita-conad-via-san-nicola-vecchio-snc-82030-campoli-del-monte-taburno--006804,"Mo-Sa 08:00-13:00,15:30-20:00",Margherita Conad,
-142238,conad_it,Conad,"CONTRADA UTILE 1° TRAVERSA SNC, 82030 FOGLIANISE",,BN,,IT,+39 0824 876088,https://www.conad.it/ricerca-negozi/conad-contrada-utile-1-traversa-snc-82030-foglianise--006877,"Mo-Sa 08:00-13:00,16:00-20:00; Su 08:00-13:00",Conad,Q639075
-T03663,q8_italia,Q8,,PUGLIANELLO,BN,,IT,,,,Q8,Q1634762
-00PV007681,q8_italia,Q8,,PONTE,BN,,IT,,,,Q8,Q1634762
-,visa,,,LIMATOLA,BN,,IT,,,,,
-,visa,,,CAIAZZO,BN,,IT,,,,,
-,visa,,,DUGENTA,BN,,IT,,,,,
-,visa,,,DUGENTA,BN,,IT,,,,,
-,visa,,,APOLLOSA,BN,,IT,,,,,
-,visa,,,PONTE,BN,,IT,,,,,
-,visa,,,MELIZZANO,BN,,IT,,,,,
-,visa,,,FRASSO TELESINO,BN,,IT,,,,,
-,visa,,,CAUTANO,BN,,IT,,,,,
-,visa,,,CASTELPOTO,BN,,IT,,,,,
-,visa,,,FOGLIANISE,BN,,IT,,,,,
-,visa,,,TOCCO CAUDIO,BN,,IT,,,,,
-,visa,,,PUGLIANELLO,BN,,IT,,,,,
-,visa,,,SAN SALVATORE TELESINO,BN,,IT,,,,,
-,visa,,,TORRECUSO,BN,,IT,,,,,
-,visa,,,PAUPISI,BN,,IT,,,,,
-,visa,,,FAICCHIO,BN,,IT,,,,,
-,visa,,,PONTE,BN,,IT,,,,,
-,visa,,,SAN LORENZELLO,BN,,IT,,,,,
-,visa,,,PONTE,BN,,IT,,,,,
-01abbb7951628985e8e2a28fbb9a7013,western_union,DI MASSA LUCIANO,,San Salvatore Telesino,BENEVENTO,,IT,+39 0824 948859,https://location.westernunion.com/it/benevento/san-salvatore-telesino/01abbb7951628985e8e2a28fbb9a7013,Mo-Su 09:00-20:30,Western Union,Q861042
-3d5a1b170c6a287a44d5c998b69448ef,western_union,DE CENZO FELICIANO,,Telese Terme,BENEVENTO,,IT,+39 347 491 0712,https://location.westernunion.com/it/benevento/telese-terme/3d5a1b170c6a287a44d5c998b69448ef,Mo-Sa 09:00-20:00,Western Union,Q861042
+141367,conad_it,,"VIA SAN NICOLA VECCHIO SNC, 82030 CAMPOLI DEL MONTE TABURNO",,BN,82030,IT,+39 0824 873622,https://www.conad.it/ricerca-negozi/margherita-conad-via-san-nicola-vecchio-snc-82030-campoli-del-monte-taburno--006804,"Mo-Sa 08:00-13:00,15:30-20:00",Margherita Conad,
+142238,conad_it,Conad,"CONTRADA UTILE 1° TRAVERSA SNC, 82030 FOGLIANISE",,BN,82030,IT,+39 0824 876088,https://www.conad.it/ricerca-negozi/conad-contrada-utile-1-traversa-snc-82030-foglianise--006877,"Mo-Sa 08:00-13:00,16:00-20:00; Su 08:00-13:00",Conad,Q639075
+T03663,q8_italia,Q8,,PUGLIANELLO,BN,82030,IT,,,,Q8,Q1634762
+00PV007681,q8_italia,Q8,,PONTE,BN,82030,IT,,,,Q8,Q1634762
+,visa,,,LIMATOLA,BN,82030,IT,,,,,
+,visa,,,CAIAZZO,BN,82030,IT,,,,,
+,visa,,,DUGENTA,BN,82030,IT,,,,,
+,visa,,,DUGENTA,BN,82030,IT,,,,,
+,visa,,,APOLLOSA,BN,82030,IT,,,,,
+,visa,,,PONTE,BN,82030,IT,,,,,
+,visa,,,MELIZZANO,BN,82030,IT,,,,,
+,visa,,,FRASSO TELESINO,BN,82030,IT,,,,,
+,visa,,,CAUTANO,BN,82030,IT,,,,,
+,visa,,,CASTELPOTO,BN,82030,IT,,,,,
+,visa,,,FOGLIANISE,BN,82030,IT,,,,,
+,visa,,,TOCCO CAUDIO,BN,82030,IT,,,,,
+,visa,,,PUGLIANELLO,BN,82030,IT,,,,,
+,visa,,,SAN SALVATORE TELESINO,BN,82030,IT,,,,,
+,visa,,,TORRECUSO,BN,82030,IT,,,,,
+,visa,,,PAUPISI,BN,82030,IT,,,,,
+,visa,,,FAICCHIO,BN,82030,IT,,,,,
+,visa,,,PONTE,BN,82030,IT,,,,,
+,visa,,,SAN LORENZELLO,BN,82030,IT,,,,,
+,visa,,,PONTE,BN,82030,IT,,,,,
+01abbb7951628985e8e2a28fbb9a7013,western_union,DI MASSA LUCIANO,,San Salvatore Telesino,BENEVENTO,82030,IT,+39 0824 948859,https://location.westernunion.com/it/benevento/san-salvatore-telesino/01abbb7951628985e8e2a28fbb9a7013,Mo-Su 09:00-20:30,Western Union,Q861042
+3d5a1b170c6a287a44d5c998b69448ef,western_union,DE CENZO FELICIANO,,Telese Terme,BENEVENTO,82030,IT,+39 347 491 0712,https://location.westernunion.com/it/benevento/telese-terme/3d5a1b170c6a287a44d5c998b69448ef,Mo-Sa 09:00-20:00,Western Union,Q861042

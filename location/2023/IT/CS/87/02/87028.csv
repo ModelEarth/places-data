@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-145948,conad_it,Conad City,"VIA LUIGI GIUGNI 14, 87028 PRAIA A MARE",,CS,,IT,+39 0985 73100,https://www.conad.it/ricerca-negozi/conad-city-via-luigi-giugni-14-87028-praia-a-mare--009179,Mo-Sa 08:00-20:30; Su 08:00-13:00,Conad City,Q57543102
-142100,conad_it,Conad,"VIA SAN PAOLO ZONA INDUSTRIALE SNC, 87028 PRAIA A MARE",,CS,,IT,+39 0985 73527,https://www.conad.it/ricerca-negozi/conad-via-san-paolo-zona-industriale-snc-87028-praia-a-mare--007661,Mo-Sa 08:30-20:30; Su 08:30-13:00,Conad,Q639075
-00PV008167,q8_italia,Q8,,PRAIA A MARE,CS,,IT,,,,Q8,Q1634762
-,visa,,,PRAIA A MARE,CS,,IT,,,,,
-,visa,,,PRAIA A MARE,CS,,IT,,,,,
-,visa,,,PRAIA A MARE,CS,,IT,,,,,
-0e549c6e20396f3f3d0c5da2ae76709c,western_union,AGENZIA VIAGGI BINARIO 73 DI BRANDO,,Praia A Mare,COSENZA,,IT,+39 0985 72025,https://location.westernunion.com/it/cosenza/praia-a-mare/0e549c6e20396f3f3d0c5da2ae76709c,Mo-Sa 09:00-20:00,Western Union,Q861042
+145948,conad_it,Conad City,"VIA LUIGI GIUGNI 14, 87028 PRAIA A MARE",,CS,87028,IT,+39 0985 73100,https://www.conad.it/ricerca-negozi/conad-city-via-luigi-giugni-14-87028-praia-a-mare--009179,Mo-Sa 08:00-20:30; Su 08:00-13:00,Conad City,Q57543102
+142100,conad_it,Conad,"VIA SAN PAOLO ZONA INDUSTRIALE SNC, 87028 PRAIA A MARE",,CS,87028,IT,+39 0985 73527,https://www.conad.it/ricerca-negozi/conad-via-san-paolo-zona-industriale-snc-87028-praia-a-mare--007661,Mo-Sa 08:30-20:30; Su 08:30-13:00,Conad,Q639075
+00PV008167,q8_italia,Q8,,PRAIA A MARE,CS,87028,IT,,,,Q8,Q1634762
+,visa,,,PRAIA A MARE,CS,87028,IT,,,,,
+,visa,,,PRAIA A MARE,CS,87028,IT,,,,,
+,visa,,,PRAIA A MARE,CS,87028,IT,,,,,
+0e549c6e20396f3f3d0c5da2ae76709c,western_union,AGENZIA VIAGGI BINARIO 73 DI BRANDO,,Praia A Mare,COSENZA,87028,IT,+39 0985 72025,https://location.westernunion.com/it/cosenza/praia-a-mare/0e549c6e20396f3f3d0c5da2ae76709c,Mo-Sa 09:00-20:00,Western Union,Q861042

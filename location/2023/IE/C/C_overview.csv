@@ -1,30 +1,30 @@
 City,Place Name,Zipcode,Name
-Sligo,applegreen,Main Street Enniscrone Co. Sligo,unknown,Enniscrone Applegreen Service Station
-Maigh Eo,applegreen,Ballina Street Crossmolina Co. Mayo,unknown,"Mulhern’s Applegreen Service Station, Crossmolina"
-Maigh Eo,applegreen,Ballina Road Foxford Co. Mayo,unknown,Applegreen Foxford
-Maigh Eo,applegreen,N59 Mulranny Westport Mayo F28 CY99,unknown,Mulranny
-Maigh Eo,applegreen,Carrowbaun Swinford Co. Mayo,unknown,Applegreen Swinford
-Roscommon,applegreen,Charletown Road Ballaghaderreen Ballaghaderreen Roscommon F45 T186,unknown,"McLoughlins Applegreen Service Station, Ballaghaderreen"
-Maigh Eo,applegreen,Knock Road Kilkelly Co. Mayo,unknown,"N17 Applegreen Service Station, Kilkelly"
-Roscommon,applegreen,Frenchpark Frenchpark Co. Roscommon,unknown,"Gilleran's Applegreen Service Station, Frenchpark"
-Maigh Eo,applegreen,Ballyhaunis Road Claremorris Claremorris Co. Mayo,unknown,Claremorris
-Roscommon,applegreen,Tulsk Cross Tulsk Roscommon F45 PX61,unknown,Applegreen Tulsk
-County Galway,applegreen,Gater Street Dunmore Co. Galway,unknown,"Egan's Applegreen Service Station, Dunmore"
-County Galway,applegreen,Moylough Ballinasloe Co. Mayo,unknown,"Clancy's Applegreen Service Station, Moylough"
-County Galway,applegreen,Tuam Road Galway Galway H91 VY72,unknown,Applegreen Tuam Road
-County Galway,applegreen,Old Church Street Athenry Galway H65 EH60,unknown,"Adfuels Applegreen Service Station, Athenry"
-County Galway,applegreen,Mackney Ballinasloe Galway H53 PC44,unknown,Applegreen Ballinasloe
-County Galway,applegreen,Ballinderreen Kilcolgan Co. Galway,unknown,"Connaughton's Applegreen Service Station, Ballinderreen"
-County Galway,applegreen,Labane Ardrahan Co. Galway,unknown,"N18 Applegreen Service Station, Labane"
-County Galway,applegreen,Main Street Borrisokane Tipperary E45 ND78,unknown,"O’Brien’s Applegreen Service Station, Borrisokane"
-Ballina,audi,Foxford Road Rehins Ballina F26 FN28,unknown,Audi Ballina
-Galway,audi,Briar Hill Business Park Ballybrit Galway H91 Y6WA,unknown,Audi Galway
-Sligo,homebase_gb_ie,,unknown,Homebase Sligo
-GALWAY,mercedes_benz,,unknown,WESTERN MOTORS LIMITED
-SLIGO,mercedes_benz,,unknown,COLM BURNS COMMERCIALS LIMITED
-Galway,mercedes_benz,,unknown,Connolly Bros. Car Sales (Mid West) Limited
-unknown,skoda,,unknown,Noel Deasy Cars
-Galway,smart,,unknown,Connolly Bros. Car Sales (Mid West) Limited
-Galway,starbucks_eu,Ceannt Station Station Road Galway H91 T9CE Galway,unknown,Galway Station
-Galway,starbucks_eu,Unit 6 Eyre Square Shopping Centre Co Galway H91 W2FK Galway,unknown,Eyre Square
-Galway,starbucks_eu,Unit 6 Edward Square Castle Street Galway na Galway,unknown,Unit 6 Edward Square
+Sligo,applegreen,unknown,Enniscrone Applegreen Service Station
+Maigh Eo,applegreen,unknown,"Mulhern’s Applegreen Service Station, Crossmolina"
+Maigh Eo,applegreen,unknown,Applegreen Foxford
+Maigh Eo,applegreen,"=""F28 CY99""",Mulranny
+Maigh Eo,applegreen,unknown,Applegreen Swinford
+Roscommon,applegreen,"=""F45 T186""","McLoughlins Applegreen Service Station, Ballaghaderreen"
+Maigh Eo,applegreen,unknown,"N17 Applegreen Service Station, Kilkelly"
+Roscommon,applegreen,unknown,"Gilleran's Applegreen Service Station, Frenchpark"
+Maigh Eo,applegreen,unknown,Claremorris
+Roscommon,applegreen,"=""F45 PX61""",Applegreen Tulsk
+County Galway,applegreen,unknown,"Egan's Applegreen Service Station, Dunmore"
+County Galway,applegreen,unknown,"Clancy's Applegreen Service Station, Moylough"
+County Galway,applegreen,"=""H91 VY72""",Applegreen Tuam Road
+County Galway,applegreen,"=""H65 EH60""","Adfuels Applegreen Service Station, Athenry"
+County Galway,applegreen,"=""H53 PC44""",Applegreen Ballinasloe
+County Galway,applegreen,unknown,"Connaughton's Applegreen Service Station, Ballinderreen"
+County Galway,applegreen,unknown,"N18 Applegreen Service Station, Labane"
+County Galway,applegreen,"=""E45 ND78""","O’Brien’s Applegreen Service Station, Borrisokane"
+Ballina,audi,"=""F26 FN28""",Audi Ballina
+Galway,audi,"=""H91 Y6WA""",Audi Galway
+Sligo,homebase_gb_ie,unknown,Homebase Sligo
+GALWAY,mercedes_benz,"=""H91HH51""",WESTERN MOTORS LIMITED
+SLIGO,mercedes_benz,"=""F91DVY7""",COLM BURNS COMMERCIALS LIMITED
+Galway,mercedes_benz,"=""H91EA06""",Connolly Bros. Car Sales (Mid West) Limited
+unknown,skoda,"=""T23 R996""",Noel Deasy Cars
+Galway,smart,"=""H91EA06""",Connolly Bros. Car Sales (Mid West) Limited
+Galway,starbucks_eu,"=""H91 T9CE""",Galway Station
+Galway,starbucks_eu,"=""H91 W2FK""",Eyre Square
+Galway,starbucks_eu,"=""na""",Unit 6 Edward Square

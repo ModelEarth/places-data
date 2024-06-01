@@ -1,8 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-212806,bluerhino,Family Dollar #13253,,Howard,KS,,US,+1 620-902-6043,,,Blue Rhino,Q65681213
-33253,family_dollar_us,FAMILY DOLLAR #13253,,Howard,KS,,US,+1 620-902-6043,https://www.familydollar.com/locations/ks/howard/33253/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
-1367496,usps,HOWARD,,HOWARD,KS,,US,+1 620-374-2281,,"Mo-Fr 09:00-11:00,12:00-16:00",United States Postal Service,Q668687
-6734900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,135 E RANDOLPH ST,HOWARD,KS,,US,,,,United States Postal Service,Q668687
-6734900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,135 E RANDOLPH ST,HOWARD,KS,,US,,,,United States Postal Service,Q668687
-6734900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,135 E RANDOLPH ST,HOWARD,KS,,US,,,,United States Postal Service,Q668687
-,visa,,,HOWARD,KS,,US,,,,,
+212806,bluerhino,Family Dollar #13253,,Howard,KS,67349,US,+1 620-902-6043,,,Blue Rhino,Q65681213
+16620,dollar_general,Dollar General,,Howard,KS,67349,US,+1 620-577-2806,https://www.dollargeneral.com/store-directory/ks/howard/16620,Mo-Su 08:00-22:00,Dollar General,Q145168
+33253,family_dollar_us,FAMILY DOLLAR #13253,,Howard,KS,67349,US,+1 620-902-6043,https://www.familydollar.com/locations/ks/howard/33253/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+1367496,usps,HOWARD,,HOWARD,KS,67349,US,+1 620-374-2281,,"Mo-Fr 09:00-11:00,12:00-16:00",United States Postal Service,Q668687
+6734900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,135 E RANDOLPH ST,HOWARD,KS,67349,US,,,,United States Postal Service,Q668687
+6734900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,135 E RANDOLPH ST,HOWARD,KS,67349,US,,,,United States Postal Service,Q668687
+6734900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,135 E RANDOLPH ST,HOWARD,KS,67349,US,,,,United States Postal Service,Q668687
+,visa,,,HOWARD,KS,67349,US,,,,,
+7a9bd5b97503d5d4e3aed7cd6fcd6a0e,western_union,DOLLAR GENERAL #16620,,Howard,KS,67349,US,+1 620-577-2806,https://location.westernunion.com/us/ks/howard/7a9bd5b97503d5d4e3aed7cd6fcd6a0e,Mo-Su 08:00-22:00,Western Union,Q861042

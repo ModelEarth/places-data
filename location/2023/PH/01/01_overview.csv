@@ -1,6 +1,6 @@
 City,Place Name,Zipcode,Name
-"Paranaque City, Metro Manila",hugo_boss,,unknown,"BOSS Store, Manila, City of Dreams"
-Cebu City,hugo_boss,,unknown,BOSS Menswear Shop
-Cebu,hugo_boss,,unknown,BOSS Menswear Store
-VIGAN,visa,,unknown,unknown
-CANDON,visa,,unknown,unknown
+"Paranaque City, Metro Manila",hugo_boss,"=""1701""","BOSS Store, Manila, City of Dreams"
+Cebu City,hugo_boss,"=""6000""",BOSS Menswear Shop
+Cebu,hugo_boss,"=""6000""",BOSS Menswear Store
+VIGAN,visa,unknown,unknown
+CANDON,visa,unknown,unknown

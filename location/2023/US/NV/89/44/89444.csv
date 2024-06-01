@@ -1,9 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-75086,bluerhino,Nevada Trading Company,,Wellington,NV,,US,+1 775-266-3200,,,Blue Rhino,Q65681213
-187816,bluerhino,Family Dollar #11876,,Wellington,NV,,US,+1 775-790-7227,,,Blue Rhino,Q65681213
-1386859,usps,WELLINGTON,,WELLINGTON,NV,,US,+1 775-465-2250,,"Mo-Fr 08:00-12:30,13:30-16:30",United States Postal Service,Q668687
-8944400000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3900 CARTER WAY,WELLINGTON,NV,,US,,,,United States Postal Service,Q668687
-8944400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2818 STATE ROUTE 208,WELLINGTON,NV,,US,,,,United States Postal Service,Q668687
-,visa,,,WELLINGTON,NV,,US,,,,,
-,visa,,,WELLINGTON,NV,,US,,,,,
-,visa,,,WELLINGTON,NV,,US,,,,,
+75086,bluerhino,Nevada Trading Company,,Wellington,NV,89444,US,+1 775-266-3200,,,Blue Rhino,Q65681213
+187816,bluerhino,Family Dollar #11876,,Wellington,NV,89444,US,+1 775-790-7227,,,Blue Rhino,Q65681213
+31876,family_dollar_us,FAMILY DOLLAR #11876,,Wellington,NV,89444,US,+1 775-538-4168,https://www.familydollar.com/locations/nv/wellington/31876/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
+1386859,usps,WELLINGTON,,WELLINGTON,NV,89444,US,+1 775-465-2250,,"Mo-Fr 08:00-12:30,13:30-16:30",United States Postal Service,Q668687
+8944400000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3900 CARTER WAY,WELLINGTON,NV,89444,US,,,,United States Postal Service,Q668687
+8944400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2818 STATE ROUTE 208,WELLINGTON,NV,89444,US,,,,United States Postal Service,Q668687
+,visa,,,WELLINGTON,NV,89444,US,,,,,
+,visa,,,WELLINGTON,NV,89444,US,,,,,
+,visa,,,WELLINGTON,NV,89444,US,,,,,

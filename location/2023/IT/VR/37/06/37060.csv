@@ -1,38 +1,38 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-541,gamestop_it,LUGAGNANO DI SONA,,Lugagnano di Sona,VR,,IT,+39 045 232 0931,,Mo-Su 09:00-21:00,GameStop,Q202210
-70157,giunti_al_punto_it,Libreria Giunti al Punto Lugagnano Sona,"Via Trentino, Loc. Le Pezze, c/o Centro Commerciale La Grande Mela, 37060 Lugagnano Sona VR",Lugagnano Sona,VR,,IT,+39 045 609 0297,,Mo-Su 09:00-21:00,Giunti al Punto,Q76505309
-74900165,moneygram,L'ARENA,,MOZZECANE,VR,,IT,+39 329 795 3548,,Mo-Sa 06:30-19:30; Su 07:00-12:30,MoneyGram,Q1944412
-https://www.obi-italia.it/negozio/sona,obi_eu,Negozio OBI Sona,,Sona,(VR),,IT,+39 045 609 4211,https://www.obi-italia.it/negozio/sona,Mo-Su 09:00-21:00,OBI,Q300518
-00PV002791,q8_italia,Q8,,SONA,VR,,IT,,,,Q8,Q1634762
-00PV002784,q8_italia,Q8 Easy,,BUTTAPIETRA,VR,,IT,,,,Q8 Easy,Q1806948
-00PV002766,q8_italia,Q8,,CASELLE DI SOMMACAMPAGNA,VR,,IT,,,,Q8,Q1634762
-00PV002703,q8_italia,Q8,,NOGAROLE ROCCA,VR,,IT,,,,Q8,Q1634762
-264-30118,skoda,VANNI S.R.L.,,,VR,,IT,,,,Skoda,Q29637
-,visa,,,CASTEL D'AZZANO,VR,,IT,,,,,
-,visa,,,RONCANOVA,VR,,IT,,,,,
-,visa,,,GAZZO VERONESE,VR,,IT,,,,,
-,visa,,,GAZZO VERONESE,VR,,IT,,,,,
-,visa,,,SORGA',VR,,IT,,,,,
-,visa,,,ERBE',VR,,IT,,,,,
-,visa,,,ERBE',VR,,IT,,,,,
-,visa,,,TREVENZUOLO,VR,,IT,,,,,
-,visa,,,NOGAROLE ROCCA,VR,,IT,,,,,
-,visa,,,MOZZECANE,VR,,IT,,,,,
-,visa,,,NOGAROLE ROCCA,VR,,IT,,,,,
-,visa,,,BUTTAPIETRA,VR,,IT,,,,,
-,visa,,,CASTEL D'AZZANO,VR,,IT,,,,,
-,visa,,,CASTEL D'AZZANO,VR,,IT,,,,,
-,visa,,,CASTEL D'AZZANO,VR,,IT,,,,,
-,visa,,,CASTEL D'AZZANO,VR,,IT,,,,,
-,visa,,,SONA,VR,,IT,,,,,
-,visa,,,LUGAGNANO,VR,,IT,,,,,
-,visa,,,LUGAGNANO - SONA,VR,,IT,,,,,
-,visa,,,SONA LUGAGNANO,VR,,IT,,,,,
-,visa,,,LUGAGNANO-SONA,VR,,IT,,,,,
-,visa,,,PALAZZOLO,VR,,IT,,,,,
-87b81f70b5e01cca1928ff7debde5a26,western_union,TABACCHERIA CALUMET DI SALAMONE ROBERTO,,Sona,VERONA,,IT,+39 045 984292,https://location.westernunion.com/it/verona/sona/87b81f70b5e01cca1928ff7debde5a26,Mo-Sa 08:30-19:00,Western Union,Q861042
-74402f12b46130a7260ddabba107f79c,western_union,SCAPINI NICOLA,,Erbe,VERONA,,IT,+39 045 667 0178,https://location.westernunion.com/it/verona/erbe/74402f12b46130a7260ddabba107f79c,Mo-Sa 07:00-19:30,Western Union,Q861042
-2d1507172ec0e32af8e7eab1d27b9374,western_union,BIANCHI ANDREA,,Castel D Azzano,VERONA,,IT,+39 045 852 1741,https://location.westernunion.com/it/verona/castel-d-azzano/2d1507172ec0e32af8e7eab1d27b9374,Mo-Sa 07:00-19:30,Western Union,Q861042
-f276edab34de2291b14d277b08a3ff70,western_union,EDICOLA CARTA SHOP DI SINGH RAHUL,,Mozzecane,VERONA,,IT,+39 045 634 0752,https://location.westernunion.com/it/verona/mozzecane/f276edab34de2291b14d277b08a3ff70,Mo-Sa 06:30-19:30; Su 07:00-12:30,Western Union,Q861042
-e99a27925a142a0df5be8546bcb763ba,western_union,CHAUDHRY JAGDEEP,,Nogarole Rocca,VERONA,,IT,+39 045 792 5476,https://location.westernunion.com/it/verona/nogarole-rocca/e99a27925a142a0df5be8546bcb763ba,Mo-Sa 07:00-19:30; Su 07:00-12:30,Western Union,Q861042
-17,yves_rocher_it,Yves Rocher Italia,,Sona,VR,,IT,+39 045 608 1990,,Mo-Su 09:00-21:00,Yves Rocher,Q1477321
+541,gamestop_it,LUGAGNANO DI SONA,,Lugagnano di Sona,VR,37060,IT,+39 045 232 0931,,Mo-Su 09:00-21:00,GameStop,Q202210
+70157,giunti_al_punto_it,Libreria Giunti al Punto Lugagnano Sona,"Via Trentino, Loc. Le Pezze, c/o Centro Commerciale La Grande Mela, 37060 Lugagnano Sona VR",Lugagnano Sona,VR,37060,IT,+39 045 609 0297,,Mo-Su 09:00-21:00,Giunti al Punto,Q76505309
+74900165,moneygram,L'ARENA,,MOZZECANE,VR,37060,IT,+39 329 795 3548,,Mo-Sa 06:30-19:30; Su 07:00-12:30,MoneyGram,Q1944412
+https://www.obi-italia.it/negozio/sona,obi_eu,Negozio OBI Sona,,Sona,(VR),37060,IT,+39 045 609 4211,https://www.obi-italia.it/negozio/sona,Mo-Su 09:00-21:00,OBI,Q300518
+00PV002791,q8_italia,Q8,,SONA,VR,37060,IT,,,,Q8,Q1634762
+00PV002784,q8_italia,Q8 Easy,,BUTTAPIETRA,VR,37060,IT,,,,Q8 Easy,Q1806948
+00PV002766,q8_italia,Q8,,CASELLE DI SOMMACAMPAGNA,VR,37060,IT,,,,Q8,Q1634762
+00PV002703,q8_italia,Q8,,NOGAROLE ROCCA,VR,37060,IT,,,,Q8,Q1634762
+264-30118,skoda,VANNI S.R.L.,,,VR,37060,IT,,,,Skoda,Q29637
+,visa,,,CASTEL D'AZZANO,VR,37060,IT,,,,,
+,visa,,,RONCANOVA,VR,37060,IT,,,,,
+,visa,,,GAZZO VERONESE,VR,37060,IT,,,,,
+,visa,,,GAZZO VERONESE,VR,37060,IT,,,,,
+,visa,,,SORGA',VR,37060,IT,,,,,
+,visa,,,ERBE',VR,37060,IT,,,,,
+,visa,,,ERBE',VR,37060,IT,,,,,
+,visa,,,TREVENZUOLO,VR,37060,IT,,,,,
+,visa,,,NOGAROLE ROCCA,VR,37060,IT,,,,,
+,visa,,,MOZZECANE,VR,37060,IT,,,,,
+,visa,,,NOGAROLE ROCCA,VR,37060,IT,,,,,
+,visa,,,BUTTAPIETRA,VR,37060,IT,,,,,
+,visa,,,CASTEL D'AZZANO,VR,37060,IT,,,,,
+,visa,,,CASTEL D'AZZANO,VR,37060,IT,,,,,
+,visa,,,CASTEL D'AZZANO,VR,37060,IT,,,,,
+,visa,,,CASTEL D'AZZANO,VR,37060,IT,,,,,
+,visa,,,SONA,VR,37060,IT,,,,,
+,visa,,,LUGAGNANO,VR,37060,IT,,,,,
+,visa,,,LUGAGNANO - SONA,VR,37060,IT,,,,,
+,visa,,,SONA LUGAGNANO,VR,37060,IT,,,,,
+,visa,,,LUGAGNANO-SONA,VR,37060,IT,,,,,
+,visa,,,PALAZZOLO,VR,37060,IT,,,,,
+87b81f70b5e01cca1928ff7debde5a26,western_union,TABACCHERIA CALUMET DI SALAMONE ROBERTO,,Sona,VERONA,37060,IT,+39 045 984292,https://location.westernunion.com/it/verona/sona/87b81f70b5e01cca1928ff7debde5a26,Mo-Sa 08:30-19:00,Western Union,Q861042
+74402f12b46130a7260ddabba107f79c,western_union,SCAPINI NICOLA,,Erbe,VERONA,37060,IT,+39 045 667 0178,https://location.westernunion.com/it/verona/erbe/74402f12b46130a7260ddabba107f79c,Mo-Sa 07:00-19:30,Western Union,Q861042
+2d1507172ec0e32af8e7eab1d27b9374,western_union,BIANCHI ANDREA,,Castel D Azzano,VERONA,37060,IT,+39 045 852 1741,https://location.westernunion.com/it/verona/castel-d-azzano/2d1507172ec0e32af8e7eab1d27b9374,Mo-Sa 07:00-19:30,Western Union,Q861042
+f276edab34de2291b14d277b08a3ff70,western_union,EDICOLA CARTA SHOP DI SINGH RAHUL,,Mozzecane,VERONA,37060,IT,+39 045 634 0752,https://location.westernunion.com/it/verona/mozzecane/f276edab34de2291b14d277b08a3ff70,Mo-Sa 06:30-19:30; Su 07:00-12:30,Western Union,Q861042
+e99a27925a142a0df5be8546bcb763ba,western_union,CHAUDHRY JAGDEEP,,Nogarole Rocca,VERONA,37060,IT,+39 045 792 5476,https://location.westernunion.com/it/verona/nogarole-rocca/e99a27925a142a0df5be8546bcb763ba,Mo-Sa 07:00-19:30; Su 07:00-12:30,Western Union,Q861042
+17,yves_rocher_it,Yves Rocher Italia,,Sona,VR,37060,IT,+39 045 608 1990,,Mo-Su 09:00-21:00,Yves Rocher,Q1477321

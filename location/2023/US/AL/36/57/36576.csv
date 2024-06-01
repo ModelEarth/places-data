@@ -1,9 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-160188,marathon_petroleum_us,Silverhill Marathon 688,,SILVERHILL,AL,,US,+1 251-978-8831,,,Marathon,Q458363
-1381700,usps,SILVERHILL,,SILVERHILL,AL,,US,+1 251-945-5186,,"Mo-Fr 09:00-12:00,13:30-16:00; Sa 09:00-11:00",United States Postal Service,Q668687
-3657600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21731 BROAD ST,SILVERHILL,AL,,US,,,,United States Postal Service,Q668687
-3657600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,21731 BROAD ST,SILVERHILL,AL,,US,,,,United States Postal Service,Q668687
-3657600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21731 BROAD ST,SILVERHILL,AL,,US,,,,United States Postal Service,Q668687
-,visa,,,SILVERHILL,AL,,US,,,,,
-,visa,,,SILVERHILL,AL,,US,,,,,
-,visa,,,SILVERHILL,AL,,US,,,,,
+8640,dollar_general,Dollar General,,Silverhill,AL,36576,US,+1 251-239-5643,https://www.dollargeneral.com/store-directory/al/silverhill/8640,Mo-Su 08:00-22:00,Dollar General,Q145168
+160188,marathon_petroleum_us,Silverhill Marathon 688,,SILVERHILL,AL,36576,US,+1 251-978-8831,,,Marathon,Q458363
+1381700,usps,SILVERHILL,,SILVERHILL,AL,36576,US,+1 251-945-5186,,"Mo-Fr 09:00-12:00,13:30-16:00; Sa 09:00-11:00",United States Postal Service,Q668687
+3657600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21731 BROAD ST,SILVERHILL,AL,36576,US,,,,United States Postal Service,Q668687
+3657600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,21731 BROAD ST,SILVERHILL,AL,36576,US,,,,United States Postal Service,Q668687
+3657600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21731 BROAD ST,SILVERHILL,AL,36576,US,,,,United States Postal Service,Q668687
+,visa,,,SILVERHILL,AL,36576,US,,,,,
+,visa,,,SILVERHILL,AL,36576,US,,,,,
+,visa,,,SILVERHILL,AL,36576,US,,,,,
+d4abdae49611cbfc05c3fe2ca0746b35,western_union,DOLLAR GENERAL #8640,,Silverhill,AL,36576,US,+1 251-239-5643,https://location.westernunion.com/us/al/silverhill/d4abdae49611cbfc05c3fe2ca0746b35,Mo-Su 08:00-22:00,Western Union,Q861042

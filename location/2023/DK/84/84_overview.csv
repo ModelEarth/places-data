@@ -1,174 +1,172 @@
 City,Place Name,Zipcode,Name
-Taastrup,adidas,,unknown,adidas Outlet Store Taastrup
-Ringe,aldi_nord_dk,,unknown,ALDI
-Odense,aldi_nord_dk,,unknown,ALDI
-Odense C,aldi_nord_dk,,unknown,ALDI
-Esbjerg,aldi_nord_dk,,unknown,ALDI
-Vojens,aldi_nord_dk,,unknown,ALDI
-Rudkøbing,aldi_nord_dk,,unknown,ALDI
-Tønder,aldi_nord_dk,,unknown,ALDI
-Kerteminde,aldi_nord_dk,,unknown,ALDI
-Esbjerg V,aldi_nord_dk,,unknown,ALDI
-Faaborg,aldi_nord_dk,,unknown,ALDI
-Haderslev,aldi_nord_dk,,unknown,ALDI
-Nyborg,aldi_nord_dk,,unknown,ALDI
-Hillerød,audi,Egespurs Allé 1 3400 Hillerød,unknown,Audi Servicepartner Hillerød
-Kastrup,audi,Englandsvej 437 2770 Kastrup,unknown,Audi Amager
-Søborg,audi,Turbinevej 1 2860 Søborg,unknown,Audi Gladsaxe
-Glostrup,audi,Hovedvejen 193 2600 Glostrup,unknown,Autohuset Glostrup A/S
-Kokkedal,audi,Kokkedal Industripark 6 2980 Kokkedal,unknown,Audi Hørsholm
-Aalborg,avis,,unknown,Avis Denmark Aalborg Airport
-Lynge,bmw_group,,unknown,Hyrup & Nielsen A/S
-Vejle Øst,bmw_group,,unknown,Mygarage A/S
-Hillerød,bmw_group,,unknown,"Jan Nygaard AS, Hillerød"
-Horsens,bmw_group,,unknown,Bayern AutoGroup SFL Horsens
-Frederiksberg Kommune,first_hotels,,unknown,Q Apartments Vesterbro | First Partner Collection
-Kobenhavn,first_hotels,,unknown,Q Apartments Ydre Østerbro | First Partner Collection
-Kobenhavn,google_offices,"Skt. Petri Passage 5
-1165 Copenhagen
-Denmark",unknown,Copenhagen
-Frederiksberg Kommune,meta,,unknown,Meta
-Copenhagen,nike,,unknown,Nike Well Collective - Kobmagergade (Partnered)
-Copenhagen,starbucks_eu,Frederiksborggade 15 1360 Copenhagen,unknown,Copenhagen-Frederiksborggade
-Copenhaguen,starbucks_eu,Fiolstraede 20 1171 Copenhaguen,unknown,Copenhaguen Fiolstraede
-Copenhagen,starbucks_eu,Radhuspladsen Absalons Gaard 1550 Copenhagen,unknown,Copenhagen - Radhuspladsen Netto
-Copenhaguen,starbucks_eu,Vesterbrogade 1e 1550 Copenhaguen 1550 Copenhaguen,unknown,Copenhagen Industriens Hus
-Copenhagen,starbucks_eu,Kobenhavn Hovedbanegard 1570 Copenhagen,unknown,Copenhagen Central Station
-Frederiksberg,starbucks_eu,Falkoner Alle 21 2000 Frederiksberg,unknown,Frederiksberg Centret
-Copenhagen,starbucks_eu,Kalvebod brygge 59 1560 Copenhagen,unknown,Copenhagen Fisketorvet Fotex
-Kastrup,starbucks_eu,Lufthavnsboulevarden 6 Terminal 2 - Landside 2770 Kastrup,unknown,Copenhagen Airport T2 Airside
-Copenhagen,starbucks_eu,Arne Jacobsen s Alle 12 2300 Copenhagen,unknown,Copenhagen - Bilka Fields Mall
-Kastrup,sunglass_hut_1,,unknown,Sunglass Hut
-Kobenhavn,tier,,unknown,Tier
-Frederiksberg Kommune,tier,,unknown,Tier
-Gentofte Kommune,tier,,unknown,Tier
-Tarnby Kommune,tier,,unknown,Tier
-Gladsaxe Municipality,tier,,unknown,Tier
-Herlev Kommune,tier,,unknown,Tier
-Bornholm Kommune,tier,,unknown,Tier
-PADBORG,visa,,unknown,unknown
-KRUS?,visa,,unknown,unknown
-T?NDER,visa,,unknown,unknown
-H?JER,visa,,unknown,unknown
-BYLDERUP-BOV,visa,,unknown,unknown
-BAGENKOP,visa,,unknown,unknown
-TINGLEV,visa,,unknown,unknown
-BROAGER,visa,,unknown,unknown
-GR?STEN,visa,,unknown,unknown
-AABENRAA,visa,,unknown,unknown
-S?NDERBORG,visa,,unknown,unknown
-L?GUMKLOSTER,visa,,unknown,unknown
-HUMBLE,visa,,unknown,unknown
-MARSTAL,visa,,unknown,unknown
-BREDEBRO,visa,,unknown,unknown
-R?M?,visa,,unknown,unknown
-SYDALS,visa,,unknown,unknown
-AUGUSTENBORG,visa,,unknown,unknown
-?R?SK?BING,visa,,unknown,unknown
-NORDBORG,visa,,unknown,unknown
-R?DEKRO,visa,,unknown,unknown
-SKAERBAEK,visa,,unknown,unknown
-RUDK?BING,visa,,unknown,unknown
-AGERSKOV,visa,,unknown,unknown
-SVENDBORG,visa,,unknown,unknown
-TOFTLUND,visa,,unknown,unknown
-FAABORG,visa,,unknown,unknown
-RIBE,visa,,unknown,unknown
-VESTER SKERNINGE,visa,,unknown,unknown
-VOJENS,visa,,unknown,unknown
-FAN?,visa,,unknown,unknown
-GRAM,visa,,unknown,unknown
-SK?RUP FYN,visa,,unknown,unknown
-HADERSLEV,visa,,unknown,unknown
-STENSTRUP,visa,,unknown,unknown
-OURE,visa,,unknown,unknown
-HAARBY,visa,,unknown,unknown
-SOMMERSTED,visa,,unknown,unknown
-EBBERUP,visa,,unknown,unknown
-BROBY,visa,,unknown,unknown
-KVAERNDRUP,visa,,unknown,unknown
-TRANEKAER,visa,,unknown,unknown
-RINGE,visa,,unknown,unknown
-GREDSTEDBRO,visa,,unknown,unknown
-ASSENS,visa,,unknown,unknown
-R?DDING,visa,,unknown,unknown
-HESSELAGER,visa,,unknown,unknown
-GLAMSBJERG,visa,,unknown,unknown
-ESBJERG,visa,,unknown,unknown
-CHRISTIANSFELD,visa,,unknown,unknown
-GISLEV,visa,,unknown,unknown
-RYSLINGE,visa,,unknown,unknown
-BRAMMING,visa,,unknown,unknown
-ESBJERG V,visa,,unknown,unknown
-ESBJERG N,visa,,unknown,unknown
-FR?RUP,visa,,unknown,unknown
-G?RDING,visa,,unknown,unknown
-?RB?K,visa,,unknown,unknown
-VAMDRUP,visa,,unknown,unknown
-TOMMERUP,visa,,unknown,unknown
-BL?VAND,visa,,unknown,unknown
-?RSLEV,visa,,unknown,unknown
-BR?RUP,visa,,unknown,unknown
-VEJEN,visa,,unknown,unknown
-ODENSE SV,visa,,unknown,unknown
-AARUP,visa,,unknown,unknown
-HOLSTED,visa,,unknown,unknown
-ODENSE S,visa,,unknown,unknown
-FERRITSLEV FYN,visa,,unknown,unknown
-GELSTED,visa,,unknown,unknown
-VISSENBJERG,visa,,unknown,unknown
-BJERT,visa,,unknown,unknown
-NYBORG,visa,,unknown,unknown
-VARDE,visa,,unknown,unknown
-EJBY,visa,,unknown,unknown
-VEJERS STRAND,visa,,unknown,unknown
-KOLDING,visa,,unknown,unknown
-?RRE,visa,,unknown,unknown
-ODENSE M,visa,,unknown,unknown
-ODENSE S?,visa,,unknown,unknown
-ODENSE C,visa,,unknown,unknown
-LANGESKOV,visa,,unknown,unknown
-OKSB?L,visa,,unknown,unknown
-ODENSE V,visa,,unknown,unknown
-JANDERUP VESTJ,visa,,unknown,unknown
-ULLERSLEV,visa,,unknown,unknown
-N?RRE AABY,visa,,unknown,unknown
-ODENSE NV,visa,,unknown,unknown
-ODENSE N,visa,,unknown,unknown
-AGERBAEK,visa,,unknown,unknown
-MORUD,visa,,unknown,unknown
-MIDDELFART,visa,,unknown,unknown
-HARNDRUP,visa,,unknown,unknown
-FREDERICIA,visa,,unknown,unknown
-ODENSE N?,visa,,unknown,unknown
-HOVBORG,visa,,unknown,unknown
-AGEDRUP,visa,,unknown,unknown
-BRENDERUP FYN,visa,,unknown,unknown
-S?NDERS?,visa,,unknown,unknown
-GRINDSTED,visa,,unknown,unknown
-VORBASSE,visa,,unknown,unknown
-MUNKEBO,visa,,unknown,unknown
-KERTEMINDE,visa,,unknown,unknown
-EGTVED,visa,,unknown,unknown
-OUTRUP,visa,,unknown,unknown
-HENNE,visa,,unknown,unknown
-OTTERUP,visa,,unknown,unknown
-ANSAGER,visa,,unknown,unknown
-BOGENSE,visa,,unknown,unknown
-HEJNSVIG,visa,,unknown,unknown
-N?RRE NEBEL,visa,,unknown,unknown
-VEJLE,visa,,unknown,unknown
-B?RKOP,visa,,unknown,unknown
-BILLUND,visa,,unknown,unknown
-?LGOD,visa,,unknown,unknown
-S?NDER OMME,visa,,unknown,unknown
-GIVE,visa,,unknown,unknown
-Odense Soe,western_union,,unknown,SAIGON MARKED
-Odense Noe,western_union,,unknown,E FIX IT
-Odense C,western_union,,unknown,HJORNETS KIOSK
-Otterup,western_union,,unknown,ADAMS MINIMARKED
-Fredericia,western_union,,unknown,FRED ASIA HOUSE
-Vejle,western_union,,unknown,OSTERBO MINI MARKED
-Assens,western_union,,unknown,NAERKOB
-Vojens,western_union,,unknown,VOJENS BOGHANDEL
-Ribe,western_union,,unknown,NAERKOB
+Taastrup,adidas,"=""2630""",adidas Outlet Store Taastrup
+Ringe,aldi_nord_dk,"=""5750""",ALDI
+Odense,aldi_nord_dk,"=""5230""",ALDI
+Odense C,aldi_nord_dk,"=""5000""",ALDI
+Esbjerg,aldi_nord_dk,"=""6710""",ALDI
+Vojens,aldi_nord_dk,"=""6500""",ALDI
+Rudkøbing,aldi_nord_dk,"=""5900""",ALDI
+Tønder,aldi_nord_dk,"=""6270""",ALDI
+Kerteminde,aldi_nord_dk,"=""5300""",ALDI
+Esbjerg V,aldi_nord_dk,"=""6710""",ALDI
+Faaborg,aldi_nord_dk,"=""5600""",ALDI
+Haderslev,aldi_nord_dk,"=""6100""",ALDI
+Nyborg,aldi_nord_dk,"=""5800""",ALDI
+Hillerød,audi,"=""3400""",Audi Servicepartner Hillerød
+Kastrup,audi,"=""2770""",Audi Amager
+Søborg,audi,"=""2860""",Audi Gladsaxe
+Glostrup,audi,"=""2600""",Autohuset Glostrup A/S
+Kokkedal,audi,"=""2980""",Audi Hørsholm
+Aalborg,avis,"=""9400""",Avis Denmark Aalborg Airport
+Lynge,bmw_group,"=""3540""",Hyrup & Nielsen A/S
+Vejle Øst,bmw_group,"=""7120""",Mygarage A/S
+Hillerød,bmw_group,"=""3400""","Jan Nygaard AS, Hillerød"
+Horsens,bmw_group,"=""8700""",Bayern AutoGroup SFL Horsens
+Frederiksberg Kommune,first_hotels,unknown,Q Apartments Vesterbro | First Partner Collection
+Kobenhavn,first_hotels,unknown,Q Apartments Ydre Østerbro | First Partner Collection
+Kobenhavn,google_offices,unknown,Copenhagen
+Frederiksberg Kommune,meta,unknown,Meta
+Copenhagen,nike,"=""1150""",Nike Well Collective - Kobmagergade (Partnered)
+Copenhagen,starbucks_eu,"=""1360""",Copenhagen-Frederiksborggade
+Copenhaguen,starbucks_eu,"=""1171""",Copenhaguen Fiolstraede
+Copenhagen,starbucks_eu,"=""1550""",Copenhagen - Radhuspladsen Netto
+Copenhaguen,starbucks_eu,"=""1550""",Copenhagen Industriens Hus
+Copenhagen,starbucks_eu,"=""1570""",Copenhagen Central Station
+Frederiksberg,starbucks_eu,"=""2000""",Frederiksberg Centret
+Copenhagen,starbucks_eu,"=""1560""",Copenhagen Fisketorvet Fotex
+Kastrup,starbucks_eu,"=""2770""",Copenhagen Airport T2 Airside
+Copenhagen,starbucks_eu,"=""2300""",Copenhagen - Bilka Fields Mall
+Kastrup,sunglass_hut_1,"=""2770""",Sunglass Hut
+Kobenhavn,tier,unknown,Tier
+Frederiksberg Kommune,tier,unknown,Tier
+Gentofte Kommune,tier,unknown,Tier
+Tarnby Kommune,tier,unknown,Tier
+Gladsaxe Municipality,tier,unknown,Tier
+Herlev Kommune,tier,unknown,Tier
+Bornholm Kommune,tier,unknown,Tier
+PADBORG,visa,"=""6330""",unknown
+KRUS?,visa,"=""6340""",unknown
+T?NDER,visa,"=""6270""",unknown
+H?JER,visa,"=""6280""",unknown
+BYLDERUP-BOV,visa,"=""6372""",unknown
+BAGENKOP,visa,"=""5935""",unknown
+TINGLEV,visa,"=""6360""",unknown
+BROAGER,visa,"=""6310""",unknown
+GR?STEN,visa,"=""6300""",unknown
+AABENRAA,visa,"=""6200""",unknown
+S?NDERBORG,visa,"=""6400""",unknown
+L?GUMKLOSTER,visa,"=""6240""",unknown
+HUMBLE,visa,"=""5932""",unknown
+MARSTAL,visa,"=""5960""",unknown
+BREDEBRO,visa,"=""6261""",unknown
+R?M?,visa,"=""6792""",unknown
+SYDALS,visa,"=""6470""",unknown
+AUGUSTENBORG,visa,"=""6440""",unknown
+?R?SK?BING,visa,"=""5970""",unknown
+NORDBORG,visa,"=""6430""",unknown
+R?DEKRO,visa,"=""6230""",unknown
+SKAERBAEK,visa,"=""6780""",unknown
+RUDK?BING,visa,"=""5900""",unknown
+AGERSKOV,visa,"=""6534""",unknown
+SVENDBORG,visa,"=""5700""",unknown
+TOFTLUND,visa,"=""6520""",unknown
+FAABORG,visa,"=""5600""",unknown
+RIBE,visa,"=""6760""",unknown
+VESTER SKERNINGE,visa,"=""5762""",unknown
+VOJENS,visa,"=""6500""",unknown
+FAN?,visa,"=""6720""",unknown
+GRAM,visa,"=""6510""",unknown
+SK?RUP FYN,visa,"=""5881""",unknown
+HADERSLEV,visa,"=""6100""",unknown
+STENSTRUP,visa,"=""5771""",unknown
+OURE,visa,"=""5883""",unknown
+HAARBY,visa,"=""5683""",unknown
+SOMMERSTED,visa,"=""6560""",unknown
+EBBERUP,visa,"=""5631""",unknown
+BROBY,visa,"=""5672""",unknown
+KVAERNDRUP,visa,"=""5772""",unknown
+TRANEKAER,visa,"=""5953""",unknown
+RINGE,visa,"=""5750""",unknown
+GREDSTEDBRO,visa,"=""6771""",unknown
+ASSENS,visa,"=""5610""",unknown
+R?DDING,visa,"=""6630""",unknown
+HESSELAGER,visa,"=""5874""",unknown
+GLAMSBJERG,visa,"=""5620""",unknown
+ESBJERG,visa,"=""6700""",unknown
+CHRISTIANSFELD,visa,"=""6070""",unknown
+GISLEV,visa,"=""5854""",unknown
+RYSLINGE,visa,"=""5856""",unknown
+BRAMMING,visa,"=""6740""",unknown
+ESBJERG V,visa,"=""6710""",unknown
+ESBJERG N,visa,"=""6715""",unknown
+FR?RUP,visa,"=""5871""",unknown
+G?RDING,visa,"=""6690""",unknown
+?RB?K,visa,"=""5853""",unknown
+VAMDRUP,visa,"=""6580""",unknown
+TOMMERUP,visa,"=""5690""",unknown
+BL?VAND,visa,"=""6857""",unknown
+?RSLEV,visa,"=""5792""",unknown
+BR?RUP,visa,"=""6650""",unknown
+VEJEN,visa,"=""6600""",unknown
+ODENSE SV,visa,"=""5250""",unknown
+AARUP,visa,"=""5560""",unknown
+HOLSTED,visa,"=""6670""",unknown
+ODENSE S,visa,"=""5260""",unknown
+FERRITSLEV FYN,visa,"=""5863""",unknown
+GELSTED,visa,"=""5591""",unknown
+VISSENBJERG,visa,"=""5492""",unknown
+BJERT,visa,"=""6091""",unknown
+NYBORG,visa,"=""5800""",unknown
+VARDE,visa,"=""6800""",unknown
+EJBY,visa,"=""5592""",unknown
+VEJERS STRAND,visa,"=""6853""",unknown
+KOLDING,visa,"=""6000""",unknown
+?RRE,visa,"=""6818""",unknown
+ODENSE M,visa,"=""5230""",unknown
+ODENSE S?,visa,"=""5220""",unknown
+ODENSE C,visa,"=""5000""",unknown
+LANGESKOV,visa,"=""5550""",unknown
+OKSB?L,visa,"=""6840""",unknown
+ODENSE V,visa,"=""5200""",unknown
+JANDERUP VESTJ,visa,"=""6851""",unknown
+ULLERSLEV,visa,"=""5540""",unknown
+N?RRE AABY,visa,"=""5580""",unknown
+ODENSE NV,visa,"=""5210""",unknown
+ODENSE N,visa,"=""5270""",unknown
+AGERBAEK,visa,"=""6753""",unknown
+MORUD,visa,"=""5462""",unknown
+MIDDELFART,visa,"=""5500""",unknown
+HARNDRUP,visa,"=""5463""",unknown
+FREDERICIA,visa,"=""7000""",unknown
+ODENSE N?,visa,"=""5240""",unknown
+HOVBORG,visa,"=""6682""",unknown
+AGEDRUP,visa,"=""5320""",unknown
+BRENDERUP FYN,visa,"=""5464""",unknown
+S?NDERS?,visa,"=""5471""",unknown
+GRINDSTED,visa,"=""7200""",unknown
+VORBASSE,visa,"=""6623""",unknown
+MUNKEBO,visa,"=""5330""",unknown
+KERTEMINDE,visa,"=""5300""",unknown
+EGTVED,visa,"=""6040""",unknown
+OUTRUP,visa,"=""6855""",unknown
+HENNE,visa,"=""6854""",unknown
+OTTERUP,visa,"=""5450""",unknown
+ANSAGER,visa,"=""6823""",unknown
+BOGENSE,visa,"=""5400""",unknown
+HEJNSVIG,visa,"=""7250""",unknown
+N?RRE NEBEL,visa,"=""6830""",unknown
+VEJLE,visa,"=""7100""",unknown
+B?RKOP,visa,"=""7080""",unknown
+BILLUND,visa,"=""7190""",unknown
+?LGOD,visa,"=""6870""",unknown
+S?NDER OMME,visa,"=""7260""",unknown
+GIVE,visa,"=""7323""",unknown
+Odense Soe,western_union,"=""5220""",SAIGON MARKED
+Odense Noe,western_union,"=""5240""",E FIX IT
+Odense C,western_union,"=""5000""",HJORNETS KIOSK
+Otterup,western_union,"=""5450""",ADAMS MINIMARKED
+Fredericia,western_union,"=""7000""",FRED ASIA HOUSE
+Vejle,western_union,"=""7100""",OSTERBO MINI MARKED
+Assens,western_union,"=""5610""",NAERKOB
+Vojens,western_union,"=""6500""",VOJENS BOGHANDEL
+Ribe,western_union,"=""6760""",NAERKOB

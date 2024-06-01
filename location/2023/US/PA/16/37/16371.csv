@@ -1,21 +1,25 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-23522,bluerhino,Kwik Fill #M0129,,Youngsville,PA,,US,+1 814-563-7755,,,Blue Rhino,Q65681213
-171910,bluerhino,Family Dollar #10961,,Youngsville,PA,,US,+1 814-802-6001,,,Blue Rhino,Q65681213
-70780,citi,ATM PNC BANK,,Youngsville,PA,,US,,,,Citibank,Q857063
-74c0a92b-fc77-410b-8a8c-08d3ad7bc87c,dairy_queen_us,28670 Route 6,,Youngsville,PA,,US,+1 814-563-7435,https://www.dairyqueen.com/locations/pa/youngsville/28670-route-6/388,,DQ Grill & Chill,Q1141226
-https://local.fedex.com/#25228933,fedex,,,Youngsville,PA,,US,+1 800-463-3339,https://local.fedex.com/en-us/pa/youngsville/jhwaj,,FedEx,Q459477
-1221,mightyflame,COUNTRY FAIR #71,,YOUNGSVILLE,PA,,US,+1 814-563-5033,,,Mighty Flame,
-4962,mightyflame,TOPS MARKET #669,,YOUNGSVILLE,PA,,US,+1 814-563-4366,,,Mighty Flame,
-https://locations.northwest.bank/#35177076,northwest_bank,202 E Main St Youngsville,,Youngsville,PA,,US,+1 814-563-9080,https://locations.northwest.bank/pa/youngsville/202-e-main-st,Mo-Th 09:00-16:00; Fr 09:00-17:00; Sa 09:00-12:00,Northwest Bank,Q7060191
-669,tops,Tops,28 Railroad Street,Youngsville,PA,,US,+1 814-563-4366,,,Tops,Q7825137
-1388524,usps,YOUNGSVILLE,,YOUNGSVILLE,PA,,US,+1 814-563-4471,,Mo-Fr 08:30-16:30; Sa 08:30-12:00,United States Postal Service,Q668687
-1637100008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,39 RAILROAD ST,YOUNGSVILLE,PA,,US,,,,United States Postal Service,Q668687
-1637100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,39 RAILROAD ST,YOUNGSVILLE,PA,,US,,,,United States Postal Service,Q668687
-1637100010,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,39 RAILROAD ST,YOUNGSVILLE,PA,,US,,,,United States Postal Service,Q668687
-1637100007,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,202 E MAIN ST,YOUNGSVILLE,PA,,US,,,,United States Postal Service,Q668687
-,visa,,,YOUNGSVILLE,PA,,US,,,,,
-,visa,,,YOUNGSVILLE,PA,,US,,,,,
-,visa,,,YOUNGSVILLE,PA,,US,,,,,
-,visa,,,YOUNGSVILLE,PA,,US,,,,,
-,visa,,,YOUNGSVILLE,PA,,US,,,,,
-,visa,,,YOUNGSVILLE,PA,,US,,,,,
+23522,bluerhino,Kwik Fill #M0129,,Youngsville,PA,16371,US,+1 814-563-7755,,,Blue Rhino,Q65681213
+171910,bluerhino,Family Dollar #10961,,Youngsville,PA,16371,US,+1 814-802-6001,,,Blue Rhino,Q65681213
+70780,citi,ATM PNC BANK,,Youngsville,PA,16371,US,,,,Citibank,Q857063
+74c0a92b-fc77-410b-8a8c-08d3ad7bc87c,dairy_queen_us,28670 Route 6,,Youngsville,PA,16371,US,+1 814-563-7435,https://www.dairyqueen.com/locations/pa/youngsville/28670-route-6/388,,DQ Grill & Chill,Q1141226
+8482,dollar_general,Dollar General,,Youngsville,PA,16371,US,+1 814-802-1610,https://www.dollargeneral.com/store-directory/pa/youngsville/8482,Mo-Su 08:00-21:00,Dollar General,Q145168
+30961,family_dollar_us,FAMILY DOLLAR #10961,,Youngsville,PA,16371,US,+1 814-802-6001,https://www.familydollar.com/locations/pa/youngsville/30961/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+https://local.fedex.com/#25228933,fedex,,,Youngsville,PA,16371,US,+1 800-463-3339,https://local.fedex.com/en-us/pa/youngsville/jhwaj,,FedEx,Q459477
+1221,mightyflame,COUNTRY FAIR #71,,YOUNGSVILLE,PA,16371,US,+1 814-563-5033,,,Mighty Flame,
+4962,mightyflame,TOPS MARKET #669,,YOUNGSVILLE,PA,16371,US,+1 814-563-4366,,,Mighty Flame,
+https://locations.northwest.bank/#35177076,northwest_bank,202 E Main St Youngsville,,Youngsville,PA,16371,US,+1 814-563-9080,https://locations.northwest.bank/pa/youngsville/202-e-main-st,Mo-Th 09:00-16:00; Fr 09:00-17:00; Sa 09:00-12:00,Northwest Bank,Q7060191
+669,tops,Tops,28 Railroad Street,Youngsville,PA,16371,US,+1 814-563-4366,,,Tops,Q7825137
+1388524,usps,YOUNGSVILLE,,YOUNGSVILLE,PA,16371,US,+1 814-563-4471,,Mo-Fr 08:30-16:30; Sa 08:30-12:00,United States Postal Service,Q668687
+1637100008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,39 RAILROAD ST,YOUNGSVILLE,PA,16371,US,,,,United States Postal Service,Q668687
+1637100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,39 RAILROAD ST,YOUNGSVILLE,PA,16371,US,,,,United States Postal Service,Q668687
+1637100010,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,39 RAILROAD ST,YOUNGSVILLE,PA,16371,US,,,,United States Postal Service,Q668687
+1637100007,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,202 E MAIN ST,YOUNGSVILLE,PA,16371,US,,,,United States Postal Service,Q668687
+,visa,,,YOUNGSVILLE,PA,16371,US,,,,,
+,visa,,,YOUNGSVILLE,PA,16371,US,,,,,
+,visa,,,YOUNGSVILLE,PA,16371,US,,,,,
+,visa,,,YOUNGSVILLE,PA,16371,US,,,,,
+,visa,,,YOUNGSVILLE,PA,16371,US,,,,,
+,visa,,,YOUNGSVILLE,PA,16371,US,,,,,
+35bdbc4cb9d7cfa8e9f1acaf4e779e73,western_union,TOPS MARKETS #669,,Youngsville,PA,16371,US,+1 814-563-4366,https://location.westernunion.com/us/pa/youngsville/35bdbc4cb9d7cfa8e9f1acaf4e779e73,Mo-Sa 08:00-19:00; Su 08:00-18:00,Western Union,Q861042
+fa86aa14f7d99eb1ad07bf463cdcac4f,western_union,DOLLAR GENERAL #8482,,Youngsville,PA,16371,US,+1 814-802-1610,https://location.westernunion.com/us/pa/youngsville/fa86aa14f7d99eb1ad07bf463cdcac4f,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

@@ -1,6 +1,6 @@
 City,Place Name,Zipcode,Name
-Cayenne,audi,Route De La Madeleine 782 97322 Cayenne,unknown,Audi Center Cayenne
-Cayenne,fedex,,unknown,FedEx Station
-REMIRE MONTJOLY,visa,,unknown,unknown
-CAYENNE,visa,,unknown,unknown
-MATOURY,visa,,unknown,unknown
+Cayenne,audi,"=""97322""",Audi Center Cayenne
+Cayenne,fedex,"=""97300""",FedEx Station
+REMIRE MONTJOLY,visa,"=""97354""",unknown
+CAYENNE,visa,"=""97300""",unknown
+MATOURY,visa,"=""97351""",unknown

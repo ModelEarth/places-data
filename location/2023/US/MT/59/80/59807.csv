@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-56251,citi,ATM FIRST MONTANA BANK09,,Missoula,MT,,US,,,,Citibank,Q857063
-,visa,,,MISSOULA,MT,,US,,,,,
-,visa,,,STEVENSVILLE,MT,,US,,,,,
+56251,citi,ATM FIRST MONTANA BANK09,,Missoula,MT,59807,US,,,,Citibank,Q857063
+GS0002820,mercedes_benz,"Demarois, Inc.",,Missoula,MT,59807,US,+1 406-721-4000,http://www.demarois.mercedesdealer.com,Mo-Fr 07:30-18:00; Sa 08:00-17:00,Mercedes-Benz,Q36008
+,visa,,,MISSOULA,MT,59807,US,,,,,
+,visa,,,STEVENSVILLE,MT,59807,US,,,,,

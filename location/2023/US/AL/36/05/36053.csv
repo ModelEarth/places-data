@@ -1,6 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1373036,usps,MIDWAY,,MIDWAY,AL,,US,+1 334-529-3627,,"Mo-Fr 09:00-12:00,13:00-16:00; Sa 08:30-10:30",United States Postal Service,Q668687
-3605300004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,32848 HIGHWAY 82,MIDWAY,AL,,US,,,,United States Postal Service,Q668687
-3605300000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,32848 HIGHWAY 82,MIDWAY,AL,,US,,,,United States Postal Service,Q668687
-3605300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,32848 HIGHWAY 82,MIDWAY,AL,,US,,,,United States Postal Service,Q668687
-,visa,,,MIDWAY,AL,,US,,,,,
+17399,dollar_general,Dollar General,,Midway,AL,36053,US,+1 334-530-5617,https://www.dollargeneral.com/store-directory/al/midway/17399,Mo-Su 08:00-21:00,Dollar General,Q145168
+1373036,usps,MIDWAY,,MIDWAY,AL,36053,US,+1 334-529-3627,,"Mo-Fr 09:00-12:00,13:00-16:00; Sa 08:30-10:30",United States Postal Service,Q668687
+3605300004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,32848 HIGHWAY 82,MIDWAY,AL,36053,US,,,,United States Postal Service,Q668687
+3605300000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,32848 HIGHWAY 82,MIDWAY,AL,36053,US,,,,United States Postal Service,Q668687
+3605300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,32848 HIGHWAY 82,MIDWAY,AL,36053,US,,,,United States Postal Service,Q668687
+,visa,,,MIDWAY,AL,36053,US,,,,,

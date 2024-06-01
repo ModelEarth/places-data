@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-51,lidl_gr,Lidl,,Servia,,,GR,,,Mo-Sa 07:45-21:00,Lidl,Q151954
-73800635,moneygram,SIDERI GEORGIA,,SERVIA,,,GR,+30 2464 300593,,Mo-Sa 08:30-21:30; Su 00:00-24:00,MoneyGram,Q1944412
-,visa,,,PTOLEMAIDA,,,GR,,,,,
-,visa,,,SERVIA,,,GR,,,,,
+51,lidl_gr,Lidl,,Servia,,50500,GR,,,Mo-Sa 07:45-21:00,Lidl,Q151954
+73800635,moneygram,SIDERI GEORGIA,,SERVIA,,50500,GR,+30 2464 300593,,Mo-Sa 08:30-21:30; Su 00:00-24:00,MoneyGram,Q1944412
+,visa,,,PTOLEMAIDA,,50500,GR,,,,,
+,visa,,,SERVIA,,50500,GR,,,,,

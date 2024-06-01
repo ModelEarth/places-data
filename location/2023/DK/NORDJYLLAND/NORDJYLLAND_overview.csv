@@ -1,74 +1,74 @@
 City,Place Name,Zipcode,Name
-HURUP THY,visa,,unknown,unknown
-VESTERVIG,visa,,unknown,unknown
-KARBY,visa,,unknown,unknown
-FARS?,visa,,unknown,unknown
-HOBRO,visa,,unknown,unknown
-GEDSTED,visa,,unknown,unknown
-NYK?BING M,visa,,unknown,unknown
-AALESTRUP,visa,,unknown,unknown
-BEDSTED THY,visa,,unknown,unknown
-MARIAGER,visa,,unknown,unknown
-N?RAGER,visa,,unknown,unknown
-SNEDSTED,visa,,unknown,unknown
-ERSLEV,visa,,unknown,unknown
-HADSUND,visa,,unknown,unknown
-AARS,visa,,unknown,unknown
-ARDEN,visa,,unknown,unknown
-THISTED,visa,,unknown,unknown
-RANUM,visa,,unknown,unknown
-SULDRUP,visa,,unknown,unknown
-TERNDRUP,visa,,unknown,unknown
-SK?RPING,visa,,unknown,unknown
-NIBE,visa,,unknown,unknown
-ST?VRING,visa,,unknown,unknown
-L?GST?R,visa,,unknown,unknown
-KONGERSLEV,visa,,unknown,unknown
-VESL?S,visa,,unknown,unknown
-SVENSTRUP J,visa,,unknown,unknown
-HANSTHOLM,visa,,unknown,unknown
-FR?STRUP,visa,,unknown,unknown
-AALBORG SV,visa,,unknown,unknown
-GISTRUP,visa,,unknown,unknown
-AALBORG S?,visa,,unknown,unknown
-FJERRITSLEV,visa,,unknown,unknown
-AALBORG,visa,,unknown,unknown
-STORVORDE,visa,,unknown,unknown
-AALBORG ?ST,visa,,unknown,unknown
-KLARUP,visa,,unknown,unknown
-HALS,visa,,unknown,unknown
-AABYBRO,visa,,unknown,unknown
-BROVST,visa,,unknown,unknown
-N?RRESUNDBY,visa,,unknown,unknown
-GANDRUP,visa,,unknown,unknown
-VODSKOV,visa,,unknown,unknown
-VADUM,visa,,unknown,unknown
-VESTBJERG,visa,,unknown,unknown
-PANDRUP,visa,,unknown,unknown
-HJALLERUP,visa,,unknown,unknown
-DRONNINGLUND,visa,,unknown,unknown
-ASAA,visa,,unknown,unknown
-BLOKHUS,visa,,unknown,unknown
-SALTUM,visa,,unknown,unknown
-BR?NDERSLEV,visa,,unknown,unknown
-JERSLEV J,visa,,unknown,unknown
-L?KKEN,visa,,unknown,unknown
-DYBVAD,visa,,unknown,unknown
-VR?,visa,,unknown,unknown
-SAEBY,visa,,unknown,unknown
-?STERVR?,visa,,unknown,unknown
-L?S?,visa,,unknown,unknown
-T?RS,visa,,unknown,unknown
-HJ?RRING,visa,,unknown,unknown
-FREDERIKSHAVN,visa,,unknown,unknown
-SINDAL,visa,,unknown,unknown
-STRANDBY,visa,,unknown,unknown
-BINDSLEV,visa,,unknown,unknown
-HIRTSHALS,visa,,unknown,unknown
-?LB?K,visa,,unknown,unknown
-SKAGEN,visa,,unknown,unknown
-Farsoe,western_union,,unknown,CENTER KIOSKEN
-Thisted,western_union,,unknown,THISTED ASIA SHOP
-Hjoerring,western_union,,unknown,ASIAN FOOD
-Broenderslev,western_union,,unknown,CEDER TRAET
-Aalborg,western_union,,unknown,AALBORG MONEY EXCHANGE
+HURUP THY,visa,"=""7760""",unknown
+VESTERVIG,visa,"=""7770""",unknown
+KARBY,visa,"=""7960""",unknown
+FARS?,visa,"=""9640""",unknown
+HOBRO,visa,"=""9500""",unknown
+GEDSTED,visa,"=""9631""",unknown
+NYK?BING M,visa,"=""7900""",unknown
+AALESTRUP,visa,"=""9620""",unknown
+BEDSTED THY,visa,"=""7755""",unknown
+MARIAGER,visa,"=""9550""",unknown
+N?RAGER,visa,"=""9610""",unknown
+SNEDSTED,visa,"=""7752""",unknown
+ERSLEV,visa,"=""7950""",unknown
+HADSUND,visa,"=""9560""",unknown
+AARS,visa,"=""9600""",unknown
+ARDEN,visa,"=""9510""",unknown
+THISTED,visa,"=""7700""",unknown
+RANUM,visa,"=""9681""",unknown
+SULDRUP,visa,"=""9541""",unknown
+TERNDRUP,visa,"=""9575""",unknown
+SK?RPING,visa,"=""9520""",unknown
+NIBE,visa,"=""9240""",unknown
+ST?VRING,visa,"=""9530""",unknown
+L?GST?R,visa,"=""9670""",unknown
+KONGERSLEV,visa,"=""9293""",unknown
+VESL?S,visa,"=""7742""",unknown
+SVENSTRUP J,visa,"=""9230""",unknown
+HANSTHOLM,visa,"=""7730""",unknown
+FR?STRUP,visa,"=""7741""",unknown
+AALBORG SV,visa,"=""9200""",unknown
+GISTRUP,visa,"=""9260""",unknown
+AALBORG S?,visa,"=""9210""",unknown
+FJERRITSLEV,visa,"=""9690""",unknown
+AALBORG,visa,"=""9000""",unknown
+STORVORDE,visa,"=""9280""",unknown
+AALBORG ?ST,visa,"=""9220""",unknown
+KLARUP,visa,"=""9270""",unknown
+HALS,visa,"=""9370""",unknown
+AABYBRO,visa,"=""9440""",unknown
+BROVST,visa,"=""9460""",unknown
+N?RRESUNDBY,visa,"=""9400""",unknown
+GANDRUP,visa,"=""9362""",unknown
+VODSKOV,visa,"=""9310""",unknown
+VADUM,visa,"=""9430""",unknown
+VESTBJERG,visa,"=""9380""",unknown
+PANDRUP,visa,"=""9490""",unknown
+HJALLERUP,visa,"=""9320""",unknown
+DRONNINGLUND,visa,"=""9330""",unknown
+ASAA,visa,"=""9340""",unknown
+BLOKHUS,visa,"=""9492""",unknown
+SALTUM,visa,"=""9493""",unknown
+BR?NDERSLEV,visa,"=""9700""",unknown
+JERSLEV J,visa,"=""9740""",unknown
+L?KKEN,visa,"=""9480""",unknown
+DYBVAD,visa,"=""9352""",unknown
+VR?,visa,"=""9760""",unknown
+SAEBY,visa,"=""9300""",unknown
+?STERVR?,visa,"=""9750""",unknown
+L?S?,visa,"=""9940""",unknown
+T?RS,visa,"=""9830""",unknown
+HJ?RRING,visa,"=""9800""",unknown
+FREDERIKSHAVN,visa,"=""9900""",unknown
+SINDAL,visa,"=""9870""",unknown
+STRANDBY,visa,"=""9970""",unknown
+BINDSLEV,visa,"=""9881""",unknown
+HIRTSHALS,visa,"=""9850""",unknown
+?LB?K,visa,"=""9982""",unknown
+SKAGEN,visa,"=""9990""",unknown
+Farsoe,western_union,"=""9640""",CENTER KIOSKEN
+Thisted,western_union,"=""7700""",THISTED ASIA SHOP
+Hjoerring,western_union,"=""9800""",ASIAN FOOD
+Broenderslev,western_union,"=""9700""",CEDER TRAET
+Aalborg,western_union,"=""9000""",AALBORG MONEY EXCHANGE

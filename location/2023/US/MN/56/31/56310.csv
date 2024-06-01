@@ -1,21 +1,23 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-203584,bluerhino,CASEY'S GENERAL STORE #3300,,AVON,MN,,US,+1 320-356-7273,,,Blue Rhino,Q65681213
-34563,citi,ATM AMERICAN HERITAGE NB,,Avon,MN,,US,,,,Citibank,Q857063
-64409,citi,ATM MAGNIFI FINANCIAL,,Avon,MN,,US,,,,Citibank,Q857063
-159884,marathon_petroleum_us,Avon Quick Mart,,Avon,MN,,US,+1 320-356-7992,,,Marathon,Q458363
-https://restaurants.subway.com/#14897603,subway,Subway,,Avon Stearns,MN,,US,+1 320-356-7897,https://restaurants.subway.com/united-states/mn/avon/303-blattner-drive,Mo-Su 08:00-21:00,Subway,Q244457
-1353787,usps,AVON,,AVON,MN,,US,+1 320-356-7676,,"Mo-Fr 08:30-12:00,13:00-16:00; Sa 08:30-09:00",United States Postal Service,Q668687
-5631000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,317 BLATTNER DR,AVON,MN,,US,,,,United States Postal Service,Q668687
-5631000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,317 BLATTNER DR,AVON,MN,,US,,,,United States Postal Service,Q668687
-5631000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,317 BLATTNER DR,AVON,MN,,US,,,,United States Postal Service,Q668687
-,visa,,,BRAINERD,MN,,US,,,,,
-,visa,,,BRAINERD,MN,,US,,,,,
-,visa,,,AVON,MN,,US,,,,,
-,visa,,,AVON,MN,,US,,,,,
-,visa,,,AVON,MN,,US,,,,,
-,visa,,,AVON,MN,,US,,,,,
-,visa,,,AVON,MN,,US,,,,,
-,visa,,,AVON,MN,,US,,,,,
-,visa,,,AVON,MN,,US,,,,,
-,visa,,,AVON,MN,,US,,,,,
-,visa,,,AVON,MN,,US,,,,,
+203584,bluerhino,CASEY'S GENERAL STORE #3300,,AVON,MN,56310,US,+1 320-356-7273,,,Blue Rhino,Q65681213
+34563,citi,ATM AMERICAN HERITAGE NB,,Avon,MN,56310,US,,,,Citibank,Q857063
+64409,citi,ATM MAGNIFI FINANCIAL,,Avon,MN,56310,US,,,,Citibank,Q857063
+20614,dollar_general,Dollar General,,Avon,MN,56310,US,+1 320-356-0031,https://www.dollargeneral.com/store-directory/mn/avon/20614,Mo-Su 08:00-22:00,Dollar General,Q145168
+159884,marathon_petroleum_us,Avon Quick Mart,,Avon,MN,56310,US,+1 320-356-7992,,,Marathon,Q458363
+https://restaurants.subway.com/#14897603,subway,Subway,,Avon Stearns,MN,56310,US,+1 320-356-7897,https://restaurants.subway.com/united-states/mn/avon/303-blattner-drive,Mo-Su 08:00-21:00,Subway,Q244457
+1353787,usps,AVON,,AVON,MN,56310,US,+1 320-356-7676,,"Mo-Fr 08:30-12:00,13:00-16:00; Sa 08:30-09:00",United States Postal Service,Q668687
+5631000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,317 BLATTNER DR,AVON,MN,56310,US,,,,United States Postal Service,Q668687
+5631000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,317 BLATTNER DR,AVON,MN,56310,US,,,,United States Postal Service,Q668687
+5631000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,317 BLATTNER DR,AVON,MN,56310,US,,,,United States Postal Service,Q668687
+,visa,,,BRAINERD,MN,56310,US,,,,,
+,visa,,,BRAINERD,MN,56310,US,,,,,
+,visa,,,AVON,MN,56310,US,,,,,
+,visa,,,AVON,MN,56310,US,,,,,
+,visa,,,AVON,MN,56310,US,,,,,
+,visa,,,AVON,MN,56310,US,,,,,
+,visa,,,AVON,MN,56310,US,,,,,
+,visa,,,AVON,MN,56310,US,,,,,
+,visa,,,AVON,MN,56310,US,,,,,
+,visa,,,AVON,MN,56310,US,,,,,
+,visa,,,AVON,MN,56310,US,,,,,
+7d67fd0749481ebb930d2391f7cb2b43,western_union,DOLLAR GENERAL #20614,,Avon,MN,56310,US,+1 320-356-0031,https://location.westernunion.com/us/mn/avon/7d67fd0749481ebb930d2391f7cb2b43,Mo-Su 08:00-22:00,Western Union,Q861042

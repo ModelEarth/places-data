@@ -1,52 +1,59 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-189118,bluerhino,LNC #010- Valero,,Vandergrift,PA,,US,+1 724-571-7925,,,Blue Rhino,Q65681213
-221682,bluerhino,Par Mar Store #207 (BP),,Vandergrift,PA,,US,+1 724-567-1889,,,Blue Rhino,Q65681213
-73097858412321569000100000961334,bp,BP,,Vandergrift,PA,,US,+1 724-567-1889,,24/7,BP,Q152057
-13446,chevrolet,"KEDDIE CHEVROLET, INC.",,Vandergrift,PA,,US,+1 724-574-8510,https://www.keddiechevrolet.com,Mo-Fr 08:30-17:00,Chevrolet,Q29570
-/pennsylvania/vandergrift/vandergrift-office/601-hancock-ave/,fcbanking,First Commonwealth Bank - Vandergrift Office,,Vandergrift,PA,,US,+1 724-567-6778,https://www.fcbanking.com/branch-locations/pennsylvania/vandergrift/vandergrift-office/601-hancock-ave/,Mo-Fr 09:00-17:00; Sa 09:00-12:00,First Commonwealth Bank,Q5452773
-https://local.fedex.com/#25234626,fedex,,,Vandergrift,PA,,US,+1 800-463-3339,https://local.fedex.com/en-us/pa/vandergrift/lbebf,,FedEx,Q459477
-36951,h_r_block,H&R Block,,Vandergrift,PA,,US,+1 724-568-3663,https://www.hrblock.com/local-tax-offices/pennsylvania/vandergrift/157-washington-ave/36951/,,H&R Block,Q5627799
-160020,marathon_petroleum_us,Kochka Marathon,,Vandergrift,PA,,US,+1 724-567-6563,,,Marathon,Q458363
-0853694801,sunoco_us,Sunoco,,VANDERGRIFT,PA,,US,+1 724-567-5363,,Mo-Sa 06:00-23:00; Su 06:00-22:00,Sunoco,Q1423218
-1385752,usps,VANDERGRIFT,,VANDERGRIFT,PA,,US,+1 724-568-3521,,Mo-Fr 08:30-16:00; Sa 09:00-12:00,United States Postal Service,Q668687
-1569000021,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,152 GRANT AVE,VANDERGRIFT,PA,,US,,,,United States Postal Service,Q668687
-1569000027,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,142 FARRAGUT AVE,VANDERGRIFT,PA,,US,,,,United States Postal Service,Q668687
-1569000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,142 FARRAGUT AVE,VANDERGRIFT,PA,,US,,,,United States Postal Service,Q668687
-1569000025,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,142 FARRAGUT AVE LBBY,VANDERGRIFT,PA,,US,,,,United States Postal Service,Q668687
-1569000012,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,169 LINCOLN AVE,VANDERGRIFT,PA,,US,,,,United States Postal Service,Q668687
-1569000002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,601 HANCOCK AVE,VANDERGRIFT,PA,,US,,,,United States Postal Service,Q668687
-1569000004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,224 LONGFELLOW ST,VANDERGRIFT,PA,,US,,,,United States Postal Service,Q668687
-1569000017,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1100 HANCOCK AVE,VANDERGRIFT,PA,,US,,,,United States Postal Service,Q668687
-1569000019,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,343 LONGFELLOW ST,VANDERGRIFT,PA,,US,,,,United States Postal Service,Q668687
-1569000014,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,418 WALNUT ST,VANDERGRIFT,PA,,US,,,,United States Postal Service,Q668687
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,N VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-,visa,,,VANDERGRIFT,PA,,US,,,,,
-https://www.vocellipizza.com/vandergrift_pa,vocelli_pizza_us,Vandergrift,,Vandergrift,PA,,US,,https://www.vocellipizza.com/vandergrift_pa,,Vocelli Pizza,Q7939247
+189118,bluerhino,LNC #010- Valero,,Vandergrift,PA,15690,US,+1 724-571-7925,,,Blue Rhino,Q65681213
+221682,bluerhino,Par Mar Store #207 (BP),,Vandergrift,PA,15690,US,+1 724-567-1889,,,Blue Rhino,Q65681213
+73097858412321569000100000961334,bp,BP,,Vandergrift,PA,15690,US,+1 724-567-1889,,24/7,BP,Q152057
+13446,chevrolet,"KEDDIE CHEVROLET, INC.",,Vandergrift,PA,15690,US,+1 724-574-8510,https://www.keddiechevrolet.com,Mo-Fr 08:30-17:00,Chevrolet,Q29570
+22302,dollar_general,Dollar General,,Vandergrift,PA,15690,US,+1 412-763-0810,https://www.dollargeneral.com/store-directory/pa/vandergrift/22302,Mo-Su 08:00-22:00,Dollar General,Q145168
+20276,dollar_general,Dollar General,,Vandergrift,PA,15690,US,+1 724-567-8555,https://www.dollargeneral.com/store-directory/pa/vandergrift/20276,Mo-Su 08:00-22:00,Dollar General,Q145168
+/pennsylvania/vandergrift/vandergrift-office/601-hancock-ave/,fcbanking,First Commonwealth Bank - Vandergrift Office,,Vandergrift,PA,15690,US,+1 724-567-6778,https://www.fcbanking.com/branch-locations/pennsylvania/vandergrift/vandergrift-office/601-hancock-ave/,Mo-Fr 09:00-17:00; Sa 09:00-12:00,First Commonwealth Bank,Q5452773
+https://local.fedex.com/#25234626,fedex,,,Vandergrift,PA,15690,US,+1 800-463-3339,https://local.fedex.com/en-us/pa/vandergrift/lbebf,,FedEx,Q459477
+36951,h_r_block,H&R Block,,Vandergrift,PA,15690,US,+1 724-568-3663,https://www.hrblock.com/local-tax-offices/pennsylvania/vandergrift/157-washington-ave/36951/,,H&R Block,Q5627799
+160020,marathon_petroleum_us,Kochka Marathon,,Vandergrift,PA,15690,US,+1 724-567-6563,,,Marathon,Q458363
+0853694801,sunoco_us,Sunoco,,VANDERGRIFT,PA,15690,US,+1 724-567-5363,,Mo-Sa 06:00-23:00; Su 06:00-22:00,Sunoco,Q1423218
+1385752,usps,VANDERGRIFT,,VANDERGRIFT,PA,15690,US,+1 724-568-3521,,Mo-Fr 08:30-16:00; Sa 09:00-12:00,United States Postal Service,Q668687
+1569000021,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,152 GRANT AVE,VANDERGRIFT,PA,15690,US,,,,United States Postal Service,Q668687
+1569000027,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,142 FARRAGUT AVE,VANDERGRIFT,PA,15690,US,,,,United States Postal Service,Q668687
+1569000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,142 FARRAGUT AVE,VANDERGRIFT,PA,15690,US,,,,United States Postal Service,Q668687
+1569000025,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,142 FARRAGUT AVE LBBY,VANDERGRIFT,PA,15690,US,,,,United States Postal Service,Q668687
+1569000012,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,169 LINCOLN AVE,VANDERGRIFT,PA,15690,US,,,,United States Postal Service,Q668687
+1569000002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,601 HANCOCK AVE,VANDERGRIFT,PA,15690,US,,,,United States Postal Service,Q668687
+1569000004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,224 LONGFELLOW ST,VANDERGRIFT,PA,15690,US,,,,United States Postal Service,Q668687
+1569000017,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1100 HANCOCK AVE,VANDERGRIFT,PA,15690,US,,,,United States Postal Service,Q668687
+1569000019,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,343 LONGFELLOW ST,VANDERGRIFT,PA,15690,US,,,,United States Postal Service,Q668687
+1569000014,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,418 WALNUT ST,VANDERGRIFT,PA,15690,US,,,,United States Postal Service,Q668687
+0000012506,valero,B-Z MART,,VANDERGRIFT,PA,15690,US,+1 724-234-5902,https://locations.valero.com/en-us/LocationDetails/Index/103-FARRAGUT-AVE/0000012506,,Valero,Q1283291
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,N VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+,visa,,,VANDERGRIFT,PA,15690,US,,,,,
+https://www.vocellipizza.com/vandergrift_pa,vocelli_pizza_us,Vandergrift,,Vandergrift,PA,15690,US,,https://www.vocellipizza.com/vandergrift_pa,,Vocelli Pizza,Q7939247
+4ad43d96b132f80483bf5bcdebd5c2ae,western_union,DOLLAR GENERAL #20276,,Vandergrift,PA,15690,US,+1 724-567-8555,https://location.westernunion.com/us/pa/vandergrift/4ad43d96b132f80483bf5bcdebd5c2ae,Mo-Su 08:00-22:00,Western Union,Q861042
+ba1686fc56631b24341367ae0bb062f2,western_union,VANDERGRIFT PHARMACY,,Vandergrift,PA,15690,US,+1 724-567-6615,https://location.westernunion.com/us/pa/vandergrift/ba1686fc56631b24341367ae0bb062f2,Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su 09:00-13:00,Western Union,Q861042
+kiski-valley-ymca,ymca,Kiski Valley YMCA,204 Pennsylvania Avenue,Vandergrift,PA,15690,US,+1 724-845-1968,https://www.ymca.org/locations/kiski-valley-ymca,Mo-Fr 06:30-22:00; Sa 07:00-17:00; Su 13:00-19:00,YMCA,Q157169

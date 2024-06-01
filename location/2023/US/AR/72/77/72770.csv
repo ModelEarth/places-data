@@ -1,11 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://locations.tacobell.com/#22518315,taco_bell,Taco Bell,,Tontitown,AR,,US,+1 479-318-1518,https://locations.tacobell.com/ar/tontitown/1119-east-henri-de-tonti-blvd.html,Mo-Su 08:00-02:00,Taco Bell,Q752941
-1384814,usps,TONTITOWN,,TONTITOWN,AR,,US,+1 479-361-2386,,"Mo-Fr 08:30-12:00,13:00-16:30; Sa 09:30-11:30",United States Postal Service,Q668687
-7277000008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,246 N BARRINGTON RD,TONTITOWN,AR,,US,,,,United States Postal Service,Q668687
-7277000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,246 N BARRINGTON RD,TONTITOWN,AR,,US,,,,United States Postal Service,Q668687
-7277000005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,246 N BARRINGTON RD,TONTITOWN,AR,,US,,,,United States Postal Service,Q668687
-7277000007,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,246 N BARRINGTON RD,TONTITOWN,AR,,US,,,,United States Postal Service,Q668687
-,visa,,,TONTITOWN,AR,,US,,,,,
-,visa,,,TONTITOWN,AR,,US,,,,,
-,visa,,,TONTITOWN,AR,,US,,,,,
-,visa,,,TONITOWN,AR,,US,,,,,
+12570,dollar_general,Dollar General,,Tontitown,AR,72770,US,+1 479-974-1003,https://www.dollargeneral.com/store-directory/ar/tontitown/12570,Mo-Su 08:00-21:00,Dollar General,Q145168
+0000899550,phillips_66_conoco_76,TONTITOWN Z MART,,TONTITOWN,AR,72770,US,+1 479-361-2357,,,Phillips 66,Q1656230
+https://locations.tacobell.com/#22518315,taco_bell,Taco Bell,,Tontitown,AR,72770,US,+1 479-318-1518,https://locations.tacobell.com/ar/tontitown/1119-east-henri-de-tonti-blvd.html,Mo-Su 08:00-02:00,Taco Bell,Q752941
+1384814,usps,TONTITOWN,,TONTITOWN,AR,72770,US,+1 479-361-2386,,"Mo-Fr 08:30-12:00,13:00-16:30; Sa 09:30-11:30",United States Postal Service,Q668687
+7277000008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,246 N BARRINGTON RD,TONTITOWN,AR,72770,US,,,,United States Postal Service,Q668687
+7277000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,246 N BARRINGTON RD,TONTITOWN,AR,72770,US,,,,United States Postal Service,Q668687
+7277000005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,246 N BARRINGTON RD,TONTITOWN,AR,72770,US,,,,United States Postal Service,Q668687
+7277000007,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,246 N BARRINGTON RD,TONTITOWN,AR,72770,US,,,,United States Postal Service,Q668687
+,visa,,,TONTITOWN,AR,72770,US,,,,,
+,visa,,,TONTITOWN,AR,72770,US,,,,,
+,visa,,,TONTITOWN,AR,72770,US,,,,,
+,visa,,,TONITOWN,AR,72770,US,,,,,
+03f87254e76a8f7174750d31f7025947,western_union,DOLLAR GENERAL #12570,,Tontitown,AR,72770,US,+1 479-974-1003,https://location.westernunion.com/us/ar/tontitown/03f87254e76a8f7174750d31f7025947,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

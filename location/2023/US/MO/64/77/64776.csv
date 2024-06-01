@@ -1,20 +1,22 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-175537,bluerhino,Carney's Five Star - AWG #131,,Osceola,MO,,US,+1 417-646-2209,,,Blue Rhino,Q65681213
-203928,bluerhino,CASEY'S GENERAL STORE #3283,,OSCEOLA,MO,,US,+1 417-646-2195,,,Blue Rhino,Q65681213
-189700,bluerhino,Sugarfoot Convenience Store,,Osceola,MO,,US,+1 417-646-2110,,,Blue Rhino,Q65681213
-1376361,usps,OSCEOLA,,OSCEOLA,MO,,US,+1 417-646-2578,,"Mo-Fr 08:30-12:30,13:00-16:30; Sa 08:30-10:30",United States Postal Service,Q668687
-6477600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,565 3RD ST,OSCEOLA,MO,,US,,,,United States Postal Service,Q668687
-6477600001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,565 3RD ST,OSCEOLA,MO,,US,,,,United States Postal Service,Q668687
-6477600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,565 3RD ST,OSCEOLA,MO,,US,,,,United States Postal Service,Q668687
-6477600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,565 3RD ST,OSCEOLA,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,OSCEOLA,MO,,US,,,,,
-,visa,,,OSCEOLA,MO,,US,,,,,
-,visa,,,OSCEOLA,MO,,US,,,,,
-,visa,,,OSCEOLA,MO,,US,,,,,
-,visa,,,OSCEOLA,MO,,US,,,,,
-,visa,,,OSCEOLA,MO,,US,,,,,
-,visa,,,OSCEOLA,MO,,US,,,,,
-,visa,,,OSCEOLA,MO,,US,,,,,
-,visa,,,OSCEOLA,MO,,US,,,,,
-,visa,,,OSCEOLA,MO,,US,,,,,
-,visa,,,OSCEOLA,MO,,US,,,,,
+175537,bluerhino,Carney's Five Star - AWG #131,,Osceola,MO,64776,US,+1 417-646-2209,,,Blue Rhino,Q65681213
+203928,bluerhino,CASEY'S GENERAL STORE #3283,,OSCEOLA,MO,64776,US,+1 417-646-2195,,,Blue Rhino,Q65681213
+189700,bluerhino,Sugarfoot Convenience Store,,Osceola,MO,64776,US,+1 417-646-2110,,,Blue Rhino,Q65681213
+9501,dollar_general,Dollar General,,Osceola,MO,64776,US,+1 417-309-5785,https://www.dollargeneral.com/store-directory/mo/osceola/9501,Mo-Su 08:00-21:00,Dollar General,Q145168
+12480656,shell,5430 NE HIGHWAY 82,,OSCEOLA,MO,64776,US,+1 417-646-2110,https://find.shell.com/us/fuel/12480656-5430-ne-highway-82,24/7,Shell,Q110716465
+1376361,usps,OSCEOLA,,OSCEOLA,MO,64776,US,+1 417-646-2578,,"Mo-Fr 08:30-12:30,13:00-16:30; Sa 08:30-10:30",United States Postal Service,Q668687
+6477600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,565 3RD ST,OSCEOLA,MO,64776,US,,,,United States Postal Service,Q668687
+6477600001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,565 3RD ST,OSCEOLA,MO,64776,US,,,,United States Postal Service,Q668687
+6477600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,565 3RD ST,OSCEOLA,MO,64776,US,,,,United States Postal Service,Q668687
+6477600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,565 3RD ST,OSCEOLA,MO,64776,US,,,,United States Postal Service,Q668687
+,visa,,,OSCEOLA,MO,64776,US,,,,,
+,visa,,,OSCEOLA,MO,64776,US,,,,,
+,visa,,,OSCEOLA,MO,64776,US,,,,,
+,visa,,,OSCEOLA,MO,64776,US,,,,,
+,visa,,,OSCEOLA,MO,64776,US,,,,,
+,visa,,,OSCEOLA,MO,64776,US,,,,,
+,visa,,,OSCEOLA,MO,64776,US,,,,,
+,visa,,,OSCEOLA,MO,64776,US,,,,,
+,visa,,,OSCEOLA,MO,64776,US,,,,,
+,visa,,,OSCEOLA,MO,64776,US,,,,,
+,visa,,,OSCEOLA,MO,64776,US,,,,,

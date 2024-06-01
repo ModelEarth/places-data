@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-GS0005457,mercedes_benz,GORRIAS AUTOMOBILES,,ISQUES,Hauts-de-France,,FR,+33 3 21 92 18 24,https://www.gorrias-mercedes-benz.fr,"Mo-Fr 08:00-12:00,14:00-18:00; Sa 08:00-12:00",Mercedes-Benz,Q36008
-GS0039646,mercedes_benz,SAGA BOULOGNE,,ISQUES,Hauts-de-France,,FR,+33 3 21 92 18 24,https://www.saga.mercedes-benz.fr,Mo-Fr 07:00-19:00; Sa 08:00-18:00,Mercedes-Benz,Q36008
-995-01946,skoda,S N A B SA,,,HDF,,FR,,,,Skoda,Q29637
-,visa,,,WAVRIN,HAUTS-DE-FRANCE,,FR,,,,,
-,visa,,,VILLENEUVE D'ASCQ,HAUTS-DE-FRANCE,,FR,,,,,
+GS0005457,mercedes_benz,GORRIAS AUTOMOBILES,,ISQUES,Hauts-de-France,62360,FR,+33 3 21 92 18 24,https://www.gorrias-mercedes-benz.fr,"Mo-Fr 08:00-12:00,14:00-18:00; Sa 08:00-12:00",Mercedes-Benz,Q36008
+GS0039646,mercedes_benz,SAGA BOULOGNE,,ISQUES,Hauts-de-France,62360,FR,+33 3 21 92 18 24,https://www.saga.mercedes-benz.fr,Mo-Fr 07:00-19:00; Sa 08:00-18:00,Mercedes-Benz,Q36008
+995-01946,skoda,S N A B SA,,,HDF,62360,FR,,,,Skoda,Q29637
+,visa,,,WAVRIN,HAUTS-DE-FRANCE,62360,FR,,,,,
+,visa,,,VILLENEUVE D'ASCQ,HAUTS-DE-FRANCE,62360,FR,,,,,

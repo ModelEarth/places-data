@@ -1,13 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-235846,bluerhino,Circle K #2723367,,Fancy Gap,VA,,US,+1 276-728-7077,,,Blue Rhino,Q65681213
-17710214660452432800100000000000,bp,BP,,Fancy Gap,VA,,US,+1 276-728-2143,,Mo-Su 06:00-22:00,BP,Q152057
-63908184707662432800100000000000,bp,Amoco,,Fancy Gap,VA,,US,+1 276-728-5681,,Mo-Sa 06:00-22:00; Su 07:00-22:00,BP,Q152057
-43554,citi,ATM Circle K,,Fancy Gap,VA,,US,,,,Citibank,Q857063
-https://local.fedex.com/#25228789,fedex,,,Fancy Gap,VA,,US,+1 800-463-3339,https://local.fedex.com/en-us/va/fancy-gap/intbh,,FedEx,Q459477
-1363110,usps,FANCY GAP,,FANCY GAP,VA,,US,+1 276-728-7881,,"Mo-Fr 07:15-11:00,12:00-14:15; Sa 07:30-10:45",United States Postal Service,Q668687
-2432800001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7608 FANCY GAP HWY,FANCY GAP,VA,,US,,,,United States Postal Service,Q668687
-2432800000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7608 FANCY GAP HWY,FANCY GAP,VA,,US,,,,United States Postal Service,Q668687
-2432800003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7608 FANCY GAP HWY,FANCY GAP,VA,,US,,,,United States Postal Service,Q668687
-,visa,,,FANCY GAP,VA,,US,,,,,
-,visa,,,FANCY GAP,VA,,US,,,,,
-,visa,,,FANCY GAP,VA,,US,,,,,
+235846,bluerhino,Circle K #2723367,,Fancy Gap,VA,24328,US,+1 276-728-7077,,,Blue Rhino,Q65681213
+17710214660452432800100000000000,bp,BP,,Fancy Gap,VA,24328,US,+1 276-728-2143,,Mo-Su 06:00-22:00,BP,Q152057
+63908184707662432800100000000000,bp,Amoco,,Fancy Gap,VA,24328,US,+1 276-728-5681,,Mo-Sa 06:00-22:00; Su 07:00-22:00,BP,Q152057
+43554,citi,ATM Circle K,,Fancy Gap,VA,24328,US,,,,Citibank,Q857063
+11514,dollar_general,Dollar General,,Fancy Gap,VA,24328,US,+1 276-266-8632,https://www.dollargeneral.com/store-directory/va/fancy-gap/11514,Mo-Su 08:00-21:00,Dollar General,Q145168
+https://local.fedex.com/#25228789,fedex,,,Fancy Gap,VA,24328,US,+1 800-463-3339,https://local.fedex.com/en-us/va/fancy-gap/intbh,,FedEx,Q459477
+1363110,usps,FANCY GAP,,FANCY GAP,VA,24328,US,+1 276-728-7881,,"Mo-Fr 07:15-11:00,12:00-14:15; Sa 07:30-10:45",United States Postal Service,Q668687
+2432800001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7608 FANCY GAP HWY,FANCY GAP,VA,24328,US,,,,United States Postal Service,Q668687
+2432800000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7608 FANCY GAP HWY,FANCY GAP,VA,24328,US,,,,United States Postal Service,Q668687
+2432800003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7608 FANCY GAP HWY,FANCY GAP,VA,24328,US,,,,United States Postal Service,Q668687
+,visa,,,FANCY GAP,VA,24328,US,,,,,
+,visa,,,FANCY GAP,VA,24328,US,,,,,
+,visa,,,FANCY GAP,VA,24328,US,,,,,
+,visa,,,FANCY GAP,VA,24328,US,,,,,
+11abbf4920e61fac66dab1573e5da1c4,western_union,DOLLAR GENERAL #11514,,Fancy Gap,VA,24328,US,+1 276-266-8632,https://location.westernunion.com/us/va/fancy-gap/11abbf4920e61fac66dab1573e5da1c4,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

@@ -1,12 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-79864,bluerhino,Nineveh Mini Mart,,Nineveh,IN,,US,+1 317-933-3000,,,Blue Rhino,Q65681213
-https://restaurants.subway.com/#14899437,subway,Subway /Marathon Gas/C-Store,,Nineveh Johnson,IN,,US,+1 317-933-4855,https://restaurants.subway.com/united-states/in/nineveh/8004-s-nineveh-rd,Mo-Su 09:00-20:00,Subway,Q244457
-1375118,usps,NINEVEH,,NINEVEH,IN,,US,+1 317-933-2200,,"Mo-Fr 08:00-11:30,12:30-16:30; Sa 08:00-11:00",United States Postal Service,Q668687
-4616400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7544 S NINEVEH RD,NINEVEH,IN,,US,,,,United States Postal Service,Q668687
-4616400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7544 S NINEVEH RD,NINEVEH,IN,,US,,,,United States Postal Service,Q668687
-4616400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7544 S NINEVEH RD,NINEVEH,IN,,US,,,,United States Postal Service,Q668687
-,visa,,,NINEVEH,IN,,US,,,,,
-,visa,,,NINEVEH,IN,,US,,,,,
-,visa,,,NINEVEH,IN,,US,,,,,
-,visa,,,NINEVEH,IN,,US,,,,,
-,visa,,,GREENWOOD,IN,,US,,,,,
+79864,bluerhino,Nineveh Mini Mart,,Nineveh,IN,46164,US,+1 317-933-3000,,,Blue Rhino,Q65681213
+18340,dollar_general,Dollar General,,Nineveh,IN,46164,US,+1 812-703-9193,https://www.dollargeneral.com/store-directory/in/nineveh/18340,Mo-Su 08:00-22:00,Dollar General,Q145168
+12804990,shell,8010 S NINEVEH RD,,NINEVEH,IN,46164,US,+1 317-933-3000,https://find.shell.com/us/fuel/12804990-8010-s-nineveh-rd,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14899437,subway,Subway /Marathon Gas/C-Store,,Nineveh Johnson,IN,46164,US,+1 317-933-4855,https://restaurants.subway.com/united-states/in/nineveh/8004-s-nineveh-rd,Mo-Su 09:00-20:00,Subway,Q244457
+1375118,usps,NINEVEH,,NINEVEH,IN,46164,US,+1 317-933-2200,,"Mo-Fr 08:00-11:30,12:30-16:30; Sa 08:00-11:00",United States Postal Service,Q668687
+4616400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7544 S NINEVEH RD,NINEVEH,IN,46164,US,,,,United States Postal Service,Q668687
+4616400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7544 S NINEVEH RD,NINEVEH,IN,46164,US,,,,United States Postal Service,Q668687
+4616400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7544 S NINEVEH RD,NINEVEH,IN,46164,US,,,,United States Postal Service,Q668687
+,visa,,,NINEVEH,IN,46164,US,,,,,
+,visa,,,NINEVEH,IN,46164,US,,,,,
+,visa,,,NINEVEH,IN,46164,US,,,,,
+,visa,,,NINEVEH,IN,46164,US,,,,,
+,visa,,,GREENWOOD,IN,46164,US,,,,,
+2145aa747333b8c65bd3f1c219438c30,western_union,DOLLAR GENERAL #18340,,Nineveh,IN,46164,US,+1 812-703-9193,https://location.westernunion.com/us/in/nineveh/2145aa747333b8c65bd3f1c219438c30,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,11 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-127803,bp,BP,,Orrstown,PA,,US,+1 717-532-9665,,24/7,BP,Q152057
-1376326,usps,ORRSTOWN,,ORRSTOWN,PA,,US,+1 717-532-8936,,"Mo-Fr 08:00-11:00,12:00-15:00; Sa 08:00-12:00",United States Postal Service,Q668687
-1724400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3630 ORRSTOWN RD,ORRSTOWN,PA,,US,,,,United States Postal Service,Q668687
-1724400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3630 ORRSTOWN RD,ORRSTOWN,PA,,US,,,,United States Postal Service,Q668687
-1724400004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3630 ORRSTOWN RD,ORRSTOWN,PA,,US,,,,United States Postal Service,Q668687
-,visa,,,ORRSTOWN,PA,,US,,,,,
-,visa,,,ORRSTOWN,PA,,US,,,,,
-,visa,,,ORRSTOWN,PA,,US,,,,,
-,visa,,,ORRSTOWN,PA,,US,,,,,
-,visa,,,ORRSTOWN,PA,,US,,,,,
+127803,bp,BP,,Orrstown,PA,17244,US,+1 717-532-9665,,24/7,BP,Q152057
+19488,dollar_general,Dollar General,,Orrstown,PA,17244,US,+1 717-966-1215,https://www.dollargeneral.com/store-directory/pa/orrstown/19488,Mo-Su 08:00-22:00,Dollar General,Q145168
+1376326,usps,ORRSTOWN,,ORRSTOWN,PA,17244,US,+1 717-532-8936,,"Mo-Fr 08:00-11:00,12:00-15:00; Sa 08:00-12:00",United States Postal Service,Q668687
+1724400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3630 ORRSTOWN RD,ORRSTOWN,PA,17244,US,,,,United States Postal Service,Q668687
+1724400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3630 ORRSTOWN RD,ORRSTOWN,PA,17244,US,,,,United States Postal Service,Q668687
+1724400004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3630 ORRSTOWN RD,ORRSTOWN,PA,17244,US,,,,United States Postal Service,Q668687
+,visa,,,ORRSTOWN,PA,17244,US,,,,,
+,visa,,,ORRSTOWN,PA,17244,US,,,,,
+,visa,,,ORRSTOWN,PA,17244,US,,,,,
+,visa,,,ORRSTOWN,PA,17244,US,,,,,
+,visa,,,ORRSTOWN,PA,17244,US,,,,,
+28ddd0836dc8a1005629e094530a7d9c,western_union,DOLLAR GENERAL #19488,,Orrstown,PA,17244,US,+1 717-966-1215,https://location.westernunion.com/us/pa/orrstown/28ddd0836dc8a1005629e094530a7d9c,Mo-Su 08:00-22:00,Western Union,Q861042

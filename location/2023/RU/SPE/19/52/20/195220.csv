@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-RU444458,adidas,"adidas & Reebok Outlet, ТЦ Академический | временно закрыт",,Санкт-Петербург,SPE,,RU,+7 812 322-96-95,https://www.adidas.co.uk/storefront/RU444458-санкт-петербург-гражданский-проспект-41-лит.а-adidas-&-reebok-outlet-тц-академический-|-временно-закрыт,,Adidas,Q3895
-3759,lukoil,AZS № 78124 Kushelevka-2,"Russia, 195220, St. Petersburg,  road Kushelevskaya, 18А",St. Peterburg,St.-Petersburg,,RU,,,24/7,Лукойл,Q329347
-1883,lukoil,AZS № 78008 Kushelevka,"Russia, 195220, St. Petersburg, road Kushelevskaya, 9",St. Peterburg,St.-Petersburg,,RU,,,24/7,Лукойл,Q329347
-RU181773,reebok,"adidas & Reebok Outlet, ТЦ Академический | временно закрыт",,Санкт-Петербург,SPE,,RU,,,,Reebok,Q466183
+RU444458,adidas,"adidas & Reebok Outlet, ТЦ Академический | временно закрыт",,Санкт-Петербург,SPE,195220,RU,+7 812 322-96-95,https://www.adidas.co.uk/storefront/RU444458-санкт-петербург-гражданский-проспект-41-лит.а-adidas-&-reebok-outlet-тц-академический-|-временно-закрыт,,Adidas,Q3895
+3759,lukoil,AZS № 78124 Kushelevka-2,"Russia, 195220, St. Petersburg,  road Kushelevskaya, 18А",St. Peterburg,St.-Petersburg,195220,RU,,,24/7,Лукойл,Q329347
+1883,lukoil,AZS № 78008 Kushelevka,"Russia, 195220, St. Petersburg, road Kushelevskaya, 9",St. Peterburg,St.-Petersburg,195220,RU,,,24/7,Лукойл,Q329347
+RU181773,reebok,"adidas & Reebok Outlet, ТЦ Академический | временно закрыт",,Санкт-Петербург,SPE,195220,RU,,,,Reebok,Q466183

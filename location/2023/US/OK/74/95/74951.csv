@@ -1,7 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1376712,usps,PANAMA,,PANAMA,OK,,US,+1 918-963-2326,,"Mo-Fr 08:30-12:30,13:30-16:00",United States Postal Service,Q668687
-7495100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,901 N KENTUCKY ST,PANAMA,OK,,US,,,,United States Postal Service,Q668687
-7495100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,901 N KENTUCKY ST,PANAMA,OK,,US,,,,United States Postal Service,Q668687
-7495100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,901 N KENTUCKY ST,PANAMA,OK,,US,,,,United States Postal Service,Q668687
-7495100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,901 N KENTUCKY ST,PANAMA,OK,,US,,,,United States Postal Service,Q668687
-,visa,,,PANAMA,OK,,US,,,,,
+6881,dollar_general,Dollar General,,Panama,OK,74951,US,+1 918-962-0272,https://www.dollargeneral.com/store-directory/ok/panama/6881,Mo-Su 08:00-22:00,Dollar General,Q145168
+1376712,usps,PANAMA,,PANAMA,OK,74951,US,+1 918-963-2326,,"Mo-Fr 08:30-12:30,13:30-16:00",United States Postal Service,Q668687
+7495100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,901 N KENTUCKY ST,PANAMA,OK,74951,US,,,,United States Postal Service,Q668687
+7495100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,901 N KENTUCKY ST,PANAMA,OK,74951,US,,,,United States Postal Service,Q668687
+7495100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,901 N KENTUCKY ST,PANAMA,OK,74951,US,,,,United States Postal Service,Q668687
+7495100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,901 N KENTUCKY ST,PANAMA,OK,74951,US,,,,United States Postal Service,Q668687
+,visa,,,PANAMA,OK,74951,US,,,,,
+4a8df067cc1612035439f612c77e5731,western_union,DOLLAR GENERAL #6881,,Panama,OK,74951,US,+1 918-962-0272,https://location.westernunion.com/us/ok/panama/4a8df067cc1612035439f612c77e5731,Mo-Su 08:00-22:00,Western Union,Q861042

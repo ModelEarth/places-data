@@ -1,13 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-55186932,deichmann,DEICHMANN Filiale Hamburg Osdorfer Landstraße 131,,Hamburg,Hamburg,,DE,+49 40 80010306,https://stores.deichmann.com/de-de/de/hamburg/hamburg/osdorfer-landstrasse-131,Mo-Sa 10:00-20:00,Deichmann,Q664543
-10006849,edeka_de,Frischemarkt Jurgeleit,,Hamburg,Hamburg,,DE,+49 40 824145,https://www.edeka.de/eh/nord/frischemarkt-jurgeleit-sophie-rahel-jansen-stra%C3%9Fe-100/index.jsp,Mo-Fr 08:00-18:30; Sa 08:00-13:00,EDEKA,Q701755
-8000001,edeka_de,EDEKA Klein,,Hamburg,Hamburg,,DE,+49 40 85150750,https://www.edeka.de/eh/nord/edeka-klein-julius-brecht-straße-5a/index.jsp,Mo-Sa 08:00-21:00,EDEKA,Q701755
-https://www.fielmann.de/niederlassungen/hamburg/22609-osdorfer-landstrasse-131/,fielmann_de,"Fielmann - Ihr Optiker in Hamburg Osdorf, Elbe-Einkaufszentrum EEZ",,Hamburg,Hamburg,,DE,+49 40 87972910,https://www.fielmann.de/niederlassungen/hamburg/22609-osdorfer-landstrasse-131/,Mo-Sa 10:00-20:00,Fielmann,Q457822
-DE0374,hm,Elbe Einkaufszentrum,,Hamburg,Hamburg,,DE,+49 800 6655900,,Mo-Sa 10:00-20:00,H&M,Q188326
-42145,lovisa,Lovisa,,Hamburg,Hamburg,,DE,+49 221 65085892,,,Lovisa,Q106298409
-GS0036258,mercedes_benz,Nord-Ostsee Automobile SE & Co. KG,,Hamburg,Hamburg,,DE,+49 40 8227670,https://www.mercedes-benz-nord-ostsee.de,,Mercedes-Benz,Q36008
-207,nordsee,NORDSEE Hamburg Elbe-Einskaufs-Zentrum,,Hamburg,Hamburg,,DE,+49 40 80783700,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Hamburg%20Elbe-Einkaufs-Zentrum-207,Mo-Sa 10:00-20:00,Nordsee,Q74866
-https://www.saturn.de/de/store/hamburg-elbe-einkaufszentrum-797,saturn_de,Saturn Hamburg Elbe-Einkaufszentrum,,Hamburg,HH,,DE,0221;+49 2224 3333,https://www.saturn.de/de/store/hamburg-elbe-einkaufszentrum-797,Mo-Sa 10:00-20:00,Saturn,Q2543504
-1018843,starbucks_eu,"Hamburg, Elbe EKZ","Osdorfer Landstrasse, 22609 Hamburg",Hamburg,Hamburg,,DE,,,,Starbucks,Q37158
-https://restaurants.subway.com/#20716983,subway,Subway,,Hamburg,HH,,DE,+49 40 86624042,https://restaurants.subway.com/de/deutschland/hh/hamburg/osdorfer-landstr-131-135,Mo-Sa 10:00-20:00,Subway,Q244457
-,visa,,,HAMBURG,HAMBURG,,DE,,,,,
+55186932,deichmann,DEICHMANN Filiale Hamburg Osdorfer Landstraße 131,,Hamburg,Hamburg,22609,DE,+49 40 80010306,https://stores.deichmann.com/de-de/de/hamburg/hamburg/osdorfer-landstrasse-131,Mo-Sa 10:00-20:00,Deichmann,Q664543
+10006849,edeka_de,Frischemarkt Jurgeleit,,Hamburg,Hamburg,22609,DE,+49 40 824145,https://www.edeka.de/eh/nord/frischemarkt-jurgeleit-sophie-rahel-jansen-stra%C3%9Fe-100/index.jsp,Mo-Fr 08:00-18:30; Sa 08:00-13:00,EDEKA,Q701755
+8000001,edeka_de,EDEKA Klein,,Hamburg,Hamburg,22609,DE,+49 40 85150750,https://www.edeka.de/eh/nord/edeka-klein-julius-brecht-straße-5a/index.jsp,Mo-Sa 08:00-21:00,EDEKA,Q701755
+https://www.fielmann.de/niederlassungen/hamburg/22609-osdorfer-landstrasse-131/,fielmann_de,"Fielmann - Ihr Optiker in Hamburg Osdorf, Elbe-Einkaufszentrum EEZ",,Hamburg,Hamburg,22609,DE,+49 40 87972910,https://www.fielmann.de/niederlassungen/hamburg/22609-osdorfer-landstrasse-131/,Mo-Sa 10:00-20:00,Fielmann,Q457822
+DE0374,hm,Elbe Einkaufszentrum,,Hamburg,Hamburg,22609,DE,+49 800 6655900,,Mo-Sa 10:00-20:00,H&M,Q188326
+42145,lovisa,Lovisa,,Hamburg,Hamburg,22609,DE,+49 221 65085892,,,Lovisa,Q106298409
+GS0036258,mercedes_benz,Nord-Ostsee Automobile SE & Co. KG,,Hamburg,Hamburg,22609,DE,+49 40 8227670,https://www.mercedes-benz-nord-ostsee.de,,Mercedes-Benz,Q36008
+207,nordsee,NORDSEE Hamburg Elbe-Einskaufs-Zentrum,,Hamburg,Hamburg,22609,DE,+49 40 80783700,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Hamburg%20Elbe-Einkaufs-Zentrum-207,Mo-Sa 10:00-20:00,Nordsee,Q74866
+https://www.saturn.de/de/store/hamburg-elbe-einkaufszentrum-797,saturn_de,Saturn Hamburg Elbe-Einkaufszentrum,,Hamburg,HH,22609,DE,0221;+49 2224 3333,https://www.saturn.de/de/store/hamburg-elbe-einkaufszentrum-797,Mo-Sa 10:00-20:00,Saturn,Q2543504
+1018843,starbucks_eu,"Hamburg, Elbe EKZ","Osdorfer Landstrasse, 22609 Hamburg",Hamburg,Hamburg,22609,DE,,,,Starbucks,Q37158
+https://restaurants.subway.com/#20716983,subway,Subway,,Hamburg,HH,22609,DE,+49 40 86624042,https://restaurants.subway.com/de/deutschland/hh/hamburg/osdorfer-landstr-131-135,Mo-Sa 10:00-20:00,Subway,Q244457
+,visa,,,HAMBURG,HAMBURG,22609,DE,,,,,

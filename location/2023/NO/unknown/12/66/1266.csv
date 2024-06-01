@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-hyrenorge:HYR:Station:3290e51d-9755-402f-84fe-288ecb312af8,gbfs,Nedre prinsdals vei - Hyre bildelingsplass,,,,,NO,,https://www.hyre.no/,,Hyre,
-168,sats,Hauketo (closed),,Oslo,,,NO,,,,Sats,Q4411496
-,visa,,,OSLO,,,NO,,,,,
+hyrenorge:HYR:Station:3290e51d-9755-402f-84fe-288ecb312af8,gbfs,Nedre prinsdals vei - Hyre bildelingsplass,,,,1266,NO,,https://www.hyre.no/,,Hyre,
+168,sats,Hauketo (closed),,Oslo,,1266,NO,,,,Sats,Q4411496
+,visa,,,OSLO,,1266,NO,,,,,

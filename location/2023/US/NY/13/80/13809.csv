@@ -1,10 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-395,mightyflame,STEWART'S SHOPS #479,,MOUNT UPTON,NY,,US,+1 607-764-8227,,,Mighty Flame,
-479,stewartsshops,Stewart's Shops,,Mt Upton,NY,,US,+1 607-620-2001,https://locations.stewartsshops.com/ll/US/NY/Mt-Upton/1719-NY~8*,Mo-Su 05:30-22:00,Stewart's Shops,Q7615690
-1374091,usps,MOUNT UPTON,,MOUNT UPTON,NY,,US,+1 607-764-8463,,Mo-Fr 08:00-12:00; Sa 07:30-11:15,United States Postal Service,Q668687
-1380900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1753 STATE HIGHWAY 8,MOUNT UPTON,NY,,US,,,,United States Postal Service,Q668687
-1380900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1753 STATE HIGHWAY 8,MOUNT UPTON,NY,,US,,,,United States Postal Service,Q668687
-1380900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1753 STATE HIGHWAY 8,MOUNT UPTON,NY,,US,,,,United States Postal Service,Q668687
-,visa,,,MOUNT UPTON,NY,,US,,,,,
-,visa,,,MT UPTON,NY,,US,,,,,
-,visa,,,MCDONOUGH,NY,,US,,,,,
+19842,dollar_general,Dollar General,,Mount Upton,NY,13809,US,+1 607-335-4128,https://www.dollargeneral.com/store-directory/ny/mount-upton/19842,Mo-Su 08:00-22:00,Dollar General,Q145168
+395,mightyflame,STEWART'S SHOPS #479,,MOUNT UPTON,NY,13809,US,+1 607-764-8227,,,Mighty Flame,
+479,stewartsshops,Stewart's Shops,,Mt Upton,NY,13809,US,+1 607-620-2001,https://locations.stewartsshops.com/ll/US/NY/Mt-Upton/1719-NY~8*,Mo-Su 05:30-22:00,Stewart's Shops,Q7615690
+1374091,usps,MOUNT UPTON,,MOUNT UPTON,NY,13809,US,+1 607-764-8463,,Mo-Fr 08:00-12:00; Sa 07:30-11:15,United States Postal Service,Q668687
+1380900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1753 STATE HIGHWAY 8,MOUNT UPTON,NY,13809,US,,,,United States Postal Service,Q668687
+1380900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1753 STATE HIGHWAY 8,MOUNT UPTON,NY,13809,US,,,,United States Postal Service,Q668687
+1380900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1753 STATE HIGHWAY 8,MOUNT UPTON,NY,13809,US,,,,United States Postal Service,Q668687
+,visa,,,MOUNT UPTON,NY,13809,US,,,,,
+,visa,,,MT UPTON,NY,13809,US,,,,,
+,visa,,,MCDONOUGH,NY,13809,US,,,,,
+6520ec0c97dfb83fa9f58b19006781d7,western_union,DOLLAR GENERAL #19842,,Mount Upton,NY,13809,US,+1 607-335-4128,https://location.westernunion.com/us/ny/mount-upton/6520ec0c97dfb83fa9f58b19006781d7,Mo-Su 08:00-22:00,Western Union,Q861042

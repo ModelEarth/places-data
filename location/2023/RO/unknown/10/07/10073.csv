@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-29386,burgerking,Burger King,,Bucharest,,,RO,,,Mo-Su 07:00-23:00,Burger King,Q177054
-29213,burgerking,Burger King,,București,,,RO,,,Mo-Su 07:00-23:00,Burger King,Q177054
-,visa,,,BUCURESTI,,,RO,,,,,
-,visa,,,BUCURESTI,,,RO,,,,,
+29386,burgerking,Burger King,,Bucharest,,10073,RO,,,Mo-Su 07:00-23:00,Burger King,Q177054
+29213,burgerking,Burger King,,București,,10073,RO,,,Mo-Su 07:00-23:00,Burger King,Q177054
+,visa,,,BUCURESTI,,10073,RO,,,,,
+,visa,,,BUCURESTI,,10073,RO,,,,,

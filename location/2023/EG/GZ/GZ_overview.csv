@@ -1,35 +1,35 @@
 City,Place Name,Zipcode,Name
-Cairo,adidas,,unknown,"adidas Outlet Store Cairo, Plot 19"
-Giza,audi,Abo-Rawash Industrial Area Land No. # 112 Kilo 28 Alex. Desert Road 112351 Giza,unknown,Egyptian Automotive and trading Co
-Maadi,audi,Corniche El Nil Road 52 112661 Maadi,unknown,Audi Cairo Maadi
-Giza,dan_john,,unknown,DAN JOHN DSTORE MULTIBRAND – MALL OF ARABIA 
-Giza,mcdonalds_qstore,,unknown,EL-Lebiny
-Giza Governorate,mcdonalds_qstore,,unknown,ChillOut Khamayel
-Giza,mercedes_benz,,unknown,Star National Automotive S.A.E
-6th of October,mercedes_benz,,unknown,Ezz Elarab Star for Investment and Commercial Agencies S.A.E.
-unknown,sbarro,TBA,unknown,King Abdul Aziz Int Airport Hajj  Terminal
-Harrismith,tops_at_spar,37 Vowe Street Harrismith,unknown,Harrismith Tops 2
-EL WAHAT,visa,,unknown,unknown
-6TH OF OCTOBER,visa,,unknown,unknown
-GIZA,visa,,unknown,unknown
-ABU RAWWASH,visa,,unknown,unknown
-HARAM,visa,,unknown,unknown
-AL HARAM,visa,,unknown,unknown
-DOKKI,visa,,unknown,unknown
-BOULAQ,visa,,unknown,unknown
-MOHANDESSEEN,visa,,unknown,unknown
-MOHANDSEEN,visa,,unknown,unknown
-EL-AGOUZAH,visa,,unknown,unknown
-EL AGOUZA,visa,,unknown,unknown
-AL KITKATAH,visa,,unknown,unknown
-RAFAH,visa,,unknown,unknown
-Rafah,western_union,,unknown,THE PALESTINE ISLAMIC BANK
-Giza,western_union,,unknown,IBAG NBE MOUSTAFA KAMEL FAISAL
-Sheikh Zayed,western_union,,unknown,AAIB ARKAN RETAIL PLAZA
-6th October,western_union,,unknown,AAIB 6TH OF OCTOBER BRANCH
-Dokki,western_union,,unknown,IBAG DOKKI
-Hawamdeyya,western_union,,unknown,BANK OF ALEXANDRIA HAWAMDEYA
-Al Bahr Al Aazam,western_union,,unknown,IBAG AL BAHR AL AAZAM
-Mohandseen,western_union,,unknown,IBAG MOHANDESEEN
-Al Ahram,western_union,,unknown,BANK OF ALEXANDRIA HARAM
-Haram,western_union,,unknown,IBAG HARAM
+Cairo,adidas,"=""11431""","adidas Outlet Store Cairo, Plot 19"
+Giza,audi,"=""112351""",Egyptian Automotive and trading Co
+Maadi,audi,"=""112661""",Audi Cairo Maadi
+Giza,dan_john,"=""3236020""",DAN JOHN DSTORE MULTIBRAND – MALL OF ARABIA 
+Giza,mcdonalds_qstore,unknown,EL-Lebiny
+Giza Governorate,mcdonalds_qstore,unknown,ChillOut Khamayel
+Giza,mercedes_benz,"=""12311""",Star National Automotive S.A.E
+6th of October,mercedes_benz,"=""11511""",Ezz Elarab Star for Investment and Commercial Agencies S.A.E.
+unknown,sbarro,unknown,King Abdul Aziz Int Airport Hajj  Terminal
+Harrismith,tops_at_spar,unknown,Harrismith Tops 2
+EL WAHAT,visa,unknown,unknown
+6TH OF OCTOBER,visa,unknown,unknown
+GIZA,visa,unknown,unknown
+ABU RAWWASH,visa,unknown,unknown
+HARAM,visa,unknown,unknown
+AL HARAM,visa,unknown,unknown
+DOKKI,visa,unknown,unknown
+BOULAQ,visa,unknown,unknown
+MOHANDESSEEN,visa,unknown,unknown
+MOHANDSEEN,visa,unknown,unknown
+EL-AGOUZAH,visa,unknown,unknown
+EL AGOUZA,visa,unknown,unknown
+AL KITKATAH,visa,unknown,unknown
+RAFAH,visa,"=""980""",unknown
+Rafah,western_union,unknown,THE PALESTINE ISLAMIC BANK
+Giza,western_union,"=""50 SHIKH ZAYED""",IBAG NBE MOUSTAFA KAMEL FAISAL
+Sheikh Zayed,western_union,unknown,AAIB ARKAN RETAIL PLAZA
+6th October,western_union,unknown,AAIB 6TH OF OCTOBER BRANCH
+Dokki,western_union,unknown,IBAG DOKKI
+Hawamdeyya,western_union,unknown,BANK OF ALEXANDRIA HAWAMDEYA
+Al Bahr Al Aazam,western_union,unknown,IBAG AL BAHR AL AAZAM
+Mohandseen,western_union,unknown,IBAG MOHANDESEEN
+Al Ahram,western_union,unknown,BANK OF ALEXANDRIA HARAM
+Haram,western_union,unknown,IBAG HARAM

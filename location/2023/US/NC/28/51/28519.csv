@@ -1,15 +1,17 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-146713,bluerhino,Speedway #8274,,Bridgeton,NC,,US,+1 252-634-9133,,,Blue Rhino,Q65681213
-78557,citi,ATM Speedway,,Bridgeton,NC,,US,,,,Citibank,Q857063
-1505637,hardees_us,Hardee's,,Bridgeton,NC,,US,+1 252-633-2810,https://locations.hardees.com/nc/bridgeton/124-n-c-st,,Hardee's,Q1585088
-1355820,usps,BRIDGETON,,BRIDGETON,NC,,US,+1 252-638-6350,,"Mo-Fr 08:30-12:30,13:30-16:30; Sa 09:00-10:30",United States Postal Service,Q668687
-2851900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,601 N D ST,BRIDGETON,NC,,US,,,,United States Postal Service,Q668687
-2851900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,601 N D ST,BRIDGETON,NC,,US,,,,United States Postal Service,Q668687
-2851900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,601 N D ST,BRIDGETON,NC,,US,,,,United States Postal Service,Q668687
-2851900005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,601 N D ST,BRIDGETON,NC,,US,,,,United States Postal Service,Q668687
-,visa,,,BRIDGETON,NC,,US,,,,,
-,visa,,,BRIDGETON,NC,,US,,,,,
-,visa,,,BRIDGETON,NC,,US,,,,,
-,visa,,,BRIDGETON,NC,,US,,,,,
-,visa,,,BRIDGETON,NC,,US,,,,,
-,visa,,,BRIDGETON,NC,,US,,,,,
+146713,bluerhino,Speedway #8274,,Bridgeton,NC,28519,US,+1 252-634-9133,,,Blue Rhino,Q65681213
+78557,citi,ATM Speedway,,Bridgeton,NC,28519,US,,,,Citibank,Q857063
+9525,dollar_general,Dollar General,,Bridgeton,NC,28519,US,+1 252-497-3090,https://www.dollargeneral.com/store-directory/nc/bridgeton/9525,Mo-Su 08:00-22:00,Dollar General,Q145168
+1505637,hardees_us,Hardee's,,Bridgeton,NC,28519,US,+1 252-633-2810,https://locations.hardees.com/nc/bridgeton/124-n-c-st,,Hardee's,Q1585088
+1355820,usps,BRIDGETON,,BRIDGETON,NC,28519,US,+1 252-638-6350,,"Mo-Fr 08:30-12:30,13:30-16:30; Sa 09:00-10:30",United States Postal Service,Q668687
+2851900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,601 N D ST,BRIDGETON,NC,28519,US,,,,United States Postal Service,Q668687
+2851900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,601 N D ST,BRIDGETON,NC,28519,US,,,,United States Postal Service,Q668687
+2851900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,601 N D ST,BRIDGETON,NC,28519,US,,,,United States Postal Service,Q668687
+2851900005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,601 N D ST,BRIDGETON,NC,28519,US,,,,United States Postal Service,Q668687
+,visa,,,BRIDGETON,NC,28519,US,,,,,
+,visa,,,BRIDGETON,NC,28519,US,,,,,
+,visa,,,BRIDGETON,NC,28519,US,,,,,
+,visa,,,BRIDGETON,NC,28519,US,,,,,
+,visa,,,BRIDGETON,NC,28519,US,,,,,
+,visa,,,BRIDGETON,NC,28519,US,,,,,
+cb0625135c921847ee7c1b4dd186ff08,western_union,DOLLAR GENERAL #9525,,Bridgeton,NC,28519,US,+1 252-497-3090,https://location.westernunion.com/us/nc/bridgeton/cb0625135c921847ee7c1b4dd186ff08,Mo-Su 08:00-22:00,Western Union,Q861042

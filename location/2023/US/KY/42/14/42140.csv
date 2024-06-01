@@ -1,8 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-195209,bluerhino,Gamaliel Market & Deli,,Gamaliel,KY,,US,+1 270-457-2133,,,Blue Rhino,Q65681213
-1364385,usps,GAMALIEL,,GAMALIEL,KY,,US,+1 270-457-3944,,"Mo-Fr 08:15-12:00,13:00-15:15; Sa 08:30-10:00",United States Postal Service,Q668687
-4214000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,106 FOUNTAIN RUN RD,GAMALIEL,KY,,US,,,,United States Postal Service,Q668687
-4214000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,106 FOUNTAIN RUN RD,GAMALIEL,KY,,US,,,,United States Postal Service,Q668687
-4214000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,106 FOUNTAIN RUN RD,GAMALIEL,KY,,US,,,,United States Postal Service,Q668687
-,visa,,,GAMALIEL,KY,,US,,,,,
-,visa,,,GAMALIEL,KY,,US,,,,,
+195209,bluerhino,Gamaliel Market & Deli,,Gamaliel,KY,42140,US,+1 270-457-2133,,,Blue Rhino,Q65681213
+3808,dollar_general,Dollar General,,Gamaliel,KY,42140,US,+1 931-444-1140,https://www.dollargeneral.com/store-directory/ky/gamaliel/3808,Mo-Su 08:00-22:00,Dollar General,Q145168
+1364385,usps,GAMALIEL,,GAMALIEL,KY,42140,US,+1 270-457-3944,,"Mo-Fr 08:15-12:00,13:00-15:15; Sa 08:30-10:00",United States Postal Service,Q668687
+4214000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,106 FOUNTAIN RUN RD,GAMALIEL,KY,42140,US,,,,United States Postal Service,Q668687
+4214000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,106 FOUNTAIN RUN RD,GAMALIEL,KY,42140,US,,,,United States Postal Service,Q668687
+4214000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,106 FOUNTAIN RUN RD,GAMALIEL,KY,42140,US,,,,United States Postal Service,Q668687
+0000030510,valero,Gamaliel Hometown Foods,,Gamaliel,KY,42140,US,,https://locations.valero.com/en-us/LocationDetails/Index/801-E-MAIN-ST/0000030510,,Valero,Q1283291
+,visa,,,GAMALIEL,KY,42140,US,,,,,
+,visa,,,GAMALIEL,KY,42140,US,,,,,
+6fe49d08234a7d708de7af85c24c7c27,western_union,DOLLAR GENERAL #3808,,Gamaliel,KY,42140,US,+1 931-444-1140,https://location.westernunion.com/us/ky/gamaliel/6fe49d08234a7d708de7af85c24c7c27,Mo-Su 08:00-22:00,Western Union,Q861042

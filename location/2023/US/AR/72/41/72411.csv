@@ -1,9 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-200329865,exxonmobil,Jks #47,,BAY,AR,,US,+1 870-781-8811,https://www.exxon.com/en/find-station/exxon-bay-ar-jks47-200329865,Mo-Su 04:00-00:00,Exxon,Q109675651
-1354237,usps,BAY,,BAY,AR,,US,+1 870-781-3600,,"Mo-Fr 07:30-12:00,13:00-14:30; Sa 08:00-09:00",United States Postal Service,Q668687
-7241100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,410 N MAIN ST,BAY,AR,,US,,,,United States Postal Service,Q668687
-7241100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,410 N MAIN ST,BAY,AR,,US,,,,United States Postal Service,Q668687
-7241100005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,410 N MAIN ST,BAY,AR,,US,,,,United States Postal Service,Q668687
-,visa,,,BAY,AR,,US,,,,,
-,visa,,,BAY,AR,,US,,,,,
-,visa,,,BAY,AR,,US,,,,,
+12421,dollar_general,Dollar General,,Bay,AR,72411,US,+1 501-358-3754,https://www.dollargeneral.com/store-directory/ar/bay/12421,Mo-Su 08:00-22:00,Dollar General,Q145168
+200329865,exxonmobil,Jks #47,,BAY,AR,72411,US,+1 870-781-8811,https://www.exxon.com/en/find-station/exxon-bay-ar-jks47-200329865,Mo-Su 04:00-00:00,Exxon,Q109675651
+1354237,usps,BAY,,BAY,AR,72411,US,+1 870-781-3600,,"Mo-Fr 07:30-12:00,13:00-14:30; Sa 08:00-09:00",United States Postal Service,Q668687
+7241100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,410 N MAIN ST,BAY,AR,72411,US,,,,United States Postal Service,Q668687
+7241100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,410 N MAIN ST,BAY,AR,72411,US,,,,United States Postal Service,Q668687
+7241100005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,410 N MAIN ST,BAY,AR,72411,US,,,,United States Postal Service,Q668687
+,visa,,,BAY,AR,72411,US,,,,,
+,visa,,,BAY,AR,72411,US,,,,,
+,visa,,,BAY,AR,72411,US,,,,,
+d9443c5f5df9f8a804e2592fb5a573d7,western_union,DOLLAR GENERAL #12421,,Bay,AR,72411,US,+1 501-358-3754,https://location.westernunion.com/us/ar/bay/d9443c5f5df9f8a804e2592fb5a573d7,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,13 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-68411,bluerhino,"Abbyland Truck Stop, LLC",,Curtiss,WI,,US,+1 715-223-6666,,,Blue Rhino,Q65681213
-1360067,usps,CURTISS,,CURTISS,WI,,US,+1 715-223-4225,,Mo-Fr 07:45-11:45; Sa 07:45-09:00,United States Postal Service,Q668687
-5442200002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,219 PLAZA DR,CURTISS,WI,,US,,,,United States Postal Service,Q668687
-5442200001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,915 MERIDIAN ST,CURTISS,WI,,US,,,,United States Postal Service,Q668687
-5442200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,915 MERIDIAN ST,CURTISS,WI,,US,,,,United States Postal Service,Q668687
-5442200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,915 MERIDIAN ST,CURTISS,WI,,US,,,,United States Postal Service,Q668687
-,visa,,,MERRILL,WI,,US,,,,,
-,visa,,,CURTISS,WI,,US,,,,,
-,visa,,,CURTISS,WI,,US,,,,,
-,visa,,,CURTIS,WI,,US,,,,,
-,visa,,,CURTISS,WI,,US,,,,,
-,visa,,,CURTISS,WI,,US,,,,,
+68411,bluerhino,"Abbyland Truck Stop, LLC",,Curtiss,WI,54422,US,+1 715-223-6666,,,Blue Rhino,Q65681213
+10071560,shell,219 PLAZA DR,,CURTISS,WI,54422,US,+1 715-223-6666,https://find.shell.com/us/fuel/10071560-219-plaza-dr,24/7,Shell,Q110716465
+1360067,usps,CURTISS,,CURTISS,WI,54422,US,+1 715-223-4225,,Mo-Fr 07:45-11:45; Sa 07:45-09:00,United States Postal Service,Q668687
+5442200002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,219 PLAZA DR,CURTISS,WI,54422,US,,,,United States Postal Service,Q668687
+5442200001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,915 MERIDIAN ST,CURTISS,WI,54422,US,,,,United States Postal Service,Q668687
+5442200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,915 MERIDIAN ST,CURTISS,WI,54422,US,,,,United States Postal Service,Q668687
+5442200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,915 MERIDIAN ST,CURTISS,WI,54422,US,,,,United States Postal Service,Q668687
+,visa,,,MERRILL,WI,54422,US,,,,,
+,visa,,,CURTISS,WI,54422,US,,,,,
+,visa,,,CURTISS,WI,54422,US,,,,,
+,visa,,,CURTIS,WI,54422,US,,,,,
+,visa,,,CURTISS,WI,54422,US,,,,,
+,visa,,,CURTISS,WI,54422,US,,,,,

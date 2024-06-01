@@ -1,9 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-144386,conad_it,Conad Superstore,"VIA BENEDETTO CROCE 15, 61033 FERMIGNANO",,PU,,IT,+39 0722 331176,https://www.conad.it/ricerca-negozi/conad-superstore-via-benedetto-croce-15-61033-fermignano--009184,"Mo-Sa 07:30-20:00; Su 08:00-13:00,16:00-20:00",Conad Superstore,Q118129616
-,visa,,,FERMIGNANO,PU,,IT,,,,,
-,visa,,,FERMIGNANO,PU,,IT,,,,,
-,visa,,,FERMIGNANO,PU,,IT,,,,,
-,visa,,,FERMIGNANO,PU,,IT,,,,,
-,visa,,,FERMIGNANO,PU,,IT,,,,,
-1ab9822e901940afc87587b841bb73ba,western_union,TABACCHERIA 22 DI CARNEVALI SIMONA,,Fermignano,PESARO E URBINO,,IT,+39 0722 330118,https://location.westernunion.com/it/pesaro-e-urbino/fermignano/1ab9822e901940afc87587b841bb73ba,Mo-Su 08:00-20:00,Western Union,Q861042
-a0bfcbe5bdf52805c4497c53e0fae834,western_union,TOCCACIELI DOMENICO,,Fermignano,PESARO E URBINO,,IT,+39 0722 324547,https://location.westernunion.com/it/pesaro-e-urbino/fermignano/a0bfcbe5bdf52805c4497c53e0fae834,Mo-Sa 07:30-20:00,Western Union,Q861042
+144386,conad_it,Conad Superstore,"VIA BENEDETTO CROCE 15, 61033 FERMIGNANO",,PU,61033,IT,+39 0722 331176,https://www.conad.it/ricerca-negozi/conad-superstore-via-benedetto-croce-15-61033-fermignano--009184,"Mo-Sa 07:30-20:00; Su 08:00-13:00,16:00-20:00",Conad Superstore,Q118129616
+,visa,,,FERMIGNANO,PU,61033,IT,,,,,
+,visa,,,FERMIGNANO,PU,61033,IT,,,,,
+,visa,,,FERMIGNANO,PU,61033,IT,,,,,
+,visa,,,FERMIGNANO,PU,61033,IT,,,,,
+,visa,,,FERMIGNANO,PU,61033,IT,,,,,
+1ab9822e901940afc87587b841bb73ba,western_union,TABACCHERIA 22 DI CARNEVALI SIMONA,,Fermignano,PESARO E URBINO,61033,IT,+39 0722 330118,https://location.westernunion.com/it/pesaro-e-urbino/fermignano/1ab9822e901940afc87587b841bb73ba,Mo-Su 08:00-20:00,Western Union,Q861042
+a0bfcbe5bdf52805c4497c53e0fae834,western_union,TOCCACIELI DOMENICO,,Fermignano,PESARO E URBINO,61033,IT,+39 0722 324547,https://location.westernunion.com/it/pesaro-e-urbino/fermignano/a0bfcbe5bdf52805c4497c53e0fae834,Mo-Sa 07:30-20:00,Western Union,Q861042

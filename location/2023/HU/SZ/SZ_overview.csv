@@ -1,87 +1,87 @@
 City,Place Name,Zipcode,Name
-Nyíregyháza,audi,Rákóczi utca 60. 4400 Nyíregyháza,unknown,Platán Autóház
-Nyíregyháza,audi,Hunyadi útca 57. 4400 Nyíregyháza,unknown,Autó Széles
-Nyíregyháza,kfc_amrest,,unknown,KFC Nyíregyháza Korzó
-Nyíregyháza,mercedes_benz,,unknown,Jász-Plasztik Autócentrum Kft.
-Tiszavasvári,penny,,unknown,PENNY
-Záhony,penny,,unknown,PENNY
-Nyíregyháza,penny,,unknown,PENNY
-Rakamaz,penny,,unknown,PENNY
-Mátészalka,penny,,unknown,PENNY
-Újfehértó,penny,,unknown,PENNY
-Nyírbátor,penny,,unknown,PENNY
-Fehérgyarmat,penny,,unknown,PENNY
-Vásárosnamény,penny,,unknown,PENNY
-Nyíregyháza I.,penny,,unknown,PENNY
-Kisvárda,penny,,unknown,PENNY
-Nyíregyháza II.,penny,,unknown,PENNY
-unknown,pepco,,unknown,Pepco
-KISVÁRDA,shell,,unknown,KISVÁRDA II 554
-KISVARDA,shell,,unknown,KISVÁRDA
-RAKAMAZ,shell,,unknown,RAKAMAZ
-NYÍREGYHÁZA,shell,,unknown,NYÍREGYHÁZA II.
-NYIREGYHÁZA,shell,,unknown,NYÍREGYHÁZA I
-MÁTÉSZALKA,shell,,unknown,MÁTÉSZALKA
-FEHÉRGYARMAT,shell,,unknown,FEHÉRGYARMAT
-unknown,skoda,,unknown,Valent Autó
-KASTÉLYOSDOMBÓ,visa,,unknown,unknown
-TISZAVASVARI,visa,,unknown,unknown
-TISZAVASVÁRI,visa,,unknown,unknown
-NYÍREGYHÁZA,visa,,unknown,unknown
-KÁLLÓSEMJÉN,visa,,unknown,unknown
-NYIREGYHAZA,visa,,unknown,unknown
-NYÍRBÁTOR,visa,,unknown,unknown
-NYIRBATOR,visa,,unknown,unknown
-NYÍRTELEK,visa,,unknown,unknown
-TÁLLYA,visa,,unknown,unknown
-MATESZALKA,visa,,unknown,unknown
-MÁTÉSZALKA,visa,,unknown,unknown
-CSENGER,visa,,unknown,unknown
-PORCSALMA,visa,,unknown,unknown
-FEHÉRGYARMAT,visa,,unknown,unknown
-FEHERGYARMAT,visa,,unknown,unknown
-KISVÁRDA,visa,,unknown,unknown
-VÁSÁROSNAMÉNY,visa,,unknown,unknown
-KISVARDA,visa,,unknown,unknown
-PAP,visa,,unknown,unknown
-TARPA,visa,,unknown,unknown
-TUZSÉR,visa,,unknown,unknown
-ZAHONY,visa,,unknown,unknown
-ZÁHONY,visa,,unknown,unknown
-Tapolca,western_union,,unknown,EXCLUSIVE CHANGE ZRT E710
-Csenger,western_union,,unknown,MAGYAR POSTA ZRT
-Vallaj,western_union,,unknown,MAGYAR POSTA ZRT
-Jankmajtis,western_union,,unknown,MAGYAR POSTA ZRT
-Nagyecsed,western_union,,unknown,MAGYAR POSTA ZRT
-Koelcse,western_union,,unknown,MAGYAR POSTA ZRT
-Fehergyarmat,western_union,,unknown,MAGYAR POSTA ZRT
-Nyirbator,western_union,,unknown,MAGYAR POSTA ZRT
-Tarpa,western_union,,unknown,MAGYAR POSTA ZRT
-Mateszalka,western_union,,unknown,EXCLUSIVE BEST CHANGE B084
-Balkany,western_union,,unknown,MAGYAR POSTA ZRT
-Mariapocs,western_union,,unknown,MAGYAR POSTA ZRT
-Pocspetri,western_union,,unknown,MAGYAR POSTA ZRT
-Kallosemjen,western_union,,unknown,MAGYAR POSTA ZRT
-Ujfeherto,western_union,,unknown,MAGYAR POSTA ZRT
-Nagykallo,western_union,,unknown,MAGYAR POSTA ZRT
-Vaja,western_union,,unknown,MAGYAR POSTA ZRT
-Levelek,western_union,,unknown,MAGYAR POSTA ZRT
-Baktaloranthaza,western_union,,unknown,MAGYAR POSTA ZRT
-Nyiregyhaza,western_union,,unknown,MAGYAR POSTA ZRT
-Nyirmada,western_union,,unknown,MAGYAR POSTA ZRT
-Vasarosnameny,western_union,,unknown,MAGYAR POSTA ZRT
-Nyirtelek,western_union,,unknown,MAGYAR POSTA ZRT
-Tiszavasvari,western_union,,unknown,MAGYAR POSTA ZRT
-Kisvarda,western_union,,unknown,EXCLUSIVE BEST CHANGE B064
-Kemecse,western_union,,unknown,MAGYAR POSTA ZRT
-Demecser,western_union,,unknown,MAGYAR POSTA ZRT
-Tuzser,western_union,,unknown,MAGYAR POSTA ZRT
-Tiszadob,western_union,,unknown,MAGYAR POSTA ZRT
-Dombrad,western_union,,unknown,MAGYAR POSTA ZRT
-Ibrany,western_union,,unknown,MAGYAR POSTA ZRT
-Mandok,western_union,,unknown,MAGYAR POSTA ZRT
-Nagyhalasz,western_union,,unknown,MAGYAR POSTA ZRT
-Tiszaloek,western_union,,unknown,MAGYAR POSTA ZRT
-Zahony,western_union,,unknown,MAGYAR POSTA ZRT
-Rakamaz,western_union,,unknown,MAGYAR POSTA ZRT
-Gavavencsello,western_union,,unknown,MAGYAR POSTA ZRT
+Nyíregyháza,audi,"=""4400""",Platán Autóház
+Nyíregyháza,audi,"=""4400""",Autó Széles
+Nyíregyháza,kfc_amrest,"=""4400""",KFC Nyíregyháza Korzó
+Nyíregyháza,mercedes_benz,"=""4400""",Jász-Plasztik Autócentrum Kft.
+Tiszavasvári,penny,"=""4440""",PENNY
+Záhony,penny,"=""4625""",PENNY
+Nyíregyháza,penny,"=""4400""",PENNY
+Rakamaz,penny,"=""4465""",PENNY
+Mátészalka,penny,"=""4700""",PENNY
+Újfehértó,penny,"=""4244""",PENNY
+Nyírbátor,penny,"=""4300""",PENNY
+Fehérgyarmat,penny,"=""4900""",PENNY
+Vásárosnamény,penny,"=""4800""",PENNY
+Nyíregyháza I.,penny,"=""4400""",PENNY
+Kisvárda,penny,"=""4600""",PENNY
+Nyíregyháza II.,penny,"=""4400""",PENNY
+unknown,pepco,unknown,Pepco
+KISVÁRDA,shell,"=""4600""",KISVÁRDA II 554
+KISVARDA,shell,"=""4600""",KISVÁRDA
+RAKAMAZ,shell,"=""4465""",RAKAMAZ
+NYÍREGYHÁZA,shell,"=""4400""",NYÍREGYHÁZA II.
+NYIREGYHÁZA,shell,"=""4400""",NYÍREGYHÁZA I
+MÁTÉSZALKA,shell,"=""4700""",MÁTÉSZALKA
+FEHÉRGYARMAT,shell,"=""4900""",FEHÉRGYARMAT
+unknown,skoda,"=""4400""",Valent Autó
+KASTÉLYOSDOMBÓ,visa,"=""7977""",unknown
+TISZAVASVARI,visa,"=""4440""",unknown
+TISZAVASVÁRI,visa,"=""4440""",unknown
+NYÍREGYHÁZA,visa,"=""4400""",unknown
+KÁLLÓSEMJÉN,visa,"=""4324""",unknown
+NYIREGYHAZA,visa,"=""4400""",unknown
+NYÍRBÁTOR,visa,"=""4300""",unknown
+NYIRBATOR,visa,"=""4300""",unknown
+NYÍRTELEK,visa,"=""4461""",unknown
+TÁLLYA,visa,"=""3907""",unknown
+MATESZALKA,visa,"=""4700""",unknown
+MÁTÉSZALKA,visa,"=""4700""",unknown
+CSENGER,visa,"=""4765""",unknown
+PORCSALMA,visa,"=""4761""",unknown
+FEHÉRGYARMAT,visa,"=""4900""",unknown
+FEHERGYARMAT,visa,"=""4900""",unknown
+KISVÁRDA,visa,"=""4600""",unknown
+VÁSÁROSNAMÉNY,visa,"=""4800""",unknown
+KISVARDA,visa,"=""4600""",unknown
+PAP,visa,"=""4631""",unknown
+TARPA,visa,"=""4931""",unknown
+TUZSÉR,visa,"=""4623""",unknown
+ZAHONY,visa,"=""4625""",unknown
+ZÁHONY,visa,"=""4625""",unknown
+Tapolca,western_union,"=""8300""",EXCLUSIVE CHANGE ZRT E710
+Csenger,western_union,"=""4765""",MAGYAR POSTA ZRT
+Vallaj,western_union,"=""4351""",MAGYAR POSTA ZRT
+Jankmajtis,western_union,"=""4741""",MAGYAR POSTA ZRT
+Nagyecsed,western_union,"=""4355""",MAGYAR POSTA ZRT
+Koelcse,western_union,"=""4965""",MAGYAR POSTA ZRT
+Fehergyarmat,western_union,"=""4900""",MAGYAR POSTA ZRT
+Nyirbator,western_union,"=""4300""",MAGYAR POSTA ZRT
+Tarpa,western_union,"=""4931""",MAGYAR POSTA ZRT
+Mateszalka,western_union,"=""4400""",EXCLUSIVE BEST CHANGE B084
+Balkany,western_union,"=""4233""",MAGYAR POSTA ZRT
+Mariapocs,western_union,"=""4326""",MAGYAR POSTA ZRT
+Pocspetri,western_union,"=""4327""",MAGYAR POSTA ZRT
+Kallosemjen,western_union,"=""4324""",MAGYAR POSTA ZRT
+Ujfeherto,western_union,"=""4244""",MAGYAR POSTA ZRT
+Nagykallo,western_union,"=""4320""",MAGYAR POSTA ZRT
+Vaja,western_union,"=""4562""",MAGYAR POSTA ZRT
+Levelek,western_union,"=""4555""",MAGYAR POSTA ZRT
+Baktaloranthaza,western_union,"=""4561""",MAGYAR POSTA ZRT
+Nyiregyhaza,western_union,"=""4551""",MAGYAR POSTA ZRT
+Nyirmada,western_union,"=""4564""",MAGYAR POSTA ZRT
+Vasarosnameny,western_union,"=""4800""",MAGYAR POSTA ZRT
+Nyirtelek,western_union,"=""4461""",MAGYAR POSTA ZRT
+Tiszavasvari,western_union,"=""4440""",MAGYAR POSTA ZRT
+Kisvarda,western_union,"=""4600""",EXCLUSIVE BEST CHANGE B064
+Kemecse,western_union,"=""4501""",MAGYAR POSTA ZRT
+Demecser,western_union,"=""4516""",MAGYAR POSTA ZRT
+Tuzser,western_union,"=""4623""",MAGYAR POSTA ZRT
+Tiszadob,western_union,"=""4456""",MAGYAR POSTA ZRT
+Dombrad,western_union,"=""4492""",MAGYAR POSTA ZRT
+Ibrany,western_union,"=""4484""",MAGYAR POSTA ZRT
+Mandok,western_union,"=""4644""",MAGYAR POSTA ZRT
+Nagyhalasz,western_union,"=""4485""",MAGYAR POSTA ZRT
+Tiszaloek,western_union,"=""4450""",MAGYAR POSTA ZRT
+Zahony,western_union,"=""4625""",MAGYAR POSTA ZRT
+Rakamaz,western_union,"=""4465""",MAGYAR POSTA ZRT
+Gavavencsello,western_union,"=""4472""",MAGYAR POSTA ZRT

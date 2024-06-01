@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-7612900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2800 STADIUM DR,FT WORTH,TX,,US,,,,United States Postal Service,Q668687
-,visa,,,FORT WORTH,TX,,US,,,,,
-,visa,,,FORT WORTH,TX,,US,,,,,
-,visa,,,FORT WORTH,TX,,US,,,,,
+7612900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2800 STADIUM DR,FT WORTH,TX,76129,US,,,,United States Postal Service,Q668687
+,visa,,,FORT WORTH,TX,76129,US,,,,,
+,visa,,,FORT WORTH,TX,76129,US,,,,,
+,visa,,,FORT WORTH,TX,76129,US,,,,,

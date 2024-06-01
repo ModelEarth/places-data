@@ -1,11 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25235249,fedex,,,St Joseph,TN,,US,+1 800-463-3339,https://local.fedex.com/en-us/tn/st-joseph/fymad,,FedEx,Q459477
-156335,marathon_petroleum_us,RANDYS ONE STOP,,ST. JOSEPH,TN,,US,+1 931-845-4190,,,Marathon,Q458363
-1380381,usps,SAINT JOSEPH,,SAINT JOSEPH,TN,,US,+1 931-845-4628,,Mo-Fr 08:00-12:00; Sa 08:00-11:00,United States Postal Service,Q668687
-3848100002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,211 WALNUT AVE,SAINT JOSEPH,TN,,US,,,,United States Postal Service,Q668687
-3848100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,211 WALNUT AVE,SAINT JOSEPH,TN,,US,,,,United States Postal Service,Q668687
-3848100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,211 WALNUT AVE,SAINT JOSEPH,TN,,US,,,,United States Postal Service,Q668687
-,visa,,,SAINT JOSEPH,TN,,US,,,,,
-,visa,,,SAINT JOSEPH,TN,,US,,,,,
-,visa,,,SAINT JOSEPH,TN,,US,,,,,
-,visa,,,SAINT JOSEPH,TN,,US,,,,,
+11390,dollar_general,Dollar General,,Saint Joseph,TN,38481,US,+1 931-324-1123,https://www.dollargeneral.com/store-directory/tn/saint-joseph/11390,Mo-Su 07:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25235249,fedex,,,St Joseph,TN,38481,US,+1 800-463-3339,https://local.fedex.com/en-us/tn/st-joseph/fymad,,FedEx,Q459477
+156335,marathon_petroleum_us,RANDYS ONE STOP,,ST. JOSEPH,TN,38481,US,+1 931-845-4190,,,Marathon,Q458363
+1380381,usps,SAINT JOSEPH,,SAINT JOSEPH,TN,38481,US,+1 931-845-4628,,Mo-Fr 08:00-12:00; Sa 08:00-11:00,United States Postal Service,Q668687
+3848100002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,211 WALNUT AVE,SAINT JOSEPH,TN,38481,US,,,,United States Postal Service,Q668687
+3848100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,211 WALNUT AVE,SAINT JOSEPH,TN,38481,US,,,,United States Postal Service,Q668687
+3848100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,211 WALNUT AVE,SAINT JOSEPH,TN,38481,US,,,,United States Postal Service,Q668687
+,visa,,,SAINT JOSEPH,TN,38481,US,,,,,
+,visa,,,SAINT JOSEPH,TN,38481,US,,,,,
+,visa,,,SAINT JOSEPH,TN,38481,US,,,,,
+,visa,,,SAINT JOSEPH,TN,38481,US,,,,,
+f06c6b2b248127cdbde47ce4460fff8d,western_union,DOLLAR GENERAL #11390,,Saint Joseph,TN,38481,US,+1 931-324-1123,https://location.westernunion.com/us/tn/saint-joseph/f06c6b2b248127cdbde47ce4460fff8d,Mo-Su 07:00-22:00,Western Union,Q861042

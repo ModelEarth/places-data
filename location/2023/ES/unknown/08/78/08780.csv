@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-60502,dia_es,,,Pallejà,,,ES,,,Mo-Sa 09:00-21:00,Dia,Q925132
-EXT_CE_02391,totalenergies,PALLEJA I,,PALLEJA,,,ES,,https://store.totalenergies.fr/en_EN/EXT_CE_02391,,Cepsa,Q608819
-EXT_CE_02543,totalenergies,PALLEJA II,,PALLEJA,,,ES,,https://store.totalenergies.fr/en_EN/EXT_CE_02543,,Cepsa,Q608819
-,visa,,,PALLEJA,,,ES,,,,,
+60502,dia_es,,,Pallejà,,08780,ES,,,Mo-Sa 09:00-21:00,Dia,Q925132
+EXT_CE_02391,totalenergies,PALLEJA I,,PALLEJA,,08780,ES,,https://store.totalenergies.fr/en_EN/EXT_CE_02391,,Cepsa,Q608819
+EXT_CE_02543,totalenergies,PALLEJA II,,PALLEJA,,08780,ES,,https://store.totalenergies.fr/en_EN/EXT_CE_02543,,Cepsa,Q608819
+,visa,,,PALLEJA,,08780,ES,,,,,

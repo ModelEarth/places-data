@@ -1,85 +1,86 @@
 City,Place Name,Zipcode,Name
-Halesowen,angling_direct_gb,,unknown,Angling Direct Halesowen
-Birmingham,avis,,unknown,Avis United Kingdom Birmingham Airport
-Birmingham,baskin_robbins_gb_ie_je,,unknown,NEC
-Birmingham,benchmarx_gb,,unknown,Benchmarx
-Birmingham,bhf_gb,,unknown,Kings Heath BHF Shop
-Sutton Coldfield,bhf_gb,,unknown,Sutton Coldfield BHF Shop
-Solihull,bhf_gb,,unknown,Solihull BHF Charity Shop
-Northfield,bhf_gb,,unknown,Northfield BHF Charity Shop
-Harborne,bhf_gb,,unknown,Harborne BHF Charity Shop
-Erdington,bhf_gb,,unknown,Erdington BHF Charity Shop
-Solihull,b_and_m,,unknown,B&M Chelmsley Wood (819) Store
-Minworth,b_and_m,,unknown,B&M Minworth (537) Home Store with Garden Centre
-South Northfield,b_and_m,,unknown,B&M Northfield (260) Store
-Sheldon,b_and_m,,unknown,B&M Sheldon (247) Store
-Highgate Middleway,dunelm_gb,,unknown,Birmingham Highgate
-Nottingham,footlocker,,unknown,"Foot Locker in Nottingham: Nottingham, Nottingham | Approved | Own It"
-Milton Keynes,footlocker,,unknown,"Foot Locker in Milton Keynes: Milton Keynes, Milton Keynes | Approved | Own It"
-Romford,footlocker,,unknown,"Foot Locker in Romford: Romford, Havering | Approved | Own It"
-Birmingham,footlocker,,unknown,"Foot Locker in Birmingham: Birmingham, Birmingham | Approved | Own It"
-Birmingham,game_gb,,unknown,GAME Birmingham Fort
-Yardley,game_gb,,unknown,GAME Yardley Lite
-Selly Oak,game_gb,,unknown,GAME Selly Oak
-Kent,iceland_foods,,unknown,Iceland
-unknown,iceland_foods,,unknown,Iceland
-Cornwall,iceland_foods,,unknown,Iceland
-Sutton Coldfield,iceland_foods,,unknown,Iceland
-Cleveland,iceland_foods,,unknown,Iceland
-Surrey,iceland_foods,,unknown,Iceland
-Small Heath,kwik_fit_gb,,unknown,Kwik Fit - Birmingham - Small Heath
-unknown,londis_gb,,unknown,Londis Kings Norton
-Dudley,londis_gb,,unknown,Londis PAM SUPERMARKET
-Birmingham,o2_gb,,unknown,O2 Shop Birmingham - New Street
-West Bromwich,o2_gb,,unknown,O2 Shop West Bromwich
-Dudley,o2_gb,,unknown,O2 Shop Dudley - Merry Hill
-Nottingham,petsathome_gb,Victoria Park Way Netherfield Nottingham NG4 2PA,unknown,Nottingham Netherfield
-Birmingham,pizza_express_gb,153-155 High Street Harborne Birmingham B17 9QE,unknown,Harborne High Street
-Aberbargoed,premier_gb,,unknown,Premier Premier Aberbargoed
-Chelmsley Wood,premier_gb,,unknown,Premier Lingham Supermarket
-Merthyr Tydfil,premier_gb,,unknown,Premier Gurnos Stores
-Castle Bromwich,premier_gb,,unknown,Premier Friends Convenience Store
-Edgbaston,premier_gb,,unknown,Premier Edgbaston
-Abercynon,premier_gb,,unknown,Premier Diya Convenience Store
-Oldbury,premier_gb,,unknown,Premier Causeway Wines
-Bridgend,premier_gb,,unknown,Premier Bryncethin Stores
-Nr Aberdare,premier_gb,,unknown,Premier B A N C Convenience Store
-Tonypandy,premier_gb,,unknown,Premier Aubrey Road General Stores
-Treorchy,premier_gb,,unknown,Premier ANH Stores
-Kings Heath,premier_gb,,unknown,Premier Alcester Conv Store
-Merthyr Tydfill,premier_gb,,unknown,Premier R&L Stores
-Yardley,premier_gb,,unknown,Premier Mr. News Convenience Store
-Aberdare,premier_gb,,unknown,Premier KTA General Store
-Kings Norton,premier_gb,,unknown,"Premier The Green Post Office & Convenience Store,"
-Solihull,premier_gb,,unknown,Premier Thatshna Convenience
-"Wharfdale Road, Tyseley",sig_roofing_gb,Unit 1 Kingpin Industrial Park,unknown,SIG Roofing Birmingham Tyseley
-Birmingham,specsavers,,unknown,Castle Vale Sainsbury's
-Northfield,specsavers,,unknown,Birmingham - Northfield
-Acocks Green,specsavers,,unknown,Acocks Green
-Harborne,specsavers,,unknown,Harborne
-Yardley,specsavers,,unknown,Yardley
-Blackheath,specsavers,,unknown,Blackheath
-Erdington,specsavers,,unknown,Birmingham - Erdington
-Sutton Coldfield,specsavers,,unknown,Mere Green
-Selly Oak,timpson_gb,,unknown,"Selly Oak, Sainsbury's"
-KENT,visa,,unknown,unknown
-LONGBRIDGE,visa,,unknown,unknown
-HALESOWEN,visa,,unknown,unknown
-QUINTON,visa,,unknown,unknown
-EDGBASTON,visa,,unknown,unknown
-BIRMINGHAM,visa,,unknown,unknown
-BULLRING,visa,,unknown,unknown
-ST PHILIPS PLACE,visa,,unknown,unknown
-WHITEHEATH GATE,visa,,unknown,unknown
-BUCKLAND END,visa,,unknown,unknown
-PERRY BARR,visa,,unknown,unknown
-West Bromwich,well_gb,,unknown,Well Pharmacy
-Shard End,well_gb,,unknown,Well Pharmacy
-Hall Green,well_gb,,unknown,Well Pharmacy
-Great Barr,well_gb,,unknown,Well Pharmacy
-Acocks Green,well_gb,,unknown,Well Pharmacy
-BIRMINGHAM,williamhill_gb,,unknown,William Hill
-EGHAM,williamhill_gb,,unknown,William Hill
-BILLINGHAM,williamhill_gb,,unknown,William Hill
-RAINHAM,williamhill_gb,,unknown,William Hill
-SHERINGHAM,williamhill_gb,,unknown,William Hill
+Halesowen,angling_direct_gb,"=""B62 9EP""",Angling Direct Halesowen
+Birmingham,avis,"=""B26 3QJ""",Avis United Kingdom Birmingham Airport
+Birmingham,baskin_robbins_gb_ie_je,"=""B40 1PS""",NEC
+Birmingham,benchmarx_gb,"=""B30 2BT""",Benchmarx
+Birmingham,bhf_gb,"=""B14 7LG""",Kings Heath BHF Shop
+Sutton Coldfield,bhf_gb,"=""B72 1XX""",Sutton Coldfield BHF Shop
+Solihull,bhf_gb,"=""B91 3BX""",Solihull BHF Charity Shop
+Northfield,bhf_gb,"=""B31 2NQ""",Northfield BHF Charity Shop
+Harborne,bhf_gb,"=""B17 9QE""",Harborne BHF Charity Shop
+Erdington,bhf_gb,"=""B23 6RS""",Erdington BHF Charity Shop
+Solihull,b_and_m,"=""B37 5UH""",B&M Chelmsley Wood (819) Store
+Minworth,b_and_m,"=""B76 1FG""",B&M Minworth (537) Home Store with Garden Centre
+South Northfield,b_and_m,"=""B31 2NS""",B&M Northfield (260) Store
+Sheldon,b_and_m,"=""B26 3PD""",B&M Sheldon (247) Store
+Highgate Middleway,dunelm_gb,"=""B12 0EB""",Birmingham Highgate
+Nottingham,footlocker,"=""NG1 3GD""","Foot Locker in Nottingham: Nottingham, Nottingham | Approved | Own It"
+Milton Keynes,footlocker,"=""MK9 3GA""","Foot Locker in Milton Keynes: Milton Keynes, Milton Keynes | Approved | Own It"
+Romford,footlocker,"=""RM1 3RL""","Foot Locker in Romford: Romford, Havering | Approved | Own It"
+Birmingham,footlocker,"=""B5 4DA""","Foot Locker in Birmingham: Birmingham, Birmingham | Approved | Own It"
+Birmingham,game_gb,"=""B24 9FP""",GAME Birmingham Fort
+Yardley,game_gb,"=""B26 1AD""",GAME Yardley Lite
+Selly Oak,game_gb,"=""B29 6SJ""",GAME Selly Oak
+Kent,iceland_foods,"=""ME7 1AQ""",Iceland
+unknown,iceland_foods,"=""ME8 0PU""",Iceland
+Sheerness,iceland_foods,"=""ME12 1UB""",Iceland
+Cornwall,iceland_foods,"=""PL31 2HT""",Iceland
+Sutton Coldfield,iceland_foods,"=""B72 1QL""",Iceland
+Cleveland,iceland_foods,"=""TS23 2NB""",Iceland
+Surrey,iceland_foods,"=""TW20 9HP""",Iceland
+Small Heath,kwik_fit_gb,"=""B10 0UA""",Kwik Fit - Birmingham - Small Heath
+unknown,londis_gb,"=""B30 3JX""",Londis Kings Norton
+Dudley,londis_gb,"=""DY1 2EQ""",Londis PAM SUPERMARKET
+Birmingham,o2_gb,"=""B2 4RQ""",O2 Shop Birmingham - New Street
+West Bromwich,o2_gb,"=""B70 7PP""",O2 Shop West Bromwich
+Dudley,o2_gb,"=""DY5 1SY""",O2 Shop Dudley - Merry Hill
+Nottingham,petsathome_gb,"=""NG4 2PA""",Nottingham Netherfield
+Birmingham,pizza_express_gb,"=""B17 9QE""",Harborne High Street
+Aberbargoed,premier_gb,"=""CF81 9BW""",Premier Premier Aberbargoed
+Chelmsley Wood,premier_gb,"=""B37 6SD""",Premier Lingham Supermarket
+Merthyr Tydfil,premier_gb,"=""CF47 9SB""",Premier Gurnos Stores
+Castle Bromwich,premier_gb,"=""B34 6BP""",Premier Friends Convenience Store
+Edgbaston,premier_gb,"=""B15 1LA""",Premier Edgbaston
+Abercynon,premier_gb,"=""CF45 4ND""",Premier Diya Convenience Store
+Oldbury,premier_gb,"=""B68 8LF""",Premier Causeway Wines
+Bridgend,premier_gb,"=""CF32 9YN""",Premier Bryncethin Stores
+Nr Aberdare,premier_gb,"=""CF44 6BL""",Premier B A N C Convenience Store
+Tonypandy,premier_gb,"=""CF40 1TF""",Premier Aubrey Road General Stores
+Treorchy,premier_gb,"=""CF42 6BB""",Premier ANH Stores
+Kings Heath,premier_gb,"=""B14 5HH""",Premier Alcester Conv Store
+Merthyr Tydfill,premier_gb,"=""CF48 3HB""",Premier R&L Stores
+Yardley,premier_gb,"=""B26 2AS""",Premier Mr. News Convenience Store
+Aberdare,premier_gb,"=""CF44 8LP""",Premier KTA General Store
+Kings Norton,premier_gb,"=""B38 8RU""","Premier The Green Post Office & Convenience Store,"
+Solihull,premier_gb,"=""B14 4LJ""",Premier Thatshna Convenience
+"Wharfdale Road, Tyseley",sig_roofing_gb,"=""B11 2FE""",SIG Roofing Birmingham Tyseley
+Birmingham,specsavers,"=""B35 6HB""",Castle Vale Sainsbury's
+Northfield,specsavers,"=""B31 2NN""",Birmingham - Northfield
+Acocks Green,specsavers,"=""B27 6BH""",Acocks Green
+Harborne,specsavers,"=""B17 9NN""",Harborne
+Yardley,specsavers,"=""B25 8UJ""",Yardley
+Blackheath,specsavers,"=""B65 0DX""",Blackheath
+Erdington,specsavers,"=""B23 6RS""",Birmingham - Erdington
+Sutton Coldfield,specsavers,"=""B74 2UG""",Mere Green
+Selly Oak,timpson_gb,"=""B29 6SN""","Selly Oak, Sainsbury's"
+KENT,visa,"=""ME7 1RZ""",unknown
+LONGBRIDGE,visa,"=""B31 2UQ""",unknown
+HALESOWEN,visa,"=""B63 3UD""",unknown
+QUINTON,visa,"=""B32 1EG""",unknown
+EDGBASTON,visa,"=""B15 3AA""",unknown
+BIRMINGHAM,visa,"=""B5 4TP""",unknown
+BULLRING,visa,"=""B5 4BA""",unknown
+ST PHILIPS PLACE,visa,"=""B3 2RD""",unknown
+WHITEHEATH GATE,visa,"=""B65 9JG""",unknown
+BUCKLAND END,visa,"=""B34 6EA""",unknown
+PERRY BARR,visa,"=""B42 1AA""",unknown
+West Bromwich,well_gb,"=""B70 0RT""",Well Pharmacy
+Shard End,well_gb,"=""B34 7BP""",Well Pharmacy
+Hall Green,well_gb,"=""B28 8BG""",Well Pharmacy
+Great Barr,well_gb,"=""B42 1TQ""",Well Pharmacy
+Acocks Green,well_gb,"=""B27 7RR""",Well Pharmacy
+BIRMINGHAM,williamhill_gb,"=""B14 6EB""",William Hill
+EGHAM,williamhill_gb,"=""TW20 9HP""",William Hill
+BILLINGHAM,williamhill_gb,"=""TS23 3PF""",William Hill
+RAINHAM,williamhill_gb,"=""RM13 7PP""",William Hill
+SHERINGHAM,williamhill_gb,"=""NR26 8RF""",William Hill

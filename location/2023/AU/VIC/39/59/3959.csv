@@ -1,9 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-RED0010614,australia_post_au,,,WALKERVILLE NORTH,VIC,,AU,,,,Australia Post,Q1142936
-363063_PO,australia_post_au,SANDY POINT CPA,,SANDY POINT,VIC,,AU,+61 3 5684 1362,,,Australia Post,Q1142936
-RED0010618,australia_post_au,,,SANDY POINT,VIC,,AU,,,,Australia Post,Q1142936
-RED0010619,australia_post_au,,,WARATAH BAY,VIC,,AU,,,,Australia Post,Q1142936
-RED0010617,australia_post_au,,,FISH CREEK,VIC,,AU,,,,Australia Post,Q1142936
-332531_PO,australia_post_au,FISH CREEK LPO,,FISH CREEK,VIC,,AU,+61 3 5683 2461,,,Australia Post,Q1142936
-1089,bp,BP OPT FISH CREEK (LEONGATHA),,FISH CREEK,VIC,,AU,+61 3 5683 2521,,24/7,BP,Q152057
-3480,ray_white_au_nz,Ray White Sandy Point,,Sandy Point,Victoria,,AU,,raywhitesandypoint.com.au,,Ray White,Q81077729
+RED0010614,australia_post_au,,,WALKERVILLE NORTH,VIC,3959,AU,,,,Australia Post,Q1142936
+363063_PO,australia_post_au,SANDY POINT CPA,,SANDY POINT,VIC,3959,AU,+61 3 5684 1362,,,Australia Post,Q1142936
+RED0010618,australia_post_au,,,SANDY POINT,VIC,3959,AU,,,,Australia Post,Q1142936
+RED0010619,australia_post_au,,,WARATAH BAY,VIC,3959,AU,,,,Australia Post,Q1142936
+RED0010617,australia_post_au,,,FISH CREEK,VIC,3959,AU,,,,Australia Post,Q1142936
+332531_PO,australia_post_au,FISH CREEK LPO,,FISH CREEK,VIC,3959,AU,+61 3 5683 2461,,,Australia Post,Q1142936
+1089,bp,BP OPT FISH CREEK (LEONGATHA),,FISH CREEK,VIC,3959,AU,+61 3 5683 2521,,24/7,BP,Q152057
+3480,ray_white_au_nz,Ray White Sandy Point,,Sandy Point,Victoria,3959,AU,,raywhitesandypoint.com.au,,Ray White,Q81077729

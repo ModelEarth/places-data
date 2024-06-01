@@ -1,22 +1,26 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-131944,bluerhino,Speedway #8081,,Hagerstown,IN,,US,+1 765-489-4171,,,Blue Rhino,Q65681213
-67826,citi,ATM PERFECT CIRCLE CU,,Richmond,IN,,US,,,,Citibank,Q857063
-83762,citi,ATM THREE RIVERS FEDERAL CREDIT UNION,,Hagerstown,IN,,US,,,,Citibank,Q857063
-77806,citi,ATM Speedway,,Hagerstown,IN,,US,,,,Citibank,Q857063
-80486,citi,ATM SPEEDWAY 8081,,Hagerstown,IN,,US,,,,Citibank,Q857063
-,credit_union_us,3Rivers FCU,,Hagerstown,IN,,US,+1 765-489-4011,,Mo-Th 08:00-04:00; Fr 08:00-05:00; Sa 08:00-12:00,,
-https://www.edwardjones.com/us-en/financial-advisor/kenny-teague,edwardjones,Kenny Teague,,Hagerstown,IN,,US,+1 765-489-5019,https://www.edwardjones.com/us-en/financial-advisor/kenny-teague,,Edward Jones,Q5343830
-https://restaurants.subway.com/#14909435,subway,Subway,,Hagerstown Wayne,IN,,US,+1 765-489-4244,https://restaurants.subway.com/united-states/in/hagerstown/325-e-main-st,Mo-Fr 08:00-21:00; Sa-Su 09:00-21:00,Subway,Q244457
-1365940,usps,HAGERSTOWN,,HAGERSTOWN,IN,,US,+1 765-489-5242,,"Mo-Fr 08:30-12:30,13:30-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
-4734600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,10 W MAIN ST,HAGERSTOWN,IN,,US,,,,United States Postal Service,Q668687
-4734600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,10 W MAIN ST,HAGERSTOWN,IN,,US,,,,United States Postal Service,Q668687
-4734600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,10 W MAIN ST,HAGERSTOWN,IN,,US,,,,United States Postal Service,Q668687
-,visa,,,HAGERSTOWN,IN,,US,,,,,
-,visa,,,HAGERSTOWN,IN,,US,,,,,
-,visa,,,HAGERTOWN,IN,,US,,,,,
-,visa,,,HAGERSTOWN,IN,,US,,,,,
-,visa,,,HAGERSTOWN,IN,,US,,,,,
-,visa,,,HAGERSTOWN,IN,,US,,,,,
-,visa,,,HAGERSTOWN,IN,,US,,,,,
-,visa,,,HAGERSTOWN,IN,,US,,,,,
-,visa,,,HAGERSTOWN,IN,,US,,,,,
+131944,bluerhino,Speedway #8081,,Hagerstown,IN,47346,US,+1 765-489-4171,,,Blue Rhino,Q65681213
+67826,citi,ATM PERFECT CIRCLE CU,,Richmond,IN,47346,US,,,,Citibank,Q857063
+83762,citi,ATM THREE RIVERS FEDERAL CREDIT UNION,,Hagerstown,IN,47346,US,,,,Citibank,Q857063
+77806,citi,ATM Speedway,,Hagerstown,IN,47346,US,,,,Citibank,Q857063
+80486,citi,ATM SPEEDWAY 8081,,Hagerstown,IN,47346,US,,,,Citibank,Q857063
+,credit_union_us,3Rivers FCU,,Hagerstown,IN,47346,US,+1 765-489-4011,,Mo-Th 08:00-04:00; Fr 08:00-05:00; Sa 08:00-12:00,,
+16446,dollar_general,Dollar General,,Hagerstown,IN,47346,US,+1 317-643-7985,https://www.dollargeneral.com/store-directory/in/hagerstown/16446,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://www.edwardjones.com/us-en/financial-advisor/kenny-teague,edwardjones,Kenny Teague,,Hagerstown,IN,47346,US,+1 765-489-5019,https://www.edwardjones.com/us-en/financial-advisor/kenny-teague,,Edward Jones,Q5343830
+12988216,shell,405 E MAIN ST,,HAGERSTOWN,IN,47346,US,+1 765-530-8135,https://find.shell.com/us/fuel/12988216-405-e-main-st,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14909435,subway,Subway,,Hagerstown Wayne,IN,47346,US,+1 765-489-4244,https://restaurants.subway.com/united-states/in/hagerstown/325-e-main-st,Mo-Fr 08:00-21:00; Sa-Su 09:00-21:00,Subway,Q244457
+1365940,usps,HAGERSTOWN,,HAGERSTOWN,IN,47346,US,+1 765-489-5242,,"Mo-Fr 08:30-12:30,13:30-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
+4734600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,10 W MAIN ST,HAGERSTOWN,IN,47346,US,,,,United States Postal Service,Q668687
+4734600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,10 W MAIN ST,HAGERSTOWN,IN,47346,US,,,,United States Postal Service,Q668687
+4734600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,10 W MAIN ST,HAGERSTOWN,IN,47346,US,,,,United States Postal Service,Q668687
+,visa,,,HAGERSTOWN,IN,47346,US,,,,,
+,visa,,,HAGERSTOWN,IN,47346,US,,,,,
+,visa,,,HAGERTOWN,IN,47346,US,,,,,
+,visa,,,HAGERSTOWN,IN,47346,US,,,,,
+,visa,,,HAGERSTOWN,IN,47346,US,,,,,
+,visa,,,HAGERSTOWN,IN,47346,US,,,,,
+,visa,,,HAGERSTOWN,IN,47346,US,,,,,
+,visa,,,HAGERSTOWN,IN,47346,US,,,,,
+,visa,,,HAGERSTOWN,IN,47346,US,,,,,
+,visa,,,HAGERSTOWN,IN,47346,US,,,,,
+c84cd3663c2638469f11d4d859e4b051,western_union,DOLLAR GENERAL #16446,,Hagerstown,IN,47346,US,+1 317-643-7985,https://location.westernunion.com/us/in/hagerstown/c84cd3663c2638469f11d4d859e4b051,Mo-Su 08:00-22:00,Western Union,Q861042

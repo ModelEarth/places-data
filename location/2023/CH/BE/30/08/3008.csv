@@ -1,10 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-5997555,dunkin_ch,Dunkin' Bern Welle 7,"Welle 7, Schanzenstrasse 5, 3008 Bern, Switzerland",Bern,Bern,,CH,,,Mo-Fr 10:00-20:00; Sa 10:00-18:00,Dunkin',Q847743
-1474,starbucks_eu,Bubenbergplatz,"Laupenstrasse 1, 3008 Bern",Bern,Bern,,CH,+41 43 421 42 48,,,Starbucks,Q37158
-https://restaurants.subway.com/#14924741,subway,Subway,,Bern,BE,,CH,+41 31 382 50 00,https://restaurants.subway.com/fr/suisse/bern/zentrum-europaplatz-1,Mo-Fr 10:30-21:00; Sa 11:30-21:00; Su 16:00-21:00,Subway,Q244457
-1759,swing_kitchen,Swing Kitchen Bern,,Bern,Bern,,CH,,https://www.swingkitchen.com/standorte/swing-kitchen-bern/,,Swing Kitchen,Q116943226
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
+5997555,dunkin_ch,Dunkin' Bern Welle 7,"Welle 7, Schanzenstrasse 5, 3008 Bern, Switzerland",Bern,Bern,3008,CH,,,Mo-Fr 10:00-20:00; Sa 10:00-18:00,Dunkin',Q847743
+1474,starbucks_eu,Bubenbergplatz,"Laupenstrasse 1, 3008 Bern",Bern,Bern,3008,CH,+41 43 421 42 48,,,Starbucks,Q37158
+https://restaurants.subway.com/#14924741,subway,Subway,,Bern,BE,3008,CH,+41 31 382 50 00,https://restaurants.subway.com/fr/suisse/bern/zentrum-europaplatz-1,Mo-Fr 10:30-21:00; Sa 11:30-21:00; Su 16:00-21:00,Subway,Q244457
+1759,swing_kitchen,Swing Kitchen Bern,,Bern,Bern,3008,CH,,https://www.swingkitchen.com/standorte/swing-kitchen-bern/,,Swing Kitchen,Q116943226
+,visa,,,BERN,BE,3008,CH,,,,,
+,visa,,,BERN,BE,3008,CH,,,,,
+,visa,,,BERN,BE,3008,CH,,,,,
+,visa,,,BERN,BE,3008,CH,,,,,
+,visa,,,BERN,BE,3008,CH,,,,,

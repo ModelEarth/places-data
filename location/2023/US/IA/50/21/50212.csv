@@ -1,11 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-202461,bluerhino,CASEY'S GENERAL STORE #2448,,OGDEN,IA,,US,+1 515-275-3132,,,Blue Rhino,Q65681213
-67590,citi,ATM PEOPLES BANK,,Ogden,IA,,US,,,,Citibank,Q857063
-86090,citi,ATM VISIONBANK,,Ogden,IA,,US,,,,Citibank,Q857063
-https://local.fedex.com/#25234396,fedex,,,Ogden,IA,,US,+1 800-463-3339,https://local.fedex.com/en-us/ia/ogden/amwbd,,FedEx,Q459477
-1375922,usps,OGDEN,,OGDEN,IA,,US,+1 515-275-2747,,"Mo-Fr 08:15-13:00,14:00-16:30; Sa 08:30-10:00",United States Postal Service,Q668687
-5021200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,202 SW 4TH ST,OGDEN,IA,,US,,,,United States Postal Service,Q668687
-5021200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,202 SW 4TH ST,OGDEN,IA,,US,,,,United States Postal Service,Q668687
-5021200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,202 SW 4TH ST,OGDEN,IA,,US,,,,United States Postal Service,Q668687
-,visa,,,OGDEN,IA,,US,,,,,
-,visa,,,OGDEN,IA,,US,,,,,
+202461,bluerhino,CASEY'S GENERAL STORE #2448,,OGDEN,IA,50212,US,+1 515-275-3132,,,Blue Rhino,Q65681213
+67590,citi,ATM PEOPLES BANK,,Ogden,IA,50212,US,,,,Citibank,Q857063
+86090,citi,ATM VISIONBANK,,Ogden,IA,50212,US,,,,Citibank,Q857063
+19567,dollar_general,Dollar General,,Ogden,IA,50212,US,+1 563-219-7345,https://www.dollargeneral.com/store-directory/ia/ogden/19567,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25234396,fedex,,,Ogden,IA,50212,US,+1 800-463-3339,https://local.fedex.com/en-us/ia/ogden/amwbd,,FedEx,Q459477
+1375922,usps,OGDEN,,OGDEN,IA,50212,US,+1 515-275-2747,,"Mo-Fr 08:15-13:00,14:00-16:30; Sa 08:30-10:00",United States Postal Service,Q668687
+5021200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,202 SW 4TH ST,OGDEN,IA,50212,US,,,,United States Postal Service,Q668687
+5021200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,202 SW 4TH ST,OGDEN,IA,50212,US,,,,United States Postal Service,Q668687
+5021200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,202 SW 4TH ST,OGDEN,IA,50212,US,,,,United States Postal Service,Q668687
+,visa,,,OGDEN,IA,50212,US,,,,,
+,visa,,,OGDEN,IA,50212,US,,,,,
+,visa,,,OGDEN,IA,50212,US,,,,,
+,visa,,,OGDEN,IA,50212,US,,,,,
+3f6f3ff70a69b913fc123ca27b0071cf,western_union,DOLLAR GENERAL #19567,,Ogden,IA,50212,US,+1 563-219-7345,https://location.westernunion.com/us/ia/ogden/3f6f3ff70a69b913fc123ca27b0071cf,Mo-Su 08:00-22:00,Western Union,Q861042

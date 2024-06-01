@@ -1,13 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-158757,bluerhino,Paxton Grocery and Meats #9573,,Paxton,NE,,US,+1 308-239-4215,,,Blue Rhino,Q65681213
-66812,citi,ATM Oles Big Game Steakhouse,,Paxton,NE,,US,,,,Citibank,Q857063
-1377011,usps,PAXTON,,PAXTON,NE,,US,+1 308-239-4515,,"Mo-Fr 07:30-11:30,12:30-14:30; Sa 09:00-10:30",United States Postal Service,Q668687
-6915500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,107 N OAK ST,PAXTON,NE,,US,,,,United States Postal Service,Q668687
-6915500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,107 N OAK ST,PAXTON,NE,,US,,,,United States Postal Service,Q668687
-6915500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,107 N OAK ST,PAXTON,NE,,US,,,,United States Postal Service,Q668687
-,visa,,,PAXTON,NE,,US,,,,,
-,visa,,,PAXTON,NE,,US,,,,,
-,visa,,,PAXTON,NE,,US,,,,,
-,visa,,,PAXTON,NE,,US,,,,,
-,visa,,,PAXTON,NE,,US,,,,,
-,visa,,,PAXTON,NE,,US,,,,,
+158757,bluerhino,Paxton Grocery and Meats #9573,,Paxton,NE,69155,US,+1 308-239-4215,,,Blue Rhino,Q65681213
+66812,citi,ATM Oles Big Game Steakhouse,,Paxton,NE,69155,US,,,,Citibank,Q857063
+10006637,shell,851 I 80 & PAXTON ROAD,,PAXTON,NE,69155,US,+1 308-239-4510,https://find.shell.com/us/fuel/10006637-851-i-80-paxton-road,24/7,Shell,Q110716465
+1377011,usps,PAXTON,,PAXTON,NE,69155,US,+1 308-239-4515,,"Mo-Fr 07:30-11:30,12:30-14:30; Sa 09:00-10:30",United States Postal Service,Q668687
+6915500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,107 N OAK ST,PAXTON,NE,69155,US,,,,United States Postal Service,Q668687
+6915500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,107 N OAK ST,PAXTON,NE,69155,US,,,,United States Postal Service,Q668687
+6915500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,107 N OAK ST,PAXTON,NE,69155,US,,,,United States Postal Service,Q668687
+,visa,,,PAXTON,NE,69155,US,,,,,
+,visa,,,PAXTON,NE,69155,US,,,,,
+,visa,,,PAXTON,NE,69155,US,,,,,
+,visa,,,PAXTON,NE,69155,US,,,,,
+,visa,,,PAXTON,NE,69155,US,,,,,
+,visa,,,PAXTON,NE,69155,US,,,,,

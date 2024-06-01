@@ -1,10 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DE002006,aldi_nord_de,ALDI Nord,,Solingen,Nordrhein-Westfalen,,DE,+49 800 7234870,,Mo-Sa 07:00-21:00,ALDI Nord,Q41171373
-10003292,edeka_de,"EDEKA Solingen, Focher Straße",,Solingen,Nordrhein-Westfalen,,DE,+49 212 38085814,https://www.edeka.de/eh/rhein-ruhr/edeka-solingen-focher-straße-focher-straße-31/index.jsp,Mo-Sa 07:00-22:00,EDEKA,Q701755
-12393,edeka_de,EDEKA WODARZ,,SOLINGEN-WALD,Nordrhein-Westfalen,,DE,+49 212 313772,https://www.edeka.de/eh/rhein-ruhr/edeka-wodarz-friedrich-ebert-str.-95/index.jsp,Mo-Sa 07:00-20:00,EDEKA,Q701755
-9039,netto_de,Netto Marken-Discount,,Solingen,Nordrhein-Westfalen,,DE,,https://www.netto-online.de/filialen/solingen/altenhofer-straße-1/9039,Mo-Sa 07:00-22:00,Netto Marken-Discount,Q879858
-2916,orlen,STAR Tankstelle 680,,Solingen,North Rhine-Westphalia,,DE,+49 212 335144,,,star,Q109930371
-10025765,shell,"SOLINGEN, FOCHERSTR.65.",,SOLINGEN WALD,Nordrhein-Westfalen,,DE,+49 212 530807,https://find.shell.com/de/fuel/10025765-solingen-focherstr-65,,Shell,Q110716465
-https://restaurants.subway.com/#14927175,subway,Subway,,Solingen,NW,,DE,+49 212 1392102,https://restaurants.subway.com/de/deutschland/nw/solingen/focher-straße-48,Mo-Th 09:00-22:00; Fr 09:00-23:00; Sa 09:30-22:00; Su 11:00-22:00,Subway,Q244457
-,visa,,,SOLINGEN,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,SOLINGEN,NORDRHEIN-WESTFALEN,,DE,,,,,
+DE002006,aldi_nord_de,ALDI Nord,,Solingen,Nordrhein-Westfalen,42719,DE,+49 800 7234870,,Mo-Sa 07:00-21:00,ALDI Nord,Q41171373
+10003292,edeka_de,"EDEKA Solingen, Focher Straße",,Solingen,Nordrhein-Westfalen,42719,DE,+49 212 38085814,https://www.edeka.de/eh/rhein-ruhr/edeka-solingen-focher-straße-focher-straße-31/index.jsp,Mo-Sa 07:00-22:00,EDEKA,Q701755
+12393,edeka_de,EDEKA WODARZ,,SOLINGEN-WALD,Nordrhein-Westfalen,42719,DE,+49 212 313772,https://www.edeka.de/eh/rhein-ruhr/edeka-wodarz-friedrich-ebert-str.-95/index.jsp,Mo-Sa 07:00-20:00,EDEKA,Q701755
+9039,netto_de,Netto Marken-Discount,,Solingen,Nordrhein-Westfalen,42719,DE,,https://www.netto-online.de/filialen/solingen/altenhofer-straße-1/9039,Mo-Sa 07:00-22:00,Netto Marken-Discount,Q879858
+2916,orlen,STAR Tankstelle 680,,Solingen,North Rhine-Westphalia,42719,DE,+49 212 335144,,,star,Q109930371
+10025765,shell,"SOLINGEN, FOCHERSTR.65.",,SOLINGEN WALD,Nordrhein-Westfalen,42719,DE,+49 212 530807,https://find.shell.com/de/fuel/10025765-solingen-focherstr-65,,Shell,Q110716465
+https://restaurants.subway.com/#14927175,subway,Subway,,Solingen,NW,42719,DE,+49 212 1392102,https://restaurants.subway.com/de/deutschland/nw/solingen/focher-straße-48,Mo-Th 09:00-22:00; Fr 09:00-23:00; Sa 09:30-22:00; Su 11:00-22:00,Subway,Q244457
+,visa,,,SOLINGEN,NORDRHEIN-WESTFALEN,42719,DE,,,,,
+,visa,,,SOLINGEN,NORDRHEIN-WESTFALEN,42719,DE,,,,,

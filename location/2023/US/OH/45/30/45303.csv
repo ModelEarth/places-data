@@ -1,14 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-204057,bluerhino,CASEY'S GENERAL STORE #3551,,ANSONIA,OH,,US,+1 937-337-0043,,,Blue Rhino,Q65681213
-0522446400,sunoco_us,Sunoco,,ANSONIA,OH,,US,+1 937-337-5661,,Mo-Su 05:00-23:00,Sunoco,Q1423218
-1353141,usps,ANSONIA,,ANSONIA,OH,,US,+1 937-337-7571,,"Mo-Fr 09:00-12:00,13:00-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
-4530300001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,112 N MAIN ST,ANSONIA,OH,,US,,,,United States Postal Service,Q668687
-4530300004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,112 N MAIN ST,ANSONIA,OH,,US,,,,United States Postal Service,Q668687
-4530300006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,112 N MAIN ST,ANSONIA,OH,,US,,,,United States Postal Service,Q668687
-,visa,,,ANSONIA,OH,,US,,,,,
-,visa,,,ANSONIO,OH,,US,,,,,
-,visa,,,ANSONIA,OH,,US,,,,,
-,visa,,,ANSONIA,OH,,US,,,,,
-,visa,,,ANSONIA,OH,,US,,,,,
-,visa,,,ANSONIA,OH,,US,,,,,
-,visa,,,ANSONIA,OH,,US,,,,,
+204057,bluerhino,CASEY'S GENERAL STORE #3551,,ANSONIA,OH,45303,US,+1 937-337-0043,,,Blue Rhino,Q65681213
+12319,dollar_general,Dollar General,,Ansonia,OH,45303,US,+1 937-985-8795,https://www.dollargeneral.com/store-directory/oh/ansonia/12319,Mo-Su 07:00-21:00,Dollar General,Q145168
+0522446400,sunoco_us,Sunoco,,ANSONIA,OH,45303,US,+1 937-337-5661,,Mo-Su 05:00-23:00,Sunoco,Q1423218
+1353141,usps,ANSONIA,,ANSONIA,OH,45303,US,+1 937-337-7571,,"Mo-Fr 09:00-12:00,13:00-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
+4530300001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,112 N MAIN ST,ANSONIA,OH,45303,US,,,,United States Postal Service,Q668687
+4530300004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,112 N MAIN ST,ANSONIA,OH,45303,US,,,,United States Postal Service,Q668687
+4530300006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,112 N MAIN ST,ANSONIA,OH,45303,US,,,,United States Postal Service,Q668687
+,visa,,,ANSONIA,OH,45303,US,,,,,
+,visa,,,ANSONIO,OH,45303,US,,,,,
+,visa,,,ANSONIA,OH,45303,US,,,,,
+,visa,,,ANSONIA,OH,45303,US,,,,,
+,visa,,,ANSONIA,OH,45303,US,,,,,
+,visa,,,ANSONIA,OH,45303,US,,,,,
+,visa,,,ANSONIA,OH,45303,US,,,,,
+112c28fad50c9aeefddb98b38c6a5484,western_union,DOLLAR GENERAL #12319,,Ansonia,OH,45303,US,+1 937-985-8795,https://location.westernunion.com/us/oh/ansonia/112c28fad50c9aeefddb98b38c6a5484,Mo-Fr 07:00-21:00; Sa-Su 07:00-22:00,Western Union,Q861042

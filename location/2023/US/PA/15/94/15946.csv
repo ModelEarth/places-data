@@ -1,29 +1,34 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-180885,bluerhino,Family Dollar #01955,,Portage,PA,,US,+1 814-691-6123,,,Blue Rhino,Q65681213
-221329,bluerhino,Dollar General #2550,,PORTAGE,PA,,US,+1 814-713-1740,,,Blue Rhino,Q65681213
-205908,bluerhino,Rite Aid #01549,,Portage,PA,,US,+1 814-736-4323,,,Blue Rhino,Q65681213
-13801,chevrolet,PORTAGE CHEVROLET,,portage,PA,,US,+1 814-736-9686,https://www.portagechevroletbuick.com,Mo-Fr 09:00-19:00; Sa 09:00-17:00,Chevrolet,Q29570
-68032,citi,ATM PNC AT SHEETZ,,Portage,PA,,US,,,,Citibank,Q857063
-73543,citi,ATM Rite Aid,,Portage,PA,,US,,,,Citibank,Q857063
-01549,rite_aid_us,Rite Aid #01549 Portage,,Portage,PA,,US,+1 814-736-4323,https://locations2.riteaid.com.yext-cdn.com/pa/portage/630-main-st.html,Mo-Fr 09:00-21:00; Sa-Su 09:00-18:00,Rite Aid,Q3433273
-https://restaurants.subway.com/#14916363,subway,Subway,,Portage Cambria,PA,,US,+1 814-736-8460,https://restaurants.subway.com/united-states/pa/portage/115-main-st,Mo-Su 09:00-21:00,Subway,Q244457
-1378131,usps,PORTAGE,,PORTAGE,PA,,US,+1 814-736-4040,,Mo-Fr 08:30-16:30; Sa 08:30-12:00,United States Postal Service,Q668687
-1594600015,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1046 WASHINGTON AVE,PORTAGE,PA,,US,,,,United States Postal Service,Q668687
-1594600010,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,600 MAIN ST,PORTAGE,PA,,US,,,,United States Postal Service,Q668687
-1594600016,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,600 MAIN ST,PORTAGE,PA,,US,,,,United States Postal Service,Q668687
-1594600018,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,600 MAIN ST,PORTAGE,PA,,US,,,,United States Postal Service,Q668687
-1594600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,816 GILLESPIE AVE,PORTAGE,PA,,US,,,,United States Postal Service,Q668687
-1594600004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1100 JOHNSON AVE,PORTAGE,PA,,US,,,,United States Postal Service,Q668687
-,visa,,,PORTAGE,PA,,US,,,,,
-,visa,,,PORTAGE,PA,,US,,,,,
-,visa,,,PORTAGE,PA,,US,,,,,
-,visa,,,PORTAGE,PA,,US,,,,,
-,visa,,,PORTAGE,PA,,US,,,,,
-,visa,,,PORTAGE,PA,,US,,,,,
-,visa,,,PORTAGE,PA,,US,,,,,
-,visa,,,PORTAGE,PA,,US,,,,,
-,visa,,,PORTAGE,PA,,US,,,,,
-,visa,,,PORTAGE,PA,,US,,,,,
-,visa,,,PORTAGE,PA,,US,,,,,
-,visa,,,PORTAGE,PA,,US,,,,,
-,visa,,,PORTAGE,PA,,US,,,,,
+180885,bluerhino,Family Dollar #01955,,Portage,PA,15946,US,+1 814-691-6123,,,Blue Rhino,Q65681213
+221329,bluerhino,Dollar General #2550,,PORTAGE,PA,15946,US,+1 814-713-1740,,,Blue Rhino,Q65681213
+205908,bluerhino,Rite Aid #01549,,Portage,PA,15946,US,+1 814-736-4323,,,Blue Rhino,Q65681213
+13801,chevrolet,PORTAGE CHEVROLET,,portage,PA,15946,US,+1 814-736-9686,https://www.portagechevroletbuick.com,Mo-Fr 09:00-19:00; Sa 09:00-17:00,Chevrolet,Q29570
+68032,citi,ATM PNC AT SHEETZ,,Portage,PA,15946,US,,,,Citibank,Q857063
+73543,citi,ATM Rite Aid,,Portage,PA,15946,US,,,,Citibank,Q857063
+2550,dollar_general,Dollar General,,Portage,PA,15946,US,+1 814-713-1740,https://www.dollargeneral.com/store-directory/pa/portage/2550,Mo-Su 08:00-22:00,Dollar General,Q145168
+21955,family_dollar_us,FAMILY DOLLAR #1955,,Portage,PA,15946,US,+1 814-691-6123,https://www.familydollar.com/locations/pa/portage/21955/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+01549,rite_aid_us,Rite Aid #01549 Portage,,Portage,PA,15946,US,+1 814-736-4323,https://locations2.riteaid.com.yext-cdn.com/pa/portage/630-main-st.html,Mo-Fr 09:00-21:00; Sa-Su 09:00-18:00,Rite Aid,Q3433273
+49,sheetz,Sheetz,,PORTAGE,PA,15946,US,+1 814-736-3166,https://orders.sheetz.com/findASheetz/store/49,24/7,Sheetz,Q7492551
+https://restaurants.subway.com/#14916363,subway,Subway,,Portage Cambria,PA,15946,US,+1 814-736-8460,https://restaurants.subway.com/united-states/pa/portage/115-main-st,Mo-Su 09:00-21:00,Subway,Q244457
+2745,true_value_us,Stager True Value,,Portage,PA,15946,US,+1 814-736-4430,http://www.truevalue.com/stagers,,True Value,Q7847545
+1378131,usps,PORTAGE,,PORTAGE,PA,15946,US,+1 814-736-4040,,Mo-Fr 08:30-16:30; Sa 08:30-12:00,United States Postal Service,Q668687
+1594600015,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1046 WASHINGTON AVE,PORTAGE,PA,15946,US,,,,United States Postal Service,Q668687
+1594600010,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,600 MAIN ST,PORTAGE,PA,15946,US,,,,United States Postal Service,Q668687
+1594600016,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,600 MAIN ST,PORTAGE,PA,15946,US,,,,United States Postal Service,Q668687
+1594600018,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,600 MAIN ST,PORTAGE,PA,15946,US,,,,United States Postal Service,Q668687
+1594600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,816 GILLESPIE AVE,PORTAGE,PA,15946,US,,,,United States Postal Service,Q668687
+1594600004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1100 JOHNSON AVE,PORTAGE,PA,15946,US,,,,United States Postal Service,Q668687
+,visa,,,PORTAGE,PA,15946,US,,,,,
+,visa,,,PORTAGE,PA,15946,US,,,,,
+,visa,,,PORTAGE,PA,15946,US,,,,,
+,visa,,,PORTAGE,PA,15946,US,,,,,
+,visa,,,PORTAGE,PA,15946,US,,,,,
+,visa,,,PORTAGE,PA,15946,US,,,,,
+,visa,,,PORTAGE,PA,15946,US,,,,,
+,visa,,,PORTAGE,PA,15946,US,,,,,
+,visa,,,PORTAGE,PA,15946,US,,,,,
+,visa,,,PORTAGE,PA,15946,US,,,,,
+,visa,,,PORTAGE,PA,15946,US,,,,,
+,visa,,,PORTAGE,PA,15946,US,,,,,
+,visa,,,PORTAGE,PA,15946,US,,,,,
+c26f7ca71b39d5d1e61a6430445c9f98,western_union,RITE AID #1549,,Portage,PA,15946,US,+1 814-736-4323,https://location.westernunion.com/us/pa/portage/c26f7ca71b39d5d1e61a6430445c9f98,Mo-Fr 09:00-21:00; Sa 10:00-20:00; Su 10:00-19:00,Western Union,Q861042

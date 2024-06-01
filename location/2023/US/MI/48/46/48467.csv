@@ -1,22 +1,24 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-207312,bluerhino,Port Austin Hardware - DIB #1086,,Port Austin,MI,,US,+1 989-738-7311,,,Blue Rhino,Q65681213
-1378054,usps,PORT AUSTIN,,PORT AUSTIN,MI,,US,+1 989-738-5264,,Mo-Fr 09:00-16:00; Sa 09:00-11:00,United States Postal Service,Q668687
-4846700005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8710 NORTH ST,PORT AUSTIN,MI,,US,,,,United States Postal Service,Q668687
-4846700001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,8710 NORTH ST,PORT AUSTIN,MI,,US,,,,United States Postal Service,Q668687
-4846700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8710 NORTH ST,PORT AUSTIN,MI,,US,,,,United States Postal Service,Q668687
-4846700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8710 NORTH ST,PORT AUSTIN,MI,,US,,,,United States Postal Service,Q668687
-,visa,,,GRINDSTONE CITY,MI,,US,,,,,
-,visa,,,GRINDSTONE CITY,MI,,US,,,,,
-,visa,,,PORT AUSTIN,MI,,US,,,,,
-,visa,,,PORT AUSTIN,MI,,US,,,,,
-,visa,,,PORT AUSTIN,MI,,US,,,,,
-,visa,,,PORT AUSTIN,MI,,US,,,,,
-,visa,,,PORT AUSTIN,MI,,US,,,,,
-,visa,,,PORT AUSTIN,MI,,US,,,,,
-,visa,,,PORT AUSTIN,MI,,US,,,,,
-,visa,,,PORT AUSTIN,MI,,US,,,,,
-,visa,,,PORT AUSTIN,MI,,US,,,,,
-,visa,,,PORT AUSTIN,MI,,US,,,,,
-,visa,,,PORT AUSTIN,MI,,US,,,,,
-,visa,,,PORT AUSTIN,MI,,US,,,,,
-,visa,,,LINDEN,MI,,US,,,,,
+207312,bluerhino,Port Austin Hardware - DIB #1086,,Port Austin,MI,48467,US,+1 989-738-7311,,,Blue Rhino,Q65681213
+18453,dollar_general,Dollar General,,Port Austin,MI,48467,US,+1 989-856-6120,https://www.dollargeneral.com/store-directory/mi/port-austin/18453,Mo-Su 08:00-22:00,Dollar General,Q145168
+1378054,usps,PORT AUSTIN,,PORT AUSTIN,MI,48467,US,+1 989-738-5264,,Mo-Fr 09:00-16:00; Sa 09:00-11:00,United States Postal Service,Q668687
+4846700005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8710 NORTH ST,PORT AUSTIN,MI,48467,US,,,,United States Postal Service,Q668687
+4846700001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,8710 NORTH ST,PORT AUSTIN,MI,48467,US,,,,United States Postal Service,Q668687
+4846700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8710 NORTH ST,PORT AUSTIN,MI,48467,US,,,,United States Postal Service,Q668687
+4846700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8710 NORTH ST,PORT AUSTIN,MI,48467,US,,,,United States Postal Service,Q668687
+,visa,,,GRINDSTONE CITY,MI,48467,US,,,,,
+,visa,,,GRINDSTONE CITY,MI,48467,US,,,,,
+,visa,,,PORT AUSTIN,MI,48467,US,,,,,
+,visa,,,PORT AUSTIN,MI,48467,US,,,,,
+,visa,,,PORT AUSTIN,MI,48467,US,,,,,
+,visa,,,PORT AUSTIN,MI,48467,US,,,,,
+,visa,,,PORT AUSTIN,MI,48467,US,,,,,
+,visa,,,PORT AUSTIN,MI,48467,US,,,,,
+,visa,,,PORT AUSTIN,MI,48467,US,,,,,
+,visa,,,PORT AUSTIN,MI,48467,US,,,,,
+,visa,,,PORT AUSTIN,MI,48467,US,,,,,
+,visa,,,PORT AUSTIN,MI,48467,US,,,,,
+,visa,,,PORT AUSTIN,MI,48467,US,,,,,
+,visa,,,PORT AUSTIN,MI,48467,US,,,,,
+,visa,,,LINDEN,MI,48467,US,,,,,
+6adfde4f62f65cf09036546516d36b10,western_union,DOLLAR GENERAL #18453,,Port Austin,MI,48467,US,+1 989-856-6120,https://location.westernunion.com/us/mi/port-austin/6adfde4f62f65cf09036546516d36b10,Mo-Su 08:00-22:00,Western Union,Q861042

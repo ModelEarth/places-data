@@ -1,49 +1,49 @@
 City,Place Name,Zipcode,Name
-Dunaföldvár,penny,,unknown,PENNY
-Tolna,penny,,unknown,PENNY
-Paks,penny,,unknown,PENNY
-Szekszárd,penny,,unknown,PENNY
-Tamási,penny,,unknown,PENNY
-Dombóvár,penny,,unknown,PENNY
-Bonyhád,penny,,unknown,PENNY
-unknown,pepco,,unknown,Pepco
-DOMBÓVÁR,shell,,unknown,DOMBÓVÁR
-SZEKSZARD,shell,,unknown,SZEKSZARD III.
-DUNAFÖLDVÁR,shell,,unknown,DUNAFÖLDVÁR
-unknown,skoda,,unknown,AutoCity Szekszárd
-DOMBÓVÁR,visa,,unknown,unknown
-DOMBOVAR,visa,,unknown,unknown
-BONYHÁD,visa,,unknown,unknown
-BONYHAD,visa,,unknown,unknown
-DÖBRÖKÖZ,visa,,unknown,unknown
-SZEKSZARD,visa,,unknown,unknown
-TOLNA,visa,,unknown,unknown
-KÖLESD,visa,,unknown,unknown
-TAMÁSI,visa,,unknown,unknown
-IREGSZEMCSE,visa,,unknown,unknown
-PAKS,visa,,unknown,unknown
-DUNAFOLDVAR,visa,,unknown,unknown
-DUNAFÖLDVÁR,visa,,unknown,unknown
-Paks,western_union,,unknown,MAGYAR POSTA ZRT
-Simontornya,western_union,,unknown,MAGYAR POSTA ZRT
-Ozora,western_union,,unknown,MAGYAR POSTA ZRT
-Nagydorog,western_union,,unknown,MAGYAR POSTA ZRT
-Tolna,western_union,,unknown,MAGYAR POSTA ZRT
-Bogyiszlo,western_union,,unknown,MAGYAR POSTA ZRT
-Pincehely,western_union,,unknown,MAGYAR POSTA ZRT
-Ocseny,western_union,,unknown,MAGYAR POSTA ZRT
-Gyoenk,western_union,,unknown,MAGYAR POSTA ZRT
-Szekszard,western_union,,unknown,EXCLUSIVE BEST CHANGE B016
-Tamasi,western_union,,unknown,MAGYAR POSTA ZRT
-Zomba,western_union,,unknown,MAGYAR POSTA ZRT
-Iregszemcse,western_union,,unknown,MAGYAR POSTA ZRT
-Decs,western_union,,unknown,MAGYAR POSTA ZRT
-Bataszek,western_union,,unknown,MAGYAR POSTA ZRT
-Bata,western_union,,unknown,MAGYAR POSTA ZRT
-Bonyhad,western_union,,unknown,EXCLUSIVE BEST CHANGE B011
-Kurd,western_union,,unknown,MAGYAR POSTA ZRT
-Doebroekoez,western_union,,unknown,MAGYAR POSTA ZRT
-Nagymanyok,western_union,,unknown,MAGYAR POSTA ZRT
-Dombovar,western_union,,unknown,EXCLUSIVE BEST CHANGE B019
-Dunafoldvar,western_union,,unknown,MAGYAR POSTA ZRT
-Nagykoros,western_union,,unknown,MAGYAR POSTA ZRT
+Dunaföldvár,penny,"=""7020""",PENNY
+Tolna,penny,"=""7130""",PENNY
+Paks,penny,"=""7030""",PENNY
+Szekszárd,penny,"=""7100""",PENNY
+Tamási,penny,"=""7090""",PENNY
+Dombóvár,penny,"=""7200""",PENNY
+Bonyhád,penny,"=""7150""",PENNY
+unknown,pepco,unknown,Pepco
+DOMBÓVÁR,shell,"=""7200""",DOMBÓVÁR
+SZEKSZARD,shell,"=""7100""",SZEKSZARD III.
+DUNAFÖLDVÁR,shell,"=""7020""",DUNAFÖLDVÁR
+unknown,skoda,"=""7100""",AutoCity Szekszárd
+DOMBÓVÁR,visa,"=""7200""",unknown
+DOMBOVAR,visa,"=""7200""",unknown
+BONYHÁD,visa,"=""7150""",unknown
+BONYHAD,visa,"=""7150""",unknown
+DÖBRÖKÖZ,visa,"=""7228""",unknown
+SZEKSZARD,visa,"=""7100""",unknown
+TOLNA,visa,"=""7130""",unknown
+KÖLESD,visa,"=""7052""",unknown
+TAMÁSI,visa,"=""7090""",unknown
+IREGSZEMCSE,visa,"=""7095""",unknown
+PAKS,visa,"=""7030""",unknown
+DUNAFOLDVAR,visa,"=""7020""",unknown
+DUNAFÖLDVÁR,visa,"=""7020""",unknown
+Paks,western_union,"=""7030""",MAGYAR POSTA ZRT
+Simontornya,western_union,"=""7081""",MAGYAR POSTA ZRT
+Ozora,western_union,"=""7086""",MAGYAR POSTA ZRT
+Nagydorog,western_union,"=""7044""",MAGYAR POSTA ZRT
+Tolna,western_union,"=""7130""",MAGYAR POSTA ZRT
+Bogyiszlo,western_union,"=""7132""",MAGYAR POSTA ZRT
+Pincehely,western_union,"=""7084""",MAGYAR POSTA ZRT
+Ocseny,western_union,"=""7143""",MAGYAR POSTA ZRT
+Gyoenk,western_union,"=""7064""",MAGYAR POSTA ZRT
+Szekszard,western_union,"=""7100""",EXCLUSIVE BEST CHANGE B016
+Tamasi,western_union,"=""7090""",MAGYAR POSTA ZRT
+Zomba,western_union,"=""7173""",MAGYAR POSTA ZRT
+Iregszemcse,western_union,"=""7095""",MAGYAR POSTA ZRT
+Decs,western_union,"=""7144""",MAGYAR POSTA ZRT
+Bataszek,western_union,"=""7140""",MAGYAR POSTA ZRT
+Bata,western_union,"=""7149""",MAGYAR POSTA ZRT
+Bonyhad,western_union,"=""7150""",EXCLUSIVE BEST CHANGE B011
+Kurd,western_union,"=""7226""",MAGYAR POSTA ZRT
+Doebroekoez,western_union,"=""7228""",MAGYAR POSTA ZRT
+Nagymanyok,western_union,"=""7355""",MAGYAR POSTA ZRT
+Dombovar,western_union,"=""7200""",EXCLUSIVE BEST CHANGE B019
+Dunafoldvar,western_union,"=""7021""",MAGYAR POSTA ZRT
+Nagykoros,western_union,"=""2751""",MAGYAR POSTA ZRT

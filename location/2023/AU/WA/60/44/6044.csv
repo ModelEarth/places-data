@@ -1,9 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-RED0000001,australia_post_au,,,NILGEN,WA,,AU,,,,Australia Post,Q1142936
-614811_PO,australia_post_au,NILGEN CPA,,NILGEN,WA,,AU,+61 131318,,,Australia Post,Q1142936
-660738_PO,australia_post_au,LANCELIN LPO,,LANCELIN,WA,,AU,+61 131318,,,Australia Post,Q1142936
-RED0000002,australia_post_au,,,LANCELIN,WA,,AU,,,,Australia Post,Q1142936
-818,ray_white_au_nz,Ray White Lancelin,,Lancelin,Western Australia,,AU,+61 8 9655 1155,http://www.raywhitelancelin.com.au/,,Ray White,Q81077729
-,visa,,,LANCELIN,WA,,AU,,,,,
-,visa,,,LANCELIN,WA,,AU,,,,,
-948e77f3d42fe9d668a327eaf455c9ef,western_union,AUSTRALIA POST,,Lancelin,WA,,AU,+61 1800 501 500,https://location.westernunion.com/au/wa/lancelin/948e77f3d42fe9d668a327eaf455c9ef,Mo-Fr 07:30-17:00; Sa 07:30-15:00,Western Union,Q861042
+RED0000001,australia_post_au,,,NILGEN,WA,6044,AU,,,,Australia Post,Q1142936
+614811_PO,australia_post_au,NILGEN CPA,,NILGEN,WA,6044,AU,+61 131318,,,Australia Post,Q1142936
+660738_PO,australia_post_au,LANCELIN LPO,,LANCELIN,WA,6044,AU,+61 131318,,,Australia Post,Q1142936
+RED0000002,australia_post_au,,,LANCELIN,WA,6044,AU,,,,Australia Post,Q1142936
+818,ray_white_au_nz,Ray White Lancelin,,Lancelin,Western Australia,6044,AU,+61 8 9655 1155,http://www.raywhitelancelin.com.au/,,Ray White,Q81077729
+,visa,,,LANCELIN,WA,6044,AU,,,,,
+,visa,,,LANCELIN,WA,6044,AU,,,,,
+948e77f3d42fe9d668a327eaf455c9ef,western_union,AUSTRALIA POST,,Lancelin,WA,6044,AU,+61 1800 501 500,https://location.westernunion.com/au/wa/lancelin/948e77f3d42fe9d668a327eaf455c9ef,Mo-Fr 07:30-17:00; Sa 07:30-15:00,Western Union,Q861042

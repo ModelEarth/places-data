@@ -1,8 +1,8 @@
 City,Place Name,Zipcode,Name
-Mosta,western_union,,unknown,FEXSERV FINANCIAL SERVICES
-Bugibba,western_union,,unknown,FEXSERV BUGIBBA
-Saint Paul S Bay,western_union,,unknown,MALTAPOST PLC
-Mellieha,western_union,,unknown,MALTAPOST PLC
-Swiegi,western_union,,unknown,MALTAPOST
-Rabat,western_union,,unknown,MALTAPOST
-Naxxar,western_union,,unknown,MALTAPOST PLC
+Mosta,western_union,"=""MST9058""",FEXSERV FINANCIAL SERVICES
+Bugibba,western_union,"=""SPB2502""",FEXSERV BUGIBBA
+Saint Paul S Bay,western_union,"=""SPB3525""",MALTAPOST PLC
+Mellieha,western_union,"=""MLH1024""",MALTAPOST PLC
+Swiegi,western_union,"=""SWQ 2261""",MALTAPOST
+Rabat,western_union,"=""RBT1001""",MALTAPOST
+Naxxar,western_union,"=""NXR1018""",MALTAPOST PLC

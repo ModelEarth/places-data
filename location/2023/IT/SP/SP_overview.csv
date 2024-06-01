@@ -1,72 +1,72 @@
 City,Place Name,Zipcode,Name
-Santo Stefano di Magra,arcaplanet_it,,unknown,Arcaplanet
-La Spezia,arcaplanet_it,,unknown,Arcaplanet
-Sarzana,arcaplanet_it,,unknown,Arcaplanet
-La Spezia,avis,,unknown,Avis Italy La Spezia
-LA SPEZIA,bmw_group,,unknown,GINO AUTO SRL
-La Spezia,brico_io_it,,unknown,LA SPEZIA
-Sarzana,brico_io_it,,unknown,SARZANA
-AMEGLIA,carrefour_it,,unknown,Carrefour Express VIA PISANELLO 27 BIS - AMEGLIA (SP)
-LA SPEZIA,carrefour_it,,unknown,Carrefour Express VIA DEL CANALETTO 272 - LA SPEZIA (SP)
-LASPEZIA,carrefour_it,,unknown,Carrefour Express PIAZZA SAINT BON 9 - LASPEZIA (SP)
-VEZZANO LIGURE,carrefour_it,,unknown,Carrefour Express VIA TERMO N. 198 - VEZZANO LIGURE (SP)
-RICCO' DEL GOLFO DI SPEZIA,carrefour_it,,unknown,Carrefour Express SS1 VIA AURELIA 162 - RICCO' DEL GOLFO DI SPEZIA (SP)
-unknown,conad_it,VIA GARIBALDI 7 19025 PORTOVENERE,unknown,unknown
-unknown,conad_it,VIA PETRICCIOLI 10 19032 LERICI,unknown,Conad City
-unknown,conad_it,PIAZZA VALTRIANI 1 19032 LERICI,unknown,Conad City
-unknown,conad_it,VIA TOGLIATTI 8/10 19020 ORTONOVO,unknown,Conad City
-unknown,conad_it,VIA DELLA PACE I TRAVERSA SNC 19030 CASTELNUOVO MAGRA,unknown,Conad
-unknown,conad_it,VIA BUONVIAGGIO 133 19125 LA SPEZIA,unknown,Conad City
-unknown,conad_it,VIA MARTIRI DELLA LIBERTÀ 20 19015 LEVANTO,unknown,Conad City
-unknown,conad_it,PIAZZA ARNALDO TERZI SNC 19038 SARZANA,unknown,Conad City
-unknown,conad_it,VIA ARZELA' SNC 19037 SANTO STEFANO DI MAGRA,unknown,Spazio Conad
-unknown,conad_it,Via Cesare Arzelà snc 19037 SANTO STEFANO DI MAGRA,unknown,unknown
-unknown,conad_it,VIA LEONARDO DA VINCI SNC 19020 BOLANO,unknown,Conad
-La Spezia,deichmann,,unknown,DEICHMANN negozio La Spezia Via Fontevivo
-Sarzana,gamestop_it,,unknown,SARZANA
-La Spezia,gamestop_it,,unknown,LA SPEZIA
-La Spezia,giunti_al_punto_it,Corso Cavour 108 19100 La Spezia SP,unknown,Libreria Giunti al Punto La Spezia
-Lerici,giunti_al_punto_it,Via Roma 49 19032 Lerici SP,unknown,Libreria Giunti al Punto Lerici
-Sarzana,giunti_al_punto_it,Via Variante Cisa 40 c/o Centro Commerciale CentroLuna 19038 Sarzana SP,unknown,Libreria Giunti al Punto Sarzana
-Brugnato ,giunti_al_punto_it,c/o Shopinn Brugnato 5 Terre Village  Via Antica Nuova Romana Snc Fondeghe 19020 Brugnato  SP,unknown,Libreria Giunti al Punto Brugnato
-LA SPEZIA,moneygram,,unknown,TEJADA FLORES
-SARZANA,moneygram,,unknown,HURTADO MANYARI MARLENE PILAR
-LA SPEZIA,q8_italia,,unknown,Q8
-LERICI,q8_italia,,unknown,Q8
-SANTO STEFANO DI MAGRA,q8_italia,,unknown,Q8 Easy
-BRUGNATO,q8_italia,,unknown,Q8
-SARZANA,q8_italia,,unknown,Q8 Easy
-unknown,skoda,,unknown,AUTOLIGURE S.P.A.
-La Spezia,tigota_it,,unknown,Tigotà
-MUGGIANO,visa,,unknown,unknown
-LE GRAZIE,visa,,unknown,unknown
-AMEGLIA,visa,,unknown,unknown
-LERICI,visa,,unknown,unknown
-SAN TERENZO,visa,,unknown,unknown
-LA SPEZIA,visa,,unknown,unknown
-DOGANA,visa,,unknown,unknown
-VERNAZZA,visa,,unknown,unknown
-MONTEROSSO AL MARE,visa,,unknown,unknown
-MOLICCIARA,visa,,unknown,unknown
-ORTONOVO,visa,,unknown,unknown
-TERMO,visa,,unknown,unknown
-SARZANA,visa,,unknown,unknown
-ARCOLA,visa,,unknown,unknown
-LEVANTO,visa,,unknown,unknown
-PRATI DI VEZZANO LIGURE,visa,,unknown,unknown
-PONZANO MAGRA,visa,,unknown,unknown
-BOTTAGNA,visa,,unknown,unknown
-DEIVA MARINA,visa,,unknown,unknown
-FOLLO,visa,,unknown,unknown
-SANTO STEFANO DI MAGRA,visa,,unknown,unknown
-CEPARANA,visa,,unknown,unknown
-PADIVARMA,visa,,unknown,unknown
-BORGHETTO DI VARA,visa,,unknown,unknown
-BRUGNATO,visa,,unknown,unknown
-VARESE LIGURE,visa,,unknown,unknown
-Luni,western_union,,unknown,FRANCIOSI ANDREA
-Castelnuovo Magra,western_union,,unknown,H24 DI PAGLINI SARA
-Sarzana,western_union,,unknown,CHIAMAMI DI HURTADO MANYARI MARLENE
-Lerici,western_union,,unknown,ER TABACCHIN DI CECCHINI MARCO
-La Spezia,western_union,,unknown,MD SHAMIM
-Deiva Marina,western_union,,unknown,MUSSO EMANUELA
+Santo Stefano di Magra,arcaplanet_it,"=""19037""",Arcaplanet
+La Spezia,arcaplanet_it,"=""19125""",Arcaplanet
+Sarzana,arcaplanet_it,"=""19038""",Arcaplanet
+La Spezia,avis,"=""19126""",Avis Italy La Spezia
+LA SPEZIA,bmw_group,"=""19126""",GINO AUTO SRL
+La Spezia,brico_io_it,"=""19125""",LA SPEZIA
+Sarzana,brico_io_it,"=""19038""",SARZANA
+AMEGLIA,carrefour_it,"=""19031""",Carrefour Express VIA PISANELLO 27 BIS - AMEGLIA (SP)
+LA SPEZIA,carrefour_it,"=""19100""",Carrefour Express VIA DEL CANALETTO 272 - LA SPEZIA (SP)
+LASPEZIA,carrefour_it,"=""19122""",Carrefour Express PIAZZA SAINT BON 9 - LASPEZIA (SP)
+VEZZANO LIGURE,carrefour_it,"=""19020""",Carrefour Express VIA TERMO N. 198 - VEZZANO LIGURE (SP)
+RICCO' DEL GOLFO DI SPEZIA,carrefour_it,"=""19020""",Carrefour Express SS1 VIA AURELIA 162 - RICCO' DEL GOLFO DI SPEZIA (SP)
+unknown,conad_it,"=""19025""",unknown
+unknown,conad_it,"=""19032""",Conad City
+unknown,conad_it,"=""19032""",Conad City
+unknown,conad_it,"=""19020""",Conad City
+unknown,conad_it,"=""19030""",Conad
+unknown,conad_it,"=""19125""",Conad City
+unknown,conad_it,"=""19015""",Conad City
+unknown,conad_it,"=""19038""",Conad City
+unknown,conad_it,"=""19037""",Spazio Conad
+unknown,conad_it,"=""19037""",unknown
+unknown,conad_it,"=""19020""",Conad
+La Spezia,deichmann,"=""19125""",DEICHMANN negozio La Spezia Via Fontevivo
+Sarzana,gamestop_it,"=""19038""",SARZANA
+La Spezia,gamestop_it,"=""19125""",LA SPEZIA
+La Spezia,giunti_al_punto_it,"=""19100""",Libreria Giunti al Punto La Spezia
+Lerici,giunti_al_punto_it,"=""19032""",Libreria Giunti al Punto Lerici
+Sarzana,giunti_al_punto_it,"=""19038""",Libreria Giunti al Punto Sarzana
+Brugnato ,giunti_al_punto_it,"=""19020""",Libreria Giunti al Punto Brugnato
+LA SPEZIA,moneygram,"=""19121""",TEJADA FLORES
+SARZANA,moneygram,"=""19038""",HURTADO MANYARI MARLENE PILAR
+LA SPEZIA,q8_italia,"=""19100""",Q8
+LERICI,q8_italia,"=""19024""",Q8
+SANTO STEFANO DI MAGRA,q8_italia,"=""19037""",Q8 Easy
+BRUGNATO,q8_italia,"=""19010""",Q8
+SARZANA,q8_italia,"=""19038""",Q8 Easy
+unknown,skoda,"=""19032""",AUTOLIGURE S.P.A.
+La Spezia,tigota_it,"=""19124""",Tigotà
+MUGGIANO,visa,"=""19139""",unknown
+LE GRAZIE,visa,"=""19025""",unknown
+AMEGLIA,visa,"=""19031""",unknown
+LERICI,visa,"=""19032""",unknown
+SAN TERENZO,visa,"=""19032""",unknown
+LA SPEZIA,visa,"=""19126""",unknown
+DOGANA,visa,"=""19034""",unknown
+VERNAZZA,visa,"=""19018""",unknown
+MONTEROSSO AL MARE,visa,"=""19016""",unknown
+MOLICCIARA,visa,"=""19033""",unknown
+ORTONOVO,visa,"=""19034""",unknown
+TERMO,visa,"=""19136""",unknown
+SARZANA,visa,"=""19038""",unknown
+ARCOLA,visa,"=""19021""",unknown
+LEVANTO,visa,"=""19015""",unknown
+PRATI DI VEZZANO LIGURE,visa,"=""19020""",unknown
+PONZANO MAGRA,visa,"=""19037""",unknown
+BOTTAGNA,visa,"=""19020""",unknown
+DEIVA MARINA,visa,"=""19013""",unknown
+FOLLO,visa,"=""19020""",unknown
+SANTO STEFANO DI MAGRA,visa,"=""19037""",unknown
+CEPARANA,visa,"=""19020""",unknown
+PADIVARMA,visa,"=""19020""",unknown
+BORGHETTO DI VARA,visa,"=""19020""",unknown
+BRUGNATO,visa,"=""19020""",unknown
+VARESE LIGURE,visa,"=""19028""",unknown
+Luni,western_union,"=""19034""",FRANCIOSI ANDREA
+Castelnuovo Magra,western_union,"=""19033""",H24 DI PAGLINI SARA
+Sarzana,western_union,"=""19038""",CHIAMAMI DI HURTADO MANYARI MARLENE
+Lerici,western_union,"=""19032""",ER TABACCHIN DI CECCHINI MARCO
+La Spezia,western_union,"=""19124""",MD SHAMIM
+Deiva Marina,western_union,"=""19013""",MUSSO EMANUELA

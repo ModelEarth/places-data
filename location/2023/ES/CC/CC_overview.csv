@@ -1,69 +1,69 @@
 City,Place Name,Zipcode,Name
-Plasencia,alamo,,unknown,Plasencia Estacion de Tren
-Plasencia,aldi_nord_es,,unknown,ALDI
-Cáceres,aldi_nord_es,,unknown,ALDI
-Puerto De Sagunto,avis,,unknown,Avis Spain Puerto De Sagunto
-Caceres,avis,,unknown,Avis Spain Caceres
-Cáceres,bmw_group,,unknown,Ceres Motor
-Plasencia,bmw_group,,unknown,Ceres Motor
-Navalmoral de la Mata,burgerking,,unknown,Burger King
-Plasencia,burgerking,,unknown,Burger King
-C�ceres,burgerking,,unknown,Burger King
-Badajoz,burgerking,,unknown,Burger King
-Cáceres,carrefour_es,,unknown,Carrefour Express Pintores 28
-Plasencia,carrefour_es,,unknown,Carrefour Express Plasencia - Calle del Rey
-Jarandilla de la Vera,carrefour_es,,unknown,Carrefour Express Jarandilla de la Vera
-Jaraíz de la Vera,carrefour_es,,unknown,Carrefour Express Jaraíz de la Vera 2
-Moraleja,carrefour_es,,unknown,Carrefour Express Moraleja - Cáceres
-Trujillo,carrefour_es,,unknown,Carrefour Express EESS Trujillo II
-Aldeanueva del Camino,carrefour_es,,unknown,Carrefour Express EESS Aldeanueva del Camino
-Navalmoral de la Mata,carrefour_es,,unknown,Viajes Carrefour Navalmoral de la Mata 1
-Arroyo de la Luz,carrefour_es,,unknown,Carrefour Express Arroyo de la Luz
-SANTA CRUZ DE TENERIFE,footlocker,,unknown,"Foot Locker in : SANTA CRUZ DE TENERIFE, Santa Cruz de Tenerife | Approved | Own It"
-CHURRA,footlocker,,unknown,"Foot Locker in : CHURRA, Murcia | Approved | Own It"
-San Sebastián de los Reyes,footlocker,,unknown,"Foot Locker in : San Sebastián de los Reyes, Madrid | Approved | Own It"
-San Sebastian De Los Reyes,footlocker,,unknown,"Foot Locker in San Sebastian De Los Reyes: San Sebastian De Los Reyes, Madrid | Approved | Own It"
-Majadahonda,footlocker,,unknown,"Foot Locker in Majadahonda: Majadahonda, Madrid | Approved | Own It"
-Madrid,footlocker,,unknown,"Foot Locker in Madrid: Madrid, Madrid | Approved | Own It"
-Arroyomolinos,footlocker,,unknown,"Foot Locker in Arroyomolinos: Arroyomolinos, Madrid | Approved | Own It"
-Leganés,footlocker,,unknown,"Foot Locker in Leganés: Leganés, Madrid | Approved | Own It"
-Cáceres,mcdonalds_es,Ctra. de Valencia a Alcántara s/n | (junto a C.C. Carrefour),unknown,Cáceres
-Cáceres,mcdonalds_es,C/ De los Halcones s/n,unknown,McDonald´s Ronda Norte
-Plasencia,mcdonalds_es,C/ Bravo Murillo - Edificio Céntrica 3,unknown,Plasencia
-Plasencia,national,,unknown,Plasencia Estacion de Tren
-Caceres,ovs,,unknown,OVS KIDS FC PLASENCIA
-Cáceres,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
-CACERES,shell,,unknown,LAS TORRES
-MIAJADAS,shell,,unknown,MIAJADAS
-PLASENCIA,shell,,unknown,PLASENCIA
-CACERES,visa,,unknown,unknown
-PLASENCIA,visa,,unknown,unknown
-Cáceres,vodafone_es,,unknown,Vodafone Caceres - Virgen de la Montaña
-Navalmoral De La Mata,vodafone_es,,unknown,Vodafone Navalmoral de la Mata - Antonio Concha
-Plasencia,vodafone_es,,unknown,Vodafone Carrefour Plasencia
-Coria,vodafone_es,,unknown,Vodafone Coria- Riberi
-Alcantara,western_union,,unknown,CORREOS Y TELEGRAFOS
-Malpartida De Caceres,western_union,,unknown,CORREOS Y TELEGRAFOS
-Moraleja,western_union,,unknown,CORREOS Y TELEGRAFOS
-Arroyo De La Luz,western_union,,unknown,CORREOS Y TELEGRAFOS
-Caceres,western_union,,unknown,CORREOS Y TELEGRAFOS
-Casar De Caceres,western_union,,unknown,CORREOS Y TELEGRAFOS
-Coria,western_union,,unknown,CORREOS Y TELEGRAFOS
-Garrovillas De Alconetar,western_union,,unknown,CORREOS Y TELEGRAFOS
-Miajadas,western_union,,unknown,CORREOS Y TELEGRAFOS
-Caminomorisco,western_union,,unknown,CORREOS Y TELEGRAFOS
-Montehermoso,western_union,,unknown,CORREOS Y TELEGRAFOS
-Hoyos,western_union,,unknown,CORREOS Y TELEGRAFOS
-Trujillo,western_union,,unknown,CORREOS Y TELEGRAFOS
-Plasencia,western_union,,unknown,LA TIENDITA DE LOURDES II
-Torrejoncillo,western_union,,unknown,CORREOS Y TELEGRAFOS
-Aldeanueva Del Camino,western_union,,unknown,CORREOS Y TELEGRAFOS
-Hervas,western_union,,unknown,FRUTOS SECOS HERVAS
-Logrosan,western_union,,unknown,CORREOS Y TELEGRAFOS
-Malpartida De Plasencia,western_union,,unknown,CORREOS Y TELEGRAFOS
-Madrigalejo,western_union,,unknown,CORREOS Y TELEGRAFOS
-Jaraiz De La Vera,western_union,,unknown,CORREOS Y TELEGRAFOS
-Jarandilla De La Vera,western_union,,unknown,CORREOS Y TELEGRAFOS
-Navalmoral De La Mata,western_union,,unknown,CORREOS Y TELEGRAFOS
-Guadalupe,western_union,,unknown,CORREOS Y TELEGRAFOS
-Talayuela,western_union,,unknown,CORREOS Y TELEGRAFOS
+Plasencia,alamo,"=""10600""",Plasencia Estacion de Tren
+Plasencia,aldi_nord_es,"=""10600""",ALDI
+Cáceres,aldi_nord_es,"=""10005""",ALDI
+Puerto De Sagunto,avis,"=""46520""",Avis Spain Puerto De Sagunto
+Caceres,avis,"=""10005""",Avis Spain Caceres
+Cáceres,bmw_group,"=""10005""",Ceres Motor
+Plasencia,bmw_group,"=""10600""",Ceres Motor
+Navalmoral de la Mata,burgerking,"=""10,300""",Burger King
+Plasencia,burgerking,"=""10600""",Burger King
+C�ceres,burgerking,"=""10005""",Burger King
+Badajoz,burgerking,"=""06011""",Burger King
+Cáceres,carrefour_es,"=""10003""",Carrefour Express Pintores 28
+Plasencia,carrefour_es,"=""10600""",Carrefour Express Plasencia - Calle del Rey
+Jarandilla de la Vera,carrefour_es,"=""10450 """,Carrefour Express Jarandilla de la Vera
+Jaraíz de la Vera,carrefour_es,"=""10400""",Carrefour Express Jaraíz de la Vera 2
+Moraleja,carrefour_es,"=""10840""",Carrefour Express Moraleja - Cáceres
+Trujillo,carrefour_es,"=""10200""",Carrefour Express EESS Trujillo II
+Aldeanueva del Camino,carrefour_es,"=""10740""",Carrefour Express EESS Aldeanueva del Camino
+Navalmoral de la Mata,carrefour_es,"=""10300""",Viajes Carrefour Navalmoral de la Mata 1
+Arroyo de la Luz,carrefour_es,"=""10900""",Carrefour Express Arroyo de la Luz
+SANTA CRUZ DE TENERIFE,footlocker,"=""38002""","Foot Locker in : SANTA CRUZ DE TENERIFE, Santa Cruz de Tenerife | Approved | Own It"
+CHURRA,footlocker,"=""30110""","Foot Locker in : CHURRA, Murcia | Approved | Own It"
+San Sebastián de los Reyes,footlocker,"=""28703""","Foot Locker in : San Sebastián de los Reyes, Madrid | Approved | Own It"
+San Sebastian De Los Reyes,footlocker,"=""28700""","Foot Locker in San Sebastian De Los Reyes: San Sebastian De Los Reyes, Madrid | Approved | Own It"
+Majadahonda,footlocker,"=""28220""","Foot Locker in Majadahonda: Majadahonda, Madrid | Approved | Own It"
+Madrid,footlocker,"=""28029""","Foot Locker in Madrid: Madrid, Madrid | Approved | Own It"
+Arroyomolinos,footlocker,"=""28939""","Foot Locker in Arroyomolinos: Arroyomolinos, Madrid | Approved | Own It"
+Leganés,footlocker,"=""28916""","Foot Locker in Leganés: Leganés, Madrid | Approved | Own It"
+Cáceres,mcdonalds_es,"=""10005""",Cáceres
+Cáceres,mcdonalds_es,"=""10003""",McDonald´s Ronda Norte
+Plasencia,mcdonalds_es,"=""10600""",Plasencia
+Plasencia,national,"=""10600""",Plasencia Estacion de Tren
+Caceres,ovs,"=""10600""",OVS KIDS FC PLASENCIA
+Cáceres,peluquerias_low_cost_es,"=""10001""",Peluquerías Low Cost
+CACERES,shell,"=""10005""",LAS TORRES
+MIAJADAS,shell,"=""10100""",MIAJADAS
+PLASENCIA,shell,"=""10600""",PLASENCIA
+CACERES,visa,"=""10001""",unknown
+PLASENCIA,visa,"=""10600""",unknown
+Cáceres,vodafone_es,"=""10002""",Vodafone Caceres - Virgen de la Montaña
+Navalmoral De La Mata,vodafone_es,"=""10300""",Vodafone Navalmoral de la Mata - Antonio Concha
+Plasencia,vodafone_es,"=""10600""",Vodafone Carrefour Plasencia
+Coria,vodafone_es,"=""10800""",Vodafone Coria- Riberi
+Alcantara,western_union,"=""10980""",CORREOS Y TELEGRAFOS
+Malpartida De Caceres,western_union,"=""10910""",CORREOS Y TELEGRAFOS
+Moraleja,western_union,"=""10840""",CORREOS Y TELEGRAFOS
+Arroyo De La Luz,western_union,"=""10900""",CORREOS Y TELEGRAFOS
+Caceres,western_union,"=""10005""",CORREOS Y TELEGRAFOS
+Casar De Caceres,western_union,"=""10190""",CORREOS Y TELEGRAFOS
+Coria,western_union,"=""10800""",CORREOS Y TELEGRAFOS
+Garrovillas De Alconetar,western_union,"=""10940""",CORREOS Y TELEGRAFOS
+Miajadas,western_union,"=""10100""",CORREOS Y TELEGRAFOS
+Caminomorisco,western_union,"=""10620""",CORREOS Y TELEGRAFOS
+Montehermoso,western_union,"=""10810""",CORREOS Y TELEGRAFOS
+Hoyos,western_union,"=""10850""",CORREOS Y TELEGRAFOS
+Trujillo,western_union,"=""10200""",CORREOS Y TELEGRAFOS
+Plasencia,western_union,"=""10600""",LA TIENDITA DE LOURDES II
+Torrejoncillo,western_union,"=""10830""",CORREOS Y TELEGRAFOS
+Aldeanueva Del Camino,western_union,"=""10740""",CORREOS Y TELEGRAFOS
+Hervas,western_union,"=""10700""",FRUTOS SECOS HERVAS
+Logrosan,western_union,"=""10120""",CORREOS Y TELEGRAFOS
+Malpartida De Plasencia,western_union,"=""10680""",CORREOS Y TELEGRAFOS
+Madrigalejo,western_union,"=""10110""",CORREOS Y TELEGRAFOS
+Jaraiz De La Vera,western_union,"=""10400""",CORREOS Y TELEGRAFOS
+Jarandilla De La Vera,western_union,"=""10450""",CORREOS Y TELEGRAFOS
+Navalmoral De La Mata,western_union,"=""10300""",CORREOS Y TELEGRAFOS
+Guadalupe,western_union,"=""10140""",CORREOS Y TELEGRAFOS
+Talayuela,western_union,"=""10310""",CORREOS Y TELEGRAFOS

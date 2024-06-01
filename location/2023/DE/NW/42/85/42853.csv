@@ -1,21 +1,21 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DE002057,aldi_nord_de,ALDI Nord,,Remscheid,Nordrhein-Westfalen,,DE,+49 800 7234870,,Mo-Sa 08:00-20:00,ALDI Nord,Q41171373
-55184964,deichmann,DEICHMANN Filiale Remscheid Alleestraße 74,,Remscheid,Nordrhein-Westfalen,,DE,+49 2191 927203,https://stores.deichmann.com/de-de/de/nordrhein-westfalen/remscheid/alleestrasse-74,Mo-Sa 10:00-19:00,Deichmann,Q664543
-10006939,edeka_de,E center Pauli,,Remscheid,Nordrhein-Westfalen,,DE,+49 2191 6902336,https://www.edeka.de/eh/rhein-ruhr/e-center-pauli-alleestraße-74/index.jsp,Mo-Sa 08:00-20:00,E-Center,Q701755
-10002022,edeka_de,EDEKA Rötzel,,Remscheid,Nordrhein-Westfalen,,DE,+49 2191 6948210,https://www.edeka.de/eh/rhein-ruhr/edeka-rötzel-königstraße-203/index.jsp,Mo-Sa 08:00-20:00,EDEKA,Q701755
-10002023,edeka_de,EDEKA Rötzel Getränkemarkt,,Remscheid,Nordrhein-Westfalen,,DE,+49 2191 8425713,https://www.edeka.de/eh/rhein-ruhr/edeka-rötzel-getränkemarkt-königstraße-205a/index.jsp,Mo-Sa 08:00-20:00,EDEKA,Q701755
-DE0352,hm,Allee-Center,,Remscheid,Nordrhein-Westfalen,,DE,+49 800 6655900,,Mo-Sa 10:00-19:00,H&M,Q188326
-D281,jacques_wein_depot_de,Remscheid,,Remscheid,Nordrhein-Westfalen,,DE,+49 2191 2090794,https://www.jacques.de/weindepot/D281/Remscheid,Mo 00:00-00:00; Tu-We 15:00-19:00; Th-Fr 12:00-19:00; Sa 10:00-16:00,Jacques’ Wein-Depot,Q1678150
-161,nordsee,NORDSEE Remscheid Allee-Center,,Remscheid,North Rhine-Westphalia,,DE,+49 2191 462384,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Remscheid%20Allee-Center-161,Mo 09:30-16:00; Tu-Sa 09:30-19:00,Nordsee,Q74866
-3501,orlen,STAR Tankstelle 805,,Remscheid,North Rhine-Westphalia,,DE,+49 2191 3745535,,,star,Q109930371
-e055528a-3a34-3dc2-8664-fdb5f12879c6,penny_de,Penny Alleestrasse,,Remscheid,Nordrhein-Westfalen,,DE,,https://www.penny.de/markt/remscheid/1478670/penny-alleestrasse-alleestr-87a,Mo-Sa 07:00-22:00,Penny,Q284688
-192,reformhaus_bacher_de,F9 - Reformhaus Bacher Remscheid,Alleestraße 73,Remscheid,Nordrhein-Westfalen,,DE,+49 2191 28654,https://reformhaus.de/?utm_store_id=93f09eb7232034fab9090e359cf753f5,,Reformhaus Bacher,Q19816424
-RMF,storebox,Storebox Remscheid Mitte,"Freiheitstraße 69, 42853 Remscheid, Deutschland ",Remscheid,Nordrhein-Westfalen,,DE,,https://www.yourstorebox.com/en/location-details/storebox-remscheid-mitte,,Storebox,Q117430004
-https://restaurants.subway.com/#14927305,subway,Subway,,Remscheid,NW,,DE,+49 2191 6928888,https://restaurants.subway.com/de/deutschland/nw/remscheid/alleestraße-77-81,Mo-Th 09:00-20:00; Fr-Sa 09:00-21:00; Su 10:30-20:00,Subway,Q244457
-4853,tedi,TEDi GmbH & Co. KG,,Remscheid,NORDRHEIN-WESTFALEN,,DE,+49 231 555770,https://www.tedi.com/stores/4853/de/NORDRHEIN-WESTFALEN/Remscheid/Alleestr-14-18,Mo-Sa 00:00-24:00,TEDi,Q1364603
-,visa,,,REMSCHEID,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,REMSCHEID,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,REMSCHEID,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,REMSCHEID,NORDRHEIN-WESTFALEN,,DE,,,,,
-00d26ee7558f33fcb2d26d023e07718b,western_union,MULTISHOP REMSCHEID,,Remscheid,NORDRHEIN WESTFALEN,,DE,(+49) 00800-20010001,https://location.westernunion.com/de/nordrhein-westfalen/remscheid/00d26ee7558f33fcb2d26d023e07718b,Mo-Fr 08:00-23:00; Sa-Su 10:00-18:00,Western Union,Q861042
-8a17407fc06e18e51fcf3269f8be7ab2,western_union,TELE OASE,,Remscheid,NORDRHEIN WESTFALEN,,DE,+49 2191 2098026,https://location.westernunion.com/de/nordrhein-westfalen/remscheid/8a17407fc06e18e51fcf3269f8be7ab2,Mo-Fr 10:00-20:00; Sa 10:00-17:00,Western Union,Q861042
+DE002057,aldi_nord_de,ALDI Nord,,Remscheid,Nordrhein-Westfalen,42853,DE,+49 800 7234870,,Mo-Sa 08:00-20:00,ALDI Nord,Q41171373
+55184964,deichmann,DEICHMANN Filiale Remscheid Alleestraße 74,,Remscheid,Nordrhein-Westfalen,42853,DE,+49 2191 927203,https://stores.deichmann.com/de-de/de/nordrhein-westfalen/remscheid/alleestrasse-74,Mo-Sa 10:00-19:00,Deichmann,Q664543
+10006939,edeka_de,E center Pauli,,Remscheid,Nordrhein-Westfalen,42853,DE,+49 2191 6902336,https://www.edeka.de/eh/rhein-ruhr/e-center-pauli-alleestraße-74/index.jsp,Mo-Sa 08:00-20:00,E-Center,Q701755
+10002022,edeka_de,EDEKA Rötzel,,Remscheid,Nordrhein-Westfalen,42853,DE,+49 2191 6948210,https://www.edeka.de/eh/rhein-ruhr/edeka-rötzel-königstraße-203/index.jsp,Mo-Sa 08:00-20:00,EDEKA,Q701755
+10002023,edeka_de,EDEKA Rötzel Getränkemarkt,,Remscheid,Nordrhein-Westfalen,42853,DE,+49 2191 8425713,https://www.edeka.de/eh/rhein-ruhr/edeka-rötzel-getränkemarkt-königstraße-205a/index.jsp,Mo-Sa 08:00-20:00,EDEKA,Q701755
+DE0352,hm,Allee-Center,,Remscheid,Nordrhein-Westfalen,42853,DE,+49 800 6655900,,Mo-Sa 10:00-19:00,H&M,Q188326
+D281,jacques_wein_depot_de,Remscheid,,Remscheid,Nordrhein-Westfalen,42853,DE,+49 2191 2090794,https://www.jacques.de/weindepot/D281/Remscheid,Mo 00:00-00:00; Tu-We 15:00-19:00; Th-Fr 12:00-19:00; Sa 10:00-16:00,Jacques’ Wein-Depot,Q1678150
+161,nordsee,NORDSEE Remscheid Allee-Center,,Remscheid,North Rhine-Westphalia,42853,DE,+49 2191 462384,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Remscheid%20Allee-Center-161,Mo 09:30-16:00; Tu-Sa 09:30-19:00,Nordsee,Q74866
+3501,orlen,STAR Tankstelle 805,,Remscheid,North Rhine-Westphalia,42853,DE,+49 2191 3745535,,,star,Q109930371
+e055528a-3a34-3dc2-8664-fdb5f12879c6,penny_de,Penny Alleestrasse,,Remscheid,Nordrhein-Westfalen,42853,DE,,https://www.penny.de/markt/remscheid/1478670/penny-alleestrasse-alleestr-87a,Mo-Sa 07:00-22:00,Penny,Q284688
+192,reformhaus_bacher_de,F9 - Reformhaus Bacher Remscheid,Alleestraße 73,Remscheid,Nordrhein-Westfalen,42853,DE,+49 2191 28654,https://reformhaus.de/?utm_store_id=93f09eb7232034fab9090e359cf753f5,,Reformhaus Bacher,Q19816424
+RMF,storebox,Storebox Remscheid Mitte,"Freiheitstraße 69, 42853 Remscheid, Deutschland ",Remscheid,Nordrhein-Westfalen,42853,DE,,https://www.yourstorebox.com/en/location-details/storebox-remscheid-mitte,,Storebox,Q117430004
+https://restaurants.subway.com/#14927305,subway,Subway,,Remscheid,NW,42853,DE,+49 2191 6928888,https://restaurants.subway.com/de/deutschland/nw/remscheid/alleestraße-77-81,Mo-Th 09:00-20:00; Fr-Sa 09:00-21:00; Su 10:30-20:00,Subway,Q244457
+4853,tedi,TEDi GmbH & Co. KG,,Remscheid,NORDRHEIN-WESTFALEN,42853,DE,+49 231 555770,https://www.tedi.com/stores/4853/de/NORDRHEIN-WESTFALEN/Remscheid/Alleestr-14-18,Mo-Sa 00:00-24:00,TEDi,Q1364603
+,visa,,,REMSCHEID,NORDRHEIN-WESTFALEN,42853,DE,,,,,
+,visa,,,REMSCHEID,NORDRHEIN-WESTFALEN,42853,DE,,,,,
+,visa,,,REMSCHEID,NORDRHEIN-WESTFALEN,42853,DE,,,,,
+,visa,,,REMSCHEID,NORDRHEIN-WESTFALEN,42853,DE,,,,,
+00d26ee7558f33fcb2d26d023e07718b,western_union,MULTISHOP REMSCHEID,,Remscheid,NORDRHEIN WESTFALEN,42853,DE,(+49) 00800-20010001,https://location.westernunion.com/de/nordrhein-westfalen/remscheid/00d26ee7558f33fcb2d26d023e07718b,Mo-Fr 08:00-23:00; Sa-Su 10:00-18:00,Western Union,Q861042
+8a17407fc06e18e51fcf3269f8be7ab2,western_union,TELE OASE,,Remscheid,NORDRHEIN WESTFALEN,42853,DE,+49 2191 2098026,https://location.westernunion.com/de/nordrhein-westfalen/remscheid/8a17407fc06e18e51fcf3269f8be7ab2,Mo-Fr 10:00-20:00; Sa 10:00-17:00,Western Union,Q861042

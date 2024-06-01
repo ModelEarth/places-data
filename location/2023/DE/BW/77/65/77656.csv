@@ -1,17 +1,17 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA69451,audi,Autohaus Schillinger e.K.,"Kolpingstraße 1, 77656 Offenburg",Offenburg,Baden-Wuerttemberg,,DE,+49 781 66037,,,Audi,Q23317
-55184907,deichmann,DEICHMANN Filiale Offenburg Wilhelm-Röntgen-Straße 14A,,Offenburg,Baden-Württemberg,,DE,+49 781 990130,https://stores.deichmann.com/de-de/de/baden-wuerttemberg/offenburg/wilhelm-roentgen-strasse-14a,Mo-Fr 09:00-20:00; Sa 09:00-18:00,Deichmann,Q664543
-121008,edeka_de,EDEKA Reisen,,Offenburg,Baden-Württemberg,,DE,+49 781 991186,https://edeka-reisebueros.de/,Mo-Fr 09:00-18:00; Sa 09:00-13:00,EDEKA,Q701755
-10006882,edeka_de,E center Kohler,,Offenburg,Baden-Württemberg,,DE,+49 781 639305100,https://www.edeka.de/eh/südwest/e-center-offenburg-schutterwälder-str.-5/index-2.jsp,Mo-Sa 08:00-22:00,E-Center,Q701755
-10346,edeka_de,EDEKA Thiem,,Offenburg-Zunsweier,Baden-Württemberg,,DE,+49 781 54160,https://www.edeka.de/eh/südwest/edeka-thiem-geroldsecker-straße-19/index.jsp,"Mo-Fr 07:00-12:30,14:30-18:30; Sa 07:00-12:30",EDEKA,Q701755
-111074,edeka_de,EDEKA Thiem,,Offenburg-Elgersweier,Baden-Württemberg,,DE,+49 781 53171,https://www.edeka.de/eh/südwest/edeka-thiem-ortenauer-straße-19/index.jsp,Mo-Fr 07:00-18:30; Sa 07:00-12:30,EDEKA,Q701755
-https://www.mediamarkt.de/de/store/offenburg-494,media_markt_de,MediaMarkt Offenburg,,Offenburg,BW,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/offenburg-494,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
-GS00107046,mercedes_benz,S&G Automobil AG,,Offenburg,Baden-Württemberg,,DE,+49 781 6050,https://www.mercedes-benz-sug.de,Mo-Fr 08:00-18:00; Sa 09:00-14:00,Mercedes-Benz,Q36008
-10025172,shell,"OFFENBURG, SCHUTTERWAELDER S.",,OFFENBURG,Baden-Württemberg,,DE,+49 781 62170,https://find.shell.com/de/fuel/10025172-offenburg-schutterwaelder-s,24/7,Shell,Q110716465
-https://restaurants.subway.com/#14924739,subway,Subway,,Offenburg,BW,,DE,+49 781 20359749,https://restaurants.subway.com/germany/bw/offenburg/nikolaus-fassler-straße-2,Mo-Th 10:00-23:00; Fr-Sa 10:00-24:00; Su 11:00-23:00,Subway,Q244457
-6593,tedi,TEDi GmbH & Co. KG,,Offenburg,BADEN-WÜRTTEMBERG,,DE,+49 231 555770,https://www.tedi.com/stores/6593/de/BADEN-WÜRTTEMBERG/Offenburg/Marlener-Str-7,Mo-Sa 00:00-24:00,TEDi,Q1364603
-,visa,,,OFFENBURG,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,OFFENBURG,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,OFFENBURG,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,OFFENBURG,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,OFFENBURG,BADEN-WUERTTEMBERG,,DE,,,,,
+DEUA69451,audi,Autohaus Schillinger e.K.,"Kolpingstraße 1, 77656 Offenburg",Offenburg,Baden-Wuerttemberg,77656,DE,+49 781 66037,,,Audi,Q23317
+55184907,deichmann,DEICHMANN Filiale Offenburg Wilhelm-Röntgen-Straße 14A,,Offenburg,Baden-Württemberg,77656,DE,+49 781 990130,https://stores.deichmann.com/de-de/de/baden-wuerttemberg/offenburg/wilhelm-roentgen-strasse-14a,Mo-Fr 09:00-20:00; Sa 09:00-18:00,Deichmann,Q664543
+121008,edeka_de,EDEKA Reisen,,Offenburg,Baden-Württemberg,77656,DE,+49 781 991186,https://edeka-reisebueros.de/,Mo-Fr 09:00-18:00; Sa 09:00-13:00,EDEKA,Q701755
+10006882,edeka_de,E center Kohler,,Offenburg,Baden-Württemberg,77656,DE,+49 781 639305100,https://www.edeka.de/eh/südwest/e-center-offenburg-schutterwälder-str.-5/index-2.jsp,Mo-Sa 08:00-22:00,E-Center,Q701755
+10346,edeka_de,EDEKA Thiem,,Offenburg-Zunsweier,Baden-Württemberg,77656,DE,+49 781 54160,https://www.edeka.de/eh/südwest/edeka-thiem-geroldsecker-straße-19/index.jsp,"Mo-Fr 07:00-12:30,14:30-18:30; Sa 07:00-12:30",EDEKA,Q701755
+111074,edeka_de,EDEKA Thiem,,Offenburg-Elgersweier,Baden-Württemberg,77656,DE,+49 781 53171,https://www.edeka.de/eh/südwest/edeka-thiem-ortenauer-straße-19/index.jsp,Mo-Fr 07:00-18:30; Sa 07:00-12:30,EDEKA,Q701755
+https://www.mediamarkt.de/de/store/offenburg-494,media_markt_de,MediaMarkt Offenburg,,Offenburg,BW,77656,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/offenburg-494,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
+GS00107046,mercedes_benz,S&G Automobil AG,,Offenburg,Baden-Württemberg,77656,DE,+49 781 6050,https://www.mercedes-benz-sug.de,Mo-Fr 08:00-18:00; Sa 09:00-14:00,Mercedes-Benz,Q36008
+10025172,shell,"OFFENBURG, SCHUTTERWAELDER S.",,OFFENBURG,Baden-Württemberg,77656,DE,+49 781 62170,https://find.shell.com/de/fuel/10025172-offenburg-schutterwaelder-s,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14924739,subway,Subway,,Offenburg,BW,77656,DE,+49 781 20359749,https://restaurants.subway.com/germany/bw/offenburg/nikolaus-fassler-straße-2,Mo-Th 10:00-23:00; Fr-Sa 10:00-24:00; Su 11:00-23:00,Subway,Q244457
+6593,tedi,TEDi GmbH & Co. KG,,Offenburg,BADEN-WÜRTTEMBERG,77656,DE,+49 231 555770,https://www.tedi.com/stores/6593/de/BADEN-WÜRTTEMBERG/Offenburg/Marlener-Str-7,Mo-Sa 00:00-24:00,TEDi,Q1364603
+,visa,,,OFFENBURG,BADEN-WUERTTEMBERG,77656,DE,,,,,
+,visa,,,OFFENBURG,BADEN-WUERTTEMBERG,77656,DE,,,,,
+,visa,,,OFFENBURG,BADEN-WUERTTEMBERG,77656,DE,,,,,
+,visa,,,OFFENBURG,BADEN-WUERTTEMBERG,77656,DE,,,,,
+,visa,,,OFFENBURG,BADEN-WUERTTEMBERG,77656,DE,,,,,

@@ -1,10 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-191736,bluerhino,KCK LLC dba Y-76 Handi Mart,,Galena,MO,,US,+1 417-272-3722,,,Blue Rhino,Q65681213
-1364323,usps,GALENA,,GALENA,MO,,US,+1 417-357-6217,,"Mo-Fr 08:30-11:30,12:30-16:00; Sa 08:30-10:30",United States Postal Service,Q668687
-6565600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,30691 STATE HIGHWAY 413,GALENA,MO,,US,,,,United States Postal Service,Q668687
-6565600000,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,30691 STATE HIGHWAY 413,GALENA,MO,,US,,,,United States Postal Service,Q668687
-6565600002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,30691 STATE HIGHWAY 413,GALENA,MO,,US,,,,United States Postal Service,Q668687
-6565600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,30691 STATE HIGHWAY 413,GALENA,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,SPRINGFIELD,MO,,US,,,,,
-,visa,,,GALENA,MO,,US,,,,,
-,visa,,,GALENA,MO,,US,,,,,
+191736,bluerhino,KCK LLC dba Y-76 Handi Mart,,Galena,MO,65656,US,+1 417-272-3722,,,Blue Rhino,Q65681213
+18021,dollar_general,Dollar General,,Galena,MO,65656,US,+1 417-567-3878,https://www.dollargeneral.com/store-directory/mo/galena/18021,Mo-Su 08:00-22:00,Dollar General,Q145168
+0000906099,phillips_66_conoco_76,Y 76 CONOCO,,GALENA,MO,65656,US,+1 417-272-3722,,,Conoco,Q109341187
+1364323,usps,GALENA,,GALENA,MO,65656,US,+1 417-357-6217,,"Mo-Fr 08:30-11:30,12:30-16:00; Sa 08:30-10:30",United States Postal Service,Q668687
+6565600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,30691 STATE HIGHWAY 413,GALENA,MO,65656,US,,,,United States Postal Service,Q668687
+6565600000,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,30691 STATE HIGHWAY 413,GALENA,MO,65656,US,,,,United States Postal Service,Q668687
+6565600002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,30691 STATE HIGHWAY 413,GALENA,MO,65656,US,,,,United States Postal Service,Q668687
+6565600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,30691 STATE HIGHWAY 413,GALENA,MO,65656,US,,,,United States Postal Service,Q668687
+0000001354,valero,SPEEDEE'S MARKET,,GALENA,MO,65656,US,+1 417-357-6878,https://locations.valero.com/en-us/LocationDetails/Index/30841-STATE-HIGHWAY-413/0000001354,,Valero,Q1283291
+,visa,,,SPRINGFIELD,MO,65656,US,,,,,
+,visa,,,GALENA,MO,65656,US,,,,,
+,visa,,,GALENA,MO,65656,US,,,,,
+dcdd584e21f00c2ff310aa75aacd2175,western_union,DOLLAR GENERAL #18021,,Galena,MO,65656,US,+1 417-567-3878,https://location.westernunion.com/us/mo/galena/dcdd584e21f00c2ff310aa75aacd2175,Mo-Su 08:00-22:00,Western Union,Q861042

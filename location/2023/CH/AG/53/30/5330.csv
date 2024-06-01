@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-12658962,shell,MOVERI BAD ZURZACH,,BAD ZURZACH,Aargau,,CH,+41 848 848 490,https://find.shell.com/ch/fuel/12658962-moveri-bad-zurzach,,Shell,Q110716465
-,visa,,,ZURZACH,AG,,CH,,,,,
-,visa,,,ZURZACH,AG,,CH,,,,,
-,visa,,,BAD ZURZACH,AG,,CH,,,,,
-,visa,,,BAD ZURZACH,AG,,CH,,,,,
-,visa,,,BAD ZURZACH,AG,,CH,,,,,
+12658962,shell,MOVERI BAD ZURZACH,,BAD ZURZACH,Aargau,5330,CH,+41 848 848 490,https://find.shell.com/ch/fuel/12658962-moveri-bad-zurzach,,Shell,Q110716465
+,visa,,,ZURZACH,AG,5330,CH,,,,,
+,visa,,,ZURZACH,AG,5330,CH,,,,,
+,visa,,,BAD ZURZACH,AG,5330,CH,,,,,
+,visa,,,BAD ZURZACH,AG,5330,CH,,,,,
+,visa,,,BAD ZURZACH,AG,5330,CH,,,,,

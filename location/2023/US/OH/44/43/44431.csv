@@ -1,13 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-165065,bluerhino,Family Dollar #11158,,Leetonia,OH,,US,+1 330-817-4005,,,Blue Rhino,Q65681213
-223020,bluerhino,Leetonia Market & Drive Thru,,Leetonia,OH,,US,+1 270-585-6384,,,Blue Rhino,Q65681213
-1370137,usps,LEETONIA,,LEETONIA,OH,,US,+1 330-427-6655,,Mo-Fr 08:00-16:30; Sa 08:00-12:00,United States Postal Service,Q668687
-4443100000,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,235 MAIN ST,LEETONIA,OH,,US,,,,United States Postal Service,Q668687
-4443100014,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,235 MAIN ST,LEETONIA,OH,,US,,,,United States Postal Service,Q668687
-4443100002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,234 MAIN ST,LEETONIA,OH,,US,,,,United States Postal Service,Q668687
-,visa,,,LEETONIA,OH,,US,,,,,
-,visa,,,LEETONIA,OH,,US,,,,,
-,visa,,,LEETONIA,OH,,US,,,,,
-,visa,,,LEETONIA,OH,,US,,,,,
-,visa,,,LEETONIA,OH,,US,,,,,
-,visa,,,LEETONIA,OH,,US,,,,,
+165065,bluerhino,Family Dollar #11158,,Leetonia,OH,44431,US,+1 330-817-4005,,,Blue Rhino,Q65681213
+223020,bluerhino,Leetonia Market & Drive Thru,,Leetonia,OH,44431,US,+1 270-585-6384,,,Blue Rhino,Q65681213
+8af35fbc-69f5-475e-be8e-a5f0d9946795,dairy_queen_us,310 Columbia St,,Leetonia,OH,44431,US,+1 330-427-6269,https://www.dairyqueen.com/locations/oh/leetonia/310-columbia-st/5825,,DQ Grill & Chill,Q1141226
+31158,family_dollar_us,FAMILY DOLLAR #11158,,Leetonia,OH,44431,US,+1 330-817-4005,https://www.familydollar.com/locations/oh/leetonia/31158/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+1370137,usps,LEETONIA,,LEETONIA,OH,44431,US,+1 330-427-6655,,Mo-Fr 08:00-16:30; Sa 08:00-12:00,United States Postal Service,Q668687
+4443100000,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,235 MAIN ST,LEETONIA,OH,44431,US,,,,United States Postal Service,Q668687
+4443100014,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,235 MAIN ST,LEETONIA,OH,44431,US,,,,United States Postal Service,Q668687
+4443100002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,234 MAIN ST,LEETONIA,OH,44431,US,,,,United States Postal Service,Q668687
+,visa,,,LEETONIA,OH,44431,US,,,,,
+,visa,,,LEETONIA,OH,44431,US,,,,,
+,visa,,,LEETONIA,OH,44431,US,,,,,
+,visa,,,LEETONIA,OH,44431,US,,,,,
+,visa,,,LEETONIA,OH,44431,US,,,,,
+,visa,,,LEETONIA,OH,44431,US,,,,,

@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-3844,carrefour_it,Carrefour Express VIA CRISTOFORO COLOMBO 11 - SCANNABUE (CR),,SCANNABUE,CR,,IT,,https://www.carrefour.it/punti-vendita/carrefour-express-scannabue-via-cristoforo-colombo-11-3844.html,"Mo-Sa 07:30-13:00,16:00-19:30; Su 09:00-12:00",Carrefour Express,Q2940190
-,visa,,,SORESINA,CR,,IT,,,,,
-,visa,,,SORESINA,CR,,IT,,,,,
-,visa,,,SPINO D'ADDA,CR,,IT,,,,,
-,visa,,,AGNADELLO,CR,,IT,,,,,
-624a5c45ac6d77220219b0ce8915d8f7,western_union,NAHAR SHOP DI KAUR PARMJIT,,Casalmorano,CREMONA,,IT,+39 339 789 8776,https://location.westernunion.com/it/cremona/casalmorano/624a5c45ac6d77220219b0ce8915d8f7,Mo-Su 09:00-20:00,Western Union,Q861042
-01b424643db9c55a1b23cc88897a0e2c,western_union,MANZONI MARCO,,Agnadello,CREMONA,,IT,+39 0373 93069,https://location.westernunion.com/it/cremona/agnadello/01b424643db9c55a1b23cc88897a0e2c,Mo 06:30-13:00; Tu-Sa 06:30-20:00,Western Union,Q861042
+3844,carrefour_it,Carrefour Express VIA CRISTOFORO COLOMBO 11 - SCANNABUE (CR),,SCANNABUE,CR,26020,IT,,https://www.carrefour.it/punti-vendita/carrefour-express-scannabue-via-cristoforo-colombo-11-3844.html,"Mo-Sa 07:30-13:00,16:00-19:30; Su 09:00-12:00",Carrefour Express,Q2940190
+,visa,,,SORESINA,CR,26020,IT,,,,,
+,visa,,,SORESINA,CR,26020,IT,,,,,
+,visa,,,SPINO D'ADDA,CR,26020,IT,,,,,
+,visa,,,AGNADELLO,CR,26020,IT,,,,,
+624a5c45ac6d77220219b0ce8915d8f7,western_union,NAHAR SHOP DI KAUR PARMJIT,,Casalmorano,CREMONA,26020,IT,+39 339 789 8776,https://location.westernunion.com/it/cremona/casalmorano/624a5c45ac6d77220219b0ce8915d8f7,Mo-Su 09:00-20:00,Western Union,Q861042
+01b424643db9c55a1b23cc88897a0e2c,western_union,MANZONI MARCO,,Agnadello,CREMONA,26020,IT,+39 0373 93069,https://location.westernunion.com/it/cremona/agnadello/01b424643db9c55a1b23cc88897a0e2c,Mo 06:30-13:00; Tu-Sa 06:30-20:00,Western Union,Q861042

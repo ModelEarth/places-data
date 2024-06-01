@@ -1,41 +1,41 @@
 City,Place Name,Zipcode,Name
-Riyadh,audi,Khurais Road 58295 Riyadh,unknown,Service: Samaco Automotive
-Riyadh,audi,Al Amir Abdul Aziz ibn Musaid Dhabab Street 58295 Riyadh,unknown,Samaco Automotive
-Riyadh,audi,Thakassusi Street 58295 Riyadh,unknown,Service: Samaco Automotive
-Riyadh,avis,,unknown,Avis Saudi Arabia Riyadh
-Riyadh,botteg_aveneta,,unknown,Riyadh - Kingdom Center
-Jeddah,hugo_boss,,unknown,HUGO Menswear Store
-RIYADH,ikks,,unknown,IKKS JUNIOR
-Jeddah,jll,,unknown,Jeddah
-Al Khobar,jll,,unknown,Al Khobar
-Riyadh,jll,,unknown,Riyadh
-Alesd,lukoil,str. Babalna  nr. 92A Alesd Alesd Romania,unknown,Alesd
-Sebes,lukoil,st. Noua 2A Lancram Sebes Romania,unknown,Sebes 3
-Arad,lukoil,str. Zona Industriala Sud Nr 6 Mun. Arad judet Arad,unknown,Arad 9
-Remetea MAre,lukoil,loc. Remetea Mare nr. 517 jud. Timis,unknown,Remetea MAre
-Oradea,lukoil,Str. Suisului Nr 39 Oradea Bihor,unknown,Oradea 6
-RIYADH,nike,,unknown,AL HAMRA MALL (KSA)
-Riyadh,sbarro,Al Swaidi AL AM,unknown,Al Quaser Mall
-RIYADH,sbarro,2 EAST RING ROAD,unknown,Granada Centre
-Riyadh,sbarro,Othaim Mall Exit 14,unknown,Othaim Rabwa Exit 14
-RIYADH,sbarro,King Abdullah Street,unknown,Hamra Mall
-RIYADH,sbarro, SAID IBN ZAYD,unknown,Qurtubah
-Riyadh										,sbarro,Sahafa Riyadh					,unknown,Sbarro Sahafa
-RIYADH,sbarro,KING FAHED ROAD,unknown,Riyadh Gallery Mall
-unknown,shake_shack,Al Bustan Center Takhassussi Street; Riyadh   Saudi Arabia,unknown,"Riyadh, Bustan Centre"
-unknown,shake_shack,Al Faisaliah Mall Plaza Level; King Fahad St.; Riyadh   Saudi Arabia,unknown,"Riyadh, Faisaliah Mall"
-unknown,shake_shack,Riyadh Gallery – Food Court; King Fahd Rd King Fahd 262; Riyadh   Saudi Arabia,unknown,"Riyadh, Gallery Mall"
-unknown,shake_shack,2nd Floor Riyadh Park Mall Northern Ring Rd Al Aqiq; Riyadh 13511  Saudi Arabia,unknown,"Riyadh, Riyadh Park"
-Al-Jubail,snap_fitness,1st floor Alhuwaylat Entertainment Center,unknown,Al Jubail
-Riyadh,sunglass_hut_2,King Abdul Aziz Rd King Fahd,unknown,Hayat Mall
-Riyadh,sunglass_hut_2,Kind Fahd Raod Al Amiriyah,unknown,Faisaliya Mall
-Riyadh,sunglass_hut_2,Takhassusi StAl Mathar Ash Shamali,unknown,PANORAMA MALL
-unknown,tier,,unknown,Tier
-Dammam,vans,,unknown,Vans Store Hasa
-Afif,western_union,,unknown,ENJAZ  AFIF 119
-Wadi Al Dawasir,western_union,,unknown,ENJAZ  WADI AL DWASIR 130
-Al Kharj,western_union,,unknown,ENJAZ  AL KHARJ 133
-Riyadh,western_union,,unknown,ENJAZ  AL MALAZ 144
-Al Zulfi,western_union,,unknown,ENJAZ  AL ZOLFI 115
-Al Majma Ah,western_union,,unknown,ENJAZ  AL MAJMA A 131
-Shaqra,western_union,,unknown,ENJAZ  SHAGRA 127
+Riyadh,audi,"=""58295""",Service: Samaco Automotive
+Riyadh,audi,"=""58295""",Samaco Automotive
+Riyadh,audi,"=""58295""",Service: Samaco Automotive
+Riyadh,avis,unknown,Avis Saudi Arabia Riyadh
+Riyadh,botteg_aveneta,"=""12214""",Riyadh - Kingdom Center
+Jeddah,hugo_boss,"=""23612""",HUGO Menswear Store
+RIYADH,ikks,unknown,IKKS JUNIOR
+Jeddah,jll,"=""PO Box 2091""",Jeddah
+Al Khobar,jll,"=""3195211""",Al Khobar
+Riyadh,jll,"=""PO Box 13547""",Riyadh
+Alesd,lukoil,unknown,Alesd
+Sebes,lukoil,unknown,Sebes 3
+Arad,lukoil,unknown,Arad 9
+Remetea MAre,lukoil,unknown,Remetea MAre
+Oradea,lukoil,unknown,Oradea 6
+RIYADH,nike,"=""0""",AL HAMRA MALL (KSA)
+Riyadh,sbarro,unknown,Al Quaser Mall
+RIYADH,sbarro,unknown,Granada Centre
+Riyadh,sbarro,"=""12839""",Othaim Rabwa Exit 14
+RIYADH,sbarro,unknown,Hamra Mall
+RIYADH,sbarro,"=""13244""",Qurtubah
+Riyadh										,sbarro,unknown,Sbarro Sahafa
+RIYADH,sbarro,unknown,Riyadh Gallery Mall
+unknown,shake_shack,unknown,"Riyadh, Bustan Centre"
+unknown,shake_shack,unknown,"Riyadh, Faisaliah Mall"
+unknown,shake_shack,unknown,"Riyadh, Gallery Mall"
+unknown,shake_shack,unknown,"Riyadh, Riyadh Park"
+Al-Jubail,snap_fitness,"=""35718""",Al Jubail
+Riyadh,sunglass_hut_2,unknown,Hayat Mall
+Riyadh,sunglass_hut_2,unknown,Faisaliya Mall
+Riyadh,sunglass_hut_2,unknown,PANORAMA MALL
+unknown,tier,unknown,Tier
+Dammam,vans,"=""12271""",Vans Store Hasa
+Afif,western_union,unknown,ENJAZ  AFIF 119
+Wadi Al Dawasir,western_union,unknown,ENJAZ  WADI AL DWASIR 130
+Al Kharj,western_union,unknown,ENJAZ  AL KHARJ 133
+Riyadh,western_union,unknown,ENJAZ  AL MALAZ 144
+Al Zulfi,western_union,unknown,ENJAZ  AL ZOLFI 115
+Al Majma Ah,western_union,unknown,ENJAZ  AL MAJMA A 131
+Shaqra,western_union,unknown,ENJAZ  SHAGRA 127

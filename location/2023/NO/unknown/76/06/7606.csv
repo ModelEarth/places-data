@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-2471,coop_no,Extra Moan Levanger,,Levanger,,,NO,+47 90 36 52 10,https://www.coop.no/butikker/extra/extra-moan-levanger-2471,Mo-Sa 07:00-23:00,Extra,Q11964085
-NO0856,hm,Magneten Kjøpesenter,,Levanger,,,NO,+47 63 87 00 00,,Mo-Fr 10:00-20:00; Sa 10:00-18:00,H&M,Q188326
-N523,jysk,Levanger,,Levanger,,,NO,+47 74 08 92 40,https://jysk.no/butikker?storeId=N523,Mo-Fr 10:00-19:00; Sa 10:00-18:00,JYSK,Q138913
+2471,coop_no,Extra Moan Levanger,,Levanger,,7606,NO,+47 90 36 52 10,https://www.coop.no/butikker/extra/extra-moan-levanger-2471,Mo-Sa 07:00-23:00,Extra,Q11964085
+norway#levanger,ernst_young,EY AS,Moafjæra 8A,Levanger,,7606,NO,+47 24 00 24 00,https://www.ey.com/locations/norway#levanger,,EY,Q489097
+NO0856,hm,Magneten Kjøpesenter,,Levanger,,7606,NO,+47 63 87 00 00,,Mo-Fr 10:00-20:00; Sa 10:00-18:00,H&M,Q188326
+N523,jysk,Levanger,,Levanger,,7606,NO,+47 74 08 92 40,https://jysk.no/butikker?storeId=N523,Mo-Fr 10:00-19:00; Sa 10:00-18:00,JYSK,Q138913

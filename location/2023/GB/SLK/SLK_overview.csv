@@ -1,47 +1,47 @@
 City,Place Name,Zipcode,Name
-Larkhall,asda_gb,,unknown,Asda
-East Kilbride,b_and_m,,unknown,B&M East Kilbride (304) Home Store
-Lanark,b_and_m,,unknown,B&M Lanark - Braidfute Retail Park (551) Home Store with Garden Centre
-Larkhall,b_and_m,,unknown,B&M Larkhall (276) Store
-Hamilton,b_and_m,,unknown,B&M Hamilton (161) Store
-Mid Glamorgan,iceland_foods,,unknown,Iceland
-unknown,iceland_foods,,unknown,Iceland
-Clydebank,iceland_foods,,unknown,Iceland
-Cambuslang,j_d_wetherspoon,52–58 Main Street Cambuslang South Lanarkshire G72 7EP,unknown,The John Fairweather
-East Kilbride,j_d_wetherspoon,26-36 Princes Avenue East Kilbride South Lanarkshire G74 1JU,unknown,The Hay Stook
-Rutherglen,j_d_wetherspoon,40–44 Main Street Rutherglen South Lanarkshire G73 2HY,unknown,An Ruadh-Ghleann
-Glasgow,kwik_fit_gb,,unknown,Kwik Fit - Cambuslang
-Hamilton,morrisons_gb,,unknown,Hamilton Petrol Station
-Glasgow,morrisons_gb,,unknown,Glasgow - Cambuslang Petrol Station
-South Lanarkshire,pizza_hut_gb,,unknown,Pizza Hut East Kilbride
-Hamilton,premier_gb,,unknown,Premier Family Choice Store
-Lesmahagow,premier_gb,,unknown,Premier Atwal Stores
-Glasgow,premier_gb,,unknown,Premier Millerston Convenience Store
-Wishaw,premier_gb,,unknown,Premier Smartways
-Glasgow,rowlands_pharmacy_gb,,unknown,Rowlands Pharmacy Alberta
-Cambuslang,rowlands_pharmacy_gb,,unknown,Rowlands Pharmacy Drumsagard
-Hamilton,rowlands_pharmacy_gb,,unknown,Rowlands Pharmacy Portland Place
-Lanark,rowlands_pharmacy_gb,,unknown,Rowlands Pharmacy Lanark
- Carluke,scotmid,,unknown,Law
- Eaglesham,scotmid,,unknown,Eaglesham
- East Kilbride,scotmid,,unknown,Whitehill
- Strathaven,scotmid,,unknown,Strathaven Square
- Glasgow,scotmid,,unknown,Coatshill
- Larkhall,scotmid,,unknown,Larkhall
- Hamilton,scotmid,,unknown,Birkhill
-Lanark,specsavers,,unknown,Lanark
-East Kilbride,specsavers,,unknown,East Kilbride
-Hamilton,specsavers,,unknown,Hamilton
-Glasgow,specsavers,,unknown,Glasgow - Rutherglen
-East Kilbride,the_range,,unknown,The Range: East Kilbride
-Hamilton,vets4pets_gb,,unknown,Hamilton Vets4Pets
-EAST KILBRIDE,visa,,unknown,unknown
-GLASGOW,visa,,unknown,unknown
-HAMILTON,visa,,unknown,unknown
-MOTHERWELL,visa,,unknown,unknown
-CAMBUSLANG,visa,,unknown,unknown
-UDDINGSTON,visa,,unknown,unknown
-South Motherwell,western_union,,unknown,HAYS TRAVEL MOTHERWELL
-Hamilton,western_union,,unknown,H AND T PAWNBROKERS HAMILTON
-Glasgow,western_union,,unknown,GREENHILLS POST OFFICE
-Glasgow,wrenkitchens_gb,,unknown,Uddingston showroom
+Larkhall,asda_gb,"=""ML9 1QP""",Asda
+East Kilbride,b_and_m,"=""G74 5NY""",B&M East Kilbride (304) Home Store
+Lanark,b_and_m,"=""ML11 7LQ""",B&M Lanark - Braidfute Retail Park (551) Home Store with Garden Centre
+Larkhall,b_and_m,"=""ML9 1EP""",B&M Larkhall (276) Store
+Hamilton,b_and_m,"=""ML3 0DF""",B&M Hamilton (161) Store
+Mid Glamorgan,iceland_foods,"=""CF45 3HD""",Iceland
+unknown,iceland_foods,"=""ML9 1RH""",Iceland
+Clydebank,iceland_foods,"=""G81 1EA""",Iceland
+Cambuslang,j_d_wetherspoon,"=""G72 7EP""",The John Fairweather
+East Kilbride,j_d_wetherspoon,"=""G74 1JU""",The Hay Stook
+Rutherglen,j_d_wetherspoon,"=""G73 2HY""",An Ruadh-Ghleann
+Glasgow,kwik_fit_gb,"=""G72 7DB""",Kwik Fit - Cambuslang
+Hamilton,morrisons_gb,"=""ML3 0BN""",Hamilton Petrol Station
+Glasgow,morrisons_gb,"=""G72 7EA""",Glasgow - Cambuslang Petrol Station
+South Lanarkshire,pizza_hut_gb,"=""G74 5QD""",Pizza Hut East Kilbride
+Hamilton,premier_gb,"=""ML3 9NS""",Premier Family Choice Store
+Lesmahagow,premier_gb,"=""ML11 0AA""",Premier Atwal Stores
+Glasgow,premier_gb,"=""G33 1AA""",Premier Millerston Convenience Store
+Wishaw,premier_gb,"=""ML2 7EX""",Premier Smartways
+Glasgow,rowlands_pharmacy_gb,"=""G75 8BF""",Rowlands Pharmacy Alberta
+Cambuslang,rowlands_pharmacy_gb,"=""G72 7XR""",Rowlands Pharmacy Drumsagard
+Hamilton,rowlands_pharmacy_gb,"=""ML3 7LA""",Rowlands Pharmacy Portland Place
+Lanark,rowlands_pharmacy_gb,"=""ML11 7DH""",Rowlands Pharmacy Lanark
+ Carluke,scotmid,"="" ML8 5LN""",Law
+ Eaglesham,scotmid,"="" G76 0JZ""",Eaglesham
+ East Kilbride,scotmid,"="" G75 0DU""",Whitehill
+ Strathaven,scotmid,"=""ML10 6AQ""",Strathaven Square
+ Glasgow,scotmid,"="" G72 9LE""",Coatshill
+ Larkhall,scotmid,"="" ML9 2DA""",Larkhall
+ Hamilton,scotmid,"="" ML3  8BG""",Birkhill
+Lanark,specsavers,"=""ML11 7EX""",Lanark
+East Kilbride,specsavers,"=""G74 1LT""",East Kilbride
+Hamilton,specsavers,"=""ML3 7AG""",Hamilton
+Glasgow,specsavers,"=""G73 3TW""",Glasgow - Rutherglen
+East Kilbride,the_range,"=""G74 4ZA""",The Range: East Kilbride
+Hamilton,vets4pets_gb,"=""ML3 6AD""",Hamilton Vets4Pets
+EAST KILBRIDE,visa,"=""G75 8YQ""",unknown
+GLASGOW,visa,"=""G73 2AL""",unknown
+HAMILTON,visa,"=""ML3 6AD""",unknown
+MOTHERWELL,visa,"=""ML1 2UD""",unknown
+CAMBUSLANG,visa,"=""G72 7NW""",unknown
+UDDINGSTON,visa,"=""G71 6HF""",unknown
+South Motherwell,western_union,"=""ML1 1RB""",HAYS TRAVEL MOTHERWELL
+Hamilton,western_union,"=""ML3 7AR""",H AND T PAWNBROKERS HAMILTON
+Glasgow,western_union,"=""G75 8TT""",GREENHILLS POST OFFICE
+Glasgow,wrenkitchens_gb,"=""G715PR""",Uddingston showroom

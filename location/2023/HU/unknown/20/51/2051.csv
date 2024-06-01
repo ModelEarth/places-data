@@ -1,13 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-239183,crocs_eu,Crocs Outlet Premier Village,,Budaörsi út 4,,,HU,,,,Crocs,Q926699
-0001034371,ecco,ECCO OUTLET Premier Centre,,Biatorbágy,,,HU,+36 20 852 9700,,Mo-Su 10:00-20:00,Ecco,Q1280255
-190044,geox,Geox BUDAPEST OUTLET,,BUDAPEST OUTLET,,,HU,+36 23 448 830,https://www.geox.com/int/storedetails?StoreID=190044,,Geox,Q588001
-5539,kik,KiK,,Biatorbagy,,,HU,,,Mo-Sa 10:00-19:00; Su 10:00-18:00,KiK,Q883965
-HU.2123.8,omv,OMV,,Biatorbágy,,,HU,,,Mo-Su 06:00-22:00,OMV,Q168238
-15136,samsonite_eu,Samsonite,,Biatorbágy,,,HU,+36 20 225 7401,https://www.samsonite.hu/store-detail/?StoreID=2192,,Samsonite,Q1203426
-3202,samsonite_eu,Samsonite,,Biatorbágy,,,HU,+36 20 419 1185,https://www.samsonite.hu/store-detail/?StoreID=2128,,Samsonite,Q1203426
-https://restaurants.subway.com/#14925654,subway,Subway Premier Outlets Center,,Biatorbagy,,,HU,+36 30 441 7674,https://restaurants.subway.com/hungary/biatorbagy/budaorsi-ut-4,Mo-Su 09:00-20:00,Subway,Q244457
-THHU0005,tommy_hilfiger,Tommy Hilfiger Outlet,,Budapest,,,HU,,,,Tommy Hilfiger,Q634881
-,visa,,,BIATORBAGY,,,HU,,,,,
-,visa,,,BIATORBAGY,,,HU,,,,,
-,visa,,,BIATORBAGY,,,HU,,,,,
+239183,crocs_eu,Crocs Outlet Premier Village,,Budaörsi út 4,,2051,HU,,,,Crocs,Q926699
+0001034371,ecco,ECCO OUTLET Premier Centre,,Biatorbágy,,2051,HU,+36 20 852 9700,,Mo-Su 10:00-20:00,Ecco,Q1280255
+190044,geox,Geox BUDAPEST OUTLET,,BUDAPEST OUTLET,,2051,HU,+36 23 448 830,https://www.geox.com/int/storedetails?StoreID=190044,,Geox,Q588001
+5539,kik,KiK,,Biatorbagy,,2051,HU,,,Mo-Sa 10:00-19:00; Su 10:00-18:00,KiK,Q883965
+HU.2123.8,omv,OMV,,Biatorbágy,,2051,HU,,,Mo-Su 06:00-22:00,OMV,Q168238
+15136,samsonite_eu,Samsonite,,Biatorbágy,,2051,HU,+36 20 225 7401,https://www.samsonite.hu/store-detail/?StoreID=2192,,Samsonite,Q1203426
+3202,samsonite_eu,Samsonite,,Biatorbágy,,2051,HU,+36 20 419 1185,https://www.samsonite.hu/store-detail/?StoreID=2128,,Samsonite,Q1203426
+25d70cbd-1840-43ed-be35-88e0e25cff46,scania,Scania Hungária Kft.,,Biatorbágy,,2051,HU,+36 23 531 050,,Mo-Fr 06:00-22:00; Sa 07:00-16:30,Scania,Q219960
+https://restaurants.subway.com/#14925654,subway,Subway Premier Outlets Center,,Biatorbagy,,2051,HU,+36 30 441 7674,https://restaurants.subway.com/hungary/biatorbagy/budaorsi-ut-4,Mo-Su 09:00-20:00,Subway,Q244457
+THHU0005,tommy_hilfiger,Tommy Hilfiger Outlet,,Budapest,,2051,HU,,,,Tommy Hilfiger,Q634881
+,visa,,,BIATORBAGY,,2051,HU,,,,,
+,visa,,,BIATORBAGY,,2051,HU,,,,,
+,visa,,,BIATORBAGY,,2051,HU,,,,,

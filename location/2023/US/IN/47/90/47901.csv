@@ -1,46 +1,57 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-476,aaa,Lafayette Service Center,,Lafayette,IN,,US,+1 765-423-1694,,,American Automobile Association,Q463436
-250 Main Street,allied_universal,Allied Universal,,Lafayette,IN,,US,+1 765-701-4114,https://www.aus.com/indianapolis-security-systems-services,,Allied Universal,Q4732537
-2042113,chase_us,Lafayette Main - New branch,,Lafayette,IN,,US,+1 765-423-0415,https://locator.chase.com/in/lafayette/201-main-st,Mo-Fr 09:00-17:00,Chase,Q524629
-59762,citi,ATM HORIZON BANK,,Lafayette,IN,,US,,,,Citibank,Q857063
-56170,citi,ATM FIRST MERCHANTS BANK,,Lafayette,IN,,US,,,,Citibank,Q857063
-56171,citi,ATM FIRST MERCHANTS BANK,,Lafayette,IN,,US,,,,Citibank,Q857063
-https://www.edwardjones.com/us-en/financial-advisor/jennifer-russell,edwardjones,Jennifer C Russell,,Lafayette,IN,,US,+1 765-423-7490,https://www.edwardjones.com/us-en/financial-advisor/jennifer-russell,,Edward Jones,Q5343830
-Motorcraft3167USAEnglish,ford,Lafayette Auto Supply Co.,,Indiana,IN,,US,+1 765-742-8457,,,Ford,Q44294
-155995,marathon_petroleum_us,QUICK PANTRY,,LAFAYETTE,IN,,US,+1 765-838-1388,,,Marathon,Q458363
-1361214,usps,DOWNTOWN LAFAYETTE,,LAFAYETTE,IN,,US,+1 765-448-9247,,Mo-Fr 08:30-17:00; Sa 08:00-12:00,United States Postal Service,Q668687
-4790100055,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,231 N 3RD ST,LAFAYETTE,IN,,US,,,,United States Postal Service,Q668687
-4790100120,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,230 N 4TH ST,LAFAYETTE,IN,,US,,,,United States Postal Service,Q668687
-4790100119,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,230 N 4TH ST,LAFAYETTE,IN,,US,,,,United States Postal Service,Q668687
-4790100077,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,230 N 4TH ST,LAFAYETTE,IN,,US,,,,United States Postal Service,Q668687
-4790100128,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,230 N 4TH ST SIDE,LAFAYETTE,IN,,US,,,,United States Postal Service,Q668687
-4790100126,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,20 N 5TH ST,LAFAYETTE,IN,,US,,,,United States Postal Service,Q668687
-4790100018,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,20 N 6TH ST,LAFAYETTE,IN,,US,,,,United States Postal Service,Q668687
-4790100059,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,834 MAIN ST,LAFAYETTE,IN,,US,,,,United States Postal Service,Q668687
-4790100113,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3450 SOUTH ST,LAFAYETTE,IN,,US,,,,United States Postal Service,Q668687
-4790100118,usps_collection_boxes,USPS COLLECTION BOX - APC,3450 SOUTH ST,LAFAYETTE,IN,,US,,,,United States Postal Service,Q668687
-4790100106,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3450 SOUTH ST,LAFAYETTE,IN,,US,,,,United States Postal Service,Q668687
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,LAFAYETTE,IN,,US,,,,,
-,visa,,,WEST LAFAYETTE,IN,,US,,,,,
+476,aaa,Lafayette Service Center,,Lafayette,IN,47901,US,+1 765-423-1694,,,American Automobile Association,Q463436
+250 Main Street,allied_universal,Allied Universal,,Lafayette,IN,47901,US,+1 765-701-4114,https://www.aus.com/indianapolis-security-systems-services,,Allied Universal,Q4732537
+https://www.ameripriseadvisors.com/gary.williams/contact/,ameriprise_us,Gary Williams,,Lafayette,IN,47901,US,+1 765-742-8300,https://www.ameripriseadvisors.com/gary.williams/,Mo-Fr 08:00-05:00,Ameriprise Financial,Q2843129
+https://www.ameripriseadvisors.com/jennifer.l.sterrett/contact/,ameriprise_us,Jennifer Sterrett,,Lafayette,IN,47901,US,+1 765-742-8770,https://www.ameripriseadvisors.com/jennifer.l.sterrett/,Mo-Fr 08:30-05:00,Ameriprise Financial,Q2843129
+https://www.ameripriseadvisors.com/stephen.wien/contact/,ameriprise_us,Stephen Wien,,Lafayette,IN,47901,US,+1 765-742-8300,https://www.ameripriseadvisors.com/stephen.wien/,Mo-Fr 08:00-05:00,Ameriprise Financial,Q2843129
+https://www.ameripriseadvisors.com/stephen.dunnuck/contact/,ameriprise_us,Stephen Dunnuck,,Lafayette,IN,47901,US,+1 765-742-8300,https://www.ameripriseadvisors.com/stephen.dunnuck/,Mo-Fr 08:00-05:00,Ameriprise Financial,Q2843129
+https://www.ameripriseadvisors.com/team/bison-financial-group/contact/,ameriprise_us,Ameriprise Financial,,Lafayette,IN,47901,US,+1 765-742-8300,https://www.ameripriseadvisors.com/team/bison-financial-group/,Mo-Fr 08:00-05:00,Ameriprise Financial,Q2843129
+https://www.ameripriseadvisors.com/kathleen.mundy/contact/,ameriprise_us,Kathleen Dunnuck-Mundy,,Lafayette,IN,47901,US,+1 765-742-8300,https://www.ameripriseadvisors.com/kathleen.mundy/,Mo-Fr 08:00-05:00,Ameriprise Financial,Q2843129
+https://www.ameripriseadvisors.com/edward.vacca/contact/,ameriprise_us,Edward Vacca,,Lafayette,IN,47901,US,+1 765-742-8300,https://www.ameripriseadvisors.com/edward.vacca/,,Ameriprise Financial,Q2843129
+2042113,chase_us,Lafayette Main - New branch,,Lafayette,IN,47901,US,+1 765-423-0415,https://locator.chase.com/in/lafayette/201-main-st,Mo-Fr 09:00-17:00,Chase,Q524629
+59762,citi,ATM HORIZON BANK,,Lafayette,IN,47901,US,,,,Citibank,Q857063
+56170,citi,ATM FIRST MERCHANTS BANK,,Lafayette,IN,47901,US,,,,Citibank,Q857063
+56171,citi,ATM FIRST MERCHANTS BANK,,Lafayette,IN,47901,US,,,,Citibank,Q857063
+https://www.edwardjones.com/us-en/financial-advisor/jennifer-russell,edwardjones,Jennifer C Russell,,Lafayette,IN,47901,US,+1 765-423-7490,https://www.edwardjones.com/us-en/financial-advisor/jennifer-russell,,Edward Jones,Q5343830
+Motorcraft3167USAEnglish,ford,Lafayette Auto Supply Co.,,Indiana,IN,47901,US,+1 765-742-8457,,,Ford,Q44294
+155995,marathon_petroleum_us,QUICK PANTRY,,LAFAYETTE,IN,47901,US,+1 765-838-1388,,,Marathon,Q458363
+12410896,shell,245 S 4TH ST,,LAFAYETTE,IN,47901,US,+1 765-269-7487,https://find.shell.com/us/fuel/12410896-245-s-4th-st,24/7,Shell,Q110716465
+1361214,usps,DOWNTOWN LAFAYETTE,,LAFAYETTE,IN,47901,US,+1 765-448-9247,,Mo-Fr 08:30-17:00; Sa 08:00-12:00,United States Postal Service,Q668687
+4790100055,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,231 N 3RD ST,LAFAYETTE,IN,47901,US,,,,United States Postal Service,Q668687
+4790100120,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,230 N 4TH ST,LAFAYETTE,IN,47901,US,,,,United States Postal Service,Q668687
+4790100119,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,230 N 4TH ST,LAFAYETTE,IN,47901,US,,,,United States Postal Service,Q668687
+4790100077,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,230 N 4TH ST,LAFAYETTE,IN,47901,US,,,,United States Postal Service,Q668687
+4790100128,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,230 N 4TH ST SIDE,LAFAYETTE,IN,47901,US,,,,United States Postal Service,Q668687
+4790100126,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,20 N 5TH ST,LAFAYETTE,IN,47901,US,,,,United States Postal Service,Q668687
+4790100018,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,20 N 6TH ST,LAFAYETTE,IN,47901,US,,,,United States Postal Service,Q668687
+4790100059,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,834 MAIN ST,LAFAYETTE,IN,47901,US,,,,United States Postal Service,Q668687
+4790100113,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3450 SOUTH ST,LAFAYETTE,IN,47901,US,,,,United States Postal Service,Q668687
+4790100118,usps_collection_boxes,USPS COLLECTION BOX - APC,3450 SOUTH ST,LAFAYETTE,IN,47901,US,,,,United States Postal Service,Q668687
+4790100106,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3450 SOUTH ST,LAFAYETTE,IN,47901,US,,,,United States Postal Service,Q668687
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,LAFAYETTE,IN,47901,US,,,,,
+,visa,,,WEST LAFAYETTE,IN,47901,US,,,,,
+5760ab5a5dd4e4409534e1ca164af298,western_union,REGIONS #3335,,Lafayette,IN,47901,US,+1 765-476-8225,https://location.westernunion.com/us/in/lafayette/5760ab5a5dd4e4409534e1ca164af298,Mo-Fr 09:00-17:00,Western Union,Q861042

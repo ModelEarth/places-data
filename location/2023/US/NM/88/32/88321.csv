@@ -1,6 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-161200,marathon_petroleum_us,Flying C Ranch,,Encino,NM,,US,+1 575-644-3396,,,Marathon,Q458363
-1362598,usps,ENCINO,,ENCINO,NM,,US,+1 575-584-2560,,"Mo-Fr 08:00-12:00,12:30-14:30; Sa 08:00-10:00",United States Postal Service,Q668687
-8832100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,122 US HIGHWAY 285,ENCINO,NM,,US,,,,United States Postal Service,Q668687
-8832100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,122 US HIGHWAY 285,ENCINO,NM,,US,,,,United States Postal Service,Q668687
-8832100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,122 US HIGHWAY 285,ENCINO,NM,,US,,,,United States Postal Service,Q668687
+394cdfbb-2aa6-43d9-babd-313c77dc6de8,dairy_queen_us,46 Hc 61,,Encino,NM,88321,US,+1 575-635-1484,https://www.dairyqueen.com/locations/nm/encino/46-hc-61/12907,,DQ Grill & Chill,Q1141226
+161200,marathon_petroleum_us,Flying C Ranch,,Encino,NM,88321,US,+1 575-644-3396,,,Marathon,Q458363
+0000902191,phillips_66_conoco_76,MILAGRO,,MILAGRO,NM,88321,US,+1 575-418-0543,,,Phillips 66,Q1656230
+1362598,usps,ENCINO,,ENCINO,NM,88321,US,+1 575-584-2560,,"Mo-Fr 08:00-12:00,12:30-14:30; Sa 08:00-10:00",United States Postal Service,Q668687
+8832100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,122 US HIGHWAY 285,ENCINO,NM,88321,US,,,,United States Postal Service,Q668687
+8832100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,122 US HIGHWAY 285,ENCINO,NM,88321,US,,,,United States Postal Service,Q668687
+8832100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,122 US HIGHWAY 285,ENCINO,NM,88321,US,,,,United States Postal Service,Q668687

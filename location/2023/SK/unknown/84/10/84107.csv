@@ -1,9 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-sk:231,dm,dm drogerie markt,,Bratislava,,,SK,+421 2/326 051 43,https://www.mojadm.sk/store/b09f/bratislava/eisnerova-64,Mo-Su 09:00-20:00,dm,Q266572
-158,lidl_sk,Lidl,,Bratislava,,,SK,,,,Lidl,Q151954
-SK_EXT_00051,totalenergies,Devínska Nová Ves,,Devínska Nová Ves,,,SK,,https://store.totalenergies.fr/en_EN/SK_EXT_00051,,Slovnaft,Q1587563
-,visa,,,BRATISLAVA,,,SK,,,,,
-,visa,,,BRATISLAVA,,,SK,,,,,
-,visa,,,BRATISLAVA - DEVINSKA NOVA VES,,,SK,,,,,
-,visa,,,BRATISLAVA,,,SK,,,,,
-,visa,,,BRATISLAVA,,,SK,,,,,
+sk:231,dm,dm drogerie markt,,Bratislava,,84107,SK,+421 2/326 051 43,https://www.mojadm.sk/store/b09f/bratislava/eisnerova-64,Mo-Su 09:00-20:00,dm,Q266572
+158,lidl_sk,Lidl,,Bratislava,,84107,SK,,,,Lidl,Q151954
+SK_EXT_00051,totalenergies,Devínska Nová Ves,,Devínska Nová Ves,,84107,SK,,https://store.totalenergies.fr/en_EN/SK_EXT_00051,,Slovnaft,Q1587563
+,visa,,,BRATISLAVA,,84107,SK,,,,,
+,visa,,,BRATISLAVA,,84107,SK,,,,,
+,visa,,,BRATISLAVA - DEVINSKA NOVA VES,,84107,SK,,,,,
+,visa,,,BRATISLAVA,,84107,SK,,,,,
+,visa,,,BRATISLAVA,,84107,SK,,,,,

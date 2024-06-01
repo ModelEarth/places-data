@@ -1,16 +1,18 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-203085,bluerhino,CASEY'S GENERAL STORE #2852,,TOLUCA,IL,,US,+1 815-452-2692,,,Blue Rhino,Q65681213
-114999,bluerhino,Freedom Oil #37,,Toluca,IL,,US,+1 815-844-8513,,,Blue Rhino,Q65681213
-65745,citi,ATM MORTON COMMUNITY BANK 07,,Toluca,IL,,US,,,,Citibank,Q857063
-1384789,usps,TOLUCA,,TOLUCA,IL,,US,+1 815-452-2226,,"Mo-Fr 09:00-12:00,13:00-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
-6136900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,120 W SANTA FE AVE,TOLUCA,IL,,US,,,,United States Postal Service,Q668687
-6136900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 W SANTA FE AVE,TOLUCA,IL,,US,,,,United States Postal Service,Q668687
-6136900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 W SANTA FE AVE,TOLUCA,IL,,US,,,,United States Postal Service,Q668687
-,visa,,,TOLUCA,IL,,US,,,,,
-,visa,,,TOLUCA,IL,,US,,,,,
-,visa,,,TOLUCA,IL,,US,,,,,
-,visa,,,TOLUCA,IL,,US,,,,,
-,visa,,,TOLUCA,IL,,US,,,,,
-,visa,,,TOLUCA,IL,,US,,,,,
-,visa,,,TOLUCA,IL,,US,,,,,
-,visa,,,TOLUCA,IL,,US,,,,,
+203085,bluerhino,CASEY'S GENERAL STORE #2852,,TOLUCA,IL,61369,US,+1 815-452-2692,,,Blue Rhino,Q65681213
+114999,bluerhino,Freedom Oil #37,,Toluca,IL,61369,US,+1 815-844-8513,,,Blue Rhino,Q65681213
+65745,citi,ATM MORTON COMMUNITY BANK 07,,Toluca,IL,61369,US,,,,Citibank,Q857063
+18874,dollar_general,Dollar General,,Toluca,IL,61369,US,+1 815-452-4808,https://www.dollargeneral.com/store-directory/il/toluca/18874,Mo-Su 08:00-22:00,Dollar General,Q145168
+1384789,usps,TOLUCA,,TOLUCA,IL,61369,US,+1 815-452-2226,,"Mo-Fr 09:00-12:00,13:00-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
+6136900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,120 W SANTA FE AVE,TOLUCA,IL,61369,US,,,,United States Postal Service,Q668687
+6136900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 W SANTA FE AVE,TOLUCA,IL,61369,US,,,,United States Postal Service,Q668687
+6136900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 W SANTA FE AVE,TOLUCA,IL,61369,US,,,,United States Postal Service,Q668687
+,visa,,,TOLUCA,IL,61369,US,,,,,
+,visa,,,TOLUCA,IL,61369,US,,,,,
+,visa,,,TOLUCA,IL,61369,US,,,,,
+,visa,,,TOLUCA,IL,61369,US,,,,,
+,visa,,,TOLUCA,IL,61369,US,,,,,
+,visa,,,TOLUCA,IL,61369,US,,,,,
+,visa,,,TOLUCA,IL,61369,US,,,,,
+,visa,,,TOLUCA,IL,61369,US,,,,,
+8d443226796e7cf70d76bfdc609e5a02,western_union,DOLLAR GENERAL # 18874,,Toluca,IL,61369,US,+1 815-452-4808,https://location.westernunion.com/us/il/toluca/8d443226796e7cf70d76bfdc609e5a02,Mo-Fr 08:00-22:00; Sa-Su 07:00-20:00,Western Union,Q861042

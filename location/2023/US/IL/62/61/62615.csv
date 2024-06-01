@@ -1,39 +1,44 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-203102,bluerhino,CASEY'S GENERAL STORE #2943,,AUBURN,IL,,US,+1 217-438-6378,,,Blue Rhino,Q65681213
-202904,bluerhino,CASEY'S GENERAL STORE #1902,,AUBURN,IL,,US,+1 217-438-3703,,,Blue Rhino,Q65681213
-85527,citi,ATM UNITED COMMUNITY BANK 07,,Auburn,IL,,US,,,,Citibank,Q857063
-85566,citi,ATM UNITED COMMUNITY BANK 07,,Auburn,IL,,US,,,,Citibank,Q857063
-https://www.efaststop.com/store-locator/pv/3000/id/261,fast_stop_us,Auburn FAST STOP,,Auburn,IL,,US,+1 217-438-2170,https://www.efaststop.com/store-locator/pv/3000/id/261,,FAST STOP,Q116734101
-https://local.fedex.com/#25233370,fedex,,,Auburn,IL,,US,+1 800-463-3339,https://local.fedex.com/en-us/il/auburn/spibd,,FedEx,Q459477
-3812,mightyflame,QUICK & EZ,,Auburn,IL,,US,+1 217-438-2922,,,Mighty Flame,
-3773,mightyflame,AUBURN FAST STOP,,AUBURN,IL,,US,+1 217-438-2170,,,Mighty Flame,
-2286,snap_fitness,"Auburn, IL",650 E Jackson St,Auburn,IL,,US,+1 217-438-4348,https://www.snapfitness.com/us/gyms/auburn-il,24/7,Snap Fitness,Q7547254
-https://restaurants.subway.com/#14902143,subway,Subway /Joe To Go,,Auburn Sangamon,IL,,US,+1 217-438-2036,https://restaurants.subway.com/united-states/il/auburn/1360-w-jackson,Mo-Su 09:00-21:00,Subway,Q244457
-1353662,usps,AUBURN,,AUBURN,IL,,US,+1 217-438-6216,,"Mo-Fr 09:00-11:00,12:30-17:00; Sa 09:00-11:00",United States Postal Service,Q668687
-6261500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,202 S 5TH ST,AUBURN,IL,,US,,,,United States Postal Service,Q668687
-6261500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,202 S 5TH ST,AUBURN,IL,,US,,,,United States Postal Service,Q668687
-6261500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,202 S 5TH ST,AUBURN,IL,,US,,,,United States Postal Service,Q668687
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AULBURN,IL,,US,,,,,
-,visa,,,AULBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
-,visa,,,AUBURN,IL,,US,,,,,
+203102,bluerhino,CASEY'S GENERAL STORE #2943,,AUBURN,IL,62615,US,+1 217-438-6378,,,Blue Rhino,Q65681213
+202904,bluerhino,CASEY'S GENERAL STORE #1902,,AUBURN,IL,62615,US,+1 217-438-3703,,,Blue Rhino,Q65681213
+85527,citi,ATM UNITED COMMUNITY BANK 07,,Auburn,IL,62615,US,,,,Citibank,Q857063
+85566,citi,ATM UNITED COMMUNITY BANK 07,,Auburn,IL,62615,US,,,,Citibank,Q857063
+6fd75129-94dc-4c21-84c0-5641c0a83b5e,dairy_queen_us,14400 State Route 4,,Auburn,IL,62615,US,+1 217-438-3612,https://www.dairyqueen.com/locations/il/auburn/14400-state-route-4/2674,,DQ Grill & Chill,Q1141226
+3610,dollar_general,Dollar General,,Auburn,IL,62615,US,+1 618-431-4860,https://www.dollargeneral.com/store-directory/il/auburn/3610,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://www.efaststop.com/store-locator/pv/3000/id/261,fast_stop_us,Auburn FAST STOP,,Auburn,IL,62615,US,+1 217-438-2170,https://www.efaststop.com/store-locator/pv/3000/id/261,,FAST STOP,Q116734101
+https://local.fedex.com/#25233370,fedex,,,Auburn,IL,62615,US,+1 800-463-3339,https://local.fedex.com/en-us/il/auburn/spibd,,FedEx,Q459477
+3812,mightyflame,QUICK & EZ,,Auburn,IL,62615,US,+1 217-438-2922,,,Mighty Flame,
+3773,mightyflame,AUBURN FAST STOP,,AUBURN,IL,62615,US,+1 217-438-2170,,,Mighty Flame,
+2286,snap_fitness,"Auburn, IL",650 E Jackson St,Auburn,IL,62615,US,+1 217-438-4348,https://www.snapfitness.com/us/gyms/auburn-il,24/7,Snap Fitness,Q7547254
+https://restaurants.subway.com/#14902143,subway,Subway /Joe To Go,,Auburn Sangamon,IL,62615,US,+1 217-438-2036,https://restaurants.subway.com/united-states/il/auburn/1360-w-jackson,Mo-Su 09:00-21:00,Subway,Q244457
+1353662,usps,AUBURN,,AUBURN,IL,62615,US,+1 217-438-6216,,"Mo-Fr 09:00-11:00,12:30-17:00; Sa 09:00-11:00",United States Postal Service,Q668687
+6261500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,202 S 5TH ST,AUBURN,IL,62615,US,,,,United States Postal Service,Q668687
+6261500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,202 S 5TH ST,AUBURN,IL,62615,US,,,,United States Postal Service,Q668687
+6261500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,202 S 5TH ST,AUBURN,IL,62615,US,,,,United States Postal Service,Q668687
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AULBURN,IL,62615,US,,,,,
+,visa,,,AULBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+,visa,,,AUBURN,IL,62615,US,,,,,
+3d51cbfc7c684857cec0091cdbd6d2b0,western_union,DOLLAR GENERAL #3610,,Auburn,IL,62615,US,+1 618-431-4860,https://location.westernunion.com/us/il/auburn/3d51cbfc7c684857cec0091cdbd6d2b0,Mo-Su 08:00-22:00,Western Union,Q861042

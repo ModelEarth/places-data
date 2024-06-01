@@ -1,9 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-74484474,moneygram,TABACCHERIA VEZZONI,,BERCETO,PR,,IT,+39 0525 629016,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
-00PV003012,q8_italia,Q8,,BERCETO,PR,,IT,,,,Q8,Q1634762
-,visa,,,BERCETO,PR,,IT,,,,,
-,visa,,,BERCETO,PR,,IT,,,,,
-,visa,,,BORGO VAL DI TARO,PR,,IT,,,,,
-,visa,,,GHIARE DI BERCETO,PR,,IT,,,,,
-acd987b12af5b2a4a04a6eaa74cdd240,western_union,VEZZONI PIERGIULIO,,Berceto,PARMA,,IT,+39 0525 629016,https://location.westernunion.com/it/parma/berceto/acd987b12af5b2a4a04a6eaa74cdd240,Mo-Sa 06:30-19:00; Su 08:30-19:00,Western Union,Q861042
-2db57da350fca44566a542b36f0786ba,western_union,VILLELLA GIANFRANCO,,Berceto,PARMA,,IT,+39 348 721 0336,https://location.westernunion.com/it/parma/berceto/2db57da350fca44566a542b36f0786ba,Mo-Su 07:00-20:00,Western Union,Q861042
+74484474,moneygram,TABACCHERIA VEZZONI,,BERCETO,PR,43042,IT,+39 0525 629016,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
+00PV003012,q8_italia,Q8,,BERCETO,PR,43042,IT,,,,Q8,Q1634762
+,visa,,,BERCETO,PR,43042,IT,,,,,
+,visa,,,BERCETO,PR,43042,IT,,,,,
+,visa,,,BORGO VAL DI TARO,PR,43042,IT,,,,,
+,visa,,,GHIARE DI BERCETO,PR,43042,IT,,,,,
+acd987b12af5b2a4a04a6eaa74cdd240,western_union,VEZZONI PIERGIULIO,,Berceto,PARMA,43042,IT,+39 0525 629016,https://location.westernunion.com/it/parma/berceto/acd987b12af5b2a4a04a6eaa74cdd240,Mo-Sa 06:30-19:00; Su 08:30-19:00,Western Union,Q861042
+2db57da350fca44566a542b36f0786ba,western_union,VILLELLA GIANFRANCO,,Berceto,PARMA,43042,IT,+39 348 721 0336,https://location.westernunion.com/it/parma/berceto/2db57da350fca44566a542b36f0786ba,Mo-Su 07:00-20:00,Western Union,Q861042

@@ -1,15 +1,15 @@
 City,Place Name,Zipcode,Name
-Walsall,asda_gb,,unknown,Asda
-Darlaston,asda_gb,,unknown,Asda
-Sunderland,iceland_foods,,unknown,Iceland
-Bristol,iceland_foods,,unknown,Iceland
-Birmingham,iceland_foods,,unknown,Iceland
-West Midlands,iceland_foods,,unknown,Iceland
-unknown,londis_gb,,unknown,Londis Red House
-Wigan,marstons_plc,52 Scot Lane Wigan Aspull WN2 1YL,unknown,Moorgate Inn
-Walsall,o2_gb,,unknown,O2 Shop Walsall
-Walsall,specsavers,,unknown,Walsall
-Bloxwich,specsavers,,unknown,Bloxwich
-Brownhills,specsavers,,unknown,Brownhills
-WILLENHALL,williamhill_gb,,unknown,William Hill
-WALSALL,williamhill_gb,,unknown,William Hill
+Walsall,asda_gb,"=""WS3 3JR""",Asda
+Darlaston,asda_gb,"=""WS10 8UZ""",Asda
+Sunderland,iceland_foods,"=""SR4 6TY""",Iceland
+Bristol,iceland_foods,"=""BS48 1RD""",Iceland
+Birmingham,iceland_foods,"=""B42 1TQ""",Iceland
+West Midlands,iceland_foods,"=""WS1 3QB""",Iceland
+unknown,londis_gb,"=""WS9 8DL""",Londis Red House
+Wigan,marstons_plc,"=""WN2 1YL""",Moorgate Inn
+Walsall,o2_gb,"=""WS1 1LY""",O2 Shop Walsall
+Walsall,specsavers,"=""WS1 1LY""",Walsall
+Bloxwich,specsavers,"=""WS3 3LE""",Bloxwich
+Brownhills,specsavers,"=""WS8 6EQ""",Brownhills
+WILLENHALL,williamhill_gb,"=""WV13 1PF""",William Hill
+WALSALL,williamhill_gb,"=""WS1 1JQ""",William Hill

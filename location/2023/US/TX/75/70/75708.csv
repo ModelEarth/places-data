@@ -1,35 +1,44 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://www.averitt.com/locations/texas/tyler,averitt,Tyler Service Center,,Tyler,TX,,US,+1 800-283-7488,https://www.averitt.com/locations/texas/tyler,,Averitt Express,Q4828320
-212023,bluerhino,Cefco #1112,,Tyler,TX,,US,+1 430-288-5216,,,Blue Rhino,Q65681213
-175229,bluerhino,Cefco #0094,,Tyler,TX,,US,+1 903-877-3756,,,Blue Rhino,Q65681213
-1102531,carlsjr_us,Carl's Jr.,,Tyler,TX,,US,+1 903-877-3756,https://locations.carlsjr.com/tx/tyler/16242-us-hwy-271,,Carl's Jr.,Q1043486
-382248,chevron,Chevron Station #382248,3319 NE LOOP 323,TYLER,TX,,US,+1 903-592-6270,,,Chevron,Q319642
-25315,citi,ATM 7ELEVEN-FCTI,,Tyler,TX,,US,,,,Citibank,Q857063
-200329292,exxonmobil,MIDWAY #34,,TYLER,TX,,US,+1 903-877-2280,https://www.exxon.com/en/find-station/exxon-tyler-tx-midway34-200329292,24/7,Exxon,Q109675651
-200329264,exxonmobil,SUPER FOOD MART #2,,TYLER,TX,,US,,https://www.exxon.com/en/find-station/exxon-tyler-tx-superfoodmart2-200329264,24/7,Exxon,Q109675651
-33753,family_dollar_us,FAMILY DOLLAR #13753,,Tyler,TX,,US,+1 903-705-4550,https://www.familydollar.com/locations/tx/tyler/33753/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
-https://local.fedex.com/#25233630,fedex,,,Tyler,TX,,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/tyler/tyrcl,,FedEx,Q459477
-https://local.fedex.com/#25237108,fedex,,,Tyler,TX,,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/tyler/tyrbk,,FedEx,Q459477
-3493,mightyflame,TRUCK EXPRESS,,TYLER,TX,,US,+1 903-592-6270,,,Mighty Flame,
-1199,national_seating_mobility,Tyler,,Tyler,TX,,US,+1 903-352-3788,,,National Seating & Mobility,Q116770969
-1295,pilot_flyingj,ONE9 Dealer,,Tyler,TX,,US,+1 903-877-0800,https://locations.pilotflyingj.com/us/tx/tyler/16243-us-271n,,ONE9 Dealer,Q1434601
-https://restaurants.subway.com/#14905711,subway,Subway Truck Stop,,Tyler Smith,TX,,US,+1 903-877-3580,https://restaurants.subway.com/united-states/tx/tyler/16242-hwy-271,Mo-Su 09:00-22:00,Subway,Q244457
-7570807359,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,12010 US HIGHWAY 271,TYLER,TX,,US,,,,United States Postal Service,Q668687
-,visa,,,TYLER,TX,,US,,,,,
-,visa,,,TYLER,TX,,US,,,,,
-,visa,,,TYLER,TX,,US,,,,,
-,visa,,,TAYLER,TX,,US,,,,,
-,visa,,,TYLER,TX,,US,,,,,
-,visa,,,TYLER,TX,,US,,,,,
-,visa,,,TYLER,TX,,US,,,,,
-,visa,,,TYLER,TX,,US,,,,,
-,visa,,,TYLER,TX,,US,,,,,
-,visa,,,TYLER,TX,,US,,,,,
-,visa,,,TYLER,TX,,US,,,,,
-,visa,,,TYLER,TX,,US,,,,,
-,visa,,,TYLER,TX,,US,,,,,
-,visa,,,TYLER,TX,,US,,,,,
-,visa,,,TYLER,TX,,US,,,,,
-,visa,,,TYLER,TX,,US,,,,,
-a6935d8459e006311be58593cf70cd00,western_union,CEFCO #1112,,Tyler,TX,,US,+1 903-534-5599,https://location.westernunion.com/us/tx/tyler/a6935d8459e006311be58593cf70cd00,,Western Union,Q861042
-https://locations.whataburger.com/tx/tyler/6288-north-us-hwy-271.html,whataburger,Hwy 271 & Hwy 323,6288 North US Hwy 271,Tyler,TX,,US,,https://locations.whataburger.com/tx/tyler/6288-north-us-hwy-271.html,,Whataburger,Q376627
+https://www.averitt.com/locations/texas/tyler,averitt,Tyler Service Center,,Tyler,TX,75708,US,+1 800-283-7488,https://www.averitt.com/locations/texas/tyler,,Averitt Express,Q4828320
+212023,bluerhino,Cefco #1112,,Tyler,TX,75708,US,+1 430-288-5216,,,Blue Rhino,Q65681213
+175229,bluerhino,Cefco #0094,,Tyler,TX,75708,US,+1 903-877-3756,,,Blue Rhino,Q65681213
+1102531,carlsjr_us,Carl's Jr.,,Tyler,TX,75708,US,+1 903-877-3756,https://locations.carlsjr.com/tx/tyler/16242-us-hwy-271,,Carl's Jr.,Q1043486
+382248,chevron,Chevron Station #382248,3319 NE LOOP 323,TYLER,TX,75708,US,+1 903-592-6270,,,Chevron,Q319642
+25315,citi,ATM 7ELEVEN-FCTI,,Tyler,TX,75708,US,,,,Citibank,Q857063
+63e41f95-acda-4f48-bdfe-ea346a63e7e3,dairy_queen_us,11972 Hwy 271,,Tyler,TX,75708,US,+1 903-877-3337,https://www.dairyqueen.com/locations/tx/tyler/11972-hwy-271/12435,,DQ Grill & Chill,Q1141226
+7414,dollar_general,Dollar General,,Tyler,TX,75708,US,+1 903-484-6594,https://www.dollargeneral.com/store-directory/tx/tyler/7414,Mo-Su 07:00-22:00,Dollar General,Q145168
+15319,dollar_general,Dollar General,,Tyler,TX,75708,US,+1 903-515-4070,https://www.dollargeneral.com/store-directory/tx/tyler/15319,Mo-Su 08:00-22:00,Dollar General,Q145168
+200329292,exxonmobil,MIDWAY #34,,TYLER,TX,75708,US,+1 903-877-2280,https://www.exxon.com/en/find-station/exxon-tyler-tx-midway34-200329292,24/7,Exxon,Q109675651
+200329264,exxonmobil,SUPER FOOD MART #2,,TYLER,TX,75708,US,,https://www.exxon.com/en/find-station/exxon-tyler-tx-superfoodmart2-200329264,24/7,Exxon,Q109675651
+33753,family_dollar_us,FAMILY DOLLAR #13753,,Tyler,TX,75708,US,+1 903-705-4550,https://www.familydollar.com/locations/tx/tyler/33753/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+https://local.fedex.com/#25233630,fedex,,,Tyler,TX,75708,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/tyler/tyrcl,,FedEx,Q459477
+https://local.fedex.com/#25237108,fedex,,,Tyler,TX,75708,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/tyler/tyrbk,,FedEx,Q459477
+3493,mightyflame,TRUCK EXPRESS,,TYLER,TX,75708,US,+1 903-592-6270,,,Mighty Flame,
+1199,national_seating_mobility,Tyler,,Tyler,TX,75708,US,+1 903-352-3788,,,National Seating & Mobility,Q116770969
+1295,pilot_flyingj,ONE9 Dealer,,Tyler,TX,75708,US,+1 903-877-0800,https://locations.pilotflyingj.com/us/tx/tyler/16243-us-271n,,ONE9 Dealer,Q1434601
+10070232,shell,12011 HIGHWAY 271,,TYLER,TX,75708,US,+1 903-877-3219,https://find.shell.com/us/fuel/10070232-12011-highway-271,24/7,Shell,Q110716465
+10051227,shell,16243 HIGHWAY 271 N,,TYLER,TX,75708,US,+1 903-877-0802,https://find.shell.com/us/fuel/10051227-16243-highway-271-n,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14905711,subway,Subway Truck Stop,,Tyler Smith,TX,75708,US,+1 903-877-3580,https://restaurants.subway.com/united-states/tx/tyler/16242-hwy-271,Mo-Su 09:00-22:00,Subway,Q244457
+7570807359,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,12010 US HIGHWAY 271,TYLER,TX,75708,US,,,,United States Postal Service,Q668687
+0000004906,valero,SPINDLETOP MARKET,,TYLER,TX,75708,US,+1 903-526-0150,https://locations.valero.com/en-us/LocationDetails/Index/6288-US-HIGHWAY-271/0000004906,24/7,Valero,Q1283291
+,visa,,,TYLER,TX,75708,US,,,,,
+,visa,,,TYLER,TX,75708,US,,,,,
+,visa,,,TYLER,TX,75708,US,,,,,
+,visa,,,TAYLER,TX,75708,US,,,,,
+,visa,,,TYLER,TX,75708,US,,,,,
+,visa,,,TYLER,TX,75708,US,,,,,
+,visa,,,TYLER,TX,75708,US,,,,,
+,visa,,,TYLER,TX,75708,US,,,,,
+,visa,,,TYLER,TX,75708,US,,,,,
+,visa,,,TYLER,TX,75708,US,,,,,
+,visa,,,TYLER,TX,75708,US,,,,,
+,visa,,,TYLER,TX,75708,US,,,,,
+,visa,,,TYLER,TX,75708,US,,,,,
+,visa,,,TYLER,TX,75708,US,,,,,
+,visa,,,TYLER,TX,75708,US,,,,,
+,visa,,,TYLER,TX,75708,US,,,,,
+0385265bec0e600c85cb030b8f5603fb,western_union,DOLLAR GENERAL #15319,,Tyler,TX,75708,US,+1 903-515-4070,https://location.westernunion.com/us/tx/tyler/0385265bec0e600c85cb030b8f5603fb,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042
+a6935d8459e006311be58593cf70cd00,western_union,CEFCO #1112,,Tyler,TX,75708,US,+1 903-534-5599,https://location.westernunion.com/us/tx/tyler/a6935d8459e006311be58593cf70cd00,,Western Union,Q861042
+5b24eac2676756e7d808a05c2f1230e5,western_union,DOLLAR GENERAL #7414,,Tyler,TX,75708,US,+1 903-484-6594,https://location.westernunion.com/us/tx/tyler/5b24eac2676756e7d808a05c2f1230e5,Mo-Su 07:00-22:00,Western Union,Q861042
+3adbb163ca0b36e2a85002542e01c7d5,western_union,CEFCO #94,,Tyler,TX,75708,US,+1 903-877-3790,https://location.westernunion.com/us/tx/tyler/3adbb163ca0b36e2a85002542e01c7d5,,Western Union,Q861042
+https://locations.whataburger.com/tx/tyler/6288-north-us-hwy-271.html,whataburger,Hwy 271 & Hwy 323,6288 North US Hwy 271,Tyler,TX,75708,US,,https://locations.whataburger.com/tx/tyler/6288-north-us-hwy-271.html,,Whataburger,Q376627

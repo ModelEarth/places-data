@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-vcub:95,gbfs,Bruges Hotel de Ville,,,,,FR,,https://www.vcub.fr/,,VCub Bordeaux,
-vcub:144,gbfs,Jean Moulin,,,,,FR,,https://www.vcub.fr/,,VCub Bordeaux,
-vcub:159,gbfs,Camping International,,,,,FR,,https://www.vcub.fr/,,VCub Bordeaux,
-vcub:169,gbfs,Bruges La Vache,,,,,FR,,https://www.vcub.fr/,,VCub Bordeaux,
+vcub:95,gbfs,Bruges Hotel de Ville,,,,33075,FR,,https://www.vcub.fr/,,VCub Bordeaux,
+vcub:144,gbfs,Jean Moulin,,,,33075,FR,,https://www.vcub.fr/,,VCub Bordeaux,
+vcub:159,gbfs,Camping International,,,,33075,FR,,https://www.vcub.fr/,,VCub Bordeaux,
+vcub:169,gbfs,Bruges La Vache,,,,33075,FR,,https://www.vcub.fr/,,VCub Bordeaux,

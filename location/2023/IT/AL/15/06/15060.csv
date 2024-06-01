@@ -1,13 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-T03108,q8_italia,Q8,,CANTALUPO,AL,,IT,,,,Q8,Q1634762
-00PV000532,q8_italia,Q8,,SILVANO D'ORBA,AL,,IT,,,,Q8,Q1634762
-,visa,,,SILVANO D'ORBA,AL,,IT,,,,,
-,visa,,,CASTELLETTO D'ORBA,AL,,IT,,,,,
-,visa,,,CAPRIATA D'ORBA,AL,,IT,,,,,
-,visa,,,CABELLA LIGURE,AL,,IT,,,,,
-,visa,,,VIGNOLE BORBERA,AL,,IT,,,,,
-,visa,,,STAZZANO,AL,,IT,,,,,
-,visa,,,SERRAVALLE SCRIVIA,AL,,IT,,,,,
-,visa,,,BASALUZZO,AL,,IT,,,,,
-4adf96c658dde6d4b99ad08fc7d7570d,western_union,BOCCA MICHELA,,Silvano D Orba,ALESSANDRIA,,IT,+39 0143 841100,https://location.westernunion.com/it/alessandria/silvano-d-orba/4adf96c658dde6d4b99ad08fc7d7570d,Mo-Sa 08:00-19:30; Su 08:00-12:30,Western Union,Q861042
-adf5a577909b5d2f0d282e10d7274892,western_union,ALIMENTARI GASTALDO ALESSANDRA,,Bosio,ALESSANDRIA,,IT,+39 0143 684555,https://location.westernunion.com/it/alessandria/bosio/adf5a577909b5d2f0d282e10d7274892,Mo 07:30-12:30; Tu-Sa 07:30-19:00; Su 07:30-12:30,Western Union,Q861042
+T03108,q8_italia,Q8,,CANTALUPO,AL,15060,IT,,,,Q8,Q1634762
+00PV000532,q8_italia,Q8,,SILVANO D'ORBA,AL,15060,IT,,,,Q8,Q1634762
+,visa,,,SILVANO D'ORBA,AL,15060,IT,,,,,
+,visa,,,CASTELLETTO D'ORBA,AL,15060,IT,,,,,
+,visa,,,CAPRIATA D'ORBA,AL,15060,IT,,,,,
+,visa,,,CABELLA LIGURE,AL,15060,IT,,,,,
+,visa,,,VIGNOLE BORBERA,AL,15060,IT,,,,,
+,visa,,,STAZZANO,AL,15060,IT,,,,,
+,visa,,,SERRAVALLE SCRIVIA,AL,15060,IT,,,,,
+,visa,,,BASALUZZO,AL,15060,IT,,,,,
+4adf96c658dde6d4b99ad08fc7d7570d,western_union,BOCCA MICHELA,,Silvano D Orba,ALESSANDRIA,15060,IT,+39 0143 841100,https://location.westernunion.com/it/alessandria/silvano-d-orba/4adf96c658dde6d4b99ad08fc7d7570d,Mo-Sa 08:00-19:30; Su 08:00-12:30,Western Union,Q861042
+adf5a577909b5d2f0d282e10d7274892,western_union,ALIMENTARI GASTALDO ALESSANDRA,,Bosio,ALESSANDRIA,15060,IT,+39 0143 684555,https://location.westernunion.com/it/alessandria/bosio/adf5a577909b5d2f0d282e10d7274892,Mo 07:30-12:30; Tu-Sa 07:30-19:00; Su 07:30-12:30,Western Union,Q861042

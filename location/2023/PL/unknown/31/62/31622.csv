@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-RCNN0CA1,millennium_bank_pl,RCNN0CA1,,Kraków,,,PL,,,,Bank Millennium,Q4855947
-,visa,,,KRAKOW,,,PL,,,,,
-,visa,,,KRAKOW,,,PL,,,,,
+RCNN0CA1,millennium_bank_pl,RCNN0CA1,,Kraków,,31622,PL,,,,Bank Millennium,Q4855947
+,visa,,,KRAKOW,,31622,PL,,,,,
+,visa,,,KRAKOW,,31622,PL,,,,,

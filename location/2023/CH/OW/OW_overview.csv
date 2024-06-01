@@ -1,60 +1,60 @@
 City,Place Name,Zipcode,Name
-Kerns,audi,Aecherlistrasse 2 6064 Kerns,unknown,Garage Alois Röthlin AG
-Sarnen,deichmann,,unknown,DOSENBACH Filiale Sarnen Nelkenstrasse 5
-unknown,dunkin_ch,Metro-Shop 5400 Baden Schweiz,unknown,Dunkin' Baden
-Obwalden,ich_tanke_strom,Bahnhofplatz  6060 Sarnen,unknown,unknown
-Obwalden,ich_tanke_strom,Bahnhofplatz  6072 Sachseln,unknown,unknown
-Obwalden,ich_tanke_strom,Gorgenstrasse  6074 Giswil,unknown,unknown
-Obwalden,ich_tanke_strom,Bahnhofstrasse  6078 Lungern,unknown,unknown
-Obwalden,ich_tanke_strom,Bahnhofplatz  6055 Alpnach,unknown,unknown
-Obwalden,ich_tanke_strom,Bahnhof  6390 Engelberg,unknown,unknown
-Obwalden,ich_tanke_strom,Sarnerstrasse  6064 Kerns,unknown,unknown
-Obwalden,ich_tanke_strom,Güterstrasse 1A  0 Sarnen,unknown,unknown
-Obwalden,ich_tanke_strom,Pilatusstrasse 10  6060 Sarnen,unknown,unknown
-Obwalden,ich_tanke_strom,Rainstrasse 39  0 Engelberg,unknown,unknown
-Obwalden,ich_tanke_strom,Dorfstrasse  6390 Engelberg,unknown,unknown
-Obwalden,ich_tanke_strom,Klosterstrasse  6390 Engelberg,unknown,unknown
-Obwalden,ich_tanke_strom,Brünigstrasse  6055 Alpnach,unknown,unknown
-Obwalden,ich_tanke_strom,Bahnhofstrasse  Alpnach,unknown,unknown
-Obwalden,ich_tanke_strom,Bahnhofstrasse 33  6078 Lungern,unknown,unknown
-Obwalden,ich_tanke_strom,Terracestrasse 33  6390 Engelberg,unknown,unknown
-Obwalden,ich_tanke_strom,Kägiswilerstrasse 31  6060 Sarnen,unknown,unknown
-Obwalden,ich_tanke_strom,Kreuzmatte 3  6056 Kägiswil,unknown,unknown
-Obwalden,ich_tanke_strom,Gerschnistrasse 10  6390 Engelberg,unknown,unknown
-Obwalden,ich_tanke_strom,Stanserstrasse 8  6064 Kerns,unknown,unknown
-Obwalden,ich_tanke_strom,Kägiswilerstrasse 33  6060 Sarnen,unknown,unknown
-Obwalden,ich_tanke_strom,Bahnhofpl. 7  6060 Sarnen,unknown,unknown
-Obwalden,ich_tanke_strom,Brünigstrasse 51  6074 Giswil,unknown,unknown
-Obwalden,ich_tanke_strom,Bahnhofpl. 10  6055 Alpnach,unknown,unknown
-Obwalden,ich_tanke_strom,Bahnhofstrasse 9  6390 Engelberg,unknown,unknown
-Obwalden,ich_tanke_strom,Sarnerstrasse 5  6064 Kerns,unknown,unknown
-Obwalden,ich_tanke_strom,Brünigstrasse 200  6074 Giswil,unknown,unknown
-Obwalden,ich_tanke_strom,Brünigstrasse 140  6060 Sarnen,unknown,unknown
-Obwalden,ich_tanke_strom,Chnewisstrasse 7  6078 Lungern,unknown,unknown
-Obwalden,ich_tanke_strom,Huwel 7  6064 Kerns,unknown,unknown
-Obwalden,ich_tanke_strom,Bruder-Klausen-Weg 1  6072 Sachseln,unknown,unknown
-Obwalden,ich_tanke_strom,Bahnhofpl. 2  6072 Sachseln,unknown,unknown
-Obwalden,ich_tanke_strom,Mörlialp 13  6074 Giswil,unknown,unknown
-Obwalden,ich_tanke_strom,Brünigstrasse 113A  6072 Sachseln,unknown,unknown
-Obwalden,ich_tanke_strom,Chilchweg 19  6074 Giswil,unknown,unknown
-Obfelden,nissan_europe,,unknown,"Garage Müller, Inh. Stefan Müller"
-Muolen,nissan_europe,,unknown,Eberle Automobile AG
-Weinfelden,nissan_europe,,unknown,ALFAG Automobile AG
-Wädenswil,nissan_europe,,unknown,Walter Schuler
-LUNGERN,shell,,unknown,GARAGE GASSER AG.
-ENGELBERG,shell,,unknown,MOVERI ENGELBERG
-unknown,skoda,,unknown,Garage Alois Röthlin AG
-LUNGERN,visa,,unknown,unknown
-MELCHSEE-FRUTT,visa,,unknown,unknown
-MELCHSEE FRUTT,visa,,unknown,unknown
-GISWIL,visa,,unknown,unknown
-ENGELBERG,visa,,unknown,unknown
-SACHSELN,visa,,unknown,unknown
-SARNEN,visa,,unknown,unknown
-KERNS,visa,,unknown,unknown
-KAEGISWIL,visa,,unknown,unknown
-ALPNACH,visa,,unknown,unknown
-ALPNACH DORF,visa,,unknown,unknown
-ALPNACHSTAD,visa,,unknown,unknown
-Engelberg,western_union,,unknown,ZB
-Sarnen,western_union,,unknown,ZB
+Kerns,audi,"=""6064""",Garage Alois Röthlin AG
+Sarnen,deichmann,"=""6060""",DOSENBACH Filiale Sarnen Nelkenstrasse 5
+unknown,dunkin_ch,"=""5400""",Dunkin' Baden
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obwalden,ich_tanke_strom,unknown,unknown
+Obfelden,nissan_europe,"=""8912""","Garage Müller, Inh. Stefan Müller"
+Muolen,nissan_europe,"=""9313""",Eberle Automobile AG
+Weinfelden,nissan_europe,"=""8570""",ALFAG Automobile AG
+Wädenswil,nissan_europe,"=""8820""",Walter Schuler
+LUNGERN,shell,"=""6078""",GARAGE GASSER AG.
+ENGELBERG,shell,"=""6390""",MOVERI ENGELBERG
+unknown,skoda,"=""6064""",Garage Alois Röthlin AG
+LUNGERN,visa,"=""6078""",unknown
+MELCHSEE-FRUTT,visa,"=""6068""",unknown
+MELCHSEE FRUTT,visa,"=""6068""",unknown
+GISWIL,visa,"=""6074""",unknown
+ENGELBERG,visa,"=""6391""",unknown
+SACHSELN,visa,"=""6072""",unknown
+SARNEN,visa,"=""6060""",unknown
+KERNS,visa,"=""6064""",unknown
+KAEGISWIL,visa,"=""6056""",unknown
+ALPNACH,visa,"=""6055""",unknown
+ALPNACH DORF,visa,"=""6055""",unknown
+ALPNACHSTAD,visa,"=""6053""",unknown
+Engelberg,western_union,"=""6390""",ZB
+Sarnen,western_union,"=""6060""",ZB

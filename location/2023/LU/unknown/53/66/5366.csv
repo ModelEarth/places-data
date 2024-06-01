@@ -1,3 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://www.supermarche-match.lu/magasins-luxembourg/smatch-munsbach,smatch_lu,Munsbach - Smatch,,Schuttrange,,,LU,+352 35 65 38,https://www.supermarche-match.lu/magasins-luxembourg/smatch-munsbach,Mo-Sa 07:00-19:30; Su 08:00-12:00,Smatch,Q5185959
-,visa,,,MUNSBACH,,,LU,,,,,
+FordBD34300  BEL,ford,LUXMOTOR SARL,,MUNSBACH,,5366,LU,+352 26 12 22 1,www.luxmotor.lu,,Ford,Q44294
+https://www.supermarche-match.lu/magasins-luxembourg/smatch-munsbach,smatch_lu,Munsbach - Smatch,,Schuttrange,,5366,LU,+352 35 65 38,https://www.supermarche-match.lu/magasins-luxembourg/smatch-munsbach,Mo-Sa 07:00-19:30; Su 08:00-12:00,Smatch,Q5185959
+,visa,,,MUNSBACH,,5366,LU,,,,,

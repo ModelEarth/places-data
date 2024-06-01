@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-RNETA211,millennium_bank_pl,RNETA211,,Kraków,,,PL,,,,Bank Millennium,Q4855947
-RNETA278,millennium_bank_pl,RNETA278,,Kraków,,,PL,,,,Bank Millennium,Q4855947
-,visa,,,KRAKOW,,,PL,,,,,
-,visa,,,KRAKOW,,,PL,,,,,
-,visa,,,KRAKOW,,,PL,,,,,
+RNETA211,millennium_bank_pl,RNETA211,,Kraków,,30004,PL,,,,Bank Millennium,Q4855947
+RNETA278,millennium_bank_pl,RNETA278,,Kraków,,30004,PL,,,,Bank Millennium,Q4855947
+,visa,,,KRAKOW,,30004,PL,,,,,
+,visa,,,KRAKOW,,30004,PL,,,,,
+,visa,,,KRAKOW,,30004,PL,,,,,

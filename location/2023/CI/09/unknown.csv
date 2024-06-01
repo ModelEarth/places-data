@@ -1,3 +1,3 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1005689,hugo_boss,BOSS Store,,Abidjan,09,,CI,+225 21256611,https://www.hugoboss.com/us/storedetail?storeid=1005689,"Mo-Sa 09:00-14:00,14:00-19:00; Su 10:00-14:00,14:00-19:00",Hugo Boss,Q491627
-9c59eabccd3d84720bf7c280751f981b,western_union,COULIBALY MEFAMA MOHAMED ANLIOU,,Korhogo,REGION DU PORO,,CI,+225 07 07 37 7733,https://location.westernunion.com/ci/region-du-poro/korhogo/9c59eabccd3d84720bf7c280751f981b,Mo-Sa 07:00-20:00,Western Union,Q861042
+1005689,hugo_boss,BOSS Store,,Abidjan,09,unknown,CI,+225 21256611,https://www.hugoboss.com/us/storedetail?storeid=1005689,"Mo-Sa 09:00-14:00,14:00-19:00; Su 10:00-14:00,14:00-19:00",Hugo Boss,Q491627
+9c59eabccd3d84720bf7c280751f981b,western_union,COULIBALY MEFAMA MOHAMED ANLIOU,,Korhogo,REGION DU PORO,unknown,CI,+225 07 07 37 7733,https://location.westernunion.com/ci/region-du-poro/korhogo/9c59eabccd3d84720bf7c280751f981b,Mo-Sa 07:00-20:00,Western Union,Q861042

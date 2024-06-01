@@ -1,10 +1,10 @@
 City,Place Name,Zipcode,Name
-Shanghai,citi,,unknown,Shanghai Citigroup Tower Branch
-Shenzhen,citi,,unknown,Shenzhen Fu Tian sub-branch
-Guangzhou,citi,,unknown,Guangzhou Fortune Plaza sub-branch
-Hang Zhou,citi,,unknown,Hangzhou Huanglong subbranch
-Dalian,citi,,unknown,Dalian Branch
-Tianjin,citi,,unknown,Tianjin Branch
-Beijing,citi,,unknown,Beijing Branch
-Chongqing,citi,,unknown,Chongqing Branch
-Chengdu,citi,,unknown,Chengdu Branch
+Shanghai,citi,"=""200120""",Shanghai Citigroup Tower Branch
+Shenzhen,citi,"=""518048""",Shenzhen Fu Tian sub-branch
+Guangzhou,citi,"=""510620""",Guangzhou Fortune Plaza sub-branch
+Hang Zhou,citi,"=""510631""",Hangzhou Huanglong subbranch
+Dalian,citi,"=""116001""",Dalian Branch
+Tianjin,citi,"=""300051""",Tianjin Branch
+Beijing,citi,"=""100032""",Beijing Branch
+Chongqing,citi,"=""400010""",Chongqing Branch
+Chengdu,citi,"=""610016""",Chengdu Branch

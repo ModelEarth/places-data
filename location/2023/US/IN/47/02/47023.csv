@@ -1,9 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-83577,citi,ATM THE NAPOLEON STATE BANK,,Holton,IN,,US,,,,Citibank,Q857063
-1367265,usps,HOLTON,,HOLTON,IN,,US,+1 812-689-6114,,"Mo-Fr 09:00-13:00,13:45-15:45; Sa 10:00-14:00",United States Postal Service,Q668687
-4702300002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2 S MARION ST,HOLTON,IN,,US,,,,United States Postal Service,Q668687
-4702300003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2 S MARION ST,HOLTON,IN,,US,,,,United States Postal Service,Q668687
-4702300008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2 S MARION ST,HOLTON,IN,,US,,,,United States Postal Service,Q668687
-,visa,,,HOLTON,IN,,US,,,,,
-,visa,,,HOLTON,IN,,US,,,,,
-,visa,,,HOLTON,IN,,US,,,,,
+83577,citi,ATM THE NAPOLEON STATE BANK,,Holton,IN,47023,US,,,,Citibank,Q857063
+1367265,usps,HOLTON,,HOLTON,IN,47023,US,+1 812-689-6114,,"Mo-Fr 09:00-13:00,13:45-15:45; Sa 10:00-14:00",United States Postal Service,Q668687
+4702300002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2 S MARION ST,HOLTON,IN,47023,US,,,,United States Postal Service,Q668687
+4702300003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2 S MARION ST,HOLTON,IN,47023,US,,,,United States Postal Service,Q668687
+4702300008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2 S MARION ST,HOLTON,IN,47023,US,,,,United States Postal Service,Q668687
+0000025714,valero,Holton Food Mart,,Holton,IN,47023,US,+1 812-689-5730,https://locations.valero.com/en-us/LocationDetails/Index/6472-WEST-VERSAILLES-STREET/0000025714,,Valero,Q1283291
+,visa,,,HOLTON,IN,47023,US,,,,,
+,visa,,,HOLTON,IN,47023,US,,,,,
+,visa,,,HOLTON,IN,47023,US,,,,,

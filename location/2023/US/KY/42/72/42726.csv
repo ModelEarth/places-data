@@ -1,15 +1,21 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-211077,bluerhino,Dollar General #22858,,Clarkson,KY,,US,+1 502-208-4839,,,Blue Rhino,Q65681213
-155915,marathon_petroleum_us,MARATHON,,CLARKSON,KY,,US,+1 270-242-0218,,,Marathon,Q458363
-155520,marathon_petroleum_us,Days Pro Bass Shop,,CLARKSON,KY,,US,+1 270-242-6712,,,Marathon,Q458363
-1358200,usps,CLARKSON,,CLARKSON,KY,,US,+1 270-242-7214,,"Mo-Fr 08:00-10:30,11:45-15:30; Sa 08:00-11:00",United States Postal Service,Q668687
-4272600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,211 MILLERSTOWN ST,CLARKSON,KY,,US,,,,United States Postal Service,Q668687
-4272600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,211 MILLERSTOWN ST,CLARKSON,KY,,US,,,,United States Postal Service,Q668687
-4272600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,211 MILLERSTOWN ST,CLARKSON,KY,,US,,,,United States Postal Service,Q668687
-,visa,,,CLARKSON,KY,,US,,,,,
-,visa,,,CLARKSON,KY,,US,,,,,
-,visa,,,CLARKSON,KY,,US,,,,,
-,visa,,,CLARKSON,KY,,US,,,,,
-,visa,,,CLARKSON,KY,,US,,,,,
-,visa,,,CLARKSON,KY,,US,,,,,
-,visa,,,CLARKSTON,KY,,US,,,,,
+211077,bluerhino,Dollar General #22858,,Clarkson,KY,42726,US,+1 502-208-4839,,,Blue Rhino,Q65681213
+vha_603GF,department_veterans_affairs,Grayson County VA Clinic,,Clarkson,KY,42726,US,+1 866-653-8232,https://www.va.gov/louisville-health-care/locations/grayson-county-va-clinic/,,Department Veterans Affairs,Q592576
+22858,dollar_general,Dollar General,,Clarkson,KY,42726,US,+1 502-208-4839,https://www.dollargeneral.com/store-directory/ky/clarkson/22858,Mo-Su 08:00-22:00,Dollar General,Q145168
+155915,marathon_petroleum_us,MARATHON,,CLARKSON,KY,42726,US,+1 270-242-0218,,,Marathon,Q458363
+155520,marathon_petroleum_us,Days Pro Bass Shop,,CLARKSON,KY,42726,US,+1 270-242-6712,,,Marathon,Q458363
+1358200,usps,CLARKSON,,CLARKSON,KY,42726,US,+1 270-242-7214,,"Mo-Fr 08:00-10:30,11:45-15:30; Sa 08:00-11:00",United States Postal Service,Q668687
+4272600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,211 MILLERSTOWN ST,CLARKSON,KY,42726,US,,,,United States Postal Service,Q668687
+4272600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,211 MILLERSTOWN ST,CLARKSON,KY,42726,US,,,,United States Postal Service,Q668687
+4272600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,211 MILLERSTOWN ST,CLARKSON,KY,42726,US,,,,United States Postal Service,Q668687
+0000012945,valero,Valero Fastway,,LEITCHFIELD,KY,42726,US,+1 270-259-5416,https://locations.valero.com/en-us/LocationDetails/Index/720-S-MAIN-ST/0000012945,,Valero,Q1283291
+0000027092,valero,READY MART,,Clarkson,KY,42726,US,+1 270-242-7249,https://locations.valero.com/en-us/LocationDetails/Index/201-E-MAIN-ST/0000027092,,Valero,Q1283291
+,visa,,,CLARKSON,KY,42726,US,,,,,
+,visa,,,CLARKSON,KY,42726,US,,,,,
+,visa,,,CLARKSON,KY,42726,US,,,,,
+,visa,,,CLARKSON,KY,42726,US,,,,,
+,visa,,,CLARKSON,KY,42726,US,,,,,
+,visa,,,CLARKSON,KY,42726,US,,,,,
+,visa,,,CLARKSON,KY,42726,US,,,,,
+,visa,,,CLARKSON,KY,42726,US,,,,,
+,visa,,,CLARKSTON,KY,42726,US,,,,,

@@ -1,12 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1368802,usps,KELLYVILLE,,KELLYVILLE,OK,,US,+1 918-247-6344,,"Mo-Fr 08:30-11:30,12:30-16:00",United States Postal Service,Q668687
-7403900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,218 E BUFFALO ST,KELLYVILLE,OK,,US,,,,United States Postal Service,Q668687
-7403900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,218 E BUFFALO ST,KELLYVILLE,OK,,US,,,,United States Postal Service,Q668687
-7403900001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,218 E BUFFALO ST,KELLYVILLE,OK,,US,,,,United States Postal Service,Q668687
-7403900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,218 E BUFFALO ST,KELLYVILLE,OK,,US,,,,United States Postal Service,Q668687
-,visa,,,KELLYVILLE,OK,,US,,,,,
-,visa,,,KELLYVILLE,OK,,US,,,,,
-,visa,,,KELLYVILLE,OK,,US,,,,,
-,visa,,,KELLYVILLE,OK,,US,,,,,
-,visa,,,KELLYVILLE,OK,,US,,,,,
-,visa,,,KELLYVILLE,OK,,US,,,,,
+12893,dollar_general,Dollar General,,Kellyville,OK,74039,US,+1 539-265-0005,https://www.dollargeneral.com/store-directory/ok/kellyville/12893,Mo-Su 08:00-22:00,Dollar General,Q145168
+0000901289,phillips_66_conoco_76,PONY EXPRESS,,KELLYVILLE,OK,74039,US,+1 918-247-6688,,,Conoco,Q109341187
+0000901291,phillips_66_conoco_76,GROCERY EXPRESS 6,,KELLYVILLE,OK,74039,US,+1 918-247-3000,,,Phillips 66,Q1656230
+1368802,usps,KELLYVILLE,,KELLYVILLE,OK,74039,US,+1 918-247-6344,,"Mo-Fr 08:30-11:30,12:30-16:00",United States Postal Service,Q668687
+7403900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,218 E BUFFALO ST,KELLYVILLE,OK,74039,US,,,,United States Postal Service,Q668687
+7403900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,218 E BUFFALO ST,KELLYVILLE,OK,74039,US,,,,United States Postal Service,Q668687
+7403900001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,218 E BUFFALO ST,KELLYVILLE,OK,74039,US,,,,United States Postal Service,Q668687
+7403900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,218 E BUFFALO ST,KELLYVILLE,OK,74039,US,,,,United States Postal Service,Q668687
+,visa,,,KELLYVILLE,OK,74039,US,,,,,
+,visa,,,KELLYVILLE,OK,74039,US,,,,,
+,visa,,,KELLYVILLE,OK,74039,US,,,,,
+,visa,,,KELLYVILLE,OK,74039,US,,,,,
+,visa,,,KELLYVILLE,OK,74039,US,,,,,
+,visa,,,KELLYVILLE,OK,74039,US,,,,,

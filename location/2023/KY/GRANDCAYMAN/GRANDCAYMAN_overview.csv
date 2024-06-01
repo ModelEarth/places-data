@@ -1,8 +1,8 @@
 City,Place Name,Zipcode,Name
-EAST END,visa,,unknown,unknown
-NORTHSIDE,visa,,unknown,unknown
-BODDEN TOWN,visa,,unknown,unknown
-GEORGE TOWN,visa,,unknown,unknown
-SEVEN MILES,visa,,unknown,unknown
-WEST BAY,visa,,unknown,unknown
-George Town,western_union,,unknown,BARCAM ESSO
+EAST END,visa,"=""KY1-1102""",unknown
+NORTHSIDE,visa,"=""KY1-1102""",unknown
+BODDEN TOWN,visa,"=""KY1-1102""",unknown
+GEORGE TOWN,visa,"=""KY1-1102""",unknown
+SEVEN MILES,visa,unknown,unknown
+WEST BAY,visa,"=""KY1-1102""",unknown
+George Town,western_union,"=""KY1-1001""",BARCAM ESSO

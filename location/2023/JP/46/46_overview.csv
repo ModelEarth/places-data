@@ -1,39 +1,39 @@
 City,Place Name,Zipcode,Name
-鹿児島市,adidas,,unknown,adidas Store Kagoshima
-Kagoshima,audi,890-0073 Kagoshima KAGOSHIMA Kagoshima Usuki 2-18-25,unknown,Audi Kagoshima
-Kagoshima,avis,,unknown,null Kagoshima
-Kagoshima-city,bmw_group,,unknown,"K.K. Idex Bayern Motors, Kagoshima- Chuo"
-"Kagoshima-city,",bmw_group,,unknown,"K.K. Idex Bayern Motors, BMW Premiu m Selection Kagoshima-Chuo"
-Kagoshima,petit_bateau,,unknown,Petit Bateau Maruya Gardens
-NAGATA-KU,visa,,unknown,unknown
-HYOGO-KU,visa,,unknown,unknown
-CHUO-KU,visa,,unknown,unknown
-NADA-KU,visa,,unknown,unknown
-HIGASHINADA-KU,visa,,unknown,unknown
-NISHIYODOGAWA-KU,visa,,unknown,unknown
-SUMINOE-KU,visa,,unknown,unknown
-YODOGAWA-KU,visa,,unknown,unknown
-MINATO-KU,visa,,unknown,unknown
-KONOHANA-KU,visa,,unknown,unknown
-FUKUSHIMA-KU,visa,,unknown,unknown
-KITA-KU,visa,,unknown,unknown
-HIGASHIYODOGAWA-KU,visa,,unknown,unknown
-NISHIKYO-KU,visa,,unknown,unknown
-TAISHO-KU,visa,,unknown,unknown
-NISHI-KU,visa,,unknown,unknown
-UKYO-KU,visa,,unknown,unknown
-NANIWA-KU,visa,,unknown,unknown
-MIYAKOJIMA-KU,visa,,unknown,unknown
-ASAHI-KU,visa,,unknown,unknown
-NISHINARI-KU,visa,,unknown,unknown
-TENNOJI-KU,visa,,unknown,unknown
-ABENO-KU,visa,,unknown,unknown
-SAKYO-KU,visa,,unknown,unknown
-HIGASHINARI-KU,visa,,unknown,unknown
-SUMIYOSHI-KU,visa,,unknown,unknown
-TSURUMI-KU,visa,,unknown,unknown
-IKUNO-KU,visa,,unknown,unknown
-HIGASHISUMIYOSHI-KU,visa,,unknown,unknown
-FUSHIMI-KU,visa,,unknown,unknown
-HIRANO-KU,visa,,unknown,unknown
-Kagoshima Shi,western_union,,unknown,JTA 099 TICKET
+鹿児島市,adidas,"=""8920827""",adidas Store Kagoshima
+Kagoshima,audi,"=""890-0073""",Audi Kagoshima
+Kagoshima,avis,"=""890-0052""",null Kagoshima
+Kagoshima-city,bmw_group,"=""890-0072""","K.K. Idex Bayern Motors, Kagoshima- Chuo"
+"Kagoshima-city,",bmw_group,"=""890-0068""","K.K. Idex Bayern Motors, BMW Premiu m Selection Kagoshima-Chuo"
+Kagoshima,petit_bateau,"=""892-0826""",Petit Bateau Maruya Gardens
+NAGATA-KU,visa,"=""6530038""",unknown
+HYOGO-KU,visa,"=""6520802""",unknown
+CHUO-KU,visa,"=""5420063""",unknown
+NADA-KU,visa,"=""6570036""",unknown
+HIGASHINADA-KU,visa,"=""6580072""",unknown
+NISHIYODOGAWA-KU,visa,"=""5550013""",unknown
+SUMINOE-KU,visa,unknown,unknown
+YODOGAWA-KU,visa,unknown,unknown
+MINATO-KU,visa,"=""5520012""",unknown
+KONOHANA-KU,visa,"=""5540014""",unknown
+FUKUSHIMA-KU,visa,unknown,unknown
+KITA-KU,visa,"=""5300044""",unknown
+HIGASHIYODOGAWA-KU,visa,"=""5330015""",unknown
+NISHIKYO-KU,visa,"=""6101143""",unknown
+TAISHO-KU,visa,"=""5510031""",unknown
+NISHI-KU,visa,unknown,unknown
+UKYO-KU,visa,"=""6150012""",unknown
+NANIWA-KU,visa,"=""5560005""",unknown
+MIYAKOJIMA-KU,visa,unknown,unknown
+ASAHI-KU,visa,"=""5350012""",unknown
+NISHINARI-KU,visa,"=""5570045""",unknown
+TENNOJI-KU,visa,unknown,unknown
+ABENO-KU,visa,"=""5450001""",unknown
+SAKYO-KU,visa,"=""6068392""",unknown
+HIGASHINARI-KU,visa,"=""5370012""",unknown
+SUMIYOSHI-KU,visa,"=""5580011""",unknown
+TSURUMI-KU,visa,"=""5380044""",unknown
+IKUNO-KU,visa,unknown,unknown
+HIGASHISUMIYOSHI-KU,visa,"=""5460043""",unknown
+FUSHIMI-KU,visa,unknown,unknown
+HIRANO-KU,visa,unknown,unknown
+Kagoshima Shi,western_union,"=""890-0053""",JTA 099 TICKET

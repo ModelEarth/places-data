@@ -1,12 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-140663,conad_it,Conad,"Via Ponte Nuovo SNC, 87011 CASSANO ALLO IONIO",,CS,,IT,+39 0981 782268,https://www.conad.it/ricerca-negozi/conad-via-ponte-nuovo-snc-87011-cassano-allo-ionio--010105,"Mo-Th 08:00-13:00,16:00-20:30; Fr-Sa 08:00-13:00,16:30-20:30; Su 08:00-13:00",Conad,Q639075
-141285,conad_it,Conad City,"Via Marco Polo SNC, 87011 CASSANO ALLO IONIO",,CS,,IT,+39 0981 236820,https://www.conad.it/ricerca-negozi/conad-city-via-marco-polo-snc-87011-cassano-allo-ionio--010229,"Mo-Fr 07:50-13:15,16:30-20:15; Sa 07:50-13:15,16:30-20:30; Su 08:00-12:45",Conad City,Q57543102
-00PV007910,q8_italia,Q8,,CASSANO ALLO IONIO,CS,,IT,,,,Q8,Q1634762
-00PV009997,q8_italia,Q8,,CASSANO ALLO IONIO,CS,,IT,,,,Q8,Q1634762
-,visa,,,TREBISACCE,CS,,IT,,,,,
-,visa,,,TREBISACCE,CS,,IT,,,,,
-,visa,,,CASSANO ALL' IONIO,CS,,IT,,,,,
-,visa,,,LAUROPOLI,CS,,IT,,,,,
-,visa,,,SIBARI,CS,,IT,,,,,
-19064d9ba019b99d5c3fb0de00081fda,western_union,GENOVESE LEONARDO,,Cassano Allo Ionio,COSENZA,,IT,+39 0981 70440,https://location.westernunion.com/it/cosenza/cassano-allo-ionio/19064d9ba019b99d5c3fb0de00081fda,Mo-Sa 07:30-21:00; Su 07:30-13:30,Western Union,Q861042
-43dc3c4df791fc6e727cdbe3d1d64985,western_union,BLACK AND WHITE SRLS,,Cassano All Jonio,COSENZA,,IT,+39 0981 74148,https://location.westernunion.com/it/cosenza/cassano-all-jonio/43dc3c4df791fc6e727cdbe3d1d64985,Mo-Su 05:00-23:00,Western Union,Q861042
+140663,conad_it,Conad,"Via Ponte Nuovo SNC, 87011 CASSANO ALLO IONIO",,CS,87011,IT,+39 0981 782268,https://www.conad.it/ricerca-negozi/conad-via-ponte-nuovo-snc-87011-cassano-allo-ionio--010105,"Mo-Th 08:00-13:00,16:00-20:30; Fr-Sa 08:00-13:00,16:30-20:30; Su 08:00-13:00",Conad,Q639075
+141285,conad_it,Conad City,"Via Marco Polo SNC, 87011 CASSANO ALLO IONIO",,CS,87011,IT,+39 0981 236820,https://www.conad.it/ricerca-negozi/conad-city-via-marco-polo-snc-87011-cassano-allo-ionio--010229,"Mo-Fr 07:50-13:15,16:30-20:15; Sa 07:50-13:15,16:30-20:30; Su 08:00-12:45",Conad City,Q57543102
+00PV007910,q8_italia,Q8,,CASSANO ALLO IONIO,CS,87011,IT,,,,Q8,Q1634762
+00PV009997,q8_italia,Q8,,CASSANO ALLO IONIO,CS,87011,IT,,,,Q8,Q1634762
+,visa,,,TREBISACCE,CS,87011,IT,,,,,
+,visa,,,TREBISACCE,CS,87011,IT,,,,,
+,visa,,,CASSANO ALL' IONIO,CS,87011,IT,,,,,
+,visa,,,LAUROPOLI,CS,87011,IT,,,,,
+,visa,,,SIBARI,CS,87011,IT,,,,,
+19064d9ba019b99d5c3fb0de00081fda,western_union,GENOVESE LEONARDO,,Cassano Allo Ionio,COSENZA,87011,IT,+39 0981 70440,https://location.westernunion.com/it/cosenza/cassano-allo-ionio/19064d9ba019b99d5c3fb0de00081fda,Mo-Sa 07:30-21:00; Su 07:30-13:30,Western Union,Q861042
+43dc3c4df791fc6e727cdbe3d1d64985,western_union,BLACK AND WHITE SRLS,,Cassano All Jonio,COSENZA,87011,IT,+39 0981 74148,https://location.westernunion.com/it/cosenza/cassano-all-jonio/43dc3c4df791fc6e727cdbe3d1d64985,Mo-Su 05:00-23:00,Western Union,Q861042

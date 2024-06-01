@@ -1,10 +1,10 @@
 City,Place Name,Zipcode,Name
-Roppenheim,adidas,,unknown,adidas Outlet Store Roppenheim
-Entzheim,alamo,,unknown,Strasbourg Airport
-Mulhouse,alamo,,unknown,Mulhouse Train Station
-Strasbourg,alamo,,unknown,Strasbourg Train Station
-Saint Louis,alamo,,unknown,Basel-Mulhouse-Freiburg Airport
-Entzheim,national,,unknown,Strasbourg Airport
-Saint Louis,national,,unknown,Basel-Mulhouse-Freiburg Airport
-Mulhouse,national,,unknown,Mulhouse Train Station
-Strasbourg,national,,unknown,Strasbourg Train Station
+Roppenheim,adidas,"=""67480""",adidas Outlet Store Roppenheim
+Entzheim,alamo,"=""67960""",Strasbourg Airport
+Mulhouse,alamo,"=""68100""",Mulhouse Train Station
+Strasbourg,alamo,"=""67000""",Strasbourg Train Station
+Saint Louis,alamo,"=""68300""",Basel-Mulhouse-Freiburg Airport
+Entzheim,national,"=""67960""",Strasbourg Airport
+Saint Louis,national,"=""68300""",Basel-Mulhouse-Freiburg Airport
+Mulhouse,national,"=""68100""",Mulhouse Train Station
+Strasbourg,national,"=""67000""",Strasbourg Train Station

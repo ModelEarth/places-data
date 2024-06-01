@@ -1,24 +1,24 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-143762,conad_it,,"VIA GENNARO FINAMORE 1, 66010 GESSOPALENA",,CH,,IT,+39 0872 988103,https://www.conad.it/ricerca-negozi/margherita-conad-via-gennaro-finamore-1-66010-gessopalena--001708,Mo-Sa 08:00-13:00,Margherita Conad,
-144073,conad_it,Conad City,"VIA DON MOROSINI 104, 66010 TOLLO",,CH,,IT,+39 0871 969147,https://www.conad.it/ricerca-negozi/conad-city-via-don-morosini-104-66010-tollo--008240,Mo-Sa 08:00-19:30; Su 08:00-13:00,Conad City,Q57543102
-00PV006140,q8_italia,Q8,,MIGLIANICO,CH,,IT,,,,Q8,Q1634762
-00PV006036,q8_italia,Q8,,CHIETI SCALO,CH,,IT,,,,Q8,Q1634762
-,visa,,,LAMA DEI PELIGNI,CH,,IT,,,,,
-,visa,,,CASOLI,CH,,IT,,,,,
-,visa,,,GESSOPALENA,CH,,IT,,,,,
-,visa,,,ROCCAMONTEPIANO,CH,,IT,,,,,
-,visa,,,FARA FILIORUM PETRI,CH,,IT,,,,,
-,visa,,,FARA FILIORUM PETRI,CH,,IT,,,,,
-,visa,,,VACRI,CH,,IT,,,,,
-,visa,,,ORSOGNA,CH,,IT,,,,,
-,visa,,,GIULIANO TEATINO,CH,,IT,,,,,
-,visa,,,BUCCHIANICO,CH,,IT,,,,,
-,visa,,,RIPA TEATINA,CH,,IT,,,,,
-,visa,,,TOLLO,CH,,IT,,,,,
-,visa,,,TOLLO,CH,,IT,,,,,
-,visa,,,MIGLIANICO,CH,,IT,,,,,
-,visa,,,TORREVECCHIA TEATINA,CH,,IT,,,,,
-30b97652dbcc26b4d58d0a7c6e9ad700,western_union,PICCIANO MARTINA,,Canosa Sannita,CHIETI,,IT,+39 0871 93211,https://location.westernunion.com/it/chieti/canosa-sannita/30b97652dbcc26b4d58d0a7c6e9ad700,Mo-Sa 07:00-19:30; Su 08:00-12:30,Western Union,Q861042
-c04d1a6dbc73e262f74b5e1796d0d3b0,western_union,COSTANTINI LUCIO,,Torrevecchia Teatina,CHIETI,,IT,+39 0871 361743,https://location.westernunion.com/it/chieti/torrevecchia-teatina/c04d1a6dbc73e262f74b5e1796d0d3b0,Mo-Sa 07:00-20:30; Su 08:00-13:00,Western Union,Q861042
-41ac3251d57ca0413229f3883997dec7,western_union,TROIANO ALESSANDRO,,Ripa Teatina,CHIETI,,IT,+39 0871 390708,https://location.westernunion.com/it/chieti/ripa-teatina/41ac3251d57ca0413229f3883997dec7,Mo-Sa 09:00-20:00,Western Union,Q861042
-2b67bab8017340c1c333d524f0d3664f,western_union,DE LUCA ISABELLA,,Villamagna,CHIETI,,IT,+39 0871 300787,https://location.westernunion.com/it/chieti/villamagna/2b67bab8017340c1c333d524f0d3664f,Mo-Sa 07:00-20:00; Su 08:00-13:00,Western Union,Q861042
+143762,conad_it,,"VIA GENNARO FINAMORE 1, 66010 GESSOPALENA",,CH,66010,IT,+39 0872 988103,https://www.conad.it/ricerca-negozi/margherita-conad-via-gennaro-finamore-1-66010-gessopalena--001708,Mo-Sa 08:00-13:00,Margherita Conad,
+144073,conad_it,Conad City,"VIA DON MOROSINI 104, 66010 TOLLO",,CH,66010,IT,+39 0871 969147,https://www.conad.it/ricerca-negozi/conad-city-via-don-morosini-104-66010-tollo--008240,Mo-Sa 08:00-19:30; Su 08:00-13:00,Conad City,Q57543102
+00PV006140,q8_italia,Q8,,MIGLIANICO,CH,66010,IT,,,,Q8,Q1634762
+00PV006036,q8_italia,Q8,,CHIETI SCALO,CH,66010,IT,,,,Q8,Q1634762
+,visa,,,LAMA DEI PELIGNI,CH,66010,IT,,,,,
+,visa,,,CASOLI,CH,66010,IT,,,,,
+,visa,,,GESSOPALENA,CH,66010,IT,,,,,
+,visa,,,ROCCAMONTEPIANO,CH,66010,IT,,,,,
+,visa,,,FARA FILIORUM PETRI,CH,66010,IT,,,,,
+,visa,,,FARA FILIORUM PETRI,CH,66010,IT,,,,,
+,visa,,,VACRI,CH,66010,IT,,,,,
+,visa,,,ORSOGNA,CH,66010,IT,,,,,
+,visa,,,GIULIANO TEATINO,CH,66010,IT,,,,,
+,visa,,,BUCCHIANICO,CH,66010,IT,,,,,
+,visa,,,RIPA TEATINA,CH,66010,IT,,,,,
+,visa,,,TOLLO,CH,66010,IT,,,,,
+,visa,,,TOLLO,CH,66010,IT,,,,,
+,visa,,,MIGLIANICO,CH,66010,IT,,,,,
+,visa,,,TORREVECCHIA TEATINA,CH,66010,IT,,,,,
+30b97652dbcc26b4d58d0a7c6e9ad700,western_union,PICCIANO MARTINA,,Canosa Sannita,CHIETI,66010,IT,+39 0871 93211,https://location.westernunion.com/it/chieti/canosa-sannita/30b97652dbcc26b4d58d0a7c6e9ad700,Mo-Sa 07:00-19:30; Su 08:00-12:30,Western Union,Q861042
+c04d1a6dbc73e262f74b5e1796d0d3b0,western_union,COSTANTINI LUCIO,,Torrevecchia Teatina,CHIETI,66010,IT,+39 0871 361743,https://location.westernunion.com/it/chieti/torrevecchia-teatina/c04d1a6dbc73e262f74b5e1796d0d3b0,Mo-Sa 07:00-20:30; Su 08:00-13:00,Western Union,Q861042
+41ac3251d57ca0413229f3883997dec7,western_union,TROIANO ALESSANDRO,,Ripa Teatina,CHIETI,66010,IT,+39 0871 390708,https://location.westernunion.com/it/chieti/ripa-teatina/41ac3251d57ca0413229f3883997dec7,Mo-Sa 09:00-20:00,Western Union,Q861042
+2b67bab8017340c1c333d524f0d3664f,western_union,DE LUCA ISABELLA,,Villamagna,CHIETI,66010,IT,+39 0871 300787,https://location.westernunion.com/it/chieti/villamagna/2b67bab8017340c1c333d524f0d3664f,Mo-Sa 07:00-20:00; Su 08:00-13:00,Western Union,Q861042

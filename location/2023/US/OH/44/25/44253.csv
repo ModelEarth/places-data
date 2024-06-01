@@ -1,5 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-0371703000,sunoco_us,Sunoco,,LITCHFIELD,OH,,US,+1 330-725-3198,,24/7,Sunoco,Q1423218
-4425300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,9281 NORWALK RD,LITCHFIELD,OH,,US,,,,United States Postal Service,Q668687
-,visa,,,LITCHFIELD,OH,,US,,,,,
-,visa,,,LITCHFIELD,OH,,US,,,,,
+15380,dollar_general,Dollar General,,Litchfield,OH,44253,US,+1 330-591-2485,https://www.dollargeneral.com/store-directory/oh/litchfield/15380,Mo-Su 08:00-22:00,Dollar General,Q145168
+13074397,shell,9240 NORWALK RD,,LITCHFIELD,OH,44253,US,+1 330-952-0286,https://find.shell.com/us/fuel/13074397-9240-norwalk-rd,24/7,Shell,Q110716465
+0371703000,sunoco_us,Sunoco,,LITCHFIELD,OH,44253,US,+1 330-725-3198,,24/7,Sunoco,Q1423218
+4425300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,9281 NORWALK RD,LITCHFIELD,OH,44253,US,,,,United States Postal Service,Q668687
+,visa,,,LITCHFIELD,OH,44253,US,,,,,
+,visa,,,LITCHFIELD,OH,44253,US,,,,,
+85a413fd430bbbb7d79654b34fe686b1,western_union,DOLLAR GENERAL #15380,,Litchfield,OH,44253,US,+1 330-591-2485,https://location.westernunion.com/us/oh/litchfield/85a413fd430bbbb7d79654b34fe686b1,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,8 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1352674,usps,ALEXIS,,ALEXIS,IL,,US,+1 309-482-3264,,"Mo-Fr 08:00-12:00,13:00-15:00; Sa 09:00-11:00",United States Postal Service,Q668687
-6141200002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,101 S MAIN ST,ALEXIS,IL,,US,,,,United States Postal Service,Q668687
-6141200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,101 S MAIN ST,ALEXIS,IL,,US,,,,United States Postal Service,Q668687
-6141200004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,101 S MAIN ST,ALEXIS,IL,,US,,,,United States Postal Service,Q668687
-,visa,,,ALEXIS,IL,,US,,,,,
-,visa,,,ALEXIS,IL,,US,,,,,
-,visa,,,ALEXIS,IL,,US,,,,,
+21078,dollar_general,Dollar General,,Alexis,IL,61412,US,+1 309-322-2050,https://www.dollargeneral.com/store-directory/il/alexis/21078,Mo-Su 08:00-22:00,Dollar General,Q145168
+0000900587,phillips_66_conoco_76,ALEXIS 66,,ALEXIS,IL,61412,US,+1 309-482-3848,,,Conoco,Q109341187
+1352674,usps,ALEXIS,,ALEXIS,IL,61412,US,+1 309-482-3264,,"Mo-Fr 08:00-12:00,13:00-15:00; Sa 09:00-11:00",United States Postal Service,Q668687
+6141200002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,101 S MAIN ST,ALEXIS,IL,61412,US,,,,United States Postal Service,Q668687
+6141200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,101 S MAIN ST,ALEXIS,IL,61412,US,,,,United States Postal Service,Q668687
+6141200004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,101 S MAIN ST,ALEXIS,IL,61412,US,,,,United States Postal Service,Q668687
+,visa,,,ALEXIS,IL,61412,US,,,,,
+,visa,,,ALEXIS,IL,61412,US,,,,,
+,visa,,,ALEXIS,IL,61412,US,,,,,

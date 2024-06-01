@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1052880,alamo,Mainz train station,,Mainz,RP,,DE,+49 6131 144900,,,ALAMO,Q1429287
-10004985,edeka_de,EDEKA Deckenbach,,Mainz,Rheinland-Pfalz,,DE,+49 6131 588012,https://www.edeka.de/eh/südwest/edeka-deckenbach-dr.-martin-luther-king-weg-20/index.jsp,Mo-Sa 08:00-20:00,EDEKA,Q701755
-1052881,national,Mainz train station,,Mainz,RP,,DE,+49 6131 144900,,,NATIONAL,Q1424142
-,visa,,,MAINZ-EBERSHEIM,RHEINLAND-PFALZ,,DE,,,,,
-,visa,,,MAINZ,RHEINLAND-PFALZ,,DE,,,,,
-ade0cd0b406ad6691e0bb87f5d72ed6c,western_union,KOPIERZENTRUM MAINZ,,Mainz,RHEINLAND PFALZ,,DE,+49 6131 372488,https://location.westernunion.com/de/rheinland-pfalz/mainz/ade0cd0b406ad6691e0bb87f5d72ed6c,Mo-Fr 09:00-18:00; Sa 09:00-13:00,Western Union,Q861042
+1052880,alamo,Mainz train station,,Mainz,RP,55122,DE,+49 6131 144900,,,ALAMO,Q1429287
+10004985,edeka_de,EDEKA Deckenbach,,Mainz,Rheinland-Pfalz,55122,DE,+49 6131 588012,https://www.edeka.de/eh/südwest/edeka-deckenbach-dr.-martin-luther-king-weg-20/index.jsp,Mo-Sa 08:00-20:00,EDEKA,Q701755
+1052881,national,Mainz train station,,Mainz,RP,55122,DE,+49 6131 144900,,,NATIONAL,Q1424142
+,visa,,,MAINZ-EBERSHEIM,RHEINLAND-PFALZ,55122,DE,,,,,
+,visa,,,MAINZ,RHEINLAND-PFALZ,55122,DE,,,,,
+ade0cd0b406ad6691e0bb87f5d72ed6c,western_union,KOPIERZENTRUM MAINZ,,Mainz,RHEINLAND PFALZ,55122,DE,+49 6131 372488,https://location.westernunion.com/de/rheinland-pfalz/mainz/ade0cd0b406ad6691e0bb87f5d72ed6c,Mo-Fr 09:00-18:00; Sa 09:00-13:00,Western Union,Q861042

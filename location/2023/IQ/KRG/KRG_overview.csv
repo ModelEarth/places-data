@@ -1,8 +1,8 @@
 City,Place Name,Zipcode,Name
-DUHOK,visa,,unknown,unknown
-ERBIL,visa,,unknown,unknown
-EBIL,visa,,unknown,unknown
-SULAYMANIYAH,visa,,unknown,unknown
-SULAYMANIAYAH,visa,,unknown,unknown
-SULAYMNIAYAH,visa,,unknown,unknown
-SULAYMANIAH,visa,,unknown,unknown
+DUHOK,visa,"=""42002""",unknown
+ERBIL,visa,"=""964""",unknown
+EBIL,visa,"=""964""",unknown
+SULAYMANIYAH,visa,"=""964""",unknown
+SULAYMANIAYAH,visa,"=""964""",unknown
+SULAYMNIAYAH,visa,"=""964""",unknown
+SULAYMANIAH,visa,"=""964""",unknown

@@ -1,37 +1,44 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-22198,bluerhino,Pilot Travel #339,,Covington,IN,,US,+1 765-793-7307,,,Blue Rhino,Q65681213
-170645,bluerhino,Riley Mart,,Covington,IN,,US,+1 765-793-8067,,,Blue Rhino,Q65681213
-203202,bluerhino,CASEY'S GENERAL STORE #1994,,COVINGTON,IN,,US,+1 765-793-2148,,,Blue Rhino,Q65681213
-165491,bluerhino,Valero - Trojan Mart,,Covington,IN,,US,+1 765-814-2025,,,Blue Rhino,Q65681213
-51575,citi,ATM CVS,,Covington,IN,,US,,,,Citibank,Q857063
-6669,cvs_us,CVS Pharmacy,,Covington,IN,,US,+1 765-793-4511,https://www.cvs.com/store-locator/covington-in-pharmacies/511-third-st-covington-in-47932/storeid=6669,Mo-Fr 08:00-21:00; Sa 09:00-21:00; Su 10:00-18:00,CVS Pharmacy,Q2078880
-358490,dunkin_us,Dunkin',,Covington,IN,,US,+1 765-793-7307,https://locations.dunkindonuts.com/en/in/covington/16502-indiana-63/358490,24/7,Dunkin',Q847743
-https://local.fedex.com/#25237088,fedex,,,Covington,IN,,US,+1 800-463-3339,https://local.fedex.com/en-us/in/covington/lafac,,FedEx,Q459477
-Motorcraft3056USAEnglish,ford,Warrick Motor Co Inc,,Indiana,IN,,US,+1 765-793-2233,,,Ford,Q44294
-https://www.ford.com/dealerships/dealer-details/in/covington/heartland-ford/,ford_dealers_us,Heartland Ford,,Covington,IN,,US,+1 765-791-1096,https://www.ford.com/dealerships/dealer-details/in/covington/heartland-ford/,Mo-Fr 08:00-18:00; Sa 09:00-15:00,Ford Motor Company,Q44294
-14919,h_r_block,H&R Block,,Covington,IN,,US,+1 765-793-2569,https://www.hrblock.com/local-tax-offices/indiana/covington/305-union-st/14919/,,H&R Block,Q5627799
-218325,marathon_petroleum_us,COVINGTON MARATHON,,COVINGTON,IN,,US,+1 765-793-2799,,,Marathon,Q458363
-158201,marathon_petroleum_us,Downtown Marathon,,Covington,IN,,US,+1 765-793-8067,,,Marathon,Q458363
-3770,mightyflame,POWELL HOME CENTER,,Covington,IN,,US,+1 765-793-8888,,,Mighty Flame,
-339,pilot_flyingj,ONE9 Travel Center,,Covington,IN,,US,+1 765-793-7307,https://locations.pilotflyingj.com/us/in/covington/16502-north-state-road-63,,ONE9 Travel Center,Q1434601
-https://restaurants.subway.com/#14902366,subway,Subway,,Covington Fountain,IN,,US,+1 765-793-3239,https://restaurants.subway.com/united-states/in/covington/503-3rd-st,Mo-Su 08:00-21:00,Subway,Q244457
-1359468,usps,COVINGTON,,COVINGTON,IN,,US,+1 765-793-2581,,Mo-Fr 08:30-16:30; Sa 09:30-11:30,United States Postal Service,Q668687
-4793200003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,16502 N STATE ROAD 63,COVINGTON,IN,,US,,,,United States Postal Service,Q668687
-4793200001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,418 LIBERTY ST,COVINGTON,IN,,US,,,,United States Postal Service,Q668687
-4793200006,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,418 LIBERTY ST,COVINGTON,IN,,US,,,,United States Postal Service,Q668687
-4793200008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,418 LIBERTY ST,COVINGTON,IN,,US,,,,United States Postal Service,Q668687
-4793200005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,301 4TH ST,COVINGTON,IN,,US,,,,United States Postal Service,Q668687
-,visa,,,COVINGTON,IN,,US,,,,,
-,visa,,,COVINGTON,IN,,US,,,,,
-,visa,,,COVINGTON,IN,,US,,,,,
-,visa,,,COVINGTON,IN,,US,,,,,
-,visa,,,COVINGTON,IN,,US,,,,,
-,visa,,,COVINGTON,IN,,US,,,,,
-,visa,,,COVINGTON,IN,,US,,,,,
-,visa,,,COVINGTON,IN,,US,,,,,
-,visa,,,COVINGTON,IN,,US,,,,,
-,visa,,,COVINGTON,IN,,US,,,,,
-,visa,,,COVINGTON,IN,,US,,,,,
-,visa,,,COVINGTON,IN,,US,,,,,
-,visa,,,COVINGTON,IN,,US,,,,,
-,visa,,,COVINGTON,IN,,US,,,,,
+06269,ace_hardware,Powell Ace Home Center,,Covington,IN,47932,US,+1 765-793-8888,,Mo-Fr 07:30-18:00; Sa 08:00-16:00; Su 12:00-16:00,Ace Hardware,Q4672981
+22198,bluerhino,Pilot Travel #339,,Covington,IN,47932,US,+1 765-793-7307,,,Blue Rhino,Q65681213
+170645,bluerhino,Riley Mart,,Covington,IN,47932,US,+1 765-793-8067,,,Blue Rhino,Q65681213
+203202,bluerhino,CASEY'S GENERAL STORE #1994,,COVINGTON,IN,47932,US,+1 765-793-2148,,,Blue Rhino,Q65681213
+165491,bluerhino,Valero - Trojan Mart,,Covington,IN,47932,US,+1 765-814-2025,,,Blue Rhino,Q65681213
+51575,citi,ATM CVS,,Covington,IN,47932,US,,,,Citibank,Q857063
+6669,cvs_us,CVS Pharmacy,,Covington,IN,47932,US,+1 765-793-4511,https://www.cvs.com/store-locator/covington-in-pharmacies/511-third-st-covington-in-47932/storeid=6669,Mo-Fr 08:00-21:00; Sa 09:00-21:00; Su 10:00-18:00,CVS Pharmacy,Q2078880
+1381,dollar_general,Dollar General,,Covington,IN,47932,US,+1 765-231-5135,https://www.dollargeneral.com/store-directory/in/covington/1381,Mo-Su 08:00-21:00,Dollar General,Q145168
+358490,dunkin_us,Dunkin',,Covington,IN,47932,US,+1 765-793-7307,https://locations.dunkindonuts.com/en/in/covington/16502-indiana-63/358490,24/7,Dunkin',Q847743
+https://local.fedex.com/#25237088,fedex,,,Covington,IN,47932,US,+1 800-463-3339,https://local.fedex.com/en-us/in/covington/lafac,,FedEx,Q459477
+Motorcraft3056USAEnglish,ford,Warrick Motor Co Inc,,Indiana,IN,47932,US,+1 765-793-2233,,,Ford,Q44294
+https://www.ford.com/dealerships/dealer-details/in/covington/heartland-ford/,ford_dealers_us,Heartland Ford,,Covington,IN,47932,US,+1 765-791-1096,https://www.ford.com/dealerships/dealer-details/in/covington/heartland-ford/,Mo-Fr 08:00-18:00; Sa 09:00-15:00,Ford Motor Company,Q44294
+14919,h_r_block,H&R Block,,Covington,IN,47932,US,+1 765-793-2569,https://www.hrblock.com/local-tax-offices/indiana/covington/305-union-st/14919/,,H&R Block,Q5627799
+218325,marathon_petroleum_us,COVINGTON MARATHON,,COVINGTON,IN,47932,US,+1 765-793-2799,,,Marathon,Q458363
+158201,marathon_petroleum_us,Downtown Marathon,,Covington,IN,47932,US,+1 765-793-8067,,,Marathon,Q458363
+3770,mightyflame,POWELL HOME CENTER,,Covington,IN,47932,US,+1 765-793-8888,,,Mighty Flame,
+66022103,moneygram,CVS - #6669,,COVINGTON,IN,47932,US,+1 765-793-4511,,Mo-Fr 08:00-21:00; Sa 09:00-21:00; Su 10:00-18:00,MoneyGram,Q1944412
+339,pilot_flyingj,ONE9 Travel Center,,Covington,IN,47932,US,+1 765-793-7307,https://locations.pilotflyingj.com/us/in/covington/16502-north-state-road-63,,ONE9 Travel Center,Q1434601
+https://restaurants.subway.com/#14902366,subway,Subway,,Covington Fountain,IN,47932,US,+1 765-793-3239,https://restaurants.subway.com/united-states/in/covington/503-3rd-st,Mo-Su 08:00-21:00,Subway,Q244457
+1359468,usps,COVINGTON,,COVINGTON,IN,47932,US,+1 765-793-2581,,Mo-Fr 08:30-16:30; Sa 09:30-11:30,United States Postal Service,Q668687
+4793200003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,16502 N STATE ROAD 63,COVINGTON,IN,47932,US,,,,United States Postal Service,Q668687
+4793200001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,418 LIBERTY ST,COVINGTON,IN,47932,US,,,,United States Postal Service,Q668687
+4793200006,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,418 LIBERTY ST,COVINGTON,IN,47932,US,,,,United States Postal Service,Q668687
+4793200008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,418 LIBERTY ST,COVINGTON,IN,47932,US,,,,United States Postal Service,Q668687
+4793200005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,301 4TH ST,COVINGTON,IN,47932,US,,,,United States Postal Service,Q668687
+0000011575,valero,Covington Food Mart,,Covington,IN,47932,US,+1 765-793-1106,https://locations.valero.com/en-us/LocationDetails/Index/215-11TH-STREET/0000011575,,Valero,Q1283291
+,visa,,,COVINGTON,IN,47932,US,,,,,
+,visa,,,COVINGTON,IN,47932,US,,,,,
+,visa,,,COVINGTON,IN,47932,US,,,,,
+,visa,,,COVINGTON,IN,47932,US,,,,,
+,visa,,,COVINGTON,IN,47932,US,,,,,
+,visa,,,COVINGTON,IN,47932,US,,,,,
+,visa,,,COVINGTON,IN,47932,US,,,,,
+,visa,,,COVINGTON,IN,47932,US,,,,,
+,visa,,,COVINGTON,IN,47932,US,,,,,
+,visa,,,COVINGTON,IN,47932,US,,,,,
+,visa,,,COVINGTON,IN,47932,US,,,,,
+,visa,,,COVINGTON,IN,47932,US,,,,,
+,visa,,,COVINGTON,IN,47932,US,,,,,
+,visa,,,COVINGTON,IN,47932,US,,,,,
+,visa,,,COVINGTON,IN,47932,US,,,,,
+997baf61be940bf836d4a3ed65d8dbfe,western_union,DOLLAR GENERAL #1381,,Covington,IN,47932,US,+1 765-231-5135,https://location.westernunion.com/us/in/covington/997baf61be940bf836d4a3ed65d8dbfe,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042
+ceb049923a61ca267e1638aa6c8b4b87,western_union,COUNTY MARKET #507,,Covington,IN,47932,US,+1 765-793-2352,https://location.westernunion.com/us/in/covington/ceb049923a61ca267e1638aa6c8b4b87,Mo-Su 06:00-22:00,Western Union,Q861042

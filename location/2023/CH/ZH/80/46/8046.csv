@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-10023359,shell,SHELL FURTTAL.,,ZUERICH,Zürich,,CH,+41 44 371 58 28,https://find.shell.com/ch/fuel/10023359-shell-furttal,,Shell,Q110716465
-,visa,,,ZURICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
+10023359,shell,SHELL FURTTAL.,,ZUERICH,Zürich,8046,CH,+41 44 371 58 28,https://find.shell.com/ch/fuel/10023359-shell-furttal,,Shell,Q110716465
+,visa,,,ZURICH,ZH,8046,CH,,,,,
+,visa,,,ZUERICH,ZH,8046,CH,,,,,
+,visa,,,ZUERICH,ZH,8046,CH,,,,,
+,visa,,,ZUERICH,ZH,8046,CH,,,,,

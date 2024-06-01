@@ -1,90 +1,90 @@
 City,Place Name,Zipcode,Name
-Follonica,arcaplanet_it,,unknown,Arcaplanet
-Grosseto,arcaplanet_it,,unknown,Arcaplanet
-PUNTA ALA,aveda,,unknown,CHERA GROUP gr-punta ala
-Grosseto,avis,,unknown,Avis Italy Grosseto
-GROSSETO,bmw_group,,unknown,F.LLI GORI LUCA E ANDREA SNC
-Follonica,brico_io_it,,unknown,FOLLONICA
-unknown,conad_it,VIA PANORAMICA 64/66 58019 MONTE ARGENTARIO,unknown,Conad City
-unknown,conad_it,Piazza della Repubblica SNC 58015 ORBETELLO,unknown,Conad City
-unknown,conad_it,VIA FRANCO BAGHINI 57 58016 ORBETELLO,unknown,unknown
-unknown,conad_it,VIA CLODIA SNC 58100 GROSSETO,unknown,Conad
-unknown,conad_it,Via Castiglionese SNC 58100 GROSSETO,unknown,unknown
-unknown,conad_it,Via Scansanese SNC 58100 GROSSETO,unknown,Conad
-unknown,conad_it,Via Scansanese 175 175/A 58100 GROSSETO,unknown,unknown
-unknown,conad_it,VIA BULGARIA 35 58100 GROSSETO,unknown,unknown
-unknown,conad_it,VIA SENEGAL 9 58100 GROSSETO,unknown,Conad
-unknown,conad_it,VIA SPAGNA 14 58022 FOLLONICA,unknown,Conad City
-unknown,conad_it,VIA PRAGA 6 58022 FOLLONICA,unknown,unknown
-unknown,conad_it,VIA LITORANEA 81 58022 FOLLONICA,unknown,Conad City
-unknown,conad_it,VIA RISORGIMENTO 76 58031 ARCIDOSSO,unknown,Conad
-unknown,conad_it,Via XXV Aprile SNC 58024 MASSA MARITTIMA,unknown,Conad
-Follonica,gamestop_it,,unknown,FOLLONICA
-Grosseto,gamestop_it,,unknown,GROSSETO
-Grosseto,giunti_al_punto_it,Corso Carducci 67 58100 Grosseto GR,unknown,Libreria Giunti al Punto Grosseto
-SCANSANO,moneygram,,unknown,POSTE ITALIANE
-ROCCASTRADA,moneygram,,unknown,POSTE ITALIANE
-GROSSETO,moneygram,,unknown,HASSAN POINT
-MONTE ARGENTARIO,moneygram,,unknown,TABACCHERIA LA VOLTARELLA DI ORSINI
-FOLLONICA,moneygram,,unknown,TABACCHERIA RICEVITORIA BATTAGLIA
-Grosseto,petit_bateau,,unknown,Ragazzi Italiani
-ORBETELLO,q8_italia,,unknown,Q8
-MANCIANO,q8_italia,,unknown,Q8
-SCANSANO,q8_italia,,unknown,Q8
-CASTIGLIONE DELLA PESCAIA,q8_italia,,unknown,Q8
-ARCIDOSSO,q8_italia,,unknown,Q8
-FOLLONICA-LOC P.RANIERI,q8_italia,,unknown,Q8 Easy
-GAVORRANO,q8_italia,,unknown,Q8
-ISOLA DEL GIGLIO,q8_italia,,unknown,Q8
-GROSSETO,q8_italia,,unknown,Q8 Easy
-CAPALBIO LC.NUNZIATELLA,q8_italia,,unknown,Q8
-CIVITELLA PAGANICO,q8_italia,,unknown,Q8
-unknown,remax_it,- - Roccastrada GR Italia,unknown,RE/MAX  Prossima Apertura in Roccatederighi
-unknown,remax_it,Via Guglielmo Marconi 31 58019 Monte Argentario GR Italia,unknown,RE/MAX Silver
-unknown,remax_it,in Via Tripoli 28/30° 58100 Grosseto GR Italia,unknown,RE/MAX Silver 2
-unknown,remax_it,Corso Italia 144/146 58015 Orbetello GR Italia,unknown,RE/MAX Silver 4
-Grosseto,shell,,unknown,Grosseto
-Gavorrano,shell,,unknown,Gavorrano
-Follonica,shell,,unknown,Follonica
-Massa Marittima,shell,,unknown,Massa Marittima
-unknown,skoda,,unknown,EUROMOTORI S.P.A.
-Grosseto,tigota_it,,unknown,Tigotà
-Osio Sotto,tigota_it,,unknown,Tigotà
-Busseto,tigota_it,,unknown,Tigotà
-GROSSETO,visa,,unknown,unknown
-FOLLONICA,visa,,unknown,unknown
-GIGLIO PORTO,visa,,unknown,unknown
-ISOLA DEL GIGLIO,visa,,unknown,unknown
-MONTE ARGENTARIO,visa,,unknown,unknown
-PORTO ERCOLE,visa,,unknown,unknown
-PORTO SANTO STEFANO,visa,,unknown,unknown
-ORBETELLO,visa,,unknown,unknown
-CAPALBIO STAZIONE,visa,,unknown,unknown
-PUNTA ALA,visa,,unknown,unknown
-CAPALBIO,visa,,unknown,unknown
-FONTEBLANDA,visa,,unknown,unknown
-MANCIANO,visa,,unknown,unknown
-MARINA DI GROSSETO,visa,,unknown,unknown
-CASTIGLIONE DELLA PESCAI,visa,,unknown,unknown
-CASTIGLIONE DELLA PESCAIA,visa,,unknown,unknown
-SCANSANO,visa,,unknown,unknown
-PITIGLIANO,visa,,unknown,unknown
-MARSILIANA,visa,,unknown,unknown
-SORANO,visa,,unknown,unknown
-SEMPRONIANO,visa,,unknown,unknown
-ROSELLE TERME,visa,,unknown,unknown
-MONTEPESCALI STAZIONE,visa,,unknown,unknown
-SCARLINO SCALO,visa,,unknown,unknown
-BAGNO GAVORRANO,visa,,unknown,unknown
-GAVORRANO,visa,,unknown,unknown
-ALBINIA,visa,,unknown,unknown
-CASTELL'AZZARA,visa,,unknown,unknown
-SANTA FIORA,visa,,unknown,unknown
-RIBOLLA,visa,,unknown,unknown
-ARCIDOSSO,visa,,unknown,unknown
-CASTEL DEL PIANO,visa,,unknown,unknown
-MASSA MARITTIMA,visa,,unknown,unknown
-ROCCASTRADA,visa,,unknown,unknown
-MONTENERO,visa,,unknown,unknown
-Orbetello,western_union,,unknown,BIANCHI SILVIA
-Capalbio,western_union,,unknown,MURRI MICHELE
+Follonica,arcaplanet_it,"=""58022""",Arcaplanet
+Grosseto,arcaplanet_it,"=""58100""",Arcaplanet
+PUNTA ALA,aveda,"=""58043""",CHERA GROUP gr-punta ala
+Grosseto,avis,"=""58100""",Avis Italy Grosseto
+GROSSETO,bmw_group,"=""58100""",F.LLI GORI LUCA E ANDREA SNC
+Follonica,brico_io_it,"=""58022""",FOLLONICA
+unknown,conad_it,"=""58019""",Conad City
+unknown,conad_it,"=""58015""",Conad City
+unknown,conad_it,"=""58016""",unknown
+unknown,conad_it,"=""58100""",Conad
+unknown,conad_it,"=""58100""",unknown
+unknown,conad_it,"=""58100""",Conad
+unknown,conad_it,"=""58100""",unknown
+unknown,conad_it,"=""58100""",unknown
+unknown,conad_it,"=""58100""",Conad
+unknown,conad_it,"=""58022""",Conad City
+unknown,conad_it,"=""58022""",unknown
+unknown,conad_it,"=""58022""",Conad City
+unknown,conad_it,"=""58031""",Conad
+unknown,conad_it,"=""58024""",Conad
+Follonica,gamestop_it,"=""58022""",FOLLONICA
+Grosseto,gamestop_it,"=""58100""",GROSSETO
+Grosseto,giunti_al_punto_it,"=""58100""",Libreria Giunti al Punto Grosseto
+SCANSANO,moneygram,"=""58054""",POSTE ITALIANE
+ROCCASTRADA,moneygram,"=""58036""",POSTE ITALIANE
+GROSSETO,moneygram,"=""58100""",HASSAN POINT
+MONTE ARGENTARIO,moneygram,"=""58019""",TABACCHERIA LA VOLTARELLA DI ORSINI
+FOLLONICA,moneygram,"=""58022""",TABACCHERIA RICEVITORIA BATTAGLIA
+Grosseto,petit_bateau,"=""58100""",Ragazzi Italiani
+ORBETELLO,q8_italia,"=""58010""",Q8
+MANCIANO,q8_italia,"=""58014""",Q8
+SCANSANO,q8_italia,"=""58054""",Q8
+CASTIGLIONE DELLA PESCAIA,q8_italia,"=""58043""",Q8
+ARCIDOSSO,q8_italia,"=""58031""",Q8
+FOLLONICA-LOC P.RANIERI,q8_italia,"=""58022""",Q8 Easy
+GAVORRANO,q8_italia,"=""58023""",Q8
+ISOLA DEL GIGLIO,q8_italia,"=""58012""",Q8
+GROSSETO,q8_italia,"=""58100""",Q8 Easy
+CAPALBIO LC.NUNZIATELLA,q8_italia,"=""58100""",Q8
+CIVITELLA PAGANICO,q8_italia,"=""58045""",Q8
+unknown,remax_it,unknown,RE/MAX  Prossima Apertura in Roccatederighi
+unknown,remax_it,"=""58019""",RE/MAX Silver
+unknown,remax_it,"=""58100""",RE/MAX Silver 2
+unknown,remax_it,"=""58015""",RE/MAX Silver 4
+Grosseto,shell,"=""58100""",Grosseto
+Gavorrano,shell,"=""58023""",Gavorrano
+Follonica,shell,"=""58033""",Follonica
+Massa Marittima,shell,"=""58024""",Massa Marittima
+unknown,skoda,"=""58100""",EUROMOTORI S.P.A.
+Grosseto,tigota_it,"=""58100""",Tigotà
+Osio Sotto,tigota_it,"=""24046""",Tigotà
+Busseto,tigota_it,"=""43011""",Tigotà
+GROSSETO,visa,"=""58100""",unknown
+FOLLONICA,visa,"=""58022""",unknown
+GIGLIO PORTO,visa,"=""58012""",unknown
+ISOLA DEL GIGLIO,visa,"=""58013""",unknown
+MONTE ARGENTARIO,visa,"=""58019""",unknown
+PORTO ERCOLE,visa,"=""58018""",unknown
+PORTO SANTO STEFANO,visa,"=""58019""",unknown
+ORBETELLO,visa,"=""58015""",unknown
+CAPALBIO STAZIONE,visa,"=""58011""",unknown
+PUNTA ALA,visa,"=""58043""",unknown
+CAPALBIO,visa,"=""58011""",unknown
+FONTEBLANDA,visa,"=""58015""",unknown
+MANCIANO,visa,"=""58014""",unknown
+MARINA DI GROSSETO,visa,"=""58100""",unknown
+CASTIGLIONE DELLA PESCAI,visa,"=""58043""",unknown
+CASTIGLIONE DELLA PESCAIA,visa,"=""58043""",unknown
+SCANSANO,visa,"=""58054""",unknown
+PITIGLIANO,visa,"=""58017""",unknown
+MARSILIANA,visa,"=""58014""",unknown
+SORANO,visa,"=""58010""",unknown
+SEMPRONIANO,visa,"=""58055""",unknown
+ROSELLE TERME,visa,"=""58100""",unknown
+MONTEPESCALI STAZIONE,visa,"=""58100""",unknown
+SCARLINO SCALO,visa,"=""58020""",unknown
+BAGNO GAVORRANO,visa,"=""58023""",unknown
+GAVORRANO,visa,"=""58021""",unknown
+ALBINIA,visa,"=""58015""",unknown
+CASTELL'AZZARA,visa,"=""58034""",unknown
+SANTA FIORA,visa,"=""58037""",unknown
+RIBOLLA,visa,"=""58027""",unknown
+ARCIDOSSO,visa,"=""58033""",unknown
+CASTEL DEL PIANO,visa,"=""58033""",unknown
+MASSA MARITTIMA,visa,"=""58024""",unknown
+ROCCASTRADA,visa,"=""58036""",unknown
+MONTENERO,visa,"=""58033""",unknown
+Orbetello,western_union,"=""58015""",BIANCHI SILVIA
+Capalbio,western_union,"=""58011""",MURRI MICHELE

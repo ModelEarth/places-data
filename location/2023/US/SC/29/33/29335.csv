@@ -1,16 +1,22 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-24100,dollar_general,Dollar General,,Enoree,SC,,US,+1 615-855-4000,https://www.dollargeneral.com/store-directory/sc/enoree/24100,Mo-Su 08:00-22:00,Dollar General,Q145168
-https://local.fedex.com/#25228325,fedex,,,Enoree,SC,,US,+1 800-463-3339,https://local.fedex.com/en-us/sc/enoree/gspdh,,FedEx,Q459477
-1504316,hardees_us,Hardee's,,Enoree,SC,,US,+1 864-969-7085,https://locations.hardees.com/sc/enoree/3883-cross-anchor-road,,Hardee's,Q1585088
-157155,marathon_petroleum_us,LC 3844,,ENOREE,SC,,US,+1 864-969-6408,,,Marathon,Q458363
-294,roadys_us,Hot Spot T/S #6004,,Enoree,SC,,US,+1 864-969-7081,,24/7,Roady’s Truck Stops,Q7339701
-1362647,usps,ENOREE,,ENOREE,SC,,US,+1 864-969-3110,,"Mo-Fr 08:00-12:00,14:00-16:00; Sa 09:00-10:00",United States Postal Service,Q668687
-2933500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1369 PARKER RD,ENOREE,SC,,US,,,,United States Postal Service,Q668687
-2933500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1369 PARKER RD,ENOREE,SC,,US,,,,United States Postal Service,Q668687
-2933500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1369 PARKER RD,ENOREE,SC,,US,,,,United States Postal Service,Q668687
-,visa,,,ENOREE,SC,,US,,,,,
-,visa,,,ENOREE,SC,,US,,,,,
-,visa,,,ENOLEE,SC,,US,,,,,
-,visa,,,DUNCAN,SC,,US,,,,,
-99c08d4e545871741731309e5b3e6620,western_union,LIL CRICKET #3844,,Enoree,SC,,US,+1 864-969-6408,https://location.westernunion.com/us/sc/enoree/99c08d4e545871741731309e5b3e6620,Mo-Su 06:00-22:00,Western Union,Q861042
-086f9ba47dd91cb60f15e13b6b37e8d4,western_union,DOLLAR GENERAL #24100,,Enoree,SC,,US,+1 864-670-8415,https://location.westernunion.com/us/sc/enoree/086f9ba47dd91cb60f15e13b6b37e8d4,Mo-Su 08:00-22:00,Western Union,Q861042
+24100,dollar_general,Dollar General,,Enoree,SC,29335,US,+1 615-855-4000,https://www.dollargeneral.com/store-directory/sc/enoree/24100,Mo-Su 08:00-22:00,Dollar General,Q145168
+11220,dollar_general,Dollar General,,Enoree,SC,29335,US,+1 864-479-1270,https://www.dollargeneral.com/store-directory/sc/enoree/11220,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25228325,fedex,,,Enoree,SC,29335,US,+1 800-463-3339,https://local.fedex.com/en-us/sc/enoree/gspdh,,FedEx,Q459477
+1504316,hardees_us,Hardee's,,Enoree,SC,29335,US,+1 864-969-7085,https://locations.hardees.com/sc/enoree/3883-cross-anchor-road,,Hardee's,Q1585088
+157155,marathon_petroleum_us,LC 3844,,ENOREE,SC,29335,US,+1 864-969-6408,,,Marathon,Q458363
+294,roadys_us,Hot Spot T/S #6004,,Enoree,SC,29335,US,+1 864-969-7081,,24/7,Roady’s Truck Stops,Q7339701
+10004980,shell,3883 CROSS ANCHOR RD,,ENOREE,SC,29335,US,+1 864-969-7081,https://find.shell.com/us/fuel/10004980-3883-cross-anchor-rd,24/7,Shell,Q110716465
+1362647,usps,ENOREE,,ENOREE,SC,29335,US,+1 864-969-3110,,"Mo-Fr 08:00-12:00,14:00-16:00; Sa 09:00-10:00",United States Postal Service,Q668687
+2933500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1369 PARKER RD,ENOREE,SC,29335,US,,,,United States Postal Service,Q668687
+2933500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1369 PARKER RD,ENOREE,SC,29335,US,,,,United States Postal Service,Q668687
+2933500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1369 PARKER RD,ENOREE,SC,29335,US,,,,United States Postal Service,Q668687
+0000002875,valero,Li'l Cricket 3839,,ENOREE,SC,29335,US,,https://locations.valero.com/en-us/LocationDetails/Index/2320-HIGHWAY-92/0000002875,24/7,Valero,Q1283291
+0000010375,valero,Li'l Cricket 3828,,ENOREE,SC,29335,US,+1 864-969-9969,https://locations.valero.com/en-us/LocationDetails/Index/11900-HIGHWAY-56/0000010375,24/7,Valero,Q1283291
+,visa,,,ENOREE,SC,29335,US,,,,,
+,visa,,,ENOREE,SC,29335,US,,,,,
+,visa,,,ENOLEE,SC,29335,US,,,,,
+,visa,,,DUNCAN,SC,29335,US,,,,,
+281ad72779af413cdc5be59ff3ade6ef,western_union,LIL CRICKET #3828,,Enoree,SC,29335,US,+1 864-969-9969,https://location.westernunion.com/us/sc/enoree/281ad72779af413cdc5be59ff3ade6ef,Mo-Su 06:00-22:00,Western Union,Q861042
+56f15f9fcf37834fb2c76a8408738232,western_union,SCOTCHMAN #3839,,Enoree,SC,29335,US,+1 864-969-4891,https://location.westernunion.com/us/sc/enoree/56f15f9fcf37834fb2c76a8408738232,Mo-Su 06:00-22:00,Western Union,Q861042
+99c08d4e545871741731309e5b3e6620,western_union,LIL CRICKET #3844,,Enoree,SC,29335,US,+1 864-969-6408,https://location.westernunion.com/us/sc/enoree/99c08d4e545871741731309e5b3e6620,Mo-Su 06:00-22:00,Western Union,Q861042
+086f9ba47dd91cb60f15e13b6b37e8d4,western_union,DOLLAR GENERAL #24100,,Enoree,SC,29335,US,+1 864-670-8415,https://location.westernunion.com/us/sc/enoree/086f9ba47dd91cb60f15e13b6b37e8d4,Mo-Su 08:00-22:00,Western Union,Q861042

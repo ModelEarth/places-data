@@ -1,13 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-203264,bluerhino,CASEY'S GENERAL STORE #3307,,BAINBRIDGE,IN,,US,+1 765-522-2011,,,Blue Rhino,Q65681213
-https://local.fedex.com/#25237072,fedex,,,Bainbridge,IN,,US,+1 800-463-3339,https://local.fedex.com/en-us/in/bainbridge/hnbai,,FedEx,Q459477
-246434,marathon_petroleum_us,Bainbridge Foodmart,,Bainbridge,IN,,US,+1 765-481-7475,,,Marathon,Q458363
-1353880,usps,BAINBRIDGE,,BAINBRIDGE,IN,,US,+1 765-522-6720,,"Mo-Fr 08:30-12:30,13:30-15:30; Sa 09:00-11:00",United States Postal Service,Q668687
-4610500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,106 W MAIN ST,BAINBRIDGE,IN,,US,,,,United States Postal Service,Q668687
-4610500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,106 W MAIN ST,BAINBRIDGE,IN,,US,,,,United States Postal Service,Q668687
-4610500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,106 W MAIN ST,BAINBRIDGE,IN,,US,,,,United States Postal Service,Q668687
-,visa,,,BAINBRIDGE,IN,,US,,,,,
-,visa,,,BAINBRIDGE,IN,,US,,,,,
-,visa,,,BAINBRIDGE,IN,,US,,,,,
-,visa,,,BAINBRIDGE,IN,,US,,,,,
-,visa,,,BAINBRIDGE,IN,,US,,,,,
+203264,bluerhino,CASEY'S GENERAL STORE #3307,,BAINBRIDGE,IN,46105,US,+1 765-522-2011,,,Blue Rhino,Q65681213
+12179,dollar_general,Dollar General,,Bainbridge,IN,46105,US,+1 765-739-0315,https://www.dollargeneral.com/store-directory/in/bainbridge/12179,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25237072,fedex,,,Bainbridge,IN,46105,US,+1 800-463-3339,https://local.fedex.com/en-us/in/bainbridge/hnbai,,FedEx,Q459477
+246434,marathon_petroleum_us,Bainbridge Foodmart,,Bainbridge,IN,46105,US,+1 765-481-7475,,,Marathon,Q458363
+1353880,usps,BAINBRIDGE,,BAINBRIDGE,IN,46105,US,+1 765-522-6720,,"Mo-Fr 08:30-12:30,13:30-15:30; Sa 09:00-11:00",United States Postal Service,Q668687
+4610500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,106 W MAIN ST,BAINBRIDGE,IN,46105,US,,,,United States Postal Service,Q668687
+4610500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,106 W MAIN ST,BAINBRIDGE,IN,46105,US,,,,United States Postal Service,Q668687
+4610500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,106 W MAIN ST,BAINBRIDGE,IN,46105,US,,,,United States Postal Service,Q668687
+,visa,,,BAINBRIDGE,IN,46105,US,,,,,
+,visa,,,BAINBRIDGE,IN,46105,US,,,,,
+,visa,,,BAINBRIDGE,IN,46105,US,,,,,
+,visa,,,BAINBRIDGE,IN,46105,US,,,,,
+,visa,,,BAINBRIDGE,IN,46105,US,,,,,
+6dce06e41da0eebb7085a4f6ccc2ee78,western_union,DOLLAR GENERAL #12179,,Bainbridge,IN,46105,US,+1 765-739-0315,https://location.westernunion.com/us/in/bainbridge/6dce06e41da0eebb7085a4f6ccc2ee78,Mo-Su 08:00-22:00,Western Union,Q861042

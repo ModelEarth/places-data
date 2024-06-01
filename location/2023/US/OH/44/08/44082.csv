@@ -1,6 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1377459,usps,PIERPONT,,PIERPONT,OH,,US,+1 440-577-1349,,"Mo-Fr 07:30-09:30,14:30-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
-4408200005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,62 STATE ROUTE 7 S,PIERPONT,OH,,US,,,,United States Postal Service,Q668687
-4408200000,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,62 STATE ROUTE 7 S,PIERPONT,OH,,US,,,,United States Postal Service,Q668687
-4408200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,62 STATE ROUTE 7 S,PIERPONT,OH,,US,,,,United States Postal Service,Q668687
-,visa,,,COLUMBIA STATION,OH,,US,,,,,
+20931,dollar_general,Dollar General,,Pierpont,OH,44082,US,+1 216-352-6053,https://www.dollargeneral.com/store-directory/oh/pierpont/20931,Mo-Su 08:00-22:00,Dollar General,Q145168
+1377459,usps,PIERPONT,,PIERPONT,OH,44082,US,+1 440-577-1349,,"Mo-Fr 07:30-09:30,14:30-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
+4408200005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,62 STATE ROUTE 7 S,PIERPONT,OH,44082,US,,,,United States Postal Service,Q668687
+4408200000,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,62 STATE ROUTE 7 S,PIERPONT,OH,44082,US,,,,United States Postal Service,Q668687
+4408200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,62 STATE ROUTE 7 S,PIERPONT,OH,44082,US,,,,United States Postal Service,Q668687
+,visa,,,COLUMBIA STATION,OH,44082,US,,,,,

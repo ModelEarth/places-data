@@ -1,12 +1,12 @@
 City,Place Name,Zipcode,Name
-Vilnius,adidas,,unknown,adidas Outlet Store Vilnius
-Vilnius,audi,Naugarduko 110 03160 Vilnius,unknown,Autojuta
-Vilnius,audi,Ukmerges 252 06120 Vilnius,unknown,Moller Auto Keturi žiedai
-Vilnius,ich_tanke_strom,Oršos g. 5  09300 Vilnius,unknown,unknown
-Vilnius,michaelkors,,unknown,Michael Kors Vilnius Europa
-Vilnius,orlen,,unknown,ORLEN Milašiaus
-Kakliniškių,orlen,,unknown,ORLEN Elektrėnų
-unknown,pepco,,unknown,Pepco
-Vilnius,pepco,,unknown,Pepco
-Vilniaus Rajonas,pepco,,unknown,Pepco
-Vilnius,thomas_philipps,,unknown,Thomas Philipps
+Vilnius,adidas,"=""09108""",adidas Outlet Store Vilnius
+Vilnius,audi,"=""03160""",Autojuta
+Vilnius,audi,"=""06120""",Moller Auto Keturi žiedai
+Vilnius,ich_tanke_strom,unknown,unknown
+Vilnius,michaelkors,"=""09308""",Michael Kors Vilnius Europa
+Vilnius,orlen,"=""10102""",ORLEN Milašiaus
+Kakliniškių,orlen,"=""26138""",ORLEN Elektrėnų
+unknown,pepco,unknown,Pepco
+Vilnius,pepco,unknown,Pepco
+Vilniaus Rajonas,pepco,unknown,Pepco
+Vilnius,thomas_philipps,"=""09131""",Thomas Philipps

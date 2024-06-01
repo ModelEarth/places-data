@@ -1,18 +1,23 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-207742,bluerhino,Aumsville Ace Hardware #17681,,Aumsville,OR,,US,+1 503-507-2540,,,Blue Rhino,Q65681213
-35695,citi,ATM Aumsville,,Aumsville,OR,,US,,,,Citibank,Q857063
-Motorcraft4919USAEnglish,ford,"Hillyer's Stayton Ford, Inc.",,Oregon,OR,,US,+1 503-769-6666,,,Ford,Q44294
-https://www.ford.com/dealerships/dealer-details/or/aumsville/thomason-ford-llc/,ford_dealers_us,"Thomason Ford, LLC",,Aumsville,OR,,US,+1 971-332-9176,https://www.ford.com/dealerships/dealer-details/or/aumsville/thomason-ford-llc/,Mo-Sa 09:00-18:00; Su 11:00-17:00,Ford Motor Company,Q44294
-https://healthy.kaiserpermanente.org/oregon-washington/facilities/aumsville-medical-clinic-338221,kaiser_permanente_us,Aumsville Medical Clinic,,Aumsville,OR,,US,+1 503-749-4734,https://healthy.kaiserpermanente.org/oregon-washington/facilities/aumsville-medical-clinic-338221,,Kaiser Permanente,Q1721601
-1353694,usps,AUMSVILLE,,AUMSVILLE,OR,,US,+1 503-749-9172,,Mo-Fr 08:30-17:00,United States Postal Service,Q668687
-9732500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,320 MAIN ST,AUMSVILLE,OR,,US,,,,United States Postal Service,Q668687
-9732500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,320 MAIN ST,AUMSVILLE,OR,,US,,,,United States Postal Service,Q668687
-9732500002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,320 MAIN ST,AUMSVILLE,OR,,US,,,,United States Postal Service,Q668687
-9732500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,320 MAIN ST,AUMSVILLE,OR,,US,,,,United States Postal Service,Q668687
-,visa,,,AUMSVILLE,OR,,US,,,,,
-,visa,,,AUMSVILLE,OR,,US,,,,,
-,visa,,,AUMSVILLE,OR,,US,,,,,
-,visa,,,AUMSVILLE,OR,,US,,,,,
-,visa,,,AUMSVILLE,OR,,US,,,,,
-,visa,,,AUMSVILLE,OR,,US,,,,,
-,visa,,,AUMSVILLE,OR,,US,,,,,
+17681,ace_hardware,Aumsville Ace Hardware,,Aumsville,OR,97325,US,+1 503-507-2540,,Mo-Sa 08:00-19:00; Su 09:00-17:00,Ace Hardware,Q4672981
+207742,bluerhino,Aumsville Ace Hardware #17681,,Aumsville,OR,97325,US,+1 503-507-2540,,,Blue Rhino,Q65681213
+380124,chevron,Chevron Station #380124,620 MAIN ST,AUMSVILLE,OR,97325,US,,,,Chevron,Q319642
+35695,citi,ATM Aumsville,,Aumsville,OR,97325,US,,,,Citibank,Q857063
+17397,dollar_general,Dollar General,,Aumsville,OR,97325,US,+1 971-315-0015,https://www.dollargeneral.com/store-directory/or/aumsville/17397,Mo-Su 08:00-22:00,Dollar General,Q145168
+Motorcraft4919USAEnglish,ford,"Hillyer's Stayton Ford, Inc.",,Oregon,OR,97325,US,+1 503-769-6666,,,Ford,Q44294
+https://www.ford.com/dealerships/dealer-details/or/aumsville/thomason-ford-llc/,ford_dealers_us,"Thomason Ford, LLC",,Aumsville,OR,97325,US,+1 971-332-9176,https://www.ford.com/dealerships/dealer-details/or/aumsville/thomason-ford-llc/,Mo-Sa 09:00-18:00; Su 11:00-17:00,Ford Motor Company,Q44294
+https://healthy.kaiserpermanente.org/oregon-washington/facilities/aumsville-medical-clinic-338221,kaiser_permanente_us,Aumsville Medical Clinic,,Aumsville,OR,97325,US,+1 503-749-4734,https://healthy.kaiserpermanente.org/oregon-washington/facilities/aumsville-medical-clinic-338221,,Kaiser Permanente,Q1721601
+1353694,usps,AUMSVILLE,,AUMSVILLE,OR,97325,US,+1 503-749-9172,,Mo-Fr 08:30-17:00,United States Postal Service,Q668687
+9732500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,320 MAIN ST,AUMSVILLE,OR,97325,US,,,,United States Postal Service,Q668687
+9732500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,320 MAIN ST,AUMSVILLE,OR,97325,US,,,,United States Postal Service,Q668687
+9732500002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,320 MAIN ST,AUMSVILLE,OR,97325,US,,,,United States Postal Service,Q668687
+9732500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,320 MAIN ST,AUMSVILLE,OR,97325,US,,,,United States Postal Service,Q668687
+,visa,,,AUMSVILLE,OR,97325,US,,,,,
+,visa,,,AUMSVILLE,OR,97325,US,,,,,
+,visa,,,AUMSVILLE,OR,97325,US,,,,,
+,visa,,,AUMSVILLE,OR,97325,US,,,,,
+,visa,,,AUMSVILLE,OR,97325,US,,,,,
+,visa,,,AUMSVILLE,OR,97325,US,,,,,
+,visa,,,AUMSVILLE,OR,97325,US,,,,,
+,visa,,,AUMSVILLE,OR,97325,US,,,,,
+2c754fe26ed321fd5a9a07dff24788be,western_union,DOLLAR GENERAL #17397,,Aumsville,OR,97325,US,+1 971-315-0015,https://location.westernunion.com/us/or/aumsville/2c754fe26ed321fd5a9a07dff24788be,Mo-Su 08:00-22:00,Western Union,Q861042

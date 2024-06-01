@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA20982,audi,Wilhelm Reeder GmbH,"Bergstraße 1, 21682 Stade",Stade,Lower Saxony,,DE,+49 4141 99040,,,Audi,Q23317
-DEUA39730,audi,Autohaus Spreckelsen GmbH & Co. KG,"Schiffertorsstraße 11, 21682 Stade",Stade,Lower Saxony,,DE,+49 4141 79490,,,Audi,Q23317
-657,das_futterhaus,Das Futterhaus Stade-Hansestraße,,Stade,Lower Saxony,,DE,+49 4141 4122202,,Mo-Fr 09:00-19:00; Sa 09:00-18:00,Das Futterhaus,Q1167914
-https://www.mediamarkt.de/de/store/stade-189,media_markt_de,MediaMarkt Stade,,Stade,NI,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/stade-189,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
-3208,orlen,STAR Tankstelle 337,,Stade,Lower Saxony,,DE,+49 4141 2922,,,star,Q109930371
-https://restaurants.subway.com/#14926306,subway,Subway,,Stade,NI,,DE,+49 4141 9398808,https://restaurants.subway.com/de/deutschland/ni/stade/pferdemarkt-3,Mo-Fr 09:00-21:00; Sa-Su 10:00-21:00,Subway,Q244457
+DEUA20982,audi,Wilhelm Reeder GmbH,"Bergstraße 1, 21682 Stade",Stade,Lower Saxony,21682,DE,+49 4141 99040,,,Audi,Q23317
+DEUA39730,audi,Autohaus Spreckelsen GmbH & Co. KG,"Schiffertorsstraße 11, 21682 Stade",Stade,Lower Saxony,21682,DE,+49 4141 79490,,,Audi,Q23317
+657,das_futterhaus,Das Futterhaus Stade-Hansestraße,,Stade,Lower Saxony,21682,DE,+49 4141 4122202,,Mo-Fr 09:00-19:00; Sa 09:00-18:00,Das Futterhaus,Q1167914
+https://www.mediamarkt.de/de/store/stade-189,media_markt_de,MediaMarkt Stade,,Stade,NI,21682,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/stade-189,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
+3208,orlen,STAR Tankstelle 337,,Stade,Lower Saxony,21682,DE,+49 4141 2922,,,star,Q109930371
+https://restaurants.subway.com/#14926306,subway,Subway,,Stade,NI,21682,DE,+49 4141 9398808,https://restaurants.subway.com/de/deutschland/ni/stade/pferdemarkt-3,Mo-Fr 09:00-21:00; Sa-Su 10:00-21:00,Subway,Q244457

@@ -1,4 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-LT0501,hm,PC AKROPOLIS,,Vilnius,,,LT,+370 5 219 0754,,Mo-Su 10:00-21:00,H&M,Q188326
-N591794,united_colors_of_benetton,Benetton Vilnius,,VILNIUS,,,LT,+370 5 238 7854,,,United Colors of Benetton,Q817139
-,visa,,,VILNIUS,,,LT,,,,,
+0001043704,ecco,ECCO Akropolis Vilnius,,Vilnius,,07150,LT,+370 671 86029,,Mo-Su 10:00-21:00,Ecco,Q1280255
+LT0501,hm,PC AKROPOLIS,,Vilnius,,07150,LT,+370 5 219 0754,,Mo-Su 10:00-21:00,H&M,Q188326
+70940365,moneygram,MEDICINOS BANKAS - AKROPOLIS CLIENT SERV,,VILNIUS,,07150,LT,+370 5 219 5857,,Mo-Su 10:00-21:00,MoneyGram,Q1944412
+N591794,united_colors_of_benetton,Benetton Vilnius,,VILNIUS,,07150,LT,+370 5 238 7854,,,United Colors of Benetton,Q817139
+,visa,,,VILNIUS,,07150,LT,,,,,

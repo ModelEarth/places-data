@@ -1,4 +1,52 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
+GWYC66,enterprise,Galway,,Galway,,,IE,+353 91 771 200,,,Enterprise Rent-A-Car,Q17085454
+ORKC67,enterprise,South Cork,,Cork,,,IE,+353 21 497 5133,,,Enterprise Rent-A-Car,Q17085454
+DUBN68,enterprise,Drogheda,,Drogheda,,,IE,+353 41 980 3055,,,Enterprise Rent-A-Car,Q17085454
+WATC69,enterprise,Waterford,,Waterford,,,IE,+353 51 304 804,,,Enterprise Rent-A-Car,Q17085454
+GWYE62,enterprise,Athlone,,Athlone,,,IE,+353 90 649 1030,,,Enterprise Rent-A-Car,Q17085454
+SXLE67,enterprise,Cavan,,Cavan,,,IE,+353 49 433 0856,,,Enterprise Rent-A-Car,Q17085454
+DUBT61,enterprise,Dublin Airport,,Dublin,,,IE,+353 1 844 5848,,,Enterprise Rent-A-Car,Q17085454
+ORKT61,enterprise,Cork Airport,,Cork,,,IE,+353 21 483 8973,,,Enterprise Rent-A-Car,Q17085454
+KKYC61,enterprise,Kilkenny,,Kilkenny,,,IE,+353 56 775 3318,,,Enterprise Rent-A-Car,Q17085454
+LTRC63,enterprise,Letterkenny,,Letterkenny,,,IE,+353 74 910 3202,,,Enterprise Rent-A-Car,Q17085454
+SNNT61,enterprise,Shannon Airport,,Ennis,,,IE,+353 61 704 914,,,Enterprise Rent-A-Car,Q17085454
+IE0004,hm,H&M Limerick,,Limerick,,,IE,+353 1 525 5777,,Mo-We 09:00-18:00; Th-Fr 09:00-21:00; Sa 09:00-18:00; Su 11:00-18:00,H&M,Q188326
+IE0005,hm,H&M Newbridge,,Newbridge,,,IE,+353 1 525 5777,,Mo-We 09:30-18:00; Th-Fr 09:30-21:00; Sa 09:00-18:00; Su 11:00-18:00,H&M,Q188326
+IE0008,hm,H&M Athlone,,Athlone,,,IE,+353 1 525 5777,,Mo-We 09:30-18:00; Th-Fr 09:30-20:00; Sa 09:30-18:00; Su 11:00-18:00,H&M,Q188326
+IE0009,hm,H&M Dublin Swords,,Dublin,,,IE,+353 1 525 5777,,Mo-We 09:00-18:00; Th-Fr 09:00-21:00; Sa 09:00-18:00; Su 11:00-18:00,H&M,Q188326
+IE0011,hm,H&M Cork,,Cork,,,IE,+353 1 525 5777,,Mo-We 09:30-18:30; Th 09:30-19:00; Fr 09:30-20:00; Sa 09:00-18:30; Su 12:00-18:00,H&M,Q188326
+IE0013,hm,H&M Kilkenny,,Kilkenny,,,IE,+353 1 525 5777,,Mo-We 09:30-18:00; Th-Fr 09:30-21:00; Sa 09:30-18:00; Su 12:00-18:00,H&M,Q188326
+IE0014,hm,H&M Letterkenny,,Letterkenny,,,IE,+353 1 525 5777,,Mo-We 09:00-18:00; Th-Fr 09:00-21:00; Sa 09:00-18:00; Su 11:00-17:00,H&M,Q188326
+IE0023,hm,H&M Dundalk,,Dundalk,,,IE,+353 1 525 5777,,Mo-We 09:00-19:00; Th-Fr 09:00-21:00; Sa 09:00-19:00; Su 11:00-18:00,H&M,Q188326
+68545523,moneygram,PC SERVICE REPAIRS,,RATOATH,,,IE,+353 1 825 4002,,Mo-Sa 09:30-18:30; Su 00:00-24:00,MoneyGram,Q1944412
+69141395,moneygram,DOUGLAS TV - #LIE0185,,CORK,,,IE,+353 85 726 8934,,Mo-Fr 09:00-17:30; Sa 09:00-15:00; Su 00:00-24:00,MoneyGram,Q1944412
+68942867,moneygram,TUNBAL INT'L CARGO,,BALBRIGGAN,,,IE,+353 1 968 0967,,Mo-Sa 09:00-22:00; Su 12:00-21:00,MoneyGram,Q1944412
+69035210,moneygram,AROMA FOODS,,GALWAY,,,IE,+353 91 527 822,,Mo-Su 09:00-24:00,MoneyGram,Q1944412
+69036002,moneygram,AFRO ASIAN CARRIBEAN FOODSHOP,,CASTLEBAR,,,IE,+353 94 925 0912,,Mo-Su 09:00-24:00,MoneyGram,Q1944412
+72937237,moneygram,RYAN'S NEWSAGENT - ENFIELD,,ENFIELD,,,IE,+353 89 966 3116,,Mo-Su 08:00-20:00,MoneyGram,Q1944412
+69035281,moneygram,JIA JIA MARKET & GIFTS,,CORK,,,IE,+353 21 422 2221,,Mo-Su 09:00-24:00,MoneyGram,Q1944412
+70787405,moneygram,REHOBOTH VENTURES - #LIE0438,,DROGHEDA,,,IE,+353 85 861 1006,,Mo-Su 09:00-18:30,MoneyGram,Q1944412
+69508585,moneygram,ZAF CONTINENTAL FOOD STORE - #LIE0261,,PORTLAOISE,,,IE,+353 57 866 4769,,Mo-Su 09:00-19:00,MoneyGram,Q1944412
+73982867,moneygram,ZINA SERVICES,,GALWAY,,,IE,+353 85 755 8482,,Mo-Su 09:00-21:00,MoneyGram,Q1944412
+74097298,moneygram,DAY TODAY NEWS,,NAVAN,,,IE,+353 89 941 4749,,Mo-Su 08:00-22:00,MoneyGram,Q1944412
+74251704,moneygram,MIDLAND SPICES - PORTLAOISE,,PORTLAOISE,,,IE,+353 87 120 6112,,Mo-Su 09:00-20:00,MoneyGram,Q1944412
+74331682,moneygram,FONE GEEK - EDENDERRY,,EDENDERRY,,,IE,+353 86 849 4171,,Mo-Su 10:00-18:30,MoneyGram,Q1944412
+74388156,moneygram,NEARBY,,DROGHEDA,,,IE,+353 87 266 2695,,Mo-Sa 08:30-19:00; Su 10:00-18:00,MoneyGram,Q1944412
+69372669,moneygram,ECOIS INSIDE AFRICA - #LIE0228,,CORK,,,IE,+353 89 956 9835,,Mo-Sa 09:30-18:00; Su 00:00-24:00,MoneyGram,Q1944412
+74417852,moneygram,PHONE WORLD - MITCHELSTOWN,,MITCHELSTOWN,,,IE,+353 85 201 6700,,Mo-Su 09:00-20:00,MoneyGram,Q1944412
+74435973,moneygram,SAFI MOBILE STORE,,PORTLAOISE,,,IE,+353 89 978 9873,,Mo-Sa 10:00-19:00; Su 11:00-17:30,MoneyGram,Q1944412
+74437803,moneygram,PHONE CITY,,DUNDALK,,,IE,+353 89 977 1248,,Mo-Fr 09:00-20:00; Sa 09:00-18:00; Su 12:00-17:00,MoneyGram,Q1944412
+74432170,moneygram,BNKK VAPES,,NAVAN,,,IE,+353 89 946 9914,,Mo-Fr 09:00-20:00; Sa 09:00-18:00; Su 11:00-17:00,MoneyGram,Q1944412
+71051868,moneygram,ICARE,,DROGHEDA,,,IE,+353 89 248 8900,,Mo-Su 09:00-18:00,MoneyGram,Q1944412
+74710614,moneygram,ENOH SHOP,,BALBRIGGAN,,,IE,+353 89 953 2434,,Mo-Sa 09:00-20:00; Su 10:00-18:00,MoneyGram,Q1944412
+74806337,moneygram,GSM WORLD,,TRIM,,,IE,+353 89 942 1414,,Mo-Sa 09:00-20:00; Su 10:00-18:00,MoneyGram,Q1944412
+69569414,moneygram,WEB WORKHOUSE.COM - #LIE0273,,CORK,,,IE,+353 21 427 3090,,24/7,MoneyGram,Q1944412
+74977635,moneygram,RAMZI'S,,CLANE,,,IE,+353 87 351 5118,,Mo-Sa 09:00-18:00; Su 00:00-24:00,MoneyGram,Q1944412
+71190127,moneygram,SAMIRA EMBOUAZZA,,ENNIS,,,IE,+353 65 689 1766,,Mo-Sa 11:00-21:00; Su 12:00-20:00,MoneyGram,Q1944412
+71426419,moneygram,AFRICAN PRIDE STORES,,GALWAY,,,IE,+353 91 767 822,,Mo-Su 09:00-21:00,MoneyGram,Q1944412
+69139569,moneygram,KRAKOWIAK,,DUNDALK,,,IE,+353 87 905 5186,,Mo-Su 09:00-22:30,MoneyGram,Q1944412
+71883308,moneygram,CARLOW TROPICAL FOODS,,CARLOW,,,IE,+353 86 122 7499,,Mo-Sa 10:00-19:00; Su 00:00-24:00,MoneyGram,Q1944412
+1027,next,Dublin - Henry Street,,Dublin,,,IE,0333 0055 701,https://stores.next.co.uk/stores/single/1027,Mo-We 09:00-18:30; Th 09:00-20:30; Fr 09:00-20:00; Sa 09:00-19:00; Su 11:00-19:00,Next,Q246655
 https://www.sixt.co.uk/car-hire/ireland/dublin/dublin-st-stephen-s/,sixt,Car Hire Dublin Stephen's Green/Conrad | SIXT rent a car,,Dublin,,,IE,,https://www.sixt.co.uk/car-hire/ireland/dublin/dublin-st-stephen-s/,Mo-Fr 08:00-18:00; Sa-Su 08:00-15:00,SIXT,Q705664
 https://www.sixt.co.uk/car-hire/ireland/cork/cork-airport/,sixt,Car Hire Cork Airport | SIXT rent a car,,Cork,,,IE,,https://www.sixt.co.uk/car-hire/ireland/cork/cork-airport/,Mo-Su 07:00-22:00,SIXT,Q705664
 https://www.sixt.co.uk/car-hire/ireland/dublin/dublin-city-centre/,sixt,Car Hire Dublin City Centre | SIXT rent a car,,Dublin,,,IE,,https://www.sixt.co.uk/car-hire/ireland/dublin/dublin-city-centre/,Mo-Fr 08:00-18:00; Sa-Su 08:00-15:00,SIXT,Q705664
@@ -8,3 +56,29 @@ https://www.sixt.co.uk/car-hire/ireland/dublin/dublin-city-north/,sixt,Car Hire 
 https://www.sixt.co.uk/car-hire/ireland/dublin/dublin-city-south/,sixt,Car Hire Dublin City South | SIXT rent a car,,Dublin,,,IE,,https://www.sixt.co.uk/car-hire/ireland/dublin/dublin-city-south/,Mo-Fr 08:00-18:00; Sa 09:00-15:00; Su 09:00-12:00,SIXT,Q705664
 https://www.sixt.co.uk/car-hire/ireland/dublin/dublin-airport/,sixt,Car Hire Dublin Airport | SIXT rent a car,,Dublin,,,IE,,https://www.sixt.co.uk/car-hire/ireland/dublin/dublin-airport/,Mo-Su 05:00-24:00,SIXT,Q705664
 N880022,united_colors_of_benetton,Benetton Dublin,,DUBLIN,,,IE,+353 1 805 0400,,Mo-We 09:30-19:00; Th 09:30-21:00; Fr 09:30-20:00; Sa 09:00-19:00; Su 11:00-19:00,United Colors of Benetton,Q817139
+,visa,,,NEW ROSS,,,IE,,,,,
+,visa,,,WEXFORD,,,IE,,,,,
+,visa,,,NEWCASTLE,,,IE,,,,,
+,visa,,,BETTYSTOWN,,,IE,,,,,
+,visa,,,MILLSTREET,,,IE,,,,,
+,visa,,,NEWMARKET,,,IE,,,,,
+,visa,,,BANTRY,,,IE,,,,,
+,visa,,,KILLARNEY,,,IE,,,,,
+,visa,,,CLONAKILTY,,,IE,,,,,
+,visa,,,LIMERICK,,,IE,,,,,
+,visa,,,ENNIS,,,IE,,,,,
+,visa,,,ENNIS,,,IE,,,,,
+,visa,,,TUAM,,,IE,,,,,
+,visa,,,CLONMEL,,,IE,,,,,
+,visa,,,DUBLIN,,,IE,,,,,
+,visa,,,NEWBRIDGE,,,IE,,,,,
+,visa,,,LIMERICK,,,IE,,,,,
+,visa,,,DUBLIN,,,IE,,,,,
+,visa,,,SLIGO BOROUGH,,,IE,,,,,
+,visa,,,DUBLIN,,,IE,,,,,
+,visa,,,KILDARE,,,IE,,,,,
+,visa,,,ROSCOMMON,,,IE,,,,,
+,visa,,,DUBLIN,,,IE,,,,,
+,visa,,,KILLARNEY,,,IE,,,,,
+,visa,,,CORK CITY,,,IE,,,,,
+,visa,,,GALWAY CITY,,,IE,,,,,

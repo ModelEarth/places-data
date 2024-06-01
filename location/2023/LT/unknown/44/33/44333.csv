@@ -1,10 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-239422,crocs_eu,Crocs Kaunas Akropolis,,Kaunas,,,LT,,,,Crocs,Q926699
-0001027066,ecco,ECCO KAUNAS,,Kaunas,,,LT,+370 671 86028,,Mo-Su 10:00-21:00,Ecco,Q1280255
-15186033,esprit,Esprit Franchise Store Kaunas,,Kaunas,,,LT,+370 614 63423,"https://www.esprit.com/storefinder?storeid=15186033&location=54.89080000,23.91940000",Mo-Su 10:00-21:00,Esprit,Q532746
-TBL-8285,timberland,Timberland - Timberland - Kaunas Mall,,Kaunas,,,LT,"370,837,214,401",,,Timberland,Q1539185
-THLT0003,tommy_hilfiger,Tommy Hilfiger,,Kaunas,,,LT,+370 608 08794,,,Tommy Hilfiger,Q634881
-,visa,,,KAUNAS,,,LT,,,,,
-,visa,,,KAUNAS,,,LT,,,,,
-,visa,,,KAUNAS,,,LT,,,,,
-,visa,,,KAUNAS,,,LT,,,,,
+239422,crocs_eu,Crocs Kaunas Akropolis,,Kaunas,,44333,LT,,,,Crocs,Q926699
+0001043702,ecco,ECCO Kaunas,,Kaunas,,44333,LT,+370 671 86028,,Mo-Su 10:00-21:00,Ecco,Q1280255
+0001027066,ecco,ECCO KAUNAS,,Kaunas,,44333,LT,+370 671 86028,,Mo-Su 10:00-21:00,Ecco,Q1280255
+15186033,esprit,Esprit Franchise Store Kaunas,,Kaunas,,44333,LT,+370 614 63423,"https://www.esprit.com/storefinder?storeid=15186033&location=54.89080000,23.91940000",Mo-Su 10:00-21:00,Esprit,Q532746
+70940459,moneygram,MEDICINOS BANKAS - KAUNAS AKROPOLIS CLIE,,KAUNAS,,44333,LT,+370 612 75112,,Mo-Su 10:00-21:00,MoneyGram,Q1944412
+1143,ovs,OVS Kids Kaunas - Akropolis,,Kaunas,,44333,LT,,https://stores.ovsfashion.com/en/lithuania/kaunas-karaliaus-mindaugo-pr,,OVS,Q2042514
+TBL-8285,timberland,Timberland - Timberland - Kaunas Mall,,Kaunas,,44333,LT,"370,837,214,401",,,Timberland,Q1539185
+THLT0003,tommy_hilfiger,Tommy Hilfiger,,Kaunas,,44333,LT,+370 608 08794,,,Tommy Hilfiger,Q634881
+,visa,,,KAUNAS,,44333,LT,,,,,
+,visa,,,KAUNAS,,44333,LT,,,,,
+,visa,,,KAUNAS,,44333,LT,,,,,
+,visa,,,KAUNAS,,44333,LT,,,,,

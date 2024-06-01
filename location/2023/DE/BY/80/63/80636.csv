@@ -1,3 +1,3 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA50954,audi,Audi München GmbH,"Albrechtstraße 16, 80636 München",München,Bavaria,,DE,+49 89 126960,,,Audi,Q23317
-https://restaurants.subway.com/#14923737,subway,Subway,,München,BY,,DE,+49 89 55077840,https://restaurants.subway.com/germany/by/munchen/arnulfstraße-43,Mo-Fr 10:00-20:00; Su 12:00-20:00,Subway,Q244457
+DEUA50954,audi,Audi München GmbH,"Albrechtstraße 16, 80636 München",München,Bavaria,80636,DE,+49 89 126960,,,Audi,Q23317
+https://restaurants.subway.com/#14923737,subway,Subway,,München,BY,80636,DE,+49 89 55077840,https://restaurants.subway.com/germany/by/munchen/arnulfstraße-43,Mo-Fr 10:00-20:00; Su 12:00-20:00,Subway,Q244457

@@ -1,22 +1,22 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-27998_4,bmw_group,STILE SPA CAR POINT RIMINI,,RIMINI,RN,,IT,+39 0541 319711,https://www.carpoint.bmw.it,,BMW,Q26678
-140304,conad_it,Conad City,"VIALE EUTERPE 3/a, 47923 RIMINI",,RN,,IT,+39 0541 772041,https://www.conad.it/ricerca-negozi/conad-city-viale-euterpe-3-a-47923-rimini--001436,Mo-Sa 07:00-20:00; Su 08:00-13:30,Conad City,Q57543102
-144335,conad_it,Conad Superstore,"VIA DELLA FIERA 50, 47923 RIMINI",,RN,,IT,+39 0541 727256,https://www.conad.it/ricerca-negozi/conad-superstore-via-della-fiera-50-47923-rimini--009577,Mo-Sa 07:30-20:30; Su 08:00-20:00,Conad Superstore,Q118129616
-140060,conad_it,Conad City,"VIA DELLA FIERA 2/A, 47923 RIMINI",,RN,,IT,+39 0541 788391,https://www.conad.it/ricerca-negozi/conad-city-via-della-fiera-2-a-47923-rimini--008144,Mo-Sa 07:00-20:00; Su 09:00-13:00,Conad City,Q57543102
-144350,conad_it,,"VIA AURELIO SAFFI 65, 47923 RIMINI",,RN,,IT,+39 0541 784107,https://www.conad.it/ricerca-negozi/tuday-conad-via-aurelio-saffi-65-47923-rimini--002833,Mo-Sa 07:00-20:30,Tuday Conad,
-00PV004722,q8_italia,Q8,,RIMINI,RN,,IT,,,,Q8,Q1634762
-https://negozi.tigota.it/5561-rimini,tigota_it,Tigotà,,Rimini,RN,,IT,+39 0541 394062,https://negozi.tigota.it/5561-rimini,Mo-Sa 08:30-19:30,Tigotà,Q107464330
-,visa,,,RIMINI,RN,,IT,,,,,
-,visa,,,RIMINI,RN,,IT,,,,,
-,visa,,,RIMINI,RN,,IT,,,,,
-,visa,,,RIMINI,RN,,IT,,,,,
-,visa,,,RIMINI,RN,,IT,,,,,
-,visa,,,RIMINI,RN,,IT,,,,,
-,visa,,,RIMINI,RN,,IT,,,,,
-,visa,,,RIMINI,RN,,IT,,,,,
-,visa,,,RIMINI,RN,,IT,,,,,
-5f13abd5efae4a273c22ad2758d7c232,western_union,CECCHINI MAURIZIO,,Rimini,RIMINI,,IT,+39 0541 728062,https://location.westernunion.com/it/rimini/rimini/5f13abd5efae4a273c22ad2758d7c232,Mo-Sa 08:00-20:00; Su 08:00-12:00,Western Union,Q861042
-db548c63a041633aed551305ee0f2d7d,western_union,STRAVIZIA DI CANTAGALLI VIRNA,,Rimini,RIMINI,,IT,+39 0541 389511,https://location.westernunion.com/it/rimini/rimini/db548c63a041633aed551305ee0f2d7d,Mo-Sa 06:00-20:00,Western Union,Q861042
-a8b3b4c6d5a06c93cfc495a031fddda8,western_union,TABACCHERIA GIORGETTI DI GIORG,,Rimini,RIMINI,,IT,+39 0541 384012,https://location.westernunion.com/it/rimini/rimini/a8b3b4c6d5a06c93cfc495a031fddda8,Mo-Sa 08:00-20:00,Western Union,Q861042
-2995f5e6a33213377446b371ab0f8f14,western_union,BIZZOCCHI ROSALBA,,Rimini,RIMINI,,IT,+39 0541 388126,https://location.westernunion.com/it/rimini/rimini/2995f5e6a33213377446b371ab0f8f14,Mo-Su 06:30-20:00,Western Union,Q861042
-20904d8cc7f7557b1e6e246d747cff92,western_union,BIANCHINI EUGENIO,,Rimini,RIMINI,,IT,+39 0541 380493,https://location.westernunion.com/it/rimini/rimini/20904d8cc7f7557b1e6e246d747cff92,Mo-Sa 07:30-20:30,Western Union,Q861042
+27998_4,bmw_group,STILE SPA CAR POINT RIMINI,,RIMINI,RN,47923,IT,+39 0541 319711,https://www.carpoint.bmw.it,,BMW,Q26678
+140304,conad_it,Conad City,"VIALE EUTERPE 3/a, 47923 RIMINI",,RN,47923,IT,+39 0541 772041,https://www.conad.it/ricerca-negozi/conad-city-viale-euterpe-3-a-47923-rimini--001436,Mo-Sa 07:00-20:00; Su 08:00-13:30,Conad City,Q57543102
+144335,conad_it,Conad Superstore,"VIA DELLA FIERA 50, 47923 RIMINI",,RN,47923,IT,+39 0541 727256,https://www.conad.it/ricerca-negozi/conad-superstore-via-della-fiera-50-47923-rimini--009577,Mo-Sa 07:30-20:30; Su 08:00-20:00,Conad Superstore,Q118129616
+140060,conad_it,Conad City,"VIA DELLA FIERA 2/A, 47923 RIMINI",,RN,47923,IT,+39 0541 788391,https://www.conad.it/ricerca-negozi/conad-city-via-della-fiera-2-a-47923-rimini--008144,Mo-Sa 07:00-20:00; Su 09:00-13:00,Conad City,Q57543102
+144350,conad_it,,"VIA AURELIO SAFFI 65, 47923 RIMINI",,RN,47923,IT,+39 0541 784107,https://www.conad.it/ricerca-negozi/tuday-conad-via-aurelio-saffi-65-47923-rimini--002833,Mo-Sa 07:00-20:30,Tuday Conad,
+00PV004722,q8_italia,Q8,,RIMINI,RN,47923,IT,,,,Q8,Q1634762
+https://negozi.tigota.it/5561-rimini,tigota_it,Tigotà,,Rimini,RN,47923,IT,+39 0541 394062,https://negozi.tigota.it/5561-rimini,Mo-Sa 08:30-19:30,Tigotà,Q107464330
+,visa,,,RIMINI,RN,47923,IT,,,,,
+,visa,,,RIMINI,RN,47923,IT,,,,,
+,visa,,,RIMINI,RN,47923,IT,,,,,
+,visa,,,RIMINI,RN,47923,IT,,,,,
+,visa,,,RIMINI,RN,47923,IT,,,,,
+,visa,,,RIMINI,RN,47923,IT,,,,,
+,visa,,,RIMINI,RN,47923,IT,,,,,
+,visa,,,RIMINI,RN,47923,IT,,,,,
+,visa,,,RIMINI,RN,47923,IT,,,,,
+5f13abd5efae4a273c22ad2758d7c232,western_union,CECCHINI MAURIZIO,,Rimini,RIMINI,47923,IT,+39 0541 728062,https://location.westernunion.com/it/rimini/rimini/5f13abd5efae4a273c22ad2758d7c232,Mo-Sa 08:00-20:00; Su 08:00-12:00,Western Union,Q861042
+db548c63a041633aed551305ee0f2d7d,western_union,STRAVIZIA DI CANTAGALLI VIRNA,,Rimini,RIMINI,47923,IT,+39 0541 389511,https://location.westernunion.com/it/rimini/rimini/db548c63a041633aed551305ee0f2d7d,Mo-Sa 06:00-20:00,Western Union,Q861042
+a8b3b4c6d5a06c93cfc495a031fddda8,western_union,TABACCHERIA GIORGETTI DI GIORG,,Rimini,RIMINI,47923,IT,+39 0541 384012,https://location.westernunion.com/it/rimini/rimini/a8b3b4c6d5a06c93cfc495a031fddda8,Mo-Sa 08:00-20:00,Western Union,Q861042
+2995f5e6a33213377446b371ab0f8f14,western_union,BIZZOCCHI ROSALBA,,Rimini,RIMINI,47923,IT,+39 0541 388126,https://location.westernunion.com/it/rimini/rimini/2995f5e6a33213377446b371ab0f8f14,Mo-Su 06:30-20:00,Western Union,Q861042
+20904d8cc7f7557b1e6e246d747cff92,western_union,BIANCHINI EUGENIO,,Rimini,RIMINI,47923,IT,+39 0541 380493,https://location.westernunion.com/it/rimini/rimini/20904d8cc7f7557b1e6e246d747cff92,Mo-Sa 07:30-20:30,Western Union,Q861042

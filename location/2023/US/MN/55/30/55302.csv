@@ -1,36 +1,39 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-203620,bluerhino,CASEY'S GENERAL STORE #3622,,ANNANDALE,MN,,US,+1 320-274-1906,,,Blue Rhino,Q65681213
-239152,bluerhino,Circle K #2746234,,Annandale,MN,,US,+1 320-274-5657,,,Blue Rhino,Q65681213
-12307,cenex,The Lake Region Cooperative Oi,,Annandale,MN,,US,+1 320-261-5174,,24/7,Cenex,Q62127191
-04176,chevrolet,COUNTRY CHEVROLET,,Annandale,MN,,US,+1 320-274-3064,https://www.countrychev.com,Mo-Fr 08:30-18:00; Sa 08:30-14:00,Chevrolet,Q29570
-7344,dominos_pizza_us,Domino's Pizza,,Annandale,MN,,US,+1 320-270-6200,https://pizza.dominos.com/minnesota/annandale/211-elm-street-west,Mo-Th 10:30-23:00; Fr-Sa 10:30-01:00; Su 10:30-23:00,Domino's,Q839466
-https://www.edwardjones.com/us-en/financial-advisor/kurt-stein,edwardjones,Kurt W Stein,,Annandale,MN,,US,+1 320-274-2302,https://www.edwardjones.com/us-en/financial-advisor/kurt-stein,Mo-Th 08:00-17:00; Fr 08:00-16:00,Edward Jones,Q5343830
-Motorcraft5020USAEnglish,ford,"Lundeen Bros., Inc.",,Minnesota,MN,,US,+1 320-274-8211,,,Ford,Q44294
-https://www.ford.com/dealerships/dealer-details/mn/annandale/lundeen-brothers-inc/,ford_dealers_us,"Lundeen Brothers, Inc.",,Annandale,MN,,US,+1 320-430-4051,https://www.ford.com/dealerships/dealer-details/mn/annandale/lundeen-brothers-inc/,Mo-Th 08:00-19:00; Fr 08:00-18:00; Sa 08:00-15:00,Ford Motor Company,Q44294
-https://stations.sinclairoil.com/mn/annadale/3210-country-rd-3-nw,sinclair_us,Sinclair Gas Station,,Annadale,MN,,US,+1 320-274-8495,https://stations.sinclairoil.com/mn/annadale/3210-country-rd-3-nw,Mo-Sa 06:00-21:00; Su 07:00-21:00,Sinclair,Q1290900
-2086,snap_fitness,"Annandale, MN",125 Oak Ave N,Annandale,MN,,US,+1 320-274-7627,https://www.snapfitness.com/us/gyms/annandale-mn,24/7,Snap Fitness,Q7547254
-https://restaurants.subway.com/#14907190,subway,Subway,,Annandale Wright,MN,,US,+1 320-274-7100,https://restaurants.subway.com/united-states/mn/annandale/740-elm-st-e,Mo-Su 08:00-21:00,Subway,Q244457
-1353113,usps,ANNANDALE,,ANNANDALE,MN,,US,+1 320-274-3600,,Mo-Fr 08:30-16:30; Sa 09:00-11:00,United States Postal Service,Q668687
-5530200013,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3259 COUNTY ROAD 3 NW,ANNANDALE,MN,,US,,,,United States Postal Service,Q668687
-5530200014,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,660 ELM ST E,ANNANDALE,MN,,US,,,,United States Postal Service,Q668687
-5530200009,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,83 OAK AVE N,ANNANDALE,MN,,US,,,,United States Postal Service,Q668687
-5530200011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,83 OAK AVE N,ANNANDALE,MN,,US,,,,United States Postal Service,Q668687
-5530200015,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,83 OAK AVE N,ANNANDALE,MN,,US,,,,United States Postal Service,Q668687
-5530200017,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,83 OAK AVE N,ANNANDALE,MN,,US,,,,United States Postal Service,Q668687
-,visa,,,ANNANDALE,MN,,US,,,,,
-,visa,,,ANNANDALE,MN,,US,,,,,
-,visa,,,ANNANDALE,MN,,US,,,,,
-,visa,,,ANNANDALE,MN,,US,,,,,
-,visa,,,ANNADALE,MN,,US,,,,,
-,visa,,,ANNANDALE,MN,,US,,,,,
-,visa,,,ANNANDALE,MN,,US,,,,,
-,visa,,,ANNANDALE,MN,,US,,,,,
-,visa,,,ANNANDALE,MN,,US,,,,,
-,visa,,,ANNANDALE,MN,,US,,,,,
-,visa,,,ANNANDALE,MN,,US,,,,,
-,visa,,,ANNANDALE,MN,,US,,,,,
-,visa,,,ANNANDALE,MN,,US,,,,,
-,visa,,,ANNANDALE,MN,,US,,,,,
-,visa,,,ANNANDALE,MN,,US,,,,,
-,visa,,,ANNANDALE,MN,,US,,,,,
-,visa,,,ANNANDALE,MN,,US,,,,,
+203620,bluerhino,CASEY'S GENERAL STORE #3622,,ANNANDALE,MN,55302,US,+1 320-274-1906,,,Blue Rhino,Q65681213
+239152,bluerhino,Circle K #2746234,,Annandale,MN,55302,US,+1 320-274-5657,,,Blue Rhino,Q65681213
+12307,cenex,The Lake Region Cooperative Oi,,Annandale,MN,55302,US,+1 320-261-5174,,24/7,Cenex,Q62127191
+04176,chevrolet,COUNTRY CHEVROLET,,Annandale,MN,55302,US,+1 320-274-3064,https://www.countrychev.com,Mo-Fr 08:30-18:00; Sa 08:30-14:00,Chevrolet,Q29570
+81687448-5b80-4d82-aca5-c389cb732b9e,dairy_queen_us,600 E Elm St,,Annandale,MN,55302,US,+1 320-274-3479,https://www.dairyqueen.com/locations/mn/annandale/600-e-elm-st/3139,,DQ Grill & Chill,Q1141226
+14235,dollar_general,Dollar General,,Annandale,MN,55302,US,+1 612-428-1810,https://www.dollargeneral.com/store-directory/mn/annandale/14235,Mo-Su 08:00-21:00,Dollar General,Q145168
+7344,dominos_pizza_us,Domino's Pizza,,Annandale,MN,55302,US,+1 320-270-6200,https://pizza.dominos.com/minnesota/annandale/211-elm-street-west,Mo-Th 10:30-23:00; Fr-Sa 10:30-01:00; Su 10:30-23:00,Domino's,Q839466
+https://www.edwardjones.com/us-en/financial-advisor/kurt-stein,edwardjones,Kurt W Stein,,Annandale,MN,55302,US,+1 320-274-2302,https://www.edwardjones.com/us-en/financial-advisor/kurt-stein,Mo-Th 08:00-17:00; Fr 08:00-16:00,Edward Jones,Q5343830
+Motorcraft5020USAEnglish,ford,"Lundeen Bros., Inc.",,Minnesota,MN,55302,US,+1 320-274-8211,,,Ford,Q44294
+https://www.ford.com/dealerships/dealer-details/mn/annandale/lundeen-brothers-inc/,ford_dealers_us,"Lundeen Brothers, Inc.",,Annandale,MN,55302,US,+1 320-430-4051,https://www.ford.com/dealerships/dealer-details/mn/annandale/lundeen-brothers-inc/,Mo-Th 08:00-19:00; Fr 08:00-18:00; Sa 08:00-15:00,Ford Motor Company,Q44294
+https://stations.sinclairoil.com/mn/annadale/3210-country-rd-3-nw,sinclair_us,Sinclair Gas Station,,Annadale,MN,55302,US,+1 320-274-8495,https://stations.sinclairoil.com/mn/annadale/3210-country-rd-3-nw,Mo-Sa 06:00-21:00; Su 07:00-21:00,Sinclair,Q1290900
+2086,snap_fitness,"Annandale, MN",125 Oak Ave N,Annandale,MN,55302,US,+1 320-274-7627,https://www.snapfitness.com/us/gyms/annandale-mn,24/7,Snap Fitness,Q7547254
+https://restaurants.subway.com/#14907190,subway,Subway,,Annandale Wright,MN,55302,US,+1 320-274-7100,https://restaurants.subway.com/united-states/mn/annandale/740-elm-st-e,Mo-Su 08:00-21:00,Subway,Q244457
+1353113,usps,ANNANDALE,,ANNANDALE,MN,55302,US,+1 320-274-3600,,Mo-Fr 08:30-16:30; Sa 09:00-11:00,United States Postal Service,Q668687
+5530200013,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3259 COUNTY ROAD 3 NW,ANNANDALE,MN,55302,US,,,,United States Postal Service,Q668687
+5530200014,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,660 ELM ST E,ANNANDALE,MN,55302,US,,,,United States Postal Service,Q668687
+5530200009,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,83 OAK AVE N,ANNANDALE,MN,55302,US,,,,United States Postal Service,Q668687
+5530200011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,83 OAK AVE N,ANNANDALE,MN,55302,US,,,,United States Postal Service,Q668687
+5530200015,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,83 OAK AVE N,ANNANDALE,MN,55302,US,,,,United States Postal Service,Q668687
+5530200017,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,83 OAK AVE N,ANNANDALE,MN,55302,US,,,,United States Postal Service,Q668687
+,visa,,,ANNANDALE,MN,55302,US,,,,,
+,visa,,,ANNANDALE,MN,55302,US,,,,,
+,visa,,,ANNANDALE,MN,55302,US,,,,,
+,visa,,,ANNANDALE,MN,55302,US,,,,,
+,visa,,,ANNADALE,MN,55302,US,,,,,
+,visa,,,ANNANDALE,MN,55302,US,,,,,
+,visa,,,ANNANDALE,MN,55302,US,,,,,
+,visa,,,ANNANDALE,MN,55302,US,,,,,
+,visa,,,ANNANDALE,MN,55302,US,,,,,
+,visa,,,ANNANDALE,MN,55302,US,,,,,
+,visa,,,ANNANDALE,MN,55302,US,,,,,
+,visa,,,ANNANDALE,MN,55302,US,,,,,
+,visa,,,ANNANDALE,MN,55302,US,,,,,
+,visa,,,ANNANDALE,MN,55302,US,,,,,
+,visa,,,ANNANDALE,MN,55302,US,,,,,
+,visa,,,ANNANDALE,MN,55302,US,,,,,
+,visa,,,ANNANDALE,MN,55302,US,,,,,
+9047baf2837b82817363070fcaad08b5,western_union,DOLLAR GENERAL #14235,,Annandale,MN,55302,US,+1 612-428-1810,https://location.westernunion.com/us/mn/annandale/9047baf2837b82817363070fcaad08b5,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

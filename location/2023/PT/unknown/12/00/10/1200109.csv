@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-SQLS42193,speed_queen,Lavandaría Self-Service Speed Queen,,Lisboa,,,PT,+351 964 339 075,,Mo-Su 07:00-23:00,Speed Queen,Q7575499
-TNFSL-LDADSM1DL,the_north_face_eu,The North Face Store Lisbon,,Lisbon,,,PT,+351 21 803 8968,,,The North Face,Q152784
-,visa,,,MISERICORDIA,,,PT,,,,,
-,visa,,,SANTA MARIA MAIOR,,,PT,,,,,
+SQLS42193,speed_queen,Lavandaría Self-Service Speed Queen,,Lisboa,,1200109,PT,+351 964 339 075,,Mo-Su 07:00-23:00,Speed Queen,Q7575499
+TNFSL-LDADSM1DL,the_north_face_eu,The North Face Store Lisbon,,Lisbon,,1200109,PT,+351 21 803 8968,,,The North Face,Q152784
+,visa,,,MISERICORDIA,,1200109,PT,,,,,
+,visa,,,SANTA MARIA MAIOR,,1200109,PT,,,,,

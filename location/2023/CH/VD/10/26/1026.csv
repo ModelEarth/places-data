@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-GS0008296,mercedes_benz,LARAG SA Echandens,,Echandens,Vaud,,CH,+41 21 701 42 42,http://www.mercedes-benz-larag.ch,Mo-Fr 07:00-18:00,Mercedes-Benz,Q36008
-,visa,,,DENGES,VD,,CH,,,,,
-,visa,,,DENGES,VD,,CH,,,,,
-,visa,,,ECHANDENS,VD,,CH,,,,,
-,visa,,,ECHANDENS DENGES,VD,,CH,,,,,
-,visa,,,ECHANDENS-DENGES,VD,,CH,,,,,
+GS0008296,mercedes_benz,LARAG SA Echandens,,Echandens,Vaud,1026,CH,+41 21 701 42 42,http://www.mercedes-benz-larag.ch,Mo-Fr 07:00-18:00,Mercedes-Benz,Q36008
+,visa,,,DENGES,VD,1026,CH,,,,,
+,visa,,,DENGES,VD,1026,CH,,,,,
+,visa,,,ECHANDENS,VD,1026,CH,,,,,
+,visa,,,ECHANDENS DENGES,VD,1026,CH,,,,,
+,visa,,,ECHANDENS-DENGES,VD,1026,CH,,,,,

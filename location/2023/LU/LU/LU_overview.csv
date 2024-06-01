@@ -1,36 +1,36 @@
 City,Place Name,Zipcode,Name
-Luxembourg,aldi_nord_lu,,unknown,ALDI Luxembourg
-Bertrange,aldi_nord_lu,,unknown,ALDI Bertrange
-Sandweiler,aldi_nord_lu,,unknown,ALDI Sandweiler
-Bertrange,auchan_lu,30 Rue de l'Industrie 8069 Bertrange Luxembourg,unknown,Auchan Drive Bertrange
-Schuttrange,auchan_lu,36 Rue Gabriel Lippmann 5365 Munsbach Schuttrange Luxembourg,unknown,Auchan Drive Munsbach
-Luxembourg,auchan_lu,1 Rue Frederic Guillaume Raiffeisen 2411 Gasperich Luxembourg,unknown,Auchan Drive Cloche d’Or
-Luxembourg,auchan_lu,165 Rue de Rollingergrund 2440 Rollengergronn-Belair-Nord Luxembourg,unknown,MyAuchan Rollingergrund
-Strassen,audi,Route d'Arlon 12 8008 Strassen,unknown,Garage Pauly-Losch
-Esch / Alzette,audi,An der Schmelz 1-2 4328 Esch / Alzette,unknown,Garage Martin Losch
-Luxembourg,audi,Route de Thionville 78-90 2610 Luxembourg,unknown,Garage M. Losch
-Rollingen/Mersch,audi,Route de Luxembourg 175 7540 Rollingen/Mersch,unknown,Garage Castermans
-Dudelange,audi,Route de Luxembourg 212 3515 Dudelange,unknown,Garage Roby Cruciani
-Bereldange,audi,Cité Grand Duc Jean 6 7233 Bereldange,unknown,Garage M. Losch Bereldange
-Luxembourg,avis,,unknown,Avis Luxembourg Luxembourg
-Rodemack,fedex,,unknown,unknown
-Esch-zur-alzette,footlocker,,unknown,"Foot Locker in Esch-zur-alzette: Esch-zur-alzette, Esch an der Alzette | Approved | Own It"
-Koerich,grand_optical,,unknown,Opticien Luxembourg - Windhof GrandOptical
-Bertrange,grand_optical,,unknown,Opticien Luxembourg - Bertrange GrandOptical
-LUXEMBOURG,ikks,,unknown,IKKS Junior LUXEMBOURG
-Luxembourg,jll,,unknown,Luxembourg
-Bertrange,jll,,unknown,Bertrange
-Luxembourg,lovisa,,unknown,Lovisa
-Bertrange,lovisa,,unknown,Lovisa
-unknown,pokawa,8-10 porte de Franceval  Esch sur Alzette Belval  Luxembourg 4360,unknown,Pokawa Luxembourg Belval
-Bertrange,ricoh_europe,,unknown,Ricoh Luxembourg
-Berchem,starbucks_eu,Autoroute E25 3325 Berchem,unknown,Aire de Berchem - Shell (autor
-Luxembourg,starbucks_eu,Boulevard de Kockelscheuer 2557 Luxembourg,unknown,Luxembourg - La Cloche dOr (SC)
-Luxembourg,starbucks_eu,grand rue 1660 Luxembourg,unknown,Royal Hamilius
-Luxembourg,starbucks_eu,5 r. Alphonse Weicker Auchan Kirchberg 2721 Luxembourg,unknown,Luxembourg - Auchan Kirchberg (SC)
-L-2016 Luxembourg-Findel,starbucks_eu,Aéroport de Luxembourg lux-airport L-2016 Luxembourg-Findel,unknown,Luxembourg Airport (landside)
-Luxembourg,western_union,,unknown,KLASS II
-Ettelbruck,western_union,,unknown,BCF PYL MULTISERVICES SNC
-Schifflange,western_union,,unknown,ONE LOVE SCHNEIDER JENNIFER
-Esch Sur Alzette,western_union,,unknown,PC AND PHONE SERVICE S A
-Differdange,western_union,,unknown,EPICERIE AFRICAINE
+Luxembourg,aldi_nord_lu,"=""1221""",ALDI Luxembourg
+Bertrange,aldi_nord_lu,"=""8080""",ALDI Bertrange
+Sandweiler,aldi_nord_lu,"=""5230""",ALDI Sandweiler
+Bertrange,auchan_lu,"=""8069""",Auchan Drive Bertrange
+Schuttrange,auchan_lu,"=""5365""",Auchan Drive Munsbach
+Luxembourg,auchan_lu,"=""2411""",Auchan Drive Cloche d’Or
+Luxembourg,auchan_lu,"=""2440""",MyAuchan Rollingergrund
+Strassen,audi,"=""8008""",Garage Pauly-Losch
+Esch / Alzette,audi,"=""4328""",Garage Martin Losch
+Luxembourg,audi,"=""2610""",Garage M. Losch
+Rollingen/Mersch,audi,"=""7540""",Garage Castermans
+Dudelange,audi,"=""3515""",Garage Roby Cruciani
+Bereldange,audi,"=""7233""",Garage M. Losch Bereldange
+Luxembourg,avis,"=""2557""",Avis Luxembourg Luxembourg
+Rodemack,fedex,"=""57570""",unknown
+Esch-zur-alzette,footlocker,"=""4010""","Foot Locker in Esch-zur-alzette: Esch-zur-alzette, Esch an der Alzette | Approved | Own It"
+Koerich,grand_optical,"=""8399""",Opticien Luxembourg - Windhof GrandOptical
+Bertrange,grand_optical,"=""8050""",Opticien Luxembourg - Bertrange GrandOptical
+LUXEMBOURG,ikks,"=""2721""",IKKS Junior LUXEMBOURG
+Luxembourg,jll,"=""8070""",Luxembourg
+Bertrange,jll,"=""L-8070""",Bertrange
+Luxembourg,lovisa,"=""L-1611 """,Lovisa
+Bertrange,lovisa,"=""L-8050 """,Lovisa
+unknown,pokawa,unknown,Pokawa Luxembourg Belval
+Bertrange,ricoh_europe,"=""8070""",Ricoh Luxembourg
+Berchem,starbucks_eu,"=""3325""",Aire de Berchem - Shell (autor
+Luxembourg,starbucks_eu,"=""2557""",Luxembourg - La Cloche dOr (SC)
+Luxembourg,starbucks_eu,"=""1660""",Royal Hamilius
+Luxembourg,starbucks_eu,"=""2721""",Luxembourg - Auchan Kirchberg (SC)
+L-2016 Luxembourg-Findel,starbucks_eu,"=""L-2016 Luxembourg-Findel""",Luxembourg Airport (landside)
+Luxembourg,western_union,"=""1229""",KLASS II
+Ettelbruck,western_union,"=""9047""",BCF PYL MULTISERVICES SNC
+Schifflange,western_union,"=""L 3850""",ONE LOVE SCHNEIDER JENNIFER
+Esch Sur Alzette,western_union,"=""4011""",PC AND PHONE SERVICE S A
+Differdange,western_union,"=""L 4620""",EPICERIE AFRICAINE

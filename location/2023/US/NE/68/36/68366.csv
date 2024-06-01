@@ -1,8 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-9267,cenex,Cubby's Inc,,Greenwood,NE,,US,+1 402-944-7055,,24/7,Cenex,Q62127191
-1365692,usps,GREENWOOD,,GREENWOOD,NE,,US,+1 402-789-5445,,Mo-Fr 10:00-14:00; Sa 12:00-13:00,United States Postal Service,Q668687
-6836600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,614 MAIN ST,GREENWOOD,NE,,US,,,,United States Postal Service,Q668687
-6836600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,614 MAIN ST,GREENWOOD,NE,,US,,,,United States Postal Service,Q668687
-6836600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,614 MAIN ST,GREENWOOD,NE,,US,,,,United States Postal Service,Q668687
-,visa,,,GREENWOOD,NE,,US,,,,,
-,visa,,,GREENWOOD,NE,,US,,,,,
+9267,cenex,Cubby's Inc,,Greenwood,NE,68366,US,+1 402-944-7055,,24/7,Cenex,Q62127191
+13002461,shell,13006 238TH ST,,GREENWOOD,NE,68366,US,+1 402-944-3552,https://find.shell.com/us/fuel/13002461-13006-238th-st,24/7,Shell,Q110716465
+1365692,usps,GREENWOOD,,GREENWOOD,NE,68366,US,+1 402-789-5445,,Mo-Fr 10:00-14:00; Sa 12:00-13:00,United States Postal Service,Q668687
+6836600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,614 MAIN ST,GREENWOOD,NE,68366,US,,,,United States Postal Service,Q668687
+6836600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,614 MAIN ST,GREENWOOD,NE,68366,US,,,,United States Postal Service,Q668687
+6836600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,614 MAIN ST,GREENWOOD,NE,68366,US,,,,United States Postal Service,Q668687
+,visa,,,GREENWOOD,NE,68366,US,,,,,
+,visa,,,GREENWOOD,NE,68366,US,,,,,

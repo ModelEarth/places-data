@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA48259,audi,Autohaus Ostermaier GmbH,"Wolfgang-Perger-Straße 3, 84453 Mühldorf",Mühldorf,Bavaria,,DE,+49 8631 3700,,,Audi,Q23317
-https://www.mediamarkt.de/de/store/muehldorf-am-inn-579,media_markt_de,MediaMarkt Mühldorf am Inn,,Mühldorf am Inn,BY,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/muehldorf-am-inn-579,Mo-Fr 10:00-19:00; Sa 09:00-18:00,MediaMarkt,Q2381223
-32300,thomas_philipps,Thomas Philipps Mühldorf am Inn ,,Mühldorf am Inn,Bavaria,,DE,+49 8631 160987,,Mo-Fr 08:00-18:00; Sa 08:00-17:00,Thomas Philipps,Q1424735
+DEUA48259,audi,Autohaus Ostermaier GmbH,"Wolfgang-Perger-Straße 3, 84453 Mühldorf",Mühldorf,Bavaria,84453,DE,+49 8631 3700,,,Audi,Q23317
+https://www.mediamarkt.de/de/store/muehldorf-am-inn-579,media_markt_de,MediaMarkt Mühldorf am Inn,,Mühldorf am Inn,BY,84453,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/muehldorf-am-inn-579,Mo-Fr 10:00-19:00; Sa 09:00-18:00,MediaMarkt,Q2381223
+32300,thomas_philipps,Thomas Philipps Mühldorf am Inn ,,Mühldorf am Inn,Bavaria,84453,DE,+49 8631 160987,,Mo-Fr 08:00-18:00; Sa 08:00-17:00,Thomas Philipps,Q1424735

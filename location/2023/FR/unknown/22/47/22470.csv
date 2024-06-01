@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-NF016266,totalenergies,SARL ARMOR GARAGE,,PLOUEZEC,,,FR,+33 2 96 22 71 94,https://store.totalenergies.fr/en_EN/NF016266,,TotalEnergies,Q154037
-NF980756,totalenergies,PETROLIER SANS-MARQUE,,PLOUÉZEC,,,FR,,https://store.totalenergies.fr/en_EN/NF980756,,,
-,visa,,,PLOUEZEC,,,FR,,,,,
+NF016266,totalenergies,SARL ARMOR GARAGE,,PLOUEZEC,,22470,FR,+33 2 96 22 71 94,https://store.totalenergies.fr/en_EN/NF016266,,TotalEnergies,Q154037
+NF980756,totalenergies,PETROLIER SANS-MARQUE,,PLOUÉZEC,,22470,FR,,https://store.totalenergies.fr/en_EN/NF980756,,,
+,visa,,,PLOUEZEC,,22470,FR,,,,,

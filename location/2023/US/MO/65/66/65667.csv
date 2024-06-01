@@ -1,12 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-203726,bluerhino,CASEY'S GENERAL STORE #1369,,HARTVILLE,MO,,US,+1 417-741-1296,,,Blue Rhino,Q65681213
-3225,mightyflame,AJ'S ONE STOP,,BRANSON,MO,,US,+1 417-332-1839,,,Mighty Flame,
-1428,mightyflame,DOUBLE EAGLE,,HARTVILLE,MO,,US,+1 417-741-1182,,,Mighty Flame,
-5309,mightyflame,WILLYS QUICK STOP,,HARTVILLE,MO,,US,+1 417-741-7155,,,Mighty Flame,
-1366404,usps,HARTVILLE,,HARTVILLE,MO,,US,+1 417-741-6645,,"Mo-Fr 08:30-12:00,13:00-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
-6566700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,130 COURT SQ,HARTVILLE,MO,,US,,,,United States Postal Service,Q668687
-6566700000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,130 COURT SQ,HARTVILLE,MO,,US,,,,United States Postal Service,Q668687
-6566700001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,130 COURT SQ,HARTVILLE,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,HARTVILLE,MO,,US,,,,,
-,visa,,,HARTVILLE,MO,,US,,,,,
-,visa,,,HARTVILLE,MO,,US,,,,,
+203726,bluerhino,CASEY'S GENERAL STORE #1369,,HARTVILLE,MO,65667,US,+1 417-741-1296,,,Blue Rhino,Q65681213
+7602,dollar_general,Dollar General,,Hartville,MO,65667,US,+1 417-344-3305,https://www.dollargeneral.com/store-directory/mo/hartville/7602,Mo-Su 08:00-21:00,Dollar General,Q145168
+3225,mightyflame,AJ'S ONE STOP,,BRANSON,MO,65667,US,+1 417-332-1839,,,Mighty Flame,
+1428,mightyflame,DOUBLE EAGLE,,HARTVILLE,MO,65667,US,+1 417-741-1182,,,Mighty Flame,
+5309,mightyflame,WILLYS QUICK STOP,,HARTVILLE,MO,65667,US,+1 417-741-7155,,,Mighty Flame,
+1366404,usps,HARTVILLE,,HARTVILLE,MO,65667,US,+1 417-741-6645,,"Mo-Fr 08:30-12:00,13:00-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
+6566700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,130 COURT SQ,HARTVILLE,MO,65667,US,,,,United States Postal Service,Q668687
+6566700000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,130 COURT SQ,HARTVILLE,MO,65667,US,,,,United States Postal Service,Q668687
+6566700001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,130 COURT SQ,HARTVILLE,MO,65667,US,,,,United States Postal Service,Q668687
+,visa,,,HARTVILLE,MO,65667,US,,,,,
+,visa,,,HARTVILLE,MO,65667,US,,,,,
+,visa,,,HARTVILLE,MO,65667,US,,,,,
+5905a7d053469dcda5d0433b7230c3af,western_union,TOWN & COUNTRY #2463,,Hartville,MO,65667,US,+1 417-741-7317,https://location.westernunion.com/us/mo/hartville/5905a7d053469dcda5d0433b7230c3af,Mo-Su 07:00-21:00,Western Union,Q861042
+c7e8901f6a468398800f4de439ba4dca,western_union,DOLLAR GENERAL #7602,,Hartville,MO,65667,US,+1 417-344-3305,https://location.westernunion.com/us/mo/hartville/c7e8901f6a468398800f4de439ba4dca,Mo-Su 08:00-21:00,Western Union,Q861042

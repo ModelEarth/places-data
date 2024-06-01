@@ -1,18 +1,18 @@
 City,Place Name,Zipcode,Name
-WALVIS BAY,bash_za,,unknown,American Swiss WALVIS BAY NAMIBIA
-ONDANGWA,bash_za,,unknown,Jet ONDANGWA
-OTJIWARONGO,bash_za,,unknown,MARKHAM OTJIWARONGO
-WINDHOEK,bash_za,,unknown,Sterns WERNHIL PARK WINDHOEK NAMIBIA
-SWAKOPMUND,bash_za,,unknown,Sterns SWAKOPMUND NAMIBIA
-WERNHIL PARK,bash_za,,unknown,"Jet Home WERNHILL PARK, WINDHOEK"
-TSUMEB,bash_za,,unknown,EXACT TSUMEB
-KEETMANSHOOP,bash_za,,unknown,American Swiss KEETMANSHOOP NAMIBIA
-OSHAKATI,bash_za,,unknown,American Swiss OSHAKATI NAMIBIA
-GROOTFONTEIN,bash_za,,unknown,MARKHAM GROOTFONTEIN
-NAMIBIA,bash_za,,unknown,Jet OSHAKATI NAMIBIA
-OSHIKANGO,bash_za,,unknown,SS OSHIKANGO OSHIKANGO
-RUNDU,bash_za,,unknown,Markham RUNDU
-GOBABIS,bash_za,,unknown,ASJ GOBABIS GOBABIS
-MARIENTAL,bash_za,,unknown,Foschini MARIENTAL MARIENTAL
-Katatura,bash_za,,unknown,Markham KATATURA  WINDHOEK
-Windhoek,bmw_group,,unknown,Pupkewitz BMW
+WALVIS BAY,bash_za,"=""10020""",American Swiss WALVIS BAY NAMIBIA
+ONDANGWA,bash_za,"=""10019""",Jet ONDANGWA
+OTJIWARONGO,bash_za,"=""10019""",MARKHAM OTJIWARONGO
+WINDHOEK,bash_za,"=""10020""",Sterns WERNHIL PARK WINDHOEK NAMIBIA
+SWAKOPMUND,bash_za,"=""13001""",Sterns SWAKOPMUND NAMIBIA
+WERNHIL PARK,bash_za,"=""9000""","Jet Home WERNHILL PARK, WINDHOEK"
+TSUMEB,bash_za,"=""14002""",EXACT TSUMEB
+KEETMANSHOOP,bash_za,"=""23001""",American Swiss KEETMANSHOOP NAMIBIA
+OSHAKATI,bash_za,"=""10019""",American Swiss OSHAKATI NAMIBIA
+GROOTFONTEIN,bash_za,"=""10019""",MARKHAM GROOTFONTEIN
+NAMIBIA,bash_za,"=""9000""",Jet OSHAKATI NAMIBIA
+OSHIKANGO,bash_za,"=""17008""",SS OSHIKANGO OSHIKANGO
+RUNDU,bash_za,"=""10019""",Markham RUNDU
+GOBABIS,bash_za,"=""11001""",ASJ GOBABIS GOBABIS
+MARIENTAL,bash_za,"=""22001""",Foschini MARIENTAL MARIENTAL
+Katatura,bash_za,"=""10019""",Markham KATATURA  WINDHOEK
+Windhoek,bmw_group,"=""0926""",Pupkewitz BMW

@@ -1,14 +1,18 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-0000847999,phillips_66_conoco_76,63 FASTLANE,,TAYLOR,MO,,US,+1 573-769-2861,,24/7,Phillips 66,Q1656230
-670,roadys_us,FastLane Taylor (#63),,Taylor,MO,,US,+1 573-769-2861,,,Roady’s Truck Stops,Q7339701
-https://restaurants.subway.com/#14912902,subway,Subway BP/County Market Express,,West Quincy Marion,MO,,US,+1 573-393-4110,https://restaurants.subway.com/united-states/mo/west-quincy/8553-highway-24,Mo-Fr 08:30-18:00; Sa-Su 09:00-18:00,Subway,Q244457
-8002152001,sunoco_us,Sunoco,,TAYLOR,MO,,US,+1 573-393-2115,,Mo-Su 06:00-00:00,Sunoco,Q1423218
-,visa,,,TAYLOR,MO,,US,,,,,
-,visa,,,TAYLOR,MO,,US,,,,,
-,visa,,,TAYLOR,MO,,US,,,,,
-,visa,,,TAYLOR,MO,,US,,,,,
-,visa,,,TAYLOR,MO,,US,,,,,
-,visa,,,TAYLOR,MO,,US,,,,,
-,visa,,,TAYLOR,MO,,US,,,,,
-,visa,,,TAYLOR,MO,,US,,,,,
-,visa,,,TAYLOR,MO,,US,,,,,
+0000847999,phillips_66_conoco_76,63 FASTLANE,,TAYLOR,MO,63471,US,+1 573-769-2861,,24/7,Phillips 66,Q1656230
+670,roadys_us,FastLane Taylor (#63),,Taylor,MO,63471,US,+1 573-769-2861,,,Roady’s Truck Stops,Q7339701
+10012110,shell,8556 HIGHWAY 24,,TAYLOR,MO,63471,US,+1 573-393-2180,https://find.shell.com/us/fuel/10012110-8556-highway-24,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14912902,subway,Subway BP/County Market Express,,West Quincy Marion,MO,63471,US,+1 573-393-4110,https://restaurants.subway.com/united-states/mo/west-quincy/8553-highway-24,Mo-Fr 08:30-18:00; Sa-Su 09:00-18:00,Subway,Q244457
+8002152001,sunoco_us,Sunoco,,TAYLOR,MO,63471,US,+1 573-393-2115,,Mo-Su 06:00-00:00,Sunoco,Q1423218
+,visa,,,TAYLOR,MO,63471,US,,,,,
+,visa,,,TAYLOR,MO,63471,US,,,,,
+,visa,,,TAYLOR,MO,63471,US,,,,,
+,visa,,,TAYLOR,MO,63471,US,,,,,
+,visa,,,TAYLOR,MO,63471,US,,,,,
+,visa,,,TAYLOR,MO,63471,US,,,,,
+,visa,,,TAYLOR,MO,63471,US,,,,,
+,visa,,,TAYLOR,MO,63471,US,,,,,
+,visa,,,TAYLOR,MO,63471,US,,,,,
+,visa,,,TAYLOR,MO,63471,US,,,,,
+,visa,,,TAYLOR,MO,63471,US,,,,,
+9db4d4a073a65dd93a6261f91bd21fd7,western_union,JIFFI STOP #585,,Taylor,MO,63471,US,+1 573-393-2180,https://location.westernunion.com/us/mo/taylor/9db4d4a073a65dd93a6261f91bd21fd7,Mo-Su 08:00-20:00,Western Union,Q861042

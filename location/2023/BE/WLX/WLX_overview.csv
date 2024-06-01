@@ -1,32 +1,32 @@
 City,Place Name,Zipcode,Name
-Messancy,adidas,,unknown,adidas Outlet Store Messancy
-Marche-en-Famenne,mercedes_benz,,unknown,ETS. HUET SA
-Arlon,mercedes_benz,,unknown,SOCIETE DES GARAGES LUXEMBOURGEOIS SA
-Libramont,mercedes_benz,,unknown,SOCIETE DES GARAGES LUXEMBOURGEOIS SA
-Bastogne,mercedes_benz,,unknown,GARAGE ZUNE SA
-MAISSIN,shell,,unknown,MAISSIN (SE)
-BERTRIX,shell,,unknown,BERTRIX (SE)
-Libramont,shell,,unknown,LIBRAMONT
-SAINT-HUBERT,shell,,unknown,SAINT-HUBERT CHA
-NEUFCHATEAU,shell,,unknown,NEUFCHÂTEAU (SE)
-WAHA,shell,,unknown,WAHA TOURISME (EXPRESS)
-GRANDHAN,shell,,unknown,GRANDHAN (SE)
-ETALLE,visa,,unknown,unknown
-ARLON,visa,,unknown,unknown
-BERTRIX,visa,,unknown,unknown
-NEUFCHATEAU,visa,,unknown,unknown
-PALISEUL,visa,,unknown,unknown
-LIBRAMONTCHEV,visa,,unknown,unknown
-LIBRAMONT CHEV,visa,,unknown,unknown
-VAUX-SURSURE,visa,,unknown,unknown
-SAINTHUBERT,visa,,unknown,unknown
-BASTOGNE,visa,,unknown,unknown
-LA ROCHE EN ARDENNE,visa,,unknown,unknown
-MARCHE EN FAMENNE,visa,,unknown,unknown
-VIELSALM,visa,,unknown,unknown
-BARVAUX,visa,,unknown,unknown
-Arlon,western_union,,unknown,RENOVA HOUSE
-Aubange,western_union,,unknown,RENOVA HOUSE M D
-Bastogne,western_union,,unknown,MEDITERRANIA
-Durbuy,western_union,,unknown,MN EXPRESS
-Virton,western_union,,unknown,K FELE MARKET
+Messancy,adidas,"=""6780""",adidas Outlet Store Messancy
+Marche-en-Famenne,mercedes_benz,"=""6900""",ETS. HUET SA
+Arlon,mercedes_benz,"=""6700""",SOCIETE DES GARAGES LUXEMBOURGEOIS SA
+Libramont,mercedes_benz,"=""6800""",SOCIETE DES GARAGES LUXEMBOURGEOIS SA
+Bastogne,mercedes_benz,"=""6600""",GARAGE ZUNE SA
+MAISSIN,shell,"=""6852""",MAISSIN (SE)
+BERTRIX,shell,"=""6880""",BERTRIX (SE)
+Libramont,shell,"=""6800""",LIBRAMONT
+SAINT-HUBERT,shell,"=""6870""",SAINT-HUBERT CHA
+NEUFCHATEAU,shell,"=""6840""",NEUFCHÂTEAU (SE)
+WAHA,shell,"=""6900""",WAHA TOURISME (EXPRESS)
+GRANDHAN,shell,"=""6940""",GRANDHAN (SE)
+ETALLE,visa,"=""6740""",unknown
+ARLON,visa,"=""6700""",unknown
+BERTRIX,visa,"=""6880""",unknown
+NEUFCHATEAU,visa,"=""6840""",unknown
+PALISEUL,visa,"=""6850""",unknown
+LIBRAMONTCHEV,visa,"=""6800""",unknown
+LIBRAMONT CHEV,visa,"=""6800""",unknown
+VAUX-SURSURE,visa,"=""6640""",unknown
+SAINTHUBERT,visa,"=""6870""",unknown
+BASTOGNE,visa,"=""6600""",unknown
+LA ROCHE EN ARDENNE,visa,"=""6980""",unknown
+MARCHE EN FAMENNE,visa,"=""6900""",unknown
+VIELSALM,visa,"=""6690""",unknown
+BARVAUX,visa,"=""6940""",unknown
+Arlon,western_union,"=""6700""",RENOVA HOUSE
+Aubange,western_union,"=""6791""",RENOVA HOUSE M D
+Bastogne,western_union,"=""6600""",MEDITERRANIA
+Durbuy,western_union,"=""6940""",MN EXPRESS
+Virton,western_union,"=""6760""",K FELE MARKET

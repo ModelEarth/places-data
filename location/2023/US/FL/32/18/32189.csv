@@ -1,11 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-238491,bluerhino,Circle K #2726289,,Satsuma,FL,,US,+1 386-328-3725,,,Blue Rhino,Q65681213
-43887,citi,ATM Circle K,,Satsuma,FL,,US,,,,Citibank,Q857063
-1380840,usps,SATSUMA,,SATSUMA,FL,,US,+1 386-649-4366,,"Mo-Fr 08:30-12:00,13:00-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
-3218900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,115 COUNTY ROAD 309,SATSUMA,FL,,US,,,,United States Postal Service,Q668687
-3218900001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 COUNTY ROAD 309,SATSUMA,FL,,US,,,,United States Postal Service,Q668687
-3218900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 COUNTY ROAD 309,SATSUMA,FL,,US,,,,United States Postal Service,Q668687
-3218900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 COUNTY ROAD 309,SATSUMA,FL,,US,,,,United States Postal Service,Q668687
-,visa,,,ORLANDO,FL,,US,,,,,
-,visa,,,SATSUMA,FL,,US,,,,,
-,visa,,,SATSUMA,FL,,US,,,,,
+238491,bluerhino,Circle K #2726289,,Satsuma,FL,32189,US,+1 386-328-3725,,,Blue Rhino,Q65681213
+43887,citi,ATM Circle K,,Satsuma,FL,32189,US,,,,Citibank,Q857063
+12991,dollar_general,Dollar General,,Satsuma,FL,32189,US,+1 386-463-0370,https://www.dollargeneral.com/store-directory/fl/satsuma/12991,Mo-Su 08:00-22:00,Dollar General,Q145168
+1380840,usps,SATSUMA,,SATSUMA,FL,32189,US,+1 386-649-4366,,"Mo-Fr 08:30-12:00,13:00-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
+3218900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,115 COUNTY ROAD 309,SATSUMA,FL,32189,US,,,,United States Postal Service,Q668687
+3218900001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 COUNTY ROAD 309,SATSUMA,FL,32189,US,,,,United States Postal Service,Q668687
+3218900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 COUNTY ROAD 309,SATSUMA,FL,32189,US,,,,United States Postal Service,Q668687
+3218900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 COUNTY ROAD 309,SATSUMA,FL,32189,US,,,,United States Postal Service,Q668687
+,visa,,,ORLANDO,FL,32189,US,,,,,
+,visa,,,SATSUMA,FL,32189,US,,,,,
+,visa,,,SATSUMA,FL,32189,US,,,,,
+185328d5d2c55f2e0dd2cd72bf3e9d70,western_union,DOLLAR GENERAL #12991,,Satsuma,FL,32189,US,+1 386-463-0370,https://location.westernunion.com/us/fl/satsuma/185328d5d2c55f2e0dd2cd72bf3e9d70,Mo-Su 08:00-22:00,Western Union,Q861042

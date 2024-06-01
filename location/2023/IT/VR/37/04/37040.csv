@@ -1,15 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-69495973,moneygram,TABACHHI - BEOZZI,,PRESSANA,VR,,IT,+39 0442 85715,,Mo-Su 06:30-22:00,MoneyGram,Q1944412
-IT_19806,shell,Arcole,,Arcole,VR,,IT,,https://find.shell.com/it/fuel/IT_19806-arcole,24/7,Shell,Q110716465
-,visa,,,TERRAZZO,VR,,IT,,,,,
-,visa,,,LEGNAGO,VR,,IT,,,,,
-,visa,,,LEGNAGO,VR,,IT,,,,,
-,visa,,,VERONELLA,VR,,IT,,,,,
-,visa,,,VERONELLA,VR,,IT,,,,,
-,visa,,,SAN GREGORIO DI VERONELLA,VR,,IT,,,,,
-,visa,,,ARCOLE,VR,,IT,,,,,
-,visa,,,ZIMELLA,VR,,IT,,,,,
-,visa,,,ZIMELLA,VR,,IT,,,,,
-,visa,,,SANTO STEFANO DI ZIMELLA,VR,,IT,,,,,
-c10042974b5b1c3b15c75f07ec38c47d,western_union,TABACCHERIA IN PIAZZA DI GIACOMETTI MATT,,Zimella,VERONA,,IT,+39 0442 490020,https://location.westernunion.com/it/verona/zimella/c10042974b5b1c3b15c75f07ec38c47d,Mo-Fr 07:30-19:00; Sa 08:00-19:00,Western Union,Q861042
-5714c0381079e49f644bfcc676ce65c1,western_union,GIACOMETTI ALBINO,,Zimella,VERONA,,IT,+39 0442 490020,https://location.westernunion.com/it/verona/zimella/5714c0381079e49f644bfcc676ce65c1,Mo-Sa 07:30-19:00,Western Union,Q861042
+69495973,moneygram,TABACHHI - BEOZZI,,PRESSANA,VR,37040,IT,+39 0442 85715,,Mo-Su 06:30-22:00,MoneyGram,Q1944412
+IT_19806,shell,Arcole,,Arcole,VR,37040,IT,,https://find.shell.com/it/fuel/IT_19806-arcole,24/7,Shell,Q110716465
+,visa,,,TERRAZZO,VR,37040,IT,,,,,
+,visa,,,LEGNAGO,VR,37040,IT,,,,,
+,visa,,,LEGNAGO,VR,37040,IT,,,,,
+,visa,,,VERONELLA,VR,37040,IT,,,,,
+,visa,,,VERONELLA,VR,37040,IT,,,,,
+,visa,,,SAN GREGORIO DI VERONELLA,VR,37040,IT,,,,,
+,visa,,,ARCOLE,VR,37040,IT,,,,,
+,visa,,,ZIMELLA,VR,37040,IT,,,,,
+,visa,,,ZIMELLA,VR,37040,IT,,,,,
+,visa,,,SANTO STEFANO DI ZIMELLA,VR,37040,IT,,,,,
+c10042974b5b1c3b15c75f07ec38c47d,western_union,TABACCHERIA IN PIAZZA DI GIACOMETTI MATT,,Zimella,VERONA,37040,IT,+39 0442 490020,https://location.westernunion.com/it/verona/zimella/c10042974b5b1c3b15c75f07ec38c47d,Mo-Fr 07:30-19:00; Sa 08:00-19:00,Western Union,Q861042
+5714c0381079e49f644bfcc676ce65c1,western_union,GIACOMETTI ALBINO,,Zimella,VERONA,37040,IT,+39 0442 490020,https://location.westernunion.com/it/verona/zimella/5714c0381079e49f644bfcc676ce65c1,Mo-Sa 07:30-19:00,Western Union,Q861042

@@ -1,10 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-70326,giunti_al_punto_it,Libreria Giunti al Punto San Cataldo,"Contrada Bigini, c/o Centro Commerciale Il Casale, 93017 San Cataldo CL",San Cataldo,CL,,IT,+39 0934 569098,,Mo-Fr 09:30-20:30; Sa 09:30-21:00; Su 10:00-21:00,Giunti al Punto,Q76505309
-00PV009878,q8_italia,Q8,,SAN CATALDO,CL,,IT,,,,Q8,Q1634762
-,visa,,,SAN CATALDO,CL,,IT,,,,,
-,visa,,,SAN CATALDO,CL,,IT,,,,,
-,visa,,,SAN CATALDO,CL,,IT,,,,,
-,visa,,,SAN CATALDO,CL,,IT,,,,,
-a5673223d662805495e78e5d84166a80,western_union,CAMMARATA ALEJANDRO,,San Cataldo,CALTANISSETTA,,IT,+39 0934 586962,https://location.westernunion.com/it/caltanissetta/san-cataldo/a5673223d662805495e78e5d84166a80,Mo-Sa 06:00-21:00; Su 06:00-13:00,Western Union,Q861042
-428ee34e9471c704e518d6a390ea0699,western_union,LA FISCA ARTURO,,San Cataldo,CALTANISSETTA,,IT,+39 0934 587139,https://location.westernunion.com/it/caltanissetta/san-cataldo/428ee34e9471c704e518d6a390ea0699,Tu-Su 09:00-21:00,Western Union,Q861042
-1ffa62cd8ed4b3bb570e800eebc48f3a,western_union,TORREGROSSA LIBORIO JOSE GREGORIO,,San Cataldo,CALTANISSETTA,,IT,+39 0934 577914,https://location.westernunion.com/it/caltanissetta/san-cataldo/1ffa62cd8ed4b3bb570e800eebc48f3a,Mo-Sa 08:00-20:00,Western Union,Q861042
+70326,giunti_al_punto_it,Libreria Giunti al Punto San Cataldo,"Contrada Bigini, c/o Centro Commerciale Il Casale, 93017 San Cataldo CL",San Cataldo,CL,93017,IT,+39 0934 569098,,Mo-Fr 09:30-20:30; Sa 09:30-21:00; Su 10:00-21:00,Giunti al Punto,Q76505309
+00PV009878,q8_italia,Q8,,SAN CATALDO,CL,93017,IT,,,,Q8,Q1634762
+,visa,,,SAN CATALDO,CL,93017,IT,,,,,
+,visa,,,SAN CATALDO,CL,93017,IT,,,,,
+,visa,,,SAN CATALDO,CL,93017,IT,,,,,
+,visa,,,SAN CATALDO,CL,93017,IT,,,,,
+a5673223d662805495e78e5d84166a80,western_union,CAMMARATA ALEJANDRO,,San Cataldo,CALTANISSETTA,93017,IT,+39 0934 586962,https://location.westernunion.com/it/caltanissetta/san-cataldo/a5673223d662805495e78e5d84166a80,Mo-Sa 06:00-21:00; Su 06:00-13:00,Western Union,Q861042
+428ee34e9471c704e518d6a390ea0699,western_union,LA FISCA ARTURO,,San Cataldo,CALTANISSETTA,93017,IT,+39 0934 587139,https://location.westernunion.com/it/caltanissetta/san-cataldo/428ee34e9471c704e518d6a390ea0699,Tu-Su 09:00-21:00,Western Union,Q861042
+1ffa62cd8ed4b3bb570e800eebc48f3a,western_union,TORREGROSSA LIBORIO JOSE GREGORIO,,San Cataldo,CALTANISSETTA,93017,IT,+39 0934 577914,https://location.westernunion.com/it/caltanissetta/san-cataldo/1ffa62cd8ed4b3bb570e800eebc48f3a,Mo-Sa 08:00-20:00,Western Union,Q861042

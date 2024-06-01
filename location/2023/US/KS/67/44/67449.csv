@@ -1,12 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-208684,bluerhino,Family Dollar  #12742,,Herington,KS,,US,+1 785-492-6017,,,Blue Rhino,Q65681213
-3208,cenex,"North Agri Mart, LLC",,Herington,KS,,US,+1 785-258-3202,,24/7,Cenex,Q62127191
-16713,h_r_block,H&R Block,,Herington,KS,,US,+1 785-258-2823,https://www.hrblock.com/local-tax-offices/kansas/herington/10-w-main/16713/,,H&R Block,Q5627799
-ks_herington_555-us-highway-77,pizza_hut_us,555 US Highway 77,,Herington,KS,,US,+1 785-258-2256,https://locations.pizzahut.com/ks/herington/555-us-highway-77,,Pizza Hut,Q191615
-https://restaurants.subway.com/#14911673,subway,Subway,,Herington Dickinson,KS,,US,+1 785-258-3333,https://restaurants.subway.com/united-states/ks/herington/313-south-e-street,Mo-Su 09:00-21:00,Subway,Q244457
-1366778,usps,HERINGTON,,HERINGTON,KS,,US,+1 785-258-3542,,"Mo-Fr 08:30-12:00,13:00-16:30; Sa 08:30-10:00",United States Postal Service,Q668687
-6744900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,17 E MAIN ST,HERINGTON,KS,,US,,,,United States Postal Service,Q668687
-6744900006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,17 E MAIN ST,HERINGTON,KS,,US,,,,United States Postal Service,Q668687
-6744900007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,17 E MAIN ST,HERINGTON,KS,,US,,,,United States Postal Service,Q668687
-6744900009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,17 E MAIN ST,HERINGTON,KS,,US,,,,United States Postal Service,Q668687
-,visa,,,HERRINGTON,KS,,US,,,,,
+208684,bluerhino,Family Dollar  #12742,,Herington,KS,67449,US,+1 785-492-6017,,,Blue Rhino,Q65681213
+3208,cenex,"North Agri Mart, LLC",,Herington,KS,67449,US,+1 785-258-3202,,24/7,Cenex,Q62127191
+1864,dollar_general,Dollar General,,Herington,KS,67449,US,+1 785-338-8909,https://www.dollargeneral.com/store-directory/ks/herington/1864,Mo-Su 08:00-23:00,Dollar General,Q145168
+32742,family_dollar_us,FAMILY DOLLAR #12742,,Herington,KS,67449,US,+1 785-492-6017,https://www.familydollar.com/locations/ks/herington/32742/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
+16713,h_r_block,H&R Block,,Herington,KS,67449,US,+1 785-258-2823,https://www.hrblock.com/local-tax-offices/kansas/herington/10-w-main/16713/,,H&R Block,Q5627799
+ks_herington_555-us-highway-77,pizza_hut_us,555 US Highway 77,,Herington,KS,67449,US,+1 785-258-2256,https://locations.pizzahut.com/ks/herington/555-us-highway-77,,Pizza Hut,Q191615
+https://restaurants.subway.com/#14911673,subway,Subway,,Herington Dickinson,KS,67449,US,+1 785-258-3333,https://restaurants.subway.com/united-states/ks/herington/313-south-e-street,Mo-Su 09:00-21:00,Subway,Q244457
+1366778,usps,HERINGTON,,HERINGTON,KS,67449,US,+1 785-258-3542,,"Mo-Fr 08:30-12:00,13:00-16:30; Sa 08:30-10:00",United States Postal Service,Q668687
+6744900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,17 E MAIN ST,HERINGTON,KS,67449,US,,,,United States Postal Service,Q668687
+6744900006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,17 E MAIN ST,HERINGTON,KS,67449,US,,,,United States Postal Service,Q668687
+6744900007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,17 E MAIN ST,HERINGTON,KS,67449,US,,,,United States Postal Service,Q668687
+6744900009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,17 E MAIN ST,HERINGTON,KS,67449,US,,,,United States Postal Service,Q668687
+,visa,,,HERRINGTON,KS,67449,US,,,,,
+908f307308d790b7e876bcd8ad7617e3,western_union,DOLLAR GENERAL #1864,,Herington,KS,67449,US,+1 785-338-8909,https://location.westernunion.com/us/ks/herington/908f307308d790b7e876bcd8ad7617e3,Mo-Fr 08:00-22:00; Sa-Su 07:00-23:00,Western Union,Q861042

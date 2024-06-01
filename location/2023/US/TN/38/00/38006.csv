@@ -1,22 +1,25 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-221430,bluerhino,Dollar General #7532,,BELLS,TN,,US,+1 731-617-9415,,,Blue Rhino,Q65681213
-84743,bluerhino,HWI - Bells Hardware #3350,,Bells,TN,,US,+1 731-663-2367,,,Blue Rhino,Q65681213
-83667769620223800600100000100969,bp,BP,,Bells,TN,,US,+1 731-663-6218,,24/7,BP,Q152057
-35960,citi,ATM BANK OF CROCKETT,,Bells,TN,,US,,,,Citibank,Q857063
-35961,citi,ATM BANK OF CROCKETT,,Bells,TN,,US,,,,Citibank,Q857063
-200327140,exxonmobil,Exxon,,BELLS,TN,,US,,https://www.exxon.com/en/find-station/exxon-bells-tn-exxon-200327140,Mo-Su 06:00-00:00,Exxon,Q109675651
-https://restaurants.subway.com/#14895295,subway,Subway,,Bells Crockett,TN,,US,+1 731-663-2313,https://restaurants.subway.com/united-states/tn/bells/41-edwards-road,Mo-Su 08:00-21:00,Subway,Q244457
-1354557,usps,BELLS,,BELLS,TN,,US,+1 731-663-2495,,"Mo-Fr 08:30-12:30,13:30-16:15; Sa 08:30-10:30",United States Postal Service,Q668687
-3800600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13065 HIGHWAY 79,BELLS,TN,,US,,,,United States Postal Service,Q668687
-3800600002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,13065 HIGHWAY 79,BELLS,TN,,US,,,,United States Postal Service,Q668687
-3800600001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13065 HIGHWAY 79,BELLS,TN,,US,,,,United States Postal Service,Q668687
-,visa,,,BELLS,TN,,US,,,,,
-,visa,,,BELLS,TN,,US,,,,,
-,visa,,,BELLS,TN,,US,,,,,
-,visa,,,BELLS,TN,,US,,,,,
-,visa,,,BELLS,TN,,US,,,,,
-,visa,,,BELLS,TN,,US,,,,,
-,visa,,,BELLS,TN,,US,,,,,
-,visa,,,BELLS,TN,,US,,,,,
-,visa,,,BELLS,TN,,US,,,,,
-a34f0acc77dbe7bf70cd26d9e2e570a2,western_union,FLASH MARKET #  201,,Bells,TN,,US,+1 731-663-0992,https://location.westernunion.com/us/tn/bells/a34f0acc77dbe7bf70cd26d9e2e570a2,Mo-Su 07:00-23:00,Western Union,Q861042
+221430,bluerhino,Dollar General #7532,,BELLS,TN,38006,US,+1 731-617-9415,,,Blue Rhino,Q65681213
+84743,bluerhino,HWI - Bells Hardware #3350,,Bells,TN,38006,US,+1 731-663-2367,,,Blue Rhino,Q65681213
+83667769620223800600100000100969,bp,BP,,Bells,TN,38006,US,+1 731-663-6218,,24/7,BP,Q152057
+35960,citi,ATM BANK OF CROCKETT,,Bells,TN,38006,US,,,,Citibank,Q857063
+35961,citi,ATM BANK OF CROCKETT,,Bells,TN,38006,US,,,,Citibank,Q857063
+7532,dollar_general,Dollar General,,Bells,TN,38006,US,+1 731-617-9415,https://www.dollargeneral.com/store-directory/tn/bells/7532,Mo-Su 08:00-22:00,Dollar General,Q145168
+200327140,exxonmobil,Exxon,,BELLS,TN,38006,US,,https://www.exxon.com/en/find-station/exxon-bells-tn-exxon-200327140,Mo-Su 06:00-00:00,Exxon,Q109675651
+12814265,shell,8233 HIGHWAY 412 S,,BELLS,TN,38006,US,+1 731-663-2003,https://find.shell.com/us/fuel/12814265-8233-highway-412-s,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14895295,subway,Subway,,Bells Crockett,TN,38006,US,+1 731-663-2313,https://restaurants.subway.com/united-states/tn/bells/41-edwards-road,Mo-Su 08:00-21:00,Subway,Q244457
+1354557,usps,BELLS,,BELLS,TN,38006,US,+1 731-663-2495,,"Mo-Fr 08:30-12:30,13:30-16:15; Sa 08:30-10:30",United States Postal Service,Q668687
+3800600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13065 HIGHWAY 79,BELLS,TN,38006,US,,,,United States Postal Service,Q668687
+3800600002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,13065 HIGHWAY 79,BELLS,TN,38006,US,,,,United States Postal Service,Q668687
+3800600001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13065 HIGHWAY 79,BELLS,TN,38006,US,,,,United States Postal Service,Q668687
+,visa,,,BELLS,TN,38006,US,,,,,
+,visa,,,BELLS,TN,38006,US,,,,,
+,visa,,,BELLS,TN,38006,US,,,,,
+,visa,,,BELLS,TN,38006,US,,,,,
+,visa,,,BELLS,TN,38006,US,,,,,
+,visa,,,BELLS,TN,38006,US,,,,,
+,visa,,,BELLS,TN,38006,US,,,,,
+,visa,,,BELLS,TN,38006,US,,,,,
+,visa,,,BELLS,TN,38006,US,,,,,
+a34f0acc77dbe7bf70cd26d9e2e570a2,western_union,FLASH MARKET #  201,,Bells,TN,38006,US,+1 731-663-0992,https://location.westernunion.com/us/tn/bells/a34f0acc77dbe7bf70cd26d9e2e570a2,Mo-Su 07:00-23:00,Western Union,Q861042
+01c8361348b8ae6741a7d30f0c3849d9,western_union,DOLLAR GENERAL #7532,,Bells,TN,38006,US,+1 731-617-9415,https://location.westernunion.com/us/tn/bells/01c8361348b8ae6741a7d30f0c3849d9,Mo-Su 08:00-22:00,Western Union,Q861042

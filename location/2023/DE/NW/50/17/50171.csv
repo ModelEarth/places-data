@@ -1,14 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://www.obi.de/markt/kerpen,obi_eu,Obi Markt Kerpen,,Kerpen,Nordrhein-Westfalen,,DE,+49 2237 97476100,https://www.obi.de/markt/kerpen,Mo-Sa 08:00-20:00,OBI,Q300518
-3265,orlen,STAR Tankstelle 261,,Kerpen,North Rhine-Westphalia,,DE,+49 2275 914946,,,star,Q109930371
-300ee7c0-b93f-3d33-b357-d24b877ff070,penny_de,Penny Erft Karree,,Kerpen,Nordrhein-Westfalen,,DE,,https://www.penny.de/markt/kerpen/1775065/penny-erft-karree-am-falder-22,Mo-Sa 07:00-22:00,Penny,Q284688
-https://restaurants.subway.com/#14927239,subway,Subway,,Kerpen,NW,,DE,+49 2237 9750590,https://restaurants.subway.com/de/deutschland/nw/kerpen/am-falder-34,Mo-Fr 10:00-21:00; Sa 11:00-21:00,Subway,Q244457
-5155,tedi,TEDi GmbH & Co. KG,,Kerpen,NORDRHEIN-WESTFALEN,,DE,+49 231 555770,https://www.tedi.com/stores/5155/de/NORDRHEIN-WESTFALEN/Kerpen/Sindorfer-Str-65-69-,Mo-Sa 00:00-24:00,TEDi,Q1364603
-6270,tedi,TEDi GmbH & Co. KG,,Kerpen,NORDRHEIN-WESTFALEN,,DE,+49 231 555770,https://www.tedi.com/stores/6270/de/NORDRHEIN-WESTFALEN/Kerpen/Hahnenstr-29,Mo-Sa 00:00-24:00,TEDi,Q1364603
-33110,thomas_philipps,Thomas Philipps Kerpen,,Kerpen,North Rhine-Westphalia,,DE,+49 2237 5919318,,Mo-Fr 08:00-18:00; Sa 08:00-17:00,Thomas Philipps,Q1424735
-,visa,,,KERPEN,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,KERPEN,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,KERPEN,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,KERPEN,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,KERPEN,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,KERPEN,NORDRHEIN-WESTFALEN,,DE,,,,,
+https://www.obi.de/markt/kerpen,obi_eu,Obi Markt Kerpen,,Kerpen,Nordrhein-Westfalen,50171,DE,+49 2237 97476100,https://www.obi.de/markt/kerpen,Mo-Sa 08:00-20:00,OBI,Q300518
+3265,orlen,STAR Tankstelle 261,,Kerpen,North Rhine-Westphalia,50171,DE,+49 2275 914946,,,star,Q109930371
+300ee7c0-b93f-3d33-b357-d24b877ff070,penny_de,Penny Erft Karree,,Kerpen,Nordrhein-Westfalen,50171,DE,,https://www.penny.de/markt/kerpen/1775065/penny-erft-karree-am-falder-22,Mo-Sa 07:00-22:00,Penny,Q284688
+https://restaurants.subway.com/#14927239,subway,Subway,,Kerpen,NW,50171,DE,+49 2237 9750590,https://restaurants.subway.com/de/deutschland/nw/kerpen/am-falder-34,Mo-Fr 10:00-21:00; Sa 11:00-21:00,Subway,Q244457
+5155,tedi,TEDi GmbH & Co. KG,,Kerpen,NORDRHEIN-WESTFALEN,50171,DE,+49 231 555770,https://www.tedi.com/stores/5155/de/NORDRHEIN-WESTFALEN/Kerpen/Sindorfer-Str-65-69-,Mo-Sa 00:00-24:00,TEDi,Q1364603
+6270,tedi,TEDi GmbH & Co. KG,,Kerpen,NORDRHEIN-WESTFALEN,50171,DE,+49 231 555770,https://www.tedi.com/stores/6270/de/NORDRHEIN-WESTFALEN/Kerpen/Hahnenstr-29,Mo-Sa 00:00-24:00,TEDi,Q1364603
+33110,thomas_philipps,Thomas Philipps Kerpen,,Kerpen,North Rhine-Westphalia,50171,DE,+49 2237 5919318,,Mo-Fr 08:00-18:00; Sa 08:00-17:00,Thomas Philipps,Q1424735
+,visa,,,KERPEN,NORDRHEIN-WESTFALEN,50171,DE,,,,,
+,visa,,,KERPEN,NORDRHEIN-WESTFALEN,50171,DE,,,,,
+,visa,,,KERPEN,NORDRHEIN-WESTFALEN,50171,DE,,,,,
+,visa,,,KERPEN,NORDRHEIN-WESTFALEN,50171,DE,,,,,
+,visa,,,KERPEN,NORDRHEIN-WESTFALEN,50171,DE,,,,,
+,visa,,,KERPEN,NORDRHEIN-WESTFALEN,50171,DE,,,,,

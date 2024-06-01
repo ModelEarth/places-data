@@ -1,3 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DUBC62,enterprise,North Dublin City Centre,,Dublin,,,IE,+353 1 836 6577,,,Enterprise Rent-A-Car,Q17085454
-67937734,moneygram,FOREIGN CURENCY EXCHANGE INTERNATIONAL,,DUBLIN,,,IE,+353 1 874 5005,,Mo-Sa 09:00-17:00; Su 00:00-24:00,MoneyGram,Q1944412
+DUBC62,enterprise,North Dublin City Centre,,Dublin,,1,IE,+353 1 836 6577,,,Enterprise Rent-A-Car,Q17085454
+69019634,moneygram,THE SPICE OF LIFE,,DUBLIN,,1,IE,+353 1 872 9250,,Mo-Su 09:00-24:00,MoneyGram,Q1944412
+68975986,moneygram,ARC SERVICES - #LIE0051,,DUBLIN,,1,IE,9520010000,,Mo-Su 10:00-19:00,MoneyGram,Q1944412
+69035359,moneygram,GLOBAL QUALITY 2,,DUBLIN,,1,IE,+353 1 872 6577,,Mo-Su 09:00-24:00,MoneyGram,Q1944412
+67937734,moneygram,FOREIGN CURENCY EXCHANGE INTERNATIONAL,,DUBLIN,,1,IE,+353 1 874 5005,,Mo-Sa 09:00-17:00; Su 00:00-24:00,MoneyGram,Q1944412
+,visa,,,DUBLIN,,1,IE,,,,,

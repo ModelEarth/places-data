@@ -1,68 +1,68 @@
 City,Place Name,Zipcode,Name
-Tonypandy,asda_gb,,unknown,Asda
-Bridgend,asda_gb,,unknown,Asda
-Cardiff,asda_gb,,unknown,Asda
-Merthyr Tydfil,asda_gb,,unknown,Asda
-Swansea,asda_gb,,unknown,Asda
-Caerphilly,asda_gb,,unknown,Asda
-Aberdare,asda_gb,,unknown,Asda
-Bridgend,benchmarx_gb,,unknown,Benchmarx
-Swansea,benchmarx_gb,,unknown,Benchmarx
-Cardiff,benchmarx_gb,,unknown,Benchmarx
-Neath,bestone_gb,,unknown,Best-one
-Cardiff,b_and_m,,unknown,B&M Cardiff - Avenue Retail Park (709) Home Store with Garden Centre
-Pontypridd,cex,,unknown,Pontypridd
-Swansea,cex,,unknown,Swansea
-Swansea,game_gb,,unknown,GAME Swansea Parc Tawe
-Pontypridd,game_gb,,unknown,GAME Pontypridd
-Cardiff,game_gb,,unknown,GAME Cardiff Queen St
-Penarth,grape_tree_gb,,unknown,Grape Tree Penarth
-Cornwall,iceland_foods,,unknown,Iceland
-Barry,j_d_wetherspoon,Romilly Buildings Barry Vale of Glamorgan CF62 7AU,unknown,The Sir Samuel Romilly
-Penarth,j_d_wetherspoon,37–39 Windsor Road Penarth Vale of Glamorgan CF64 1JD,unknown,The Bears Head
-Barry,kwik_fit_gb,,unknown,Kwik Fit - Barry
-Cardiff,londis_gb,,unknown,Londis Cardiff Bay
-St Nicholas,national_trust_gb,,unknown,Dyffryn Gardens
-Peterston-super-Ely,national_trust_gb,,unknown,Lanlay
-Wokingham,petsathome_gb,Bridge Retail Park Finchampstead Road Wokingham RG40 2NU,unknown,Wokingham
-Swansea,premier_gb,,unknown,Premier TLT Penrhos Store
-Barry,premier_gb,,unknown,Premier Your Local Store
-Port Talbot,premier_gb,,unknown,Premier Fairways Store
-Port Talbort,premier_gb,,unknown,Premier Cwmavon Stores
-Cardiff,premier_gb,,unknown,Premier Crwys Convenience Store
-Neath,premier_gb,,unknown,Premier Cryant Stores
-Bridgend,premier_gb,,unknown,Premier Bryntirion Stores
-Llantwit Major,premier_gb,,unknown,Premier Corner Shop
-Pontypridd,premier_gb,,unknown,Premier Central Stores
-Caerphilly,premier_gb,,unknown,Premier Commercial Street
-Rhondda Cynon Taff,premier_gb,,unknown,Premier Pant Farm Stores
-Dinas Powys,premier_gb,,unknown,Premier Village Store
-Penarth,premier_gb,,unknown,Premier Cornerswell Stores & Post Office
-unknown,shoezone_gb,,unknown,Shoe Zone
-Barry,specsavers,,unknown,Barry
-Penarth,specsavers,,unknown,Penarth
-Cardiff,specsavers,,unknown,Cardiff - Leckwith
-Bridgend,vans,,unknown,VANS Outlet Bridgend
-Cardiff,vans,,unknown,VANS Store Cardiff
-Cardiff,vets4pets_gb,,unknown,Cardiff Bay Vets4Pets
-BARRY,visa,,unknown,unknown
-RHOOSE,visa,,unknown,unknown
-DINAS POWYS,visa,,unknown,unknown
-PENARTH,visa,,unknown,unknown
-CARDIFF,visa,,unknown,unknown
-MID-GLAMORGAN,visa,,unknown,unknown
-PONTYPRIDD,visa,,unknown,unknown
-SWANSEA,visa,,unknown,unknown
-NEATH,visa,,unknown,unknown
-BRODICK,visa,,unknown,unknown
-Port Talbot,well_gb,,unknown,Well Pharmacy
-Morriston,whsmith,,unknown,"WHSmith, Swansea Morriston Hospital"
-Neath,whsmith,,unknown,"WHSmith, Wind Street, Neath"
-Pontypridd,whsmith,,unknown,"WHSmith, New Inn Centre, Pontypridd"
-Caerphilly,whsmith,,unknown,"WHSmith, Castle Court Shopping Centre, Caerphilly"
-Swansea,whsmith,,unknown,"WHSmith, The Quadrant Shopping Centre, Swansea"
-Cardiff,whsmith,,unknown,"WHSmith, Airside, Cardiff International Airport "
-Bridgend,whsmith,,unknown,"WHSmith, The Rhiw, Bridgend"
-Cowbridge,whsmith,,unknown,"WHSmith, High Street, Cowbridge"
-Penarth,whsmith,,unknown,"WHSmith, Windsor Road, Penarth"
-CAMBORNE,williamhill_gb,,unknown,William Hill
+Tonypandy,asda_gb,"=""CF40 2JQ""",Asda
+Bridgend,asda_gb,"=""CF31 3AG""",Asda
+Cardiff,asda_gb,"=""CF23 8NL""",Asda
+Merthyr Tydfil,asda_gb,"=""CF48 2YF""",Asda
+Swansea,asda_gb,"=""SA6 8PS""",Asda
+Caerphilly,asda_gb,"=""CF83 3SX""",Asda
+Aberdare,asda_gb,"=""CF44 0AH""",Asda
+Bridgend,benchmarx_gb,"=""CF31 3TB""",Benchmarx
+Swansea,benchmarx_gb,"=""SA6 8RT""",Benchmarx
+Cardiff,benchmarx_gb,"=""CF10 4SF""",Benchmarx
+Neath,bestone_gb,"=""SA11 2BX""",Best-one
+Cardiff,b_and_m,"=""CF23 9FF""",B&M Cardiff - Avenue Retail Park (709) Home Store with Garden Centre
+Pontypridd,cex,"=""CF37 4UY""",Pontypridd
+Swansea,cex,"=""SA1 3AF""",Swansea
+Swansea,game_gb,"=""SA1 2AP""",GAME Swansea Parc Tawe
+Pontypridd,game_gb,"=""CF37 4DA""",GAME Pontypridd
+Cardiff,game_gb,"=""CF10 2BE""",GAME Cardiff Queen St
+Penarth,grape_tree_gb,"=""CF64 1JH""",Grape Tree Penarth
+Cornwall,iceland_foods,"=""TR14 8AF""",Iceland
+Barry,j_d_wetherspoon,"=""CF62 7AU""",The Sir Samuel Romilly
+Penarth,j_d_wetherspoon,"=""CF64 1JD""",The Bears Head
+Barry,kwik_fit_gb,"=""CF63 4EU""",Kwik Fit - Barry
+Cardiff,londis_gb,"=""CF11 7AS""",Londis Cardiff Bay
+St Nicholas,national_trust_gb,unknown,Dyffryn Gardens
+Peterston-super-Ely,national_trust_gb,unknown,Lanlay
+Wokingham,petsathome_gb,"=""RG40 2NU""",Wokingham
+Swansea,premier_gb,"=""SA9 1QN""",Premier TLT Penrhos Store
+Barry,premier_gb,"=""CF62 8HG""",Premier Your Local Store
+Port Talbot,premier_gb,"=""SA12 7ER""",Premier Fairways Store
+Port Talbort,premier_gb,"=""SA12 9LR""",Premier Cwmavon Stores
+Cardiff,premier_gb,"=""CF24 4NL""",Premier Crwys Convenience Store
+Neath,premier_gb,"=""SA10 8NW""",Premier Cryant Stores
+Bridgend,premier_gb,"=""CF31 4EA""",Premier Bryntirion Stores
+Llantwit Major,premier_gb,"=""CF61 2LH""",Premier Corner Shop
+Pontypridd,premier_gb,"=""CF37 4PN""",Premier Central Stores
+Caerphilly,premier_gb,"=""CF83 4GZ""",Premier Commercial Street
+Rhondda Cynon Taff,premier_gb,"=""CF44 0HS""",Premier Pant Farm Stores
+Dinas Powys,premier_gb,"=""CF64 4DE""",Premier Village Store
+Penarth,premier_gb,"=""CF64 2UW""",Premier Cornerswell Stores & Post Office
+unknown,shoezone_gb,"=""SA13 1PB""",Shoe Zone
+Barry,specsavers,"=""CF63 4HG""",Barry
+Penarth,specsavers,"=""CF64 1JH""",Penarth
+Cardiff,specsavers,"=""CF11 8EG""",Cardiff - Leckwith
+Bridgend,vans,"=""CF32 9SU""",VANS Outlet Bridgend
+Cardiff,vans,"=""CF10 1GA""",VANS Store Cardiff
+Cardiff,vets4pets_gb,"=""CF11 0JR""",Cardiff Bay Vets4Pets
+BARRY,visa,"=""CF62 8NX""",unknown
+RHOOSE,visa,"=""CF62 3DT""",unknown
+DINAS POWYS,visa,"=""CF64 4NR""",unknown
+PENARTH,visa,"=""CF64 2XX""",unknown
+CARDIFF,visa,"=""CF24 3PJ""",unknown
+MID-GLAMORGAN,visa,"=""CF72 8YT""",unknown
+PONTYPRIDD,visa,"=""CF37 5SN""",unknown
+SWANSEA,visa,"=""SA5 9EL""",unknown
+NEATH,visa,"=""SA11 3ES""",unknown
+BRODICK,visa,"=""KA27 8AP""",unknown
+Port Talbot,well_gb,"=""SA12 6AB""",Well Pharmacy
+Morriston,whsmith,"=""SA6 6NL""","WHSmith, Swansea Morriston Hospital"
+Neath,whsmith,"=""SA11 3EN""","WHSmith, Wind Street, Neath"
+Pontypridd,whsmith,"=""CF37 4UE""","WHSmith, New Inn Centre, Pontypridd"
+Caerphilly,whsmith,"=""CF83 1NU""","WHSmith, Castle Court Shopping Centre, Caerphilly"
+Swansea,whsmith,"=""SA1 3QW""","WHSmith, The Quadrant Shopping Centre, Swansea"
+Cardiff,whsmith,"=""CF62 3BD""","WHSmith, Airside, Cardiff International Airport "
+Bridgend,whsmith,"=""CF31 3BL""","WHSmith, The Rhiw, Bridgend"
+Cowbridge,whsmith,"=""CF71 7AG""","WHSmith, High Street, Cowbridge"
+Penarth,whsmith,"=""CF64 1YF""","WHSmith, Windsor Road, Penarth"
+CAMBORNE,williamhill_gb,"=""TR14 8DY""",William Hill

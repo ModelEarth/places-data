@@ -1,51 +1,51 @@
 City,Place Name,Zipcode,Name
-unknown,accor,BP 6 Nunue Bora Bora 98730 VAITAPE,unknown,Sofitel Bora Bora Marara Beach Resort (Currently Closed)
-unknown,accor,Moorea BP 28 98728 MAHAREPA,unknown,Sofitel Kia Ora Moorea Beach Resort
-unknown,accor,Nunue - VAITAPE BORA BORA FRENCH POLYNESIA BP 516 98730 NUNUE,unknown,Sofitel Bora Bora Private Island (Currently Closed)
-unknown,accor,Tamanu Po Box 380595 98718 PUNAAUIA,unknown,Tahiti Ia Ora Beach Resort - Managed by Sofitel (Closed)
-Papeete,ford,,unknown,Tahiti Automobiles
-unknown,ich_tanke_strom,643Q6F8R+PH  - -,unknown,unknown
-Papeete,kpmg_fr,,unknown,KPMG Papeete
-Papeete,leonidas,,unknown,Confiserie l'Exquise
-Punaauia Tahiti,leonidas,,unknown,SARL Repi
-Bora Bora,man_truck_and_bus,,unknown,BORA BORA MARINE
-Bora Bora,marriott,,unknown,The St. Regis Bora Bora Resort
-TARAVAO,totalenergies,,unknown,STATION TOTAL TARAVAO
-PUNAAUIA,totalenergies,,unknown,STATION TOTAL PUNARUU
-MOOREA,totalenergies,,unknown,STATION TOTAL TIAHURA
-PIRAE,totalenergies,,unknown,STATION TOTAL HAMUTA
-PAPARA,totalenergies,,unknown,STATION TOTAL VAIPAHU
-HUAHINE,totalenergies,,unknown,STATION TOTAL FARE
-RAIATEA,totalenergies,,unknown,STATION TOTAL DUPORT
-TAHAA,totalenergies,,unknown,Station TOTAL TAPUAMU
-MARQUISES,totalenergies,,unknown,Station TOTAL KEATUUA
-BORA BORA,totalenergies,,unknown,STATION TOTAL VAITAPE
-RURUTU,totalenergies,,unknown,STATION TOTAL TAUAMAO
-FAAA,totalenergies,,unknown,STATION TOTAL HEITIARE
-PAPEETE,totalenergies,,unknown,STATION TOTAL TIPAERUI
-MARQUISES POLYNESIE FRSE,visa,,unknown,unknown
-AUSTRALES POLYNESIE FRSE,visa,,unknown,unknown
-TAHITI POLYNESIE FRSE,visa,,unknown,unknown
-HUAHINE POLYNESIE FRSE,visa,,unknown,unknown
-HUAHINE,visa,,unknown,unknown
-GAMBIER POLYNESIE FRSE,visa,,unknown,unknown
-MOOREA,visa,,unknown,unknown
-MOOREA POLYNESIE FRSE,visa,,unknown,unknown
-TUAMOTU POLYNESIE FRSE,visa,,unknown,unknown
-VAIRAO POLYNESIE FRSE,visa,,unknown,unknown
-TARAVAO,visa,,unknown,unknown
-TIAREI POLYNESIE FRSE,visa,,unknown,unknown
-PAPARA,visa,,unknown,unknown
-PAEA,visa,,unknown,unknown
-MAHINA,visa,,unknown,unknown
-PIRAE,visa,,unknown,unknown
-PUNAAUIA,visa,,unknown,unknown
-PAPEETE,visa,,unknown,unknown
-FAAA,visa,,unknown,unknown
-FAAA POLYNESIE FRSE,visa,,unknown,unknown
-VAIARE MOOREA,visa,,unknown,unknown
-RAIATEA,visa,,unknown,unknown
-RAIATEA POLYNESIE FRSE,visa,,unknown,unknown
-TAHAA POLYNESIE FRSE,visa,,unknown,unknown
-BORA BORA,visa,,unknown,unknown
-BORA BORA POLYNESIE FRSE,visa,,unknown,unknown
+unknown,accor,unknown,Sofitel Bora Bora Marara Beach Resort (Currently Closed)
+unknown,accor,unknown,Sofitel Kia Ora Moorea Beach Resort
+unknown,accor,unknown,Sofitel Bora Bora Private Island (Currently Closed)
+unknown,accor,unknown,Tahiti Ia Ora Beach Resort - Managed by Sofitel (Closed)
+Papeete,ford,unknown,Tahiti Automobiles
+unknown,ich_tanke_strom,unknown,unknown
+Papeete,kpmg_fr,"=""98714""",KPMG Papeete
+Papeete,leonidas,unknown,Confiserie l'Exquise
+Punaauia Tahiti,leonidas,unknown,SARL Repi
+Bora Bora,man_truck_and_bus,"="" 98730""",BORA BORA MARINE
+Bora Bora,marriott,"=""98730""",The St. Regis Bora Bora Resort
+TARAVAO,totalenergies,"=""98719""",STATION TOTAL TARAVAO
+PUNAAUIA,totalenergies,"=""98719""",STATION TOTAL PUNARUU
+MOOREA,totalenergies,unknown,STATION TOTAL TIAHURA
+PIRAE,totalenergies,"=""98716""",STATION TOTAL HAMUTA
+PAPARA,totalenergies,"=""98712""",STATION TOTAL VAIPAHU
+HUAHINE,totalenergies,unknown,STATION TOTAL FARE
+RAIATEA,totalenergies,unknown,STATION TOTAL DUPORT
+TAHAA,totalenergies,unknown,Station TOTAL TAPUAMU
+MARQUISES,totalenergies,unknown,Station TOTAL KEATUUA
+BORA BORA,totalenergies,unknown,STATION TOTAL VAITAPE
+RURUTU,totalenergies,unknown,STATION TOTAL TAUAMAO
+FAAA,totalenergies,"=""98702""",STATION TOTAL HEITIARE
+PAPEETE,totalenergies,"=""98713""",STATION TOTAL TIPAERUI
+MARQUISES POLYNESIE FRSE,visa,"=""98745""",unknown
+AUSTRALES POLYNESIE FRSE,visa,"=""98753""",unknown
+TAHITI POLYNESIE FRSE,visa,"=""98717""",unknown
+HUAHINE POLYNESIE FRSE,visa,"=""98731""",unknown
+HUAHINE,visa,"=""98731""",unknown
+GAMBIER POLYNESIE FRSE,visa,"=""98763""",unknown
+MOOREA,visa,"=""98728""",unknown
+MOOREA POLYNESIE FRSE,visa,"=""98728""",unknown
+TUAMOTU POLYNESIE FRSE,visa,"=""98775""",unknown
+VAIRAO POLYNESIE FRSE,visa,"=""98729""",unknown
+TARAVAO,visa,"=""98719""",unknown
+TIAREI POLYNESIE FRSE,visa,"=""98708""",unknown
+PAPARA,visa,"=""98712""",unknown
+PAEA,visa,"=""98711""",unknown
+MAHINA,visa,"=""98709""",unknown
+PIRAE,visa,"=""98716""",unknown
+PUNAAUIA,visa,"=""98718""",unknown
+PAPEETE,visa,"=""98713""",unknown
+FAAA,visa,"=""98704""",unknown
+FAAA POLYNESIE FRSE,visa,"=""98704""",unknown
+VAIARE MOOREA,visa,"=""98728""",unknown
+RAIATEA,visa,"=""98735""",unknown
+RAIATEA POLYNESIE FRSE,visa,"=""98730""",unknown
+TAHAA POLYNESIE FRSE,visa,"=""98733""",unknown
+BORA BORA,visa,"=""98730""",unknown
+BORA BORA POLYNESIE FRSE,visa,"=""98730""",unknown

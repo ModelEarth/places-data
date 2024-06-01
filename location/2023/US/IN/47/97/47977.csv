@@ -1,28 +1,35 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-203198,bluerhino,CASEY'S GENERAL STORE #1959,,REMINGTON,IN,,US,+1 219-261-3650,,,Blue Rhino,Q65681213
-208519,bluerhino,Remington Food Market #8436,,Remington,IN,,US,+1 219-261-2542,,,Blue Rhino,Q65681213
-1673,bluerhino,True Value - Remington #11116-6,,Remington,IN,,US,+1 219-261-2860,,,Blue Rhino,Q65681213
-130893,bluerhino,Pilot Travel #034,,Remington,IN,,US,+1 219-261-2244,,,Blue Rhino,Q65681213
-128724,bp,BP,,REMINGTON,IN,,US,+1 219-261-2172,,,BP,Q152057
-55101,citi,ATM FE47 Remington Interstate,,Remington,IN,,US,,,,Citibank,Q857063
-56094,citi,ATM FIRST MERCHANTS BANK,,Remington,IN,,US,,,,Citibank,Q857063
-55092,citi,ATM FE37 Remington Down Town,,Remington,IN,,US,,,,Citibank,Q857063
-200327208,exxonmobil,Mobil,,REMINGTON,IN,,US,,https://www.exxon.com/en/find-station/mobil-remington-in-mobil-200327208,24/7,Mobil,Q109676002
-https://locations.kfc.com/#11246948,kfc,Chicken Nuggets Near Remington,,Remington,IN,,US,,https://locations.kfc.com/in/remington/4280-west-us-24/chickennugget,,KFC,Q524757
-34,pilot_flyingj,Pilot Travel Center,,Remington,IN,,US,+1 219-261-3786,https://locations.pilotflyingj.com/us/in/remington/4154-west-us-highway-24,,Pilot,Q7194412
-https://restaurants.subway.com/#14903722,subway,Subway Pilot Travel Center #34,,Remington Jasper,IN,,US,+1 219-261-3006,https://restaurants.subway.com/united-states/in/remington/4154-west-us-hwy-24,,Subway,Q244457
-https://locations.tacobell.com/#17283463,taco_bell,Taco Bell,,Remington,IN,,US,+1 219-261-3786,https://locations.tacobell.com/in/remington/4154-west-us-highway-24.html,,Taco Bell,Q752941
-0382,travelcenters_of_america_us,Petro Remington #0382,,Remington,IN,,US,+1 219-261-2172,https://www.ta-petro.com/location/in/petro-remington/,,Petro,Q64051305
-1379072,usps,REMINGTON,,REMINGTON,IN,,US,+1 219-261-2420,,"Mo-Fr 09:00-12:00,13:30-16:00; Sa 09:00-11:00",United States Postal Service,Q668687
-4797700002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,31 S OHIO ST,REMINGTON,IN,,US,,,,United States Postal Service,Q668687
-4797700006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,31 S OHIO ST,REMINGTON,IN,,US,,,,United States Postal Service,Q668687
-4797700008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,31 S OHIO ST,REMINGTON,IN,,US,,,,United States Postal Service,Q668687
-4797700004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4230 W US HIGHWAY 24,REMINGTON,IN,,US,,,,United States Postal Service,Q668687
-4797700007,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4154 W US HIGHWAY 24,REMINGTON,IN,,US,,,,United States Postal Service,Q668687
-,visa,,,REMINGTON,IN,,US,,,,,
-,visa,,,REMINGTON,IN,,US,,,,,
-,visa,,,REMINGTON,IN,,US,,,,,
-,visa,,,REMINGTON,IN,,US,,,,,
-,visa,,,REMINGTON,IN,,US,,,,,
-,visa,,,REMINGTON,IN,,US,,,,,
-,visa,,,REMINGTON,IN,,US,,,,,
+203198,bluerhino,CASEY'S GENERAL STORE #1959,,REMINGTON,IN,47977,US,+1 219-261-3650,,,Blue Rhino,Q65681213
+208519,bluerhino,Remington Food Market #8436,,Remington,IN,47977,US,+1 219-261-2542,,,Blue Rhino,Q65681213
+1673,bluerhino,True Value - Remington #11116-6,,Remington,IN,47977,US,+1 219-261-2860,,,Blue Rhino,Q65681213
+130893,bluerhino,Pilot Travel #034,,Remington,IN,47977,US,+1 219-261-2244,,,Blue Rhino,Q65681213
+128724,bp,BP,,REMINGTON,IN,47977,US,+1 219-261-2172,,,BP,Q152057
+55101,citi,ATM FE47 Remington Interstate,,Remington,IN,47977,US,,,,Citibank,Q857063
+56094,citi,ATM FIRST MERCHANTS BANK,,Remington,IN,47977,US,,,,Citibank,Q857063
+55092,citi,ATM FE37 Remington Down Town,,Remington,IN,47977,US,,,,Citibank,Q857063
+13100,dollar_general,Dollar General,,Remington,IN,47977,US,+1 219-208-6543,https://www.dollargeneral.com/store-directory/in/remington/13100,Mo-Su 07:00-20:00,Dollar General,Q145168
+200327208,exxonmobil,Mobil,,REMINGTON,IN,47977,US,,https://www.exxon.com/en/find-station/mobil-remington-in-mobil-200327208,24/7,Mobil,Q109676002
+https://locations.kfc.com/#11246948,kfc,Chicken Nuggets Near Remington,,Remington,IN,47977,US,,https://locations.kfc.com/in/remington/4280-west-us-24/chickennugget,,KFC,Q524757
+34,pilot_flyingj,Pilot Travel Center,,Remington,IN,47977,US,+1 219-261-3786,https://locations.pilotflyingj.com/us/in/remington/4154-west-us-highway-24,,Pilot,Q7194412
+https://restaurants.subway.com/#14903722,subway,Subway Pilot Travel Center #34,,Remington Jasper,IN,47977,US,+1 219-261-3006,https://restaurants.subway.com/united-states/in/remington/4154-west-us-hwy-24,,Subway,Q244457
+https://locations.tacobell.com/#17283463,taco_bell,Taco Bell,,Remington,IN,47977,US,+1 219-261-3786,https://locations.tacobell.com/in/remington/4154-west-us-highway-24.html,,Taco Bell,Q752941
+0382,travelcenters_of_america_us,Petro Remington #0382,,Remington,IN,47977,US,+1 219-261-2172,https://www.ta-petro.com/location/in/petro-remington/,,Petro,Q64051305
+11116,true_value_us,Remington True Value,,Remington,IN,47977,US,+1 219-261-2860,http://www.truevalue.com/remingtontruevalue,,True Value,Q7847545
+1379072,usps,REMINGTON,,REMINGTON,IN,47977,US,+1 219-261-2420,,"Mo-Fr 09:00-12:00,13:30-16:00; Sa 09:00-11:00",United States Postal Service,Q668687
+4797700002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,31 S OHIO ST,REMINGTON,IN,47977,US,,,,United States Postal Service,Q668687
+4797700006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,31 S OHIO ST,REMINGTON,IN,47977,US,,,,United States Postal Service,Q668687
+4797700008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,31 S OHIO ST,REMINGTON,IN,47977,US,,,,United States Postal Service,Q668687
+4797700004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4230 W US HIGHWAY 24,REMINGTON,IN,47977,US,,,,United States Postal Service,Q668687
+4797700007,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4154 W US HIGHWAY 24,REMINGTON,IN,47977,US,,,,United States Postal Service,Q668687
+,visa,,,REMINGTON,IN,47977,US,,,,,
+,visa,,,REMINGTON,IN,47977,US,,,,,
+,visa,,,REMINGTON,IN,47977,US,,,,,
+,visa,,,REMINGTON,IN,47977,US,,,,,
+,visa,,,REMINGTON,IN,47977,US,,,,,
+,visa,,,REMINGTON,IN,47977,US,,,,,
+,visa,,,REMINGTON,IN,47977,US,,,,,
+21e4e1d6bd8926df98d0e8557fadd910,western_union,FAMILY EXPRESS #47,,Remington,IN,47977,US,+1 219-261-2788,https://location.westernunion.com/us/in/remington/21e4e1d6bd8926df98d0e8557fadd910,Mo-Su 05:00-24:00,Western Union,Q861042
+15de4205994973a032a577abc42f367d,western_union,PILOT TRAVEL CENTERS #034,,Remington,IN,47977,US,+1 219-261-3786,https://location.westernunion.com/us/in/remington/15de4205994973a032a577abc42f367d,Mo-Su 07:00-22:00,Western Union,Q861042
+44f7ea26b464951732651d85af88c5e1,western_union,PETRO #382 REMINGTON,,Remington,IN,47977,US,+1 219-261-2172,https://location.westernunion.com/us/in/remington/44f7ea26b464951732651d85af88c5e1,Mo-Su 07:00-23:00,Western Union,Q861042
+97bbd8fe69940a6b9ccb0bfa149ab401,western_union,DOLLAR GENERAL #13100,,Remington,IN,47977,US,+1 219-208-6543,https://location.westernunion.com/us/in/remington/97bbd8fe69940a6b9ccb0bfa149ab401,Mo-Su 07:00-20:00,Western Union,Q861042
+39224991ebeeb1e8ba83ef5f3263f70d,western_union,FAMILY EXPRESS #37,,Remington,IN,47977,US,+1 219-261-2693,https://location.westernunion.com/us/in/remington/39224991ebeeb1e8ba83ef5f3263f70d,Mo-Su 05:00-22:00,Western Union,Q861042

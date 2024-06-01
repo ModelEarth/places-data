@@ -1,23 +1,27 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-137239,bluerhino,Lewisburg Ace Hardware #15602,,Lewisburg,OH,,US,+1 937-583-5140,,,Blue Rhino,Q65681213
-63747,citi,ATM Lewisburg Branch,,Lewisburg,OH,,US,,,,Citibank,Q857063
-155483,marathon_petroleum_us,LEWISBURG MARATHON,,Lewisburg,OH,,US,+1 937-962-4433,,,Marathon,Q458363
-157091,marathon_petroleum_us,NICKEL SAVER MARATHON,,LEWISBURG,OH,,US,+1 937-678-8245,,,Marathon,Q458363
-5225,mightyflame,VILLAGE CARRYOUT,,LEWISBURG,OH,,US,+1 937-962-2877,,,Mighty Flame,
-https://restaurants.subway.com/#14895281,subway,Subway Webster Station,,Lewisburg Preble,OH,,US,+1 937-962-4070,https://restaurants.subway.com/united-states/oh/lewisburg/6670-state-route-503-n,Mo-Su 09:00-20:00,Subway,Q244457
-0895641900,sunoco_us,Sunoco,,LEWISBURG,OH,,US,+1 937-962-4942,,Mo-Sa 05:00-00:00; Su 06:00-00:00,Sunoco,Q1423218
-1370333,usps,LEWISBURG,,LEWISBURG,OH,,US,+1 937-962-2103,,"Mo-Fr 08:00-12:30,13:30-16:30; Sa 08:30-12:00",United States Postal Service,Q668687
-4533800001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,723 N COMMERCE ST,LEWISBURG,OH,,US,,,,United States Postal Service,Q668687
-4533800003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,723 N COMMERCE ST,LEWISBURG,OH,,US,,,,United States Postal Service,Q668687
-4533800011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,723 N COMMERCE ST,LEWISBURG,OH,,US,,,,United States Postal Service,Q668687
-4533800004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,112 S COMMERCE ST,LEWISBURG,OH,,US,,,,United States Postal Service,Q668687
-,visa,,,LEWISBURG,OH,,US,,,,,
-,visa,,,LEWISBURG,OH,,US,,,,,
-,visa,,,LEWISBURG,OH,,US,,,,,
-,visa,,,LEWISBURG,OH,,US,,,,,
-,visa,,,LEWISBURG,OH,,US,,,,,
-,visa,,,LEWISBURG,OH,,US,,,,,
-,visa,,,LEWISBURG,OH,,US,,,,,
-,visa,,,LEWISBURG,OH,,US,,,,,
-,visa,,,LEWISBURG,OH,,US,,,,,
-,visa,,,LEWISBURG,OH,,US,,,,,
+15602,ace_hardware,Lewisburg Ace Hardware,,Lewisburg,OH,45338,US,+1 937-583-5140,,Mo-Sa 07:30-19:00; Su 10:00-17:00,Ace Hardware,Q4672981
+137239,bluerhino,Lewisburg Ace Hardware #15602,,Lewisburg,OH,45338,US,+1 937-583-5140,,,Blue Rhino,Q65681213
+63747,citi,ATM Lewisburg Branch,,Lewisburg,OH,45338,US,,,,Citibank,Q857063
+14563,dollar_general,Dollar General,,Lewisburg,OH,45338,US,+1 937-583-1607,https://www.dollargeneral.com/store-directory/oh/lewisburg/14563,Mo-Su 08:00-22:00,Dollar General,Q145168
+155483,marathon_petroleum_us,LEWISBURG MARATHON,,Lewisburg,OH,45338,US,+1 937-962-4433,,,Marathon,Q458363
+157091,marathon_petroleum_us,NICKEL SAVER MARATHON,,LEWISBURG,OH,45338,US,+1 937-678-8245,,,Marathon,Q458363
+5225,mightyflame,VILLAGE CARRYOUT,,LEWISBURG,OH,45338,US,+1 937-962-2877,,,Mighty Flame,
+https://restaurants.subway.com/#14895281,subway,Subway Webster Station,,Lewisburg Preble,OH,45338,US,+1 937-962-4070,https://restaurants.subway.com/united-states/oh/lewisburg/6670-state-route-503-n,Mo-Su 09:00-20:00,Subway,Q244457
+0895641900,sunoco_us,Sunoco,,LEWISBURG,OH,45338,US,+1 937-962-4942,,Mo-Sa 05:00-00:00; Su 06:00-00:00,Sunoco,Q1423218
+1370333,usps,LEWISBURG,,LEWISBURG,OH,45338,US,+1 937-962-2103,,"Mo-Fr 08:00-12:30,13:30-16:30; Sa 08:30-12:00",United States Postal Service,Q668687
+4533800001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,723 N COMMERCE ST,LEWISBURG,OH,45338,US,,,,United States Postal Service,Q668687
+4533800003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,723 N COMMERCE ST,LEWISBURG,OH,45338,US,,,,United States Postal Service,Q668687
+4533800011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,723 N COMMERCE ST,LEWISBURG,OH,45338,US,,,,United States Postal Service,Q668687
+4533800004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,112 S COMMERCE ST,LEWISBURG,OH,45338,US,,,,United States Postal Service,Q668687
+,visa,,,LEWISBURG,OH,45338,US,,,,,
+,visa,,,LEWISBURG,OH,45338,US,,,,,
+,visa,,,LEWISBURG,OH,45338,US,,,,,
+,visa,,,LEWISBURG,OH,45338,US,,,,,
+,visa,,,LEWISBURG,OH,45338,US,,,,,
+,visa,,,LEWISBURG,OH,45338,US,,,,,
+,visa,,,LEWISBURG,OH,45338,US,,,,,
+,visa,,,LEWISBURG,OH,45338,US,,,,,
+,visa,,,LEWISBURG,OH,45338,US,,,,,
+,visa,,,LEWISBURG,OH,45338,US,,,,,
+,visa,,,LEWISBURG,OH,45338,US,,,,,
+d0b181509129db3a8b0834d2494edf5e,western_union,DOLLAR GENERAL #14563,,Lewisburg,OH,45338,US,+1 937-583-1607,https://location.westernunion.com/us/oh/lewisburg/d0b181509129db3a8b0834d2494edf5e,Mo-Su 08:00-22:00,Western Union,Q861042

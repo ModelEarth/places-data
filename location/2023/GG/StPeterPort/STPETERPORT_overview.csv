@@ -1,8 +1,8 @@
 City,Place Name,Zipcode,Name
-Guernsey,audi,Airport Forecourt Forest GY8 0DD Guernsey,unknown,Guernsey Audi
-unknown,church_of_england_gb,Sark Sark,unknown,"St Peter's Church, Sark and Sark Methodist Church"
-unknown,church_of_england_gb,Le Bourg de Haut Forest Forest,unknown,Ste Marguerite de la Foret
-unknown,church_of_england_gb,Church Square St. Peter Port Guernsey,unknown,The Town Church
-Guernsey,nissan_europe,,unknown,Freelance (Guernsey MD)
-unknown,waitrose,Rohais St Peter Port Guernsey,unknown,Waitrose Rohais Guernsey
-unknown,waitrose,Admiral Park St Peter Port Guernsey,unknown,Waitrose Admiral Park Guernsey
+Guernsey,audi,"=""GY8 0DD""",Guernsey Audi
+unknown,church_of_england_gb,"=""GY10 1SF""","St Peter's Church, Sark and Sark Methodist Church"
+unknown,church_of_england_gb,"=""GY8 0BF""",Ste Marguerite de la Foret
+unknown,church_of_england_gb,"=""GY1 2LD""",The Town Church
+Guernsey,nissan_europe,"=""GY3 5PA""",Freelance (Guernsey MD)
+unknown,waitrose,"=""GY1 1FG""",Waitrose Rohais Guernsey
+unknown,waitrose,"=""GY1 2AL""",Waitrose Admiral Park Guernsey

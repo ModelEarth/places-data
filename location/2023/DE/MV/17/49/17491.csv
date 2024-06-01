@@ -1,11 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DE029025,aldi_nord_de,ALDI Nord,,Greifswald,Mecklenburg-Vorpommern,,DE,+49 800 7234870,,Mo-Sa 07:00-21:00,ALDI Nord,Q41171373
-1198,das_futterhaus,Das Futterhaus Greifswald,,Greifswald,Mecklenburg-Vorpommern,,DE,+49 3834 8833530,,Mo-Fr 09:00-19:00; Sa 09:00-18:30,Das Futterhaus,Q1167914
-55186299,deichmann,DEICHMANN Filiale Greifswald Ernst-Thälmann-Ring 11-13,,Greifswald,Mecklenburg-Vorpommern,,DE,+49 3834 818588,https://stores.deichmann.com/de-de/de/mecklenburg-vorpommern/greifswald/ernst-thaelmann-ring-11-13,Mo-Fr 09:00-18:30; Sa 09:00-14:00,Deichmann,Q664543
-https://www.mediamarkt.de/de/store/greifswald-564,media_markt_de,MediaMarkt Greifswald,,Greifswald,MV,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/greifswald-564,Mo-Fr 10:00-19:00; Sa 10:00-18:00,MediaMarkt,Q2381223
-5061,netto_de,Netto Marken-Discount,,Greifswald,Mecklenburg-Vorpommern,,DE,,https://www.netto-online.de/filialen/greifswald/hans-beimler-straße-100/5061,Mo-Sa 07:00-22:00,Netto Marken-Discount,Q879858
-https://www.obi.de/markt/greifswald,obi_eu,Obi Markt Greifswald,,Greifswald,Mecklenburg-Vorpommern,,DE,+49 3834 889670,https://www.obi.de/markt/greifswald,Mo-Th 08:00-19:00; Sa 08:00-19:00,OBI,Q300518
-0fa3f84b-3d48-358f-99b6-c2dddc045064,penny_de,Penny Am Schönwalde-Center,,Greifswald,Mecklenburg-Vorpommern,,DE,,https://www.penny.de/markt/greifswald/4030332/penny-am-schoenwalde-center-ernst-thaelmann-ring-14,Mo-Th 07:00-22:00; Sa 07:00-22:00,Penny,Q284688
-736f0fa9-49c6-3131-ae13-2cf9429d7bc3,penny_de,Penny Am Möwencenter,,Greifswald,Mecklenburg-Vorpommern,,DE,,https://www.penny.de/markt/greifswald/4030154/penny-am-moewencenter-lommonossowallee-57,Mo-Th 07:00-22:00; Sa 07:00-22:00,Penny,Q284688
-12986488,shell,EV REWE LOMONOSSOWALLEE  ,,Greifswald,Mecklenburg-Vorpomm.,,DE,,https://find.shell.com/de/fuel/12986488-ev-rewe-lomonossowallee,24/7,Shell,Q110716465
-5996,tedi,TEDi GmbH & Co. KG,,Greifswald,MECKLENBURG-VORPOMMERN,,DE,+49 231 555770,https://www.tedi.com/stores/5996/de/MECKLENBURG-VORPOMMERN/Greifswald/Lomonossowallee-6,Mo-Sa 00:00-24:00,TEDi,Q1364603
+DE029025,aldi_nord_de,ALDI Nord,,Greifswald,Mecklenburg-Vorpommern,17491,DE,+49 800 7234870,,Mo-Sa 07:00-21:00,ALDI Nord,Q41171373
+1198,das_futterhaus,Das Futterhaus Greifswald,,Greifswald,Mecklenburg-Vorpommern,17491,DE,+49 3834 8833530,,Mo-Fr 09:00-19:00; Sa 09:00-18:30,Das Futterhaus,Q1167914
+55186299,deichmann,DEICHMANN Filiale Greifswald Ernst-Thälmann-Ring 11-13,,Greifswald,Mecklenburg-Vorpommern,17491,DE,+49 3834 818588,https://stores.deichmann.com/de-de/de/mecklenburg-vorpommern/greifswald/ernst-thaelmann-ring-11-13,Mo-Fr 09:00-18:30; Sa 09:00-14:00,Deichmann,Q664543
+https://www.mediamarkt.de/de/store/greifswald-564,media_markt_de,MediaMarkt Greifswald,,Greifswald,MV,17491,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/greifswald-564,Mo-Fr 10:00-19:00; Sa 10:00-18:00,MediaMarkt,Q2381223
+5061,netto_de,Netto Marken-Discount,,Greifswald,Mecklenburg-Vorpommern,17491,DE,,https://www.netto-online.de/filialen/greifswald/hans-beimler-straße-100/5061,Mo-Sa 07:00-22:00,Netto Marken-Discount,Q879858
+https://www.obi.de/markt/greifswald,obi_eu,Obi Markt Greifswald,,Greifswald,Mecklenburg-Vorpommern,17491,DE,+49 3834 889670,https://www.obi.de/markt/greifswald,Mo-Th 08:00-19:00; Sa 08:00-19:00,OBI,Q300518
+0fa3f84b-3d48-358f-99b6-c2dddc045064,penny_de,Penny Am Schönwalde-Center,,Greifswald,Mecklenburg-Vorpommern,17491,DE,,https://www.penny.de/markt/greifswald/4030332/penny-am-schoenwalde-center-ernst-thaelmann-ring-14,Mo-Th 07:00-22:00; Sa 07:00-22:00,Penny,Q284688
+736f0fa9-49c6-3131-ae13-2cf9429d7bc3,penny_de,Penny Am Möwencenter,,Greifswald,Mecklenburg-Vorpommern,17491,DE,,https://www.penny.de/markt/greifswald/4030154/penny-am-moewencenter-lommonossowallee-57,Mo-Th 07:00-22:00; Sa 07:00-22:00,Penny,Q284688
+12986488,shell,EV REWE LOMONOSSOWALLEE  ,,Greifswald,Mecklenburg-Vorpomm.,17491,DE,,https://find.shell.com/de/fuel/12986488-ev-rewe-lomonossowallee,24/7,Shell,Q110716465
+5996,tedi,TEDi GmbH & Co. KG,,Greifswald,MECKLENBURG-VORPOMMERN,17491,DE,+49 231 555770,https://www.tedi.com/stores/5996/de/MECKLENBURG-VORPOMMERN/Greifswald/Lomonossowallee-6,Mo-Sa 00:00-24:00,TEDi,Q1364603

@@ -1,9 +1,9 @@
 City,Place Name,Zipcode,Name
-Vejle,mercedes_benz,,unknown,Ejner Hessel A/S
-Viborg,mercedes_benz,,unknown,Viborg Autogård A/S
-Lemvig,mercedes_benz,,unknown,Lemvig Autoteknik AS
-Brande,mercedes_benz,,unknown,Ejner Hessel A/S
-Holstebro,mercedes_benz,,unknown,Ejner Hessel A/S
-Thisted,mercedes_benz,,unknown,Ejner Hessel A/S
-Herning,mercedes_benz,,unknown,Ejner Hessel A/S
-Vejle,smart,,unknown,Ejner Hessel A/S
+Vejle,mercedes_benz,"=""7100""",Ejner Hessel A/S
+Viborg,mercedes_benz,"=""8800""",Viborg Autogård A/S
+Lemvig,mercedes_benz,"=""7620""",Lemvig Autoteknik AS
+Brande,mercedes_benz,"=""7330""",Ejner Hessel A/S
+Holstebro,mercedes_benz,"=""7500""",Ejner Hessel A/S
+Thisted,mercedes_benz,"=""7700""",Ejner Hessel A/S
+Herning,mercedes_benz,"=""7400""",Ejner Hessel A/S
+Vejle,smart,"=""7100""",Ejner Hessel A/S

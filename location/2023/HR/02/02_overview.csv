@@ -1,51 +1,51 @@
 City,Place Name,Zipcode,Name
-Ivanja Reka,adidas,,unknown,"adidas Outlet Store Ivanja Reka, Rimski put"
-Zagreb,hugo_boss,,unknown,BOSS Store
-unknown,ionity,,unknown,Vrankovec
-Grad Krapina,pepco,,unknown,Pepco
-unknown,pepco,,unknown,Pepco
-unknown,skoda,,unknown,Berislavić d.o.o.
-"Krapina, NTL",tedi,,unknown,TEDI Poslovanje d.o.o.
-"Zabok, Regeneracija",tedi,,unknown,TEDI Poslovanje d.o.o.
-DURMANEC,visa,,unknown,unknown
-PREGRADA,visa,,unknown,unknown
-SVETI KRIZ ZACRETJE,visa,,unknown,unknown
-ZABOK,visa,,unknown,unknown
-KRAPINSKE TOPLICE,visa,,unknown,unknown
-KRAPINA,visa,,unknown,unknown
-OROSLAVJE,visa,,unknown,unknown
-DONJA STUBICA,visa,,unknown,unknown
-HUM NA SUTLI,visa,,unknown,unknown
-STUBICKE TOPLICE,visa,,unknown,unknown
-VELIKO TRGOVISCE,visa,,unknown,unknown
-KLANJEC,visa,,unknown,unknown
-GORNJA STUBICA,visa,,unknown,unknown
-VELIKO TRGOVIŠĆE,visa,,unknown,unknown
-TUHELJ,visa,,unknown,unknown
-MARIJA BISTRICA,visa,,unknown,unknown
-DESINIC,visa,,unknown,unknown
-ZLATAR BISTRICA,visa,,unknown,unknown
-ZLATAR,visa,,unknown,unknown
-LOBOR,visa,,unknown,unknown
-BUDINŠCINA,visa,,unknown,unknown
-Hum Na Sutli,western_union,,unknown,HRVATSKA POSTA
-Djurmanec,western_union,,unknown,HRVATSKA POSTA
-Lobor,western_union,,unknown,HRVATSKA POSTA
-Krapina,western_union,,unknown,FINA KRAPINA
-Radoboj,western_union,,unknown,HRVATSKA POSTA
-Pregrada,western_union,,unknown,HRVATSKA POSTA
-Zlatar,western_union,,unknown,HRVATSKA POSTA
-Budinshchina,western_union,,unknown,HRVATSKA POSTA
-Sveti Krizh Zachretje,western_union,,unknown,HRVATSKA POSTA
-Desinic,western_union,,unknown,HRVATSKA POSTA
-Marija Bistrica,western_union,,unknown,FINA MARIJA BISTRICA
-Bedekovchina,western_union,,unknown,HRVATSKA POSTA
-Krapinske Toplice,western_union,,unknown,HRVATSKA POSTA
-Konjshchina,western_union,,unknown,HRVATSKA POSTA
-Zabok,western_union,,unknown,HRVATSKA POSTA
-Klanjec,western_union,,unknown,HRVATSKA POSTA
-Kraljevec Na Sutli,western_union,,unknown,HRVATSKA POSTA
-Stubicke Toplice,western_union,,unknown,HRVATSKA POSTA
-Donja Stubica,western_union,,unknown,HRVATSKA POSTA
-Veliko Trgovisce,western_union,,unknown,HRVATSKA POSTA
-Oroslavje,western_union,,unknown,FINA OROSLAVJE
+Ivanja Reka,adidas,"=""10373""","adidas Outlet Store Ivanja Reka, Rimski put"
+Zagreb,hugo_boss,"=""10020""",BOSS Store
+unknown,ionity,unknown,Vrankovec
+Grad Krapina,pepco,unknown,Pepco
+unknown,pepco,unknown,Pepco
+unknown,skoda,"=""49243""",Berislavić d.o.o.
+"Krapina, NTL",tedi,"=""49000""",TEDI Poslovanje d.o.o.
+"Zabok, Regeneracija",tedi,"=""49210""",TEDI Poslovanje d.o.o.
+DURMANEC,visa,"=""49225""",unknown
+PREGRADA,visa,"=""49218""",unknown
+SVETI KRIZ ZACRETJE,visa,"=""49223""",unknown
+ZABOK,visa,"=""49210""",unknown
+KRAPINSKE TOPLICE,visa,"=""49217""",unknown
+KRAPINA,visa,"=""49000""",unknown
+OROSLAVJE,visa,"=""49243""",unknown
+DONJA STUBICA,visa,"=""49240""",unknown
+HUM NA SUTLI,visa,"=""49231""",unknown
+STUBICKE TOPLICE,visa,"=""49240""",unknown
+VELIKO TRGOVISCE,visa,"=""49210""",unknown
+KLANJEC,visa,"=""49290""",unknown
+GORNJA STUBICA,visa,"=""49240""",unknown
+VELIKO TRGOVIŠĆE,visa,"=""49214""",unknown
+TUHELJ,visa,"=""49290""",unknown
+MARIJA BISTRICA,visa,"=""49246""",unknown
+DESINIC,visa,"=""49216""",unknown
+ZLATAR BISTRICA,visa,"=""49246""",unknown
+ZLATAR,visa,"=""49250""",unknown
+LOBOR,visa,"=""49250""",unknown
+BUDINŠCINA,visa,"=""49284""",unknown
+Hum Na Sutli,western_union,"=""49231""",HRVATSKA POSTA
+Djurmanec,western_union,"=""49225""",HRVATSKA POSTA
+Lobor,western_union,"=""49250""",HRVATSKA POSTA
+Krapina,western_union,"=""49000""",FINA KRAPINA
+Radoboj,western_union,"=""49232""",HRVATSKA POSTA
+Pregrada,western_union,"=""49218""",HRVATSKA POSTA
+Zlatar,western_union,"=""49247""",HRVATSKA POSTA
+Budinshchina,western_union,"=""49284""",HRVATSKA POSTA
+Sveti Krizh Zachretje,western_union,"=""49223""",HRVATSKA POSTA
+Desinic,western_union,"=""49216""",HRVATSKA POSTA
+Marija Bistrica,western_union,"=""49246""",FINA MARIJA BISTRICA
+Bedekovchina,western_union,"=""49221""",HRVATSKA POSTA
+Krapinske Toplice,western_union,"=""49217""",HRVATSKA POSTA
+Konjshchina,western_union,"=""49282""",HRVATSKA POSTA
+Zabok,western_union,"=""49210""",HRVATSKA POSTA
+Klanjec,western_union,"=""49290""",HRVATSKA POSTA
+Kraljevec Na Sutli,western_union,"=""49294""",HRVATSKA POSTA
+Stubicke Toplice,western_union,"=""49244""",HRVATSKA POSTA
+Donja Stubica,western_union,"=""49240""",HRVATSKA POSTA
+Veliko Trgovisce,western_union,"=""49214""",HRVATSKA POSTA
+Oroslavje,western_union,"=""49243""",FINA OROSLAVJE

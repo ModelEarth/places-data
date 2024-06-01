@@ -1,27 +1,27 @@
 City,Place Name,Zipcode,Name
-Cham,adidas,,unknown,adidas Outlet Store Cham
-Lugano,avis,,unknown,Avis Switzerland Lugano
-Baar,bmw_group,,unknown,Binelli Automobile AG Filiale Baar
-Carouge,nissan_europe,,unknown,"AUTOS CAROUGE, ANDRE CHEVALLEY SA"
-Lugano-Pregassona,nissan_europe,,unknown,Garage Stadio SA
-unknown,skoda,,unknown,Garage Strickler AG
-Zug,subway,,unknown,Subway
-WALCHWIL,visa,,unknown,unknown
-ROTKREUZ,visa,,unknown,unknown
-OBERWIL,visa,,unknown,unknown
-UNTERAEGERI,visa,,unknown,unknown
-UNTERAGERI,visa,,unknown,unknown
-OBERAEGERI,visa,,unknown,unknown
-HUENENBERG,visa,,unknown,unknown
-HUENENBERG SEE,visa,,unknown,unknown
-ZUG,visa,,unknown,unknown
-CHAM,visa,,unknown,unknown
-STEINHAUSEN,visa,,unknown,unknown
-BAAR,visa,,unknown,unknown
-MENZINGEN,visa,,unknown,unknown
-HAGENDORN,visa,,unknown,unknown
-NEUHEIM,visa,,unknown,unknown
-HINWIL,visa,,unknown,unknown
-Rotkreuz,western_union,,unknown,SBB CFF FFS
-Zug,western_union,,unknown,SBB CFF FFS
-Baar,western_union,,unknown,SBB CFF FFS
+Cham,adidas,"=""6330""",adidas Outlet Store Cham
+Lugano,avis,"=""6900""",Avis Switzerland Lugano
+Baar,bmw_group,"=""6341""",Binelli Automobile AG Filiale Baar
+Carouge,nissan_europe,"=""1227""","AUTOS CAROUGE, ANDRE CHEVALLEY SA"
+Lugano-Pregassona,nissan_europe,"=""6963""",Garage Stadio SA
+unknown,skoda,"=""6340""",Garage Strickler AG
+Zug,subway,"=""6300""",Subway
+WALCHWIL,visa,"=""6318""",unknown
+ROTKREUZ,visa,"=""6343""",unknown
+OBERWIL,visa,"=""6317""",unknown
+UNTERAEGERI,visa,"=""6314""",unknown
+UNTERAGERI,visa,"=""6314""",unknown
+OBERAEGERI,visa,"=""6315""",unknown
+HUENENBERG,visa,"=""6331""",unknown
+HUENENBERG SEE,visa,"=""6333""",unknown
+ZUG,visa,"=""6300""",unknown
+CHAM,visa,"=""6330""",unknown
+STEINHAUSEN,visa,"=""6312""",unknown
+BAAR,visa,"=""6340""",unknown
+MENZINGEN,visa,"=""6313""",unknown
+HAGENDORN,visa,"=""6332""",unknown
+NEUHEIM,visa,"=""6345""",unknown
+HINWIL,visa,"=""6340""",unknown
+Rotkreuz,western_union,"=""6343""",SBB CFF FFS
+Zug,western_union,"=""6300""",SBB CFF FFS
+Baar,western_union,"=""6340""",SBB CFF FFS

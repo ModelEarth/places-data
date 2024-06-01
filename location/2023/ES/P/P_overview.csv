@@ -1,39 +1,39 @@
 City,Place Name,Zipcode,Name
-Palencia,alamo,,unknown,Palencia Estacion Tren
-Palencia,aldi_nord_es,,unknown,ALDI
-Pamplona,avis,,unknown,Avis Spain Pamplona
-Denia,avis,,unknown,Avis Spain Denia
-Palencia,bmw_group,,unknown,Arlanza Motor
-Palencia,burgerking,,unknown,Burger King
-Plasencia,burgerking,,unknown,Burger King
-Palencia,carrefour_es,,unknown,Carrefour Express EESS Hidifer
-Aguilar de Campoo,carrefour_es,,unknown,Carrefour Express Aguilar de Campoo
-Grijota,carrefour_es,,unknown,Carrefour Express EESS Grijota
-PALENCIA,gadisa_es,,unknown,CLAUDIO EXPRESS PALENCIA
-Palencia,gadisa_es,,unknown,TOMILLO
-Palencia,mcdonalds_es,Parque Comercial Arambol | Avda. de Brasilia s/n,unknown,PALENCIA ARAMBOL
-Palencia,national,,unknown,Palencia Estacion Tren
-PALENCIA,shell,,unknown,PALENCIA
-VILLARRAMIEL,shell,,unknown,VILLARRAMIEL
-DUENAS,visa,,unknown,unknown
-PALENCIA,visa,,unknown,unknown
-VENTA DE BANOS,visa,,unknown,unknown
-PAREDES DE NAVA,visa,,unknown,unknown
-FROMISTA,visa,,unknown,unknown
-VILLADA,visa,,unknown,unknown
-CARRION DE LOS CONDES,visa,,unknown,unknown
-OSORNO,visa,,unknown,unknown
-SALDANA,visa,,unknown,unknown
-HERRERA DE PISUERGA,visa,,unknown,unknown
-AGUILAR DE CAMPOO,visa,,unknown,unknown
-CERVERA DE PISUERGA,visa,,unknown,unknown
-Palencia,vodafone_es,,unknown,Vodafone Mayor Principal
-Herrera De Pisuerga,western_union,,unknown,CORREOS Y TELEGRAFOS
-Cervera De Pisuerga,western_union,,unknown,CORREOS Y TELEGRAFOS
-Aguilar De Campoo,western_union,,unknown,CORREOS Y TELEGRAFOS
-Guardo,western_union,,unknown,CORREOS Y TELEGRAFOS
-Salda�a,western_union,,unknown,CORREOS Y TELEGRAFOS
-Carrion De Los Condes,western_union,,unknown,CORREOS Y TELEGRAFOS
-Paredes De Nava,western_union,,unknown,TABACOS
-Palencia,western_union,,unknown,CORREOS Y TELEGRAFOS
-Venta De Ba�os,western_union,,unknown,CORREOS Y TELEGRAFOS
+Palencia,alamo,"=""34003""",Palencia Estacion Tren
+Palencia,aldi_nord_es,"=""34002""",ALDI
+Pamplona,avis,"=""31012""",Avis Spain Pamplona
+Denia,avis,"=""03700""",Avis Spain Denia
+Palencia,bmw_group,"=""34004""",Arlanza Motor
+Palencia,burgerking,"=""34004""",Burger King
+Plasencia,burgerking,"=""10600""",Burger King
+Palencia,carrefour_es,"=""34004""",Carrefour Express EESS Hidifer
+Aguilar de Campoo,carrefour_es,"=""34800""",Carrefour Express Aguilar de Campoo
+Grijota,carrefour_es,"=""34192""",Carrefour Express EESS Grijota
+PALENCIA,gadisa_es,"=""34005""",CLAUDIO EXPRESS PALENCIA
+Palencia,gadisa_es,"=""34003""",TOMILLO
+Palencia,mcdonalds_es,"=""34004""",PALENCIA ARAMBOL
+Palencia,national,"=""34003""",Palencia Estacion Tren
+PALENCIA,shell,"=""34004""",PALENCIA
+VILLARRAMIEL,shell,"=""34350""",VILLARRAMIEL
+DUENAS,visa,"=""34210""",unknown
+PALENCIA,visa,"=""34001""",unknown
+VENTA DE BANOS,visa,"=""34200""",unknown
+PAREDES DE NAVA,visa,"=""34300""",unknown
+FROMISTA,visa,"=""34440""",unknown
+VILLADA,visa,"=""34340""",unknown
+CARRION DE LOS CONDES,visa,"=""34120""",unknown
+OSORNO,visa,"=""34460""",unknown
+SALDANA,visa,"=""34100""",unknown
+HERRERA DE PISUERGA,visa,"=""34400""",unknown
+AGUILAR DE CAMPOO,visa,"=""34800""",unknown
+CERVERA DE PISUERGA,visa,"=""34840""",unknown
+Palencia,vodafone_es,"=""34001""",Vodafone Mayor Principal
+Herrera De Pisuerga,western_union,"=""34400""",CORREOS Y TELEGRAFOS
+Cervera De Pisuerga,western_union,"=""34840""",CORREOS Y TELEGRAFOS
+Aguilar De Campoo,western_union,"=""34800""",CORREOS Y TELEGRAFOS
+Guardo,western_union,"=""34880""",CORREOS Y TELEGRAFOS
+Salda�a,western_union,"=""34100""",CORREOS Y TELEGRAFOS
+Carrion De Los Condes,western_union,"=""34120""",CORREOS Y TELEGRAFOS
+Paredes De Nava,western_union,"=""34300""",TABACOS
+Palencia,western_union,"=""34001""",CORREOS Y TELEGRAFOS
+Venta De Ba�os,western_union,"=""34200""",CORREOS Y TELEGRAFOS

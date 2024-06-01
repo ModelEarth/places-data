@@ -1,3 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-NL000013,totalenergies,WINDHOF (TOTALENERGIES),,WINDHOF,,,LU,+352 39 52 68,https://store.totalenergies.fr/en_EN/NL000013,24/7,TotalEnergies,Q154037
-4000,valora,k kiosk,,Windhof,,,LU,,,,k kiosk,Q60381703
+1138,lidl_be,,,Koerich,,8399,LU,,,Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 08:00-13:00,Lidl,Q151954
+NL000013,totalenergies,WINDHOF (TOTALENERGIES),,WINDHOF,,8399,LU,+352 39 52 68,https://store.totalenergies.fr/en_EN/NL000013,24/7,TotalEnergies,Q154037
+4000,valora,k kiosk,,Windhof,,8399,LU,,,,k kiosk,Q60381703

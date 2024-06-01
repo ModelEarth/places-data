@@ -1,16 +1,18 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-52203,bluerhino,1st Street Station,,Lawton,MI,,US,+1 269-624-3314,,,Blue Rhino,Q65681213
-158648,bluerhino,Wagoner's Hometown Food Store #8093,,Lawton,MI,,US,+1 269-624-2301,,,Blue Rhino,Q65681213
-101772,bluerhino,"HWI - Adams Hardware, Inc. #0042",,Lawton,MI,,US,+1 269-624-3531,,,Blue Rhino,Q65681213
-190272,bluerhino,7-Day Mega Liquor #106,,Lawton,MI,,US,+1 269-624-6173,,,Blue Rhino,Q65681213
-142299,bluerhino,Melville's 7 Lakes Family Campground,,Lawton,MI,,US,+1 269-353-5852,,,Blue Rhino,Q65681213
-29785,bluerhino,Lawson Self Service #7,,Marcellus,MI,,US,+1 269-646-2238,,,Blue Rhino,Q65681213
-1370005,usps,LAWTON,,LAWTON,MI,,US,+1 269-624-3601,,Mo-Fr 09:00-16:00; Sa 09:30-12:00,United States Postal Service,Q668687
-4906500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,210 S MAIN ST,LAWTON,MI,,US,,,,United States Postal Service,Q668687
-4906500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,210 S MAIN ST,LAWTON,MI,,US,,,,United States Postal Service,Q668687
-4906500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,210 S MAIN ST,LAWTON,MI,,US,,,,United States Postal Service,Q668687
-,visa,,,LAWTON,MI,,US,,,,,
-,visa,,,LAWTON,MI,,US,,,,,
-,visa,,,LAWTON,MI,,US,,,,,
-,visa,,,LAWTON,MI,,US,,,,,
-,visa,,,LAWTON,MI,,US,,,,,
+52203,bluerhino,1st Street Station,,Lawton,MI,49065,US,+1 269-624-3314,,,Blue Rhino,Q65681213
+158648,bluerhino,Wagoner's Hometown Food Store #8093,,Lawton,MI,49065,US,+1 269-624-2301,,,Blue Rhino,Q65681213
+101772,bluerhino,"HWI - Adams Hardware, Inc. #0042",,Lawton,MI,49065,US,+1 269-624-3531,,,Blue Rhino,Q65681213
+190272,bluerhino,7-Day Mega Liquor #106,,Lawton,MI,49065,US,+1 269-624-6173,,,Blue Rhino,Q65681213
+142299,bluerhino,Melville's 7 Lakes Family Campground,,Lawton,MI,49065,US,+1 269-353-5852,,,Blue Rhino,Q65681213
+29785,bluerhino,Lawson Self Service #7,,Marcellus,MI,49065,US,+1 269-646-2238,,,Blue Rhino,Q65681213
+6920,dollar_general,Dollar General,,Lawton,MI,49065,US,+1 269-485-0080,https://www.dollargeneral.com/store-directory/mi/lawton/6920,Mo-Su 08:00-22:00,Dollar General,Q145168
+1370005,usps,LAWTON,,LAWTON,MI,49065,US,+1 269-624-3601,,Mo-Fr 09:00-16:00; Sa 09:30-12:00,United States Postal Service,Q668687
+4906500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,210 S MAIN ST,LAWTON,MI,49065,US,,,,United States Postal Service,Q668687
+4906500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,210 S MAIN ST,LAWTON,MI,49065,US,,,,United States Postal Service,Q668687
+4906500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,210 S MAIN ST,LAWTON,MI,49065,US,,,,United States Postal Service,Q668687
+,visa,,,LAWTON,MI,49065,US,,,,,
+,visa,,,LAWTON,MI,49065,US,,,,,
+,visa,,,LAWTON,MI,49065,US,,,,,
+,visa,,,LAWTON,MI,49065,US,,,,,
+,visa,,,LAWTON,MI,49065,US,,,,,
+f4fefa706acb4647112d60b2f45c9e3a,western_union,DOLLAR GENERAL #6920,,Lawton,MI,49065,US,+1 269-485-0080,https://location.westernunion.com/us/mi/lawton/f4fefa706acb4647112d60b2f45c9e3a,Mo-Su 08:00-22:00,Western Union,Q861042

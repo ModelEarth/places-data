@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-4573,dia_es,,,Viveiro,,,ES,,,Mo-Sa 09:00-21:00,Dia,Q925132
-FordSKM433G  ESP,ford,TALLERES SAN LAZARO taller,,VIVEIRO,,,ES,+34 982 57 00 32,,,Ford,Q44294
-,visa,,,VIVEIRO,,,ES,,,,,
-,visa,,,VIVEIRO,,,ES,,,,,
-,visa,,,VIVERO,,,ES,,,,,
-,visa,,,VIVEIRO,,,ES,,,,,
-,visa,,,LUGO,,,ES,,,,,
+4573,dia_es,,,Viveiro,,27850,ES,,,Mo-Sa 09:00-21:00,Dia,Q925132
+FordSKM433G  ESP,ford,TALLERES SAN LAZARO taller,,VIVEIRO,,27850,ES,+34 982 57 00 32,,,Ford,Q44294
+,visa,,,VIVEIRO,,27850,ES,,,,,
+,visa,,,VIVEIRO,,27850,ES,,,,,
+,visa,,,VIVERO,,27850,ES,,,,,
+,visa,,,VIVEIRO,,27850,ES,,,,,
+,visa,,,LUGO,,27850,ES,,,,,

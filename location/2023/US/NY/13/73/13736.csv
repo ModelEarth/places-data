@@ -1,7 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1354738,usps,BERKSHIRE,,BERKSHIRE,NY,,US,+1 607-657-2755,,"Mo-Fr 08:00-11:30,12:30-15:00; Sa 09:00-11:00",United States Postal Service,Q668687
-1373600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,12324 STATE ROUTE 38,BERKSHIRE,NY,,US,,,,United States Postal Service,Q668687
-1373600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,12324 STATE ROUTE 38,BERKSHIRE,NY,,US,,,,United States Postal Service,Q668687
-1373600005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,12324 STATE ROUTE 38,BERKSHIRE,NY,,US,,,,United States Postal Service,Q668687
-,visa,,,BERKSHIRE,NY,,US,,,,,
-,visa,,,BERKSHIRE,NY,,US,,,,,
+19035,dollar_general,Dollar General,,Berkshire,NY,13736,US,+1 607-902-2062,https://www.dollargeneral.com/store-directory/ny/berkshire/19035,Mo-Su 08:00-22:00,Dollar General,Q145168
+1354738,usps,BERKSHIRE,,BERKSHIRE,NY,13736,US,+1 607-657-2755,,"Mo-Fr 08:00-11:30,12:30-15:00; Sa 09:00-11:00",United States Postal Service,Q668687
+1373600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,12324 STATE ROUTE 38,BERKSHIRE,NY,13736,US,,,,United States Postal Service,Q668687
+1373600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,12324 STATE ROUTE 38,BERKSHIRE,NY,13736,US,,,,United States Postal Service,Q668687
+1373600005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,12324 STATE ROUTE 38,BERKSHIRE,NY,13736,US,,,,United States Postal Service,Q668687
+,visa,,,BERKSHIRE,NY,13736,US,,,,,
+,visa,,,BERKSHIRE,NY,13736,US,,,,,

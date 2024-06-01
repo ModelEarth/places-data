@@ -1,45 +1,45 @@
 City,Place Name,Zipcode,Name
-FFoz Do Iguacu,avis,,unknown,Avis Brazil FFoz Do Iguacu Airport
-Teresina,avis,,unknown,Avis Brazil Teresina Airport
-Rio Largo,avis,,unknown,Avis Brazil Rio Largo Airport
-Fortaleza,avis,,unknown,Avis Brazil Fortaleza Airport
-Rio Branco,indigo,,unknown,Via Verde Shopping
-Rio Branco,nissan_europe,,unknown,BENN RIO BRANCO
-Rio Branco,pague_menos_br,,unknown,Pague Menos
-Cruzeiro do Sul,pague_menos_br,,unknown,Pague Menos
-RIO BRANCO,shell,,unknown,AUTO POSTO CANINDE LTDA
-SENADOR GUIOMARD,shell,,unknown,AUTO POSTO QUINARI LTDA
-BRASILEIA,shell,,unknown,AUTO POSTO BEX LTDA
-EPITACIOLANDIA,shell,,unknown,AUTO POSTO BEX LTDA
-ACRELANDIA,visa,,unknown,unknown
-PLACIDO DE CASTRO,visa,,unknown,unknown
-PORTO ACRE,visa,,unknown,unknown
-SENADOR GUIOMARD,visa,,unknown,unknown
-RIO BRANCO,visa,,unknown,unknown
-XAPURI,visa,,unknown,unknown
-SENA MADUREIRA,visa,,unknown,unknown
-EPITACIOLANDIA,visa,,unknown,unknown
-BRASILEIA,visa,,unknown,unknown
-MANOEL URBANO,visa,,unknown,unknown
-FEIJO,visa,,unknown,unknown
-TARAUACA,visa,,unknown,unknown
-CRUZEIRO DO SUL,visa,,unknown,unknown
-RODRIGUES ALVES,visa,,unknown,unknown
-MARECHAL THAUMATURGO,visa,,unknown,unknown
-PORTO WALTER,visa,,unknown,unknown
-MANCIO LIMA,visa,,unknown,unknown
-Rio Branco,western_union,,unknown,GAZIN 292 RIO BRANCO
-Cruzeiro Do Sul,western_union,,unknown,W2 MAGAZINE MATRIZ
-Tarauaca,western_union,,unknown,GAZIN 169 TARAUACA
-Capixaba,western_union,,unknown,GAZIN 193 CAPIXABA
-Senador Guiomard,western_union,,unknown,GAZIN 137 SENADOR GUIOMARD
-Xapuri,western_union,,unknown,GAZIN FILIAL 382 XAPURI
-Sanador Guiomard,western_union,,unknown,GAZIN FILIAL 386 SENADOR GUIOMARD
-Feijo,western_union,,unknown,GAZIN 166 FEIJO
-Riobranco,western_union,,unknown,GAZIN 080 RIO BRANCO
-Acrelandia,western_union,,unknown,GAZIN 136 ACRELANDIA
-Assis Brasil,western_union,,unknown,GAZIN 359 ASSIS BRASIL
-Sena Madureira,western_union,,unknown,GAZIN 165 SENA MADUREIRA
-Placido De Castro,western_union,,unknown,GAZIN 178 PLACIDO DE CASTRO
-Epitaciolandia,western_union,,unknown,GAZIN 114 EPITACIOLANDIA
-Brasileia,western_union,,unknown,GAZIN 318 BRASILEIA
+FFoz Do Iguacu,avis,"=""85855750""",Avis Brazil FFoz Do Iguacu Airport
+Teresina,avis,"=""64003700""",Avis Brazil Teresina Airport
+Rio Largo,avis,"=""57100000""",Avis Brazil Rio Largo Airport
+Fortaleza,avis,"=""60741900""",Avis Brazil Fortaleza Airport
+Rio Branco,indigo,"=""69912-443""",Via Verde Shopping
+Rio Branco,nissan_europe,"=""69906-150""",BENN RIO BRANCO
+Rio Branco,pague_menos_br,"=""69900100""",Pague Menos
+Cruzeiro do Sul,pague_menos_br,"=""69980000""",Pague Menos
+RIO BRANCO,shell,unknown,AUTO POSTO CANINDE LTDA
+SENADOR GUIOMARD,shell,unknown,AUTO POSTO QUINARI LTDA
+BRASILEIA,shell,unknown,AUTO POSTO BEX LTDA
+EPITACIOLANDIA,shell,unknown,AUTO POSTO BEX LTDA
+ACRELANDIA,visa,"=""69945000""",unknown
+PLACIDO DE CASTRO,visa,"=""69928000""",unknown
+PORTO ACRE,visa,"=""69921000""",unknown
+SENADOR GUIOMARD,visa,"=""69925000""",unknown
+RIO BRANCO,visa,"=""69922-415""",unknown
+XAPURI,visa,"=""69930000""",unknown
+SENA MADUREIRA,visa,"=""69940000""",unknown
+EPITACIOLANDIA,visa,"=""69934000""",unknown
+BRASILEIA,visa,"=""69932970""",unknown
+MANOEL URBANO,visa,"=""69950000""",unknown
+FEIJO,visa,"=""69960000""",unknown
+TARAUACA,visa,"=""69970000""",unknown
+CRUZEIRO DO SUL,visa,"=""69980000""",unknown
+RODRIGUES ALVES,visa,"=""69985000""",unknown
+MARECHAL THAUMATURGO,visa,"=""69983000""",unknown
+PORTO WALTER,visa,"=""69982000""",unknown
+MANCIO LIMA,visa,"=""69990000""",unknown
+Rio Branco,western_union,"=""69902-770""",GAZIN 292 RIO BRANCO
+Cruzeiro Do Sul,western_union,"=""69980-000""",W2 MAGAZINE MATRIZ
+Tarauaca,western_union,"=""69970-000""",GAZIN 169 TARAUACA
+Capixaba,western_union,"=""69922-000""",GAZIN 193 CAPIXABA
+Senador Guiomard,western_union,"=""69925-000""",GAZIN 137 SENADOR GUIOMARD
+Xapuri,western_union,"=""69930-000""",GAZIN FILIAL 382 XAPURI
+Sanador Guiomard,western_union,"=""69900-970""",GAZIN FILIAL 386 SENADOR GUIOMARD
+Feijo,western_union,"=""69960-000""",GAZIN 166 FEIJO
+Riobranco,western_union,"=""69908-620""",GAZIN 080 RIO BRANCO
+Acrelandia,western_union,"=""69945-000""",GAZIN 136 ACRELANDIA
+Assis Brasil,western_union,"=""69935-000""",GAZIN 359 ASSIS BRASIL
+Sena Madureira,western_union,"=""69940-000""",GAZIN 165 SENA MADUREIRA
+Placido De Castro,western_union,"=""69928-000""",GAZIN 178 PLACIDO DE CASTRO
+Epitaciolandia,western_union,"=""69934-000""",GAZIN 114 EPITACIOLANDIA
+Brasileia,western_union,"=""69932-000""",GAZIN 318 BRASILEIA

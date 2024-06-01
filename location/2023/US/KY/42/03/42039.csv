@@ -1,7 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-55519,citi,ATM First Community Bank Heartland,,Fancy Farm,KY,,US,,,,Citibank,Q857063
-1363109,usps,FANCY FARM,,FANCY FARM,KY,,US,+1 270-623-8102,,"Mo-Fr 08:30-12:00,13:00-15:30; Sa 08:00-11:00",United States Postal Service,Q668687
-4203900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,23 STATE ROUTE 339 S,FANCY FARM,KY,,US,,,,United States Postal Service,Q668687
-4203900001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,23 STATE ROUTE 339 S,FANCY FARM,KY,,US,,,,United States Postal Service,Q668687
-4203900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,23 STATE ROUTE 339 S,FANCY FARM,KY,,US,,,,United States Postal Service,Q668687
-,visa,,,FANCY FARM,KY,,US,,,,,
+55519,citi,ATM First Community Bank Heartland,,Fancy Farm,KY,42039,US,,,,Citibank,Q857063
+11757,dollar_general,Dollar General,,Fancy Farm,KY,42039,US,+1 502-416-0885,https://www.dollargeneral.com/store-directory/ky/fancy-farm/11757,Mo-Su 08:00-22:00,Dollar General,Q145168
+1363109,usps,FANCY FARM,,FANCY FARM,KY,42039,US,+1 270-623-8102,,"Mo-Fr 08:30-12:00,13:00-15:30; Sa 08:00-11:00",United States Postal Service,Q668687
+4203900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,23 STATE ROUTE 339 S,FANCY FARM,KY,42039,US,,,,United States Postal Service,Q668687
+4203900001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,23 STATE ROUTE 339 S,FANCY FARM,KY,42039,US,,,,United States Postal Service,Q668687
+4203900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,23 STATE ROUTE 339 S,FANCY FARM,KY,42039,US,,,,United States Postal Service,Q668687
+,visa,,,FANCY FARM,KY,42039,US,,,,,

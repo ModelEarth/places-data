@@ -1,6 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1379652,usps,ROCKFIELD,,ROCKFIELD,KY,,US,+1 270-782-3994,,Mo-Fr 10:30-14:30; Sa 09:00-12:30,United States Postal Service,Q668687
-4227400000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,135 RICHPOND ROCKFIELD RD,ROCKFIELD,KY,,US,,,,United States Postal Service,Q668687
-4227400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,135 RICHPOND ROCKFIELD RD,ROCKFIELD,KY,,US,,,,United States Postal Service,Q668687
-4227400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,135 RICHPOND ROCKFIELD RD,ROCKFIELD,KY,,US,,,,United States Postal Service,Q668687
-,visa,,,BOWLING GREEN,KY,,US,,,,,
+14191,dollar_general,Dollar General,,Rockfield,KY,42274,US,+1 270-807-0600,https://www.dollargeneral.com/store-directory/ky/rockfield/14191,Mo-Su 08:00-21:00,Dollar General,Q145168
+1379652,usps,ROCKFIELD,,ROCKFIELD,KY,42274,US,+1 270-782-3994,,Mo-Fr 10:30-14:30; Sa 09:00-12:30,United States Postal Service,Q668687
+4227400000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,135 RICHPOND ROCKFIELD RD,ROCKFIELD,KY,42274,US,,,,United States Postal Service,Q668687
+4227400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,135 RICHPOND ROCKFIELD RD,ROCKFIELD,KY,42274,US,,,,United States Postal Service,Q668687
+4227400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,135 RICHPOND ROCKFIELD RD,ROCKFIELD,KY,42274,US,,,,United States Postal Service,Q668687
+,visa,,,BOWLING GREEN,KY,42274,US,,,,,
+c27ab13da60f86cd8092701ebd7c1fcd,western_union,DOLLAR GENERAL #14191,,Rockfield,KY,42274,US,+1 270-807-0600,https://location.westernunion.com/us/ky/rockfield/c27ab13da60f86cd8092701ebd7c1fcd,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

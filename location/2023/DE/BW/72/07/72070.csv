@@ -1,14 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-109970,edeka_de,EDEKA Schöck,,Tübingen,Baden-Württemberg,,DE,+49 7071 43157,https://www.edeka.de/eh/südwest/nah-und-gut-schöck-herrenberger-straße-38/index.jsp,Mo-Sa 08:00-20:00,EDEKA,Q701755
-10002102,edeka_de,EDEKA Schöck,,Tübingen,Baden-Württemberg,,DE,+49 7071 24001,https://www.edeka.de/eh/südwest/edeka-schöck-nonnengasse-14/index.jsp,Mo-Fr 07:00-20:00; Sa 07:00-19:00,EDEKA,Q701755
-DE0277,hm,Holzmarkt 1,,Tübingen,Baden-Württemberg,,DE,+49 800 6655900,,Mo-Sa 10:00-19:00,H&M,Q188326
-https://www.mediamarkt.de/de/store/tuebingen-75,media_markt_de,MediaMarkt Tübingen,,Tübingen,BW,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/tuebingen-75,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
-,visa,,,TUEBINGEN-HIRSCHAU,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,TUEBINGEN-UNTERJESINGEN,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,TUEBINGEN,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,TUEBINGEN,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,TUEBINGEN,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,TUEBINGEN,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,TUEBINGEN,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,TUEBINGEN,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,TUEBINGEN,BADEN-WUERTTEMBERG,,DE,,,,,
+109970,edeka_de,EDEKA Schöck,,Tübingen,Baden-Württemberg,72070,DE,+49 7071 43157,https://www.edeka.de/eh/südwest/nah-und-gut-schöck-herrenberger-straße-38/index.jsp,Mo-Sa 08:00-20:00,EDEKA,Q701755
+10002102,edeka_de,EDEKA Schöck,,Tübingen,Baden-Württemberg,72070,DE,+49 7071 24001,https://www.edeka.de/eh/südwest/edeka-schöck-nonnengasse-14/index.jsp,Mo-Fr 07:00-20:00; Sa 07:00-19:00,EDEKA,Q701755
+DE0277,hm,Holzmarkt 1,,Tübingen,Baden-Württemberg,72070,DE,+49 800 6655900,,Mo-Sa 10:00-19:00,H&M,Q188326
+https://www.mediamarkt.de/de/store/tuebingen-75,media_markt_de,MediaMarkt Tübingen,,Tübingen,BW,72070,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/tuebingen-75,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
+,visa,,,TUEBINGEN-HIRSCHAU,BADEN-WUERTTEMBERG,72070,DE,,,,,
+,visa,,,TUEBINGEN-UNTERJESINGEN,BADEN-WUERTTEMBERG,72070,DE,,,,,
+,visa,,,TUEBINGEN,BADEN-WUERTTEMBERG,72070,DE,,,,,
+,visa,,,TUEBINGEN,BADEN-WUERTTEMBERG,72070,DE,,,,,
+,visa,,,TUEBINGEN,BADEN-WUERTTEMBERG,72070,DE,,,,,
+,visa,,,TUEBINGEN,BADEN-WUERTTEMBERG,72070,DE,,,,,
+,visa,,,TUEBINGEN,BADEN-WUERTTEMBERG,72070,DE,,,,,
+,visa,,,TUEBINGEN,BADEN-WUERTTEMBERG,72070,DE,,,,,
+,visa,,,TUEBINGEN,BADEN-WUERTTEMBERG,72070,DE,,,,,

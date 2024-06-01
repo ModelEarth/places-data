@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-12822245,shell,MOVERI WIEDLISBACH,,WIEDLISBACH,Bern,,CH,+41 848 848 491,https://find.shell.com/ch/fuel/12822245-moveri-wiedlisbach,24/7,Shell,Q110716465
-,visa,,,WIEDLISBACH,BE,,CH,,,,,
-,visa,,,WIEDLISBACH,BE,,CH,,,,,
-,visa,,,WIEDLISBACH BE,BE,,CH,,,,,
+12822245,shell,MOVERI WIEDLISBACH,,WIEDLISBACH,Bern,4537,CH,+41 848 848 491,https://find.shell.com/ch/fuel/12822245-moveri-wiedlisbach,24/7,Shell,Q110716465
+,visa,,,WIEDLISBACH,BE,4537,CH,,,,,
+,visa,,,WIEDLISBACH,BE,4537,CH,,,,,
+,visa,,,WIEDLISBACH BE,BE,4537,CH,,,,,

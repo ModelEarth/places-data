@@ -1,26 +1,26 @@
 City,Place Name,Zipcode,Name
-CHAMBÉRY,hugo_boss,,unknown,"BOSS Store, Chambéry"
-BONNEVILLE,shell,,unknown,LNG BONNEVILLE NORD
-LE FRENEY,shell,,unknown,LE FRENEY AUTOPORT DU FREJUS
-AIME LA PLAGNE,visa,,unknown,unknown
-DRUMETTAZ CLARAFOND,visa,,unknown,unknown
-TOURNON,visa,,unknown,unknown
-LE PONT DE BEAUVOISIN,visa,,unknown,unknown
-ST JEAN DE MAURIENNE,visa,,unknown,unknown
-LES ALLUES,visa,,unknown,unknown
-LA ROCHETTE,visa,,unknown,unknown
-COURCHEVEL,visa,,unknown,unknown
-MONTMELIAN,visa,,unknown,unknown
-ST JEOIRE PRIEURE,visa,,unknown,unknown
-MOUTIERS TARENTAISE,visa,,unknown,unknown
-CHALLES LES EAUX,visa,,unknown,unknown
-VAL D ISERE,visa,,unknown,unknown
-CHAMBERY,visa,,unknown,unknown
-BASSENS,visa,,unknown,unknown
-LA PLAGNE TARENTAISE,visa,,unknown,unknown
-LA MOTTE SERVOLEX,visa,,unknown,unknown
-AIX LES BAINS,visa,,unknown,unknown
-LE CHATELARD,visa,,unknown,unknown
-BOURG ST MAURICE,visa,,unknown,unknown
-ALBERTVILLE,visa,,unknown,unknown
-UGINE,visa,,unknown,unknown
+CHAMBÉRY,hugo_boss,"=""73000""","BOSS Store, Chambéry"
+BONNEVILLE,shell,"=""74130""",LNG BONNEVILLE NORD
+LE FRENEY,shell,"=""73500""",LE FRENEY AUTOPORT DU FREJUS
+AIME LA PLAGNE,visa,"=""73210""",unknown
+DRUMETTAZ CLARAFOND,visa,"=""73420""",unknown
+TOURNON,visa,"=""73460""",unknown
+LE PONT DE BEAUVOISIN,visa,"=""73330""",unknown
+ST JEAN DE MAURIENNE,visa,"=""73300""",unknown
+LES ALLUES,visa,"=""73550""",unknown
+LA ROCHETTE,visa,"=""73110""",unknown
+COURCHEVEL,visa,"=""73120""",unknown
+MONTMELIAN,visa,"=""73800""",unknown
+ST JEOIRE PRIEURE,visa,"=""73190""",unknown
+MOUTIERS TARENTAISE,visa,"=""73600""",unknown
+CHALLES LES EAUX,visa,"=""73190""",unknown
+VAL D ISERE,visa,"=""73150""",unknown
+CHAMBERY,visa,"=""73000""",unknown
+BASSENS,visa,"=""73000""",unknown
+LA PLAGNE TARENTAISE,visa,"=""73210""",unknown
+LA MOTTE SERVOLEX,visa,"=""73290""",unknown
+AIX LES BAINS,visa,"=""73100""",unknown
+LE CHATELARD,visa,"=""73630""",unknown
+BOURG ST MAURICE,visa,"=""73700""",unknown
+ALBERTVILLE,visa,"=""73200""",unknown
+UGINE,visa,"=""73400""",unknown

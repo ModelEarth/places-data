@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://store.aldi.com.au/#25406268,aldi_sud_au,ALDI Amaroo,,,Australian Capital Territory,,AU,+61 132534,https://store.aldi.com.au/act/amaroo/12-pioneer-street,"Mo-Th 08:30-20:00; Fr 08:30-20:00,08:30-21:00; Sa-Su 08:30-20:00",ALDI,Q41171672
-RED0014655,australia_post_au,,,AMAROO,ACT,,AU,,,,Australia Post,Q1142936
-RED0018321,australia_post_au,,,BONNER,ACT,,AU,,,,Australia Post,Q1142936
-RED0018322,australia_post_au,,,FORDE,ACT,,AU,,,,Australia Post,Q1142936
-2439,coles_au,Amaroo,,Amaroo,ACT,,AU,+61 2 6223 0580,,,Liquorland,Q2283837
-5784,coles_au,Coles Amaroo,,Amaroo,ACT,,AU,+61 2 6223 0500,,,Coles Supermarkets,Q1108172
-,visa,,,AMAROO,ACT,,AU,,,,,
+https://store.aldi.com.au/#25406268,aldi_sud_au,ALDI Amaroo,,,Australian Capital Territory,2914,AU,+61 132534,https://store.aldi.com.au/act/amaroo/12-pioneer-street,"Mo-Th 08:30-20:00; Fr 08:30-20:00,08:30-21:00; Sa-Su 08:30-20:00",ALDI,Q41171672
+RED0014655,australia_post_au,,,AMAROO,ACT,2914,AU,,,,Australia Post,Q1142936
+RED0018321,australia_post_au,,,BONNER,ACT,2914,AU,,,,Australia Post,Q1142936
+RED0018322,australia_post_au,,,FORDE,ACT,2914,AU,,,,Australia Post,Q1142936
+2439,coles_au,Amaroo,,Amaroo,ACT,2914,AU,+61 2 6223 0580,,,Liquorland,Q2283837
+5784,coles_au,Coles Amaroo,,Amaroo,ACT,2914,AU,+61 2 6223 0500,,,Coles Supermarkets,Q1108172
+,visa,,,AMAROO,ACT,2914,AU,,,,,

@@ -1,34 +1,34 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-55185081,deichmann,DOSENBACH Filiale Vevey Rue De Lausanne 29,,Vevey,Vaud,,CH,+41 21 922 48 93,https://stores.dosenbach.ch/ch-de/ch/vaud/vevey/rue-de-lausanne-29,Mo-Fr 09:00-18:30; Sa 09:00-17:00,Dosenbach,Q2677329
-CH0062,hm,Centre Manor Vevey,,Vevey,Vaud,,CH,+41 800 665 590,,Mo-Th 09:00-18:30; Fr 09:00-20:00; Sa 08:00-17:00,H&M,Q188326
-10023871,shell,MOVERI VEVEY,,VEVEY 1,Vaud,,CH,+41 58 200 74 71,https://find.shell.com/ch/fuel/10023871-moveri-vevey,24/7,Shell,Q110716465
-1495,starbucks_eu,Place de la Gare Vevey,"Place de la Gare 4, 1800 Vevey",Vevey,Vaud,,CH,+41 43 421 42 31,,,Starbucks,Q37158
-https://restaurants.subway.com/#14926918,subway,Subway Astra Hotel Vevey,,Vevey,VD,,CH,+41 21 510 30 16,https://restaurants.subway.com/fr/suisse/vevey/avenu-de-la-gare-4/cp-560,Mo-Sa 11:00-21:00; Su 12:00-21:00,Subway,Q244457
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,LAUSANNE,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-,visa,,,VEVEY,VD,,CH,,,,,
-80ccca893d9bd01383330045aae228bd,western_union,EPICERIE JAYSHARA,,Vevey,VD,,CH,+41 21 921 01 28,https://location.westernunion.com/ch/vd/vevey/80ccca893d9bd01383330045aae228bd,Mo 09:00-21:00; We-Su 09:00-21:00,Western Union,Q861042
-0192a21642c5c2dc3295ccbe311a98e1,western_union,TABACS JOURNAUX,,Vevey,VD,,CH,+41 76 683 11 75,https://location.westernunion.com/ch/vd/vevey/0192a21642c5c2dc3295ccbe311a98e1,Mo-Sa 07:30-19:00; Su 08:30-17:00,Western Union,Q861042
-f4eeffbc3f330121cf8900d646d0b0f4,western_union,SBB CFF FFS,,Vevey,VD,,CH,+41 800 007 107,https://location.westernunion.com/ch/vd/vevey/f4eeffbc3f330121cf8900d646d0b0f4,Mo-Fr 07:00-19:00; Sa-Su 08:00-17:00,Western Union,Q861042
-bb9f70e64a73497140a6ed2bc0d90135,western_union,KIOSQUE DU SOLEIL,,Vevey,VD,,CH,+41 21 922 62 02,https://location.westernunion.com/ch/vd/vevey/bb9f70e64a73497140a6ed2bc0d90135,Mo-Fr 06:30-18:00; Sa 07:00-18:30,Western Union,Q861042
+55185081,deichmann,DOSENBACH Filiale Vevey Rue De Lausanne 29,,Vevey,Vaud,1800,CH,+41 21 922 48 93,https://stores.dosenbach.ch/ch-de/ch/vaud/vevey/rue-de-lausanne-29,Mo-Fr 09:00-18:30; Sa 09:00-17:00,Dosenbach,Q2677329
+CH0062,hm,Centre Manor Vevey,,Vevey,Vaud,1800,CH,+41 800 665 590,,Mo-Th 09:00-18:30; Fr 09:00-20:00; Sa 08:00-17:00,H&M,Q188326
+10023871,shell,MOVERI VEVEY,,VEVEY 1,Vaud,1800,CH,+41 58 200 74 71,https://find.shell.com/ch/fuel/10023871-moveri-vevey,24/7,Shell,Q110716465
+1495,starbucks_eu,Place de la Gare Vevey,"Place de la Gare 4, 1800 Vevey",Vevey,Vaud,1800,CH,+41 43 421 42 31,,,Starbucks,Q37158
+https://restaurants.subway.com/#14926918,subway,Subway Astra Hotel Vevey,,Vevey,VD,1800,CH,+41 21 510 30 16,https://restaurants.subway.com/fr/suisse/vevey/avenu-de-la-gare-4/cp-560,Mo-Sa 11:00-21:00; Su 12:00-21:00,Subway,Q244457
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,LAUSANNE,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+,visa,,,VEVEY,VD,1800,CH,,,,,
+80ccca893d9bd01383330045aae228bd,western_union,EPICERIE JAYSHARA,,Vevey,VD,1800,CH,+41 21 921 01 28,https://location.westernunion.com/ch/vd/vevey/80ccca893d9bd01383330045aae228bd,Mo 09:00-21:00; We-Su 09:00-21:00,Western Union,Q861042
+0192a21642c5c2dc3295ccbe311a98e1,western_union,TABACS JOURNAUX,,Vevey,VD,1800,CH,+41 76 683 11 75,https://location.westernunion.com/ch/vd/vevey/0192a21642c5c2dc3295ccbe311a98e1,Mo-Sa 07:30-19:00; Su 08:30-17:00,Western Union,Q861042
+f4eeffbc3f330121cf8900d646d0b0f4,western_union,SBB CFF FFS,,Vevey,VD,1800,CH,+41 800 007 107,https://location.westernunion.com/ch/vd/vevey/f4eeffbc3f330121cf8900d646d0b0f4,Mo-Fr 07:00-19:00; Sa-Su 08:00-17:00,Western Union,Q861042
+bb9f70e64a73497140a6ed2bc0d90135,western_union,KIOSQUE DU SOLEIL,,Vevey,VD,1800,CH,+41 21 922 62 02,https://location.westernunion.com/ch/vd/vevey/bb9f70e64a73497140a6ed2bc0d90135,Mo-Fr 06:30-18:00; Sa 07:00-18:30,Western Union,Q861042

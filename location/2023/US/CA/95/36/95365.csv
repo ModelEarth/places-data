@@ -1,7 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1377729,usps,PLANADA,,PLANADA,CA,,US,+1 209-382-0051,,,United States Postal Service,Q668687
-,visa,,,PLANADA,CA,,US,,,,,
-,visa,,,PLANADA,CA,,US,,,,,
-,visa,,,PLANADA,CA,,US,,,,,
-,visa,,,PLANADA,CA,,US,,,,,
-74d56cb3ac923f57e1f71373123f91d6,western_union,EL CAMPO MARKET,,Planada,CA,,US,+1 209-382-0184,https://location.westernunion.com/us/ca/planada/74d56cb3ac923f57e1f71373123f91d6,Mo-Su 09:00-22:00,Western Union,Q861042
+15268,dollar_general,Dollar General,,Planada,CA,95365,US,+1 209-382-7132,https://www.dollargeneral.com/store-directory/ca/planada/15268,Mo-Su 08:00-23:00,Dollar General,Q145168
+1377729,usps,PLANADA,,PLANADA,CA,95365,US,+1 209-382-0051,,,United States Postal Service,Q668687
+,visa,,,PLANADA,CA,95365,US,,,,,
+,visa,,,PLANADA,CA,95365,US,,,,,
+,visa,,,PLANADA,CA,95365,US,,,,,
+,visa,,,PLANADA,CA,95365,US,,,,,
+981ee54c83e0d26935ed362294f845c5,western_union,MERCADO LATINO MARKET,,Planada,CA,95365,US,+1 209-382-0221,https://location.westernunion.com/us/ca/planada/981ee54c83e0d26935ed362294f845c5,Mo-Fr 08:00-19:00; Sa-Su 08:00-18:00,Western Union,Q861042
+18afb42c039470659c58297409d35c2c,western_union,MERCADO LATINO MARKET,,Planada,CA,95365,US,+1 209-382-0221,https://location.westernunion.com/us/ca/planada/18afb42c039470659c58297409d35c2c,Mo-Su 07:30-21:30,Western Union,Q861042
+74d56cb3ac923f57e1f71373123f91d6,western_union,EL CAMPO MARKET,,Planada,CA,95365,US,+1 209-382-0184,https://location.westernunion.com/us/ca/planada/74d56cb3ac923f57e1f71373123f91d6,Mo-Su 09:00-22:00,Western Union,Q861042
+1be662f4683dc9c3ac687213f196d1e4,western_union,DOLLAR GENERAL #15268,,Planada,CA,95365,US,+1 209-382-7132,https://location.westernunion.com/us/ca/planada/1be662f4683dc9c3ac687213f196d1e4,Mo-Su 08:00-22:00,Western Union,Q861042
+a6669794eaeae283142090647f56decf,western_union,EL CAMPO MARKET,,Planada,CA,95365,US,+1 209-382-0184,https://location.westernunion.com/us/ca/planada/a6669794eaeae283142090647f56decf,Mo-Su 09:00-22:00,Western Union,Q861042

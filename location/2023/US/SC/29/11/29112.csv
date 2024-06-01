@@ -1,13 +1,19 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-165195,bluerhino,Family Dollar #01666,,North,SC,,US,+1 803-247-2145,,,Blue Rhino,Q65681213
-21666,family_dollar_us,FAMILY DOLLAR #1666,,North,SC,,US,+1 839-205-1578,https://www.familydollar.com/locations/sc/north/21666/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
-https://local.fedex.com/#25230392,fedex,,,North,SC,,US,+1 800-463-3339,https://local.fedex.com/en-us/sc/north/uscfk,,FedEx,Q459477
-159699,marathon_petroleum_us,Palm Pantry 10,,North,SC,,US,+1 803-247-2511,,,Marathon,Q458363
-0000888801,phillips_66_conoco_76,EZ TRIP 3,,NORTH,SC,,US,+1 937-241-2592,,,U76,Q1658320
-1375375,usps,NORTH,,NORTH,SC,,US,+1 803-247-2521,,"Mo-Fr 09:00-13:00,14:00-16:00; Sa 09:00-10:00",United States Postal Service,Q668687
-2911200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7903 SALLEY RD,NORTH,SC,,US,,,,United States Postal Service,Q668687
-2911200001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7903 SALLEY RD,NORTH,SC,,US,,,,United States Postal Service,Q668687
-2911200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7903 SALLEY RD,NORTH,SC,,US,,,,United States Postal Service,Q668687
-,visa,,,NORTH,SC,,US,,,,,
-,visa,,,NORTH,SC,,US,,,,,
-,visa,,,NORTH,SC,,US,,,,,
+165195,bluerhino,Family Dollar #01666,,North,SC,29112,US,+1 803-247-2145,,,Blue Rhino,Q65681213
+12704,dollar_general,Dollar General,,North,SC,29112,US,+1 803-599-6345,https://www.dollargeneral.com/store-directory/sc/north/12704,Mo-Su 08:00-22:00,Dollar General,Q145168
+21666,family_dollar_us,FAMILY DOLLAR #1666,,North,SC,29112,US,+1 839-205-1578,https://www.familydollar.com/locations/sc/north/21666/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+https://local.fedex.com/#25230392,fedex,,,North,SC,29112,US,+1 800-463-3339,https://local.fedex.com/en-us/sc/north/uscfk,,FedEx,Q459477
+159699,marathon_petroleum_us,Palm Pantry 10,,North,SC,29112,US,+1 803-247-2511,,,Marathon,Q458363
+0000888801,phillips_66_conoco_76,EZ TRIP 3,,NORTH,SC,29112,US,+1 937-241-2592,,,U76,Q1658320
+1375375,usps,NORTH,,NORTH,SC,29112,US,+1 803-247-2521,,"Mo-Fr 09:00-13:00,14:00-16:00; Sa 09:00-10:00",United States Postal Service,Q668687
+2911200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7903 SALLEY RD,NORTH,SC,29112,US,,,,United States Postal Service,Q668687
+2911200001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7903 SALLEY RD,NORTH,SC,29112,US,,,,United States Postal Service,Q668687
+2911200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7903 SALLEY RD,NORTH,SC,29112,US,,,,United States Postal Service,Q668687
+0000010350,valero,Li'l Cricket 3875,,NORTH,SC,29112,US,+1 803-247-4785,https://locations.valero.com/en-us/LocationDetails/Index/4637-SAVANNAH-HWY/0000010350,24/7,Valero,Q1283291
+,visa,,,NORTH,SC,29112,US,,,,,
+,visa,,,NORTH,SC,29112,US,,,,,
+,visa,,,NORTH,SC,29112,US,,,,,
+20da7a1afb6a3543f44248fd986d3e91,western_union,SCOTCHMAN #3875,,North,SC,29112,US,+1 803-247-4785,https://location.westernunion.com/us/sc/north/20da7a1afb6a3543f44248fd986d3e91,Mo-Su 06:00-22:00,Western Union,Q861042
+561f8876b5205621357fdb45d6492171,western_union,SCOTCHMAN #3875,,North,SC,29112,US,+1 803-247-4785,https://location.westernunion.com/us/sc/north/561f8876b5205621357fdb45d6492171,Mo-Su 06:00-22:00,Western Union,Q861042
+60ee8553facda4f0efac36785f703a60,western_union,PALM PANTRY 10,,North,SC,29112,US,+1 803-247-2511,https://location.westernunion.com/us/sc/north/60ee8553facda4f0efac36785f703a60,Mo-Sa 06:00-22:00; Su 08:00-21:00,Western Union,Q861042
+4f9e1f6f59bab134a915ded9b2958729,western_union,DOLLAR GENERAL #12704,,North,SC,29112,US,+1 803-599-6345,https://location.westernunion.com/us/sc/north/4f9e1f6f59bab134a915ded9b2958729,Mo-Su 08:00-22:00,Western Union,Q861042

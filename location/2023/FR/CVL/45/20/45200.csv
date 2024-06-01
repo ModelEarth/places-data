@@ -1,29 +1,29 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-FR003100,aldi_nord_fr,ALDI Amilly,,Amilly,Centre-Val de Loire,,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-19:30; Su 08:30-12:30,ALDI,Q41171373
-FRAA07300,audi,AMIXIA,"35, Route de la Rose Blanche Pôle commercial du Chesnoy, AMILLY, 45200",AMILLY,Centre,,FR,+33 2 38 07 29 29,,,Audi,Q23317
-https://www.cic.fr:443/fr/agences/30047/14674/05/000,cic,CIC MONTARGIS,,AMILLY,Centre,,FR,+33 2 38 07 20 85,https://www.cic.fr:443/fr/agences/30047/14674/05/000,"Tu-We 08:30-12:30,13:45-18:00; Th 08:30-12:30,15:00-18:00; Fr 08:30-12:30,13:45-18:00; Sa 08:30-12:30",cic,Q746525
-https://www.cic.fr:443/fr/agences/30047/14674/00/000,cic,CIC MONTARGIS - CIC AMILLY,,MONTARGIS,Centre,,FR,+33 2 38 07 20 84,https://www.cic.fr:443/fr/agences/30047/14674/00/000,"Tu-We 08:30-12:30,13:45-18:00; Th 08:30-12:30,15:00-18:00; Fr 08:30-12:30,13:45-18:00; Sa 08:30-12:30",cic,Q746525
-0545t001t1,e_leclerc,Parapharmacie,,MONTARGIS,Centre,,FR,+33 2 38 95 77 92,https://e.leclerc/mag/e-leclerc-montargis,Mo-Th 08:30-20:00; Fr 08:30-20:30; Sa 08:30-20:00, E.Leclerc Parapharmacie,Q1273376
-0545t003t1,e_leclerc,Manège à bijoux,,MONTARGIS,Centre,,FR,+33 2 38 95 05 14,https://e.leclerc/mag/e-leclerc-montargis,Mo-Th 08:30-20:00; Fr 08:30-20:30; Sa 08:30-20:00,Manège à Bijoux,Q1273376
-0545t008t1,e_leclerc,Station Service,,AMILLY,Centre,,FR,+33 2 38 95 05 15,,Mo-Th 08:30-20:00; Fr 08:30-20:30; Sa 08:30-20:00,E.Leclerc,Q1273376
-0545t010t1,e_leclerc,Auto,,AMILLY,Centre,,FR,+33 2 38 98 78 78,,"Mo-Th 08:30-12:15,13:45-19:00; Fr-Sa 08:00-19:00",E.Leclerc,Q1273376
-0545t011t1,e_leclerc,Voyages,,MONTARGIS,Centre,,FR,+33 2 38 95 07 14,https://e.leclerc/mag/e-leclerc-montargis,Mo-Sa 09:00-19:30,E.Leclerc,Q1273376
-0545t078t1,e_leclerc,Espace Culturel MONTARGIS,,AMILLY,Centre,,FR,+33 2 38 95 05 15,,Mo-Th 08:30-20:00; Fr 08:30-20:30; Sa 08:30-20:00,E.Leclerc Espace Culturel,Q1273376
-0545t101t1,e_leclerc,MONTARGIS,,AMILLY,Centre,,FR,+33 2 38 95 05 15,https://e.leclerc/mag/e-leclerc-montargis,Mo-Th 08:30-20:00; Fr-Sa 08:30-20:30,E.Leclerc,Q1273376
-0545t111t1,e_leclerc,Brico,,MONTARGIS,Centre,,FR,+33 2 38 07 10 80,https://e.leclerc/mag/e-leclerc-montargis,Mo-Sa 08:30-19:30,E.Leclerc Brico,Q1273376
-0545t117t1,e_leclerc,Location,,AMILLY,Centre,,FR,+33 2 38 95 65 65,https://e.leclerc/mag/e-leclerc-montargis,"Mo-Th 08:30-12:15,13:45-18:30; Fr-Sa 08:00-18:30",E.Leclerc Location,Q1273376
-0545t118t1,e_leclerc,Drive Amilly,,AMILLY,Centre,,FR,+33 2 38 95 05 15,https://e.leclerc/mag/e-leclerc-montargis,Mo-Th 08:30-20:00; Fr 08:30-20:30; Sa 08:30-20:00,E.Leclerc Drive,Q1273376
-https://local.fedex.com/#1017444482,fedex,,,Montargis,Centre,,FR,,https://local.fedex.com/en-fr/montargis/orezz,,FedEx,Q459477
-https://local.fedex.com/#1017423749,fedex,,,Montargis,Centre,,FR,,https://local.fedex.com/en-fr/montargis/oremn,,FedEx,Q459477
-349,grand_optical,Opticien et Audioprothésiste MONTARGIS Générale d'Optique,,Amilly,Centre-Val de Loire,,FR,+33 2 38 85 02 06,,Mo-Sa 09:00-19:00,Grand Optical,Q3113677
-536c8f21e0bbafaa06e12a891a314638,ikks,IKKS Women MONTARGIS,,MONTARGIS,Centre,,FR,+33 2 38 87 92 20,,"Tu-Fr 10:00-13:00,14:00-19:00; Sa 10:00-19:00",IKKS,Q3146711
-GS0038805,mercedes_benz,ETOILE 45,,AMILLY,Centre-Val de Loire,,FR,+33 2 38 89 13 13,https://www.bpmgroup.mercedes-benz.fr,,Mercedes-Benz,Q36008
-995-07300,skoda,AMIXIA,,,CVL,,FR,,,,Skoda,Q29637
-,visa,,,LE CHATELET EN BERRY,CENTRE-VAL DE LOIRE,,FR,,,,,
-,visa,,,LES AIX D ANGILLON,CENTRE-VAL DE LOIRE,,FR,,,,,
-,visa,,,ORLEANS,CENTRE-VAL DE LOIRE,,FR,,,,,
-,visa,,,MONTARGIS,CENTRE-VAL DE LOIRE,,FR,,,,,
-,visa,,,MONTARGIS LA CHAUSSEE,CENTRE-VAL DE LOIRE,,FR,,,,,
-,visa,,,CHATEAU RENARD,CENTRE-VAL DE LOIRE,,FR,,,,,
-,visa,,,MALESHERBES,CENTRE-VAL DE LOIRE,,FR,,,,,
-016e459e32c2bd7cd3113d867db7cf88,western_union,AMILLY BP,,Amilly,CENTRE VAL DE LOIRE,,FR,(+33) 3631,https://location.westernunion.com/fr/centre-val-de-loire/amilly/016e459e32c2bd7cd3113d867db7cf88,Mo-Fr 09:00-17:00; Sa 09:00-12:00,Western Union,Q861042
+FR003100,aldi_nord_fr,ALDI Amilly,,Amilly,Centre-Val de Loire,45200,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-19:30; Su 08:30-12:30,ALDI,Q41171373
+FRAA07300,audi,AMIXIA,"35, Route de la Rose Blanche Pôle commercial du Chesnoy, AMILLY, 45200",AMILLY,Centre,45200,FR,+33 2 38 07 29 29,,,Audi,Q23317
+https://www.cic.fr:443/fr/agences/30047/14674/05/000,cic,CIC MONTARGIS,,AMILLY,Centre,45200,FR,+33 2 38 07 20 85,https://www.cic.fr:443/fr/agences/30047/14674/05/000,"Tu-We 08:30-12:30,13:45-18:00; Th 08:30-12:30,15:00-18:00; Fr 08:30-12:30,13:45-18:00; Sa 08:30-12:30",cic,Q746525
+https://www.cic.fr:443/fr/agences/30047/14674/00/000,cic,CIC MONTARGIS - CIC AMILLY,,MONTARGIS,Centre,45200,FR,+33 2 38 07 20 84,https://www.cic.fr:443/fr/agences/30047/14674/00/000,"Tu-We 08:30-12:30,13:45-18:00; Th 08:30-12:30,15:00-18:00; Fr 08:30-12:30,13:45-18:00; Sa 08:30-12:30",cic,Q746525
+0545t001t1,e_leclerc,Parapharmacie,,MONTARGIS,Centre,45200,FR,+33 2 38 95 77 92,https://e.leclerc/mag/e-leclerc-montargis,Mo-Th 08:30-20:00; Fr 08:30-20:30; Sa 08:30-20:00, E.Leclerc Parapharmacie,Q1273376
+0545t003t1,e_leclerc,Manège à bijoux,,MONTARGIS,Centre,45200,FR,+33 2 38 95 05 14,https://e.leclerc/mag/e-leclerc-montargis,Mo-Th 08:30-20:00; Fr 08:30-20:30; Sa 08:30-20:00,Manège à Bijoux,Q1273376
+0545t008t1,e_leclerc,Station Service,,AMILLY,Centre,45200,FR,+33 2 38 95 05 15,,Mo-Th 08:30-20:00; Fr 08:30-20:30; Sa 08:30-20:00,E.Leclerc,Q1273376
+0545t010t1,e_leclerc,Auto,,AMILLY,Centre,45200,FR,+33 2 38 98 78 78,,"Mo-Th 08:30-12:15,13:45-19:00; Fr-Sa 08:00-19:00",E.Leclerc,Q1273376
+0545t011t1,e_leclerc,Voyages,,MONTARGIS,Centre,45200,FR,+33 2 38 95 07 14,https://e.leclerc/mag/e-leclerc-montargis,Mo-Sa 09:00-19:30,E.Leclerc,Q1273376
+0545t078t1,e_leclerc,Espace Culturel MONTARGIS,,AMILLY,Centre,45200,FR,+33 2 38 95 05 15,,Mo-Th 08:30-20:00; Fr 08:30-20:30; Sa 08:30-20:00,E.Leclerc Espace Culturel,Q1273376
+0545t101t1,e_leclerc,MONTARGIS,,AMILLY,Centre,45200,FR,+33 2 38 95 05 15,https://e.leclerc/mag/e-leclerc-montargis,Mo-Th 08:30-20:00; Fr-Sa 08:30-20:30,E.Leclerc,Q1273376
+0545t111t1,e_leclerc,Brico,,MONTARGIS,Centre,45200,FR,+33 2 38 07 10 80,https://e.leclerc/mag/e-leclerc-montargis,Mo-Sa 08:30-19:30,E.Leclerc Brico,Q1273376
+0545t117t1,e_leclerc,Location,,AMILLY,Centre,45200,FR,+33 2 38 95 65 65,https://e.leclerc/mag/e-leclerc-montargis,"Mo-Th 08:30-12:15,13:45-18:30; Fr-Sa 08:00-18:30",E.Leclerc Location,Q1273376
+0545t118t1,e_leclerc,Drive Amilly,,AMILLY,Centre,45200,FR,+33 2 38 95 05 15,https://e.leclerc/mag/e-leclerc-montargis,Mo-Th 08:30-20:00; Fr 08:30-20:30; Sa 08:30-20:00,E.Leclerc Drive,Q1273376
+https://local.fedex.com/#1017444482,fedex,,,Montargis,Centre,45200,FR,,https://local.fedex.com/en-fr/montargis/orezz,,FedEx,Q459477
+https://local.fedex.com/#1017423749,fedex,,,Montargis,Centre,45200,FR,,https://local.fedex.com/en-fr/montargis/oremn,,FedEx,Q459477
+349,grand_optical,Opticien et Audioprothésiste MONTARGIS Générale d'Optique,,Amilly,Centre-Val de Loire,45200,FR,+33 2 38 85 02 06,,Mo-Sa 09:00-19:00,Grand Optical,Q3113677
+536c8f21e0bbafaa06e12a891a314638,ikks,IKKS Women MONTARGIS,,MONTARGIS,Centre,45200,FR,+33 2 38 87 92 20,,"Tu-Fr 10:00-13:00,14:00-19:00; Sa 10:00-19:00",IKKS,Q3146711
+GS0038805,mercedes_benz,ETOILE 45,,AMILLY,Centre-Val de Loire,45200,FR,+33 2 38 89 13 13,https://www.bpmgroup.mercedes-benz.fr,,Mercedes-Benz,Q36008
+995-07300,skoda,AMIXIA,,,CVL,45200,FR,,,,Skoda,Q29637
+,visa,,,LE CHATELET EN BERRY,CENTRE-VAL DE LOIRE,45200,FR,,,,,
+,visa,,,LES AIX D ANGILLON,CENTRE-VAL DE LOIRE,45200,FR,,,,,
+,visa,,,ORLEANS,CENTRE-VAL DE LOIRE,45200,FR,,,,,
+,visa,,,MONTARGIS,CENTRE-VAL DE LOIRE,45200,FR,,,,,
+,visa,,,MONTARGIS LA CHAUSSEE,CENTRE-VAL DE LOIRE,45200,FR,,,,,
+,visa,,,CHATEAU RENARD,CENTRE-VAL DE LOIRE,45200,FR,,,,,
+,visa,,,MALESHERBES,CENTRE-VAL DE LOIRE,45200,FR,,,,,
+016e459e32c2bd7cd3113d867db7cf88,western_union,AMILLY BP,,Amilly,CENTRE VAL DE LOIRE,45200,FR,(+33) 3631,https://location.westernunion.com/fr/centre-val-de-loire/amilly/016e459e32c2bd7cd3113d867db7cf88,Mo-Fr 09:00-17:00; Sa 09:00-12:00,Western Union,Q861042

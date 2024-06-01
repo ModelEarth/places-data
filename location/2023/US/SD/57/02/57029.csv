@@ -1,20 +1,25 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-204159,bluerhino,CASEY'S GENERAL STORE #3245,,FREEMAN,SD,,US,+1 605-925-4246,,,Blue Rhino,Q65681213
-10548,cenex,Total Stop C-Store,,Freeman,SD,,US,+1 605-925-4391,,24/7,Cenex,Q62127191
-55804,citi,ATM FIRST INTERSTATE BANK,,Freeman,SD,,US,,,,Citibank,Q857063
-45719,citi,ATM CORTRUST BANK,,Freeman,SD,,US,,,,Citibank,Q857063
-https://local.fedex.com/#25999512,fedex,,,Freeman,SD,,US,+1 800-463-3339,https://local.fedex.com/en-us/sd/freeman/fsdcd,,FedEx,Q459477
-https://restaurants.subway.com/#14903122,subway,Subway Freeman Shopping Center,,Freeman Hutchinson,SD,,US,+1 605-925-7557,https://restaurants.subway.com/united-states/sd/freeman/609-s-highway-81,Mo-Fr 07:00-22:00; Sa 08:00-21:00; Su 09:00-21:00,Subway,Q244457
-1364113,usps,FREEMAN,,FREEMAN,SD,,US,+1 605-925-7386,,"Mo-Fr 09:15-11:15,12:15-16:15; Sa 10:30-11:15",United States Postal Service,Q668687
-5702900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,421 S POPLAR ST,FREEMAN,SD,,US,,,,United States Postal Service,Q668687
-5702900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,421 S POPLAR ST,FREEMAN,SD,,US,,,,United States Postal Service,Q668687
-5702900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,421 S POPLAR ST,FREEMAN,SD,,US,,,,United States Postal Service,Q668687
-,visa,,,FREEMAN,SD,,US,,,,,
-,visa,,,FREEMAN,SD,,US,,,,,
-,visa,,,FREEMAN,SD,,US,,,,,
-,visa,,,FREEMAN,SD,,US,,,,,
-,visa,,,FREEMAN,SD,,US,,,,,
-,visa,,,FREEMAN,SD,,US,,,,,
-,visa,,,FREEMAN,SD,,US,,,,,
-,visa,,,FREEMAN,SD,,US,,,,,
-,visa,,,FREEMAN,SD,,US,,,,,
+16576,ace_hardware,Freeman Ace Hardware,,Freeman,SD,57029,US,+1 605-925-4781,,Mo-Sa 07:00-21:00; Su 09:00-19:00,Ace Hardware,Q4672981
+204159,bluerhino,CASEY'S GENERAL STORE #3245,,FREEMAN,SD,57029,US,+1 605-925-4246,,,Blue Rhino,Q65681213
+10548,cenex,Total Stop C-Store,,Freeman,SD,57029,US,+1 605-925-4391,,24/7,Cenex,Q62127191
+55804,citi,ATM FIRST INTERSTATE BANK,,Freeman,SD,57029,US,,,,Citibank,Q857063
+45719,citi,ATM CORTRUST BANK,,Freeman,SD,57029,US,,,,Citibank,Q857063
+10796,dollar_general,Dollar General,,Freeman,SD,57029,US,+1 605-215-6259,https://www.dollargeneral.com/store-directory/sd/freeman/10796,Mo-Su 08:00-21:00,Dollar General,Q145168
+https://local.fedex.com/#25999512,fedex,,,Freeman,SD,57029,US,+1 800-463-3339,https://local.fedex.com/en-us/sd/freeman/fsdcd,,FedEx,Q459477
+https://restaurants.subway.com/#14903122,subway,Subway Freeman Shopping Center,,Freeman Hutchinson,SD,57029,US,+1 605-925-7557,https://restaurants.subway.com/united-states/sd/freeman/609-s-highway-81,Mo-Fr 07:00-22:00; Sa 08:00-21:00; Su 09:00-21:00,Subway,Q244457
+23659,true_value_us,KLEINSASSER'S,,FREEMAN,SD,57029,US,+1 605-925-4251,,,True Value,Q7847545
+1364113,usps,FREEMAN,,FREEMAN,SD,57029,US,+1 605-925-7386,,"Mo-Fr 09:15-11:15,12:15-16:15; Sa 10:30-11:15",United States Postal Service,Q668687
+5702900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,421 S POPLAR ST,FREEMAN,SD,57029,US,,,,United States Postal Service,Q668687
+5702900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,421 S POPLAR ST,FREEMAN,SD,57029,US,,,,United States Postal Service,Q668687
+5702900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,421 S POPLAR ST,FREEMAN,SD,57029,US,,,,United States Postal Service,Q668687
+,visa,,,FREEMAN,SD,57029,US,,,,,
+,visa,,,FREEMAN,SD,57029,US,,,,,
+,visa,,,FREEMAN,SD,57029,US,,,,,
+,visa,,,FREEMAN,SD,57029,US,,,,,
+,visa,,,FREEMAN,SD,57029,US,,,,,
+,visa,,,FREEMAN,SD,57029,US,,,,,
+,visa,,,FREEMAN,SD,57029,US,,,,,
+,visa,,,FREEMAN,SD,57029,US,,,,,
+,visa,,,FREEMAN,SD,57029,US,,,,,
+,visa,,,FREEMAN,SD,57029,US,,,,,
+290208b6bd94e488864e1dea4d408168,western_union,DOLLAR GENERAL #10796,,Freeman,SD,57029,US,+1 605-215-6259,https://location.westernunion.com/us/sd/freeman/290208b6bd94e488864e1dea4d408168,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

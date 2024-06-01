@@ -1,19 +1,23 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-221353,bluerhino,Dollar General #8583,,SUSQUEHANNA,PA,,US,+1 570-290-8970,,,Blue Rhino,Q65681213
-48470,citi,ATM CVS,,Susquehanna,PA,,US,,,,Citibank,Q857063
-11422,cvs_us,CVS Pharmacy,,Susquehanna,PA,,US,+1 570-853-0901,https://www.cvs.com/store-locator/susquehanna-pa-pharmacies/177-erie-boulevard-susquehanna-pa-18847/storeid=11422,Mo-Fr 09:00-19:00; Sa 09:00-17:00,CVS Pharmacy,Q2078880
-https://local.fedex.com/#25233192,fedex,,,Susquehanna,PA,,US,+1 800-463-3339,https://local.fedex.com/en-us/pa/susquehanna/bgmah,,FedEx,Q459477
-2387,gulf_pr_us,HO MART II,,Susquehanna,PA,,US,+1 570-853-5081,https://www.gulfoil.com/ho-mart-ii,,Gulf Oil,Q5617505
-1384054,usps,SUSQUEHANNA,,SUSQUEHANNA,PA,,US,+1 570-853-3168,,Mo-Fr 08:30-17:00; Sa 10:00-12:00,United States Postal Service,Q668687
-1884700016,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1186 MAIN ST,SUSQUEHANNA,PA,,US,,,,United States Postal Service,Q668687
-1884700012,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1186 MAIN ST,SUSQUEHANNA,PA,,US,,,,United States Postal Service,Q668687
-1884700009,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1186 MAIN ST,SUSQUEHANNA,PA,,US,,,,United States Postal Service,Q668687
-1884700008,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,191 ERIE BLVD,SUSQUEHANNA,PA,,US,,,,United States Postal Service,Q668687
-,visa,,,TROOP,PA,,US,,,,,
-,visa,,,SUSQUEHANNA,PA,,US,,,,,
-,visa,,,SUSQUEHANNA,PA,,US,,,,,
-,visa,,,SUSQUEHANNA,PA,,US,,,,,
-,visa,,,SUSQUEHANNA,PA,,US,,,,,
-,visa,,,SUSQUEHANNA,PA,,US,,,,,
-,visa,,,SUSQUEHANNA,PA,,US,,,,,
-,visa,,,SUSQUEHANNA,PA,,US,,,,,
+221353,bluerhino,Dollar General #8583,,SUSQUEHANNA,PA,18847,US,+1 570-290-8970,,,Blue Rhino,Q65681213
+48470,citi,ATM CVS,,Susquehanna,PA,18847,US,,,,Citibank,Q857063
+11422,cvs_us,CVS Pharmacy,,Susquehanna,PA,18847,US,+1 570-853-0901,https://www.cvs.com/store-locator/susquehanna-pa-pharmacies/177-erie-boulevard-susquehanna-pa-18847/storeid=11422,Mo-Fr 09:00-19:00; Sa 09:00-17:00,CVS Pharmacy,Q2078880
+8583,dollar_general,Dollar General,,Susquehanna,PA,18847,US,+1 570-290-8970,https://www.dollargeneral.com/store-directory/pa/susquehanna/8583,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25233192,fedex,,,Susquehanna,PA,18847,US,+1 800-463-3339,https://local.fedex.com/en-us/pa/susquehanna/bgmah,,FedEx,Q459477
+2387,gulf_pr_us,HO MART II,,Susquehanna,PA,18847,US,+1 570-853-5081,https://www.gulfoil.com/ho-mart-ii,,Gulf Oil,Q5617505
+1384054,usps,SUSQUEHANNA,,SUSQUEHANNA,PA,18847,US,+1 570-853-3168,,Mo-Fr 08:30-17:00; Sa 10:00-12:00,United States Postal Service,Q668687
+1884700016,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1186 MAIN ST,SUSQUEHANNA,PA,18847,US,,,,United States Postal Service,Q668687
+1884700012,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1186 MAIN ST,SUSQUEHANNA,PA,18847,US,,,,United States Postal Service,Q668687
+1884700009,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1186 MAIN ST,SUSQUEHANNA,PA,18847,US,,,,United States Postal Service,Q668687
+1884700008,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,191 ERIE BLVD,SUSQUEHANNA,PA,18847,US,,,,United States Postal Service,Q668687
+0000012683,valero,Hinds Oil Company Mart #4,,Susquehanna,PA,18847,US,+1 570-853-3154,https://locations.valero.com/en-us/LocationDetails/Index/239-ERIE-AVE/0000012683,,Valero,Q1283291
+,visa,,,TROOP,PA,18847,US,,,,,
+,visa,,,SUSQUEHANNA,PA,18847,US,,,,,
+,visa,,,SUSQUEHANNA,PA,18847,US,,,,,
+,visa,,,SUSQUEHANNA,PA,18847,US,,,,,
+,visa,,,SUSQUEHANNA,PA,18847,US,,,,,
+,visa,,,SUSQUEHANNA,PA,18847,US,,,,,
+,visa,,,SUSQUEHANNA,PA,18847,US,,,,,
+,visa,,,SUSQUEHANNA,PA,18847,US,,,,,
+,visa,,,SUSQUEHANNA,PA,18847,US,,,,,
+ffdbab53bbd6325d09c64bbf08b26dc4,western_union,DOLLAR GENERAL #8583,,Susquehanna,PA,18847,US,+1 570-290-8970,https://location.westernunion.com/us/pa/susquehanna/ffdbab53bbd6325d09c64bbf08b26dc4,Mo-Fr 08:00-22:00; Sa-Su 07:00-23:00,Western Union,Q861042

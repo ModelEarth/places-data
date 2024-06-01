@@ -1,31 +1,38 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-194004,bluerhino,Family Dollar #11904,,GREENSBORO,AL,,US,+1 334-675-6032,,,Blue Rhino,Q65681213
-352799,chevron,Texaco Station #352799,1201 STATE STREET,GREENSBORO,AL,,US,+1 334-624-1500,,,Chevron,Q319642
-1411-state-street,churchs_chicken,State Street,,Greensboro,AL,,US,+1 334-624-8476,https://locations.churchs.com/al/greensboro/1411-state-street,,Church's Chicken,Q1089932
-52352,citi,ATM CVS,,Greensboro,AL,,US,,,,Citibank,Q857063
-4917,cvs_us,CVS Pharmacy,,Greensboro,AL,,US,+1 334-624-8874,https://www.cvs.com/store-locator/greensboro-al-pharmacies/675-tuscaloosa-street-greensboro-al-36744/storeid=4917,Mo-Fr 08:00-20:00; Sa 09:00-20:00; Su 10:00-18:00,CVS Pharmacy,Q2078880
-155738,marathon_petroleum_us,A 1 STOP LLC,,GREENSBORO,AL,,US,+1 334-624-0437,,,Marathon,Q458363
-052489,uhaul,City Furniture,207 State St,Greensboro,AL,,US,+1 334-624-3053,,Mo-We 00:00-17:00; Th 00:00-24:00; Fr 00:00-17:00,U-Haul,Q7862902
-1365619,usps,GREENSBORO,,GREENSBORO,AL,,US,+1 334-624-3943,,Mo-We 08:15-16:00; Th 08:15-12:00; Fr 08:15-16:00; Sa 08:15-12:00,United States Postal Service,Q668687
-3674400005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1001 MAIN ST,GREENSBORO,AL,,US,,,,United States Postal Service,Q668687
-3674400006,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1130 MAIN ST,GREENSBORO,AL,,US,,,,United States Postal Service,Q668687
-3674400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1501 MAIN ST,GREENSBORO,AL,,US,,,,United States Postal Service,Q668687
-3674400004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1501 MAIN ST,GREENSBORO,AL,,US,,,,United States Postal Service,Q668687
-3674400009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1501 MAIN ST,GREENSBORO,AL,,US,,,,United States Postal Service,Q668687
-,visa,,,GREENSBORO,AL,,US,,,,,
-,visa,,,GREENSBORO,AL,,US,,,,,
-,visa,,,GREENSBORO,AL,,US,,,,,
-,visa,,,GREENSBORO,AL,,US,,,,,
-,visa,,,GREENSBORO,AL,,US,,,,,
-,visa,,,GREENSBORO,AL,,US,,,,,
-,visa,,,GREENSBORO,AL,,US,,,,,
-,visa,,,GREENSBORO,AL,,US,,,,,
-,visa,,,GREENSBORO,AL,,US,,,,,
-,visa,,,GREENSBORO,AL,,US,,,,,
-,visa,,,GREENSBORO,AL,,US,,,,,
-,visa,,,GREENSBORO,AL,,US,,,,,
-,visa,,,GREENSBORO,AL,,US,,,,,
-,visa,,,GREENSBORO,AL,,US,,,,,
-,visa,,,GREENSBORO,AL,,US,,,,,
-,visa,,,GREENSBORO,AL,,US,,,,,
-,visa,,,GREENSBORO,AL,,US,,,,,
+194004,bluerhino,Family Dollar #11904,,GREENSBORO,AL,36744,US,+1 334-675-6032,,,Blue Rhino,Q65681213
+358959,chevron,Chevron Station #358959,101 DEMOPOLIS STREET,GREENSBORO,AL,36744,US,+1 334-287-1006,,,Chevron,Q319642
+52629,chevron,Chevron Station #52629,1305 STATE STREET,GREENSBORO,AL,36744,US,,,,Chevron,Q319642
+352799,chevron,Texaco Station #352799,1201 STATE STREET,GREENSBORO,AL,36744,US,+1 334-624-1500,,,Chevron,Q319642
+1411-state-street,churchs_chicken,State Street,,Greensboro,AL,36744,US,+1 334-624-8476,https://locations.churchs.com/al/greensboro/1411-state-street,,Church's Chicken,Q1089932
+52352,citi,ATM CVS,,Greensboro,AL,36744,US,,,,Citibank,Q857063
+4917,cvs_us,CVS Pharmacy,,Greensboro,AL,36744,US,+1 334-624-8874,https://www.cvs.com/store-locator/greensboro-al-pharmacies/675-tuscaloosa-street-greensboro-al-36744/storeid=4917,Mo-Fr 08:00-20:00; Sa 09:00-20:00; Su 10:00-18:00,CVS Pharmacy,Q2078880
+3715,dollar_general,Dollar General,,Greensboro,AL,36744,US,+1 334-352-3142,https://www.dollargeneral.com/store-directory/al/greensboro/3715,Mo-Su 07:00-22:00,Dollar General,Q145168
+31904,family_dollar_us,FAMILY DOLLAR #11904,,Greensboro,AL,36744,US,+1 334-675-6032,https://www.familydollar.com/locations/al/greensboro/31904/,Mo-Su 08:00-21:00,Family Dollar,Q5433101
+155738,marathon_petroleum_us,A 1 STOP LLC,,GREENSBORO,AL,36744,US,+1 334-624-0437,,,Marathon,Q458363
+72511666,moneygram,GREENSBORO FOOD OUTLET,,GREENSBORO,AL,36744,US,+1 334-624-8338,,Mo-Su 08:00-18:00,MoneyGram,Q1944412
+66015411,moneygram,CVS - #4917,,GREENSBORO,AL,36744,US,+1 334-624-8874,,Mo-Su 08:00-20:00,MoneyGram,Q1944412
+052489,uhaul,City Furniture,207 State St,Greensboro,AL,36744,US,+1 334-624-3053,,Mo-We 00:00-17:00; Th 00:00-24:00; Fr 00:00-17:00,U-Haul,Q7862902
+1365619,usps,GREENSBORO,,GREENSBORO,AL,36744,US,+1 334-624-3943,,Mo-We 08:15-16:00; Th 08:15-12:00; Fr 08:15-16:00; Sa 08:15-12:00,United States Postal Service,Q668687
+3674400005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1001 MAIN ST,GREENSBORO,AL,36744,US,,,,United States Postal Service,Q668687
+3674400006,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1130 MAIN ST,GREENSBORO,AL,36744,US,,,,United States Postal Service,Q668687
+3674400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1501 MAIN ST,GREENSBORO,AL,36744,US,,,,United States Postal Service,Q668687
+3674400004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1501 MAIN ST,GREENSBORO,AL,36744,US,,,,United States Postal Service,Q668687
+3674400009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1501 MAIN ST,GREENSBORO,AL,36744,US,,,,United States Postal Service,Q668687
+0000025687,valero,PETRO #249,,GREENSBORO,AL,36744,US,+1 334-624-3767,https://locations.valero.com/en-us/LocationDetails/Index/1213-STATE-STREET/0000025687,,Valero,Q1283291
+,visa,,,GREENSBORO,AL,36744,US,,,,,
+,visa,,,GREENSBORO,AL,36744,US,,,,,
+,visa,,,GREENSBORO,AL,36744,US,,,,,
+,visa,,,GREENSBORO,AL,36744,US,,,,,
+,visa,,,GREENSBORO,AL,36744,US,,,,,
+,visa,,,GREENSBORO,AL,36744,US,,,,,
+,visa,,,GREENSBORO,AL,36744,US,,,,,
+,visa,,,GREENSBORO,AL,36744,US,,,,,
+,visa,,,GREENSBORO,AL,36744,US,,,,,
+,visa,,,GREENSBORO,AL,36744,US,,,,,
+,visa,,,GREENSBORO,AL,36744,US,,,,,
+,visa,,,GREENSBORO,AL,36744,US,,,,,
+,visa,,,GREENSBORO,AL,36744,US,,,,,
+,visa,,,GREENSBORO,AL,36744,US,,,,,
+,visa,,,GREENSBORO,AL,36744,US,,,,,
+,visa,,,GREENSBORO,AL,36744,US,,,,,
+,visa,,,GREENSBORO,AL,36744,US,,,,,

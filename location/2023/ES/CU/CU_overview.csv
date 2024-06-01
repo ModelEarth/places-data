@@ -1,35 +1,35 @@
 City,Place Name,Zipcode,Name
-Cuenca,alamo,,unknown,Estacion de Cuenca Fernando Zobel
-Gijon,avis,,unknown,Avis Spain Gijon
-Cuenca,avis,,unknown,Avis Spain Cuenca
-Cuenca,bmw_group,,unknown,Albamocion
-Cuenca,burgerking,,unknown,Burger King
-Las Pedroñeras,carrefour_es,,unknown,Carrefour Express Las Pedroñeras
-Cuenca,carrefour_es,,unknown,EESS Cuenca
-Castillejo de Iniesta,carrefour_es,,unknown,Carrefour Express EESS Castillejo de Iniesta
-San Clemente,carrefour_es,,unknown,Carrefour Express EESS San Clemente I
-Cuenca,mcdonalds_es,Ctra. de Valencia N-320 Km 1365 | Pol. Ind. El Cantorral | (junto a E.S. Repsol),unknown,McDonald´S Cuenca
-Cuenca,national,,unknown,Cuenca Fernando Zobel Estacion
-Tarancón,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
-QUINTANAR DEL REY,visa,,unknown,unknown
-INIESTA,visa,,unknown,unknown
-TALAYUELAS,visa,,unknown,unknown
-CUENCA,visa,,unknown,unknown
-Cuenca,vodafone_es,,unknown,Vodafone El Mirador de Cuenca
-Minglanilla,western_union,,unknown,EXPENDEDURIA NUM 2 MINGLANILLA
-Iniesta,western_union,,unknown,CORREOS Y TELEGRAFOS
-Ca�ete De Las Torres,western_union,,unknown,CORREOS Y TELEGRAFOS
-Quintanar Del Rey,western_union,,unknown,CORREOS Y TELEGRAFOS
-Casasimarro,western_union,,unknown,TABACOS EXP 001 J MIGUEL MARTINEZ
-Motilla Del Palancar,western_union,,unknown,STORE MOVIL
-Villanueva De La Jara,western_union,,unknown,CORREOS Y TELEGRAFOS
-Sisante,western_union,,unknown,CORREOS Y TELEGRAFOS
-Valverde De Jucar,western_union,,unknown,CORREOS Y TELEGRAFOS
-Cuenca,western_union,,unknown,CORREOS Y TELEGRAFOS
-San Clemente,western_union,,unknown,CORREOS Y TELEGRAFOS
-Priego,western_union,,unknown,CORREOS Y TELEGRAFOS
-Belmonte,western_union,,unknown,CORREOS Y TELEGRAFOS
-Mota Del Cuervo,western_union,,unknown,CORREOS Y TELEGRAFOS
-Huete,western_union,,unknown,CORREOS Y TELEGRAFOS
-Las Pedroneras,western_union,,unknown,CORREOS Y TELEGRAFOS
-Tarancon,western_union,,unknown,CORREOS Y TELEGRAFOS
+Cuenca,alamo,"=""16003""",Estacion de Cuenca Fernando Zobel
+Gijon,avis,"=""33205""",Avis Spain Gijon
+Cuenca,avis,"=""16004""",Avis Spain Cuenca
+Cuenca,bmw_group,"=""16002""",Albamocion
+Cuenca,burgerking,"=""16004""",Burger King
+Las Pedroñeras,carrefour_es,"=""16660""",Carrefour Express Las Pedroñeras
+Cuenca,carrefour_es,"=""16004""",EESS Cuenca
+Castillejo de Iniesta,carrefour_es,"=""16250""",Carrefour Express EESS Castillejo de Iniesta
+San Clemente,carrefour_es,"=""16600""",Carrefour Express EESS San Clemente I
+Cuenca,mcdonalds_es,"=""16004""",McDonald´S Cuenca
+Cuenca,national,"=""16003""",Cuenca Fernando Zobel Estacion
+Tarancón,peluquerias_low_cost_es,"=""16400""",Peluquerías Low Cost
+QUINTANAR DEL REY,visa,"=""16220""",unknown
+INIESTA,visa,"=""16235""",unknown
+TALAYUELAS,visa,"=""16313""",unknown
+CUENCA,visa,"=""16004""",unknown
+Cuenca,vodafone_es,"=""16004""",Vodafone El Mirador de Cuenca
+Minglanilla,western_union,"=""16260""",EXPENDEDURIA NUM 2 MINGLANILLA
+Iniesta,western_union,"=""16235""",CORREOS Y TELEGRAFOS
+Ca�ete De Las Torres,western_union,"=""16300""",CORREOS Y TELEGRAFOS
+Quintanar Del Rey,western_union,"=""16220""",CORREOS Y TELEGRAFOS
+Casasimarro,western_union,"=""16239""",TABACOS EXP 001 J MIGUEL MARTINEZ
+Motilla Del Palancar,western_union,"=""16200""",STORE MOVIL
+Villanueva De La Jara,western_union,"=""16230""",CORREOS Y TELEGRAFOS
+Sisante,western_union,"=""16700""",CORREOS Y TELEGRAFOS
+Valverde De Jucar,western_union,"=""16100""",CORREOS Y TELEGRAFOS
+Cuenca,western_union,"=""16004""",CORREOS Y TELEGRAFOS
+San Clemente,western_union,"=""16600""",CORREOS Y TELEGRAFOS
+Priego,western_union,"=""16800""",CORREOS Y TELEGRAFOS
+Belmonte,western_union,"=""16640""",CORREOS Y TELEGRAFOS
+Mota Del Cuervo,western_union,"=""16630""",CORREOS Y TELEGRAFOS
+Huete,western_union,"=""16500""",CORREOS Y TELEGRAFOS
+Las Pedroneras,western_union,"=""16660""",CORREOS Y TELEGRAFOS
+Tarancon,western_union,"=""16400""",CORREOS Y TELEGRAFOS

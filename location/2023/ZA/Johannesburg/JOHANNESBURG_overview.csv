@@ -1,7 +1,7 @@
 City,Place Name,Zipcode,Name
-Johannesburg,avis,,unknown,Avis South Africa Johannesburg Airport
-unknown,checkers_za,,unknown,Glenvista
-Kempton Park,footgear_za,Shop 26 Kempton Square,unknown,Footgear Kempton Park
-Johannesburg,vans,,unknown,Vans Store Vans Cresta
-"Germiston, Johannesburg",vans,,unknown,"Vans Store Eastgate, Johannesburg"
-Sandton,vans,,unknown,Vans Store Cresta
+Johannesburg,avis,"=""1600""",Avis South Africa Johannesburg Airport
+unknown,checkers_za,"=""2091""",Glenvista
+Kempton Park,footgear_za,"=""1619""",Footgear Kempton Park
+Johannesburg,vans,"=""2118""",Vans Store Vans Cresta
+"Germiston, Johannesburg",vans,"=""2008""","Vans Store Eastgate, Johannesburg"
+Sandton,vans,"=""2196""",Vans Store Cresta

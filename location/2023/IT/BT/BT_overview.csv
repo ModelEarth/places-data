@@ -1,47 +1,47 @@
 City,Place Name,Zipcode,Name
-Andria,arcaplanet_it,,unknown,Arcaplanet
-Barletta,arcaplanet_it,,unknown,Arcaplanet
-Trani,bmw_group,,unknown,MALDARIZZI AUTOMOTIVE SPA
-unknown,conad_it,PIAZZA TERME  39 76012 CANOSA DI PUGLIA,unknown,Conad City
-unknown,conad_it,VIA FERRUCCIO PARRI 14 71044 MARGHERITA DI SAVOIA,unknown,Conad City
-unknown,conad_it,VIA RISORGIMENTO 11 71044 MARGHERITA DI SAVOIA,unknown,Conad City
-unknown,conad_it,CORSO GIUSEPPE GARIBALDI 103 76016 MARGHERITA DI SAVOIA,unknown,Conad City
-Taranto,footlocker,,unknown,"Foot Locker in Taranto: Taranto, Taranto | Approved | Own It"
-Andria,giunti_al_punto_it,Corso Cavour 25 76123 Andria BT,unknown,Libreria Giunti al Punto Andria
-Barletta,giunti_al_punto_it,Via Leontina De Nittis n. 12/A-12/B-12/C-12/D  76121 Barletta BT,unknown,Libreria Giunti al Punto Barletta
-ANDRIA,moneygram,,unknown,LA PERGAMENA TOGLIATTI - ANDRIA
-BARLETTA,moneygram,,unknown,TERRA & SAPORI - 2
-BISCEGLIE,moneygram,,unknown,DE MANGO GIROLAMO
-Bisceglie,petit_bateau,,unknown,Acquaviva
-SAN FERDINANDO DI PUGLIA,q8_italia,,unknown,Q8 Easy
-ANDRIA,q8_italia,,unknown,Q8 Easy
-CANOSA DI PUGLIA,q8_italia,,unknown,Q8
-MINERVINO MURGE,q8_italia,,unknown,Q8
-TRANI,q8_italia,,unknown,Q8
-BISCEGLIE,q8_italia,,unknown,Q8 Easy
-BARLETTA,q8_italia,,unknown,Q8 Easy
-TRINITAPOLI,q8_italia,,unknown,Q8
-unknown,remax_it,Via Milite Ignoto 189/A 76123 Andria BT Italia,unknown,RE/MAX Immobilvision
-unknown,remax_it,Via Girondi 2 76121 Barletta BT Italia,unknown,RE/MAX Immobilvision 2
-unknown,skoda,,unknown,AUTOCITY BAT SRL
-Caorle,tigota_it,,unknown,Tigotà
-Trani,tigota_it,,unknown,Tigotà
-BARLETTA,visa,,unknown,unknown
-CANOSA DI PUGLIA,visa,,unknown,unknown
-SPINAZZOLA,visa,,unknown,unknown
-MINERVINO MURGE,visa,,unknown,unknown
-ANDRIA,visa,,unknown,unknown
-SAN FERDINANDO DI PUGLIA,visa,,unknown,unknown
-TRINITAPOLI,visa,,unknown,unknown
-BISCEGLIE,visa,,unknown,unknown
-TRANI,visa,,unknown,unknown
-MARGHERITA DI SAVOIA,visa,,unknown,unknown
-San Ferdinando Di Puglia,western_union,,unknown,CARTUNIA DI ROMANO MATTEO
-Trinitapoli,western_union,,unknown,DACIA DI DAMIAN MARIA
-Margherita Di Savoia,western_union,,unknown,GALEOTTA SALVATORE
-Canosa Di Puglia,western_union,,unknown,DI STASI FILOMENA
-Barletta,western_union,,unknown,TABACCHERIA FLLI SANTO DI SANTO
-Andria,western_union,,unknown,POLICHETTI RAFFAELE
-Trani,western_union,,unknown,LORUSSO DANIELA
-Bisceglie,western_union,,unknown,AMORUSO NICOLA
-Barletta,yves_rocher_it,,unknown,Yves Rocher Italia
+Andria,arcaplanet_it,"=""76123""",Arcaplanet
+Barletta,arcaplanet_it,"=""76121""",Arcaplanet
+Trani,bmw_group,"=""76125""",MALDARIZZI AUTOMOTIVE SPA
+unknown,conad_it,"=""76012""",Conad City
+unknown,conad_it,"=""71044""",Conad City
+unknown,conad_it,"=""71044""",Conad City
+unknown,conad_it,"=""76016""",Conad City
+Taranto,footlocker,"=""74123""","Foot Locker in Taranto: Taranto, Taranto | Approved | Own It"
+Andria,giunti_al_punto_it,"=""76123""",Libreria Giunti al Punto Andria
+Barletta,giunti_al_punto_it,"=""76121""",Libreria Giunti al Punto Barletta
+ANDRIA,moneygram,"=""76123""",LA PERGAMENA TOGLIATTI - ANDRIA
+BARLETTA,moneygram,"=""76121""",TERRA & SAPORI - 2
+BISCEGLIE,moneygram,"=""76011""",DE MANGO GIROLAMO
+Bisceglie,petit_bateau,"=""70052""",Acquaviva
+SAN FERDINANDO DI PUGLIA,q8_italia,"=""76017""",Q8 Easy
+ANDRIA,q8_italia,"=""76123""",Q8 Easy
+CANOSA DI PUGLIA,q8_italia,"=""76012""",Q8
+MINERVINO MURGE,q8_italia,"=""70055""",Q8
+TRANI,q8_italia,"=""76125""",Q8
+BISCEGLIE,q8_italia,"=""76011""",Q8 Easy
+BARLETTA,q8_italia,"=""76121""",Q8 Easy
+TRINITAPOLI,q8_italia,"=""76121""",Q8
+unknown,remax_it,"=""76123""",RE/MAX Immobilvision
+unknown,remax_it,"=""76121""",RE/MAX Immobilvision 2
+unknown,skoda,"=""76121""",AUTOCITY BAT SRL
+Caorle,tigota_it,"=""30021""",Tigotà
+Trani,tigota_it,"=""76125""",Tigotà
+BARLETTA,visa,"=""76121""",unknown
+CANOSA DI PUGLIA,visa,"=""76012""",unknown
+SPINAZZOLA,visa,"=""76014""",unknown
+MINERVINO MURGE,visa,"=""76013""",unknown
+ANDRIA,visa,"=""76123""",unknown
+SAN FERDINANDO DI PUGLIA,visa,"=""76017""",unknown
+TRINITAPOLI,visa,"=""76015""",unknown
+BISCEGLIE,visa,"=""76011""",unknown
+TRANI,visa,"=""76125""",unknown
+MARGHERITA DI SAVOIA,visa,"=""76016""",unknown
+San Ferdinando Di Puglia,western_union,"=""76017""",CARTUNIA DI ROMANO MATTEO
+Trinitapoli,western_union,"=""76015""",DACIA DI DAMIAN MARIA
+Margherita Di Savoia,western_union,"=""76016""",GALEOTTA SALVATORE
+Canosa Di Puglia,western_union,"=""76012""",DI STASI FILOMENA
+Barletta,western_union,"=""76121""",TABACCHERIA FLLI SANTO DI SANTO
+Andria,western_union,"=""76123""",POLICHETTI RAFFAELE
+Trani,western_union,"=""76125""",LORUSSO DANIELA
+Bisceglie,western_union,"=""76011""",AMORUSO NICOLA
+Barletta,yves_rocher_it,"=""76121""",Yves Rocher Italia

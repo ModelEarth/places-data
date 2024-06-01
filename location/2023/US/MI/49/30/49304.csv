@@ -1,37 +1,42 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-100438,bluerhino,EZ Mart #352 (Blarney Castle),,Baldwin,MI,,US,+1 231-745-0094,,,Blue Rhino,Q65681213
-162970,bluerhino,Family Dollar #06462,,BALDWIN,MI,,US,+1 231-745-7237,,,Blue Rhino,Q65681213
-100439,bluerhino,EZ Mart #240 (Blarney Castle),,Baldwin,MI,,US,+1 231-745-3373,,,Blue Rhino,Q65681213
-182099,bluerhino,GSA Petrol LLC dba Baldwin Quick Stop,,Baldwin,MI,,US,+1 231-745-9427,,,Blue Rhino,Q65681213
-162549,bluerhino,Baldwin Ace Hardware #10975,,Baldwin,MI,,US,+1 231-745-4511,,,Blue Rhino,Q65681213
-218352,bluerhino,Dollar General #23388,,BALDWIN,MI,,US,+1 231-742-8380,,,Blue Rhino,Q65681213
-100440,bluerhino,EZ Mart #280 (Blarney Castle),,Baldwin,MI,,US,+1 231-745-8073,,,Blue Rhino,Q65681213
-142605,bluerhino,Houseman Food #743,,Baldwin,MI,,US,+1 231-745-2761,,,Blue Rhino,Q65681213
-20770493175054930400100000000000,bp,BP,,Baldwin,MI,,US,+1 231-745-8073,,Mo-Su 06:00-22:00,BP,Q152057
-8771,dollar_general,Dollar General,,Baldwin,MI,,US,+1 231-580-8175,https://www.dollargeneral.com/store-directory/mi/baldwin/8771,Mo-Su 08:00-21:00,Dollar General,Q145168
-23388,dollar_general,Dollar General,,Baldwin,MI,,US,+1 231-742-8380,https://www.dollargeneral.com/store-directory/mi/baldwin/23388,Mo-Su 08:00-22:00,Dollar General,Q145168
-26462,family_dollar_us,FAMILY DOLLAR #6462,,Baldwin,MI,,US,+1 231-527-7004,https://www.familydollar.com/locations/mi/baldwin/26462/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
-22494,h_r_block,H&R Block,,Baldwin,MI,,US,+1 231-745-4951,https://www.hrblock.com/local-tax-offices/michigan/baldwin/880-michigan-ave/22494/,,H&R Block,Q5627799
-161036,marathon_petroleum_us,COPELAND E Z MART,,BALDWIN,MI,,US,+1 231-745-0094,,,Marathon,Q458363
-157479,marathon_petroleum_us,BALDWIN QUICK,,BALDWIN,MI,,US,+1 231-745-9427,,,Marathon,Q458363
-1353920,usps,BALDWIN,,BALDWIN,MI,,US,+1 231-745-4941,,"Mo-Fr 09:30-13:30,14:30-16:30; Sa 10:00-12:00",United States Postal Service,Q668687
-4930400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,9559 S M 37,BALDWIN,MI,,US,,,,United States Postal Service,Q668687
-4930400011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,513 MICHIGAN AVE,BALDWIN,MI,,US,,,,United States Postal Service,Q668687
-4930400009,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,513 MICHIGAN AVE,BALDWIN,MI,,US,,,,United States Postal Service,Q668687
-4930400010,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,513 MICHIGAN AVE,BALDWIN,MI,,US,,,,United States Postal Service,Q668687
-,visa,,,BALDWIN,MI,,US,,,,,
-,visa,,,BALDWIN,MI,,US,,,,,
-,visa,,,BALDWIN,MI,,US,,,,,
-,visa,,,BALDWIN,MI,,US,,,,,
-,visa,,,BALDWIN,MI,,US,,,,,
-,visa,,,BALDWIN,MI,,US,,,,,
-,visa,,,BALDWIN,MI,,US,,,,,
-,visa,,,BALDWIN,MI,,US,,,,,
-,visa,,,BALDWIN,MI,,US,,,,,
-,visa,,,BALDWIN,MI,,US,,,,,
-,visa,,,BALDWIN,MI,,US,,,,,
-,visa,,,BALDWIN,MI,,US,,,,,
-,visa,,,BALDWIN,MI,,US,,,,,
-,visa,,,BALDWIN,MI,,US,,,,,
-,visa,,,BALDWIN,MI,,US,,,,,
-,visa,,,BALDWIN,MI,,US,,,,,
+10975,ace_hardware,Baldwin Ace Hardware,,Baldwin,MI,49304,US,+1 231-745-4511,,Mo-Sa 08:00-18:00; Su 08:00-15:00,Ace Hardware,Q4672981
+100438,bluerhino,EZ Mart #352 (Blarney Castle),,Baldwin,MI,49304,US,+1 231-745-0094,,,Blue Rhino,Q65681213
+162970,bluerhino,Family Dollar #06462,,BALDWIN,MI,49304,US,+1 231-745-7237,,,Blue Rhino,Q65681213
+100439,bluerhino,EZ Mart #240 (Blarney Castle),,Baldwin,MI,49304,US,+1 231-745-3373,,,Blue Rhino,Q65681213
+182099,bluerhino,GSA Petrol LLC dba Baldwin Quick Stop,,Baldwin,MI,49304,US,+1 231-745-9427,,,Blue Rhino,Q65681213
+162549,bluerhino,Baldwin Ace Hardware #10975,,Baldwin,MI,49304,US,+1 231-745-4511,,,Blue Rhino,Q65681213
+218352,bluerhino,Dollar General #23388,,BALDWIN,MI,49304,US,+1 231-742-8380,,,Blue Rhino,Q65681213
+100440,bluerhino,EZ Mart #280 (Blarney Castle),,Baldwin,MI,49304,US,+1 231-745-8073,,,Blue Rhino,Q65681213
+142605,bluerhino,Houseman Food #743,,Baldwin,MI,49304,US,+1 231-745-2761,,,Blue Rhino,Q65681213
+20770493175054930400100000000000,bp,BP,,Baldwin,MI,49304,US,+1 231-745-8073,,Mo-Su 06:00-22:00,BP,Q152057
+bcd98a21-5d12-4180-bea5-e29723d3e883,dairy_queen_us,695 Michigan Ave,,Baldwin,MI,49304,US,+1 231-745-7621,https://www.dairyqueen.com/locations/mi/baldwin/695-michigan-ave/182,,Dairy Queen,Q1141226
+8771,dollar_general,Dollar General,,Baldwin,MI,49304,US,+1 231-580-8175,https://www.dollargeneral.com/store-directory/mi/baldwin/8771,Mo-Su 08:00-21:00,Dollar General,Q145168
+23388,dollar_general,Dollar General,,Baldwin,MI,49304,US,+1 231-742-8380,https://www.dollargeneral.com/store-directory/mi/baldwin/23388,Mo-Su 08:00-22:00,Dollar General,Q145168
+26462,family_dollar_us,FAMILY DOLLAR #6462,,Baldwin,MI,49304,US,+1 231-527-7004,https://www.familydollar.com/locations/mi/baldwin/26462/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
+22494,h_r_block,H&R Block,,Baldwin,MI,49304,US,+1 231-745-4951,https://www.hrblock.com/local-tax-offices/michigan/baldwin/880-michigan-ave/22494/,,H&R Block,Q5627799
+161036,marathon_petroleum_us,COPELAND E Z MART,,BALDWIN,MI,49304,US,+1 231-745-0094,,,Marathon,Q458363
+157479,marathon_petroleum_us,BALDWIN QUICK,,BALDWIN,MI,49304,US,+1 231-745-9427,,,Marathon,Q458363
+10047700,shell,1210 MICHIGAN AVE,,BALDWIN,MI,49304,US,+1 231-745-3373,https://find.shell.com/us/fuel/10047700-1210-michigan-ave,24/7,Shell,Q110716465
+1353920,usps,BALDWIN,,BALDWIN,MI,49304,US,+1 231-745-4941,,"Mo-Fr 09:30-13:30,14:30-16:30; Sa 10:00-12:00",United States Postal Service,Q668687
+4930400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,9559 S M 37,BALDWIN,MI,49304,US,,,,United States Postal Service,Q668687
+4930400011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,513 MICHIGAN AVE,BALDWIN,MI,49304,US,,,,United States Postal Service,Q668687
+4930400009,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,513 MICHIGAN AVE,BALDWIN,MI,49304,US,,,,United States Postal Service,Q668687
+4930400010,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,513 MICHIGAN AVE,BALDWIN,MI,49304,US,,,,United States Postal Service,Q668687
+,visa,,,BALDWIN,MI,49304,US,,,,,
+,visa,,,BALDWIN,MI,49304,US,,,,,
+,visa,,,BALDWIN,MI,49304,US,,,,,
+,visa,,,BALDWIN,MI,49304,US,,,,,
+,visa,,,BALDWIN,MI,49304,US,,,,,
+,visa,,,BALDWIN,MI,49304,US,,,,,
+,visa,,,BALDWIN,MI,49304,US,,,,,
+,visa,,,BALDWIN,MI,49304,US,,,,,
+,visa,,,BALDWIN,MI,49304,US,,,,,
+,visa,,,BALDWIN,MI,49304,US,,,,,
+,visa,,,BALDWIN,MI,49304,US,,,,,
+,visa,,,BALDWIN,MI,49304,US,,,,,
+,visa,,,BALDWIN,MI,49304,US,,,,,
+,visa,,,BALDWIN,MI,49304,US,,,,,
+,visa,,,BALDWIN,MI,49304,US,,,,,
+,visa,,,BALDWIN,MI,49304,US,,,,,
+,visa,,,BALDWIN,MI,49304,US,,,,,
+36643080b00ec97cbded4d80a639e616,western_union,DOLLAR GENERAL #8771,,Baldwin,MI,49304,US,+1 231-580-8175,https://location.westernunion.com/us/mi/baldwin/36643080b00ec97cbded4d80a639e616,Mo-Su 08:00-21:00,Western Union,Q861042

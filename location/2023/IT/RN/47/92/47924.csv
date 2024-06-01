@@ -1,23 +1,23 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-R564,apple,Apple Le Befane,,Rimini,Rimini,,IT,+39 0541 181 3200,https://www.apple.com/it/retail/lebefane,Mo-Su 09:00-21:00,Apple,Q421253
-4824,carrefour_it,Carrefour Express VIALE LEONARDO DA VINCI 58 - RIMINI (RN),,RIMINI,RN,,IT,,https://www.carrefour.it/punti-vendita/carrefour-express-rimini-viale-leonardo-da-vinci-58-4824.html,"Mo-Fr 07:00-13:00,15:00-19:00; Sa 07:00-13:00",Carrefour Express,Q2940190
-144388,conad_it,Conad City,"VIA BIDENTE 1, 47924 RIMINI",,RN,,IT,+39 0541 394398,https://www.conad.it/ricerca-negozi/conad-city-via-bidente-1-47924-rimini--008063,Mo-Sa 07:30-20:00; Su 08:30-13:00,Conad City,Q57543102
-144234,conad_it,Spazio Conad,"VIA CADUTI DI NASSIRIYA 20, 47924 RIMINI",,RN,,IT,+39 0541 769611,https://www.conad.it/ricerca-negozi/spazio-conad-via-caduti-di-nassiriya-20-47924-rimini--006886,Mo-Su 08:00-21:00,Spazio Conad,Q118130063
-144172,conad_it,,"VIA CADUTI DI NASSIRIYA 20, 47924 RIMINI",,RN,,IT,+39 0541 769611,https://www.conad.it/ricerca-negozi/pet-store-conad-via-caduti-di-nassiriya-20-47924-rimini--050168,Mo-Su 08:00-21:00,Petstore,
-140388,conad_it,Conad City,"VIA GIAIME PINTOR 7/A, 47924 RIMINI",,RN,,IT,+39 0541 383617,https://www.conad.it/ricerca-negozi/conad-city-via-giaime-pintor-7-a-47924-rimini--001438,Mo-Sa 07:30-20:00; Su 08:30-20:00,Conad City,Q57543102
-1504,gamestop_it,RIMINI,,Rimini SUD,RN,,IT,+39 0541 144 5051,,Mo-Su 09:00-21:00,GameStop,Q202210
-67819111,moneygram,TABACCHERIA MILLENIUM,,RIMINI,RN,,IT,+39 0541 384109,,Mo-Sa 07:30-19:45; Su 09:00-13:00,MoneyGram,Q1944412
-69950476,moneygram,MICHELLONET GIULIA GABRIELLA,,RIMINI,RN,,IT,+39 0541 379153,,Mo-Su 07:00-23:00,MoneyGram,Q1944412
-00PV004708,q8_italia,Q8,,RIMINI,RN,,IT,,,,Q8,Q1634762
-264-24114,skoda,REGGINI S.P.A.,,,RN,,IT,,,,Skoda,Q29637
-https://negozi.tigota.it/16027-rimini,tigota_it,Tigotà,,Rimini,Rimini,,IT,+39 0541 377468,https://negozi.tigota.it/16027-rimini,"Mo-Sa 08:30-20:00; Su 09:00-13:00,15:00-19:00",Tigotà,Q107464330
-,visa,,,GAIOFANA,RN,,IT,,,,,
-,visa,,,MIRAMARE DI RIMINI,RN,,IT,,,,,
-,visa,,,BELLARIVA,RN,,IT,,,,,
-7661d291c56d410137c69e2eff278ada,western_union,PALTE IN ANTONELLI ALTEA,,Rimini,RIMINI,,IT,+39 0541 393174,https://location.westernunion.com/it/rimini/rimini/7661d291c56d410137c69e2eff278ada,Mo-Sa 07:00-20:00,Western Union,Q861042
-ba9397b88a4945c2205da9199042c2ee,western_union,TONI FABRIZIO,,Rimini,RIMINI,,IT,+39 0541 389257,https://location.westernunion.com/it/rimini/rimini/ba9397b88a4945c2205da9199042c2ee,Mo-Fr 08:30-19:00; Sa 08:30-11:30,Western Union,Q861042
-29ba07436adba2f100cc051654b66493,western_union,TABACCHERIA MILLENIUM,,Rimini,RIMINI,,IT,+39 0541 384109,https://location.westernunion.com/it/rimini/rimini/29ba07436adba2f100cc051654b66493,Mo-Sa 07:30-19:30; Su 08:00-13:00,Western Union,Q861042
-93fc6766a5af8530d68070cf046fb57e,western_union,BAR TABACCHI CARAMIA DI CARAMIA FRANCO,,Rimini,RIMINI,,IT,+39 0541 383427,https://location.westernunion.com/it/rimini/rimini/93fc6766a5af8530d68070cf046fb57e,Mo 08:00-23:00; Tu-Sa 06:30-23:00; Su 06:30-24:00,Western Union,Q861042
-dc9f088206a316ee41af04f8bdd0d7b8,western_union,CALEGARI ADELE CRISTINA,,Rimini,RIMINI,,IT,+39 0541 371056,https://location.westernunion.com/it/rimini/rimini/dc9f088206a316ee41af04f8bdd0d7b8,Mo-Su 08:30-22:30,Western Union,Q861042
-f16650d79a6d338d442c093c70e3d0de,western_union,VANDI DAVIDE,,Rimini,RIMINI,,IT,+39 0541 376582,https://location.westernunion.com/it/rimini/rimini/f16650d79a6d338d442c093c70e3d0de,Mo-Su 08:00-21:00,Western Union,Q861042
-ee7af2ab7577767256e14a222fff622d,western_union,MICHELLONET GIULIA GABRIELLA,,Rimini,RIMINI,,IT,+39 0541 379153,https://location.westernunion.com/it/rimini/rimini/ee7af2ab7577767256e14a222fff622d,Mo-Su 08:30-22:30,Western Union,Q861042
+R564,apple,Apple Le Befane,,Rimini,Rimini,47924,IT,+39 0541 181 3200,https://www.apple.com/it/retail/lebefane,Mo-Su 09:00-21:00,Apple,Q421253
+4824,carrefour_it,Carrefour Express VIALE LEONARDO DA VINCI 58 - RIMINI (RN),,RIMINI,RN,47924,IT,,https://www.carrefour.it/punti-vendita/carrefour-express-rimini-viale-leonardo-da-vinci-58-4824.html,"Mo-Fr 07:00-13:00,15:00-19:00; Sa 07:00-13:00",Carrefour Express,Q2940190
+144388,conad_it,Conad City,"VIA BIDENTE 1, 47924 RIMINI",,RN,47924,IT,+39 0541 394398,https://www.conad.it/ricerca-negozi/conad-city-via-bidente-1-47924-rimini--008063,Mo-Sa 07:30-20:00; Su 08:30-13:00,Conad City,Q57543102
+144234,conad_it,Spazio Conad,"VIA CADUTI DI NASSIRIYA 20, 47924 RIMINI",,RN,47924,IT,+39 0541 769611,https://www.conad.it/ricerca-negozi/spazio-conad-via-caduti-di-nassiriya-20-47924-rimini--006886,Mo-Su 08:00-21:00,Spazio Conad,Q118130063
+144172,conad_it,,"VIA CADUTI DI NASSIRIYA 20, 47924 RIMINI",,RN,47924,IT,+39 0541 769611,https://www.conad.it/ricerca-negozi/pet-store-conad-via-caduti-di-nassiriya-20-47924-rimini--050168,Mo-Su 08:00-21:00,Petstore,
+140388,conad_it,Conad City,"VIA GIAIME PINTOR 7/A, 47924 RIMINI",,RN,47924,IT,+39 0541 383617,https://www.conad.it/ricerca-negozi/conad-city-via-giaime-pintor-7-a-47924-rimini--001438,Mo-Sa 07:30-20:00; Su 08:30-20:00,Conad City,Q57543102
+1504,gamestop_it,RIMINI,,Rimini SUD,RN,47924,IT,+39 0541 144 5051,,Mo-Su 09:00-21:00,GameStop,Q202210
+67819111,moneygram,TABACCHERIA MILLENIUM,,RIMINI,RN,47924,IT,+39 0541 384109,,Mo-Sa 07:30-19:45; Su 09:00-13:00,MoneyGram,Q1944412
+69950476,moneygram,MICHELLONET GIULIA GABRIELLA,,RIMINI,RN,47924,IT,+39 0541 379153,,Mo-Su 07:00-23:00,MoneyGram,Q1944412
+00PV004708,q8_italia,Q8,,RIMINI,RN,47924,IT,,,,Q8,Q1634762
+264-24114,skoda,REGGINI S.P.A.,,,RN,47924,IT,,,,Skoda,Q29637
+https://negozi.tigota.it/16027-rimini,tigota_it,Tigotà,,Rimini,Rimini,47924,IT,+39 0541 377468,https://negozi.tigota.it/16027-rimini,"Mo-Sa 08:30-20:00; Su 09:00-13:00,15:00-19:00",Tigotà,Q107464330
+,visa,,,GAIOFANA,RN,47924,IT,,,,,
+,visa,,,MIRAMARE DI RIMINI,RN,47924,IT,,,,,
+,visa,,,BELLARIVA,RN,47924,IT,,,,,
+7661d291c56d410137c69e2eff278ada,western_union,PALTE IN ANTONELLI ALTEA,,Rimini,RIMINI,47924,IT,+39 0541 393174,https://location.westernunion.com/it/rimini/rimini/7661d291c56d410137c69e2eff278ada,Mo-Sa 07:00-20:00,Western Union,Q861042
+ba9397b88a4945c2205da9199042c2ee,western_union,TONI FABRIZIO,,Rimini,RIMINI,47924,IT,+39 0541 389257,https://location.westernunion.com/it/rimini/rimini/ba9397b88a4945c2205da9199042c2ee,Mo-Fr 08:30-19:00; Sa 08:30-11:30,Western Union,Q861042
+29ba07436adba2f100cc051654b66493,western_union,TABACCHERIA MILLENIUM,,Rimini,RIMINI,47924,IT,+39 0541 384109,https://location.westernunion.com/it/rimini/rimini/29ba07436adba2f100cc051654b66493,Mo-Sa 07:30-19:30; Su 08:00-13:00,Western Union,Q861042
+93fc6766a5af8530d68070cf046fb57e,western_union,BAR TABACCHI CARAMIA DI CARAMIA FRANCO,,Rimini,RIMINI,47924,IT,+39 0541 383427,https://location.westernunion.com/it/rimini/rimini/93fc6766a5af8530d68070cf046fb57e,Mo 08:00-23:00; Tu-Sa 06:30-23:00; Su 06:30-24:00,Western Union,Q861042
+dc9f088206a316ee41af04f8bdd0d7b8,western_union,CALEGARI ADELE CRISTINA,,Rimini,RIMINI,47924,IT,+39 0541 371056,https://location.westernunion.com/it/rimini/rimini/dc9f088206a316ee41af04f8bdd0d7b8,Mo-Su 08:30-22:30,Western Union,Q861042
+f16650d79a6d338d442c093c70e3d0de,western_union,VANDI DAVIDE,,Rimini,RIMINI,47924,IT,+39 0541 376582,https://location.westernunion.com/it/rimini/rimini/f16650d79a6d338d442c093c70e3d0de,Mo-Su 08:00-21:00,Western Union,Q861042
+ee7af2ab7577767256e14a222fff622d,western_union,MICHELLONET GIULIA GABRIELLA,,Rimini,RIMINI,47924,IT,+39 0541 379153,https://location.westernunion.com/it/rimini/rimini/ee7af2ab7577767256e14a222fff622d,Mo-Su 08:30-22:30,Western Union,Q861042

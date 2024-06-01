@@ -1,8 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1382366,usps,SOUTHINGTON,,SOUTHINGTON,OH,,US,+1 330-898-6788,,"Mo-Fr 08:30-12:00,13:00-16:00; Sa 08:30-12:00",United States Postal Service,Q668687
-4447000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2870 OAKWOOD AVE,SOUTHINGTON,OH,,US,,,,United States Postal Service,Q668687
-4447000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3307 STATE ROUTE 534,SOUTHINGTON,OH,,US,,,,United States Postal Service,Q668687
-4447000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3307 STATE ROUTE 534,SOUTHINGTON,OH,,US,,,,United States Postal Service,Q668687
-4447000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3307 STATE ROUTE 534,SOUTHINGTON,OH,,US,,,,United States Postal Service,Q668687
-,visa,,,SOUTHINGTON,OH,,US,,,,,
-,visa,,,SOUTHINGTON,OH,,US,,,,,
+18552,dollar_general,Dollar General,,Southington,OH,44470,US,+1 330-647-6084,https://www.dollargeneral.com/store-directory/oh/southington/18552,Mo-Su 08:00-22:00,Dollar General,Q145168
+1382366,usps,SOUTHINGTON,,SOUTHINGTON,OH,44470,US,+1 330-898-6788,,"Mo-Fr 08:30-12:00,13:00-16:00; Sa 08:30-12:00",United States Postal Service,Q668687
+4447000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2870 OAKWOOD AVE,SOUTHINGTON,OH,44470,US,,,,United States Postal Service,Q668687
+4447000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3307 STATE ROUTE 534,SOUTHINGTON,OH,44470,US,,,,United States Postal Service,Q668687
+4447000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3307 STATE ROUTE 534,SOUTHINGTON,OH,44470,US,,,,United States Postal Service,Q668687
+4447000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3307 STATE ROUTE 534,SOUTHINGTON,OH,44470,US,,,,United States Postal Service,Q668687
+,visa,,,SOUTHINGTON,OH,44470,US,,,,,
+,visa,,,SOUTHINGTON,OH,44470,US,,,,,
+b73003400f3e1656faaa5d050b1b6459,western_union,DOLLAR GENERAL #18552,,Southington,OH,44470,US,+1 330-647-6084,https://location.westernunion.com/us/oh/southington/b73003400f3e1656faaa5d050b1b6459,Mo-Su 08:00-22:00,Western Union,Q861042

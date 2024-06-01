@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-35846_1,bmw_group,GUEUDET 1880 SAINT MERRI AMIENS,,RIVERY,FRANCE,,FR,+33 3 22 33 77 44,http://partenaire.bmw.fr/saint-merri-amiens,,BMW,Q26678
-GS0005420,mercedes_benz,TECHSTAR SAS BY AUTOSPHERE,,RIVERY,Hauts-de-France,,FR,+33 3 22 70 02 80,https://www.techstar.mercedes-benz.fr,"Mo-Fr 08:00-12:00,14:00-19:00; Sa 09:00-12:00,14:00-18:00",Mercedes-Benz,Q36008
-995-02270,skoda,PREMIUM PICARDIE,,,HDF,,FR,,,,Skoda,Q29637
+35846_1,bmw_group,GUEUDET 1880 SAINT MERRI AMIENS,,RIVERY,FRANCE,80136,FR,+33 3 22 33 77 44,http://partenaire.bmw.fr/saint-merri-amiens,,BMW,Q26678
+GS0005420,mercedes_benz,TECHSTAR SAS BY AUTOSPHERE,,RIVERY,Hauts-de-France,80136,FR,+33 3 22 70 02 80,https://www.techstar.mercedes-benz.fr,"Mo-Fr 08:00-12:00,14:00-19:00; Sa 09:00-12:00,14:00-18:00",Mercedes-Benz,Q36008
+995-02270,skoda,PREMIUM PICARDIE,,,HDF,80136,FR,,,,Skoda,Q29637

@@ -1,40 +1,40 @@
 City,Place Name,Zipcode,Name
-unknown,ionity,,unknown,Sormas
-Nagykanizsa,kfc_amrest,,unknown,KFC Nagykanizsa DT
-Zalaegerszeg,kfc_amrest,,unknown,KFC Zalaegerszeg DT
-Zalaegerszeg,mercedes_benz,,unknown,Pappas Auto Magyarország Kft.
-Keszthely,penny,,unknown,PENNY
-Zalaegerszeg,penny,,unknown,PENNY
-Keszthely II.,penny,,unknown,PENNY
-Nagykanizsa Ii.,penny,,unknown,PENNY
-Zalaegerszeg II.,penny,,unknown,PENNY
-Zalaszentgrót,penny,,unknown,PENNY
-Lenti,penny,,unknown,PENNY
-Nagykanizsa,penny,,unknown,PENNY
-unknown,pepco,,unknown,Pepco
-ZALAEGERSZEG,shell,,unknown,ZALAEGERSZEG II.
-KESZTHELY,shell,,unknown,KESZTHELY II 578
-NAGYKANIZSA,shell,,unknown,EV TESCO NAGYKANIZSA
-unknown,skoda,,unknown,Spirit Auto
-LETENYE,visa,,unknown,unknown
-NAGYKANIZSA,visa,,unknown,unknown
-ZALAKAROS,visa,,unknown,unknown
-PACSA,visa,,unknown,unknown
-ZALALÖVŐ,visa,,unknown,unknown
-ZALAEGERSZEG,visa,,unknown,unknown
-KESZTHELY,visa,,unknown,unknown
-HÉVÍZ,visa,,unknown,unknown
-CSERSZEGTOMAJ,visa,,unknown,unknown
-ZALASZENTGRÓT,visa,,unknown,unknown
-LENTI,visa,,unknown,unknown
-Zalaszentgrot,western_union,,unknown,MAGYAR POSTA ZRT
-Keszthely,western_union,,unknown,MAGYAR POSTA ZRT
-Heviz,western_union,,unknown,MAGYAR POSTA ZRT
-Zalaegerszeg,western_union,,unknown,MAGYAR POSTA ZRT
-Pacsa,western_union,,unknown,MAGYAR POSTA ZRT
-Zalakaros,western_union,,unknown,MAGYAR POSTA ZRT
-Lenti,western_union,,unknown,MAGYAR POSTA ZRT
-Nagykanizsa,western_union,,unknown,EXCLUSIVE CHANGE ZRT E701
-Paka,western_union,,unknown,MAGYAR POSTA ZRT
-Becsehely,western_union,,unknown,MAGYAR POSTA ZRT
-Letenye,western_union,,unknown,MAGYAR POSTA ZRT
+unknown,ionity,unknown,Sormas
+Nagykanizsa,kfc_amrest,"=""8800""",KFC Nagykanizsa DT
+Zalaegerszeg,kfc_amrest,"=""8900""",KFC Zalaegerszeg DT
+Zalaegerszeg,mercedes_benz,"=""8900""",Pappas Auto Magyarország Kft.
+Keszthely,penny,"=""8360""",PENNY
+Zalaegerszeg,penny,"=""8900""",PENNY
+Keszthely II.,penny,"=""8360""",PENNY
+Nagykanizsa Ii.,penny,"=""8800""",PENNY
+Zalaegerszeg II.,penny,"=""8900""",PENNY
+Zalaszentgrót,penny,"=""8790""",PENNY
+Lenti,penny,"=""8960""",PENNY
+Nagykanizsa,penny,"=""8800""",PENNY
+unknown,pepco,unknown,Pepco
+ZALAEGERSZEG,shell,"=""8900""",ZALAEGERSZEG II.
+KESZTHELY,shell,"=""8360""",KESZTHELY II 578
+NAGYKANIZSA,shell,"=""8800""",EV TESCO NAGYKANIZSA
+unknown,skoda,"=""8900""",Spirit Auto
+LETENYE,visa,"=""8868""",unknown
+NAGYKANIZSA,visa,"=""8800""",unknown
+ZALAKAROS,visa,"=""8749""",unknown
+PACSA,visa,"=""8761""",unknown
+ZALALÖVŐ,visa,"=""8999""",unknown
+ZALAEGERSZEG,visa,"=""8900""",unknown
+KESZTHELY,visa,"=""8360""",unknown
+HÉVÍZ,visa,"=""8380""",unknown
+CSERSZEGTOMAJ,visa,"=""8372""",unknown
+ZALASZENTGRÓT,visa,"=""8790""",unknown
+LENTI,visa,"=""8960""",unknown
+Zalaszentgrot,western_union,"=""8790""",MAGYAR POSTA ZRT
+Keszthely,western_union,"=""8360""",MAGYAR POSTA ZRT
+Heviz,western_union,"=""8381""",MAGYAR POSTA ZRT
+Zalaegerszeg,western_union,"=""8900""",MAGYAR POSTA ZRT
+Pacsa,western_union,"=""8761""",MAGYAR POSTA ZRT
+Zalakaros,western_union,"=""8749""",MAGYAR POSTA ZRT
+Lenti,western_union,"=""8961""",MAGYAR POSTA ZRT
+Nagykanizsa,western_union,"=""8800""",EXCLUSIVE CHANGE ZRT E701
+Paka,western_union,"=""8956""",MAGYAR POSTA ZRT
+Becsehely,western_union,"=""8866""",MAGYAR POSTA ZRT
+Letenye,western_union,"=""8868""",MAGYAR POSTA ZRT

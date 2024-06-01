@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-246,ag_warehouse_au,North Central Fertiliser Depot,,Katunga,Victoria,,AU,+61 3 5864 6060,,Mo-Fr 08:00-17:00,AG Warehouse,Q119261591
-RED0009972,australia_post_au,,,KATUNGA,VIC,,AU,,,,Australia Post,Q1142936
-335548_PO,australia_post_au,KATUNGA LPO,,KATUNGA,VIC,,AU,+61 3 5864 6328,,,Australia Post,Q1142936
-229c70f4fb44fee7fa98ebff09c9f7a7,western_union,AUSTRALIA POST,,Katunga,VIC,,AU,+61 1800 501 500,https://location.westernunion.com/au/vic/katunga/229c70f4fb44fee7fa98ebff09c9f7a7,Mo-Fr 07:30-17:30; Sa 08:30-12:00,Western Union,Q861042
+246,ag_warehouse_au,North Central Fertiliser Depot,,Katunga,Victoria,3640,AU,+61 3 5864 6060,,Mo-Fr 08:00-17:00,AG Warehouse,Q119261591
+RED0009972,australia_post_au,,,KATUNGA,VIC,3640,AU,,,,Australia Post,Q1142936
+335548_PO,australia_post_au,KATUNGA LPO,,KATUNGA,VIC,3640,AU,+61 3 5864 6328,,,Australia Post,Q1142936
+229c70f4fb44fee7fa98ebff09c9f7a7,western_union,AUSTRALIA POST,,Katunga,VIC,3640,AU,+61 1800 501 500,https://location.westernunion.com/au/vic/katunga/229c70f4fb44fee7fa98ebff09c9f7a7,Mo-Fr 07:30-17:30; Sa 08:30-12:00,Western Union,Q861042

@@ -1,7 +1,7 @@
 City,Place Name,Zipcode,Name
-Miyazaki,audi,880-0056 Miyazaki MIYAZAKI Miyazaki Jingu Higashi 3-1-38,unknown,Audi Miyazaki
-Miyazaki,avis,,unknown,null Miyazaki Airport
-Miyazaki City,avis,,unknown,null Miyazaki City
-"Miyazaki-city,",bmw_group,,unknown,"K.K. Idex Bayern Motors, Miyazaki-C huo"
-Miyagi,hugo_boss,,unknown,BOSS Menswear Shop
-Shimorenjaku,orangetheory_fitness,,unknown,Mitaka
+Miyazaki,audi,"=""880-0056""",Audi Miyazaki
+Miyazaki,avis,"=""880-0912""",null Miyazaki Airport
+Miyazaki City,avis,"=""880-0801""",null Miyazaki City
+"Miyazaki-city,",bmw_group,"=""880-0036""","K.K. Idex Bayern Motors, Miyazaki-C huo"
+Miyagi,hugo_boss,"=""980-0811""",BOSS Menswear Shop
+Shimorenjaku,orangetheory_fitness,"=""181-0013""",Mitaka

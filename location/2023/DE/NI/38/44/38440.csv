@@ -1,10 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DE200850,adidas,"adidas Outlet Store Wolfsburg, Designer Outlets",,Wolfsburg,NI,,DE,+49 5361 6542800,https://www.adidas.co.uk/storefront/DE200850-wolfsburg-an-der-vorburg-1-adidas-outlet-store-wolfsburg-designer-outlets,,Adidas,Q3895
-DE518399,adidas,"adidas Outlet Store Wolfsburg, Designer Outlets",,Wolfsburg,NI,,DE,+49 5361 6542800,https://www.adidas.co.uk/storefront/DE518399-wolfsburg-an-der-vorburg-1-adidas-outlet-store-wolfsburg-designer-outlets,,Adidas,Q3895
-DEUA22594,audi,Audi Zentrum Wolfsburg GmbH,"Heinrich-Nordhoff-Straße 129, 38440 Wolfsburg",Wolfsburg,Lower Saxony,,DE,+49 5361 20430,,,Audi,Q23317
-https://www.mediamarkt.de/de/store/wolfsburg-city-66,media_markt_de,MediaMarkt Wolfsburg-City,,Wolfsburg,NI,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/wolfsburg-city-66,Mo-Sa 09:30-20:00,MediaMarkt,Q2381223
-220,nordsee,NORDSEE Wolfsburg City Galerie,,Wolfsburg,Lower Saxony,,DE,+49 5361 861965,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Wolfsburg%20City%20Galerie-220,Mo-Fr 09:30-18:00; Sa 09:30-19:00,Nordsee,Q74866
-315,nordsee,NORDSEE Wolfsburg Porschestraße,,Wolfsburg,Lower Saxony,,DE,+49 5361 12689,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Wolfsburg%20Porschestra%C3%9Fe-315,Mo-Fr 09:30-17:00; Sa 09:30-16:30,Nordsee,Q74866
-3180,orlen,STAR Tankstelle 364,,Wolfsburg,Lower Saxony,,DE,+49 5361 12927,,,star,Q109930371
-1018639,starbucks_eu,Wolfsburg FOC,"An der Vorburg, 38440 Wolfsburg",Wolfsburg,Lower Saxony,,DE,+49 5361 5578921,,,Starbucks,Q37158
-https://restaurants.subway.com/#14927304,subway,Subway,,Wolfsburg,NI,,DE,+49 5361 8463946,https://restaurants.subway.com/de/deutschland/ni/wolfsburg/porschestraße-21a,Mo-Th 09:00-22:00; Fr-Sa 09:00-23:00; Su 09:00-22:00,Subway,Q244457
+DE200850,adidas,"adidas Outlet Store Wolfsburg, Designer Outlets",,Wolfsburg,NI,38440,DE,+49 5361 6542800,https://www.adidas.co.uk/storefront/DE200850-wolfsburg-an-der-vorburg-1-adidas-outlet-store-wolfsburg-designer-outlets,,Adidas,Q3895
+DE518399,adidas,"adidas Outlet Store Wolfsburg, Designer Outlets",,Wolfsburg,NI,38440,DE,+49 5361 6542800,https://www.adidas.co.uk/storefront/DE518399-wolfsburg-an-der-vorburg-1-adidas-outlet-store-wolfsburg-designer-outlets,,Adidas,Q3895
+DEUA22594,audi,Audi Zentrum Wolfsburg GmbH,"Heinrich-Nordhoff-Straße 129, 38440 Wolfsburg",Wolfsburg,Lower Saxony,38440,DE,+49 5361 20430,,,Audi,Q23317
+https://www.mediamarkt.de/de/store/wolfsburg-city-66,media_markt_de,MediaMarkt Wolfsburg-City,,Wolfsburg,NI,38440,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/wolfsburg-city-66,Mo-Sa 09:30-20:00,MediaMarkt,Q2381223
+220,nordsee,NORDSEE Wolfsburg City Galerie,,Wolfsburg,Lower Saxony,38440,DE,+49 5361 861965,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Wolfsburg%20City%20Galerie-220,Mo-Fr 09:30-18:00; Sa 09:30-19:00,Nordsee,Q74866
+315,nordsee,NORDSEE Wolfsburg Porschestraße,,Wolfsburg,Lower Saxony,38440,DE,+49 5361 12689,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Wolfsburg%20Porschestra%C3%9Fe-315,Mo-Fr 09:30-17:00; Sa 09:30-16:30,Nordsee,Q74866
+3180,orlen,STAR Tankstelle 364,,Wolfsburg,Lower Saxony,38440,DE,+49 5361 12927,,,star,Q109930371
+1018639,starbucks_eu,Wolfsburg FOC,"An der Vorburg, 38440 Wolfsburg",Wolfsburg,Lower Saxony,38440,DE,+49 5361 5578921,,,Starbucks,Q37158
+https://restaurants.subway.com/#14927304,subway,Subway,,Wolfsburg,NI,38440,DE,+49 5361 8463946,https://restaurants.subway.com/de/deutschland/ni/wolfsburg/porschestraße-21a,Mo-Th 09:00-22:00; Fr-Sa 09:00-23:00; Su 09:00-22:00,Subway,Q244457

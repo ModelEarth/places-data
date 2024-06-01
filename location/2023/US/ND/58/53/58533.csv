@@ -1,8 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-220829,bluerhino,Dollar General #19886,,ELGIN,ND,,US,+1 701-557-0233,,,Blue Rhino,Q65681213
-1362269,usps,ELGIN,,ELGIN,ND,,US,+1 701-584-2922,,"Mo-Fr 08:00-11:30,12:00-14:30; Sa 08:00-09:15",United States Postal Service,Q668687
-5853300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,213 N MAIN ST,ELGIN,ND,,US,,,,United States Postal Service,Q668687
-5853300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,213 N MAIN ST,ELGIN,ND,,US,,,,United States Postal Service,Q668687
-,visa,,,ELGIN,ND,,US,,,,,
-,visa,,,ELGIN,ND,,US,,,,,
-,visa,,,ELGIN,ND,,US,,,,,
+220829,bluerhino,Dollar General #19886,,ELGIN,ND,58533,US,+1 701-557-0233,,,Blue Rhino,Q65681213
+19886,dollar_general,Dollar General,,Elgin,ND,58533,US,+1 701-557-0233,https://www.dollargeneral.com/store-directory/nd/elgin/19886,Mo-Su 08:00-22:00,Dollar General,Q145168
+71,true_value_us,Elgin True Value,,Elgin,ND,58533,US,+1 701-584-2802,http://www.truevalue.com/elgin,,True Value,Q7847545
+1362269,usps,ELGIN,,ELGIN,ND,58533,US,+1 701-584-2922,,"Mo-Fr 08:00-11:30,12:00-14:30; Sa 08:00-09:15",United States Postal Service,Q668687
+5853300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,213 N MAIN ST,ELGIN,ND,58533,US,,,,United States Postal Service,Q668687
+5853300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,213 N MAIN ST,ELGIN,ND,58533,US,,,,United States Postal Service,Q668687
+,visa,,,ELGIN,ND,58533,US,,,,,
+,visa,,,ELGIN,ND,58533,US,,,,,
+,visa,,,ELGIN,ND,58533,US,,,,,
+2ffbd87a26baacc200b67ae8c88e29ad,western_union,DOLLAR GENERAL #19886,,Elgin,ND,58533,US,+1 701-557-0233,https://location.westernunion.com/us/nd/elgin/2ffbd87a26baacc200b67ae8c88e29ad,Mo-Su 08:00-22:00,Western Union,Q861042

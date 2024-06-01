@@ -1,204 +1,198 @@
 City,Place Name,Zipcode,Name
-Tokyo,adidas,,unknown,adidas Golf Concept Store Tokyo
-東京都,adidas,,unknown,"Originals Flagship Store Tokyo, Jingumae, Shibuya"
-立川市,adidas,,unknown,adidas Originals Store Tachikawa
-武蔵野市,adidas,,unknown,adidas Store Musashino-shi
-八王子市,adidas,,unknown,adidas Outlet Store Hachioji
-Urayasu,audi,279-0042 Chiba ICHIKAWA/FUNABASHI Urayasu Higashino 3-9-22,unknown,Audi Approved Automobile Urayasu
-Setagaya,audi,158-0082 Tokyo SETAGAYA/OTA Setagaya Todoroki 2-6-2,unknown,Audi Approved Automobile Setagaya
-Setagaya,audi,158-0086 Tokyo SETAGAYA/OTA Setagaya Oyamadai 2-30-8,unknown,Audi Setagaya
-Suginami,audi,168-0072 Tokyo SUGINAMI Suginami Takaido Higashi 3-36-32,unknown,Audi Suginami
-Minato,audi,105-8575 Tokyo MINATO/SHIBUYA/SHINAGAWA (Share) Minato Shibaura 1-6-38,unknown,Audi Shibaura
-Meguro,audi,152-0002 Tokyo MINATO/SHIBUYA/SHINAGAWA (Share) Meguro Megurohoncho 2-16-21,unknown,Audi Meguro
-Koto,audi,135-0061 Tokyo EDOGAWA/ADACHI/KOUTOU (Share) Koto Toyosu 1-2-38,unknown,Audi Toyosu
-Koto,audi,135-0063 Tokyo EDOGAWA/ADACHI/KOUTOU (Share) Koto Ariake 1-3-20,unknown,Audi Approved Automobile Ariake
-Edogawa,audi,132-0023 Tokyo EDOGAWA/ADACHI/KOUTOU (Share) Edogawa Nishi Ichinoe 1-9-8,unknown,Audi Edogawa
-Toshima,audi,171-0043 Tokyo TOSHIMA Toshima Kanamecho 3-31-3,unknown,Audi Ikebukuro
-Chofu,audi,182-0006 Tokyo MITAKA/CHOFU/FUCHU Chofu Nishi Tsutsujigaoka 1-1-1,unknown,Audi Chofu
-Chofu,audi,182-0011 Tokyo MITAKA/CHOFU/FUCHU Chofu Jindaijikitamachi 3-23-1,unknown,Audi Approved Automobile Chofu
-Hino,audi,191-0024 Tokyo Hino Manganji 4-30-1,unknown,Audi Hachioji
-Kodaira,audi,187-0001 Tokyo NISHI TOKYO Kodaira Onumacho 3-13-9,unknown,Audi Nishi Tokyo
-Tachikawa,audi,190-0011 Tokyo TACHIKAWA Tachikawa Takamatsucho 2-39-20,unknown,Audi Tachikawa
-Chiyoda,audi,102-0094 Tokyo Chiyoda Kioicho Chiyoda-ku 4-3,unknown,Audi City Kioicho
-Yokohama,audi,225-0024 Kanagawa AOBA/MIDORI Yokohama Ichigaocho Aoba-ku 517-17,unknown,Audi Yokohama Aoba
-Yokohama,audi,224-0015 Kanagawa MIYAMAE/MIDORI Yokohama Ushikubonishi Tsuzuki-ku 2-5-9,unknown,Audi Approved Automobile Yokohama Aoba
-Yamato,audi,242-0001 Kanagawa YAMATO/ATSUGHI Yamato Shimotsuruma 61-1,unknown,Audi Atsugi
-Sagamihara,audi,252-0234 kanagawa SAGAMIHARA/MACHIDA Sagamihara Kyowa Naka-ku 3-11-5,unknown,Audi Sagamihara
-Sagamihara,audi,252-0234 kanagawa KANAGAWA/SAGAMIHARA Sagamihara Kyowa Chuo-ku 3-11-5,unknown,Audi Approved Automobile Sagamihara
-Kawasaki,audi,216-0005 Kanagawa MIYAMAE/TAKATSU Kawasaki Tsuchihashi Miyamae-ku 4-14-1,unknown,Audi Tomei Kawasaki
-東京都武蔵村山市,aveda,,unknown,ASTA AVEDA イオンむさし村山店
-武蔵野市,aveda,,unknown,TOKYU KICHIJOJI
-Tokyo,avis,,unknown,null Tokyo Airport
-Tokyo Narita,avis,,unknown,null Tokyo Narita Airport
-Kitakyushu,avis,,unknown,null Kitakyushu
-Izumisano city,avis,,unknown,null Izumisano city
-Osaka,avis,,unknown,null Osaka Airport
-Hachioji-city,bmw_group,,unknown,Y.K. Kokubo Motors / M. Hachioji Motorrad Hachioji
-"Toshima-ku,",bmw_group,,unknown,"K.K. Autoplatz, MINI Ikebukuro"
-"Suginami-ku,",bmw_group,,unknown,"K.K. ALC Motoren Tokyo, BMW Premium Selection Suginami"
-Adachi-ku,bmw_group,,unknown,"Sojitz Auto Group Tokyo K.K, Adachi"
-Koto-ku,bmw_group,,unknown,K.K.Techno Koshida / M.Tokyo-Bay Motorrad Tokyo-Bay
-Minato-ku,bmw_group,,unknown,"BMW Tokyo Corp., BMW Aoyama Square"
-Meguro-ku,bmw_group,,unknown,"K.K. ABE MOTORS, Meguro Showroom / MINI Meguro"
-"Machida-city,",bmw_group,,unknown,"K.K. Motoren Tomei-Yokohama, Tomei- Yokohama/MINI Tomei-Yokohama"
-"Higashiyamato-city,",bmw_group,,unknown,"K.K. Motoren Toto, BPS Higashi-Yama to"
-"Fuchu-city,",bmw_group,,unknown,"K.K. Murauchi Gaisha Center, MINI F uchu"
-"Edogawa-ku,",bmw_group,,unknown,"Sojitz Auto Group Tokyo K.K., MINI Edogawa"
-Chuo-ku,bmw_group,,unknown,"BMW Tokyo Corp., Kachidoki Service/ BPS Kachidoki/MINI NEXT Kachidoki"
-"Minato-ku,",bmw_group,,unknown,"BMW Tokyo Corp., MINI Roppongi"
-Shinagawa-ku,bmw_group,,unknown,"K.K. ABE MOTORS, BMW Premium Select ion Shinagawa/MINI NEXT Shinagawa"
-"Hachioji-city,",bmw_group,,unknown,"K.K. Murauchi Gaisha Center, MINI Hachioji"
-"Kunitachi-city,",bmw_group,,unknown,"K.K. Murauchi Gaisha Center, Kunita chi/BPS Kunitachi"
-Ota-ku,bmw_group,,unknown,"Nicole Cars LLC, Ota"
-Shinagwa-ku,bmw_group,,unknown,"K.K. ABE MOTORS, Shinagawa Showroom"
-Setagaya-ku,bmw_group,,unknown,K.K. Motoren Saitama/ M. Setagaya Motorrad Setagaya
-"Setagaya-ku,",bmw_group,,unknown,"YANASE Bayern Motors K.K., Setagaya"
-Kita-ku,bmw_group,,unknown,K.K. Motoren Saitama/ M. Asukayama Motorrad Asukayama
-"Komae-city,",bmw_group,,unknown,"K.K. Murauchi Gaisha Center, MINI N EXT Komae"
-"Higashikurume-city,",bmw_group,,unknown,"K.K. Motoren Toto, Nishi-Tokyo HQ"
-"Kodaira-city,",bmw_group,,unknown,"K.K. Motoren Toto, MINI NEXT Nishi- Tokyo"
-"Nerima-ku,",bmw_group,,unknown,"K.K. Autoplatz, MINI NEXT Nerima"
-Shibuya-ku,bmw_group,,unknown,"K.K. ALC Motoren Tokyo, Sasazuka Wo rkshop"
-"Chofu-city,",bmw_group,,unknown,"K.K. Motoren Tomei-Yokohama, Chofu / BMW Premium Selection Chofu"
-"Higashi-Kurume-city,",bmw_group,,unknown,"K.K. Motoren Toto, MINI Nishi-Tokyo"
-Toshima-Ku,bmw_group,,unknown,"K.K. Autoplatz, Ikebukuro"
-"Ota-ku,",bmw_group,,unknown,"K.K. ABE MOTORS, MINI Ota"
-Suginami-ku,bmw_group,,unknown,K.K.Techno Koshida / M.Suginami Motorrad Suginami
-"Adachi-ku,",bmw_group,,unknown,"Sojitz Auto Group Tokyo K.K., MINI Kameari / MINI NEXT Kameari"
-"Shinjuku-ku,",bmw_group,,unknown,"WILLPLUS Motoren Corporation, MIN I Shinjuku/MINI NEXT Shinjuku"
-"Nakano-ku,",bmw_group,,unknown,"WILLPLUS Motoren Corporation, MIN I NEXT Nakano/MINI Shinjuku SC"
-Fuchu-city,bmw_group,,unknown,K.K. Arai Motors / A-big Motorrad A-big Motorrad
-"Siginami-ku,",bmw_group,,unknown,"K.K. ALC Motoren Tokyo, Suginami sh iten"
-Tokyo,botteg_aveneta,,unknown,Tokyo - Nihonbashi Mitsukoshi
-unknown,brewdog,Japan 〒106-0032 Tokyo Minato City Roppongi 5 Chome−3−2 齋藤ビル 1F,unknown,Roppongi
-unknown,google_offices,"Roppongi Hills Mori Tower
-6-10-1 Roppongi
-Minato-ku Tokyo 106-6126
-Japan",unknown,Tokyo - RPG
-unknown,google_offices,"Shibuya Stream
-3-21-3 Shibuya
-Shibuya-ku Tokyo 150-0002
-Japan",unknown,Tokyo - STRM
-TOKYO,g_star_raw,,unknown,Ikebukuro PARCO
-KOBE,g_star_raw,,unknown,Kobe
-unknown,hilton,135-8625 Tokyo 1-9-1 Daiba Minato-ku Japan,unknown,Hilton Tokyo Odaiba
-unknown,hilton,160-0023 Shinjuku-Ku 6-6-2 Nishi-Shinjuku Japan,unknown,Hilton Tokyo
-unknown,hooters,Ginza Nine 1-2F 8-5 Ginza Chuo-Ku Tokyo Japan,unknown,Hooters
-Tokyo,hugo_boss,,unknown,BOSS Menswear Shop
-unknown,jll,,unknown,Sanbancho Office
-unknown,meta,,unknown,Meta
-Azabujuban,orangetheory_fitness,,unknown,Azabujuban
-Higashikurume,orangetheory_fitness,,unknown,"Higashikurume, Japan"
-Hachioji,orangetheory_fitness,,unknown,Hachioji
-Koganei,orangetheory_fitness,,unknown,Musashikoganei
-Machida,orangetheory_fitness,,unknown,Machida
-Kanagawa,orangetheory_fitness,,unknown,Kannai
-Saitama City,orangetheory_fitness,,unknown,Omiya
-Toshima City,petit_bateau,,unknown,Petit Bateau Seibu Ikebukuro
-Shinjuku City,petit_bateau,,unknown,Petit Bateau Isetan Shinjuku
-Shibuya City,petit_bateau,,unknown,Petit Bateau Daikanyama
-Setagaya City,petit_bateau,,unknown,Petit Bateau Tamagawa Takashimaya
-Musashino,petit_bateau,,unknown,Petit Bateau Kichijoji
-Meguro City,petit_bateau,,unknown,Petit Bateau Jiyugaoka
-Chuo City,petit_bateau,,unknown,Petit Bateau Ginza
-Chiyoda City,petit_bateau,,unknown,Petit Bateau Daimaru Tokyo
-unknown,rains,,unknown,Rains Store Miyashita Park (Pop-up)
-unknown,shake_shack,3-5-1 Marunouchi Chiyoda-ku; Tokyo   Japan,unknown,"Tokyo, Tokyo International Forum"
-unknown,shake_shack,Ebisu Minami 1-6Shibuya-ku; Tokyo   Japan,unknown,"Tokyo, Ebisu"
-unknown,shake_shack,2-1-15 Kita Aoyama Minato-ku; Tokyo 107-0061  Japan,unknown,"Tokyo, Meiji Jingu Gaien"
-unknown,shake_shack,Futakotamagawa Takashimaya S.C.; 1st floor Marronnier Court 2-27-5 Tamagawa; Setagaya-ku Tokyo   Japan,unknown,"Tokyo, Futako Tamagawa"
-unknown,shake_shack,Tokyo Dome Gate 22 1-3-61; Kouraku Bunkyo-ku Tokyo   Japan,unknown,"Tokyo, Tokyo Dome"
-unknown,shake_shack,Roppongi Hills North Tower 1F; 6-2-31 Roppongi Minato-ku Tokyo   Japan,unknown,"Tokyo, Roppongi"
-unknown,shake_shack,Odakyu Southern Tower 2F; Shinjuku Southern Terrace 2-2-1 Yoyogi; Shibuya-ku Tokyo 151-8583  Japan,unknown,"Tokyo, Shinjuku"
-"Toshima-ku,",travelex,1F Livic Ono Bldg. 1-21-3 Nishiikebukuro Toshima-ku 171-0021,unknown,IKEBUKURO NISHIGUCHI
-Toshima-ku,travelex,〒171-0022 c/o JR East Ikebukuro Station 1-28-2 Minami Ikebukuro Toshima-ku Tokyo,unknown,Viewcard Currency Exchange Center JR Ikebukuro Station Branch
-Shinjuku-ku,travelex,Keio Shinjuku Sta. Nishiguchi Ticket Gate 1-1-4 Nishi Shinjuku Shinjuku-ku Tokyo 160-0023,unknown,Keio Shinjuku
-Shibuya-ku,travelex,c/o JR EAST Travel Service Center Next to JR Shinjuku Station New South Gate 5-24-55 Sendagaya Shibuya-ku 151-0051,unknown,Viewcard Currency Exchange Center JR Shinjuku Station New South Gate Branch
-"Shibuya-ku,",travelex,2F Shibuya Mark City East 1-12-3 Dogenzaka Shibuya-ku 150-0043,unknown,Shibuya Mark City
-"Shibuya-ku,",travelex,c/o Resona Bank 1F 2-20-11 Shibuya Shibuya-ku 150-0002,unknown,Shibuya
-Taito-Ku,travelex,Keisei Ueno Station 1-60 Ueno Koen Taito-Ku  110-0007,unknown,KEISEI UENO
-Chiyoda-Ku,travelex,1-1 Kanda  Hanaokacho Chiyoda-Ku 101-0028,unknown,AKIHABARA
-"Chiyoda-ku,",travelex,C/O JR EAST Travel Service Center JR Tokyo Station Marunouchi North Exit  1-9-1 Marunouchi Chiyoda-ku 100-0005,unknown,Tokyo Station JR EAST Travel Service Center
-"Minato-ku,",travelex,c/o Resona Bank 1F 1-16-4 Shimbashi Minato-ku 105-0004,unknown,Shimbashi
-"Taito-ku,",travelex,1F Asakusa Culture Tourism Center 2-18-9 Kaminarimon Taito-ku 111-0034,unknown,Asakusa
-"Yaesu, Chuo-ku",travelex,Yaesu Chikagai No2 Street  Yaesu Chikagai Middle No4 2-1  Yaesu Chiyoda-ku  104-0028,unknown,Yaechika
-"Minato-ku,",travelex,c/o JR East Shinagawa Station 3-26-27 Takanawa Minato-ku 108-0074,unknown,Viewcard Currency Exchange Center JR Shinagawa
-Chuo-ku,travelex,T-CAT 3F Hakozakicho42-1  Nihombashi  Chuo-ku  103-0015,unknown,T-CAT
-Tokyo,travelex,2F Keikyu Haneda Airport Int'l Terminal station 2-6-5 Haneda Airport Ota-ku Tokyo 144-0041,unknown,Haneda Airport Int’l Arrival Lobby
-Ota-ku,travelex,C/O Keikyu Haneda Airport International Terminal Station  2-6-5 3F Haneda Airport  Ota-ku  144-0041,unknown,HANEDA AIRPORT INTERNATIONAL TERMINAL STATION
-Ota-ku,travelex,3F Haneda International Terminal  Haneda Airport 2-6-5  Otaku  144-0041,unknown,HANEDA AIRPORT INT'L DEPARTURE GATE
-Otaku,travelex,Domestic Terminal 1  Haneda Airport 3-3-2  Otaku  144-0041,unknown,HANEDA DOMESTIC T1
-Ota-ku,travelex,3F 3-4-2 T2 Haneda Airport Ota-ku 144-0041,unknown,Haneda T2 A-side
-Ota-ku,travelex,3F Platform for Haneda Airport Terminal 2 Tokyo Monorail Haneda Airport International Terminal Station 2-6-5 Haneda Airport Ota-ku 144-0041,unknown,Viewcard Currency Exchange Center Tokyo Monorail Haneda Airport International Terminal Station Branch
-unknown,verve_coffee_roasters,1395 Yamanouchi Kamakura Kanagawa 247-0062,unknown,Verve Coffee Roasters
-unknown,verve_coffee_roasters,5-16-7 Roppongi Minatoku Tokyo 106-0032,unknown,Verve Coffee Roasters
-unknown,verve_coffee_roasters,NEWoMan Shinjuku 2F 5-24-55 Sendagaya Shibuya City Tokyo 151-0051,unknown,Verve Coffee Roasters
-KOKURAKITA-KU,visa,,unknown,unknown
-KARASUMA-NISHIIRU,visa,,unknown,unknown
-ZENGOCHO,visa,,unknown,unknown
-MUKOKUSAMACHO,visa,,unknown,unknown
-FUSSA-SHI,visa,,unknown,unknown
-AKISHIMA-SHI,visa,,unknown,unknown
-HACHIOJI-SHI,visa,,unknown,unknown
-TACHIKAWA-SHI,visa,,unknown,unknown
-HINO-SHI,visa,,unknown,unknown
-HIGASHIMURAYAMA-SHI,visa,,unknown,unknown
-KODAIRA-SHI,visa,,unknown,unknown
-KUNITACHI-SHI,visa,,unknown,unknown
-KOKUBUNJI-SHI,visa,,unknown,unknown
-TAMA-SHI,visa,,unknown,unknown
-FUCHU-SHI,visa,,unknown,unknown
-KOGANEI-SHI,visa,,unknown,unknown
-NISHITOKYO-SHI,visa,,unknown,unknown
-NERIMA-KU,visa,,unknown,unknown
-MUSASHINO-SHI,visa,,unknown,unknown
-MITAKA-SHI,visa,,unknown,unknown
-MACHIDA-SHI,visa,,unknown,unknown
-CHOFU-SHI,visa,,unknown,unknown
-ITABASHI-KU,visa,,unknown,unknown
-SUGINAMI-KU,visa,,unknown,unknown
-SETAGAYA-KU,visa,,unknown,unknown
-NAKANO-KU,visa,,unknown,unknown
-KITA-KU,visa,,unknown,unknown
-TOSHIMA-KU,visa,,unknown,unknown
-SHINJUKU-KU,visa,,unknown,unknown
-TOSHIMA,visa,,unknown,unknown
-SHIBUYA-KU,visa,,unknown,unknown
-SHINJUKU,visa,,unknown,unknown
-BUNKYO-KU,visa,,unknown,unknown
-ADACHI-KU,visa,,unknown,unknown
-MEGURO-KU,visa,,unknown,unknown
-MINATO-KU,visa,,unknown,unknown
-ARAKAWA-KU,visa,,unknown,unknown
-CHIYODA-KU,visa,,unknown,unknown
-OTA-KU,visa,,unknown,unknown
-TAITO-KU,visa,,unknown,unknown
-TAITO,visa,,unknown,unknown
-CHIYODA,visa,,unknown,unknown
-SHINAGAWA-KU,visa,,unknown,unknown
-KATSUSHIKA-KU,visa,,unknown,unknown
-CHUO-KU,visa,,unknown,unknown
-MINATO,visa,,unknown,unknown
-SUMIDA-KU,visa,,unknown,unknown
-KOTO-KU,visa,,unknown,unknown
-EDOGAWA-KU,visa,,unknown,unknown
-Kita Ku,western_union,,unknown,CE HORIFUNE
-Ota,western_union,,unknown,CE KAMATA
-Hachioji Shi,western_union,,unknown,JTA ST COUPON
-Shinjuku Ku,western_union,,unknown,N&P JAPAN CO LTD QS REMIT
-Hachioji,western_union,,unknown,SIEU THI VIET HACHIOJI
-Shinjuku,western_union,,unknown,N&P JAPAN CO LTD  QS REMIT
-Shiunjuku,western_union,,unknown,CE BANK TRANSFER
-Nakano,western_union,,unknown,GENKINYA
-Tachikawa Shi,western_union,,unknown,JTA J MARKET TACHIKAWA TEN
-Edogawa-ku,western_union,,unknown,BIG5
-Toshima Ku,western_union,,unknown,JTA C MARKET IKEBUKURO TOBU HOPE CENTER
-Ota-ku,western_union,,unknown,KADUSAYA PAWNSHOP
-Adachi Ku,western_union,,unknown,PAWN SHOP IKO
-Ota Ku,western_union,,unknown,JTA FUJI STAMP KAMATA TEN
-Machida Shi,western_union,,unknown,JTA J MARKET MACHIDAMARUI TEN
-Minato Ku,western_union,,unknown,SPEED MONEY TRANSFER ROPPONGI
-Setagaya,western_union,,unknown,KANTEI KYOKU SANGENJYAYA STORE
-Minato,western_union,,unknown,CAITORNIA ROPPONGI
-Chuo Ku,western_union,,unknown,JTA WORLD TICKET
-Sumida,western_union,,unknown,SPEED MONEY TRANSFER KINSHICHO
+Tokyo,adidas,"=""1060032""",adidas Golf Concept Store Tokyo
+東京都,adidas,"=""1500001""","Originals Flagship Store Tokyo, Jingumae, Shibuya"
+立川市,adidas,"=""1900015""",adidas Originals Store Tachikawa
+武蔵野市,adidas,"=""1800003""",adidas Store Musashino-shi
+八王子市,adidas,"=""1920364""",adidas Outlet Store Hachioji
+Urayasu,audi,"=""279-0042""",Audi Approved Automobile Urayasu
+Setagaya,audi,"=""158-0082""",Audi Approved Automobile Setagaya
+Setagaya,audi,"=""158-0086""",Audi Setagaya
+Suginami,audi,"=""168-0072""",Audi Suginami
+Minato,audi,"=""105-8575""",Audi Shibaura
+Meguro,audi,"=""152-0002""",Audi Meguro
+Koto,audi,"=""135-0061""",Audi Toyosu
+Koto,audi,"=""135-0063""",Audi Approved Automobile Ariake
+Edogawa,audi,"=""132-0023""",Audi Edogawa
+Toshima,audi,"=""171-0043""",Audi Ikebukuro
+Chofu,audi,"=""182-0006""",Audi Chofu
+Chofu,audi,"=""182-0011""",Audi Approved Automobile Chofu
+Hino,audi,"=""191-0024""",Audi Hachioji
+Kodaira,audi,"=""187-0001""",Audi Nishi Tokyo
+Tachikawa,audi,"=""190-0011""",Audi Tachikawa
+Chiyoda,audi,"=""102-0094""",Audi City Kioicho
+Yokohama,audi,"=""225-0024""",Audi Yokohama Aoba
+Yokohama,audi,"=""224-0015""",Audi Approved Automobile Yokohama Aoba
+Yamato,audi,"=""242-0001""",Audi Atsugi
+Sagamihara,audi,"=""252-0234""",Audi Sagamihara
+Sagamihara,audi,"=""252-0234""",Audi Approved Automobile Sagamihara
+Kawasaki,audi,"=""216-0005""",Audi Tomei Kawasaki
+東京都武蔵村山市,aveda,"=""208-0022""",ASTA AVEDA イオンむさし村山店
+武蔵野市,aveda,"=""180-8519""",TOKYU KICHIJOJI
+Tokyo,avis,"=""143-0003""",null Tokyo Airport
+Tokyo Narita,avis,"=""286-0121""",null Tokyo Narita Airport
+Kitakyushu,avis,"=""802-0001""",null Kitakyushu
+Izumisano city,avis,"=""589-0048""",null Izumisano city
+Osaka,avis,"=""560-0032""",null Osaka Airport
+Hachioji-city,bmw_group,"=""192-0063""",Y.K. Kokubo Motors / M. Hachioji Motorrad Hachioji
+"Toshima-ku,",bmw_group,"=""171-0043""","K.K. Autoplatz, MINI Ikebukuro"
+"Suginami-ku,",bmw_group,"=""168-0065""","K.K. ALC Motoren Tokyo, BMW Premium Selection Suginami"
+Adachi-ku,bmw_group,"=""120-0001""","Sojitz Auto Group Tokyo K.K, Adachi"
+Koto-ku,bmw_group,"=""135-0064""",K.K.Techno Koshida / M.Tokyo-Bay Motorrad Tokyo-Bay
+Minato-ku,bmw_group,"=""107-0061""","BMW Tokyo Corp., BMW Aoyama Square"
+Meguro-ku,bmw_group,"=""152-0022""","K.K. ABE MOTORS, Meguro Showroom / MINI Meguro"
+"Machida-city,",bmw_group,"=""194-0004""","K.K. Motoren Tomei-Yokohama, Tomei- Yokohama/MINI Tomei-Yokohama"
+"Higashiyamato-city,",bmw_group,"=""207-0004""","K.K. Motoren Toto, BPS Higashi-Yama to"
+"Fuchu-city,",bmw_group,"=""183-0006""","K.K. Murauchi Gaisha Center, MINI F uchu"
+"Edogawa-ku,",bmw_group,"=""134-0088""","Sojitz Auto Group Tokyo K.K., MINI Edogawa"
+Chuo-ku,bmw_group,"=""104-0054""","BMW Tokyo Corp., Kachidoki Service/ BPS Kachidoki/MINI NEXT Kachidoki"
+"Minato-ku,",bmw_group,"=""106-0032""","BMW Tokyo Corp., MINI Roppongi"
+Shinagawa-ku,bmw_group,"=""140-0002""","K.K. ABE MOTORS, BMW Premium Select ion Shinagawa/MINI NEXT Shinagawa"
+"Hachioji-city,",bmw_group,"=""192-0012""","K.K. Murauchi Gaisha Center, MINI Hachioji"
+"Kunitachi-city,",bmw_group,"=""186-0011""","K.K. Murauchi Gaisha Center, Kunita chi/BPS Kunitachi"
+Ota-ku,bmw_group,"=""143-0021""","Nicole Cars LLC, Ota"
+Shinagwa-ku,bmw_group,"=""140-0002""","K.K. ABE MOTORS, Shinagawa Showroom"
+Setagaya-ku,bmw_group,"=""157-0061""",K.K. Motoren Saitama/ M. Setagaya Motorrad Setagaya
+"Setagaya-ku,",bmw_group,"=""158-0098""","YANASE Bayern Motors K.K., Setagaya"
+Kita-ku,bmw_group,"=""114-0024""",K.K. Motoren Saitama/ M. Asukayama Motorrad Asukayama
+"Komae-city,",bmw_group,"=""201-0003""","K.K. Murauchi Gaisha Center, MINI N EXT Komae"
+"Higashikurume-city,",bmw_group,"=""203-0033""","K.K. Motoren Toto, Nishi-Tokyo HQ"
+"Kodaira-city,",bmw_group,"=""187-0002""","K.K. Motoren Toto, MINI NEXT Nishi- Tokyo"
+"Nerima-ku,",bmw_group,"=""177-0032""","K.K. Autoplatz, MINI NEXT Nerima"
+Shibuya-ku,bmw_group,"=""151-0073""","K.K. ALC Motoren Tokyo, Sasazuka Wo rkshop"
+"Chofu-city,",bmw_group,"=""182-0015""","K.K. Motoren Tomei-Yokohama, Chofu / BMW Premium Selection Chofu"
+"Higashi-Kurume-city,",bmw_group,"=""203-0034""","K.K. Motoren Toto, MINI Nishi-Tokyo"
+Toshima-Ku,bmw_group,"=""171-0043""","K.K. Autoplatz, Ikebukuro"
+"Ota-ku,",bmw_group,"=""145-0065""","K.K. ABE MOTORS, MINI Ota"
+Suginami-ku,bmw_group,"=""167-0034""",K.K.Techno Koshida / M.Suginami Motorrad Suginami
+"Adachi-ku,",bmw_group,"=""120-0002""","Sojitz Auto Group Tokyo K.K., MINI Kameari / MINI NEXT Kameari"
+"Shinjuku-ku,",bmw_group,"=""160-0023""","WILLPLUS Motoren Corporation, MIN I Shinjuku/MINI NEXT Shinjuku"
+"Nakano-ku,",bmw_group,"=""165-0023""","WILLPLUS Motoren Corporation, MIN I NEXT Nakano/MINI Shinjuku SC"
+Fuchu-city,bmw_group,"=""183-0005""",K.K. Arai Motors / A-big Motorrad A-big Motorrad
+"Siginami-ku,",bmw_group,"=""168-0065""","K.K. ALC Motoren Tokyo, Suginami sh iten"
+Tokyo,botteg_aveneta,"=""103-8001""",Tokyo - Nihonbashi Mitsukoshi
+unknown,brewdog,unknown,Roppongi
+unknown,google_offices,unknown,Tokyo - RPG
+unknown,google_offices,unknown,Tokyo - STRM
+TOKYO,g_star_raw,"=""171-8557""",Ikebukuro PARCO
+KOBE,g_star_raw,"=""650-0021""",Kobe
+unknown,hilton,"=""135-8625""",Hilton Tokyo Odaiba
+unknown,hilton,"=""160-0023""",Hilton Tokyo
+unknown,hooters,unknown,Hooters
+Tokyo,hugo_boss,"=""158-0094""",BOSS Menswear Shop
+unknown,jll,"=""102-0075""",Sanbancho Office
+unknown,meta,unknown,Meta
+Azabujuban,orangetheory_fitness,"=""106-0045""",Azabujuban
+Higashikurume,orangetheory_fitness,"=""203-0014""","Higashikurume, Japan"
+Hachioji,orangetheory_fitness,"=""192-0083""",Hachioji
+Koganei,orangetheory_fitness,"=""184-0004""",Musashikoganei
+Machida,orangetheory_fitness,"=""194-0022""",Machida
+Kanagawa,orangetheory_fitness,"=""231-0015""",Kannai
+Saitama City,orangetheory_fitness,"=""330-0802""",Omiya
+Toshima City,petit_bateau,"=""171-0022""",Petit Bateau Seibu Ikebukuro
+Shinjuku City,petit_bateau,"=""160-0022""",Petit Bateau Isetan Shinjuku
+Shibuya City,petit_bateau,"=""150-0033""",Petit Bateau Daikanyama
+Setagaya City,petit_bateau,"=""158-0094""",Petit Bateau Tamagawa Takashimaya
+Musashino,petit_bateau,"=""180-0004""",Petit Bateau Kichijoji
+Meguro City,petit_bateau,"=""152-0035""",Petit Bateau Jiyugaoka
+Chuo City,petit_bateau,"=""104-0061""",Petit Bateau Ginza
+Chiyoda City,petit_bateau,"=""100-6701""",Petit Bateau Daimaru Tokyo
+unknown,rains,"=""150-0001""",Rains Store Miyashita Park (Pop-up)
+unknown,shake_shack,unknown,"Tokyo, Tokyo International Forum"
+unknown,shake_shack,unknown,"Tokyo, Ebisu"
+unknown,shake_shack,unknown,"Tokyo, Meiji Jingu Gaien"
+unknown,shake_shack,unknown,"Tokyo, Futako Tamagawa"
+unknown,shake_shack,unknown,"Tokyo, Tokyo Dome"
+unknown,shake_shack,unknown,"Tokyo, Roppongi"
+unknown,shake_shack,unknown,"Tokyo, Shinjuku"
+"Toshima-ku,",travelex,"=""171-0021""",IKEBUKURO NISHIGUCHI
+Toshima-ku,travelex,"=""171-0022""",Viewcard Currency Exchange Center JR Ikebukuro Station Branch
+Shinjuku-ku,travelex,"=""160-0023""",Keio Shinjuku
+Shibuya-ku,travelex,"=""151-0051""",Viewcard Currency Exchange Center JR Shinjuku Station New South Gate Branch
+"Shibuya-ku,",travelex,"=""150-0043""",Shibuya Mark City
+"Shibuya-ku,",travelex,"=""150-0002""",Shibuya
+Taito-Ku,travelex,"=""110-0007""",KEISEI UENO
+Chiyoda-Ku,travelex,"=""101-0028""",AKIHABARA
+"Chiyoda-ku,",travelex,"=""100-0005""",Tokyo Station JR EAST Travel Service Center
+"Minato-ku,",travelex,"=""105-0004""",Shimbashi
+"Taito-ku,",travelex,"=""111-0034""",Asakusa
+"Yaesu, Chuo-ku",travelex,"=""104-0028""",Yaechika
+"Minato-ku,",travelex,"=""108-0074""",Viewcard Currency Exchange Center JR Shinagawa
+Chuo-ku,travelex,"=""103-0015""",T-CAT
+Tokyo,travelex,"=""144-0041""",Haneda Airport Int’l Arrival Lobby
+Ota-ku,travelex,"=""144-0041""",HANEDA AIRPORT INTERNATIONAL TERMINAL STATION
+Ota-ku,travelex,"=""144-0041""",HANEDA AIRPORT INT'L DEPARTURE GATE
+Otaku,travelex,"=""144-0041""",HANEDA DOMESTIC T1
+Ota-ku,travelex,"=""144-0041""",Haneda T2 A-side
+Ota-ku,travelex,"=""144-0041""",Viewcard Currency Exchange Center Tokyo Monorail Haneda Airport International Terminal Station Branch
+unknown,verve_coffee_roasters,unknown,Verve Coffee Roasters
+unknown,verve_coffee_roasters,unknown,Verve Coffee Roasters
+unknown,verve_coffee_roasters,unknown,Verve Coffee Roasters
+KOKURAKITA-KU,visa,"=""8020006""",unknown
+KARASUMA-NISHIIRU,visa,"=""6008216""",unknown
+ZENGOCHO,visa,"=""4701151""",unknown
+MUKOKUSAMACHO,visa,"=""4418142""",unknown
+FUSSA-SHI,visa,"=""1970022""",unknown
+AKISHIMA-SHI,visa,"=""1960015""",unknown
+HACHIOJI-SHI,visa,"=""1920083""",unknown
+TACHIKAWA-SHI,visa,"=""1900012""",unknown
+HINO-SHI,visa,"=""1910062""",unknown
+HIGASHIMURAYAMA-SHI,visa,"=""1890013""",unknown
+KODAIRA-SHI,visa,unknown,unknown
+KUNITACHI-SHI,visa,"=""1860001""",unknown
+KOKUBUNJI-SHI,visa,unknown,unknown
+TAMA-SHI,visa,unknown,unknown
+FUCHU-SHI,visa,unknown,unknown
+KOGANEI-SHI,visa,"=""1840004""",unknown
+NISHITOKYO-SHI,visa,unknown,unknown
+NERIMA-KU,visa,"=""1760005""",unknown
+MUSASHINO-SHI,visa,unknown,unknown
+MITAKA-SHI,visa,"=""1810013""",unknown
+MACHIDA-SHI,visa,"=""1950053""",unknown
+CHOFU-SHI,visa,"=""1820026""",unknown
+ITABASHI-KU,visa,unknown,unknown
+SUGINAMI-KU,visa,unknown,unknown
+SETAGAYA-KU,visa,"=""1580082""",unknown
+NAKANO-KU,visa,unknown,unknown
+KITA-KU,visa,unknown,unknown
+TOSHIMA-KU,visa,"=""1700003""",unknown
+SHINJUKU-KU,visa,unknown,unknown
+TOSHIMA,visa,unknown,unknown
+SHIBUYA-KU,visa,unknown,unknown
+SHINJUKU,visa,unknown,unknown
+BUNKYO-KU,visa,"=""1130033""",unknown
+ADACHI-KU,visa,unknown,unknown
+MEGURO-KU,visa,unknown,unknown
+MINATO-KU,visa,unknown,unknown
+ARAKAWA-KU,visa,"=""1160014""",unknown
+CHIYODA-KU,visa,unknown,unknown
+OTA-KU,visa,unknown,unknown
+TAITO-KU,visa,"=""1110052""",unknown
+TAITO,visa,unknown,unknown
+CHIYODA,visa,unknown,unknown
+SHINAGAWA-KU,visa,unknown,unknown
+KATSUSHIKA-KU,visa,unknown,unknown
+CHUO-KU,visa,unknown,unknown
+MINATO,visa,unknown,unknown
+SUMIDA-KU,visa,"=""1300022""",unknown
+KOTO-KU,visa,unknown,unknown
+EDOGAWA-KU,visa,"=""1348504""",unknown
+Kita Ku,western_union,"=""114-0004""",CE HORIFUNE
+Ota,western_union,"=""144-0051""",CE KAMATA
+Hachioji Shi,western_union,"=""192-0083""",JTA ST COUPON
+Shinjuku Ku,western_union,"=""169-0073""",N&P JAPAN CO LTD QS REMIT
+Hachioji,western_union,"=""192-0082""",SIEU THI VIET HACHIOJI
+Shinjuku,western_union,"=""169-0073""",N&P JAPAN CO LTD  QS REMIT
+Shiunjuku,western_union,unknown,CE BANK TRANSFER
+Nakano,western_union,"=""164 0001""",GENKINYA
+Tachikawa Shi,western_union,"=""190-0012""",JTA J MARKET TACHIKAWA TEN
+Edogawa-ku,western_union,"=""133-0057""",BIG5
+Toshima Ku,western_union,"=""171-0021""",JTA C MARKET IKEBUKURO TOBU HOPE CENTER
+Ota-ku,western_union,"=""1440047""",KADUSAYA PAWNSHOP
+Adachi Ku,western_union,"=""121 0822""",PAWN SHOP IKO
+Ota Ku,western_union,"=""144-0051""",JTA FUJI STAMP KAMATA TEN
+Machida Shi,western_union,"=""194-0013""",JTA J MARKET MACHIDAMARUI TEN
+Minato Ku,western_union,"=""106-0032""",SPEED MONEY TRANSFER ROPPONGI
+Setagaya,western_union,"=""154-0024""",KANTEI KYOKU SANGENJYAYA STORE
+Minato,western_union,"=""106-0032""",CAITORNIA ROPPONGI
+Chuo Ku,western_union,"=""103-0028""",JTA WORLD TICKET
+Sumida,western_union,"=""130-0022""",SPEED MONEY TRANSFER KINSHICHO

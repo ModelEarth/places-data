@@ -1,13 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-200651,bluerhino,Zip Trip #78,,Haxton,CO,,US,+1 970-774-7353,,,Blue Rhino,Q65681213
-12806,cenex,Cenex Zip Trip,,Haxtun,CO,,US,+1 970-774-7353,,24/7,Cenex,Q62127191
-22389,true_value_us,HAXTUN BUILDING CENTER,,Haxtun,CO,,US,+1 970-774-7655,https://stores.truevalue.com/co/haxtun/22389/,,True Value,Q7847545
-1366529,usps,HAXTUN,,HAXTUN,CO,,US,+1 970-774-6436,,Mo-Fr 07:30-16:30; Sa 07:30-11:00,United States Postal Service,Q668687
-8073100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,225 S COLORADO AVE,HAXTUN,CO,,US,,,,United States Postal Service,Q668687
-8073100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,225 S COLORADO AVE,HAXTUN,CO,,US,,,,United States Postal Service,Q668687
-8073100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,225 S COLORADO AVE,HAXTUN,CO,,US,,,,United States Postal Service,Q668687
-8073100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,225 S COLORADO AVE,HAXTUN,CO,,US,,,,United States Postal Service,Q668687
-8073100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,225 S COLORADO AVE,HAXTUN,CO,,US,,,,United States Postal Service,Q668687
-8073100005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,225 S COLORADO AVE,HAXTUN,CO,,US,,,,United States Postal Service,Q668687
-,visa,,,HAXTUN,CO,,US,,,,,
-,visa,,,HAXTUN,CO,,US,,,,,
+200651,bluerhino,Zip Trip #78,,Haxton,CO,80731,US,+1 970-774-7353,,,Blue Rhino,Q65681213
+12806,cenex,Cenex Zip Trip,,Haxtun,CO,80731,US,+1 970-774-7353,,24/7,Cenex,Q62127191
+17759,dollar_general,Dollar General,,Haxtun,CO,80731,US,+1 970-425-3442,https://www.dollargeneral.com/store-directory/co/haxtun/17759,Mo-Su 08:00-21:00,Dollar General,Q145168
+22389,true_value_us,HAXTUN BUILDING CENTER,,Haxtun,CO,80731,US,+1 970-774-7655,https://stores.truevalue.com/co/haxtun/22389/,,True Value,Q7847545
+1366529,usps,HAXTUN,,HAXTUN,CO,80731,US,+1 970-774-6436,,Mo-Fr 07:30-16:30; Sa 07:30-11:00,United States Postal Service,Q668687
+8073100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,225 S COLORADO AVE,HAXTUN,CO,80731,US,,,,United States Postal Service,Q668687
+8073100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,225 S COLORADO AVE,HAXTUN,CO,80731,US,,,,United States Postal Service,Q668687
+8073100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,225 S COLORADO AVE,HAXTUN,CO,80731,US,,,,United States Postal Service,Q668687
+8073100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,225 S COLORADO AVE,HAXTUN,CO,80731,US,,,,United States Postal Service,Q668687
+8073100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,225 S COLORADO AVE,HAXTUN,CO,80731,US,,,,United States Postal Service,Q668687
+8073100005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,225 S COLORADO AVE,HAXTUN,CO,80731,US,,,,United States Postal Service,Q668687
+,visa,,,HAXTUN,CO,80731,US,,,,,
+,visa,,,HAXTUN,CO,80731,US,,,,,
+5e794938d0da1bafadabf37c11037c3a,western_union,DOLLAR GENERAL #17759,,Haxtun,CO,80731,US,+1 970-425-3442,https://location.westernunion.com/us/co/haxtun/5e794938d0da1bafadabf37c11037c3a,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

@@ -1,8 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1355293,usps,BLUFORD,,BLUFORD,IL,,US,+1 618-732-8502,,Mo-Fr 12:00-16:00; Sa 09:15-12:30,United States Postal Service,Q668687
-6281400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1010 W 2ND ST,BLUFORD,IL,,US,,,,United States Postal Service,Q668687
-6281400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1010 W 2ND ST,BLUFORD,IL,,US,,,,United States Postal Service,Q668687
-6281400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1010 W 2ND ST,BLUFORD,IL,,US,,,,United States Postal Service,Q668687
-,visa,,,BLUFORD,IL,,US,,,,,
-,visa,,,BLUFORD,IL,,US,,,,,
-,visa,,,BLUFORD,IL,,US,,,,,
+18470,dollar_general,Dollar General,,Bluford,IL,62814,US,+1 618-732-1500,https://www.dollargeneral.com/store-directory/il/bluford/18470,Mo-Su 07:00-22:00,Dollar General,Q145168
+1355293,usps,BLUFORD,,BLUFORD,IL,62814,US,+1 618-732-8502,,Mo-Fr 12:00-16:00; Sa 09:15-12:30,United States Postal Service,Q668687
+6281400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1010 W 2ND ST,BLUFORD,IL,62814,US,,,,United States Postal Service,Q668687
+6281400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1010 W 2ND ST,BLUFORD,IL,62814,US,,,,United States Postal Service,Q668687
+6281400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1010 W 2ND ST,BLUFORD,IL,62814,US,,,,United States Postal Service,Q668687
+,visa,,,BLUFORD,IL,62814,US,,,,,
+,visa,,,BLUFORD,IL,62814,US,,,,,
+,visa,,,BLUFORD,IL,62814,US,,,,,
+,visa,,,BLUFORD,IL,62814,US,,,,,

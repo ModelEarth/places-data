@@ -1,30 +1,39 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-205358,bluerhino,Alta Convenience #6121,,Las Animas,CO,,US,+1 719-456-2121,,,Blue Rhino,Q65681213
-178091,bluerhino,Loaf N Jug #59,,Las Animas,CO,,US,+1 719-456-0309,,,Blue Rhino,Q65681213
-162875,bluerhino,Family Dollar #04633,,Las Animas,CO,,US,+1 719-456-3113,,,Blue Rhino,Q65681213
-KR002492,bmo,Loaf N Jug,,Las Animas,CO,,US,,,,BMO,Q4835981
-63996,citi,ATM Loaf N Jug,,Las Animas,CO,,US,,,,Citibank,Q857063
-18901,dollar_general,Dollar General,,Las Animas,CO,,US,+1 719-394-3408,https://www.dollargeneral.com/store-directory/co/las-animas/18901,Mo-Su 08:00-22:00,Dollar General,Q145168
-520995,eg_america_us,Loaf 'N Jug,,Las Animas,CO,,US,+1 719-456-0309,https://www.loafnjug.com/find-us/generic-store-page/?id=750059,,Loaf 'N Jug,Q6663398
-150171,little_free_library,Las Animas Community Center #150171 #150171 Las Animas CO,,Las Animas,CO,,US,,,,Little Free Library,Q6650101
-171943,little_free_library,1031 Ash #171943 #171943 Las Animas CO,,Las Animas,CO,,US,,,,Little Free Library,Q6650101
-150170,little_free_library,Las Animas Elementary School #150170 #150170 Las Animas CO,,Las Animas,CO,,US,,,,Little Free Library,Q6650101
-171940,little_free_library,Prairie View Village #171940 #171940 Las Animas CO,,Las Animas,CO,,US,,,,Little Free Library,Q6650101
-150172,little_free_library,Kaye's Korner #150172 #150172 Las Animas CO,,Las Animas,CO,,US,,,,Little Free Library,Q6650101
-150173,little_free_library,Las Animas City Hall  #150173 #150173 Las Animas CO,,Las Animas,CO,,US,,,,Little Free Library,Q6650101
-152916,little_free_library,Memorial School #150318 #152916 Las Animas CO,,Las Animas,CO,,US,,,,Little Free Library,Q6650101
-007666,uhaul,Autoworld,206 Bent Ave,Las Animas,CO,,US,+1 719-456-0261,,Mo-Fr 00:00-18:00; Sa 00:00-16:00,U-Haul,Q7862902
-1369898,usps,LAS ANIMAS,,LAS ANIMAS,CO,,US,+1 719-456-0493,,Mo-Fr 08:30-16:45; Sa 09:00-11:00,United States Postal Service,Q668687
-8105400000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,513 6TH ST,LAS ANIMAS,CO,,US,,,,United States Postal Service,Q668687
-8105400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,513 6TH ST,LAS ANIMAS,CO,,US,,,,United States Postal Service,Q668687
-8105400008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,513 6TH ST,LAS ANIMAS,CO,,US,,,,United States Postal Service,Q668687
-8105400009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,513 6TH ST,LAS ANIMAS,CO,,US,,,,United States Postal Service,Q668687
-,visa,,,LAS ANIMAS,CO,,US,,,,,
-,visa,,,LAS ANIMAS,CO,,US,,,,,
-,visa,,,PUEBLO,CO,,US,,,,,
-,visa,,,LAS ANIMAS,CO,,US,,,,,
-,visa,,,LAS ANIMAS,CO,,US,,,,,
-,visa,,,LAS ANIMAS,CO,,US,,,,,
-,visa,,,LAS ANIMAS,CO,,US,,,,,
-,visa,,,LAS ANUMAS,CO,,US,,,,,
-,visa,,,LASS ANIMAS,CO,,US,,,,,
+205358,bluerhino,Alta Convenience #6121,,Las Animas,CO,81054,US,+1 719-456-2121,,,Blue Rhino,Q65681213
+178091,bluerhino,Loaf N Jug #59,,Las Animas,CO,81054,US,+1 719-456-0309,,,Blue Rhino,Q65681213
+162875,bluerhino,Family Dollar #04633,,Las Animas,CO,81054,US,+1 719-456-3113,,,Blue Rhino,Q65681213
+KR002492,bmo,Loaf N Jug,,Las Animas,CO,81054,US,,,,BMO,Q4835981
+63996,citi,ATM Loaf N Jug,,Las Animas,CO,81054,US,,,,Citibank,Q857063
+cee8636c-bdfd-4b85-a296-d4dbb7529eff,dairy_queen_us,325 6th St,,Las Animas,CO,81054,US,+1 719-456-2345,https://www.dairyqueen.com/locations/co/las-animas/325-6th-st/3274,,DQ Grill & Chill,Q1141226
+nca_889,department_veterans_affairs,Fort Lyon National Cemetery,,Las Animas,CO,81054,US,+1 303-761-0117,https://www.cem.va.gov/cems/nchp/FtLyon.asp,,Department Veterans Affairs,Q592576
+18901,dollar_general,Dollar General,,Las Animas,CO,81054,US,+1 719-394-3408,https://www.dollargeneral.com/store-directory/co/las-animas/18901,Mo-Su 08:00-22:00,Dollar General,Q145168
+520995,eg_america_us,Loaf 'N Jug,,Las Animas,CO,81054,US,+1 719-456-0309,https://www.loafnjug.com/find-us/generic-store-page/?id=750059,,Loaf 'N Jug,Q6663398
+24633,family_dollar_us,FAMILY DOLLAR #4633,,Las Animas,CO,81054,US,+1 719-292-6002,https://www.familydollar.com/locations/co/las-animas/24633/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
+150171,little_free_library,Las Animas Community Center #150171 #150171 Las Animas CO,,Las Animas,CO,81054,US,,,,Little Free Library,Q6650101
+171943,little_free_library,1031 Ash #171943 #171943 Las Animas CO,,Las Animas,CO,81054,US,,,,Little Free Library,Q6650101
+150170,little_free_library,Las Animas Elementary School #150170 #150170 Las Animas CO,,Las Animas,CO,81054,US,,,,Little Free Library,Q6650101
+171940,little_free_library,Prairie View Village #171940 #171940 Las Animas CO,,Las Animas,CO,81054,US,,,,Little Free Library,Q6650101
+150172,little_free_library,Kaye's Korner #150172 #150172 Las Animas CO,,Las Animas,CO,81054,US,,,,Little Free Library,Q6650101
+150173,little_free_library,Las Animas City Hall  #150173 #150173 Las Animas CO,,Las Animas,CO,81054,US,,,,Little Free Library,Q6650101
+152916,little_free_library,Memorial School #150318 #152916 Las Animas CO,,Las Animas,CO,81054,US,,,,Little Free Library,Q6650101
+0000904421,phillips_66_conoco_76,ALTITUDE 2708906,,LAS ANIMAS,CO,81054,US,+1 719-456-2121,,,Conoco,Q109341187
+007666,uhaul,Autoworld,206 Bent Ave,Las Animas,CO,81054,US,+1 719-456-0261,,Mo-Fr 00:00-18:00; Sa 00:00-16:00,U-Haul,Q7862902
+1369898,usps,LAS ANIMAS,,LAS ANIMAS,CO,81054,US,+1 719-456-0493,,Mo-Fr 08:30-16:45; Sa 09:00-11:00,United States Postal Service,Q668687
+8105400000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,513 6TH ST,LAS ANIMAS,CO,81054,US,,,,United States Postal Service,Q668687
+8105400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,513 6TH ST,LAS ANIMAS,CO,81054,US,,,,United States Postal Service,Q668687
+8105400008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,513 6TH ST,LAS ANIMAS,CO,81054,US,,,,United States Postal Service,Q668687
+8105400009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,513 6TH ST,LAS ANIMAS,CO,81054,US,,,,United States Postal Service,Q668687
+,visa,,,LAS ANIMAS,CO,81054,US,,,,,
+,visa,,,LAS ANIMAS,CO,81054,US,,,,,
+,visa,,,LAS ANIMAS,CO,81054,US,,,,,
+,visa,,,PUEBLO,CO,81054,US,,,,,
+,visa,,,LAS ANIMAS,CO,81054,US,,,,,
+,visa,,,LAS ANIMAS,CO,81054,US,,,,,
+,visa,,,LAS ANIMAS,CO,81054,US,,,,,
+,visa,,,LAS ANIMAS,CO,81054,US,,,,,
+,visa,,,LAS ANIMAS,CO,81054,US,,,,,
+,visa,,,LAS ANUMAS,CO,81054,US,,,,,
+,visa,,,LASS ANIMAS,CO,81054,US,,,,,
+0019e060ac1880c3c6c2d07550ffe02b,western_union,DOLLAR GENERAL #18901,,Las Animas,CO,81054,US,+1 719-394-3408,https://location.westernunion.com/us/co/las-animas/0019e060ac1880c3c6c2d07550ffe02b,Mo-Su 08:00-22:00,Western Union,Q861042
+213b6f6dbf8a1e3af1ffb38413cbaf2e,western_union,LOAF N JUG #59,,Las Animas,CO,81054,US,+1 719-456-0309,https://location.westernunion.com/us/co/las-animas/213b6f6dbf8a1e3af1ffb38413cbaf2e,Mo-We 05:00-23:00; Th-Su 07:00-23:00,Western Union,Q861042
+ebd54469c92c57ba8534caddfc6971e3,western_union,THAXTON'S MARKET,,Las Animas,CO,81054,US,+1 719-456-0611,https://location.westernunion.com/us/co/las-animas/ebd54469c92c57ba8534caddfc6971e3,Mo-Sa 08:00-19:00; Su 09:00-18:00,Western Union,Q861042

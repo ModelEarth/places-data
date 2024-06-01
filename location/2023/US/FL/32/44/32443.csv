@@ -1,8 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25237137,fedex,,,Greenwood,FL,,US,+1 800-463-3339,https://local.fedex.com/en-us/fl/greenwood/pfnaj,,FedEx,Q459477
-1365700,usps,GREENWOOD,,GREENWOOD,FL,,US,+1 850-594-4411,,"Mo-Fr 08:30-12:00,13:00-16:00; Sa 09:30-11:30",United States Postal Service,Q668687
-3244300001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4233 BRYAN ST,GREENWOOD,FL,,US,,,,United States Postal Service,Q668687
-3244300002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4233 BRYAN ST,GREENWOOD,FL,,US,,,,United States Postal Service,Q668687
-3244300004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4233 BRYAN ST,GREENWOOD,FL,,US,,,,United States Postal Service,Q668687
-,visa,,,GRAND RIDGE,FL,,US,,,,,
-,visa,,,GREENWOOD,FL,,US,,,,,
+17392,dollar_general,Dollar General,,Greenwood,FL,32443,US,+1 850-629-6425,https://www.dollargeneral.com/store-directory/fl/greenwood/17392,Mo-Su 08:00-22:00,Dollar General,Q145168
+10310,dollar_general,Dollar General,,Greenwood,FL,32443,US,+1 850-739-6952,https://www.dollargeneral.com/store-directory/fl/greenwood/10310,Mo-Su 07:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25237137,fedex,,,Greenwood,FL,32443,US,+1 800-463-3339,https://local.fedex.com/en-us/fl/greenwood/pfnaj,,FedEx,Q459477
+1365700,usps,GREENWOOD,,GREENWOOD,FL,32443,US,+1 850-594-4411,,"Mo-Fr 08:30-12:00,13:00-16:00; Sa 09:30-11:30",United States Postal Service,Q668687
+3244300001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4233 BRYAN ST,GREENWOOD,FL,32443,US,,,,United States Postal Service,Q668687
+3244300002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4233 BRYAN ST,GREENWOOD,FL,32443,US,,,,United States Postal Service,Q668687
+3244300004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4233 BRYAN ST,GREENWOOD,FL,32443,US,,,,United States Postal Service,Q668687
+,visa,,,GRAND RIDGE,FL,32443,US,,,,,
+,visa,,,GREENWOOD,FL,32443,US,,,,,
+f6e9ebc778d6a025f8a7e997b60da5ef,western_union,DOLLAR GENERAL #17392,,Greenwood,FL,32443,US,+1 850-629-6425,https://location.westernunion.com/us/fl/greenwood/f6e9ebc778d6a025f8a7e997b60da5ef,Mo-Su 08:00-22:00,Western Union,Q861042

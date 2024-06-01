@@ -1,8 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1360862,usps,DILLINER,,DILLINER,PA,,US,+1 724-943-3725,,Mo-Sa 08:00-12:00,United States Postal Service,Q668687
-1532700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2854 STATE ROUTE 88,DILLINER,PA,,US,,,,United States Postal Service,Q668687
-1532700004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2854 STATE ROUTE 88,DILLINER,PA,,US,,,,United States Postal Service,Q668687
-1532700001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2854 STATE ROUTE 88,DILLINER,PA,,US,,,,United States Postal Service,Q668687
-,visa,,,DILLNER,PA,,US,,,,,
-,visa,,,DILLNER,PA,,US,,,,,
-,visa,,,DILLINER,PA,,US,,,,,
+21471,dollar_general,Dollar General,,Dilliner,PA,15327,US,+1 724-897-7603,https://www.dollargeneral.com/store-directory/pa/dilliner/21471,Mo-Su 08:00-22:00,Dollar General,Q145168
+1360862,usps,DILLINER,,DILLINER,PA,15327,US,+1 724-943-3725,,Mo-Sa 08:00-12:00,United States Postal Service,Q668687
+1532700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2854 STATE ROUTE 88,DILLINER,PA,15327,US,,,,United States Postal Service,Q668687
+1532700004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2854 STATE ROUTE 88,DILLINER,PA,15327,US,,,,United States Postal Service,Q668687
+1532700001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2854 STATE ROUTE 88,DILLINER,PA,15327,US,,,,United States Postal Service,Q668687
+,visa,,,DILLNER,PA,15327,US,,,,,
+,visa,,,DILLNER,PA,15327,US,,,,,
+,visa,,,DILLINER,PA,15327,US,,,,,

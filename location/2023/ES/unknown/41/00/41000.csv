@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1038045,alamo,Seville Airport,,Sevilla,,,ES,+34 954 51 47 35,,,ALAMO,Q1429287
-SVQT61,enterprise,Seville Airport,,Sevilla,,,ES,+34 954 51 47 35,,,Enterprise Rent-A-Car,Q17085454
-1038046,national,Seville Airport,,Sevilla,,,ES,+34 954 51 47 35,,,NATIONAL,Q1424142
-,visa,,,DOS HERMANAS,,,ES,,,,,
-,visa,,,ALCALÁ DE GUADAIRA,,,ES,,,,,
-,visa,,,SEVILLA,,,ES,,,,,
+1038045,alamo,Seville Airport,,Sevilla,,41000,ES,+34 954 51 47 35,,,ALAMO,Q1429287
+SVQT61,enterprise,Seville Airport,,Sevilla,,41000,ES,+34 954 51 47 35,,,Enterprise Rent-A-Car,Q17085454
+1038046,national,Seville Airport,,Sevilla,,41000,ES,+34 954 51 47 35,,,NATIONAL,Q1424142
+,visa,,,DOS HERMANAS,,41000,ES,,,,,
+,visa,,,ALCALÁ DE GUADAIRA,,41000,ES,,,,,
+,visa,,,SEVILLA,,41000,ES,,,,,

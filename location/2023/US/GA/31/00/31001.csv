@@ -1,15 +1,17 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-171713,bluerhino,Family Dollar #10717,,Abbeville,GA,,US,+1 229-345-3348,,,Blue Rhino,Q65681213
-30717,family_dollar_us,FAMILY DOLLAR #10717,,Abbeville,GA,,US,+1 229-736-6162,https://www.familydollar.com/locations/ga/abbeville/30717/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
-https://local.fedex.com/#25234417,fedex,,,Abbeville,GA,,US,+1 800-463-3339,https://local.fedex.com/en-us/ga/abbeville/mcneb,,FedEx,Q459477
-1352262,usps,ABBEVILLE,,ABBEVILLE,GA,,US,+1 229-467-2346,,"Mo-Fr 08:30-11:30,13:00-16:15; Sa 08:30-10:30",United States Postal Service,Q668687
-3100100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,103 BROAD ST N,ABBEVILLE,GA,,US,,,,United States Postal Service,Q668687
-3100100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,210 MAIN ST W,ABBEVILLE,GA,,US,,,,United States Postal Service,Q668687
-3100100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,210 MAIN ST W,ABBEVILLE,GA,,US,,,,United States Postal Service,Q668687
-3100100005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,210 MAIN ST W,ABBEVILLE,GA,,US,,,,United States Postal Service,Q668687
-,visa,,,ABBEVILLE,GA,,US,,,,,
-,visa,,,ABBIVILLE,GA,,US,,,,,
-,visa,,,ABBEVILLE,GA,,US,,,,,
-,visa,,,ABBEVILLE,GA,,US,,,,,
-,visa,,,ABBEVILLE,GA,,US,,,,,
-,visa,,,ABBEVILLE,GA,,US,,,,,
+171713,bluerhino,Family Dollar #10717,,Abbeville,GA,31001,US,+1 229-345-3348,,,Blue Rhino,Q65681213
+9504,dollar_general,Dollar General,,Abbeville,GA,31001,US,+1 478-285-8580,https://www.dollargeneral.com/store-directory/ga/abbeville/9504,Mo-Su 08:00-22:00,Dollar General,Q145168
+30717,family_dollar_us,FAMILY DOLLAR #10717,,Abbeville,GA,31001,US,+1 229-736-6162,https://www.familydollar.com/locations/ga/abbeville/30717/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+https://local.fedex.com/#25234417,fedex,,,Abbeville,GA,31001,US,+1 800-463-3339,https://local.fedex.com/en-us/ga/abbeville/mcneb,,FedEx,Q459477
+1352262,usps,ABBEVILLE,,ABBEVILLE,GA,31001,US,+1 229-467-2346,,"Mo-Fr 08:30-11:30,13:00-16:15; Sa 08:30-10:30",United States Postal Service,Q668687
+3100100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,103 BROAD ST N,ABBEVILLE,GA,31001,US,,,,United States Postal Service,Q668687
+3100100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,210 MAIN ST W,ABBEVILLE,GA,31001,US,,,,United States Postal Service,Q668687
+3100100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,210 MAIN ST W,ABBEVILLE,GA,31001,US,,,,United States Postal Service,Q668687
+3100100005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,210 MAIN ST W,ABBEVILLE,GA,31001,US,,,,United States Postal Service,Q668687
+,visa,,,ABBEVILLE,GA,31001,US,,,,,
+,visa,,,ABBIVILLE,GA,31001,US,,,,,
+,visa,,,ABBEVILLE,GA,31001,US,,,,,
+,visa,,,ABBEVILLE,GA,31001,US,,,,,
+,visa,,,ABBEVILLE,GA,31001,US,,,,,
+,visa,,,ABBEVILLE,GA,31001,US,,,,,
+3310ac2603191d11af7e396a1e12d4b6,western_union,DOLLAR GENERAL #9504,,Abbeville,GA,31001,US,+1 478-285-8580,https://location.westernunion.com/us/ga/abbeville/3310ac2603191d11af7e396a1e12d4b6,Mo-Su 08:00-22:00,Western Union,Q861042

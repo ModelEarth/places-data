@@ -1,79 +1,79 @@
 City,Place Name,Zipcode,Name
-Ica,adidas,,unknown,"adidas Footwear Store Ica, Plaza del Sol"
-Ica,nissan_europe,,unknown,INCAMOTORS ICA
-LIMA,the_north_face,,unknown,THE NORTH FACE JOCKEY PLAZA
-CUSCO,the_north_face,,unknown,THE NORTH FACE CUSCO 3
-CAJAMARCA,the_north_face,,unknown,THE NORTH FACE CAJAMARCA
-TAHUAMANU,visa,,unknown,unknown
-EL COLLAO,visa,,unknown,unknown
-MOQUEGUA,visa,,unknown,unknown
-CANCHIS,visa,,unknown,unknown
-CUSCO,visa,,unknown,unknown
-AREQUIPA,visa,,unknown,unknown
-URUBAMBA,visa,,unknown,unknown
-LA CONVENCION,visa,,unknown,unknown
-APURIMAC,visa,,unknown,unknown
-ABANCAY,visa,,unknown,unknown
-CHINCHEROS,visa,,unknown,unknown
-AYACUCHO,visa,,unknown,unknown
-HUAMANGA,visa,,unknown,unknown
-CORONEL PORTILLO,visa,,unknown,unknown
-CHURCAMPA,visa,,unknown,unknown
-PICHANAQUI,visa,,unknown,unknown
-JUNIN,visa,,unknown,unknown
-CHANCHAMAYO,visa,,unknown,unknown
-CARAVELI,visa,,unknown,unknown
-HUANCAVELICA,visa,,unknown,unknown
-NAZCA,visa,,unknown,unknown
-HUANCAYO,visa,,unknown,unknown
-PALPA,visa,,unknown,unknown
-PADRE ABAD,visa,,unknown,unknown
-SANTIAGO,visa,,unknown,unknown
-PARCONA,visa,,unknown,unknown
-ICA,visa,,unknown,unknown
-SUBTANJALLA,visa,,unknown,unknown
-HUANUCO,visa,,unknown,unknown
-SALAS,visa,,unknown,unknown
-PICOTA,visa,,unknown,unknown
-SAN MARTIN,visa,,unknown,unknown
-OXAPAMPA,visa,,unknown,unknown
-PASCO,visa,,unknown,unknown
-CHINCHA ALTA,visa,,unknown,unknown
-CHINCHA,visa,,unknown,unknown
-CHINCHA BAJA,visa,,unknown,unknown
-PISCO,visa,,unknown,unknown
-TOCACHE,visa,,unknown,unknown
-LIMA,visa,,unknown,unknown
-IMPERIAL,visa,,unknown,unknown
-CANETE,visa,,unknown,unknown
-SAN VICENTE DE CANETE,visa,,unknown,unknown
-CANTA,visa,,unknown,unknown
-ASIA,visa,,unknown,unknown
-MALA,visa,,unknown,unknown
-CHILCA,visa,,unknown,unknown
-RIOJA,visa,,unknown,unknown
-CALLAO,visa,,unknown,unknown
-RODRIGUEZ DE MENDOZA,visa,,unknown,unknown
-CARHUAZ,visa,,unknown,unknown
-CHACHAPOYAS,visa,,unknown,unknown
-AMAZONAS,visa,,unknown,unknown
-HUAYLAS,visa,,unknown,unknown
-LA LIBERTAD,visa,,unknown,unknown
-HUAMACHUCO,visa,,unknown,unknown
-BAGUA,visa,,unknown,unknown
-ASCOPE,visa,,unknown,unknown
-CHICLAYO,visa,,unknown,unknown
-AYABACA,visa,,unknown,unknown
-LAMBAYEQUE,visa,,unknown,unknown
-JOSE LEONARDO ORTIZ,visa,,unknown,unknown
-LA VICTORIA,visa,,unknown,unknown
-ZORRITOS,visa,,unknown,unknown
-PAITA,visa,,unknown,unknown
-PIURA,visa,,unknown,unknown
-Chincha Alta,western_union,,unknown,PREPAGO COMERCIAL KING
-Pueblo Nuevo,western_union,,unknown,CMAC HUANCAYO AG  PUEBLO NUEVO
-Chincha,western_union,,unknown,TK MOVILES
-Ica,western_union,,unknown,GW CMAC HUANCAYO AG. SANTIAGO - ICA
-Pisco,western_union,,unknown,CMAC HUANCAYO AG  PISCO
-San Clemente,western_union,,unknown,PREPAGO   LUIS MIGUEL STORE
-Parcona,western_union,,unknown,CMAC HUANCAYO AG  PARCONA   ICA
+Ica,adidas,unknown,"adidas Footwear Store Ica, Plaza del Sol"
+Ica,nissan_europe,"=""11001""",INCAMOTORS ICA
+LIMA,the_north_face,unknown,THE NORTH FACE JOCKEY PLAZA
+CUSCO,the_north_face,unknown,THE NORTH FACE CUSCO 3
+CAJAMARCA,the_north_face,unknown,THE NORTH FACE CAJAMARCA
+TAHUAMANU,visa,"=""170301""",unknown
+EL COLLAO,visa,"=""210501""",unknown
+MOQUEGUA,visa,unknown,unknown
+CANCHIS,visa,"=""080601""",unknown
+CUSCO,visa,"=""080108""",unknown
+AREQUIPA,visa,unknown,unknown
+URUBAMBA,visa,"=""081304""",unknown
+LA CONVENCION,visa,"=""080910""",unknown
+APURIMAC,visa,"=""P83""",unknown
+ABANCAY,visa,"=""030101""",unknown
+CHINCHEROS,visa,"=""030601""",unknown
+AYACUCHO,visa,unknown,unknown
+HUAMANGA,visa,"=""050114""",unknown
+CORONEL PORTILLO,visa,"=""250105""",unknown
+CHURCAMPA,visa,"=""090501""",unknown
+PICHANAQUI,visa,unknown,unknown
+JUNIN,visa,unknown,unknown
+CHANCHAMAYO,visa,unknown,unknown
+CARAVELI,visa,"=""040302""",unknown
+HUANCAVELICA,visa,"=""090108""",unknown
+NAZCA,visa,unknown,unknown
+HUANCAYO,visa,"=""120101""",unknown
+PALPA,visa,unknown,unknown
+PADRE ABAD,visa,"=""250301""",unknown
+SANTIAGO,visa,unknown,unknown
+PARCONA,visa,unknown,unknown
+ICA,visa,unknown,unknown
+SUBTANJALLA,visa,unknown,unknown
+HUANUCO,visa,"=""100601""",unknown
+SALAS,visa,unknown,unknown
+PICOTA,visa,"=""220701""",unknown
+SAN MARTIN,visa,unknown,unknown
+OXAPAMPA,visa,"=""190307""",unknown
+PASCO,visa,"=""190103""",unknown
+CHINCHA ALTA,visa,unknown,unknown
+CHINCHA,visa,"=""110201""",unknown
+CHINCHA BAJA,visa,unknown,unknown
+PISCO,visa,unknown,unknown
+TOCACHE,visa,"=""221001""",unknown
+LIMA,visa,"=""070103""",unknown
+IMPERIAL,visa,unknown,unknown
+CANETE,visa,"=""150501""",unknown
+SAN VICENTE DE CANETE,visa,unknown,unknown
+CANTA,visa,"=""150401""",unknown
+ASIA,visa,unknown,unknown
+MALA,visa,unknown,unknown
+CHILCA,visa,unknown,unknown
+RIOJA,visa,"=""220801""",unknown
+CALLAO,visa,"=""070103""",unknown
+RODRIGUEZ DE MENDOZA,visa,"=""010601""",unknown
+CARHUAZ,visa,"=""020601""",unknown
+CHACHAPOYAS,visa,"=""010101""",unknown
+AMAZONAS,visa,unknown,unknown
+HUAYLAS,visa,"=""021201""",unknown
+LA LIBERTAD,visa,unknown,unknown
+HUAMACHUCO,visa,unknown,unknown
+BAGUA,visa,"=""010201""",unknown
+ASCOPE,visa,"=""130208""",unknown
+CHICLAYO,visa,"=""140101""",unknown
+AYABACA,visa,"=""200201""",unknown
+LAMBAYEQUE,visa,unknown,unknown
+JOSE LEONARDO ORTIZ,visa,unknown,unknown
+LA VICTORIA,visa,unknown,unknown
+ZORRITOS,visa,unknown,unknown
+PAITA,visa,"=""200501""",unknown
+PIURA,visa,"=""P73""",unknown
+Chincha Alta,western_union,unknown,PREPAGO COMERCIAL KING
+Pueblo Nuevo,western_union,"=""11200""",CMAC HUANCAYO AG  PUEBLO NUEVO
+Chincha,western_union,unknown,TK MOVILES
+Ica,western_union,"=""11000""",GW CMAC HUANCAYO AG. SANTIAGO - ICA
+Pisco,western_union,unknown,CMAC HUANCAYO AG  PISCO
+San Clemente,western_union,"=""11630""",PREPAGO   LUIS MIGUEL STORE
+Parcona,western_union,unknown,CMAC HUANCAYO AG  PARCONA   ICA

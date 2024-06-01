@@ -1,10 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-32755,family_dollar_us,FAMILY DOLLAR #12755,,Losantville,IN,,US,+1 803-486-6045,https://www.familydollar.com/locations/in/losantville/32755/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
-1370983,usps,LOSANTVILLE,,LOSANTVILLE,IN,,US,+1 765-853-6056,,Mo-Fr 07:30-11:30; Sa 08:00-10:00,United States Postal Service,Q668687
-4735400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,25 N MAIN ST,LOSANTVILLE,IN,,US,,,,United States Postal Service,Q668687
-4735400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,25 N MAIN ST,LOSANTVILLE,IN,,US,,,,United States Postal Service,Q668687
-4735400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,25 N MAIN ST,LOSANTVILLE,IN,,US,,,,United States Postal Service,Q668687
-,visa,,,LOSANTVILLE,IN,,US,,,,,
-,visa,,,LOSANTVILLE,IN,,US,,,,,
-,visa,,,LOSANTVILLE,IN,,US,,,,,
-,visa,,,LOSANTVILLE,IN,,US,,,,,
+11994,dollar_general,Dollar General,,Losantville,IN,47354,US,+1 765-530-2625,https://www.dollargeneral.com/store-directory/in/losantville/11994,Mo-Su 08:00-23:00,Dollar General,Q145168
+32755,family_dollar_us,FAMILY DOLLAR #12755,,Losantville,IN,47354,US,+1 803-486-6045,https://www.familydollar.com/locations/in/losantville/32755/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+1370983,usps,LOSANTVILLE,,LOSANTVILLE,IN,47354,US,+1 765-853-6056,,Mo-Fr 07:30-11:30; Sa 08:00-10:00,United States Postal Service,Q668687
+4735400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,25 N MAIN ST,LOSANTVILLE,IN,47354,US,,,,United States Postal Service,Q668687
+4735400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,25 N MAIN ST,LOSANTVILLE,IN,47354,US,,,,United States Postal Service,Q668687
+4735400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,25 N MAIN ST,LOSANTVILLE,IN,47354,US,,,,United States Postal Service,Q668687
+,visa,,,LOSANTVILLE,IN,47354,US,,,,,
+,visa,,,LOSANTVILLE,IN,47354,US,,,,,
+,visa,,,LOSANTVILLE,IN,47354,US,,,,,
+,visa,,,LOSANTVILLE,IN,47354,US,,,,,
+6c8ba8ce0166a079e3bcb3c1f19b172c,western_union,DOLLAR GENERAL #11994,,Losantville,IN,47354,US,+1 765-530-2625,https://location.westernunion.com/us/in/losantville/6c8ba8ce0166a079e3bcb3c1f19b172c,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-60504,botteg_aveneta,Munich - Oberpollinger,,Munich,Bavaria,,DE,+49 89 21113385,https://www.bottegaveneta.com/de-de/storelocator/munich-oberpollinger,Mo-Sa 10:00-20:00,BottegAveneta,Q894874
-249,nordsee,NORDSEE München Viktualienmarkt,,München,Bavaria,,DE,+49 89 221186,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20M%C3%BCnchen%20Viktualienmarkt-249,Mo-Sa 08:30-20:00; Su 11:00-17:00,Nordsee,Q74866
-https://www.saturn.de/de/store/muenchen-neuhauser-strasse-55,saturn_de,Saturn München Neuhauser Straße,,München,BY,,DE,0221;+49 2224 3333,https://www.saturn.de/de/store/muenchen-neuhauser-strasse-55,Mo-Sa 10:00-20:00,Saturn,Q2543504
-1018776,starbucks_eu,"Muenchen, Platzl","Platzl 3, 80331 Muenchen",Muenchen,Bavaria,,DE,,,,Starbucks,Q37158
-1018773,starbucks_eu,"Muenchen, Rosental 7","Rosental 7, 80331 Muenchen",Muenchen,Bavaria,,DE,,,,Starbucks,Q37158
+60504,botteg_aveneta,Munich - Oberpollinger,,Munich,Bavaria,80331,DE,+49 89 21113385,https://www.bottegaveneta.com/de-de/storelocator/munich-oberpollinger,Mo-Sa 10:00-20:00,BottegAveneta,Q894874
+249,nordsee,NORDSEE München Viktualienmarkt,,München,Bavaria,80331,DE,+49 89 221186,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20M%C3%BCnchen%20Viktualienmarkt-249,Mo-Sa 08:30-20:00; Su 11:00-17:00,Nordsee,Q74866
+https://www.saturn.de/de/store/muenchen-neuhauser-strasse-55,saturn_de,Saturn München Neuhauser Straße,,München,BY,80331,DE,0221;+49 2224 3333,https://www.saturn.de/de/store/muenchen-neuhauser-strasse-55,Mo-Sa 10:00-20:00,Saturn,Q2543504
+1018776,starbucks_eu,"Muenchen, Platzl","Platzl 3, 80331 Muenchen",Muenchen,Bavaria,80331,DE,,,,Starbucks,Q37158
+1018773,starbucks_eu,"Muenchen, Rosental 7","Rosental 7, 80331 Muenchen",Muenchen,Bavaria,80331,DE,,,,Starbucks,Q37158

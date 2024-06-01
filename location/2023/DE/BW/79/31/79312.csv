@@ -1,16 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-30667,burgerking,Burger King,,Emmendingen,Baden-Wuerttemberg,,DE,151,https://www.burgerking.de/store-locator/store/restaurant_879786,Mo-Su 11:00-22:00,Burger King,Q177054
-55185302,deichmann,DEICHMANN Filiale Emmendingen Freiburger Straße 4,,Emmendingen,Baden-Württemberg,,DE,+49 7641 9620942,https://stores.deichmann.com/de-de/de/baden-wuerttemberg/emmendingen/freiburger-strasse-4,Mo-Sa 09:00-19:00,Deichmann,Q664543
-10001827,edeka_de,EDEKA Kohler,,Emmendingen,Baden-Württemberg,,DE,+49 7641 936046,https://www.edeka.de/eh/südwest/edeka-kohler-mundinger-straße-39b/index.jsp,Mo-Sa 08:00-20:00,EDEKA,Q701755
-10000523,edeka_de,EDEKA Kohler,,Emmendingen,Baden-Württemberg,,DE,+49 7641 9542512,https://www.edeka.de/eh/s%C3%BCdwest/edeka-kohler-lessingstra%C3%9Fe-21/index.jsp,Mo-Sa 08:00-20:00,EDEKA,Q701755
-DE0006,hm,Merk Galerie Emmendingen,,Emmendingen,Baden-Württemberg,,DE,+49 800 6655900,,Mo-Sa 10:00-19:00,H&M,Q188326
-https://www.mediamarkt.de/de/store/emmendingen-1823,media_markt_de,MediaMarkt Emmendingen,,Emmendingen,BW,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/emmendingen-1823,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
-GS0045681,mercedes_benz,Kestenholz GmbH,,Emmendingen,Baden-Württemberg,,DE,+49 761 4950,https://www.mercedes-benz-kestenholzgruppe.de,Mo-Fr 08:30-18:00; Sa 09:00-14:00,Mercedes-Benz,Q36008
-GS0000343,mercedes_benz,Schmolck GmbH & Co. KG,,Emmendingen,Baden-Württemberg,,DE,+49 7641 46020,https://www.mercedes-benz-schmolck.de,,Mercedes-Benz,Q36008
-GS0021542,mercedes_benz,Schmolck GmbH & Co. KG,,Emmendingen,Baden-Württemberg,,DE,+49 7641 4602300,https://www.mercedes-benz-schmolck.de,,Mercedes-Benz,Q36008
-https://www.obi.de/markt/emmendingen,obi_eu,Obi Markt Emmendingen,,Emmendingen,Baden-Württemberg,,DE,+49 7641 468860,https://www.obi.de/markt/emmendingen,Mo-Sa 08:00-20:00,OBI,Q300518
-dc29d71f-8b2a-3453-b25b-6e5585db9a1f,penny_de,Penny Emmendingen,,Emmendingen,Baden-Württemberg,,DE,,https://www.penny.de/markt/emmendingen/830608/penny-emmendingen-schwarzwaldstr-13,Mo-Sa 07:30-21:00,Penny,Q284688
-,visa,,,EMMENDINGEN-BURKLE-BLEICHE,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,EMMENDINGEN-HAUPTSTELLE,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,EMMENDINGEN,BADEN-WUERTTEMBERG,,DE,,,,,
-72f7382a001425bc9f9548dab24df780,western_union,SK MOBILE HANDYSHOP,,Emmendingen,BADEN WURTTEMBERG,,DE,(+49) 00800-20010001,https://location.westernunion.com/de/baden-wurttemberg/emmendingen/72f7382a001425bc9f9548dab24df780,Mo-Sa 10:00-18:00,Western Union,Q861042
+30667,burgerking,Burger King,,Emmendingen,Baden-Wuerttemberg,79312,DE,151,https://www.burgerking.de/store-locator/store/restaurant_879786,Mo-Su 11:00-22:00,Burger King,Q177054
+55185302,deichmann,DEICHMANN Filiale Emmendingen Freiburger Straße 4,,Emmendingen,Baden-Württemberg,79312,DE,+49 7641 9620942,https://stores.deichmann.com/de-de/de/baden-wuerttemberg/emmendingen/freiburger-strasse-4,Mo-Sa 09:00-19:00,Deichmann,Q664543
+10001827,edeka_de,EDEKA Kohler,,Emmendingen,Baden-Württemberg,79312,DE,+49 7641 936046,https://www.edeka.de/eh/südwest/edeka-kohler-mundinger-straße-39b/index.jsp,Mo-Sa 08:00-20:00,EDEKA,Q701755
+10000523,edeka_de,EDEKA Kohler,,Emmendingen,Baden-Württemberg,79312,DE,+49 7641 9542512,https://www.edeka.de/eh/s%C3%BCdwest/edeka-kohler-lessingstra%C3%9Fe-21/index.jsp,Mo-Sa 08:00-20:00,EDEKA,Q701755
+DE0006,hm,Merk Galerie Emmendingen,,Emmendingen,Baden-Württemberg,79312,DE,+49 800 6655900,,Mo-Sa 10:00-19:00,H&M,Q188326
+https://www.mediamarkt.de/de/store/emmendingen-1823,media_markt_de,MediaMarkt Emmendingen,,Emmendingen,BW,79312,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/emmendingen-1823,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
+GS0045681,mercedes_benz,Kestenholz GmbH,,Emmendingen,Baden-Württemberg,79312,DE,+49 761 4950,https://www.mercedes-benz-kestenholzgruppe.de,Mo-Fr 08:30-18:00; Sa 09:00-14:00,Mercedes-Benz,Q36008
+GS0000343,mercedes_benz,Schmolck GmbH & Co. KG,,Emmendingen,Baden-Württemberg,79312,DE,+49 7641 46020,https://www.mercedes-benz-schmolck.de,,Mercedes-Benz,Q36008
+GS0021542,mercedes_benz,Schmolck GmbH & Co. KG,,Emmendingen,Baden-Württemberg,79312,DE,+49 7641 4602300,https://www.mercedes-benz-schmolck.de,,Mercedes-Benz,Q36008
+https://www.obi.de/markt/emmendingen,obi_eu,Obi Markt Emmendingen,,Emmendingen,Baden-Württemberg,79312,DE,+49 7641 468860,https://www.obi.de/markt/emmendingen,Mo-Sa 08:00-20:00,OBI,Q300518
+dc29d71f-8b2a-3453-b25b-6e5585db9a1f,penny_de,Penny Emmendingen,,Emmendingen,Baden-Württemberg,79312,DE,,https://www.penny.de/markt/emmendingen/830608/penny-emmendingen-schwarzwaldstr-13,Mo-Sa 07:30-21:00,Penny,Q284688
+,visa,,,EMMENDINGEN-BURKLE-BLEICHE,BADEN-WUERTTEMBERG,79312,DE,,,,,
+,visa,,,EMMENDINGEN-HAUPTSTELLE,BADEN-WUERTTEMBERG,79312,DE,,,,,
+,visa,,,EMMENDINGEN,BADEN-WUERTTEMBERG,79312,DE,,,,,
+72f7382a001425bc9f9548dab24df780,western_union,SK MOBILE HANDYSHOP,,Emmendingen,BADEN WURTTEMBERG,79312,DE,(+49) 00800-20010001,https://location.westernunion.com/de/baden-wurttemberg/emmendingen/72f7382a001425bc9f9548dab24df780,Mo-Sa 10:00-18:00,Western Union,Q861042

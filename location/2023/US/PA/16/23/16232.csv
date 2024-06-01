@@ -1,23 +1,28 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-81806,bluerhino,Tom's Riverside #64099,,Knox,PA,,US,+1 814-797-2240,,,Blue Rhino,Q65681213
-54933,citi,ATM FARMERS NATIONAL BANK,,Knox,PA,,US,,,,Citibank,Q857063
-https://www.edwardjones.com/us-en/financial-advisor/jim-mcconnell,edwardjones,James H McConnell,,Knox,PA,,US,+1 814-902-1012,https://www.edwardjones.com/us-en/financial-advisor/jim-mcconnell,Mo-Fr 08:30-16:30,Edward Jones,Q5343830
-2186,mightyflame,J.D. LUMBER & HARDWARE,,KNOX,PA,,US,+1 814-797-5987,,,Mighty Flame,
-https://restaurants.subway.com/#14984135,subway,Subway University Korner C-Stores,,Knox Clarion,PA,,US,+1 814-797-2221,https://restaurants.subway.com/united-states/pa/knox/rt-208-&-rt-338,Mo-Su 09:00-21:00,Subway,Q244457
-1369239,usps,KNOX,,KNOX,PA,,US,+1 814-797-1541,,Mo-Fr 09:00-17:00; Sa 09:00-12:00,United States Postal Service,Q668687
-1623200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,523 E RAILROAD ST,KNOX,PA,,US,,,,United States Postal Service,Q668687
-1623200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,523 E RAILROAD ST,KNOX,PA,,US,,,,United States Postal Service,Q668687
-1623200005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,523 E RAILROAD ST,KNOX,PA,,US,,,,United States Postal Service,Q668687
-1623200003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,8868 ROUTE 338,KNOX,PA,,US,,,,United States Postal Service,Q668687
-,visa,,,KNOX,PA,,US,,,,,
-,visa,,,KNOX,PA,,US,,,,,
-,visa,,,KNOX,PA,,US,,,,,
-,visa,,,KNOX,PA,,US,,,,,
-,visa,,,KNOX,PA,,US,,,,,
-,visa,,,KNOX,PA,,US,,,,,
-,visa,,,KNOX DALE,PA,,US,,,,,
-,visa,,,KNOX,PA,,US,,,,,
-,visa,,,KNOX,PA,,US,,,,,
-,visa,,,KNOX,PA,,US,,,,,
-,visa,,,KNOX,PA,,US,,,,,
-,visa,,,FRANKLIN,PA,,US,,,,,
+81806,bluerhino,Tom's Riverside #64099,,Knox,PA,16232,US,+1 814-797-2240,,,Blue Rhino,Q65681213
+54933,citi,ATM FARMERS NATIONAL BANK,,Knox,PA,16232,US,,,,Citibank,Q857063
+7865,dollar_general,Dollar General,,Knox,PA,16232,US,+1 814-297-0355,https://www.dollargeneral.com/store-directory/pa/knox/7865,Mo-Su 08:00-21:00,Dollar General,Q145168
+https://www.edwardjones.com/us-en/financial-advisor/jim-mcconnell,edwardjones,James H McConnell,,Knox,PA,16232,US,+1 814-902-1012,https://www.edwardjones.com/us-en/financial-advisor/jim-mcconnell,Mo-Fr 08:30-16:30,Edward Jones,Q5343830
+2186,mightyflame,J.D. LUMBER & HARDWARE,,KNOX,PA,16232,US,+1 814-797-5987,,,Mighty Flame,
+https://restaurants.subway.com/#14984135,subway,Subway University Korner C-Stores,,Knox Clarion,PA,16232,US,+1 814-797-2221,https://restaurants.subway.com/united-states/pa/knox/rt-208-&-rt-338,Mo-Su 09:00-21:00,Subway,Q244457
+19074,true_value_us,"KNOX COUNTRY FARM SUPPLY, INC.",,KNOX,PA,16232,US,+1 814-797-1256,http://ww3.truevalue.com/knoxcountryfarmsupplyinc/,,True Value,Q7847545
+1369239,usps,KNOX,,KNOX,PA,16232,US,+1 814-797-1541,,Mo-Fr 09:00-17:00; Sa 09:00-12:00,United States Postal Service,Q668687
+1623200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,523 E RAILROAD ST,KNOX,PA,16232,US,,,,United States Postal Service,Q668687
+1623200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,523 E RAILROAD ST,KNOX,PA,16232,US,,,,United States Postal Service,Q668687
+1623200005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,523 E RAILROAD ST,KNOX,PA,16232,US,,,,United States Postal Service,Q668687
+1623200003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,8868 ROUTE 338,KNOX,PA,16232,US,,,,United States Postal Service,Q668687
+,visa,,,KNOX,PA,16232,US,,,,,
+,visa,,,KNOX,PA,16232,US,,,,,
+,visa,,,KNOX,PA,16232,US,,,,,
+,visa,,,KNOX,PA,16232,US,,,,,
+,visa,,,KNOX,PA,16232,US,,,,,
+,visa,,,KNOX,PA,16232,US,,,,,
+,visa,,,KNOX,PA,16232,US,,,,,
+,visa,,,KNOX DALE,PA,16232,US,,,,,
+,visa,,,KNOX,PA,16232,US,,,,,
+,visa,,,KNOX,PA,16232,US,,,,,
+,visa,,,KNOX,PA,16232,US,,,,,
+,visa,,,KNOX,PA,16232,US,,,,,
+,visa,,,FRANKLIN,PA,16232,US,,,,,
+9fbba999209671b57135314d119e0814,western_union,DOLLAR GENERAL #7865,,Knox,PA,16232,US,+1 814-297-0355,https://location.westernunion.com/us/pa/knox/9fbba999209671b57135314d119e0814,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042
+68a2d54ec6e968123e253c9fb7e3b19e,western_union,BI-LO FOODS #775,,Knox,PA,16232,US,+1 814-797-2240,https://location.westernunion.com/us/pa/knox/68a2d54ec6e968123e253c9fb7e3b19e,Mo-Su 08:00-20:00,Western Union,Q861042

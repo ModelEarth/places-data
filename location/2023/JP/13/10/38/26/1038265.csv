@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-67002,botteg_aveneta,Tokyo - Nihonbashi Takashimaya,,Tokyo,Tokyo,,JP,+81 3-3246-9768,https://www.bottegaveneta.com/de-de/storelocator/tokyo-nihonbashitakashimaya,Mo-Su 10:30-19:30,BottegAveneta,Q894874
-9923716,hugo_boss,BOSS Menswear Shop,,Tokyo,13,,JP,+81 3-3246-4289,https://www.hugoboss.com/us/storedetail?storeid=9923716,Mo-Su 10:30-19:30,Hugo Boss,Q491627
-9923734,hugo_boss,BOSS Womenswear Shop,,Tokyo,13,,JP,+81 3-3231-5218,https://www.hugoboss.com/us/storedetail?storeid=9923734,Mo-Su 10:30-19:30,Hugo Boss,Q491627
-https://stores.petit-bateau.com/#1007464332,petit_bateau,Petit Bateau Nihonbashi Takashimaya,,Chuo City,Tokyo,,JP,+81 3-6214-3380,https://stores.petit-bateau.com/japan/chuo-city/nihonbashi-2-4-1,Mo-Su 10:30-19:30,Petit Bateau,Q3377090
+67002,botteg_aveneta,Tokyo - Nihonbashi Takashimaya,,Tokyo,Tokyo,1038265,JP,+81 3-3246-9768,https://www.bottegaveneta.com/de-de/storelocator/tokyo-nihonbashitakashimaya,Mo-Su 10:30-19:30,BottegAveneta,Q894874
+9923716,hugo_boss,BOSS Menswear Shop,,Tokyo,13,1038265,JP,+81 3-3246-4289,https://www.hugoboss.com/us/storedetail?storeid=9923716,Mo-Su 10:30-19:30,Hugo Boss,Q491627
+9923734,hugo_boss,BOSS Womenswear Shop,,Tokyo,13,1038265,JP,+81 3-3231-5218,https://www.hugoboss.com/us/storedetail?storeid=9923734,Mo-Su 10:30-19:30,Hugo Boss,Q491627
+https://stores.petit-bateau.com/#1007464332,petit_bateau,Petit Bateau Nihonbashi Takashimaya,,Chuo City,Tokyo,1038265,JP,+81 3-6214-3380,https://stores.petit-bateau.com/japan/chuo-city/nihonbashi-2-4-1,Mo-Su 10:30-19:30,Petit Bateau,Q3377090

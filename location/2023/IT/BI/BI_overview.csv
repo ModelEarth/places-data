@@ -1,73 +1,73 @@
 City,Place Name,Zipcode,Name
-Biella,arcaplanet_it,,unknown,Arcaplanet
-Quaregna,arcaplanet_it,,unknown,Arcaplanet
-Citta Della Pieve,avis,,unknown,Avis Italy Citta Della Pieve
-COSSATO,bmw_group,,unknown,DONATO MOTOR di Donato Luigino
-BIELLA,carrefour_it,,unknown,Carrefour Express VIA L. CUCCO 12 - BIELLA (BI)
-STRONA,carrefour_it,,unknown,Carrefour Express VIA FONTANELLA N.46 - STRONA (BI)
-PRAY,carrefour_it,,unknown,Carrefour Express VIA B. SELLA 135 - PRAY (BI)
-CREVACUORE,carrefour_it,,unknown,Carrefour Express VIA MATTEOTTI 16 - CREVACUORE (BI)
-unknown,conad_it,VIA MONTE MUCRONE 2/A 13888 MONGRANDO,unknown,Conad
-unknown,conad_it,VIA DEGLI ALCIATI 35/A 13874 MOTTALCIATA,unknown,unknown
-unknown,conad_it,VIA FIORITA SNC 13894 GAGLIANICO,unknown,Conad
-unknown,conad_it,VIA MARTIRI LIBERTA' 174 13897 OCCHIEPPO INFERIORE,unknown,Conad
-unknown,conad_it,VIA ISIDE VIANA 38 13878 CANDELO,unknown,Conad
-unknown,conad_it,VIA CIMITERO 1 13878 CANDELO,unknown,unknown
-unknown,conad_it,VIA MARCONI 18 13836 COSSATO,unknown,Conad
-unknown,conad_it,VIA GIACOMO MATTEOTTI 71 13811 ANDORNO MICCA,unknown,Conad
-unknown,conad_it,PIAZZA ALPINI D'ITALIA 9 13825 VALDILANA,unknown,Conad
-unknown,conad_it,VIA PROVINCIALE 243 13835 VALDILANA,unknown,Conad
-Biella,deichmann,,unknown,"DEICHMANN negozio Biella Strada Trossi, Ss 230"
-Vigliano Biellese,gamestop_it,,unknown,VIGLIANO BIELLESE
-Biella,gamestop_it,,unknown,BIELLA
-Vigliano Biellese,giunti_al_punto_it,Via Della Tollegna c/o Gallerie Bennet - Vigliano 13856 Vigliano Biellese BI,unknown,Libreria Giunti al Punto Vigliano Biellese
-CURINO,moneygram,,unknown,POSTE ITALIANE
-PRALUNGO,moneygram,,unknown,POSTE ITALIANE
-BIELLA,moneygram,,unknown,LUX DI RENZO SOLA & C. S.A.S.
-COSSATO,moneygram,,unknown,NON SOLO GIORNALI
-Ponderano,obi_eu,,unknown,Negozio OBI Biella
-MASSERANO,q8_italia,,unknown,Q8
-BIELLA,q8_italia,,unknown,Q8 Easy
-CAMBURZANO,q8_italia,,unknown,Q8
-VILLANOVA BIELLESE,q8_italia,,unknown,Q8
-SALUSSOLA,q8_italia,,unknown,Q8 Easy
-VIGLIANO BIELLESE,q8_italia,,unknown,Q8 Easy
-VALDILANA,q8_italia,,unknown,Q8
-unknown,remax_it,Via Matteotti 7 13900 Biella BI Italia,unknown,RE/MAX Unit
-unknown,skoda,,unknown,BL AUTO S.R.L.
-Bellaria-Igea Marina,tigota_it,,unknown,Tigotà
-Sant'Egidio alla Vibrata,tigota_it,,unknown,Tigotà
-Cittadella,tigota_it,,unknown,Tigotà
-Arbizzano-Santa Maria,tigota_it,,unknown,Tigotà
-Santa Croce sull'Arno,tigota_it,,unknown,Tigotà
-Biella,tigota_it,,unknown,Tigotà
-Verzate,tigota_it,,unknown,Tigotà
-Cinisello Balsamo,tigota_it,,unknown,Tigotà
-Bollate,tigota_it,,unknown,Tigotà
-Bagnolo Mella,tigota_it,,unknown,Tigotà
-Molinella,tigota_it,,unknown,Tigotà
-Meldola,tigota_it,,unknown,Tigotà
-COSSATO,visa,,unknown,unknown
-CAVAGLIA',visa,,unknown,unknown
-MONGRANDO,visa,,unknown,unknown
-PONDERANO,visa,,unknown,unknown
-BIELLA,visa,,unknown,unknown
-OCCHIEPPO INFERIORE,visa,,unknown,unknown
-CANDELO,visa,,unknown,unknown
-OCCHIEPPO SUPERIORE,visa,,unknown,unknown
-VIGLIANO BIELLESE,visa,,unknown,unknown
-VALLE MOSSO,visa,,unknown,unknown
-VALDILANA,visa,,unknown,unknown
-PONZONE,visa,,unknown,unknown
-PRAY,visa,,unknown,unknown
-Coggiola,western_union,,unknown,TORELLO CARLA
-Pray,western_union,,unknown,TABOZZI ENRICO
-Valdilana,western_union,,unknown,TABACCHERIA SPERUMANBEN
-Mosso,western_union,,unknown,MERLO ETTORE
-Biella,western_union,,unknown,ANDREOTTI MILENA
-Occhieppo Superiore,western_union,,unknown,DI TUTTO UN PO DI FERLA ALESSANDRO
-Ponderano,western_union,,unknown,MASARA MONICA
-Cossato,western_union,,unknown,ADA DI ANZALONE MARIA
-Cavaglia,western_union,,unknown,GAMBULLO DIEGO PIER ANTONIO
-Roppolo,western_union,,unknown,LA BRACE DI MONTORIO LORENZO
-Candelo,western_union,,unknown,ZUMAGLINO MARIELLA
+Biella,arcaplanet_it,"=""13900""",Arcaplanet
+Quaregna,arcaplanet_it,"=""13854""",Arcaplanet
+Citta Della Pieve,avis,"=""06062""",Avis Italy Citta Della Pieve
+COSSATO,bmw_group,"=""13836""",DONATO MOTOR di Donato Luigino
+BIELLA,carrefour_it,"=""13900""",Carrefour Express VIA L. CUCCO 12 - BIELLA (BI)
+STRONA,carrefour_it,"=""13823""",Carrefour Express VIA FONTANELLA N.46 - STRONA (BI)
+PRAY,carrefour_it,"=""13867""",Carrefour Express VIA B. SELLA 135 - PRAY (BI)
+CREVACUORE,carrefour_it,"=""13864""",Carrefour Express VIA MATTEOTTI 16 - CREVACUORE (BI)
+unknown,conad_it,"=""13888""",Conad
+unknown,conad_it,"=""13874""",unknown
+unknown,conad_it,"=""13894""",Conad
+unknown,conad_it,"=""13897""",Conad
+unknown,conad_it,"=""13878""",Conad
+unknown,conad_it,"=""13878""",unknown
+unknown,conad_it,"=""13836""",Conad
+unknown,conad_it,"=""13811""",Conad
+unknown,conad_it,"=""13825""",Conad
+unknown,conad_it,"=""13835""",Conad
+Biella,deichmann,"=""13900""","DEICHMANN negozio Biella Strada Trossi, Ss 230"
+Vigliano Biellese,gamestop_it,"=""13856""",VIGLIANO BIELLESE
+Biella,gamestop_it,"=""13900""",BIELLA
+Vigliano Biellese,giunti_al_punto_it,"=""13856""",Libreria Giunti al Punto Vigliano Biellese
+CURINO,moneygram,"=""13865""",POSTE ITALIANE
+PRALUNGO,moneygram,"=""13899""",POSTE ITALIANE
+BIELLA,moneygram,"=""13900""",LUX DI RENZO SOLA & C. S.A.S.
+COSSATO,moneygram,"=""13836""",NON SOLO GIORNALI
+Ponderano,obi_eu,"=""13875""",Negozio OBI Biella
+MASSERANO,q8_italia,"=""13866""",Q8
+BIELLA,q8_italia,"=""13900""",Q8 Easy
+CAMBURZANO,q8_italia,"=""13866""",Q8
+VILLANOVA BIELLESE,q8_italia,"=""13030""",Q8
+SALUSSOLA,q8_italia,"=""13885""",Q8 Easy
+VIGLIANO BIELLESE,q8_italia,"=""13856""",Q8 Easy
+VALDILANA,q8_italia,"=""13835""",Q8
+unknown,remax_it,"=""13900""",RE/MAX Unit
+unknown,skoda,"=""13866""",BL AUTO S.R.L.
+Bellaria-Igea Marina,tigota_it,"=""47814""",Tigotà
+Sant'Egidio alla Vibrata,tigota_it,"=""64016""",Tigotà
+Cittadella,tigota_it,"=""35013""",Tigotà
+Arbizzano-Santa Maria,tigota_it,"=""37024""",Tigotà
+Santa Croce sull'Arno,tigota_it,"=""56029""",Tigotà
+Biella,tigota_it,"=""13900""",Tigotà
+Verzate,tigota_it,"=""27050""",Tigotà
+Cinisello Balsamo,tigota_it,"=""20092""",Tigotà
+Bollate,tigota_it,"=""20021""",Tigotà
+Bagnolo Mella,tigota_it,"=""25021""",Tigotà
+Molinella,tigota_it,"=""40062""",Tigotà
+Meldola,tigota_it,"=""47014""",Tigotà
+COSSATO,visa,"=""13836""",unknown
+CAVAGLIA',visa,"=""13881""",unknown
+MONGRANDO,visa,"=""13888""",unknown
+PONDERANO,visa,"=""13875""",unknown
+BIELLA,visa,"=""13900""",unknown
+OCCHIEPPO INFERIORE,visa,"=""13897""",unknown
+CANDELO,visa,"=""13878""",unknown
+OCCHIEPPO SUPERIORE,visa,"=""13898""",unknown
+VIGLIANO BIELLESE,visa,"=""13856""",unknown
+VALLE MOSSO,visa,"=""13825""",unknown
+VALDILANA,visa,"=""13835""",unknown
+PONZONE,visa,"=""13835""",unknown
+PRAY,visa,"=""13867""",unknown
+Coggiola,western_union,"=""13013""",TORELLO CARLA
+Pray,western_union,"=""13867""",TABOZZI ENRICO
+Valdilana,western_union,"=""13835""",TABACCHERIA SPERUMANBEN
+Mosso,western_union,"=""13822""",MERLO ETTORE
+Biella,western_union,"=""13900""",ANDREOTTI MILENA
+Occhieppo Superiore,western_union,"=""13898""",DI TUTTO UN PO DI FERLA ALESSANDRO
+Ponderano,western_union,"=""13875""",MASARA MONICA
+Cossato,western_union,"=""13836""",ADA DI ANZALONE MARIA
+Cavaglia,western_union,"=""13881""",GAMBULLO DIEGO PIER ANTONIO
+Roppolo,western_union,"=""13883""",LA BRACE DI MONTORIO LORENZO
+Candelo,western_union,"=""13878""",ZUMAGLINO MARIELLA

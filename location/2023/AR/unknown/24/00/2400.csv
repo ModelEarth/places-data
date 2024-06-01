@@ -1,11 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-Ford60048ARGes,ford,ALBINO PICCO E HIJO,,San Francisco,,,AR,,www.fordpicco.com.ar,Mo-Fr 08:00-19:00; Sa 08:00-12:00,Ford,Q44294
-Ford878ARGes,ford,QUICK LANE SAN FRANCISCO,,San Francisco,,,AR,,www.quicklane.com.ar,,Ford,Q44294
-71032256,moneygram,MEGATONE - SAN FRANCISCO,,SAN FRANCISCO,,,AR,+54 3564 42-0621,,Mo-Fr 08:00-20:00; Sa 08:30-20:00; Su 00:00-24:00,MoneyGram,Q1944412
-AR_10038677,shell,PENTACOMB S.A.,,SAN FRANCISCO,,,AR,+54 3564 43-9100,https://find.shell.com/ar/fuel/AR_10038677-pentacomb-s-a,24/7,Shell,Q110716465
-,visa,,,CRDOBA,,,AR,,,,,
-,visa,,,CÓRDOBA,,,AR,,,,,
-,visa,,,CORDOBA,,,AR,,,,,
-,visa,,,CORDOBA,,,AR,,,,,
-,visa,,,CORDOBA,,,AR,,,,,
-,visa,,,CORDOBA,,,AR,,,,,
+Ford60048ARGes,ford,ALBINO PICCO E HIJO,,San Francisco,,2400,AR,,www.fordpicco.com.ar,Mo-Fr 08:00-19:00; Sa 08:00-12:00,Ford,Q44294
+Ford878ARGes,ford,QUICK LANE SAN FRANCISCO,,San Francisco,,2400,AR,,www.quicklane.com.ar,,Ford,Q44294
+73653141,moneygram,TU PUNTO DE ENCUENTRO I - SAN FRANCISCO,,SAN FRANCISCO,,2400,AR,+54 3492 43-8000,,Mo-Fr 08:00-19:00; Sa-Su 00:00-24:00,MoneyGram,Q1944412
+74134300,moneygram,CORDOBA SHOPPING,,SAN FRANCISCO,,2400,AR,+54 351 714-6771,,Mo-Su 09:00-21:00,MoneyGram,Q1944412
+71032256,moneygram,MEGATONE - SAN FRANCISCO,,SAN FRANCISCO,,2400,AR,+54 3564 42-0621,,Mo-Fr 08:00-20:00; Sa 08:30-20:00; Su 00:00-24:00,MoneyGram,Q1944412
+AR_10038677,shell,PENTACOMB S.A.,,SAN FRANCISCO,,2400,AR,+54 3564 43-9100,https://find.shell.com/ar/fuel/AR_10038677-pentacomb-s-a,24/7,Shell,Q110716465
+,visa,,,CRDOBA,,2400,AR,,,,,
+,visa,,,CÓRDOBA,,2400,AR,,,,,
+,visa,,,CORDOBA,,2400,AR,,,,,
+,visa,,,CORDOBA,,2400,AR,,,,,
+,visa,,,CORDOBA,,2400,AR,,,,,
+,visa,,,CORDOBA,,2400,AR,,,,,

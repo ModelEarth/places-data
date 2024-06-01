@@ -1,24 +1,27 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-159424,bluerhino,True Value - Mount Bethel Hdw #18603,,Mount Bethel,PA,,US,+1 570-897-6887,,,Blue Rhino,Q65681213
-86046,citi,ATM Village Market,,Mount Bethel,PA,,US,,,,Citibank,Q857063
-0630678100,sunoco_us,Sunoco,,MOUNT BETHEL,PA,,US,+1 570-897-0321,,,Sunoco,Q1423218
-1373962,usps,MOUNT BETHEL,,MOUNT BETHEL,PA,,US,+1 570-897-5131,,"Mo-Fr 08:30-12:00,13:15-17:00; Sa 08:30-12:00",United States Postal Service,Q668687
-1834300004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2 MOUNT BETHEL PLZ,MT BETHEL,PA,,US,,,,United States Postal Service,Q668687
-1834300006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2 MOUNT BETHEL PLZ,MT BETHEL,PA,,US,,,,United States Postal Service,Q668687
-1834300002,usps_collection_boxes,USPS COLLECTION BOX - EXPRESS,2 MOUNT BETHEL PLZ,MT BETHEL,PA,,US,,,,United States Postal Service,Q668687
-1834300003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2 MOUNT BETHEL PLZ,MT BETHEL,PA,,US,,,,United States Postal Service,Q668687
-1834300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2 MOUNT BETHEL PLZ,MT BETHEL,PA,,US,,,,United States Postal Service,Q668687
-,visa,,,MOUNT BETHEL,PA,,US,,,,,
-,visa,,,MT BETHEL,PA,,US,,,,,
-,visa,,,MT BETHEL,PA,,US,,,,,
-,visa,,,MOUNT BETHEL,PA,,US,,,,,
-,visa,,,MT. BETHEL,PA,,US,,,,,
-,visa,,,MT BETHEL,PA,,US,,,,,
-,visa,,,MOUNT BETHEL,PA,,US,,,,,
-,visa,,,MOUNT BETHEL,PA,,US,,,,,
-,visa,,,MT BETHEL,PA,,US,,,,,
-,visa,,,BETHEL,PA,,US,,,,,
-,visa,,,BETHEL,PA,,US,,,,,
-,visa,,,MT BETHEL,PA,,US,,,,,
-,visa,,,MT BETHEL,PA,,US,,,,,
-,visa,,,MT. BETHEL,PA,,US,,,,,
+159424,bluerhino,True Value - Mount Bethel Hdw #18603,,Mount Bethel,PA,18343,US,+1 570-897-6887,,,Blue Rhino,Q65681213
+86046,citi,ATM Village Market,,Mount Bethel,PA,18343,US,,,,Citibank,Q857063
+15146,dollar_general,Dollar General,,Mount Bethel,PA,18343,US,+1 570-231-3850,https://www.dollargeneral.com/store-directory/pa/mount-bethel/15146,Mo-Su 08:00-22:00,Dollar General,Q145168
+0630678100,sunoco_us,Sunoco,,MOUNT BETHEL,PA,18343,US,+1 570-897-0321,,,Sunoco,Q1423218
+18603,true_value_us,Mount Bethel True Value Hardware,,Mount Bethel,PA,18343,US,+1 570-897-6887,http://www.truevalue.com/mountbethel,,True Value,Q7847545
+1373962,usps,MOUNT BETHEL,,MOUNT BETHEL,PA,18343,US,+1 570-897-5131,,"Mo-Fr 08:30-12:00,13:15-17:00; Sa 08:30-12:00",United States Postal Service,Q668687
+1834300004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2 MOUNT BETHEL PLZ,MT BETHEL,PA,18343,US,,,,United States Postal Service,Q668687
+1834300006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2 MOUNT BETHEL PLZ,MT BETHEL,PA,18343,US,,,,United States Postal Service,Q668687
+1834300002,usps_collection_boxes,USPS COLLECTION BOX - EXPRESS,2 MOUNT BETHEL PLZ,MT BETHEL,PA,18343,US,,,,United States Postal Service,Q668687
+1834300003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2 MOUNT BETHEL PLZ,MT BETHEL,PA,18343,US,,,,United States Postal Service,Q668687
+1834300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2 MOUNT BETHEL PLZ,MT BETHEL,PA,18343,US,,,,United States Postal Service,Q668687
+,visa,,,MOUNT BETHEL,PA,18343,US,,,,,
+,visa,,,MT BETHEL,PA,18343,US,,,,,
+,visa,,,MT BETHEL,PA,18343,US,,,,,
+,visa,,,MOUNT BETHEL,PA,18343,US,,,,,
+,visa,,,MT. BETHEL,PA,18343,US,,,,,
+,visa,,,MT BETHEL,PA,18343,US,,,,,
+,visa,,,MOUNT BETHEL,PA,18343,US,,,,,
+,visa,,,MOUNT BETHEL,PA,18343,US,,,,,
+,visa,,,MT BETHEL,PA,18343,US,,,,,
+,visa,,,BETHEL,PA,18343,US,,,,,
+,visa,,,BETHEL,PA,18343,US,,,,,
+,visa,,,MT BETHEL,PA,18343,US,,,,,
+,visa,,,MT BETHEL,PA,18343,US,,,,,
+,visa,,,MT. BETHEL,PA,18343,US,,,,,
+74209188e3cc32e39e747f3ed6dbb5a7,western_union,DOLLAR GENERAL #15146,,Mount Bethel,PA,18343,US,+1 570-231-3850,https://location.westernunion.com/us/pa/mount-bethel/74209188e3cc32e39e747f3ed6dbb5a7,Mo-Su 08:00-22:00,Western Union,Q861042

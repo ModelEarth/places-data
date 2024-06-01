@@ -1,51 +1,51 @@
 City,Place Name,Zipcode,Name
-Kabupaten Sleman,ashley_furniture,,unknown,"Ashley Kabupaten Sleman, JT"
-Wonosobo,little_free_library,,unknown,Perpustakaan Mini Ngesti Rahayu #109782 Wonosobo Jawa Tengah
-Semarang,mercedes_benz,,unknown,PT. Kalimas Arubu Indonesia
-SOLO,visa,,unknown,unknown
-PURWOKERTO,visa,,unknown,unknown
-TEGAL,visa,,unknown,unknown
-PURBALINGGA,visa,,unknown,unknown
-PEMALANG,visa,,unknown,unknown
-PEKALONGAN,visa,,unknown,unknown
-TEMANGGUNG,visa,,unknown,unknown
-MAGELANG,visa,,unknown,unknown
-SEMARANG,visa,,unknown,unknown
-SALATIGA,visa,,unknown,unknown
-YOGYAKARTA,visa,,unknown,unknown
-KUDUS,visa,,unknown,unknown
-Surakarta,western_union,,unknown,PEGADAIAN UPC MOJOSONGO
-Semarang,western_union,,unknown,PT POS KPC KARANGANYAR DEMAK
-Temanggung,western_union,,unknown,PT POS KPC KRANGGAN
-Boyolali,western_union,,unknown,PT POS KPC JUWANGI
-Kebumen,western_union,,unknown,PT POS KPC KUTOWINANGUN
-Banjarnegara,western_union,,unknown,PT POS KPC DIENG
-Pekalongan,western_union,,unknown,PT POS KPC SRAGI
-Pemalang,western_union,,unknown,BRI KCP COMAL
-Purbalingga,western_union,,unknown,PT POS KPC KARANGREJO
-Tegal,western_union,,unknown,BRI UNIT PAGONGAN TEGAL
-Cilacap,western_union,,unknown,BRI KC MAJENANG
-Purwokerto,western_union,,unknown,PEGADAIAN CPS PASAR WAGE
-Banyumas,western_union,,unknown,BRI KC PURWOKERTO
-Jepara,western_union,,unknown,PEGADAIAN UPC MAYONG
-Karanganyar,western_union,,unknown,PT POS KPC NGRINGO
-Brebes,western_union,,unknown,BRI UNIT SITANGGAL BREBES
-Magelang,western_union,,unknown,BPD JATENG KCP PASAR BANDONGAN
-Blora,western_union,,unknown,PT POS LE MEDANG
-Ungaran,western_union,,unknown,BPD JATENG KCP PASAR BABADAN
-Wonogiri,western_union,,unknown,PT POS KPC JATIPURNO
-Pati,western_union,,unknown,PT POS KPC JAKEN
-Rembang,western_union,,unknown,BPD JATENG KCP PASAR KOTA
-Purworejo,western_union,,unknown,BPD JATENG KCP PURWODADI
-Wonosobo,western_union,,unknown,PT POS KPC KALIKAJAR
-Solo,western_union,,unknown,PT POS KPC GONDANGREJO
-Sukoharjo,western_union,,unknown,PT POS KPC SOLOUMS
-Klaten,western_union,,unknown,BRI KCP DELANGGU
-Batang,western_union,,unknown,PEGADAIAN UPC LIMPUNG
-Kendal,western_union,,unknown,PT POS LE KENDALKANTORPAJAK
-Salatiga,western_union,,unknown,BRI KC SALATIGA
-Ambarawa,western_union,,unknown,BPD JATENG KK RSUD AMBARAWA
-Sragen,western_union,,unknown,PT POS KPC JENAR
-Demak,western_union,,unknown,PEGADAIAN UPC GAJAH
-Grobogan,western_union,,unknown,BRI KC PURWODADI
-Kudus,western_union,,unknown,PT POS LE POSTSHOPJEKULO
+Kabupaten Sleman,ashley_furniture,"=""55281""","Ashley Kabupaten Sleman, JT"
+Wonosobo,little_free_library,"=""56373""",Perpustakaan Mini Ngesti Rahayu #109782 Wonosobo Jawa Tengah
+Semarang,mercedes_benz,"=""50118""",PT. Kalimas Arubu Indonesia
+SOLO,visa,"=""57254""",unknown
+PURWOKERTO,visa,"=""53141""",unknown
+TEGAL,visa,"=""52181""",unknown
+PURBALINGGA,visa,"=""53313""",unknown
+PEMALANG,visa,"=""52361""",unknown
+PEKALONGAN,visa,"=""51262""",unknown
+TEMANGGUNG,visa,"=""56212""",unknown
+MAGELANG,visa,"=""56272""",unknown
+SEMARANG,visa,"=""50137""",unknown
+SALATIGA,visa,"=""50746""",unknown
+YOGYAKARTA,visa,"=""57454""",unknown
+KUDUS,visa,"=""59137""",unknown
+Surakarta,western_union,unknown,PEGADAIAN UPC MOJOSONGO
+Semarang,western_union,"=""59582""",PT POS KPC KARANGANYAR DEMAK
+Temanggung,western_union,"=""67352""",PT POS KPC KRANGGAN
+Boyolali,western_union,"=""21256""",PT POS KPC JUWANGI
+Kebumen,western_union,"=""22600""",PT POS KPC KUTOWINANGUN
+Banjarnegara,western_union,"=""53459""",PT POS KPC DIENG
+Pekalongan,western_union,"=""51155""",PT POS KPC SRAGI
+Pemalang,western_union,"=""52363""",BRI KCP COMAL
+Purbalingga,western_union,"=""53357""",PT POS KPC KARANGREJO
+Tegal,western_union,unknown,BRI UNIT PAGONGAN TEGAL
+Cilacap,western_union,"=""53257""",BRI KC MAJENANG
+Purwokerto,western_union,unknown,PEGADAIAN CPS PASAR WAGE
+Banyumas,western_union,"=""53131""",BRI KC PURWOKERTO
+Jepara,western_union,"=""59463""",PEGADAIAN UPC MAYONG
+Karanganyar,western_union,"=""67275""",PT POS KPC NGRINGO
+Brebes,western_union,unknown,BRI UNIT SITANGGAL BREBES
+Magelang,western_union,unknown,BPD JATENG KCP PASAR BANDONGAN
+Blora,western_union,unknown,PT POS LE MEDANG
+Ungaran,western_union,unknown,BPD JATENG KCP PASAR BABADAN
+Wonogiri,western_union,unknown,PT POS KPC JATIPURNO
+Pati,western_union,"=""20232""",PT POS KPC JAKEN
+Rembang,western_union,unknown,BPD JATENG KCP PASAR KOTA
+Purworejo,western_union,unknown,BPD JATENG KCP PURWODADI
+Wonosobo,western_union,"=""63173""",PT POS KPC KALIKAJAR
+Solo,western_union,"=""63200""",PT POS KPC GONDANGREJO
+Sukoharjo,western_union,unknown,PT POS KPC SOLOUMS
+Klaten,western_union,"=""57471""",BRI KCP DELANGGU
+Batang,western_union,unknown,PEGADAIAN UPC LIMPUNG
+Kendal,western_union,"=""51314""",PT POS LE KENDALKANTORPAJAK
+Salatiga,western_union,"=""50711""",BRI KC SALATIGA
+Ambarawa,western_union,unknown,BPD JATENG KK RSUD AMBARAWA
+Sragen,western_union,"=""63271""",PT POS KPC JENAR
+Demak,western_union,"=""59581""",PEGADAIAN UPC GAJAH
+Grobogan,western_union,"=""58111""",BRI KC PURWODADI
+Kudus,western_union,"=""59382""",PT POS LE POSTSHOPJEKULO

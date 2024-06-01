@@ -1,10 +1,10 @@
 City,Place Name,Zipcode,Name
-Las Cabras,shell,,unknown,Shell
-San Vicente De Tagua Tagua,shell,,unknown,Shell
-Marchigue,shell,,unknown,Shell
-Santa Cruz,shell,,unknown,Shell
-Rengo,shell,,unknown,Shell
-San Fernando,shell,,unknown,Shell
-Requínoa,shell,,unknown,Shell
-Rancagua,shell,,unknown,Shell
-San Francisco de Mostazal,shell,,unknown,Shell
+Las Cabras,shell,"=""0""",Shell
+San Vicente De Tagua Tagua,shell,"=""0""",Shell
+Marchigue,shell,unknown,Shell
+Santa Cruz,shell,"=""0""",Shell
+Rengo,shell,"=""0""",Shell
+San Fernando,shell,"=""0""",Shell
+Requínoa,shell,unknown,Shell
+Rancagua,shell,"=""0""",Shell
+San Francisco de Mostazal,shell,"=""0""",Shell

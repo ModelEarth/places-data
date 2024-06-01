@@ -1,17 +1,64 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CKLV0001,calvin_klein,Calvin Klein Jeans,,Riga,,,LV,00371 (0) 67104476,,Mo-Su 10:00-21:00,Calvin Klein,Q1068628
-15186044,esprit,Esprit Franchise Store Riga,,Riga,,,LV,+371 67 104 463,"https://www.esprit.com/storefinder?storeid=15186044&location=56.94740000,24.11290000",Mo-Su 10:00-21:00,Esprit,Q532746
-LV0301,hm,Galerija Centrs,,Riga,,,LV,+371 66 188 800,,Mo-Su 10:00-21:00,H&M,Q188326
-5b3cb3fac00458481b4379b2,newyorker,NEW YORKER,"Riharda Vāgnera iela 2, 1050 Riga",Riga,,,LV,+371 67 791 524,,Mo-Su 10:00-20:00,New Yorker,Q706421
-THLV0004,tommy_hilfiger,Tommy Hilfiger,,Riga,,,LV,+371 25 901 398,,,Tommy Hilfiger,Q634881
-,visa,,,RIGA,,,LV,,,,,
-,visa,,,RIGA,,,LV,,,,,
-,visa,,,RIGA,,,LV,,,,,
-,visa,,,RIGA,,,LV,,,,,
-,visa,,,RIGA,,,LV,,,,,
-,visa,,,RIGA,,,LV,,,,,
-,visa,,,RIGA,,,LV,,,,,
-,visa,,,RIGA,,,LV,,,,,
-,visa,,,RIGA,,,LV,,,,,
-,visa,,,RIGA,,,LV,,,,,
-,visa,,,RIGA,,,LV,,,,,
+CKLV0001,calvin_klein,Calvin Klein Jeans,,Riga,,1050,LV,00371 (0) 67104476,,Mo-Su 10:00-21:00,Calvin Klein,Q1068628
+8434,church_of_england_gb,St Saviour's Anglican Church in Riga,"Anglikanu iela 2A, Riga",,,1050,LV,+371 25 171 989,https://www.achurchnearyou.com/church/8434/,,,
+0001043677,ecco,ECCO Galerija Centrs,,Riga,,1050,LV,+371 20 027 724,,Mo-Su 10:00-21:00,Ecco,Q1280255
+15186044,esprit,Esprit Franchise Store Riga,,Riga,,1050,LV,+371 67 104 463,"https://www.esprit.com/storefinder?storeid=15186044&location=56.94740000,24.11290000",Mo-Su 10:00-21:00,Esprit,Q532746
+LV0301,hm,Galerija Centrs,,Riga,,1050,LV,+371 66 188 800,,Mo-Su 10:00-21:00,H&M,Q188326
+72636509,moneygram,E-LATS - RIGA - MERKELA,,RIGA,,1050,LV,+371 27 053 652,,Mo-Su 08:00-20:00,MoneyGram,Q1944412
+69255414,moneygram,E-LATS - RIGA - ORIGO,,RIGA,,1050,LV,+371 67 226 765,,Mo-Su 08:00-21:00,MoneyGram,Q1944412
+70144420,moneygram,MONEY EXPRESS - RIGA - MERKELA,,RIGA,,1050,LV,+371 20 274 398,,Mo-Su 09:00-21:00,MoneyGram,Q1944412
+71052126,moneygram,MONEY EXPRESS - MERKELA 2,,RIGA,,1050,LV,+371 66 155 333,,Mo-Su 09:00-21:00,MoneyGram,Q1944412
+71223421,moneygram,MONEY EXPRESS - STACIJA,,RIGA,,1050,LV,+371 25 667 111,,Mo-Su 09:00-21:00,MoneyGram,Q1944412
+5b3cb3fac00458481b4379b2,newyorker,NEW YORKER,"Riharda Vāgnera iela 2, 1050 Riga",Riga,,1050,LV,+371 67 791 524,,Mo-Su 10:00-20:00,New Yorker,Q706421
+411-41101,skoda,Green Motors,,,,1050,LV,,,,Skoda,Q29637
+https://restaurants.subway.com/#14926050,subway,Subway,,Riga,,1050,LV,+371 20 604 444,https://restaurants.subway.com/lv/latvija/riga/merkela-iela-6-3,Mo-Su 09:00-20:00,Subway,Q244457
+TBL-8270,timberland,Timberland - Timberland - Centrs,,Riga,,1050,LV,+371 67 220 924,,,Timberland,Q1539185
+THLV0004,tommy_hilfiger,Tommy Hilfiger,,Riga,,1050,LV,+371 25 901 398,,,Tommy Hilfiger,Q634881
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,
+,visa,,,RIGA,,1050,LV,,,,,

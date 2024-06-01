@@ -1,3 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CSE04LU01X,citroen,Sture Bil & Motorservice,,Karlskoga,,,SE,+46 586 552 06,https://sturesbil.citroen.se,,Citroen,Q6746
-PSE250U01X,peugeot_se,Sture Bil & Motorservice,,Karlskoga,,,SE,+46 586 552 06,https://sturesbil.peugeot.se,,Peugeot,Q6742
+CSE04LU01X,citroen,Sture Bil & Motorservice,,Karlskoga,,69135,SE,+46 586 552 06,https://sturesbil.citroen.se,,Citroen,Q6746
+37150650,nissan_europe,Stures Bil & Motorservice,,Karlskoga,,69135,SE,+46 586 552 06,https://www.sturesbil.se/,,Nissan,Q20165
+PSE250U01X,peugeot_se,Sture Bil & Motorservice,,Karlskoga,,69135,SE,+46 586 552 06,https://sturesbil.peugeot.se,,Peugeot,Q6742

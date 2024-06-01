@@ -1,21 +1,21 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-3832,carrefour_it,Carrefour Express VIA SAN FRANCESCO DA BUTI 40 - PISA (PI),,PISA,PI,,IT,,https://www.carrefour.it/punti-vendita/carrefour-express-pisa-via-san-francesco-da-buti-40-3832.html,Mo-Su 08:00-21:00,Carrefour Express,Q2940190
-4942,carrefour_it,Carrefour Express PIAZZA SANT'ANTONIO 4 - PISA (PI),,PISA,PI,,IT,,https://www.carrefour.it/punti-vendita/carrefour-express-pisa-piazza-santantonio-4-4942.html,Mo-Su 08:00-21:00,Carrefour Express,Q2940190
-4091,carrefour_it,Carrefour Express VIA SAN MARTINO 69 - PISA (PI),,PISA,PI,,IT,,https://www.carrefour.it/punti-vendita/carrefour-express-pisa-via-san-martino-69-4091.html,Mo-Su 08:00-21:00,Carrefour Express,Q2940190
-147045,conad_it,Conad City,"VIA SAN GIUSEPPE COTTOLENGO 5, 56125 PISA",,PI,,IT,+39 050 500192,https://www.conad.it/ricerca-negozi/conad-city-via-san-giuseppe-cottolengo-5-56125-pisa--009203,Mo-Sa 08:00-20:30; Su 09:00-20:00,Conad City,Q57543102
-86,dan_john,Dan John Pisa,,Pisa,Pisa,,IT,+39 050 721 5001,https://stores.danjohn.com/it/italia/pisa/dan-john-pisa,,Dan John,Q116304215
-72879298,moneygram,NET&MONEY,,PISA,PI,,IT,+39 050 520 8819,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
-74109607,moneygram,FAHAD CARTOLERIA - PISA,,PISA,PI,,IT,+39 327 940 4602,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
-68566052,moneygram,RAHMAN MD MAHFUZUR,,PISA,PI,,IT,+39 050 991 1385,,Mo-Su 08:00-23:00,MoneyGram,Q1944412
-74816220,moneygram,UDDIN POINT,,PISA,PI,,IT,+39 349 670 5118,,Mo-Su 07:00-23:00,MoneyGram,Q1944412
-70714889,moneygram,HOSSAIN ANWAR - #2,,PISA,PI,,IT,+39 050 41254,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
-45782163,moneygram,HOSSAIN ANWAR,,PISA,PI,,IT,5029387,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
-00PV004116,q8_italia,Q8 Easy,,PISA,PI,,IT,,,,Q8 Easy,Q1806948
-,visa,,,PISA,PI,,IT,,,,,
-ccf694f78c6bb9b542e32e5737ac163f,western_union,RAHMAN MD MAHFUZUR,,Pisa,PISA,,IT,+39 050 220 0123,https://location.westernunion.com/it/pisa/pisa/ccf694f78c6bb9b542e32e5737ac163f,Mo-Su 09:00-21:00,Western Union,Q861042
-f7aec06a7688bf71ec851836036b63a9,western_union,MAISA CARTOLERIA DI SAPON MD,,Pisa,PISA,,IT,+39 050 26288,https://location.westernunion.com/it/pisa/pisa/f7aec06a7688bf71ec851836036b63a9,Mo-Su 09:00-21:00,Western Union,Q861042
-42e8428e1f11fd47ce77bfd727154c35,western_union,HOSSAIN ANWAR,,Pisa,PISA,,IT,+39 050 29387,https://location.westernunion.com/it/pisa/pisa/42e8428e1f11fd47ce77bfd727154c35,Mo-Su 08:30-21:30,Western Union,Q861042
-8dad6008dec702ed1c9e2730bf6ef581,western_union,FAHAD CARTOLERIA DI SARKER MD MAHABUB AL,,Pisa,PISA,,IT,+39 050 520 9870,https://location.westernunion.com/it/pisa/pisa/8dad6008dec702ed1c9e2730bf6ef581,Mo-Su 08:00-22:00,Western Union,Q861042
-381ea4216b00580c2890697911ace8b3,western_union,NET AND MONEY TRANSFER DI AKTER AYSA,,Pisa,PISA,,IT,+39 050 520 8819,https://location.westernunion.com/it/pisa/pisa/381ea4216b00580c2890697911ace8b3,Mo-Su 09:30-21:00,Western Union,Q861042
-2b44474a639ec1ce67465db765175b17,western_union,HOSSAIN ANWAR,,Pisa,PISA,,IT,+39 050 41254,https://location.westernunion.com/it/pisa/pisa/2b44474a639ec1ce67465db765175b17,Mo-Su 08:30-23:00,Western Union,Q861042
-77,yves_rocher_it,Yves Rocher Italia,,Pisa,PI,,IT,+39 050 500288,,Mo-Su 09:30-19:30,Yves Rocher,Q1477321
+3832,carrefour_it,Carrefour Express VIA SAN FRANCESCO DA BUTI 40 - PISA (PI),,PISA,PI,56125,IT,,https://www.carrefour.it/punti-vendita/carrefour-express-pisa-via-san-francesco-da-buti-40-3832.html,Mo-Su 08:00-21:00,Carrefour Express,Q2940190
+4942,carrefour_it,Carrefour Express PIAZZA SANT'ANTONIO 4 - PISA (PI),,PISA,PI,56125,IT,,https://www.carrefour.it/punti-vendita/carrefour-express-pisa-piazza-santantonio-4-4942.html,Mo-Su 08:00-21:00,Carrefour Express,Q2940190
+4091,carrefour_it,Carrefour Express VIA SAN MARTINO 69 - PISA (PI),,PISA,PI,56125,IT,,https://www.carrefour.it/punti-vendita/carrefour-express-pisa-via-san-martino-69-4091.html,Mo-Su 08:00-21:00,Carrefour Express,Q2940190
+147045,conad_it,Conad City,"VIA SAN GIUSEPPE COTTOLENGO 5, 56125 PISA",,PI,56125,IT,+39 050 500192,https://www.conad.it/ricerca-negozi/conad-city-via-san-giuseppe-cottolengo-5-56125-pisa--009203,Mo-Sa 08:00-20:30; Su 09:00-20:00,Conad City,Q57543102
+86,dan_john,Dan John Pisa,,Pisa,Pisa,56125,IT,+39 050 721 5001,https://stores.danjohn.com/it/italia/pisa/dan-john-pisa,,Dan John,Q116304215
+72879298,moneygram,NET&MONEY,,PISA,PI,56125,IT,+39 050 520 8819,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
+74109607,moneygram,FAHAD CARTOLERIA - PISA,,PISA,PI,56125,IT,+39 327 940 4602,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
+68566052,moneygram,RAHMAN MD MAHFUZUR,,PISA,PI,56125,IT,+39 050 991 1385,,Mo-Su 08:00-23:00,MoneyGram,Q1944412
+74816220,moneygram,UDDIN POINT,,PISA,PI,56125,IT,+39 349 670 5118,,Mo-Su 07:00-23:00,MoneyGram,Q1944412
+70714889,moneygram,HOSSAIN ANWAR - #2,,PISA,PI,56125,IT,+39 050 41254,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
+45782163,moneygram,HOSSAIN ANWAR,,PISA,PI,56125,IT,5029387,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
+00PV004116,q8_italia,Q8 Easy,,PISA,PI,56125,IT,,,,Q8 Easy,Q1806948
+,visa,,,PISA,PI,56125,IT,,,,,
+ccf694f78c6bb9b542e32e5737ac163f,western_union,RAHMAN MD MAHFUZUR,,Pisa,PISA,56125,IT,+39 050 220 0123,https://location.westernunion.com/it/pisa/pisa/ccf694f78c6bb9b542e32e5737ac163f,Mo-Su 09:00-21:00,Western Union,Q861042
+f7aec06a7688bf71ec851836036b63a9,western_union,MAISA CARTOLERIA DI SAPON MD,,Pisa,PISA,56125,IT,+39 050 26288,https://location.westernunion.com/it/pisa/pisa/f7aec06a7688bf71ec851836036b63a9,Mo-Su 09:00-21:00,Western Union,Q861042
+42e8428e1f11fd47ce77bfd727154c35,western_union,HOSSAIN ANWAR,,Pisa,PISA,56125,IT,+39 050 29387,https://location.westernunion.com/it/pisa/pisa/42e8428e1f11fd47ce77bfd727154c35,Mo-Su 08:30-21:30,Western Union,Q861042
+8dad6008dec702ed1c9e2730bf6ef581,western_union,FAHAD CARTOLERIA DI SARKER MD MAHABUB AL,,Pisa,PISA,56125,IT,+39 050 520 9870,https://location.westernunion.com/it/pisa/pisa/8dad6008dec702ed1c9e2730bf6ef581,Mo-Su 08:00-22:00,Western Union,Q861042
+381ea4216b00580c2890697911ace8b3,western_union,NET AND MONEY TRANSFER DI AKTER AYSA,,Pisa,PISA,56125,IT,+39 050 520 8819,https://location.westernunion.com/it/pisa/pisa/381ea4216b00580c2890697911ace8b3,Mo-Su 09:30-21:00,Western Union,Q861042
+2b44474a639ec1ce67465db765175b17,western_union,HOSSAIN ANWAR,,Pisa,PISA,56125,IT,+39 050 41254,https://location.westernunion.com/it/pisa/pisa/2b44474a639ec1ce67465db765175b17,Mo-Su 08:30-23:00,Western Union,Q861042
+77,yves_rocher_it,Yves Rocher Italia,,Pisa,PI,56125,IT,+39 050 500288,,Mo-Su 09:30-19:30,Yves Rocher,Q1477321

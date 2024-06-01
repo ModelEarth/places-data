@@ -1,28 +1,28 @@
 City,Place Name,Zipcode,Name
-Dededo,coldstone_creamery,,unknown,Cold Stone Creamery
-Tamuning,coldstone_creamery,,unknown,Cold Stone Creamery
-Tamuning,first_hawaiian_bank,,unknown,"First Hawaiian Bank ATM, Westin Resort Guam"
-Santa Rita,first_hawaiian_bank,,unknown,"First Hawaiian Bank ATM, Sumay Pay-Less Market"
-Yona,first_hawaiian_bank,,unknown,"First Hawaiian Bank ATM, Leopalace Resort Guam"
-Tumon,first_hawaiian_bank,,unknown,"First Hawaiian Bank ATM, Tumon Bay Center"
-Dededo,first_hawaiian_bank,,unknown,"First Hawaiian Bank ATM, L & F Market/American Grocery"
-Barrigada,first_hawaiian_bank,,unknown,"First Hawaiian Bank ATM, Lotte Guam Hotel"
-Dededo,sunglass_hut_1,,unknown,Sunglass Hut at Macy's - Mens
-AGATA,visa,,unknown,unknown
-INARAJAN,visa,,unknown,unknown
-YONA,visa,,unknown,unknown
-AGAT,visa,,unknown,unknown
-HAGATNA,visa,,unknown,unknown
-AGANA,visa,,unknown,unknown
-SINAJANA,visa,,unknown,unknown
-TAMUNING,visa,,unknown,unknown
-MAITE,visa,,unknown,unknown
-BARRIGADA,visa,,unknown,unknown
-ANIGUA,visa,,unknown,unknown
-TUMON,visa,,unknown,unknown
-UT TAMUNING,visa,,unknown,unknown
-YIGO,visa,,unknown,unknown
-DEDEDO,visa,,unknown,unknown
-CHALAN PAGO,visa,,unknown,unknown
-MANGILAO,visa,,unknown,unknown
-ANDERSEN AFB,visa,,unknown,unknown
+Dededo,coldstone_creamery,"=""96929""",Cold Stone Creamery
+Tamuning,coldstone_creamery,"=""96913""",Cold Stone Creamery
+Tamuning,first_hawaiian_bank,"=""96913""","First Hawaiian Bank ATM, Westin Resort Guam"
+Santa Rita,first_hawaiian_bank,"=""96915""","First Hawaiian Bank ATM, Sumay Pay-Less Market"
+Yona,first_hawaiian_bank,"=""96915""","First Hawaiian Bank ATM, Leopalace Resort Guam"
+Tumon,first_hawaiian_bank,"=""96913""","First Hawaiian Bank ATM, Tumon Bay Center"
+Dededo,first_hawaiian_bank,"=""96929""","First Hawaiian Bank ATM, L & F Market/American Grocery"
+Barrigada,first_hawaiian_bank,"=""96913""","First Hawaiian Bank ATM, Lotte Guam Hotel"
+Dededo,sunglass_hut_1,"=""96929""",Sunglass Hut at Macy's - Mens
+AGATA,visa,"=""96928""",unknown
+INARAJAN,visa,"=""96915""",unknown
+YONA,visa,"=""96915""",unknown
+AGAT,visa,"=""96910""",unknown
+HAGATNA,visa,"=""96910""",unknown
+AGANA,visa,"=""96910""",unknown
+SINAJANA,visa,"=""96910""",unknown
+TAMUNING,visa,"=""96913""",unknown
+MAITE,visa,"=""96910""",unknown
+BARRIGADA,visa,"=""96913""",unknown
+ANIGUA,visa,"=""96910""",unknown
+TUMON,visa,"=""96929""",unknown
+UT TAMUNING,visa,"=""96913""",unknown
+YIGO,visa,"=""96929""",unknown
+DEDEDO,visa,"=""96912""",unknown
+CHALAN PAGO,visa,"=""96910""",unknown
+MANGILAO,visa,"=""96913""",unknown
+ANDERSEN AFB,visa,"=""96929""",unknown

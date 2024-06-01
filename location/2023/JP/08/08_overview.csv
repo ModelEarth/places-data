@@ -1,17 +1,17 @@
 City,Place Name,Zipcode,Name
-稲敷郡,adidas,,unknown,adidas Outlet Store Inashiki
-Mito,audi,310-0852 Ibaraki MITO Mito Kasaharacho 1501-5,unknown,Audi Approved Automobile Mito
-Tsukuba,audi,305-0816 Ibaraki TSUKUBA Tsukuba Gakuen no mori 3-5-1,unknown,Audi Approved Automobile Tsukuba
-Moriya-city,bmw_group,,unknown,"K.K. Motoren Lepio, BPS Moriya"
-Mito-city,bmw_group,,unknown,K.K. Motorrad Lepio / M.Mito Motorrad Mito
-"Tsukuba-city,",bmw_group,,unknown,"K.K. Motoren Lepio, Tsukuba / MINI Tsukuba"
-Tsuchiura-city,bmw_group,,unknown,K.K. Motoren Lepio / M.Tsukuba Motorrad Tsukuba
-"Tsuchiura-city,",bmw_group,,unknown,"K.K. Motoren Lepio, HQ/BPS Tsuchiur a"
-TSUKUBA-SHI,visa,,unknown,unknown
-TSUCHIURA-SHI,visa,,unknown,unknown
-Kamisu,western_union,,unknown,OLE BRASIL
-Hitachi,western_union,,unknown,RODEALE PHIL FOOD STORE
-Mito Shi,western_union,,unknown,DSK PHILIGHT INTERNATIONAL
-Tsuchiura,western_union,,unknown,KANTEIKYOKU TSUCHIURA STORE
-Joso,western_union,,unknown,LIMUEL STORE
-Tsukuba,western_union,,unknown,KANTEI KYOKU TSUKUBA STORE
+稲敷郡,adidas,"=""3001161""",adidas Outlet Store Inashiki
+Mito,audi,"=""310-0852""",Audi Approved Automobile Mito
+Tsukuba,audi,"=""305-0816""",Audi Approved Automobile Tsukuba
+Moriya-city,bmw_group,"=""302-0124""","K.K. Motoren Lepio, BPS Moriya"
+Mito-city,bmw_group,"=""311-4153""",K.K. Motorrad Lepio / M.Mito Motorrad Mito
+"Tsukuba-city,",bmw_group,"=""305-0816""","K.K. Motoren Lepio, Tsukuba / MINI Tsukuba"
+Tsuchiura-city,bmw_group,"=""300-0816""",K.K. Motoren Lepio / M.Tsukuba Motorrad Tsukuba
+"Tsuchiura-city,",bmw_group,"=""300-0816""","K.K. Motoren Lepio, HQ/BPS Tsuchiur a"
+TSUKUBA-SHI,visa,unknown,unknown
+TSUCHIURA-SHI,visa,"=""3000043""",unknown
+Kamisu,western_union,"=""314 0112""",OLE BRASIL
+Hitachi,western_union,"=""317-0074""",RODEALE PHIL FOOD STORE
+Mito Shi,western_union,"=""310-0064""",DSK PHILIGHT INTERNATIONAL
+Tsuchiura,western_union,"=""300-0051""",KANTEIKYOKU TSUCHIURA STORE
+Joso,western_union,"=""300-2742""",LIMUEL STORE
+Tsukuba,western_union,"=""305-0035""",KANTEI KYOKU TSUKUBA STORE

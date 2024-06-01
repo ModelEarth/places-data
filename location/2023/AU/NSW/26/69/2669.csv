@@ -1,19 +1,19 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-49,agnvet_au,Ungarie,"1 Lynda Street, Ungarie NSW 2669",Ungarie,New South Wales,,AU,+61 2 6975 9181,,,AGnVET,Q119263284
-51,agnvet_au,Weethalle,"43-47 Railway Street, Weethalle NSW 2669",Weethalle,New South Wales,,AU,+61 2 6975 6116,,,AGnVET,Q119263284
-RED0005571,australia_post_au,,,NARADHAN,NSW,,AU,,,,Australia Post,Q1142936
-243264_PO,australia_post_au,RANKINS SPRINGS LPO,,RANKINS SPRINGS,NSW,,AU,+61 2 6966 1370,,,Australia Post,Q1142936
-RED0005572,australia_post_au,,,RANKINS SPRINGS,NSW,,AU,,,,Australia Post,Q1142936
-RED0005568,australia_post_au,,,TULLIBIGEAL,NSW,,AU,,,,Australia Post,Q1142936
-246676_PO,australia_post_au,TULLIBIGEAL LPO,,TULLIBIGEAL,NSW,,AU,+61 2 6972 9283,,,Australia Post,Q1142936
-248081_PO,australia_post_au,WEETHALLE LPO,,WEETHALLE,NSW,,AU,+61 2 6975 6266,,,Australia Post,Q1142936
-RED0005570,australia_post_au,,,WEETHALLE,NSW,,AU,,,,Australia Post,Q1142936
-RED0005569,australia_post_au,,,UNGARIE,NSW,,AU,,,,Australia Post,Q1142936
-208346_PO,australia_post_au,UNGARIE CPA,,UNGARIE,NSW,,AU,+61 487 434 130,,,Australia Post,Q1142936
-RED0005567,australia_post_au,,,TALLIMBA,NSW,,AU,,,,Australia Post,Q1142936
-245649_PO,australia_post_au,TALLIMBA CPA,,TALLIMBA,NSW,,AU,+61 2 6975 7228,,,Australia Post,Q1142936
-,visa,,,WEETHALLE,NSW,,AU,,,,,
-,visa,,,TULLIBIGEAL,NSW,,AU,,,,,
-,visa,,,UNGARIE,NSW,,AU,,,,,
-,visa,,,UNGARIE,NSW,,AU,,,,,
-,visa,,,UNGARIE,NSW,,AU,,,,,
+49,agnvet_au,Ungarie,"1 Lynda Street, Ungarie NSW 2669",Ungarie,New South Wales,2669,AU,+61 2 6975 9181,,,AGnVET,Q119263284
+51,agnvet_au,Weethalle,"43-47 Railway Street, Weethalle NSW 2669",Weethalle,New South Wales,2669,AU,+61 2 6975 6116,,,AGnVET,Q119263284
+RED0005571,australia_post_au,,,NARADHAN,NSW,2669,AU,,,,Australia Post,Q1142936
+243264_PO,australia_post_au,RANKINS SPRINGS LPO,,RANKINS SPRINGS,NSW,2669,AU,+61 2 6966 1370,,,Australia Post,Q1142936
+RED0005572,australia_post_au,,,RANKINS SPRINGS,NSW,2669,AU,,,,Australia Post,Q1142936
+RED0005568,australia_post_au,,,TULLIBIGEAL,NSW,2669,AU,,,,Australia Post,Q1142936
+246676_PO,australia_post_au,TULLIBIGEAL LPO,,TULLIBIGEAL,NSW,2669,AU,+61 2 6972 9283,,,Australia Post,Q1142936
+248081_PO,australia_post_au,WEETHALLE LPO,,WEETHALLE,NSW,2669,AU,+61 2 6975 6266,,,Australia Post,Q1142936
+RED0005570,australia_post_au,,,WEETHALLE,NSW,2669,AU,,,,Australia Post,Q1142936
+RED0005569,australia_post_au,,,UNGARIE,NSW,2669,AU,,,,Australia Post,Q1142936
+208346_PO,australia_post_au,UNGARIE CPA,,UNGARIE,NSW,2669,AU,+61 487 434 130,,,Australia Post,Q1142936
+RED0005567,australia_post_au,,,TALLIMBA,NSW,2669,AU,,,,Australia Post,Q1142936
+245649_PO,australia_post_au,TALLIMBA CPA,,TALLIMBA,NSW,2669,AU,+61 2 6975 7228,,,Australia Post,Q1142936
+,visa,,,WEETHALLE,NSW,2669,AU,,,,,
+,visa,,,TULLIBIGEAL,NSW,2669,AU,,,,,
+,visa,,,UNGARIE,NSW,2669,AU,,,,,
+,visa,,,UNGARIE,NSW,2669,AU,,,,,
+,visa,,,UNGARIE,NSW,2669,AU,,,,,

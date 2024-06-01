@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-KR517141,adidas,"adidas Store Seoul, Coex Mall",,서울특별시,11,,KR,+82 2-6002-6007,https://www.adidas.co.uk/storefront/KR517141-서울특별시-513-영동대로-adidas-store-seoul-coex-mall,,Adidas,Q3895
-KR517143,adidas,"adidas Originals Store Seoul, Coex Mall",,서울특별시,11,,KR,+82 2-6002-6009,https://www.adidas.co.uk/storefront/KR517143-서울특별시-513-영동대로-adidas-originals-store-seoul-coex-mall,,Adidas,Q3895
-65017,botteg_aveneta,Seoul - Hyundai Coex,,Seoul,Seoul,,KR,+82 2-3467-8528,https://www.bottegaveneta.com/de-de/storelocator/seoul-hyundaicoex,Mo-Th 10:30-20:00; Fr-Su 10:30-20:30,BottegAveneta,Q894874
-3b637f47d06646d0ae6a7e01b7736a54,western_union,KOOKMIN BANK,,Gangnamgu,SEOUL,,KR,+82 2-2016-6001,https://location.westernunion.com/kr/seoul/gangnamgu/3b637f47d06646d0ae6a7e01b7736a54,Mo-Fr 09:00-16:00,Western Union,Q861042
+KR517141,adidas,"adidas Store Seoul, Coex Mall",,서울특별시,11,06164,KR,+82 2-6002-6007,https://www.adidas.co.uk/storefront/KR517141-서울특별시-513-영동대로-adidas-store-seoul-coex-mall,,Adidas,Q3895
+KR517143,adidas,"adidas Originals Store Seoul, Coex Mall",,서울특별시,11,06164,KR,+82 2-6002-6009,https://www.adidas.co.uk/storefront/KR517143-서울특별시-513-영동대로-adidas-originals-store-seoul-coex-mall,,Adidas,Q3895
+65017,botteg_aveneta,Seoul - Hyundai Coex,,Seoul,Seoul,06164,KR,+82 2-3467-8528,https://www.bottegaveneta.com/de-de/storelocator/seoul-hyundaicoex,Mo-Th 10:30-20:00; Fr-Su 10:30-20:30,BottegAveneta,Q894874
+3b637f47d06646d0ae6a7e01b7736a54,western_union,KOOKMIN BANK,,Gangnamgu,SEOUL,06164,KR,+82 2-2016-6001,https://location.westernunion.com/kr/seoul/gangnamgu/3b637f47d06646d0ae6a7e01b7736a54,Mo-Fr 09:00-16:00,Western Union,Q861042

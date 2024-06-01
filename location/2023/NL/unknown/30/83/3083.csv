@@ -1,2 +1,39 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-768,lidl_nl,Lidl,,Rotterdam,,,NL,,,Mo-Sa 08:00-21:00; Su 09:00-21:00,Lidl,Q151954
+3083003,abn_amro_nl,Geldmaat,,Rotterdam,,3083,NL,,,Mo-Su 07:00-23:00,ABN AMRO,Q287471
+3083017,abn_amro_nl,Geldmaat,,Rotterdam,,3083,NL,,,Mo-Th 08:00-19:00; Fr 08:00-21:00; Sa 08:00-18:00; Su 11:00-18:00,ABN AMRO,Q287471
+3083004,abn_amro_nl,Geldmaat,,Rotterdam,,3083,NL,,,Mo-Th 07:00-20:00; Fr 07:00-21:00; Sa 08:00-20:00; Su 10:00-18:00,ABN AMRO,Q287471
+3083001,abn_amro_nl,Geldmaat,,Rotterdam,,3083,NL,,,Mo-Sa 08:00-21:00; Su 10:00-21:00,ABN AMRO,Q287471
+3083005,abn_amro_nl,Geldmaat,,Rotterdam,,3083,NL,,,Mo-Th 07:00-20:00; Fr 07:00-21:30; Sa 07:00-19:30; Su 09:00-18:00,ABN AMRO,Q287471
+1262,action,Rotterdam,,Rotterdam,,3083,NL,,https://www.action.com/nl-nl/winkels/rotterdam-zuidplein-hoog/,,Action,Q2634111
+1419,action,Rotterdam,,Rotterdam,,3083,NL,,https://www.action.com/nl-nl/winkels/rotterdam/,,Action,Q2634111
+165,america_today,Rotterdam Zuidplein (AT & AT Junior),,Rotterdam,,3083,NL,+31 88 022 6165,,,America Today,Q97011125
+27021,burgerking,Burger King,,Rotterdam,,3083,NL,,https://www.burgerking.nl/store-locator/store/restaurant_89984,Mo-Sa 09:00-20:00; Su 12:00-18:00,Burger King,Q177054
+rotterdam/778,claires,Shop oorpiercings en sieraden bij Rotterdam Zuplein,,Rotterdam,,3083,NL,+31 10 480 6871,https://stores.claires.com/nl/nl-zh/rotterdam/778.html,Mo 12:00-17:30; Tu-Th 09:30-17:30; Fr 09:30-21:00; Sa 09:30-17:30; Su 12:00-17:00,Claire's,Q2974996
+NL0024,c_and_a,Rotterdam-Zuidplein,"Zuidplein Hoog 805, 3083 BK Rotterdam",Rotterdam,,3083,NL,,https://www.c-and-a.com/stores/nl-nl/zuid-holland/rotterdam/zuidplein-hoog-805.html,Mo 11:00-17:30; Tu 09:30-17:30; We 09:30-17:30; Th 09:30-17:30; Fr 09:30-21:00; Sa 09:30-17:30; Su 12:00-17:30,C&A,Q701338
+571,dirck_iii_nl,Rotterdam Zuidplein,,Rotterdam,,3083,NL,+31 88 313 4775,https://www.dirckiii.nl/rotterdam-zuidplein,Mo-Sa 07:00-21:00; Su 09:00-21:00,Dirck III,Q109188079
+30715,dominos_pizza_nl,Domino's Pizza Rotterdam Zuidplein,,ROTTERDAM,,3083,NL,,https://www.dominos.nl/winkel/nl-rotterdamzuidplein-30715,,Domino's,Q839466
+donkey_rotterdam_den_haag:2395,gbfs,Zuidplein,,,,3083,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rt:2395,gbfs,Zuidplein,,,,3083,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+7975,holland_and_barrett,ROTTERDAM ZUIDPLEIN,,Rotterdam,,3083,NL,+31 10 481 5473,https://www.hollandandbarrett.com/stores/rotterdam-zuidplein-7975/,Mo 12:00-17:30; Tu-Th 09:30-17:30; Fr 09:30-21:00; Sa 09:30-17:30; Su 12:00-17:30,Holland & Barrett,Q5880870
+5061,jack_and_jones,Rotterdam - Zuidplein Hoog,,Rotterdam,,3083,NL,+31 10 316 7145,,,Jack & Jones,Q6077665
+7634,kik,KiK,,Rotterdam,,3083,NL,+31 10 820 8919,,Mo-Th 09:00-18:00; Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-17:00,KiK,Q883965
+500,kpn_nl,KPN winkel,,Rotterdam,,3083,NL,,https://www.kpn.com/w3/vind-een-winkel/winkel/rotterdam/500,Mo 12:00-17:30; Tu-Th 09:30-17:30; Fr 09:30-21:00; Sa 09:30-17:00; Su 12:00-17:00,KPN,Q338633
+768,lidl_nl,Lidl,,Rotterdam,,3083,NL,,,Mo-Sa 08:00-21:00; Su 09:00-21:00,Lidl,Q151954
+5b3cb3fac00458481b43767a,newyorker,NEW YORKER | Winkelcentrum Zuidplein,"Zuidplein Hoog 539, 3083 BG Rotterdam",Rotterdam,,3083,NL,+31 10 480 6182,,Mo 12:00-17:30; Tu-Th 09:30-17:30; Fr 09:30-21:00; Sa 09:30-17:30; Su 12:00-17:30,New Yorker,Q706421
+Rotterdam Zuidplein,scapino_nl,Scapino,Zuidplein Hoog 622 3083BN Rotterdam,Rotterdam,,3083,NL,,https://www.scapino.nl/winkels/rotterdam-zuidplein-510152,Mo-Th 09:00-18:00; Fr 09:00-21:00; Sa 09:00-17:00; Su 12:00-17:00,Scapino,Q2298792
+dorpsweg,service_apotheek_nl,Service Apotheek Dorpsweg,,Rotterdam,,3083,NL,,https://www.serviceapotheek.nl/dorpsweg/,,Service Apotheek,Q124129179
+zuidplein,service_apotheek_nl,Service Apotheek Zuidplein,,Rotterdam,,3083,NL,,https://www.serviceapotheek.nl/zuidplein/,,Service Apotheek,Q124129179
+https://restaurants.subway.com/#14927787,subway,Subway,,Rotterdam,,3083,NL,+31 10 293 9378,https://restaurants.subway.com/nl/nederland/rotterdam/zuidplein-hoog-784,Mo-Th 10:00-18:00; Fr 10:00-21:00; Sa 10:00-18:00; Su 12:00-17:00,Subway,Q244457
+BP_EXT_21524,totalenergies,BP ROTTERDAM VAANWEG,,ROTTERDAM,,3083,NL,+31 800 2727270,https://store.totalenergies.fr/en_EN/BP_EXT_21524,,BP,Q152057
+https://stores.vanharen.nl/#55187509,vanharen_be_nl,vanHaren winkel Rotterdam Zuidplein Hoog 765,,Rotterdam,,3083,NL,+31 10 480 6135,https://stores.vanharen.nl/nl-nl/nl/zuid-holland/rotterdam/zuidplein-hoog-765,Mo 11:00-18:00; Tu-Sa 09:30-18:00; Su 12:00-17:30,vanHaren,Q62390668
+,visa,,,ROTTERDAM,,3083,NL,,,,,
+,visa,,,ROTTERDAM,,3083,NL,,,,,
+,visa,,,ROTTERDAM,,3083,NL,,,,,
+,visa,,,ROTTERDAM,,3083,NL,,,,,
+,visa,,,ROTTERDAM,,3083,NL,,,,,
+,visa,,,ROTTERDAM,,3083,NL,,,,,
+,visa,,,ROTTERDAM,,3083,NL,,,,,
+,visa,,,ROTTERDAM,,3083,NL,,,,,
+,visa,,,ROTTERDAM,,3083,NL,,,,,
+,visa,,,ROTTERDAM,,3083,NL,,,,,
+1703,we_nl,WE,,Rotterdam,,3083,NL,+31 10 293 9941,,Mo 12:00-17:30; Tu-Th 09:30-17:30; Fr 09:30-21:00; Sa 09:30-17:30; Su 12:00-17:00,We,Q1987861

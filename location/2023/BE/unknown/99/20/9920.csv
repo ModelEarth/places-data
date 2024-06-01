@@ -1,9 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-56,carrefour_be,Carrefour market LOVENDEGEM,,LOVENDEGEM,,,BE,,https://winkels.carrefour.be/nl/s/carrefour/carrefour-market-lovendegem/56,Mo-Fr 07:45-19:00; Su 07:45-19:00,Carrefour Market,Q2689639
-2010,carrefour_be,Carrefour express Lievegem,,Lovendegem,,,BE,,https://winkels.carrefour.be/nl/s/carrefour/carrefour-express-lievegem/2010,Mo-Fr 07:30-19:00; Su 07:30-19:00,Carrefour Express,Q2940190
-2038,dats24_be,DATS 24 LIEVEGEM,109 GROTE BAAN LOVENDEGEM 9920,LOVENDEGEM,,,BE,,,,DATS 24,Q15725576
-http://stores.delhaize.be/fr/ad-delhaize-lievegem,delhaize_be,AD Delhaize Lievegem,,Lovendegem,,,BE,+32 9 218 08 30,http://stores.delhaize.be/fr/ad-delhaize-lievegem,Mo 09:00-19:00; Tu-Fr 08:00-19:00; Sa 08:00-18:30; Su 08:00-12:00,Delhaize,Q1184173
-NB000710,totalenergies,LOVENDEGEM,,LOVENDEGEM,,,BE,+32 9 372 49 70,https://store.totalenergies.fr/en_EN/NB000710,Mo-Fr 06:00-19:00; Sa 08:00-18:00,TotalEnergies,Q154037
-NB014143,totalenergies,DE REGENBOOG BVBA,,LOVENDEGEM,,,BE,,https://store.totalenergies.fr/en_EN/NB014143,,,
-,visa,,,LOVENDEGEM,,,BE,,,,,
-,visa,,,LOVENDEGEM,,,BE,,,,,
+56,carrefour_be,Carrefour market LOVENDEGEM,,LOVENDEGEM,,9920,BE,,https://winkels.carrefour.be/nl/s/carrefour/carrefour-market-lovendegem/56,Mo-Fr 07:45-19:00; Su 07:45-19:00,Carrefour Market,Q2689639
+2010,carrefour_be,Carrefour express Lievegem,,Lovendegem,,9920,BE,,https://winkels.carrefour.be/nl/s/carrefour/carrefour-express-lievegem/2010,Mo-Fr 07:30-19:00; Su 07:30-19:00,Carrefour Express,Q2940190
+2038,dats24_be,DATS 24 LIEVEGEM,109 GROTE BAAN LOVENDEGEM 9920,LOVENDEGEM,,9920,BE,,,,DATS 24,Q15725576
+http://stores.delhaize.be/fr/ad-delhaize-lievegem,delhaize_be,AD Delhaize Lievegem,,Lovendegem,,9920,BE,+32 9 218 08 30,http://stores.delhaize.be/fr/ad-delhaize-lievegem,Mo 09:00-19:00; Tu-Fr 08:00-19:00; Sa 08:00-18:30; Su 08:00-12:00,Delhaize,Q1184173
+https://www.intratuin.nl/intratuin-lovendegem-belgie,intratuin,Intratuin Lovendegem,,Lovendegem,,9920,BE,+32 9 372 91 02,https://www.intratuin.nl/intratuin-lovendegem-belgie,Mo 09:30-18:00; We-Su 09:30-18:00,Intratuin,Q2927176
+NB000710,totalenergies,LOVENDEGEM,,LOVENDEGEM,,9920,BE,+32 9 372 49 70,https://store.totalenergies.fr/en_EN/NB000710,Mo-Fr 06:00-19:00; Sa 08:00-18:00,TotalEnergies,Q154037
+NB014143,totalenergies,DE REGENBOOG BVBA,,LOVENDEGEM,,9920,BE,,https://store.totalenergies.fr/en_EN/NB014143,,,
+,visa,,,LOVENDEGEM,,9920,BE,,,,,
+,visa,,,LOVENDEGEM,,9920,BE,,,,,

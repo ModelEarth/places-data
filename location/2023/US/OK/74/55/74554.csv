@@ -1,11 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-208813,bluerhino,Casey's General Store #4098,,Krebs,OK,,US,+1 918-429-7925,,,Blue Rhino,Q65681213
-0000903900,phillips_66_conoco_76,KREBS CORNER,,KREBS,OK,,US,+1 918-420-9790,,,Conoco,Q109341187
-1369297,usps,KREBS,,KREBS,OK,,US,+1 918-423-6044,,"Mo-Fr 08:30-12:15,13:30-16:00",United States Postal Service,Q668687
-7455400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,40 S MAIN ST,KREBS,OK,,US,,,,United States Postal Service,Q668687
-7455400000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,40 S MAIN ST,KREBS,OK,,US,,,,United States Postal Service,Q668687
-7455400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,40 S MAIN ST,KREBS,OK,,US,,,,United States Postal Service,Q668687
-,visa,,,SALLISAW,OK,,US,,,,,
-,visa,,,KREBS,OK,,US,,,,,
-,visa,,,KREBE,OK,,US,,,,,
-184513421f41a49801938c5f38371f55,western_union,E-Z MART #4359,,Krebs,OK,,US,+1 918-426-0746,https://location.westernunion.com/us/ok/krebs/184513421f41a49801938c5f38371f55,Mo-Su 08:00-20:00,Western Union,Q861042
+208813,bluerhino,Casey's General Store #4098,,Krebs,OK,74554,US,+1 918-429-7925,,,Blue Rhino,Q65681213
+0000903900,phillips_66_conoco_76,KREBS CORNER,,KREBS,OK,74554,US,+1 918-420-9790,,,Conoco,Q109341187
+12479581,shell,1000 N ELECTRIC AVE,,KREBS,OK,74554,US,+1 918-426-0746,https://find.shell.com/us/fuel/12479581-1000-n-electric-ave,24/7,Shell,Q110716465
+1369297,usps,KREBS,,KREBS,OK,74554,US,+1 918-423-6044,,"Mo-Fr 08:30-12:15,13:30-16:00",United States Postal Service,Q668687
+7455400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,40 S MAIN ST,KREBS,OK,74554,US,,,,United States Postal Service,Q668687
+7455400000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,40 S MAIN ST,KREBS,OK,74554,US,,,,United States Postal Service,Q668687
+7455400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,40 S MAIN ST,KREBS,OK,74554,US,,,,United States Postal Service,Q668687
+,visa,,,SALLISAW,OK,74554,US,,,,,
+,visa,,,KREBS,OK,74554,US,,,,,
+,visa,,,KREBE,OK,74554,US,,,,,
+184513421f41a49801938c5f38371f55,western_union,E-Z MART #4359,,Krebs,OK,74554,US,+1 918-426-0746,https://location.westernunion.com/us/ok/krebs/184513421f41a49801938c5f38371f55,Mo-Su 08:00-20:00,Western Union,Q861042

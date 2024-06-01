@@ -1,48 +1,48 @@
 City,Place Name,Zipcode,Name
-Vukovar,a1_hr,,unknown,A1 centar Vukovar
-Vukovar,deichmann,,unknown,DEICHMANN poslovnicu Vukovar Josipa Jurja Strossmayera 16
-Vinkovci,deichmann,,unknown,DEICHMANN poslovnicu Vinkovci Duga Ulica 26
-Split,hugo_boss,,unknown,BOSS Store
-VUKOVAR,lukoil,VUKOVAR KUDELJARSKA 6,unknown,PS VUKOVAR 1
-unknown,pepco,,unknown,Pepco
-unknown,skoda,,unknown,Šimun d.o.o.
-"Vinkovci, VSC Capitol",tedi,,unknown,TEDI Poslovanje d.o.o.
-VINKOVCI,visa,,unknown,unknown
-VUKOVAR,visa,,unknown,unknown
-ZUPANJA,visa,,unknown,unknown
-OTOK,visa,,unknown,unknown
-ILOK,visa,,unknown,unknown
-IVANKOVO,visa,,unknown,unknown
-BABINA GREDA,visa,,unknown,unknown
-ŽUPANJA,visa,,unknown,unknown
-DRENOVCI,visa,,unknown,unknown
-Ilok,western_union,,unknown,HRVATSKA POSTA
-Bapska,western_union,,unknown,HRVATSKA POSTA
-Lovas,western_union,,unknown,HRVATSKA POSTA
-Tovarnik,western_union,,unknown,HRVATSKA POSTA
-Bajakovo,western_union,,unknown,HRVATSKA POSTA
-Tompojevci,western_union,,unknown,HRVATSKA POSTA
-Borovo,western_union,,unknown,HRVATSKA POSTA
-Vukovar,western_union,,unknown,HRVATSKA POSTA
-Nijemci,western_union,,unknown,HRVATSKA POSTA
-Trpinja,western_union,,unknown,HRVATSKA POSTA
-Stari Jankovci,western_union,,unknown,HRVATSKA POSTA
-Komletinci,western_union,,unknown,HRVATSKA POSTA
-Nustar,western_union,,unknown,HRVATSKA POSTA
-Racinovci,western_union,,unknown,HRVATSKA POSTA
-Vrbanja,western_union,,unknown,HRVATSKA POSTA
-Otok,western_union,,unknown,HRVATSKA POSTA
-Vinkovci,western_union,,unknown,HRVATSKA POSTA
-Markushica,western_union,,unknown,HRVATSKA POSTA
-Jarmina,western_union,,unknown,HRVATSKA POSTA
-Ivankovo,western_union,,unknown,HRVATSKA POSTA
-Gunja,western_union,,unknown,HRVATSKA POSTA
-Andrijashevci,western_union,,unknown,HRVATSKA POSTA
-Posavski Podgajci,western_union,,unknown,HRVATSKA POSTA
-Zhupanja,western_union,,unknown,HRVATSKA POSTA
-Vodjinci,western_union,,unknown,HRVATSKA POSTA
-Cerna,western_union,,unknown,HRVATSKA POSTA
-Gradishte,western_union,,unknown,HRVATSKA POSTA
-Bosnjaci,western_union,,unknown,HRVATSKA POSTA
-Stari Mikanovci,western_union,,unknown,HRVATSKA POSTA
-Babina Greda,western_union,,unknown,HRVATSKA POSTA
+Vukovar,a1_hr,unknown,A1 centar Vukovar
+Vukovar,deichmann,"=""32000""",DEICHMANN poslovnicu Vukovar Josipa Jurja Strossmayera 16
+Vinkovci,deichmann,"=""32100""",DEICHMANN poslovnicu Vinkovci Duga Ulica 26
+Split,hugo_boss,"=""21000""",BOSS Store
+VUKOVAR,lukoil,"=""32000""",PS VUKOVAR 1
+unknown,pepco,unknown,Pepco
+unknown,skoda,"=""32100""",Šimun d.o.o.
+"Vinkovci, VSC Capitol",tedi,"=""32100""",TEDI Poslovanje d.o.o.
+VINKOVCI,visa,"=""32100""",unknown
+VUKOVAR,visa,"=""32000""",unknown
+ZUPANJA,visa,"=""32270""",unknown
+OTOK,visa,"=""32252""",unknown
+ILOK,visa,unknown,unknown
+IVANKOVO,visa,"=""32100""",unknown
+BABINA GREDA,visa,"=""32276""",unknown
+ŽUPANJA,visa,"=""32270""",unknown
+DRENOVCI,visa,"=""32257""",unknown
+Ilok,western_union,"=""32236""",HRVATSKA POSTA
+Bapska,western_union,"=""32235""",HRVATSKA POSTA
+Lovas,western_union,"=""32237""",HRVATSKA POSTA
+Tovarnik,western_union,"=""32249""",HRVATSKA POSTA
+Bajakovo,western_union,"=""32264""",HRVATSKA POSTA
+Tompojevci,western_union,"=""32238""",HRVATSKA POSTA
+Borovo,western_union,"=""32227""",HRVATSKA POSTA
+Vukovar,western_union,"=""32010""",HRVATSKA POSTA
+Nijemci,western_union,"=""32245""",HRVATSKA POSTA
+Trpinja,western_union,"=""32000""",HRVATSKA POSTA
+Stari Jankovci,western_union,"=""32241""",HRVATSKA POSTA
+Komletinci,western_union,"=""32253""",HRVATSKA POSTA
+Nustar,western_union,"=""32221""",HRVATSKA POSTA
+Racinovci,western_union,"=""32262""",HRVATSKA POSTA
+Vrbanja,western_union,"=""32260""",HRVATSKA POSTA
+Otok,western_union,"=""21238""",HRVATSKA POSTA
+Vinkovci,western_union,"=""32100""",HRVATSKA POSTA
+Markushica,western_union,"=""32213""",HRVATSKA POSTA
+Jarmina,western_union,"=""32280""",HRVATSKA POSTA
+Ivankovo,western_union,"=""32281""",HRVATSKA POSTA
+Gunja,western_union,"=""32259""",HRVATSKA POSTA
+Andrijashevci,western_union,"=""32271""",HRVATSKA POSTA
+Posavski Podgajci,western_union,"=""32258""",HRVATSKA POSTA
+Zhupanja,western_union,"=""32270""",HRVATSKA POSTA
+Vodjinci,western_union,"=""32283""",HRVATSKA POSTA
+Cerna,western_union,"=""32272""",HRVATSKA POSTA
+Gradishte,western_union,"=""32273""",HRVATSKA POSTA
+Bosnjaci,western_union,"=""32275""",HRVATSKA POSTA
+Stari Mikanovci,western_union,"=""32284""",HRVATSKA POSTA
+Babina Greda,western_union,"=""32276""",HRVATSKA POSTA

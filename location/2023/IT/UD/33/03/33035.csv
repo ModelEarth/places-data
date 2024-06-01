@@ -1,14 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-144211,conad_it,Spazio Conad,"VIA ANTONIO BARDELLI 4, 33035 MARTIGNACCO",,UD,,IT,+39 0432 544111,https://www.conad.it/ricerca-negozi/spazio-conad-via-antonio-bardelli-4-33035-martignacco--009714,Mo-Su 08:30-20:30,Spazio Conad,Q118130063
-140057,conad_it,,"Via Antonio Bardelli 4, 33035 MARTIGNACCO",,UD,,IT,+39 0432 544245,https://www.conad.it/ricerca-negozi/pet-store-conad-via-antonio-bardelli-4-33035-martignacco--050477,Mo-Su 08:30-20:30,Petstore,
-144182,conad_it,,"VIA ANTONIO BARDELLI 4, 33035 MARTIGNACCO",,UD,,IT,+39 0432 544111,https://www.conad.it/ricerca-negozi/conad-self-24h-via-antonio-bardelli-4-33035-martignacco--050404,24/7,Conad,
-55185028,deichmann,DEICHMANN negozio TORREANO DI MARTIGNACCO Via A. Bardelli 4,,TORREANO DI MARTIGNACCO,Udine,,IT,+39 0432 402245,https://stores.deichmann.com/it-it/it/udine/torreano-di-martignacco/via-a-bardelli-4,Mo-Fr 09:30-20:00; Sa-Su 09:30-20:30,Deichmann,Q664543
-525,gamestop_it,UDINE,,Torreano Martignacco,UD,,IT,+39 0432 148 7001,,Mo-Su 09:30-20:30,GameStop,Q202210
-70036,giunti_al_punto_it,Libreria Giunti al Punto Torreano,"Via Antonio Bardelli 4, c/o Centro Commerciale Città Fiera, 33035 Torreano Di Martignacco UD",Torreano Di Martignacco,UD,,IT,+39 0432 541012,,Mo-Su 09:30-20:00,Giunti al Punto,Q76505309
-00PV002533,q8_italia,Q8 Easy,,MARTIGNACCO,UD,,IT,,,,Q8 Easy,Q1806948
-P5652,vans,Vans Store Udine,,Martignacco (Udine),Udine,,IT,+39 0432 169 8095,https://www.vans.com/en-us/stores/udine/martignacco--udine-/p5652,Mo-Su 09:30-20:30,Vans,Q1135366
-,visa,,,MARTIGNACCO,UD,,IT,,,,,
-,visa,,,MARTIGNACCO,UD,,IT,,,,,
-,visa,,,UDINE,UD,,IT,,,,,
-,visa,,,UDINE,UD,,IT,,,,,
-48,yves_rocher_it,Yves Rocher Italia,,Martignacco,UD,,IT,+39 0432 542593,,Mo-Su 09:30-20:00,Yves Rocher,Q1477321
+144211,conad_it,Spazio Conad,"VIA ANTONIO BARDELLI 4, 33035 MARTIGNACCO",,UD,33035,IT,+39 0432 544111,https://www.conad.it/ricerca-negozi/spazio-conad-via-antonio-bardelli-4-33035-martignacco--009714,Mo-Su 08:30-20:30,Spazio Conad,Q118130063
+140057,conad_it,,"Via Antonio Bardelli 4, 33035 MARTIGNACCO",,UD,33035,IT,+39 0432 544245,https://www.conad.it/ricerca-negozi/pet-store-conad-via-antonio-bardelli-4-33035-martignacco--050477,Mo-Su 08:30-20:30,Petstore,
+144182,conad_it,,"VIA ANTONIO BARDELLI 4, 33035 MARTIGNACCO",,UD,33035,IT,+39 0432 544111,https://www.conad.it/ricerca-negozi/conad-self-24h-via-antonio-bardelli-4-33035-martignacco--050404,24/7,Conad,
+55185028,deichmann,DEICHMANN negozio TORREANO DI MARTIGNACCO Via A. Bardelli 4,,TORREANO DI MARTIGNACCO,Udine,33035,IT,+39 0432 402245,https://stores.deichmann.com/it-it/it/udine/torreano-di-martignacco/via-a-bardelli-4,Mo-Fr 09:30-20:00; Sa-Su 09:30-20:30,Deichmann,Q664543
+525,gamestop_it,UDINE,,Torreano Martignacco,UD,33035,IT,+39 0432 148 7001,,Mo-Su 09:30-20:30,GameStop,Q202210
+70036,giunti_al_punto_it,Libreria Giunti al Punto Torreano,"Via Antonio Bardelli 4, c/o Centro Commerciale Città Fiera, 33035 Torreano Di Martignacco UD",Torreano Di Martignacco,UD,33035,IT,+39 0432 541012,,Mo-Su 09:30-20:00,Giunti al Punto,Q76505309
+00PV002533,q8_italia,Q8 Easy,,MARTIGNACCO,UD,33035,IT,,,,Q8 Easy,Q1806948
+P5652,vans,Vans Store Udine,,Martignacco (Udine),Udine,33035,IT,+39 0432 169 8095,https://www.vans.com/en-us/stores/udine/martignacco--udine-/p5652,Mo-Su 09:30-20:30,Vans,Q1135366
+,visa,,,MARTIGNACCO,UD,33035,IT,,,,,
+,visa,,,MARTIGNACCO,UD,33035,IT,,,,,
+,visa,,,UDINE,UD,33035,IT,,,,,
+,visa,,,UDINE,UD,33035,IT,,,,,
+48,yves_rocher_it,Yves Rocher Italia,,Martignacco,UD,33035,IT,+39 0432 542593,,Mo-Su 09:30-20:00,Yves Rocher,Q1477321

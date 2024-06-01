@@ -1,12 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-Ford107ARGes,ford,LONG AUTOMOTORES,,Rafaela,,,AR,,www.long.com.ar,Mo-Fr 08:00-19:30; Sa 08:00-12:00,Ford,Q44294
-Ford860ARGes,ford,QUICK LANE RAFAELA,,Rafaela,,,AR,,www.long.com.ar,,Ford,Q44294
-72132029,moneygram,MUNDO MARCIAL - #4675 - RAFAELA,,RAFAELA,,,AR,+54 3492 57-8621,,Mo-Sa 08:00-20:00; Su 00:00-24:00,MoneyGram,Q1944412
-74621415,moneygram,MAXIKIOSCO MELTO,,RAFAELA,,,AR,+54 3492 43-8000,,Mo-Fr 09:00-20:00; Sa-Su 00:00-24:00,MoneyGram,Q1944412
-AR_10090992,shell,ANTONIO DI TONDO E HIJOS S.A.,,RAFAELA,,,AR,,https://find.shell.com/ar/fuel/AR_10090992-antonio-di-tondo-e-hijos-s-a,24/7,Shell,Q110716465
-AR_10039134,shell,PETRORAFAELA S.R.L.,,RAFAELA,,,AR,+54 3492 42-6826,https://find.shell.com/ar/fuel/AR_10039134-petrorafaela-s-r-l,24/7,Shell,Q110716465
-,visa,,,SANTA F,,,AR,,,,,
-,visa,,,SANTA FÉ,,,AR,,,,,
-,visa,,,SANTA FÉ,,,AR,,,,,
-,visa,,,SANTA FÉ,,,AR,,,,,
-,visa,,,SANTA FE,,,AR,,,,,
+Ford107ARGes,ford,LONG AUTOMOTORES,,Rafaela,,2300,AR,,www.long.com.ar,Mo-Fr 08:00-19:30; Sa 08:00-12:00,Ford,Q44294
+Ford860ARGes,ford,QUICK LANE RAFAELA,,Rafaela,,2300,AR,,www.long.com.ar,,Ford,Q44294
+72132029,moneygram,MUNDO MARCIAL - #4675 - RAFAELA,,RAFAELA,,2300,AR,+54 3492 57-8621,,Mo-Sa 08:00-20:00; Su 00:00-24:00,MoneyGram,Q1944412
+72139394,moneygram,VERDULERIA LA HUERTA - COBRO EXPRESS  VE,,RAFAELA,,2300,AR,+54 9 3492 67-5551,,Mo-Sa 07:20-21:00; Su 00:00-24:00,MoneyGram,Q1944412
+72258466,moneygram,DESPENSA LILI - RAFAELA,,RAFAELA,,2300,AR,+54 3492 57-0147,,Mo-Sa 08:00-20:00; Su 00:00-24:00,MoneyGram,Q1944412
+72921049,moneygram,DIFFERENT VIAJES Y TURISMO - RAFAELA,,RAFAELA,,2300,AR,+54 3492 67-4151,,Mo-Fr 08:00-20:00; Sa-Su 00:00-24:00,MoneyGram,Q1944412
+73993898,moneygram,MEGACASH RAFAELA,,RAFAELA,,2300,AR,+54 3492 43-8000,,Mo-Fr 09:00-19:00; Sa-Su 00:00-24:00,MoneyGram,Q1944412
+74621415,moneygram,MAXIKIOSCO MELTO,,RAFAELA,,2300,AR,+54 3492 43-8000,,Mo-Fr 09:00-20:00; Sa-Su 00:00-24:00,MoneyGram,Q1944412
+AR_10090992,shell,ANTONIO DI TONDO E HIJOS S.A.,,RAFAELA,,2300,AR,,https://find.shell.com/ar/fuel/AR_10090992-antonio-di-tondo-e-hijos-s-a,24/7,Shell,Q110716465
+AR_10039134,shell,PETRORAFAELA S.R.L.,,RAFAELA,,2300,AR,+54 3492 42-6826,https://find.shell.com/ar/fuel/AR_10039134-petrorafaela-s-r-l,24/7,Shell,Q110716465
+,visa,,,SANTA F,,2300,AR,,,,,
+,visa,,,SANTA FÉ,,2300,AR,,,,,
+,visa,,,SANTA FÉ,,2300,AR,,,,,
+,visa,,,SANTA FÉ,,2300,AR,,,,,
+,visa,,,SANTA FE,,2300,AR,,,,,

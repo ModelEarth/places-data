@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-3133,abc_pl,abc,,Zalas,mazowieckie,,PL,,,,abc,Q11683985
-4584,abc_pl,abc,,Piątkowizna,mazowieckie,,PL,,,,abc,Q11683985
-14123,groszek_pl,Groszek,,Łączki,mazowieckie,,PL,,,,Groszek,Q9280965
-789893,poczta_polska_pl,AP Zalas,,Zalas,MAZOWIECKIE,,PL,+48 506 103 606,,,Poczta Polska,Q168833
+3133,abc_pl,abc,,Zalas,mazowieckie,07438,PL,,,,abc,Q11683985
+4584,abc_pl,abc,,Piątkowizna,mazowieckie,07438,PL,,,,abc,Q11683985
+14123,groszek_pl,Groszek,,Łączki,mazowieckie,07438,PL,,,,Groszek,Q9280965
+789893,poczta_polska_pl,AP Zalas,,Zalas,MAZOWIECKIE,07438,PL,+48 506 103 606,,,Poczta Polska,Q168833

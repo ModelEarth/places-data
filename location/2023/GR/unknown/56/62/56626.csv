@@ -1,3 +1,3 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-602,ab_gr,ΑΒ Βασιλόπουλος,"Δημητρίου και Κυπρού, 56626 ΘΕΣΣΑΛΟΝΙΚΗ, Greece",ΘΕΣΣΑΛΟΝΙΚΗ,,,GR,,https://www.ab.gr/storedetails/thes-ki-sykies,,AB,Q4721807
-,visa,,,SYKIES,,,GR,,,,,
+602,ab_gr,ΑΒ Βασιλόπουλος,"Δημητρίου και Κυπρού, 56626 ΘΕΣΣΑΛΟΝΙΚΗ, Greece",ΘΕΣΣΑΛΟΝΙΚΗ,,56626,GR,,https://www.ab.gr/storedetails/thes-ki-sykies,,AB,Q4721807
+,visa,,,SYKIES,,56626,GR,,,,,

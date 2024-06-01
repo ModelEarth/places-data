@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-141466,conad_it,Conad,"ZONA INDUSTRIALE MAIERATO SNC, 89843 MAIERATO",,VV,,IT,+39 0963 262356,https://www.conad.it/ricerca-negozi/conad-zona-industriale-maierato-snc-89843-maierato--009164,Mo-Su 08:30-20:30,Conad,Q639075
-00PV007823,q8_italia,Q8,,SANT'ONOFRIO,VV,,IT,,,,Q8,Q1634762
-,visa,,,STEFANACONI,VV,,IT,,,,,
-,visa,,,SANT'ONOFRIO,VV,,IT,,,,,
-e095d55a51c8abe9d1b044c26aed17d7,western_union,CALFAPIETRA NADIA,,Stefanaconi,VIBO VALENTIA,,IT,+39 0963 578988,https://location.westernunion.com/it/vibo-valentia/stefanaconi/e095d55a51c8abe9d1b044c26aed17d7,Mo-Sa 06:00-20:30; Su 07:00-13:00,Western Union,Q861042
-0b07e591ad1609bda2a927e9ef773307,western_union,RIVENDITA GENERI MONOPOLIO TABACCHI LOTT,,Stefanaconi,VIBO VALENTIA,,IT,+39 0963 508736,https://location.westernunion.com/it/vibo-valentia/stefanaconi/0b07e591ad1609bda2a927e9ef773307,Mo-Sa 08:00-20:00,Western Union,Q861042
-1078bfb40bb7dfb7a2db609f4342fb94,western_union,IL GOLOSONE DI MADEDDU DANIELE BAR TAB,,Maierato,VIBO VALENTIA,,IT,+39 0963 253804,https://location.westernunion.com/it/vibo-valentia/maierato/1078bfb40bb7dfb7a2db609f4342fb94,Mo-Sa 06:00-23:00; Su 06:00-02:00,Western Union,Q861042
+141466,conad_it,Conad,"ZONA INDUSTRIALE MAIERATO SNC, 89843 MAIERATO",,VV,89843,IT,+39 0963 262356,https://www.conad.it/ricerca-negozi/conad-zona-industriale-maierato-snc-89843-maierato--009164,Mo-Su 08:30-20:30,Conad,Q639075
+00PV007823,q8_italia,Q8,,SANT'ONOFRIO,VV,89843,IT,,,,Q8,Q1634762
+,visa,,,STEFANACONI,VV,89843,IT,,,,,
+,visa,,,SANT'ONOFRIO,VV,89843,IT,,,,,
+e095d55a51c8abe9d1b044c26aed17d7,western_union,CALFAPIETRA NADIA,,Stefanaconi,VIBO VALENTIA,89843,IT,+39 0963 578988,https://location.westernunion.com/it/vibo-valentia/stefanaconi/e095d55a51c8abe9d1b044c26aed17d7,Mo-Sa 06:00-20:30; Su 07:00-13:00,Western Union,Q861042
+0b07e591ad1609bda2a927e9ef773307,western_union,RIVENDITA GENERI MONOPOLIO TABACCHI LOTT,,Stefanaconi,VIBO VALENTIA,89843,IT,+39 0963 508736,https://location.westernunion.com/it/vibo-valentia/stefanaconi/0b07e591ad1609bda2a927e9ef773307,Mo-Sa 08:00-20:00,Western Union,Q861042
+1078bfb40bb7dfb7a2db609f4342fb94,western_union,IL GOLOSONE DI MADEDDU DANIELE BAR TAB,,Maierato,VIBO VALENTIA,89843,IT,+39 0963 253804,https://location.westernunion.com/it/vibo-valentia/maierato/1078bfb40bb7dfb7a2db609f4342fb94,Mo-Sa 06:00-23:00; Su 06:00-02:00,Western Union,Q861042

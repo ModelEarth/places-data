@@ -1,17 +1,21 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-204111,bluerhino,CASEY'S GENERAL STORE #3798,,DRUMRIGHT,OK,,US,+1 918-352-9742,,,Blue Rhino,Q65681213
-205249,bluerhino,105 Food Mart - OK15486,,Drumright,OK,,US,+1 404-449-6659,,,Blue Rhino,Q65681213
-0000888109,phillips_66_conoco_76,HAPPY CORNER,,DRUMRIGHT,OK,,US,+1 918-352-3551,,,Phillips 66,Q1656230
-1361340,usps,DRUMRIGHT,,DRUMRIGHT,OK,,US,+1 918-352-3694,,"Mo-Fr 08:30-11:00,12:00-16:30",United States Postal Service,Q668687
-7403000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,118 N OHIO AVE,DRUMRIGHT,OK,,US,,,,United States Postal Service,Q668687
-7403000005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,118 N OHIO AVE,DRUMRIGHT,OK,,US,,,,United States Postal Service,Q668687
-7403000006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,118 N OHIO AVE,DRUMRIGHT,OK,,US,,,,United States Postal Service,Q668687
-7403000007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,118 N OHIO AVE,DRUMRIGHT,OK,,US,,,,United States Postal Service,Q668687
-,visa,,,DRUMRIGHT,OK,,US,,,,,
-,visa,,,DRUMRIGHT,OK,,US,,,,,
-,visa,,,DRUMRIGHT,OK,,US,,,,,
-,visa,,,DRUMRIGHT,OK,,US,,,,,
-,visa,,,DRUMRIGHT,OK,,US,,,,,
-,visa,,,DRUMRIGHT,OK,,US,,,,,
-,visa,,,DRUMRIGHT,OK,,US,,,,,
-,visa,,,DRUMRIGHT,OK,,US,,,,,
+204111,bluerhino,CASEY'S GENERAL STORE #3798,,DRUMRIGHT,OK,74030,US,+1 918-352-9742,,,Blue Rhino,Q65681213
+205249,bluerhino,105 Food Mart - OK15486,,Drumright,OK,74030,US,+1 404-449-6659,,,Blue Rhino,Q65681213
+9651,dollar_general,Dollar General,,Drumright,OK,74030,US,+1 918-844-0642,https://www.dollargeneral.com/store-directory/ok/drumright/9651,Mo-Su 08:00-22:00,Dollar General,Q145168
+0000888109,phillips_66_conoco_76,HAPPY CORNER,,DRUMRIGHT,OK,74030,US,+1 918-352-3551,,,Phillips 66,Q1656230
+12811178,shell,1101 E BROADWAY ST,,DRUMRIGHT,OK,74030,US,+1 918-352-3800,https://find.shell.com/us/fuel/12811178-1101-e-broadway-st,24/7,Shell,Q110716465
+12811180,shell,706 E BROADWAY ST,,DRUMRIGHT,OK,74030,US,+1 918-352-4240,https://find.shell.com/us/fuel/12811180-706-e-broadway-st,24/7,Shell,Q110716465
+1361340,usps,DRUMRIGHT,,DRUMRIGHT,OK,74030,US,+1 918-352-3694,,"Mo-Fr 08:30-11:00,12:00-16:30",United States Postal Service,Q668687
+7403000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,118 N OHIO AVE,DRUMRIGHT,OK,74030,US,,,,United States Postal Service,Q668687
+7403000005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,118 N OHIO AVE,DRUMRIGHT,OK,74030,US,,,,United States Postal Service,Q668687
+7403000006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,118 N OHIO AVE,DRUMRIGHT,OK,74030,US,,,,United States Postal Service,Q668687
+7403000007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,118 N OHIO AVE,DRUMRIGHT,OK,74030,US,,,,United States Postal Service,Q668687
+,visa,,,DRUMRIGHT,OK,74030,US,,,,,
+,visa,,,DRUMRIGHT,OK,74030,US,,,,,
+,visa,,,DRUMRIGHT,OK,74030,US,,,,,
+,visa,,,DRUMRIGHT,OK,74030,US,,,,,
+,visa,,,DRUMRIGHT,OK,74030,US,,,,,
+,visa,,,DRUMRIGHT,OK,74030,US,,,,,
+,visa,,,DRUMRIGHT,OK,74030,US,,,,,
+,visa,,,DRUMRIGHT,OK,74030,US,,,,,
+9902a7fee2c54bcb34aa54f00a312468,western_union,DOLLAR GENERAL #9651,,Drumright,OK,74030,US,+1 918-844-0642,https://location.westernunion.com/us/ok/drumright/9902a7fee2c54bcb34aa54f00a312468,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,10 +1,10 @@
 City,Place Name,Zipcode,Name
-REEFTON,exxonmobil,,unknown,REEFTON MOTORS LTD
-GREYMOUTH,exxonmobil,,unknown,MOBIL SCENICLAND
-Westport,toyworld_nz,,unknown,Toyworld Westport
-HOKITIKA,visa,,unknown,unknown
-GREYMOUTH,visa,,unknown,unknown
-REEFTON,visa,,unknown,unknown
-WESTPORT,visa,,unknown,unknown
-Hokitika,western_union,,unknown,HOKITIKA DISCOUNTER
-Greymouth,z_energy_nz,Whall Street,unknown,Z Greymouth
+REEFTON,exxonmobil,"=""7830""",REEFTON MOTORS LTD
+GREYMOUTH,exxonmobil,"=""7805""",MOBIL SCENICLAND
+Westport,toyworld_nz,"=""7825""",Toyworld Westport
+HOKITIKA,visa,"=""7810""",unknown
+GREYMOUTH,visa,"=""7805""",unknown
+REEFTON,visa,"=""7830""",unknown
+WESTPORT,visa,"=""7825""",unknown
+Hokitika,western_union,"=""7810""",HOKITIKA DISCOUNTER
+Greymouth,z_energy_nz,"=""7805""",Z Greymouth

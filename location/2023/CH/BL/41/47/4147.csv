@@ -1,11 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00081,audi,Hoffmann Automobile AG Betrieb Aesch,"Butthollenring 1-3, 4147 Aesch",Aesch,Basel-Landschaft,,CH,+41 61 706 84 84,,,Audi,Q23317
-07049_1,bmw_group,Garage Hollenstein AG,,Aesch,BL,,CH,+41 61 717 90 10,https://www.bmw-hollenstein.ch,,BMW,Q26678
-223-00081,skoda,hoffmann automobile ag,,,BL,,CH,,,,Skoda,Q29637
-,visa,,,AESCH BL,BL,,CH,,,,,
-,visa,,,AESCH,BL,,CH,,,,,
-,visa,,,AESCH BL,BL,,CH,,,,,
-,visa,,,AESCH BL,BL,,CH,,,,,
-,visa,,,AESCH BL,BL,,CH,,,,,
-,visa,,,AESCH,BL,,CH,,,,,
-,visa,,,AESCH,BL,,CH,,,,,
+CHEA00081,audi,Hoffmann Automobile AG Betrieb Aesch,"Butthollenring 1-3, 4147 Aesch",Aesch,Basel-Landschaft,4147,CH,+41 61 706 84 84,,,Audi,Q23317
+07049_1,bmw_group,Garage Hollenstein AG,,Aesch,BL,4147,CH,+41 61 717 90 10,https://www.bmw-hollenstein.ch,,BMW,Q26678
+223-00081,skoda,hoffmann automobile ag,,,BL,4147,CH,,,,Skoda,Q29637
+,visa,,,AESCH BL,BL,4147,CH,,,,,
+,visa,,,AESCH,BL,4147,CH,,,,,
+,visa,,,AESCH BL,BL,4147,CH,,,,,
+,visa,,,AESCH BL,BL,4147,CH,,,,,
+,visa,,,AESCH BL,BL,4147,CH,,,,,
+,visa,,,AESCH,BL,4147,CH,,,,,
+,visa,,,AESCH,BL,4147,CH,,,,,

@@ -1,10 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-00PV004828,q8_italia,Q8 Easy,,CAMERANO,AN,,IT,,,,Q8 Easy,Q1806948
-00PV004999,q8_italia,Q8,,CAMERANO,AN,,IT,,,,Q8,Q1634762
-IT_13024,shell,Camerano,,Camerano,AN,,IT,,https://find.shell.com/it/fuel/IT_13024-camerano,24/7,Shell,Q110716465
-,visa,,,CAMERANO,AN,,IT,,,,,
-,visa,,,CAMERANO,AN,,IT,,,,,
-,visa,,,ANCONA,AN,,IT,,,,,
-,visa,,,CAMERANO,AN,,IT,,,,,
-,visa,,,CAMERANO,AN,,IT,,,,,
-67cbc80e8ed36dbc8db8ddcd442ecb6b,western_union,GIANNINI MARIA GRAZIA,,Camerano,ANCONA,,IT,+39 071 95228,https://location.westernunion.com/it/ancona/camerano/67cbc80e8ed36dbc8db8ddcd442ecb6b,Mo-Su 08:30-20:00,Western Union,Q861042
+00PV004828,q8_italia,Q8 Easy,,CAMERANO,AN,60021,IT,,,,Q8 Easy,Q1806948
+00PV004999,q8_italia,Q8,,CAMERANO,AN,60021,IT,,,,Q8,Q1634762
+IT_13024,shell,Camerano,,Camerano,AN,60021,IT,,https://find.shell.com/it/fuel/IT_13024-camerano,24/7,Shell,Q110716465
+,visa,,,CAMERANO,AN,60021,IT,,,,,
+,visa,,,CAMERANO,AN,60021,IT,,,,,
+,visa,,,ANCONA,AN,60021,IT,,,,,
+,visa,,,CAMERANO,AN,60021,IT,,,,,
+,visa,,,CAMERANO,AN,60021,IT,,,,,
+67cbc80e8ed36dbc8db8ddcd442ecb6b,western_union,GIANNINI MARIA GRAZIA,,Camerano,ANCONA,60021,IT,+39 071 95228,https://location.westernunion.com/it/ancona/camerano/67cbc80e8ed36dbc8db8ddcd442ecb6b,Mo-Su 08:30-20:00,Western Union,Q861042

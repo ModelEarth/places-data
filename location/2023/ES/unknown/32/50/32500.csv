@@ -1,10 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-FordSK15225  ESP,ford,AUTOAVISA (O CARBALLIÑO),,O CARBALLIÑO,,,ES,+34 988 27 28 37,,,Ford,Q44294
-72405031_001-renault,renault,"SARO MOVIL,S.L.",,CARBALLINO,,,ES,+34 988 53 07 90,,,Renault,Q6686
-72405031_001-dacia,renault,"SARO MOVIL,S.L.",,CARBALLINO,,,ES,+34 988 53 07 90,,,Dacia,Q27460
-ES_EXT_2735,totalenergies,VEGAS BAJAS,,O CARBALLIÑO,,,ES,,https://store.totalenergies.fr/en_EN/ES_EXT_2735,,Cepsa,Q608819
-,visa,,,O CARBALLISO,,,ES,,,,,
-,visa,,,O CARBALLINO,,,ES,,,,,
-,visa,,,O CARBALLIÑO,,,ES,,,,,
-,visa,,,CARBALLISO,,,ES,,,,,
-,visa,,,O CARBALLIO,,,ES,,,,,
+FordSK15225  ESP,ford,AUTOAVISA (O CARBALLIÑO),,O CARBALLIÑO,,32500,ES,+34 988 27 28 37,,,Ford,Q44294
+72405031_001-renault,renault,"SARO MOVIL,S.L.",,CARBALLINO,,32500,ES,+34 988 53 07 90,,,Renault,Q6686
+72405031_001-dacia,renault,"SARO MOVIL,S.L.",,CARBALLINO,,32500,ES,+34 988 53 07 90,,,Dacia,Q27460
+ES_EXT_2735,totalenergies,VEGAS BAJAS,,O CARBALLIÑO,,32500,ES,,https://store.totalenergies.fr/en_EN/ES_EXT_2735,,Cepsa,Q608819
+,visa,,,O CARBALLISO,,32500,ES,,,,,
+,visa,,,O CARBALLINO,,32500,ES,,,,,
+,visa,,,O CARBALLIÑO,,32500,ES,,,,,
+,visa,,,CARBALLISO,,32500,ES,,,,,
+,visa,,,O CARBALLIO,,32500,ES,,,,,

@@ -1,36 +1,36 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00260,audi,AMAG Kreuzlingen,"Hauptstrasse 99, 8280 Kreuzlingen",Kreuzlingen,Thurgau,,CH,+41 71 678 28 28,,,Audi,Q23317
-28726,burgerking,Burger King,,Kreuzlingen,Thurgau,,CH,+41 71 680 01 86,,Mo-Su 11:00-23:00,Burger King,Q177054
-55186363,deichmann,DOSENBACH Filiale Kreuzlingen Leubernstrasse 3,,Kreuzlingen,Thurgau,,CH,+41 71 688 58 10,https://stores.dosenbach.ch/ch-de/ch/thurgau/kreuzlingen/leubernstrasse-3,Mo-Th 08:30-19:00; Fr 08:30-20:00; Sa 08:00-18:00,Dosenbach,Q2677329
-GS0008217,mercedes_benz,Auto Lang AG,,Kreuzlingen,Thurgau,,CH,+41 71 686 84 44,http://www.mercedes-benz-autolang.ch,Mo-Fr 08:00-18:00; Sa 09:00-16:00,Mercedes-Benz,Q36008
-10023322,shell,SHELL PLAZA,,KREUZLINGEN,Thurgau,,CH,+41 71 672 32 46,https://find.shell.com/ch/fuel/10023322-shell-plaza,24/7,Shell,Q110716465
-223-00260,skoda,AMAG Automobil und Motoren AG AMAG Kreuzlingen,,,TG,,CH,,,,Skoda,Q29637
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-,visa,,,KREUZLINGEN,TG,,CH,,,,,
-0a8a7593b208d9c5835b2b5f7241c2f4,western_union,SBB CFF FFS,,Kreuzlingen,TG,,CH,+41 800 007 107,https://location.westernunion.com/ch/tg/kreuzlingen/0a8a7593b208d9c5835b2b5f7241c2f4,Mo-Fr 08:00-18:30; Sa 08:00-17:00,Western Union,Q861042
+CHEA00260,audi,AMAG Kreuzlingen,"Hauptstrasse 99, 8280 Kreuzlingen",Kreuzlingen,Thurgau,8280,CH,+41 71 678 28 28,,,Audi,Q23317
+28726,burgerking,Burger King,,Kreuzlingen,Thurgau,8280,CH,+41 71 680 01 86,,Mo-Su 11:00-23:00,Burger King,Q177054
+55186363,deichmann,DOSENBACH Filiale Kreuzlingen Leubernstrasse 3,,Kreuzlingen,Thurgau,8280,CH,+41 71 688 58 10,https://stores.dosenbach.ch/ch-de/ch/thurgau/kreuzlingen/leubernstrasse-3,Mo-Th 08:30-19:00; Fr 08:30-20:00; Sa 08:00-18:00,Dosenbach,Q2677329
+GS0008217,mercedes_benz,Auto Lang AG,,Kreuzlingen,Thurgau,8280,CH,+41 71 686 84 44,http://www.mercedes-benz-autolang.ch,Mo-Fr 08:00-18:00; Sa 09:00-16:00,Mercedes-Benz,Q36008
+10023322,shell,SHELL PLAZA,,KREUZLINGEN,Thurgau,8280,CH,+41 71 672 32 46,https://find.shell.com/ch/fuel/10023322-shell-plaza,24/7,Shell,Q110716465
+223-00260,skoda,AMAG Automobil und Motoren AG AMAG Kreuzlingen,,,TG,8280,CH,,,,Skoda,Q29637
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+,visa,,,KREUZLINGEN,TG,8280,CH,,,,,
+0a8a7593b208d9c5835b2b5f7241c2f4,western_union,SBB CFF FFS,,Kreuzlingen,TG,8280,CH,+41 800 007 107,https://location.westernunion.com/ch/tg/kreuzlingen/0a8a7593b208d9c5835b2b5f7241c2f4,Mo-Fr 08:00-18:30; Sa 08:00-17:00,Western Union,Q861042

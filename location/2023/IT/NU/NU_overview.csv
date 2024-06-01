@@ -1,78 +1,78 @@
 City,Place Name,Zipcode,Name
-Nuoro,arcaplanet_it,,unknown,Arcaplanet
-Pontirolo Nuovo,avis,,unknown,Avis Italy Pontirolo Nuovo
-"Nuoro, Sardinia",avis,,unknown,"Avis Italy Nuoro, Sardinia"
-unknown,conad_it,VIA MARCONI 90 08040 ULASSAI,unknown,unknown
-unknown,conad_it,VIA VERDI 31 08042 BARI SARDO,unknown,Conad City
-unknown,conad_it,VIA UMBERTO 127 08045 LANUSEI,unknown,Conad City
-unknown,conad_it,VIA STAZIONE SNC 08038 SORGONO,unknown,Conad
-unknown,conad_it,VIA DEI PORTOGHESI SNC 08048 TORTOLI',unknown,unknown
-unknown,conad_it,VIA CAMPIDANO ANG. VIA TIRSO SNC 08048 TORTOLI',unknown,Conad
-unknown,conad_it,VIALE GRAMSCI 2 08015 MACOMER,unknown,Conad
-unknown,conad_it,VIA SANTA MARIA 26 08020 OTTANA,unknown,Conad City
-unknown,conad_it,VIA MANNIRONI SNC 08025 OLIENA,unknown,Conad
-unknown,conad_it,VIA S. BARBARA SNC 08100 NUORO,unknown,Conad City
-unknown,conad_it,LOC. BISCOLLAI SNC 08100 NUORO,unknown,unknown
-unknown,conad_it,LOCALITA' BISCOLLAI SNC 08100 NUORO,unknown,Conad Superstore
-unknown,conad_it,VIALE EUROPA 2 08100 NUORO,unknown,Conad
-unknown,conad_it,VIA MATTEOTTI SNC 08029 SINISCOLA,unknown,Conad
-Nuoro,gamestop_it,,unknown,NUORO
-NUORO,moneygram,,unknown,LAMPE FALL
-DORGALI,moneygram,,unknown,DORGALI LA NUOVA POSTA
-SINISCOLA,moneygram,,unknown,LA NUOVA POSTA SANNA - SERRA
-TORTOLI',q8_italia,,unknown,Q8
-LANUSEI,q8_italia,,unknown,Q8
-BELVI',q8_italia,,unknown,Q8
-IRGOLI,q8_italia,,unknown,Q8
-ORANI,q8_italia,,unknown,Q8
-BORORE,q8_italia,,unknown,Q8
-ORUNE,q8_italia,,unknown,Q8
-OROSEI,q8_italia,,unknown,Q8
-NUORO,q8_italia,,unknown,Q8 Easy
-BARI SARDO,q8_italia,,unknown,Q8
-SORGONO,q8_italia,,unknown,Q8
-LOCERI,q8_italia,,unknown,Q8
-MACOMER,q8_italia,,unknown,Q8
-PERDASDEFOGU,q8_italia,,unknown,Q8
-LULA,q8_italia,,unknown,Q8
-DORGALI,q8_italia,,unknown,Q8
-OTTANA,q8_italia,,unknown,Q8
-unknown,skoda,,unknown,GRAZIANO CATTE & C. S.R.L.
-Castelnuovo Rangone,tigota_it,,unknown,Tigotà
-Fiano Romano,tigota_it,,unknown,Tigotà
-PERDASDEFOGU,visa,,unknown,unknown
-TERTENIA,visa,,unknown,unknown
-JERZU,visa,,unknown,unknown
-BARI SARDO,visa,,unknown,unknown
-LANUSEI,visa,,unknown,unknown
-SORGONO,visa,,unknown,unknown
-TORTOLI',visa,,unknown,unknown
-DESULO,visa,,unknown,unknown
-VILLAGRANDE STRISAILI,visa,,unknown,unknown
-LOTZORAI,visa,,unknown,unknown
-OVODDA,visa,,unknown,unknown
-FONNI,visa,,unknown,unknown
-BORORE,visa,,unknown,unknown
-GAVOI,visa,,unknown,unknown
-OLLOLAI,visa,,unknown,unknown
-MACOMER,visa,,unknown,unknown
-OTTANA,visa,,unknown,unknown
-SARULE,visa,,unknown,unknown
-MAMOIADA,visa,,unknown,unknown
-ORGOSOLO,visa,,unknown,unknown
-OLIENA,visa,,unknown,unknown
-NUORO,visa,,unknown,unknown
-DORGALI,visa,,unknown,unknown
-OROSEI,visa,,unknown,unknown
-CALA GONONE,visa,,unknown,unknown
-BUDONI,visa,,unknown,unknown
-BITTI,visa,,unknown,unknown
-LULA,visa,,unknown,unknown
-SINISCOLA,visa,,unknown,unknown
-LA CALETTA,visa,,unknown,unknown
-POSADA,visa,,unknown,unknown
-SAN TEODORO,visa,,unknown,unknown
-Bari Sardo,western_union,,unknown,MURRU PEPPINO
-Macomer,western_union,,unknown,MAIL BOXES ETC
-Olzai,western_union,,unknown,CURRELI LINA
-Nuoro,western_union,,unknown,GADDARI ANTONELLA
+Nuoro,arcaplanet_it,"=""08100""",Arcaplanet
+Pontirolo Nuovo,avis,"=""24040""",Avis Italy Pontirolo Nuovo
+"Nuoro, Sardinia",avis,"=""08100""","Avis Italy Nuoro, Sardinia"
+unknown,conad_it,"=""08040""",unknown
+unknown,conad_it,"=""08042""",Conad City
+unknown,conad_it,"=""08045""",Conad City
+unknown,conad_it,"=""08038""",Conad
+unknown,conad_it,"=""08048""",unknown
+unknown,conad_it,"=""08048""",Conad
+unknown,conad_it,"=""08015""",Conad
+unknown,conad_it,"=""08020""",Conad City
+unknown,conad_it,"=""08025""",Conad
+unknown,conad_it,"=""08100""",Conad City
+unknown,conad_it,"=""08100""",unknown
+unknown,conad_it,"=""08100""",Conad Superstore
+unknown,conad_it,"=""08100""",Conad
+unknown,conad_it,"=""08029""",Conad
+Nuoro,gamestop_it,"=""08100""",NUORO
+NUORO,moneygram,"=""08100""",LAMPE FALL
+DORGALI,moneygram,"=""08022""",DORGALI LA NUOVA POSTA
+SINISCOLA,moneygram,"=""08029""",LA NUOVA POSTA SANNA - SERRA
+TORTOLI',q8_italia,"=""08048""",Q8
+LANUSEI,q8_italia,"=""08045""",Q8
+BELVI',q8_italia,"=""08030""",Q8
+IRGOLI,q8_italia,"=""08020""",Q8
+ORANI,q8_italia,"=""08026""",Q8
+BORORE,q8_italia,"=""08016""",Q8
+ORUNE,q8_italia,"=""08020""",Q8
+OROSEI,q8_italia,"=""08028""",Q8
+NUORO,q8_italia,"=""08100""",Q8 Easy
+BARI SARDO,q8_italia,"=""08042""",Q8
+SORGONO,q8_italia,"=""08038""",Q8
+LOCERI,q8_italia,"=""08040""",Q8
+MACOMER,q8_italia,"=""08015""",Q8
+PERDASDEFOGU,q8_italia,"=""08046""",Q8
+LULA,q8_italia,"=""08020""",Q8
+DORGALI,q8_italia,"=""08022""",Q8
+OTTANA,q8_italia,"=""08020""",Q8
+unknown,skoda,"=""08100""",GRAZIANO CATTE & C. S.R.L.
+Castelnuovo Rangone,tigota_it,"=""41051""",Tigotà
+Fiano Romano,tigota_it,"=""00065""",Tigotà
+PERDASDEFOGU,visa,"=""8046""",unknown
+TERTENIA,visa,"=""8047""",unknown
+JERZU,visa,"=""8044""",unknown
+BARI SARDO,visa,"=""8042""",unknown
+LANUSEI,visa,"=""8045""",unknown
+SORGONO,visa,"=""8038""",unknown
+TORTOLI',visa,"=""8048""",unknown
+DESULO,visa,"=""8032""",unknown
+VILLAGRANDE STRISAILI,visa,"=""8049""",unknown
+LOTZORAI,visa,"=""8040""",unknown
+OVODDA,visa,"=""8020""",unknown
+FONNI,visa,"=""8023""",unknown
+BORORE,visa,"=""8016""",unknown
+GAVOI,visa,"=""8020""",unknown
+OLLOLAI,visa,"=""8020""",unknown
+MACOMER,visa,"=""08015""",unknown
+OTTANA,visa,"=""8020""",unknown
+SARULE,visa,"=""8020""",unknown
+MAMOIADA,visa,"=""8024""",unknown
+ORGOSOLO,visa,"=""8027""",unknown
+OLIENA,visa,"=""08025""",unknown
+NUORO,visa,"=""8100""",unknown
+DORGALI,visa,"=""08022""",unknown
+OROSEI,visa,"=""08028""",unknown
+CALA GONONE,visa,"=""8022""",unknown
+BUDONI,visa,"=""08020""",unknown
+BITTI,visa,"=""8021""",unknown
+LULA,visa,"=""8020""",unknown
+SINISCOLA,visa,"=""8029""",unknown
+LA CALETTA,visa,"=""8029""",unknown
+POSADA,visa,"=""8020""",unknown
+SAN TEODORO,visa,"=""7052""",unknown
+Bari Sardo,western_union,"=""08042""",MURRU PEPPINO
+Macomer,western_union,"=""08015""",MAIL BOXES ETC
+Olzai,western_union,"=""08020""",CURRELI LINA
+Nuoro,western_union,"=""08100""",GADDARI ANTONELLA

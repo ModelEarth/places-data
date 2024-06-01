@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA23671,audi,Autohaus Seitz GmbH,"Calgeerstraße 7, 87435 Kempten",Kempten,Bavaria,,DE,+49 831 512380,,,Audi,Q23317
-2960,das_futterhaus,Das Futterhaus Kempten,,Kempten,Bavaria,,DE,+49 831 56580377,,Mo-Sa 09:00-18:00,Das Futterhaus,Q1167914
-https://www.mediamarkt.de/de/store/kempten-414,media_markt_de,MediaMarkt Kempten-Allgäu,,Kempten/Allgäu,BY,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/kempten-414,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
-248,nordsee,NORDSEE Kempten Forum Allgäu,,Kempten (Allgäu),Bavaria,,DE,+49 831 6973206,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Kempten%20Forum%20Allg%C3%A4u-248,Mo-Sa 09:30-19:30,Nordsee,Q74866
-https://restaurants.subway.com/#14927180,subway,Subway,,Kempten,BY,,DE,+49 831 52625999,https://restaurants.subway.com/germany/by/kempten/klostersteige-28,Mo-Sa 10:00-22:00; Su 11:00-22:00,Subway,Q244457
+DEUA23671,audi,Autohaus Seitz GmbH,"Calgeerstraße 7, 87435 Kempten",Kempten,Bavaria,87435,DE,+49 831 512380,,,Audi,Q23317
+2960,das_futterhaus,Das Futterhaus Kempten,,Kempten,Bavaria,87435,DE,+49 831 56580377,,Mo-Sa 09:00-18:00,Das Futterhaus,Q1167914
+https://www.mediamarkt.de/de/store/kempten-414,media_markt_de,MediaMarkt Kempten-Allgäu,,Kempten/Allgäu,BY,87435,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/kempten-414,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
+248,nordsee,NORDSEE Kempten Forum Allgäu,,Kempten (Allgäu),Bavaria,87435,DE,+49 831 6973206,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Kempten%20Forum%20Allg%C3%A4u-248,Mo-Sa 09:30-19:30,Nordsee,Q74866
+https://restaurants.subway.com/#14927180,subway,Subway,,Kempten,BY,87435,DE,+49 831 52625999,https://restaurants.subway.com/germany/by/kempten/klostersteige-28,Mo-Sa 10:00-22:00; Su 11:00-22:00,Subway,Q244457

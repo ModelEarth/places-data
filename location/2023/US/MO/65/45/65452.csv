@@ -1,16 +1,19 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-12230,cenex,Crocker Eagle Stop,,Crocker,MO,,US,+1 573-736-2721,,,Cenex,Q62127191
-19126,h_r_block,H&R Block,,Crocker,MO,,US,+1 573-736-5713,https://www.hrblock.com/local-tax-offices/missouri/crocker/106-s-commercial-st/19126/,,H&R Block,Q5627799
-1359845,usps,CROCKER,,CROCKER,MO,,US,+1 573-736-2617,,"Mo-Fr 08:30-13:00,13:30-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
-6545200004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,109 10TH ST,CROCKER,MO,,US,,,,United States Postal Service,Q668687
-6545200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,109 10TH ST,CROCKER,MO,,US,,,,United States Postal Service,Q668687
-6545200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,109 10TH ST,CROCKER,MO,,US,,,,United States Postal Service,Q668687
-6545200001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,109 10TH ST,CROCKER,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,CROCKER,MO,,US,,,,,
-,visa,,,CROCKER,MO,,US,,,,,
-,visa,,,CROCKER,MO,,US,,,,,
-,visa,,,CROCKER,MO,,US,,,,,
-,visa,,,CROCKER,MO,,US,,,,,
-,visa,,,CROCKER,MO,,US,,,,,
-,visa,,,CROCKER,MO,,US,,,,,
-,visa,,,CROCKER,MO,,US,,,,,
+12230,cenex,Crocker Eagle Stop,,Crocker,MO,65452,US,+1 573-736-2721,,,Cenex,Q62127191
+11743,dollar_general,Dollar General,,Crocker,MO,65452,US,+1 417-322-9532,https://www.dollargeneral.com/store-directory/mo/crocker/11743,Mo-Su 08:00-22:00,Dollar General,Q145168
+19126,h_r_block,H&R Block,,Crocker,MO,65452,US,+1 573-736-5713,https://www.hrblock.com/local-tax-offices/missouri/crocker/106-s-commercial-st/19126/,,H&R Block,Q5627799
+1359845,usps,CROCKER,,CROCKER,MO,65452,US,+1 573-736-2617,,"Mo-Fr 08:30-13:00,13:30-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
+6545200004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,109 10TH ST,CROCKER,MO,65452,US,,,,United States Postal Service,Q668687
+6545200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,109 10TH ST,CROCKER,MO,65452,US,,,,United States Postal Service,Q668687
+6545200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,109 10TH ST,CROCKER,MO,65452,US,,,,United States Postal Service,Q668687
+6545200001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,109 10TH ST,CROCKER,MO,65452,US,,,,United States Postal Service,Q668687
+,visa,,,CROCKER,MO,65452,US,,,,,
+,visa,,,CROCKER,MO,65452,US,,,,,
+,visa,,,CROCKER,MO,65452,US,,,,,
+,visa,,,CROCKER,MO,65452,US,,,,,
+,visa,,,CROCKER,MO,65452,US,,,,,
+,visa,,,CROCKER,MO,65452,US,,,,,
+,visa,,,CROCKER,MO,65452,US,,,,,
+,visa,,,CROCKER,MO,65452,US,,,,,
+f0416c24294eaa7605127d665f79590c,western_union,TOWN & COUNTRY #2431,,Crocker,MO,65452,US,+1 573-736-2245,https://location.westernunion.com/us/mo/crocker/f0416c24294eaa7605127d665f79590c,Mo-Su 07:00-21:00,Western Union,Q861042
+708a12441582835d55ef271668129c18,western_union,DOLLAR GENERAL #11743,,Crocker,MO,65452,US,+1 417-322-9532,https://location.westernunion.com/us/mo/crocker/708a12441582835d55ef271668129c18,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,12 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-95018,citi,ATM WELCH STATE BANK,,S Coffeyville,OK,,US,,,,Citibank,Q857063
-15750,dollar_general,Dollar General,,South Coffeyville,OK,,US,+1 539-589-0300,https://www.dollargeneral.com/store-directory/ok/south-coffeyville/15750,Mo-Su 08:00-21:00,Dollar General,Q145168
-750,mightyflame,BORDERTOWN TRUCKSTOP,,SOUTH COFFEYVILLE,OK,,US,+1 918-255-6300,,,Mighty Flame,
-1382134,usps,S COFFEYVILLE,,S COFFEYVILLE,OK,,US,+1 918-255-6344,,"Mo-Fr 08:00-12:00,13:00-16:00",United States Postal Service,Q668687
-7407200001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,501 WILLOW ST,S COFFEYVILLE,OK,,US,,,,United States Postal Service,Q668687
-7407200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,501 WILLOW ST,S COFFEYVILLE,OK,,US,,,,United States Postal Service,Q668687
-7407200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,501 WILLOW ST,S COFFEYVILLE,OK,,US,,,,United States Postal Service,Q668687
-,visa,,,SOUTH COFFEYVILLE,OK,,US,,,,,
-,visa,,,SOUTH COFFEYVILLE,OK,,US,,,,,
-,visa,,,SOUTH COFFEYVILLE,OK,,US,,,,,
-,visa,,,S COFFEYVILLE,OK,,US,,,,,
+95018,citi,ATM WELCH STATE BANK,,S Coffeyville,OK,74072,US,,,,Citibank,Q857063
+15750,dollar_general,Dollar General,,South Coffeyville,OK,74072,US,+1 539-589-0300,https://www.dollargeneral.com/store-directory/ok/south-coffeyville/15750,Mo-Su 08:00-21:00,Dollar General,Q145168
+750,mightyflame,BORDERTOWN TRUCKSTOP,,SOUTH COFFEYVILLE,OK,74072,US,+1 918-255-6300,,,Mighty Flame,
+1382134,usps,S COFFEYVILLE,,S COFFEYVILLE,OK,74072,US,+1 918-255-6344,,"Mo-Fr 08:00-12:00,13:00-16:00",United States Postal Service,Q668687
+7407200001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,501 WILLOW ST,S COFFEYVILLE,OK,74072,US,,,,United States Postal Service,Q668687
+7407200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,501 WILLOW ST,S COFFEYVILLE,OK,74072,US,,,,United States Postal Service,Q668687
+7407200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,501 WILLOW ST,S COFFEYVILLE,OK,74072,US,,,,United States Postal Service,Q668687
+,visa,,,SOUTH COFFEYVILLE,OK,74072,US,,,,,
+,visa,,,SOUTH COFFEYVILLE,OK,74072,US,,,,,
+,visa,,,SOUTH COFFEYVILLE,OK,74072,US,,,,,
+,visa,,,S COFFEYVILLE,OK,74072,US,,,,,
+978c8185b8eec317dc2c168fcd0ad2ff,western_union,DOLLAR GENERAL #15750,,South Coffeyville,OK,74072,US,+1 539-589-0300,https://location.westernunion.com/us/ok/south-coffeyville/978c8185b8eec317dc2c168fcd0ad2ff,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

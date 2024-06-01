@@ -1,19 +1,26 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-173345,bluerhino,Family Dollar #02505,,Galena Park,TX,,US,+1 713-676-0262,,,Blue Rhino,Q65681213
-193258,bluerhino,Middleton Super Market #4195 (Vinh Vu Inc),,Galena Park,TX,,US,+1 713-675-2226,,,Blue Rhino,Q65681213
-197867,bluerhino,Galena Park Ace Hardware - Ace #17571,,Galena Park,TX,,US,+1 832-740-4940,,,Blue Rhino,Q65681213
-https://restaurants.subway.com/#14916347,subway,Subway Middleton's Shopping Center,,Galena Park Harris,TX,,US,+1 713-678-8594,https://restaurants.subway.com/united-states/tx/galena-park/2006-clinton-dr,Mo-Th 09:00-22:00; Fr 09:00-23:00; Sa 09:00-22:00; Su 09:00-21:00,Subway,Q244457
-1364331,usps,GALENA PARK,,GALENA PARK,TX,,US,+1 713-673-2336,,Mo-Fr 08:30-16:30,United States Postal Service,Q668687
-7754700007,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1805 CLINTON DR,GALENA PARK,TX,,US,,,,United States Postal Service,Q668687
-7754700010,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1805 CLINTON DR,GALENA PARK,TX,,US,,,,United States Postal Service,Q668687
-7754700011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1805 CLINTON DR,GALENA PARK,TX,,US,,,,United States Postal Service,Q668687
-7754700013,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1805 CLINTON DR,GALENA PARK,TX,,US,,,,United States Postal Service,Q668687
-,visa,,,GALENA PARK,TX,,US,,,,,
-,visa,,,GALENA PARK,TX,,US,,,,,
-,visa,,,GALENA PARK,TX,,US,,,,,
-,visa,,,GALENA PARK,TX,,US,,,,,
-,visa,,,GALENA PARK,TX,,US,,,,,
-,visa,,,GALENA PARK,TX,,US,,,,,
-,visa,,,GALENA PARK,TX,,US,,,,,
-,visa,,,GALENA PARK,TX,,US,,,,,
-,visa,,,GALENA PARK,TX,,US,,,,,
+17571,ace_hardware,Galena Park Ace Hardware,,Galena Park,TX,77547,US,+1 832-740-4940,,Mo-Sa 08:00-20:00; Su 10:00-17:00,Ace Hardware,Q4672981
+173345,bluerhino,Family Dollar #02505,,Galena Park,TX,77547,US,+1 713-676-0262,,,Blue Rhino,Q65681213
+193258,bluerhino,Middleton Super Market #4195 (Vinh Vu Inc),,Galena Park,TX,77547,US,+1 713-675-2226,,,Blue Rhino,Q65681213
+197867,bluerhino,Galena Park Ace Hardware - Ace #17571,,Galena Park,TX,77547,US,+1 832-740-4940,,,Blue Rhino,Q65681213
+af163aab-f4b0-4645-9b6e-2c2859a93aea,dairy_queen_us,1407 Holland Ave,,Galena Park,TX,77547,US,+1 713-453-5589,https://www.dairyqueen.com/locations/tx/galena-park/1407-holland-ave/3912,,DQ Grill & Chill,Q1141226
+22505,family_dollar_us,FAMILY DOLLAR #2505,,Galena Park,TX,77547,US,+1 832-214-2707,https://www.familydollar.com/locations/tx/galena-park/22505/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
+https://restaurants.subway.com/#14916347,subway,Subway Middleton's Shopping Center,,Galena Park Harris,TX,77547,US,+1 713-678-8594,https://restaurants.subway.com/united-states/tx/galena-park/2006-clinton-dr,Mo-Th 09:00-22:00; Fr 09:00-23:00; Sa 09:00-22:00; Su 09:00-21:00,Subway,Q244457
+1364331,usps,GALENA PARK,,GALENA PARK,TX,77547,US,+1 713-673-2336,,Mo-Fr 08:30-16:30,United States Postal Service,Q668687
+7754700007,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1805 CLINTON DR,GALENA PARK,TX,77547,US,,,,United States Postal Service,Q668687
+7754700010,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1805 CLINTON DR,GALENA PARK,TX,77547,US,,,,United States Postal Service,Q668687
+7754700011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1805 CLINTON DR,GALENA PARK,TX,77547,US,,,,United States Postal Service,Q668687
+7754700013,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1805 CLINTON DR,GALENA PARK,TX,77547,US,,,,United States Postal Service,Q668687
+0000008297,valero,Clinton Drive Food Mart,,Galena Park,TX,77547,US,+1 713-670-7066,https://locations.valero.com/en-us/LocationDetails/Index/9919-CLINTON-DR/0000008297,24/7,Valero,Q1283291
+,visa,,,GALENA PARK,TX,77547,US,,,,,
+,visa,,,GALENA PARK,TX,77547,US,,,,,
+,visa,,,GALENA PARK,TX,77547,US,,,,,
+,visa,,,GALENA PARK,TX,77547,US,,,,,
+,visa,,,GALENA PARK,TX,77547,US,,,,,
+,visa,,,GALENA PARK,TX,77547,US,,,,,
+,visa,,,GALENA PARK,TX,77547,US,,,,,
+,visa,,,GALENA PARK,TX,77547,US,,,,,
+,visa,,,GALENA PARK,TX,77547,US,,,,,
+514a2ff22b1b4103661194a76884a43d,western_union,UNITED COMMUNITY CREDIT UN,,Galena Park,TX,77547,US,+1 713-674-5778,https://location.westernunion.com/us/tx/galena-park/514a2ff22b1b4103661194a76884a43d,Mo-We 09:00-17:00; Th 10:00-18:00; Fr 09:00-17:00; Sa 09:00-13:00,Western Union,Q861042
+a5dd1e5efe88d59f20544c506abc92f1,western_union,MIDDLETON SUPERMARKET,,Galena Park,TX,77547,US,+1 713-675-2226,https://location.westernunion.com/us/tx/galena-park/a5dd1e5efe88d59f20544c506abc92f1,Mo-Sa 08:00-18:30,Western Union,Q861042
+738979cb5431da1d396d448933299841,western_union,MIDDLETON SUPERMARKET,,Galena Park,TX,77547,US,+1 713-675-2226,https://location.westernunion.com/us/tx/galena-park/738979cb5431da1d396d448933299841,Mo-Sa 08:00-18:30,Western Union,Q861042

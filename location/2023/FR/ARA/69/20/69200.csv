@@ -1,19 +1,19 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://www.cic.fr:443/fr/agences/10096/18010/00/000,cic,CIC,,VENISSIEUX,Rhone-Alpes,,FR,+33 4 37 70 39 51,https://www.cic.fr:443/fr/agences/10096/18010/00/000,"Tu 09:00-12:30,14:00-18:00; We-Fr 09:00-12:30,13:30-18:00; Sa 09:00-12:30",cic,Q746525
-2069t118t1,e_leclerc,Drive Vénissieux,,VENISSIEUX,Rhone-Alpes,,FR,+33 4 78 09 10 00,https://e.leclerc/mag/e-leclerc-saint-priest,Mo-Sa 07:30-20:30,E.Leclerc Drive,Q1273376
-https://local.fedex.com/#1015601373,fedex,,,Venissieux,Rhone-Alpes,,FR,,https://local.fedex.com/en-fr/venissieux/lynwf,,FedEx,Q459477
-https://local.fedex.com/#1015601546,fedex,,,Venissieux,Rhone-Alpes,,FR,,https://local.fedex.com/en-fr/venissieux/lynsj,,FedEx,Q459477
-https://local.fedex.com/#1028514874,fedex,,,Venissieux,Rhone-Alpes,,FR,,https://local.fedex.com/en-fr/venissieux/lynpr,,FedEx,Q459477
-https://local.fedex.com/#1015603474,fedex,,,Venissieux,Rhone-Alpes,,FR,,https://local.fedex.com/en-fr/venissieux/lynmr,,FedEx,Q459477
-https://local.fedex.com/#1015620910,fedex,,,Venissieux,Rhone-Alpes,,FR,,https://local.fedex.com/en-fr/venissieux/lyndo,,FedEx,Q459477
-https://local.fedex.com/#1032159038,fedex,,,Venissieux,Rhone-Alpes,,FR,,https://local.fedex.com/en-fr/venissieux/lynbw,,FedEx,Q459477
-585,grand_optical,Opticien LYON PARILLY Générale d'Optique,,Vénissieux,Auvergne-Rhône-Alpes,,FR,+33 4 78 01 42 64,,Mo-Sa 09:30-19:00,Grand Optical,Q3113677
-995-02592,skoda,SAS GVA BYMYCAR LYON,,,ARA,,FR,,,,Skoda,Q29637
-,visa,,,BOURGOUIN JALLIEU,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,VENISSIEUX,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,VENISSIEUX,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,CRAPONNE,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,CRECHES SUR SAONE,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,LA CLAYETTE,AUVERGNE-RHONE-ALPES,,FR,,,,,
-1ff3d9553cd27f7ccb226b4ce0d1a8af,western_union,TEAM PHONE,,Venissieux,AUVERGNE RHONE ALPES,,FR,+33 7 49 93 85 67,https://location.westernunion.com/fr/auvergne-rhone-alpes/venissieux/1ff3d9553cd27f7ccb226b4ce0d1a8af,Mo-Sa 10:30-20:00,Western Union,Q861042
-2ebce87d1d0bb43369cfa13370e7a3bd,western_union,SNC SELVA,,Venissieux,AUVERGNE RHONE ALPES,,FR,+33 4 78 76 11 39,https://location.westernunion.com/fr/auvergne-rhone-alpes/venissieux/2ebce87d1d0bb43369cfa13370e7a3bd,Mo-Sa 06:00-19:00; Su 07:30-12:00,Western Union,Q861042
+https://www.cic.fr:443/fr/agences/10096/18010/00/000,cic,CIC,,VENISSIEUX,Rhone-Alpes,69200,FR,+33 4 37 70 39 51,https://www.cic.fr:443/fr/agences/10096/18010/00/000,"Tu 09:00-12:30,14:00-18:00; We-Fr 09:00-12:30,13:30-18:00; Sa 09:00-12:30",cic,Q746525
+2069t118t1,e_leclerc,Drive Vénissieux,,VENISSIEUX,Rhone-Alpes,69200,FR,+33 4 78 09 10 00,https://e.leclerc/mag/e-leclerc-saint-priest,Mo-Sa 07:30-20:30,E.Leclerc Drive,Q1273376
+https://local.fedex.com/#1015601373,fedex,,,Venissieux,Rhone-Alpes,69200,FR,,https://local.fedex.com/en-fr/venissieux/lynwf,,FedEx,Q459477
+https://local.fedex.com/#1015601546,fedex,,,Venissieux,Rhone-Alpes,69200,FR,,https://local.fedex.com/en-fr/venissieux/lynsj,,FedEx,Q459477
+https://local.fedex.com/#1028514874,fedex,,,Venissieux,Rhone-Alpes,69200,FR,,https://local.fedex.com/en-fr/venissieux/lynpr,,FedEx,Q459477
+https://local.fedex.com/#1015603474,fedex,,,Venissieux,Rhone-Alpes,69200,FR,,https://local.fedex.com/en-fr/venissieux/lynmr,,FedEx,Q459477
+https://local.fedex.com/#1015620910,fedex,,,Venissieux,Rhone-Alpes,69200,FR,,https://local.fedex.com/en-fr/venissieux/lyndo,,FedEx,Q459477
+https://local.fedex.com/#1032159038,fedex,,,Venissieux,Rhone-Alpes,69200,FR,,https://local.fedex.com/en-fr/venissieux/lynbw,,FedEx,Q459477
+585,grand_optical,Opticien LYON PARILLY Générale d'Optique,,Vénissieux,Auvergne-Rhône-Alpes,69200,FR,+33 4 78 01 42 64,,Mo-Sa 09:30-19:00,Grand Optical,Q3113677
+995-02592,skoda,SAS GVA BYMYCAR LYON,,,ARA,69200,FR,,,,Skoda,Q29637
+,visa,,,BOURGOUIN JALLIEU,AUVERGNE-RHONE-ALPES,69200,FR,,,,,
+,visa,,,VENISSIEUX,AUVERGNE-RHONE-ALPES,69200,FR,,,,,
+,visa,,,VENISSIEUX,AUVERGNE-RHONE-ALPES,69200,FR,,,,,
+,visa,,,CRAPONNE,AUVERGNE-RHONE-ALPES,69200,FR,,,,,
+,visa,,,CRECHES SUR SAONE,AUVERGNE-RHONE-ALPES,69200,FR,,,,,
+,visa,,,LA CLAYETTE,AUVERGNE-RHONE-ALPES,69200,FR,,,,,
+1ff3d9553cd27f7ccb226b4ce0d1a8af,western_union,TEAM PHONE,,Venissieux,AUVERGNE RHONE ALPES,69200,FR,+33 7 49 93 85 67,https://location.westernunion.com/fr/auvergne-rhone-alpes/venissieux/1ff3d9553cd27f7ccb226b4ce0d1a8af,Mo-Sa 10:30-20:00,Western Union,Q861042
+2ebce87d1d0bb43369cfa13370e7a3bd,western_union,SNC SELVA,,Venissieux,AUVERGNE RHONE ALPES,69200,FR,+33 4 78 76 11 39,https://location.westernunion.com/fr/auvergne-rhone-alpes/venissieux/2ebce87d1d0bb43369cfa13370e7a3bd,Mo-Sa 06:00-19:00; Su 07:30-12:00,Western Union,Q861042

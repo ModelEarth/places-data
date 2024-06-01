@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1037796,alamo,Munich Airport,,Muenchen,BY,,DE,+49 89 97880410,,,ALAMO,Q1429287
-DEUA20991,audi,Autohaus Christl & Schowalter GmbH & Co. KG,"Haggertystraße 8, 85356 Freising",Freising,Bavaria,,DE,+49 8161 99990,,,Audi,Q23317
-DEUA29203,audi,Autohaus Freising Schowalter GmbH & Co. Autohandels KG,"Haggertystraße 8, 85356 Freising",Freising,Bavaria,,DE,+49 8161 99990,,,Audi,Q23317
-1037797,national,Munich Airport,,Muenchen,BY,,DE,+49 89 97880410,,,NATIONAL,Q1424142
-https://www.saturn.de/de/store/freising-63,saturn_de,Saturn Freising,,Freising,BY,,DE,0221;+49 2224 3333,https://www.saturn.de/de/store/freising-63,Mo-Sa 10:00-19:00,Saturn,Q2543504
-1027351,starbucks_eu,MUC Munich Airport T2 Ankunft,"Terminalstrasse, 85356 Muenchen",Muenchen,Bavaria,,DE,,,,Starbucks,Q37158
-https://restaurants.subway.com/#14926785,subway,Subway Munich Airport,,München-Flughafen,BY,,DE,+49 89 97880718,https://restaurants.subway.com/germany/by/munchen-flughafen/flughafen-munchen-terminal-2,Mo-Th 08:00-21:00; Fr 09:00-21:00; Sa 08:00-21:00; Su 09:00-21:00,Subway,Q244457
+1037796,alamo,Munich Airport,,Muenchen,BY,85356,DE,+49 89 97880410,,,ALAMO,Q1429287
+DEUA20991,audi,Autohaus Christl & Schowalter GmbH & Co. KG,"Haggertystraße 8, 85356 Freising",Freising,Bavaria,85356,DE,+49 8161 99990,,,Audi,Q23317
+DEUA29203,audi,Autohaus Freising Schowalter GmbH & Co. Autohandels KG,"Haggertystraße 8, 85356 Freising",Freising,Bavaria,85356,DE,+49 8161 99990,,,Audi,Q23317
+1037797,national,Munich Airport,,Muenchen,BY,85356,DE,+49 89 97880410,,,NATIONAL,Q1424142
+https://www.saturn.de/de/store/freising-63,saturn_de,Saturn Freising,,Freising,BY,85356,DE,0221;+49 2224 3333,https://www.saturn.de/de/store/freising-63,Mo-Sa 10:00-19:00,Saturn,Q2543504
+1027351,starbucks_eu,MUC Munich Airport T2 Ankunft,"Terminalstrasse, 85356 Muenchen",Muenchen,Bavaria,85356,DE,,,,Starbucks,Q37158
+https://restaurants.subway.com/#14926785,subway,Subway Munich Airport,,München-Flughafen,BY,85356,DE,+49 89 97880718,https://restaurants.subway.com/germany/by/munchen-flughafen/flughafen-munchen-terminal-2,Mo-Th 08:00-21:00; Fr 09:00-21:00; Sa 08:00-21:00; Su 09:00-21:00,Subway,Q244457

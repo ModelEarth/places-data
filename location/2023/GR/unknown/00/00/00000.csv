@@ -1,3 +1,3 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-222,ab_gr,ΑΒ Βασιλόπουλος,"ΠΑΠΑΦΛΕΣΣΑ 52-54, 00000 ΑΤΤΙΚΗ, Greece",ΑΤΤΙΚΗ,,,GR,,https://www.ab.gr/storedetails/galatsi-papaflessa,,AB,Q4721807
-,visa,,,PARGA,,,GR,,,,,
+222,ab_gr,ΑΒ Βασιλόπουλος,"ΠΑΠΑΦΛΕΣΣΑ 52-54, 00000 ΑΤΤΙΚΗ, Greece",ΑΤΤΙΚΗ,,00000,GR,,https://www.ab.gr/storedetails/galatsi-papaflessa,,AB,Q4721807
+,visa,,,PARGA,,00000,GR,,,,,

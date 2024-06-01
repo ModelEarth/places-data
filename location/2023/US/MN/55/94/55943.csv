@@ -1,15 +1,18 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-61664580278015594300100000000000,bp,BP,,Houston,MN,,US,+1 507-896-3000,,Mo-Sa 06:00-22:00; Su 07:00-22:00,BP,Q152057
-22824,h_r_block,H&R Block,,Houston,MN,,US,+1 507-896-3105,https://www.hrblock.com/local-tax-offices/minnesota/houston/109-grant-st/22824/,,H&R Block,Q5627799
-1367484,usps,HOUSTON,,HOUSTON,MN,,US,+1 507-896-3948,,"Mo-Fr 08:30-11:30,12:00-15:15; Sa 09:00-10:30",United States Postal Service,Q668687
-5594300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,127 S GRANT ST,HOUSTON,MN,,US,,,,United States Postal Service,Q668687
-5594300003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,127 S GRANT ST,HOUSTON,MN,,US,,,,United States Postal Service,Q668687
-5594300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,127 S GRANT ST,HOUSTON,MN,,US,,,,United States Postal Service,Q668687
-,visa,,,HOUSTON,MN,,US,,,,,
-,visa,,,HOUSTON,MN,,US,,,,,
-,visa,,,HOUSTON,MN,,US,,,,,
-,visa,,,HOUSTON,MN,,US,,,,,
-,visa,,,HOUSTON,MN,,US,,,,,
-,visa,,,HOUSTON,MN,,US,,,,,
-,visa,,,HOUSTON,MN,,US,,,,,
-,visa,,,HOUSTON,MN,,US,,,,,
+61664580278015594300100000000000,bp,BP,,Houston,MN,55943,US,+1 507-896-3000,,Mo-Sa 06:00-22:00; Su 07:00-22:00,BP,Q152057
+20006,dollar_general,Dollar General,,Houston,MN,55943,US,+1 651-764-6715,https://www.dollargeneral.com/store-directory/mn/houston/20006,Mo-Su 08:00-22:00,Dollar General,Q145168
+22824,h_r_block,H&R Block,,Houston,MN,55943,US,+1 507-896-3105,https://www.hrblock.com/local-tax-offices/minnesota/houston/109-grant-st/22824/,,H&R Block,Q5627799
+10361,true_value_us,Cox True Value Hardware & Appliance,,Houston,MN,55943,US,+1 507-896-3146,http://www.truevalue.com/coxhardware,,True Value,Q7847545
+1367484,usps,HOUSTON,,HOUSTON,MN,55943,US,+1 507-896-3948,,"Mo-Fr 08:30-11:30,12:00-15:15; Sa 09:00-10:30",United States Postal Service,Q668687
+5594300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,127 S GRANT ST,HOUSTON,MN,55943,US,,,,United States Postal Service,Q668687
+5594300003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,127 S GRANT ST,HOUSTON,MN,55943,US,,,,United States Postal Service,Q668687
+5594300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,127 S GRANT ST,HOUSTON,MN,55943,US,,,,United States Postal Service,Q668687
+,visa,,,HOUSTON,MN,55943,US,,,,,
+,visa,,,HOUSTON,MN,55943,US,,,,,
+,visa,,,HOUSTON,MN,55943,US,,,,,
+,visa,,,HOUSTON,MN,55943,US,,,,,
+,visa,,,HOUSTON,MN,55943,US,,,,,
+,visa,,,HOUSTON,MN,55943,US,,,,,
+,visa,,,HOUSTON,MN,55943,US,,,,,
+,visa,,,HOUSTON,MN,55943,US,,,,,
+03a111f858bd765dc51d9f0aeb7d29cc,western_union,DOLLAR GENERAL #20006,,Houston,MN,55943,US,+1 651-764-6715,https://location.westernunion.com/us/mn/houston/03a111f858bd765dc51d9f0aeb7d29cc,Mo-Su 08:00-22:00,Western Union,Q861042

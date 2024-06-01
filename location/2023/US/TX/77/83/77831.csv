@@ -1,11 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-177124,bluerhino,Smiley's Express (AARNA ALI),,Bedias,TX,,US,+1 936-395-1118,,,Blue Rhino,Q65681213
-379307,chevron,Chevron Station #379307,21925 HWY 90,BEDIAS,TX,,US,+1 832-309-9925,,,Chevron,Q319642
-https://local.fedex.com/#25233276,fedex,,,Bedias,TX,,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/bedias/cllal,,FedEx,Q459477
-1354409,usps,BEDIAS,,BEDIAS,TX,,US,+1 936-395-4699,,"Mo-Fr 08:00-12:00,12:30-15:30; Sa 09:00-10:00",United States Postal Service,Q668687
-7783100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3681 MAIN ST,BEDIAS,TX,,US,,,,United States Postal Service,Q668687
-7783100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3681 MAIN ST,BEDIAS,TX,,US,,,,United States Postal Service,Q668687
-7783100002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3681 MAIN ST,BEDIAS,TX,,US,,,,United States Postal Service,Q668687
-,visa,,,BEDIAS,TX,,US,,,,,
-,visa,,,BEDIAS,TX,,US,,,,,
-,visa,,,BEDIAS,TX,,US,,,,,
+177124,bluerhino,Smiley's Express (AARNA ALI),,Bedias,TX,77831,US,+1 936-395-1118,,,Blue Rhino,Q65681213
+379307,chevron,Chevron Station #379307,21925 HWY 90,BEDIAS,TX,77831,US,+1 832-309-9925,,,Chevron,Q319642
+14920,dollar_general,Dollar General,,Bedias,TX,77831,US,+1 903-871-1334,https://www.dollargeneral.com/store-directory/tx/bedias/14920,Mo-Su 08:00-22:00,Dollar General,Q145168
+32763,family_dollar_us,FAMILY DOLLAR #12763,,Bedias,TX,77831,US,+1 936-339-0305,https://www.familydollar.com/locations/tx/bedias/32763/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+https://local.fedex.com/#25233276,fedex,,,Bedias,TX,77831,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/bedias/cllal,,FedEx,Q459477
+1354409,usps,BEDIAS,,BEDIAS,TX,77831,US,+1 936-395-4699,,"Mo-Fr 08:00-12:00,12:30-15:30; Sa 09:00-10:00",United States Postal Service,Q668687
+7783100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3681 MAIN ST,BEDIAS,TX,77831,US,,,,United States Postal Service,Q668687
+7783100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3681 MAIN ST,BEDIAS,TX,77831,US,,,,United States Postal Service,Q668687
+7783100002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3681 MAIN ST,BEDIAS,TX,77831,US,,,,United States Postal Service,Q668687
+,visa,,,BEDIAS,TX,77831,US,,,,,
+,visa,,,BEDIAS,TX,77831,US,,,,,
+,visa,,,BEDIAS,TX,77831,US,,,,,
+89e9f03a78bb505e5767392c830d1eaa,western_union,DOLLAR GENERAL #14920,,Bedias,TX,77831,US,+1 903-871-1334,https://location.westernunion.com/us/tx/bedias/89e9f03a78bb505e5767392c830d1eaa,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,16 +1,19 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-43551360150575416100100000000000,bp,BP,,Pound,WI,,US,+1 906-250-9725,,24/7,BP,Q152057
-25740,dollar_general,Dollar General,,Pound,WI,,US,+1 920-897-8563,https://www.dollargeneral.com/store-directory/wi/pound/25740,Mo-Su 08:00-22:00,Dollar General,Q145168
-1378265,usps,POUND,,POUND,WI,,US,+1 920-897-2698,,Mo-Fr 08:30-12:30; Sa 08:30-10:30,United States Postal Service,Q668687
-5416100004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,N4111 COUNTY RD S,POUND,WI,,US,,,,United States Postal Service,Q668687
-5416100005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1018 COUNTY ROAD Q,POUND,WI,,US,,,,United States Postal Service,Q668687
-5416100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1018 COUNTY ROAD Q,POUND,WI,,US,,,,United States Postal Service,Q668687
-5416100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1018 COUNTY ROAD Q,POUND,WI,,US,,,,United States Postal Service,Q668687
-5416100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1018 COUNTY ROAD Q,POUND,WI,,US,,,,United States Postal Service,Q668687
-,visa,,,POUND,WI,,US,,,,,
-,visa,,,POUND,WI,,US,,,,,
-,visa,,,POUND,WI,,US,,,,,
-,visa,,,POUND,WI,,US,,,,,
-,visa,,,POUND,WI,,US,,,,,
-,visa,,,POUND,WI,,US,,,,,
-,visa,,,POUND,WI,,US,,,,,
+00394,ace_hardware,Gusick's Ace Hardware,,Pound,WI,54161,US,+1 920-897-3535,,Mo-Th 08:00-18:00; Fr 08:00-17:00; Sa 08:00-16:00,Ace Hardware,Q4672981
+43551360150575416100100000000000,bp,BP,,Pound,WI,54161,US,+1 906-250-9725,,24/7,BP,Q152057
+25740,dollar_general,Dollar General,,Pound,WI,54161,US,+1 920-897-8563,https://www.dollargeneral.com/store-directory/wi/pound/25740,Mo-Su 08:00-22:00,Dollar General,Q145168
+12779080,shell,N4111 COUNTY RD S,,POUND,WI,54161,US,+1 920-897-2590,https://find.shell.com/us/fuel/12779080-n4111-county-rd-s,24/7,Shell,Q110716465
+1378265,usps,POUND,,POUND,WI,54161,US,+1 920-897-2698,,Mo-Fr 08:30-12:30; Sa 08:30-10:30,United States Postal Service,Q668687
+5416100004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,N4111 COUNTY RD S,POUND,WI,54161,US,,,,United States Postal Service,Q668687
+5416100005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1018 COUNTY ROAD Q,POUND,WI,54161,US,,,,United States Postal Service,Q668687
+5416100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1018 COUNTY ROAD Q,POUND,WI,54161,US,,,,United States Postal Service,Q668687
+5416100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1018 COUNTY ROAD Q,POUND,WI,54161,US,,,,United States Postal Service,Q668687
+5416100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1018 COUNTY ROAD Q,POUND,WI,54161,US,,,,United States Postal Service,Q668687
+,visa,,,POUND,WI,54161,US,,,,,
+,visa,,,POUND,WI,54161,US,,,,,
+,visa,,,POUND,WI,54161,US,,,,,
+,visa,,,POUND,WI,54161,US,,,,,
+,visa,,,POUND,WI,54161,US,,,,,
+,visa,,,POUND,WI,54161,US,,,,,
+,visa,,,POUND,WI,54161,US,,,,,
+34967a6016dedfa786fa19456a9a375a,western_union,RSTORE #4484,,Pound,WI,54161,US,+1 920-897-3232,https://location.westernunion.com/us/wi/pound/34967a6016dedfa786fa19456a9a375a,Mo-Fr 05:00-21:00; Sa 06:00-21:00; Su 07:00-21:00,Western Union,Q861042

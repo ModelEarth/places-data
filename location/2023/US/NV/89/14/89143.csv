@@ -1,8 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-120213,bluerhino,Lowe's #2844,,Las Vegas,NV,,US,+1 702-352-0940,,,Blue Rhino,Q65681213
-https://locations.jackinthebox.com/us/nv/las-vegas/7741-n-el-capitan-way,jackinthebox,Jack in the Box,,Las Vegas,NV,,US,+1 702-395-2832,https://locations.jackinthebox.com/us/nv/las-vegas/7741-n-el-capitan-way,Mo-Th 06:00-22:00; Fr-Sa 06:00-01:00; Su 06:00-22:00,Jack in the Box,Q1538507
-https://office.jacksonhewitt.com/#27579260,jackson_hewitt,Jackson Hewitt,,Las Vegas,NV,,US,+1 702-444-3262,https://office.jacksonhewitt.com/tax-preparation-services-locations/en/nv/las-vegas/7703-n/-el-capitan-way/19572,Mo-Sa 11:00-19:00; Su 12:00-16:00,Jackson Hewitt,Q6117132
-,visa,,,LAS VEGAS,NV,,US,,,,,
-,visa,,,LAS VEGAS,NV,,US,,,,,
-,visa,,,LAS VEGAS,NV,,US,,,,,
-,visa,,,LAS VEGAS,NV,,US,,,,,
+120213,bluerhino,Lowe's #2844,,Las Vegas,NV,89143,US,+1 702-352-0940,,,Blue Rhino,Q65681213
+https://locations.jackinthebox.com/us/nv/las-vegas/7741-n-el-capitan-way,jackinthebox,Jack in the Box,,Las Vegas,NV,89143,US,+1 702-395-2832,https://locations.jackinthebox.com/us/nv/las-vegas/7741-n-el-capitan-way,Mo-Th 06:00-22:00; Fr-Sa 06:00-01:00; Su 06:00-22:00,Jack in the Box,Q1538507
+https://office.jacksonhewitt.com/#27579260,jackson_hewitt,Jackson Hewitt,,Las Vegas,NV,89143,US,+1 702-444-3262,https://office.jacksonhewitt.com/tax-preparation-services-locations/en/nv/las-vegas/7703-n/-el-capitan-way/19572,Mo-Sa 11:00-19:00; Su 12:00-16:00,Jackson Hewitt,Q6117132
+12633283,shell,7709 N EL CAPITAN WAY,,LAS VEGAS,NV,89143,US,+1 725-696-0242,https://find.shell.com/us/fuel/12633283-7709-n-el-capitan-way,24/7,Shell,Q110716465
+,visa,,,LAS VEGAS,NV,89143,US,,,,,
+,visa,,,LAS VEGAS,NV,89143,US,,,,,
+,visa,,,LAS VEGAS,NV,89143,US,,,,,
+,visa,,,LAS VEGAS,NV,89143,US,,,,,

@@ -1,31 +1,38 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-138792,bluerhino,Bud's One Stop PC# 6334,,McArthur,OH,,US,+1 740-596-0405,,,Blue Rhino,Q65681213
-180874,bluerhino,Family Dollar #01662,,McArthur,OH,,US,+1 740-596-5747,,,Blue Rhino,Q65681213
-86056,citi,ATM VINTON COUNTY NATIONAL BANK,,Mcarthur,OH,,US,,,,Citibank,Q857063
-86057,citi,ATM VINTON COUNTY NATIONAL BANK,,Mcarthur,OH,,US,,,,Citibank,Q857063
-28b990ba-fe4a-ed11-8102-00505689ac90,goodwill,MCA - Cherryhill Ln,,McArthur,OH,,US,+1 740-702-4000,https://www.goodwill.org/locator/location/?store=MjhiOTkwYmEtZmU0YS1lZDExLTgxMDItMDA1MDU2ODlhYzkw&lat=MzkuMjQ4NzE=&lng=LTgyLjQ3ODc1,,Goodwill,Q5583655
-161099,marathon_petroleum_us,CLARKS PUMP N SHOP 19,,MCARTHUR,OH,,US,+1 740-596-5940,,,Marathon,Q458363
-https://restaurants.subway.com/#14901102,subway,Subway,,McArthur Vinton,OH,,US,+1 740-596-5800,https://restaurants.subway.com/united-states/oh/mcarthur/111-n-market-st,Mo-Su 08:30-21:30,Subway,Q244457
-0584753800,sunoco_us,Sunoco,,MCARTHUR,OH,,US,+1 740-596-9524,,Mo-Su 05:00-22:00,Sunoco,Q1423218
-1372275,usps,MC ARTHUR,,MC ARTHUR,OH,,US,+1 740-596-4163,,Mo-Fr 08:00-16:00; Sa 08:00-12:00,United States Postal Service,Q668687
-4565100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,117 S MARKET ST,MCARTHUR,OH,,US,,,,United States Postal Service,Q668687
-4565100010,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,117 S MARKET ST,MCARTHUR,OH,,US,,,,United States Postal Service,Q668687
-4565100011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,117 S MARKET ST,MCARTHUR,OH,,US,,,,United States Postal Service,Q668687
-4565100018,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,117 S MARKET ST,MCARTHUR,OH,,US,,,,United States Postal Service,Q668687
-4565100005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,100 E MAIN ST,MCARTHUR,OH,,US,,,,United States Postal Service,Q668687
-,visa,,,MC ARTHUR,OH,,US,,,,,
-,visa,,,MC ARTHUR,OH,,US,,,,,
-,visa,,,MC ARTHUR,OH,,US,,,,,
-,visa,,,MCARTHUR,OH,,US,,,,,
-,visa,,,MCARTHUR,OH,,US,,,,,
-,visa,,,MCARTHUR,OH,,US,,,,,
-,visa,,,MC ARTHUR,OH,,US,,,,,
-,visa,,,MCCARTHUR,OH,,US,,,,,
-,visa,,,MCARTHUR,OH,,US,,,,,
-,visa,,,MC ARTHUR,OH,,US,,,,,
-,visa,,,MC ARTHUR,OH,,US,,,,,
-,visa,,,MCARTHUR,OH,,US,,,,,
-,visa,,,MCARTHUR,OH,,US,,,,,
-,visa,,,MCARTHUR,OH,,US,,,,,
-,visa,,,MCARTHUR,OH,,US,,,,,
-,visa,,,MCARTHUR,OH,,US,,,,,
+138792,bluerhino,Bud's One Stop PC# 6334,,McArthur,OH,45651,US,+1 740-596-0405,,,Blue Rhino,Q65681213
+180874,bluerhino,Family Dollar #01662,,McArthur,OH,45651,US,+1 740-596-5747,,,Blue Rhino,Q65681213
+86056,citi,ATM VINTON COUNTY NATIONAL BANK,,Mcarthur,OH,45651,US,,,,Citibank,Q857063
+86057,citi,ATM VINTON COUNTY NATIONAL BANK,,Mcarthur,OH,45651,US,,,,Citibank,Q857063
+240,dollar_general,Dollar General,,Mcarthur,OH,45651,US,+1 740-486-0232,https://www.dollargeneral.com/store-directory/oh/mcarthur/240,Mo-Su 07:00-23:00,Dollar General,Q145168
+18046,dollar_general,Dollar General,,Mcarthur,OH,45651,US,+1 740-486-0370,https://www.dollargeneral.com/store-directory/oh/mcarthur/18046,Mo-Su 08:00-22:00,Dollar General,Q145168
+21662,family_dollar_us,FAMILY DOLLAR #1662,,Mc Arthur,OH,45651,US,+1 740-486-8000,https://www.familydollar.com/locations/oh/mc-arthur/21662/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+28b990ba-fe4a-ed11-8102-00505689ac90,goodwill,MCA - Cherryhill Ln,,McArthur,OH,45651,US,+1 740-702-4000,https://www.goodwill.org/locator/location/?store=MjhiOTkwYmEtZmU0YS1lZDExLTgxMDItMDA1MDU2ODlhYzkw&lat=MzkuMjQ4NzE=&lng=LTgyLjQ3ODc1,,Goodwill,Q5583655
+161099,marathon_petroleum_us,CLARKS PUMP N SHOP 19,,MCARTHUR,OH,45651,US,+1 740-596-5940,,,Marathon,Q458363
+https://restaurants.subway.com/#14901102,subway,Subway,,McArthur Vinton,OH,45651,US,+1 740-596-5800,https://restaurants.subway.com/united-states/oh/mcarthur/111-n-market-st,Mo-Su 08:30-21:30,Subway,Q244457
+0584753800,sunoco_us,Sunoco,,MCARTHUR,OH,45651,US,+1 740-596-9524,,Mo-Su 05:00-22:00,Sunoco,Q1423218
+1372275,usps,MC ARTHUR,,MC ARTHUR,OH,45651,US,+1 740-596-4163,,Mo-Fr 08:00-16:00; Sa 08:00-12:00,United States Postal Service,Q668687
+4565100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,117 S MARKET ST,MCARTHUR,OH,45651,US,,,,United States Postal Service,Q668687
+4565100010,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,117 S MARKET ST,MCARTHUR,OH,45651,US,,,,United States Postal Service,Q668687
+4565100011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,117 S MARKET ST,MCARTHUR,OH,45651,US,,,,United States Postal Service,Q668687
+4565100018,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,117 S MARKET ST,MCARTHUR,OH,45651,US,,,,United States Postal Service,Q668687
+4565100005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,100 E MAIN ST,MCARTHUR,OH,45651,US,,,,United States Postal Service,Q668687
+0000013657,valero,BUD'S ONE STOP LLC,,McArthur,OH,45651,US,+1 740-710-6367,https://locations.valero.com/en-us/LocationDetails/Index/101-W-MAIN-ST/0000013657,,Valero,Q1283291
+,visa,,,MC ARTHUR,OH,45651,US,,,,,
+,visa,,,MC ARTHUR,OH,45651,US,,,,,
+,visa,,,MC ARTHUR,OH,45651,US,,,,,
+,visa,,,MC ARTHUR,OH,45651,US,,,,,
+,visa,,,MCARTHUR,OH,45651,US,,,,,
+,visa,,,MCARTHUR,OH,45651,US,,,,,
+,visa,,,MCARTHUR,OH,45651,US,,,,,
+,visa,,,MC ARTHUR,OH,45651,US,,,,,
+,visa,,,MCCARTHUR,OH,45651,US,,,,,
+,visa,,,MCARTHUR,OH,45651,US,,,,,
+,visa,,,MC ARTHUR,OH,45651,US,,,,,
+,visa,,,MC ARTHUR,OH,45651,US,,,,,
+,visa,,,MCARTHUR,OH,45651,US,,,,,
+,visa,,,MCARTHUR,OH,45651,US,,,,,
+,visa,,,MCARTHUR,OH,45651,US,,,,,
+,visa,,,MCARTHUR,OH,45651,US,,,,,
+,visa,,,MCARTHUR,OH,45651,US,,,,,
+,visa,,,MC ARTHUR,OH,45651,US,,,,,
+69ccc1be42734195bb31da2dd2422a39,western_union,DOLLAR GENERAL #18046,,Mcarthur,OH,45651,US,+1 740-486-0370,https://location.westernunion.com/us/oh/mcarthur/69ccc1be42734195bb31da2dd2422a39,Mo-Su 08:00-22:00,Western Union,Q861042

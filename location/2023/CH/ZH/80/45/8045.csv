@@ -1,13 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-55185145,deichmann,DOSENBACH Filiale Zürich Kalanderplatz 1,,Zürich,Zürich,,CH,+41 44 201 23 46,https://stores.dosenbach.ch/ch-de/ch/zuerich/zuerich/kalanderplatz-1,Mo-Sa 09:00-20:00,Dosenbach,Q2677329
-CH0959,hm,Einkaufszentrum Silhlcity,,Zürich,Zürich,,CH,+41 800 665 590,,Mo-Sa 09:00-20:00,H&M,Q188326
-1471,starbucks_eu,Sihlcity,"Kalanderplatz 1, 8045 Zurich",Zurich,Zurich,,CH,+41 43 421 42 37,,,Starbucks,Q37158
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZURICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
+55185145,deichmann,DOSENBACH Filiale Zürich Kalanderplatz 1,,Zürich,Zürich,8045,CH,+41 44 201 23 46,https://stores.dosenbach.ch/ch-de/ch/zuerich/zuerich/kalanderplatz-1,Mo-Sa 09:00-20:00,Dosenbach,Q2677329
+CH0959,hm,Einkaufszentrum Silhlcity,,Zürich,Zürich,8045,CH,+41 800 665 590,,Mo-Sa 09:00-20:00,H&M,Q188326
+1471,starbucks_eu,Sihlcity,"Kalanderplatz 1, 8045 Zurich",Zurich,Zurich,8045,CH,+41 43 421 42 37,,,Starbucks,Q37158
+,visa,,,ZUERICH,ZH,8045,CH,,,,,
+,visa,,,ZUERICH,ZH,8045,CH,,,,,
+,visa,,,ZUERICH,ZH,8045,CH,,,,,
+,visa,,,ZUERICH,ZH,8045,CH,,,,,
+,visa,,,ZUERICH,ZH,8045,CH,,,,,
+,visa,,,ZURICH,ZH,8045,CH,,,,,
+,visa,,,ZUERICH,ZH,8045,CH,,,,,
+,visa,,,ZUERICH,ZH,8045,CH,,,,,
+,visa,,,ZUERICH,ZH,8045,CH,,,,,

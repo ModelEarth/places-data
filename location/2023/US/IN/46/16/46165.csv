@@ -1,9 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-8002676701,sunoco_us,Sunoco,,NORTH SALEM,IN,,US,,,,Sunoco,Q1423218
-1375425,usps,NORTH SALEM,,NORTH SALEM,IN,,US,+1 765-676-6749,,Mo-Fr 07:30-11:30; Sa 08:00-10:00,United States Postal Service,Q668687
-4616500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,14 W PEARL ST,NORTH SALEM,IN,,US,,,,United States Postal Service,Q668687
-4616500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,14 W PEARL ST,NORTH SALEM,IN,,US,,,,United States Postal Service,Q668687
-4616500005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,14 W PEARL ST,NORTH SALEM,IN,,US,,,,United States Postal Service,Q668687
-,visa,,,NORTH SALEM,IN,,US,,,,,
-,visa,,,NORTH SALEM,IN,,US,,,,,
-,visa,,,NORTH SALEM,IN,,US,,,,,
+22063,dollar_general,Dollar General,,North Salem,IN,46165,US,+1 317-561-4775,https://www.dollargeneral.com/store-directory/in/north-salem/22063,Mo-Su 08:00-22:00,Dollar General,Q145168
+8002676701,sunoco_us,Sunoco,,NORTH SALEM,IN,46165,US,,,,Sunoco,Q1423218
+1375425,usps,NORTH SALEM,,NORTH SALEM,IN,46165,US,+1 765-676-6749,,Mo-Fr 07:30-11:30; Sa 08:00-10:00,United States Postal Service,Q668687
+4616500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,14 W PEARL ST,NORTH SALEM,IN,46165,US,,,,United States Postal Service,Q668687
+4616500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,14 W PEARL ST,NORTH SALEM,IN,46165,US,,,,United States Postal Service,Q668687
+4616500005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,14 W PEARL ST,NORTH SALEM,IN,46165,US,,,,United States Postal Service,Q668687
+,visa,,,NORTH SALEM,IN,46165,US,,,,,
+,visa,,,NORTH SALEM,IN,46165,US,,,,,
+,visa,,,NORTH SALEM,IN,46165,US,,,,,

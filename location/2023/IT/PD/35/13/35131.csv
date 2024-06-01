@@ -1,25 +1,25 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-28227_1,bmw_group,CECCATO MOTORS SRL,,PADOVA,PD,,IT,+39 049 806 2600,http://ceccato.mini.it,,BMW,Q26678
-144296,conad_it,Spazio Conad,"Via Venezia 61, 35131 PADOVA",,PD,,IT,+39 049 869 0111,https://www.conad.it/ricerca-negozi/spazio-conad-via-venezia-61-35131-padova--009946,Mo-Sa 08:30-21:00; Su 08:30-20:00,Spazio Conad,Q118130063
-140170,conad_it,,"Via Venezia 61, 35131 PADOVA",,PD,,IT,+39 049 869 0433,https://www.conad.it/ricerca-negozi/pet-store-conad-via-venezia-61-35131-padova--050493,Mo-Su 08:30-21:00,Petstore,
-2948,gamestop_it,PADOVA,,Padova,PD,,IT,+39 049 098 6411,,Mo-Sa 09:00-20:30; Su 10:00-20:00,GameStop,Q202210
-73977160,moneygram,HATEEM CORSO DEL POPOLO,,PADOVA,PD,,IT,+39 049 876 0079,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
-74437162,moneygram,MAHA'S,,PADORA,PD,,IT,+39 049 541 3396,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
-74828713,moneygram,EVER FINE,,PADOVA,PD,,IT,+39 049 689 9904,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
-70176760,moneygram,UMRAH VIAGGI,,PADOVA,PD,,IT,+39 329 224 1019,,Mo-Su 07:00-23:00,MoneyGram,Q1944412
-61409efbf62e9b22feb6298e,remax_it,RE/MAX Commercial Estpro,"Sottopassaggio Mario Saggin, 2, 35131, Padova, PD, Italia",,PD,,IT,+39 049 490 6646,,,RE/MAX,Q965845
-264-00908,skoda,SUPERAUTO S.P.A.,,,PD,,IT,,,,Skoda,Q29637
-,visa,,,PADOVA,PD,,IT,,,,,
-,visa,,,PADOVA,PD,,IT,,,,,
-,visa,,,PADOVA,PD,,IT,,,,,
-,visa,,,PADOVA,PD,,IT,,,,,
-,visa,,,PADOVA,PD,,IT,,,,,
-,visa,,,PADOVA,PD,,IT,,,,,
-,visa,,,PADOVA,PD,,IT,,,,,
-739a9acacc96db7fd5e988106eadfd4f,western_union,RIAZ SHAHBAZ,,Padova,PADOVA,,IT,+39 049 875 0751,https://location.westernunion.com/it/padova/padova/739a9acacc96db7fd5e988106eadfd4f,Mo-Sa 09:00-20:00,Western Union,Q861042
-03da2ce353039ab53e1c8aaf23858253,western_union,MALIK SOCIETA A RESPONSABILITA LIMITATA,,Padova,PADOVA,,IT,+39 333 433 0979,https://location.westernunion.com/it/padova/padova/03da2ce353039ab53e1c8aaf23858253,Mo-Su 08:00-21:00,Western Union,Q861042
-b7a071756aea6eae4931db1c8de58c6f,western_union,EVER FINE DI PROME SADIA AKTER,,Padova,PADOVA,,IT,+39 049 689 9904,https://location.westernunion.com/it/padova/padova/b7a071756aea6eae4931db1c8de58c6f,Mo-Su 08:00-21:00,Western Union,Q861042
-290e4bc1955b776b1ca98379b2021527,western_union,SALOMONE SNC DI ROKSAN GJONAJ E NICCOLO,,Padova,PADOVA,,IT,+39 049 539 0571,https://location.westernunion.com/it/padova/padova/290e4bc1955b776b1ca98379b2021527,Mo-Sa 07:15-20:00; Su 07:15-14:00,Western Union,Q861042
-22fad3ca244f24c8a91d03b58fce4a2a,western_union,MAHA S DI DAS JUTHY RANI,,Padova,PADOVA,,IT,+39 049 541 3395,https://location.westernunion.com/it/padova/padova/22fad3ca244f24c8a91d03b58fce4a2a,Mo-Sa 09:00-20:00,Western Union,Q861042
-9ac788c7971e459348d477d0978877f1,western_union,MALIK SOCIETA A RESPONSABILITA LIMITATA,,Padova,PADOVA,,IT,+39 049 956 5158,https://location.westernunion.com/it/padova/padova/9ac788c7971e459348d477d0978877f1,Mo-Su 09:00-22:00,Western Union,Q861042
-671706c045d87b3b9ebcfbed734570c9,western_union,MALIK SOCIETA A RESPONSABILITA LIMITATA,,Padova,PADOVA,,IT,+39 049 956 4044,https://location.westernunion.com/it/padova/padova/671706c045d87b3b9ebcfbed734570c9,Mo-Su 09:00-22:00,Western Union,Q861042
+28227_1,bmw_group,CECCATO MOTORS SRL,,PADOVA,PD,35131,IT,+39 049 806 2600,http://ceccato.mini.it,,BMW,Q26678
+144296,conad_it,Spazio Conad,"Via Venezia 61, 35131 PADOVA",,PD,35131,IT,+39 049 869 0111,https://www.conad.it/ricerca-negozi/spazio-conad-via-venezia-61-35131-padova--009946,Mo-Sa 08:30-21:00; Su 08:30-20:00,Spazio Conad,Q118130063
+140170,conad_it,,"Via Venezia 61, 35131 PADOVA",,PD,35131,IT,+39 049 869 0433,https://www.conad.it/ricerca-negozi/pet-store-conad-via-venezia-61-35131-padova--050493,Mo-Su 08:30-21:00,Petstore,
+2948,gamestop_it,PADOVA,,Padova,PD,35131,IT,+39 049 098 6411,,Mo-Sa 09:00-20:30; Su 10:00-20:00,GameStop,Q202210
+73977160,moneygram,HATEEM CORSO DEL POPOLO,,PADOVA,PD,35131,IT,+39 049 876 0079,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
+74437162,moneygram,MAHA'S,,PADORA,PD,35131,IT,+39 049 541 3396,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
+74828713,moneygram,EVER FINE,,PADOVA,PD,35131,IT,+39 049 689 9904,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
+70176760,moneygram,UMRAH VIAGGI,,PADOVA,PD,35131,IT,+39 329 224 1019,,Mo-Su 07:00-23:00,MoneyGram,Q1944412
+61409efbf62e9b22feb6298e,remax_it,RE/MAX Commercial Estpro,"Sottopassaggio Mario Saggin, 2, 35131, Padova, PD, Italia",,PD,35131,IT,+39 049 490 6646,,,RE/MAX,Q965845
+264-00908,skoda,SUPERAUTO S.P.A.,,,PD,35131,IT,,,,Skoda,Q29637
+,visa,,,PADOVA,PD,35131,IT,,,,,
+,visa,,,PADOVA,PD,35131,IT,,,,,
+,visa,,,PADOVA,PD,35131,IT,,,,,
+,visa,,,PADOVA,PD,35131,IT,,,,,
+,visa,,,PADOVA,PD,35131,IT,,,,,
+,visa,,,PADOVA,PD,35131,IT,,,,,
+,visa,,,PADOVA,PD,35131,IT,,,,,
+739a9acacc96db7fd5e988106eadfd4f,western_union,RIAZ SHAHBAZ,,Padova,PADOVA,35131,IT,+39 049 875 0751,https://location.westernunion.com/it/padova/padova/739a9acacc96db7fd5e988106eadfd4f,Mo-Sa 09:00-20:00,Western Union,Q861042
+03da2ce353039ab53e1c8aaf23858253,western_union,MALIK SOCIETA A RESPONSABILITA LIMITATA,,Padova,PADOVA,35131,IT,+39 333 433 0979,https://location.westernunion.com/it/padova/padova/03da2ce353039ab53e1c8aaf23858253,Mo-Su 08:00-21:00,Western Union,Q861042
+b7a071756aea6eae4931db1c8de58c6f,western_union,EVER FINE DI PROME SADIA AKTER,,Padova,PADOVA,35131,IT,+39 049 689 9904,https://location.westernunion.com/it/padova/padova/b7a071756aea6eae4931db1c8de58c6f,Mo-Su 08:00-21:00,Western Union,Q861042
+290e4bc1955b776b1ca98379b2021527,western_union,SALOMONE SNC DI ROKSAN GJONAJ E NICCOLO,,Padova,PADOVA,35131,IT,+39 049 539 0571,https://location.westernunion.com/it/padova/padova/290e4bc1955b776b1ca98379b2021527,Mo-Sa 07:15-20:00; Su 07:15-14:00,Western Union,Q861042
+22fad3ca244f24c8a91d03b58fce4a2a,western_union,MAHA S DI DAS JUTHY RANI,,Padova,PADOVA,35131,IT,+39 049 541 3395,https://location.westernunion.com/it/padova/padova/22fad3ca244f24c8a91d03b58fce4a2a,Mo-Sa 09:00-20:00,Western Union,Q861042
+9ac788c7971e459348d477d0978877f1,western_union,MALIK SOCIETA A RESPONSABILITA LIMITATA,,Padova,PADOVA,35131,IT,+39 049 956 5158,https://location.westernunion.com/it/padova/padova/9ac788c7971e459348d477d0978877f1,Mo-Su 09:00-22:00,Western Union,Q861042
+671706c045d87b3b9ebcfbed734570c9,western_union,MALIK SOCIETA A RESPONSABILITA LIMITATA,,Padova,PADOVA,35131,IT,+39 049 956 4044,https://location.westernunion.com/it/padova/padova/671706c045d87b3b9ebcfbed734570c9,Mo-Su 09:00-22:00,Western Union,Q861042

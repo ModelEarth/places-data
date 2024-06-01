@@ -1,5 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1363784,usps,FORT HILL,,FORT HILL,PA,,US,+1 814-395-3451,,Mo-Fr 09:00-11:00; Sa 09:00-12:00,United States Postal Service,Q668687
-1554000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,414 FORT HILL RD,FORT HILL,PA,,US,,,,United States Postal Service,Q668687
-1554000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,414 FORT HILL RD,FORT HILL,PA,,US,,,,United States Postal Service,Q668687
-1554000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,414 FORT HILL RD,FORT HILL,PA,,US,,,,United States Postal Service,Q668687
+1363784,usps,FORT HILL,,FORT HILL,PA,15540,US,+1 814-395-3451,,Mo-Fr 09:00-11:00; Sa 09:00-12:00,United States Postal Service,Q668687
+1554000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,414 FORT HILL RD,FORT HILL,PA,15540,US,,,,United States Postal Service,Q668687
+1554000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,414 FORT HILL RD,FORT HILL,PA,15540,US,,,,United States Postal Service,Q668687
+1554000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,414 FORT HILL RD,FORT HILL,PA,15540,US,,,,United States Postal Service,Q668687
+camp-deer-valley-ymca,ymca,Camp Deer Valley YMCA,254 Deer Valley Drive,Fort Hill,PA,15540,US,+1 800-962-2386,https://www.ymca.org/locations/camp-deer-valley-ymca,Mo-Fr 08:30-16:30,YMCA,Q157169

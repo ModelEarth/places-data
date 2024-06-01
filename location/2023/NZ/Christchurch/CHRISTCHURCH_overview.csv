@@ -1,26 +1,26 @@
 City,Place Name,Zipcode,Name
-Christchurch,avis,,unknown,Avis New Zealand Christchurch
-Addington,baby_bunting,Tower Junction 9/66 Clarence Street,unknown,Christchurch
-ST ALBANS,exxonmobil,,unknown,MOBIL BEALEY AVE
-ROLLESTON,exxonmobil,,unknown,MOBIL ROLLESTON
-RICCARTON,exxonmobil,,unknown,MOBIL RICCARTON
-YALDHURST,exxonmobil,,unknown,MOBIL YALDHURST
-KAIAPOI,exxonmobil,,unknown,MOBIL KAIAPOI
-FENDALTON,exxonmobil,,unknown,MOBIL CREYKE ROAD
-SYDENHAM,exxonmobil,,unknown,MOBIL SYDENHAM
-WIGRAM,exxonmobil,,unknown,MOBIL WIGRAM
-PAPANUI,exxonmobil,,unknown,MOBIL PAPANUI
-ARANUI,exxonmobil,,unknown,MOBIL ARANUI
-CHRISTCHURCH CENTRAL,exxonmobil,,unknown,MOBIL MADRAS
-REDWOOD,exxonmobil,,unknown,MOBIL REDWOOD
-ST MARTINS,exxonmobil,,unknown,MOBIL ST MARTINS
-Riccarton,forever_new,,unknown,Forever New - Riccarton
-CHRISTCHURCH,mcdonalds_qstore,,unknown,KAIAPOI
-Woolston,mcdonalds_qstore,,unknown,Ferry Road
-Yaldhurst,mcdonalds_qstore,,unknown,YALDHURST  
-Marshland,mcdonalds_qstore,,unknown,MARSHLAND
-Woodend,mcdonalds_qstore,,unknown,RAVENSWOOD
-Riccarton,novo_nz,,unknown,Novo Riccarton
-Papanui,novo_nz,,unknown,Novo Northlands
-Christchurch Central,sportscraft,,unknown,Ballantynes Christchurch
-Merivale,sportscraft,,unknown,Merivale
+Christchurch,avis,"=""8053""",Avis New Zealand Christchurch
+Addington,baby_bunting,"=""8011""",Christchurch
+ST ALBANS,exxonmobil,"=""8013""",MOBIL BEALEY AVE
+ROLLESTON,exxonmobil,"=""7675""",MOBIL ROLLESTON
+RICCARTON,exxonmobil,"=""8011""",MOBIL RICCARTON
+YALDHURST,exxonmobil,"=""7676""",MOBIL YALDHURST
+KAIAPOI,exxonmobil,"=""7630""",MOBIL KAIAPOI
+FENDALTON,exxonmobil,"=""8041""",MOBIL CREYKE ROAD
+SYDENHAM,exxonmobil,"=""8023""",MOBIL SYDENHAM
+WIGRAM,exxonmobil,"=""8042""",MOBIL WIGRAM
+PAPANUI,exxonmobil,"=""8053""",MOBIL PAPANUI
+ARANUI,exxonmobil,"=""8061""",MOBIL ARANUI
+CHRISTCHURCH CENTRAL,exxonmobil,"=""8011""",MOBIL MADRAS
+REDWOOD,exxonmobil,"=""8051""",MOBIL REDWOOD
+ST MARTINS,exxonmobil,"=""8022""",MOBIL ST MARTINS
+Riccarton,forever_new,"=""8041""",Forever New - Riccarton
+CHRISTCHURCH,mcdonalds_qstore,"=""7630""",KAIAPOI
+Woolston,mcdonalds_qstore,"=""8023""",Ferry Road
+Yaldhurst,mcdonalds_qstore,"=""8042""",YALDHURST  
+Marshland,mcdonalds_qstore,"=""8083""",MARSHLAND
+Woodend,mcdonalds_qstore,"=""7610""",RAVENSWOOD
+Riccarton,novo_nz,"=""8041""",Novo Riccarton
+Papanui,novo_nz,"=""8052""",Novo Northlands
+Christchurch Central,sportscraft,"=""8011""",Ballantynes Christchurch
+Merivale,sportscraft,"=""8014""",Merivale

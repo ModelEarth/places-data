@@ -1,3 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-12512,bp,Garage J. Leyder S.à r.l. - REDANGE,,Redange-Attert,,,LU,,,Mo-Sa 07:00-20:00,BP,Q152057
-LU_EXT_00007,totalenergies,Garage J. Leyder S. à r.l. - R,,Redange-Attert,,,LU,,https://store.totalenergies.fr/en_EN/LU_EXT_00007,,Aral,Q565734
+12512,bp,Garage J. Leyder S.à r.l. - REDANGE,,Redange-Attert,,8509,LU,,,Mo-Sa 07:00-20:00,BP,Q152057
+441-02170,skoda,Garage Castermans,,,,8509,LU,,,,Skoda,Q29637
+216-02170,skoda,Garage Castermans,,,,8509,LU,,,,Skoda,Q29637
+LU_EXT_00007,totalenergies,Garage J. Leyder S. à r.l. - R,,Redange-Attert,,8509,LU,,https://store.totalenergies.fr/en_EN/LU_EXT_00007,,Aral,Q565734

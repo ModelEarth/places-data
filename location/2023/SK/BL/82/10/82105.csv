@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-146,dr_max,"Slovnaftská 5, Bratislava",,Bratislava,Bratislavský kraj,,SK,+421 901 961 146,https://www.drmax.sk/lekarne/bratislava-slovnaftska-5,,Dr. Max,Q56317371
-,visa,,,BRATISLAVA,BL,,SK,,,,,
-,visa,,,BRATISLAVA,BRATISLAVSKY KRAJ,,SK,,,,,
-,visa,,,BRATISLAVA,BRATISLAVSKY KRAJ,,SK,,,,,
+146,dr_max,"Slovnaftská 5, Bratislava",,Bratislava,Bratislavský kraj,82105,SK,+421 901 961 146,https://www.drmax.sk/lekarne/bratislava-slovnaftska-5,,Dr. Max,Q56317371
+,visa,,,BRATISLAVA,BL,82105,SK,,,,,
+,visa,,,BRATISLAVA,BRATISLAVSKY KRAJ,82105,SK,,,,,
+,visa,,,BRATISLAVA,BRATISLAVSKY KRAJ,82105,SK,,,,,

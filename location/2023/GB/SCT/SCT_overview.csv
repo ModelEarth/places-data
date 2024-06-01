@@ -1,565 +1,562 @@
 City,Place Name,Zipcode,Name
-Ayr,alamo,,unknown,Ayr
-Edinburgh,alamo,,unknown,Edinburgh Waverley Train Station
-Aberdeen,alamo,,unknown,Aberdeen International Airport
-Glasgow,alamo,,unknown,Downtown Glasgow
-Paisley,alamo,,unknown,Glasgow Airport
-Inverness,alamo,,unknown,Inverness Airport
-South Lanarkshire,alstom,109 Polmadie Road - Glasgow G5 0BA - United Kingdom,unknown,Glasgow (Polmadie) Traincare Centre
-Inverness,anytime_fitness,,unknown,Anytime Fitness
-"East Kilbride, Glasgow",anytime_fitness,,unknown,Anytime Fitness
-Bathgate,anytime_fitness,,unknown,Anytime Fitness
-Clarkston,anytime_fitness,,unknown,Anytime Fitness
-Glasgow,anytime_fitness,,unknown,Anytime Fitness
-"Bishopbriggs, Glasgow",anytime_fitness,,unknown,Anytime Fitness
-Irvine,arnold_clark,,unknown,Irvine BMW
-Wishaw,arnold_clark,,unknown,Wishaw Audi Service Centre
-West Lothian,arnold_clark,,unknown,West Calder Vauxhall
-Stirling,arnold_clark,,unknown,Stirling Citroën / DS / Peugeot
-Perth,arnold_clark,,unknown,Mercedes-Benz of Perth
-Rutherglen,arnold_clark,,unknown,Rutherglen Volkswagen / MG
-Paisley,arnold_clark,,unknown,Linwood Hyundai / Mazda / Used Car Centre
-Inverness,arnold_clark,,unknown,Inverness BMW
-Grangemouth,arnold_clark,,unknown,Mercedes-Benz of Grangemouth
-Dundee,arnold_clark,,unknown,Dundee Kia
-Aberdeen,arnold_clark,,unknown,Aberdeen BYD
-Linwood,arnold_clark,,unknown,Linwood SEAT / Škoda
-Kirkcaldy,arnold_clark,,unknown,Kirkcaldy BMW
-Glasgow,arnold_clark,,unknown,Giffnock BMW / MINI Service Centre
-Springburn,arnold_clark,,unknown,Glasgow Fiat / Kia / Abarth
-Elgin,arnold_clark,,unknown,Elgin Renault / Dacia
-Edinburgh,arnold_clark,,unknown,Edinburgh Seafield Fiat / Kia / Abarth
-East Kilbride,arnold_clark,,unknown,East Kilbride MG
-Dumbarton,arnold_clark,,unknown,Dumbarton Renault / Dacia / Nissan Service Centre
-Cumbernauld,arnold_clark,,unknown,Cumbernauld Kia
-Glenrothes,arnold_clark,,unknown,Arnold Clark Glenrothes
-Stranraer,arnold_clark,,unknown,Arnold Clark Cairnryan Click &amp; Collect
-Bathgate,arnold_clark,,unknown,Arnold Clark Bathgate
-Alloa,arnold_clark,,unknown,Alloa Vauxhall
-Stirling,audi,Craigleith Road Broadleys Business Park FK7 7LQ Stirling,unknown,Stirling Audi
-Edinburgh,audi,Bankhead Drive 4 EH11 4EJ Edinburgh,unknown,Edinburgh Audi
-Dundee,audi,Kingscross Road Dundee DD2 3PT Dundee,unknown,Dundee Audi
-Inverness,audi,Harbour Road 2 IV1 1UA Inverness,unknown,Highland Audi
-Ayr,audi,High Thornyflat Wynd 166 KA8 0LS Ayr,unknown,Ayr Audi
-Perth,audi,Dunkeld Road 166 PH1 5AS Perth,unknown,Perth Audi
-Glasgow,audi,Hillington Road 520 G52 4UB Glasgow,unknown,Glasgow Audi
-Aberdeen,audi,Balmoral Business Park 80 AB12 3JG Aberdeen,unknown,Aberdeen Audi
-Wishaw,audi,Bogside Newmains ML2 9PS Wishaw,unknown,Arnold Clark Authorised Repairer
-Hamilton,audi,Whistleberry road 117 ML3 0EJ Hamilton,unknown,Audi Approved Hamilton
-Perth,bhf_gb,,unknown,Perth Furniture & Electrical Store
-Kilmarnock,bhf_gb,,unknown,Kilmarnock Furniture & Electrical Store
-Glasgow,bhf_gb,,unknown,Glasgow Furniture & Electrical Store
-Edinburgh,bhf_gb,,unknown,Edinburgh Furniture & Electrical Store
-Airdrie,bhf_gb,,unknown,Airdrie Furniture & Electrical Store
-Aberdeen,bhf_gb,,unknown,Aberdeen Furniture & Electrical Store
-Stirling,bhf_gb,,unknown,Stirling BHF Charity Shop
-Inverness,bhf_gb,,unknown,Inverness BHF Charity Shop
-Helensburgh,bhf_gb,,unknown,Helensburgh BHF Charity Shop
-Clackmannanshire,bp_pulse_gb,,unknown,unknown
-Midlothian,bp_pulse_gb,,unknown,unknown
-The Scottish Borders,bp_pulse_gb,,unknown,unknown
-South Ayrshire,bp_pulse_gb,,unknown,unknown
-Stirling,bp_pulse_gb,,unknown,unknown
-Dumfries and Galloway,bp_pulse_gb,,unknown,unknown
-Edinburgh,bp_pulse_gb,,unknown,unknown
-Moray,bp_pulse_gb,,unknown,unknown
-Fife,bp_pulse_gb,,unknown,unknown
-North Lanarkshire,bp_pulse_gb,,unknown,unknown
-Glasgow City,bp_pulse_gb,,unknown,unknown
-East Renfrewshire,bp_pulse_gb,,unknown,unknown
-Aberdeen City,bp_pulse_gb,,unknown,unknown
-Angus,bp_pulse_gb,,unknown,unknown
-Perth and Kinross,bp_pulse_gb,,unknown,unknown
-Dundee City,bp_pulse_gb,,unknown,unknown
-North Ayrshire,bp_pulse_gb,,unknown,unknown
-West Lothian,bp_pulse_gb,,unknown,unknown
-East Ayrshire,bp_pulse_gb,,unknown,unknown
-South Lanarkshire,bp_pulse_gb,,unknown,unknown
-Renfrewshire,bp_pulse_gb,,unknown,unknown
-Highland,bp_pulse_gb,,unknown,unknown
-Inverclyde,bp_pulse_gb,,unknown,unknown
-Falkirk,bp_pulse_gb,,unknown,unknown
-East Dunbartonshire,bp_pulse_gb,,unknown,unknown
-Stirling,brewdog,7 Baker St Stirling FK8 1BJ Scotland,unknown,Stirling
-Aberdeen City,brewdog,Sky Union Square Shopping Centre Guild St Aberdeen AB11 5RG Scotland,unknown,Aberdeen Union Square
-Perth and Kinross,brewdog,62-64 George St Perth PH1 5JL Scotland,unknown,"Perth, Scotland"
-Fife,brewdog,159 South St St Andrews KY16 9UP Scotland,unknown,St Andrews
-Aberdeenshire,brewdog,16 Market Pl Inverurie AB51 3PU Scotland,unknown,Inverurie
-Aberdeen City,brewdog,5-9 Union St Aberdeen AB11 5BU Scotland,unknown,Aberdeen Kennels
-Dundee City,brewdog,Ground Floor Chamber Building Panmure St Dundee DD1 1ED Scotland,unknown,Dundee
-Edinburgh,brewdog,143 Cowgate Edinburgh EH1 1JS Scotland,unknown,Edinburgh Cowgate
-Edinburgh,brewdog,Airside Edinburgh Airport Edinburgh EH12 9DN Scotland,unknown,Edinburgh Airport 
-Aberdeenshire,brewdog,Balmacassie Industrial Estate Ellon AB41 8BX Scotland,unknown,DogTap Ellon
-Edinburgh,brewdog,5 New St Edinburgh EH8 8BH Scotland,unknown,Doghouse Edinburgh Hotel
-Glasgow City,brewdog,99 Hutcheson St Glasgow G1 1SN Scotland,unknown,Glasgow Merchant City
-Glasgow City,brewdog,1397 Argyle St Glasgow G3 8AN Scotland,unknown,Glasgow Kelvingrove
-Edinburgh,brewdog,50 Lothian Rd Edinburgh EH3 9BY Scotland,unknown,Edinburgh Lothian Road
-Aberdeen City,brewdog,17 Gallowgate Aberdeen AB25 1EB Scotland,unknown,Aberdeen
-Edinburgh,cex,,unknown,Edinburgh Cameron Toll
-Perth,cex,,unknown,Perth
-West Lothian,champion,C/O Unit17 Livingston Designer- Almondvale Avenue EH54 6QX ,unknown,LIVINGSTON
-Abersoch,crew_clothing_gb,,unknown,Abersoch
-St Andrews,crew_clothing_gb,,unknown,St Andrews
-Bridgend,crew_clothing_gb,,unknown,Bridgend - Outlet
-"St David's, Haverfordwest",crew_clothing_gb,,unknown,St David's
-Oban,fatface,,unknown,Oban
-Stirling,fedex,,unknown,FedEx Authorised ShipCentre Stirling
-St Andrews,fedex,,unknown,FedEx Authorised ShipCentre St Andrews
-Dundee,fedex,,unknown,FedEx Authorised ShipCentre Dundee
-Ayr,fedex,,unknown,FedEx Authorised ShipCentre Ayr
-Greenock,game_gb,,unknown,GAME Greenock
-Falkirk,game_gb,,unknown,GAME Falkirk
-Argyll and Bute,homebase_gb_ie,,unknown,Homebase Oban
-Aberdeenshire,homebase_gb_ie,,unknown,Homebase Inverurie
-South Lanarkshire,homebase_gb_ie,,unknown,Homebase Hamilton
-Fife,homebase_gb_ie,,unknown,Homebase Dunfermline
-East Renfrewshire,homebase_gb_ie,,unknown,Homebase Glasgow Pollokshaws
-Edinburgh Blackhall,homebase_gb_ie,,unknown,Homebase Edinburgh Craigleith
-Dumfries and Galloway,homebase_gb_ie,,unknown,Homebase Dumfries
-Kent,iceland_foods,,unknown,Iceland
-Dumfries and Galloway,ionity,,unknown,Gretna Green
-South Lanarkshire,ionity,,unknown,Polmadie
-Perth and Kinross,ionity,,unknown,Perth
-Edinburgh,j_d_wetherspoon,31 Lothian Road Edinburgh EH1 2DJ,unknown,The Caley Picture House
-South Ayrshire,mail_boxes_etc_gb_ie,Fullarton House Ayr South Ayrshire,unknown,MBE Ayr
-East Renfrewshire,mail_boxes_etc_gb_ie,Claymore House Glasgow,unknown,MBE Glasgow - Shawlands
-Glasgow City,mail_boxes_etc_gb_ie,111 West George Street  Glasgow,unknown,MBE Glasgow - City
-Glasgow City,mail_boxes_etc_gb_ie,98 Woodlands Road Glasgow,unknown,MBE Glasgow - Charing Cross
-Edinburgh,mail_boxes_etc_gb_ie,44-46 Morningside Road Edinburgh,unknown,MBE Edinburgh - Morningside
-Edinburgh,mail_boxes_etc_gb_ie,196 Rose Street Edinburgh,unknown,MBE Edinburgh - West End
-Edinburgh,mail_boxes_etc_gb_ie,12 South Bridge Edinburgh,unknown,MBE Edinburgh - South Bridge
-Stirling,mail_boxes_etc_gb_ie,Castle House Stirling,unknown,MBE Stirling
-Fife,mail_boxes_etc_gb_ie,15 Bell St St Andrews Fife,unknown,MBE St Andrews
-Dundee City,mail_boxes_etc_gb_ie,10 Dock Street Dundee,unknown,MBE Dundee
-Highland,mail_boxes_etc_gb_ie,8 Church Street Inverness,unknown,MBE Inverness
-Solva,marstons_plc,31 Main Street 101540 Solva SA62 6UT,unknown,Harbour Inn
-Coldstream,mercedes_benz,,unknown,Western Automobile Company Ltd
-Grangemouth,mercedes_benz,,unknown,Arnold Clark Automobiles Limited
-Inverness,mercedes_benz,,unknown,Arnold Clark Automobiles Limited
-Edinburgh,mercedes_benz,,unknown,Western Automobile Company Ltd
-Dundee,mercedes_benz,,unknown,Arnold Clark Automobiles Limited
-Glasgow,mercedes_benz,,unknown,Derwent Vehicles Limited
-Dunfermline,mercedes_benz,,unknown,Western Automobile Company Ltd
-Perth,mercedes_benz,,unknown,Arnold Clark Automobiles Limited
-Ayr,mercedes_benz,,unknown,Derwent Vehicles Limited
-Aberdeen,mercedes_benz,,unknown,Arnold Clark Automobiles Limited
-Hamilton,mercedes_benz,,unknown,Derwent Vehicles Limited
-glasgow,millies_gb,140 Provan Rd Glasgow G34 9DY UK,unknown,Glasgow Fort
-"Edinburgh, City of Edinburgh",nandos,,unknown,Edinburgh - Ocean Terminal
-"West End, Glasgow",nandos,,unknown,Glasgow - West End
-Linwood,nandos,,unknown,Paisley
-"Dundee, Dundee City",nandos,,unknown,Dundee - Nethergate
-"Glasgow, Lanarkshire",nandos,,unknown,Glasgow - Waterloo Street
-"Glasgow, Glasgow City",nandos,,unknown,Glasgow - Fort
-"Glasgow, Renfrewshire",nandos,,unknown,Glasgow - Braehead
-Falkirk,nandos,,unknown,Falkirk
-"Hamilton, South Lanarkshire",nandos,,unknown,Hamilton
-"St Andrews, Fife",nandos,,unknown,St Andrews
-"Aberdeen, Aberdeen City",nandos,,unknown,Aberdeen - Union Square
-"Livingston, West Lothian",nandos,,unknown,Livingston
-Stirling,nandos,,unknown,Stirling
-"Dunfermline, Fife",nandos,,unknown,Fife Leisure
-"Clydebank, West Dunbartonshire",nandos,,unknown,Clydebank
-"Inverness, Highland",nandos,,unknown,Inverness
-"East Kilbride, Lanarkshire",nandos,,unknown,East Kilbride
-"Renfrew, Renfrewshire",nandos,,unknown,Glasgow - XSITE
-"Loanhead, Midlothian",nandos,,unknown,Edinburgh - Straiton Park
-Perth,nandos,,unknown,Perth
-"Glasgow, Scotland",nandos,,unknown,Glasgow - St Enoch East End Leisure
-Ayr,national,,unknown,Ayr
-Edinburgh,national,,unknown,Edinburgh Waverley Train Station
-Aberdeen,national,,unknown,Aberdeen International Airport
-Glasgow,national,,unknown,Downtown Glasgow
-Paisley,national,,unknown,Glasgow Airport
-Inverness,national,,unknown,Inverness Airport
-Inverness,nissan_europe,,unknown,Dicksons Of Inverness
-Galashiels,nissan_europe,,unknown,D S Dalgleish & Son (Galashiels)
-East Kilbride,nissan_europe,,unknown,Park's (East Kilbride)
-Ayr,nissan_europe,,unknown,Park's (Ayr)
-Edinburgh,nissan_europe,,unknown,Western Edinburgh (Straiton)
-Newbridge,nissan_europe,,unknown,Western (Newbridge)
-Glasgow,nissan_europe,,unknown,Macklin Motors (Glasgow Central)
-Dumbarton,nissan_europe,,unknown,Arnold Clark Automobiles Ltd (Dumbarton AR)
-Irvine,nissan_europe,,unknown,Park's (Irvine)
-Aberdeen,nissan_europe,,unknown,Specialist Cars (Aberdeen)
-Stirling,nissan_europe,,unknown,Western (Stirling)
-Dunfermline,nissan_europe,,unknown,Western Halbeath (Dunfermline)
-Dundee,nissan_europe,,unknown,Barnetts (Dundee)
-Arbroath,nissan_europe,,unknown,Park's (Arbroath AR)
-Glasgow,o2_gb,,unknown,O2 Shop Glasgow - Glasgow Fort
-East Kilbride,o2_gb,,unknown,O2 Shop East Kilbride
-Edinburgh,o2_gb,,unknown,O2 Shop Edinburgh - The Gyle
-Ayr,o2_gb,,unknown,O2 Shop Ayr
-Elgin,o2_gb,,unknown,O2 Shop Elgin
-Clydebank,o2_gb,,unknown,O2 Shop Clydebank
-Perth,o2_gb,,unknown,O2 Shop Perth
-Kilmarnock,o2_gb,,unknown,O2 Shop Kilmarnock
-Dunfermline,o2_gb,,unknown,O2 Shop Dunfermline
-Livingston,o2_gb,,unknown,O2 Shop Livingston
-Airdrie,o2_gb,,unknown,O2 Shop Airdrie
-Dundee,o2_gb,,unknown,O2 Shop Dundee
-Falkirk,o2_gb,,unknown,O2 Shop Falkirk
-Glenrothes,o2_gb,,unknown,O2 Shop Glenrothes
-Aberdeen,o2_gb,,unknown,O2 Shop Aberdeen - Union Square
-Irvine,o2_gb,,unknown,O2 Shop Irvine
-Inverness,o2_gb,,unknown,O2 Shop Inverness
-Dumfries,o2_gb,,unknown,O2 Shop Dumfries
-Hamilton,o2_gb,,unknown,O2 Shop Hamilton
-Stirling,o2_gb,,unknown,O2 Shop Stirling
-Edinburgh,pizza_express_gb,"Leisure Quarter Fort Kinnaird Shopping Centre Edinburgh 
-
-
- ",unknown,Edinburgh Fort Kinnaird Shopping Centre
-Edinburgh,pizza_express_gb,1 Victoria Terrace Edinburgh Scotland EH1 2JL,unknown,Edinburgh George IV Bridge
-Glasgow,poundland,,unknown,Poundland
-Paisley,poundland,,unknown,Poundland
-Dundee,poundland,,unknown,Poundland
-Livingston,poundland,,unknown,Poundland
-Motherwell,poundland,,unknown,Poundland
-Irvine,poundland,,unknown,Poundland
-Clydebank,poundland,,unknown,Poundland
-Dumbarton,poundland,,unknown,Poundland
-Hamilton,poundland,,unknown,Poundland
-Glenrothes,poundland,,unknown,Pep&Co
-Galashiels,poundland,,unknown,Poundland
-Perth,poundland,,unknown,Poundland
-Dunfermline,poundland,,unknown,Poundland
-Stirling,poundland,,unknown,Poundland
-Elgin,poundland,,unknown,Poundland
-Leith,poundland,,unknown,Poundland
-Inverurie,poundland,,unknown,Poundland
-Inverness,poundland,,unknown,Poundland
-Kirkintilloch,poundland,,unknown,Poundland
-Arbroath,poundland,,unknown,Poundland
-Aberdeen,poundland,,unknown,Poundland
-Lanark,poundland,,unknown,Poundland
-Musselburgh,poundland,,unknown,Poundland
-Johnstone,poundland,,unknown,Poundland
-Leven,poundland,,unknown,Poundland
-Bathgate,poundland,,unknown,Poundland
-Abbeyhill,poundland,,unknown,Poundland
-Anniesland,poundland,,unknown,Poundland
-Kilmarnock,poundland,,unknown,Poundland
-Kirkcaldy,poundland,,unknown,Poundland
-Coatbridge,poundland,,unknown,Poundland
-Troon,poundland,,unknown,Poundland
-Ayr,poundland,,unknown,Poundland
-Dumfries,poundland,,unknown,Poundland
-Wishaw,poundland,,unknown,Poundland
-Edinburgh,poundland,,unknown,Poundland
-East Kilbride,poundland,,unknown,Poundland
-Alloa,poundland,,unknown,Poundland
-Broxburn,poundland,,unknown,Poundland
-AIRDRIE,poundland,,unknown,Poundland
-GLASGOW,poundland,,unknown,Poundland
-PORT GLASGOW,poundland,,unknown,Poundland
-ELGIN,poundland,,unknown,Poundland
-Cumbernauld,poundland,,unknown,Poundland
-Falkirk,poundland,,unknown,Poundland
-Greenock,poundland,,unknown,Poundland
-Edingburgh,premier_gb,,unknown,Premier Michael's
-Motherwell,ricoh_europe,,unknown,Ricoh Motherwell
-Aberdeenshire,riverisland_ie_gb,,unknown,River Island ABERDEEN UNION SQ
-Ayrshire,riverisland_ie_gb,,unknown,River Island KILMARNOCK
-Stirlingshire,riverisland_ie_gb,,unknown,River Island FALKIRK
-Perthshire,riverisland_ie_gb,,unknown,River Island PERTH
-Livingston,riverisland_ie_gb,,unknown,River Island LIVINGSTON
-Fife,riverisland_ie_gb,,unknown,River Island DUNFERMLINE
-Glasgow,riverisland_ie_gb,,unknown,River Island CUMBERNAULD
-Lanarkshire,riverisland_ie_gb,,unknown,River Island EAST KILBRIDE
-Midlothian,riverisland_ie_gb,,unknown,River Island EDINBURGH FORT KINNAIRD
-Angus,riverisland_ie_gb,,unknown,River Island DUNDEE
-Glasgow,rowlands_pharmacy_gb,,unknown,Rowlands Pharmacy Baillieston
-Hamilton,rowlands_pharmacy_gb,,unknown,Rowlands Pharmacy Burnbank Road
-Carluke,screwfix_gb,,unknown,Screwfix Carluke
-Dundee,sofology_gb,,unknown,Sofology
-Larkhall,specsavers,,unknown,Larkhall
-Wishaw,specsavers,,unknown,Wishaw Holistic & Beauty Centre
-Newton Mearns,specsavers,,unknown,Newton Mearns
-Bellshill,specsavers,,unknown,Bellshill
-Loanhead,specsavers,,unknown,Straiton Sainsbury's
-Glasgow,specsavers,,unknown,Glasgow - Braehead Sainsbury's
-Bishopbriggs,specsavers,,unknown,Bishopbriggs
-Linlithgow,specsavers,,unknown,Linlithgow
-Falkirk,specsavers,,unknown,Falkirk
-Helensburgh,specsavers,,unknown,Helensburgh
-Cupar,specsavers,,unknown,Cupar
-Ellon,specsavers,,unknown,Ellon
-Prestwick,starbucks_eu,125 Ayr Road KA9 1TW Prestwick,unknown,Prestwick - Sainsbury's
-Johnson,starbucks_eu,Unit 3 Paton Mill Retail Park 93 High Street PA5 8SN Johnson,unknown,Johnstone-OCOWestend-HighStree
-Dumbarton,starbucks_eu,A82 Lomondgate Services G83 3BN Dumbarton,unknown,Dumbarton-Lomondgate Dr DT
-Dumbarton,starbucks_eu,The A82 Milton Dumbarton Dumbartonshire G82 2TZ Dumbarton,unknown,Milton - Dumbarton Road
-Linwood,starbucks_eu,The Phoenix Retail Park PA1 2AB Linwood,unknown,Linwood - Phoenix Retail Park
-Paisley,starbucks_eu,Ground Floor Arrivals PA3 2SW Paisley,unknown,Glasgow Airport - Airside
-Refrewshire,starbucks_eu,Glasgow Airport Airside PA3 2SW Refrewshire,unknown,Glasgow Airport - Landside
-Glasgow,starbucks_eu,Renfrew Road PA3 4BX Glasgow,unknown,Paisley - Central RP DT
-Glasgow,starbucks_eu,Barrhead Retail Park Glasgow Road Glasgow G781BF Glasgow,unknown,Barrhead-Barrhead RP DT
-Glasgow,starbucks_eu,F1A Silverburn Shopping Centre G53 6QR Glasgow,unknown,Glasgow - Silverburn SC - Lowe
-Glasgow,starbucks_eu,Silverburn Shopping Centre Barrhead Road G53 6QR Glasgow,unknown,Glasgow - Silverburn SC Cinewo
-Inverness,starbucks_eu,Sir Walter Scott Drive IV2 6BZ Inverness,unknown,Inverness - Sir Walter Scott D
-Inverness,starbucks_eu,Eastgate Centre IV2 3NA Inverness,unknown,Inverness-Eastgate Shopping Ce
-Inverness,starbucks_eu,Rose Street IV1 1NQ Inverness,unknown,Inverness - Rose St
-Inverness,starbucks_eu,Unit 1B West Seafield IV2 7GD Inverness,unknown,Inverness-New Look-Inverness R
-Braehead,starbucks_eu,110 Kings Inch Drive G51 4BT Braehead,unknown,Braehead - Sainsbury's
-Glasgow,starbucks_eu,290 Castlebank Street G11 6EX Glasgow,unknown,Glasgow Castlebank Street DT
-Glasgow,starbucks_eu,Kings Inch Road Braehead Shopping and Leisure Centre G51 4BN Glasgow,unknown,Glasgow-Braehead Shopping Ctr-
-Glasgow,starbucks_eu,Hillington Road G52 4JW Glasgow,unknown,Glasgow - Hillington Rd DT
-Glasgow,starbucks_eu,252 254 Byres Road G12 8SH Glasgow,unknown,Glasgow - Byres Road
-Glasgow,starbucks_eu,Duntreath Avenue Drumchapel G15 6RX Glasgow,unknown,Glasgow - Great Western RP DT
-Glasgow,starbucks_eu,Helen St G51 3AD Glasgow,unknown,Glasgow - Helen St DT
-Glasgow,starbucks_eu,Village Hotels Starbucks Festival Gate GU51 1AA Glasgow,unknown,Glasgow - Village Hotel
-Glasgow,starbucks_eu,33 Bothwell St Flat Basement G2 6AU Glasgow,unknown,Glasgow-Bothwell Street
-Glasgow,starbucks_eu,Cineworld 7 Renfrew St G2 3AB Glasgow,unknown,Glasgow - Renfrew Street Cinew
-Glasgow,starbucks_eu,27 Sauchiehall St G2 3AT Glasgow,unknown,Glasgow-Sauchiehall Street
-Glasgow,starbucks_eu,1 Gordon Street Glasgow Central Station G1 3SL Glasgow,unknown,Glasgow - Central Station
-Glasgow,starbucks_eu,Glasgow West Nile Street 58 Nelson Mandela Square G1 2NP Glasgow,unknown,Glasgow - Nelson Mandela Squar
-Glasgow,starbucks_eu,Glasgow Buchanan Galleries Buchanan Galleries Unit 15 Level 4 G1 2FF Glasgow,unknown,Glasgow - Buchanan Galleries -
-Glasgow,starbucks_eu,136-140 Buchanan Street G1 2JA Glasgow,unknown,Glasgow - Buchanan Street
-Glasgow,starbucks_eu,9 Exchange Place G1 3AN Glasgow,unknown,Glasgow - Exchange Place
-Glasgow,starbucks_eu,St Enoch Centre G1 4BW Glasgow,unknown,Glasgow - St Enoch Centre
-Glasgow,starbucks_eu,109 Polmadie Rd G5 0BA Glasgow,unknown,Glasgow - Polmadie Rd DT
-Glasgow,starbucks_eu,Biggar Street G31 4BH Glasgow,unknown,Glasgow - Forge RP DT
-Glasgow,starbucks_eu,Dalmarnock Road G73 1NY Glasgow,unknown,Glasgow - Rutherglen DT
-Glasgow,starbucks_eu,London Road G32 8YX Glasgow,unknown,Glasgow - London Rd DT
-Glasgow,starbucks_eu,Glasgow Fort Glasgow Fort G34 9DL Glasgow,unknown,Glasgow-Fort
-East   Kilbride,starbucks_eu,Kingsgate Shopping Park Glasgow Road G74 4UN East Kilbride,unknown,East Kilbride DT
-Elgin,starbucks_eu,A96 IV30 8QN Elgin,unknown,Elgin - A96 DT
-Elgin,starbucks_eu,124 High Street IV30 1BW Elgin,unknown,Elgin High Street
-Peterhead,starbucks_eu,Buchan Way AB42 3GT Peterhead,unknown,Peterhead Buchan Way DT
-Larbert,starbucks_eu,Stirling Road FK5 4RB Larbert,unknown,Falkirk - Forth Valley Hospita
-Falkirk,starbucks_eu,Galloway St FK11LW Falkirk,unknown,Falkirk-Central Retail Park
-Falkirk,starbucks_eu,Cineworld Cinemas Central Retail Park FK1 1LW Falkirk,unknown,Falkirk - Central RP Cineworld
-Stirling,starbucks_eu,A84 Drip Road Roundabout FK9 4UA Stirling,unknown,Stirling - Kildean Business Pa
-Dunfermline,starbucks_eu,Dunfermline-Kingsgate Shop Ctr Unit G14 Kingsgate Shopping Centre Unit G14 KY12 7QU Dunfermline,unknown,Dunfermline-Kingsgate Shopping
-Dumfermline,starbucks_eu,Fife Leisure Park KY11 8EX Dumfermline,unknown,Dunfermline - Fife Leisure Par
-Broxburn,starbucks_eu,Edinburgh Road EH52 5BQ Broxburn,unknown,Broxburn Edinburgh Road DT
-Edinburgh,starbucks_eu,Edinburgh Airport EH12 9DN Edinburgh,unknown,Edinburgh Airport - Landside
-Edinburgh,starbucks_eu,Shopping Centre Ocean Drive Unit RU41 Ocean Terminal Shopping Centre Unit RU41 Ocean Terminal EH6 6JJ Edinburgh,unknown,Edinburgh -Ocean Terminal-Leve
-Edinburgh,starbucks_eu,Village Hotel Crewe Road North EH4 2NY Edinburgh,unknown,Edinburgh - Village Hotel
-Edinburgh,starbucks_eu,Unit 10 EH4 2LN Edinburgh,unknown,Edinburgh - Craigleith Retail
-Stockbridge,starbucks_eu,8 10 Baker s Place EH3 6SY Stockbridge,unknown,Edinburgh - Stockbridge
-Edinburgh,starbucks_eu,3 Shrub Place EH7 4PA Edinburgh,unknown,Edinburgh - Leith Walk
-Edinburgh,starbucks_eu,30A George Street EH2 2LE Edinburgh,unknown,Edinburgh - George St/Hanover
-Edinburgh,starbucks_eu,St James Quarter EH1 3SS Edinburgh,unknown,Edinburgh St James Quarter
-Edinburgh,starbucks_eu,47 Leith Street EH1 3AT Edinburgh,unknown,Edinburgh - The Cube
-Edinburgh,starbucks_eu,120 Princes St EH2 4AD Edinburgh,unknown,Edinburgh - Princes Street
-Edinburgh,starbucks_eu,52 Shandwick Place EH2 4RT Edinburgh,unknown,Edinburgh - Shandwick Place
-Edinburgh,starbucks_eu,Princes Mall/Waverley Steps Unit 13 EH1 1BQ Edinburgh,unknown,Edinburgh - Waverley Steps
-Edinburgh,starbucks_eu,1a Haymarket Railway Station EH12 5EY Edinburgh,unknown,Edinburgh - Haymarket Station
-Edinburgh,starbucks_eu,124 High Street The Royal Mile EH1 1QS Edinburgh,unknown,Edinburgh-Royal Mile
-Edinburgh,starbucks_eu,116 118 Canongate EH8 8DD Edinburgh,unknown,Edinburgh - Canongate
-Edinburgh,starbucks_eu,32 Simpson Loan Quartermile EH3 9GG Edinburgh,unknown,Edinburgh- Middle Meadow Walk
-Murrayfield,starbucks_eu,39 Westfield Road EH11 2QW Murrayfield,unknown,Murrayfield - Sainsbury's
-Edinburgh,starbucks_eu,EDINBURGH - NICOLSON STREET 140 NICOLSON STREET EH8 9EH Edinburgh,unknown,Edinburgh - Nicolson Street
-Edinburgh,starbucks_eu,Cineworld Cinemas Fountain Park Dundee Street130/133 EH11 1AF Edinburgh,unknown,Edinburgh - Fountain Park Cine
-Kirkcaldy,starbucks_eu,Unit 15 Fife Central Retail Park KY2 6QL Kirkcaldy,unknown,Kirkcaldy-Fife Central RP DT
-Edinburgh,starbucks_eu,2 Colinton Road EH10 5DN Edinburgh,unknown,Edinburgh - Colinton Road
-Edinburgh,starbucks_eu,Gyle Avenue Gyle Shopping Centre EH12 9JU Edinburgh,unknown,Edinburgh - Gyle
-Edinburgh,starbucks_eu,Cafe J Fort Kinnaird RP Newcraighall Road EH15 3HP Edinburgh,unknown,Fort Kinnaird Drive To
-Edinburgh,starbucks_eu,46 Dreghorn Link EH13 9QR Edinburgh,unknown,Edinburgh Dreghorn Link
-Haddington,starbucks_eu,West Road EH41 3ST Haddington,unknown,Haddington - West Road DT
-Stirling,starbucks_eu,A9 FK15 0NB Stirling,unknown,Dunblane - A9 Southbound DT
-Glenrothes,starbucks_eu,North St KY7 5PS Glenrothes,unknown,Glenrothes - North St DT
-Leven,starbucks_eu,Riverside Road KY8 4LS Leven,unknown,Leven- Riverside RP DT
-Perth,starbucks_eu,189 High Street PH1 5UN Perth,unknown,Perth - High Street
-Perth,starbucks_eu,The Triangle A9/A912 Dunkeld Road PH1 3GA Perth,unknown,Perth - Inveralmond DT
-St   Andrews,starbucks_eu,127 129 Market Street KY16 9PE St Andrews,unknown,St Andrews - Market Street
-Dundee,starbucks_eu,Balcony Cafe Unit 35 Overgate DD1 1UG Dundee,unknown,Dundee - Overgate
-Dundee,starbucks_eu,Wester Gourdie Industrial Est DD2 4SW Dundee,unknown,Dundee - Kingway West DT
-DD2 3XR DUNDEE,starbucks_eu,Kinnoull Road DD2 3XR DUNDEE,unknown,Dundee - Kinnoull Road
-Dundee,starbucks_eu,Afton Way DD4 8BR Dundee,unknown,Dundee Afton Way DT
-Perth,starbucks_eu,Blairgowie Retail Park Perth Road Perthshire and Kinross PH10 6UZ PH10 6UZ Perth,unknown,Blairgowrie-Westpark RP DT
-Forfar,starbucks_eu,Sylvie Way DD8 1TE Forfar,unknown,Forfar - Sylvie Way DT
-Montrose,starbucks_eu,North Esk Road DD10 9AY Montrose,unknown,Montrose - North Esk Road DT
-Aberdeen,starbucks_eu,Site C Arnhall Business Park AB32 6FT Aberdeen,unknown,Aberdeen-Westhill DT
-Aberdeen,starbucks_eu,Westpark Drive Blackburn AB21 0BU Aberdeen,unknown,Aberdeen Blackburn Drive Thru
-Aberdeen,starbucks_eu,Village Hotel Prime Four Kingswells AB15 8PJ Aberdeen,unknown,Aberdeen - Village Hotel
-Berryden   Rd,starbucks_eu,Berryden Road AB25 3SA Berryden Rd,unknown,"Aberdeen, Berryden Road Sainsb"
-Aberdeen,starbucks_eu,Intown Road Bridge of Don Industrial Estate AB23 8EZ Aberdeen,unknown,Aberdeen Broadfold Rd DT
-Aberdeen,starbucks_eu,496 Union Street AB10 1TS Aberdeen,unknown,Aberdeen - Holburn Junction
-Aberdeen,starbucks_eu,208 Union Street AB10 1TL Aberdeen,unknown,Aberdeen - Union Street
-Aberdeen,starbucks_eu,Upperkirkgate(2&4) AB10 1BA Aberdeen,unknown,Aberdeen - Upperkirkgate
-Aberdeen,starbucks_eu,Unioin Square SC - Ground Floor AB11 5RG Aberdeen,unknown,Aberdeen Union Sq Kiosk - Grou
-Aberdeen,starbucks_eu,MC2 First Floor Level Union Square Guild Square AB11 5RG Aberdeen,unknown,Aberdeen Union Square
-Aberdeen,starbucks_eu,Wellington Circle AB12 3QW Aberdeen,unknown,Aberdeen - Wellington Circle D
-Lanarkshire,starbucks_eu,M74 Motorway Junction 13 ML12 6RG Lanarkshire,unknown,Abington - Welcome Break
-Galashiels,starbucks_eu,63 Stirling Street Galashiels TD1 1BY TD1 1BY Galashiels,unknown,Galashiels - Stirling St DT
-Motherwell,starbucks_eu,Flemington Industrial Park ML1 2NT Motherwell,unknown,Motherwell - Craigneuk Street
-Hamilton,starbucks_eu,Unit D Palace Grounds RP ML3 6AD Hamilton,unknown,Hamilton - Palace Grounds RP D
-Hamilton,starbucks_eu,Douglas Park Lane ML3 0DF Hamilton,unknown,Hamilton-Hamilton RP DT
-Airdrie,starbucks_eu,101 Carlisle Road Airdrie ML6 8AG Airdrie,unknown,Airdrie-Carlisle Road-DT
-East   Kilbride,starbucks_eu,Centre West LR7 G75 1LL East Kilbride,unknown,East Kilbride Shopping Centre
-Coatbridge,starbucks_eu,1A Coatbank Way Coatbridge ML5 3SQ Coatbridge,unknown,Coatbridge-Coatbank Way DT
-Bathgate,starbucks_eu,Junction 4A M8 Heartlands Business Park EH47 0HT Bathgate,unknown,Bathgate - Heartlands DT
-Bathgate,starbucks_eu,Whitburn Road Bathgate West Lothian EH54 7XN Bathgate,unknown,Bathgate Whitburn Road DT
-Livingsston,starbucks_eu,Unit 11 Almondvale Business Park EH54 6GA Livingsston,unknown,Livingston - Almondvale RP DT
-Livingston,starbucks_eu,Unit 23 McArthurGlen Designer Outlet Almondvale Avenue EH54 6HS Livingston,unknown,Livingston Designer Outlet
-Edinburgh,starbucks_eu,Peel Retail Park EH20 9PW Edinburgh,unknown,Edinburgh - Straiton Retail Pa
-Edinburgh,starbucks_eu,Bonnyrigg Rd EH22 3FU Edinburgh,unknown,Dalkeith - Bonnyrigg Rd DT
-Gretna,starbucks_eu,Gretna Gateway Outlet Village Glasgow Road DG16 5GG Gretna,unknown,Gretna-Caledonia Park
-Dumfries,starbucks_eu,M74A Trunk Road Gretna Green DG16 5HQ Dumfries,unknown,Gretna Green - Welcome Break
-Dumfries,starbucks_eu,Annan Road Dumfries DG1 3SE Dumfries,unknown,Dumfries - Annan Road
-Dumfries,starbucks_eu,144 148 High Street DG1 2BA Dumfries,unknown,Dumfries - High Street
-Argyll and Bute,swarco_e_connect,,unknown,unknown
-Angus,swarco_e_connect,,unknown,unknown
-Edinburgh,swarco_e_connect,,unknown,unknown
-Fife,swarco_e_connect,,unknown,unknown
-Glasgow City,swarco_e_connect,,unknown,unknown
-Midlothian,swarco_e_connect,,unknown,unknown
-North Ayrshire,swarco_e_connect,,unknown,unknown
-Highland,swarco_e_connect,,unknown,unknown
-East Dunbartonshire,swarco_e_connect,,unknown,unknown
-South Lanarkshire,swarco_e_connect,,unknown,unknown
-Aberdeen City,swarco_e_connect,,unknown,unknown
-Moray,swarco_e_connect,,unknown,unknown
-East Ayrshire,swarco_e_connect,,unknown,unknown
-Eilean Siar,swarco_e_connect,,unknown,unknown
-Falkirk,the_range,,unknown,The Range: Falkirk
-North Lanarkshire,toolstation,Toolstation Wishaw Unit 1 Block 2 Excelsior Park Canyon Road Wishaw North Lanarkshire ML2 0EG United Kingdom,unknown,Wishaw
-Stirling,toolstation,Toolstation Stirling Unit 1 22 Munro Rd Springkerse Industrial Estate Stirling Stirlingshire FK7 7UU United Kingdom,unknown,Stirling
-Perth and Kinross,toolstation,Toolstation Perth Unit 5 Inveralmond Trade Park Ruthvenfield Road Perth Perthshire PH1 3TT United Kingdom,unknown,Perth
-Renfrewshire,toolstation,Toolstation Paisley Unit 16 Baltic Business Park Murray Street Paisley Renfrewshire PA3 1QN United Kingdom,unknown,Paisley
-Angus,toolstation,Toolstation Montrose Unit 2 Waldron Road Montrose Angus DD10 9BD United Kingdom,unknown,Montrose
-West Lothian,toolstation,Toolstation Livingston 6 Houstoun Business Park Houstoun Road Livingston West Lothian EH54 5BZ United Kingdom,unknown,Livingston
-West Lothian,toolstation,Toolstation Linlithgow Unit B Mill Road Mill Road Industrial Estate Linlithgow EH49 7SF United Kingdom,unknown,Linlithgow
-Fife,toolstation,Toolstation Kirkcaldy 4 Hayfield Industrial Estate Frederick Wilson Park Kirkcaldy Fife KY2 5DH United Kingdom,unknown,Kirkcaldy
-East Ayrshire,toolstation,Toolstation Kilmarnock Block 3 Glenfield Place Glencairn Industrial Estate Kilmarnock Ayrshire KA1 4AZ United Kingdom,unknown,Kilmarnock
-North Ayrshire,toolstation,Toolstation Irvine Unit 7 Telford Place South Newmoor Industrial Estate Irvine North Ayrshire KA11 4HW United Kingdom,unknown,Irvine
-Highland,toolstation,Toolstation Inverness Unit 1 2 Henderson Road Inverness Inverness-shire IV1 1SN United Kingdom,unknown,Inverness
-The Scottish Borders,toolstation,Toolstation Hawick Unit 2B Hawick Trade Park Burnfoot Industrial Estate Hamilton Road Hawick Roxburghshire TD9 8RJ United Kingdom,unknown,Hawick
-East Lothian,toolstation,Toolstation Haddington Unit B Whittingehame Drive Haddington East Lothian EH41 4AG United Kingdom,unknown,Haddington
-Inverclyde,toolstation,Toolstation Greenock Unit 1 & 2 Carnock Street Greenock Inverclyde PA15 1HB United Kingdom,unknown,Greenock
-Fife,toolstation,Toolstation Unit 6c Bankhead Park Glenrothes KY7 6GH United Kingdom,unknown,Glenrothes
-East Renfrewshire,toolstation,Toolstation Glasgow Shawlands 47 Haggs Road Glasgow Lanarkshire G41 4AZ United Kingdom,unknown,Glasgow Shawlands
-Glasgow City,toolstation,Toolstation Glasgow Possilpark Unit 4b The Point Saracen Street Glasgow Lanarkshire G22 5HT United Kingdom,unknown,Glasgow Possilpark
-South Lanarkshire,toolstation,Toolstation Glasgow Parkhead Unit 2 Forge Trade Park Alma Street Glasgow Lanarkshire G40 2UB United Kingdom,unknown,Glasgow Parkhead
-Glasgow City,toolstation,Toolstation Glasgow Kinning Park Watt Street Kingston Bridge Est Kinning Park North Glasgow Lanarkshire G5 8RR United Kingdom,unknown,Glasgow Kinning Park North
-East Dunbartonshire,toolstation,Toolstation Glasgow Anniesland Unit 1 Anniesland Business Pk Netherton Road Glasgow Lanarkshire G13 1EU United Kingdom,unknown,Glasgow Anniesland
-Aberdeenshire,toolstation,Toolstation Fraserburgh Unit 3 South Harbour Retail Park South Harbour Road Fraserburgh AB43 9TA United Kingdom,unknown,Fraserburgh
-Highland,toolstation,Toolstation Fort William Unit 21D2 Ben Nevis Trading Estate Claggan Fort William Inverness-shire PH33 6RU United Kingdom,unknown,Fort William
-Falkirk,toolstation,Toolstation Falkirk Unit A1 Middlefield Ind. Est. Falkirk Stirlingshire FK2 9EG United Kingdom,unknown,Falkirk
-Moray,toolstation,Toolstation Elgin Unit 2 Springfield Industrial E Edgar Road Elgin Moray IV30 6YQ United Kingdom,unknown,Elgin
-Edinburgh,toolstation,Toolstation Edinburgh Sighthill Units 2&3 Bankhead Avenue Sighthill Industrial Estate Edinburgh Edinburgh EH11 4HD United Kingdom,unknown,Edinburgh Sighthill
-West Lothian,toolstation,Toolstation Edinburgh Seafield Unit 2D Seafield Industrial Est Seafield Way Edinburgh Edinburgh EH15 1TB United Kingdom,unknown,Edinburgh Seafield
-Midlothian,toolstation,Toolstation Edinburgh Newcraighall Unit 9 Eastern Industrial Estat Newcraighall Road Edinburgh Edinburgh EH15 3HS United Kingdom,unknown,Edinburgh Newcraighall
-Midlothian,toolstation,Toolstation Unit B1 Pentland Industrial Estate Main Street Loanhead Edinburgh EH20 9QH United Kingdom,unknown,Edinburgh Loanhead
-South Lanarkshire,toolstation,Toolstation East Kilbride Unit 2 Colvilles Park Colvilles Road East Kilbride South Lanarkshire G75 0GZ United Kingdom,unknown,East Kilbride
-Fife,toolstation,Toolstation Dunfermline Unit 5A Pitreavie Business Park Queensferry Rd Dunfermline Fife KY11 8UX United Kingdom,unknown,Dunfermline
-Dundee City,toolstation,Toolstation Dundee Unit 5 Kings Cross Trade Park Kings Cross Road Dundee Angus DD2 3NU United Kingdom,unknown,Dundee
-Dumfries and Galloway,toolstation,Toolstation Dumfries College Mains Retail Park College Mains Road Dumfries Dumfriesshire DG2 0NU United Kingdom,unknown,Dumfries
-West Dunbartonshire,toolstation,Toolstation Dumbarton Unit 17a Broadmeadow Trade Park Birch Road Dumbarton G82 2RE United Kingdom,unknown,Dumbarton
-East Renfrewshire,toolstation,Toolstation Darnley Unit 1 Darnley Mains Road Darnley Glasgow Lanarkshire G53 7RH United Kingdom,unknown,Darnley
-North Lanarkshire,toolstation,Toolstation Cumbernauld Unit 3 Wardpark Trade Park Tollpark Road Cumbernauld Dunbartonshire G68 0LW United Kingdom,unknown,Cumbernauld
-North Lanarkshire,toolstation,Toolstation Coatbridge Unit C2 4 North Caldeen Road Coatbridge North Lanarkshire ML5 4EF United Kingdom,unknown,Coatbridge
-North Lanarkshire,toolstation,Toolstation Bellshill 27 James Street Righead Industrial Estate Bellshill North Lanarkshire ML4 3LU United Kingdom,unknown,Bellshill
-West Lothian,toolstation,Toolstation Bathgate Unit 18 Inchwood Business Park Bathgate West Lothian EH48 2FY United Kingdom,unknown,Bathgate
-South Ayrshire,toolstation,Toolstation Ayr 5 Wallacetown Drive Heathfield Industrial Estate Ayr Ayrshire KA8 9FH United Kingdom,unknown,Ayr
-Angus,toolstation,Toolstation Arbroath Elliot Industrial Estate Peasiehill Road Arbroath Angus DD11 2NN United Kingdom,unknown,Arbroath
-Aberdeenshire,toolstation,Toolstation Aberdeen Westhill Units 1 & 2 The Crescent Prospect Road Arnhall Business Park Westhill Aberdeenshire AB32 6FP United Kingdom,unknown,Aberdeen Westhill
-Aberdeen City,toolstation,Toolstation Bridge of Don Unit 5 Barratt Trading Estate Denmore Road Bridge of Don Aberdeen Aberdeenshire AB23 8JW United Kingdom,unknown,Aberdeen Bridge of Don
-Aberdeen City,toolstation,Toolstation Aberdeen Altens Unit 1 Blackness Ind. Centre Blackness Rd Altens Ind. Est. Aberdeen Aberdeenshire AB12 3LH United Kingdom,unknown,Aberdeen Altens
-Glasgow,travelex,Glasgow Airport. St Andrew's Drive  Glasgow  PA3 2ST,unknown,Glasgow Airport – Landside Departures
-"Paisley,",travelex,Glasgow Airport Airside Departures Paisley PA3 2ST,unknown,Glasgow Airport Airside Departures
-Edinburgh,travelex,Edinburgh Airport Edinburgh Edinburgh EH12 9DN,unknown,EDN Landside Dept Security 2nd Floor
-Aberdeen,travelex,Aberdeen Airport  Aberdeen  AB21 0DU,unknown,Aberdeen Airport - Landside Departures (Check In Area)
-SUNNINGDALE,visa,,unknown,unknown
-"OLTON, SOLIHULL",visa,,unknown,unknown
-STRANRAR,visa,,unknown,unknown
-DUMFRIES,visa,,unknown,unknown
-STRATHCLYDE,visa,,unknown,unknown
-GLASGOW,visa,,unknown,unknown
-EDINBURGH,visa,,unknown,unknown
-CUMBERNAULD,visa,,unknown,unknown
-GRANGEMOUTH,visa,,unknown,unknown
-ST ANDREWS,visa,,unknown,unknown
-ELGIN,visa,,unknown,unknown
-Falkirk,voyagecare,33 Slamannan Road,unknown,Treddinoch
-Aberdeen,vpz_gb,51 Union Street Aberdeen AB11 5BJ UK,unknown,VPZ Aberdeen
-Airdrie,vpz_gb,56-58 Graham Street Airdrie ML6 6BU UK,unknown,VPZ Airdrie
-Cambuslang,vpz_gb,174 Main Street Cambuslang Glasgow G72 7EN UK,unknown,VPZ Cambuslang
-Coatbridge,vpz_gb,100 Main Street Coatbridge ML5 3BQ UK,unknown,VPZ Coatbridge
-Cowdenbeath,vpz_gb,142-144 High Street Cowdenbeath KY4 9NH UK,unknown,VPZ Cowdenbeath
-Cupar,vpz_gb,6 Crossgate Cupar KY15 5HH UK,unknown,VPZ Cupar
-Dumfries,vpz_gb,Loreburne Shopping Centre Dumfries DG1 2BD UK,unknown,VPZ Dumfries
-Dundee,vpz_gb,60 Nethergate Dundee DD1 4ER UK,unknown,VPZ Dundee
-Elgin,vpz_gb,76-78 High Street Elgin IV30 1AH UK,unknown,VPZ Elgin
-Galashiels,vpz_gb,71 Channel Street Galashiels TD1 1BN UK,unknown,VPZ Galashiels
-Glasgow,vpz_gb,354 Dumbarton Road Partick Glasgow G11 6TG UK,unknown,VPZ Glasgow Partick
-Glasgow,vpz_gb,9 Union Street Glasgow G1 3RB UK,unknown,VPZ Glasgow Union Street
-Grangemouth,vpz_gb,19 La Porte Precinct Grangemouth FK3 8AZ UK,unknown,VPZ Grangemouth
-Greenock,vpz_gb,1 West Blackhall Street Greenock PA15 1UA UK,unknown,VPZ Greenock
-Hamilton,vpz_gb,62-64 Quarry Street Hamilton ML3 7AU UK,unknown,VPZ Hamilton
-Inverness,vpz_gb,7-9 Church Street Inverness IV1 1DY UK,unknown,VPZ Inverness
-Kilmarnock,vpz_gb,5 Titchfield Street Kilmarnock KA1 1QW UK,unknown,VPZ Kilmarnock
-Kirkcaldy,vpz_gb,103 High Street Kirkcaldy KY1 1LW UK,unknown,VPZ Kirkcaldy
-Kirkintilloch,vpz_gb,57 Cowgate Kirkintilloch Glasgow G66 1HW UK,unknown,VPZ Kirkintilloch
-Edinburgh,vpz_gb,6A Middlefield Edinburgh EH7 4PF UK,unknown,VPZ Leith
-Leven,vpz_gb,71 High Street Leven KY8 4NF UK,unknown,VPZ Leven
-West Lothian,vpz_gb,The Centre Livingston Almondvale Boulevard Livingston EH54 6HR UK,unknown,VPZ Livingston
-Dundee,vpz_gb,138 High Street Lochee Dundee DD2 3BZ UK,unknown,VPZ Lochee
-Montrose,vpz_gb,1-3 High Street Montrose DD10 8LU UK,unknown,VPZ Montrose
-Motherwell,vpz_gb,11 Brandon Parade South Motherwell ML1 1RB UK,unknown,VPZ Motherwell
-Edinburgh,vpz_gb,1 Huly Hill Road Newbridge EH28 8PH UK,unknown,VPZ Newbridge
-Edinburgh,vpz_gb,38 Nicolson Street Edinburgh EH8 9DT UK,unknown,VPZ Nicolson Street
-Paisley,vpz_gb,4 High Street Paisley PA1 2YA UK,unknown,VPZ Paisley
-Perth,vpz_gb,29 County Place Perth PH2 8EE UK,unknown,VPZ Perth
-Rutherglen,vpz_gb,173 Main Street Rutherglen Glasgow G73 2HF UK,unknown,VPZ Rutherglen
-Glasgow,vpz_gb,136 Sauchiehall St Glasgow G2 3DH UK,unknown,VPZ Sauchiehall
-Edinburgh,vpz_gb,27 Shandwick Place Edinburgh EH2 4RG UK,unknown,VPZ Shandwick Place
-Stranraer,vpz_gb,34 George Street Stranraer DG9 7RL UK,unknown,VPZ Stranraer
-Dumfries and Galloway,waitrose,A74M Junction 21/22Trunk Road Gretna Green Dumfries,unknown,Waitrose at Gretna Green Services
-Stirling,waitrose,Waitrose Ltd Unit 1 Burghmuir Retail Park Burghmuir Road Stirlingshire,unknown,Waitrose Stirling
-East Renfrewshire,waitrose,2 Greenlaw Place Newton Mearns East Renfrewshire,unknown,Waitrose Newton Mearns
-Edinburgh,waitrose,145 Morningside Road Edinburgh Scotland,unknown,Waitrose Morningside
-East Dunbartonshire,waitrose,Glasgow Road Milngavie East Dunbartonshire,unknown,Waitrose Milngavie
-Edinburgh,waitrose,38 Comely Bank Road Edinburgh Scotland,unknown,ely Bank
-Glasgow City,waitrose,373 Byres Road Glasgow Lanarkshire,unknown,Waitrose Glasgow - Byres Road
-Ayr,waterstones,,unknown,Waterstones Ayr
-Perth,waterstones,,unknown,Waterstones Perth
-Oban,waterstones,,unknown,Waterstones Oban
-Glasgow,waterstones,,unknown,Waterstones Glasgow - Argyle Street
-Livingston,waterstones,,unknown,Waterstones Livingston
-Kirkcaldy,waterstones,,unknown,Waterstones Kirkcaldy
-Inverness,waterstones,,unknown,Waterstones Inverness
-Falkirk,waterstones,,unknown,Waterstones Falkirk
-Elgin,waterstones,,unknown,Waterstones Elgin
-Edinburgh,waterstones,,unknown,Waterstones Edinburgh - Cameron Toll
-East Kilbride,waterstones,,unknown,Waterstones East Kilbride
-Dunfermline,waterstones,,unknown,Waterstones Dunfermline
-Dundee,waterstones,,unknown,Waterstones Dundee
-Dumfries,waterstones,,unknown,Waterstones Dumfries
-Aviemore,waterstones,,unknown,Waterstones Aviemore
-Aberdeen,waterstones,,unknown,Waterstones Aberdeen
-Stirling,waterstones,,unknown,Waterstones Stirling
-St Andrews,waterstones,,unknown,Waterstones St Andrews
-Stenhousemuir,well_gb,,unknown,Well Pharmacy
-Glasgow,well_gb,,unknown,Well Pharmacy
-Lanarkshire,well_gb,,unknown,Well Pharmacy
-Inverclyde,well_gb,,unknown,Well Pharmacy
-Kirkcaldy,well_gb,,unknown,Well Pharmacy
-Kirckcaldy,well_gb,,unknown,Well Pharmacy
-Tillicoultry,well_gb,,unknown,Well Pharmacy
-Paisley,well_gb,,unknown,Well Pharmacy
-Musselburgh,well_gb,,unknown,Well Pharmacy
-Mauchline,well_gb,,unknown,Well Pharmacy
-Larkhall,well_gb,,unknown,Well Pharmacy
-Kincardine,well_gb,,unknown,Well Pharmacy
-Kelty,well_gb,,unknown,Well Pharmacy
-Johnstone,well_gb,,unknown,Well Pharmacy
-Beith,well_gb,,unknown,Well Pharmacy
-Ayr,well_gb,,unknown,Well Pharmacy
-Alloa,well_gb,,unknown,Well Pharmacy
-Thurso,well_gb,,unknown,Well Pharmacy
-Renfrew,well_gb,,unknown,Well Pharmacy
-Edinburgh,western_union,,unknown,BM GLOBALX LIMITED
-Bellshill,western_union,,unknown,BITS N PCS
-Strathclyde,western_union,,unknown,EUROCHANGE MORRISONS AYR
-ASCOT,williamhill_gb,,unknown,William Hill
-unknown,zizzi_gb,Union Square Aberdeen AB11 5RG,unknown,Aberdeen
-unknown,zizzi_gb,42 Queensferry Street Edinburgh EH2 4RA,unknown,Edinburgh Queensferry Street
-unknown,zizzi_gb,48 Buchanan Street Glasgow G1 3JN,unknown,Glasgow Princes Square
-unknown,zizzi_gb,Silverburn Shopping Centre 763 Barrhead Road Glasgow G53 6QR,unknown,Glasgow Silverburn
-unknown,zizzi_gb,8 Cresswell Lane Glasgow G12 8AA,unknown,Glasgow West End
-unknown,zizzi_gb,20 Bridge Street Inverness IV1 1HD,unknown,Inverness
-unknown,zizzi_gb,Ocean Terminal Food Terrace Leith EH6 6JJ,unknown,Leith
-unknown,zizzi_gb,87 South Street St Andrews KY16 9QW,unknown,St Andrews
+Ayr,alamo,"=""KA8 9RX""",Ayr
+Edinburgh,alamo,"=""EH8 8BH""",Edinburgh Waverley Train Station
+Aberdeen,alamo,"=""AB21 7DU""",Aberdeen International Airport
+Glasgow,alamo,"=""G1 4PL""",Downtown Glasgow
+Paisley,alamo,"=""PA3 2ST""",Glasgow Airport
+Inverness,alamo,"=""IV2 7XB""",Inverness Airport
+South Lanarkshire,alstom,"=""G5 0BA""",Glasgow (Polmadie) Traincare Centre
+Inverness,anytime_fitness,"=""IV1 1UA""",Anytime Fitness
+"East Kilbride, Glasgow",anytime_fitness,"=""G74 4GT""",Anytime Fitness
+Bathgate,anytime_fitness,"=""EH48 1TQ""",Anytime Fitness
+Clarkston,anytime_fitness,"=""G76 7XL""",Anytime Fitness
+Glasgow,anytime_fitness,"=""G11 6AA""",Anytime Fitness
+"Bishopbriggs, Glasgow",anytime_fitness,"=""G64 2PT""",Anytime Fitness
+Irvine,arnold_clark,"=""KA12 8BZ""",Irvine BMW
+Wishaw,arnold_clark,"=""ML2 9PS""",Wishaw Audi Service Centre
+West Lothian,arnold_clark,"=""EH55 8AD""",West Calder Vauxhall
+Stirling,arnold_clark,"=""FK7 7LQ""",Stirling Citroën / DS / Peugeot
+Perth,arnold_clark,"=""PH1 3XF""",Mercedes-Benz of Perth
+Rutherglen,arnold_clark,"=""G73 1AE""",Rutherglen Volkswagen / MG
+Paisley,arnold_clark,"=""PA1 2AB""",Linwood Hyundai / Mazda / Used Car Centre
+Inverness,arnold_clark,"=""IV1 1RY""",Inverness BMW
+Grangemouth,arnold_clark,"=""FK3 8YF""",Mercedes-Benz of Grangemouth
+Dundee,arnold_clark,"=""DD2 3PT""",Dundee Kia
+Aberdeen,arnold_clark,"=""AB11 8DU""",Aberdeen BYD
+Linwood,arnold_clark,"=""PA1 2BH""",Linwood SEAT / Škoda
+Kirkcaldy,arnold_clark,"=""KY1 3NQ""",Kirkcaldy BMW
+Glasgow,arnold_clark,"=""G46 7TS""",Giffnock BMW / MINI Service Centre
+Springburn,arnold_clark,"=""G21 1LZ""",Glasgow Fiat / Kia / Abarth
+Elgin,arnold_clark,"=""IV30 1HZ""",Elgin Renault / Dacia
+Edinburgh,arnold_clark,"=""EH6 7LQ""",Edinburgh Seafield Fiat / Kia / Abarth
+East Kilbride,arnold_clark,"=""G74 5NL""",East Kilbride MG
+Dumbarton,arnold_clark,"=""G82 2TY""",Dumbarton Renault / Dacia / Nissan Service Centre
+Cumbernauld,arnold_clark,"=""G67 2UA""",Cumbernauld Kia
+Glenrothes,arnold_clark,"=""KY7 4NP""",Arnold Clark Glenrothes
+Stranraer,arnold_clark,"=""DG9 8RF""",Arnold Clark Cairnryan Click &amp; Collect
+Bathgate,arnold_clark,"=""EH48 2EQ""",Arnold Clark Bathgate
+Alloa,arnold_clark,"=""FK10 3NA""",Alloa Vauxhall
+Stirling,audi,"=""FK7 7LQ""",Stirling Audi
+Edinburgh,audi,"=""EH11 4EJ""",Edinburgh Audi
+Dundee,audi,"=""DD2 3PT""",Dundee Audi
+Inverness,audi,"=""IV1 1UA""",Highland Audi
+Ayr,audi,"=""KA8 0LS""",Ayr Audi
+Perth,audi,"=""PH1 5AS""",Perth Audi
+Glasgow,audi,"=""G52 4UB""",Glasgow Audi
+Aberdeen,audi,"=""AB12 3JG""",Aberdeen Audi
+Wishaw,audi,"=""ML2 9PS""",Arnold Clark Authorised Repairer
+Hamilton,audi,"=""ML3 0EJ""",Audi Approved Hamilton
+Perth,bhf_gb,"=""PH1 3EE""",Perth Furniture & Electrical Store
+Kilmarnock,bhf_gb,"=""KA1 1PH""",Kilmarnock Furniture & Electrical Store
+Glasgow,bhf_gb,"=""G11 6EJ""",Glasgow Furniture & Electrical Store
+Edinburgh,bhf_gb,"=""EH11 2BA""",Edinburgh Furniture & Electrical Store
+Airdrie,bhf_gb,"=""ML6 6JH""",Airdrie Furniture & Electrical Store
+Aberdeen,bhf_gb,"=""AB10 1TN""",Aberdeen Furniture & Electrical Store
+Stirling,bhf_gb,"=""FK8 1DN""",Stirling BHF Charity Shop
+Inverness,bhf_gb,"=""IV1 1PX""",Inverness BHF Charity Shop
+Helensburgh,bhf_gb,"=""G84 8SQ""",Helensburgh BHF Charity Shop
+Clackmannanshire,bp_pulse_gb,unknown,unknown
+Midlothian,bp_pulse_gb,unknown,unknown
+The Scottish Borders,bp_pulse_gb,unknown,unknown
+South Ayrshire,bp_pulse_gb,unknown,unknown
+Stirling,bp_pulse_gb,unknown,unknown
+Dumfries and Galloway,bp_pulse_gb,unknown,unknown
+Edinburgh,bp_pulse_gb,unknown,unknown
+Moray,bp_pulse_gb,unknown,unknown
+Fife,bp_pulse_gb,unknown,unknown
+North Lanarkshire,bp_pulse_gb,unknown,unknown
+Glasgow City,bp_pulse_gb,unknown,unknown
+East Renfrewshire,bp_pulse_gb,unknown,unknown
+Aberdeen City,bp_pulse_gb,unknown,unknown
+Angus,bp_pulse_gb,unknown,unknown
+Perth and Kinross,bp_pulse_gb,unknown,unknown
+Dundee City,bp_pulse_gb,unknown,unknown
+North Ayrshire,bp_pulse_gb,unknown,unknown
+West Lothian,bp_pulse_gb,unknown,unknown
+East Ayrshire,bp_pulse_gb,unknown,unknown
+South Lanarkshire,bp_pulse_gb,unknown,unknown
+Renfrewshire,bp_pulse_gb,unknown,unknown
+Highland,bp_pulse_gb,unknown,unknown
+Inverclyde,bp_pulse_gb,unknown,unknown
+Falkirk,bp_pulse_gb,unknown,unknown
+East Dunbartonshire,bp_pulse_gb,unknown,unknown
+Stirling,brewdog,"=""FK8 1BJ""",Stirling
+Aberdeen City,brewdog,"=""AB11 5RG""",Aberdeen Union Square
+Perth and Kinross,brewdog,"=""PH1 5JL""","Perth, Scotland"
+Fife,brewdog,"=""KY16 9UP""",St Andrews
+Aberdeenshire,brewdog,"=""AB51 3PU""",Inverurie
+Aberdeen City,brewdog,"=""AB11 5BU""",Aberdeen Kennels
+Dundee City,brewdog,"=""DD1 1ED""",Dundee
+Edinburgh,brewdog,"=""EH1 1JS""",Edinburgh Cowgate
+Edinburgh,brewdog,"=""EH12 9DN""",Edinburgh Airport 
+Aberdeenshire,brewdog,"=""AB41 8BX""",DogTap Ellon
+Edinburgh,brewdog,"=""EH8 8BH""",Doghouse Edinburgh Hotel
+Glasgow City,brewdog,"=""G1 1SN""",Glasgow Merchant City
+Glasgow City,brewdog,"=""G3 8AN""",Glasgow Kelvingrove
+Edinburgh,brewdog,"=""EH3 9BY""",Edinburgh Lothian Road
+Aberdeen City,brewdog,"=""AB25 1EB""",Aberdeen
+Edinburgh,cex,"=""EH16 5PB""",Edinburgh Cameron Toll
+Perth,cex,"=""PH1 5UB""",Perth
+West Lothian,champion,"=""EH54 6QX""",LIVINGSTON
+Abersoch,crew_clothing_gb,"=""LL53 7DS""",Abersoch
+St Andrews,crew_clothing_gb,"=""KY16 9UX""",St Andrews
+Bridgend,crew_clothing_gb,"=""CF32 9SU""",Bridgend - Outlet
+"St David's, Haverfordwest",crew_clothing_gb,"=""SA62 6SD""",St David's
+Oban,fatface,"=""PA34 5NL""",Oban
+Stirling,fedex,"=""FK8 1AL""",FedEx Authorised ShipCentre Stirling
+St Andrews,fedex,"=""KY16 9UR""",FedEx Authorised ShipCentre St Andrews
+Dundee,fedex,"=""DD1 4BT""",FedEx Authorised ShipCentre Dundee
+Ayr,fedex,"=""KA7 1UB""",FedEx Authorised ShipCentre Ayr
+Greenock,game_gb,"=""PA15 1SN""",GAME Greenock
+Falkirk,game_gb,"=""FK1 1LW""",GAME Falkirk
+Argyll and Bute,homebase_gb_ie,"=""PA34 4BW""",Homebase Oban
+Aberdeenshire,homebase_gb_ie,"=""AB51 0GZ""",Homebase Inverurie
+South Lanarkshire,homebase_gb_ie,"=""ML3 6AD""",Homebase Hamilton
+Fife,homebase_gb_ie,"=""KY11 4LP""",Homebase Dunfermline
+East Renfrewshire,homebase_gb_ie,"=""G43 1AP""",Homebase Glasgow Pollokshaws
+Edinburgh Blackhall,homebase_gb_ie,"=""EH4 2LN""",Homebase Edinburgh Craigleith
+Dumfries and Galloway,homebase_gb_ie,"=""DG2 9BF""",Homebase Dumfries
+Kent,iceland_foods,"=""SE20 8RW""",Iceland
+Dumfries and Galloway,ionity,unknown,Gretna Green
+South Lanarkshire,ionity,unknown,Polmadie
+Perth and Kinross,ionity,unknown,Perth
+Edinburgh,j_d_wetherspoon,"=""EH1 2DJ""",The Caley Picture House
+South Ayrshire,mail_boxes_etc_gb_ie,"=""KA7 1UB""",MBE Ayr
+East Renfrewshire,mail_boxes_etc_gb_ie,"=""G41 3JA""",MBE Glasgow - Shawlands
+Glasgow City,mail_boxes_etc_gb_ie,"=""G2 1QX""",MBE Glasgow - City
+Glasgow City,mail_boxes_etc_gb_ie,"=""G3 6HB""",MBE Glasgow - Charing Cross
+Edinburgh,mail_boxes_etc_gb_ie,"=""EH10 4BF""",MBE Edinburgh - Morningside
+Edinburgh,mail_boxes_etc_gb_ie,"=""EH2 4AT""",MBE Edinburgh - West End
+Edinburgh,mail_boxes_etc_gb_ie,"=""EH1 1DD""",MBE Edinburgh - South Bridge
+Stirling,mail_boxes_etc_gb_ie,"=""FK8 1AL""",MBE Stirling
+Fife,mail_boxes_etc_gb_ie,"=""KY16 9UR""",MBE St Andrews
+Dundee City,mail_boxes_etc_gb_ie,"=""DD1 4BT""",MBE Dundee
+Highland,mail_boxes_etc_gb_ie,"=""IV1 1EA""",MBE Inverness
+Solva,marstons_plc,"=""SA62 6UT""",Harbour Inn
+Coldstream,mercedes_benz,"=""TD12 4AL""",Western Automobile Company Ltd
+Grangemouth,mercedes_benz,"=""FK3 8YF""",Arnold Clark Automobiles Limited
+Inverness,mercedes_benz,"=""IV1 1RY""",Arnold Clark Automobiles Limited
+Edinburgh,mercedes_benz,"=""EH15 3HR""",Western Automobile Company Ltd
+Dundee,mercedes_benz,"=""DD2 3PT""",Arnold Clark Automobiles Limited
+Glasgow,mercedes_benz,"=""G4 0DH""",Derwent Vehicles Limited
+Dunfermline,mercedes_benz,"=""KY11 7EG""",Western Automobile Company Ltd
+Perth,mercedes_benz,"=""PH1 3XF""",Arnold Clark Automobiles Limited
+Ayr,mercedes_benz,"=""KA8 0LL""",Derwent Vehicles Limited
+Aberdeen,mercedes_benz,"=""AB12 3BE""",Arnold Clark Automobiles Limited
+Hamilton,mercedes_benz,"=""ML3 7JP""",Derwent Vehicles Limited
+glasgow,millies_gb,"=""G34 9DY""",Glasgow Fort
+"Edinburgh, City of Edinburgh",nandos,"=""EH6 6JJ""",Edinburgh - Ocean Terminal
+"West End, Glasgow",nandos,"=""G12 8BE""",Glasgow - West End
+Linwood,nandos,"=""PA1 2AB""",Paisley
+"Dundee, Dundee City",nandos,"=""DD1 4EY""",Dundee - Nethergate
+"Glasgow, Lanarkshire",nandos,"=""G2 6AY""",Glasgow - Waterloo Street
+"Glasgow, Glasgow City",nandos,"=""G34 9DY""",Glasgow - Fort
+"Glasgow, Renfrewshire",nandos,"=""G51 4BN""",Glasgow - Braehead
+Falkirk,nandos,"=""FK1 1LW""",Falkirk
+"Hamilton, South Lanarkshire",nandos,"=""ML3 6AD""",Hamilton
+"St Andrews, Fife",nandos,"=""KY16 9NU""",St Andrews
+"Aberdeen, Aberdeen City",nandos,"=""AB11 5RG""",Aberdeen - Union Square
+"Livingston, West Lothian",nandos,"=""EH54 6HR""",Livingston
+Stirling,nandos,"=""FK8 1QZ""",Stirling
+"Dunfermline, Fife",nandos,"=""KY11 8EX""",Fife Leisure
+"Clydebank, West Dunbartonshire",nandos,"=""G81 2RZ""",Clydebank
+"Inverness, Highland",nandos,"=""IV2 7GD""",Inverness
+"East Kilbride, Lanarkshire",nandos,"=""G74 1LL""",East Kilbride
+"Renfrew, Renfrewshire",nandos,"=""PA4 8XQ""",Glasgow - XSITE
+"Loanhead, Midlothian",nandos,"=""EH20 9PW""",Edinburgh - Straiton Park
+Perth,nandos,"=""PH1 3EE""",Perth
+"Glasgow, Scotland",nandos,"=""G1 4BW""",Glasgow - St Enoch East End Leisure
+Ayr,national,"=""KA8 9RX""",Ayr
+Edinburgh,national,"=""EH8 8BH""",Edinburgh Waverley Train Station
+Aberdeen,national,"=""AB21 7DU""",Aberdeen International Airport
+Glasgow,national,"=""G1 4PL""",Downtown Glasgow
+Paisley,national,"=""PA3 2ST""",Glasgow Airport
+Inverness,national,"=""IV2 7XB""",Inverness Airport
+Inverness,nissan_europe,"=""IV3 8EX""",Dicksons Of Inverness
+Galashiels,nissan_europe,"=""TD1 2BZ""",D S Dalgleish & Son (Galashiels)
+East Kilbride,nissan_europe,"=""G74 3XH""",Park's (East Kilbride)
+Ayr,nissan_europe,"=""KA8 9BN""",Park's (Ayr)
+Edinburgh,nissan_europe,"=""EH20 9FB""",Western Edinburgh (Straiton)
+Newbridge,nissan_europe,"=""EH28 8TJ""",Western (Newbridge)
+Glasgow,nissan_europe,"=""G4 0HZ""",Macklin Motors (Glasgow Central)
+Dumbarton,nissan_europe,"=""G82 2TY""",Arnold Clark Automobiles Ltd (Dumbarton AR)
+Irvine,nissan_europe,"=""KA11 4JZ""",Park's (Irvine)
+Aberdeen,nissan_europe,"=""AB12 3AD""",Specialist Cars (Aberdeen)
+Stirling,nissan_europe,"=""FK7 7LQ""",Western (Stirling)
+Dunfermline,nissan_europe,"=""KY11 7EG""",Western Halbeath (Dunfermline)
+Dundee,nissan_europe,"=""DD2 1UG""",Barnetts (Dundee)
+Arbroath,nissan_europe,"=""DD11 5JP""",Park's (Arbroath AR)
+Glasgow,o2_gb,"=""G33 5AL""",O2 Shop Glasgow - Glasgow Fort
+East Kilbride,o2_gb,"=""G74 1LW""",O2 Shop East Kilbride
+Edinburgh,o2_gb,"=""EH12 9JT""",O2 Shop Edinburgh - The Gyle
+Ayr,o2_gb,"=""KA7 1QT""",O2 Shop Ayr
+Elgin,o2_gb,"=""IV30 1EA""",O2 Shop Elgin
+Clydebank,o2_gb,"=""G81 2UA""",O2 Shop Clydebank
+Perth,o2_gb,"=""PH1 5UX""",O2 Shop Perth
+Kilmarnock,o2_gb,"=""KA1 1NP""",O2 Shop Kilmarnock
+Dunfermline,o2_gb,"=""KY12 7QU""",O2 Shop Dunfermline
+Livingston,o2_gb,"=""EH54 6HT""",O2 Shop Livingston
+Airdrie,o2_gb,"=""ML6 6BU""",O2 Shop Airdrie
+Dundee,o2_gb,"=""DD1 1UH""",O2 Shop Dundee
+Falkirk,o2_gb,"=""FK1 1DD""",O2 Shop Falkirk
+Glenrothes,o2_gb,"=""KY7 5NU""",O2 Shop Glenrothes
+Aberdeen,o2_gb,"=""AB11 5RG""",O2 Shop Aberdeen - Union Square
+Irvine,o2_gb,"=""KA12 8BQ""",O2 Shop Irvine
+Inverness,o2_gb,"=""IV2 3PP""",O2 Shop Inverness
+Dumfries,o2_gb,"=""DG1 2BD""",O2 Shop Dumfries
+Hamilton,o2_gb,"=""ML3 7DZ""",O2 Shop Hamilton
+Stirling,o2_gb,"=""FK8 2EA""",O2 Shop Stirling
+Edinburgh,pizza_express_gb,"=""EH15 3RD""",Edinburgh Fort Kinnaird Shopping Centre
+Edinburgh,pizza_express_gb,"=""EH1 1RN""",Edinburgh George IV Bridge
+Glasgow,poundland,"=""G11 6SD""",Poundland
+Paisley,poundland,"=""PA1 2AB""",Poundland
+Dundee,poundland,"=""DD1 2DB""",Poundland
+Livingston,poundland,"=""EH54 6NB""",Poundland
+Motherwell,poundland,"=""ML1 1RB""",Poundland
+Irvine,poundland,"=""KA12 8EH""",Poundland
+Clydebank,poundland,"=""G81 2RR""",Poundland
+Dumbarton,poundland,"=""G82 1LL""",Poundland
+Hamilton,poundland,"=""ML3 6AH""",Poundland
+Glenrothes,poundland,"=""KY7 5NU""",Pep&Co
+Galashiels,poundland,"=""TD1 1BN""",Poundland
+Perth,poundland,"=""PH1 5XQ""",Poundland
+Dunfermline,poundland,"=""KY12 7QU""",Poundland
+Stirling,poundland,"=""FK8 2EA""",Poundland
+Elgin,poundland,"=""IV30 1DR""",Poundland
+Leith,poundland,"=""EH6 6AA""",Poundland
+Inverurie,poundland,"=""AB51 4UZ""",Poundland
+Inverness,poundland,"=""IV8 3EE""",Poundland
+Kirkintilloch,poundland,"=""G66 1JH""",Poundland
+Arbroath,poundland,"=""DD11 1HY""",Poundland
+Aberdeen,poundland,"=""AB11 6BG""",Poundland
+Lanark,poundland,"=""ML11 7ES""",Poundland
+Musselburgh,poundland,"=""EH21 7DZ""",Poundland
+Johnstone,poundland,"=""PA5 8AN""",Poundland
+Leven,poundland,"=""KY8 4ND""",Poundland
+Bathgate,poundland,"=""EH48 1PD""",Poundland
+Abbeyhill,poundland,"=""EH7 5TS""",Poundland
+Anniesland,poundland,"=""G13 1HQ""",Poundland
+Kilmarnock,poundland,"=""KA1 1LT""",Poundland
+Kirkcaldy,poundland,"=""KY1 1NJ""",Poundland
+Coatbridge,poundland,"=""ML5 3AE""",Poundland
+Troon,poundland,"=""KA10 6EA""",Poundland
+Ayr,poundland,"=""KA7 1TD""",Poundland
+Dumfries,poundland,"=""DG1 2BD""",Poundland
+Wishaw,poundland,"=""ML2 7AF""",Poundland
+Edinburgh,poundland,"=""EH2 4AD""",Poundland
+East Kilbride,poundland,"=""G74 1LJ""",Poundland
+Alloa,poundland,"=""FK10 1JX""",Poundland
+Broxburn,poundland,"=""EH52 5EQ""",Poundland
+AIRDRIE,poundland,"=""ML6 6DD""",Poundland
+GLASGOW,poundland,"=""G5 0TG""",Poundland
+PORT GLASGOW,poundland,"=""PA14 5DX""",Poundland
+ELGIN,poundland,"=""IV30 1BG""",Poundland
+Cumbernauld,poundland,"=""G67 1JW""",Poundland
+Falkirk,poundland,"=""FK1 1HG""",Poundland
+Greenock,poundland,"=""PA15 1RQ""",Poundland
+Edingburgh,premier_gb,"=""EH14 2QH""",Premier Michael's
+Motherwell,ricoh_europe,"=""ML1 4WR""",Ricoh Motherwell
+Aberdeenshire,riverisland_ie_gb,"=""AB11 5RG""",River Island ABERDEEN UNION SQ
+Ayrshire,riverisland_ie_gb,"=""KA1 1PG""",River Island KILMARNOCK
+Stirlingshire,riverisland_ie_gb,"=""FK1 1HG""",River Island FALKIRK
+Perthshire,riverisland_ie_gb,"=""PH1 5UX""",River Island PERTH
+Livingston,riverisland_ie_gb,"=""EH54 6GS""",River Island LIVINGSTON
+Fife,riverisland_ie_gb,"=""KY12 7NF""",River Island DUNFERMLINE
+Glasgow,riverisland_ie_gb,"=""G67 1JW""",River Island CUMBERNAULD
+Lanarkshire,riverisland_ie_gb,"=""G74 1LL""",River Island EAST KILBRIDE
+Midlothian,riverisland_ie_gb,"=""EH15 3RD""",River Island EDINBURGH FORT KINNAIRD
+Angus,riverisland_ie_gb,"=""DD1 1UF""",River Island DUNDEE
+Glasgow,rowlands_pharmacy_gb,"=""G69 6SG""",Rowlands Pharmacy Baillieston
+Hamilton,rowlands_pharmacy_gb,"=""ML3 9AA""",Rowlands Pharmacy Burnbank Road
+Carluke,screwfix_gb,"=""ML8 5UF""",Screwfix Carluke
+Dundee,sofology_gb,"=""DD38RX""",Sofology
+Larkhall,specsavers,"=""ML9 1DR""",Larkhall
+Wishaw,specsavers,"=""ML2 7UE""",Wishaw Holistic & Beauty Centre
+Newton Mearns,specsavers,"=""G77 6AA""",Newton Mearns
+Bellshill,specsavers,"=""ML4 1AJ""",Bellshill
+Loanhead,specsavers,"=""EH20 9PW""",Straiton Sainsbury's
+Glasgow,specsavers,"=""G51 4BT""",Glasgow - Braehead Sainsbury's
+Bishopbriggs,specsavers,"=""G642TR""",Bishopbriggs
+Linlithgow,specsavers,"=""EH49 7HU""",Linlithgow
+Falkirk,specsavers,"=""FK1 1NR""",Falkirk
+Helensburgh,specsavers,"=""G84 7QA""",Helensburgh
+Cupar,specsavers,"=""KY15 5HH""",Cupar
+Ellon,specsavers,"=""AB41 9AA""",Ellon
+Prestwick,starbucks_eu,"=""KA9 1TW""",Prestwick - Sainsbury's
+Johnson,starbucks_eu,"=""PA5 8SN""",Johnstone-OCOWestend-HighStree
+Dumbarton,starbucks_eu,"=""G83 3BN""",Dumbarton-Lomondgate Dr DT
+Dumbarton,starbucks_eu,"=""G82 2TZ""",Milton - Dumbarton Road
+Linwood,starbucks_eu,"=""PA1 2AB""",Linwood - Phoenix Retail Park
+Paisley,starbucks_eu,"=""PA3 2SW""",Glasgow Airport - Airside
+Refrewshire,starbucks_eu,"=""PA3 2SW""",Glasgow Airport - Landside
+Glasgow,starbucks_eu,"=""PA3 4BX""",Paisley - Central RP DT
+Glasgow,starbucks_eu,"=""G781BF""",Barrhead-Barrhead RP DT
+Glasgow,starbucks_eu,"=""G53 6QR""",Glasgow - Silverburn SC - Lowe
+Glasgow,starbucks_eu,"=""G53 6QR""",Glasgow - Silverburn SC Cinewo
+Inverness,starbucks_eu,"=""IV2 6BZ""",Inverness - Sir Walter Scott D
+Inverness,starbucks_eu,"=""IV2 3NA""",Inverness-Eastgate Shopping Ce
+Inverness,starbucks_eu,"=""IV1 1NQ""",Inverness - Rose St
+Inverness,starbucks_eu,"=""IV2 7GD""",Inverness-New Look-Inverness R
+Braehead,starbucks_eu,"=""G51 4BT""",Braehead - Sainsbury's
+Glasgow,starbucks_eu,"=""G11 6EX""",Glasgow Castlebank Street DT
+Glasgow,starbucks_eu,"=""G51 4BN""",Glasgow-Braehead Shopping Ctr-
+Glasgow,starbucks_eu,"=""G52 4JW""",Glasgow - Hillington Rd DT
+Glasgow,starbucks_eu,"=""G12 8SH""",Glasgow - Byres Road
+Glasgow,starbucks_eu,"=""G15 6RX""",Glasgow - Great Western RP DT
+Glasgow,starbucks_eu,"=""G51 3AD""",Glasgow - Helen St DT
+Glasgow,starbucks_eu,"=""GU51 1AA""",Glasgow - Village Hotel
+Glasgow,starbucks_eu,"=""G2 6AU""",Glasgow-Bothwell Street
+Glasgow,starbucks_eu,"=""G2 3AB""",Glasgow - Renfrew Street Cinew
+Glasgow,starbucks_eu,"=""G2 3AT""",Glasgow-Sauchiehall Street
+Glasgow,starbucks_eu,"=""G1 3SL""",Glasgow - Central Station
+Glasgow,starbucks_eu,"=""G1 2NP""",Glasgow - Nelson Mandela Squar
+Glasgow,starbucks_eu,"=""G1 2FF""",Glasgow - Buchanan Galleries -
+Glasgow,starbucks_eu,"=""G1 2JA""",Glasgow - Buchanan Street
+Glasgow,starbucks_eu,"=""G1 3AN""",Glasgow - Exchange Place
+Glasgow,starbucks_eu,"=""G1 4BW""",Glasgow - St Enoch Centre
+Glasgow,starbucks_eu,"=""G5 0BA""",Glasgow - Polmadie Rd DT
+Glasgow,starbucks_eu,"=""G31 4BH""",Glasgow - Forge RP DT
+Glasgow,starbucks_eu,"=""G73 1NY""",Glasgow - Rutherglen DT
+Glasgow,starbucks_eu,"=""G32 8YX""",Glasgow - London Rd DT
+Glasgow,starbucks_eu,"=""G34 9DL""",Glasgow-Fort
+East   Kilbride,starbucks_eu,"=""G74 4UN East Kilbride""",East Kilbride DT
+Elgin,starbucks_eu,"=""IV30 8QN""",Elgin - A96 DT
+Elgin,starbucks_eu,"=""IV30 1BW""",Elgin High Street
+Peterhead,starbucks_eu,"=""AB42 3GT""",Peterhead Buchan Way DT
+Larbert,starbucks_eu,"=""FK5 4RB""",Falkirk - Forth Valley Hospita
+Falkirk,starbucks_eu,"=""FK11LW""",Falkirk-Central Retail Park
+Falkirk,starbucks_eu,"=""FK1 1LW""",Falkirk - Central RP Cineworld
+Stirling,starbucks_eu,"=""FK9 4UA""",Stirling - Kildean Business Pa
+Dunfermline,starbucks_eu,"=""KY12 7QU""",Dunfermline-Kingsgate Shopping
+Dumfermline,starbucks_eu,"=""KY11 8EX""",Dunfermline - Fife Leisure Par
+Broxburn,starbucks_eu,"=""EH52 5BQ""",Broxburn Edinburgh Road DT
+Edinburgh,starbucks_eu,"=""EH12 9DN""",Edinburgh Airport - Landside
+Edinburgh,starbucks_eu,"=""EH6 6JJ""",Edinburgh -Ocean Terminal-Leve
+Edinburgh,starbucks_eu,"=""EH4 2NY""",Edinburgh - Village Hotel
+Edinburgh,starbucks_eu,"=""EH4 2LN""",Edinburgh - Craigleith Retail
+Stockbridge,starbucks_eu,"=""EH3 6SY""",Edinburgh - Stockbridge
+Edinburgh,starbucks_eu,"=""EH7 4PA""",Edinburgh - Leith Walk
+Edinburgh,starbucks_eu,"=""EH2 2LE""",Edinburgh - George St/Hanover
+Edinburgh,starbucks_eu,"=""EH1 3SS""",Edinburgh St James Quarter
+Edinburgh,starbucks_eu,"=""EH1 3AT""",Edinburgh - The Cube
+Edinburgh,starbucks_eu,"=""EH2 4AD""",Edinburgh - Princes Street
+Edinburgh,starbucks_eu,"=""EH2 4RT""",Edinburgh - Shandwick Place
+Edinburgh,starbucks_eu,"=""EH1 1BQ""",Edinburgh - Waverley Steps
+Edinburgh,starbucks_eu,"=""EH12 5EY""",Edinburgh - Haymarket Station
+Edinburgh,starbucks_eu,"=""EH1 1QS""",Edinburgh-Royal Mile
+Edinburgh,starbucks_eu,"=""EH8 8DD""",Edinburgh - Canongate
+Edinburgh,starbucks_eu,"=""EH3 9GG""",Edinburgh- Middle Meadow Walk
+Murrayfield,starbucks_eu,"=""EH11 2QW""",Murrayfield - Sainsbury's
+Edinburgh,starbucks_eu,"=""EH8 9EH""",Edinburgh - Nicolson Street
+Edinburgh,starbucks_eu,"=""EH11 1AF""",Edinburgh - Fountain Park Cine
+Kirkcaldy,starbucks_eu,"=""KY2 6QL""",Kirkcaldy-Fife Central RP DT
+Edinburgh,starbucks_eu,"=""EH10 5DN""",Edinburgh - Colinton Road
+Edinburgh,starbucks_eu,"=""EH12 9JU""",Edinburgh - Gyle
+Edinburgh,starbucks_eu,"=""EH15 3HP""",Fort Kinnaird Drive To
+Edinburgh,starbucks_eu,"=""EH13 9QR""",Edinburgh Dreghorn Link
+Haddington,starbucks_eu,"=""EH41 3ST""",Haddington - West Road DT
+Stirling,starbucks_eu,"=""FK15 0NB""",Dunblane - A9 Southbound DT
+Glenrothes,starbucks_eu,"=""KY7 5PS""",Glenrothes - North St DT
+Leven,starbucks_eu,"=""KY8 4LS""",Leven- Riverside RP DT
+Perth,starbucks_eu,"=""PH1 5UN""",Perth - High Street
+Perth,starbucks_eu,"=""PH1 3GA""",Perth - Inveralmond DT
+St   Andrews,starbucks_eu,"=""KY16 9PE St Andrews""",St Andrews - Market Street
+Dundee,starbucks_eu,"=""DD1 1UG""",Dundee - Overgate
+Dundee,starbucks_eu,"=""DD2 4SW""",Dundee - Kingway West DT
+DD2 3XR DUNDEE,starbucks_eu,"=""DD2 3XR DUNDEE""",Dundee - Kinnoull Road
+Dundee,starbucks_eu,"=""DD4 8BR""",Dundee Afton Way DT
+Perth,starbucks_eu,"=""PH10 6UZ""",Blairgowrie-Westpark RP DT
+Forfar,starbucks_eu,"=""DD8 1TE""",Forfar - Sylvie Way DT
+Montrose,starbucks_eu,"=""DD10 9AY""",Montrose - North Esk Road DT
+Aberdeen,starbucks_eu,"=""AB32 6FT""",Aberdeen-Westhill DT
+Aberdeen,starbucks_eu,"=""AB21 0BU""",Aberdeen Blackburn Drive Thru
+Aberdeen,starbucks_eu,"=""AB15 8PJ""",Aberdeen - Village Hotel
+Berryden   Rd,starbucks_eu,"=""AB25 3SA Berryden Rd""","Aberdeen, Berryden Road Sainsb"
+Aberdeen,starbucks_eu,"=""AB23 8EZ""",Aberdeen Broadfold Rd DT
+Aberdeen,starbucks_eu,"=""AB10 1TS""",Aberdeen - Holburn Junction
+Aberdeen,starbucks_eu,"=""AB10 1TL""",Aberdeen - Union Street
+Aberdeen,starbucks_eu,"=""AB10 1BA""",Aberdeen - Upperkirkgate
+Aberdeen,starbucks_eu,"=""AB11 5RG""",Aberdeen Union Sq Kiosk - Grou
+Aberdeen,starbucks_eu,"=""AB11 5RG""",Aberdeen Union Square
+Aberdeen,starbucks_eu,"=""AB12 3QW""",Aberdeen - Wellington Circle D
+Lanarkshire,starbucks_eu,"=""ML12 6RG""",Abington - Welcome Break
+Galashiels,starbucks_eu,"=""TD1 1BY""",Galashiels - Stirling St DT
+Motherwell,starbucks_eu,"=""ML1 2NT""",Motherwell - Craigneuk Street
+Hamilton,starbucks_eu,"=""ML3 6AD""",Hamilton - Palace Grounds RP D
+Hamilton,starbucks_eu,"=""ML3 0DF""",Hamilton-Hamilton RP DT
+Airdrie,starbucks_eu,"=""ML6 8AG""",Airdrie-Carlisle Road-DT
+East   Kilbride,starbucks_eu,"=""G75 1LL East Kilbride""",East Kilbride Shopping Centre
+Coatbridge,starbucks_eu,"=""ML5 3SQ""",Coatbridge-Coatbank Way DT
+Bathgate,starbucks_eu,"=""EH47 0HT""",Bathgate - Heartlands DT
+Bathgate,starbucks_eu,"=""EH54 7XN""",Bathgate Whitburn Road DT
+Livingsston,starbucks_eu,"=""EH54 6GA""",Livingston - Almondvale RP DT
+Livingston,starbucks_eu,"=""EH54 6HS""",Livingston Designer Outlet
+Edinburgh,starbucks_eu,"=""EH20 9PW""",Edinburgh - Straiton Retail Pa
+Edinburgh,starbucks_eu,"=""EH22 3FU""",Dalkeith - Bonnyrigg Rd DT
+Gretna,starbucks_eu,"=""DG16 5GG""",Gretna-Caledonia Park
+Dumfries,starbucks_eu,"=""DG16 5HQ""",Gretna Green - Welcome Break
+Dumfries,starbucks_eu,"=""DG1 3SE""",Dumfries - Annan Road
+Dumfries,starbucks_eu,"=""DG1 2BA""",Dumfries - High Street
+Argyll and Bute,swarco_e_connect,unknown,unknown
+Angus,swarco_e_connect,unknown,unknown
+Edinburgh,swarco_e_connect,unknown,unknown
+Fife,swarco_e_connect,unknown,unknown
+Glasgow City,swarco_e_connect,unknown,unknown
+Midlothian,swarco_e_connect,unknown,unknown
+North Ayrshire,swarco_e_connect,unknown,unknown
+Highland,swarco_e_connect,unknown,unknown
+East Dunbartonshire,swarco_e_connect,unknown,unknown
+South Lanarkshire,swarco_e_connect,unknown,unknown
+Aberdeen City,swarco_e_connect,unknown,unknown
+Moray,swarco_e_connect,unknown,unknown
+East Ayrshire,swarco_e_connect,unknown,unknown
+Eilean Siar,swarco_e_connect,unknown,unknown
+Falkirk,the_range,"=""FK1 1LW""",The Range: Falkirk
+North Lanarkshire,toolstation,"=""ML2 0EG""",Wishaw
+Stirling,toolstation,"=""FK7 7UU""",Stirling
+Perth and Kinross,toolstation,"=""PH1 3TT""",Perth
+Renfrewshire,toolstation,"=""PA3 1QN""",Paisley
+Angus,toolstation,"=""DD10 9BD""",Montrose
+West Lothian,toolstation,"=""EH54 5FD""",Livingston
+West Lothian,toolstation,"=""EH49 7SF""",Linlithgow
+Fife,toolstation,"=""KY2 5DH""",Kirkcaldy
+East Ayrshire,toolstation,"=""KA1 4AZ""",Kilmarnock
+North Ayrshire,toolstation,"=""KA11 4HP""",Irvine
+Highland,toolstation,"=""IV1 1SN""",Inverness
+The Scottish Borders,toolstation,"=""TD9 8RJ""",Hawick
+East Lothian,toolstation,"=""EH41 4BD""",Haddington
+Inverclyde,toolstation,"=""PA15 1HB""",Greenock
+Fife,toolstation,"=""KY7 6GH""",Glenrothes
+East Renfrewshire,toolstation,"=""G41 4AZ""",Glasgow Shawlands
+Glasgow City,toolstation,"=""G22 5HT""",Glasgow Possilpark
+South Lanarkshire,toolstation,"=""G40 2UB""",Glasgow Parkhead
+Glasgow City,toolstation,"=""G5 8RR""",Glasgow Kinning Park North
+East Dunbartonshire,toolstation,"=""G13 1EU""",Glasgow Anniesland
+Aberdeenshire,toolstation,"=""AB43 9TA""",Fraserburgh
+Highland,toolstation,"=""PH33 6RU""",Fort William
+Falkirk,toolstation,"=""FK2 9EG""",Falkirk
+Moray,toolstation,"=""IV30 6YQ""",Elgin
+Edinburgh,toolstation,"=""EH11 4HD""",Edinburgh Sighthill
+West Lothian,toolstation,"=""EH15 1TB""",Edinburgh Seafield
+Midlothian,toolstation,"=""EH15 3HS""",Edinburgh Newcraighall
+Midlothian,toolstation,"=""EH20 9QH""",Edinburgh Loanhead
+South Lanarkshire,toolstation,"=""G75 0GZ""",East Kilbride
+Fife,toolstation,"=""KY11 8UX""",Dunfermline
+Dundee City,toolstation,"=""DD2 3NU""",Dundee
+Dumfries and Galloway,toolstation,"=""DG2 0NU""",Dumfries
+West Dunbartonshire,toolstation,"=""G82 2RE""",Dumbarton
+East Renfrewshire,toolstation,"=""G53 7RH""",Darnley
+North Lanarkshire,toolstation,"=""G68 0LW""",Cumbernauld
+North Lanarkshire,toolstation,"=""ML5 4EF""",Coatbridge
+North Lanarkshire,toolstation,"=""ML4 3LU""",Bellshill
+West Lothian,toolstation,"=""EH48 2FY""",Bathgate
+South Ayrshire,toolstation,"=""KA8 9FH""",Ayr
+Angus,toolstation,"=""DD11 2NJ""",Arbroath
+Aberdeenshire,toolstation,"=""AB32 6FN""",Aberdeen Westhill
+Aberdeen City,toolstation,"=""AB23 8JW""",Aberdeen Bridge of Don
+Aberdeen City,toolstation,"=""AB12 3LH""",Aberdeen Altens
+Glasgow,travelex,"=""PA3 2ST""",Glasgow Airport – Landside Departures
+"Paisley,",travelex,"=""PA3 2ST""",Glasgow Airport Airside Departures
+Edinburgh,travelex,"=""EH12 9DN""",EDN Landside Dept Security 2nd Floor
+Aberdeen,travelex,"=""AB21 0DU""",Aberdeen Airport - Landside Departures (Check In Area)
+SUNNINGDALE,visa,"=""SL5 0EP""",unknown
+"OLTON, SOLIHULL",visa,"=""B92 7HS""",unknown
+STRANRAR,visa,"=""DG9 7RJ""",unknown
+DUMFRIES,visa,"=""DG1 1DJ""",unknown
+STRATHCLYDE,visa,"=""KA19 7AJ""",unknown
+GLASGOW,visa,"=""G1 3RS""",unknown
+EDINBURGH,visa,"=""EH1 1PE""",unknown
+CUMBERNAULD,visa,"=""G67 1NG""",unknown
+GRANGEMOUTH,visa,"=""FK3 8TY""",unknown
+ST ANDREWS,visa,"=""KY16 9PD""",unknown
+ELGIN,visa,"=""IV30 1EA""",unknown
+Falkirk,voyagecare,"=""FK1 5NF""",Treddinoch
+Aberdeen,vpz_gb,"=""AB11 5BJ""",VPZ Aberdeen
+Airdrie,vpz_gb,"=""ML6 6BU""",VPZ Airdrie
+Cambuslang,vpz_gb,"=""G72 7EN""",VPZ Cambuslang
+Coatbridge,vpz_gb,"=""ML5 3BQ""",VPZ Coatbridge
+Cowdenbeath,vpz_gb,"=""KY4 9NH""",VPZ Cowdenbeath
+Cupar,vpz_gb,"=""KY15 5HH""",VPZ Cupar
+Dumfries,vpz_gb,"=""DG1 2BD""",VPZ Dumfries
+Dundee,vpz_gb,"=""DD1 4ER""",VPZ Dundee
+Elgin,vpz_gb,"=""IV30 1AH""",VPZ Elgin
+Galashiels,vpz_gb,"=""TD1 1BN""",VPZ Galashiels
+Glasgow,vpz_gb,"=""G11 6TG""",VPZ Glasgow Partick
+Glasgow,vpz_gb,"=""G1 3RB""",VPZ Glasgow Union Street
+Grangemouth,vpz_gb,"=""FK3 8AZ""",VPZ Grangemouth
+Greenock,vpz_gb,"=""PA15 1UA""",VPZ Greenock
+Hamilton,vpz_gb,"=""ML3 7AU""",VPZ Hamilton
+Inverness,vpz_gb,"=""IV1 1DY""",VPZ Inverness
+Kilmarnock,vpz_gb,"=""KA1 1QW""",VPZ Kilmarnock
+Kirkcaldy,vpz_gb,"=""KY1 1LW""",VPZ Kirkcaldy
+Kirkintilloch,vpz_gb,"=""G66 1HW""",VPZ Kirkintilloch
+Edinburgh,vpz_gb,"=""EH7 4PF""",VPZ Leith
+Leven,vpz_gb,"=""KY8 4NF""",VPZ Leven
+West Lothian,vpz_gb,"=""EH54 6HR""",VPZ Livingston
+Dundee,vpz_gb,"=""DD2 3BZ""",VPZ Lochee
+Montrose,vpz_gb,"=""DD10 8LU""",VPZ Montrose
+Motherwell,vpz_gb,"=""ML1 1RB""",VPZ Motherwell
+Edinburgh,vpz_gb,"=""EH28 8PH""",VPZ Newbridge
+Edinburgh,vpz_gb,"=""EH8 9DT""",VPZ Nicolson Street
+Paisley,vpz_gb,"=""PA1 2YA""",VPZ Paisley
+Perth,vpz_gb,"=""PH2 8EE""",VPZ Perth
+Rutherglen,vpz_gb,"=""G73 2HF""",VPZ Rutherglen
+Glasgow,vpz_gb,"=""G2 3DH""",VPZ Sauchiehall
+Edinburgh,vpz_gb,"=""EH2 4RG""",VPZ Shandwick Place
+Stranraer,vpz_gb,"=""DG9 7RL""",VPZ Stranraer
+Dumfries and Galloway,waitrose,"=""DG16 5HQ""",Waitrose at Gretna Green Services
+Stirling,waitrose,"=""FK7 7GX""",Waitrose Stirling
+East Renfrewshire,waitrose,"=""G77 6GW""",Waitrose Newton Mearns
+Edinburgh,waitrose,"=""EH10 4AX""",Waitrose Morningside
+East Dunbartonshire,waitrose,"=""G62 6JP""",Waitrose Milngavie
+Edinburgh,waitrose,"=""EH4 1AW""",ely Bank
+Glasgow City,waitrose,"=""G12 8AU""",Waitrose Glasgow - Byres Road
+Ayr,waterstones,"=""KA7 1QR""",Waterstones Ayr
+Perth,waterstones,"=""PH1 5UX""",Waterstones Perth
+Oban,waterstones,"=""PA34 5SB""",Waterstones Oban
+Glasgow,waterstones,"=""G2 8BT""",Waterstones Glasgow - Argyle Street
+Livingston,waterstones,"=""EH54 6GS""",Waterstones Livingston
+Kirkcaldy,waterstones,"=""KY1 1JA""",Waterstones Kirkcaldy
+Inverness,waterstones,"=""IV2 3PR""",Waterstones Inverness
+Falkirk,waterstones,"=""FK1 1ED""",Waterstones Falkirk
+Elgin,waterstones,"=""IV30 1EA""",Waterstones Elgin
+Edinburgh,waterstones,"=""EH16 5PB""",Waterstones Edinburgh - Cameron Toll
+East Kilbride,waterstones,"=""G74 1LW""",Waterstones East Kilbride
+Dunfermline,waterstones,"=""KY12 7QU""",Waterstones Dunfermline
+Dundee,waterstones,"=""DD1 3DG""",Waterstones Dundee
+Dumfries,waterstones,"=""DG1 2BN""",Waterstones Dumfries
+Aviemore,waterstones,"=""PH22 1RH""",Waterstones Aviemore
+Aberdeen,waterstones,"=""AB25 1HZ""",Waterstones Aberdeen
+Stirling,waterstones,"=""FK8 2EA""",Waterstones Stirling
+St Andrews,waterstones,"=""KY16 9NX""",Waterstones St Andrews
+Stenhousemuir,well_gb,"=""FK5 3BF""",Well Pharmacy
+Glasgow,well_gb,"=""G53 6EQ""",Well Pharmacy
+Lanarkshire,well_gb,"=""ML2 7AB""",Well Pharmacy
+Inverclyde,well_gb,"=""PA15 1SR""",Well Pharmacy
+Kirkcaldy,well_gb,"=""KY1 2NA""",Well Pharmacy
+Kirckcaldy,well_gb,"=""KY2 5HT""",Well Pharmacy
+Tillicoultry,well_gb,"=""FK13 6AB""",Well Pharmacy
+Paisley,well_gb,"=""PA1 2LS""",Well Pharmacy
+Musselburgh,well_gb,"=""EH21 6JE""",Well Pharmacy
+Mauchline,well_gb,"=""KA5 5BA""",Well Pharmacy
+Larkhall,well_gb,"=""ML9 1EF""",Well Pharmacy
+Kincardine,well_gb,"=""FK10 4RJ""",Well Pharmacy
+Kelty,well_gb,"=""KY4 0AA""",Well Pharmacy
+Johnstone,well_gb,"=""PA5 8DZ""",Well Pharmacy
+Beith,well_gb,"=""KA15 2AD""",Well Pharmacy
+Ayr,well_gb,"=""KA7 1BH""",Well Pharmacy
+Alloa,well_gb,"=""FK10 1JD""",Well Pharmacy
+Thurso,well_gb,"=""KW14 8AG""",Well Pharmacy
+Renfrew,well_gb,"=""PA4 8QR""",Well Pharmacy
+Edinburgh,western_union,"=""EH7 4AH""",BM GLOBALX LIMITED
+Bellshill,western_union,"=""ML4 1RE""",BITS N PCS
+Strathclyde,western_union,"=""KA7 2HT""",EUROCHANGE MORRISONS AYR
+ASCOT,williamhill_gb,"=""SL5 7HG""",William Hill
+unknown,zizzi_gb,"=""AB11 5RG""",Aberdeen
+unknown,zizzi_gb,"=""EH2 4RA""",Edinburgh Queensferry Street
+unknown,zizzi_gb,"=""G1 3JN""",Glasgow Princes Square
+unknown,zizzi_gb,"=""G53 6QR""",Glasgow Silverburn
+unknown,zizzi_gb,"=""G12 8AA""",Glasgow West End
+unknown,zizzi_gb,"=""IV1 1HD""",Inverness
+unknown,zizzi_gb,"=""EH6 6JJ""",Leith
+unknown,zizzi_gb,"=""KY16 9QW""",St Andrews

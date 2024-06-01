@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-35293,citi,ATM Argyle-Grocery,,Argyle,MI,,US,,,,Citibank,Q857063
-4841000003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,5009 UBLY RD,ARGYLE,MI,,US,,,,United States Postal Service,Q668687
-,visa,,,ARGYLE,MI,,US,,,,,
+35293,citi,ATM Argyle-Grocery,,Argyle,MI,48410,US,,,,Citibank,Q857063
+2368,true_value_us,Argyle True Value Hardware,,Argyle,MI,48410,US,+1 989-658-8287,http://www.argyletruevalue.com,,True Value,Q7847545
+4841000003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,5009 UBLY RD,ARGYLE,MI,48410,US,,,,United States Postal Service,Q668687
+,visa,,,ARGYLE,MI,48410,US,,,,,

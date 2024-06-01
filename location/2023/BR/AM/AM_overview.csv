@@ -1,85 +1,85 @@
 City,Place Name,Zipcode,Name
-Manaus,audi,Avenida Pedro Teixeira 124 69040-000 Manaus,unknown,AC Manaus
-Manaus,bmw_group,,unknown,Braga Motors
-Manaus,indigo,,unknown,Shopping Manaus Via Norte
-MANAUS,mercedes_benz,,unknown,MARDISA AUTOMÓVEIS LTDA
-Manaus,nissan_europe,,unknown,TROPICAL MANAUS
-Manaus,pague_menos_br,,unknown,Pague Menos
-Parintins,pague_menos_br,,unknown,Pague Menos
-Itacoatiara,pague_menos_br,,unknown,Pague Menos
-Manacapuru,pague_menos_br,,unknown,Pague Menos
-Manaus,petland_us,505 Ria Para Nossa Senhora das Gracas,unknown,Vieira Alves / Manaus
-MANAUS,shell,,unknown,PORTELA AUTO POSTO LTDA
-BOCA DO ACRE,shell,,unknown,SOUZA E ONOFRE COM COMBUS LTDA ME
-HUMAITA,shell,,unknown,AUTO POSTO TCHE LTDA ME
-IRANDUBA,shell,,unknown,VENEZA AUTO POSTO LTDA  ME
-MANACAPURU,shell,,unknown,VENEZA AUTO POSTO LTDA
-MANICORE,shell,,unknown,P V COM DE DERIV PETRO
-APUI,shell,,unknown,L C NUNES EIRELI EPP
-TONANTINS,visa,,unknown,unknown
-NHAMUNDA,visa,,unknown,unknown
-PARINTINS,visa,,unknown,unknown
-BARREIRINHA,visa,,unknown,unknown
-BOA VISTA DO RAMOS,visa,,unknown,unknown
-MAUES,visa,,unknown,unknown
-URUCARA,visa,,unknown,unknown
-SAO SEBASTIAO DO UATUMA,visa,,unknown,unknown
-ITAPIRANGA,visa,,unknown,unknown
-URUCURITUBA,visa,,unknown,unknown
-SILVES,visa,,unknown,unknown
-ITACOATIARA,visa,,unknown,unknown
-NOVA OLINDA DO NORTE,visa,,unknown,unknown
-AUTAZES,visa,,unknown,unknown
-CAREIRO DA VARZEA,visa,,unknown,unknown
-BORBA,visa,,unknown,unknown
-RIO PRETO DA EVA,visa,,unknown,unknown
-MANAUS,visa,,unknown,unknown
-PRESIDENTE FIGUEIREDO,visa,,unknown,unknown
-CAREIRO,visa,,unknown,unknown
-IRANDUBA,visa,,unknown,unknown
-APUI,visa,,unknown,unknown
-NOVO ARIPUANA,visa,,unknown,unknown
-MANAQUIRI,visa,,unknown,unknown
-MANACAPURU,visa,,unknown,unknown
-NOVO AIRAO,visa,,unknown,unknown
-CAAPIRANGA,visa,,unknown,unknown
-BERURI,visa,,unknown,unknown
-MANICORE,visa,,unknown,unknown
-ANAMA,visa,,unknown,unknown
-ANORI,visa,,unknown,unknown
-CODAJAS,visa,,unknown,unknown
-BARCELOS,visa,,unknown,unknown
-COARI,visa,,unknown,unknown
-HUMAITA,visa,,unknown,unknown
-TAPAUA,visa,,unknown,unknown
-CANUTAMA,visa,,unknown,unknown
-TEFE,visa,,unknown,unknown
-ALVARAES,visa,,unknown,unknown
-LABREA,visa,,unknown,unknown
-SANTA ISABEL DO RIO NEGRO,visa,,unknown,unknown
-MARAA,visa,,unknown,unknown
-UARINI,visa,,unknown,unknown
-FONTE BOA,visa,,unknown,unknown
-JURUA,visa,,unknown,unknown
-JUTAI,visa,,unknown,unknown
-CARAUARI,visa,,unknown,unknown
-JAPURA,visa,,unknown,unknown
-SAO GABRIEL DA CACHOEIRA,visa,,unknown,unknown
-PAUINI,visa,,unknown,unknown
-BOCA DO ACRE,visa,,unknown,unknown
-SANTO ANTONIO DO ICA,visa,,unknown,unknown
-AMATURA,visa,,unknown,unknown
-ITAMARATI,visa,,unknown,unknown
-SAO PAULO DE OLIVENCA,visa,,unknown,unknown
-TABATINGA,visa,,unknown,unknown
-EIRUNEPE,visa,,unknown,unknown
-BENJAMIN CONSTANT,visa,,unknown,unknown
-ENVIRA,visa,,unknown,unknown
-ATALAIA DO NORTE,visa,,unknown,unknown
-IPIXUNA,visa,,unknown,unknown
-GUAJARA,visa,,unknown,unknown
-Manaus,western_union,,unknown,T S CAMBIO
-Tabatinga,western_union,,unknown,VIAGENS SOLIMOES
-Humaita,western_union,,unknown,GAZIN 358 HUMAITA
-Labrea,western_union,,unknown,GAZIN FILIAL 297
-Boca Do Acre,western_union,,unknown,GAZIN 235 BOCA DO ACRE
+Manaus,audi,"=""69040-000""",AC Manaus
+Manaus,bmw_group,"=""69053-000""",Braga Motors
+Manaus,indigo,"=""69093-149""",Shopping Manaus Via Norte
+MANAUS,mercedes_benz,"=""69053-355""",MARDISA AUTOMÓVEIS LTDA
+Manaus,nissan_europe,"=""69058-795""",TROPICAL MANAUS
+Manaus,pague_menos_br,"=""69050010""",Pague Menos
+Parintins,pague_menos_br,"=""69151000""",Pague Menos
+Itacoatiara,pague_menos_br,"=""69100003""",Pague Menos
+Manacapuru,pague_menos_br,"=""69400000""",Pague Menos
+Manaus,petland_us,unknown,Vieira Alves / Manaus
+MANAUS,shell,unknown,PORTELA AUTO POSTO LTDA
+BOCA DO ACRE,shell,unknown,SOUZA E ONOFRE COM COMBUS LTDA ME
+HUMAITA,shell,unknown,AUTO POSTO TCHE LTDA ME
+IRANDUBA,shell,unknown,VENEZA AUTO POSTO LTDA  ME
+MANACAPURU,shell,unknown,VENEZA AUTO POSTO LTDA
+MANICORE,shell,unknown,P V COM DE DERIV PETRO
+APUI,shell,unknown,L C NUNES EIRELI EPP
+TONANTINS,visa,"=""69685000""",unknown
+NHAMUNDA,visa,"=""69140000""",unknown
+PARINTINS,visa,"=""69151270""",unknown
+BARREIRINHA,visa,"=""69160000""",unknown
+BOA VISTA DO RAMOS,visa,"=""69195000""",unknown
+MAUES,visa,"=""69190000""",unknown
+URUCARA,visa,"=""69130000""",unknown
+SAO SEBASTIAO DO UATUMA,visa,"=""69135000""",unknown
+ITAPIRANGA,visa,"=""69120000""",unknown
+URUCURITUBA,visa,"=""69180000""",unknown
+SILVES,visa,"=""69110000""",unknown
+ITACOATIARA,visa,"=""69100902""",unknown
+NOVA OLINDA DO NORTE,visa,"=""69230000""",unknown
+AUTAZES,visa,"=""69240000""",unknown
+CAREIRO DA VARZEA,visa,"=""69255000""",unknown
+BORBA,visa,"=""69200000""",unknown
+RIO PRETO DA EVA,visa,"=""69117000""",unknown
+MANAUS,visa,"=""69037-000""",unknown
+PRESIDENTE FIGUEIREDO,visa,"=""69735000""",unknown
+CAREIRO,visa,"=""69250000""",unknown
+IRANDUBA,visa,"=""69415-000""",unknown
+APUI,visa,"=""69265000""",unknown
+NOVO ARIPUANA,visa,"=""69260000""",unknown
+MANAQUIRI,visa,"=""69435000""",unknown
+MANACAPURU,visa,"=""69400-260""",unknown
+NOVO AIRAO,visa,"=""69730000""",unknown
+CAAPIRANGA,visa,"=""69425000""",unknown
+BERURI,visa,"=""69430000""",unknown
+MANICORE,visa,"=""69280000""",unknown
+ANAMA,visa,"=""69445000""",unknown
+ANORI,visa,"=""69440000""",unknown
+CODAJAS,visa,"=""69450000""",unknown
+BARCELOS,visa,"=""69700000""",unknown
+COARI,visa,"=""69460000""",unknown
+HUMAITA,visa,"=""69800-000""",unknown
+TAPAUA,visa,"=""69480000""",unknown
+CANUTAMA,visa,"=""69820000""",unknown
+TEFE,visa,"=""69470000""",unknown
+ALVARAES,visa,"=""69475000""",unknown
+LABREA,visa,"=""69830000""",unknown
+SANTA ISABEL DO RIO NEGRO,visa,"=""69740000""",unknown
+MARAA,visa,"=""69490-000""",unknown
+UARINI,visa,"=""69485000""",unknown
+FONTE BOA,visa,"=""69670000""",unknown
+JURUA,visa,"=""69520000""",unknown
+JUTAI,visa,"=""69660000""",unknown
+CARAUARI,visa,"=""69500000""",unknown
+JAPURA,visa,"=""69495000""",unknown
+SAO GABRIEL DA CACHOEIRA,visa,"=""69750000""",unknown
+PAUINI,visa,"=""69860000""",unknown
+BOCA DO ACRE,visa,"=""69850000""",unknown
+SANTO ANTONIO DO ICA,visa,"=""69680000""",unknown
+AMATURA,visa,"=""69620000""",unknown
+ITAMARATI,visa,"=""69510000""",unknown
+SAO PAULO DE OLIVENCA,visa,"=""69600000""",unknown
+TABATINGA,visa,"=""69640-000""",unknown
+EIRUNEPE,visa,"=""69880000""",unknown
+BENJAMIN CONSTANT,visa,"=""69630000""",unknown
+ENVIRA,visa,"=""69870000""",unknown
+ATALAIA DO NORTE,visa,"=""69650000""",unknown
+IPIXUNA,visa,"=""69890000""",unknown
+GUAJARA,visa,"=""69895000""",unknown
+Manaus,western_union,"=""69060-020""",T S CAMBIO
+Tabatinga,western_union,"=""69640-000""",VIAGENS SOLIMOES
+Humaita,western_union,"=""69800-000""",GAZIN 358 HUMAITA
+Labrea,western_union,"=""69830-000""",GAZIN FILIAL 297
+Boca Do Acre,western_union,"=""68850-000""",GAZIN 235 BOCA DO ACRE

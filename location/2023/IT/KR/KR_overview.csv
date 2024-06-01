@@ -1,73 +1,73 @@
 City,Place Name,Zipcode,Name
-Crotone,avis,,unknown,Avis Italy Crotone
-unknown,conad_it,Via Ilice 28 88841 ISOLA DI CAPO RIZZUTO,unknown,Conad
-unknown,conad_it,VIA REAZIO 35 88838 MESORACA,unknown,Conad City
-unknown,conad_it,Via Barcellona 3 88842 CUTRO,unknown,Conad City
-unknown,conad_it,VIA ALDO MORO 34 88837 PETILIA POLICASTRO,unknown,Conad City
-unknown,conad_it,VIA PURGATORIO 2 88835 ROCCABERNARDA,unknown,Conad City
-unknown,conad_it,VIA A.DE GASPERI 14 88831 SCANDALE,unknown,Conad City
-unknown,conad_it,VIA G. DA FIORE 29 88900 CROTONE,unknown,Conad
-unknown,conad_it,VIA LEONARDO GALLUCCI 54 88900 CROTONE,unknown,Conad
-unknown,conad_it,VIA TITO MINNITI 55 88900 CROTONE,unknown,Conad City
-unknown,conad_it,S.S. 106 LOC.PASSOVECCHIO snc 88900 CROTONE,unknown,Conad
-unknown,conad_it,VIA MATTEOTTI 32 88824 BELVEDERE DI SPINELLO,unknown,Conad City
-unknown,conad_it,VIA SETTEPORTE SNC 88821 ROCCA DI NETO,unknown,Conad
-unknown,conad_it,Viale Aldo Moro 126 88821 ROCCA DI NETO,unknown,Conad City
-unknown,conad_it,VIA MARCONI 82 88825 SAVELLI,unknown,Conad
-unknown,conad_it,VIA ROMA 40 88822 CASABONA,unknown,Conad
-unknown,conad_it,VIA CLAUDINO CREA 51 88070 MELISSA,unknown,Conad
-unknown,conad_it,Via Roma 267 88811 CIRO' MARINA,unknown,Conad
-unknown,conad_it,VIA P.TOGLIATTI SNC 88811 CIRO' MARINA,unknown,Conad
-unknown,conad_it,Corso Garibaldi 106 88812 CRUCOLI,unknown,Conad City
-Crotone,gamestop_it,,unknown,CROTONE
-Crotone,giunti_al_punto_it,Via Avogadro 2-4 Loc. Passovecchio c/o Centro Commerciale Le Spighe 88900 Crotone KR,unknown,Libreria Giunti al Punto Crotone
-PETILIA POLICASTRO,moneygram,,unknown,PRATICHE AUTO EXPRESS
-MESORACA,moneygram,,unknown,QUI POSTE - SCHIPANI
-CROTONE,moneygram,,unknown,GLOBAL SERVICES
-CROTONE,petit_bateau,,unknown,PIPERITA PATTI
-STRONGOLI,q8_italia,,unknown,Q8
-PETILIA POLICASTRO,q8_italia,,unknown,Q8
-VERZINO,q8_italia,,unknown,Q8
-CRUCOLI,q8_italia,,unknown,Q8 Easy
-CIRO' MARINA,q8_italia,,unknown,Q8
-CACCURI,q8_italia,,unknown,Q8
-CROTONE,q8_italia,,unknown,Q8
-San Giovanni Rotondo,tigota_it,,unknown,Tigotà
-Savignano sul Rubicone,tigota_it,,unknown,Tigotà
-LE CASTELLA,visa,,unknown,unknown
-ISOLA DI CAPO RIZZUTO,visa,,unknown,unknown
-MESORACA,visa,,unknown,unknown
-CUTRO,visa,,unknown,unknown
-PETILIA POLICASTRO,visa,,unknown,unknown
-COTRONEI,visa,,unknown,unknown
-ROCCABERNARDA,visa,,unknown,unknown
-PAPANICE,visa,,unknown,unknown
-CROTONE,visa,,unknown,unknown
-SCANDALE,visa,,unknown,unknown
-SANTA SEVERINA,visa,,unknown,unknown
-CACCURI,visa,,unknown,unknown
-CERENZIA,visa,,unknown,unknown
-BELVEDERE DI SPINELLO,visa,,unknown,unknown
-CASTELSILANO,visa,,unknown,unknown
-ROCCA DI NETO,visa,,unknown,unknown
-SAVELLI,visa,,unknown,unknown
-CASABONA,visa,,unknown,unknown
-MARINA DI STRONGOLI,visa,,unknown,unknown
-STRONGOLI,visa,,unknown,unknown
-SAN NICOLA DELL'ALTO,visa,,unknown,unknown
-MELISSA,visa,,unknown,unknown
-TORRE MELISSA,visa,,unknown,unknown
-CRUCOLI TORRETTA,visa,,unknown,unknown
-CIRO',visa,,unknown,unknown
-CIRO' MARINA,visa,,unknown,unknown
-Cotronei,western_union,,unknown,PULERA LEONARDO
-Isola Di Capo Rizzuto,western_union,,unknown,THIAM FATIM
-Petilia Policastro,western_union,,unknown,PICIARO S A S DI MILETTA ROBERTA
-Mesoraca,western_union,,unknown,CURCIO PATRIZIA
-Cutro,western_union,,unknown,ARCURI GIUSEPPE
-San Mauro Marchesato,western_union,,unknown,TABACCHI DI BARCA SALVATORE
-Savelli,western_union,,unknown,EDICOLA AND NON SOLO DI PONTIERI SAN
-Belvedere Di Spinello,western_union,,unknown,IAPELLA FRANCESCO
-Crotone,western_union,,unknown,CRD SRL
-Strongoli,western_union,,unknown,CRD SRL II PV
-Ciro Marina,western_union,,unknown,JONICA TRAVEL DI PERISSINOTTO ANGELO C S
+Crotone,avis,"=""88900""",Avis Italy Crotone
+unknown,conad_it,"=""88841""",Conad
+unknown,conad_it,"=""88838""",Conad City
+unknown,conad_it,"=""88842""",Conad City
+unknown,conad_it,"=""88837""",Conad City
+unknown,conad_it,"=""88835""",Conad City
+unknown,conad_it,"=""88831""",Conad City
+unknown,conad_it,"=""88900""",Conad
+unknown,conad_it,"=""88900""",Conad
+unknown,conad_it,"=""88900""",Conad City
+unknown,conad_it,"=""88900""",Conad
+unknown,conad_it,"=""88824""",Conad City
+unknown,conad_it,"=""88821""",Conad
+unknown,conad_it,"=""88821""",Conad City
+unknown,conad_it,"=""88825""",Conad
+unknown,conad_it,"=""88822""",Conad
+unknown,conad_it,"=""88070""",Conad
+unknown,conad_it,"=""88811""",Conad
+unknown,conad_it,"=""88811""",Conad
+unknown,conad_it,"=""88812""",Conad City
+Crotone,gamestop_it,"=""88900""",CROTONE
+Crotone,giunti_al_punto_it,"=""88900""",Libreria Giunti al Punto Crotone
+PETILIA POLICASTRO,moneygram,"=""88837""",PRATICHE AUTO EXPRESS
+MESORACA,moneygram,"=""88838""",QUI POSTE - SCHIPANI
+CROTONE,moneygram,"=""88900""",GLOBAL SERVICES
+CROTONE,petit_bateau,"=""88900""",PIPERITA PATTI
+STRONGOLI,q8_italia,"=""88816""",Q8
+PETILIA POLICASTRO,q8_italia,"=""88837""",Q8
+VERZINO,q8_italia,"=""88819""",Q8
+CRUCOLI,q8_italia,"=""88812""",Q8 Easy
+CIRO' MARINA,q8_italia,"=""88811""",Q8
+CACCURI,q8_italia,"=""88833""",Q8
+CROTONE,q8_italia,"=""88900""",Q8
+San Giovanni Rotondo,tigota_it,"=""71013""",Tigotà
+Savignano sul Rubicone,tigota_it,"=""47039""",Tigotà
+LE CASTELLA,visa,"=""88841""",unknown
+ISOLA DI CAPO RIZZUTO,visa,"=""88841""",unknown
+MESORACA,visa,"=""88838""",unknown
+CUTRO,visa,"=""88842""",unknown
+PETILIA POLICASTRO,visa,"=""88837""",unknown
+COTRONEI,visa,"=""88836""",unknown
+ROCCABERNARDA,visa,"=""88835""",unknown
+PAPANICE,visa,"=""88900""",unknown
+CROTONE,visa,"=""88074""",unknown
+SCANDALE,visa,"=""88831""",unknown
+SANTA SEVERINA,visa,"=""88832""",unknown
+CACCURI,visa,"=""88833""",unknown
+CERENZIA,visa,"=""88833""",unknown
+BELVEDERE DI SPINELLO,visa,"=""88824""",unknown
+CASTELSILANO,visa,"=""88834""",unknown
+ROCCA DI NETO,visa,"=""88821""",unknown
+SAVELLI,visa,"=""88825""",unknown
+CASABONA,visa,"=""88822""",unknown
+MARINA DI STRONGOLI,visa,"=""88815""",unknown
+STRONGOLI,visa,"=""88816""",unknown
+SAN NICOLA DELL'ALTO,visa,"=""88817""",unknown
+MELISSA,visa,"=""88814""",unknown
+TORRE MELISSA,visa,"=""88814""",unknown
+CRUCOLI TORRETTA,visa,"=""88812""",unknown
+CIRO',visa,"=""88813""",unknown
+CIRO' MARINA,visa,"=""88811""",unknown
+Cotronei,western_union,"=""88836""",PULERA LEONARDO
+Isola Di Capo Rizzuto,western_union,"=""88841""",THIAM FATIM
+Petilia Policastro,western_union,"=""88837""",PICIARO S A S DI MILETTA ROBERTA
+Mesoraca,western_union,"=""88838""",CURCIO PATRIZIA
+Cutro,western_union,"=""88070""",ARCURI GIUSEPPE
+San Mauro Marchesato,western_union,"=""88831""",TABACCHI DI BARCA SALVATORE
+Savelli,western_union,"=""88825""",EDICOLA AND NON SOLO DI PONTIERI SAN
+Belvedere Di Spinello,western_union,"=""88824""",IAPELLA FRANCESCO
+Crotone,western_union,"=""88900""",CRD SRL
+Strongoli,western_union,"=""88816""",CRD SRL II PV
+Ciro Marina,western_union,"=""88811""",JONICA TRAVEL DI PERISSINOTTO ANGELO C S

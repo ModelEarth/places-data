@@ -1,136 +1,136 @@
 City,Place Name,Zipcode,Name
-St. Moritz,bmw_group,,unknown,Emil Frey AG St. Moritz
-Chur,bmw_group,,unknown,Alpina Chur AG
-Davos Dorf,bmw_group,,unknown,Nino Unold AG
-Maienfeld,bmw_group,,unknown,Moto Graubünden AG
-Ilanz,bmw_group,,unknown,Auto Derungs AG
-Chur,deichmann,,unknown,DOSENBACH Filiale Chur Bahnhofplatz 7
-Landquart,hugo_boss,,unknown,BOSS Outlet
-Grancia,lovisa,,unknown,Lovisa
-Samedan,mercedes_benz,,unknown,Airport-Garage Geronimi SA
-Davos Wolfgang,mercedes_benz,,unknown,Procar Davos AG
-Pontresina,mercedes_benz,,unknown,Montebello Service AG
-Chur,mercedes_benz,,unknown,Ring Garage SAGA AG
-Maienfeld,mercedes_benz,,unknown,Garage Gut AG
-Landquart,nike,,unknown,Nike Factory Store Landquart
-Frauenfeld,nissan_europe,,unknown,Hutter Auto Thomi AG
-STAMPA,shell,,unknown,SHELL STAMPA
-ST. MORITZ,shell,,unknown,SHELL ST. MORITZ
-SAMEDAN,shell,,unknown,SHELL PUNT MURAGL.
-SUFERS,shell,,unknown,TANKSTELLE SUFERS.
-THUSIS,shell,,unknown,MOVERI THUSIS
-CAMPOCOLOGNO,shell,,unknown,SHELL CAMPOCOLOGNO
-ILANZ,shell,,unknown,GARAGE SPESCHA AG.
-CHUR,shell,,unknown,MIGROL SERVICE CHUR.
-DAVOS WOLFGANG,shell,,unknown,KESSLER BETRIEBE AG
-TRUN,shell,,unknown,MAZZETTA GARASCHA TOEDI SA.
-LANDQUART,shell,,unknown,SHELL GANDA.
-SAMNAUN DORF,shell,,unknown,INTERZEGG AG.
-SAMNAUN-COMPATSCH,shell,,unknown,DENOTH HANDELS AG.
-unknown,skoda,,unknown,Thöni AG
-Landquart,subway,,unknown,Subway
-Chur,subway,,unknown,Subway
-SAMEDAN,visa,,unknown,unknown
-ROVEREDO,visa,,unknown,unknown
-ROVEREDO GR,visa,,unknown,unknown
-GRONO,visa,,unknown,unknown
-LOSTALLO,visa,,unknown,unknown
-CAMPOCOLOGNO,visa,,unknown,unknown
-CASTASEGNA,visa,,unknown,unknown
-MESOCCO,visa,,unknown,unknown
-VICOSOPRANO,visa,,unknown,unknown
-SAN BERNARDINO,visa,,unknown,unknown
-LI CURT,visa,,unknown,unknown
-POSCHIAVO,visa,,unknown,unknown
-SILS-MARIA,visa,,unknown,unknown
-SILVAPLANA,visa,,unknown,unknown
-SPLUEGEN,visa,,unknown,unknown
-ST. MORITZ,visa,,unknown,unknown
-ST. MORITZ BAD,visa,,unknown,unknown
-ST.MORITZ,visa,,unknown,unknown
-PONTRESINA,visa,,unknown,unknown
-POLTRESINA,visa,,unknown,unknown
-SEDRUN,visa,,unknown,unknown
-VALS,visa,,unknown,unknown
-CELERINA,visa,,unknown,unknown
-CELERINA SCHLARIGNA,visa,,unknown,unknown
-ANDEER,visa,,unknown,unknown
-DISENTIS MUSTER,visa,,unknown,unknown
-DISENTIS/MUSTER,visa,,unknown,unknown
-SAVOGNIN,visa,,unknown,unknown
-SUMVITG,visa,,unknown,unknown
-LA PUNT CHAMUES CH,visa,,unknown,unknown
-TRUN,visa,,unknown,unknown
-VELLA,visa,,unknown,unknown
-TIEFENCASTEL,visa,,unknown,unknown
-ZUOZ,visa,,unknown,unknown
-THUSIS,visa,,unknown,unknown
-OBERSAXEN,visa,,unknown,unknown
-OBERSAXEN MEIERHOF,visa,,unknown,unknown
-OBERSAXEN AFFEIER,visa,,unknown,unknown
-SEEWIS DORF,visa,,unknown,unknown
-SCHIERS,visa,,unknown,unknown
-BREIL BRIGELS,visa,,unknown,unknown
-BRIGELS,visa,,unknown,unknown
-CAZIS,visa,,unknown,unknown
-ILANZ,visa,,unknown,unknown
-LENZERHEIDE,visa,,unknown,unknown
-LENZERHEIDE/LAI,visa,,unknown,unknown
-LENZERHEIDE LAI,visa,,unknown,unknown
-VALCHAVA,visa,,unknown,unknown
-VALBELLA,visa,,unknown,unknown
-STA. MARIA I. M.,visa,,unknown,unknown
-STA. MARIA IM MUENSTERTAL,visa,,unknown,unknown
-FALERA,visa,,unknown,unknown
-LAAX,visa,,unknown,unknown
-LAAX DORF,visa,,unknown,unknown
-PARPAN,visa,,unknown,unknown
-MUESTAIR,visa,,unknown,unknown
-RHAEZUENS,visa,,unknown,unknown
-CHURWALDEN,visa,,unknown,unknown
-LAAX GR 2,visa,,unknown,unknown
-FLIMS WALDHAUS,visa,,unknown,unknown
-ZERNEZ,visa,,unknown,unknown
-BONADUZ,visa,,unknown,unknown
-FLIMS,visa,,unknown,unknown
-FLIMS DORF,visa,,unknown,unknown
-AROSA,visa,,unknown,unknown
-DOMAT EMS,visa,,unknown,unknown
-DOMAT/EMS,visa,,unknown,unknown
-SUSCH,visa,,unknown,unknown
-FELSBERG,visa,,unknown,unknown
-DAVOS PLATZ,visa,,unknown,unknown
-DAVOS-PLATZ,visa,,unknown,unknown
-CHUR,visa,,unknown,unknown
-COIRA,visa,,unknown,unknown
-DAVOS,visa,,unknown,unknown
-DAVOS DORF,visa,,unknown,unknown
-CHUR WIESENTAL,visa,,unknown,unknown
-ARDEZ,visa,,unknown,unknown
-TRIMMIS,visa,,unknown,unknown
-SCUOL,visa,,unknown,unknown
-KLOSTERS,visa,,unknown,unknown
-UNTERVAZ,visa,,unknown,unknown
-ZIZERS,visa,,unknown,unknown
-SENT,visa,,unknown,unknown
-IGIS,visa,,unknown,unknown
-KUEBLIS,visa,,unknown,unknown
-JENAZ,visa,,unknown,unknown
-LANDQUART,visa,,unknown,unknown
-PANY,visa,,unknown,unknown
-GRUESCH,visa,,unknown,unknown
-MALANS,visa,,unknown,unknown
-MAIENFELD,visa,,unknown,unknown
-SAMNAUN DORF,visa,,unknown,unknown
-Pontresina,western_union,,unknown,RHB
-Samedan,western_union,,unknown,RHB
-Ilanz,western_union,,unknown,RHB
-Thusis,western_union,,unknown,RHB
-St Moritz,western_union,,unknown,RHB
-Domat Ems,western_union,,unknown,RHB
-Arosa,western_union,,unknown,RHB
-Chur,western_union,,unknown,ALL4ME.CH GMBH
-Davos,western_union,,unknown,RHB
-Klosters,western_union,,unknown,RHB
-Scuol Tarasp,western_union,,unknown,RHB
-Schiers,western_union,,unknown,RHB
+St. Moritz,bmw_group,"=""7500""",Emil Frey AG St. Moritz
+Chur,bmw_group,"=""7007""",Alpina Chur AG
+Davos Dorf,bmw_group,"=""7260""",Nino Unold AG
+Maienfeld,bmw_group,"=""7304""",Moto Graubünden AG
+Ilanz,bmw_group,"=""7130""",Auto Derungs AG
+Chur,deichmann,"=""7000""",DOSENBACH Filiale Chur Bahnhofplatz 7
+Landquart,hugo_boss,"=""7302""",BOSS Outlet
+Grancia,lovisa,"=""6916""",Lovisa
+Samedan,mercedes_benz,"=""7503""",Airport-Garage Geronimi SA
+Davos Wolfgang,mercedes_benz,"=""7265""",Procar Davos AG
+Pontresina,mercedes_benz,"=""7504""",Montebello Service AG
+Chur,mercedes_benz,"=""7007""",Ring Garage SAGA AG
+Maienfeld,mercedes_benz,"=""7304""",Garage Gut AG
+Landquart,nike,"=""7205""",Nike Factory Store Landquart
+Frauenfeld,nissan_europe,"=""8503""",Hutter Auto Thomi AG
+STAMPA,shell,"=""7605""",SHELL STAMPA
+ST. MORITZ,shell,"=""7500""",SHELL ST. MORITZ
+SAMEDAN,shell,"=""7503""",SHELL PUNT MURAGL.
+SUFERS,shell,"=""7434""",TANKSTELLE SUFERS.
+THUSIS,shell,"=""7430""",MOVERI THUSIS
+CAMPOCOLOGNO,shell,"=""7744""",SHELL CAMPOCOLOGNO
+ILANZ,shell,"=""7130""",GARAGE SPESCHA AG.
+CHUR,shell,"=""7000""",MIGROL SERVICE CHUR.
+DAVOS WOLFGANG,shell,"=""7265""",KESSLER BETRIEBE AG
+TRUN,shell,"=""7166""",MAZZETTA GARASCHA TOEDI SA.
+LANDQUART,shell,"=""7302""",SHELL GANDA.
+SAMNAUN DORF,shell,"=""7563""",INTERZEGG AG.
+SAMNAUN-COMPATSCH,shell,"=""7562""",DENOTH HANDELS AG.
+unknown,skoda,"=""7130""",Thöni AG
+Landquart,subway,"=""7302""",Subway
+Chur,subway,"=""7000""",Subway
+SAMEDAN,visa,"=""7503""",unknown
+ROVEREDO,visa,"=""6535""",unknown
+ROVEREDO GR,visa,"=""6535""",unknown
+GRONO,visa,"=""6537""",unknown
+LOSTALLO,visa,"=""6558""",unknown
+CAMPOCOLOGNO,visa,"=""7744""",unknown
+CASTASEGNA,visa,"=""7608""",unknown
+MESOCCO,visa,"=""6563""",unknown
+VICOSOPRANO,visa,"=""7603""",unknown
+SAN BERNARDINO,visa,"=""6565""",unknown
+LI CURT,visa,"=""7745""",unknown
+POSCHIAVO,visa,"=""7742""",unknown
+SILS-MARIA,visa,"=""7515""",unknown
+SILVAPLANA,visa,"=""7513""",unknown
+SPLUEGEN,visa,"=""7435""",unknown
+ST. MORITZ,visa,"=""7500""",unknown
+ST. MORITZ BAD,visa,"=""7500""",unknown
+ST.MORITZ,visa,"=""7500""",unknown
+PONTRESINA,visa,"=""7504""",unknown
+POLTRESINA,visa,"=""7504""",unknown
+SEDRUN,visa,"=""7188""",unknown
+VALS,visa,"=""7132""",unknown
+CELERINA,visa,"=""7505""",unknown
+CELERINA SCHLARIGNA,visa,"=""7505""",unknown
+ANDEER,visa,"=""7440""",unknown
+DISENTIS MUSTER,visa,"=""7180""",unknown
+DISENTIS/MUSTER,visa,"=""7180""",unknown
+SAVOGNIN,visa,"=""7460""",unknown
+SUMVITG,visa,"=""7175""",unknown
+LA PUNT CHAMUES CH,visa,"=""7522""",unknown
+TRUN,visa,"=""7166""",unknown
+VELLA,visa,"=""7144""",unknown
+TIEFENCASTEL,visa,"=""7450""",unknown
+ZUOZ,visa,"=""7524""",unknown
+THUSIS,visa,"=""7430""",unknown
+OBERSAXEN,visa,"=""7134""",unknown
+OBERSAXEN MEIERHOF,visa,"=""7134""",unknown
+OBERSAXEN AFFEIER,visa,"=""7133""",unknown
+SEEWIS DORF,visa,"=""7212""",unknown
+SCHIERS,visa,"=""7220""",unknown
+BREIL BRIGELS,visa,"=""7165""",unknown
+BRIGELS,visa,"=""7165""",unknown
+CAZIS,visa,"=""7408""",unknown
+ILANZ,visa,"=""7130""",unknown
+LENZERHEIDE,visa,"=""7078""",unknown
+LENZERHEIDE/LAI,visa,"=""7078""",unknown
+LENZERHEIDE LAI,visa,"=""7078""",unknown
+VALCHAVA,visa,"=""7535""",unknown
+VALBELLA,visa,"=""7077""",unknown
+STA. MARIA I. M.,visa,"=""7536""",unknown
+STA. MARIA IM MUENSTERTAL,visa,"=""7536""",unknown
+FALERA,visa,"=""7153""",unknown
+LAAX,visa,"=""7031""",unknown
+LAAX DORF,visa,"=""7031""",unknown
+PARPAN,visa,"=""7076""",unknown
+MUESTAIR,visa,"=""7537""",unknown
+RHAEZUENS,visa,"=""7403""",unknown
+CHURWALDEN,visa,"=""7075""",unknown
+LAAX GR 2,visa,"=""7032""",unknown
+FLIMS WALDHAUS,visa,"=""7018""",unknown
+ZERNEZ,visa,"=""7530""",unknown
+BONADUZ,visa,"=""7402""",unknown
+FLIMS,visa,"=""7017""",unknown
+FLIMS DORF,visa,"=""7017""",unknown
+AROSA,visa,"=""7050""",unknown
+DOMAT EMS,visa,"=""7013""",unknown
+DOMAT/EMS,visa,"=""7013""",unknown
+SUSCH,visa,"=""7542""",unknown
+FELSBERG,visa,"=""7012""",unknown
+DAVOS PLATZ,visa,"=""7270""",unknown
+DAVOS-PLATZ,visa,"=""7270""",unknown
+CHUR,visa,"=""7002""",unknown
+COIRA,visa,"=""7000""",unknown
+DAVOS,visa,"=""7260""",unknown
+DAVOS DORF,visa,"=""7260""",unknown
+CHUR WIESENTAL,visa,"=""7000""",unknown
+ARDEZ,visa,"=""7546""",unknown
+TRIMMIS,visa,"=""7203""",unknown
+SCUOL,visa,"=""7550""",unknown
+KLOSTERS,visa,"=""7250""",unknown
+UNTERVAZ,visa,"=""7204""",unknown
+ZIZERS,visa,"=""7205""",unknown
+SENT,visa,"=""7554""",unknown
+IGIS,visa,"=""7206""",unknown
+KUEBLIS,visa,"=""7240""",unknown
+JENAZ,visa,"=""7233""",unknown
+LANDQUART,visa,"=""7302""",unknown
+PANY,visa,"=""7243""",unknown
+GRUESCH,visa,"=""7214""",unknown
+MALANS,visa,"=""7208""",unknown
+MAIENFELD,visa,"=""7304""",unknown
+SAMNAUN DORF,visa,"=""7563""",unknown
+Pontresina,western_union,"=""7504""",RHB
+Samedan,western_union,"=""7503""",RHB
+Ilanz,western_union,"=""7130""",RHB
+Thusis,western_union,"=""7430""",RHB
+St Moritz,western_union,"=""7500""",RHB
+Domat Ems,western_union,"=""7013""",RHB
+Arosa,western_union,"=""7050""",RHB
+Chur,western_union,"=""7000""",ALL4ME.CH GMBH
+Davos,western_union,"=""7270""",RHB
+Klosters,western_union,"=""7250""",RHB
+Scuol Tarasp,western_union,"=""7550""",RHB
+Schiers,western_union,"=""7220""",RHB

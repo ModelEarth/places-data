@@ -1,9 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://www.avis.com/en/locations/it/orte-viterbo/cl9,avis,Avis Italy Orte Viterbo,,Orte Viterbo,Orte Viterbo,,IT,+39 0744 287170,https://www.avis.com/en/locations/it/orte-viterbo/cl9,Mo-Sa 09:00-11:45,Avis,Q791136
-142611,conad_it,Conad,"VIA AMERINA SNC, 01028 ORTE",,VT,,IT,+39 0761 419776,https://www.conad.it/ricerca-negozi/conad-via-amerina-snc-01028-orte--009662,Mo-Su 08:00-23:30,Conad,Q639075
-72924114,moneygram,ROME MULTISERVICES SRLS,,ORTE,VT,,IT,+39 388 404 0223,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
-T08137,q8_italia,Q8,,ORTE,VT,,IT,,,,Q8,Q1634762
-00PV005893,q8_italia,Q8 Easy,,ORTE,VT,,IT,,,,Q8 Easy,Q1806948
-,visa,,,ORTE,VT,,IT,,,,,
-5d9107267c52f1c9a2da4348e6527690,western_union,ROME MULTI SERVICES SOCIETA A RESPONSABI,,Orte,VITERBO,,IT,+39 0761 958389,https://location.westernunion.com/it/viterbo/orte/5d9107267c52f1c9a2da4348e6527690,Mo-Su 09:00-21:00,Western Union,Q861042
-a7b019b82ee4c18b544ab1ff8d068ce7,western_union,PIERI CARLA,,Orte,VITERBO,,IT,+39 0761 958972,https://location.westernunion.com/it/viterbo/orte/a7b019b82ee4c18b544ab1ff8d068ce7,Mo-Sa 07:30-20:00; Su 07:30-13:00,Western Union,Q861042
+https://www.avis.com/en/locations/it/orte-viterbo/cl9,avis,Avis Italy Orte Viterbo,,Orte Viterbo,Orte Viterbo,01028,IT,+39 0744 287170,https://www.avis.com/en/locations/it/orte-viterbo/cl9,Mo-Sa 09:00-11:45,Avis,Q791136
+142611,conad_it,Conad,"VIA AMERINA SNC, 01028 ORTE",,VT,01028,IT,+39 0761 419776,https://www.conad.it/ricerca-negozi/conad-via-amerina-snc-01028-orte--009662,Mo-Su 08:00-23:30,Conad,Q639075
+72924114,moneygram,ROME MULTISERVICES SRLS,,ORTE,VT,01028,IT,+39 388 404 0223,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
+T08137,q8_italia,Q8,,ORTE,VT,01028,IT,,,,Q8,Q1634762
+00PV005893,q8_italia,Q8 Easy,,ORTE,VT,01028,IT,,,,Q8 Easy,Q1806948
+,visa,,,ORTE,VT,01028,IT,,,,,
+5d9107267c52f1c9a2da4348e6527690,western_union,ROME MULTI SERVICES SOCIETA A RESPONSABI,,Orte,VITERBO,01028,IT,+39 0761 958389,https://location.westernunion.com/it/viterbo/orte/5d9107267c52f1c9a2da4348e6527690,Mo-Su 09:00-21:00,Western Union,Q861042
+a7b019b82ee4c18b544ab1ff8d068ce7,western_union,PIERI CARLA,,Orte,VITERBO,01028,IT,+39 0761 958972,https://location.westernunion.com/it/viterbo/orte/a7b019b82ee4c18b544ab1ff8d068ce7,Mo-Sa 07:30-20:00; Su 07:30-13:00,Western Union,Q861042

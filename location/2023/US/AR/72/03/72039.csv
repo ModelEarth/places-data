@@ -1,9 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-196870,bluerhino,Hornets Mobile (Gold Star 1 LLC),,Damascus,AR,,US,+1 501-335-7417,,,Blue Rhino,Q65681213
-1360229,usps,DAMASCUS,,DAMASCUS,AR,,US,+1 501-335-7451,,"Mo-Fr 07:30-11:00,11:30-14:00; Sa 07:00-09:30",United States Postal Service,Q668687
-7203900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,17465 HIGHWAY 65 S,DAMASCUS,AR,,US,,,,United States Postal Service,Q668687
-7203900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,17465 HIGHWAY 65 S,DAMASCUS,AR,,US,,,,United States Postal Service,Q668687
-7203900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,17465 HIGHWAY 65 S,DAMASCUS,AR,,US,,,,United States Postal Service,Q668687
-7203900006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,17465 HIGHWAY 65 S,DAMASCUS,AR,,US,,,,United States Postal Service,Q668687
-,visa,,,DAMASCUS,AR,,US,,,,,
-,visa,,,DAMASCUS,AR,,US,,,,,
+196870,bluerhino,Hornets Mobile (Gold Star 1 LLC),,Damascus,AR,72039,US,+1 501-335-7417,,,Blue Rhino,Q65681213
+12339,dollar_general,Dollar General,,Damascus,AR,72039,US,+1 501-278-4475,https://www.dollargeneral.com/store-directory/ar/damascus/12339,Mo-Su 08:00-21:00,Dollar General,Q145168
+200319308,exxonmobil,HORNETS,,DAMASCUS,AR,72039,US,+1 501-335-7417,https://www.exxon.com/en/find-station/mobil-damascus-ar-hornets-200319308,Mo-Fr 04:30-21:30; Sa-Su 06:00-21:30,Mobil,Q109676002
+13077489,shell,1 HIGHWAY 124 W,,DAMASCUS,AR,72039,US,+1 501-517-5300,https://find.shell.com/us/fuel/13077489-1-highway-124-w,24/7,Shell,Q110716465
+1360229,usps,DAMASCUS,,DAMASCUS,AR,72039,US,+1 501-335-7451,,"Mo-Fr 07:30-11:00,11:30-14:00; Sa 07:00-09:30",United States Postal Service,Q668687
+7203900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,17465 HIGHWAY 65 S,DAMASCUS,AR,72039,US,,,,United States Postal Service,Q668687
+7203900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,17465 HIGHWAY 65 S,DAMASCUS,AR,72039,US,,,,United States Postal Service,Q668687
+7203900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,17465 HIGHWAY 65 S,DAMASCUS,AR,72039,US,,,,United States Postal Service,Q668687
+7203900006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,17465 HIGHWAY 65 S,DAMASCUS,AR,72039,US,,,,United States Postal Service,Q668687
+,visa,,,DAMASCUS,AR,72039,US,,,,,
+,visa,,,DAMASCUS,AR,72039,US,,,,,
+9d4ebc3f5f9ef8010d63a6fa628b9f74,western_union,DOLLAR GENERAL #12339,,Damascus,AR,72039,US,+1 501-278-4475,https://location.westernunion.com/us/ar/damascus/9d4ebc3f5f9ef8010d63a6fa628b9f74,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

@@ -1,16 +1,16 @@
 City,Place Name,Zipcode,Name
-Fes,adidas,,unknown,adidas Outlet Store Fes
-Casablanca,hugo_boss,,unknown,BOSS Menswear Store
-"Casablanca,",hugo_boss,,unknown,"BOSS Store, Morocco Mall, 1st Floor"
-Souk Sebt Ouled Nemma,western_union,,unknown,LC SOUK SEBT HAY ATLAS
-Azilal,western_union,,unknown,LC CENTRE BNI AYAT
-Beni Mellal,western_union,,unknown,LC BENI MELLAL OULED YOUSSEF
-Sebt Lmaarif,western_union,,unknown,LC CENTRE SEBT LAMAARIF
-Souk Sebt,western_union,,unknown,LC CENTRE OULED ZMAM
-Fquih Ben Salah,western_union,,unknown,LC UMNIA FKIH BEN SALEH
-Fkih Ben Salah,western_union,,unknown,LC FKIH BEN SALAH OULED HDIDOU
-Kasba Tadla,western_union,,unknown,LC KASBA TADLA QUARTIER ENNASR
-Bni Oukil,western_union,,unknown,DC BNI OUKIL CENTRE
-Oued Zem,western_union,,unknown,LC OUED ZEM HADDADA
-Khouribga,western_union,,unknown,LC KHOURIBGA LAGNADIZ
-Khenifra,western_union,,unknown,LC HAD BOUHSSOUSSEN KHENIFRA
+Fes,adidas,"=""30023""",adidas Outlet Store Fes
+Casablanca,hugo_boss,"=""20250""",BOSS Menswear Store
+"Casablanca,",hugo_boss,"=""00000""","BOSS Store, Morocco Mall, 1st Floor"
+Souk Sebt Ouled Nemma,western_union,unknown,LC SOUK SEBT HAY ATLAS
+Azilal,western_union,unknown,LC CENTRE BNI AYAT
+Beni Mellal,western_union,unknown,LC BENI MELLAL OULED YOUSSEF
+Sebt Lmaarif,western_union,unknown,LC CENTRE SEBT LAMAARIF
+Souk Sebt,western_union,unknown,LC CENTRE OULED ZMAM
+Fquih Ben Salah,western_union,unknown,LC UMNIA FKIH BEN SALEH
+Fkih Ben Salah,western_union,unknown,LC FKIH BEN SALAH OULED HDIDOU
+Kasba Tadla,western_union,unknown,LC KASBA TADLA QUARTIER ENNASR
+Bni Oukil,western_union,"=""23005""",DC BNI OUKIL CENTRE
+Oued Zem,western_union,unknown,LC OUED ZEM HADDADA
+Khouribga,western_union,unknown,LC KHOURIBGA LAGNADIZ
+Khenifra,western_union,unknown,LC HAD BOUHSSOUSSEN KHENIFRA

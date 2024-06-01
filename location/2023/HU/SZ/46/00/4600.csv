@@ -1,11 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-86-166,penny,PENNY,,Kisvárda,Szabolcs-Szatmár-Ber,,HU,+36 29 339 345,,,Penny,Q284688
-11367869,shell,KISVÁRDA II 554,,KISVÁRDA,Szabolcs-Szat.-Bereg,,HU,+36 45 700 600,https://find.shell.com/hu/fuel/11367869-kisvarda-ii-554,24/7,Shell,Q110716465
-10205929,shell,KISVÁRDA,,KISVARDA,Szabolcs-Szat.-Bereg,,HU,+36 45 500 235,https://find.shell.com/hu/fuel/10205929-kisvarda,24/7,Shell,Q110716465
-233-01509,skoda,Babják Autóház,,,SZ,,HU,,,,Skoda,Q29637
-,visa,,,KISVÁRDA,SZABOLCS-SZATMÁR-BEREG,,HU,,,,,
-,visa,,,KISVÁRDA,SZABOLCS-SZATMÁR-BEREG,,HU,,,,,
-,visa,,,KISVARDA,SZABOLCS-SZATMAR-BEREG,,HU,,,,,
-5c83cbddd48979c0da573fd627d146b9,western_union,EXPRESSZ EKSZERHAZ ES MINIBANK KFT,,Kisvarda,SZABOLCS SZATMAR BEREG,,HU,+36 1 267 4369,https://location.westernunion.com/hu/szabolcs-szatmar-bereg/kisvarda/5c83cbddd48979c0da573fd627d146b9,Mo-Fr 08:00-16:30; Sa 08:00-12:00,Western Union,Q861042
-16105917610f2a2f6e5472eb1865a8b3,western_union,MAGYAR POSTA ZRT,,Kisvarda,SZABOLCS SZATMAR BEREG,,HU,+36 1 456 6030,https://location.westernunion.com/hu/szabolcs-szatmar-bereg/kisvarda/16105917610f2a2f6e5472eb1865a8b3,Mo-Fr 08:00-18:00; Sa 08:00-12:00,Western Union,Q861042
-94bcb77f60c57d0a270c8552d1213025,western_union,EXCLUSIVE BEST CHANGE B064,,Kisvarda,SZABOLCS SZATMAR BEREG,,HU,+36 1 267 4369,https://location.westernunion.com/hu/szabolcs-szatmar-bereg/kisvarda/94bcb77f60c57d0a270c8552d1213025,Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 09:00-17:00,Western Union,Q861042
+86-166,penny,PENNY,,Kisvárda,Szabolcs-Szatmár-Ber,4600,HU,+36 29 339 345,,,Penny,Q284688
+11367869,shell,KISVÁRDA II 554,,KISVÁRDA,Szabolcs-Szat.-Bereg,4600,HU,+36 45 700 600,https://find.shell.com/hu/fuel/11367869-kisvarda-ii-554,24/7,Shell,Q110716465
+10205929,shell,KISVÁRDA,,KISVARDA,Szabolcs-Szat.-Bereg,4600,HU,+36 45 500 235,https://find.shell.com/hu/fuel/10205929-kisvarda,24/7,Shell,Q110716465
+233-01509,skoda,Babják Autóház,,,SZ,4600,HU,,,,Skoda,Q29637
+,visa,,,KISVÁRDA,SZABOLCS-SZATMÁR-BEREG,4600,HU,,,,,
+,visa,,,KISVÁRDA,SZABOLCS-SZATMÁR-BEREG,4600,HU,,,,,
+,visa,,,KISVARDA,SZABOLCS-SZATMAR-BEREG,4600,HU,,,,,
+5c83cbddd48979c0da573fd627d146b9,western_union,EXPRESSZ EKSZERHAZ ES MINIBANK KFT,,Kisvarda,SZABOLCS SZATMAR BEREG,4600,HU,+36 1 267 4369,https://location.westernunion.com/hu/szabolcs-szatmar-bereg/kisvarda/5c83cbddd48979c0da573fd627d146b9,Mo-Fr 08:00-16:30; Sa 08:00-12:00,Western Union,Q861042
+16105917610f2a2f6e5472eb1865a8b3,western_union,MAGYAR POSTA ZRT,,Kisvarda,SZABOLCS SZATMAR BEREG,4600,HU,+36 1 456 6030,https://location.westernunion.com/hu/szabolcs-szatmar-bereg/kisvarda/16105917610f2a2f6e5472eb1865a8b3,Mo-Fr 08:00-18:00; Sa 08:00-12:00,Western Union,Q861042
+94bcb77f60c57d0a270c8552d1213025,western_union,EXCLUSIVE BEST CHANGE B064,,Kisvarda,SZABOLCS SZATMAR BEREG,4600,HU,+36 1 267 4369,https://location.westernunion.com/hu/szabolcs-szatmar-bereg/kisvarda/94bcb77f60c57d0a270c8552d1213025,Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 09:00-17:00,Western Union,Q861042

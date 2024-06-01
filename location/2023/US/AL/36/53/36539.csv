@@ -1,5 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1364220,usps,FRUITDALE,,FRUITDALE,AL,,US,+1 251-827-6317,,Mo-Fr 08:00-12:00; Sa 08:30-11:00,United States Postal Service,Q668687
-3653900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,46 GREEN ST,FRUITDALE,AL,,US,,,,United States Postal Service,Q668687
-3653900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,48 GREEN ST,FRUITDALE,AL,,US,,,,United States Postal Service,Q668687
-3653900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,46 GREEN ST,FRUITDALE,AL,,US,,,,United States Postal Service,Q668687
+18588,dollar_general,Dollar General,,Fruitdale,AL,36539,US,+1 256-660-6302,https://www.dollargeneral.com/store-directory/al/fruitdale/18588,Mo-Su 07:00-21:00,Dollar General,Q145168
+1364220,usps,FRUITDALE,,FRUITDALE,AL,36539,US,+1 251-827-6317,,Mo-Fr 08:00-12:00; Sa 08:30-11:00,United States Postal Service,Q668687
+3653900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,46 GREEN ST,FRUITDALE,AL,36539,US,,,,United States Postal Service,Q668687
+3653900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,48 GREEN ST,FRUITDALE,AL,36539,US,,,,United States Postal Service,Q668687
+3653900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,46 GREEN ST,FRUITDALE,AL,36539,US,,,,United States Postal Service,Q668687
+8357c963ee82376593fd4e9a8da25e56,western_union,DOLLAR GENERAL #18588,,Fruitdale,AL,36539,US,+1 256-660-6302,https://location.westernunion.com/us/al/fruitdale/8357c963ee82376593fd4e9a8da25e56,Mo-Fr 07:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

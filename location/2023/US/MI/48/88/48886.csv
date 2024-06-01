@@ -1,13 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-187264,bluerhino,The Little Store,,Six Lakes,MI,,US,+1 989-365-3824,,,Blue Rhino,Q65681213
-161012,marathon_petroleum_us,The Little Store,,SIX LAKES,MI,,US,+1 989-365-3824,,,Marathon,Q458363
-1381761,usps,SIX LAKES,,SIX LAKES,MI,,US,+1 989-365-3518,,"Mo-Fr 08:00-11:00,12:00-15:00; Sa 09:00-10:00",United States Postal Service,Q668687
-4888600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,126 N CLARK ST,SIX LAKES,MI,,US,,,,United States Postal Service,Q668687
-4888600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,126 N CLARK ST,SIX LAKES,MI,,US,,,,United States Postal Service,Q668687
-4888600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,126 N CLARK ST,SIX LAKES,MI,,US,,,,United States Postal Service,Q668687
-,visa,,,SIX LAKES,MI,,US,,,,,
-,visa,,,SIX LAKES,MI,,US,,,,,
-,visa,,,SIX LAKES,MI,,US,,,,,
-,visa,,,SIX LAKES,MI,,US,,,,,
-,visa,,,SIX LAKES,MI,,US,,,,,
-,visa,,,SIX LAKES,MI,,US,,,,,
+187264,bluerhino,The Little Store,,Six Lakes,MI,48886,US,+1 989-365-3824,,,Blue Rhino,Q65681213
+19915,dollar_general,Dollar General,,Six Lakes,MI,48886,US,+1 989-818-5086,https://www.dollargeneral.com/store-directory/mi/six-lakes/19915,Mo-Su 08:00-22:00,Dollar General,Q145168
+161012,marathon_petroleum_us,The Little Store,,SIX LAKES,MI,48886,US,+1 989-365-3824,,,Marathon,Q458363
+1381761,usps,SIX LAKES,,SIX LAKES,MI,48886,US,+1 989-365-3518,,"Mo-Fr 08:00-11:00,12:00-15:00; Sa 09:00-10:00",United States Postal Service,Q668687
+4888600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,126 N CLARK ST,SIX LAKES,MI,48886,US,,,,United States Postal Service,Q668687
+4888600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,126 N CLARK ST,SIX LAKES,MI,48886,US,,,,United States Postal Service,Q668687
+4888600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,126 N CLARK ST,SIX LAKES,MI,48886,US,,,,United States Postal Service,Q668687
+,visa,,,SIX LAKES,MI,48886,US,,,,,
+,visa,,,SIX LAKES,MI,48886,US,,,,,
+,visa,,,SIX LAKES,MI,48886,US,,,,,
+,visa,,,SIX LAKES,MI,48886,US,,,,,
+,visa,,,SIX LAKES,MI,48886,US,,,,,
+,visa,,,SIX LAKES,MI,48886,US,,,,,
+6085ed7285036bf6a1c677ab85c4d479,western_union,DOLLAR GENERAL #19915,,Six Lakes,MI,48886,US,+1 989-818-5086,https://location.westernunion.com/us/mi/six-lakes/6085ed7285036bf6a1c677ab85c4d479,Mo-Su 08:00-22:00,Western Union,Q861042

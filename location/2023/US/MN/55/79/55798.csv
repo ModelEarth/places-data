@@ -1,7 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1388339,usps,WRIGHT,,WRIGHT,MN,,US,+1 218-357-2936,,Mo-Fr 08:00-12:00; Sa 07:45-08:45,United States Postal Service,Q668687
-5579800000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6703 PACIFIC AVE,WRIGHT,MN,,US,,,,United States Postal Service,Q668687
-5579800001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6703 PACIFIC AVE,WRIGHT,MN,,US,,,,United States Postal Service,Q668687
-5579800002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6703 PACIFIC AVE,WRIGHT,MN,,US,,,,United States Postal Service,Q668687
-,visa,,,WRIGHT,MN,,US,,,,,
-,visa,,,WRIGHT,MN,,US,,,,,
+1900,true_value_us,GROTH LUMBER TRUE VALUE,,WRIGHT,MN,55798,US,+1 218-357-2261,http://www.truevalue.com/grothlumber,,True Value,Q7847545
+1388339,usps,WRIGHT,,WRIGHT,MN,55798,US,+1 218-357-2936,,Mo-Fr 08:00-12:00; Sa 07:45-08:45,United States Postal Service,Q668687
+5579800000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6703 PACIFIC AVE,WRIGHT,MN,55798,US,,,,United States Postal Service,Q668687
+5579800001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6703 PACIFIC AVE,WRIGHT,MN,55798,US,,,,United States Postal Service,Q668687
+5579800002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6703 PACIFIC AVE,WRIGHT,MN,55798,US,,,,United States Postal Service,Q668687
+,visa,,,WRIGHT,MN,55798,US,,,,,
+,visa,,,WRIGHT,MN,55798,US,,,,,

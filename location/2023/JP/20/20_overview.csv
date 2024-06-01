@@ -1,32 +1,33 @@
 City,Place Name,Zipcode,Name
-北佐久郡,adidas,,unknown,adidas Outlet Store Kitasaku
-Nagano,audi,381-0032 Nagano NAGANO Nagano Wakamiya 1-2-1,unknown,Audi Approved Automobile Nagano
-Tomi,audi,389-0505 Nagano NAGANO Tomi Kano 1512-1,unknown,Audi Toshin*
-Shiojiri,audi,399-0701 Nagano MATSUMOTO Shiojiri Hirookayoshida 1000,unknown,Audi Approved Automobile Matsumoto
-Shioziri,audi,399-0701 Nagano MATSUMOTO Shioziri Hirookayoshida 1000,unknown,Audi Matsumoto
-"Nagano-city,",bmw_group,,unknown,"K.K. A-1 Auto Iwase, MINI Nagano/ MINI NEXT Nagano"
-Nagano-shi,bmw_group,,unknown,Y.K. Moto Roman / M.Nagano-City Motorrad Nagano-City
-"Matsumoto-city,",bmw_group,,unknown,"K.K. A-1 Auto Iwase, BPS Matsumoto/ MINI NEXT Matsumoto"
-"Nishi-ku, Osaka City",bmw_group,,unknown,Rolls-Royce Motor Cars Osaka
-Tokyo,bmw_group,,unknown,Cornes & Co Tokyo
-Shiojiri-city,bmw_group,,unknown,K.K.Hirooka Jidosha / M.Nagano Motorrad Nagano
-"Ueda-city,",bmw_group,,unknown,"K.K. Motoren Nagano, Ueda/BPS Ueda"
-Nagano,hugo_boss,,unknown,BOSS Outlet
-Fukuoka,jll,,unknown,Fukuoka
-Tokyo,jll,,unknown,Tokyo Headquarters
-Osaka,jll,,unknown,Kansai
-SASEBO,visa,,unknown,unknown
-OKINAWA,visa,,unknown,unknown
-FUTENMA,visa,,unknown,unknown
-"CHATAN TOWN, OKINAWA",visa,,unknown,unknown
-"URUMA CITY, OKINAWA",visa,,unknown,unknown
-IWAKUNI,visa,,unknown,unknown
-AOMORI-KEN,visa,,unknown,unknown
-HAKUBA,visa,,unknown,unknown
-NAGANO,visa,,unknown,unknown
-NOZAWAONSEN,visa,,unknown,unknown
-MATSUMOTO,visa,,unknown,unknown
-TOKYO-TO,visa,,unknown,unknown
-KANAGAWA,visa,,unknown,unknown
-ZUSHI,visa,,unknown,unknown
-YOKOSUKA,visa,,unknown,unknown
+北佐久郡,adidas,"=""3890102""",adidas Outlet Store Kitasaku
+Nagano,audi,"=""381-0032""",Audi Approved Automobile Nagano
+Tomi,audi,"=""389-0505""",Audi Toshin*
+Shiojiri,audi,"=""399-0701""",Audi Approved Automobile Matsumoto
+Shioziri,audi,"=""399-0701""",Audi Matsumoto
+"Nagano-city,",bmw_group,"=""380-0911""","K.K. A-1 Auto Iwase, MINI Nagano/ MINI NEXT Nagano"
+Nagano-shi,bmw_group,"=""388-8006""",Y.K. Moto Roman / M.Nagano-City Motorrad Nagano-City
+"Matsumoto-city,",bmw_group,"=""399-0036""","K.K. A-1 Auto Iwase, BPS Matsumoto/ MINI NEXT Matsumoto"
+"Nishi-ku, Osaka City",bmw_group,"=""550-0005""",Rolls-Royce Motor Cars Osaka
+Tokyo,bmw_group,"=""135-0062""",Cornes & Co Tokyo
+Shiojiri-city,bmw_group,"=""399-0702""",K.K.Hirooka Jidosha / M.Nagano Motorrad Nagano
+"Ueda-city,",bmw_group,"=""386-0012""","K.K. Motoren Nagano, Ueda/BPS Ueda"
+Nagano,hugo_boss,"=""389-0102""",BOSS Outlet
+Fukuoka,jll,"=""812-0011""",Fukuoka
+Tokyo,jll,"=""102-0094""",Tokyo Headquarters
+Osaka,jll,"=""541-0041""",Kansai
+unknown,nissan_europe,"=""〒627-0005""",京都日産自動車株式会社 峰山店
+SASEBO,visa,"=""87500""",unknown
+OKINAWA,visa,"=""9052171""",unknown
+FUTENMA,visa,"=""9012207""",unknown
+"CHATAN TOWN, OKINAWA",visa,"=""9000006""",unknown
+"URUMA CITY, OKINAWA",visa,"=""9042205""",unknown
+IWAKUNI,visa,"=""7400025""",unknown
+AOMORI-KEN,visa,"=""033-0012""",unknown
+HAKUBA,visa,"=""399-9301""",unknown
+NAGANO,visa,"=""380-8543""",unknown
+NOZAWAONSEN,visa,"=""389-2502""",unknown
+MATSUMOTO,visa,"=""390-0815""",unknown
+TOKYO-TO,visa,"=""197-0001""",unknown
+KANAGAWA,visa,"=""252-1101""",unknown
+ZUSHI,visa,"=""23800""",unknown
+YOKOSUKA,visa,"=""23800""",unknown

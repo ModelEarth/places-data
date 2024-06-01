@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-BLEN61,enterprise,Falun Downtown,,Falun,,,SE,+46 250 61 90 00,,,Enterprise Rent-A-Car,Q17085454
-FordST31920  SWE,ford,Brandt Fordon Dalarna Falun,,Falun,,,SE,,,,Ford,Q44294
-66484,man_truck_and_bus,Falu Bil & Maskinservice AB,,Falun,,,SE,+46 23 70 55 80,,,MAN Truck & Bus,Q708667
+BLEN61,enterprise,Falun Downtown,,Falun,,79177,SE,+46 250 61 90 00,,,Enterprise Rent-A-Car,Q17085454
+FordST31920  SWE,ford,Brandt Fordon Dalarna Falun,,Falun,,79177,SE,,,,Ford,Q44294
+66484,man_truck_and_bus,Falu Bil & Maskinservice AB,,Falun,,79177,SE,+46 23 70 55 80,,,MAN Truck & Bus,Q708667
+37153832,nissan_europe,Bilkompaniet Falun,,Falun,,79177,SE,+46 23 78 31 00,https://bilkompaniet.se/falun/,,Nissan,Q20165

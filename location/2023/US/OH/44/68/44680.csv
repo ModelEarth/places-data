@@ -1,23 +1,30 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-239977,bluerhino,Circle K #4705434,,Strasburg,OH,,US,+1 330-878-7742,,,Blue Rhino,Q65681213
-172668,bluerhino,Family Dollar #10888,,Strasburg,OH,,US,+1 330-878-0361,,,Blue Rhino,Q65681213
-22916638005324468000100000000000,bp,BP,,STRASBURG,OH,,US,+1 330-878-4237,,24/7,BP,Q152057
-41542,citi,ATM Circle K,,Strasburg,OH,,US,,,,Citibank,Q857063
-161381,marathon_petroleum_us,BELLSTORES 1066,,STRASBURG,OH,,US,+1 330-878-7746,,,Marathon,Q458363
-https://restaurants.subway.com/#14896227,subway,Subway,,Strasburg Tuscarawas,OH,,US,+1 330-878-7827,https://restaurants.subway.com/united-states/oh/strasburg/722-wooster-ave-s,Mo 09:00-19:00; Tu-Su 09:00-22:00,Subway,Q244457
-0874132400,sunoco_us,Sunoco,,STRASBURG,OH,,US,+1 330-878-5323,,Mo-Su 06:00-00:00,Sunoco,Q1423218
-https://locations.tacobell.com/#6142243,taco_bell,Taco Bell,,Strasburg,OH,,US,+1 330-878-4019,https://locations.tacobell.com/oh/strasburg/7532-state-route-250-sw.html,Mo-Th 07:00-01:00; Fr-Sa 07:00-02:00; Su 07:00-01:00,Taco Bell,Q752941
-1383731,usps,STRASBURG,,STRASBURG,OH,,US,+1 330-878-5631,,"Mo-Fr 09:00-12:30,13:30-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
-4468000007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 N WOOSTER AVE,STRASBURG,OH,,US,,,,United States Postal Service,Q668687
-4468000008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 N WOOSTER AVE,STRASBURG,OH,,US,,,,United States Postal Service,Q668687
-4468000009,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,120 N WOOSTER AVE,STRASBURG,OH,,US,,,,United States Postal Service,Q668687
-4468000011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 N WOOSTER AVE,STRASBURG,OH,,US,,,,United States Postal Service,Q668687
-A00000246495,verizon_us,Victra Strasburg,,Strasburg,OH,,US,+1 330-754-1439,https://www.verizon.com/stores/details/ohio/strasburg/victra-strasburg-1643622/,Mo-Fr 11:00-19:00; Sa 10:00-17:00,Verizon,Q919641
-,visa,,,STRASBURG,OH,,US,,,,,
-,visa,,,STRASBURG,OH,,US,,,,,
-,visa,,,STRASBURG,OH,,US,,,,,
-,visa,,,STRASBURG,OH,,US,,,,,
-,visa,,,STRASBURG,OH,,US,,,,,
-,visa,,,STRASBURG,OH,,US,,,,,
-,visa,,,STRASBURG,OH,,US,,,,,
-,visa,,,STRASBURG,OH,,US,,,,,
+239977,bluerhino,Circle K #4705434,,Strasburg,OH,44680,US,+1 330-878-7742,,,Blue Rhino,Q65681213
+172668,bluerhino,Family Dollar #10888,,Strasburg,OH,44680,US,+1 330-878-0361,,,Blue Rhino,Q65681213
+22916638005324468000100000000000,bp,BP,,STRASBURG,OH,44680,US,+1 330-878-4237,,24/7,BP,Q152057
+41542,citi,ATM Circle K,,Strasburg,OH,44680,US,,,,Citibank,Q857063
+13107471-88fc-4056-bae2-5409f33d4695,dairy_queen_us,7467B State Route 250 NW,,Strasburg,OH,44680,US,,https://www.dairyqueen.com/locations/oh/strasburg/7467b-state-route-250-nw/14544,,DQ Grill & Chill,Q1141226
+3137,dollar_general,Dollar General,,Strasburg,OH,44680,US,+1 234-360-0795,https://www.dollargeneral.com/store-directory/oh/strasburg/3137,Mo-Su 08:00-21:00,Dollar General,Q145168
+30888,family_dollar_us,FAMILY DOLLAR #10888,,Strasburg,OH,44680,US,+1 330-365-8025,https://www.familydollar.com/locations/oh/strasburg/30888/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+1504288,hardees_us,Hardee's,,Strasburg,OH,44680,US,+1 330-878-4350,https://locations.hardees.com/oh/strasburg/782-s-wooster-avenue,,Hardee's,Q1585088
+161381,marathon_petroleum_us,BELLSTORES 1066,,STRASBURG,OH,44680,US,+1 330-878-7746,,,Marathon,Q458363
+https://restaurants.subway.com/#14896227,subway,Subway,,Strasburg Tuscarawas,OH,44680,US,+1 330-878-7827,https://restaurants.subway.com/united-states/oh/strasburg/722-wooster-ave-s,Mo 09:00-19:00; Tu-Su 09:00-22:00,Subway,Q244457
+0874132400,sunoco_us,Sunoco,,STRASBURG,OH,44680,US,+1 330-878-5323,,Mo-Su 06:00-00:00,Sunoco,Q1423218
+https://locations.tacobell.com/#6142243,taco_bell,Taco Bell,,Strasburg,OH,44680,US,+1 330-878-4019,https://locations.tacobell.com/oh/strasburg/7532-state-route-250-sw.html,Mo-Th 07:00-01:00; Fr-Sa 07:00-02:00; Su 07:00-01:00,Taco Bell,Q752941
+1383731,usps,STRASBURG,,STRASBURG,OH,44680,US,+1 330-878-5631,,"Mo-Fr 09:00-12:30,13:30-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
+4468000007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 N WOOSTER AVE,STRASBURG,OH,44680,US,,,,United States Postal Service,Q668687
+4468000008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 N WOOSTER AVE,STRASBURG,OH,44680,US,,,,United States Postal Service,Q668687
+4468000009,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,120 N WOOSTER AVE,STRASBURG,OH,44680,US,,,,United States Postal Service,Q668687
+4468000011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 N WOOSTER AVE,STRASBURG,OH,44680,US,,,,United States Postal Service,Q668687
+A00000246495,verizon_us,Victra Strasburg,,Strasburg,OH,44680,US,+1 330-754-1439,https://www.verizon.com/stores/details/ohio/strasburg/victra-strasburg-1643622/,Mo-Fr 11:00-19:00; Sa 10:00-17:00,Verizon,Q919641
+,visa,,,STRASBURG,OH,44680,US,,,,,
+,visa,,,STRASBURG,OH,44680,US,,,,,
+,visa,,,STRASBURG,OH,44680,US,,,,,
+,visa,,,STRASBURG,OH,44680,US,,,,,
+,visa,,,STRASBURG,OH,44680,US,,,,,
+,visa,,,STRASBURG,OH,44680,US,,,,,
+,visa,,,STRASBURG,OH,44680,US,,,,,
+,visa,,,STRASBURG,OH,44680,US,,,,,
+,visa,,,STRASBURG,OH,44680,US,,,,,
+,visa,,,STRASBURG,OH,44680,US,,,,,
+7d7aec893a938b80d62d4d5929a19c5a,western_union,DOLLAR GENERAL #3137,,Strasburg,OH,44680,US,+1 234-360-0795,https://location.westernunion.com/us/oh/strasburg/7d7aec893a938b80d62d4d5929a19c5a,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

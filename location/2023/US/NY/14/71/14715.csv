@@ -1,15 +1,17 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-221259,bluerhino,Dollar General #10600,,BOLIVAR,NY,,US,+1 585-928-3980,,,Blue Rhino,Q65681213
-225459,bluerhino,Bolivar Hardware (Mannix Unlimited) #3601,,Bolivar,NY,,US,+1 585-307-6857,,,Blue Rhino,Q65681213
-146216,bluerhino,Crosby's #40052,,Bolivar,NY,,US,+1 585-928-2379,,,Blue Rhino,Q65681213
-1355360,usps,BOLIVAR,,BOLIVAR,NY,,US,+1 585-928-2040,,"Mo-Fr 09:00-13:00,14:15-17:00; Sa 10:00-12:00",United States Postal Service,Q668687
-1471500005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,500 S MAIN ST,BOLIVAR,NY,,US,,,,United States Postal Service,Q668687
-1471500009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,279 MAIN ST,BOLIVAR,NY,,US,,,,United States Postal Service,Q668687
-1471500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,273 MAIN ST,BOLIVAR,NY,,US,,,,United States Postal Service,Q668687
-,visa,,,BOLIVAR,NY,,US,,,,,
-,visa,,,BOLIVAR,NY,,US,,,,,
-,visa,,,BOLIVAR,NY,,US,,,,,
-,visa,,,BOLIVAR,NY,,US,,,,,
-,visa,,,BOLIVAR,NY,,US,,,,,
-,visa,,,BOLIVAR,NY,,US,,,,,
-,visa,,,BOLIVAR,NY,,US,,,,,
+221259,bluerhino,Dollar General #10600,,BOLIVAR,NY,14715,US,+1 585-928-3980,,,Blue Rhino,Q65681213
+225459,bluerhino,Bolivar Hardware (Mannix Unlimited) #3601,,Bolivar,NY,14715,US,+1 585-307-6857,,,Blue Rhino,Q65681213
+146216,bluerhino,Crosby's #40052,,Bolivar,NY,14715,US,+1 585-928-2379,,,Blue Rhino,Q65681213
+10600,dollar_general,Dollar General,,Bolivar,NY,14715,US,+1 585-928-3980,https://www.dollargeneral.com/store-directory/ny/bolivar/10600,Mo-Su 08:00-22:00,Dollar General,Q145168
+1355360,usps,BOLIVAR,,BOLIVAR,NY,14715,US,+1 585-928-2040,,"Mo-Fr 09:00-13:00,14:15-17:00; Sa 10:00-12:00",United States Postal Service,Q668687
+1471500005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,500 S MAIN ST,BOLIVAR,NY,14715,US,,,,United States Postal Service,Q668687
+1471500009,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,279 MAIN ST,BOLIVAR,NY,14715,US,,,,United States Postal Service,Q668687
+1471500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,273 MAIN ST,BOLIVAR,NY,14715,US,,,,United States Postal Service,Q668687
+,visa,,,BOLIVAR,NY,14715,US,,,,,
+,visa,,,BOLIVAR,NY,14715,US,,,,,
+,visa,,,BOLIVAR,NY,14715,US,,,,,
+,visa,,,BOLIVAR,NY,14715,US,,,,,
+,visa,,,BOLIVAR,NY,14715,US,,,,,
+,visa,,,BOLIVAR,NY,14715,US,,,,,
+,visa,,,BOLIVAR,NY,14715,US,,,,,
+301d9b5b4138ab506d7958f0e63b6907,western_union,DOLLAR GENERAL #10600,,Bolivar,NY,14715,US,+1 585-928-3980,https://location.westernunion.com/us/ny/bolivar/301d9b5b4138ab506d7958f0e63b6907,Mo-Su 08:00-22:00,Western Union,Q861042

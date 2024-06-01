@@ -1,5 +1,5 @@
 City,Place Name,Zipcode,Name
-LAS MATAS DE FARFAN,shell,,unknown,Estación Shell Matas de Farfán
-SAN JUAN,visa,,unknown,unknown
-SAN JUAN DE LA MAGUANA,visa,,unknown,unknown
-LAS MATAS DE FARFAN,visa,,unknown,unknown
+LAS MATAS DE FARFAN,shell,unknown,Estación Shell Matas de Farfán
+SAN JUAN,visa,"=""220501""",unknown
+SAN JUAN DE LA MAGUANA,visa,"=""220101""",unknown
+LAS MATAS DE FARFAN,visa,unknown,unknown

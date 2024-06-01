@@ -1,23 +1,27 @@
 City,Place Name,Zipcode,Name
-Clackmannanshire,adidas,,unknown,adidas Outlet Store Clackmannanshire
-Alloa,asda_gb,,unknown,Asda
-Alloa,b_and_m,,unknown,B&M Alloa (406) Home Store with Garden Centre
-Alloa,j_d_wetherspoon,46 Drysdale Street Alloa Clackmannanshire FK10 1JL,unknown,The Bobbing John
-Stirling,londis_gb,,unknown,Londis LONDIS - MENSTRIE
-Alloa,morrisons_gb,,unknown,Morrisons Daily Sauchie 107 Main St
-Alloa,premier_gb,,unknown,Premier Number One
-Tillicoultry,premier_gb,,unknown,Premier Shop Smart
-Coalsnaughton,premier_gb,,unknown,Premier Coalsnaughton Village Store
-Clackmannan,premier_gb,,unknown,Premier Haider Mini Market
- Menstrie,scotmid,,unknown,Menstrie
- Tullibody,scotmid,,unknown,Tullibody
-Alloa,screwfix_gb,,unknown,Screwfix Alloa
-Nairn,screwfix_gb,,unknown,Screwfix Nairn
-Alloa,specsavers,,unknown,Alloa
-Alloa,the_cooperative_group,,unknown,"Co-op Funeralcare, Alloa"
-Tillicoultry,the_cooperative_group,,unknown,"The Co-operative Food, Tillicoultry"
-Dollar,the_cooperative_group,,unknown,"The Co-operative Food, Dollar"
-Clackmannan,the_cooperative_group,,unknown,"The Co-operative Food, Clackmannan"
-Alva,the_cooperative_group,,unknown,"The Co-operative Food, Alva"
-ALLOA,visa,,unknown,unknown
-ANNAN,williamhill_gb,,unknown,William Hill
+Clackmannanshire,adidas,"=""FK13 6HQ""",adidas Outlet Store Clackmannanshire
+Alloa,asda_gb,"=""FK10 3SD""",Asda
+Alloa,b_and_m,"=""FK10 1RQ""",B&M Alloa (406) Home Store with Garden Centre
+Alloa,j_d_wetherspoon,"=""FK10 1JL""",The Bobbing John
+Stirling,londis_gb,"=""FK11 7BX""",Londis LONDIS - MENSTRIE
+Alloa,morrisons_gb,"=""FK10 3JU""",Morrisons Daily Sauchie 107 Main St
+Cardiff,petsathome_gb,"=""CF11 0JR""",Cardiff
+Hartlepool,petsathome_gb,"=""TS24 0RN""",Hartlepool
+Macclesfield,petsathome_gb,"=""SK11 0TB""",Macclesfield
+Gravesend,petsathome_gb,"=""DA11 0DQ""",Gravesend
+Alloa,premier_gb,"=""FK10 1JX""",Premier Number One
+Tillicoultry,premier_gb,"=""FK13 6DS""",Premier Shop Smart
+Coalsnaughton,premier_gb,"=""FK13 6JP""",Premier Coalsnaughton Village Store
+Clackmannan,premier_gb,"=""FK10 4EL""",Premier Haider Mini Market
+ Menstrie,scotmid,"="" FK11 7BL""",Menstrie
+ Tullibody,scotmid,"="" FK10 2TR""",Tullibody
+Alloa,screwfix_gb,"=""FK10 1EB""",Screwfix Alloa
+Nairn,screwfix_gb,"=""IV12 5QW""",Screwfix Nairn
+Alloa,specsavers,"=""FK10 1JF""",Alloa
+Alloa,the_cooperative_group,"=""FK10 2AP""","Co-op Funeralcare, Alloa"
+Tillicoultry,the_cooperative_group,"=""FK13 6AB""","The Co-operative Food, Tillicoultry"
+Dollar,the_cooperative_group,"=""FK14 7DG""","The Co-operative Food, Dollar"
+Clackmannan,the_cooperative_group,"=""FK10 4JA""","The Co-operative Food, Clackmannan"
+Alva,the_cooperative_group,"=""FK12 5EA""","The Co-operative Food, Alva"
+ALLOA,visa,"=""FK10 3JR""",unknown
+ANNAN,williamhill_gb,"=""DG12 6DJ""",William Hill

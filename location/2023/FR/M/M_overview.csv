@@ -1,5 +1,5 @@
 City,Place Name,Zipcode,Name
-Nancy,alamo,,unknown,Nancy Train Station
-Metz,alamo,,unknown,Metz Train Station
-Nancy,national,,unknown,Nancy Train Station
-Metz,national,,unknown,Metz Train Station
+Nancy,alamo,"=""54000""",Nancy Train Station
+Metz,alamo,"=""57000""",Metz Train Station
+Nancy,national,"=""54000""",Nancy Train Station
+Metz,national,"=""57000""",Metz Train Station

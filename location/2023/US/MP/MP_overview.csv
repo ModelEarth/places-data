@@ -1,6 +1,6 @@
 City,Place Name,Zipcode,Name
-Saipan,department_veterans_affairs,,unknown,Commonwealth of the Northern Mariana Islands Veterans Cemetery
-ROTA,usps,,unknown,ROTA
-TINIAN,usps,,unknown,TINIAN
-SAIPAN,usps,,unknown,SAIPAN
-SAIPAN,visa,,unknown,unknown
+Saipan,department_veterans_affairs,"=""96950""",Commonwealth of the Northern Mariana Islands Veterans Cemetery
+ROTA,usps,"=""96951""",ROTA
+TINIAN,usps,"=""96952""",TINIAN
+SAIPAN,usps,"=""96950""",SAIPAN
+SAIPAN,visa,"=""96950""",unknown

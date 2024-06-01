@@ -1,7 +1,7 @@
 City,Place Name,Zipcode,Name
-MOSTAR,visa,,unknown,unknown
-ILIDZA,visa,,unknown,unknown
-SARAJEVO,visa,,unknown,unknown
-BUSOVACA,visa,,unknown,unknown
-BIHAC,visa,,unknown,unknown
-ZENICA,visa,,unknown,unknown
+MOSTAR,visa,"=""88000""",unknown
+ILIDZA,visa,"=""71000""",unknown
+SARAJEVO,visa,"=""71000""",unknown
+BUSOVACA,visa,"=""72260""",unknown
+BIHAC,visa,"=""77000""",unknown
+ZENICA,visa,"=""72000""",unknown

@@ -1,14 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1481,starbucks_eu,Tessinerplatz,"Seestrasse 19, 8002 Zurich",Zurich,Zurich,,CH,+41 43 421 42 42,,,Starbucks,Q37158
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZURICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-,visa,,,ZUERICH,ZH,,CH,,,,,
-b3415009178b8af1e6568943e4fd8f3b,western_union,SBB CFF FFS,,Zurich Enge,ZH,,CH,+41 800 007 107,https://location.westernunion.com/ch/zh/zurich-enge/b3415009178b8af1e6568943e4fd8f3b,Mo-Fr 07:00-19:00; Sa-Su 09:30-17:30,Western Union,Q861042
+1481,starbucks_eu,Tessinerplatz,"Seestrasse 19, 8002 Zurich",Zurich,Zurich,8002,CH,+41 43 421 42 42,,,Starbucks,Q37158
+,visa,,,ZUERICH,ZH,8002,CH,,,,,
+,visa,,,ZUERICH,ZH,8002,CH,,,,,
+,visa,,,ZUERICH,ZH,8002,CH,,,,,
+,visa,,,ZUERICH,ZH,8002,CH,,,,,
+,visa,,,ZUERICH,ZH,8002,CH,,,,,
+,visa,,,ZURICH,ZH,8002,CH,,,,,
+,visa,,,ZUERICH,ZH,8002,CH,,,,,
+,visa,,,ZUERICH,ZH,8002,CH,,,,,
+,visa,,,ZUERICH,ZH,8002,CH,,,,,
+,visa,,,ZUERICH,ZH,8002,CH,,,,,
+,visa,,,ZUERICH,ZH,8002,CH,,,,,
+b3415009178b8af1e6568943e4fd8f3b,western_union,SBB CFF FFS,,Zurich Enge,ZH,8002,CH,+41 800 007 107,https://location.westernunion.com/ch/zh/zurich-enge/b3415009178b8af1e6568943e4fd8f3b,Mo-Fr 07:00-19:00; Sa-Su 09:30-17:30,Western Union,Q861042

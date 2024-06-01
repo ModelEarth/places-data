@@ -1,20 +1,20 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-144059,conad_it,Conad,"VIA CASERTA 10, 63821 PORTO SANT'ELPIDIO",,FM,,IT,+39 0734 877371,https://www.conad.it/ricerca-negozi/conad-via-caserta-10-63821-porto-santelpidio--007668,Mo-Sa 08:00-20:30; Su 09:00-13:00,Conad,Q639075
-144066,conad_it,,"VIA IV NOVEMBRE 18, 63821 PORTO SANT'ELPIDIO",,FM,,IT,+39 0734 900260,https://www.conad.it/ricerca-negozi/margherita-conad-via-iv-novembre-18-63821-porto-santelpidio--001863,"Mo-We 08:00-13:15,17:00-20:00; Th 08:00-13:15; Fr-Sa 08:00-13:15,17:00-20:00",Margherita Conad,
-143778,conad_it,Spazio Conad,"Via Fratte 41, 63821 PORTO SANT'ELPIDIO",,FM,,IT,+39 0734 99821,https://www.conad.it/ricerca-negozi/spazio-conad-via-fratte-41-63821-porto-santelpidio--010087,Mo-Su 09:00-20:30,Spazio Conad,Q118130063
-70126,giunti_al_punto_it,Libreria Giunti al Punto Porto Sant'Elpidio,"Via Fratte 41, c/o Centro Commerciale Cityper-auchan, 63821 Porto Sant'elpidio FM",Porto Sant'elpidio,FM,,IT,+39 0734 997218,,Mo-Su 09:00-20:30,Giunti al Punto,Q76505309
-74134973,moneygram,PAPARINI CINZIA,,PORTO SANT ELPIDIO,FM,,IT,+39 346 219 9498,,24/7,MoneyGram,Q1944412
-68491790,moneygram,PINK ROSE INTERNATIONAL,,PORTO SANT ELPIDIO,FM,,IT,+39 0734 909689,,Mo-Su 07:00-21:00,MoneyGram,Q1944412
-00PV004096,q8_italia,Q8 Easy,,PORTO SANT'ELPIDIO,FM,,IT,,,,Q8 Easy,Q1806948
-,visa,,,PORTO SANT'ELPIDIO,FM,,IT,,,,,
-,visa,,,PORTO SANT'ELPIDIO,FM,,IT,,,,,
-,visa,,,PORTO SANT'ELPIDIO,FM,,IT,,,,,
-,visa,,,PORTO SANT'ELPIDIO,FM,,IT,,,,,
-,visa,,,PORTO SANT'ELPIDIO,FM,,IT,,,,,
-7e53b654eb670b433478c1a3f786e71f,western_union,DI TUTTI I COLORI DI PAPARINI,,Porto Sant Elpidio,FERMO,,IT,+39 0734 900895,https://location.westernunion.com/it/fermo/porto-sant-elpidio/7e53b654eb670b433478c1a3f786e71f,Mo 08:00-13:00; Tu-Sa 08:00-20:00; Su 08:00-13:00,Western Union,Q861042
-c3c333e9654cf06d7de48122aeae97d6,western_union,FILONI MAURO,,Porto Sant Elpidio,FERMO,,IT,+39 0734 877052,https://location.westernunion.com/it/fermo/porto-sant-elpidio/c3c333e9654cf06d7de48122aeae97d6,Mo-Sa 07:30-20:30,Western Union,Q861042
-3f10caaf3418dabd6ba2555e5851aa12,western_union,TALUKDAR JASHIM,,Porto Sant Elpidio,FERMO,,IT,+39 0734 301186,https://location.westernunion.com/it/fermo/porto-sant-elpidio/3f10caaf3418dabd6ba2555e5851aa12,Mo-Su 08:30-22:00,Western Union,Q861042
-66ef425523138312d536d5685efc33d5,western_union,SIMONI DAVID,,Porto Sant Elpidio,FERMO,,IT,+39 0734 992011,https://location.westernunion.com/it/fermo/porto-sant-elpidio/66ef425523138312d536d5685efc33d5,Mo-Sa 07:30-20:00,Western Union,Q861042
-2ef06ebd247e169838804806d58e80a4,western_union,SINGH NARINDER,,Porto Sant Elpidio,FERMO,,IT,+39 0734 909689,https://location.westernunion.com/it/fermo/porto-sant-elpidio/2ef06ebd247e169838804806d58e80a4,Mo-Su 10:00-22:00,Western Union,Q861042
-46bdde35424cc2c23a4d543ee9b97e08,western_union,GARDINI EMANUELA,,Porto Sant Elpidio,FERMO,,IT,+39 0734 900211,https://location.westernunion.com/it/fermo/porto-sant-elpidio/46bdde35424cc2c23a4d543ee9b97e08,Mo-Su 07:00-20:00,Western Union,Q861042
-5a4941ad64f2b1af196fd086421c5357,western_union,IUALE ALBERTO,,Porto Sant Elpidio,FERMO,,IT,+39 0734 991933,https://location.westernunion.com/it/fermo/porto-sant-elpidio/5a4941ad64f2b1af196fd086421c5357,Mo-Sa 09:30-20:30; Su 08:00-13:00,Western Union,Q861042
+144059,conad_it,Conad,"VIA CASERTA 10, 63821 PORTO SANT'ELPIDIO",,FM,63821,IT,+39 0734 877371,https://www.conad.it/ricerca-negozi/conad-via-caserta-10-63821-porto-santelpidio--007668,Mo-Sa 08:00-20:30; Su 09:00-13:00,Conad,Q639075
+144066,conad_it,,"VIA IV NOVEMBRE 18, 63821 PORTO SANT'ELPIDIO",,FM,63821,IT,+39 0734 900260,https://www.conad.it/ricerca-negozi/margherita-conad-via-iv-novembre-18-63821-porto-santelpidio--001863,"Mo-We 08:00-13:15,17:00-20:00; Th 08:00-13:15; Fr-Sa 08:00-13:15,17:00-20:00",Margherita Conad,
+143778,conad_it,Spazio Conad,"Via Fratte 41, 63821 PORTO SANT'ELPIDIO",,FM,63821,IT,+39 0734 99821,https://www.conad.it/ricerca-negozi/spazio-conad-via-fratte-41-63821-porto-santelpidio--010087,Mo-Su 09:00-20:30,Spazio Conad,Q118130063
+70126,giunti_al_punto_it,Libreria Giunti al Punto Porto Sant'Elpidio,"Via Fratte 41, c/o Centro Commerciale Cityper-auchan, 63821 Porto Sant'elpidio FM",Porto Sant'elpidio,FM,63821,IT,+39 0734 997218,,Mo-Su 09:00-20:30,Giunti al Punto,Q76505309
+74134973,moneygram,PAPARINI CINZIA,,PORTO SANT ELPIDIO,FM,63821,IT,+39 346 219 9498,,24/7,MoneyGram,Q1944412
+68491790,moneygram,PINK ROSE INTERNATIONAL,,PORTO SANT ELPIDIO,FM,63821,IT,+39 0734 909689,,Mo-Su 07:00-21:00,MoneyGram,Q1944412
+00PV004096,q8_italia,Q8 Easy,,PORTO SANT'ELPIDIO,FM,63821,IT,,,,Q8 Easy,Q1806948
+,visa,,,PORTO SANT'ELPIDIO,FM,63821,IT,,,,,
+,visa,,,PORTO SANT'ELPIDIO,FM,63821,IT,,,,,
+,visa,,,PORTO SANT'ELPIDIO,FM,63821,IT,,,,,
+,visa,,,PORTO SANT'ELPIDIO,FM,63821,IT,,,,,
+,visa,,,PORTO SANT'ELPIDIO,FM,63821,IT,,,,,
+7e53b654eb670b433478c1a3f786e71f,western_union,DI TUTTI I COLORI DI PAPARINI,,Porto Sant Elpidio,FERMO,63821,IT,+39 0734 900895,https://location.westernunion.com/it/fermo/porto-sant-elpidio/7e53b654eb670b433478c1a3f786e71f,Mo 08:00-13:00; Tu-Sa 08:00-20:00; Su 08:00-13:00,Western Union,Q861042
+c3c333e9654cf06d7de48122aeae97d6,western_union,FILONI MAURO,,Porto Sant Elpidio,FERMO,63821,IT,+39 0734 877052,https://location.westernunion.com/it/fermo/porto-sant-elpidio/c3c333e9654cf06d7de48122aeae97d6,Mo-Sa 07:30-20:30,Western Union,Q861042
+3f10caaf3418dabd6ba2555e5851aa12,western_union,TALUKDAR JASHIM,,Porto Sant Elpidio,FERMO,63821,IT,+39 0734 301186,https://location.westernunion.com/it/fermo/porto-sant-elpidio/3f10caaf3418dabd6ba2555e5851aa12,Mo-Su 08:30-22:00,Western Union,Q861042
+66ef425523138312d536d5685efc33d5,western_union,SIMONI DAVID,,Porto Sant Elpidio,FERMO,63821,IT,+39 0734 992011,https://location.westernunion.com/it/fermo/porto-sant-elpidio/66ef425523138312d536d5685efc33d5,Mo-Sa 07:30-20:00,Western Union,Q861042
+2ef06ebd247e169838804806d58e80a4,western_union,SINGH NARINDER,,Porto Sant Elpidio,FERMO,63821,IT,+39 0734 909689,https://location.westernunion.com/it/fermo/porto-sant-elpidio/2ef06ebd247e169838804806d58e80a4,Mo-Su 10:00-22:00,Western Union,Q861042
+46bdde35424cc2c23a4d543ee9b97e08,western_union,GARDINI EMANUELA,,Porto Sant Elpidio,FERMO,63821,IT,+39 0734 900211,https://location.westernunion.com/it/fermo/porto-sant-elpidio/46bdde35424cc2c23a4d543ee9b97e08,Mo-Su 07:00-20:00,Western Union,Q861042
+5a4941ad64f2b1af196fd086421c5357,western_union,IUALE ALBERTO,,Porto Sant Elpidio,FERMO,63821,IT,+39 0734 991933,https://location.westernunion.com/it/fermo/porto-sant-elpidio/5a4941ad64f2b1af196fd086421c5357,Mo-Sa 09:30-20:30; Su 08:00-13:00,Western Union,Q861042

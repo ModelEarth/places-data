@@ -1,43 +1,43 @@
 City,Place Name,Zipcode,Name
-Montpellier,apple,,unknown,Apple Odysseum
-Chatellerault,avis,,unknown,Avis France Chatellerault
-Montlucon,avis,,unknown,Avis France Montlucon
-Montpellier,hugo_boss,,unknown,BOSS Menswear Shop
-Montpellier Cedex 02,hugo_boss,,unknown,BOSS Men's Bodywear & Hosiery Shop
-MONTPELLIER,hugo_boss,,unknown,HUGO Shop
-MONTBLANC,shell,,unknown,BEZIERS MONTBLANC NORD A9
-Montpellier,vans,,unknown,VANS Store Montpellier
-LE BOSC,visa,,unknown,unknown
-PEZENAS,visa,,unknown,unknown
-SERIGNAN,visa,,unknown,unknown
-COLOMBIERS,visa,,unknown,unknown
-AGDE,visa,,unknown,unknown
-BEZIERS,visa,,unknown,unknown
-MARSEILLAN,visa,,unknown,unknown
-ST CHINIAN,visa,,unknown,unknown
-SETE,visa,,unknown,unknown
-FRONTIGNAN,visa,,unknown,unknown
-BALARUC LE VIEUX,visa,,unknown,unknown
-BEDARIEUX,visa,,unknown,unknown
-LATTES,visa,,unknown,unknown
-ST JEAN DE VEDAS,visa,,unknown,unknown
-PIGNAN,visa,,unknown,unknown
-LA GRANDE MOTTE,visa,,unknown,unknown
-PEROLS,visa,,unknown,unknown
-CLERMONT L HERAULT,visa,,unknown,unknown
-MONTPELLIER,visa,,unknown,unknown
-JUVIGNAC,visa,,unknown,unknown
-MAUGUIO,visa,,unknown,unknown
-CASTELNAU LE LEZ,visa,,unknown,unknown
-GIGNAC,visa,,unknown,unknown
-ST AUNES,visa,,unknown,unknown
-LE CRES,visa,,unknown,unknown
-JACOU,visa,,unknown,unknown
-CASTRIES,visa,,unknown,unknown
-ST GELY DU FESC,visa,,unknown,unknown
-LUNEL,visa,,unknown,unknown
-LODEVE,visa,,unknown,unknown
-LUNEL CEDEX,visa,,unknown,unknown
-GANGES,visa,,unknown,unknown
-Pignan,western_union,,unknown,LE TURENNE
-Montpellier,western_union,,unknown,ALLO CYBER 34
+Montpellier,apple,"=""34000""",Apple Odysseum
+Chatellerault,avis,"=""86100""",Avis France Chatellerault
+Montlucon,avis,"=""03100""",Avis France Montlucon
+Montpellier,hugo_boss,"=""34000""",BOSS Menswear Shop
+Montpellier Cedex 02,hugo_boss,"=""34045""",BOSS Men's Bodywear & Hosiery Shop
+MONTPELLIER,hugo_boss,"=""34000""",HUGO Shop
+MONTBLANC,shell,"=""34290""",BEZIERS MONTBLANC NORD A9
+Montpellier,vans,"=""34000""",VANS Store Montpellier
+LE BOSC,visa,"=""34700""",unknown
+PEZENAS,visa,"=""34120""",unknown
+SERIGNAN,visa,"=""34410""",unknown
+COLOMBIERS,visa,"=""34440""",unknown
+AGDE,visa,"=""34300""",unknown
+BEZIERS,visa,"=""34500""",unknown
+MARSEILLAN,visa,"=""34340""",unknown
+ST CHINIAN,visa,"=""34360""",unknown
+SETE,visa,"=""34200""",unknown
+FRONTIGNAN,visa,"=""34110""",unknown
+BALARUC LE VIEUX,visa,"=""34540""",unknown
+BEDARIEUX,visa,"=""34600""",unknown
+LATTES,visa,"=""34970""",unknown
+ST JEAN DE VEDAS,visa,"=""34430""",unknown
+PIGNAN,visa,"=""34570""",unknown
+LA GRANDE MOTTE,visa,"=""34280""",unknown
+PEROLS,visa,"=""34470""",unknown
+CLERMONT L HERAULT,visa,"=""34800""",unknown
+MONTPELLIER,visa,"=""34000""",unknown
+JUVIGNAC,visa,"=""34990""",unknown
+MAUGUIO,visa,"=""34130""",unknown
+CASTELNAU LE LEZ,visa,"=""34170""",unknown
+GIGNAC,visa,"=""34150""",unknown
+ST AUNES,visa,"=""34130""",unknown
+LE CRES,visa,"=""34920""",unknown
+JACOU,visa,"=""34830""",unknown
+CASTRIES,visa,"=""34160""",unknown
+ST GELY DU FESC,visa,"=""34980""",unknown
+LUNEL,visa,"=""34400""",unknown
+LODEVE,visa,"=""34700""",unknown
+LUNEL CEDEX,visa,"=""34402""",unknown
+GANGES,visa,"=""34190""",unknown
+Pignan,western_union,"=""34570""",LE TURENNE
+Montpellier,western_union,"=""34080""",ALLO CYBER 34

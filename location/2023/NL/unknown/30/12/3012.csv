@@ -1,3 +1,61 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-donkey_rotterdam_den_haag:5219,gbfs,Hugo Boss Kruiskade,,,,,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
-donkey_rt:5219,gbfs,Hugo Boss Kruiskade,,,,,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+80002434,abn_amro_nl,ABN AMRO,,ROTTERDAM,,3012,NL,,,Mo-Fr 10:00-17:00,ABN AMRO,Q287471
+3012001,abn_amro_nl,Geldmaat,,Rotterdam,,3012,NL,,,Mo-Su 07:00-23:00,ABN AMRO,Q287471
+3012006,abn_amro_nl,Geldmaat,,Rotterdam,,3012,NL,,,Mo-Fr 07:00-22:00; Sa-Su 08:00-22:00,ABN AMRO,Q287471
+3012003,abn_amro_nl,Geldmaat,,Rotterdam,,3012,NL,,,Mo-Su 07:00-22:00,ABN AMRO,Q287471
+3012012,abn_amro_nl,Geldmaat,,Rotterdam,,3012,NL,,,Mo-Su 07:00-22:00,ABN AMRO,Q287471
+3012014,abn_amro_nl,Geldmaat,,Rotterdam,,3012,NL,,,Mo-Su 07:00-22:00,ABN AMRO,Q287471
+3012KAA,abn_amro_nl,Geldmaat,,ROTTERDAM,,3012,NL,,,Mo-Su 07:00-22:00,ABN AMRO,Q287471
+3012002,abn_amro_nl,Geldmaat,,Rotterdam,,3012,NL,,,Mo-Su 07:00-23:00,ABN AMRO,Q287471
+1340,action,Rotterdam,,Rotterdam,,3012,NL,,https://www.action.com/nl-nl/winkels/rotterdam-karel-doormanstraat/,,Action,Q2634111
+https://storelocations.ae.com/#1000344411,american_eagle_outfitters,American Eagle & Aerie Store Korte Lijnbaan 53,,Rotterdam,,3012,NL,+31 10 899 5755,https://storelocations.ae.com/nl/all/rotterdam/korte-lijnbaan-53.html,Mo 11:00-19:00; Tu-Th 10:00-19:00; Fr 10:00-21:00; Sa 10:00-19:00; Su 12:00-18:00,American Eagle & Aerie Store,Q2842931
+127,america_today,"Rotterdam Oude Binnenweg (AT, AT Junior & Vintage)",,Rotterdam,,3012,NL,+31 88 022 6127,,Mo 12:00-18:00; Tu-Sa 10:00-18:00; Su 12:00-18:00,America Today,Q97011125
+https://www.bever.nl/winkels/rotterdam-centrum.html,bever_nl,Bever Rotterdam City,,Rotterdam,,3012,NL,+31 85 888 5088,https://www.bever.nl/winkels/rotterdam-centrum.html,Mo 12:00-18:00; Tu-Fr 10:00-18:00; Sa 10:00-17:30; Su 12:00-17:30,Bever,Q123596881
+26890,burgerking,Burger King,,Rotterdam,,3012,NL,+31 10 261 0911,https://www.burgerking.nl/store-locator/store/restaurant_89983,Mo-Su 11:00-23:00,Burger King,Q177054
+6156,burgerking,Burger King,,Rotterdam,,3012,NL,+31 10 411 5033,https://www.burgerking.nl/store-locator/store/restaurant_3500,Mo-Th 11:00-23:00; Fr-Sa 10:00-02:00; Su 10:00-23:00,Burger King,Q177054
+rotterdam/923,claires,Shop oorpiercings en sieraden bij Rotterdam Beurstraverse,,Rotterdam,,3012,NL,+31 10 213 6715,https://stores.claires.com/nl/nl-zh/rotterdam/923.html,Mo 12:00-18:00; Tu-Th 10:00-18:00; Fr 10:00-21:00; Sa 10:00-18:00; Su 12:00-17:30,Claire's,Q2974996
+211688,crocs_eu,Crocs Store Rotterdam,,Rotterdam,,3012,NL,+31 10 413 5419,,,Crocs,Q926699
+0070116101161,decathlon_nl,Rotterdam Coolsingel,,Rotterdam,,3012,NL,+31 85 000 3637,https://www.decathlon.nl/store-view/sportwinkel-rotterdam-coolsingel-0070116101161,Mo 11:00-19:00; Tu-Th 10:00-19:00; Fr 10:00-21:00; Sa 10:00-19:00; Su 11:00-18:00,Decathlon,Q509349
+0001052633,ecco,ECCO Rotterdam,,ROTTERDAM,,3012,NL,+31 85 114 9101,,Mo 12:00-18:00; Tu-Th 10:00-18:00; Fr 10:00-21:00; Sa 10:00-18:00; Su 12:00-18:00,Ecco,Q1280255
+donkey_rotterdam_den_haag:2520,gbfs,"COS, Karel Doormanstraat ",,,,3012,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rotterdam_den_haag:4171,gbfs,Kortenaerstraat ,,,,3012,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rotterdam_den_haag:5219,gbfs,Hugo Boss Kruiskade,,,,3012,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rotterdam_den_haag:2415,gbfs,Oude Luxor theatre,,,,3012,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rt:2520,gbfs,"COS, Karel Doormanstraat ",,,,3012,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+donkey_rt:4171,gbfs,Kortenaerstraat ,,,,3012,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+donkey_rt:5219,gbfs,Hugo Boss Kruiskade,,,,3012,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+donkey_rt:2415,gbfs,Oude Luxor theatre,,,,3012,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+0003024154,g_star_raw,G-Star RAW Store Rotterdam Lijnbaan,,ROTTERDAM,,3012,NL,+31 10 413 8185,https://www.g-star.com/en_us/stores/nl/g-star-raw-store-rotterdam-lijnbaan,Mo 12:00-12:00; Tu-Sa 10:00-10:00; Su 12:00-12:00,G-Star Raw,Q1484081
+NL0064,hm,H&M Rotterdam Lijnbaan,,Rotterdam,,3012,NL,+31 900 1988,,Mo 11:00-19:00; Tu-Th 10:00-19:00; Fr 10:00-21:00; Sa 10:00-19:00; Su 12:00-19:00,H&M,Q188326
+7636,holland_and_barrett,R'DAM BEURSTRAVERSE,,Rotterdam,,3012,NL,+31 10 413 3574,https://www.hollandandbarrett.com/stores/rotterdam-beurstraverse-7636/,Mo 12:00-18:00; Tu-Th 10:00-18:00; Fr 10:00-21:00; Sa 10:00-18:00; Su 12:00-18:00,Holland & Barrett,Q5880870
+7694,holland_and_barrett,R'DAM OUDE BINNENWEG,,Rotterdam,,3012,NL,+31 10 213 2375,https://www.hollandandbarrett.com/stores/rotterdam-oude-binnenweg-7694/,Mo 12:00-18:00; Tu-Th 10:00-18:00; Fr 10:00-21:00; Sa 10:00-18:00; Su 12:00-17:30,Holland & Barrett,Q5880870
+3776,jack_and_jones,Rotterdam - Lijnbaan,,Rotterdam,,3012,NL,+31 10 313 0783,,,Jack & Jones,Q6077665
+501,kpn_nl,KPN winkel,,Rotterdam,,3012,NL,,https://www.kpn.com/w3/vind-een-winkel/winkel/rotterdam/501,Mo 12:00-18:00; Tu-Th 10:00-18:00; Fr 10:00-21:00; Sa 10:00-18:00; Su 12:00-18:00,KPN,Q338633
+NL027,longchamp,De Bijenkorf Rotterdam,,ROTTERDAM,,3012,NL,+31 6 45088990,,,Longchamp,Q1869471
+RTMMN,marriott,Rotterdam Marriott Hotel,,Rotterdam,,3012,NL,+31 10 430 2000,https://www.marriott.com/RTMMN,,Marriott Hotels & Resorts,Q3918608
+https://www.sixt.co.uk/car-hire/netherlands/rotterdam/rotterdam-city-hilton-hotel/,sixt,Car Hire Rotterdam City/Hilton Hotel | SIXT rent a car,,Rotterdam,,3012,NL,,https://www.sixt.co.uk/car-hire/netherlands/rotterdam/rotterdam-city-hilton-hotel/,Mo-Fr 08:00-18:00; Sa 09:00-13:00,SIXT,Q705664
+https://www.spar.nl/winkels/spar-city-witte-de-with-78/,spar_nl,SPAR city Witte de With,,Rotterdam,,3012,NL,+31 10 413 5852,https://prod.spar.nl/winkels/spar-city-witte-de-with-78/,Mo-Fr 07:30-22:00; Sa 08:00-22:00; Su 10:30-20:00,Spar,Q610492
+https://restaurants.subway.com/#14924154,subway,Subway,,Rotterdam,,3012,NL,+31 10 414 0505,https://restaurants.subway.com/nl/nederland/rotterdam/westblaak-13,Mo-Sa 10:00-18:00; Su 11:00-16:30,Subway,Q244457
+https://restaurants.subway.com/#14927251,subway,Subway,,Rotterdam,,3012,NL,+31 10 213 5851,https://restaurants.subway.com/nl/nederland/rotterdam/stadhuisplein-38,Mo-Th 10:00-18:00; Fr-Sa 10:00-19:00; Su 10:00-18:00,Subway,Q244457
+nl-rotterdam-rotterdam,sunglass_hut_2,Rotterdam,De Bijenkorf,Rotterdam,,3012,NL,+31 88 245 9619,https://nl.sunglasshut.com/nl/store-locator/rotterdam-rotterdam,Mo 11:00-19:00; Tu-Th 10:00-19:00; Fr 10:00-21:00; Sa 09:30-19:00; Su 12:00-18:00,Sunglass Hut,Q136311
+https://stores.superdry.com/#17290757,superdry,Superdry  Rotterdam,,Rotterdam,,3012,NL,+31 10 413 1715,https://stores.superdry.com/nl/rotterdam/oude-binnenweg-113,Mo 12:00-18:00; Tu-Sa 10:00-18:00; Su 12:00-17:00,Superdry,Q1684445
+THNL0022,tommy_hilfiger,Tommy Hilfiger,,Rotterdam,,3012,NL,+31 10 214 3123,,,Tommy Hilfiger,Q634881
+THNL0039,tommy_hilfiger,Tommy Hilfiger,,Rotterdam,,3012,NL,+31 20 808 9333,,,Tommy Hilfiger,Q634881
+N770038,united_colors_of_benetton,Benetton Rotterdam,,ROTTERDAM,,3012,NL,+31 6 11331370,,Mo 11:00-20:00; Tu-Th 10:00-20:00; Fr 10:00-21:00; Sa 10:00-20:00; Su 11:00-19:00,United Colors of Benetton,Q817139
+N770146,united_colors_of_benetton,Benetton Rotterdam,,ROTTERDAM,,3012,NL,+31 6 11331370,,Mo 11:00-19:00; Tu-Th 10:00-19:00; Fr 10:00-21:00; Sa 10:00-19:00; Su 12:00-19:00,United Colors of Benetton,Q817139
+https://stores.vanharen.nl/#55185661,vanharen_be_nl,vanHaren winkel Rotterdam Binnenwegplein 10,,Rotterdam,,3012,NL,+31 10 414 0750,https://stores.vanharen.nl/nl-nl/nl/zuid-holland/rotterdam/binnenwegplein-10,Mo 12:00-18:00; Tu-Th 09:00-18:00; Fr 09:00-21:00; Sa 09:00-18:00; Su 12:00-18:00,vanHaren,Q62390668
+,visa,,,ROTTERDAM,,3012,NL,,,,,
+,visa,,,ROTTERDAM,,3012,NL,,,,,
+,visa,,,ROTTERDAM,,3012,NL,,,,,
+,visa,,,ROTTERDAM,,3012,NL,,,,,
+,visa,,,ROTTERDAM,,3012,NL,,,,,
+,visa,,,ROTTERDAM,,3012,NL,,,,,
+,visa,,,ROTTERDAM,,3012,NL,,,,,
+,visa,,,ROTTERDAM,,3012,NL,,,,,
+,visa,,,ROTTERDAM,,3012,NL,,,,,
+,visa,,,ROTTERDAM,,3012,NL,,,,,
+,visa,,,ROTTERDAM,,3012,NL,,,,,
+,visa,,,ROTTERDAM,,3012,NL,,,,,
+,visa,,,ROTTERDAM,,3012,NL,,,,,
+,visa,,,ROTTERDAM,,3012,NL,,,,,
+,visa,,,ROTTERDAM,,3012,NL,,,,,

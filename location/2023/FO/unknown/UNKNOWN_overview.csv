@@ -1,7 +1,7 @@
 City,Place Name,Zipcode,Name
-Sorvagur,alamo,,unknown,Vagar Airport
-Sorvagur,enterprise,,unknown,Vagar Airport
-Sorvagur,national,,unknown,Vagar Airport
-Vagar,sixt,,unknown,Car Hire Vagar Airport | SIXT rent a car
-Torshavn,sixt,,unknown,Car Hire Torshavn | SIXT rent a car
-FAEROERNE,thebodyshop,,unknown,Faeroerne The Body Shop Store
+Sorvagur,alamo,"=""380""",Vagar Airport
+Sorvagur,enterprise,"=""380""",Vagar Airport
+Sorvagur,national,"=""380""",Vagar Airport
+Vagar,sixt,"=""380""",Car Hire Vagar Airport | SIXT rent a car
+Torshavn,sixt,"=""100""",Car Hire Torshavn | SIXT rent a car
+FAEROERNE,thebodyshop,"=""100""",Faeroerne The Body Shop Store

@@ -1,23 +1,23 @@
 City,Place Name,Zipcode,Name
-unknown,iceland_foods,,unknown,Iceland
-Aberdare,j_d_wetherspoon,6 High Street Aberdare Rhondda Cynon Taff CF44 7AA,unknown,Yr Ieuan Ap Iago
-Pontypridd,j_d_wetherspoon,4–9 Broadway/Sardis Road Pontypridd Rhondda Cynon Taff CF37 1BA,unknown,The Tumble Inn
-Trehafod,marstons_plc,Coedcae Road Trehafod Pontypridd Rhonda CF37 2NW,unknown,Bertie
-Porth,morrisons_gb,,unknown,Porth
-Porth,premier_gb,,unknown,Premier Trebanog Stores
-Cwmparc,premier_gb,,unknown,Premier Cwmparc Convenience Store
-Tonyrefail,premier_gb,,unknown,Premier Capel Hill Store
-Tonypandy,premier_gb,,unknown,Premier Trealaw Store
-Treorchy,premier_gb,,unknown,Premier HKR Convenience Stores
-Pontypridd,premier_gb,,unknown,Premier The Village Trading Post
-Ystrad,premier_gb,,unknown,Premier Valley Stores
-Llantrisant,specsavers,,unknown,Talbot Green
-Pontypridd,specsavers,,unknown,Pontypridd
-Aberdare,specsavers,,unknown,Aberdare
-PONTYPRIDD,visa,,unknown,unknown
-PORTH,visa,,unknown,unknown
-ABERCYNON,visa,,unknown,unknown
-GLYNRHEDYN,visa,,unknown,unknown
-ABERDARE,visa,,unknown,unknown
-ABERDAR,visa,,unknown,unknown
-Pontypridd,western_union,,unknown,H AND T PAWNBROKERS PONTYPRIDD
+unknown,iceland_foods,"=""CF42 6AS""",Iceland
+Aberdare,j_d_wetherspoon,"=""CF44 7AA""",Yr Ieuan Ap Iago
+Pontypridd,j_d_wetherspoon,"=""CF37 1BA""",The Tumble Inn
+Trehafod,marstons_plc,"=""CF37 2NW""",Bertie
+Porth,morrisons_gb,"=""CF39 9BA""",Porth
+Porth,premier_gb,"=""CF39 9DY""",Premier Trebanog Stores
+Cwmparc,premier_gb,"=""CF42 6LF""",Premier Cwmparc Convenience Store
+Tonyrefail,premier_gb,"=""CF39 8YU""",Premier Capel Hill Store
+Tonypandy,premier_gb,"=""CF40 2UB""",Premier Trealaw Store
+Treorchy,premier_gb,"=""CF42 5PD""",Premier HKR Convenience Stores
+Pontypridd,premier_gb,"=""CF38 1DB""",Premier The Village Trading Post
+Ystrad,premier_gb,"=""CF41 7QY""",Premier Valley Stores
+Llantrisant,specsavers,"=""CF72 8LW""",Talbot Green
+Pontypridd,specsavers,"=""CF37 4TD""",Pontypridd
+Aberdare,specsavers,"=""CF44 7LB""",Aberdare
+PONTYPRIDD,visa,"=""CF37 4RB""",unknown
+PORTH,visa,"=""CF39 8SP""",unknown
+ABERCYNON,visa,"=""CF45 4RE""",unknown
+GLYNRHEDYN,visa,"=""CF43 4RR""",unknown
+ABERDARE,visa,"=""CF44 7DP""",unknown
+ABERDAR,visa,"=""CF449SN""",unknown
+Pontypridd,western_union,"=""CF37 4UL""",H AND T PAWNBROKERS PONTYPRIDD

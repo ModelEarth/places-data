@@ -1,32 +1,38 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-197450,bluerhino,Dollar General #21445,,Somerville,TX,,US,+1 303-589-9918,,,Blue Rhino,Q65681213
-193448,bluerhino,Brookshire Brothers #65,,Somerville,TX,,US,+1 979-596-2650,,,Blue Rhino,Q65681213
-164783,bluerhino,Family Dollar #09290,,Somerville,TX,,US,+1 979-596-1324,,,Blue Rhino,Q65681213
-163636,bluerhino,Cefco dba Taylor #0068,,Somerville,TX,,US,+1 979-596-3858,,,Blue Rhino,Q65681213
-164987,bluerhino,Family Dollar #10797,,Somerville,TX,,US,+1 979-431-6278,,,Blue Rhino,Q65681213
-21445,dollar_general,Dollar General,,Somerville,TX,,US,+1 346-352-8965,https://www.dollargeneral.com/store-directory/tx/somerville/21445,Mo-Su 08:00-22:00,Dollar General,Q145168
-29290,family_dollar_us,FAMILY DOLLAR #9290,,Somerville,TX,,US,+1 979-431-6279,https://www.familydollar.com/locations/tx/somerville/29290/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
-https://local.fedex.com/#25230588,fedex,,,Somerville,TX,,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/somerville/cllac,,FedEx,Q459477
-4437,little_free_library,Cherisse Christman #4437 Somerville TX,,Somerville,TX,,US,,,,Little Free Library,Q6650101
-https://locations.oreillyauto.com/tx/somerville/check-engine-light-testing-6690.html,oreilly,Your Somerville O'Reilly Auto Parts Store,,Somerville,TX,,US,+1 979-596-0424,https://locations.oreillyauto.com/tx/somerville/check-engine-light-testing-6690.html,Mo-Sa 07:30-21:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/tx/somerville/battery-testing-6690.html,oreilly,Your Somerville O'Reilly Auto Parts Store,,Somerville,TX,,US,+1 979-596-0424,https://locations.oreillyauto.com/tx/somerville/battery-testing-6690.html,Mo-Sa 07:30-21:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/tx/somerville/autopartes-6690.html,oreilly,O'Reilly Auto Parts,,Somerville,TX,,US,+1 979-596-0424,https://locations.oreillyauto.com/tx/somerville/autopartes-6690.html,Mo-Sa 07:30-21:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/tx/somerville/wiper-installation-6690.html,oreilly,Your Somerville O'Reilly Auto Parts Store,,Somerville,TX,,US,+1 979-596-0424,https://locations.oreillyauto.com/tx/somerville/wiper-installation-6690.html,Mo-Sa 07:30-21:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
-0813381100,sunoco_us,Sunoco,,SOMERVILLE,TX,,US,+1 979-596-3600,,Mo-Sa 06:00-22:00; Su 07:00-22:00,Sunoco,Q1423218
-0244569000,sunoco_us,Sunoco,,SOMERVILLE,TX,,US,+1 979-596-2700,,,Sunoco,Q1423218
-1382044,usps,SOMERVILLE,,SOMERVILLE,TX,,US,+1 979-596-1613,,"Mo-Fr 09:00-11:00,12:00-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
-7787900005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,199 8TH ST,SOMERVILLE,TX,,US,,,,United States Postal Service,Q668687
-7787900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,199 8TH ST,SOMERVILLE,TX,,US,,,,United States Postal Service,Q668687
-7787900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,199 8TH ST,SOMERVILLE,TX,,US,,,,United States Postal Service,Q668687
-,visa,,,SOMERVILLE,TX,,US,,,,,
-,visa,,,SOMERVILLE,TX,,US,,,,,
-,visa,,,SOMERVILLE,TX,,US,,,,,
-,visa,,,SOMERVILLE,TX,,US,,,,,
-,visa,,,SOMERVILLE,TX,,US,,,,,
-,visa,,,SOMMERVILLE,TX,,US,,,,,
-,visa,,,SOMERVILLE,TX,,US,,,,,
-,visa,,,SOMERVILLE,TX,,US,,,,,
-,visa,,,SOMERVILLE,TX,,US,,,,,
-,visa,,,SOMERVILLE,TX,,US,,,,,
-,visa,,,SOMERVILLE,TX,,US,,,,,
-,visa,,,SOMERVILLE,TX,,US,,,,,
+197450,bluerhino,Dollar General #21445,,Somerville,TX,77879,US,+1 303-589-9918,,,Blue Rhino,Q65681213
+193448,bluerhino,Brookshire Brothers #65,,Somerville,TX,77879,US,+1 979-596-2650,,,Blue Rhino,Q65681213
+164783,bluerhino,Family Dollar #09290,,Somerville,TX,77879,US,+1 979-596-1324,,,Blue Rhino,Q65681213
+163636,bluerhino,Cefco dba Taylor #0068,,Somerville,TX,77879,US,+1 979-596-3858,,,Blue Rhino,Q65681213
+164987,bluerhino,Family Dollar #10797,,Somerville,TX,77879,US,+1 979-431-6278,,,Blue Rhino,Q65681213
+ac3ad253-3939-4e41-9880-6c04029a3942,dairy_queen_us,17147 State Highway 36 N,,Somerville,TX,77879,US,+1 979-596-1914,https://www.dairyqueen.com/locations/tx/somerville/17147-state-highway-36-n/4389,,DQ Grill & Chill,Q1141226
+21445,dollar_general,Dollar General,,Somerville,TX,77879,US,+1 346-352-8965,https://www.dollargeneral.com/store-directory/tx/somerville/21445,Mo-Su 08:00-22:00,Dollar General,Q145168
+2051,dollar_general,Dollar General,,Somerville,TX,77879,US,+1 979-271-1041,https://www.dollargeneral.com/store-directory/tx/somerville/2051,Mo-Su 08:00-22:00,Dollar General,Q145168
+29290,family_dollar_us,FAMILY DOLLAR #9290,,Somerville,TX,77879,US,+1 979-431-6279,https://www.familydollar.com/locations/tx/somerville/29290/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+30797,family_dollar_us,FAMILY DOLLAR #10797,,Somerville,TX,77879,US,+1 979-431-6278,https://www.familydollar.com/locations/tx/somerville/30797/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+https://local.fedex.com/#25230588,fedex,,,Somerville,TX,77879,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/somerville/cllac,,FedEx,Q459477
+4437,little_free_library,Cherisse Christman #4437 Somerville TX,,Somerville,TX,77879,US,,,,Little Free Library,Q6650101
+https://locations.oreillyauto.com/tx/somerville/check-engine-light-testing-6690.html,oreilly,Your Somerville O'Reilly Auto Parts Store,,Somerville,TX,77879,US,+1 979-596-0424,https://locations.oreillyauto.com/tx/somerville/check-engine-light-testing-6690.html,Mo-Sa 07:30-21:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/tx/somerville/battery-testing-6690.html,oreilly,Your Somerville O'Reilly Auto Parts Store,,Somerville,TX,77879,US,+1 979-596-0424,https://locations.oreillyauto.com/tx/somerville/battery-testing-6690.html,Mo-Sa 07:30-21:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/tx/somerville/autopartes-6690.html,oreilly,O'Reilly Auto Parts,,Somerville,TX,77879,US,+1 979-596-0424,https://locations.oreillyauto.com/tx/somerville/autopartes-6690.html,Mo-Sa 07:30-21:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/tx/somerville/wiper-installation-6690.html,oreilly,Your Somerville O'Reilly Auto Parts Store,,Somerville,TX,77879,US,+1 979-596-0424,https://locations.oreillyauto.com/tx/somerville/wiper-installation-6690.html,Mo-Sa 07:30-21:00; Su 08:00-20:00,O'Reilly Auto Parts,Q7071951
+0813381100,sunoco_us,Sunoco,,SOMERVILLE,TX,77879,US,+1 979-596-3600,,Mo-Sa 06:00-22:00; Su 07:00-22:00,Sunoco,Q1423218
+0244569000,sunoco_us,Sunoco,,SOMERVILLE,TX,77879,US,+1 979-596-2700,,,Sunoco,Q1423218
+1382044,usps,SOMERVILLE,,SOMERVILLE,TX,77879,US,+1 979-596-1613,,"Mo-Fr 09:00-11:00,12:00-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
+7787900005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,199 8TH ST,SOMERVILLE,TX,77879,US,,,,United States Postal Service,Q668687
+7787900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,199 8TH ST,SOMERVILLE,TX,77879,US,,,,United States Postal Service,Q668687
+7787900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,199 8TH ST,SOMERVILLE,TX,77879,US,,,,United States Postal Service,Q668687
+0000010155,valero,SOMERVILLE MART,,Somerville,TX,77879,US,+1 936-870-6819,https://locations.valero.com/en-us/LocationDetails/Index/17393-HWY-36-S/0000010155,,Valero,Q1283291
+,visa,,,SOMERVILLE,TX,77879,US,,,,,
+,visa,,,SOMERVILLE,TX,77879,US,,,,,
+,visa,,,SOMERVILLE,TX,77879,US,,,,,
+,visa,,,SOMERVILLE,TX,77879,US,,,,,
+,visa,,,SOMERVILLE,TX,77879,US,,,,,
+,visa,,,SOMMERVILLE,TX,77879,US,,,,,
+,visa,,,SOMERVILLE,TX,77879,US,,,,,
+,visa,,,SOMERVILLE,TX,77879,US,,,,,
+,visa,,,SOMERVILLE,TX,77879,US,,,,,
+,visa,,,SOMERVILLE,TX,77879,US,,,,,
+,visa,,,SOMERVILLE,TX,77879,US,,,,,
+,visa,,,SOMERVILLE,TX,77879,US,,,,,
+1b89e50cf8470a55c2de98ffea463da8,western_union,CEFCO #68,,Somerville,TX,77879,US,+1 979-596-3858,https://location.westernunion.com/us/tx/somerville/1b89e50cf8470a55c2de98ffea463da8,Mo-Su 06:00-24:00,Western Union,Q861042
+6023bb499aab3f489705dc67e6abca4f,western_union,BROOKSHIRE BROS #65,,Somerville,TX,77879,US,+1 979-596-2650,https://location.westernunion.com/us/tx/somerville/6023bb499aab3f489705dc67e6abca4f,Mo-Su 08:00-20:00,Western Union,Q861042

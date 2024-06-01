@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1379307,usps,RIDGEVIEW,,RIDGEVIEW,SD,,US,+1 605-733-2400,,Mo-Sa 10:00-12:00,United States Postal Service,Q668687
-5765200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1 HIGHWAY 212,RIDGEVIEW,SD,,US,,,,United States Postal Service,Q668687
-5765200003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1 HIGHWAY 212,RIDGEVIEW,SD,,US,,,,United States Postal Service,Q668687
-,visa,,,LAPLANT,SD,,US,,,,,
+1379307,usps,RIDGEVIEW,,RIDGEVIEW,SD,57652,US,+1 605-733-2400,,Mo-Sa 10:00-12:00,United States Postal Service,Q668687
+5765200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1 HIGHWAY 212,RIDGEVIEW,SD,57652,US,,,,United States Postal Service,Q668687
+5765200003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1 HIGHWAY 212,RIDGEVIEW,SD,57652,US,,,,United States Postal Service,Q668687
+,visa,,,LAPLANT,SD,57652,US,,,,,

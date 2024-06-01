@@ -1,9 +1,9 @@
 City,Place Name,Zipcode,Name
-Massy,alamo,,unknown,Paris Massy TGV Train Station
-Paris,alamo,,unknown,Paris Gare du Nord Train Station
-Roissy,alamo,,unknown,Paris Charles de Gaulle Airport
-Orly,alamo,,unknown,Paris Orly Airport
-Paris,national,,unknown,Paris Montparnasse Train Station
-Roissy,national,,unknown,Paris Charles de Gaulle Airport
-Orly,national,,unknown,Paris Orly Airport
-Massy,national,,unknown,Paris Massy TGV Train Station
+Massy,alamo,"=""91300""",Paris Massy TGV Train Station
+Paris,alamo,"=""75010""",Paris Gare du Nord Train Station
+Roissy,alamo,"=""95716""",Paris Charles de Gaulle Airport
+Orly,alamo,"=""94947""",Paris Orly Airport
+Paris,national,"=""75014""",Paris Montparnasse Train Station
+Roissy,national,"=""95716""",Paris Charles de Gaulle Airport
+Orly,national,"=""94947""",Paris Orly Airport
+Massy,national,"=""91300""",Paris Massy TGV Train Station

@@ -1,9 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25233119,fedex,,,Lyerly,GA,,US,+1 800-463-3339,https://local.fedex.com/en-us/ga/lyerly/dnnja,,FedEx,Q459477
-1371209,usps,LYERLY,,LYERLY,GA,,US,+1 706-895-4444,,Mo-Fr 08:00-12:00; Sa 09:00-12:00,United States Postal Service,Q668687
-3073000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,111 ALPINE ST,LYERLY,GA,,US,,,,United States Postal Service,Q668687
-3073000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,111 ALPINE ST,LYERLY,GA,,US,,,,United States Postal Service,Q668687
-,visa,,,LYERLY,GA,,US,,,,,
-,visa,,,LYERLY,GA,,US,,,,,
-,visa,,,LYERLY,GA,,US,,,,,
-,visa,,,LYERLY,GA,,US,,,,,
+13562,dollar_general,Dollar General,,Lyerly,GA,30730,US,+1 706-591-8107,https://www.dollargeneral.com/store-directory/ga/lyerly/13562,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25233119,fedex,,,Lyerly,GA,30730,US,+1 800-463-3339,https://local.fedex.com/en-us/ga/lyerly/dnnja,,FedEx,Q459477
+1371209,usps,LYERLY,,LYERLY,GA,30730,US,+1 706-895-4444,,Mo-Fr 08:00-12:00; Sa 09:00-12:00,United States Postal Service,Q668687
+3073000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,111 ALPINE ST,LYERLY,GA,30730,US,,,,United States Postal Service,Q668687
+3073000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,111 ALPINE ST,LYERLY,GA,30730,US,,,,United States Postal Service,Q668687
+,visa,,,LYERLY,GA,30730,US,,,,,
+,visa,,,LYERLY,GA,30730,US,,,,,
+,visa,,,LYERLY,GA,30730,US,,,,,
+,visa,,,LYERLY,GA,30730,US,,,,,
+17f6a842529dd12e279d20cfc1fa16c0,western_union,DOLLAR GENERAL #13562,,Lyerly,GA,30730,US,+1 706-591-8107,https://location.westernunion.com/us/ga/lyerly/17f6a842529dd12e279d20cfc1fa16c0,Mo-Su 08:00-22:00,Western Union,Q861042

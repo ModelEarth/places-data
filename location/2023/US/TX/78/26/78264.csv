@@ -1,37 +1,45 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-237966,bluerhino,Circle K #2741847,,San Antonio,TX,,US,+1 210-624-2534,,,Blue Rhino,Q65681213
-84510,citi,ATM TRANSFUND,,San Antonio,TX,,US,,,,Citibank,Q857063
-84511,citi,ATM TRANSFUND,,San Antonio,TX,,US,,,,Citibank,Q857063
-16002,dollar_general,Dollar General,,San Antonio,TX,,US,+1 210-455-1011,https://www.dollargeneral.com/store-directory/tx/san-antonio/16002,Mo-Su 08:00-23:00,Dollar General,Q145168
-https://local.fedex.com/#25228775,fedex,,,San Antonio,TX,,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/san-antonio/svzba,,FedEx,Q459477
-72800,little_free_library,Cardinal Little Free Library #72800 San Antonio TX,,San Antonio,TX,,US,,,,Little Free Library,Q6650101
-467,pilot_flyingj,Pilot Travel Center,,San Antonio,TX,,US,+1 210-626-9183,https://locations.pilotflyingj.com/us/tx/san-antonio/4105-s.-loop-1604,,Pilot,Q7194412
-https://locations.quiktrip.com/#20476406,quiktrip_us,QuikTrip Store #4058 4142 S Loop 1604 E,,San Antonio,TX,,US,+1 210-890-7710,https://locations.quiktrip.com/tx/san-antonio/4142-s-loop-1604-e,24/7,QuikTrip,Q7271953
-https://restaurants.subway.com/#14907886,subway,Subway Pilot Gas Station/C-Store #467,,San Antonio Bexar,TX,,US,+1 210-626-9238,https://restaurants.subway.com/united-states/tx/san-antonio/4105-s-loop-1604-e,,Subway,Q244457
-https://restaurants.subway.com/#14896164,subway,Subway The Triangle At Southport,,San Antonio Bexar,TX,,US,+1 210-628-4163,https://restaurants.subway.com/united-states/tx/san-antonio/15511-applewhite-road,Mo-Fr 09:00-20:00; Sa 10:00-19:00,Subway,Q244457
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,LA VERNIA,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,SAN ANTONIO,TX,,US,,,,,
-,visa,,,FREDERICKSBURG,TX,,US,,,,,
-9e4ff1f940043eeee9d9c9c31e05f0ce,western_union,QUIKTRIP #4058,,San Antonio,TX,,US,+1 210-890-7710,https://location.westernunion.com/us/tx/san-antonio/9e4ff1f940043eeee9d9c9c31e05f0ce,,Western Union,Q861042
-https://locations.whataburger.com/tx/san-antonio/4125-s-loop-1604-e.html,whataburger,I37 & Loop 1604,4125 S LOOP 1604 E,SAN ANTONIO,TX,,US,,https://locations.whataburger.com/tx/san-antonio/4125-s-loop-1604-e.html,,Whataburger,Q376627
+237966,bluerhino,Circle K #2741847,,San Antonio,TX,78264,US,+1 210-624-2534,,,Blue Rhino,Q65681213
+84510,citi,ATM TRANSFUND,,San Antonio,TX,78264,US,,,,Citibank,Q857063
+84511,citi,ATM TRANSFUND,,San Antonio,TX,78264,US,,,,Citibank,Q857063
+16002,dollar_general,Dollar General,,San Antonio,TX,78264,US,+1 210-455-1011,https://www.dollargeneral.com/store-directory/tx/san-antonio/16002,Mo-Su 08:00-23:00,Dollar General,Q145168
+12075,dollar_general,Dollar General,,San Antonio,TX,78264,US,+1 830-328-4658,https://www.dollargeneral.com/store-directory/tx/san-antonio/12075,Mo-Su 08:00-22:00,Dollar General,Q145168
+200317604,exxonmobil,VALLEY MART #10,,SAN ANTONIO,TX,78264,US,+1 210-621-0221,https://www.exxon.com/en/find-station/exxon-sanantonio-tx-valleymart10-200317604,Mo-Su 06:00-00:00,Exxon,Q109675651
+https://local.fedex.com/#25228775,fedex,,,San Antonio,TX,78264,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/san-antonio/svzba,,FedEx,Q459477
+72800,little_free_library,Cardinal Little Free Library #72800 San Antonio TX,,San Antonio,TX,78264,US,,,,Little Free Library,Q6650101
+467,pilot_flyingj,Pilot Travel Center,,San Antonio,TX,78264,US,+1 210-626-9183,https://locations.pilotflyingj.com/us/tx/san-antonio/4105-s.-loop-1604,,Pilot,Q7194412
+https://locations.quiktrip.com/#20476406,quiktrip_us,QuikTrip Store #4058 4142 S Loop 1604 E,,San Antonio,TX,78264,US,+1 210-890-7710,https://locations.quiktrip.com/tx/san-antonio/4142-s-loop-1604-e,24/7,QuikTrip,Q7271953
+10013826,shell,4015 SOUTH LOOP 1604 WEST,,SAN ANTONIO,TX,78264,US,+1 210-624-3799,https://find.shell.com/us/fuel/10013826-4015-south-loop-1604-west,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14907886,subway,Subway Pilot Gas Station/C-Store #467,,San Antonio Bexar,TX,78264,US,+1 210-626-9238,https://restaurants.subway.com/united-states/tx/san-antonio/4105-s-loop-1604-e,,Subway,Q244457
+https://restaurants.subway.com/#14896164,subway,Subway The Triangle At Southport,,San Antonio Bexar,TX,78264,US,+1 210-628-4163,https://restaurants.subway.com/united-states/tx/san-antonio/15511-applewhite-road,Mo-Fr 09:00-20:00; Sa 10:00-19:00,Subway,Q244457
+0000011669,valero,SHADY OAK GROCERY,,SAN ANTONIO,TX,78264,US,+1 210-626-2490,https://locations.valero.com/en-us/LocationDetails/Index/24905-US-HWY-281-SOUTH/0000011669,,Valero,Q1283291
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,LA VERNIA,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,SAN ANTONIO,TX,78264,US,,,,,
+,visa,,,FREDERICKSBURG,TX,78264,US,,,,,
+41920a3f4f7c9ec07938ddc04657e1d9,western_union,PILOT FLYING J #467,,San Antonio,TX,78264,US,+1 210-626-9183,https://location.westernunion.com/us/tx/san-antonio/41920a3f4f7c9ec07938ddc04657e1d9,Mo-Su 07:00-22:00,Western Union,Q861042
+9e4ff1f940043eeee9d9c9c31e05f0ce,western_union,QUIKTRIP #4058,,San Antonio,TX,78264,US,+1 210-890-7710,https://location.westernunion.com/us/tx/san-antonio/9e4ff1f940043eeee9d9c9c31e05f0ce,,Western Union,Q861042
+af719bbf1c5e2cc166f7d9aafda44aa2,western_union,DOLLAR GENERAL #16002,,San Antonio,TX,78264,US,+1 210-455-1011,https://location.westernunion.com/us/tx/san-antonio/af719bbf1c5e2cc166f7d9aafda44aa2,Mo-Su 08:00-22:00,Western Union,Q861042
+3a42fc358f77114bd23726e227c7c7c1,western_union,CIRCLE K #1847,,San Antonio,TX,78264,US,+1 210-624-2518,https://location.westernunion.com/us/tx/san-antonio/3a42fc358f77114bd23726e227c7c7c1,,Western Union,Q861042
+https://locations.whataburger.com/tx/san-antonio/4125-s-loop-1604-e.html,whataburger,I37 & Loop 1604,4125 S LOOP 1604 E,SAN ANTONIO,TX,78264,US,,https://locations.whataburger.com/tx/san-antonio/4125-s-loop-1604-e.html,,Whataburger,Q376627

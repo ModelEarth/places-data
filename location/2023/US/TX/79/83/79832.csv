@@ -1,3 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-95145,citi,ATM WEST TEXAS NATIONAL BANK,,Alpine,TX,,US,,,,Citibank,Q857063
-,visa,,,FT HANCOCK,TX,,US,,,,,
+95145,citi,ATM WEST TEXAS NATIONAL BANK,,Alpine,TX,79832,US,,,,Citibank,Q857063
+0000013039,valero,ALLSUPS 102396,,Wolfforth,TX,79832,US,+1 806-866-4263,https://locations.valero.com/en-us/LocationDetails/Index/701-DOWDEN-RD/0000013039,,Valero,Q1283291
+,visa,,,FT HANCOCK,TX,79832,US,,,,,

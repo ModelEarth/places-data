@@ -1,242 +1,242 @@
 City,Place Name,Zipcode,Name
-Frauenfeld,audi,Zürcherstrasse 331 8500 Frauenfeld,unknown,AMAG Frauenfeld
-Kreuzlingen,audi,Hauptstrasse 99 8280 Kreuzlingen,unknown,AMAG Kreuzlingen
-Weinfelden,bmw_group,,unknown,Bickel Auto AG
-Frauenfeld,bmw_group,,unknown,Bickel Auto AG
-Kreuzlingen,burgerking,,unknown,Burger King
-Amriswil,burgerking,,unknown,Burger King
-Weinfelden,deichmann,,unknown,DOSENBACH Filiale Weinfelden Walkestrasse 29
-Rickenbach b. Wil,deichmann,,unknown,DOSENBACH Filiale Rickenbach b. Wil Breitestrasse 4
-Kreuzlingen,deichmann,,unknown,DOSENBACH Filiale Kreuzlingen Leubernstrasse 3
-Frauenfeld,deichmann,,unknown,DOSENBACH Filiale Frauenfeld Bahnhofplatz 72
-Arbon,deichmann,,unknown,DOSENBACH Filiale Arbon St. Gallerstrasse 11
-Amriswil,deichmann,,unknown,DOSENBACH Filiale Amriswil Kirchstrasse 11
-Frauenfeld,hm,,unknown,H&M Frauenfeld
-Arbon District,ich_tanke_strom,Schrofenstrasse  8580 Amriswil,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Langfeldstrasse  8500 Frauenfeld,unknown,unknown
-Weinfelden District,ich_tanke_strom,Walkestrasse  8570 Weinfelden,unknown,unknown
-Arbon District,ich_tanke_strom,Pündtstrasse  9320 Arbon,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Romanshornerstrasse  8280 Kreuzlingen,unknown,unknown
-Arbon District,ich_tanke_strom,Pündtstrasse 5  9320 Arbon,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Dorfstrasse 16  8374 Fischingen,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Kirchweg 2  0 Oberstammheim,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Rastplatz Stegen  0 Wiesendangen,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Zürcherstrasse 138  8500 Frauenfeld,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Messenriet 2  0 Frauenfeld,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Wittenwilerstrasse  0 Aadorf,unknown,unknown
-Frauenfeld District,ich_tanke_strom,St. Gallerstrasse 50  0 Matzingen,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Bahnhofplatz 65  0 Frauenfeld,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Alte Horgenbachstrasse 1-13  0 Ellikon,unknown,unknown
-Weinfelden District,ich_tanke_strom,Giessenweg 10  0 Weinfelden,unknown,unknown
-Arbon District,ich_tanke_strom,Kreuzlingerstrasse 70  0 Amriswil,unknown,unknown
-Arbon District,ich_tanke_strom,Textilstrasse 1  0 Arbon,unknown,unknown
-Weinfelden District,ich_tanke_strom,Walkestrasse 33  0 Weinfelden,unknown,unknown
-Weinfelden District,ich_tanke_strom,Dunantstrasse 2  0 Weinfelden,unknown,unknown
-Arbon District,ich_tanke_strom,Amriswilerstrasse 50  0 Arbon,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Hauptstrasse 18  0 Thundorf,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Fischingerstrasse 2  0 Wiezikon,unknown,unknown
-Weinfelden District,ich_tanke_strom,Märwilerstrasse 3  0 Affeltrangen,unknown,unknown
-Weinfelden District,ich_tanke_strom,Walkestrasse 40  8570 Weinfelden,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Flurstrasse 8  0 Sirnach,unknown,unknown
-Arbon District,ich_tanke_strom,Kirchstrasse 11  0 Amriswil,unknown,unknown
-Arbon District,ich_tanke_strom,Bahnhofsstrasse 1  0 Romanshorn,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Hauptstrasse 63  8280 Kreuzlingen,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Seetalstrasse 89  0 Kreuzlingen,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Seestrasse 123  0 Steckborn,unknown,unknown
-Weinfelden District,ich_tanke_strom,Fichtenstrasse 18  0 Weinfelden,unknown,unknown
-Weinfelden District,ich_tanke_strom,Hauptstrasse 22  9555 Tobel,unknown,unknown
-Weinfelden District,ich_tanke_strom,Amriswilerstrasse 106  0 Weinfelden,unknown,unknown
-Weinfelden District,ich_tanke_strom,a 13  0 Bürglen,unknown,unknown
-Weinfelden District,ich_tanke_strom,Hauptstrasse 10  0 Tobel,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Im Bindersgarten 3  8274 Tägerwilen,unknown,unknown
-Weinfelden District,ich_tanke_strom,Hauptstrasse Migros Sulgen  8583 Sulgen,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Hungerbüelstrasse  8500 Frauenfeld,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Wittenwilerstrasse  8355 Aadorf,unknown,unknown
-Arbon District,ich_tanke_strom,Rütistrasse  8580 Amriswil,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Hulftegg Restaurant Hulftegg  9613 Mühlrüti,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Klosterstrasse  8596 Münsterlingen,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Wolfsbergstrasse  8272 Ermatingen,unknown,unknown
-Arbon District,ich_tanke_strom,Schrofenstrasse  8580 Amriswil-Aachtal,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Winterthurerstrasse  8370 Sirnach,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Thurstrasse  8555 Müllheim Dorf,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Hauptstrasse  8274 Tägerwilen,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Wilerstrasse  9542 Münchwilen,unknown,unknown
-Weinfelden District,ich_tanke_strom,Connylandstrasse  8564 Wäldi,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Hafenstrasse Gemeinde Altnau  8595 Altnau,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Ebnetstrasse  8370 Sirnach,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Weinstrasse  8280 Kreuzlingen,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Rheinstrasse  8253 Diessenhofen,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Bahnhofstrasse  8267 Berlingen,unknown,unknown
-Weinfelden District,ich_tanke_strom,Alterswilerstrasse  8573 Siegershausen,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Zürcherstrasse  8500 Frauenfeld,unknown,unknown
-Arbon District,ich_tanke_strom,Salwiesenstrasse  9320 Arbon,unknown,unknown
-Arbon District,ich_tanke_strom,St. Gallerstrasse  9320 Arbon,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Müligass  8253 Willisdorf TG,unknown,unknown
-Arbon District,ich_tanke_strom,Gottfried-Keller-Strasse  8590 Romanshorn,unknown,unknown
-Arbon District,ich_tanke_strom,Reckholdernstrasse  8590 Romanshorn,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Marktstrasse  8280 Kreuzlingen,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Promenadenstrasse 8  8500 Frauenfeld,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Schlossmühlestrasse 7  8500 Frauenfeld,unknown,unknown
-Arbon District,ich_tanke_strom,Amriswilerstrasse 2a  9315 Neukirch,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Bahnhofstrasse 3  8274 Tägerwilen,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Pflanzbergstrasse 2  8274 Tägerwilen,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,ARA-Strasse 31  8274 Tägerwilen,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Seestrasse 45  8280 Kreuzlingen,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Schützenstrasse 45  8355 Aadorf,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Thundorferstrasse 20a  8501 Frauenfeld,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Hauptstrasse 54  8594 Güttingen,unknown,unknown
-Arbon District,ich_tanke_strom,Bleichestrasse 41  9323 Steinach,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Stationsstrasse 2  8274 Tägerwilen,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Industriestrasse 3  8274 Tägerwilen,unknown,unknown
-Weinfelden District,ich_tanke_strom,Thomas-Bornhauser-Strasse 10  8570 Weinfelden,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Juchstrasse 16  8500 Frauenfeld,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Mattenrainstrasse 9  8370 Sirnach,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Castellstrasse 1  8274 Tägerwilen,unknown,unknown
-Arbon District,ich_tanke_strom,St. Gallerstrasse 64  9325 Roggwil TG,unknown,unknown
-Weinfelden District,ich_tanke_strom,Lauligstrasse 6  8570 Weinfelden,unknown,unknown
-Arbon District,ich_tanke_strom,Bahnhofstrasse 19  9305 Berg SG,unknown,unknown
-Arbon District,ich_tanke_strom,Schulstrasse 2  9323 Steinach,unknown,unknown
-Arbon District,ich_tanke_strom,Weinfelderstrasse 125  8580 Amriswil,unknown,unknown
-Arbon District,ich_tanke_strom,Wiedehorn 4  9322 Egnach,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Bleichestrasse  8280 Kreuzlingen,unknown,unknown
-Weinfelden District,ich_tanke_strom,Bahnhofstrasse  Märstetten,unknown,unknown
-Weinfelden District,ich_tanke_strom,Thurbruggstrasse  Schönenberg,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Parkweg 2  9573 Sirnach,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Konstanzerstrasse 60  8274 Tägerwilen,unknown,unknown
-Arbon District,ich_tanke_strom,Im Pünt 1  9320 Arbon,unknown,unknown
-Arbon District,ich_tanke_strom,Bahnhofstrasse 5A  9306 Freidorf,unknown,unknown
-Frauenfeld District,ich_tanke_strom,St. GallerStrasse 24  8500 Frauenfeld,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Wittenwilerstrasse 31a  8355 Aadorf,unknown,unknown
-Weinfelden District,ich_tanke_strom,Weinfelderstrasse 8  8576 Mauren,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Seestrasse 163  8266 Steckborn,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Wittenwilerstrasse 31  8355 Aadorf,unknown,unknown
-Weinfelden District,ich_tanke_strom,Hauptstrasse 44  8572 Berg,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Quantweg 2  8360 Eschlikon,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Im Alexander 4  8500 Frauenfeld,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Hafenstrasse 38  8280 Kreuzlingen,unknown,unknown
-Arbon District,ich_tanke_strom,Berglistrasse 13  9320 Arbon,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Im Pk. 3  8594 Güttingen,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Industriestrasse 23  8500 Frauenfeld,unknown,unknown
-Arbon District,ich_tanke_strom,Mühleweg 4  9325 Roggwil,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Zelglistrasse 19  8500 Frauenfeld,unknown,unknown
-Weinfelden District,ich_tanke_strom,Lommiserstrasse 4  9556 Affeltrangen,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Waldstrasse 1  8360 Eschlikon,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Zürcherstrasse 281  8500 Frauenfeld,unknown,unknown
-Arbon District,ich_tanke_strom,Giessereistrasse 6  9320 Arbon,unknown,unknown
-Weinfelden District,ich_tanke_strom,Frauenfelderstrasse 21  8514 Amlikon-Bissegg,unknown,unknown
-Weinfelden District,ich_tanke_strom,Zelgstrasse 8  8583 Sulgen,unknown,unknown
-Muenchwilen District,ich_tanke_strom,Wittenwilerstrasse 33  8355 Aadorf,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Schaffhauserstrasse 6  8500 Frauenfeld Frauenfeld,unknown,unknown
-Arbon District,ich_tanke_strom,Bahnhofstrasse 39  8590 Romanshorn,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Gewerbestrasse 1  8555 Müllheim,unknown,unknown
-Weinfelden District,ich_tanke_strom,Oberfeldstrasse 7  8570 Weinfelden,unknown,unknown
-Kreuzlingen District,ich_tanke_strom,Rheinsichtweg 2  8274 Tägerwilen,unknown,unknown
-Weinfelden District,ich_tanke_strom,Frauenfelderstrasse 21  8514 Amlikon-Bissegg Bissegg,unknown,unknown
-Weinfelden District,ich_tanke_strom,Oberfeldstrasse 6  8570 Weinfelden,unknown,unknown
-Arbon District,ich_tanke_strom,Friedenstrasse 14  9320 Arbon,unknown,unknown
-Arbon District,ich_tanke_strom,Uttwilerstrasse 3  8582 Dozwil,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Bahnhofstrasse 5  8476 Unterstammheim,unknown,unknown
-Frauenfeld District,ich_tanke_strom,Höfli 16  8555 Müllheim,unknown,unknown
-Weinfelden District,ich_tanke_strom,Hauptstrasse 27  8583 Sulgen,unknown,unknown
-Arbon District,ich_tanke_strom,Arbonerstrasse 2  8580 Amriswil,unknown,unknown
-Kreuzlingen,mercedes_benz,,unknown,Auto Lang AG
-Frauenfeld,mercedes_benz,,unknown,Auto Lang AG
-Amriswil,mercedes_benz,,unknown,Automobile Diethelm AG
-KREUZLINGEN,shell,,unknown,SHELL PLAZA
-EGNACH,shell,,unknown,MIGROL SERVICE EGNACH.
-AMRISWIL,shell,,unknown,MIGROL SERVICE AMRISWIL.
-WEINFELDEN,shell,,unknown,MIGROL SERVICE WEINFELDEN.
-FRAUENFELD,shell,,unknown,SHELL FRAUENFELD
-unknown,skoda,,unknown,Neuhof Garage Frei GmbH
-Rickenbach,subway,,unknown,Subway
-Frauenfeld,subway,,unknown,Subway
-Arbon District,tier,,unknown,Tier
-Weinfelden District,tier,,unknown,Tier
-SIEBNEN,visa,,unknown,unknown
-DUSSNANG,visa,,unknown,unknown
-BALTERSWIL,visa,,unknown,unknown
-RICKENBACH,visa,,unknown,unknown
-SIRNACH,visa,,unknown,unknown
-RICKENBACH B. WIL,visa,,unknown,unknown
-WILEN BEI WIL,visa,,unknown,unknown
-ESCHLIKON TG,visa,,unknown,unknown
-ESCHLIKON,visa,,unknown,unknown
-WILEN BEI WILL,visa,,unknown,unknown
-AADORF,visa,,unknown,unknown
-MUENCHWILEN,visa,,unknown,unknown
-MUNCHWILEN TG,visa,,unknown,unknown
-MUENCHWILEN TG,visa,,unknown,unknown
-WAENGI,visa,,unknown,unknown
-MATZINGEN,visa,,unknown,unknown
-AMRISWIL,visa,,unknown,unknown
-KESSWIL,visa,,unknown,unknown
-ALTNAU,visa,,unknown,unknown
-WUPPENAU,visa,,unknown,unknown
-HAUPTWIL,visa,,unknown,unknown
-STETTFURT,visa,,unknown,unknown
-TOBEL,visa,,unknown,unknown
-ISLIKON,visa,,unknown,unknown
-BISCHOFSZELL,visa,,unknown,unknown
-AFFELTRANGEN,visa,,unknown,unknown
-FRAUENFELD,visa,,unknown,unknown
-THUNDORF,visa,,unknown,unknown
-SCHOENENBERG,visa,,unknown,unknown
-UESSLINGEN,visa,,unknown,unknown
-ZIHLSCHLACHT,visa,,unknown,unknown
-ROGGWIL TG,visa,,unknown,unknown
-HORN,visa,,unknown,unknown
-SULGEN,visa,,unknown,unknown
-AMLIKON BISSEGG,visa,,unknown,unknown
-WARTH-WEININGEN,visa,,unknown,unknown
-FELBEN-WELLHAUSEN,visa,,unknown,unknown
-FELBEN,visa,,unknown,unknown
-BUERGLEN,visa,,unknown,unknown
-BUERGLEN TG,visa,,unknown,unknown
-OBERNEUNFORN,visa,,unknown,unknown
-ARBON,visa,,unknown,unknown
-WEINFELDEN,visa,,unknown,unknown
-FRASNACHT,visa,,unknown,unknown
-ERLEN,visa,,unknown,unknown
-NEUKIRCH EGNACH,visa,,unknown,unknown
-NEUKIRCH (EGNACH),visa,,unknown,unknown
-NEUKIRCH-EGNACH,visa,,unknown,unknown
-NEUKIRCH,visa,,unknown,unknown
-HUETTWILEN,visa,,unknown,unknown
-PFYN,visa,,unknown,unknown
-HERDERN,visa,,unknown,unknown
-MUELLHEIM,visa,,unknown,unknown
-EGNACH,visa,,unknown,unknown
-MAERSTETTEN,visa,,unknown,unknown
-WIGOLTINGEN,visa,,unknown,unknown
-MUELLHEIM DORF,visa,,unknown,unknown
-MULLHEIM DORF,visa,,unknown,unknown
-BERG,visa,,unknown,unknown
-BERG TG,visa,,unknown,unknown
-MATTWIL,visa,,unknown,unknown
-ROMANSHORN,visa,,unknown,unknown
-SCHLATT B. DIESSENHOFEN,visa,,unknown,unknown
-SCHLATT TG,visa,,unknown,unknown
-HEFENHAUSEN,visa,,unknown,unknown
-HOERHAUSEN,visa,,unknown,unknown
-ESCHENZ,visa,,unknown,unknown
-LANGRICKENBACH,visa,,unknown,unknown
-WAGENHAUSEN,visa,,unknown,unknown
-BASADINGEN,visa,,unknown,unknown
-UTTWIL,visa,,unknown,unknown
-SIEGERSHAUSEN,visa,,unknown,unknown
-GUETTINGEN,visa,,unknown,unknown
-DIESSENHOFEN,visa,,unknown,unknown
-LENGWIL,visa,,unknown,unknown
-LENGWIL OBERHOFEN,visa,,unknown,unknown
-STECKBORN,visa,,unknown,unknown
-LANDSCHLACHT,visa,,unknown,unknown
-KREUZLINGEN,visa,,unknown,unknown
-BOTTIGHOFEN,visa,,unknown,unknown
-TAEGERWILEN,visa,,unknown,unknown
-ERMATINGEN,visa,,unknown,unknown
-Frauenfeld,western_union,,unknown,SBB CFF FFS
-Weinfelden,western_union,,unknown,SBB CFF FFS
-Amriswil,western_union,,unknown,SBB CFF FFS
-Kreuzlingen,western_union,,unknown,SBB CFF FFS
-Romanshorn,western_union,,unknown,SBB CFF FFS
-Arbon,western_union,,unknown,SBB CFF FFS
+Frauenfeld,audi,"=""8500""",AMAG Frauenfeld
+Kreuzlingen,audi,"=""8280""",AMAG Kreuzlingen
+Weinfelden,bmw_group,"=""8570""",Bickel Auto AG
+Frauenfeld,bmw_group,"=""8500""",Bickel Auto AG
+Kreuzlingen,burgerking,"=""8280""",Burger King
+Amriswil,burgerking,"=""8580""",Burger King
+Weinfelden,deichmann,"=""8570""",DOSENBACH Filiale Weinfelden Walkestrasse 29
+Rickenbach b. Wil,deichmann,"=""9532""",DOSENBACH Filiale Rickenbach b. Wil Breitestrasse 4
+Kreuzlingen,deichmann,"=""8280""",DOSENBACH Filiale Kreuzlingen Leubernstrasse 3
+Frauenfeld,deichmann,"=""8500""",DOSENBACH Filiale Frauenfeld Bahnhofplatz 72
+Arbon,deichmann,"=""9320""",DOSENBACH Filiale Arbon St. Gallerstrasse 11
+Amriswil,deichmann,"=""8580""",DOSENBACH Filiale Amriswil Kirchstrasse 11
+Frauenfeld,hm,"=""8500""",H&M Frauenfeld
+Arbon District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Muenchwilen District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Kreuzlingen District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Frauenfeld District,ich_tanke_strom,unknown,unknown
+Weinfelden District,ich_tanke_strom,unknown,unknown
+Arbon District,ich_tanke_strom,unknown,unknown
+Kreuzlingen,mercedes_benz,"=""8280""",Auto Lang AG
+Frauenfeld,mercedes_benz,"=""8500""",Auto Lang AG
+Amriswil,mercedes_benz,"=""8580""",Automobile Diethelm AG
+KREUZLINGEN,shell,"=""8280""",SHELL PLAZA
+EGNACH,shell,"=""9322""",MIGROL SERVICE EGNACH.
+AMRISWIL,shell,"=""8580""",MIGROL SERVICE AMRISWIL.
+WEINFELDEN,shell,"=""8570""",MIGROL SERVICE WEINFELDEN.
+FRAUENFELD,shell,"=""8500""",SHELL FRAUENFELD
+unknown,skoda,"=""9542""",Neuhof Garage Frei GmbH
+Rickenbach,subway,"=""9532""",Subway
+Frauenfeld,subway,"=""8500""",Subway
+Arbon District,tier,unknown,Tier
+Weinfelden District,tier,unknown,Tier
+SIEBNEN,visa,"=""8854""",unknown
+DUSSNANG,visa,"=""8374""",unknown
+BALTERSWIL,visa,"=""8362""",unknown
+RICKENBACH,visa,"=""9532""",unknown
+SIRNACH,visa,"=""8370""",unknown
+RICKENBACH B. WIL,visa,"=""9532""",unknown
+WILEN BEI WIL,visa,"=""9535""",unknown
+ESCHLIKON TG,visa,"=""8360""",unknown
+ESCHLIKON,visa,"=""8360""",unknown
+WILEN BEI WILL,visa,"=""9535""",unknown
+AADORF,visa,"=""8355""",unknown
+MUENCHWILEN,visa,"=""9542""",unknown
+MUNCHWILEN TG,visa,"=""9542""",unknown
+MUENCHWILEN TG,visa,"=""9542""",unknown
+WAENGI,visa,"=""9545""",unknown
+MATZINGEN,visa,"=""9548""",unknown
+AMRISWIL,visa,"=""8580""",unknown
+KESSWIL,visa,"=""8593""",unknown
+ALTNAU,visa,"=""8595""",unknown
+WUPPENAU,visa,"=""9514""",unknown
+HAUPTWIL,visa,"=""9213""",unknown
+STETTFURT,visa,"=""9507""",unknown
+TOBEL,visa,"=""9555""",unknown
+ISLIKON,visa,"=""8546""",unknown
+BISCHOFSZELL,visa,"=""9220""",unknown
+AFFELTRANGEN,visa,"=""9556""",unknown
+FRAUENFELD,visa,"=""8500""",unknown
+THUNDORF,visa,"=""8512""",unknown
+SCHOENENBERG,visa,"=""9215""",unknown
+UESSLINGEN,visa,"=""8524""",unknown
+ZIHLSCHLACHT,visa,"=""8588""",unknown
+ROGGWIL TG,visa,"=""9325""",unknown
+HORN,visa,"=""9326""",unknown
+SULGEN,visa,"=""8583""",unknown
+AMLIKON BISSEGG,visa,"=""8514""",unknown
+WARTH-WEININGEN,visa,"=""8532""",unknown
+FELBEN-WELLHAUSEN,visa,"=""8552""",unknown
+FELBEN,visa,"=""8552""",unknown
+BUERGLEN,visa,"=""8575""",unknown
+BUERGLEN TG,visa,"=""8575""",unknown
+OBERNEUNFORN,visa,"=""8526""",unknown
+ARBON,visa,"=""9320""",unknown
+WEINFELDEN,visa,"=""8570""",unknown
+FRASNACHT,visa,"=""9320""",unknown
+ERLEN,visa,"=""8586""",unknown
+NEUKIRCH EGNACH,visa,"=""9315""",unknown
+NEUKIRCH (EGNACH),visa,"=""9315""",unknown
+NEUKIRCH-EGNACH,visa,"=""9315""",unknown
+NEUKIRCH,visa,"=""9315""",unknown
+HUETTWILEN,visa,"=""8536""",unknown
+PFYN,visa,"=""8505""",unknown
+HERDERN,visa,"=""8535""",unknown
+MUELLHEIM,visa,"=""8555""",unknown
+EGNACH,visa,"=""9322""",unknown
+MAERSTETTEN,visa,"=""8560""",unknown
+WIGOLTINGEN,visa,"=""8556""",unknown
+MUELLHEIM DORF,visa,"=""8555""",unknown
+MULLHEIM DORF,visa,"=""8555""",unknown
+BERG,visa,"=""8572""",unknown
+BERG TG,visa,"=""8572""",unknown
+MATTWIL,visa,"=""8585""",unknown
+ROMANSHORN,visa,"=""8590""",unknown
+SCHLATT B. DIESSENHOFEN,visa,"=""8252""",unknown
+SCHLATT TG,visa,"=""8252""",unknown
+HEFENHAUSEN,visa,"=""8564""",unknown
+HOERHAUSEN,visa,"=""8507""",unknown
+ESCHENZ,visa,"=""8264""",unknown
+LANGRICKENBACH,visa,"=""8585""",unknown
+WAGENHAUSEN,visa,"=""8259""",unknown
+BASADINGEN,visa,"=""8254""",unknown
+UTTWIL,visa,"=""8592""",unknown
+SIEGERSHAUSEN,visa,"=""8573""",unknown
+GUETTINGEN,visa,"=""8594""",unknown
+DIESSENHOFEN,visa,"=""8253""",unknown
+LENGWIL,visa,"=""8574""",unknown
+LENGWIL OBERHOFEN,visa,"=""8574""",unknown
+STECKBORN,visa,"=""8266""",unknown
+LANDSCHLACHT,visa,"=""8597""",unknown
+KREUZLINGEN,visa,"=""8280""",unknown
+BOTTIGHOFEN,visa,"=""8598""",unknown
+TAEGERWILEN,visa,"=""8274""",unknown
+ERMATINGEN,visa,"=""8272""",unknown
+Frauenfeld,western_union,"=""8500""",SBB CFF FFS
+Weinfelden,western_union,"=""8570""",SBB CFF FFS
+Amriswil,western_union,"=""8580""",SBB CFF FFS
+Kreuzlingen,western_union,"=""8280""",SBB CFF FFS
+Romanshorn,western_union,"=""8590""",SBB CFF FFS
+Arbon,western_union,"=""9320""",SBB CFF FFS

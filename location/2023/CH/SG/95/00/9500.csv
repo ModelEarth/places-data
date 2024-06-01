@@ -1,35 +1,35 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-46577_1,bmw_group,Sepp Fässler (Wil) AG,,Wil,SG,,CH,+41 71 913 99 33,https://www.bmw-faessler-wil.ch,,BMW,Q26678
-1020308644,deichmann,DOSENBACH Filiale Wil Obere Bahnhofstrasse 20,,Wil,Sankt Gallen,,CH,+41 71 912 44 80,https://stores.dosenbach.ch/ch-de/ch/sankt-gallen/wil/obere-bahnhofstrasse-20,Mo 09:00-19:00; Tu 09:00-20:00; We-Fr 09:00-19:00; Sa 09:00-17:00,Dosenbach,Q2677329
-CH0964,hm,Obere Bahnhofstrasse 40,,Wil,Sankt Gallen,,CH,+41 800 665 590,,Mo 09:00-19:00; Tu 09:00-20:00; We-Fr 09:00-19:00; Sa 09:00-17:00,H&M,Q188326
-GS0008298,mercedes_benz,Lindengut-Garage AG,,Wil SG,St. Gallen,,CH,+41 71 929 31 31,http://www.mercedes-benz-wil.ch,Mo-Fr 08:00-18:30; Sa 09:00-16:00,Mercedes-Benz,Q36008
-GS0008291,mercedes_benz,LARAG AG,,Wil SG,St. Gallen,,CH,+41 71 929 32 32,http://www.mercedes-benz-larag.ch/,Mo-Fr 08:00-18:00,Mercedes-Benz,Q36008
-11583164,shell,MIGROL SERVICE WIL.,,WIL,St. Gallen,,CH,+41 71 923 23 82,https://find.shell.com/ch/fuel/11583164-migrol-service-wil,,Shell,Q110716465
-,visa,,,WIL SG,SG,,CH,,,,,
-,visa,,,WIL SG,SG,,CH,,,,,
-,visa,,,WIL SG,SG,,CH,,,,,
-,visa,,,WIL,SG,,CH,,,,,
-,visa,,,WIL SG,SG,,CH,,,,,
-,visa,,,WIL,SG,,CH,,,,,
-,visa,,,WIL,SG,,CH,,,,,
-,visa,,,WIL,SG,,CH,,,,,
-,visa,,,WIL SG,SG,,CH,,,,,
-,visa,,,WIL SG,SG,,CH,,,,,
-,visa,,,WIL SG,SG,,CH,,,,,
-,visa,,,WIL,SG,,CH,,,,,
-,visa,,,WIL,SG,,CH,,,,,
-,visa,,,WIL,SG,,CH,,,,,
-,visa,,,WIL SG,SG,,CH,,,,,
-,visa,,,WIL,SG,,CH,,,,,
-,visa,,,WIL SG,SG,,CH,,,,,
-,visa,,,WIL,SG,,CH,,,,,
-,visa,,,WIL,SG,,CH,,,,,
-,visa,,,WIL SG,SG,,CH,,,,,
-,visa,,,WIL SG,SG,,CH,,,,,
-,visa,,,WIL,SG,,CH,,,,,
-,visa,,,WIL,SG,,CH,,,,,
-,visa,,,WIL,SG,,CH,,,,,
-,visa,,,WIL,SG,,CH,,,,,
-,visa,,,WIL,SG,,CH,,,,,
-,visa,,,WIL SG,SG,,CH,,,,,
-799e57142be2b25586ecc6d59a637141,western_union,SBB CFF FFS,,Wil,SG,,CH,+41 800 007 107,https://location.westernunion.com/ch/sg/wil/799e57142be2b25586ecc6d59a637141,Mo-Fr 07:00-18:30; Sa 08:00-17:00; Su 08:30-17:00,Western Union,Q861042
+46577_1,bmw_group,Sepp Fässler (Wil) AG,,Wil,SG,9500,CH,+41 71 913 99 33,https://www.bmw-faessler-wil.ch,,BMW,Q26678
+1020308644,deichmann,DOSENBACH Filiale Wil Obere Bahnhofstrasse 20,,Wil,Sankt Gallen,9500,CH,+41 71 912 44 80,https://stores.dosenbach.ch/ch-de/ch/sankt-gallen/wil/obere-bahnhofstrasse-20,Mo 09:00-19:00; Tu 09:00-20:00; We-Fr 09:00-19:00; Sa 09:00-17:00,Dosenbach,Q2677329
+CH0964,hm,Obere Bahnhofstrasse 40,,Wil,Sankt Gallen,9500,CH,+41 800 665 590,,Mo 09:00-19:00; Tu 09:00-20:00; We-Fr 09:00-19:00; Sa 09:00-17:00,H&M,Q188326
+GS0008298,mercedes_benz,Lindengut-Garage AG,,Wil SG,St. Gallen,9500,CH,+41 71 929 31 31,http://www.mercedes-benz-wil.ch,Mo-Fr 08:00-18:30; Sa 09:00-16:00,Mercedes-Benz,Q36008
+GS0008291,mercedes_benz,LARAG AG,,Wil SG,St. Gallen,9500,CH,+41 71 929 32 32,http://www.mercedes-benz-larag.ch/,Mo-Fr 08:00-18:00,Mercedes-Benz,Q36008
+11583164,shell,MIGROL SERVICE WIL.,,WIL,St. Gallen,9500,CH,+41 71 923 23 82,https://find.shell.com/ch/fuel/11583164-migrol-service-wil,,Shell,Q110716465
+,visa,,,WIL SG,SG,9500,CH,,,,,
+,visa,,,WIL SG,SG,9500,CH,,,,,
+,visa,,,WIL SG,SG,9500,CH,,,,,
+,visa,,,WIL,SG,9500,CH,,,,,
+,visa,,,WIL SG,SG,9500,CH,,,,,
+,visa,,,WIL,SG,9500,CH,,,,,
+,visa,,,WIL,SG,9500,CH,,,,,
+,visa,,,WIL,SG,9500,CH,,,,,
+,visa,,,WIL SG,SG,9500,CH,,,,,
+,visa,,,WIL SG,SG,9500,CH,,,,,
+,visa,,,WIL SG,SG,9500,CH,,,,,
+,visa,,,WIL,SG,9500,CH,,,,,
+,visa,,,WIL,SG,9500,CH,,,,,
+,visa,,,WIL,SG,9500,CH,,,,,
+,visa,,,WIL SG,SG,9500,CH,,,,,
+,visa,,,WIL,SG,9500,CH,,,,,
+,visa,,,WIL SG,SG,9500,CH,,,,,
+,visa,,,WIL,SG,9500,CH,,,,,
+,visa,,,WIL,SG,9500,CH,,,,,
+,visa,,,WIL SG,SG,9500,CH,,,,,
+,visa,,,WIL SG,SG,9500,CH,,,,,
+,visa,,,WIL,SG,9500,CH,,,,,
+,visa,,,WIL,SG,9500,CH,,,,,
+,visa,,,WIL,SG,9500,CH,,,,,
+,visa,,,WIL,SG,9500,CH,,,,,
+,visa,,,WIL,SG,9500,CH,,,,,
+,visa,,,WIL SG,SG,9500,CH,,,,,
+799e57142be2b25586ecc6d59a637141,western_union,SBB CFF FFS,,Wil,SG,9500,CH,+41 800 007 107,https://location.westernunion.com/ch/sg/wil/799e57142be2b25586ecc6d59a637141,Mo-Fr 07:00-18:30; Sa 08:00-17:00; Su 08:30-17:00,Western Union,Q861042

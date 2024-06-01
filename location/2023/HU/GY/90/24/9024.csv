@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://www.avis.com/en/locations/hu/gyor/gy0,avis,Avis Hungary Gyor,,Gyor,Gyor,,HU,+36 96 436 499,https://www.avis.com/en/locations/hu/gyor/gy0,Mo-Fr 08:30-16:30; Sa 08:30-12:00,Avis,Q791136
-86-246,penny,PENNY,,Győr Iii.,Győr-Moson-Sopron,,HU,+36 29 339 345,,,Penny,Q284688
-233-04109,skoda,Leier Autó,,,GY,,HU,,,,Skoda,Q29637
-233-00103,skoda,Porsche Inter Auto Gyor,,,GY,,HU,,,,Skoda,Q29637
-,visa,,,GYŐR,GYŐR-MOSON-SOPRON,,HU,,,,,
+https://www.avis.com/en/locations/hu/gyor/gy0,avis,Avis Hungary Gyor,,Gyor,Gyor,9024,HU,+36 96 436 499,https://www.avis.com/en/locations/hu/gyor/gy0,Mo-Fr 08:30-16:30; Sa 08:30-12:00,Avis,Q791136
+86-246,penny,PENNY,,Győr Iii.,Győr-Moson-Sopron,9024,HU,+36 29 339 345,,,Penny,Q284688
+233-04109,skoda,Leier Autó,,,GY,9024,HU,,,,Skoda,Q29637
+233-00103,skoda,Porsche Inter Auto Gyor,,,GY,9024,HU,,,,Skoda,Q29637
+,visa,,,GYŐR,GYŐR-MOSON-SOPRON,9024,HU,,,,,

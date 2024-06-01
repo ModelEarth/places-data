@@ -1,10 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-IT473692,adidas,adidas Outlet Store Settimo Torinese,,Settimo Torinese,21,,IT,+39 011 897 9159,https://www.adidas.co.uk/storefront/IT473692-settimo-torinese-via-torino-160-adidas-outlet-store-settimo-torinese,,Adidas,Q3895
-https://local.fedex.com/#27758375,fedex,FedEx Station,,Settimo Torinese,Piedmont,,IT,,https://local.fedex.com/en-it/settimo-torinese/xika,,FedEx,Q459477
-https://local.fedex.com/#27747121,fedex,,,Settimo Torinese,Piedmont,,IT,,https://local.fedex.com/en-it/settimo-torinese/trnpj,,FedEx,Q459477
-https://local.fedex.com/#54336058,fedex,,,Settimo Torinese,Piedmont,,IT,,https://local.fedex.com/en-it/settimo-torinese/trnkm,,FedEx,Q459477
-894,ovs,OVS Settimo Torinese,,Settimo Torinese,Piemonte,,IT,+39 011 1875 5685,https://stores.ovs.it/it/italia/piemonte/torino/ovs-settimo-torinese,Mo-Su 09:00-20:00,OVS,Q2042514
-1233,ovs,OVS Kids Settimo Torinese,,Settimo Torinese,Piemonte,,IT,+39 011 821 5111,https://stores.ovs.it/it/italia/piemonte/torino/ovs-settimo-torinese-kids,"Mo-Sa 09:00-12:30,15:30-19:30; Su 10:00-13:00,15:30-19:00",OVS,Q2042514
-#1-30455,penny,PENNY,,Settimo Torinese,Piemonte,,IT,,,,Penny,Q284688
-2120,tedi,TEDi Commercio S.r.l.,,Settimo Torinese,Piemonte,,IT,+39 0331 72390,https://www.tedi.com/stores/2120/it/Piemonte/Settimo-Torinese/Torino-/Via-Niccolò-Paganini-SNC,Mo-Sa 09:00-20:00,TEDi,Q1364603
-TBL-7743,timberland,Timberland OUTLET - Settimo Torinese,,SETTIMO TORINESE,Piemonte,,IT,110205911,,Mo-Su 10:00-20:00,Timberland,Q1539185
+IT473692,adidas,adidas Outlet Store Settimo Torinese,,Settimo Torinese,21,10036,IT,+39 011 897 9159,https://www.adidas.co.uk/storefront/IT473692-settimo-torinese-via-torino-160-adidas-outlet-store-settimo-torinese,,Adidas,Q3895
+https://local.fedex.com/#27758375,fedex,FedEx Station,,Settimo Torinese,Piedmont,10036,IT,,https://local.fedex.com/en-it/settimo-torinese/xika,,FedEx,Q459477
+https://local.fedex.com/#27747121,fedex,,,Settimo Torinese,Piedmont,10036,IT,,https://local.fedex.com/en-it/settimo-torinese/trnpj,,FedEx,Q459477
+https://local.fedex.com/#54336058,fedex,,,Settimo Torinese,Piedmont,10036,IT,,https://local.fedex.com/en-it/settimo-torinese/trnkm,,FedEx,Q459477
+894,ovs,OVS Settimo Torinese,,Settimo Torinese,Piemonte,10036,IT,+39 011 1875 5685,https://stores.ovs.it/it/italia/piemonte/torino/ovs-settimo-torinese,Mo-Su 09:00-20:00,OVS,Q2042514
+1233,ovs,OVS Kids Settimo Torinese,,Settimo Torinese,Piemonte,10036,IT,+39 011 821 5111,https://stores.ovs.it/it/italia/piemonte/torino/ovs-settimo-torinese-kids,"Mo-Sa 09:00-12:30,15:30-19:30; Su 10:00-13:00,15:30-19:00",OVS,Q2042514
+#1-30455,penny,PENNY,,Settimo Torinese,Piemonte,10036,IT,,,,Penny,Q284688
+1033277,starbucks_eu,Torino Outlet Village,"Via Torino 160 10036 Settimo Torinese TO, 10036 Settimo Torinese",Settimo   Torinese,Piedmont,10036,IT,,,,Starbucks,Q37158
+2120,tedi,TEDi Commercio S.r.l.,,Settimo Torinese,Piemonte,10036,IT,+39 0331 72390,https://www.tedi.com/stores/2120/it/Piemonte/Settimo-Torinese/Torino-/Via-Niccolò-Paganini-SNC,Mo-Sa 09:00-20:00,TEDi,Q1364603
+TBL-7743,timberland,Timberland OUTLET - Settimo Torinese,,SETTIMO TORINESE,Piemonte,10036,IT,110205911,,Mo-Su 10:00-20:00,Timberland,Q1539185

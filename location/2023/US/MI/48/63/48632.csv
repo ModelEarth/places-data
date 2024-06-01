@@ -1,12 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-lake-pro-hardware-38699,ppgpaints,LAKE PRO HARDWARE      *,,"Lake, ",MI,,US,,https://www.ppgpaints.com/store-locator/us/michigan/lake-paint-stores/lake-pro-hardware-38699,,PPG Paints,Q83891559
-1369609,usps,LAKE,,LAKE,MI,,US,+1 989-544-2511,,"Mo-Fr 08:30-12:30,13:30-16:00; Sa 08:30-10:30",United States Postal Service,Q668687
-4863200004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8959 LAKE STATION AVE,LAKE,MI,,US,,,,United States Postal Service,Q668687
-4863200002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,8959 LAKE STATION AVE,LAKE,MI,,US,,,,United States Postal Service,Q668687
-4863200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8959 LAKE STATION AVE,LAKE,MI,,US,,,,United States Postal Service,Q668687
-,visa,,,LAKE,MI,,US,,,,,
-,visa,,,LAKEPORT,MI,,US,,,,,
-,visa,,,LAKELAND,MI,,US,,,,,
-,visa,,,LAKE,MI,,US,,,,,
-,visa,,,LAKE,MI,,US,,,,,
-mystic-lake-camp-ymca,ymca,Mystic Lake Camp YMCA,9505 W Ludington Dr,Lake,MI,,US,+1 517-827-9650,https://www.ymca.org/locations/mystic-lake-camp-ymca,Mo-Fr 09:00-17:00,YMCA,Q157169
+15956,dollar_general,Dollar General,,Lake,MI,48632,US,+1 231-253-3292,https://www.dollargeneral.com/store-directory/mi/lake/15956,Mo-Su 08:00-22:00,Dollar General,Q145168
+lake-pro-hardware-38699,ppgpaints,LAKE PRO HARDWARE      *,,"Lake, ",MI,48632,US,,https://www.ppgpaints.com/store-locator/us/michigan/lake-paint-stores/lake-pro-hardware-38699,,PPG Paints,Q83891559
+1369609,usps,LAKE,,LAKE,MI,48632,US,+1 989-544-2511,,"Mo-Fr 08:30-12:30,13:30-16:00; Sa 08:30-10:30",United States Postal Service,Q668687
+4863200004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8959 LAKE STATION AVE,LAKE,MI,48632,US,,,,United States Postal Service,Q668687
+4863200002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,8959 LAKE STATION AVE,LAKE,MI,48632,US,,,,United States Postal Service,Q668687
+4863200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8959 LAKE STATION AVE,LAKE,MI,48632,US,,,,United States Postal Service,Q668687
+,visa,,,LAKE,MI,48632,US,,,,,
+,visa,,,LAKEPORT,MI,48632,US,,,,,
+,visa,,,LAKELAND,MI,48632,US,,,,,
+,visa,,,LAKE,MI,48632,US,,,,,
+,visa,,,LAKE,MI,48632,US,,,,,
+b501267eef00bb062aec9917acc2c0c7,western_union,DOLLAR GENERAL #15956,,Lake,MI,48632,US,+1 231-253-3292,https://location.westernunion.com/us/mi/lake/b501267eef00bb062aec9917acc2c0c7,Mo-Su 08:00-22:00,Western Union,Q861042
+mystic-lake-camp-ymca,ymca,Mystic Lake Camp YMCA,9505 W Ludington Dr,Lake,MI,48632,US,+1 517-827-9650,https://www.ymca.org/locations/mystic-lake-camp-ymca,Mo-Fr 09:00-17:00,YMCA,Q157169

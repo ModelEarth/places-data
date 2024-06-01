@@ -1,15 +1,18 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-176704,bluerhino,Royal Farms #147,,Delta,PA,,US,+1 717-456-5274,,,Blue Rhino,Q65681213
-https://locations.mtb.com/#25083062,mt_bank_us,M&T Bank,,,PA,,US,+1 717-456-7096,https://locations.mtb.com/pa/delta/bank-branches-and-atms-delta-pa-6907.html,Mo-Th 09:00-16:00; Fr 09:00-17:00; Sa 09:00-12:00,M&T Bank,Q3272257
-1360643,usps,DELTA,,DELTA,PA,,US,+1 717-456-5512,,"Mo-Fr 08:15-13:00,14:00-16:30; Sa 08:15-10:15",United States Postal Service,Q668687
-1731400010,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,101 COLLEGE AVE,DELTA,PA,,US,,,,United States Postal Service,Q668687
-1731400007,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,101 COLLEGE AVE,DELTA,PA,,US,,,,United States Postal Service,Q668687
-1731400008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,101 COLLEGE AVE,DELTA,PA,,US,,,,United States Postal Service,Q668687
-,visa,,,DELTA,PA,,US,,,,,
-,visa,,,DELTA,PA,,US,,,,,
-,visa,,,DELTA,PA,,US,,,,,
-,visa,,,DELTA,PA,,US,,,,,
-,visa,,,DELTA,PA,,US,,,,,
-,visa,,,DELTA,PA,,US,,,,,
-,visa,,,DELTA,PA,,US,,,,,
-,visa,,,DELTA,PA,,US,,,,,
+176704,bluerhino,Royal Farms #147,,Delta,PA,17314,US,+1 717-456-5274,,,Blue Rhino,Q65681213
+15261,dollar_general,Dollar General,,Delta,PA,17314,US,+1 717-429-8200,https://www.dollargeneral.com/store-directory/pa/delta/15261,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://locations.mtb.com/#25083062,mt_bank_us,M&T Bank,,,PA,17314,US,+1 717-456-7096,https://locations.mtb.com/pa/delta/bank-branches-and-atms-delta-pa-6907.html,Mo-Th 09:00-16:00; Fr 09:00-17:00; Sa 09:00-12:00,M&T Bank,Q3272257
+1360643,usps,DELTA,,DELTA,PA,17314,US,+1 717-456-5512,,"Mo-Fr 08:15-13:00,14:00-16:30; Sa 08:15-10:15",United States Postal Service,Q668687
+1731400010,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,101 COLLEGE AVE,DELTA,PA,17314,US,,,,United States Postal Service,Q668687
+1731400007,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,101 COLLEGE AVE,DELTA,PA,17314,US,,,,United States Postal Service,Q668687
+1731400008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,101 COLLEGE AVE,DELTA,PA,17314,US,,,,United States Postal Service,Q668687
+,visa,,,DELTA,PA,17314,US,,,,,
+,visa,,,DELTA,PA,17314,US,,,,,
+,visa,,,DELTA,PA,17314,US,,,,,
+,visa,,,DELTA,PA,17314,US,,,,,
+,visa,,,DELTA,PA,17314,US,,,,,
+,visa,,,DELTA,PA,17314,US,,,,,
+,visa,,,DELTA,PA,17314,US,,,,,
+,visa,,,DELTA,PA,17314,US,,,,,
+,visa,,,DELTA,PA,17314,US,,,,,
+ee2b1579c4c2c717e9e44c71c04311bf,western_union,DOLLAR GENERAL #15261,,Delta,PA,17314,US,+1 717-429-8200,https://location.westernunion.com/us/pa/delta/ee2b1579c4c2c717e9e44c71c04311bf,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,12 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-FR003199,aldi_nord_fr,ALDI Cosne-Cours-sur-Loire,,Cosne-Cours-sur-Loire,Bourgogne-Franche-Comté,,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-20:00; Su 08:30-12:30,ALDI,Q41171373
-FR003105,aldi_nord_fr,ALDI Cosne-Cours-sur-Loire,,Cosne-Cours-sur-Loire,Bourgogne-Franche-Comté,,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-19:30; Su 08:30-12:30,ALDI,Q41171373
-https://www.cic.fr:443/fr/agences/30047/14694/00/000,cic,CIC,,COSNE COURS SUR LOIRE,Bourgogne,,FR,+33 3 86 69 19 18,https://www.cic.fr:443/fr/agences/30047/14694/00/000,"Tu-We 08:30-12:30,13:45-18:00; Th 08:30-12:30,15:00-18:00; Fr 08:30-12:30,13:45-18:00; Sa 08:30-12:30",cic,Q746525
-https://local.fedex.com/#1017428652,fedex,,,St Pere,Bourgogne,,FR,,https://local.fedex.com/en-fr/st-pere/nvsfk,,FedEx,Q459477
-https://local.fedex.com/#1017428976,fedex,,,Cosne Cours Sur Loire,Bourgogne,,FR,,https://local.fedex.com/en-fr/cosne-cours-sur-loire/nvsmr,,FedEx,Q459477
-https://local.fedex.com/#1017429194,fedex,,,Cosne Cours Sur Loire,Bourgogne,,FR,,https://local.fedex.com/en-fr/cosne-cours-sur-loire/nvsme,,FedEx,Q459477
-995-06581,skoda,SA GRANDS CHAMPS AUTOMOBILES,,,BFC,,FR,,,,Skoda,Q29637
-,visa,,,COSNE SUR LOIRE,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
-,visa,,,LA FERTE SAINT AUBIN,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
-,visa,,,PITHIVIERS,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
-f762c0a302de8b917877f8780f78d207,western_union,LE SCORE,,Saint Pere,BOURGOGNE FRANCHE COMTE,,FR,+33 3 86 28 11 74,https://location.westernunion.com/fr/bourgogne-franche-comte/saint-pere/f762c0a302de8b917877f8780f78d207,Mo 07:00-13:00; Tu-Sa 07:00-20:00; Su 07:00-13:00,Western Union,Q861042
+FR003199,aldi_nord_fr,ALDI Cosne-Cours-sur-Loire,,Cosne-Cours-sur-Loire,Bourgogne-Franche-Comté,58200,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-20:00; Su 08:30-12:30,ALDI,Q41171373
+FR003105,aldi_nord_fr,ALDI Cosne-Cours-sur-Loire,,Cosne-Cours-sur-Loire,Bourgogne-Franche-Comté,58200,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-19:30; Su 08:30-12:30,ALDI,Q41171373
+https://www.cic.fr:443/fr/agences/30047/14694/00/000,cic,CIC,,COSNE COURS SUR LOIRE,Bourgogne,58200,FR,+33 3 86 69 19 18,https://www.cic.fr:443/fr/agences/30047/14694/00/000,"Tu-We 08:30-12:30,13:45-18:00; Th 08:30-12:30,15:00-18:00; Fr 08:30-12:30,13:45-18:00; Sa 08:30-12:30",cic,Q746525
+https://local.fedex.com/#1017428652,fedex,,,St Pere,Bourgogne,58200,FR,,https://local.fedex.com/en-fr/st-pere/nvsfk,,FedEx,Q459477
+https://local.fedex.com/#1017428976,fedex,,,Cosne Cours Sur Loire,Bourgogne,58200,FR,,https://local.fedex.com/en-fr/cosne-cours-sur-loire/nvsmr,,FedEx,Q459477
+https://local.fedex.com/#1017429194,fedex,,,Cosne Cours Sur Loire,Bourgogne,58200,FR,,https://local.fedex.com/en-fr/cosne-cours-sur-loire/nvsme,,FedEx,Q459477
+995-06581,skoda,SA GRANDS CHAMPS AUTOMOBILES,,,BFC,58200,FR,,,,Skoda,Q29637
+,visa,,,COSNE SUR LOIRE,BOURGOGNE-FRANCHE-COMTE,58200,FR,,,,,
+,visa,,,LA FERTE SAINT AUBIN,BOURGOGNE-FRANCHE-COMTE,58200,FR,,,,,
+,visa,,,PITHIVIERS,BOURGOGNE-FRANCHE-COMTE,58200,FR,,,,,
+f762c0a302de8b917877f8780f78d207,western_union,LE SCORE,,Saint Pere,BOURGOGNE FRANCHE COMTE,58200,FR,+33 3 86 28 11 74,https://location.westernunion.com/fr/bourgogne-franche-comte/saint-pere/f762c0a302de8b917877f8780f78d207,Mo 07:00-13:00; Tu-Sa 07:00-20:00; Su 07:00-13:00,Western Union,Q861042

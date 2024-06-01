@@ -1,15 +1,20 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-106242,bluerhino,Fuel Express,,Alton,MO,,US,+1 417-778-7828,,,Blue Rhino,Q65681213
-212767,bluerhino,Family Dollar #13130,,Alton,MO,,US,+1 417-372-6058,,,Blue Rhino,Q65681213
-76302,citi,ATM SOUTHERN BANK,,Alton,MO,,US,,,,Citibank,Q857063
-95088,citi,ATM WEST PLAINS BANK,,Alton,MO,,US,,,,Citibank,Q857063
-7514,true_value_us,True Value Building Supplies,,Alton,MO,,US,+1 417-778-6375,http://www.truevalue.com/truevaluebuildingsupplies,,True Value,Q7847545
-1352867,usps,ALTON,,ALTON,MO,,US,+1 417-778-7270,,"Mo-Fr 09:00-12:00,13:30-16:00; Sa 10:00-12:00",United States Postal Service,Q668687
-6560600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,198 MAIN ST,ALTON,MO,,US,,,,United States Postal Service,Q668687
-6560600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,198 MAIN ST,ALTON,MO,,US,,,,United States Postal Service,Q668687
-6560600005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,198 MAIN ST,ALTON,MO,,US,,,,United States Postal Service,Q668687
-6560600006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,198 MAIN ST,ALTON,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,ALTON,MO,,US,,,,,
-,visa,,,ALTON,MO,,US,,,,,
-,visa,,,ALTON,MO,,US,,,,,
-,visa,,,ALTON,MO,,US,,,,,
+106242,bluerhino,Fuel Express,,Alton,MO,65606,US,+1 417-778-7828,,,Blue Rhino,Q65681213
+212767,bluerhino,Family Dollar #13130,,Alton,MO,65606,US,+1 417-372-6058,,,Blue Rhino,Q65681213
+76302,citi,ATM SOUTHERN BANK,,Alton,MO,65606,US,,,,Citibank,Q857063
+95088,citi,ATM WEST PLAINS BANK,,Alton,MO,65606,US,,,,Citibank,Q857063
+7311,dollar_general,Dollar General,,Alton,MO,65606,US,+1 417-501-3120,https://www.dollargeneral.com/store-directory/mo/alton/7311,Mo-Su 07:00-22:00,Dollar General,Q145168
+33130,family_dollar_us,FAMILY DOLLAR #13130,,Alton,MO,65606,US,+1 417-372-6058,https://www.familydollar.com/locations/mo/alton/33130/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+0000904586,phillips_66_conoco_76,QUICK CONNECTION,,ALTON,MO,65606,US,+1 417-778-6110,,,Conoco,Q109341187
+7514,true_value_us,True Value Building Supplies,,Alton,MO,65606,US,+1 417-778-6375,http://www.truevalue.com/truevaluebuildingsupplies,,True Value,Q7847545
+1352867,usps,ALTON,,ALTON,MO,65606,US,+1 417-778-7270,,"Mo-Fr 09:00-12:00,13:30-16:00; Sa 10:00-12:00",United States Postal Service,Q668687
+6560600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,198 MAIN ST,ALTON,MO,65606,US,,,,United States Postal Service,Q668687
+6560600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,198 MAIN ST,ALTON,MO,65606,US,,,,United States Postal Service,Q668687
+6560600005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,198 MAIN ST,ALTON,MO,65606,US,,,,United States Postal Service,Q668687
+6560600006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,198 MAIN ST,ALTON,MO,65606,US,,,,United States Postal Service,Q668687
+,visa,,,ALTON,MO,65606,US,,,,,
+,visa,,,ALTON,MO,65606,US,,,,,
+,visa,,,ALTON,MO,65606,US,,,,,
+,visa,,,ALTON,MO,65606,US,,,,,
+5c2a5d0384137cd208baa10a7a2d5e37,western_union,DOLLAR GENERAL #7311,,Alton,MO,65606,US,+1 417-501-3120,https://location.westernunion.com/us/mo/alton/5c2a5d0384137cd208baa10a7a2d5e37,Mo-Su 07:00-22:00,Western Union,Q861042
+8aba3e3d7f717bf94128d9118661f01d,western_union,HARPS FOOD STORE #284,,Alton,MO,65606,US,+1 417-778-6155,https://location.westernunion.com/us/mo/alton/8aba3e3d7f717bf94128d9118661f01d,Mo-Su 08:00-20:00,Western Union,Q861042

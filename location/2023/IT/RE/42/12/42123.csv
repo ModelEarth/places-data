@@ -1,10 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-143409,conad_it,Conad Superstore,"VIA ROSA LUXEMBURG 1, 42123 REGGIO NELL'EMILIA",,RE,,IT,+39 0522 281177,https://www.conad.it/ricerca-negozi/conad-superstore-via-rosa-luxemburg-1-42123-reggio-nellemilia--010384,Mo-Sa 08:00-21:00; Su 09:00-20:00,Conad Superstore,Q118129616
-143546,conad_it,,"Via Maiella 55, 42123 REGGIO NELL'EMILIA",,RE,,IT,+39 0522 054955,https://www.conad.it/ricerca-negozi/pet-store-conad-via-maiella-55-42123-reggio-nellemilia--050792,,Petstore,
-,visa,,,RIVALTA,RE,,IT,,,,,
-,visa,,,REGGIO NELL'EMILIA,RE,,IT,,,,,
-,visa,,,REGGIO NELL'EMILIA,RE,,IT,,,,,
-,visa,,,REGGIO NELL'EMILIA,RE,,IT,,,,,
-,visa,,,REGGIO NELL'EMILIA,RE,,IT,,,,,
-09aac646572a1e3f0f0d9f875e6b2e8a,western_union,TECULESCU ION CRISTIAN,,Reggio Nell Emilia,REGGIO EMILIA,,IT,+39 0522 284310,https://location.westernunion.com/it/reggio-emilia/reggio-nell-emilia/09aac646572a1e3f0f0d9f875e6b2e8a,Mo-Fr 07:00-20:00; Sa-Su 08:30-20:00,Western Union,Q861042
-c7f2ba1378775bc2ac5ac897de675e82,western_union,JACKPOT DI BUFFAGNI MASSIMO,,Reggio Emilia,REGGIO EMILIA,,IT,+39 338 462 0302,https://location.westernunion.com/it/reggio-emilia/reggio-emilia/c7f2ba1378775bc2ac5ac897de675e82,Mo-Sa 07:30-19:30; Su 09:00-13:00,Western Union,Q861042
+143409,conad_it,Conad Superstore,"VIA ROSA LUXEMBURG 1, 42123 REGGIO NELL'EMILIA",,RE,42123,IT,+39 0522 281177,https://www.conad.it/ricerca-negozi/conad-superstore-via-rosa-luxemburg-1-42123-reggio-nellemilia--010384,Mo-Sa 08:00-21:00; Su 09:00-20:00,Conad Superstore,Q118129616
+143546,conad_it,,"Via Maiella 55, 42123 REGGIO NELL'EMILIA",,RE,42123,IT,+39 0522 054955,https://www.conad.it/ricerca-negozi/pet-store-conad-via-maiella-55-42123-reggio-nellemilia--050792,,Petstore,
+,visa,,,RIVALTA,RE,42123,IT,,,,,
+,visa,,,REGGIO NELL'EMILIA,RE,42123,IT,,,,,
+,visa,,,REGGIO NELL'EMILIA,RE,42123,IT,,,,,
+,visa,,,REGGIO NELL'EMILIA,RE,42123,IT,,,,,
+,visa,,,REGGIO NELL'EMILIA,RE,42123,IT,,,,,
+09aac646572a1e3f0f0d9f875e6b2e8a,western_union,TECULESCU ION CRISTIAN,,Reggio Nell Emilia,REGGIO EMILIA,42123,IT,+39 0522 284310,https://location.westernunion.com/it/reggio-emilia/reggio-nell-emilia/09aac646572a1e3f0f0d9f875e6b2e8a,Mo-Fr 07:00-20:00; Sa-Su 08:30-20:00,Western Union,Q861042
+c7f2ba1378775bc2ac5ac897de675e82,western_union,JACKPOT DI BUFFAGNI MASSIMO,,Reggio Emilia,REGGIO EMILIA,42123,IT,+39 338 462 0302,https://location.westernunion.com/it/reggio-emilia/reggio-emilia/c7f2ba1378775bc2ac5ac897de675e82,Mo-Sa 07:30-19:30; Su 09:00-13:00,Western Union,Q861042

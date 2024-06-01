@@ -1,19 +1,21 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25230272,fedex,,,Cochrane,WI,,US,+1 800-463-3339,https://local.fedex.com/en-us/wi/cochrane/lseab,,FedEx,Q459477
-1358535,usps,COCHRANE,,COCHRANE,WI,,US,+1 608-248-2650,,"Mo-Fr 09:00-12:30,13:30-16:15; Sa 09:00-10:30",United States Postal Service,Q668687
-5462200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,108 N MAIN ST,COCHRANE,WI,,US,,,,United States Postal Service,Q668687
-5462200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,108 N MAIN ST,COCHRANE,WI,,US,,,,United States Postal Service,Q668687
-5462200006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,108 N MAIN ST,COCHRANE,WI,,US,,,,United States Postal Service,Q668687
-,visa,,,COCHRANE,WI,,US,,,,,
-,visa,,,COCHRANE,WI,,US,,,,,
-,visa,,,COCHRANE,WI,,US,,,,,
-,visa,,,COCHRANE,WI,,US,,,,,
-,visa,,,COCHRANE,WI,,US,,,,,
-,visa,,,COCHRANE,WI,,US,,,,,
-,visa,,,WAUMANDEE,WI,,US,,,,,
-,visa,,,BUFFALO CITY,WI,,US,,,,,
-,visa,,,BUFFALO CITY,WI,,US,,,,,
-,visa,,,BUFFALO CITY,WI,,US,,,,,
-,visa,,,BUFFALO CITY,WI,,US,,,,,
-,visa,,,BUFFALO CITY,WI,,US,,,,,
-,visa,,,ALMA,WI,,US,,,,,
+17792,dollar_general,Dollar General,,Cochrane,WI,54622,US,+1 414-323-2945,https://www.dollargeneral.com/store-directory/wi/cochrane/17792,Mo-Su 08:00-21:00,Dollar General,Q145168
+https://local.fedex.com/#25230272,fedex,,,Cochrane,WI,54622,US,+1 800-463-3339,https://local.fedex.com/en-us/wi/cochrane/lseab,,FedEx,Q459477
+1358535,usps,COCHRANE,,COCHRANE,WI,54622,US,+1 608-248-2650,,"Mo-Fr 09:00-12:30,13:30-16:15; Sa 09:00-10:30",United States Postal Service,Q668687
+5462200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,108 N MAIN ST,COCHRANE,WI,54622,US,,,,United States Postal Service,Q668687
+5462200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,108 N MAIN ST,COCHRANE,WI,54622,US,,,,United States Postal Service,Q668687
+5462200006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,108 N MAIN ST,COCHRANE,WI,54622,US,,,,United States Postal Service,Q668687
+,visa,,,COCHRANE,WI,54622,US,,,,,
+,visa,,,COCHRANE,WI,54622,US,,,,,
+,visa,,,COCHRANE,WI,54622,US,,,,,
+,visa,,,COCHRANE,WI,54622,US,,,,,
+,visa,,,COCHRANE,WI,54622,US,,,,,
+,visa,,,COCHRANE,WI,54622,US,,,,,
+,visa,,,WAUMANDEE,WI,54622,US,,,,,
+,visa,,,BUFFALO CITY,WI,54622,US,,,,,
+,visa,,,BUFFALO CITY,WI,54622,US,,,,,
+,visa,,,BUFFALO CITY,WI,54622,US,,,,,
+,visa,,,BUFFALO CITY,WI,54622,US,,,,,
+,visa,,,BUFFALO CITY,WI,54622,US,,,,,
+,visa,,,ALMA,WI,54622,US,,,,,
+c63cd2641797d0872cc5358d28183791,western_union,DOLLAR GENERAL #17792,,Cochrane,WI,54622,US,+1 414-323-2945,https://location.westernunion.com/us/wi/cochrane/c63cd2641797d0872cc5358d28183791,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

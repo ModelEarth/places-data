@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-RCNN0MY6,millennium_bank_pl,RCNN0MY6,,Chorzów,,,PL,,,,Bank Millennium,Q4855947
-341751,orlen_paczka_pl,,,Katowice,,,PL,,,,Orlen Paczka,Q110457879
-,visa,,,CHORZOW,,,PL,,,,,
+RCNN0MY6,millennium_bank_pl,RCNN0MY6,,Chorzów,,40506,PL,,,,Bank Millennium,Q4855947
+341751,orlen_paczka_pl,,,Katowice,,40506,PL,,,,Orlen Paczka,Q110457879
+,visa,,,CHORZOW,,40506,PL,,,,,

@@ -1,16 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-140120,conad_it,Conad City,"VIA GIUSEPPE VERDI 72, 33030 CAMPOFORMIDO",,UD,,IT,+39 0432 561531,https://www.conad.it/ricerca-negozi/conad-city-via-giuseppe-verdi-72-33030-campoformido--009167,Mo-Sa 07:00-20:00; Su 08:30-19:00,Conad City,Q57543102
-71958628,moneygram,POSTE ITALIANE,,MORUZZO,UD,,IT,432672888,,Mo-Fr 08:20-13:45; Sa 08:20-12:45; Su 00:00-24:00,MoneyGram,Q1944412
-00PV002065,q8_italia,Q8,,RIVE D'ARCANO,UD,,IT,,,,Q8,Q1634762
-,visa,,,CAMPOFORMIDO,UD,,IT,,,,,
-,visa,,,SAN DANIELE DEL FRIULI,UD,,IT,,,,,
-,visa,,,COSEANO,UD,,IT,,,,,
-,visa,,,RAGOGNA,UD,,IT,,,,,
-,visa,,,MAJANO,UD,,IT,,,,,
-,visa,,,UDINE,UD,,IT,,,,,
-,visa,,,BUJA,UD,,IT,,,,,
-,visa,,,BUIA,UD,,IT,,,,,
-,visa,,,BUIA,UD,,IT,,,,,
-,visa,,,BUJA,UD,,IT,,,,,
-f375506cd4b8ccb85eb86fe80289bfbe,western_union,L'ALFIERE TABACCHERIA DI DI STEFANO MARC,,Dignano,UDINE,,IT,+39 0432 956156,https://location.westernunion.com/it/udine/dignano/f375506cd4b8ccb85eb86fe80289bfbe,Mo-Tu 07:00-19:30; We 07:00-12:30; Th-Sa 07:00-19:30; Su 07:00-12:00,Western Union,Q861042
-c80287022aabd7b41bed8828b418fb65,western_union,TOFFOLO FABIO,,Majano,UDINE,,IT,+39 0432 959112,https://location.westernunion.com/it/udine/majano/c80287022aabd7b41bed8828b418fb65,Mo-Sa 08:30-19:30,Western Union,Q861042
+140120,conad_it,Conad City,"VIA GIUSEPPE VERDI 72, 33030 CAMPOFORMIDO",,UD,33030,IT,+39 0432 561531,https://www.conad.it/ricerca-negozi/conad-city-via-giuseppe-verdi-72-33030-campoformido--009167,Mo-Sa 07:00-20:00; Su 08:30-19:00,Conad City,Q57543102
+71958628,moneygram,POSTE ITALIANE,,MORUZZO,UD,33030,IT,432672888,,Mo-Fr 08:20-13:45; Sa 08:20-12:45; Su 00:00-24:00,MoneyGram,Q1944412
+00PV002065,q8_italia,Q8,,RIVE D'ARCANO,UD,33030,IT,,,,Q8,Q1634762
+,visa,,,CAMPOFORMIDO,UD,33030,IT,,,,,
+,visa,,,SAN DANIELE DEL FRIULI,UD,33030,IT,,,,,
+,visa,,,COSEANO,UD,33030,IT,,,,,
+,visa,,,RAGOGNA,UD,33030,IT,,,,,
+,visa,,,MAJANO,UD,33030,IT,,,,,
+,visa,,,UDINE,UD,33030,IT,,,,,
+,visa,,,BUJA,UD,33030,IT,,,,,
+,visa,,,BUIA,UD,33030,IT,,,,,
+,visa,,,BUIA,UD,33030,IT,,,,,
+,visa,,,BUJA,UD,33030,IT,,,,,
+f375506cd4b8ccb85eb86fe80289bfbe,western_union,L'ALFIERE TABACCHERIA DI DI STEFANO MARC,,Dignano,UDINE,33030,IT,+39 0432 956156,https://location.westernunion.com/it/udine/dignano/f375506cd4b8ccb85eb86fe80289bfbe,Mo-Tu 07:00-19:30; We 07:00-12:30; Th-Sa 07:00-19:30; Su 07:00-12:00,Western Union,Q861042
+c80287022aabd7b41bed8828b418fb65,western_union,TOFFOLO FABIO,,Majano,UDINE,33030,IT,+39 0432 959112,https://location.westernunion.com/it/udine/majano/c80287022aabd7b41bed8828b418fb65,Mo-Sa 08:30-19:30,Western Union,Q861042

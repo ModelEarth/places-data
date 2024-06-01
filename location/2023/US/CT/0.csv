@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-,visa,,,SUFFIELD,CT,,US,,,,,
-,visa,,,HAMDEN,CT,,US,,,,,
-,visa,,,FAIRFIELD,CT,,US,,,,,
+,visa,,,SUFFIELD,CT,0,US,,,,,
+,visa,,,HAMDEN,CT,0,US,,,,,
+,visa,,,FAIRFIELD,CT,0,US,,,,,

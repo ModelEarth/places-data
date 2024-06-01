@@ -1,11 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-160573,marathon_petroleum_us,Quick Way Food Store 2 LLC,,Roseland,LA,,US,+1 985-747-1247,,,Marathon,Q458363
-635,mightyflame,QUICK WAY FOOD STORE INC. #2,,ARCOLA,LA,,US,+1 985-747-1247,,,Mighty Flame,
-1379900,usps,ROSELAND,,ROSELAND,LA,,US,+1 985-747-0921,,"Mo-Fr 08:00-12:00,13:00-16:00; Sa 08:00-10:00",United States Postal Service,Q668687
-7045600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,62430 COMMERCIAL ST,ROSELAND,LA,,US,,,,United States Postal Service,Q668687
-7045600004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,62430 COMMERCIAL ST,ROSELAND,LA,,US,,,,United States Postal Service,Q668687
-7045600005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,62430 COMMERCIAL ST,ROSELAND,LA,,US,,,,United States Postal Service,Q668687
-,visa,,,ROSELAND,LA,,US,,,,,
-,visa,,,ROSELAND,LA,,US,,,,,
-,visa,,,ROSELAND,LA,,US,,,,,
-,visa,,,ROSELAND,LA,,US,,,,,
+5874,dollar_general,Dollar General,,Roseland,LA,70456,US,+1 985-323-4010,https://www.dollargeneral.com/store-directory/la/roseland/5874,Mo-Su 08:00-22:00,Dollar General,Q145168
+18603,dollar_general,Dollar General,,Roseland,LA,70456,US,+1 985-284-4188,https://www.dollargeneral.com/store-directory/la/roseland/18603,Mo-Su 08:00-22:00,Dollar General,Q145168
+160573,marathon_petroleum_us,Quick Way Food Store 2 LLC,,Roseland,LA,70456,US,+1 985-747-1247,,,Marathon,Q458363
+635,mightyflame,QUICK WAY FOOD STORE INC. #2,,ARCOLA,LA,70456,US,+1 985-747-1247,,,Mighty Flame,
+1379900,usps,ROSELAND,,ROSELAND,LA,70456,US,+1 985-747-0921,,"Mo-Fr 08:00-12:00,13:00-16:00; Sa 08:00-10:00",United States Postal Service,Q668687
+7045600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,62430 COMMERCIAL ST,ROSELAND,LA,70456,US,,,,United States Postal Service,Q668687
+7045600004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,62430 COMMERCIAL ST,ROSELAND,LA,70456,US,,,,United States Postal Service,Q668687
+7045600005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,62430 COMMERCIAL ST,ROSELAND,LA,70456,US,,,,United States Postal Service,Q668687
+,visa,,,ROSELAND,LA,70456,US,,,,,
+,visa,,,ROSELAND,LA,70456,US,,,,,
+,visa,,,ROSELAND,LA,70456,US,,,,,
+,visa,,,ROSELAND,LA,70456,US,,,,,
+,visa,,,ARCOLA,LA,70456,US,,,,,
+92bc6d0c8b6a5c893c4a51c3e9d60c49,western_union,DOLLAR GENERAL #5874,,Roseland,LA,70456,US,+1 985-323-4010,https://location.westernunion.com/us/la/roseland/92bc6d0c8b6a5c893c4a51c3e9d60c49,Mo-Su 08:00-22:00,Western Union,Q861042

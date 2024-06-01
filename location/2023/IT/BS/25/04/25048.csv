@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-IT_19912,shell,Sonico,,Sonico,BS,,IT,,https://find.shell.com/it/fuel/IT_19912-sonico,,Shell,Q110716465
-,visa,,,EDOLO,BS,,IT,,,,,
-,visa,,,EDOLO,BS,,IT,,,,,
-ec57c32c87aa3ad5ef5e877aee40775b,western_union,BANCA POPOLARE DI SONDRIO,,Edolo,BRESCIA,,IT,+39 0364 770088,https://location.westernunion.com/it/brescia/edolo/ec57c32c87aa3ad5ef5e877aee40775b,Mo-Fr 08:30-15:30,Western Union,Q861042
-dd4dec43a95f923fa92af737cfc50eb1,western_union,BAR MODERNO DI FAVETTA ELENA,,Edolo,BRESCIA,,IT,+39 0364 71254,https://location.westernunion.com/it/brescia/edolo/dd4dec43a95f923fa92af737cfc50eb1,Mo-Su 06:00-23:00,Western Union,Q861042
+IT_19912,shell,Sonico,,Sonico,BS,25048,IT,,https://find.shell.com/it/fuel/IT_19912-sonico,,Shell,Q110716465
+,visa,,,EDOLO,BS,25048,IT,,,,,
+,visa,,,EDOLO,BS,25048,IT,,,,,
+ec57c32c87aa3ad5ef5e877aee40775b,western_union,BANCA POPOLARE DI SONDRIO,,Edolo,BRESCIA,25048,IT,+39 0364 770088,https://location.westernunion.com/it/brescia/edolo/ec57c32c87aa3ad5ef5e877aee40775b,Mo-Fr 08:30-15:30,Western Union,Q861042
+dd4dec43a95f923fa92af737cfc50eb1,western_union,BAR MODERNO DI FAVETTA ELENA,,Edolo,BRESCIA,25048,IT,+39 0364 71254,https://location.westernunion.com/it/brescia/edolo/dd4dec43a95f923fa92af737cfc50eb1,Mo-Su 06:00-23:00,Western Union,Q861042

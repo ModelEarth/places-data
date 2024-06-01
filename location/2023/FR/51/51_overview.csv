@@ -1,24 +1,24 @@
 City,Place Name,Zipcode,Name
-Champigny Sur Marne,avis,,unknown,Avis France Champigny Sur Marne
-Margny Les Compiegne,avis,,unknown,Avis France Margny Les Compiegne
-Reims,hugo_boss,,unknown,HUGO Shop
-SOMMESOUS,shell,,unknown,SOMMESOUS RN 4
-HALLIGNICOURT,shell,,unknown,HALLIGNICOURT SITE NORD RN4
-VRIGNY,shell,,unknown,VRIGNY A4
-SEZANNE,visa,,unknown,unknown
-VITRY LE FRANCOIS,visa,,unknown,unknown
-VITRY LE FRANCOIS CEDEX,visa,,unknown,unknown
-MONTMIRAIL,visa,,unknown,unknown
-VERTUS,visa,,unknown,unknown
-ST MEMMIE,visa,,unknown,unknown
-CHALONS EN CHAMPAGNE,visa,,unknown,unknown
-PIERRY,visa,,unknown,unknown
-EPERNAY,visa,,unknown,unknown
-DIZY,visa,,unknown,unknown
-STE MENEHOULD,visa,,unknown,unknown
-RILLY LA MONTAGNE,visa,,unknown,unknown
-BEZANNES,visa,,unknown,unknown
-CORMONTREUIL,visa,,unknown,unknown
-REIMS,visa,,unknown,unknown
-TINQUEUX,visa,,unknown,unknown
-ST BRICE COURCELLES,visa,,unknown,unknown
+Champigny Sur Marne,avis,"=""94500""",Avis France Champigny Sur Marne
+Margny Les Compiegne,avis,"=""60280""",Avis France Margny Les Compiegne
+Reims,hugo_boss,"=""51100""",HUGO Shop
+SOMMESOUS,shell,"=""51320""",SOMMESOUS RN 4
+HALLIGNICOURT,shell,"=""52100""",HALLIGNICOURT SITE NORD RN4
+VRIGNY,shell,"=""51390""",VRIGNY A4
+SEZANNE,visa,"=""51120""",unknown
+VITRY LE FRANCOIS,visa,"=""51300""",unknown
+VITRY LE FRANCOIS CEDEX,visa,"=""51303""",unknown
+MONTMIRAIL,visa,"=""51210""",unknown
+VERTUS,visa,"=""51130""",unknown
+ST MEMMIE,visa,"=""51470""",unknown
+CHALONS EN CHAMPAGNE,visa,"=""51000""",unknown
+PIERRY,visa,"=""51530""",unknown
+EPERNAY,visa,"=""51200""",unknown
+DIZY,visa,"=""51530""",unknown
+STE MENEHOULD,visa,"=""51800""",unknown
+RILLY LA MONTAGNE,visa,"=""51500""",unknown
+BEZANNES,visa,"=""51430""",unknown
+CORMONTREUIL,visa,"=""51350""",unknown
+REIMS,visa,"=""51100""",unknown
+TINQUEUX,visa,"=""51430""",unknown
+ST BRICE COURCELLES,visa,"=""51370""",unknown

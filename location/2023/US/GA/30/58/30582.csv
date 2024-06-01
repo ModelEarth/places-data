@@ -1,18 +1,22 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-67382,citi,ATM PEACH STATE FEDERAL CREDIT UNION,,Young Harris,GA,,US,,,,Citibank,Q857063
-,credit_union_us,Peach State FCU,,Young Harris,GA,,US,,,Mo-Fr 09:00-05:00,,
-16923,dollar_general,Dollar General,,Young Harris,GA,,US,+1 470-632-0108,https://www.dollargeneral.com/store-directory/ga/young-harris/16923,Mo-Su 08:00-22:00,Dollar General,Q145168
-11242,h_r_block,H&R Block,,Young Harris,GA,,US,+1 706-896-9565,https://www.hrblock.com/local-tax-offices/georgia/young-harris/1615-hwy-17/11242/,,H&R Block,Q5627799
-dillard-and-dillard-paint-llc-37658,ppgpaints,"DILLARD & DILLARD PAINT, LLC",,"Young Harris, ",GA,,US,,https://www.ppgpaints.com/store-locator/us/georgia/young-harris-paint-stores/dillard-and-dillard-paint-llc-37658,,PPG Paints,Q83891559
-0713518900,sunoco_us,Sunoco,,YOUNG HARRIS,GA,,US,+1 706-896-4242,,Mo-Su 07:00-22:00,Sunoco,Q1423218
-1388517,usps,YOUNG HARRIS,,YOUNG HARRIS,GA,,US,+1 706-379-3240,,"Mo-Fr 08:30-11:30,12:30-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
-3058200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,5171 COLLEGE ST,YOUNG HARRIS,GA,,US,,,,United States Postal Service,Q668687
-3058200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,5171 COLLEGE ST,YOUNG HARRIS,GA,,US,,,,United States Postal Service,Q668687
-3058200004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,5171 COLLEGE ST,YOUNG HARRIS,GA,,US,,,,United States Postal Service,Q668687
-,visa,,,YOUNG HARRIS,GA,,US,,,,,
-,visa,,,YOUNG HARRIS,GA,,US,,,,,
-,visa,,,YOUNG HARRIS,GA,,US,,,,,
-,visa,,,YOUNG HARRIS,GA,,US,,,,,
-,visa,,,YOUNG HARRIS,GA,,US,,,,,
-,visa,,,YOUNG HARRIS,GA,,US,,,,,
-,visa,,,YOUNG HARRIS,GA,,US,,,,,
+67382,citi,ATM PEACH STATE FEDERAL CREDIT UNION,,Young Harris,GA,30582,US,,,,Citibank,Q857063
+,credit_union_us,Peach State FCU,,Young Harris,GA,30582,US,,,Mo-Fr 09:00-05:00,,
+16923,dollar_general,Dollar General,,Young Harris,GA,30582,US,+1 470-632-0108,https://www.dollargeneral.com/store-directory/ga/young-harris/16923,Mo-Su 08:00-22:00,Dollar General,Q145168
+11191,dollar_general,Dollar General,,Young Harris,GA,30582,US,+1 706-981-0631,https://www.dollargeneral.com/store-directory/ga/young-harris/11191,Mo-Su 08:00-22:00,Dollar General,Q145168
+25404,follett,Young Harris Bookstore,,YOUNG HARRIS,GA,30582,US,+1 706-379-5032,https://www.bkstr.com/youngharrisstore/home,Mo-Th 09:00-17:00; Fr 09:00-14:00,,
+11242,h_r_block,H&R Block,,Young Harris,GA,30582,US,+1 706-896-9565,https://www.hrblock.com/local-tax-offices/georgia/young-harris/1615-hwy-17/11242/,,H&R Block,Q5627799
+dillard-and-dillard-paint-llc-37658,ppgpaints,"DILLARD & DILLARD PAINT, LLC",,"Young Harris, ",GA,30582,US,,https://www.ppgpaints.com/store-locator/us/georgia/young-harris-paint-stores/dillard-and-dillard-paint-llc-37658,,PPG Paints,Q83891559
+702645,sherwin_williams,YOUNG HARRIS-HIAWASSEE,1555 Lakeview Dr,Young Harris,GA,30582,US,+1 706-435-9942,https://www.sherwin-williams.com/store-locator/paint-store/young-harris/ga/702645?storeNumber=23356&from=,,Sherwin-Williams Paint Store,Q48881
+0713518900,sunoco_us,Sunoco,,YOUNG HARRIS,GA,30582,US,+1 706-896-4242,,Mo-Su 07:00-22:00,Sunoco,Q1423218
+1388517,usps,YOUNG HARRIS,,YOUNG HARRIS,GA,30582,US,+1 706-379-3240,,"Mo-Fr 08:30-11:30,12:30-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
+3058200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,5171 COLLEGE ST,YOUNG HARRIS,GA,30582,US,,,,United States Postal Service,Q668687
+3058200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,5171 COLLEGE ST,YOUNG HARRIS,GA,30582,US,,,,United States Postal Service,Q668687
+3058200004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,5171 COLLEGE ST,YOUNG HARRIS,GA,30582,US,,,,United States Postal Service,Q668687
+,visa,,,YOUNG HARRIS,GA,30582,US,,,,,
+,visa,,,YOUNG HARRIS,GA,30582,US,,,,,
+,visa,,,YOUNG HARRIS,GA,30582,US,,,,,
+,visa,,,YOUNG HARRIS,GA,30582,US,,,,,
+,visa,,,YOUNG HARRIS,GA,30582,US,,,,,
+,visa,,,YOUNG HARRIS,GA,30582,US,,,,,
+,visa,,,YOUNG HARRIS,GA,30582,US,,,,,
+d928407dd26db9a5b081b4d3cd9a240a,western_union,DOLLAR GENERAL #16923,,Young Harris,GA,30582,US,+1 470-632-0108,https://location.westernunion.com/us/ga/young-harris/d928407dd26db9a5b081b4d3cd9a240a,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,237 +1,266 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://locations.baskinrobbins.com/ny/brooklyn/1993-atlantic-ave-339025-br,baskin_robbins_us,Baskin-Robbins™,,Brooklyn,NY,,US,+1 347-435-0278,https://locations.baskinrobbins.com/ny/brooklyn/1993-atlantic-ave-339025-br,Mo-Su 05:00-19:00,Baskin-Robbins,Q584601
-29558933428021123300100000000000,bp,BP,,Brooklyn,NY,,US,+1 718-778-6070,,24/7,BP,Q152057
-116595,bp,BP,,Brooklyn,NY,,US,+1 718-778-6070,,,BP,Q152057
-26310514561111123300100000000000,bp,BP,,Brooklyn,NY,,US,+1 718-922-0893,,24/7,BP,Q152057
-56933337944631123300100000000000,bp,BP,,Brooklyn,NY,,US,+1 718-345-1682,,24/7,BP,Q152057
-30180609214121123300100000000000,bp,BP,,Brooklyn,NY,,US,+1 347-442-5495,,24/7,BP,Q152057
-338818,dunkin_us,Dunkin',,Brooklyn,NY,,US,+1 718-566-6280,https://locations.dunkindonuts.com/en/ny/brooklyn/1710-eastern-pkwy/338818,24/7,Dunkin',Q847743
-339025,dunkin_us,Dunkin',,Brooklyn,NY,,US,+1 347-435-0278,https://locations.dunkindonuts.com/en/ny/brooklyn/1993-atlantic-ave/339025,Mo-Su 05:00-19:00,Dunkin',Q847743
-31160,family_dollar_us,FAMILY DOLLAR #11160,,Brooklyn,NY,,US,+1 347-563-9182,https://www.familydollar.com/locations/ny/brooklyn/31160/,Mo-Su 08:00-21:00,Family Dollar,Q5433101
-lm-surface-lots-saratoga-parking,indigo,L+M Surface Lots - Saratoga Parking,,Brooklyn,NY,,US,+1 347-443-7233,,,Indigo,Q3559970
-lm-surface-lots-lm-prospect-plaza-parking,indigo,L+M Surface Lots - L&M Prospect Plaza Parking,,Brooklyn,NY,,US,+1 347-443-7233,,,Indigo,Q3559970
-https://office.jacksonhewitt.com/#27577731,jackson_hewitt,Jackson Hewitt,,Brooklyn,NY,,US,+1 718-345-1773,https://office.jacksonhewitt.com/tax-preparation-services-locations/en/ny/brooklyn/287-saratoga-ave/10839,Mo-Sa 09:00-20:00,Jackson Hewitt,Q6117132
-restaurant_84585,popeyes_us_fr,Popeyes,"1994 Atlantic Ave Brooklyn, New York 11233 - USA",Brooklyn,NY,,US,+1 718-221-1994,https://www.popeyes.com/store-locator/store/restaurant_84585,Mo-Su 10:30-01:00,Popeyes,Q1330910
-01947,rite_aid_us,Rite Aid #01947 Brooklyn,,Brooklyn,NY,,US,+1 718-602-1607,https://locations2.riteaid.com.yext-cdn.com/ny/brooklyn/960-halsey-street.html,Mo-Su 07:00-23:00,Rite Aid,Q3433273
-04893,rite_aid_us,Rite Aid #04893 Brooklyn,,Brooklyn,NY,,US,+1 718-493-0854,https://locations2.riteaid.com.yext-cdn.com/ny/brooklyn/1950-fulton-street.html,Mo-Su 07:00-23:00,Rite Aid,Q3433273
-8002256501,sunoco_us,Sunoco,,BROOKLYN,NY,,US,,,,Sunoco,Q1423218
-1366006,usps,HALSEY,,BROOKLYN,NY,,US,+1 718-493-6808,,Mo-Fr 09:00-17:00,United States Postal Service,Q668687
-1383815,usps,SHIRLEY A CHISHOLM,,BROOKLYN,NY,,US,+1 347-294-1318,,Mo-Fr 09:00-17:00; Sa 08:00-13:00,United States Postal Service,Q668687
-1123300013,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1880 PACIFIC ST,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1743 BERGEN ST,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300026,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,387 STUYVESANT AVE,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300017,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,226 CHAUNCEY ST,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300034,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,349 STUYVESANT AVE,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300103,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,805 MACDONOUGH ST,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300104,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1915 FULTON ST,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300024,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1543 SAINT MARKS AVE,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300020,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,265 RALPH AVE,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300101,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1915 FULTON ST,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300010,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,446 MACDONOUGH ST,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300027,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,517 HALSEY ST,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300018,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,623 MACON ST,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300019,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,203 RALPH AVE,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300025,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,333 THOMAS S BOYLAND ST,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300028,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,249 THOMAS S BOYLAND ST,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300015,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,125 SACKMAN ST,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1906 EASTERN PKWY,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1975 EASTERN PKWY,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300014,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,216 ROCKAWAY AVE,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300009,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,79 ROCKAWAY AVE,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300022,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2094 FULTON ST,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300023,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,121 SARATOGA AVE,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300100,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,805 MACDONOUGH ST,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-1123300008,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,930 HASLEY ST,BROOKLYN,NY,,US,,,,United States Postal Service,Q668687
-,visa,,,JAMAICA,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,"BROOKLYN,",NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BOOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BRONX,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,"BROOKLYN,",NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,"BROOKLYN,",NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
-,visa,,,BROOKLYN,NY,,US,,,,,
+https://locations.baskinrobbins.com/ny/brooklyn/1993-atlantic-ave-339025-br,baskin_robbins_us,Baskin-Robbins™,,Brooklyn,NY,11233,US,+1 347-435-0278,https://locations.baskinrobbins.com/ny/brooklyn/1993-atlantic-ave-339025-br,Mo-Su 05:00-19:00,Baskin-Robbins,Q584601
+29558933428021123300100000000000,bp,BP,,Brooklyn,NY,11233,US,+1 718-778-6070,,24/7,BP,Q152057
+116595,bp,BP,,Brooklyn,NY,11233,US,+1 718-778-6070,,,BP,Q152057
+26310514561111123300100000000000,bp,BP,,Brooklyn,NY,11233,US,+1 718-922-0893,,24/7,BP,Q152057
+56933337944631123300100000000000,bp,BP,,Brooklyn,NY,11233,US,+1 718-345-1682,,24/7,BP,Q152057
+30180609214121123300100000000000,bp,BP,,Brooklyn,NY,11233,US,+1 347-442-5495,,24/7,BP,Q152057
+11539,davita,Stuyvesant Heights Dialysis,,Brooklyn,NY,11233,US,+1 833-447-1116,https://davita.com/locations/11539,,DaVita,Q5207184
+5849,dollartree,DollarTree,,Brooklyn,NY,11233,US,+1 718-501-6777,,Mo-Su 08:00-21:00,Dollar Tree,Q5289230
+19216,dollar_general,Dollar General,,Brooklyn,NY,11233,US,+1 347-941-0200,https://www.dollargeneral.com/store-directory/ny/brooklyn/19216,Mo-Su 08:00-21:00,Dollar General,Q145168
+338818,dunkin_us,Dunkin',,Brooklyn,NY,11233,US,+1 718-566-6280,https://locations.dunkindonuts.com/en/ny/brooklyn/1710-eastern-pkwy/338818,24/7,Dunkin',Q847743
+339025,dunkin_us,Dunkin',,Brooklyn,NY,11233,US,+1 347-435-0278,https://locations.dunkindonuts.com/en/ny/brooklyn/1993-atlantic-ave/339025,Mo-Su 05:00-19:00,Dunkin',Q847743
+26602,family_dollar_us,FAMILY DOLLAR #6602,,Brooklyn,NY,11233,US,+1 347-588-4821,https://www.familydollar.com/locations/ny/brooklyn/26602/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
+31160,family_dollar_us,FAMILY DOLLAR #11160,,Brooklyn,NY,11233,US,+1 347-563-9182,https://www.familydollar.com/locations/ny/brooklyn/31160/,Mo-Su 08:00-21:00,Family Dollar,Q5433101
+lm-surface-lots-saratoga-parking,indigo,L+M Surface Lots - Saratoga Parking,,Brooklyn,NY,11233,US,+1 347-443-7233,,,Indigo,Q3559970
+lm-surface-lots-lm-prospect-plaza-parking,indigo,L+M Surface Lots - L&M Prospect Plaza Parking,,Brooklyn,NY,11233,US,+1 347-443-7233,,,Indigo,Q3559970
+https://office.jacksonhewitt.com/#27577731,jackson_hewitt,Jackson Hewitt,,Brooklyn,NY,11233,US,+1 718-345-1773,https://office.jacksonhewitt.com/tax-preparation-services-locations/en/ny/brooklyn/287-saratoga-ave/10839,Mo-Sa 09:00-20:00,Jackson Hewitt,Q6117132
+2182,key_food_us,Halsey Traders Market,,Brooklyn,NY,11233,US,+1 929-234-3219,https://halseytradersmarket.keyfood.com/store/store/2182,Mo-Fr 07:30-21:00; Sa 07:30-20:00; Su 07:30-19:00,Halsey Traders Market,
+restaurant_84585,popeyes_us_fr,Popeyes,"1994 Atlantic Ave Brooklyn, New York 11233 - USA",Brooklyn,NY,11233,US,+1 718-221-1994,https://www.popeyes.com/store-locator/store/restaurant_84585,Mo-Su 10:30-01:00,Popeyes,Q1330910
+01947,rite_aid_us,Rite Aid #01947 Brooklyn,,Brooklyn,NY,11233,US,+1 718-602-1607,https://locations2.riteaid.com.yext-cdn.com/ny/brooklyn/960-halsey-street.html,Mo-Su 07:00-23:00,Rite Aid,Q3433273
+04893,rite_aid_us,Rite Aid #04893 Brooklyn,,Brooklyn,NY,11233,US,+1 718-493-0854,https://locations2.riteaid.com.yext-cdn.com/ny/brooklyn/1950-fulton-street.html,Mo-Su 07:00-23:00,Rite Aid,Q3433273
+8002256501,sunoco_us,Sunoco,,BROOKLYN,NY,11233,US,,,,Sunoco,Q1423218
+17730,true_value_us,Park Ave True Value Home Center,,Brooklyn,NY,11233,US,+1 718-403-0100,http://www.parkavehomecenter.com,,True Value,Q7847545
+1366006,usps,HALSEY,,BROOKLYN,NY,11233,US,+1 718-493-6808,,Mo-Fr 09:00-17:00,United States Postal Service,Q668687
+1383815,usps,SHIRLEY A CHISHOLM,,BROOKLYN,NY,11233,US,+1 347-294-1318,,Mo-Fr 09:00-17:00; Sa 08:00-13:00,United States Postal Service,Q668687
+1123300013,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1880 PACIFIC ST,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1743 BERGEN ST,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300026,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,387 STUYVESANT AVE,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300017,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,226 CHAUNCEY ST,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300034,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,349 STUYVESANT AVE,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300103,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,805 MACDONOUGH ST,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300104,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1915 FULTON ST,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300024,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1543 SAINT MARKS AVE,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300020,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,265 RALPH AVE,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300101,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,1915 FULTON ST,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300010,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,446 MACDONOUGH ST,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300027,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,517 HALSEY ST,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300018,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,623 MACON ST,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300019,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,203 RALPH AVE,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300025,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,333 THOMAS S BOYLAND ST,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300028,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,249 THOMAS S BOYLAND ST,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300015,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,125 SACKMAN ST,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1906 EASTERN PKWY,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1975 EASTERN PKWY,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300014,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,216 ROCKAWAY AVE,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300009,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,79 ROCKAWAY AVE,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300022,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2094 FULTON ST,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300023,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,121 SARATOGA AVE,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300100,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,805 MACDONOUGH ST,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+1123300008,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,930 HASLEY ST,BROOKLYN,NY,11233,US,,,,United States Postal Service,Q668687
+,visa,,,JAMAICA,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,NEW YORK,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,NEW YORK,NY,11233,US,,,,,
+,visa,,,BKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,"BROOKLYN,",NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BOOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BRONX,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,"BROOKLYN,",NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,"BROOKLYN,",NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,NEW YORK,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+,visa,,,NEW YORK,NY,11233,US,,,,,
+,visa,,,BROOKLYN,NY,11233,US,,,,,
+585c94af00d61a4ce1b074e8af73f809,western_union,PAY-O-MATIC #136,,Brooklyn,NY,11233,US,+1 718-363-7992,https://location.westernunion.com/us/ny/brooklyn/585c94af00d61a4ce1b074e8af73f809,Mo-Sa 08:00-22:00; Su 09:00-17:00,Western Union,Q861042
+c1a31dfd2e86eaf00b9c7022c3a7c583,western_union,RITE AID #4893,,Brooklyn,NY,11233,US,+1 718-493-0854,https://location.westernunion.com/us/ny/brooklyn/c1a31dfd2e86eaf00b9c7022c3a7c583,Mo-Fr 09:00-21:00; Sa 10:00-20:00; Su 10:00-19:00,Western Union,Q861042
+91f496250da47ff5cbb36b1e50de224d,western_union,RITE AID #1947,,Brooklyn,NY,11233,US,+1 718-602-1607,https://location.westernunion.com/us/ny/brooklyn/91f496250da47ff5cbb36b1e50de224d,Mo-Fr 09:00-21:00; Sa 10:00-20:00; Su 10:00-19:00,Western Union,Q861042
+f15fb310b7483c2ec0dfd0adfd49cc5a,western_union,PAY-O-MATIC #146,,Brooklyn,NY,11233,US,+1 718-922-1635,https://location.westernunion.com/us/ny/brooklyn/f15fb310b7483c2ec0dfd0adfd49cc5a,Mo-We 06:00-24:00; Su 06:00-24:00,Western Union,Q861042
+fb6e9f3fe5e8f1db1a437e18e82023b4,western_union,NSA SUPERMARKET/KARI MEAT,,Brooklyn,NY,11233,US,+1 718-342-6626,https://location.westernunion.com/us/ny/brooklyn/fb6e9f3fe5e8f1db1a437e18e82023b4,Mo-Su 08:00-20:00,Western Union,Q861042
+9a87742d7e413456b420975ea5be176e,western_union,PAY-O-MATIC #103,,Brooklyn,NY,11233,US,+1 718-345-9070,https://location.westernunion.com/us/ny/brooklyn/9a87742d7e413456b420975ea5be176e,Mo-We 08:00-18:00; Th-Fr 08:00-19:00; Sa 08:00-17:00,Western Union,Q861042
+0b51b5b06e07b05b1eef02e0ecf1b919,western_union,DOLLAR GENERAL #19216,,Brooklyn,NY,11233,US,+1 347-941-0200,https://location.westernunion.com/us/ny/brooklyn/0b51b5b06e07b05b1eef02e0ecf1b919,Mo-Su 08:00-21:00,Western Union,Q861042

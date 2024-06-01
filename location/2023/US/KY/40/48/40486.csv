@@ -1,6 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-18428,dollar_general,Dollar General,,Tyner,KY,,US,+1 502-584-2437,https://www.dollargeneral.com/store-directory/ky/tyner/18428,Mo-Su 08:00-23:00,Dollar General,Q145168
-1385286,usps,TYNER,,TYNER,KY,,US,+1 606-364-5048,,"Mo-Fr 09:00-11:30,12:00-15:30; Sa 09:00-12:15",United States Postal Service,Q668687
-4048600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,11535 US HIGHWAY 421 S,TYNER,KY,,US,,,,United States Postal Service,Q668687
-4048600001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,11535 US HIGHWAY 421 S,TYNER,KY,,US,,,,United States Postal Service,Q668687
-4048600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,11535 US HIGHWAY 421 S,TYNER,KY,,US,,,,United States Postal Service,Q668687
+18428,dollar_general,Dollar General,,Tyner,KY,40486,US,+1 502-584-2437,https://www.dollargeneral.com/store-directory/ky/tyner/18428,Mo-Su 08:00-23:00,Dollar General,Q145168
+1385286,usps,TYNER,,TYNER,KY,40486,US,+1 606-364-5048,,"Mo-Fr 09:00-11:30,12:00-15:30; Sa 09:00-12:15",United States Postal Service,Q668687
+4048600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,11535 US HIGHWAY 421 S,TYNER,KY,40486,US,,,,United States Postal Service,Q668687
+4048600001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,11535 US HIGHWAY 421 S,TYNER,KY,40486,US,,,,United States Postal Service,Q668687
+4048600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,11535 US HIGHWAY 421 S,TYNER,KY,40486,US,,,,United States Postal Service,Q668687
+0000025579,valero,Corner Quick Stop,,Tyner,KY,40486,US,+1 606-364-3549,https://locations.valero.com/en-us/LocationDetails/Index/9551-HWY-421/0000025579,,Valero,Q1283291
+99d6262158b6332cca21911c2d82b8e6,western_union,DOLLAR GENERAL #18428,,Tyner,KY,40486,US,+1 502-584-2437,https://location.westernunion.com/us/ky/tyner/99d6262158b6332cca21911c2d82b8e6,Mo-Su 08:00-22:00,Western Union,Q861042

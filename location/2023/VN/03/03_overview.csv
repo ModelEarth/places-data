@@ -1,7 +1,7 @@
 City,Place Name,Zipcode,Name
-KIEN GIANG,visa,,unknown,unknown
-HAI PHONG,visa,,unknown,unknown
-HO CHI MINH,visa,,unknown,unknown
-GIA NGHIA,visa,,unknown,unknown
-KHANH HOA,visa,,unknown,unknown
-Ha Giang,western_union,,unknown,NHNO AND PTNT HA GIANG CN DONG VAN
+KIEN GIANG,visa,unknown,unknown
+HAI PHONG,visa,unknown,unknown
+HO CHI MINH,visa,unknown,unknown
+GIA NGHIA,visa,"=""10000""",unknown
+KHANH HOA,visa,unknown,unknown
+Ha Giang,western_union,"=""310000""",NHNO AND PTNT HA GIANG CN DONG VAN

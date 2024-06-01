@@ -1,8 +1,8 @@
 City,Place Name,Zipcode,Name
-ULCINJ,visa,,unknown,unknown
-BAR,visa,,unknown,unknown
-BUDVA,visa,,unknown,unknown
-HERCEG NOVI,visa,,unknown,unknown
-TIVAT,visa,,unknown,unknown
-KOTOR,visa,,unknown,unknown
-CETINJE,visa,,unknown,unknown
+ULCINJ,visa,"=""85360""",unknown
+BAR,visa,"=""85000""",unknown
+BUDVA,visa,"=""85310""",unknown
+HERCEG NOVI,visa,"=""85340""",unknown
+TIVAT,visa,"=""85320""",unknown
+KOTOR,visa,"=""85330""",unknown
+CETINJE,visa,"=""81250""",unknown

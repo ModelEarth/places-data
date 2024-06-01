@@ -1,7 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-TR475495,adidas,adidas & Reebok Outlet Store Izmit,,Kocaeli,41,,TR,+90 262 335 39 06,https://www.adidas.co.uk/storefront/TR475495-kocaeli-sefa-sirmen-bulvarı-adidas-&-reebok-outlet-store-izmit,,Adidas,Q3895
-TURA04101,audi,Ark Oto Motorlu Araclar San. Ve Tic. A.Ş.,"Karadenizliler Mah. D-130 Yan Yol Cad. Kullar 252, 41040 Kocaeli",Kocaeli,Kocaeli,,TR,+90 262 349 54 00,,,Audi,Q23317
-10048841,shell,KANDIRA KAVŞAĞI.,,İZMİT KOCAELİ,Kocaeli,,TR,+90 262 322 03 00,https://find.shell.com/tr/fuel/10048841-kandira-kavsagi,,Shell,Q110716465
-12614237,shell,İZMİT OUTLET,,İZMİT KOCAELİ,Kocaeli,,TR,+90 262 335 22 42,https://find.shell.com/tr/fuel/12614237-izmit-outlet,24/7,Shell,Q110716465
-12792612,shell,TAVŞANLI GEBZE,,GEBZE KOCAELİ,Kocaeli,,TR,+90 262 724 81 80,https://find.shell.com/tr/fuel/12792612-tavsanli-gebze,24/7,Shell,Q110716465
-1013677,starbucks_eu,41 Burda Avm,"Sefa Sirmen Bulvari Sanayi Mahallesi, 41040 Kocaeli",Kocaeli,Kocaeli,,TR,,,,Starbucks,Q37158
+TR475495,adidas,adidas & Reebok Outlet Store Izmit,,Kocaeli,41,41040,TR,+90 262 335 39 06,https://www.adidas.co.uk/storefront/TR475495-kocaeli-sefa-sirmen-bulvarı-adidas-&-reebok-outlet-store-izmit,,Adidas,Q3895
+TURA04101,audi,Ark Oto Motorlu Araclar San. Ve Tic. A.Ş.,"Karadenizliler Mah. D-130 Yan Yol Cad. Kullar 252, 41040 Kocaeli",Kocaeli,Kocaeli,41040,TR,+90 262 349 54 00,,,Audi,Q23317
+10048841,shell,KANDIRA KAVŞAĞI.,,İZMİT KOCAELİ,Kocaeli,41040,TR,+90 262 322 03 00,https://find.shell.com/tr/fuel/10048841-kandira-kavsagi,,Shell,Q110716465
+12614237,shell,İZMİT OUTLET,,İZMİT KOCAELİ,Kocaeli,41040,TR,+90 262 335 22 42,https://find.shell.com/tr/fuel/12614237-izmit-outlet,24/7,Shell,Q110716465
+12792612,shell,TAVŞANLI GEBZE,,GEBZE KOCAELİ,Kocaeli,41040,TR,+90 262 724 81 80,https://find.shell.com/tr/fuel/12792612-tavsanli-gebze,24/7,Shell,Q110716465
+1013677,starbucks_eu,41 Burda Avm,"Sefa Sirmen Bulvari Sanayi Mahallesi, 41040 Kocaeli",Kocaeli,Kocaeli,41040,TR,,,,Starbucks,Q37158
+1027042,starbucks_eu,Dolphin Center,"Korfez Mah. Sanayi Cad. Berk Sok.Dolphin Center No1 KGiris D38, 41040 Kocaeli Izmit",Kocaeli   Izmit,Kocaeli,41040,TR,,,,Starbucks,Q37158

@@ -1,33 +1,33 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA03537,audi,AMAG Aarau,"Rohrerstrasse 29, 5000 Aarau",Aarau,Aargau,,CH,+41 62 836 80 20,,,Audi,Q23317
-https://www.avis.com/en/locations/ch/aarau/auc,avis,Avis Switzerland Aarau,,Aarau,Aarau,,CH,+41 62 823 90 91,https://www.avis.com/en/locations/ch/aarau/auc,Mo-Fr 07:30-12:00; Sa 09:00-12:00,Avis,Q791136
-17599,burgerking,Burger King,,Aarau,Aargau,,CH,+41 79 784 15 94,,Mo-Th 10:00-22:00; Fr-Sa 10:00-00:00; Su 10:00-22:00,Burger King,Q177054
-55187190,deichmann,DOSENBACH Filiale Aarau Kasinostrasse 32,,Aarau,Aargau,,CH,+41 62 823 28 12,https://stores.dosenbach.ch/ch-de/ch/aargau/aarau/kasinostrasse-32,Mo-Fr 09:00-19:00; Sa 09:00-18:00,Dosenbach,Q2677329
-0017S00000458AAQAY,nissan_europe,City-Garage GmbH,,Aarau,Aarau,,CH,+41 62 823 00 66,https://city.garage.nissan.ch,,Nissan,Q20165
-223-03537,skoda,AMAG Automobil und Motoren AG AMAG Aarau,,,AG,,CH,,,,Skoda,Q29637
-AAS,storebox,Storebox Aarau,"Schiffländestrasse 45, 5000 Aarau, Schweiz ",Aarau,Aargau,,CH,,https://www.yourstorebox.com/en/location-details/storebox-aarau,,Storebox,Q117430004
-https://restaurants.subway.com/#15109446,subway,Subway,,Aarau,AG,,CH,+41 62 296 15 93,https://restaurants.subway.com/fr/suisse/aarau/bahnhofstr-8,Mo-Th 09:00-23:00; Fr-Sa 09:00-01:00; Su 09:00-23:00,Subway,Q244457
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-,visa,,,AARAU,AG,,CH,,,,,
-9ef84765307d3af016de573101ef387f,western_union,IHR SHOP,,Aarau,AG,,CH,+41 62 558 70 35,https://location.westernunion.com/ch/ag/aarau/9ef84765307d3af016de573101ef387f,Mo-Fr 09:00-19:00; Sa 09:00-17:00,Western Union,Q861042
-37c26b03ae107ca374146b3e037bcd13,western_union,SBB CFF FFS,,Aarau,AG,,CH,+41 800 007 107,https://location.westernunion.com/ch/ag/aarau/37c26b03ae107ca374146b3e037bcd13,Mo-Fr 07:00-19:00; Sa 08:00-18:00; Su 09:00-18:00,Western Union,Q861042
+CHEA03537,audi,AMAG Aarau,"Rohrerstrasse 29, 5000 Aarau",Aarau,Aargau,5000,CH,+41 62 836 80 20,,,Audi,Q23317
+https://www.avis.com/en/locations/ch/aarau/auc,avis,Avis Switzerland Aarau,,Aarau,Aarau,5000,CH,+41 62 823 90 91,https://www.avis.com/en/locations/ch/aarau/auc,Mo-Fr 07:30-12:00; Sa 09:00-12:00,Avis,Q791136
+17599,burgerking,Burger King,,Aarau,Aargau,5000,CH,+41 79 784 15 94,,Mo-Th 10:00-22:00; Fr-Sa 10:00-00:00; Su 10:00-22:00,Burger King,Q177054
+55187190,deichmann,DOSENBACH Filiale Aarau Kasinostrasse 32,,Aarau,Aargau,5000,CH,+41 62 823 28 12,https://stores.dosenbach.ch/ch-de/ch/aargau/aarau/kasinostrasse-32,Mo-Fr 09:00-19:00; Sa 09:00-18:00,Dosenbach,Q2677329
+0017S00000458AAQAY,nissan_europe,City-Garage GmbH,,Aarau,Aarau,5000,CH,+41 62 823 00 66,https://city.garage.nissan.ch,,Nissan,Q20165
+223-03537,skoda,AMAG Automobil und Motoren AG AMAG Aarau,,,AG,5000,CH,,,,Skoda,Q29637
+AAS,storebox,Storebox Aarau,"Schiffländestrasse 45, 5000 Aarau, Schweiz ",Aarau,Aargau,5000,CH,,https://www.yourstorebox.com/en/location-details/storebox-aarau,,Storebox,Q117430004
+https://restaurants.subway.com/#15109446,subway,Subway,,Aarau,AG,5000,CH,+41 62 296 15 93,https://restaurants.subway.com/fr/suisse/aarau/bahnhofstr-8,Mo-Th 09:00-23:00; Fr-Sa 09:00-01:00; Su 09:00-23:00,Subway,Q244457
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+,visa,,,AARAU,AG,5000,CH,,,,,
+9ef84765307d3af016de573101ef387f,western_union,IHR SHOP,,Aarau,AG,5000,CH,+41 62 558 70 35,https://location.westernunion.com/ch/ag/aarau/9ef84765307d3af016de573101ef387f,Mo-Fr 09:00-19:00; Sa 09:00-17:00,Western Union,Q861042
+37c26b03ae107ca374146b3e037bcd13,western_union,SBB CFF FFS,,Aarau,AG,5000,CH,+41 800 007 107,https://location.westernunion.com/ch/ag/aarau/37c26b03ae107ca374146b3e037bcd13,Mo-Fr 07:00-19:00; Sa 08:00-18:00; Su 09:00-18:00,Western Union,Q861042

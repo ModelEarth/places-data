@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA79642,audi,Autohaus Joachim Huster GmbH,"Leipziger Straße 250, 08058 Zwickau",Zwickau,Saxony,,DE,+49 375 353660,,,Audi,Q23317
-https://www.mediamarkt.de/de/store/zwickau-423,media_markt_de,MediaMarkt Zwickau,,Zwickau,SN,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/zwickau-423,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
-33590,thomas_philipps,Thomas Philipps Zwickau,,Zwickau,Saxony,,DE,+49 375 39096300,,Mo-Fr 08:00-18:00; Sa 08:00-15:00,Thomas Philipps,Q1424735
+DEUA79642,audi,Autohaus Joachim Huster GmbH,"Leipziger Straße 250, 08058 Zwickau",Zwickau,Saxony,08058,DE,+49 375 353660,,,Audi,Q23317
+https://www.mediamarkt.de/de/store/zwickau-423,media_markt_de,MediaMarkt Zwickau,,Zwickau,SN,08058,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/zwickau-423,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
+33590,thomas_philipps,Thomas Philipps Zwickau,,Zwickau,Saxony,08058,DE,+49 375 39096300,,Mo-Fr 08:00-18:00; Sa 08:00-15:00,Thomas Philipps,Q1424735

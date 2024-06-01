@@ -1,22 +1,22 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-139990,conad_it,Conad City,"PIAZZA ALCIDE DE GASPERI SNC, 66050 SAN SALVO",,CH,,IT,+39 0873 341994,https://www.conad.it/ricerca-negozi/conad-city-piazza-alcide-de-gasperi-snc-66050-san-salvo--005320,"Mo-Sa 07:30-13:00,16:15-19:45",Conad City,Q57543102
-143739,conad_it,Conad,"VIA GARGHETA 2, 66050 SAN SALVO",,CH,,IT,+39 0873 342984,https://www.conad.it/ricerca-negozi/conad-via-gargheta-2-66050-san-salvo--001806,Mo-Sa 08:00-20:30; Su 08:00-13:30,Conad,Q639075
-143814,conad_it,Conad,"VIA DEGLI OLEANDRI 13, 66050 SAN SALVO",,CH,,IT,+39 0873 341212,https://www.conad.it/ricerca-negozi/conad-via-degli-oleandri-13-66050-san-salvo--005340,Mo-Sa 07:30-20:30; Su 08:00-13:00,Conad,Q639075
-74045444,moneygram,CARTOLIBRERIA FABRIZIO,,SAN SALVO,CH,,IT,+39 0873 548740,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
-74899140,moneygram,TARGET - SAN SALVO,,SAN SALVO,CH,,IT,+39 0873 548147,,Mo-Su 07:00-21:00,MoneyGram,Q1944412
-,visa,,,CELENZA SUL TRIGNO,CH,,IT,,,,,
-,visa,,,PALMOLI,CH,,IT,,,,,
-,visa,,,GISSI,CH,,IT,,,,,
-,visa,,,FRESAGRANDINARIA,CH,,IT,,,,,
-,visa,,,SAN SALVO,CH,,IT,,,,,
-,visa,,,FURCI,CH,,IT,,,,,
-,visa,,,SAN SALVO,CH,,IT,,,,,
-,visa,,,SAN SALVO,CH,,IT,,,,,
-,visa,,,SAN SALVO,CH,,IT,,,,,
-,visa,,,MONTEODORISIO,CH,,IT,,,,,
-,visa,,,SAN SALVO MARINA,CH,,IT,,,,,
-2699e9006ea54132dd7bd29d5ad43dbf,western_union,RAMUNDO JOSE  DONATO,,Roccaspinalveti,CHIETI,,IT,+39 0873 959434,https://location.westernunion.com/it/chieti/roccaspinalveti/2699e9006ea54132dd7bd29d5ad43dbf,Mo-Su 06:30-20:00,Western Union,Q861042
-6862dd4068083bc3b68b672466e8da9d,western_union,TRANSILVANIA DI FODOR GYONGYI,,San Salvo,CHIETI,,IT,+39 0873 341639,https://location.westernunion.com/it/chieti/san-salvo/6862dd4068083bc3b68b672466e8da9d,Mo-Su 07:30-20:30,Western Union,Q861042
-d817cc1cd1eefc84a809239cfad06aed,western_union,CARTOLIBRERIA FABRIZIO DI FABRIZIO GUIDO,,San Salvo,CHIETI,,IT,+39 0873 548740,https://location.westernunion.com/it/chieti/san-salvo/d817cc1cd1eefc84a809239cfad06aed,Mo-Sa 06:30-20:00,Western Union,Q861042
-4258c92aa1a8fbf8e9f9417c59664669,western_union,DI BIASE ANGELICA,,San Salvo,CHIETI,,IT,+39 0873 548147,https://location.westernunion.com/it/chieti/san-salvo/4258c92aa1a8fbf8e9f9417c59664669,Mo-Sa 08:00-19:30,Western Union,Q861042
-06938072521568bfb85cd134d64c3160,western_union,MANCINI FABIO,,San Salvo,CHIETI,,IT,+39 0873 809038,https://location.westernunion.com/it/chieti/san-salvo/06938072521568bfb85cd134d64c3160,Mo-Sa 07:00-20:00,Western Union,Q861042
+139990,conad_it,Conad City,"PIAZZA ALCIDE DE GASPERI SNC, 66050 SAN SALVO",,CH,66050,IT,+39 0873 341994,https://www.conad.it/ricerca-negozi/conad-city-piazza-alcide-de-gasperi-snc-66050-san-salvo--005320,"Mo-Sa 07:30-13:00,16:15-19:45",Conad City,Q57543102
+143739,conad_it,Conad,"VIA GARGHETA 2, 66050 SAN SALVO",,CH,66050,IT,+39 0873 342984,https://www.conad.it/ricerca-negozi/conad-via-gargheta-2-66050-san-salvo--001806,Mo-Sa 08:00-20:30; Su 08:00-13:30,Conad,Q639075
+143814,conad_it,Conad,"VIA DEGLI OLEANDRI 13, 66050 SAN SALVO",,CH,66050,IT,+39 0873 341212,https://www.conad.it/ricerca-negozi/conad-via-degli-oleandri-13-66050-san-salvo--005340,Mo-Sa 07:30-20:30; Su 08:00-13:00,Conad,Q639075
+74045444,moneygram,CARTOLIBRERIA FABRIZIO,,SAN SALVO,CH,66050,IT,+39 0873 548740,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
+74899140,moneygram,TARGET - SAN SALVO,,SAN SALVO,CH,66050,IT,+39 0873 548147,,Mo-Su 07:00-21:00,MoneyGram,Q1944412
+,visa,,,CELENZA SUL TRIGNO,CH,66050,IT,,,,,
+,visa,,,PALMOLI,CH,66050,IT,,,,,
+,visa,,,GISSI,CH,66050,IT,,,,,
+,visa,,,FRESAGRANDINARIA,CH,66050,IT,,,,,
+,visa,,,SAN SALVO,CH,66050,IT,,,,,
+,visa,,,FURCI,CH,66050,IT,,,,,
+,visa,,,SAN SALVO,CH,66050,IT,,,,,
+,visa,,,SAN SALVO,CH,66050,IT,,,,,
+,visa,,,SAN SALVO,CH,66050,IT,,,,,
+,visa,,,MONTEODORISIO,CH,66050,IT,,,,,
+,visa,,,SAN SALVO MARINA,CH,66050,IT,,,,,
+2699e9006ea54132dd7bd29d5ad43dbf,western_union,RAMUNDO JOSE  DONATO,,Roccaspinalveti,CHIETI,66050,IT,+39 0873 959434,https://location.westernunion.com/it/chieti/roccaspinalveti/2699e9006ea54132dd7bd29d5ad43dbf,Mo-Su 06:30-20:00,Western Union,Q861042
+6862dd4068083bc3b68b672466e8da9d,western_union,TRANSILVANIA DI FODOR GYONGYI,,San Salvo,CHIETI,66050,IT,+39 0873 341639,https://location.westernunion.com/it/chieti/san-salvo/6862dd4068083bc3b68b672466e8da9d,Mo-Su 07:30-20:30,Western Union,Q861042
+d817cc1cd1eefc84a809239cfad06aed,western_union,CARTOLIBRERIA FABRIZIO DI FABRIZIO GUIDO,,San Salvo,CHIETI,66050,IT,+39 0873 548740,https://location.westernunion.com/it/chieti/san-salvo/d817cc1cd1eefc84a809239cfad06aed,Mo-Sa 06:30-20:00,Western Union,Q861042
+4258c92aa1a8fbf8e9f9417c59664669,western_union,DI BIASE ANGELICA,,San Salvo,CHIETI,66050,IT,+39 0873 548147,https://location.westernunion.com/it/chieti/san-salvo/4258c92aa1a8fbf8e9f9417c59664669,Mo-Sa 08:00-19:30,Western Union,Q861042
+06938072521568bfb85cd134d64c3160,western_union,MANCINI FABIO,,San Salvo,CHIETI,66050,IT,+39 0873 809038,https://location.westernunion.com/it/chieti/san-salvo/06938072521568bfb85cd134d64c3160,Mo-Sa 07:00-20:00,Western Union,Q861042

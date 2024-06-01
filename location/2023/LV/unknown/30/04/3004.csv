@@ -1,3 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-118,lidl_lv,Lidl,,Jelgava,,,LV,,,,Lidl,Q151954
-5be15ffb69f495a508353ee2,newyorker,NEW YORKER | RAF Center,"Rigas iela 48, 3004 Jelgava",Jelgava,,,LV,+371 63 136 917,,Mo-Su 10:00-21:00,New Yorker,Q706421
+118,lidl_lv,Lidl,,Jelgava,,3004,LV,,,,Lidl,Q151954
+5be15ffb69f495a508353ee2,newyorker,NEW YORKER | RAF Center,"Rigas iela 48, 3004 Jelgava",Jelgava,,3004,LV,+371 63 136 917,,Mo-Su 10:00-21:00,New Yorker,Q706421
+42818106_001-renault,renault,INTRANSSERVISS SIA,,JELGAVA [LATVIJA],,3004,LV,+371 63 011 626,,,Renault,Q6686
+42818106_001-dacia,renault,INTRANSSERVISS SIA,,JELGAVA [LATVIJA],,3004,LV,+371 63 011 626,,,Dacia,Q27460
+,visa,,,JELGAVA,,3004,LV,,,,,
+,visa,,,JELGAVA,,3004,LV,,,,,

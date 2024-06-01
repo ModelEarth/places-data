@@ -1,93 +1,89 @@
 City,Place Name,Zipcode,Name
-서울특별시,adidas,,unknown,"adidas Brand Center Seoul, Yanghwa-ro, Seogyo-dong"
-Seoul,adidas,,unknown,"Originals Flagship Store Seoul, Garosu-gil"
-unknown,alstom,19F 358 Gangnam-daero Gangnam-gu - Seoul 06241 - Korea,unknown,Seoul
-Seoul,audi,Seongsuil-ro Seongdong-gu 10 04799 Seoul,unknown,Audi Service Seongsu
-Seoul,audi,Dosan-daero Gangnam-gu 306 06054 Seoul,unknown,Audi Dosandaero
-Seoul,audi,Banpo-daero 12-gil Seocho-gu 3 06653 Seoul,unknown,Audi Seocho
-Seoul,audi,Dongho-ro Jung-gu 211 04604 Seoul,unknown,Audi Namsan
-Seoul,audi,Nambusunhwan-ro 342-gil Seocho-gu 94 67662 Seoul,unknown,Audi Service Seocho
-Seoul,audi,Dogok-ro Gangnam-gu 121 06254 Seoul,unknown,Audi Dogokro
-Seoul,audi,Hangang-daero 21-gil Yongsan-gu 7 04379 Seoul,unknown,Audi Hangangdaero
-Seoul,audi,Bangbae-ro Seocho-gu 231 06561 Seoul,unknown,Audi Bangbae
-Seoul,audi,Eonju-ro 133gil Gangnam-gu 14 06053 Seoul,unknown,Audi Service Nonhyeon
-Seoul,audi,Dobong-ro Gangbuk-gu 94 01165 Seoul,unknown,Audi Mia
-Seoul,audi,Samsung-ro Gangnam-gu 541 06156 Seoul,unknown,Audi Service Express Samsung
-Seoul,audi,Hyoryeong-ro Seocho-gu 246 06710 Seoul,unknown,Audi Service Express Seocho
-Seoul,avis,,unknown,Avis South Korea Seoul
-Bucheon-si,bmw_group,,unknown,MINI Bavarian Motors Bucheon SR Showroom
-Gimpo-si,bmw_group,,unknown,Bavarian Motors Gimpo UC used car showroom
-Gwangju-si,bmw_group,,unknown,Kolon Motors Opo WS Workshop
-Suwon-si,bmw_group,,unknown,"Deutsch Motors B/M SuwonAutoworldFF Showroom, UC, and Workshop"
-Yongin-si,bmw_group,,unknown,BMW Handok Motors Suwon FF UC Showroom and Workshop
-Goyang-si,bmw_group,,unknown,MINI Bavarian Motors Ilsan SR Showroom
-Jeonju-si,bmw_group,,unknown,BMW National Motors Jeonju SR Showroom
-Anseong-si,bmw_group,,unknown,BMWNational Motors Pyeongtaek WS UC
-Gunsan-si,bmw_group,,unknown,BMW National Mortors Gunsan FF Connected Center
-Pyeongtaek-si,bmw_group,,unknown,BMW National Motors Pyeongtaek SR Showroom
-Guri-si,bmw_group,,unknown,Deutsch Motors BMW MINI Guri WS Workshop
-Hanam-si,bmw_group,,unknown,Kolon Motors WiryeStarfield Showroom
-Suncheon-si,bmw_group,,unknown,Kolon Motors Suncheon CC Workshop (Connected Center)
-Seongnam-si,bmw_group,,unknown,BMW Handok Motors Bundang FF UC Showroom and Workshop
-Uijeongbu-si,bmw_group,,unknown,Kolon Motors Uijeongbu FF Showroom and Workshop
-Osan-si,bmw_group,,unknown,Samchully Motors BMW Dongtan WS Workshop
-Hwaseong-si,bmw_group,,unknown,BMW Samchully Motors Dongtan SR Showroom
-Ansan-si,bmw_group,,unknown,BMW Samchully Motors Ansan SR SR
-Anyang-si,bmw_group,,unknown,"BMW Samchully Motors Anyang FF, BPS SR, WS, BPS"
-Mokpo-si,bmw_group,,unknown,BMW National Motors Mokpo FF Fully Fledged
-Seoul,botteg_aveneta,,unknown,Seoul - Lotte World
-unknown,brewdog,40 Itaewon-ro 27na-gil Yongsan-gu Seoul South Korea,unknown,Outpost Itaewon
-Seoul,citi,,unknown,Gangseo Jungang Branch
-"Seoul, Korea",deloitte,,unknown,Deloitte - Seoul
-Seoul,ernst_young,Taeyoung Building 3-8F 111 Yeouigongwon-ro Yeongdeungpo-gu,unknown,EY-Parthenon Seoul
-Seocho-Gu,five_guys_kr,,unknown,Five Guys Express Terminal Express Terminal
-Yeongdeungpo-Gu,five_guys_kr,,unknown,Five Guys Yeouido Yeouido
-unknown,google_offices,"Google Korea LLC.
-22nd Floor Gangnam Finance Center
-152 Teheran-ro Gangnam-gu
-Seoul 06236
-South Korea",unknown,Seoul
-Seoul,lhw,249 Dongho-ro Jung-gu 04605 Seoul Korea,unknown,The Shilla Seoul
-Seoul,little_free_library,,unknown,Artur Tsoy #156984 Seoul Seoul
-Seoul,mercedes_benz,,unknown,KCC Auto Corp.
-Seoul ,mercedes_benz,,unknown,KCC Auto Corp.
-Seocho-gu,mercedes_benz,,unknown,"Han Sung Motor Co., Ltd."
-seoul,mercedes_benz,,unknown,The Class HYOSUNG Corp.
-unknown,meta,,unknown,Meta
-unknown,shake_shack,Daeyeon Building 1F; Gangnamdaero 452 Gangnam-Gu; Seoul   South Korea,unknown,"Seoul, Cheongdam"
-unknown,shake_shack,L2 10 Gukjegeumyung-ro  Yeongdeungpo-gu; Seoul   South Korea,unknown,"Seoul, IFC Yeouido"
-unknown,shake_shack,1F Sillimro 330 Kwanak-Gu; Seoul   South Korea,unknown,"Seoul, Sillim"
-unknown,shake_shack,Coex Mall B1F Yeongdonddaero 513; Gangnam-gu Seoul   South Korea,unknown,"Seoul, Coex Mall"
-unknown,shake_shack,119ho 1F 176 Sinbanpo-ro; Seocho-gu Seoul   South Korea,unknown,"Seoul, Central City"
-unknown,shake_shack,Doota Mall 1F #001; Jangchungdanro 275; Jung-Gu Seoul   South Korea,unknown,"Seoul, Doota Mall"
-서초구,trekbikes,,unknown,트렉 바이시클 서초점 (직영점)
-마포구,trekbikes,,unknown,트렉 바이시클 마포점 (직영점)
-강남구,trekbikes,,unknown,트렉 바이시클 강남점 (직영점)
-Junggu,western_union,,unknown,INDUSTRIAL BANK OF KOREA
-Dongdaemungu,western_union,,unknown,INDUSTRIAL BANK OF KOREA
-Geumcheongu,western_union,,unknown,KOOKMIN BANK
-Gurogu,western_union,,unknown,KOOKMIN BANK
-Seoul,western_union,,unknown,NONGHYUP_SUB AGENT OF NH BANK
-Yangcheongu,western_union,,unknown,KOOKMIN BANK
-Gwanakgu,western_union,,unknown,KOOKMIN BANK
-Yeongdeungpogu,western_union,,unknown,KOOKMIN BANK
-Gangseogu,western_union,,unknown,KOOKMIN BANK
-Dongjakgu,western_union,,unknown,KOOKMIN BANK
-Seochogu,western_union,,unknown,KOOKMIN BANK
-Mapogu,western_union,,unknown,KOOKMIN BANK
-Yongsangu,western_union,,unknown,KOOKMIN BANK
-Gangnamgu,western_union,,unknown,KOOKMIN BANK
-Seodaemungu,western_union,,unknown,KOOKMIN BANK
-Eunpyeonggu,western_union,,unknown,KOOKMIN BANK
-Sechogu,western_union,,unknown,HANA BANK
-Songpagu,western_union,,unknown,KOOKMIN BANK
-Jongnogu,western_union,,unknown,INDUSTRIAL BANK OF KOREA
-Seongdonggu,western_union,,unknown,KOOKMIN BANK
-Gwangjingu,western_union,,unknown,KOOKMIN BANK
-Seongbukgu,western_union,,unknown,KOOKMIN BANK
-Gangdonggu,western_union,,unknown,KOOKMIN BANK
-Dongdaemun,western_union,,unknown,HANA BANK
-Gangbukgu,western_union,,unknown,KOOKMIN BANK
-Jungnanggu,western_union,,unknown,KOOKMIN BANK
-Nowongu,western_union,,unknown,KOOKMIN BANK
-Dobonggu,western_union,,unknown,KOOKMIN BANK
+서울특별시,adidas,"=""04050""","adidas Brand Center Seoul, Yanghwa-ro, Seogyo-dong"
+Seoul,adidas,"=""06035""","Originals Flagship Store Seoul, Garosu-gil"
+unknown,alstom,unknown,Seoul
+Seoul,audi,"=""04799""",Audi Service Seongsu
+Seoul,audi,"=""06054""",Audi Dosandaero
+Seoul,audi,"=""06653""",Audi Seocho
+Seoul,audi,"=""04604""",Audi Namsan
+Seoul,audi,"=""67662""",Audi Service Seocho
+Seoul,audi,"=""06254""",Audi Dogokro
+Seoul,audi,"=""04379""",Audi Hangangdaero
+Seoul,audi,"=""06561""",Audi Bangbae
+Seoul,audi,"=""06053""",Audi Service Nonhyeon
+Seoul,audi,"=""01165""",Audi Mia
+Seoul,audi,"=""06156""",Audi Service Express Samsung
+Seoul,audi,"=""06710""",Audi Service Express Seocho
+Seoul,avis,unknown,Avis South Korea Seoul
+Bucheon-si,bmw_group,"=""14574""",MINI Bavarian Motors Bucheon SR Showroom
+Gimpo-si,bmw_group,"=""10135""",Bavarian Motors Gimpo UC used car showroom
+Gwangju-si,bmw_group,"=""12771""",Kolon Motors Opo WS Workshop
+Suwon-si,bmw_group,"=""16602""","Deutsch Motors B/M SuwonAutoworldFF Showroom, UC, and Workshop"
+Yongin-si,bmw_group,"=""17095""",BMW Handok Motors Suwon FF UC Showroom and Workshop
+Goyang-si,bmw_group,"=""10403""",MINI Bavarian Motors Ilsan SR Showroom
+Jeonju-si,bmw_group,"=""54884""",BMW National Motors Jeonju SR Showroom
+Anseong-si,bmw_group,"=""17556""",BMWNational Motors Pyeongtaek WS UC
+Gunsan-si,bmw_group,"=""54084""",BMW National Mortors Gunsan FF Connected Center
+Pyeongtaek-si,bmw_group,"=""17747""",BMW National Motors Pyeongtaek SR Showroom
+Guri-si,bmw_group,"=""11945""",Deutsch Motors BMW MINI Guri WS Workshop
+Hanam-si,bmw_group,"=""13012""",Kolon Motors WiryeStarfield Showroom
+Suncheon-si,bmw_group,"=""57928""",Kolon Motors Suncheon CC Workshop (Connected Center)
+Seongnam-si,bmw_group,"=""13550""",BMW Handok Motors Bundang FF UC Showroom and Workshop
+Uijeongbu-si,bmw_group,"=""11724""",Kolon Motors Uijeongbu FF Showroom and Workshop
+Osan-si,bmw_group,"=""18105""",Samchully Motors BMW Dongtan WS Workshop
+Hwaseong-si,bmw_group,"=""18438""",BMW Samchully Motors Dongtan SR Showroom
+Ansan-si,bmw_group,"=""15552""",BMW Samchully Motors Ansan SR SR
+Anyang-si,bmw_group,"=""14077""","BMW Samchully Motors Anyang FF, BPS SR, WS, BPS"
+Mokpo-si,bmw_group,"=""58601""",BMW National Motors Mokpo FF Fully Fledged
+Seoul,botteg_aveneta,"=""05551""",Seoul - Lotte World
+unknown,brewdog,unknown,Outpost Itaewon
+Seoul,citi,"=""157824""",Gangseo Jungang Branch
+"Seoul, Korea",deloitte,"=""07326""",Deloitte - Seoul
+Seoul,ernst_young,"=""07241""",EY-Parthenon Seoul
+Seocho-Gu,five_guys_kr,"=""06546""",Five Guys Express Terminal Express Terminal
+Yeongdeungpo-Gu,five_guys_kr,"=""07335""",Five Guys Yeouido Yeouido
+unknown,google_offices,unknown,Seoul
+Seoul,lhw,unknown,The Shilla Seoul
+Seoul,little_free_library,"=""02475""",Artur Tsoy #156984 Seoul Seoul
+Seoul,mercedes_benz,"=""07557""",KCC Auto Corp.
+Seoul ,mercedes_benz,"=""07297""",KCC Auto Corp.
+Seocho-gu,mercedes_benz,"=""06652""","Han Sung Motor Co., Ltd."
+seoul,mercedes_benz,"=""06036""",The Class HYOSUNG Corp.
+unknown,meta,unknown,Meta
+unknown,shake_shack,unknown,"Seoul, Cheongdam"
+unknown,shake_shack,unknown,"Seoul, IFC Yeouido"
+unknown,shake_shack,unknown,"Seoul, Sillim"
+unknown,shake_shack,unknown,"Seoul, Coex Mall"
+unknown,shake_shack,unknown,"Seoul, Central City"
+unknown,shake_shack,unknown,"Seoul, Doota Mall"
+서초구,trekbikes,"=""06585""",트렉 바이시클 서초점 (직영점)
+마포구,trekbikes,"=""04147""",트렉 바이시클 마포점 (직영점)
+강남구,trekbikes,"=""06028""",트렉 바이시클 강남점 (직영점)
+Junggu,western_union,"=""04572""",INDUSTRIAL BANK OF KOREA
+Dongdaemungu,western_union,"=""02597""",INDUSTRIAL BANK OF KOREA
+Geumcheongu,western_union,"=""08629""",KOOKMIN BANK
+Gurogu,western_union,"=""08208""",KOOKMIN BANK
+Seoul,western_union,"=""013 99""",NONGHYUP_SUB AGENT OF NH BANK
+Yangcheongu,western_union,"=""07960""",KOOKMIN BANK
+Gwanakgu,western_union,"=""08793""",KOOKMIN BANK
+Yeongdeungpogu,western_union,"=""07345""",KOOKMIN BANK
+Gangseogu,western_union,"=""07603""",KOOKMIN BANK
+Dongjakgu,western_union,"=""06979""",KOOKMIN BANK
+Seochogu,western_union,"=""06535""",KOOKMIN BANK
+Mapogu,western_union,"=""04116""",KOOKMIN BANK
+Yongsangu,western_union,"=""04406""",KOOKMIN BANK
+Gangnamgu,western_union,"=""06019""",KOOKMIN BANK
+Seodaemungu,western_union,"=""03629""",KOOKMIN BANK
+Eunpyeonggu,western_union,"=""03306""",KOOKMIN BANK
+Sechogu,western_union,"=""06526""",HANA BANK
+Songpagu,western_union,"=""05648""",KOOKMIN BANK
+Jongnogu,western_union,"=""03086""",INDUSTRIAL BANK OF KOREA
+Seongdonggu,western_union,"=""04805""",KOOKMIN BANK
+Gwangjingu,western_union,"=""04977""",KOOKMIN BANK
+Seongbukgu,western_union,"=""02767""",KOOKMIN BANK
+Gangdonggu,western_union,"=""05288""",KOOKMIN BANK
+Dongdaemun,western_union,"=""02490""",HANA BANK
+Gangbukgu,western_union,"=""01055""",KOOKMIN BANK
+Jungnanggu,western_union,"=""02005""",KOOKMIN BANK
+Nowongu,western_union,"=""01779""",KOOKMIN BANK
+Dobonggu,western_union,"=""01387""",KOOKMIN BANK

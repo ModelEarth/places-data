@@ -1,24 +1,24 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1037788,alamo,Frankfurt Airport,,Frankfurt Am Main,HE,,DE,+49 69 69715290,,,ALAMO,Q1429287
-frahshx-hampton-frankfurt-airport,hilton,Hampton by Hilton Frankfurt Airport,"Thea Rasche Straße 6, 60549 Frankfurt, Germany",,HE,,DE,+49 69 95929290,https://www.hilton.com/ar/hotels/frahshx-hampton-frankfurt-airport/,,Hampton by Hilton,Q5646230
-1037790,national,Frankfurt Airport,,Frankfurt Am Main,HE,,DE,+49 69 69715290,,,NATIONAL,Q1424142
-10026989,shell,"FRANKFURT, BEIM TOR 21",,FRANKFURT,Hessen,,DE,+49 180 3 221214,https://find.shell.com/de/fuel/10026989-frankfurt-beim-tor-21,24/7,Shell,Q110716465
-1013726,starbucks_eu,Frankfurt - The Squaire (station),"Hugo Eckener Ring, 60549 Frankfurt",Frankfurt,Hesse,,DE,+49 69 69595666,,,Starbucks,Q37158
-2049,starbucks_eu,FRA - Terminal 1 Departures,"Terminal 1 Geb 200 Albflughalle C, 60549 Frankfurt",Frankfurt,Hesse,,DE,+49 172 4044671,,,Starbucks,Q37158
-https://restaurants.subway.com/#1032798774,subway,Subway,,Frankfurt Am Main,HE,,DE,+49 69 46939579,https://restaurants.subway.com/germany/he/frankfurt-am-main/airportring-terminal-1,Mo-Su 10:00-22:00,Subway,Q244457
-89f761b6-ea3c-465c-bdbd-57ff2b1fc5f1,travelex,Abflug B Check-In Stairs,"Terminal 1, Ankunft B, Frankfurt, 60547",Frankfurt,Hesse,,DE,+49 69 34873870,abflug-b-check-in-stairs-frankfurt/6625,,Travelex,Q2337964
-,visa,,,FRANKFURT-FLUGHAFEN,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT-FLUGHAFEN,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT-FLUGHAFEN,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT-FLUGHAFEN,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT AIRPORT CENTER,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT AIRPORT CENTER,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT-FLUGHAFEN,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT-FLUGHAFEN,HESSEN,,DE,,,,,
-5f9fedb55e730f7d21f63d14e01a45f4,western_union,FRANKFURT FLG 11,,Frankfurt,HESSEN,,DE,+49 69 3006563841,https://location.westernunion.com/de/hessen/frankfurt/5f9fedb55e730f7d21f63d14e01a45f4,Mo-Su 08:00-16:30,Western Union,Q861042
-bbb43e6cb1fcbd555cdc8fd34b4cd54b,western_union,REISEBANK AG,,Frankfurt Am Main,HESSEN,,DE,+49 4569 69719892,https://location.westernunion.com/de/hessen/frankfurt-am-main/bbb43e6cb1fcbd555cdc8fd34b4cd54b,Mo-Su 06:00-19:30,Western Union,Q861042
-1c6a6c5543891a7e89f2e6c4a8db2dd7,western_union,REISEBANK AG,,Frankfurt Am Main,HESSEN,,DE,+49 4569 525749,https://location.westernunion.com/de/hessen/frankfurt-am-main/1c6a6c5543891a7e89f2e6c4a8db2dd7,Mo-Su 08:00-19:00,Western Union,Q861042
-3bea871dd69763d17d4cbf89052fec8e,western_union,REISEBANK AG,,Frankfurt Am Main,HESSEN,,DE,+49 4569 69072070,https://location.westernunion.com/de/hessen/frankfurt-am-main/3bea871dd69763d17d4cbf89052fec8e,Mo-Fr 08:00-16:00,Western Union,Q861042
-55efdd24f3effc4de1c0cefe579ebb8d,western_union,FRANKFURT FLG 12,,Frankfurt,HESSEN,,DE,+49 69 3006563851,https://location.westernunion.com/de/hessen/frankfurt/55efdd24f3effc4de1c0cefe579ebb8d,Mo-Su 06:00-17:00,Western Union,Q861042
-ad4e77ba59ecc9db674988ed4f1db8d6,western_union,FRANKFURT FLG 13,,Frankfurt,HESSEN,,DE,+49 69 3006563861,https://location.westernunion.com/de/hessen/frankfurt/ad4e77ba59ecc9db674988ed4f1db8d6,Mo-Su 06:00-19:30,Western Union,Q861042
-b929ab884138355fbc9404e076ecd477,western_union,REISEBANK AG,,Frankfurt Am Main,HESSEN,,DE,+49 4569 69539683,https://location.westernunion.com/de/hessen/frankfurt-am-main/b929ab884138355fbc9404e076ecd477,Mo-Su 07:00-20:00,Western Union,Q861042
+1037788,alamo,Frankfurt Airport,,Frankfurt Am Main,HE,60549,DE,+49 69 69715290,,,ALAMO,Q1429287
+frahshx-hampton-frankfurt-airport,hilton,Hampton by Hilton Frankfurt Airport,"Thea Rasche Straße 6, 60549 Frankfurt, Germany",,HE,60549,DE,+49 69 95929290,https://www.hilton.com/ar/hotels/frahshx-hampton-frankfurt-airport/,,Hampton by Hilton,Q5646230
+1037790,national,Frankfurt Airport,,Frankfurt Am Main,HE,60549,DE,+49 69 69715290,,,NATIONAL,Q1424142
+10026989,shell,"FRANKFURT, BEIM TOR 21",,FRANKFURT,Hessen,60549,DE,+49 180 3 221214,https://find.shell.com/de/fuel/10026989-frankfurt-beim-tor-21,24/7,Shell,Q110716465
+1013726,starbucks_eu,Frankfurt - The Squaire (station),"Hugo Eckener Ring, 60549 Frankfurt",Frankfurt,Hesse,60549,DE,+49 69 69595666,,,Starbucks,Q37158
+2049,starbucks_eu,FRA - Terminal 1 Departures,"Terminal 1 Geb 200 Albflughalle C, 60549 Frankfurt",Frankfurt,Hesse,60549,DE,+49 172 4044671,,,Starbucks,Q37158
+https://restaurants.subway.com/#1032798774,subway,Subway,,Frankfurt Am Main,HE,60549,DE,+49 69 46939579,https://restaurants.subway.com/germany/he/frankfurt-am-main/airportring-terminal-1,Mo-Su 10:00-22:00,Subway,Q244457
+89f761b6-ea3c-465c-bdbd-57ff2b1fc5f1,travelex,Abflug B Check-In Stairs,"Terminal 1, Ankunft B, Frankfurt, 60547",Frankfurt,Hesse,60549,DE,+49 69 34873870,abflug-b-check-in-stairs-frankfurt/6625,,Travelex,Q2337964
+,visa,,,FRANKFURT-FLUGHAFEN,HESSEN,60549,DE,,,,,
+,visa,,,FRANKFURT-FLUGHAFEN,HESSEN,60549,DE,,,,,
+,visa,,,FRANKFURT-FLUGHAFEN,HESSEN,60549,DE,,,,,
+,visa,,,FRANKFURT-FLUGHAFEN,HESSEN,60549,DE,,,,,
+,visa,,,FRANKFURT AIRPORT CENTER,HESSEN,60549,DE,,,,,
+,visa,,,FRANKFURT AIRPORT CENTER,HESSEN,60549,DE,,,,,
+,visa,,,FRANKFURT-FLUGHAFEN,HESSEN,60549,DE,,,,,
+,visa,,,FRANKFURT-FLUGHAFEN,HESSEN,60549,DE,,,,,
+5f9fedb55e730f7d21f63d14e01a45f4,western_union,FRANKFURT FLG 11,,Frankfurt,HESSEN,60549,DE,+49 69 3006563841,https://location.westernunion.com/de/hessen/frankfurt/5f9fedb55e730f7d21f63d14e01a45f4,Mo-Su 08:00-16:30,Western Union,Q861042
+bbb43e6cb1fcbd555cdc8fd34b4cd54b,western_union,REISEBANK AG,,Frankfurt Am Main,HESSEN,60549,DE,+49 4569 69719892,https://location.westernunion.com/de/hessen/frankfurt-am-main/bbb43e6cb1fcbd555cdc8fd34b4cd54b,Mo-Su 06:00-19:30,Western Union,Q861042
+1c6a6c5543891a7e89f2e6c4a8db2dd7,western_union,REISEBANK AG,,Frankfurt Am Main,HESSEN,60549,DE,+49 4569 525749,https://location.westernunion.com/de/hessen/frankfurt-am-main/1c6a6c5543891a7e89f2e6c4a8db2dd7,Mo-Su 08:00-19:00,Western Union,Q861042
+3bea871dd69763d17d4cbf89052fec8e,western_union,REISEBANK AG,,Frankfurt Am Main,HESSEN,60549,DE,+49 4569 69072070,https://location.westernunion.com/de/hessen/frankfurt-am-main/3bea871dd69763d17d4cbf89052fec8e,Mo-Fr 08:00-16:00,Western Union,Q861042
+55efdd24f3effc4de1c0cefe579ebb8d,western_union,FRANKFURT FLG 12,,Frankfurt,HESSEN,60549,DE,+49 69 3006563851,https://location.westernunion.com/de/hessen/frankfurt/55efdd24f3effc4de1c0cefe579ebb8d,Mo-Su 06:00-17:00,Western Union,Q861042
+ad4e77ba59ecc9db674988ed4f1db8d6,western_union,FRANKFURT FLG 13,,Frankfurt,HESSEN,60549,DE,+49 69 3006563861,https://location.westernunion.com/de/hessen/frankfurt/ad4e77ba59ecc9db674988ed4f1db8d6,Mo-Su 06:00-19:30,Western Union,Q861042
+b929ab884138355fbc9404e076ecd477,western_union,REISEBANK AG,,Frankfurt Am Main,HESSEN,60549,DE,+49 4569 69539683,https://location.westernunion.com/de/hessen/frankfurt-am-main/b929ab884138355fbc9404e076ecd477,Mo-Su 07:00-20:00,Western Union,Q861042

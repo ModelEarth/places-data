@@ -1,7 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1379128,usps,RETSOF,,RETSOF,NY,,US,+1 585-243-3235,,Mo-Fr 13:00-17:00; Sa 10:00-12:00,United States Postal Service,Q668687
-1453900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3681 RETSOF RD,RETSOF,NY,,US,,,,United States Postal Service,Q668687
-1453900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3681 RETSOF RD,RETSOF,NY,,US,,,,United States Postal Service,Q668687
-1453900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3681 RETSOF RD,RETSOF,NY,,US,,,,United States Postal Service,Q668687
-,visa,,,RETSOF,NY,,US,,,,,
-,visa,,,RETSOF,NY,,US,,,,,
+6160,dollar_general,Dollar General,,Retsof,NY,14539,US,+1 585-443-2022,https://www.dollargeneral.com/store-directory/ny/retsof/6160,Mo-Su 08:00-21:00,Dollar General,Q145168
+1379128,usps,RETSOF,,RETSOF,NY,14539,US,+1 585-243-3235,,Mo-Fr 13:00-17:00; Sa 10:00-12:00,United States Postal Service,Q668687
+1453900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3681 RETSOF RD,RETSOF,NY,14539,US,,,,United States Postal Service,Q668687
+1453900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3681 RETSOF RD,RETSOF,NY,14539,US,,,,United States Postal Service,Q668687
+1453900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,3681 RETSOF RD,RETSOF,NY,14539,US,,,,United States Postal Service,Q668687
+,visa,,,RETSOF,NY,14539,US,,,,,
+,visa,,,RETSOF,NY,14539,US,,,,,

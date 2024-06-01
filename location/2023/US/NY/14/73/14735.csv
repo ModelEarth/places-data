@@ -1,11 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-183036,bluerhino,Hanson Farms,,Fillmore,NY,,US,+1 585-567-4567,,,Blue Rhino,Q65681213
-22647,bluerhino,Fillmore Market Basket #211091,,Fillmore,NY,,US,+1 585-567-2701,,,Blue Rhino,Q65681213
-158631,marathon_petroleum_us,SPEICHERS GROCERY,,Fillmore,NY,,US,+1 585-567-8488,,,Marathon,Q458363
-1363375,usps,FILLMORE,,FILLMORE,NY,,US,+1 585-567-8588,,"Mo-Fr 09:00-13:00,14:15-17:00; Sa 10:00-12:00",United States Postal Service,Q668687
-1473500003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,54 W MAIN ST,FILLMORE,NY,,US,,,,United States Postal Service,Q668687
-1473500005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,54 W MAIN ST,FILLMORE,NY,,US,,,,United States Postal Service,Q668687
-,visa,,,FILLMORE,NY,,US,,,,,
-,visa,,,FILLMORE,NY,,US,,,,,
-,visa,,,FILMORE,NY,,US,,,,,
-,visa,,,FILMORE,NY,,US,,,,,
+183036,bluerhino,Hanson Farms,,Fillmore,NY,14735,US,+1 585-567-4567,,,Blue Rhino,Q65681213
+22647,bluerhino,Fillmore Market Basket #211091,,Fillmore,NY,14735,US,+1 585-567-2701,,,Blue Rhino,Q65681213
+9592,dollar_general,Dollar General,,Fillmore,NY,14735,US,+1 585-207-2028,https://www.dollargeneral.com/store-directory/ny/fillmore/9592,Mo-Su 08:30-21:00,Dollar General,Q145168
+158631,marathon_petroleum_us,SPEICHERS GROCERY,,Fillmore,NY,14735,US,+1 585-567-8488,,,Marathon,Q458363
+1363375,usps,FILLMORE,,FILLMORE,NY,14735,US,+1 585-567-8588,,"Mo-Fr 09:00-13:00,14:15-17:00; Sa 10:00-12:00",United States Postal Service,Q668687
+1473500003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,54 W MAIN ST,FILLMORE,NY,14735,US,,,,United States Postal Service,Q668687
+1473500005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,54 W MAIN ST,FILLMORE,NY,14735,US,,,,United States Postal Service,Q668687
+,visa,,,FILLMORE,NY,14735,US,,,,,
+,visa,,,FILLMORE,NY,14735,US,,,,,
+,visa,,,FILMORE,NY,14735,US,,,,,
+,visa,,,FILMORE,NY,14735,US,,,,,
+15e98a4c522ef8fabd3756575cf8bf66,western_union,DOLLAR GENERAL #9592,,Fillmore,NY,14735,US,+1 585-207-2028,https://location.westernunion.com/us/ny/fillmore/15e98a4c522ef8fabd3756575cf8bf66,Mo-Fr 07:30-21:00; Sa-Su 07:30-22:00,Western Union,Q861042

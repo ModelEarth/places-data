@@ -1,60 +1,60 @@
 City,Place Name,Zipcode,Name
-Kaposvár,audi,Árpád út 37-39. 7400 Kaposvár,unknown,Spirit Auto
-unknown,ionity,,unknown,Balatonkeresztúr (direction Budapest)
-Siófok,kfc_amrest,,unknown,KFC Siófok M7 DT
-Kaposvár,kfc_amrest,,unknown,KFC Kaposvár DT
-Siófok,mercedes_benz,,unknown,Együtt Garage Kft.
-Marcali,penny,,unknown,PENNY
-Siófok II.,penny,,unknown,PENNY
-Nagyatád,penny,,unknown,PENNY
-Barcs,penny,,unknown,PENNY
-Csurgó,penny,,unknown,PENNY
-Balatonlelle,penny,,unknown,PENNY
-Siófok I.,penny,,unknown,PENNY
-Kaposvár,penny,,unknown,PENNY
-unknown,pepco,,unknown,Pepco
-SIOFOK,shell,,unknown,EV TESCO SIOFOK
-SIÓFOK,shell,,unknown,SIÓFOK II 549
-BALATONBOGLÁR,shell,,unknown,BALATONBOGL. 586
-BALATONKERESZTÚR,shell,,unknown,M7 BALATONKERESZTÚR B
-KAPOSVAR,shell,,unknown,KAPOSVÁR II.
-unknown,skoda,,unknown,Spirit Auto
-unknown,tier,,unknown,Tier
-BARCS,visa,,unknown,unknown
-CSURGO,visa,,unknown,unknown
-NAGYATÁD,visa,,unknown,unknown
-NAGYATAD,visa,,unknown,unknown
-KADARKÚT,visa,,unknown,unknown
-KAPOSVAR,visa,,unknown,unknown
-KAPOSVÁR,visa,,unknown,unknown
-MARCALI,visa,,unknown,unknown
-IGAL,visa,,unknown,unknown
-FONYÓD,visa,,unknown,unknown
-FONYOD,visa,,unknown,unknown
-BALATONBOGLÁR,visa,,unknown,unknown
-BALATONLELLE,visa,,unknown,unknown
-TAB,visa,,unknown,unknown
-SIÓFOK,visa,,unknown,unknown
-SIOFOK,visa,,unknown,unknown
-NAGYRÁBÉ,visa,,unknown,unknown
-Siofok,western_union,,unknown,MAGYAR POSTA ZRT
-Zamardi,western_union,,unknown,MAGYAR POSTA ZRT
-Balatonfoeldvar,western_union,,unknown,MAGYAR POSTA ZRT
-Tab,western_union,,unknown,MAGYAR POSTA ZRT
-Balatonszarszo,western_union,,unknown,MAGYAR POSTA ZRT
-Balatonszemes,western_union,,unknown,MAGYAR POSTA ZRT
-Balatonboglar,western_union,,unknown,MAGYAR POSTA ZRT
-Balatonlelle,western_union,,unknown,MAGYAR POSTA ZRT
-Andocs,western_union,,unknown,MAGYAR POSTA ZRT
-Fonyod,western_union,,unknown,MAGYAR POSTA ZRT
-Balatonfenyves,western_union,,unknown,MAGYAR POSTA ZRT
-Lengyeltoti,western_union,,unknown,MAGYAR POSTA ZRT
-Marcali,western_union,,unknown,EXCLUSIVE BEST CHANGE B136
-Kaposvar,western_union,,unknown,MAGYAR POSTA ZRT
-Nagybajom,western_union,,unknown,MAGYAR POSTA ZRT
-Boehoenye,western_union,,unknown,MAGYAR POSTA ZRT
-Segesd,western_union,,unknown,MAGYAR POSTA ZRT
-Nagyatad,western_union,,unknown,MAGYAR POSTA ZRT
-Csurgonagymarton,western_union,,unknown,MAGYAR POSTA ZRT
-Berzence,western_union,,unknown,MAGYAR POSTA ZRT
-Barcs,western_union,,unknown,MAGYAR POSTA ZRT
+Kaposvár,audi,"=""7400""",Spirit Auto
+unknown,ionity,unknown,Balatonkeresztúr (direction Budapest)
+Siófok,kfc_amrest,"=""8600""",KFC Siófok M7 DT
+Kaposvár,kfc_amrest,"=""7400""",KFC Kaposvár DT
+Siófok,mercedes_benz,"=""8600""",Együtt Garage Kft.
+Marcali,penny,"=""8700""",PENNY
+Siófok II.,penny,"=""8600""",PENNY
+Nagyatád,penny,"=""7500""",PENNY
+Barcs,penny,"=""7557""",PENNY
+Csurgó,penny,"=""8840""",PENNY
+Balatonlelle,penny,"=""8638""",PENNY
+Siófok I.,penny,"=""8600""",PENNY
+Kaposvár,penny,"=""7400""",PENNY
+unknown,pepco,unknown,Pepco
+SIOFOK,shell,"=""8600""",EV TESCO SIOFOK
+SIÓFOK,shell,"=""8600""",SIÓFOK II 549
+BALATONBOGLÁR,shell,"=""8630""",BALATONBOGL. 586
+BALATONKERESZTÚR,shell,"=""8648""",M7 BALATONKERESZTÚR B
+KAPOSVAR,shell,"=""7400""",KAPOSVÁR II.
+unknown,skoda,"=""7400""",Spirit Auto
+unknown,tier,unknown,Tier
+BARCS,visa,"=""7570""",unknown
+CSURGO,visa,"=""8840""",unknown
+NAGYATÁD,visa,"=""7500""",unknown
+NAGYATAD,visa,"=""7500""",unknown
+KADARKÚT,visa,"=""7530""",unknown
+KAPOSVAR,visa,"=""7400""",unknown
+KAPOSVÁR,visa,"=""7400""",unknown
+MARCALI,visa,"=""8700""",unknown
+IGAL,visa,"=""7275""",unknown
+FONYÓD,visa,"=""8640""",unknown
+FONYOD,visa,"=""8640""",unknown
+BALATONBOGLÁR,visa,"=""8630""",unknown
+BALATONLELLE,visa,"=""8638""",unknown
+TAB,visa,"=""8660""",unknown
+SIÓFOK,visa,"=""8600""",unknown
+SIOFOK,visa,"=""8600""",unknown
+NAGYRÁBÉ,visa,"=""4173""",unknown
+Siofok,western_union,"=""8600""",MAGYAR POSTA ZRT
+Zamardi,western_union,"=""8621""",MAGYAR POSTA ZRT
+Balatonfoeldvar,western_union,"=""8623""",MAGYAR POSTA ZRT
+Tab,western_union,"=""8660""",MAGYAR POSTA ZRT
+Balatonszarszo,western_union,"=""8624""",MAGYAR POSTA ZRT
+Balatonszemes,western_union,"=""8636""",MAGYAR POSTA ZRT
+Balatonboglar,western_union,"=""8631""",MAGYAR POSTA ZRT
+Balatonlelle,western_union,"=""8638""",MAGYAR POSTA ZRT
+Andocs,western_union,"=""8675""",MAGYAR POSTA ZRT
+Fonyod,western_union,"=""8640""",MAGYAR POSTA ZRT
+Balatonfenyves,western_union,"=""8646""",MAGYAR POSTA ZRT
+Lengyeltoti,western_union,"=""8693""",MAGYAR POSTA ZRT
+Marcali,western_union,"=""8700""",EXCLUSIVE BEST CHANGE B136
+Kaposvar,western_union,"=""7407""",MAGYAR POSTA ZRT
+Nagybajom,western_union,"=""7561""",MAGYAR POSTA ZRT
+Boehoenye,western_union,"=""8719""",MAGYAR POSTA ZRT
+Segesd,western_union,"=""7562""",MAGYAR POSTA ZRT
+Nagyatad,western_union,"=""7500""",MAGYAR POSTA ZRT
+Csurgonagymarton,western_union,"=""8840""",MAGYAR POSTA ZRT
+Berzence,western_union,"=""7516""",MAGYAR POSTA ZRT
+Barcs,western_union,"=""7570""",MAGYAR POSTA ZRT

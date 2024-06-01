@@ -1,11 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-212762,bluerhino,Family Dollar #12931,,Seale,AL,,US,+1 334-408-6454,,,Blue Rhino,Q65681213
-170123,bluerhino,White Spot Grocery,,Seale,AL,,US,+1 334-855-0803,,,Blue Rhino,Q65681213
-157794,marathon_petroleum_us,WHITE SPOT CONVENIENCE STR,,SEALE,AL,,US,+1 334-855-0830,,,Marathon,Q458363
-1381079,usps,SEALE,,SEALE,AL,,US,+1 334-855-3270,,"Mo-Fr 09:00-12:00,13:45-17:00; Sa 10:00-12:00",United States Postal Service,Q668687
-3687500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,21 CUTCHIN DR,SEALE,AL,,US,,,,United States Postal Service,Q668687
-3687500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21 CUTCHIN DR,SEALE,AL,,US,,,,United States Postal Service,Q668687
-3687500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21 CUTCHIN DR,SEALE,AL,,US,,,,United States Postal Service,Q668687
-3687500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21 CUTCHIN DR,SEALE,AL,,US,,,,United States Postal Service,Q668687
-,visa,,,SEALE,AL,,US,,,,,
-,visa,,,SEALE,AL,,US,,,,,
+212762,bluerhino,Family Dollar #12931,,Seale,AL,36875,US,+1 334-408-6454,,,Blue Rhino,Q65681213
+170123,bluerhino,White Spot Grocery,,Seale,AL,36875,US,+1 334-855-0803,,,Blue Rhino,Q65681213
+14607,dollar_general,Dollar General,,Seale,AL,36875,US,+1 334-408-7770,https://www.dollargeneral.com/store-directory/al/seale/14607,Mo-Su 06:00-20:00,Dollar General,Q145168
+32931,family_dollar_us,FAMILY DOLLAR #12931,,Seale,AL,36875,US,+1 334-214-1039,https://www.familydollar.com/locations/al/seale/32931/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
+157794,marathon_petroleum_us,WHITE SPOT CONVENIENCE STR,,SEALE,AL,36875,US,+1 334-855-0830,,,Marathon,Q458363
+1381079,usps,SEALE,,SEALE,AL,36875,US,+1 334-855-3270,,"Mo-Fr 09:00-12:00,13:45-17:00; Sa 10:00-12:00",United States Postal Service,Q668687
+3687500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,21 CUTCHIN DR,SEALE,AL,36875,US,,,,United States Postal Service,Q668687
+3687500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21 CUTCHIN DR,SEALE,AL,36875,US,,,,United States Postal Service,Q668687
+3687500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21 CUTCHIN DR,SEALE,AL,36875,US,,,,United States Postal Service,Q668687
+3687500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,21 CUTCHIN DR,SEALE,AL,36875,US,,,,United States Postal Service,Q668687
+,visa,,,SEALE,AL,36875,US,,,,,
+,visa,,,SEALE,AL,36875,US,,,,,
+29084d3487393544417db316b662d010,western_union,DOLLAR GENERAL #14607,,Seale,AL,36875,US,+1 334-408-7770,https://location.westernunion.com/us/al/seale/29084d3487393544417db316b662d010,Mo-Fr 06:00-20:00; Sa-Su 07:00-21:00,Western Union,Q861042

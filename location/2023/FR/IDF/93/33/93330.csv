@@ -1,16 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://www.cic.fr:443/fr/agences/30066/10129/00/000,cic,CIC,,NEUILLY SUR MARNE,Ile-de-France,,FR,+33 1 58 03 06 18,https://www.cic.fr:443/fr/agences/30066/10129/00/000,"Tu-We 09:30-12:30,13:45-18:00; Th 09:30-12:30,14:45-18:45; Fr 09:30-12:30,13:45-18:00; Sa 09:00-16:00",cic,Q746525
-https://www.cic.fr:443/fr/agences/30066/10129/00/777,cic,CIC,,NEUILLY SUR MARNE,Ile-de-France,,FR,+33 1 58 03 06 18,https://www.cic.fr:443/fr/agences/30066/10129/00/777,"Tu-We 09:30-12:30,13:45-18:00; Th 09:30-12:30,14:45-18:45; Fr 09:30-12:30,13:45-18:00; Sa 09:00-16:00",cic,Q746525
-https://local.fedex.com/#1017451939,fedex,,,Neuilly Sur Marne,Ile-de-France,,FR,,https://local.fedex.com/en-fr/neuilly-sur-marne/lbguw,,FedEx,Q459477
-https://local.fedex.com/#1017440181,fedex,,,Neuilly Sur Marne,Ile-de-France,,FR,,https://local.fedex.com/en-fr/neuilly-sur-marne/lbgpe,,FedEx,Q459477
-https://local.fedex.com/#1017425793,fedex,,,Neuilly Sur Marne,Ile-de-France,,FR,,https://local.fedex.com/en-fr/neuilly-sur-marne/lbgk5,,FedEx,Q459477
-https://local.fedex.com/#1017423955,fedex,,,Neuilly Sur Marne,Ile-de-France,,FR,,https://local.fedex.com/en-fr/neuilly-sur-marne/lbgdh,,FedEx,Q459477
-https://local.fedex.com/#1017450676,fedex,,,Neuilly Sur Marne,Ile-de-France,,FR,,https://local.fedex.com/en-fr/neuilly-sur-marne/lbgat,,FedEx,Q459477
-328,grand_optical,Opticien NEUILLY SUR MARNE Générale d'Optique,,Neuilly-sur-Marne,Île-de-France,,FR,+33 1 43 02 65 56,,Mo-Sa 10:00-19:30,Grand Optical,Q3113677
-,visa,,,MAISSE,ILE-DE-FRANCE,,FR,,,,,
-,visa,,,CHAMPIGNY SUR MARNE,ILE-DE-FRANCE,,FR,,,,,
-,visa,,,NEUILLY S/MARNE,ILE-DE-FRANCE,,FR,,,,,
-f4507dc8e01593f3944f65bdd9181f15,western_union,SRI SAJI,,Neuilly Sur Marne,IDF,,FR,+33 6 18 16 23 70,https://location.westernunion.com/fr/idf/neuilly-sur-marne/f4507dc8e01593f3944f65bdd9181f15,Mo-Su 09:30-20:30,Western Union,Q861042
-303fd5c9baa647fbdc29daa53612569a,western_union,SM SUPER MARKET,,Neuilly Sur Marne,IDF,,FR,+33 7 80 84 77 77,https://location.westernunion.com/fr/idf/neuilly-sur-marne/303fd5c9baa647fbdc29daa53612569a,Mo-Su 09:00-23:00,Western Union,Q861042
-4254591608ec6c2752dafbcd81679de6,western_union,BAMA FASHION SHOP,,Neuilly Sur Marne,ILE DE FRANCE,,FR,+33 1 41 54 06 32,https://location.westernunion.com/fr/ile-de-france/neuilly-sur-marne/4254591608ec6c2752dafbcd81679de6,Mo-Su 09:00-19:00,Western Union,Q861042
-0807d4ead26b9b6255f5e6bbf08571dc,western_union,NEUILLY SUR MARNE FAUVETTES BP,,Neuilly Sur Marne,ILE DE FRANCE,,FR,(+33) 3631,https://location.westernunion.com/fr/ile-de-france/neuilly-sur-marne/0807d4ead26b9b6255f5e6bbf08571dc,Mo-Fr 09:00-18:00; Sa 09:00-12:00,Western Union,Q861042
+https://www.cic.fr:443/fr/agences/30066/10129/00/000,cic,CIC,,NEUILLY SUR MARNE,Ile-de-France,93330,FR,+33 1 58 03 06 18,https://www.cic.fr:443/fr/agences/30066/10129/00/000,"Tu-We 09:30-12:30,13:45-18:00; Th 09:30-12:30,14:45-18:45; Fr 09:30-12:30,13:45-18:00; Sa 09:00-16:00",cic,Q746525
+https://www.cic.fr:443/fr/agences/30066/10129/00/777,cic,CIC,,NEUILLY SUR MARNE,Ile-de-France,93330,FR,+33 1 58 03 06 18,https://www.cic.fr:443/fr/agences/30066/10129/00/777,"Tu-We 09:30-12:30,13:45-18:00; Th 09:30-12:30,14:45-18:45; Fr 09:30-12:30,13:45-18:00; Sa 09:00-16:00",cic,Q746525
+https://local.fedex.com/#1017451939,fedex,,,Neuilly Sur Marne,Ile-de-France,93330,FR,,https://local.fedex.com/en-fr/neuilly-sur-marne/lbguw,,FedEx,Q459477
+https://local.fedex.com/#1017440181,fedex,,,Neuilly Sur Marne,Ile-de-France,93330,FR,,https://local.fedex.com/en-fr/neuilly-sur-marne/lbgpe,,FedEx,Q459477
+https://local.fedex.com/#1017425793,fedex,,,Neuilly Sur Marne,Ile-de-France,93330,FR,,https://local.fedex.com/en-fr/neuilly-sur-marne/lbgk5,,FedEx,Q459477
+https://local.fedex.com/#1017423955,fedex,,,Neuilly Sur Marne,Ile-de-France,93330,FR,,https://local.fedex.com/en-fr/neuilly-sur-marne/lbgdh,,FedEx,Q459477
+https://local.fedex.com/#1017450676,fedex,,,Neuilly Sur Marne,Ile-de-France,93330,FR,,https://local.fedex.com/en-fr/neuilly-sur-marne/lbgat,,FedEx,Q459477
+328,grand_optical,Opticien NEUILLY SUR MARNE Générale d'Optique,,Neuilly-sur-Marne,Île-de-France,93330,FR,+33 1 43 02 65 56,,Mo-Sa 10:00-19:30,Grand Optical,Q3113677
+,visa,,,MAISSE,ILE-DE-FRANCE,93330,FR,,,,,
+,visa,,,CHAMPIGNY SUR MARNE,ILE-DE-FRANCE,93330,FR,,,,,
+,visa,,,NEUILLY S/MARNE,ILE-DE-FRANCE,93330,FR,,,,,
+f4507dc8e01593f3944f65bdd9181f15,western_union,SRI SAJI,,Neuilly Sur Marne,IDF,93330,FR,+33 6 18 16 23 70,https://location.westernunion.com/fr/idf/neuilly-sur-marne/f4507dc8e01593f3944f65bdd9181f15,Mo-Su 09:30-20:30,Western Union,Q861042
+303fd5c9baa647fbdc29daa53612569a,western_union,SM SUPER MARKET,,Neuilly Sur Marne,IDF,93330,FR,+33 7 80 84 77 77,https://location.westernunion.com/fr/idf/neuilly-sur-marne/303fd5c9baa647fbdc29daa53612569a,Mo-Su 09:00-23:00,Western Union,Q861042
+4254591608ec6c2752dafbcd81679de6,western_union,BAMA FASHION SHOP,,Neuilly Sur Marne,ILE DE FRANCE,93330,FR,+33 1 41 54 06 32,https://location.westernunion.com/fr/ile-de-france/neuilly-sur-marne/4254591608ec6c2752dafbcd81679de6,Mo-Su 09:00-19:00,Western Union,Q861042
+0807d4ead26b9b6255f5e6bbf08571dc,western_union,NEUILLY SUR MARNE FAUVETTES BP,,Neuilly Sur Marne,ILE DE FRANCE,93330,FR,(+33) 3631,https://location.westernunion.com/fr/ile-de-france/neuilly-sur-marne/0807d4ead26b9b6255f5e6bbf08571dc,Mo-Fr 09:00-18:00; Sa 09:00-12:00,Western Union,Q861042

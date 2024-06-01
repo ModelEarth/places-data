@@ -1,7 +1,7 @@
 City,Place Name,Zipcode,Name
-Calais,alamo,,unknown,Calais Ferry Terminal
-Lesquin,alamo,,unknown,Lille Airport
-Lille,alamo,,unknown,Lille-Europe Train Station
-Calais,national,,unknown,Calais Ferry Terminal
-Lesquin,national,,unknown,Lille Airport
-Lille,national,,unknown,Lille-Europe Train Station
+Calais,alamo,"=""62100""",Calais Ferry Terminal
+Lesquin,alamo,"=""59810""",Lille Airport
+Lille,alamo,"=""59777""",Lille-Europe Train Station
+Calais,national,"=""62100""",Calais Ferry Terminal
+Lesquin,national,"=""59810""",Lille Airport
+Lille,national,"=""59777""",Lille-Europe Train Station

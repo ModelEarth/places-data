@@ -1,11 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-193329,bluerhino,Tiger Foods (BAA Foods),,Humansville,MO,,US,+1 417-754-2239,,,Blue Rhino,Q65681213
-212776,bluerhino,Family Dollar #12884,,Humansville,MO,,US,+1 417-680-3025,,,Blue Rhino,Q65681213
-32884,family_dollar_us,FAMILY DOLLAR #12884,,Humansville,MO,,US,+1 417-680-3025,https://www.familydollar.com/locations/mo/humansville/32884/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
-1367612,usps,HUMANSVILLE,,HUMANSVILLE,MO,,US,+1 417-754-2502,,"Mo-Fr 08:00-11:30,13:30-16:30; Sa 08:30-10:30",United States Postal Service,Q668687
-6567400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,200 W TILDEN ST,HUMANSVILLE,MO,,US,,,,United States Postal Service,Q668687
-6567400000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,200 W TILDEN ST,HUMANSVILLE,MO,,US,,,,United States Postal Service,Q668687
-6567400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,200 W TILDEN ST,HUMANSVILLE,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,HUMANSVILLE,MO,,US,,,,,
-,visa,,,HUMANSVILLE,MO,,US,,,,,
-,visa,,,HUMANSVILLE,MO,,US,,,,,
+193329,bluerhino,Tiger Foods (BAA Foods),,Humansville,MO,65674,US,+1 417-754-2239,,,Blue Rhino,Q65681213
+212776,bluerhino,Family Dollar #12884,,Humansville,MO,65674,US,+1 417-680-3025,,,Blue Rhino,Q65681213
+11145,dollar_general,Dollar General,,Humansville,MO,65674,US,+1 816-360-9600,https://www.dollargeneral.com/store-directory/mo/humansville/11145,Mo-Su 08:00-22:00,Dollar General,Q145168
+32884,family_dollar_us,FAMILY DOLLAR #12884,,Humansville,MO,65674,US,+1 417-680-3025,https://www.familydollar.com/locations/mo/humansville/32884/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+0000874099,phillips_66_conoco_76,WEST TILDEN PHILLIPS 66,,HUMANSVILLE,MO,65674,US,+1 417-754-2239,,,Phillips 66,Q1656230
+1367612,usps,HUMANSVILLE,,HUMANSVILLE,MO,65674,US,+1 417-754-2502,,"Mo-Fr 08:00-11:30,13:30-16:30; Sa 08:30-10:30",United States Postal Service,Q668687
+6567400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,200 W TILDEN ST,HUMANSVILLE,MO,65674,US,,,,United States Postal Service,Q668687
+6567400000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,200 W TILDEN ST,HUMANSVILLE,MO,65674,US,,,,United States Postal Service,Q668687
+6567400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,200 W TILDEN ST,HUMANSVILLE,MO,65674,US,,,,United States Postal Service,Q668687
+,visa,,,HUMANSVILLE,MO,65674,US,,,,,
+,visa,,,HUMANSVILLE,MO,65674,US,,,,,
+,visa,,,HUMANSVILLE,MO,65674,US,,,,,
+08b7285f54d76193b80d33aab4e17273,western_union,DOLLAR GENERAL #11145,,Humansville,MO,65674,US,+1 816-360-9600,https://location.westernunion.com/us/mo/humansville/08b7285f54d76193b80d33aab4e17273,Mo-Su 08:00-22:00,Western Union,Q861042

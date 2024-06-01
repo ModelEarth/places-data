@@ -1,9 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-Frederic,beacon_and_bridge_market_us,Frederic,,Frederic,MI,,US,+1 989-348-8146,,Mo-Su 05:00-23:30,Beacon & Bridge Market,Q122209684
-1364056,usps,FREDERIC,,FREDERIC,MI,,US,+1 989-348-8486,,"Mo-Fr 08:30-11:00,12:00-15:30; Sa 08:00-11:30",United States Postal Service,Q668687
-4973300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6450 OLD 27 N,FREDERIC,MI,,US,,,,United States Postal Service,Q668687
-4973300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6450 OLD 27 N,FREDERIC,MI,,US,,,,United States Postal Service,Q668687
-4973300003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6450 OLD 27 N,FREDERIC,MI,,US,,,,United States Postal Service,Q668687
-,visa,,,FREDERIC,MI,,US,,,,,
-,visa,,,FREDERIC,MI,,US,,,,,
-,visa,,,FREDERIC,MI,,US,,,,,
+Frederic,beacon_and_bridge_market_us,Frederic,,Frederic,MI,49733,US,+1 989-348-8146,,Mo-Su 05:00-23:30,Beacon & Bridge Market,Q122209684
+20029,dollar_general,Dollar General,,Frederic,MI,49733,US,+1 231-486-5652,https://www.dollargeneral.com/store-directory/mi/frederic/20029,Mo-Su 08:00-22:00,Dollar General,Q145168
+1364056,usps,FREDERIC,,FREDERIC,MI,49733,US,+1 989-348-8486,,"Mo-Fr 08:30-11:00,12:00-15:30; Sa 08:00-11:30",United States Postal Service,Q668687
+4973300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,6450 OLD 27 N,FREDERIC,MI,49733,US,,,,United States Postal Service,Q668687
+4973300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6450 OLD 27 N,FREDERIC,MI,49733,US,,,,United States Postal Service,Q668687
+4973300003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,6450 OLD 27 N,FREDERIC,MI,49733,US,,,,United States Postal Service,Q668687
+,visa,,,FREDERIC,MI,49733,US,,,,,
+,visa,,,FREDERIC,MI,49733,US,,,,,
+,visa,,,FREDERIC,MI,49733,US,,,,,
+e67cdcd666348bc935882dfae81e5c3c,western_union,DOLLAR GENERAL #20029,,Frederic,MI,49733,US,+1 231-486-5652,https://location.westernunion.com/us/mi/frederic/e67cdcd666348bc935882dfae81e5c3c,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,21 +1,21 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-FR009092,aldi_nord_fr,ALDI Belfort,,Belfort,Bourgogne-Franche-Comté,,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-19:30; Su 08:30-12:30,ALDI,Q41171373
-FR009020,aldi_nord_fr,ALDI Belfort,,Belfort,Bourgogne-Franche-Comté,,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-20:00; Su 08:30-12:30,ALDI,Q41171373
-FRAA01469,audi,SAS ESPACE 3000,"RUE RENE CASSIN ZAC LA JUSTICE, BELFORT, 90000",BELFORT,Franche-Comte,,FR,+33 3 84 58 45 90,,,Audi,Q23317
-https://www.cic.fr:443/fr/agences/30087/33100/00/000,cic,CIC BELFORT-FOCH - CIC HERICOURT,,BELFORT,Franche-Comte,,FR,+33 3 84 46 55 10,https://www.cic.fr:443/fr/agences/30087/33100/00/000,"Tu-We 08:30-12:15,13:30-18:00; Th 08:30-12:15,14:30-18:00; Fr 08:30-12:15,13:30-18:00; Sa 08:15-12:15",cic,Q746525
-https://www.cic.fr:443/fr/agences/30087/33104/00/000,cic,CIC BELFORT J.JAURES - CIC GIROMAGNY,,BELFORT,Franche-Comte,,FR,+33 3 84 46 55 09,https://www.cic.fr:443/fr/agences/30087/33104/00/000,"Tu-We 08:30-12:15,13:30-18:00; Th 08:30-12:15,14:30-18:00; Fr 08:30-12:15,13:30-18:00; Sa 08:15-12:15",cic,Q746525
-0190t118t1,e_leclerc,Drive Belfort,,BELFORT,Franche-Comte,,FR,+33 3 84 90 36 50,https://e.leclerc/mag/e-leclerc-belfort,Mo-Sa 08:30-19:30,E.Leclerc Drive,Q1273376
-3909,ikks,BELFORT MMXJ,,BELFORT,Franche-Comte,,FR,+33 3 84 28 53 75,,Tu-Sa 10:00-19:00,IKKS,Q3146711
-b29f31ea095974e500b0626d42e2d10f,ikks,XandO Women Men BELFORT,,BELFORT,Franche-Comte,,FR,+33 3 84 22 16 46,,Tu-Sa 10:00-19:00,IKKS,Q3146711
-995-01469,skoda,SAS ESPACE 3000,,,BFC,,FR,,,,Skoda,Q29637
-1044161,starbucks_eu,Le Central - Belfort,"2 place corbis, 90000 Belfort",Belfort,Franche-Comte,,FR,,,,Starbucks,Q37158
-,visa,,,ORCHAMPS,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
-,visa,,,BESANCON,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
-,visa,,,BOUCLANS,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
-,visa,,,BELFORT,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
-,visa,,,LURE,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
-,visa,,,ST LOUP SUR SEMOUSE,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
-,visa,,,VAUVILLERS,BOURGOGNE-FRANCHE-COMTE,,FR,,,,,
-3ad20373193d9e96c1cd6cc302b1b9d8,western_union,LE KENNEDY,,Belfort,BOURGOGNE FRANCHE COMTE,,FR,+33 3 84 21 65 01,https://location.westernunion.com/fr/bourgogne-franche-comte/belfort/3ad20373193d9e96c1cd6cc302b1b9d8,Mo-Fr 07:00-19:00; Sa 07:30-19:00; Su 08:00-12:00,Western Union,Q861042
-a3ecdc74d86fcb5d7716087aa964204b,western_union,LA HAVANE,,Belfort,BOURGOGNE FRANCHE COMTE,,FR,+33 4 51 71 51 97,https://location.westernunion.com/fr/bourgogne-franche-comte/belfort/a3ecdc74d86fcb5d7716087aa964204b,Mo-Su 09:30-18:00,Western Union,Q861042
-6a9b1fffa486f48c564c34cb93c74a3a,western_union,BAK KAL,,Belfort,BOURGOGNE FRANCHE COMTE,,FR,+33 7 45 11 99 39,https://location.westernunion.com/fr/bourgogne-franche-comte/belfort/6a9b1fffa486f48c564c34cb93c74a3a,Mo-Su 09:00-20:30,Western Union,Q861042
+FR009092,aldi_nord_fr,ALDI Belfort,,Belfort,Bourgogne-Franche-Comté,90000,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-19:30; Su 08:30-12:30,ALDI,Q41171373
+FR009020,aldi_nord_fr,ALDI Belfort,,Belfort,Bourgogne-Franche-Comté,90000,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-20:00; Su 08:30-12:30,ALDI,Q41171373
+FRAA01469,audi,SAS ESPACE 3000,"RUE RENE CASSIN ZAC LA JUSTICE, BELFORT, 90000",BELFORT,Franche-Comte,90000,FR,+33 3 84 58 45 90,,,Audi,Q23317
+https://www.cic.fr:443/fr/agences/30087/33100/00/000,cic,CIC BELFORT-FOCH - CIC HERICOURT,,BELFORT,Franche-Comte,90000,FR,+33 3 84 46 55 10,https://www.cic.fr:443/fr/agences/30087/33100/00/000,"Tu-We 08:30-12:15,13:30-18:00; Th 08:30-12:15,14:30-18:00; Fr 08:30-12:15,13:30-18:00; Sa 08:15-12:15",cic,Q746525
+https://www.cic.fr:443/fr/agences/30087/33104/00/000,cic,CIC BELFORT J.JAURES - CIC GIROMAGNY,,BELFORT,Franche-Comte,90000,FR,+33 3 84 46 55 09,https://www.cic.fr:443/fr/agences/30087/33104/00/000,"Tu-We 08:30-12:15,13:30-18:00; Th 08:30-12:15,14:30-18:00; Fr 08:30-12:15,13:30-18:00; Sa 08:15-12:15",cic,Q746525
+0190t118t1,e_leclerc,Drive Belfort,,BELFORT,Franche-Comte,90000,FR,+33 3 84 90 36 50,https://e.leclerc/mag/e-leclerc-belfort,Mo-Sa 08:30-19:30,E.Leclerc Drive,Q1273376
+3909,ikks,BELFORT MMXJ,,BELFORT,Franche-Comte,90000,FR,+33 3 84 28 53 75,,Tu-Sa 10:00-19:00,IKKS,Q3146711
+b29f31ea095974e500b0626d42e2d10f,ikks,XandO Women Men BELFORT,,BELFORT,Franche-Comte,90000,FR,+33 3 84 22 16 46,,Tu-Sa 10:00-19:00,IKKS,Q3146711
+995-01469,skoda,SAS ESPACE 3000,,,BFC,90000,FR,,,,Skoda,Q29637
+1044161,starbucks_eu,Le Central - Belfort,"2 place corbis, 90000 Belfort",Belfort,Franche-Comte,90000,FR,,,,Starbucks,Q37158
+,visa,,,ORCHAMPS,BOURGOGNE-FRANCHE-COMTE,90000,FR,,,,,
+,visa,,,BESANCON,BOURGOGNE-FRANCHE-COMTE,90000,FR,,,,,
+,visa,,,BOUCLANS,BOURGOGNE-FRANCHE-COMTE,90000,FR,,,,,
+,visa,,,BELFORT,BOURGOGNE-FRANCHE-COMTE,90000,FR,,,,,
+,visa,,,LURE,BOURGOGNE-FRANCHE-COMTE,90000,FR,,,,,
+,visa,,,ST LOUP SUR SEMOUSE,BOURGOGNE-FRANCHE-COMTE,90000,FR,,,,,
+,visa,,,VAUVILLERS,BOURGOGNE-FRANCHE-COMTE,90000,FR,,,,,
+3ad20373193d9e96c1cd6cc302b1b9d8,western_union,LE KENNEDY,,Belfort,BOURGOGNE FRANCHE COMTE,90000,FR,+33 3 84 21 65 01,https://location.westernunion.com/fr/bourgogne-franche-comte/belfort/3ad20373193d9e96c1cd6cc302b1b9d8,Mo-Fr 07:00-19:00; Sa 07:30-19:00; Su 08:00-12:00,Western Union,Q861042
+a3ecdc74d86fcb5d7716087aa964204b,western_union,LA HAVANE,,Belfort,BOURGOGNE FRANCHE COMTE,90000,FR,+33 4 51 71 51 97,https://location.westernunion.com/fr/bourgogne-franche-comte/belfort/a3ecdc74d86fcb5d7716087aa964204b,Mo-Su 09:30-18:00,Western Union,Q861042
+6a9b1fffa486f48c564c34cb93c74a3a,western_union,BAK KAL,,Belfort,BOURGOGNE FRANCHE COMTE,90000,FR,+33 7 45 11 99 39,https://location.westernunion.com/fr/bourgogne-franche-comte/belfort/6a9b1fffa486f48c564c34cb93c74a3a,Mo-Su 09:00-20:30,Western Union,Q861042

@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-4560,carrefour_it,Carrefour Express VIA MARIO LALLI 6 - PISA (PI),,PISA,PI,,IT,,https://www.carrefour.it/punti-vendita/carrefour-express-pisa-via-mario-lalli-6-4560.html,Mo-Sa 07:30-20:00; Su 08:30-14:00,Carrefour Express,Q2940190
-142365,conad_it,Conad City,"VIA SAN LORENZO 7, 56127 PISA",,PI,,IT,+39 050 970908,https://www.conad.it/ricerca-negozi/conad-city-via-san-lorenzo-7-56127-pisa--006994,Mo-Sa 08:00-20:00,Conad City,Q57543102
-70508804,moneygram,INTERNET FOTOCOPIE,,PISA,PI,,IT,+39 050 520 7703,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
-,visa,,,PISA,PI,,IT,,,,,
-,visa,,,PISA,PI,,IT,,,,,
-617195ece80737715c6b4689a5bc5002,western_union,GRANDINETTI LUCA,,Pisa,PISA,,IT,+39 050 544511,https://location.westernunion.com/it/pisa/pisa/617195ece80737715c6b4689a5bc5002,Mo-Sa 06:00-20:00; Su 08:00-20:00,Western Union,Q861042
-3e17d6fc7e8f71902694654e9cd125f9,western_union,AYESHA ENTERPRISE DI NAHAR KAMRUN,,Pisa,PISA,,IT,+39 050 520 7703,https://location.westernunion.com/it/pisa/pisa/3e17d6fc7e8f71902694654e9cd125f9,Mo-Su 09:30-21:00,Western Union,Q861042
+4560,carrefour_it,Carrefour Express VIA MARIO LALLI 6 - PISA (PI),,PISA,PI,56127,IT,,https://www.carrefour.it/punti-vendita/carrefour-express-pisa-via-mario-lalli-6-4560.html,Mo-Sa 07:30-20:00; Su 08:30-14:00,Carrefour Express,Q2940190
+142365,conad_it,Conad City,"VIA SAN LORENZO 7, 56127 PISA",,PI,56127,IT,+39 050 970908,https://www.conad.it/ricerca-negozi/conad-city-via-san-lorenzo-7-56127-pisa--006994,Mo-Sa 08:00-20:00,Conad City,Q57543102
+70508804,moneygram,INTERNET FOTOCOPIE,,PISA,PI,56127,IT,+39 050 520 7703,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
+,visa,,,PISA,PI,56127,IT,,,,,
+,visa,,,PISA,PI,56127,IT,,,,,
+617195ece80737715c6b4689a5bc5002,western_union,GRANDINETTI LUCA,,Pisa,PISA,56127,IT,+39 050 544511,https://location.westernunion.com/it/pisa/pisa/617195ece80737715c6b4689a5bc5002,Mo-Sa 06:00-20:00; Su 08:00-20:00,Western Union,Q861042
+3e17d6fc7e8f71902694654e9cd125f9,western_union,AYESHA ENTERPRISE DI NAHAR KAMRUN,,Pisa,PISA,56127,IT,+39 050 520 7703,https://location.westernunion.com/it/pisa/pisa/3e17d6fc7e8f71902694654e9cd125f9,Mo-Su 09:30-21:00,Western Union,Q861042

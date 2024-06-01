@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-PT222506,adidas,"adidas Store Lisbon, Estadio SL Benfica",,Lisbon,11,,PT,+351 21 715 1380,https://www.adidas.co.uk/storefront/PT222506-lisbon-estádio-da-luz-avenida-general-norton-de-matos-adidas-store-lisbon-estadio-sl-benfica,,Adidas,Q3895
-E1173,repsol_pt,E.S. BENFICA ESTADIO,,LISBOA,ÁREA MET. DE LISBOA,,PT,+351 21 727 4422,,"Mo-Su 00:00-12:00,12:00-00:00",Repsol,Q174747
-E1174,repsol_pt,E.S. BENFICA FONTE NOVA,,LISBOA,ÁREA MET. DE LISBOA,,PT,+351 21 714 0597,,"Mo-Su 00:00-12:00,12:00-00:00",Repsol,Q174747
+PT222506,adidas,"adidas Store Lisbon, Estadio SL Benfica",,Lisbon,11,1500313,PT,+351 21 715 1380,https://www.adidas.co.uk/storefront/PT222506-lisbon-estádio-da-luz-avenida-general-norton-de-matos-adidas-store-lisbon-estadio-sl-benfica,,Adidas,Q3895
+E1173,repsol_pt,E.S. BENFICA ESTADIO,,LISBOA,ÁREA MET. DE LISBOA,1500313,PT,+351 21 727 4422,,"Mo-Su 00:00-12:00,12:00-00:00",Repsol,Q174747
+E1174,repsol_pt,E.S. BENFICA FONTE NOVA,,LISBOA,ÁREA MET. DE LISBOA,1500313,PT,+351 21 714 0597,,"Mo-Su 00:00-12:00,12:00-00:00",Repsol,Q174747

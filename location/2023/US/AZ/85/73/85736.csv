@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-SP001695,bmo,Speedway,,Tucson,AZ,,US,,,,BMO,Q4835981
-76664,citi,ATM Speedway,,Tucson,AZ,,US,,,,Citibank,Q857063
-,visa,,,TUCSON,AZ,,US,,,,,
+SP001695,bmo,Speedway,,Tucson,AZ,85736,US,,,,BMO,Q4835981
+76664,citi,ATM Speedway,,Tucson,AZ,85736,US,,,,Citibank,Q857063
+,visa,,,TUCSON,AZ,85736,US,,,,,
+,visa,,,TUCSON,AZ,85736,US,,,,,

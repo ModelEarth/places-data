@@ -1,41 +1,41 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-70781320,moneygram,BAZAR DARAA,,GODEGA DI SANT URBANO,TV,,IT,+39 0438 338 8462,,Mo-Su 08:00-23:00,MoneyGram,Q1944412
-66695967,moneygram,UNDUGU MULTISERVICE,,FONTE,TV,,IT,+39 0423 946095,,Mo-Su 09:00-19:30,MoneyGram,Q1944412
-T04710,q8_italia,Q8,,GODEGA DI SANT'URBANO,TV,,IT,,,,Q8,Q1634762
-00PV002297,q8_italia,Q8,,MORIAGO,TV,,IT,,,,Q8,Q1634762
-00PV002320,q8_italia,Q8 Easy,,FONTE,TV,,IT,,,,Q8 Easy,Q1806948
-,visa,,,FONTE,TV,,IT,,,,,
-,visa,,,MARENO DI PIAVE,TV,,IT,,,,,
-,visa,,,FONTE,TV,,IT,,,,,
-,visa,,,FONTE,TV,,IT,,,,,
-,visa,,,FONTE,TV,,IT,,,,,
-,visa,,,ONE'DI FONTE,TV,,IT,,,,,
-,visa,,,CASELLA D'ASOLO,TV,,IT,,,,,
-,visa,,,MASER,TV,,IT,,,,,
-,visa,,,ASOLO,TV,,IT,,,,,
-,visa,,,PADERNO DEL GRAPPA,TV,,IT,,,,,
-,visa,,,CIMADOLMO,TV,,IT,,,,,
-,visa,,,ORMELLE,TV,,IT,,,,,
-,visa,,,ORMELLE,TV,,IT,,,,,
-,visa,,,PONTE DELLA PRIULA,TV,,IT,,,,,
-,visa,,,SUSEGANA,TV,,IT,,,,,
-,visa,,,SUSEGANA,TV,,IT,,,,,
-,visa,,,MORIAGO DELLA BATTAGLIA,TV,,IT,,,,,
-,visa,,,FARRA DI SOLIGO,TV,,IT,,,,,
-,visa,,,FARRA DI SOLIGO,TV,,IT,,,,,
-,visa,,,MARENO DI PIAVE,TV,,IT,,,,,
-,visa,,,MARENO DI PIAVE,TV,,IT,,,,,
-,visa,,,MARENO DI PIAVE,TV,,IT,,,,,
-,visa,,,FARRA DI SOLIGO,TV,,IT,,,,,
-,visa,,,FARRA DI SOLIGO,TV,,IT,,,,,
-,visa,,,ORSAGO,TV,,IT,,,,,
-,visa,,,ORSAGO,TV,,IT,,,,,
-,visa,,,GODEGA DI SANT'URBANO,TV,,IT,,,,,
-,visa,,,GODEGA DI SANT'URBANO,TV,,IT,,,,,
-29d9d5e70d80b44cef74423e8191a47f,western_union,UNDUGU MULTISERVICE DI ISSIYA,,Fonte,TREVISO,,IT,+39 0423 946095,https://location.westernunion.com/it/treviso/fonte/29d9d5e70d80b44cef74423e8191a47f,Mo 09:00-19:30; Tu 09:00-15:00; We-Fr 09:00-19:30; Sa 09:00-18:00,Western Union,Q861042
-cb41755ba928f9fc3ceea04eeb79769d,western_union,BAR DA SKA DI BATTILANA OSCAR,,Maser,TREVISO,,IT,+39 0423 529096,https://location.westernunion.com/it/treviso/maser/cb41755ba928f9fc3ceea04eeb79769d,Tu-Su 07:00-20:00,Western Union,Q861042
-a183f739badd335ee2174395ed202672,western_union,PARTAGAS DI LAZZARINI BARBARA,,Farra Di Soligo,TREVISO,,IT,+39 0438 801486,https://location.westernunion.com/it/treviso/farra-di-soligo/a183f739badd335ee2174395ed202672,Mo-Sa 07:30-19:30; Su 07:30-12:00,Western Union,Q861042
-5c03eefdb567cf7b2efe20a4f6c3aa70,western_union,DI BELLO MAURIZIO ANDREA,,Farra Di Soligo,TREVISO,,IT,+39 0438 801139,https://location.westernunion.com/it/treviso/farra-di-soligo/5c03eefdb567cf7b2efe20a4f6c3aa70,Mo-Sa 07:00-19:30; Su 07:00-12:30,Western Union,Q861042
-403d0f710ce91d964561eceb8da2b43f,western_union,SAMOGIN DAVIDE,,Susegana,TREVISO,,IT,+39 0438 27060,https://location.westernunion.com/it/treviso/susegana/403d0f710ce91d964561eceb8da2b43f,Mo-Sa 06:30-19:30; Su 07:00-13:00,Western Union,Q861042
-c0dd6852fbce832388e2f9ef0362e587,western_union,ROSSI ALESSANDRO,,Orsago,TREVISO,,IT,+39 0438 992150,https://location.westernunion.com/it/treviso/orsago/c0dd6852fbce832388e2f9ef0362e587,Mo 15:30-19:45; Tu-Sa 08:30-19:45,Western Union,Q861042
-45154e04425ebf70102d5b024c35cf73,western_union,TABACCHERIA RICEVITORIA AL 5 DI R M,,Godega Di Sant Urbano,TREVISO,,IT,+39 0438 430172,https://location.westernunion.com/it/treviso/godega-di-sant-urbano/45154e04425ebf70102d5b024c35cf73,Mo-Sa 06:30-19:30,Western Union,Q861042
+70781320,moneygram,BAZAR DARAA,,GODEGA DI SANT URBANO,TV,31010,IT,+39 0438 338 8462,,Mo-Su 08:00-23:00,MoneyGram,Q1944412
+66695967,moneygram,UNDUGU MULTISERVICE,,FONTE,TV,31010,IT,+39 0423 946095,,Mo-Su 09:00-19:30,MoneyGram,Q1944412
+T04710,q8_italia,Q8,,GODEGA DI SANT'URBANO,TV,31010,IT,,,,Q8,Q1634762
+00PV002297,q8_italia,Q8,,MORIAGO,TV,31010,IT,,,,Q8,Q1634762
+00PV002320,q8_italia,Q8 Easy,,FONTE,TV,31010,IT,,,,Q8 Easy,Q1806948
+,visa,,,FONTE,TV,31010,IT,,,,,
+,visa,,,MARENO DI PIAVE,TV,31010,IT,,,,,
+,visa,,,FONTE,TV,31010,IT,,,,,
+,visa,,,FONTE,TV,31010,IT,,,,,
+,visa,,,FONTE,TV,31010,IT,,,,,
+,visa,,,ONE'DI FONTE,TV,31010,IT,,,,,
+,visa,,,CASELLA D'ASOLO,TV,31010,IT,,,,,
+,visa,,,MASER,TV,31010,IT,,,,,
+,visa,,,ASOLO,TV,31010,IT,,,,,
+,visa,,,PADERNO DEL GRAPPA,TV,31010,IT,,,,,
+,visa,,,CIMADOLMO,TV,31010,IT,,,,,
+,visa,,,ORMELLE,TV,31010,IT,,,,,
+,visa,,,ORMELLE,TV,31010,IT,,,,,
+,visa,,,PONTE DELLA PRIULA,TV,31010,IT,,,,,
+,visa,,,SUSEGANA,TV,31010,IT,,,,,
+,visa,,,SUSEGANA,TV,31010,IT,,,,,
+,visa,,,MORIAGO DELLA BATTAGLIA,TV,31010,IT,,,,,
+,visa,,,FARRA DI SOLIGO,TV,31010,IT,,,,,
+,visa,,,FARRA DI SOLIGO,TV,31010,IT,,,,,
+,visa,,,MARENO DI PIAVE,TV,31010,IT,,,,,
+,visa,,,MARENO DI PIAVE,TV,31010,IT,,,,,
+,visa,,,MARENO DI PIAVE,TV,31010,IT,,,,,
+,visa,,,FARRA DI SOLIGO,TV,31010,IT,,,,,
+,visa,,,FARRA DI SOLIGO,TV,31010,IT,,,,,
+,visa,,,ORSAGO,TV,31010,IT,,,,,
+,visa,,,ORSAGO,TV,31010,IT,,,,,
+,visa,,,GODEGA DI SANT'URBANO,TV,31010,IT,,,,,
+,visa,,,GODEGA DI SANT'URBANO,TV,31010,IT,,,,,
+29d9d5e70d80b44cef74423e8191a47f,western_union,UNDUGU MULTISERVICE DI ISSIYA,,Fonte,TREVISO,31010,IT,+39 0423 946095,https://location.westernunion.com/it/treviso/fonte/29d9d5e70d80b44cef74423e8191a47f,Mo 09:00-19:30; Tu 09:00-15:00; We-Fr 09:00-19:30; Sa 09:00-18:00,Western Union,Q861042
+cb41755ba928f9fc3ceea04eeb79769d,western_union,BAR DA SKA DI BATTILANA OSCAR,,Maser,TREVISO,31010,IT,+39 0423 529096,https://location.westernunion.com/it/treviso/maser/cb41755ba928f9fc3ceea04eeb79769d,Tu-Su 07:00-20:00,Western Union,Q861042
+a183f739badd335ee2174395ed202672,western_union,PARTAGAS DI LAZZARINI BARBARA,,Farra Di Soligo,TREVISO,31010,IT,+39 0438 801486,https://location.westernunion.com/it/treviso/farra-di-soligo/a183f739badd335ee2174395ed202672,Mo-Sa 07:30-19:30; Su 07:30-12:00,Western Union,Q861042
+5c03eefdb567cf7b2efe20a4f6c3aa70,western_union,DI BELLO MAURIZIO ANDREA,,Farra Di Soligo,TREVISO,31010,IT,+39 0438 801139,https://location.westernunion.com/it/treviso/farra-di-soligo/5c03eefdb567cf7b2efe20a4f6c3aa70,Mo-Sa 07:00-19:30; Su 07:00-12:30,Western Union,Q861042
+403d0f710ce91d964561eceb8da2b43f,western_union,SAMOGIN DAVIDE,,Susegana,TREVISO,31010,IT,+39 0438 27060,https://location.westernunion.com/it/treviso/susegana/403d0f710ce91d964561eceb8da2b43f,Mo-Sa 06:30-19:30; Su 07:00-13:00,Western Union,Q861042
+c0dd6852fbce832388e2f9ef0362e587,western_union,ROSSI ALESSANDRO,,Orsago,TREVISO,31010,IT,+39 0438 992150,https://location.westernunion.com/it/treviso/orsago/c0dd6852fbce832388e2f9ef0362e587,Mo 15:30-19:45; Tu-Sa 08:30-19:45,Western Union,Q861042
+45154e04425ebf70102d5b024c35cf73,western_union,TABACCHERIA RICEVITORIA AL 5 DI R M,,Godega Di Sant Urbano,TREVISO,31010,IT,+39 0438 430172,https://location.westernunion.com/it/treviso/godega-di-sant-urbano/45154e04425ebf70102d5b024c35cf73,Mo-Sa 06:30-19:30,Western Union,Q861042

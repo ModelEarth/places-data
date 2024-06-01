@@ -1,19 +1,19 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-141358,conad_it,Conad City,"VIA MARCONI 16, 88050 FOSSATO SERRALTA",,CZ,,IT,+39 0961 064053,https://www.conad.it/ricerca-negozi/conad-city-via-marconi-16-88050-fossato-serralta--006814,"Mo-Sa 08:00-13:00,16:00-20:00",Conad City,Q57543102
-145881,conad_it,Conad,"S.S. 106 CONTRADA LA ROCCA SNC, 88050 SELLIA MARINA",,CZ,,IT,+39 0961 961079,https://www.conad.it/ricerca-negozi/conad-ss-106-contrada-la-rocca-snc-88050-sellia-marina--008476,"Mo-Sa 08:00-20:20; Su 08:00-13:30,16:00-20:20",Conad,Q639075
-140880,conad_it,Conad City,"VIA CAVOUR 12, 88050 CERVA",,CZ,,IT,+39 0961 939194,https://www.conad.it/ricerca-negozi/conad-city-via-cavour-12-88050-cerva--004867,,Conad City,Q57543102
-141922,conad_it,Conad City,"VIA NAZIONALE 208, 88050 PETRONA'",,CZ,,IT,+39 0961 933109,https://www.conad.it/ricerca-negozi/conad-city-via-nazionale-208-88050-petrona--006554,,Conad City,Q57543102
-T03401,q8_italia,Q8,,MAGISANO,CZ,,IT,,,,Q8,Q1634762
-00PV007834,q8_italia,Q8,,SELLIA MARINA,CZ,,IT,,,,Q8,Q1634762
-,visa,,,VALLEFIORITA,CZ,,IT,,,,,
-,visa,,,AMARONI,CZ,,IT,,,,,
-,visa,,,CARAFFA DI CATANZARO,CZ,,IT,,,,,
-,visa,,,SELLIA MARINA,CZ,,IT,,,,,
-,visa,,,SIMERI CRICHI,CZ,,IT,,,,,
-,visa,,,SOVERIA SIMERI,CZ,,IT,,,,,
-,visa,,,PETRONA',CZ,,IT,,,,,
-ad8cf2d229e7dfc2e0d90a03bf4f35f2,western_union,ZICCHINELLI SALVATORE,,Amaroni,CATANZARO,,IT,+39 0961 913618,https://location.westernunion.com/it/catanzaro/amaroni/ad8cf2d229e7dfc2e0d90a03bf4f35f2,Mo-Sa 07:30-20:00,Western Union,Q861042
-299c71088b2b20f2a40847df2a877e32,western_union,MAMMONE ROSA MARIA,,Vallefiorita,CATANZARO,,IT,+39 0961 730843,https://location.westernunion.com/it/catanzaro/vallefiorita/299c71088b2b20f2a40847df2a877e32,Mo-Sa 08:00-20:00,Western Union,Q861042
-1179a9931b96ae56d10c8e9e2a06daa1,western_union,SULLA ALESSANDRO,,Caraffa Di Catanzaro,CATANZARO,,IT,+39 0961 953067,https://location.westernunion.com/it/catanzaro/caraffa-di-catanzaro/1179a9931b96ae56d10c8e9e2a06daa1,Mo-Su 06:00-23:30,Western Union,Q861042
-31155b19279a7d0b677bc2c18ee64b8d,western_union,CRITELLI MARIA ANTONIA,,Simeri Crichi,CATANZARO,,IT,+39 0961 791238,https://location.westernunion.com/it/catanzaro/simeri-crichi/31155b19279a7d0b677bc2c18ee64b8d,Mo-Sa 05:30-21:00,Western Union,Q861042
-806dab35110f5cc97f24e1669ea71ce2,western_union,GARCEA GIUSEPPE,,Sellia Marina,CATANZARO,,IT,+39 0961 287,https://location.westernunion.com/it/catanzaro/sellia-marina/806dab35110f5cc97f24e1669ea71ce2,Mo-Sa 05:30-19:30; Su 05:30-13:00,Western Union,Q861042
+141358,conad_it,Conad City,"VIA MARCONI 16, 88050 FOSSATO SERRALTA",,CZ,88050,IT,+39 0961 064053,https://www.conad.it/ricerca-negozi/conad-city-via-marconi-16-88050-fossato-serralta--006814,"Mo-Sa 08:00-13:00,16:00-20:00",Conad City,Q57543102
+145881,conad_it,Conad,"S.S. 106 CONTRADA LA ROCCA SNC, 88050 SELLIA MARINA",,CZ,88050,IT,+39 0961 961079,https://www.conad.it/ricerca-negozi/conad-ss-106-contrada-la-rocca-snc-88050-sellia-marina--008476,"Mo-Sa 08:00-20:20; Su 08:00-13:30,16:00-20:20",Conad,Q639075
+140880,conad_it,Conad City,"VIA CAVOUR 12, 88050 CERVA",,CZ,88050,IT,+39 0961 939194,https://www.conad.it/ricerca-negozi/conad-city-via-cavour-12-88050-cerva--004867,,Conad City,Q57543102
+141922,conad_it,Conad City,"VIA NAZIONALE 208, 88050 PETRONA'",,CZ,88050,IT,+39 0961 933109,https://www.conad.it/ricerca-negozi/conad-city-via-nazionale-208-88050-petrona--006554,,Conad City,Q57543102
+T03401,q8_italia,Q8,,MAGISANO,CZ,88050,IT,,,,Q8,Q1634762
+00PV007834,q8_italia,Q8,,SELLIA MARINA,CZ,88050,IT,,,,Q8,Q1634762
+,visa,,,VALLEFIORITA,CZ,88050,IT,,,,,
+,visa,,,AMARONI,CZ,88050,IT,,,,,
+,visa,,,CARAFFA DI CATANZARO,CZ,88050,IT,,,,,
+,visa,,,SELLIA MARINA,CZ,88050,IT,,,,,
+,visa,,,SIMERI CRICHI,CZ,88050,IT,,,,,
+,visa,,,SOVERIA SIMERI,CZ,88050,IT,,,,,
+,visa,,,PETRONA',CZ,88050,IT,,,,,
+ad8cf2d229e7dfc2e0d90a03bf4f35f2,western_union,ZICCHINELLI SALVATORE,,Amaroni,CATANZARO,88050,IT,+39 0961 913618,https://location.westernunion.com/it/catanzaro/amaroni/ad8cf2d229e7dfc2e0d90a03bf4f35f2,Mo-Sa 07:30-20:00,Western Union,Q861042
+299c71088b2b20f2a40847df2a877e32,western_union,MAMMONE ROSA MARIA,,Vallefiorita,CATANZARO,88050,IT,+39 0961 730843,https://location.westernunion.com/it/catanzaro/vallefiorita/299c71088b2b20f2a40847df2a877e32,Mo-Sa 08:00-20:00,Western Union,Q861042
+1179a9931b96ae56d10c8e9e2a06daa1,western_union,SULLA ALESSANDRO,,Caraffa Di Catanzaro,CATANZARO,88050,IT,+39 0961 953067,https://location.westernunion.com/it/catanzaro/caraffa-di-catanzaro/1179a9931b96ae56d10c8e9e2a06daa1,Mo-Su 06:00-23:30,Western Union,Q861042
+31155b19279a7d0b677bc2c18ee64b8d,western_union,CRITELLI MARIA ANTONIA,,Simeri Crichi,CATANZARO,88050,IT,+39 0961 791238,https://location.westernunion.com/it/catanzaro/simeri-crichi/31155b19279a7d0b677bc2c18ee64b8d,Mo-Sa 05:30-21:00,Western Union,Q861042
+806dab35110f5cc97f24e1669ea71ce2,western_union,GARCEA GIUSEPPE,,Sellia Marina,CATANZARO,88050,IT,+39 0961 287,https://location.westernunion.com/it/catanzaro/sellia-marina/806dab35110f5cc97f24e1669ea71ce2,Mo-Sa 05:30-19:30; Su 05:30-13:00,Western Union,Q861042

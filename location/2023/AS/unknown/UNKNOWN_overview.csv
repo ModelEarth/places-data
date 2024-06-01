@@ -1,11 +1,11 @@
 City,Place Name,Zipcode,Name
-Apia,ford,,unknown,Samoa Motors
-Pago Pago,ford,,unknown,Samoa Motors
-PAGO PAGO,visa,,unknown,unknown
-OTTOVILLE,visa,,unknown,unknown
-FAGATOGO,visa,,unknown,unknown
-LEONE,visa,,unknown,unknown
-SATALA,visa,,unknown,unknown
-TAFUNA,visa,,unknown,unknown
-NUUULI,visa,,unknown,unknown
-FAGAALU,visa,,unknown,unknown
+Apia,ford,unknown,Samoa Motors
+Pago Pago,ford,unknown,Samoa Motors
+PAGO PAGO,visa,unknown,unknown
+OTTOVILLE,visa,unknown,unknown
+FAGATOGO,visa,"=""96799""",unknown
+LEONE,visa,"=""96799""",unknown
+SATALA,visa,"=""96799""",unknown
+TAFUNA,visa,"=""96799""",unknown
+NUUULI,visa,"=""96799""",unknown
+FAGAALU,visa,"=""96799""",unknown

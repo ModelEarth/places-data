@@ -1,19 +1,19 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-FR008226,aldi_nord_fr,ALDI Saint-Flour,,Saint-Flour,Auvergne-Rhône-Alpes,,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-19:30; Su 08:30-12:30,ALDI,Q41171373
-0215t001t1,e_leclerc,Parapharmacie de SAINT-GEORGES,,SAINT GEORGES,Auvergne,,FR,+33 4 71 20 10 00,,Mo-Sa 09:00-19:30, E.Leclerc Parapharmacie,Q1273376
-0215t101t1,e_leclerc,FLOURDIS,,SAINT GEORGES,Auvergne,,FR,+33 4 71 20 10 00,https://e.leclerc/mag/e-leclerc-flourdis,Mo-Sa 09:00-19:30,E.Leclerc,Q1273376
-0215t117t1,e_leclerc,Location,,SAINT GEORGES,Auvergne,,FR,+33 4 71 20 10 00,https://e.leclerc/mag/e-leclerc-flourdis,Mo-Sa 09:00-18:30,E.Leclerc Location,Q1273376
-0215t118t1,e_leclerc,Drive Saint Georges,,SAINT GEORGES,Auvergne,,FR,+33 4 71 20 10 00,https://e.leclerc/mag/e-leclerc-flourdis,Mo-Sa 09:00-19:00,E.Leclerc Drive,Q1273376
-https://local.fedex.com/#1017424764,fedex,,,St Flour,Auvergne,,FR,,https://local.fedex.com/en-fr/st-flour/aurwy,,FedEx,Q459477
-https://local.fedex.com/#1017424550,fedex,,,St Flour,Auvergne,,FR,,https://local.fedex.com/en-fr/st-flour/aurss,,FedEx,Q459477
-988,grand_optical,Opticien SAINT FLOUR Générale d'Optique,,Saint-Georges,Auvergne-Rhône-Alpes,,FR,+33 4 71 23 10 61,,"Mo 14:00-19:00; Tu-Fr 09:30-12:00,14:00-19:00; Sa 09:30-12:00,14:00-18:00",Grand Optical,Q3113677
-995-01788,skoda,AUVERGNE AUTO,,,ARA,,FR,,,,Skoda,Q29637
-,visa,,,MAURS,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,AURILLAC,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,SAINT FLOUR,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,BRIVE LA GAILLARDE,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,TULLE,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,BILLOM,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,MOZAC,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,YZEURE,AUVERGNE-RHONE-ALPES,,FR,,,,,
-2d6f7138fd4e67b228b674bef334ded0,western_union,SAINT FLOUR BP,,Saint Flour,AUVERGNE RHONE ALPES,,FR,(+33) 3631,https://location.westernunion.com/fr/auvergne-rhone-alpes/saint-flour/2d6f7138fd4e67b228b674bef334ded0,Mo 08:30-17:30; Tu 08:30-12:00; We-Fr 08:30-17:30; Sa 08:30-12:00,Western Union,Q861042
+FR008226,aldi_nord_fr,ALDI Saint-Flour,,Saint-Flour,Auvergne-Rhône-Alpes,15100,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-19:30; Su 08:30-12:30,ALDI,Q41171373
+0215t001t1,e_leclerc,Parapharmacie de SAINT-GEORGES,,SAINT GEORGES,Auvergne,15100,FR,+33 4 71 20 10 00,,Mo-Sa 09:00-19:30, E.Leclerc Parapharmacie,Q1273376
+0215t101t1,e_leclerc,FLOURDIS,,SAINT GEORGES,Auvergne,15100,FR,+33 4 71 20 10 00,https://e.leclerc/mag/e-leclerc-flourdis,Mo-Sa 09:00-19:30,E.Leclerc,Q1273376
+0215t117t1,e_leclerc,Location,,SAINT GEORGES,Auvergne,15100,FR,+33 4 71 20 10 00,https://e.leclerc/mag/e-leclerc-flourdis,Mo-Sa 09:00-18:30,E.Leclerc Location,Q1273376
+0215t118t1,e_leclerc,Drive Saint Georges,,SAINT GEORGES,Auvergne,15100,FR,+33 4 71 20 10 00,https://e.leclerc/mag/e-leclerc-flourdis,Mo-Sa 09:00-19:00,E.Leclerc Drive,Q1273376
+https://local.fedex.com/#1017424764,fedex,,,St Flour,Auvergne,15100,FR,,https://local.fedex.com/en-fr/st-flour/aurwy,,FedEx,Q459477
+https://local.fedex.com/#1017424550,fedex,,,St Flour,Auvergne,15100,FR,,https://local.fedex.com/en-fr/st-flour/aurss,,FedEx,Q459477
+988,grand_optical,Opticien SAINT FLOUR Générale d'Optique,,Saint-Georges,Auvergne-Rhône-Alpes,15100,FR,+33 4 71 23 10 61,,"Mo 14:00-19:00; Tu-Fr 09:30-12:00,14:00-19:00; Sa 09:30-12:00,14:00-18:00",Grand Optical,Q3113677
+995-01788,skoda,AUVERGNE AUTO,,,ARA,15100,FR,,,,Skoda,Q29637
+,visa,,,MAURS,AUVERGNE-RHONE-ALPES,15100,FR,,,,,
+,visa,,,AURILLAC,AUVERGNE-RHONE-ALPES,15100,FR,,,,,
+,visa,,,SAINT FLOUR,AUVERGNE-RHONE-ALPES,15100,FR,,,,,
+,visa,,,BRIVE LA GAILLARDE,AUVERGNE-RHONE-ALPES,15100,FR,,,,,
+,visa,,,TULLE,AUVERGNE-RHONE-ALPES,15100,FR,,,,,
+,visa,,,BILLOM,AUVERGNE-RHONE-ALPES,15100,FR,,,,,
+,visa,,,MOZAC,AUVERGNE-RHONE-ALPES,15100,FR,,,,,
+,visa,,,YZEURE,AUVERGNE-RHONE-ALPES,15100,FR,,,,,
+2d6f7138fd4e67b228b674bef334ded0,western_union,SAINT FLOUR BP,,Saint Flour,AUVERGNE RHONE ALPES,15100,FR,(+33) 3631,https://location.westernunion.com/fr/auvergne-rhone-alpes/saint-flour/2d6f7138fd4e67b228b674bef334ded0,Mo 08:30-17:30; Tu 08:30-12:00; We-Fr 08:30-17:30; Sa 08:30-12:00,Western Union,Q861042

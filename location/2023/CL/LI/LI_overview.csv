@@ -1,45 +1,45 @@
 City,Place Name,Zipcode,Name
-Rancagua,ashley_furniture,,unknown,"Ashley Rancagua, LI"
-San Fernando,fedex,,unknown,Centro de Envío FedEx
-Rancagua,fedex,,unknown,Centro de Envío FedEx
-Rancagua,mercedes_benz,,unknown,COMERCIAL KAUFMANN S.A.
-MACHALI,nissan_europe,,unknown,ALAMEDA MACHALI
-RANCAGUA,nissan_europe,,unknown,ALAMEDA RANCAGUA
-SAN FERNANDO,nissan_europe,,unknown,ALAMEDA SAN FERNANDO
-Moztazal,starbucks_ar_cl,,unknown,Monticello
-Rancagua,starbucks_ar_cl,,unknown,Rancagua
-CODEGUA,visa,,unknown,unknown
-MACHALÍ,visa,,unknown,unknown
-MOSTAZAL,visa,,unknown,unknown
-GRANEROS,visa,,unknown,unknown
-RANCAGUA,visa,,unknown,unknown
-OLIVAR,visa,,unknown,unknown
-REQUÍNOA,visa,,unknown,unknown
-DOÑIHUE,visa,,unknown,unknown
-RENGO,visa,,unknown,unknown
-COINCO,visa,,unknown,unknown
-QUINTA DE TILCOCO,visa,,unknown,unknown
-MALLOA,visa,,unknown,unknown
-SAN FERNANDO,visa,,unknown,unknown
-COLTAUCO,visa,,unknown,unknown
-SAN VICENTE,visa,,unknown,unknown
-CHIMBARONGO,visa,,unknown,unknown
-PEUMO,visa,,unknown,unknown
-PLACILLA,visa,,unknown,unknown
-NANCAGUA,visa,,unknown,unknown
-PICHIDEGUA,visa,,unknown,unknown
-LAS CABRAS,visa,,unknown,unknown
-CHEPICA,visa,,unknown,unknown
-SANTA CRUZ,visa,,unknown,unknown
-PERALILLO,visa,,unknown,unknown
-LA ESTRELLA,visa,,unknown,unknown
-MARCHIGUE,visa,,unknown,unknown
-NAVIDAD,visa,,unknown,unknown
-LITUECHE,visa,,unknown,unknown
-LOLOL,visa,,unknown,unknown
-PAREDONES,visa,,unknown,unknown
-PICHILEMU,visa,,unknown,unknown
-Rancagua,western_union,,unknown,GABY GUILLAUME
-Paredones,western_union,,unknown,CHILEXPRESS SA
-Lolol,western_union,,unknown,AE LOLOL
-Porvenir,western_union,,unknown,AE PORVENIR JOHN WILLIAMS
+Rancagua,ashley_furniture,"=""2821388""","Ashley Rancagua, LI"
+San Fernando,fedex,unknown,Centro de Envío FedEx
+Rancagua,fedex,unknown,Centro de Envío FedEx
+Rancagua,mercedes_benz,"=""-""",COMERCIAL KAUFMANN S.A.
+MACHALI,nissan_europe,unknown,ALAMEDA MACHALI
+RANCAGUA,nissan_europe,unknown,ALAMEDA RANCAGUA
+SAN FERNANDO,nissan_europe,unknown,ALAMEDA SAN FERNANDO
+Moztazal,starbucks_ar_cl,"=""2890000""",Monticello
+Rancagua,starbucks_ar_cl,"=""2820000""",Rancagua
+CODEGUA,visa,"=""2900000""",unknown
+MACHALÍ,visa,"=""2910000""",unknown
+MOSTAZAL,visa,"=""2890000""",unknown
+GRANEROS,visa,"=""2880000""",unknown
+RANCAGUA,visa,"=""2820000""",unknown
+OLIVAR,visa,"=""2920000""",unknown
+REQUÍNOA,visa,"=""2930000""",unknown
+DOÑIHUE,visa,"=""3020000""",unknown
+RENGO,visa,"=""2940000""",unknown
+COINCO,visa,"=""3010000""",unknown
+QUINTA DE TILCOCO,visa,"=""2960000""",unknown
+MALLOA,visa,"=""2950000""",unknown
+SAN FERNANDO,visa,"=""3070000""",unknown
+COLTAUCO,visa,"=""3000000""",unknown
+SAN VICENTE,visa,"=""2970000""",unknown
+CHIMBARONGO,visa,"=""3090000""",unknown
+PEUMO,visa,"=""2990000""",unknown
+PLACILLA,visa,"=""3100000""",unknown
+NANCAGUA,visa,"=""3110000""",unknown
+PICHIDEGUA,visa,"=""2980000""",unknown
+LAS CABRAS,visa,"=""3030000""",unknown
+CHEPICA,visa,"=""3120000""",unknown
+SANTA CRUZ,visa,"=""3130000""",unknown
+PERALILLO,visa,"=""3170000""",unknown
+LA ESTRELLA,visa,"=""3250000""",unknown
+MARCHIGUE,visa,"=""3260000""",unknown
+NAVIDAD,visa,"=""3230000""",unknown
+LITUECHE,visa,"=""3240000""",unknown
+LOLOL,visa,"=""3140000""",unknown
+PAREDONES,visa,"=""3270000""",unknown
+PICHILEMU,visa,"=""3220000""",unknown
+Rancagua,western_union,unknown,GABY GUILLAUME
+Paredones,western_union,unknown,CHILEXPRESS SA
+Lolol,western_union,unknown,AE LOLOL
+Porvenir,western_union,unknown,AE PORVENIR JOHN WILLIAMS

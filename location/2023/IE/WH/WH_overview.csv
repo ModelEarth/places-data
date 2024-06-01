@@ -1,14 +1,14 @@
 City,Place Name,Zipcode,Name
-unknown,aldi_sud_ie,,unknown,"ALDI Golden Island, Athlone"
-unknown,allied_irish_banks_ie,,unknown,AIB Bank - Athlone
-unknown,inver,Monilea Mullingar Westmeath,unknown,Inver Whelan Oil
-Mullingar,lidl_ie,,unknown,Mullingar
-Athlone,lidl_ie,,unknown,Athlone
-Westmeath,maxol_ie,,unknown,Maxol Service Station Mullingar
-Moate,mercedes_benz,,unknown,KINAHAN COMMERCIALS LIMITED
-unknown,skoda,,unknown,Mullingar Autos
-Athlone Westmeath,subway,,unknown,Subway Texaco Gas/C-Store
-Mullingar,subway,,unknown,Subway
-ATHLONE,visa,,unknown,unknown
-MULLINGAR,visa,,unknown,unknown
-Athlone,western_union,,unknown,RECHARGE
+unknown,aldi_sud_ie,"=""N37 FC04""","ALDI Golden Island, Athlone"
+unknown,allied_irish_banks_ie,unknown,AIB Bank - Athlone
+unknown,inver,unknown,Inver Whelan Oil
+Mullingar,lidl_ie,"=""N91 C7NH""",Mullingar
+Athlone,lidl_ie,"=""N37 NN92""",Athlone
+Westmeath,maxol_ie,"=""N91N5HW""",Maxol Service Station Mullingar
+Moate,mercedes_benz,"=""N37W725""",KINAHAN COMMERCIALS LIMITED
+unknown,skoda,"=""N91 P651""",Mullingar Autos
+Athlone Westmeath,subway,"=""N37 W3X6""",Subway Texaco Gas/C-Store
+Mullingar,subway,"=""N91 AW20""",Subway
+ATHLONE,visa,unknown,unknown
+MULLINGAR,visa,unknown,unknown
+Athlone,western_union,"=""N37KF80""",RECHARGE

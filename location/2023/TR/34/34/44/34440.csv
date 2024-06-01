@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-TR475551,adidas,"adidas Brand Center Istanbul, Istiklal Caddesi",,İstanbul,34,,TR,+90 212 251 95 39,https://www.adidas.co.uk/storefront/TR475551-i̇stanbul-i̇stiklal-caddesi-59-adidas-brand-center-istanbul-istiklal-caddesi,,Adidas,Q3895
-10048840,shell,PİYALEPAŞA.,,BEYOĞLU İSTANBUL,Istanbul,,TR,+90 212 256 81 48,https://find.shell.com/tr/fuel/10048840-piyalepasa,24/7,Shell,Q110716465
-1030811,starbucks_eu,Dolapdere,"Kurtulus Deresi Caddesi, 34440 Istanbul",Istanbul,Istanbul,,TR,,,,Starbucks,Q37158
+TR475551,adidas,"adidas Brand Center Istanbul, Istiklal Caddesi",,İstanbul,34,34440,TR,+90 212 251 95 39,https://www.adidas.co.uk/storefront/TR475551-i̇stanbul-i̇stiklal-caddesi-59-adidas-brand-center-istanbul-istiklal-caddesi,,Adidas,Q3895
+10048840,shell,PİYALEPAŞA.,,BEYOĞLU İSTANBUL,Istanbul,34440,TR,+90 212 256 81 48,https://find.shell.com/tr/fuel/10048840-piyalepasa,24/7,Shell,Q110716465
+1030811,starbucks_eu,Dolapdere,"Kurtulus Deresi Caddesi, 34440 Istanbul",Istanbul,Istanbul,34440,TR,,,,Starbucks,Q37158

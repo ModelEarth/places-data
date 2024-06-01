@@ -1,28 +1,32 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-168131,bluerhino,Dandy Mini Mart #013,,Dundee,NY,,US,+1 607-243-5150,,,Blue Rhino,Q65681213
-207182,bluerhino,Family Dollar #12662,,Dundee,NY,,US,+1 315-690-0794,,,Blue Rhino,Q65681213
-75652,citi,ATM ServU Federal Credit Union,,Dundee,NY,,US,,,,Citibank,Q857063
-32662,family_dollar_us,FAMILY DOLLAR #12662,,Dundee,NY,,US,+1 607-252-5109,https://www.familydollar.com/locations/ny/dundee/32662/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
-105,mightyflame,QUIK SHOPPE #109,,DUNDEE,NY,,US,+1 607-243-8551,,,Mighty Flame,
-0059590000,sunoco_us,Sunoco,,DUNDEE,NY,,US,+1 607-243-5150,,Mo-Su 06:00-22:00,Sunoco,Q1423218
-1361455,usps,DUNDEE,,DUNDEE,NY,,US,+1 607-243-8515,,Mo-Fr 09:00-17:00; Sa 09:00-12:00,United States Postal Service,Q668687
-1483700001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,26 MAIN ST,DUNDEE,NY,,US,,,,United States Postal Service,Q668687
-1483700006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,26 MAIN ST,DUNDEE,NY,,US,,,,United States Postal Service,Q668687
-1483700008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,26 MAIN ST,DUNDEE,NY,,US,,,,United States Postal Service,Q668687
-,visa,,,DUNDEE,NY,,US,,,,,
-,visa,,,DUNDEE,NY,,US,,,,,
-,visa,,,DUNDEE,NY,,US,,,,,
-,visa,,,DUNDEE,NY,,US,,,,,
-,visa,,,DUNDEE,NY,,US,,,,,
-,visa,,,DUNDEE,NY,,US,,,,,
-,visa,,,DUNDEE,NY,,US,,,,,
-,visa,,,DUNDEE,NY,,US,,,,,
-,visa,,,DUNDEE,NY,,US,,,,,
-,visa,,,DUNDEE,NY,,US,,,,,
-,visa,,,DUNDEE,NY,,US,,,,,
-,visa,,,DUNDEE,NY,,US,,,,,
-,visa,,,DUNDEE,NY,,US,,,,,
-,visa,,,DUNDEE,NY,,US,,,,,
-,visa,,,DUNDEE,NY,,US,,,,,
-,visa,,,DUNDEE,NY,,US,,,,,
-,visa,,,DUNDEE,NY,,US,,,,,
+168131,bluerhino,Dandy Mini Mart #013,,Dundee,NY,14837,US,+1 607-243-5150,,,Blue Rhino,Q65681213
+207182,bluerhino,Family Dollar #12662,,Dundee,NY,14837,US,+1 315-690-0794,,,Blue Rhino,Q65681213
+75652,citi,ATM ServU Federal Credit Union,,Dundee,NY,14837,US,,,,Citibank,Q857063
+21908,dollar_general,Dollar General,,Dundee,NY,14837,US,+1 607-678-6132,https://www.dollargeneral.com/store-directory/ny/dundee/21908,Mo-Su 08:00-22:00,Dollar General,Q145168
+10301,dollar_general,Dollar General,,Dundee,NY,14837,US,+1 607-678-6126,https://www.dollargeneral.com/store-directory/ny/dundee/10301,Mo-Su 08:00-22:00,Dollar General,Q145168
+32662,family_dollar_us,FAMILY DOLLAR #12662,,Dundee,NY,14837,US,+1 607-252-5109,https://www.familydollar.com/locations/ny/dundee/32662/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+105,mightyflame,QUIK SHOPPE #109,,DUNDEE,NY,14837,US,+1 607-243-8551,,,Mighty Flame,
+0059590000,sunoco_us,Sunoco,,DUNDEE,NY,14837,US,+1 607-243-5150,,Mo-Su 06:00-22:00,Sunoco,Q1423218
+1361455,usps,DUNDEE,,DUNDEE,NY,14837,US,+1 607-243-8515,,Mo-Fr 09:00-17:00; Sa 09:00-12:00,United States Postal Service,Q668687
+1483700001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,26 MAIN ST,DUNDEE,NY,14837,US,,,,United States Postal Service,Q668687
+1483700006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,26 MAIN ST,DUNDEE,NY,14837,US,,,,United States Postal Service,Q668687
+1483700008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,26 MAIN ST,DUNDEE,NY,14837,US,,,,United States Postal Service,Q668687
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+,visa,,,DUNDEE,NY,14837,US,,,,,
+b0b48b15f8557d5a85db2070e556bdad,western_union,DOLLAR GENERAL #10301,,Dundee,NY,14837,US,+1 607-678-6126,https://location.westernunion.com/us/ny/dundee/b0b48b15f8557d5a85db2070e556bdad,Mo-Su 08:00-22:00,Western Union,Q861042

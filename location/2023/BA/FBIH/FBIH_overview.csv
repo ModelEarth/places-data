@@ -1,7 +1,7 @@
 City,Place Name,Zipcode,Name
-LJUBUSKI,visa,,unknown,unknown
-MOSTAR,visa,,unknown,unknown
-SARAJEVO,visa,,unknown,unknown
-KLJUC,visa,,unknown,unknown
-SANSKI MOST,visa,,unknown,unknown
-TUZLA,visa,,unknown,unknown
+LJUBUSKI,visa,"=""88320""",unknown
+MOSTAR,visa,"=""88000""",unknown
+SARAJEVO,visa,"=""71000""",unknown
+KLJUC,visa,"=""79280""",unknown
+SANSKI MOST,visa,"=""79260""",unknown
+TUZLA,visa,"=""75000""",unknown

@@ -1,9 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-41,agnvet_au,Lake Cargelligo,"9 Foster Street, Lake Cargelligo NSW 2672, Australia",Lake Cargelligo,New South Wales,,AU,+61 2 6898 1205,,,AGnVET,Q119263284
-250317_PO,australia_post_au,LAKE CARGELLIGO LPO,,LAKE CARGELLIGO,NSW,,AU,+61 2 6898 1007,,,Australia Post,Q1142936
-RED0005578,australia_post_au,,,LAKE CARGELLIGO,NSW,,AU,,,,Australia Post,Q1142936
-246298,commonwealth_bank_au,Lake Cargelligo,,Lake Cargelligo,NSW,,AU,,,,Commonwealth Bank,Q285328
-6100104,exxonmobil,Mobil Lake Cargelligo,,Lake Cargelligo,NSW,,AU,+61 2 6868 4604,https://www.mobil.com.au/en-au/find-station/mobil-lakecargelligo-nsw-lakecargelligo-6100104,Mo-Su 06:00-20:00,Mobil,Q109676002
-10111038,shell,SHELL LAKE CARGELLIGO,,LAKE CARGELLIGO,NSW,,AU,+61 2 6898 1322,https://find.shell.com/au/fuel/10111038-shell-lake-cargelligo,,Shell,Q110716465
-,visa,,,LAKE CARGELLIGO,NSW,,AU,,,,,
-,visa,,,LAKE CARGELLIGO,NEW SOUTH WALES,,AU,,,,,
+41,agnvet_au,Lake Cargelligo,"9 Foster Street, Lake Cargelligo NSW 2672, Australia",Lake Cargelligo,New South Wales,2672,AU,+61 2 6898 1205,,,AGnVET,Q119263284
+250317_PO,australia_post_au,LAKE CARGELLIGO LPO,,LAKE CARGELLIGO,NSW,2672,AU,+61 2 6898 1007,,,Australia Post,Q1142936
+RED0005578,australia_post_au,,,LAKE CARGELLIGO,NSW,2672,AU,,,,Australia Post,Q1142936
+246298,commonwealth_bank_au,Lake Cargelligo,,Lake Cargelligo,NSW,2672,AU,,,,Commonwealth Bank,Q285328
+6100104,exxonmobil,Mobil Lake Cargelligo,,Lake Cargelligo,NSW,2672,AU,+61 2 6868 4604,https://www.mobil.com.au/en-au/find-station/mobil-lakecargelligo-nsw-lakecargelligo-6100104,Mo-Su 06:00-20:00,Mobil,Q109676002
+10111038,shell,SHELL LAKE CARGELLIGO,,LAKE CARGELLIGO,NSW,2672,AU,+61 2 6898 1322,https://find.shell.com/au/fuel/10111038-shell-lake-cargelligo,,Shell,Q110716465
+,visa,,,LAKE CARGELLIGO,NSW,2672,AU,,,,,
+,visa,,,LAKE CARGELLIGO,NEW SOUTH WALES,2672,AU,,,,,

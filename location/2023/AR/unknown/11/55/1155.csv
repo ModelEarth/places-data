@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-AR_10084729,shell,UPAT S.A.,,CAPITAL FEDERAL,,,AR,43070304,https://find.shell.com/ar/fuel/AR_10084729-upat-s-a,24/7,Shell,Q110716465
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
+bike_buenosaires:153,gbfs,153 - JUAN MANUEL DE BLANES,,,,1155,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+AR_10084729,shell,UPAT S.A.,,CAPITAL FEDERAL,,1155,AR,43070304,https://find.shell.com/ar/fuel/AR_10084729-upat-s-a,24/7,Shell,Q110716465
+,visa,,,CAPITAL FEDERAL,,1155,AR,,,,,
+,visa,,,CAPITAL FEDERAL,,1155,AR,,,,,

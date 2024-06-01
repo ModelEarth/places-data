@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-27122,burgerking,Burger King,,Neuchatel,Neuchatel,,CH,+41 32 721 07 29,,Mo-Su 11:00-00:00,Burger King,Q177054
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
-,visa,,,NEUCHÂTEL,NE,,CH,,,,,
-,visa,,,NEUCHATEL,NE,,CH,,,,,
+27122,burgerking,Burger King,,Neuchatel,Neuchatel,2001,CH,+41 32 721 07 29,,Mo-Su 11:00-00:00,Burger King,Q177054
+,visa,,,NEUCHATEL,NE,2001,CH,,,,,
+,visa,,,NEUCHATEL,NE,2001,CH,,,,,
+,visa,,,NEUCHÂTEL,NE,2001,CH,,,,,
+,visa,,,NEUCHATEL,NE,2001,CH,,,,,

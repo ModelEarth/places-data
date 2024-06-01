@@ -1,17 +1,17 @@
 City,Place Name,Zipcode,Name
-9490 Vaduz,deloitte,,unknown,Deloitte - Vaduz
-Schaan,denner_ch,,unknown,Denner
-Triesen,denner_ch,,unknown,Denner
-Eschen,denner_ch,,unknown,Denner
-Triesenberg,denner_ch,,unknown,Denner
-Vaduz,ernst_young,Am Schrägen Weg 19,unknown,EY
-unknown,gbfs,,unknown,"Vaduz, Studierendenheim"
-VADUZ,longchamp,,unknown,Huber World Of Beauty - Longchamp
-Eschen,migros_ch,,unknown,Migros Partner
-Ruggell,migros_ch,,unknown,Migros Partner
-Balzers,migros_ch,,unknown,Migros Partner
-Schaan,migros_ch,,unknown,Migros
-Triesen,migros_ch,,unknown,Migros
-Vaduz,neuroth,Heiligkreuz 49 9490 Vaduz LI,unknown,Neuroth
-Vaduz,subway,,unknown,Subway
-Schaan,valora,,unknown,k kiosk
+9490 Vaduz,deloitte,unknown,Deloitte - Vaduz
+Schaan,denner_ch,"=""9494""",Denner
+Triesen,denner_ch,"=""9495""",Denner
+Eschen,denner_ch,"=""9492""",Denner
+Triesenberg,denner_ch,"=""9497""",Denner
+Vaduz,ernst_young,"=""9490""",EY
+unknown,gbfs,unknown,"Vaduz, Studierendenheim"
+VADUZ,longchamp,"=""9490""",Huber World Of Beauty - Longchamp
+Eschen,migros_ch,"=""9492""",Migros Partner
+Ruggell,migros_ch,"=""9491""",Migros Partner
+Balzers,migros_ch,"=""9496""",Migros Partner
+Schaan,migros_ch,"=""9494""",Migros
+Triesen,migros_ch,"=""9495""",Migros
+Vaduz,neuroth,"=""9490""",Neuroth
+Vaduz,subway,"=""9490""",Subway
+Schaan,valora,"=""9494""",k kiosk

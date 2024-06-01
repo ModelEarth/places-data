@@ -1,23 +1,29 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-102014,allsups_yesway_us,Allsup's,,Dublin,TX,,US,+1 254-445-2731,,24/7,Allsup's,Q4733292
-190561,bluerhino,Family Dollar  #12240,,Dublin,TX,,US,+1 254-335-0029,,,Blue Rhino,Q65681213
-219705,bluerhino,Dollar General #24062,,DUBLIN,TX,,US,+1 254-335-0188,,,Blue Rhino,Q65681213
-193383,bluerhino,Brookshire Brothers #95,,Dublin,TX,,US,+1 254-445-3229,,,Blue Rhino,Q65681213
-32240,family_dollar_us,FAMILY DOLLAR #12240,,Dublin,TX,,US,+1 254-335-0029,https://www.familydollar.com/locations/tx/dublin/32240/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
-1361373,usps,DUBLIN,,DUBLIN,TX,,US,+1 254-454-7000,,Mo-Fr 08:30-16:30,United States Postal Service,Q668687
-7644600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,222 N PATRICK ST,DUBLIN,TX,,US,,,,United States Postal Service,Q668687
-7644600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,100 PECAN ST,DUBLIN,TX,,US,,,,United States Postal Service,Q668687
-7644600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,222 N PATRICK ST,DUBLIN,TX,,US,,,,United States Postal Service,Q668687
-7644600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,222 N PATRICK ST,DUBLIN,TX,,US,,,,United States Postal Service,Q668687
-0000026897,valero,BIG's #105,,Dublin,TX,,US,+1 254-445-3533,https://locations.valero.com/en-us/LocationDetails/Index/505-EAST-BLACKJACK-STREET/0000026897,,Valero,Q1283291
-,visa,,,DUBLIN,TX,,US,,,,,
-,visa,,,DUBLIN,TX,,US,,,,,
-,visa,,,DUBLIN,TX,,US,,,,,
-,visa,,,DUBLIN,TX,,US,,,,,
-,visa,,,DUBLIN,TX,,US,,,,,
-,visa,,,DUBLIN,TX,,US,,,,,
-,visa,,,DUBLIN,TX,,US,,,,,
-,visa,,,DUBLIN,TX,,US,,,,,
-,visa,,,DUBLIN,TX,,US,,,,,
-,visa,,,DUBLIN,TX,,US,,,,,
-,visa,,,DUBLIN,TX,,US,,,,,
+102014,allsups_yesway_us,Allsup's,,Dublin,TX,76446,US,+1 254-445-2731,,24/7,Allsup's,Q4733292
+190561,bluerhino,Family Dollar  #12240,,Dublin,TX,76446,US,+1 254-335-0029,,,Blue Rhino,Q65681213
+219705,bluerhino,Dollar General #24062,,DUBLIN,TX,76446,US,+1 254-335-0188,,,Blue Rhino,Q65681213
+193383,bluerhino,Brookshire Brothers #95,,Dublin,TX,76446,US,+1 254-445-3229,,,Blue Rhino,Q65681213
+385398,chevron,Texaco Station #385398,2201 US HWY 377,DUBLIN,TX,76446,US,,,,Chevron,Q319642
+7cc74098-24a5-4ec6-922e-ccd71be44308,dairy_queen_us,803 N Patrick St,,Dublin,TX,76446,US,+1 254-445-3610,https://www.dairyqueen.com/locations/tx/dublin/803-n-patrick-st/3802,,DQ Grill & Chill,Q1141226
+24062,dollar_general,Dollar General,,Dublin,TX,76446,US,+1 254-335-0188,https://www.dollargeneral.com/store-directory/tx/dublin/24062,Mo-Su 08:00-22:00,Dollar General,Q145168
+32240,family_dollar_us,FAMILY DOLLAR #12240,,Dublin,TX,76446,US,+1 254-335-0029,https://www.familydollar.com/locations/tx/dublin/32240/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+1361373,usps,DUBLIN,,DUBLIN,TX,76446,US,+1 254-454-7000,,Mo-Fr 08:30-16:30,United States Postal Service,Q668687
+7644600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,222 N PATRICK ST,DUBLIN,TX,76446,US,,,,United States Postal Service,Q668687
+7644600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,100 PECAN ST,DUBLIN,TX,76446,US,,,,United States Postal Service,Q668687
+7644600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,222 N PATRICK ST,DUBLIN,TX,76446,US,,,,United States Postal Service,Q668687
+7644600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,222 N PATRICK ST,DUBLIN,TX,76446,US,,,,United States Postal Service,Q668687
+0000012626,valero,"Dublin Stop, Inc.",,Dublin,TX,76446,US,+1 254-445-0265,https://locations.valero.com/en-us/LocationDetails/Index/720-N-PATRICK-STREET/0000012626,,Valero,Q1283291
+0000026897,valero,BIG's #105,,Dublin,TX,76446,US,+1 254-445-3533,https://locations.valero.com/en-us/LocationDetails/Index/505-EAST-BLACKJACK-STREET/0000026897,,Valero,Q1283291
+,visa,,,DUBLIN,TX,76446,US,,,,,
+,visa,,,DUBLIN,TX,76446,US,,,,,
+,visa,,,DUBLIN,TX,76446,US,,,,,
+,visa,,,DUBLIN,TX,76446,US,,,,,
+,visa,,,DUBLIN,TX,76446,US,,,,,
+,visa,,,DUBLIN,TX,76446,US,,,,,
+,visa,,,DUBLIN,TX,76446,US,,,,,
+,visa,,,DUBLIN,TX,76446,US,,,,,
+,visa,,,DUBLIN,TX,76446,US,,,,,
+,visa,,,DUBLIN,TX,76446,US,,,,,
+,visa,,,DUBLIN,TX,76446,US,,,,,
+,visa,,,DUBLIN,TX,76446,US,,,,,
+edbb13c980de87353a803bed7e473049,western_union,BROOKSHIRE BROTHERS #95,,Dublin,TX,76446,US,+1 254-445-3229,https://location.westernunion.com/us/tx/dublin/edbb13c980de87353a803bed7e473049,Mo-Su 08:00-20:00,Western Union,Q861042

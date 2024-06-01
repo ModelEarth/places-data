@@ -1,65 +1,65 @@
 City,Place Name,Zipcode,Name
-Flint,asda_gb,,unknown,Asda
-Mold,benchmarx_gb,,unknown,Benchmarx
-Flint,b_and_m,,unknown,B&M Flint (726) Store with Garden Centre
-Mold,b_and_m,,unknown,B&M Mold (691) Home Store with Garden Centre
-Market Rasen,cooplands_gb,2-3 Market Place,unknown,Market Rasen
-Boston,cooplands_gb,9 Strait Bargate,unknown,Boston &#8211; Bargate
-Skegness,cooplands_gb,82 Lumley Road,unknown,Skegness
-Mablethorpe,cooplands_gb,46 High Street,unknown,Mablethorpe
-Mold,costcutter_gb,,unknown,Costcutter
-Consett,iceland_foods,,unknown,Iceland
-Holywell,j_d_wetherspoon,9–11 High Street Holywell Flintshire CH8 7LA,unknown,The Market Cross
-Mold,j_d_wetherspoon,8–8a Wrexham Street Mold Flintshire CH7 1ES,unknown,The Gold Cape
-Shotton,j_d_wetherspoon,2–4 Chester Road West Shotton Flintshire CH5 1BX,unknown,The Central Hotel
-Flint,londis_gb,,unknown,Londis Coleshill Filling Station
-Flint,marstons_plc,Church Street Flint Flintshire CH6 5AE,unknown,George & Dragon
-Buckley,marstons_plc,153 Mold Road Elizabeth McEvoy) Buckley Flintshire CH7 2NH,unknown,Blue Anchor
-Ruthin,marstons_plc,4 Clwyd Street Ruthin Flintshire LL15 1HW,unknown,Boars Head
-Mold,marstons_plc,15 Wrexham Street Mold Flintshire CH7 1ET,unknown,Red Lion Inn
-Deeside,morrisons_gb,,unknown,Morrisons Daily Connahs Quay Red Hall
-Flintshire,pizza_hut_gb,,unknown,Pizza Hut Queensferry
-Grantham,premier_gb,,unknown,Premier Great Gonerby
-Deeside,premier_gb,,unknown,Premier Shotton Lane Stores
-Nettleham,premier_gb,,unknown,Premier Nettleham Convenience Stores
-Boston,premier_gb,,unknown,Premier Keshco Junior Convenience Store
-Holywell,premier_gb,,unknown,Premier Holway Convenience
-Flint,premier_gb,,unknown,Premier Centre Point Convenience Store
-Cleethorpes,premier_gb,,unknown,Premier Cambridge Street Stores
-Scunthorpe,premier_gb,,unknown,Premier Sarma Retail
-Spalding,premier_gb,,unknown,Premier Glenside Stores
-Stamford,premier_gb,,unknown,Premier Casterton Convenience Store
-Grimsby,premier_gb,,unknown,Premier Nuns Corner
-Mablethorpe,premier_gb,,unknown,Premier Greenfield Stores
-Wragby,premier_gb,,unknown,Premier Dhindsa Premier Store
-Sturton By Stow,premier_gb,,unknown,Premier Sturton Village Store
-Flint,rowlands_pharmacy_gb,,unknown,Rowlands Pharmacy Flint
-Deeside,rowlands_pharmacy_gb,,unknown,Rowlands Pharmacy Connah's Quay
-Queensferry,rowlands_pharmacy_gb,,unknown,Rowlands Pharmacy Queensferry
-Holywell,rowlands_pharmacy_gb,,unknown,Rowlands Pharmacy Halkyn Road
-Buckley,rowlands_pharmacy_gb,,unknown,Rowlands Pharmacy Buckley
-Deeside,screwfix_gb,,unknown,Screwfix Deeside
-unknown,shoezone_gb,,unknown,Shoe Zone
-Broughton,specsavers,,unknown,Broughton
-Mold,specsavers,,unknown,Mold
-Flint,specsavers,,unknown,Flint
-Queensferry,the_range,,unknown,The Range: Queensferry
-MARKET DEEPING,visa,,unknown,unknown
-BOSTON,visa,,unknown,unknown
-SKEGNESS,visa,,unknown,unknown
-"CHAPEL ST LEONARDS, SKEGNESS",visa,,unknown,unknown
-MOLD,visa,,unknown,unknown
-SALTNEY,visa,,unknown,unknown
-DEESIDE,visa,,unknown,unknown
-CONNAH'S QUAY,visa,,unknown,unknown
-HOLYWELL,visa,,unknown,unknown
-Buckley,voyagecare,,unknown,Community support in Buckley
-Buckley,western_union,,unknown,BUCKLEY POST OFFICE
-Deeside,western_union,,unknown,ASTON POST OFFICE
-Mold,western_union,,unknown,MOLD POST OFFICE
-Flint,western_union,,unknown,FLINT POST OFFICE
-Holywell,western_union,,unknown,HOLYWELL POST OFFICE
-Chester,whsmith,,unknown,"WHSmith, Broughton Park, Chester"
-Mold,whsmith,,unknown,"WHSmith, High Street, Mold"
-THIRSK,williamhill_gb,,unknown,William Hill
-FLINT,williamhill_gb,,unknown,William Hill
+Flint,asda_gb,"=""CH6 5BG""",Asda
+Mold,benchmarx_gb,"=""CH7 1NZ""",Benchmarx
+Flint,b_and_m,"=""CH6 5GB""",B&M Flint (726) Store with Garden Centre
+Mold,b_and_m,"=""CH7 1UE""",B&M Mold (691) Home Store with Garden Centre
+Market Rasen,cooplands_gb,"=""LN8 3HJ""",Market Rasen
+Boston,cooplands_gb,"=""PE21 6EE""",Boston &#8211; Bargate
+Skegness,cooplands_gb,"=""PE25 3ND""",Skegness
+Mablethorpe,cooplands_gb,"=""LN12 1AD""",Mablethorpe
+Mold,costcutter_gb,"=""CH7 1BH""",Costcutter
+Consett,iceland_foods,"=""DH8 5JU""",Iceland
+Holywell,j_d_wetherspoon,"=""CH8 7LA""",The Market Cross
+Mold,j_d_wetherspoon,"=""CH7 1ES""",The Gold Cape
+Shotton,j_d_wetherspoon,"=""CH5 1BX""",The Central Hotel
+Flint,londis_gb,"=""CH6 5RR""",Londis Coleshill Filling Station
+Flint,marstons_plc,"=""CH6 5AE""",George & Dragon
+Buckley,marstons_plc,"=""CH7 2NH""",Blue Anchor
+Ruthin,marstons_plc,"=""LL15 1HW""",Boars Head
+Mold,marstons_plc,"=""CH7 1ET""",Red Lion Inn
+Deeside,morrisons_gb,"=""CH5 4TS""",Morrisons Daily Connahs Quay Red Hall
+Flintshire,pizza_hut_gb,"=""CH5 1SA""",Pizza Hut Queensferry
+Grantham,premier_gb,"=""NG31 8JP""",Premier Great Gonerby
+Deeside,premier_gb,"=""CH5 1QW""",Premier Shotton Lane Stores
+Nettleham,premier_gb,"=""LN2 2RS""",Premier Nettleham Convenience Stores
+Boston,premier_gb,"=""PE21 0PD""",Premier Keshco Junior Convenience Store
+Holywell,premier_gb,"=""CH8 7NH""",Premier Holway Convenience
+Flint,premier_gb,"=""CH6 5LG""",Premier Centre Point Convenience Store
+Cleethorpes,premier_gb,"=""DN35 8HD""",Premier Cambridge Street Stores
+Scunthorpe,premier_gb,"=""DN15 8NY""",Premier Sarma Retail
+Spalding,premier_gb,"=""PE11 4DG""",Premier Glenside Stores
+Stamford,premier_gb,"=""PE9 1BE""",Premier Casterton Convenience Store
+Grimsby,premier_gb,"=""DN34 5BG""",Premier Nuns Corner
+Mablethorpe,premier_gb,"=""LN12 2PU""",Premier Greenfield Stores
+Wragby,premier_gb,"=""LN8 5QY""",Premier Dhindsa Premier Store
+Sturton By Stow,premier_gb,"=""LN1 2BP""",Premier Sturton Village Store
+Flint,rowlands_pharmacy_gb,"=""CH6 5UZ""",Rowlands Pharmacy Flint
+Deeside,rowlands_pharmacy_gb,"=""CH5 4TS""",Rowlands Pharmacy Connah's Quay
+Queensferry,rowlands_pharmacy_gb,"=""CH5 1SU""",Rowlands Pharmacy Queensferry
+Holywell,rowlands_pharmacy_gb,"=""CH8 7GA""",Rowlands Pharmacy Halkyn Road
+Buckley,rowlands_pharmacy_gb,"=""CH7 2EF""",Rowlands Pharmacy Buckley
+Deeside,screwfix_gb,"=""CH5 2DW""",Screwfix Deeside
+unknown,shoezone_gb,"=""LN11 9JQ""",Shoe Zone
+Broughton,specsavers,"=""CH4 0DE""",Broughton
+Mold,specsavers,"=""CH7 1AZ""",Mold
+Flint,specsavers,"=""CH6 5AD""",Flint
+Queensferry,the_range,"=""CH5 1JJ""",The Range: Queensferry
+MARKET DEEPING,visa,"=""PE6 8HT""",unknown
+BOSTON,visa,"=""PE21 6LU""",unknown
+SKEGNESS,visa,"=""PE25 3LY""",unknown
+"CHAPEL ST LEONARDS, SKEGNESS",visa,"=""PE24 5TR""",unknown
+MOLD,visa,"=""CH7 1UB""",unknown
+SALTNEY,visa,"=""CH4 8RH""",unknown
+DEESIDE,visa,"=""CH5 1QW""",unknown
+CONNAH'S QUAY,visa,"=""CH5 4DD""",unknown
+HOLYWELL,visa,"=""CH8 9JN""",unknown
+Buckley,voyagecare,"=""CH7 3AY""",Community support in Buckley
+Buckley,western_union,"=""CH7 2ED""",BUCKLEY POST OFFICE
+Deeside,western_union,"=""CH5 1LR""",ASTON POST OFFICE
+Mold,western_union,"=""CH7 1AA""",MOLD POST OFFICE
+Flint,western_union,"=""CH6 5AD""",FLINT POST OFFICE
+Holywell,western_union,"=""CH8 7AA""",HOLYWELL POST OFFICE
+Chester,whsmith,"=""CH4 0BY""","WHSmith, Broughton Park, Chester"
+Mold,whsmith,"=""CH7 1AZ""","WHSmith, High Street, Mold"
+THIRSK,williamhill_gb,"=""YO7 1EY""",William Hill
+FLINT,williamhill_gb,"=""CH6 5NR""",William Hill

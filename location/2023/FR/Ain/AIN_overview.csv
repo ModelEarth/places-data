@@ -1,35 +1,35 @@
 City,Place Name,Zipcode,Name
-DAGNEUX,shell,,unknown,DAGNEUX A42
-MIONNAY,shell,,unknown,MIONNAY OUEST A46 ST GALMIER
-VALSERHONE,visa,,unknown,unknown
-LOYETTES,visa,,unknown,unknown
-MIRIBEL,visa,,unknown,unknown
-BELLEY,visa,,unknown,unknown
-BEYNOST,visa,,unknown,unknown
-MONTLUEL,visa,,unknown,unknown
-DAGNEUX,visa,,unknown,unknown
-MEXIMIEUX,visa,,unknown,unknown
-CULOZ,visa,,unknown,unknown
-TREVOUX,visa,,unknown,unknown
-LAGNIEU,visa,,unknown,unknown
-JASSANS RIOTTIER,visa,,unknown,unknown
-AMBERIEU EN BUGEY,visa,,unknown,unknown
-VILLARS LES DOMBES,visa,,unknown,unknown
-PLATEAU D HAUTEVILLE,visa,,unknown,unknown
-HAUTEVILLE LOMPNES,visa,,unknown,unknown
-PONT D AIN,visa,,unknown,unknown
-CHATILLON SUR CHALARONNE,visa,,unknown,unknown
-THOISSEY,visa,,unknown,unknown
-PERONNAS,visa,,unknown,unknown
-NANTUA,visa,,unknown,unknown
-VONNAS,visa,,unknown,unknown
-BOURG EN BRESSE,visa,,unknown,unknown
-MONTREAL LA CLUSE,visa,,unknown,unknown
-OYONNAX,visa,,unknown,unknown
-ST GENIS POUILLY,visa,,unknown,unknown
-ARBENT,visa,,unknown,unknown
-MONTREVEL EN BRESSE,visa,,unknown,unknown
-FERNEY VOLTAIRE,visa,,unknown,unknown
-GEX,visa,,unknown,unknown
-PONT DE VAUX,visa,,unknown,unknown
-DIVONNE LES BAINS,visa,,unknown,unknown
+DAGNEUX,shell,"=""01120""",DAGNEUX A42
+MIONNAY,shell,"=""01390""",MIONNAY OUEST A46 ST GALMIER
+VALSERHONE,visa,"=""1200""",unknown
+LOYETTES,visa,"=""1360""",unknown
+MIRIBEL,visa,"=""1700""",unknown
+BELLEY,visa,"=""1300""",unknown
+BEYNOST,visa,"=""1700""",unknown
+MONTLUEL,visa,"=""1120""",unknown
+DAGNEUX,visa,"=""1120""",unknown
+MEXIMIEUX,visa,"=""1800""",unknown
+CULOZ,visa,"=""1350""",unknown
+TREVOUX,visa,"=""1600""",unknown
+LAGNIEU,visa,"=""1150""",unknown
+JASSANS RIOTTIER,visa,"=""1480""",unknown
+AMBERIEU EN BUGEY,visa,"=""1500""",unknown
+VILLARS LES DOMBES,visa,"=""1330""",unknown
+PLATEAU D HAUTEVILLE,visa,"=""1110""",unknown
+HAUTEVILLE LOMPNES,visa,"=""1110""",unknown
+PONT D AIN,visa,"=""1160""",unknown
+CHATILLON SUR CHALARONNE,visa,"=""1400""",unknown
+THOISSEY,visa,"=""1140""",unknown
+PERONNAS,visa,"=""1960""",unknown
+NANTUA,visa,"=""1130""",unknown
+VONNAS,visa,"=""1540""",unknown
+BOURG EN BRESSE,visa,"=""1000""",unknown
+MONTREAL LA CLUSE,visa,"=""1460""",unknown
+OYONNAX,visa,"=""1100""",unknown
+ST GENIS POUILLY,visa,"=""1630""",unknown
+ARBENT,visa,"=""1100""",unknown
+MONTREVEL EN BRESSE,visa,"=""1340""",unknown
+FERNEY VOLTAIRE,visa,"=""1210""",unknown
+GEX,visa,"=""1170""",unknown
+PONT DE VAUX,visa,"=""1190""",unknown
+DIVONNE LES BAINS,visa,"=""1220""",unknown

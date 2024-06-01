@@ -1,7 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-238453,bluerhino,Circle K #2722548,,Brooker,FL,,US,+1 352-485-1886,,,Blue Rhino,Q65681213
-40412,citi,ATM Circle K,,Brooker,FL,,US,,,,Citibank,Q857063
-1355994,usps,BROOKER,,BROOKER,FL,,US,+1 352-485-1711,,Mo-Fr 08:30-12:30,United States Postal Service,Q668687
-3262200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,18796 CHARLOTTE AVE,BROOKER,FL,,US,,,,United States Postal Service,Q668687
-3262200001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,18796 CHARLOTTE AVE,BROOKER,FL,,US,,,,United States Postal Service,Q668687
-3262200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,18796 CHARLOTTE AVE,BROOKER,FL,,US,,,,United States Postal Service,Q668687
+238453,bluerhino,Circle K #2722548,,Brooker,FL,32622,US,+1 352-485-1886,,,Blue Rhino,Q65681213
+40412,citi,ATM Circle K,,Brooker,FL,32622,US,,,,Citibank,Q857063
+12635,dollar_general,Dollar General,,Brooker,FL,32622,US,+1 850-739-6755,https://www.dollargeneral.com/store-directory/fl/brooker/12635,Mo-Su 08:00-22:00,Dollar General,Q145168
+1355994,usps,BROOKER,,BROOKER,FL,32622,US,+1 352-485-1711,,Mo-Fr 08:30-12:30,United States Postal Service,Q668687
+3262200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,18796 CHARLOTTE AVE,BROOKER,FL,32622,US,,,,United States Postal Service,Q668687
+3262200001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,18796 CHARLOTTE AVE,BROOKER,FL,32622,US,,,,United States Postal Service,Q668687
+3262200003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,18796 CHARLOTTE AVE,BROOKER,FL,32622,US,,,,United States Postal Service,Q668687
+,visa,,,BROOKER,FL,32622,US,,,,,
+c2ffe11129263bd2ba525a426e98987c,western_union,DOLLAR GENERAL #12635,,Brooker,FL,32622,US,+1 850-739-6755,https://location.westernunion.com/us/fl/brooker/c2ffe11129263bd2ba525a426e98987c,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

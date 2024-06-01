@@ -1,10 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-20090,edeka_de,EDEKA Büscher,,Dinslaken-Hiesfeld,Nordrhein-Westfalen,,DE,+49 2064 478878,https://www.edeka.de/eh/rhein-ruhr/edeka-büscher-kurt-schumacher-str.-144/index.jsp,Mo-Sa 07:30-21:00,EDEKA,Q701755
-2613,netto_de,Netto Marken-Discount,,Dinslaken,Nordrhein-Westfalen,,DE,,https://www.netto-online.de/filialen/dinslaken/krengelstraße-2/2613,Mo-Sa 07:00-21:00,Netto Marken-Discount,Q879858
-6539,netto_de,Netto Marken-Discount,,Dinslaken,Nordrhein-Westfalen,,DE,,https://www.netto-online.de/filialen/dinslaken/gärtnerstr-100/6539,Mo-Sa 07:00-21:00,Netto Marken-Discount,Q879858
-d29b7568-b1bb-3bbd-a39b-79abf4d118ce,penny_de,Penny Hiesfeld,,Dinslaken,Nordrhein-Westfalen,,DE,,https://www.penny.de/markt/dinslaken/1930758/penny-hiesfeld-karl-heinz-klingen-str-70,Mo-Sa 07:00-22:00,Penny,Q284688
-10025822,shell,"DINSLAKEN, KRENGELSTR.111.",,DINSLAKEN,Nordrhein-Westfalen,,DE,+49 2064 59716,https://find.shell.com/de/fuel/10025822-dinslaken-krengelstr-111,24/7,Shell,Q110716465
-https://restaurants.subway.com/#14924267,subway,Subway,,Dinslaken,NW,,DE,+49 2064 1416792,https://restaurants.subway.com/de/deutschland/nw/dinslaken/max-eyth-straße-1,Mo-Su 12:00-21:00,Subway,Q244457
-32840,thomas_philipps,Thomas Philipps Dinslaken,,Dinslaken,North Rhine-Westphalia,,DE,+49 2064 8282937,,Mo-Fr 08:00-18:00; Sa 08:00-17:00,Thomas Philipps,Q1424735
-,visa,,,DINSLAKEN,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,DINSLAKEN,NORDRHEIN-WESTFALEN,,DE,,,,,
+20090,edeka_de,EDEKA Büscher,,Dinslaken-Hiesfeld,Nordrhein-Westfalen,46539,DE,+49 2064 478878,https://www.edeka.de/eh/rhein-ruhr/edeka-büscher-kurt-schumacher-str.-144/index.jsp,Mo-Sa 07:30-21:00,EDEKA,Q701755
+2613,netto_de,Netto Marken-Discount,,Dinslaken,Nordrhein-Westfalen,46539,DE,,https://www.netto-online.de/filialen/dinslaken/krengelstraße-2/2613,Mo-Sa 07:00-21:00,Netto Marken-Discount,Q879858
+6539,netto_de,Netto Marken-Discount,,Dinslaken,Nordrhein-Westfalen,46539,DE,,https://www.netto-online.de/filialen/dinslaken/gärtnerstr-100/6539,Mo-Sa 07:00-21:00,Netto Marken-Discount,Q879858
+d29b7568-b1bb-3bbd-a39b-79abf4d118ce,penny_de,Penny Hiesfeld,,Dinslaken,Nordrhein-Westfalen,46539,DE,,https://www.penny.de/markt/dinslaken/1930758/penny-hiesfeld-karl-heinz-klingen-str-70,Mo-Sa 07:00-22:00,Penny,Q284688
+10025822,shell,"DINSLAKEN, KRENGELSTR.111.",,DINSLAKEN,Nordrhein-Westfalen,46539,DE,+49 2064 59716,https://find.shell.com/de/fuel/10025822-dinslaken-krengelstr-111,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14924267,subway,Subway,,Dinslaken,NW,46539,DE,+49 2064 1416792,https://restaurants.subway.com/de/deutschland/nw/dinslaken/max-eyth-straße-1,Mo-Su 12:00-21:00,Subway,Q244457
+32840,thomas_philipps,Thomas Philipps Dinslaken,,Dinslaken,North Rhine-Westphalia,46539,DE,+49 2064 8282937,,Mo-Fr 08:00-18:00; Sa 08:00-17:00,Thomas Philipps,Q1424735
+,visa,,,DINSLAKEN,NORDRHEIN-WESTFALEN,46539,DE,,,,,
+,visa,,,DINSLAKEN,NORDRHEIN-WESTFALEN,46539,DE,,,,,

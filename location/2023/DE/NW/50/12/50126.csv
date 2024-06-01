@@ -1,13 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA46469,audi,Jacobs Automobile Bergheim GmbH,"Lechenicher Straße 30 - 38, 50126 Bergheim",Bergheim,North Rhine-Westphalia,,DE,+49 2271 76170,,,Audi,Q23317
-55185925,deichmann,DEICHMANN Filiale Bergheim Hauptstraße 23,,Bergheim,Nordrhein-Westfalen,,DE,+49 2271 677794,https://stores.deichmann.com/de-de/de/nordrhein-westfalen/bergheim/hauptstrasse-23,Mo-Sa 09:00-20:00,Deichmann,Q664543
-https://www.fielmann.de/niederlassungen/bergheim/50126-hauptstrasse-35/,fielmann_de,"Fielmann - Ihr Optiker in Bergheim, Hauptstraße 35",,Bergheim,NRW West,,DE,+49 2271 496542,https://www.fielmann.de/niederlassungen/bergheim/50126-hauptstrasse-35/,Mo-Fr 09:00-18:30; Sa 09:00-15:00,Fielmann,Q457822
-bergheim,hit_de,Bergheim,,Bergheim,Nordrhein-Westfalen,,DE,,https://www.hit.de/maerkte/bergheim,Mo-Sa 07:00-21:00,HIT,Q1548713
-GS0014151,mercedes_benz,Mercedes-Benz AG,,Bergheim,Nordrhein-Westfalen,,DE,+49 2271 60070,https://www.mercedes-benz-koeln.de,Mo-Fr 08:00-18:00; Sa 08:00-14:00,Mercedes-Benz,Q36008
-GS0000170,mercedes_benz,Josef Spielvogel KG,,Bergheim,Nordrhein-Westfalen,,DE,+49 2271 60070,https://www.mercedes-benz-spielvogel.de,,Mercedes-Benz,Q36008
-6957,netto_de,Netto Marken-Discount,,Bergheim,Nordrhein-Westfalen,,DE,,https://www.netto-online.de/filialen/bergheim/aachener-str-20/6957,Mo-Sa 07:00-21:00,Netto Marken-Discount,Q879858
-2883,orlen,STAR Tankstelle 715,,Bergheim,North Rhine-Westphalia,,DE,+49 2271 65620,,,star,Q109930371
-https://restaurants.subway.com/#15109404,subway,Subway,,Bergheim,NW,,DE,+49 2271 7582664,https://restaurants.subway.com/de/deutschland/nw/bergheim/kolner-straße-16,Mo-Sa 10:00-20:00,Subway,Q244457
-4970,tedi,TEDi GmbH & Co. KG,,Bergheim,NORDRHEIN-WESTFALEN,,DE,+49 231 555770,https://www.tedi.com/stores/4970/de/NORDRHEIN-WESTFALEN/Bergheim/HauptstrRaiffeisenstr-23,Mo-Sa 00:00-24:00,TEDi,Q1364603
-,visa,,,BERGHEIM,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,BERGHEIM,NORDRHEIN-WESTFALEN,,DE,,,,,
+DEUA46469,audi,Jacobs Automobile Bergheim GmbH,"Lechenicher Straße 30 - 38, 50126 Bergheim",Bergheim,North Rhine-Westphalia,50126,DE,+49 2271 76170,,,Audi,Q23317
+55185925,deichmann,DEICHMANN Filiale Bergheim Hauptstraße 23,,Bergheim,Nordrhein-Westfalen,50126,DE,+49 2271 677794,https://stores.deichmann.com/de-de/de/nordrhein-westfalen/bergheim/hauptstrasse-23,Mo-Sa 09:00-20:00,Deichmann,Q664543
+https://www.fielmann.de/niederlassungen/bergheim/50126-hauptstrasse-35/,fielmann_de,"Fielmann - Ihr Optiker in Bergheim, Hauptstraße 35",,Bergheim,NRW West,50126,DE,+49 2271 496542,https://www.fielmann.de/niederlassungen/bergheim/50126-hauptstrasse-35/,Mo-Fr 09:00-18:30; Sa 09:00-15:00,Fielmann,Q457822
+bergheim,hit_de,Bergheim,,Bergheim,Nordrhein-Westfalen,50126,DE,,https://www.hit.de/maerkte/bergheim,Mo-Sa 07:00-21:00,HIT,Q1548713
+GS0014151,mercedes_benz,Mercedes-Benz AG,,Bergheim,Nordrhein-Westfalen,50126,DE,+49 2271 60070,https://www.mercedes-benz-koeln.de,Mo-Fr 08:00-18:00; Sa 08:00-14:00,Mercedes-Benz,Q36008
+GS0000170,mercedes_benz,Josef Spielvogel KG,,Bergheim,Nordrhein-Westfalen,50126,DE,+49 2271 60070,https://www.mercedes-benz-spielvogel.de,,Mercedes-Benz,Q36008
+6957,netto_de,Netto Marken-Discount,,Bergheim,Nordrhein-Westfalen,50126,DE,,https://www.netto-online.de/filialen/bergheim/aachener-str-20/6957,Mo-Sa 07:00-21:00,Netto Marken-Discount,Q879858
+2883,orlen,STAR Tankstelle 715,,Bergheim,North Rhine-Westphalia,50126,DE,+49 2271 65620,,,star,Q109930371
+https://restaurants.subway.com/#15109404,subway,Subway,,Bergheim,NW,50126,DE,+49 2271 7582664,https://restaurants.subway.com/de/deutschland/nw/bergheim/kolner-straße-16,Mo-Sa 10:00-20:00,Subway,Q244457
+4970,tedi,TEDi GmbH & Co. KG,,Bergheim,NORDRHEIN-WESTFALEN,50126,DE,+49 231 555770,https://www.tedi.com/stores/4970/de/NORDRHEIN-WESTFALEN/Bergheim/HauptstrRaiffeisenstr-23,Mo-Sa 00:00-24:00,TEDi,Q1364603
+,visa,,,BERGHEIM,NORDRHEIN-WESTFALEN,50126,DE,,,,,
+,visa,,,BERGHEIM,NORDRHEIN-WESTFALEN,50126,DE,,,,,

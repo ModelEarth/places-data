@@ -1,9 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-85806,citi,ATM UNITY BANK,,Mentor,MN,,US,,,,Citibank,Q857063
-1372725,usps,MENTOR,,MENTOR,MN,,US,+1 218-637-3585,,Mo-Fr 08:00-12:00; Sa 07:30-09:45,United States Postal Service,Q668687
-5673600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,204 GARFIELD AVE N,MENTOR,MN,,US,,,,United States Postal Service,Q668687
-5673600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,204 GARFIELD AVE N,MENTOR,MN,,US,,,,United States Postal Service,Q668687
-,visa,,,MENTOR,MN,,US,,,,,
-,visa,,,MENTOR,MN,,US,,,,,
-,visa,,,MENTOR,MN,,US,,,,,
-,visa,,,MENTOR,MN,,US,,,,,
+85806,citi,ATM UNITY BANK,,Mentor,MN,56736,US,,,,Citibank,Q857063
+a17f07ee-4634-4826-845f-641a7e8b4ff2,dairy_queen_us,38 County 12 N,,Mentor,MN,56736,US,+1 218-637-2215,https://www.dairyqueen.com/locations/mn/mentor/38-county-12-n/1340,,DQ Grill & Chill,Q1141226
+1372725,usps,MENTOR,,MENTOR,MN,56736,US,+1 218-637-3585,,Mo-Fr 08:00-12:00; Sa 07:30-09:45,United States Postal Service,Q668687
+5673600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,204 GARFIELD AVE N,MENTOR,MN,56736,US,,,,United States Postal Service,Q668687
+5673600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,204 GARFIELD AVE N,MENTOR,MN,56736,US,,,,United States Postal Service,Q668687
+,visa,,,MENTOR,MN,56736,US,,,,,
+,visa,,,MENTOR,MN,56736,US,,,,,
+,visa,,,MENTOR,MN,56736,US,,,,,
+,visa,,,MENTOR,MN,56736,US,,,,,

@@ -1,18 +1,18 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00642,audi,Furrer Auto Lachen AG,"Glärnischstrasse 17, 8853 Lachen SZ",Lachen SZ,Schwyz,,CH,+41 55 451 13 60,,,Audi,Q23317
-55187327,deichmann,DOSENBACH Filiale Lachen SZ Feldstrasse 6,,Lachen SZ,Schwyz,,CH,+41 55 462 19 40,https://stores.dosenbach.ch/ch-de/ch/schwyz/lachen-sz/feldstrasse-6,Mo-Fr 09:00-20:00; Sa 08:00-18:00,Dosenbach,Q2677329
-,visa,,,LACHEN,SZ,,CH,,,,,
-,visa,,,LACHEN,SZ,,CH,,,,,
-,visa,,,LACHEN SZ,SZ,,CH,,,,,
-,visa,,,LACHEN,SZ,,CH,,,,,
-,visa,,,LACHEN,SZ,,CH,,,,,
-,visa,,,LACHEN,SZ,,CH,,,,,
-,visa,,,LACHEN SZ,SZ,,CH,,,,,
-,visa,,,LACHEN SZ,SZ,,CH,,,,,
-,visa,,,LACHEN,SZ,,CH,,,,,
-,visa,,,LACHEN,SZ,,CH,,,,,
-,visa,,,LACHEN,SZ,,CH,,,,,
-,visa,,,LACHEN SZ,SZ,,CH,,,,,
-,visa,,,LACHEN,SZ,,CH,,,,,
-,visa,,,LACHEN,SZ,,CH,,,,,
-007bf3fdbfac6c316abfb6362812c973,western_union,SBB CFF FFS,,Lachen,SZ,,CH,+41 800 007 107,https://location.westernunion.com/ch/sz/lachen/007bf3fdbfac6c316abfb6362812c973,Mo-Fr 07:30-18:30; Sa 08:00-16:00,Western Union,Q861042
+CHEA00642,audi,Furrer Auto Lachen AG,"Glärnischstrasse 17, 8853 Lachen SZ",Lachen SZ,Schwyz,8853,CH,+41 55 451 13 60,,,Audi,Q23317
+55187327,deichmann,DOSENBACH Filiale Lachen SZ Feldstrasse 6,,Lachen SZ,Schwyz,8853,CH,+41 55 462 19 40,https://stores.dosenbach.ch/ch-de/ch/schwyz/lachen-sz/feldstrasse-6,Mo-Fr 09:00-20:00; Sa 08:00-18:00,Dosenbach,Q2677329
+,visa,,,LACHEN,SZ,8853,CH,,,,,
+,visa,,,LACHEN,SZ,8853,CH,,,,,
+,visa,,,LACHEN SZ,SZ,8853,CH,,,,,
+,visa,,,LACHEN,SZ,8853,CH,,,,,
+,visa,,,LACHEN,SZ,8853,CH,,,,,
+,visa,,,LACHEN,SZ,8853,CH,,,,,
+,visa,,,LACHEN SZ,SZ,8853,CH,,,,,
+,visa,,,LACHEN SZ,SZ,8853,CH,,,,,
+,visa,,,LACHEN,SZ,8853,CH,,,,,
+,visa,,,LACHEN,SZ,8853,CH,,,,,
+,visa,,,LACHEN,SZ,8853,CH,,,,,
+,visa,,,LACHEN SZ,SZ,8853,CH,,,,,
+,visa,,,LACHEN,SZ,8853,CH,,,,,
+,visa,,,LACHEN,SZ,8853,CH,,,,,
+007bf3fdbfac6c316abfb6362812c973,western_union,SBB CFF FFS,,Lachen,SZ,8853,CH,+41 800 007 107,https://location.westernunion.com/ch/sz/lachen/007bf3fdbfac6c316abfb6362812c973,Mo-Fr 07:30-18:30; Sa 08:00-16:00,Western Union,Q861042

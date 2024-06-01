@@ -1,13 +1,13 @@
 City,Place Name,Zipcode,Name
-Guangzhou,lovisa,,unknown,Lovisa
-Tainan,marriott,,unknown,Aloft Tainan Anping
-Taipei,marriott,,unknown,Le Méridien Taipei
-Taipei City,marriott,,unknown,Sheraton Grand Taipei Hotel
-Taichung,marriott,,unknown,Moxy Taichung
-Magong,marriott,,unknown,Four Points by Sheraton Penghu
-Yilan,marriott,,unknown,Four Points by Sheraton Yilan Jiaoxi
-Kaohsiung,marriott,,unknown,Kaohsiung Marriott Hotel
-Hualien,marriott,,unknown,Le Méridien Hualien Resort
-Taitung,marriott,,unknown,Sheraton Taitung Hotel
-Taoyuan City,marriott,,unknown,Sheraton Taoyuan Hotel
-Zhubei City,marriott,,unknown,Sheraton Hsinchu Hotel
+Guangzhou,lovisa,unknown,Lovisa
+Tainan,marriott,"=""708003""",Aloft Tainan Anping
+Taipei,marriott,unknown,Le Méridien Taipei
+Taipei City,marriott,"=""10049""",Sheraton Grand Taipei Hotel
+Taichung,marriott,"=""408""",Moxy Taichung
+Magong,marriott,unknown,Four Points by Sheraton Penghu
+Yilan,marriott,"=""262""",Four Points by Sheraton Yilan Jiaoxi
+Kaohsiung,marriott,"=""804""",Kaohsiung Marriott Hotel
+Hualien,marriott,"=""97061""",Le Méridien Hualien Resort
+Taitung,marriott,"=""95044""",Sheraton Taitung Hotel
+Taoyuan City,marriott,"=""337""",Sheraton Taoyuan Hotel
+Zhubei City,marriott,unknown,Sheraton Hsinchu Hotel

@@ -1,16 +1,16 @@
 City,Place Name,Zipcode,Name
-Warsaw,hm,,unknown,Atrium Targówek
-Piaseczno,hm,,unknown,Auchan Piaseczno
-Radom,hm,,unknown,M1 Radom
-Plock,hm,,unknown,Galeria Mazowia
-Żyrardów,hm,,unknown,CH Dekada
-Siedlce,hm,,unknown,Galeria Siedlce
-Podkowa Leśna,hm,,unknown,Galeria Podkowa
-Ciechanów,hm,,unknown,MMG Center Ciechanow
-Ostrołęka,hm,,unknown,Galeria Bursztynowa
-Otwock,hm,,unknown,Galeria Kupiecka
-Sochaczew,hm,,unknown,Sonata Park
-Wołomin,hm,,unknown,Fabryka Wolomin
-Tomaszow Mazowiecki,hm,,unknown,Galeria Tomaszów
-Nowy Dwor Mazowiecki,hm,,unknown,Galeria HIT
-Pruszkow,hm,,unknown,Centrun Handlowe Nowa Stacja
+Warsaw,hm,"=""Warszawa""",Atrium Targówek
+Piaseczno,hm,"=""05-500""",Auchan Piaseczno
+Radom,hm,"=""26-604""",M1 Radom
+Plock,hm,"=""09-410""",Galeria Mazowia
+Żyrardów,hm,"=""96-300""",CH Dekada
+Siedlce,hm,"=""08-110""",Galeria Siedlce
+Podkowa Leśna,hm,"=""05-807""",Galeria Podkowa
+Ciechanów,hm,"=""06-406""",MMG Center Ciechanow
+Ostrołęka,hm,"=""07-410""",Galeria Bursztynowa
+Otwock,hm,"=""05-400""",Galeria Kupiecka
+Sochaczew,hm,"=""96-515""",Sonata Park
+Wołomin,hm,"=""05-200""",Fabryka Wolomin
+Tomaszow Mazowiecki,hm,"=""97-200""",Galeria Tomaszów
+Nowy Dwor Mazowiecki,hm,"=""05-100""",Galeria HIT
+Pruszkow,hm,"=""05-800""",Centrun Handlowe Nowa Stacja

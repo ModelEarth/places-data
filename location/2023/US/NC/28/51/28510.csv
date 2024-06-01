@@ -1,7 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-15549,dollar_general,Dollar General,,Arapahoe,NC,,US,+1 252-249-5290,https://www.dollargeneral.com/store-directory/nc/arapahoe/15549,Mo-Su 08:00-21:00,Dollar General,Q145168
-1353226,usps,ARAPAHOE,,ARAPAHOE,NC,,US,+1 252-249-1711,,"Mo-Fr 09:00-12:00,13:30-16:00; Sa 09:30-11:30",United States Postal Service,Q668687
-2851000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7706 KERSHAW RD,ARAPAHOE,NC,,US,,,,United States Postal Service,Q668687
-2851000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7706 KERSHAW RD,ARAPAHOE,NC,,US,,,,United States Postal Service,Q668687
-2851000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7706 KERSHAW RD,ARAPAHOE,NC,,US,,,,United States Postal Service,Q668687
-2851000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7706 KERSHAW RD,ARAPAHOE,NC,,US,,,,United States Postal Service,Q668687
+15549,dollar_general,Dollar General,,Arapahoe,NC,28510,US,+1 252-249-5290,https://www.dollargeneral.com/store-directory/nc/arapahoe/15549,Mo-Su 08:00-21:00,Dollar General,Q145168
+1353226,usps,ARAPAHOE,,ARAPAHOE,NC,28510,US,+1 252-249-1711,,"Mo-Fr 09:00-12:00,13:30-16:00; Sa 09:30-11:30",United States Postal Service,Q668687
+2851000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,7706 KERSHAW RD,ARAPAHOE,NC,28510,US,,,,United States Postal Service,Q668687
+2851000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7706 KERSHAW RD,ARAPAHOE,NC,28510,US,,,,United States Postal Service,Q668687
+2851000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7706 KERSHAW RD,ARAPAHOE,NC,28510,US,,,,United States Postal Service,Q668687
+2851000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,7706 KERSHAW RD,ARAPAHOE,NC,28510,US,,,,United States Postal Service,Q668687
+camp-sea-gull-ymca,ymca,Camp Sea Gull YMCA,218 Sea Gull Landing,Arapahoe,NC,28510,US,+1 252-249-1111,https://www.ymca.org/locations/camp-sea-gull-ymca,Mo-Fr 09:00-17:00,YMCA,Q157169
+camp-seafarer-ymca,ymca,Camp Seafarer YMCA,2744 Seafarer Rd,Arapahoe,NC,28510,US,+1 252-249-1212,https://www.ymca.org/locations/camp-seafarer-ymca,Mo-Fr 09:00-17:00,YMCA,Q157169

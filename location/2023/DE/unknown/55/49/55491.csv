@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://vertretung.allianz.de/agentur.borniger/,allianz_de,Allianz Versicherung Gerd Borniger GENERALVERTRETUNG,,Büchenbeuren,,,DE,+49 6543 501125,https://vertretung.allianz.de/agentur.borniger/,Mo-Fr 09:00-13:00,Allianz SE,Q487292
-12165900,bp,Janine Endres,,Büchenbeuren,,,DE,+49 6543 5005438,http://tankstelle.aral.de/tankstelle/12165900,Mo-Fr 05:00-24:00; Sa-Su 06:00-24:00,BP,Q152057
-5578,lidl_de,,,Büchenbeuren,,,DE,,,Mo-Sa 07:00-21:00,Lidl,Q151954
-DE_EXT_01275,totalenergies,BUCHENBEUREN,,Büchenbeuren,,,DE,,https://store.totalenergies.fr/en_EN/DE_EXT_01275,,Aral,Q565734
-,visa,,,BUECHENBEUREN,,,DE,,,,,
+https://vertretung.allianz.de/agentur.borniger/,allianz_de,Allianz Versicherung Gerd Borniger GENERALVERTRETUNG,,Büchenbeuren,,55491,DE,+49 6543 501125,https://vertretung.allianz.de/agentur.borniger/,Mo-Fr 09:00-13:00,Allianz SE,Q487292
+12165900,bp,Janine Endres,,Büchenbeuren,,55491,DE,+49 6543 5005438,http://tankstelle.aral.de/tankstelle/12165900,Mo-Fr 05:00-24:00; Sa-Su 06:00-24:00,BP,Q152057
+5578,lidl_de,,,Büchenbeuren,,55491,DE,,,Mo-Sa 07:00-21:00,Lidl,Q151954
+DE_EXT_01275,totalenergies,BUCHENBEUREN,,Büchenbeuren,,55491,DE,,https://store.totalenergies.fr/en_EN/DE_EXT_01275,,Aral,Q565734
+,visa,,,BUECHENBEUREN,,55491,DE,,,,,

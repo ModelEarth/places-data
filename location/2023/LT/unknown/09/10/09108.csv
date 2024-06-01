@@ -1,6 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-239425,crocs_eu,Crocs Outlet Park,,Vilnius,,,LT,,,,Crocs,Q926699
-1134,next,OGMIA,,VILNIUS,,,LT,+370 655 65721,https://stores.next.co.uk/stores/single/1134,,Next,Q246655
-1027,ovs,OVS Kids Vilnius - Ogmios,,Vilnius,,,LT,,https://stores.ovsfashion.com/en/lithuania/vilnius-ogmios-miestas-shopping,,OVS,Q2042514
-SQLS298,speed_queen,Savitarnos Skalbykla Speed Queen,,Vilnius,,,LT,+370 609 98168,,Mo-Su 06:00-01:00,Speed Queen,Q7575499
-,visa,,,VILNIUS,,,LT,,,,,
+239425,crocs_eu,Crocs Outlet Park,,Vilnius,,09108,LT,,,,Crocs,Q926699
+0001048492,ecco,ECCO Outlet Parkas Vilnius,,Vilnius,,09108,LT,+370 673 10221,,Mo-Su 10:00-20:00,Ecco,Q1280255
+70711099,moneygram,TOP EXCHANGE,,VILNIUS,,09108,LT,+370 5 274 1101,,Mo-Sa 10:00-19:00; Su 10:00-18:00,MoneyGram,Q1944412
+1134,next,OGMIA,,VILNIUS,,09108,LT,+370 655 65721,https://stores.next.co.uk/stores/single/1134,,Next,Q246655
+1027,ovs,OVS Kids Vilnius - Ogmios,,Vilnius,,09108,LT,,https://stores.ovsfashion.com/en/lithuania/vilnius-ogmios-miestas-shopping,,OVS,Q2042514
+SQLS298,speed_queen,Savitarnos Skalbykla Speed Queen,,Vilnius,,09108,LT,+370 609 98168,,Mo-Su 06:00-01:00,Speed Queen,Q7575499
+,visa,,,VILNIUS,,09108,LT,,,,,

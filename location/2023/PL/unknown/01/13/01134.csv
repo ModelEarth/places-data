@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-MBPL414R,millennium_bank_pl,MBPL414R,,Warszawa,,,PL,,,,Bank Millennium,Q4855947
-MBPL414S,millennium_bank_pl,MBPL414S,,Warszawa,,,PL,,,,Bank Millennium,Q4855947
-,visa,,,WARSZAWA,,,PL,,,,,
-,visa,,,WARSZAWA,,,PL,,,,,
-ID04939,zabka_pl,Żabka,,Warszawa,,,PL,,,24/7,Żabka,Q2589061
+MBPL414R,millennium_bank_pl,MBPL414R,,Warszawa,,01134,PL,,,,Bank Millennium,Q4855947
+MBPL414S,millennium_bank_pl,MBPL414S,,Warszawa,,01134,PL,,,,Bank Millennium,Q4855947
+,visa,,,WARSZAWA,,01134,PL,,,,,
+,visa,,,WARSZAWA,,01134,PL,,,,,
+ID04939,zabka_pl,Żabka,,Warszawa,,01134,PL,,,24/7,Żabka,Q2589061

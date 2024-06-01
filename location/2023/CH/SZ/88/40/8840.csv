@@ -1,15 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-55184662,deichmann,DOSENBACH Filiale Einsiedeln Zürichstrasse 44,,Einsiedeln,Schwyz,,CH,+41 55 412 75 03,https://stores.dosenbach.ch/ch-de/ch/schwyz/einsiedeln/zuerichstrasse-44,Mo-Sa 09:00-20:00,Dosenbach,Q2677329
-223-00663,skoda,Autohaus Füchslin AG,,,SZ,,CH,,,,Skoda,Q29637
-,visa,,,EINSIEDELN,SZ,,CH,,,,,
-,visa,,,EINSIEDELN,SZ,,CH,,,,,
-,visa,,,EINSIEDELN,SZ,,CH,,,,,
-,visa,,,EINSIEDELN,SZ,,CH,,,,,
-,visa,,,EINSIEDELN,SZ,,CH,,,,,
-,visa,,,EINSIEDELN,SZ,,CH,,,,,
-,visa,,,EINSIEDELN,SZ,,CH,,,,,
-,visa,,,EINSIEDELN,SZ,,CH,,,,,
-,visa,,,EINSIEDELN,SZ,,CH,,,,,
-,visa,,,EINSIEDELN,SZ,,CH,,,,,
-,visa,,,EINSIEDELN,SZ,,CH,,,,,
-458ccbc8003efdd0add551f5f8c4beca,western_union,SOB,,Einsiedeln,SZ,,CH,+41 800 007 107,https://location.westernunion.com/ch/sz/einsiedeln/458ccbc8003efdd0add551f5f8c4beca,Mo-Fr 07:00-18:30; Sa-Su 08:00-16:00,Western Union,Q861042
+55184662,deichmann,DOSENBACH Filiale Einsiedeln Zürichstrasse 44,,Einsiedeln,Schwyz,8840,CH,+41 55 412 75 03,https://stores.dosenbach.ch/ch-de/ch/schwyz/einsiedeln/zuerichstrasse-44,Mo-Sa 09:00-20:00,Dosenbach,Q2677329
+223-00663,skoda,Autohaus Füchslin AG,,,SZ,8840,CH,,,,Skoda,Q29637
+,visa,,,EINSIEDELN,SZ,8840,CH,,,,,
+,visa,,,EINSIEDELN,SZ,8840,CH,,,,,
+,visa,,,EINSIEDELN,SZ,8840,CH,,,,,
+,visa,,,EINSIEDELN,SZ,8840,CH,,,,,
+,visa,,,EINSIEDELN,SZ,8840,CH,,,,,
+,visa,,,EINSIEDELN,SZ,8840,CH,,,,,
+,visa,,,EINSIEDELN,SZ,8840,CH,,,,,
+,visa,,,EINSIEDELN,SZ,8840,CH,,,,,
+,visa,,,EINSIEDELN,SZ,8840,CH,,,,,
+,visa,,,EINSIEDELN,SZ,8840,CH,,,,,
+,visa,,,EINSIEDELN,SZ,8840,CH,,,,,
+458ccbc8003efdd0add551f5f8c4beca,western_union,SOB,,Einsiedeln,SZ,8840,CH,+41 800 007 107,https://location.westernunion.com/ch/sz/einsiedeln/458ccbc8003efdd0add551f5f8c4beca,Mo-Fr 07:00-18:30; Sa-Su 08:00-16:00,Western Union,Q861042

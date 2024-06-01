@@ -1,19 +1,22 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-180473,bluerhino,Banks #9,,Banks,OR,,US,+1 503-324-2436,,,Blue Rhino,Q65681213
-74247,bluerhino,"Jim's Super Market, Inc.",,Banks,OR,,US,+1 503-324-2171,,,Blue Rhino,Q65681213
-https://restaurants.subway.com/#14900473,subway,Subway Oak Village Shopping Center,,Banks Washington,OR,,US,+1 503-521-7488,https://restaurants.subway.com/united-states/or/banks/12350-nw-main-st,Mo-Su 11:00-19:00,Subway,Q244457
-1353994,usps,BANKS,,BANKS,OR,,US,+1 503-324-8029,,"Mo-Fr 08:30-13:00,14:00-17:00",United States Postal Service,Q668687
-9710600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,42355 NW OAK WAY,BANKS,OR,,US,,,,United States Postal Service,Q668687
-9710600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,42355 NW OAK WAY,BANKS,OR,,US,,,,United States Postal Service,Q668687
-9710600002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,42355 NW OAK WAY,BANKS,OR,,US,,,,United States Postal Service,Q668687
-,visa,,,BANKS,OR,,US,,,,,
-,visa,,,BANKS,OR,,US,,,,,
-,visa,,,BANKS,OR,,US,,,,,
-,visa,,,BANKS,OR,,US,,,,,
-,visa,,,BANKS,OR,,US,,,,,
-,visa,,,BANKS,OR,,US,,,,,
-,visa,,,BANKS,OR,,US,,,,,
-,visa,,,BANKS,OR,,US,,,,,
-,visa,,,BANKS,OR,,US,,,,,
-,visa,,,BANKS,OR,,US,,,,,
-,visa,,,BANKS,OR,,US,,,,,
+180473,bluerhino,Banks #9,,Banks,OR,97106,US,+1 503-324-2436,,,Blue Rhino,Q65681213
+74247,bluerhino,"Jim's Super Market, Inc.",,Banks,OR,97106,US,+1 503-324-2171,,,Blue Rhino,Q65681213
+209449,chevron,Chevron Station #209449,12440 NW MAIN ST.,BANKS,OR,97106,US,+1 503-324-2436,,,Chevron,Q319642
+d0e80bae-234e-478a-975e-14755fc0f13f,dairy_queen_us,47650 NW Sunset Hwy,,Banks,OR,97106,US,+1 503-324-1003,https://www.dairyqueen.com/locations/or/banks/47650-nw-sunset-hwy/5990,,DQ Grill & Chill,Q1141226
+10007397,shell,13982 NW MAIN ST,,BANKS,OR,97106,US,+1 503-324-2622,https://find.shell.com/us/fuel/10007397-13982-nw-main-st,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14900473,subway,Subway Oak Village Shopping Center,,Banks Washington,OR,97106,US,+1 503-521-7488,https://restaurants.subway.com/united-states/or/banks/12350-nw-main-st,Mo-Su 11:00-19:00,Subway,Q244457
+1353994,usps,BANKS,,BANKS,OR,97106,US,+1 503-324-8029,,"Mo-Fr 08:30-13:00,14:00-17:00",United States Postal Service,Q668687
+9710600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,42355 NW OAK WAY,BANKS,OR,97106,US,,,,United States Postal Service,Q668687
+9710600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,42355 NW OAK WAY,BANKS,OR,97106,US,,,,United States Postal Service,Q668687
+9710600002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,42355 NW OAK WAY,BANKS,OR,97106,US,,,,United States Postal Service,Q668687
+,visa,,,BANKS,OR,97106,US,,,,,
+,visa,,,BANKS,OR,97106,US,,,,,
+,visa,,,BANKS,OR,97106,US,,,,,
+,visa,,,BANKS,OR,97106,US,,,,,
+,visa,,,BANKS,OR,97106,US,,,,,
+,visa,,,BANKS,OR,97106,US,,,,,
+,visa,,,BANKS,OR,97106,US,,,,,
+,visa,,,BANKS,OR,97106,US,,,,,
+,visa,,,BANKS,OR,97106,US,,,,,
+,visa,,,BANKS,OR,97106,US,,,,,
+,visa,,,BANKS,OR,97106,US,,,,,

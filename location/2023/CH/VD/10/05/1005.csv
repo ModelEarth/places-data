@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-10023797,shell,MOVERI LAUSANNE,,LAUSANNE,Vaud,,CH,+41 848 848 491,https://find.shell.com/ch/fuel/10023797-moveri-lausanne,24/7,Shell,Q110716465
-,visa,,,LAUSANNE,VD,,CH,,,,,
-,visa,,,LAUSANNE,VD,,CH,,,,,
-,visa,,,LAUSANNE,VD,,CH,,,,,
-,visa,,,LAUSANNE,VD,,CH,,,,,
-,visa,,,LAUSANNE,VD,,CH,,,,,
-4b12b8bc12ffe5288181a145ee328b08,western_union,KIOSQUE DE LA PAIX,,Lausanne,VD,,CH,+41 76 540 75 57,https://location.westernunion.com/ch/vd/lausanne/4b12b8bc12ffe5288181a145ee328b08,Mo-Sa 10:00-21:00; Su 10:00-20:00,Western Union,Q861042
+10023797,shell,MOVERI LAUSANNE,,LAUSANNE,Vaud,1005,CH,+41 848 848 491,https://find.shell.com/ch/fuel/10023797-moveri-lausanne,24/7,Shell,Q110716465
+,visa,,,LAUSANNE,VD,1005,CH,,,,,
+,visa,,,LAUSANNE,VD,1005,CH,,,,,
+,visa,,,LAUSANNE,VD,1005,CH,,,,,
+,visa,,,LAUSANNE,VD,1005,CH,,,,,
+,visa,,,LAUSANNE,VD,1005,CH,,,,,
+4b12b8bc12ffe5288181a145ee328b08,western_union,KIOSQUE DE LA PAIX,,Lausanne,VD,1005,CH,+41 76 540 75 57,https://location.westernunion.com/ch/vd/lausanne/4b12b8bc12ffe5288181a145ee328b08,Mo-Sa 10:00-21:00; Su 10:00-20:00,Western Union,Q861042

@@ -1,13 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-238283,bluerhino,Circle K #2706699,,Hamilton,GA,,US,+1 706-628-5420,,,Blue Rhino,Q65681213
-40503,citi,ATM Circle K,,Hamilton,GA,,US,,,,Citibank,Q857063
-https://restaurants.subway.com/#14901163,subway,Subway,,Hamilton Harris,GA,,US,+1 706-628-0082,https://restaurants.subway.com/united-states/ga/hamilton/132-south-college-street,Mo-Su 08:00-21:00,Subway,Q244457
-1366053,usps,HAMILTON,,HAMILTON,GA,,US,+1 706-628-9819,,"Mo-Fr 08:30-12:00,13:15-16:30; Sa 08:30-11:30",United States Postal Service,Q668687
-3181100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,9078 GA HIGHWAY 116 W,HAMILTON,GA,,US,,,,United States Postal Service,Q668687
-3181100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,9078 GA HIGHWAY 116 W,HAMILTON,GA,,US,,,,United States Postal Service,Q668687
-,visa,,,HAMILTON ,GA,,US,,,,,
-,visa,,,HAMILTON,GA,,US,,,,,
-,visa,,,HAMILTON,GA,,US,,,,,
-,visa,,,HAMILTON,GA,,US,,,,,
-,visa,,,HAMILTON,GA,,US,,,,,
-,visa,,,HAMILTON,GA,,US,,,,,
+238283,bluerhino,Circle K #2706699,,Hamilton,GA,31811,US,+1 706-628-5420,,,Blue Rhino,Q65681213
+40503,citi,ATM Circle K,,Hamilton,GA,31811,US,,,,Citibank,Q857063
+6483,dollar_general,Dollar General,,Hamilton,GA,31811,US,+1 706-801-9185,https://www.dollargeneral.com/store-directory/ga/hamilton/6483,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://restaurants.subway.com/#14901163,subway,Subway,,Hamilton Harris,GA,31811,US,+1 706-628-0082,https://restaurants.subway.com/united-states/ga/hamilton/132-south-college-street,Mo-Su 08:00-21:00,Subway,Q244457
+1366053,usps,HAMILTON,,HAMILTON,GA,31811,US,+1 706-628-9819,,"Mo-Fr 08:30-12:00,13:15-16:30; Sa 08:30-11:30",United States Postal Service,Q668687
+3181100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,9078 GA HIGHWAY 116 W,HAMILTON,GA,31811,US,,,,United States Postal Service,Q668687
+3181100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,9078 GA HIGHWAY 116 W,HAMILTON,GA,31811,US,,,,United States Postal Service,Q668687
+0000029203,valero,Hamilton Valero,,Hamilton,GA,31811,US,+1 706-628-9591,https://locations.valero.com/en-us/LocationDetails/Index/132-N-COLLEGE-STREET/0000029203,,Valero,Q1283291
+,visa,,,HAMILTON ,GA,31811,US,,,,,
+,visa,,,HAMILTON,GA,31811,US,,,,,
+,visa,,,HAMILTON,GA,31811,US,,,,,
+,visa,,,HAMILTON,GA,31811,US,,,,,
+,visa,,,HAMILTON,GA,31811,US,,,,,
+,visa,,,HAMILTON,GA,31811,US,,,,,
+,visa,,,HAMILTON,GA,31811,US,,,,,

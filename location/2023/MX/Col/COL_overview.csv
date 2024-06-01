@@ -1,77 +1,77 @@
 City,Place Name,Zipcode,Name
-Colima,anytime_fitness,,unknown,Anytime Fitness
-Manzanillo,anytime_fitness,,unknown,Anytime Fitness
-Guadalajara,avis,,unknown,Avis Mexico Guadalajara
-San Jose Del Cabo,avis,,unknown,Avis Mexico San Jose Del Cabo Airport
-San Pedro,avis,,unknown,Avis Mexico San Pedro
-Puebla,avis,,unknown,Avis Mexico Puebla
-Mazatlan,avis,,unknown,Avis Mexico Mazatlan Airport
-Hermosillo,avis,,unknown,Avis Mexico Hermosillo
-Colima,bp,,unknown,BP
-Colima,dominos_pizza_mx,,unknown,Domino's
-Manzanillo,dominos_pizza_mx,,unknown,Domino's
-Colima,first_cash,,unknown,First Cash Pawn
-Manzanillo,first_cash,,unknown,First Cash Pawn
-Armería,first_cash,,unknown,First Cash Pawn
-Tecomán,first_cash,,unknown,First Cash Pawn
-Manzanillo,marriott,,unknown,City Express by Marriott Manzanillo
-Tecomán,nissan_europe,,unknown,TECOMAN
-Colima,nissan_europe,,unknown,COLIMA
-Villa de Álvarez,nissan_europe,,unknown,VILLA DE ALVAREZ
-Manzanillo,nissan_europe,,unknown,MANZANILLO
-Colima,sams_club_mx,,unknown,"Sam's Club Colima, Col."
-Manzanillo ,sams_club_mx,,unknown,"Sam's Club Manzanillo, Col."
-Colima,vertiche_mx,Francisco I Madero 165 Locales C y D,unknown,COLIMA
-Manzanillo,vertiche_mx,Av. México 281,unknown,MANZANILLO
-Tecomán,vertiche_mx,Avenida 20 de Noviembre #63,unknown,TECOMÁN
-QUINTANA ROO,visa,,unknown,unknown
-YUCATAN,visa,,unknown,unknown
-CHIAPAS,visa,,unknown,unknown
-TABASCO,visa,,unknown,unknown
-VERACRUZ,visa,,unknown,unknown
-OAXACA,visa,,unknown,unknown
-TAMAULIPAS,visa,,unknown,unknown
-TLAXCALA,visa,,unknown,unknown
-PUEBLA,visa,,unknown,unknown
-ESTADO DE MEXICO,visa,,unknown,unknown
-NUEVO LEON,visa,,unknown,unknown
-GUERRERO,visa,,unknown,unknown
-GUANAJUATO,visa,,unknown,unknown
-DURANGO,visa,,unknown,unknown
-MANZANILLO,visa,,unknown,unknown
-JALISCO,visa,,unknown,unknown
-CUAUHTEMOC,visa,,unknown,unknown
-TECOANILLO,visa,,unknown,unknown
-COLIMA,visa,,unknown,unknown
-VILLA DE ALVAREZ,visa,,unknown,unknown
-VILLA ALVAREZ,visa,,unknown,unknown
-CIUDAD DE VILLA DE ALVAREZ,visa,,unknown,unknown
-COMALA,visa,,unknown,unknown
-IXTLAHUACAN,visa,,unknown,unknown
-COQUIMATLAN,visa,,unknown,unknown
-TECOMAN,visa,,unknown,unknown
-ARMERIA,visa,,unknown,unknown
-MINATITLAN,visa,,unknown,unknown
-EL COLOMO,visa,,unknown,unknown
-NAYARIT,visa,,unknown,unknown
-MELAQUE,visa,,unknown,unknown
-CHIHUAHUA,visa,,unknown,unknown
-SINALOA,visa,,unknown,unknown
-BAJA CALIFORNIA SUR,visa,,unknown,unknown
-SONORA,visa,,unknown,unknown
-Manzanillo,western_union,,unknown,FARM GUAD SANTIAGO
-Colima,western_union,,unknown,OXXO UNIDAD MORELOS CLA
-Villa De Alvarez,western_union,,unknown,OXXO LAGUNAS CUL
-Cuauhtemoc,western_union,,unknown,OXXO EL TRAPICHE CLA
-Minatitlan,western_union,,unknown,OXXO PENA COLORADA CLA
-Tecoman,western_union,,unknown,OXXO LA ESTACION CLA
-Cerro De Ortega,western_union,,unknown,TELECOMM 06003
-Ixtlahuacan,western_union,,unknown,CAJA PROVIDENCIA - IXTLAHUACAN
-Armeria,western_union,,unknown,TELECOMM 06004
-Cuyutlan,western_union,,unknown,TELECOMM 06010
-Queseria,western_union,,unknown,TELECOMM 06016
-Madrid,western_union,,unknown,FERRETERIA ORIZ AP CASH
-Coquimatlan,western_union,,unknown,TELECOMM 06008
-Comala,western_union,,unknown,OXXO COMALA CENTRO CLA
-El Colomo,western_union,,unknown,TELECOMM 06011
-Salahua,western_union,,unknown,FARM GUAD BLVD MIGUEL DE LA MADRID COL
+Colima,anytime_fitness,"=""28037""",Anytime Fitness
+Manzanillo,anytime_fitness,"=""28219""",Anytime Fitness
+Guadalajara,avis,"=""44630""",Avis Mexico Guadalajara
+San Jose Del Cabo,avis,"=""23400""",Avis Mexico San Jose Del Cabo Airport
+San Pedro,avis,"=""66269""",Avis Mexico San Pedro
+Puebla,avis,"=""72020""",Avis Mexico Puebla
+Mazatlan,avis,"=""82269""",Avis Mexico Mazatlan Airport
+Hermosillo,avis,"=""83190""",Avis Mexico Hermosillo
+Colima,bp,"=""28090""",BP
+Colima,dominos_pizza_mx,"=""28974""",Domino's
+Manzanillo,dominos_pizza_mx,"=""28867""",Domino's
+Colima,first_cash,"=""28619""",First Cash Pawn
+Manzanillo,first_cash,"=""28200""",First Cash Pawn
+Armería,first_cash,"=""28300""",First Cash Pawn
+Tecomán,first_cash,"=""28100""",First Cash Pawn
+Manzanillo,marriott,"=""28218""",City Express by Marriott Manzanillo
+Tecomán,nissan_europe,"=""28130""",TECOMAN
+Colima,nissan_europe,"=""28000""",COLIMA
+Villa de Álvarez,nissan_europe,"=""28970""",VILLA DE ALVAREZ
+Manzanillo,nissan_europe,"=""28200""",MANZANILLO
+Colima,sams_club_mx,"=""28016""","Sam's Club Colima, Col."
+Manzanillo ,sams_club_mx,"=""28218""","Sam's Club Manzanillo, Col."
+Colima,vertiche_mx,"=""28000""",COLIMA
+Manzanillo,vertiche_mx,"=""28200""",MANZANILLO
+Tecomán,vertiche_mx,"=""28100""",TECOMÁN
+QUINTANA ROO,visa,"=""77723""",unknown
+YUCATAN,visa,"=""97780""",unknown
+CHIAPAS,visa,"=""30620""",unknown
+TABASCO,visa,"=""86300""",unknown
+VERACRUZ,visa,"=""94140""",unknown
+OAXACA,visa,"=""71230""",unknown
+TAMAULIPAS,visa,"=""87049""",unknown
+TLAXCALA,visa,"=""90062""",unknown
+PUEBLA,visa,"=""72764""",unknown
+ESTADO DE MEXICO,visa,"=""50960""",unknown
+NUEVO LEON,visa,"=""66220""",unknown
+GUERRERO,visa,"=""40500""",unknown
+GUANAJUATO,visa,"=""38028""",unknown
+DURANGO,visa,"=""34700""",unknown
+MANZANILLO,visa,"=""28838""",unknown
+JALISCO,visa,"=""48500""",unknown
+CUAUHTEMOC,visa,"=""28500""",unknown
+TECOANILLO,visa,"=""28189""",unknown
+COLIMA,visa,"=""28000""",unknown
+VILLA DE ALVAREZ,visa,"=""28979""",unknown
+VILLA ALVAREZ,visa,"=""28978""",unknown
+CIUDAD DE VILLA DE ALVAREZ,visa,"=""28988""",unknown
+COMALA,visa,"=""28450""",unknown
+IXTLAHUACAN,visa,"=""28700""",unknown
+COQUIMATLAN,visa,"=""28400""",unknown
+TECOMAN,visa,"=""28100""",unknown
+ARMERIA,visa,"=""28350""",unknown
+MINATITLAN,visa,"=""28750""",unknown
+EL COLOMO,visa,"=""28800""",unknown
+NAYARIT,visa,"=""63724""",unknown
+MELAQUE,visa,"=""48980""",unknown
+CHIHUAHUA,visa,"=""32910""",unknown
+SINALOA,visa,"=""81700""",unknown
+BAJA CALIFORNIA SUR,visa,"=""23920""",unknown
+SONORA,visa,"=""83479""",unknown
+Manzanillo,western_union,"=""28863""",FARM GUAD SANTIAGO
+Colima,western_union,"=""28010""",OXXO UNIDAD MORELOS CLA
+Villa De Alvarez,western_union,"=""28979""",OXXO LAGUNAS CUL
+Cuauhtemoc,western_union,"=""28500""",OXXO EL TRAPICHE CLA
+Minatitlan,western_union,"=""28765""",OXXO PENA COLORADA CLA
+Tecoman,western_union,"=""28100""",OXXO LA ESTACION CLA
+Cerro De Ortega,western_union,"=""28900""",TELECOMM 06003
+Ixtlahuacan,western_union,"=""28700""",CAJA PROVIDENCIA - IXTLAHUACAN
+Armeria,western_union,"=""28350""",TELECOMM 06004
+Cuyutlan,western_union,"=""28350""",TELECOMM 06010
+Queseria,western_union,"=""28510""",TELECOMM 06016
+Madrid,western_union,"=""28910""",FERRETERIA ORIZ AP CASH
+Coquimatlan,western_union,"=""28400""",TELECOMM 06008
+Comala,western_union,"=""28450""",OXXO COMALA CENTRO CLA
+El Colomo,western_union,"=""28800""",TELECOMM 06011
+Salahua,western_union,"=""28869""",FARM GUAD BLVD MIGUEL DE LA MADRID COL

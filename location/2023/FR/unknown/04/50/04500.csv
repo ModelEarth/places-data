@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-NF904026,totalenergies,SARL FLORENZANO STATION AVIA,,RIEZ,,,FR,,https://store.totalenergies.fr/en_EN/NF904026,,Avia,Q300147
-,visa,,,QUINSON,,,FR,,,,,
-,visa,,,RIEZ,,,FR,,,,,
-,visa,,,RIEZ,,,FR,,,,,
+NF904026,totalenergies,SARL FLORENZANO STATION AVIA,,RIEZ,,04500,FR,,https://store.totalenergies.fr/en_EN/NF904026,,Avia,Q300147
+,visa,,,QUINSON,,04500,FR,,,,,
+,visa,,,RIEZ,,04500,FR,,,,,
+,visa,,,RIEZ,,04500,FR,,,,,

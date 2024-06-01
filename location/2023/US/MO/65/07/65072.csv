@@ -1,10 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-12804,cenex,Northshore Shopping,,Rocky Mount,MO,,US,+1 573-392-6402,,,Cenex,Q62127191
-1435064,usps,ROCKY MOUNT,,ROCKY MOUNT,MO,,US,+1 573-392-6402,,Mo-Fr 08:00-17:00; Sa 08:00-12:00,United States Postal Service,Q668687
-,visa,,,LAKE OZARK,MO,,US,,,,,
-,visa,,,ROCKY MOUNT,MO,,US,,,,,
-,visa,,,ROCK MOUNT,MO,,US,,,,,
-,visa,,,ROCKY MOUNT,MO,,US,,,,,
-,visa,,,ROCKY MOUNTAIN,MO,,US,,,,,
-,visa,,,ROCKY MOUNT,MO,,US,,,,,
-,visa,,,ROCKY MOUNT,MO,,US,,,,,
+12804,cenex,Northshore Shopping,,Rocky Mount,MO,65072,US,+1 573-392-6402,,,Cenex,Q62127191
+13332,dollar_general,Dollar General,,Rocky Mount,MO,65072,US,+1 573-375-5980,https://www.dollargeneral.com/store-directory/mo/rocky-mount/13332,Mo-Su 08:00-22:00,Dollar General,Q145168
+1435064,usps,ROCKY MOUNT,,ROCKY MOUNT,MO,65072,US,+1 573-392-6402,,Mo-Fr 08:00-17:00; Sa 08:00-12:00,United States Postal Service,Q668687
+,visa,,,LAKE OZARK,MO,65072,US,,,,,
+,visa,,,ROCKY MOUNT,MO,65072,US,,,,,
+,visa,,,ROCK MOUNT,MO,65072,US,,,,,
+,visa,,,ROCKY MOUNT,MO,65072,US,,,,,
+,visa,,,ROCKY MOUNTAIN,MO,65072,US,,,,,
+,visa,,,ROCKY MOUNT,MO,65072,US,,,,,
+,visa,,,ROCKY MOUNT,MO,65072,US,,,,,
+736c03811c3c9b0b3a71143ee3d01d08,western_union,DOLLAR GENERAL #13332,,Rocky Mount,MO,65072,US,+1 573-375-5980,https://location.westernunion.com/us/mo/rocky-mount/736c03811c3c9b0b3a71143ee3d01d08,Mo-Su 08:00-22:00,Western Union,Q861042

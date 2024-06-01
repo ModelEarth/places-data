@@ -1,8 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1356773,usps,CAMP HILL,,CAMP HILL,AL,,US,+1 256-896-4412,,"Mo-Fr 08:30-12:00,13:00-15:30; Sa 09:00-11:00",United States Postal Service,Q668687
-3685000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,328 S MAIN ST,CAMP HILL,AL,,US,,,,United States Postal Service,Q668687
-3685000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,328 S MAIN ST,CAMP HILL,AL,,US,,,,United States Postal Service,Q668687
-3685000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,328 S MAIN ST,CAMP HILL,AL,,US,,,,United States Postal Service,Q668687
-,visa,,,CAMP HILL,AL,,US,,,,,
-,visa,,,CAMP HILL,AL,,US,,,,,
-,visa,,,CAMP HILL,AL,,US,,,,,
+11639,dollar_general,Dollar General,,Camp Hill,AL,36850,US,+1 334-219-2020,https://www.dollargeneral.com/store-directory/al/camp-hill/11639,Mo-Su 08:00-20:00,Dollar General,Q145168
+1356773,usps,CAMP HILL,,CAMP HILL,AL,36850,US,+1 256-896-4412,,"Mo-Fr 08:30-12:00,13:00-15:30; Sa 09:00-11:00",United States Postal Service,Q668687
+3685000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,328 S MAIN ST,CAMP HILL,AL,36850,US,,,,United States Postal Service,Q668687
+3685000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,328 S MAIN ST,CAMP HILL,AL,36850,US,,,,United States Postal Service,Q668687
+3685000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,328 S MAIN ST,CAMP HILL,AL,36850,US,,,,United States Postal Service,Q668687
+,visa,,,CAMP HILL,AL,36850,US,,,,,
+,visa,,,CAMP HILL,AL,36850,US,,,,,
+,visa,,,CAMP HILL,AL,36850,US,,,,,

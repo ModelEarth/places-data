@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-4495,czech_post_cz,Mimoň,,,,,CZ,,,,Česká pošta,Q341090
-1200240,mol,Mimoň,Pražská 691,Mimoň,,,CZ,+420 724 634 027;+420,,Mo-Sa 06:00-22:00,MOL,Q549181
-,visa,,,MIMON,,,CZ,,,,,
-,visa,,,MIMOŇ,,,CZ,,,,,
-,visa,,,MIMON,,,CZ,,,,,
+4495,czech_post_cz,Mimoň,,,,47124,CZ,,,,Česká pošta,Q341090
+1200240,mol,Mimoň,Pražská 691,Mimoň,,47124,CZ,+420 724 634 027;+420,,Mo-Sa 06:00-22:00,MOL,Q549181
+,visa,,,MIMON,,47124,CZ,,,,,
+,visa,,,MIMOŇ,,47124,CZ,,,,,
+,visa,,,MIMON,,47124,CZ,,,,,

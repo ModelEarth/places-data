@@ -1,33 +1,33 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-141394,conad_it,Conad City,"VIA FALCONE E BORSELLINO SNC, 92020 RACALMUTO",,AG,,IT,+39 0922 949092,https://www.conad.it/ricerca-negozi/conad-city-via-falcone-e-borsellino-snc-92020-racalmuto--004632,"Mo-Sa 07:00-14:00,16:30-20:30",Conad City,Q57543102
-141622,conad_it,Conad,"VIA CAMPANIA 18/20, 92020 SAN GIOVANNI GEMINI",,AG,,IT,+39 0922 909714,https://www.conad.it/ricerca-negozi/conad-via-campania-18-20-92020-san-giovanni-gemini--009529,Mo-Sa 08:30-20:30; Su 09:00-13:00,Conad,Q639075
-73640950,moneygram,VARS VIAGGI,,PALMA DI MONTECHIARO,AG,,IT,+39 0922 962445,,Mo-Su 07:30-21:00,MoneyGram,Q1944412
-00PV009573,q8_italia,Q8,,RACALMUTO,AG,,IT,,,,Q8,Q1634762
-00PV009578,q8_italia,Q8,,S. STEFANO DI QUISQUINA,AG,,IT,,,,Q8,Q1634762
-00PV009642,q8_italia,Q8,,RACALMUTO,AG,,IT,,,,Q8,Q1634762
-,visa,,,RACALMUTO,AG,,IT,,,,,
-,visa,,,PALMA DI MONTECHIARO,AG,,IT,,,,,
-,visa,,,PALMA DI MONTECHIARO,AG,,IT,,,,,
-,visa,,,PALMA DI MONTECHIARO,AG,,IT,,,,,
-,visa,,,PALMA DI MONTECHIARO,AG,,IT,,,,,
-,visa,,,CAMASTRA,AG,,IT,,,,,
-,visa,,,CASTROFILIPPO,AG,,IT,,,,,
-,visa,,,SANTA ELISABETTA,AG,,IT,,,,,
-,visa,,,GROTTE,AG,,IT,,,,,
-,visa,,,RACALMUTO,AG,,IT,,,,,
-,visa,,,RACALMUTO,AG,,IT,,,,,
-,visa,,,SANT'ANGELO MUXARO,AG,,IT,,,,,
-,visa,,,SAN BIAGIO PLATANI,AG,,IT,,,,,
-,visa,,,VILLAFRANCA SICULA,AG,,IT,,,,,
-,visa,,,SANTO STEFANO QUISQUINA,AG,,IT,,,,,
-,visa,,,SANTO STEFANO QUISQUINA,AG,,IT,,,,,
-,visa,,,SAN GIOVANNI GEMINI,AG,,IT,,,,,
-,visa,,,SAN GIOVANNI GEMINI,AG,,IT,,,,,
-,visa,,,SAN GIOVANNI GEMINI,AG,,IT,,,,,
-,visa,,,SAN GIOVANNI GEMINI,AG,,IT,,,,,
-,visa,,,SAN GIOVANNI GEMINI,AG,,IT,,,,,
-ce6c6049df15ef88b6f755eedd4723da,western_union,CLEMENTI VINCENZO,,Palma Di Montechiaro,AGRIGENTO,,IT,+39 0922 962445,https://location.westernunion.com/it/agrigento/palma-di-montechiaro/ce6c6049df15ef88b6f755eedd4723da,Mo-Fr 09:00-20:00; Sa 09:00-13:00,Western Union,Q861042
-9dbb842d22f293da0f1b1137f7d28cbf,western_union,MANTIONE LILIANA,,Castrofilippo,AGRIGENTO,,IT,+39 0922 829239,https://location.westernunion.com/it/agrigento/castrofilippo/9dbb842d22f293da0f1b1137f7d28cbf,Mo-Sa 07:30-21:30,Western Union,Q861042
-da4c35870bef442794795402b83a490a,western_union,CARAMAZZA GIOACCHINO,,Racalmuto,AGRIGENTO,,IT,+39 0922 628282,https://location.westernunion.com/it/agrigento/racalmuto/da4c35870bef442794795402b83a490a,Mo-Sa 06:30-20:30,Western Union,Q861042
-f492d4e6a5fe93d1b3cde25e1c983da8,western_union,FEDERICO SIMONE,,San Giovanni Gemini,AGRIGENTO,,IT,+39 0922 836877,https://location.westernunion.com/it/agrigento/san-giovanni-gemini/f492d4e6a5fe93d1b3cde25e1c983da8,Mo-Sa 07:00-22:30; Su 07:00-14:00,Western Union,Q861042
-eecaa74038742178ed6d3737ed2ca8c2,western_union,PLATANI TRAVEL DI CIMINNISI GIUSEPPE,,San Giovanni Gemini,AGRIGENTO,,IT,+39 0922 904531,https://location.westernunion.com/it/agrigento/san-giovanni-gemini/eecaa74038742178ed6d3737ed2ca8c2,Mo-Fr 09:00-20:00; Sa 09:00-13:00,Western Union,Q861042
+141394,conad_it,Conad City,"VIA FALCONE E BORSELLINO SNC, 92020 RACALMUTO",,AG,92020,IT,+39 0922 949092,https://www.conad.it/ricerca-negozi/conad-city-via-falcone-e-borsellino-snc-92020-racalmuto--004632,"Mo-Sa 07:00-14:00,16:30-20:30",Conad City,Q57543102
+141622,conad_it,Conad,"VIA CAMPANIA 18/20, 92020 SAN GIOVANNI GEMINI",,AG,92020,IT,+39 0922 909714,https://www.conad.it/ricerca-negozi/conad-via-campania-18-20-92020-san-giovanni-gemini--009529,Mo-Sa 08:30-20:30; Su 09:00-13:00,Conad,Q639075
+73640950,moneygram,VARS VIAGGI,,PALMA DI MONTECHIARO,AG,92020,IT,+39 0922 962445,,Mo-Su 07:30-21:00,MoneyGram,Q1944412
+00PV009573,q8_italia,Q8,,RACALMUTO,AG,92020,IT,,,,Q8,Q1634762
+00PV009578,q8_italia,Q8,,S. STEFANO DI QUISQUINA,AG,92020,IT,,,,Q8,Q1634762
+00PV009642,q8_italia,Q8,,RACALMUTO,AG,92020,IT,,,,Q8,Q1634762
+,visa,,,RACALMUTO,AG,92020,IT,,,,,
+,visa,,,PALMA DI MONTECHIARO,AG,92020,IT,,,,,
+,visa,,,PALMA DI MONTECHIARO,AG,92020,IT,,,,,
+,visa,,,PALMA DI MONTECHIARO,AG,92020,IT,,,,,
+,visa,,,PALMA DI MONTECHIARO,AG,92020,IT,,,,,
+,visa,,,CAMASTRA,AG,92020,IT,,,,,
+,visa,,,CASTROFILIPPO,AG,92020,IT,,,,,
+,visa,,,SANTA ELISABETTA,AG,92020,IT,,,,,
+,visa,,,GROTTE,AG,92020,IT,,,,,
+,visa,,,RACALMUTO,AG,92020,IT,,,,,
+,visa,,,RACALMUTO,AG,92020,IT,,,,,
+,visa,,,SANT'ANGELO MUXARO,AG,92020,IT,,,,,
+,visa,,,SAN BIAGIO PLATANI,AG,92020,IT,,,,,
+,visa,,,VILLAFRANCA SICULA,AG,92020,IT,,,,,
+,visa,,,SANTO STEFANO QUISQUINA,AG,92020,IT,,,,,
+,visa,,,SANTO STEFANO QUISQUINA,AG,92020,IT,,,,,
+,visa,,,SAN GIOVANNI GEMINI,AG,92020,IT,,,,,
+,visa,,,SAN GIOVANNI GEMINI,AG,92020,IT,,,,,
+,visa,,,SAN GIOVANNI GEMINI,AG,92020,IT,,,,,
+,visa,,,SAN GIOVANNI GEMINI,AG,92020,IT,,,,,
+,visa,,,SAN GIOVANNI GEMINI,AG,92020,IT,,,,,
+ce6c6049df15ef88b6f755eedd4723da,western_union,CLEMENTI VINCENZO,,Palma Di Montechiaro,AGRIGENTO,92020,IT,+39 0922 962445,https://location.westernunion.com/it/agrigento/palma-di-montechiaro/ce6c6049df15ef88b6f755eedd4723da,Mo-Fr 09:00-20:00; Sa 09:00-13:00,Western Union,Q861042
+9dbb842d22f293da0f1b1137f7d28cbf,western_union,MANTIONE LILIANA,,Castrofilippo,AGRIGENTO,92020,IT,+39 0922 829239,https://location.westernunion.com/it/agrigento/castrofilippo/9dbb842d22f293da0f1b1137f7d28cbf,Mo-Sa 07:30-21:30,Western Union,Q861042
+da4c35870bef442794795402b83a490a,western_union,CARAMAZZA GIOACCHINO,,Racalmuto,AGRIGENTO,92020,IT,+39 0922 628282,https://location.westernunion.com/it/agrigento/racalmuto/da4c35870bef442794795402b83a490a,Mo-Sa 06:30-20:30,Western Union,Q861042
+f492d4e6a5fe93d1b3cde25e1c983da8,western_union,FEDERICO SIMONE,,San Giovanni Gemini,AGRIGENTO,92020,IT,+39 0922 836877,https://location.westernunion.com/it/agrigento/san-giovanni-gemini/f492d4e6a5fe93d1b3cde25e1c983da8,Mo-Sa 07:00-22:30; Su 07:00-14:00,Western Union,Q861042
+eecaa74038742178ed6d3737ed2ca8c2,western_union,PLATANI TRAVEL DI CIMINNISI GIUSEPPE,,San Giovanni Gemini,AGRIGENTO,92020,IT,+39 0922 904531,https://location.westernunion.com/it/agrigento/san-giovanni-gemini/eecaa74038742178ed6d3737ed2ca8c2,Mo-Fr 09:00-20:00; Sa 09:00-13:00,Western Union,Q861042

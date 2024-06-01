@@ -1,82 +1,82 @@
 City,Place Name,Zipcode,Name
-Huelva,alamo,,unknown,Huelva Train Station
-Aljaraque,aldi_nord_es,,unknown,ALDI
-Moguer,aldi_nord_es,,unknown,ALDI
-Huelva,aldi_nord_es,,unknown,ALDI
-Cartaya,aldi_nord_es,,unknown,ALDI
-Huelva,avis,,unknown,Avis Spain Huelva
-Vitoria,bmw_group,,unknown,Motor Gorbea
-Huelva,bmw_group,,unknown,Movitransa
-Huelva,burgerking,,unknown,Burger King
-Aljaraque,burgerking,,unknown,Burger King
-Punta Umbria,burgerking,,unknown,Burger King
-Lepe,burgerking,,unknown,Burger King
-Islantilla,burgerking,,unknown,Burger King
-Cartaya,carrefour_es,,unknown,EESS Cartaya
-Zigoitia,carrefour_es,,unknown,Outlet Gorbeia
-Huelva,carrefour_es,,unknown,Carrefour Express Roque Barcia
-La Palma del Condado,carrefour_es,,unknown,Carrefour Express EESS Palma Del Condado - Genoves
-Vitoria,carrefour_es,,unknown,Carrefour Market Aretxabaleta
-Vitoria Gasteiz,carrefour_es,,unknown,Carrefour Express Getaria
-Oion ,carrefour_es,,unknown,Carrefour Express Oion
-Amurrio,carrefour_es,,unknown,Carrefour Express EESS Amurrio
-Luco,carrefour_es,,unknown,Carrefour Express EESS Luco
-Mazagón - Moguer,carrefour_es,,unknown,Carrefour Express Mazagón
-San Roman De San Millan,carrefour_es,,unknown,Carrefour Express EESS Araia San Millan - Álava
-Matalascañas,carrefour_es,,unknown,Carrefour Express EESS Matalascañas - Huelva
-Huelva,mcdonalds_es,Avenida Fuerzas Armadas s/n,unknown,Huelva Norte
-Huelva,mcdonalds_es,Avda. Molino de la Vega s/n,unknown,Huelva Puente del Odiel
-Lepe,mcdonalds_es,Avd. Blas Infante s/n,unknown,Lepe
-Ayamonte,mcdonalds_es,Avda. de Guatemala nº 2,unknown,Ayamonte
-Huelva,national,,unknown,Huelva Train Station
-Valverde del Camino,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
-Aracena,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
-Moguer,peluquerias_low_cost_es,,unknown,Peluquerías Low Cost
-Huelva,ricoh_europe,,unknown,Compañía Ofimática F.M. 4
-RIVABELLOSA,shell,,unknown,RIVABELLOSA
-VITORIA,shell,,unknown,BETOÑO
-HUELVA,shell,,unknown,JUAN RAMON JIMENEZ
-CARTAYA,shell,,unknown,CARTAYA
-ALMONTE,visa,,unknown,unknown
-PALOS DE LA FRONTERA,visa,,unknown,unknown
-HUELVA,visa,,unknown,unknown
-MOGUER,visa,,unknown,unknown
-LEPE,visa,,unknown,unknown
-Huelva,vodafone_es,,unknown,Vodafone El Corte Inglés Alcalde Federico Molina
-Vitoria-Gasteiz,vodafone_es,,unknown,Vodafone Eduardo Dato
-Llodio,vodafone_es,,unknown,Vodafone Llodio
-Vitoria,vodafone_es,,unknown,Vodafone El Corte Inglés Vitoria
-Aracena,vodafone_es,,unknown,Vodafone Aracena
-Lepe,vodafone_es,,unknown,Punto Vodafone Lepe
-Isla Cristina,vodafone_es,,unknown,Vodafone Isla Cristina
-Bollullos Par Del Condado,vodafone_es,,unknown,Vodafone Bollullos - Beneficiados
-Santa Olalla Del Cala,western_union,,unknown,CORREOS Y TELEGRAFOS
-Bollullos Par Del Condado,western_union,,unknown,SUPERMERCAGUSMI
-Aracena,western_union,,unknown,CORREOS Y TELEGRAFOS
-Aroche,western_union,,unknown,CORREOS Y TELEGRAFOS
-Cortegana,western_union,,unknown,CORREOS Y TELEGRAFOS
-Nerva,western_union,,unknown,CORREOS Y TELEGRAFOS
-Minas De Riotinto,western_union,,unknown,CORREOS Y TELEGRAFOS
-Zalamea La Real,western_union,,unknown,CORREOS Y TELEGRAFOS
-Valverde Del Camino,western_union,,unknown,CORREOS Y TELEGRAFOS
-Puebla De Guzman,western_union,,unknown,CORREOS Y TELEGRAFOS
-Alosno,western_union,,unknown,CORREOS Y TELEGRAFOS
-San Bartolome De La Torre,western_union,,unknown,ELECTROTORRE SAN BARTOLOME
-La Palma Del Condado,western_union,,unknown,CORREOS Y TELEGRAFOS
-Trigueros,western_union,,unknown,CORREOS Y TELEGRAFOS
-Gibraleon,western_union,,unknown,CORREOS Y TELEGRAFOS
-Lucena Del Puerto,western_union,,unknown,EXPENDEDURIA UNICA LUCENA DEL PUERTO
-Almonte,western_union,,unknown,EXPENDEDURIA N 3 MATALASCANAS
-Bonares,western_union,,unknown,CORREOS Y TELEGRAFOS
-Rociana Del Condado,western_union,,unknown,COMERCIO ZACARIAS
-Moguer,western_union,,unknown,BAZAR RGUIGUE
-Huelva,western_union,,unknown,CORREOS Y TELEGRAFOS
-Cartaya,western_union,,unknown,LOCUTORIO JAMAL
-Aljaraque,western_union,,unknown,CORREOS Y TELEGRAFOS
-San Juan Del Puerto,western_union,,unknown,CORREOS Y TELEGRAFOS
-Lepe,western_union,,unknown,HOLA MOBI
-Palos De La Frontera,western_union,,unknown,GRUPO SIN LIMITE
-Ayamonte,western_union,,unknown,MS MOVIL
-Isla Cristina,western_union,,unknown,CORREOS Y TELEGRAFOS
-Punta Umbria,western_union,,unknown,CORREOS Y TELEGRAFOS
-Matalasca�as,western_union,,unknown,CORREOS Y TELEGRAFOS
+Huelva,alamo,"=""21003""",Huelva Train Station
+Aljaraque,aldi_nord_es,"=""21120""",ALDI
+Moguer,aldi_nord_es,"=""21800""",ALDI
+Huelva,aldi_nord_es,"=""21004""",ALDI
+Cartaya,aldi_nord_es,"=""21450""",ALDI
+Huelva,avis,"=""21003""",Avis Spain Huelva
+Vitoria,bmw_group,"=""01007""",Motor Gorbea
+Huelva,bmw_group,"=""21007""",Movitransa
+Huelva,burgerking,"=""21001""",Burger King
+Aljaraque,burgerking,"=""21120""",Burger King
+Punta Umbria,burgerking,"=""21100""",Burger King
+Lepe,burgerking,"=""21440""",Burger King
+Islantilla,burgerking,"=""21410""",Burger King
+Cartaya,carrefour_es,"=""21450""",EESS Cartaya
+Zigoitia,carrefour_es,"=""01196""",Outlet Gorbeia
+Huelva,carrefour_es,"=""21003""",Carrefour Express Roque Barcia
+La Palma del Condado,carrefour_es,"=""21700""",Carrefour Express EESS Palma Del Condado - Genoves
+Vitoria,carrefour_es,"=""01006""",Carrefour Market Aretxabaleta
+Vitoria Gasteiz,carrefour_es,"=""01010""",Carrefour Express Getaria
+Oion ,carrefour_es,"=""01320 """,Carrefour Express Oion
+Amurrio,carrefour_es,"=""01470""",Carrefour Express EESS Amurrio
+Luco,carrefour_es,"=""01510""",Carrefour Express EESS Luco
+Mazagón - Moguer,carrefour_es,"=""21130""",Carrefour Express Mazagón
+San Roman De San Millan,carrefour_es,"=""01250""",Carrefour Express EESS Araia San Millan - Álava
+Matalascañas,carrefour_es,"=""21760""",Carrefour Express EESS Matalascañas - Huelva
+Huelva,mcdonalds_es,"=""21007""",Huelva Norte
+Huelva,mcdonalds_es,"=""21002""",Huelva Puente del Odiel
+Lepe,mcdonalds_es,"=""21440""",Lepe
+Ayamonte,mcdonalds_es,"=""21400""",Ayamonte
+Huelva,national,"=""21003""",Huelva Train Station
+Valverde del Camino,peluquerias_low_cost_es,"=""21600""",Peluquerías Low Cost
+Aracena,peluquerias_low_cost_es,"=""21200""",Peluquerías Low Cost
+Moguer,peluquerias_low_cost_es,"=""21800""",Peluquerías Low Cost
+Huelva,ricoh_europe,"=""21002""",Compañía Ofimática F.M. 4
+RIVABELLOSA,shell,"=""01213""",RIVABELLOSA
+VITORIA,shell,"=""01013""",BETOÑO
+HUELVA,shell,"=""21005""",JUAN RAMON JIMENEZ
+CARTAYA,shell,"=""21450""",CARTAYA
+ALMONTE,visa,"=""21730""",unknown
+PALOS DE LA FRONTERA,visa,"=""21810""",unknown
+HUELVA,visa,"=""21001""",unknown
+MOGUER,visa,"=""21800""",unknown
+LEPE,visa,"=""21440""",unknown
+Huelva,vodafone_es,"=""21006""",Vodafone El Corte Inglés Alcalde Federico Molina
+Vitoria-Gasteiz,vodafone_es,"=""01005""",Vodafone Eduardo Dato
+Llodio,vodafone_es,"=""01400""",Vodafone Llodio
+Vitoria,vodafone_es,"=""01004""",Vodafone El Corte Inglés Vitoria
+Aracena,vodafone_es,"=""21200""",Vodafone Aracena
+Lepe,vodafone_es,"=""21440""",Punto Vodafone Lepe
+Isla Cristina,vodafone_es,"=""21410""",Vodafone Isla Cristina
+Bollullos Par Del Condado,vodafone_es,"=""21710""",Vodafone Bollullos - Beneficiados
+Santa Olalla Del Cala,western_union,"=""21260""",CORREOS Y TELEGRAFOS
+Bollullos Par Del Condado,western_union,"=""21710""",SUPERMERCAGUSMI
+Aracena,western_union,"=""21200""",CORREOS Y TELEGRAFOS
+Aroche,western_union,"=""21240""",CORREOS Y TELEGRAFOS
+Cortegana,western_union,"=""21230""",CORREOS Y TELEGRAFOS
+Nerva,western_union,"=""21670""",CORREOS Y TELEGRAFOS
+Minas De Riotinto,western_union,"=""21660""",CORREOS Y TELEGRAFOS
+Zalamea La Real,western_union,"=""21640""",CORREOS Y TELEGRAFOS
+Valverde Del Camino,western_union,"=""21600""",CORREOS Y TELEGRAFOS
+Puebla De Guzman,western_union,"=""21550""",CORREOS Y TELEGRAFOS
+Alosno,western_union,"=""21520""",CORREOS Y TELEGRAFOS
+San Bartolome De La Torre,western_union,"=""21510""",ELECTROTORRE SAN BARTOLOME
+La Palma Del Condado,western_union,"=""21700""",CORREOS Y TELEGRAFOS
+Trigueros,western_union,"=""21620""",CORREOS Y TELEGRAFOS
+Gibraleon,western_union,"=""21500""",CORREOS Y TELEGRAFOS
+Lucena Del Puerto,western_union,"=""21820""",EXPENDEDURIA UNICA LUCENA DEL PUERTO
+Almonte,western_union,"=""21760""",EXPENDEDURIA N 3 MATALASCANAS
+Bonares,western_union,"=""21830""",CORREOS Y TELEGRAFOS
+Rociana Del Condado,western_union,"=""21720""",COMERCIO ZACARIAS
+Moguer,western_union,"=""21800""",BAZAR RGUIGUE
+Huelva,western_union,"=""21003""",CORREOS Y TELEGRAFOS
+Cartaya,western_union,"=""21450""",LOCUTORIO JAMAL
+Aljaraque,western_union,"=""21110""",CORREOS Y TELEGRAFOS
+San Juan Del Puerto,western_union,"=""21610""",CORREOS Y TELEGRAFOS
+Lepe,western_union,"=""21440""",HOLA MOBI
+Palos De La Frontera,western_union,"=""21810""",GRUPO SIN LIMITE
+Ayamonte,western_union,"=""21400""",MS MOVIL
+Isla Cristina,western_union,"=""21410""",CORREOS Y TELEGRAFOS
+Punta Umbria,western_union,"=""21100""",CORREOS Y TELEGRAFOS
+Matalasca�as,western_union,"=""21760""",CORREOS Y TELEGRAFOS

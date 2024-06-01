@@ -1,10 +1,10 @@
 City,Place Name,Zipcode,Name
-LONDON,aveda,,unknown,STRESS EXCHANGE LTD
-London,fedex,,unknown,FedEx Station
-Hornsey,fedex,,unknown,FedEx Station
-Beckton,fedex,,unknown,FedEx Station
-South Wirral,hugo_boss,,unknown,BOSS Menswear Outlet
-London,hugo_boss,,unknown,BOSS Menswear Store
-Middlesex,hugo_boss,,unknown,BOSS Temp Outlet
-LONDON,hugo_boss,,unknown,BOSS Menswear Shop
-Kingston upon Thames,hugo_boss,,unknown,BOSS Menswear Shop
+LONDON,aveda,"=""SE1 2TU""",STRESS EXCHANGE LTD
+London,fedex,"=""SE1 5SF""",FedEx Station
+Hornsey,fedex,"=""N8 9DG""",FedEx Station
+Beckton,fedex,"=""E6 7FF""",FedEx Station
+South Wirral,hugo_boss,"=""CH65 9JJ""",BOSS Menswear Outlet
+London,hugo_boss,"=""RH6 0NN""",BOSS Menswear Store
+Middlesex,hugo_boss,"=""HA9 0FD""",BOSS Temp Outlet
+LONDON,hugo_boss,"=""SW7 1DT""",BOSS Menswear Shop
+Kingston upon Thames,hugo_boss,"=""KT1 1TX""",BOSS Menswear Shop

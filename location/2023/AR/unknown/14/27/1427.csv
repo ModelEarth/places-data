@@ -1,10 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-Ford60648ARGes,ford,AUTO SPECIAL,,Capital Federal,,,AR,,www.autospecial.com.ar,,Ford,Q44294
-AR_10038812,shell,DEHEZA S.A.,,CAPITAL FEDERAL,,,AR,+54 11 4553-5020,https://find.shell.com/ar/fuel/AR_10038812-deheza-s-a,24/7,Shell,Q110716465
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
-,visa,,,CAPITAL FEDERAL,,,AR,,,,,
+Ford60648ARGes,ford,AUTO SPECIAL,,Capital Federal,,1427,AR,,www.autospecial.com.ar,,Ford,Q44294
+bike_buenosaires:102,gbfs,102 - ROSETI,,,,1427,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+bike_buenosaires:400,gbfs,313 - De Los Incas,,,,1427,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+bike_buenosaires:512,gbfs,195 - PARQUE CHAS,,,,1427,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+bike_buenosaires:521,gbfs,226 - AV. WARNES,,,,1427,AR,,https://www.buenosaires.gob.ar/ecobici,,Ecobici,
+AR_10038812,shell,DEHEZA S.A.,,CAPITAL FEDERAL,,1427,AR,+54 11 4553-5020,https://find.shell.com/ar/fuel/AR_10038812-deheza-s-a,24/7,Shell,Q110716465
+,visa,,,CAPITAL FEDERAL,,1427,AR,,,,,
+,visa,,,CAPITAL FEDERAL,,1427,AR,,,,,
+,visa,,,CAPITAL FEDERAL,,1427,AR,,,,,
+,visa,,,CAPITAL FEDERAL,,1427,AR,,,,,
+,visa,,,CAPITAL FEDERAL,,1427,AR,,,,,
+,visa,,,CAPITAL FEDERAL,,1427,AR,,,,,
+,visa,,,CAPITAL FEDERAL,,1427,AR,,,,,

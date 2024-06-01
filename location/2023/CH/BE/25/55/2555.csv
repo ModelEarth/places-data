@@ -1,13 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00140,audi,AMAG Biel-Bienne,"Römerstrasse 16-18, 2555 Brügg bei Biel",Brügg bei Biel,Bern,,CH,+41 32 366 51 51,,,Audi,Q23317
-55185196,deichmann,DOSENBACH Filiale Brügg Erlenstrasse 40,,Brügg,Bern,,CH,+41 32 372 72 26,https://stores.dosenbach.ch/ch-de/ch/bern/bruegg/erlenstrasse-40,Mo-Th 08:30-20:00; Fr 08:30-21:00; Sa 08:00-17:00,Dosenbach,Q2677329
-223-00140,skoda,AMAG Automobil und Motoren AG AMAG Biel,,,BE,,CH,,,,Skoda,Q29637
-,visa,,,BRUEGG,BE,,CH,,,,,
-,visa,,,BRUEGG,BE,,CH,,,,,
-,visa,,,BRUGG BE,BE,,CH,,,,,
-,visa,,,BRUGG BE,BE,,CH,,,,,
-,visa,,,BRUEGG BE,BE,,CH,,,,,
-,visa,,,BRUEGG,BE,,CH,,,,,
-,visa,,,BRUEGG,BE,,CH,,,,,
-,visa,,,BRUEGG B. BIEL,BE,,CH,,,,,
-,visa,,,BRUEGG BE,BE,,CH,,,,,
+CHEA00140,audi,AMAG Biel-Bienne,"Römerstrasse 16-18, 2555 Brügg bei Biel",Brügg bei Biel,Bern,2555,CH,+41 32 366 51 51,,,Audi,Q23317
+55185196,deichmann,DOSENBACH Filiale Brügg Erlenstrasse 40,,Brügg,Bern,2555,CH,+41 32 372 72 26,https://stores.dosenbach.ch/ch-de/ch/bern/bruegg/erlenstrasse-40,Mo-Th 08:30-20:00; Fr 08:30-21:00; Sa 08:00-17:00,Dosenbach,Q2677329
+223-00140,skoda,AMAG Automobil und Motoren AG AMAG Biel,,,BE,2555,CH,,,,Skoda,Q29637
+,visa,,,BRUEGG,BE,2555,CH,,,,,
+,visa,,,BRUEGG,BE,2555,CH,,,,,
+,visa,,,BRUGG BE,BE,2555,CH,,,,,
+,visa,,,BRUGG BE,BE,2555,CH,,,,,
+,visa,,,BRUEGG BE,BE,2555,CH,,,,,
+,visa,,,BRUEGG,BE,2555,CH,,,,,
+,visa,,,BRUEGG,BE,2555,CH,,,,,
+,visa,,,BRUEGG B. BIEL,BE,2555,CH,,,,,
+,visa,,,BRUEGG BE,BE,2555,CH,,,,,

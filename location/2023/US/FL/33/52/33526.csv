@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-40625,citi,ATM Circle K,,Springhill,FL,,US,,,,Citibank,Q857063
-,visa,,,DADE CITY,FL,,US,,,,,
-,visa,,,SPRING HILL,FL,,US,,,,,
+40625,citi,ATM Circle K,,Springhill,FL,33526,US,,,,Citibank,Q857063
+,visa,,,DADE CITY,FL,33526,US,,,,,
+,visa,,,SPRING HILL,FL,33526,US,,,,,

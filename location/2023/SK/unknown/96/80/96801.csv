@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-166,lidl_sk,Lidl,,Nová Baňa,,,SK,,,,Lidl,Q151954
-SK_EXT_00139,totalenergies,Nová Baňa,,Nová Baňa,,,SK,,https://store.totalenergies.fr/en_EN/SK_EXT_00139,,Slovnaft,Q1587563
-,visa,,,NOVA BAŇA,,,SK,,,,,
-,visa,,,NOVA BANA,,,SK,,,,,
+166,lidl_sk,Lidl,,Nová Baňa,,96801,SK,,,,Lidl,Q151954
+SK_EXT_00139,totalenergies,Nová Baňa,,Nová Baňa,,96801,SK,,https://store.totalenergies.fr/en_EN/SK_EXT_00139,,Slovnaft,Q1587563
+,visa,,,NOVA BAŇA,,96801,SK,,,,,
+,visa,,,NOVA BANA,,96801,SK,,,,,

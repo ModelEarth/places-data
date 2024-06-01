@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-780,gamestop_de,München Pep Neuperlach,,München,BY,,DE,+49 89 45019727,,Mo-Sa 09:30-20:00,GameStop,Q202210
-https://www.mediamarkt.de/de/store/muenchen-pep-13,media_markt_de,MediaMarkt München PEP,,München,BY,,DE,+49 221 22243333,https://www.mediamarkt.de/de/store/muenchen-pep-13,Mo-Sa 10:00-20:00,MediaMarkt,Q2381223
-251,nordsee,NORDSEE München Perlacher Einkaufs-Passagen,,München,Bavaria,,DE,+49 89 67920126,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20M%C3%BCnchen%20Perlacher%20Einkaufs-Passagen-251,Mo-Sa 09:30-20:00,Nordsee,Q74866
-1018771,starbucks_eu,"Muenchen, PEP Einkaufszentrum","Thomas Dehler Strasse 12, 81737 Muenchen",Muenchen,Bavaria,,DE,,,,Starbucks,Q37158
+780,gamestop_de,München Pep Neuperlach,,München,BY,81737,DE,+49 89 45019727,,Mo-Sa 09:30-20:00,GameStop,Q202210
+https://www.mediamarkt.de/de/store/muenchen-pep-13,media_markt_de,MediaMarkt München PEP,,München,BY,81737,DE,+49 221 22243333,https://www.mediamarkt.de/de/store/muenchen-pep-13,Mo-Sa 10:00-20:00,MediaMarkt,Q2381223
+251,nordsee,NORDSEE München Perlacher Einkaufs-Passagen,,München,Bavaria,81737,DE,+49 89 67920126,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20M%C3%BCnchen%20Perlacher%20Einkaufs-Passagen-251,Mo-Sa 09:30-20:00,Nordsee,Q74866
+1018771,starbucks_eu,"Muenchen, PEP Einkaufszentrum","Thomas Dehler Strasse 12, 81737 Muenchen",Muenchen,Bavaria,81737,DE,,,,Starbucks,Q37158

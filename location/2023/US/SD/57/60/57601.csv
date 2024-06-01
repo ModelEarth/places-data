@@ -1,36 +1,46 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-24081,asics_us,Anderson’s Shoes,314 M Main Street,Mobridge,SD,,US,+1 605-845-3578,,,asics,Q327247
-163059,bluerhino,Family Dollar #07485,,MOBRIDGE,SD,,US,+1 605-301-3338,,,Blue Rhino,Q65681213
-240658,bluerhino,Circle K #2746491 (Holiday),,Mobridge,SD,,US,+1 605-845-2907,,,Blue Rhino,Q65681213
-94272,bluerhino,Runnings Supply #24,,Mobridge,SD,,US,+1 605-845-7252,,,Blue Rhino,Q65681213
-13922,chevrolet,"BEADLE'S CHEVROLET-GMC, LLC",,Mobridge,SD,,US,+1 605-845-7277,https://www.beadleautogroup.com,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Chevrolet,Q29570
-55900,citi,ATM FIRST INTERSTATE BANK,,Mobridge,SD,,US,,,,Citibank,Q857063
-53620,citi,ATM DACOTAH BANK,,Mobridge,SD,,US,,,,Citibank,Q857063
-https://local.fedex.com/#25231443,fedex,,,Mobridge,SD,,US,+1 800-463-3339,https://local.fedex.com/en-us/sd/mobridge/piraa,,FedEx,Q459477
-Motorcraft5116USAEnglish,ford,Beadle's Sales,,South Dakota,SD,,US,+1 605-845-3671,,,Ford,Q44294
-https://www.ford.com/dealerships/dealer-details/sd/mobridge/beadle%27s-sales/,ford_dealers_us,Beadle's Sales,,Mobridge,SD,,US,+1 888-257-9649,https://www.ford.com/dealerships/dealer-details/sd/mobridge/beadle's-sales/,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Ford Motor Company,Q44294
-39547,h_r_block,H&R Block,,Mobridge,SD,,US,+1 605-845-3970,https://www.hrblock.com/local-tax-offices/south-dakota/mobridge/503-w-grand-crossing/39547/,,H&R Block,Q5627799
-https://stations.sinclairoil.com/sd/mobridge/705-w-grand-xing,sinclair_us,Sinclair Gas Station,,Mobridge,SD,,US,+1 605-845-3382,https://stations.sinclairoil.com/sd/mobridge/705-w-grand-xing,Mo-Su 06:00-23:00,Sinclair,Q1290900
-https://restaurants.subway.com/#14908043,subway,Subway,,Mobridge Walworth,SD,,US,+1 605-845-7299,https://restaurants.subway.com/united-states/sd/mobridge/310-west-grand-xing,Mo 09:00-22:00; Tu 15:00-22:00; We-Su 09:00-22:00,Subway,Q244457
-583730,taco_johns_us,Mobridge,"221 E Grand Crossing, Mobridge SD 57601",Mobridge,SD,,US,+1 605-845-7559,https://locations.tacojohns.com/sd/mobridge/221-e-grand-crossing/,Mo-Su 07:00-22:00,Taco John's,Q7673962
-1373429,usps,MOBRIDGE,,MOBRIDGE,SD,,US,+1 605-845-5770,,Mo-Fr 08:00-17:30; Sa 08:00-11:30,United States Postal Service,Q668687
-5760100002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,214 W GRAND XING,MOBRIDGE,SD,,US,,,,United States Postal Service,Q668687
-5760100003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,404 N MAIN ST,MOBRIDGE,SD,,US,,,,United States Postal Service,Q668687
-5760100007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,404 N MAIN ST,MOBRIDGE,SD,,US,,,,United States Postal Service,Q668687
-5760100008,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,404 N MAIN ST,MOBRIDGE,SD,,US,,,,United States Postal Service,Q668687
-,visa,,,MOBRIDGE,SD,,US,,,,,
-,visa,,,MOBRIDGE,SD,,US,,,,,
-,visa,,,MOBRIDGE,SD,,US,,,,,
-,visa,,,MOBRIDGE,SD,,US,,,,,
-,visa,,,MOBRIDGE,SD,,US,,,,,
-,visa,,,MOBRIDGE,SD,,US,,,,,
-,visa,,,MOBRIDGE,SD,,US,,,,,
-,visa,,,MOBRIDGE,SD,,US,,,,,
-,visa,,,MOBRIDGE,SD,,US,,,,,
-,visa,,,MOBRIDGE,SD,,US,,,,,
-,visa,,,MOBRIDGE,SD,,US,,,,,
-,visa,,,MOBRIDGE,SD,,US,,,,,
-,visa,,,MOBRIDGE,SD,,US,,,,,
-,visa,,,MOBRIDGE,SD,,US,,,,,
-,visa,,,MOBRIDGE,SD,,US,,,,,
-405__N__MAIN__ST_MOBRIDGE_SD_57601,wellsfargo,Wells Fargo,405 N MAIN ST,MOBRIDGE,SD,,US,+1 605-845-3651,https://www.wellsfargo.com/locator/bank/405__N__MAIN__ST_MOBRIDGE_SD_57601/,Mo-Fr 09:00-16:00,Wells Fargo,Q744149
+16103,ace_hardware,Mobridge Ace Hardware,,Mobridge,SD,57601,US,+1 605-845-3498,,Mo-Sa 08:00-18:00; Su 09:00-17:00,Ace Hardware,Q4672981
+24081,asics_us,Anderson’s Shoes,314 M Main Street,Mobridge,SD,57601,US,+1 605-845-3578,,,asics,Q327247
+163059,bluerhino,Family Dollar #07485,,MOBRIDGE,SD,57601,US,+1 605-301-3338,,,Blue Rhino,Q65681213
+240658,bluerhino,Circle K #2746491 (Holiday),,Mobridge,SD,57601,US,+1 605-845-2907,,,Blue Rhino,Q65681213
+94272,bluerhino,Runnings Supply #24,,Mobridge,SD,57601,US,+1 605-845-7252,,,Blue Rhino,Q65681213
+11871,burgerking,Burger King,,MOBRIDGE,SD,57601,US,+1 605-845-3787,https://www.bk.com/store-locator/store/restaurant_6825,Mo-Sa 06:00-22:00; Su 07:00-22:00,Burger King,Q177054
+10432,cenex,Gas N Goodies,,Mobridge,SD,57601,US,+1 605-845-7695,,24/7,Cenex,Q62127191
+13922,chevrolet,"BEADLE'S CHEVROLET-GMC, LLC",,Mobridge,SD,57601,US,+1 605-845-7277,https://www.beadleautogroup.com,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Chevrolet,Q29570
+55900,citi,ATM FIRST INTERSTATE BANK,,Mobridge,SD,57601,US,,,,Citibank,Q857063
+53620,citi,ATM DACOTAH BANK,,Mobridge,SD,57601,US,,,,Citibank,Q857063
+e0b076c2-dba1-42a1-b02a-75e340e734de,dairy_queen_us,407 E Grand Crossing,,Mobridge,SD,57601,US,+1 605-845-2726,https://www.dairyqueen.com/locations/sd/mobridge/407-e-grand-crossing/6487,,DQ Grill & Chill,Q1141226
+17606,dollar_general,Dollar General,,Mobridge,SD,57601,US,+1 605-305-4168,https://www.dollargeneral.com/store-directory/sd/mobridge/17606,Mo-Su 07:00-22:00,Dollar General,Q145168
+27485,family_dollar_us,FAMILY DOLLAR #7485,,Mobridge,SD,57601,US,+1 605-776-6016,https://www.familydollar.com/locations/sd/mobridge/27485/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+https://local.fedex.com/#25231443,fedex,,,Mobridge,SD,57601,US,+1 800-463-3339,https://local.fedex.com/en-us/sd/mobridge/piraa,,FedEx,Q459477
+Motorcraft5116USAEnglish,ford,Beadle's Sales,,South Dakota,SD,57601,US,+1 605-845-3671,,,Ford,Q44294
+https://www.ford.com/dealerships/dealer-details/sd/mobridge/beadle%27s-sales/,ford_dealers_us,Beadle's Sales,,Mobridge,SD,57601,US,+1 888-257-9649,https://www.ford.com/dealerships/dealer-details/sd/mobridge/beadle's-sales/,Mo-Fr 08:00-17:30; Sa 08:00-12:00,Ford Motor Company,Q44294
+39547,h_r_block,H&R Block,,Mobridge,SD,57601,US,+1 605-845-3970,https://www.hrblock.com/local-tax-offices/south-dakota/mobridge/503-w-grand-crossing/39547/,,H&R Block,Q5627799
+https://stations.sinclairoil.com/sd/mobridge/705-w-grand-xing,sinclair_us,Sinclair Gas Station,,Mobridge,SD,57601,US,+1 605-845-3382,https://stations.sinclairoil.com/sd/mobridge/705-w-grand-xing,Mo-Su 06:00-23:00,Sinclair,Q1290900
+https://restaurants.subway.com/#14908043,subway,Subway,,Mobridge Walworth,SD,57601,US,+1 605-845-7299,https://restaurants.subway.com/united-states/sd/mobridge/310-west-grand-xing,Mo 09:00-22:00; Tu 15:00-22:00; We-Su 09:00-22:00,Subway,Q244457
+583730,taco_johns_us,Mobridge,"221 E Grand Crossing, Mobridge SD 57601",Mobridge,SD,57601,US,+1 605-845-7559,https://locations.tacojohns.com/sd/mobridge/221-e-grand-crossing/,Mo-Su 07:00-22:00,Taco John's,Q7673962
+1373429,usps,MOBRIDGE,,MOBRIDGE,SD,57601,US,+1 605-845-5770,,Mo-Fr 08:00-17:30; Sa 08:00-11:30,United States Postal Service,Q668687
+5760100002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,214 W GRAND XING,MOBRIDGE,SD,57601,US,,,,United States Postal Service,Q668687
+5760100003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,404 N MAIN ST,MOBRIDGE,SD,57601,US,,,,United States Postal Service,Q668687
+5760100007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,404 N MAIN ST,MOBRIDGE,SD,57601,US,,,,United States Postal Service,Q668687
+5760100008,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,404 N MAIN ST,MOBRIDGE,SD,57601,US,,,,United States Postal Service,Q668687
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+,visa,,,MOBRIDGE,SD,57601,US,,,,,
+405__N__MAIN__ST_MOBRIDGE_SD_57601,wellsfargo,Wells Fargo,405 N MAIN ST,MOBRIDGE,SD,57601,US,+1 605-845-3651,https://www.wellsfargo.com/locator/bank/405__N__MAIN__ST_MOBRIDGE_SD_57601/,Mo-Fr 09:00-16:00,Wells Fargo,Q744149
+c7edb6d97daa322f6457f88ec4f632bc,western_union,DOLLAR GENERAL #17606,,Mobridge,SD,57601,US,+1 605-305-4168,https://location.westernunion.com/us/sd/mobridge/c7edb6d97daa322f6457f88ec4f632bc,Mo-Su 08:00-22:00,Western Union,Q861042

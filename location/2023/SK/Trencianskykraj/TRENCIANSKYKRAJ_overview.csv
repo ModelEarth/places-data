@@ -1,12 +1,12 @@
 City,Place Name,Zipcode,Name
-Partizánske,shell,,unknown,8286 PARTIZANSKE
-BANOVCE NAD BEBRAVOU,shell,,unknown,8243 BANOVCE NAD BEBRAVOU
-NOVÉ MESTO NAD VÁHOM,shell,,unknown,8249 NOVÉ MESTO NAD VÁHOM
-TRENCIN,shell,,unknown,8264 TRENCIN 2
-Prievidza,shell,,unknown,8201 PRIEVIDZA
-Trenčín,shell,,unknown,8203 TRENČÍN
-HANDLOVA,shell,,unknown,8247 HANDLOVÁ
-Dubnica nad Váhom,shell,,unknown,8221 DUBNICA NAD VÁHOM (I)
-PÚCHOV,shell,,unknown,8230 PUCHOV
-POVAŽSKÁ BYSTRICA,shell,,unknown,8227 POVAZSKA BYSTRICA (II)
-Považská Bystrica,shell,,unknown,8250 POVAŽSKÁ BYSTRICA
+Partizánske,shell,"=""958 01""",8286 PARTIZANSKE
+BANOVCE NAD BEBRAVOU,shell,"=""957 04""",8243 BANOVCE NAD BEBRAVOU
+NOVÉ MESTO NAD VÁHOM,shell,"=""915 01""",8249 NOVÉ MESTO NAD VÁHOM
+TRENCIN,shell,"=""911 01""",8264 TRENCIN 2
+Prievidza,shell,"=""971 01""",8201 PRIEVIDZA
+Trenčín,shell,"=""911 00""",8203 TRENČÍN
+HANDLOVA,shell,"=""972 51""",8247 HANDLOVÁ
+Dubnica nad Váhom,shell,"=""018 41""",8221 DUBNICA NAD VÁHOM (I)
+PÚCHOV,shell,"=""020 01""",8230 PUCHOV
+POVAŽSKÁ BYSTRICA,shell,"=""017 01""",8227 POVAZSKA BYSTRICA (II)
+Považská Bystrica,shell,"=""017 01""",8250 POVAŽSKÁ BYSTRICA

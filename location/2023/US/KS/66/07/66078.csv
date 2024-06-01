@@ -1,8 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-211307,bluerhino,Dollar General #23165,,Princeton,KS,,US,+1 316-867-3614,,,Blue Rhino,Q65681213
-23165,dollar_general,Dollar General,,Princeton,KS,,US,+1 316-867-3614,https://www.dollargeneral.com/store-directory/ks/princeton/23165,Mo-Su 08:00-22:00,Dollar General,Q145168
-1378427,usps,PRINCETON,,PRINCETON,KS,,US,+1 785-937-2200,,Mo-Fr 13:00-17:00; Sa 08:00-09:30,United States Postal Service,Q668687
-6607800000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,314 GALVESTON ST,PRINCETON,KS,,US,,,,United States Postal Service,Q668687
-6607800003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,314 GALVESTON ST,PRINCETON,KS,,US,,,,United States Postal Service,Q668687
-6607800001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,314 GALVESTON ST,PRINCETON,KS,,US,,,,United States Postal Service,Q668687
-,visa,,,PRINCETON,KS,,US,,,,,
+211307,bluerhino,Dollar General #23165,,Princeton,KS,66078,US,+1 316-867-3614,,,Blue Rhino,Q65681213
+23165,dollar_general,Dollar General,,Princeton,KS,66078,US,+1 316-867-3614,https://www.dollargeneral.com/store-directory/ks/princeton/23165,Mo-Su 08:00-22:00,Dollar General,Q145168
+12662886,shell,1445 HIGHWAY 59,,PRINCETON,KS,66078,US,+1 816-522-2272,https://find.shell.com/us/fuel/12662886-1445-highway-59,24/7,Shell,Q110716465
+1378427,usps,PRINCETON,,PRINCETON,KS,66078,US,+1 785-937-2200,,Mo-Fr 13:00-17:00; Sa 08:00-09:30,United States Postal Service,Q668687
+6607800000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,314 GALVESTON ST,PRINCETON,KS,66078,US,,,,United States Postal Service,Q668687
+6607800003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,314 GALVESTON ST,PRINCETON,KS,66078,US,,,,United States Postal Service,Q668687
+6607800001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,314 GALVESTON ST,PRINCETON,KS,66078,US,,,,United States Postal Service,Q668687
+,visa,,,PRINCETON,KS,66078,US,,,,,

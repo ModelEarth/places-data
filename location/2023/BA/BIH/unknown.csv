@@ -1,25 +1,25 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CH*ECUE45Q25LAFBT66TPKH4DFAY36WZX,ich_tanke_strom,,"QJ9X+FFP , Sanski Most",,Federation of Bosnia and Herzegovina,,BA,,,,,
-30443,pepco,Pepco,,,Federation of Bosnia and Herzegovina,,BA,,,,Pepco,Q11815580
-30444,pepco,Pepco,,,Federation of Bosnia and Herzegovina,,BA,,,,Pepco,Q11815580
-30707,pepco,Pepco,,,Federation of Bosnia and Herzegovina,,BA,,,,Pepco,Q11815580
-29695,pepco,Pepco,,,Federation of Bosnia and Herzegovina,,BA,,,,Pepco,Q11815580
-29995,pepco,Pepco,,Kanton Sarajevo,Federation of Bosnia and Herzegovina,,BA,,,,Pepco,Q11815580
-29954,pepco,Pepco,,,Federation of Bosnia and Herzegovina,,BA,,,,Pepco,Q11815580
-28324,pepco,Pepco,,,Federation of Bosnia and Herzegovina,,BA,,,,Pepco,Q11815580
-28316,pepco,Pepco,,,Federation of Bosnia and Herzegovina,,BA,,,,Pepco,Q11815580
-28315,pepco,Pepco,,,Federation of Bosnia and Herzegovina,,BA,,,,Pepco,Q11815580
-28308,pepco,Pepco,,,Federation of Bosnia and Herzegovina,,BA,,,,Pepco,Q11815580
-28307,pepco,Pepco,,Hercegovacko-Bosanski Kanton,Federation of Bosnia and Herzegovina,,BA,,,,Pepco,Q11815580
-28306,pepco,Pepco,,,Federation of Bosnia and Herzegovina,,BA,,,,Pepco,Q11815580
-28305,pepco,Pepco,,,Federation of Bosnia and Herzegovina,,BA,,,,Pepco,Q11815580
-28304,pepco,Pepco,,,Federation of Bosnia and Herzegovina,,BA,,,,Pepco,Q11815580
-28096,pepco,Pepco,,,Federation of Bosnia and Herzegovina,,BA,,,,Pepco,Q11815580
-,visa,,,MOSTAR,FEDERACIJA BOSNE I HERCEGOVINE,,BA,,,,,
-,visa,,,SARAJEVO,FEDERACIJA BIH,,BA,,,,,
-,visa,,,DONJI VAKUF,FEDRACIJA BIH,,BA,,,,,
-,visa,,,KISELJAK,FEDERACIJA BOSNE I HERCEGOVINE,,BA,,,,,
-,visa,,,SARAJEVO,FEDERACIJA BIH,,BA,,,,,
-3490fc714f751e9a64073a79f00b352a,western_union,ASA BANKA DD SARAJEVO,,Sarajevo,BIH,,BA,+387 33 268-000,https://location.westernunion.com/ba/bih/sarajevo/3490fc714f751e9a64073a79f00b352a,Mo-Fr 08:00-16:00,Western Union,Q861042
-1afa35668ab7101500de2449c313f69a,western_union,ASA BANKA DD SARAJEVO,,Sarajevo,BIH,,BA,+387 33 268-000,https://location.westernunion.com/ba/bih/sarajevo/1afa35668ab7101500de2449c313f69a,Mo-Fr 08:00-16:00,Western Union,Q861042
-da3dea279261a69514380e401ef8213e,western_union,ASA BANKA DD SARAJEVO,,Sanski Most,BIH,,BA,+387 33 268-000,https://location.westernunion.com/ba/bih/sanski-most/da3dea279261a69514380e401ef8213e,Mo-Fr 08:00-16:00,Western Union,Q861042
+CH*ECUE45Q25LAFBT66TPKH4DFAY36WZX,ich_tanke_strom,,"QJ9X+FFP , Sanski Most",,Federation of Bosnia and Herzegovina,unknown,BA,,,,,
+30443,pepco,Pepco,,,Federation of Bosnia and Herzegovina,unknown,BA,,,,Pepco,Q11815580
+30444,pepco,Pepco,,,Federation of Bosnia and Herzegovina,unknown,BA,,,,Pepco,Q11815580
+30707,pepco,Pepco,,,Federation of Bosnia and Herzegovina,unknown,BA,,,,Pepco,Q11815580
+29695,pepco,Pepco,,,Federation of Bosnia and Herzegovina,unknown,BA,,,,Pepco,Q11815580
+29995,pepco,Pepco,,Kanton Sarajevo,Federation of Bosnia and Herzegovina,unknown,BA,,,,Pepco,Q11815580
+29954,pepco,Pepco,,,Federation of Bosnia and Herzegovina,unknown,BA,,,,Pepco,Q11815580
+28324,pepco,Pepco,,,Federation of Bosnia and Herzegovina,unknown,BA,,,,Pepco,Q11815580
+28316,pepco,Pepco,,,Federation of Bosnia and Herzegovina,unknown,BA,,,,Pepco,Q11815580
+28315,pepco,Pepco,,,Federation of Bosnia and Herzegovina,unknown,BA,,,,Pepco,Q11815580
+28308,pepco,Pepco,,,Federation of Bosnia and Herzegovina,unknown,BA,,,,Pepco,Q11815580
+28307,pepco,Pepco,,Hercegovacko-Bosanski Kanton,Federation of Bosnia and Herzegovina,unknown,BA,,,,Pepco,Q11815580
+28306,pepco,Pepco,,,Federation of Bosnia and Herzegovina,unknown,BA,,,,Pepco,Q11815580
+28305,pepco,Pepco,,,Federation of Bosnia and Herzegovina,unknown,BA,,,,Pepco,Q11815580
+28304,pepco,Pepco,,,Federation of Bosnia and Herzegovina,unknown,BA,,,,Pepco,Q11815580
+28096,pepco,Pepco,,,Federation of Bosnia and Herzegovina,unknown,BA,,,,Pepco,Q11815580
+,visa,,,MOSTAR,FEDERACIJA BOSNE I HERCEGOVINE,unknown,BA,,,,,
+,visa,,,SARAJEVO,FEDERACIJA BIH,unknown,BA,,,,,
+,visa,,,DONJI VAKUF,FEDRACIJA BIH,unknown,BA,,,,,
+,visa,,,KISELJAK,FEDERACIJA BOSNE I HERCEGOVINE,unknown,BA,,,,,
+,visa,,,SARAJEVO,FEDERACIJA BIH,unknown,BA,,,,,
+3490fc714f751e9a64073a79f00b352a,western_union,ASA BANKA DD SARAJEVO,,Sarajevo,BIH,unknown,BA,+387 33 268-000,https://location.westernunion.com/ba/bih/sarajevo/3490fc714f751e9a64073a79f00b352a,Mo-Fr 08:00-16:00,Western Union,Q861042
+1afa35668ab7101500de2449c313f69a,western_union,ASA BANKA DD SARAJEVO,,Sarajevo,BIH,unknown,BA,+387 33 268-000,https://location.westernunion.com/ba/bih/sarajevo/1afa35668ab7101500de2449c313f69a,Mo-Fr 08:00-16:00,Western Union,Q861042
+da3dea279261a69514380e401ef8213e,western_union,ASA BANKA DD SARAJEVO,,Sanski Most,BIH,unknown,BA,+387 33 268-000,https://location.westernunion.com/ba/bih/sanski-most/da3dea279261a69514380e401ef8213e,Mo-Fr 08:00-16:00,Western Union,Q861042

@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-223,grand_optical,Opticien TOULOUSE LABEGE Générale d'Optique,,Labège,Occitanie,,FR,+33 5 61 52 84 31,,Mo-Sa 09:30-20:00,Grand Optical,Q3113677
-29,ricoh_europe,Agence Labège,,Labège,Occitanie,,FR,337 621 841 00929,,,Ricoh,
-995-02127,skoda,ESPACE AUTO 31,,,OCC,,FR,,,,Skoda,Q29637
-,visa,,,LABEGE,OCCITANIE,,FR,,,,,
+223,grand_optical,Opticien TOULOUSE LABEGE Générale d'Optique,,Labège,Occitanie,31670,FR,+33 5 61 52 84 31,,Mo-Sa 09:30-20:00,Grand Optical,Q3113677
+29,ricoh_europe,Agence Labège,,Labège,Occitanie,31670,FR,337 621 841 00929,,,Ricoh,
+995-02127,skoda,ESPACE AUTO 31,,,OCC,31670,FR,,,,Skoda,Q29637
+,visa,,,LABEGE,OCCITANIE,31670,FR,,,,,

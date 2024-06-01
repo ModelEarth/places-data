@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-D261,jacques_wein_depot_de,Köln Agnesviertel,,Köln,Nordrhein-Westfalen,,DE,+49 221 1209695,https://www.jacques.de/weindepot/D261/Koln-Agnesviertel,Mo-Fr 12:00-19:00; Sa 10:00-16:00,Jacques’ Wein-Depot,Q1678150
-https://www.kieser.de/studios/koeln-neustadt-nord/,kieser_training_de,Kieser Köln-Neustadt Nord,,Köln-Neustadt Nord,Nordrhein-Westfalen,,DE,,https://www.kieser.de/studios/koeln-neustadt-nord/,Mo-Fr 07:30-21:30; Sa-Su 09:00-18:00,Kieser Training,Q1112367
-258e6bc4-ff83-3d6a-9b3c-f8cd662286f4,penny_de,Penny Hansaring,,Köln,Nordrhein-Westfalen,,DE,,https://www.penny.de/markt/koeln/562547/penny-hansaring-hansaring-69-73,Mo-Sa 07:00-22:00,Penny,Q284688
-KAN,storebox,Storebox Köln Agnesviertel,"Neusser Wall 13, 50670 Köln, Deutschland ",Köln,Nordrhein-Westfalen,,DE,,https://www.yourstorebox.com/en/location-details/storebox-koeln-agnesviertel,,Storebox,Q117430004
-https://restaurants.subway.com/#14927700,subway,Subway,,Köln,NW,,DE,+49 221 99383226,https://restaurants.subway.com/de/deutschland/nw/koln/friesenstraße-72-74,Mo-Fr 10:00-22:00; Sa 10:00-23:00; Su 10:00-22:00,Subway,Q244457
-4385,tedi,TEDi GmbH & Co. KG,,Köln,NORDRHEIN-WESTFALEN,,DE,+49 231 555770,https://www.tedi.com/stores/4385/de/NORDRHEIN-WESTFALEN/Koeln/Agnesviertel/Neusser-Str-73-79,Mo-Sa 00:00-24:00,TEDi,Q1364603
+D261,jacques_wein_depot_de,Köln Agnesviertel,,Köln,Nordrhein-Westfalen,50670,DE,+49 221 1209695,https://www.jacques.de/weindepot/D261/Koln-Agnesviertel,Mo-Fr 12:00-19:00; Sa 10:00-16:00,Jacques’ Wein-Depot,Q1678150
+https://www.kieser.de/studios/koeln-neustadt-nord/,kieser_training_de,Kieser Köln-Neustadt Nord,,Köln-Neustadt Nord,Nordrhein-Westfalen,50670,DE,,https://www.kieser.de/studios/koeln-neustadt-nord/,Mo-Fr 07:30-21:30; Sa-Su 09:00-18:00,Kieser Training,Q1112367
+258e6bc4-ff83-3d6a-9b3c-f8cd662286f4,penny_de,Penny Hansaring,,Köln,Nordrhein-Westfalen,50670,DE,,https://www.penny.de/markt/koeln/562547/penny-hansaring-hansaring-69-73,Mo-Sa 07:00-22:00,Penny,Q284688
+KAN,storebox,Storebox Köln Agnesviertel,"Neusser Wall 13, 50670 Köln, Deutschland ",Köln,Nordrhein-Westfalen,50670,DE,,https://www.yourstorebox.com/en/location-details/storebox-koeln-agnesviertel,,Storebox,Q117430004
+https://restaurants.subway.com/#14927700,subway,Subway,,Köln,NW,50670,DE,+49 221 99383226,https://restaurants.subway.com/de/deutschland/nw/koln/friesenstraße-72-74,Mo-Fr 10:00-22:00; Sa 10:00-23:00; Su 10:00-22:00,Subway,Q244457
+4385,tedi,TEDi GmbH & Co. KG,,Köln,NORDRHEIN-WESTFALEN,50670,DE,+49 231 555770,https://www.tedi.com/stores/4385/de/NORDRHEIN-WESTFALEN/Koeln/Agnesviertel/Neusser-Str-73-79,Mo-Sa 00:00-24:00,TEDi,Q1364603

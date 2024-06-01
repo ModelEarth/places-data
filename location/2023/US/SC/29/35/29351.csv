@@ -1,6 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1368450,usps,JOANNA,,JOANNA,SC,,US,+1 864-697-6540,,Mo-Fr 09:00-13:00; Sa 09:00-10:00,United States Postal Service,Q668687
-2935100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,106 REGNERY PLZ,JOANNA,SC,,US,,,,United States Postal Service,Q668687
-2935100005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,106 REGNERY PLZ,JOANNA,SC,,US,,,,United States Postal Service,Q668687
-,visa,,,JOANNA,SC,,US,,,,,
-,visa,,,JOANNA,SC,,US,,,,,
+12568,dollar_general,Dollar General,,Joanna,SC,29351,US,+1 864-697-3003,https://www.dollargeneral.com/store-directory/sc/joanna/12568,Mo-Su 08:00-22:00,Dollar General,Q145168
+1368450,usps,JOANNA,,JOANNA,SC,29351,US,+1 864-697-6540,,Mo-Fr 09:00-13:00; Sa 09:00-10:00,United States Postal Service,Q668687
+2935100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,106 REGNERY PLZ,JOANNA,SC,29351,US,,,,United States Postal Service,Q668687
+2935100005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,106 REGNERY PLZ,JOANNA,SC,29351,US,,,,United States Postal Service,Q668687
+,visa,,,JOANNA,SC,29351,US,,,,,
+,visa,,,JOANNA,SC,29351,US,,,,,
+,visa,,,JOANNA,SC,29351,US,,,,,
+624e87f495a7e71bb3bd5001273630ce,western_union,DOLLAR GENERAL #12568,,Joanna,SC,29351,US,+1 864-697-3003,https://location.westernunion.com/us/sc/joanna/624e87f495a7e71bb3bd5001273630ce,Mo-Su 08:00-22:00,Western Union,Q861042

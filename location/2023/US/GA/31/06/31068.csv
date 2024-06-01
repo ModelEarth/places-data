@@ -1,9 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25229440,fedex,,,Oglethorpe,GA,,US,+1 800-463-3339,https://local.fedex.com/en-us/ga/oglethorpe/mcnfe,,FedEx,Q459477
-1375935,usps,OGLETHORPE,,OGLETHORPE,GA,,US,+1 478-472-5039,,Mo-Fr 08:30-17:00; Sa 08:30-10:30,United States Postal Service,Q668687
-3106800000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,120 N SUMTER ST,OGLETHORPE,GA,,US,,,,United States Postal Service,Q668687
-3106800001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 N SUMTER ST,OGLETHORPE,GA,,US,,,,United States Postal Service,Q668687
-3106800003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 N SUMTER ST,OGLETHORPE,GA,,US,,,,United States Postal Service,Q668687
-,visa,,,MONTEZUMA,GA,,US,,,,,
-,visa,,,OGLETHORPE,GA,,US,,,,,
-,visa,,,OGLETHORPE,GA,,US,,,,,
+11749,dollar_general,Dollar General,,Oglethorpe,GA,31068,US,+1 470-462-3989,https://www.dollargeneral.com/store-directory/ga/oglethorpe/11749,Mo-Su 08:00-23:00,Dollar General,Q145168
+https://local.fedex.com/#25229440,fedex,,,Oglethorpe,GA,31068,US,+1 800-463-3339,https://local.fedex.com/en-us/ga/oglethorpe/mcnfe,,FedEx,Q459477
+65170577,moneygram,WRIGHTS GROCERY,,OGLETHORPE,GA,31068,US,+1 478-472-6852,,Mo-Su 05:00-23:00,MoneyGram,Q1944412
+1375935,usps,OGLETHORPE,,OGLETHORPE,GA,31068,US,+1 478-472-5039,,Mo-Fr 08:30-17:00; Sa 08:30-10:30,United States Postal Service,Q668687
+3106800000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,120 N SUMTER ST,OGLETHORPE,GA,31068,US,,,,United States Postal Service,Q668687
+3106800001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 N SUMTER ST,OGLETHORPE,GA,31068,US,,,,United States Postal Service,Q668687
+3106800003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 N SUMTER ST,OGLETHORPE,GA,31068,US,,,,United States Postal Service,Q668687
+,visa,,,MONTEZUMA,GA,31068,US,,,,,
+,visa,,,OGLETHORPE,GA,31068,US,,,,,
+,visa,,,OGLETHORPE,GA,31068,US,,,,,
+cbd51aa31710bcc71b6a3905b20ef330,western_union,DOLLAR GENERAL #11749,,Oglethorpe,GA,31068,US,+1 470-462-3989,https://location.westernunion.com/us/ga/oglethorpe/cbd51aa31710bcc71b6a3905b20ef330,Mo-Fr 08:00-22:00; Sa-Su 07:00-23:00,Western Union,Q861042

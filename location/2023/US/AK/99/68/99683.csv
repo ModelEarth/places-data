@@ -1,6 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-197705,bluerhino,Three Bears  #47,,Trapper Creek,AK,,US,+1 907-252-3771,,,Blue Rhino,Q65681213
-1439454,usps,TRAPPER CREEK,,TRAPPER CREEK,AK,,US,+1 907-733-4440,,Mo-Fr 09:30-16:30,United States Postal Service,Q668687
-9968300001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,114.8 PARKS HWY,TRAPPER CREEK,AK,,US,,,,United States Postal Service,Q668687
-,visa,,,TRAPPER CREEK,AK,,US,,,,,
-,visa,,,TRAPPER CREEK,AK,,US,,,,,
+197705,bluerhino,Three Bears  #47,,Trapper Creek,AK,99683,US,+1 907-252-3771,,,Blue Rhino,Q65681213
+12766684,shell,114.6 PARKS HIGHWAY,,TRAPPER CREEK,AK,99683,US,+1 907-733-1444,https://find.shell.com/us/fuel/12766684-114-6-parks-highway,,Shell,Q110716465
+1439454,usps,TRAPPER CREEK,,TRAPPER CREEK,AK,99683,US,+1 907-733-4440,,Mo-Fr 09:30-16:30,United States Postal Service,Q668687
+9968300001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,114.8 PARKS HWY,TRAPPER CREEK,AK,99683,US,,,,United States Postal Service,Q668687
+,visa,,,TRAPPER CREEK,AK,99683,US,,,,,
+,visa,,,TRAPPER CREEK,AK,99683,US,,,,,

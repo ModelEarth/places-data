@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-BRAA04605,audi,AC Cascavel,"Av. Brasil 1869, 85816-290 Cascavel",Cascavel,Parana,,BR,+55 45 3229-8200,,,Audi,Q23317
-07600488,nissan_europe,BONSAI CASCAVEL,,Cascavel,PARANÁ,,BR,+55 45 3219-6500,,,Nissan,Q20165
-,visa,,,CASCAVEL,PR,,BR,,,,,
-,visa,,,CASCAVEL,PR,,BR,,,,,
+BRAA04605,audi,AC Cascavel,"Av. Brasil 1869, 85816-290 Cascavel",Cascavel,Parana,85816290,BR,+55 45 3229-8200,,,Audi,Q23317
+07600488,nissan_europe,BONSAI CASCAVEL,,Cascavel,PARANÁ,85816290,BR,+55 45 3219-6500,,,Nissan,Q20165
+,visa,,,CASCAVEL,PR,85816290,BR,,,,,
+,visa,,,CASCAVEL,PR,85816290,BR,,,,,

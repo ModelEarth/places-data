@@ -1,14 +1,17 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-202500,bluerhino,CASEY'S GENERAL STORE #2541,,BEDFORD,IA,,US,+1 712-523-2567,,,Blue Rhino,Q65681213
-55828,citi,ATM FIRST INTERSTATE BANK,,Bedford,IA,,US,,,,Citibank,Q857063
-https://stations.sinclairoil.com/ia/bedford/603-pollock-blvd,sinclair_us,Sinclair Gas Station,,Bedford,IA,,US,+1 712-523-3130,https://stations.sinclairoil.com/ia/bedford/603-pollock-blvd,Mo-Th 05:30-22:00; Fr-Sa 05:30-23:00; Su 05:30-22:00,Sinclair,Q1290900
-1354399,usps,BEDFORD,,BEDFORD,IA,,US,+1 712-523-2360,,"Mo-Fr 08:30-11:00,12:30-16:00; Sa 08:30-09:30",United States Postal Service,Q668687
-5083300000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,609 CENTRAL AVE,BEDFORD,IA,,US,,,,United States Postal Service,Q668687
-5083300011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,609 CENTRAL AVE,BEDFORD,IA,,US,,,,United States Postal Service,Q668687
-5083300013,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,609 CENTRAL AVE,BEDFORD,IA,,US,,,,United States Postal Service,Q668687
-,visa,,,BEDFORD,IA,,US,,,,,
-,visa,,,BEDFORD,IA,,US,,,,,
-,visa,,,BEDFORD,IA,,US,,,,,
-,visa,,,BEDFORD,IA,,US,,,,,
-,visa,,,BEDFORD,IA,,US,,,,,
-,visa,,,BEDFORD,IA,,US,,,,,
+202500,bluerhino,CASEY'S GENERAL STORE #2541,,BEDFORD,IA,50833,US,+1 712-523-2567,,,Blue Rhino,Q65681213
+55828,citi,ATM FIRST INTERSTATE BANK,,Bedford,IA,50833,US,,,,Citibank,Q857063
+9213,dollar_general,Dollar General,,Bedford,IA,50833,US,+1 712-796-0010,https://www.dollargeneral.com/store-directory/ia/bedford/9213,Mo-Su 08:00-20:00,Dollar General,Q145168
+https://stations.sinclairoil.com/ia/bedford/603-pollock-blvd,sinclair_us,Sinclair Gas Station,,Bedford,IA,50833,US,+1 712-523-3130,https://stations.sinclairoil.com/ia/bedford/603-pollock-blvd,Mo-Th 05:30-22:00; Fr-Sa 05:30-23:00; Su 05:30-22:00,Sinclair,Q1290900
+1354399,usps,BEDFORD,,BEDFORD,IA,50833,US,+1 712-523-2360,,"Mo-Fr 08:30-11:00,12:30-16:00; Sa 08:30-09:30",United States Postal Service,Q668687
+5083300000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,609 CENTRAL AVE,BEDFORD,IA,50833,US,,,,United States Postal Service,Q668687
+5083300011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,609 CENTRAL AVE,BEDFORD,IA,50833,US,,,,United States Postal Service,Q668687
+5083300013,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,609 CENTRAL AVE,BEDFORD,IA,50833,US,,,,United States Postal Service,Q668687
+,visa,,,BEDFORD,IA,50833,US,,,,,
+,visa,,,BEDFORD,IA,50833,US,,,,,
+,visa,,,BEDFORD,IA,50833,US,,,,,
+,visa,,,BEDFORD,IA,50833,US,,,,,
+,visa,,,BEDFORD,IA,50833,US,,,,,
+,visa,,,BEDFORD,IA,50833,US,,,,,
+bdef22a57c39587f96e19fb56be42610,western_union,HY-VEE FOOD STORE #1030,,Bedford,IA,50833,US,+1 712-523-2193,https://location.westernunion.com/us/ia/bedford/bdef22a57c39587f96e19fb56be42610,Mo-Su 07:30-21:00,Western Union,Q861042
+793e3d6a53baf82743a031cf84912b64,western_union,DOLLAR GENERAL #9213,,Bedford,IA,50833,US,+1 712-796-0010,https://location.westernunion.com/us/ia/bedford/793e3d6a53baf82743a031cf84912b64,Mo-Fr 08:00-20:00; Sa-Su 08:00-21:00,Western Union,Q861042

@@ -1,19 +1,25 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-243096,bluerhino,Family Dollar #12858,,Albion,IN,,US,,,,Blue Rhino,Q65681213
-45444,citi,ATM COMMUNITY STATE BANK,,Albion,IN,,US,,,,Citibank,Q857063
-32858,family_dollar_us,FAMILY DOLLAR #12858,,Albion,IN,,US,+1 260-508-4020,https://www.familydollar.com/locations/in/albion/32858/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
-https://local.fedex.com/#25229295,fedex,,,Albion,IN,,US,+1 800-463-3339,https://local.fedex.com/en-us/in/albion/fwaeb,,FedEx,Q459477
-https://local.fedex.com/#25234965,fedex,,,Albion,IN,,US,+1 800-463-3339,https://local.fedex.com/en-us/in/albion/fwaah,,FedEx,Q459477
-157646,marathon_petroleum_us,ALBION QUICK STOP,,ALBION,IN,,US,+1 260-636-3211,,,Marathon,Q458363
-https://restaurants.subway.com/#14903754,subway,Subway,,Albion Noble,IN,,US,+1 260-636-1110,https://restaurants.subway.com/united-states/in/albion/901-n-ridge-rd,Mo-Su 09:00-21:00,Subway,Q244457
-1352613,usps,ALBION,,ALBION,IN,,US,+1 260-636-2711,,"Mo-Fr 09:00-11:00,12:00-16:30; Sa 08:30-11:00",United States Postal Service,Q668687
-4670100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,123 S ORANGE ST,ALBION,IN,,US,,,,United States Postal Service,Q668687
-4670100002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,123 S ORANGE ST,ALBION,IN,,US,,,,United States Postal Service,Q668687
-4670100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,123 S ORANGE ST,ALBION,IN,,US,,,,United States Postal Service,Q668687
-4670100007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,123 S ORANGE ST,ALBION,IN,,US,,,,United States Postal Service,Q668687
-4670100005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1445 S US 33,ALBION,IN,,US,,,,United States Postal Service,Q668687
-,visa,,,AUBURN,IN,,US,,,,,
-,visa,,,ALBION,IN,,US,,,,,
-,visa,,,ALBION,IN,,US,,,,,
-,visa,,,ALBION,IN,,US,,,,,
-,visa,,,ALBION,IN,,US,,,,,
+243096,bluerhino,Family Dollar #12858,,Albion,IN,46701,US,,,,Blue Rhino,Q65681213
+45444,citi,ATM COMMUNITY STATE BANK,,Albion,IN,46701,US,,,,Citibank,Q857063
+a7398122-741f-42cb-92e1-1ca364b83bda,dairy_queen_us,416 S Orange St,,Albion,IN,46701,US,+1 260-636-7773,https://www.dairyqueen.com/locations/in/albion/416-s-orange-st/4065,,DQ Grill & Chill,Q1141226
+9789,dollar_general,Dollar General,,Albion,IN,46701,US,+1 260-508-0285,https://www.dollargeneral.com/store-directory/in/albion/9789,Mo-Su 08:00-21:00,Dollar General,Q145168
+19831,dollar_general,Dollar General,,Albion,IN,46701,US,+1 260-508-0206,https://www.dollargeneral.com/store-directory/in/albion/19831,Mo-Su 08:00-22:00,Dollar General,Q145168
+32858,family_dollar_us,FAMILY DOLLAR #12858,,Albion,IN,46701,US,+1 260-508-4020,https://www.familydollar.com/locations/in/albion/32858/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+https://local.fedex.com/#25229295,fedex,,,Albion,IN,46701,US,+1 800-463-3339,https://local.fedex.com/en-us/in/albion/fwaeb,,FedEx,Q459477
+https://local.fedex.com/#25234965,fedex,,,Albion,IN,46701,US,+1 800-463-3339,https://local.fedex.com/en-us/in/albion/fwaah,,FedEx,Q459477
+157646,marathon_petroleum_us,ALBION QUICK STOP,,ALBION,IN,46701,US,+1 260-636-3211,,,Marathon,Q458363
+12840408,shell,103 W JEFFERSON ST,,ALBION,IN,46701,US,+1 260-636-2960,https://find.shell.com/us/fuel/12840408-103-w-jefferson-st,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14903754,subway,Subway,,Albion Noble,IN,46701,US,+1 260-636-1110,https://restaurants.subway.com/united-states/in/albion/901-n-ridge-rd,Mo-Su 09:00-21:00,Subway,Q244457
+1352613,usps,ALBION,,ALBION,IN,46701,US,+1 260-636-2711,,"Mo-Fr 09:00-11:00,12:00-16:30; Sa 08:30-11:00",United States Postal Service,Q668687
+4670100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,123 S ORANGE ST,ALBION,IN,46701,US,,,,United States Postal Service,Q668687
+4670100002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,123 S ORANGE ST,ALBION,IN,46701,US,,,,United States Postal Service,Q668687
+4670100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,123 S ORANGE ST,ALBION,IN,46701,US,,,,United States Postal Service,Q668687
+4670100007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,123 S ORANGE ST,ALBION,IN,46701,US,,,,United States Postal Service,Q668687
+4670100005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1445 S US 33,ALBION,IN,46701,US,,,,United States Postal Service,Q668687
+,visa,,,AUBURN,IN,46701,US,,,,,
+,visa,,,ALBION,IN,46701,US,,,,,
+,visa,,,ALBION,IN,46701,US,,,,,
+,visa,,,ALBION,IN,46701,US,,,,,
+,visa,,,ALBION,IN,46701,US,,,,,
+,visa,,,ALBION,IN,46701,US,,,,,
+e41283fcfb9d44b74662a323a2e2e3ce,western_union,DOLLAR GENERAL #9789,,Albion,IN,46701,US,+1 260-508-0285,https://location.westernunion.com/us/in/albion/e41283fcfb9d44b74662a323a2e2e3ce,Mo-Fr 08:00-21:00; Sa-Su 07:00-22:00,Western Union,Q861042

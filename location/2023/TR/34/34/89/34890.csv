@@ -1,9 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-TR475499,adidas,"adidas Outlet Store Istanbul, Topselvi mah Turgutpasa Caddesi",,İstanbul,34,,TR,+90 216 488 72 37,https://www.adidas.co.uk/storefront/TR475499-i̇stanbul-topselvi-mah-turgutpasa-caddesi-81-adidas-outlet-store-istanbul-topselvi-mah-turgutpasa-caddesi,,Adidas,Q3895
-location-8951,sbarro,Pendik Neo Alisveris Merkezi,KAYNARCA MAHALLESI TERSANE KAVSAI NO 9,,?STANBUL,,TR,,https://sbarro.com/locations/stanbul/not_set/pendik-neo-alisveris-merkezi/,,Sbarro,Q2589409
-11989718,shell,PENDIK KAVSAK.,,PENDIK-ISTANBUL,Istanbul,,TR,+90 216 375 21 22,https://find.shell.com/tr/fuel/11989718-pendik-kavsak,24/7,Shell,Q110716465
-12422321,shell,PENDİK SAHİL,,PENDİK ISTANBUL,Istanbul,,TR,+90 216 483 49 86,https://find.shell.com/tr/fuel/12422321-pendik-sahil,,Shell,Q110716465
-12483075,shell,KAYNARCA KUZEY,,PENDİK İSTANBUL,Istanbul,,TR,+90 216 597 08 45,https://find.shell.com/tr/fuel/12483075-kaynarca-kuzey,,Shell,Q110716465
-12757375,shell,KAYNARCA MAHALLESİ,,PENDIK ISTANBUL,Istanbul,,TR,+90 541 721 19 21,https://find.shell.com/tr/fuel/12757375-kaynarca-mahallesi,24/7,Shell,Q110716465
-12820942,shell,KAYNARCA YANYOL,,PENDİK İSTANBUL,Istanbul,,TR,+90 216 511 20 50,https://find.shell.com/tr/fuel/12820942-kaynarca-yanyol,24/7,Shell,Q110716465
-1042996,starbucks_eu,Pendik Neomarin Avm,"E5 Yolu Uzeri Kaynarca Mah Tersane Kavsagi Elka Sok No33 Pendik Istanbul, 34890 Istanbul",Istanbul,Istanbul,,TR,,,,Starbucks,Q37158
+TR475499,adidas,"adidas Outlet Store Istanbul, Topselvi mah Turgutpasa Caddesi",,İstanbul,34,34890,TR,+90 216 488 72 37,https://www.adidas.co.uk/storefront/TR475499-i̇stanbul-topselvi-mah-turgutpasa-caddesi-81-adidas-outlet-store-istanbul-topselvi-mah-turgutpasa-caddesi,,Adidas,Q3895
+location-8951,sbarro,Pendik Neo Alisveris Merkezi,KAYNARCA MAHALLESI TERSANE KAVSAI NO 9,,?STANBUL,34890,TR,,https://sbarro.com/locations/stanbul/not_set/pendik-neo-alisveris-merkezi/,,Sbarro,Q2589409
+11989718,shell,PENDIK KAVSAK.,,PENDIK-ISTANBUL,Istanbul,34890,TR,+90 216 375 21 22,https://find.shell.com/tr/fuel/11989718-pendik-kavsak,24/7,Shell,Q110716465
+12422321,shell,PENDİK SAHİL,,PENDİK ISTANBUL,Istanbul,34890,TR,+90 216 483 49 86,https://find.shell.com/tr/fuel/12422321-pendik-sahil,,Shell,Q110716465
+12483075,shell,KAYNARCA KUZEY,,PENDİK İSTANBUL,Istanbul,34890,TR,+90 216 597 08 45,https://find.shell.com/tr/fuel/12483075-kaynarca-kuzey,,Shell,Q110716465
+12757375,shell,KAYNARCA MAHALLESİ,,PENDIK ISTANBUL,Istanbul,34890,TR,+90 541 721 19 21,https://find.shell.com/tr/fuel/12757375-kaynarca-mahallesi,24/7,Shell,Q110716465
+12820942,shell,KAYNARCA YANYOL,,PENDİK İSTANBUL,Istanbul,34890,TR,+90 216 511 20 50,https://find.shell.com/tr/fuel/12820942-kaynarca-yanyol,24/7,Shell,Q110716465
+1042996,starbucks_eu,Pendik Neomarin Avm,"E5 Yolu Uzeri Kaynarca Mah Tersane Kavsagi Elka Sok No33 Pendik Istanbul, 34890 Istanbul",Istanbul,Istanbul,34890,TR,,,,Starbucks,Q37158

@@ -1,26 +1,26 @@
 City,Place Name,Zipcode,Name
-Teruel,alamo,,unknown,Teruel Estacion de Tren
-Teruel,aldi_nord_es,,unknown,ALDI
-Teruel,avis,,unknown,Avis Spain Teruel
-Bilbao,avis,,unknown,Avis Spain Bilbao Airport
-Teruel,bmw_group,,unknown,Talleres Martin Lizaga
-Teruel,burgerking,,unknown,Burger King
-Teruel,carrefour_es,,unknown,Carrefour Express Carretera de Castralvo 3
-La Puebla de Valverde,carrefour_es,,unknown,Carrefour Express EESS La Puebla de Valverde
-Valderrobles,carrefour_es,,unknown,Carrefour Express EESS Valderrobres - Teruel
-Teruel,mcdonalds_es,Avda. de Sagunto nº 87,unknown,Teruel
-Teruel,national,,unknown,Teruel Estacion de Tren
-Alcaniz,ovs,,unknown,OVS Kids Alcaniz
-Teruel,ovs,,unknown,OVS Teruel - Ramón Wk
-TERUEL,visa,,unknown,unknown
-Teruel,vodafone_es,,unknown,Vodafone Teruel
-Mora De Rubielos,western_union,,unknown,CORREOS Y TELEGRAFOS
-Teruel,western_union,,unknown,SERVICIOS MULTIPLES LOCUTORIO
-Monreal Del Campo,western_union,,unknown,CORREOS Y TELEGRAFOS
-Calamocha,western_union,,unknown,CORREOS Y TELEGRAFOS
-Hijar,western_union,,unknown,CORREOS Y TELEGRAFOS
-Andorra,western_union,,unknown,LOCUTORIO ANDORRA
-Alcorisa,western_union,,unknown,CORREOS Y TELEGRAFOS
-Calanda,western_union,,unknown,INTER COM
-Alca�iz,western_union,,unknown,CORREOS Y TELEGRAFOS
-Valderrobres,western_union,,unknown,CORREOS Y TELEGRAFOS
+Teruel,alamo,"=""44001""",Teruel Estacion de Tren
+Teruel,aldi_nord_es,"=""44001""",ALDI
+Teruel,avis,"=""44001""",Avis Spain Teruel
+Bilbao,avis,"=""48180""",Avis Spain Bilbao Airport
+Teruel,bmw_group,"=""44003""",Talleres Martin Lizaga
+Teruel,burgerking,"=""44396""",Burger King
+Teruel,carrefour_es,"=""44002""",Carrefour Express Carretera de Castralvo 3
+La Puebla de Valverde,carrefour_es,"=""44450""",Carrefour Express EESS La Puebla de Valverde
+Valderrobles,carrefour_es,"=""44580""",Carrefour Express EESS Valderrobres - Teruel
+Teruel,mcdonalds_es,"=""44002""",Teruel
+Teruel,national,"=""44001""",Teruel Estacion de Tren
+Alcaniz,ovs,"=""44600""",OVS Kids Alcaniz
+Teruel,ovs,"=""44001""",OVS Teruel - Ramón Wk
+TERUEL,visa,"=""44001""",unknown
+Teruel,vodafone_es,"=""44001""",Vodafone Teruel
+Mora De Rubielos,western_union,"=""44400""",CORREOS Y TELEGRAFOS
+Teruel,western_union,"=""44001""",SERVICIOS MULTIPLES LOCUTORIO
+Monreal Del Campo,western_union,"=""44300""",CORREOS Y TELEGRAFOS
+Calamocha,western_union,"=""44200""",CORREOS Y TELEGRAFOS
+Hijar,western_union,"=""44530""",CORREOS Y TELEGRAFOS
+Andorra,western_union,"=""44500""",LOCUTORIO ANDORRA
+Alcorisa,western_union,"=""44550""",CORREOS Y TELEGRAFOS
+Calanda,western_union,"=""44570""",INTER COM
+Alca�iz,western_union,"=""44600""",CORREOS Y TELEGRAFOS
+Valderrobres,western_union,"=""44580""",CORREOS Y TELEGRAFOS

@@ -1,11 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-RCNN0Y50,millennium_bank_pl,RCNN0Y50,,Wrocław,,,PL,,,,Bank Millennium,Q4855947
-,visa,,,WROCŁAW,,,PL,,,,,
-,visa,,,WROCŁAW,,,PL,,,,,
-,visa,,,WROCŁAW,,,PL,,,,,
-,visa,,,WROCŁAW,,,PL,,,,,
-,visa,,,WROCŁAW,,,PL,,,,,
-,visa,,,WROCŁAW,,,PL,,,,,
-,visa,,,WROCŁAW,,,PL,,,,,
-,visa,,,WROCLAW,,,PL,,,,,
-ID08319,zabka_pl,Żabka,,Wrocław,,,PL,,,Mo-Sa 06:00-23:00,Żabka,Q2589061
+RCNN0Y50,millennium_bank_pl,RCNN0Y50,,Wrocław,,50068,PL,,,,Bank Millennium,Q4855947
+,visa,,,WROCŁAW,,50068,PL,,,,,
+,visa,,,WROCŁAW,,50068,PL,,,,,
+,visa,,,WROCŁAW,,50068,PL,,,,,
+,visa,,,WROCŁAW,,50068,PL,,,,,
+,visa,,,WROCŁAW,,50068,PL,,,,,
+,visa,,,WROCŁAW,,50068,PL,,,,,
+,visa,,,WROCŁAW,,50068,PL,,,,,
+,visa,,,WROCLAW,,50068,PL,,,,,
+ID08319,zabka_pl,Żabka,,Wrocław,,50068,PL,,,Mo-Sa 06:00-23:00,Żabka,Q2589061

@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-RU470032,adidas,adidas Activity Centre Moscow,,Москва,MOW,,RU,,https://www.adidas.co.uk/storefront/RU470032-москва-ходынский-бульвар-4-adidas-activity-centre-moscow,,Adidas,Q3895
-RU428053,adidas,"adidas, ТЦ Авиапарк | временно закрыт",,Москва,MOW,,RU,+7 495 782-84-93,https://www.adidas.co.uk/storefront/RU428053-москва-ходынский-бульвар-4-adidas-тц-авиапарк-|-временно-закрыт,,Adidas,Q3895
-5037,lukoil,AZS № 77544,"Russia, 125252, Moscow, st. Zorge, 23/1",Moscow,Moscow,,RU,,,24/7,Лукойл,Q329347
+RU470032,adidas,adidas Activity Centre Moscow,,Москва,MOW,125252,RU,,https://www.adidas.co.uk/storefront/RU470032-москва-ходынский-бульвар-4-adidas-activity-centre-moscow,,Adidas,Q3895
+RU428053,adidas,"adidas, ТЦ Авиапарк | временно закрыт",,Москва,MOW,125252,RU,+7 495 782-84-93,https://www.adidas.co.uk/storefront/RU428053-москва-ходынский-бульвар-4-adidas-тц-авиапарк-|-временно-закрыт,,Adidas,Q3895
+5037,lukoil,AZS № 77544,"Russia, 125252, Moscow, st. Zorge, 23/1",Moscow,Moscow,125252,RU,,,24/7,Лукойл,Q329347

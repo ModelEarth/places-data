@@ -1,19 +1,24 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-61532,bluerhino,True Value - Springvale Hardware #153059,,Springvale,ME,,US,+1 207-324-2474,,,Blue Rhino,Q65681213
-106803,bluerhino,The Depot,,Springvale,ME,,US,+1 207-324-5755,,,Blue Rhino,Q65681213
-91284,citi,ATM Walgreens,,Springvale,ME,,US,,,,Citibank,Q857063
-30649,citi,ATM 7ELEVEN-FCTI,,Springvale,ME,,US,,,,Citibank,Q857063
-nca_s1063,department_veterans_affairs,Southern Maine Veterans Cemetery,,Springvale,ME,,US,+1 207-490-4612,https://www.maine.gov/veterans/memorial-cemetery-system/southern-maine/index.html,,Department Veterans Affairs,Q592576
-E110N1,enterprise,Sanford,,Springvale,ME,,US,+1 207-324-8122,,,Enterprise Rent-A-Car,Q17085454
-https://restaurants.subway.com/#14903946,subway,Subway,,Springvale York,ME,,US,+1 207-490-6606,https://restaurants.subway.com/united-states/me/springvale/514-main-st,Mo-Su 08:00-21:00,Subway,Q244457
-1382622,usps,SPRINGVALE,,SPRINGVALE,ME,,US,+1 207-324-6360,,"Mo-Fr 09:00-12:00,13:00-16:30; Sa 08:30-11:30",United States Postal Service,Q668687
-0408300009,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,492 MAIN ST,SPRINGVALE,ME,,US,,,,United States Postal Service,Q668687
-0408300014,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,492 MAIN ST,SPRINGVALE,ME,,US,,,,United States Postal Service,Q668687
-0408300011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,492 MAIN ST,SPRINGVALE,ME,,US,,,,United States Postal Service,Q668687
-0408300012,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,492 MAIN ST,SPRINGVALE,ME,,US,,,,United States Postal Service,Q668687
-,visa,,,WESTBROOK,ME,,US,,,,,
-,visa,,,SPRINGVALE,ME,,US,,,,,
-,visa,,,SPRINGVALE,ME,,US,,,,,
-,visa,,,SPRINGVALE,ME,,US,,,,,
-,visa,,,SPRINGVALE,ME,,US,,,,,
-https://www.walgreens.com/locator/walgreens-464+main+st-springvale-me-04083/id=19606,walgreens,Walgreens,,Springvale,ME,,US,+1 207-324-1222,https://www.walgreens.com/locator/walgreens-464+main+st-springvale-me-04083/id=19606,Mo-Su 09:00-21:00,Walgreens,Q1591889
+61532,bluerhino,True Value - Springvale Hardware #153059,,Springvale,ME,04083,US,+1 207-324-2474,,,Blue Rhino,Q65681213
+106803,bluerhino,The Depot,,Springvale,ME,04083,US,+1 207-324-5755,,,Blue Rhino,Q65681213
+91284,citi,ATM Walgreens,,Springvale,ME,04083,US,,,,Citibank,Q857063
+30649,citi,ATM 7ELEVEN-FCTI,,Springvale,ME,04083,US,,,,Citibank,Q857063
+vc_0130V,department_veterans_affairs,Sanford Vet Center,,Springvale,ME,04083,US,+1 207-490-1513,https://www.va.gov/sanford-vet-center/,,Department Veterans Affairs,Q592576
+nca_s1063,department_veterans_affairs,Southern Maine Veterans Cemetery,,Springvale,ME,04083,US,+1 207-490-4612,https://www.maine.gov/veterans/memorial-cemetery-system/southern-maine/index.html,,Department Veterans Affairs,Q592576
+E110N1,enterprise,Sanford,,Springvale,ME,04083,US,+1 207-324-8122,,,Enterprise Rent-A-Car,Q17085454
+32536,seven_eleven_ca_us,7-11 Str   489 Main St,,Springvale,ME,04083,US,+1 207-324-7857,https://www.7-eleven.com/locations/me/springvale/489-main-street-32536,,7-Eleven,Q259340
+705062,sherwin_williams,SPRINGVALE,544 Main St,Springvale,ME,04083,US,+1 207-324-4767,https://www.sherwin-williams.com/store-locator/paint-store/springvale/me/705062?storeNumber=22144&from=,,Sherwin-Williams Paint Store,Q48881
+https://restaurants.subway.com/#14903946,subway,Subway,,Springvale York,ME,04083,US,+1 207-490-6606,https://restaurants.subway.com/united-states/me/springvale/514-main-st,Mo-Su 08:00-21:00,Subway,Q244457
+15305,true_value_us,Springvale Hardware,,Springvale,ME,04083,US,+1 207-324-2474,http://www.truevalue.com/springvalehardware,,True Value,Q7847545
+1382622,usps,SPRINGVALE,,SPRINGVALE,ME,04083,US,+1 207-324-6360,,"Mo-Fr 09:00-12:00,13:00-16:30; Sa 08:30-11:30",United States Postal Service,Q668687
+0408300009,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,492 MAIN ST,SPRINGVALE,ME,04083,US,,,,United States Postal Service,Q668687
+0408300014,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,492 MAIN ST,SPRINGVALE,ME,04083,US,,,,United States Postal Service,Q668687
+0408300011,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,492 MAIN ST,SPRINGVALE,ME,04083,US,,,,United States Postal Service,Q668687
+0408300012,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,492 MAIN ST,SPRINGVALE,ME,04083,US,,,,United States Postal Service,Q668687
+,visa,,,WESTBROOK,ME,04083,US,,,,,
+,visa,,,SPRINGVALE,ME,04083,US,,,,,
+,visa,,,SPRINGVALE,ME,04083,US,,,,,
+,visa,,,SPRINGVALE,ME,04083,US,,,,,
+,visa,,,SPRINGVALE,ME,04083,US,,,,,
+,visa,,,SPRINGVALE,ME,04083,US,,,,,
+https://www.walgreens.com/locator/walgreens-464+main+st-springvale-me-04083/id=19606,walgreens,Walgreens,,Springvale,ME,04083,US,+1 207-324-1222,https://www.walgreens.com/locator/walgreens-464+main+st-springvale-me-04083/id=19606,Mo-Su 09:00-21:00,Walgreens,Q1591889

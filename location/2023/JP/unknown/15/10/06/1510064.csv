@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-86781,dominos_pizza_jp,Domino's Pizza YOYOGI-UEHARA,"2-48-9 Uehara, Shibuya-ku",,,,JP,+81 3-3467-3561,https://www.dominos.jp/en/store/86781,,Domino's,Q839466
-,visa,,,TOKYO,,,JP,,,,,
-,visa,,,SHIBUYA-KU TOKYO,,,JP,,,,,
-,visa,,,SHIBUYA-KU TOKYO,,,JP,,,,,
+86781,dominos_pizza_jp,Domino's Pizza YOYOGI-UEHARA,"2-48-9 Uehara, Shibuya-ku",,,1510064,JP,+81 3-3467-3561,https://www.dominos.jp/en/store/86781,,Domino's,Q839466
+,visa,,,TOKYO,,1510064,JP,,,,,
+,visa,,,SHIBUYA-KU TOKYO,,1510064,JP,,,,,
+,visa,,,SHIBUYA-KU TOKYO,,1510064,JP,,,,,

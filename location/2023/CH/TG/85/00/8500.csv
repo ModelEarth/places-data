@@ -1,44 +1,44 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00200,audi,AMAG Frauenfeld,"Zürcherstrasse 331, 8500 Frauenfeld",Frauenfeld,Thurgau,,CH,+41 52 728 97 77,,,Audi,Q23317
-30631_1,bmw_group,Bickel Auto AG,,Frauenfeld,TG,,CH,+41 52 728 91 91,https://www.bmw-bickelautoag.ch,,BMW,Q26678
-55184686,deichmann,DOSENBACH Filiale Frauenfeld Juchstrasse 16,,Frauenfeld,Thurgau,,CH,+41 52 720 47 87,https://stores.dosenbach.ch/ch-de/ch/thurgau/frauenfeld/juchstrasse-16,Mo-Fr 09:00-20:00; Sa 09:00-18:00,Dosenbach,Q2677329
-55187221,deichmann,DOSENBACH Filiale Frauenfeld Bahnhofplatz 72,,Frauenfeld,Thurgau,,CH,+41 52 721 85 04,https://stores.dosenbach.ch/ch-de/ch/thurgau/frauenfeld/bahnhofplatz-72,Mo-Fr 09:00-20:00; Sa 08:00-18:00,Dosenbach,Q2677329
-CH0061,hm,H&M Frauenfeld,,Frauenfeld,Thurgau,,CH,+41 800 665 590,,Mo-Fr 09:00-20:00; Sa 09:00-18:00,H&M,Q188326
-GS0008273,mercedes_benz,Auto Lang AG,,Frauenfeld,Thurgau,,CH,+41 52 723 29 29,http://www.mercedes-benz-autolang.ch,Mo-Fr 08:00-18:00; Sa 09:00-16:00,Mercedes-Benz,Q36008
-11768219,shell,MIGROL SERVICE FRAUENFELD,,FRAUENFELD,Thurgau,,CH,+41 52 721 48 48,https://find.shell.com/ch/fuel/11768219-migrol-service-frauenfeld,24/7,Shell,Q110716465
-10023404,shell,SHELL FRAUENFELD,,FRAUENFELD,Thurgau,,CH,+41 52 730 01 30,https://find.shell.com/ch/fuel/10023404-shell-frauenfeld,24/7,Shell,Q110716465
-223-00200,skoda,AMAG Automobil und Motoren AG AMAG Frauenfeld,,,TG,,CH,,,,Skoda,Q29637
-https://restaurants.subway.com/#15109471,subway,Subway,,Frauenfeld,TG,,CH,+41 52 214 88 44,https://restaurants.subway.com/fr/suisse/frauenfeld/maurerstr-2,Mo-Th 09:00-22:00; Fr 09:00-23:00; Sa-Su 09:00-22:00,Subway,Q244457
-https://restaurants.subway.com/#29986587,subway,Subway,,Frauenfeld,TG,,CH,+41 52 232 88 44,https://restaurants.subway.com/fr/suisse/frauenfeld/bahnhofplatz-74,Mo-We 10:00-22:00; Th 08:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-20:00,Subway,Q244457
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-,visa,,,FRAUENFELD,TG,,CH,,,,,
-5c1decea5dcc86e2359bcfcf15f0cad9,western_union,SBB CFF FFS,,Frauenfeld,TG,,CH,+41 800 007 107,https://location.westernunion.com/ch/tg/frauenfeld/5c1decea5dcc86e2359bcfcf15f0cad9,Mo-Fr 07:00-18:30; Sa 08:00-17:00; Su 08:30-17:00,Western Union,Q861042
+CHEA00200,audi,AMAG Frauenfeld,"Zürcherstrasse 331, 8500 Frauenfeld",Frauenfeld,Thurgau,8500,CH,+41 52 728 97 77,,,Audi,Q23317
+30631_1,bmw_group,Bickel Auto AG,,Frauenfeld,TG,8500,CH,+41 52 728 91 91,https://www.bmw-bickelautoag.ch,,BMW,Q26678
+55184686,deichmann,DOSENBACH Filiale Frauenfeld Juchstrasse 16,,Frauenfeld,Thurgau,8500,CH,+41 52 720 47 87,https://stores.dosenbach.ch/ch-de/ch/thurgau/frauenfeld/juchstrasse-16,Mo-Fr 09:00-20:00; Sa 09:00-18:00,Dosenbach,Q2677329
+55187221,deichmann,DOSENBACH Filiale Frauenfeld Bahnhofplatz 72,,Frauenfeld,Thurgau,8500,CH,+41 52 721 85 04,https://stores.dosenbach.ch/ch-de/ch/thurgau/frauenfeld/bahnhofplatz-72,Mo-Fr 09:00-20:00; Sa 08:00-18:00,Dosenbach,Q2677329
+CH0061,hm,H&M Frauenfeld,,Frauenfeld,Thurgau,8500,CH,+41 800 665 590,,Mo-Fr 09:00-20:00; Sa 09:00-18:00,H&M,Q188326
+GS0008273,mercedes_benz,Auto Lang AG,,Frauenfeld,Thurgau,8500,CH,+41 52 723 29 29,http://www.mercedes-benz-autolang.ch,Mo-Fr 08:00-18:00; Sa 09:00-16:00,Mercedes-Benz,Q36008
+11768219,shell,MIGROL SERVICE FRAUENFELD,,FRAUENFELD,Thurgau,8500,CH,+41 52 721 48 48,https://find.shell.com/ch/fuel/11768219-migrol-service-frauenfeld,24/7,Shell,Q110716465
+10023404,shell,SHELL FRAUENFELD,,FRAUENFELD,Thurgau,8500,CH,+41 52 730 01 30,https://find.shell.com/ch/fuel/10023404-shell-frauenfeld,24/7,Shell,Q110716465
+223-00200,skoda,AMAG Automobil und Motoren AG AMAG Frauenfeld,,,TG,8500,CH,,,,Skoda,Q29637
+https://restaurants.subway.com/#15109471,subway,Subway,,Frauenfeld,TG,8500,CH,+41 52 214 88 44,https://restaurants.subway.com/fr/suisse/frauenfeld/maurerstr-2,Mo-Th 09:00-22:00; Fr 09:00-23:00; Sa-Su 09:00-22:00,Subway,Q244457
+https://restaurants.subway.com/#29986587,subway,Subway,,Frauenfeld,TG,8500,CH,+41 52 232 88 44,https://restaurants.subway.com/fr/suisse/frauenfeld/bahnhofplatz-74,Mo-We 10:00-22:00; Th 08:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-20:00,Subway,Q244457
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+,visa,,,FRAUENFELD,TG,8500,CH,,,,,
+5c1decea5dcc86e2359bcfcf15f0cad9,western_union,SBB CFF FFS,,Frauenfeld,TG,8500,CH,+41 800 007 107,https://location.westernunion.com/ch/tg/frauenfeld/5c1decea5dcc86e2359bcfcf15f0cad9,Mo-Fr 07:00-18:30; Sa 08:00-17:00; Su 08:30-17:00,Western Union,Q861042

@@ -1,8 +1,8 @@
 City,Place Name,Zipcode,Name
-Hanoi,hugo_boss,,unknown,HUGO Menswear Store
-Ho Chi Minh City,hugo_boss,,unknown,HUGO Menswear Store
-TUYEN QUANG,visa,,unknown,unknown
-BAC NINH,visa,,unknown,unknown
-HO CHI MINH,visa,,unknown,unknown
-TUY PHONG,visa,,unknown,unknown
-Tuyen Quang,western_union,,unknown,BUU CUC CHIEM HOA
+Hanoi,hugo_boss,"=""100000""",HUGO Menswear Store
+Ho Chi Minh City,hugo_boss,"=""700000""",HUGO Menswear Store
+TUYEN QUANG,visa,"=""22000""",unknown
+BAC NINH,visa,unknown,unknown
+HO CHI MINH,visa,unknown,unknown
+TUY PHONG,visa,"=""10000""",unknown
+Tuyen Quang,western_union,unknown,BUU CUC CHIEM HOA

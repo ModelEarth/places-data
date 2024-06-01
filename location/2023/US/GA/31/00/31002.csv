@@ -1,8 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-159414,marathon_petroleum_us,Jet Food Store 89,,Adrian,GA,,US,+1 478-668-3888,,,Marathon,Q458363
-1352408,usps,ADRIAN,,ADRIAN,GA,,US,+1 478-668-3380,,"Mo-Fr 08:00-11:00,12:00-15:00; Sa 08:30-11:30",United States Postal Service,Q668687
-3100200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,102 W MAIN ST,ADRIAN,GA,,US,,,,United States Postal Service,Q668687
-3100200001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,102 W MAIN ST,ADRIAN,GA,,US,,,,United States Postal Service,Q668687
-3100200004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,102 W MAIN ST,ADRIAN,GA,,US,,,,United States Postal Service,Q668687
-,visa,,,ADRIAN,GA,,US,,,,,
-,visa,,,ADRIAN,GA,,US,,,,,
+12105,dollar_general,Dollar General,,Adrian,GA,31002,US,+1 478-353-0695,https://www.dollargeneral.com/store-directory/ga/adrian/12105,Mo-Su 08:00-22:00,Dollar General,Q145168
+159414,marathon_petroleum_us,Jet Food Store 89,,Adrian,GA,31002,US,+1 478-668-3888,,,Marathon,Q458363
+1352408,usps,ADRIAN,,ADRIAN,GA,31002,US,+1 478-668-3380,,"Mo-Fr 08:00-11:00,12:00-15:00; Sa 08:30-11:30",United States Postal Service,Q668687
+3100200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,102 W MAIN ST,ADRIAN,GA,31002,US,,,,United States Postal Service,Q668687
+3100200001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,102 W MAIN ST,ADRIAN,GA,31002,US,,,,United States Postal Service,Q668687
+3100200004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,102 W MAIN ST,ADRIAN,GA,31002,US,,,,United States Postal Service,Q668687
+,visa,,,ADRIAN,GA,31002,US,,,,,
+,visa,,,ADRIAN,GA,31002,US,,,,,
+b2f5b9a639abb5f8f1d888d24ae741fe,western_union,DOLLAR GENERAL #12105,,Adrian,GA,31002,US,+1 478-353-0695,https://location.westernunion.com/us/ga/adrian/b2f5b9a639abb5f8f1d888d24ae741fe,Mo-Su 08:00-22:00,Western Union,Q861042

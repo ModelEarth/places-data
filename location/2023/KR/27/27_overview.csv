@@ -1,21 +1,21 @@
 City,Place Name,Zipcode,Name
-대구광역시,adidas,,unknown,"adidas Store Daegu,  Dongseong-ro 1-gil"
-Daegu,adidas,,unknown,"adidas Outlet Store Daegu, Lotte Esiapolis"
-Daegu,audi,Deulan-ro Suseong-gu 185 42151 Daegu,unknown,Audi Daegu
-Daegu,audi,Seodaegu-ro 63-gil Seo-gu 5 41711 Daegu,unknown,Audi Service Daegu
-Daegu,audi,Waryong-ro Dalseo-gu 170 42643 Daegu,unknown,Audi Seodaegu
-Daegu,audi,Suseong-ro Suseong-gu 247 42135 Daegu,unknown,Audi Service Suseong
-Daegu,citi,,unknown,Daegu-buk Branch
-Daegu,little_free_library,,unknown,DooSun You #9452 Daegu Daegu
-Daegu,mercedes_benz,,unknown,Joong Ang Motor Ltd.
-unknown,shake_shack,84 Dongseong-ro 3-gil; Jung-gu Daegu   South Korea,unknown,"Daegu, Daegu Dongseongro"
-unknown,the_good_feet_store,221 Jungang-daero 22-gil Nam-gu Daegu KOR 40048,unknown,The Good Feet Store Daegu
-Bukgu,western_union,,unknown,KOOKMIN BANK
-Daegu,western_union,,unknown,NONGHYUP_SUB AGENT OF NH BANK
-Donggu,western_union,,unknown,INDUSTRIAL BANK OF KOREA
-Seogu,western_union,,unknown,KOOKMIN BANK
-Junggu,western_union,,unknown,KOOKMIN BANK
-Dalseonggun,western_union,,unknown,INDUSTRIAL BANK OF KOREA
-Suseonggu,western_union,,unknown,KOOKMIN BANK
-Dalseogu,western_union,,unknown,INDUSTRIAL BANK OF KOREA
-Namgu,western_union,,unknown,HANA BANK
+대구광역시,adidas,"=""41942""","adidas Store Daegu,  Dongseong-ro 1-gil"
+Daegu,adidas,"=""41026""","adidas Outlet Store Daegu, Lotte Esiapolis"
+Daegu,audi,"=""42151""",Audi Daegu
+Daegu,audi,"=""41711""",Audi Service Daegu
+Daegu,audi,"=""42643""",Audi Seodaegu
+Daegu,audi,"=""42135""",Audi Service Suseong
+Daegu,citi,"=""702856""",Daegu-buk Branch
+Daegu,little_free_library,"=""706-170""",DooSun You #9452 Daegu Daegu
+Daegu,mercedes_benz,"=""42110""",Joong Ang Motor Ltd.
+unknown,shake_shack,unknown,"Daegu, Daegu Dongseongro"
+unknown,the_good_feet_store,unknown,The Good Feet Store Daegu
+Bukgu,western_union,"=""41494""",KOOKMIN BANK
+Daegu,western_union,"=""43010""",NONGHYUP_SUB AGENT OF NH BANK
+Donggu,western_union,"=""41068""",INDUSTRIAL BANK OF KOREA
+Seogu,western_union,"=""41834""",KOOKMIN BANK
+Junggu,western_union,"=""41967""",KOOKMIN BANK
+Dalseonggun,western_union,"=""43013""",INDUSTRIAL BANK OF KOREA
+Suseonggu,western_union,"=""42170""",KOOKMIN BANK
+Dalseogu,western_union,"=""42723""",INDUSTRIAL BANK OF KOREA
+Namgu,western_union,"=""13007""",HANA BANK

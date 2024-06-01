@@ -1,8 +1,8 @@
 City,Place Name,Zipcode,Name
-FIGEAC,visa,,unknown,unknown
-CAHORS,visa,,unknown,unknown
-PRADINES,visa,,unknown,unknown
-GRAMAT,visa,,unknown,unknown
-ST LAURENT LES TOURS,visa,,unknown,unknown
-SOUILLAC,visa,,unknown,unknown
-BIARS SUR CERE,visa,,unknown,unknown
+FIGEAC,visa,"=""46100""",unknown
+CAHORS,visa,"=""46000""",unknown
+PRADINES,visa,"=""46090""",unknown
+GRAMAT,visa,"=""46500""",unknown
+ST LAURENT LES TOURS,visa,"=""46400""",unknown
+SOUILLAC,visa,"=""46200""",unknown
+BIARS SUR CERE,visa,"=""46130""",unknown

@@ -1,15 +1,17 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25237069,fedex,,,Waverly Hall,GA,,US,+1 800-463-3339,https://local.fedex.com/en-us/ga/waverly-hall/csgbh,,FedEx,Q459477
-1386695,usps,WAVERLY HALL,,WAVERLY HALL,GA,,US,+1 706-582-2577,,"Mo-Fr 08:30-12:30,14:00-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
-3183100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,99 RIDGEWAY RD,WAVERLY HALL,GA,,US,,,,United States Postal Service,Q668687
-3183100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,99 RIDGEWAY RD,WAVERLY HALL,GA,,US,,,,United States Postal Service,Q668687
-3183100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,99 RIDGEWAY RD,WAVERLY HALL,GA,,US,,,,United States Postal Service,Q668687
-,visa,,,WAVERLY HALL,GA,,US,,,,,
-,visa,,,WAVERLY HALL,GA,,US,,,,,
-,visa,,,WAVERLY HILL ROAD,GA,,US,,,,,
-,visa,,,WAVERLY HALL,GA,,US,,,,,
-,visa,,,WAVERLY HALL,GA,,US,,,,,
-,visa,,,WAVERLY HALL,GA,,US,,,,,
-,visa,,,WAVERLY HALL,GA,,US,,,,,
-,visa,,,WAVERLY HALL,GA,,US,,,,,
-,visa,,,WAVERLY HALL,GA,,US,,,,,
+10713,dollar_general,Dollar General,,Waverly Hall,GA,31831,US,+1 470-497-3776,https://www.dollargeneral.com/store-directory/ga/waverly-hall/10713,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25237069,fedex,,,Waverly Hall,GA,31831,US,+1 800-463-3339,https://local.fedex.com/en-us/ga/waverly-hall/csgbh,,FedEx,Q459477
+1386695,usps,WAVERLY HALL,,WAVERLY HALL,GA,31831,US,+1 706-582-2577,,"Mo-Fr 08:30-12:30,14:00-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
+3183100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,99 RIDGEWAY RD,WAVERLY HALL,GA,31831,US,,,,United States Postal Service,Q668687
+3183100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,99 RIDGEWAY RD,WAVERLY HALL,GA,31831,US,,,,United States Postal Service,Q668687
+3183100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,99 RIDGEWAY RD,WAVERLY HALL,GA,31831,US,,,,United States Postal Service,Q668687
+,visa,,,WAVERLY HALL,GA,31831,US,,,,,
+,visa,,,WAVERLY HALL,GA,31831,US,,,,,
+,visa,,,WAVERLY HILL ROAD,GA,31831,US,,,,,
+,visa,,,WAVERLY HALL,GA,31831,US,,,,,
+,visa,,,WAVERLY HALL,GA,31831,US,,,,,
+,visa,,,WAVERLY HALL,GA,31831,US,,,,,
+,visa,,,WAVERLY HALL,GA,31831,US,,,,,
+,visa,,,WAVERLY HALL,GA,31831,US,,,,,
+,visa,,,WAVERLY HALL,GA,31831,US,,,,,
+a28e06da620bc64e0e5d9310992f160a,western_union,DOLLAR GENERAL #10713,,Waverly Hall,GA,31831,US,+1 470-497-3776,https://location.westernunion.com/us/ga/waverly-hall/a28e06da620bc64e0e5d9310992f160a,Mo-Su 08:00-22:00,Western Union,Q861042

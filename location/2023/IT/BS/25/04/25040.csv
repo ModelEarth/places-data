@@ -1,27 +1,27 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-143396,conad_it,Conad Superstore,"VIA FAEDE SNC, 25040 ESINE",,BS,,IT,+39 0364 361370,https://www.conad.it/ricerca-negozi/conad-superstore-via-faede-snc-25040-esine--009445,Mo-Sa 08:00-20:00; Su 08:00-19:30,Conad Superstore,Q118129616
-73967183,moneygram,TABACCHERIA MORANDINI,,BIENNO,BS,,IT,+39 338 769 8890,,Mo-Su 08:00-21:00,MoneyGram,Q1944412
-T03536,q8_italia,Q8,,ESINE,BS,,IT,,,,Q8,Q1634762
-00PV001785,q8_italia,Q8 Easy,,MALONNO,BS,,IT,,,,Q8 Easy,Q1806948
-00PV001770,q8_italia,Q8,,ARTOGNE,BS,,IT,,,,Q8,Q1634762
-,visa,,,CORTE FRANCA,BS,,IT,,,,,
-,visa,,,CORTE FRANCA,BS,,IT,,,,,
-,visa,,,CORTE FRANCA,BS,,IT,,,,,
-,visa,,,MONTICELLI BRUSATI,BS,,IT,,,,,
-,visa,,,ARTOGNE,BS,,IT,,,,,
-,visa,,,DARFO BOARIO TERME,BS,,IT,,,,,
-,visa,,,ANGOLO TERME,BS,,IT,,,,,
-,visa,,,ESINE,BS,,IT,,,,,
-,visa,,,ESINE,BS,,IT,,,,,
-,visa,,,BIENNO,BS,,IT,,,,,
-,visa,,,BIENNO,BS,,IT,,,,,
-,visa,,,CETO,BS,,IT,,,,,
-,visa,,,CEDEGOLO,BS,,IT,,,,,
-,visa,,,MALONNO,BS,,IT,,,,,
-,visa,,,BRENO,BS,,IT,,,,,
-,visa,,,BRENO,BS,,IT,,,,,
-,visa,,,CORTENO GOLGI,BS,,IT,,,,,
-b78900b8f61f6f60083b21a78fecd4b3,western_union,BANCA POPOLARE DI SONDRIO,,Bienno,BRESCIA,,IT,+39 0364 300558,https://location.westernunion.com/it/brescia/bienno/b78900b8f61f6f60083b21a78fecd4b3,Mo-Fr 08:30-15:30,Western Union,Q861042
-ccce5ec4823ec85c67724219e81af4c4,western_union,TABACCHERIA MORANDINI DI MORANDINI CLEME,,Bienno,BRESCIA,,IT,+39 0364 40125,https://location.westernunion.com/it/brescia/bienno/ccce5ec4823ec85c67724219e81af4c4,Mo-Sa 08:00-19:30,Western Union,Q861042
-79123275d9fd64d8d64ada99f051a2a3,western_union,IL TABACCALE DI GIARELLI ALESSANDRO,,Ceto,BRESCIA,,IT,+39 0364 434521,https://location.westernunion.com/it/brescia/ceto/79123275d9fd64d8d64ada99f051a2a3,Mo-Sa 09:00-19:00,Western Union,Q861042
-f5de2b52913c024ff252c92089b599a4,western_union,FORMENTELLI NICO,,Cevo,BRESCIA,,IT,+39 0364 634196,https://location.westernunion.com/it/brescia/cevo/f5de2b52913c024ff252c92089b599a4,Mo-Sa 08:00-19:00; Su 08:00-12:00,Western Union,Q861042
+143396,conad_it,Conad Superstore,"VIA FAEDE SNC, 25040 ESINE",,BS,25040,IT,+39 0364 361370,https://www.conad.it/ricerca-negozi/conad-superstore-via-faede-snc-25040-esine--009445,Mo-Sa 08:00-20:00; Su 08:00-19:30,Conad Superstore,Q118129616
+73967183,moneygram,TABACCHERIA MORANDINI,,BIENNO,BS,25040,IT,+39 338 769 8890,,Mo-Su 08:00-21:00,MoneyGram,Q1944412
+T03536,q8_italia,Q8,,ESINE,BS,25040,IT,,,,Q8,Q1634762
+00PV001785,q8_italia,Q8 Easy,,MALONNO,BS,25040,IT,,,,Q8 Easy,Q1806948
+00PV001770,q8_italia,Q8,,ARTOGNE,BS,25040,IT,,,,Q8,Q1634762
+,visa,,,CORTE FRANCA,BS,25040,IT,,,,,
+,visa,,,CORTE FRANCA,BS,25040,IT,,,,,
+,visa,,,CORTE FRANCA,BS,25040,IT,,,,,
+,visa,,,MONTICELLI BRUSATI,BS,25040,IT,,,,,
+,visa,,,ARTOGNE,BS,25040,IT,,,,,
+,visa,,,DARFO BOARIO TERME,BS,25040,IT,,,,,
+,visa,,,ANGOLO TERME,BS,25040,IT,,,,,
+,visa,,,ESINE,BS,25040,IT,,,,,
+,visa,,,ESINE,BS,25040,IT,,,,,
+,visa,,,BIENNO,BS,25040,IT,,,,,
+,visa,,,BIENNO,BS,25040,IT,,,,,
+,visa,,,CETO,BS,25040,IT,,,,,
+,visa,,,CEDEGOLO,BS,25040,IT,,,,,
+,visa,,,MALONNO,BS,25040,IT,,,,,
+,visa,,,BRENO,BS,25040,IT,,,,,
+,visa,,,BRENO,BS,25040,IT,,,,,
+,visa,,,CORTENO GOLGI,BS,25040,IT,,,,,
+b78900b8f61f6f60083b21a78fecd4b3,western_union,BANCA POPOLARE DI SONDRIO,,Bienno,BRESCIA,25040,IT,+39 0364 300558,https://location.westernunion.com/it/brescia/bienno/b78900b8f61f6f60083b21a78fecd4b3,Mo-Fr 08:30-15:30,Western Union,Q861042
+ccce5ec4823ec85c67724219e81af4c4,western_union,TABACCHERIA MORANDINI DI MORANDINI CLEME,,Bienno,BRESCIA,25040,IT,+39 0364 40125,https://location.westernunion.com/it/brescia/bienno/ccce5ec4823ec85c67724219e81af4c4,Mo-Sa 08:00-19:30,Western Union,Q861042
+79123275d9fd64d8d64ada99f051a2a3,western_union,IL TABACCALE DI GIARELLI ALESSANDRO,,Ceto,BRESCIA,25040,IT,+39 0364 434521,https://location.westernunion.com/it/brescia/ceto/79123275d9fd64d8d64ada99f051a2a3,Mo-Sa 09:00-19:00,Western Union,Q861042
+f5de2b52913c024ff252c92089b599a4,western_union,FORMENTELLI NICO,,Cevo,BRESCIA,25040,IT,+39 0364 634196,https://location.westernunion.com/it/brescia/cevo/f5de2b52913c024ff252c92089b599a4,Mo-Sa 08:00-19:00; Su 08:00-12:00,Western Union,Q861042

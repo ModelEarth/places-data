@@ -1,9 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-23009338430352680100100000000000,bp,BP,,BAKER,WV,,US,+1 304-897-5908,,Mo-Su 06:00-21:00,BP,Q152057
-1353895,usps,BAKER,,BAKER,WV,,US,+1 304-897-6481,,"Mo-Fr 08:15-11:30,12:30-15:15; Sa 08:15-10:45",United States Postal Service,Q668687
-2680100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,25 STATE ROAD 259,BAKER,WV,,US,,,,United States Postal Service,Q668687
-2680100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,25 STATE ROAD 259,BAKER,WV,,US,,,,United States Postal Service,Q668687
-2680100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,25 STATE ROAD 259,BAKER,WV,,US,,,,United States Postal Service,Q668687
-,visa,,,BAKER,WV,,US,,,,,
-,visa,,,BAKER,WV,,US,,,,,
-,visa,,,FRANKLIN,WV,,US,,,,,
+23009338430352680100100000000000,bp,BP,,BAKER,WV,26801,US,+1 304-897-5908,,Mo-Su 06:00-21:00,BP,Q152057
+18025,dollar_general,Dollar General,,Baker,WV,26801,US,+1 304-844-9980,https://www.dollargeneral.com/store-directory/wv/baker/18025,Mo-Su 08:00-22:00,Dollar General,Q145168
+1353895,usps,BAKER,,BAKER,WV,26801,US,+1 304-897-6481,,"Mo-Fr 08:15-11:30,12:30-15:15; Sa 08:15-10:45",United States Postal Service,Q668687
+2680100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,25 STATE ROAD 259,BAKER,WV,26801,US,,,,United States Postal Service,Q668687
+2680100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,25 STATE ROAD 259,BAKER,WV,26801,US,,,,United States Postal Service,Q668687
+2680100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,25 STATE ROAD 259,BAKER,WV,26801,US,,,,United States Postal Service,Q668687
+,visa,,,BAKER,WV,26801,US,,,,,
+,visa,,,BAKER,WV,26801,US,,,,,
+,visa,,,FRANKLIN,WV,26801,US,,,,,
+e1993abc8f1e3c98ba4b7508db62d526,western_union,DOLLAR GENERAL #18025,,Baker,WV,26801,US,+1 304-844-9980,https://location.westernunion.com/us/wv/baker/e1993abc8f1e3c98ba4b7508db62d526,Mo-Su 08:00-22:00,Western Union,Q861042

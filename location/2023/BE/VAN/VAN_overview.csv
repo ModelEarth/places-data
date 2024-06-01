@@ -1,95 +1,95 @@
 City,Place Name,Zipcode,Name
-Wuustwezel,anytime_fitness,,unknown,Anytime Fitness
-Antwerpen,apcoa_be,,unknown,Antwerpen t Zuid
-Mortsel,apcoa_be,,unknown,Mortsel Stadsplein
-Zaventem,avis,,unknown,Avis Belgium Zaventem Airport
-unknown,hilton,Groenplaats 32 Antwerp 2000 Belgium,unknown,Hilton Antwerp Old Town
-unknown,hilton,Pelikaanstraat 10-16 Antwerp 2018 Belgium,unknown,Hampton by Hilton Antwerp Central Station
-2100 Deurne,indigo,,unknown,Antwerp Airport
-Antwerpen,indigo,,unknown,Fietsparking Teniersplaats
-Herentals,mercedes_benz,,unknown,AUTOMOBIELBEDRIJF VAN DOORNE HERENTALS NV
-Mol,mercedes_benz,,unknown,AUTOMOBIELBEDRIJF VAN DOORNE HERENTALS NV
-Antwerpen,mercedes_benz,,unknown,HEDIN AUTOMOTIVE ANTWERPEN NV
-Wijnegem,mercedes_benz,,unknown,TRUCK TRADING ASSOCIATION NV
-Hoogstraten,mercedes_benz,,unknown,GARAGE AUTO-CENTRA
-Willebroek,mercedes_benz,,unknown,GARAGE SCHELKENS NV
-Deurne,mercedes_benz,,unknown,GARAGE CARLO DECKX BV
-Schilde,mercedes_benz,,unknown,HEDIN AUTOMOTIVE ANTWERPEN NV
-Grobbendonk,mercedes_benz,,unknown,TRUCK EN AUTO CENTER NV
-Balen,mercedes_benz,,unknown,DE LIM - BALEN NV
-Brecht,mercedes_benz,,unknown,CAR ASSISTANCE COMPANY NV
-Mechelen,mercedes_benz,,unknown,STAR MOBILITY CENTER MECHELEN NV
-Turnhout,mercedes_benz,,unknown,CAR ASSISTANCE COMPANY NV
-Schelle,nike,,unknown,Nike Factory Store Antwerp
-Hasselt,shell,,unknown,EV REDEVCO HASSELT
-Kuringen,shell,,unknown,EV REDEVCO KURINGEN
-MOL,shell,,unknown,MOL SHELL EXPRESS
-GEEL,shell,,unknown,GEEL SHELL EXPRESS
-ARENDONK,shell,,unknown,TRUCK SHELL ARENDONK
-HEFFEN,shell,,unknown,HEFFEN SHELL EXPRESS
-MECHELEN,shell,,unknown,MECHELEN ZEMST SHELL EXPRESS
-Mechelen-Zemst,shell,,unknown,EV REDEVCO MECHELEN ZEMST
-LIER,shell,,unknown,LIER SHELL EXPRESS
-Lier,shell,,unknown,EV REDEVCO LIER
-Grimbergen,shell,,unknown,EV REDEVCO GRIMBERGEN
-EDEGEM,shell,,unknown,EDEGEM (SHELL EXPRESS)
-Edegem Molenveld,shell,,unknown,EV REDEVCO EDEGEM MOLENVELD
-WILRIJK,shell,,unknown,WILRIJK SHELL EXPRESS
-BERCHEM,shell,,unknown,BERCHEM SHELL EXPRESS
-BORSBEEK,shell,,unknown,BORSBEEK SHELL EXPRESS.
-BORGERHOUT,shell,,unknown,BORGERHOUT (SE)
-BURCHT,shell,,unknown,BURCHT SHELL EXPRESS
-SCHILDE,shell,,unknown,SCHILDE SHELL EXPRESS
-SCHOTEN,shell,,unknown,SCHOTEN SHELL EXPRESS
-ANTWERPEN,shell,,unknown,ANTWERPEN NOO SHELL EXPRESS
-MERKSEM,shell,,unknown,MERKSEM SHELL EXPRESS
-Koksijde,shell,,unknown,EV REDEVCO KOKSIJDE
-Korbeek-Lo,shell,,unknown,EV REDEVCO KORBEEK LO
-BOUWEL,shell,,unknown,BOUWEL (SHELL EXPRESS)
-ZANDHOVEN,shell,,unknown,ZANDHOVEN SHELL EXPRESS
-MEER,shell,,unknown,TRUCK SHELL MEER A
-Ninove,shell,,unknown,EV REDEVCO NINOVE
-Drogenbos,shell,,unknown,EV REDEVCO DROGENBOS
-KAPELLEN,shell,,unknown,KAPELLEN KAP SHELL EXPRESS
-VLIMMEREN,shell,,unknown,VLIMMEREN SHELL EXPRESS
-TURNHOUT,shell,,unknown,TURNHOUT SHELL EXPRESS
-BAARLE-HERTOG,shell,,unknown,BAARLE-HERTOG SHELL EXPRESS
-Herentals,smart,,unknown,AUTOMOBIELBEDRIJF VAN DOORNE HERENTALS NV
-Antwerp,vans,,unknown,VANS Store Antwerp Kammenstraat
-MECHELEN,visa,,unknown,unknown
-LIER,visa,,unknown,unknown
-WILRIJK,visa,,unknown,unknown
-PUTTE,visa,,unknown,unknown
-RAMSEL,visa,,unknown,unknown
-SCHELLE,visa,,unknown,unknown
-WIEKEVORST,visa,,unknown,unknown
-MEERHOUT,visa,,unknown,unknown
-RANST,visa,,unknown,unknown
-GEEL,visa,,unknown,unknown
-ANTWERPEN,visa,,unknown,unknown
-GROBBENDONK,visa,,unknown,unknown
-MOL,visa,,unknown,unknown
-ZANDHOVEN,visa,,unknown,unknown
-BRASSCHAAT,visa,,unknown,unknown
-KAPELLEN,visa,,unknown,unknown
-BERENDRECHT,visa,,unknown,unknown
-TURNHOUT,visa,,unknown,unknown
-MERKSPLAS,visa,,unknown,unknown
-KALMTHOUT,visa,,unknown,unknown
-HOOGSTRATEN,visa,,unknown,unknown
-Hemiksem,western_union,,unknown,DAGBLADHANDEL T KRANTJE
-Duffel,western_union,,unknown,B V B A  KAKKAR
-Turnhout,western_union,,unknown,NOORY
-Hoogstraten,western_union,,unknown,DILLO
-Mol,western_union,,unknown,SSSB
-Meerhout,western_union,,unknown,ZEEGENAAR JOHNNY
-Geel,western_union,,unknown,STUDICO BVBA
-Essen,western_union,,unknown,GSM KALMTHOUT
-Antwerpen,western_union,,unknown,FARZANEH SHARIF FARSHID
-Herentals,western_union,,unknown,JEYAKUMAR SUMITHIRA
-Kapellen,western_union,,unknown,MOBILE TECHNIC CENTER
-Antwerp,western_union,,unknown,CITY EXPRESS SUPERMARKT
-Lier,western_union,,unknown,NASIR RIZWAN
-Mortsel,western_union,,unknown,KRANT EN KOPIE
-Mechelen,western_union,,unknown,SILAT
-Willebroek,western_union,,unknown,VEGE CORNER
+Wuustwezel,anytime_fitness,unknown,Anytime Fitness
+Antwerpen,apcoa_be,"=""2000""",Antwerpen t Zuid
+Mortsel,apcoa_be,"=""2640""",Mortsel Stadsplein
+Zaventem,avis,"=""1930""",Avis Belgium Zaventem Airport
+unknown,hilton,"=""2000""",Hilton Antwerp Old Town
+unknown,hilton,"=""2018""",Hampton by Hilton Antwerp Central Station
+2100 Deurne,indigo,"=""België""",Antwerp Airport
+Antwerpen,indigo,"=""2000""",Fietsparking Teniersplaats
+Herentals,mercedes_benz,"=""2200""",AUTOMOBIELBEDRIJF VAN DOORNE HERENTALS NV
+Mol,mercedes_benz,"=""2400""",AUTOMOBIELBEDRIJF VAN DOORNE HERENTALS NV
+Antwerpen,mercedes_benz,"=""2140""",HEDIN AUTOMOTIVE ANTWERPEN NV
+Wijnegem,mercedes_benz,"=""2110""",TRUCK TRADING ASSOCIATION NV
+Hoogstraten,mercedes_benz,"=""2320""",GARAGE AUTO-CENTRA
+Willebroek,mercedes_benz,"=""2830""",GARAGE SCHELKENS NV
+Deurne,mercedes_benz,"=""2100""",GARAGE CARLO DECKX BV
+Schilde,mercedes_benz,"=""2970""",HEDIN AUTOMOTIVE ANTWERPEN NV
+Grobbendonk,mercedes_benz,"=""2280""",TRUCK EN AUTO CENTER NV
+Balen,mercedes_benz,"=""2490""",DE LIM - BALEN NV
+Brecht,mercedes_benz,"=""2960""",CAR ASSISTANCE COMPANY NV
+Mechelen,mercedes_benz,"=""2800""",STAR MOBILITY CENTER MECHELEN NV
+Turnhout,mercedes_benz,"=""2300""",CAR ASSISTANCE COMPANY NV
+Schelle,nike,"=""2627""",Nike Factory Store Antwerp
+Hasselt,shell,"=""3500""",EV REDEVCO HASSELT
+Kuringen,shell,"=""3511""",EV REDEVCO KURINGEN
+MOL,shell,"=""2400""",MOL SHELL EXPRESS
+GEEL,shell,"=""2440""",GEEL SHELL EXPRESS
+ARENDONK,shell,"=""2370""",TRUCK SHELL ARENDONK
+HEFFEN,shell,"=""2801""",HEFFEN SHELL EXPRESS
+MECHELEN,shell,"=""2800""",MECHELEN ZEMST SHELL EXPRESS
+Mechelen-Zemst,shell,"=""2800""",EV REDEVCO MECHELEN ZEMST
+LIER,shell,"=""2500""",LIER SHELL EXPRESS
+Lier,shell,"=""2500""",EV REDEVCO LIER
+Grimbergen,shell,"=""1850""",EV REDEVCO GRIMBERGEN
+EDEGEM,shell,"=""2650""",EDEGEM (SHELL EXPRESS)
+Edegem Molenveld,shell,"=""2650""",EV REDEVCO EDEGEM MOLENVELD
+WILRIJK,shell,"=""2610""",WILRIJK SHELL EXPRESS
+BERCHEM,shell,"=""2600""",BERCHEM SHELL EXPRESS
+BORSBEEK,shell,"=""2150""",BORSBEEK SHELL EXPRESS.
+BORGERHOUT,shell,"=""2140""",BORGERHOUT (SE)
+BURCHT,shell,"=""2070""",BURCHT SHELL EXPRESS
+SCHILDE,shell,"=""2970""",SCHILDE SHELL EXPRESS
+SCHOTEN,shell,"=""2900""",SCHOTEN SHELL EXPRESS
+ANTWERPEN,shell,"=""2030""",ANTWERPEN NOO SHELL EXPRESS
+MERKSEM,shell,"=""2170""",MERKSEM SHELL EXPRESS
+Koksijde,shell,"=""8670""",EV REDEVCO KOKSIJDE
+Korbeek-Lo,shell,"=""3360""",EV REDEVCO KORBEEK LO
+BOUWEL,shell,"=""2288""",BOUWEL (SHELL EXPRESS)
+ZANDHOVEN,shell,"=""2240""",ZANDHOVEN SHELL EXPRESS
+MEER,shell,"=""2321""",TRUCK SHELL MEER A
+Ninove,shell,"=""9400""",EV REDEVCO NINOVE
+Drogenbos,shell,"=""1620""",EV REDEVCO DROGENBOS
+KAPELLEN,shell,"=""2950""",KAPELLEN KAP SHELL EXPRESS
+VLIMMEREN,shell,"=""2340""",VLIMMEREN SHELL EXPRESS
+TURNHOUT,shell,"=""2300""",TURNHOUT SHELL EXPRESS
+BAARLE-HERTOG,shell,"=""2387""",BAARLE-HERTOG SHELL EXPRESS
+Herentals,smart,"=""2200""",AUTOMOBIELBEDRIJF VAN DOORNE HERENTALS NV
+Antwerp,vans,"=""2000""",VANS Store Antwerp Kammenstraat
+MECHELEN,visa,"=""2800""",unknown
+LIER,visa,"=""2500""",unknown
+WILRIJK,visa,"=""2610""",unknown
+PUTTE,visa,"=""2580""",unknown
+RAMSEL,visa,"=""2230""",unknown
+SCHELLE,visa,"=""2627""",unknown
+WIEKEVORST,visa,"=""2222""",unknown
+MEERHOUT,visa,"=""2450""",unknown
+RANST,visa,"=""2520""",unknown
+GEEL,visa,"=""2440""",unknown
+ANTWERPEN,visa,"=""2000""",unknown
+GROBBENDONK,visa,"=""2280""",unknown
+MOL,visa,"=""2400""",unknown
+ZANDHOVEN,visa,"=""2240""",unknown
+BRASSCHAAT,visa,"=""2930""",unknown
+KAPELLEN,visa,"=""2950""",unknown
+BERENDRECHT,visa,"=""2040""",unknown
+TURNHOUT,visa,"=""2300""",unknown
+MERKSPLAS,visa,"=""2330""",unknown
+KALMTHOUT,visa,"=""2920""",unknown
+HOOGSTRATEN,visa,"=""2320""",unknown
+Hemiksem,western_union,"=""2620""",DAGBLADHANDEL T KRANTJE
+Duffel,western_union,"=""2570""",B V B A  KAKKAR
+Turnhout,western_union,"=""2300""",NOORY
+Hoogstraten,western_union,"=""2321""",DILLO
+Mol,western_union,"=""2400""",SSSB
+Meerhout,western_union,"=""2450""",ZEEGENAAR JOHNNY
+Geel,western_union,"=""2440""",STUDICO BVBA
+Essen,western_union,"=""2910""",GSM KALMTHOUT
+Antwerpen,western_union,"=""2610""",FARZANEH SHARIF FARSHID
+Herentals,western_union,"=""2200""",JEYAKUMAR SUMITHIRA
+Kapellen,western_union,"=""2950""",MOBILE TECHNIC CENTER
+Antwerp,western_union,"=""2018""",CITY EXPRESS SUPERMARKT
+Lier,western_union,"=""2500""",NASIR RIZWAN
+Mortsel,western_union,"=""2640""",KRANT EN KOPIE
+Mechelen,western_union,"=""2800""",SILAT
+Willebroek,western_union,"=""2830""",VEGE CORNER

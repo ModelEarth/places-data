@@ -1,12 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-190277,bluerhino,Medford Country Market - AWG #4000,,Medford,OK,,US,+1 580-395-2833,,,Blue Rhino,Q65681213
-8902,cenex,Farmers Grain Co of Pond Creek,,Medford,OK,,US,+1 580-532-4273,,24/7,Cenex,Q62127191
-60463,citi,ATM Jiffy Trip,,Medford,OK,,US,,,,Citibank,Q857063
-1372519,usps,MEDFORD,,MEDFORD,OK,,US,+1 580-395-2250,,"Mo-Fr 08:30-11:00,12:30-16:30; Sa 08:30-10:30",United States Postal Service,Q668687
-7375900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 W CHEROKEE ST,MEDFORD,OK,,US,,,,United States Postal Service,Q668687
-7375900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 W CHEROKEE ST,MEDFORD,OK,,US,,,,United States Postal Service,Q668687
-7375900006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 W CHEROKEE ST,MEDFORD,OK,,US,,,,United States Postal Service,Q668687
-7375900002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,115 W CHEROKEE ST,MEDFORD,OK,,US,,,,United States Postal Service,Q668687
-7375900007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 W CHEROKEE ST,MEDFORD,OK,,US,,,,United States Postal Service,Q668687
-,visa,,,MEDFORD,OK,,US,,,,,
-,visa,,,MEDFORD,OK,,US,,,,,
+190277,bluerhino,Medford Country Market - AWG #4000,,Medford,OK,73759,US,+1 580-395-2833,,,Blue Rhino,Q65681213
+8902,cenex,Farmers Grain Co of Pond Creek,,Medford,OK,73759,US,+1 580-532-4273,,24/7,Cenex,Q62127191
+60463,citi,ATM Jiffy Trip,,Medford,OK,73759,US,,,,Citibank,Q857063
+17018,dollar_general,Dollar General,,Medford,OK,73759,US,+1 580-352-7271,https://www.dollargeneral.com/store-directory/ok/medford/17018,Mo-Su 08:00-22:00,Dollar General,Q145168
+0000906437,phillips_66_conoco_76,JIFFY TRIP 317,,MEDFORD,OK,73759,US,+1 580-395-3181,,,Phillips 66,Q1656230
+1372519,usps,MEDFORD,,MEDFORD,OK,73759,US,+1 580-395-2250,,"Mo-Fr 08:30-11:00,12:30-16:30; Sa 08:30-10:30",United States Postal Service,Q668687
+7375900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 W CHEROKEE ST,MEDFORD,OK,73759,US,,,,United States Postal Service,Q668687
+7375900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 W CHEROKEE ST,MEDFORD,OK,73759,US,,,,United States Postal Service,Q668687
+7375900006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 W CHEROKEE ST,MEDFORD,OK,73759,US,,,,United States Postal Service,Q668687
+7375900002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,115 W CHEROKEE ST,MEDFORD,OK,73759,US,,,,United States Postal Service,Q668687
+7375900007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,115 W CHEROKEE ST,MEDFORD,OK,73759,US,,,,United States Postal Service,Q668687
+,visa,,,MEDFORD,OK,73759,US,,,,,
+,visa,,,MEDFORD,OK,73759,US,,,,,
+c2acca0c6b160a62cebaccf86c53f85b,western_union,DOLLAR GENERAL #17018,,Medford,OK,73759,US,+1 580-352-7271,https://location.westernunion.com/us/ok/medford/c2acca0c6b160a62cebaccf86c53f85b,Mo-Su 08:00-22:00,Western Union,Q861042

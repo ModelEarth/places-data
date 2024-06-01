@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-143488,conad_it,Conad Superstore,"VIALE G.GUSMINI SNC, 24023 CLUSONE",,BG,,IT,+39 0522 489390,https://www.conad.it/ricerca-negozi/conad-superstore-viale-ggusmini-snc-24023-clusone--009309,Mo-Sa 08:00-20:00; Su 08:00-19:30,Conad Superstore,Q118129616
-IT_19835,shell,Clusone,,Clusone,BG,,IT,,https://find.shell.com/it/fuel/IT_19835-clusone,24/7,Shell,Q110716465
-,visa,,,CLUSONE,BG,,IT,,,,,
-,visa,,,CLUSONE,BG,,IT,,,,,
-,visa,,,CLUSONE,BG,,IT,,,,,
-89722386170619a8d50a4532b4774bdb,western_union,MAESTRI MARIA CRISTINA,,Clusone,BERGAMO,,IT,+39 0346 21357,https://location.westernunion.com/it/bergamo/clusone/89722386170619a8d50a4532b4774bdb,Mo-Sa 06:00-19:00; Su 08:30-12:00,Western Union,Q861042
-0f1c37fea789c16d09666ba7786aefa0,western_union,BIGONI ROSSELLA TABACCHI E LOTTO,,Clusone,BERGAMO,,IT,+39 0346 25178,https://location.westernunion.com/it/bergamo/clusone/0f1c37fea789c16d09666ba7786aefa0,Mo-Tu 07:00-19:30; We 07:00-12:30; Th-Sa 07:00-19:30; Su 07:00-12:30,Western Union,Q861042
+143488,conad_it,Conad Superstore,"VIALE G.GUSMINI SNC, 24023 CLUSONE",,BG,24023,IT,+39 0522 489390,https://www.conad.it/ricerca-negozi/conad-superstore-viale-ggusmini-snc-24023-clusone--009309,Mo-Sa 08:00-20:00; Su 08:00-19:30,Conad Superstore,Q118129616
+IT_19835,shell,Clusone,,Clusone,BG,24023,IT,,https://find.shell.com/it/fuel/IT_19835-clusone,24/7,Shell,Q110716465
+,visa,,,CLUSONE,BG,24023,IT,,,,,
+,visa,,,CLUSONE,BG,24023,IT,,,,,
+,visa,,,CLUSONE,BG,24023,IT,,,,,
+89722386170619a8d50a4532b4774bdb,western_union,MAESTRI MARIA CRISTINA,,Clusone,BERGAMO,24023,IT,+39 0346 21357,https://location.westernunion.com/it/bergamo/clusone/89722386170619a8d50a4532b4774bdb,Mo-Sa 06:00-19:00; Su 08:30-12:00,Western Union,Q861042
+0f1c37fea789c16d09666ba7786aefa0,western_union,BIGONI ROSSELLA TABACCHI E LOTTO,,Clusone,BERGAMO,24023,IT,+39 0346 25178,https://location.westernunion.com/it/bergamo/clusone/0f1c37fea789c16d09666ba7786aefa0,Mo-Tu 07:00-19:30; We 07:00-12:30; Th-Sa 07:00-19:30; Su 07:00-12:30,Western Union,Q861042

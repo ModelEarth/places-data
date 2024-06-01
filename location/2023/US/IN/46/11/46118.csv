@@ -1,17 +1,21 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-156288,marathon_petroleum_us,BELLEVILLE MARATHON,,Clayton,IN,,US,+1 317-539-6818,,,Marathon,Q458363
-1046,mightyflame,CLAYTON FOOD MART,,CLAYTON,IN,,US,+1 317-539-5803,,,Mighty Flame,
-2914,mightyflame,BELLEVILLE MARATHON,,CLAYTON,IN,,US,+1 317-539-6818,,,Mighty Flame,
-1358267,usps,CLAYTON,,CLAYTON,IN,,US,+1 317-539-6624,,"Mo-Fr 08:30-11:30,12:30-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
-4611800003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,9989 S COUNTY ROAD 0,CLAYTON,IN,,US,,,,United States Postal Service,Q668687
-4611800002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,10346 S STATE ROAD 39,CLAYTON,IN,,US,,,,United States Postal Service,Q668687
-4611800007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,38 E KENTUCKY ST,CLAYTON,IN,,US,,,,United States Postal Service,Q668687
-4611800000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,38 E KENTUCKY ST,CLAYTON,IN,,US,,,,United States Postal Service,Q668687
-4611800006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,38 E KENTUCKY ST,CLAYTON,IN,,US,,,,United States Postal Service,Q668687
-4611800005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,38 E KENTUCKY ST,CLAYTON,IN,,US,,,,United States Postal Service,Q668687
-,visa,,,CLAYTON,IN,,US,,,,,
-,visa,,,CLAYTON,IN,,US,,,,,
-,visa,,,CLAYTON,IN,,US,,,,,
-,visa,,,CLAYTON,IN,,US,,,,,
-,visa,,,CLAYTON,IN,,US,,,,,
-,visa,,,CLAYTON,IN,,US,,,,,
+156288,marathon_petroleum_us,BELLEVILLE MARATHON,,Clayton,IN,46118,US,+1 317-539-6818,,,Marathon,Q458363
+1046,mightyflame,CLAYTON FOOD MART,,CLAYTON,IN,46118,US,+1 317-539-5803,,,Mighty Flame,
+2914,mightyflame,BELLEVILLE MARATHON,,CLAYTON,IN,46118,US,+1 317-539-6818,,,Mighty Flame,
+13038964,shell,5871 LIBERTY PKWY,,CLAYTON,IN,46118,US,+1 888-467-4355,https://find.shell.com/us/fuel/13038964-5871-liberty-pkwy,24/7,Shell,Q110716465
+10089797,shell,10346 S STATE ROAD 39,,CLAYTON,IN,46118,US,+1 317-539-6515,https://find.shell.com/us/fuel/10089797-10346-s-state-road-39,24/7,Shell,Q110716465
+0257,travelcenters_of_america_us,TA Clayton #0257,,Clayton,IN,46118,US,+1 317-539-6515,https://www.ta-petro.com/location/in/ta-clayton/,,TA,Q7835892
+1358267,usps,CLAYTON,,CLAYTON,IN,46118,US,+1 317-539-6624,,"Mo-Fr 08:30-11:30,12:30-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
+4611800003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,9989 S COUNTY ROAD 0,CLAYTON,IN,46118,US,,,,United States Postal Service,Q668687
+4611800002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,10346 S STATE ROAD 39,CLAYTON,IN,46118,US,,,,United States Postal Service,Q668687
+4611800007,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,38 E KENTUCKY ST,CLAYTON,IN,46118,US,,,,United States Postal Service,Q668687
+4611800000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,38 E KENTUCKY ST,CLAYTON,IN,46118,US,,,,United States Postal Service,Q668687
+4611800006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,38 E KENTUCKY ST,CLAYTON,IN,46118,US,,,,United States Postal Service,Q668687
+4611800005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,38 E KENTUCKY ST,CLAYTON,IN,46118,US,,,,United States Postal Service,Q668687
+,visa,,,CLAYTON,IN,46118,US,,,,,
+,visa,,,CLAYTON,IN,46118,US,,,,,
+,visa,,,CLAYTON,IN,46118,US,,,,,
+,visa,,,CLAYTON,IN,46118,US,,,,,
+,visa,,,CLAYTON,IN,46118,US,,,,,
+,visa,,,CLAYTON,IN,46118,US,,,,,
+95804c83566cd1fabb17ea4450d2e07a,western_union,TA #257 CLAYTON,,Clayton,IN,46118,US,+1 317-539-6515,https://location.westernunion.com/us/in/clayton/95804c83566cd1fabb17ea4450d2e07a,Mo-Su 07:00-23:00,Western Union,Q861042

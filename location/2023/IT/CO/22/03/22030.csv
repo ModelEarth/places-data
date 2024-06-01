@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1041,brico_io_it,LIPOMO,,Lipomo,CO,,IT,+39 031 542800,https://www.bricoio.it/it/it/brit/storelocator/store/1041,"Mo-Sa 08:30-19:30; Su 09:00-13:00,15:00-19:30",Brico io,Q15965705
-71963529,moneygram,POSTE ITALIANE,,BARNI,CO,,IT,31965149,,Mo-Fr 08:20-13:45; Sa 08:20-12:45; Su 00:00-24:00,MoneyGram,Q1944412
-,visa,,,ORSENIGO,CO,,IT,,,,,
-,visa,,,LIPOMO,CO,,IT,,,,,
-,visa,,,COMO,CO,,IT,,,,,
-f7b66b491fdca7cb8927c2911f7f9f26,western_union,BPS MONTORFANO,,Montorfano,COMO,,IT,+39 031 200859,https://location.westernunion.com/it/como/montorfano/f7b66b491fdca7cb8927c2911f7f9f26,Mo-Su 09:00-21:00,Western Union,Q861042
+1041,brico_io_it,LIPOMO,,Lipomo,CO,22030,IT,+39 031 542800,https://www.bricoio.it/it/it/brit/storelocator/store/1041,"Mo-Sa 08:30-19:30; Su 09:00-13:00,15:00-19:30",Brico io,Q15965705
+71963529,moneygram,POSTE ITALIANE,,BARNI,CO,22030,IT,31965149,,Mo-Fr 08:20-13:45; Sa 08:20-12:45; Su 00:00-24:00,MoneyGram,Q1944412
+,visa,,,ORSENIGO,CO,22030,IT,,,,,
+,visa,,,LIPOMO,CO,22030,IT,,,,,
+,visa,,,COMO,CO,22030,IT,,,,,
+f7b66b491fdca7cb8927c2911f7f9f26,western_union,BPS MONTORFANO,,Montorfano,COMO,22030,IT,+39 031 200859,https://location.westernunion.com/it/como/montorfano/f7b66b491fdca7cb8927c2911f7f9f26,Mo-Su 09:00-21:00,Western Union,Q861042

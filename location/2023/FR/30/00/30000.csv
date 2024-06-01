@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-arenes,indigo,Arènes,,Nîmes,.,,FR,+33 810 26 30 00,,,,
-porte-auguste,indigo,Porte Auguste,,Nîmes,.,,FR,+33 810 26 30 00,,,,
-maison-carree,indigo,Maison Carrée,,Nîmes,.,,FR,+33 810 26 30 00,,,,
-FRF051,q8_italia,,,NIMES,  ,,FR,,,,Q8,Q1634762
+arenes,indigo,Arènes,,Nîmes,.,30000,FR,+33 810 26 30 00,,,,
+porte-auguste,indigo,Porte Auguste,,Nîmes,.,30000,FR,+33 810 26 30 00,,,,
+maison-carree,indigo,Maison Carrée,,Nîmes,.,30000,FR,+33 810 26 30 00,,,,
+FRF051,q8_italia,,,NIMES,  ,30000,FR,,,,Q8,Q1634762

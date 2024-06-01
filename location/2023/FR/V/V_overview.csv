@@ -1,19 +1,19 @@
 City,Place Name,Zipcode,Name
-Voglans,alamo,,unknown,Chambéry Savoie Mont Blanc Airport
-Grenoble,alamo,,unknown,Grenoble Train Station
-Alixan,alamo,,unknown,Valence TGV Train Station
-Moutiers,alamo,,unknown,Moutiers Gare
-Annecy,alamo,,unknown,Annecy Train Station
-Annemasse,alamo,,unknown,Annemasse Train Station
-Satolas,alamo,,unknown,Lyon-Saint Exupéry Airport
-Lyon Iii,alamo,,unknown,Lyon Part Dieu Train Station
-Ferney Voltaire Cedex,alamo,,unknown,Geneva Airport French Side
-Moutiers,national,,unknown,Moutiers Gare
-Annecy,national,,unknown,Annecy Train Station
-Annemasse,national,,unknown,Annemasse Train Station
-Satolas,national,,unknown,Lyon-Saint Exupéry Airport
-Lyon Iii,national,,unknown,Lyon Part Dieu Train Station
-Ferney Voltaire Cedex,national,,unknown,Geneva Airport French Side
-Grenoble,national,,unknown,Grenoble Train Station
-Voglans,national,,unknown,Chambéry Savoie Mont Blanc Airport
-Alixan,national,,unknown,Valence TGV Train Station
+Voglans,alamo,"=""73420""",Chambéry Savoie Mont Blanc Airport
+Grenoble,alamo,"=""38000""",Grenoble Train Station
+Alixan,alamo,"=""26300""",Valence TGV Train Station
+Moutiers,alamo,"=""73600""",Moutiers Gare
+Annecy,alamo,"=""74000""",Annecy Train Station
+Annemasse,alamo,"=""74100""",Annemasse Train Station
+Satolas,alamo,"=""69125""",Lyon-Saint Exupéry Airport
+Lyon Iii,alamo,"=""69003""",Lyon Part Dieu Train Station
+Ferney Voltaire Cedex,alamo,"=""01216""",Geneva Airport French Side
+Moutiers,national,"=""73600""",Moutiers Gare
+Annecy,national,"=""74000""",Annecy Train Station
+Annemasse,national,"=""74100""",Annemasse Train Station
+Satolas,national,"=""69125""",Lyon-Saint Exupéry Airport
+Lyon Iii,national,"=""69003""",Lyon Part Dieu Train Station
+Ferney Voltaire Cedex,national,"=""01216""",Geneva Airport French Side
+Grenoble,national,"=""38000""",Grenoble Train Station
+Voglans,national,"=""73420""",Chambéry Savoie Mont Blanc Airport
+Alixan,national,"=""26300""",Valence TGV Train Station

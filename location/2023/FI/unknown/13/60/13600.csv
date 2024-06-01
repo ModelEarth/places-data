@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-FordFD27000  FIN,ford,"NELIPYÖRÄ OY, HÄMEENLINNA",,HÄMEENLINNA,,,FI,+358 3 6563390,www.ford.nelipyora.fi,,Ford,Q44294
-443-50409,skoda,Nelipyörä HÄMEENLINNA,,,,,FI,,,,Skoda,Q29637
-,visa,,,HÄMEENLINNA,,,FI,,,,,
-,visa,,,HÄMEENLINNA,,,FI,,,,,
+FordFD27000  FIN,ford,"NELIPYÖRÄ OY, HÄMEENLINNA",,HÄMEENLINNA,,13600,FI,+358 3 6563390,www.ford.nelipyora.fi,,Ford,Q44294
+443-50409,skoda,Nelipyörä HÄMEENLINNA,,,,13600,FI,,,,Skoda,Q29637
+,visa,,,HÄMEENLINNA,,13600,FI,,,,,
+,visa,,,HÄMEENLINNA,,13600,FI,,,,,

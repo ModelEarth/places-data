@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-10023364,shell,SHELL BIRMENSDORF.,,BIRMENSDORF,Zürich,,CH,+41 44 737 20 75,https://find.shell.com/ch/fuel/10023364-shell-birmensdorf,24/7,Shell,Q110716465
-,visa,,,BIRMENSDORF ZH,ZH,,CH,,,,,
-,visa,,,BIRMENSDORF ZH,ZH,,CH,,,,,
-,visa,,,BIRMENSDORF ZH,ZH,,CH,,,,,
-,visa,,,BIRMENSDORF ZH,ZH,,CH,,,,,
-,visa,,,BIRMENSDORF,ZH,,CH,,,,,
-,visa,,,BIRMENSDORF,ZH,,CH,,,,,
+10023364,shell,SHELL BIRMENSDORF.,,BIRMENSDORF,Zürich,8903,CH,+41 44 737 20 75,https://find.shell.com/ch/fuel/10023364-shell-birmensdorf,24/7,Shell,Q110716465
+,visa,,,BIRMENSDORF ZH,ZH,8903,CH,,,,,
+,visa,,,BIRMENSDORF ZH,ZH,8903,CH,,,,,
+,visa,,,BIRMENSDORF ZH,ZH,8903,CH,,,,,
+,visa,,,BIRMENSDORF ZH,ZH,8903,CH,,,,,
+,visa,,,BIRMENSDORF,ZH,8903,CH,,,,,
+,visa,,,BIRMENSDORF,ZH,8903,CH,,,,,

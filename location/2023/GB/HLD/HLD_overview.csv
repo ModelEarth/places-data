@@ -1,44 +1,45 @@
 City,Place Name,Zipcode,Name
-Inverness,arnold_clark,,unknown,Arnold Clark Inverness Click &amp; Collect
-Leeds,avis,,unknown,Avis United Kingdom Leeds Airport
-Whitehaven,bhf_gb,,unknown,Whitehaven BHF Shop
-Hitchin,bhf_gb,,unknown,Hitchin British Heart Foundation Shop
-Inverness,burgerking,,unknown,Burger King
-Inverness,carpetright_gb,,unknown,Carpetright
-Inverness,grape_tree_gb,,unknown,Grape Tree Inverness
-Cumbria,iceland_foods,,unknown,Iceland
-Glasgow,iceland_foods,,unknown,Iceland
-London,iceland_foods,,unknown,Iceland
-Inverness,j_d_wetherspoon,72–74 Church Street Inverness Highland IV1 1EN,unknown,The King’s Highway
-Fort William,j_d_wetherspoon,104 High Street Fort William Highland PH33 6AD,unknown,The Great Glen
-Whaley Bridge,marstons_plc,7 Old Road Whaley Bridge High Peak SK23 7HR,unknown,Shepherds Arms
-Fort William,morrisons_gb,,unknown,Fort William Petrol Station
-Alness,morrisons_gb,,unknown,Alness Petrol Station
-Inverness,morrisons_gb,,unknown,Morrisons Daily Inverness Culcabock Road
-Gairloch,morrisons_gb,,unknown,McColl's Gairloch Strath
-Strathpeffer,morrisons_gb,,unknown,Morrisons Daily Strathpeffer The Square
-Inverness,rowlands_pharmacy_gb,,unknown,Rowlands Pharmacy Balloan Park
-Fochabers,scotmid,,unknown,Fochabers
-Beauly,scotmid,,unknown,Beauly
-Inverness,specsavers,,unknown,Inverness
-Nairn,specsavers,,unknown,Nairn
-Dingwall,specsavers,,unknown,Dingwall
-Wick,specsavers,,unknown,Wick
-Inverness,the_range,,unknown,The Range: Inverness
-Dingwall,timpson_gb,,unknown,"Dingwall, Tesco"
-HITCHIN,visa,,unknown,unknown
-FORT WILLIAM,visa,,unknown,unknown
-AVIEMORE,visa,,unknown,unknown
-INVERNESS,visa,,unknown,unknown
-PORTREE,visa,,unknown,unknown
-DINGWALL,visa,,unknown,unknown
-INVERGORDON,visa,,unknown,unknown
-ALNESS,visa,,unknown,unknown
-ULLAPOOL,visa,,unknown,unknown
-LYBSTER,visa,,unknown,unknown
-STORNOWAY,visa,,unknown,unknown
-WICK,visa,,unknown,unknown
-THURSO,visa,,unknown,unknown
-Whaley Bridge,well_gb,,unknown,Well Pharmacy
-Alness,well_gb,,unknown,Well Pharmacy
-HITCHIN,williamhill_gb,,unknown,William Hill
+Inverness,arnold_clark,"=""IV1 1RY""",Arnold Clark Inverness Click &amp; Collect
+Leeds,avis,"=""LS19 7TZ""",Avis United Kingdom Leeds Airport
+Whitehaven,bhf_gb,"=""CA28 7JH""",Whitehaven BHF Shop
+Hitchin,bhf_gb,"=""SG5 1AT""",Hitchin British Heart Foundation Shop
+Inverness,burgerking,"=""IV2 3PP""",Burger King
+Inverness,carpetright_gb,"=""IV2 7GD""",Carpetright
+Inverness,grape_tree_gb,"=""IV2 3PR""",Grape Tree Inverness
+Cumbria,iceland_foods,"=""CA28 9DL""",Iceland
+Glasgow,iceland_foods,"=""G12 8SH""",Iceland
+London,iceland_foods,"=""N2 8AQ""",Iceland
+Inverness,j_d_wetherspoon,"=""IV1 1EN""",The King’s Highway
+Fort William,j_d_wetherspoon,"=""PH33 6AD""",The Great Glen
+Whaley Bridge,marstons_plc,"=""SK23 7HR""",Shepherds Arms
+Fort William,morrisons_gb,"=""PH33 6AN""",Fort William Petrol Station
+Alness,morrisons_gb,"=""IV17 0UY""",Alness Petrol Station
+Inverness,morrisons_gb,"=""IV2 3XQ""",Morrisons Daily Inverness Culcabock Road
+Gairloch,morrisons_gb,"=""IV21 2BZ""",McColl's Gairloch Strath
+Strathpeffer,morrisons_gb,"=""IV14 9DW""",Morrisons Daily Strathpeffer The Square
+Inverness,rowlands_pharmacy_gb,"=""IV2 4PF""",Rowlands Pharmacy Balloan Park
+  Springburn Shopping Centre,scotmid,"=""G21 1TS""",Springburn
+Fochabers,scotmid,"="" IV32 7DH""",Fochabers
+Beauly,scotmid,"="" IV4 7BX""",Beauly
+Inverness,specsavers,"=""IV1 1JE""",Inverness
+Nairn,specsavers,"=""IV12 4BW""",Nairn
+Dingwall,specsavers,"=""IV15 9RU""",Dingwall
+Wick,specsavers,"=""KW1 4NG""",Wick
+Inverness,the_range,"=""IV2 7GD""",The Range: Inverness
+Dingwall,timpson_gb,"=""IV15 9PP""","Dingwall, Tesco"
+HITCHIN,visa,"=""SG5 1BH""",unknown
+FORT WILLIAM,visa,"=""PH33 6AS""",unknown
+AVIEMORE,visa,"=""PH22 1RH""",unknown
+INVERNESS,visa,"=""IV2 7GD""",unknown
+PORTREE,visa,"=""IV51 9BX""",unknown
+DINGWALL,visa,"=""IV15 9PP""",unknown
+INVERGORDON,visa,"=""IV18 0DH""",unknown
+ALNESS,visa,"=""IV17 0SH""",unknown
+ULLAPOOL,visa,"=""IV26 2XB""",unknown
+LYBSTER,visa,"=""KW3 6AE""",unknown
+STORNOWAY,visa,"=""HS1 2XH""",unknown
+WICK,visa,"=""KW1 4QS""",unknown
+THURSO,visa,"=""KW14 7BL""",unknown
+Whaley Bridge,well_gb,"=""SK23 7LP""",Well Pharmacy
+Alness,well_gb,"=""IV17 0SG""",Well Pharmacy
+HITCHIN,williamhill_gb,"=""SG5 1DG""",William Hill

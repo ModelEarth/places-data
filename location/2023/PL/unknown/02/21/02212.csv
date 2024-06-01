@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-RCNN0DX6,millennium_bank_pl,RCNN0DX6,,Warszawa,,,PL,,,,Bank Millennium,Q4855947
-,visa,,,WARSZAWA,,,PL,,,,,
-,visa,,,WARSZAWA,,,PL,,,,,
-ID05992,zabka_pl,Żabka,,Warszawa,,,PL,,,Mo-Sa 06:00-23:00; Su 10:00-21:00,Żabka,Q2589061
+RCNN0DX6,millennium_bank_pl,RCNN0DX6,,Warszawa,,02212,PL,,,,Bank Millennium,Q4855947
+,visa,,,WARSZAWA,,02212,PL,,,,,
+,visa,,,WARSZAWA,,02212,PL,,,,,
+ID05992,zabka_pl,Żabka,,Warszawa,,02212,PL,,,Mo-Sa 06:00-23:00; Su 10:00-21:00,Żabka,Q2589061

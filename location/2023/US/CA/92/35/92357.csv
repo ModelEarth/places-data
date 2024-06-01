@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-vba_343q,department_veterans_affairs,Veteran Readiness and Employment Office at Jerry L. Pettis Memorial Veterans' Hospital,,Loma Linda,CA,,US,+1 800-827-1122,,,Department Veterans Affairs,Q592576
-,visa,,,LOMA LINDA,CA,,US,,,,,
-,visa,,,PORTERVILLE,CA,,US,,,,,
+vba_343q,department_veterans_affairs,Veteran Readiness and Employment Office at Jerry L. Pettis Memorial Veterans' Hospital,,Loma Linda,CA,92357,US,+1 800-827-1122,,,Department Veterans Affairs,Q592576
+vha_605,department_veterans_affairs,Jerry L. Pettis Memorial Veterans' Hospital,,Loma Linda,CA,92357,US,+1 909-825-7084,https://www.va.gov/loma-linda-health-care/locations/jerry-l-pettis-memorial-veterans-hospital/,,Department Veterans Affairs,Q592576
+,visa,,,LOMA LINDA,CA,92357,US,,,,,
+,visa,,,PORTERVILLE,CA,92357,US,,,,,

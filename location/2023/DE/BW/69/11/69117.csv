@@ -1,14 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-55187274,deichmann,DEICHMANN Filiale Heidelberg Hauptstraße 58,,Heidelberg,Baden-Württemberg,,DE,+49 6221 163922,https://stores.deichmann.com/de-de/de/baden-wuerttemberg/heidelberg/hauptstrasse-58,Mo-Sa 10:00-20:00,Deichmann,Q664543
-13824,edeka_de,nah und gut Rüdinger,,Heidelberg,Baden-Württemberg,,DE,+49 6221 27483,https://www.edeka.de/eh/südwest/nah-und-gut-rüdinger-hauptstraße-198/index.jsp,Mo-Sa 08:00-20:00,nah und gut,Q701755
-0872,hema,HEMA,,Heidelberg,Baden-Wuerttemberg,,DE,+49 228 42993558,,,HEMA,Q903805
-DE0708,hm,Darmstädter Hof Centrum,,Heidelberg,Baden-Württemberg,,DE,+49 800 6655900,,Mo-Sa 10:00-20:00,H&M,Q188326
-001529,karstadt_de,GALERIA Heidelberg Hauptstraße,,Heidelberg,Baden-Württemberg,,DE,+49 6221 5040,,Mo-Sa 10:00-20:00,Karstadt,Q182910
-102,nordsee,NORDSEE Heidelberg Hauptstraße Meeresbuffet,,Heidelberg,Baden-Wuerttemberg,,DE,+49 6221 22037,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Heidelberg%20Hauptstra%C3%9Fe%20Meeresbuffet-102,Mo-Sa 10:00-20:00,Nordsee,Q74866
-01f73545-7ae9-3fcb-ab73-1242f5d8c61d,penny_de,Penny Plöck,,Heidelberg,Baden-Württemberg,,DE,,https://www.penny.de/markt/heidelberg/830027/penny-ploeck-ploeck-13-21,Mo-Sa 07:30-22:00,Penny,Q284688
-1018815,starbucks_eu,"Heidelberg, Hauptstrasse 137","Hauptstrasse 137, 69117 Heidelberg",Heidelberg,Baden-Wuerttemberg,,DE,,,,Starbucks,Q37158
-https://restaurants.subway.com/#14926185,subway,Subway,,Heidelberg,BW,,DE,+49 6221 7278058,https://restaurants.subway.com/germany/bw/heidelberg/hauptstraße-183,Mo-Th 09:00-20:00; Fr-Sa 09:00-03:00; Su 13:00-20:00,Subway,Q244457
-https://restaurants.subway.com/#14928034,subway,Subway,,Heidelberg,BW,,DE,+49 6221 656965,https://restaurants.subway.com/germany/bw/heidelberg/neugasse-1,Mo-Sa 09:00-21:00; Su 12:00-20:00,Subway,Q244457
-,visa,,,HEIDELBERG,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,HEIDELBERG,BADEN-WUERTTEMBERG,,DE,,,,,
-c86b89f34eb9275c91a6f4f61946e503,western_union,NETWORKCITY,,Heidelberg,BADEN WUERTTEMBERG,,DE,+49 178 5618561,https://location.westernunion.com/de/baden-wuerttemberg/heidelberg/c86b89f34eb9275c91a6f4f61946e503,Mo-Su 09:00-22:00,Western Union,Q861042
+55187274,deichmann,DEICHMANN Filiale Heidelberg Hauptstraße 58,,Heidelberg,Baden-Württemberg,69117,DE,+49 6221 163922,https://stores.deichmann.com/de-de/de/baden-wuerttemberg/heidelberg/hauptstrasse-58,Mo-Sa 10:00-20:00,Deichmann,Q664543
+13824,edeka_de,nah und gut Rüdinger,,Heidelberg,Baden-Württemberg,69117,DE,+49 6221 27483,https://www.edeka.de/eh/südwest/nah-und-gut-rüdinger-hauptstraße-198/index.jsp,Mo-Sa 08:00-20:00,nah und gut,Q701755
+0872,hema,HEMA,,Heidelberg,Baden-Wuerttemberg,69117,DE,+49 228 42993558,,,HEMA,Q903805
+DE0708,hm,Darmstädter Hof Centrum,,Heidelberg,Baden-Württemberg,69117,DE,+49 800 6655900,,Mo-Sa 10:00-20:00,H&M,Q188326
+001529,karstadt_de,GALERIA Heidelberg Hauptstraße,,Heidelberg,Baden-Württemberg,69117,DE,+49 6221 5040,,Mo-Sa 10:00-20:00,Karstadt,Q182910
+102,nordsee,NORDSEE Heidelberg Hauptstraße Meeresbuffet,,Heidelberg,Baden-Wuerttemberg,69117,DE,+49 6221 22037,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Heidelberg%20Hauptstra%C3%9Fe%20Meeresbuffet-102,Mo-Sa 10:00-20:00,Nordsee,Q74866
+01f73545-7ae9-3fcb-ab73-1242f5d8c61d,penny_de,Penny Plöck,,Heidelberg,Baden-Württemberg,69117,DE,,https://www.penny.de/markt/heidelberg/830027/penny-ploeck-ploeck-13-21,Mo-Sa 07:30-22:00,Penny,Q284688
+1018815,starbucks_eu,"Heidelberg, Hauptstrasse 137","Hauptstrasse 137, 69117 Heidelberg",Heidelberg,Baden-Wuerttemberg,69117,DE,,,,Starbucks,Q37158
+https://restaurants.subway.com/#14926185,subway,Subway,,Heidelberg,BW,69117,DE,+49 6221 7278058,https://restaurants.subway.com/germany/bw/heidelberg/hauptstraße-183,Mo-Th 09:00-20:00; Fr-Sa 09:00-03:00; Su 13:00-20:00,Subway,Q244457
+https://restaurants.subway.com/#14928034,subway,Subway,,Heidelberg,BW,69117,DE,+49 6221 656965,https://restaurants.subway.com/germany/bw/heidelberg/neugasse-1,Mo-Sa 09:00-21:00; Su 12:00-20:00,Subway,Q244457
+,visa,,,HEIDELBERG,BADEN-WUERTTEMBERG,69117,DE,,,,,
+,visa,,,HEIDELBERG,BADEN-WUERTTEMBERG,69117,DE,,,,,
+c86b89f34eb9275c91a6f4f61946e503,western_union,NETWORKCITY,,Heidelberg,BADEN WUERTTEMBERG,69117,DE,+49 178 5618561,https://location.westernunion.com/de/baden-wuerttemberg/heidelberg/c86b89f34eb9275c91a6f4f61946e503,Mo-Su 09:00-22:00,Western Union,Q861042

@@ -1,6 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-57721,little_free_library,Navajo Lake Little Free Library #57721 Duck Creek UT,,Duck Creek,UT,,US,,,,Little Free Library,Q6650101
-17645,true_value_us,Cedar Mountain True Value,,Duck Creek Village,UT,,US,+1 435-682-3330,https://cedarmountaincountrystore.com/,,True Value,Q7847545
-8476200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,715 MOVIE RANCH RD,DUCK CRK VLG,UT,,US,,,,United States Postal Service,Q668687
-,visa,,,DUCK CREEK,UT,,US,,,,,
-,visa,,,DUCK CREEK VILLAGE,UT,,US,,,,,
+57721,little_free_library,Navajo Lake Little Free Library #57721 Duck Creek UT,,Duck Creek,UT,84762,US,,,,Little Free Library,Q6650101
+0000819836,phillips_66_conoco_76,LOOSE WHEELS SV,,DUCK CREEK VILLAGE,UT,84762,US,+1 435-682-2526,,,Phillips 66,Q1656230
+17645,true_value_us,Cedar Mountain True Value,,Duck Creek Village,UT,84762,US,+1 435-682-3330,https://cedarmountaincountrystore.com/,,True Value,Q7847545
+8476200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,715 MOVIE RANCH RD,DUCK CRK VLG,UT,84762,US,,,,United States Postal Service,Q668687
+,visa,,,DUCK CREEK,UT,84762,US,,,,,
+,visa,,,DUCK CREEK VILLAGE,UT,84762,US,,,,,

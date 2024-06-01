@@ -1,29 +1,29 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-07130_1,bmw_group,Emil Frey SA Succursale de Genève Acacias,,Genève 26,GE,,CH,+41 22 308 53 08,https://www.efsa-geneve.mini.ch,,BMW,Q26678
-23820,burgerking,Burger King,,Geneva,Geneva,,CH,+41 22 906 11 10,,Mo-Th 09:00-00:00; Fr-Sa 09:00-02:00; Su 09:00-00:00,Burger King,Q177054
-23130,burgerking,Burger King,,Genève 13,Geneva,,CH,+41 22 345 09 01,,Mo-Su 11:00-00:00,Burger King,Q177054
-1001197,hugo_boss,BOSS Menswear Shop,,Geneva,GE,,CH,+41 22 311 86 66,https://www.hugoboss.com/us/storedetail?storeid=1001197,Mo-We 09:30-18:45; Th 09:30-20:00; Fr 09:30-18:45; Sa 09:00-18:00,Hugo Boss,Q491627
-49513,lovisa,Lovisa,,Geneve,Genf,,CH,+41 43 883 03 05,,,Lovisa,Q106298409
-11607212,shell,MIGROL SERVICE BALEXERT.,,GENEVE 28,Geneva,,CH,+41 22 979 35 50,https://find.shell.com/ch/fuel/11607212-migrol-service-balexert,24/7,Shell,Q110716465
-1019700,starbucks_eu,Geneva - Pathe Balexert,"Avenue Louis-Casai 27, 1211 Geneve",Geneve,Geneva,,CH,,,,Starbucks,Q37158
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE 73,GE,,CH,,,,,
-,visa,,,GENEVE 26,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE 3,GE,,CH,,,,,
-,visa,,,GENEVE 3,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE 3,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENF,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENEVE,GE,,CH,,,,,
-,visa,,,GENERVE,GE,,CH,,,,,
-5cba5407092840370fdbd451b1ecdbc1,western_union,SBB CFF FFS,,Geneva,GE,,CH,+41 800 007 107,https://location.westernunion.com/ch/ge/geneva/5cba5407092840370fdbd451b1ecdbc1,Mo-Fr 09:30-19:00; Sa 09:00-18:00,Western Union,Q861042
+07130_1,bmw_group,Emil Frey SA Succursale de Genève Acacias,,Genève 26,GE,1211,CH,+41 22 308 53 08,https://www.efsa-geneve.mini.ch,,BMW,Q26678
+23820,burgerking,Burger King,,Geneva,Geneva,1211,CH,+41 22 906 11 10,,Mo-Th 09:00-00:00; Fr-Sa 09:00-02:00; Su 09:00-00:00,Burger King,Q177054
+23130,burgerking,Burger King,,Genève 13,Geneva,1211,CH,+41 22 345 09 01,,Mo-Su 11:00-00:00,Burger King,Q177054
+1001197,hugo_boss,BOSS Menswear Shop,,Geneva,GE,1211,CH,+41 22 311 86 66,https://www.hugoboss.com/us/storedetail?storeid=1001197,Mo-We 09:30-18:45; Th 09:30-20:00; Fr 09:30-18:45; Sa 09:00-18:00,Hugo Boss,Q491627
+49513,lovisa,Lovisa,,Geneve,Genf,1211,CH,+41 43 883 03 05,,,Lovisa,Q106298409
+11607212,shell,MIGROL SERVICE BALEXERT.,,GENEVE 28,Geneva,1211,CH,+41 22 979 35 50,https://find.shell.com/ch/fuel/11607212-migrol-service-balexert,24/7,Shell,Q110716465
+1019700,starbucks_eu,Geneva - Pathe Balexert,"Avenue Louis-Casai 27, 1211 Geneve",Geneve,Geneva,1211,CH,,,,Starbucks,Q37158
+,visa,,,GENEVE,GE,1211,CH,,,,,
+,visa,,,GENEVE 73,GE,1211,CH,,,,,
+,visa,,,GENEVE 26,GE,1211,CH,,,,,
+,visa,,,GENEVE,GE,1211,CH,,,,,
+,visa,,,GENEVE,GE,1211,CH,,,,,
+,visa,,,GENEVE 3,GE,1211,CH,,,,,
+,visa,,,GENEVE 3,GE,1211,CH,,,,,
+,visa,,,GENEVE,GE,1211,CH,,,,,
+,visa,,,GENEVE 3,GE,1211,CH,,,,,
+,visa,,,GENEVE,GE,1211,CH,,,,,
+,visa,,,GENF,GE,1211,CH,,,,,
+,visa,,,GENEVE,GE,1211,CH,,,,,
+,visa,,,GENEVE,GE,1211,CH,,,,,
+,visa,,,GENEVE,GE,1211,CH,,,,,
+,visa,,,GENEVE,GE,1211,CH,,,,,
+,visa,,,GENEVE,GE,1211,CH,,,,,
+,visa,,,GENEVE,GE,1211,CH,,,,,
+,visa,,,GENEVE,GE,1211,CH,,,,,
+,visa,,,GENEVE,GE,1211,CH,,,,,
+,visa,,,GENERVE,GE,1211,CH,,,,,
+5cba5407092840370fdbd451b1ecdbc1,western_union,SBB CFF FFS,,Geneva,GE,1211,CH,+41 800 007 107,https://location.westernunion.com/ch/ge/geneva/5cba5407092840370fdbd451b1ecdbc1,Mo-Fr 09:30-19:00; Sa 09:00-18:00,Western Union,Q861042

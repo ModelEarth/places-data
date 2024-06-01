@@ -1,18 +1,18 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-55185994,deichmann,DEICHMANN Filiale Heidelberg Hertzstraße 1,,Heidelberg,Baden-Württemberg,,DE,+49 6221 3350698,https://stores.deichmann.com/de-de/de/baden-wuerttemberg/heidelberg/hertzstrasse-1,Mo-Sa 09:00-20:00,Deichmann,Q664543
-D217,jacques_wein_depot_de,Heidelberg Rohrbach,,Heidelberg,Baden-Württemberg,,DE,+49 6221 316230,https://www.jacques.de/weindepot/D217/Heidelberg-Rohrbach,Mo-We 15:00-19:00; Th-Fr 13:00-19:00; Sa 10:00-16:00,Jacques’ Wein-Depot,Q1678150
-https://www.mediamarkt.de/de/store/heidelberg-rohrbach-577,media_markt_de,MediaMarkt Heidelberg-Rohrbach (im Einkaufszentrum),,Heidelberg,BW,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/heidelberg-rohrbach-577,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
-GS0000857,mercedes_benz,Mercedes-Benz AG,,Heidelberg,Baden-Württemberg,,DE,+49 6221 3400,https://www.mercedes-benz-mannheim.de,"Mo-Fr 08:00-18:00; Sa 08:00-14:00,09:00-15:00",Mercedes-Benz,Q36008
-8169,netto_de,Netto Marken-Discount,,Heidelberg,Baden-Württemberg,,DE,,https://www.netto-online.de/filialen/heidelberg/freiburger-straße-25/8169,Mo-Sa 07:00-21:00,Netto Marken-Discount,Q879858
-111,nordsee,NORDSEE Heidelberg Kaufland,,Heidelberg,Baden-Wuerttemberg,,DE,+49 6221 333968,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Heidelberg%20%20Kaufland-111,Mo-Sa 10:00-18:30,Nordsee,Q74866
-https://www.obi.de/markt/heidelberg,obi_eu,Obi Markt Heidelberg,,Heidelberg,Baden-Württemberg,,DE,+49 6221 316960,https://www.obi.de/markt/heidelberg,Mo-Sa 08:00-20:00,OBI,Q300518
-04805362-24c5-3211-847b-4c9455012345,penny_de,Penny Am Rathaus,,Heidelberg,Baden-Württemberg,,DE,,https://www.penny.de/markt/heidelberg/830184/penny-am-rathaus-rathausstr-27,Mo-Sa 07:30-22:00,Penny,Q284688
-11658681,shell,"HEIDELBERG, IM BREITSPIEL.",,HEIDELBERG,Baden-Württemberg,,DE,+49 6221 3335978,https://find.shell.com/de/fuel/11658681-heidelberg-im-breitspiel,,Shell,Q110716465
-https://restaurants.subway.com/#14924932,subway,Subway,,Heidelberg,BW,,DE,+49 6221 7264174,https://restaurants.subway.com/germany/bw/heidelberg/haberstraße-17,Mo-Fr 09:00-21:00; Sa 11:00-21:00; Su 11:00-19:00,Subway,Q244457
-,visa,,,HEIDELBERG,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,HEIDELBERG,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,HEIDELBERG,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,HEIDELBERG,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,HEIDELBERG,BADEN-WUERTTEMBERG,,DE,,,,,
-,visa,,,ROHRBACH,BADEN-WUERTTEMBERG,,DE,,,,,
-f3cffb614b183fcaf86b43897d6e08eb,western_union,EXTRA MARKT,,Heidelberg,BADEN WUERTTEMBERG,,DE,+49 176 76295533,https://location.westernunion.com/de/baden-wuerttemberg/heidelberg/f3cffb614b183fcaf86b43897d6e08eb,Mo-Fr 08:00-18:00; Sa 08:00-13:00,Western Union,Q861042
+55185994,deichmann,DEICHMANN Filiale Heidelberg Hertzstraße 1,,Heidelberg,Baden-Württemberg,69126,DE,+49 6221 3350698,https://stores.deichmann.com/de-de/de/baden-wuerttemberg/heidelberg/hertzstrasse-1,Mo-Sa 09:00-20:00,Deichmann,Q664543
+D217,jacques_wein_depot_de,Heidelberg Rohrbach,,Heidelberg,Baden-Württemberg,69126,DE,+49 6221 316230,https://www.jacques.de/weindepot/D217/Heidelberg-Rohrbach,Mo-We 15:00-19:00; Th-Fr 13:00-19:00; Sa 10:00-16:00,Jacques’ Wein-Depot,Q1678150
+https://www.mediamarkt.de/de/store/heidelberg-rohrbach-577,media_markt_de,MediaMarkt Heidelberg-Rohrbach (im Einkaufszentrum),,Heidelberg,BW,69126,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/heidelberg-rohrbach-577,Mo-Sa 10:00-19:00,MediaMarkt,Q2381223
+GS0000857,mercedes_benz,Mercedes-Benz AG,,Heidelberg,Baden-Württemberg,69126,DE,+49 6221 3400,https://www.mercedes-benz-mannheim.de,"Mo-Fr 08:00-18:00; Sa 08:00-14:00,09:00-15:00",Mercedes-Benz,Q36008
+8169,netto_de,Netto Marken-Discount,,Heidelberg,Baden-Württemberg,69126,DE,,https://www.netto-online.de/filialen/heidelberg/freiburger-straße-25/8169,Mo-Sa 07:00-21:00,Netto Marken-Discount,Q879858
+111,nordsee,NORDSEE Heidelberg Kaufland,,Heidelberg,Baden-Wuerttemberg,69126,DE,+49 6221 333968,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Heidelberg%20%20Kaufland-111,Mo-Sa 10:00-18:30,Nordsee,Q74866
+https://www.obi.de/markt/heidelberg,obi_eu,Obi Markt Heidelberg,,Heidelberg,Baden-Württemberg,69126,DE,+49 6221 316960,https://www.obi.de/markt/heidelberg,Mo-Sa 08:00-20:00,OBI,Q300518
+04805362-24c5-3211-847b-4c9455012345,penny_de,Penny Am Rathaus,,Heidelberg,Baden-Württemberg,69126,DE,,https://www.penny.de/markt/heidelberg/830184/penny-am-rathaus-rathausstr-27,Mo-Sa 07:30-22:00,Penny,Q284688
+11658681,shell,"HEIDELBERG, IM BREITSPIEL.",,HEIDELBERG,Baden-Württemberg,69126,DE,+49 6221 3335978,https://find.shell.com/de/fuel/11658681-heidelberg-im-breitspiel,,Shell,Q110716465
+https://restaurants.subway.com/#14924932,subway,Subway,,Heidelberg,BW,69126,DE,+49 6221 7264174,https://restaurants.subway.com/germany/bw/heidelberg/haberstraße-17,Mo-Fr 09:00-21:00; Sa 11:00-21:00; Su 11:00-19:00,Subway,Q244457
+,visa,,,HEIDELBERG,BADEN-WUERTTEMBERG,69126,DE,,,,,
+,visa,,,HEIDELBERG,BADEN-WUERTTEMBERG,69126,DE,,,,,
+,visa,,,HEIDELBERG,BADEN-WUERTTEMBERG,69126,DE,,,,,
+,visa,,,HEIDELBERG,BADEN-WUERTTEMBERG,69126,DE,,,,,
+,visa,,,HEIDELBERG,BADEN-WUERTTEMBERG,69126,DE,,,,,
+,visa,,,ROHRBACH,BADEN-WUERTTEMBERG,69126,DE,,,,,
+f3cffb614b183fcaf86b43897d6e08eb,western_union,EXTRA MARKT,,Heidelberg,BADEN WUERTTEMBERG,69126,DE,+49 176 76295533,https://location.westernunion.com/de/baden-wuerttemberg/heidelberg/f3cffb614b183fcaf86b43897d6e08eb,Mo-Fr 08:00-18:00; Sa 08:00-13:00,Western Union,Q861042

@@ -1,12 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-174581,bluerhino,Pucketts AWG #4354,,Erick,OK,,US,+1 580-526-3926,,,Blue Rhino,Q65681213
-59351,bluerhino,Love's #253,,Erick,OK,,US,+1 580-526-3345,,,Blue Rhino,Q65681213
-100129,electrify_america,"Love's 253 - Erick, OK",,Erick,OK,,US,,,,Electrify America,Q59773555
-253,loves,Site 253,,Erick,OK,,US,+1 580-526-3345,,,Love's,Q1872496
-1362687,usps,ERICK,,ERICK,OK,,US,+1 580-526-3254,,"Mo-Fr 09:00-12:00,13:30-16:15; Sa 09:30-10:30",United States Postal Service,Q668687
-7364500000,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,119 W 3RD ST,ERICK,OK,,US,,,,United States Postal Service,Q668687
-7364500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,119 W 3RD ST,ERICK,OK,,US,,,,United States Postal Service,Q668687
-7364500003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,119 W 3RD ST,ERICK,OK,,US,,,,United States Postal Service,Q668687
-7364500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,119 W 3RD ST,ERICK,OK,,US,,,,United States Postal Service,Q668687
-,visa,,,ERICK,OK,,US,,,,,
-,visa,,,ERICK,OK,,US,,,,,
+174581,bluerhino,Pucketts AWG #4354,,Erick,OK,73645,US,+1 580-526-3926,,,Blue Rhino,Q65681213
+59351,bluerhino,Love's #253,,Erick,OK,73645,US,+1 580-526-3345,,,Blue Rhino,Q65681213
+19665,dollar_general,Dollar General,,Erick,OK,73645,US,+1 580-447-5611,https://www.dollargeneral.com/store-directory/ok/erick/19665,Mo-Su 08:00-22:00,Dollar General,Q145168
+100129,electrify_america,"Love's 253 - Erick, OK",,Erick,OK,73645,US,,,,Electrify America,Q59773555
+253,loves,Site 253,,Erick,OK,73645,US,+1 580-526-3345,,,Love's,Q1872496
+1362687,usps,ERICK,,ERICK,OK,73645,US,+1 580-526-3254,,"Mo-Fr 09:00-12:00,13:30-16:15; Sa 09:30-10:30",United States Postal Service,Q668687
+7364500000,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,119 W 3RD ST,ERICK,OK,73645,US,,,,United States Postal Service,Q668687
+7364500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,119 W 3RD ST,ERICK,OK,73645,US,,,,United States Postal Service,Q668687
+7364500003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,119 W 3RD ST,ERICK,OK,73645,US,,,,United States Postal Service,Q668687
+7364500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,119 W 3RD ST,ERICK,OK,73645,US,,,,United States Postal Service,Q668687
+,visa,,,ERICK,OK,73645,US,,,,,
+,visa,,,ERICK,OK,73645,US,,,,,
+0692b263769817d99008ff18500ff998,western_union,DOLLAR GENERAL #19665,,Erick,OK,73645,US,+1 580-447-5611,https://location.westernunion.com/us/ok/erick/0692b263769817d99008ff18500ff998,Mo-Su 08:00-22:00,Western Union,Q861042

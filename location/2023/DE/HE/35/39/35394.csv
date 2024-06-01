@@ -1,15 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA21873,audi,MH Autoforum GmbH & Co. KG,"An der Automeile 17, 35394 Gießen",Gießen,Hesse,,DE,+49 641 499090,,,Audi,Q23317
-https://www.avis.com/en/locations/de/giessen/xy2,avis,Avis Germany Giessen,,Giessen,Giessen,,DE,+49 491 723709422,https://www.avis.com/en/locations/de/giessen/xy2,Mo-Fr 08:00-18:00; Sa 08:00-12:00,Avis,Q791136
-https://www.avis.com/en/locations/de/giessen/x6i,avis,Avis Germany Giessen,,Giessen,Giessen,,DE,+49 491 723709422,https://www.avis.com/en/locations/de/giessen/x6i,Mo-Fr 08:00-18:00; Sa 08:00-12:00,Avis,Q791136
-8001040,edeka_de,Walter Seibert,,Gießen,Hessen,,DE,+49 641 48590,https://www.edeka.de/eh/hessenring/walter-seibert-tannenweg-19/index.jsp,"Mo-Fr 06:30-13:00,15:00-18:00; Sa 07:00-13:00",EDEKA,Q701755
-https://www.obi.de/markt/giessen-sued,obi_eu,Obi Markt Gießen-Süd,,Gießen,Hessen,,DE,+49 641 975070,https://www.obi.de/markt/giessen-sued,Mo-Sa 08:00-20:00,OBI,Q300518
-4191,orlen,STAR Tankstelle 849,,Gießen,Hesse,,DE,+49 641 94831184,,,star,Q109930371
-16db6c6b-d434-38dd-832f-09126a408cc7,penny_de,Penny Licher Strasse,,Giessen,Hessen,,DE,,https://www.penny.de/markt/giessen/230501/penny-licher-strasse-heinrich-fourier-str-2,Mo-Sa 07:30-22:00,Penny,Q284688
-10025854,shell,"GIESSEN, STEFAN-BELLOF-STR.2.",,GIESSEN,Hessen,,DE,+49 641 9433045,https://find.shell.com/de/fuel/10025854-giessen-stefan-bellof-str-2,24/7,Shell,Q110716465
-13033094,shell,EV KFC SCHIFFENBERGER WEG 109A,,Gießen,Hessen,,DE,,https://find.shell.com/de/fuel/13033094-ev-kfc-schiffenberger-weg-109a,24/7,Shell,Q110716465
-https://restaurants.subway.com/#14924863,subway,Subway,,Gießen,HE,,DE,+49 641 58157712,https://restaurants.subway.com/germany/he/gießen/schiffenberger-weg-72,Mo-Su 10:00-22:00,Subway,Q244457
-,visa,,,GIESSEN,HESSEN,,DE,,,,,
-,visa,,,GIESSEN,HESSEN,,DE,,,,,
-,visa,,,GIESSEN,HESSEN,,DE,,,,,
-,visa,,,REISKIRCHEN,HESSEN,,DE,,,,,
+DEUA21873,audi,MH Autoforum GmbH & Co. KG,"An der Automeile 17, 35394 Gießen",Gießen,Hesse,35394,DE,+49 641 499090,,,Audi,Q23317
+https://www.avis.com/en/locations/de/giessen/xy2,avis,Avis Germany Giessen,,Giessen,Giessen,35394,DE,+49 491 723709422,https://www.avis.com/en/locations/de/giessen/xy2,Mo-Fr 08:00-18:00; Sa 08:00-12:00,Avis,Q791136
+https://www.avis.com/en/locations/de/giessen/x6i,avis,Avis Germany Giessen,,Giessen,Giessen,35394,DE,+49 491 723709422,https://www.avis.com/en/locations/de/giessen/x6i,Mo-Fr 08:00-18:00; Sa 08:00-12:00,Avis,Q791136
+8001040,edeka_de,Walter Seibert,,Gießen,Hessen,35394,DE,+49 641 48590,https://www.edeka.de/eh/hessenring/walter-seibert-tannenweg-19/index.jsp,"Mo-Fr 06:30-13:00,15:00-18:00; Sa 07:00-13:00",EDEKA,Q701755
+https://www.obi.de/markt/giessen-sued,obi_eu,Obi Markt Gießen-Süd,,Gießen,Hessen,35394,DE,+49 641 975070,https://www.obi.de/markt/giessen-sued,Mo-Sa 08:00-20:00,OBI,Q300518
+4191,orlen,STAR Tankstelle 849,,Gießen,Hesse,35394,DE,+49 641 94831184,,,star,Q109930371
+16db6c6b-d434-38dd-832f-09126a408cc7,penny_de,Penny Licher Strasse,,Giessen,Hessen,35394,DE,,https://www.penny.de/markt/giessen/230501/penny-licher-strasse-heinrich-fourier-str-2,Mo-Sa 07:30-22:00,Penny,Q284688
+10025854,shell,"GIESSEN, STEFAN-BELLOF-STR.2.",,GIESSEN,Hessen,35394,DE,+49 641 9433045,https://find.shell.com/de/fuel/10025854-giessen-stefan-bellof-str-2,24/7,Shell,Q110716465
+13033094,shell,EV KFC SCHIFFENBERGER WEG 109A,,Gießen,Hessen,35394,DE,,https://find.shell.com/de/fuel/13033094-ev-kfc-schiffenberger-weg-109a,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14924863,subway,Subway,,Gießen,HE,35394,DE,+49 641 58157712,https://restaurants.subway.com/germany/he/gießen/schiffenberger-weg-72,Mo-Su 10:00-22:00,Subway,Q244457
+,visa,,,GIESSEN,HESSEN,35394,DE,,,,,
+,visa,,,GIESSEN,HESSEN,35394,DE,,,,,
+,visa,,,GIESSEN,HESSEN,35394,DE,,,,,
+,visa,,,REISKIRCHEN,HESSEN,35394,DE,,,,,

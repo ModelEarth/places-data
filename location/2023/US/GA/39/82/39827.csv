@@ -1,4 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-16839,dollar_general,Dollar General,,Cairo,GA,,US,+1 404-594-5173,https://www.dollargeneral.com/store-directory/ga/cairo/16839,Mo-Su 08:00-22:00,Dollar General,Q145168
-7199,murphy_usa_us,,,Cairo,GA,,US,+1 229-378-3128,,Mo-Sa 05:00-23:30; Su 06:00-00:00,Murphy USA,Q19604459
-,visa,,,CAIRO,GA,,US,,,,,
+16839,dollar_general,Dollar General,,Cairo,GA,39827,US,+1 404-594-5173,https://www.dollargeneral.com/store-directory/ga/cairo/16839,Mo-Su 08:00-22:00,Dollar General,Q145168
+7199,murphy_usa_us,,,Cairo,GA,39827,US,+1 229-378-3128,,Mo-Sa 05:00-23:30; Su 06:00-00:00,Murphy USA,Q19604459
+,visa,,,CAIRO,GA,39827,US,,,,,
+70068fb2544486831921504ad3104357,western_union,DOLLAR GENERAL #16839,,Cairo,GA,39827,US,+1 404-594-5173,https://location.westernunion.com/us/ga/cairo/70068fb2544486831921504ad3104357,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,30 +1,38 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25232717,fedex,,,Waynesboro,TN,,US,+1 800-463-3339,https://local.fedex.com/en-us/tn/waynesboro/fymjc,,FedEx,Q459477
-https://office.jacksonhewitt.com/#27575495,jackson_hewitt,Jackson Hewitt,,Waynesboro,TN,,US,+1 931-722-9829,https://office.jacksonhewitt.com/tax-preparation-services-locations/en/tn/waynesboro/305-highway-64-e/16078,Mo-Fr 09:00-19:00; Sa 09:00-18:00; Su 13:00-18:00,Jackson Hewitt,Q6117132
-157075,marathon_petroleum_us,DJ Food Mart 1,,Waynesboro,TN,,US,+1 931-722-3219,,,Marathon,Q458363
-161256,marathon_petroleum_us,BARLOW ONE STOP,,WAYNESBORO,TN,,US,+1 931-722-9518,,,Marathon,Q458363
-https://locations.oreillyauto.com/tn/waynesboro/check-engine-light-testing-950.html,oreilly,Your Waynesboro O'Reilly Auto Parts Store,,Waynesboro,TN,,US,+1 931-722-3666,https://locations.oreillyauto.com/tn/waynesboro/check-engine-light-testing-950.html,Mo-Sa 07:00-21:00; Su 09:00-18:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/tn/waynesboro/wiper-installation-950.html,oreilly,Your Waynesboro O'Reilly Auto Parts Store,,Waynesboro,TN,,US,+1 931-722-3666,https://locations.oreillyauto.com/tn/waynesboro/wiper-installation-950.html,Mo-Sa 07:00-21:00; Su 09:00-18:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/tn/waynesboro/battery-testing-950.html,oreilly,Your Waynesboro O'Reilly Auto Parts Store,,Waynesboro,TN,,US,+1 931-722-3666,https://locations.oreillyauto.com/tn/waynesboro/battery-testing-950.html,Mo-Sa 07:00-21:00; Su 09:00-18:00,O'Reilly Auto Parts,Q7071951
-https://locations.oreillyauto.com/tn/waynesboro/autopartes-950.html,oreilly,Tu tienda O'Reilly Auto Parts en Waynesboro,,Waynesboro,TN,,US,+1 931-722-3666,https://locations.oreillyauto.com/tn/waynesboro/autopartes-950.html,Mo-Sa 07:00-21:00; Su 09:00-18:00,O'Reilly Auto Parts,Q7071951
-370,piggly_wiggly_us,Piggly Wiggly,,Waynesboro,TN,,US,+1 931-722-5175,,,Piggly Wiggly,Q3388303
-https://restaurants.subway.com/#14911387,subway,Subway Little Star Market,,Waynesboro Wayne,TN,,US,+1 931-722-9600,https://restaurants.subway.com/united-states/tn/waynesboro/205-dexter-l-woods-mem-blvd,Mo-Th 09:00-22:00; Fr 09:00-20:00; Sa-Su 09:00-22:00,Subway,Q244457
-1386739,usps,WAYNESBORO,,WAYNESBORO,TN,,US,+1 931-722-3709,,Mo-Fr 08:30-16:00; Sa 08:30-12:00,United States Postal Service,Q668687
-3848500010,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,422 S MAIN ST,WAYNESBORO,TN,,US,,,,United States Postal Service,Q668687
-3848500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,422 S MAIN ST,WAYNESBORO,TN,,US,,,,United States Postal Service,Q668687
-3848500003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,422 S MAIN ST,WAYNESBORO,TN,,US,,,,United States Postal Service,Q668687
-3848500008,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,205 DEXTER L WOOD MEMORIAL DR,WAYNESBORO,TN,,US,,,,United States Postal Service,Q668687
-,visa,,,WAYNESBORO,TN,,US,,,,,
-,visa,,,WAYNESBORO,TN,,US,,,,,
-,visa,,,WAYNESBORO,TN,,US,,,,,
-,visa,,,WAYNESBORO,TN,,US,,,,,
-,visa,,,WAYNESBORO,TN,,US,,,,,
-,visa,,,WAYNESBORO,TN,,US,,,,,
-,visa,,,WAYNESBORO,TN,,US,,,,,
-,visa,,,WAYNESBORO,TN,,US,,,,,
-,visa,,,WAYNESBORO,TN,,US,,,,,
-,visa,,,WAYNESBORO,TN,,US,,,,,
-,visa,,,WAYNESBORO,TN,,US,,,,,
-,visa,,,WAYNESBORO,TN,,US,,,,,
-,visa,,,WAYNESBORO,TN,,US,,,,,
-d6b8bb4409bef405cf7ea2ac1117c76c,western_union,DOLLAR GENERAL #22421,,Waynesboro,TN,,US,+1 629-236-4439,https://location.westernunion.com/us/tn/waynesboro/d6b8bb4409bef405cf7ea2ac1117c76c,Mo-Su 08:00-22:00,Western Union,Q861042
+08087,ace_hardware,Waynesboro Ace Hardware,,Waynesboro,TN,38485,US,+1 931-201-4013,,Mo-Sa 07:00-18:00; Su 09:00-17:00,Ace Hardware,Q4672981
+7566,dollartree,DollarTree,,Waynesboro,TN,38485,US,+1 931-253-6000,,Mo-Sa 09:00-21:00; Su 09:00-20:00,Dollar Tree,Q5289230
+22421,dollar_general,Dollar General,,Waynesboro,TN,38485,US,+1 629-236-4439,https://www.dollargeneral.com/store-directory/tn/waynesboro/22421,Mo-Su 08:00-22:00,Dollar General,Q145168
+2082,dollar_general,Dollar General,,Waynesboro,TN,38485,US,+1 615-649-7860,https://www.dollargeneral.com/store-directory/tn/waynesboro/2082,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25232717,fedex,,,Waynesboro,TN,38485,US,+1 800-463-3339,https://local.fedex.com/en-us/tn/waynesboro/fymjc,,FedEx,Q459477
+https://office.jacksonhewitt.com/#27575495,jackson_hewitt,Jackson Hewitt,,Waynesboro,TN,38485,US,+1 931-722-9829,https://office.jacksonhewitt.com/tax-preparation-services-locations/en/tn/waynesboro/305-highway-64-e/16078,Mo-Fr 09:00-19:00; Sa 09:00-18:00; Su 13:00-18:00,Jackson Hewitt,Q6117132
+157075,marathon_petroleum_us,DJ Food Mart 1,,Waynesboro,TN,38485,US,+1 931-722-3219,,,Marathon,Q458363
+161256,marathon_petroleum_us,BARLOW ONE STOP,,WAYNESBORO,TN,38485,US,+1 931-722-9518,,,Marathon,Q458363
+https://locations.oreillyauto.com/tn/waynesboro/check-engine-light-testing-950.html,oreilly,Your Waynesboro O'Reilly Auto Parts Store,,Waynesboro,TN,38485,US,+1 931-722-3666,https://locations.oreillyauto.com/tn/waynesboro/check-engine-light-testing-950.html,Mo-Sa 07:00-21:00; Su 09:00-18:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/tn/waynesboro/wiper-installation-950.html,oreilly,Your Waynesboro O'Reilly Auto Parts Store,,Waynesboro,TN,38485,US,+1 931-722-3666,https://locations.oreillyauto.com/tn/waynesboro/wiper-installation-950.html,Mo-Sa 07:00-21:00; Su 09:00-18:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/tn/waynesboro/battery-testing-950.html,oreilly,Your Waynesboro O'Reilly Auto Parts Store,,Waynesboro,TN,38485,US,+1 931-722-3666,https://locations.oreillyauto.com/tn/waynesboro/battery-testing-950.html,Mo-Sa 07:00-21:00; Su 09:00-18:00,O'Reilly Auto Parts,Q7071951
+https://locations.oreillyauto.com/tn/waynesboro/autopartes-950.html,oreilly,Tu tienda O'Reilly Auto Parts en Waynesboro,,Waynesboro,TN,38485,US,+1 931-722-3666,https://locations.oreillyauto.com/tn/waynesboro/autopartes-950.html,Mo-Sa 07:00-21:00; Su 09:00-18:00,O'Reilly Auto Parts,Q7071951
+370,piggly_wiggly_us,Piggly Wiggly,,Waynesboro,TN,38485,US,+1 931-722-5175,,,Piggly Wiggly,Q3388303
+10002087,shell,129 HILL ST E,,WAYNESBORO,TN,38485,US,+1 931-722-9317,https://find.shell.com/us/fuel/10002087-129-hill-st-e,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14911387,subway,Subway Little Star Market,,Waynesboro Wayne,TN,38485,US,+1 931-722-9600,https://restaurants.subway.com/united-states/tn/waynesboro/205-dexter-l-woods-mem-blvd,Mo-Th 09:00-22:00; Fr 09:00-20:00; Sa-Su 09:00-22:00,Subway,Q244457
+1386739,usps,WAYNESBORO,,WAYNESBORO,TN,38485,US,+1 931-722-3709,,Mo-Fr 08:30-16:00; Sa 08:30-12:00,United States Postal Service,Q668687
+3848500010,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,422 S MAIN ST,WAYNESBORO,TN,38485,US,,,,United States Postal Service,Q668687
+3848500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,422 S MAIN ST,WAYNESBORO,TN,38485,US,,,,United States Postal Service,Q668687
+3848500003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,422 S MAIN ST,WAYNESBORO,TN,38485,US,,,,United States Postal Service,Q668687
+3848500008,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,205 DEXTER L WOOD MEMORIAL DR,WAYNESBORO,TN,38485,US,,,,United States Postal Service,Q668687
+,visa,,,WAYNESBORO,TN,38485,US,,,,,
+,visa,,,WAYNESBORO,TN,38485,US,,,,,
+,visa,,,WAYNESBORO,TN,38485,US,,,,,
+,visa,,,WAYNESBORO,TN,38485,US,,,,,
+,visa,,,WAYNESBORO,TN,38485,US,,,,,
+,visa,,,WAYNESBORO,TN,38485,US,,,,,
+,visa,,,WAYNESBORO,TN,38485,US,,,,,
+,visa,,,WAYNESBORO,TN,38485,US,,,,,
+,visa,,,WAYNESBORO,TN,38485,US,,,,,
+,visa,,,WAYNESBORO,TN,38485,US,,,,,
+,visa,,,WAYNESBORO,TN,38485,US,,,,,
+,visa,,,WAYNESBORO,TN,38485,US,,,,,
+,visa,,,WAYNESBORO,TN,38485,US,,,,,
+,visa,,,WAYNESBORO,TN,38485,US,,,,,
+,visa,,,WAYNESBORO,TN,38485,US,,,,,
+ce9208b2f71f46bb968fdf6e1c9ffd02,western_union,DOLLAR GENERAL #2082,,Waynesboro,TN,38485,US,+1 615-649-7860,https://location.westernunion.com/us/tn/waynesboro/ce9208b2f71f46bb968fdf6e1c9ffd02,Mo-Fr 08:00-22:00; Sa-Su 07:00-23:00,Western Union,Q861042
+d6b8bb4409bef405cf7ea2ac1117c76c,western_union,DOLLAR GENERAL #22421,,Waynesboro,TN,38485,US,+1 629-236-4439,https://location.westernunion.com/us/tn/waynesboro/d6b8bb4409bef405cf7ea2ac1117c76c,Mo-Su 08:00-22:00,Western Union,Q861042

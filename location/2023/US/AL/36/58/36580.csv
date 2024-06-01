@@ -1,21 +1,26 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-188618,bluerhino,Summerdale Marathon,,Summerdale,AL,,US,+1 251-989-4000,,,Blue Rhino,Q65681213
-197852,bluerhino,Fox Creek RV Park,,Summerdale,AL,,US,+1 251-284-8142,,,Blue Rhino,Q65681213
-156531,marathon_petroleum_us,DIXIE OAKS MARATHON,,SUMMERDALE,AL,,US,+1 251-988-8100,,,Marathon,Q458363
-159603,marathon_petroleum_us,MARATHON AL0097,,Summerdale,AL,,US,+1 251-989-4000,,,Marathon,Q458363
-020260,uhaul,Bmac Auto,15845 Hwy 59,Summerdale,AL,,US,+1 251-616-4650,,Mo-Sa 00:00-15:00,U-Haul,Q7862902
-008221,uhaul,Beach Express,1002 Hwy 59 S,Summerdale,AL,,US,+1 251-989-2170,,Mo-Fr 00:00-14:00; Sa 00:00-14:00,U-Haul,Q7862902
-1383894,usps,SUMMERDALE,,SUMMERDALE,AL,,US,+1 251-989-2541,,"Mo-Fr 09:00-11:00,12:00-16:00; Sa 09:00-11:00",United States Postal Service,Q668687
-3658000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,112 COUNTY ROAD 32 E,SUMMERDALE,AL,,US,,,,United States Postal Service,Q668687
-3658000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,112 COUNTY ROAD 32 E,SUMMERDALE,AL,,US,,,,United States Postal Service,Q668687
-3658000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,112 COUNTY ROAD 32 E,SUMMERDALE,AL,,US,,,,United States Postal Service,Q668687
-3658000005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,112 COUNTY ROAD 32 E,SUMMERDALE,AL,,US,,,,United States Postal Service,Q668687
-,visa,,,SUMMERDALE,AL,,US,,,,,
-,visa,,,SUMMERDALE,AL,,US,,,,,
-,visa,,,SUMMERDALE,AL,,US,,,,,
-,visa,,,SUMMERDALE,AL,,US,,,,,
-,visa,,,SUMMERDALE,AL,,US,,,,,
-,visa,,,SUMMERDALE,AL,,US,,,,,
-,visa,,,SUMMERDALE,AL,,US,,,,,
-,visa,,,SUMMERDALE,AL,,US,,,,,
-1805,waffle_house_us,Waffle House #1805,,SUMMERDALE,AL,,US,+1 251-989-6292,https://locations.wafflehouse.com/summerdale-al-1805,24/7,Waffle House,Q1701206
+188618,bluerhino,Summerdale Marathon,,Summerdale,AL,36580,US,+1 251-989-4000,,,Blue Rhino,Q65681213
+197852,bluerhino,Fox Creek RV Park,,Summerdale,AL,36580,US,+1 251-284-8142,,,Blue Rhino,Q65681213
+384544,chevron,Chevron Station #384544,1002 Hwy 59,SUMMERDALE,AL,36580,US,,,,Chevron,Q319642
+9042,dollar_general,Dollar General,,Summerdale,AL,36580,US,+1 251-263-7290,https://www.dollargeneral.com/store-directory/al/summerdale/9042,Mo-Su 08:00-21:00,Dollar General,Q145168
+11815,dollar_general,Dollar General,,Summerdale,AL,36580,US,+1 251-210-7358,https://www.dollargeneral.com/store-directory/al/summerdale/11815,Mo-Su 07:00-22:00,Dollar General,Q145168
+156531,marathon_petroleum_us,DIXIE OAKS MARATHON,,SUMMERDALE,AL,36580,US,+1 251-988-8100,,,Marathon,Q458363
+159603,marathon_petroleum_us,MARATHON AL0097,,Summerdale,AL,36580,US,+1 251-989-4000,,,Marathon,Q458363
+10015194,shell,13432 COUNTY RD 32,,SUMMERDALE,AL,36580,US,+1 251-600-1087,https://find.shell.com/us/fuel/10015194-13432-county-rd-32,24/7,Shell,Q110716465
+10056568,shell,1033 SR 59,,SUMMERDALE,AL,36580,US,+1 251-989-4444,https://find.shell.com/us/fuel/10056568-1033-sr-59,24/7,Shell,Q110716465
+020260,uhaul,Bmac Auto,15845 Hwy 59,Summerdale,AL,36580,US,+1 251-616-4650,,Mo-Sa 00:00-15:00,U-Haul,Q7862902
+008221,uhaul,Beach Express,1002 Hwy 59 S,Summerdale,AL,36580,US,+1 251-989-2170,,Mo-Fr 00:00-14:00; Sa 00:00-14:00,U-Haul,Q7862902
+1383894,usps,SUMMERDALE,,SUMMERDALE,AL,36580,US,+1 251-989-2541,,"Mo-Fr 09:00-11:00,12:00-16:00; Sa 09:00-11:00",United States Postal Service,Q668687
+3658000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,112 COUNTY ROAD 32 E,SUMMERDALE,AL,36580,US,,,,United States Postal Service,Q668687
+3658000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,112 COUNTY ROAD 32 E,SUMMERDALE,AL,36580,US,,,,United States Postal Service,Q668687
+3658000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,112 COUNTY ROAD 32 E,SUMMERDALE,AL,36580,US,,,,United States Postal Service,Q668687
+3658000005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,112 COUNTY ROAD 32 E,SUMMERDALE,AL,36580,US,,,,United States Postal Service,Q668687
+,visa,,,SUMMERDALE,AL,36580,US,,,,,
+,visa,,,SUMMERDALE,AL,36580,US,,,,,
+,visa,,,SUMMERDALE,AL,36580,US,,,,,
+,visa,,,SUMMERDALE,AL,36580,US,,,,,
+,visa,,,SUMMERDALE,AL,36580,US,,,,,
+,visa,,,SUMMERDALE,AL,36580,US,,,,,
+,visa,,,SUMMERDALE,AL,36580,US,,,,,
+,visa,,,SUMMERDALE,AL,36580,US,,,,,
+1805,waffle_house_us,Waffle House #1805,,SUMMERDALE,AL,36580,US,+1 251-989-6292,https://locations.wafflehouse.com/summerdale-al-1805,24/7,Waffle House,Q1701206

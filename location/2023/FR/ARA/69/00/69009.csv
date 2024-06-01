@@ -1,24 +1,24 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-FR012067,aldi_nord_fr,ALDI Lyon,,Lyon,Auvergne-Rhône-Alpes,,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-20:00; Su 08:30-12:30,ALDI,Q41171373
-https://www.cic.fr:443/fr/agences/10096/18166/00/000,cic,CIC,,LYON,Rhone-Alpes,,FR,+33 4 37 70 39 66,https://www.cic.fr:443/fr/agences/10096/18166/00/000,"Tu 09:00-12:30,14:00-18:00; We-Fr 09:00-12:30,13:30-18:00; Sa 09:00-12:30",cic,Q746525
-1769t001t1,e_leclerc,Parapharmacie,,LYON,Rhone-Alpes,,FR,+33 4 78 25 01 54,https://e.leclerc/mag/e-leclerc-lyon-9eme,Mo-Sa 08:30-20:30; Su 08:30-12:30, E.Leclerc Parapharmacie,Q1273376
-1769t003t1,e_leclerc,Manège à bijoux,,LYON,Rhone-Alpes,,FR,+33 4 78 25 01 54,https://e.leclerc/mag/e-leclerc-lyon-9eme,Mo-Sa 08:30-20:30; Su 08:30-12:30,Manège à Bijoux,Q1273376
-1769t101t1,e_leclerc,LYON 9ÈME,,LYON,Rhone-Alpes,,FR,+33 4 78 25 01 54,https://e.leclerc/mag/e-leclerc-lyon-9eme,Mo-Sa 08:30-20:30; Su 08:30-12:30,E.Leclerc,Q1273376
-1769t118t1,e_leclerc,Drive Lyon 9e,,Lyon,Rhone-Alpes,,FR,+33 4 78 25 01 54,https://e.leclerc/mag/e-leclerc-lyon-9eme,Mo-Sa 08:30-20:30,E.Leclerc Drive,Q1273376
-https://local.fedex.com/#1015603436,fedex,,,Lyon,Rhone-Alpes,,FR,,https://local.fedex.com/en-fr/lyon/lynqs,,FedEx,Q459477
-https://local.fedex.com/#1015610264,fedex,,,Lyon,Rhone-Alpes,,FR,,https://local.fedex.com/en-fr/lyon/lyngs,,FedEx,Q459477
-https://local.fedex.com/#1015603488,fedex,,,Lyon,Rhone-Alpes,,FR,,https://local.fedex.com/en-fr/lyon/lynfz,,FedEx,Q459477
-982,grand_optical,Opticien LYON VAISE Générale d'Optique,,Lyon,Auvergne-Rhône-Alpes,,FR,+33 4 72 53 92 67,,"Mo-Fr 09:30-12:30,13:30-19:00; Sa 09:30-12:30",Grand Optical,Q3113677
-store--les-momes-de-saint-cyr,ikks,LES MOMES DE SAINT CYR,,LYON,Rhone-Alpes,,FR,+33 4 72 57 75 65,,,IKKS,Q3146711
-GS0050372,mercedes_benz,ETOILE 69,,LYON,Auvergne-Rhône-Alpes,,FR,+33 4 72 85 78 00,https://www.groupechopard.mercedes-benz.fr,"Mo-We 08:30-19:00; Fr 08:30-19:00; Sa 09:30-12:00,14:00-18:00",Mercedes-Benz,Q36008
-995-07980,skoda,SKODA BYMYCAR LYON,,,ARA,,FR,,,,Skoda,Q29637
-,visa,,,TERNAY,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,CHAPONNAY,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,LYON,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,LYON,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,LYON 09,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,GENAY,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,VALSERHONE,AUVERGNE-RHONE-ALPES,,FR,,,,,
-e47f84b39e350cc2aa84ef37748414a7,western_union,LYON PLACE DE PARIS BP,,Lyon,AUVERGNE RHONE ALPES,,FR,(+33) 3631,https://location.westernunion.com/fr/auvergne-rhone-alpes/lyon/e47f84b39e350cc2aa84ef37748414a7,Tu-Fr 09:00-17:30; Sa 09:00-12:00,Western Union,Q861042
-d9caace8a4e6801d278371a156382079,western_union,LYON DUCHERE BP,,Lyon,AUVERGNE RHONE ALPES,,FR,(+33) 3631,https://location.westernunion.com/fr/auvergne-rhone-alpes/lyon/d9caace8a4e6801d278371a156382079,Mo 14:00-18:00; Tu-Fr 09:00-18:00; Sa 09:00-12:00,Western Union,Q861042
-5afff6cdda44cec74af43fa86a1bd124,western_union,ABK WORLD,,Lyon,AUVERGNE RHONE ALPES,,FR,+33 4 81 11 62 26,https://location.westernunion.com/fr/auvergne-rhone-alpes/lyon/5afff6cdda44cec74af43fa86a1bd124,Mo-Sa 09:00-19:15,Western Union,Q861042
+FR012067,aldi_nord_fr,ALDI Lyon,,Lyon,Auvergne-Rhône-Alpes,69009,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-20:00; Su 08:30-12:30,ALDI,Q41171373
+https://www.cic.fr:443/fr/agences/10096/18166/00/000,cic,CIC,,LYON,Rhone-Alpes,69009,FR,+33 4 37 70 39 66,https://www.cic.fr:443/fr/agences/10096/18166/00/000,"Tu 09:00-12:30,14:00-18:00; We-Fr 09:00-12:30,13:30-18:00; Sa 09:00-12:30",cic,Q746525
+1769t001t1,e_leclerc,Parapharmacie,,LYON,Rhone-Alpes,69009,FR,+33 4 78 25 01 54,https://e.leclerc/mag/e-leclerc-lyon-9eme,Mo-Sa 08:30-20:30; Su 08:30-12:30, E.Leclerc Parapharmacie,Q1273376
+1769t003t1,e_leclerc,Manège à bijoux,,LYON,Rhone-Alpes,69009,FR,+33 4 78 25 01 54,https://e.leclerc/mag/e-leclerc-lyon-9eme,Mo-Sa 08:30-20:30; Su 08:30-12:30,Manège à Bijoux,Q1273376
+1769t101t1,e_leclerc,LYON 9ÈME,,LYON,Rhone-Alpes,69009,FR,+33 4 78 25 01 54,https://e.leclerc/mag/e-leclerc-lyon-9eme,Mo-Sa 08:30-20:30; Su 08:30-12:30,E.Leclerc,Q1273376
+1769t118t1,e_leclerc,Drive Lyon 9e,,Lyon,Rhone-Alpes,69009,FR,+33 4 78 25 01 54,https://e.leclerc/mag/e-leclerc-lyon-9eme,Mo-Sa 08:30-20:30,E.Leclerc Drive,Q1273376
+https://local.fedex.com/#1015603436,fedex,,,Lyon,Rhone-Alpes,69009,FR,,https://local.fedex.com/en-fr/lyon/lynqs,,FedEx,Q459477
+https://local.fedex.com/#1015610264,fedex,,,Lyon,Rhone-Alpes,69009,FR,,https://local.fedex.com/en-fr/lyon/lyngs,,FedEx,Q459477
+https://local.fedex.com/#1015603488,fedex,,,Lyon,Rhone-Alpes,69009,FR,,https://local.fedex.com/en-fr/lyon/lynfz,,FedEx,Q459477
+982,grand_optical,Opticien LYON VAISE Générale d'Optique,,Lyon,Auvergne-Rhône-Alpes,69009,FR,+33 4 72 53 92 67,,"Mo-Fr 09:30-12:30,13:30-19:00; Sa 09:30-12:30",Grand Optical,Q3113677
+store--les-momes-de-saint-cyr,ikks,LES MOMES DE SAINT CYR,,LYON,Rhone-Alpes,69009,FR,+33 4 72 57 75 65,,,IKKS,Q3146711
+GS0050372,mercedes_benz,ETOILE 69,,LYON,Auvergne-Rhône-Alpes,69009,FR,+33 4 72 85 78 00,https://www.groupechopard.mercedes-benz.fr,"Mo-We 08:30-19:00; Fr 08:30-19:00; Sa 09:30-12:00,14:00-18:00",Mercedes-Benz,Q36008
+995-07980,skoda,SKODA BYMYCAR LYON,,,ARA,69009,FR,,,,Skoda,Q29637
+,visa,,,TERNAY,AUVERGNE-RHONE-ALPES,69009,FR,,,,,
+,visa,,,CHAPONNAY,AUVERGNE-RHONE-ALPES,69009,FR,,,,,
+,visa,,,LYON,AUVERGNE-RHONE-ALPES,69009,FR,,,,,
+,visa,,,LYON,AUVERGNE-RHONE-ALPES,69009,FR,,,,,
+,visa,,,LYON 09,AUVERGNE-RHONE-ALPES,69009,FR,,,,,
+,visa,,,GENAY,AUVERGNE-RHONE-ALPES,69009,FR,,,,,
+,visa,,,VALSERHONE,AUVERGNE-RHONE-ALPES,69009,FR,,,,,
+e47f84b39e350cc2aa84ef37748414a7,western_union,LYON PLACE DE PARIS BP,,Lyon,AUVERGNE RHONE ALPES,69009,FR,(+33) 3631,https://location.westernunion.com/fr/auvergne-rhone-alpes/lyon/e47f84b39e350cc2aa84ef37748414a7,Tu-Fr 09:00-17:30; Sa 09:00-12:00,Western Union,Q861042
+d9caace8a4e6801d278371a156382079,western_union,LYON DUCHERE BP,,Lyon,AUVERGNE RHONE ALPES,69009,FR,(+33) 3631,https://location.westernunion.com/fr/auvergne-rhone-alpes/lyon/d9caace8a4e6801d278371a156382079,Mo 14:00-18:00; Tu-Fr 09:00-18:00; Sa 09:00-12:00,Western Union,Q861042
+5afff6cdda44cec74af43fa86a1bd124,western_union,ABK WORLD,,Lyon,AUVERGNE RHONE ALPES,69009,FR,+33 4 81 11 62 26,https://location.westernunion.com/fr/auvergne-rhone-alpes/lyon/5afff6cdda44cec74af43fa86a1bd124,Mo-Sa 09:00-19:15,Western Union,Q861042

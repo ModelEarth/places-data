@@ -1,10 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-221063,bluerhino,Dollar General #8658,,Owensville,IN,,US,+1 812-250-4797,,,Blue Rhino,Q65681213
-150561,bluerhino,Owensville Stop-N-Go,,Owensville,IN,,US,+1 812-729-7460,,,Blue Rhino,Q65681213
-1376490,usps,OWENSVILLE,,OWENSVILLE,IN,,US,+1 812-724-3875,,"Mo-Fr 09:00-12:00,13:00-16:00; Sa 09:00-11:00",United States Postal Service,Q668687
-4766500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,100 S MILL ST,OWENSVILLE,IN,,US,,,,United States Postal Service,Q668687
-4766500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 S MILL ST,OWENSVILLE,IN,,US,,,,United States Postal Service,Q668687
-4766500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 S MILL ST,OWENSVILLE,IN,,US,,,,United States Postal Service,Q668687
-,visa,,,OWENSVILLE,IN,,US,,,,,
-,visa,,,OWENSVILLE,IN,,US,,,,,
-,visa,,,OWENSVILLE,IN,,US,,,,,
+221063,bluerhino,Dollar General #8658,,Owensville,IN,47665,US,+1 812-250-4797,,,Blue Rhino,Q65681213
+150561,bluerhino,Owensville Stop-N-Go,,Owensville,IN,47665,US,+1 812-729-7460,,,Blue Rhino,Q65681213
+8658,dollar_general,Dollar General,,Owensville,IN,47665,US,+1 812-250-4797,https://www.dollargeneral.com/store-directory/in/owensville/8658,Mo-Su 08:00-22:00,Dollar General,Q145168
+1376490,usps,OWENSVILLE,,OWENSVILLE,IN,47665,US,+1 812-724-3875,,"Mo-Fr 09:00-12:00,13:00-16:00; Sa 09:00-11:00",United States Postal Service,Q668687
+4766500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,100 S MILL ST,OWENSVILLE,IN,47665,US,,,,United States Postal Service,Q668687
+4766500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 S MILL ST,OWENSVILLE,IN,47665,US,,,,United States Postal Service,Q668687
+4766500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,100 S MILL ST,OWENSVILLE,IN,47665,US,,,,United States Postal Service,Q668687
+,visa,,,OWENSVILLE,IN,47665,US,,,,,
+,visa,,,OWENSVILLE,IN,47665,US,,,,,
+,visa,,,OWENSVILLE,IN,47665,US,,,,,
+98f593ae721d6c260293c2e1f84e19c5,western_union,DOLLAR GENERAL #8658,,Owensville,IN,47665,US,+1 812-250-4797,https://location.westernunion.com/us/in/owensville/98f593ae721d6c260293c2e1f84e19c5,Mo-Fr 08:00-22:00; Sa-Su 07:00-23:00,Western Union,Q861042

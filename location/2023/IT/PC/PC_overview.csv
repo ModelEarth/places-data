@@ -1,77 +1,77 @@
 City,Place Name,Zipcode,Name
-Borgonovo Val Tidone,arcaplanet_it,,unknown,Arcaplanet
-Piacenza,arcaplanet_it,,unknown,Arcaplanet
-Faenza,avis,,unknown,Avis Italy Faenza
-PIACENZA,bmw_group,,unknown,CARTENI S.P.A. DUE C
-NIBBIANO,carrefour_it,,unknown,Carrefour Express VIA MANIN 19 - NIBBIANO (PC)
-unknown,conad_it,VIA CASTELLANA SNC 29014 CASTELL'ARQUATO,unknown,Conad Superstore
-unknown,conad_it,S.S. 45 ANG.ST. PROV.PER GOSSOLENGO 2 29029 RIVERGARO,unknown,Conad
-unknown,conad_it,Via Palmiro Togliatti 8 29027 PODENZANO,unknown,Conad
-unknown,conad_it,VIA FRATELLI CERVI 138 29010 ALSENO,unknown,Conad
-unknown,conad_it,VIA FIRENZE SNC 29019 SAN GIORGIO PIACENTINO,unknown,Conad
-unknown,conad_it,VIA EINSTEIN ANG. VIA CERLESI SNC 29017 FIORENZUOLA D'ARDA,unknown,Conad Superstore
-unknown,conad_it,VIA ROMA 39 29027 PODENZANO,unknown,unknown
-unknown,conad_it,VIA E. MONTALE 9 29010 PONTENURE,unknown,Conad
-unknown,conad_it,VIA GRAZIA DELEDDA 36 29100 PIACENZA,unknown,Conad Superstore
-unknown,conad_it,VIA MODONESI 6 29100 PIACENZA,unknown,Conad Superstore
-unknown,conad_it,VIA DON.G.MORISI 3 29121 PIACENZA,unknown,Conad Superstore
-unknown,conad_it,VIA ATLETI AZZURRI D'ITALIA 10/12 29100 PIACENZA,unknown,Conad Superstore
-unknown,conad_it,Via XX Settembre 8 29121 PIACENZA,unknown,unknown
-Piacenza,gamestop_it,,unknown,PIACENZA
-Piacenza,giunti_al_punto_it,Via Xx Settembre 83-85 c/o Centro Storico 29121 Piacenza PC,unknown,Libreria Giunti al Punto Piacenza
-ZERBA,moneygram,,unknown,POSTE ITALIANE
-BESENZONE,moneygram,,unknown,POSTE ITALIANE
-PIACENZA,moneygram,,unknown,NAZIR CHEEMA POINT
-BORGONOVO VAL TIDONE,moneygram,,unknown,HARJOT MAAN STORE
-FIORENZUOLA D ARDA,moneygram,,unknown,FUMO E FORTUNA
-CASTEL SAN GIOVANNI,moneygram,,unknown,SHAHZAD POINT 2
-FIORENZUOLA D'ARDA,moneygram,,unknown,TABACCHERIA JOLLY
-Piacenza,petit_bateau,,unknown,Petit Bateau Piacenza
-GOSSOLENGO,q8_italia,,unknown,Q8
-SAN GIORGIO PIACENTINO,q8_italia,,unknown,Q8
-PIACENZA,q8_italia,,unknown,Q8 Easy
-ROTTOFRENO,q8_italia,,unknown,Q8 Easy
-FIORENZUOLA D'ARDA,q8_italia,,unknown,Q8
-RIVERGARO,q8_italia,,unknown,Q8
-MONTICELLI D'ONGINA,q8_italia,,unknown,Q8
-CADEO,q8_italia,,unknown,Q8
-CASTELL'ARQUATO,q8_italia,,unknown,Q8
-PONTENURE,q8_italia,,unknown,Q8
-Fiorenzuola D'Arda,shell,,unknown,Fiorenzuola D'Arda
-unknown,skoda,,unknown,AUTOSTAR S.P.A.
-Piacenza,speed_queen,,unknown,Lavanderia self service Speed Queen
-Verano Brianza,tigota_it,,unknown,Tigotà
-Faenza,tigota_it,,unknown,Tigotà
-San Nicolò,tigota_it,,unknown,Tigotà
-Piacenza,tigota_it,,unknown,Tigotà
-PIACENZA,visa,,unknown,unknown
-FIORENZUOLA D'ARDA,visa,,unknown,unknown
-ROTTOFRENO,visa,,unknown,unknown
-BOBBIO,visa,,unknown,unknown
-LUGAGNANO VAL D'ARDA,visa,,unknown,unknown
-PONTE DELL'OLIO,visa,,unknown,unknown
-CASTELL'ARQUATO,visa,,unknown,unknown
-RIVERGARO,visa,,unknown,unknown
-CARPANETO PIACENTINO,visa,,unknown,unknown
-ALSENO,visa,,unknown,unknown
-PODENZANO,visa,,unknown,unknown
-SAN GIORGIO PIACENTINO,visa,,unknown,unknown
-BORGONOVO VAL TIDONE,visa,,unknown,unknown
-ROVELETO,visa,,unknown,unknown
-CASTEL SAN GIOVANNI,visa,,unknown,unknown
-PONTENURE,visa,,unknown,unknown
-CORTEMAGGIORE,visa,,unknown,unknown
-SAN NICOLO',visa,,unknown,unknown
-CAORSO,visa,,unknown,unknown
-MONTICELLI D'ONGINA,visa,,unknown,unknown
-Castelvetro Piacentino,western_union,,unknown,REBECCHI FRANCO
-Alseno,western_union,,unknown,BUSANI EMILIANO
-Monticelli D Ongina,western_union,,unknown,FORESTI MAURIZIO
-Fiorenzuola D Ard,western_union,,unknown,TABACCHERIA JOLLY DI BRUNELLI DANIELA
-Castell Arquato,western_union,,unknown,MAZZETTA CRISTIAN
-Lugagnano Val D Arda,western_union,,unknown,PRESTIGIACOMO FRANCESCO
-Fiorenzuola D Arda,western_union,,unknown,ANWAR KAMRAN
-Piacenza,western_union,,unknown,S I S S R L
-Castel San Giovanni,western_union,,unknown,MIJAJLOVIC MILAN
-Borgonovo Val Tidone,western_union,,unknown,HARJOT MAAN STORE DI SINGH GURMEJ
-Piacenza,yves_rocher_it,,unknown,Yves Rocher Italia
+Borgonovo Val Tidone,arcaplanet_it,"=""29011""",Arcaplanet
+Piacenza,arcaplanet_it,"=""29122""",Arcaplanet
+Faenza,avis,"=""48018""",Avis Italy Faenza
+PIACENZA,bmw_group,"=""29100""",CARTENI S.P.A. DUE C
+NIBBIANO,carrefour_it,"=""29010""",Carrefour Express VIA MANIN 19 - NIBBIANO (PC)
+unknown,conad_it,"=""29014""",Conad Superstore
+unknown,conad_it,"=""29029""",Conad
+unknown,conad_it,"=""29027""",Conad
+unknown,conad_it,"=""29010""",Conad
+unknown,conad_it,"=""29019""",Conad
+unknown,conad_it,"=""29017""",Conad Superstore
+unknown,conad_it,"=""29027""",unknown
+unknown,conad_it,"=""29010""",Conad
+unknown,conad_it,"=""29100""",Conad Superstore
+unknown,conad_it,"=""29100""",Conad Superstore
+unknown,conad_it,"=""29121""",Conad Superstore
+unknown,conad_it,"=""29100""",Conad Superstore
+unknown,conad_it,"=""29121""",unknown
+Piacenza,gamestop_it,"=""29100""",PIACENZA
+Piacenza,giunti_al_punto_it,"=""29121""",Libreria Giunti al Punto Piacenza
+ZERBA,moneygram,"=""29020""",POSTE ITALIANE
+BESENZONE,moneygram,"=""29010""",POSTE ITALIANE
+PIACENZA,moneygram,"=""29121""",NAZIR CHEEMA POINT
+BORGONOVO VAL TIDONE,moneygram,"=""29011""",HARJOT MAAN STORE
+FIORENZUOLA D ARDA,moneygram,"=""29017""",FUMO E FORTUNA
+CASTEL SAN GIOVANNI,moneygram,"=""29015""",SHAHZAD POINT 2
+FIORENZUOLA D'ARDA,moneygram,"=""29017""",TABACCHERIA JOLLY
+Piacenza,petit_bateau,"=""29100""",Petit Bateau Piacenza
+GOSSOLENGO,q8_italia,"=""29020""",Q8
+SAN GIORGIO PIACENTINO,q8_italia,"=""29019""",Q8
+PIACENZA,q8_italia,"=""29121""",Q8 Easy
+ROTTOFRENO,q8_italia,"=""29010""",Q8 Easy
+FIORENZUOLA D'ARDA,q8_italia,"=""29017""",Q8
+RIVERGARO,q8_italia,"=""29029""",Q8
+MONTICELLI D'ONGINA,q8_italia,"=""29010""",Q8
+CADEO,q8_italia,"=""29010""",Q8
+CASTELL'ARQUATO,q8_italia,"=""29014""",Q8
+PONTENURE,q8_italia,"=""29010""",Q8
+Fiorenzuola D'Arda,shell,"=""29017""",Fiorenzuola D'Arda
+unknown,skoda,"=""29122""",AUTOSTAR S.P.A.
+Piacenza,speed_queen,"=""29122""",Lavanderia self service Speed Queen
+Verano Brianza,tigota_it,"=""20843""",Tigotà
+Faenza,tigota_it,"=""48018""",Tigotà
+San Nicolò,tigota_it,"=""29100""",Tigotà
+Piacenza,tigota_it,"=""29122""",Tigotà
+PIACENZA,visa,"=""29121""",unknown
+FIORENZUOLA D'ARDA,visa,"=""29017""",unknown
+ROTTOFRENO,visa,"=""29010""",unknown
+BOBBIO,visa,"=""29022""",unknown
+LUGAGNANO VAL D'ARDA,visa,"=""29018""",unknown
+PONTE DELL'OLIO,visa,"=""29028""",unknown
+CASTELL'ARQUATO,visa,"=""29014""",unknown
+RIVERGARO,visa,"=""29029""",unknown
+CARPANETO PIACENTINO,visa,"=""29013""",unknown
+ALSENO,visa,"=""29010""",unknown
+PODENZANO,visa,"=""29027""",unknown
+SAN GIORGIO PIACENTINO,visa,"=""29019""",unknown
+BORGONOVO VAL TIDONE,visa,"=""29011""",unknown
+ROVELETO,visa,"=""29010""",unknown
+CASTEL SAN GIOVANNI,visa,"=""29015""",unknown
+PONTENURE,visa,"=""29010""",unknown
+CORTEMAGGIORE,visa,"=""29016""",unknown
+SAN NICOLO',visa,"=""29010""",unknown
+CAORSO,visa,"=""29012""",unknown
+MONTICELLI D'ONGINA,visa,"=""29010""",unknown
+Castelvetro Piacentino,western_union,"=""29010""",REBECCHI FRANCO
+Alseno,western_union,"=""29010""",BUSANI EMILIANO
+Monticelli D Ongina,western_union,"=""29010""",FORESTI MAURIZIO
+Fiorenzuola D Ard,western_union,"=""29017""",TABACCHERIA JOLLY DI BRUNELLI DANIELA
+Castell Arquato,western_union,"=""29014""",MAZZETTA CRISTIAN
+Lugagnano Val D Arda,western_union,"=""29018""",PRESTIGIACOMO FRANCESCO
+Fiorenzuola D Arda,western_union,"=""29017""",ANWAR KAMRAN
+Piacenza,western_union,"=""29121""",S I S S R L
+Castel San Giovanni,western_union,"=""29015""",MIJAJLOVIC MILAN
+Borgonovo Val Tidone,western_union,"=""29011""",HARJOT MAAN STORE DI SINGH GURMEJ
+Piacenza,yves_rocher_it,"=""29100""",Yves Rocher Italia

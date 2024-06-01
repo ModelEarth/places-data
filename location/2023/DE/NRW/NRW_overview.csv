@@ -1,81 +1,81 @@
 City,Place Name,Zipcode,Name
-Essen,lovisa,,unknown,Lovisa
-Aachen,lovisa,,unknown,Lovisa
-Bielefeld,lovisa,,unknown,Lovisa
-Bonn,lovisa,,unknown,Lovisa
-Düsseldorf,lovisa,,unknown,Lovisa
-Köln,lovisa,,unknown,Lovisa
-Münster,lovisa,,unknown,Lovisa
-Paderborn,lovisa,,unknown,Lovisa
-Kerpen,media_markt_de,,unknown,MediaMarkt Kerpen
-Dortmund-Eving,media_markt_de,,unknown,MediaMarkt Dortmund-Eving
-Velbert,media_markt_de,,unknown,MediaMarkt Velbert
-Bergisch Gladbach,media_markt_de,,unknown,MediaMarkt Bergisch Gladbach
-Recklinghausen,media_markt_de,,unknown,MediaMarkt Recklinghausen
-Minden/Porta Westfalica,media_markt_de,,unknown,MediaMarkt Porta Westfalica (Minden)
-Münster,media_markt_de,,unknown,MediaMarkt Münster (im Gewerbegebiet Süd)
-Mülheim/Ruhr-Dümpten,media_markt_de,,unknown,MediaMarkt Mülheim
-Krefeld,media_markt_de,,unknown,MediaMarkt Krefeld
-Herzogenrath,media_markt_de,,unknown,MediaMarkt Herzogenrath
-Essen,media_markt_de,,unknown,MediaMarkt Essen
-Düren,media_markt_de,,unknown,MediaMarkt Düren
-Paderborn,media_markt_de,,unknown,MediaMarkt Paderborn (im Südring-Einkaufscenter)
-Bochum,media_markt_de,,unknown,MediaMarkt Bochum-Hofstede
-Bielefeld,media_markt_de,,unknown,MediaMarkt Bielefeld
-Aachen,media_markt_de,,unknown,MediaMarkt Aachen
-Bornheim-Roisdorf,media_markt_de,,unknown,MediaMarkt Bornheim
-Dortmund,media_markt_de,,unknown,MediaMarkt Dortmund Indupark
-Bonn,media_markt_de,,unknown,MediaMarkt Bonn
-Lippstadt,media_markt_de,,unknown,MediaMarkt Lippstadt
-Dorsten,media_markt_de,,unknown,MediaMarkt Dorsten
-Neuss,media_markt_de,,unknown,MediaMarkt Neuss
-Eschweiler,media_markt_de,,unknown,MediaMarkt Eschweiler
-Siegen,media_markt_de,,unknown,MediaMarkt Siegen – Weidenau
-Duisburg,media_markt_de,,unknown,MediaMarkt Duisburg-Großenbaum
-Mönchengladbach,media_markt_de,,unknown,MediaMarkt Mönchengladbach
-Köln-Marsdorf,media_markt_de,,unknown,MediaMarkt Köln-Marsdorf
-Köln-Kalk,media_markt_de,,unknown,MediaMarkt Köln-Kalk (in den Köln-Arcaden)
-Köln,media_markt_de,,unknown,MediaMarkt Köln City am Dom
-Düsseldorf,media_markt_de,,unknown,MediaMarkt Düsseldorf-Bilk Arcaden (Ecke Bachstraße)
-Hückelhoven,media_markt_de,,unknown,MediaMarkt Hückelhoven
-Castrop-Rauxel,media_markt_de,,unknown,MediaMarkt Castrop-Rauxel (im Castrop-Park)
-Gütersloh,media_markt_de,,unknown,MediaMarkt Gütersloh (ggü. der Feuerwehr)
-Wuppertal,media_markt_de,,unknown,MediaMarkt Wuppertal
-Rheine,media_markt_de,,unknown,MediaMarkt Rheine
-Duisburg,saturn_de,,unknown,Saturn Duisburg
-Düsseldorf,saturn_de,,unknown,Saturn Düsseldorf Sevens Home of Saturn
-Dortmund,saturn_de,,unknown,Saturn Dortmund City
-Bochum,saturn_de,,unknown,Saturn Bochum
-Bocholt,saturn_de,,unknown,Saturn Bocholt
-Bielefeld,saturn_de,,unknown,Saturn Bielefeld
-Wuppertal,saturn_de,,unknown,Saturn Wuppertal
-Solingen,saturn_de,,unknown,Saturn Solingen
-Siegen,saturn_de,,unknown,Saturn Siegen
-Sankt Augustin,saturn_de,,unknown,Saturn Sankt Augustin
-Remscheid,saturn_de,,unknown,Saturn Remscheid
-Paderborn,saturn_de,,unknown,Saturn Paderborn
-Oberhausen,saturn_de,,unknown,Saturn Oberhausen
-Neuss,saturn_de,,unknown,Saturn Neuss
-Münster,saturn_de,,unknown,Saturn Münster in den Arkaden
-Mülheim,saturn_de,,unknown,Saturn Mülheim Rhein Ruhr Zentrum
-Moers,saturn_de,,unknown,Saturn Moers
-Marl,saturn_de,,unknown,Saturn Marl
-Mönchengladbach,saturn_de,,unknown,Saturn Mönchengladbach Minto
-Lünen,saturn_de,,unknown,Saturn Lünen
-Lüdenscheid,saturn_de,,unknown,Saturn Lüdenscheid
-Leverkusen,saturn_de,,unknown,Saturn Leverkusen
-Krefeld,saturn_de,,unknown,Saturn Krefeld
-Köln - Weiden,saturn_de,,unknown,Saturn Köln Weiden
-Köln,saturn_de,,unknown,Saturn Köln City
-Kleve,saturn_de,,unknown,Saturn Kleve
-Iserlohn,saturn_de,,unknown,Saturn Iserlohn
-Hilden,saturn_de,,unknown,Saturn Hilden
-Hattingen,saturn_de,,unknown,Saturn Hattingen
-Hamm,saturn_de,,unknown,Saturn Hamm
-Hürth,saturn_de,,unknown,Saturn Hürth
-Gummersbach,saturn_de,,unknown,Saturn Gummersbach
-Euskirchen,saturn_de,,unknown,Saturn Euskirchen
-Essen,saturn_de,,unknown,Saturn Essen
-Bad Oeynhausen,saturn_de,,unknown,Saturn Bad Oeynhausen
-Aachen,saturn_de,,unknown,Saturn Aachen
-Witten,saturn_de,,unknown,Saturn Witten
+Essen,lovisa,"=""45127""",Lovisa
+Aachen,lovisa,"=""52062""",Lovisa
+Bielefeld,lovisa,"=""33602""",Lovisa
+Bonn,lovisa,"=""53111""",Lovisa
+Düsseldorf,lovisa,"=""40210""",Lovisa
+Köln,lovisa,"=""50667""",Lovisa
+Münster,lovisa,"=""48143""",Lovisa
+Paderborn,lovisa,"=""33098""",Lovisa
+Kerpen,media_markt_de,"=""50171""",MediaMarkt Kerpen
+Dortmund-Eving,media_markt_de,"=""44339""",MediaMarkt Dortmund-Eving
+Velbert,media_markt_de,"=""42551""",MediaMarkt Velbert
+Bergisch Gladbach,media_markt_de,"=""51465""",MediaMarkt Bergisch Gladbach
+Recklinghausen,media_markt_de,"=""45657""",MediaMarkt Recklinghausen
+Minden/Porta Westfalica,media_markt_de,"=""32457""",MediaMarkt Porta Westfalica (Minden)
+Münster,media_markt_de,"=""48153""",MediaMarkt Münster (im Gewerbegebiet Süd)
+Mülheim/Ruhr-Dümpten,media_markt_de,"=""45475""",MediaMarkt Mülheim
+Krefeld,media_markt_de,"=""47803""",MediaMarkt Krefeld
+Herzogenrath,media_markt_de,"=""52134""",MediaMarkt Herzogenrath
+Essen,media_markt_de,"=""45326""",MediaMarkt Essen
+Düren,media_markt_de,"=""52349""",MediaMarkt Düren
+Paderborn,media_markt_de,"=""33100""",MediaMarkt Paderborn (im Südring-Einkaufscenter)
+Bochum,media_markt_de,"=""44809""",MediaMarkt Bochum-Hofstede
+Bielefeld,media_markt_de,"=""33611""",MediaMarkt Bielefeld
+Aachen,media_markt_de,"=""52064""",MediaMarkt Aachen
+Bornheim-Roisdorf,media_markt_de,"=""53332""",MediaMarkt Bornheim
+Dortmund,media_markt_de,"=""44149""",MediaMarkt Dortmund Indupark
+Bonn,media_markt_de,"=""53111""",MediaMarkt Bonn
+Lippstadt,media_markt_de,"=""59557""",MediaMarkt Lippstadt
+Dorsten,media_markt_de,"=""46282""",MediaMarkt Dorsten
+Neuss,media_markt_de,"=""41464""",MediaMarkt Neuss
+Eschweiler,media_markt_de,"=""52249""",MediaMarkt Eschweiler
+Siegen,media_markt_de,"=""57076""",MediaMarkt Siegen – Weidenau
+Duisburg,media_markt_de,"=""47269""",MediaMarkt Duisburg-Großenbaum
+Mönchengladbach,media_markt_de,"=""41065""",MediaMarkt Mönchengladbach
+Köln-Marsdorf,media_markt_de,"=""50858""",MediaMarkt Köln-Marsdorf
+Köln-Kalk,media_markt_de,"=""51103""",MediaMarkt Köln-Kalk (in den Köln-Arcaden)
+Köln,media_markt_de,"=""50667""",MediaMarkt Köln City am Dom
+Düsseldorf,media_markt_de,"=""40217""",MediaMarkt Düsseldorf-Bilk Arcaden (Ecke Bachstraße)
+Hückelhoven,media_markt_de,"=""41836""",MediaMarkt Hückelhoven
+Castrop-Rauxel,media_markt_de,"=""44579""",MediaMarkt Castrop-Rauxel (im Castrop-Park)
+Gütersloh,media_markt_de,"=""33330""",MediaMarkt Gütersloh (ggü. der Feuerwehr)
+Wuppertal,media_markt_de,"=""42103""",MediaMarkt Wuppertal
+Rheine,media_markt_de,"=""48431""",MediaMarkt Rheine
+Duisburg,saturn_de,"=""47051""",Saturn Duisburg
+Düsseldorf,saturn_de,"=""40212""",Saturn Düsseldorf Sevens Home of Saturn
+Dortmund,saturn_de,"=""44137""",Saturn Dortmund City
+Bochum,saturn_de,"=""44787""",Saturn Bochum
+Bocholt,saturn_de,"=""46395""",Saturn Bocholt
+Bielefeld,saturn_de,"=""33602""",Saturn Bielefeld
+Wuppertal,saturn_de,"=""42103""",Saturn Wuppertal
+Solingen,saturn_de,"=""42651""",Saturn Solingen
+Siegen,saturn_de,"=""57072""",Saturn Siegen
+Sankt Augustin,saturn_de,"=""53757""",Saturn Sankt Augustin
+Remscheid,saturn_de,"=""42853""",Saturn Remscheid
+Paderborn,saturn_de,"=""33098""",Saturn Paderborn
+Oberhausen,saturn_de,"=""46047""",Saturn Oberhausen
+Neuss,saturn_de,"=""41460""",Saturn Neuss
+Münster,saturn_de,"=""48143""",Saturn Münster in den Arkaden
+Mülheim,saturn_de,"=""45472""",Saturn Mülheim Rhein Ruhr Zentrum
+Moers,saturn_de,"=""47441""",Saturn Moers
+Marl,saturn_de,"=""45768""",Saturn Marl
+Mönchengladbach,saturn_de,"=""41061""",Saturn Mönchengladbach Minto
+Lünen,saturn_de,"=""44532""",Saturn Lünen
+Lüdenscheid,saturn_de,"=""58511""",Saturn Lüdenscheid
+Leverkusen,saturn_de,"=""51373""",Saturn Leverkusen
+Krefeld,saturn_de,"=""47798""",Saturn Krefeld
+Köln - Weiden,saturn_de,"=""50858""",Saturn Köln Weiden
+Köln,saturn_de,"=""50667""",Saturn Köln City
+Kleve,saturn_de,"=""47533""",Saturn Kleve
+Iserlohn,saturn_de,"=""58636""",Saturn Iserlohn
+Hilden,saturn_de,"=""40721""",Saturn Hilden
+Hattingen,saturn_de,"=""45525""",Saturn Hattingen
+Hamm,saturn_de,"=""59065""",Saturn Hamm
+Hürth,saturn_de,"=""50354""",Saturn Hürth
+Gummersbach,saturn_de,"=""51643""",Saturn Gummersbach
+Euskirchen,saturn_de,"=""53879""",Saturn Euskirchen
+Essen,saturn_de,"=""45127""",Saturn Essen
+Bad Oeynhausen,saturn_de,"=""32547""",Saturn Bad Oeynhausen
+Aachen,saturn_de,"=""52062""",Saturn Aachen
+Witten,saturn_de,"=""58452""",Saturn Witten

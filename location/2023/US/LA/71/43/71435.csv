@@ -1,7 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-15829,dollar_general,Dollar General,,Grayson,LA,,US,+1 318-502-1194,https://www.dollargeneral.com/store-directory/la/grayson/15829,Mo-Su 07:00-23:00,Dollar General,Q145168
-1365482,usps,GRAYSON,,GRAYSON,LA,,US,+1 318-649-7120,,"Mo-Fr 08:30-12:00,13:00-15:30",United States Postal Service,Q668687
-7143500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,954 HIGHWAY 850,GRAYSON,LA,,US,,,,United States Postal Service,Q668687
-7143500003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,954 HIGHWAY 850,GRAYSON,LA,,US,,,,United States Postal Service,Q668687
-7143500005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,954 HIGHWAY 850,GRAYSON,LA,,US,,,,United States Postal Service,Q668687
-,visa,,,GRAYSON,LA,,US,,,,,
+15829,dollar_general,Dollar General,,Grayson,LA,71435,US,+1 318-502-1194,https://www.dollargeneral.com/store-directory/la/grayson/15829,Mo-Su 07:00-23:00,Dollar General,Q145168
+12761039,shell,9097 US-165,,GRAYSON,LA,71435,US,+1 318-502-4047,https://find.shell.com/us/fuel/12761039-9097-us-165,24/7,Shell,Q110716465
+1365482,usps,GRAYSON,,GRAYSON,LA,71435,US,+1 318-649-7120,,"Mo-Fr 08:30-12:00,13:00-15:30",United States Postal Service,Q668687
+7143500002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,954 HIGHWAY 850,GRAYSON,LA,71435,US,,,,United States Postal Service,Q668687
+7143500003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,954 HIGHWAY 850,GRAYSON,LA,71435,US,,,,United States Postal Service,Q668687
+7143500005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,954 HIGHWAY 850,GRAYSON,LA,71435,US,,,,United States Postal Service,Q668687
+,visa,,,GRAYSON,LA,71435,US,,,,,
+38534a9b9b3aef4dceb131d8f9e5f26c,western_union,DOLLAR GENERAL #15829,,Grayson,LA,71435,US,+1 318-502-1194,https://location.westernunion.com/us/la/grayson/38534a9b9b3aef4dceb131d8f9e5f26c,Mo-Su 07:00-22:00,Western Union,Q861042

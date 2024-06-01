@@ -1,13 +1,13 @@
 City,Place Name,Zipcode,Name
-CUSCATLÁN,visa,,unknown,unknown
-CUSCATLAN,visa,,unknown,unknown
-COJUTEPEQUE,visa,,unknown,unknown
-SUCHITOTO,visa,,unknown,unknown
-LA LIBERTAD,visa,,unknown,unknown
-ANTIGUO CUSCATLAN,visa,,unknown,unknown
-COLON,visa,,unknown,unknown
-Cojutepeque,western_union,,unknown,FARM ECONOMICAS COJUTEPEQUE
-San Jose Guayabal,western_union,,unknown,FEDECACES COOP ACECENTA SAN JOSE GUAYABA
-San Rafael Cedros,western_union,,unknown,JOSE MAURICIO SAN RAFAEL CEDROS
-San Bartolome Perulapia,western_union,,unknown,FEDECACES COOP ACAPRODUSCA PERULAPIA
-Suchitoto,western_union,,unknown,ACORG SUCHITOTO
+CUSCATLÁN,visa,unknown,unknown
+CUSCATLAN,visa,unknown,unknown
+COJUTEPEQUE,visa,"=""1401""",unknown
+SUCHITOTO,visa,"=""1415""",unknown
+LA LIBERTAD,visa,"=""N/A""",unknown
+ANTIGUO CUSCATLAN,visa,unknown,unknown
+COLON,visa,unknown,unknown
+Cojutepeque,western_union,unknown,FARM ECONOMICAS COJUTEPEQUE
+San Jose Guayabal,western_union,unknown,FEDECACES COOP ACECENTA SAN JOSE GUAYABA
+San Rafael Cedros,western_union,unknown,JOSE MAURICIO SAN RAFAEL CEDROS
+San Bartolome Perulapia,western_union,unknown,FEDECACES COOP ACAPRODUSCA PERULAPIA
+Suchitoto,western_union,unknown,ACORG SUCHITOTO

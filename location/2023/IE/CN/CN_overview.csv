@@ -1,57 +1,57 @@
 City,Place Name,Zipcode,Name
-unknown,aldi_sud_ie,,unknown,"ALDI Dublin Road, Cavan"
-unknown,allied_irish_banks_ie,,unknown,AIB Bank - Cavan
-Loch Gowna,an_post_ie,LOUGH GOWNA POST OFFICE LOCH GOWNA CAVAN,unknown,LOCH GOWNA
-Loughduff,an_post_ie,GALA KILLYDOON GALA KILLYDOON LOUGHDUFF CAVAN,unknown,GALA KILLYDOON
-Mountnugent,an_post_ie,MOUNTNUGENT POST OFFICE MOUNTNUGENT KELLS CO. MEATH,unknown,MOUNTNUGENT
-Arva,an_post_ie,ARVA POST OFFICE MAIN STREET ARVA CAVAN,unknown,ARVA
-Ballinagh,an_post_ie,BALLINAGH POST OFFICE MAIN STREET BALLINAGH CAVAN,unknown,BALLINAGH
-Ballyjamesduff,an_post_ie,BALLYJAMESDUFF POST OFFICE GRANARD STREET BALLYJAMESDUFF CO. CAVAN,unknown,BALLYJAMESDUFF
-Lisduff,an_post_ie,AMERICAN STORES LISDUFF LISDUFF VIRGINIA CO. CAVAN,unknown,AMERICAN STORES LISDUFF
-Virginia,an_post_ie,VIRGINIA POST OFFICE VIRGINIA SHOPPING CENTRE VIRGINIA CO. CAVAN,unknown,VIRGINIA
-Mullagh,an_post_ie,MULLAGH POST OFFICE MAIN STREET MULLAGH KELLS CO. MEATH,unknown,MULLAGH
-Cavan,an_post_ie,CAVAN POST OFFICE MARKET SQUARE CAVAN,unknown,CAVAN
-Stradone,an_post_ie,STRADONE POST OFFICE CLONDERGAN STRADONE CAVAN,unknown,STRADONE
-Bailieborough,an_post_ie,SMITHS SHOP GALBOLIE BAILIEBOROUGH CO. CAVAN,unknown,SMITHS SHOP
-Bailieborough,an_post_ie,BAILIEBOROUGH POST OFFICE MAIN STREET BAILIEBOROUGH CO. CAVAN,unknown,BAILIEBOROUGH
-Ballyhaise,an_post_ie,BALLYHAISE POST OFFICE TOWNPARKS BALLYHAISE CAVAN,unknown,BALLYHAISE
-Ballyconnell,an_post_ie,BALLYCONNELL POST OFFICE CHURCH STREET BALLYCONNELL BELTURBET CO. CAVAN,unknown,BALLYCONNELL
-Drung,an_post_ie,DRUNG POST OFFICE DRUMAUNA DRUNG CAVAN,unknown,DRUNG
-Belturbet,an_post_ie,BELTURBET POST OFFICE 1 HOLBORN HILL BELTURBET CO. CAVAN,unknown,BELTURBET
-Canningstown,an_post_ie,CANNINGSTOWN POST OFFICE TULLYLORCAN CANNINGSTOWN COOTEHILL CO. CAVAN,unknown,CANNINGSTOWN
-Kingscourt,an_post_ie,KINGSCOURT POST OFFICE CHURCH STREET KINGSCOURT CO. CAVAN,unknown,KINGSCOURT
-Dowra,an_post_ie,DOWRA POST OFFICE DOWRA CARRICK-ON-SHANNON CO. LEITRIM,unknown,DOWRA
-Kingscourt,an_post_ie,PAT'S SHOP KINGSCOURT LOWER MAIN STREET KINGSCOURT CO. CAVAN,unknown,PAT'S SHOP KINGSCOURT
-Belturbet,an_post_ie,SPA SERVICE STATION SWANLIBAR SPA SERVICE STATION MAIN STREET SWANLINBAR BELTURBET CO. CAVAN,unknown,SPA SERVICE STATION SWANLIBAR
-Shercock,an_post_ie,SHERCOCK POST OFFICE CHURCH STREET SHERCOCK CO. CAVAN,unknown,SHERCOCK
-Cootehill,an_post_ie,COOTEHILL POST OFFICE 52/54 MARKET STREET COOTEHILL CO. CAVAN,unknown,COOTEHILL
-Virginia,lidl_ie,,unknown,Virginia
-unknown,lidl_ie,,unknown,Shackleton
-Cavan,lidl_ie,,unknown,Cavan
-Cavan,maxol_ie,,unknown,Maxol Service Station Cullies
-unknown,skoda,,unknown,Bradys Cavan
-Poles Co. Cavan,subway,,unknown,Subway Applegreen Service Station
-Bailieborough,supervalu_ie,,unknown,SuperValu
-Ballyconnell,supervalu_ie,,unknown,SuperValu
-Cavan Town,supervalu_ie,,unknown,SuperValu
-Cootehill,supervalu_ie,,unknown,SuperValu
-Cavan,supervalu_ie,,unknown,SuperValu
-Virginia,supervalu_ie,,unknown,SuperValu
-MULLAGH,visa,,unknown,unknown
-BALLYJAMESDUFF,visa,,unknown,unknown
-CAVAN,visa,,unknown,unknown
-LAVEY,visa,,unknown,unknown
-BALLINAGH,visa,,unknown,unknown
-VIRGINIA,visa,,unknown,unknown
-COOTEHILL RD,visa,,unknown,unknown
-BELTURBET,visa,,unknown,unknown
-Carrigallen,western_union,,unknown,CARRIGALLEN POST OFFICE
-Arva,western_union,,unknown,ARVA POST OFFICE
-Cavan,western_union,,unknown,CAVAN POST OFFICE
-Belturbet,western_union,,unknown,BELTURBET POST OFFICE
-Co Cavan,western_union,,unknown,SHERCOCK POST OFFICE
-Ballyjamesduff,western_union,,unknown,BALLYJAMESDUFF POST OFFICE
-Stradone,western_union,,unknown,STRADONE POST OFFICE
-Virginia,western_union,,unknown,VIRGINIA POST OFFICE
-Cootehill,western_union,,unknown,CANNINGSTOWN POST OFFICE
-Kingscourt,western_union,,unknown,KINGSCOURT POST OFFICE
+unknown,aldi_sud_ie,"=""H12 PK29""","ALDI Dublin Road, Cavan"
+unknown,allied_irish_banks_ie,unknown,AIB Bank - Cavan
+Loch Gowna,an_post_ie,"=""H12 PE02""",LOCH GOWNA
+Loughduff,an_post_ie,"=""H12 YY18""",GALA KILLYDOON
+Mountnugent,an_post_ie,"=""A82 NY31""",MOUNTNUGENT
+Arva,an_post_ie,"=""H12 K851""",ARVA
+Ballinagh,an_post_ie,"=""H12 A3N7""",BALLINAGH
+Ballyjamesduff,an_post_ie,"=""A82 F598""",BALLYJAMESDUFF
+Lisduff,an_post_ie,"=""A82 A0E2""",AMERICAN STORES LISDUFF
+Virginia,an_post_ie,"=""A82 HN72""",VIRGINIA
+Mullagh,an_post_ie,"=""A82 CA22""",MULLAGH
+Cavan,an_post_ie,"=""H12 V303""",CAVAN
+Stradone,an_post_ie,"=""H12 XT78""",STRADONE
+Bailieborough,an_post_ie,"=""A82 K611""",SMITHS SHOP
+Bailieborough,an_post_ie,"=""A82 KP29""",BAILIEBOROUGH
+Ballyhaise,an_post_ie,"=""H12 K884""",BALLYHAISE
+Ballyconnell,an_post_ie,"=""H14 NW58""",BALLYCONNELL
+Drung,an_post_ie,"=""H12 FW22""",DRUNG
+Belturbet,an_post_ie,"=""H14 EH02""",BELTURBET
+Canningstown,an_post_ie,"=""H16 CH66""",CANNINGSTOWN
+Kingscourt,an_post_ie,"=""A82 Y560""",KINGSCOURT
+Dowra,an_post_ie,"=""N41 E2W6""",DOWRA
+Kingscourt,an_post_ie,"=""A82 A4A4""",PAT'S SHOP KINGSCOURT
+Belturbet,an_post_ie,"=""H14 RY29""",SPA SERVICE STATION SWANLIBAR
+Shercock,an_post_ie,"=""A81 XC96""",SHERCOCK
+Cootehill,an_post_ie,"=""H16 YV20""",COOTEHILL
+Virginia,lidl_ie,"=""A82 R6W4""",Virginia
+unknown,lidl_ie,"=""K78 K7W1""",Shackleton
+Cavan,lidl_ie,"=""H12 HK15""",Cavan
+Cavan,maxol_ie,"=""H12X6V6""",Maxol Service Station Cullies
+unknown,skoda,"=""H12 Y1F7""",Bradys Cavan
+Poles Co. Cavan,subway,"=""H12 WA25""",Subway Applegreen Service Station
+Bailieborough,supervalu_ie,unknown,SuperValu
+Ballyconnell,supervalu_ie,unknown,SuperValu
+Cavan Town,supervalu_ie,unknown,SuperValu
+Cootehill,supervalu_ie,unknown,SuperValu
+Cavan,supervalu_ie,unknown,SuperValu
+Virginia,supervalu_ie,unknown,SuperValu
+MULLAGH,visa,unknown,unknown
+BALLYJAMESDUFF,visa,unknown,unknown
+CAVAN,visa,unknown,unknown
+LAVEY,visa,unknown,unknown
+BALLINAGH,visa,unknown,unknown
+VIRGINIA,visa,unknown,unknown
+COOTEHILL RD,visa,unknown,unknown
+BELTURBET,visa,unknown,unknown
+Carrigallen,western_union,"=""H12 A292""",CARRIGALLEN POST OFFICE
+Arva,western_union,"=""H12 P6K4""",ARVA POST OFFICE
+Cavan,western_union,"=""H12 H7K8""",CAVAN POST OFFICE
+Belturbet,western_union,"=""H14 EH02""",BELTURBET POST OFFICE
+Co Cavan,western_union,"=""A81 XC96""",SHERCOCK POST OFFICE
+Ballyjamesduff,western_union,"=""A82 F598""",BALLYJAMESDUFF POST OFFICE
+Stradone,western_union,"=""H12 XT78""",STRADONE POST OFFICE
+Virginia,western_union,"=""A82 HN72""",VIRGINIA POST OFFICE
+Cootehill,western_union,"=""H16 CH66""",CANNINGSTOWN POST OFFICE
+Kingscourt,western_union,"=""A82 Y560""",KINGSCOURT POST OFFICE

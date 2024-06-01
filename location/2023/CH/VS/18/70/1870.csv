@@ -1,27 +1,27 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00613,audi,Garage de Monthey SA,"Route de Collombey 55, 1870 Monthey",Monthey,Valais,,CH,+41 24 471 73 13,,,Audi,Q23317
-31084,burgerking,Burger King,,Monthey,Valais,,CH,+41 58 355 10 04,,Mo-Su 11:00-00:00,Burger King,Q177054
-CH0936,hm,Centre commercial Monthey,,Monthey,Valais,,CH,+41 800 665 590,,Mo-Th 09:00-18:30; Fr 09:00-21:00; Sa 08:00-17:00,H&M,Q188326
-GS0008245,mercedes_benz,"LARAG Chablais, succursale de LARAG SA Echandens",,Monthey,Wallis,,CH,+41 24 473 75 75,http://www.mercedes-benz-larag.ch,Mo-Fr 08:00-18:00,Mercedes-Benz,Q36008
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY 2,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-,visa,,,MONTHEY,VS,,CH,,,,,
-92d7d0b876bf7b23c96f7b52124a42d2,western_union,MONTHEY TMR,,Monthey,VS,,CH,+41 800 007 107,https://location.westernunion.com/ch/vs/monthey/92d7d0b876bf7b23c96f7b52124a42d2,Mo-Fr 09:00-18:00,Western Union,Q861042
-97c71e7387d6e3a350c938a0fa509ce8,western_union,AFRO STYLE SHOP,,Monthey,VS,,CH,+41 24 471 25 27,https://location.westernunion.com/ch/vs/monthey/97c71e7387d6e3a350c938a0fa509ce8,Mo-Fr 10:00-18:30; Sa 09:00-18:00,Western Union,Q861042
-be46b8c0229aed414505a86ebd7fe75d,western_union,13* PAM SHOP,,Monthey,WALLIS,,CH,+41 27 744 30 22,https://location.westernunion.com/ch/wallis/monthey/be46b8c0229aed414505a86ebd7fe75d,Mo-Fr 06:00-22:00,Western Union,Q861042
+CHEA00613,audi,Garage de Monthey SA,"Route de Collombey 55, 1870 Monthey",Monthey,Valais,1870,CH,+41 24 471 73 13,,,Audi,Q23317
+31084,burgerking,Burger King,,Monthey,Valais,1870,CH,+41 58 355 10 04,,Mo-Su 11:00-00:00,Burger King,Q177054
+CH0936,hm,Centre commercial Monthey,,Monthey,Valais,1870,CH,+41 800 665 590,,Mo-Th 09:00-18:30; Fr 09:00-21:00; Sa 08:00-17:00,H&M,Q188326
+GS0008245,mercedes_benz,"LARAG Chablais, succursale de LARAG SA Echandens",,Monthey,Wallis,1870,CH,+41 24 473 75 75,http://www.mercedes-benz-larag.ch,Mo-Fr 08:00-18:00,Mercedes-Benz,Q36008
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY 2,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+,visa,,,MONTHEY,VS,1870,CH,,,,,
+92d7d0b876bf7b23c96f7b52124a42d2,western_union,MONTHEY TMR,,Monthey,VS,1870,CH,+41 800 007 107,https://location.westernunion.com/ch/vs/monthey/92d7d0b876bf7b23c96f7b52124a42d2,Mo-Fr 09:00-18:00,Western Union,Q861042
+97c71e7387d6e3a350c938a0fa509ce8,western_union,AFRO STYLE SHOP,,Monthey,VS,1870,CH,+41 24 471 25 27,https://location.westernunion.com/ch/vs/monthey/97c71e7387d6e3a350c938a0fa509ce8,Mo-Fr 10:00-18:30; Sa 09:00-18:00,Western Union,Q861042
+be46b8c0229aed414505a86ebd7fe75d,western_union,13* PAM SHOP,,Monthey,WALLIS,1870,CH,+41 27 744 30 22,https://location.westernunion.com/ch/wallis/monthey/be46b8c0229aed414505a86ebd7fe75d,Mo-Fr 06:00-22:00,Western Union,Q861042

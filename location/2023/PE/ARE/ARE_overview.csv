@@ -1,49 +1,49 @@
 City,Place Name,Zipcode,Name
-Arequipa,adidas,,unknown,"adidas Store Arequipa, Mall Aventura"
-Arequipa,audi,Calle Urubamba 105 4017 Arequipa,unknown,Audi Arequipa
-Arequipa,mercedes_benz,,unknown,DIVEIMPORT S.A.
-Arequipa,nissan_europe,,unknown,INCAMOTORS MALL AVENTURA PLAZA AREQUIPA
-Camaná,nissan_europe,,unknown,AUTOMOTRIZ RAPIDO VIP
-PAUCARPATA,visa,,unknown,unknown
-AREQUIPA,visa,,unknown,unknown
-MARIANO MELGAR,visa,,unknown,unknown
-MIRAFLORES,visa,,unknown,unknown
-ALTO SELVA ALEGRE,visa,,unknown,unknown
-JOSÉ LUIS BUSTAMANTE Y RIVERO,visa,,unknown,unknown
-SELVA ALEGRE,visa,,unknown,unknown
-CHIVAY,visa,,unknown,unknown
-SOCABAYA,visa,,unknown,unknown
-JOSE LUIS BUSTAMANTE Y RIVERO,visa,,unknown,unknown
-CAYMA,visa,,unknown,unknown
-YANAHUARA,visa,,unknown,unknown
-CERCADO,visa,,unknown,unknown
-JACOBO HUNTER,visa,,unknown,unknown
-CERRO COLORADO,visa,,unknown,unknown
-YURA,visa,,unknown,unknown
-COCACHACRA,visa,,unknown,unknown
-LA JOYA,visa,,unknown,unknown
-MOLLENDO,visa,,unknown,unknown
-MAJES,visa,,unknown,unknown
-URACA,visa,,unknown,unknown
-CAMANÁ,visa,,unknown,unknown
-COTAHUASI,visa,,unknown,unknown
-IQUITOS,visa,,unknown,unknown
-ATICO,visa,,unknown,unknown
-CHALA,visa,,unknown,unknown
-LEONCIO PRADO,visa,,unknown,unknown
-AGUAS VERDES,visa,,unknown,unknown
-TUMBES,visa,,unknown,unknown
-ZARUMILLA,visa,,unknown,unknown
-Islay,western_union,,unknown,FIN CONFIANZA AG COCACHACRA
-Arequipa,western_union,,unknown,GREYES J NET
-Camana,western_union,,unknown,CAJA LOS ANDES AG CAMANA
-Chivay,western_union,,unknown,CAJA LOS ANDES AG CHIVAY
-Caylloma,western_union,,unknown,GW CAJA TRUJILLO AG GCR PEDREGAL
-Castilla,western_union,,unknown,FINANCIERA CONFIANZA AG CORIRE
-Chuquibamba,western_union,,unknown,CAJA LOS ANDES EOB CHUQUIBAMBA
-Condesuyos,western_union,,unknown,FIN CONFIANZA AG CHUQUIBAMBA
-Cerro Colorado,western_union,,unknown,CMAC HUANCAYO AG  CIUDAD MUNICIPAL AQP
-Miraflores,western_union,,unknown,CMAC HUANCAYO AG  MIRAFLORES   AREQUIPA
-Alto Selva Alegre,western_union,,unknown,PREPAGO  MINIMARKET CHOQUE
-Jose Luis Bustamante Y Rivero,western_union,,unknown,CMAC HUANCAYO AG  J L  BUSTAMANTE Y RIV
-La Joya,western_union,,unknown,CAJA LOS ANDES AG LA JOYA
+Arequipa,adidas,"=""00055""","adidas Store Arequipa, Mall Aventura"
+Arequipa,audi,"=""4017""",Audi Arequipa
+Arequipa,mercedes_benz,"=""-""",DIVEIMPORT S.A.
+Arequipa,nissan_europe,"=""54""",INCAMOTORS MALL AVENTURA PLAZA AREQUIPA
+Camaná,nissan_europe,"=""4450""",AUTOMOTRIZ RAPIDO VIP
+PAUCARPATA,visa,unknown,unknown
+AREQUIPA,visa,"=""P54""",unknown
+MARIANO MELGAR,visa,unknown,unknown
+MIRAFLORES,visa,unknown,unknown
+ALTO SELVA ALEGRE,visa,unknown,unknown
+JOSÉ LUIS BUSTAMANTE Y RIVERO,visa,unknown,unknown
+SELVA ALEGRE,visa,unknown,unknown
+CHIVAY,visa,unknown,unknown
+SOCABAYA,visa,unknown,unknown
+JOSE LUIS BUSTAMANTE Y RIVERO,visa,unknown,unknown
+CAYMA,visa,unknown,unknown
+YANAHUARA,visa,unknown,unknown
+CERCADO,visa,unknown,unknown
+JACOBO HUNTER,visa,unknown,unknown
+CERRO COLORADO,visa,unknown,unknown
+YURA,visa,unknown,unknown
+COCACHACRA,visa,unknown,unknown
+LA JOYA,visa,unknown,unknown
+MOLLENDO,visa,unknown,unknown
+MAJES,visa,unknown,unknown
+URACA,visa,unknown,unknown
+CAMANÁ,visa,unknown,unknown
+COTAHUASI,visa,unknown,unknown
+IQUITOS,visa,"=""160501""",unknown
+ATICO,visa,unknown,unknown
+CHALA,visa,unknown,unknown
+LEONCIO PRADO,visa,"=""100601""",unknown
+AGUAS VERDES,visa,unknown,unknown
+TUMBES,visa,unknown,unknown
+ZARUMILLA,visa,"=""240301""",unknown
+Islay,western_union,"=""04410""",FIN CONFIANZA AG COCACHACRA
+Arequipa,western_union,unknown,GREYES J NET
+Camana,western_union,"=""04450""",CAJA LOS ANDES AG CAMANA
+Chivay,western_union,"=""04145""",CAJA LOS ANDES AG CHIVAY
+Caylloma,western_union,"=""04110""",GW CAJA TRUJILLO AG GCR PEDREGAL
+Castilla,western_union,"=""20002""",FINANCIERA CONFIANZA AG CORIRE
+Chuquibamba,western_union,"=""01470""",CAJA LOS ANDES EOB CHUQUIBAMBA
+Condesuyos,western_union,unknown,FIN CONFIANZA AG CHUQUIBAMBA
+Cerro Colorado,western_union,unknown,CMAC HUANCAYO AG  CIUDAD MUNICIPAL AQP
+Miraflores,western_union,"=""10680""",CMAC HUANCAYO AG  MIRAFLORES   AREQUIPA
+Alto Selva Alegre,western_union,"=""04003""",PREPAGO  MINIMARKET CHOQUE
+Jose Luis Bustamante Y Rivero,western_union,unknown,CMAC HUANCAYO AG  J L  BUSTAMANTE Y RIV
+La Joya,western_union,"=""04405""",CAJA LOS ANDES AG LA JOYA

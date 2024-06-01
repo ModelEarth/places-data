@@ -1,42 +1,42 @@
 City,Place Name,Zipcode,Name
-ULCINJ,visa,,unknown,unknown
-BAR,visa,,unknown,unknown
-PETROVAC,visa,,unknown,unknown
-BUDVA,visa,,unknown,unknown
-TIVAT,visa,,unknown,unknown
-IGALO,visa,,unknown,unknown
-HERCEG NOVI,visa,,unknown,unknown
-KOTOR,visa,,unknown,unknown
-BIJELA,visa,,unknown,unknown
-CETINJE,visa,,unknown,unknown
-PODGORICA,visa,,unknown,unknown
-DANILOVGRAD,visa,,unknown,unknown
-NIKSIC,visa,,unknown,unknown
-ROZAJE,visa,,unknown,unknown
-GUSINJE,visa,,unknown,unknown
-PLAV,visa,,unknown,unknown
-ANDRIJEVICA,visa,,unknown,unknown
-PLUZINE,visa,,unknown,unknown
-BERANE,visa,,unknown,unknown
-MOJKOVAC,visa,,unknown,unknown
-ZABLJAK,visa,,unknown,unknown
-BIJELO POLJE,visa,,unknown,unknown
-PLJEVLJA,visa,,unknown,unknown
-Tivat,western_union,,unknown,POSTA CRNE GORE AD PODGORICA
-Herceg Novi,western_union,,unknown,TOBACCO S PRESS
-Niksic,western_union,,unknown,TOBACCO S PRESS
-Podi,western_union,,unknown,POSTA CRNE GORE AD PODGORICA
-Igalo,western_union,,unknown,TOBACCO S PRESS
-Rasovo,western_union,,unknown,POSTA CRNE GORE AD PODGORICA
-Bijelo Polje,western_union,,unknown,POSTA CRNE GORE AD PODGORICA
-Kolasin,western_union,,unknown,POSTA CRNE GORE AD PODGORICA
-Plav,western_union,,unknown,FINVEST GROUP DOO
-Kotor,western_union,,unknown,TOBACCO S PRESS
-Podgorica,western_union,,unknown,PRVA BANKA CRNE GORE AD
-Cetinje,western_union,,unknown,TOBACCO S PRESS
-Radanovici,western_union,,unknown,POSTA CRNE GORE AD PODGORICA
-Tuzi,western_union,,unknown,TOBACCO S PRESS
-Budva,western_union,,unknown,POSTA CRNE GORE AD PODGORICA
-Bar,western_union,,unknown,POSTA CRNE GORE AD PODGORICA
-Sutomore,western_union,,unknown,TOBACCO S PRESS
-Ulcinj,western_union,,unknown,POSTA CRNE GORE AD PODGORICA
+ULCINJ,visa,"=""85360""",unknown
+BAR,visa,"=""85000""",unknown
+PETROVAC,visa,"=""85300""",unknown
+BUDVA,visa,"=""85310""",unknown
+TIVAT,visa,"=""85320""",unknown
+IGALO,visa,"=""85347""",unknown
+HERCEG NOVI,visa,"=""84220""",unknown
+KOTOR,visa,"=""85330""",unknown
+BIJELA,visa,"=""85343""",unknown
+CETINJE,visa,"=""81250""",unknown
+PODGORICA,visa,"=""81000""",unknown
+DANILOVGRAD,visa,"=""81410""",unknown
+NIKSIC,visa,"=""81400""",unknown
+ROZAJE,visa,"=""84310""",unknown
+GUSINJE,visa,"=""84326""",unknown
+PLAV,visa,"=""84326""",unknown
+ANDRIJEVICA,visa,"=""84320""",unknown
+PLUZINE,visa,"=""81400""",unknown
+BERANE,visa,"=""84300""",unknown
+MOJKOVAC,visa,"=""84205""",unknown
+ZABLJAK,visa,"=""84220""",unknown
+BIJELO POLJE,visa,"=""84000""",unknown
+PLJEVLJA,visa,"=""84210""",unknown
+Tivat,western_union,unknown,POSTA CRNE GORE AD PODGORICA
+Herceg Novi,western_union,unknown,TOBACCO S PRESS
+Niksic,western_union,unknown,TOBACCO S PRESS
+Podi,western_union,unknown,POSTA CRNE GORE AD PODGORICA
+Igalo,western_union,unknown,TOBACCO S PRESS
+Rasovo,western_union,unknown,POSTA CRNE GORE AD PODGORICA
+Bijelo Polje,western_union,unknown,POSTA CRNE GORE AD PODGORICA
+Kolasin,western_union,unknown,POSTA CRNE GORE AD PODGORICA
+Plav,western_union,unknown,FINVEST GROUP DOO
+Kotor,western_union,unknown,TOBACCO S PRESS
+Podgorica,western_union,"=""81000""",PRVA BANKA CRNE GORE AD
+Cetinje,western_union,unknown,TOBACCO S PRESS
+Radanovici,western_union,unknown,POSTA CRNE GORE AD PODGORICA
+Tuzi,western_union,unknown,TOBACCO S PRESS
+Budva,western_union,"=""85313""",POSTA CRNE GORE AD PODGORICA
+Bar,western_union,"=""85352""",POSTA CRNE GORE AD PODGORICA
+Sutomore,western_union,unknown,TOBACCO S PRESS
+Ulcinj,western_union,unknown,POSTA CRNE GORE AD PODGORICA

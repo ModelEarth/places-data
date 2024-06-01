@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-TR475610,adidas,"adidas Store Istanbul, Akasya AVM",,İstanbul,34,,TR,+90 216 290 52 91,https://www.adidas.co.uk/storefront/TR475610-i̇stanbul-cecen-sokagi-acibadem-akasya-avm-540-541-adidas-store-istanbul-akasya-avm,,Adidas,Q3895
-R588,apple,Apple Akasya,,Üsküdar İstanbul,İstanbul,,TR,+90 216 250 71 00,https://www.apple.com/tr/retail/akasya,Mo-Su 10:00-22:00,Apple,Q421253
-TR010,longchamp,Longchamp Akasya,,ISTANBUL,34,,TR,+90 216 504 22 16,,,Longchamp,Q1869471
-location-9368,sbarro,AKASYA AVM,HAYDARPAŞA YÖNÜ 4. KM ÇEÇEN SOKAK ACIBADEM ÜSKÜDAR,Istanbul,Istanbul,,TR,,https://sbarro.com/locations/not_set/istanbul/akasya-avm/,,Sbarro,Q2589409
-P5730,vans,Vans Akasya Mall - Istanbul,,Istanbul,Istanbul,,TR,+90 216 504 07 40,https://www.vans.com/en-us/stores/istanbul/istanbul/p5730,Mo-Su 10:00-22:00,Vans,Q1135366
+TR475610,adidas,"adidas Store Istanbul, Akasya AVM",,İstanbul,34,34660,TR,+90 216 290 52 91,https://www.adidas.co.uk/storefront/TR475610-i̇stanbul-cecen-sokagi-acibadem-akasya-avm-540-541-adidas-store-istanbul-akasya-avm,,Adidas,Q3895
+R588,apple,Apple Akasya,,Üsküdar İstanbul,İstanbul,34660,TR,+90 216 250 71 00,https://www.apple.com/tr/retail/akasya,Mo-Su 10:00-22:00,Apple,Q421253
+TR010,longchamp,Longchamp Akasya,,ISTANBUL,34,34660,TR,+90 216 504 22 16,,,Longchamp,Q1869471
+location-9368,sbarro,AKASYA AVM,HAYDARPAŞA YÖNÜ 4. KM ÇEÇEN SOKAK ACIBADEM ÜSKÜDAR,Istanbul,Istanbul,34660,TR,,https://sbarro.com/locations/not_set/istanbul/akasya-avm/,,Sbarro,Q2589409
+P5730,vans,Vans Akasya Mall - Istanbul,,Istanbul,Istanbul,34660,TR,+90 216 504 07 40,https://www.vans.com/en-us/stores/istanbul/istanbul/p5730,Mo-Su 10:00-22:00,Vans,Q1135366

@@ -1,20 +1,28 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-4772,anytime_fitness,Anytime Fitness,,Stockdale,TX,,US,+1 830-996-1006,https://www.anytimefitness.com/gyms/4772/stockdale-tx-78160/,,Anytime Fitness,Q4778364
-192861,bluerhino,Brahma Express (Brahma Stores Inc),,Stockdale,TX,,US,+1 830-996-9600,,,Blue Rhino,Q65681213
-237989,bluerhino,Circle K #2741078,,Stockdale,TX,,US,+1 830-996-1050,,,Blue Rhino,Q65681213
-213096,chevron,Chevron Station #213096,703 STATE HWY 123 S,STOCKDALE,TX,,US,+1 830-996-0005,,,Chevron,Q319642
-7426,dollar_general,Dollar General,,Stockdale,TX,,US,+1 210-742-7964,https://www.dollargeneral.com/store-directory/tx/stockdale/7426,Mo-Su 08:00-22:00,Dollar General,Q145168
-33613,family_dollar_us,FAMILY DOLLAR #13613,,Stockdale,TX,,US,+1 830-572-5581,https://www.familydollar.com/locations/tx/stockdale/33613/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
-https://local.fedex.com/#25234597,fedex,,,Stockdale,TX,,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/stockdale/svzaa,,FedEx,Q459477
-58107,little_free_library,Nikkii Myrick #58107 Stockdale TX,,Stockdale,TX,,US,,,,Little Free Library,Q6650101
-1383611,usps,STOCKDALE,,STOCKDALE,TX,,US,+1 830-996-3931,,"Mo-Fr 08:30-12:00,13:00-16:30",United States Postal Service,Q668687
-7816000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,102 W SALMON ST,STOCKDALE,TX,,US,,,,United States Postal Service,Q668687
-7816000006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,102 W SALMON ST,STOCKDALE,TX,,US,,,,United States Postal Service,Q668687
-7816000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,102 W SALMON ST,STOCKDALE,TX,,US,,,,United States Postal Service,Q668687
-,visa,,,STOCKDALE,TX,,US,,,,,
-,visa,,,STOCKDALE,TX,,US,,,,,
-,visa,,,STOCKDALE,TX,,US,,,,,
-,visa,,,STOCKDALE,TX,,US,,,,,
-,visa,,,STOCKDALE,TX,,US,,,,,
-,visa,,,STOCKDALE,TX,,US,,,,,
-,visa,,,STOCKDALE,TX,,US,,,,,
+4772,anytime_fitness,Anytime Fitness,,Stockdale,TX,78160,US,+1 830-996-1006,https://www.anytimefitness.com/gyms/4772/stockdale-tx-78160/,,Anytime Fitness,Q4778364
+192861,bluerhino,Brahma Express (Brahma Stores Inc),,Stockdale,TX,78160,US,+1 830-996-9600,,,Blue Rhino,Q65681213
+237989,bluerhino,Circle K #2741078,,Stockdale,TX,78160,US,+1 830-996-1050,,,Blue Rhino,Q65681213
+213096,chevron,Chevron Station #213096,703 STATE HWY 123 S,STOCKDALE,TX,78160,US,+1 830-996-0005,,,Chevron,Q319642
+d67cd2c7-4fdb-4f37-90c8-20af29c68349,dairy_queen_us,701 State Highway 123 S,,Stockdale,TX,78160,US,+1 830-996-3840,https://www.dairyqueen.com/locations/tx/stockdale/701-state-highway-123-s/4762,,DQ Grill & Chill,Q1141226
+7426,dollar_general,Dollar General,,Stockdale,TX,78160,US,+1 210-742-7964,https://www.dollargeneral.com/store-directory/tx/stockdale/7426,Mo-Su 08:00-22:00,Dollar General,Q145168
+200310076,exxonmobil,BRAHAM EXPRESS,,STOCKDALE,TX,78160,US,+1 830-996-9600,https://www.exxon.com/en/find-station/exxon-stockdale-tx-brahamexpress-200310076,24/7,Exxon,Q109675651
+33613,family_dollar_us,FAMILY DOLLAR #13613,,Stockdale,TX,78160,US,+1 830-572-5581,https://www.familydollar.com/locations/tx/stockdale/33613/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
+https://local.fedex.com/#25234597,fedex,,,Stockdale,TX,78160,US,+1 800-463-3339,https://local.fedex.com/en-us/tx/stockdale/svzaa,,FedEx,Q459477
+58107,little_free_library,Nikkii Myrick #58107 Stockdale TX,,Stockdale,TX,78160,US,,,,Little Free Library,Q6650101
+10003911,shell,1000 STATE HIGHWAY 123 S,,STOCKDALE,TX,78160,US,+1 830-996-0012,https://find.shell.com/us/fuel/10003911-1000-state-highway-123-s,24/7,Shell,Q110716465
+1383611,usps,STOCKDALE,,STOCKDALE,TX,78160,US,+1 830-996-3931,,"Mo-Fr 08:30-12:00,13:00-16:30",United States Postal Service,Q668687
+7816000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,102 W SALMON ST,STOCKDALE,TX,78160,US,,,,United States Postal Service,Q668687
+7816000006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,102 W SALMON ST,STOCKDALE,TX,78160,US,,,,United States Postal Service,Q668687
+7816000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,102 W SALMON ST,STOCKDALE,TX,78160,US,,,,United States Postal Service,Q668687
+0000013549,valero,Pruski's Service Station,,Stockdale,TX,78160,US,+1 830-745-2626,https://locations.valero.com/en-us/LocationDetails/Index/8844-STATE-HIGHWAY-123-S/0000013549,,Valero,Q1283291
+0000025280,valero,VALERO 2741078,,STOCKDALE,TX,78160,US,,https://locations.valero.com/en-us/LocationDetails/Index/1003-HWY-123/0000025280,24/7,Valero,Q1283291
+,visa,,,STOCKDALE,TX,78160,US,,,,,
+,visa,,,STOCKDALE,TX,78160,US,,,,,
+,visa,,,STOCKDALE,TX,78160,US,,,,,
+,visa,,,STOCKDALE,TX,78160,US,,,,,
+,visa,,,STOCKDALE,TX,78160,US,,,,,
+,visa,,,STOCKDALE,TX,78160,US,,,,,
+,visa,,,STOCKDALE,TX,78160,US,,,,,
+,visa,,,STOCKDALE,TX,78160,US,,,,,
+,visa,,,STOCKDALE,TX,78160,US,,,,,
+de64080d126f60882215f25392e513de,western_union,DOLLAR GENERAL #7426,,Stockdale,TX,78160,US,+1 210-742-7964,https://location.westernunion.com/us/tx/stockdale/de64080d126f60882215f25392e513de,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

@@ -1,63 +1,63 @@
 City,Place Name,Zipcode,Name
-Saint Christophe,arcaplanet_it,,unknown,Arcaplanet
-SAINT VINCENT,carrefour_it,,unknown,Carrefour Express Via E. Chanoux 11 - SAINT VINCENT (AO)
-CHARVENSOD,carrefour_it,,unknown,Carrefour Express frazione Pont Suaz 53 - CHARVENSOD (AO)
-POLLEIN,carrefour_it,,unknown,"Carrefour Iper L'ILE-DES-LAPINS, 22 - POLLEIN (AO)"
-AOSTA,carrefour_it,,unknown,Carrefour Express Via Monte Emilius 11 - AOSTA (AO)
-SAINT CHRISTOPHE,carrefour_it,,unknown,Carrefour Market Rue Grand Chemin n.132 - Localita Le Grand Chemin - SAINT CHRISTOPHE (AO)
-COURMAYEUR,carrefour_it,,unknown,Carrefour Express STRADA LARZEY ENTREVES - COURMAYEUR (AO)
-NUS,carrefour_it,,unknown,Carrefour Express Via Circonvallazione Sud 39 - NUS (AO)
-CHATILLON,carrefour_it,,unknown,Carrefour Express VIA CHANOUX 180 - CHATILLON (AO)
-ETROUBLES,carrefour_it,,unknown,Carrefour Express Rue Chevrieres n°1 - ETROUBLES (AO)
-BRUSSON,carrefour_it,,unknown,Carrefour Express Via Rue Fontaine n°2 - BRUSSON (AO)
-VALPELLINE,carrefour_it,,unknown,Carrefour Express Località la Fabbrica 4 - VALPELLINE (AO)
-unknown,conad_it,VIA NAZIONALE 6 11026 PONT-SAINT-MARTIN,unknown,Conad
-unknown,conad_it,LOCALITA' ARENSOD 27 11010 SARRE,unknown,unknown
-unknown,conad_it,VIA CIRCONVALLAZIONE 126 11029 VERRES,unknown,Conad
-unknown,conad_it,FRAZIONE CONDEMINE 84 11010 SARRE,unknown,Conad
-unknown,conad_it,LOCALITA' LES ILES (Loc. Aeroporto) 10 11020 SAINT CHRISTOPHE,unknown,Conad
-unknown,conad_it,LOCALITA' PEROLLE 21 11024 CHATILLON,unknown,Conad
-Aosta,gamestop_it,,unknown,AOSTA
-Aosta,giunti_al_punto_it,Via Jean Baptiste De Tillier 52 11100 Aosta AO,unknown,Libreria Giunti al Punto Aosta
-VERRES,q8_italia,,unknown,Q8
-PONT SAINT MARTIN,q8_italia,,unknown,Q8
-HONE,q8_italia,,unknown,Q8
-ANTEY SAINT'ANDRE,q8_italia,,unknown,Q8
-AOSTA,q8_italia,,unknown,Q8 Easy
-QUART,q8_italia,,unknown,Q8
-AYMAVILLES,q8_italia,,unknown,Q8
-COURMAYEUR,the_north_face_eu,,unknown,The North Face Store COURMAYEUR
-SAINT VINCENT,visa,,unknown,unknown
-CHATILLON,visa,,unknown,unknown
-AOSTA,visa,,unknown,unknown
-CANICATTI',visa,,unknown,unknown
-MILAZZO,visa,,unknown,unknown
-ALPIGNANO,visa,,unknown,unknown
-VOLPIANO,visa,,unknown,unknown
-COGNE,visa,,unknown,unknown
-PONT-SAINT-MARTIN,visa,,unknown,unknown
-CHAMPORCHER,visa,,unknown,unknown
-DONNAS,visa,,unknown,unknown
-PONT SAINT MARTIN,visa,,unknown,unknown
-LA THUILE,visa,,unknown,unknown
-INTROD,visa,,unknown,unknown
-VILLENEUVE,visa,,unknown,unknown
-SARRE,visa,,unknown,unknown
-VERRES,visa,,unknown,unknown
-MORGEX,visa,,unknown,unknown
-COURMAYEUR,visa,,unknown,unknown
-CHALLAND-SAINT-VICTOR,visa,,unknown,unknown
-GABY,visa,,unknown,unknown
-NUS,visa,,unknown,unknown
-GIGNOD,visa,,unknown,unknown
-SAINT-VINCENT,visa,,unknown,unknown
-ALLEIN,visa,,unknown,unknown
-BRUSSON,visa,,unknown,unknown
-GRESSONEY-SAINT-JEAN,visa,,unknown,unknown
-OYACE,visa,,unknown,unknown
-CHAMPOLUC,visa,,unknown,unknown
-AYAS,visa,,unknown,unknown
-VALTOURNENCHE,visa,,unknown,unknown
-REZZATO,visa,,unknown,unknown
-BREUIL-CERVINIA,visa,,unknown,unknown
-BREUIL CERVINIA,visa,,unknown,unknown
+Saint Christophe,arcaplanet_it,"=""11020""",Arcaplanet
+SAINT VINCENT,carrefour_it,"=""11027""",Carrefour Express Via E. Chanoux 11 - SAINT VINCENT (AO)
+CHARVENSOD,carrefour_it,"=""11020""",Carrefour Express frazione Pont Suaz 53 - CHARVENSOD (AO)
+POLLEIN,carrefour_it,"=""11020""","Carrefour Iper L'ILE-DES-LAPINS, 22 - POLLEIN (AO)"
+AOSTA,carrefour_it,"=""11100""",Carrefour Express Via Monte Emilius 11 - AOSTA (AO)
+SAINT CHRISTOPHE,carrefour_it,"=""11020""",Carrefour Market Rue Grand Chemin n.132 - Localita Le Grand Chemin - SAINT CHRISTOPHE (AO)
+COURMAYEUR,carrefour_it,"=""11013""",Carrefour Express STRADA LARZEY ENTREVES - COURMAYEUR (AO)
+NUS,carrefour_it,"=""11020""",Carrefour Express Via Circonvallazione Sud 39 - NUS (AO)
+CHATILLON,carrefour_it,"=""11024""",Carrefour Express VIA CHANOUX 180 - CHATILLON (AO)
+ETROUBLES,carrefour_it,"=""11014""",Carrefour Express Rue Chevrieres n°1 - ETROUBLES (AO)
+BRUSSON,carrefour_it,"=""11022""",Carrefour Express Via Rue Fontaine n°2 - BRUSSON (AO)
+VALPELLINE,carrefour_it,"=""11010""",Carrefour Express Località la Fabbrica 4 - VALPELLINE (AO)
+unknown,conad_it,"=""11026""",Conad
+unknown,conad_it,"=""11010""",unknown
+unknown,conad_it,"=""11029""",Conad
+unknown,conad_it,"=""11010""",Conad
+unknown,conad_it,"=""11020""",Conad
+unknown,conad_it,"=""11024""",Conad
+Aosta,gamestop_it,"=""11020""",AOSTA
+Aosta,giunti_al_punto_it,"=""11100""",Libreria Giunti al Punto Aosta
+VERRES,q8_italia,"=""11029""",Q8
+PONT SAINT MARTIN,q8_italia,"=""11026""",Q8
+HONE,q8_italia,"=""11020""",Q8
+ANTEY SAINT'ANDRE,q8_italia,"=""11020""",Q8
+AOSTA,q8_italia,"=""11100""",Q8 Easy
+QUART,q8_italia,"=""11020""",Q8
+AYMAVILLES,q8_italia,"=""11010""",Q8
+COURMAYEUR,the_north_face_eu,"=""11013""",The North Face Store COURMAYEUR
+SAINT VINCENT,visa,"=""11027""",unknown
+CHATILLON,visa,"=""11024""",unknown
+AOSTA,visa,"=""11100""",unknown
+CANICATTI',visa,"=""92024""",unknown
+MILAZZO,visa,"=""98057""",unknown
+ALPIGNANO,visa,"=""10091""",unknown
+VOLPIANO,visa,"=""10088""",unknown
+COGNE,visa,"=""11012""",unknown
+PONT-SAINT-MARTIN,visa,"=""11026""",unknown
+CHAMPORCHER,visa,"=""11020""",unknown
+DONNAS,visa,"=""11025""",unknown
+PONT SAINT MARTIN,visa,"=""11026""",unknown
+LA THUILE,visa,"=""11016""",unknown
+INTROD,visa,"=""11010""",unknown
+VILLENEUVE,visa,"=""11018""",unknown
+SARRE,visa,"=""11010""",unknown
+VERRES,visa,"=""11029""",unknown
+MORGEX,visa,"=""11017""",unknown
+COURMAYEUR,visa,"=""11013""",unknown
+CHALLAND-SAINT-VICTOR,visa,"=""11020""",unknown
+GABY,visa,"=""11020""",unknown
+NUS,visa,"=""11020""",unknown
+GIGNOD,visa,"=""11010""",unknown
+SAINT-VINCENT,visa,"=""11028""",unknown
+ALLEIN,visa,"=""11010""",unknown
+BRUSSON,visa,"=""11022""",unknown
+GRESSONEY-SAINT-JEAN,visa,"=""11020""",unknown
+OYACE,visa,"=""11010""",unknown
+CHAMPOLUC,visa,"=""11020""",unknown
+AYAS,visa,"=""11020""",unknown
+VALTOURNENCHE,visa,"=""11028""",unknown
+REZZATO,visa,"=""25086""",unknown
+BREUIL-CERVINIA,visa,"=""11028""",unknown
+BREUIL CERVINIA,visa,"=""11021""",unknown

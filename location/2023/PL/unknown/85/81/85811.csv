@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1411,biedronka_pl,Biedronka,,Bydgoszcz,,,PL,,"https://www.biedronka.pl/pl/shop,id,1411",Mo-Sa 06:00-23:00,Biedronka,Q857182
-RCNN0CG6,millennium_bank_pl,RCNN0CG6,,Bydgoszcz,,,PL,,,,Bank Millennium,Q4855947
-,visa,,,BYDGOSZCZ,,,PL,,,,,
-,visa,,,BYDGOSZCZ,,,PL,,,,,
+1411,biedronka_pl,Biedronka,,Bydgoszcz,,85811,PL,,"https://www.biedronka.pl/pl/shop,id,1411",Mo-Sa 06:00-23:00,Biedronka,Q857182
+RCNN0CG6,millennium_bank_pl,RCNN0CG6,,Bydgoszcz,,85811,PL,,,,Bank Millennium,Q4855947
+,visa,,,BYDGOSZCZ,,85811,PL,,,,,
+,visa,,,BYDGOSZCZ,,85811,PL,,,,,

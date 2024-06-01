@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-41010224,moneygram,POSTE ITALIANE,,MEL,,,IT,+39 0437 559511,,Mo-Fr 08:20-13:35; Sa 08:20-12:35; Su 00:00-24:00,MoneyGram,Q1944412
-41009837,moneygram,POSTE ITALIANE,,VILLA DI VILLA,,,IT,+39 0437 748002,,Mo-Fr 08:20-13:45; Sa 08:20-12:45; Su 00:00-24:00,MoneyGram,Q1944412
-,visa,,,MEL,,,IT,,,,,
-,visa,,,MEL,,,IT,,,,,
-,visa,,,MEL,,,IT,,,,,
-,visa,,,MEL,,,IT,,,,,
+41010224,moneygram,POSTE ITALIANE,,MEL,,32026,IT,+39 0437 559511,,Mo-Fr 08:20-13:35; Sa 08:20-12:35; Su 00:00-24:00,MoneyGram,Q1944412
+41009837,moneygram,POSTE ITALIANE,,VILLA DI VILLA,,32026,IT,+39 0437 748002,,Mo-Fr 08:20-13:45; Sa 08:20-12:45; Su 00:00-24:00,MoneyGram,Q1944412
+,visa,,,MEL,,32026,IT,,,,,
+,visa,,,MEL,,32026,IT,,,,,
+,visa,,,MEL,,32026,IT,,,,,
+,visa,,,MEL,,32026,IT,,,,,

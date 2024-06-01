@@ -1,86 +1,86 @@
 City,Place Name,Zipcode,Name
-Aracajú,audi,Av. Presidente Tancredo Neves 1254 49025-620 Aracajú,unknown,AC Aracaju
-Natal,avis,,unknown,Avis Brazil Natal Airport
-Aracaju,avis,,unknown,Avis Brazil Aracaju Airport
-ARACAJU,mercedes_benz,,unknown,MARDISA AUTOMÓVEIS LTDA
-Aracaju,nissan_europe,,unknown,SANVEL ARACAJU
-Nossa Senhora do Socorro,pague_menos_br,,unknown,Pague Menos
-Aracaju,pague_menos_br,,unknown,Pague Menos
-Lagarto,pague_menos_br,,unknown,Pague Menos
-Nossa Senhora da Glória,pague_menos_br,,unknown,Pague Menos
-Estância,pague_menos_br,,unknown,Pague Menos
-Barra dos Coqueiros,pague_menos_br,,unknown,Pague Menos
-Itabaiana,pague_menos_br,,unknown,Pague Menos
-UMBAUBA,shell,,unknown,POSTO SAO JOAO LTDA
-ITABAIANINHA,shell,,unknown,AUTO POSTO SEU BRANCO LTDA
-SIMAO DIAS,shell,,unknown,ROCHA E SOUZA LTDA
-ITABAIANA,shell,,unknown,MEGA POSTO IRMAOS CORAGEM LTDA
-SIRIRI,shell,,unknown,AUTO POSTO TEIXEIRA LTDA
-AREIA BRANCA,shell,,unknown,AUTO POSTO MENDONCA LTDA
-ESTANCIA,shell,,unknown,AUTO POSTO CENTRO LTDA EPP
-SAO CRISTOVAO,shell,,unknown,N A & CIA LTDA
-ARACAJU,shell,,unknown,A C POSTO DE COMBUSTIVEIS LTDA
-LAGARTO,shell,,unknown,LIMA AUTO POSTO NS SRA DA PIEDADE
-NOSSA SENHORA DO SOCORRO,shell,,unknown,A C DERIVADOS DE PETROLEO LTDA
-MARUIM,shell,,unknown,COMERCIO DE PETROLEO R S SILVA LTDA
-BREJO GRANDE,visa,,unknown,unknown
-ILHA DAS FLORES,visa,,unknown,unknown
-NEOPOLIS,visa,,unknown,unknown
-JAPOATA,visa,,unknown,unknown
-PROPRIA,visa,,unknown,unknown
-CEDRO DE SAO JOAO,visa,,unknown,unknown
-MALHADA DOS BOIS,visa,,unknown,unknown
-MURIBECA,visa,,unknown,unknown
-NOSSA SENHORA DE LOURDES,visa,,unknown,unknown
-JAPARATUBA,visa,,unknown,unknown
-AQUIDABA,visa,,unknown,unknown
-CARMOPOLIS,visa,,unknown,unknown
-GENERAL MAYNARD,visa,,unknown,unknown
-CAPELA,visa,,unknown,unknown
-BARRA DOS COQUEIROS,visa,,unknown,unknown
-ROSARIO DO CATETE,visa,,unknown,unknown
-GARARU,visa,,unknown,unknown
-PORTO DA FOLHA,visa,,unknown,unknown
-NOSSA SENHORA DO SOCORRO,visa,,unknown,unknown
-ARACAJU,visa,,unknown,unknown
-SAO CRISTOVAO,visa,,unknown,unknown
-N SENHORA SOCORRO,visa,,unknown,unknown
-NOSSA SENHORA DAS DORES,visa,,unknown,unknown
-SANTA ROSA DE LIMA,visa,,unknown,unknown
-LARANJEIRAS,visa,,unknown,unknown
-RIACHUELO,visa,,unknown,unknown
-FEIRA NOVA,visa,,unknown,unknown
-ESTANCIA,visa,,unknown,unknown
-NOSSA SENHORA DA GLORIA,visa,,unknown,unknown
-SAO MIGUEL DO ALEIXO,visa,,unknown,unknown
-MOITA BONITA,visa,,unknown,unknown
-AREIA BRANCA,visa,,unknown,unknown
-ITAPORANGA D AJUDA,visa,,unknown,unknown
-ITAPORANGA D'AJUDA,visa,,unknown,unknown
-RIBEIROPOLIS,visa,,unknown,unknown
-MONTE ALEGRE DE SERGIPE,visa,,unknown,unknown
-ITABAIANA,visa,,unknown,unknown
-POCO REDONDO,visa,,unknown,unknown
-PACATUBA,visa,,unknown,unknown
-FREI PAULO,visa,,unknown,unknown
-CAMPO DO BRITO,visa,,unknown,unknown
-CANINDE DE SAO FRANCISCO,visa,,unknown,unknown
-SALGADO,visa,,unknown,unknown
-LAGARTO,visa,,unknown,unknown
-SAO DOMINGOS,visa,,unknown,unknown
-SANTA LUZIA DO ITANHY,visa,,unknown,unknown
-CARIRA,visa,,unknown,unknown
-PINHAO,visa,,unknown,unknown
-INDIAROBA,visa,,unknown,unknown
-BOQUIM,visa,,unknown,unknown
-ARAUA,visa,,unknown,unknown
-PEDRINHAS,visa,,unknown,unknown
-RIACHAO DO DANTAS,visa,,unknown,unknown
-SIMAO DIAS,visa,,unknown,unknown
-UMBAUBA,visa,,unknown,unknown
-ITABAIANINHA,visa,,unknown,unknown
-CRISTINAPOLIS,visa,,unknown,unknown
-TOMAR DO GERU,visa,,unknown,unknown
-TOBIAS BARRETO,visa,,unknown,unknown
-POCO VERDE,visa,,unknown,unknown
-Aracaju,western_union,,unknown,LOJA ARACAJU
+Aracajú,audi,"=""49025-620""",AC Aracaju
+Natal,avis,"=""59292462""",Avis Brazil Natal Airport
+Aracaju,avis,"=""49037580""",Avis Brazil Aracaju Airport
+ARACAJU,mercedes_benz,"=""49095-000""",MARDISA AUTOMÓVEIS LTDA
+Aracaju,nissan_europe,"=""49025-620""",SANVEL ARACAJU
+Nossa Senhora do Socorro,pague_menos_br,"=""49010000""",Pague Menos
+Aracaju,pague_menos_br,"=""49010540""",Pague Menos
+Lagarto,pague_menos_br,"=""49400000""",Pague Menos
+Nossa Senhora da Glória,pague_menos_br,"=""49680000""",Pague Menos
+Estância,pague_menos_br,"=""49200000""",Pague Menos
+Barra dos Coqueiros,pague_menos_br,"=""49140000""",Pague Menos
+Itabaiana,pague_menos_br,"=""49500000""",Pague Menos
+UMBAUBA,shell,unknown,POSTO SAO JOAO LTDA
+ITABAIANINHA,shell,unknown,AUTO POSTO SEU BRANCO LTDA
+SIMAO DIAS,shell,unknown,ROCHA E SOUZA LTDA
+ITABAIANA,shell,unknown,MEGA POSTO IRMAOS CORAGEM LTDA
+SIRIRI,shell,unknown,AUTO POSTO TEIXEIRA LTDA
+AREIA BRANCA,shell,unknown,AUTO POSTO MENDONCA LTDA
+ESTANCIA,shell,unknown,AUTO POSTO CENTRO LTDA EPP
+SAO CRISTOVAO,shell,unknown,N A & CIA LTDA
+ARACAJU,shell,unknown,A C POSTO DE COMBUSTIVEIS LTDA
+LAGARTO,shell,unknown,LIMA AUTO POSTO NS SRA DA PIEDADE
+NOSSA SENHORA DO SOCORRO,shell,unknown,A C DERIVADOS DE PETROLEO LTDA
+MARUIM,shell,unknown,COMERCIO DE PETROLEO R S SILVA LTDA
+BREJO GRANDE,visa,"=""49995-000""",unknown
+ILHA DAS FLORES,visa,"=""49990000""",unknown
+NEOPOLIS,visa,"=""49980000""",unknown
+JAPOATA,visa,"=""49950000""",unknown
+PROPRIA,visa,"=""49900000""",unknown
+CEDRO DE SAO JOAO,visa,"=""49930000""",unknown
+MALHADA DOS BOIS,visa,"=""49940000""",unknown
+MURIBECA,visa,"=""49780000""",unknown
+NOSSA SENHORA DE LOURDES,visa,"=""49890-000""",unknown
+JAPARATUBA,visa,"=""49960000""",unknown
+AQUIDABA,visa,"=""49790000""",unknown
+CARMOPOLIS,visa,"=""49740-000""",unknown
+GENERAL MAYNARD,visa,"=""49750000""",unknown
+CAPELA,visa,"=""49700000""",unknown
+BARRA DOS COQUEIROS,visa,"=""49140-000""",unknown
+ROSARIO DO CATETE,visa,"=""49760000""",unknown
+GARARU,visa,"=""49830000""",unknown
+PORTO DA FOLHA,visa,"=""49800-000""",unknown
+NOSSA SENHORA DO SOCORRO,visa,"=""49160-000""",unknown
+ARACAJU,visa,"=""49008-093""",unknown
+SAO CRISTOVAO,visa,"=""49100-000""",unknown
+N SENHORA SOCORRO,visa,"=""49160000""",unknown
+NOSSA SENHORA DAS DORES,visa,"=""49600000""",unknown
+SANTA ROSA DE LIMA,visa,"=""49640000""",unknown
+LARANJEIRAS,visa,"=""49170000""",unknown
+RIACHUELO,visa,"=""49130-000""",unknown
+FEIRA NOVA,visa,"=""49670000""",unknown
+ESTANCIA,visa,"=""49200-000""",unknown
+NOSSA SENHORA DA GLORIA,visa,"=""49680000""",unknown
+SAO MIGUEL DO ALEIXO,visa,"=""49535-000""",unknown
+MOITA BONITA,visa,"=""49560-000""",unknown
+AREIA BRANCA,visa,"=""49580000""",unknown
+ITAPORANGA D AJUDA,visa,"=""49120-000""",unknown
+ITAPORANGA D'AJUDA,visa,"=""49120-000""",unknown
+RIBEIROPOLIS,visa,"=""49530000""",unknown
+MONTE ALEGRE DE SERGIPE,visa,"=""49690000""",unknown
+ITABAIANA,visa,"=""49510-190""",unknown
+POCO REDONDO,visa,"=""49810000""",unknown
+PACATUBA,visa,"=""49970000""",unknown
+FREI PAULO,visa,"=""49514-000""",unknown
+CAMPO DO BRITO,visa,"=""49520000""",unknown
+CANINDE DE SAO FRANCISCO,visa,"=""49820000""",unknown
+SALGADO,visa,"=""49390-000""",unknown
+LAGARTO,visa,"=""49400000""",unknown
+SAO DOMINGOS,visa,"=""49525000""",unknown
+SANTA LUZIA DO ITANHY,visa,"=""49230000""",unknown
+CARIRA,visa,"=""49550000""",unknown
+PINHAO,visa,"=""49517-000""",unknown
+INDIAROBA,visa,"=""49250000""",unknown
+BOQUIM,visa,"=""49360000""",unknown
+ARAUA,visa,"=""49220-000""",unknown
+PEDRINHAS,visa,"=""49350970""",unknown
+RIACHAO DO DANTAS,visa,"=""49320000""",unknown
+SIMAO DIAS,visa,"=""49480000""",unknown
+UMBAUBA,visa,"=""49260000""",unknown
+ITABAIANINHA,visa,"=""49290000""",unknown
+CRISTINAPOLIS,visa,"=""49270000""",unknown
+TOMAR DO GERU,visa,"=""49280000""",unknown
+TOBIAS BARRETO,visa,"=""49300000""",unknown
+POCO VERDE,visa,"=""49490000""",unknown
+Aracaju,western_union,"=""49020-535""",LOJA ARACAJU

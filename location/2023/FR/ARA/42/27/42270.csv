@@ -1,11 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-FR012091,aldi_nord_fr,ALDI Saint-Priest-en-Jarez,,Saint-Priest-en-Jarez,Auvergne-Rhône-Alpes,,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-20:00; Su 08:30-12:30,ALDI,Q41171373
-FRAA02408,audi,GVA BYMYCAR LOIRE,"24, ROUTE DE L'ETRAT, ST ETIENNE (ST PRIEST EN JAREZ), 42270",ST ETIENNE (ST PRIEST EN JAREZ),Rhone-Alpes,,FR,+33 4 77 92 31 92,,,Audi,Q23317
-0442t008t1,e_leclerc,Station Service,,ST PRIEST EN JAREZ,Rhone-Alpes,,FR,+33 4 77 79 88 09,,Mo-Su 00:01-24:00,E.Leclerc,Q1273376
-0442t101t1,e_leclerc,SAINT PRIEST EN JAREZ,,SAINT PRIEST EN JAREZ,Rhone-Alpes,,FR,+33 4 77 79 88 09,https://e.leclerc/mag/e-leclerc-saint-priest-en-jarez,Mo-Sa 08:30-20:00,E.Leclerc,Q1273376
-0442t117t1,e_leclerc,Location,,ST PRIEST EN JAREZ,Rhone-Alpes,,FR,+33 4 77 79 88 09,https://e.leclerc/mag/e-leclerc-saint-priest-en-jarez,"Mo-Sa 08:45-12:00,14:00-18:00",E.Leclerc Location,Q1273376
-https://local.fedex.com/#1015599930,fedex,,,St Priest En Jarez,Rhone-Alpes,,FR,,https://local.fedex.com/en-fr/st-priest-en-jarez/lynlh,,FedEx,Q459477
-539418,korian_fr,Korian La Mounardière,,Saint-priest-en-jarez,Auvergne-Rhône-Alpes,,FR,,https://www.korian.fr/maison-retraite/ehpad-korian-la-mounardiere-saint-priest-en-jarez-42270,,Korian,Q3198944
-995-05800,skoda,GVA BYMYCAR LOIRE,,,ARA,,FR,,,,Skoda,Q29637
-,visa,,,ST JUST MALMONT,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,ST JUST LA PENDUE,AUVERGNE-RHONE-ALPES,,FR,,,,,
+FR012091,aldi_nord_fr,ALDI Saint-Priest-en-Jarez,,Saint-Priest-en-Jarez,Auvergne-Rhône-Alpes,42270,FR,+33 1 81 09 78 25,,Mo-Sa 08:30-20:00; Su 08:30-12:30,ALDI,Q41171373
+FRAA02408,audi,GVA BYMYCAR LOIRE,"24, ROUTE DE L'ETRAT, ST ETIENNE (ST PRIEST EN JAREZ), 42270",ST ETIENNE (ST PRIEST EN JAREZ),Rhone-Alpes,42270,FR,+33 4 77 92 31 92,,,Audi,Q23317
+0442t008t1,e_leclerc,Station Service,,ST PRIEST EN JAREZ,Rhone-Alpes,42270,FR,+33 4 77 79 88 09,,Mo-Su 00:01-24:00,E.Leclerc,Q1273376
+0442t101t1,e_leclerc,SAINT PRIEST EN JAREZ,,SAINT PRIEST EN JAREZ,Rhone-Alpes,42270,FR,+33 4 77 79 88 09,https://e.leclerc/mag/e-leclerc-saint-priest-en-jarez,Mo-Sa 08:30-20:00,E.Leclerc,Q1273376
+0442t117t1,e_leclerc,Location,,ST PRIEST EN JAREZ,Rhone-Alpes,42270,FR,+33 4 77 79 88 09,https://e.leclerc/mag/e-leclerc-saint-priest-en-jarez,"Mo-Sa 08:45-12:00,14:00-18:00",E.Leclerc Location,Q1273376
+https://local.fedex.com/#1015599930,fedex,,,St Priest En Jarez,Rhone-Alpes,42270,FR,,https://local.fedex.com/en-fr/st-priest-en-jarez/lynlh,,FedEx,Q459477
+539418,korian_fr,Korian La Mounardière,,Saint-priest-en-jarez,Auvergne-Rhône-Alpes,42270,FR,,https://www.korian.fr/maison-retraite/ehpad-korian-la-mounardiere-saint-priest-en-jarez-42270,,Korian,Q3198944
+995-05800,skoda,GVA BYMYCAR LOIRE,,,ARA,42270,FR,,,,Skoda,Q29637
+,visa,,,ST JUST MALMONT,AUVERGNE-RHONE-ALPES,42270,FR,,,,,
+,visa,,,ST JUST LA PENDUE,AUVERGNE-RHONE-ALPES,42270,FR,,,,,

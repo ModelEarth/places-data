@@ -1,16 +1,19 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25229044,fedex,,,Fairmount,GA,,US,+1 800-463-3339,https://local.fedex.com/en-us/ga/fairmount/dnncd,,FedEx,Q459477
-157555,marathon_petroleum_us,OK CORRAL,,FAIRMOUNT,GA,,US,+1 706-337-2796,,,Marathon,Q458363
-158947,marathon_petroleum_us,OLD TWIN TANKS,,Fairmount,GA,,US,+1 706-253-4031,,,Marathon,Q458363
-https://restaurants.subway.com/#14904073,subway,Subway,,Fairmount Gordon,GA,,US,+1 706-337-5555,https://restaurants.subway.com/united-states/ga/fairmount/2579-hwy-411,Mo-Su 09:00-22:00,Subway,Q244457
-1363024,usps,FAIRMOUNT,,FAIRMOUNT,GA,,US,+1 706-337-2500,,"Mo-Fr 08:30-11:30,12:30-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
-3013900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2295 HIGHWAY 411 SE,FAIRMOUNT,GA,,US,,,,United States Postal Service,Q668687
-3013900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2295 HIGHWAY 411 SE,FAIRMOUNT,GA,,US,,,,United States Postal Service,Q668687
-,visa,,,FAIRMOUNT,GA,,US,,,,,
-,visa,,,FAIRMOUNT,GA,,US,,,,,
-,visa,,,FAIRMOUNT,GA,,US,,,,,
-,visa,,,FAIRMOUNT,GA,,US,,,,,
-,visa,,,FAIRMOUNT,GA,,US,,,,,
-,visa,,,FAIRMOUNT,GA,,US,,,,,
-,visa,,,FAIRMOUNT,GA,,US,,,,,
-,visa,,,FAIRMOUNT,GA,,US,,,,,
+4294,dollar_general,Dollar General,,Fairmount,GA,30139,US,+1 706-445-1251,https://www.dollargeneral.com/store-directory/ga/fairmount/4294,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25229044,fedex,,,Fairmount,GA,30139,US,+1 800-463-3339,https://local.fedex.com/en-us/ga/fairmount/dnncd,,FedEx,Q459477
+157555,marathon_petroleum_us,OK CORRAL,,FAIRMOUNT,GA,30139,US,+1 706-337-2796,,,Marathon,Q458363
+158947,marathon_petroleum_us,OLD TWIN TANKS,,Fairmount,GA,30139,US,+1 706-253-4031,,,Marathon,Q458363
+https://restaurants.subway.com/#14904073,subway,Subway,,Fairmount Gordon,GA,30139,US,+1 706-337-5555,https://restaurants.subway.com/united-states/ga/fairmount/2579-hwy-411,Mo-Su 09:00-22:00,Subway,Q244457
+1363024,usps,FAIRMOUNT,,FAIRMOUNT,GA,30139,US,+1 706-337-2500,,"Mo-Fr 08:30-11:30,12:30-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
+3013900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2295 HIGHWAY 411 SE,FAIRMOUNT,GA,30139,US,,,,United States Postal Service,Q668687
+3013900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2295 HIGHWAY 411 SE,FAIRMOUNT,GA,30139,US,,,,United States Postal Service,Q668687
+0000013080,valero,TJ FOODS,,FAIRMOUNT,GA,30139,US,+1 706-337-4646,https://locations.valero.com/en-us/LocationDetails/Index/2546-HWY-411-SE/0000013080,,Valero,Q1283291
+,visa,,,FAIRMOUNT,GA,30139,US,,,,,
+,visa,,,FAIRMOUNT,GA,30139,US,,,,,
+,visa,,,FAIRMOUNT,GA,30139,US,,,,,
+,visa,,,FAIRMOUNT,GA,30139,US,,,,,
+,visa,,,FAIRMOUNT,GA,30139,US,,,,,
+,visa,,,FAIRMOUNT,GA,30139,US,,,,,
+,visa,,,FAIRMOUNT,GA,30139,US,,,,,
+,visa,,,FAIRMOUNT,GA,30139,US,,,,,
+d2f9ec1fdfb070a1315b062132d10178,western_union,DOLLAR GENERAL #4294,,Fairmount,GA,30139,US,+1 706-445-1251,https://location.westernunion.com/us/ga/fairmount/d2f9ec1fdfb070a1315b062132d10178,Mo-Su 08:00-22:00,Western Union,Q861042

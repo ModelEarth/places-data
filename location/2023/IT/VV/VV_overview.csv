@@ -1,73 +1,73 @@
 City,Place Name,Zipcode,Name
-unknown,conad_it,Via Giuseppe Maria Pisani 11 89822 SERRA SAN BRUNO,unknown,Conad
-unknown,conad_it,VIA CASTELLO 27 89844 NICOTERA,unknown,Conad City
-unknown,conad_it,CORSO UMBERTO I 37 89844 LIMBADI,unknown,Conad City
-unknown,conad_it,VIA PROVINCIALE SNC 89866 RICADI,unknown,Conad
-unknown,conad_it,VIA DUOMO 57 89852 MILETO,unknown,Conad City
-unknown,conad_it,VIA ALCIDE DE GASPERI 162 89900 VIBO VALENTIA,unknown,Conad
-unknown,conad_it,VIA CIRCONVALLAZIONE SNC 89822 SIMBARIO,unknown,Conad
-unknown,conad_it,VIA LUNGOMARE C.DA COCCA SNC 89817 BRIATICO,unknown,Conad
-unknown,conad_it,VIA SENATORE PARODI SNC 89900 VIBO VALENTIA,unknown,Conad
-unknown,conad_it,ZONA INDUSTRIALE MAIERATO SNC 89843 MAIERATO,unknown,Conad
-Vibo Valentia,gamestop_it,,unknown,VIBO VALENTIA
-Vibo Valentia,giunti_al_punto_it,Strada Statale 18 c/o Centro Commerciale Vibo Center 89900 Vibo Valentia VV,unknown,Libreria Giunti al Punto Vibo Valentia
-VALLELONGA,moneygram,,unknown,POSTE ITALIANE
-TROPEA,moneygram,,unknown,RICEVITORIA - CICCARELLI
-VIBO VALENTIA,moneygram,,unknown,TABACCHI PIETROPAOLO
-PIZZO,moneygram,,unknown,TABACCHI PULITANO
-FILANDARI,q8_italia,,unknown,Q8
-SPADOLA,q8_italia,,unknown,Q8
-FILADELFIA,q8_italia,,unknown,Q8
-LIMBADI- NICOTERA,q8_italia,,unknown,Q8
-TROPEA,q8_italia,,unknown,Q8
-SANT'ONOFRIO,q8_italia,,unknown,Q8
-SORIANO CALABRO,q8_italia,,unknown,Q8
-VIBO VALENTIA,q8_italia,,unknown,Q8
-PIZZO,q8_italia,,unknown,Q8
-SERRA SAN BRUNO,q8_italia,,unknown,Q8
-ACQUARO,q8_italia,,unknown,Q8
-NICOTERA,q8_italia,,unknown,Q8
-RICADI,q8_italia,,unknown,Q8
-NICOTERA,visa,,unknown,unknown
-LIMBADI,visa,,unknown,unknown
-RICADI,visa,,unknown,unknown
-SAN CALOGERO,visa,,unknown,unknown
-ROMBIOLO,visa,,unknown,unknown
-FABRIZIA,visa,,unknown,unknown
-PARAVATI,visa,,unknown,unknown
-ACQUARO,visa,,unknown,unknown
-VIBO VALENTIA,visa,,unknown,unknown
-TROPEA,visa,,unknown,unknown
-MILETO,visa,,unknown,unknown
-SAN COSTANTINO CALABRO,visa,,unknown,unknown
-CESSANITI,visa,,unknown,unknown
-SAN GREGORIO D'IPPONA,visa,,unknown,unknown
-SORIANO CALABRO,visa,,unknown,unknown
-SERRA SAN BRUNO,visa,,unknown,unknown
-STEFANACONI,visa,,unknown,unknown
-VAZZANO,visa,,unknown,unknown
-BRIATICO,visa,,unknown,unknown
-SANT'ONOFRIO,visa,,unknown,unknown
-LONGOBARDI,visa,,unknown,unknown
-SAN NICOLA DA CRISSA,visa,,unknown,unknown
-PIZZO,visa,,unknown,unknown
-CAPISTRANO,visa,,unknown,unknown
-MONTEROSSO CALABRO,visa,,unknown,unknown
-FILADELFIA,visa,,unknown,unknown
-Tropea,western_union,,unknown,PONTORIERI ALESSANDRA
-Nicotera,western_union,,unknown,TRIPODI PASQUALE
-Ricadi,western_union,,unknown,FURCHI GRAZIANO
-Rombiolo,western_union,,unknown,STAROPOLI CATERINA
-Filandari Mesiano,western_union,,unknown,TERMINI ADELE
-San Costantino Calabro,western_union,,unknown,CAPRINO DANIELE
-San Gregorio D  Ippona,western_union,,unknown,GRECO PASQUALE
-Vibo Valentia,western_union,,unknown,GASPARRO DANILO
-Stefanaconi,western_union,,unknown,RIVENDITA GENERI MONOPOLIO TABACCHI LOTT
-Maierato,western_union,,unknown,IL GOLOSONE DI MADEDDU DANIELE BAR TAB
-Pizzo,western_union,,unknown,TABACCHERIA DEL CENTRO
-Pizzoni,western_union,,unknown,TABACCHI DI BONO ANDREA
-Soriano Calabro,western_union,,unknown,DAFFINA PASQUALE
-Serra San Bruno,western_union,,unknown,MIRIAM PELAIA
-Simbario,western_union,,unknown,NARDI DOMENICO
-Francavilla Angitola,western_union,,unknown,BRETTI BRUNO GIANCARLO
-Monterosso Calabro,western_union,,unknown,FANELLO LUCIA
+unknown,conad_it,"=""89822""",Conad
+unknown,conad_it,"=""89844""",Conad City
+unknown,conad_it,"=""89844""",Conad City
+unknown,conad_it,"=""89866""",Conad
+unknown,conad_it,"=""89852""",Conad City
+unknown,conad_it,"=""89900""",Conad
+unknown,conad_it,"=""89822""",Conad
+unknown,conad_it,"=""89817""",Conad
+unknown,conad_it,"=""89900""",Conad
+unknown,conad_it,"=""89843""",Conad
+Vibo Valentia,gamestop_it,"=""89900""",VIBO VALENTIA
+Vibo Valentia,giunti_al_punto_it,"=""89900""",Libreria Giunti al Punto Vibo Valentia
+VALLELONGA,moneygram,"=""89821""",POSTE ITALIANE
+TROPEA,moneygram,"=""89861""",RICEVITORIA - CICCARELLI
+VIBO VALENTIA,moneygram,"=""89900""",TABACCHI PIETROPAOLO
+PIZZO,moneygram,"=""89812""",TABACCHI PULITANO
+FILANDARI,q8_italia,"=""89841""",Q8
+SPADOLA,q8_italia,"=""89822""",Q8
+FILADELFIA,q8_italia,"=""89814""",Q8
+LIMBADI- NICOTERA,q8_italia,"=""89844""",Q8
+TROPEA,q8_italia,"=""89861""",Q8
+SANT'ONOFRIO,q8_italia,"=""89843""",Q8
+SORIANO CALABRO,q8_italia,"=""89831""",Q8
+VIBO VALENTIA,q8_italia,"=""89900""",Q8
+PIZZO,q8_italia,"=""89812""",Q8
+SERRA SAN BRUNO,q8_italia,"=""89822""",Q8
+ACQUARO,q8_italia,"=""89832""",Q8
+NICOTERA,q8_italia,"=""89844""",Q8
+RICADI,q8_italia,"=""89866""",Q8
+NICOTERA,visa,"=""89844""",unknown
+LIMBADI,visa,"=""89844""",unknown
+RICADI,visa,"=""89866""",unknown
+SAN CALOGERO,visa,"=""89842""",unknown
+ROMBIOLO,visa,"=""89841""",unknown
+FABRIZIA,visa,"=""89823""",unknown
+PARAVATI,visa,"=""89852""",unknown
+ACQUARO,visa,"=""89832""",unknown
+VIBO VALENTIA,visa,"=""89900""",unknown
+TROPEA,visa,"=""89861""",unknown
+MILETO,visa,"=""89852""",unknown
+SAN COSTANTINO CALABRO,visa,"=""89851""",unknown
+CESSANITI,visa,"=""89816""",unknown
+SAN GREGORIO D'IPPONA,visa,"=""89853""",unknown
+SORIANO CALABRO,visa,"=""89831""",unknown
+SERRA SAN BRUNO,visa,"=""89922""",unknown
+STEFANACONI,visa,"=""89843""",unknown
+VAZZANO,visa,"=""89834""",unknown
+BRIATICO,visa,"=""89817""",unknown
+SANT'ONOFRIO,visa,"=""89843""",unknown
+LONGOBARDI,visa,"=""89900""",unknown
+SAN NICOLA DA CRISSA,visa,"=""89821""",unknown
+PIZZO,visa,"=""89812""",unknown
+CAPISTRANO,visa,"=""89818""",unknown
+MONTEROSSO CALABRO,visa,"=""89819""",unknown
+FILADELFIA,visa,"=""89814""",unknown
+Tropea,western_union,"=""89861""",PONTORIERI ALESSANDRA
+Nicotera,western_union,"=""89844""",TRIPODI PASQUALE
+Ricadi,western_union,"=""89866""",FURCHI GRAZIANO
+Rombiolo,western_union,"=""89841""",STAROPOLI CATERINA
+Filandari Mesiano,western_union,"=""89841""",TERMINI ADELE
+San Costantino Calabro,western_union,"=""89851""",CAPRINO DANIELE
+San Gregorio D  Ippona,western_union,"=""89853""",GRECO PASQUALE
+Vibo Valentia,western_union,"=""89900""",GASPARRO DANILO
+Stefanaconi,western_union,"=""89843""",RIVENDITA GENERI MONOPOLIO TABACCHI LOTT
+Maierato,western_union,"=""89843""",IL GOLOSONE DI MADEDDU DANIELE BAR TAB
+Pizzo,western_union,"=""89812""",TABACCHERIA DEL CENTRO
+Pizzoni,western_union,"=""89834""",TABACCHI DI BONO ANDREA
+Soriano Calabro,western_union,"=""89831""",DAFFINA PASQUALE
+Serra San Bruno,western_union,"=""89822""",MIRIAM PELAIA
+Simbario,western_union,"=""89822""",NARDI DOMENICO
+Francavilla Angitola,western_union,"=""89815""",BRETTI BRUNO GIANCARLO
+Monterosso Calabro,western_union,"=""89819""",FANELLO LUCIA

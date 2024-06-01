@@ -1,8 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-123419,bluerhino,Selectos Los Prados,,Caguas,PR,,US,+1 787-704-2790,,,Blue Rhino,Q65681213
-150663,bluerhino,Walgreens #13084,,Caguas,PR,,US,+1 787-744-2347,,,Blue Rhino,Q65681213
-165398,bluerhino,Colmado El Resuelve,,Caguas,PR,,US,+1 787-925-2578,,,Blue Rhino,Q65681213
-88629,citi,ATM Walgreens,,Caguas,PR,,US,,,,Citibank,Q857063
-91477,citi,ATM Walgreens,,Caguas,PR,,US,,,,Citibank,Q857063
-https://www.walgreens.com/locator/walgreens-500+carr+1-caguas-pr-00727/id=2762,walgreens,Walgreens,,Caguas,PR,,US,+1 787-286-8242,https://www.walgreens.com/locator/walgreens-500+carr+1-caguas-pr-00727/id=2762,Mo-Su 07:00-22:00,Walgreens,Q1591889
-https://www.walgreens.com/locator/walgreens-los+prados+shopping+center-caguas-pr-00727/id=13084,walgreens,Walgreens,,Caguas,PR,,US,+1 787-744-2347,https://www.walgreens.com/locator/walgreens-los+prados+shopping+center-caguas-pr-00727/id=13084,Mo-Su 07:00-22:00,Walgreens,Q1591889
+123419,bluerhino,Selectos Los Prados,,Caguas,PR,00727,US,+1 787-704-2790,,,Blue Rhino,Q65681213
+150663,bluerhino,Walgreens #13084,,Caguas,PR,00727,US,+1 787-744-2347,,,Blue Rhino,Q65681213
+144456,bluerhino,Colmado Cruz Suarez,,Caguas,PR,00727,US,+1 787-744-2195,,,Blue Rhino,Q65681213
+165398,bluerhino,Colmado El Resuelve,,Caguas,PR,00727,US,+1 787-925-2578,,,Blue Rhino,Q65681213
+88629,citi,ATM Walgreens,,Caguas,PR,00727,US,,,,Citibank,Q857063
+91477,citi,ATM Walgreens,,Caguas,PR,00727,US,,,,Citibank,Q857063
+https://www.walgreens.com/locator/walgreens-500+carr+1-caguas-pr-00727/id=2762,walgreens,Walgreens,,Caguas,PR,00727,US,+1 787-286-8242,https://www.walgreens.com/locator/walgreens-500+carr+1-caguas-pr-00727/id=2762,Mo-Su 07:00-22:00,Walgreens,Q1591889
+https://www.walgreens.com/locator/walgreens-los+prados+shopping+center-caguas-pr-00727/id=13084,walgreens,Walgreens,,Caguas,PR,00727,US,+1 787-744-2347,https://www.walgreens.com/locator/walgreens-los+prados+shopping+center-caguas-pr-00727/id=13084,Mo-Su 07:00-22:00,Walgreens,Q1591889
+577631270bb00e8977afb52cfe203bca,western_union,WALGREENS #13084,,Caguas,PR,00727,US,+1 787-744-2347,https://location.westernunion.com/us/pr/caguas/577631270bb00e8977afb52cfe203bca,Mo-Su 08:00-21:00,Western Union,Q861042
+f8a71e61cecb921e5e17a8ae57b39ef1,western_union,WALGREENS #2762,,Caguas,PR,00727,US,+1 787-286-8242,https://location.westernunion.com/us/pr/caguas/f8a71e61cecb921e5e17a8ae57b39ef1,Mo-Su 08:00-21:00,Western Union,Q861042

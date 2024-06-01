@@ -1,8 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25229495,fedex,,,Hoboken,GA,,US,+1 800-463-3339,https://local.fedex.com/en-us/ga/hoboken/obeaf,,FedEx,Q459477
-1367127,usps,HOBOKEN,,HOBOKEN,GA,,US,+1 912-458-2288,,"Mo-Fr 08:00-11:00,12:00-15:00; Sa 08:00-10:30",United States Postal Service,Q668687
-3154200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4850 MAIN ST E,HOBOKEN,GA,,US,,,,United States Postal Service,Q668687
-3154200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4850 MAIN ST E,HOBOKEN,GA,,US,,,,United States Postal Service,Q668687
-3154200004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4850 MAIN ST E,HOBOKEN,GA,,US,,,,United States Postal Service,Q668687
-,visa,,,HOBOKEN,GA,,US,,,,,
-,visa,,,HOBOKEN,GA,,US,,,,,
+384686,chevron,Chevron Station #384686,11716 BRANTLEY AVE. S.,HOBOKEN,GA,31542,US,+1 912-453-3161,,,Chevron,Q319642
+11736,dollar_general,Dollar General,,Hoboken,GA,31542,US,+1 912-215-6024,https://www.dollargeneral.com/store-directory/ga/hoboken/11736,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25229495,fedex,,,Hoboken,GA,31542,US,+1 800-463-3339,https://local.fedex.com/en-us/ga/hoboken/obeaf,,FedEx,Q459477
+1367127,usps,HOBOKEN,,HOBOKEN,GA,31542,US,+1 912-458-2288,,"Mo-Fr 08:00-11:00,12:00-15:00; Sa 08:00-10:30",United States Postal Service,Q668687
+3154200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4850 MAIN ST E,HOBOKEN,GA,31542,US,,,,United States Postal Service,Q668687
+3154200002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4850 MAIN ST E,HOBOKEN,GA,31542,US,,,,United States Postal Service,Q668687
+3154200004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4850 MAIN ST E,HOBOKEN,GA,31542,US,,,,United States Postal Service,Q668687
+,visa,,,HOBOKEN,GA,31542,US,,,,,
+,visa,,,HOBOKEN,GA,31542,US,,,,,
+,visa,,,HOBOKEN,GA,31542,US,,,,,
+85ca52e449279e1d898074a0bbdef10d,western_union,DOLLAR GENERAL #11736,,Hoboken,GA,31542,US,+1 912-215-6024,https://location.westernunion.com/us/ga/hoboken/85ca52e449279e1d898074a0bbdef10d,Mo-Su 08:00-22:00,Western Union,Q861042

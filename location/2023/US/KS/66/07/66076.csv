@@ -1,8 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-203393,bluerhino,CASEY'S GENERAL STORE #2839,,POMONA,KS,,US,+1 785-566-3109,,,Blue Rhino,Q65681213
-1377987,usps,POMONA,,POMONA,KS,,US,+1 785-566-3632,,"Mo-Fr 08:00-12:00,13:00-15:00; Sa 10:30-12:00",United States Postal Service,Q668687
-6607600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,230 MADISON ST,POMONA,KS,,US,,,,United States Postal Service,Q668687
-6607600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,230 MADISON ST,POMONA,KS,,US,,,,United States Postal Service,Q668687
-6607600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,230 MADISON ST,POMONA,KS,,US,,,,United States Postal Service,Q668687
-,visa,,,POMONA,KS,,US,,,,,
-,visa,,,POMONA,KS,,US,,,,,
+203393,bluerhino,CASEY'S GENERAL STORE #2839,,POMONA,KS,66076,US,+1 785-566-3109,,,Blue Rhino,Q65681213
+11894,dollar_general,Dollar General,,Pomona,KS,66076,US,+1 913-278-0750,https://www.dollargeneral.com/store-directory/ks/pomona/11894,Mo-Su 08:00-22:00,Dollar General,Q145168
+1377987,usps,POMONA,,POMONA,KS,66076,US,+1 785-566-3632,,"Mo-Fr 08:00-12:00,13:00-15:00; Sa 10:30-12:00",United States Postal Service,Q668687
+6607600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,230 MADISON ST,POMONA,KS,66076,US,,,,United States Postal Service,Q668687
+6607600004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,230 MADISON ST,POMONA,KS,66076,US,,,,United States Postal Service,Q668687
+6607600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,230 MADISON ST,POMONA,KS,66076,US,,,,United States Postal Service,Q668687
+,visa,,,POMONA,KS,66076,US,,,,,
+,visa,,,POMONA,KS,66076,US,,,,,
+d970e653d379d88a8d3c68a078f58d61,western_union,DOLLAR GENERAL #11894,,Pomona,KS,66076,US,+1 913-278-0750,https://location.westernunion.com/us/ks/pomona/d970e653d379d88a8d3c68a078f58d61,Mo-Su 08:00-22:00,Western Union,Q861042

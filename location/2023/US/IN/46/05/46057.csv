@@ -1,9 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-156898,marathon_petroleum_us,MICHIGANTOWN MARAMART,,Michigantown,IN,,US,+1 765-249-5001,,,Marathon,Q458363
-1372905,usps,MICHIGANTOWN,,MICHIGANTOWN,IN,,US,+1 765-249-2316,,Mo-Fr 12:00-16:00; Sa 09:00-11:00,United States Postal Service,Q668687
-4605700001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,226 MAIN ST,MICHIGANTOWN,IN,,US,,,,United States Postal Service,Q668687
-4605700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,226 MAIN ST,MICHIGANTOWN,IN,,US,,,,United States Postal Service,Q668687
-4605700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,226 MAIN ST,MICHIGANTOWN,IN,,US,,,,United States Postal Service,Q668687
-4605700004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,226 MAIN ST,MICHIGANTOWN,IN,,US,,,,United States Postal Service,Q668687
-,visa,,,MICHIGANTOWN,IN,,US,,,,,
-,visa,,,MITOWN,IN,,US,,,,,
+24190,dollar_general,Dollar General,,Michigantown,IN,46057,US,+1 615-855-4000,https://www.dollargeneral.com/store-directory/in/michigantown/24190,Mo-Su 08:00-22:00,Dollar General,Q145168
+156898,marathon_petroleum_us,MICHIGANTOWN MARAMART,,Michigantown,IN,46057,US,+1 765-249-5001,,,Marathon,Q458363
+1372905,usps,MICHIGANTOWN,,MICHIGANTOWN,IN,46057,US,+1 765-249-2316,,Mo-Fr 12:00-16:00; Sa 09:00-11:00,United States Postal Service,Q668687
+4605700001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,226 MAIN ST,MICHIGANTOWN,IN,46057,US,,,,United States Postal Service,Q668687
+4605700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,226 MAIN ST,MICHIGANTOWN,IN,46057,US,,,,United States Postal Service,Q668687
+4605700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,226 MAIN ST,MICHIGANTOWN,IN,46057,US,,,,United States Postal Service,Q668687
+4605700004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,226 MAIN ST,MICHIGANTOWN,IN,46057,US,,,,United States Postal Service,Q668687
+,visa,,,MICHIGANTOWN,IN,46057,US,,,,,
+,visa,,,MITOWN,IN,46057,US,,,,,

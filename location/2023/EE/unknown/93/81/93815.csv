@@ -1,5 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-462-52202,skoda,Reval Auto Esindused OÜ,,,,,EE,,,,Skoda,Q29637
-462-80158,skoda,Warma Auto OÜ,,,,,EE,,,,Skoda,Q29637
-,visa,,,KURESSAARE,,,EE,,,,,
-,visa,,,SAAREMAA VALD,,,EE,,,,,
+23318209_001-renault,renault,WARMA AUTO OU,,KURESSAARE/SAAREMAA [EESTI],,93815,EE,+372 453 0120,,,Renault,Q6686
+23318209_001-dacia,renault,WARMA AUTO OU,,KURESSAARE/SAAREMAA [EESTI],,93815,EE,+372 453 0120,,,Dacia,Q27460
+462-52202,skoda,Reval Auto Esindused OÜ,,,,93815,EE,,,,Skoda,Q29637
+462-80158,skoda,Warma Auto OÜ,,,,93815,EE,,,,Skoda,Q29637
+,visa,,,KURESSAARE,,93815,EE,,,,,
+,visa,,,SAAREMAA VALD,,93815,EE,,,,,

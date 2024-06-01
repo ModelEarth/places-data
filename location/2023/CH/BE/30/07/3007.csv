@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://www.avis.com/en/locations/ch/bern/br8,avis,Avis Switzerland Bern,,Bern,Bern,,CH,+41 31 378 15 15,https://www.avis.com/en/locations/ch/bern/br8,Mo-Fr 08:00-12:30; Sa 08:00-12:00,Avis,Q791136
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-,visa,,,BERN,BE,,CH,,,,,
-3cba2074817791fd0c0e897962f6e221,western_union,WEISSENBUEHL BLS,,Bern,BE,,CH,+41 800 007 107,https://location.westernunion.com/ch/be/bern/3cba2074817791fd0c0e897962f6e221,Mo-Fr 09:00-18:00; Sa 08:00-13:00,Western Union,Q861042
+https://www.avis.com/en/locations/ch/bern/br8,avis,Avis Switzerland Bern,,Bern,Bern,3007,CH,+41 31 378 15 15,https://www.avis.com/en/locations/ch/bern/br8,Mo-Fr 08:00-12:30; Sa 08:00-12:00,Avis,Q791136
+,visa,,,BERN,BE,3007,CH,,,,,
+,visa,,,BERN,BE,3007,CH,,,,,
+,visa,,,BERN,BE,3007,CH,,,,,
+3cba2074817791fd0c0e897962f6e221,western_union,WEISSENBUEHL BLS,,Bern,BE,3007,CH,+41 800 007 107,https://location.westernunion.com/ch/be/bern/3cba2074817791fd0c0e897962f6e221,Mo-Fr 09:00-18:00; Sa 08:00-13:00,Western Union,Q861042

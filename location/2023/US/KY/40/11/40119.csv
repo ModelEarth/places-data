@@ -1,11 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-4330,mightyflame,SPEEDY MART,,FALLS OF ROUGH,KY,,US,+1 270-205-4334,,,Mighty Flame,
-1363096,usps,FALLS OF ROUGH,,FALLS OF ROUGH,KY,,US,+1 270-257-8297,,"Mo-Fr 08:00-10:00,13:30-15:30; Sa 08:00-10:00",United States Postal Service,Q668687
-4011900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,13647 FALLS OF ROUGH RD,FALLS OF ROUGH,KY,,US,,,,United States Postal Service,Q668687
-4011900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13647 FALLS OF ROUGH RD,FALLS OF ROUGH,KY,,US,,,,United States Postal Service,Q668687
-4011900006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13647 FALLS OF ROUGH RD,FALLS OF ROUGH,KY,,US,,,,United States Postal Service,Q668687
-,visa,,,FALLS OF ROUGH,KY,,US,,,,,
-,visa,,,FALLS OF ROUGH,KY,,US,,,,,
-,visa,,,FALLS OF ROUGH,KY,,US,,,,,
-,visa,,,FALLS OF ROUGH,KY,,US,,,,,
-,visa,,,FALLS ROUGH,KY,,US,,,,,
+16091,dollar_general,Dollar General,,Falls Of Rough,KY,40119,US,+1 502-805-5105,https://www.dollargeneral.com/store-directory/ky/falls-of-rough/16091,Mo-Su 08:00-21:00,Dollar General,Q145168
+4330,mightyflame,SPEEDY MART,,FALLS OF ROUGH,KY,40119,US,+1 270-205-4334,,,Mighty Flame,
+12634165,shell,10797 OWENSBORO ROAD,,FALLS OF ROUGH,KY,40119,US,+1 270-879-3024,https://find.shell.com/us/fuel/12634165-10797-owensboro-road,24/7,Shell,Q110716465
+1363096,usps,FALLS OF ROUGH,,FALLS OF ROUGH,KY,40119,US,+1 270-257-8297,,"Mo-Fr 08:00-10:00,13:30-15:30; Sa 08:00-10:00",United States Postal Service,Q668687
+4011900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,13647 FALLS OF ROUGH RD,FALLS OF ROUGH,KY,40119,US,,,,United States Postal Service,Q668687
+4011900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13647 FALLS OF ROUGH RD,FALLS OF ROUGH,KY,40119,US,,,,United States Postal Service,Q668687
+4011900006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,13647 FALLS OF ROUGH RD,FALLS OF ROUGH,KY,40119,US,,,,United States Postal Service,Q668687
+,visa,,,FALLS OF ROUGH,KY,40119,US,,,,,
+,visa,,,FALLS OF ROUGH,KY,40119,US,,,,,
+,visa,,,FALLS OF ROUGH,KY,40119,US,,,,,
+,visa,,,FALLS OF ROUGH,KY,40119,US,,,,,
+,visa,,,FALLS ROUGH,KY,40119,US,,,,,

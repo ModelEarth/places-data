@@ -1,8 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-189440,bluerhino,Roys Convenience Store #2,,Caledonia,MO,,US,+1 573-760-3662,,,Blue Rhino,Q65681213
-16251,dollar_general,Dollar General,,Caledonia,MO,,US,+1 573-315-3390,https://www.dollargeneral.com/store-directory/mo/caledonia/16251,Mo-Su 08:00-21:00,Dollar General,Q145168
-1356613,usps,CALEDONIA,,CALEDONIA,MO,,US,+1 573-779-3720,,Mo-Fr 09:00-13:00; Sa 10:30-11:30,United States Postal Service,Q668687
-6363100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3 VALLEY CTR,CALEDONIA,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,CALEDONIA,MO,,US,,,,,
-,visa,,,CALEDONIA,MO,,US,,,,,
-,visa,,,CALEDONIA,MO,,US,,,,,
+189440,bluerhino,Roys Convenience Store #2,,Caledonia,MO,63631,US,+1 573-760-3662,,,Blue Rhino,Q65681213
+16251,dollar_general,Dollar General,,Caledonia,MO,63631,US,+1 573-315-3390,https://www.dollargeneral.com/store-directory/mo/caledonia/16251,Mo-Su 08:00-21:00,Dollar General,Q145168
+1356613,usps,CALEDONIA,,CALEDONIA,MO,63631,US,+1 573-779-3720,,Mo-Fr 09:00-13:00; Sa 10:30-11:30,United States Postal Service,Q668687
+6363100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,3 VALLEY CTR,CALEDONIA,MO,63631,US,,,,United States Postal Service,Q668687
+,visa,,,CALEDONIA,MO,63631,US,,,,,
+,visa,,,CALEDONIA,MO,63631,US,,,,,
+,visa,,,CALEDONIA,MO,63631,US,,,,,
+,visa,,,CALEDONIA,MO,63631,US,,,,,
+31b5075cd6e7e11e1d5eac418b20b3fb,western_union,DOLLAR GENERAL #16251,,Caledonia,MO,63631,US,+1 573-315-3390,https://location.westernunion.com/us/mo/caledonia/31b5075cd6e7e11e1d5eac418b20b3fb,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

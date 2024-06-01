@@ -1,14 +1,17 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-199847,bluerhino,Good To Go #37,,Akron,IN,,US,+1 574-225-1492,,,Blue Rhino,Q65681213
-226603,bluerhino,Viking Foods,,Akron,IN,,US,+1 463-248-1664,,,Blue Rhino,Q65681213
-58294,citi,ATM Good To Go,,Akron,IN,,US,,,,Citibank,Q857063
-https://local.fedex.com/#25233970,fedex,,,Akron,IN,,US,+1 800-463-3339,https://local.fedex.com/en-us/in/akron/okkal,,FedEx,Q459477
-157692,marathon_petroleum_us,GOOD TO GO 37,,AKRON,IN,,US,+1 574-893-4202,,,Marathon,Q458363
-https://restaurants.subway.com/#14913253,subway,Subway,,Akron Fulton,IN,,US,+1 574-598-2595,https://restaurants.subway.com/united-states/in/akron/113-w-rochester-street,Mo-Su 09:00-21:00,Subway,Q244457
-1436164,usps,AKRON,,AKRON,IN,,US,+1 574-893-7012,,"Mo-Fr 09:00-11:30,12:30-16:00; Sa 08:00-12:00",United States Postal Service,Q668687
-4691000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 W ROCHESTER ST,AKRON,IN,,US,,,,United States Postal Service,Q668687
-4691000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 W ROCHESTER ST,AKRON,IN,,US,,,,United States Postal Service,Q668687
-4691000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,120 W ROCHESTER ST,AKRON,IN,,US,,,,United States Postal Service,Q668687
-,visa,,,AKRON,IN,,US,,,,,
-,visa,,,AKRON,IN,,US,,,,,
-,visa,,,PERU,IN,,US,,,,,
+199847,bluerhino,Good To Go #37,,Akron,IN,46910,US,+1 574-225-1492,,,Blue Rhino,Q65681213
+226603,bluerhino,Viking Foods,,Akron,IN,46910,US,+1 463-248-1664,,,Blue Rhino,Q65681213
+58294,citi,ATM Good To Go,,Akron,IN,46910,US,,,,Citibank,Q857063
+11927,dollar_general,Dollar General,,Akron,IN,46910,US,+1 574-353-0168,https://www.dollargeneral.com/store-directory/in/akron/11927,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25233970,fedex,,,Akron,IN,46910,US,+1 800-463-3339,https://local.fedex.com/en-us/in/akron/okkal,,FedEx,Q459477
+157692,marathon_petroleum_us,GOOD TO GO 37,,AKRON,IN,46910,US,+1 574-893-4202,,,Marathon,Q458363
+https://restaurants.subway.com/#14913253,subway,Subway,,Akron Fulton,IN,46910,US,+1 574-598-2595,https://restaurants.subway.com/united-states/in/akron/113-w-rochester-street,Mo-Su 09:00-21:00,Subway,Q244457
+1436164,usps,AKRON,,AKRON,IN,46910,US,+1 574-893-7012,,"Mo-Fr 09:00-11:30,12:30-16:00; Sa 08:00-12:00",United States Postal Service,Q668687
+4691000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 W ROCHESTER ST,AKRON,IN,46910,US,,,,United States Postal Service,Q668687
+4691000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,120 W ROCHESTER ST,AKRON,IN,46910,US,,,,United States Postal Service,Q668687
+4691000001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,120 W ROCHESTER ST,AKRON,IN,46910,US,,,,United States Postal Service,Q668687
+,visa,,,AKRON,IN,46910,US,,,,,
+,visa,,,AKRON,IN,46910,US,,,,,
+,visa,,,AKRON,IN,46910,US,,,,,
+,visa,,,PERU,IN,46910,US,,,,,
+d058831797fbdd15c8b570b3ead2ed07,western_union,DOLLAR GENERAL #11927,,Akron,IN,46910,US,+1 574-353-0168,https://location.westernunion.com/us/in/akron/d058831797fbdd15c8b570b3ead2ed07,Mo-Fr 08:00-22:00; Sa-Su 07:00-23:00,Western Union,Q861042

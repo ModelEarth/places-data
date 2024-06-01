@@ -1,8 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25236831,fedex,,,Pittsburg,IL,,US,+1 800-463-3339,https://local.fedex.com/en-us/il/pittsburg/mwacf,,FedEx,Q459477
-1377669,usps,PITTSBURG,,PITTSBURG,IL,,US,+1 618-993-8643,,"Mo-Fr 08:00-10:30,11:30-15:00; Sa 08:15-09:30",United States Postal Service,Q668687
-6297400002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,16181 PITTSBURG RD,PITTSBURG,IL,,US,,,,United States Postal Service,Q668687
-6297400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,16181 PITTSBURG RD,PITTSBURG,IL,,US,,,,United States Postal Service,Q668687
-6297400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,16181 PITTSBURG RD,PITTSBURG,IL,,US,,,,United States Postal Service,Q668687
-,visa,,,PITTSBURG,IL,,US,,,,,
-,visa,,,PITTSBURG,IL,,US,,,,,
+14851,dollar_general,Dollar General,,Pittsburg,IL,62974,US,+1 618-732-9965,https://www.dollargeneral.com/store-directory/il/pittsburg/14851,Mo-Su 08:00-21:00,Dollar General,Q145168
+https://local.fedex.com/#25236831,fedex,,,Pittsburg,IL,62974,US,+1 800-463-3339,https://local.fedex.com/en-us/il/pittsburg/mwacf,,FedEx,Q459477
+1377669,usps,PITTSBURG,,PITTSBURG,IL,62974,US,+1 618-993-8643,,"Mo-Fr 08:00-10:30,11:30-15:00; Sa 08:15-09:30",United States Postal Service,Q668687
+6297400002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,16181 PITTSBURG RD,PITTSBURG,IL,62974,US,,,,United States Postal Service,Q668687
+6297400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,16181 PITTSBURG RD,PITTSBURG,IL,62974,US,,,,United States Postal Service,Q668687
+6297400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,16181 PITTSBURG RD,PITTSBURG,IL,62974,US,,,,United States Postal Service,Q668687
+,visa,,,PITTSBURG,IL,62974,US,,,,,
+,visa,,,PITTSBURG,IL,62974,US,,,,,
+2560bf7021557478edf3b0a8c7c80381,western_union,DOLLAR GENERAL #14851,,Pittsburg,IL,62974,US,+1 618-732-9965,https://location.westernunion.com/us/il/pittsburg/2560bf7021557478edf3b0a8c7c80381,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

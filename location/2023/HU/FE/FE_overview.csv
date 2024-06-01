@@ -1,59 +1,59 @@
 City,Place Name,Zipcode,Name
-Székesfehérvár,audi,Kadocsa utca 84. 8000 Székesfehérvár,unknown,Procar
-unknown,ionity,,unknown,Kajászó (dir. Balaton)
-Székesfehérvár,kfc_amrest,,unknown,KFC Székesfehérvár M7
-Székesfehérvár,mercedes_benz,,unknown,Szervizcentrum Fehérvár Kft.
-Székesfehérvár II.,penny,,unknown,PENNY
-Sárbogárd,penny,,unknown,PENNY
-Gárdony,penny,,unknown,PENNY
-Dunaújváros Ii.,penny,,unknown,PENNY
-Mór,penny,,unknown,PENNY
-Enying,penny,,unknown,PENNY
-Dunaújváros I.,penny,,unknown,PENNY
-Székesfehérvár,penny,,unknown,PENNY
-unknown,pepco,,unknown,Pepco
-SZÉKESFEHÉRVÁR,shell,,unknown,SZÉKESFEHÉRVÁR M7 A
-DUNAÚJVÁROS,shell,,unknown,DUNAÚJVÁROS
-unknown,skoda,,unknown,Wolf Auto
-Szekesfehervar,starbucks_eu,Palotai t 1 8000 Szekesfehervar,unknown,Szekesfehervar Alba Plaza
-CECE,visa,,unknown,unknown
-ENYING,visa,,unknown,unknown
-SÁRBOGÁRD,visa,,unknown,unknown
-SARBOGARD,visa,,unknown,unknown
-POLGÁRDI,visa,,unknown,unknown
-DUNAUJVAROS,visa,,unknown,unknown
-DUNAÚJVÁROS,visa,,unknown,unknown
-SZEKESFEHERVAR,visa,,unknown,unknown
-SZABADEGYHÁZA,visa,,unknown,unknown
-SZÉKESFEHÉRVÁR,visa,,unknown,unknown
-BAKONYCSERNYE,visa,,unknown,unknown
-PUSZTASZABOLCS,visa,,unknown,unknown
-BODAJK,visa,,unknown,unknown
-GÁRDONY,visa,,unknown,unknown
-MOR,visa,,unknown,unknown
-MÓR,visa,,unknown,unknown
-ERCSI,visa,,unknown,unknown
-MARTONVÁSÁR,visa,,unknown,unknown
-MARTONVASAR,visa,,unknown,unknown
-BICSKE,visa,,unknown,unknown
-Lepseny,western_union,,unknown,MAGYAR POSTA ZRT
-Enying,western_union,,unknown,MAGYAR POSTA ZRT
-Eloszallas,western_union,,unknown,MAGYAR POSTA ZRT
-Mezofalva,western_union,,unknown,MAGYAR POSTA ZRT
-Varpalota,western_union,,unknown,EXCLUSIVE CHANGE ZRT T102
-Dunaujvaros,western_union,,unknown,BAV 42
-Sarosd,western_union,,unknown,MAGYAR POSTA ZRT
-Aba,western_union,,unknown,MAGYAR POSTA ZRT
-Szekesfehervar,western_union,,unknown,EXCLUSIVE CHANGE ZRT T101
-Seregelyes,western_union,,unknown,MAGYAR POSTA ZRT
-Perkata,western_union,,unknown,MAGYAR POSTA ZRT
-Racalmas,western_union,,unknown,MAGYAR POSTA ZRT
-Agard,western_union,,unknown,MAGYAR POSTA ZRT
-Pusztaszabolcs,western_union,,unknown,MAGYAR POSTA ZRT
-Adony,western_union,,unknown,MAGYAR POSTA ZRT
-Mor,western_union,,unknown,MAGYAR POSTA ZRT
-Gardony,western_union,,unknown,MAGYAR POSTA ZRT
-Csakvar,western_union,,unknown,MAGYAR POSTA ZRT
-Martonvasar,western_union,,unknown,MAGYAR POSTA ZRT
-Bicske,western_union,,unknown,MAGYAR POSTA ZRT
-Ercsi,western_union,,unknown,MAGYAR POSTA ZRT
+Székesfehérvár,audi,"=""8000""",Procar
+unknown,ionity,unknown,Kajászó (dir. Balaton)
+Székesfehérvár,kfc_amrest,"=""8000""",KFC Székesfehérvár M7
+Székesfehérvár,mercedes_benz,"=""8000""",Szervizcentrum Fehérvár Kft.
+Székesfehérvár II.,penny,"=""8000""",PENNY
+Sárbogárd,penny,"=""7000""",PENNY
+Gárdony,penny,"=""2483""",PENNY
+Dunaújváros Ii.,penny,"=""2400""",PENNY
+Mór,penny,"=""8060""",PENNY
+Enying,penny,"=""8130""",PENNY
+Dunaújváros I.,penny,"=""2400""",PENNY
+Székesfehérvár,penny,"=""8000""",PENNY
+unknown,pepco,unknown,Pepco
+SZÉKESFEHÉRVÁR,shell,"=""8000""",SZÉKESFEHÉRVÁR M7 A
+DUNAÚJVÁROS,shell,"=""2400""",DUNAÚJVÁROS
+unknown,skoda,"=""8000""",Wolf Auto
+Szekesfehervar,starbucks_eu,"=""8000""",Szekesfehervar Alba Plaza
+CECE,visa,"=""7013""",unknown
+ENYING,visa,"=""8130""",unknown
+SÁRBOGÁRD,visa,"=""7000""",unknown
+SARBOGARD,visa,"=""7000""",unknown
+POLGÁRDI,visa,"=""8154""",unknown
+DUNAUJVAROS,visa,"=""2400""",unknown
+DUNAÚJVÁROS,visa,"=""2400""",unknown
+SZEKESFEHERVAR,visa,"=""8000""",unknown
+SZABADEGYHÁZA,visa,"=""2432""",unknown
+SZÉKESFEHÉRVÁR,visa,"=""8000""",unknown
+BAKONYCSERNYE,visa,"=""8056""",unknown
+PUSZTASZABOLCS,visa,"=""2490""",unknown
+BODAJK,visa,"=""8053""",unknown
+GÁRDONY,visa,"=""2483""",unknown
+MOR,visa,"=""8060""",unknown
+MÓR,visa,"=""8060""",unknown
+ERCSI,visa,"=""2451""",unknown
+MARTONVÁSÁR,visa,"=""2462""",unknown
+MARTONVASAR,visa,"=""2462""",unknown
+BICSKE,visa,"=""2060""",unknown
+Lepseny,western_union,"=""8132""",MAGYAR POSTA ZRT
+Enying,western_union,"=""8130""",MAGYAR POSTA ZRT
+Eloszallas,western_union,"=""2424""",MAGYAR POSTA ZRT
+Mezofalva,western_union,"=""2422""",MAGYAR POSTA ZRT
+Varpalota,western_union,"=""8100""",EXCLUSIVE CHANGE ZRT T102
+Dunaujvaros,western_union,"=""2400""",BAV 42
+Sarosd,western_union,"=""2433""",MAGYAR POSTA ZRT
+Aba,western_union,"=""8127""",MAGYAR POSTA ZRT
+Szekesfehervar,western_union,"=""8000""",EXCLUSIVE CHANGE ZRT T101
+Seregelyes,western_union,"=""8111""",MAGYAR POSTA ZRT
+Perkata,western_union,"=""2431""",MAGYAR POSTA ZRT
+Racalmas,western_union,"=""2459""",MAGYAR POSTA ZRT
+Agard,western_union,"=""2484""",MAGYAR POSTA ZRT
+Pusztaszabolcs,western_union,"=""2490""",MAGYAR POSTA ZRT
+Adony,western_union,"=""2457""",MAGYAR POSTA ZRT
+Mor,western_union,"=""8060""",MAGYAR POSTA ZRT
+Gardony,western_union,"=""2483""",MAGYAR POSTA ZRT
+Csakvar,western_union,"=""8083""",MAGYAR POSTA ZRT
+Martonvasar,western_union,"=""2462""",MAGYAR POSTA ZRT
+Bicske,western_union,"=""2061""",MAGYAR POSTA ZRT
+Ercsi,western_union,"=""2451""",MAGYAR POSTA ZRT

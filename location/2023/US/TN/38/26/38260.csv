@@ -1,11 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25234548,fedex,,,Troy,TN,,US,+1 800-463-3339,https://local.fedex.com/en-us/tn/troy/mklgb,,FedEx,Q459477
-159065,marathon_petroleum_us,LITTLE GENERAL 57,,TROY,TN,,US,+1 731-536-4016,,,Marathon,Q458363
-https://restaurants.subway.com/#14898778,subway,Subway in EW James Store,,Troy Obion,TN,,US,+1 731-536-0106,https://restaurants.subway.com/united-states/tn/troy/510-e-harper-st,Mo-Su 08:00-21:00,Subway,Q244457
-1385058,usps,TROY,,TROY,TN,,US,+1 731-536-4534,,Mo-Fr 08:00-16:00; Sa 09:00-12:00,United States Postal Service,Q668687
-3826000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,214 W HARPER ST,TROY,TN,,US,,,,United States Postal Service,Q668687
-3826000002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,214 W HARPER ST,TROY,TN,,US,,,,United States Postal Service,Q668687
-3826000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,214 W HARPER ST,TROY,TN,,US,,,,United States Postal Service,Q668687
-,visa,,,TROY,TN,,US,,,,,
-,visa,,,TROY,TN,,US,,,,,
-,visa,,,TROY,TN,,US,,,,,
+2946,dollar_general,Dollar General,,Troy,TN,38260,US,+1 731-624-1034,https://www.dollargeneral.com/store-directory/tn/troy/2946,Mo-Su 08:00-22:00,Dollar General,Q145168
+33699,family_dollar_us,FAMILY DOLLAR #13699,,Troy,TN,38260,US,+1 731-624-1654,https://www.familydollar.com/locations/tn/troy/33699/,Mo-Su 08:00-21:00,Family Dollar,Q5433101
+https://local.fedex.com/#25234548,fedex,,,Troy,TN,38260,US,+1 800-463-3339,https://local.fedex.com/en-us/tn/troy/mklgb,,FedEx,Q459477
+159065,marathon_petroleum_us,LITTLE GENERAL 57,,TROY,TN,38260,US,+1 731-536-4016,,,Marathon,Q458363
+10061082,shell,722 S US HIGHWAY 51,,TROY,TN,38260,US,+1 731-536-9975,https://find.shell.com/us/fuel/10061082-722-s-us-highway-51,24/7,Shell,Q110716465
+https://restaurants.subway.com/#14898778,subway,Subway in EW James Store,,Troy Obion,TN,38260,US,+1 731-536-0106,https://restaurants.subway.com/united-states/tn/troy/510-e-harper-st,Mo-Su 08:00-21:00,Subway,Q244457
+1385058,usps,TROY,,TROY,TN,38260,US,+1 731-536-4534,,Mo-Fr 08:00-16:00; Sa 09:00-12:00,United States Postal Service,Q668687
+3826000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,214 W HARPER ST,TROY,TN,38260,US,,,,United States Postal Service,Q668687
+3826000002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,214 W HARPER ST,TROY,TN,38260,US,,,,United States Postal Service,Q668687
+3826000003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,214 W HARPER ST,TROY,TN,38260,US,,,,United States Postal Service,Q668687
+,visa,,,TROY,TN,38260,US,,,,,
+,visa,,,TROY,TN,38260,US,,,,,
+,visa,,,TROY,TN,38260,US,,,,,
+312233a7b778823c2f2583578852b722,western_union,DOLLAR GENERAL #2946,,Troy,TN,38260,US,+1 731-624-1034,https://location.westernunion.com/us/tn/troy/312233a7b778823c2f2583578852b722,Mo-Fr 08:00-22:00; Sa-Su 07:00-22:00,Western Union,Q861042

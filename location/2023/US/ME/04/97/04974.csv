@@ -1,9 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-71881,bluerhino,C & S - Toziers Market #3028,,Searsport,ME,,US,+1 207-548-6220,,,Blue Rhino,Q65681213
-1381095,usps,SEARSPORT,,SEARSPORT,ME,,US,+1 207-548-2703,,Mo-Fr 08:30-16:30; Sa 08:30-11:30,United States Postal Service,Q668687
-0497400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4 WATER ST,SEARSPORT,ME,,US,,,,United States Postal Service,Q668687
-0497400004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4 WATER ST,SEARSPORT,ME,,US,,,,United States Postal Service,Q668687
-0497400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4 WATER ST,SEARSPORT,ME,,US,,,,United States Postal Service,Q668687
-0497400003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4 WATER ST,SEARSPORT,ME,,US,,,,United States Postal Service,Q668687
-,visa,,,SEARSPORT,ME,,US,,,,,
-,visa,,,SEARSPORT,ME,,US,,,,,
+71881,bluerhino,C & S - Toziers Market #3028,,Searsport,ME,04974,US,+1 207-548-6220,,,Blue Rhino,Q65681213
+17255,dollar_general,Dollar General,,Searsport,ME,04974,US,+1 207-404-2896,https://www.dollargeneral.com/store-directory/me/searsport/17255,Mo-Su 08:00-22:00,Dollar General,Q145168
+1381095,usps,SEARSPORT,,SEARSPORT,ME,04974,US,+1 207-548-2703,,Mo-Fr 08:30-16:30; Sa 08:30-11:30,United States Postal Service,Q668687
+0497400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4 WATER ST,SEARSPORT,ME,04974,US,,,,United States Postal Service,Q668687
+0497400004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4 WATER ST,SEARSPORT,ME,04974,US,,,,United States Postal Service,Q668687
+0497400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4 WATER ST,SEARSPORT,ME,04974,US,,,,United States Postal Service,Q668687
+0497400003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4 WATER ST,SEARSPORT,ME,04974,US,,,,United States Postal Service,Q668687
+,visa,,,SEARSPORT,ME,04974,US,,,,,
+,visa,,,SEARSPORT,ME,04974,US,,,,,
+58a2ab8707ec4a23031fdd0c2c86af9e,western_union,DOLLAR GENERAL #17255,,Searsport,ME,04974,US,+1 207-404-2896,https://location.westernunion.com/us/me/searsport/58a2ab8707ec4a23031fdd0c2c86af9e,Mo-Su 08:00-22:00,Western Union,Q861042
+914f24cd71ae9842f00baeeec8322662,western_union,TOZIER'S FAMILY MARKET,,Searsport,ME,04974,US,+1 207-548-6220,https://location.westernunion.com/us/me/searsport/914f24cd71ae9842f00baeeec8322662,Mo-Fr 05:30-22:00; Sa 07:00-22:00; Su 07:00-21:00,Western Union,Q861042

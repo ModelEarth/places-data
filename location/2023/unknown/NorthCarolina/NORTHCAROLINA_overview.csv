@@ -1,9 +1,9 @@
 City,Place Name,Zipcode,Name
-Charlotte,teds_montana_grill,7404 Waverly Walk Ave Charlotte NC 28277,unknown,Ted's Montana Grill
-Durham,teds_montana_grill,6911 Fayetteville Rd Suite 102 Durham NC 27713,unknown,Ted's Montana Grill
-Charlotte,willscot,,unknown,Mobile Offices and Portable Storage in Charlotte
-Raleigh,willscot,,unknown,Mobile Offices and Portable Storage in Knightdale
-Maysville,willscot,,unknown,Mobile Offices and Portable Storage in Maysville
-Greensboro,willscot,,unknown,Mobile Offices and Portable Storage in Greensboro
-Fayetteville,willscot,,unknown,Mobile Offices and Portable Storage in Fayetteville
-Asheville,willscot,,unknown,Mobile Offices and Portable Storage in Fletcher
+Charlotte,teds_montana_grill,"=""Charlotte, NC 28277""",Ted's Montana Grill
+Durham,teds_montana_grill,"=""Durham, NC 27713""",Ted's Montana Grill
+Charlotte,willscot,"=""28269""",Mobile Offices and Portable Storage in Charlotte
+Raleigh,willscot,"=""27545""",Mobile Offices and Portable Storage in Knightdale
+Maysville,willscot,"=""28555""",Mobile Offices and Portable Storage in Maysville
+Greensboro,willscot,"=""27405""",Mobile Offices and Portable Storage in Greensboro
+Fayetteville,willscot,"=""28306""",Mobile Offices and Portable Storage in Fayetteville
+Asheville,willscot,"=""28732""",Mobile Offices and Portable Storage in Fletcher

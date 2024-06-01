@@ -1,13 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00867,audi,Central-Garage H. Böckmann AG,"Benknerstrasse 20, 8730 Uznach",Uznach,Saint Gallen,,CH,+41 55 285 20 80,,,Audi,Q23317
-92630071,deichmann,DOSENBACH Filiale Uznach Burgerfeldstrasse 15,,Uznach,Sankt Gallen,,CH,+41 55 280 50 80,https://stores.dosenbach.ch/ch-de/ch/sankt-gallen/uznach/burgerfeldstrasse-15,Mo-Th 09:00-19:00; Fr 09:00-20:00; Sa 08:00-17:00,Dosenbach,Q2677329
-,visa,,,UZNACH,SG,,CH,,,,,
-,visa,,,UZNACH,SG,,CH,,,,,
-,visa,,,UZNACH,SG,,CH,,,,,
-,visa,,,UZNACH,SG,,CH,,,,,
-,visa,,,UZNACH,SG,,CH,,,,,
-,visa,,,UZNACH,SG,,CH,,,,,
-,visa,,,UZNACH,SG,,CH,,,,,
-,visa,,,UZNACH,SG,,CH,,,,,
-,visa,,,UZNACH,SG,,CH,,,,,
-6f29fa09b423865c63a845b34fda2733,western_union,SBB CFF FFS,,Uznach,SG,,CH,+41 800 007 107,https://location.westernunion.com/ch/sg/uznach/6f29fa09b423865c63a845b34fda2733,Mo-Fr 09:00-18:00; Sa 08:00-16:00,Western Union,Q861042
+CHEA00867,audi,Central-Garage H. Böckmann AG,"Benknerstrasse 20, 8730 Uznach",Uznach,Saint Gallen,8730,CH,+41 55 285 20 80,,,Audi,Q23317
+92630071,deichmann,DOSENBACH Filiale Uznach Burgerfeldstrasse 15,,Uznach,Sankt Gallen,8730,CH,+41 55 280 50 80,https://stores.dosenbach.ch/ch-de/ch/sankt-gallen/uznach/burgerfeldstrasse-15,Mo-Th 09:00-19:00; Fr 09:00-20:00; Sa 08:00-17:00,Dosenbach,Q2677329
+,visa,,,UZNACH,SG,8730,CH,,,,,
+,visa,,,UZNACH,SG,8730,CH,,,,,
+,visa,,,UZNACH,SG,8730,CH,,,,,
+,visa,,,UZNACH,SG,8730,CH,,,,,
+,visa,,,UZNACH,SG,8730,CH,,,,,
+,visa,,,UZNACH,SG,8730,CH,,,,,
+,visa,,,UZNACH,SG,8730,CH,,,,,
+,visa,,,UZNACH,SG,8730,CH,,,,,
+,visa,,,UZNACH,SG,8730,CH,,,,,
+6f29fa09b423865c63a845b34fda2733,western_union,SBB CFF FFS,,Uznach,SG,8730,CH,+41 800 007 107,https://location.westernunion.com/ch/sg/uznach/6f29fa09b423865c63a845b34fda2733,Mo-Fr 09:00-18:00; Sa 08:00-16:00,Western Union,Q861042

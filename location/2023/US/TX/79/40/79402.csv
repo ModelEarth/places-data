@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1371110,usps,LUBBOCK,,LUBBOCK,TX,,US,+1 806-762-7841,,,United States Postal Service,Q668687
-7940200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1515 AVENUE G,LUBBOCK,TX,,US,,,,United States Postal Service,Q668687
-7940200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1515 AVENUE G,LUBBOCK,TX,,US,,,,United States Postal Service,Q668687
-,visa,,,LUBBOCK,TX,,US,,,,,
-,visa,,,LUBBOCK,TX,,US,,,,,
+1371110,usps,LUBBOCK,,LUBBOCK,TX,79402,US,+1 806-762-7841,,,United States Postal Service,Q668687
+7940200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1515 AVENUE G,LUBBOCK,TX,79402,US,,,,United States Postal Service,Q668687
+7940200001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,1515 AVENUE G,LUBBOCK,TX,79402,US,,,,United States Postal Service,Q668687
+,visa,,,LUBBOCK,TX,79402,US,,,,,
+,visa,,,LUBBOCK,TX,79402,US,,,,,

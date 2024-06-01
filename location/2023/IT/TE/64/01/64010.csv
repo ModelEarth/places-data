@@ -1,11 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-143668,conad_it,,"VIA NAZIONALE 95, 64010 CIVITELLA DEL TRONTO",,TE,,IT,+39 0861 917272,https://www.conad.it/ricerca-negozi/margherita-conad-via-nazionale-95-64010-civitella-del-tronto--001701,"Mo-We 08:00-13:00,16:00-19:30; Th 08:00-13:00; Fr-Sa 08:00-13:00,16:00-19:30",Margherita Conad,
-143746,conad_it,Spazio Conad,"CONTRADA RIOMORO 10, 64010 COLONNELLA",,TE,,IT,+39 0861 7991,https://www.conad.it/ricerca-negozi/spazio-conad-contrada-riomoro-10-64010-colonnella--009720,Mo-Su 09:00-21:00,Spazio Conad,Q118130063
-195,dan_john,DAN JOHN COLONNELLA – CC VAL VIBRATA,,Colonnella,Teramo,,IT,-,https://stores.danjohn.com/it/italia/teramo/colonnella,,Dan John,Q116304215
-1012711556,deichmann,DEICHMANN negozio Colonnella Via Riomoro 210,,Colonnella,Teramo,,IT,+39 0861 747026,https://stores.deichmann.com/it-it/it/teramo/colonnella/via-riomoro-210,Mo-Su 09:00-21:00,Deichmann,Q664543
-1576,gamestop_it,COLONNELLA,,Colonnella,TE,,IT,+39 0861 175 7471,,Mo-Su 09:00-21:00,GameStop,Q202210
-,visa,,,CIVITELLA DEL TRONTO,TE,,IT,,,,,
-,visa,,,TORRICELLA SICURA,TE,,IT,,,,,
-,visa,,,COLONNELLA,TE,,IT,,,,,
-18e2453ffcc895bd2948f682f07fca69,western_union,CINELLI RICCARDO,,Civitella Del Tronto,TERAMO,,IT,+39 0861 917349,https://location.westernunion.com/it/teramo/civitella-del-tronto/18e2453ffcc895bd2948f682f07fca69,Mo-Sa 07:30-20:00,Western Union,Q861042
-1c680d5c5f1562a4528d52490868b37e,western_union,EMANUELA FRANCHI,,Ancarano,TERAMO,,IT,+39 339 412 7575,https://location.westernunion.com/it/teramo/ancarano/1c680d5c5f1562a4528d52490868b37e,Mo-Su 08:00-20:30,Western Union,Q861042
+143668,conad_it,,"VIA NAZIONALE 95, 64010 CIVITELLA DEL TRONTO",,TE,64010,IT,+39 0861 917272,https://www.conad.it/ricerca-negozi/margherita-conad-via-nazionale-95-64010-civitella-del-tronto--001701,"Mo-We 08:00-13:00,16:00-19:30; Th 08:00-13:00; Fr-Sa 08:00-13:00,16:00-19:30",Margherita Conad,
+143746,conad_it,Spazio Conad,"CONTRADA RIOMORO 10, 64010 COLONNELLA",,TE,64010,IT,+39 0861 7991,https://www.conad.it/ricerca-negozi/spazio-conad-contrada-riomoro-10-64010-colonnella--009720,Mo-Su 09:00-21:00,Spazio Conad,Q118130063
+195,dan_john,DAN JOHN COLONNELLA – CC VAL VIBRATA,,Colonnella,Teramo,64010,IT,-,https://stores.danjohn.com/it/italia/teramo/colonnella,,Dan John,Q116304215
+1012711556,deichmann,DEICHMANN negozio Colonnella Via Riomoro 210,,Colonnella,Teramo,64010,IT,+39 0861 747026,https://stores.deichmann.com/it-it/it/teramo/colonnella/via-riomoro-210,Mo-Su 09:00-21:00,Deichmann,Q664543
+1576,gamestop_it,COLONNELLA,,Colonnella,TE,64010,IT,+39 0861 175 7471,,Mo-Su 09:00-21:00,GameStop,Q202210
+,visa,,,CIVITELLA DEL TRONTO,TE,64010,IT,,,,,
+,visa,,,TORRICELLA SICURA,TE,64010,IT,,,,,
+,visa,,,COLONNELLA,TE,64010,IT,,,,,
+18e2453ffcc895bd2948f682f07fca69,western_union,CINELLI RICCARDO,,Civitella Del Tronto,TERAMO,64010,IT,+39 0861 917349,https://location.westernunion.com/it/teramo/civitella-del-tronto/18e2453ffcc895bd2948f682f07fca69,Mo-Sa 07:30-20:00,Western Union,Q861042
+1c680d5c5f1562a4528d52490868b37e,western_union,EMANUELA FRANCHI,,Ancarano,TERAMO,64010,IT,+39 339 412 7575,https://location.westernunion.com/it/teramo/ancarano/1c680d5c5f1562a4528d52490868b37e,Mo-Su 08:00-20:30,Western Union,Q861042

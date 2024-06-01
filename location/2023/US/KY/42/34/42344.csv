@@ -1,8 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1365265,usps,GRAHAM,,GRAHAM,KY,,US,+1 270-338-5252,,Mo-Fr 11:30-15:30; Sa 11:00-13:00,United States Postal Service,Q668687
-4234400000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4909 STATE ROUTE 175 S,GRAHAM,KY,,US,,,,United States Postal Service,Q668687
-4234400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4909 STATE ROUTE 175 S,GRAHAM,KY,,US,,,,United States Postal Service,Q668687
-4234400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4909 STATE ROUTE 175 S,GRAHAM,KY,,US,,,,United States Postal Service,Q668687
-,visa,,,GRAHAM,KY,,US,,,,,
-,visa,,,GRAHAM,KY,,US,,,,,
-,visa,,,GRAHAM,KY,,US,,,,,
+20247,dollar_general,Dollar General,,Graham,KY,42344,US,+1 270-807-0875,https://www.dollargeneral.com/store-directory/ky/graham/20247,Mo-Su 08:00-22:00,Dollar General,Q145168
+1365265,usps,GRAHAM,,GRAHAM,KY,42344,US,+1 270-338-5252,,Mo-Fr 11:30-15:30; Sa 11:00-13:00,United States Postal Service,Q668687
+4234400000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,4909 STATE ROUTE 175 S,GRAHAM,KY,42344,US,,,,United States Postal Service,Q668687
+4234400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4909 STATE ROUTE 175 S,GRAHAM,KY,42344,US,,,,United States Postal Service,Q668687
+4234400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,4909 STATE ROUTE 175 S,GRAHAM,KY,42344,US,,,,United States Postal Service,Q668687
+,visa,,,GRAHAM,KY,42344,US,,,,,
+,visa,,,GRAHAM,KY,42344,US,,,,,
+,visa,,,GRAHAM,KY,42344,US,,,,,
+fa2b68be992fbca2ade9c5eb16dba2b8,western_union,DOLLAR GENERAL #20247,,Graham,KY,42344,US,+1 270-807-0875,https://location.westernunion.com/us/ky/graham/fa2b68be992fbca2ade9c5eb16dba2b8,Mo-Su 08:00-22:00,Western Union,Q861042

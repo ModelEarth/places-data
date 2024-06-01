@@ -1,56 +1,56 @@
 City,Place Name,Zipcode,Name
-Guimarães,aldi_nord_pt,,unknown,ALDI Creixomil
-Esposende,aldi_nord_pt,,unknown,ALDI Esposende
-Braga,aldi_nord_pt,,unknown,ALDI Braga
-Nespereira,aldi_nord_pt,,unknown,ALDI Nespereira
-Fafe,aldi_nord_pt,,unknown,ALDI Fafe
-Lagoa,auchan_pt,EN 125 Quinta da Bem Posta Lagoa Lagoa 8400-701 Portugal,unknown,Auchan Lagoa
-Vila Nova de Famalicão,audi,Zona Industrial da Variante Lote 13 4764-901 Vila Nova de Famalicão,unknown,BL Motor
-Guimarães,audi,Rua Joaquim Ribeiro Moura 886 4835-015 Guimarães,unknown,Jomecsport
-Braga,audi,Avenida Barros e Soares Nogueira 4715-214 Braga,unknown,Jomecsport
-Torres Vedras,avis,,unknown,Avis Portugal Torres Vedras
-Felgueiras,burgerking,,unknown,Burger King
-Póvoa de Lanhoso,continente_pt,,unknown,Continente Bom Dia Póvoa de Lanhoso
-Cabeceiras de Basto,continente_pt,,unknown,Continente Bom Dia Cabeceiras de Basto
-Vizela,continente_pt,,unknown,Continente Modelo Vizela (São João)
-Braga,continente_pt,,unknown,Continente Bom Dia Braga Oficina São José
-Vila Frescainha (São Pedro),continente_pt,,unknown,Continente Modelo Barcelos
-Celeirós,continente_pt,,unknown,Continente Bom Dia Celeirós
-Fafe,continente_pt,,unknown,Continente Modelo Fafe
-Guimarães,continente_pt,,unknown,Continente Guimarães
-Esposende,continente_pt,,unknown,Continente Modelo Esposende
-Caldelas,continente_pt,,unknown,Continente Bom Dia Caldas das Taipas
-Vila Verde,continente_pt,,unknown,Continente Bom Dia Vila Verde
-Barcelos,continente_pt,,unknown,Continente Bom Dia Barcelos
-Braga,hm,,unknown,C.C. Nova Arcada
-Barcelos,ionity,,unknown,Barcelos S-N
-Viana do Castelo,kiwoko,,unknown,KIWOKO LIMA
-Braga,mcdonalds_pt,,unknown,McDonald&#39;s Braga DUME
-Sesimbra,mcdonalds_pt,,unknown,McDonald&#39;s Sesimbra
-Bragan&#231;a,mcdonalds_pt,,unknown,McDonald&#39;s Bragan&#231;a
-Braga Parque,mcdonalds_pt,,unknown,McDonald&#39;s Braga Parque
-Braga - Minho Center,mcdonalds_pt,,unknown,McDonald&#39;s Braga Minho Center
-Maximinos,mcdonalds_pt,,unknown,McDonald&#39;s Braga Maximinos
-Braga - Gualtar,mcdonalds_pt,,unknown,McDonald&#39;s Braga Gualtar
-Braga  - Avenida Central,mcdonalds_pt,,unknown,McDonald&#39;s Braga Av. Central
-Barcelos,mercedes_benz,,unknown,"Carclasse - Comércio de Automóveis, S.A."
-Braga,mercedes_benz,,unknown,"Carclasse - Comércio de Automóveis, S.A."
-Guimarães,mercedes_benz,,unknown,"Carclasse - Comércio de Automóveis, S.A."
-Vila Nova de Famalicão,mercedes_benz,,unknown,"Carclasse - Comércio de Automóveis, S.A."
-Barcelos,pepco,,unknown,Pepco
-Braga,pepco,,unknown,Pepco
-Baguim do Monte,shell,,unknown,Gondomar
-Esposende,shell,,unknown,Marinhas
-Braga,shell,,unknown,Braga Padre Júlio
-unknown,skoda,,unknown,M. & COSTAS
-Braga,sunglass_hut_2,C. C. SHOPPING BRAGA PARQUE Quinta Congregados São Vitor,unknown,Braga Parque
-Braga,western_union,,unknown,LUCDEIA
-Guimaraes,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Urgezes,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Vieira Do Minho,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Caldas De Vizela,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Fafe,western_union,,unknown,PARAISO DAS JOIAS
-Fafe  Zona Urbana,western_union,,unknown,N VIAGENS
-Cabeceiras De Basto,western_union,,unknown,CAIXA DE CREDITO AGRICOLA
-Celorico De Basto,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Gaviao,western_union,,unknown,GAVIAO
+Guimarães,aldi_nord_pt,"=""4835-106""",ALDI Creixomil
+Esposende,aldi_nord_pt,"=""4740-574""",ALDI Esposende
+Braga,aldi_nord_pt,"=""4715-275""",ALDI Braga
+Nespereira,aldi_nord_pt,"=""4835-472""",ALDI Nespereira
+Fafe,aldi_nord_pt,"=""4820-142""",ALDI Fafe
+Lagoa,auchan_pt,"=""8400-701""",Auchan Lagoa
+Vila Nova de Famalicão,audi,"=""4764-901""",BL Motor
+Guimarães,audi,"=""4835-015""",Jomecsport
+Braga,audi,"=""4715-214""",Jomecsport
+Torres Vedras,avis,"=""2660 628""",Avis Portugal Torres Vedras
+Felgueiras,burgerking,"=""4610-108""",Burger King
+Póvoa de Lanhoso,continente_pt,"=""4830-512""",Continente Bom Dia Póvoa de Lanhoso
+Cabeceiras de Basto,continente_pt,"=""4860-306""",Continente Bom Dia Cabeceiras de Basto
+Vizela,continente_pt,"=""4815-401""",Continente Modelo Vizela (São João)
+Braga,continente_pt,"=""4710-913""",Continente Bom Dia Braga Oficina São José
+Vila Frescainha (São Pedro),continente_pt,"=""4750-850""",Continente Modelo Barcelos
+Celeirós,continente_pt,"=""4705-474""",Continente Bom Dia Celeirós
+Fafe,continente_pt,"=""4820-273""",Continente Modelo Fafe
+Guimarães,continente_pt,"=""4805-075""",Continente Guimarães
+Esposende,continente_pt,"=""4740-010""",Continente Modelo Esposende
+Caldelas,continente_pt,"=""4805-699""",Continente Bom Dia Caldas das Taipas
+Vila Verde,continente_pt,"=""4730-180""",Continente Bom Dia Vila Verde
+Barcelos,continente_pt,"=""4750-234""",Continente Bom Dia Barcelos
+Braga,hm,"=""4700 - 038""",C.C. Nova Arcada
+Barcelos,ionity,unknown,Barcelos S-N
+Viana do Castelo,kiwoko,"=""4935-202""",KIWOKO LIMA
+Braga,mcdonalds_pt,"=""4700-010""",McDonald&#39;s Braga DUME
+Sesimbra,mcdonalds_pt,"=""2970-841""",McDonald&#39;s Sesimbra
+Bragan&#231;a,mcdonalds_pt,"=""5300-007""",McDonald&#39;s Bragan&#231;a
+Braga Parque,mcdonalds_pt,"=""4710-427 Braga""",McDonald&#39;s Braga Parque
+Braga - Minho Center,mcdonalds_pt,"=""4715-249""",McDonald&#39;s Braga Minho Center
+Maximinos,mcdonalds_pt,"=""4705-076""",McDonald&#39;s Braga Maximinos
+Braga - Gualtar,mcdonalds_pt,"=""4710-416""",McDonald&#39;s Braga Gualtar
+Braga  - Avenida Central,mcdonalds_pt,"=""4710-229""",McDonald&#39;s Braga Av. Central
+Barcelos,mercedes_benz,"=""4750-854""","Carclasse - Comércio de Automóveis, S.A."
+Braga,mercedes_benz,"=""4715-214""","Carclasse - Comércio de Automóveis, S.A."
+Guimarães,mercedes_benz,"=""4835-400""","Carclasse - Comércio de Automóveis, S.A."
+Vila Nova de Famalicão,mercedes_benz,"=""4760-774""","Carclasse - Comércio de Automóveis, S.A."
+Barcelos,pepco,unknown,Pepco
+Braga,pepco,unknown,Pepco
+Baguim do Monte,shell,"=""4435-667""",Gondomar
+Esposende,shell,"=""4740-209""",Marinhas
+Braga,shell,"=""4710-413""",Braga Padre Júlio
+unknown,skoda,"=""4710-439""",M. & COSTAS
+Braga,sunglass_hut_2,"=""4710427""",Braga Parque
+Braga,western_union,"=""4710 443""",LUCDEIA
+Guimaraes,western_union,"=""4800999""","CTT - CORREIOS DE PORTUGAL, SA"
+Urgezes,western_union,"=""4810997""","CTT - CORREIOS DE PORTUGAL, SA"
+Vieira Do Minho,western_union,"=""4850999""","CTT - CORREIOS DE PORTUGAL, SA"
+Caldas De Vizela,western_union,"=""4815999""","CTT - CORREIOS DE PORTUGAL, SA"
+Fafe,western_union,"=""4820 276""",PARAISO DAS JOIAS
+Fafe  Zona Urbana,western_union,"=""4820279""",N VIAGENS
+Cabeceiras De Basto,western_union,"=""4860-363""",CAIXA DE CREDITO AGRICOLA
+Celorico De Basto,western_union,"=""4890998""","CTT - CORREIOS DE PORTUGAL, SA"
+Gaviao,western_union,"=""6040999""",GAVIAO

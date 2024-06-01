@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DE031045,aldi_nord_de,ALDI Nord,,Stadtroda,Thüringen,,DE,+49 800 7234870,,Mo-Sa 07:00-20:00,ALDI Nord,Q41171373
-1983,netto_de,Netto Marken-Discount,,Stadtroda,Thüringen,,DE,,https://www.netto-online.de/filialen/stadtroda/august-bebel-str-10-b/1983,Mo-Fr 07:00-21:00; Sa 07:00-20:00,Netto Marken-Discount,Q879858
-https://restaurants.subway.com/#14927099,subway,Subway Autohof Stadtroda,,Quirla,TH,,DE,+49 36428 130487,https://restaurants.subway.com/de/deutschland/th/quirla/hauptstraße-39,Mo-Fr 08:00-18:00; Sa-Su 11:00-18:00,Subway,Q244457
-,visa,,,LIPPERSDORF,THUERINGEN,,DE,,,,,
-,visa,,,STADTRODA,THUERINGEN,,DE,,,,,
-,visa,,,STADTRODA,THUERINGEN,,DE,,,,,
+DE031045,aldi_nord_de,ALDI Nord,,Stadtroda,Thüringen,07646,DE,+49 800 7234870,,Mo-Sa 07:00-20:00,ALDI Nord,Q41171373
+1983,netto_de,Netto Marken-Discount,,Stadtroda,Thüringen,07646,DE,,https://www.netto-online.de/filialen/stadtroda/august-bebel-str-10-b/1983,Mo-Fr 07:00-21:00; Sa 07:00-20:00,Netto Marken-Discount,Q879858
+https://restaurants.subway.com/#14927099,subway,Subway Autohof Stadtroda,,Quirla,TH,07646,DE,+49 36428 130487,https://restaurants.subway.com/de/deutschland/th/quirla/hauptstraße-39,Mo-Fr 08:00-18:00; Sa-Su 11:00-18:00,Subway,Q244457
+,visa,,,LIPPERSDORF,THUERINGEN,07646,DE,,,,,
+,visa,,,STADTRODA,THUERINGEN,07646,DE,,,,,
+,visa,,,STADTRODA,THUERINGEN,07646,DE,,,,,

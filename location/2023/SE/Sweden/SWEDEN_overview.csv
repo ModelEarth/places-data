@@ -1,8 +1,8 @@
 City,Place Name,Zipcode,Name
-Lund,bmw_group,,unknown,Autogruppen i Lund AB
-Färnäs,bmw_group,,unknown,"M-Bilar Group AB, Mora SFL"
-Partille,bmw_group,,unknown,Mechanum Sverige AB / Partille
-Eskilstuna,bmw_group,,unknown,"M-Bilar Group AB, Eskilstuna"
-Karlstad,bmw_group,,unknown,GMC Karlstad AB
-Gothenburg,jll,,unknown,Gothenburg
-Stockholm,jll,,unknown,Stockholm
+Lund,bmw_group,"=""224 78""",Autogruppen i Lund AB
+Färnäs,bmw_group,"=""792 75""","M-Bilar Group AB, Mora SFL"
+Partille,bmw_group,"=""433 38""",Mechanum Sverige AB / Partille
+Eskilstuna,bmw_group,"=""633 47""","M-Bilar Group AB, Eskilstuna"
+Karlstad,bmw_group,"=""652 21""",GMC Karlstad AB
+Gothenburg,jll,"=""411 36""",Gothenburg
+Stockholm,jll,"=""111 81""",Stockholm

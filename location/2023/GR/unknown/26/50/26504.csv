@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-697,ab_gr,ΑΒ Βασιλόπουλος,"Αθηνών 17-19, 26504 ΡΙΟ, Greece",ΡΙΟ,,,GR,,https://www.ab.gr/storedetails/rio,,AB,Q4721807
-,visa,,,RIO,,,GR,,,,,
-,visa,,,AGHIOS VASSILIOS,,,GR,,,,,
-,visa,,,PATRA,,,GR,,,,,
+697,ab_gr,ΑΒ Βασιλόπουλος,"Αθηνών 17-19, 26504 ΡΙΟ, Greece",ΡΙΟ,,26504,GR,,https://www.ab.gr/storedetails/rio,,AB,Q4721807
+,visa,,,RIO,,26504,GR,,,,,
+,visa,,,AGHIOS VASSILIOS,,26504,GR,,,,,
+,visa,,,PATRA,,26504,GR,,,,,

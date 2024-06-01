@@ -1,7 +1,7 @@
 City,Place Name,Zipcode,Name
-Alytus,deichmann,,unknown,DEICHMANN parduotuvė Alytus Santaikos G. 34
-Klaipeda,hugo_boss,,unknown,Hugo Store
-Alytus,orlen,,unknown,ORLEN Alytaus
-Alytus,pepco,,unknown,Pepco
-unknown,pepco,,unknown,Pepco
-Alytus,western_union,,unknown,ALYTAUS PUTINU PASTO
+Alytus,deichmann,"=""62123""",DEICHMANN parduotuvė Alytus Santaikos G. 34
+Klaipeda,hugo_boss,"=""91182""",Hugo Store
+Alytus,orlen,"=""62107""",ORLEN Alytaus
+Alytus,pepco,unknown,Pepco
+unknown,pepco,unknown,Pepco
+Alytus,western_union,"=""62020""",ALYTAUS PUTINU PASTO

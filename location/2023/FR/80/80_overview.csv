@@ -1,20 +1,20 @@
 City,Place Name,Zipcode,Name
-Amiens,hugo_boss,,unknown,BOSS Store
-Amiens Cedex,hugo_boss,,unknown,BOSS Shoes & Accessories Shop
-SAILLY FLIBEAUCOURT,shell,,unknown,BAIE DE SOMME A16
-PONT REMY,visa,,unknown,unknown
-AMIENS,visa,,unknown,unknown
-MONTDIDIER,visa,,unknown,unknown
-ROYE,visa,,unknown,unknown
-HAM,visa,,unknown,unknown
-SALOUEL,visa,,unknown,unknown
-LONGUEAU,visa,,unknown,unknown
-RIVERY,visa,,unknown,unknown
-CORBIE,visa,,unknown,unknown
-PERONNE,visa,,unknown,unknown
-ALBERT,visa,,unknown,unknown
-FRESSENNEVILLE,visa,,unknown,unknown
-FRIVILLE ESCARBOTIN,visa,,unknown,unknown
-ABBEVILLE,visa,,unknown,unknown
-DOULLENS,visa,,unknown,unknown
-Longueau,western_union,,unknown,PRESSE DE LHOTEL DE VILLE
+Amiens,hugo_boss,"=""80000""",BOSS Store
+Amiens Cedex,hugo_boss,"=""80010""",BOSS Shoes & Accessories Shop
+SAILLY FLIBEAUCOURT,shell,"=""80970""",BAIE DE SOMME A16
+PONT REMY,visa,"=""80580""",unknown
+AMIENS,visa,"=""80000""",unknown
+MONTDIDIER,visa,"=""80500""",unknown
+ROYE,visa,"=""80700""",unknown
+HAM,visa,"=""80400""",unknown
+SALOUEL,visa,"=""80480""",unknown
+LONGUEAU,visa,"=""80330""",unknown
+RIVERY,visa,"=""80136""",unknown
+CORBIE,visa,"=""80800""",unknown
+PERONNE,visa,"=""80200""",unknown
+ALBERT,visa,"=""80300""",unknown
+FRESSENNEVILLE,visa,"=""80390""",unknown
+FRIVILLE ESCARBOTIN,visa,"=""80130""",unknown
+ABBEVILLE,visa,"=""80100""",unknown
+DOULLENS,visa,"=""80600""",unknown
+Longueau,western_union,"=""80330""",PRESSE DE LHOTEL DE VILLE

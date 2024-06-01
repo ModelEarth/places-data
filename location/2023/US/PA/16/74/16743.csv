@@ -1,27 +1,29 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-68033,citi,ATM PNC AT SHEETZ,,Port Allegany,PA,,US,,,,Citibank,Q857063
-02474,rite_aid_us,Rite Aid #02474 Port Allegany,,Port Allegany,PA,,US,+1 814-642-5021,https://locations2.riteaid.com.yext-cdn.com/pa/port-allegany/59-north-main-street.html,Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 09:00-17:00,Rite Aid,Q3433273
-166,sheetz,Sheetz,,PORT ALLEGANY,PA,,US,+1 814-642-2258,https://orders.sheetz.com/findASheetz/store/166,24/7,Sheetz,Q7492551
-1378048,usps,PORT ALLEGANY,,PORT ALLEGANY,PA,,US,+1 814-642-2813,,Mo-Fr 08:30-16:30; Sa 09:00-12:00,United States Postal Service,Q668687
-1674300005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,700 N MAIN ST,PORT ALLEGANY,PA,,US,,,,United States Postal Service,Q668687
-1674300003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,303 N MAIN ST,PORT ALLEGANY,PA,,US,,,,United States Postal Service,Q668687
-1674300006,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,37 CHURCH ST,PORT ALLEGANY,PA,,US,,,,United States Postal Service,Q668687
-1674300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,32 N MAIN ST,PORT ALLEGANY,PA,,US,,,,United States Postal Service,Q668687
-1674300011,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,64 W MILL ST,PORT ALLEGANY,PA,,US,,,,United States Postal Service,Q668687
-1674300012,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,64 W MILL ST,PORT ALLEGANY,PA,,US,,,,United States Postal Service,Q668687
-1674300014,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,64 W MILL ST,PORT ALLEGANY,PA,,US,,,,United States Postal Service,Q668687
-1674300000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,64 W MILL ST,PORT ALLEGANY,PA,,US,,,,United States Postal Service,Q668687
-,visa,,,PORT ALLEGANY,PA,,US,,,,,
-,visa,,,PORT ALLEGANY,PA,,US,,,,,
-,visa,,,PORT ALLEGANY,PA,,US,,,,,
-,visa,,,PORT ALLEGANY,PA,,US,,,,,
-,visa,,,PORT ALLEGANY,PA,,US,,,,,
-,visa,,,PORT ALLEGANY,PA,,US,,,,,
-,visa,,,PORT ALLEGHENY,PA,,US,,,,,
-,visa,,,PORT ALLEGANY,PA,,US,,,,,
-,visa,,,PORT ALLEGANY,PA,,US,,,,,
-,visa,,,PORT ALLEGANY,PA,,US,,,,,
-,visa,,,PORT ALLEGANY,PA,,US,,,,,
-,visa,,,PORT ALLEGANY,PA,,US,,,,,
-,visa,,,PORT ALLEGANY,PA,,US,,,,,
-,visa,,,PORT ALLEGANY,PA,,US,,,,,
+68033,citi,ATM PNC AT SHEETZ,,Port Allegany,PA,16743,US,,,,Citibank,Q857063
+10716,dollar_general,Dollar General,,Port Allegany,PA,16743,US,+1 814-642-0244,https://www.dollargeneral.com/store-directory/pa/port-allegany/10716,Mo-Su 08:00-23:00,Dollar General,Q145168
+02474,rite_aid_us,Rite Aid #02474 Port Allegany,,Port Allegany,PA,16743,US,+1 814-642-5021,https://locations2.riteaid.com.yext-cdn.com/pa/port-allegany/59-north-main-street.html,Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 09:00-17:00,Rite Aid,Q3433273
+166,sheetz,Sheetz,,PORT ALLEGANY,PA,16743,US,+1 814-642-2258,https://orders.sheetz.com/findASheetz/store/166,24/7,Sheetz,Q7492551
+1378048,usps,PORT ALLEGANY,,PORT ALLEGANY,PA,16743,US,+1 814-642-2813,,Mo-Fr 08:30-16:30; Sa 09:00-12:00,United States Postal Service,Q668687
+1674300005,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,700 N MAIN ST,PORT ALLEGANY,PA,16743,US,,,,United States Postal Service,Q668687
+1674300003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,303 N MAIN ST,PORT ALLEGANY,PA,16743,US,,,,United States Postal Service,Q668687
+1674300006,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,37 CHURCH ST,PORT ALLEGANY,PA,16743,US,,,,United States Postal Service,Q668687
+1674300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,32 N MAIN ST,PORT ALLEGANY,PA,16743,US,,,,United States Postal Service,Q668687
+1674300011,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,64 W MILL ST,PORT ALLEGANY,PA,16743,US,,,,United States Postal Service,Q668687
+1674300012,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,64 W MILL ST,PORT ALLEGANY,PA,16743,US,,,,United States Postal Service,Q668687
+1674300014,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,64 W MILL ST,PORT ALLEGANY,PA,16743,US,,,,United States Postal Service,Q668687
+1674300000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,64 W MILL ST,PORT ALLEGANY,PA,16743,US,,,,United States Postal Service,Q668687
+,visa,,,PORT ALLEGANY,PA,16743,US,,,,,
+,visa,,,PORT ALLEGANY,PA,16743,US,,,,,
+,visa,,,PORT ALLEGANY,PA,16743,US,,,,,
+,visa,,,PORT ALLEGANY,PA,16743,US,,,,,
+,visa,,,PORT ALLEGANY,PA,16743,US,,,,,
+,visa,,,PORT ALLEGANY,PA,16743,US,,,,,
+,visa,,,PORT ALLEGHENY,PA,16743,US,,,,,
+,visa,,,PORT ALLEGANY,PA,16743,US,,,,,
+,visa,,,PORT ALLEGANY,PA,16743,US,,,,,
+,visa,,,PORT ALLEGANY,PA,16743,US,,,,,
+,visa,,,PORT ALLEGANY,PA,16743,US,,,,,
+,visa,,,PORT ALLEGANY,PA,16743,US,,,,,
+,visa,,,PORT ALLEGANY,PA,16743,US,,,,,
+,visa,,,PORT ALLEGANY,PA,16743,US,,,,,
+41084c0b6a7a5983d02817de9b757183,western_union,RITE AID #2474,,Port Allegany,PA,16743,US,+1 814-642-5021,https://location.westernunion.com/us/pa/port-allegany/41084c0b6a7a5983d02817de9b757183,Mo-Sa 08:00-21:00; Su 09:00-17:00,Western Union,Q861042

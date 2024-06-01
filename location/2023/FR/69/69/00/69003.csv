@@ -1,11 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-FR202802,adidas,adidas Store Lyon,,Lyon,69,,FR,+33 1 73 43 18 06,https://www.adidas.co.uk/storefront/FR202802-lyon-17-rue-du-docteur-bouchut-adidas-store-lyon,,Adidas,Q3895
-R373,apple,Apple Part-Dieu,,Lyon,Rhône,,FR,+33 4 72 13 25 00,https://www.apple.com/fr/retail/part-dieu,Mo-Sa 09:30-20:00,Apple,Q421253
-9926556,hugo_boss,HUGO GL Lyon Part Dieu,,Lyon,69,,FR,,https://www.hugoboss.com/us/storedetail?storeid=9926556,Mo-Sa 09:30-20:00,Hugo Boss,Q491627
-1006153,hugo_boss,BOSS Menswear Shop,,Lyon,69,,FR,+33 4 72 61 99 88,https://www.hugoboss.com/us/storedetail?storeid=1006153,Mo-Sa 09:30-20:00,Hugo Boss,Q491627
-9925452,hugo_boss,BOSS Store,,Lyon,69,,FR,+33 9 70 10 80 01,https://www.hugoboss.com/us/storedetail?storeid=9925452,Mo-Sa 09:30-20:00,Hugo Boss,Q491627
-S042,vans,VANS Store Lyon,,Lyon,Rhône,,FR,+33 4 72 75 67 40,https://www.vans.com/en-us/stores/rhône/lyon/s042,Mo-Sa 09:30-20:00,Vans,Q1135366
-,visa,,,LYON,RHONE,,FR,,,,,
-,visa,,,LYON,RHONE,,FR,,,,,
-,visa,,,LYON,RHONE,,FR,,,,,
-,visa,,,LYON,RHONE,,FR,,,,,
+FR202802,adidas,adidas Store Lyon,,Lyon,69,69003,FR,+33 1 73 43 18 06,https://www.adidas.co.uk/storefront/FR202802-lyon-17-rue-du-docteur-bouchut-adidas-store-lyon,,Adidas,Q3895
+R373,apple,Apple Part-Dieu,,Lyon,Rhône,69003,FR,+33 4 72 13 25 00,https://www.apple.com/fr/retail/part-dieu,Mo-Sa 09:30-20:00,Apple,Q421253
+9926556,hugo_boss,HUGO GL Lyon Part Dieu,,Lyon,69,69003,FR,,https://www.hugoboss.com/us/storedetail?storeid=9926556,Mo-Sa 09:30-20:00,Hugo Boss,Q491627
+1006153,hugo_boss,BOSS Menswear Shop,,Lyon,69,69003,FR,+33 4 72 61 99 88,https://www.hugoboss.com/us/storedetail?storeid=1006153,Mo-Sa 09:30-20:00,Hugo Boss,Q491627
+9925452,hugo_boss,BOSS Store,,Lyon,69,69003,FR,+33 9 70 10 80 01,https://www.hugoboss.com/us/storedetail?storeid=9925452,Mo-Sa 09:30-20:00,Hugo Boss,Q491627
+S042,vans,VANS Store Lyon,,Lyon,Rhône,69003,FR,+33 4 72 75 67 40,https://www.vans.com/en-us/stores/rhône/lyon/s042,Mo-Sa 09:30-20:00,Vans,Q1135366
+,visa,,,LYON,RHONE,69003,FR,,,,,
+,visa,,,LYON,RHONE,69003,FR,,,,,
+,visa,,,LYON,RHONE,69003,FR,,,,,
+,visa,,,LYON,RHONE,69003,FR,,,,,

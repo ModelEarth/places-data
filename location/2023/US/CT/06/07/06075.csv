@@ -1,7 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-15897,dollar_general,Dollar General,,Stafford,CT,,US,+1 860-458-3140,https://www.dollargeneral.com/store-directory/ct/stafford/15897,Mo-Su 08:00-22:00,Dollar General,Q145168
-1434150,usps,STAFFORD,,STAFFORD,CT,,US,+1 860-684-7687,,Mo-Fr 12:30-16:30; Sa 08:00-12:00,United States Postal Service,Q668687
-0607500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,216 EAST ST,STAFFORD,CT,,US,,,,United States Postal Service,Q668687
-0607500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,216 EAST ST,STAFFORD,CT,,US,,,,United States Postal Service,Q668687
-0607500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,216 EAST ST,STAFFORD,CT,,US,,,,United States Postal Service,Q668687
-,visa,,,WATERBURY,CT,,US,,,,,
+15897,dollar_general,Dollar General,,Stafford,CT,06075,US,+1 860-458-3140,https://www.dollargeneral.com/store-directory/ct/stafford/15897,Mo-Su 08:00-22:00,Dollar General,Q145168
+1434150,usps,STAFFORD,,STAFFORD,CT,06075,US,+1 860-684-7687,,Mo-Fr 12:30-16:30; Sa 08:00-12:00,United States Postal Service,Q668687
+0607500001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,216 EAST ST,STAFFORD,CT,06075,US,,,,United States Postal Service,Q668687
+0607500003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,216 EAST ST,STAFFORD,CT,06075,US,,,,United States Postal Service,Q668687
+0607500004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,216 EAST ST,STAFFORD,CT,06075,US,,,,United States Postal Service,Q668687
+,visa,,,WATERBURY,CT,06075,US,,,,,
+0c728fa06e6055206492091134fcba10,western_union,DOLLAR GENERAL #15897,,Stafford,CT,06075,US,+1 860-458-3140,https://location.westernunion.com/us/ct/stafford/0c728fa06e6055206492091134fcba10,Mo-Su 08:00-22:00,Western Union,Q861042

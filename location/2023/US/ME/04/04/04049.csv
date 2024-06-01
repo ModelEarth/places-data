@@ -1,6 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-136841,bluerhino,AG# 10094 - Sleepers Supermarket Limington,,Limington,ME,,US,+1 207-637-2701,,,Blue Rhino,Q65681213
-1370460,usps,LIMINGTON,,LIMINGTON,ME,,US,+1 207-637-2958,,"Mo-Fr 08:30-12:30,13:30-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
-0404900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,189 OSSIPEE TRL,LIMINGTON,ME,,US,,,,United States Postal Service,Q668687
-0404900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,189 OSSIPEE TRL,LIMINGTON,ME,,US,,,,United States Postal Service,Q668687
-0404900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,189 OSSIPEE TRL,LIMINGTON,ME,,US,,,,United States Postal Service,Q668687
+16504,ace_hardware,Sleeper's ACE Limington,,Limington,ME,04049,US,+1 207-637-2701,,Mo-Sa 07:30-20:00; Su 08:00-20:00,Ace Hardware,Q4672981
+136841,bluerhino,AG# 10094 - Sleepers Supermarket Limington,,Limington,ME,04049,US,+1 207-637-2701,,,Blue Rhino,Q65681213
+17003,dollar_general,Dollar General,,Limington,ME,04049,US,+1 207-352-4220,https://www.dollargeneral.com/store-directory/me/limington/17003,Mo-Su 08:00-22:00,Dollar General,Q145168
+1370460,usps,LIMINGTON,,LIMINGTON,ME,04049,US,+1 207-637-2958,,"Mo-Fr 08:30-12:30,13:30-16:30; Sa 09:00-12:00",United States Postal Service,Q668687
+0404900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,189 OSSIPEE TRL,LIMINGTON,ME,04049,US,,,,United States Postal Service,Q668687
+0404900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,189 OSSIPEE TRL,LIMINGTON,ME,04049,US,,,,United States Postal Service,Q668687
+0404900004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,189 OSSIPEE TRL,LIMINGTON,ME,04049,US,,,,United States Postal Service,Q668687
+e804114ddcbc16adcd1d598793a1ecd4,western_union,DOLLAR GENERAL #17003,,Limington,ME,04049,US,+1 207-352-4220,https://location.westernunion.com/us/me/limington/e804114ddcbc16adcd1d598793a1ecd4,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,26 +1,26 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00150,audi,AMAG Buchs,"St. Gallerstrasse 100, 9470 Buchs SG",Buchs SG,Saint Gallen,,CH,+41 81 750 08 10,,,Audi,Q23317
-55184624,deichmann,DOSENBACH Filiale Buchs SG Bahnhofstrasse 22,,Buchs SG,Sankt Gallen,,CH,+41 81 756 03 71,https://stores.dosenbach.ch/ch-de/ch/sankt-gallen/buchs-sg/bahnhofstrasse-22,Mo-Tu 09:00-18:30; We 09:00-20:00; Th-Fr 09:00-18:30; Sa 09:00-17:00,Dosenbach,Q2677329
-CH0084,hm,Bahnhofstrasse 25,,Buchs,Sankt Gallen,,CH,+41 800 665 590,,Mo-Tu 09:00-18:30; We 09:00-20:00; Th-Fr 09:00-18:30; Sa 09:00-17:00,H&M,Q188326
-https://restaurants.subway.com/#23619304,subway,Subway Bahnhofstr. 26,,Buchs,SG,,CH,+41 81 511 23 66,https://restaurants.subway.com/fr/suisse/buchs/bahnhofstr-26,Mo-Th 09:00-22:00; Fr-Sa 09:00-23:00; Su 09:00-22:00,Subway,Q244457
-,visa,,,BUCHS,SG,,CH,,,,,
-,visa,,,BUCHS SG,SG,,CH,,,,,
-,visa,,,BUCHS SG,SG,,CH,,,,,
-,visa,,,BUCHS,SG,,CH,,,,,
-,visa,,,BUCHS,SG,,CH,,,,,
-,visa,,,BUCHS SG,SG,,CH,,,,,
-,visa,,,BUCHS,SG,,CH,,,,,
-,visa,,,BUCHS SG,SG,,CH,,,,,
-,visa,,,BUCHS SG,SG,,CH,,,,,
-,visa,,,WERDENBERG,SG,,CH,,,,,
-,visa,,,WERDENBERG,SG,,CH,,,,,
-,visa,,,BUCHS SG,SG,,CH,,,,,
-,visa,,,BUCHS SG,SG,,CH,,,,,
-,visa,,,BUCHS,SG,,CH,,,,,
-,visa,,,BUCHS,SG,,CH,,,,,
-,visa,,,BUCHS SG,SG,,CH,,,,,
-,visa,,,BUCHS SG,SG,,CH,,,,,
-,visa,,,BUCHS SG,SG,,CH,,,,,
-,visa,,,BUCHS,SG,,CH,,,,,
-,visa,,,BUCHS SG,SG,,CH,,,,,
-4c59870f7f99442e536c5122ad833237,western_union,SBB CFF FFS,,Buchs Sg,SG,,CH,+41 800 007 107,https://location.westernunion.com/ch/sg/buchs-sg/4c59870f7f99442e536c5122ad833237,Mo-Fr 07:00-18:30; Sa-Su 08:00-17:00,Western Union,Q861042
+CHEA00150,audi,AMAG Buchs,"St. Gallerstrasse 100, 9470 Buchs SG",Buchs SG,Saint Gallen,9470,CH,+41 81 750 08 10,,,Audi,Q23317
+55184624,deichmann,DOSENBACH Filiale Buchs SG Bahnhofstrasse 22,,Buchs SG,Sankt Gallen,9470,CH,+41 81 756 03 71,https://stores.dosenbach.ch/ch-de/ch/sankt-gallen/buchs-sg/bahnhofstrasse-22,Mo-Tu 09:00-18:30; We 09:00-20:00; Th-Fr 09:00-18:30; Sa 09:00-17:00,Dosenbach,Q2677329
+CH0084,hm,Bahnhofstrasse 25,,Buchs,Sankt Gallen,9470,CH,+41 800 665 590,,Mo-Tu 09:00-18:30; We 09:00-20:00; Th-Fr 09:00-18:30; Sa 09:00-17:00,H&M,Q188326
+https://restaurants.subway.com/#23619304,subway,Subway Bahnhofstr. 26,,Buchs,SG,9470,CH,+41 81 511 23 66,https://restaurants.subway.com/fr/suisse/buchs/bahnhofstr-26,Mo-Th 09:00-22:00; Fr-Sa 09:00-23:00; Su 09:00-22:00,Subway,Q244457
+,visa,,,BUCHS,SG,9470,CH,,,,,
+,visa,,,BUCHS SG,SG,9470,CH,,,,,
+,visa,,,BUCHS SG,SG,9470,CH,,,,,
+,visa,,,BUCHS,SG,9470,CH,,,,,
+,visa,,,BUCHS,SG,9470,CH,,,,,
+,visa,,,BUCHS SG,SG,9470,CH,,,,,
+,visa,,,BUCHS,SG,9470,CH,,,,,
+,visa,,,BUCHS SG,SG,9470,CH,,,,,
+,visa,,,BUCHS SG,SG,9470,CH,,,,,
+,visa,,,WERDENBERG,SG,9470,CH,,,,,
+,visa,,,WERDENBERG,SG,9470,CH,,,,,
+,visa,,,BUCHS SG,SG,9470,CH,,,,,
+,visa,,,BUCHS SG,SG,9470,CH,,,,,
+,visa,,,BUCHS,SG,9470,CH,,,,,
+,visa,,,BUCHS,SG,9470,CH,,,,,
+,visa,,,BUCHS SG,SG,9470,CH,,,,,
+,visa,,,BUCHS SG,SG,9470,CH,,,,,
+,visa,,,BUCHS SG,SG,9470,CH,,,,,
+,visa,,,BUCHS,SG,9470,CH,,,,,
+,visa,,,BUCHS SG,SG,9470,CH,,,,,
+4c59870f7f99442e536c5122ad833237,western_union,SBB CFF FFS,,Buchs Sg,SG,9470,CH,+41 800 007 107,https://location.westernunion.com/ch/sg/buchs-sg/4c59870f7f99442e536c5122ad833237,Mo-Fr 07:00-18:30; Sa-Su 08:00-17:00,Western Union,Q861042

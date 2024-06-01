@@ -1,14 +1,19 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-64680,citi,ATM Marathon,,Harpersville,AL,,US,,,,Citibank,Q857063
-58756,citi,ATM Harpersville Marathon,,Harpersville,AL,,US,,,,Citibank,Q857063
-200309538,exxonmobil,ALLEN FOOD MART #53,,HARPERSVILLE,AL,,US,+1 205-672-9670,https://www.exxon.com/en/find-station/exxon-harpersville-al-allenfoodmart53-200309538,Mo-Th 05:00-22:00; Fr-Sa 05:00-23:00; Su 08:00-20:00,Exxon,Q109675651
-158352,marathon_petroleum_us,MARATHON AL0009,,Harpersville,AL,,US,+1 205-642-9169,,,Marathon,Q458363
-restaurant_234688,popeyes_us_fr,Popeyes,"5478 Highway 280 Harpersville, Alabama 35078 - USA",Harpersville,AL,,US,+1 205-642-9080,https://www.popeyes.com/store-locator/store/restaurant_234688,Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 10:00-22:00,Popeyes,Q1330910
-1366279,usps,HARPERSVILLE,,HARPERSVILLE,AL,,US,+1 205-672-8209,,"Mo-Tu 08:00-12:00,13:00-16:30; We 08:00-12:00; Th-Fr 08:00-12:00,13:00-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
-3507800003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,41 WHEAT ST,HARPERSVILLE,AL,,US,,,,United States Postal Service,Q668687
-3507800000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,41 WHEAT ST,HARPERSVILLE,AL,,US,,,,United States Postal Service,Q668687
-3507800001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,41 WHEAT ST,HARPERSVILLE,AL,,US,,,,United States Postal Service,Q668687
-,visa,,,HARPERSVILLE,AL,,US,,,,,
-,visa,,,HARPERSVILLE,AL,,US,,,,,
-,visa,,,HARPERSVILLE,AL,,US,,,,,
-,visa,,,HARPERSVILLE,AL,,US,,,,,
+209286,chevron,Chevron Station #209286,5275 HWY 280,HARPERSVILLE,AL,35078,US,,,,Chevron,Q319642
+64680,citi,ATM Marathon,,Harpersville,AL,35078,US,,,,Citibank,Q857063
+58756,citi,ATM Harpersville Marathon,,Harpersville,AL,35078,US,,,,Citibank,Q857063
+9560,dollar_general,Dollar General,,Harpersville,AL,35078,US,+1 205-793-0200,https://www.dollargeneral.com/store-directory/al/harpersville/9560,Mo-Su 07:00-22:00,Dollar General,Q145168
+16485,dollar_general,Dollar General,,Harpersville,AL,35078,US,+1 205-793-0260,https://www.dollargeneral.com/store-directory/al/harpersville/16485,Mo-Su 08:00-21:00,Dollar General,Q145168
+200309538,exxonmobil,ALLEN FOOD MART #53,,HARPERSVILLE,AL,35078,US,+1 205-672-9670,https://www.exxon.com/en/find-station/exxon-harpersville-al-allenfoodmart53-200309538,Mo-Th 05:00-22:00; Fr-Sa 05:00-23:00; Su 08:00-20:00,Exxon,Q109675651
+158352,marathon_petroleum_us,MARATHON AL0009,,Harpersville,AL,35078,US,+1 205-642-9169,,,Marathon,Q458363
+restaurant_234688,popeyes_us_fr,Popeyes,"5478 Highway 280 Harpersville, Alabama 35078 - USA",Harpersville,AL,35078,US,+1 205-642-9080,https://www.popeyes.com/store-locator/store/restaurant_234688,Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 10:00-22:00,Popeyes,Q1330910
+12965851,shell,5426 US HIGHWAY 280,,HARPERSVILLE,AL,35078,US,+1 256-558-1811,https://find.shell.com/us/fuel/12965851-5426-us-highway-280,24/7,Shell,Q110716465
+1366279,usps,HARPERSVILLE,,HARPERSVILLE,AL,35078,US,+1 205-672-8209,,"Mo-Tu 08:00-12:00,13:00-16:30; We 08:00-12:00; Th-Fr 08:00-12:00,13:00-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
+3507800003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,41 WHEAT ST,HARPERSVILLE,AL,35078,US,,,,United States Postal Service,Q668687
+3507800000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,41 WHEAT ST,HARPERSVILLE,AL,35078,US,,,,United States Postal Service,Q668687
+3507800001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,41 WHEAT ST,HARPERSVILLE,AL,35078,US,,,,United States Postal Service,Q668687
+,visa,,,HARPERSVILLE,AL,35078,US,,,,,
+,visa,,,HARPERSVILLE,AL,35078,US,,,,,
+,visa,,,HARPERSVILLE,AL,35078,US,,,,,
+,visa,,,HARPERSVILLE,AL,35078,US,,,,,
+7d54d674b86ca3ec8171a91bda606db9,western_union,DOLLAR GENERAL #9560,,Harpersville,AL,35078,US,+1 205-793-0200,https://location.westernunion.com/us/al/harpersville/7d54d674b86ca3ec8171a91bda606db9,Mo-Su 07:00-22:00,Western Union,Q861042

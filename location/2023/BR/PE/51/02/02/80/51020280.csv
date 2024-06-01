@@ -1,8 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-brazil#recife,ernst_young,EY,"Centro Empresarial Queiroz Galvão - Torre Cícero Dias - Rua Padre Carapuceiro, 858, 8º andar, salas 801/802, Boa Viagem",Recife,Pernambuco,,BR,+55 81 3201-4865,https://www.ey.com/locations/brazil#recife,,EY,Q489097
-1905883260,pague_menos_br,Pague Menos,,Recife,PE,,BR,,https://pmenos.paguemenos.com.br/lojas/rua-padre-carapuceiro-777-loja-0028-pc-rnu2cl/,,Pague Menos,Q7124466
-430398811,pague_menos_br,Pague Menos,,Recife,PE,,BR,+55 81 3305-3308,https://pmenos.paguemenos.com.br/lojas/r-padre-carapuceiro-777-loja-15-9j4jqs/,,Pague Menos,Q7124466
-,visa,,,RECIFE,PE,,BR,,,,,
-,visa,,,RECIFE,PE,,BR,,,,,
-,visa,,,RECIFE,PE,,BR,,,,,
-a45461fecc4e1cc823f1cc2761419738,western_union,EUROPA CAMBIO,,Recife,PERNAMBUCO,,BR,+55 81 3302-5963,https://location.westernunion.com/br/pernambuco/recife/a45461fecc4e1cc823f1cc2761419738,Mo-Sa 09:00-21:00; Su 12:00-20:00,Western Union,Q861042
+brazil#recife,ernst_young,EY,"Centro Empresarial Queiroz Galvão - Torre Cícero Dias - Rua Padre Carapuceiro, 858, 8º andar, salas 801/802, Boa Viagem",Recife,Pernambuco,51020280,BR,+55 81 3201-4865,https://www.ey.com/locations/brazil#recife,,EY,Q489097
+1905883260,pague_menos_br,Pague Menos,,Recife,PE,51020280,BR,,https://pmenos.paguemenos.com.br/lojas/rua-padre-carapuceiro-777-loja-0028-pc-rnu2cl/,,Pague Menos,Q7124466
+430398811,pague_menos_br,Pague Menos,,Recife,PE,51020280,BR,+55 81 3305-3308,https://pmenos.paguemenos.com.br/lojas/r-padre-carapuceiro-777-loja-15-9j4jqs/,,Pague Menos,Q7124466
+,visa,,,RECIFE,PE,51020280,BR,,,,,
+,visa,,,RECIFE,PE,51020280,BR,,,,,
+,visa,,,RECIFE,PE,51020280,BR,,,,,
+a45461fecc4e1cc823f1cc2761419738,western_union,EUROPA CAMBIO,,Recife,PERNAMBUCO,51020280,BR,+55 81 3302-5963,https://location.westernunion.com/br/pernambuco/recife/a45461fecc4e1cc823f1cc2761419738,Mo-Sa 09:00-21:00; Su 12:00-20:00,Western Union,Q861042

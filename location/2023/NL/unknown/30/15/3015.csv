@@ -1,3 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-donkey_rotterdam_den_haag:1871,gbfs,Kunsthal Rotterdam,,,,,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
-donkey_rt:1871,gbfs,Kunsthal Rotterdam,,,,,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+3015002,abn_amro_nl,Geldmaat,,Rotterdam,,3015,NL,,,Mo-Su 07:00-23:00,ABN AMRO,Q287471
+100175398,exxonmobil,Esso S-Gravendijkwal Oost,,ROTTERDAM,,3015,NL,+31 10 899 4075,https://www.esso.nl/nl-nl/find-station/esso-rotterdam-essosgravendijkwaloost-100175398,Mo-Su 06:00-22:00,Esso,Q867662
+100175399,exxonmobil,Esso S-Gravendijkwal West,,ROTTERDAM,,3015,NL,+31 10 899 4076,https://www.esso.nl/nl-nl/find-station/esso-rotterdam-essosgravendijkwalwest-100175399,24/7,Esso,Q867662
+donkey_rotterdam_den_haag:2048,gbfs,Arminius,,,,3015,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rotterdam_den_haag:1871,gbfs,Kunsthal Rotterdam,,,,3015,NL,,donkeyrepublic.com,,Donkey Republic Rotterdam/Den Haag,
+donkey_rt:2048,gbfs,Arminius,,,,3015,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+donkey_rt:1871,gbfs,Kunsthal Rotterdam,,,,3015,NL,,https://www.donkey.bike/nl/steden/deelfietsen-rotterdam/,,Donkey Republic Rotterdam,
+6251,kinki_nl,Kinki Kappers,,Rotterdam,,3015,NL,+31 10 436 6602,https://www.kinki.nl/rotterdam-nieuwebinnenweg,,Kinki Kappers,Q124152910
+https://www.spar.nl/winkels/spar-express-s-gravendijkwal-oost-685/,spar_nl,SPAR express s-Gravendijkwal Oost,,Rotterdam,,3015,NL,+31 10 899 4075,https://prod.spar.nl/winkels/spar-express-s-gravendijkwal-oost-685/,Mo-Su 06:00-21:00,Spar,Q610492
+https://www.spar.nl/winkels/spar-express-s-gravendijkwal-west-684/,spar_nl,SPAR express s-Gravendijkwal West,,Rotterdam,,3015,NL,+31 10 899 4076,https://prod.spar.nl/winkels/spar-express-s-gravendijkwal-west-684/,24/7,Spar,Q610492
+,visa,,,ROTTERDAM,,3015,NL,,,,,
+,visa,,,ROTTERDAM,,3015,NL,,,,,

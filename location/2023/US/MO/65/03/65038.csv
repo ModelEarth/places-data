@@ -1,14 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-03753,ace_hardware,Porters Building Centers Inc,,Laurie,MO,,US,+1 573-374-7277,,Mo-Fr 07:30-17:00; Sa 08:00-17:00; Su 08:00-14:00,Ace Hardware,Q4672981
-164161,bluerhino,"Porter's Building Centers, Inc #3753",,Laurie,MO,,US,+1 573-374-7277,,,Blue Rhino,Q65681213
-39137,citi,ATM Central Bank,,Laurie,MO,,US,,,,Citibank,Q857063
-2425,mightyflame,LAKE OASIS #2,,Laurie,MO,,US,+1 573-374-6166,,,Mighty Flame,
-dugan-paints-33197,ppgpaints,DUGAN PAINTS,,"Laurie, ",MO,,US,+1 573-374-7100,https://www.ppgpaints.com/store-locator/us/missouri/laurie-paint-stores/dugan-paints-33197,,PPG Paints,Q83891559
-https://restaurants.subway.com/#14901897,subway,Subway,,Laurie Morgan,MO,,US,+1 573-374-4242,https://restaurants.subway.com/united-states/mo/laurie/253-south-main-street,Mo-Su 09:00-22:00,Subway,Q244457
-,visa,,,LAURIE,MO,,US,,,,,
-,visa,,,LAURIE,MO,,US,,,,,
-,visa,,,LAURIE,MO,,US,,,,,
-,visa,,,LAURIE,MO,,US,,,,,
-,visa,,,CAMDENTON,MO,,US,,,,,
-,visa,,,LAURIE,MO,,US,,,,,
-,visa,,,LAURIE,MO,,US,,,,,
+03753,ace_hardware,Porters Building Centers Inc,,Laurie,MO,65038,US,+1 573-374-7277,,Mo-Fr 07:30-17:00; Sa 08:00-17:00; Su 08:00-14:00,Ace Hardware,Q4672981
+164161,bluerhino,"Porter's Building Centers, Inc #3753",,Laurie,MO,65038,US,+1 573-374-7277,,,Blue Rhino,Q65681213
+39137,citi,ATM Central Bank,,Laurie,MO,65038,US,,,,Citibank,Q857063
+3427,dollar_general,Dollar General,,Laurie,MO,65038,US,+1 573-375-5590,https://www.dollargeneral.com/store-directory/mo/laurie/3427,Mo-Su 08:00-21:00,Dollar General,Q145168
+2425,mightyflame,LAKE OASIS #2,,Laurie,MO,65038,US,+1 573-374-6166,,,Mighty Flame,
+dugan-paints-33197,ppgpaints,DUGAN PAINTS,,"Laurie, ",MO,65038,US,+1 573-374-7100,https://www.ppgpaints.com/store-locator/us/missouri/laurie-paint-stores/dugan-paints-33197,,PPG Paints,Q83891559
+https://restaurants.subway.com/#14901897,subway,Subway,,Laurie Morgan,MO,65038,US,+1 573-374-4242,https://restaurants.subway.com/united-states/mo/laurie/253-south-main-street,Mo-Su 09:00-22:00,Subway,Q244457
+,visa,,,LAURIE,MO,65038,US,,,,,
+,visa,,,LAURIE,MO,65038,US,,,,,
+,visa,,,LAURIE,MO,65038,US,,,,,
+,visa,,,LAURIE,MO,65038,US,,,,,
+,visa,,,CAMDENTON,MO,65038,US,,,,,
+,visa,,,LAURIE,MO,65038,US,,,,,
+,visa,,,LAURIE,MO,65038,US,,,,,
+bc2b7a4542d4d3020364e05196b36118,western_union,DOLLAR GENERAL #3427,,Laurie,MO,65038,US,+1 573-375-5590,https://location.westernunion.com/us/mo/laurie/bc2b7a4542d4d3020364e05196b36118,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

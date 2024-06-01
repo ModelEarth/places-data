@@ -1,49 +1,49 @@
 City,Place Name,Zipcode,Name
-Évora,auchan_pt,Rua Wernwer Siemens lote 9 Zona Industrial de Almeirim Évora Évora 7005-345 Portugal,unknown,Gasolineira Évora
-Évora,auchan_pt,Rua Luís Adelino Fonseca Lote 4 Évora Évora 7005-345 Portugal,unknown,Auchan Évora
-Évora,audi,RUA DA BARBA RALA nº1-A 7005-345 Évora,unknown,Amatoscar
-Evora,avis,,unknown,Avis Portugal Evora
-Mafra,burgerking,,unknown,Burger King
-Porto Alto,burgerking,,unknown,Burger King
-Fatima,burgerking,,unknown,Burger King
-Alcantarilha,burgerking,,unknown,Burger King
-Marco De Canaveses,burgerking,,unknown,Burger King
-Reguengos de Monsaraz,continente_pt,,unknown,Continente Modelo Reguengos
-Estremoz,continente_pt,,unknown,Continente Modelo Estremoz
-Vendas Novas,continente_pt,,unknown,Continente Bom Dia Vendas Novas
-Évora,continente_pt,,unknown,Continente Évora
-Montemor-o-Novo,continente_pt,,unknown,Continente Bom Dia Montemor-o-Novo
-São Pedro da Cova,continente_pt,,unknown,Continente Bom Dia São Pedro da Cova
-Estremoz,ionity,,unknown,Estremoz O-L
-Seixal – A2,mcdonalds_pt,,unknown,McDonald&#39;s Seixal – A2
-P&#243;voa de Varzim,mcdonalds_pt,,unknown,McDonald&#39;s P&#243;voa Varzim
-Porto Alto,mcdonalds_pt,,unknown,McDonald&#39;s Porto Alto
-Pinhal Novo,mcdonalds_pt,,unknown,McDonald&#39;s Pinhal Novo
-Lourosa,mcdonalds_pt,,unknown,McDonald&#39;s Lourosa
-&#201;vora Plaza,mcdonalds_pt,,unknown,McDonald&#39;s &#201;vora Plaza
-&#201;vora,mcdonalds_pt,,unknown,McDonald&#39;s &#201;vora
-Évora,mercedes_benz,,unknown,Carclasse Sul
-ODEMIRA Z0452534,repsol_pt,,unknown,E.S. ODEMIRA
-SANTO ANDRE,repsol_pt,,unknown,E.S. STO. ANDRE
-AZINHEIRA BARROS,repsol_pt,,unknown,E.S. CANAL CAVEIRA A
-C. CAVEIRA (B),repsol_pt,,unknown,E.S. CANAL CAVEIRA B
-SINES*PA,repsol_pt,,unknown,E.S. SINES
-GRANDOLA,repsol_pt,,unknown,E.S. GRANDOLA B - A.S.
-Tavira,shell,,unknown,Tavira
-unknown,skoda,,unknown,CAR S
-Vendas Novas,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Viana Do Alentejo,western_union,,unknown,CTT CORREIOS DE PORTUGAL SA
-Montemor-o-novo,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Mora,western_union,,unknown,CTT CORREIOS DE PORTUGAL
-Evora,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Praca Do Giraldo,western_union,,unknown,CAIXA DE CREDITO AGRICOLA
-Portel,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Arraiolos,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Reguengos De Monsaraz,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Redondo,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Estremoz,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Sao  Pedro Do Corval,western_union,,unknown,CAIXA DE CREDITO AGRICOLA
-Mourao,western_union,,unknown,CTT CORREIOS DE PORTUGAL SA
-Vila Vicosa,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Borba,western_union,,unknown,FELICIANO MARIA PASSINHAS PAPELARIA E
-Alandroal,western_union,,unknown,CTT CORREIOS DE PORTUGAL SA
+Évora,auchan_pt,"=""7005-345""",Gasolineira Évora
+Évora,auchan_pt,"=""7005-345""",Auchan Évora
+Évora,audi,"=""7005-345""",Amatoscar
+Evora,avis,"=""7005 513""",Avis Portugal Evora
+Mafra,burgerking,"=""2640-487""",Burger King
+Porto Alto,burgerking,"=""2135-114""",Burger King
+Fatima,burgerking,"=""2495-402""",Burger King
+Alcantarilha,burgerking,"=""8365-023""",Burger King
+Marco De Canaveses,burgerking,"=""4630-203""",Burger King
+Reguengos de Monsaraz,continente_pt,"=""7200-516""",Continente Modelo Reguengos
+Estremoz,continente_pt,"=""7100-055""",Continente Modelo Estremoz
+Vendas Novas,continente_pt,"=""7080-138""",Continente Bom Dia Vendas Novas
+Évora,continente_pt,"=""7000-172""",Continente Évora
+Montemor-o-Novo,continente_pt,"=""7050-160""",Continente Bom Dia Montemor-o-Novo
+São Pedro da Cova,continente_pt,"=""4510-208""",Continente Bom Dia São Pedro da Cova
+Estremoz,ionity,unknown,Estremoz O-L
+Seixal – A2,mcdonalds_pt,"=""2845-173""",McDonald&#39;s Seixal – A2
+P&#243;voa de Varzim,mcdonalds_pt,"=""4490-641""",McDonald&#39;s P&#243;voa Varzim
+Porto Alto,mcdonalds_pt,"=""2135-196""",McDonald&#39;s Porto Alto
+Pinhal Novo,mcdonalds_pt,"=""2955""",McDonald&#39;s Pinhal Novo
+Lourosa,mcdonalds_pt,"=""4535-013""",McDonald&#39;s Lourosa
+&#201;vora Plaza,mcdonalds_pt,"=""7005-354""",McDonald&#39;s &#201;vora Plaza
+&#201;vora,mcdonalds_pt,"=""7005-000""",McDonald&#39;s &#201;vora
+Évora,mercedes_benz,"=""7005-370""",Carclasse Sul
+ODEMIRA Z0452534,repsol_pt,"=""7630-122""",E.S. ODEMIRA
+SANTO ANDRE,repsol_pt,"=""7500-000""",E.S. STO. ANDRE
+AZINHEIRA BARROS,repsol_pt,"=""7570-003""",E.S. CANAL CAVEIRA A
+C. CAVEIRA (B),repsol_pt,"=""7570-000""",E.S. CANAL CAVEIRA B
+SINES*PA,repsol_pt,"=""7520-000""",E.S. SINES
+GRANDOLA,repsol_pt,"=""7570-221""",E.S. GRANDOLA B - A.S.
+Tavira,shell,"=""8800-318""",Tavira
+unknown,skoda,"=""7005-345""",CAR S
+Vendas Novas,western_union,"=""7080999""","CTT - CORREIOS DE PORTUGAL, SA"
+Viana Do Alentejo,western_union,"=""7090999""",CTT CORREIOS DE PORTUGAL SA
+Montemor-o-novo,western_union,"=""7050999""","CTT - CORREIOS DE PORTUGAL, SA"
+Mora,western_union,"=""7490999""",CTT CORREIOS DE PORTUGAL
+Evora,western_union,"=""7000995""","CTT - CORREIOS DE PORTUGAL, SA"
+Praca Do Giraldo,western_union,"=""7000-508""",CAIXA DE CREDITO AGRICOLA
+Portel,western_union,"=""7220999""","CTT - CORREIOS DE PORTUGAL, SA"
+Arraiolos,western_union,"=""7040999""","CTT - CORREIOS DE PORTUGAL, SA"
+Reguengos De Monsaraz,western_union,"=""7200999""","CTT - CORREIOS DE PORTUGAL, SA"
+Redondo,western_union,"=""7170999""","CTT - CORREIOS DE PORTUGAL, SA"
+Estremoz,western_union,"=""7100999""","CTT - CORREIOS DE PORTUGAL, SA"
+Sao  Pedro Do Corval,western_union,"=""7200-143""",CAIXA DE CREDITO AGRICOLA
+Mourao,western_union,"=""7240999""",CTT CORREIOS DE PORTUGAL SA
+Vila Vicosa,western_union,"=""7160999""","CTT - CORREIOS DE PORTUGAL, SA"
+Borba,western_union,"=""7150142""",FELICIANO MARIA PASSINHAS PAPELARIA E
+Alandroal,western_union,"=""7250999""",CTT CORREIOS DE PORTUGAL SA

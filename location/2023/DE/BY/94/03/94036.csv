@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA23582,audi,Audi Zentrum Passau Niederlassung der Firma Erich Röhr GmbH & Co. KG,"Pionierstraße 2, 94036 Passau",Passau,Bavaria,,DE,+49 851 501990,,,Audi,Q23317
-2900,das_futterhaus,Das Futterhaus Passau,,Passau,Bavaria,,DE,+49 851 96665798,,Mo-Sa 09:00-19:00,Das Futterhaus,Q1167914
-https://www.mediamarkt.de/de/store/passau-417,media_markt_de,MediaMarkt Passau,,Passau,BY,,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/passau-417,Mo-Fr 10:00-19:00; Sa 09:30-18:00,MediaMarkt,Q2381223
-429,nordsee,NORDSEE Autobahnraststätte Donautal Ost,,Passau,Bavaria,,DE,,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Autobahnrastst%C3%A4tte%20Donautal%20Ost-429,Mo-Su 10:00-17:00,Nordsee,Q74866
-33580,thomas_philipps,Thomas Philipps Passau ,,Passau,Bavaria,,DE,+49 851 96696080,,Mo-Fr 08:00-18:00; Sa 08:00-15:00,Thomas Philipps,Q1424735
+DEUA23582,audi,Audi Zentrum Passau Niederlassung der Firma Erich Röhr GmbH & Co. KG,"Pionierstraße 2, 94036 Passau",Passau,Bavaria,94036,DE,+49 851 501990,,,Audi,Q23317
+2900,das_futterhaus,Das Futterhaus Passau,,Passau,Bavaria,94036,DE,+49 851 96665798,,Mo-Sa 09:00-19:00,Das Futterhaus,Q1167914
+https://www.mediamarkt.de/de/store/passau-417,media_markt_de,MediaMarkt Passau,,Passau,BY,94036,DE,0221;+49 2224 3333,https://www.mediamarkt.de/de/store/passau-417,Mo-Fr 10:00-19:00; Sa 09:30-18:00,MediaMarkt,Q2381223
+429,nordsee,NORDSEE Autobahnraststätte Donautal Ost,,Passau,Bavaria,94036,DE,,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Autobahnrastst%C3%A4tte%20Donautal%20Ost-429,Mo-Su 10:00-17:00,Nordsee,Q74866
+33580,thomas_philipps,Thomas Philipps Passau ,,Passau,Bavaria,94036,DE,+49 851 96696080,,Mo-Fr 08:00-18:00; Sa 08:00-15:00,Thomas Philipps,Q1424735

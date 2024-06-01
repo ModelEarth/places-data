@@ -1,33 +1,33 @@
 City,Place Name,Zipcode,Name
-Vila Real,aldi_nord_pt,,unknown,ALDI Vila Real
-São Pedro,auchan_pt,Rua Dr. Ótilio Figueiredo São Pedro Vila Real 5000-587 Portugal,unknown,Gasolineira Vila Real
-Vila Real,auchan_pt,Centro Comercial Dolce Vita Douro Alameda de Grace Vila Real Vila Real 5000-703 Portugal,unknown,Auchan Vila Real
-Chaves,audi,Estrada das Antas Outeiro Seco Estrada das Antas Outeiro Seco 5400-672 Chaves,unknown,SAF
-Vila Real,audi,Zona Industrial de Constantim Lote 90-91 5000-081 Vila Real,unknown,JAPSport
-Vila Real,continente_pt,,unknown,Continente Vila Real
-Chaves,continente_pt,,unknown,Continente Bom Dia Chaves
-Peso da Régua,continente_pt,,unknown,Continente Modelo Régua
-Vila Real de Santo Ant&#243;nio,mcdonalds_pt,,unknown,McDonald&#39;s Vila Real de Santo Ant&#243;nio
-Vila Real Nosso Shopping,mcdonalds_pt,,unknown,McDonald&#39;s Vila Real Nosso Shopping
-Vila Real,mcdonalds_pt,,unknown,McDonald&#39;s Vila Real
-Vila Real,mercedes_benz,,unknown,"M. Coutinho Nordeste - Comércio de Automóveis, S.A."
-Vidago,shell,,unknown,A24 Vidago
-Alvalade,shell,,unknown,Lisboa Av. Roma
-unknown,skoda,,unknown,IRMÃOS LEITE
-Vila Real,sunglass_hut_2,C. C. DOLCE VITA DOURO Alameda de Grasse,unknown,Dolce Vita Douro
-Montalegre,western_union,,unknown,CAIXA DE CREDITO AGRICOLA
-Boticas,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Ribeira De Pena,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Mondim De Basto,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Chaves,western_union,,unknown,ADMIRAVALOR
-Mesao Frio,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Vila Real,western_union,,unknown,QUIOSQUE MODELO
-Carrazedo Montenegro,western_union,,unknown,CAIXA DE CREDITO AGRICOLA
-Murca,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Sabrosa,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Valpacos,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Vila Pouca De Aguiar,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Peso Regua,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Peso De Regua,western_union,,unknown,ADMIRAVALOR
-Santa Marta De Penaguiao,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Alijo,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Vila Real,aldi_nord_pt,"=""5000-513""",ALDI Vila Real
+São Pedro,auchan_pt,"=""5000-587""",Gasolineira Vila Real
+Vila Real,auchan_pt,"=""5000-703""",Auchan Vila Real
+Chaves,audi,"=""5400-672""",SAF
+Vila Real,audi,"=""5000-081""",JAPSport
+Vila Real,continente_pt,"=""5000-436""",Continente Vila Real
+Chaves,continente_pt,"=""5400-080""",Continente Bom Dia Chaves
+Peso da Régua,continente_pt,"=""5050-106""",Continente Modelo Régua
+Vila Real de Santo Ant&#243;nio,mcdonalds_pt,"=""8900-265""",McDonald&#39;s Vila Real de Santo Ant&#243;nio
+Vila Real Nosso Shopping,mcdonalds_pt,"=""5000-703""",McDonald&#39;s Vila Real Nosso Shopping
+Vila Real,mcdonalds_pt,"=""5000-000""",McDonald&#39;s Vila Real
+Vila Real,mercedes_benz,"=""5000-577""","M. Coutinho Nordeste - Comércio de Automóveis, S.A."
+Vidago,shell,"=""5425-401""",A24 Vidago
+Alvalade,shell,"=""1700-220""",Lisboa Av. Roma
+unknown,skoda,"=""5000-082""",IRMÃOS LEITE
+Vila Real,sunglass_hut_2,"=""5000703""",Dolce Vita Douro
+Montalegre,western_union,"=""5470-203""",CAIXA DE CREDITO AGRICOLA
+Boticas,western_union,"=""5460997""","CTT - CORREIOS DE PORTUGAL, SA"
+Ribeira De Pena,western_union,"=""4870999""","CTT - CORREIOS DE PORTUGAL, SA"
+Mondim De Basto,western_union,"=""4880999""","CTT - CORREIOS DE PORTUGAL, SA"
+Chaves,western_union,"=""5400-531""",ADMIRAVALOR
+Mesao Frio,western_union,"=""5040999""","CTT - CORREIOS DE PORTUGAL, SA"
+Vila Real,western_union,"=""5000685""",QUIOSQUE MODELO
+Carrazedo Montenegro,western_union,"=""5445-110""",CAIXA DE CREDITO AGRICOLA
+Murca,western_union,"=""5090999""","CTT - CORREIOS DE PORTUGAL, SA"
+Sabrosa,western_union,"=""5060999""","CTT - CORREIOS DE PORTUGAL, SA"
+Valpacos,western_union,"=""5430999""","CTT - CORREIOS DE PORTUGAL, SA"
+Vila Pouca De Aguiar,western_union,"=""5450999""","CTT - CORREIOS DE PORTUGAL, SA"
+Peso Regua,western_union,"=""5050999""","CTT - CORREIOS DE PORTUGAL, SA"
+Peso De Regua,western_union,"=""5050-273""",ADMIRAVALOR
+Santa Marta De Penaguiao,western_union,"=""5030999""","CTT - CORREIOS DE PORTUGAL, SA"
+Alijo,western_union,"=""5070999""","CTT - CORREIOS DE PORTUGAL, SA"

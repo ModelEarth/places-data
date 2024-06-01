@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-0000000126,super_hotel_jp,スーパーホテル福島・いわき,,,,,JP,,https://www.superhotel.co.jp/s_hotels/iwaki/,,Super Hotel,Q11313858
-,visa,,,FUKUSHIMA,,,JP,,,,,
-,visa,,,IWAKI-SHI FUKUSHIMA,,,JP,,,,,
+0000000126,super_hotel_jp,スーパーホテル福島・いわき,,,,9708021,JP,,https://www.superhotel.co.jp/s_hotels/iwaki/,,Super Hotel,Q11313858
+,visa,,,FUKUSHIMA,,9708021,JP,,,,,
+,visa,,,IWAKI-SHI FUKUSHIMA,,9708021,JP,,,,,

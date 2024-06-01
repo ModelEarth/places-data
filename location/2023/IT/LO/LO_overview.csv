@@ -1,89 +1,89 @@
 City,Place Name,Zipcode,Name
-Lodi,arcaplanet_it,,unknown,Arcaplanet
-Zelo Buon Persico,arcaplanet_it,,unknown,Arcaplanet
-Pieve Fissiraga,arcaplanet_it,,unknown,Arcaplanet
-Sassuolo,avis,,unknown,Avis Italy Sassuolo
-Sala Condilina   (SA),avis,,unknown,Avis Italy Sala Condilina   (SA)
-Chieti,avis,,unknown,Avis Italy Chieti
-Bologna,avis,,unknown,Avis Italy Bologna
-Bari,avis,,unknown,Avis Italy Bari
-LODI,bmw_group,,unknown,CARTENI S.P.A. F.LLI CARTENI
-Lodi,brico_io_it,,unknown,LODI
-LODI,carrefour_it,,unknown,Carrefour Market VIA ITALIA SNC - LODI (LO)
-unknown,conad_it,SS9 100 26865 SAN ROCCO AL PORTO,unknown,unknown
-unknown,conad_it,ss9 100 26865 SAN ROCCO AL PORTO,unknown,Spazio Conad
-unknown,conad_it,VIA DEI MULINI 2 26845 CODOGNO,unknown,Conad
-unknown,conad_it,VIA SALVO D'ACQUISTO 8 26841 CASALPUSTERLENGO,unknown,Conad Superstore
-unknown,conad_it,VIA XX SETTEMBRE 29 26866 SANT'ANGELO LODIGIANO,unknown,Conad City
-unknown,conad_it,VIA GARIBALDI 2 26828 TURANO LODIGIANO,unknown,unknown
-unknown,conad_it,VIA REPUBBLICA 3 26855 LODI VECCHIO,unknown,Conad City
-unknown,conad_it,Via Gerolamo Cavezzali 1 26900 LODI,unknown,unknown
-unknown,conad_it,VIA CAVEZZALI SNC 26900 LODI,unknown,Conad
-Pieve Fissiraga,gamestop_it,,unknown,LODI
-San Rocco Al Porto,gamestop_it,,unknown,SAN ROCCO AL PORTO
-Pieve Di Fissiraga,giunti_al_punto_it,Via Nazioni Unite Snc c/o Centro Commerciale Pieve 26900 Pieve Di Fissiraga LO,unknown,Libreria Giunti al Punto Pieve di Fissiraga
-San Rocco Al Porto,giunti_al_punto_it,S.s. Emilia 100 c/o C/o Centro Commerciale Auchan Belpò 26865 San Rocco Al Porto LO,unknown,Libreria Giunti al Punto San Rocco al Porto
-CRESPIATICA,moneygram,,unknown,POSTE ITALIANE
-CASALPUSTERLENGO,moneygram,,unknown,RAHIL BENGOL ALIMENTARI - CASALPUSTERLEN
-LODI,moneygram,,unknown,NAVIRAJ INDIAN STORE - LODI
-CODOGNO,moneygram,,unknown,KAUR HARPREET
-CASTIGLIONE D' ADDA,q8_italia,,unknown,Q8
-SOMAGLIA,q8_italia,,unknown,Q8
-BORGHETTO LODIGIANO,q8_italia,,unknown,Q8
-CRESPIATICA,q8_italia,,unknown,Q8
-LODI VECCHIO,q8_italia,,unknown,Q8 Easy
-LODI,q8_italia,,unknown,Q8
-SAN MARTINO IN STRADA,q8_italia,,unknown,Q8 Easy
-CASALPUSTERLENGO,q8_italia,,unknown,Q8 Easy
-SANT'ANGELO LODIGIANO,q8_italia,,unknown,Q8
-ZELO BUON PERSICO,q8_italia,,unknown,Q8
-unknown,skoda,,unknown,LAZZARI AUTO S.P.A.
-Santarcangelo di Romagna,tigota_it,,unknown,Tigotà
-Montecchio,tigota_it,,unknown,Tigotà
-Torri di Quartesolo,tigota_it,,unknown,Tigotà
-Lonigo,tigota_it,,unknown,Tigotà
-Morciano di Romagna,tigota_it,,unknown,Tigotà
-Montemurlo,tigota_it,,unknown,Tigotà
-Jesolo,tigota_it,,unknown,Tigotà
-San Donà di Piave,tigota_it,,unknown,Tigotà
-Barcellona Pozzo di Gotto,tigota_it,,unknown,Tigotà
-Candiolo,tigota_it,,unknown,Tigotà
-Rapallo,tigota_it,,unknown,Tigotà
-Rescaldina,tigota_it,,unknown,Tigotà
-Sant'Angelo Lodigiano,tigota_it,,unknown,Tigotà
-Lodi,tigota_it,,unknown,Tigotà
-Sassuolo,tigota_it,,unknown,Tigotà
-Codigoro,tigota_it,,unknown,Tigotà
-TORINO,visa,,unknown,unknown
-SAN ROCCO AL PORTO,visa,,unknown,unknown
-GUARDAMIGLIO,visa,,unknown,unknown
-CODOGNO,visa,,unknown,unknown
-SOMAGLIA,visa,,unknown,unknown
-PIZZIGHETTONE,visa,,unknown,unknown
-CASTELNUOVO BOCCA D'ADDA,visa,,unknown,unknown
-OSPEDALETTO LODIGIANO,visa,,unknown,unknown
-LIVRAGA,visa,,unknown,unknown
-CASALPUSTERLENGO,visa,,unknown,unknown
-MALEO,visa,,unknown,unknown
-BORGHETTO LODIGIANO,visa,,unknown,unknown
-SANT'ANGELO LODIGIANO,visa,,unknown,unknown
-BREMBIO,visa,,unknown,unknown
-SECUGNAGO,visa,,unknown,unknown
-CASTIGLIONE D'ADDA,visa,,unknown,unknown
-CASTIGLIONE D' ADDA,visa,,unknown,unknown
-CASELLE LURANI,visa,,unknown,unknown
-LODI,visa,,unknown,unknown
-SAN MARTINO IN STRADA,visa,,unknown,unknown
-CORNEGLIANO LAUDENSE,visa,,unknown,unknown
-LODI VECCHIO,visa,,unknown,unknown
-CASALETTO LODIGIANO,visa,,unknown,unknown
-CAVENAGO D'ADDA,visa,,unknown,unknown
-TAVAZZANO CON VILLAVESCO,visa,,unknown,unknown
-MONTANASO LOMBARDO,visa,,unknown,unknown
-CASALMAIOCCO,visa,,unknown,unknown
-MULAZZANO,visa,,unknown,unknown
-ZELO BUON PERSICO,visa,,unknown,unknown
-COMAZZO,visa,,unknown,unknown
-Casalpusterlengo,western_union,,unknown,GENERAL MINIMARKET DI FARZANA ASMA AHMED
-Lodi,western_union,,unknown,NAVIRAJ DI SABHARWAL RASHMI
-Sant Angelo Lodigiano,western_union,,unknown,PERNA CARLO
+Lodi,arcaplanet_it,"=""26900""",Arcaplanet
+Zelo Buon Persico,arcaplanet_it,"=""26839""",Arcaplanet
+Pieve Fissiraga,arcaplanet_it,"=""26854""",Arcaplanet
+Sassuolo,avis,"=""41049""",Avis Italy Sassuolo
+Sala Condilina   (SA),avis,"=""84036""",Avis Italy Sala Condilina   (SA)
+Chieti,avis,"=""66013""",Avis Italy Chieti
+Bologna,avis,"=""40129""",Avis Italy Bologna
+Bari,avis,"=""70100""",Avis Italy Bari
+LODI,bmw_group,"=""26900""",CARTENI S.P.A. F.LLI CARTENI
+Lodi,brico_io_it,"=""26900""",LODI
+LODI,carrefour_it,"=""26900""",Carrefour Market VIA ITALIA SNC - LODI (LO)
+unknown,conad_it,"=""26865""",unknown
+unknown,conad_it,"=""26865""",Spazio Conad
+unknown,conad_it,"=""26845""",Conad
+unknown,conad_it,"=""26841""",Conad Superstore
+unknown,conad_it,"=""26866""",Conad City
+unknown,conad_it,"=""26828""",unknown
+unknown,conad_it,"=""26855""",Conad City
+unknown,conad_it,"=""26900""",unknown
+unknown,conad_it,"=""26900""",Conad
+Pieve Fissiraga,gamestop_it,"=""26854""",LODI
+San Rocco Al Porto,gamestop_it,"=""26865""",SAN ROCCO AL PORTO
+Pieve Di Fissiraga,giunti_al_punto_it,"=""26900""",Libreria Giunti al Punto Pieve di Fissiraga
+San Rocco Al Porto,giunti_al_punto_it,"=""26865""",Libreria Giunti al Punto San Rocco al Porto
+CRESPIATICA,moneygram,"=""26835""",POSTE ITALIANE
+CASALPUSTERLENGO,moneygram,"=""26841""",RAHIL BENGOL ALIMENTARI - CASALPUSTERLEN
+LODI,moneygram,"=""26900""",NAVIRAJ INDIAN STORE - LODI
+CODOGNO,moneygram,"=""26845""",KAUR HARPREET
+CASTIGLIONE D' ADDA,q8_italia,"=""26823""",Q8
+SOMAGLIA,q8_italia,"=""26867""",Q8
+BORGHETTO LODIGIANO,q8_italia,"=""26812""",Q8
+CRESPIATICA,q8_italia,"=""26835""",Q8
+LODI VECCHIO,q8_italia,"=""26855""",Q8 Easy
+LODI,q8_italia,"=""26900""",Q8
+SAN MARTINO IN STRADA,q8_italia,"=""26817""",Q8 Easy
+CASALPUSTERLENGO,q8_italia,"=""26841""",Q8 Easy
+SANT'ANGELO LODIGIANO,q8_italia,"=""26866""",Q8
+ZELO BUON PERSICO,q8_italia,"=""26839""",Q8
+unknown,skoda,"=""26854""",LAZZARI AUTO S.P.A.
+Santarcangelo di Romagna,tigota_it,"=""47822""",Tigotà
+Montecchio,tigota_it,"=""61022""",Tigotà
+Torri di Quartesolo,tigota_it,"=""36040""",Tigotà
+Lonigo,tigota_it,"=""36045""",Tigotà
+Morciano di Romagna,tigota_it,"=""47833""",Tigotà
+Montemurlo,tigota_it,"=""59013""",Tigotà
+Jesolo,tigota_it,"=""30016""",Tigotà
+San Donà di Piave,tigota_it,"=""30027""",Tigotà
+Barcellona Pozzo di Gotto,tigota_it,"=""98051""",Tigotà
+Candiolo,tigota_it,"=""10060""",Tigotà
+Rapallo,tigota_it,"=""16035""",Tigotà
+Rescaldina,tigota_it,"=""20027""",Tigotà
+Sant'Angelo Lodigiano,tigota_it,"=""26866""",Tigotà
+Lodi,tigota_it,"=""26900""",Tigotà
+Sassuolo,tigota_it,"=""41049""",Tigotà
+Codigoro,tigota_it,"=""44021""",Tigotà
+TORINO,visa,"=""10137""",unknown
+SAN ROCCO AL PORTO,visa,"=""26865""",unknown
+GUARDAMIGLIO,visa,"=""26862""",unknown
+CODOGNO,visa,"=""26845""",unknown
+SOMAGLIA,visa,"=""26867""",unknown
+PIZZIGHETTONE,visa,"=""26843""",unknown
+CASTELNUOVO BOCCA D'ADDA,visa,"=""26843""",unknown
+OSPEDALETTO LODIGIANO,visa,"=""26864""",unknown
+LIVRAGA,visa,"=""26814""",unknown
+CASALPUSTERLENGO,visa,"=""26841""",unknown
+MALEO,visa,"=""26847""",unknown
+BORGHETTO LODIGIANO,visa,"=""26812""",unknown
+SANT'ANGELO LODIGIANO,visa,"=""26866""",unknown
+BREMBIO,visa,"=""26822""",unknown
+SECUGNAGO,visa,"=""26826""",unknown
+CASTIGLIONE D'ADDA,visa,"=""26823""",unknown
+CASTIGLIONE D' ADDA,visa,"=""26823""",unknown
+CASELLE LURANI,visa,"=""26853""",unknown
+LODI,visa,"=""26900""",unknown
+SAN MARTINO IN STRADA,visa,"=""26817""",unknown
+CORNEGLIANO LAUDENSE,visa,"=""26854""",unknown
+LODI VECCHIO,visa,"=""26855""",unknown
+CASALETTO LODIGIANO,visa,"=""26852""",unknown
+CAVENAGO D'ADDA,visa,"=""26824""",unknown
+TAVAZZANO CON VILLAVESCO,visa,"=""26838""",unknown
+MONTANASO LOMBARDO,visa,"=""26836""",unknown
+CASALMAIOCCO,visa,"=""26831""",unknown
+MULAZZANO,visa,"=""26837""",unknown
+ZELO BUON PERSICO,visa,"=""26839""",unknown
+COMAZZO,visa,"=""26833""",unknown
+Casalpusterlengo,western_union,"=""26841""",GENERAL MINIMARKET DI FARZANA ASMA AHMED
+Lodi,western_union,"=""26900""",NAVIRAJ DI SABHARWAL RASHMI
+Sant Angelo Lodigiano,western_union,"=""26866""",PERNA CARLO

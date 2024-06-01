@@ -1,8 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1352801,usps,ALPENA,,ALPENA,AR,,US,+1 870-437-2472,,"Mo-Fr 07:30-11:00,12:00-14:30; Sa 08:15-11:45",United States Postal Service,Q668687
-7261100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,105 N DENTON ST,ALPENA,AR,,US,,,,United States Postal Service,Q668687
-7261100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,105 N DENTON ST,ALPENA,AR,,US,,,,United States Postal Service,Q668687
-7261100006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,105 N DENTON ST,ALPENA,AR,,US,,,,United States Postal Service,Q668687
-,visa,,,ALPENA,AR,,US,,,,,
-,visa,,,ALPENA,AR,,US,,,,,
-,visa,,,ALPENA,AR,,US,,,,,
+15378,dollar_general,Dollar General,,Alpena,AR,72611,US,+1 870-899-4180,https://www.dollargeneral.com/store-directory/ar/alpena/15378,Mo-Su 08:00-22:00,Dollar General,Q145168
+10006561,shell,102 HWY 412,,ALPENA,AR,72611,US,+1 870-437-2236,https://find.shell.com/us/fuel/10006561-102-hwy-412,24/7,Shell,Q110716465
+1352801,usps,ALPENA,,ALPENA,AR,72611,US,+1 870-437-2472,,"Mo-Fr 07:30-11:00,12:00-14:30; Sa 08:15-11:45",United States Postal Service,Q668687
+7261100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,105 N DENTON ST,ALPENA,AR,72611,US,,,,United States Postal Service,Q668687
+7261100002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,105 N DENTON ST,ALPENA,AR,72611,US,,,,United States Postal Service,Q668687
+7261100006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,105 N DENTON ST,ALPENA,AR,72611,US,,,,United States Postal Service,Q668687
+,visa,,,ALPENA,AR,72611,US,,,,,
+,visa,,,ALPENA,AR,72611,US,,,,,
+,visa,,,ALPENA,AR,72611,US,,,,,

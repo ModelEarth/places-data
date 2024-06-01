@@ -1,18 +1,18 @@
 City,Place Name,Zipcode,Name
-Kota Balikpapan,ashley_furniture,,unknown,"Ashley Kota Balikpapan, KI"
-BALIKPAPAN,visa,,unknown,unknown
-SAMARINDA,visa,,unknown,unknown
-BONTANG,visa,,unknown,unknown
-TARAKAN,visa,,unknown,unknown
-Berau,western_union,,unknown,PT POS LE TANJUNGBATU
-Samarinda,western_union,,unknown,PT POS KPC BENGKURING
-Tanah Grogot,western_union,,unknown,BRI KC TANAH GROGOT
-Balikpapan,western_union,,unknown,PT POS KPC BALIKPAPAN SEPINGGAN
-Tarakan,western_union,,unknown,BSI KCP TARAKAN 2
-Kutai Kartanegara,western_union,,unknown,PT POS KPC SUMBER REJO
-Bontang,western_union,,unknown,PT POS LE MARANGKAYU
-Kutai Timur,western_union,,unknown,PT POS KPC KONGBENG
-Kutai Barat,western_union,,unknown,PT POS KPC MUARA TAE
-Nunukan,western_union,,unknown,BRI KC NUNUKAN
-Tenggarong,western_union,,unknown,PT POS KPRK TENGGARONG
-Penajam Paser Utara,western_union,,unknown,PT POS KPC PENAJAM
+Kota Balikpapan,ashley_furniture,"=""76114""","Ashley Kota Balikpapan, KI"
+BALIKPAPAN,visa,"=""76116""",unknown
+SAMARINDA,visa,"=""75243""",unknown
+BONTANG,visa,"=""75321""",unknown
+TARAKAN,visa,"=""77311""",unknown
+Berau,western_union,"=""77381""",PT POS LE TANJUNGBATU
+Samarinda,western_union,"=""75119""",PT POS KPC BENGKURING
+Tanah Grogot,western_union,unknown,BRI KC TANAH GROGOT
+Balikpapan,western_union,"=""76115""",PT POS KPC BALIKPAPAN SEPINGGAN
+Tarakan,western_union,unknown,BSI KCP TARAKAN 2
+Kutai Kartanegara,western_union,unknown,PT POS KPC SUMBER REJO
+Bontang,western_union,"=""75585""",PT POS LE MARANGKAYU
+Kutai Timur,western_union,"=""75657""",PT POS KPC KONGBENG
+Kutai Barat,western_union,unknown,PT POS KPC MUARA TAE
+Nunukan,western_union,unknown,BRI KC NUNUKAN
+Tenggarong,western_union,"=""75500""",PT POS KPRK TENGGARONG
+Penajam Paser Utara,western_union,unknown,PT POS KPC PENAJAM

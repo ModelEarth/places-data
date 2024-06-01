@@ -1,17 +1,19 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-202847,bluerhino,CASEY'S GENERAL STORE #1716,,ATHENS,IL,,US,+1 217-559-2530,,,Blue Rhino,Q65681213
-https://local.fedex.com/#25231205,fedex,,,Athens,IL,,US,+1 800-463-3339,https://local.fedex.com/en-us/il/athens/spiae,,FedEx,Q459477
-0000824245,phillips_66_conoco_76,BERTS SERVICE,,ATHENS,IL,,US,+1 217-636-8232,,,Phillips 66,Q1656230
-https://restaurants.subway.com/#14907510,subway,Subway,,Athens Menard,IL,,US,+1 217-636-7636,https://restaurants.subway.com/united-states/il/athens/214-abe-lincoln-dr,Mo-Su 08:00-21:00,Subway,Q244457
-1353565,usps,ATHENS,,ATHENS,IL,,US,+1 217-636-8631,,"Mo-Fr 08:30-11:00,13:00-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
-6261300003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,215 N MAIN ST,ATHENS,IL,,US,,,,United States Postal Service,Q668687
-6261300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,215 N MAIN ST,ATHENS,IL,,US,,,,United States Postal Service,Q668687
-6261300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,214 N MAIN ST,ATHENS,IL,,US,,,,United States Postal Service,Q668687
-,visa,,,ATHENS,IL,,US,,,,,
-,visa,,,ATHENS,IL,,US,,,,,
-,visa,,,ATHENS,IL,,US,,,,,
-,visa,,,ATHENS,IL,,US,,,,,
-,visa,,,ATHENS,IL,,US,,,,,
-,visa,,,ATHENS,IL,,US,,,,,
-,visa,,,ATHENS,IL,,US,,,,,
-,visa,,,ATHENS,IL,,US,,,,,
+202847,bluerhino,CASEY'S GENERAL STORE #1716,,ATHENS,IL,62613,US,+1 217-559-2530,,,Blue Rhino,Q65681213
+12057,dollar_general,Dollar General,,Athens,IL,62613,US,+1 708-573-0465,https://www.dollargeneral.com/store-directory/il/athens/12057,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25231205,fedex,,,Athens,IL,62613,US,+1 800-463-3339,https://local.fedex.com/en-us/il/athens/spiae,,FedEx,Q459477
+0000824245,phillips_66_conoco_76,BERTS SERVICE,,ATHENS,IL,62613,US,+1 217-636-8232,,,Phillips 66,Q1656230
+https://restaurants.subway.com/#14907510,subway,Subway,,Athens Menard,IL,62613,US,+1 217-636-7636,https://restaurants.subway.com/united-states/il/athens/214-abe-lincoln-dr,Mo-Su 08:00-21:00,Subway,Q244457
+1353565,usps,ATHENS,,ATHENS,IL,62613,US,+1 217-636-8631,,"Mo-Fr 08:30-11:00,13:00-16:30; Sa 09:00-11:00",United States Postal Service,Q668687
+6261300003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,215 N MAIN ST,ATHENS,IL,62613,US,,,,United States Postal Service,Q668687
+6261300002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,215 N MAIN ST,ATHENS,IL,62613,US,,,,United States Postal Service,Q668687
+6261300001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,214 N MAIN ST,ATHENS,IL,62613,US,,,,United States Postal Service,Q668687
+,visa,,,ATHENS,IL,62613,US,,,,,
+,visa,,,ATHENS,IL,62613,US,,,,,
+,visa,,,ATHENS,IL,62613,US,,,,,
+,visa,,,ATHENS,IL,62613,US,,,,,
+,visa,,,ATHENS,IL,62613,US,,,,,
+,visa,,,ATHENS,IL,62613,US,,,,,
+,visa,,,ATHENS,IL,62613,US,,,,,
+,visa,,,ATHENS,IL,62613,US,,,,,
+49a19fc541e885d5d7a507d1faefa9aa,western_union,DOLLAR GENERAL #12057,,Athens,IL,62613,US,+1 708-573-0465,https://location.westernunion.com/us/il/athens/49a19fc541e885d5d7a507d1faefa9aa,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,21 +1,21 @@
 City,Place Name,Zipcode,Name
-Montgeron,avis,,unknown,Avis France Montgeron
-Versailles,avis,,unknown,Avis France Versailles
-Montrouge,avis,,unknown,Avis France Montrouge
-Issy Les Moulineaux,avis,,unknown,Avis France Issy Les Moulineaux
-Bourges,avis,,unknown,Avis France Bourges
-Beziers,avis,,unknown,Avis France Beziers
-Portiragnes,avis,,unknown,Avis France Portiragnes Airport
-Nevers,avis,,unknown,Avis France Nevers
-Limoges,avis,,unknown,Avis France Limoges Airport
-Epinal,avis,,unknown,Avis France Epinal
-Auxerre,avis,,unknown,Avis France Auxerre
-Strasbourg,footlocker,,unknown,"Foot Locker in : Strasbourg, Grand-Est | Approved | Own It"
-Mulhouse,footlocker,,unknown,"Foot Locker in : Mulhouse, Grand-Est | Approved | Own It"
-Roppenheim,hugo_boss,,unknown,HUGO Outlet
-Illkirch Baggersee,lovisa,,unknown,Lovisa
-L ISLE JOURDAIN,visa,,unknown,unknown
-AUCH,visa,,unknown,unknown
-BARCELONNE DU GERS,visa,,unknown,unknown
-EAUZE,visa,,unknown,unknown
-CONDOM,visa,,unknown,unknown
+Montgeron,avis,"=""91230""",Avis France Montgeron
+Versailles,avis,"=""78000""",Avis France Versailles
+Montrouge,avis,"=""92120""",Avis France Montrouge
+Issy Les Moulineaux,avis,"=""92130""",Avis France Issy Les Moulineaux
+Bourges,avis,"=""18000""",Avis France Bourges
+Beziers,avis,"=""34500""",Avis France Beziers
+Portiragnes,avis,"=""34420""",Avis France Portiragnes Airport
+Nevers,avis,"=""58000""",Avis France Nevers
+Limoges,avis,"=""87000""",Avis France Limoges Airport
+Epinal,avis,"=""88000""",Avis France Epinal
+Auxerre,avis,"=""89000""",Avis France Auxerre
+Strasbourg,footlocker,"=""67000""","Foot Locker in : Strasbourg, Grand-Est | Approved | Own It"
+Mulhouse,footlocker,"=""68000""","Foot Locker in : Mulhouse, Grand-Est | Approved | Own It"
+Roppenheim,hugo_boss,"=""67480""",HUGO Outlet
+Illkirch Baggersee,lovisa,"=""67400 """,Lovisa
+L ISLE JOURDAIN,visa,"=""32600""",unknown
+AUCH,visa,"=""32000""",unknown
+BARCELONNE DU GERS,visa,"=""32720""",unknown
+EAUZE,visa,"=""32800""",unknown
+CONDOM,visa,"=""32100""",unknown

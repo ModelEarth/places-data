@@ -1,15 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://negozi.arcaplanet.it/lombardia/bs/brescia-via-della-valle-20-angolo-via-montello,arcaplanet_it,Arcaplanet,,Brescia,BS,,IT,+39 030 240 0604,https://negozi.arcaplanet.it/lombardia/bs/brescia-via-della-valle-20-angolo-via-montello,,Arcaplanet,Q105530937
-4875,carrefour_it,Carrefour Market Via Crocifissa di Rosa n.60 - BRESCIA (BS),,BRESCIA,BS,,IT,,https://www.carrefour.it/punti-vendita/carrefour-market-brescia-via-crocifissa-di-rosa-n60-4875.html,Mo-Su 07:00-24:00,Carrefour Market,Q2689639
-143618,conad_it,Conad,"Via San Bartolomeo 23, 25128 BRESCIA",,BS,,IT,+39 030 338 4737,https://www.conad.it/ricerca-negozi/conad-via-san-bartolomeo-23-25128-brescia--009852,Mo-Sa 08:00-20:00; Su 08:30-20:00,Conad,Q639075
-143454,conad_it,Conad City,"Via Milziade Tirandi SNC, 25128 BRESCIA",,BS,,IT,+39 030 200 1240,https://www.conad.it/ricerca-negozi/conad-city-via-milziade-tirandi-snc-25128-brescia--009845,Mo-Sa 08:00-20:00; Su 08:30-13:00,Conad City,Q57543102
-143590,conad_it,,"Via Milziade Tirandi 30, 25128 BRESCIA",,BS,,IT,+39 030 200 1240,https://www.conad.it/ricerca-negozi/pet-store-conad-via-milziade-tirandi-30-25128-brescia--050831,,Petstore,
-139199,conad_it,,"VIA MONTENEVOSO 2, 25128 BRESCIA",,BS,,IT,+39 030 200 1984,https://www.conad.it/ricerca-negozi/margherita-conad-via-montenevoso-2-25128-brescia--007042,"Mo 08:00-13:00; Tu-Sa 08:00-13:00,16:00-19:30",Margherita Conad,
-https://negozi.tigota.it/5558-brescia,tigota_it,Tigotà,,Brescia,Brescia,,IT,+39 030 338 6766,https://negozi.tigota.it/5558-brescia,Mo-Sa 09:00-19:30,Tigotà,Q107464330
-,visa,,,BRESCIA,BS,,IT,,,,,
-,visa,,,BRESCIA,BS,,IT,,,,,
-,visa,,,BRESCIA,BS,,IT,,,,,
-,visa,,,BRESCIA,BS,,IT,,,,,
-,visa,,,BRESCIA,BS,,IT,,,,,
-27fe73db125a7356f172373ad2308623,western_union,REZZOLA MICHELE,,Brescia,BRESCIA,,IT,+39 030 338 4531,https://location.westernunion.com/it/brescia/brescia/27fe73db125a7356f172373ad2308623,Mo-Sa 07:30-19:30,Western Union,Q861042
-c3b6d8f4e5e70c2fd778a2c29b49c105,western_union,VIRSA TUNES DI SHARIF FAHID,,Brescia,BRESCIA,,IT,+39 035 658781,https://location.westernunion.com/it/brescia/brescia/c3b6d8f4e5e70c2fd778a2c29b49c105,Mo-Su 10:00-21:00,Western Union,Q861042
+https://negozi.arcaplanet.it/lombardia/bs/brescia-via-della-valle-20-angolo-via-montello,arcaplanet_it,Arcaplanet,,Brescia,BS,25128,IT,+39 030 240 0604,https://negozi.arcaplanet.it/lombardia/bs/brescia-via-della-valle-20-angolo-via-montello,,Arcaplanet,Q105530937
+4875,carrefour_it,Carrefour Market Via Crocifissa di Rosa n.60 - BRESCIA (BS),,BRESCIA,BS,25128,IT,,https://www.carrefour.it/punti-vendita/carrefour-market-brescia-via-crocifissa-di-rosa-n60-4875.html,Mo-Su 07:00-24:00,Carrefour Market,Q2689639
+143618,conad_it,Conad,"Via San Bartolomeo 23, 25128 BRESCIA",,BS,25128,IT,+39 030 338 4737,https://www.conad.it/ricerca-negozi/conad-via-san-bartolomeo-23-25128-brescia--009852,Mo-Sa 08:00-20:00; Su 08:30-20:00,Conad,Q639075
+143454,conad_it,Conad City,"Via Milziade Tirandi SNC, 25128 BRESCIA",,BS,25128,IT,+39 030 200 1240,https://www.conad.it/ricerca-negozi/conad-city-via-milziade-tirandi-snc-25128-brescia--009845,Mo-Sa 08:00-20:00; Su 08:30-13:00,Conad City,Q57543102
+143590,conad_it,,"Via Milziade Tirandi 30, 25128 BRESCIA",,BS,25128,IT,+39 030 200 1240,https://www.conad.it/ricerca-negozi/pet-store-conad-via-milziade-tirandi-30-25128-brescia--050831,,Petstore,
+139199,conad_it,,"VIA MONTENEVOSO 2, 25128 BRESCIA",,BS,25128,IT,+39 030 200 1984,https://www.conad.it/ricerca-negozi/margherita-conad-via-montenevoso-2-25128-brescia--007042,"Mo 08:00-13:00; Tu-Sa 08:00-13:00,16:00-19:30",Margherita Conad,
+https://negozi.tigota.it/5558-brescia,tigota_it,Tigotà,,Brescia,Brescia,25128,IT,+39 030 338 6766,https://negozi.tigota.it/5558-brescia,Mo-Sa 09:00-19:30,Tigotà,Q107464330
+,visa,,,BRESCIA,BS,25128,IT,,,,,
+,visa,,,BRESCIA,BS,25128,IT,,,,,
+,visa,,,BRESCIA,BS,25128,IT,,,,,
+,visa,,,BRESCIA,BS,25128,IT,,,,,
+,visa,,,BRESCIA,BS,25128,IT,,,,,
+27fe73db125a7356f172373ad2308623,western_union,REZZOLA MICHELE,,Brescia,BRESCIA,25128,IT,+39 030 338 4531,https://location.westernunion.com/it/brescia/brescia/27fe73db125a7356f172373ad2308623,Mo-Sa 07:30-19:30,Western Union,Q861042
+c3b6d8f4e5e70c2fd778a2c29b49c105,western_union,VIRSA TUNES DI SHARIF FAHID,,Brescia,BRESCIA,25128,IT,+39 035 658781,https://location.westernunion.com/it/brescia/brescia/c3b6d8f4e5e70c2fd778a2c29b49c105,Mo-Su 10:00-21:00,Western Union,Q861042

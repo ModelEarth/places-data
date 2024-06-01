@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00093,audi,Garage Karpf & Co,"Via Cantonale 1, 6760 Faido",Faido,Ticino,,CH,+41 91 866 11 51,,,Audi,Q23317
-223-00093,skoda,Garage Karpf SA,,,TI,,CH,,,,Skoda,Q29637
-,visa,,,FAIDO,TI,,CH,,,,,
-,visa,,,FAIDO,TI,,CH,,,,,
-,visa,,,FAIDO,TI,,CH,,,,,
-,visa,,,FAIDO,TI,,CH,,,,,
+CHEA00093,audi,Garage Karpf & Co,"Via Cantonale 1, 6760 Faido",Faido,Ticino,6760,CH,+41 91 866 11 51,,,Audi,Q23317
+223-00093,skoda,Garage Karpf SA,,,TI,6760,CH,,,,Skoda,Q29637
+,visa,,,FAIDO,TI,6760,CH,,,,,
+,visa,,,FAIDO,TI,6760,CH,,,,,
+,visa,,,FAIDO,TI,6760,CH,,,,,
+,visa,,,FAIDO,TI,6760,CH,,,,,

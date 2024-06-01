@@ -1,3 +1,3 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-4493,abc_pl,abc,,Warszawa,mazowieckie,,PL,,,,abc,Q11683985
-,visa,,,WARSZAWA,MAZOWIECKIE,,PL,,,,,
+4493,abc_pl,abc,,Warszawa,mazowieckie,02940,PL,,,,abc,Q11683985
+,visa,,,WARSZAWA,MAZOWIECKIE,02940,PL,,,,,

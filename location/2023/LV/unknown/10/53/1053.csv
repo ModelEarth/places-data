@@ -1,7 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1051005,alamo,Riga International Airport,,Marupes Novads,,,LV,+371 29 338 899,,,ALAMO,Q1429287
-RIXT61,enterprise,Riga International Airport,,Marupes Novads,,,LV,+371 29 338 899,,,Enterprise Rent-A-Car,Q17085454
-1051006,national,Riga International Airport,,Marupes Novads,,,LV,+371 29 338 899,,,NATIONAL,Q1424142
-https://www.sixt.co.uk/car-hire/latvia/marupe-district/riga-airport/,sixt,Car Hire Riga Airport | SIXT rent a car,,Riga,,,LV,,https://www.sixt.co.uk/car-hire/latvia/marupe-district/riga-airport/,Mo-Su 08:00-24:00,SIXT,Q705664
-SQLS243,speed_queen,Mazgātava Speed Queen,,Riga,,,LV,+371 20 142 860,,Mo 11:00-20:00; Tu 11:00-20:01; We 11:00-20:02; Th 11:00-20:03; Fr 11:00-20:04; Sa 11:00-20:05; Su 11:00-20:06,Speed Queen,Q7575499
-,visa,,,RIGA,,,LV,,,,,
+1051005,alamo,Riga International Airport,,Marupes Novads,,1053,LV,+371 29 338 899,,,ALAMO,Q1429287
+RIXT61,enterprise,Riga International Airport,,Marupes Novads,,1053,LV,+371 29 338 899,,,Enterprise Rent-A-Car,Q17085454
+69119398,moneygram,CHANGEIT - RIGA AIRPORT DEPARTURE E,,RIGA,,1053,LV,+371 67 631 163,,Mo-Su 05:00-23:00,MoneyGram,Q1944412
+70655715,moneygram,EUREX - RIGA - RIGA AIRPORT DEPARTURE E,,RIGA,,1053,LV,620001131,,Mo-Su 08:00-22:00,MoneyGram,Q1944412
+1051006,national,Riga International Airport,,Marupes Novads,,1053,LV,+371 29 338 899,,,NATIONAL,Q1424142
+https://www.sixt.co.uk/car-hire/latvia/marupe-district/riga-airport/,sixt,Car Hire Riga Airport | SIXT rent a car,,Riga,,1053,LV,,https://www.sixt.co.uk/car-hire/latvia/marupe-district/riga-airport/,Mo-Su 08:00-24:00,SIXT,Q705664
+SQLS243,speed_queen,Mazgātava Speed Queen,,Riga,,1053,LV,+371 20 142 860,,Mo 11:00-20:00; Tu 11:00-20:01; We 11:00-20:02; Th 11:00-20:03; Fr 11:00-20:04; Sa 11:00-20:05; Su 11:00-20:06,Speed Queen,Q7575499
+,visa,,,RIGA,,1053,LV,,,,,
+,visa,,,RIGA,,1053,LV,,,,,

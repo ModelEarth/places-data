@@ -1,13 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-69739846,moneygram,PACIFIC INTERNATIONAL,,ADRIA,RO,,IT,+39 0426 190 4630,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
-00PV002082,q8_italia,Q8 Easy,,ADRIA,RO,,IT,,,,Q8 Easy,Q1806948
-,visa,,,BARICETTA,RO,,IT,,,,,
-,visa,,,ADRIA,RO,,IT,,,,,
-,visa,,,ADRIA,RO,,IT,,,,,
-,visa,,,ADRIA,RO,,IT,,,,,
-,visa,,,ADRIA,RO,,IT,,,,,
-,visa,,,ADRIA,RO,,IT,,,,,
-93523b49181df93bd13dde19ccf7cc98,western_union,PACIFIC INTERNATIONAL PHONE CENTER,,Adria,ROVIGO,,IT,+39 328 651 5930,https://location.westernunion.com/it/rovigo/adria/93523b49181df93bd13dde19ccf7cc98,Mo-Su 09:00-19:00,Western Union,Q861042
-41ac11412f438b2972f7e6dbdc58050c,western_union,TABACCHERIA ALL ANGOLO DI BERTAGLIA TA,,Adria,ROVIGO,,IT,+39 0426 41232,https://location.westernunion.com/it/rovigo/adria/41ac11412f438b2972f7e6dbdc58050c,Mo-Sa 07:30-19:30,Western Union,Q861042
-3ef54c2828dfccb15b65a33b5e09b81f,western_union,BOTEZATU VASILICA,,Adria,ROVIGO,,IT,+39 0426 900755,https://location.westernunion.com/it/rovigo/adria/3ef54c2828dfccb15b65a33b5e09b81f,Mo-Sa 08:00-20:00; Su 16:00-20:00,Western Union,Q861042
-be1e650e44ab6164ade64bfffd229938,western_union,FRANZOSO ENRICO,,Adria,ROVIGO,,IT,+39 0426 23581,https://location.westernunion.com/it/rovigo/adria/be1e650e44ab6164ade64bfffd229938,Mo-Sa 08:30-20:30,Western Union,Q861042
+69739846,moneygram,PACIFIC INTERNATIONAL,,ADRIA,RO,45011,IT,+39 0426 190 4630,,Mo-Su 06:00-23:00,MoneyGram,Q1944412
+00PV002082,q8_italia,Q8 Easy,,ADRIA,RO,45011,IT,,,,Q8 Easy,Q1806948
+,visa,,,BARICETTA,RO,45011,IT,,,,,
+,visa,,,ADRIA,RO,45011,IT,,,,,
+,visa,,,ADRIA,RO,45011,IT,,,,,
+,visa,,,ADRIA,RO,45011,IT,,,,,
+,visa,,,ADRIA,RO,45011,IT,,,,,
+,visa,,,ADRIA,RO,45011,IT,,,,,
+93523b49181df93bd13dde19ccf7cc98,western_union,PACIFIC INTERNATIONAL PHONE CENTER,,Adria,ROVIGO,45011,IT,+39 328 651 5930,https://location.westernunion.com/it/rovigo/adria/93523b49181df93bd13dde19ccf7cc98,Mo-Su 09:00-19:00,Western Union,Q861042
+41ac11412f438b2972f7e6dbdc58050c,western_union,TABACCHERIA ALL ANGOLO DI BERTAGLIA TA,,Adria,ROVIGO,45011,IT,+39 0426 41232,https://location.westernunion.com/it/rovigo/adria/41ac11412f438b2972f7e6dbdc58050c,Mo-Sa 07:30-19:30,Western Union,Q861042
+3ef54c2828dfccb15b65a33b5e09b81f,western_union,BOTEZATU VASILICA,,Adria,ROVIGO,45011,IT,+39 0426 900755,https://location.westernunion.com/it/rovigo/adria/3ef54c2828dfccb15b65a33b5e09b81f,Mo-Sa 08:00-20:00; Su 16:00-20:00,Western Union,Q861042
+be1e650e44ab6164ade64bfffd229938,western_union,FRANZOSO ENRICO,,Adria,ROVIGO,45011,IT,+39 0426 23581,https://location.westernunion.com/it/rovigo/adria/be1e650e44ab6164ade64bfffd229938,Mo-Sa 08:30-20:30,Western Union,Q861042

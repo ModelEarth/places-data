@@ -1,7 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-48.2483718.597694,dpd_de,Zoolädle Epfendorf,,Epfendorf,,,DE,,,,DPD,Q541030
-2760917659,gls_de,Zoolädle Epfendorf,,Epfendorf,,,DE,+49 7404 6499706,,Mo-Fr 09:00-18:00; Sa 09:00-15:00,General Logistics Systems,Q46495823
-28732,sparkasse_de,Kreissparkasse Rottweil Geldautomat Epfendorf,,Epfendorf,,,DE,+49 7423 81075750,https://www.sparkasse.de/standorte/geldautomaten/kreissparkasse-rottweil-geldautomat-epfendorf-28732,Mo-Su 06:00-23:00,Sparkasse,Q13601825
-14334,sparkasse_de,Kreissparkasse Rottweil Geschäftsstelle Epfendorf,,Epfendorf,,,DE,+49 7423 81075750,https://www.sparkasse.de/standorte/filialen/kreissparkasse-rottweil-geschaeftsstelle-epfendorf-14334,"Mo 09:30-12:30,14:00-18:00; We 09:30-12:30; Fr 09:30-12:30,14:00-16:00",Sparkasse,Q13601825
-,visa,,,EPFENDORF,,,DE,,,,,
-https://www.vr.de/standorte/E/volksbank-rottweil-eg-geschaeftsstelle-epfendorf-14512.html,vr_bank,"Volksbank Rottweil eG, Geschäftsstelle Epfendorf",,Epfendorf,,,DE,+49 7404 92020,https://www.volksbank-rottweil.de,"Mo-Tu 09:00-12:00; Th 09:00-12:00,14:00-18:00; Fr 09:00-12:00",,
+48.2483718.597694,dpd_de,Zoolädle Epfendorf,,Epfendorf,,78736,DE,,,,DPD,Q541030
+2760917659,gls_de,Zoolädle Epfendorf,,Epfendorf,,78736,DE,+49 7404 6499706,,Mo-Fr 09:00-18:00; Sa 09:00-15:00,General Logistics Systems,Q46495823
+28732,sparkasse_de,Kreissparkasse Rottweil Geldautomat Epfendorf,,Epfendorf,,78736,DE,+49 7423 81075750,https://www.sparkasse.de/standorte/geldautomaten/kreissparkasse-rottweil-geldautomat-epfendorf-28732,Mo-Su 06:00-23:00,Sparkasse,Q13601825
+14334,sparkasse_de,Kreissparkasse Rottweil Geschäftsstelle Epfendorf,,Epfendorf,,78736,DE,+49 7423 81075750,https://www.sparkasse.de/standorte/filialen/kreissparkasse-rottweil-geschaeftsstelle-epfendorf-14334,"Mo 09:30-12:30,14:00-18:00; We 09:30-12:30; Fr 09:30-12:30,14:00-16:00",Sparkasse,Q13601825
+,visa,,,EPFENDORF,,78736,DE,,,,,
+https://www.vr.de/standorte/E/volksbank-rottweil-eg-geschaeftsstelle-epfendorf-14512.html,vr_bank,"Volksbank Rottweil eG, Geschäftsstelle Epfendorf",,Epfendorf,,78736,DE,+49 7404 92020,https://www.volksbank-rottweil.de,"Mo-Tu 09:00-12:00; Th 09:00-12:00,14:00-18:00; Fr 09:00-12:00",,

@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CPEXP,marriott,City Express by Marriott Campeche,,San Francisco de Campeche,CAM,,MX,+52 981 127 3760,https://www.marriott.com/CPEXP,,City Express,Q109329542
-0000004832,sams_club_mx,"Sam's Club Campeche, Cam",,San Francisco De Campeche,Campeche,,MX,+52 981 811 6925,https://www.sams.com.mx/clubes/0000004832,,Sam's Club,Q1972120
-,visa,,,SAN FRANCISCO DE CAMPECHE,CAMPECHE,,MX,,,,,
+CPEXP,marriott,City Express by Marriott Campeche,,San Francisco de Campeche,CAM,24028,MX,+52 981 127 3760,https://www.marriott.com/CPEXP,,City Express,Q109329542
+0000004832,sams_club_mx,"Sam's Club Campeche, Cam",,San Francisco De Campeche,Campeche,24028,MX,+52 981 811 6925,https://www.sams.com.mx/clubes/0000004832,,Sam's Club,Q1972120
+,visa,,,SAN FRANCISCO DE CAMPECHE,CAMPECHE,24028,MX,,,,,

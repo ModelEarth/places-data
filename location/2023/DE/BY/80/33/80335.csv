@@ -1,8 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1051784,alamo,Munich Train Station,,Munchen,BY,,DE,+49 89 21540311,,,ALAMO,Q1429287
-37090_1,bmw_group,Schmidt Premium Cars GmbH,,München,Bavaria,,DE,+49 89 452241855,,,Rolls-Royce,Q243278
-1051783,national,Munich Train Station,,Munchen,BY,,DE,+49 89 21540311,,,NATIONAL,Q1424142
-1026136,starbucks_eu,"Munich, Karlsplatz 8","Karlsplatz 8, 80335 Muenchen",Muenchen,Bavaria,,DE,,,,Starbucks,Q37158
-1018781,starbucks_eu,"Muenchen, EKZ Stachuspassagen","Einkaufszentrum Stachus Passagen, 80335 Muenchen",Muenchen,Bavaria,,DE,,,,Starbucks,Q37158
-1020836,starbucks_eu,Munich Main Station II,"Bayerstrabe 10A, 80335 Munich",Munich,Bavaria,,DE,,,,Starbucks,Q37158
-https://restaurants.subway.com/#14927242,subway,Subway München Hauptbahnhof-Railroad,,München,BY,,DE,+49 89 54547991,https://restaurants.subway.com/germany/by/munchen/bahnhofplatz-2,Mo-Sa 10:00-20:00,Subway,Q244457
+1051784,alamo,Munich Train Station,,Munchen,BY,80335,DE,+49 89 21540311,,,ALAMO,Q1429287
+37090_1,bmw_group,Schmidt Premium Cars GmbH,,München,Bavaria,80335,DE,+49 89 452241855,,,Rolls-Royce,Q243278
+1051783,national,Munich Train Station,,Munchen,BY,80335,DE,+49 89 21540311,,,NATIONAL,Q1424142
+1026136,starbucks_eu,"Munich, Karlsplatz 8","Karlsplatz 8, 80335 Muenchen",Muenchen,Bavaria,80335,DE,,,,Starbucks,Q37158
+1018781,starbucks_eu,"Muenchen, EKZ Stachuspassagen","Einkaufszentrum Stachus Passagen, 80335 Muenchen",Muenchen,Bavaria,80335,DE,,,,Starbucks,Q37158
+1018777,starbucks_eu,Muenchen Hauptbahnhof Platform 11,"BAYERSTRASSE 10A MUNICH MAIN STATION, 80335 München",80335 München,Bavaria,80335,DE,,,,Starbucks,Q37158
+1020836,starbucks_eu,Munich Main Station II,"Bayerstrabe 10A, 80335 Munich",Munich,Bavaria,80335,DE,,,,Starbucks,Q37158
+https://restaurants.subway.com/#14927242,subway,Subway München Hauptbahnhof-Railroad,,München,BY,80335,DE,+49 89 54547991,https://restaurants.subway.com/germany/by/munchen/bahnhofplatz-2,Mo-Sa 10:00-20:00,Subway,Q244457

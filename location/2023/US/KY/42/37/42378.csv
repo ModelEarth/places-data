@@ -1,11 +1,14 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-158586,marathon_petroleum_us,Vessels Mini Market,,WHITESVILLE,KY,,US,+1 270-233-9581,,,Marathon,Q458363
-1387582,usps,WHITESVILLE,,WHITESVILLE,KY,,US,+1 270-233-5564,,"Mo-Fr 08:30-12:00,13:00-15:45; Sa 08:00-10:00",United States Postal Service,Q668687
-4237800000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,10575 MAIN CROSS ST,WHITESVILLE,KY,,US,,,,United States Postal Service,Q668687
-4237800001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,10575 MAIN CROSS ST,WHITESVILLE,KY,,US,,,,United States Postal Service,Q668687
-4237800003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,10575 MAIN CROSS ST,WHITESVILLE,KY,,US,,,,United States Postal Service,Q668687
-,visa,,,WHITESVILLE,KY,,US,,,,,
-,visa,,,WHITESVILLE,KY,,US,,,,,
-,visa,,,WHITESVILLE,KY,,US,,,,,
-,visa,,,WHITESVILLE,KY,,US,,,,,
-a4a8cacf8d4e2252d6c3aad934711c6f,western_union,WHITESVILLE IGA #46,,Whitesville,KY,,US,+1 270-233-1471,https://location.westernunion.com/us/ky/whitesville/a4a8cacf8d4e2252d6c3aad934711c6f,Mo-Su 07:00-21:00,Western Union,Q861042
+8647,dollar_general,Dollar General,,Whitesville,KY,42378,US,+1 502-496-6540,https://www.dollargeneral.com/store-directory/ky/whitesville/8647,Mo-Su 08:00-22:00,Dollar General,Q145168
+158586,marathon_petroleum_us,Vessels Mini Market,,WHITESVILLE,KY,42378,US,+1 270-233-9581,,,Marathon,Q458363
+12476435,shell,10000 MAIN ST,,WHITESVILLE,KY,42378,US,+1 270-233-3500,https://find.shell.com/us/fuel/12476435-10000-main-st,24/7,Shell,Q110716465
+1387582,usps,WHITESVILLE,,WHITESVILLE,KY,42378,US,+1 270-233-5564,,"Mo-Fr 08:30-12:00,13:00-15:45; Sa 08:00-10:00",United States Postal Service,Q668687
+4237800000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,10575 MAIN CROSS ST,WHITESVILLE,KY,42378,US,,,,United States Postal Service,Q668687
+4237800001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,10575 MAIN CROSS ST,WHITESVILLE,KY,42378,US,,,,United States Postal Service,Q668687
+4237800003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,10575 MAIN CROSS ST,WHITESVILLE,KY,42378,US,,,,United States Postal Service,Q668687
+,visa,,,WHITESVILLE,KY,42378,US,,,,,
+,visa,,,WHITESVILLE,KY,42378,US,,,,,
+,visa,,,WHITESVILLE,KY,42378,US,,,,,
+,visa,,,WHITESVILLE,KY,42378,US,,,,,
+e32f2e942354d2ab816c408d69e54828,western_union,DOLLAR GENERAL #8647,,Whitesville,KY,42378,US,+1 502-496-6540,https://location.westernunion.com/us/ky/whitesville/e32f2e942354d2ab816c408d69e54828,Mo-Su 08:00-22:00,Western Union,Q861042
+a4a8cacf8d4e2252d6c3aad934711c6f,western_union,WHITESVILLE IGA #46,,Whitesville,KY,42378,US,+1 270-233-1471,https://location.westernunion.com/us/ky/whitesville/a4a8cacf8d4e2252d6c3aad934711c6f,Mo-Su 07:00-21:00,Western Union,Q861042

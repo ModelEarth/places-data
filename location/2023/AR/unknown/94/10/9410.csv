@@ -1,4 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-USHT61,enterprise,Ushuaia Airport,,Ushuaia,,,AR,,,,Enterprise Rent-A-Car,Q17085454
-USHC61,enterprise,Ushuaia Downtown,,Ushuaia,,,AR,,,,Enterprise Rent-A-Car,Q17085454
-Ford60137ARGes,ford,SEVILLANO,,Ushuaia,,,AR,,www.sevillano.com.ar,Mo-Fr 08:30-20:00,Ford,Q44294
+1047727,alamo,Ushuaia Airport,,Ushuaia,,9410,AR,+54 9 2901 60-5733,,,ALAMO,Q1429287
+USHT61,enterprise,Ushuaia Airport,,Ushuaia,,9410,AR,,,,Enterprise Rent-A-Car,Q17085454
+USHC61,enterprise,Ushuaia Downtown,,Ushuaia,,9410,AR,,,,Enterprise Rent-A-Car,Q17085454
+Ford60137ARGes,ford,SEVILLANO,,Ushuaia,,9410,AR,,www.sevillano.com.ar,Mo-Fr 08:30-20:00,Ford,Q44294
+Location91,hardrock,Hard Rock Cafe Ushuaia,,Ushuaia,,9410,AR,+54 9 2901 43-0511;425258,https://cafe.hardrock.com/ushuaia/,,Hard Rock Cafe,Q918151
+1047728,national,Ushuaia Airport,,Ushuaia,,9410,AR,+54 9 2901 60-5733,,,NATIONAL,Q1424142
+https://www.sixt.co.uk/car-hire/argentina/ushuaia/ushuaia-downtown/,sixt,Car Hire Ushuaia Downtown | SIXT rent a car,,Ushuaia,,9410,AR,,https://www.sixt.co.uk/car-hire/argentina/ushuaia/ushuaia-downtown/,Mo-Su 10:30-12:00,SIXT,Q705664

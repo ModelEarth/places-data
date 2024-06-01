@@ -1,10 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-10306,cenex,Mrs. B's,,Remsen,IA,,US,+1 712-786-3125,,,Cenex,Q62127191
-https://local.fedex.com/#25229052,fedex,,,Remsen,IA,,US,+1 800-463-3339,https://local.fedex.com/en-us/ia/remsen/suxai,,FedEx,Q459477
-1379076,usps,REMSEN,,REMSEN,IA,,US,+1 712-786-2734,,"Mo-Fr 08:30-12:00,13:00-16:00; Sa 09:30-10:30",United States Postal Service,Q668687
-5105000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,23 E 2ND ST,REMSEN,IA,,US,,,,United States Postal Service,Q668687
-5105000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,23 E 2ND ST,REMSEN,IA,,US,,,,United States Postal Service,Q668687
-5105000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,23 E 2ND ST,REMSEN,IA,,US,,,,United States Postal Service,Q668687
-,visa,,,REMSEN,IA,,US,,,,,
-,visa,,,REMSEN,IA,,US,,,,,
-,visa,,,REMSEN,IA,,US,,,,,
+10306,cenex,Mrs. B's,,Remsen,IA,51050,US,+1 712-786-3125,,,Cenex,Q62127191
+18579,dollar_general,Dollar General,,Remsen,IA,51050,US,+1 712-522-2121,https://www.dollargeneral.com/store-directory/ia/remsen/18579,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://local.fedex.com/#25229052,fedex,,,Remsen,IA,51050,US,+1 800-463-3339,https://local.fedex.com/en-us/ia/remsen/suxai,,FedEx,Q459477
+1379076,usps,REMSEN,,REMSEN,IA,51050,US,+1 712-786-2734,,"Mo-Fr 08:30-12:00,13:00-16:00; Sa 09:30-10:30",United States Postal Service,Q668687
+5105000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,23 E 2ND ST,REMSEN,IA,51050,US,,,,United States Postal Service,Q668687
+5105000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,23 E 2ND ST,REMSEN,IA,51050,US,,,,United States Postal Service,Q668687
+5105000002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,23 E 2ND ST,REMSEN,IA,51050,US,,,,United States Postal Service,Q668687
+,visa,,,REMSEN,IA,51050,US,,,,,
+,visa,,,REMSEN,IA,51050,US,,,,,
+,visa,,,REMSEN,IA,51050,US,,,,,
+,visa,,,REMSEN,IA,51050,US,,,,,
+ca779f0c48a6ccf1c4e1df10a061bcc5,western_union,DOLLAR GENERAL #18579,,Remsen,IA,51050,US,+1 712-522-2121,https://location.westernunion.com/us/ia/remsen/ca779f0c48a6ccf1c4e1df10a061bcc5,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,13 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-2731,gamestop_de,Frankfurt Skyline Plaza,,Frankfurt am Main,HE,,DE,+49 69 74223777,,Mo-Sa 10:00-20:00,GameStop,Q202210
-fracchx-hampton-frankfurt-city-centre-messe,hilton,Hampton by Hilton Frankfurt City Centre Messe,"Europa-Allee 46, 60327 Frankfurt, Germany",,HE,,DE,+49 69 2474870,https://www.hilton.com/ar/hotels/fracchx-hampton-frankfurt-city-centre-messe/,,Hampton by Hilton,Q5646230
-DE0046,hm,Skyline Plaza Frankfurt,,Frankfurt,Hessen,,DE,+49 800 6655900,,Mo-Sa 10:00-20:00,H&M,Q188326
-42105,lovisa,Lovisa,,Frankfurt,Hessen,,DE,+49 221 65084793,,,Lovisa,Q106298409
-86,nordsee,NORDSEE Frankfurt Skyline Plaza,,Frankfurt am Main,Hesse,,DE,+49 69 74093756,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Frankfurt%20Skyline%20Plaza-86,Mo-We 09:00-20:00; Th-Sa 09:00-21:00,Nordsee,Q74866
-1018826,starbucks_eu,"Frankfurt, Skyline Plaza","Europa Allee 6, 60327 Frankfurt",Frankfurt,Hesse,,DE,+49 30 46205015,,,Starbucks,Q37158
-https://restaurants.subway.com/#14925594,subway,Subway,,Frankfurt/Main,HE,,DE,+49 69 78807787,https://restaurants.subway.com/germany/he/frankfurt/main/europa-allee-6,Mo-Sa 10:00-20:00,Subway,Q244457
-,visa,,,FRANKFURT-EUROPAALLEE,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT-EUROPAALLEE,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT-GALLUS,HESSEN,,DE,,,,,
-,visa,,,FRANKFURT-GALLUS,HESSEN,,DE,,,,,
-4c788853e1fb08a9da74584c3eab17ec,western_union,LOTTOCAFE GALLUS,,Frankfurt Am Main,HESSEN,,DE,+49 69 733341,https://location.westernunion.com/de/hessen/frankfurt-am-main/4c788853e1fb08a9da74584c3eab17ec,Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 09:00-22:00,Western Union,Q861042
+2731,gamestop_de,Frankfurt Skyline Plaza,,Frankfurt am Main,HE,60327,DE,+49 69 74223777,,Mo-Sa 10:00-20:00,GameStop,Q202210
+fracchx-hampton-frankfurt-city-centre-messe,hilton,Hampton by Hilton Frankfurt City Centre Messe,"Europa-Allee 46, 60327 Frankfurt, Germany",,HE,60327,DE,+49 69 2474870,https://www.hilton.com/ar/hotels/fracchx-hampton-frankfurt-city-centre-messe/,,Hampton by Hilton,Q5646230
+DE0046,hm,Skyline Plaza Frankfurt,,Frankfurt,Hessen,60327,DE,+49 800 6655900,,Mo-Sa 10:00-20:00,H&M,Q188326
+42105,lovisa,Lovisa,,Frankfurt,Hessen,60327,DE,+49 221 65084793,,,Lovisa,Q106298409
+86,nordsee,NORDSEE Frankfurt Skyline Plaza,,Frankfurt am Main,Hesse,60327,DE,+49 69 74093756,https://www.nordsee.com/en/restaurants/detail/store/NORDSEE%20Frankfurt%20Skyline%20Plaza-86,Mo-We 09:00-20:00; Th-Sa 09:00-21:00,Nordsee,Q74866
+1018826,starbucks_eu,"Frankfurt, Skyline Plaza","Europa Allee 6, 60327 Frankfurt",Frankfurt,Hesse,60327,DE,+49 30 46205015,,,Starbucks,Q37158
+https://restaurants.subway.com/#14925594,subway,Subway,,Frankfurt/Main,HE,60327,DE,+49 69 78807787,https://restaurants.subway.com/germany/he/frankfurt/main/europa-allee-6,Mo-Sa 10:00-20:00,Subway,Q244457
+,visa,,,FRANKFURT-EUROPAALLEE,HESSEN,60327,DE,,,,,
+,visa,,,FRANKFURT-EUROPAALLEE,HESSEN,60327,DE,,,,,
+,visa,,,FRANKFURT-GALLUS,HESSEN,60327,DE,,,,,
+,visa,,,FRANKFURT-GALLUS,HESSEN,60327,DE,,,,,
+4c788853e1fb08a9da74584c3eab17ec,western_union,LOTTOCAFE GALLUS,,Frankfurt Am Main,HESSEN,60327,DE,+49 69 733341,https://location.westernunion.com/de/hessen/frankfurt-am-main/4c788853e1fb08a9da74584c3eab17ec,Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 09:00-22:00,Western Union,Q861042

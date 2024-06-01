@@ -1,10 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-,visa,,,SAN LORENZO IN CAMPO,AN,,IT,,,,,
-,visa,,,OSTRA VETERE,AN,,IT,,,,,
-,visa,,,OSTRA,AN,,IT,,,,,
-,visa,,,PIANELLO DI OSTRA,AN,,IT,,,,,
-,visa,,,OSTRA,AN,,IT,,,,,
-,visa,,,OSTRA,AN,,IT,,,,,
-eaf69c8fc6b80ebde3fa5d87912f80ef,western_union,GELSI DONATELLA,,Arcevia,ANCONA,,IT,+39 0731 984166,https://location.westernunion.com/it/ancona/arcevia/eaf69c8fc6b80ebde3fa5d87912f80ef,Mo-Sa 07:00-20:00; Su 07:00-13:30,Western Union,Q861042
-ef9afe1f88b6e304009447d77716477f,western_union,BARCHIESI PAOLO,,Ostra,ANCONA,,IT,+39 071 68201,https://location.westernunion.com/it/ancona/ostra/ef9afe1f88b6e304009447d77716477f,Mo-Sa 05:30-20:00; Su 08:00-12:30,Western Union,Q861042
-34476052d8596adf180e1b37208ce88b,western_union,TABACCHERIA RIC LOTTO GIULIETT E MATTEO,,Ostra,ANCONA,,IT,+39 071 68126,https://location.westernunion.com/it/ancona/ostra/34476052d8596adf180e1b37208ce88b,Mo-Sa 08:00-20:00; Su 08:30-12:30,Western Union,Q861042
+,visa,,,SAN LORENZO IN CAMPO,AN,60010,IT,,,,,
+,visa,,,OSTRA VETERE,AN,60010,IT,,,,,
+,visa,,,OSTRA,AN,60010,IT,,,,,
+,visa,,,PIANELLO DI OSTRA,AN,60010,IT,,,,,
+,visa,,,OSTRA,AN,60010,IT,,,,,
+,visa,,,OSTRA,AN,60010,IT,,,,,
+eaf69c8fc6b80ebde3fa5d87912f80ef,western_union,GELSI DONATELLA,,Arcevia,ANCONA,60010,IT,+39 0731 984166,https://location.westernunion.com/it/ancona/arcevia/eaf69c8fc6b80ebde3fa5d87912f80ef,Mo-Sa 07:00-20:00; Su 07:00-13:30,Western Union,Q861042
+ef9afe1f88b6e304009447d77716477f,western_union,BARCHIESI PAOLO,,Ostra,ANCONA,60010,IT,+39 071 68201,https://location.westernunion.com/it/ancona/ostra/ef9afe1f88b6e304009447d77716477f,Mo-Sa 05:30-20:00; Su 08:00-12:30,Western Union,Q861042
+34476052d8596adf180e1b37208ce88b,western_union,TABACCHERIA RIC LOTTO GIULIETT E MATTEO,,Ostra,ANCONA,60010,IT,+39 071 68126,https://location.westernunion.com/it/ancona/ostra/34476052d8596adf180e1b37208ce88b,Mo-Sa 08:00-20:00; Su 08:30-12:30,Western Union,Q861042

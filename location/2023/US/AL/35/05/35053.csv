@@ -1,8 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-306978,chevron,Chevron Station #306978,20170 CR 222,CRANE HILL,AL,,US,+1 256-747-6235,,,Chevron,Q319642
-1359735,usps,CRANE HILL,,CRANE HILL,AL,,US,+1 256-747-2410,,Mo-Fr 08:30-16:00; Sa 08:30-10:30,United States Postal Service,Q668687
-3505300000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,15051 COUNTY ROAD 222,CRANE HILL,AL,,US,,,,United States Postal Service,Q668687
-3505300001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,15051 COUNTY ROAD 222,CRANE HILL,AL,,US,,,,United States Postal Service,Q668687
-3505300003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,15051 COUNTY ROAD 222,CRANE HILL,AL,,US,,,,United States Postal Service,Q668687
-,visa,,,CRANE HILL,AL,,US,,,,,
-,visa,,,CRANE HILL,AL,,US,,,,,
+306978,chevron,Chevron Station #306978,20170 CR 222,CRANE HILL,AL,35053,US,+1 256-747-6235,,,Chevron,Q319642
+11537,dollar_general,Dollar General,,Crane Hill,AL,35053,US,+1 256-507-9125,https://www.dollargeneral.com/store-directory/al/crane-hill/11537,Mo-Su 08:00-22:00,Dollar General,Q145168
+1359735,usps,CRANE HILL,,CRANE HILL,AL,35053,US,+1 256-747-2410,,Mo-Fr 08:30-16:00; Sa 08:30-10:30,United States Postal Service,Q668687
+3505300000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,15051 COUNTY ROAD 222,CRANE HILL,AL,35053,US,,,,United States Postal Service,Q668687
+3505300001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,15051 COUNTY ROAD 222,CRANE HILL,AL,35053,US,,,,United States Postal Service,Q668687
+3505300003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,15051 COUNTY ROAD 222,CRANE HILL,AL,35053,US,,,,United States Postal Service,Q668687
+,visa,,,CRANE HILL,AL,35053,US,,,,,
+,visa,,,CRANE HILL,AL,35053,US,,,,,
+7f4679b780a50fa78c5640145ec6575f,western_union,DOLLAR GENERAL #11537,,Crane Hill,AL,35053,US,+1 256-507-9125,https://location.westernunion.com/us/al/crane-hill/7f4679b780a50fa78c5640145ec6575f,Mo-Su 08:00-22:00,Western Union,Q861042

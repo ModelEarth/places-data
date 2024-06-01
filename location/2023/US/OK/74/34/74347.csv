@@ -1,15 +1,18 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-164657,bluerhino,Family Dollar #08402,,Kansas,OK,,US,+1 918-708-3559,,,Blue Rhino,Q65681213
-28402,family_dollar_us,FAMILY DOLLAR #8402,,Kansas,OK,,US,+1 918-525-6072,https://www.familydollar.com/locations/ok/kansas/28402/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
-https://stations.sinclairoil.com/ok/kansas/951-e-tulsa-ave,sinclair_us,Sinclair Gas Station,,Kansas,OK,,US,+1 918-868-1099,https://stations.sinclairoil.com/ok/kansas/951-e-tulsa-ave,Mo-Su 06:00-22:00,Sinclair,Q1290900
-1368688,usps,KANSAS,,KANSAS,OK,,US,+1 918-868-2759,,"Mo-Fr 08:30-12:00,13:00-16:00; Sa 09:00-10:00",United States Postal Service,Q668687
-7434700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,491 W MAIN ST,KANSAS,OK,,US,,,,United States Postal Service,Q668687
-7434700000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,491 W MAIN ST,KANSAS,OK,,US,,,,United States Postal Service,Q668687
-7434700001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,491 W MAIN ST,KANSAS,OK,,US,,,,United States Postal Service,Q668687
-7434700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,491 W MAIN ST,KANSAS,OK,,US,,,,United States Postal Service,Q668687
-,visa,,,KANSAS,OK,,US,,,,,
-,visa,,,KANSAS,OK,,US,,,,,
-,visa,,,KANSAS,OK,,US,,,,,
-,visa,,,KANSAS,OK,,US,,,,,
-,visa,,,KANSAS,OK,,US,,,,,
-,visa,,,KANSAS,OK,,US,,,,,
+164657,bluerhino,Family Dollar #08402,,Kansas,OK,74347,US,+1 918-708-3559,,,Blue Rhino,Q65681213
+13033,dollar_general,Dollar General,,Kansas,OK,74347,US,+1 918-786-0830,https://www.dollargeneral.com/store-directory/ok/kansas/13033,Mo-Su 07:00-23:00,Dollar General,Q145168
+28402,family_dollar_us,FAMILY DOLLAR #8402,,Kansas,OK,74347,US,+1 918-525-6072,https://www.familydollar.com/locations/ok/kansas/28402/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+0000915599,phillips_66_conoco_76,SPEEDYS 6,,KANSAS,OK,74347,US,+1 918-252-0508,,,Phillips 66,Q1656230
+0000907162,phillips_66_conoco_76,FLINT CREEK STORE,,KANSAS,OK,74347,US,+1 479-381-3540,,,Phillips 66,Q1656230
+https://stations.sinclairoil.com/ok/kansas/951-e-tulsa-ave,sinclair_us,Sinclair Gas Station,,Kansas,OK,74347,US,+1 918-868-1099,https://stations.sinclairoil.com/ok/kansas/951-e-tulsa-ave,Mo-Su 06:00-22:00,Sinclair,Q1290900
+1368688,usps,KANSAS,,KANSAS,OK,74347,US,+1 918-868-2759,,"Mo-Fr 08:30-12:00,13:00-16:00; Sa 09:00-10:00",United States Postal Service,Q668687
+7434700003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,491 W MAIN ST,KANSAS,OK,74347,US,,,,United States Postal Service,Q668687
+7434700000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,491 W MAIN ST,KANSAS,OK,74347,US,,,,United States Postal Service,Q668687
+7434700001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,491 W MAIN ST,KANSAS,OK,74347,US,,,,United States Postal Service,Q668687
+7434700002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,491 W MAIN ST,KANSAS,OK,74347,US,,,,United States Postal Service,Q668687
+,visa,,,KANSAS,OK,74347,US,,,,,
+,visa,,,KANSAS,OK,74347,US,,,,,
+,visa,,,KANSAS,OK,74347,US,,,,,
+,visa,,,KANSAS,OK,74347,US,,,,,
+,visa,,,KANSAS,OK,74347,US,,,,,
+,visa,,,KANSAS,OK,74347,US,,,,,

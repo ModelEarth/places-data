@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-2599,biedronka_pl,Biedronka,,Gdańsk,,,PL,,"https://www.biedronka.pl/pl/shop,id,2599",Mo-Sa 06:00-22:00,Biedronka,Q857182
-MBPLD181,millennium_bank_pl,MBPLD181,,Gdańsk,,,PL,,,,Bank Millennium,Q4855947
-,visa,,,GDANSK,,,PL,,,,,
-,visa,,,GDAŃSK,,,PL,,,,,
-,visa,,,GDAŃSK,,,PL,,,,,
+2599,biedronka_pl,Biedronka,,Gdańsk,,80104,PL,,"https://www.biedronka.pl/pl/shop,id,2599",Mo-Sa 06:00-22:00,Biedronka,Q857182
+MBPLD181,millennium_bank_pl,MBPLD181,,Gdańsk,,80104,PL,,,,Bank Millennium,Q4855947
+,visa,,,GDANSK,,80104,PL,,,,,
+,visa,,,GDAŃSK,,80104,PL,,,,,
+,visa,,,GDAŃSK,,80104,PL,,,,,

@@ -1,16 +1,20 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-126448,bluerhino,Food Lion #2195,,Meyersdale,PA,,US,+1 814-634-0238,,,Blue Rhino,Q65681213
-68333,citi,ATM PNC AT SHEETZ,,Meyersdale,PA,,US,,,,Citibank,Q857063
-18036,h_r_block,H&R Block,,Meyersdale,PA,,US,+1 814-634-5959,https://www.hrblock.com/local-tax-offices/pennsylvania/meyersdale/213-dale-st-ste-2/18036/,,H&R Block,Q5627799
-https://restaurants.subway.com/#14903868,subway,Subway,,Meyersdale Somerset,PA,,US,+1 814-634-1808,https://restaurants.subway.com/united-states/pa/meyersdale/198-grant-st,Mo-Su 08:30-21:30,Subway,Q244457
-1372879,usps,MEYERSDALE,,MEYERSDALE,PA,,US,+1 814-634-5114,,Mo-Fr 08:00-16:30; Sa 08:30-12:00,United States Postal Service,Q668687
-1555200012,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,239 CENTER ST,MEYERSDALE,PA,,US,,,,United States Postal Service,Q668687
-1555200018,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,239 CENTER ST,MEYERSDALE,PA,,US,,,,United States Postal Service,Q668687
-1555200016,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,239 CENTER ST,MEYERSDALE,PA,,US,,,,United States Postal Service,Q668687
-,visa,,,MEYERSDALE,PA,,US,,,,,
-,visa,,,MEYERSDALE,PA,,US,,,,,
-,visa,,,MEYERSDALE,PA,,US,,,,,
-,visa,,,MEYERSDALE,PA,,US,,,,,
-,visa,,,MEYERSDALE,PA,,US,,,,,
-,visa,,,MEYERSDALE,PA,,US,,,,,
-,visa,,,MEYERSDALE,PA,,US,,,,,
+126448,bluerhino,Food Lion #2195,,Meyersdale,PA,15552,US,+1 814-634-0238,,,Blue Rhino,Q65681213
+68333,citi,ATM PNC AT SHEETZ,,Meyersdale,PA,15552,US,,,,Citibank,Q857063
+1271,dollar_general,Dollar General,,Meyersdale,PA,15552,US,+1 814-626-8847,https://www.dollargeneral.com/store-directory/pa/meyersdale/1271,Mo-Su 08:00-21:00,Dollar General,Q145168
+27691,family_dollar_us,FAMILY DOLLAR #7691,,Meyersdale,PA,15552,US,+1 814-485-6044,https://www.familydollar.com/locations/pa/meyersdale/27691/,Mo-Su 09:00-21:00,Family Dollar,Q5433101
+18036,h_r_block,H&R Block,,Meyersdale,PA,15552,US,+1 814-634-5959,https://www.hrblock.com/local-tax-offices/pennsylvania/meyersdale/213-dale-st-ste-2/18036/,,H&R Block,Q5627799
+89,sheetz,Sheetz,,MEYERSDALE,PA,15552,US,+1 814-634-0890,https://orders.sheetz.com/findASheetz/store/89,24/7,Sheetz,Q7492551
+https://restaurants.subway.com/#14903868,subway,Subway,,Meyersdale Somerset,PA,15552,US,+1 814-634-1808,https://restaurants.subway.com/united-states/pa/meyersdale/198-grant-st,Mo-Su 08:30-21:30,Subway,Q244457
+1372879,usps,MEYERSDALE,,MEYERSDALE,PA,15552,US,+1 814-634-5114,,Mo-Fr 08:00-16:30; Sa 08:30-12:00,United States Postal Service,Q668687
+1555200012,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,239 CENTER ST,MEYERSDALE,PA,15552,US,,,,United States Postal Service,Q668687
+1555200018,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,239 CENTER ST,MEYERSDALE,PA,15552,US,,,,United States Postal Service,Q668687
+1555200016,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,239 CENTER ST,MEYERSDALE,PA,15552,US,,,,United States Postal Service,Q668687
+,visa,,,MEYERSDALE,PA,15552,US,,,,,
+,visa,,,MEYERSDALE,PA,15552,US,,,,,
+,visa,,,MEYERSDALE,PA,15552,US,,,,,
+,visa,,,MEYERSDALE,PA,15552,US,,,,,
+,visa,,,MEYERSDALE,PA,15552,US,,,,,
+,visa,,,MEYERSDALE,PA,15552,US,,,,,
+,visa,,,MEYERSDALE,PA,15552,US,,,,,
+0000cd37c7ae6d77dfcf69ceca893b83,western_union,DOLLAR GENERAL #1271,,Meyersdale,PA,15552,US,+1 814-626-8847,https://location.westernunion.com/us/pa/meyersdale/0000cd37c7ae6d77dfcf69ceca893b83,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

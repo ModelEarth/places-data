@@ -1,11 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-12700,burger_king_es_pt,Burger King,"Av. de las Playas, 3, 35572, Tías, Las Palmas",Puerto del Carmen,,,ES,+34 689 17 05 28,,Mo-Su 12:00-24:00,Burger King,Q177054
-,visa,,,TIAS,,,ES,,,,,
-,visa,,,PUERTO DEL CARMEN,,,ES,,,,,
-,visa,,,PUERTO DEL CARMEN,,,ES,,,,,
-,visa,,,TIAS-LANZAROTE,,,ES,,,,,
-,visa,,,TIAS,,,ES,,,,,
-,visa,,,TIAS,,,ES,,,,,
-,visa,,,TIAS,,,ES,,,,,
-,visa,,,TIAS,,,ES,,,,,
-,visa,,,TIAS,,,ES,,,,,
+12700,burger_king_es_pt,Burger King,"Av. de las Playas, 3, 35572, Tías, Las Palmas",Puerto del Carmen,,35572,ES,+34 689 17 05 28,,Mo-Su 12:00-24:00,Burger King,Q177054
+,visa,,,TIAS,,35572,ES,,,,,
+,visa,,,PUERTO DEL CARMEN,,35572,ES,,,,,
+,visa,,,PUERTO DEL CARMEN,,35572,ES,,,,,
+,visa,,,TIAS-LANZAROTE,,35572,ES,,,,,
+,visa,,,TIAS,,35572,ES,,,,,
+,visa,,,TIAS,,35572,ES,,,,,
+,visa,,,TIAS,,35572,ES,,,,,
+,visa,,,TIAS,,35572,ES,,,,,
+,visa,,,TIAS,,35572,ES,,,,,

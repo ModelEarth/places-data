@@ -1,11 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-RED0011587,australia_post_au,,,TANAH MERAH,QLD,,AU,,,,Australia Post,Q1142936
-440153_PO,australia_post_au,LOGANHOLME POST SHOP,,SHAILER PARK,QLD,,AU,+61 131318,,,Australia Post,Q1142936
-RED0018074,australia_post_au,,,SHAILER PARK,QLD,,AU,,,,Australia Post,Q1142936
-RED0011585,australia_post_au,,,SHAILER PARK,QLD,,AU,,,,Australia Post,Q1142936
-RED0011584,australia_post_au,,,SHAILER PARK,QLD,,AU,,,,Australia Post,Q1142936
-1654,ray_white_au_nz,Ray White Asset Management Shailer Park,,Shailer Park,Queensland,,AU,+61 7 3806 1300,http://www.raywhiteamsp.com.au,,Ray White,Q81077729
-3605,ray_white_au_nz,Ray White Springwood and Shailer Park,,Shailer Park,Queensland,,AU,+61 7 3137 9790,raywhitespringwoodandshailerpark.com.au,,Ray White,Q81077729
-,visa,,,TANAH MERAH,QLD,,AU,,,,,
-,visa,,,SHAILER PARK,QLD,,AU,,,,,
-,visa,,,SHAILER PARK,QLD,,AU,,,,,
+RED0011587,australia_post_au,,,TANAH MERAH,QLD,4128,AU,,,,Australia Post,Q1142936
+440153_PO,australia_post_au,LOGANHOLME POST SHOP,,SHAILER PARK,QLD,4128,AU,+61 131318,,,Australia Post,Q1142936
+RED0018074,australia_post_au,,,SHAILER PARK,QLD,4128,AU,,,,Australia Post,Q1142936
+RED0011585,australia_post_au,,,SHAILER PARK,QLD,4128,AU,,,,Australia Post,Q1142936
+RED0011584,australia_post_au,,,SHAILER PARK,QLD,4128,AU,,,,Australia Post,Q1142936
+1654,ray_white_au_nz,Ray White Asset Management Shailer Park,,Shailer Park,Queensland,4128,AU,+61 7 3806 1300,http://www.raywhiteamsp.com.au,,Ray White,Q81077729
+3605,ray_white_au_nz,Ray White Springwood and Shailer Park,,Shailer Park,Queensland,4128,AU,+61 7 3137 9790,raywhitespringwoodandshailerpark.com.au,,Ray White,Q81077729
+,visa,,,TANAH MERAH,QLD,4128,AU,,,,,
+,visa,,,SHAILER PARK,QLD,4128,AU,,,,,
+,visa,,,SHAILER PARK,QLD,4128,AU,,,,,

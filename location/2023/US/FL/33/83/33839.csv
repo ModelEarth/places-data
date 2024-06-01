@@ -1,11 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://local.fedex.com/#25229132,fedex,,,Eagle Lake,FL,,US,+1 800-463-3339,https://local.fedex.com/en-us/fl/eagle-lake/lalae,,FedEx,Q459477
-https://www.racetrac.com/locations/florida/eagle-lake/eagle-lake,racetrac_us,RaceTrac,,Eagle Lake,FL,,US,+1 863-294-9703,https://www.racetrac.com/locations/florida/eagle-lake/eagle-lake,,RaceTrac,Q735942
-1361585,usps,EAGLE LAKE,,EAGLE LAKE,FL,,US,+1 863-295-5260,,Mo-Fr 09:00-16:30,United States Postal Service,Q668687
-3383900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,665 N US HIGHWAY 17,EAGLE LAKE,FL,,US,,,,United States Postal Service,Q668687
-3383900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,665 N US HIGHWAY 17,EAGLE LAKE,FL,,US,,,,United States Postal Service,Q668687
-,visa,,,WINTER HAVEN,FL,,US,,,,,
-,visa,,,EAGLE LAKE,FL,,US,,,,,
-,visa,,,WINTER HAVEN,FL,,US,,,,,
-,visa,,,EAGLE LAKE,FL,,US,,,,,
-,visa,,,EAGLE LAKE,FL,,US,,,,,
+356356,chevron,Chevron Station #356356,558 N. 5TH STREET,EAGLE LAKE,FL,33839,US,+1 281-748-7468,,,Chevron,Q319642
+7849,dollartree,DollarTree,,Eagle Lake,FL,33839,US,+1 863-837-1112,,Mo-Sa 09:00-21:00; Su 10:00-20:00,Dollar Tree,Q5289230
+11412,dollar_general,Dollar General,,Eagle Lake,FL,33839,US,+1 863-332-2265,https://www.dollargeneral.com/store-directory/fl/eagle-lake/11412,Mo-Su 08:00-23:00,Dollar General,Q145168
+https://local.fedex.com/#25229132,fedex,,,Eagle Lake,FL,33839,US,+1 800-463-3339,https://local.fedex.com/en-us/fl/eagle-lake/lalae,,FedEx,Q459477
+https://www.racetrac.com/locations/florida/eagle-lake/eagle-lake,racetrac_us,RaceTrac,,Eagle Lake,FL,33839,US,+1 863-294-9703,https://www.racetrac.com/locations/florida/eagle-lake/eagle-lake,,RaceTrac,Q735942
+1361585,usps,EAGLE LAKE,,EAGLE LAKE,FL,33839,US,+1 863-295-5260,,Mo-Fr 09:00-16:30,United States Postal Service,Q668687
+3383900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,665 N US HIGHWAY 17,EAGLE LAKE,FL,33839,US,,,,United States Postal Service,Q668687
+3383900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,665 N US HIGHWAY 17,EAGLE LAKE,FL,33839,US,,,,United States Postal Service,Q668687
+,visa,,,WINTER HAVEN,FL,33839,US,,,,,
+,visa,,,EAGLE LAKE,FL,33839,US,,,,,
+,visa,,,WINTER HAVEN,FL,33839,US,,,,,
+,visa,,,EAGLE LAKE,FL,33839,US,,,,,
+,visa,,,EAGLE LAKE,FL,33839,US,,,,,
+9b8ec4d52a1e7a9c90537fcc2da7832f,western_union,DOLLAR GENERAL #11412,,Eagle Lake,FL,33839,US,+1 863-332-2265,https://location.westernunion.com/us/fl/eagle-lake/9b8ec4d52a1e7a9c90537fcc2da7832f,Mo-Fr 08:00-22:00; Sa-Su 07:00-23:00,Western Union,Q861042

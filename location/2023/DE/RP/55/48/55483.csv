@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1055720,alamo,Hahn Airport,,Lautzenhausen,RP,,DE,+49 6543 501630,,,ALAMO,Q1429287
-1055721,national,Hahn Airport,,Lautzenhausen,RP,,DE,+49 6543 501630,,,NATIONAL,Q1424142
-10025997,shell,"LAUTZENHAUSEN, AN DER KREISS.",,LAUTZENHAUSEN,Rheinland-Pfalz,,DE,+49 6543 501950,https://find.shell.com/de/fuel/10025997-lautzenhausen-an-der-kreiss,24/7,Shell,Q110716465
-,visa,,,LAUTZENHAUSEN,RHEINLAND-PFALZ,,DE,,,,,
+1055720,alamo,Hahn Airport,,Lautzenhausen,RP,55483,DE,+49 6543 501630,,,ALAMO,Q1429287
+1055721,national,Hahn Airport,,Lautzenhausen,RP,55483,DE,+49 6543 501630,,,NATIONAL,Q1424142
+10025997,shell,"LAUTZENHAUSEN, AN DER KREISS.",,LAUTZENHAUSEN,Rheinland-Pfalz,55483,DE,+49 6543 501950,https://find.shell.com/de/fuel/10025997-lautzenhausen-an-der-kreiss,24/7,Shell,Q110716465
+,visa,,,LAUTZENHAUSEN,RHEINLAND-PFALZ,55483,DE,,,,,

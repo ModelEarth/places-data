@@ -1,13 +1,19 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1377646,usps,PISGAH,,PISGAH,AL,,US,+1 256-451-3263,,"Mo-Fr 08:00-12:00,13:00-15:00; Sa 08:30-10:30",United States Postal Service,Q668687
-3576500002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,113 THORNTON ST,PISGAH,AL,,US,,,,United States Postal Service,Q668687
-3576500004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,14490 AL HIGHWAY 71,PISGAH,AL,,US,,,,United States Postal Service,Q668687
-3576500006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2324 COUNTY ROAD 58,PISGAH,AL,,US,,,,United States Postal Service,Q668687
-3576500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2324 COUNTY ROAD 58,PISGAH,AL,,US,,,,United States Postal Service,Q668687
-3576500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2324 COUNTY ROAD 58,PISGAH,AL,,US,,,,United States Postal Service,Q668687
-,visa,,,PISGAH,AL,,US,,,,,
-,visa,,,PISGAH,AL,,US,,,,,
-,visa,,,ROSALIE,AL,,US,,,,,
-,visa,,,ROSALIE,AL,,US,,,,,
-,visa,,,PISGAH,AL,,US,,,,,
-,visa,,,PISGAH,AL,,US,,,,,
+216896,bluerhino,Family Dollar #12843 - Combo,,Pisgah,AL,35765,US,+1 256-672-6092,,,Blue Rhino,Q65681213
+11203,dollar_general,Dollar General,,Pisgah,AL,35765,US,+1 256-374-0609,https://www.dollargeneral.com/store-directory/al/pisgah/11203,Mo-Su 08:00-22:00,Dollar General,Q145168
+32843,family_dollar_us,FAMILY DOLLAR #12843,,Pisgah,AL,35765,US,+1 256-672-6092,https://www.familydollar.com/locations/al/pisgah/32843/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+1377646,usps,PISGAH,,PISGAH,AL,35765,US,+1 256-451-3263,,"Mo-Fr 08:00-12:00,13:00-15:00; Sa 08:30-10:30",United States Postal Service,Q668687
+3576500002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,113 THORNTON ST,PISGAH,AL,35765,US,,,,United States Postal Service,Q668687
+3576500004,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,14490 AL HIGHWAY 71,PISGAH,AL,35765,US,,,,United States Postal Service,Q668687
+3576500006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2324 COUNTY ROAD 58,PISGAH,AL,35765,US,,,,United States Postal Service,Q668687
+3576500000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,2324 COUNTY ROAD 58,PISGAH,AL,35765,US,,,,United States Postal Service,Q668687
+3576500001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,2324 COUNTY ROAD 58,PISGAH,AL,35765,US,,,,United States Postal Service,Q668687
+,visa,,,PISGAH,AL,35765,US,,,,,
+,visa,,,PISGAH,AL,35765,US,,,,,
+,visa,,,ROSALIE,AL,35765,US,,,,,
+,visa,,,ROSALIE,AL,35765,US,,,,,
+,visa,,,ROSALIE,AL,35765,US,,,,,
+,visa,,,PISGAH,AL,35765,US,,,,,
+,visa,,,PISGAH,AL,35765,US,,,,,
+,visa,,,PISGAH,AL,35765,US,,,,,
+3f5c9133d22512a537273be3694cdeb2,western_union,DOLLAR GENERAL #11203,,Pisgah,AL,35765,US,+1 256-374-0609,https://location.westernunion.com/us/al/pisgah/3f5c9133d22512a537273be3694cdeb2,Mo-Su 08:00-22:00,Western Union,Q861042

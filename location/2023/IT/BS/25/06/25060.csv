@@ -1,10 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-71963202,moneygram,POSTE ITALIANE,,COLLIO,BS,,IT,309225018,,Mo 00:00-24:00; Tu 08:20-13:45; We-Th 00:00-24:00; Fr 08:20-13:45; Sa-Su 00:00-24:00,MoneyGram,Q1944412
-,visa,,,CELLATICA,BS,,IT,,,,,
-,visa,,,COLLEBEATO,BS,,IT,,,,,
-,visa,,,COLLEBEATO,BS,,IT,,,,,
-,visa,,,MARCHENO,BS,,IT,,,,,
-,visa,,,MARCHENO,BS,,IT,,,,,
-,visa,,,MARMENTINO,BS,,IT,,,,,
-,visa,,,COLLIO,BS,,IT,,,,,
-92d858a4d03a03ca84f2e8ad3b626538,western_union,POSSENTI MASSIMO,,Collebeato,BRESCIA,,IT,+39 030 251 2466,https://location.westernunion.com/it/brescia/collebeato/92d858a4d03a03ca84f2e8ad3b626538,Mo-Sa 08:30-19:30,Western Union,Q861042
+71963202,moneygram,POSTE ITALIANE,,COLLIO,BS,25060,IT,309225018,,Mo 00:00-24:00; Tu 08:20-13:45; We-Th 00:00-24:00; Fr 08:20-13:45; Sa-Su 00:00-24:00,MoneyGram,Q1944412
+,visa,,,CELLATICA,BS,25060,IT,,,,,
+,visa,,,COLLEBEATO,BS,25060,IT,,,,,
+,visa,,,COLLEBEATO,BS,25060,IT,,,,,
+,visa,,,MARCHENO,BS,25060,IT,,,,,
+,visa,,,MARCHENO,BS,25060,IT,,,,,
+,visa,,,MARMENTINO,BS,25060,IT,,,,,
+,visa,,,COLLIO,BS,25060,IT,,,,,
+92d858a4d03a03ca84f2e8ad3b626538,western_union,POSSENTI MASSIMO,,Collebeato,BRESCIA,25060,IT,+39 030 251 2466,https://location.westernunion.com/it/brescia/collebeato/92d858a4d03a03ca84f2e8ad3b626538,Mo-Sa 08:30-19:30,Western Union,Q861042

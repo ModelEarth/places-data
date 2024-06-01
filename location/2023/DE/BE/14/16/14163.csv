@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-10002132,edeka_de,EDEKA Zahl,,Berlin,Berlin,,DE,+49 30 80582645,https://www.edeka.de/eh/minden-hannover/edeka-zahl-fischerhüttenstr.-68/index.jsp,Mo-Su 07:00-22:00,EDEKA,Q701755
-3039,orlen,STAR Tankstelle 524,,Berlin,Berlin,,DE,+49 30 8016825,,,star,Q109930371
-https://restaurants.subway.com/#14925716,subway,Subway Auto Gas Station/C-Store,,Berlin,BE,,DE,+49 30 67965651,https://restaurants.subway.com/germany/be/berlin/potsdamer-straße-11,Mo-Fr 10:00-21:00; Sa-Su 11:00-21:00,Subway,Q244457
+10002132,edeka_de,EDEKA Zahl,,Berlin,Berlin,14163,DE,+49 30 80582645,https://www.edeka.de/eh/minden-hannover/edeka-zahl-fischerhüttenstr.-68/index.jsp,Mo-Su 07:00-22:00,EDEKA,Q701755
+3039,orlen,STAR Tankstelle 524,,Berlin,Berlin,14163,DE,+49 30 8016825,,,star,Q109930371
+https://restaurants.subway.com/#14925716,subway,Subway Auto Gas Station/C-Store,,Berlin,BE,14163,DE,+49 30 67965651,https://restaurants.subway.com/germany/be/berlin/potsdamer-straße-11,Mo-Fr 10:00-21:00; Sa-Su 11:00-21:00,Subway,Q244457

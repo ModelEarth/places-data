@@ -1,13 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-0519473300,sunoco_us,Sunoco,,LEWISTON,NC,,US,+1 252-348-3348,,,Sunoco,Q1423218
-1438184,usps,LEWISTON WOODVILLE,,LEWISTON WOODVILLE,NC,,US,+1 252-348-2820,,"Mo-Fr 09:30-12:30,13:30-16:30; Sa 09:15-11:15",United States Postal Service,Q668687
-2784900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,125 MAIN ST,LEWISTON,NC,,US,,,,United States Postal Service,Q668687
-2784900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,125 MAIN ST,LEWISTON,NC,,US,,,,United States Postal Service,Q668687
-2784900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,125 MAIN ST,LEWISTON,NC,,US,,,,United States Postal Service,Q668687
-,visa,,,LEWISTON,NC,,US,,,,,
-,visa,,,LEWISTON WOODVILLE,NC,,US,,,,,
-,visa,,,LEWISTON,NC,,US,,,,,
-,visa,,,LEWISTON,NC,,US,,,,,
-,visa,,,LEWISTON,NC,,US,,,,,
-,visa,,,LEWISTON,NC,,US,,,,,
-,visa,,,LEWISTON,NC,,US,,,,,
+11825,dollar_general,Dollar General,,Lewiston,NC,27849,US,+1 252-325-8130,https://www.dollargeneral.com/store-directory/nc/lewiston/11825,Mo-Su 07:00-23:00,Dollar General,Q145168
+10056646,shell,208 CHURCH ST,,LEWISTON,NC,27849,US,+1 252-348-2555,https://find.shell.com/us/fuel/10056646-208-church-st,24/7,Shell,Q110716465
+0519473300,sunoco_us,Sunoco,,LEWISTON,NC,27849,US,+1 252-348-3348,,,Sunoco,Q1423218
+1438184,usps,LEWISTON WOODVILLE,,LEWISTON WOODVILLE,NC,27849,US,+1 252-348-2820,,"Mo-Fr 09:30-12:30,13:30-16:30; Sa 09:15-11:15",United States Postal Service,Q668687
+2784900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,125 MAIN ST,LEWISTON,NC,27849,US,,,,United States Postal Service,Q668687
+2784900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,125 MAIN ST,LEWISTON,NC,27849,US,,,,United States Postal Service,Q668687
+2784900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,125 MAIN ST,LEWISTON,NC,27849,US,,,,United States Postal Service,Q668687
+,visa,,,LEWISTON,NC,27849,US,,,,,
+,visa,,,LEWISTON WOODVILLE,NC,27849,US,,,,,
+,visa,,,LEWISTON,NC,27849,US,,,,,
+,visa,,,LEWISTON,NC,27849,US,,,,,
+,visa,,,LEWISTON,NC,27849,US,,,,,
+,visa,,,LEWISTON,NC,27849,US,,,,,
+,visa,,,LEWISTON,NC,27849,US,,,,,
+6cf43bf3f211b180e9f530574c856887,western_union,DOLLAR GENERAL #11825,,Lewiston,NC,27849,US,+1 252-325-8130,https://location.westernunion.com/us/nc/lewiston/6cf43bf3f211b180e9f530574c856887,Mo-Su 07:00-23:00,Western Union,Q861042

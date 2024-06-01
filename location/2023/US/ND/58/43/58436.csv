@@ -1,18 +1,23 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-203990,bluerhino,CASEY'S GENERAL STORE #3517,,ELLENDALE,ND,,US,+1 701-349-2535,,,Blue Rhino,Q65681213
-53647,citi,ATM DAKOTA PLAINS CREDIT UNION,,Ellendale,ND,,US,,,,Citibank,Q857063
-53645,citi,ATM DAKOTA PLAINS CREDIT UNION,,Ellendale,ND,,US,,,,Citibank,Q857063
-80678,citi,ATM STARION BANK,,Ellendale,ND,,US,,,,Citibank,Q857063
-39932,citi,ATM CHOICE FINANCIAL GROUP,,Ellendale,ND,,US,,,,Citibank,Q857063
-39933,citi,ATM CHOICE FINANCIAL GROUP,,Ellendale,ND,,US,,,,Citibank,Q857063
-53648,citi,ATM DAKOTA PLAINS CREDIT UNION,,Ellendale,ND,,US,,,,Citibank,Q857063
-https://restaurants.subway.com/#19927114,subway,Subway Cenex C-Store/Gas Station,,Ellendale,ND,,US,+1 800-888-4848,https://restaurants.subway.com/united-states/nd/ellendale/113-1st-street-north,Mo-Su 07:00-22:00,Subway,Q244457
-1362370,usps,ELLENDALE,,ELLENDALE,ND,,US,+1 701-349-3465,,"Mo-Fr 09:00-12:15,13:45-15:45; Sa 09:00-09:45",United States Postal Service,Q668687
-5843600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,111 1ST ST N,ELLENDALE,ND,,US,,,,United States Postal Service,Q668687
-5843600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,111 1ST ST N,ELLENDALE,ND,,US,,,,United States Postal Service,Q668687
-5843600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,111 1ST ST N,ELLENDALE,ND,,US,,,,United States Postal Service,Q668687
-,visa,,,ELLENDALE,ND,,US,,,,,
-,visa,,,ELLENDALE,ND,,US,,,,,
-,visa,,,ELLENDALE,ND,,US,,,,,
-,visa,,,ELLENDALE,ND,,US,,,,,
-,visa,,,ELLENDALE,ND,,US,,,,,
+203990,bluerhino,CASEY'S GENERAL STORE #3517,,ELLENDALE,ND,58436,US,+1 701-349-2535,,,Blue Rhino,Q65681213
+3493,cenex,Farmers Union Oil Company,,Ellendale,ND,58436,US,+1 701-349-3191,,24/7,Cenex,Q62127191
+04075,chevrolet,"BLUMHARDT CHEVROLET, INCORPORATED",,ELLENDALE,ND,58436,US,+1 701-349-3048,,,Chevrolet,Q29570
+53647,citi,ATM DAKOTA PLAINS CREDIT UNION,,Ellendale,ND,58436,US,,,,Citibank,Q857063
+53645,citi,ATM DAKOTA PLAINS CREDIT UNION,,Ellendale,ND,58436,US,,,,Citibank,Q857063
+80678,citi,ATM STARION BANK,,Ellendale,ND,58436,US,,,,Citibank,Q857063
+39932,citi,ATM CHOICE FINANCIAL GROUP,,Ellendale,ND,58436,US,,,,Citibank,Q857063
+39933,citi,ATM CHOICE FINANCIAL GROUP,,Ellendale,ND,58436,US,,,,Citibank,Q857063
+53648,citi,ATM DAKOTA PLAINS CREDIT UNION,,Ellendale,ND,58436,US,,,,Citibank,Q857063
+17502,dollar_general,Dollar General,,Ellendale,ND,58436,US,+1 701-404-2225,https://www.dollargeneral.com/store-directory/nd/ellendale/17502,Mo-Su 08:00-22:00,Dollar General,Q145168
+https://restaurants.subway.com/#19927114,subway,Subway Cenex C-Store/Gas Station,,Ellendale,ND,58436,US,+1 800-888-4848,https://restaurants.subway.com/united-states/nd/ellendale/113-1st-street-north,Mo-Su 07:00-22:00,Subway,Q244457
+23236,true_value_us,ELLENDALE TRUE VALUE,,ELLENDALE,ND,58436,US,+1 701-349-3274,,,True Value,Q7847545
+1362370,usps,ELLENDALE,,ELLENDALE,ND,58436,US,+1 701-349-3465,,"Mo-Fr 09:00-12:15,13:45-15:45; Sa 09:00-09:45",United States Postal Service,Q668687
+5843600001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,111 1ST ST N,ELLENDALE,ND,58436,US,,,,United States Postal Service,Q668687
+5843600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,111 1ST ST N,ELLENDALE,ND,58436,US,,,,United States Postal Service,Q668687
+5843600003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,111 1ST ST N,ELLENDALE,ND,58436,US,,,,United States Postal Service,Q668687
+,visa,,,ELLENDALE,ND,58436,US,,,,,
+,visa,,,ELLENDALE,ND,58436,US,,,,,
+,visa,,,ELLENDALE,ND,58436,US,,,,,
+,visa,,,ELLENDALE,ND,58436,US,,,,,
+,visa,,,ELLENDALE,ND,58436,US,,,,,
+6b6c17aa50e5940be52878f890148653,western_union,DOLLAR GENERAL #17502,,Ellendale,ND,58436,US,+1 701-404-2225,https://location.westernunion.com/us/nd/ellendale/6b6c17aa50e5940be52878f890148653,Mo-Su 08:00-22:00,Western Union,Q861042

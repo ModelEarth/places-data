@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-CHEA00790,audi,AMAG Bülach,"Bächliwis 29, 8184 Bachenbülach",Bachenbülach,Zurich,,CH,+41 44 864 86 40,,,Audi,Q23317
-07057_5,bmw_group,Hedin Automotive Schweiz AG Betrieb Bachenbülach,,Bachenbülach,ZH,,CH,+41 44 864 84 03,https://dealer.bmw.ch/hedinautomotive-bachenbuelach/de,,BMW,Q26678
-31078,burgerking,Burger King,,Bachenbülach,Zurich,,CH,0041,,Mo-Su 11:00-23:00,Burger King,Q177054
-,visa,,,BACHENBUELACH,ZH,,CH,,,,,
-,visa,,,BACHENBUELACH,ZH,,CH,,,,,
+CHEA00790,audi,AMAG Bülach,"Bächliwis 29, 8184 Bachenbülach",Bachenbülach,Zurich,8184,CH,+41 44 864 86 40,,,Audi,Q23317
+07057_5,bmw_group,Hedin Automotive Schweiz AG Betrieb Bachenbülach,,Bachenbülach,ZH,8184,CH,+41 44 864 84 03,https://dealer.bmw.ch/hedinautomotive-bachenbuelach/de,,BMW,Q26678
+31078,burgerking,Burger King,,Bachenbülach,Zurich,8184,CH,0041,,Mo-Su 11:00-23:00,Burger King,Q177054
+,visa,,,BACHENBUELACH,ZH,8184,CH,,,,,
+,visa,,,BACHENBUELACH,ZH,8184,CH,,,,,

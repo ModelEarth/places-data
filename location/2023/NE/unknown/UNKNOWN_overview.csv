@@ -1,40 +1,40 @@
 City,Place Name,Zipcode,Name
-Niamey/Niger,man_truck_and_bus,,unknown,EQUIPEMENTS & SERVICES NIAMEY (ESN)
-KONNI,moneygram,,unknown,BOA NIGER - KONNI - AGENCE DE KONNI
-MARADI,moneygram,,unknown,ETS SAMINOU ALAISSA - MARADI
-TAHOUA,moneygram,,unknown,BSIC
-ZINDER,moneygram,,unknown,BSIC
-AGADEZ,moneygram,,unknown,BSIC
-TESSAOUA,moneygram,,unknown,ECOBANK NIGER - #13 - TESSAOUA - ECOBANK
-NIAMEY,moneygram,,unknown,BSIC
-TILLABERY,moneygram,,unknown,ECOBANK NIGER - #16 - TILLABERY - ECOBAN
-DOSSO,moneygram,,unknown,BANQUE ATLANTIQUE - DOSSO - AGENCE DOSSO
-AGEDER,moneygram,,unknown,BANQUE ATLANTIQUE - AGEDER - AGENCE AGAD
-TORODI,moneygram,,unknown,BANQUE ATLANTIQUE - TORODI - AGENCE TORO
-DIFFA,moneygram,,unknown,ORABANK DIFFA
-GAZAOUA,moneygram,,unknown,ORABANK GAZAOUA
-GAYA,moneygram,,unknown,BSIC - GAYA - ECOGAR
-ARLIT,moneygram,,unknown,BOA - ARLIT - AGENCE ARLIT
-TILLABERI,moneygram,,unknown,BOA - TILLABERI - AGENCE TILLABERI
-DOUTCHI,moneygram,,unknown,BOA NIGER - DOUTCHI - AGENCE  DE DOUTCHI
-NIAMEY,totalenergies,,unknown,FAHAMEY
-AGADEZ,totalenergies,,unknown,AGADEZ MISRATA
-BALLEYARA,totalenergies,,unknown,BALLEYARA
-DOSSO,totalenergies,,unknown,DOSSO TONDO BON
-KONNI,totalenergies,,unknown,KONNI GUANDARI
-MARADI,totalenergies,,unknown,MARADI TIBIRI
-TAHOUA,totalenergies,,unknown,TAHOUA SABON GARI
-TILLABERI,totalenergies,,unknown,TILLABERI
-ZINDER,totalenergies,,unknown,ZINDER SORAZ
-OUALLAM,totalenergies,,unknown,OUALLAM
-FILINGUE,totalenergies,,unknown,FILINGUE
-GAYA,totalenergies,,unknown,GAYA PLATEAU
-DOUTCHI,totalenergies,,unknown,DOUTCHI
-NIAMEY-BUREAU DE YANTALA,visa,,unknown,unknown
-NIAMEY-BUREAU DE KALLEY SUD,visa,,unknown,unknown
-NIAMEY-SIEGE,visa,,unknown,unknown
-NIAMEY-BUREAU DE KATAKO,visa,,unknown,unknown
-AGENCE DE MARADI,visa,,unknown,unknown
-AGENCE DE TAHOUA,visa,,unknown,unknown
-AGENCE DE ZINDER,visa,,unknown,unknown
-Niamey,western_union,,unknown,SONIBANK
+Niamey/Niger,man_truck_and_bus,"=""675""",EQUIPEMENTS & SERVICES NIAMEY (ESN)
+KONNI,moneygram,unknown,BOA NIGER - KONNI - AGENCE DE KONNI
+MARADI,moneygram,unknown,ETS SAMINOU ALAISSA - MARADI
+TAHOUA,moneygram,"=""301""",BSIC
+ZINDER,moneygram,"=""172""",BSIC
+AGADEZ,moneygram,"=""196""",BSIC
+TESSAOUA,moneygram,unknown,ECOBANK NIGER - #13 - TESSAOUA - ECOBANK
+NIAMEY,moneygram,"=""12482""",BSIC
+TILLABERY,moneygram,unknown,ECOBANK NIGER - #16 - TILLABERY - ECOBAN
+DOSSO,moneygram,"=""85""",BANQUE ATLANTIQUE - DOSSO - AGENCE DOSSO
+AGEDER,moneygram,"=""191""",BANQUE ATLANTIQUE - AGEDER - AGENCE AGAD
+TORODI,moneygram,"=""375""",BANQUE ATLANTIQUE - TORODI - AGENCE TORO
+DIFFA,moneygram,unknown,ORABANK DIFFA
+GAZAOUA,moneygram,unknown,ORABANK GAZAOUA
+GAYA,moneygram,unknown,BSIC - GAYA - ECOGAR
+ARLIT,moneygram,"=""10973""",BOA - ARLIT - AGENCE ARLIT
+TILLABERI,moneygram,"=""70""",BOA - TILLABERI - AGENCE TILLABERI
+DOUTCHI,moneygram,unknown,BOA NIGER - DOUTCHI - AGENCE  DE DOUTCHI
+NIAMEY,totalenergies,"=""FAHAMEY""",FAHAMEY
+AGADEZ,totalenergies,"=""MISRATA""",AGADEZ MISRATA
+BALLEYARA,totalenergies,"=""BALLEYARA""",BALLEYARA
+DOSSO,totalenergies,"=""TONDO BON""",DOSSO TONDO BON
+KONNI,totalenergies,"=""GUANDARI""",KONNI GUANDARI
+MARADI,totalenergies,"=""TIBIRI""",MARADI TIBIRI
+TAHOUA,totalenergies,"=""SABON GARI""",TAHOUA SABON GARI
+TILLABERI,totalenergies,"=""TILLABERI""",TILLABERI
+ZINDER,totalenergies,"=""SORAZ""",ZINDER SORAZ
+OUALLAM,totalenergies,"=""OUALLAM""",OUALLAM
+FILINGUE,totalenergies,"=""FILINGUE""",FILINGUE
+GAYA,totalenergies,"=""PLATEAU""",GAYA PLATEAU
+DOUTCHI,totalenergies,"=""DOUTCHI""",DOUTCHI
+NIAMEY-BUREAU DE YANTALA,visa,"=""10350""",unknown
+NIAMEY-BUREAU DE KALLEY SUD,visa,"=""10350""",unknown
+NIAMEY-SIEGE,visa,"=""10350""",unknown
+NIAMEY-BUREAU DE KATAKO,visa,"=""10350""",unknown
+AGENCE DE MARADI,visa,"=""2""",unknown
+AGENCE DE TAHOUA,visa,"=""20""",unknown
+AGENCE DE ZINDER,visa,"=""164""",unknown
+Niamey,western_union,unknown,SONIBANK

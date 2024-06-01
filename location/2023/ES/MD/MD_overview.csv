@@ -1,12 +1,12 @@
 City,Place Name,Zipcode,Name
-Madrid,orangetheory_fitness,,unknown,Velazquez
-Tribunal,subway,,unknown,Subway
-Plaza Del Carmen,subway,,unknown,Subway
-Madrid,subway,,unknown,Subway C.C. La Gavia Avenida
-Leganes,subway,,unknown,Subway
-Genova,subway,,unknown,Subway
-Cc Plenilunio,subway,,unknown,Subway
-Bernabeu,subway,,unknown,Subway
-Boadilla Del Monte,subway,,unknown,Subway
-Alcobendas,subway,,unknown,Subway
-Alcala,subway,,unknown,Subway
+Madrid,orangetheory_fitness,"=""28001""",Velazquez
+Tribunal,subway,"=""28004""",Subway
+Plaza Del Carmen,subway,"=""28013""",Subway
+Madrid,subway,"=""28051""",Subway C.C. La Gavia Avenida
+Leganes,subway,"=""28916""",Subway
+Genova,subway,"=""28004""",Subway
+Cc Plenilunio,subway,"=""28022""",Subway
+Bernabeu,subway,"=""28036""",Subway
+Boadilla Del Monte,subway,"=""28660""",Subway
+Alcobendas,subway,"=""28108""",Subway
+Alcala,subway,"=""28014""",Subway

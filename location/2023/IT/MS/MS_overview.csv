@@ -1,71 +1,71 @@
 City,Place Name,Zipcode,Name
-Capo d&apos;Orlando,arcaplanet_it,,unknown,Arcaplanet
-Carrara Loc. Avenza,arcaplanet_it,,unknown,Arcaplanet
-MASSA,bmw_group,,unknown,GINO AUTO SRL
-AULLA,bmw_group,,unknown,POWER BIKE DI MICHELE MALATESTA e C. sas
-Licciana Nardi,brico_io_it,,unknown,AULLA LICCIANA NARDI
-Massa,brico_io_it,,unknown,MASSA
-MARINA DI MASSA,carrefour_it,,unknown,Carrefour Express VIA SAN LEONARDO 464 - MARINA DI MASSA (MS)
-MASSA,carrefour_it,,unknown,Carrefour Iper VIA MASSA AVENZA 32 - MASSA (MS)
-MARINA DI CARRARA,carrefour_it,,unknown,Carrefour Express VIALE XX SETTEMBRE 290 - MARINA DI CARRARA (MS)
-CARRARA,carrefour_it,,unknown,Carrefour Express VIA GIUSEPPE TONIOLO 12 - CARRARA (MS)
-FIVIZZANO,carrefour_it,,unknown,Carrefour Express VIA NUOVA N.102 GRAGNOLA - FIVIZZANO (MS)
-unknown,conad_it,VIA STRADELLA ANG. V. INTERCOMUNALE 479 54038 MONTIGNOSO,unknown,Conad
-unknown,conad_it,VIA GIOSUE' CARDUCCI ANG. VIA RINCHIOSTRA SNC 54100 MASSA,unknown,Conad
-unknown,conad_it,VIALE DEMOCRAZIA 3 54100 MASSA,unknown,Conad City
-unknown,conad_it,VIA FORMENTINI 51 54100 MASSA,unknown,Conad City
-unknown,conad_it,VIA SIMON MUSICO 8 54100 MASSA,unknown,Conad
-unknown,conad_it,VIA BONASCOLA 35 54033 CARRARA,unknown,Conad
-unknown,conad_it,VIA CARRIONA ANG. VIA CAVOUR 15 54033 CARRARA,unknown,Conad
-unknown,conad_it,PIAZZA SACCO E VANZETTI SNC 54033 CARRARA,unknown,Conad City
-unknown,conad_it,VIALE LUNIGIANA SNC 54011 AULLA,unknown,Conad
-unknown,conad_it,Via Guido Rossa SNC 54011 AULLA,unknown,Conad
-unknown,conad_it,STRADA STATALE 62 DELLA CISA 4 54018 LICCIANA NARDI,unknown,Conad Superstore
-unknown,conad_it,Corso Europa Unita 15 54016 LICCIANA NARDI,unknown,unknown
-unknown,conad_it,VIA MALASPINA ANGOLO VIA ARPIOLA SNC 54028 VILLAFRANCA IN LUNIGIANA,unknown,Conad
-unknown,conad_it,VIA SISMONDO 29/31 54027 PONTREMOLI,unknown,Conad City
-unknown,conad_it,VIA ODERZO 6 54027 PONTREMOLI,unknown,Conad City
-Massa (MS),deichmann,,unknown,DEICHMANN negozio Massa (MS) Via Massa Avenza 32
-Messina,gamestop_it,,unknown,MESSINA
-Massa,giunti_al_punto_it,Viale Chiesa 1 54100 Massa MS,unknown,Libreria Giunti al Punto Massa
-FIVIZZANO,moneygram,,unknown,POSTE ITALIANE
-MASSA,moneygram,,unknown,KUMAR CALL CENTER
-PONTREMOLI,moneygram,,unknown,ALE & MAURO
-CARRARA,moneygram,,unknown,CAMARENA POINT
-Marina di Carrara (MS),petit_bateau,,unknown,Les Enfants Bébé
-VILLAFRANCA IN LUNIGIANA,q8_italia,,unknown,Q8
-LICCIANA NARDI,q8_italia,,unknown,Q8
-MASSA,q8_italia,,unknown,Q8
-MULAZZO,q8_italia,,unknown,Q8
-AULLA,q8_italia,,unknown,Q8
-CARRARA,q8_italia,,unknown,Q8
-Massa,shell,,unknown,Massa
-Marina Di Carrara,shell,,unknown,Marina Di Carrara
-Carrara,shell,,unknown,Carrara
-unknown,skoda,,unknown,BROTINI S.P.A.
-Carrara,tigota_it,,unknown,Tigotà
-CINQUALE,visa,,unknown,unknown
-RONCHI,visa,,unknown,unknown
-MASSA,visa,,unknown,unknown
-MARINA DI MASSA,visa,,unknown,unknown
-CARRARA,visa,,unknown,unknown
-MONTIGNOSO,visa,,unknown,unknown
-MARINA DI CARRARA,visa,,unknown,unknown
-AVENZA,visa,,unknown,unknown
-CANIPAROLA,visa,,unknown,unknown
-ALBIANO MAGRA,visa,,unknown,unknown
-MONZONE,visa,,unknown,unknown
-AULLA,visa,,unknown,unknown
-GRAGNOLA,visa,,unknown,unknown
-BARBARASCO,visa,,unknown,unknown
-LICCIANA NARDI,visa,,unknown,unknown
-MONTI DI LICCIANA,visa,,unknown,unknown
-FIVIZZANO,visa,,unknown,unknown
-VILLAFRANCA IN LUNIGIANA,visa,,unknown,unknown
-ARPIOLA,visa,,unknown,unknown
-PONTREMOLI,visa,,unknown,unknown
-Massa,western_union,,unknown,LUCCETTI MAURIZIO
-Carrara,western_union,,unknown,FELICIANI RICCARDO
-Aulla,western_union,,unknown,BATTI MARIA CATIA
-Pontremoli,western_union,,unknown,BAR TABACCHI RIC LOTTO ALE E MAURO
-Massa,yves_rocher_it,,unknown,Yves Rocher Italia
+Capo d&apos;Orlando,arcaplanet_it,"=""98071""",Arcaplanet
+Carrara Loc. Avenza,arcaplanet_it,"=""54031""",Arcaplanet
+MASSA,bmw_group,"=""54100""",GINO AUTO SRL
+AULLA,bmw_group,"=""54011""",POWER BIKE DI MICHELE MALATESTA e C. sas
+Licciana Nardi,brico_io_it,"=""54016""",AULLA LICCIANA NARDI
+Massa,brico_io_it,"=""54100""",MASSA
+MARINA DI MASSA,carrefour_it,"=""54100""",Carrefour Express VIA SAN LEONARDO 464 - MARINA DI MASSA (MS)
+MASSA,carrefour_it,"=""54100""",Carrefour Iper VIA MASSA AVENZA 32 - MASSA (MS)
+MARINA DI CARRARA,carrefour_it,"=""54033""",Carrefour Express VIALE XX SETTEMBRE 290 - MARINA DI CARRARA (MS)
+CARRARA,carrefour_it,"=""54033""",Carrefour Express VIA GIUSEPPE TONIOLO 12 - CARRARA (MS)
+FIVIZZANO,carrefour_it,"=""54020""",Carrefour Express VIA NUOVA N.102 GRAGNOLA - FIVIZZANO (MS)
+unknown,conad_it,"=""54038""",Conad
+unknown,conad_it,"=""54100""",Conad
+unknown,conad_it,"=""54100""",Conad City
+unknown,conad_it,"=""54100""",Conad City
+unknown,conad_it,"=""54100""",Conad
+unknown,conad_it,"=""54033""",Conad
+unknown,conad_it,"=""54033""",Conad
+unknown,conad_it,"=""54033""",Conad City
+unknown,conad_it,"=""54011""",Conad
+unknown,conad_it,"=""54011""",Conad
+unknown,conad_it,"=""54018""",Conad Superstore
+unknown,conad_it,"=""54016""",unknown
+unknown,conad_it,"=""54028""",Conad
+unknown,conad_it,"=""54027""",Conad City
+unknown,conad_it,"=""54027""",Conad City
+Massa (MS),deichmann,"=""54100""",DEICHMANN negozio Massa (MS) Via Massa Avenza 32
+Messina,gamestop_it,"=""98122""",MESSINA
+Massa,giunti_al_punto_it,"=""54100""",Libreria Giunti al Punto Massa
+FIVIZZANO,moneygram,"=""54013""",POSTE ITALIANE
+MASSA,moneygram,"=""54100""",KUMAR CALL CENTER
+PONTREMOLI,moneygram,"=""54027""",ALE & MAURO
+CARRARA,moneygram,"=""54033""",CAMARENA POINT
+Marina di Carrara (MS),petit_bateau,"=""54036""",Les Enfants Bébé
+VILLAFRANCA IN LUNIGIANA,q8_italia,"=""54028""",Q8
+LICCIANA NARDI,q8_italia,"=""54016""",Q8
+MASSA,q8_italia,"=""54100""",Q8
+MULAZZO,q8_italia,"=""54026""",Q8
+AULLA,q8_italia,"=""54011""",Q8
+CARRARA,q8_italia,"=""54033""",Q8
+Massa,shell,"=""54100""",Massa
+Marina Di Carrara,shell,"=""54033""",Marina Di Carrara
+Carrara,shell,"=""54033""",Carrara
+unknown,skoda,"=""54100""",BROTINI S.P.A.
+Carrara,tigota_it,"=""54033""",Tigotà
+CINQUALE,visa,"=""54038""",unknown
+RONCHI,visa,"=""54100""",unknown
+MASSA,visa,"=""54100""",unknown
+MARINA DI MASSA,visa,"=""54100""",unknown
+CARRARA,visa,"=""54033""",unknown
+MONTIGNOSO,visa,"=""54038""",unknown
+MARINA DI CARRARA,visa,"=""54033""",unknown
+AVENZA,visa,"=""54033""",unknown
+CANIPAROLA,visa,"=""54035""",unknown
+ALBIANO MAGRA,visa,"=""54011""",unknown
+MONZONE,visa,"=""54013""",unknown
+AULLA,visa,"=""54011""",unknown
+GRAGNOLA,visa,"=""54013""",unknown
+BARBARASCO,visa,"=""54012""",unknown
+LICCIANA NARDI,visa,"=""54016""",unknown
+MONTI DI LICCIANA,visa,"=""54016""",unknown
+FIVIZZANO,visa,"=""54013""",unknown
+VILLAFRANCA IN LUNIGIANA,visa,"=""54028""",unknown
+ARPIOLA,visa,"=""54026""",unknown
+PONTREMOLI,visa,"=""54027""",unknown
+Massa,western_union,"=""54100""",LUCCETTI MAURIZIO
+Carrara,western_union,"=""54033""",FELICIANI RICCARDO
+Aulla,western_union,"=""54011""",BATTI MARIA CATIA
+Pontremoli,western_union,"=""54027""",BAR TABACCHI RIC LOTTO ALE E MAURO
+Massa,yves_rocher_it,"=""54100""",Yves Rocher Italia

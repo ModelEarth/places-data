@@ -1,10 +1,10 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-DEUA24856,audi,Waldhausen & Bürkel Viersen GmbH & Co. KG,"Viersener Straße 135, 41751 Viersen",Viersen,North Rhine-Westphalia,,DE,+49 2162 481940,,,Audi,Q23317
-1446,das_futterhaus,Das Futterhaus Viersen-Dülken,,Viersen-Dülken,North Rhine-Westphalia,,DE,+49 2162 5780765,,Mo-Fr 09:00-19:00; Sa 09:00-18:00,Das Futterhaus,Q1167914
-8000885,edeka_de,E center Zielke,,Viersen - Dülken,Nordrhein-Westfalen,,DE,+49 2162 1023814,https://www.edeka.de/eh/rhein-ruhr/e-center-zielke-westgraben-5-7/index.jsp,Mo-Sa 08:00-21:00,E-Center,Q701755
-6714,netto_de,Netto Marken-Discount,,Viersen,Nordrhein-Westfalen,,DE,,https://www.netto-online.de/filialen/viersen/brabanter-str-174/6714,Mo-Sa 07:00-21:00,Netto Marken-Discount,Q879858
-6762,netto_de,Netto Marken-Discount,,Viersen,Nordrhein-Westfalen,,DE,,https://www.netto-online.de/filialen/viersen/rheindahlener-str-57/6762,Mo-Sa 07:00-22:00,Netto Marken-Discount,Q879858
-https://restaurants.subway.com/#14928029,subway,Subway,,Viersen,NW,,DE,+49 2162 8904515,https://restaurants.subway.com/de/deutschland/nw/viersen/viersener-straße-95c,Mo-Sa 10:00-22:00; Su 11:00-22:00,Subway,Q244457
-6437,tedi,TEDi GmbH & Co. KG,,Viersen,NORDRHEIN-WESTFALEN,,DE,+49 231 555770,https://www.tedi.com/stores/6437/de/NORDRHEIN-WESTFALEN/Viersen/Westgraben-5-9Am-Kesselsturm-8,Mo-Sa 00:00-24:00,TEDi,Q1364603
-,visa,,,VIERSEN,NORDRHEIN-WESTFALEN,,DE,,,,,
-,visa,,,VIERSEN,NORDRHEIN-WESTFALEN,,DE,,,,,
+DEUA24856,audi,Waldhausen & Bürkel Viersen GmbH & Co. KG,"Viersener Straße 135, 41751 Viersen",Viersen,North Rhine-Westphalia,41751,DE,+49 2162 481940,,,Audi,Q23317
+1446,das_futterhaus,Das Futterhaus Viersen-Dülken,,Viersen-Dülken,North Rhine-Westphalia,41751,DE,+49 2162 5780765,,Mo-Fr 09:00-19:00; Sa 09:00-18:00,Das Futterhaus,Q1167914
+8000885,edeka_de,E center Zielke,,Viersen - Dülken,Nordrhein-Westfalen,41751,DE,+49 2162 1023814,https://www.edeka.de/eh/rhein-ruhr/e-center-zielke-westgraben-5-7/index.jsp,Mo-Sa 08:00-21:00,E-Center,Q701755
+6714,netto_de,Netto Marken-Discount,,Viersen,Nordrhein-Westfalen,41751,DE,,https://www.netto-online.de/filialen/viersen/brabanter-str-174/6714,Mo-Sa 07:00-21:00,Netto Marken-Discount,Q879858
+6762,netto_de,Netto Marken-Discount,,Viersen,Nordrhein-Westfalen,41751,DE,,https://www.netto-online.de/filialen/viersen/rheindahlener-str-57/6762,Mo-Sa 07:00-22:00,Netto Marken-Discount,Q879858
+https://restaurants.subway.com/#14928029,subway,Subway,,Viersen,NW,41751,DE,+49 2162 8904515,https://restaurants.subway.com/de/deutschland/nw/viersen/viersener-straße-95c,Mo-Sa 10:00-22:00; Su 11:00-22:00,Subway,Q244457
+6437,tedi,TEDi GmbH & Co. KG,,Viersen,NORDRHEIN-WESTFALEN,41751,DE,+49 231 555770,https://www.tedi.com/stores/6437/de/NORDRHEIN-WESTFALEN/Viersen/Westgraben-5-9Am-Kesselsturm-8,Mo-Sa 00:00-24:00,TEDi,Q1364603
+,visa,,,VIERSEN,NORDRHEIN-WESTFALEN,41751,DE,,,,,
+,visa,,,VIERSEN,NORDRHEIN-WESTFALEN,41751,DE,,,,,

@@ -1,6 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-381344,chevron,Chevron Station #381344,63490 MS 25,SMITHVILLE,MS,,US,+1 662-296-1875,,,Chevron,Q319642
-305984,chevron,Texaco Station #305984,63466 HWY 25 N,SMITHVILLE,MS,,US,,,,Chevron,Q319642
-3887000003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,63466 HIGHWAY 25 N,SMITHVILLE,MS,,US,,,,United States Postal Service,Q668687
-,visa,,,SMITHVILLE,MS,,US,,,,,
-,visa,,,SMITHVILLE,MS,,US,,,,,
+381344,chevron,Chevron Station #381344,63490 MS 25,SMITHVILLE,MS,38870,US,+1 662-296-1875,,,Chevron,Q319642
+305984,chevron,Texaco Station #305984,63466 HWY 25 N,SMITHVILLE,MS,38870,US,,,,Chevron,Q319642
+13279,dollar_general,Dollar General,,Smithville,MS,38870,US,+1 662-269-8051,https://www.dollargeneral.com/store-directory/ms/smithville/13279,Mo-Su 07:00-22:00,Dollar General,Q145168
+3887000003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,63466 HIGHWAY 25 N,SMITHVILLE,MS,38870,US,,,,United States Postal Service,Q668687
+,visa,,,SMITHVILLE,MS,38870,US,,,,,
+,visa,,,SMITHVILLE,MS,38870,US,,,,,

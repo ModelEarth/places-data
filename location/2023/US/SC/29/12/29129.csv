@@ -1,9 +1,12 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-236344,bluerhino,Circle K #2702568,,Ridge Spring,SC,,US,+1 803-710-4107,,,Blue Rhino,Q65681213
-42103,citi,ATM Circle K,,Ridgespring,SC,,US,,,,Citibank,Q857063
-455,south_carolina,Ridgespring Branch,"108 Maintenance Shop Circle Ridge Spring, SC",,SC,,US,+1 803-685-2665,,,,Q1456
-1379292,usps,RIDGE SPRING,,RIDGE SPRING,SC,,US,+1 803-685-7431,,Mo-Fr 07:30-11:30; Sa 09:00-10:00,United States Postal Service,Q668687
-2912900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,610 E MAIN ST,RIDGE SPRING,SC,,US,,,,United States Postal Service,Q668687
-2912900001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,610 E MAIN ST,RIDGE SPRING,SC,,US,,,,United States Postal Service,Q668687
-2912900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,610 E MAIN ST,RIDGE SPRING,SC,,US,,,,United States Postal Service,Q668687
-,visa,,,RIDGESPRING,SC,,US,,,,,
+236344,bluerhino,Circle K #2702568,,Ridge Spring,SC,29129,US,+1 803-710-4107,,,Blue Rhino,Q65681213
+42103,citi,ATM Circle K,,Ridgespring,SC,29129,US,,,,Citibank,Q857063
+11446,dollar_general,Dollar General,,Ridge Spring,SC,29129,US,+1 803-580-2358,https://www.dollargeneral.com/store-directory/sc/ridge-spring/11446,Mo-Su 08:00-22:00,Dollar General,Q145168
+455,south_carolina,Ridgespring Branch,"108 Maintenance Shop Circle Ridge Spring, SC",,SC,29129,US,+1 803-685-2665,,,,Q1456
+1379292,usps,RIDGE SPRING,,RIDGE SPRING,SC,29129,US,+1 803-685-7431,,Mo-Fr 07:30-11:30; Sa 09:00-10:00,United States Postal Service,Q668687
+2912900000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,610 E MAIN ST,RIDGE SPRING,SC,29129,US,,,,United States Postal Service,Q668687
+2912900001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,610 E MAIN ST,RIDGE SPRING,SC,29129,US,,,,United States Postal Service,Q668687
+2912900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,610 E MAIN ST,RIDGE SPRING,SC,29129,US,,,,United States Postal Service,Q668687
+,visa,,,RIDGESPRING,SC,29129,US,,,,,
+,visa,,,RIDGE SPRING,SC,29129,US,,,,,
+0bca8ac5c462e3452f6fb7d8358f3f1c,western_union,DOLLAR GENERAL #11446,,Ridge Spring,SC,29129,US,+1 803-580-2358,https://location.westernunion.com/us/sc/ridge-spring/0bca8ac5c462e3452f6fb7d8358f3f1c,Mo-Su 08:00-22:00,Western Union,Q861042

@@ -1,13 +1,13 @@
 City,Place Name,Zipcode,Name
-SKALA FOURKAS,visa,,unknown,unknown
-KASSANDRA,visa,,unknown,unknown
-KALLIKRATIA,visa,,unknown,unknown
-MOUDANIA,visa,,unknown,unknown
-POLIGIROS,visa,,unknown,unknown
-SITHONIA,visa,,unknown,unknown
-ARNEA,visa,,unknown,unknown
-IERISSOS,visa,,unknown,unknown
-Polygyros,western_union,,unknown,PANELA ANASTASIA
-Pefkochori,western_union,,unknown,MAROUGKA STELLA E.E
-Nikiti,western_union,,unknown,CHALKIA ASANO
-Neos Marmaras,western_union,,unknown,STRATOS
+SKALA FOURKAS,visa,"=""63077""",unknown
+KASSANDRA,visa,"=""63077""",unknown
+KALLIKRATIA,visa,"=""63080""",unknown
+MOUDANIA,visa,"=""63200""",unknown
+POLIGIROS,visa,"=""63100""",unknown
+SITHONIA,visa,"=""63072""",unknown
+ARNEA,visa,"=""63074""",unknown
+IERISSOS,visa,"=""63082""",unknown
+Polygyros,western_union,"=""63100""",PANELA ANASTASIA
+Pefkochori,western_union,"=""63085""",MAROUGKA STELLA E.E
+Nikiti,western_union,"=""63078""",CHALKIA ASANO
+Neos Marmaras,western_union,"=""63081""",STRATOS

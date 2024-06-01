@@ -1,18 +1,18 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-143894,conad_it,Conad City,"VIA ROMA C.DA FOCARETE SNC, 85020 PESCOPAGANO",,PZ,,IT,+39 0976 5254,https://www.conad.it/ricerca-negozi/conad-city-via-roma-cda-focarete-snc-85020-pescopagano--008799,"Mo-Tu 08:00-13:00,16:00-20:00; We 08:00-13:00,16:30-20:30; Th-Sa 08:00-13:00,16:00-20:00; Su 09:00-13:00",Conad City,Q57543102
-68416885,moneygram,CITY POSTE - CARLUCCI,,SAN FELE,PZ,,IT,+39 0976 995036,,Mo-Sa 08:00-20:00; Su 00:00-24:00,MoneyGram,Q1944412
-T07215,q8_italia,Q8,,FILIANO,PZ,,IT,,,,Q8,Q1634762
-T08377,q8_italia,Q8,,SAN FELE,PZ,,IT,,,,Q8,Q1634762
-00PV008750,q8_italia,Q8,,LAGOPESOLE DI AVIGLIANO,PZ,,IT,,,,Q8,Q1634762
-,visa,,,PESCOPAGANO,PZ,,IT,,,,,
-,visa,,,RIONERO IN VULTURE,PZ,,IT,,,,,
-,visa,,,RAPONE,PZ,,IT,,,,,
-,visa,,,RUVO DEL MONTE,PZ,,IT,,,,,
-,visa,,,SAN FELE,PZ,,IT,,,,,
-,visa,,,ATELLA,PZ,,IT,,,,,
-,visa,,,FILIANO,PZ,,IT,,,,,
-,visa,,,RIPACANDIDA,PZ,,IT,,,,,
-,visa,,,MASCHITO,PZ,,IT,,,,,
-4b3afdade4c8bc6cd6380e014b86cf45,western_union,FASANELLA ANTONIETTA,,San Fele,POTENZA,,IT,+39 0976 94204,https://location.westernunion.com/it/potenza/san-fele/4b3afdade4c8bc6cd6380e014b86cf45,Mo-We 07:30-19:30; Th 07:30-13:00; Fr-Sa 07:30-19:30; Su 07:30-13:00,Western Union,Q861042
-84ed83f8432c51d705736d09e955193d,western_union,STORICA TABACCHERIA CARLUCCI,,Atella,POTENZA,,IT,+39 0972 715262,https://location.westernunion.com/it/potenza/atella/84ed83f8432c51d705736d09e955193d,Mo-Sa 07:30-20:00; Su 08:00-13:00,Western Union,Q861042
-87ba1eb898a6798280c699f274ac265e,western_union,SPERA PAOLO,,Filiano,POTENZA,,IT,+39 0971 836008,https://location.westernunion.com/it/potenza/filiano/87ba1eb898a6798280c699f274ac265e,Mo-Sa 07:30-20:30,Western Union,Q861042
+143894,conad_it,Conad City,"VIA ROMA C.DA FOCARETE SNC, 85020 PESCOPAGANO",,PZ,85020,IT,+39 0976 5254,https://www.conad.it/ricerca-negozi/conad-city-via-roma-cda-focarete-snc-85020-pescopagano--008799,"Mo-Tu 08:00-13:00,16:00-20:00; We 08:00-13:00,16:30-20:30; Th-Sa 08:00-13:00,16:00-20:00; Su 09:00-13:00",Conad City,Q57543102
+68416885,moneygram,CITY POSTE - CARLUCCI,,SAN FELE,PZ,85020,IT,+39 0976 995036,,Mo-Sa 08:00-20:00; Su 00:00-24:00,MoneyGram,Q1944412
+T07215,q8_italia,Q8,,FILIANO,PZ,85020,IT,,,,Q8,Q1634762
+T08377,q8_italia,Q8,,SAN FELE,PZ,85020,IT,,,,Q8,Q1634762
+00PV008750,q8_italia,Q8,,LAGOPESOLE DI AVIGLIANO,PZ,85020,IT,,,,Q8,Q1634762
+,visa,,,PESCOPAGANO,PZ,85020,IT,,,,,
+,visa,,,RIONERO IN VULTURE,PZ,85020,IT,,,,,
+,visa,,,RAPONE,PZ,85020,IT,,,,,
+,visa,,,RUVO DEL MONTE,PZ,85020,IT,,,,,
+,visa,,,SAN FELE,PZ,85020,IT,,,,,
+,visa,,,ATELLA,PZ,85020,IT,,,,,
+,visa,,,FILIANO,PZ,85020,IT,,,,,
+,visa,,,RIPACANDIDA,PZ,85020,IT,,,,,
+,visa,,,MASCHITO,PZ,85020,IT,,,,,
+4b3afdade4c8bc6cd6380e014b86cf45,western_union,FASANELLA ANTONIETTA,,San Fele,POTENZA,85020,IT,+39 0976 94204,https://location.westernunion.com/it/potenza/san-fele/4b3afdade4c8bc6cd6380e014b86cf45,Mo-We 07:30-19:30; Th 07:30-13:00; Fr-Sa 07:30-19:30; Su 07:30-13:00,Western Union,Q861042
+84ed83f8432c51d705736d09e955193d,western_union,STORICA TABACCHERIA CARLUCCI,,Atella,POTENZA,85020,IT,+39 0972 715262,https://location.westernunion.com/it/potenza/atella/84ed83f8432c51d705736d09e955193d,Mo-Sa 07:30-20:00; Su 08:00-13:00,Western Union,Q861042
+87ba1eb898a6798280c699f274ac265e,western_union,SPERA PAOLO,,Filiano,POTENZA,85020,IT,+39 0971 836008,https://location.westernunion.com/it/potenza/filiano/87ba1eb898a6798280c699f274ac265e,Mo-Sa 07:30-20:30,Western Union,Q861042

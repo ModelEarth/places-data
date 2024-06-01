@@ -1,23 +1,23 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-143957,conad_it,Conad Superstore,"Via Federico Fellini 2, 65010 SPOLTORE",,PE,,IT,+39 085 417751,https://www.conad.it/ricerca-negozi/conad-superstore-via-federico-fellini-2-65010-spoltore--009890,Mo-Sa 08:00-20:30; Su 09:00-20:30,Conad Superstore,Q118129616
-139682,conad_it,,"Via Federico Fellini 2, 65010 SPOLTORE",,PE,,IT,+39 085 417751,https://www.conad.it/ricerca-negozi/pet-store-conad-via-federico-fellini-2-65010-spoltore--050654,Mo-Sa 08:00-20:30; Su 09:00-20:30,Petstore,
-55185623,deichmann,DEICHMANN negozio Spoltore (PE) Via Federico Fellini 2,,Spoltore (PE),Pescara,,IT,+39 085 415 5017,https://stores.deichmann.com/it-it/it/pescara/spoltore-pe/via-federico-fellini-2,Mo-Su 09:00-20:30,Deichmann,Q664543
-70187,giunti_al_punto_it,Libreria Giunti al Punto Villa Raspa di Spoltore,"Via Montani 1, c/o Centro Commerciale L'arca, 65010 Pescara-villa Raspa Di Sp PE",Pescara-villa Raspa Di Sp,PE,,IT,+39 085 415 9813,,Mo-Su 09:00-21:00,Giunti al Punto,Q76505309
-00PV006125,q8_italia,Q8 Easy,,SPOLTORE,PE,,IT,,,,Q8 Easy,Q1806948
-00PV006128,q8_italia,Q8,,SPOLTORE,PE,,IT,,,,Q8,Q1634762
-IT_14014,shell,Spoltore,,Spoltore,PE,,IT,,https://find.shell.com/it/fuel/IT_14014-spoltore,,Shell,Q110716465
-,visa,,,CIVITELLA CASANOVA,PE,,IT,,,,,
-,visa,,,MONTEBELLO DI BERTONA,PE,,IT,,,,,
-,visa,,,MOSCUFO,PE,,IT,,,,,
-,visa,,,COLLECORVINO,PE,,IT,,,,,
-,visa,,,SANTA TERESA DI SPOLTORE,PE,,IT,,,,,
-,visa,,,PICCIANO,PE,,IT,,,,,
-,visa,,,SPOLTORE,PE,,IT,,,,,
-,visa,,,CAPPELLE SUL TAVO,PE,,IT,,,,,
-,visa,,,VILLARASPA,PE,,IT,,,,,
-,visa,,,SPOLTORE,PE,,IT,,,,,
-,visa,,,SPOLTORE,PE,,IT,,,,,
-,visa,,,ELICE,PE,,IT,,,,,
-2e8a0b09d1355548d60718f1467a6071,western_union,2 G ID BURATTINI SAVERIA GIOVANNA,,Civitella Casanova,PESCARA,,IT,+39 085 845509,https://location.westernunion.com/it/pescara/civitella-casanova/2e8a0b09d1355548d60718f1467a6071,Mo-Sa 08:00-19:30; Su 08:00-13:30,Western Union,Q861042
-5628e8d614b53a0958295802996bc76c,western_union,VIZI E VIRTU DI IZZICUPO SILVIA,,Moscufo,PESCARA,,IT,+39 085 979710,https://location.westernunion.com/it/pescara/moscufo/5628e8d614b53a0958295802996bc76c,Mo-Sa 07:30-19:30,Western Union,Q861042
-bf40d0377508cb56a7d5c0caf26314a0,western_union,D ANNUNZIO CLAUDIO,,Elice,PESCARA,,IT,+39 085 960 9143,https://location.westernunion.com/it/pescara/elice/bf40d0377508cb56a7d5c0caf26314a0,Tu-Su 07:00-23:00,Western Union,Q861042
+143957,conad_it,Conad Superstore,"Via Federico Fellini 2, 65010 SPOLTORE",,PE,65010,IT,+39 085 417751,https://www.conad.it/ricerca-negozi/conad-superstore-via-federico-fellini-2-65010-spoltore--009890,Mo-Sa 08:00-20:30; Su 09:00-20:30,Conad Superstore,Q118129616
+139682,conad_it,,"Via Federico Fellini 2, 65010 SPOLTORE",,PE,65010,IT,+39 085 417751,https://www.conad.it/ricerca-negozi/pet-store-conad-via-federico-fellini-2-65010-spoltore--050654,Mo-Sa 08:00-20:30; Su 09:00-20:30,Petstore,
+55185623,deichmann,DEICHMANN negozio Spoltore (PE) Via Federico Fellini 2,,Spoltore (PE),Pescara,65010,IT,+39 085 415 5017,https://stores.deichmann.com/it-it/it/pescara/spoltore-pe/via-federico-fellini-2,Mo-Su 09:00-20:30,Deichmann,Q664543
+70187,giunti_al_punto_it,Libreria Giunti al Punto Villa Raspa di Spoltore,"Via Montani 1, c/o Centro Commerciale L'arca, 65010 Pescara-villa Raspa Di Sp PE",Pescara-villa Raspa Di Sp,PE,65010,IT,+39 085 415 9813,,Mo-Su 09:00-21:00,Giunti al Punto,Q76505309
+00PV006125,q8_italia,Q8 Easy,,SPOLTORE,PE,65010,IT,,,,Q8 Easy,Q1806948
+00PV006128,q8_italia,Q8,,SPOLTORE,PE,65010,IT,,,,Q8,Q1634762
+IT_14014,shell,Spoltore,,Spoltore,PE,65010,IT,,https://find.shell.com/it/fuel/IT_14014-spoltore,,Shell,Q110716465
+,visa,,,CIVITELLA CASANOVA,PE,65010,IT,,,,,
+,visa,,,MONTEBELLO DI BERTONA,PE,65010,IT,,,,,
+,visa,,,MOSCUFO,PE,65010,IT,,,,,
+,visa,,,COLLECORVINO,PE,65010,IT,,,,,
+,visa,,,SANTA TERESA DI SPOLTORE,PE,65010,IT,,,,,
+,visa,,,PICCIANO,PE,65010,IT,,,,,
+,visa,,,SPOLTORE,PE,65010,IT,,,,,
+,visa,,,CAPPELLE SUL TAVO,PE,65010,IT,,,,,
+,visa,,,VILLARASPA,PE,65010,IT,,,,,
+,visa,,,SPOLTORE,PE,65010,IT,,,,,
+,visa,,,SPOLTORE,PE,65010,IT,,,,,
+,visa,,,ELICE,PE,65010,IT,,,,,
+2e8a0b09d1355548d60718f1467a6071,western_union,2 G ID BURATTINI SAVERIA GIOVANNA,,Civitella Casanova,PESCARA,65010,IT,+39 085 845509,https://location.westernunion.com/it/pescara/civitella-casanova/2e8a0b09d1355548d60718f1467a6071,Mo-Sa 08:00-19:30; Su 08:00-13:30,Western Union,Q861042
+5628e8d614b53a0958295802996bc76c,western_union,VIZI E VIRTU DI IZZICUPO SILVIA,,Moscufo,PESCARA,65010,IT,+39 085 979710,https://location.westernunion.com/it/pescara/moscufo/5628e8d614b53a0958295802996bc76c,Mo-Sa 07:30-19:30,Western Union,Q861042
+bf40d0377508cb56a7d5c0caf26314a0,western_union,D ANNUNZIO CLAUDIO,,Elice,PESCARA,65010,IT,+39 085 960 9143,https://location.westernunion.com/it/pescara/elice/bf40d0377508cb56a7d5c0caf26314a0,Tu-Su 07:00-23:00,Western Union,Q861042

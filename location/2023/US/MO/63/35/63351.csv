@@ -1,11 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-0000822680,phillips_66_conoco_76,31 FASTLANE,,JONESBURG,MO,,US,+1 636-488-5670,,24/7,Phillips 66,Q1656230
-1368532,usps,JONESBURG,,JONESBURG,MO,,US,+1 636-488-5510,,"Mo-Fr 09:30-11:00,12:00-16:30; Sa 09:30-11:30",United States Postal Service,Q668687
-6335100005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,116 E LION ST,JONESBURG,MO,,US,,,,United States Postal Service,Q668687
-6335100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,116 E LION ST,JONESBURG,MO,,US,,,,United States Postal Service,Q668687
-6335100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,116 E LION ST,JONESBURG,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,JONESBURG,MO,,US,,,,,
-,visa,,,JONESBURG,MO,,US,,,,,
-,visa,,,JONESBURG,MO,,US,,,,,
-,visa,,,JONESBURG,MO,,US,,,,,
-,visa,,,JONESBURG,MO,,US,,,,,
+16556,dollar_general,Dollar General,,Jonesburg,MO,63351,US,+1 636-373-9450,https://www.dollargeneral.com/store-directory/mo/jonesburg/16556,Mo-Su 07:00-21:00,Dollar General,Q145168
+0000822680,phillips_66_conoco_76,31 FASTLANE,,JONESBURG,MO,63351,US,+1 636-488-5670,,24/7,Phillips 66,Q1656230
+1368532,usps,JONESBURG,,JONESBURG,MO,63351,US,+1 636-488-5510,,"Mo-Fr 09:30-11:00,12:00-16:30; Sa 09:30-11:30",United States Postal Service,Q668687
+6335100005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,116 E LION ST,JONESBURG,MO,63351,US,,,,United States Postal Service,Q668687
+6335100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,116 E LION ST,JONESBURG,MO,63351,US,,,,United States Postal Service,Q668687
+6335100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,116 E LION ST,JONESBURG,MO,63351,US,,,,United States Postal Service,Q668687
+,visa,,,JONESBURG,MO,63351,US,,,,,
+,visa,,,JONESBURG,MO,63351,US,,,,,
+,visa,,,JONESBURG,MO,63351,US,,,,,
+,visa,,,JONESBURG,MO,63351,US,,,,,
+,visa,,,JONESBURG,MO,63351,US,,,,,
+ae1fc99ac84aaccfc7f7725044c80754,western_union,DOLLAR GENERAL #16556,,Jonesburg,MO,63351,US,+1 636-373-9450,https://location.westernunion.com/us/mo/jonesburg/ae1fc99ac84aaccfc7f7725044c80754,Mo-Fr 07:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

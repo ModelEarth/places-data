@@ -1,8 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-127,lidl_lv,Lidl,,Rīga,,,LV,,,,Lidl,Q151954
-131,lidl_lv,Lidl,,Rīga,,,LV,,,,Lidl,Q151954
-SQLS424,speed_queen,Mazgātava Speed Queen,,Riga,,,LV,+371 22 337 337,,Mo 11:00-19:00; Tu-Th 09:00-17:00; Fr-Su 11:00-19:00,Speed Queen,Q7575499
-,visa,,,RIGA,,,LV,,,,,
-,visa,,,RIGA,,,LV,,,,,
-,visa,,,RIGA,,,LV,,,,,
-,visa,,,RIGA,,,LV,,,,,
+127,lidl_lv,Lidl,,Rīga,,1058,LV,,,,Lidl,Q151954
+131,lidl_lv,Lidl,,Rīga,,1058,LV,,,,Lidl,Q151954
+5ef37da8-d3ac-4d74-8a81-f422492f2527,scania,Scania Latvia SIA Riga,,Riga,,1058,LV,+371 67 066 600,,Mo-Su 08:00-21:00,Scania,Q219960
+SQLS424,speed_queen,Mazgātava Speed Queen,,Riga,,1058,LV,+371 22 337 337,,Mo 11:00-19:00; Tu-Th 09:00-17:00; Fr-Su 11:00-19:00,Speed Queen,Q7575499
+,visa,,,RIGA,,1058,LV,,,,,
+,visa,,,RIGA,,1058,LV,,,,,
+,visa,,,RIGA,,1058,LV,,,,,
+,visa,,,RIGA,,1058,LV,,,,,
+,visa,,,RIGA,,1058,LV,,,,,
+,visa,,,RIGA,,1058,LV,,,,,
+,visa,,,RIGA,,1058,LV,,,,,
+,visa,,,RIGA,,1058,LV,,,,,
+,visa,,,RIGA,,1058,LV,,,,,
+,visa,,,RIGA,,1058,LV,,,,,

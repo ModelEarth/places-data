@@ -1,4 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-RCNN0FN2,millennium_bank_pl,RCNN0FN2,,Warszawa,,,PL,,,,Bank Millennium,Q4855947
-,visa,,,WARSZAWA,,,PL,,,,,
-,visa,,,WARSZAWA,,,PL,,,,,
+RCNN0FN2,millennium_bank_pl,RCNN0FN2,,Warszawa,,02586,PL,,,,Bank Millennium,Q4855947
+,visa,,,WARSZAWA,,02586,PL,,,,,
+,visa,,,WARSZAWA,,02586,PL,,,,,

@@ -1,12 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-176700,bluerhino,Royal Farms #141,,Ellendale,DE,,US,+1 302-422-4129,,,Blue Rhino,Q65681213
-74469,citi,ATM Royal Farms #0141 - 1,,Ellendale,DE,,US,,,,Citibank,Q857063
-74470,citi,ATM Royal Farms #0141 - 2,,Ellendale,DE,,US,,,,Citibank,Q857063
-74899,citi,ATM Royal Farms 2,,Ellendale,DE,,US,,,,Citibank,Q857063
-73994,citi,ATM Royal Farms,,Ellendale,DE,,US,,,,Citibank,Q857063
-https://local.fedex.com/#25229207,fedex,,,Ellendale,DE,,US,+1 800-463-3339,https://local.fedex.com/en-us/de/ellendale/sbyad,,FedEx,Q459477
-1362368,usps,ELLENDALE,,ELLENDALE,DE,,US,+1 302-422-4900,,"Mo-Fr 09:30-12:30,13:00-16:00; Sa 08:00-11:00",United States Postal Service,Q668687
-1994100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,508 MAIN ST,ELLENDALE,DE,,US,,,,United States Postal Service,Q668687
-1994100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,508 MAIN ST,ELLENDALE,DE,,US,,,,United States Postal Service,Q668687
-1994100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,508 MAIN ST,ELLENDALE,DE,,US,,,,United States Postal Service,Q668687
-,visa,,,ELLENDALE,DE,,US,,,,,
+176700,bluerhino,Royal Farms #141,,Ellendale,DE,19941,US,+1 302-422-4129,,,Blue Rhino,Q65681213
+74469,citi,ATM Royal Farms #0141 - 1,,Ellendale,DE,19941,US,,,,Citibank,Q857063
+74470,citi,ATM Royal Farms #0141 - 2,,Ellendale,DE,19941,US,,,,Citibank,Q857063
+74899,citi,ATM Royal Farms 2,,Ellendale,DE,19941,US,,,,Citibank,Q857063
+73994,citi,ATM Royal Farms,,Ellendale,DE,19941,US,,,,Citibank,Q857063
+15288,dollar_general,Dollar General,,Ellendale,DE,19941,US,+1 302-265-3225,https://www.dollargeneral.com/store-directory/de/ellendale/15288,Mo-Su 08:00-22:00,Dollar General,Q145168
+200311640,exxonmobil,ELLENDALE EXXON,,ELLENDALE,DE,19941,US,+1 302-422-9002,https://www.exxon.com/en/find-station/exxon-ellendale-de-ellendaleexxon-200311640,Mo-Su 06:00-22:00,Exxon,Q109675651
+https://local.fedex.com/#25229207,fedex,,,Ellendale,DE,19941,US,+1 800-463-3339,https://local.fedex.com/en-us/de/ellendale/sbyad,,FedEx,Q459477
+1362368,usps,ELLENDALE,,ELLENDALE,DE,19941,US,+1 302-422-4900,,"Mo-Fr 09:30-12:30,13:00-16:00; Sa 08:00-11:00",United States Postal Service,Q668687
+1994100000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,508 MAIN ST,ELLENDALE,DE,19941,US,,,,United States Postal Service,Q668687
+1994100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,508 MAIN ST,ELLENDALE,DE,19941,US,,,,United States Postal Service,Q668687
+1994100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,508 MAIN ST,ELLENDALE,DE,19941,US,,,,United States Postal Service,Q668687
+,visa,,,ELLENDALE,DE,19941,US,,,,,
+881e8602b9a639932e832c3a7b4d3142,western_union,DOLLAR GENERAL #15288,,Ellendale,DE,19941,US,+1 302-265-3225,https://location.westernunion.com/us/de/ellendale/881e8602b9a639932e832c3a7b4d3142,Mo-Su 08:00-22:00,Western Union,Q861042

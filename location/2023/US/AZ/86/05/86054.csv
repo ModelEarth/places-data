@@ -1,3 +1,4 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-8605400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,293 STATE ROUTE 221,SHONTO,AZ,,US,,,,United States Postal Service,Q668687
-,visa,,,SHONTO,AZ,,US,,,,,
+12577208,shell,HIGHWAY 160 AND SR 98,,SHONTO,AZ,86054,US,+1 928-318-6544,https://find.shell.com/us/fuel/12577208-highway-160-and-sr-98,24/7,Shell,Q110716465
+8605400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,293 STATE ROUTE 221,SHONTO,AZ,86054,US,,,,United States Postal Service,Q668687
+,visa,,,SHONTO,AZ,86054,US,,,,,

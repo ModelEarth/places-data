@@ -1,9 +1,9 @@
 City,Place Name,Zipcode,Name
-OPFIKON,visa,,unknown,unknown
-WALLISELLEN,visa,,unknown,unknown
-ZUERICH,visa,,unknown,unknown
-RUETI,visa,,unknown,unknown
-ZOLLIKON,visa,,unknown,unknown
-ZUERICH SEEFELD,visa,,unknown,unknown
-GLATTBRUGG,visa,,unknown,unknown
-ZUERICH ENGE,visa,,unknown,unknown
+OPFIKON,visa,"=""8152""",unknown
+WALLISELLEN,visa,"=""8304""",unknown
+ZUERICH,visa,"=""8070""",unknown
+RUETI,visa,"=""8630""",unknown
+ZOLLIKON,visa,"=""8702""",unknown
+ZUERICH SEEFELD,visa,"=""8008""",unknown
+GLATTBRUGG,visa,"=""8152""",unknown
+ZUERICH ENGE,visa,"=""8002""",unknown

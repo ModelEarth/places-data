@@ -1,6 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-,visa,,,WAIHEKE ISLAND,,,NZ,,,,,
-,visa,,,WAIHEKE ISLAND,,,NZ,,,,,
-,visa,,,"WAIHEKE, AUCKLAND",,,NZ,,,,,
-,visa,,,WAIHEKE,,,NZ,,,,,
-,visa,,,AUCKLAND,,,NZ,,,,,
+,visa,,,WAIHEKE ISLAND,,1081,NZ,,,,,
+,visa,,,WAIHEKE ISLAND,,1081,NZ,,,,,
+,visa,,,"WAIHEKE, AUCKLAND",,1081,NZ,,,,,
+,visa,,,WAIHEKE,,1081,NZ,,,,,
+,visa,,,AUCKLAND,,1081,NZ,,,,,

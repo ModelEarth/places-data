@@ -1,7 +1,7 @@
 City,Place Name,Zipcode,Name
-Crayford,fedex,,unknown,FedEx Station
-Aylesford,fedex,,unknown,FedEx Station
-Kent,hugo_boss,,unknown,BOSS Store
-Tunbridge Wells,hugo_boss,,unknown,BOSS Menswear Shop
-Canterbury,hugo_boss,,unknown,BOSS Menswear Shop
-Ashford,hugo_boss,,unknown,"HUGO Outlet, Ashford, McAG"
+Crayford,fedex,"=""DA1 4GN""",FedEx Station
+Aylesford,fedex,"=""ME20 7TR""",FedEx Station
+Kent,hugo_boss,"=""DA9 9SR""",BOSS Store
+Tunbridge Wells,hugo_boss,"=""TN1 2SR""",BOSS Menswear Shop
+Canterbury,hugo_boss,"=""CT1 2TB""",BOSS Menswear Shop
+Ashford,hugo_boss,"=""TN24 0SD""","HUGO Outlet, Ashford, McAG"

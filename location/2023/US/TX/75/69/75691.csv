@@ -1,21 +1,27 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-193451,bluerhino,Brookshire Brothers #56,,Tatum,TX,,US,+1 903-947-2257,,,Blue Rhino,Q65681213
-164248,bluerhino,Family Dollar #04464,,Tatum,TX,,US,+1 903-704-4512,,,Blue Rhino,Q65681213
-https://restaurants.subway.com/#14911277,subway,Subway,,Tatum Rusk,TX,,US,+1 903-947-2600,https://restaurants.subway.com/united-states/tx/tatum/1523-north-hill,Mo-Su 08:30-21:30,Subway,Q244457
-1384314,usps,TATUM,,TATUM,TX,,US,+1 903-947-2299,,"Mo-Fr 08:00-12:00,13:00-16:00",United States Postal Service,Q668687
-7569100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,265 N HOOD ST,TATUM,TX,,US,,,,United States Postal Service,Q668687
-7569100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,165 N HOOD ST,TATUM,TX,,US,,,,United States Postal Service,Q668687
-7569100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,165 N HOOD ST,TATUM,TX,,US,,,,United States Postal Service,Q668687
-,visa,,,TATUM,TX,,US,,,,,
-,visa,,,TATUM,TX,,US,,,,,
-,visa,,,TATUM,TX,,US,,,,,
-,visa,,,TATUM,TX,,US,,,,,
-,visa,,,TATUM,TX,,US,,,,,
-,visa,,,TATUM,TX,,US,,,,,
-,visa,,,TATUM,TX,,US,,,,,
-,visa,,,TATUM,TX,,US,,,,,
-,visa,,,TATUM,TX,,US,,,,,
-,visa,,,TATUM,TX,,US,,,,,
-,visa,,,NACOGDOCHES,TX,,US,,,,,
-b73c95533a3225fc7af660dcd97450a6,western_union,EAGLE MART,,Tatum,TX,,US,+1 903-947-2240,https://location.westernunion.com/us/tx/tatum/b73c95533a3225fc7af660dcd97450a6,Mo-Su 06:00-23:00,Western Union,Q861042
-05c0f28ac7dd312bc7766d49cb9436d0,western_union,CORNER MARKET HWY 290 VENT,,Tatum,TX,,US,+1 903-947-2394,https://location.westernunion.com/us/tx/tatum/05c0f28ac7dd312bc7766d49cb9436d0,Mo-Su 06:00-19:00,Western Union,Q861042
+193451,bluerhino,Brookshire Brothers #56,,Tatum,TX,75691,US,+1 903-947-2257,,,Blue Rhino,Q65681213
+164248,bluerhino,Family Dollar #04464,,Tatum,TX,75691,US,+1 903-704-4512,,,Blue Rhino,Q65681213
+c062e96a-c51c-4837-bc05-fa185145c226,dairy_queen_us,370 N Hill St,,Tatum,TX,75691,US,+1 903-947-2255,https://www.dairyqueen.com/locations/tx/tatum/370-n-hill-st/4411,,DQ Grill & Chill,Q1141226
+5846,dollar_general,Dollar General,,Tatum,TX,75691,US,+1 430-203-0115,https://www.dollargeneral.com/store-directory/tx/tatum/5846,Mo-Su 08:00-21:00,Dollar General,Q145168
+200312423,exxonmobil,GRAB N GO 11,,TATUM,TX,75691,US,+1 903-947-2200,https://www.exxon.com/en/find-station/exxon-tatum-tx-grabngo11-200312423,Mo-Sa 05:00-22:00; Su 05:00-21:00,Exxon,Q109675651
+24464,family_dollar_us,FAMILY DOLLAR #4464,,Tatum,TX,75691,US,+1 430-240-6003,https://www.familydollar.com/locations/tx/tatum/24464/,Mo-Sa 09:00-22:00; Su 09:00-21:00,Family Dollar,Q5433101
+https://restaurants.subway.com/#14911277,subway,Subway,,Tatum Rusk,TX,75691,US,+1 903-947-2600,https://restaurants.subway.com/united-states/tx/tatum/1523-north-hill,Mo-Su 08:30-21:30,Subway,Q244457
+1384314,usps,TATUM,,TATUM,TX,75691,US,+1 903-947-2299,,"Mo-Fr 08:00-12:00,13:00-16:00",United States Postal Service,Q668687
+7569100003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,265 N HOOD ST,TATUM,TX,75691,US,,,,United States Postal Service,Q668687
+7569100001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,165 N HOOD ST,TATUM,TX,75691,US,,,,United States Postal Service,Q668687
+7569100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,165 N HOOD ST,TATUM,TX,75691,US,,,,United States Postal Service,Q668687
+0000006409,valero,TATUM EAGLE MART,,Tatum,TX,75691,US,+1 903-947-2240,https://locations.valero.com/en-us/LocationDetails/Index/240-W-JOHNSON-ST/0000006409,,Valero,Q1283291
+,visa,,,TATUM,TX,75691,US,,,,,
+,visa,,,TATUM,TX,75691,US,,,,,
+,visa,,,TATUM,TX,75691,US,,,,,
+,visa,,,TATUM,TX,75691,US,,,,,
+,visa,,,TATUM,TX,75691,US,,,,,
+,visa,,,TATUM,TX,75691,US,,,,,
+,visa,,,TATUM,TX,75691,US,,,,,
+,visa,,,TATUM,TX,75691,US,,,,,
+,visa,,,TATUM,TX,75691,US,,,,,
+,visa,,,TATUM,TX,75691,US,,,,,
+,visa,,,NACOGDOCHES,TX,75691,US,,,,,
+b73c95533a3225fc7af660dcd97450a6,western_union,EAGLE MART,,Tatum,TX,75691,US,+1 903-947-2240,https://location.westernunion.com/us/tx/tatum/b73c95533a3225fc7af660dcd97450a6,Mo-Su 06:00-23:00,Western Union,Q861042
+05c0f28ac7dd312bc7766d49cb9436d0,western_union,CORNER MARKET HWY 290 VENT,,Tatum,TX,75691,US,+1 903-947-2394,https://location.westernunion.com/us/tx/tatum/05c0f28ac7dd312bc7766d49cb9436d0,Mo-Su 06:00-19:00,Western Union,Q861042
+b411db384bd69759fb2aa7260499f648,western_union,BROOKSHIRE BROS #56,,Tatum,TX,75691,US,+1 903-947-2257,https://location.westernunion.com/us/tx/tatum/b411db384bd69759fb2aa7260499f648,Mo-Su 08:00-20:00,Western Union,Q861042

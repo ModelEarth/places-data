@@ -1,13 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-FRAA03630,audi,SAS JACQUES CARLET,"86, AVENUE DE COURNON, CLERMONT FERRAND (AUBIERE), 63170",CLERMONT FERRAND (AUBIERE),Auvergne,,FR,+33 4 73 60 74 80,,,Audi,Q23317
-158,grand_optical,Opticien AUBIERE Générale d'Optique,,Aubiere,Auvergne-Rhône-Alpes,,FR,+33 4 73 44 84 81,,Mo-Sa 09:30-19:30,Grand Optical,Q3113677
-GS0005499,mercedes_benz,CENTRE ETOILE AUTOMOBILES,,AUBIERE,Auvergne-Rhône-Alpes,,FR,+33 4 73 15 16 17,https://www.cea.mercedes-benz.fr,"Mo-Fr 08:00-12:30,13:30-19:00; Sa 09:00-12:30,13:30-18:00",Mercedes-Benz,Q36008
-GS0005396,mercedes_benz,SEVI 63,,AUBIERE,Auvergne-Rhône-Alpes,,FR,+33 4 73 26 33 90,https://www.fraisse.mercedes-benz.fr,Mo-Fr 07:00-19:00; Sa 08:00-13:00,Mercedes-Benz,Q36008
-995-03660,skoda,SAS JACQUES CARLET,,,ARA,,FR,,,,Skoda,Q29637
-,visa,,,AUBIERE,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,AUBIERE,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,CLERMONT FERRAND,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,GUERET,AUVERGNE-RHONE-ALPES,,FR,,,,,
-,visa,,,LURCY LEVIS,AUVERGNE-RHONE-ALPES,,FR,,,,,
-c7a2318e868eb5249e4e49de1b3a0a20,western_union,AUBIERE BP,,Aubiere,AUVERGNE RHONE ALPES,,FR,(+33) 3631,https://location.westernunion.com/fr/auvergne-rhone-alpes/aubiere/c7a2318e868eb5249e4e49de1b3a0a20,Mo-Fr 09:00-18:00; Sa 09:00-12:00,Western Union,Q861042
-698cd508b99a8504687e6b144c12410b,western_union,TABAC,,Aubiere,AUVERGNE RHONE ALPES,,FR,+33 9 75 43 30 08,https://location.westernunion.com/fr/auvergne-rhone-alpes/aubiere/698cd508b99a8504687e6b144c12410b,Mo-Sa 08:00-19:00,Western Union,Q861042
+FRAA03630,audi,SAS JACQUES CARLET,"86, AVENUE DE COURNON, CLERMONT FERRAND (AUBIERE), 63170",CLERMONT FERRAND (AUBIERE),Auvergne,63170,FR,+33 4 73 60 74 80,,,Audi,Q23317
+158,grand_optical,Opticien AUBIERE Générale d'Optique,,Aubiere,Auvergne-Rhône-Alpes,63170,FR,+33 4 73 44 84 81,,Mo-Sa 09:30-19:30,Grand Optical,Q3113677
+GS0005499,mercedes_benz,CENTRE ETOILE AUTOMOBILES,,AUBIERE,Auvergne-Rhône-Alpes,63170,FR,+33 4 73 15 16 17,https://www.cea.mercedes-benz.fr,"Mo-Fr 08:00-12:30,13:30-19:00; Sa 09:00-12:30,13:30-18:00",Mercedes-Benz,Q36008
+GS0005396,mercedes_benz,SEVI 63,,AUBIERE,Auvergne-Rhône-Alpes,63170,FR,+33 4 73 26 33 90,https://www.fraisse.mercedes-benz.fr,Mo-Fr 07:00-19:00; Sa 08:00-13:00,Mercedes-Benz,Q36008
+995-03660,skoda,SAS JACQUES CARLET,,,ARA,63170,FR,,,,Skoda,Q29637
+,visa,,,AUBIERE,AUVERGNE-RHONE-ALPES,63170,FR,,,,,
+,visa,,,AUBIERE,AUVERGNE-RHONE-ALPES,63170,FR,,,,,
+,visa,,,CLERMONT FERRAND,AUVERGNE-RHONE-ALPES,63170,FR,,,,,
+,visa,,,GUERET,AUVERGNE-RHONE-ALPES,63170,FR,,,,,
+,visa,,,LURCY LEVIS,AUVERGNE-RHONE-ALPES,63170,FR,,,,,
+c7a2318e868eb5249e4e49de1b3a0a20,western_union,AUBIERE BP,,Aubiere,AUVERGNE RHONE ALPES,63170,FR,(+33) 3631,https://location.westernunion.com/fr/auvergne-rhone-alpes/aubiere/c7a2318e868eb5249e4e49de1b3a0a20,Mo-Fr 09:00-18:00; Sa 09:00-12:00,Western Union,Q861042
+698cd508b99a8504687e6b144c12410b,western_union,TABAC,,Aubiere,AUVERGNE RHONE ALPES,63170,FR,+33 9 75 43 30 08,https://location.westernunion.com/fr/auvergne-rhone-alpes/aubiere/698cd508b99a8504687e6b144c12410b,Mo-Sa 08:00-19:00,Western Union,Q861042

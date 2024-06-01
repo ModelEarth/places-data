@@ -1,9 +1,11 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1362616,usps,ENGELHARD,,ENGELHARD,NC,,US,+1 252-925-4671,,"Mo-Fr 08:00-12:00,13:00-16:00; Sa 08:30-12:00",United States Postal Service,Q668687
-2782400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,34668 US HIGHWAY 264,ENGELHARD,NC,,US,,,,United States Postal Service,Q668687
-2782400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,34668 US HIGHWAY 264,ENGELHARD,NC,,US,,,,United States Postal Service,Q668687
-2782400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,34668 US HIGHWAY 264,ENGELHARD,NC,,US,,,,United States Postal Service,Q668687
-,visa,,,KENERSVILLE,NC,,US,,,,,
-,visa,,,ENGELHARD,NC,,US,,,,,
-,visa,,,GREENVILLE,NC,,US,,,,,
-,visa,,,ENGELHARD,NC,,US,,,,,
+11023,dollar_general,Dollar General,,Engelhard,NC,27824,US,+1 252-385-2560,https://www.dollargeneral.com/store-directory/nc/engelhard/11023,Mo-Su 07:00-22:00,Dollar General,Q145168
+1362616,usps,ENGELHARD,,ENGELHARD,NC,27824,US,+1 252-925-4671,,"Mo-Fr 08:00-12:00,13:00-16:00; Sa 08:30-12:00",United States Postal Service,Q668687
+2782400001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,34668 US HIGHWAY 264,ENGELHARD,NC,27824,US,,,,United States Postal Service,Q668687
+2782400002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,34668 US HIGHWAY 264,ENGELHARD,NC,27824,US,,,,United States Postal Service,Q668687
+2782400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,34668 US HIGHWAY 264,ENGELHARD,NC,27824,US,,,,United States Postal Service,Q668687
+,visa,,,KENERSVILLE,NC,27824,US,,,,,
+,visa,,,ENGELHARD,NC,27824,US,,,,,
+,visa,,,GREENVILLE,NC,27824,US,,,,,
+,visa,,,ENGELHARD,NC,27824,US,,,,,
+2ac53b3d74836e0576266a27611dfd07,western_union,DOLLAR GENERAL #11023,,Engelhard,NC,27824,US,+1 252-385-2560,https://location.westernunion.com/us/nc/engelhard/2ac53b3d74836e0576266a27611dfd07,Mo-Su 07:00-22:00,Western Union,Q861042

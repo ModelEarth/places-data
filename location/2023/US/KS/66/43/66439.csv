@@ -1,11 +1,15 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-8002609701,sunoco_us,Sunoco,,HORTON,KS,,US,,,,Sunoco,Q1423218
-1367436,usps,HORTON,,HORTON,KS,,US,+1 785-486-3561,,"Mo-Fr 08:00-13:00,14:00-16:30; Sa 08:00-09:30",United States Postal Service,Q668687
-6643900003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,825 1ST AVE E,HORTON,KS,,US,,,,United States Postal Service,Q668687
-6643900005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,825 1ST AVE E,HORTON,KS,,US,,,,United States Postal Service,Q668687
-6643900006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,825 1ST AVE E,HORTON,KS,,US,,,,United States Postal Service,Q668687
-,visa,,,HORTON,KS,,US,,,,,
-,visa,,,HORTON,KS,,US,,,,,
-,visa,,,HORTON,KS,,US,,,,,
-,visa,,,HORTON,KS,,US,,,,,
-,visa,,,HORTON,KS,,US,,,,,
+12251,dollar_general,Dollar General,,Horton,KS,66439,US,+1 913-336-3216,https://www.dollargeneral.com/store-directory/ks/horton/12251,Mo-Su 08:00-22:00,Dollar General,Q145168
+0000882974,phillips_66_conoco_76,LENTZ EXPRESS,,HORTON,KS,66439,US,+1 785-486-0172,,,Phillips 66,Q1656230
+8002609701,sunoco_us,Sunoco,,HORTON,KS,66439,US,,,,Sunoco,Q1423218
+1367436,usps,HORTON,,HORTON,KS,66439,US,+1 785-486-3561,,"Mo-Fr 08:00-13:00,14:00-16:30; Sa 08:00-09:30",United States Postal Service,Q668687
+6643900003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,825 1ST AVE E,HORTON,KS,66439,US,,,,United States Postal Service,Q668687
+6643900005,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,825 1ST AVE E,HORTON,KS,66439,US,,,,United States Postal Service,Q668687
+6643900006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,825 1ST AVE E,HORTON,KS,66439,US,,,,United States Postal Service,Q668687
+,visa,,,HORTON,KS,66439,US,,,,,
+,visa,,,HORTON,KS,66439,US,,,,,
+,visa,,,HORTON,KS,66439,US,,,,,
+,visa,,,HORTON,KS,66439,US,,,,,
+,visa,,,HORTON,KS,66439,US,,,,,
+,visa,,,HORTON,KS,66439,US,,,,,
+a8d54880e42aa3db7ac9fa8972c246f2,western_union,DOLLAR GENERAL #12251,,Horton,KS,66439,US,+1 913-336-3216,https://location.westernunion.com/us/ks/horton/a8d54880e42aa3db7ac9fa8972c246f2,Mo-Su 08:00-22:00,Western Union,Q861042

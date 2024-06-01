@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-29,agnvet_au,Cumnock,"56 Obley Street, Cumnock NSW 2867",Cumnock,New South Wales,,AU,+61 2 6367 7213,,,AGnVET,Q119263284
-RED0006026,australia_post_au,,,CUMNOCK,NSW,,AU,,,,Australia Post,Q1142936
-231570_PO,australia_post_au,CUMNOCK LPO,,CUMNOCK,NSW,,AU,+61 2 6367 7221,,,Australia Post,Q1142936
-https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/greenbah-campground,nsw_national_parks_and_wildlife_service_au,Greenbah campground,,Baldry,NSW,,AU,+61 2 6332 7640,https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/greenbah-campground,24/7,,
+29,agnvet_au,Cumnock,"56 Obley Street, Cumnock NSW 2867",Cumnock,New South Wales,2867,AU,+61 2 6367 7213,,,AGnVET,Q119263284
+RED0006026,australia_post_au,,,CUMNOCK,NSW,2867,AU,,,,Australia Post,Q1142936
+231570_PO,australia_post_au,CUMNOCK LPO,,CUMNOCK,NSW,2867,AU,+61 2 6367 7221,,,Australia Post,Q1142936
+https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/greenbah-campground,nsw_national_parks_and_wildlife_service_au,Greenbah campground,,Baldry,NSW,2867,AU,+61 2 6332 7640,https://www.nationalparks.nsw.gov.au/camping-and-accommodation/campgrounds/greenbah-campground,24/7,,

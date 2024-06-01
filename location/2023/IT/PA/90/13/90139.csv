@@ -1,18 +1,18 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-https://www.avis.com/en/locations/it/palermo-sicily/pm1,avis,"Avis Italy Palermo, Sicily",,"Palermo, Sicily","Palermo, Sicily",,IT,+39 091 586940,https://www.avis.com/en/locations/it/palermo-sicily/pm1,Mo-Sa 09:00-13:00,Avis,Q791136
-1037876,hugo_boss,BOSS Store,,PALERMO,PA,,IT,+39 091 746 5537,https://www.hugoboss.com/us/storedetail?storeid=1037876,,Hugo Boss,Q491627
-69956975,moneygram,SHANTO MULTISERVICE,,PALERMO,PA,,IT,+39 091 336584,,Mo-Su 05:00-23:00,MoneyGram,Q1944412
-45055942,moneygram,MEDENELIA MARKET,,PALERMO,PA,,IT,+39 091 589007,,Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su 10:00-19:00,MoneyGram,Q1944412
-00PV009530,q8_italia,Q8,,PALERMO,PA,,IT,,,,Q8,Q1634762
-,visa,,,PALERMO,PA,,IT,,,,,
-,visa,,,PALERMO,PA,,IT,,,,,
-,visa,,,PALERMO,PA,,IT,,,,,
-,visa,,,PALERMO,PA,,IT,,,,,
-,visa,,,PALERMO,PA,,IT,,,,,
-,visa,,,PALERMO,PA,,IT,,,,,
-,visa,,,PALERMO,PA,,IT,,,,,
-,visa,,,PALERMO,PA,,IT,,,,,
-6bbb5ad835d988db89d193a33f21f2e5,western_union,SCOMMETTIAMO  DI SALVATORE DI MARTINO,,Palermo,PALERMO,,IT,+39 091 611 7916,https://location.westernunion.com/it/palermo/palermo/6bbb5ad835d988db89d193a33f21f2e5,Mo-Sa 09:00-19:30,Western Union,Q861042
-137ca574adbcd3ed506b0e2523fa1460,western_union,ASIAN MINI MARKET DI UNICA SAS,,Palermo,PALERMO,,IT,+39 091 589007,https://location.westernunion.com/it/palermo/palermo/137ca574adbcd3ed506b0e2523fa1460,Mo 09:30-22:00; Tu-Su 09:30-24:00,Western Union,Q861042
-9041167a07d931cbcb38dde0db0fbbe9,western_union,SHANTO MULTI SERVICE DI RAHMAN SHOVO,,Palermo,PALERMO,,IT,+39 091 336584,https://location.westernunion.com/it/palermo/palermo/9041167a07d931cbcb38dde0db0fbbe9,Mo-Su 08:00-21:00,Western Union,Q861042
-87,yves_rocher_it,Yves Rocher Italia,,Palermo,PA,,IT,+39 091 977 4395,,Mo-Sa 09:30-20:00; Su 10:00-20:00,Yves Rocher,Q1477321
+https://www.avis.com/en/locations/it/palermo-sicily/pm1,avis,"Avis Italy Palermo, Sicily",,"Palermo, Sicily","Palermo, Sicily",90139,IT,+39 091 586940,https://www.avis.com/en/locations/it/palermo-sicily/pm1,Mo-Sa 09:00-13:00,Avis,Q791136
+1037876,hugo_boss,BOSS Store,,PALERMO,PA,90139,IT,+39 091 746 5537,https://www.hugoboss.com/us/storedetail?storeid=1037876,,Hugo Boss,Q491627
+69956975,moneygram,SHANTO MULTISERVICE,,PALERMO,PA,90139,IT,+39 091 336584,,Mo-Su 05:00-23:00,MoneyGram,Q1944412
+45055942,moneygram,MEDENELIA MARKET,,PALERMO,PA,90139,IT,+39 091 589007,,Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su 10:00-19:00,MoneyGram,Q1944412
+00PV009530,q8_italia,Q8,,PALERMO,PA,90139,IT,,,,Q8,Q1634762
+,visa,,,PALERMO,PA,90139,IT,,,,,
+,visa,,,PALERMO,PA,90139,IT,,,,,
+,visa,,,PALERMO,PA,90139,IT,,,,,
+,visa,,,PALERMO,PA,90139,IT,,,,,
+,visa,,,PALERMO,PA,90139,IT,,,,,
+,visa,,,PALERMO,PA,90139,IT,,,,,
+,visa,,,PALERMO,PA,90139,IT,,,,,
+,visa,,,PALERMO,PA,90139,IT,,,,,
+6bbb5ad835d988db89d193a33f21f2e5,western_union,SCOMMETTIAMO  DI SALVATORE DI MARTINO,,Palermo,PALERMO,90139,IT,+39 091 611 7916,https://location.westernunion.com/it/palermo/palermo/6bbb5ad835d988db89d193a33f21f2e5,Mo-Sa 09:00-19:30,Western Union,Q861042
+137ca574adbcd3ed506b0e2523fa1460,western_union,ASIAN MINI MARKET DI UNICA SAS,,Palermo,PALERMO,90139,IT,+39 091 589007,https://location.westernunion.com/it/palermo/palermo/137ca574adbcd3ed506b0e2523fa1460,Mo 09:30-22:00; Tu-Su 09:30-24:00,Western Union,Q861042
+9041167a07d931cbcb38dde0db0fbbe9,western_union,SHANTO MULTI SERVICE DI RAHMAN SHOVO,,Palermo,PALERMO,90139,IT,+39 091 336584,https://location.westernunion.com/it/palermo/palermo/9041167a07d931cbcb38dde0db0fbbe9,Mo-Su 08:00-21:00,Western Union,Q861042
+87,yves_rocher_it,Yves Rocher Italia,,Palermo,PA,90139,IT,+39 091 977 4395,,Mo-Sa 09:30-20:00; Su 10:00-20:00,Yves Rocher,Q1477321

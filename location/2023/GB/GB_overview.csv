@@ -20679,7 +20679,7 @@ NIR,iceland_foods,Liverpool,1
 ARD,iceland_foods,Worthing  Sussex,1
 BGW,iceland_foods,Isle of Sheppey,1
 SAY,iceland_foods,Worthing  Sussex,1
-SOM,iceland_foods,Sheerness,1
+BIR,iceland_foods,Sheerness,1
 KEN,iceland_foods,Essex,1
 CSR,iceland_foods,Hastings,1
 BNH,iceland_foods,Brighton,1
@@ -34121,15 +34121,15 @@ EX82NR,petsathome_gb,Exmouth,1
 CF634BA,petsathome_gb,Barry,1
 TA11QS,petsathome_gb,Taunton,1
 CF375BL,petsathome_gb,Pontypridd,1
-CF110JR,petsathome_gb,Cardiff,1
+CLK,petsathome_gb,Cardiff,1
 NP234PS,petsathome_gb,Brynmawr,1
-NP120NT,petsathome_gb,Blackwood,1
+SWD,petsathome_gb,Blackwood,1
 EX135PA,petsathome_gb,Axminster,1
 DT47BG,petsathome_gb,Weymouth,1
 TA64AB,petsathome_gb,Bridgwater,1
 DER,petsathome_gb,Dorchester,1
 BA215BT,petsathome_gb,Yeovil,1
-BA160HS,petsathome_gb,Street,1
+ELN,petsathome_gb,Street,1
 SP84PY,petsathome_gb,Gillingham,1
 AGB,petsathome_gb,Poole,1
 BH121DN,petsathome_gb,Branksome,1
@@ -34196,7 +34196,7 @@ B987AH,petsathome_gb,Redditch,1
 WS28XA,petsathome_gb,Walsall,1
 WS118XP,petsathome_gb,Cannock,1
 ST32JD,petsathome_gb,Stoke-on-Trent,1
-BA140RQ,petsathome_gb,Trowbridge,1
+ANS,petsathome_gb,Trowbridge,1
 WLS,petsathome_gb,Bath,1
 GL71PT,petsathome_gb,Cirencester,1
 SN146RZ,petsathome_gb,Chippenham,1
@@ -34239,7 +34239,7 @@ NG162RP,petsathome_gb,Nottingham,1
 ANS,petsathome_gb,Nottingham,1
 NN114GL,petsathome_gb,Daventry,1
 CV211GB,petsathome_gb,Rugby,1
-LE100PR,petsathome_gb,Hinckley,1
+ANS,petsathome_gb,Hinckley,1
 LE115HG,petsathome_gb,Loughborough,1
 LE191WW,petsathome_gb,Leicester,1
 LDS,petsathome_gb,Leicester,2
@@ -34305,9 +34305,9 @@ AL95JP,petsathome_gb,Hatfield,1
 SG137RQ,petsathome_gb,Hertford,1
 SG11FZ,petsathome_gb,Stevenage,1
 N113PW,petsathome_gb,Friern Barnet,1
-SW200JQ,petsathome_gb,London,1
+ELN,petsathome_gb,London,1
 SW156SJ,petsathome_gb,London,1
-SW170BW,petsathome_gb,Wimbledon,1
+NBL,petsathome_gb,Wimbledon,1
 SW113RX,petsathome_gb,London,1
 SWA,petsathome_gb,London,3
 RH191QL,petsathome_gb,East Grinstead,1
@@ -34325,7 +34325,7 @@ SG61UP,petsathome_gb,Letchworth,1
 PE218XD,petsathome_gb,Boston,1
 LN24UX,petsathome_gb,Lincoln,1
 CB238DZ,petsathome_gb,Cambridge,1
-PE140SN,petsathome_gb,Wisbech,1
+ANS,petsathome_gb,Wisbech,1
 PE304YN,petsathome_gb,Kings Lynn,1
 CM235PP,petsathome_gb,Bishops Stortford,1
 CM202SX,petsathome_gb,Harlow,1
@@ -34423,7 +34423,7 @@ SH-AC,petsathome_gb,Kendal,1
 TS80GD,petsathome_gb,Middlesborough,1
 LA33FE,petsathome_gb,Morecambe,1
 BB71HT,petsathome_gb,Clitheroe,1
-TS240RN,petsathome_gb,Hartlepool,1
+CLK,petsathome_gb,Hartlepool,1
 TS66UX,petsathome_gb,Middlesbrough,1
 YO124DH,petsathome_gb,Scarborough,1
 ERY,petsathome_gb,Bridlington,1
@@ -34467,7 +34467,7 @@ SWK,petsathome_gb,Altrincham,1
 M417FN,petsathome_gb,Manchester,1
 M239BL,petsathome_gb,Baguley,1
 M53TP,petsathome_gb,Salford,1
-SK110TB,petsathome_gb,Macclesfield,1
+CLK,petsathome_gb,Macclesfield,1
 SK93TJ,petsathome_gb,Handforth,1
 ARD,petsathome_gb,Manchester,1
 OLD,petsathome_gb,Oldham,1
@@ -34537,7 +34537,7 @@ RM96SJ,petsathome_gb,Dagenham,1
 RM203LP,petsathome_gb,West Thurrock,1
 RIC,petsathome_gb,Chatham,1
 ME80PU,petsathome_gb,Gillingham,1
-DA110DQ,petsathome_gb,Gravesend,1
+CLK,petsathome_gb,Gravesend,1
 BUR,petsathome_gb,Basildon,1
 TN237DH,petsathome_gb,Ashford,1
 ME102XD,petsathome_gb,Sittingbourne,1
@@ -40246,7 +40246,7 @@ ANS,scotmid,  Brechin,1
 UNKNOWN,scotmid, Arbroath,1
 NLK,scotmid,  Wishaw,1
 WLN,scotmid,  Whitburn,1
-BUR,scotmid,  Springburn Shopping Centre,1
+HLD,scotmid,  Springburn Shopping Centre,1
 ABC,scotmid,  Shore Street,1
 NLK,scotmid,  Motherwell,1
 NLK,scotmid,  Larkhall,1

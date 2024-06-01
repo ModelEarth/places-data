@@ -1,11 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-202413,bluerhino,CASEY'S GENERAL STORE #2177,,MITCHELLVILLE,IA,,US,+1 515-967-7908,,,Blue Rhino,Q65681213
-https://local.fedex.com/#25234784,fedex,,,Mitchellville,IA,,US,+1 800-463-3339,https://local.fedex.com/en-us/ia/mitchellville/dsmcf,,FedEx,Q459477
-1373415,usps,MITCHELLVILLE,,MITCHELLVILLE,IA,,US,+1 515-967-3301,,"Mo-Fr 08:00-12:00,14:00-16:00; Sa 08:30-10:00",United States Postal Service,Q668687
-5016900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,205 CENTER AVE S,MITCHELLVILLE,IA,,US,,,,United States Postal Service,Q668687
-5016900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,205 CENTER AVE S,MITCHELLVILLE,IA,,US,,,,United States Postal Service,Q668687
-5016900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,205 CENTER AVE S,MITCHELLVILLE,IA,,US,,,,United States Postal Service,Q668687
-,visa,,,MITCHELLVILLE,IA,,US,,,,,
-,visa,,,MITCHELLVILLE,IA,,US,,,,,
-,visa,,,MITCHELLVILLE,IA,,US,,,,,
-,visa,,,MITCHELVILLE,IA,,US,,,,,
+202413,bluerhino,CASEY'S GENERAL STORE #2177,,MITCHELLVILLE,IA,50169,US,+1 515-967-7908,,,Blue Rhino,Q65681213
+12680,dollar_general,Dollar General,,Mitchellville,IA,50169,US,+1 515-650-2680,https://www.dollargeneral.com/store-directory/ia/mitchellville/12680,Mo-Su 08:00-21:00,Dollar General,Q145168
+https://local.fedex.com/#25234784,fedex,,,Mitchellville,IA,50169,US,+1 800-463-3339,https://local.fedex.com/en-us/ia/mitchellville/dsmcf,,FedEx,Q459477
+1373415,usps,MITCHELLVILLE,,MITCHELLVILLE,IA,50169,US,+1 515-967-3301,,"Mo-Fr 08:00-12:00,14:00-16:00; Sa 08:30-10:00",United States Postal Service,Q668687
+5016900001,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,205 CENTER AVE S,MITCHELLVILLE,IA,50169,US,,,,United States Postal Service,Q668687
+5016900002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,205 CENTER AVE S,MITCHELLVILLE,IA,50169,US,,,,United States Postal Service,Q668687
+5016900003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,205 CENTER AVE S,MITCHELLVILLE,IA,50169,US,,,,United States Postal Service,Q668687
+,visa,,,MITCHELLVILLE,IA,50169,US,,,,,
+,visa,,,MITCHELLVILLE,IA,50169,US,,,,,
+,visa,,,MITCHELLVILLE,IA,50169,US,,,,,
+,visa,,,MITCHELVILLE,IA,50169,US,,,,,
+5d5f47199236e6417bf6fb2b5b1cba44,western_union,DOLLAR GENERAL #12680,,Mitchellville,IA,50169,US,+1 515-650-2680,https://location.westernunion.com/us/ia/mitchellville/5d5f47199236e6417bf6fb2b5b1cba44,Mo-Fr 08:00-21:00; Sa-Su 08:00-22:00,Western Union,Q861042

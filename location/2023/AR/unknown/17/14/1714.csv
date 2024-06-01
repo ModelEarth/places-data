@@ -1,8 +1,9 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-AR_10039036,shell,DEHEZA S.A.,,ITUZAINGO,,,AR,+54 11 4621-6177,https://find.shell.com/ar/fuel/AR_10039036-deheza-s-a,24/7,Shell,Q110716465
-AR_10038993,shell,DEHEZA S.A.,,ITUZAINGO,,,AR,+54 11 4621-6201,https://find.shell.com/ar/fuel/AR_10038993-deheza-s-a,24/7,Shell,Q110716465
-AR_10049297,shell,GNC DEL OESTE S.R.L.,,ITUZAINGO,,,AR,46232133,https://find.shell.com/ar/fuel/AR_10049297-gnc-del-oeste-s-r-l,24/7,Shell,Q110716465
-AR_10038484,shell,TONNA S.A.,,ITUZAINGO,,,AR,+54 11 4624-1360,https://find.shell.com/ar/fuel/AR_10038484-tonna-s-a,24/7,Shell,Q110716465
-,visa,,,BUENOS AIRES,,,AR,,,,,
-,visa,,,BUENOS AIRES,,,AR,,,,,
-,visa,,,BUENOS AIRES,,,AR,,,,,
+73893105,moneygram,CE BUENOS AIRES - ITUZAINGO - ITUZAINGO,,ITUZAINGO,,1714,AR,+54 3492 43-8000,,Mo-Fr 08:00-19:00; Sa-Su 00:00-24:00,MoneyGram,Q1944412
+AR_10039036,shell,DEHEZA S.A.,,ITUZAINGO,,1714,AR,+54 11 4621-6177,https://find.shell.com/ar/fuel/AR_10039036-deheza-s-a,24/7,Shell,Q110716465
+AR_10038993,shell,DEHEZA S.A.,,ITUZAINGO,,1714,AR,+54 11 4621-6201,https://find.shell.com/ar/fuel/AR_10038993-deheza-s-a,24/7,Shell,Q110716465
+AR_10049297,shell,GNC DEL OESTE S.R.L.,,ITUZAINGO,,1714,AR,46232133,https://find.shell.com/ar/fuel/AR_10049297-gnc-del-oeste-s-r-l,24/7,Shell,Q110716465
+AR_10038484,shell,TONNA S.A.,,ITUZAINGO,,1714,AR,+54 11 4624-1360,https://find.shell.com/ar/fuel/AR_10038484-tonna-s-a,24/7,Shell,Q110716465
+,visa,,,BUENOS AIRES,,1714,AR,,,,,
+,visa,,,BUENOS AIRES,,1714,AR,,,,,
+,visa,,,BUENOS AIRES,,1714,AR,,,,,

@@ -1,5 +1,6 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1382499,usps,SPOKANE,,SPOKANE,MO,,US,+1 417-587-3035,,Mo-Fr 12:30-16:30; Sa 10:30-12:00,United States Postal Service,Q668687
-6575400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,745 SPOKANE RD,SPOKANE,MO,,US,,,,United States Postal Service,Q668687
-6575400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,745 SPOKANE RD,SPOKANE,MO,,US,,,,United States Postal Service,Q668687
-6575400002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,745 SPOKANE RD,SPOKANE,MO,,US,,,,United States Postal Service,Q668687
+0000906718,phillips_66_conoco_76,SPOKANE SUPER STOP,,SPOKANE,MO,65754,US,+1 417-443-6227,,,Conoco,Q109341187
+1382499,usps,SPOKANE,,SPOKANE,MO,65754,US,+1 417-587-3035,,Mo-Fr 12:30-16:30; Sa 10:30-12:00,United States Postal Service,Q668687
+6575400003,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,745 SPOKANE RD,SPOKANE,MO,65754,US,,,,United States Postal Service,Q668687
+6575400001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,745 SPOKANE RD,SPOKANE,MO,65754,US,,,,United States Postal Service,Q668687
+6575400002,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,745 SPOKANE RD,SPOKANE,MO,65754,US,,,,United States Postal Service,Q668687

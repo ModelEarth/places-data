@@ -1,6 +1,7 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1363182,usps,FARMINGTON,,FARMINGTON,KY,,US,+1 270-345-2653,,Mo-Fr 10:00-14:00; Sa 08:30-12:00,United States Postal Service,Q668687
-4204000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,8406 STATE ROUTE 121 S,FARMINGTON,KY,,US,,,,United States Postal Service,Q668687
-4204000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8406 STATE ROUTE 121 S,FARMINGTON,KY,,US,,,,United States Postal Service,Q668687
-4204000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8406 STATE ROUTE 121 S,FARMINGTON,KY,,US,,,,United States Postal Service,Q668687
-,visa,,,FARMINGTON,KY,,US,,,,,
+11498,dollar_general,Dollar General,,Farmington,KY,42040,US,+1 270-804-4312,https://www.dollargeneral.com/store-directory/ky/farmington/11498,Mo-Su 08:00-21:00,Dollar General,Q145168
+1363182,usps,FARMINGTON,,FARMINGTON,KY,42040,US,+1 270-345-2653,,Mo-Fr 10:00-14:00; Sa 08:30-12:00,United States Postal Service,Q668687
+4204000000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,8406 STATE ROUTE 121 S,FARMINGTON,KY,42040,US,,,,United States Postal Service,Q668687
+4204000001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8406 STATE ROUTE 121 S,FARMINGTON,KY,42040,US,,,,United States Postal Service,Q668687
+4204000004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,8406 STATE ROUTE 121 S,FARMINGTON,KY,42040,US,,,,United States Postal Service,Q668687
+,visa,,,FARMINGTON,KY,42040,US,,,,,

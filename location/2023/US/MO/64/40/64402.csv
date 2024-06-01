@@ -1,15 +1,17 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-203896,bluerhino,CASEY'S GENERAL STORE #2904,,ALBANY,MO,,US,+1 660-726-4310,,,Blue Rhino,Q65681213
-179810,bluerhino,Hy Vee #1007,,Albany,MO,,US,+1 660-726-5816,,,Blue Rhino,Q65681213
-37287,citi,ATM BTC BANK,,Albany,MO,,US,,,,Citibank,Q857063
-55857,citi,ATM FIRST INTERSTATE BANK,,Albany,MO,,US,,,,Citibank,Q857063
-0000915657,phillips_66_conoco_76,SHOATS,,ALBANY,MO,,US,,,,Phillips 66,Q1656230
-1352574,usps,ALBANY,,ALBANY,MO,,US,+1 660-726-3113,,"Mo-Fr 08:30-10:00,11:00-16:45; Sa 08:30-11:15",United States Postal Service,Q668687
-6440200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,101 E CLAY ST,ALBANY,MO,,US,,,,United States Postal Service,Q668687
-6440200008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,101 E CLAY ST,ALBANY,MO,,US,,,,United States Postal Service,Q668687
-6440200006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,101 E CLAY ST,ALBANY,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,ALBANY,MO,,US,,,,,
-,visa,,,ALBANY,MO,,US,,,,,
-,visa,,,ALBANY,MO,,US,,,,,
-,visa,,,ALBANY,MO,,US,,,,,
-,visa,,,ALBANY,MO,,US,,,,,
+203896,bluerhino,CASEY'S GENERAL STORE #2904,,ALBANY,MO,64402,US,+1 660-726-4310,,,Blue Rhino,Q65681213
+179810,bluerhino,Hy Vee #1007,,Albany,MO,64402,US,+1 660-726-5816,,,Blue Rhino,Q65681213
+37287,citi,ATM BTC BANK,,Albany,MO,64402,US,,,,Citibank,Q857063
+55857,citi,ATM FIRST INTERSTATE BANK,,Albany,MO,64402,US,,,,Citibank,Q857063
+11456,dollar_general,Dollar General,,Albany,MO,64402,US,+1 660-279-0715,https://www.dollargeneral.com/store-directory/mo/albany/11456,Mo-Su 08:00-21:00,Dollar General,Q145168
+0000915657,phillips_66_conoco_76,SHOATS,,ALBANY,MO,64402,US,,,,Phillips 66,Q1656230
+1352574,usps,ALBANY,,ALBANY,MO,64402,US,+1 660-726-3113,,"Mo-Fr 08:30-10:00,11:00-16:45; Sa 08:30-11:15",United States Postal Service,Q668687
+6440200000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,101 E CLAY ST,ALBANY,MO,64402,US,,,,United States Postal Service,Q668687
+6440200008,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,101 E CLAY ST,ALBANY,MO,64402,US,,,,United States Postal Service,Q668687
+6440200006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,101 E CLAY ST,ALBANY,MO,64402,US,,,,United States Postal Service,Q668687
+,visa,,,ALBANY,MO,64402,US,,,,,
+,visa,,,ALBANY,MO,64402,US,,,,,
+,visa,,,ALBANY,MO,64402,US,,,,,
+,visa,,,ALBANY,MO,64402,US,,,,,
+,visa,,,ALBANY,MO,64402,US,,,,,
+e6e189954bfa648b970db371220d9552,western_union,HY-VEE FOOD STORE #1007,,Albany,MO,64402,US,+1 660-726-5816,https://location.westernunion.com/us/mo/albany/e6e189954bfa648b970db371220d9552,Mo-Su 07:30-21:00,Western Union,Q861042

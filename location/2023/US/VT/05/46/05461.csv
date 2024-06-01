@@ -1,14 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-180435,bluerhino,Jiffy Mart #446,,Hinesburg,VT,,US,+1 802-800-2532,,,Blue Rhino,Q65681213
-205459,bluerhino,Aubuchon Hardware #183,,Hinesburg,VT,,US,+1 802-482-2980,,,Blue Rhino,Q65681213
-43790,bluerhino,Lantmans IGA,,Hinesburg,VT,,US,+1 802-482-2361,,,Blue Rhino,Q65681213
-2941,jiffy_mart,Jiffy Mart Hinesburg,17 Ballards Corner,Hinesburg,VT,,US,+1 802-800-2532,https://jiffymartstores.com/locations/jiffy-mart-hinesburg/,Mo-Sa 05:00-22:00; Su 06:00-22:00,Jiffy Mart,Q119592174
-2346,mightyflame,KINNEY DRUGS INC #103,,Hinesburg,VT,,US,+1 802-482-4886,,,Mighty Flame,
-https://restaurants.subway.com/#14912502,subway,Subway Coco Mart/Jiffy Mart C-Store,,Hinesburg Chittenden,VT,,US,+1 802-800-2533,https://restaurants.subway.com/united-states/vt/hinesburg/17-ballards-corner,Mo-Su 08:00-21:00,Subway,Q244457
-1367080,usps,HINESBURG,,HINESBURG,VT,,US,+1 802-482-2292,,Mo-Fr 08:00-16:30; Sa 08:00-12:00,United States Postal Service,Q668687
-0546100006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,234 COMMERCE ST,HINESBURG,VT,,US,,,,United States Postal Service,Q668687
-0546100003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,234 COMMERCE ST,HINESBURG,VT,,US,,,,United States Postal Service,Q668687
-0546100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,234 COMMERCE ST,HINESBURG,VT,,US,,,,United States Postal Service,Q668687
-,visa,,,HINESBURG,VT,,US,,,,,
-,visa,,,HINESBURG,VT,,US,,,,,
-,visa,,,HINESBURG,VT,,US,,,,,
+180435,bluerhino,Jiffy Mart #446,,Hinesburg,VT,05461,US,+1 802-800-2532,,,Blue Rhino,Q65681213
+205459,bluerhino,Aubuchon Hardware #183,,Hinesburg,VT,05461,US,+1 802-482-2980,,,Blue Rhino,Q65681213
+43790,bluerhino,Lantmans IGA,,Hinesburg,VT,05461,US,+1 802-482-2361,,,Blue Rhino,Q65681213
+200304766,exxonmobil,HINESBURG JOLLEY,,HINESBURG,VT,05461,US,+1 802-482-4556,https://www.exxon.com/en/find-station/mobil-hinesburg-vt-hinesburgjolley-200304766,Mo-Su 05:00-22:00,Mobil,Q109676002
+2941,jiffy_mart,Jiffy Mart Hinesburg,17 Ballards Corner,Hinesburg,VT,05461,US,+1 802-800-2532,https://jiffymartstores.com/locations/jiffy-mart-hinesburg/,Mo-Sa 05:00-22:00; Su 06:00-22:00,Jiffy Mart,Q119592174
+2346,mightyflame,KINNEY DRUGS INC #103,,Hinesburg,VT,05461,US,+1 802-482-4886,,,Mighty Flame,
+https://restaurants.subway.com/#14912502,subway,Subway Coco Mart/Jiffy Mart C-Store,,Hinesburg Chittenden,VT,05461,US,+1 802-800-2533,https://restaurants.subway.com/united-states/vt/hinesburg/17-ballards-corner,Mo-Su 08:00-21:00,Subway,Q244457
+1367080,usps,HINESBURG,,HINESBURG,VT,05461,US,+1 802-482-2292,,Mo-Fr 08:00-16:30; Sa 08:00-12:00,United States Postal Service,Q668687
+0546100006,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,234 COMMERCE ST,HINESBURG,VT,05461,US,,,,United States Postal Service,Q668687
+0546100003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,234 COMMERCE ST,HINESBURG,VT,05461,US,,,,United States Postal Service,Q668687
+0546100004,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,234 COMMERCE ST,HINESBURG,VT,05461,US,,,,United States Postal Service,Q668687
+,visa,,,HINESBURG,VT,05461,US,,,,,
+,visa,,,HINESBURG,VT,05461,US,,,,,
+,visa,,,HINESBURG,VT,05461,US,,,,,
+a3afbd73c69e2949afdca05ee54c9281,western_union,KINNEY DRUGS #103,,Hinesburg,VT,05461,US,+1 802-264-5086,https://location.westernunion.com/us/vt/hinesburg/a3afbd73c69e2949afdca05ee54c9281,Mo-Sa 08:00-21:00; Su 09:00-18:00,Western Union,Q861042

@@ -1,7 +1,8 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-1388200,usps,WOODLAND,,WOODLAND,GA,,US,+1 706-674-2666,,Mo-Fr 08:30-12:30; Sa 08:30-10:30,United States Postal Service,Q668687
-3183600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,60 E MAIN ST,WOODLAND,GA,,US,,,,United States Postal Service,Q668687
-3183600001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,60 E MAIN ST,WOODLAND,GA,,US,,,,United States Postal Service,Q668687
-3183600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,60 E MAIN ST,WOODLAND,GA,,US,,,,United States Postal Service,Q668687
-,visa,,,LAKE PARK,GA,,US,,,,,
-,visa,,,WOODLAND,GA,,US,,,,,
+1388200,usps,WOODLAND,,WOODLAND,GA,31836,US,+1 706-674-2666,,Mo-Fr 08:30-12:30; Sa 08:30-10:30,United States Postal Service,Q668687
+3183600000,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,60 E MAIN ST,WOODLAND,GA,31836,US,,,,United States Postal Service,Q668687
+3183600001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,60 E MAIN ST,WOODLAND,GA,31836,US,,,,United States Postal Service,Q668687
+3183600002,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,60 E MAIN ST,WOODLAND,GA,31836,US,,,,United States Postal Service,Q668687
+0000029665,valero,Geo Food Mart 66,,Woodland,GA,31836,US,+1 706-674-2233,https://locations.valero.com/en-us/LocationDetails/Index/8188-MANCHESTER-HWY/0000029665,,Valero,Q1283291
+,visa,,,LAKE PARK,GA,31836,US,,,,,
+,visa,,,WOODLAND,GA,31836,US,,,,,

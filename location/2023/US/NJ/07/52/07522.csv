@@ -1,10 +1,16 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-139126,bluerhino,216 Redwood,,Paterson,NJ,,US,+1 973-573-6055,,,Blue Rhino,Q65681213
-66385,citi,ATM NORTH JERSEY FCU,,Paterson,NJ,,US,,,,Citibank,Q857063
-359921,dunkin_us,Dunkin',,Paterson,NJ,,US,+1 973-925-4079,https://locations.dunkindonuts.com/en/nj/paterson/490-chamberlain-ave/359921,Mo-Su 05:00-22:00,Dunkin',Q847743
-,visa,,,PATERSON,NJ,,US,,,,,
-,visa,,,PATERSON,NJ,,US,,,,,
-,visa,,,PATERSON,NJ,,US,,,,,
-,visa,,,PATERSON,NJ,,US,,,,,
-6e7f4965e143abbe3588a74a2b604515,western_union,RIVERAS CONSULTING LLC,,Paterson,NJ,,US,+1 973-333-9434,https://location.westernunion.com/us/nj/paterson/6e7f4965e143abbe3588a74a2b604515,Mo-Fr 10:00-19:00; Sa 10:00-16:00; Su 10:00-15:30,Western Union,Q861042
-591,whitecastle,NEWJ 32,,Paterson,NJ,,US,+1 973-345-8928,https://www.whitecastle.com/locations/591,24/7,White Castle,Q1244034
+139126,bluerhino,216 Redwood,,Paterson,NJ,07522,US,+1 973-573-6055,,,Blue Rhino,Q65681213
+66385,citi,ATM NORTH JERSEY FCU,,Paterson,NJ,07522,US,,,,Citibank,Q857063
+11934,davita,DaVita West Paterson Dialysis,,Paterson,NJ,07522,US,+1 833-666-1662,https://davita.com/locations/11934,,DaVita,Q5207184
+359921,dunkin_us,Dunkin',,Paterson,NJ,07522,US,+1 973-925-4079,https://locations.dunkindonuts.com/en/nj/paterson/490-chamberlain-ave/359921,Mo-Su 05:00-22:00,Dunkin',Q847743
+32708,family_dollar_us,FAMILY DOLLAR #12708,,Paterson,NJ,07522,US,+1 973-653-2153,https://www.familydollar.com/locations/nj/paterson/32708/,Mo-Su 08:00-22:00,Family Dollar,Q5433101
+73673477,moneygram,KAY PHARMACY - PATERSON,,PATERSON,NJ,07522,US,+1 973-942-8296,,Mo-Fr 08:00-19:00; Sa 09:00-16:00; Su 00:00-24:00,MoneyGram,Q1944412
+,visa,,,PATERSON,NJ,07522,US,,,,,
+,visa,,,PATERSON,NJ,07522,US,,,,,
+,visa,,,PATERSON,NJ,07522,US,,,,,
+,visa,,,PATERSON,NJ,07522,US,,,,,
+,visa,,,PATERSON,NJ,07522,US,,,,,
+,visa,,,PATERSON,NJ,07522,US,,,,,
+5fe459a3131320cc85ea84f9a49c1bb6,western_union,PRESIDENTIAL PHARMACY,,Paterson,NJ,07522,US,+1 973-782-4955,https://location.westernunion.com/us/nj/paterson/5fe459a3131320cc85ea84f9a49c1bb6,Mo-Sa 09:00-18:30,Western Union,Q861042
+6e7f4965e143abbe3588a74a2b604515,western_union,RIVERAS CONSULTING LLC,,Paterson,NJ,07522,US,+1 973-333-9434,https://location.westernunion.com/us/nj/paterson/6e7f4965e143abbe3588a74a2b604515,Mo-Fr 10:00-19:00; Sa 10:00-16:00; Su 10:00-15:30,Western Union,Q861042
+591,whitecastle,NEWJ 32,,Paterson,NJ,07522,US,+1 973-345-8928,https://www.whitecastle.com/locations/591,24/7,White Castle,Q1244034

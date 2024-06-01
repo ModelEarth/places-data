@@ -1,43 +1,43 @@
 City,Place Name,Zipcode,Name
-Muggia,arcaplanet_it,,unknown,Arcaplanet
-Trieste,arcaplanet_it,,unknown,Arcaplanet
-Caselle Torinese,avis,,unknown,Avis Italy Caselle Torinese Airport
-TRIESTE,bmw_group,,unknown,AUTOTORINO SPA
-unknown,conad_it,VIA EDGARDO MORPURGO 7 34147 TRIESTE,unknown,Conad
-unknown,conad_it,VIA VITTORIO LOCCHI 26/3 34123 TRIESTE,unknown,Conad City
-unknown,conad_it,VIA PIER PAOLO VERGERIO 9/a 34138 TRIESTE,unknown,Conad City
-unknown,conad_it,VIALE XX SETTEMBRE 20 34100 TRIESTE,unknown,Conad City
-unknown,conad_it,VIA MONTORSINO 4/c 34135 TRIESTE,unknown,Conad City
-unknown,conad_it,STRADA PER VIENNA 61 34151 TRIESTE,unknown,Conad
-unknown,conad_it,FRAZIONE DUINO 5F 34011 DUINO AURISINA,unknown,Conad Superstore
-unknown,conad_it,LOCALITÀ SISTIANA 24/H 34011 DUINO AURISINA,unknown,unknown
-Trieste,deichmann,,unknown,"DEICHMANN negozio Trieste Via Italo Svevo, 14"
-Trieste,gamestop_it,,unknown,TRIESTE
-Muggia,gamestop_it,,unknown,MUGGIA
-Trieste,giunti_al_punto_it,Corso Italia 29 34122 Trieste TS,unknown,Libreria Giunti al Punto Trieste
-Trieste,giunti_al_punto_it,Via D'alviano 43 c/o Centro Commerciale Torri Deuropa 34100 Trieste TS,unknown,Libreria Giunti al Punto Trieste
-Muggia,giunti_al_punto_it,Via Flavia Di Stramare 119/e c/o Centro Commerciale Montedoro Shopping Ce 34015 Muggia TS,unknown,Libreria Giunti al Punto Muggia
-TRIESTE,moneygram,,unknown,INDUS VALLEY SHOP DI RASHID MARYAM - TRI
-TRIESTE,q8_italia,,unknown,Q8
-MONRUPINO,q8_italia,,unknown,Q8
-unknown,remax_it,Via San Nicolò 11 34121 Trieste TS Italia,unknown,RE/MAX Enterprise
-unknown,remax_it,Via Gallina 1 34122 Trieste TS Italia,unknown,RE/MAX Enterprise 2
-unknown,skoda,,unknown,EUROCAR ITALIA - TRIESTE
-Thiene,tigota_it,,unknown,Tigotà
-Trieste,tigota_it,,unknown,Tigotà
-Trebaseleghe,tigota_it,,unknown,Tigotà
-Este,tigota_it,,unknown,Tigotà
-Trecate,tigota_it,,unknown,Tigotà
-Caselle Torinese,tigota_it,,unknown,Tigotà
-Borgaro Torinese,tigota_it,,unknown,Tigotà
-Aosta,tigota_it,,unknown,Tigotà
-TRIESTE,visa,,unknown,unknown
-SAN DORLIGO DELLA VALLE D,visa,,unknown,unknown
-MUGGIA,visa,,unknown,unknown
-SAN DORLIGO DELLA VALLE-DOLINA,visa,,unknown,unknown
-SAN DORLIGO DELLA VALLE,visa,,unknown,unknown
-VILLA OPICINA - TRIESTE,visa,,unknown,unknown
-VILLA OPICINA,visa,,unknown,unknown
-DUINO-AURISINA,visa,,unknown,unknown
-Trieste,western_union,,unknown,PHONE CENTER INDIANO DI MASUM MOHAMED
-Trieste,yves_rocher_it,,unknown,Yves Rocher Italia
+Muggia,arcaplanet_it,"=""34015""",Arcaplanet
+Trieste,arcaplanet_it,"=""34131""",Arcaplanet
+Caselle Torinese,avis,"=""10072""",Avis Italy Caselle Torinese Airport
+TRIESTE,bmw_group,"=""34147""",AUTOTORINO SPA
+unknown,conad_it,"=""34147""",Conad
+unknown,conad_it,"=""34123""",Conad City
+unknown,conad_it,"=""34138""",Conad City
+unknown,conad_it,"=""34100""",Conad City
+unknown,conad_it,"=""34135""",Conad City
+unknown,conad_it,"=""34151""",Conad
+unknown,conad_it,"=""34011""",Conad Superstore
+unknown,conad_it,"=""34011""",unknown
+Trieste,deichmann,"=""34144""","DEICHMANN negozio Trieste Via Italo Svevo, 14"
+Trieste,gamestop_it,"=""34144""",TRIESTE
+Muggia,gamestop_it,"=""34015""",MUGGIA
+Trieste,giunti_al_punto_it,"=""34122""",Libreria Giunti al Punto Trieste
+Trieste,giunti_al_punto_it,"=""34100""",Libreria Giunti al Punto Trieste
+Muggia,giunti_al_punto_it,"=""34015""",Libreria Giunti al Punto Muggia
+TRIESTE,moneygram,"=""34125""",INDUS VALLEY SHOP DI RASHID MARYAM - TRI
+TRIESTE,q8_italia,"=""34147""",Q8
+MONRUPINO,q8_italia,"=""34016""",Q8
+unknown,remax_it,"=""34121""",RE/MAX Enterprise
+unknown,remax_it,"=""34122""",RE/MAX Enterprise 2
+unknown,skoda,"=""34148""",EUROCAR ITALIA - TRIESTE
+Thiene,tigota_it,"=""36016""",Tigotà
+Trieste,tigota_it,"=""34100""",Tigotà
+Trebaseleghe,tigota_it,"=""35010""",Tigotà
+Este,tigota_it,"=""35042""",Tigotà
+Trecate,tigota_it,"=""28069""",Tigotà
+Caselle Torinese,tigota_it,"=""10072""",Tigotà
+Borgaro Torinese,tigota_it,"=""10071""",Tigotà
+Aosta,tigota_it,"=""11020""",Tigotà
+TRIESTE,visa,"=""34151""",unknown
+SAN DORLIGO DELLA VALLE D,visa,"=""34018""",unknown
+MUGGIA,visa,"=""34015""",unknown
+SAN DORLIGO DELLA VALLE-DOLINA,visa,"=""34018""",unknown
+SAN DORLIGO DELLA VALLE,visa,"=""34018""",unknown
+VILLA OPICINA - TRIESTE,visa,"=""34151""",unknown
+VILLA OPICINA,visa,"=""34016""",unknown
+DUINO-AURISINA,visa,"=""34019""",unknown
+Trieste,western_union,"=""34131""",PHONE CENTER INDIANO DI MASUM MOHAMED
+Trieste,yves_rocher_it,"=""34122""",Yves Rocher Italia

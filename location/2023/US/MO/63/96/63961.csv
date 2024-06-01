@@ -1,11 +1,13 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-222613,bluerhino,Ron's,,Qulin,MO,,US,+1 573-328-4432,,,Blue Rhino,Q65681213
-76310,citi,ATM SOUTHERN BANK,,Qulin,MO,,US,,,,Citibank,Q857063
-1362933,usps,QULIN,,QULIN,MO,,US,+1 573-328-4458,,"Mo-Fr 09:00-12:00,12:30-15:30",United States Postal Service,Q668687
-6396100003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,548 D ST,QULIN,MO,,US,,,,United States Postal Service,Q668687
-6396100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,548 D ST,QULIN,MO,,US,,,,United States Postal Service,Q668687
-,visa,,,QULIN,MO,,US,,,,,
-,visa,,,QULIN,MO,,US,,,,,
-,visa,,,QULIN,MO,,US,,,,,
-,visa,,,QULIN,MO,,US,,,,,
-,visa,,,QULIN,MO,,US,,,,,
+222613,bluerhino,Ron's,,Qulin,MO,63961,US,+1 573-328-4432,,,Blue Rhino,Q65681213
+76310,citi,ATM SOUTHERN BANK,,Qulin,MO,63961,US,,,,Citibank,Q857063
+11672,dollar_general,Dollar General,,Qulin,MO,63961,US,+1 417-372-8740,https://www.dollargeneral.com/store-directory/mo/qulin/11672,Mo-Su 08:00-22:00,Dollar General,Q145168
+1362933,usps,QULIN,,QULIN,MO,63961,US,+1 573-328-4458,,"Mo-Fr 09:00-12:00,12:30-15:30",United States Postal Service,Q668687
+6396100003,usps_collection_boxes,USPS COLLECTION BOX - BLUE BOX,548 D ST,QULIN,MO,63961,US,,,,United States Postal Service,Q668687
+6396100001,usps_collection_boxes,USPS COLLECTION BOX - PO LOBBY,548 D ST,QULIN,MO,63961,US,,,,United States Postal Service,Q668687
+,visa,,,QULIN,MO,63961,US,,,,,
+,visa,,,QULIN,MO,63961,US,,,,,
+,visa,,,QULIN,MO,63961,US,,,,,
+,visa,,,QULIN,MO,63961,US,,,,,
+,visa,,,QULIN,MO,63961,US,,,,,
+d546f44968883fa8df37f483f28d0750,western_union,DOLLAR GENERAL #11672,,Qulin,MO,63961,US,+1 417-372-8740,https://location.westernunion.com/us/mo/qulin/d546f44968883fa8df37f483f28d0750,Mo-Su 08:00-22:00,Western Union,Q861042

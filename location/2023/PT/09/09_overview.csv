@@ -1,38 +1,38 @@
 City,Place Name,Zipcode,Name
-Guarda,aldi_nord_pt,,unknown,ALDI Guarda
-Seia,aldi_nord_pt,,unknown,ALDI Seia
-Guarda,auchan_pt,Avª dos Bombeiros Voluntários Egitanienses nº 5 Guarda Guarda 6300-523 Portugal,unknown,Auchan Supermercado Guarda
-Seia,continente_pt,,unknown,Continente Bom Dia Seia
-Guarda,continente_pt,,unknown,Continente Bom Dia Guarda
-Gouveia,continente_pt,,unknown,Continente Bom Dia Gouveia
-Vila Pouca de Aguiar,continente_pt,,unknown,Continente Bom Dia Vila Pouca Aguiar
-unknown,ionity,,unknown,Castelo Branco S-N
-&#193;gueda,mcdonalds_pt,,unknown,McDonald&#39;s &#193;gueda
-Ponta Delgada,mcdonalds_pt,,unknown,McDonald&#39;s Ponta Delgada
-Parque Atl&#226;ntico,mcdonalds_pt,,unknown,McDonald&#39;s Parque Atl&#226;ntico
-Guimar&#227;es Shopping,mcdonalds_pt,,unknown,McDonald&#39;s Guimar&#227;es Shopping
-Guimar&#227;es Drive,mcdonalds_pt,,unknown,McDonald&#39;s Guimar&#227;es Drive
-Espa&#231;o Guimar&#227;es,mcdonalds_pt,,unknown,McDonald&#39;s Espa&#231;o Guimar&#227;es
-Guarda,mercedes_benz,,unknown,"Finiclasse 2000 - Com. e  Gest.  Automóvel - Inter, S.A."
-Lousada,shell,,unknown,A11 Lousada Oeste
-Aguada de Baixo,shell,,unknown,Aguada de Baixo Oeste
-Vila Pouca de Aguiar,shell,,unknown,Alvão Sul
-unknown,skoda,,unknown,GAVIS CENTRO
-Guarda,smart,,unknown,"Finiclasse 2000 - Com. e  Gest.  Automóvel - Inter, S.A."
-Ponta Delgada,sunglass_hut_2,C. C. PARQUE ATLANTICO. Rua da Juventude 38. ,unknown,Parque Atlántico
-S Romao Sei,western_union,,unknown,FREGUESIA DE SEIA SAO ROMAO E LAPA DOS D
-Vila Nova De Tazem,western_union,,unknown,LUIS SEABRA
-Aguiar Da Beira,western_union,,unknown,CTT CORREIOS DE PORTUGAL SA
-Seia,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Fornos De Algodres,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Gouveia,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Vila Nova Foz Coa,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Celorico Da Beira,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Trancoso,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Meda,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Guarda,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Pinhel,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Figueira De Castelo Rodrigo,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Almeida,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Sabugal,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
-Vilar Formoso,western_union,,unknown,"CTT - CORREIOS DE PORTUGAL, SA"
+Guarda,aldi_nord_pt,"=""6300-833""",ALDI Guarda
+Seia,aldi_nord_pt,"=""6270-481""",ALDI Seia
+Guarda,auchan_pt,"=""6300-523""",Auchan Supermercado Guarda
+Seia,continente_pt,"=""6270-000""",Continente Bom Dia Seia
+Guarda,continente_pt,"=""6300-837""",Continente Bom Dia Guarda
+Gouveia,continente_pt,"=""6290-370""",Continente Bom Dia Gouveia
+Vila Pouca de Aguiar,continente_pt,"=""5450-034""",Continente Bom Dia Vila Pouca Aguiar
+unknown,ionity,unknown,Castelo Branco S-N
+&#193;gueda,mcdonalds_pt,"=""3750-760""",McDonald&#39;s &#193;gueda
+Ponta Delgada,mcdonalds_pt,"=""9500-437""",McDonald&#39;s Ponta Delgada
+Parque Atl&#226;ntico,mcdonalds_pt,"=""9500-211""",McDonald&#39;s Parque Atl&#226;ntico
+Guimar&#227;es Shopping,mcdonalds_pt,"=""4835-075""",McDonald&#39;s Guimar&#227;es Shopping
+Guimar&#227;es Drive,mcdonalds_pt,"=""4810-482""",McDonald&#39;s Guimar&#227;es Drive
+Espa&#231;o Guimar&#227;es,mcdonalds_pt,"=""4835-400""",McDonald&#39;s Espa&#231;o Guimar&#227;es
+Guarda,mercedes_benz,"=""6300-860""","Finiclasse 2000 - Com. e  Gest.  Automóvel - Inter, S.A."
+Lousada,shell,"=""4620-610""",A11 Lousada Oeste
+Aguada de Baixo,shell,"=""3750 - 031""",Aguada de Baixo Oeste
+Vila Pouca de Aguiar,shell,"=""5450-240""",Alvão Sul
+unknown,skoda,"=""6300-035""",GAVIS CENTRO
+Guarda,smart,"=""6300-860""","Finiclasse 2000 - Com. e  Gest.  Automóvel - Inter, S.A."
+Ponta Delgada,sunglass_hut_2,"=""9500-211""",Parque Atlántico
+S Romao Sei,western_union,"=""6270286""",FREGUESIA DE SEIA SAO ROMAO E LAPA DOS D
+Vila Nova De Tazem,western_union,"=""6290632""",LUIS SEABRA
+Aguiar Da Beira,western_union,"=""3570999""",CTT CORREIOS DE PORTUGAL SA
+Seia,western_union,"=""6270999""","CTT - CORREIOS DE PORTUGAL, SA"
+Fornos De Algodres,western_union,"=""6370999""","CTT - CORREIOS DE PORTUGAL, SA"
+Gouveia,western_union,"=""6290999""","CTT - CORREIOS DE PORTUGAL, SA"
+Vila Nova Foz Coa,western_union,"=""5150999""","CTT - CORREIOS DE PORTUGAL, SA"
+Celorico Da Beira,western_union,"=""6360999""","CTT - CORREIOS DE PORTUGAL, SA"
+Trancoso,western_union,"=""6420999""","CTT - CORREIOS DE PORTUGAL, SA"
+Meda,western_union,"=""6430999""","CTT - CORREIOS DE PORTUGAL, SA"
+Guarda,western_union,"=""6300998""","CTT - CORREIOS DE PORTUGAL, SA"
+Pinhel,western_union,"=""6400999""","CTT - CORREIOS DE PORTUGAL, SA"
+Figueira De Castelo Rodrigo,western_union,"=""6440999""","CTT - CORREIOS DE PORTUGAL, SA"
+Almeida,western_union,"=""6350999""","CTT - CORREIOS DE PORTUGAL, SA"
+Sabugal,western_union,"=""6320999""","CTT - CORREIOS DE PORTUGAL, SA"
+Vilar Formoso,western_union,"=""6355999""","CTT - CORREIOS DE PORTUGAL, SA"

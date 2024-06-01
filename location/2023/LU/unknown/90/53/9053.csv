@@ -1,5 +1,5 @@
 Ref,Spider,Name,Address,City,State,Zipcode,Country,Phone,Website,Hours,Brand,WikiData
-12533,bp,Bonn Fuel Sàrl,,Ettelbruck,,,LU,,,Mo-Fr 06:00-23:45; Sa 06:00-23:30; Su 07:30-22:00,BP,Q152057
-EX_BP_2849,totalenergies,Taga S.A.,,Ettelbruck,,,LU,,https://store.totalenergies.fr/en_EN/EX_BP_2849,,Aral,Q565734
-3959,valora,k kiosk,,Ettelbruck,,,LU,,,,k kiosk,Q60381703
-,visa,,,ETTELBRUCK,,,LU,,,,,
+12533,bp,Bonn Fuel Sàrl,,Ettelbruck,,9053,LU,,,Mo-Fr 06:00-23:45; Sa 06:00-23:30; Su 07:30-22:00,BP,Q152057
+EX_BP_2849,totalenergies,Taga S.A.,,Ettelbruck,,9053,LU,,https://store.totalenergies.fr/en_EN/EX_BP_2849,,Aral,Q565734
+3959,valora,k kiosk,,Ettelbruck,,9053,LU,,,,k kiosk,Q60381703
+,visa,,,ETTELBRUCK,,9053,LU,,,,,
